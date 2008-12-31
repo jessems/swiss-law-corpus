@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.31
 
 (O-OPers)
-du 6 décembre 2001 (Etat le 1er juillet 2008)
+du 6 décembre 2001 (Etat le 1er janvier 2009)
 
 Le Département fédéral des finances,
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel
@@ -170,14 +170,12 @@ ou b, OPers;
 
 b.
 
-pour les employés selon l’art. 33, al. 1, let. c, OPers, le dernier jour du
-semestre au cours duquel ils atteignent l’âge de 61 ans, s’ils ont exécuté la
+pour les employés selon l’art. 33, al. 1, let. c, OPers, le dernier jour du semestre au cours duquel ils atteignent l’âge de 61 ans, s’ils ont exécuté la
 fonction d’officier de carrière pendant 10 ans;
 
 c.
 
-pour les employés selon l’art. 33, al. 2, let. a, OPers, le dernier jour du
-semestre au cours duquel ils atteignent l’âge de 62 ans, s’ils ont exécuté la
+pour les employés selon l’art. 33, al. 2, let. a, OPers, le dernier jour du semestre au cours duquel ils atteignent l’âge de 62 ans, s’ils ont exécuté la
 fonction d’officier de carrière pendant 10 ans;
 
 d.
@@ -370,26 +368,10 @@ RS 822.111
 5
 
 172.220.111.31
-Art. 18
 
 Personnel fédéral
 
-Allocation pour charge d’assistance
-(art. 51 OPers)
-
-1 Une seule allocation pour charge d’assistance est versée par enfant.
-2 Lorsque plusieurs personnes sont en droit de demander l’allocation pour charge
-d’assistance, elles s’entendent sur la personne à qui cette allocation doit être versée.
-Si elles ne parviennent pas à s’entendre, l’allocation est versée à l’enfant ou à
-l’autorité qui est responsable de lui. Lorsque plusieurs enfants sont concernés, la
-somme des allocations est répartie à parts égales.
-3 L’allocation est versée pour les enfants âgés de 18 à 25 ans révolus qui sont inca-
-
-pables de gagner leur vie. Est réputé incapable de gagner sa vie l’enfant que la
-commission de l’AI a déclaré totalement incapable de travailler.
-4 L’employé annonce à l’employeur tout changement des conditions l’autorisant à
-
-recevoir l’allocation pour charge d’assistance.
+Art. 185
 Art. 19
 
 Salaire horaire et suppléments sur le salaire horaire
@@ -423,9 +405,7 @@ Art. 20
 Bases d’évaluation des fonctions
 (art. 52 OPers)
 
-1 L’évaluation d’une fonction se base sur la description du poste (cahier des char-
-
-ges).
+1 L’évaluation d’une fonction se base sur la description du poste (cahier des charges).
 2 L’évaluation se fait sur la base des exigences liées à la fonction, visées à l’art. 52,
 
 al. 3, OPers, et en comparaison avec d’autres postes.
@@ -435,14 +415,7 @@ tions comparables au niveau supradépartemental dans les classes de salaire 1 à
 4 La pleine et entière suppléance du supérieur direct justifie en règle générale une
 
 classe de salaire supplémentaire.
-
-6
-
-Personnel de la Confédération - O du DFF
-
 Art. 21
-
-172.220.111.31
 
 Commission de coordination pour le classement
 des fonctions supérieures
@@ -460,7 +433,18 @@ la présidence est assurée par le vice-président, celui-ci vote. En cas d’é
 voix, il les départage.
 4 L’OFPER assure le secrétariat.
 
+5
+
+6
+
+Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2009
+(RO 2008 6413).
+
+Personnel de la Confédération - O du DFF
+
 Art. 22
+
+172.220.111.31
 
 Examen de la décision de classification
 (art. 55 OPers)
@@ -500,13 +484,6 @@ Imputation des prestations des assurances sociales sur le traitement
 
 maladie ou d’accident sont imputées sur les paiements faits à l’employé, en vertu de
 l’art. 56 OPers, jusqu’à cette date et au plus tard jusqu’à son départ de
-
-7
-
-172.220.111.31
-
-Personnel fédéral
-
 l’administration fédérale. Ne sont pas inclues dans le calcul les rentes du conjoint et
 des enfants de l’employé.
 2 La part des prestations des assurances sociales qui dépasse les paiements visés à
@@ -516,9 +493,21 @@ les assureurs sociaux.
 3 Si l’employé séjourne dans un établissement de soins à la charge de l’assurance
 
 militaire ou de la SUVA, les droits prévus par l’art. 27 de l’ordonnance du
-20 décembre 1982 sur l’assurance-accident5 ou par l’art. 21 de l’ordonnance du
-10 novembre 1993 sur l’assurance militaire6 sont réduits.
+20 décembre 1982 sur l’assurance-accident6 ou par l’art. 21 de l’ordonnance du
+10 novembre 1993 sur l’assurance militaire7 sont réduits.
+
+6
+7
+
+RS 832.202
+RS 833.11
+
+7
+
+172.220.111.31
 Art. 25
+
+Personnel fédéral
 
 Allocations sociales
 (art. 57, 59 et 62 OPers)
@@ -532,12 +521,6 @@ Prestations en cas d’accident professionnel
 (art. 63 OPers)
 
 1 Est réputé gain déterminant:
-
-5
-6
-7
-
-8
 
 a.
 
@@ -556,32 +539,19 @@ de la classe de salaire fixée dans le contrat de travail,
 b.
 
 pour le conjoint ou le partenaire survivant :
-1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)7 et de la
+1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)8 et de la
 SUVA et ayant un ou plusieurs enfants: 100 % du gain déterminant en
 vertu de la let. a,
-
-RS 832.202
-RS 833.11
-RS 831.10
-
-Personnel de la Confédération - O du DFF
-
-2.
-3.
-
-172.220.111.31
-
-ayant droit à une rente de survivant en vertu de la LAVS et de la SUVA
+2. ayant droit à une rente de survivant en vertu de la LAVS et de la SUVA
 et n’ayant pas d’enfant: 85 % du gain déterminant en vertu de la let. a,
-n’ayant pas droit à une rente de survivant en vertu de la LAVS et de la
+3. n’ayant pas droit à une rente de survivant en vertu de la LAVS et de la
 SUVA et n’ayant pas d’enfant: 65 % du gain déterminant en vertu de la
 let. a;
 
 c.
 
-pour les orphelins: 10 % du gain déterminant en vertu de la lettre a si le
-parent survivant n’a pas droit à une rente de survivant en vertu de la LAVS
-et de la SUVA;
+pour les orphelins: 10 % du gain déterminant en vertu de la lettre a si le parent survivant n’a pas droit à une rente de survivant en vertu de la LAVS et
+de la SUVA;
 
 d.
 
@@ -591,6 +561,17 @@ la let. a.
 2 En cas d’application d’un autre système salarial que celui de l’administration fédé-
 
 rale, le gain déterminant est fixé après entente avec l’OFPER.
+
+8
+
+8
+
+RS 831.10
+
+Personnel de la Confédération - O du DFF
+
+172.220.111.31
+
 3 Les prestations en cas d’accident professionnel ou en cas d’atteinte à la santé due à
 
 une maladie professionnelle assimilable à un accident professionnel ne sont versées
@@ -613,7 +594,7 @@ b. si l’employé s’est exposé intentionnellement à un risque exceptionnel 
 lancé dans une entreprise téméraire.
 2 En cas de négligence grave les principes fixés à l’art. 37 de la loi fédérale du
 
-20 mars 1981 sur l’assurance-accidents8 sont déterminants.
+20 mars 1981 sur l’assurance-accidents9 sont déterminants.
 
 Section 5
 Art. 28
@@ -626,16 +607,6 @@ Horaire de travail mobile
 
 20 heures. Si des raisons de service l’exigent, il peut être modifié, étendu au samedi
 ou des heures de travail fixes peuvent être arrêtées.
-8
-
-RS 832.20
-
-9
-
-172.220.111.31
-
-Personnel fédéral
-
 2 Les
 
 heures de travail et de présence obligatoires sont fixées à l’intérieur de
@@ -651,13 +622,23 @@ Solde horaire
 
 1 Dans le cas de l’horaire de travail mobile, le solde à la fin du mois doit se situer
 
-dans une fourchette de + 50 heures à – 25 heures. Ces limites peuvent être relevées
-pour des raisons importantes. La limite supérieure ne doit toutefois pas dépasser
-+ 100 heures.
+dans une fourchette de +50 heures à –25 heures.10
 2 Le solde horaire positif dépassant à la fin du mois la limite supérieure de la four-
 
 chette est en principe perdu et n’est pas compensé.
+9
+10
+
+RS 832.20
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er
+janv. 2009 (RO 2008 6413).
+
+9
+
+172.220.111.31
 Art. 30
+
+Personnel fédéral
 
 Horaire à la carte
 (art. 64 OPers)
@@ -669,13 +650,12 @@ fondé sur la confiance et le télétravail.
 2 Les formes d’horaire à la carte, pour autant que le budget et la bonne marche du
 service les autorisent, sont convenues par écrit entre l’autorité compétente et
 l’employé.
-3 Les dispositions régissant l’horaire de travail mobile (art. 28 et 29) sont également
+3 Les dispositions régissant l’horaire de travail mobile (art. 28 et 29) s’appliquent
 
-valables pour l’horaire à la carte. La réglementation prévue pour le solde horaire
-n’est pas applicable à l’horaire à l’année (art. 32).
-4 Les dispositions régissant les vacances s’appliquent par analogie au traitement du
+également à l’horaire à la carte. La réglementation prévue pour le solde horaire n’est
+applicable à l’horaire à l’année (art. 32) qu’à la fin de l’année.11
+4 …12
 
-solde horaire positif.
 Art. 31
 
 Système des menus
@@ -686,21 +666,14 @@ Système des menus
 madaire dans une fourchette de plus ou moins 2 heures et leur salaire dans une fourchette de plus ou moins 4 %, sous réserve de l’art. 30, al. 2.
 2 Un horaire de travail hebdomadaire comptant une heure de plus ou une réduction
 
-du salaire de 2 % donne droit à une semaine de vacances supplémentaire.
+du salaire de 2 % donne droit à cinq jours de compensation supplémentaires.13
 3 La compensation de la combinaison d’un horaire de travail hebdomadaire plus long
 
-et d’une réduction du salaire est limitée à deux semaines de vacances supplémentaires ou à 4 % de salaire supplémentaires.
-4 Les employés rangés dans la 32e classe de salaire et au-delà ne peuvent choisir une
+et d’une réduction du salaire est limitée à dix jours de compensation supplémentaires.14
+4 Les jours de compensation doivent être pris durant l’année où naît le droit à ces
 
-variante combinant un horaire de travail hebdomadaire plus long et un salaire plus
-élevé.
-
-10
-
-Personnel de la Confédération - O du DFF
-
-172.220.111.31
-
+jours de compensation. S’ils ne peuvent l’être pour cause de maladie, d’accident ou
+de maternité, ils sont pris l’année suivante. S’ils ne sont pas pris pour d’autres raisons, ils sont perdus sans donner droit à un dédommagement.15
 5 Les suppléments sur le salaire dépendant du taux d’occupation (art. 43 et ss OPers)
 
 ne peuvent dépasser 100 %.
@@ -712,6 +685,29 @@ Horaire à l’année
 1 Les employés peuvent fournir en moins de douze mois le nombre d’heures de tra-
 
 vail dues dans l’année. Le salaire mensuel reste inchangé.
+11
+12
+13
+14
+15
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6413).
+Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2009
+(RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6413).
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6413).
+
+Personnel de la Confédération - O du DFF
+
+172.220.111.31
+
 2 Leur horaire de travail hebdomadaire ne peut toutefois dépasser une moyenne de
 
 45 heures pendant une année civile.
@@ -746,21 +742,39 @@ gés supplémentaires peuvent être convenus avec l’employé.
 congé sabbatique. Ce délai peut être prolongé pour des motifs importants.
 5 A la fin des rapports de travail, le solde horaire positif qui n’a pas été utilisé est
 
-annulé. A l’exception de la prime de fidélité, aucun versement en espèce n’est
-effectué à titre de compensation.
+annulé. A l’exception de la prime de fidélité, aucun versement en espèce n’est effectué à titre de compensation.
 Art. 35
 
 Travail en équipe
 (art. 64 OPers)
 
 Pour le travail en équipe, sont valables les dispositions de la loi du 13 mars 1964 sur
-le travail9 et l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail10.
+le travail16 et l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail17.
+Art. 35a18
 
-9
-10
+Calcul de l’indemnité en espèces liée à l’horaire de travail fondé
+sur la confiance
+(art. 64a OPers)
+
+Le salaire annuel servant de base au calcul de l’indemnité en espèces de 5 % à
+laquelle donne droit l’horaire de travail fondé sur la confiance comprend:
+
+16
+17
+18
+
+a.
+
+le salaire au sens de l’art. 36 OPers;
+
+b.
+
+les primes de fonction au sens de l’art. 46 OPers.
 
 RS 822.11
 RS 822.111
+Introduit par le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6413).
 
 11
 
@@ -804,8 +818,7 @@ des raisons liées à l’exploitation;
 
 b.
 
-si les rapports de travail sont résiliés immédiatement après une longue
-absence.
+si les rapports de travail sont résiliés immédiatement après une longue absence.
 
 3 En cas de résiliation des rapports de travail à la suite d’un décès, les vacances ne
 
@@ -883,7 +896,7 @@ a.
 
 son mariage (y compris le mariage civil): 6 jours de travail;
 
-b.11
+b.19
 
 naissance de son enfant (congé paternité): 5 jours de travail à prendre, en
 bloc ou séparément, durant les 6 mois après la naissance d’un ou plusieurs
@@ -891,9 +904,8 @@ enfants;
 
 c.
 
-soins à donner à un membre de la famille tombé subitement gravement
-malade ou victime d’un accident: le temps nécessaire mais 2 jours de travail
-par cas au maximum;
+soins à donner à un membre de la famille tombé subitement gravement malade ou victime d’un accident: le temps nécessaire mais 2 jours de travail par
+cas au maximum;
 
 d.
 
@@ -924,7 +936,7 @@ temps nécessaire.
 congés prévus par les al. 2 et 3 sont pris en compte dans la durée de
 l’engagement.
 
-11
+19
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 4 déc. 2007 (RO 2007 6629).
 
@@ -987,11 +999,11 @@ Indemnités pour repas
 cile ou du lieu de travail donnent lieu au versement des forfaits suivants:
 a.
 
-12 fr. 50 pour le petit-déjeuner;
+14 francs pour le petit-déjeuner;
 
 b.
 
-25 francs pour le repas de midi ou celui du soir.
+27 fr. 50 pour le repas de midi ou celui du soir.20
 
 2 L’instance compétente peut rembourser les frais déboursés pour des repas pris au
 
@@ -1000,7 +1012,12 @@ lieu de travail pour des raisons de service sur la base de ces forfaits
 
 frais supplémentaires déboursés.
 
+20
+
 14
+
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er
+janv. 2009 (RO 2008 6413).
 
 Personnel de la Confédération - O du DFF
 
@@ -1024,14 +1041,14 @@ journalière de transport des CFF.
 2 Les employés rangés dans la 16e classe de salaire et au-delà peuvent voyager en
 
 première classe dans les transports publics.
-Art. 46
+Art. 4621
 
 Remboursement pour l’utilisation de véhicules privés
 (art. 72, al. 2, let. a, OPers)
 
 Lorsque l’autorisation d’utiliser un véhicule privé pour des voyages de service est
-accordée, l’indemnité kilométrique se monte à 60 centimes pour une voiture et à
-25 centimes pour une moto ou un scooter.
+accordée, l’indemnité kilométrique se monte à 70 centimes pour une voiture et à
+30 centimes pour une moto ou un scooter.
 Art. 47
 
 Voyages en avion
@@ -1055,7 +1072,7 @@ pour tous les employés;
 c.
 
 si la situation l’exige, une classe plus élevée peut être autorisée par l’autorité
-compétente.12
+compétente.22
 
 2 Les employés peuvent, avec l’autorisation de leur secrétariat général, choisir pour
 
@@ -1066,10 +1083,11 @@ voyages de la Confédération à condition qu’il n’entraîne pas de coûts s
 séjour d’un ou plusieurs jours au lieu de destination (arrangement spécial) et si ces
 jours ne sont pas considérés comme un temps de travail, l’employé peut se faire
 rembourser ses frais d’hôtel pour la première journée de congé passée sur place.
-L’ensemble des frais de vol et d’hébergement ne doivent toutefois pas dépasser le
+21
+22
 
-12
-
+Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er
+janv. 2009 (RO 2008 6413).
 Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2005 (RO 2006 17).
 
 15
@@ -1078,6 +1096,7 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 8 déc. 2005 (RO 2006 17).
 
 Personnel fédéral
 
+L’ensemble des frais de vol et d’hébergement ne doivent toutefois pas dépasser le
 coût de l’arrangement pour le vol proposé par la Centrale des voyages de la Confédération.
 4 La Centrale des voyages de la Confédération peut, pour des raisons de sécurité ou
 
@@ -1097,7 +1116,7 @@ sonnables qui sont en usage.
 
 réservées les réglementations de l’indemnisation des frais régies par les
 directives du Conseil fédéral du 24 novembre 1999 concernant l’envoi de délégations à des conférences internationales, ainsi que les travaux de préparation et de
-suivi de ces conférences13.
+suivi de ces conférences23.
 
 Art. 49
 
@@ -1137,7 +1156,7 @@ obligations de représentation et de la présence du conjoint ou du partenaire.
 versement de forfaits à d’autres employés travaillant dans le domaine relevant de
 leur compétence, dans la mesure où ces derniers sont chargés de devoirs de représentation périodiques.
 
-13
+23
 
 16
 
@@ -1218,9 +1237,9 @@ Personnel fédéral
 Montant des indemnités
 (art. 79 OPers)
 
-1 Le montant des indemnités prévues par l’art. 78, al. 1 et 2, OPers est calculé
+1 Le montant des indemnités prévues par l’art. 78, al. 1 et 2, OPers est calculé no-
 
-notamment en fonction de l’âge et de la situation professionnelle et personnelle de
+tamment en fonction de l’âge et de la situation professionnelle et personnelle de
 l’employé.
 2 Est déterminant pour le calcul de l’indemnité le dernier salaire annuel (sans l’indemnité pour charges d’assistance).
 
@@ -1273,8 +1292,7 @@ a.
 18
 
 ils définissent le cercle des participants, l’organisation, les compétences, le
-système de primes et des prestations, les compétences financières, les
-domaines d’innovation à encourager;
+système de primes et des prestations, les compétences financières, les domaines d’innovation à encourager;
 
 Personnel de la Confédération - O du DFF
 
@@ -1328,7 +1346,7 @@ de la Caisse fédérale de pensions (CFP) sont réduites.
 
 tions admises par l’ordonnance du DFF du 10 février 1993 sur la déduction des frais
 professionnels des personnes exerçant une activité lucrative dépendante en matière
-d’impôt fédéral direct14. Un forfait est possible, notamment en cas d’activité professionnelle indépendante.
+d’impôt fédéral direct24. Un forfait est possible, notamment en cas d’activité professionnelle indépendante.
 3 Il est possible de ne pas opérer cette réduction, en tout ou en partie, s’il s’agit d’un
 
 cas de rigueur sociale ou que cet abandon s’avère inéquitable pour d’autres raisons.
@@ -1343,7 +1361,7 @@ logement et de son prix au mètre carré. Il tient compte du niveau des loyers p
 2 Le DFF édicte des directives sur le dédommagement et les charges à payer pour
 l’utilisation d’un logement de service.
 
-14
+24
 
 RS 642.118.1
 
@@ -1397,10 +1415,10 @@ exerce éventuellement au profit de tiers.
 2 Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu
 
 des art. 63 et 79, al. 5, OPers, il communique à l’unité d’organisation dans laquelle il
-était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.15
+était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.25
 3 Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
 
-15
+25
 
 20
 
@@ -1440,8 +1458,7 @@ l’horaire de travail mobile;
 
 e.
 
-l’utilisation par le supérieur d’une plus large marge d’appréciation en
-matière d’octroi de congés.
+l’utilisation par le supérieur d’une plus large marge d’appréciation en matière d’octroi de congés.
 
 Chapitre 7
 
@@ -1453,42 +1470,42 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-16
-17
-18
-19
-20
-21
+26
+27
+28
+29
+30
+31
 
 1.
 
 l’ordonnance du DFF du 5 décembre 1986 réglant la mise en compte de la
-durée des déplacements16;
+durée des déplacements26;
 
 2.
 
 l’ordonnance du DFF du 18 décembre 1987 régissant les jours de repos du
-personnel de l’administration générale de la Confédération17;
+personnel de l’administration générale de la Confédération27;
 
 3.
 
 l’ordonnance du DFF du 30 juin 1987 concernant le revenu déterminant tiré
-d’activités accessoires et l’obligation de verser ledit revenu18;
+d’activités accessoires et l’obligation de verser ledit revenu28;
 
 4.
 
-l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires19;
+l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires29;
 
 5.
 
 l’ordonnance du DFF du 5 mai 1989 concernant la Commission d’experts
 chargée d’estimer les exigences attachées aux fonctions dans
-l’administration générale de la Confédération20;
+l’administration générale de la Confédération30;
 
 6.
 
 l’ordonnance du DFF du 1er septembre 1989 concernant la Commission
-d’experts chargée d’estimer les exigences attachées aux fonctions supérieures21;
+d’experts chargée d’estimer les exigences attachées aux fonctions supérieures31;
 
 [RO 1987 25, 1995 5128]
 [RO 1988 387, 1995 5129]
@@ -1506,46 +1523,45 @@ Personnel fédéral
 7.
 
 l’ordonnance du DFF du 18 décembre 1987 réglant l’octroi de l’indemnité
-pour service du dimanche pendant les jours fériés22;
+pour service du dimanche pendant les jours fériés32;
 
 8.
 
-l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération23;
+l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération33;
 
 9.
 
-l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour
-ancienneté de service24;
+l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour ancienneté de service34;
 
-10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération25;
-11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF26;
+10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération35;
+11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF36;
 12. l’ordonnance du DFF du 13 septembre 1993 sur l’engagement temporaire
-d’anciens apprentis inscrits comme chômeurs27;
+d’anciens apprentis inscrits comme chômeurs37;
 13. l’ordonnance du DFF du 17 février 1960 concernant le Service médical de
-l’administration générale de la Confédération28;
+l’administration générale de la Confédération38;
 14. l’ordonnance du DFF du 14 novembre 1989 concernant le travail à l’écran
-de visualisation29;
+de visualisation39;
 15. l’ordonnance du DFF du 5 juin 1991 sur l’augmentation du salaire réel du
-personnel de la Confédération en 199130;
+personnel de la Confédération en 199140;
 16. l’ordonnance du DFF du 20 décembre 1995 réglementant l’horaire à la carte
-dans l’administration générale de la Confédération (OHC)31;
+dans l’administration générale de la Confédération (OHC)41;
 17. l’ordonnance du DFF du 18 avril 1991 régissant l’indemnité pour frais de
-déplacement32;
+déplacement42;
 18. l’ordonnance du DFF du 26 août 1968 concernant le gain pris en considération pour calculer les prestations d’assistance de la Confédération en cas
-d’accident de service33.
+d’accident de service43.
 
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
 32
 33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
 
 22
 
@@ -1574,7 +1590,7 @@ Disposition transitoire pour l’évaluation des fonctions
 L’évaluation des fonctions selon l’art. 52, al. 4, OPers est régie par analogie conformément aux chiffres 2001 à 5024 des prescriptions du DFF du 1er janvier 1989
 concernant les promotions, sauf dispositions contraires de l’OPers et de la présente
 ordonnance.
-Art. 6634
+Art. 6644
 Art. 67
 
 Disposition transitoire pour le versement proportionnel
@@ -1597,7 +1613,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-34
+44
 
 Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
 à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
@@ -1682,9 +1698,7 @@ Le montant du supplément est mentionné dans la partie 3.
 
 2.
 
-Les employés dont le lieu de travail se trouve dans la zone limitrophe étrangère mais dont le lieu de résidence est en Suisse reçoivent l’indemnité de
-résidence visée au ch. 1, let. a, et la moitié du supplément visé au ch. 1,
-let. b.
+Les employés dont le lieu de travail se trouve dans la zone limitrophe étrangère mais dont le lieu de résidence est en Suisse reçoivent l’indemnité de résidence visée au ch. 1, let. a, et la moitié du supplément visé au ch. 1, let. b.
 
 3.
 
