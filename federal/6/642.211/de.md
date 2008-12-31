@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über die Verrechnungssteuer
 642.211
 
 (Verrechnungssteuerverordnung, VStV)1
-vom 19. Dezember 1966 (Stand am 5. Dezember 2006)
+vom 19. Dezember 1966 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 73 Absatz 1 des Bundesgesetzes vom 13. Oktober 19652
@@ -41,12 +41,15 @@ des Steuerpflichtigen
 1 Der Steuerpflichtige hat seine Bücher so einzurichten und zu führen,
 
 dass sich aus ihnen die für die Steuerpflicht und Steuerbemessung
-massgebenden Tatsachen ohne besonderen Aufwand zuverlässig ermitteln und nachweisen lassen.
+massgebenden Tatsachen ohne besonderen Aufwand zuverlässig
+ermitteln und nachweisen lassen.
 2 Bedient sich der Steuerpflichtige für sein Rechnungswesen der auto-
 
 matischen oder elektronischen Datenverarbeitung, so wird diese Art der
 Buchführung für die Erhebung der Verrechnungssteuer nur zugelassen,
-wenn die vollständige und richtige Verarbeitung aller steuerlich wesentlichen Geschäftsvorfälle und Zahlen vom Urbeleg bis zur Jahresrechnung und Steuerabrechnung sichergestellt ist und wenn die zur
+wenn die vollständige und richtige Verarbeitung aller steuerlich
+wesentlichen Geschäftsvorfälle und Zahlen vom Urbeleg bis zur
+Jahresrechnung und Steuerabrechnung sichergestellt ist und wenn die
 
 AS 1966 1585
 1
@@ -64,26 +67,28 @@ Eingefügt durch Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bund
 
 Steuern
 
-Festsetzung der geschuldeten Steuer erforderlichen Unterlagen übersichtlich angeordnet und lesbar sind.
+zur Festsetzung der geschuldeten Steuer erforderlichen Unterlagen
+übersichtlich angeordnet und lesbar sind.
 3 Die Eidgenössische Steuerverwaltung kann unter den von ihr festzu-
 
 legenden Bedingungen und Auflagen den Steuerpflichtigen gestatten,
 Belege in Form von Aufnahmen auf Mikrofilm aufzubewahren. In
 diesem Falle hat der Steuerpflichtige auf seine Kosten der Eidgenössischen Steuerverwaltung Rückvergrösserungen der von ihr bestimmten
-Belege beizubringen und ihr anlässlich der Buchprüfung gemäss Artikel 40 des Gesetzes auf Verlangen ein Lesegerät und die zu seiner Bedienung erforderlichen Hilfskräfte zur Verfügung zu stellen.
+Belege beizubringen und ihr anlässlich der Buchprüfung gemäss Artikel 40 des Gesetzes auf Verlangen ein Lesegerät und die zu seiner
+Bedienung erforderlichen Hilfskräfte zur Verfügung zu stellen.
 Art. 3
 2. Abrechnung
 und Bescheinigung über den
 Steuerabzug
 
-1 Händigt der Steuerpflichtige dem Empfänger der steuerbaren Lei-
+1 Händigt der Steuerpflichtige dem Empfänger der steuerbaren Leis-
 
-stung eine Abrechnung aus, so sind darin die Fälligkeit dieser Leistung
+tung eine Abrechnung aus, so sind darin die Fälligkeit dieser Leistung
 und ihr Bruttobetrag vor Abzug der Verrechnungssteuer und von
 Spesen anzugeben.
-2 Verlangt der Empfänger der steuerbaren Leistung eine besondere Be-
+2 Verlangt der Empfänger der steuerbaren Leistung eine besondere
 
-scheinigung (Art. 14 Abs. 2 des Gesetzes), so sind darin anzugeben:
+Bescheinigung (Art. 14 Abs. 2 des Gesetzes), so sind darin anzugeben:
 a.
 
 der Name und die dem Aussteller bekannte Adresse des Empfängers;
@@ -143,14 +148,12 @@ u. dgl.
 
 erbare Leistung bei ihrer Fälligkeit zu erbringen, oder ist ihm auf Grund
 der Bundesgesetzgebung eine Stundung bewilligt worden, so hat er
-unaufgefordert der Eidgenössischen Steuerverwaltung diesen Sachverhalt und den voraussichtlichen Zeitpunkt, auf den die Leistung
-zahlbar gestellt wird, mitzuteilen.
+unaufgefordert der Eidgenössischen Steuerverwaltung diesen Sachverhalt und den voraussichtlichen Zeitpunkt, auf den die Leistung zahlbar
+gestellt wird, mitzuteilen.
 2 Wird über den Steuerpflichtigen der Konkurs eröffnet, so hat über die
 
-auf den Zeitpunkt der Konkurseröffnung fällig gewordene Steuer (Art.
-16 Abs. 3 des Gesetzes) die Konkursverwaltung die vorgeschriebene
-Abrechnung zu erstellen und mit den Belegen der Eidgenössischen
-Steuerverwaltung einzureichen (Art. 38 Abs. 2 des Gesetzes).
+auf den Zeitpunkt der Konkurseröffnung fällig gewordene Steuer
+(Art. 16 Abs. 3 des Gesetzes) die Konkursverwaltung die vorgeschriebene Abrechnung zu erstellen und mit den Belegen der Eidgenössischen Steuerverwaltung einzureichen (Art. 38 Abs. 2 des Gesetzes).
 Art. 6
 III. Steuererhebungsverfahren
 1. Einholen von
@@ -169,14 +172,15 @@ vernommenen zu protokollieren; das Protokoll ist von diesem und vom
 einvernehmenden Beamten und vom allenfalls beigezogenen Protokollführer zu unterzeichnen.
 3 Vor jeder Einvernahme nach Absatz 2 ist der Einzuvernehmende zur
 
-Wahrheit zu ermahnen und auf die Folgen unrichtiger Auskünfte (Art.
-62 Abs. 1 Buchst. d des Gesetzes) hinzuweisen.
+Wahrheit zu ermahnen und auf die Folgen unrichtiger Auskünfte
+(Art. 62 Abs. 1 Buchst. d des Gesetzes) hinzuweisen.
 Art. 7
 2. Buchprüfung
 
 1 Der Steuerpflichtige ist berechtigt und auf Verlangen verpflichtet, der
 
-Buchprüfung (Art. 40 Abs. 2 des Gesetzes) beizuwohnen und die erforderlichen Aufschlüsse zu erteilen.
+Buchprüfung (Art. 40 Abs. 2 des Gesetzes) beizuwohnen und die
+erforderlichen Aufschlüsse zu erteilen.
 2 Die
 
 Eidgenössische Steuerverwaltung ist nicht verpflichtet, die
@@ -204,18 +208,23 @@ Steuern
 
 waltung zur Verwahrung von Verlustscheinen und zur Geltendmachung der in einem Verlustschein verurkundeten Forderung.
 Art. 9
-2. Sicherstellung 1 Sind am Grundkapital einer Aktiengesellschaft oder am Stammkapital
-a. Durch Auseiner Gesellschaft mit beschränkter Haftung zu mehr als 80 Prozent
-länder beherrschte Gesellschaften (direkt oder indirekt) Personen mit Wohnsitz im Ausland beteiligt, und
+2. Sicherstellung
+a. Durch
+Ausländer
+beherrschte
+Gesellschaften
 
+1 Sind am Grundkapital einer Aktiengesellschaft oder am Stammkapital
+
+einer Gesellschaft mit beschränkter Haftung zu mehr als 80 Prozent
+(direkt oder indirekt) Personen mit Wohnsitz im Ausland beteiligt, und
 befinden sich die Aktiven der Gesellschaft zur Hauptsache im Ausland
-oder bestehen sie überwiegend aus Forderungen oder andern Rechten
-gegenüber Ausländern, und
-schüttet die Gesellschaft nicht alljährlich einen angemessenen Teil des
-Reinertrages als Dividende oder Gewinnanteil an die Inhaber der Aktien, Gesellschaftsanteile oder Genussscheine aus,
-so kann die Eidgenössische Steuerverwaltung wegen Gefährdung des
-Steuerbezuges eine Sicherstellung verfügen (Art. 47 Abs. 1 Buchst. a
-des Gesetzes).
+oder bestehen sie überwiegend aus Forderungen oder anderen Rechten
+gegenüber Ausländern, und schüttet die Gesellschaft nicht alljährlich
+einen angemessenen Teil des Reinertrages als Dividende oder
+Gewinnanteil an die Inhaber der Aktien, Stammanteile oder Genussscheine aus, so kann die Eidgenössische Steuerverwaltung wegen
+Gefährdung des Steuerbezuges eine Sicherstellung verfügen (Art. 47
+Abs. 1 Bst. a des Gesetzes).4
 2 Der sicherzustellende Betrag hat der Steuer zu entsprechen, die bei
 
 einer Liquidation der Gesellschaft zu entrichten wäre, und wird nötigenfalls alljährlich auf Grund der Jahresrechnung neu festgesetzt.
@@ -224,13 +233,13 @@ b. Sicherheitsleistung
 
 1 Die nach Artikel 47 des Gesetzes verfügte Sicherstellung ist gemäss
 
-der Verordnung vom 21. Juni 19574 über Sicherstellungen zugunsten
+der Verordnung vom 21. Juni 19575 über Sicherstellungen zugunsten
 der Eidgenossenschaft durch Realkaution, Bürgschaften, Garantien
 oder Kautionsversicherung zu leisten.
 2 Eine geleistete Sicherheit ist freizugeben, sobald die sichergestellten
 
 Steuern, Zinsen und Kosten bezahlt sind oder der Grund der Sicherstellung dahingefallen ist.
-3 ...5
+3 …6
 
 Art. 11
 3. Löschung im
@@ -238,34 +247,35 @@ Handelsregister
 
 4
 5
+6
 
 4
 
 1 Eine Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder
 
-Genossenschaft darf in Handelsregister erst dann gelöscht werden,
+Genossenschaft darf im Handelsregister erst dann gelöscht werden,
 wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt angezeigt hat, dass die geschuldeten Verrechnungssteuern
 bezahlt sind.
 
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
 [AS 1957 509, 1975 2373 Art. 19 Abs. 1 Bst. b. AS 1986 154 Art. 51 Ziff. 3]. Heute:
-gemäss Art. 43 der Finanzhaushaltverordnung vom 11. Juni 1990 (SR 611.01).
+gemäss Art. 49 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
 Aufgehoben durch Anhang 3 Ziff. 14 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen [AS 1993 879].
 
 Verrechnungssteuer-VV
 
 642.211
 
-2 Auf die Löschung einer andern Firma im Sinne von Artikel 10 Absatz
+2 Auf die Löschung einer anderen Rechtseinheit im Sinne von Artikel 2
 
-2 der Verordnung vom 7. Juni 19376 über das Handelsregister (Einzelfirma, Kollektiv- oder Kommanditgesellschaft, Verein, Stiftung,
-Zweigniederlassung eines ausländischen Unternehmens) findet Absatz
-1 Anwendung, wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt mitgeteilt hat, dass die Firma auf Grund des
-Gesetzes steuerpflichtig geworden ist.
+Buchstabe a der Handelsregisterverordnung vom 17. Oktober 20077
+findet Absatz 1 Anwendung, wenn die Eidgenössische Steuerverwaltung dem kantonalen Handelsregisteramt mitgeteilt hat, dass die
+Rechtseinheit aufgrund des Gesetzes steuerpflichtig geworden ist.8
 Art. 12
-V. Rückerstattung der nicht
-geschuldeten
-Steuer
+V. Rückerstattung der
+nicht geschuldeten Steuer
 
 1 Bezahlte Steuern und Zinsen, die nicht durch Entscheid der Eidge-
 
@@ -280,11 +290,9 @@ in den Genuss der Rückerstattung gemäss Absatz 1 gebracht wird.
 
 verhalt, den der Rückfordernde geltend macht, eine andere, wenn auch
 inzwischen verjährte Bundessteuer geschuldet war.
-4 Der
+4 Der Rückerstattungsanspruch verjährt fünf Jahre nach Ablauf des
 
-Rückerstattungsanspruch verjährt fünf Jahre nach Ablauf des
 Kalenderjahres, in dem die Zahlung geleistet worden ist.
-
 5 Die Vorschriften des Gesetzes und der Verordnung über die Steuer-
 
 erhebung finden sinngemässe Anwendung; kommt der Gesuchsteller
@@ -294,19 +302,9 @@ abgeklärt werden, so wird das Gesuch abgewiesen.
 Art. 13
 VI. Verrechnung
 
-6
-
 Die Eidgenössische Steuerverwaltung kann eine gefährdete fällige
 Steuerforderung mit der Verrechnungssteuer, deren Rückerstattung der
 Zahlungspflichtige beansprucht, verrechnen.
-
-SR 221.411. Heute: der Handelsregisterverordnung.
-
-5
-
-642.211
-
-Steuern
 
 Zweiter Abschnitt: Steuer auf Kapitalerträgen
 A. Steuer auf dem Ertrag von Obligationen und Kundenguthaben
@@ -315,13 +313,25 @@ I. Gegenstand
 der Steuer
 1. Steuerbarer
 Ertrag
+7
+8
 
 1 Steuerbarer
 
 Ertrag von Obligationen, Serienschuldbriefen, Seriengülten und Schuldbuchguthaben sowie von Kundenguthaben ist jede
-auf dem Schuldverhältnis beruhende geldwerte Leistung an den Gläubiger, die sich nicht als Rückzahlung der Kapitalschuld darstellt.
 
-2 ...7
+SR 221.411
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+5
+
+642.211
+
+Steuern
+
+auf dem Schuldverhältnis beruhende geldwerte Leistung an den Gläubiger, die sich nicht als Rückzahlung der Kapitalschuld darstellt.
+2 …9
 
 Art. 15
 1 Obligationen sind auf den Inhaber, an Ordre oder auf den Namen
@@ -332,8 +342,8 @@ Serientitel
 
 a.
 
-Anleihensobligationen, mit Einschluss der Partialen von Anleihen, die durch Grundpfand sichergestellt sind, Rententitel,
-Pfandbriefe, Kassenobligationen, Kassen- und Depositenscheine;
+Anleihensobligationen, mit Einschluss der Partialen von
+Anleihen, die durch Grundpfand sichergestellt sind, Rententitel, Pfandbriefe, Kassenobligationen, Kassen- und Depositenscheine;
 
 b.
 
@@ -355,14 +365,26 @@ u. dgl.
 
 Nummer, einem Kennwort oder einer Deckadresse gekennzeichnet sind
 (Nummernkonto u. dgl.), gelten nicht als auf den Namen lautend.
-2 Spareinlagen im Sinne von Artikel 5 Absatz 1 Buchstabe c des Gesetzes sind nur Einlagen bei Banken und Sparkassen im Sinne des
-Bankengesetzes8, die nach den Artikeln 15 und 16 dieses Gesetzes als
-Spareinlagen gelten und als solche bilanziert sind.
+2 Spareinlagen
 
-7
-8
+im Sinne von Artikel 5 Absatz 1 Buchstabe c des
+Gesetzes sind nur Einlagen bei Banken und Sparkassen im Sinne des
+Bankengesetzes vom 8. November10, die nach den Artikeln 15 und 16
+dieses Gesetzes als Spareinlagen gelten und als solche bilanziert sind.
+Art. 17
+II. Anmeldung
+als Steuerpflichtiger
+
+9
+10
 
 6
+
+1 Der Inländer (Art. 9 Abs. 1 des Gesetzes), der Obligationen, Serien-
+
+schuldbriefe oder Seriengülten ausgibt, sich öffentlich zur Annahme
+verzinslicher Gelder empfiehlt oder fortgesetzt Gelder gegen Zins entgegennimmt, hat sich, bevor er mit seinem Vorhaben beginnt, unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; die
+Anmeldung kann mit derjenigen für die Stempelabgabe auf Obligationen verbunden werden.
 
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2994). Siehe dazu die SchlB
 am Ende dieses Textes.
@@ -372,15 +394,6 @@ Verrechnungssteuer-VV
 
 642.211
 
-Art. 17
-II. Anmeldung
-als Steuerpflichtiger
-
-1 Der Inländer (Art. 9 Abs. 1 des Gesetzes), der Obligationen, Serien-
-
-schuldbriefe oder Seriengülten ausgibt, sich öffentlich zur Annahme
-verzinslicher Gelder empfiehlt oder fortgesetzt Gelder gegen Zins entgegennimmt, hat sich, bevor er mit seinem Vorhaben beginnt, unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; die
-Anmeldung kann mit derjenigen für die Stempelabgabe auf Obligationen verbunden werden.
 2 In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz
 
 des Unternehmens sowie aller inländischen Zweigniederlassungen, auf
@@ -401,10 +414,12 @@ die Änderung der Reglemente, sind unaufgefordert der Eidgenössischen Steuerver
 
 als Steuerpflichtiger schon angemeldet ist, neue Titel aus, oder schafft
 es neue Anlagemöglichkeiten, deren Ertrag der Verrechnungssteuer
-unterliegt, so kann sich die Anmeldung auf diesen Sachverhalt beschränken.
+unterliegt, so kann sich die Anmeldung auf diesen Sachverhalt
+beschränken.
 Art. 18
 III. Steuerabrechnung
-1. Anleihensobligationen u.dgl.
+1. Anleihensobligationen
+u.dgl.
 
 Die Steuer auf dem Ertrag von Anleihensobligationen, der ihnen von
 der Eidgenössischen Steuerverwaltung für die Steuerabrechnung
@@ -414,29 +429,30 @@ amtlichem Formular innert 30 Tagen nach Fälligkeit des Ertrages
 (Coupontermin) unaufgefordert der Eidgenössischen Steuerverwaltung
 zu entrichten.
 
-2. Kassenobligationen u.dgl.;
-Kundenguthaben
+2. Kassenobligationen
+u.dgl.; Kundenguthaben
 
-1 Die Steuer auf dem Ertrag von Kassenobligationen, Kassen- und De-
+1 Die Steuer auf dem Ertrag von Kassenobligationen, Kassen- und
 
 Art. 19
-positenscheinen, wechselähnlichen Schuldverschreibungen und anderen Diskontopapieren, der ihnen von der Eidgenössischen Steuerverwaltung für die Steuerabrechnung gleichgestellten Obligationen,
+Depositenscheinen, wechselähnlichen Schuldverschreibungen und
+anderen Diskontopapieren, der ihnen von der Eidgenössischen Steuerverwaltung für die Steuerabrechnung gleichgestellten Obligationen,
+Serienschuldbriefe und Seriengülten sowie von Kundenguthaben bei
+Banken und Sparkassen ist auf Grund der Abrechnung nach amtlichem
+Formular innert 30 Tagen nach Ablauf des Geschäftsvierteljahres für
+die in diesem Zeitraum fällig gewordenen Zinsen und sonstigen Erträge
+unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
+2 Um
+
+unverhältnismässige Umtriebe zu vermeiden, kann die Eidgenössische Steuerverwaltung eine von Absatz 1 abweichende Art der
+Steuerabrechnung gestatten oder anordnen; sie kann insbesondere
+zulassen,
 7
 
 642.211
 
 Steuern
 
-Serienschuldbriefe und Seriengülten sowie von Kundenguthaben bei
-Banken und Sparkassen ist auf Grund der Abrechnung nach amtlichem
-Formular innert 30 Tagen nach Ablauf des Geschäftsvierteljahres für
-die in diesem Zeitraum fällig gewordenen Zinsen und sonstigen Erträge
-unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
-2 Um unverhältnismässige Umtriebe zu vermeiden, kann die Eidge-
-
-nössische Steuerverwaltung eine von Absatz 1 abweichende Art der
-Steuerabrechnung gestatten oder anordnen; sie kann insbesondere
-zulassen,
 a.
 
 dass die in den ersten drei Geschäftsvierteljahren fällig gewordenen Steuern annäherungsweise ermittelt werden und über die
@@ -444,7 +460,7 @@ im ganzen Geschäftsjahr fällig gewordenen Steuern erst nach
 Ablauf des letzten Geschäftsvierteljahres genau abgerechnet
 wird;
 
-b.9 dass in Fällen, wo der Gesamtwert der Obligationen und
+b.11 dass in Fällen, wo der Gesamtwert der Obligationen und
 Kundenguthaben im Sinne von Absatz 1 nicht mehr als
 1 000 000 Franken beträgt, über die auf ihren Erträgen fällig
 gewordenen Steuern nur einmal jährlich abgerechnet wird.
@@ -455,67 +471,128 @@ Kassenobligationen (mit Einschluss der ihnen für die Steuerabrechnung
 gleichgestellten Obligationen, Serienschuldbriefe und Seriengülten);
 wechselähnliche Schuldverschreibungen und andere Diskontopapiere;
 Bankguthaben im Sinne von Artikel 11 Absatz 1 Buchstabe b des
-Bundesgesetzes vom 4. Oktober 191710 über die Stempelabgaben und
+Bundesgesetzes vom 4. Oktober 191712 über die Stempelabgaben und
 sonstige Kundenguthaben, je unterteilt in Guthaben, deren Zinsen von
 der Steuer ausgenommen sind (Art. 5 Abs. 1 Buchst. c des Gesetzes)
 und in Guthaben, deren Zinsen der Steuer unterliegen.
 
-B. Steuer auf dem Ertrag von Aktien, Anteilen an
-Gesellschaften mit beschränkter Haftung,
-Genossenschaftsanteilen und Genussscheinen
+B. Steuer auf dem Ertrag von Aktien, Stammanteilen
+an Gesellschaften mit beschränkter Haftung,
+Genossenschaftsanteilen und Genussscheinen13
 Art. 20
 I. Gegenstand
 der Steuer
 
-9
-10
+1 Steuerbarer Ertrag von Aktien, Stammanteilen an Gesellschaften mit
 
-8
-
-1 Steuerbarer Ertrag von Aktien, Anteilen an Gesellschaften mit be-
-
-schränkter Haftung und Genossenschaftsanteilen ist jede geldwerte
-Leistung der Gesellschaft oder Genossenschaft an die Inhaber gesellschaftlicher Beteiligungsrechte oder an ihnen nahe stehende Dritte, die
+beschränkter Haftung und Genossenschaftsanteilen ist jede geldwerte
+Leistung der Gesellschaft oder Genossenschaft an die Inhaber gesellschaftlicher Beteiligungsrechte oder an ihnen nahestehende Dritte, die
 sich nicht als Rückzahlung der im Zeitpunkt der Leistung bestehenden
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[BS 6 601; AS 1966 371 Art. 68 Ziff. I. AS 1974 11 Art. 53 Abs. 1 Bst. a.]. Nach
-Inkrafttreten des BG vom 27. Juni 1973 über die Stempelabgaben ist dieser Hinweis
-gegenstandslos geworden (SR 641.10).
-
-Verrechnungssteuer-VV
-
-642.211
-
-Anteile am einbezahlten Grund- oder Stammkapital darstellt (Dividenden, Boni, Gratisaktien, Gratis- Partizipationsscheine, Liquidationsüberschüsse u. dgl.).11
+Anteile am einbezahlten Grund- oder Stammkapital darstellt (Dividenden, Boni, Gratisaktien, Gratis-Partizipationsscheine, Liquidationsüberschüsse und dergleichen).14
 2 Steuerbarer Ertrag von Partizipations- und von Genussscheinen ist
 
 jede auf dem Partizipations- oder auf dem Genussrecht beruhende
 geldwerte Leistung an den Inhaber des Rechts; die Rückzahlung des
 Nennwertes von unentgeltlich ausgegebenen Partizipationsscheinen
+11
+12
+
+13
+14
+
+8
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[BS 6 601; AS 1966 371 Art. 68 Ziff. I. AS 1974 11 Art. 53 Abs. 1 Bst. a.]. Nach
+Inkrafttreten des BG vom 27. Juni 1973 über die Stempelabgaben ist dieser Hinweis
+gegenstandslos geworden (SR 641.10).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+Verrechnungssteuer-VV
+
+642.211
+
 bildet nicht Bestandteil des steuerbaren Ertrags, wenn die Gesellschaft
 oder die Genossenschaft nachweist, dass sie die Verrechnungssteuer
-auf dem Nennwert bei der Ausgabe der Titel entrichtet hat.12
+auf dem Nennwert bei der Ausgabe der Titel entrichtet hat.15
 3 Eine
 
 auf Grund von Artikel 10 des Bundesratsbeschlusses vom
-12. April 1957 13 betreffend vorsorgliche Schutzmassnahmen für
-juristische Personen, Personengesellschaften und Einzelfirmen wirksam werdende Sitzverlegung fällt nicht unter Artikel 4 Absatz 2 des Gesetzes.
+12. April 1957 16 betreffend vorsorgliche Schutzmassnahmen für
+juristische Personen, Personengesellschaften und Einzelfirmen wirksam werdende Sitzverlegung fällt nicht unter Artikel 4 Absatz 2 des
+Gesetzes.
 Art. 21
 II. Steuerabrechnung
-1. Aktiengesellschaften und Gesellschaften mit
-beschränkter
+1. Aktiengesellschaften und
+Gesellschaften
+mit beschränkter
 Haftung
-a. Im allgemeinen
+a. Im
+allgemeinen
 
 1 Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränk-
 
 ter Haftung (Art. 9 Abs. 1 des Gesetzes) hat unaufgefordert der Eidgenössischen Steuerverwaltung innert 30 Tagen nach Genehmigung
-der Jahresrechnung den Geschäftsbericht oder eine unterzeichnete Abschrift der Jahresrechnung (Bilanz und Gewinn- und Verlustrechnung)
-sowie eine Aufstellung nach amtlichem Formular einzureichen, woraus
-der Kapitalbestand am Ende des Geschäftsjahres, das Datum der Generalversammlung, die beschlossene Gewinnverteilung und ihre
+der Jahresrechnung den Geschäftsbericht oder eine unterzeichnete
+Abschrift der Jahresrechnung (Bilanz und Gewinn- und Verlustrechnung) sowie eine Aufstellung nach amtlichem Formular einzureichen,
+woraus der Kapitalbestand am Ende des Geschäftsjahres, das Datum
+der Generalversammlung, die beschlossene Gewinnverteilung und ihre
 Fälligkeit ersichtlich sind, und die Steuer auf den mit Genehmigung der
-Jahresrechnung fällig gewordenen Erträgen zu entrichten.
+Jahresrechnung fällig gewordenen Erträgen zu entrichten, wenn:
+a.
+
+die Bilanzsumme mehr als fünf Millionen Franken beträgt;
+
+b.
+
+mit der beschlossenen Gewinnverteilung eine steuerbare Leistung vorliegt;
+
+c.
+
+im Geschäftsjahr eine steuerbare Leistung vorgelegen ist;
+
+d.
+
+die Gesellschaft aufgrund von Artikel 69 des Bundesgesetzes
+vom 14. Dezember 199017 über die direkte Bundessteuer oder
+Artikel 28 des Bundesgesetzes vom 14. Dezember 199018 über
+die Harmonisierung der direkten Steuern der Kantone und
+Gemeinden veranlagt wird; oder
+
+e.
+
+die Gesellschaft ein Doppelbesteuerungsabkommen zwischen
+der Schweiz und einem anderen Staat in Anspruch genommen
+hat.19
+
+1bis In den übrigen Fällen sind die Unterlagen auf Verlangen der
+Eidgenössischen Steuerverwaltung einzureichen20
+
+15
+16
+17
+18
+19
+20
+
+Fassung gemäss Ziff. I der V vom 20. Mai 1992, in Kraft seit 1. Juli 1992 (AS 1992 1200).
+SR 531.54
+SR 642.11
+SR 642.14
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+9
+
+642.211
+
+Steuern
+
 2 Die Steuer auf Erträgen, die nicht mit Genehmigung der Jahresrech-
 
 nung fällig oder die nicht auf Grund der Jahresrechnung ausgerichtet
@@ -529,35 +606,21 @@ wird, zu laufen.
 4 Wird die Jahresrechnung nicht innert sechs Monaten nach Ablauf des
 
 Geschäftsjahres genehmigt, so hat die Gesellschaft der Eidgenössischen Steuerverwaltung vor Ablauf des siebenten Monats den Grund
-11
-12
-13
-
-Fassung gemäss Ziff. I der V vom 20. Mai 1992, in Kraft seit 1. Juli 1992 (AS 1992 1200).
-Fassung gemäss Ziff. I der V vom 20. Mai 1992, in Kraft seit 1. Juli 1992 (AS 1992 1200).
-SR 531.54
-
-9
-
-642.211
-
-Steuern
-
 der Verzögerung und den mutmasslichen Zeitpunkt der Rechnungsabnahme mitzuteilen.
 Art. 22
 1 Wird eine Aktiengesellschaft oder Gesellschaft mit beschränkter
 b. Auflösung;
 Sitzverlegung ins
-Haftung aufgelöst (Art. 736 und 820 OR14), so hat sie das unverzüglich
+Haftung aufgelöst (Art. 736 und 820 OR21), so hat sie das unverzüglich
 Ausland
 
 der Eidgenössischen Steuerverwaltung mitzuteilen.
 
-2 Die aufgelöste Gesellschaft hat der Eidgenössischen Steuerverwal-
-
-tung eine unterzeichnete Abschrift der von den Liquidatoren aufgestellten Bilanz einzureichen und nach ihrer Anordnung regelmässig
+2 Die aufgelöste Gesellschaft hat der Eidgenössischen Steuerverwaltung eine unterzeichnete Abschrift der von den Liquidatoren aufgestellten Bilanz einzureichen und nach ihrer Anordnung regelmässig
 über den Stand der Liquidation und über die Verwendung der Aktiven
-Auskunft zu erteilen; nach Beendigung der Liquidation ist der Eidgenössischen Steuerverwaltung eine unterzeichnete Abschrift der Liquidationsrechnung mit einer Aufstellung über die Verteilung des Liquidationsüberschusses einzureichen.
+Auskunft zu erteilen; nach Beendigung der Liquidation ist der Eidgenössischen Steuerverwaltung eine unterzeichnete Abschrift der
+Liquidationsrechnung mit einer Aufstellung über die Verteilung des
+Liquidationsüberschusses einzureichen.
 3 Innert 30 Tagen nach jeder Verteilung eines Anteils am Liquida-
 
 tionsüberschuss hat die Gesellschaft unaufgefordert die auf diesem
@@ -573,21 +636,8 @@ mitzuteilen, ihr eine auf den Tag der Sitzverlegung erstellte Bilanz und
 Gewinn- und Verlustrechnung einzureichen und gleichzeitig die auf
 dem Überschuss des Vermögens über das einbezahlte Grund- oder
 Stammkapital geschuldete Steuer zu entrichten. Das gilt auch, wenn
-eine Gesellschaft mit statutarischem Sitz im Ausland den Ort ihrer tatsächlichen Leitung ins Ausland verlegen will.
-Art. 23
-2. Genossenschaften
 
-1 Jede inländische Genossenschaft, deren Statuten Geldleistungen der
-
-Genossenschafter oder die Schaffung eines Genossenschaftskapitals
-durch Genossenschaftsanteile vorsehen, hat sich unverzüglich nach
-ihrer Eintragung in das Handelsregister oder nach Aufnahme entsprechender Bestimmungen in ihre Statuten unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; der Anmeldung ist ein unterzeichnetes Exemplar der Statuten beizulegen.
-2 Die Genossenschaften, die Genossenschaftsanteile ausgegeben haben,
-
-werden alljährlich zur Abgabe der Steuererklärung und zur Erfüllung
-der dabei zu beachtenden Pflichten aufgefordert; die Steuererklärung ist
-mit dem Geschäftsbericht oder einer unterzeichneten Abschrift der
-14
+21
 
 10
 
@@ -597,28 +647,32 @@ SR 220
 
 Verrechnungssteuer-VV
 
-Jahresrechnung (Bilanz und Gewinn- und Verlustrechnung) innert 30
-Tagen nach dieser Aufforderung der Eidgenössischen Steuerverwaltung einzureichen.
-3 Die Eidgenössische Steuerverwaltung überprüft die Steuererklärung
+eine Gesellschaft mit statutarischem Sitz im Ausland den Ort ihrer tatsächlichen Leitung ins Ausland verlegen will.
+Art. 23
+2. Genossenschaften
 
-und trifft eine Veranlagungsverfügung. Die Veranlagungsverfügung ist
-ein Entscheid im Sinne von Artikel 41 des Gesetzes.
-4 Die Genossenschaft hat die Steuer innert 30 Tagen nach der Eröff-
+1 Jede inländische Genossenschaft, deren Statuten Geldleistungen der
 
-nung der Veranlagungsverfügung zu entrichten.
-5 Bei der Auflösung einer Genossenschaft oder ihrer Sitzverlegung ins
+Genossenschafter oder die Schaffung eines Genossenschaftskapitals
+durch Genossenschaftsanteile vorsehen, hat sich unverzüglich nach
+ihrer Eintragung in das Handelsregister oder nach Aufnahme entsprechender Bestimmungen in ihre Statuten unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; der Anmeldung ist ein
+unterzeichnetes Exemplar der Statuten beizulegen.
+2 Für die Steuerabrechnung, die Einreichung der Jahresrechnung und
 
-Ausland findet Artikel 22 sinngemässe Anwendung, mit der Abweichung, dass die geschuldete Steuer in jedem Falle durch die Eidgenössische Steuerverwaltung veranlagt wird.
+die Auflösung der Genossenschaft finden die Artikel 21 und 22 sinngemäss Anwendung.22
+3–5 …23
+
 Art. 24
 III. Meldung statt 1 Der Gesellschaft oder Genossenschaft kann auf Gesuch hin gestattet
-Steuerentwerden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu
-richtung
+Steuerwerden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu
+entrichtung
 1. Fälle
 erfüllen (Art. 20 des Gesetzes),
 
 a.
 
-wenn die anlässlich einer amtlichen Kontrolle oder Buchprüfung geltend gemachte Steuer eine Leistung betrifft, die in einem Vorjahre fällig geworden ist;
+wenn die anlässlich einer amtlichen Kontrolle oder Buchprüfung geltend gemachte Steuer eine Leistung betrifft, die in
+einem Vorjahre fällig geworden ist;
 
 b.
 
@@ -635,8 +689,24 @@ bei der Verlegung des Sitzes ins Ausland.
 
 2 Das Meldeverfahren ist in allen Fällen nur zulässig, wenn feststeht,
 
-dass die Personen, auf die die Steuer zu überwälzen wäre (Leistungsempfänger), nach Gesetz oder Verordnung Anspruch auf Rückerstattung dieser Steuer hätten, und wenn ihre Zahl zwanzig nicht übersteigt.
-Art. 24a15
+dass die Personen, auf die die Steuer zu überwälzen wäre (Leistungsempfänger), nach Gesetz oder Verordnung Anspruch auf Rückerstattung dieser Steuer hätten, und wenn ihre Zahl zwanzig nicht
+übersteigt.
+
+22
+23
+
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 5073).
+
+11
+
+642.211
+
+Steuern
+
+Art. 24a24
 2. Meldung
 beim Rückkauf
 eigener Beteiligungsrechte
@@ -646,19 +716,8 @@ werden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu
 erfüllen, wenn:
 a.
 
-15
-
 die Steuer auf Grund von Artikel 4a Absatz 2 des Gesetzes
 geschuldet ist;
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-Siehe dazu die SchlB am Ende dieses Textes.
-
-11
-
-642.211
-
-Steuern
 
 b.
 
@@ -676,7 +735,7 @@ ist.
 
 Art. 25
 3. Gesuch;
-Bewilligung16
+Bewilligung25
 
 1 Das
 
@@ -693,8 +752,9 @@ der Zeitraum, auf den sie sich bezieht.
 
 2 Die Eidgenössische Steuerverwaltung klärt den Sachverhalt ab und
 
-trifft ihren Entscheid; sie kann die Bewilligung des Gesuches an Bedingungen knüpfen und mit Auflagen verbinden. Betrifft der Entscheid
-noch nicht fällig gewordene Leistungen, so steht er unter dem Vorbehalt der Nachprüfung des Rückerstattungsanspruchs der Leistungsempfänger bei Fälligkeit.
+trifft ihren Entscheid; sie kann die Bewilligung des Gesuches an
+Bedingungen knüpfen und mit Auflagen verbinden. Betrifft der Entscheid noch nicht fällig gewordene Leistungen, so steht er unter dem
+Vorbehalt der Nachprüfung des Rückerstattungsanspruchs der Leistungsempfänger bei Fälligkeit.
 3 Die Bewilligung entbindet die Gesellschaft oder Genossenschaft nicht
 
 von der Pflicht, sich vor der Meldung zu vergewissern, ob der Leistungsempfänger auch noch bei Fälligkeit der Leistung im Inland Wohnsitz oder dauernden Aufenthalt hatte.
@@ -702,11 +762,27 @@ Art. 26
 4. Meldung;
 nachträgliche
 Einforderung
-der Steuer17
+der Steuer26
+
+24
+25
+26
+
+12
 
 1 Die Meldung der steuerbaren Leistung hat die in Artikel 3 Absatz 2
 
 genannten Angaben zu enthalten und ist der Eidgenössischen Steuerverwaltung mit je einem Doppel für jeden Leistungsempfänger innert
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+Siehe dazu die SchlB am Ende dieses Textes.
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+
+Verrechnungssteuer-VV
+
+642.211
+
 der Frist von Artikel 21 und mit den dort vor geschriebenen Belegen
 einzureichen.
 2 Erfüllt das Gesuch im Sinne von Artikel 25 Absatz 1 nach Inhalt und
@@ -715,52 +791,65 @@ Zahl der Exemplare die Erfordernisse von Absatz 1, so braucht keine
 neue Meldung eingereicht zu werden; andernfalls ist die anstelle einer
 nachträglichen Steuerentrichtung tretende Meldung (Art. 24 Abs. 1
 Buchst. a) innert 30 Tagen nach der Bewilligung einzureichen.
-
-16
-17
-
-12
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-
-Verrechnungssteuer-VV
-
-642.211
-
 3 Die Eidgenössische Steuerverwaltung leitet die Meldungen an die
 
-zuständigen kantonalen Behörden weiter. Diese haben, sofern die Eidgenössische Steuerverwaltung es infolge eines Vorbehalts nach Artikel
-25 Absatz 2 verfügt, ihr zu melden, ob der Leistungsempfänger die
-Rückerstattung der Steuer beanspruchen könnte.
+zuständigen kantonalen Behörden weiter. Diese haben, sofern die
+Eidgenössische Steuerverwaltung es infolge eines Vorbehalts nach
+Artikel 25 Absatz 2 verfügt, ihr zu melden, ob der Leistungsempfänger
+die Rückerstattung der Steuer beanspruchen könnte.
 4 Hätte der Leistungsempfänger keinen Anspruch auf Rückerstattung
 
 der Steuer, so ist sie von der Eidgenössischen Steuerverwaltung bei der
 Gesellschaft oder Genossenschaft oder beim Mithaftenden einzufordern. Vorbehalten bleibt die Einleitung eines Strafverfahrens.
-Art. 26a18
+Art. 26a27
 5. Meldung
 statt Steuerentrichtung für
 Dividenden im
 Konzernverhältnis
 
-1 Ist eine Kapitalgesellschaft oder eine Genossenschaft unmittelbar zu
+1 Ist
 
-mindestens 20 Prozent am Grund- oder Stammkapital einer anderen
-Gesellschaft beteiligt, kann sie diese mittels eines amtlichen Gesuchformulars anweisen, ihr die Bardividende ohne Abzug der Verrechnungssteuer auszurichten.
-2 Die steuerpflichtige Gesellschaft ihrerseits vervollständigt das Ge-
+eine Kapitalgesellschaft, eine Genossenschaft, eine kollektive
+Kapitalanlage oder ein Gemeinwesen nach Artikel 24 Absatz 1 des
+Gesetzes unmittelbar zu mindestens 20 Prozent am Grund- oder
+Stammkapital einer Kapitalgesellschaft oder Genossenschaft beteiligt,
+so kann sie diese mittels eines amtlichen Formulars anweisen, ihr die
+Dividende ohne Abzug der Verrechnungssteuer auszurichten.28
 
-such und reicht dieses der Eidgenössischen Steuerverwaltung innert 30
-Tagen nach Fälligkeit der Dividende zusammen mit dem amtlichen
-Formular zur Jahresrechnung unaufgefordert ein. Artikel 21 findet Anwendung.
+2 Die
+
+steuerpflichtige Gesellschaft ihrerseits vervollständigt das
+Gesuch und reicht dieses der Eidgenössischen Steuerverwaltung innert
+30 Tagen nach Fälligkeit der Dividende zusammen mit dem amtlichen
+Formular zur Jahresrechnung unaufgefordert ein. Artikel 21 findet
+Anwendung.
+
 3 Das Meldeverfahren ist nur zulässig, wenn feststeht, dass die Kapi-
 
-talgesellschaft oder Genossenschaft, auf die die Steuer zu überwälzen
-wäre, nach Gesetz oder Verordnung Anspruch auf Rückerstattung
-dieser Steuer hätte.
+talgesellschaft, die Genossenschaft, die kollektive Kapitalanlage oder
+das Gemeinwesen, worauf die Steuer zu überwälzen wäre, nach Gesetz
+oder Verordnung Anspruch auf Rückerstattung dieser Steuer hätte.29
 4 Ergibt die Nachprüfung durch die Eidgenössische Steuerverwaltung,
 
 dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, ist die
 Verrechnungssteuer nachzuerheben; wird die Steuerforderung bestritten, so trifft die Eidgenössische Steuerverwaltung einen entsprechenden Entscheid. Vorbehalten bleibt die Einleitung eines Strafverfahrens.
+
+27
+28
+29
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+13
+
+642.211
+
+Steuern
+
 Art. 27
 IV. Erlass
 
@@ -771,132 +860,164 @@ Steuer (Art. 21) oder mit der Steuererklärung (Art. 23 Abs. 2) der
 Eidgenössischen Steuerverwaltung einzureichen.
 2 Die Eidgenössische Steuerverwaltung kann vom Gesuchsteller über
 
-alle Tatsachen, die für den Erlass von Bedeutung sein können, die erforderlichen Auskünfte und Belege verlangen; kommt der Gesuchsteller seinen Auskunftspflichten nicht nach, so wird das Gesuch abgewiesen.
+alle Tatsachen, die für den Erlass von Bedeutung sein können, die
+erforderlichen Auskünfte und Belege verlangen; kommt der Gesuchsteller seinen Auskunftspflichten nicht nach, so wird das Gesuch abgewiesen.
 
-18
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-
-13
-
-642.211
-
-Steuern
-
-C. Steuer auf dem Ertrag von Anteilen an Anlagefonds
-Art. 28
+C. Steuer auf dem Ertrag von Anteilen an kollektiven
+Kapitalanlagen30
+Art. 2831
 I. Gegenstand
 der Steuer
 1. Steuerbarer
 Ertrag
 
-1 Steuerbarer Ertrag von Anteilen an einem Anlagefonds ist jede auf
+1 Steuerbarer Ertrag von Anteilen an einer kollektiven Kapitalanlage ist
 
-dem Anteil beruhende geldwerte Leistung an den Anteilsinhaber, die
-nicht über einen ausschliesslich der Ausschüttung von Kapitalgewinnen oder der Rückzahlung der Kapitaleinzahlung dienenden Coupon
-ausgerichtet wird (Art. 5 Abs. 1 Buchst. b des Gesetzes).
+jede auf dem Anteil beruhende geldwerte Leistung an den Anteilsinhaber, die nicht über einen ausschliesslich der Ausschüttung von Kapitalgewinnen, von Erträgen aus direktem Grundbesitz oder der Rückzahlung der Kapitaleinzahlungen dienenden Coupon ausgerichtet wird
+(Art. 5 Abs. 1 Bst. b des Gesetzes).
 2 Bei der Rückzahlung von Anteilen wird die Steuer nur erhoben, wenn
 
-sie infolge förmlich erklärten Widerrufs des Kollektivanlagevertrages
-durch den Anteilsinhaber oder infolge Auflösung des Anlagefonds oder
-zwecks seiner Liquidation erfolgt.
-3 Sind Anteilscheine ohne Coupons ausgegeben oder wird die Leistung
+die Rückzahlung infolge Auflösung oder Liquidation der kollektiven
+Kapitalanlage erfolgt.
+3 Sind
 
-gegen Rückgabe des Anteilscheins erbracht, oder bestehen keine
-Anteilscheine, so bleiben die ausgerichteten Kapitalgewinne. und Kapitaleinzahlungen von der Steuer ausgenommen, wenn sie in der Abrechnung für den Anteilsinhaber gesondert ausgewiesen werden.
+Anteilscheine ohne Coupons ausgegeben worden, wird die
+Leistung gegen Rückgabe des Anteilscheins erbracht oder bestehen
+keine Anteilscheine, so bleiben die ausgerichteten Kapitalgewinne,
+Kapitalauszahlungen und Erträge aus direktem Grundbesitz von der
+Steuer ausgenommen, wenn sie in der Abrechnung für den Anteilsinhaber gesondert ausgewiesen werden.
 Art. 29
+
 2. Verlegung von
 Verlusten und
 Kosten
 
-Die in einem Anlagefonds eingetretenen Verluste sowie die mit Kapitalgewinnen zusammenhängenden Kosten (Gewinnungskosten, Ausschüttungskommissionen usw.) sind zulasten der erzielten Kapitalgewinne und des Kapitals zu verbuchen.
+30
+31
+
+14
+
+Die in einer kollektiven Kapitalanlage eingetretenen Verluste sowie die
+mit Kapitalgewinnen zusammenhängenden Kosten (Gewinnungskosten, Ausschüttungskommissionen usw.) sind zulasten der erzielten
+Kapitalgewinne und des Kapitals zu verbuchen.
+
+Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+Verrechnungssteuer-VV
+
+642.211
+
 Art. 30
+1 …33
+3.Fondsleitung
+und Depotbank32
+2 Wo von Fondsleitung oder Depotbank die Rede ist, gelten die Vor-
 
-1 Wo in dieser Verordnung von Anlagefonds die Rede ist, gelten ihre
-3. Vermögen
-ähnlicher Art;
-Fondsleitung und Vorschriften sinngemäss auch für Vermögen ähnlicher Art.
-Depotbank
-
-2 Wo von Fondsleitung oder Depotbank die Rede ist, gelten die Vorschriften sinngemäss für alle Personen, welche diese Funktionen ausüben.
-
+schriften sinngemäss für alle Personen, welche diese Funktionen ausüben.
 Art. 31
 II. Anmeldung
 als Steuerpflichtiger
 
 1 Der nach Artikel 10 Absatz 2 des Gesetzes steuerpflichtige Inländer
 
-hat sich, bevor mit der Ausgabe von Anteilen begonnen wird, unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden; die
-Anmeldung kann mit derjenigen für die Stempelabgabe auf Anteilen an
-Anlagefonds verbunden werden.
+hat sich, bevor mit der Ausgabe von Anteilen begonnen wird, unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden.34
 2 In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz
 
 der Fondsleitung und der Depotbank sowie, wenn sich Fondsleitung
 und Depotbank im Ausland befinden, des Inländers, der sich mit ihnen
 zur Ausgabe der Anteilscheine verbunden hat, und aller inländischen
 Zahlstellen (Art. 10 Abs. 2 des Gesetzes); der Name des Anlagefonds;
-14
+das Datum, von dem an Anteile ausgegeben werden; das Rechnungsjahr und die Dauer des Anlagefonds.35
+2bis Mit der Anmeldung sind folgende Dokumente einzureichen:
 
-Verrechnungssteuer-VV
+a.
 
-642.211
+der Kollektivanlagevertrag des vertraglichen Anlagefonds;
 
-das Datum, von dem an Anteile ausgegeben werden; das Rechnungsjahr und die Dauer des Anlagefonds. Mit der Anmeldung sind das
-Fondsreglement und der Emissionsprospekt einzureichen.
+b.
+
+die Statuten und das Anlagereglement der Investmentgesellschaft mit variablem Kapital (SICAV);
+
+c.
+
+der Gesellschaftsvertrag der Kommanditgesellschaft für kollektive Kapitalanlagen;
+
+d.
+
+die Statuten und das Anlagereglement der Investmentgesellschaft mit festem Kapital (SICAF).36
+
 3 Nach Aufnahme der Geschäftstätigkeit eintretende Änderungen an
 
-den gemäss Absatz 2 zu meldenden Tatsachen und einzureichenden
-Belegen, insbesondere die Errichtung neuer Zahlstellen und die Änderung des Fondsreglements, sind unaufgefordert der Eidgenössischen
-Steuerverwaltung zu melden.
-4 Werden die Anteile von einem Ausländer in Verbindung mit einem
+den Angaben und Dokumenten nach den Absätzen 2 und 2bis, insbesondere die Errichtung neuer Zahlstellen, sind unaufgefordert der
+Eidgenössischen Steuerverwaltung zu melden.37
 
-Inländer ausgegeben, so ist der Inländer verpflichtet, die Bücher des
-Anlagefonds samt den Belegen der Eidgenössischen Steuerverwaltung
-auf Verlangen vorzulegen.
-Art. 32
-III. Steuerabrechnung
-1. Im allgemeinen
+32
+33
+34
+35
+36
+37
 
-1 Der nach Artikel 10 Absatz 2 des Gesetzes Steuerpflichtige hat die
-
-Steuer auf Grund der Abrechnung nach amtlichem Formular innert 30
-Tagen nach Fälligkeit des Ertrages (Coupontermin) unaufgefordert der
-Eidgenössischen Steuerverwaltung zu entrichten.
-2 Innert
-
-sechs Monaten nach Ablauf des Rechnungsjahres hat der
-Steuerpflichtige unaufgefordert der Eidgenössischen Steuerverwaltung
-den Rechenschaftsbericht mit der Jahresrechnung des Anlagefonds
-einzureichen. Wird ein Rechenschaftsbericht nicht erstellt, oder fehlen
-darin die nachfolgend genannten Angaben, so sind einzureichen: eine
-unterzeichnete Abschrift der Jahresrechnung, bestehend aus einer Vermögensrechnung und einer Ertragsrechnung, mit Angaben über die
-Verwendung des Reinertrages und über die ausgerichteten Kapitalgewinne und Kapitaleinzahlungen; eine unterzeichnete Aufstellung über
-die im Rechnungsjahr neu ausgegebenen und die zurückgenommenen
-Anteile und über ihren Schlussbestand.
-
-3 In der gemäss Absatz 2 einzureichenden Jahresrechnung ist anzuge-
-
-ben, welcher Betrag der ausgewiesenen Kapitalgewinne in den zum
-Anlagefonds gehörenden Gesellschaften erzielt worden ist.
-4 Liegt der Rechenschaftsbericht oder die Jahresrechnung innert sechs
-
-Monaten nach Ablauf des Rechnungsjahres noch nicht vor, so hat der
-Steuerpflichtige der Eidgenössischen Steuerverwaltung vor Ablauf des
-siebenten Monats den Grund der Verzögerung und den mutmasslichen
-Zeitpunkt der Berichterstattung oder Rechnungsablage mitzuteilen.
-Art. 33
-1 Wird ein Anlagefonds aufgelöst, so hat das der Steuerpflichtige, bevor
-2. Liquidation;
-Sitzverlegung ins
-er mit einer Liquidationshandlung beginnt, der Eidgenössischen SteuAusland
-
-erverwaltung mitzuteilen.
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
 
 15
 
 642.211
 
 Steuern
+
+4 Werden die Anteile von einem Ausländer in Verbindung mit einem
+
+Inländer ausgegeben, so ist der Inländer verpflichtet, die Bücher der
+kollektiven Kapitalanlage samt den Belegen der Eidgenössischen
+Steuerverwaltung auf Verlangen vorzulegen.
+Art. 32
+III. Steuerabrechnung
+1. Im
+allgemeinen
+
+1 Der nach Artikel 10 Absatz 2 des Gesetzes Steuerpflichtige hat die
+
+Steuer auf Grund der Abrechnung nach amtlichem Formular innert
+30 Tagen nach Fälligkeit des Ertrages (Coupontermin) unaufgefordert
+der Eidgenössischen Steuerverwaltung zu entrichten.
+2 Innert
+
+sechs Monaten nach Ablauf des Rechnungsjahres hat der
+Steuerpflichtige unaufgefordert der Eidgenössischen Steuerverwaltung
+den Jahresbericht und die Jahresrechnung gemäss Kollektivanlagengesetz vom 23. Juni 200638 (KAG) einzureichen.39
+
+3 In der gemäss Absatz 2 einzureichenden Jahresrechnung ist anzuge-
+
+ben, welcher Betrag der ausgewiesenen Kapitalgewinne in der zur
+kollektiven Kapitalanlage gehörenden Gesellschaften erzielt worden
+ist.
+4 Liegen der Jahresbericht und die Jahresrechnung innert sechs Mona-
+
+ten nach Ablauf des Rechnungsjahres noch nicht vor, so hat der Steuerpflichtige der Eidgenössischen Steuerverwaltung vor Ablauf des
+siebenten Monats den Grund der Verzögerung und den mutmasslichen
+Zeitpunkt der Erstellung des Jahresberichts und der Jahresrechnung
+mitzuteilen.40
+Art. 33
+1 Wird eine kollektive Kapitalanlage aufgelöst, so hat das der Steuer2. Liquidation;
+Sitzverlegung ins
+pflichtige, bevor er mit einer Liquidationshandlung beginnt, der EidAusland
+
+genössischen Steuerverwaltung mitzuteilen.
 
 2 Auf den Zeitpunkt der Auflösung ist der Handel der Anteilscheine an
 
@@ -909,56 +1030,105 @@ die Eidgenössische Steuerverwaltung zugestimmt hat.
 seiner Stelle nicht gemäss Artikel 10 Absatz 2 des Gesetzes ein anderer
 Inländer in die Steuerpflicht ein, so hat er sein Vorhaben unverzüglich
 der Eidgenössischen Steuerverwaltung mitzuteilen.
-Art. 34
-IV. Nichterhebung der Steuer
-gegen Bankenerklärung
-1. Voraussetzungen
 
-1 Macht der Steuerpflichtige glaubhaft, dass der steuerbare Ertrag von
-
-Anteilen an einem Anlagefonds voraussichtlich dauernd zu mindestens
-80 Prozent ausländischen Quellen entstammen wird, so kann ihn die
-Eidgenössische Steuerverwaltung auf sein Gesuch hin ermächtigen, die
-Steuer insoweit nicht zu entrichten, als der Ertrag gegen Bankenerklärung (Affidavit) zugunsten eines Ausländers ausbezahlt, überwiesen oder gutgeschrieben wird.
-2 Die Ermächtigung wird erteilt, wenn der Steuerpflichtige für eine zu-
-
-verlässige Überprüfung der Jahresrechnung und der ihm abgegebenen
-Bankenerklärungen Gewähr bietet; sie kann auf die Erklärungen bestimmter Banken beschränkt werden.
-3 Die Eidgenössische Steuerverwaltung hat die Ermächtigung zu wi-
-
-derrufen, wenn die Gewähr für ihren zuverlässigen Gebrauch oder für
-die Überprüfung nicht mehr besteht.
-Art. 35
-2. Befristung
-
-1 Nach Ablauf von drei Jahren seit dem Ende des Kalenderjahres, in
-
-dem der steuerbare Ertrag fällig geworden ist, darf er, auch wenn im übrigen die Voraussetzungen erfüllt wären, nicht mehr gegen Bankenerklärung steuerfrei ausgeschüttet werden.
-2 Die Zahlstellen haften solidarisch mit dem Steuerpflichtigen für die
-
-Bezahlung der gemäss Absatz 1 zu Unrecht nicht entrichteten Steuer.
-Art. 36
-3. Bankenerklärung
-a. Ausstellung
-
-1 Eine Bankenerklärung darf nur durch eine Bank im Sinne von Artikel
-
-2a Buchstabe a der Verordnung vom 17. Mai 197219 über die Banken
-und Sparkassen ausgestellt werden.20
-2 Die Bank hat in der Erklärung schriftlich zu bestätigen, dass
-
-19
-20
+38
+39
+40
 
 16
 
-SR 952.02
-Fassung gemäss Ziff. II 2 der V vom 23. Aug. 1989. in Kraft seit 1. Jan. 1990 (AS 1989
-1772).
+SR 951.31
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
 
 642.211
 
 Verrechnungssteuer-VV
+
+Art. 34
+IV. Nichterhebung der Steuer
+gegen Domizilerklärung41
+1. Voraussetzungen
+
+1 Macht der Steuerpflichtige glaubhaft, dass der steuerbare Ertrag von
+
+Anteilen an einer kollektiven Kapitalanlage voraussichtlich dauernd zu
+mindestens 80 Prozent ausländischen Quellen entstammen wird, so
+kann ihn die Eidgenössische Steuerverwaltung auf sein Gesuch hin
+ermächtigen, die Steuer insoweit nicht zu entrichten, als der Ertrag
+gegen Domizilerklärung (Affidavit) zugunsten eines Ausländers
+ausbezahlt, überwiesen oder gutgeschrieben wird.
+2 Die Ermächtigung wird erteilt, wenn der Steuerpflichtige für eine
+
+zuverlässige Überprüfung der Jahresrechnung und der ihm abgegebenen Domizilerklärungen Gewähr bietet; sie kann auf die Erklärung
+bestimmter Institute beschränkt werden.42
+3 Die
+
+Eidgenössische Steuerverwaltung hat die Ermächtigung zu
+widerrufen, wenn die Gewähr für ihren zuverlässigen Gebrauch oder
+für die Überprüfung nicht mehr besteht.
+Art. 35
+
+2. Befristung
+
+1 Nach Ablauf von drei Jahren seit dem Ende des Kalenderjahres, in
+
+dem der steuerbare Ertrag fällig geworden ist, darf er, auch wenn im
+übrigen die Voraussetzungen erfüllt wären, nicht mehr gegen Domizilerklärung steuerfrei ausgeschüttet werden.
+2 Die Zahlstellen haften solidarisch mit dem Steuerpflichtigen für die
+
+Bezahlung der gemäss Absatz 1 zu Unrecht nicht entrichteten Steuer.
+Art. 36
+3. Domizilerklärung
+a. Ausstellung
+
+41
+42
+43
+44
+
+1 Eine Domizilerklärung darf nur durch folgende Institute ausgestellt
+
+werden:
+a.
+
+Banken im Sinne des Bankengesetzes vom 8. November
+193443;
+
+b.
+
+inländische Fondsleitungen im Sinne des KAG44;
+
+c.
+
+inländische Vermögensverwalter kollektiver Kapitalanlagen im
+Sinne des KAG;
+
+d.
+
+inländische Depotstellen, die einer behördlichen Aufsicht
+unterstellt sind;
+
+Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+SR 952.0
+SR 951.31
+
+17
+
+642.211
+
+Steuern
+
+e.
+
+inländische Effektenhändler nach Artikel 3 Absatz 5 der Börsenverordnung vom 2. Dezember 199645.46
+
+2 Das Institut hat in der Erklärung schriftlich zu bestätigen, dass:47
 
 a.
 
@@ -967,7 +1137,8 @@ zur Nutzung am Anteil besitzt;
 
 b.
 
-der Anteil bei Fälligkeit des steuerbaren Ertrages bei ihr im offenen Depot liegt;
+der Anteil bei Fälligkeit des steuerbaren Ertrages bei ihr im
+offenen Depot liegt;
 
 c.
 
@@ -976,40 +1147,71 @@ der steuerbare Ertrag einem bei ihr für diesen Ausländer geführten Konto gutg
 3 Die
 
 Eidgenössische Steuerverwaltung umschreibt den Kreis der
-Ausländer, zu deren Gunsten eine Bankenerklärung ausgestellt werden
+Ausländer, zu deren Gunsten eine Domizilerklärung ausgestellt werden
 darf.
 
-4 Eine Bank, die den Anteil bei Fälligkeit des steuerbaren Ertrages nicht
+4 Ein Institut, das den Anteil bei Fälligkeit des steuerbaren Ertrages
 
-im eigenen Depot hat, darf eine Bankenerklärung nur gestützt auf die
-entsprechende Erklärung einer andern inländischen Bank (Abs. 1)
-ausstellen.
-5 Die
+nicht im eigenen Depot hat, darf eine Domizilerklärung nur gestützt auf
+die entsprechende Erklärung eines anderen inländischen Instituts
+ausstellen.48
+5 Die Eidgenössische Steuerverwaltung kann auch Domizilerklärungen
 
-Eidgenössische Steuerverwaltung kann ausnahmsweise auch
-Bankenerklärungen einer ausländischen, der behördlichen Aufsicht
-unterstellten Bank zulassen.
-Art. 37
+einer ausländischen Bank oder Depotstelle zulassen, die der behördlichen Aufsicht unterstellt ist.49
+6 Domizilerklärungen in elektronischer Form dürfen nur ausgestellt
 
+werden, wenn die Eidgenössische Steuerverwaltung sie bewilligt hat.50
+Art. 3751
 b. Überprüfung
 
-1 Die Bank, die eine Bankenerklärung abgibt, hat die zu ihrer Über-
+1 Das
 
-prüfung erforderlichen Unterlagen, mit Einschluss der nötigenfalls zu
-beschaffenden Unterlagen der ausländischen Bank (Art. 36 Abs. 5), der
-Eidgenössischen Steuerverwaltung auf Verlangen vorzuweisen.
-2 Weigert sich die Bank, die Unterlagen vorzuweisen, sind ihre Unter-
+Institut, das eine Domizilerklärung abgibt, hat die zu ihrer
+Überprüfung erforderlichen Unterlagen, einschliesslich der nötigenfalls
+zu beschaffenden Unterlagen der ausländischen Bank oder Depotstelle
+(Art. 36 Abs. 5), der Eidgenössischen Steuerverwaltung auf Verlangen
+vorzuweisen.
 
-lagen ungenügend, oder hat sie eine unrichtige Erklärung abgegeben, so
-ist die betreffende Steuer zu entrichten; überdies kann die Eidgenössische Steuerverwaltung der Bank untersagen, Erklärungen auszustellen, und die andern Banken sowie den Steuerpflichtigen davon
-unterrichten, dass künftige Erklärungen dieser Bank unwirksam sind.
-Vorbehalten bleibt die Einleitung des Strafverfahrens.
+2 Weigert sich das Institut, die Unterlagen vorzuweisen, sind seine
+
+Unterlagen ungenügend oder hat es eine unrichtige Erklärung abgegeben, so ist die betreffende Steuer zu entrichten. Die Eidgenössische
+45
+46
+47
+48
+49
+50
+51
+
+18
+
+SR 954.11
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+Verrechnungssteuer-VV
+
+642.211
+
+Steuerverwaltung kann dem Institut untersagen, Erklärungen auszustellen; falls sie dies untersagt, unterrichtet sie die anderen Institute
+sowie den Steuerpflichtigen davon, dass künftige Erklärungen dieses
+Instituts unwirksam sind. Vorbehalten bleibt die Einleitung des Strafverfahrens.
 Art. 38
 4. Abrechnung
 
 1 Steht bei Fälligkeit der Steuer noch nicht fest, in welchem Betrage
 
-steuerbare Erträge ohne Bankenerklärung ausgeschüttet werden, so ist
+steuerbare Erträge ohne Domizilerklärung ausgeschüttet werden, so ist
 die Verrechnungssteuer vorläufig auf Grund einer Schätzung dieses
 Betrages zu entrichten.
 2 Die endgültige Abrechnung über die zu entrichtende Steuer ist sechs
@@ -1017,30 +1219,55 @@ Betrages zu entrichten.
 Monate nach ihrer Fälligkeit zu erstellen.
 3 Werden nach der endgültigen Abrechnung noch steuerbare Erträge
 
-gegen Bankenerklärung ausgeschüttet, so kann die auf diesen Erträgen
+gegen Domizilerklärung ausgeschüttet, so kann die auf diesen Erträgen
 schon entrichtete Verrechnungssteuer in der nächsten Abrechnung
 abgezogen werden.
+Art. 38a52
+V. Meldung statt
+Steuerentrichtung
 
-17
+1 Sind
 
-642.211
+die Anleger einer kollektiven Kapitalanlage ausschliesslich
+steuerbefreite inländische Einrichtungen der beruflichen Vorsorge, der
+gebundenen Vorsorge, Freizügigkeitseinrichtungen oder Sozialversicherungs- oder Ausgleichskassen sowie der Aufsicht des Bundes
+unterstellte Lebensversicherer oder inländische öffentlich-rechtliche
+Lebensversicherer, so kann die Eidgenössische Steuerverwaltung der
+kollektiven Kapitalanlage auf Gesuch hin gestatten, ihre Steuerpflicht
+durch Meldung der steuerbaren Ausschüttung zu erfüllen.
 
-Steuern
+2 Das Meldeverfahren ist in allen Fällen nur zulässig, wenn feststeht,
+
+dass die Leistungsempfänger, auf die die Steuer zu überwälzen wäre,
+nach Gesetz oder Verordnung Anspruch auf Rückerstattung dieser
+Steuer hätten. Das Verfahren richtet sich sinngemäss nach den Artikeln 25 und 26 Absätze 1, 2 und 4.
 
 Dritter Abschnitt: Steuer auf Lotteriegewinnen
 Art. 39
 I. Gegenstand
 der Steuer
 
+52
+
 1 Erzielt ein Los oder Einsatz mehrere Geldtreffer, so ist für die Steu-
 
 erpflicht ihr Gesamtbetrag massgebend.
+
+Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5073).
+
+19
+
+642.211
+
+Steuern
+
 2 Bei auf Teillose entfallenden Treffern ist für die Steuerpflicht der auf
 
 das Los gesamthaft entfallende Treffer massgebend.
 3 Lotterieähnliche Veranstaltungen im Sinne von Artikel 6 Absatz 2 des
 
-Gesetzes sind die durch Artikel 43 der Verordnung vom 27. Mai 192421
+Gesetzes sind die durch Artikel 43 der Verordnung vom 27. Mai 192453
 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
 Wetten den Lotterien gleichgestellten Veranstaltungen, Preisausschreiben und Wettbewerbe.
 Art. 40
@@ -1059,25 +1286,33 @@ des Veranstalters und eines allfälligen Vertreters; die Bezeichnung der
 Veranstaltung; die Zahl der Serien; für jede Serie gesondert die Lotteriesumme, die Zahl der Lose, die Zahl und der Gesamtbetrag der
 Gewinne; die Durchführungsfrist; der Ziehungstermin; die Frist, nach
 deren Ablauf nicht bezogene Gewinne verfallen (Art. 12 des BG vom 8.
-Juni 192322 betreffend die Lotterien und die gewerbsmässigen Wetten).
+Juni 192354 betreffend die Lotterien und die gewerbsmässigen Wetten).
 3 Die für die Bewilligung der Veranstaltung zuständigen kantonalen
 
-Behörden haben die Veranstalter auf die Anmeldepflicht gemäss Absatz 1 hinzuweisen und der Eidgenössischen Steuerverwaltung jeweilen
-ein Doppel ihrer dem Bundesamt für Polizei23 übermittelten Aufstellung über die erteilten Bewilligungen zuzustellen.
+Behörden haben die Veranstalter auf die Anmeldepflicht gemäss
+Absatz 1 hinzuweisen und der Eidgenössischen Steuerverwaltung
+jeweilen ein Doppel ihrer dem Bundesamt für Polizei55 übermittelten
+Aufstellung über die erteilten Bewilligungen zuzustellen.
 Art. 41
-III. Steuerentrichtung; Bescheinigung
-
-21
-22
-23
-
-18
+III. Steuerentrichtung;
+Bescheinigung
 
 1 Die Steuer ist auf dem Gesamtbetrage der für verkaufte Lose oder für
 
 Einsätze gezogenen Geldtreffer von über 50 Franken zu berechnen und
 auf Grund der Abrechnung nach amtlichem Formular innert 30 Tagen
 nach der Ziehung unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
+2 Der Veranstalter hat der Eidgenössischen Steuerverwaltung Mittei-
+
+lung zu machen, wenn er vor dem Verkauf der Lose oder bevor der Verkauf aller Lose abgeschlossen ist, zu einer Ziehung schreiten will. Die
+Eidgenössische Steuerverwaltung setzt hierauf die Zahlungstermine
+fest.
+
+53
+54
+55
+
+20
 
 SR 935.511
 SR 935.51
@@ -1088,19 +1323,16 @@ Verrechnungssteuer-VV
 
 642.211
 
-2 Der Veranstalter hat der Eidgenössischen Steuerverwaltung Mittei-
-
-lung zu machen, wenn er vor dem Verkauf der Lose oder bevor der Verkauf aller Lose abgeschlossen ist, zu einer Ziehung schreiten will. Die
-Eidgenössische Steuerverwaltung setzt hierauf die Zahlungstermine
-fest.
 3 Der Veranstalter oder die Zahlstellen haben die Empfänger der um die
 
 Steuer gekürzten Treffer darauf hinzuweisen, dass sie die Steuer nur auf
 Grund einer Bescheinigung gemäss Artikel 3 Absatz 2 zurückerhalten,
 und ihnen auf Verlangen die Bescheinigung auszustellen.
 Art. 42
-IV. Rückforderung der Steuer
-auf nicht bezogenen Gewinnen
+IV. Rückforderung der
+Steuer auf nicht
+bezogenen
+Gewinnen
 
 1 Ist die Frist, nach deren Ablauf nicht bezogene Gewinne verfallen,
 
@@ -1108,14 +1340,12 @@ verstrichen, so kann der Veranstalter die auf den nicht bezogenen
 Gewinnen nachweisbar entrichtete Steuer bei der Eidgenössischen
 Steuerverwaltung zurückfordern oder, mit ihrer Zustimmung, in seiner
 nächsten Steuerabrechnung abziehen.
-2 Dem
+2 Dem Rückforderungsbegehren oder der Steuerabrechnung ist eine
 
-Rückforderungsbegehren oder der Steuerabrechnung ist eine
 Aufstellung beizulegen, die Auskunft gibt über die Bezeichnung der
 Veranstaltung, das Datum der Ziehung, die Nummer des nicht eingelösten Loses und die Höhe des Treffers vor Abzug der Steuer; gleichzeitig ist unterschriftlich zu bestätigen, dass die zurückerstattete oder
 verrechnete Steuer zugunsten des Zweckes der Lotterie verwendet und
 entsprechend verbucht wird.
-
 3 Die Rückforderung verjährt fünf Jahre nach Ablauf des Kalenderjah-
 
 res, in dem die Steuer entrichtet worden ist.
@@ -1137,20 +1367,20 @@ der Versicherung, so ist sie Gegenstand der Steuer, sofern der Versicherungsnehm
 übersteigt die Leistung des Versicherers allein oder zusammengerechnet mit den auf Grund der gleichen Versicherung schon ausgerichteten
 Beträgen 5 000 Franken, so ist die Leistung mit Einschluss der noch
 nicht versteuerten früheren Leistungen Gegenstand der Steuer.
-3 Wird
+3 Wird eine Versicherung vom inländischen in einen ausländischen
 
-eine Versicherung vom inländischen in einen ausländischen
 Versicherungsbestand übergeführt, oder tritt ein Inländer seine Versicherungsansprüche an einen Ausländer ab (Art. 7 Abs. 2 des Gesetzes),
 so ist die Steuer auf dem Höchstbetrage der Kapitalleistungen zu
-19
+berechnen, die für den Eintritt des versicherten Ereignisses vereinbart
+sind, bei Renten und Pensionen auf dem Betrage ihres Barwertes am
+Tage des vereinbarten Beginns.
+
+21
 
 642.211
 
 Steuern
 
-berechnen, die für den Eintritt des versicherten Ereignisses vereinbart
-sind, bei Renten und Pensionen auf dem Betrage ihres Barwertes am
-Tage des vereinbarten Beginns.
 Art. 44
 2. Gewinnanteile
 
@@ -1167,14 +1397,16 @@ Gesetzes.
 
 Steuer im Zeitpunkt ihrer Ausrichtung.
 Art. 45
-3. Gruppenversicherung u.dgl.;
-Stellenwechsel
-versicherter Arbeitnehmer
+3. Gruppenversicherung
+u.dgl.; Stellenwechsel
+versicherter
+Arbeitnehmer
 
-1 Um unverhältnismässige Umtriebe zu vermeiden, kann die Eidge-
+1 Um
 
-nössische Steuerverwaltung unter den von ihr festzulegenden Bedingungen und Auflagen bei der Gruppenversicherung die Leistungen des
-Gruppenversicherers oder diejenigen des Gruppenversicherungsnehmers von der Steuerpflicht ausnehmen.
+unverhältnismässige Umtriebe zu vermeiden, kann die Eidgenössische Steuerverwaltung unter den von ihr festzulegenden
+Bedingungen und Auflagen bei der Gruppenversicherung die Leistungen des Gruppenversicherers oder diejenigen des Gruppenversicherungsnehmers von der Steuerpflicht ausnehmen.
+
 2 Richtet der Gruppenversicherer seine Leistung unmittelbar an den
 
 Versicherten oder einen Anspruchsberechtigten aus, so hat er in seiner
@@ -1186,56 +1418,59 @@ Buchführungspflicht gemäss Artikel 2. Im Falle von Absatz 2 hat der
 Gruppenversicherungsnehmer der Eidgenössischen Steuerverwaltung
 seine Unterlagen über das Versicherungsverhältnis auf Verlangen vorzuweisen.
 
-4 Die
+4 Die Abgangsentschädigung an den versicherten Arbeitnehmer bei
 
-Abgangsentschädigung an den versicherten Arbeitnehmer bei
 vorzeitiger Auflösung des Dienstverhältnisses bleibt von der Steuer
 ausgenommen, sofern sie von der Versicherungseinrichtung des bisherigen Arbeitgebers unmittelbar und zwecks Einkaufs an diejenige des
 neuen Arbeitgebers überwiesen wird.
-
 5 Auf Einzelversicherungen, die eine Fürsorgeeinrichtung als Versi-
 
-cherungsnehmer abschliesst, findet dieser Artikel sinngemässe Anwendung.
+cherungsnehmer abschliesst, findet dieser Artikel sinngemässe
+Anwendung.
 Art. 46
 II. Anmeldung
 als Steuerpflichtiger
 
-20
+22
 
 1 Wer im Inlande Lebens-, Renten- oder Pensionsversicherungen über-
 
 nimmt, hat sich, bevor er mit seinem Vorhaben beginnt, unaufgefordert
+bei der Eidgenössischen Steuerverwaltung anzumelden; die Anmeldung kann mit derjenigen für die Stempelabgabe auf Quittungen für
+Versicherungsprämien verbunden werden.
 
 Verrechnungssteuer-VV
 
 642.211
 
-bei der Eidgenössischen Steuerverwaltung anzumelden; die Anmeldung kann mit derjenigen für die Stempelabgabe auf Quittungen für
-Versicherungsprämien verbunden werden.
-2 Die konzessionierten Versicherungsunternehmen haben in der An-
+2 Die
 
-meldung anzugeben: den Namen (die Firma) und den Sitz des Unternehmens; die Versicherungszweige und das Datum der Geschäftsaufnahme.
-3 Auf die Anstalten, Kassen und sonstigen Einrichtungen, die der Al-
+konzessionierten Versicherungsunternehmen haben in der
+Anmeldung anzugeben: den Namen (die Firma) und den Sitz des Unternehmens; die Versicherungszweige und das Datum der Geschäftsaufnahme.
 
-ters-, Invaliditäts- oder Hinterlassenenversicherung oder -fürsorge
+3 Auf
+
+die Anstalten, Kassen und sonstigen Einrichtungen, die der
+Alters-, Invaliditäts- oder Hinterlassenenversicherung oder -fürsorge
 dienen, sowie auf Arbeitgeber und Berufsverbände, die Versicherungsoder Fürsorgeeinrichtungen unterhalten, findet Absatz 2 sinngemässe
 Anwendung; sie haben mit der Anmeldung die Statuten, Reglemente
 und alle sonstigen für die Überprüfung der Steuerpflicht erforderlichen
 Belege einzureichen und gegebenenfalls den Gruppenversicherer zu
 nennen.
+
 4 Nach Aufnahme der Geschäftstätigkeit eintretende Änderungen an
 
-den gemäss den Absätzen 2 und 3 zu meldenden Tatsachen und einzureichenden Belegen, insbesondere neue Gruppenversicherer, sind unaufgefordert der Eidgenössischen Steuerverwaltung zu melden.
+den gemäss den Absätzen 2 und 3 zu meldenden Tatsachen und einzureichenden Belegen, insbesondere neue Gruppenversicherer, sind
+unaufgefordert der Eidgenössischen Steuerverwaltung zu melden.
 Art. 47
 III. Meldung statt 1 Der Versicherer hat die Meldungen gemäss Artikel 19 des Gesetzes
-Steuerentauf den vorgeschriebenen Formularen und unaufgefordert zu erstatten.
-richtung
+Steuerauf den vorgeschriebenen Formularen und unaufgefordert zu erstatten.
+entrichtung
 1. Meldung
-2
+2 Die Eidgenössische Steuerverwaltung kann unter den von ihr festzu-
 
-Die Eidgenössische Steuerverwaltung kann unter den von ihr festzulegenden Bedingungen und Auflagen nicht unterschriebene Meldungen
+legenden Bedingungen und Auflagen nicht unterschriebene Meldungen
 zulassen.
-
 3 Sind auf Grund eines Versicherungsverhältnisses nacheinander meh-
 
 rere Kapitalleistungen zu erbringen, so ist in der Meldung über die erste
@@ -1246,24 +1481,27 @@ dem Barwert zu melden; die Berechnungsgrundlagen des Barwertes
 und die Fälligkeit der letzten Rentenzahlung sind anzugeben.
 5 Bei Leibrenten und Pensionen sind in der Meldung der ersten Rente
 
-der Beginn des Rentenlaufs, der Betrag der Jahresrente und die Fälligkeitsdaten der künftigen Renten anzugeben; eine neue Meldung ist jeweils nur zu erstatten, wenn der Rentenbetrag erhöht wird oder der
+der Beginn des Rentenlaufs, der Betrag der Jahresrente und die Fälligkeitsdaten der künftigen Renten anzugeben; eine neue Meldung ist
+jeweils nur zu erstatten, wenn der Rentenbetrag erhöht wird oder der
 Anspruchsberechtigte wechselt.
 Art. 48
-2. Einspruch gegen die Meldung
+2. Einspruch
+gegen die
+Meldung
 
 1 Gegen die Meldung einer Rente aus Haftpflichtversicherung kann nur
 
 der geschädigte Dritte Einspruch erheben, es sei denn, die Versicherungsleistung werde mit seiner Einwilligung dem Versicherungsnehmer ausgerichtet.
-21
+2 Weist der Inhaber einer Police, nach deren Bestimmungen der Ver-
+
+sicherer an den Inhaber leisten darf, weder sich noch einen Dritten mit
+Namen und Adresse als Versicherungsnehmer oder Anspruchsberech23
 
 642.211
 
 Steuern
 
-2 Weist der Inhaber einer Police, nach deren Bestimmungen der Ver-
-
-sicherer an den Inhaber leisten darf, weder sich noch einen Dritten mit
-Namen und Adresse als Versicherungsnehmer oder Anspruchsberechtigten aus, oder gibt der Beauftragte oder Willensvollstrecker des Versicherungsnehmers oder Versicherten dem Versicherer den Namen und
+tigten aus, oder gibt der Beauftragte oder Willensvollstrecker des Versicherungsnehmers oder Versicherten dem Versicherer den Namen und
 die Adresse des Anspruchsberechtigten nicht bekannt, so steht diese
 Unterlassung dem Einspruch gegen die Meldung gleich.
 Art. 49
@@ -1284,7 +1522,11 @@ Steuerabzug
 Grund einer Bescheinigung gemäss Artikel 3 Absatz 2 zurückerhält,
 und ihm auf Verlangen die Bescheinigung auf vorgeschriebenem Formular auszustellen.
 
-2 Für die Steuer auf Leibrenten und Pensionen ist eine das ganze Kalenderjahr umfassende Bescheinigung auszustellen.
+2 Für
+
+die Steuer auf Leibrenten und Pensionen ist eine das ganze
+Kalenderjahr umfassende Bescheinigung auszustellen.
+
 3 Wird die Versicherungsleistung anteilmässig mehreren Anspruchs-
 
 berechtigten ausgerichtet, so kann jeder für seinen Teil eine besondere
@@ -1296,7 +1538,8 @@ Erster Abschnitt: Anspruchsberechtigung
 Art. 51
 I. Berechtigte
 1. Aufenthalter;
-beschränkt Steuerpflichtige
+beschränkt
+Steuerpflichtige
 
 1 Wer infolge blossen Aufenthalts nach der kantonalen Steuergesetz-
 
@@ -1307,15 +1550,15 @@ nicht unbeschränkt steuerpflichtig ist, jedoch kraft gesetzlicher Vorschrift de
 der Verrechnungssteuer unterliegen, oder auf dem Vermögen, woraus
 solche Einkünfte fliessen, Einkommens- oder Vermögenssteuern zu
 entrichten verpflichtet ist, hat bis zum Betrag, den diese Steuern
-22
+ausmachen, Anspruch auf Rückerstattung der von den Einkünften
+abgezogenen Verrechnungssteuer, wenn die steuerbare Leistung im
+Zeitraum ihrer Steuerpflicht fällig wurde.
+24
 
 Verrechnungssteuer-VV
 
 642.211
 
-ausmachen, Anspruch auf Rückerstattung der von den Einkünften
-abgezogenen Verrechnungssteuer, wenn die steuerbare Leistung im
-Zeitraum ihrer Steuerpflicht fällig wurde.
 3 Wer nach Absatz 1 oder 2 die Rückerstattung beansprucht, hat den
 
 Antrag bei der Steuerbehörde des Kantons einzureichen, der für die
@@ -1327,13 +1570,14 @@ Ausland
 1 Bundesbedienstete, die bei Fälligkeit der steuerbaren Leistung ihren
 
 Wohnsitz oder Aufenthalt im Ausland hatten und dort auf Grund eines
-Vertrages oder völkerrechtlicher Übung von den direkten Steuern befreit waren, haben Anspruch auf Rückerstattung der von dieser Leistung abgezogenen Verrechnungssteuer.
+Vertrages oder völkerrechtlicher Übung von den direkten Steuern
+befreit waren, haben Anspruch auf Rückerstattung der von dieser Leistung abgezogenen Verrechnungssteuer.
 2 Der Antrag auf Rückerstattung ist auf dem amtlichen Formular der
 
 Eidgenössischen Steuerverwaltung einzureichen.
-3 Der Anspruch wird in bar oder durch Verrechnung mit der vom An-
+3 Der Anspruch wird in bar oder durch Verrechnung mit der vom
 
-tragsteller zu entrichtenden Wehrsteuer24 befriedigt.
+Antragsteller zu entrichtenden Wehrsteuer56 befriedigt.
 Art. 53
 3. Versicherungskassen und
 Fürsorgeeinrichtungen
@@ -1341,7 +1585,8 @@ Fürsorgeeinrichtungen
 1 Anstalten, Kassen und sonstige Einrichtungen, die der Alters-, Inva-
 
 liditäts- oder Hinterlassenenversicherung oder -fürsorge dienen, haben
-Anspruch auf Rückerstattung der Verrechnungssteuer, die von den Erträgen ihrer im eigenen oder im Namen der Einleger unterhaltenen
+Anspruch auf Rückerstattung der Verrechnungssteuer, die von den
+Erträgen ihrer im eigenen oder im Namen der Einleger unterhaltenen
 Anlagen abgezogen wurde.
 2 Der Antrag ist der Eidgenössischen Steuerverwaltung einzureichen;
 
@@ -1353,29 +1598,29 @@ sie entfallenden Bruttoerträge angibt.
 
 gemäss Absatz 1 zurückzufordernden Verrechnungssteuer zu, und es
 darf ihm keine Bescheinigung zur Geltendmachung eines Rückerstattungsanspruchs ausgestellt werden.
-4 Auf die rechtlich nicht verselbständigten Einrichtungen findet Artikel
+4 Auf die rechtlich nicht verselbständigten Einrichtungen findet Arti-
 
-25 des Gesetzes über die Verwirkung des Rückerstattungsanspruchs
+kel 25 des Gesetzes über die Verwirkung des Rückerstattungsanspruchs
 mangels Verbuchung der Einkünfte sinngemässe Anwendung.
 Art. 54
 4. Sparvereine
 und Betriebssparkassen
 
-24
+56
 
 1 Soweit bei einem Sparverein oder einer Betriebssparkasse im Sinne
 
 von Artikel 9 Absatz 2 des Gesetzes die den Einlegern für ein Kalenderjahr zustehenden Bruttoanteile an den verrechnungssteuerbelasteten
+Erträgen 50 Franken nicht übersteigen, steht der Anspruch auf Rückerstattung der auf diese Anteile entfallenden Verrechnungssteuer dem
 
 Heute: direkte Bundessteuer
 
-23
+25
 
 642.211
 
 Steuern
 
-Erträgen 50 Franken nicht übersteigen, steht der Anspruch auf Rückerstattung der auf diese Anteile entfallenden Verrechnungssteuer dem
 Verein oder der Kasse für Rechnung der betreffenden Einleger zu; der
 Antrag ist der Eidgenössischen Steuerverwaltung einzureichen.
 2 Übersteigt der Bruttoanteil 50 Franken, so hat der Verein oder die
@@ -1383,28 +1628,30 @@ Antrag ist der Eidgenössischen Steuerverwaltung einzureichen.
 Kasse den Einleger darauf hinzuweisen, dass er selber die Rückerstattung der auf seinen Anteil entfallenden Verrechnungssteuer zu beantragen hat und sie nur auf Grund einer Bescheinigung gemäss Artikel 3
 Absatz 2 zurückerhält, und ihm auf Verlangen die Bescheinigung
 auszustellen.
-3 Um unverhältnismässige Umtriebe zu vermeiden, kann die Eidge-
+3 Um
 
-nössische Steuerverwaltung unter den von ihr festzulegenden Bedingungen und Auflagen einem Verein oder einer Kasse gestatten, die
-Rückerstattung der Verrechnungssteuer unbekümmert um die Höhe der
-Einlegeranteile zu beantragen.
+unverhältnismässige Umtriebe zu vermeiden, kann die Eidgenössische Steuerverwaltung unter den von ihr festzulegenden
+Bedingungen und Auflagen einem Verein oder einer Kasse gestatten,
+die Rückerstattung der Verrechnungssteuer unbekümmert um die Höhe
+der Einlegeranteile zu beantragen.
 Art. 55
-5. Personenvereinigungen und
-Vermögensmassen ohne
+
+5. Personenvereinigungen
+und Vermögensmassen ohne
 Rechtspersönlichkeit
 
-25
-26
+57
+58
 
-24
+26
 
 Gleich den juristischen Personen haben Anspruch auf Rückerstattung
 der Verrechnungssteuer:
-a.25 Gemeinschaftsunternehmen (Baukonsortien und dgl.) und
-Stockwerkeigentümergemeinschaften (Art. 712a ff. Zivilgesetzbuch26) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die
-ausschliesslich für Zwecke des Gemeinschaftsunternehmens
-bzw. zur Finanzierung der gemeinsamen Kosten und Lasten der
-Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
+a.57 Gemeinschaftsunternehmen (Baukonsortien und dgl.) und
+Stockwerkeigentümergemeinschaften (Art. 712a ff. Zivilgesetzbuch58) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw.
+zur Finanzierung der gemeinsamen Kosten und Lasten der
+Stockwerkeigentümergemeinschaft eingesetzt werden und
+sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
 b.
 
 Personenvereinigungen, die das Recht der Persönlichkeit nicht
@@ -1434,9 +1681,12 @@ II. Besondere
 Verhältnisse
 1. Privatbankiers
 
-1 Die dem Bundesgesetz vom 8. November 193427 über die Banken und
-Sparkassen unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften aus Geschäftsaktiven abgezogen
-wurde, bei der Eidgenössischen Steuerverwaltung einzureichen.
+1 Die dem Bankengesetz vom 8. November 193459 unterstellten Pri-
+
+vatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den
+Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften
+aus Geschäftsaktiven abgezogen wurde, bei der Eidgenössischen
+Steuerverwaltung einzureichen.
 2 Auf die von den Einkünften aus Geschäftsaktiven abgezogene Ver-
 
 rechnungssteuer findet die Vorschrift von Artikel 25 des Gesetzes über
@@ -1482,11 +1732,11 @@ b. Verfahren
 
 pflichtig, so haben die Erben die Rückerstattung der Steuer entweder
 gemeinsam oder durch einen gemeinsamen Vertreter zu beantragen; im
-27
+59
 
 SR 952.0
 
-25
+27
 
 642.211
 
@@ -1497,7 +1747,8 @@ der Erbschaft anzugeben.
 2 Der Antrag ist bei der am Veranlagungsort des Erblassers zuständigen
 
 kantonalen Steuerbehörde einzureichen mit je einem Doppel für jeden
-Kanton, in dem zur Erbengemeinschaft gehörende Erben steuerpflichtig sind. Die Behörde hat die Antragsdoppel mit ihren allfälligen Bemerkungen den für die Erben zuständigen kantonalen Behörden
+Kanton, in dem zur Erbengemeinschaft gehörende Erben steuerpflichtig sind. Die Behörde hat die Antragsdoppel mit ihren allfälligen
+Bemerkungen den für die Erben zuständigen kantonalen Behörden
 zuzuteilen.
 3 Die Kantone können in ihren Vollzugsvorschriften für die Rücker-
 
@@ -1510,41 +1761,39 @@ Rückerstattungsanspruch zusteht, den Antrag bei der für ihn persönlich
 zuständigen Behörde einzureichen.
 Art. 60
 4. Mehrheit von 1 Haben sich nicht mehr als 20 Personen vertragsmässig miteinander
-Anspruchsbeverbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu
-rechtigten
+Anspruchsverbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu
+berechtigten
 (Investmentverwalten (Investment-Klub), so kann ihnen die Eidgenössische SteuKlub,
 Sport-Toto-Klub, erverwaltung unter den von ihr festzulegenden Bedingungen und
-VerAuflagen gestatten, die Rückerstattung der Verrechnungssteuer, die
-sicherungsleivom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen
-stung)
+VersicherungsAuflagen gestatten, die Rückerstattung der Verrechnungssteuer, die
+leistung)
 
+vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen
 Antrag beim Bund geltend zu machen.
+
 2 Haben mehrere Personen durch gemeinsamen Einsatz einen um die
 
-Verrechnungssteuer
-gekürzten
-Lotteriegewinn
-erzielt
-(Sport-Toto-Klub u.dgl.), so ist die Rückerstattung von jedem Teilhaber nach Massgabe seines Anteils am Gewinn zu beantragen; dem
-Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 41 Abs. 3)
-unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers
+Verrechnungssteuer gekürzten Lotteriegewinn erzielt (Sport-TotoKlub u.dgl.), so ist die Rückerstattung von jedem Teilhaber nach
+Massgabe seines Anteils am Gewinn zu beantragen; dem Antrag ist
+eine vom Inhaber der Originalbescheinigung (Art. 41 Abs. 3) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers
 nennt. Sind alle Teilhaber im gleichen Kanton steuerpflichtig, so kann
-ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch
-gemeinsamen Antrag geltend zu machen.
+ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung
+durch gemeinsamen Antrag geltend zu machen.
 3 Waren auf eine um die Verrechnungssteuer gekürzte Versicherungs-
 
-leistung mehrere Personen anspruchsberechtigt, ist aber nur eine Abzugsbescheinigung ausgestellt worden, so kann die Rückerstattung der
-Steuer nur von demjenigen beantragt werden, der die Abzugsbescheinigung vorlegt.
-4 Enthält die Abzugsbescheinigung des Versicherers den Vermerk, dass
+leistung mehrere Personen anspruchsberechtigt, ist aber nur eine
+Abzugsbescheinigung ausgestellt worden, so kann die Rückerstattung
+der Steuer nur von demjenigen beantragt werden, der die Abzugsbescheinigung vorlegt.
 
-der Versicherungsanspruch bei Erbringung der Leistung verpfändet
-
-26
+28
 
 Verrechnungssteuer-VV
 
 642.211
 
+4 Enthält die Abzugsbescheinigung des Versicherers den Vermerk, dass
+
+der Versicherungsanspruch bei Erbringung der Leistung verpfändet
 war, so wird die Verrechnungssteuer dem Anspruchsberechtigten oder
 dem Pfandgläubiger je nur mit Zustimmung des andern zurückerstattet.
 Art. 61
@@ -1570,8 +1819,8 @@ Fälligkeit des Ertrages das Recht zur Nutzung des am Termin gelieferten Wertpap
 
 Zweiter Abschnitt: Rückerstattung durch den Bund
 Art. 63
-I. Eidgenössische 1 Die Eidgenössische Steuerverwaltung erlässt die allgemeinen WeiSteuerversungen und trifft die Einzelverfügungen, die für die Rückerstattung der
-waltung
+I. Eidgenössische 1 Die Eidgenössische Steuerverwaltung erlässt die allgemeinen WeiSteuersungen und trifft die Einzelverfügungen, die für die Rückerstattung der
+verwaltung
 
 Verrechnungssteuer durch den Bund erforderlich sind; sie bestimmt
 Form und Inhalt der Antragsformulare und Fragebogen und bezeichnet
@@ -1592,35 +1841,34 @@ auf dem amtlichen Formular einzureichen.
 
 Regel nur einmal jährlich entgegengenommen; vorbehalten bleiben
 Anträge gemäss den Artikeln 29 Absatz 3 und 32 Absatz 2 des Gesetzes.
-
-27
+29
 
 642.211
 
 Steuern
 
-3 Buchführungspflichtige
+3 Buchführungspflichtige Antragsteller haben ihre Bücher so einzu-
 
-Antragsteller haben ihre Bücher so einzurichten und zu führen, dass sich aus ihnen die für den Rückerstattungsanspruch massgebenden Tatsachen ohne besonderen Aufwand
+richten und zu führen, dass sich aus ihnen die für den Rückerstattungsanspruch massgebenden Tatsachen ohne besonderen Aufwand
 zuverlässig ermitteln und nachweisen lassen; Artikel 2 Absätze 2 und 3
 finden sinngemässe Anwendung.
 Art. 65
-
 III. Abschlagsrückerstattungen
 1. Voraussetzungen und
-Verfahren28
+Verfahren60
 
 1 Macht der Berechtigte glaubhaft, dass sich sein für das ganze Jahr
 
 berechneter Rückerstattungsanspruch auf mindestens 4 000 Franken
 belaufen wird, so gewährt ihm die Eidgenössische Steuerverwaltung
 auf Antrag Abschlagsrückerstattungen.
-2 ...29
+2 …61
 3 Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert
 
 drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen
-Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
-Art. 65a30
+Rückerstattungsantrag einzureichen und in ihm die erhaltenen
+Abschlagsrückerstattungen anzugeben.
+Art. 65a62
 2. Bemessung
 
 1 Die
@@ -1646,15 +1894,15 @@ Dritter Abschnitt: Rückerstattung durch den Kanton
 Art. 66
 I. Behörden
 1. Eidgenössische Steuerverwaltung
-28
-29
+60
+61
+62
+
 30
 
-28
+1 Die Aufsicht des Bundes über die Rückerstattung der Verrechnungs-
 
-1 Die
-
-Aufsicht des Bundes über die Rückerstattung der Verrechnungssteuer durch die Kantone wird von der Eidgenössischen Steuerverwaltung ausgeübt.
+steuer durch die Kantone wird von der Eidgenössischen Steuerverwaltung ausgeübt.
 
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2994).
@@ -1675,9 +1923,9 @@ die Verwendung bestimmter Formulare vorzuschreiben;
 
 b.
 
-bei den Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden in alle massgebenden Unterlagen Einsicht zu nehmen,
-im Einzelfalle Untersuchungsmassnahmen anzuordnen und
-selber von den Untersuchungsbefugnissen eines Verrechnungssteueramtes Gebrauch zu machen;
+bei den Steuerbehörden der Kantone, Bezirke, Kreise und
+Gemeinden in alle massgebenden Unterlagen Einsicht zu nehmen, im Einzelfalle Untersuchungsmassnahmen anzuordnen
+und selber von den Untersuchungsbefugnissen eines Verrechnungssteueramtes Gebrauch zu machen;
 
 c.
 
@@ -1691,20 +1939,20 @@ Verfahrens zu stellen.
 3 Die
 
 Eidgenössische Steuerverwaltung ist zur Beschwerde an das
-Bundesgericht berechtigt.31
+Bundesgericht berechtigt.63
 
 Art. 67
 2. Kantonale
 Behörden
 
-1 Die vom Kanton zu bezeichnende Behörde sorgt für die gleichmässige
+1 Die vom Kanton zu bezeichnende Behörde sorgt für die gleichmäs-
 
-Anwendung der Bundesvorschriften im Gebiet ihres Kantons und übt
-die Aufsicht über die Amtsstellen aus, denen die Rückerstattung der
+sige Anwendung der Bundesvorschriften im Gebiet ihres Kantons und
+übt die Aufsicht über die Amtsstellen aus, denen die Rückerstattung der
 Verrechnungssteuer obliegt.
-2 Die Kantone haben die Formulare, mit denen der Rückerstattungsan-
+2 Die Kantone haben die Formulare, mit denen der Rückerstattungs-
 
-spruch geltend zu machen ist, vor der Ausgabe der Eidgenössischen
+anspruch geltend zu machen ist, vor der Ausgabe der Eidgenössischen
 Steuerverwaltung zur Genehmigung zu unterbreiten.
 3 Über die bewilligten Rückerstattungen ist ein besonderes Register zu
 
@@ -1721,7 +1969,7 @@ Art. 68
 II. Verfahren
 1. Antrag
 
-31
+63
 
 1 Der
 
@@ -1731,7 +1979,7 @@ amtlichen Formular einzureichen.
 Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 
-29
+31
 
 642.211
 
@@ -1749,53 +1997,54 @@ b.
 vom Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).
 
 Art. 69
+2. Rückerstattung ohne
+Antrag
+
 1 Die Kantone mit mehrjähriger Veranlagungsperiode können in ihren
-2. Rückerstattung ohne Antrag
 
 Vollzugsvorschriften anordnen, dass in den Jahren, in denen eine
 kantonale Steuererklärung nicht einzureichen ist, den natürlichen Personen, die nicht gemäss Artikel 31 Absatz 3 des Gesetzes eine Rückerstattung beantragen, die Steuer von Amtes wegen zurückerstattet
 wird.
-
 2 Der ohne Antrag zurückerstattete Betrag darf höchstens 80 Prozent
 
-der auf Grund des letzten Antrages für das vorangegangene Jahr zurückerstatteten Steuer ausmachen, unter Ausschluss der ausserordentliche Einkünfte (Bonus, Gratisaktien, Liquidationsüberschuss, Lotteriegewinn u.dgl.) belastenden Steuer; Beträge unter 50 Franken werden
-nicht ohne Antrag zurückerstattet.
-3 Wer, ohne einen Antrag gestellt zu haben, Verrechnungssteuern zu-
+der auf Grund des letzten Antrages für das vorangegangene Jahr
+zurückerstatteten Steuer ausmachen, unter Ausschluss der ausserordentliche Einkünfte (Bonus, Gratisaktien, Liquidationsüberschuss,
+Lotteriegewinn u.dgl.) belastenden Steuer; Beträge unter 50 Franken
+werden nicht ohne Antrag zurückerstattet.
+3 Wer,
 
-rückerhalten hat, ist verpflichtet, auf Grund besonderer behördlicher
+ohne einen Antrag gestellt zu haben, Verrechnungssteuern
+zurückerhalten hat, ist verpflichtet, auf Grund besonderer behördlicher
 Aufforderung oder vor dem Wegzug aus dem Kanton und sonst auf den
 nächsten Zeitpunkt, an dem nach dem kantonalen Recht eine Steuererklärung abzugeben ist, einen Rückerstattungsantrag einzureichen; der
 Antrag hat alle Angaben zu enthalten, die für die genaue Ermittlung des
 Rückerstattungsanspruchs im Jahre der antraglosen Rückerstattung und
 für den Ausgleich von Mehr- oder Minderbeträgen erforderlich sind.
+
 4 Wer seinen Verpflichtungen nach Absatz 3 nicht nachkommt, hat den
 
 ihm ohne seinen Antrag zurückerstatteten Betrag zurückzuzahlen.
 Vorbehalten bleibt die Einleitung eines Strafverfahrens.
-5 Die Erben treten solidarisch in die Verpflichtungen nach den Ab-
+5 Die Erben treten solidarisch in die Verpflichtungen nach den Absät-
 
-sätzen 3 und 4 ein.
+zen 3 und 4 ein.
 
-Dritter Titel: Schlussbestimmung
-Art. 70
-Inkrafttreten
-
-30
-
-1 Diese Verordnung tritt am 1. Januar 1967 in Kraft.
+32
 
 Verrechnungssteuer-VV
 
 642.211
 
-2 Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössi-
+Dritter Titel: Schlussbestimmung
+Art. 70
+1 Diese Verordnung tritt am 1. Januar 1967 in Kraft.
+2 Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und
 
-schen Finanz- und Zolldepartements Nr. 1 a vom 20. November 194432,
-Nr. 2 vom 30. Juni 194433, Nr. 3 vom 21. Januar 194634 und Nr. 4 b
-vom 19. Dezember 195135 über die Verrechnungssteuer sowie vom 31.
-August 194536 über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
+Zolldepartements Nr. 1 a vom 20. November 194464, Nr. 2 vom 30. Juni 194465, Nr. 3
+vom 21. Januar 194666 und Nr. 4 b vom 19. Dezember 195167 über die Verrechnungssteuer sowie vom 31. August 194568 über die Sicherung der Steueransprüche bei
+Versicherungen aufgehoben.
 
-Schlussbestimmungen der Änderung vom 22. November 200037
+Schlussbestimmungen der Änderung vom 22. November 200069
 1 Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig
 
 werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach
@@ -1804,12 +2053,17 @@ Artikel 4a Absatz 2 des Gesetzes nach dem 31. Dezember 2000 abläuft.
 
 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-32
-33
-34
-35
-36
-37
+Übergangsbestimmung zur Änderung vom 15. Oktober 200870
+Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden
+steuerbaren Leistungen.
+
+64
+65
+66
+67
+68
+69
+70
 
 [BS 6 338]
 [BS 6 341]
@@ -1817,11 +2071,12 @@ neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 [AS 1951 1274]
 [BS 6 348]
 AS 2000 2994
+AS 2008 5073
 
-31
+33
 
 642.211
 
-32
+34
 
 Steuern
