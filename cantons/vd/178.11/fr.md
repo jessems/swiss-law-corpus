@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "178.11"
 title: "LOI sur le notariat"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d2059390-6e38-435e-81da-faec07057789/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/458c50f0-b504-446d-8295-336b4aba1da3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18692"
 format: "portal-html"
 ---
@@ -91,7 +91,7 @@ décrète
 
 ###### Art. 10 Représentation des parties[^4]
 
-<sup>1</sup> Le notaire représente ses clients sans procuration auprès des conservateurs du registre foncier, du préposé au registre du commerce, des justices de paix, des autorités administratives, notamment fiscales, ainsi que des tribunaux en matière non contentieuse et de la Cour de droit administratif et public.
+<sup>1</sup> Le notaire représente ses clients sans procuration auprès des conservateurs du registre foncier, du préposé au registre du commerce, des justices de paix, des autorités administratives, notamment fiscales, ainsi que des tribunaux en matière non contentieuse et du Tribunal cantonal.
 
 <sup>2</sup> La justification des pouvoirs conférés aux notaires est régie par la loi de procédure applicable.
 
