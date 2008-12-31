@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG)"
 short: "LFMG"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20081212-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.51
 
 (LFMG)
-du 13 décembre 1996 (Etat le 12 décembre 2008)
+du 13 décembre 1996 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 41, al. 2 et 3, et 64bis de la constitution1,
@@ -704,16 +704,19 @@ soupçons d’actes illicites, les dispositions plus rigoureuses du droit de pro
 sont réservées.
 2 Pour leurs contrôles, ils peuvent faire appel en cas de besoin aux organes de police
 
-des cantons et des communes, aux organes d’enquête de l’administration des douanes ainsi qu’à la police fédérale.
-
+des cantons et des communes, aux organes d’enquête de l’administration fédérale
+des douanes ainsi qu’au Service d’analyse et de prévention.26
 24
 25
+26
 
 10
 
 Nouvelle teneur selon l’art. 17 ch. 1 de la loi du 22 mai 2002 sur les embargos, en vigueur
 depuis le 1er janv. 2003 (RS 946.231).
 RS 946.231
+Nouvelle teneur selon le ch. I 6 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
+légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 Matériel de guerre - LF
 
@@ -738,10 +741,10 @@ dure. Les contrôles à la frontière incombent aux organes des douanes.
 2 Le Conseil fédéral statue sur les demandes dont la portée sur le plan de la politique
 
 extérieure ou de la politique de sécurité est considérable. Par ailleurs, la procédure
-est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative26.27
+est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative27.28
 3 La procédure applicable aux recours déposés contre les décisions prises en vertu de
 
-la présente loi est régie par les dispositions générales du droit de procédure administrative fédérale.28
+la présente loi est régie par les dispositions générales du droit de procédure administrative fédérale.29
 Art. 30
 
 Office central
@@ -750,8 +753,9 @@ Office central
 
 relatives au matériel de guerre.
 2 L’office central participe à l’exécution de la présente loi ainsi qu’à la prévention
-des infractions et mène les enquêtes de police. Il a le droit de traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, dans la
-mesure et aussi longtemps que ses tâches l’exigent.
+des infractions et dénonce les infractions aux dispositions de la présente loi aux
+autorités compétentes en matière de poursuite pénale. Il a le droit de traiter des
+données personnelles, y compris des données sensibles et des profils de la personnalité, dans la mesure et aussi longtemps que ses tâches l’exigent. 30
 
 Art. 31
 
@@ -759,17 +763,13 @@ Emoluments
 
 Les autorisations prévues par la présente loi sont sujettes à émoluments. Le Conseil
 fédéral en fixe les montants.
-Art. 32
 
-Information du Parlement
-
-Le Conseil fédéral renseigne les Commissions de gestion des Chambres fédérales
-sur le détail des exportations de matériel de guerre.
-
-26
 27
-
 28
+
+29
+
+30
 
 RS 172.021
 Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 22 juin 2001 relative
@@ -779,12 +779,21 @@ FF 2000 3151).
 Nouvelle teneur selon le ch. I 2 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
 biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+Nouvelle teneur selon le ch. I 6 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
+légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 11
 
 514.51
 
 Equipement
+
+Art. 32
+
+Information du Parlement
+
+Le Conseil fédéral renseigne les Commissions de gestion des Chambres fédérales
+sur le détail des exportations de matériel de guerre.
 
 Chapitre 6
 
@@ -813,7 +822,7 @@ dans une demande, donne des indications fausses ou incomplètes alors
 qu’elles sont essentielles pour l’octroi d’une autorisation, ou utilise une telle
 demande faite par un tiers;
 
-c.29 ne déclare pas ou déclare de manière inexacte du matériel de guerre qui est
+c.31 ne déclare pas ou déclare de manière inexacte du matériel de guerre qui est
 importé, exporté ou en transit;
 d.
 
@@ -841,17 +850,8 @@ plus ou une amende de 100 000 francs au plus.
 4 En cas d’importation ou de transit non autorisés, l’infraction commise à l’étranger
 
 est également punissable.
-Art. 34
 
-Infractions à l’interdiction des armes nucléaires, biologiques
-et chimiques
-
-1 Sera punie de la réclusion pour dix ans au plus ou de l’emprisonnement toute per-
-
-sonne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions
-prévues à l’art. 7, al. 2:
-
-29
+31
 
 12
 
@@ -860,8 +860,17 @@ vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Matériel de guerre - LF
 
+Art. 34
+
 514.51
 
+Infractions à l’interdiction des armes nucléaires, biologiques
+et chimiques
+
+1 Sera punie de la réclusion pour dix ans au plus ou de l’emprisonnement toute per-
+
+sonne qui, intentionnellement et sans qu’elle puisse invoquer l’une des exceptions
+prévues à l’art. 7, al. 2:
 a.
 
 développe, fabrique, procure à titre d’intermédiaire, acquiert, remet à quiconque, importe, exporte, fait transiter, entrepose des armes nucléaires, biologiques ou chimiques (armes ABC) ou en dispose d’une autre manière,
@@ -930,7 +939,12 @@ a.
 refuse de fournir les renseignements, les documents ou l’accès aux locaux
 commerciaux prévus par les art. 27 et 28, al. 1, ou donne à ce sujet de fausses indications;
 
+13
+
+514.51
 b.
+
+Equipement
 
 contrevient d’une autre manière à la présente loi, à l’une de ses dispositions
 d’exécution dont la violation est déclarée punissable, ou à une décision se
@@ -938,13 +952,6 @@ référant aux dispositions pénales du présent art., sans que son comportement
 soit punissable en vertu d’une autre disposition.
 
 2 La tentative et la complicité sont punissables.
-
-13
-
-514.51
-
-Equipement
-
 3 Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
 4 La poursuite pénale se prescrit par cinq ans. Ce délai peut être prolongé au maxi-
 
@@ -953,9 +960,9 @@ Art. 37
 
 Infractions dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif30 est
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif32 est
 applicable aux infractions commises dans les entreprises.
-Art. 3831
+Art. 3833
 
 Confiscation de matériel de guerre
 
@@ -963,14 +970,14 @@ Indépendamment du fait qu’une personne est punissable ou non, le juge ordonne
 confiscation du matériel de guerre concerné s’il n’y a pas de garantie qu’il sera utilisé à l’avenir d’une manière conforme au droit. Le matériel de guerre confisqué
 ainsi que le produit éventuel de sa vente sont dévolus à la Confédération, sous
 réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées32.
-Art. 3933
+patrimoniales confisquées34.
+Art. 3935
 
 Confiscation de valeurs patrimoniales
 
 Les valeurs patrimoniales confisquées et les créances compensatoires sont dévolues
 à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004
-sur le partage des valeurs patrimoniales confisquées34.
+sur le partage des valeurs patrimoniales confisquées36.
 Art. 40
 
 Juridiction; obligation de dénoncer
@@ -985,11 +992,11 @@ organes des douanes sont tenus de dénoncer au Ministère public de la Confédé
 les infractions à la présente loi qu’ils ont découvertes ou dont ils ont eu connaissance
 dans l’exercice de leurs fonctions.
 
-30
-31
 32
 33
 34
+35
+36
 
 14
 
@@ -1090,18 +1097,18 @@ Art. 43
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 ...35
+2 ...37
 
 Art. 44
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 30 juin 197236 sur le matériel de guerre est abrogée.
+La loi fédérale du 30 juin 197238 sur le matériel de guerre est abrogée.
 Art. 45
 
 Modification du droit en vigueur
 
-La loi fédérale du 25 mars 1977 sur les substances explosibles37 est modifiée comme
+La loi fédérale du 25 mars 1977 sur les substances explosibles39 est modifiée comme
 suit:
 Art. 9, al. 1
 ...
@@ -1111,17 +1118,17 @@ Art. 46
 
 Dispositions transitoires
 
-1 ...38
+1 ...40
 2 Les contrats relatifs au transfert de biens immatériels, y compris le know-how, ou à
 
 la concession de droits y afférents, qui ont été conclus avant l’entrée en vigueur de la
 présente loi, ne requièrent pas d’autorisation prévue par cette dernière.
 
-35
-
-36
 37
+
 38
+39
+40
 
 16
 
@@ -1149,9 +1156,9 @@ sur les armes.
 3 Le Conseil fédéral règle le commerce de poudre à tirer pour un usage civil, jusqu’à
 
 l’entrée en vigueur de dispositions légales à cet effet.
-Date de l’entrée en vigueur: 1er avril 199839
+Date de l’entrée en vigueur: 1er avril 199841
 
-39
+41
 
 ACF du 25 fév. 1998 (RO 1998 806)
 
