@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129890/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les publications officielles (OPO)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 13, 20 et 29 de la loi du 18 janvier 1993 sur les publications officielles [RSB 103.1] (LPO),
+vu les articles 13, 20 et 29 de la loi du 18 janvier 1993 sur les publications officielles (LPO) [RSB 103.1],
 sur proposition de la Chancellerie d'Etat,
 arrête:
 1. Recueil officiel des lois bernoises (ROB)
@@ -137,15 +137,13 @@ Refus de publications illicites
 voies de droit.
 Art. 15
 Voies de droit
-1 La décision de l'éditeur ou de l'éditrice peut être attaquée par un recours administratif auprès de la
+1 La décision de l'éditeur ou de l'éditrice peut être attaquée par un recours [Teneur du 29. 10. 2008] auprès
 
-Chancellerie d'Etat.
-2 La décision sur recours de la Chancellerie d'Etat peut être attaquée par un recours administratif auprès
+de la Chancellerie d'Etat.
+2 ... [Abrogé le 29. 10. 2008]
+3 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-du Conseil-exécutif. Celui-ci statue en dernier ressort.
-3 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont
-
-applicables.
+(LPJA) [RSB 155.21] sont applicables. [Teneur du 29. 10. 2008]
 3. Recueil systématique des lois bernoises (RSB)
 Art. 16
 Mise à jour
@@ -186,7 +184,6 @@ le chancelier: Nuspliger
 Appendice
 23.6.1993 O
 BL 1993/464; en vigueur dès le 1. 1. 1994
-
 Modifications
 25.10.1995 O
 ROB 95–105 (II.); O sur les soumissions; en vigueur dès le 1. 1. 1996
@@ -194,3 +191,6 @@ ROB 95–105 (II.); O sur les soumissions; en vigueur dès le 1. 1. 1996
 ROB 02–19; en vigueur dès le 1. 5. 2002
 18.10.2006 O
 ROB 06–107; en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
