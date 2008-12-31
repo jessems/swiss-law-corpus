@@ -1,17 +1,17 @@
 ---
 jurisdiction: "FR"
 number: "341.2.16"
-title: "Beschluss zur Festsetzung des Preises pro Hafttag im Zentralgefängnis und in den Bezirksgefängnissen"
+title: "Verordnung zur Festsetzung des Preises pro Hafttag in den Gefängnissen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18407/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4305"
 format: "pdf"
 ---
 
 341.2.16
-Arrêté
-du 11 décembre 2001
+Ordonnance
+du 27 janvier 2009
 
 fixant le prix facturé pour une journée de détention dans
 les prisons
@@ -19,34 +19,35 @@ les prisons
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 130 de la loi du 22 novembre 1949 d’organisation judiciaire ;
 Considérant :
-Par arrêté du 9 décembre 1998, le prix de pension forfaitaire pour les
-journées de détention à la Prison centrale et dans les prisons de district a
-été fixé à 52 francs par jour pour les détenus en exécution ordinaire et à 42
-francs par jour pour les détenus placés sous le régime de la semi-liberté ou
-de la semi-détention. S’agissant de la détention ordinaire (détention
-préventive, exécution ferme et journée séparée), il convient de porter le
-prix à 62 francs par jour dès le 1er janvier 2002, afin qu’il soit adapté par
-étapes au prix concordataire pour la journée de détention dans les prisons
-préventives et les maisons d’arrêts. Pour les détenus placés sous le régime
-de la semi-liberté et de la semi-détention en revanche, le prix peut être
-maintenu à 42 francs par jour, compte tenu du fait que ce type de détention
-n’engendre que des coûts relativement faibles.
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires,
+Par arrêté du 11 décembre 2001, le prix de pension forfaitaire pour les
+journées de détention dans les prisons du canton de Fribourg a été fixé à 62
+francs par jour pour les détenus en détention avant jugement et en détention
+ordinaire et à 42 francs pour les détenus placés sous le régime de la semiliberté ou de la semi-détention.
+En ce qui concerne la détention avant jugement et la détention ordinaire
+(exécution de peines privatives de liberté fermes et sous forme de journées
+séparées), il convient, en vue d'une adaptation, par étapes, au prix
+concordataire, que le prix de pension forfaitaire soit porté à 74 francs par
+jour dès le 1er janvier 2009.
+Pour les détenus placés sous le régime du travail externe (anciennement
+« semi-liberté ») ou de semi-détention, le prix peut être maintenu à 42
+francs par jour, compte tenu du fait que ces types de détention engendrent
+des coûts plus faibles.
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
 1 Le prix forfaitaire facturé pour une journée de détention dans les prisons
-est fixé à 62 francs.
-2 Pour les détenus placés sous le régime de la semi-détention ou de la semiliberté, ce prix est fixé à 42 francs par jour.
+est fixé à 74 francs.
+2 Pour les détenus placés sous le régime de la semi-détention ou du travail
+externe, ce prix est fixé à 42 francs par jour.
 
 1
 
 341.2.16
 Art. 2
-A ces prix s’ajoute, pour chaque journée de détention exécutée à la Prison
-centrale, la contribution au Centre suisse de formation pour le personnel
-pénitentiaire.
+A ce prix s’ajoute, pour chaque journée de détention exécutée dans une
+prison du canton, la contribution au Centre suisse de formation pour le
+personnel pénitentiaire.
 Art. 3
 Les frais médicaux et pharmaceutiques et les frais d’hospitalisation sont
 facturés séparément.
@@ -54,11 +55,10 @@ Art. 4
 Pour les personnes placées par une autorité militaire, le droit fédéral
 demeure réservé.
 Art. 5
-L’arrêté du 9 décembre 1998 fixant le prix facturé pour une journée de
-détention à la Prison centrale et dans les prisons de district (RSF 341.2.16)
-est abrogé.
+L’arrêté du 11 décembre 2001 fixant le prix facturé pour une journée de
+détention dans les prisons (RSF 341.2.16) est abrogé.
 Art. 6
-1 Le présent arrêté entre en vigueur le 1er janvier 2002.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
+2009.
 
 2
