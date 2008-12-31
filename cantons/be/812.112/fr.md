@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105359/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ développements aux plans national et international, la planification des soins,
 investissements et les essais pilotes.
 Art. 12
 4. Organisation et indemnisation
-1 Le secrétariat est assuré par le Secrétariat général de la SAP.
+1 Le secrétariat est assuré par l'Office des hôpitaux. [Teneur du 21. 1. 2009]
 2 L’article 7, alinéas 2 et 3 ainsi que l’article 8 sont applicables par analogie.
 
 Art. 13
@@ -1155,9 +1155,9 @@ Art. 102
 1 L’approvisionnement pharmaceutique est assuré dans les hôpitaux par une pharmacie d’hôpital interne
 
 à l’établissement et dans les autres institutions de soins aigus par une pharmacie privée interne
-conformément aux dispositions de la loi du 2 décembre 1984 sur la santé publique [RSB 811.01] (LSP) et
-de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire [RSB
-811.111] (ordonnance sur la santé publique, OSP) .
+conformément aux dispositions de la loi du 2 décembre 1984 sur la santé publique (LSP)[RSB 811.01] et
+de l’ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire
+(ordonnance sur la santé publique, OSP)[RSB 811.111].
 2 Il peut être renoncé exceptionnellement à cette exigence lorsque la gestion d’une pharmacie d’hôpital ou
 
 d’une pharmacie privée interne n’est pas pertinente pour des raisons d’exploitation.
@@ -1232,17 +1232,11 @@ préhospitaliers, l’organe de médiation ainsi que les prestataires de soins h
 remplissent des tâches cantonales sont soumis aux dispositions de la loi cantonale du 19 février 1986 sur
 la protection des données [RSB 152.04].
 Art. 110
-Autorité de surveillance pour la protection des données
-1 Les prestataires de soins hospitaliers et préhospitaliers qui remplissent des tâches cantonales sans faire
-
-partie de l’administration cantonale désignent une autorité de surveillance commune indépendante pour la
-protection des données.
-2 L’autorité de surveillance pour la protection des données remplit ses tâches conformément aux
-
-dispositions de la loi cantonale sur la protection des données.
+... [Abrogé le 22. 10. 2008]
 7. Dispositions transitoires
 Art. 111
 Commission des soins hospitaliers
+
 La Commission des soins hospitaliers entre en activité le 1er juillet 2006.
 Art. 112
 Commission des soins psychiatrique
@@ -1286,11 +1280,11 @@ Les prestataires remettent au service compétent de la SAP leur planification de
 ans en même temps que la première demande d’investissement fondée sur les dispositions de la LSH,
 mais au plus tard deux ans après l’entrée en vigueur de la LSH.
 Art. 120
-
 Compétence des centrales d’appels sanitaires urgents
 Les centrales d’appels sanitaires urgents en activité restent compétentes pour la zone qui leur est
 attribuée jusqu’à la mise en service de la centrale unique couvrant l’ensemble du territoire cantonal.
 Art. 121
+
 Autorisation d’exploiter
 1. Prestataires de soins hospitaliers
 1 Les autorisations d’exploiter délivrées aux prestataires de soins hospitaliers en vertu de l’ancien droit
@@ -1337,7 +1331,6 @@ policliniques psychiatriques cantonales et les policliniques cantonales pour ado
 812.561.2).
 Art. 125
 Entrée en vigueur
-
 1 La présente ordonnance entre en vigueur le 1er janvier 2006, sous réserve des alinéas 2 à 4.
 2 Les articles 30 à 62 et les articles 82 à 90 entrent en vigueur le 1er janvier 2007.
 3 L’article 124, chiffre 4 entre en vigueur le 1er juillet 2006.
@@ -1397,3 +1390,10 @@ Perfectionnement:
 Appendice
 30.11.2005 O
 ROB 06–10; en vigueur dès le 1. 1. 2006, le 1. 7. 2006, le 1. 1. 2007 et le 1. 1. 2008
+
+Modifications
+22.10.2008 O
+ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
+21.1.2009 O
+ROB 09–18 (II.); O sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance
+sociale (O d'organisation SAP, OO SAP); en vigueur dès le 1. 1. 2009
