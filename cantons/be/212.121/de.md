@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/122004/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -68,7 +68,9 @@ zu geben.
 wenn die Umstände dies erlauben. Es besteht kein Rechtsanspruch.
 5 Das Zivilstandsamt, in dessen territorialen Zuständigkeitsbereich das zusätzliche Trauungslokal liegt,
 
-regelt das Nähere. Bei Streitigkeiten entscheidet das Amt für Migration und Personenstand endgültig.
+regelt das Nähere. Bei Streitigkeiten entscheidet das Amt für Migration und Personenstand. [Fassung vom
+29. 10. 2008]
+
 2. Zivilstandsbeamtinnen und Zivilstandsbeamte
 Art. 5
 Ernennung und Funktion
@@ -142,6 +144,7 @@ Einbürgerungen in den bernischen Gemeinden.
 
 erwähnten Zuständigkeitsbereiche übertragen werden. Im Übrigen richten sich die Aufgaben nach dem
 Bundesrecht.
+
 3 Das Sonderzivilstandsamt wird von einer Vorsteherin oder einem Vorsteher geführt und verfügt über die
 
 nötigen Zivilstandsbeamtinnen und Zivilstandsbeamten im speziellen Funktionsbereich. Die
@@ -280,9 +283,9 @@ Einbürgerungen
 Das Zivilstandsamt, das den Erwerb eines bernischen Gemeindebürgerrechts durch Einbürgerung
 beurkundet, meldet dies dem Zivilstandsamt des bisherigen Heimatorts mit dem Auftrag, den allfälligen
 Verlust des bisherigen Bürgerrechts als Folge der Einbürgerung festzustellen.
+
 Art. 18
 Alte Register der Heimatgemeinde
-
 1 Zivilstandsereignisse betreffend Personen, die vor dem 1. Januar 1929 geboren worden sind und nicht
 
 im Familienregister eingetragen sind, werden der Heimatgemeinde im Hinblick auf die Nachführung des
@@ -341,8 +344,8 @@ Art. 23
 Soweit der Gebührenbezug bundesrechtlich nicht abschliessend geregelt ist, beziehen die
 Zivilstandsämter Gebühren nach kantonalem Recht.
 10. Rechtsmittel
-Art. 24
 
+Art. 24
 1 Aufsichtsbeschwerden und Beschwerden gegen Verfügungen der Zivilstandsbeamtinnen und
 
 Zivilstandsbeamten werden erstinstanzlich durch die Polizei- und Militärdirektion beurteilt.
@@ -390,8 +393,10 @@ Amtssitz des Zivilstandsamtes
 Aarberg-Erlach
 
 alle Gemeinden der
+Amtsbezirke Aarberg und
+Erlach
+
 Aarberg
-Amtsbezirke Aarberg und Erlach
 
 2.
 
@@ -515,9 +520,8 @@ La Neuveville
 Niedersimmental
 
 alle Gemeinden des
-Amtsbezirks Niedersimmenal
-
 Wimmis
+Amtsbezirks Niedersimmenal
 
 16.
 
@@ -600,6 +604,9 @@ Amtsbezirks Wangen
 
 Wangen an der Aare
 
-Anhang
+Anhang II
 27.10.2004 V
 BAG 04–90, in Kraft am 1. 1. 2005 mit Ausnahme von Artikel 7 und 8
+Änderungen
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
