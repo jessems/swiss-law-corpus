@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29346/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/29348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -16,6 +16,8 @@ vom 15. November 1990
 über die Kantonspolizei
 
 Der Grosse Rat des Kantons Freiburg
+gestützt auf Artikel 76 der Verfassung des Kantons Freiburg vom 16. Mai
+2004;
 nach Einsicht in die Botschaft des Staatsrates vom 24. April 1990;
 auf Antrag dieser Behörde,
 
@@ -42,26 +44,19 @@ zu ermitteln;
 c) den Vollzug der Verwaltungs- und Gerichtsentscheide sicherzustellen,
 wenn dazu ein Polizeieinsatz notwendig wird;
 d) bei schwerer Gefahr oder bei Unfällen Beistand zu leisten;
-e) in einem Katastrophenfall Alarm auszulösen und erste Massnahmen zu
-ergreifen.
+
 1
+
+Kantonspolizei – G
 
 551.1
 
-Kantonspolizei – G
+e) in einem Katastrophenfall Alarm auszulösen und erste Massnahmen zu
+ergreifen.
 2
-
-Im Übrigen erfüllt sie die Aufgaben,
+Im Übrigen erfüllt sie die Aufgaben, die ihr durch die
 Spezialgesetzgebung übertragen werden.
 Art. 3
-
-die
-
-ihr
-
-durch
-
-die
 
 Unterstellung
 
@@ -69,6 +64,7 @@ Unterstellung
 
 zuständigen Direktion 1) (die Direktion) unterstellter Dienst.
 2 Die Gerichtspolizei untersteht bei der Ausführung ihrer Aufgaben der mit
+
 der Sache befassten Behörde der Strafrechtspflege. Solange keine
 Strafrechtspflegebehörde damit befasst ist, steht die Gerichtspolizei unter
 der
@@ -101,38 +97,41 @@ Einheit der Polizeigewalt
 1 Die Kantonspolizei übt die Gesamtheit ihrer Aufgaben auf dem ganzen
 
 Kantonsgebiet aus.
-
 2 Ihre Beamten allein sind befugt, polizeiliche Handlungen vorzunehmen
 
-und Zwang anzuwenden. Vorbehalten bleiben die
+und Zwang anzuwenden. Vorbehalten bleiben die vom Gesetz
 ausdrücklich anderen Beamten zugewiesenen Befugnisse.
-
-vom
-
-Gesetz
+3 Der Begriff «Polizei» und insbesondere die entsprechende Beschriftung
+von Uniformen und Fahrzeugen darf nur von der Kantonspolizei
+verwendet werden.
 
 2
 
-Kantonspolizei – G
-
 551.1
 
+Kantonspolizei – G
+
+4 Der Begriff «Polizei» gefolgt von einem Gemeindenamen darf von der
+
+betreffenden Gemeindepolizei verwendet werden.
 2. KAPITEL
 Organisation
 Art. 6
 Allgemeine Organisation
-1 Die nach militärischen Grundsätzen organisierte Kantonspolizei besteht
-aus der Gendarmerie (uniformierte Polizei) und der Sicherheitspolizei.
-2 Sie umfasst zudem die Stabsdienste, die für die gesamte Kantonspolizei
-Aufgaben erfüllen.
+Die Kantonspolizei wird gebildet durch
+Kriminalpolizei und die Unterstützungsdienste.
+
+die
+
+Gendarmerie,
+
+die
+
 Art. 7
 Kommando
-Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein
+1 Die Kantonspolizei wird von einem Kommandanten geleitet, dem ein
 Stab beratend zur Seite steht.
-2 Der Stab besteht aus dem Chef der Gendarmerie, dem Chef der
-Sicherheitspolizei und dem Chef der Stabsdienste.
-1
-
+2 Der Staatsrat legt die Zusammensetzung des Stabs fest.
 Art. 8
 
 Personal
@@ -155,7 +154,7 @@ a) Aufgaben
 1 Die Gendarmerie erfüllt die Aufgaben der allgemeinen Polizei, der
 Verkehrspolizei und der Schifffahrtspolizei.
 2 Sie übt die Gerichtspolizei in jenen Fällen aus, die nicht den Einsatz der
-Sicherheitspolizei erfordern.
+Kriminalpolizei erfordern.
 3 Sie erfüllt die verwaltungspolizeilichen Aufgaben, die von der
 Spezialgesetzgebung der Kantonspolizei zugewiesen werden.
 
@@ -174,8 +173,10 @@ b) in eine Region, die den Greyerz-, den Glane- und den Vivisbachbezirk
 umfasst;
 c) in eine Region, die den See- und den Broyebezirk umfasst.
 2 Jede Region hat:
-a) ein Regionalzentrum, das die ständige Einsatzbereitschaft sicherstellt;
-b) dezentralisierte Posten.
+a) ein Regionalzentrum, das mit einer mobilen Polizeieinheit die ständige
+Einsatzbereitschaft sicherstellt;
+b) eine Einheit der bürgernahen Polizei, die nach Sektoren oder
+Quartieren organisiert ist.
 Die Standorte der Regionalzentren und der dezentralisierten Posten werden
 vom Staatsrat festgesetzt.
 Art. 11
@@ -187,30 +188,31 @@ Gendarmen unterscheidet. Sie sind bewaffnet, wenn sie Aufgaben erfüllen,
 die dies erfordern.
 Art. 12
 
-Sicherheitspolizei
+Kriminalpolizei
 a) Aufgaben
-1 Die Sicherheitspolizei erfüllt die kriminalpolizeilichen Aufgaben.
+1 Die Kriminalpolizei erfüllt die kriminalpolizeilichen Aufgaben.
 2 Sie amtet als Gerichtspolizei in allen Fällen, die wegen ihrer Bedeutung,
-Komplexität oder besonderen Natur den Einsatz der Sicherheitspolizei
+Komplexität oder besonderen Natur den Einsatz der Kriminalpolizei
 erfordern.
-3 Sie besorgt den Erkennungsdienst und führt die Polizeidossiers.
+3 Sie besorgt den kriminaltechnischen Dienst.
 Art. 13
 b) Standort
-Die Sicherheitspolizei ist in Freiburg stationiert.
+Die Kriminalpolizei ist in Freiburg stationiert.
 Art. 14
 c) Bewaffnung und Bekleidung
 Die Inspektoren leisten ihren Dienst bewaffnet; der Kommandant regelt die
 Ausnahmen. Sie tragen keine Uniform.
-Art. 15
-Ergänzendes Recht
-Der Staatsrat
+
 4
 
 Kantonspolizei – G
 
 551.1
 
-a) regelt die Organisation der Gendarmerie und der Sicherheitspolizei;
+Art. 15
+Ergänzendes Recht
+Der Staatsrat
+a) regelt die Organisation der Gendarmerie und der Kriminalpolizei;
 b) bestimmt die Aufgaben und die Organisation der Stabsdienste sowie
 die Stellung der diesen Diensten zugeteilten Beamten;
 c) bestimmt die Aufgaben des Kommandanten und regelt dessen
@@ -221,6 +223,47 @@ e) bestimmt die Aufgaben, deren Erfüllung ganz oder teilweise
 Hilfspolizisten übertragen wird;
 f) legt die Bekleidung, die Ausrüstung und die Bewaffnung der Beamten
 fest.
+KAPITEL 2a
+Bürgernahe Polizei
+Art. 15a
+
+Zweck
+
+1 Die bürgernahe Polizei hat zum Zweck, die Sicherheit der Bevölkerung
+
+zu verbessern.
+2 Sie erfüllt ihre Aufgabe durch eine erhöhte Präsenz an risikogefährdeten
+
+Orten, durch regelmässige Kontakte mit der Bevölkerung und durch ein
+partnerschaftliches Vorgehen bei der Lösung von Problemen, dabei
+arbeitet sie insbesondere mit den Gemeinde- und den Schulbehörden
+zusammen.
+3 In den Grenzen dieses Gesetzes informiert sie bei besonderen Ereignissen
+die betreffenden Behörden und unterhält mit ihnen regelmässige Kontakte.
+Art. 15b
+
+Organisation
+
+1 Die bürgernahe Polizei ist eine Aufgabe der Gendarmerie, die zu diesem
+
+Zweck in jeder Region über eine entsprechende Einheit verfügt.
+2 Die Einheit der bürgernahen Polizei ist nach Sektoren oder Quartieren
+
+organisiert und stützt sich auf dezentrale Posten. Sie verfügt des Weitern
+über eine Ermittlungsgruppe.
+
+5
+
+Kantonspolizei – G
+
+551.1
+
+Art. 15c Kantonaler Rat für Prävention und Sicherheit
+1 Es wird ein kantonaler Rat für Prävention und Sicherheit geschaffen.
+Dieser hat die Aufgabe, auf kantonaler Ebene die Ziele vorzuschlagen, die
+der bürgernahen Polizei zu setzen sind, und deren Tätigkeit zu evaluieren.
+2 Seine Zusammensetzung und seine einzelnen Aufgaben werden vom
+Staatsrat in einer Verordnung festgelegt.
 3. KAPITEL
 Dienstverhältnis des Personals
 Art. 16
@@ -247,22 +290,27 @@ angestellt, die übrigen Polizeibeamten von der Direktion.
 2 Mit dem Dienstantritt werden die Polizeibeamten offiziell anerkannt.
 1
 
-5
-
-551.1
-
-Kantonspolizei – G
-
 Art. 19
 Vereidigung
 Die Polizeibeamten leisten den Eid oder das feierliche Versprechen vor
 dem Direktionsvorsteher.
 Art. 20
+
 Zuteilung
+
 1 Die Polizeibeamten werden den Stellen, die im Polizeikorps zu besetzen
+
 sind, frei zugeteilt.
+
+6
+
+551.1
+
+Kantonspolizei – G
 2 Sie werden periodisch einer neuen Stelle zugeteilt.
-3 Die erste Zuteilung und die Versetzungen werden, nach vorheriger
+3
+
+Die erste Zuteilung und die Versetzungen werden, nach vorheriger
 Anhörung der betroffenen Beamten, vom Polizeikommandanten
 angeordnet.
 4 Bei Versetzungen, die einen Wechsel des Dienstortes nach sich ziehen,
@@ -287,7 +335,6 @@ Dienstpflichten
 1 Der Polizeibeamte erfüllt seine Aufgaben mit Gewissenhaftigkeit, Mut
 
 und Disziplin.
-
 2 In seinen Beziehungen zur Bevölkerung ist er höflich und unparteiisch.
 
 Art. 23
@@ -313,12 +360,6 @@ dienstlichen
 
 Angelegenheiten
 
-6
-
-Kantonspolizei – G
-
-551.1
-
 Art. 25
 
 Disziplinarrecht
@@ -333,12 +374,19 @@ b) Verfahren
 1 In den Fällen nach Artikel 25 ist das Verfahren mündlich. Es gibt weder
 
 eine Rechtfertigungsschrift noch eine zusätzliche Untersuchung.
+
+7
+
+Kantonspolizei – G
+
+551.1
+
+2
+
 Der Disziplinarentscheid wird unter Angabe der Gründe schriftlich
 bestätigt.
 3 Gegen den Entscheid des Kommandanten kann innert dreissig Tagen bei
 der Direktion Beschwerde erhoben werden.
-2
-
 Art. 27
 ...
 
@@ -361,21 +409,20 @@ Dienst (Art. 23).
 Art. 30
 1 Die zivilen Mitarbeiter leisten den Eid oder das feierliche Versprechen
 vor dem Direktionsvorsteher.
-7
+2 Sie haben in bezug auf das Amtsgeheimnis dieselben Verpflichtungen
+wie die Polizeibeamten.
+
+8
 
 Kantonspolizei – G
 
 551.1
 
-2 Sie haben in bezug auf das Amtsgeheimnis dieselben Verpflichtungen
-
-wie die Polizeibeamten.
 4. KAPITEL
 Befugnisse der Polizei
-
 Art. 31
 Grundsätze
-Die Bestimmungen dieses Kapitels legen die Fälle fest, in denen die
+1 Die Bestimmungen dieses Kapitels legen die Fälle fest, in denen die
 Kantonspolizei ermächtigt ist, von sich aus Zwangsmassnahmen zu
 ergreifen.
 2 In den übrigen Fällen darf die Polizei diese Massnahmen nur auf
@@ -384,8 +431,6 @@ Bestimmungen der Spezialgesetzgebung.
 3 In allen Fällen müssen die getroffenen Massnahmen dem Grundsatz der
 Verhältnismässigkeit entsprechen und ohne unnötige Härte angewendet
 werden.
-1
-
 Art. 32
 
 Feststellung der Personalien
@@ -393,7 +438,6 @@ Feststellung der Personalien
 1 Die Polizei kann, wenn es die Erfüllung ihrer Aufgaben verlangt, eine
 
 Person auffordern, sich über ihre Personalien auszuweisen.
-
 2 Die Personalien können jedoch nur überprüft werden, wenn minimale
 
 objektive Bedingungen erfüllt sind, namentlich:
@@ -413,15 +457,15 @@ Ende zu führen, und die Person kann danach sofort den Polizeiposten
 verlassen.
 4 Die kontrollierte Person kann verlangen, dass die Polizei die Familie oder
 eine nahestehende Person darüber informiert, dass sie vorübergehend auf
-8
+dem Polizeiposten festgehalten wird. Diese Information kann
+hinausgeschoben werden, wenn die Gefahr besteht, dass dadurch Mittäter
+gewarnt werden könnten.
+9
 
 Kantonspolizei – G
 
 551.1
 
-dem Polizeiposten festgehalten wird. Diese Information kann
-hinausgeschoben werden, wenn die Gefahr besteht, dass dadurch Mittäter
-gewarnt werden könnten.
 Art. 33
 Erkennungsdienstliche Massnahmen
 1 Die Polizei kann, wenn die Erfüllung ihrer Aufgaben es verlangt,
@@ -458,18 +502,18 @@ d) um die Identität einer Person festzustellen, wenn diese bewusstlos,
 hilflos oder verstorben ist.
 2 Die Durchsuchung ist den Umständen angemessen und so schonend als
 möglich durchzuführen. Ausser wenn es die unmittelbare Sicherheit
+erfordert, kann eine Person nur von einem Beamten gleichen Geschlechts
+durchsucht werden.
+3 Die Personendurchsuchung, welche die Polizei vornehmen darf, umfasst
+nicht die Untersuchung der intimen Körperpartien.
 1
 
-9
+10
 
 Kantonspolizei – G
 
 551.1
 
-erfordert, kann eine Person nur von einem Beamten gleichen Geschlechts
-durchsucht werden.
-3 Die Personendurchsuchung, welche die Polizei vornehmen darf, umfasst
-nicht die Untersuchung der intimen Körperpartien.
 Art. 35
 Durchsuchung von Fahrzeugen
 Die Polizei kann ein Fahrzeug durchsuchen, wenn Anzeichen vermuten
@@ -507,17 +551,19 @@ d) um Geiseln zu befreien;
 e) um ein schweres und unmittelbar drohendes Verbrechen oder
 Vergehen an Einrichtungen zu verhindern, die der Allgemeinheit
 dienen und deren Zerstörung einen grossen Schaden anrichten würde.
-10
+3 Dem Schusswaffengebrauch hat ein Warnruf vorauszugehen, sofern der
+Auftrag und die Umstände dies zulassen. Es kann ein Warnschuss
+abgegeben werden.
+
+11
 
 Kantonspolizei – G
 
 551.1
 
-3 Dem Schusswaffengebrauch hat ein Warnruf vorauszugehen, sofern der
+4
 
-Auftrag und die Umstände dies zulassen. Es kann ein Warnschuss
-abgegeben werden.
-4 Macht die Polizei von der Schusswaffe Gebrauch, so vermeidet sie
+Macht die Polizei von der Schusswaffe Gebrauch, so vermeidet sie
 soweit möglich eine Gefährdung des Lebens. Sie leistet dem Verletzten die
 nötige Hilfe.
 5 Der Polizeibeamte, der von seiner Schusswaffe Gebrauch machte, hat
@@ -549,13 +595,6 @@ Datenschutz sowie die Bestimmungen des vorliegenden Gesetzes.
 Bestimmungen des Gesetzes über den Datenschutz und jene des
 vorliegenden Gesetzes auch dann, wenn Daten für laufende
 Ermittlungsverfahren oder Strafuntersuchungen bearbeitet werden.
-
-11
-
-Kantonspolizei – G
-
-551.1
-
 Art. 38b
 
 Beschaffen von Daten
@@ -563,7 +602,15 @@ a) Nicht erkennbares Beschaffen
 1 Wenn ein Ermittlungsverfahren es verlangt, kann die Kantonspolizei
 Daten auf nicht erkennbare Weise beschaffen, namentlich indem sie eine
 Person beobachtet oder beschattet.
+
+12
+
+Kantonspolizei – G
+
+551.1
+
 2 Massnahmen, die die Privatsphäre von Personen verletzen, dürfen jedoch
+
 nur in den vom Gesetz vorgesehenen Fällen getroffen werden.
 Art. 38c b) Besonders schützenswerte Personendaten
 Die Kantonspolizei darf besonders schützenswerte Personendaten nur
@@ -599,17 +646,17 @@ Direktion zur Genehmigung zu unterbreiten ist.
 Datensammlungen erforderlichen Angaben insbesondere:
 a) die verwendeten Dateien und Unterdateien, ihren Aufbau und die
 Verbindungen zwischen ihnen;
-12
-
-Kantonspolizei – G
-
-551.1
-
 b) die Datenkategorien, die in jeder Datei und Unterdatei registriert
 werden können;
 c) das Recht der verschiedenen Benutzer, in jeder Datei oder Unterdatei
 auf die verschiedenen Datenkategorien zuzugreifen, sowie die
 Bearbeitungsarten, die ihnen gestattet sind;
+13
+
+Kantonspolizei – G
+
+551.1
+
 d) wenn nötig, den direkten Zugriff auf andere Datensammlungen der
 Polizei und den Umfang dieses Zugriffs;
 e) die organisatorischen und technischen Massnahmen;
@@ -639,7 +686,6 @@ Ausweis
 1 Die Beamten der Kantonspolizei weisen sich bei ihren Amtshandlungen
 
 aus.
-
 2 Sie haben zu diesem Zweck einen Dienstausweis, den sie in Zivilkleidern
 
 unaufgefordert und in Uniform auf Verlangen vorweisen.
@@ -648,18 +694,19 @@ verlangen, dass er ihm seinen Namen bekanntgibt.
 
 3
 
-13
-
-Kantonspolizei – G
-
 Art. 40
-
-551.1
 
 Polizeidaten
 a) Im Allgemeinen
 
 ...
+
+14
+
+Kantonspolizei – G
+
+551.1
+
 Art. 41
 b) Aufnahmen an öffentlichen Versammlungen
 1 Die Polizei kann die Teilnehmer an einer öffentlichen Versammlung
@@ -703,16 +750,16 @@ Aufhebung bisherigen Rechts
 
 1 Es werden aufgehoben:
 
-14
+a) das Gesetz vom 16. März 1852 über die Organisation des
+Landjägerkorps;
+b) das Gesetz vom 12. Mai 1920 zur Gründung eines
+Sicherheitspolizeikorps;
+15
 
 Kantonspolizei – G
 
 551.1
 
-a) das Gesetz vom 16. März 1852 über die Organisation des
-Landjägerkorps;
-b) das Gesetz vom 12. Mai 1920 zur Gründung eines
-Sicherheitspolizeikorps;
 c) das Gesetz vom 28. September 1988 über die Abschaffung der
 kantonalen Militärgerichtsbarkeit (Aufhebung der diesbezüglichen
 Gesetzgebung und Übergangsregelung).
@@ -748,16 +795,17 @@ Strassenverkehr
 Das Gesetz vom 12. November 1981 zur Ausführung der
 Bundesgesetzgebung über den Strassenverkehr wird wie folgt geändert:
 …
-15
+Art. 48
+d) Organisationsgesetz der Anstalten von Bellechasse
+Das Organisationsgesetz vom 10. Februar 1933 der Anstalten von
+Bellechasse wird wie folgt geändert:
+
+16
 
 Kantonspolizei – G
 
 551.1
 
-Art. 48
-d) Organisationsgesetz der Anstalten von Bellechasse
-Das Organisationsgesetz vom 10. Februar 1933 der Anstalten von
-Bellechasse wird wie folgt geändert:
 …
 Art. 49
 e) Jagdgesetz
@@ -785,4 +833,4 @@ Inkrafttreten
 2 Er bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 26.3.1991).
 
-16
+17
