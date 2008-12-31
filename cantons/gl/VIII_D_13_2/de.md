@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/37105/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -29,13 +29,13 @@ Art. 1*
 Begrenzung der Kosten in der stationären Altersbetreuung
 Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die
 Ansätze gemäss Anhang 1 zur Anrechnung. Über die Begründetheit allfälliger Taxerhöhungen entscheidet das Departement.
-Art. 2
+Art. 2*
 Persönliche Auslagen für Heimbewohner
 Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als
 Beiträge pro Jahr für persönliche Auslagen anerkannt:
-a. bei BESA-Stufen 0 bis 2:
+a. bei BESA-Stufen oder RAI-Pflegestufen 0 bis 2
 5448 Franken
-b. bei BESA-Stufen 3 bis 4:
+b. ab BESA-Stufe oder RAI-Pflegestufe 3
 3636 Franken
 
 II. Krankheits- und Behinderungskosten
@@ -51,12 +51,11 @@ Massgebend ist das Datum der Rechnungsstellung. Ist keine Rechnung
 vorhanden, wird auf das Datum der Abrechnung der Krankenversicherung
 abgestellt. Vorbehalten bleibt Absatz 3.
 3 Fällt die jährliche Ergänzungsleistung für den Berechtigten oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden
-
 1)
 
 GS VIII D/13/1
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 1
 
@@ -98,8 +97,7 @@ vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach ihrem
 Tod verlangen.
 Art. 7
 Im Ausland entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten
-1
-In der Schweiz entstandene Krankheits- und Behinderungskosten werden
+1 In der Schweiz entstandene Krankheits- und Behinderungskosten werden
 vergütet.
 
 2
@@ -321,7 +319,7 @@ Die Vollziehungsverordnung vom 19. Oktober 1966 zum Gesetz über kantonale Ergä
 Art. 23
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 7
 
@@ -329,15 +327,18 @@ VIII D/13/2
 
 Ergänzungsleistungen zur AHV und IV – V V
 
-Änderung der Vollziehungsverordnung:
+Änderungen der Vollziehungsverordnung:
 RR 27. Mai 2008 (SBE 10. Bd. Heft 7 S. 524)
-Art. 1, Tabelle zu Anhang 1 in Kraft ab 1. Juli 2008
+Art. 1, (Tabelle zu Anhang 1) in Kraft ab 1. Juli 2008
+RR 16. Dez. 2008 (SBE 11. Bd. Heft 1 S. 63)
+Tabelle zu Anhang 1 und Abs. 2 dazu in Kraft ab 1. Januar 2009
+(genehm. EDI, 13. 1. 2009)
 
-Anhang 1: maximal anrechenbare Heimtaxen (Art. 1)*
+Anhang 1: maximal anrechenbare Heimtaxen (Art. 1) *
 Pflege- und
 Betreuungsstufe
 
-BESA-Punkte
+BESAPunkte
 
 Pension
 Fr.
@@ -387,27 +388,26 @@ Fr.
 85.50
 85.50
 
-0
-28.50
-37.75
-48.75
-62.50
-76.25
-89.00
-103.15
-118.65
-132.15
-150.25
-184.50
-206.25
+0.00
+29.00
+38.25
+49.25
+64.00
+77.75
+90.50
+105.15
+120.65
+134.15
+153.25
+187.50
+209.25
 
 1 Bei der Berechnung der Ergänzungsleistungen wird grundsätzlich diejenige
 
 plausibilisierte Pensionstaxe übernommen, die im jeweiligen Heim im Jahr
 2005 Gültigkeit hatte, jedoch höchstens bis zu den in der Tabelle genannten
 Maximalbeträgen.
-2
-Die Tarife werden indexiert anhand des Landesindexes der Konsumentenpreise (Stand November 2006 100,6 Punkte, Basis Dezember 2005). Eine
+2 Die Tarife werden indexiert anhand des Landesindex der Konsumentenpreise (Stand Oktober 2006 100,7 Punkte, Basis Dezember 2005). Eine
 Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes
 per Ende November jeweils auf den 1. Januar des Folgejahres.
 3 Im Grundsatz sind begründete Anpassungen der Tarife gemäss Absatz 2
@@ -421,9 +421,93 @@ einheitlichen Ansätzen für die Pension (85.50 Fr.) – pro BESA-Stufe abdeckt.
 
 8
 
+VIII D/13/2
+
 Ergänzungsleistungen zur AHV und IV – V V
 
-VIII D/13/2
+Bei der Berechnung der Ergänzungsleistungen für Bewohnerinnen und
+Bewohner in Alters- und Pflegeheimen, welche die Pflegebedürftigkeit
+nach dem Resident Assessment Instrument (RAI) erheben, sind maximal die
+folgenden Pflege- und Betreuungskosten (Spalte 5) anzurechnen:
+Pflege- RAI-Aufwandgruppe
+stufe
+
+Pflegepauschale für
+Pflegemassnahmen
+KLV (Rückerstattung
+durch KK, inkl. Mittelund Gegenständeliste Produkte); Fr.
+
+Pauschalen für
+Total
+weitere Betreuungs- Pauschale
+leistungen
+Pflege und
+Betreuung
+Fr.
+
+Fr.
+
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10–12
+
+–
+20.50
+24.50
+34.50
+48.00
+62.00
+70.00
+79.00
+88.00
+101.00
+*
+
+–
+22.00
+34.50
+49.50
+50.50
+81.00
+90.50
+99.00
+102.00
+117.50
+*
+
+–
+42.50
+59.00
+84.00
+98.50
+143.00
+160.50
+178.00
+190.00
+218.50
+*
+
+PA0
+PA1
+BA1, PA2
+IA1, BA2, PB1, PB2
+BB1, CA1, IB1, PC1, BB2
+PC2, IA2, IB2, CA2
+PD1, PD2, CB1, RLA, RMA
+CB2, SSA, CC1, SSB, RMB
+PE1, CC2, PE2, SE1, RLB
+SSC
+RMC, SE2, SE3
+
+* Sonderaufwand nach separaten Tarifen
 
 Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
 Abschnitt I: Hilfsmittel
@@ -450,6 +534,14 @@ Starbrillen oder Kontaktlinsen nach Staroperationen
 Für provisorische Starbrillen direkt nach der Operation wird nur eine
 Leihgebühr von höchstens 60 Franken vergütet.
 
+1. 7. 2010 – 35
+
+9
+
+VIII D/13/2
+
+Ergänzungsleistungen zur AHV und IV – V V
+
 11
 Hilfsmittel für blinde und hochgradig sehschwache Personen
 11.011) Blindenlangstöcke
@@ -470,18 +562,6 @@ sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig
 ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten kann.
 16.031) Tonbandgeräte
 sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
-1)
-
-leihweise
-
-1. 7. 2008 – 33
-
-9
-
-VIII D/13/2
-
-Ergänzungsleistungen zur AHV und IV – V V
-
 16.041) Seitenwendegeräte
 sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
 16.051) Steuergeräte zur selbstständigen Bedienung des Telefons
@@ -499,19 +579,30 @@ sofern ein Versicherter ohne diesen Behelf allein nicht zur betreffenden Körper
 231)
 Krankenheber
 sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist.
+1) leihweise
+
+10
+
+Ergänzungsleistungen zur AHV und IV – V V
+
 241)
-Elektrobetten
-sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege
-eine absolute Notwendigkeit darstellt.
 25
-Nachtstühle
 261)
-Coxarthrosestühle
 271)
-Aufzugständer (Bettgalgen)
 
 1)
 
+VIII D/13/2
+
+Elektrobetten
+sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege
+eine absolute Notwendigkeit darstellt.
+Nachtstühle
+Coxarthrosestühle
+Aufzugständer (Bettgalgen)
+
 leihweise
 
-10
+1. 7. 2010 – 35
+
+11
