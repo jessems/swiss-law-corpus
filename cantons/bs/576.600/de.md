@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "576.600"
 title: "Verordnung über den ärztlichen Dienst im Zivilschutz"
 lang: "de"
-version: "1992-09-20"
-source: "https://www.lexfind.ch/tolv/13329/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3245"
 format: "pdf"
 ---
@@ -48,9 +48,7 @@ SG 576.100.
 SR 522.5.
 
 1
-1. 5. 1998
-
-49
+1. 1. 2009 81
 
 576.600
 
@@ -65,7 +63,7 @@ Bestehen Zweifel über die Tauglichkeit zum Schutzdienst, kann das
 Amt für Zivilschutz den Entscheid der Vertrauensärztin oder des Vertrauensarztes anrufen.
 3
 Die Vertrauensärztinnen und Vertrauensärzte müssen im Kanton
-Basel-Stadt wohnhaft und hier zur ärztlichen Berufsausübung zugelassen sein. Sie werden auf Vorschlag des Polizei- und Militärdepartementes durch den Regierungsrat auf die Dauer von vier Jahren gewählt.
+Basel-Stadt wohnhaft und hier zur ärztlichen Berufsausübung zugelassen sein. Sie werden auf Vorschlag des Justiz- und Sicherheitsdepartementes durch den Regierungsrat auf die Dauer von vier Jahren gewählt.3)
 § 6. Vertrauensärztlich zu beurteilen sind Schutzdienstpflichtige,
 a) deren körperliche und geistige Tauglichkeit zum Schutzdienst unklar erscheint,
 b) die zurückgestellt worden sind und deren Zurückstellungsfrist abgelaufen ist,
@@ -86,7 +84,12 @@ und gehen zu Lasten des Amtes für Zivilschutz.
 III. Ärztliches Zeugnis, Untersuchung
 § 10. Das ärztliche Geheimnis ist strikte zu wahren.
 
+3)
+
 2
+
+§ 5 Abs. 3 geändert durch § 3 Ziff. 64 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 Ärztlicher Dienst im Zivilschutz: V
 
@@ -112,22 +115,22 @@ Schutzdienstpflichtigen vom Amt für Zivilschutz zu einer spezialärztlichen Unt
 den Vertrauensarzt veranlassten spezialärztlichen Untersuchungen
 gelten als Verwaltungskosten und gehen zu Lasten des Amtes für Zivilschutz.
 IV. Ärztliche Untersuchungskommission
-§ 14. Die ärztliche Untersuchungskommission besteht aus drei Mitgliedern und zwei Ersatzmitgliedern, die alle im Kanton Basel-Stadt
-wohnhaft und hier zur ärztlichen Berufsausübung zugelassen sein müssen. Sie werden auf Vorschlag des Polizei-und Militärdepartementes
-durch den Regierungsrat auf die Dauer von vier Jahren gewählt.
+§ 14.4) Die ärztliche Untersuchungskommission besteht aus drei Mitgliedern und zwei Ersatzmitgliedern, die alle im Kanton Basel-Stadt
+wohnhaft und hier zur ärztlichen Berufsausübung zugelassen sein müssen. Sie werden auf Vorschlag des Justiz- und Sicherheitsdepartementes durch den Regierungsrat auf die Dauer von vier Jahren gewählt.
 2
-Das Polizei- und Militärdepartement bestimmt die Vorsitzende oder
-den Vorsitzenden sowie eine Stellvertreterin oder einen Stellvertreter.
+Das Justiz- und Sicherheitsdepartement bestimmt die Vorsitzende
+oder den Vorsitzenden sowie eine Stellvertreterin oder einen Stellvertreter.
 3
 Die ärztliche Untersuchungskommission entscheidet über Einsprachen gegen die auf die vertrauensärztlichen Entscheide gestützten Verfügungen des Amtes für Zivilschutz sowie über die ärztliche Feststellung der Untauglichkeit zum Schutzdienst im Zusammenhang mit der
 Einteilung, Umteilung oder Entlassung.
-4
-Der Entscheid der ärztlichen Untersuchungskommission ist endgültig. Vorbehalten bleibt § 6 lit. c dieser Verordnung.
+
+4)
+
+§ 14: Abs. 1 und 2 geändert durch § 3 Ziff. 64 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110); Abs. 4 aufgehoben durch dieselbe V.
 
 3
-1. 5. 1998
-
-49
+1. 1. 2009 81
 
 576.600
 
@@ -140,8 +143,7 @@ c) zurückgestellt bis . . . (höchstens zwei Jahre),
 d) untauglich.
 § 16. Die ärztliche Untersuchungskommission und der zu beurteilende Schutzdienstpflichtige werden vom Amt für Zivilschutz schriftlich aufgeboten.
 2
-Das Amt für Zivilschutz führt die administrativen Geschäfte der
-ärztlichen Untersuchungskommission.
+Das Amt für Zivilschutz führt die administrativen Geschäfte der ärztlichen Untersuchungskommission.
 § 17. Die Kosten der ärztlichen Untersuchungskommission gelten als
 Verwaltungskosten und gehen zu Lasten des Amtes für Zivilschutz.
 2
@@ -165,9 +167,9 @@ VI. Schlussbestimmung
 im Zivilschutz vom 23. Dezember 1968 sowie die Weisung des Polizeiund Militärdepartementes über den ärztlichen Dienst im Zivilschutz
 vom 23. Dezember 1968 werden aufgehoben.
 2
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.5)
 
-3)
+5)
 
 4
 
