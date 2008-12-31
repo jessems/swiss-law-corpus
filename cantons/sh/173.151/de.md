@@ -1,98 +1,189 @@
 ---
 jurisdiction: "SH"
 number: "173.151"
-title: "Reglement des Obergerichtes betreffend die Akzessisten"
+title: "Verordnung des Obergerichts über die Akzessistinnen und Akzessisten"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/72132/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/72136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14279"
 format: "pdf"
 ---
 
-Reglement des Obergerichtes
-betreffend die Akzessisten
-vom 28. September 1934
+173.151
 
-Das Obergericht des Kantons Schaffhausen erlässt,
-nach Vereinbarung mit dem Regierungsrat, in der Absicht, Juristen die Möglichkeit zur praktischen Betätigung zu verschaffen,
-wie sie von § 10 des Anwaltsdekretes 1) als Voraussetzung der Zulassung zur Anwaltsprüfung verlangt wird,
-folgendes Reglement:
-§ 1 2)
-Als Akzessisten können Juristinnen und Juristen, in der Regel nach abgeschlossenem Studium, zur praktischen Weiterbildung
-beim Obergericht, bei den Gerichten erster Instanz und beim Untersuchungsrichteramt zugelassen werden.
+Verordnung
+des Obergerichts über die Akzessistinnen und
+Akzessisten (Akzessistenverordnung)
+vom 12. Dezember 2008
+
+Das Obergericht des Kantons Schaffhausen,
+gestützt auf Art. 78 Abs. 4 der Kantonsverfassung
+2)
+Personalverordnung ,
+
+1)
+
+und § 2 der
+
+verordnet:
+§1
+Diese Verordnung regelt das juristische Praktikum (Akzess) bei Zweck
+den Schaffhauser Gerichten sowie beim Untersuchungsrichteramt
+und bei der Jugendanwaltschaft.
+2
+Der Akzess bei der Justiz wird nach Möglichkeit mit demjenigen in
+der Verwaltung von Kanton und Stadt Schaffhausen koordiniert.
+1
+
 §2
-Bewerber müssen volljährig und gut beleumdet sein, das Schweizer Bürgerrecht besitzen und in der Regel Kenntnisse in einer
-Kurzschrift und im Maschinenschreiben haben.
+AnstellungsDie Anstellung als Akzessistin oder Akzessist setzt voraus:
+vorausa) Handlungsfähigkeit;
+setzungen
+b) guten Leumund;
+c) abgeschlossenes juristisches Studium (in der Regel Lizentiat
+oder Master).
 §3
-Zulassungsgesuche sind schriftlich bei dem in Frage kommenden Gericht einzureichen. Die Zulassung wird auf sechs Monate
-befristet; sie kann jedoch erneuert werden. Die Zulassung bei einer unteren Instanz ist dem Obergerichte mitzuteilen.
-§ 4 2)
-Die Gesamtheit der Akzessisten bei allen Justizbehörden soll in der Regel sieben Pensen nicht übersteigen. Das Obergericht
-verteilt die Pensen auf die einzelnen Behörden.
-§ 5 2)
-Der Akzessist steht unter der Aufsicht des Obergerichtsschreibers beziehungsweise des Chefs der Gerichtskanzlei erster Instanz
-oder des geschäftsleitenden Untersuchungsrichters. Beim Untersuchungsrichteramt gelten die nachfolgenden Bestimmungen
-sinngemäss.
+1
+Das Gerichtspräsidium bzw. die Geschäftsleitung des Untersu- Anstellung
+chungsrichteramts oder der Jugendanwaltschaft entscheiden nach
+Ermessen über die Anstellung der Akzessistinnen und Akzessisten.
+2
+Die Anstellung bei einer unteren Instanz ist dem Obergericht mitzuteilen.
+
+Amtsblatt 2008, S. 1981
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+1
+
+173.151
+
+Akzessdauer
+
+Probezeit
+
+Beendigung des
+Akzesses
+
+Tätigkeit
+
+Besoldung
+
+2
+
+Akzessistenverordnung
+
+§4
+1
+Der Akzess bei der Justiz dauert in der Regel mindestens sechs
+Monate und höchstens ein Jahr (Nettodauer).
+2
+Voraussehbare Abwesenheiten wegen Ferien, Urlaub, Militärdienst, Zivildienst, Bevölkerungs- und Zivilschutzdienst und dergleichen können im Arbeitsvertrag durch entsprechende Verlängerung
+der Anstellungsdauer berücksichtigt werden.
+§5
+1
+Die ersten drei Monate gelten als Probezeit.
+2
+Während der Probezeit kann das Anstellungsverhältnis jederzeit
+mit einer Frist von sieben Tagen gekündigt werden.
 §6
-Der Akzessist hat die Sitzungen regelmässig zu besuchen und, falls in den Räumlichkeiten des Gerichtes genügend Platz
-vorhanden ist, die Arbeit im Büro zu erledigen. Er hat die normale Arbeitszeit einzuhalten.
+1
+Der Akzess endet ohne Kündigung mit dem Ablauf der vereinbarten Dauer.
+2
+Aus wichtigen Gründen kann das Anstellungsverhältnis jederzeit
+fristlos aufgelöst werden.
 §7
-Der Akzessist ist verpflichtet, die ihm vom Gerichtsschreiber übertragenen Arbeiten gewissenhaft zu besorgen. Bei der Zuteilung
-der Fälle ist darauf zu achten, dass er in die verschiedenen Rechtsgebiete eingeführt wird.
+1
+Der Akzess soll den Akzessistinnen und Akzessisten die praxisbezogene Weiterbildung ermöglichen, wie sie für die Zulassung zur
+Anwaltsprüfung vorausgesetzt wird.
+2
+Die Akzessistinnen und Akzessisten nehmen an den Verhandlungen, Einvernahmen und Beratungen teil und wirken unter der Aufsicht und Verantwortung ihrer juristischen Vorgesetzten bei der Bearbeitung der Geschäfte mit.
+3
+An den Gerichten können erfahrene Akzessistinnen und Akzessisten bei kürzerer Abwesenheit einer Gerichtsschreiberin oder eines Gerichtsschreibers als deren Vertretung eingesetzt werden
+(Gerichtsschreiberin bzw. Gerichtsschreiber ad hoc); eine separate
+Entschädigung wird hiefür nicht ausgerichtet. Vorbehalten bleibt die
+nicht dieser Verordnung unterstehende Anstellung als ausserordentliche Gerichtsschreiberin bzw. ausserordentlicher Gerichtsschreiber.
 §8
-1 Den Sitzungen, in denen ein Akzessist das Protokoll führt, hat in der Regel auch ein Gerichtsschreiber beizuwohnen, der für die
+1
+Die Akzessistinnen und Akzessisten erhalten bei einem Vollpensum folgende monatliche Vergütungen, unter Berücksichtigung
+auch des bei andern Dienststellen von Kanton und Stadt Schaffhausen bereits absolvierten juristischen Praktikums:
 
-Arbeit des Akzessisten die Verantwortung trägt, sowie dessen Protokolle und Urteilsentwürfe durchzusehen, nötigenfalls mit ihm
-zu besprechen und zu unterzeichnen hat.
-2 Der Akzessist ist, wie die Gerichtsbeamten, zu strenger Verschwiegenheit verpflichtet. Er ist vom Präsidenten des Gerichtes in
-Pflicht zu nehmen.
-§ 9 3)
-1 Die zulassende Behörde spricht den Akzessisten unter schriftlicher Orientierung des Obergerichts folgende Vergütungen im
+Schaffhauser Rechtsbuch 1997
 
-Monat zu: 3)
-a) 1600 Fr. bis 2200 Fr. für die ersten drei Monate ihrer Tätigkeit;
-b) 1800 Fr. bis 2500 Fr. für die folgenden drei Monate;
-c) 2000 Fr. bis 3300 Fr. vom siebten Monat ihrer Tätigkeit an.
-2 Auf den Vergütungen gemäss lit. a - c wird keine 13. Monatsrate ausgerichtet.
+173.151
 
-3 Aus wichtigen Gründen sowie in den Ausnahmefällen von § 10 Satz 2 und § 11 kann von diesen Regeln abgewichen werden.
+Akzessistenverordnung
 
-Bei Akzessisten an den unteren Instanzen bedarf es dafür der Genehmigung durch das Obergericht 3)).
-4 Diese Ansätze beruhen auf dem Indexstand von 110.6 Punkten des Landesindexes der Konsumentenpreise (Indexstand
-November 1987). Sie werden jeweils entsprechend der Regelung des Teuerungsausgleiches für das Staatspersonal der Teuerung
-angepasst.
-5 Allgemeine Besoldungsänderungen für das Staatspersonal gelten auch für die Akzessisten 4).
+a) Fr. 3'200.– für die ersten drei Monate;
+b) Fr. 3'600.– für den vierten bis sechsten Monat;
+c) Fr. 4'700.– ab dem siebten Monat.
+2
+Aus wichtigen Gründen und zur Berücksichtigung eines ausserhalb einer Dienststelle von Kanton und Stadt Schaffhausen bereits
+absolvierten juristischen Praktikums kann die Vergütung einer höheren Stufe vereinbart werden; bei Akzessistinnen und Akzessisten
+an unteren Instanzen bedarf es dafür der Genehmigung des Obergerichts.
+3
+Es wird keine 13. Monatsrate ausgerichtet.
+4
+Die Vergütungen unterliegen den generellen Lohnanpassungen
+für das Personal des Kantons.
+§9
+1
+Das Anstellungsverhältnis richtet sich, soweit nichts anderes ge- Anwendbares
+regelt ist, nach den Bestimmungen von Art. 319–343 des Schwei- Recht
+zerischen Obligationenrechts 3).
+2
+Bezüglich Arbeitszeit, Ferien, Arbeitsverhinderung, Lohnzahlung
+bei Krankheit und Unfall, Unfallversicherung, Ausstand, Schweigepflicht, Annahme von Vorteilen, vermögensrechtlicher Verantwortung und Prämien gelten die einschlägigen Bestimmungen des
+kantonalen Personalrechts.
 § 10
-Falls neue Bewerber vorhanden sind, soll in der Regel ein Akzessist nicht länger als ein Jahr zugelassen werden (dabei wird die
-Tätigkeit bei verschiedenen Gerichten zusammengerechnet). Eine Ausnahme kann dann gemacht werden, wenn der Akzessist sehr
-gute Arbeit leistet und wenn diese für die Kanzlei eine notwendige und wesentliche Entlastung bedeutet.
+1
+Das Reglement des Obergerichtes betreffend die Akzessisten Aufhebung und
+Änderung
+vom 28. September 1934 wird aufgehoben.
+bisherigen
+2
+Die bestehenden Anstellungsverhältnisse richten sich nach den Rechts
+abgeschlossenen Arbeitsverträgen.
+3
+Die Verordnung des Obergerichts zum Dekret betreffend das An4)
+waltswesen (RAV) vom 23. August 2002 wird wie folgt geändert:
+Titel
+Verordnung des Obergerichts über das Anwaltswesen (Anwaltsverordnung, RAV)
+§ 1 Abs. 2 lit. d und lit. e
+2
+Dem Gesuch sind beizulegen:
+d) ein Ausweis über den Abschluss eines juristischen Studiums i.S.v. Art. 7 Abs. 1 lit. a BGFA.
+e) ein Ausweis über ein einjähriges juristisches Praktikum in
+der Schweiz (Art. 7 Abs. 1 lit. b BGFA). Das Praktikum muss
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+3
+
+173.151
+
+Akzessistenverordnung
+
+mindestens zur Hälfte im Kanton Schaffhausen absolviert
+werden und auf die Rechtspflege- und Anwaltstätigkeit ausgerichtet sein. Massgebend ist die Nettodauer ohne Berücksichtigung von Abwesenheiten wegen Ferien, Urlaub, Unfall, Krankheit, Mutterschaft, Militärdienst, Zivildienst, Bevölkerungs- und Zivilschutzdienst und dergleichen. Die praktische Tätigkeit in einem Teilpensum wird anteilsmässig angerechnet.
+
+Inkrafttreten
+
 § 11
-1 Für die Zeit, in der ein Akzessist bei kürzerem Urlaub eines Gerichtsschreibers (Militärdienst, Krankheit) als Gerichtsschreiber
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
-ad hoc jenen vertritt und dessen volle Arbeit leistet, soll ihm die in § 9 vorgesehene Höchstentschädigung zukommen.
-2 Dabei hat das Obergericht beim Regierungsrat um den notwendigen Kredit einzukommen.
-3 Zu solcher Stellvertretung soll ein Akzessist nur zugelassen werden, wenn er bereits vier Monate bei den Gerichten tätig
-gewesen ist.
-§ 12 6)
-1 Der Akzess endet:
-
-a) nach Ablauf der Zulassungsdauer;
-b) vorzeitig durch schriftliche Kündigung des Akzessisten oder der ihn beschäftigenden Instanz unter Einhaltung einer
-einmonatigen Kündigungsfrist;
-c) vorzeitig aus wichtigen Gründen ohne Einhaltung der Kündigungsfrist.
-2 Der Akzessist hat Anspruch auf Ausstellung eines Arbeitszeugnisses im Sinn von Art. 11 des Personalgesetzes 7).
-§ 13
-Dieses Reglement tritt am 1. Oktober 1934 in Kraft.
 Fussnoten:
-Amtsblatt 1934 S. 1037; Rechtsbuch 1964, Nr. 344
-1) SHR 173.810.
-2) Fassung gemäss B des Obergerichts vom 13. August 1993, in Kraft getreten
-am 1. September 1993 (Amtsblatt 1993, S. 893).
-3) Fassung gemäss B des Obergerichts vom 14. Dezember 1987, in Kraft
-getreten am 1. Januar 1988 (Amtsblatt 1987, S. 1163).
-4) Fassung gemäss B des Obergerichts vom 24. Dezember 1993, in Kraft
-getreten am 1. Januar 1994 (Amtsblatt 1993, S. 1436).
-5) Eingefügt gemäss B des Obergerichts vom 24. Mai 1963.
-6) Fassung gemäss B des Obergerichts vom 23. Dezember 1999, in Kraft
-getreten am 1. Januar 2000 (Amtsblatt 2000, S. 23).
-7) SHR 180.100.
+1) SHR 101.000.
+2) SHR 180.111.
+3) SR 220.
+4) SHR 173.812.
+5) Amtsblatt 2008, S. 1981.
+
+4
+
+Schaffhauser Rechtsbuch 1997
