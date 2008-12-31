@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2006, 2007 und 2008"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/19638/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/19640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -120,10 +120,14 @@ b) ein Depotgeld für das Kontroll- und Statistikheft: 100 Franken.
 2 Die Inhaber des Patentes F oder G, die kein Patent A, B, C oder für die
 Hirschjagd besitzen, müssen diese Beträge ebenfalls bezahlen.
 Art. 3
+
 Ausstellungsdaten
+
 1 Die Patente A, B und C und das Patent für die Hirschjagd werden bis
+
 zum 1. September des laufenden Jahres ausgestellt.
 2 Nach dieser Frist können diese Patente nicht mehr geändert werden. Ihre
+
 Rückzahlung unter den Bedingungen nach Artikel 22 Abs. 4 JaG bleibt
 vorbehalten.
 3 Die Patente D, E, E Kormoran, F, G und H werden bis zum 31.
@@ -264,9 +268,14 @@ des Reglementes über die Ausübung der Jagd ausfüllen. Die erlegten
 Gämsen müssen auf der Heimkehr einem Wildhüter-Fischereiaufseher
 vorgewiesen werden.
 Art. 7
+
 Herbstjagd im Flachland
+
 1 Das Patent B berechtigt den Inhaber, folgendes Wild abzuschiessen:
-– ein männliches Reh von 13 kg oder mehr, ein weibliches Reh (mit
+
+–
+
+ein männliches Reh von 13 kg oder mehr, ein weibliches Reh (mit
 Ausnahme der führenden Rehgeiss) von 13 kg oder mehr und ein Reh
 mit einem Gewicht von weniger als 13 kg, wenn der Inhaber für drei
 Rehe bezahlt hat. Die Rehe von 13 kg oder mehr können durch Rehe
@@ -379,6 +388,7 @@ erlegt:
 bis 100 CIC-Punkten;
 – 200 Franken für den Abschuss eines männlichen Hirsches mit Geweih
 von 101 bis 120 CIC-Punkten;
+
 8
 
 Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
@@ -404,8 +414,11 @@ Abschuss dieser Tiere abgeschlossen.
 Bestimmungen der Absätze 4 und 5 zu vollziehen. Ein Telefonbeantworter
 (026 305 23 53) gibt Auskunft über den Verlauf der Hirschjagd.
 Art. 9
+
 Nachjagden
+
 1 Falls die Regulierung der Schalenwildbestände durch die normale Jagd
+
 nach dieser Verordnung im Vergleich zum Gleichgewicht zwischen Wald
 und Wild und zu den Schäden, die an den landwirtschaftlichen Kulturen
 verursacht werden, nicht ausreicht, organisiert das Amt Nachjagden.
@@ -417,13 +430,15 @@ Tiere erlegen, auf die eine Nachjagd durchgeführt wird.
 4 Das Amt regelt die übrigen Einzelheiten der Nachjagden.
 Art. 10
 Herbstjagd auf Federwild im Flachland
-1 Das Patent C berechtigt den Inhaber, folgendes Wild im Flachland
+Das Patent C berechtigt den Inhaber, folgendes Wild im Flachland
 abzuschiessen:
 a) fünf Fasane, davon höchstens eine Henne,
 – vom 18. September bis 30. Oktober 2006,
 – vom 17. September bis 31. Oktober 2007,
 – vom 22. September bis 30. Oktober 2008,
 mit Ausnahme der Dienstage und der Freitage;
+
+1
 
 9
 
@@ -457,8 +472,11 @@ laufenden Jahres gestattet.
 Neuenburger-, des Murten-, des Schiffenen- und des Greyerzersees nicht
 gestattet.
 Art. 11
+
 Jagd auf Haarraubwild im Gebirge
+
 1 Das Patent D berechtigt den Inhaber, in den Gebirgsgegenden, jedoch
+
 nur in den Gebäuden und deren unmittelbaren Umgebung, Füchse, Dachse,
 Steinmarder und Baummarder abzuschiessen.
 2 Diese Jagd ist gestattet:
@@ -482,7 +500,7 @@ mit Ausnahme der Freitage.
 4 Für diese Jagd darf das Wild nur mit Schrot abgeschossen werden.
 Art. 12
 Jagd auf Wildschweine im Gebirge
-1 Das Patent D berechtigt den Inhaber, in den Wildsektoren Nr. 0507
+Das Patent D berechtigt den Inhaber, in den Wildsektoren Nr. 0507
 (Schwyberg und Umgebung), 0508 (Ättenberg und Umgebung), 0511 (Les
 Recardets, Bürglenberg, Spielmannda und Umgebung), 0702 (Biffé und
 Umgebung), 0703 (Les Merlas, Dent-du-Bourgo, Dent-de-Broc und
@@ -501,9 +519,11 @@ werden. Der Einsatz von Schweisshunden für die Nachsuche von
 angeschossenem Wild ist gestattet.
 5 Bachen, die gestreifte Frischlinge führen dürfen nicht geschossen
 werden.
+1
+
 Art. 13
 Jagd auf Haarraubwild und Wildschweine im Flachland
-1 Das Patent D berechtigt den Inhaber, im Flachland folgendes Wild
+Das Patent D berechtigt den Inhaber, im Flachland folgendes Wild
 abzuschiessen:
 – Füchse, Dachse, Steinmarder, Baummarder und verwilderte
 Hauskatzen sowie Krähenvögel nach Artikel 7;
@@ -512,6 +532,8 @@ führen).
 2 Die Jagd auf Haarraubwild und Krähenvögel ist gestattet:
 – vom 2. November 2006 bis 14. Februar 2007
 (Dachse: bis 15. Januar 2007),
+1
+
 11
 
 Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
@@ -528,15 +550,27 @@ mit Ausnahme der Freitage.
 3 Die Jagd auf Wildschweine ist gestattet:
 – vom 2. November bis 30. Dezember 2006, 1)
 – vom 3. November bis 31. Dezember 2007,
-– vom 3. November bis 31. Dezember 2008,
-1) Verlängert
+– vom 3. November bis 31. Dezember 2008, 2)
+1)
 
-bis 31.1.2007 durch die Verordnung vom 15.12.2006 (ASF
+Verlängert bis 31.1.2007 durch die Verordnung vom 15.12.2006 (ASF
 2007_005).
-Jagd auf Wildschweine in den Wildsektoren 1402 (Vallon, Delley, Portalban,
-Gletterens), 1406 (Forel, Autavaux, Estavayer) und 1407 (Morens,
-Montbrelloz, Sévaz) bis 28.2.2007 durch die Verordnung vom 29.1.2007 (ASF
-2007_024) verlängert.
+Jagd auf Wildschweine in den Wildsektoren 1402 (Vallon, Delley,
+Portalban, Gletterens), 1406 (Forel, Autavaux, Estavayer) und 1407
+(Morens, Montbrelloz, Sévaz) durch die Verordnung vom 29.1.2007 (ASF
+2007_024) bis 28.2.2007 verlängert.
+
+2)
+
+Jagd auf Wildschweine in den Wildsektoren 0202 (Le Mouret, Burgerwald,
+Joux-sous-le-Cousimbert), 0203 (Hauterive, Ependes, Treyvaux, Rossens,
+Pont-la-Ville), 0504 (Plasselb, Oberschrotwald, Chnöwis, Gurli), 0505
+(Plasselbschlund), 0506 (Plasselbschlund, Kapberg, Torry, La Berra),
+1101 (Vully), 1303 (Cheyres, Châtillon, Lully), 1304 (Cheyres, Châbles,
+Font), 1402 (Vallon, Delley, Portalban, Gletterens), 1406 (Font, Autavaux,
+Estavayer-le-Lac), 1407 (Morens, Montbrelloz, Sévaz), mit Ausnahme der
+Wildschutzgebiete und Teilschutzgebiete, durch die Verordnung vom
+19.12.2008 (ASF 2008_165) bis 31.1.2009 verlängert.
 
 mit Ausnahme der Freitage. Ist die Anzahl der während dieser Perioden
 abgeschossenen Wildschweine ungenügend, so kann die Direktion der
@@ -552,6 +586,13 @@ Schrot abgeschossen werden. Die Verwendung von Schrotkörnern ist für
 den Abschuss des Wildschweins verboten. Für die Treibjagd auf
 Wildschweine ist der Kugelschuss mit der Waffe mit gezogenem Lauf
 gestattet.
+
+12
+
+Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+
+922.15
+
 Art. 14
 
 Jagd auf Wildschweine im Wasser- und Zugvogelreservat
@@ -562,12 +603,6 @@ Wildschweine gestattet.
 2 Diese Jagd ist gestattet:
 – vom 2. Oktober 2006 bis 31. Januar 2007,
 – vom 1. Oktober 2007 bis 31. Januar 2008,
-12
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 – vom 1. Oktober 2008 bis 31. Januar 2009,
 ausser an Dienstagen und Freitagen im Monat Oktober und an Freitagen in
 den Monaten November, Dezember und Januar;
@@ -597,7 +632,16 @@ Winterjagd auf Wasserwild an den Ufern der Wasserläufe,
 Seen und Teichen
 1 Das Patent E berechtigt den Inhaber, das Wasserwild und die
 Krähenvögel nach Artikel 7 im Flachland abzuschiessen:
-– auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
+
+13
+
+Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+
+922.15
+
+–
+
+auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
 Abschnitte, die sich in Wildschutzgebieten befinden: Saane, Glane,
 Neirigue, Sionge, Sonnaz, Bibera (mit den Kanälen von Fräschels und
 Galmiz), Broye, Broyekanal, Arbogne (nur auf dem Gebiet von
@@ -607,18 +651,8 @@ Sense, Warme und Kalte Sense, Taverna, Courtepin-Bach und Corjon;
 des Montsalvens-Sees (einschliesslich der in der Gebirgsgegend
 gelegenen Uferbereiche) sowie des Lessoc- und des Lussysees, mit
 Ausnahme der Gebiete, die sich in Wildschutzgebieten befinden;
-13
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-–
-
-922.15
-
-auf den Teichen von Lentigny, Grandsivaz (Gours) und Villarimboud.
-
+– auf den Teichen von Lentigny, Grandsivaz (Gours) und Villarimboud.
 2 Diese Jagd ist gestattet:
-
 – vom 2. Dezember 2006 bis 31. Januar 2007,
 – vom 1. Dezember 2007 bis 31. Januar 2008,
 – vom 1. Dezember 2008 bis 31. Januar 2009,
@@ -644,6 +678,13 @@ Das Patent G berechtigt den Inhaber, vom 1. Oktober bis 31. Januar auf
 dem Murtensee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat vom 19. Februar 1998 über die Jagd auf dem Murtensee
 festgesetzt wurden, abzuschiessen.
+
+14
+
+Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
+
+922.15
+
 Art. 18
 
 Jagd auf dem Greyerzer-, dem Schiffenen- und dem
@@ -654,13 +695,6 @@ Montsalvenssee
 – vom 1. Oktober 2008 bis 31. Januar 2009,
 ausser an Dienstagen und Freitagen im Oktober und an Feitagen in den
 Monaten November, Dezember und Januar, auf dem Greyerzer-, dem
-
-14
-
-Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
-
-922.15
-
 Montsalvens- und dem Schiffenensee das Wasserwild nach Artikel 7 vom
 Schiff aus abzuschiessen.
 2 Der Abschuss der Kormorane ist auf dem Greyerzer- und dem
@@ -676,9 +710,14 @@ erlaubt:
 ausser an Dienstagen und Freitagen.
 3. KONTROLLE DES ERLEGTEN WILDES
 Art. 20
+
 Kontrollformulare und Kontrollmarken
+
 1 Mit dem Patent A werden entsprechend den bezahlten Taxen abgegeben:
-– ein Kontrollformular und eine Kontrollmarke (Armband) für die
+
+–
+
+ein Kontrollformular und eine Kontrollmarke (Armband) für die
 Gämse;
 – Kontrollformulare für Wildschweine.
 2 Mit dem Patent B werden entsprechend den bezahlten Taxen abgegeben:
@@ -686,13 +725,6 @@ Gämse;
 – eine oder zwei Kontrollmarken (Armband) für das Reh von 13 kg oder
 mehr;
 – eine Kontrollmarke (Armband) für das Reh von weniger als 13 kg;
-– Kontrollformulare für Wildschweine.
-3 Mit dem Patent C werden entsprechend den bezahlten Taxen abgegeben:
-– fünf Kontrollmarken für die Fasane.
-4 Mit dem Patent für die Hirschjagd werden abgegeben:
-– ein Kontrollformular und eine Kontrollmarke (Armband) für den
-Hirsch.
-5 Mit dem Patent D werden abgegeben:
 15
 
 Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
@@ -701,11 +733,28 @@ Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
 
 922.15
 
-Kontrollformulare für das Wildschwein.
+Kontrollformulare für Wildschweine.
 
+3 Mit dem Patent C werden entsprechend den bezahlten Taxen abgegeben:
+
+–
+
+fünf Kontrollmarken für die Fasane.
+
+4 Mit dem Patent für die Hirschjagd werden abgegeben:
+
+–
+
+ein Kontrollformular und eine Kontrollmarke (Armband) für den
+Hirsch.
+5 Mit dem Patent D werden abgegeben:
+– Kontrollformulare für das Wildschwein.
 Art. 21
+
 Irrtümlich erlegte Tiere
+
 1 Im Falle eines irrtümlichen Abschusses und soweit die in Artikel 44 Abs.
+
 2 JaAusR festgelegten Bedingungen erfüllt sind, muss der Jäger folgende
 Entschädigungen bezahlen:
 – 200 Franken für einen Gämsbock im Alter von 3½ Jahren und älter
@@ -730,10 +779,7 @@ umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt;
 mit einem Sender oder Ortungsgerät erlegt, wird das Tier beschlagnahmt.
 3 Wird ein Gänsesäger oder eine nach dem kantonalen Recht geschützte
 Ente erlegt (namentlich: Knäckente, Schnatterente, Pfeiffente, Spiessente,
-Löffelente, Schellente), so muss das Tier einem WildhüterFischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
-Jäger muss eine Entschädigung von 30 Franken bezahlen.
-4 Das Amt setzt die Entschädigungen fest, die im Falle von irrtümlichen
-Abschüssen bei den Nachjagden zu bezahlen sind.
+Löffelente, Schellente), so muss das Tier einem Wildhüter-
 
 16
 
@@ -741,6 +787,10 @@ Ausübung der Jagd in den Jahren 2006, 2007 und 2008 – V
 
 922.15
 
+Fischereiaufseher abgegeben werden; das Tier wird beschlagnahmt. Der
+Jäger muss eine Entschädigung von 30 Franken bezahlen.
+4 Das Amt setzt die Entschädigungen fest, die im Falle von irrtümlichen
+Abschüssen bei den Nachjagden zu bezahlen sind.
 4. STRAF- UND SCHLUSSBESTIMMUNGEN
 Art. 22
 Übertretungen
