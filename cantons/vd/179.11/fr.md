@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "179.11"
 title: "LOI sur la profession d'agent d'affaires breveté"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9a30016e-b087-4e2a-89b3-5df25ba53be7/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/97c7c4b9-0898-4d59-9740-4ce85038a461/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20780"
 format: "portal-html"
 ---
@@ -460,21 +460,13 @@ décrète
 
 <sup>3</sup> Si l'une des parties régulièrement citée, fait défaut, la Chambre peut néanmoins procéder à l'instruction et rendre sa décision.
 
-<sup>4</sup> La Chambre peut prononcer les peines du blâme et de l'amende.
+<sup>4</sup> La Chambre peut prononcer les peines prévues à l'article 64, alinéa 1.
 
-###### Art. 69[^64]
-
-<sup>1</sup> Lorsque la Chambre, après instruction de l'enquête, estime qu'il y a lieu de prononcer une peine plus sévère, elle transmet la cause, avec son préavis, au Tribunal cantonal.
-
-<sup>2</sup> Celui-ci peut, d'office ou sur réquisition, ordonner un complément d'enquête.
-
-<sup>3</sup> Les dispositions de l'article 68 sont applicables à la procédure devant le Tribunal cantonal.
-
-<sup>4</sup> Le Tribunal cantonal peut prononcer une des peines prévues à l'article 64.
+###### Art. 69 …[^64]
 
 ###### Art. 70[^65]
 
-<sup>1</sup> La Chambre ou le Tribunal cantonal peut mettre tout ou partie des frais de l'enquête et un émolument de vingt à trois cents francs à la charge de l'agent d'affaires breveté frappé d'une peine disciplinaire ou, en cas de plainte abusive, à la charge du dénonçant.
+<sup>1</sup> La Chambre peut mettre tout ou partie des frais de l'enquête et un émolument de cent à mille francs à la charge de l'agent d'affaires breveté frappé d'une peine disciplinaire ou, en cas de plainte abusive, à la charge du dénonçant.
 
 <sup>2</sup> Cette décision vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^60] .
 
@@ -490,9 +482,11 @@ décrète
 
 ###### Art. 72[^67]
 
-<sup>1</sup> Sous réserve de la disposition qui précède, les décisions de la Chambre et celles du Tribunal cantonal sont sans recours. Elles sont prises à la majorité des voix, sont rendues par écrit et communiquées à l'agent d'affaires breveté dans toute leur teneur, aux autres parties dans la mesure où elles les concernent personnellement. La communication a lieu sous pli recommandé. La Chambre reçoit une copie complète des décisions du Tribunal cantonal.
+<sup>1</sup> Sous réserve de la disposition qui précède, les décisions de la Chambre sont prises à la majorité des voix. Elles sont communiquées à l'agent d'affaires breveté dans toute leur teneur, aux autres parties seulement dans la mesure où elles les concernent personnellement.
 
-###### Art. 73[^68]
+<sup>2</sup> Les décisions de la Chambre sont susceptibles d'un recours au Tribunal cantonal. La loi sur la procédure administrative[^68] est applicable.
+
+###### Art. 73[^69]
 
 <sup>1</sup> Les décisions de la Chambre et celles du Tribunal cantonal peuvent, en tout temps, faire l'objet d'une demande de révision, lorsque des faits ou des moyens de preuve sérieux et dont l'autorité disciplinaire n'a pas eu connaissance viennent à être invoqués. Le droit de demander la révision n'appartient qu'à l'agent d'affaires breveté et, en cas de décès de celui-ci, à son conjoint, son partenaire enregistré, ses ascendants ou descendants.
 
@@ -583,9 +577,9 @@ décrète
 [^65]: Historique: Modif. 7 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 10 du 25.09.2012 (Introduction Art. 11a; entrée en vigueur au 01.01.2013; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 34, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 37, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 38, Al. 1 ch.5; entrée en vigueur au 01.01.2013; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 41a; entrée en vigueur au 01.01.2013; Introduction Art. 42, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 48, Al. 1bis,3; entrée en vigueur au 01.01.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.01.2013; Introduction Art. 67a; entrée en vigueur au 01.01.2013; Introduction Art. 67b; entrée en vigueur au 01.01.2013; Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 1bis; entrée en vigueur au 01.01.2013)
 [^66]: Historique: Modif. 9 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 10 du 25.09.2012 (Introduction Art. 11a; entrée en vigueur au 01.01.2013; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 34, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 37, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 38, Al. 1 ch.5; entrée en vigueur au 01.01.2013; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 41a; entrée en vigueur au 01.01.2013; Introduction Art. 42, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 48, Al. 1bis,3; entrée en vigueur au 01.01.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.01.2013; Introduction Art. 67a; entrée en vigueur au 01.01.2013; Introduction Art. 67b; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 1bis; entrée en vigueur au 01.01.2013; Modification Al. 1,2; entrée en vigueur au 01.01.2013; Abrogation Al. 4; entrée en vigueur au 01.01.2013)
 [^67]: Historique: Modif. 7 du 28.10.2008 (Modification Art. 72; entrée en vigueur au 01.01.2009) / Modif. 10 du 25.09.2012 (Introduction Art. 11a; entrée en vigueur au 01.01.2013; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 34, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 37, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 38, Al. 1 ch.5; entrée en vigueur au 01.01.2013; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 41a; entrée en vigueur au 01.01.2013; Introduction Art. 42, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 48, Al. 1bis,3; entrée en vigueur au 01.01.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.01.2013; Introduction Art. 67a; entrée en vigueur au 01.01.2013; Introduction Art. 67b; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 1bis; entrée en vigueur au 01.01.2013; Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^68]: Historique: Modif. 6 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 10 du 25.09.2012 (Introduction Art. 11a; entrée en vigueur au 01.01.2013; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 34, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 37, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 38, Al. 1 ch.5; entrée en vigueur au 01.01.2013; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 41a; entrée en vigueur au 01.01.2013; Introduction Art. 42, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 48, Al. 1bis,3; entrée en vigueur au 01.01.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.01.2013; Introduction Art. 67a; entrée en vigueur au 01.01.2013; Introduction Art. 67b; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 1bis; entrée en vigueur au 01.01.2013; Abrogation Art. 73; entrée en vigueur au 01.01.2013)
-[^69]: Code civil suisse du 10 décembre 1907, RS 210
-[^70]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^68]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^69]: Historique: Modif. 6 du 19.12.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 10 du 25.09.2012 (Introduction Art. 11a; entrée en vigueur au 01.01.2013; Introduction Art. 29, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 34, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 37, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 38, Al. 1 ch.5; entrée en vigueur au 01.01.2013; Introduction Art. 41, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 41a; entrée en vigueur au 01.01.2013; Introduction Art. 42, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Art. 48, Al. 1bis,3; entrée en vigueur au 01.01.2013; Introduction Art. 67, Al. 2-5; entrée en vigueur au 01.01.2013; Introduction Art. 67a; entrée en vigueur au 01.01.2013; Introduction Art. 67b; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 1bis; entrée en vigueur au 01.01.2013; Abrogation Art. 73; entrée en vigueur au 01.01.2013)
+[^70]: Code civil suisse du 10 décembre 1907, RS 210
 [^71]: Code pénal suisse du 21.12.1937, RS 311.0
 [^72]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^73]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
