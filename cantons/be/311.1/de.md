@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119953/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -229,18 +229,25 @@ Neuanordnung von Weisungen.
 2. Gesuche um Übernahme des Vollzuges eines von einem bernischen Gericht ausgesprochenen
 Strafurteils durch das Ausland an das Bundesamt für Polizeiwesen (Art. 100 IRSG) zu stellen.
 [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4.]
-5 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
+5 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
-[BSG 155.21]. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4.]
+Verwaltungsrechtspflege (VRPG) [BSG 155.21] [Fassung vom 10. 4. 2008] . [Die Absätze 4 und 5 entsprechen
+den bisherigen Absätzen 3 und 4.]
 
 Art. 25 [Fassung vom 14. 12. 2004]
-
 Justiz-, Gemeinde- und Kirchendirektion
 1 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion ist für die Ansetzung der
 
 Zahlungsfrist, Anordnung von Ratenzahlung, Fristverlängerung, Anordnung von sofortiger Bezahlung oder
 Sicherheitsleistung sowie der Betreibung gemäss Artikel 35 Absatz 1 bis 3 StGB verantwortlich.
 2 Sie ist die kantonale Koordinationsstelle im Sinne von Artikel 367 Absatz 5 StGB.
+
+Art. 25a [Eingefügt am 10. 4. 2008]
+Obergericht
+1 Die Strafkammern des Obergerichts beurteilen als letzte kantonale Instanz Beschwerden gegen
+
+Verfügungen und Entscheide über den Vollzug von Strafen und Massnahmen.
+2 Das Verfahren richtet sich nach den Bestimmungen des VRPG [BSG 155.21].
 
 Art. 26 [Fassung vom 14. 12. 2004]
 Strafloser Schwangerschaftsabbruch
@@ -281,6 +288,7 @@ Massnahme,
 Bewährungshilfe angeordnet oder die Weisungen erteilt hat,
 13. Artikel 63b Absatz 4: Anrechnung der ambulanten Behandlung auf die Strafe, Aufschub des
 Vollzugs,
+
 14. Artikel 63b Absatz 5: Anordnung einer stationären therapeutischen Massnahme,
 15. Artikel 64a Absatz 2: Verlängerung der Probezeit,
 16. Artikel 64a Absatz 3: Rückversetzung,
@@ -288,7 +296,6 @@ Vollzugs,
 18. Artikel 67a Absätze 3 bis 5: Einschränkung oder Aufhebung des Berufsverbotes,
 19. Artikel 73 Absatz 3: Zusprechung von Schadenersatz und Genugtuung ausserhalb des
 Strafurteils,
-
 20. Artikel 87 Absatz 3: Verlängerung der Bewährungshilfe, Verlängerung und Neuanordnung der
 Weisungen,
 21. Artikel 107 Absatz 3: Vollstreckung der Busse.
@@ -344,11 +351,11 @@ Bundesgesetzes über die Hilfe an Opfer von Straftaten [SR 312.5] beurteilt.
 
 Titel IVa: Ausländerrecht [Eingefügt am 25 .6. 1996]
 Art. 31 [Eingefügt am 25. 6. 1996]
-1 Das Haftgericht ist endgültig zuständig für die Überprüfung der Rechtmässigkeit und Angemessenheit
+1 Das Haftgericht ist kantonal letztinstanzlich [Fassung vom 29. 10. 2008] zuständig für die Überprüfung der
 
-der Vorbereitungs- und Ausschaffungshaft nach Artikel 13c Absatz 2 des Bundesgesetzes vom 26. März
-1931 über Aufenthalt und Niederlassung der Ausländer [SR 142.20] (ANAG) und für den Entscheid über
-Haftentlassungsgesuche nach Artikel 13c Absatz 4 ANAG.
+Rechtmässigkeit und Angemessenheit der Vorbereitungs- und Ausschaffungshaft nach Artikel 13c Absatz
+2 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer [SR 142.20]
+(ANAG) und für den Entscheid über Haftentlassungsgesuche nach Artikel 13c Absatz 4 ANAG.
 2 Der Regierungsrat erlässt die nötigen Vorschriften über Niederlassung und Aufenthalt ausserkantonaler
 
 Schweizerbürger und Ausländer.
@@ -381,6 +388,7 @@ insbesondere:
 Kanton Bern;
 3. der Beschluss des Grossen Rates vom 13. März 1868 betreffend Auslegung des Artikels 168 des
 Strafgesetzbuches;
+
 4. die Erklärung des Grossen Rates vom 30. November 1874 betreffend den Artikel 164 des
 Strafgesetzbuches;
 5. die Erklärung des Grossen Rates vom 30. November 1874 betreffend die Ersetzung der
@@ -433,6 +441,7 @@ Anhang
 3.6.1940 G
 GS V/618, in Kraft am 1. 1. 1942
 Änderungen
+
 10.2.1952 G
 über den Ausbau der Rechtspflege, GS 1952/59, in Kraft am 1. 8. 1952
 7.2.1954 G
@@ -441,7 +450,6 @@ GS V/618, in Kraft am 1. 1. 1942
 über Erziehungs- und Versorgungsmassnahmen, GS 1965/229, 230 (Art. 74 Abs. 2 Buchst. d), BSG
 860.3, in Kraft am 1. 1. 1966
 17.4.1966 G
-
 über die Vorführung von Filmen, GS 1966/113 (Art. 33), [Aufgehoben durch BAG 03–121], in Kraft am 1. 4.
 1967
 7.6.1970 G
@@ -485,6 +493,7 @@ BAG 03–112, in Kraft am 1. 1. 2004
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 IV.
 Übergangsbestimmungen zur Änderung des EG StGB
+
 Das Gericht, welches das rechtskräftige Urteil gefällt hat, nimmt innerhalb von zwölf Monaten seit dem
 Inkrafttreten des neuen Rechts die Überprüfung der nach altem Recht angeordneten Verwahrungen vor
 (VI Ziff. 2 Abs. 2 der Übergangsbestimmungen zur Änderung vom 13.12.2002 des Schweizerischen
@@ -494,5 +503,8 @@ BAG 06–130, in Kraft am 1. 1. 2007
 12.6.2006 G
 über Handel und Gewerbe, BAG 06–131 (II.), in Kraft am 1. 1. 2007
 11.3.2007 G
-
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009

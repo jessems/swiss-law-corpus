@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119953/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119963/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -232,10 +232,9 @@ internationale);
 2. pour transmettre à l'Office fédéral de la police des demandes de délégation pour l'exécution à
 l'étranger d'un jugement pénal prononcé par un tribunal bernois (art. 100 EIMP). [Anciens alinéas
 3 et 4]
-5 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
+5 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
-[RSB 155.21]. [Anciens alinéas 3 et 4]
-
+administratives (LPJA) [RSB 155.21]. [Teneur du 10. 4. 2008]
 Art. 25 [Teneur du 14. 12. 2004]
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
 1 Le service compétent de la Direction de la justice, des affaires communales et des affaires
@@ -244,6 +243,13 @@ ecclésiastiques est l’autorité chargée de fixer le délai de paiement, d’
 de prolonger les délais, d’exiger le paiement immédiat, de demander des sûretés et d’intenter une
 poursuite pour dettes en application de l’article 35, alinéas 1 à 3 CPS [RS 311.0].
 2 Il est le service cantonal de coordination au sens de l’article 367, alinéa 5 CPS.
+
+Art. 25a [Introduit le 10. 4. 2008]
+Cour suprême
+1 Les chambres pénales de la Cour suprême connaissent en qualité de dernière instance cantonale des
+
+recours contre les décisions et décisions sur recours relatives à l’exécution des peines et des mesures.
+2 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
 
 Art. 26 [Teneur du 14. 12. 2004]
 Interruption de grossesse non punissable, compétence [Teneur du 14. 12. 2004]
@@ -277,6 +283,7 @@ peine privative de liberté;
 8. article 62a, alinéas 3 et 5: réintégration et mesure de substitution;
 9. article 62a, alinéa 6: décision au sens de l’article 95, alinéas 4 et 5, dans la mesure où le tribunal
 a imposé une assistance de probation et des règles de conduite;
+
 10. article 62c, alinéas 2, 3, 4 et 6: suspension du reste de la peine, décision ordonnant une nouvelle
 mesure;
 11. article 63, alinéa 4: prolongation du traitement ambulatoire;
@@ -284,7 +291,6 @@ mesure;
 a imposé une assistance de probation et des règles de conduite;
 13. article 63b, alinéa 4: imputation du traitement ambulatoire sur la peine, suspension du reste de la
 peine;
-
 14. article 63b, alinéa 5: décision ordonnant une mesure thérapeutique institutionnelle;
 15. article 64a, alinéa 2: prolongation du délai d’épreuve;
 16. article 64a, alinéa 3: réintégration;
@@ -328,6 +334,7 @@ Modification au Code de procédure pénale
 Le Code de procédure pénale du 20 mai 1928 [RSB 321.1] est modifié et complété de la façon suivante:
 Titre IV: Aide aux victimes d'infractions [Teneur du 26. 6. 2003]
 Art. 30 [Introduit le 15. 3. 1995]
+
 Compétence
 1 La Direction de la santé publique et de la prévoyance sociale se charge de l'exécution de l'aide aux
 
@@ -348,11 +355,11 @@ tribunal pénal statue sur de telles prétentions au même titre que sur les pr�
 application de l'article 9 de la loi fédérale sur l'aide aux victimes d'infractions [RS 312.5].
 Titre IVa: Droit des étrangers [Introduit le 25. 6. 1996]
 Art. 31 [Introduit le 25. 6. 1996]
-1 Le juge de l'arrestation statue définitivement sur la légalité et l'opportunité de la détention en phase
+1 Le juge de l'arrestation statue en dernière instance cantonale [Teneur du 29. 10. 2008] sur la légalité et
 
-préparatoire ou de la détention en vue du refoulement au sens de l'article 13c, 2e alinéa de la loi fédérale
-du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE) [RS 142.20] et sur les demandes de
-levée de détention au sens de l'article 13c, 4e alinéa LSEE.
+l'opportunité de la détention en phase préparatoire ou de la détention en vue du refoulement au sens de
+l'article 13c, 2e alinéa de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers
+(LSEE) [RS 142.20] et sur les demandes de levée de détention au sens de l'article 13c, 4e alinéa LSEE.
 2 Le Conseil-exécutif édicte les dispositions nécessaires sur l'établissement et le séjour des ressortissants
 
 d'autres cantons et des étrangers.
@@ -384,7 +391,6 @@ Entrée en vigueur et abrogations
 3. la décision du Grand Conseil du 13 mars 1868 concernant l'interprétation de l'article 168 du Code
 pénal;
 4. la décision du Grand Conseil du 30 novembre 1874 relative à l'article 164 du Code pénal;
-
 5. la déclaration du Grand Conseil du 30 novembre 1874 relative au remplacement de la peine de
 mort par la réclusion à perpétuité, ainsi que l'abolition de la peine du bannissement;
 6. la loi du 2 mai 1880 portant modification de quelques dispositions de la procédure pénale et du
@@ -433,12 +439,12 @@ Berne, 3 juin 1940
 Au nom du Grand Conseil,
 le président: Meier
 le remplaçant du chancelier: Roos
+
 Approuvée par le Conseil fédéral le 19 novembre 1940
 Appendice
 6.10.1940 L
 BL V/591; en vigueur dès le 1. 1. 1942
 Modifications
-
 10.2.1952 L
 BL 1952/33; L sur la réforme judiciaire; en vigueur dès le 1. 8. 1952
 7.2.1954 L
@@ -483,6 +489,7 @@ vigueur de la présente modification, qu'elles aient été autorisées précéde
 ROB 00–78; en vigueur dès le 1. 1. 2001
 26.6.2003 L
 ROB 03–112; en vigueur dès le 1. 1. 2004
+
 25.6.2003 L
 ROB 04–25 (art. 92); L sur l'exécution des peines et mesures (LEPM); en vigueur dès le 1. 7. 2004
 14.12.2004 L
@@ -492,10 +499,14 @@ Dans un délai de douze mois à compter de l’entrée en vigueur du nouveau dro
 jugement entré en force examine les mesures d’internement ordonnées sous le régime de l’ancien droit
 (section VI, ch.2, al.2 des dispositions transitoires de la modification du Code pénal suisse du 13
 décembre 2002).
-
 8.9.2005 L
 ROB 06–130; en vigueur dès le 1. 1. 2007
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
 11.3.2007 L
 ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
