@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.110"
 title: "Verordnung zum Notariatsgesetz des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20207/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4649"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Vom Eidg. Justiz- und Polizeidepartement genehmigt am 18. 1. 2008.
 SG 292.100.
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 292.110
 
@@ -138,7 +138,7 @@ Bei Beurkundungen für das Ausland können auf Begehren der Erschienenen Verfahr
 dessen materielles Recht die Beurkundung des Geschäfts verlangt.
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 292.110
 
@@ -210,7 +210,7 @@ oder dem Notar nicht zu prüfen. Dies gilt auch dann, wenn die an der
 Versammlung teilnehmenden Personen Erklärungen zu Protokoll abgeben. Ebenso sind schriftliche Erklärungen, deren Vorliegen die leitende Person bestätigt, von der Notarin oder dem Notar nicht zu prüfen.
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
 
 292.110
 
@@ -288,7 +288,7 @@ oder Widerruf letztwilliger Verfügungen, falls diese der Notarin oder
 dem Notar bekannt werden.
 
 7
-1. 1. 2008 78
+1. 1. 2009 81
 
 292.110
 
@@ -357,8 +357,8 @@ abzuliefern. Spätestens 30 Jahre nach Erlöschen der Beurkundungsbefugnis ist d
 2
 
 4. Benützung im Notariatsarchiv aufbewahrten Archivguts
-Justizdepartement
-§ 21. Über schriftliche Gesuche um Benützung von im Notariatsarchiv aufbewahrten Archivguts, das 100 Jahre alt oder jünger ist, entscheidet die Vorsteherin oder der Vorsteher des Justizdepartementes.
+Justiz- und Sicherheitsdepartement 3)
+§ 21.3) Über schriftliche Gesuche um Benützung von im Notariatsarchiv aufbewahrten Archivguts, das 100 Jahre alt oder jünger ist, entscheidet die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes.
 2
 Für die Anfertigung einer Kopie eines Urkundenoriginals oder einer
 Urkundenkopie aus den archivierten Urkundensammlungen wird eine
@@ -369,8 +369,13 @@ Staatsarchiv
 Gebühren werden gemäss der Verordnung betreffend die Erhebung
 von Gebühren durch das Staatsarchiv vom 23. November 2004 erhoben.
 
+3)
+
+§ 21: Titel und Abs. 1 geändert durch § 3 Ziff. 33 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
 9
-1. 1. 2008 78
+1. 1. 2009 81
 
 292.110
 
@@ -385,6 +390,10 @@ Abs. 3 und 4 des Notariatsgesetzes vorzunehmenden Beurteilungen
 von Streitigkeiten über tarifarische und nicht-tarifarische Bemühungen erhebt, richten sich nach den Bestimmungen der Verordnung vom
 20. Juni 1972 zum Gesetz über die Verwaltungsgebühren.
 
+viibis. zuständigkeit4)
+§ 24a.5) Das Justiz- und Sicherheitsdepartement ist das zuständige
+Departement gemäss dem Notariatsgesetz.
+
 viii. schlussbestimmungen
 1. Aufhebung bisherigen Rechts
 a) Die Verordnung betreffend Protokolle der Notare vom 21. Dezember 1971 wird aufgehoben.
@@ -396,5 +405,12 @@ c) Das Reglement über die Prüfung der Notariatskandidaten vom
 2. Publikation, Genehmigung, Wirksamkeit
 Diese Verordnung ist zu publizieren. Sie bedarf der Genehmigung
 des Bundes. Sie wird auf den 1. Januar 2008 wirksam.
+
+4)
+
+§ 24a samt Titel beigefügt durch § 3 Ziff. 33 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+5)
+§ 24a: Siehe Fussnote 4.
 
 10
