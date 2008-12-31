@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/113614/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -552,7 +552,8 @@ l’instruction publique;
 
 o
 
-nomme les responsables d’instituts sur proposition du recteur ou de la rectrice;
+engage [Teneur du 2. 4. 2008] les responsables d’instituts sur proposition du recteur ou de la
+rectrice;
 
 p
 
@@ -560,7 +561,7 @@ adopte le concept de développement de la qualité;
 
 q
 
-nomme le recteur ou la rectrice;
+engage [Teneur du 2. 4. 2008] le recteur ou la rectrice;
 
 r
 
@@ -616,8 +617,8 @@ gère les finances et la fortune de la Haute école pédagogique;
 
 f
 
-nomme, à l’exception des responsables d’instituts, les collaborateurs et les collaboratrices sur
-proposition de leurs responsables respectifs;
+engage [Teneur du 2. 4. 2008] , à l’exception des responsables d’instituts, les collaborateurs et les
+collaboratrices sur proposition de leurs responsables respectifs;
 
 g
 
@@ -630,7 +631,7 @@ approuve les programmes d’études;
 
 i
 
-fait des propositions pour la nomination des responsables d’instituts;
+fait des propositions pour l'engagement [Teneur du 2. 4. 2008] des responsables d’instituts;
 
 k
 
@@ -701,7 +702,6 @@ affaires concernant l’institut qui ne sont déléguées à aucun autre organe.
 3 Les statuts règlent les modalités de détail.
 
 5. Plan de développement, financement, rapports
-
 Art. 45
 Plan de développement
 1 Le plan de développement de la Haute école pédagogique relève à la fois de la compétence du canton
@@ -761,6 +761,7 @@ Dans le cadre des moyens mis à sa disposition, la Haute école pédagogique gè
 personnel selon un système qui lui est propre.
 Art. 52
 Accords sur la participation au financement des hautes écoles
+
 1 Le Conseil-exécutif conclut avec d’autres cantons des accords sur la participation au financement des
 
 hautes écoles.
@@ -824,6 +825,7 @@ de leurs taxes d’études, qu’ils versent en plus de celles-ci.
 taxe pour certaines catégories de personnel de la Haute école pédagogique.
 Art. 58
 Contributions de tiers
+
 1 Sont considérés comme contributions de tiers notamment
 
 a
@@ -919,6 +921,7 @@ l’administration de la Haute école pédagogique.
 école pédagogique, les compétences visées à l’alinéa 2, lettres a, b, d et e et à l’alinéa 3.
 Art. 62
 Direction de l’instruction publique
+
 1 La Direction de l’instruction publique
 
 a
@@ -965,11 +968,9 @@ conseil de l’école, de la direction de l’école ainsi que du recteur ou de 
 2 Recours peut être formé auprès de la commission de recours de la Haute école pédagogique contre les
 
 décisions rendues par d’autres organes de la Haute école pédagogique en vertu de la présente loi.
-3 Recours peut être formé auprès de la Direction de l’instruction publique contre les décisions sur recours
+3 Recours peut être formé auprès du Tribunal administratif contre les décisions sur recours émanant de la
 
-émanant de la commission de recours. La Direction de l’instruction publique statue en dernier ressort, pour
-autant que le recours de droit administratif ne soit pas recevable en vertu de la loi sur la procédure et la
-juridiction administratives.
+commission de recours. [Teneur du 10. 4. 2008]
 4 Le grief d’inopportunité n’est pas recevable dans les recours formés contre des résultats d’examen.
 
 Art. 65
@@ -1188,6 +1189,10 @@ entrée en vigueur le 1er septembre 2005
 Appendice
 8. 9.2004 L
 ROB 05–65; en vigueur dès le 1. 9. 2005
-Modification
+Modifications
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
+2.4.2008 L
+ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
