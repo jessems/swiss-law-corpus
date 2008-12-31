@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.0"
 title: "Arrêté concernant la classification et les missions des corps de sapeurs-pompiers"
 lang: "fr"
-version: "2006-05-17"
-source: "https://www.lexfind.ch/tolv/60635/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/60637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11476"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant la classification et les missions
 des corps de sapeurs-pompiers
 
+Etat au
+1er janvier 2009
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
 vu le règlement d’application de la loi sur la police du feu (RALPF), du 24 juin
@@ -26,18 +29,18 @@ sur la proposition du conseiller d'Etat, chef du Département de la justice, de 
 sécurité et des finances
 arrête:
 
-Article premier 1Afin d'assurer une répartition équitable du matériel et de son
-financement en fonction de leur importance et des risques présents sur leur
-territoire, les corps de sapeurs-pompiers (ci-après: CSP), les centres de
+Article premier3) 1Afin d'assurer une répartition équitable du matériel et de
+son financement en fonction de leur importance et des risques présents sur
+leur territoire, les corps de sapeurs-pompiers (ci-après: CSP), les centres de
 secours (ci-après: CS) et les services d'incendie et de secours (ci-après: SIS)
 sont classés selon les catégories suivantes :
 a) Catégorie 1 (CSP):
-Les Bayards, Fresens, Montalchez, Noiraigue, Les Planchettes, Rochefort
-et Les Verrières.
+Fresens, Montalchez, Les Planchettes, Rochefort, Val-de-Travers (Les
+Bayards et Noiraigue) et Les Verrières.
 b) Catégorie 2 (CSP):
-Brot-Dessous, Buttes, La Côte-aux-Fées, Môtiers, Saint-Sulpice et Travers.
+Brot-Dessous, La Côte-aux-Fées, Val-de-Travers (Buttes, Môtiers, SaintSulpice et Travers).
 c) Catégorie 3 (CSP):
-Bôle, Colombier et Fleurier.
+Bôle, Colombier et Val-de-Travers (Fleurier).
 d) Catégorie 4 (CS):
 Entre deux Lacs, Littoral Ouest, Val-de-Travers et Val-de-Ruz.
 e) Catégorie 7 (SIS):
@@ -54,6 +57,8 @@ FO 2006 No 38
 RSN 861.10
 2)
 RSN 861.100
+3)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 
 1
 
@@ -92,13 +97,13 @@ des inspections des corps de sapeurs-pompiers.
 En cas de carence, le département pourra imposer aux CSP, CS ou SIS
 concernés de prendre les mesures appropriées dans un délai raisonnable.
 Art. 4 1Le présent arrêté entre en vigueur immédiatement, il abroge l'arrêté
-concernant la classification des corps de sapeurs-pompiers du 22 avril 19983).
+concernant la classification des corps de sapeurs-pompiers du 22 avril 19984).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 2
 
