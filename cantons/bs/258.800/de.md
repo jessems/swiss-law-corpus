@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.800"
 title: "Verordnung über das Ausschaffungsgefängnis"
 lang: "de"
-version: "2008-09-14"
-source: "https://www.lexfind.ch/tolv/14204/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3419"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ I. Abschnitt
 Organisation
 § 1.4) Das Ausschaffungsgefängnis des Kantons Basel-Stadt ist eine
 Abteilung des Bereichs Bevölkerungsdienste und Migration (BdM) im
-Sicherheitsdepartement (SiD)5).
+Justiz- und Sicherheitsdepartement (JSD)5).
 2
 Es wird von einer Gefängnisleiterin oder einem Gefängnisleiter geleitet.
 
@@ -34,23 +34,20 @@ Ausschaffungsgefängnis
 verfügte Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft vollzogen.
 Eintritt
 § 3. Der Eintritt in das Ausschaffungsgefängnis erfolgt nach Anordnung der Migrationsbehörde über die Haftleitstelle der Kantonspolizei8).
-2
-Die Inhaftierten werden bei Eintritt über die im Gefängnis geltende
-Hausordnung und die dazugehörigen Merkblätter informiert. Die
-Hausordnung und die Merkblätter sind, wenn immer möglich, in einer
-für sie verständlichen Sprache auszuhändigen.
 
 1)
 
 SR 142.20.
-SG 122.300.
+Dieses G ist aufgehoben. Massgebend ist jetzt das G über den Vollzug der
+Zwangsmassnahmen im Ausländerrecht vom 17. 3. 2010 (SG 122.300).
 3)
 Ingress in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 4)
 §§ 1, 2, 4, 5 samt Titel, 8, 9 samt Titel, 10, 13, 16, 23, 27, 32, 35, 36 und 37 in der
 Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 5)
-§ 1: Jetzt Justiz- und Sicherheitsdepartement (JSD).
+§ 1 Abs. 1 geändert durch § 3 Ziff. 31 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 6)
 Titel des II. Abschn. in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
 2008).
@@ -61,14 +58,19 @@ Titel des II. Abschn. in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
 2)
 
 1
-1. 10. 2008 80
+1. 10. 2010 85
 
 258.800
 
 Stafvollzug · Gefängniswesen
 
-3
+2
 
+Die Inhaftierten werden bei Eintritt über die im Gefängnis geltende
+Hausordnung und die dazugehörigen Merkblätter informiert. Die
+Hausordnung und die Merkblätter sind, wenn immer möglich, in einer
+für sie verständlichen Sprache auszuhändigen.
+3
 Inhaftierten, denen die Hausordnung und die Merkblätter nicht in
 einer für sie verständlichen Sprache ausgehändigt werden können, dürfen dadurch keine Nachteile erwachsen; vorbehalten bleiben Handlungen und Unterlassungen, deren Rechts- und/oder Pflichtwidrigkeit für
 jedermann erkennbar sind (z. B. Drohungen, Tätlichkeiten, Nichtbefolgung der Personalanweisungen usw.).
@@ -95,7 +97,6 @@ eine Aufseherin vorgenommen. Zur Unterstützung können Polizeiorgane des gleich
 3
 Intime Leibesvisitationen dürfen nur durch medizinisch geschulte
 Fachleute gleichen Geschlechts vorgenommen werden.
-
 9)
 
 § 4: Siehe Fussnote 4.
@@ -131,7 +132,8 @@ b) Spazierengehen ohne Kontakt mit anderen Inhaftierten.
 Austritt14)
 § 9.14) Der Austritt aus dem Ausschaffungsgefängnis erfolgt nach Anordnung der Migrationsbehörde über die Haftleitstelle der Kantonspolizei.
 Haftkosten
-§ 10.15) Die Haftkosten gehen zu Lasten des Sicherheitsdepartements16), sofern sie nicht anderen Kantonen, dem Bund oder Drittstaaten in Rechnung gestellt werden können.
+§ 10.15) Die Haftkosten gehen zu Lasten des Justiz- und Sicherheitsdepartements16), sofern sie nicht anderen Kantonen, dem Bund oder
+Drittstaaten in Rechnung gestellt werden können.
 
 12)
 
@@ -141,12 +143,13 @@ Haftkosten
 15)
 § 10: Siehe Fussnote 4.
 16)
-§ 10: Jetzt Justiz- und Sicherheitsdepartement.
+§ 10 geändert durch § 3 Ziff. 31 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 13)
 14)
 
 3
-1. 10. 2008 80
+1. 10. 2010 85
 
 258.800
 
@@ -238,7 +241,7 @@ Titel des VI. Abschn. in der Fassung des RRB vom 9. 9. 2008 (wirksam seit
 21)
 
 5
-1. 10. 2008 80
+1. 10. 2010 85
 
 258.800
 
@@ -330,7 +333,7 @@ Psychosoziale Betreuung und Beratung
 § 28 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 
 7
-1. 10. 2008 80
+1. 10. 2010 85
 
 258.800
 
@@ -410,23 +413,22 @@ einer kurzen Begründung der Bereichsleitung angezeigt werden.
 XI. Abschnitt
 kontrollbesuche / rekursrecht
 Kontrollbesuche
-§ 36.33) Die Vorsteherin oder der Vorsteher des Sicherheitsdepartements34) sowie Mitglieder des Appellationsgerichts als Verwaltungsgericht besuchen die Inhaftierten im Ausschaffungsgefängnis und prüfen
-die ihnen vorgebrachten Anliegen und Beanstandungen, insbesondere
-bezüglich Unterkunft, Verpflegung und Behandlung. Rechtshängige
-Verfahren werden nicht behandelt.
+§ 36.33) Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements34) sowie Mitglieder des Appellationsgerichts als
+Verwaltungsgericht besuchen die Inhaftierten im Ausschaffungsgefängnis und prüfen die ihnen vorgebrachten Anliegen und Beanstandungen, insbesondere bezüglich Unterkunft, Verpflegung und Behandlung. Rechtshängige Verfahren werden nicht behandelt.
 
 31)
 
 § 34: Abs. 1–3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 35: Siehe Fussnote 4.
-33)
 § 36: Siehe Fussnote 4.
 34)
-§ 36: Jetzt Justiz- und Sicherheitsdepartement.
+§ 36 geändert durch § 3 Ziff. 31 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 32)
+33)
 
 9
-1. 10. 2008 80
+1. 10. 2010 85
 
 258.800
 
@@ -435,7 +437,7 @@ Stafvollzug · Gefängniswesen
 Rekursrecht
 § 37.35) Verfügungen der Gefängnisleitung können bei der Bereichsleitung angefochten werden.
 2
-Entscheide der Bereichsleitung können beim Sicherheitsdepartement36) angefochten werden.
+Entscheide der Bereichsleitung können beim Justiz- und Sicherheitsdepartement36) angefochten werden.
 3
 Rekurse sind innert zehn Tagen seit der Eröffnung der Verfügung bei
 der Rekursinstanz anzumelden. Innert 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche
@@ -448,7 +450,8 @@ Schlussbestimmung
 35)
 
 § 37: Siehe Fussnote 4.
-§ 37 Abs. 2: Jetzt Justiz- und Sicherheitsdepartement.
+§ 37 Abs. 2 geändert durch § 3 Ziff. 31 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 37)
 Wirksam seit 23. 11. 2000.
 36)
