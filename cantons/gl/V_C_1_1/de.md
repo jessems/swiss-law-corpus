@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35732/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/35733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "pdf"
 ---
@@ -508,7 +508,7 @@ den Vorgaben des Feuerwehrinspektorates.
 
 GS VI A/1/3
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 11
 
@@ -522,29 +522,25 @@ Rechtsschutz
 1
 
 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und
-seine Ausführungsbestimmungen richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
-2
-Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der
+seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
+2 Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der
 Kantonalen Sachversicherung übertragen, so ist deren Verwaltungskommission die Beschwerdeinstanz gegen die Verfügungen der Fachstelle, des
-Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der Verwaltungskommission unterliegen unter Vorbehalt von Absatz 3 der Beschwerde
-an das Verwaltungsgericht.
-3
-Die Beschwerdeentscheide betreffend Beiträge gemäss Artikel 45 Absatz 3
-sind nicht an das Verwaltungsgericht weiterziehbar.
+Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der
+Verwaltungskommission unterliegen der Beschwerde an das Verwaltungsgericht.
 Art. 48 *
 Strafbestimmungen
 1
+
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörenden Ausführungsbestimmungen sowie gegen Einzelverfügungen
 werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit
 nicht andere Strafbestimmungen anwendbar sind.
-2 Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
+2
+Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
 
 Vl. Übergangs- und Schlussbestimmungen
 Art. 49
 Übergangsbestimmung
-1
-
-Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder
+1 Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder
 einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 2 Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses
 Gesetzes erstellt wurden, sind den neuen Bestimmungen innert nützlicher
@@ -552,6 +548,7 @@ Frist anzupassen, wenn die Schadengefahr besonders gross ist.
 3
 Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund
 des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden.
+
 Art. 50 *
 Aufhebung bisherigen Rechts
 Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird
@@ -574,10 +571,14 @@ Art. (16), 17, 18 Abs. 1 und 2, 19 Abs. 1, 21, 22, 25 bisher zu 23, 24, 25,
 zu (47), 41 bisher zu 48, 42 bisher zu 49, 43 bisher zu 50, 44 bisher
 zu 51 in Kraft ab 1. Januar 2004
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 44)
 Art. 3, 5 (+), 16 Abs. 1 und 3, 20, 22 Abs. 3, 32, 33, 40 Abs. 2, 45
-Abs. 4, 47 in Kraft ab sofort (RVO)
+Abs. 4, (47) in Kraft ab sofort (RVO)
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 516)
+Art. 47 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Ziff. III
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 13
