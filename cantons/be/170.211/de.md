@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130823/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -430,7 +430,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 8. Bollodingen
 
-35. Röthenbach bei Herzogenbuchsee
+35. ... [Aufgehoben am 15. 10. 2008]
 
 9. Busswil bei Melchnau
 
@@ -486,7 +486,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 22. Lotzwil
 
-49. Wanzwil
+49. ... [Aufgehoben am 15. 10. 2008]
 
 23. Madiswil
 
@@ -714,7 +714,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 29. Grosshöchstetten
 
-80. Rüti bei Riggisberg
+80. ... [Aufgehoben am 15. 10. 2008]
 
 30. Guggisberg
 
@@ -1368,3 +1368,7 @@ Anhang 3
 24.10.2007 V
 
 BAG 07–119, in Kraft am 1. 1. 2008
+Änderungen
+15.10.2008 V
+über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
+Kraft am 1. 1. 2009
