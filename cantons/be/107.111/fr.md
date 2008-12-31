@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/129679/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -431,18 +431,16 @@ opposées à l'enregistrement de leurs interventions ou de leurs votes sont tenu
 d'intervenir ou de voter.
 5. Voies de droit
 Art. 31
-1 La procédure de recours et les compétences en la matière sont régies en principe par les dispositions
+1 Les compétences des autorités de la juridiction administrative sont régies en principe par les
 
-de la loi sur la procédure et la juridiction administratives.
-2 Les décisions des établissements et des collectivités du canton (art. 2, 2e al., lit. a LIn [RSB 107.1] ) et
+dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+[Teneur du 22. 10. 2008]
+2 Les décisions concernant la consultation de dossiers des établissements et des collectivités du canton
 
-celles de personnes privées (art. 2, 2e al., lit. c LIn) concernant la consultation de dossiers sont
-susceptibles de recours administratif auprès de la Direction qui assume la surveillance ou auprès de celle
-dont le champ d'activité est le plus proche de l'objet du dossier.
-3 Les décisions des préfets ou des préfètes concernant la consultation de dossiers sont susceptibles de
-
-recours administratif auprès de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques.
+et celles de personnes privées qui assument des tâches publiques cantonales sont susceptibles de
+recours auprès de la Direction qui assume la surveillance ou auprès de celle dont le champ d’activité est le
+plus proche de l’objet du dossier. [Teneur du 22. 10. 2008]
+3 ... [Abrogé le 22. 10. 2008]
 4 Les décisions des organes du Grand Conseil concernant la consultation de dossiers peuvent être
 
 déférées au plénum.
@@ -467,9 +465,9 @@ public la conservent après cette date.
 Art. 35
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-
 1. Ordonnance du 10 décembre 1980 concernant le registre des électeurs (ORE) [RSB
 141.113]:
+
 2. Ordonnance du 30 novembre 1977 sur les communes [Abrogée par O du 16. 12. 1998 sur les
 communes; RSB 170.111]:
 3. Ordonnance du 3 juillet 1991 sur la gestion financière des communes (OGFCo) [Abrogée
@@ -509,3 +507,8 @@ ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur d�
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 8. 2008
+22.10.2008 O
+ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
