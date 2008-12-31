@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.4"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23929/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5395"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ zur Bundesgesetzgebung über die Hilfe an Opfer von
 Straftaten
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 4. Oktober 1991 über die Hilfe an
-Opfer von Straftaten (Opferhilfegesetz, OHG);
-gestützt auf die Verordnung des Bundesrates vom 18. November 1992 über
-die Hilfe an Opfer von Straftaten (Opferhilfeverordnung, OHV);
+gestützt auf das Bundesgesetz vom 23. März 2007 über die Hilfe an Opfer
+von Straftaten (Opferhilfegesetz; OHG);
+gestützt auf die Verordnung des Bundesrates vom 27. Februar 2008 über
+die Hilfe an Opfer von Straftaten (Opferhilfeverordnung; OHV);
 nach Einsicht in die Botschaft des Staatsrates vom 10. Juli 1992;
 auf Antrag dieser Behörde,
 
@@ -51,10 +51,9 @@ Hilfe an Opfer von Straftaten – G
 d) Er kann mit andern Kantonen Abkommen treffen, um bestimmte
 Aufgaben, die sich aus der Bundesgesetzgebung ergeben, an
 gemeinsame Institutionen zu übertragen.
-e) Er erstattet dem Bundesrat Bericht über die Verwendung der
-Finanzhilfe des Bundes (Art. 18 OHG).
-f) Er bestimmt den Tarif der vom Staat nach Massgabe von Artikel 3
-Abs. 4 OHG an die Anwälte ausgerichteten angemessenen
+e) …
+f) Er bestimmt den Tarif der vom Staat nach Massgabe von Artikel 14
+Abs. 1 OHG an die Anwälte ausgerichteten angemessenen
 Entschädigungen.
 Art. 2
 
@@ -64,9 +63,8 @@ Direktion
 
 Gebiet der Hilfe an Opfer von Straftaten.
 2 Sie hat folgende Befugnisse:
-a) Sie sorgt für Beratungsstellen, welche die in Artikel 3 Abs. 2 Bst. a
-und Abs. 3 OHG vorgesehene Soforthilfe und längerfristige Hilfe
-leisten.
+a) Sie sorgt für Beratungsstellen, welche die in den Artikeln 12 ff. OHG
+vorgesehene Soforthilfe und längerfristige Hilfe leisten.
 b) Sie überwacht die privaten Institutionen, denen der Staat Aufgaben auf
 dem Gebiet der Hilfe an Opfer von Straftaten übertragen hat.
 c) Sie trifft die Entscheide und Massnahmen, die dieses Gesetz oder seine
@@ -80,13 +78,15 @@ Das Kantonale Sozialamt (das Amt) hat folgende Befugnisse:
 a) Es informiert über die Hilfe an Opfer von Straftaten.
 b) Es sorgt für die Fachausbildung der mit der Hilfe an Opfer von
 Straftaten betrauten Personen.
-c) Es entscheidet über die Rückerstattung der Kosten der von Dritten
-geleisteten Hilfe gemäss Artikel 3 Abs. 4 OHG.
+c) Es setzt den Kostenbeitrag an die Hilfe Dritter nach Artikel 16 OHG
+fest.
 d) Es zahlt die Beiträge des Staates nach Artikel 6 dieses Gesetzes aus.
 e) Es nimmt die Kostenverteilung nach Artikel 9 Abs. 2 dieses Gesetzes
 vor.
 f) Es trifft die Entscheide betreffend Entschädigung und Genugtuung
-(Art. 11-17 OHG).
+(Art. 19–23 OHG).
+g) Es nimmt mit den anderen Kantonen die Verteilung der Kosten für
+Soforthilfe und längerfristige Hilfe nach Artikel 18 OHG vor.
 
 2
 
@@ -96,7 +96,7 @@ Hilfe an Opfer von Straftaten – G
 
 Art. 4
 Kantonspolizei
-1 Die Kantonspolizei nimmt die Aufgaben wahr, die ihr in Artikel 6 OHG
+1 Die Kantonspolizei nimmt die Aufgaben wahr, die ihr in Artikel 8 OHG
 übertragen werden.
 2 Sie sorgt für die Fachausbildung der mit der Hilfe an Opfer von Straftaten
 betrauten Beamtinnen und Beamten.
@@ -111,10 +111,9 @@ b) Beiträge des Staates
 1 Der Staat übernimmt die Kosten für die Errichtung und den Betrieb der
 Institutionen, denen er Aufgaben überträgt.
 2 Er erstattet diesen Institutionen die Kosten für Leistungen, die sie in
-Anwendung von Artikel 3 Abs. 4 OHG übernommen haben.
-3 Das Entschädigungsverfahren nach den Artikeln 11-17 OHG und die
-Bestimmungen betreffend die unentgeltliche Rechtspflege bleiben
-vorbehalten.
+Anwendung von Artikel 16 OHG übernommen haben.
+3 Die Artikel 19–23 OHG (Entschädigung) und der Artikel 30 OHG
+(Befreiung von Verfahrenskosten) bleiben vorbehalten.
 2. KAPITEL
 Entschädigung und Genugtuung
 Art. 7
@@ -126,29 +125,29 @@ Gesuch
 Kantonalen Sozialamt einreichen.
 2 Das Gesuch muss begründet sein und zudem enthalten:
 a) die Angaben, die die betreffende Person als Opfer im Sinne von Artikel
-2 OHG ausweisen;
+1 OHG ausweisen;
 b) eine bezifferte Schätzung des erlittenen körperlichen und seelischen
 Schadens;
 c) Angaben über allfällige bereits bezogene Entschädigungs- oder
 Genugtuungsleistungen;
-d) allenfalls ein Gesuch um Vorschuss im Sinne von Artikel 15 OHG.
+d) allenfalls ein Gesuch um Vorschuss im Sinne von Artikel 21 OHG.
 3 Das Opfer liefert mit seinem Gesuch auf dem dafür bestimmten Formular
-die für die Berechnung seines Einkommens nach Artikel 12 Abs. 1 OHG
+die für die Berechnung seines Einkommens nach Artikel 20 Abs. 2 OHG
 notwendigen Angaben.
+4 Gesuche um Vorschuss sind innert kurzer Frist zu behandeln.
 3
 
 Hilfe an Opfer von Straftaten – G
 
 32.4
 
-4 Gesuche um Vorschuss sind innert kurzer Frist zu behandeln.
-
 Art. 8
 Auskunftspflicht
-1 Wer ein Entschädigungs- oder Genugtuungsgesuch einreicht, hat der
-Behörde alle für die Behandlung des Gesuches erforderlichen Angaben
-und Unterlagen vorzulegen. Er hat jede Änderung in seiner persönlichen
-oder wirtschaftlichen Situation unverzüglich zu melden.
+1 Wer ein Entschädigungs- oder Genugtuungsgesuch einreicht oder um
+längerfristige Hilfe ersucht, hat der Behörde alle für die Behandlung des
+Gesuches erforderlichen Angaben und Unterlagen vorzulegen. Er hat jede
+Änderung in seiner persönlichen oder wirtschaftlichen Situation
+unverzüglich zu melden.
 2 Die Gerichtsbehörden liefern der zuständigen Behörde in geeigneter
 Form alle für die Behandlung des Gesuches erforderlichen Angaben und
 Dokumente. Nötigenfalls hören sie vorgängig die Personen an, über
@@ -165,7 +164,13 @@ die Kosten für Entschädigung und Genugtuung werden vom Staat
 2 Die Kosten für Soforthilfe und für längerfristige Hilfe werden zu 45 %
 vom Staat und zu 55 % von den Gemeinden getragen. Die
 Kostenverteilung unter den Gemeinden erfolgt jährlich nach Massgabe
-ihres vom Staatsrat bestimmten Finanzkraftindexes.
+ihres
+durch
+die
+zivilrechtliche
+Bevölkerung
+gewichteten
+Finanzkraftindexes, die beide vom Staatsrat bestimmt werden.
 4. KAPITEL
 Rechtsmittel und Strafverfolgung
 Art. 10
@@ -179,19 +184,20 @@ dieses Gesetzes gefällten Entscheide mit Beschwerde gemäss dem Gesetz
 2 Entscheide betreffend Entschädigungs- oder Genugtuungsansprüche
 unterliegen der direkten Beschwerde an das Kantonsgericht. Die Rüge der
 Unangemessenheit ist zulässig.
-3 Gegen Entscheide betreffend die Übernahme der Anwaltskosten nach
-Artikel 3 Abs. 4 OHG sowie gegen die entsprechenden Entscheide über die
+3 Gegen Entscheide über die Soforthilfe und den Kostenbeitrag für die
+Hilfe Dritter nach den Artikeln 13 und 16 OHG sowie gegen die
 4
 
 Hilfe an Opfer von Straftaten – G
 
 32.4
 
-Kostenverteilung nach Artikel 9 Abs. 2 dieses Gesetzes kann innert 30
-Tagen beim Kantonalen Sozialamt vorgängig Einsprache erhoben werden.
+entsprechenden Entscheide über die Kostenverteilung nach Artikel 9 Abs.
+2 dieses Gesetzes kann innert 30 Tagen beim Kantonalen Sozialamt
+vorgängig Einsprache erhoben werden.
 Art. 11
 Strafverfolgung
-1 Die Zuständigkeit für die Beurteilung eines Verstosses gegen Artikel 4
+1 Die Zuständigkeit für die Beurteilung eines Verstosses gegen Artikel 11
 OHG richtet sich nach dem Gesetz über die Gerichtsorganisation.
 2 Die Bestimmungen der Strafprozessordnung sind auf die Verfolgung
 dieser Straftat anwendbar.
@@ -223,15 +229,15 @@ Art. 16
 e) Sozialhilfegesetz
 Das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1) wird wie
 folgt geändert:
-…
 5
 
 Hilfe an Opfer von Straftaten – G
 
+32.4
+
+…
 Art. 17
 …
-
-32.4
 
 Übergangsbestimmung
 
