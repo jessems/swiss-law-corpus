@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure (OMSI)"
 short: "OMSI"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20081212-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les mesures visant au maintien de la sûreté intérieure
 (OMSI)
-du 27 juin 2001 (Etat le 12 décembre 2008)
+du 27 juin 2001 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, 11, al. 1, 17, al. 1, 24a, al. 7 et 8, 26, al. 3, et 30 de la
@@ -34,22 +34,22 @@ contrôle des organes de sûreté.
 
 Section 2
 Répartition des tâches et collaboration des organes de sûreté
-Art. 2
+Art. 23
 
 Confédération
 
-1 L’Office fédéral de la police (office) assure les mesures visant au maintien de la
+1 Le Service d’analyse et de prévention (SAP) assure les mesures visant au maintien
 
-sûreté intérieure conformément à la présente ordonnance, pour autant que ces tâches
-doivent être exercées par la Confédération et qu’elles ne soient pas attribuées à
-d’autres organes.
-2 Au sein de l’office, le Service d’analyse et de prévention (SAP) accomplit les
+de la sûreté intérieure conformément à la présente ordonnance, pour autant que ces
+tâches doivent être exercées par la Confédération et qu’elles ne soient pas attribuées
+à d’autres organes.
+2 Les tâches mentionnées à l’al. 1 comprennent également la préparation en vue de
 
-tâches de l’office. Ces tâches comprennent également la préparation ou l’exécution
-de mesures d’éloignement fondées sur des considérations de politique de sécurité.
-La collaboration entre le SAP et les services de l’office exerçant des activités de
-police judiciaire est réglée dans des directives de l’office, notamment en ce qui
-concerne la transmission d’informations et de renseignements.
+l’exécution par l’Office fédéral de la police (fedpol) de mesures d’éloignement
+fondées sur des considérations de politique de sécurité. La collaboration entre le
+SAP et les services de fedpol exerçant des activités de police judiciaire est réglée
+dans des conventions, notamment en ce qui concerne la transmission d’informations
+et de renseignements.
 
 RO 2001 1829
 1
@@ -57,6 +57,9 @@ RS 120
 2
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3711).
+3
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 
 1
 
@@ -64,17 +67,18 @@ Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1
 
 Sécurité de la Confédération
 
-3 La collaboration de l’office avec les organes de direction de politique de sécurité
-du Conseil fédéral est réglée dans des directives communes du Département fédéral
-de justice et police (département) et du Département fédéral de la défense, de la
-protection de la population et des sports.
-4 L’office renseigne le département sur les activités déployées en faveur du maintien
+3 La collaboration du SAP avec les organes de direction de politique de sécurité du
 
-de la sûreté intérieure:
+Conseil fédéral est réglée dans des directives communes du Département fédéral de
+la défense, de la protection de la population et des sports (DDPS) et du Département
+fédéral de justice et police (DFJP).
+4 Le SAP renseigne le DDPS sur les activités déployées en faveur du maintien de la
+
+sûreté intérieure:
 a.
 
 une fois par année de manière globale, conformément aux directives du
-département, et
+DDPS, et
 
 b.
 
@@ -82,9 +86,9 @@ ponctuellement lors d’événements particuliers susceptibles d’avoir une
 influence sur l’activité gouvernementale ou de représenter une menace aiguë
 pour la sûreté intérieure.
 
-5 Le département informe le Conseil fédéral eu égard aux tâches de direction décri-
+5 Le DDPS et le DFJP informent le Conseil fédéral eu égard aux tâches de direction
 
-tes à l’art. 5, al. 1, de la loi.
+décrites à l’art. 5, al. 1, de la loi.
 Art. 3
 
 Activités de conseil
@@ -101,9 +105,9 @@ Art. 4
 
 Collaboration entre la Confédération et les cantons
 
-1 L’office travaille en étroite collaboration avec la Conférence des commandants des
+1 Fedpol et le SAP travaillent en étroite collaboration avec la Conférence des com-
 
-polices cantonales de Suisse.
+mandants des polices cantonales de Suisse. 4
 2 Le SAP peut se charger de la direction des activités des cantons visant au maintien
 
 de la sûreté intérieure:
@@ -119,24 +123,32 @@ c.
 
 lorsqu’il y a péril en la demeure.
 
-Art. 5
+Art. 55
 
 Collaboration scientifique et technique
 
-1 L’office peut collaborer avec des organes scientifiques et techniques, notamment
+1 Fedpol et le SAP peuvent collaborer avec des organes scientifiques et techniques,
 
-avec le Service scientifique et de recherches de la Ville de Zurich (WFD). La collaboration est réglée par contrat.
-2 Les dispositions du droit fédéral relatives à la protection des données s’appliquent
-
-lorsque l’office mandate des organes scientifiques et techniques. Les organes mandatés sont tenus au secret de fonction.
+notamment avec le Service scientifique et de recherches de la Ville de Zurich
+(WFD). La collaboration est réglée par contrat.
+4
+5
 
 2
 
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
 Mesures visant au maintien de la sûreté intérieure – O
 
-Art. 6
-
 120.2
+
+2 Les dispositions du droit fédéral relatives à la protection des données s’appliquent
+
+aux mandats attribués à des organes scientifiques et techniques. Les organes mandatés sont tenus au secret de fonction.
+Art. 6
 
 Relations avec l’étranger
 
@@ -154,18 +166,12 @@ Collaboration avec les organes militaires
 
 dans l’accomplissement de leurs tâches. L’assistance s’effectue notamment par
 l’échange d’informations, le conseil mutuel dans des domaines spécialisés et la formation réciproque.
-2 Le département et le Département fédéral de la défense, de la protection de la
-
-population et des sports fixent les modalités de la collaboration dans des directives
-communes.
+2 Le DDPS fixe les modalités de la collaboration dans des directives. 6
 3 Dans la période précédant immédiatement la mise sur pied d’un service actif de
 
-l’armée ou dans sa perspective, le département et le Département fédéral de la
-défense, de la protection de la population et des sports peuvent ordonner ensemble la
-collaboration de l’office avec les organes de la sécurité militaire en vue d’appliquer
-des mesures de protection préventives. L’office seconde le Commandement de la
-sécurité militaire, notamment dans le domaine de la protection préventive de l’armée
-contre l’espionnage, le sabotage et d’autres activités illégales.
+l’armée ou dans sa perspective, le DDPS peut décider de l’application de mesures de
+protection préventives. Le SAP seconde le Commandement de la sécurité militaire,
+notamment dans le domaine de la protection préventive de l’armée contre l’espionnage, le sabotage et d’autres activités illégales. 7
 
 Section 3
 
@@ -180,7 +186,9 @@ Mandats d’information généraux
 muniquent spontanément au SAP les informations et renseignements relatifs aux
 domaines suivants:
 
-3
+6
+7
+8
 
 a.
 
@@ -191,14 +199,12 @@ en faisant régner la peur et la terreur;
 b.
 
 service de renseignements prohibé au sens des art. 272 à 274 et 301 du code
-pénal3;
+pénal8;
 
-c.
-
-extrémisme violent: menées déployées par les organisations dont les membres rejettent la démocratie, les droits de la personne humaine ou l’Etat de
-droit et qui, pour atteindre leurs buts, commettent des actes de violence, les
-préconisent ou les soutiennent;
-
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 RS 311.0
 
 3
@@ -207,20 +213,19 @@ RS 311.0
 
 Sécurité de la Confédération
 
-d.
+c.
 
-commerce illicite d’armes et de substances radioactives, et transfert illégal
-de technologies;
+extrémisme violent: menées déployées par les organisations dont les membres rejettent la démocratie, les droits de la personne humaine ou l’Etat de
+droit et qui, pour atteindre leurs buts, commettent des actes de violence, les
+préconisent ou les soutiennent;
 
+d. 9 commerce illicite de substances radioactives, et transfert illégal de technologies;
 e.
 
 autres activités ainsi que menées et événements survenant dans le pays et à
 l’étranger, menaçant la sûreté intérieure ou extérieure de la Suisse;
 
-f.4
-
-actes de violence lors de manifestations sportives.
-
+f.10 actes de violence lors de manifestations sportives.
 2 Les autorités fédérales et cantonales communiquent en outre spontanément et sans
 
 délai au SAP:
@@ -264,24 +269,27 @@ publics et librement accessibles, ainsi que d’enregistrer la surveillance sur 
 
 de police et de sûreté peuvent être remis au SAP s’ils peuvent être utiles à
 l’accomplissement des tâches définies à la section 3 de la loi.
-4 Les dispositions de la section 4 de la présente ordonnance s’appliquent au traite-
 
-ment des enregistrements d’images et de sons effectués sur mandat du SAP ou remis
-à celui-ci. La conservation de ces enregistrements dans un but de documentation est
-réservée, pour autant qu’ils ne puissent être utilisés à des fins d’identification de personnes.
+9
+10
 
 4
 
-4
-
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Introduite par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3711).
 
 Mesures visant au maintien de la sûreté intérieure – O
 
-Art. 9a5
-
 120.2
+
+4 Les dispositions de la section 4 de la présente ordonnance s’appliquent au traite-
+
+ment des enregistrements d’images et de sons effectués sur mandat du SAP ou remis
+à celui-ci. La conservation de ces enregistrements dans un but de documentation est
+réservée, pour autant qu’ils ne puissent être utilisés à des fins d’identification de personnes.
+Art. 9a11
 
 Exploration radio
 
@@ -297,7 +305,7 @@ répertoriés et analysés que s’ils ne sont pas soumis au secret des téléco
 mandater à cet effet.
 4 Les dispositions de l’ordonnance du 15 octobre 2003 sur la conduite de la guerre
 
-électronique6 s’appliquent aux activités et aux mandats ayant trait à l’exploration
+électronique12 s’appliquent aux activités et aux mandats ayant trait à l’exploration
 radio permanente, ainsi qu’aux contrôles qui y sont liés.
 Art. 10
 
@@ -324,8 +332,8 @@ Documentation générale
 
 lic, pour autant que ces sources ne soient pas exploitées par d’autres organes fédéraux pour des besoins de service; cette documentation contient:
 
-5
-6
+11
+12
 
 a.
 
@@ -337,6 +345,15 @@ b.
 des informations sur les personnes et les organisations dont la sécurité en
 Suisse pourrait être mise en danger;
 
+Introduit par l’art. 20 de l’O du 15 oct. 2003 sur la guerre électronique (RS 510.292).
+RS 510.292. Actuellement «ordonnance 2003 sur la guerre électronique».
+
+5
+
+120.2
+
+Sécurité de la Confédération
+
 c.
 
 des informations sur les pays, ainsi que sur les dessous d’affaires sociales et
@@ -347,22 +364,13 @@ d.
 des informations scientifiques et techniques concernant le domaine d’activité
 des organes de sûreté.
 
-Introduit par l’art. 20 de l’O du 15 oct. 2003 sur la guerre électronique (RS 510.292).
-RS 510.292. Actuellement «ordonnance 2003 sur la guerre électronique».
-
-5
-
-120.2
-
-Sécurité de la Confédération
-
 2 Le SAP exploite un centre de documentation de matériel qui incite au racisme ou à
 
 la violence. Ce centre vise à appuyer le déroulement de procédures pénales ou administratives en rapport avec ce matériel de propagande.
 3 Les informations sont saisies dans la banque de données ISIS «documentation».
 
 Les dispositions de l’ordonnance du 1er décembre 1999 sur le système de traitement
-des données relatives à la protection de l’Etat7 s’appliquent à la saisie et au traitement de ces informations.
+des données relatives à la protection de l’Etat13 s’appliquent à la saisie et au traitement de ces informations.
 Art. 12
 
 Contrôle des informations
@@ -395,16 +403,14 @@ Opérations et programmes de recherche préventifs
 
 pour traiter un cas particulier ou un ensemble déterminé de cas qui dépasse le cadre
 normal d’une investigation de service de renseignements par son importance, son
-étendue, les moyens requis ou le maintien du secret,.
+étendue, les moyens requis ou le maintien du secret.
 2 Pour détecter des faits intéressant la sécurité dans un domaine délimité, il peut
 
 organiser, notamment en collaboration avec les autorités cantonales de poursuite
 pénale, des opérations de police de longue haleine, au titre de programmes de
 recherche préventifs.
-3 Il décide de la mise en œuvre d’opérations et de programmes de recherche préventifs. Il fixe par écrit le but, la durée et les moyens à engager, ainsi que la périodicité
-et la forme des comptes rendus.
 
-7
+13
 
 6
 
@@ -415,6 +421,8 @@ Mesures visant au maintien de la sûreté intérieure – O
 
 120.2
 
+3 Il décide de la mise en œuvre d’opérations et de programmes de recherche préventifs. Il fixe par écrit le but, la durée et les moyens à engager, ainsi que la périodicité
+et la forme des comptes rendus.
 4 Il évalue périodiquement, mais au moins une fois par année, dans quelle mesure la
 
 poursuite des opérations et programmes de recherche préventifs s’impose. Il consigne cette évaluation dans un rapport écrit.
@@ -469,17 +477,16 @@ lorsque, suite à une nouvelle appréciation de la situation, les activités des
 personnes, des organisations ou des groupements visés ne représentent plus
 un risque pour la sûreté intérieure.
 
-2 Les procédures d’examen sont en outre suspendues lorsque les organisations ou
-
-groupements visés sont intégrés dans la liste d’observation visée à l’art. 17 ou qu’il
-est établi que les personnes visées sont membres d’une organisation ou d’un groupement figurant sur cette liste d’observation.
-
 7
 
 120.2
 
 Sécurité de la Confédération
 
+2 Les procédures d’examen sont en outre suspendues lorsque les organisations ou
+
+groupements visés sont intégrés dans la liste d’observation visée à l’art. 17 ou qu’il
+est établi que les personnes visées sont membres d’une organisation ou d’un groupement figurant sur cette liste d’observation.
 Art. 17
 
 Liste d’observation
@@ -496,8 +503,8 @@ d’examen fait apparaître des activités menaçant la sûreté.
 groupements, ainsi que sur leurs protagonistes. S’il est besoin, l’étendue du traitement et les moyens de recherche d’informations peuvent être précisés.
 3 La liste visée à l’art. 11, al. 2, let. b, de la loi fait l’objet d’une appréciation géné-
 
-rale tous les quatre ans. Le département peut en tout temps inscrire provisoirement
-des organisations et groupements sur la liste.
+rale tous les quatre ans. Le DDPS peut en tout temps inscrire provisoirement des
+organisations et groupements sur la liste. 14
 4 L’observation est levée, et l’inscription sur la liste effacée:
 
 a.
@@ -516,7 +523,7 @@ lorsqu’il résulte de l’appréciation générale qu’aucune information nou
 dénotant une mise en danger de la sûreté de la Suisse n’est apparue au cours
 des quatre dernières années.
 
-Art. 17a8
+Art. 17a15
 
 Saisie, confiscation et destruction de matériel de propagande
 
@@ -531,6 +538,18 @@ sérieux.
 
 d’instruction.
 
+14
+15
+
+8
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3711).
+
+Mesures visant au maintien de la sûreté intérieure – O
+
 Section 5
 
 Communication d’informations
@@ -539,23 +558,12 @@ Art. 18
 
 Communication de données personnelles
 
+120.2
+
 1 Des données personnelles peuvent être communiquées aux autorités et offices
 
 mentionnés à l’annexe 2, pour autant que les buts fixés dans ladite annexe l’exigent
-et que les conditions citées soient remplies. Lors de chaque communication, le des-
-
-8
-
-8
-
-Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3711).
-
-Mesures visant au maintien de la sûreté intérieure – O
-
-120.2
-
-tinataire est renseigné sur la fiabilité et l’actualité des données. Les communications,
+et que les conditions citées soient remplies. Lors de chaque communication, le destinataire est renseigné sur la fiabilité et l’actualité des données. Les communications,
 leur destinataire, leur objet et leur motif sont enregistrés.
 2 Les membres des organes de sûreté cantonaux peuvent transmettre à leurs supé-
 
@@ -610,18 +618,6 @@ Echange d’informations international
 1 Le SAP assure l’échange d’informations avec les autorités étrangères, conformé-
 
 ment à l’art. 17, al. 3, de la loi.
-2 Dans des cas particuliers, il peut échanger directement des données personnelles
-
-avec des autorités étrangères, y compris au moyen d’installations communes de
-transmission. Il peut en particulier transmettre des données personnelles à l’Office
-européen de police (Europol) aux fins de la coopération prévue par l’Accord du
-24 septembre 2004 entre la Confédération suisse et l’Office européen de police9.10
-
-9
-10
-
-RS 0.360.268.2
-Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 919).
 
 9
 
@@ -629,9 +625,15 @@ Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 919).
 
 Sécurité de la Confédération
 
+2 Dans des cas particuliers, il peut échanger directement des données personnelles
+
+avec des autorités étrangères, y compris au moyen d’installations communes de
+transmission. Il peut en particulier transmettre des données personnelles à l’Office
+européen de police (Europol) aux fins de la coopération prévue par l’Accord du
+24 septembre 2004 entre la Confédération suisse et l’Office européen de police16.17
 3 Dans ses rapports avec les autorités de poursuite pénale, il doit respecter les prin-
 
-cipes de la loi du 20 mars 1981 sur l’entraide internationale11. Au demeurant, l’al. 2
+cipes de la loi du 20 mars 1981 sur l’entraide internationale18. Au demeurant, l’al. 2
 s’applique par analogie.
 4 En cas de communication de données personnelles, le destinataire est renseigné sur
 
@@ -642,7 +644,7 @@ et au fait que le SAP se réserve le droit de se renseigner sur l’utilisation 
 5 Les communications, leurs destinataires, leurs objets et leurs motifs sont enregis-
 
 trés.
-Art. 20a12
+Art. 20a19
 
 Protection des sources
 
@@ -676,12 +678,15 @@ documents dont il n’a plus besoin.
 3 Les documents que les Archives fédérales jugent sans valeur archivistique sont
 
 détruits.
-
-11
-12
+16
+17
+18
+19
 
 10
 
+RS 0.360.268.2
+Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 919).
 RS 351.1
 Introduit par le ch. I de l’O du 2 déc. 2005 (RO 2005 5601).
 
@@ -689,7 +694,7 @@ Mesures visant au maintien de la sûreté intérieure – O
 
 120.2
 
-Section 5a13
+Section 5a20
 Mesures contre la violence lors de manifestations sportives
 Art. 21a
 
@@ -701,7 +706,7 @@ commis ou incité à commettre les infractions suivantes:
 a.
 
 les infractions contre la vie et l’intégrité corporelle visées aux art. 111 à 113,
-117, 122, 123, 125, al. 2, 129, 133 et 134 du code pénal (CP)14;
+117, 122, 123, 125, al. 2, 129, 133 et 134 du code pénal (CP)21;
 
 b.
 
@@ -762,16 +767,16 @@ les communications d’une autorité étrangère compétente.
 
 2 Les témoignages visés à l’al. 1, let. b, doivent être déposés par écrit et signés.
 
-Art. 21c15
+Art. 21c22
 
 Interdiction de périmètre
 
 1 La décision doit préciser la durée et le champ d’application de l’interdiction de
 
 périmètre. Elle doit être accompagnée d’un plan indiquant en détail les lieux interdits et les périmètres s’y rapportant.
-13
-14
-15
+20
+21
+22
 
 Introduite par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3711).
@@ -795,17 +800,17 @@ Art. 21d
 
 Périmètres
 
-1 Les cantons communiquent au SAP les périmètres interdits sur leur territoire,
+1 Les cantons communiquent à Fedpol23 les périmètres interdits sur leur territoire,
 
-accompagnés des plans correspondants. Le SAP détermine l’échelle des plans.
-2 Le SAP dresse un tableau de tous les périmètres interdits et l’actualise sur la base
+accompagnés des plans correspondants. Fedpol détermine l’échelle des plans.
+2 Fedpol dresse un tableau de tous les périmètres interdits et l’actualise sur la base
 
 des communications des cantons.
-Art. 21e16
+Art. 21e24
 
 Interdiction de se rendre dans un pays donné
 
-1 Le SAP est chargé d’ordonner les interdictions de se rendre dans un pays donné.
+1 Fedpol25 est chargé d’ordonner les interdictions de se rendre dans un pays donné.
 
 La durée de l’interdiction et les pays de destination concernés doivent être précisés
 dans la décision.
@@ -838,35 +843,40 @@ envisage de se rendre à l’étranger pour assister à l’événement sportif.
 
 dans un pays donné sans qu’une interdiction de périmètre selon l’art. 24c, al. 2, de la
 loi, ait pour autant été prononcée au préalable lorsqu’une personne:
+a.
 
-16
+23
+24
+25
 
 12
-
-a.
 
 a, selon les informations de services de police étrangers, commis des actes
 de violence à l’étranger; et
 
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Cet article est applicable jusqu’au 31 déc. 2009.
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+Mesures visant au maintien de la sûreté intérieure – O
+
 b.
+
+120.2
 
 est membre d’un groupe qui a déjà participé à plusieurs reprises à des actes
 de violence en Suisse ou à l’étranger et qu’il y a tout lieu de croire que la
 personne ou le groupe a l’intention de se rendre à l’étranger pour assister à
 un événement sportif déterminé.
 
-Cet article est applicable jusqu’au 31 déc. 2009.
-
-Mesures visant au maintien de la sûreté intérieure – O
-
-120.2
-
 6 L’interdiction de se rendre dans un pays donné doit être consignée dans le système
 
-de recherches informatisées de police (RIPOL) (art. 349 CP17) et communiquée aux
+de recherches informatisées de police (RIPOL) (art. 349 CP26) et communiquée aux
 autorités douanières suisses et aux autorités policières et douanières étrangères
-compétentes.18
-Art. 21f19
+compétentes.27
+Art. 21f28
 
 Obligation de se présenter à la police
 
@@ -903,18 +913,13 @@ Garde à vue
 des rencontres qui sont organisées par les fédérations sportives ou les ligues nationales, ou auxquelles participent des clubs de ces organisations.
 2 Les actes de violence graves au sens de l’art. 24e, al. 1, let. a, de la loi sont
 notamment les infractions définies aux art. 111 à 113, 122, 123, ch. 2, 129, 144,
-al. 3, 221, 223 ou 224 CP20.
-3 L’autorité compétente du lieu de domicile de la personne visée désigne le poste de
-police où celle-ci doit se présenter et fixe le début et la fin de la garde à vue.
-4 Les cantons désignent l’instance judiciaire chargée de vérifier si la garde à vue est
+al. 3, 221, 223 ou 224 CP29.
 
-conforme à la loi.
+26
+27
 
-17
-18
-
-19
-20
+28
+29
 
 RS 311.0
 Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008 sur les adaptations découlant de la
@@ -929,6 +934,11 @@ RS 311.0
 
 Sécurité de la Confédération
 
+3 L’autorité compétente du lieu de domicile de la personne visée désigne le poste de
+police où celle-ci doit se présenter et fixe le début et la fin de la garde à vue.
+4 Les cantons désignent l’instance judiciaire chargée de vérifier si la garde à vue est
+
+conforme à la loi.
 5 Le droit de la personne visée de demander qu’un juge vérifie si la privation de
 
 liberté est conforme à la loi (art. 24e, al. 5, de la loi) doit figurer dans la décision.
@@ -938,7 +948,7 @@ a ordonné la mesure que la garde à vue a eu lieu. Si la personne visée ne se 
 pas au poste de police, l’autorité qui a ordonné la mesure doit en être informée
 immédiatement.
 
-Section 5b21 Système électronique d’information HOOGAN
+Section 5b30 Système électronique d’information HOOGAN
 Art. 21h
 
 Données du système électronique d’information
@@ -963,13 +973,31 @@ Art. 21i
 
 Accès au système électronique d’information HOOGAN
 
-1 Le département règle les autorisations d’accès des services de l’office au système
+1 Le DFJP règle les autorisations d’accès des services de fedpol au système électro-
 
-électronique d’information HOOGAN. Le chef du SAP prend les décisions concernant les demandes individuelles.
-2 Le département fixe les conditions liées au raccordement des autorités douanières,
+nique d’information HOOGAN. Le directeur de fedpol prend les décisions concernant les demandes individuelles. 31
+2 Le DFJP fixe les conditions liées au raccordement des autorités douanières, des
 
-des organes cantonaux compétents et de l’Observatoire suisse du hooliganisme.
+organes cantonaux compétents et de l’Observatoire suisse du hooliganisme. 32
+
+30
+31
+32
+
+14
+
+Introduite par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3711).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+Mesures visant au maintien de la sûreté intérieure – O
+
 Art. 21k
+
+120.2
 
 Utilisation et communication des données par les organisateurs
 de manifestations sportives
@@ -983,36 +1011,24 @@ manifestations sportives.
 
 manifestation sportive désignée par l’autorité. Les données peuvent être traitées dans
 des systèmes électroniques de reconnaissance des personnes.
-
-21
-
-14
-
-Introduite par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3711).
-
-Mesures visant au maintien de la sûreté intérieure – O
-
-120.2
-
 3 Les responsables de la sécurité et le cas échéant les organisateurs des manifesta-
 
 tions doivent détruire les données immédiatement après la manifestation sportive.
 L’autorité qui a fourni les données doit être informée de leur destruction dans les
 24 heures.
-4 Le SAP règle l’utilisation et le traitement des données par les organisateurs de
-
+4 Fedpol33 règle l’utilisation et le traitement des données par les organisateurs de
 manifestations sportives et les responsables de la sécurité de ces manifestations dans
 un règlement de traitement.
+
 Art. 21l
 
 Communication de données à des autorités étrangères
 
-1 Le SAP et l’Observatoire suisse du hooliganisme peuvent communiquer des don-
+1 Fedpol34
 
-nées personnelles à des autorités douanières étrangères et aux autorités étrangères
-chargées de la sécurité lors de manifestations sportives.
-2 Le SAP et l’Observatoire suisse du hooliganisme coordonnent la communication
+et l’Observatoire suisse du hooliganisme peuvent communiquer des
+données personnelles à des autorités douanières étrangères et aux autorités étrangères chargées de la sécurité lors de manifestations sportives.
+2 Fedpol et l’Observatoire suisse du hooliganisme coordonnent la communication
 
 des données.
 3 La communication de données à des autorités étrangères doit être enregistrée.
@@ -1030,18 +1046,33 @@ Dispositions relatives à l’organisation
 
 Pour que la sécurité des données soit garantie, les art. 21 à 24 de l’ordonnance du
 30 novembre 2001 sur le système de traitement des données relatives à la protection
-de l’Etat22 sont applicables par analogie.
+de l’Etat35 sont applicables par analogie.
+
+33
+34
+35
+
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+RS 120.3
+
+15
+
+120.2
+
+Sécurité de la Confédération
 
 Section 6
 
 Contrôle
 
-Art. 22
+Art. 2236
 
 Contrôle à la Confédération
 
-Le département exerce, selon un plan de contrôle périodique, un contrôle suivi ou a
-posteriori de l’activité du SAP. Il édicte des directives sur le contenu et la forme des
+Le DDPS exerce, selon un plan de contrôle périodique, un contrôle suivi ou a posteriori de l’activité du SAP. Il édicte des directives sur le contenu et la forme des
 contrôles.
 Art. 23
 
@@ -1053,19 +1084,9 @@ correspondent aux prescriptions juridiques applicables, notamment que les donné
 relatives au maintien de la sûreté intérieure sont traitées séparément des autres
 informations de police. Il peut requérir l’aide du SAP pour l’accomplissement de ses
 tâches.
-22
-
-RS 120.3
-
-15
-
-120.2
-
-Sécurité de la Confédération
-
 2 Avec l’accord du SAP, il peut consulter des données de la Confédération. La consultation peut notamment lui être refusée lorsque la protection des sources l’exige.
 
-Art. 23a23
+Art. 23a37
 
 Dispositions transitoires de la modification du 30 août 2006
 
@@ -1076,7 +1097,7 @@ le système d’information HOOGAN dans la mesure où elles répondent aux condi
 2 L’autorité cantonale compétente détermine d’ici au 30 juin 2007 les lieux où de
 
 grandes manifestations sportives se déroulent régulièrement ainsi que les périmètres
-s’y rapportant, et les communique au SAP accompagnés d’un plan.
+s’y rapportant, et les communique à Fedpol38 accompagnés d’un plan.
 
 Section 7
 
@@ -1085,17 +1106,23 @@ Entrée en vigueur
 Art. 24
 La présente ordonnance entre en vigueur le 1er août 2001.
 
-23
+36
+37
+38
 
 16
 
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3711).
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 
 Mesures visant au maintien de la sûreté intérieure – O
 
 120.2
-Annexe 124
+Annexe 139
 (art. 8, al. 2, let. c)
 
 Liste des faits et des constatations que les autorités fédérales et
@@ -1118,40 +1145,36 @@ intérieure,
 – la nature et les dates des élections et votations étrangères en Suisse,
 – les demandes d’accréditation ou d’octroi d’autorisations d’établissement émanant de ressortissants étrangers ou d’organisations internationales, et
 – les demandes devant être transmises au SAP pour consultation conformément à l’art. 25, al. 2, let. a, de l’ordonnance du 14 janvier 1998
-concernant l’entrée et la déclaration d’arrivée des étrangers25;
+concernant l’entrée et la déclaration d’arrivée des étrangers40;
 
 3.
 
 Département fédéral de l’intérieur:
 Office fédéral de la santé publique:
-– les violations de la loi du 22 mars 1991 sur la radioprotection26 qui
+– les violations de la loi du 22 mars 1991 sur la radioprotection41 qui
 représentent potentiellement une menace à l’échelon national;
 
 4.
 
-24
+39
 
-25
+40
 
-26
-27
+41
 
 Département fédéral de justice et police:
 a. Office fédéral de la justice:
 – les arrestations, extraditions et signalements internationaux de
 délinquants présumés en cas de lien avec des aspects de sûreté,
-b. Office fédéral des migrations:
-– les demandes de naturalisation pour consultation au sens de
-l’art. 14, let. d, de la loi du 29 septembre 1952 sur la nationalité27,
 
 Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. II de
-l’O du 30 août 2006 (RO 2006 3711) et l'art. 56 de l'O du 22 oct. 2008 sur l'entrée et
-l'octroi de visas, en vigueur depuis le 12 déc. 2008 (RS 142.204).
+l’O du 30 août 2006 (RO 2006 3711), l’art. 56 de l’O du 22 oct. 2008 sur l’entrée et
+l’octroi de visas (RS 142.204) et le ch. 2 de l’annexe à l’O du 12 déc. 2008, en vigueur
+depuis le 1er janv. 2009 (RO 2008 6305).
 [RO 1998 194 2613, 1999 467, 2000 187 1293 1835, 2001 2325, 2002 2045,
 2004 1569 2575 4813, 2006 923. RO 2007 5537 art. 39]. Voir actuellement l’O
-du 22 oct. 2008 sur l’entrée et l'octroi de visas (RS 142.204).
+du 22 oct. 2008 sur l’entrée et l’octroi de visas (RS 142.204).
 RS 814.50
-RS 141.0
 
 17
 
@@ -1159,51 +1182,105 @@ RS 141.0
 
 Sécurité de la Confédération
 
-–
+b.
 
 c.
 
 d.
-5.
 
-28
-29
-30
-31
+42
+43
+44
+45
 
 18
 
-les demandes devant être transmises à l’Office fédéral de la police
+Office fédéral des migrations:
+– les demandes de naturalisation pour consultation au sens de
+l’art. 14, let. d, de la loi du 29 septembre 1952 sur la nationalité42,
+– les demandes devant être transmises à l’Office fédéral de la police
 pour consultation conformément à l’art. 32, al. 1 de l’ordonnance
-du 22 octobre 2008 sur l’entrée et l'octroi de visas28,
+du 22 octobre 2008 sur l’entrée et l’octroi de visas43,
 – les rapports concernant la migration et l’immigration clandestine,
 – les renseignements sur les développements pouvant avoir une
 importance pour la sûreté intérieure et extérieure de la Suisse,
 – les rapports de situation, les rapports sur les pays et les évaluations
 sur les pays, et
 – les demandes d’asile, à fin de consultation, conformément aux
-art. 53 et 73 de la loi du 26 juin 1998 sur l’asile29, limitées aux
+art. 53 et 73 de la loi du 26 juin 1998 sur l’asile44, limitées aux
 pays désignés par le SAP;
 Ministère public de la Confédération:
 – les jugements et les décisions de non-lieu dans les affaires pénales
 où la poursuite et le jugement relèvent de la juridiction fédérale, et
 les affaires devant être communiquées à cette autorité en vertu de
-l’ordonnance du 1er décembre 1999 sur la communication30, pour
+l’ordonnance du 1er décembre 1999 sur la communication45, pour
 autant qu’elles relèvent du champ d’application de la loi,
 – l’importation, l’exportation et le transit illégaux de biens soumis à
 la législation sur le matériel de guerre, l’énergie atomique et le
 contrôle des biens,
-...
+Fedpol:
+– les renseignements et analyses qui peuvent avoir une importance
+pour la sûreté intérieure et extérieure de la Suisse,
+– les renseignements (rapports généraux, rapports techniques, etc.)
+des offices centraux des armes, pour les explosifs et la pyrotechnie
+relatives à des événements à connotation extrémiste, politique et
+terroriste,
+– les renseignements de la PJF liés aux domaines du terrorisme et de
+la protection de l’Etat, notamment en rapport avec de nouvelles
+procédures revêtant une importance sur le plan opérationnel,
+– les constatations du SCOCI en relation avec la sécurité intérieure
+et les infrastructures critiques de la Suisse,
+– les faits auprès du SCOCI concernant des cas initiés par le SAP,
+– les faits auprès du SCOCI qui concernent la sécurité intérieure de
+la Suisse,
+– les faits auprès du SCOCI qui concernent les infrastructures critiques de la Suisse,
+
+RS 141.0
+RS 142.204
+RS 142.31
+[RO 2000 2 2103 ch. II 1, 2001 3294 ch. II 2]. Voir actuellement l’O du 10 nov. 2004
+(RS 312.3).
+
+Mesures visant au maintien de la sûreté intérieure – O
+
+–
+–
+–
+–
+–
+
+–
+–
+
+46
+
+120.2
+
+les analyses stratégiques relevant des domaines de la criminalité
+générale, de la criminalité organisée et de la criminalité économique,
+les renseignements et analyses du Bureau de communication en
+matière de blanchiment d’argent (MROS) concernant le financement du terrorisme,
+les évaluations de situation et des menaces du Service fédéral de
+sécurité (SFS) qui peuvent avoir une importance pour la sécurité
+intérieure,
+les renseignements et analyses du Service de coordination contre
+la traite d’êtres humains et le trafic de migrants (SCOTT) qui peuvent avoir une importance pour la sécurité intérieure,
+les rapports et analyses de nature générale des attachés de police
+transmis par la division principale Coopération policière internationale de fedpol, pour autant qu’ils puissent avoir une importance pour la sécurité intérieure,
+les analyses stratégiques émanant des autorités policières étrangères,
+les rapports de situation d’INTERPOL ayant un lien avec le terrorisme et la protection de l’Etat;
+
+5.
 
 Département fédéral de la défense, de la protection de la population et des
 sports:
-a. Etat-major général:
+a. Etat-major de conduite de l’armée
 – les renseignements et analyses suisses et étrangers pouvant avoir
 une importance pour la sûreté intérieure et extérieure de la Suisse,
 – les renseignements et les rapports sur la situation de la menace,
 – les mesures prises dans le domaine de la sécurité AC, et
 – les renseignements acquis en application de l’ordonnance du
-20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes31 qui peuvent avoir une importance pour la sûreté intérieure et
+20 janvier 1999 sur les contrôles de sécurité relatifs aux personnes46 qui peuvent avoir une importance pour la sûreté intérieure et
 extérieure de la Suisse,
 b. Service de renseignements stratégique:
 – les informations prévues par les directives communes du département et du Département fédéral de la défense, de la protection de
@@ -1212,23 +1289,30 @@ c. Centrale nationale d’alarme:
 – les événements comportant des conséquences potentielles sur la
 sûreté intérieure et extérieure de la Suisse;
 
-RS 142.204
-RS 142.31
-[RO 2000 2 2103 ch. II 1, 2001 3294 ch. II 2]. Voir actuellement l’O du 10 nov. 2004
-(RS 312.3).
-[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l’O du 19 déc. 2001 (RS 120.4).
-
-Mesures visant au maintien de la sûreté intérieure – O
-
-120.2
-
 6.
 
 Département fédéral des finances:
 a. Corps des gardes-frontière et douanes:
 – les passages illégaux de la frontière par les personnes ou les groupes de personnes désignés par le SAP qui proviennent de certains
 Etats,
-– l’entrée en Suisse d’un nombre inhabituellement élevé de personnes en provenance de certains Etats désignés par le SAP, et
+
+[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l’O du 19 déc. 2001 (RS 120.4).
+
+19
+
+120.2
+
+Sécurité de la Confédération
+
+–
+
+b.
+
+47
+
+20
+
+l’entrée en Suisse d’un nombre inhabituellement élevé de personnes en provenance de certains Etats désignés par le SAP, et
 – les informations sur les personnes qui importent ou exportent de la
 propagande ayant un contenu raciste ou de violence extrémiste,
 ainsi que sur le matériel concerné et les destinataires des envois
@@ -1236,7 +1320,7 @@ correspondants,
 – les saisies de matériel qui peut servir à des fins de propagande et
 dont le contenu incite, d’une manière concrète et sérieuse, à faire
 usage de la violence contre des personnes ou des objets,
-b. Office fédéral de l’informatique et de la télécommunication:
+Office fédéral de l’informatique et de la télécommunication:
 – les atteintes à la sécurité de systèmes et de banques de données
 informatiques de la Confédération par des actes dont les auteurs
 pourraient être liés à des activités de terrorisme, de service de renseignements ou d’extrémisme violent;
@@ -1269,31 +1353,27 @@ b. Office fédéral de l’énergie:
 avoir une importance pour la sûreté intérieure et extérieure de la
 Suisse,
 – les renseignements et les rapports sur la situation de la menace,
+– les violations de la loi du 22 mars 1991 sur la radioprotection47
+dans le domaine des installations nucléaires, et
+– les mesures prises dans le domaine de la sûreté nucléaire,
 
-19
+RS 814.50
 
-120.2
+Mesures visant au maintien de la sûreté intérieure – O
 
-Sécurité de la Confédération
-
-–
 c.
 
 9.
 
-32
-33
-34
+48
+49
 
-20
+120.2
 
-les violations de la loi du 22 mars 1991 sur la radioprotection32
-dans le domaine des installations nucléaires, et
-– les mesures prises dans le domaine de la sûreté nucléaire,
-Office fédéral de l’environnement33:
+Office fédéral de l’environnement48:
 – les accidents majeurs ayant un potentiel de danger national,
 conformément à l’ordonnance du 27 février 1991 sur les accidents
-majeurs34;
+majeurs49;
 
 Autorités cantonales de police:
 – les situations et événements prévisibles ou survenus, pour lesquels une
@@ -1307,16 +1387,17 @@ personnes désignés par le SAP qui proviennent de certains pays,
 contenu incite, d’une manière concrète et sérieuse, à faire usage de la
 violence contre des personnes ou des objets.
 
-RS 814.50
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 RS 814.012
 
+21
+
 120.2
 
-Mesures visant au maintien de la sûreté intérieure – O
+Sécurité de la Confédération
 
-Annexe 235
+Annexe 250
 (art. 18, al. 1)
 
 Liste des autorités et offices auxquels des données personnelles
@@ -1324,7 +1405,9 @@ peuvent être communiquées
 Des données personnelles peuvent être communiquées aux autorités et aux offices
 suivants, eu égard aux buts et conditions ci-dessous:
 
-35
+50
+
+22
 
 1.
 
@@ -1369,18 +1452,17 @@ l’Office fédéral de la santé publique, dans le cadre de l’exécution de l
 
 l’Office fédéral de la justice, afin de traiter les demandes d’entraide judiciaire en matière pénale;
 
-Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813) et le ch. I 1
-de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes
-d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008
-(RO 2008 4943).
+Mise à jour selon le ch. 1 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. I 1 de
+l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes
+d’information de police de la Confédération (RO 2008 4943), le ch. 1 de l’annexe à l’O
+du 12 nov. 2008 sur l’Inspection fédérale de la sécurité nucléaire (RS 732.21) et le ch. 2
+de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
 
-21
-
-120.2
-
-Sécurité de la Confédération
+Mesures visant au maintien de la sûreté intérieure – O
 
 9.
+
+120.2
 
 l’Office fédéral des migrations:
 – pour traiter les demandes de naturalisation,
@@ -1401,7 +1483,7 @@ fédéral, le chancelier de la Confédération et d’autres personnes;
 défense, de la protection de la population et des sports, s’agissant d’informations significatives sur l’étranger en matière de politique de sécurité et sur
 des sources étrangères;
 13. la Centrale nationale d’alarme, dans la perspective de l’obtention, de l’analyse et de la communication d’informations conformément à l’ordonnance
-du 3 décembre 1990 sur la Centrale nationale d’alarme36;
+du 3 décembre 1990 sur la Centrale nationale d’alarme51;
 14. la Division de la protection des informations et des objets du Département
 fédéral de la défense, de la protection de la population et des sports, pour
 l’exécution de contrôles de sécurité relatifs aux personnes;
@@ -1413,24 +1495,24 @@ procédures d’enquête de police judiciaire;
 frontières, ainsi que d’enquêtes pénales administratives;
 17. le SECO:
 – pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre37 et de la loi du 13 décembre 1996 sur le contrôle des biens38,
+de guerre52 et de la loi du 13 décembre 1996 sur le contrôle des biens53,
 – pour la prise de mesures dans le domaine du droit du commerce extérieur, et
-36
-37
-38
-
-22
+51
+52
+53
 
 [RO 1991 735, 1996 3027 art. 18 ch. 1, 1999 4 art. 28 al. 2. RO 2007 4953 art. 8]. Voir
 actuellement l’O du 17 oct. 2007 (RS 520.18).
 RS 514.51
 RS 946.202
 
-Mesures visant au maintien de la sûreté intérieure – O
-
-–
+23
 
 120.2
+
+Sécurité de la Confédération
+
+–
 
 pour la préparation ou l’exécution de procédures d’enquête de police
 judiciaire;
@@ -1448,12 +1530,14 @@ pour les mesures de police de sécurité;
 – dans le cadre de l’exécution de la législation sur l’énergie atomique et
 la radioprotection, et
 – dans le cadre de ses droits de participation relevant du droit du commerce extérieur;
+21a. l’Inspection fédérale de la sécurité nucléaire dans le cadre de l’exécution de
+ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire54;
 22. l’Office fédéral de l’environnement, dans le cadre de l’exécution de la législation sur la radioprotection et la protection de l’environnement;
 23. les organes administratifs concernés, pour assurer leur sécurité;
-24. les services de l’Office fédéral de la police:
+24. Fedpol:
 – pour la préparation ou l’exécution de procédures d’enquête de police
 judiciaire,
-– pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération39,
+– pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération55,
 – dans le cadre d’affaires pénales internationales (INTERPOL),
 – pour le traitement de demandes d’entraide policière,
 – pour la saisie dans le RIPOL,
@@ -1464,14 +1548,31 @@ exposés à des risques,
 – pour l’exécution de mesures de protection des objets, des informations
 et des valeurs en Suisse et à l’étranger.
 
-39
+54
+55
 
+24
+
+RS 732.2
 RS 360
 
-23
+Mesures visant au maintien de la sûreté intérieure – O
+
+–
+–
+–
 
 120.2
 
-24
+offices centraux des armes, pour les explosifs et la pyrotechnie, pour
+l’accomplissement de leurs tâches légales,
+pour ordonner des mesures d’éloignement et d’expulsion,
+pour le séquestre de matériel de propagande.
+
+25
+
+120.2
+
+26
 
 Sécurité de la Confédération
