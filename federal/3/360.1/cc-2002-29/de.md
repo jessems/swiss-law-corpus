@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-29-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Aufgaben im Bundesamt für Polizei
 
 360.1
 
-vom 30. November 2001 (Stand am 5. Dezember 2008)
+vom 30. November 2001 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 1, 6 Absatz 2 und 13 Absatz 1 des Bundesgesetzes
@@ -107,14 +107,14 @@ Bearbeitung komplexer Fälle dienen.
 3 Die Weitergabe von Daten aus gerichtspolizeilichen Ermittlungsverfahren richtet
 
 sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege sowie dem Rechtshilfegesetz vom 20. März 198110.
-Art. 3
+Art. 311
 
 Aufgaben als kriminalpolizeiliche Zentralstelle
 
 1 Als Zentralstelle zur Bekämpfung des organisierten und international tätigen Ver-
 
-brechens nimmt die Bundeskriminalpolizei die in Artikel 2 Buchstaben a, b, d und e
-ZentG vorgesehenen Informations- und Koordinationsaufgaben wahr.
+brechens nimmt die Bundeskriminalpolizei in Zusammenarbeit mit der Hauptabteilung Internationale Polizeikooperation des Bundesamtes die in Artikel 2 Buchstaben
+a, b, d und e ZentG vorgesehenen Informations- und Koordinationsaufgaben wahr.
 2 Im Rahmen ihrer Koordinationstätigkeit stellt die Bundeskriminalpolizei sicher:
 
 a.
@@ -127,38 +127,39 @@ den zeitlich und sachlich abgestimmten Ablauf der Ermittlungen;
 
 c.
 
-die Führung der eigenen Polizeiverbindungsleute im Ausland;
+die Führung der Polizeiverbindungsleute der Hauptabteilung Internationale
+Polizeikooperation im Ausland.
 
-d.
-
-die Betreuung der ausländischen Polizeiverbindungsleute in der Schweiz.
-
+2bis Die Hauptabteilung Internationale Polizeikooperation stellt die Betreuung der
+ausländischen Polizeiverbindungsleute in der Schweiz sicher.
 3 Die strategische Analysetätigkeit im Sinne von Artikel 2 Buchstabe c ZentG wird
 
-vom Dienst für Analyse und Prävention im fedpol ausgeführt. Zu dieser Aufgabe
-gehört die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft, Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten
-und Verbrechensbegehungsmethoden, ferner Lageberichte, welche zuhanden des
-Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden
-des Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form
-auch weiteren Behörden und Organisationen zugänglich gemacht werden, soweit es
-für deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen
-und die sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde
-informiert ist. Die Weitergabe von Personendaten nach den Artikeln 5–7 bleibt
-vorbehalten.
-
+von der Abteilung Analyse des Bundesamtes ausgeführt. Zu dieser Aufgabe gehört
+die Analyse von Daten in Bezug auf Tätergruppen, insbesondere deren Herkunft,
+Zusammensetzung, Delinquenz und Eigenart, sowie hinsichtlich Deliktsarten und
+Verbrechensbegehungsmethoden, ferner Lageberichte, welche zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden des
+Bundes und der Kantone erstellt werden. Sie können in anonymisierter Form auch
+weiteren Behörden und Organisationen zugänglich gemacht werden, soweit es für
+deren Aufgabenerfüllung erforderlich ist. Auf eine Anonymisierung kann verzichtet
 9
 10
+11
 
 2
 
 SR 0.311.41
 SR 351.1
+Fassung gemäss Anhang Ziff. 14 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 
 Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
-Art. 4
-
 360.1
+
+werden, wenn die Öffentlichkeit über die Identität der betroffenen Personen und die
+sie betreffenden Sachverhalte bereits durch eine Strafverfolgungsbehörde informiert
+ist. Die Weitergabe von Personendaten nach den Artikeln 5–7 bleibt vorbehalten.
+Art. 4
 
 Zusammenarbeit mit Behörden
 
@@ -173,14 +174,14 @@ b.
 
 Polizeistellen; insbesondere Organe der Sicherheits- und Verwaltungspolizei
 des Bundes und der Kantone sowie die mit dem Vollzug des Bundesgesetzes
-vom 21. März 199711 über Massnahmen zur Wahrung der inneren Sicherheit
+vom 21. März 199712 über Massnahmen zur Wahrung der inneren Sicherheit
 (BWIS) betrauten Behörden des Bundes;
 
 c.
 
 Grenzwacht- und Zollorgane;
 
-d.12 Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben
+d.13 Behörden des Bundes und der Kantone, die ausländerrechtliche Aufgaben
 wahrnehmen, für die Einreise und den Aufenthalt von Ausländern und Ausländerinnen, für die Gewährung von Asyl oder für die Anordnung der vorläufigen Aufnahme zuständig sind;
 e.
 
@@ -203,6 +204,9 @@ Bundeskriminalpolizei alle nicht personenbezogenen Auskünfte, welche diese zur
 Erfüllung ihres gesetzlichen Auftrages benötigt und gewähren ihr logistische Unterstützung.
 3 Unter die Auskünfte nach Absatz 2 fallen namentlich:
 
+12
+13
+
 a.
 
 die Erteilung von technischen, statistischen, delikts-, länder- und völkerbezogenen Auskünften sowie Angaben zu Verbrechensbegehungsmethoden;
@@ -211,14 +215,6 @@ b.
 
 nach gegenseitiger Rücksprache und im Rahmen der personellen und finanziellen Möglichkeiten die Teilnahme an Arbeits- und Ermittlungsgruppen
 der Zentralstellen.
-
-4 Die Bundeskriminalpolizei gibt der um Auskunft ersuchten Stelle in der Regel eine
-
-summarische mündliche Begründung für das Amtshilfegesuch. Sie kann eine
-Begründung ablehnen, wenn es sich um wenig umfangreiche Auskünfte handelt oder
-wenn die Persönlichkeitsrechte der betroffenen Person durch die Begründung des
-11
-12
 
 SR 120
 Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das
@@ -231,6 +227,10 @@ Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft se
 
 Polizeikoordination und Dienstleistungen
 
+4 Die Bundeskriminalpolizei gibt der um Auskunft ersuchten Stelle in der Regel eine
+
+summarische mündliche Begründung für das Amtshilfegesuch. Sie kann eine Begründung ablehnen, wenn es sich um wenig umfangreiche Auskünfte handelt oder
+wenn die Persönlichkeitsrechte der betroffenen Person durch die Begründung des
 Amtshilfegesuches gefährdet werden könnten. In Fällen von umfangreichen Auskünften kann die ersuchte Stelle eine schriftliche Begründung des Amtshilfegesuches verlangen. Bei Gefahr im Verzug kann die schriftliche Begründung nachgereicht werden.
 5 Die
 
@@ -249,13 +249,12 @@ genannten Behörden Personendaten weitergeben.
 den zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
 a.
 
-Behörden nach Artikel 4 Absatz 1 Buchstabe a für deren Strafverfahren,
-gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
+Behörden nach Artikel 4 Absatz 1 Buchstabe a für deren Strafverfahren, gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
 
 b.
 
 Behörden nach Artikel 4 Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung im Sinne
-vom BWIS13;
+vom BWIS14;
 
 c.
 
@@ -271,13 +270,13 @@ Weitergabe von Personendaten an weitere Empfänger
 Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, Personendaten
 folgenden weiteren Empfängern weitergeben:
 
-13
+14
 
 4
 
 a.
 
-den anderen Stellen des fedpol;
+den anderen Stellen von fedpol;
 
 b.
 
@@ -288,6 +287,12 @@ c.
 
 den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen, sofern die Voraussetzungen nach Artikel 13 Absatz 2
 ZentG erfüllt sind;
+
+SR 120
+
+Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
+
+360.1
 
 d.
 
@@ -301,9 +306,6 @@ den Finanzbehörden des Bundes und der Kantone;
 f.
 
 der Eidgenössischen Finanzverwaltung;
-SR 120
-
-Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
 g.
 
@@ -312,8 +314,6 @@ der Eidgenössischen Bankenkommission;
 h.
 
 der Eidgenössischen Spielbankenkommission;
-
-360.1
 
 i.
 
@@ -325,7 +325,7 @@ dem Staatssekretariat für Wirtschaft;
 
 k.
 
-Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS14
+Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS15
 betraut sind;
 
 l.
@@ -336,9 +336,8 @@ m. den Behörden, welche zuständig sind für den Erwerb von Grundstücken
 durch Personen im Ausland;
 n.
 
-nichtstaatlichen Organisationen, namentlich solchen, die sich für die
-Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es
-um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
+nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um
+die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
 
 o.
 
@@ -348,12 +347,11 @@ Aufsichtsbehörden des Bundes und der Kantone.
 
 den zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert weitergeben:
 
-14
 15
 
 a.
 
-den anderen Stellen des fedpol;
+den anderen Stellen von fedpol;
 
 b.
 
@@ -361,9 +359,7 @@ den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, fü
 
 c.
 
-den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die
-Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13
-Absatz 2 ZentG erfüllt sind;
+den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 
 d.
 
@@ -379,24 +375,23 @@ der Eidgenössischen Bankenkommission zur Unterstützung derer Aufsichtstätigke
 soweit es sich um gesicherte Informationen handelt, die für ein Verfahren
 benötigt werden oder ein solches in Gang setzen können;
 
-g.
-
-der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-
-h.
-
-der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199715, soweit
-es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt
-werden oder ein solches in Gang setzen können;
-
 SR 120
-SR 955.0
 
 5
 
 360.1
 
 Polizeikoordination und Dienstleistungen
+
+g.
+
+der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
+
+h.
+
+der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199716, soweit
+es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt
+werden oder ein solches in Gang setzen können;
 
 i.
 
@@ -405,10 +400,10 @@ Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS betrauten Bundesbehörden f
 
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
-und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten16 auf Verlangen alle Personendaten bekannt gegeben.
+und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten17 auf Verlangen alle Personendaten bekannt gegeben.
 4 Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unter-
 
-lagen werden gemäss Bundesgesetz vom 26. Juni 199817 über die Archivierung dem
+lagen werden gemäss Bundesgesetz vom 26. Juni 199818 über die Archivierung dem
 Bundesarchiv zur Übernahme angeboten.
 Art. 7
 
@@ -428,32 +423,35 @@ Polizeibehörden ihres Kantons weitergeben. Die Bundeskriminalpolizei muss darü
 
 und die Aktualität der Daten in Kenntnis zu setzen. Sie dürfen die Daten nur zu dem
 Zweck verwenden, für den sie ihnen weitergegeben werden. Sie sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Bundeskriminalpolizei vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
-Art. 8
-
-Polizeiverbindungsleute
-
-1 Die schweizerischen Verbindungsleute werden im Empfangsstaat als diplomati-
-
-sche Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die
-Bundeskriminalpolizei geführt.
-2 Sie haben insbesondere folgende Aufgaben:
-
-a.
 
 16
 17
+18
 
 6
 
-Wahrnehmung aller Interessen der schweizerischen Strafverfolgungsbehörden im Empfangsstaat in den Bereichen organisierte Kriminalität und weiteren wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen sowie ergänzend im Bereich der Wirtschaftskriminalität;
-
+SR 955.0
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 152.1
 
 Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei
 
+Art. 8
+
 360.1
+
+Polizeiverbindungsleute
+
+1 Die schweizerischen Verbindungsleute werden im Empfangsstaat als diplomati-
+
+sche Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die
+Hauptabteilung Internationale Polizeikooperation geführt.19
+2 Sie haben insbesondere folgende Aufgaben:
+
+a.
+
+Wahrnehmung aller Interessen der schweizerischen Strafverfolgungsbehörden im Empfangsstaat in den Bereichen organisierte Kriminalität und weiteren wichtigen rechtshilfefähigen kriminalpolizeilichen Fällen sowie ergänzend im Bereich der Wirtschaftskriminalität;
 
 b.
 
@@ -492,16 +490,25 @@ Meldepflicht im Bereich des organisierten Verbrechens
 1 Unter die von Artikel 8 Absatz 1 ZentG genannten Strafverfolgungsbehörden fal-
 
 len die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden und die
-Organe der gerichtlichen Polizei des Bundes und der Kantone. Die von diesen
-Behörden an die Bundeskriminalpolizei zu erstattenden Meldungen erfolgen zum
+Organe der gerichtlichen Polizei des Bundes und der Kantone. Die von diesen Behörden an die Bundeskriminalpolizei zu erstattenden Meldungen erfolgen zum
 Zwecke der gegenseitigen Unterstützung bei der Erfüllung ihrer gesetzlichen Aufträge.
 2 Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie
 
 kriminalpolizeiliche Informationen über:
 a.
 
+19
+
 Organisationen, bei denen ein hinreichender Verdacht besteht, dass es sich
 um kriminelle Vereinigungen nach Artikel 260ter StGB handelt;
+Fassung gemäss Anhang Ziff. 14 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
+
+7
+
+360.1
+
+Polizeikoordination und Dienstleistungen
 
 b.
 
@@ -521,13 +528,7 @@ Personen, gegen die hinreichende Verdachtsgründe bestehen, dass sie Straftaten 
 
 auf Organisationen im Sinne von Artikel 260ter Ziffer 1 Absatz 1 StGB schliessen
 lassen.
-
-7
-
-360.1
 Art. 10
-
-Polizeikoordination und Dienstleistungen
 
 Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
@@ -535,7 +536,7 @@ Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
 nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden
 sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von
-Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195118 befasst
+Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 195120 befasst
 sind.
 2 Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das
 
@@ -548,17 +549,17 @@ Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 199719 über kriminalpolizeiliche Zentralstellen
+Die Verordnung vom 19. November 199721 über kriminalpolizeiliche Zentralstellen
 im Bundesamt für Polizeiwesen wird aufgehoben.
-Art. 1220
+Art. 1222
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-18
-19
 20
+21
+22
 
 8
 
