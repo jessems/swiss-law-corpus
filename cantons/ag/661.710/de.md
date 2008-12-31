@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2865/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
 format: "pdf"
 ---
@@ -246,7 +246,7 @@ bei Bedürftigkeit, ermässigt oder erlassen werden.
 I. Rechtsmittel
 § 17
 Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde
-beim Departement des Innern 4) angefochten werden.
+beim Regierungsrat angefochten werden. 4)
 
 K. Schlussbestimmungen
 § 18
@@ -268,7 +268,10 @@ Veröffentlichung: 20. Dezember 1975
 3) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
 
 (AGS 1999 S. 374).
-4) Heute: Departement Volkswirtschaft und Inneres
+gemäss Ziff. 10. des Dekrets über die Anpassung der kantonalen
+Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 395).
 5) AGS Bd. 6 S. 685
+4) Fassung
 
 6
