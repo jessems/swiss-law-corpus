@@ -4,15 +4,15 @@ sr: "512.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/680"
 title: "Ordonnance du DDPS du 11 décembre 2002 fixant le prix des munitions pour le tir hors du service"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 512.318
 Ordonnance du DDPS
 fixant le prix des munitions pour le tir hors du service
-du 11 décembre 2002 (Etat le 27 décembre 2005)
+du 11 décembre 2002 (Etat le 1er janvier 2009)
 
 Le Département fédéral de la défense, de la protection de la population et des
 sports,
@@ -34,14 +34,20 @@ Entrée en vigueur et durée de validité
 2 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
 2008.3
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
+
+2011.4
 
 RO 2002 4204
 1
 RS 512.31
 2
-Nouvelle teneur selon le ch. I de l'O du DDPS du 9 déc. 2005 (RO 2005 5729).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 9 déc. 2005 (RO 2005 5729).
 3
-Introduit par le ch. I de l'O du DDPS du 9 déc. 2005 (RO 2005 5729).
+Introduit par le ch. I de l’O du DDPS du 9 déc. 2005 (RO 2005 5729).
+4
+Introduit par le ch. I de l’O du DDPS du 17 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2009 3).
 
 1
 
