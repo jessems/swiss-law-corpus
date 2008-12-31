@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 8 octobre 19872
 Instrument de ratification déposé par la Suisse le 28 octobre 1987
 Entrée en vigueur le 1er janvier 1988
 
-(Etat le 1er juillet 2008)
+(Etat le 1er janvier 2009)
 
 La République d’Autriche, la République de Finlande, la République d’Islande,
 le Royaume de Norvège, le Royaume de Suède, la Confédération suisse (ci-après
@@ -726,27 +726,21 @@ Art. 3
 Définitions
 
 Au sens de la présente convention, on entend par:
+a)
 
 49
-
-a)
 
 «autorités compétentes»:
 – l’autorité douanière ou toute autre autorité chargée de l’application de
 la présente convention;
 
-b)
-
-«déclaration de transit»:
-
-Nouvelle teneur selon l'art. 1 ch. 3 et 4 de la D no 1/2008 de la Commission mixte CEEAELE du 16 juin 2008, en vigueur depuis le 1er juillet 2008 (RO 2009 1325). Les art. 41,
-41bis, 116, 118 par. 2 et 119 sont applicables à partir du 1er juillet 2009 selon l'art. 2 ch. 3
-de cette même D.
+Nouvelle teneur selon l'art. 1 ch. 3 et 4 de la D no 1/2008 de la Commission mixte CEEAELE du 16 juin 2008 (RO 2009 1325). Les art. 41, 41bis, 116, 118 par. 2 et 119 sont applicables à partir du 1er juillet 2009 selon l'art. 2 ch. 3 de cette même D. Mise à jour selon
+l'art. 1 de la D no 1/2009 du 31 juillet 2009, en vigueur depuis le 1er janv. 2009
+(RO 2010 91).
 
 15
 
 0.631.242.04
-–
 
 50
 
@@ -754,7 +748,10 @@ de cette même D.
 
 Régime général
 
-l’acte par lequel une personne manifeste dans les formes et modalités
+b)
+
+«déclaration de transit»:
+– l’acte par lequel une personne manifeste dans les formes et modalités
 prescrites la volonté de placer une marchandise sous le régime de transit
 commun;
 
@@ -817,13 +814,17 @@ marchandises, telle qu’établie par la convention du 14 juin 198350;
 l)
 
 «dette»:
-– les droits à l’importation ou à l’exportation et les autres impositions
-relatifs aux marchandises placées sous le régime de transit commun;
+
 RS 0.632.11
 
 Régime de transit commun
 
+–
+
 0.631.242.04
+
+les droits à l’importation ou à l’exportation et les autres impositions
+relatifs aux marchandises placées sous le régime de transit commun;
 
 m) «débiteur»:
 – toute personne, physique ou morale, tenue au paiement de la dette;
@@ -3448,6 +3449,7 @@ Régime de transit commun
 Annexe I
 
 Marchandises présentant des risques de fraude accrus
+(visés à l’art. 1, par. 3, de l’appendice I)
 1
 
 2
@@ -3465,60 +3467,33 @@ Désignation des marchandises
 Quantités
 minimales
 
-Code Produits
+Code produits
 sensibles52
 
-Taux minimal de
-garantie isolée
+Taux minimal
+de garantie
 
-ex 0102.90
+0207.12
+0207.14
 
-Autres animaux vivants de
-4 000 kg
-l’espèce bovine domestique
-Viandes des animaux de l’espèce 3 000 kg
-bovine, fraîches ou réfrigérées
+3 000 kg
+Viandes et abats comestibles
+congelés de volailles du no 0105,
+de coqs et de poules des espèces
+domestiques
 
-1
+–
 
-1 500 €/t
-
-1
-
-2 700 €/t
-2 900 €/t
-5 200 €/t
-2 700 €/t
-2 900 €/t
-3 900 €/t
-1 600 €/t
-1 900 €/t
-2 500 €/t
-1 400 €/t
-1 600 €/t
-2 600 €/t
-2 800 €/t
-800 €/t
-
-0201.10
-0201.20
-0201.30
-0202.10
-0202.20
-0202.30
-0402.10
-0402.21
-0402.29
-0402.91
-0402.99
-0405.10
-0405.90
-ex 0803.00
 1701.11
-1701.12
-1701.91
-1701.99
-2207.10
+
+Sucre de canne ou de betterave
+et saccharose chimiquement pur,
+à l’état solide
+
+7 000 kg
+
+–
+
 2208.20
 2208.30
 2208.40
@@ -3526,70 +3501,50 @@ ex 0803.00
 2208.60
 2208.70
 ex 2208.90
-2402.20
 
-52
-
-Viandes des animaux de
-l’espèce bovine, congelées
-
-3 000 kg
-
-Lait et crème de lait, concentrés
-ou additionnés de sucre
-ou d’autres édulcorants
-
-2 500 kg
-
-Beurre et autres matières grasses
-provenant du lait
-Bananes fraîches, à l’exclusion
-des plantains
-Sucres de canne ou de betterave
-et saccharose chimiquement pur,
-à l’état solide
-
-3 000 kg
-
-Alcool éthylique non dénaturé,
-d’un titre alcoométrique volumique de 80 % vol ou plus
-Eaux de vie, liqueurs et autres
+Eaux-de-vie, liqueurs et autres
 boissons spiritueuses
-
-3 hl
-
-8 000 kg
-7 000 kg
-
-–
-–
-–
-–
-2 500 €/hl
-d’alcool pur
 
 5 hl
 
-1
-Cigarettes, contenant du tabac
+2402.20
 
-35 milliers
-de pièces
+Cigarettes contenant du tabac
 
-⎫
-⎪
-⎪ 2 500 €/hl
-⎬ d’alcool pur
-⎪
-⎪
-⎭
+35 000
+pièces
+
 120 €/
 1000 pièces
 
-Lorsque les dispositions du Chapitre VII du Titre II sont appliquées, le Code Produits
-sensibles indiqué dans la colonne 4 est à utiliser en complément du code SH indiqué dans
-la colonne 1 lorsque celui-ci ne permet pas d’identifier d’une manière univoque les
-marchandises sensibles mentionnées dans la colonne 2.
+2403.10
+
+Tabac à fumer, même contenant
+des succédanés de tabac en toute
+proportion
+
+35 kg
+
+–
+
+1701.12
+1701.91
+1701.99
+
+52
+
+–
+–
+–
+
+2500 €/hl
+d’alcool pur
+1
+
+Lorsque les données de transit sont échangées grâce à des techniques de traitement
+électronique des données et que le code SH ne suffit pas pour identifier sans ambiguïté
+les marchandises énumérées dans la colonne 2, il convient d’utiliser à la fois le code
+produits sensibles de la colonne 4 et le code SH de la colonne 1.»
 
 63
 
