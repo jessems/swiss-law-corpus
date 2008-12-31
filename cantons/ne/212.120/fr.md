@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120"
 title: "Règlement sur l'état civil"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/59070/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/59072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11181"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'état civil (REC)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 39 à 49 et 97 à 103 du code civil suisse1), ainsi que 52 et 54 de
@@ -100,7 +100,7 @@ District de
 Neuchâtel
 
 1. Neuchâtel;
-2. Hauterive (Hauterive, Saint-Blaise, Marin-Epagnier, Thielle-Wavre);
+2. Hauterive (Hauterive, Saint-Blaise, La Tène);
 3. Cressier (Cressier, Cornaux, Enges, Le Landeron, Lignières).
 
 District de Boudry
@@ -108,40 +108,24 @@ District de Boudry
 4. Boudry (Boudry, Cortaillod, Colombier, Auvernier, Peseux, CorcellesCormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier, SaintAubin-Sauges, Fresens, Montalchez, Vaumarcus).
 
 District du Val-deTravers
-
-5. Môtiers;
-6. Couvet;
-7. Travers;
-8. Noiraigue;
-9. Boveresse;
-10. Fleurier;
-11. Buttes;
-12. La Côte-aux-Fées;
-13. Saint-Sulpice;
-14. Les Verrières;
-15. Les Bayards.
-
 District du Val-deRuz
 
-16. Boudevilliers (Cernier, Chézard-Saint-Martin, Dombresson, Villiers, Le
-Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane,
-Les Geneveys-sur-Coffrane, Montmollin).
+5. Les Verrières (Les Verrières, Val-de-Travers, La Côte-aux-Fées).
 
 District du Locle
 
-17. Le Locle;
-18. Les Brenets;
-19. Le Cerneux-Péquignot;
-20. La Brévine;
-21. La Chaux-du-Milieu;
-22. Les Ponts-de-Martel (Les Ponts-de-Martel, Brot-Plamboz).
+7. Le Locle;
+8. Les Brenets;
+9. Le Cerneux-Péquignot;
+10. La Brévine;
+11. La Chaux-du-Milieu;
+12. Les Ponts-de-Martel (Les Ponts-de-Martel, Brot-Plamboz).
 
 District de la
 Chaux-de-Fonds
 
-23. La Chaux-de-Fonds (La Chaux-de-Fonds, Les Planchettes);
-24. La Sagne.
+13. La Chaux-de-Fonds (La Chaux-de-Fonds, Les Planchettes);
+14. La Sagne.
 
 Regroupement
 des
@@ -152,21 +136,17 @@ adapté à la législation fédérale, ou pour d'autres raisons, le Conseil d'Et
 procéder à des regroupements d'offices après avoir consulté les communes
 intéressées.
 
-6)
-7)
-
-2
-
-RSN 322.0
-Teneur selon A du 16 mai 2001 (FO 2001 N° 37)
-
-212.120
 Siège de
 l'arrondissement
 
 Art. 9 Lorsqu'un arrondissement de l'état civil comprend plusieurs
 communes, celles-ci fixent d'un commun accord le siège de l'arrondissement.
 Leur décision est soumise à l'approbation du Conseil d'Etat.
+
+6. Boudevilliers (Cernier, Chézard-Saint-Martin, Dombresson, Villiers, Le
+Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
+Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane,
+Les Geneveys-sur-Coffrane, Montmollin).
 
 Aménagement des Art. 10
 locaux
@@ -176,6 +156,15 @@ disposition de l'officier d'état civil les locaux nécessaires et de pourvoir �
 aménagement en prenant les mesures de sécurité conformément à la
 législation fédérale.
 
+6)
+7)
+
+2
+
+RSN 322.0
+Teneur selon A du 16 mai 2001 (FO 2001 N° 37) et A du 22 décembre 2008 (FO 2008 N° 58)
+
+212.120
 Section 3 – Officiers de l'état civil
 a) Nomination
 
@@ -241,9 +230,6 @@ Art. 18 L'officier de l'état civil ou le suppléant qui manque à ses devoirs o
 qui se révèle incapable peut en tout temps être révoqué par le Conseil d'Etat
 sur proposition du département.
 
-3
-
-212.120
 Section 2 – Communications
 Aux services de
 l'Etat
@@ -253,13 +239,20 @@ législation fédérale, l'officier de l'état civil doit communiquer:
 A. Dans les huit jours:
 1.
 
+8)
+
 Au Département de la justice, de la sécurité et des finances, office des
 impôts immobiliers et de succession, et au président du tribunal du
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+3
+
+212.120
 district du lieu de domicile du défunt dans le canton, tous les décès
 survenus dans leur arrondissement, ainsi que ceux des personnes qui y
 possédaient leur domicile, mais qui sont décédées en dehors du canton
 ou à l'étranger.
-
 2. Au préposé au contrôle des habitants, toutes les inscriptions se
 rapportant à des personnes domiciliées dans la commune.
 B. Entre le 1er et le 10 de chaque mois:
@@ -310,13 +303,6 @@ Art. 22 La procédure préparatoire du mariage des étrangers ne peut être
 close qu'après que le dossier constitué dans ce but a été soumis pour contrôle
 à l'autorité de surveillance, selon ses directives.
 
-8)
-
-4
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-212.120
 Livret de famille
 
 Art. 23 Le livret de famille doit être présenté à l'officier de l'état civil chaque
@@ -329,6 +315,9 @@ Art. 24 La personne qui trouve un enfant d'origine inconnue doit en informer
 immédiatement le Conseil communal de la commune sur le territoire de
 laquelle il a été trouvé.
 
+4
+
+212.120
 Archives
 cantonales
 Mentions
@@ -396,13 +385,6 @@ Traitement électronique des données
 Art. 319) 1L'introduction du traitement électronique des données personnelles
 ainsi que le changement ou la modification du système de traitement pour la
 gestion de l'état civil sont soumis à l'autorisation de l'autorité de surveillance.
-9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 10 décembre 2007 (FO 2007 N° 94)
-
-5
-
-212.120
 2
 
 L'installation des systèmes sera étudiée en collaboration avec le service
@@ -414,8 +396,15 @@ Abrogations
 
 Art. 32 Sont abrogés:
 a) le règlement sur l'état civil, du 14 décembre 198710);
-b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre 198211).
 
+9)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 10 décembre 2007 (FO 2007 N° 94)
+
+5
+
+212.120
+b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre 198211).
 Entrée en vigueur
 
 Art. 33 1Le présent règlement entrera en vigueur dès son approbation par la
