@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/126771/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -215,9 +215,12 @@ Rechtsdienst verfügen,
 
 i
 
-instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktion und vertritt
-die Direktion sowie den Regierungsrat im Geschäftsbereich der Erziehungsdirektion vor
-kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten,
+instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktion, vertritt die
+Direktion sowie den Regierungsrat im Geschäftsbereich der Erziehungsdirektion vor kantonalen
+und eidgenössischen Verwaltungsjustizbehörden und Gerichten sowie bereitet in
+Zusammenarbeit mit den betroffenen Stellen die Verfügungen der Direktion über streitige
+Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des
+Personalgesetzes vom 16. September 2004, PG [BSG 153.01]); [Fassung vom 29. 10. 2008]
 
 k
 
@@ -506,8 +509,10 @@ BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]
 421.224]
 
 5. Verordnung vom 29. Juni 1994 über die Organisation der kantonalen französischsprachigen
-Schule in Bern [BSG 430.102.111]
-6. Schulgeldverordnung vom 23. Mai 2001 (SGV) [BSG 430.171.1]
+Schule in Bern [ [Aufgehoben durch Volksschulverordnung vom 28. 5. 2008, BSG 432.211.1] ]
+6. Schulgeldverordnung vom 23. Mai 2001 (SGV) [ [Aufgehoben durch Schulgeldverordnung vom 25.
+6. 2008, BSG 430.171.1]]
+
 7. Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und Diplomierung von
 Handelslehrerinnen und Handelslehrern (magister rerum politicarum) [Aufgehoben durch V vom
 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule, BSG 436.911]
@@ -529,10 +534,14 @@ Lehrerinnen- und Lehrerfortbildung [Aufgehoben durch V vom 13. 4. 2005 über die
 Pädagogische Hochschule, BSG 436.911]
 
 12. Kindergartenverordnung vom 30. Januar 1985 (KGV) [BSG 432.111]
-13. Volksschulverordnung vom 4. August 1993 (VSV) [BSG 432.211.1]
-14. Maturitätsschulverordnung vom 27. November 1996 (MaSV) [BSG 433.111]
-15. Diplommittelschulverordnung vom 19. September 1990 [Aufgehoben durch V vom 5. 4. 2005 über
-die Kantonalen Fachmittelschulen mit Fachmaturität; BSG 433.515]
+13. Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben durch Volksschulverordnung vom
+28. 5. 2008, BSG 432.211.1]
+
+14. Maturitätsschulverordnung vom 27. November 1996 (MaSV) [Aufgehoben durch
+Mittelschulverordnung vom 7. 11. 2007, BSG 433.121]
+
+15. Diplommittelschulverordnung vom 19. September 1990 [Aufgehoben; jetzt Mittelschulverordnung
+vom 7. 11. 2007, BSG 433.121]
 
 16. Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV)
 [Aufgehoben durch V vom 9. 11. 2005 über die Berufsbildung, die Weiterbildung und die
@@ -574,13 +583,13 @@ I Organigramm der Erziehungsdirektion
 II Konferenzen und Kommissionen der Erziehungsdirektion
 
 Anhang II
+
 Kommissionen der Erziehungsdirektion [Titel Fassung vom 28. 5 .2008]
 1.
 
 Generalsekretariat
 
 1.1 Französischsprachige Koordinationskonferenz [Fassung vom 5. 3. 2008]
-
 1.2 ... [Aufgehoben am 5. 3. 2008]
 1.3 ... [Aufgehoben am 5. 3. 2008]
 1.4 ... [Aufgehoben am 5. 3. 2008]
@@ -628,10 +637,10 @@ Mittelschul- und Berufsbildungsamt
 3.19 ... [Aufgehoben am 7. 11. 2007]
 3.20 Konferenz der Leitungen der Fachmittelschulen – KLFMS [Fassung vom 7. 11. 2007]
 3.21 Konferenz der Schulleitungen der Gymnasien – KSG [Fassung vom 7. 11. 2007]
+
 3.22 Berufsbildungsrat - BBR
 3.23 Konferenz der Berufsfachschulen des Kantons Bern – KKB [Fassung vom 9. 11. 2005]
 3.24 Kantonale Berufsmaturitätskommission - KBMK
-
 3.25 Schulrat [Fassung vom 7. 11. 2007] für die Gewerblich-Industrielle Berufsschule Bern
 3.26 Schulrat [Fassung vom 7. 11. 2007] für die Schule für Gestaltung Bern und Biel
 3.27 ... [Aufgehoben am 7. 11. 2007]
@@ -676,9 +685,9 @@ vom 5. 3. 2008]
 4.11
 4.12 ... [Aufgehoben am 30. 6. 2004]
 4.13 ... [Aufgehoben am 30. 6. 2004]
+
 4.14 ... [Aufgehoben am 28. 3. 2007]
 4.15 ... [Aufgehoben am 28. 3. 2007]
-
 4.16 ... [Aufgehoben am 30. 6. 2004]
 bis
 4.18
@@ -729,9 +738,9 @@ BAG 03–88, in Kraft am 1. 1. 2004
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität , BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
 30.6.2004 V
+
 BAG 04–55, in Kraft am 1. 9. 2004 bzw. 1. 1. 2005
 IV.
-
 1. Die Änderungen des Artikels 9 Absatz 1 Buchstaben v und w, des Artikels 11 Absatz 1
 Buchstaben e und f, des Anhangs II Ziffern 1.1 und 3.75 sowie Abschnitt II, Ziffer 8 treten am 1.
 Januar 2005 in Kraft.
@@ -755,3 +764,5 @@ BAG 08–32, in Kraft am 1. 5. 2008
 Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 28.5.2008 V
 Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
