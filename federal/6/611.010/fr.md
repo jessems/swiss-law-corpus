@@ -4,8 +4,8 @@ sr: "611.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/65_65_65"
 title: "Loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/65_65_65/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-65_65_65-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les finances fédérales
 
 611.010
 
-du 4 octobre 1974 (Etat le 13 décembre 2005)
+du 4 octobre 1974 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 42bis de la constitution1,2
@@ -28,7 +28,7 @@ Principe4
 1 A l’effet d’améliorer les finances fédérales, la Confédération limitera ses dépenses
 
 au strict nécessaire et les adaptera à ses possibilités financières.
-2 à 4 ...5
+2 à 4 …5
 
 Art. 26
 Art. 2a7
@@ -434,10 +434,12 @@ Mesures destinées à améliorer les finances fédérales
 3bis Les coupes prévues à l’al. 1bis, ch. 2, pour l’année 2008 sont acceptées sous
 
 réserve que l’Assemblée fédérale puisse se prononcer jusqu’en 2006 sur les modifications éventuelles des bases légales concernant l’organisation, l’engagement et la
-formation de l’armée. 13
+formation de l’armée.13
 3ter Les coupes prévues à l’al. 1bis, ch. 12, doivent être réalisées en tenant compte de
-l’adaptation des dispositions légales en vigueur. 14
-4 ...15
+l’adaptation des dispositions légales en vigueur.14
+4 …15
+4bis Le plafond de dépenses pour l’armée s’élève à 12,285 milliards de francs pour
+les années 2009 à 2011.16
 5 La compétence de l’Assemblée fédérale de fixer les crédits de paiement dans le
 
 budget et ses suppléments est réservée.
@@ -452,6 +454,8 @@ Entrée en vigueur
 14
 15
 
+16
+
 Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
 Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégement budgétaire
@@ -459,6 +463,8 @@ Introduit par le ch. I 3 de la LF du 17 juin 2005 sur le programme d’allégeme
 Abrogé par le ch. II de la LF du 17 juin 2005 portant modification de l’arrêté fédéral
 concernant le projet RAIL 2000, avec effet au 1er janv. 2005 (RO 2005 4773;
 FF 2004 4977).
+Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er janv. 2009
+(RO 2008 2117 2118; FF 2006 5899).
 
 5
 
