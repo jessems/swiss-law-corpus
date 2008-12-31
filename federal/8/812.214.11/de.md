@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20080801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. August 2008)
+vom 9. November 2001 (Stand am 1. Januar 2009)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -32,8 +32,9 @@ Als Pharmakopöe gelten folgende Ausgaben:
 a.
 
 Pharmacopoea Europaea, 6. Ausgabe (Ph. Eur. 6), vom März 20067, Nachtrag 6.1 zur Pharmacopoea Europaea vom März 20077, Nachtrag 6.2 zur
-Pharmacopoea Europaea vom März 20077 und die dringliche Änderung der
-Monographien Heparinum calcicum und Heparinum natricum zur Pharmacopoea Europaea vom Juli 20088;
+Pharmacopoea Europaea vom März 20077, dringliche Änderung der Monographien Heparinum calcicum und Heparinum natricum zur Pharmacopoea
+Europaea vom Juli 20088 und Nachtrag 6.3 zur Pharmacopoea Europaea
+vom März 20077;
 
 AS 2001 3008
 1
@@ -49,8 +50,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
 6
-Fassung gemäss Ziff. I der V des Instituts vom 7. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3229).
+Fassung gemäss Ziff. I der V des Instituts vom 5. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4375).
 7
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
 kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen
@@ -59,7 +60,7 @@ einzelne Texte in deutscher Sprache als Druckfahnen bei der Abteilung Pharmakop�
 Swissmedic, dem Schweizerischen Heilmittelinstitut, bezogen werden.
 8
 Der volle Wortlaut kann bei der Abteilung Pharmakopöe der Swissmedic,
-dem Schweizerischen Heilmittelinstitut, bezogen oder unter der Internetadresse
+dem Schwei-zerischen Heilmittelinstitut bezogen oder auf der Internetadresse
 http://www.swissmedic.ch abgerufen werden.
 
 1
@@ -69,8 +70,8 @@ b.
 
 Heilmittel
 
-Pharmacopoea Helvetica, 10. Ausgabe (Ph. Helv. 10), vom Mai 20069 und
-Supplement 10.1 zur Pharmacopoea Helvetica vom Juni 20079.
+Pharmacopoea Helvetica, 10. Ausgabe (Ph. Helv. 10), vom Mai 20069,
+Supplement 10.1 zur Pharmacopoea Helvetica vom Juni 20079 und Supplement 10.2 zur Pharmacopoea Helvetica vom September 20089.
 
 Art. 1a10
 
@@ -90,10 +91,9 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 2
 
-Sie wird von Swissmedic, dem Schweizerischen Heilmittelinstitut, herausgegeben und kann
-beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung
-Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen
-werden.
+Sie wird von der Swissmedic, dem Schweizerischen Heilmittelinstitut, herausgegeben und
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen
+bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
 
