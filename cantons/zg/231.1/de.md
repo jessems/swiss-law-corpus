@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "231.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/107541/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20353"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 231.1
 II. Behörden
@@ -71,15 +71,26 @@ Die Aufsichtsbehörde kann Personen, die über gleichwertige Prüfungsausweise v
 ausgewiesen haben, die Prüfung ganz oder teilweise erlassen.
 3
 Die Aufsichtsbehörde erlässt eine Prüfungsverordnung, setzt die Prüfungsgebühr fest und wählt eine Prüfungskommission, in der die Betreibungsbeamtinnen bzw. -beamten angemessen vertreten sind.
+4
+Gegen Entscheide der Prüfungskommission kann innert 10 Tagen
+Beschwerde bei der Justizkommission des Obergerichts erhoben werden.
+Entscheide über Prüfungsergebnisse werden von der Justizkommission
+nur auf Ermessensmissbrauch und die Verletzung wesentlicher Form- oder
+Verfahrensvorschriften überprüft.1)
+1)
+
+2
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); vom EJPD genehmigt am 24. Dez. 2008;
+in Kraft am 1. Jan. 2009.
+
+231.1
 §6
 Anstellungsverhältnis und Entschädigung
 1
 Die Einwohnergemeinden regeln – soweit nicht Bundesrecht gilt – das
 Anstellungsverhältnis bzw. die Besoldung der Betreibungsbeamtinnen und
 -beamten, deren Stellvertretung sowie allfälliger Angestellten.
-2
-
-231.1
 2
 Die Entschädigung kann in einer fixen Besoldung für die gesamte Amtstätigkeit oder in den Gebühren gemäss dem vom Bundesrat erlassenen Tarif
 (Sportelsystem) bestehen.
@@ -108,20 +119,20 @@ Anstellungsverhältnis
 Das Anstellungsverhältnis der Konkursbeamtin oder des Konkursbeamten, der Stellvertreterin oder des Stellvertreters und der übrigen Angestellten
 des Konkursamtes richtet sich – soweit das Bundesrecht nichts anderes bestimmt – nach dem Gesetz über das Arbeitsverhältnis des Staatspersonals
 (Personalgesetz)1).
+1)
+
+BGS 154.21
+
+3
+2. A. – 1. 1. 2009 – 6
+
+231.1
 § 10
 Schuldbetreibung gegen Gemeinden und andere Körperschaften
 des kantonalen öffentlichen Rechts
 Bei Schuldbetreibungen gegen Gemeinden und andere Körperschaften
 des kantonalen öffentlichen Rechts übt das Konkursamt die Funktionen des
 Betreibungsamtes aus.
-1)
-
-BGS 154.21
-
-3
-2. A. – 1. 1. 2007 – 0
-
-231.1
 C. Die Einzelrichterin bzw. der Einzelrichter am Kantonsgericht
 § 11
 Sachliche Zuständigkeit
@@ -143,13 +154,6 @@ Abs. 1 des Bundesgesetzes.
 Sie prüft mindestens einmal jährlich die Geschäftsführung der Betreibungsämter und des Konkursamtes. Sie kann diese Aufgabe ganz oder teilweise einem Inspektorat übertragen.
 3
 Die Prüfung der Rechnungsführung der in die Gemeindeverwaltung integrierten Betreibungsämter durch die gemeindlichen Rechnungsprüfungskommissionen mit Bezug auf die Ablieferung der Gebühren an die Gemeindekasse bleibt vorbehalten.
-4
-Die jährliche Prüfung der Rechnungsführung des Konkursamtes erfolgt,
-soweit diese Aufgabe nicht einem Inspektorat übertragen ist, durch die kantonale Finanzkontrolle, die der Justizkommission über ihre Ergebnisse Bericht erstattet.
-§ 14
-Als oberes Nachlassgericht
-Die Justizkommission ist oberes kantonales Nachlassgericht im Sinne des
-11. und 12. Titels des Bundesgesetzes.
 1)
 2)
 
@@ -159,6 +163,14 @@ BGS 161.1
 BGS 222.1
 
 231.1
+4
+Die jährliche Prüfung der Rechnungsführung des Konkursamtes erfolgt,
+soweit diese Aufgabe nicht einem Inspektorat übertragen ist, durch die kantonale Finanzkontrolle, die der Justizkommission über ihre Ergebnisse Bericht erstattet.
+§ 14
+Als oberes Nachlassgericht
+Die Justizkommission ist oberes kantonales Nachlassgericht im Sinne des
+11. und 12. Titels des Bundesgesetzes.
+
 § 15
 Als Beschwerdeinstanz
 Die Justizkommission entscheidet über Beschwerden gegen:
@@ -182,20 +194,18 @@ die Sachwalterinnen und Sachwalter, Liquidatorinnen und Liquidatoren,
 die Aufsichts- und Gerichtsbehörden sowie die Polizei bei der Erfüllung der
 Aufgaben, die ihnen das Bundesgesetz zuweist, widerrechtlich verursachen
 (Art. 5 Abs. 1 SchKG).
-§ 18
-Anwendbarkeit des Verantwortlichkeitsgesetzes 2)
-Die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) sind
-massgebend für
 1)
-2)
 
 BGS 222.1
-BGS 154.11
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 231.1
+§ 18
+Anwendbarkeit des Verantwortlichkeitsgesetzes 1)
+Die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) sind
+massgebend für
 1. die Zuständigkeit und das Verfahren für die Geltendmachung von Ansprüchen Geschädigter gegen den Kanton;
 2. den Rückgriff des Kantons auf die Verursacher des Schadens, dies mit der
 Änderung, dass der Kanton auf die ausseramtlichen Konkursverwaltungen, die Sachwalterinnen und Sachwalter und die Liquidatorinnen und
@@ -221,11 +231,16 @@ Rechtsöffnungstitel
 Vollstreckbaren Gerichtsurteilen im Sinne von Art. 80 des Bundesgesetzes sind gleichgestellt:
 a) Rechtskräftige Entscheide der kantonalen und gemeindlichen Behörden
 über Verfahrenskosten und Entschädigungen sowie über auferlegte Ordnungsbussen;
-b) rechtskräftige Bussenverfügungen bei Polizeiübertretungen;
-c) rechtskräftige Entscheide der kantonalen und gemeindlichen Verwaltungsbehörden betreffend Gebühren und Auflage von Steuern.
+1)
+
 6
 
+BGS 154.11
+
 231.1
+b) rechtskräftige Bussenverfügungen bei Polizeiübertretungen;
+c) rechtskräftige Entscheide der kantonalen und gemeindlichen Verwaltungsbehörden betreffend Gebühren und Auflage von Steuern.
+
 IV. Schlussbestimmungen
 § 22
 Übergangsbestimmungen
@@ -243,14 +258,13 @@ Folgende Erlasse werden geändert:1)
 § 24
 Aufhebung bisherigen Rechts
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden aufgehoben:
-1. Die Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs für den Kanton Zug vom 5. Oktober 18911);
-2. Der Regierungsratsbeschluss betreffend die Schuldbetreibung gegen Gemeinden und andere Körperschaften des öffentlichen Rechts vom 29. Oktober 19482).
+1. Die Einführungsbestimmungen zum Bundesgesetz über Schuldbetreibung und Konkurs für den Kanton Zug vom 5. Oktober 18912);
+2. Der Regierungsratsbeschluss betreffend die Schuldbetreibung gegen Gemeinden und andere Körperschaften des öffentlichen Rechts vom 29. Oktober 19483).
 § 25
 Inkrafttreten
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung und der Genehmigung durch den Bund rückwirkend am 1. Januar 1997 in Kraft.
 
 Vom Bund genehmigt am: 25. März 1997
-
 Die Änderungen sind in der GOG und der ZPO publiziert.
 GS 7, 200
 3)
@@ -259,8 +273,4 @@ GS 16, 159
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
-
-231.1
-
-8
+2. A. – 1. 1. 2009 – 6
