@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "658.51"
 title: "LOI d'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/92692/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/92696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18498"
 format: "pdf"
 ---
 
-Adopté le 10.11.1998, entrée en vigueur le 15.01.1999 - Etat au 01.01.2008 (en vigueur)
+Adopté le 10.11.1998, entrée en vigueur le 15.01.1999 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 658.51
@@ -101,27 +101,26 @@ L. d'applic. LTEO
 Réclamation, recours et sanctions
 
 Art. 9
-Réclamation
+Réclamation 2
 1
-Une réclamation contre une décision de taxation est à adresser au Service de la sécurité civile et militaire, bureau de la
-taxe d'exemption de l'obligation de servir dans les 30 jours suivant sa notification.
+La décision de taxation peut faire l'objet d'une réclamation. La loi sur la procédure administrative A est applicable.
 Art. 10
-Recours 1
+Recours 1, 2
 1
-Les décisions sur réclamation rendues par le Service de la sécurité civile et militaire, bureau de la taxe d'exemption de
-l'obligation de servir, peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
+La loi sur la procédure administrative A est applicable aux recours contre les décisions sur réclamation rendues par le
+Service de la sécurité civile et militaire, bureau de la taxe d'exemption de l'obligation de servir.
 2
 
-Le recours s'exerce par acte écrit et motivé, adressé à l'autorité de recours ou à l'autorité qui a pris la décision attaquée
-dans les trente jours dès la notification de cette décision.
+…
+
 3
 
-Dans la procédure de recours, l'autorité de recours a les mêmes compétences que l'autorité de taxation dans la procédure
-de taxation.
+…
+
 4
 
-Dans son arrêt, la Cour de droit administratif et public peut aller au-delà des conclusions des parties, à l'avantage ou au
-détriment de celles-ci.
+…
+
 Art. 11
 Rappels et infractions
 1
@@ -166,7 +165,7 @@ Tableau des modifications ( LVLTEO )
 658.51
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi d'application de la législation fédérale sur la taxe d'exemption de
 l'obligation de servir (LVLTEO)
@@ -214,9 +213,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -231,18 +234,15 @@ Alinéa(s)
 2-4
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 Tableau des commentaires (LVLTEO)
 
@@ -276,6 +276,18 @@ Art. 8
 lien vers article
 
 Comm. A : Loi fédérale du 12.06.1959 sur la taxe d'exemption de l'obligation de servir (RS 661)
+
+Art. 9
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
+Art. 10
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 11
 
