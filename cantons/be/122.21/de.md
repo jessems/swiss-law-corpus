@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/129442/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -221,16 +221,15 @@ b Zuständige richterliche Behörde
 Zuständige richterliche Behörde gemäss Artikel 3a Absatz 5, Artikel 13b Absatz 2, Artikel 13c Absätze 2,
 3 und 4 sowie Artikel 13g Absätze 2 und 4 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
 Niederlassung (ANAG [SR 142.20]) ist das Haftgericht der Untersuchungsregion Bern-Mittelland. [Fassung
-vom 24. 1. 2007] Das Haftgericht entscheidet endgültig.
+vom 24. 1. 2007] Das Haftgericht entscheidet kantonal letztinstanzlich. [Fassung vom 29. 10. 2008]
 Art. 18c [Eingefügt am 21. 12. 1994]
 2. Eingrenzung und Ausgrenzung, Beschwerdeinstanz
 1 Zuständige kantonale richterliche Behörde gemäss Artikel 13e Absatz 3 ANAG [SR 142.20] ist das
 
 Verwaltungsgericht des Kantons Bern.
-2 Für das Verfahren gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG
+2 Für das Verfahren gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die
 
-155.21].
-
+Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 29. 10. 2008]
 Art. 18d [Fassung vom 23. 10. 1996]
 3. Durchsuchung von Wohnungen und anderer Räume
 Zuständige richterliche Behörde gemäss Artikel 14 Absatz 4 ANAG [SR 142.20] ist das Haftgericht der
@@ -241,14 +240,14 @@ Rechtspflege [Fassung vom 16. 12. 1998]
 1 Verfügungen, die gestützt auf diese Verordnung erlassen worden sind, können mit Beschwerde bei der
 
 Polizei- und Militärdirektion angefochten werden.
-2 Ausgenommen von der Verwaltungsbeschwerde sind Verfügungen betreffend die Anordnung der
+2 Ausgenommen von der Beschwerde [Fassung vom 29. 10. 2008] sind Verfügungen betreffend die
 
-Ausschaffung, Vorbereitungs- oder Ausschaffungshaft (Art. 13a und 13b Abs. 1 ANAG) [SR 142.20] und
-der Festnahme gemäss Artikel 47 Absatz 2bis des Asylgesetzes vom 5. Oktober 1979 [SR 142.31] sowie
-Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG).
-3 Beschwerdeentscheide der Polizei- und Militärdirektion können gemäss den Bestimmungen des
+Anordnung der Ausschaffung, Vorbereitungs- oder Ausschaffungshaft (Art. 13a und 13b Abs. 1 ANAG)
+[SR 142.20] und der Festnahme gemäss Artikel 47 Absatz 2bis des Asylgesetzes vom 5. Oktober 1979
+[SR 142.31] sowie Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG).
+3 Beschwerdeentscheide der Polizei- und Militärdirektion können gemäss den Bestimmungen des VRPG
 
-Verwaltungsrechtspflegegesetzes angefochten werden.
+[Fassung vom 29. 10. 2008] angefochten werden.
 4 Wird eine gestützt auf Artikel 2 erlassene Verfügung angefochten, so ist das Amt für Migration und
 
 Personenstand [Fassung vom 20. 12. 2000] im erstinstanzlichen Beschwerdeverfahren anzuhören.
@@ -345,3 +344,5 @@ BAG 07–27, in Kraft am 1. 4. 2007
 BAG 07–122, in Kraft am 1. 1. 2008
 12.3.2008 V
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009

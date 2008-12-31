@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/129442/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -218,16 +218,17 @@ b Autorité judiciaire compétente
 L'autorité judiciaire compétente au sens des articles 3a, alinéa 5, 13b, alinéa 2, 13c, alinéas 2, 3 et 4,
 ainsi que 13g, alinéas 2 et 4 [Teneur du 24. 1. 2007] de la loi fédérale du 26 mars 1931 sur le séjour et
 l'établissement des étrangers (LSEE) [RS 142.20] est le juge de l'arrestation de la région d'instruction
-Berne-Mittelland. Le juge de l'arrestation statue définitivement.
+Berne-Mittelland. Le juge de l'arrestation statue en dernière instance cantonale. [Teneur du 29. 10. 2008]
 Art. 18c [Introduit le 21. 12. 1994]
 2. Assignation d'un lieu de séjour et interdiction de pénétrer dans une région déterminée; instance de
 recours
 1 L'autorité judiciaire cantonale compétente au sens de l'article 13e, 3e alinéa LSEE [RS 142.20] est le
 
 Tribunal administratif du canton de Berne.
-2 Les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont applicables à
+2 Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
-la procédure.
+155.21] sont applicables à la procédure. [Teneur du 29. 10. 2008]
+
 Art. 18d [Teneur du 23. 10. 1996]
 3. Perquisition d'un appartement ou d'autres locaux
 L'autorité judiciaire compétente au sens de l'article 14, 4e alinéa LSEE [RS 142.20] est le juge de
@@ -242,7 +243,8 @@ fondées sur la présente ordonnance.
 
 refoulement (art. 13a et 13b, 1er al. LSEE) [RS 142.20], une arrestation provisoire en vertu de l'article 47,
 alinéa 2bis de la loi du 5 octobre 1979 sur l'asile [RS 142.31] ainsi qu'une prolongation de la détention en
-vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours administratif.
+vue du refoulement (art. 13b, 2e al. LSEE) ne peuvent pas faire l'objet d'un recours [Teneur du 29. 10.
+2008].
 3 Recours peut être formé contre les décisions sur recours de la Direction de la police et des affaires
 
 militaires conformément aux dispositions de la loi sur la procédure et la juridiction administratives [RSB
@@ -345,3 +347,6 @@ ROB 07–27; en vigueur dès le 1. 4. 2007
 ROB 07–122; en vigueur dès le 1. 1. 2008
 12.3.2008 O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
