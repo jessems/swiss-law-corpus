@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0a397308-7669-4b42-98aa-f83429cc6adb/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a5a22f38-2eab-4e8e-991b-21d5be82e58b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -96,7 +96,7 @@ arrête
 
 <sup>2</sup> Elle intervient d'office ou sur dénonciation.
 
-<sup>3</sup> Elle exerce en outre la surveillance des agents d'affaires brevetés (art. 31b, al.2 LOJV) et prononce les peines disciplinaires sous réserve des compétences de la Chambre des agents d'affaires brevetés (art. 63, 69 LPAg[^10] ).
+<sup>3</sup> Elle peut en outre suspendre provisoirement un agent d'affaires breveté, sous réserve des compétences de la Chambre des agents d'affaires brevetés (art.63LPAg[^10] ).
 
 ###### Art. 10 Organisation et procédure[^11]
 
@@ -122,7 +122,7 @@ arrête
 
 <sup>3</sup> Elle soumet à la Cour plénière des projets de déterminations relatives aux objets sur lesquels le Tribunal cantonal est consulté et des préavis ou projets sur tous autres objets relevant de celle-ci.
 
-<sup>4</sup> Elle prépare et soumet à l'approbation de la Cour plénière le rapport que le Tribunal cantonal présente annuellement au Grand Conseil (art. 10 LOJV).
+<sup>4</sup> …
 
 ###### Art. 13 Secrétariat général
 
@@ -228,7 +228,7 @@ arrête
 
 ###### Art. 31 Secret de fonction et déposition en justice[^21]
 
-<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , la Cour administrative délie les magistrats, le secrétaire général et les collaborateurs énumérés à l'article 24 de leur secret de fonction (art. 18 LInfo[^22] ) et les autorise à déposer en justice (art. 19 LInfo).
+<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , la Cour administrative délie les magistrats, le secrétaire général, le premier greffier du Tribunal cantonal et les collaborateurs énumérés à l'article 24 de leur secret de fonction (art.18 LInfo[^22] ) et les autorise à déposer en justice (art.19 LInfo).
 
 ###### Art. 32 Action récursoire de l'Etat[^23]
 
@@ -322,6 +322,8 @@ arrête
 
 <sup>3</sup> Il assure le secrétariat de la Chambre des avocats et de la Chambre des agents d'affaires brevetés.
 
+<sup>4</sup> Il tient un registre des délégations de compétences (art. 20).
+
 ###### Art. 43
 
 <sup>1</sup> Le secrétaire général reçoit toutes les communications adressées au Tribunal cantonal et qui concernent les attributions de la Cour plénière et de la Cour administrative.
@@ -402,7 +404,7 @@ arrête
 
 ###### Art. 57 e) Avances de traitement[^37]
 
-<sup>1</sup> Le secrétaire général autorise les chefs d'office à accorder des avances de traitement par la caisse de l'office.
+<sup>1</sup> Le secrétaire général accorde les avances de traitement.
 
 ###### Art. 58 f) Formation
 
@@ -424,7 +426,7 @@ arrête
 
 <sup>1</sup> Le secrétaire général tient à jour les rôles et dossiers :
 
-- a. des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et sections) ainsi que des assesseurs de la Cour de droit administratif et public ;
+- a. des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et sections) ainsi que des assesseurs de la Cour de droit administratif et public et des assesseurs de la Cour des assurances sociales ;
 - b. des magistrats et collaborateurs de l'ordre judiciaire, ainsi que des experts du Tribunal des baux ;
 - c. des avocats, des avocats-conseils et des stagiaires ;
 - d. des agents d'affaires brevetés et des représentants autorisés conformément à l'article 27 LP[^17] ;
@@ -526,15 +528,15 @@ arrête
 
 <sup>1</sup> Les magistrats ci-après sont nommés sans annonce publique :
 
-- a. les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes : l'Association suisse des locataires Vaud (ASLOCA), l'Union syndicale vaudoise (USV), la Chambre vaudoise immobilière (CVI) et l'Union suisse des propriétaires immobiliers, section Vaud (USPI-Vaud) ;
-- b. les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles suivantes : l'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural, la Société vaudoise des ingénieurs et architectes ;
+- a. les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes : l'Association suisse des locataires Vaud (ASLOCA), l'Union syndicale vaudoise (USV), la Chambre vaudoise immobilière (CVI), l'Union suisse des propriétaires immobiliers, section Vaud (USPI-Vaud) et l'Association suisse de l'économie immobilière (SVIT Romandie) ;
+- b. les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles suivantes : L'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural, la Société vaudoise des ingénieurs et architectes ;
 - c. les juges assesseurs des tribunaux de prud'hommes, sur proposition des associations suivantes : la Fédération patronale vaudoise (FPV), la Chambre vaudoise du commerce et de l'industrie (CVCI), l'Union syndicale vaudoise (USV), la Société suisse des employés de commerce (SSEC) ;
 - d. le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux d'arrondissement ;
-- e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et des associations du personnel (art.15, al. 6 LPers-VD[^32] ).
+- e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD[^32] ).
 
 ###### Art. 75 Consultations préalables[^42]
 
-<sup>1</sup> Les vice-présidents des tribunaux d'arrondissement sont nommés sur préavis de la Cour administrative, après consultation du premier président.
+<sup>1</sup> Les vice-présidents des tribunaux d'arrondissement sont nommés sur préavis du premier président.
 
 <sup>2</sup> Les juges des tribunaux d'arrondissement sont nommés sur préavis du premier président, après consultation du préfet et des députés de l'arrondissement par l'intermédiaire d'un représentant de chaque groupe du Grand Conseil.
 
@@ -674,10 +676,10 @@ arrête
 [^6]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
 [^7]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
 [^8]: Historique: Modif. 11 du 21.03.2023 (Abrogation ; entrée en vigueur au 01.04.2023)
-[^9]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009; Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Abrogation Al. 3; entrée en vigueur au 01.01.2013) / Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1-2; entrée en vigueur au 01.04.2023)
+[^9]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Abrogation Al. 3; entrée en vigueur au 01.01.2013) / Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1-2; entrée en vigueur au 01.04.2023)
 [^10]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
 [^11]: Historique: Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1; entrée en vigueur au 01.04.2023)
-[^12]: Historique: Modif. 1 du 02.12.2008 (Abrogation Al. 4; entrée en vigueur au 01.01.2009; Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009)
+[^12]: Historique: Modif. 1 du 02.12.2008 (Abrogation Al. 4; entrée en vigueur au 01.01.2009)
 [^13]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Art. 96a; entrée en vigueur au 01.01.2011; Introduction Art. 96b; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Modification Al. 1 d; entrée en vigueur au 01.01.2016; Abrogation Al. 1 c; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023; Modification Al. 1, a; entrée en vigueur au 01.04.2023)
 [^14]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 10 du 01.05.2018 (Introduction Al. 4; entrée en vigueur au 01.05.2018) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
 [^15]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
@@ -686,7 +688,7 @@ arrête
 [^18]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
 [^19]: Historique: Modif. 2 du 07.12.2010 (Modification Art. 27; entrée en vigueur au 01.01.2011; Introduction Art. 96a; entrée en vigueur au 01.01.2011; Introduction Art. 96b; entrée en vigueur au 01.01.2011) / Modif. 10 du 01.05.2018 (Introduction Art. 22, Al. 4; entrée en vigueur au 01.05.2018; Modification Al. 1; entrée en vigueur au 01.05.2018)
 [^20]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^21]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009; Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009)
+[^21]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
 [^22]: Loi du 24.09.2002 sur l'information (BLV 170.21)
 [^23]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Art. 96a; entrée en vigueur au 01.01.2011; Introduction Art. 96b; entrée en vigueur au 01.01.2011)
 [^24]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
@@ -702,12 +704,12 @@ arrête
 [^34]: Historique: Modif. 1 du 02.12.2008 (Introduction Al. 4; entrée en vigueur au 01.01.2009)
 [^35]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
 [^36]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1-2; entrée en vigueur au 01.04.2023)
-[^37]: Historique: Modif. 1 du 02.12.2008 (Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009; Modification Art. 57; entrée en vigueur au 01.01.2009)
-[^38]: Historique: Modif. 1 du 02.12.2008 (Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009; Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Modification Al. 1 f; entrée en vigueur au 01.01.2013) / Modif. 9 du 07.11.2017 (Modification Al. 1d; entrée en vigueur au 01.01.2018) / Modif. 11 du 21.03.2023 (Abrogation Al. 1, e; entrée en vigueur au 01.04.2023)
+[^37]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 57; entrée en vigueur au 01.01.2009)
+[^38]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Modification Al. 1 f; entrée en vigueur au 01.01.2013) / Modif. 9 du 07.11.2017 (Modification Al. 1d; entrée en vigueur au 01.01.2018) / Modif. 11 du 21.03.2023 (Abrogation Al. 1, e; entrée en vigueur au 01.04.2023)
 [^39]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Art. 96a; entrée en vigueur au 01.01.2011; Introduction Art. 96b; entrée en vigueur au 01.01.2011)
 [^40]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^41]: Historique: Modif. 1 du 02.12.2008 (Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009; Modification Art. 74; entrée en vigueur au 01.01.2009) / Modif. 6 du 22.10.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013) / Modif. 7 du 05.11.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013)
-[^42]: Historique: Modif. 1 du 02.12.2008 (Introduction Art. 42, Al. 4; entrée en vigueur au 01.01.2009; Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012; Abrogation Al. 2; entrée en vigueur au 01.07.2012)
+[^41]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009) / Modif. 6 du 22.10.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013) / Modif. 7 du 05.11.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013)
+[^42]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012; Abrogation Al. 2; entrée en vigueur au 01.07.2012)
 [^43]: Historique: Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012)
 [^44]: Historique: Modif. 3 du 19.04.2011 (Modification Art. 77; entrée en vigueur au 01.05.2011)
 [^45]: Historique: Modif. 2 du 07.12.2010 (Abrogation Art. 79; entrée en vigueur au 01.01.2011; Introduction Art. 96a; entrée en vigueur au 01.01.2011; Introduction Art. 96b; entrée en vigueur au 01.01.2011)
