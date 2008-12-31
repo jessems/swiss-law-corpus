@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "J 5 07.01"
-title: "Règlement d'application de la loi instituant une assurance en cas de maternité et d'adoption"
+title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/178256/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/178258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
 
-Règlement d'application de la loi instituant une
-assurance en cas de maternité et d'adoption
+Règlement d’application de la loi instituant une
+assurance en cas de maternité et d’adoption
 (RAMat)
 
 J 5 07.01
@@ -19,10 +19,10 @@ Tableau historique
 du 11 mai 2001
 (Entrée en vigueur : 1 er juillet 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952;
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952;
 vu le règlement sur les allocations pour perte de gains, du 24 novembre 2004;
-vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005, (ci-après : loi),
+vu la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005, (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -51,30 +51,37 @@ Art. 5 Allocation d'adoption
 Les prestations sont accordées dès le jour où le père ou la mère qui adopte prend congé pour aller chercher l'enfant dans son pays d'origine.
 
 Chapitre III Montant de l'allocation minimale
-Art. 6 Allocation minimale
-L'allocation minimale est de 54 F par jour.
+Art. 6 (3) Allocation minimale
+L'allocation minimale est de 62 F par jour.
 
 Chapitre IV Financement
 Art. 7 Frais d'administration
-1 Conformément à l'article 132, alinéa 1, du règlement sur l'assurance-vieillesse et survivants, du 31 octobre 1947, les frais d'administration résultant de l'application de la loi instituant
+1 Conformément à l'article 132, alinéa 1, du règlement sur l’assurance-vieillesse et survivants, du 31 octobre 1947, les frais d'administration résultant de l'application de la loi instituant
 une assurance en cas de maternité et d'adoption par les caisses de compensation doivent être intégralement couverts.
 2 Le fonds cantonal de compensation de l'assurance-maternité rembourse les frais de gestion de chaque caisse pratiquant l'assurance cantonale en cas de maternité et d'adoption.
-3 Le taux de participation aux frais d'administration est le même pour toutes les caisses de compensation. Il est à 13% des cotisations perçues. (1)
+3 Le taux de participation aux frais d'administration des caisses de compensation s'élève à 0,0064% des salaires et/ou revenus soumis à cotisation AVS, à l'exception du taux de
+participation aux frais d'administration de la caisse cantonale genevoise de compensation, lequel s'élève à 0,0116% des salaires et/ou revenus soumis à cotisation AVS. (4)
 4 Il est adapté par le Conseil d'Etat sur proposition du conseil d'administration du fonds cantonal de compensation de l'assurance-maternité.
 Art. 8 Fonds cantonal de compensation de l'assurance-maternité
-1 Le fonds cantonal de compensation de l'assurance-maternité encaisse les excédents provenant de l'assurance cantonale en cas de maternité et d'adoption pratiquée par les caisses
-de compensation publiques et privées. Il fait des avances aux caisses déficitaires, sous réserve de règlement de compte final.
+1 Le fonds cantonal de compensation de l'assurance-maternité :
+a) encaisse les excédents provenant de l'assurance cantonale en cas de maternité et d'adoption pratiquée par les caisses de compensation publiques et privées;
+b) fait des avances aux caisses déficitaires, sous réserve de règlement de compte final;
+c) émet à l'intention des caisses des directives financières qui s'inspirent des prescriptions applicables dans le domaine de l'AVS. (3)
 2 Le Conseil d'Etat édicte un règlement relatif à l'activité du conseil d'administration, à l'organisation de son secrétariat et à l'exécution de ses décisions.
 3 L'actif du fonds cantonal de compensation de l'assurance-maternité doit être placé de manière à représenter toute sécurité et à produire un intérêt convenable. Les dispositions
-applicables aux placements sont les mêmes que pour le fonds de compensation de l'assurance-vieillesse et survivants.
+applicables aux placements sont celles en vigueur pour le fonds de compensation de l'assurance-vieillesse et survivants ou pour les caisses de prévoyance.(3)
 4 Les comptes annuels, le bilan de l'exercice annuel, le rapport annuel et l'état de la fortune sont publiés.
 
 Chapitre V Organisation, exercice du droit et sanctions
-Art. 9 Tâches des caisses de compensation
-Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption fixent et perçoivent les cotisations dues par leurs affiliés, déterminent le
-droit aux allocations et paient les allocations de maternité ou d'adoption conformément aux dispositions législatives et du présent règlement. Elles contrôlent que les personnes
-physiques et morales qui sont soumises à la loi se conforment aux prescriptions. Elles décomptent les cotisations perçues auprès de leurs affiliés et les allocations versées aux
-bénéficiaires avec le fonds cantonal de compensation de l'assurance-maternité.
+Art. 9 (3) Tâches des caisses de compensation
+Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption :
+a) fixent et perçoivent les cotisations dues par leurs affiliés;
+b) déterminent le droit aux allocations et paient les allocations de maternité ou d'adoption conformément aux dispositions législatives et du présent règlement;
+c) contrôlent que les personnes physiques et morales qui sont soumises à la loi se conforment aux prescriptions;
+d) décomptent les cotisations perçues auprès de leurs affiliés et les allocations versées aux bénéficiaires avec le fonds cantonal de compensation de l'assurance-maternité;
+e) tiennent une comptabilité conforme aux directives émises par le fonds cantonal de compensation, lesquelles s'inspirent des prescriptions applicables dans le domaine de l'AVS;
+f) fournissent au fonds cantonal de compensation, moyennant les formulaires mis à disposition à cet effet, les informations nécessaires à l'accomplissement des tâches qui lui
+incombent en vertu de la loi.
 Art. 10 Caisse de compensation compétente pour le paiement des prestations
 1 Est compétente la caisse qui a prélevé les dernières cotisations cantonales, conformément à l'article 15 de la loi.
 2 Si plusieurs caisses sont compétentes pour le versement des prestations, la personne bénéficiaire choisit la caisse qui verse la totalité des prestations, à l'exclusion des autres
@@ -82,16 +89,17 @@ caisses de compensation.
 3 Si aucune caisse au sens de l'article 19, alinéa 1, lettre a. du règlement sur les allocations pour perte de gain, du 24 novembre 2004, ne pratique l'assurance cantonale en cas de
 maternité et d'adoption, la caisse cantonale genevoise de compensation est compétente à titre supplétif.
 Art. 11 Exercice du droit à l'allocation
-1 La personne qui entend bénéficier des prestations doit fournir à la caisse de compensation compétente tous les documents nécessaires à établir son assujettissement à
-l'assurance cantonale en cas de maternité et d'adoption, la filiation, ou le placement en vue d'adoption de l'enfant, et la perte de gain.
+1 La personne qui entend bénéficier des prestations doit fournir à la caisse de compensation compétente tous les documents nécessaires à établir son assujettissement à l'assurance
+cantonale en cas de maternité et d'adoption, la filiation, ou le placement en vue d'adoption de l'enfant, et la perte de gain.
 2 Pour le dépôt de la demande, les personnes salariées doivent en principe agir par l'intermédiaire de leur employeur.
 Art. 12 Paiement des prestations
+
 1 Les prestations sont payées mensuellement, à terme échu.
 2 Les ayants droit qui, avant la naissance du droit, exerçaient une activité salariée reçoivent l'allocation de leur employeur, à moins que des motifs particuliers ne commandent le
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l'emploi.(2)
+dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l’emploi.(2)
 
 Chapitre VI Voies de droit
 Art. 14 Procédure d'opposition
@@ -123,6 +131,11 @@ Art. 19 Clause abrogatoire
 Le règlement d'application de la loi sur l'assurance-maternité, du 25 avril 2001, est abrogé.
 Art. 20 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 2005.
+Art. 21(3) Disposition transitoire relative aux frais d'administration
+Modifications du 1 er décembre 2008
+1 Pour les cotisations dues au 31 décembre 2008, mais non encore encaissées ni prescrites au 1 er janvier 2009, le taux de participation aux frais d'administration s'élève à 13% des
+cotisations facturées.
+2 A cet effet, les caisses fournissent au fonds cantonal de compensation les informations requises jusqu'au 30 juin 2009 au plus tard.
 
 RSG
 
@@ -142,10 +155,16 @@ Entrée en vigueur
 
 09.11.2005
 28.02.2006
+01.12.2008
+22.07.2009
 
 01.01.2006
 28.02.2006
+01.01.2009
+01.01.2009
 
 Modifications :
 1. n.t. : 2/2, 7/3
 2. n.t. : rectification selon 7C/1, B 2 05 (13)
+3. n. : 21; n.t. : 6, 7/3, 8/1, 8/3, 9
+4. n.t. : 7/3
