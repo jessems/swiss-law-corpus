@@ -3,18 +3,16 @@ jurisdiction: "NE"
 number: "174.210"
 title: "Arrêté concernant l'organisation et l'intervention des centres de secours intercommunaux et des centres de renfort chimique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57873/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/57875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10953"
 format: "pdf"
 ---
 
 174.210
-1
+11
 avril
 2001
-
-1
 
 Arrêté
 concernant l'organisation et l'intervention des centres de
@@ -22,12 +20,16 @@ secours intercommunaux et des centres de renfort
 chimique
 
 Etat au
-24 mai 2006
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la police du feu (LPF), du 7 février 19961);
+1)
+
+vu la loi sur la police du feu (LPF), du 7 février 1996 ;
 vu le règlement d’application de la loi sur la police du feu (RALPF), du 24 juin
-19962);
+2)
+1996 ;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
@@ -51,14 +53,13 @@ secours
 Intercommunaux
 a) Organisation
 
-Art. 2
+Art. 23)
 
 1
 
 Les CS sont les suivants:
 
-a) Centre de Neuchâtel, pour les communes de Neuchâtel, Hauterive, SaintBlaise, Marin-Epagnier, Thielle-Wavre, Enges, Auvernier, Peseux et
-Corcelles-Cormondrèche;
+a) Centre de Neuchâtel, pour les communes de Neuchâtel, Hauterive, SaintBlaise, La Tène, Enges, Auvernier, Peseux et Corcelles-Cormondrèche;
 b) Centre du Landeron, pour les communes de Cornaux, Cressier, Le
 Landeron et Lignières;
 c) Centre du Littoral ouest, pour les communes de Boudry, Cortaillod,
@@ -79,6 +80,8 @@ FO 2001 N° 28
 RSN 861.10
 2)
 RSN 861.100
+3)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 
 1
 
@@ -101,7 +104,9 @@ b) CRC des Montagnes neuchâteloises pour les districts de La Chaux-deFonds, du 
 
 Personnel
 
-Art. 5 1Le personnel des CS de la catégorie 4 peut être choisi par la ou les
+1
+
+Art. 5 Le personnel des CS de la catégorie 4 peut être choisi par la ou les
 communes du siège avec l’approbation du comité directeur, celui des CS de la
 catégorie 7 est choisi par la commune du siège.
 2
@@ -110,7 +115,7 @@ Sous réserve des dispositions du présent arrêté, il a les droits et les
 obligations des sapeurs-pompiers.
 Surveillance
 
-Art. 63) 1Les CS sont organisés, instruits et équipés selon les prescriptions
+Art. 64) 1Les CS sont organisés, instruits et équipés selon les prescriptions
 émises par le Département de la justice, de la sécurité et des finances (ciaprès: le département).
 2
 
@@ -119,7 +124,9 @@ des inspections.
 Entreprises
 privées
 
-Art. 7 1Les CS de Neuchâtel et des Montagnes neuchâteloises sont tenus de
+1
+
+Art. 7 Les CS de Neuchâtel et des Montagnes neuchâteloises sont tenus de
 s'assurer de la collaboration d'une ou de plusieurs entreprises privées
 disposant de matériel d'intervention particulier et du personnel nécessaire.
 2
@@ -149,7 +156,7 @@ Renfort
 
 Art. 9
 
-3)
+4)
 
 2
 
@@ -175,7 +182,7 @@ Le chef d'intervention peut faire appel à la fois aux CS de Neuchâtel et des
 Montagnes neuchâteloises, ainsi qu'à tout autre moyen jugé nécessaire.
 Frais
 
-Art. 104)
+Art. 105)
 prorata:
 
 1
@@ -201,14 +208,14 @@ Sont réservées les répartitions incluant des communes hors canton.
 
 Communes
 
-Art. 11 Sous réserve des attributions du département, l’application du présent
-arrêté incombe aux Conseils communaux agissant en collaboration avec les
-commissions de la police du feu.
+Art. 11 Sous réserve des attributions du département, l’application du
+présent arrêté incombe aux Conseils communaux agissant en collaboration
+avec les commissions de la police du feu.
 
 Abrogation
 
 Art. 12 Le présent arrêté remplace et abroge l’arrêté concernant
-l’organisation et l’intervention des CS intercommunaux, du 27 août 19975).
+l’organisation et l’intervention des CS intercommunaux, du 27 août 19976).
 
 Entrée en vigueur
 
@@ -223,8 +230,8 @@ Le présent arrêté entre en vigueur le 11 avril 2001.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
+6)
 
 Teneur selon A du 9 février 2005 (FO 2005 N° 13)
 FO 1997 N° 66
