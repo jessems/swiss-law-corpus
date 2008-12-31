@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20070501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en procédure administrative
 
 172.041.0
 
-du 10 septembre 1969 (Etat le 1er mai 2007)
+du 10 septembre 1969 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -199,7 +199,7 @@ l’autorité de recours fixe les dépens d’office et selon sa libre apprécia
 8
 
 Introduit par le ch. 2 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+procédure des commissions fédérales de recours et d’arbitrage [RO 1993 879].
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 
@@ -250,9 +250,6 @@ due sur recours.
 
 avait précédemment rendue, elle rembourse les frais de procédure qu’elle avait mis à
 la charge de cette partie dans le dispositif de la décision, s’ils ont déjà été payés.
-3 Si la partie n’obtient que partiellement gain de cause, le montant à rembourser est
-
-réduit en proportion et doit être précisé dans le dispositif de la décision de revision.
 9
 10
 11
@@ -265,7 +262,8 @@ réduit en proportion et doit être précisé dans le dispositif de la décision
 
 4
 
-RS 173.320.2
+[RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008
+(RS 173.320.2).
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 Abrogés par le ch. I de l’O du 21 fév. 2007, avec effet au 1er mai 2007 (RO 2007 1075).
@@ -275,14 +273,18 @@ Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1
 (RO 2007 1075).
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
-RS 173.320.2
+[RO 2006 5305. RO 2008 2209 art. 22]. Voir actuellement le R du 21 fév. 2008
+(RS 173.320.2).
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 1978 (RO 1978 2053).
 
 Procédure administrative – Frais et indemnités
 
-Art. 12
-
 172.041.0
+
+3 Si la partie n’obtient que partiellement gain de cause, le montant à rembourser est
+
+réduit en proportion et doit être précisé dans le dispositif de la décision de revision.
+Art. 12
 
 Opposition et procédure d’arbitrage
 
@@ -299,12 +301,11 @@ Frais de procédure pour d’autres décisions
 
 droit fédéral applicable en la matière.20
 2 Sauf disposition contraire du droit fédéral applicable en la matière, l’autorité qui a
-rendu la décision peut exiger de la partie:
 
+rendu la décision peut exiger de la partie:
 a.21 un émolument de décision:
 1. de 100 à 3000 francs, ou
-2. de 200 à 7000 francs si l’affaire met en cause des intérêts financiers
-importants, est d’une ampleur extraordinaire ou présente des difficultés
+2. de 200 à 7000 francs si l’affaire met en cause des intérêts financiers importants, est d’une ampleur extraordinaire ou présente des difficultés
 particulières, si elle implique plusieurs parties ou si une partie a agi de
 manière téméraire;
 b.22 le cas échéant des émoluments de chancellerie selon les art. 14 ss;
@@ -377,7 +378,7 @@ Art. 1828
 
 Légalisations et attestations
 
-L’émolument de légalisation ou d’attestation est de 40 francs. Si l’attestation revêt la
+L’émolument de légalisation ou d’attestation est de 20 francs. Si l’attestation revêt la
 forme d’une décision, l’art. 13 est applicable.
 
 24
@@ -395,8 +396,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
 (RO 2007 1075).
 Abrogé par le ch. I de l’O du 21 fév. 2007, avec effet au 1er mai 2007 (RO 2007 1075).
-Nouvelle teneur selon le ch. I de l’O du 21 fév. 2007, en vigueur depuis le 1er mai 2007
-(RO 2007 1075).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 29 oct. 2008 sur l’organisation de la
+Chancellerie fédérale, en vigueur depuis le 1er janv. 2009 (RS 172.210.10).
 
 Procédure administrative – Frais et indemnités
 
@@ -418,11 +419,15 @@ Art. 23
 matière de recours et la perception d’émoluments de chancellerie dans l’administration fédérale est abrogé dès l’entrée en vigueur de la présente ordonnance, de
 même que toutes les dispositions contraires à celle-ci; sont réservées les dispositions
 contraires visées aux art. 13, al. 1, et 21.
-2 L’art. 158 de l’arrêté de l’Assemblée fédérale du 30 mars 194935 concernant
-l’administration de l’armée suisse reste provisoirement en vigueur.
-3 L’art. 14, al. 1, de l’ordonnance du 10 juillet 196836 sur les émoluments et indemnités à percevoir dans la procédure d’expropriation est modifié comme suit:
+2 L’art.
 
-...37
+158 de l’arrêté de l’Assemblée fédérale du 30 mars 1949 concernant
+l’administration de l’armée suisse35 reste provisoirement en vigueur.
+
+3 L’art. 14, al. 1, de l’ordonnance du 10 juillet 1968 sur les émoluments et indem-
+
+nités à percevoir dans la procédure d’expropriation36 est modifié comme suit:
+…37
 
 29
 30
@@ -445,8 +450,8 @@ RO 1969 1024
 RS 510.30. Actuellement «O de l’Ass. féd. concernant l’administration de l’armée».
 Cet article est abrogé.
 RS 711.3
-
 Texte inséré dans ladite O.
+
 7
 
 172.041.0
