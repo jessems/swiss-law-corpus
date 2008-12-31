@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 7. Oktober 2005 (Stand am 1. Januar 2008)
+vom 7. Oktober 2005 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 126 und 173 Absatz 2 der Bundesverfassung1 (BV),
@@ -304,9 +304,7 @@ Dauer im Gleichgewicht; dabei richten sie sich nach Artikel 126 der Bundesverfas
 2 Sie tragen bei der Führung des Bundeshaushalts sowohl der Finanzierungs- als
 
 auch der Erfolgssicht Rechnung.
-3 Sie stimmen soweit möglich die Sach- und Finanzierungsentscheide aufeinander
-
-ab.
+3 Sie stimmen soweit möglich die Sach- und Finanzierungsentscheide aufeinander ab.
 4 Bundesrat und Verwaltung führen den Bundeshaushalt nach den Grundsätzen der
 
 Gesetzmässigkeit, der Dringlichkeit und der Sparsamkeit. Sie sorgen für einen wirksamen und wirtschaftlichen Einsatz der Mittel.
@@ -319,6 +317,7 @@ Höchstbetrag der Gesamtausgaben
 1 Der Höchstbetrag für die im Voranschlag zu bewilligenden Gesamtausgaben nach
 
 Artikel 126 Absatz 2 der Bundesverfassung entspricht dem Produkt aus den geschätzten Einnahmen und dem Konjunkturfaktor.
+
 4
 
 611.0
@@ -728,11 +727,9 @@ a.
 
 folgende Aufwände, soweit sie nicht budgetiert wurden:
 1. Wertberichtigungen und ausserplanmässige Abschreibungen,
-2. Verwendung von Reserven durch FLAG-Verwaltungseinheiten
-(Art. 42),
+2. Verwendung von Reserven durch FLAG-Verwaltungseinheiten (Art. 42),
 3. passive Rechnungsabgrenzung,
-4. Belastungen durch Fremdwährungsdifferenzen und verminderten
-Münzumlauf;
+4. Belastungen durch Fremdwährungsdifferenzen und verminderten Münzumlauf;
 
 b.
 
@@ -936,16 +933,12 @@ Reserven
 
 1 FLAG-Verwaltungseinheiten können Reserven bilden, wenn sie:
 
-5
-
 a.
+
+5
 
 Kredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig
 beanspruchen (zweckgebundene Reserven);
-
-b.
-
-unter Einhaltung der Leistungsziele:
 
 SR 172.010
 
@@ -955,12 +948,12 @@ SR 172.010
 
 Finanzhaushalt
 
-1.
-2.
+b.
 
-durch die Erbringung zusätzlicher, nicht budgetierter Leistungen einen
+unter Einhaltung der Leistungsziele:
+1. durch die Erbringung zusätzlicher, nicht budgetierter Leistungen einen
 Nettomehrertrag erzielen (allgemeine Reserven), oder
-den budgetierten Aufwand unterschreiten (allgemeine Reserven).
+2. den budgetierten Aufwand unterschreiten (allgemeine Reserven).
 
 2 Die Bundesversammlung beschliesst auf Antrag des Bundesrates mit der Staats-
 
@@ -1156,15 +1149,15 @@ und der Bundesversammlung die übergeordneten finanz- und haushaltpolitischen
 Ziele.
 2 Sie nehmen insbesondere folgende Aufgaben wahr:
 
+a.
+
 16
+
+Sie planen, steuern und koordinieren das Finanzwesen in ihrem Bereich.
 
 611.0
 
 Bundesgesetz
-
-a.
-
-Sie planen, steuern und koordinieren das Finanzwesen in ihrem Bereich.
 
 b.
 
@@ -1226,16 +1219,18 @@ EFV ist, vorbehältlich besonderer Bestimmungen, verantwortlich für die
 einheitliche Organisation des Rechnungswesens und des Zahlungsverkehrs sowie
 der Verwaltung der Bilanzbestände in der Bundesverwaltung.
 
+2 Sie ist befugt, die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr
+
+unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann
+auf die Eintreibung verzichten, wenn sie aussichtslos erscheint oder wenn Verwal-
+
 17
 
 611.0
 
 Finanzhaushalt
 
-2 Sie ist befugt, die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr
-
-unbegründeter vermögensrechtlicher Ansprüche vor Gericht zu vertreten. Sie kann
-auf die Eintreibung verzichten, wenn sie aussichtslos erscheint oder wenn Verwaltungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrags
+tungsaufwand und Kosten nicht in angemessenem Verhältnis zur Höhe des Betrags
 stehen.
 Art. 60
 
@@ -1298,10 +1293,6 @@ b.
 
 die Kontierungsgrundsätze;
 
-611.0
-
-Bundesgesetz
-
 c.
 
 die Abschreibungsmethoden und -sätze;
@@ -1309,6 +1300,10 @@ die Abschreibungsmethoden und -sätze;
 d.
 
 die Unterarten der Voranschlags- und Verpflichtungskredite.
+
+611.0
+
+Bundesgesetz
 
 Art. 64
 
@@ -1347,6 +1342,7 @@ um 2 Milliarden und im Rechnungsjahr 2006 um 1 Milliarde Franken.
 
 2004–2006 gutzuschreibenden Beträge die im gleichen Zeitraum vorzunehmenden
 Belastungen, so wird der Kontostand per Ende 2006 auf null zurückgesetzt.
+
 6
 
 7
@@ -1385,11 +1381,13 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens: 1. Mai 200610
-Das Inkrafttreten der Art. 41 und 55 wird zu einem späteren Zeitpunkt festgelegt.
+Art. 55: 1. Januar 200911
+Das Inkrafttreten des Art. 41 wird zu einem späteren Zeitpunkt festgelegt.
 
 9
 
 10
+11
 
 20
 
@@ -1398,3 +1396,4 @@ Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anh
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
 BRB vom 5. April 2006 (AS 2006 1294).
+V vom 5. Dez. 2008 (AS 2008 6453).
