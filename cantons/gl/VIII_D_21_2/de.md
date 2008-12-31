@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/2"
 title: "Verordnung über die Prämienverbilligung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/35399/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/35400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7114"
 format: "pdf"
 ---
@@ -141,12 +141,11 @@ Die Anmeldung im ausserordentlichen Verfahren kann jederzeit eingereicht
 werden, jedoch vor Ablauf eines Jahres, seit das verändernde Ereignis
 eingetreten ist. Eine über den Jahreswechsel hinausgehende, rückwirkende
 Geltendmachung ist nicht möglich.
-3
-Die Steuerverwaltung setzt zur Behebung von Mängeln, zur Nachreichung
+3 Die Steuerverwaltung setzt zur Behebung von Mängeln, zur Nachreichung
 von fehlenden Unterlagen oder von Angaben eine angemessene Nachfrist.
 4 Werden die in diesem Artikel erwähnten ordentlichen Fristen und Nachfristen nicht eingehalten, so erlischt der Anspruch auf Prämienverbilligung.
 
-1. 7. 2008 – 33
+1. 7. 2009 – 34
 
 3
 
@@ -170,23 +169,26 @@ vorangehenden Jahres nicht zur Verfügung, legt das Departement die Richtprämie
 3 Für die Beziehenden von Ergänzungsleistungen sind die vom Bund festgelegten Richtprämien massgebend.
 Art. 13 *
 Verfügung
-1 Die Steuerverwaltung erlässt im ordentlichen Verfahren bis spätestens
-Ende April des Bezugsjahres eine Verfügung zur Festlegung der Anspruchsberechtigung.
-2 Im ausserordentlichen Verfahren erlässt die Steuerverwaltung eine Verfügung innert acht Monaten seit Eingang der vollständigen Anmeldung.
+1 Die
 
+Steuerverwaltung erlässt im ordentlichen Verfahren bis spätestens
+Ende April des Bezugsjahres eine Verfügung zur Festlegung der Anspruchsberechtigung.
+2
+Im ausserordentlichen Verfahren erlässt die Steuerverwaltung eine Verfügung innert acht Monaten seit Eingang der vollständigen Anmeldung.
 Art. 14 *
 Abtretung
 Der Anspruch auf Abtretung der Prämienverbilligung an Dritte muss vor der
 Auszahlung bzw. Verrechnung an die versicherte Person mit Zessionsvertrag geltend gemacht werden. Vorbehalten bleiben die Artikel 17 und 27.
 Art. 15 *
-Auszahlung in Sonderfällen
+Auszahlung an Anspruchsberechtigte mit Quellensteuerpflicht
 Anspruchsberechtigten, welche der Quellensteuerpflicht im Sinne von
 Artikel 88 des Steuergesetzes unterliegen, kann die Prämienverbilligung
 ausbezahlt werden.
-Art. 16 **
-......
-** Art. 16 aufgehoben RR 27. November 2007 per 1. Januar 2008
-
+Art. 16 *
+Auszahlung in Sonderfällen
+Ein Gesuch im Sinne von Artikel 31 Absatz 1 EG KVG auf volle Auszahlung
+der Prämienverbilligung an den Anspruchsberechtigten ist bis spätestens
+Ende Februar im Bezugsjahr an die Steuerverwaltung zu richten.
 4
 
 Prämienverbilligungen – V
@@ -227,11 +229,12 @@ Das Sozialamt leitet die Verlustscheine für die ausstehenden Prämien und
 Kostenbeteiligungen an die Steuerverwaltung weiter, ungeachtet dessen, ob
 die Person während der gesamten Dauer, in der die Ausstände angefallen
 sind, im Kanton Wohnsitz hatte.
-2 Bringt die Person Verlustscheine aus anderen Kantonen mit, so werden
+2
+Bringt die Person Verlustscheine aus anderen Kantonen mit, so werden
 diese ebenfalls durch das Sozialamt weitergeleitet.
 3 Verlustscheine von Personen ohne Wohnsitz in der Schweiz sind nicht zu
 decken.
-1. 7. 2007– 32
+1. 7. 2009 – 34
 
 5
 
@@ -271,9 +274,8 @@ zurückzuerstatten.
 4 Personen, deren Krankenkassen-Prämie während des Militärdienstes
 sistiert wird, haben die für den gleichen Zeitraum bereits ausbezahlte Prämienverbilligung zurückzuerstatten.
 5
-Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die
-Kantonale Ausgleichskasse von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis hat, spätestens nach Ablauf von fünf Jahren seit
-Ausrichtung der Prämienverbilligung.
+Der Rückforderungsanspruch verjährt nach einem Jahr, seit dem die Steuerverwaltung von der zu Unrecht ausgerichteten Prämienverbilligung Kenntnis
+hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung.
 6
 Auf Rückforderungen von weniger als 200 Franken wird verzichtet.
 Art. 20 *
@@ -308,8 +310,8 @@ Art. 22 **
 ......
 Art. 23 *
 Revision / Bericht
-1
-Die Revision obliegt der Revisionsstelle, welche die Staatsrechnung des
+1 Die Revision obliegt der Revisionsstelle, welche die Staatsrechnung des
+
 Kantons Glarus revidiert.
 2
 Der Bericht der Revisionsstelle über die Abwicklung der Prämienverbilligung ist bis spätestens Ende Juni des Folgejahres beim Bundesamt für
@@ -319,17 +321,18 @@ III. Anspruchsberechtigung
 Art. 24 *
 Anspruchsberechtigte Personen
 1
+
 Versicherungspflichtige Personen im Sinne der Artikel 1– 6 der eidgenössischen Verordnung über die Krankenversicherung haben Anspruch auf
 Prämienverbilligung, sofern der Bund dem Kanton für diese Personen nicht
 die Prämie für die obligatorische Krankenpflegeversicherung vergütet.
 2 Für Personen, die am 1. Januar des Auszahlungsjahres ihren Wohnsitz im
 Kanton haben, besteht Anspruch auf Prämienverbilligung für die ganze
-Dauer des Kalenderjahres (Art. 10 Abs. 1 Verordnung über die Beiträge des
+Dauer des Kalenderjahres (Art. 8 Abs. 1 Verordnung über die Beiträge des
 Bundes zur Prämienverbilligung in der Krankenversicherung).
 
 ** Aufgehoben RR 9. August 2005 per 1. Januar 2006
 
-1. 7. 2007– 32
+1. 7. 2009 – 34
 
 7
 
@@ -385,18 +388,18 @@ Prämienverbilligungen – V
 
 VIII D/21/2
 
-Art. 26
+Art. 26 *
 Sistierung während der Dauer des Militärdienstes
 Sistiert der Krankenversicherer die Versicherungspflicht während der Dauer
-des Militärdienstes und meldet er dies der Kantonalen Ausgleichskasse, so
-besteht für diese Zeit kein Prämienverbilligungsanspruch.
+des Militärdienstes und meldet er dies der Steuerverwaltung, so besteht für
+diese Zeit kein Prämienverbilligungsanspruch.
 Art. 27*
 Asylsuchende
 1 Das
 
 Sozialamt stellt Gesuche von erwerbstätigen, nicht unterstützten
 Asylsuchenden bis spätestens 31. Dezember des dem Anspruchsjahr vorangehenden Jahres der Steuerverwaltung zu.
-2 Die Auszahlung der Prämienverbilligung erfolgt an das Kantonale Sozialamt.
+2 Die Auszahlung der Prämienverbilligung erfolgt an das im Kanton zuständige Durchgangszentrum des Schweizerischen Roten Kreuzes.
 
 IV. Massgebende Daten
 Art. 28 *
@@ -421,8 +424,8 @@ Steuerveranlagung, zuzüglich einen vom Landrat festgelegten Anteil des
 steuerbaren Vermögens, abzüglich Eigenmietwert des selbstbewohnten
 Wohneigentums, Freibeträge für die im gleichen Haushalt lebenden, im
 Bezugsjahr minderjährigen Kinder (für Kinder, die im Bezugsjahr das
-18. Altersjahr vollenden, kann der Freibetrag nicht mehr in Abzug gebracht
-1. 7. 2007– 32
+18. Altersjahr vollenden, kann der Freibetrag noch in Abzug gebracht
+1. 7. 2009 – 34
 
 9
 
@@ -435,7 +438,8 @@ Ehegatten und geleistete Alimente für minderjährige Kinder.
 2 Die Höhe des Freibetrages für minderjährige Kinder entspricht dem Steuerfreibetrag der relevanten Steuerveranlagung.
 Art. 30
 Wirtschaftliche Verhältnisse bei Personen ohne Wohnsitz in der Schweiz
-1 Für Personen, die der Quellensteuerpflicht im Kanton Glarus unterliegen
+1
+Für Personen, die der Quellensteuerpflicht im Kanton Glarus unterliegen
 sowie für Personen mit Wohnsitz in einem EU-/EFTA-Staat gilt als anrechenbares Einkommen das in der Schweiz erzielte quellensteuerpflichtige
 Bruttoeinkommen aller in der Schweiz obligatorisch versicherten Familienangehörigen. Der Kinderabzug wird gewährt, sofern das Kind in der Schweiz
 obligatorisch krankenversichert ist.
@@ -487,9 +491,9 @@ Art. (3 Abs. 2 Bst. a), (4 Abs. 1 Einleitung und Bst. c [+]), (8 Abs. 3
 [n], Abs. 3 – 5 zu 4 – 6), (9 Abs. 1 Alineas 3 [n] und 4 [n]) rückwirkend
 auf den 1. Juli 2005 in Kraft getreten; Ingress, Art. (2 Abs. 2 Bst. d),
 (3 Abs. 2 Bst. e und g), (5 Abs. 2), (6 Abs. 2), (7 Abs. 2), (11 Abs. 2
-[+]), (12 Abs. 2), (13), (16 Abs. 2, 5 [+] 6 wird zu 5), (17), (18 Sachüberschrift, Abs. 1 und 2), 19 Abs. (1) und 3 – (6), (20 Abs. 2), 22 (+),
-(23 Abs. 2), 24, 25, (25a [n]), (27), (28), 29, (31 Abs. 3), 32 (+) in Kraft
-ab 1. Januar 2006
+[+]), (12 Abs. 2), (13), (16 Abs. 2, 5 [+] 6 wird zu 5), (17), (18 Sachüberschrift, Abs. 1 und 2), 19 Abs. (1) und 3, 4, (5 und 6), (20 Abs. 2),
+22 (+), (23 Abs. 2), (24), 25, (25a [n]), (27), (28), (29), (31 Abs. 3), 32 (+)
+in Kraft ab 1. Januar 2006
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 2, 12 Abs. 2, 21 in Kraft ab LG 7. Mai 2006
 RR 19. Dez. 2006 (SBE 10. Bd. Heft 3 S. 156)
@@ -500,13 +504,16 @@ a
 a
 a
 Titel, Art. 2, 3, 4 (+), 5 (+), 6, 7, 8, 9, 10 Abs. 1, 3 und 4, 11, 12 Abs. 2,
-13, 14, 15, 16 (+), 17, 18, 19 Abs. 1 und 6, 20 Abs. 1 und 2, 21, 23, 25a
-Abs. 1 und 4, 27 Abs. 1, 28 Abs. 2 und 4, 31 Abs. 1 (+), 2 und 3, 33 (+)
-in Kraft ab 1. Januar 2008
+13, 14, (15), (16 [+]), 17, 18, 19 Abs. 1 und 6, 20 Abs. 1 und 2, 21, 23,
+25a Abs. 1 und 4, 27 Abs. 1, 28 Abs. 2 und 4, 31 Abs. 1 (+), 2 und 3, 33
+(+) in Kraft ab 1. Januar 2008
+RR 9. Dez. 2008 (SBE 11. Bd. Heft 1 S. 62)
+Art. 15 Sachüberschrift, 16, 19 Abs. 5, 24 Abs. 2, 26, 27 Abs. 2,
+29 Abs. 1 in Kraft ab 1. Januar 2009
 
 ** Art. 32 aufgehoben RR 9. August 2005 per 1. Januar 2006; Art. 33 aufgehoben
 RR 27. November 2007 per 1. Januar 2008
 
-1. 7. 2008– 33
+1. 7. 2009 – 34
 
 11
