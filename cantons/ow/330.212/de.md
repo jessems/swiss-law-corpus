@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.212"
 title: "Ausführungsbestimmungen über das Gefängnisdisziplinarrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/69547/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/69548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13614"
 format: "pdf"
 ---
@@ -162,7 +162,9 @@ Der Beschwerde kommt aufschiebende Wirkung zu.
 Ausführungsbestimmungen über das Gefängnisdisziplinarrecht
 3
 
-Der Entscheid der Rechtsmittelinstanz ist endgültig.
+330.212
+
+...6
 
 Art. 10
 
@@ -171,15 +173,20 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
 
 1
+
 2
 3
 4
 5
+6
 
-ABl 2006, 1901
+ABl 2006, 1901; geändert durch die Ausführungsbestimmungen über die Anpassung
+des Verordnungsrechts des Regierungsrats zur Umsetzung der Rechtsweggarantie
+sowie der Bundesrechtspflege vom 25. November 2008, in Kraft seit 1. Januar 2009
+(ABl 2008, 1996)
 SR 311.0
 GDB 101
 GDB 330.21
 GDB 330.21
-
-330.212
+Aufgehoben durch die AB zur Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (Ziff. I. 3.)
