@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.72"
 title: "Tarif über Entschädigungen und Gebühren im Veterinärwesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75403/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/75405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15013"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ als Tarif:
 Ziff.
 0 5 Taxpunkt
 
-1 Taxpunkt beträgt Fr. 1.40.
+1 Taxpunkt beträgt Fr. 1.50.
 Erhöht sich der Landesindex der Konsumentenpreise um 5 Punkte, so setzt die
 Regierung den Taxpunktwert neu fest.
 Ziff.
@@ -51,11 +51,9 @@ Allgemein
 98
 110.12 an Werktagen zwischen 19.00 Uhr und 07.00 Uhr sowie an Sonn- und 147
 Feiertagen
-110.2 Jährliches Wartegeld für Amtstierarzt
-2050
+110.26 ...
 110.3 Fahrkarte erster Klasse
 110.4 Benützung des eigenen Autos, je km
-0,66
 Ziff.
 
 Taxpunkte
@@ -73,7 +71,9 @@ je Halbtag höchstens
 je Tag höchstens
 
 Ziff.
-112 6
+112 7
+
+0,66
 
 74
 154
@@ -92,33 +92,34 @@ Fleischhygiene
 112.17 Anderes Wild, je Tier
 112.18 Fische
 112.2 mikrobiologische Fleischuntersuchung
-Mit der Taxe wird die Materialentnahme, die Einsendung
-(ohne Porto) und die abschliessende Beurteilung abgegolten.
+Mit der Taxe wird die Materialentnahme, die Einsendung (ohne
+Porto) und die abschliessende Beurteilung abgegolten.
 
-14.3
-8.6
-5.7
-5.7
-5.7
-0.7
-5.7
+14,3
+8,6
+5,7
+5,7
+5,7
+0,7
+5,7
 nach
 Zeitaufwand
 40
 
-112.3 Schlachttieruntersuchung je Tag und Betrieb (inkl. Gang)
+112.38 Schlachttieruntersuchung je Tag und Betrieb (einschliesslich
+Gang)
 
-57.2
+57,2
 
-112.4 Probenahme Trichinen, je Tier
+112.49 Probenahme Trichinen, je Tier
 Mit der Taxe werden die Materialentnahme, die
 Dokumentation, die Einsendung (ohne Porto) abgegolten.
 112.5 Zusätzliche Leistungen oder Aufträge für den amtlichen
 Tierarzt
 
-0.7
+1
 
-Nach Auftrag
+nach Auftrag
 oder
 Zeitaufwand
 
@@ -126,42 +127,64 @@ Ziff.
 
 Taxpunkte
 
-Tierseuchenbekämpfung
-
 113
 
-113.1
+Tierseuchenbekämpfung
+
+113.110
 
 Impfungen und Probeentnahmen
-Bei Impfungen und Probeentnahmen sind die Berichterstattung,
-die Begleitberichte sowie das Verpacken und Einsenden der Probe
-in den Taxen inbegriffen.
-113.11 Grundtaxe, je Bestand, einschliesslich Wegentschädigung
+
+113.11
+Grundtaxe, je Bestand, einschliesslich Wegentschädigung
+113.11bis11 administrativer Aufwand, je Bestand
+113.12
+113.13
+
 29
-113.12 Gang zu jedem weiteren Stall desselben Tierhalters
+5 bis 15
+
+113.14
+113.14112
+
+Gang zu jedem weiteren Stall desselben Tierhalters
 12
-113.13 Grundtaxe, je Bestand für Tuberkulinisierung, einschliesslich
-33
+Grundtaxe, je Bestand für Tuberkulinisierung, einschliesslich 33
 Wegentschädigung
-113.14 Einzeltaxe
-113.141 Maul- und Klauenseuche, Schutzimpfung
+Einzeltaxe
+Schutzimpfung
 3
-113.142 Tuberkulinisierung
+
+113.142
+113.15
+113.16
+113.1713
+
+Tuberkulinisierung
+Milch- und Kotprobe
+Sammelmilchprobe
+Blut- oder Gewebeprobe
+
 6
-113.15 Milch- und Kotprobe
 5
-113.16 Sammelmilchprobe
 10
-113.17 Blutprobe
-113.171 allgemein
+
+113.171
+113.172
+113.18
+113.2
+
+allgemein
+Zuchtstiere über zwei Jahre
+Entnahme von Nachgeburtsmaterial
+Sektion ungeniessbarer Tierkörper, einschliesslich Bericht
+
 6
-113.172 Zuchtstiere über zwei Jahre
 12
-113.18 Entnahme von Nachgeburtsmaterial
 8
-113.2 Sektion ungeniessbarer Tierkörper, einschliesslich Bericht
 nach
 Zeitaufwand
+
 Ziff.
 
 12
@@ -222,7 +245,7 @@ Ziff.
 2
 
 Ziff.
-217
+2114
 
 Ziff.
 
@@ -232,7 +255,7 @@ Fleischhygiene
 
 Taxpunkte
 
-211 8
+211 15
 
 Fleisch- und Schlachttieruntersuchung
 
@@ -245,6 +268,8 @@ Fleisch- und Schlachttieruntersuchung
 211.15
 211.16
 211.17
+211.18
+211.2
 
 Grundtaxe, je Gang
 Kleinbetriebe (Normaltaxe)
@@ -255,9 +280,8 @@ Zuchtschalenwild, je Tier
 Hausgeflügel, Hauskaninchen, Federwild, Hasen, je Tier
 Anderes Wild, je Tier
 Fische
-
-211.18 Probenahme Trichinen (ohne Laboruntersuchung)
-211.2 Grossbetriebe und Betriebe mit Schlachtstrassen
+Probenahme Trichinen (ohne Laboruntersuchung)
+Grossbetriebe und Betriebe mit Schlachtstrassen
 (Normaltaxe)
 211.21 Grossvieh (Rind, Pferd), je Tier
 211.22 Kleinvieh, je Tier
@@ -280,8 +304,7 @@ Fische
 5.7
 0.14
 5.7
-Nach
-Zeitaufwand
+nach Zeitaufwand
 0.7
 
 5.4 - 8.6
@@ -308,25 +331,21 @@ Plangenehmigung und Betriebsbewilligung, Prüfung
 212.1 Tierfutterzeugnis
 212.2 Kontrollen und Untersuchungen
 212.21 Beanstandungen
+212.22 besondere Dienstleistungen und Kontrollen, die nicht von Amtes
+wegen durchgeführt worden sind und einen Aufwand verursacht
+haben, der über die übliche Kontrolltätigkeit hinausgeht
+212.3 Plangenehmigung, Betriebsbewilligung
+212.4 Prüfung für Fleischkontrolleure
+212.41 Gebühr
+212.42 für das Ausstellen des Diploms
 
 4
 nach
 Zeitaufwand
 nach
 Zeitaufwand
-
-212.22 besondere Dienstleistungen und Kontrollen, die nicht von Amtes
-wegen durchgeführt worden sind und einen Aufwand verursacht
-haben, der über die übliche Kontrolltätigkeit hinausgeht
-212.3 Plangenehmigung, Betriebsbewilligung
-
 nach
 Zeitaufwand
-
-212.4 Prüfung für Fleischkontrolleure
-212.41 Gebühr
-212.42 für das Ausstellen des Diploms
-
 380
 38
 
@@ -338,41 +357,48 @@ Tierverkehr
 
 Ziff.
 
+221 16
+
 Taxpunkte
 
-221 9 Tierarzt
+Tierarzt
+Für alle Untersuchungen und Probeentnahmen im Zusammenhang
+mit dem Import und Export von lebenden Tieren gelten die Ansätze
+nach Ziff. 113 .
 
-Für alle Untersuchungen und Probeentnahmen im Zusammenhang mit
-dem Import und Export von lebenden Tieren gelten die Ansätze nach
-Ziff. 113 .
-221.1 Exportzeugnis
-221.2 Kennzeichnung eines Hundes mit einem Microchip (einschliesslich
+221.117 Zeugnisse
+221.1118 Exportzeugnisse
+
+16 bis 82
+
+221.1219 übrige Zeugnisse
+
+10 bis 20
+
+221.2
+
+Kennzeichnung eines Hundes mit einem Microchip (einschliesslich 50
 Registrierungsgebühr der Animal Identity Services AG)
+
 Ziff.
+
+Fr. 20 Taxpunkte
 
 222
 
-16 bis 82
-50
+Amt für Gesundheits- und Verbraucherschutz 21
 
-Fr. 10 Taxpunkte
+222.1
 
-Amt für Gesundheits- und Verbraucherschutz
+Handel
 
-222.1 Handel
 222.11 Kanzleigebühr für Viehhandelspatent
-222.12 jährliche Grundgebühr für Viehhandel
 
 33
 
+222.12 jährliche Grundgebühr für Viehhandel
 222.121 Grossvieh (Rinder über 3 Monate, Pferde, Maultiere, Esel)
-
-200.-
-
 222.122 Kleinvieh (Kälber bis 3 Monate, Schafe, Ziegen, Schweine)
-
-100.-
-
 222.13 Umsatzgebühr je Jahr bei Handelstieren
 222.131 Pferde über 1 Jahr, je Tier
 222.132 Pferde bis 1 Jahr, je Tier
@@ -388,7 +414,7 @@ Schweine), je Tier
 222.2 Ein- und Ausfuhr; Kanzleigebühr für Gesuch und
 Bescheinigung
 
-15.-8.-2.-1.--
+200.100.15.-8.-2.-1.--
 
 5.-2.50
 -.50
@@ -407,7 +433,7 @@ Ziff.
 
 Taxpunkte
 
-Amt für Gesundheits- und Verbraucherschutz
+Amt für Gesundheits- und Verbraucherschutz 22
 
 231.1 Bewilligung von Tierversuchen
 231.2 Anordnung eines Tierhalteverbotes
@@ -491,30 +517,36 @@ Tierkörper je nach Tierart, je Tier
 
 Schlussbestimmungen
 1. Der Tarif über Entschädigungen und Gebühren im Veterinärwesen vom
-9. Juli 199113 wird aufgehoben.
+9. Juli 199123 wird aufgehoben.
+
 2. Dieser Tarif wird ab 1. Mai 2001 angewendet.
 
-Der Präsident der Regierung:
-lic. iur. Anton Grüninger
-Der Staatssekretär:
-lic. iur. Martin Gehrer
-
-1 In Vollzug ab 1. Mai 2001. Geändert durch Nachtrag vom 11. Dezember
-2001, nGS 37-12; Nachtrag zur VTG vom 20. Dezember 2005, nGS 41-14
-(sGS 643.12); II. Nachtrag vom 7. November 2006, nGS 41-79; Abschnitt II
-Ziff. 30 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
-(sGS 141.3).
+1 nGS 36-43. In Vollzug ab 1. Mai2001. Geändert durch Nachtrag vom
+11. Dezember 2001, nGS 37-12; Nachtrag zur VTG vom 20. Dezember 2005,
+nGS 41-14 (sGS 643.12); II. Nachtrag vom 7. November 2006, nGS 41-79;
+Abschnitt II Ziff. 30 des VI. Nachtrags zum GeschR vom 30. Oktober 2007,
+nGS 42-101 (sGS 141.3); III. Nachtrag vom 16. Dezember 2008, nGS 44-20.
 2 sGS 951.1.
 3 sGS 643.1.
 4 sGS 821.1.
-5 Fassung gemäss Nachtrag.
-6 Fassung gemäss II. Nachtrag
-7 Fassung gemäss II. Nachtrag.
-8 Fassung gemäss II. Nachtrag.
-9 Geändert durch Nachtrag zur VTG.
-10 Die Taxpunkte sind nicht anwendbar, da die Höchstbeträge in Â§ 15 der
+5 Fassung gemäss III. Nachtrag.
+6 Fassung gemäss III. Nachtrag.
+7 Fassung gemäss II. Nachtrag
+8 Fassung gemäss III. Nachtrag.
+9 Fassung gemäss III. Nachtrag.
+10 Fassung gemäss III. Nachtrag.
+11 Eingefügt durch III. Nachtrag.
+12 Fassung gemäss III. Nachtrag.
+13 Fassung gemäss III. Nachtrag.
+14 Fassung gemäss II. Nachtrag.
+15 Fassung gemäss II. Nachtrag.
+16 Geändert durch Nachtrag zur VTG.
+17 Fassung gemäss III. Nachtrag.
+18 Eingefügt durch III. Nachtrag.
+19 Eingefügt durch III. Nachtrag.
+20 Die Taxpunkte sind nicht anwendbar, da die Höchstbeträge in Â§ 15 der
 interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat)
 vom 13. September 1943 (sGS 641.31) begrenzt sind.
-11 Geändert durch VI. Nachtrag zum GeschR.
-12 Geändert durch VI. Nachtrag zum GeschR.
-13 nGS 26-98 (sGS 643.72).
+21 Geändert durch VI. Nachtrag zum GeschR.
+22 Geändert durch VI. Nachtrag zum GeschR.
+23 nGS 26-98 (sGS 643.72).
