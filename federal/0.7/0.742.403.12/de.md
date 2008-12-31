@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2008-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,9 @@ Für die Schweiz in Kraft getreten am 1. Juli 2006
 
 (Stand am 1. Januar 2009)
 
-In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte Generalversammlung der Zwischenstaatlichen Organisation für den internationalen
+In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
+«COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
+Generalversammlung der Zwischenstaatlichen Organisation für den internationalen
 Eisenbahnverkehr (OTIF) abgehalten.
 –
 
@@ -345,7 +347,8 @@ ausarbeiten;
 
 b)
 
-einen Rahmen bilden, in dem die Mitgliedstaaten weitere internationale Übereinkommen mit dem Ziel ausarbeiten können, den internationalen Eisenbahnverkehr zu fördern, zu verbessern oder zu erleichtern.
+einen Rahmen bilden, in dem die Mitgliedstaaten weitere internationale
+Übereinkommen mit dem Ziel ausarbeiten können, den internationalen Eisenbahnverkehr zu fördern, zu verbessern oder zu erleichtern.
 
 Art. 3
 
@@ -1074,7 +1077,8 @@ Anwendung des Übereinkommens zu schlichten;
 
 k)
 
-auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung oder Anwendung des Übereinkommens Gutachten abzugeben;
+auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung
+oder Anwendung des Übereinkommens Gutachten abzugeben;
 
 l)
 
@@ -2874,7 +2878,8 @@ Art. 43
 
 Entschädigung bei verspäteter Auslieferung
 
-§ 1 Bei verspäteter Auslieferung des Reisegepäcks hat der Beförderer für je angefangene 24 Stunden seit dem Verlangen auf Auslieferung, höchstens aber für 14 Tage, zu zahlen:
+§ 1 Bei verspäteter Auslieferung des Reisegepäcks hat der Beförderer für je angefangene 24 Stunden seit dem Verlangen auf Auslieferung, höchstens aber für
+14 Tage, zu zahlen:
 a)
 
 wenn der Berechtigte nachweist, dass daraus ein Schaden, einschliesslich
@@ -3743,9 +3748,10 @@ verwaltungsbehördlichen Vorschriften betreibt, soweit die Gesetze und Vorschrif
 
 c)
 
-dass, sofern er selbst oder sein Beauftragter der Erfüllung der zoll- oder sonstigen verwaltungsbehördlichen Vorschriften beiwohnt oder sie betreibt, er
-die Zölle und andere Kosten zahlt, soweit die Gesetze und Vorschriften des
-Staates, in dem sie vorgenommen wird, die Zahlung durch ihn zulassen.
+dass, sofern er selbst oder sein Beauftragter der Erfüllung der zoll- oder
+sonstigen verwaltungsbehördlichen Vorschriften beiwohnt oder sie betreibt,
+er die Zölle und andere Kosten zahlt, soweit die Gesetze und Vorschriften
+des Staates, in dem sie vorgenommen wird, die Zahlung durch ihn zulassen.
 
 In diesen Fällen dürfen weder der Absender noch der verfügungsberechtigte Empfänger, noch ihr Beauftragter das Gut in Besitz nehmen.
 § 5 Hat der Absender für die Erfüllung der zoll- oder sonstigen verwaltungsbehördlichen Vorschriften einen Ort bezeichnet, an dem dies wegen der geltenden Vorschriften nicht möglich ist, oder hat er dafür ein anderes Verfahren vorgeschrieben,
@@ -4802,7 +4808,13 @@ Die Anlage ist Bestandteil dieser Ordnung.
 Die Anlage erhält die Fassung, die der Fachausschuss für die Beförderung gefährlicher Güter gemäss Artikel 19 § 4 des Übereinkommens über den internationalen
 Eisenbahnverkehr (COTIF) vom 9. Mai 1980 im Zeitpunkt des Inkrafttretens des
 Protokolls vom 3. Juni 1999 zur Änderung dieses Übereinkommens beschlossen
-haben wird.
+haben wird.6
+
+6
+
+Das RID und seine Änderungen sind in der AS nicht veröffentlicht. Separatdrucke mit
+Einschluss der genannten Änderungen können beim Bundesamt für Bauten und Logistik,
+Verkauf Bundespublikationen, 3003 Bern bezogen werden (siehe AS 2009 1809).
 
 89
 
@@ -5617,7 +5629,8 @@ l)
 «technische Vorschrift» jede Regel für Bau, Betrieb, Instandhaltung oder für
 Verfahren betreffend Eisenbahnmaterial, die nicht eine technische Norm ist;
 
-m) «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Bst. f) des Übereinkommens vorgesehenen Ausschuss.
+m) «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Bst. f) des
+Übereinkommens vorgesehenen Ausschuss.
 Art. 3
 
 Zweck
@@ -5801,7 +5814,7 @@ Art. 10
 Ausserkrafttreten der Technischen Einheit
 
 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3
-beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen6, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
+beschlossenen Anlagen in allen Vertragsstaaten der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen7, unterzeichnet zu Bern am 21. Oktober 1882, tritt das genannte Übereinkommen ausser
 Kraft.
 Art. 11
 
@@ -5810,14 +5823,14 @@ Vorrang der Anlagen
 § 1 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel
 8 § 3 beschlossenen Anlagen haben die darin enthaltenen technischen Normen und
 einheitlichen technischen Vorschriften im Verhältnis zwischen den Vertragsstaaten
-Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen7, unterzeichnet zu
+Vorrang gegenüber den Bestimmungen der Fassung 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen8, unterzeichnet zu
 Bern am 21. Oktober 1882.
 § 2 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 8 § 3 beschlossenen Anlagen haben diese Einheitlichen Rechtsvorschriften sowie
 die in ihren Anlagen enthaltenen technischen Normen und einheitlichen technischen
 Vorschriften in den Vertragsstaaten Vorrang vor den technischen Regelungen des
 
-6
 7
+8
 
 a)
 
@@ -6097,7 +6110,7 @@ Rechtsvorschriften APTU entsprechen.
 § 2 Artikel 7 §§ 2 bis 4 gilt sinngemäss.
 § 3 Die Verpflichtungen der Vertragsstaaten, die sich für sie aus dem Europäischen
 Übereinkommen über die internationalen Haupteisenbahnstrecken (AGC) vom
-31. Mai 19858 und aus dem Europäischen Übereinkommen vom 1. Februar 19919
+31. Mai 19859 und aus dem Europäischen Übereinkommen vom 1. Februar 199110
 über wichtige Strecken und Einrichtungen des internationalen kombinierten Verkehrs (AGTC), deren Vertragspartei sie ebenfalls sind, ergeben, bleiben unberührt.
 Art. 9
 
@@ -6135,8 +6148,8 @@ der Eigentümer des Fahrzeugs.
 Der Antrag kann bei jeder gemäss Artikel 5 zuständigen Behörde eines Vertragsstaates gestellt werden.
 § 3 Ein Antragsteller, der für einzelne Eisenbahnfahrzeuge eine Betriebserlaubnis
 im Verfahren der vereinfachten technischen Zulassung (Artikel 4 § 1 Bst. b)) beantragt, hat seinem Antrag das gemäss Artikel 11 § 2 ausgestellte Zertifikat über die
-Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr8
-9
+Bauartzulassung beizufügen und in geeigneter Weise nachzuweisen, dass die Fahr9
+10
 
 In der AS nicht veröffentlicht.
 SR 0.740.81
@@ -6404,7 +6417,7 @@ Schiedsgericht unterbreitet werden.
 
 0.742.403.12
 
-Geltungsbereich am 1. Januar 200910
+Geltungsbereich am 1. Januar 200911
 Vertragsstaaten
 
 Ratifikation
@@ -6482,7 +6495,7 @@ Ukraine*
 3. April
 26. Oktober
 
-10
+11
 
 Inkrafttreten
 
@@ -6636,15 +6649,3 @@ französischen und englischen Texte können auf der Internet-Seite der Zwischens
 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
 Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
-
-Änderung des Übereink. über den internationalen Eisenbahnverkehr - Prot.
-
-0.742.403.12
-
-121
-
-0.742.403.12
-
-122
-
-Eisenbahnen
