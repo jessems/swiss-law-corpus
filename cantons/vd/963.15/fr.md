@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "963.15"
 title: "LOI sur le service de défense contre l'incendie et de secours"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/181595/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/181599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32164"
 format: "pdf"
 ---
 
-Adopté le 17.11.1993, entrée en vigueur le 01.01.1994 - Etat au 01.07.2005 (en vigueur)
+Adopté le 17.11.1993, entrée en vigueur le 01.01.1994 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur le service de défense contre l'incendie et de secours
@@ -38,7 +38,8 @@ Art. 2
 1
 
 Par défense contre l'incendie, on entend l'ensemble des moyens et des mesures qui permettent de lutter contre le feu ; les
-dispositions de la législation en matière de distribution de l'eau A sont réservées.
+A
+dispositions de la législation en matière de distribution de l'eau sont réservées.
 2
 
 Par secours, on entend l'ensemble des moyens et des mesures permettant de mettre en sécurité les personnes et les
@@ -59,7 +60,10 @@ exercer par l'Etablissement d'assurance contre l'incendie et les éléments natu
 
 Il détermine les normes générales applicables en matière d'effectifs, d'équipements, de matériel et de véhicules du SDIS,
 ainsi qu'en matière de consignes d'intervention.
-Art. 4 1
+Art. 4
+
+1
+
 1
 
 Sous réserve de celles que la présente loi attribue expressément au Conseil d'Etat, aux départements ou à d'autres
@@ -83,20 +87,24 @@ commandement et prévoit des exercices d'alarme et d'engagement. Il en assure l'
 Art. 5
 1
 
-Le Département de l'intérieur et de la santé publique A fixe les normes en matière d'équipement, de formation et de
+A
+
+Le Département de l'intérieur et de la santé publique fixe les normes en matière d'équipement, de formation et de
 financement des sapeurs-pompiers en vue de la lutte contre les conséquences d'accidents en relation avec les produits
 toxiques ou chimiques.
-Art. 6
-1
-
-Le Département des travaux publics, de l'aménagement et des transports A fixe les normes en matière d'équipement, de
-formation et de financement des sapeurs-pompiers en vue de la lutte contre les pollutions par les liquides pouvant altérer les
-eaux.
 
 963.15
 
 L. service de défense contre l'incendie
 
+Art. 6
+1
+
+A
+
+Le Département des travaux publics, de l'aménagement et des transports fixe les normes en matière d'équipement, de
+formation et de financement des sapeurs-pompiers en vue de la lutte contre les pollutions par les liquides pouvant altérer les
+eaux.
 Art. 7
 1
 
@@ -117,10 +125,12 @@ La commission du feu contribue à veiller à l'exécution des lois et règlement
 d'autres tâches, notamment en matière de police du feu.
 
 TITRE III
+Art. 9
 
 ORGANISATION DU SDIS
 
-Art. 9 1
+1
+
 1
 
 Chaque commune organise de manière autonome son SDIS sur son territoire et constitue à cet effet un corps de
@@ -129,8 +139,8 @@ réservées.
 2
 
 Elle doit prendre les mesures adéquates pour que chaque membre du corps puisse être alarmé rapidement par la centrale
-d'alarme cantonale en cas de sinistre, soit correctement équipé et instruit et bénéficie d'une couverture d'assurance contre
-les accidents, la maladie et la responsabilité civile découlant du service.
+d'alarme cantonale en cas de sinistre, soit correctement équipé et instruit et bénéficie d'une couverture d'assurance contre les
+accidents, la maladie et la responsabilité civile découlant du service.
 3
 
 Elle doit gérer et maintenir en bon état de fonctionnement les équipements, matériel, véhicules et locaux nécessaires au
@@ -139,14 +149,17 @@ service.
 
 Elle doit également établir et entretenir des installations appropriées pour assurer la défense contre l'incendie.
 
-Art. 10 1, 3
+Art. 10
+
+1, 3
+
 1
 
 Si les circonstances le justifient, deux ou plusieurs communes voisines peuvent, par convention soumise à l'examen
 préalable puis à l'approbation de l'ECA:
-a. constituer des détachements d'intervention appelés à utiliser des appareils spécifiques;
-b. mettre en commun du matériel et des véhicules;
-c. avec l'accord des conseils généraux ou communaux et à certaines conditions fixées par le règlement
+ constituer des détachements d'intervention appelés à utiliser des appareils spécifiques;
+ mettre en commun du matériel et des véhicules;
+ avec l'accord des conseils généraux ou communaux et à certaines conditions fixées par le règlement
 d'application de la présente loi, organiser un seul corps de sapeurs-pompiers.
 2
 
@@ -154,9 +167,12 @@ Si le fonctionnement rationnel et efficace du SDIS le nécessite, elles peuvent 
 
 3
 
-Avec l'autorisation du département concerné A, des communes voisines peuvent assurer la gestion du SDIS en concluant
-une entente intercommunale ou en constituant une association de communes, une f¿dération de communes ou une
-agglomération au sens de la loi sur les communes B.
+A
+
+Avec l'autorisation du département concerné , des communes voisines peuvent assurer la gestion du SDIS en concluant
+une entente intercommunale ou en constituant une association de communes, une fédération de communes ou une
+B
+agglomération au sens de la loi sur les communes .
 Art. 11
 1
 
@@ -167,10 +183,16 @@ Art. 12
 
 Chaque commune peut disposer de son corps de sapeurs-pompiers pour tout service de police ou de secours non
 expressément prévu par la loi, pour autant que l'efficacité du SDIS ne soit pas compromise.
-Art. 13 1
+Art. 13
+1
+
 1
 
 Une ou plusieurs communes peuvent être chargées de créer et de desservir un CR.
+
+Lutte contre les incendies et les éléments naturels
+
+963.15
 
 2
 
@@ -188,11 +210,7 @@ Art. 14
 Les entreprises et les établissements présentant des risques particuliers peuvent être tenus d'organiser un service de
 défense interne.
 
-Lutte contre les incendies et les éléments naturels
-
 TITRE IV
-
-963.15
 
 OBLIGATION DE SERVIR
 
@@ -208,8 +226,8 @@ Le service de sapeurs-pompiers constitue une obligation strictement personnelle.
 service en cas de sinistre, le service d'instruction et celui d'avancement.
 2
 
-Il peut être imposé à toute personne valide, quelle que soit sa nationalité, domiciliée dans la commune depuis trois mois
-au moins, dès le commencement de l'année où elle a atteint l'âge de vingt ans jusqu'à la fin de celle où elle a atteint l'âge de
+Il peut être imposé à toute personne valide, quelle que soit sa nationalité, domiciliée dans la commune depuis trois mois au
+moins, dès le commencement de l'année où elle a atteint l'âge de vingt ans jusqu'à la fin de celle où elle a atteint l'âge de
 cinquante-deux ans.
 3
 
@@ -225,9 +243,9 @@ Art. 18
 1
 
 Sont dispensées du service de défense contre l'incendie et de secours:
-a. les personnes dont l'activité habituelle ne saurait, sans mise en danger de l'intérêt public, être interrompue dans
+ les personnes dont l'activité habituelle ne saurait, sans mise en danger de l'intérêt public, être interrompue dans
 la mesure qu'entraîne le service;
-b. les personnes exerçant des fonctions officielles dont les devoirs de la charge sont inconciliables avec ceux du
+ les personnes exerçant des fonctions officielles dont les devoirs de la charge sont inconciliables avec ceux du
 SDIS.
 
 2
@@ -255,15 +273,22 @@ Dès leur arrivée, les sapeurs-pompiers peuvent prendre toutes les mesures comm
 habilités notamment à requérir le concours de tiers, à pénétrer sur des biens-fonds publics ou privés ou à en interdire
 l'accès, à réquisitionner du matériel, des véhicules, des engins de génie civil ou des aéronefs.
 
+963.15
+
 TITRE VI
+Art. 20
+
+L. service de défense contre l'incendie
 
 FINANCEMENT
 
-Art. 20 1
+1
+
 1
 
 Le financement du SDIS est assuré par l'ECA dans les limites de la loi du 17 novembre 1952 concernant l'assurance des
-bâtiments et du mobilier contre l'incendie et les éléments naturels (LAI) A.
+A
+bâtiments et du mobilier contre l'incendie et les éléments naturels (LAI) .
 2
 
 Pour le surplus, les dépenses faites pour le SDIS sont à la charge des communes.
@@ -283,11 +308,6 @@ Conseil d'Etat. Le produit de la taxe doit être entièrement affecté aux dépe
 
 La taxe est personnelle. Toutefois, les couples mariés sont, cas échéant, astreints à une taxe réduite; ils en sont libérés si
 l'un des conjoints est incorporé dans le corps de sapeurs-pompiers communal.
-
-963.15
-
-L. service de défense contre l'incendie
-
 Art. 22
 1
 
@@ -317,7 +337,9 @@ communal ou sur une route nationale.
 
 En outre, elles peuvent faire supporter une partie des frais d'intervention aux personnes en faveur desquelles ou à cause
 desquelles les sapeurs-pompiers ont fourni une prestation particulière. Le tarif de ces interventions doit faire l'objet de
-dispositions du règlement communal. Les dispositions de la législation fédérale A et cantonale B sur la protection des eaux
+A
+B
+dispositions du règlement communal. Les dispositions de la législation fédérale et cantonale sur la protection des eaux
 contre la pollution et la protection de l'environnement en matière de facturation et de remboursement de ces frais sont
 réservées.
 4
@@ -339,18 +361,26 @@ ordre de mise sur pied, refuse de donner suite à un ordre de réquisition, fait
 sapeurs-pompiers, refuse de collaborer ou entrave leur action par un autre moyen est passible de l'amende.
 2
 
-La poursuite a lieu conformément à la loi sur les contraventions A. Elle est sans préjudice du droit de la commune d'exiger
+A
+
+La poursuite a lieu conformément à la loi sur les contraventions . Elle est sans préjudice du droit de la commune d'exiger
 le remboursement des taxes éludées.
 
+Lutte contre les incendies et les éléments naturels
+
 TITRE IX
+Art. 25
+
+963.15
 
 VOIES DE RECOURS
 
-Art. 25 2
+2, 4
+
 1
 
-Les décisions de l'ECA relatives aux obligations des communes en matière d'organisation et d'équipement du SDIS sont
-susceptibles de recours au Conseil d'Etat.
+…
+
 2
 
 …
@@ -374,24 +404,24 @@ Art. 28
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.01.1994.
+Entrée en vigueur : 01.01.1994.
 
 Tableau des modifications ( LSDIS )
 
 963.15
 
 en vigueur
-Etat au 01.07.2005
+Etat au 01.01.2011
 
 Loi sur le service de défense contre l'incendie et de secours (LSDIS)
+EMPL :
+10.11.1993 pm 3071
+
 du 17.11.1993
 
 (RA/FAO 1993 439)
 
 ev le 01.01.1994
-
-EMPL :
-10.11.1993 pm 3071
 
 1er débat :
 10.11.1993 pm 3100, 3106
@@ -402,16 +432,13 @@ EMPL :
 3ème débat :
 17.11.1993 am 3369, 3373
 
-963.15-01
+(RA/FAO 1993 439)
 
-modif. en
+Abrogé et remplacé par loi du 02.03.10 sur le service de défense contre l'incendie et de secours (RSV 963.15)
 
 (RA/FAO 1997 468)
 
 ev le 01.01.1998
-
-EMPL :
-10.09.1997 pm 2358
 
 1er débat :
 10.09.1997 pm 2404, 2412
@@ -422,15 +449,6 @@ EMPL :
 3ème débat :
 23.09.1997 pm 3400, 3405,
 3406
-
-Art.
-3
-4
-9
-10
-13
-20
-25
 
 En vigueur le
 
@@ -443,7 +461,20 @@ Modification
 Modification
 Modification
 
-(RA/FAO 1993 439)
+963.15-01
+
+modif. en
+
+EMPL :
+10.09.1997 pm 2358
+Art.
+3
+4
+9
+10
+13
+20
+25
 
 (RA/FAO 1997 468)
 
@@ -480,13 +511,13 @@ Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2000
 
@@ -501,13 +532,13 @@ Alinéa(s)
 
 963.15-03
 
-modif. en
-
 (RA/FAO 24.05.2005)
 
-historique article
-historique article
-historique article
+modif. en
+
+historique
+historique
+historique
 
 ev le 01.07.2005
 
@@ -537,11 +568,11 @@ Alinéa(s)
 
 963.15-04
 
-modif. en
-
 (RA/FAO 20.05.2008)
 
-historique article
+modif. en
+
+historique
 
 ev le 01.01.2009
 
@@ -552,6 +583,8 @@ Actes liés
 Art.
 25
 
+963.15-99
+
 Alinéa(s)
 1
 
@@ -560,7 +593,24 @@ En vigueur le
 Etat
 Abrogation
 
-historique article
+(RA/FAO 16.03.2010)
+
+acte
+
+historique
+
+ev le 01.01.2011
+
+abrogé le 15.12.2010
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+(RA/FAO 21.12.2010)
 
 963.15
 
