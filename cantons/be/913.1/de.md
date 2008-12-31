@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/101039/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 Gesetz
 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 703 des Zivilgesetzbuches vom 10. Dezember 1907 [SR 210] , Artikel 77 Absatz 4 und
+gestützt auf Artikel 703 des Zivilgesetzbuches vom 10. Dezember 1907 [SR 210], Artikel 77 Absatz 4 und
 Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und die
-Erhaltung des Bauernstandes [SR 910.1] , Artikel 33 ff. des Bundesgesetzes vom 8. März 1960 über die
-Nationalstrassen [SR 725.11] , Artikel 50 des Bundesgesetzes vom 4. Oktober 1991 über den Wald [SR
-921.0] und in Ausführung von Artikel 51 der Kantonsverfassung [BSG 101.1] ,
+Erhaltung des Bauernstandes [SR 910.1], Artikel 33 ff. des Bundesgesetzes vom 8. März 1960 über die
+Nationalstrassen [SR 725.11], Artikel 50 des Bundesgesetzes vom 4. Oktober 1991 über den Wald [SR
+921.0] und in Ausführung von Artikel 51 der Kantonsverfassung [BSG 101.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -31,7 +31,7 @@ Mitwirkung durchgeführt werden.
 2 Vorhaben, die nach den Vorschriften dieses Gesetzes durchgeführt werden, gelten als
 
 baubewilligungsfrei im Sinne von Artikel 1 Absatz 3 Buchstabe b aa des Baugesetzes vom 9. Juni 1985
-[BSG 721] .
+[BSG 721].
 3 Unter Vorbehalt der Vorschriften des Baulandumlegungsdekretes sind die folgenden Bestimmungen
 
 sinngemäss anwendbar, wenn das für Strassen und andere Werke erforderliche Land auf dem Wege der
@@ -43,15 +43,23 @@ Trägerin
 1 Trägerin einer Boden- oder Waldverbesserung können sein
 
 a
-b
-c
-d
-e
 
 eine Boden- oder Waldverbesserungsgenossenschaft,
+
+b
+
 eine Gemeinde,
+
+c
+
 eine Bäuert,
+
+d
+
 eine andere bereits bestehende Körperschaft oder
+
+e
+
 eine oder mehrere Einzelpersonen.
 
 Art. 3
@@ -68,10 +76,10 @@ nötigenfalls eine ausserordentliche Präsidentin oder einen ausserordentlichen 
 Art. 4
 Beizugsgebiet
 1 Die gesamte in das Unternehmen einbezogene Fläche bildet das Beizugsgebiet (Perimeter).
+
 2 Das Beizugsgebiet erstreckt sich auf eine natürlich oder wirtschaftlich abgegrenzte Bodenfläche und
 
 umfasst alle Grundstücke, die für die zweckmässige Durchführung des Unternehmens nötig sind oder
-
 daraus Vorteile ziehen.
 3 Für die Realisierung raumplanerischer Anliegen können weitere Gebiete einbezogen werden.
 
@@ -82,9 +90,9 @@ Beschlussfassung
 2 Sie können die Durchführung ungeachtet allfälliger unerledigter Einsprachen gegen das Beizugsgebiet
 
 beschliessen.
-3 Die Abstimmung ist zu wiederholen, wenn sich aufgrund der rechtskräftigen Beurteilung der Einsprachen
+3 Die Abstimmung ist zu wiederholen, wenn sich aufgrund der rechtskräftigen Beurteilung der
 
-eine wesentliche Änderung des Beizugsgebietes ergibt.
+Einsprachen eine wesentliche Änderung des Beizugsgebietes ergibt.
 Art. 6
 2. Abstimmungsvorschriften für nicht körperschaftlich organisierte Personen
 1 Stimmberechtigt sind die Eigentümerinnen und Eigentümer der beigezogenen Grundstücke.
@@ -107,9 +115,9 @@ beschlossen werden, richten sich die Stimmberechtigung sowie die Beschlussfassun
 Vorschriften der Gemeindegesetzgebung bzw. des Organisationsreglementes der Körperschaft.
 Art. 8
 Anordnung
-1 Aus wichtigen Gründen kann die Volkswirtschaftsdirektion nach Anhören der betroffenen Gemeinden von
+1 Aus wichtigen Gründen kann die Volkswirtschaftsdirektion nach Anhören der betroffenen Gemeinden
 
-Amtes wegen die Durchführung eines Unternehmens anordnen.
+von Amtes wegen die Durchführung eines Unternehmens anordnen.
 2 Diesfalls kann die zuständige Stelle der Volkswirtschaftsdirektion das Unternehmen leiten.
 
 Art. 9
@@ -128,10 +136,10 @@ Genehmigung
 und im öffentlichen Interesse liegen.
 Art. 11
 Personengemeinschaft als Trägerin
+
 1 Bei gemeinschaftlichen Unternehmen, deren Trägerin nicht bereits eine Körperschaft bildet, entsteht
 
 nach der Annahme des Unternehmens bis zur Genehmigung eine sämtliche Beteiligten umfassende
-
 öffentlichrechtliche Gemeinschaft ohne Rechtspersönlichkeit.
 2 Diese Gemeinschaft tritt an die Stelle der Initiantinnen und Initianten des Unternehmens und trifft die zur
 
@@ -143,13 +151,19 @@ einfache Gesellschaft sinngemäss anwendbar.
 
 öffentlichrechtliche Genossenschaft mit folgenden Organen:
 a
-b
-c
-d
 
 Genossenschafts-, Sektions- oder Delegiertenversammlung,
+
+b
+
 Vorstand,
+
+c
+
 Schätzungskommission und
+
+d
+
 Rechnungsrevisorinnen bzw. -revisoren.
 
 Art. 12
@@ -187,13 +201,14 @@ erstellt werden.
 Energiedirektion eine Baulandumlegung anordnen.
 Art. 15
 Entschädigung
-Wer zur Durchführung des Unternehmens dingliche Rechte abtritt oder darauf verzichtet, hat Anspruch auf
-volle Entschädigung.
+Wer zur Durchführung des Unternehmens dingliche Rechte abtritt oder darauf verzichtet, hat Anspruch
+auf volle Entschädigung.
 Art. 16
 Bewilligungspflicht
 Der Baubeginn bei einer mit öffentlichen Mitteln unterstützten Boden- oder Waldverbesserung bedarf der
 Bewilligung der zuständigen Stelle der Volkswirtschaftsdirektion.
 Art. 17
+
 Nachträgliche Änderungen
 1 Beschlüsse über nachträgliche wesentliche Änderungen des Unternehmens, insbesondere des
 
@@ -255,6 +270,7 @@ Handänderungssteuern, Grundbuchgebühren und dergleichen erhoben werden.
 
 Steueraufschub.
 Art. 23
+
 Unterhaltspflicht
 1 Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet,
 
@@ -263,17 +279,19 @@ a
 den verbesserten Boden oder Wald zweckentsprechend zu bewirtschaften,
 
 b
-c
 
 die erstellten baulichen Anlagen sachgemäss zu unterhalten und zu benützen sowie
+
+c
+
 die erforderlichen Unterhaltsbeiträge nach Massgabe der Vorteile und der tatsächlichen Nutzung
 zu leisten.
 
 Art. 24
 Zweckentfremdungsverbot
-1 Betreffend Zweckentfremdung von mit öffentlichen Mitteln unterstützten Unternehmen gelten sinngemäss
+1 Betreffend Zweckentfremdung von mit öffentlichen Mitteln unterstützten Unternehmen gelten
 
-die Vorschriften des Bundesrechts.
+sinngemäss die Vorschriften des Bundesrechts.
 2 Die zuständige Stelle der Volkswirtschaftsdirektion kann aus wichtigen Gründen Ausnahmen vom
 
 Zweckentfremdungsverbot erteilen.
@@ -290,10 +308,12 @@ Trägerschaft die Vorschrift von Artikel 6 Absatz 2.
 2 Dies gilt insbesondere auch bei Unternehmen mit dem Zweck
 
 a
-b
 
 der Zusammenlegung von landwirtschaftlichen Parzellen zwecks Umverteilung der
 Bewirtschaftungsflächen ohne diesbezügliche Änderung dinglicher Rechte und
+
+b
+
 der gemeinsamen Bewirtschaftung von Waldparzellen.
 
 3 Die Volkswirtschaftsdirektion verfügt im Rahmen der Genehmigung von Unternehmen gemäss Absatz 2
@@ -321,9 +341,11 @@ entstehen.
 
 die Volkswirtschaftsdirektion berechtigt,
 a
-b
 
 gegen Entschädigung des Verkehrswertes einen zusätzlichen Abzug anzuordnen oder
+
+b
+
 sofern ein zusätzlicher Abzug unzweckmässig wäre und nur die Grundstücke einzelner
 Grundeigentümerinnen oder Grundeigentümer benötigt werden, die Enteignung anzuordnen.
 
@@ -332,13 +354,12 @@ Neuzuteilung, Vorkaufsrecht und Besitzesübergang
 1 Von Zusammenlegungen betroffene Grundstücke sind zonengerecht, in der Regel wert- und
 
 funktionsentsprechend sowie nach betriebswirtschaftlichen Grundsätzen neu zuzuteilen.
-
 2 Beim Verkauf von landwirtschaftlichen Grundstücken im Beizugsgebiet steht der Trägerin des
 
 Unternehmens bis zum Zeitpunkt der Auflage der Neuzuteilung das Vorkaufsrecht zu.
-3 Nach Absteckung der Grundstücks- oder Bewirtschaftungsgrenzen und in der Regel nach Erledigung der
+3 Nach Absteckung der Grundstücks- oder Bewirtschaftungsgrenzen und in der Regel nach Erledigung
 
-Einsprachen verfügt die zuständige Stelle der Volkswirtschaftsdirektion den Besitzesübergang.
+der Einsprachen verfügt die zuständige Stelle der Volkswirtschaftsdirektion den Besitzesübergang.
 4 Mit der Erledigung sämtlicher Einsprachen wird die Neuzuteilung für die Beteiligten rechtskräftig.
 
 6. Vollzug, Auflagepflicht und Rechtspflege
@@ -347,12 +368,12 @@ Vollzug
 Die Volkswirtschaftsdirektion vollzieht dieses Gesetz und seine Ausführungsbestimmungen.
 Art. 30
 Auflage
-1 Pläne und Allgemeinverfügungen, welche die Grundeigentümerinnen und Grundeigentümer berechtigen,
+1 Pläne und Allgemeinverfügungen, welche die Grundeigentümerinnen und Grundeigentümer
 
-verpflichten oder sonstwie in ihren Interessen berühren, sind öffentlich aufzulegen.
-2 Falls es zweckmässig ist, kann die Trägerin das Unternehmen in mehreren Schritten durchführen und die
+berechtigen, verpflichten oder sonstwie in ihren Interessen berühren, sind öffentlich aufzulegen.
+2 Falls es zweckmässig ist, kann die Trägerin das Unternehmen in mehreren Schritten durchführen und
 
-Unterlagen gemäss Absatz 1 entsprechend gestaffelt auflegen.
+die Unterlagen gemäss Absatz 1 entsprechend gestaffelt auflegen.
 3 Die Trägerin kann zum Zwecke der Orientierung weitere Unterlagen auflegen, insbesondere die bei der
 
 Erstellung der Pläne zu berücksichtigenden Grundsätze.
@@ -369,31 +390,33 @@ Art. 32
 Beschwerde
 1 Vorbereitung und Durchführung von Wahlen und Beschlüssen der Trägerin bzw. der Gemeinschaft vor
 
-der Genehmigung können nach den Vorschriften über die Gemeindebeschwerde angefochten werden.
+der Genehmigung können nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 10. 4. 2008] angefochten werden.
 2 Die Bodenverbesserungskommission entscheidet über Beschwerden gegen Verfügungen der Trägerin,
 
 die auf Einsprache ergangen sind.
 3 Das Verwaltungsgericht entscheidet über Beschwerden gegen Entscheide der
 
 Bodenverbesserungskommission.
-4 Im übrigen gelten die Vorschriften über die Verwaltungsrechtspflege sowie des übergeordneten
+4 Im Übrigen gelten die Vorschriften über die Verwaltungsrechtspflege sowie des übergeordneten
 
 Verfahrensrechts.
 Art. 33
 Einsprache- und Beschwerdebefugnis
-1 Zur Einsprache und Beschwerde sind Grundeigentümerinnen und Grundeigentümer oder andere dinglich
+1 Zur Einsprache und Beschwerde sind Grundeigentümerinnen und Grundeigentümer oder andere
 
-berechtigte Personen befugt, die ein schutzwürdiges Interesse haben.
+dinglich berechtigte Personen befugt, die durch das Vorhaben besonders berührt und in schutzwürdigen
+Interessen betroffen sind. [Fassung vom 10. 4. 2008]
 2 Das gleiche Recht kommt den nach Bundesrecht oder Baugesetzgebung befugten Organisationen und
 
 Behörden zu.
+
 3 Absatz 1 gilt auch in Fällen, in denen die Vorschriften des Koordinationsgesetzes zur Anwendung
 
 gelangen.
 7. Ausführungs- und Schlussbestimmungen
 Art. 34
 Ausführungbestimmungen
-
 1 Der Regierungsrat kann mit Verordnung ergänzende Vorschriften betreffend Verfahren sowie Unterhalt,
 
 Bewirtschaftung und Benützung gemeinschaftlicher Werke erlassen.
@@ -422,4 +445,8 @@ RRB Nr. 2685 vom 19. November 1997:
 Inkraftsetzung auf den 1. Januar 1998
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. November 1997
 Anhang
-16. 6. 1997 G BAG 97-128, in Kraft am 1. 1. 1998
+16.6.1997 G
+BAG 97–128, in Kraft am 1. 1. 1998
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
