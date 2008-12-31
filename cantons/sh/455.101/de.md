@@ -3,164 +3,137 @@ jurisdiction: "SH"
 number: "455.101"
 title: "Vollzugsverordnung zum Tierschutzgesetz"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/71725/de"
+version: "2009-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/455.101/versions/1722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14193"
-format: "pdf"
+format: "lexwork"
 ---
 
-Vollzugsverordnung
-zum Tierschutzgesetz
-vom 29. Oktober 1985
+455.101
+
+Vollzugsverordnung zum Tierschutzgesetz
+
+Vom 18.11.2008 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Schaffhausen,
-in Ausführung von Art. 36 des Tierschutzgesetzes vom 9. März 1978 (TSchG), der Tierschutzverordnung vom 27. Mai 1981 (TSchV) sowie Art.
-720a Abs. 2 des Schweizerischen Zivilgesetzbuches (ZGB), 8)
-verordnet:
 
-I.
+in Ausführung von Art. 42 Abs. 1 des Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)[^1], der Tierschutzverordnung vom 23. April 2008 (TSchV)[^2] und Art. 720a des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^3],
 
-Zuständigkeit und Aufgaben
+beschliesst:
 
-§ 1 3)
-Departement des Innern
+# 1 Zuständigkeiten und Aufgaben
 
-Das Departement des Innern beaufsichtigt den Vollzug der Bundesgesetzgebung über den Tierschutz.
-§ 2 3)
-Veterinäramt 3)
-1 Die Kantonstierärztin oder der Kantonstierarzt (Veterinäramt) vollzieht die Tierschutzgesetzgebung, soweit nicht andere Organe als zuständig
+###### § 1 Departement des Innern
 
-bezeichnet sind, und erteilt die Bewilligungen.
-2 Das Veterinäramt koordiniert die Tätigkeit der übrigen Vollzugsorgane und berät diese in Fragen des Tierschutzes.
-3 Das Veterinäramt betreibt eine Meldestelle für gefundene Tiere gemäss Art. 720a Abs. 2 ZGB. 9)
+<sup>1</sup> Der Vollzug der Tierschutzgesetzgebung untersteht der Aufsicht des Departements des Innern.
 
-§ 3 3)
-Sekretariat des Departements des Innern
+###### § 2 Veterinäramt
 
-Das Sekretariat des Departements des Innern vollzieht die Vorschriften über die Ausbildung und Prüfung von Hunden zur Bodenjagd.
-§ 4 3)
-Landwirtschaft-liche Nutz-tiere/Landwirt-schaftsamt 3)
-1 Das Landwirtschaftsamt vollzieht die Tierschutzgesetzgebung in landwirtschaftlichen Gewerben im Sinne der Bundesgesetzgebung im Bereich
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt (Veterinäramt) leitet die Fachstelle gemäss Art. 33 TSchG und Art. 210 Abs. 1 TSchV.
 
-der Haltung von Tieren der Rinder-, Schaf-, Ziegen- und Schweinegattung sowie der Geflügelhaltung.
-2 Es führt die nötigen Abklärungen durch, informiert die Tierhalterinnen und Tierhalter und trifft die entsprechenden Verfügungen im
+<sup>2</sup> Das Veterinäramt vollzieht die Tierschutzgesetzgebung unter Mithilfe der in § 3 bis 7 aufgeführten Stellen.
 
-Zusammenhang mit der Ausrichtung von Direktzahlungen.
-3 Die Verwaltungsmassnahmen im Sinne von Art. 24 ff. TSchG erfolgen durch das Veterinäramt auf Antrag des Landwirtschaftsamtes.
+<sup>3</sup> Das Veterinäramt:
 
-§ 5 4)
-§ 6 3)
-Schlachttier- und Fleisch-untersuchung 3)
+- a) erteilt die nach Bundesrecht erforderlichen Bewilligungen für:
+  -  bewilligungspflichtige Wildtierhaltungen (Art. 7 Abs. 3 TSchG; Art. 94 Abs. 2 TSchV)
+  -  Handel und Werbung mit Tieren (Art. 13 TSchG; 104 Abs. 1 TSchV)
+  -  Tierversuche (Art. 18 Abs. 1 TSchG; Art. 139 TSchV)
+  -  Versuchstierhaltungen (Art. 122 Abs. 1 TSchV)
+  -  internationale Transporte (Art. 170 Abs. 1 TSchV)
+- b) ordnet Tierhalteverbote nach Art. 23 TSchG an
+- c) ordnet die notwendigen Massnahmen an (Art. 24 TSchG)
+- d) nimmt die vom Bundesrecht vorgeschriebenen Meldungen entgegen
+- e) übermittelt den zuständigen Bundesbehörden die vom Bundesrecht verlangten Daten (Art. 145 Abs. 4 TSchV)
+- f) sorgt für die vom Bundesrecht vorgeschriebenen periodischen Kontrollen
+- g) sorgt für die Zusammenarbeit mit der kantonalen Kommission für Tierversuche (Art. 12 Abs. 2 und Art. 18 Abs. 3 TSchG)
+- h) bewilligt Abweichungen von den Mindestanforderungen an Unterkünfte und Gehege (Art. 10 Abs. 3 TSchV)
+- i) ordnet die nötigen Aus- und Weiterbildungsmassnahmen und den Besuch von Hundeerziehungskursen gemäss Art. 191 Abs. 1 und 2 TSchV an
+- j) entscheidet über Zulässigkeit und Umfang des Fortbestandes von belasteten Linien und Stämmen (Art. 127 Abs. 2 TSchV)
+- k) anerkennt die in Art. 199 Abs. 3 und 4 TSchV aufgeführten Aus-, Weiter- und Fortbildungen
+- l) sorgt für die Einträge der Bewilligungen und der Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem (Art. 209 Abs. 2 TSchV)
 
-Die Fleischinspektorinnen und -inspektoren sowie die Fleischkontrolleurinnen und -kontrolleure vollziehen die Tierschutzgesetzgebung in
-Schlachtanlagen. Sie überprüfen namentlich den Zustand der Tiere beim Antransport und überwachen den Auslad, die Haltung, das Treiben, die
-Betäubung und das Entbluten der Tiere.
-§ 7 3)
-Gemeinden
-1 Die Gemeinden sind zur Mithilfe beim Vollzug der Tierschutzgesetzgebung verpflichtet. Sie können zur Mithilfe bei Abklärungen im
+<sup>4</sup> Es koordiniert die Tätigkeit der übrigen Vollzugsorgane, berät diese in Fragen des Tierschutzes und erteilt die entsprechenden Weisungen.
 
-Zusammenhang mit Tierhaltungen beigezogen werden.
-2 Der Gemeinderat meldet Vorfälle und Missstände, die mit der Tierschutzgesetzgebung nicht vereinbar sind, dem Veterinäramt.
+<sup>5</sup> Es betreibt eine Meldestelle für gefundene Tiere gemäss Art. 720a ZGB.
 
-§ 8
-Tierversuchs-kommission 3)
-1 Zur Begutachtung von Bewilligungsgesuchen für Tierversuche und soweit nötig für die Kontrolle von Instituten und Laboratorien zieht das
-Veterinäramt eine ausserkantonale Tierversuchskommission gemäss Art. 18 Abs. 2 TSchG bei. 3)
-2 Soweit die Kommission zur Kontrolle von Betrieben, Instituten und Laboratorien beigezogen wird, hat sie das Recht, diese zu besuchen und
+###### § 3 Landwirtschaftsamt
 
-der Durchführung von Versuchen beizuwohnen.
+<sup>1</sup> Die Haltung der Tiergattungen Rinder, Schafe, Ziegen, Schweine, Pferde, Kaninchen und Geflügel werden auf Betrieben mit Direktzahlungen durch das Landwirtschaftsamt kontrolliert.
 
-3 Die Kosten werden dem Verursacher überbunden.
+<sup>2</sup> Das Landwirtschaftsamt führt die nötigen Abklärungen durch, informiert die Tierhalterinnen und Tierhalter und erlässt die entsprechenden Verfügungen im Zusammenhang mit der Ausrichtung von Direktzahlungen.
 
-II.
+<sup>3</sup> Die notwendigen Massnahmen gemäss Art. 23 und 24 TSchG erfolgen durch das Veterinäramt aufgrund der Meldungen des Landwirtschaftsamtes.
 
-Meldungen und Kontrollen
+###### § 4 Fleischkontrollorgane
 
-§ 9 3)
-Wildtierhaltung
+<sup>1</sup> Die Fleischkontrollorgane überwachen die Einhaltung der Tierschutzgesetzgebung in Schlachtanlagen im Rahmen der Schlachttier- und Fleischuntersuchung (Art. 188 TSchV).
 
-Die Wildtierhalterinnen und Wildtierhalter melden wesentliche Änderungen an Bauten zur Haltung von Wildtieren und im Tierbestand dem
-Veterinäramt.
-§ 10 3)
-Tierversuche
+<sup>2</sup> Sie überprüfen namentlich den Pflege- und Gesundheitszustand der Tiere bei der Anlieferung (Art. 180 Abs. 1 TSchV) und überwachen das Ausladen, die Haltung, das Treiben, die Betäubung und das Entbluten der Tiere.
 
-Wer Tierversuche durchführt, erstattet dem Vereinäramt Meldung gemäss Art. 63a TSchV.
-§ 10a 5)
-Anerkennung von Versuchs-tierzuchten und Versuchstier-handlungen
+###### § 5 Sekretariat des Departements des Innern
 
-Wer Versuchstiere züchtet oder erwirbt und weitergibt, hat dies dem Veterinäramt mit Gesuch um Anerkennung des Betriebes gemäss Art. 59 b
-TSchV zu melden.
-§ 10b 5)
-Tierheime; gewerbsmässige Zuchten und Haltungen von Heimtieren
-1 Wer ein Tierheim betreibt oder zu betreiben beabsichtigt, erstattet dem Veterinäramt Meldung gemäss Art. 34 b TSchV.
-2 Wer gewerbsmässig die Zucht oder die Haltung von Heimtieren betreibt oder zu betreiben beabsichtigt, erstattet dem Veterinäramt Meldung
+<sup>1</sup> Das Sekretariat des Departements des Innern überwacht die Vorschriften über die Ausbildung von Jagdhunden gemäss Art. 75 TSchV in Absprache mit dem Veterinäramt.
 
-gemäss Art. 34 b TSchV.
-§ 11
-Tierbestandeskontrolle
-1 Tierbestandeskontrollen sind zu führen in
+###### § 6 Kommission für Tierversuche
 
-a) bewilligungspflichtigen Wildtierhaltungen;
-b) Tierhandlungen über Wildtiere, die nach Art. 39 und 40 TSchV nur mit Bewilligung gehalten werden dürfen, sowie über Hunde und Katzen,
-Papageien und Sittiche;
-c) Versuchstierhaltungen.
-2 Darin sind anzugeben
+<sup>1</sup> Zur Beurteilung von Bewilligungsgesuchen für Tierversuche gemäss Art. 17 TSchG wird eine ausserkantonale Kommission für Tierversuche beigezogen (Art. 34 Abs. 1 Satz 2 TSchG).
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Die Kommission nimmt zu Bewilligungsgesuchen für Tierversuche Stellung und beantragt dem Veterinäramt die Bewilligung, allenfalls mit Bedingungen und Auflagen, bzw. die Nichtbewilligung des Tierversuchs.
 
-Art und Zahl der gehaltenen Tiere;
-Datum des Erwerbs oder der Geburt der Tiere;
-Datum der Abgabe oder des Todes der Tiere;
-Herkunft und Abnehmer der Tiere;
-Verwendungszweck (bei Versuchstierhaltungen);
-Todesursache, wenn bekannt.
+<sup>3</sup> Die Kommission nimmt zudem zu den Meldungen über gentechnisch veränderte Tiere gemäss Art. 12 Abs. 1 TSchG Stellung und beantragt dem Veterinäramt die Weiterführung oder Beendigung der Zucht.
 
-3 Das Veterinäramt erlässt die Weisungen für die Führung der Tierbestandeskontrollen; es kann insbesondere die Markierung und
-Kennzeichnung der Tiere anordnen. 3)
+###### § 7 Gemeinden
 
-III.
+<sup>1</sup> Die Gemeinden helfen beim Vollzug der Tierschutzgesetzgebung mit.
 
-Schlussbestimmungen
+<sup>2</sup> Sie können insbesondere zur Mithilfe bei Abklärungen im Zusammenhang mit Tierhaltungen beigezogen werden.
 
-§ 12
-Übergangsbestimmung
+<sup>3</sup> Der Gemeinderat meldet dem Veterinäramt Vorfälle und Missstände, die mit der Tierschutzgesetzgebung nicht vereinbar sind.
 
-Das Gesuch um Erteilung des Fähigkeitsausweises zur Ausübung des Tierpflegerberufs nach Art. 75 Abs. 2 TSchV ist bis Ende 1986 dem Amt
-für Berufsbildung einzureichen.
-§ 13
-Gebühren
+###### § 8 Strafanzeige, Strafentscheide
 
-Die Vollzugsorgane erheben für Bewilligungen und andere Verfügungen eine dem Aufwand entsprechende Gebühr nach der
-Verwaltungsgebührenverordnung 6).
-§ 14 3)
-Strafverfügungen
+<sup>1</sup> Die Vollzugsorgane melden dem Veterinäramt Verstösse gegen die Tierschutzgesetzgebung. Das Veterinäramt erstattet bei der zuständigen Behörde Strafanzeige, wenn es sich um Verstösse im Sinne von Art. 24 Abs. 3 TSchG handelt.
 
-Strafverfügungen, Strafurteile und Einstellungsverfügungen über Widerhandlungen gegen Vorschriften der Tierschutzgesetzgebung sind dem
-Veterinäramt und der Bundesanwaltschaft mitzuteilen.
-§ 15
-Inkrafttreten
+<sup>2</sup> Entscheide, die Widerhandlungen gegen die Tierschutzgesetzgebung zum Inhalt haben, sind dem Veterinäramt mitzuteilen.
 
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat mit der Veröffentlichung im Amtsblatt in Kraft 7) und ist in die kantonale
-Gesetzessammlung aufzunehmen.
+# 2 Schlussbestimmungen
 
-Vom Bundesrat genehmigt am 13. Dezember 1985.
+###### § 9 Gebühren
 
-Fussnoten:
-Amtsblatt 1986, S. 3; Rechtsbuch 1964, Nr. 252c
-3) Fassung gemäss RRB vom 1. September 1998, in Kraft getreten am
-1. November 1998 (Amtsblatt 1998, S. 1197).
-4) Aufgehoben durch RRB vom 1. September 1998, in Kraft getreten am
-1. November 1998 (Amtsblatt 1998, S. 1197).
-5) Eingefügt durch RRB vom 1. September 1998, in Kraft getreten am
-1. November 1998 (Amtsblatt 1998, S. 1197).
-6) SHR 172.201.
-7) In Kraft getreten am 3. Januar 1986 (Amtsblatt 1986, S. 3).
-8) Fassung gemäss RRB vom 2. März 2004, in Kraft getreten am 1. April 2004
-(Amtsblatt 2004, S. 301).
-9) Eingefügt durch RRB vom 2. März 2004, in Kraft getreten am 1. April 2004
-(Amtsblatt 2004, S. 301).
+<sup>1</sup> Die Vollzugsorgane erheben für ihre Verwaltungshandlungen Gebühren, sofern die eidgenössische Tierschutzgesetzgebung die Erhebung von Gebühren zulässt (Art. 41 TSchG; Art. 188 Abs. 3 TSchV; Art. 219 TSchV).
+
+<sup>2</sup> Die Gebühren für Bewilligungen und Verfügungen, für Kontrollen, die zu Beanstandungen geführt haben, sowie für besondere Dienstleistungen, die einen über die übliche Amtstätigkeit hinausgehenden Aufwand verursacht haben, betragen nach Zeitaufwand Fr. 50.00 bis Fr. 2'000.00 (Art. 219 TSchV; § 12 Verwaltungsgebührenverordnung[^4]).
+
+###### § 10 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird aufgehoben: Vollzugsverordnung zum Tierschutzgesetz vom 29. Oktober 1985.
+
+###### § 11 Änderung bisherigen Rechts[^5]
+
+###### § 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^6] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2008, S. 1719
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.11.2008 | 01.01.2009 | Erlass | Erstfassung | Abl. 2008, S. 1719 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.11.2008 | 01.01.2009 | Erstfassung | Abl. 2008, S. 1719 |
+
+[^1]: SR 455.
+[^2]: SR 455.1.
+[^3]: SR 210.
+[^4]: SHR 172.201.
+[^5]: Gegenstandslos.
+[^6]: Amtsblatt 2008, S. 1719.
