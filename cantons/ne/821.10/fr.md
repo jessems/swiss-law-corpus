@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56623/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/56625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -568,12 +568,8 @@ remboursées aux assureurs sont imputées sur les subsides au sens de l'article
 66 LAMal.
 Exécution
 
-Art. 33 1Le Conseil d'Etat arrête, pour le surplus, les dispositions d'exécution
-nécessaires.
-2
-
-Il nomme une commission de l'assurance-maladie dont il fixe l'organisation et
-les compétences.
+Art. 3318) Le Conseil d'Etat arrête, pour le surplus, les dispositions
+d'exécution nécessaires.
 
 CHAPITRE 4
 Voies de droit
@@ -581,7 +577,7 @@ Décisions du
 service
 a) opposition
 
-Art. 3418) 1Les décisions rendues par le service peuvent faire l’objet d’une
+Art. 3419) 1Les décisions rendues par le service peuvent faire l’objet d’une
 opposition écrite dans les 30 jours à compter de la notification.
 2
 
@@ -594,7 +590,7 @@ alloué de dépens.
 b) procédure de
 recours
 
-Art. 3519) 1Les décisions sur opposition rendues par le service peuvent faire
+Art. 3520) 1Les décisions sur opposition rendues par le service peuvent faire
 l'objet d'un recours auprès du département, puis au Tribunal administratif, à
 l’exception:
 a) des décisions sur opposition au sens de l’article 7;
@@ -604,9 +600,11 @@ qui font directement l’objet d’un recours auprès du Tribunal administratif.
 17)
 
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
+Teneur selon L du 2 décembre 2008 (FO 2008 N° 56)
+19)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
 86)
-19)
+20)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
 86)
 18)
@@ -617,8 +615,8 @@ Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 
 2
 
 La procédure de recours est régie par la loi sur la partie générale du droit des
-assurances sociales (LPGA), du 6 octobre 200020), et la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197921).
+assurances sociales (LPGA), du 6 octobre 200021), et la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197922).
 Décisions sur
 opposition des
 assureurs et
@@ -626,7 +624,7 @@ décisions
 Tribunal cantonal
 des assurances
 
-Art. 3622) 1Les décisions sur opposition rendues par les assureurs, au sens
+Art. 3623) 1Les décisions sur opposition rendues par les assureurs, au sens
 de l'article 52 LPGA, et celles contre lesquelles la voie de l'opposition n'est pas
 ouverte, peuvent faire l'objet d'un recours au Tribunal administratif (art. 56 et
 57 LPGA).
@@ -634,7 +632,7 @@ ouverte, peuvent faire l'objet d'un recours au Tribunal administratif (art. 56 e
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
 ni de décision sur opposition, en dépit de la demande de l'assuré.
-Art. 3723)
+Art. 3724)
 
 Tribunal arbitral
 cantonal
@@ -693,16 +691,16 @@ complémentaires
 Art. 43 1Les contestations relatives aux assurances complémentaires à
 l'assurance-maladie sociale, au sens de l'article 12, alinéa 2, LAMal, sont
 tranchées par le tribunal de district, quelle que soit la valeur litigieuse.
-20)
+21)
 
 RS 830.1
 RSN 152.130
-22)
+23)
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
 86)
-23)
+24)
 Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-21)
+22)
 
 8
 
@@ -711,7 +709,7 @@ Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
 
 La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47,
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
-d'assurances privées (LSA), du 23 juin 197824).
+d'assurances privées (LSA), du 23 juin 197825).
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -730,11 +728,11 @@ abrogées
 
 Art. 45 Sont abrogées dès l'entrée en vigueur de la présente loi:
 a) la loi sur l'assurance-maladie obligatoire pour la couverture des frais
-médicaux et pharmaceutiques, du 26 juin 197925);
-b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198626);
+médicaux et pharmaceutiques, du 26 juin 197926);
+b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198627);
 c) la loi concernant l'organisation du Tribunal arbitral prévu à l'article 25 de la
 loi fédérale sur l'assurance en cas de maladie et d'accidents, du 20 octobre
-198027).
+198028).
 
 Référendum
 
@@ -748,14 +746,14 @@ l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
 Loi promulguée par le Conseil d'Etat le 29 novembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-24)
+25)
 
 RS 961.01
 RLN VII 318
-26)
-RLN XI 386
 27)
+RLN XI 386
+28)
 RLN VII 835
-25)
+26)
 
 9
