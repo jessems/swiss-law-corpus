@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2008-06-24"
-source: "https://www.lexfind.ch/tolv/171568/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -27,28 +27,26 @@ Art. 1
 Le pouvoir judiciaire est exercé dans la République et canton de Genève par :
 a) des tribunaux de prud’hommes;
 b) une justice de paix;
-c) un tribunal de première instance; (17)
-d) un tribunal de police;
-e) une cour de justice;(17)
-f) une cour d’assises;
-g) une cour correctionnelle;
+c) un Tribunal de première instance;(17)
+d) un Tribunal de police;
+e) une Cour de justice; (17)
+f) une Cour d’assises;
+g) une Cour correctionnelle;
 h) un ministère public;
 i) des juges d’instruction;(17)
-j) une chambre d’accusation;
+j) une Chambre d’accusation;
 k) un Tribunal tutélaire;(103)
 l) un Tribunal de la jeunesse; (36)
-m) une cour de cassation;
+m) une Cour de cassation;
 n) un Tribunal administratif; (30)
 o) un Tribunal des conflits; (30)
 p) un Tribunal des baux et loyers; (49)
 q) une commission de surveillance des offices des poursuites et des faillites; (117)
 r) un Tribunal cantonal des assurances sociales; (119)
-s) un Tribunal d’application des peines et des mesures.(134)
+s) un Tribunal d’application des peines et des mesures;(134)
+t) une commission cantonale de recours en matière administrative. (145)
 Art. 2
-1 (139)
-2 (139)
-3 (139)
-4 Dans la présente loi, le nombre de juges se réfère au nombre de postes à plein temps pouvant être dédoublés en postes à mi-temps dans les cas et aux conditions prévus par la
+Dans la présente loi, le nombre de juges se réfère au nombre de postes à plein temps pouvant être dédoublés en postes à mi-temps dans les cas et aux conditions prévus par la
 loi.(139)
 Art. 2A (114)
 1 Le Grand Conseil fixe dans la présente loi le nombre des juges à mi-temps au sein des juridictions mentionnées à l'article 60C, alinéa 1, après avoir recueilli l'avis du Conseil
@@ -86,10 +84,10 @@ Art. 8 (42)
 Art. 9
 1 Les juges de paix sont chargés de prévenir les procès. (103)
 2 A cet effet, il peut toujours, d’office ou sur la demande de l’une d’elles, appeler les parties devant lui pour chercher à les concilier.
-
 3 Dans ce cas, les parties sont appelées en conciliation en Chambre du conseil par une simple lettre du juge de paix indiquant l’objet de la demande, et sans frais. Les transactions
 conciliatoires sont constatées, le cas échéant, conformément aux dispositions de la loi de procédure civile sur la conciliation.
 4 Les juges de paix homologuent les conventions de médiation qui relèvent de leur compétence et qui leur sont soumises par les parties conformément aux dispositions du titre IIIA de
+
 la loi de procédure civile, du 10 avril 1987.(128)
 Art. 10(66)
 1 Toute cause dont la somme en litige n’excède pas 8 000 F doit, pour être introduite devant le Tribunal de première instance, avoir été préalablement soumise à une tentative de
@@ -117,8 +115,8 @@ La compétence et la juridiction du Tribunal de la jeunesse sont réglées par l
 
 Titre V(82) Tribunal de première instance
 Art. 14(82)
-1 Le Tribunal de première instance se compose de 25 juges, dont 1 président et 1 vice-président, ainsi que de 18 juges suppléants. Sur les 25 postes de juge, 2 sont dédoublés en
-postes à mi-temps.(139)
+1 Le Tribunal de première instance se compose de 28 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants. Sur les 28 postes de juge, 2 sont dédoublés en
+postes à mi-temps.(145)
 2 Chaque juge est titulaire d’une chambre où il siège comme juge unique.
 3 Les juges se suppléent entre eux.
 Art. 15(82)
@@ -160,9 +158,9 @@ judiciaire ou administrative.
 
 Titre VA(82) Tribunal de police
 Art. 27A(82)
-
 Le Tribunal de police se compose d’une ou plusieurs chambres formées chacune d’un juge au Tribunal de première instance, qui la préside, et de 2 juges assesseurs. Sont élus à cet
 effet 4 juges assesseurs et 8 juges assesseurs suppléants.
+
 Art. 28(134)
 1 Le Tribunal de police connaît des infractions à propos desquelles le procureur général entend requérir l'amende, une peine pécuniaire, un travail d'intérêt général ou une peine
 privative de liberté ne dépassant pas 3 ans.(142)
@@ -241,7 +239,6 @@ par le code de procédure pénale, du 29 septembre 1977.(135)
 Chapitre II(39) Cour d’assises
 Art. 36(39)
 1 La Cour d’assises est composée du président de la Cour de justice ou du juge délégué par lui, qui la préside, et de 12 jurés.
-
 2 Elle connaît des infractions à propos desquelles le procureur général entend requérir une peine privative de liberté supérieure à 8 ans. (134)
 
 Chapitre III(39) Cour correctionnelle
@@ -316,9 +313,9 @@ b) à la conservation des droits et des propriétés publiques;
 c) en général à tout ce qui peut concerner l’ordre public.
 2 Il défère toutes les infractions aux lois, qui parviennent à sa connaissance, au Conseil d’Etat ou aux tribunaux, suivant la nature desdites infractions.
 Art. 44(69)
-
 1 Devant la Cour de justice et le Tribunal de première instance, le procureur général est entendu, à sa demande, chaque fois qu’il l’estime nécessaire en raison de l’intérêt public ainsi
 que dans les causes concernant l’état des personnes et les mineurs.
+
 2 Il doit être entendu dans toutes les causes concernant les interdits, les absents, les successions vacantes, dans les déclinatoires pour incompétence, les causes en vérification
 d’écritures, en interprétation et en révision de jugements et dans tous les autres cas où la loi le prescrit.
 3 Toutefois, le procureur général ne peut appeler que dans les causes où il est partie.
@@ -390,57 +387,31 @@ Le Tribunal administratif se compose de 5 juges, dont un président et un vice-p
 Art. 56A(108) Recours
 1 Le Tribunal administratif est l’autorité supérieure ordinaire de recours en matière administrative.
 2 Le recours au Tribunal administratif est ouvert contre les décisions des autorités et juridictions administratives, au sens des articles 4, 5, 6, alinéa 1, lettre d et 57, de la loi sur la
-
 procédure administrative, du 12 septembre 1985, sauf exception prévue par la loi.
 3 Le recours au Tribunal administratif est également ouvert dans d’autres cas, lorsque la loi le prévoit expressément.
+
 Art. 56B(108) Exclusion du recours
 1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
-2 Il n’est pas recevable contre les décisions des instances suivantes :
-a) la commission de recours des fonctionnaires de l’instruction publique;
-b) la commission de recours de l’université;
-c) la commission de recours des fonctionnaires de police et de la prison;
-la commission cantonale de recours de police des étrangers, sauf lorsqu'elle statue en matière de mesures de contrainte en vertu du chapitre II de la loi d'application de la loi
-fédérale sur les étrangers, du 16 juin 1988; (143)
-e) le Tribunal cantonal des assurances sociales; (119)
-f) la commission centrale des améliorations foncières. (119)
-3 Il n’est pas non plus recevable contre les décisions suivantes :
-a) décisions portant sur des subventions, crédits, garanties, indemnités et autres avantages ou prestations pécuniaires de droit public auxquels la loi ne confère pas un droit;
-b) décisions relatives à l’approbation d’actes normatifs, de budgets ou de tarifs;
-c) décisions portant sur des remises ou des ajournements d’impôts, d’émoluments ou d’autres contributions publiques;
-d) décisions portant sur le refus de concessions auxquelles la loi ne confère pas un droit;
-e) décisions sur la révocation totale ou partielle d’une décision contre laquelle le recours au Tribunal administratif n’est pas ouvert, sauf dans les cas visés aux lettres a, c et d du
-présent alinéa.
-4 Le recours au Tribunal administratif n’est recevable que dans la mesure où une disposition légale, réglementaire ou statutaire spéciale le prévoit contre les décisions suivantes :
-a) décisions concernant le statut et les rapports de service des fonctionnaires et autres membres du personnel de l’Etat, des communes, et des autres corporations et
-établissements de droit public; toutefois, lorsque ces décisions sont prises en application de l’article 5, alinéa 1, de la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et
-hommes, le recours au Tribunal administratif est en tout état de cause ouvert, si aucune autre instance de recours indépendante cantonale ne peut être saisie;
-b) décisions relatives aux examens scolaires et professionnels;
-c) décisions relatives à l’attribution des marchés publics.
+2 Il n'est pas recevable contre les décisions du Tribunal cantonal des assurances sociales, ainsi que contre les décisions de la Cour d'appel de la magistrature. (145)
+3 Il n'est pas non plus recevable contre les décisions du Conseil d'Etat portant sur la levée ou le refus de levée du secret de fonction d'un de ses membres ou anciens membres, en
+raison de leur caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral.(145)
 Art. 56C(119)
-Art. 56D(108) Protection civile
-Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 65, alinéa 1, de la loi fédérale du 17 juin 1994 sur la protection civile et à l’article 15 de la loi
-fédérale du 4 octobre 1963 sur les constructions de protection civile.
+Art. 56D(146) Protection civile
+Le Tribunal administratif connaît en instance unique des contestations prévues à l'article 67, alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4
+octobre 2002.
 Art. 56E (116) Droit de rectification des institutions
 Le Tribunal administratif connaît en instance unique des contestations prévues à l’article 38 de la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001.
-Art. 56F(116) Plénum et section
-1 Le Tribunal administratif siège, au nombre de 5 juges, en matière de :
-a) votations et d’élections;
-b) contentieux de la fonction publique;
-c) décisions relatives à l’acquisition d’immeubles par des personnes à l’étranger;
-d) décisions de l’office cantonal du logement;
-e) décisions de la commission cantonale de conciliation et d’estimation;
-f) décisions des commissions de recours;
-g) décisions du Conseil d’Etat.
-2 Dans les autres causes, le Tribunal administratif peut, par règlement, décider de siéger en section de 3 juges.
-3 Lorsqu’une section entend se prononcer sur une question de principe, changer de jurisprudence ou amorcer un tel changement, elle ne peut le faire qu’à la suite d’une décision du
-tribunal siégeant à 5 juges.
-Art. 56G(116) Action pécuniaire
-1 Le Tribunal administratif siégeant au nombre de 5 juges connaît en instance unique des actions relatives à des prétentions de nature pécuniaire fondées sur le droit public cantonal,
-de même que sur la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes, qui ne peuvent pas faire l’objet d’une décision au sens de l’article 56A, alinéa 2, de la présente
-loi, et qui découlent :
-a) des rapports entre l’Etat, les communes, les autres corporations et établissements de droit public et leurs agents publics;
-b) des régimes de retraite des agents publics de l’Etat, des communes et des autres corporations et établissements de droit public;
-c) d’un contrat de droit public.
+Art. 56F(145) Plénum et section
+1 Le Tribunal administratif siège en section de 3 juges.
+2 Il siège toutefois au nombre de 5 juges :
+a) lorsque l’un de ses membres titulaires ou l’un des juges suppléants membre de la section concernée le demande;
+b) lorsque l’une des sections entend se prononcer sur une question de principe, changer de jurisprudence ou amorcer un tel changement;
+c) en matière de votations et d’élections;
+d) en matière de décisions du Conseil d’Etat;
+e) en matière de décisions du Grand Conseil.
+Art. 56G(116) Action contractuelle(145)
+1 Le Tribunal administratif connaît en instance unique des actions fondées sur le droit public qui ne peuvent pas faire l'objet d'une décision au sens de l'article 56A, alinéa 2, de la
+présente loi et qui découlent d'un contrat de droit public.(145)
 2 Les dispositions sur les recours de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent par analogie aux actions visées à l’alinéa 1.
 Art. 56H(116) Conciliation
 1 Le Tribunal administratif peut en tout temps procéder à une tentative de conciliation.
@@ -475,7 +446,6 @@ Art. 56N(116)
 1 Le Tribunal des baux et loyers se compose d’une ou plusieurs chambres formées chacune d’un juge du Tribunal de première instance, qui la préside, et de 2 juges assesseurs choisis
 l’un parmi les groupements représentatifs des locataires ou des organisations défendant des intérêts semblables et l’autre parmi les milieux immobiliers. Les juges se suppléent entre
 eux.
-
 2 12 juges assesseurs au moins de chacune des catégories visées à l’alinéa 1 sont élus selon le même mode que les autres magistrats du pouvoir judiciaire.
 3 Les demandes en évacuation du locataire ou du fermier fondées sur les articles 257 d et 282 du code des obligations sont instruites et jugées par un président d’une chambre siégeant
 sans les assesseurs.
@@ -496,6 +466,7 @@ Art. 56R(117) Compétences
 par ses tâches d’inspection et de contrôle.
 2 Elle prononce également les mesures disciplinaires prévues par l’article 14, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (136)
 3 La commission de surveillance des offices des poursuites et des faillites est l’autorité compétente pour statuer sur les plaintes conformément à l’article 17 de la loi fédérale.
+
 Art. 56S (117) Procédure
 La loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite règle la procédure.
 
@@ -535,16 +506,29 @@ b) des contestations prévues à l'article 49, alinéa 3, de la loi cantonale en
 c) des contestations prévues à l'article 66, alinéa 1, de la loi cantonale sur la formation professionnelle, du 15 juin 2007; (137)
 d) des contestations prévues à l'article 38 de la loi cantonale sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994;
 e) des contestations prévues à l'article 38A de la loi cantonale sur les allocations familiales, du 1 er mars 1996; (126)
-f) des contestations prévues à l'article 20 de la loi cantonale instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005. (129)
+f) des contestations prévues à l'article 20 de la loi cantonale instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005; (129)
+g) des contestations prévues à l'article 20, alinéa 2, du règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité, du 10 décembre
+2007.(145)
 Art. 56W (119) Conciliation
 1 Le Tribunal cantonal des assurances sociales peut en tout temps procéder à une tentative de conciliation.
 2 Il peut déléguer un juge ou un suppléant à cet effet.
+
+Titre XV(145) Commission cantonale de recours en matière administrative
+Art. 56X (145) Composition
+1 La commission cantonale de recours en matière administrative se compose d'une ou plusieurs chambres formées chacune d'un juge au Tribunal de première instance, qui la préside.
+2 Lorsque la loi le prévoit, la commission se compose d’un juge au Tribunal de première instance, qui la préside, et de juges assesseurs.
+3 Le Conseil d'Etat fixe le nombre des juges assesseurs à élire. Ces derniers sont pris en dehors de l'administration.
+Art. 56Y (145) Compétence
+La commission cantonale de recours en matière administrative est l'autorité de recours de première instance en matière de droit public ou dans des matières connexes lorsque la loi le
+prévoit.
+Art. 56Z(145) Procédure
+La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 2e partie Dispositions générales
 Titre I Juridiction en général
 Art. 57(112)
 1 En matière civile et sous réserve des dispositions des traités internationaux faisant partie du droit fédéral, de la constitution fédérale, des lois fédérales, notamment la loi fédérale sur
-les fors en matière civile, du 24 mars 2000 (ci-après : LFors), et de l’article 57A, toute action est intentée devant le juge du domicile ou du siège de la partie défenderesse, ou encore de
+les fors en matière civile, du 24 mars 2000 (ci‑après : LFors), et de l’article 57A, toute action est intentée devant le juge du domicile ou du siège de la partie défenderesse, ou encore de
 l’une des parties défenderesses en cas de consorité.
 2 Les règles de for prévues par la LFors s’appliquent dans les matières régies par le droit privé cantonal.
 3 Le juge ne déclinera sa compétence fondée sur une élection de for en matière interne ou internationale que si les conséquences de cette élection sont inacceptables par rapport à la
@@ -556,7 +540,6 @@ Art. 57A(112)
 2 Le juge de l’action principale est également compétent pour connaître de l’intervention et de l’action en garantie dirigée par une des parties au procès principal contre le tiers garant
 (art. 8 LFors).
 3 Il n’y a pas d’exception d’incompétence territoriale en matière de conclusions civiles prises devant le juge pénal (art. 28 LFors).
-
 Art. 58
 En matière pénale, la compétence des tribunaux genevois est réglée par le code pénal et les lois cantonales.
 Art. 59(44)
@@ -564,11 +547,12 @@ Art. 59(44)
 Titre II Dispositions générales concernant les autorités judiciaires
 Art. 60(15)
 Sous réserve des conditions d’âge énumérées à l’article 60B, les conditions d’éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
+
 a) être citoyen suisse laïque et avoir l’exercice de ses droits politiques dans le canton; (71)
 b) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
 c) ne pas être l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
-d) être titulaire du brevet d’avocat. Toutefois, pour les juges à la Cour de cassation, cette exigence peut être remplacée par le titre de professeur à la faculté de droit de
-l’université de Genève. (39)
+d) être titulaire du brevet d’avocat et avoir exercé, outre le stage requis, une ou plusieurs activités professionnelles utiles à l’exercice de la charge, pendant 3 ans au minimum.
+Toutefois, pour les juges à la Cour de cassation, ces exigences peuvent être remplacées par le titre de professeur de la faculté de droit de l’Université de Genève.(143)
 Art. 60A
 1 Les conditions d’ordre professionnel prévues à l’article 60 ne sont pas applicables aux juges assesseurs. (104)
 2 Les conditions d’éligibilité au Tribunal de la jeunesse sont fixées à l’article 12 de la présente loi. (36)
@@ -635,7 +619,6 @@ a) par la date de leur élection, pour ceux qui sont élus dans différentes op�
 b) par l’âge, pour ceux qui sont élus dans la même opération.
 Art. 68
 En cas de réélection immédiate, le magistrat réélu conserve le rang de sa première élection.
-
 Art. 69(134)
 En cas d’empêchement ou de récusation, les présidents et vice-présidents de la Cour de cassation, de la Cour de justice et du Tribunal de première instance sont remplacés par un
 autre juge de leur juridiction, en respectant en règle générale le rang d’ancienneté fixé par l’article 67.
@@ -644,6 +627,7 @@ Si, pour cause d’empêchement ou de récusation, les juges d’un tribunal son
 compléter ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l’article 51 concernant les juges à la Cour de cassation.
 Art. 71
 Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
+
 Art. 72
 1 Les juges et suppléants ne peuvent s’absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
 général et obtenir leur permission, si l’absence doit durer plus de huit jours. (97)
@@ -686,29 +670,29 @@ Sans préjudice des règles relatives à l’organisation intérieure et au fonc
 magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude. Les magistrats du pouvoir(45) judiciaire sont soumis pendant la durée de leur
 charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
 
-Titre III Organisation intérieure et fonctionnement du Pouvoir judiciaire(111)
+Titre III Organisation intérieure et fonctionnement du pouvoir judiciaire(111)
 Art. 75A(111)
-1 L’organisation et la gestion des moyens administratifs dévolus au fonctionnement du Pouvoir judiciaire sont assurées par une Commission de gestion.
-2 La Commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du
-Pouvoir judiciaire. Il est géré administrativement par l’Office du personnel de l’Etat sur délégation de la Commission de gestion. Il lui est appliqué le statut de la fonction publique selon
-la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. La Commission de gestion exerce les compétences conférées au
+1 L’organisation et la gestion des moyens administratifs dévolus au fonctionnement du pouvoir judiciaire sont assurées par une commission de gestion.
+2 La commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du
+Pouvoir judiciaire. Il est géré administrativement par l’office du personnel de l’Etat sur délégation de la commission de gestion. Il lui est appliqué le statut de la fonction publique selon la
+loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
+prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. La commission de gestion exerce les compétences conférées au
 chef du département en matière disciplinaire par la loi générale précitée. L’acte formel d’engagement et de nomination du personnel, le retour d’un fonctionnaire au statut d’employé en
-période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d’Etat, sur préavis de la Commission de gestion.
-3 Les moyens financiers nécessaires au fonctionnement du Pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat, votée par le Grand Conseil, dans le cadre et
+période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d’Etat, sur préavis de la commission de gestion.
+3 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat, votée par le Grand Conseil, dans le cadre et
 selon la procédure de l’approbation du budget de l’Etat et conformément à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. La proposition de la
-Commission de gestion est soumise à l’approbation du Conseil d’Etat. Elle est intégrée au projet de budget général de l’Etat sous un chapitre séparé du projet de budget du
-département des institutions. (131) Si le Conseil d’Etat modifie la proposition de la Commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
-4 La Commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
+commission de gestion est soumise à l’approbation du Conseil d’Etat. Elle est intégrée au projet de budget général de l’Etat sous un chapitre séparé du projet de budget du département
+des institutions.(131) Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+4 La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
 a) coordonner l’usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
 b) surveiller le fonctionnement des services centraux et des greffes;
-c) établir le compte rendu annuel de l’administration et des finances du Pouvoir judiciaire;
-d) veiller à ce que les magistrats du Pouvoir judiciaire puissent compléter leur formation professionnelle;
+c) établir le compte rendu annuel de l’administration et des finances du pouvoir judiciaire;
+d) veiller à ce que les magistrats du pouvoir judiciaire puissent compléter leur formation professionnelle, en obtenant si nécessaire des décharges nécessaires à cet effet; (143)
 e) donner au Conseil supérieur de la magistrature un préavis sur les demandes de modification de leur taux d’activité présentées par les magistrats;
 f) valider les élections des présidents et vice-président des juridictions;
 g) lever le secret de fonction du personnel des services centraux et des greffes.
 Art. 75B(97)
-1 La Commission de gestion est composée du procureur général, qui la préside, des présidents de la Cour de justice, du Tribunal administratif, de la Cour de cassation, du Tribunal de
+1 La commission de gestion est composée du procureur général, qui la préside, des présidents de la Cour de justice, du Tribunal administratif, de la Cour de cassation, du Tribunal de
 première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse, du Tribunal cantonal des assurances sociales, de la
 commission de surveillance des offices des poursuites et des faillites et de l'un des présidents de la Chambre d'appel des prud'hommes, désigné par la Cour de justice, ainsi que de
 deux fonctionnaires ayant le droit de vote au sens de l'alinéa 5.(119)
@@ -721,15 +705,15 @@ Conseil national, à l’exception de la disposition concernant le cumul. Ils pe
 5 Ont le droit de vote pour élire ces 2 fonctionnaires les membres du personnel du pouvoir judiciaire nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli
 sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction.
 Art. 75C(111)
-La Commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
-
+La commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
 Art. 75D(111)
-Le secrétaire général assure l’exécution des décisions de la Commission de gestion.
+Le secrétaire général assure l’exécution des décisions de la commission de gestion.
 Art. 76(106)
 Les présidents sont chargés d’exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
 remplissent leurs fonctions avec exactitude et avec la dignité qui convient à leur caractère.
 Art. 77(94)
 Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d’instruction sur ses collègues, la même surveillance que celle prévue à l’article 76.
+
 Art. 78
 1 Il est fait par chaque tribunal un règlement particulier sur les jours et les heures de ces audiences ordinaires, sur l’ordre de service des juges, sur la distribution des affaires et sur les
 conditions auxquelles ses membres peuvent accepter des arbitrages.(64)
@@ -756,10 +740,11 @@ Nul ne peut être juge dans sa propre cause.
 Art. 85
 1 Tout juge est récusable :
 a) s’il est parent ou allié des parties ou de l’une d’elles jusqu’au sixième degré inclusivement;
-b) si le conjoint ou le partenaire enregistré du juge est parent ou allié de l’une des parties ou si le juge est parent ou allié du conjoint ou du partenaire enregistré d’une des parties
-au degré ci-dessus, lorsque le conjoint ou le partenaire enregistré est vivant ou, étant décédé, il en existe des enfants.(142)
-2 En cas de décès ou de divorce du conjoint ou en cas de décès du partenaire enregistré ou de dissolution du partenariat et s’il n’y a pas d’enfant, la récusation ne s’étend que jusqu’au
-second degré inclusivement.(141)
+b) s'il est parent ou allié du conjoint ou partenaire enregistré d'une des parties au degré ci-dessus, lorsque le conjoint ou partenaire enregistré est vivant ou qu'étant décédé il en
+existe des enfants;(145)
+c) si le conjoint ou partenaire enregistré du juge est parent ou allié de l'une des parties. (145)
+2 Si le conjoint ou partenaire enregistré est décédé, divorcé ou que le partenariat enregistré a été dissout, et s'il n'y a pas d'enfants, la récusation ne s'étend que jusqu'au second degré
+inclusivement.(145)
 3 Tout juge et tout magistrat du Ministère public doit se récuser s’il est parent ou allié jusqu’au quatrième degré de l’avocat plaidant.
 Art. 86
 Dans tous les procès où une masse de créanciers est intéressée, les récusations pour cause de parenté ou d’alliance ne s’étendent aux juges, parents ou alliés desdits créanciers, que
@@ -770,8 +755,8 @@ Ne sont pas récusables les parents ou alliés de ceux qui sont en cause en qual
 établissement public ou de charité, à moins que lesdits tuteurs, curateurs, directeurs ou administrateurs n’aient un intérêt personnel.
 Art. 89
 Tout juge est récusable :
-a) si lui, son conjoint ou son partenaire enregistré, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il
-s’agit entre les parties;(141)
+a) si lui, son conjoint ou partenaire enregistré, leurs ascendants ou descendants, ou leurs alliés dans la même ligne, ont un différend sur pareille question que celle dont il s'agit
+entre les parties;(145)
 b) s’ils ont un procès, en leur nom, devant un tribunal où l’une des parties soit juge;
 c) si, dans les cinq ans qui ont précédé la récusation, il y a eu procès pénal entre eux et l’une des parties, son conjoint ou son partenaire enregistré, ses parents ou alliés en ligne
 directe;(141)
@@ -779,7 +764,7 @@ d) si, entre les mêmes personnes, il y a eu procès civil qui n’ait été ter
 pourvu que, s’il a été intenté par la partie, il l’ait été avant l’instance dans laquelle la récusation est proposée.
 Art. 90
 Tout juge est récusable :
-a) si lui, son conjoint ou son partenaire enregistré, ou encore ses enfants mineurs, sont créanciers, débiteurs ou cautions de l’une des parties; (141)
+a) si lui, son conjoint ou partenaire enregistré ou ses enfants mineurs, sont créanciers, débiteurs ou cautions de l'une des parties; (145)
 b) s’il est héritier présomptif ou donataire de l’une des parties, ou si l’une des parties est sa présomptive héritière;
 c) s’il est maître, associé ou commensal de l’une des parties ou s’il existe entre eux un bail à ferme;
 d) s’il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseiller tutélaire ou curatélaire de l’une des parties;
@@ -802,7 +787,6 @@ Les causes de récusation ci-dessus ont lieu, tant au pénal qu’au civil, sans
 Art. 94
 Tout juge qui a connaissance d’une cause de récusation en sa personne est tenu de la déclarer au tribunal qui décide s’il doit s’abstenir.
 Art. 95
-
 En matière civile, sauf lorsqu’il s’agit de question d’état, un juge récusable peut demeurer juge si toutes les parties en cause sont capables de contracter par elles-mêmes et si, avant le
 jugement rendu sur la récusation, elles le requièrent en personne ou par un fondé de pouvoir spécial. Le jugement fait mention expresse de la réquisition des parties.
 Art. 96
@@ -810,6 +794,7 @@ Art. 96
 2 Si les faits n’ont eu lieu que depuis l’instance, les parties doivent proposer la récusation dès qu’elles en ont acquis la connaissance.
 Art. 97
 Dans tous les cas la récusation est non recevable :
+
 a) s’il a été procédé devant le juge, postérieurement à la connaissance acquise par les parties des faits sur lesquels elles fondent la récusation;
 b) si elle n’a pas été proposée avant la prononciation du jugement de la cause.
 Art. 98(49)
@@ -882,7 +867,6 @@ Art. 112 (57)
 collège des juges d'instruction, le Tribunal de la jeunesse, la Justice de paix et Tribunal tutélaire, le Tribunal administratif, le Tribunal cantonal des assurances sociales et la commission
 de surveillance des offices des poursuites et des faillites ont chacun leur greffier.(134)
 2 Les greffiers ont sous leurs ordres et sous leur direction les commis assermentés et les autres employés du greffe.
-
 Art. 113 (111)
 Art. 114
 Avant d’entrer en fonctions, chaque greffier prête devant la commission de gestion le serment suivant : (97)
@@ -890,6 +874,7 @@ Avant d’entrer en fonctions, chaque greffier prête devant la commission de ge
 d’être fidèle à la République et canton de Genève et d’obéir au tribunal auquel je suis attaché;
 de rédiger fidèlement les jugements et les autres actes qui me sont confiés;
 d’expédier promptement et sans préférence à chaque partie les pièces qui devront lui être délivrées;
+
 de conserver soigneusement les registres et les pièces remis à ma garde;
 de ne rien exiger au-delà de ce qui est porté dans le tarif des émoluments de mon office;
 de me conformer scrupuleusement et avec exactitude à tout ce qui est prescrit par la loi et les règlements, relativement à mes fonctions;
@@ -960,7 +945,6 @@ Art. 147 (25) Attributions
 2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie de 10 000 F agréée par le Conseil d’Etat. Cette garantie ne peut être
 retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque.
 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères volontaires ou par autorité de justice.
-
 4 Ils peuvent être appelés à suppléer les huissiers du Parquet ou ceux de l’office des poursuites et de l’office des faillites.
 Art. 148 (25) Obligation de procéder personnellement
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
@@ -969,6 +953,7 @@ Exceptions
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé
 par le département des institutions (131) sur le vu d’un certificat délivré par le procureur général.
+
 Art. 149 (25) Commission de surveillance
 Composition
 
@@ -994,7 +979,6 @@ Art. 149D(77) Manquements aux devoirs professionnels
 blâme.
 2 La suspension pour un an au plus et la destitution peuvent être prononcées, sur le préavis de la commission, par le Conseil d’Etat.
 3 L’amende jusqu’à 20 000 F peut aussi être prononcée par l’autorité qui a infligé une des sanctions prévues aux alinéas 1 et 2; elle peut être cumulée avec une autre sanction.
-4 Les décisions de la commission prononçant uniquement un avertissement ou un blâme sont définitives. (108)
 Art. 149E(77) Décision
 1 Les décisions sont motivées et notifiées par pli recommandé à l’intéressé.
 2 Aucune sanction ne peut être prononcée sans que l’huissier en cause, qui peut se faire assister par un avocat, ait été entendu ou dûment convoqué.
@@ -1040,7 +1024,6 @@ f) n’être l’objet d’aucune inscription au casier judiciaire pour une infr
 4 Le médiateur peut en outre avoir bénéficié de formations spéciales concernant en particulier la médiation touchant des personnes socialement ou psychologiquement fragiles.
 Art. 157 (113) Tableau des médiateurs
 Le Conseil d’Etat tient un tableau des médiateurs faisant, le cas échéant, référence à leur qualification particulière au sens de l’article 156, alinéa 4.
-
 Art. 158 (113) Serment
 Avant d’entrer en fonction, le médiateur pénal prête devant le Conseil d’Etat le serment suivant :
 « Je jure ou je promets solennellement :
@@ -1050,6 +1033,7 @@ de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur
 de veiller à ce que les personnes en litige concluent une entente libre et réfléchie,
 de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée,
 de préserver le caractère secret de la médiation. »
+
 Art. 159 (113) Indépendance et impartialité
 1 Le médiateur pénal exerce ses fonctions en toute indépendance et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à
 une entente qui ne serait pas librement consentie.
@@ -1124,7 +1108,6 @@ Art. 161H(128) Sanctions disciplinaires
 1 En cas de manquement aux dispositions du présent titre ou aux règles de déontologie qui leur sont applicables, les médiateurs peuvent faire l'objet d'une sanction disciplinaire
 prononcée par le Conseil d'Etat sur préavis de la commission.
 2 Selon la gravité du cas, les sanctions applicables sont les suivantes :
-
 a) l'avertissement;
 b) le blâme;
 c) l'amende jusqu'à 10 000 F;
@@ -1134,6 +1117,7 @@ Art. 161I(128) Radiation
 Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lettres d ou e, sont également radiés du tableau les médiateurs et les institutions de médiation qui ne remplissent
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
 Art. 161J(128) Prescription
+
 La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
 Art. 161K(128) Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'exécution du présent titre.
@@ -1149,8 +1133,21 @@ Modification du 25 janvier 2008
 2 La modification du 25 janvier 2008 s'applique exclusivement aux causes dans lesquelles la saisine de la juridiction de jugement intervient postérieurement à son entrée en vigueur.
 Avec l'accord de toutes les parties, la Cour correctionnelle peut toutefois se dessaisir en faveur du Tribunal de police des causes dans lesquelles le Ministère public entend requérir une
 peine privative de liberté ne dépassant pas 3 ans et qui n'ont pas encore été convoquées pour l'instruction définitive.(142)
+Modifications du 18 septembre 2008
+
+3 Les juridictions administratives visées par la modification du 18 septembre 2008 connaissent de tous les recours entrant dans leurs attributions déposés postérieurement à l'entrée en
+vigueur de la modification du 18 septembre 2008. (145)
+4 Les recours interjetés avant l’entrée en vigueur de la modification du 18 septembre 2008 et pendants devant une autre juridiction sont transmis d’office au Tribunal administratif,
+respectivement à la commission cantonale de recours en matière administrative, s’ils entrent dans leur compétence en vertu des dispositions du nouveau droit. (145)
+5 Toutefois, dans l'hypothèse visée à l'alinéa précédent, la juridiction compétente au moment du dépôt du recours reste saisie si toutes les parties en font la demande et que la cause
+est en état d'être jugée.(145)
+6 L'article 12, lettre h, de la loi de procédure fiscale, du 4 octobre 2001, s'applique alors par analogie à la commission cantonale de recours en matière d'impôts et à la commission
+cantonale de recours instituée par le règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958.(145)
+7 La commission cantonale de recours en matière administrative siège dans la composition prévue à l'article 56X, alinéa 1, de la présente loi jusqu'à l'entrée en fonction de ses juges
+assesseurs.(145)
 Art. 163 (139) Clause abrogatoire
-La loi fixant le nombre de certains magistrats du pouvoir judiciaire, du 25 janvier 2002, est abrogée.
+1 La loi fixant le nombre de certains magistrats du pouvoir judiciaire, du 25 janvier 2002, est abrogée.
+2 La loi d'application de la législation fédérale sur l'agriculture, du 11 juin 1999, est abrogée. (145)
 
 RSG
 
@@ -1188,6 +1185,45 @@ n.t. : 73/1 phr. 2, 73/3 phr. 2, 106-107,
 114 phr. 2, 129 phr. 2, 146 phr. 2;
 a. : 7
 Création du RSG
+17. n. : (d. : 47/1-2 >> 47/2-3) 47/1;
+n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
+18. n.t. : 14, 15/1
+19. n.t. : 111
+20. n.t. : 10-11, 18-19, 22
+21. n.t. : 2/1-2, 5/1-2, 38, 47/1, 51/1
+22. n.t. : 14, 15/1
+23. n.t. : 12
+24. n. : (d. : 73/2 >> 73/3) 73/2;
+n.t. : 4, 35;
+a. : 3
+25. n. : 145A, 149A-149B;
+n.t. : 144-145, 146-149, 150
+26. a. : 126
+27. n.t. : 31/3
+28. n.t. : 15/3
+29. n.t. : 2A/1, 14, 15/1, 60C/1, 67, 69
+30. n. : 1/n-o, 141/3
+31. n.t. : 60D/2, 63/1
+32. n. : 1/p, 60A/3, titre XI de la première partie (56A-56C);
+n.t. : 14, 15/1, 29/1, 30/1, 31/2b, 47/1;
+a. : 31/1, 32
+33. a. : 31/6b
+34. a. : 74
+35. n. : 31/6b; a. : 5/4
+36. n.t. : 1/l, titre IV de la première partie (12-13), 31/6a, 60A/2, 112
+37. n. : (d. : 8 >> 7) 8
+38. n. : 31/2d, 56D;
+n.t. : 1/p, 31/2b, titre XI de la première partie, 56A, 56C, 60A/3
+39. n. : subdivision du titre VI de la première partie en chapitres I-III, 37A-37B;
+n.t. : 2A/1, 28, titre VI de la première partie, 29-37, 38, 50, 51/1, 60/d, 60C/1
+40. n.t. : 10/1, 11, 18, 19/2, 22/1, 56C/1
+41. n.t. : 28/d, 36/2
+42. a. : 8
+43. n.t. : 28/1c, 28/3, 37B/2b
+44. n.t. : 2A, 47, 48, 49/1, 73/1 phr. 1, 77,
+98-99, 137-138;
+a. : 5/3, 59, 60C
+45. n.t. : 75 phr. 2
 
 21.02.1942
 27.06.1942
@@ -1222,16 +1258,6 @@ Création du RSG
 23.05.1958
 28.12.1958
 01.04.1959
-
-17. n. : (d. : 47/1-2
-47/2-3) 47/1;
-n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 41, 55
-18. n.t. : 14, 15/1
-19. n.t. : 111
-20. n.t. : 10-11, 18-19, 22
-21. n.t. : 2/1-2, 5/1-2, 38, 47/1, 51/1
-22. n.t. : 14, 15/1
-23. n.t. : 12
 
 18.02.1959
 
@@ -1278,15 +1304,13 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 23.02.1973
 21.09.1973
 21.12.1973
+31.01.1975
 
 21.06.1971
 01.01.1971
 01.04.1973
 01.01.1974
 02.02.1974
-
-31.01.1975
-
 13.03.1975
 
 14.03.1975
@@ -1306,10 +1330,40 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 04.06.1977
 
 23.06.1977
+
+01.01.1977
+
+46. n.t. : 60D/1
+47. n. : 127A;
+n.t. : 17, 34;
+a. : 19/1 (d. : 19/2 >> 19)
+48. n.t. : 33/a 1°;a. : 87
+49. n.t. : 1/p, 14, 33/a 3°, 60A/3, titre XI de la première partie (56A-56D), 98-99
+50. n. : chap. IV du titre VI de la première partie (37C-37J);
+n.t. : 151
+51. n. : titre VA de la deuxième partie, 143A;
+n.t. : 131
+52. n. : (d. : titre XI >> titre XII) titre XI de la première partie;
+n.t. : 51-55, 56, 60D/2, 91/c
+53. n.t. : 43/1 phr. 1
+54. n. : (d. : 35/e >> 35/g) 35/e-f
+55. n. : 33/b 3°
+56. n.t. : 127A
+57. n.t. : 12, 72/2, 82, 112-113, 118, 120-122;
+a. : 115, 117, 123
+58. n. : 60D/3
+59. n. : (d. : 33/a 2°-4° >> 33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80;
+a. : 31/b 4°
+60. n. : (d. : 33/b 3° >> 33/b 4°) 33/b 3°
+61. n.t. : 29/1
+62. n.t. : 60D/2
+63. n.t. : 60D/3
+64. n. : 35A-35C; n.t. : 29-35, 37B, 78/1
+65. n.t. : 35C
+
 23.06.1977
 15.09.1977
 
-01.01.1977
 01.06.1978
 01.07.1978
 
@@ -1331,14 +1385,12 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 
 10.11.1978
 07.12.1979
-
-23.12.1978
-01.07.1980
-
 17.04.1980
 12.03.1981
 12.03.1981
 
+23.12.1978
+01.07.1980
 31.05.1980
 25.04.1981
 25.04.1981
@@ -1350,90 +1402,23 @@ n.t. : première partie, titre I de la première partie, 1/c, 1/e, 1/i, 3/2, 8, 
 01.01.1982
 
 25.06.1981
-
-01.01.1982
-
 18.02.1982
 18.03.1982
 15.10.1982
+11.11.1982
+16.12.1982
 
+01.01.1982
 03.04.1982
 15.05.1982
 01.07.1983
+08.01.1983
+26.02.1983
 
 a. édition mise au net par le Conseil d’Etat sur délégation du Grand Conseil
 (cf. dispositions finales)
 Modifications :
 
-24. n. : (d. : 73/2
-73/3) 73/2;
-n.t. : 4, 35;
-a. : 3
-25. n. : 145A, 149A-149B;
-n.t. : 144-145, 146-149, 150
-26. a. : 126
-27. n.t. : 31/3
-28. n.t. : 15/3
-29. n.t. : 2A/1, 14, 15/1, 60C/1, 67, 69
-30. n. : 1/n-o, 141/3
-31. n.t. : 60D/2, 63/1
-32. n. : 1/p, 60A/3, titre XI de la première partie (56A-56C);
-n.t. : 14, 15/1, 29/1, 30/1, 31/2b, 47/1;
-a. : 31/1, 32
-33. a. : 31/6b
-34. a. : 74
-35. n. : 31/6b; a. : 5/4
-36. n.t. : 1/l, titre IV de la première partie (12-13), 31/6a, 60A/2, 112
-37. n. : (d. : 8
-7) 8
-38. n. : 31/2d, 56D;
-n.t. : 1/p, 31/2b, titre XI de la première partie, 56A, 56C, 60A/3
-39. n. : subdivision du titre VI de la première partie en chapitres I-III, 37A-37B;
-n.t. : 2A/1, 28, titre VI de la première partie, 29-37, 38, 50, 51/1, 60/d, 60C/1
-40. n.t. : 10/1, 11, 18, 19/2, 22/1, 56C/1
-41. n.t. : 28/d, 36/2
-42. a. : 8
-43. n.t. : 28/1c, 28/3, 37B/2b
-44. n.t. : 2A, 47, 48, 49/1, 73/1 phr. 1, 77,
-98-99, 137-138;
-a. : 5/3, 59, 60C
-45. n.t. : 75 phr. 2
-46. n.t. : 60D/1
-47. n. : 127A;
-n.t. : 17, 34;
-a. : 19/1 (d. : 19/2
-19)
-48. n.t. : 33/a 1°;a. : 87
-49. n.t. : 1/p, 14, 33/a 3°, 60A/3, titre XI de la première partie (56A-56D), 98-99
-50. n. : chap. IV du titre VI de la première partie (37C-37J);
-n.t. : 151
-51. n. : titre VA de la deuxième partie, 143A;
-n.t. : 131
-52. n. : (d. : titre XI
-n.t. : 51-55, 56, 60D/2, 91/c
-53. n.t. : 43/1 phr. 1
-
-titre XII) titre XI de la première partie;
-
-54. n. : (d. : 35/e
-35/g) 35/e-f
-55. n. : 33/b 3°
-56. n.t. : 127A
-57. n.t. : 12, 72/2, 82, 112-113, 118, 120-122;
-a. : 115, 117, 123
-58. n. : 60D/3
-59. n. : (d. : 33/a 2°-4°
-a. : 31/b 4°
-60. n. : (d. : 33/b 3°
-61. n.t. : 29/1
-62. n.t. : 60D/2
-63. n.t. : 60D/3
-
-33/a 3°-5°) 33/a 1°-2°; n.t. : 7, 35/a, 56B/2-3, 80;
-33/b 4°) 33/b 3°
-
-64. n. : 35A-35C; n.t. : 29-35, 37B, 78/1
-65. n.t. : 35C
 66. n.t. : 10-11, 18-19, 22, 56C
 67. n.t. : 34/c
 68. n.t. : 34/a
@@ -1441,8 +1426,7 @@ a. : 31/b 4°
 70. n.t. : 29/1, 35B
 71. n.t. : 60/a
 72. n.t. : 63/1, 124; a. : 125-143
-73. n. : (d. : 31/1b 3°-4°
-31/1b 4°-5°) 31/1b3°
+73. n. : (d. : 31/1b 3°-4° >> 31/1b 4°-5°) 31/1b3°
 74. n.t. : 56
 75. n.t. : 37G/1, 37G/7
 76. n.t. : 60D/2d
@@ -1463,8 +1447,7 @@ a. : 15
 88. n.t. : 37G/1, 37G/7
 89. n.t. : 56A-56B, 56D
 90. n. : 38/2
-91. n. : 26/2, 35B/1 phr. 2;
-n.t. : 31/1a, 34/c
+91. n. : 26/2, 35B/1 phr. 2; n.t. : 31/1a, 34/c
 92. n. : 37A/3; n.t. : 36/2a
 93. n. : 2A/3; n.t. : 47/2
 94. n.t. : 38-40, 42, 45-46, 53, 63/1, 66/2, 72/2, 77, 101 phr. 1, 101/a, 105, 149C;
@@ -1474,70 +1457,7 @@ a. : 41
 97. n. : 75A-75D;
 n.t. : 72/1, 72/2 phr. 1, 78/2, 79A/1, 106, 108, 109/1 phr. 1, 109/2, 110, 114 phr. 1, 118, 120
 98. n. : 30/1g, 50A/2; n.t. : 29/1; a. : 50
-99. n. : 98/4, (d. : 99/2-3
-99/3-4) 99/2;
-n.t. : 101
-100. n.t. : dénomination du département (37G/6, 148/3)
-101. n. : 50
-102. n. : 28/1e, 28/4; n.t. : 28/1b, 28/1d,
-28/2-3
-103. n. : 35A/1e;
-n.t. : 1/k, 2/1, 2A/1, titre III, 5, 9/1, 35A/1c, 75B/1, 112/1
-104. n.t. : 11, 60A/1
-105. n.t. : 29/1
-106. n. : 2B, 60C, 75A/2f-h;
-n.t. : 2A, 63-65, 66/1, 73/1 phr. 4,
-73/3 phr. 5, 76
-107. n.t. : 75A/2d, 113
-108. n. : (d. : 56A-56D
-56K-56N) 56A-56G, titre XI A de la première partie, 56H-56J;
-n.t. : titre XI de la première partie, 56, 112/1, 149D/4
-109. n. : (d. : 5/2-3
-5/3-4) 5/2
-110. n.t. : 35B/1, 60D/2d, 75B/1
-111. n.t. : titre III de la deuxième partie, 75A, 75B/1-3, 75C-75D;
-a. : 113
-112. n. : 57A,
-n.t. : 26-27, 56C/c, 57,
-113. n. : titre IX de la deuxième partie, 156-161
-114. n. : 2/4, ( d. : 2A-2B
-2B-2C) 2A, 60E,
-(d. : 60D
-60F) 60D;
-n.t. : 60C
-115. n. : 155A;
-n.t. : 35, titre VIII de la deuxième partie, 155
-(voir PL 8658)
-116. n. : (d. : 56E-56G
-56F-56H) 56E,
-(d. : 56H-56N
-56J-56P) 56I, 102/2, 114 in fine
-117. n. : 1/q, titre XIII de la première partie, 56Q-56S, 60A/4;
-n.t. : 75B/1, 112/1, titre VIII de la deuxième partie, 155;
-a. : 155A
-(voir PL 8621)
-118. n.t. : 73/2
-119. n. : 1/r, titre XIV de la première partie, 56T-56W, 60A/5;
-n.t. : 2B/1, 56B/2e, 60C/1, 75B/1, 112/1;
-a. : 56B/2f-h (d. : 56B/2i
-56B/2f), 56/C
-120. a. : titre III A de la deuxième partie, 111A-111D
-121. n.t. : 60A/3
-122. n.t. : 12/1a
-123. n.t. : 56T/c
-124. n. : titre X de la deuxième partie, 162
-125. n.t. : 56V/2f
-126. n.t. : 56V/2e
-127. n.t. : 56T/c
-128. n. : 9/4, chap. I-III du titre IX de la deuxième partie, 161A-161K;
-n.t. : titre IX de la deuxième partie
-129. n.t. : 56V/2f
-130. n. : 11B
-131. n.t. : rectification selon 7C/1, B 2 05 (37G, 75A, 148)
-132. n.t. : 11A/1
 
-11.11.1982
-16.12.1982
 26.05.1983
 10.11.1983
 15.12.1983
@@ -1546,9 +1466,11 @@ n.t. : titre IX de la deuxième partie
 15.03.1985
 15.03.1985
 10.05.1985
+12.09.1985
+13.09.1985
+05.06.1986
+19.09.1986
 
-08.01.1983
-26.02.1983
 01.01.1984
 01.01.1985
 01.01.1984
@@ -1557,12 +1479,6 @@ n.t. : titre IX de la deuxième partie
 11.05.1985
 01.09.1985
 06.07.1985
-
-12.09.1985
-13.09.1985
-05.06.1986
-19.09.1986
-
 01.01.1986
 21.06.1986
 02.08.1986
@@ -1589,6 +1505,9 @@ n.t. : titre IX de la deuxième partie
 26.04.1990
 21.06.1990
 21.06.1990
+12.10.1990
+03.05.1991
+28.11.1991
 
 21.01.1989
 21.01.1989
@@ -1599,11 +1518,6 @@ n.t. : titre IX de la deuxième partie
 01.07.1990
 18.08.1990
 18.08.1990
-
-12.10.1990
-03.05.1991
-28.11.1991
-
 08.12.1990
 11.04.1992
 25.01.1992
@@ -1617,9 +1531,70 @@ n.t. : titre IX de la deuxième partie
 04.12.1993
 
 07.10.1993
-05.11.1993
 
 01.09.1994
+
+99. n. : 98/4, (d. : 99/2-3 >> 99/3-4) 99/2;
+n.t. : 101
+100. n.t. : dénomination du département (37G/6, 148/3)
+101. n. : 50
+102. n. : 28/1e, 28/4; n.t. : 28/1b, 28/1d,
+28/2-3
+103. n. : 35A/1e;
+n.t. : 1/k, 2/1, 2A/1, titre III, 5, 9/1, 35A/1c, 75B/1, 112/1
+104. n.t. : 11, 60A/1
+105. n.t. : 29/1
+106. n. : 2B, 60C, 75A/2f-h;
+n.t. : 2A, 63-65, 66/1, 73/1 phr. 4,
+73/3 phr. 5, 76
+107. n.t. : 75A/2d, 113
+108. n. : (d. : 56A-56D >> 56K-56N) 56A-56G, titre XI A de la première partie, 56H-56J;
+n.t. : titre XI de la première partie, 56, 112/1, 149D/4
+109. n. : (d. : 5/2-3 >> 5/3-4) 5/2
+110. n.t. : 35B/1, 60D/2d, 75B/1
+111. n.t. : titre III de la deuxième partie, 75A, 75B/1-3, 75C-75D;
+a. : 113
+112. n. : 57A,
+n.t. : 26-27, 56C/c, 57,
+113. n. : titre IX de la deuxième partie, 156-161
+114. n. : 2/4, ( d. : 2A-2B >> 2B-2C) 2A, 60E,
+(d. : 60D >> 60F) 60D;
+n.t. : 60C
+115. n. : 155A;
+n.t. : 35, titre VIII de la deuxième partie, 155
+(voir PL 8658)
+116. n. : (d. : 56E-56G >> 56F-56H) 56E,
+(d. : 56H-56N >> 56J-56P) 56I, 102/2, 114 in fine
+117. n. : 1/q, titre XIII de la première partie, 56Q-56S, 60A/4;
+n.t. : 75B/1, 112/1, titre VIII de la deuxième partie, 155;
+a. : 155A
+(voir PL 8621)
+118. n.t. : 73/2
+119. n. : 1/r, titre XIV de la première partie, 56T-56W, 60A/5;
+n.t. : 2B/1, 56B/2e, 60C/1, 75B/1, 112/1;
+a. : 56B/2f-h (d. : 56B/2i >> 56B/2f), 56/C
+120. a. : titre III A de la deuxième partie, 111A-111D
+121. n.t. : 60A/3
+122. n.t. : 12/1a
+123. n.t. : 56T/c
+124. n. : titre X de la deuxième partie, 162
+125. n.t. : 56V/2f
+126. n.t. : 56V/2e
+127. n.t. : 56T/c
+128. n. : 9/4, chap. I-III du titre IX de la deuxième partie, 161A-161K;
+n.t. : titre IX de la deuxième partie
+129. n.t. : 56V/2f
+130. n. : 11B
+131. n.t. : rectification selon 7C/1, B 2 05 (37G, 75A, 148)
+132. n.t. : 11A/1
+133. n.t. : 35A/1b
+134. n. : 1/s, titre XA, 55A, 55B, 55C, 161E/3;
+n.t. : 14/1, 17/1, 28, 35A/1a, 35C/b-c, 36/2, 37/2-3, 37A, 69, 112/1, 143A/2, 156/1;
+a. : 37B, 161H/3
+135. n.t. : 35C/c, 55B
+
+05.11.1993
+
 15.01.1994
 
 28.04.1994
@@ -1649,12 +1624,10 @@ n.t. : titre IX de la deuxième partie
 01.01.2000
 
 16.12.1999
-
-01.01.2000
-
 25.02.1999
 27.10.2000
 
+01.01.2000
 01.03.2000
 01.01.2001
 
@@ -1712,41 +1685,30 @@ n.t. : titre IX de la deuxième partie
 16.09.2005
 28.02.2006
 07.04.2006
+07.04.2006
+13.10.2006
 
 01.07.2005
 22.11.2005
 28.02.2006
 01.09.2006
-
-133. n.t. : 35A/1b
-134. n. : 1/s, titre XA, 55A, 55B, 55C, 161E/3;
-n.t. : 14/1, 17/1, 28, 35A/1a, 35C/b-c, 36/2, 37/2-3, 37A, 69, 112/1, 143A/2, 156/1;
-a. : 37B, 161H/3
-135. n.t. : 35C/c, 55B
-136. n.t. : 56Q/1, 56R/2;
-a. : 56Q/2 (d. : 56Q/3
-56Q/2)
-137. n.t. : 56V/2c
-138. n.t. : 47/1
-139. n. : 163;
-n.t. : 2/4, 2A/1, 5/1, 14/1, 29/1, 38/1, 47/1, 51/1, titre X de la deuxième partie;
-a. : 2/1, 2/2, 2/3
-140. n.t. : 56V/1a 3°
-141. n.t. : 56V/1b, 85/1b, 85/2, 89/a, 89/c, 90/a, 109/2
-142. n. : 162/2; n.t. : 28/1, 37A/1, 162 (note)
-143. n.t. : 56B/2d
-
-07.04.2006
-13.10.2006
-
 01.09.2006
 01.01.2007
 
 17.11.2006
-01.12.2006
 
 27.01.2007
+
+136. n.t. : 56Q/1, 56R/2;
+a. : 56Q/2 (d. : 56Q/3 >> 56Q/2)
+
+01.12.2006
+
 01.03.2007
+
+137. n.t. : 56V/2c
+138. n.t. : 47/1
+139. n. : 163;
 
 15.06.2007
 12.10.2007
@@ -1756,12 +1718,33 @@ a. : 2/1, 2/2, 2/3
 22.12.2007
 29.01.2008
 
+n.t. : 2/4, 2A/1, 5/1, 14/1, 29/1, 38/1, 47/1, 51/1, titre X de la 2 e partie;
+a. : 2/1, 2/2, 2/3
+140. n.t. : 56V/1a 3°
+141. n.t. : 56V/1b, 85/1b, 85/2, 89/a, 89/c, 90/a, 109/2
+142. n. : 162/2; n.t. : 28/1, 37A/1, 162 (note)
+143. n.t. : 60/d, 75A/4d
+144. n.t. : 56B/2d
+145. n. : 1/t, 56V/2g, titre XV de la 1 re partie, 56X, 56Y, 56Z, 85/1c, 162/3, 162/4, 162/5, 162/6, 162/7, 163/2;
+
 13.12.2007
 24.01.2008
 25.01.2008
+25.01.2008
 25.04.2008
+18.09.2008
 
 01.01.2008
 01.07.2008
 15.05.2008
+01.01.2009
 24.06.2008
+01.01.2009
+
+n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a;
+a. : 56B/4, 149D/4
+146. n.t. : 56D
+
+09.10.2008
+
+13.12.2008
