@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/6"
 title: "Vollzugsverordnung zur Regulierung von Steinbockbeständen"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37881/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7468"
 format: "pdf"
 ---
@@ -185,8 +185,7 @@ Anmeldefrist
 
 Anmeldefrist läuft jeweils am 30. April (Poststempel) des laufenden
 Jahres ab.
-2
-Muss eine zweite Ausschreibung aufgrund von Artikel 17 Absatz 4 erfolgen, legt die Jagd- und Fischereiverwaltung die Bedingungen und die
+2 Muss eine zweite Ausschreibung aufgrund von Artikel 17 Absatz 4 erfolgen, legt die Jagd- und Fischereiverwaltung die Bedingungen und die
 Anmeldefrist fest.
 4
 
@@ -214,7 +213,7 @@ offiziell anzumelden und müssen an der Auslosung erneut teilnehmen.
 Losziehung in der Mittel- oder Altersklasse (7. Lebensjahr oder älter) im
 Folgejahr gesetzt. Falls das Kontingent im Folgejahr nicht ausreicht, wird
 dieses Anrecht mittels Losentscheid um ein weiteres Jahr verschoben.
-5 Der ordentliche Rechtsweg ist ausgeschlossen.
+5 . . . . . . **
 Art. 20 *
 Korrekturabschüsse
 Zusätzliche nach Artikel 13 dieses Reglementes zu vergebende Abschüsse
@@ -230,11 +229,10 @@ Klasse gemäss Artikel 10 Absatz 2 vorzunehmen.
 2
 Die Jagd- und Fischereiverwaltung ist in solchen Fällen gleichzeitig in
 Kenntnis zu setzen.
-Art. 22 *
-Abschussberechtigung
-Mit dem Lösen des glarnerischen Jagdpatentes des entsprechenden Jahres
-wird der Jäger abschussberechtigt.
-7. 5. 2006 – 30/31
+
+** Aufgehoben RR 16. Dezember 2008 per 1. Januar 2009
+
+1. 7. 2009 – 34
 
 5
 
@@ -242,17 +240,21 @@ VI E/211/6
 
 Regulierung Steinbockbestände – VV
 
+Art. 22 *
+Abschussberechtigung
+Mit dem Lösen des glarnerischen Jagdpatentes des entsprechenden Jahres
+wird der Jäger abschussberechtigt.
 Art. 23 *
 Schulung
 1 Grundsätzlich wird eine Schulung von der Jagd- und Fischereiverwaltung
-
 angeboten.
 2 Erstmals berechtigte Steinwildjäger sind verpflichtet, an den von der Jagdund Fischereiverwaltung organisierten Einführungskursen sowie an einer
 geführten Begehung mit einem Wildhüter teilzunehmen.
-3 Das Fernbleiben hat auf jeden Fall den Entzug der Abschussberechtigung
+3
+Das Fernbleiben hat auf jeden Fall den Entzug der Abschussberechtigung
 zur Folge.
-4
-Es wird kein Kursgeld erhoben.
+4 Es wird kein Kursgeld erhoben.
+
 Art. 24 *
 Ergänzende Bestimmungen
 Die geltenden Gesetze, Verordnungen und die kantonalen Jagdvorschriften
@@ -276,11 +278,22 @@ Art. 2 Abs. 2, 3 Abs. 2, 5 Abs. 2, (9 Abs. 1), 10 Abs. 2, (3 [+]) und 4
 (wird zu Abs. [3]), 11, 17 Abs. 3 und (4), (19 Abs. 2), 20, (23 Abs. 2 und
 3 bisher zu Abs. 4 und 5) in Kraft ab 1. April 2001
 RR 25. März 2003 (SBE 8. Bd. Heft 7 S. 390)
-Art. (1), 7, 9 Abs. 1, (15), 19 Abs. 2 und 4 (n), Abs. 4 bisher zu Abs. 5,
+Art. (1), 7, 9 Abs. 1, (15), 19 Abs. 2 und 4 (n), (Abs. 4 bisher zu Abs. 5),
 23 Abs. 2 und 3 (+), Abs. 4 und 5 bisher zu Abs. 3 und 4 in Kraft ab
 1. April 2003
-RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
-Titel, Art. 1, 4 Abs. 2, 6, 10 Abs. 3, 14, 15,17 Abs. 4, 18 Abs. 2, 19 Abs.
-3, 21 Abs. 2, 24, 25 in Kraft ab Landsgemeinde 2006
 
 6
+
+Regulierung Steinbockbestände – VV
+
+VI E/211/6
+
+RR 21. März 2006 (SBE 9. Bd. Heft 7 S. 367)
+Titel, Art. 1, 4 Abs. 2, 6, 10 Abs. 3, 14, 15,17 Abs. 4, 18 Abs. 2, 19 Abs. 3,
+21 Abs. 2, 24, 25 in Kraft ab Landsgemeinde 2006
+RR 16. Dez. 2008 (SBE 11. Bd. Heft 1 S. 67)
+Art. 19 Abs. 5 (+) in Kraft ab 1. Januar 2009
+
+1. 7. 2009 – 34
+
+7
