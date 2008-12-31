@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110628/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2
 3)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 2
@@ -101,8 +101,8 @@ h) jährliche Berichterstattung über die kantonstierärztliche Tätigkeit.
 
 §7
 Kantonschemiker
-Der Kantonschemiker ist Leiter des Amtes für Lebensmittelkontrolle2)
-und verantwortlich für die Untersuchung von Lebensmitteln und Gebrauchsgegenständen gemäss der Bundesgesetzgebung.
+Der Kantonschemiker leitet die Lebensmittelkontrolle und ist in seinem
+Bereich verantwortlich für die Untersuchung von Lebensmitteln und Gebrauchsgegenständen gemäss der Bundesgesetzgebung.2)
 §8
 Lebensmittelinspektor
 Der Lebensmittelinspektor führt die Inspektionen gemäss der Bundesgesetzgebung durch und entnimmt die zur Untersuchung erforderlichen Proben.
@@ -111,15 +111,15 @@ Kantonsapotheker und Kantonszahnarzt
 Der Regierungsrat ist ermächtigt, einen Kantonsapotheker und einen Kantonszahnarzt zu wählen. Er umschreibt ihre Aufgaben.
 § 103)
 
-Fassung gemäss Art. 40 Abs. 5 LMG; SR 817.0
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
+Fassung gemäss Art. 40 Abs. 5 LMG; SR 817.0.
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 959); in Kraft am 1. Jan. 2009.
 3)
 Obsolet; die Funktion eines Desinfektors ist aufgehoben.
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 II. Gemeindliche Gesundheitsbehörden
@@ -195,7 +195,7 @@ Hebammenschule;
 Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 e) an Leiter von Laboratorien zur Durchführung von Analysen im Sinne der
@@ -256,8 +256,7 @@ Die Gesundheitsdirektion kann nach Anhören des Betroffenen und des
 Gesundheitsrates einer Medizinalperson die Bewilligung zur Berufsausübung
 für die ganze oder einen Teil der Berufstätigkeit auf bestimmte oder unbestimmte Zeit entziehen:
 a) wenn die Medizinalperson die Handlungsfähigkeit verloren hat;1)
-b) wenn sie zur Ausübung des Berufes wegen geistiger oder körperlicher
-Gebrechen nicht mehr fähig ist;
+b) wenn sie zur Ausübung des Berufes wegen geistiger oder körperlicher Gebrechen nicht mehr fähig ist;
 c) wenn sie sich grober beruflicher Pflichtverletzungen oder schwerwiegender strafbarer Handlungen schuldig gemacht hat;
 d) wenn sie in schwerwiegender Weise das Gesundheitsgesetz übertreten hat.
 2
@@ -283,7 +282,7 @@ melden.
 Fassung gemäss Änderung vom 30. April 1981 (GS 22, 67).
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 2
@@ -374,7 +373,7 @@ Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2
 Fassung gemäss Änderung vom 26. Juni 2003 (GS 27, 809); in Kraft am 6. Sept. 2003.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 2
@@ -465,7 +464,7 @@ Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229 und GS 27, 225); in Kraf
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 3
@@ -544,7 +543,7 @@ Falle der Erkrankung eine besondere Gefahr für ihre Umgebung oder die
 Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 225); in Kraft am 17. Nov. 2001.
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 § 391)
@@ -626,7 +625,7 @@ Siehe VV vom 14. Nov. 1972 zum BG über den Verkehr mit Giften (Giftgesetz), BGS
 1)
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 XI. Bestattungs- und Friedhofwesen
@@ -711,7 +710,7 @@ Titel: Fassung gemäss Änderung vom 26. Jan. 1989 (GS 23, 275).
 2)
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 821.1
 § 54
