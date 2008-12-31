@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83529/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/83531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf"
 ---
@@ -667,10 +667,11 @@ haftet für den dadurch entstehenden Schaden.
 Aufwendungen für Massnahmen zum Schutze der Gewässer werden durch den
 Verursacher getragen.
 
-§ 46
+§ 46 11
 
 8. Ersatzvornahme
 
+1
 Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie
 durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen
 Zivilgesetzbuch.
@@ -681,9 +682,7 @@ Kosten trägt das säumige Gemeinwesen.
 3
 Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement
 kann das betroffene Gemeinwesen nach den Vorschriften der Verordnung über
-die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben. Dieser
-entscheidet endgültig.
-1
+die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
 
 VII. Straf-, Übergangs- und Schlussbestimmungen
 § 47
@@ -768,10 +767,10 @@ dieser Verordnung widersprechen, vor.
 3. Aufhebung und Änderung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 197311
+zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 197312
 aufgehoben.
 2
-Das Wasserrechtsgesetz12 wird wie folgt geändert:
+Das Wasserrechtsgesetz13 wird wie folgt geändert:
 1
 
 § 9 Abs. 3
@@ -814,12 +813,12 @@ SRSZ 1.2.2009
 712.110
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.13
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
 2
 
 1
-GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h) und vom 19.
-September 2007 (PBG, GS 21-146c).
+GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19.
+September 2007 (PBG, GS 21-146c) und vom 24. Oktober 2007 (VRP, GS 21-148i).
 2
 SR 814.20.
 3
@@ -839,12 +838,14 @@ Abs. 3 in der Fassung vom 19. September 2007.
 10
 Abs. 1 in der Fassung vom 19. September 2007.
 11
-GS 16-347.
+Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 12
-SRSZ 451.100.
+GS 16-347.
 13
+SRSZ 451.100.
+14
 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008
-(Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) in Kraft
-getreten.
+(Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24.
+Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
 
 14
