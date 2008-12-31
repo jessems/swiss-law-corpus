@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Loi fédérale du 17 décembre 2004 sur le principe de la transparence dans l'administration (Loi sur la transparence, LTrans)"
 short: "LTrans"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-355-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur le principe de la transparence dans l’administration
 (Loi sur la transparence, LTrans)
-du 17 décembre 2004 (Etat le 20 juin 2006)
+du 17 décembre 2004 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -53,13 +53,31 @@ c.
 
 aux Services du Parlement.
 
-2 La loi ne s’applique pas à la Banque nationale suisse et à la Commission fédérale
+2 La présente loi ne s’applique pas à la Banque nationale suisse ni à l’Autorité fédé-
 
-des banques.
+rale de surveillance des marchés financiers.4
 3 Le Conseil fédéral peut soustraire au champ d’application de la loi d’autres unités
 
 de l’administration fédérale ainsi que d’autres organismes et personnes extérieurs à
 l’administration fédérale:
+
+RO 2006 2319
+1
+RS 101
+2
+FF 2003 1807
+3
+RS 172.021
+4
+Nouvelle teneur selon le ch. 1 de l'annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+
+1
+
+152.3
+
+Droits fondamentaux
+
 a.
 
 si l’accomplissement des tâches qui leur ont été confiées l’exige;
@@ -71,20 +89,6 @@ si leur soumission à la présente loi portait atteinte à leur capacité de con
 c.
 
 si les tâches qui leur ont été confiées sont d’importance mineure.
-
-RO 2006 2319
-1
-RS 101
-2
-FF 2003 1807
-3
-RS 172.021
-
-1
-
-152.3
-
-Droits fondamentaux
 
 Art. 3
 
@@ -109,7 +113,7 @@ de première instance.
 
 2 L’accès aux documents officiels contenant les données personnelles du demandeur
 
-est régi par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)4.
+est régi par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)5.
 Art. 4
 
 Dispositions spéciales réservées
@@ -146,11 +150,18 @@ qui concerne l’accomplissement d’une tâche publique.
 
 un traitement informatisé simple sur la base d’informations enregistrées satisfaisant
 aux conditions énoncées à l’al. 1, let. b et c.
-3 Ne sont pas considérés comme des documents officiels les documents:
 
-4
+5
 
 2
+
+RS 235.1
+
+Loi sur la transparence
+
+152.3
+
+3 Ne sont pas considérés comme des documents officiels les documents:
 
 a.
 
@@ -164,10 +175,6 @@ c.
 
 qui sont destinés à l’usage personnel.
 
-RS 235.1
-
-Loi sur la transparence
-
 Section 2
 
 Droit d’accès aux documents officiels
@@ -175,8 +182,6 @@ Droit d’accès aux documents officiels
 Art. 6
 
 Principe de la transparence
-
-152.3
 
 1 Toute personne a le droit de consulter des documents officiels et d’obtenir des
 
@@ -191,10 +196,9 @@ Art. 7
 
 Exceptions
 
-1 Le
+1 Le droit d’accès est limité, différé ou refusé, lorsque l’accès à un document offi-
 
-droit d’accès est limité, différé ou refusé, lorsque l’accès à un document
-officiel:
+ciel:
 a.
 
 est susceptible de porter notablement atteinte au processus de la libre formation de l’opinion et de la volonté d’une autorité qui est soumise à la présente
@@ -234,6 +238,13 @@ tiers à une autorité qui en a garanti le secret.
 2 Le droit d’accès est limité, différé ou refusé si l’accès à un document officiel peut
 
 porter atteinte à la sphère privée de tiers, à moins qu’un intérêt public à la transparence ne soit exceptionnellement jugé prépondérant.
+
+3
+
+152.3
+
+Droits fondamentaux
+
 Art. 8
 
 Cas particuliers
@@ -244,14 +255,8 @@ procédure de co-rapport.
 2 L’accès aux documents officiels n’est autorisé qu’après la décision politique ou
 
 administrative dont ils constituent la base.
-
-3
-
-152.3
-
-Droits fondamentaux
-
 3 Le Conseil fédéral peut exceptionnellement déclarer que les documents officiels de
+
 la procédure de consultation des offices restent non accessibles après la prise de
 décision.
 4 L’accès à des documents officiels exprimant une prise de position dans le cadre de
@@ -269,7 +274,7 @@ Protection des données personnelles
 ble rendus anonymes avant qu’ils soient consultés.
 2 Lorsque la demande d’accès porte sur des documents officiels qui ne peuvent pas
 
-être rendus anonymes, l’art. 19 LPD5 est applicable. La procédure d’accès est régie
+être rendus anonymes, l’art. 19 LPD6 est applicable. La procédure d’accès est régie
 par la présente loi.
 
 Section 3
@@ -290,6 +295,10 @@ officiels des représentations suisses à l’étranger et des missions auprès 
 3 La demande doit être formulée de manière suffisamment précise.
 4 Le Conseil fédéral règle les modalités de la procédure:
 
+6
+
+4
+
 a.
 
 il tient compte des besoins particuliers des médias;
@@ -303,7 +312,13 @@ c.
 
 il peut prolonger les délais de traitement des demandes nécessitant un surcroît important de travail.
 
+RS 235.1
+
+Loi sur la transparence
+
 Art. 11
+
+152.3
 
 Droit d’être entendu
 
@@ -314,17 +329,7 @@ personne concernée et l’invite à se prononcer dans un délai de dix jours.
 2 L’autorité informe la personne entendue de sa prise de position sur la demande
 
 d’accès.
-5
-
-4
-
-RS 235.1
-
-Loi sur la transparence
-
 Art. 12
-
-152.3
 
 Prise de position de l’autorité
 
@@ -379,18 +384,6 @@ Recommandation
 Lorsque la médiation n’aboutit pas, le Préposé fédéral à la protection des données et
 à la transparence établit une recommandation écrite à l’attention des participants à la
 procédure dans les 30 jours qui suivent la réception de la demande en médiation.
-Art. 15
-
-Décision
-
-1 Le demandeur ou la personne qui a été entendue peut demander dans les dix jours
-
-qui suivent la réception de la recommandation que l’autorité rende une décision
-selon l’art. 5 PA6.
-
-6
-
-RS 172.021
 
 5
 
@@ -398,6 +391,14 @@ RS 172.021
 
 Droits fondamentaux
 
+Art. 15
+
+Décision
+
+1 Le demandeur ou la personne qui a été entendue peut demander dans les dix jours
+
+qui suivent la réception de la recommandation que l’autorité rende une décision
+selon l’art. 5 PA7.
 2 Au surplus, l’autorité rend une décision si, en dérogation à la recommandation:
 
 a.
@@ -412,7 +413,7 @@ données personnelles.
 3 Une décision est rendue dans un délai de 20 jours à compter de la date de réception
 
 de la recommandation ou de la requête en décision au sens de l’al. 1.
-Art. 167
+Art. 168
 
 Recours
 
@@ -450,6 +451,19 @@ des frais effectifs. Les dispositions spéciales prévues dans d’autres lois s
 
 mation, peut, dans tous les cas, être subordonnée au paiement d’un émolument.
 
+7
+8
+
+6
+
+RS 172.021
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+Loi sur la transparence
+
+152.3
+
 Section 4
 Préposé fédéral à la protection des données et à la transparence
 Art. 18
@@ -457,23 +471,10 @@ Art. 18
 Tâches et compétences
 
 En vertu de la présente loi, le Préposé fédéral à la protection des données et à la
-transparence (préposé) selon l’art. 26 LPD8 a en particulier les tâches et compétences suivantes:
+transparence (préposé) selon l’art. 26 LPD9 a en particulier les tâches et compétences suivantes:
 a.
 
-7
-8
-
-6
-
 conduire la procédure de médiation (art. 13) et formuler une recommandation (art. 14) lorsque la médiation n’aboutit pas;
-
-Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 235.1
-
-Loi sur la transparence
-
-152.3
 
 b.
 
@@ -519,6 +520,9 @@ Art. 21
 Exécution
 
 Le Conseil fédéral peut notamment édicter des dispositions concernant:
+
+9
+
 a.
 
 la gestion des documents officiels;
@@ -530,8 +534,14 @@ l’information sur les documents officiels;
 c.
 
 la publication de documents officiels.
+RS 235.1
 
+7
+
+152.3
 Art. 22
+
+Droits fondamentaux
 
 Modification du droit en vigueur
 
@@ -542,31 +552,24 @@ Disposition transitoire
 
 La présente loi s’applique aux documents officiels qui ont été produits ou reçus par
 l’autorité après son entrée en vigueur.
-
-7
-
-152.3
 Art. 24
-
-Droits fondamentaux
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 20069
+Date de l’entrée en vigueur: 1er juillet 200610
 
-9
+10
 
 8
 
 ACF du 24 mai 2006 (RO 2006 2326)
 
-152.3
-
 Loi sur la transparence
 
+152.3
 Annexe
 (art. 22)
 
@@ -574,35 +577,41 @@ Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
 1. Loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure10
+au maintien de la sûreté intérieure11
 Remplacement de dénominations:
 A l’art. 18, al. 1 à 4, la dénomination «Préposé fédéral à la protection des données»
 est remplacée par «Préposé fédéral à la protection des données et à la transparence».
 A l’art. 18, al. 2, la dénomination «Commission fédérale de la protection des données» est remplacée par «Commission fédérale de la protection des données et de la
 transparence».
 
-2. Organisation judiciaire du 16 décembre 194311
+2. Organisation judiciaire du 16 décembre 194312
 Art. 17a
-...
+…
 
-3. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral12
+3. Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral13
 Art. 25a
-...
+…
 
-4. Loi fédérale du 19 juin 1992 sur la protection des données13
-Remplacement de dénominations:
-Aux art. 6, al. 2, 11, al. 1, et dans le titre précédant l’art. 26, la dénomination «Préposé fédéral à la protection des données» est remplacée par «Préposé fédéral à la
-protection des données et à la transparence».
-
-10
 11
 12
+
 13
 
 RS 120. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 173.110. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
+ch. III. RO 2006 1205 art. 131 al. 1].
 RS 173.71. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 9
 
@@ -610,6 +619,10 @@ RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 
 Droits fondamentaux
 
+4. Loi fédérale du 19 juin 1992 sur la protection des données14
+Remplacement de dénominations:
+Aux art. 6, al. 2, 11, al. 1, et dans le titre précédant l’art. 26, la dénomination «Préposé fédéral à la protection des données» est remplacée par «Préposé fédéral à la
+protection des données et à la transparence».
 A l’art. 26, al. 1, la dénomination «Préposé fédéral à la protection des données» est
 remplacée par «Préposé fédéral à la protection des données et à la transparence
 (préposé)».
@@ -617,16 +630,16 @@ A l’art. 25, al. 5, 29, al. 4, 30, al. 2, 32, al. 3, dans le titre précédant
 l’art. 33, al. 1, la dénomination «Commission fédérale de la protection des données»
 est remplacée par «Commission fédérale de la protection des données et de la transparence».
 Art. 19, al. 1bis et 3bis
-...
+…
 Art. 20, al. 3
-...
+…
 Art. 25bis
-...
+…
 Art. 31, al. 1, let. e
-...
+…
 
 5. Loi fédérale du 7 octobre 1994 sur les Offices centraux de police
-criminelle de la Confédération14
+criminelle de la Confédération15
 Remplacement de dénominations:
 A l’art. 14, al. 2 et 3, la dénomination «préposé fédéral à la protection des données»
 est remplacée par «Préposé fédéral à la protection des données et à la transparence».
@@ -634,7 +647,9 @@ A l’art. 14, al. 3, la dénomination «Commission fédérale de la protection 
 transparence».
 
 14
+15
 
 10
 
+RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 360. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
