@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene beim Schlachten (VHyS)"
 short: "VHyS"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20070701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EVD
 817.190.1
 
 (VHyS)
-vom 23. November 2005 (Stand am 1. Juli 2007)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 4 Absatz 4, 6 Absatz 5, 17 Absatz 5, 27 Absatz 4,
@@ -128,9 +128,9 @@ Die Bezeichnung gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-,
 Eingefügt durch Ziff. I der V des EVD vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4811).
 
-817.190.1
-
 Hygiene beim Schlachten
+
+817.190.1
 
 2 Die amtliche Tierärztin oder der amtlicher Tierarzt kann:
 
@@ -153,8 +153,9 @@ Kennzeichnung des Fleisches
 a.
 
 mit einem Genusstauglichkeitskennzeichen:
-1. bei Fleisch von Tieren der Pferdegattung und bei Tieren der Rindergattung, ausgenommen bei Kälbern, mit je einem Stempelabdruck auf die
-Viertel oder Sechstel,
+1.7 bei Fleisch von Tieren der Pferde- und Rindergattung mit je einem
+Stempelabdruck auf die Viertel oder Sechstel; ausgenommen davon ist
+Fleisch von Tieren der Rindergattung, die jünger sind als 6 Wochen,
 2. bei anderem Schlachtvieh mit einem Stempelabdruck auf jede Hälfte; bei
 ganzen Lämmern, Zicklein und Ferkeln genügt ein Stempelabdruck,
 3. bei Wild, ausgenommen bei Hasen und Federwild, mit einem Stempelabdruck;
@@ -162,15 +163,14 @@ ganzen Lämmern, Zicklein und Ferkeln genügt ein Stempelabdruck,
 b.
 
 bei Fleisch von Hausgeflügel, Hauskaninchen, Laufvögeln, Hasen und
-Federwild mit einer Bescheinigung über die Genusstauglichkeit nach Anhang
-8.
+Federwild mit einer Bescheinigung über die Genusstauglichkeit nach
+Anhang 8.
 
 2 Das
 
 Genusstauglichkeitskennzeichen kann auch angebracht werden, bevor die
 Ergebnisse von Untersuchungen vorliegen, wenn die amtliche Tierärztin oder der
-amtliche Tierarzt sicherstellt, dass das Fleisch des betreffenden Tiers nur bei
-zufriedenstellendem Resultat in Verkehr gebracht wird.
+amtliche Tierarzt sicherstellt, dass das Fleisch des betreffenden Tiers nur bei zufriedenstellendem Resultat in Verkehr gebracht wird.
 
 3 Das Genusstauglichkeitskennzeichen kann als Farb- oder Brandstempel angebracht
 
@@ -178,7 +178,7 @@ werden. Form und Schriftinhalt richten sich nach Anhang 9.
 4 Für die Genusstauglichkeitskennzeichnung sowie für alle nicht amtlichen Kenn-
 
 zeichnungen dürfen nur Farben verwendet werden, die nicht auslöschbar, gut sichtbar
-und nach der Zusatzstoffverordnung vom 23. November 20057 zugelassen sind.
+und nach der Zusatzstoffverordnung vom 23. November 20058 zugelassen sind.
 
 5. Abschnitt: Organisatorische und technische Bestimmungen
 Art. 9
@@ -192,6 +192,18 @@ Geschwindigkeit so regulieren, dass je Schlachttierkörper und dazugehörende Te
 mindestens folgende Zeitspanne für die Fleischuntersuchung zur Verfügung steht:
 
 7
+8
+
+Fassung gemäss Ziff. I der V des EVD vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5173).
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute die V vom 22. Juni 2007
+(SR 817.022.31).
+
+3
+
+817.190.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 a.
 
@@ -203,15 +215,6 @@ für Tiere der Rindergattung, die jünger sind als sechs
 Wochen:
 
 2 Minuten;
-
-[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute die V vom 22. Juni 2007
-(SR 817.022.31).
-
-3
-
-817.190.1
-
-Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -225,8 +228,6 @@ für Tiere der Schweinegattung (ohne Probenahme auf
 Trichinellen):
 
 1 Minute;
-
-e.
 
 für Tiere der Pferdegattung (ohne Probenahme auf
 Trichinellen):
@@ -256,6 +257,8 @@ i.
 für Hausgeflügel und Hauskaninchen:
 
 2,5 Sekunden.
+
+e.
 
 2 Die Zeitspannen nach Absatz 1 gelten für die Untersuchung von Schlachttierkörpern
 
@@ -301,14 +304,18 @@ mehreren zu werten, die nach Anhang 7 beim Entscheid über die Verwendbarkeit de
 Schlachttierkörpers berücksichtigt werden müssen. Ein günstiges Ergebnis der
 mikrobiologischen Untersuchung allein erlaubt noch nicht, ohne weiteres einen
 Schlachttierkörper als genusstauglich zu bezeichnen.
+
+4
+
+Hygiene beim Schlachten
+
 Art. 11
+
+817.190.1
 
 Formulare
 
 Die folgenden Formulare sind zu verwenden:
-
-4
-
 a.
 
 amtlicher Probenerhebungsrapport nach Anhang 10;
@@ -321,10 +328,6 @@ Anhang 11;
 c.
 
 Inspektionsbericht nach Anhang 12;
-
-Hygiene beim Schlachten
-
-817.190.1
 
 d.
 
@@ -345,20 +348,20 @@ Art. 12
 bis zum 31. Dezember 2006 auf 6 Monate festgelegt.
 2 Bis zum 31. Dezember 2006 können anstelle des Genusstauglichkeitskennzeichens
 
-(Anhang 9) die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 19958 verwendet werden.
+(Anhang 9) die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 19959 verwendet werden.
 Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Fleischuntersuchungsverordnung vom 3. März 19959 wird aufgehoben.
+Die Fleischuntersuchungsverordnung vom 3. März 199510 wird aufgehoben.
 Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-8
 9
+10
 
 [AS 1995 1703]
 [AS 1995 1703]
@@ -600,7 +603,7 @@ ein besonderer Raum für grosse Mengen oder zur Zwischenlagerung.
 
 Schutz vor unbefugtem Zugriff verschlossen werden können. Diese müssen gekühlt
 sein, wenn sie nicht täglich abgeführt werden. Die Kennzeichnung richtet sich nach
-Anhang 1 Ziffer 12 der Verordnung vom 23. Juni 200410 über die Entsorgung von
+Anhang 1 Ziffer 12 der Verordnung vom 23. Juni 200411 über die Entsorgung von
 tierischen Nebenprodukten.
 5 Für die Zwischenlagerung von Stoffwechselprodukten (Mist, Pansen-, Magen- und
 
@@ -633,7 +636,7 @@ Ausstattung des Areals
 werden können, dass unbefugte Personen keinen Zutritt zum Areal der Schlachtanlage
 haben.
 
-10
+11
 
 SR 916.441.22
 
@@ -1028,10 +1031,10 @@ Einrichtung zur Verfügung stehen.
 Hygiene beim Schlachten
 
 817.190.1
-Anhang 211
+Anhang 212
 (Art. 2)
 
-11
+12
 
 Aufgehoben durch Ziff. II 3 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 2007
 (AS 2007 2711).
@@ -1042,7 +1045,7 @@ Aufgehoben durch Ziff. II 3 der V vom 16. Mai 2007, mit Wirkung seit 1. Juli 200
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 3
+Anhang 313
 (Art. 3)
 
 Hygienemassnahmen in Schlachtanlagen
@@ -1095,7 +1098,12 @@ mit dem Boden in Berührung kommen.
 werden.
 5 Messer müssen in einem besonderen Bereich geschliffen werden.
 
+13
+
 16
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5173).
 
 Hygiene beim Schlachten
 
@@ -1150,7 +1158,7 @@ Schlachten
 
 Beim Schlachten müssen jene Teile vom Schlachttierkörper abgetrennt werden, die:
 
-12
+14
 
 a.
 
@@ -1162,7 +1170,7 @@ für die Fleischuntersuchung gesondert präsentiert werden müssen;
 
 c.
 
-allenfalls nach der Schlachtgewichtsverordnung vom 3. März 199512 abzutrennen sind.
+allenfalls nach der Schlachtgewichtsverordnung vom 3. März 199514 abzutrennen sind.
 
 SR 817.190.4
 
@@ -1178,11 +1186,10 @@ Hygienemassnahmen
 
 1 Die Tiere müssen entblutet werden. Die Luft- und die Speiseröhre dürfen beim
 
-Entbluten nicht verletzt werden.
+Entbluten nicht verletzt werden, ausser bei ungeschorenen Schafen.
 2 Die Schlachttierkörper, ausgenommen von Schweinen, sind zu enthäuten. Werden
 
-Schweine nicht enthäutet, müssen sie entborstet werden. Für gastronomische
-Spezialitäten kann die amtliche Tierärztin oder der amtliche Tierarzt im Einzelfall
+Schweine nicht enthäutet, müssen sie entborstet werden. Für gastronomische Spezialitäten kann die amtliche Tierärztin oder der amtliche Tierarzt im Einzelfall
 Abweichungen erlauben.
 3 Beim Enthäuten darf kein Kontakt des Fleisches erfolgen mit:
 
@@ -1419,7 +1426,7 @@ Bestimmungen von Ziffer 3.3.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 413
+Anhang 415
 (Art. 4)
 
 Schlachttieruntersuchung
@@ -1478,7 +1485,7 @@ Tiere beziehen, können berücksichtigt werden.
 ergibt der Augenschein und die Kontrolle der Gesundheitsbescheinigung (Anhang 13)
 keine besonderen Anhaltspunkte, ist keine weitere Untersuchung nötig.
 
-13
+15
 
 22
 
@@ -1544,7 +1551,7 @@ Diese Vorschrift gilt auch für das Schlachten von Pferden ausserhalb von Schlac
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 514
+Anhang 516
 (Art. 5 Abs. 1)
 
 Vorbereitung des Schlachttierkörpers zur Fleischuntersuchung
@@ -1573,7 +1580,8 @@ die Nieren: gelöst aus der Bindegewebekapsel und dem Nierenfett;
 die Vormägen und der Magen mit dem Gekröse;
 der Darm mit dem Gekröse sowie der After;
 das Euter: im Bereich der Zisternen nicht enthäutet;
-die weiblichen Geschlechtsorgane.
+die weiblichen Geschlechtsorgane;
+die Füsse, sofern sie als Lebensmittel vorgesehen sind.
 
 1.1.2
 
@@ -1587,6 +1595,7 @@ die weiblichen Geschlechtsorgane.
 1.1.10
 1.1.11
 1.1.12
+1.1.13
 1.2
 1.2.1
 1.2.2
@@ -1599,18 +1608,18 @@ die weiblichen Geschlechtsorgane.
 1.2.9
 1.2.10
 
-14
+16
 
 24
 
 Die folgenden Teile des Schlachttierkörpers dürfen vor
 der Fleischuntersuchung entfernt werden:
 das Blut;
-die Augen bei Tieren jünger als sechs Monate, die Lider, die äusseren
+die Augen (nur bei Tieren bis zu zwölf Monaten), die Lider, die äusseren
 Gehörgänge;
 die Haut;
 die Hörner;
-die Füsse;
+die Füsse, sofern sie nicht als Lebensmittel vorgesehen sind;
 das Rückenmark und die harte Rückenmarkshaut (Dura mater);
 die Milken;
 die Gallenblase;
@@ -1619,7 +1628,8 @@ die männlichen Geschlechtsorgane.
 
 Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im
-öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (SR 916.402).
+öffentlichen Veterinärdienst (SR 916.402) und Ziff. II Abs. 1 der V des EVD vom
+29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5173).
 
 Hygiene beim Schlachten
 
@@ -1639,8 +1649,7 @@ Nieren und Nierenfett, die Gliedmassen über den Schienbeinen
 der Kopf: enthäutet oder nicht enthäutet;
 der Schwanz: mit den ansetzenden Muskeln;
 die Füsse, sofern sie als Lebensmittel vorgesehen sind;
-die Luftröhre und die Speiseröhre, die Lunge (nicht aufgeblasen),
-das nicht eröffnete Herz und das Zwerchfell;
+die Luftröhre und die Speiseröhre, die Lunge, der nicht eröffnete Herzbeutel (Perikard) und das Zwerchfell;
 die Milken;
 die Leber;
 die Milz;
@@ -1764,8 +1773,7 @@ die Gliedmassen über den Schienbeinen (os metacarpale und
 os metatarsale) abgetrennt;
 der Kopf: abgetrennt oder am Schlachttierkörper, ohne Augen, Lider,
 äussere Gehörgänge;
-die Luftröhre und die Speiseröhre, die Lunge, das nicht eröffnete Herz und
-das Zwerchfell;
+die Luftröhre und die Speiseröhre, die Lunge, der nicht eröffnete Herzbeutel (Perikard) und das Zwerchfell;
 die Leber;
 die Milz;
 die Nieren: gelöst aus der Bindegewebekapsel und das Nierenfett;
@@ -1832,8 +1840,8 @@ der Kopf: enthäutet, die Zunge so weit gelöst, dass die Maul- und
 Rachenschleimhaut besichtigt werden kann; gegebenenfalls in der
 Medianebene längsgespalten zur Untersuchung auf Rotz;
 der Schwanz mit den ansetzenden Muskeln;
-die Luftröhre gespalten, die Speiseröhre, die Lunge, das nicht eröffnete
-Herz und das Zwerchfell;
+die Luftröhre gespalten, die Speiseröhre, die Lunge, der nicht eröffnete
+Herzbeutel (Perikard) und das Zwerchfell;
 die Leber;
 die Milz;
 die Nieren; gelöst aus der Bindegewebekapsel und dem Nierenfett;
@@ -1940,7 +1948,7 @@ und die Fleischkontrolle durchgeführt worden ist.
 
 Hygiene beim Schlachten
 
-Anhang 615
+Anhang 617
 (Art. 6 Abs. 1)
 
 Untersuchungsvorschrift für die Fleischuntersuchung
@@ -1972,11 +1980,9 @@ lymphatischer Rachenring, Mandeln
 
 1.2
 
-Lunge
+17
 
-Lungenwurzellymphknoten
-(Lnn. bifurcationis, Lnn. eparteriales)
-15
+Lunge
 
 besichtigen, zwei grossflächige
 Schnitte parallel zum Unterkiefer
@@ -1990,20 +1996,20 @@ zu einem Schlachtgewicht von
 zum Brühen und Enthaaren
 bestimmt ist, ist er sorgfältig zu
 besichtigen. Auf die weiteren
-Untersuchungen kann verzichtet werden, wenn bei der
-Untersuchung des Schlachttierkörpers und der übrigen
-Teile keine krankhaften Veränderungen und keine Zystizerken festgestellt worden sind.
+Untersuchungen kann verzichtet werden, wenn bei der Untersuchung des Schlachttierkörpers und der übrigen Teile
+keine krankhaften Veränderungen und keine Zystizerken
+festgestellt worden sind.
 besichtigen, durchtasten, falls
 Lunge zur Verwendung als
 Lebensmittel vorgesehen ist:
 Längsschnitt durch Hauptluftröhrenäste, Querschnitt im
 hinteren Drittel der Lunge
 durch Hauptluftröhrenäste;
-besichtigen, anschneiden
 
 Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006 (AS 2006 4811) und Anhang 2
 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiter- und Fortbildung der Personen im
-öffentlichen Veterinärdienst, in Kraft seit 1. April 2007 (SR 916.402).
+öffentlichen Veterinärdienst (SR 916.402) und Ziff. II Abs. 1 der V des EVD vom
+29. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5173).
 
 29
 
@@ -2015,6 +2021,8 @@ Körperteil
 
 Tätigkeit
 
+Lungenwurzellymphknoten
+(Lnn. bifurcationis, Lnn. eparteriales)
 Mittelfell-Lymphknoten
 (Lnn. mediastinales)
 Luftröhre (Trachea)
@@ -2041,10 +2049,9 @@ Leber
 1.10
 1.11
 
-1.12
-
 30
 
+besichtigen, anschneiden
 besichtigen, falls Lunge zur
 Verwendung als Lebensmittel
 vorgesehen ist: Längsschnitt
@@ -2069,10 +2076,10 @@ Magen und Darm
 besichtigen
 Gekröse (Mesenterium)
 besichtigen
-Lymphknoten der Magengegend und
 besichtigen, durchtasten und
-Gekröselymphknoten (Lnn. gastrici,
+Lymphknoten der Magengegend und
 erforderlichenfalls anschneiden
+Gekröselymphknoten (Lnn. gastrici,
 Lnn. mesenterici craniales et caudales)
 Milz
 besichtigen
@@ -2096,8 +2103,6 @@ falls das Euter zur Verwendung
 (Lnn. supramammarii) bei Kühen:
 als Lebensmittel vorgesehen ist:
 besichtigen, anschneiden
-Muskelfleisch, Fett- und Bindegewebe
-besichtigen
 
 817.190.1
 
@@ -2107,6 +2112,12 @@ Körperteil
 
 Tätigkeit
 
+1.12
+
+Muskelfleisch, Fett- und Bindegewebe
+
+besichtigen
+
 1.13
 
 Knochen, Gelenke, Sehnenscheiden
@@ -2114,6 +2125,20 @@ Spaltfläche der Wirbelsäule
 
 besichtigen
 besichtigen
+
+1.14
+
+Spaltfläche der Wirbelsäule
+
+besichtigen
+
+1.15
+
+Füsse
+
+falls die Füsse zur Verwendung
+als Lebensmittel vorgesehen
+sind: besichtigen
 
 2
 
@@ -2137,20 +2162,7 @@ Lungenwurzellymphknoten
 Mittelfell-Lymphknoten
 (Lnn. mediastinales)
 Luftröhre (Trachea)
-
-2.3
-
 Speiseröhre (Oesophagus)
-Herzbeutel (Pericard)
-Herz und Blut
-
-2.4
-2.5
-
-Zwerchfell (Diaphragma)
-Leber
-Lymphknoten an der Leberpforte
-(Lnn. portales)
 
 besichtigen
 besichtigen
@@ -2180,14 +2192,7 @@ besichtigen, falls Lunge zur
 Verwendung als Lebensmittel
 vorgesehen ist: Längsschnitt
 besichtigen
-eröffnen, besichtigen
-besichtigen, am Herz Längsschnitte anlegen,
-beide Kammern öffnen
-besichtigen
-besichtigen, durchtasten,
-erforderlichenfalls anschneiden
-besichtigen, erforderlichenfalls
-anschneiden
+
 31
 
 817.190.1
@@ -2198,6 +2203,25 @@ Körperteil
 
 Tätigkeit
 
+2.3
+
+Herzbeutel (Pericard)
+Herz und Blut
+
+2.4
+2.5
+
+Zwerchfell (Diaphragma)
+Leber
+
+eröffnen, besichtigen
+besichtigen, am Herz Längsschnitte anlegen,
+beide Kammern öffnen
+besichtigen
+besichtigen, durchtasten,
+erforderlichenfalls anschneiden
+besichtigen, erforderlichenfalls
+anschneiden
 besichtigen
 besichtigen
 besichtigen, durchtasten und
@@ -2205,6 +2229,8 @@ erforderlichenfalls anschneiden
 
 2.7
 
+Lymphknoten an der Leberpforte
+(Lnn. portales)
 Magen und Darm
 Gekröse (Mesenterium)
 Lymphknoten der Magengegend und
@@ -2250,6 +2276,10 @@ Tarsalgelenke
 
 Spaltfläche der Wirbelsäule
 
+2.15
+
+Füsse
+
 3
 
 Tiere der Schaf- und Ziegengattung, Zucht-Schalenwild,
@@ -2262,30 +2292,18 @@ Kopf
 3.2
 
 Lunge
-
-3.3
-
 Lungenwurzellymphknoten
 (Lnn. bifurcationis, Lnn. eparteriales)
-Luftröhre (Trachea)
-Speiseröhre (Oesophagus)
-Herzbeutel (Pericard)
-Herz und Blut
 
-3.4
-3.5
-
-Zwerchfell (Diaphragma)
-Leber
-
-Lymphknoten an der Leberpforte
-(Lnn. portales)
 32
 
 besichtigen
 besichtigen, im Verdachtsfall
 anschneiden
 besichtigen
+falls die Füsse zur Verwendung
+als Lebensmittel vorgesehen
+sind: besichtigen
 
 besichtigen (ausser wenn der
 Kopf – einschliesslich Zunge
@@ -2293,6 +2311,21 @@ und Gehirn – von der Verwendung als Lebensmittel ausgeschlossen wird)
 besichtigen, durchtasten,
 anschneiden
 besichtigen
+
+817.190.1
+
+Hygiene beim Schlachten
+
+3.3
+
+Körperteil
+
+Tätigkeit
+
+Luftröhre (Trachea)
+Speiseröhre (Oesophagus)
+Herzbeutel (Pericard)
+
 besichtigen
 besichtigen
 besichtigen, im Zweifelsfall
@@ -2304,11 +2337,9 @@ principalis) zur Untersuchung
 der Gallengänge
 besichtigen, durchtasten
 
-817.190.1
-
-Hygiene beim Schlachten
-
-Körperteil
+Herz und Blut
+3.4
+3.5
 
 3.6
 
@@ -2321,6 +2352,11 @@ Körperteil
 3.13
 3.14
 
+Zwerchfell (Diaphragma)
+Leber
+
+Lymphknoten an der Leberpforte
+(Lnn. portales)
 Magen und Darm
 besichtigen
 Gekröse (Mesenterium)
@@ -2367,11 +2403,41 @@ Lunge
 
 4.2
 
+besichtigen
+besichtigen
+anschneiden, besichtigen
+besichtigen, durchtasten, falls
+Lunge zur Verwendung als
+Lebensmittel vorgesehen ist:
+Längsschnitt durch Hauptluftröhrenäste, Querschnitt im
+hinteren Drittel der Lunge
+durch Hauptluftröhrenäste
+
+33
+
+817.190.1
+
 4.3
 
 4.4
 4.5
 4.6
+
+4.7
+4.8
+4.9
+4.10
+4.11
+
+4.12
+4.13
+4.14
+4.15
+4.16
+
+Lebensmittel und Gebrauchsgegenstände
+
+Körperteil
 
 Tätigkeit
 
@@ -2383,21 +2449,7 @@ Luftröhre (Trachea)
 Speiseröhre (Oesophagus)
 Herzbeutel (Pericard)
 Herz und Blut
-Zwerchfell (Diaphragma)
-Leber
-Lymphknoten an der Leberpforte und
-der Bauchspeicheldrüse (Lnn. portales)
-Magen und Darm
 
-besichtigen
-besichtigen
-anschneiden, besichtigen
-besichtigen, durchtasten, falls
-Lunge zur Verwendung als
-Lebensmittel vorgesehen ist:
-Längsschnitt durch Hauptluftröhrenäste, Querschnitt im
-hinteren Drittel der Lunge
-durch Hauptluftröhrenäste
 besichtigen, durchtasten
 besichtigen, durchtasten
 besichtigen
@@ -2408,19 +2460,13 @@ Kammern öffnen
 besichtigen
 besichtigen, durchtasten
 besichtigen, durchtasten
+
+Zwerchfell (Diaphragma)
+Leber
+Lymphknoten an der Leberpforte und
+der Bauchspeicheldrüse (Lnn. portales)
+Magen und Darm
 besichtigen
-33
-
-817.190.1
-
-Lebensmittel und Gebrauchsgegenstände
-
-Körperteil
-
-Tätigkeit
-
-4.16
-
 Gekröse (Mesenterium)
 besichtigen
 Lymphknoten der Magengegend und
@@ -2471,6 +2517,36 @@ ggf. nach Ablösen der NasenNebenhöhlen
 scheidewand besichtigen
 Zunge
 Lösen, besichtigen, durchtasten
+
+34
+
+817.190.1
+
+Hygiene beim Schlachten
+
+Körperteil
+
+5.2
+
+5.3
+
+5.4
+5.5
+5.6
+
+5.7
+5.8
+5.9
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
+
+Tätigkeit
+
 Unterkiefer-, Schlundkopf- Ohrspeichel- besichtigen, durchtasten
 drüsenlymphknoten (Lnn. mandibulares,
 retropharyngeales et parotidei)
@@ -2490,49 +2566,18 @@ Luftröhre (Trachea)
 besichtigen
 Speiseröhre (Oesophagus)
 besichtigen
-
-4.7
-4.8
-4.9
-4.10
-4.11
-
-4.12
-4.13
-4.14
-4.15
-
-5.2
-
-34
-
-817.190.1
-
-Hygiene beim Schlachten
-
-Körperteil
-
-Tätigkeit
-
-5.3
-
 Herzbeutel (Pericard)
-Herz und Blut
-
-5.4
-5.5
-
 eröffnen, besichtigen
+Herz und Blut
 besichtigen, am Herz
 Längsschnitte anlegen,
 beide Kammern öffnen
-besichtigen
-besichtigen, durchtasten
-besichtigen
-
 Zwerchfell (Diaphragma)
+besichtigen
 Leber
+besichtigen, durchtasten
 Lymphknoten an der Leberpforte und
+besichtigen
 der Bauchspeicheldrüse (Lnn. portales)
 Magen und Darm
 besichtigen
@@ -2571,26 +2616,24 @@ zusätzlich zur Untersuchung auf
 Melanose oder Melanomata:
 Nieren (müssen freigelegt werden)
 Schnitt durch gesamte Nieren
+35
+
+817.190.1
+
+Lebensmittel und Gebrauchsgegenstände
+
+Körperteil
+
+Tätigkeit
+
 Muskeln der Schulter
+
 besichtigen, unter Schulterblattknorpel nach Abheben der
 Muskelbänder einer Schulter
-Lymphknoten der Schulter
 besichtigen
+
+Lymphknoten der Schulter
 (Lnn. subrhomboidei)
-
-5.6
-
-5.7
-5.8
-5.9
-5.10
-5.11
-5.12
-5.13
-5.14
-5.15
-5.16
-
 6
 
 Hausgeflügel, Hauskaninchen
@@ -2604,23 +2647,6 @@ tägliche Untersuchung durch
 repräsentativen Stichprobe von Tieren
 amtliche Tierärztin oder
 amtlichen Tierarzt
-
-35
-
-817.190.1
-
-Lebensmittel und Gebrauchsgegenstände
-
-Körperteil
-
-6.3
-
-6.4
-
-7
-
-Tätigkeit
-
 Bei jeder Partie ein und derselben
 eingehende Untersuchung
 Herkunft Stichprobenerhebung von
@@ -2635,6 +2661,13 @@ erforderliche Untersuchungen,
 wenn der Verdacht besteht, dass
 das Fleisch der
 betreffenden Tiere genussuntauglich sein könnte
+
+6.3
+
+6.4
+
+7
+
 Wild mit Ausnahme von Zucht-Schalenwild
 Die Untersuchung stützt sich auf die Bescheinigung nach Anhang 14 und
 auf weitere Angaben der Jägerin oder des Jägers, insbesondere im Falle
@@ -2643,7 +2676,6 @@ anormalen Verhaltens des Wildes vor dem Erlegen.
 7.1
 
 7.2
-7.3
 
 36
 
@@ -2663,15 +2695,30 @@ beschlagnahmt
 Organe
 besichtigen und soweit
 erforderlich durchtasten
+
+817.190.1
+
+Hygiene beim Schlachten
+
+7.3
+
+Körperteil
+
+Tätigkeit
+
 Muskulatur
+
 Probenerhebung zur Untersuchung auf Trichinellen bei
 Tieren der Pferde- und
 Schweinegattung, Bären und
 Nutrias
 
-Hygiene beim Schlachten
+37
 
 817.190.1
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 7
 (Art. 7 Abs. 2)
 
@@ -2689,6 +2736,8 @@ Ganzer Schlachttierkörper genussuntauglich
 1.1.1
 
 1.1.2
+
+38
 
 Der Schlachttierkörper sowie die Teile davon, einschliesslich des
 Blutes, müssen als tierische Nebenprodukte entsorgt werden, wenn
@@ -2726,9 +2775,8 @@ i. Transmissible Spongiforme Enzephalopathien;
 j. Traberkrankheit;
 k. generalisierte Aktinobazillose oder Aktinomykose;
 l. generalisierte Lymphadenitis;
-37
 
-817.190.1
+Hygiene beim Schlachten
 
 1.1.3
 
@@ -2741,9 +2789,7 @@ l. generalisierte Lymphadenitis;
 1.1.7
 1.1.8
 
-38
-
-Lebensmittel und Gebrauchsgegenstände
+817.190.1
 
 m. Tetanus;
 n. Hautrotlauf der Schweine;
@@ -2787,8 +2833,11 @@ Fremdstoffe und Behandlungen:
 a. Überschreiten eines Grenzwertes;
 b. akute Vergiftung;
 c. Nachweis eines verbotenen Stoffes;
+39
 
-Hygiene beim Schlachten
+817.190.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 d.
 1.2
@@ -2801,8 +2850,6 @@ d.
 1.2.6
 
 1.2.7
-
-817.190.1
 
 Schlachttierkörper oder Teile davon, die auf unzulässige Weise
 physikalisch oder mit Dekontaminierungsmittel behandelt sind.
@@ -2853,11 +2900,9 @@ Ziffer 1.1.3 Buchstabe b:
 Sie sind während einem Tag bei 0–2 °C und anschliessend während
 5 Tagen bei –20 °C zu lagern.
 
-39
+40
 
-817.190.1
-
-Lebensmittel und Gebrauchsgegenstände
+Hygiene beim Schlachten
 
 2
 
@@ -2879,6 +2924,8 @@ Ganzer Schlachttierkörper genussuntauglich
 2.1.7
 
 2.2
+
+817.190.1
 
 Der Schlachttierkörper sowie die Teile davon, einschliesslich des
 Blutes, müssen als tierische Nebenprodukte entsorgt werden, wenn
@@ -2917,9 +2964,11 @@ keine Beanstandung nach Ziffer 2.1 erfolgt und Läsionen oder
 Kontaminationen, welche die Verwendbarkeit des übrigen Fleisches
 nicht beeinträchtigen, festgestellt werden.
 
-40
+41
 
-Hygiene beim Schlachten
+817.190.1
+
+Lebensmittel und Gebrauchsgegenstände
 
 3
 
@@ -2928,8 +2977,6 @@ Wild
 3.1
 
 Ganzer Schlachttierkörper genussuntauglich
-
-817.190.1
 
 3.1.11
 
@@ -2974,11 +3021,11 @@ keine Beanstandung nach Ziffer 3.1 erfolgt und Läsionen oder
 Kontaminationen, welche die Verwendbarkeit des übrigen Fleisches
 nicht beeinträchtigen, festgestellt werden.
 
-41
+42
 
 817.190.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene beim Schlachten
 
 Anhang 8
 (Art. 8 Abs. 1 Bst. b)
@@ -2995,16 +3042,17 @@ Ausgestellt in
 
 am
 
-Abdruck des Genusstauglichkeitskennzeichens
-
-42
-
 Unterschrift
 
-Hygiene beim Schlachten
+Abdruck des Genusstauglichkeitskennzeichens
+
+43
 
 817.190.1
-Anhang 916
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 918
 (Art. 8)
 
 Genusstauglichkeitskennzeichen
@@ -3015,8 +3063,7 @@ Form des Stempelabdrucks:
 a. Genusstaugliches Fleisch: Oval
 b. Fleisch von Tieren aus Notschlachtungen ausserhalb von bewilligten
 Schlachtanlagen: Rechteck
-c. Fleisch von Wild, das in einem Grossbetrieb geschlachtet wird:
-Rhombus
+c. Fleisch von Wild, das in einem Grossbetrieb geschlachtet wird: Rhombus
 
 2.
 
@@ -3037,25 +3084,25 @@ a. Höhe der Buchstaben: mindestens 0,8 cm
 b. Höhe der Ziffern: mindestens 1 cm
 
 Das Genusstauglichkeitskennzeichen für Fleisch von Schweinen, die keiner Trichinellenuntersuchung unterzogen worden sind und aus Betrieben nach Artikel 31
-Absatz 4 der Verordnung vom 23. November 200517 über das Schlachten und die
+Absatz 4 der Verordnung vom 23. November 200519 über das Schlachten und die
 Fleischkontrolle stammen, ist oval, hat eine Breite von 4,5 cm und eine Höhe von
-2,7 cm und enthält die Kontrollnummer des Schlachtbetriebes. Die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 199518
+2,7 cm und enthält die Kontrollnummer des Schlachtbetriebes. Die Fleischkontrollstempel nach Anhang 5 der Fleischuntersuchungsverordnung vom 3. März 199520
 dürfen weiterhin verwendet werden.
 
-16
-17
 18
+19
+20
+
+44
 
 Bereinigt gemäss Ziff. II der V des EVD vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4811).
 SR 817.190
 [AS 1995 1703]
 
-43
-
 817.190.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene beim Schlachten
 
 Anhang 10
 (Art. 11 Bst. a)
@@ -3102,17 +3149,17 @@ amtliche Tierärztin/amtlicher Tierarzt:
 Weitere Bemerkungen und Angaben siehe Rückseite
 Rechtsmittelbelehrung siehe Rückseite
 
-44
-
 Ja
 
 Nein
 
 * Mikrobiologische Fleischuntersuchung
 
+45
+
 817.190.1
 
-Hygiene beim Schlachten
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 11
 (Art. 11 Bst. b)
@@ -3176,20 +3223,20 @@ Ja Nein
 Meldung an die kantonale Behörde
 Weitere Bemerkungen und Angaben siehe Rückseite
 
+Rechtsmittelbelehrung siehe Rückseite
+(Einsprache innert 5 Tagen an die vom Kanton bezeichnete Stelle)
+
+46
+
 Ja
 
 Nein
 
-Rechtsmittelbelehrung siehe Rückseite
-(Einsprache innert 5 Tagen an die vom Kanton bezeichnete Stelle)
-
-45
-
 817.190.1
 
-Lebensmittel und Gebrauchsgegenstände
+Hygiene beim Schlachten
 
-Anhang 12
+Anhang 1221
 (Art. 11 Bst. c)
 Vorderseite
 Kanton:
@@ -3198,25 +3245,23 @@ Inspektionsbericht
 Gemeinde: ___________________________
 Schlachtanlage
 Kontrollnummer (TVD-Nr.): ___________
-Firma: _____________________________
+Firma: ____________________________
 Adresse: ___________________________
-PLZ/Ort: ___________________________
+PLZ/Ort: __________________________
 Telefon: ___________________________
 
-amtliche Tierärztin/amtlicher Tierarzt
-Name: _____________________________
-Vorname: __________________________
-Adresse: ___________________________
-PLZ/Ort: ___________________________
-Telefon: ___________________________
+Revisionen
+Revisionen
 
-Plangenehmigung
 Betriebsbewilligung
 Rind
 
-Revisionen
-Revisionen
-Kalb
+amtliche Tierärztin/amtlicher Tierarzt
+Name: ____________________________
+Vorname: __________________________
+Adresse: ___________________________
+PLZ/Ort: __________________________
+Telefon: ___________________________
 
 Schaf
 
@@ -3230,13 +3275,15 @@ Geflügel Andere
 
 Betäubung*
 Frequenz**
-* E = elektrisch manuell
+* B = Bolzenschuss
+E = Elektrobetäubung
 ** Anzahl Tiere pro Stunde
-
-R = elektrisch Restrainer
 
 Beurteilung zum Zeitpunkt
 der Inspektion
+
+K = Kohlendioxid
+R = elektrisch Restrainer
 
 in Ordnung
 
@@ -3272,10 +3319,7 @@ Ja
 Räume/Einrichtungen für tier. Nebenprod.
 Ja
 Räume/Einrichtungen für amtliche Kontrolle Ja
-
-46
-
-B = Bolzenschuss
+21
 
 Nein
 Nein
@@ -3293,42 +3337,27 @@ Nein
 Nein
 Nein
 Nein
-
-K = Kohlendioxid
 
 Bemerkungen
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
-___________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
+____________________________
 
-Hygiene beim Schlachten
-
-Ort, Datum, Zeit:
-Für den Betrieb:
-Weitere Bemerkungen siehe Rückseite
-
-19
-
-817.190.1
-
-amtliche Tierärztin/amtlicher Tierarzt19:
-Brief folgt
-
-Die Bezeichnung gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-, Weiterund Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(SR 916.402).
+Fassung gemäss Ziff. II Abs. 2 der V des EVD vom 29. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5173).
 
 47
 
@@ -3336,8 +3365,8 @@ Die Bezeichnung gemäss Anhang 2 Ziff. 3 der V vom 24. Jan. 2007 über die Aus-,
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 13
-(Art. 11 Bst. e)
+Anhang 1322
+(Art. 11 Bst. d)
 Vorderseite
 
 Gesundheitsbescheinigung nach Schlachttieruntersuchung
@@ -3370,9 +3399,9 @@ Tiere nicht entgegenstehen;
 
 –
 
-Im Falle der Schlachtung eines verunfallten Tieres oder von
-Zucht-Schalenwild20: Das Töten und das Ausweiden erfolgte am … (Tag) um
-… Uhr unter hygienischen Bedingungen.
+im Falle der Schlachtung eines verunfallten Tieres oder von Gehegewild das
+Töten und das Ausweiden erfolgte am … (Tag) um … Uhr unter hygienischen
+Bedingungen erfolgte.
 
 Ausgestellt in
 
@@ -3382,18 +3411,19 @@ Unterschrift
 
 Amtsstempel
 
-20
+22
 
 48
 
-Die Erklärung kann auch auf dem Begleitdokument abgegeben werden.
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5173).
 
 817.190.1
 
 Hygiene beim Schlachten
 
-Anhang 14
-(Art. 11 Bst. f)
+Anhang 1423
+(Art. 11 Bst. e)
 Vorderseite
 
 Bescheinigung über die Untersuchung von erlegtem Wild
@@ -3425,6 +3455,11 @@ am
 Unterschrift
 
 Stempel
+
+23
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EVD vom 29. Okt. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5173).
 
 49
 
