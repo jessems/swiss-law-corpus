@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Ordonnance du 29 juin 2005 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction (Ordonnance sur les travaux de construction, OTConst)"
 short: "OTConst"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20060101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la sécurité et la protection de la santé des travailleurs
 dans les travaux de construction
 (Ordonnance sur les travaux de construction, OTConst)
-du 29 juin 2005 (Etat le 18 avril 2006)
+du 29 juin 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 83, al. 1, de la loi du 20 mars 1981 sur l’assurance-accidents (LAA)1,
@@ -92,8 +92,8 @@ surface de résistance limitée à la rupture: toute surface sur laquelle une pe
 f.
 
 largeur utile: le plus petit écartement entre les parois de l’étayage ou, en
-l’absence d’étayage, entre les parois de la fouille ainsi que le plus petit
-écartement entre la paroi inclinée du terrassement et les éléments de construction fixes.
+l’absence d’étayage, entre les parois de la fouille ainsi que le plus petit écartement entre la paroi inclinée du terrassement et les éléments de construction
+fixes.
 
 Chapitre 2
 Section 1
@@ -105,43 +105,55 @@ Art. 3
 
 Planification de travaux de construction
 
-1 Les
+1 Les travaux de construction doivent être planifiés de façon que le risque d’accident
 
-travaux de construction doivent être planifiés de façon que le risque
-d’accidents ou d’atteintes à la santé soit aussi faible que possible et que les mesures
-de sécurité nécessaires puissent être respectées, en particulier lors de l’utilisation
-d’équipements de travail.
-2 L’employeur
+professionnel, de maladie professionnelle ou d’atteinte à la santé soit aussi faible que
+possible et que les mesures de sécurité nécessaires puissent être respectées, en particulier lors de l’utilisation d’équipements de travail.5
+1bis Si la présence de substances particulièrement nocives comme l’amiante ou les
+biphényles polychlorés (PCB) est suspectée, l’employeur doit identifier de manière
+approfondie les dangers et évaluer les risques qui y sont liés. Sur cette base, les
+mesures nécessaires doivent être planifiées. Si une substance particulièrement dangereuse est trouvée de manière inattendue au cours des travaux de construction, les
+travaux concernés doivent être interrompus et le maître d’ouvrage doit être informé.6
+2 L’employeur qui, dans le cadre d’un contrat d’entreprise, veut s’engager en qualité
 
-qui, dans le cadre d’un contrat d’entreprise, s’engage en qualité
 d’entrepreneur à exécuter des travaux de construction, doit examiner avant la
 conclusion du contrat quelles mesures sont nécessaires pour assurer la sécurité au
 travail et la protection de la santé lors de l’exécution de ses travaux. Les mesures
-propres au chantier qui ne sont pas déjà réalisées doivent être réglées dans le contrat
-d’entreprise et spécifiées sous la même forme que les autres objets dudit contrat.
-Celles qui sont déjà réalisées doivent être mentionnées dans le contrat d’entreprise.
+propres au chantier qui ne sont pas encore prises de même que les mesures dépendant des résultats de l’évaluation des risques selon l’al. 1bis doivent être réglées dans
+le contrat d’entreprise et spécifiées sous la même forme que les autres objets dudit
+contrat. Celles qui sont déjà prises doivent être mentionnées dans le contrat d’entreprise.7
+
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+
+Ordonnance sur les travaux de construction
+
+832.311.141
 
 3 Sont réputées mesures propres au chantier les mesures de sécurité utilisées par plu-
 
 sieurs entreprises telles qu’échafaudages, filets de sécurité, passerelles, mesures de
 sécurité dans les fouilles et les terrassements et mesures de consolidation de la roche
 dans les travaux en souterrain.
-4 Si l’employeur délègue la mise en œuvre d’un contrat d’entreprise à un autre em-
+4 Si l’employeur délègue la mise en œuvre d’un contrat d’entreprise à un autre
 
-ployeur, il doit s’assurer que celui-ci observe les mesures de sécurité prévues dans le
-contrat pour garantir la sécurité au travail et la protection de la santé.
+employeur, il doit s’assurer que celui-ci observe les mesures de sécurité prévues
+dans le contrat pour garantir la sécurité au travail et la protection de la santé.
 5 L’employeur qui exécute des travaux de construction doit veiller à ce que matériel,
 
 installations et appareils adéquats soient disponibles à temps et en quantité suffisante. Ils doivent être en parfait état de fonctionnement et satisfaire aux exigences de
 la sécurité au travail et de la protection de la santé.
-
-2
-
-Ordonnance sur les travaux de construction
-
 Art. 4
-
-832.311.141
 
 Organisation de la sécurité au travail et de la protection de la santé
 
@@ -205,21 +217,20 @@ Vêtements de signalisation à haute visibilité
 
 Lors de travaux à proximité des moyens de transport, des vêtements de couleurs
 voyantes doivent être portés. Ces vêtements doivent être munis de bandes réfléchissantes.
-Art. 7
-
-Sauvetage de victimes d’accidents
-
-1 Le sauvetage des victimes d’accidents doit être garanti.
-2 Les numéros de téléphone des services de sauvetage (p. ex. médecin, hôpital, am-
-
-bulance, police, pompiers, hélicoptère) les plus proches doivent être communiqués
-sous une forme appropriée aux travailleurs.
 
 3
 
 832.311.141
+Art. 7
 
 Prévention des accidents et des maladies professionnels
+
+Sauvetage de victimes d’accidents
+
+1 Le sauvetage des victimes d’accidents doit être garanti.
+2 Les numéros de téléphone des services de sauvetage (p. ex. médecin, hôpital,
+
+ambulance, police, pompiers, hélicoptère) les plus proches doivent être communiqués sous une forme appropriée aux travailleurs.
 
 Section 2
 
@@ -235,6 +246,9 @@ par des passages sûrs.
 2 Aux fins d’assurer la sécurité des postes de travail et des passages, il faut en parti-
 
 culier:
+
+4
+
 a.
 
 que des protections contre les chutes au sens des art. 15 à 19 soient installées;
@@ -280,16 +294,18 @@ ou séparé des parties d’installation par une paroi de protection;
 h.
 
 que des échelles, des escaliers ou des équipements de travail équivalents
-soient utilisés si, pour atteindre les postes de travail, des différences de niveau de plus de 1 m doivent être franchies.
+soient utilisés si, pour atteindre les postes de travail, des différences de
+niveau de plus de 1 m doivent être franchies.
+
+Ordonnance sur les travaux de construction
 
 Art. 9
+
+832.311.141
 
 Exigences particulières concernant les passages
 
 Aux fins d’assurer la sécurité des passages, il faut:
-
-4
-
 a.
 
 que les voies d’accès au chantier aient 1 m de largeur au moins et les autres
@@ -299,19 +315,15 @@ b.
 
 que les passages restent libres;
 
-Ordonnance sur les travaux de construction
-
-832.311.141
-
 c.
 
-que les passages sur des surfaces de résistance limitée à la rupture ou non résistantes à la rupture s’effectuent sur des passerelles munies de protections
+que les passages sur des surfaces de résistance limitée à la rupture ou non
+résistantes à la rupture s’effectuent sur des passerelles munies de protections
 latérales des deux côtés;
 
 d.
 
-que la sécurité des passages soit assurée par des mesures appropriées
-lorsqu’il y a risque de glissade;
+que la sécurité des passages soit assurée par des mesures appropriées lorsqu’il y a risque de glissade;
 
 e.
 
@@ -354,10 +366,10 @@ Art. 13
 Marche arrière des véhicules de transport et des machines
 de chantier
 
-La marche arrière des véhicules de transport et des machines de chantier doit se limiter au strict nécessaire et être effectuée sous la surveillance d’un signaleur ou de
+La marche arrière des véhicules de transport et des machines de chantier doit se
+limiter au strict nécessaire et être effectuée sous la surveillance d’un signaleur ou de
 tout autre moyen technique si des personnes peuvent se trouver dans le secteur de
 circulation.
-
 5
 
 832.311.141
@@ -477,7 +489,8 @@ notamment des installations électriques, des installations de transport, des co
 des canaux, des puits et des installations présentant un danger d’explosion ou contenant des substances toxiques.
 2 S’il existe de telles installations, il convient de fixer par écrit avec leur propriétaire
 
-ou leur utilisateur les mesures de sécurité nécessaires et d’indiquer qui doit les appliquer.
+ou leur utilisateur les mesures de sécurité nécessaires et d’indiquer qui doit les
+appliquer.
 3 En cas de découverte de telles installations après le début des travaux, ceux-ci doi-
 
 vent être immédiatement interrompus et ne peuvent être repris que lorsque les mesures nécessaires ont été prises.
@@ -512,7 +525,7 @@ Qualité de l’air
 santé et une ventilation naturelle ou artificielle doivent assurer que l’air ambiant aux
 postes de travail contienne entre 19 et 21 % de volume d’oxygène et que les valeurs
 limites des substances dangereuses pour la santé dans l’air visées dans les directives
-sur la concentration admissible aux postes de travail selon l’art. 50, al. 3, OPA5 ne
+sur la concentration admissible aux postes de travail selon l’art. 50, al. 3, OPA8 ne
 soient pas dépassées.
 2 Les substances dangereuses pour la santé qui sont notamment produites dans les
 
@@ -546,7 +559,7 @@ tibles possibles doivent se trouver à proximité immédiate.
 
 par un panneau d’avertissement triangulaire.
 
-5
+8
 
 8
 
@@ -575,7 +588,7 @@ Bruit
 Si le niveau d’exposition sonore ne peut pas être ramené, par des mesures techniques
 ou organisationnelles, au-dessous de la valeur limite prévue par les directives sur les
 valeurs admissibles des agents physiques aux postes de travail selon l’art. 50, al. 3,
-OPA6, des moyens de protection de l’ouïe appropriés doivent être portés.
+OPA9, des moyens de protection de l’ouïe appropriés doivent être portés.
 Art. 26
 
 Dangers extraordinaires
@@ -609,7 +622,7 @@ préalable être mise hors service et assurée.
 
 appareils techniques prévus à cet effet par le fabricant.
 
-6
+9
 
 RS 832.30
 
@@ -643,9 +656,9 @@ Art. 29
 
 Mesures à prendre au bord des toits
 
-1 Pour les toits dont la pente est inférieure ou égale à 60°, un pont de ferblantier se-
+1 Pour les toits dont la pente est inférieure ou égale à 60°, un pont de ferblantier
 
-lon l’art. 47 doit être installé.
+selon l’art. 47 doit être installé.
 2 Pour les toits dont la pente va jusqu’à 10°, il peut être fait abstraction du pont de
 
 ferblantier si une protection latérale continue selon l’art. 16 est posée et si tous les
@@ -689,7 +702,8 @@ Ordonnance sur les travaux de construction
 d’au moins 80 cm, avoir une hauteur de construction d’au moins 100 cm et être solidement amarrée à la charpente.
 4 Pour les pentes de toit supérieures à 40°, outre l’installation de la paroi de retenue,
 
-des échafaudages de retenue, des filets de sécurité, des cordes de sécurité ou des mesures de protection équivalentes doivent être utilisés ou des mesures de protection
+des échafaudages de retenue, des filets de sécurité, des cordes de sécurité ou des
+mesures de protection équivalentes doivent être utilisés ou des mesures de protection
 équivalentes doivent être prises lors de travaux effectués le long du chéneau.
 Art. 32
 
@@ -806,9 +820,9 @@ Capacités de charge et de résistance
 
 1 Seuls les échafaudages et les éléments d’échafaudage qui répondent aux exigences
 
-de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques (LSIT)7 peuvent être utilisés.
+de la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils techniques (LSIT)10 peuvent être utilisés.
 
-7
+10
 
 12
 
@@ -865,7 +879,8 @@ Art. 40
 
 Fondations
 
-Les échafaudages doivent reposer sur des surfaces résistantes et être assurés de façon à ne pas glisser. Des constructions auxiliaires doivent être installées si nécessaire.
+Les échafaudages doivent reposer sur des surfaces résistantes et être assurés de
+façon à ne pas glisser. Des constructions auxiliaires doivent être installées si nécessaire.
 Art. 41
 
 Ancrages
@@ -882,7 +897,8 @@ Art. 42
 Eléments étrangers incorporés ou annexés à l’échafaudage
 
 Toute personne qui veut incorporer ou annexer à l’échafaudage des éléments étrangers, tels que des ascenseurs, des treuils ou des consoles, doit s’assurer au préalable
-qu’il présente une résistance suffisante et une stabilité permettant de résister aux efforts supplémentaires envisageables.
+qu’il présente une résistance suffisante et une stabilité permettant de résister aux
+efforts supplémentaires envisageables.
 
 13
 
@@ -1000,9 +1016,9 @@ Ponts d’échafaudages
 1 Les ponts des échafaudages de service doivent être distants verticalement de 2,3 m
 
 au maximum.
-2 La distance entre le platelage et la façade ne peut dans aucune phase de travail dé-
+2 La distance entre le platelage et la façade ne peut dans aucune phase de travail
 
-passer 30 cm. Si cette condition ne peut être respectée, des mesures complémentaires doivent être prises pour éviter une chute.
+dépasser 30 cm. Si cette condition ne peut être respectée, des mesures complémentaires doivent être prises pour éviter une chute.
 Art. 47
 
 Pont d’échafaudage au bord du toit (pont de ferblantier)
@@ -1296,9 +1312,9 @@ compression.
 4 Pour les échafaudages à consoles, des longrines horizontales doivent être placées
 
 tous les 6 m au maximum.
-5 L’échafaudage à boulins doit comporter une longrine de 12 cm de diamètre au mi-
+5 L’échafaudage à boulins doit comporter une longrine de 12 cm de diamètre au
 
-nimum fixée directement sous chaque pont.
+minimum fixée directement sous chaque pont.
 6 Les fronts d’échafaudage de plus de 8 m de hauteur doivent être contreventés par
 
 des diagonales placées en croix.
@@ -1316,9 +1332,9 @@ Echafaudages mobiles
 1 La stabilité des échafaudages mobiles doit être contrôlée avant utilisation en tenant
 
 compte du genre de travail à exécuter et des conditions du sol.
-2 Les échafaudages mobiles doivent être assurés de façon à ne pas pouvoir être dé-
+2 Les échafaudages mobiles doivent être assurés de façon à ne pas pouvoir être
 
-placés involontairement. Personne ne peut se trouver sur l’échafaudage durant son
+déplacés involontairement. Personne ne peut se trouver sur l’échafaudage durant son
 déplacement.
 
 18
@@ -1391,7 +1407,8 @@ est étayée ou sur au moins 1,0 m lorsqu’il y a un talus.
 nière à ne mettre personne en danger.
 7 Les escaliers et les échelles dans les puits et les terrassements doivent être inter-
 
-rompus par des paliers intermédiaires distants de 5 m au maximum les uns des autres. Les échelles doivent être décalées les unes par rapport aux autres.
+rompus par des paliers intermédiaires distants de 5 m au maximum les uns des
+autres. Les échelles doivent être décalées les unes par rapport aux autres.
 
 19
 
@@ -1422,7 +1439,7 @@ parois peuvent être verticales.
 a.
 
 les relations suivantes entre la profondeur et le recul horizontal ne peuvent
-pas être observées:8
+pas être observées:11
 1. dans les terrains très compacts et résistants: au maximum 3 : 1,
 2. dans les terrains meubles et moins résistants: au maximum 2 : 1,
 3. dans les terrains ébouleux: au maximum 1 : 1;
@@ -1433,9 +1450,8 @@ la hauteur du talus est de plus de 4 m;
 
 c.
 
-le talus devra, selon toute vraisemblance, supporter des charges
-supplémentaires imputables aux véhicules, aux machines de chantier ou aux
-dépôts de matériaux;
+le talus devra, selon toute vraisemblance, supporter des charges supplémentaires imputables aux véhicules, aux machines de chantier ou aux dépôts de
+matériaux;
 
 d.
 
@@ -1463,7 +1479,7 @@ non étayées à proximité ne mettent personne en danger.
 
 20 cm au maximum.
 
-8
+11
 
 20
 
@@ -1482,7 +1498,8 @@ ment remplis.
 fouilles, personne ne peut se trouver dans la zone non sécurisée.
 9 Les fouilles creusées verticalement en contrebas de talus doivent être étayées sur
 
-toute leur hauteur. Font exception à la règle les fouilles creusées dans les roches visées à l’art. 56, al. 2.
+toute leur hauteur. Font exception à la règle les fouilles creusées dans les roches
+visées à l’art. 56, al. 2.
 Art. 58
 
 Consolidation du sol
@@ -1502,17 +1519,23 @@ Assainissement de parois
 médiatement éliminés.
 2 Les objets mis à découvert tels que les éléments de construction, les conduites de
 
-service, les bordures, les parties de revêtement, les blocs erratiques, les pierres libres, les arbres et les arbustes doivent être assurés.
+service, les bordures, les parties de revêtement, les blocs erratiques, les pierres
+libres, les arbres et les arbustes doivent être assurés.
 
 Chapitre 6
 
 Travaux de déconstruction ou de démolition
 
 Art. 60
+
+Généralités12
+
 1 Avant le début des travaux, il convient d’évaluer les risques pour la sécurité et la
 
 santé.
 2 Les mesures nécessaires doivent être prises aux fins d’éviter que:
+
+12
 
 a.
 
@@ -1533,6 +1556,9 @@ d.
 
 des travailleurs ne soient atteints par la chute, la projection ou l’écroulement
 de matériaux;
+
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
 
 21
 
@@ -1556,6 +1582,110 @@ rages ou des postes de surveillance. Il y a lieu de prendre en considération no
 4 Les travaux ne peuvent être effectués que sous la surveillance permanente d’une
 
 personne compétente.
+Art. 60a13
+
+Obligation d’annoncer des travaux d’assainissement portant
+sur des matériaux de construction qui contiennent de l’amiante
+
+1 Les employeurs sont tenus d’annoncer à la Caisse nationale suisse d’assurance en
+
+cas d’accidents (CNA), avant leur exécution, les travaux suivants:
+a.
+
+élimination complète ou partielle:
+1. de revêtements contenant de l’amiante floqué,
+2. de revêtements de sols et de parois contenant de l’amiante, d’une surface égale ou supérieure à 5 m2,
+3. de panneaux de fibres d’amiante d’une surface égale ou supérieure à
+2 m2;
+
+b.
+
+démolition et transformation de constructions ou de parties de constructions
+comportant:
+1. des revêtements contenant de l’amiante floqué,
+2. des revêtements de sols et de parois contenant de l’amiante, d’une surface égale ou supérieure à 5 m2,
+3. des panneaux de fibres d’amiante d’une surface égale ou supérieure à
+2 m2.
+
+2 La CNA fixe le délai dans lequel l’avis doit être donné et détermine sa forme; elle
+consulte au préalable les organisations intéressées.
+
+Art. 60b14
+
+Entreprises de désamiantage reconnues
+
+1 Les travaux qui libèrent une quantité importante de fibres d’amiante dans l’air ne
+
+peuvent être exécutés que par des entreprises de désamiantage reconnues.
+2 La CNA reconnaît les entreprises de désamiantage:
+
+a.
+
+13
+14
+
+22
+
+qui emploient des spécialistes en désamiantage conformément à l’art. 60c et
+qui garantissent qu’un tel spécialiste est présent et surveille les travaux
+durant l’assainissement;
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+
+Ordonnance sur les travaux de construction
+
+832.311.141
+
+b.
+
+qui emploient des travailleurs formés spécialement à cet effet conformément
+à l’art. 8, al. 1, OPA15 et qui ont été annoncés à la CNA conformément au
+tit. 4 de l’OPA (prévention dans le domaine de la médecine du travail);
+
+c.
+
+qui disposent des équipements de travail requis et d’un plan de maintenance
+correspondant;
+
+d.
+
+qui garantissent qu’elles observent le droit applicable, notamment les dispositions de la présente ordonnance.
+
+3 Si les présentes conditions ne sont plus remplies, la CNA peut retirer la reconnais-
+
+sance.
+Art. 60c16
+
+Qualification des spécialistes en désamiantage
+
+Les spécialistes en désamiantage doivent notamment pouvoir attester de connaissances dans les domaines suivants:
+a.
+
+connaissances de base en matière de sécurité au travail et de protection de la
+santé;
+
+b.
+
+méthode d’élimination pauvre en poussière d’amiante faiblement aggloméré;
+
+c.
+
+utilisation correcte des équipements de protection individuelle et autres
+équipements de travail;
+
+d.
+
+élaboration d’un plan de travail;
+
+e.
+
+tenue d’un journal de chantier;
+
+f.
+
+conduite et instruction des collaborateurs sur les chantiers.
 
 Chapitre 7
 
@@ -1565,9 +1695,9 @@ Art. 61
 
 Obligation d’annoncer
 
-1 Les employeurs sont tenus d’annoncer à la Caisse nationale suisse d’assurance en
+1 Les employeurs sont tenus d’annoncer à la CNA, avant leur mise en chantier, tous
 
-cas d’accidents (CNA), avant leur mise en chantier, tous les travaux souterrains.
+les travaux souterrains.17
 2 Ne
 
 tombent pas sous le coup de cette disposition les travaux de contrôle et
@@ -1576,7 +1706,23 @@ d’entretien des tunnels existants et ceux effectués à l’intérieur desdits
 3 La CNA fixe le délai dans lequel l’avis doit être donné et détermine la forme de
 
 celui-ci; elle consulte au préalable les organisations intéressées.
+
+15
+16
+17
+
+RS 832.30
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+
+23
+
+832.311.141
 Art. 62
+
+Prévention des accidents et des maladies professionnels
 
 Concept de sécurité et de protection de la santé
 
@@ -1590,9 +1736,6 @@ Alimentation électrique indépendante du réseau
 
 Une alimentation électrique indépendante du réseau doit notamment être assurée
 pour:
-
-22
-
 a.
 
 les dispositifs de descente dans les puits;
@@ -1617,11 +1760,7 @@ f.
 
 les éclairages.
 
-Ordonnance sur les travaux de construction
-
 Art. 64
-
-832.311.141
 
 Conditions climatiques
 
@@ -1650,7 +1789,14 @@ Protection contre des explosions et des incendies
 2 Des mesures appropriées doivent être prises aux fins de prévenir des incendies et
 
 d’éviter, en cas d’incendie, d’éventuels effets sur la santé des travailleurs.
+
+24
+
+Ordonnance sur les travaux de construction
+
 Art. 67
+
+832.311.141
 
 Eclairage
 
@@ -1677,13 +1823,6 @@ aménagées et entretenues de façon que personne ne soit mis en danger notammen
 par les installations, les matières transportées et leur exploitation.
 2 Les engins tels que les engins de transport et les machines de chantier doivent être
 équipés et chargés de manière que la personne qui les conduit puisse voir et surveiller en tout temps la zone de danger que représente son engin dans le sens de la marche.
-
-23
-
-832.311.141
-
-Prévention des accidents et des maladies professionnels
-
 3 Les installations techniques telles que la ventilation, l’amenée d’air frais et le dépôt
 
 de substances dangereuses qui, si elles sont endommagées, peuvent mettre en danger
@@ -1713,7 +1852,13 @@ danger.
 3 Des mesures appropriées pour consolider le rocher doivent être prises là où les
 
 conditions du terrain l’exigent.
+
+25
+
+832.311.141
 Art. 72
+
+Prévention des accidents et des maladies professionnels
 
 Minage
 
@@ -1745,14 +1890,7 @@ l’abattage de roches à ciel ouvert dépassant 5000 m3 par site d’abattage.
 2 La CNA fixe le délai dans lequel l’avis doit être donné et détermine la forme de
 
 celui-ci; elle consulte au préalable les organisations intéressées.
-
-24
-
-Ordonnance sur les travaux de construction
-
 Art. 75
-
-832.311.141
 
 Plan d’abattage ou d’extraction
 
@@ -1784,7 +1922,14 @@ subdivisées en gradins de 40 m de hauteur au maximum.
 2 Après chaque volée, il y a lieu de contrôler l’état du rocher et d’enlever les parties
 
 de roches instables de la paroi.
+
+26
+
+Ordonnance sur les travaux de construction
+
 Art. 78
+
+832.311.141
 
 Extraction de gravier et de sable
 
@@ -1813,13 +1958,6 @@ Protection contre les pierres et matériaux menaçant de s’ébouler
 
 matériaux menaçant de s’ébouler ne mettent en danger les travailleurs sur le lieu
 d’intervention.
-
-25
-
-832.311.141
-
-Prévention des accidents et des maladies professionnels
-
 2 Si des matériaux ou des roches menacent de s’ébouler et que le danger ne peut être
 
 écarté immédiatement, il convient sans délai de barrer la zone d’éboulement.
@@ -1849,6 +1987,12 @@ d’une formation appropriée.
 2 Pour de tels travaux, il faut faire appel au moins à deux travailleurs qui peuvent se
 
 surveiller mutuellement.
+27
+
+832.311.141
+
+Prévention des accidents et des maladies professionnels
+
 3 Le système de cordes doit comporter au moins deux cordes ancrées séparément,
 
 l’une constituant un moyen d’accès, de descente ou de soutien (corde de travail) et
@@ -1867,16 +2011,9 @@ risque d’incendie, d’explosion ou d’intoxication ne peut être écarté.
 2 Les travailleurs auxquels il est fait appel pour exécuter des travaux dans des
 
 conduites doivent être surveillés en permanence de l’extérieur par une personne.
-3 Aucun travailleur ne doit être occupé dans des conduites dont l’espace utile est in-
+3 Aucun travailleur ne doit être occupé dans des conduites dont l’espace utile est
 
-férieur à 600 mm.
-
-26
-
-Ordonnance sur les travaux de construction
-
-832.311.141
-
+inférieur à 600 mm.
 4 Dans des conduites dont l’espace utile est inférieur à 800 mm, les travaux doivent
 
 en principe être effectués au moyen d’équipements de travail commandés de
@@ -1899,73 +2036,70 @@ c.
 des mesures particulières, telles que ceintures de sauvetage avec cordes de
 sauvetage installées ou moyens de communication, sont prises pour permettre aux travailleurs de s’enfuir et garantir leur sauvetage.
 
+Chapitre 10a 18 Voies de droit
+Art. 83a
+Les décisions de la CNA fondées sur l’art. 60b peuvent être attaquées par voie de
+recours conformément aux dispositions générales de la procédure fédérale.
+
+18
+
+28
+
+Introduit par le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3685).
+
+Ordonnance sur les travaux de construction
+
+832.311.141
+
 Chapitre 11 Dispositions finales
 Art. 84
 
 Exécution
 
 L’exécution de la présente ordonnance est régie par les dispositions d’exécution de
-la LAA et en particulier de l’OPA9. L’organe d’exécution compétent coordonne ses
+la LAA et en particulier de l’OPA19. L’organe d’exécution compétent coordonne ses
 activités avec celles des organes d’exécution de la LTr.
 Art. 85
 
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-9
-10
-11
-12
-13
-
 a.
 
 l’ordonnance du 29 mars 2000 sur la sécurité et la protection de la santé des
-travailleurs dans les travaux de construction10;
+travailleurs dans les travaux de construction20;
 
 b.
 
 l’ordonnance du 13 septembre 1963 concernant la prévention des accidents
-dans les travaux de fouilles et de puits ainsi que dans les travaux similaires11;
+dans les travaux de fouilles et de puits ainsi que dans les travaux similaires21;
 
 c.
 
 l’ordonnance du 15 octobre 1985 concernant l’obligation d’annoncer les travaux à exécuter dans la construction de tunnels et de galeries ainsi que
-l’abattage de roches à ciel ouvert12;
+l’abattage de roches à ciel ouvert22;
 
 d.
 
 l’ordonnance du 27 mai 1949 concernant les mesures à prendre pour prévenir les accidents dans les travaux du bâtiment en cas d’emploi d’échafaudages suspendus à plate-forme mobile pour travaux de crépissage, peinture,
-etc.13;
-
-RS 832.30
-[RO 2000 1403]
-[RO 1963 787, 2000 166 art. 23, 2002 3923]
-[RO 1985 1849]
-[RO 1949 500, 2002 3931]
-
-27
-
-832.311.141
-
-Prévention des accidents et des maladies professionnels
+etc.23;
 
 e.
 
 l’ordonnance I du Département fédéral de l’économie publique du 8 septembre 1948 concernant les mesures techniques de protection et de lutte contre
-la silicose14;
+la silicose24;
 
 f.
 
 l’ordonnance du 6 mai 1952 concernant les moyens de prévenir les accidents
 dans les travaux à ciel ouvert d’extraction et de préparation de roches, de
-minéraux, de gravier, de sable, d’argile, de tourbe et de matériaux analogues15;
+minéraux, de gravier, de sable, d’argile, de tourbe et de matériaux analogues25;
 
 g.
 
 l’ordonnance du 12 mai 1971 sur les mesures de prévention des accidents à
-prendre en cas de construction ou de transformation de bâtiments ruraux16.
+prendre en cas de construction ou de transformation de bâtiments ruraux26.
 
 Art. 86
 
@@ -1973,12 +2107,28 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-14
-15
-16
+19
+20
+21
+22
+23
+24
+25
+26
 
-28
-
+RS 832.30
+[RO 2000 1403]
+[RO 1963 787, 2000 166 art. 23, 2002 3923]
+[RO 1985 1849]
+[RO 1949 500, 2002 3931]
 [RO 1948 967]
 [RO 1952 483, 2002 3927]
 [RO 1971 749]
+
+29
+
+832.311.141
+
+30
+
+Prévention des accidents et des maladies professionnels
