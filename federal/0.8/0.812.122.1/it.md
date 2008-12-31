@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2008)
+(Stato 1° marzo 2009)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -558,14 +558,15 @@ Convenzione contro il doping
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2008: agenti dopanti e metodi di doping vietati
-in permanenza (in e fuori competizione)
+Elenco dei divieti 2009/Codice mondiale contro il doping:
+agenti dopanti e metodi di doping vietati in permanenza
+(in e fuori competizione
 
 5
 
 L'all. non è pubblicato nella RU e non figura nella presente Raccolta.
-L’elenco dei divieti 2008 é ottenibile presso Ufficio federale dello sport,
-2532 Macolin (vedi RU 2008 3705).
+L’elenco è ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
+(vedi RU 2009 1133).
 
 11
 
@@ -573,7 +574,7 @@ L’elenco dei divieti 2008 é ottenibile presso Ufficio federale dello sport,
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 24 aprile 20076
+Campo d'applicazione il 26 marzo 20096
 Stati partecipanti
 
 Ratifica
@@ -584,61 +585,82 @@ Firmato senza riserva
 di ratificazione (F)
 
 Albania
-Andorra
-Armenia
-Australia
-Austria
-Azerbaigian
-Belarus
-Belgio
-Bosnia e Erzegovina
-Bulgaria
-Canada
-Ceca, Repubblica
-Cipro
-Croazia
-Danimarcaa
-Estonia
-Finlandia
-Francia*
-Dipartimenti europei e
-d’oltremare e territori
-d’oltremare
-Georgia
-Germania
-Grecia
-Irlanda
-Islanda
-Italia
-Lettonia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Monaco
-Montenegro
-Norvegia
-Paesi Bassib
-Polonia
-
 15 novembre
+Andorra
 19 settembre
+Armenia
 23 marzo
+Australia
 5 ottobre
+Austria
 10 luglio
+Azerbaigian
 4 novembre
+Belarus
 15 marzo
+Belgio
 30 novembre
+Bosnia e Erzegovina
 29 dicembre
+Bulgaria
 1° giugno
+Canada
 6 marzo
+Ceca, Repubblica
 28 aprile
+Cipro
 2 febbraio
+Croazia
 27 gennaio
+Danimarca* a
 16 novembre
+Estonia
 20 novembre
+Finlandia
 26 aprile
+Francia*
 21 gennaio
+Dipartimenti europei e d'oltrema21 gennaio
+re e territori d'oltremare*
+Georgia
+22 maggio
+Germania
+28 aprile
+Grecia
+6 marzo
+Irlanda
+29 gennaio
+Islanda
+25 marzo
+Italia
+12 febbraio
+Lettonia
+23 gennaio
+Liechtenstein
+22 maggio
+Lituania
+17 maggio
+Lussemburgo
+21 giugno
+Macedonia
+30 marzo
+Moldova*
+27 gennaio
+Monaco
+28 novembre
+Montenegro
+6 giugno
+Norvegiaa
+16 novembre
+Paesi Bassi* b
+1° gennaio
+Antille olandesi
+1° gennaio
+6
+
+12
+
+Entrata in vigore
 
 2004
 2006
@@ -688,24 +710,6 @@ Polonia
 1° marzo
 1991
 
-21 gennaio
-22 maggio
-28 aprile
-6 marzo
-29 gennaio
-25 marzo
-12 febbraio
-23 gennaio
-22 maggio
-17 maggio
-21 giugno
-30 marzo
-28 novembre
-6 giugno
-16 novembre
-11 aprile
-7 settembre
-
 1991
 2003
 1994
@@ -718,53 +722,53 @@ Polonia
 1996
 1996
 1994 A
+2009
 2003
 2006 S
 1989 F
-1995
-1990
+1000
+2009
 
 1° marzo
-1991
 1° luglio
-2003
 1° giugno
-1994
 1° maggio
-1996
 1° marzo
-2003
 1° maggio
-1991
 1° aprile
-1996
 1° marzo
-1997
 1° luglio
-2000
 1° luglio
-1996
 1° agosto
-1996
 1° maggio
-1994
-1° gennaio 2004
-6 giugno
-2006
 1° marzo
-1990
-1° giugno
-1995
-1° novembre 1990
-
-6
-
-12
-
-Entrata in vigore
+1° gennaio
+6 giugno
+1° marzo
+1° gennaio
+1° gennaio
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.eda.admin.ch/trattati).
+
+1991
+0200
+1994
+1996
+2003
+1991
+1996
+1997
+2000
+1996
+1996
+1994
+2009
+2004
+2006
+1990
+1000
+2009
 
 0.812.122.1
 
@@ -779,8 +783,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Polonia
 Portogallo
-Regno Unito
+Regno Unito*
 Isola di Man
 Romania
 Russia
@@ -796,6 +801,7 @@ Turchia
 Ucraina
 Ungheria
 
+7 settembre
 17 marzo
 16 novembre
 1° ottobre
@@ -813,8 +819,14 @@ Ungheria
 29 novembre
 29 gennaio
 
+*
+
+a
+b
+
 Entrata in vigore
 
+1990
 1994
 1989 F
 1993
@@ -832,46 +844,41 @@ Entrata in vigore
 2001
 1990 F
 
+1° novembre 1990
 1° maggio
-1° marzo
-1° dicembre
-1° febbraio
-1° aprile
-1° marzo
-1° aprile
-1° luglio
-1° settembre
-1° luglio
-1° agosto
-1° gennaio
-1° aprile
-1° gennaio
-1° gennaio
-1° marzo
-
 1994
+1° marzo
 1990
-1993
-1999
+1° dicembre 1993
+1° febbraio 1999
+1° aprile
 1991
+1° marzo
 1990
+1° aprile
 2001
+1° luglio
 1993
+1° settembre 1992
+1° luglio
 1992
-1992
+1° agosto
 1990
-1993
+1° gennaio 1993
+1° aprile
 2004
-1994
-2002
+1° gennaio 1994
+1° gennaio 2002
+1° marzo
 1990
 
-* Riserve e dichiarazioni.
-Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francesi e inglesi possono
-essere consultati sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La Conv. non si applica alla Groenlandia e alle Isole Färöer.
-b La Conv. è applicabile al Regno in Europa.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+Non si applica alle isole Färoer.
+Per il Regno in Europa.
 
 13
 

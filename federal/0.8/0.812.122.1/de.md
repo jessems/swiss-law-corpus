@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2008)
+(Stand am 1. März 2009)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -336,20 +336,19 @@ auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen
 
 (3) Die Vertragsparteien, die über die nach Artikel 5 eingerichteten oder betriebenen Laboratorien verfügen, verpflichten sich, anderen Vertragsparteien behilflich zu
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
-Art. 9
-
-Weitergabe von Informationen
-
-Jede Vertragspartei übermittelt dem Generalsekretär des Europarats in einer der
-Amtssprachen des Europarats alle einschlägigen Informationen über gesetzgebe-
 
 6
 
 Übereinkommen gegen Doping
 
+Art. 9
+
 0.812.122.1
 
-rische und sonstige Massnahmen, die sie ergriffen hat, um den Bestimmungen dieses
+Weitergabe von Informationen
+
+Jede Vertragspartei übermittelt dem Generalsekretär des Europarats in einer der
+Amtssprachen des Europarats alle einschlägigen Informationen über gesetzgeberische und sonstige Massnahmen, die sie ergriffen hat, um den Bestimmungen dieses
 Übereinkommens gerecht zu werden.
 Art. 10
 
@@ -388,15 +387,15 @@ c)
 
 Konsultationen mit den betreffenden Sportorganisationen führen;
 
-d)
-
-Empfehlungen an die Vertragsparteien über die für die Zwecke dieses Übereinkommens zu ergreifenden Massnahmen richten;
-
 7
 
 0.812.122.1
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+d)
+
+Empfehlungen an die Vertragsparteien über die für die Zwecke dieses Übereinkommens zu ergreifenden Massnahmen richten;
 
 e)
 
@@ -444,7 +443,9 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 Schlussklauseln
 Art. 14
 (1) Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, für andere
-Vertragsstaaten des Europäischen Kulturabkommens sowie für Nichtmitgliedstaaten, die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+Vertragsstaaten des Europäischen Kulturabkommens sowie für Nichtmitgliedstaaten,
+die an der Ausarbeitung des Übereinkommens beteiligt waren, zur Unterzeichnung
+auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -559,9 +560,8 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der verbotenen Wirkstoffe und Methoden 2008: jederzeit
-verbotene Wirkstoffe und Methoden (in und ausserhalb von
-Wettkämpfen)
+Liste der verbotenen Wirkstoffe und Methoden 2009/Welt-AntiDoping-Code: jederzeit verbotene Wirkstoffe und Methoden (in
+und ausserhalb von Wettkämpfen)
 
 6
 
@@ -569,13 +569,13 @@ Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen
-erhältlich (siehe AS 2008 3705).
+erhältlich (siehe AS 2008 3705, 2009 1133).
 
 0.812.122.1
 
 Übereinkommen gegen Doping
 
-Geltungsbereich am 24. April 20077
+Geltungsbereich am 1. März 20097
 Vertragsstaaten
 
 Ratifikation
@@ -596,7 +596,7 @@ Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
-Dänemarka
+Dänemark a
 Deutschland
 Estland
 Finnland
@@ -616,13 +616,13 @@ Liechtenstein
 Litauen
 Luxemburg
 Mazedonien
+Moldau*
 Monaco
 Montenegro
-Niederlandeb
+Niederlande b
+Niederländische Antillen
 Norwegen
 Österreich
-Polen
-Portugal
 
 15. November 2004
 19. September 2006
@@ -699,17 +699,18 @@ Portugal
 1996
 30. März
 1994 B
+27. Januar
+2009
 28. November 2003
 6. Juni
 2006 N
 11. April
 1995
+1. Januar
+2009
 16. November 1989 U
 10. Juli
 1991
-7. September 1990
-17. März
-1994
 
 1. März
 1991
@@ -737,18 +738,19 @@ Portugal
 1996
 1. Mai
 1994
+1. März
+2009
 1. Januar
 2004
 6. Juni
 2006
 1. Juni
 1995
+1. Januar
+2009
 1. März
 1990
 1. September 1991
-1. November 1990
-1. Mai
-1994
 
 7
 
@@ -772,6 +774,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Polen
+Portugal
 Rumänien
 Russland
 San Marino
@@ -790,6 +794,9 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
+7. September 1990
+17. März
+1994
 7. Dezember 1998
 12. Februar
 1991 B
@@ -820,6 +827,9 @@ Zypern
 2. Februar
 1994
 
+1. November 1990
+1. Mai
+1994
 1. Februar
 1999
 1. April
@@ -861,9 +871,9 @@ b
 14
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Gilt nicht für Grönland und die Färöer.
 Für das Königreich in Europa.
