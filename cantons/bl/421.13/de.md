@@ -3,47 +3,54 @@ jurisdiction: "BL"
 number: "421.13"
 title: "Hafenordnung für die Rheinhäfen beider Basel"
 lang: "de"
-version: "2007-12-31"
-source: "https://www.lexfind.ch/tolv/8922/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/8924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2465"
 format: "pdf"
 ---
 
-1
-
-2
-
-421.13
+Erlasstitel
 
 Hafenordnung
 für die Rheinhäfen beider Basel
 
-a.
+1
 
-Vom 8./21. März 1977
-
-b.
-
-den Rheinhafen St. Johann mit zugehörendem Zufahrtsgleis, welcher sich
-linksrheinisch von oberhalb der Dreirosenbrücke (Rhein-km 167,8) bis zur
-Landesgrenze mit Frankreich (Rhein-km 168,4) erstreckt und landseits durch
-Umzäunungen und wasserseits durch eine 50 m vom Ufer entfernte Linie im
-Rhein begrenzt wird;
-den Rheinhafen Kleinhüningen mit der Güterbahn (Hafenbahn) bis zum Rangierbahnhof des Badischen Bahnhofes; er erstreckt sich rechtsrheinisch von
-oberhalb der Dreirosenbrücke (Rhein-km 167,7 bzw. Ende Auszugsgleis) bis
-zur Landesgrenze mit der Bundesrepublik Deutschland (Rhein-km 170,0)
-und wird landseits durch Umzäunungen und wasserseits durch eine 50 m
-vom Ufer entfernte Linie im Rhein begrenzt.
+SGS-Nr.
 
 421.13
 
-GS 26.409
+GS-Nr.
 
+26.409
+
+Hafenordnung
+für die Rheinhäfen beider Basel
+
+Erlass-Datum
+
+8./21. März 1977
+
+In Kraft seit
+
+1. Januar 1978
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2009
+
+421.13
+
+Vom 8./21. März 1977
+
+GS 26.409
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat des Kantons
 Basel-Landschaft, gestützt auf Ziffer IV in der Fassung vom 9./30. April 1959 der
 Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton BaselStadt über die Zusammenarbeit in Rheinschiffahrts- und Hafenangelegenheiten
-vom 18./21. Juni 19461 , auf die Interkantonale Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau vom 15. April, 3. Mai und 27.
-August 1957/20. Mai 1958 2 über den gemeinsamen Vollzug der vom Bund erlassenen schiffahrtsrechtlichen Vorschriften für die Rheinstrecke zwischen Basel
+vom 18./21. Juni 1946 1 , auf die Interkantonale Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau vom 15. April, 3. Mai und 27.
+August 1957/20. Mai 19582 über den gemeinsamen Vollzug der vom Bund erlassenen schiffahrtsrechtlichen Vorschriften für die Rheinstrecke zwischen Basel
 und Rheinfelden sowie auf die Bundesgesetzgebung über die Binnenschiffahrt,
 den Gewässerschutz, das Eisenbahnwesen und den Zoll, beschliessen im Einvernehmen mit den Schweizerischen Bundesbahnen:
 I.
@@ -69,6 +76,34 @@ Das Hafengebiet umfasst im Kanton Basel-Stadt:
 1
 2
 
+SGS 262
+SGS 487
+
+86 - 1.1.2011
+
+2
+
+421.13
+
+3
+
+a.
+
+den Rheinhafen St. Johann mit zugehörendem Zufahrtsgleis, welcher sich
+linksrheinisch von oberhalb der Dreirosenbrücke (Rhein-km 167,8) bis zur
+Landesgrenze mit Frankreich (Rhein-km 168,4) erstreckt und landseits durch
+Umzäunungen und wasserseits durch eine 50 m vom Ufer entfernte Linie im
+Rhein begrenzt wird;
+den Rheinhafen Kleinhüningen mit der Güterbahn (Hafenbahn) bis zum Rangierbahnhof des Badischen Bahnhofes; er erstreckt sich rechtsrheinisch von
+oberhalb der Dreirosenbrücke (Rhein-km 167,7 bzw. Ende Auszugsgleis) bis
+zur Landesgrenze mit der Bundesrepublik Deutschland (Rhein-km 170,0)
+und wird landseits durch Umzäunungen und wasserseits durch eine 50 m
+vom Ufer entfernte Linie im Rhein begrenzt.
+
+3
+
+b.
+
 §3
 Hafengebiet im Kanton Basel-Landschaft
 Das Hafengebiet umfasst im Kanton Basel-Landschaft:
@@ -79,23 +114,16 @@ Schleusen Birsfelden (Rhein-km 162,8) und werden landseits durch Umzäunungen un
 begrenzt;
 b. die an die Hafenbahn angeschlossenen Teile des Industrieareals Sternenfeld.
 
-SGS 262
-SGS 487
-
-80 - 1.1.2008
-
 II.
 
 Hafenbehörden
 
 §4
 Rheinschiffahrtsamt
+1
 Hafenbehörde ist das kantonale Rheinschiffahrtsamt Basel.
 2
 Zum Rheinschiffahrtsamt gehören das Hafenbüro Baselland, die Schiffsmeldestellen, die Signalstation, der Eichdienst und der Schiffahrts- und Hafenpolizeidienst.
-
-1
-
 §5
 Aufgaben und Befugnisse
 1
@@ -104,60 +132,30 @@ und der Vollzug der schiffahrts- und hafenpolizeilichen Vorschriften.
 2
 Das Rheinschiffahrtsamt trifft die Verfügungen, zu denen es gemäss den eidgenössischen und kantonalen Schiffahrtsvorschriften sowie der Hafenordnung
 ermächtigt ist oder die zur Abwendung einer gegenwärtigen Gefahr oder zur
-Beseitigung einer Störung des Schiffahrts- und Hafenbetriebes erforderlich werden. Es kann verbindliche W eisungen an alle sich im Hafengebiet befindlichen
+Beseitigung einer Störung des Schiffahrts- und Hafenbetriebes erforderlich werden. Es kann verbindliche Weisungen an alle sich im Hafengebiet befindlichen
 Personen erteilen und beantragt – soweit erforderlich in Zusammenarbeit mit den
-Beteiligten – bei den zuständigen Behörden die gebotenen Verkehrsbe-
-
-3
+Beteiligten – bei den zuständigen Behörden die gebotenen Verkehrsbeschränkungen und Verbote.
 
 421.13
 
-schränkungen und Verbote.
-3
 Es erhebt die Gebühren und Abgaben.
-4
 Es ist zuständig für die Erteilung der Bewilligungen für Bau, Änderung und
 Betrieb von Hafen-, Umschlags- und Landungsanlagen inner- und ausserhalb
 des Hafengebietes. Vorbehalten bleiben die baupolizeilichen und zollrechtlichen
 Bewilligungen.
-
 4
-
-421.13
-
-betriebe sind bei Änderungen der Hafenabgaben anzuhören.
-Die Hafenabgaben gemäss Anhang I werden im Kantonsblatt des Kantons
-Basel-Stadt und in der Gesetzessammlung des Kantons Basel-Landschaft veröffentlicht.
-
-6
-
-§9
-Erhebung der Hafenabgaben
-Im Bahnverkehr werden die Hafenabgaben für die im Bahnverkehr zugelassenen Güter aufgrund zusätzlicher Tarifkilometer der Bahnfracht bis zum Bestimmungsort erhoben. Die massgeblichen zusätzlichen Tarifkilometer sind in
-Anhang I Ziffer 1 festgelegt. Ihre Änderung erfolgt im Einvernehmen mit den
-Schweizerischen Bundesbahnen und wird im Eisenbahnamtsblatt veröffentlicht.
-2
-W erden die Hafenabgaben im Bahnverkehr dauernd oder vorübergehend nicht
-mehr durch zusätzliche Tarifkilometer zur Bahnfracht erhoben, so werden sie
-auch im Bahnverkehr in Anhang I festgelegt.
-3
-Im Strassenverkehr werden die Hafenabgaben vom Rheinschiffahrtsamt gemäss Anhang I Ziffer 2 erhoben. Rohrleitungs-, Redler- und andere Beförderungsanlagen, welche aus oder nach dem Hafengebiet führen, sind hinsichtlich
-der Hafenabgaben dem Strassenverkehr gleichgestellt.
-4
-Die Hafenabgaben im Bahnverkehr sind vom Frachtzahler der Bahnfrachten zu
-entrichten. Die Hafenabgaben im Strassenverkehr sind von den Hafen- und
-Umschlagsbetrieben zu entrichten.
-1
 
 §6
 Hafenverwaltung SBB
-1
 Die Schweizerischen Bundesbahnen (SBB) besorgen den Bahnbetrieb im
 Hafengebiet gemäss des Konzessionsbestimmungen, den Vereinbarungen zwischen dem Kanton Basel-Stadt bzw. dem Kanton Basel-Landschaft und den SBB
 über den Bahnbetrieb in den Rheinhafenanlagen sowie der Eisenbahngesetzgebung.
 2
 Die Hafenverwaltung SBB vollzieht die Vorschriften über den Bahnbetrieb und
 übt die Bahnpolizeibefugnisse aus.
+
+1
+
 §7
 Zollverwaltung
 Die Zollkontrolle und die Zollabfertigung im Hafengebiet obliegen den der Direktion des I. Zollkreises in Basel unterstellten Zollinspektoraten Rheinhafen BaselKleinhüningen für den Rheinhafen Kleinhüningen, Rheinhafen Basel-St. Johann
@@ -186,11 +184,36 @@ Häfen beider Kantone, von der Schiffahrtsdirektion des Kantons Basel-Stadt und
 der Direktion des Innern des Kantons Basel-Landschaft vorübergehend ermässigt
 werden.
 5
-Die in den Rheinhäfen ansässigen Reedereien und Hafen- und Umschlags80 - 1.1.2008
+Die in den Rheinhäfen ansässigen Reedereien und Hafen- und Umschlagsbetriebe sind bei Änderungen der Hafenabgaben anzuhören.
+86 - 1.1.2011
 
+4
+
+421.13
+
+6
+
+Die Hafenabgaben gemäss Anhang I werden im Kantonsblatt des Kantons
+Basel-Stadt und in der Gesetzessammlung des Kantons Basel-Landschaft veröffentlicht.
+§9
+Erhebung der Hafenabgaben
+1
+Im Bahnverkehr werden die Hafenabgaben für die im Bahnverkehr zugelassenen Güter aufgrund zusätzlicher Tarifkilometer der Bahnfracht bis zum Bestimmungsort erhoben. Die massgeblichen zusätzlichen Tarifkilometer sind in
+Anhang I Ziffer 1 festgelegt. Ihre Änderung erfolgt im Einvernehmen mit den
+Schweizerischen Bundesbahnen und wird im Eisenbahnamtsblatt veröffentlicht.
+2
+W erden die Hafenabgaben im Bahnverkehr dauernd oder vorübergehend nicht
+mehr durch zusätzliche Tarifkilometer zur Bahnfracht erhoben, so werden sie
+auch im Bahnverkehr in Anhang I festgelegt.
+3
+Im Strassenverkehr werden die Hafenabgaben vom Rheinschiffahrtsamt gemäss Anhang I Ziffer 2 erhoben. Rohrleitungs-, Redler- und andere Beförderungsanlagen, welche aus oder nach dem Hafengebiet führen, sind hinsichtlich
+der Hafenabgaben dem Strassenverkehr gleichgestellt.
+4
+Die Hafenabgaben im Bahnverkehr sind vom Frachtzahler der Bahnfrachten zu
+entrichten. Die Hafenabgaben im Strassenverkehr sind von den Hafen- und
+Umschlagsbetrieben zu entrichten.
 § 10
 Umschlagsanlagen ausserhalb des Hafengebietes
-1
 Die Hafenabgaben werden auch für Güter erhoben, die mit Schiffen an Umschlagsanlagen ausserhalb des Hafengebietes befördert und daselbst an Land
 umgeschlagen oder vom Land auf Schiffe verladen werden.
 2
@@ -198,31 +221,25 @@ Die Schiffahrtsdirektion des Kantons Basel-Stadt und die Direktion des Innern
 des Kantons Basel-Landschaft können jedoch die Hafenabgaben für Umschlagsanlagen ausserhalb des Hafengebietes von Fall zu Fall unter Berücksichtigung
 der eigenen Aufwendungen des Umschlagbetriebes für die Erstellung und den
 Unterhalt der Anlagen, des Ufers und der Zu- und Abfuhrwege angemessen ermässigen und bei Änderung der Verhältnisse diese entsprechend neu festsetzen.
+
+1
+
 § 11
 Weitere Gebühren
+1
 Für den Schiffahrts- und Hafenbetrieb und den Eichdienst werden weitere, in
 den Anhängen festgelegte Gebühren erhoben.
 2
 Im Bahnverkehr werden weitere Gebühren nach den Tarife der Schweizerischen
 Transportunternehmungen erhoben, soweit in der Betriebsvorschrift für den
 Bahnverkehr in den Rheinhäfen keine abweichende Regelung vorgesehen ist.
-1
-
-§ 12
-Verkehrsstatistik Auskunftspflicht
-Die inner- und ausserhalb des Hafengebietes niedergelassenen Hafen- und Um-
 
 5
 
 421.13
 
-6
-
-schlagsbetriebe sowie die Eigentümer, Reeder und Führer der Schiffe haben dem
 Rheinschiffahrtsamt alle verlangten Auskünfte und Angaben über die ankommenden und abgehenden Schiffe und deren Ladungen sowie die Zu- und Abfuhr der
 Ladungen in den Umschlagsanlagen in der vom Rheinschiffahrtsamt vorgeschriebenen Form zu erteilen.
-
-1
 
 IV.
 
@@ -238,7 +255,7 @@ deren Ausführungserlasse zuwiderhandeln oder W eisungen der Behörden nicht
 befolgen, den Aufenthalt im Hafengebiet vorübergehend oder dauernd zu untersagen. Vorbehalten bleiben die bahnpolizeilichen Befugnisse der Bahnorgane.
 2
 Personen, die im Hafengebiet nicht beschäftigt sind oder sich nicht in Begleitung von Personal eines Hafen- oder Umschlagsbetriebes, der Hafenverwaltung
-SBB oder der Zollverwaltung befinden, dürfen sich im Hafengebiet nur mit Bewilligung des Rheinschiffahrtsamtes ausserhalb der öffentlichen Strassen und W ege
+SBB oder der Zollverwaltung befinden, dürfen sich im Hafengebiet nur mit Bewilligung des Rheinschiffahrtsamtes ausserhalb der öffentlichen Strassen und Wege
 aufhalten.
 3
 Sportveranstaltungen, Feuerwerke, Festlichkeiten und ähnliche Veranstaltungen
@@ -256,16 +273,21 @@ e. ohne behördliche Bewilligung im Bereich des Hafengebietes zu fischen;
 f. im Bereich des Hafengebietes Schusswaffen aller Art unbefugt zu gebrauchen;
 g. Abfälle und W aren aller Art zu verbrennen und Grasböschungen abzubrennen.
 5
+
 Die Regierungsräte können auf dem Hafengebiet ihres Kantons weitere polizeiliche Bestimmungen erlassen und der allgemeinen Sicherheit dienende Anordnungen treffen.
 
-§ 14
+§ 12
+Verkehrsstatistik Auskunftspflicht
+Die inner- und ausserhalb des Hafengebietes niedergelassenen Hafen- und Umschlagsbetriebe sowie die Eigentümer, Reeder und Führer der Schiffe haben dem
+86 - 1.1.2011
 
-Ordnung in den Betrieben
-
-80 - 1.1.2008
+6
 
 421.13
 
+§ 14
+Ordnung in den Betrieben
+1
 Die Betriebsleiter der Hafen- und Umschlagsbetriebe und die Führer der Schiffe
 haben dafür zu sorgen, dass die Bestimmungen der Hafenordnung befolgt werden und dass in den Betrieben und an Bord der Schiffe Ordnung und Sicherheit
 herrschen.
@@ -309,16 +331,18 @@ Behälter für den aus Schiffen herrührenden Haushaltkehricht an den Abfuhrtage
 zu den dafür bestimmten Plätzen zu verbringen. Die Schiffsführer und Schiffsbesatzungen haben den Haushaltkehricht der Schiffe in den hiefür vorgesehenen
 Behältern abzugeben.
 6
-Feste, flüssige oder gasförmige Güter und Sachen aller Art, insbesondere Treibund Brennstoffe, die in Hafengewässer oder in das Hafenareal gelangen, sind
+Feste, flüssige oder gasförmige Güter und Sachen aller Art, insbesondere Treib-
 
 7
 
 421.13
 
+und Brennstoffe, die in Hafengewässer oder in das Hafenareal gelangen, sind
 vom Verursacher nach den W eisungen der zuständigen Behörden zu entfernen
 oder auf seine Kosten entfernen zu lassen.
 § 16
 Feuer- und Explosionsschutz
+1
 An allen mit entsprechenden Hinweisschildern gekennzeichneten Orten darf
 weder geraucht noch offenes Feuer oder Licht angezündet werden.
 2
@@ -328,8 +352,6 @@ Feuerpolizei durchgeführt werden.
 Bei Eisbildung muss am Liegeplatz eines Schiffes wenigstens 1 W asserloch für
 die Brandbekämpfung eisfrei gehalten werden. Die W asserlöcher sind zu sichern
 und zu kennzeichnen.
-1
-
 § 17
 Schäden, Hindernisse und Unfälle
 Schäden an öffentlichen Hafenanlagen und -einrichtungen sind vom Verursacher auf eigene Kosten zu beheben. Das Rheinschiffahrtsamt kann die Schadensbehebung auf Kosten des Verursachers veranlassen.
@@ -351,15 +373,31 @@ zur Leistung einer Sicherheit in der Grösse des angerichteten Schadens verhalte
 6
 Schwere Unfälle an Land und an Bord von Schiffen, die Sicherheit beeinträchtigende Betriebsstörungen im Hafengebiet und an Bord von Schiffen, Beschädigungen von Hafenanlagen und -einrichtungen sowie das Freiwerden
 gefährlicher Güter sind dem Rheinschiffahrtsamt unverzüglich zu melden.
+1
+
+§ 18
+Warenverkauf und Hausieren
+Das Zubringen, Verkaufen und Feilhalten von Lebens- und Genussmitteln sowie
+von Betriebsmitteln an Schiffe mit Versorgungsbooten bedürfen der Bewilligung
+des Rheinschiffahrtsamtes.
+
+1
+
+86 - 1.1.2011
 
 8
 
 421.13
 
-dürfen der Bewilligung des Rheinschiffahrtsamtes.
+9
+
+Der Strassenverkauf und das Hausieren mit W aren aller Art im Hafengebiet bedürfen der Bewilligung des Rheinschiffahrtsamtes.
+3
 Vorbehalten bleiben weitere gewerbe- und lebensmittelpolizeiliche Vorschriften.
 
 3
+
+2
 
 V.
 
@@ -378,43 +416,25 @@ Vorbehalten bleiben die zollrechtlichen Vorschriften.
 
 1
 
-1
-
-§ 18
-Warenverkauf und Hausieren
-Das Zubringen, Verkaufen und Feilhalten von Lebens- und Genussmitteln sowie
-von Betriebsmitteln an Schiffe mit Versorgungsbooten bedürfen der Bewilligung
-des Rheinschiffahrtsamtes.
-2
-Der Strassenverkauf und das Hausieren mit W aren aller Art im Hafengebiet be-
-
-1
-
-80 - 1.1.2008
-
 § 20
 Regelung des Schiffsverkehrs
+1
 Das Rheinschiffahrtsamt regelt den Schiffsverkehr im Hafengebiet.
 2
 Der Schiffsverkehr im Rheinhafen Basel-Kleinhüningen ist im einzelnen in Anhang V geregelt.
-
-1
-
 § 21
 Bewilligung zum Einlaufen und Anlegen
+1
 Der Bewilligung des Rheinschiffahrtsamtes für die Einfahrt in ein Hafenbecken
 und das Anlegen an einer Umschlags- oder Liegestelle am Rhein innerhalb des
 Hafengebietes bedürfen:
 a. Schiffe, deren Räume während der Fahrt beschädigt worden sind (Leckage);
 b. brennende Schiffe und Schiffe, bei denen Brandverdacht besteht;
 c. Schiffe, welche Güter der Gefahrenklasse Ia, Ib, Ic, Id und VII der Verordnung über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) befördern.
-
-1
-
 2
-
 Vorbehalten bleiben weitergehende Vorschriften gemäss den §§ 22 Absatz 1,
 23 Absatz 2 und 30 Absatz 2.
+
 § 22
 Beschränkung der Hafenbenützung
 W enn das Hafengebiet überlastet ist, kann das Rheinschiffahrtsamt Schiffe auf
@@ -424,14 +444,9 @@ erfolgt eine vorsorgliche Anmeldung bei den Schiffsmeldestellen zwecks Eintragun
 Das Rheinschiffahrtsamt kann anordnen, dass Schiffe innerhalb von 48 Stunden
 seit Beendigung ihrer Ent- oder Beladung oder einer Reparatur das Hafengebiet
 zu verlassen haben. Es kann stillgelegten oder vorübergehend ausser Betrieb gezogenen Schiffen das Verbleiben im Hafengebiet untersagen.
-
 1
 
-9
-
 421.13
-
-3
 
 Es kann für ankommende und abgehende Schiffe anordnen, dass sie pro angefangene 200 Tonnen Ladung je nur 1 W erktag als Lade- oder Löschfrist in Anspruch nehmen dürfen. Als W erktag zählt der Tag zu 24 Stunden, und zwar von
 Montag 05.00 Uhr bis Samstag 21.00 Uhr. Die Frist beginnt mit dem auf das Eintreffen bei der Lade- oder Löschstelle folgenden W erktag.
@@ -439,8 +454,10 @@ Montag 05.00 Uhr bis Samstag 21.00 Uhr. Die Frist beginnt mit dem auf das Eintre
 W erden die Lade- oder Löschfristen überschritten oder verlässt ein Schiff das
 Hafengebiet nicht innerhalb der vorgesehenen Frist, kann das Rheinschiffahrtsamt den Eigentümer, Reeder und Führer des Schiffes zur Bezahlung eines
 Platzgeldes gemäss Anhang II Ziffer 2 verpflichten.
+
 § 23
 Liegevorschriften
+1
 Die Schiffe sollen vor ihrer Umschlagsstelle anlegen und, sofern dies nicht möglich ist, die gekennzeichneten Liegeplätze benutzen. Das Rheinschiffahrtsamt
 kann den Schiffen Liegeplätze zuweisen.
 2
@@ -459,12 +476,32 @@ trockenen Gütern dienen, von Tankschiffen, die Lichter und Zeichen gemäss den
 Von Schiffen, welche die Lichter und Zeichen gemäss den §§ 3.22 und 3.38 der
 Rheinschiffahrtpolizeiverordnung führen, haben alle anderen Schiffe einen freien
 Abstand von mindestens 50 m einzuhalten.
+§ 24
+Festmachen, Landgänge, Verholen
+Alle Schiffe müssen fachgerecht vertäut werden. Zum Festmachen dürfen nur
+die dazu bestimmten Anbindevorrichtungen benützt werden. Bei Hochwasser und
+Eisgang sind die erforderlichen zusätzlichen Sicherungsmassnahmen zu treffen.
+2
+Auf Strom muss jedes Schiff (sofern kein Ankerverbot besteht) verankert und
+nach Möglichkeit für sich allein am Ufer befestigt werden.
+3
+Der Verkehr auf dem W asser, den Uferwegen, Bermen, Treppen und Steigleitern darf durch das Festmachen und Anlegen der Schiffe nicht mehr als notwendig behindert werden.
+4
+An Hochwasserpollern angebrachte Drähte, ausgelegte Schiffsplanken und sonstige Verbindungen zwischen Schiff und Land, welche den Verkehr auf den Uferwegen behindern oder gefährden, sind bei Tag und bei Nacht mit geeigneten Mitteln zu kennzeichnen.
+5
+Landgänge wie Planken, Laufstege, Leitern und dergleichen müssen verkehrs1
+
+86 - 1.1.2011
 
 10
 
 421.13
 
-sicher sein. Bei Dunkelheit und unsichtigem W etter sind sie, soweit erforderlich,
+11
+
+421.13
+
+sicher sein. Bei Dunkelheit und unsichtigem Wetter sind sie, soweit erforderlich,
 zu beleuchten.
 6
 Liegen mehrere Schiffe nebeneinander, müssen die Schiffsführer der dem Ufer
@@ -477,23 +514,11 @@ Reeders und Führers des Schiffes ausführen lassen.
 8
 Ohne Einwilligung des Schiffsführers darf ein festgemachtes Schiff nur bei drohender Gefahr durch Dritte losgemacht oder verholt werden.
 
-1
+a.
 
-§ 24
-Festmachen, Landgänge, Verholen
-1
-Alle Schiffe müssen fachgerecht vertäut werden. Zum Festmachen dürfen nur
-die dazu bestimmten Anbindevorrichtungen benützt werden. Bei Hochwasser und
-Eisgang sind die erforderlichen zusätzlichen Sicherungsmassnahmen zu treffen.
-2
-Auf Strom muss jedes Schiff (sofern kein Ankerverbot besteht) verankert und
-nach Möglichkeit für sich allein am Ufer befestigt werden.
-3
-Der Verkehr auf dem W asser, den Uferwegen, Bermen, Treppen und Steigleitern darf durch das Festmachen und Anlegen der Schiffe nicht mehr als notwendig behindert werden.
-4
-An Hochwasserpollern angebrachte Drähte, ausgelegte Schiffsplanken und sonstige Verbindungen zwischen Schiff und Land, welche den Verkehr auf den Uferwegen behindern oder gefährden, sind bei Tag und bei Nacht mit geeigneten Mitteln zu kennzeichnen.
-5
-Landgänge wie Planken, Laufstege, Leitern und dergleichen müssen verkehrs80 - 1.1.2008
+die Umschlagsstelle mit 2 Tankschiffen belegt ist, von denen eines oder beide umgeschlagen werden;
+ein Schiff an der Umschlagsstelle stilliegt oder umschlägt, das die Lichter
+und Zeichen gemäss den §§ 3.21 und 3.37 der Rheinschiffahrtpolizeiverordnung (Blaulicht/Blaukegel) führt.
 
 § 25
 Bewachen der Schiffe
@@ -532,16 +557,6 @@ Treibstoffen, Schmiermitteln und Trinkwasser anzulegen, wenn
 
 1
 
-11
-
-421.13
-
-a.
-
-die Umschlagsstelle mit 2 Tankschiffen belegt ist, von denen eines oder beide umgeschlagen werden;
-ein Schiff an der Umschlagsstelle stilliegt oder umschlägt, das die Lichter
-und Zeichen gemäss den §§ 3.21 und 3.37 der Rheinschiffahrtpolizeiverordnung (Blaulicht/Blaukegel) führt.
-
 b.
 
 2
@@ -568,26 +583,24 @@ Es ist verboten, andere Schiffe zu bebunkern, wenn die Umschlagsstelle durch
 ein Schiff gemäss § 31 Buchstabe b belegt ist.
 § 28
 Gebrauch der Schiffsschrauben
+1
 Im Hafengebiet dürfen die Schiffsschrauben festgemachter Motorschiffe nicht
 betrieben werden. Das Rheinschiffahrtsamt kann Ausnahmen bewilligen.
 2
 Zur Vermeidung schädlicher Veränderungen der Hafensohle sowie zum Schutz
 der Hafenanlagen und anderer Schiffe dürfen in Fahrt befindliche Schiffe im
 Hafengebiet ihre Schrauben nur mit verminderter Geschwindigkeit drehen lassen.
-
-1
-
 § 29
 Lagerschiffe
-1
 Lagerschiffe, W erkstattschiffe, schwimmende Geräte und Anlagen sowie sonstwie schwimmfähig gemachte Gegenstände dürfen nicht im Hafengebiet liegen.
 2
 Das Rheinschiffahrtsamt kann Ausnahmen bewilligen und Platzgeld gemäss
 Anhang II Ziffer 3 erheben.
 3
 Vorbehalten bleiben die zollrechtlichen Vorschriften.
+1
 
-80 - 1.1.2008
+86 - 1.1.2011
 
 12
 
@@ -595,6 +608,7 @@ Vorbehalten bleiben die zollrechtlichen Vorschriften.
 
 § 30
 Personen- und Kleinschiffahrt
+1
 Das Rheinschiffahrtsamt kann für die Benützung der von ihm verwalteten Anlagen für die Personenschiffahrt eine Anlegegebühr gemäss Anhang II Ziffer 5
 erheben.
 2
@@ -604,8 +618,6 @@ im Hafengebiet stillzuliegen.
 3
 Kleinfahrzeuge des öffentlichen Dienstes sowie zu Schiffen und Hafen-/Umschlagsbetrieben gehörige Kleinfahrzeuge, die schiffahrtsbetriebliche Aufgaben
 erfüllen, dürfen die Hafengewässer befahren.
-
-1
 
 VI.
 
@@ -661,7 +673,6 @@ Für Schiffe gemäss § 31 Buchstaben b und c weist das Rheinschiffahrtsamt die
 Liege- und Umschlagsplätze von Fall zu Fall an.
 § 34
 Belegen der Umschlagsstellen
-1
 W ährend des Umschlags dürfen gleichzeitig höchstens 2 Tankschiffe gemäss
 § 31 Buchstabe a nebeneinander liegen, sofern keine abweichenden örtlichen
 Vorschriften bestehen. Dabei haben Tankschiffe, welche die Lichter und Zeichen
@@ -685,7 +696,9 @@ Schiffen eingehalten werden muss.
 Befindet sich an einer Umschlagsstelle für Id-Güter ein Tankschiff gemäss § 31
 Buchstabe b, das die Lichter und Zeichen gemäss § 3.22 Ziffer 1 Buchstabe b
 und § 3.38 der Rheinschiffahrtpolizeiverordnung (rotes springendes Licht/roter
-80 - 1.1.2008
+1
+
+86 - 1.1.2011
 
 14
 
@@ -726,7 +739,6 @@ ständig mindestens 2 fachkundige Betriebsangehörige der Umschlagsstelle einges
 Die mit der Beaufsichtigung des Umschlags eingesetzten Betriebsangehörigen
 der Umschlagsfirma haben jede festgestellte Missachtung der Sicherheitsvorschriften seitens der Schiffsbesatzung dem Schiffsführer zu melden. Sorgt dieser
 nicht unverzüglich für die Beachtung der Sicherheitsvorschriften, muss der Güterumschlag unterbrochen werden.
-
 1
 
 § 36
@@ -769,7 +781,6 @@ Unterstellgefässe ordnungsgemäss entleert, und an den Rohrleitungen müssen
 die Blindflanschen aufgeschraubt sein.
 § 37
 Pflichten der Umschlagsfirma beim Umschlag
-1
 An der Umschlagsstelle darf das Zeichen "Pumpen frei" erst erscheinen, nachdem sich das Überwachungspersonal visuell davon überzeugt hat, dass alle
 beweglichen Umschlagsleitungen zwischen der Landanlage und dem Schiff ordnungsgemäss erstellt sind.
 2
@@ -787,7 +798,9 @@ werden.
 Bewegliche Teile einer Umschlagsleitung müssen in ihrer gesamten Länge stets
 sichtbar und bei Dunkelheit während des Umschlags ausreichend beleuchtet
 sein.
-80 - 1.1.2008
+1
+
+86 - 1.1.2011
 
 16
 
@@ -809,6 +822,7 @@ entsprechen und darf während 15 Minuten nicht weniger als 10 bar betragen. Die
 Nummer des beweglichen Leitungsstückes und die Prüfdaten der Druckproben
 sind auf einem Flansch einzuschlagen. Die Prüfungsergebnisse sind in einem
 Kontrollbuch einzutragen und mit Datum und Unterschrift des Prüfers zu versehen. Das Kontrollbuch ist der zuständigen Behörde auf Verlangen vorzulegen.
+
 § 38
 Schiffsanschlüsse
 1
@@ -836,16 +850,14 @@ Die Verwendung schiffseigener Schläuche ist nur beim Umschlag ausserhalb
 der Tankumschlagsanlagen gestattet. Dabei darf nur solches Schlauchmaterial
 verwendet werden, welches innerhalb der letzten 12 Monate einer Druckprobe in
 Höhe des 1,5fachen Nenndrucks unterworfen wurde und wofür sich ein entsprechender Nachweis an Bord befindet.
-§ 39
-
-Feuer- und Rauchverbot auf Tankschiffen
 
 17
 
 421.13
 
+§ 39
+Feuer- und Rauchverbot auf Tankschiffen
 1
-
 Auf Deck aller Tankschiffe, die nicht gasfrei sind, ist während ihres Aufenthaltes
 im Hafengebiet das Rauchen und Halten von Feuern verboten.
 2
@@ -888,11 +900,13 @@ Strassenverkehr
 
 § 43
 Öffnungszeiten für Lastwagenverkehr
-1
 Die Rheinhäfen beider Basel sind für den Lastwagenverkehr an W erktagen von
 06.00 bis 19.00 Uhr geöffnet und in den übrigen Zeiten geschlossen, sofern das
 Rheinschiffahrtsamt keine Ausnahmen bewilligt.
-80 - 1.1.2008
+
+1
+
+86 - 1.1.2011
 
 18
 
@@ -903,26 +917,25 @@ Rheinschiffahrtsamt keine Ausnahmen bewilligt.
 Die Lade- und Löschzeiten der Umschlagsbetriebe werden durch die Öffnungszeiten für den Lastwagenverkehr nicht berührt.
 § 44
 Fahrgeschwindigkeiten und Parkieren
+1
 Die zuständige Behörde kann für den Strassenverkehr im Hafengebiet Geschwindigkeitsbeschränkungen anordnen.
 2
 Auf öffentlichen Strassen und Plätzen im Hafengebiet dürfen nur Lastwagen
 und Anhänger parkieren, die zwecks Beladen und Entladen von Gütern in das
 Hafengebiet gelangen, und nur solange ihr Aufenthalt für diese Zwecke erforderlich ist. Ausserhalb der Öffnungzeiten der Rheinhäfen für den Lastwagenverkehr ist das Parkieren von Lastwagen und Anhängern untersagt. Das Rheinschiffahrtsamt kann Ausnahmen bewilligen.
-1
-
 § 45
 Umschlag von Gütern
+1
 Lastwagen und Anhänger, die auf chaussierten Gleisen im Bereich der Laderampen Güter laden oder entladen, haben beim Herannahen eines Schienenfahrzeuges sowie auf Weisung der Bahnorgane die Gleise zu verlassen.
 2
 Es ist untersagt, auf öffentlichen Strassen und Plätzen ausserhalb des Bereichs
 der Laderampen Lastwagen und Anhänger zu beladen und zu entladen oder
 Güter direkt von einem Strassenfahrzeug in ein anderes umzuladen. Das Rheinschiffahrtsamt kann Ausnahmen bewilligen.
 
-1
-
 VIII. Bahnverkehr
 § 46
 Zugelassene Transporte
+1
 Auf den Hafenbahnen werden nur die für den W asserumschlags-, Lager- und
 Reexpeditionsverkehr der Hafenniederlassungen und die für den Verkehr mit den
 Anschliessern bestimmten Sendungen in W agenladungen befördert.
@@ -930,30 +943,27 @@ Anschliessern bestimmten Sendungen in W agenladungen befördert.
 Zugelassen werden auch Transporte ab und nach Anschlussgleisen von Firmen
 und W arenhandel, Fabrikations-, Verarbeitungs- und Lagerbetrieben, für welche
 vom Kanton im Einvernehmen mit den SBB Anschlussgleisverträge gemäss Anschlussgleisgesetz abgeschlossen werden.
-
-1
-
 § 47
 Gleisbezeichnung und -benützung; Anschlussgleis
-1
 Die Bezeichnung der Gleise als Lade- und Betriebsgleise ist Sache der Hafenverwaltung SBB im Einvernehmen mit dem Rheinschiffahrtsamt. Die Benützung
 von Betriebsgleisen als Ladegleise ist nur mit Zustimmung der Hafenverwaltung
 SBB gestattet. Davon ausgenommen sind die auf privatem oder auf Baurechtsareal erstellten Gleise, für welche vom Kanton im Einvernehmen mit den SBB
 Verträge abgeschlossen werden.
 2
-Grundsätzlich stehen den Hafenniederlassungen nur die Ladegleise im Berei-
+Grundsätzlich stehen den Hafenniederlassungen nur die Ladegleise im Bereiche ihres Baurechtsareals zur Verfügung.
+
+1
 
 19
 
 421.13
 
-che ihres Baurechtsareals zur Verfügung.
+3
+
 Die Mitbenützung der Gleise im Bereiche der Nachbarfirma ist in gegenseitigem
 Einvernehmen der betreffenden Nachbarfirmen von Fall zu Fall zu gestatten.
 4
 Bei Meinungsverschiedenheiten über die Benützung der Gleise gemäss den Absätzen 2 und 3 entscheidet die Hafenverwaltung SBB.
-
-3
 
 § 48
 Rangierdienst
@@ -977,7 +987,6 @@ Bei Kranbewegungen ist auf den Rangierdienst Rücksicht zu nehmen. Der Umschlag 
 7
 Der Rangierdienst der SBB hat den Vorrang vor den Rangierdiensten der
 Hafenniederlassungen und Anschliesser.
-
 1
 
 IX.
@@ -996,20 +1005,18 @@ Basel-Stadt und vom Regierungsrat des Kantons Basel-Landschaft geändert werden.
 
 Inkrafttreten
 Aufhebung bisherigen Rechts
-
-80 - 1.1.2008
+1
+Diese Hafenordnung tritt am 1. Januar 1978 in Kraft.
+86 - 1.1.2011
 
 20
-1
+2
 
 421.13
 
-Diese Hafenordnung tritt am 1. Januar 1978 in Kraft.
 Auf diesen Zeitpunkt werden die Hafenordnung vom 2./22./30. Juni 1959 für die
 Rheinhäfen beider Basel und die Verordnung vom 17. November 1970 betreffend
 Erhebung von Anlegegebühren für die internationale Personenschiffahrt aufgehoben.
-
-2
 
 21
 
@@ -1065,7 +1072,7 @@ Die Hafenabgabe beträgt in Franken per 1000 kg für:
 
 Fassung vom 16. September 1993 (GS 31.359), in Kraft seit 1. Januar 1994.
 
-80 - 1.1.2008
+86 - 1.1.2011
 
 22
 Aktivkohle (Holzkohle)
@@ -1277,9 +1284,6 @@ Ton (Lehm)
 Tonerde
 Torf
 Umzugsgut
-
-1.90
-
 Verpackungen, gebraucht,
 Ortsverkehr (ausgen. Container)
 W agendecken, gebraucht
@@ -1292,16 +1296,16 @@ Zichorienwurzeln, -schnitzel
 Ziegel, roh
 Zinkhaltige Rückstände
 
+1.90
+1.90
+2.30
+2.30
+1.90
+2.30
+1.90
+2.30
 –.–
 
-1.90
-2.30
-2.30
-1.90
-2.30
-1.90
-2.30
-
 –.–
 1.90
 2.30
@@ -1312,110 +1316,37 @@ Zinkhaltige Rückstände
 1.90
 2.30
 
-251 Für alle übrigen, vorstehend nicht aufgeführten Güter beträgt die Hafenabgabe 2.50 Fr. per 1000 kg.
+25 1 Für alle übrigen, vorstehend nicht aufgeführten Güter beträgt die Hafenabgabe 2.50 Fr. per 1000 kg.
+
+Anhang II2
+
+1
+2
+
+Fassung vom 16. September 1993 (GS 31.359), in Kraft seit 1. Januar 1994.
+Aufgehoben am 4. Dezember 2008 / 13. Januar 2009 (GS 37.219), mit Wirkung ab 1. Januar 2009.
+
+86 - 1.1.2011
 
 24
-
-Anhang II1:
-Verschiedene Gebühren im Schiffahrts- und Hafenbetrieb
-1
-
-Gebühren für die Eichaufnahmen zur Ermittlung des Gewichtes
-der Schiffsladung (§ 11 Absatz 1 der Hafenordnung)
-11 Die Eichgebühren betragen innerhalb der regulären Arbeitszeiten:
-Montag – Donnerstag 07.00 bis 12.00 und 13.15 bis 17.00 Uhr
-Freitag 07.00 bis 12.00 und 13.15 bis 16.30 Uhr
-je 40 Fr. für eine Leereichung und für eine Volleichung.
-12 Die Eichgebühren betragen ausserhalb der in Ziffer 11 aufgeführten Zeiten:
-Montag – Freitag 05.00 bis 21.00 Uhr je 150 Fr. und
-Samstag 05.00 Uhr bis 17.00 Uhr je 225 Fr.
-für eine Leereichung und für eine Volleichung.
-121 Eichaufnahmen gemäss Ziffer 12 sind vor 10.45 bzw. 16.00 Uhr anzumelden.
-122 An Sonntagen und gesetzlichen Feiertagen wird nicht geeicht.
-123 Eichaufnahmen gemäss Ziffer 12 erfolgen im Rahmen der personellen und
-zeitlichen Möglichkeiten.
-13 Im Bereich der baselstädtischen Rheinhäfen wird auf dem Strom nur geeicht, wenn das Schiff auf dem Strom ladet oder löscht und der W asserstand
-am Pegel Rheinfelden 3,5 m nicht überschreitet.
-14 Für angesetzte oder angefangene Eichungen, die aus Gründen, die beim
-Gesuchsteller oder beim Schiff liegen, nicht durchgeführt werden können,
-werden die Gebühren gemäss Ziffer 11 bzw. 12 erhoben.
-2
-21
-
-22
-3
-31
-
-1
-
-Fassung vom 16. September 1993 (GS 31.359), in Kraft seit 1. Januar 1994.
-
-80 - 1.1.2008
-
-421.13
-
-1
-
-Platzgelder für Überschreiten der Liegefristen (§ 22 Absatz 4
-der Hafenordnung)
-Das Platzgeld für die Überschreitung der Liegefristen beträgt für alle Schiffstypen 8 Rp. pro Tonne Tragfähigkeit und Tag oder pro Kubikmeter W asserverdrängung und Tag, mindestens aber 80 Fr. pro Tag.
-Angebrochene Tage werden ganz berechnet.
-Platzgelder für Lagerschiffe, Werkstattschiffe usw. (§ 29 Absatz
-2 der Hafenordnung)
-Das Platzgeld für die Haltung von Lagerschiffen, W erkstattschiffen, schwimmenden Geräten oder sonstigen schwimmfähig gemachten Gegenständen
-beträgt für alle Schiffstypen 1,1 Rp. pro Tonne Tragfähigkeit und Tag oder
-pro Kubikmeter W asserverdrängung und Tag.
-
-Fassung vom 16. September 1993 (GS 31.359), in Kraft seit 1. Januar 1994.
-
-25
-
-421.13
-
-32
-
-Angebrochene Tage werden ganz berechnet.
-
-4
-
-Platzgelder für Kleinfahrzeuge (§ 30 Absatz 2 der
-Hafenordnung)
-Das Platzgeld für Kleinfahrzeuge beträgt 15 Fr. pro Tag.
-Angebrochene Tage werden ganz berechnet.
-
-41
-42
-51
-51
-
-52
-
-53
-
-2
-
-Anlegegebühr für die internationale Personenschifffahrt (§ 30
-Absatz 1 der Hafenordnung)
-Die Gebühr für Personenschiffe mit Passagier-Kabinenbetten beträgt bei
-einer Liegezeit bis zu 24 Stunden 3.80 Fr. pro Passagierbett, jedoch mindestens 193.70 Fr.. Für alle weiteren 24 Stunden oder einen Bruchteil davon
-beträgt die Anlegegebühr 60% des vorstehenden Gebührensatzes. Diese
-Ansätze beruhen auf dem Stand des Landesindexes der Konsumentenpreise vom Dezember 2005.
-Die Gebühr für Personenschiffe ohne Kabinenbetten beträgt bei einer Liegezeit bis zu 4 Stunden 160 Fr. und bei einer solchen von über 4 bis 24
-Stunden 300 Fr. pro Schiff. Für alle weiteren 24 Stunden oder einen Bruchteil davon beträgt die Gebühr 160 Fr.
-Für Strombezüge ab den Landanlagen wird eine Gebühr von 26 Rp./kW h
-verrechnet. Personenschiffe dürfen ihre bordeigenen Stromaggregate während der Liegezeit nicht benützen. Die Rheinschifffahrtsdirektion kann auf
-begründetes Gesuch Ausnahmen bewilligen.
-
-26
 
 421.13
 
 Anhang III1:
 Vorschriften über die An- und Abmeldung der dem Gütertransport
-dienenden Schiffe
-(§ 19 der Hafenordnung)
+dienenden Schiffe (§ 19 der Hafenordnung)
+
+25
+
+421.13
+
+Anhang IV
+Bunker-Auftrag
+(§ 27 Absatz 2 der Hafenordnung)
+
 Jeder Schiffsführer hat die Ankunft sowie die Abfahrt seines Schiffes in den
 Rheinhäfen beider Basel nach den folgenden Vorschriften zu melden:
+Der unterzeichnete Schiffsführer/Stellvertreter*
 1
 11
 12
@@ -1450,32 +1381,8 @@ die Abfahrt nach Schalterschluss statt, muss die Abmeldung vorher erfolgen.
 5
 Besondere Bestimmungen
 Für Schiffe, die ausserhalb der Schalterstunden ankommen und wieder wegfahren, hat die An- und Abmeldung durch die Umschlagsfirma innert der nächsten 2
-Schalterstunden zu erfolgen. Schiffe, die in mehr als einem Hafen (Kleinhüningen, St. Johann, Birsfelden/Au) löschen oder laden, sind bei den entsprechenden Meldestellen an- und abzumelden. Schiffe, die von den Häfen Kleinhüningen und Birsfelden/Au nach Kaiseraugst fahren, haben sich bei der zuständi1
-2
-
-Fassung vom 7. Januar 2002 (GS 34.394); am 2. Juli 2002 (GS 34.551) rückwirkend in Kraft gesetzt seit 1. Januar 2001.
-Fassung vom 11. Dezember 2007 (GS 36.435), in Kraft seit 31. Dezember 2007.
-
-80 - 1.1.2008
-
+Schalterstunden zu erfolgen. Schiffe, die in mehr als einem Hafen (Kleinhüningen, St. Johann, Birsfelden/Au) löschen oder laden, sind bei den entsprechenden Meldestellen an- und abzumelden. Schiffe, die von den Häfen Kleinhüningen und Birsfelden/Au nach Kaiseraugst fahren, haben sich bei der zuständigen Meldestelle abzumelden.
 1
-
-Fassung vom 30. August 1983 (GS 28.339), in Kraft seit 1. Januar 1984.
-
-27
-gen Meldestelle abzumelden.
-
-421.13
-
-28
-
-421.13
-
-Anhang IV
-Bunker-Auftrag
-(§ 27 Absatz 2 der Hafenordnung)
-
-Der unterzeichnete Schiffsführer/Stellvertreter*
 
 Name:
 
@@ -1495,11 +1402,13 @@ Basel/Birsfelden/Au*), den
 Stempel der Umschlagsfirma
 * Nichtzutreffendes streichen.
 
-80 - 1.1.2008
+Fassung vom 30. August 1983 (GS 28.339), in Kraft seit 1. Januar 1984.
+
+86 - 1.1.2011
 
 Unterschrift:
 
-29
+26
 
 421.13
 
@@ -1520,6 +1429,19 @@ zu folgenden Zeiten in Betrieb: Montag bis Freitag 05.00–21.00 Uhr, Samstag 05
 
 24
 25
+
+27
+
+421.13
+
+33 An den beiden Enden des Zufahrtskanals zum Hafenbecken II befinden
+sich Lichtsignalanlagen. Sie dienen der Regelung der Ein- und Ausfahrt
+zum oder vom Hafenbecken II. Solange rotes festes Licht gezeigt wird, ist
+die Durchfahrt durch den Zufahrtskanal in Richtung dieses Lichtes gesperrt.
+W ird grünes festes Licht gezeigt, ist die Durchfahrt in dieser Richtung frei.
+34 W erden an den in den Ziffern 31 und 33 erwähnten Signalanlagen keine
+Lichter gezeigt, hat sich die Schiffahrt entsprechend den Vorschriften von
+§ 6.16 Ziffer 1 der Rheinschiffahrtpolizeiverordnung zu verhalten.
 
 Weisungen für den Schiffsverkehr bei der Einfahrt in den
 Rheinhafen Basel-Kleinhüningen, Rhein-km 169,90
@@ -1547,22 +1469,9 @@ Licht gezeigt, ist die Ausfahrt nach dem Rhein verboten. W ird grünes festes
 Licht gezeigt, ist die Ausfahrt nach dem Rhein frei.
 32 Beabsichtigen Schiffe, die gleichzeitig aus den Hafenbecken I und II kommen, den Hafen zu verlassen, hat das aus Richtung Hafenbecken II kommende Schiff Vortritt.
 
-80 - 1.1.2008
+86 - 1.1.2011
 
-30
-
-421.13
-
-33 An den beiden Enden des Zufahrtskanals zum Hafenbecken II befinden
-sich Lichtsignalanlagen. Sie dienen der Regelung der Ein- und Ausfahrt
-zum oder vom Hafenbecken II. Solange rotes festes Licht gezeigt wird, ist
-die Durchfahrt durch den Zufahrtskanal in Richtung dieses Lichtes gesperrt.
-W ird grünes festes Licht gezeigt, ist die Durchfahrt in dieser Richtung frei.
-34 W erden an den in den Ziffern 31 und 33 erwähnten Signalanlagen keine
-Lichter gezeigt, hat sich die Schiffahrt entsprechend den Vorschriften von
-§ 6.16 Ziffer 1 der Rheinschiffahrtpolizeiverordnung zu verhalten.
-
-31
+28
 
 421.13
 
@@ -1594,5 +1503,3 @@ Flammendurchschlagsiebe) gesichert sind.
 Auf dem Entgasungsplatz gelten, mit Ausnahme der in den Ziffern 3 und 4
 gewährten Erleichterungen, die gleichen Sicherheitsvorschriften wie beim
 Umschlag.
-
-80 - 1.1.2008
