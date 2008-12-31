@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2008-02-18"
-source: "https://www.lexfind.ch/tolv/79307/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/79308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -162,91 +162,90 @@ nach Art. 27 StVG gehandelt
 wird
 Umschreibung
 
-ermächtigte Beamte
-und Angestellte
+ermächtigte Beamte und
+Angestellte
 gesetzliche Grundlage
 
 Volkswirtschaftsdepartement Verlängerung der erweiterten
 Ladenöffnungszeiten für
 Autobahnraststätten
 
-Art. 10 Abs. 2 des Gesetzes
-über Ruhetag und
+Art. 10 Abs. 2 des
+Leiter der Abteilung
+Gesetzes über Ruhetag und Ausländer/Gewerbe des
+Amtes für Wirtschaft
 Ladenöffnung
 
-Leiter der Abteilung
-Ausländer/Gewerbe
-des Amtes für
-Wirtschaft
-
 Volkswirtschaftsdepartement - Bewilligung zum vorzeitigen
-Art. 1 der Vollzugsverordnung Bereichsleiter und
+Art. 1 der
 Projektbeginn
-zur Bundesgesetzgebung über Sachbearbeiter der
+Vollzugsverordnung zur
 - Abschluss von Teil- und
-Investitionshilfe für Berggebiete Abteilung
-Schlusszahlungsvereinbarungen
-Standortförderung
+Bundesgesetzgebung über
+Schlusszahlungsvereinbarungen Investitionshilfe für
 - Fristverlängerungen für die
-des Amtes für
-Einreichung von Sicherheiten und
-Wirtschaft
-Schlussabrechnungen
+Berggebiete
+Einreichung von Sicherheiten
+und Schlussabrechnungen
 - Auszahlung von
 Zinskostenbeiträgen nach
 Förderverordnung
-Volkswirtschaftsdepartement jährliche Aufteilung der kantonalen
-Art. 1 der Vollzugsverordnung Leiter des Amtes für
-Zusicherungslimite auf die Regionen zur Bundesgesetzgebung über Wirtschaft
-Investitionshilfe für Berggebiete
+
+Bereichsleiter und
+Sachbearbeiter der
+Abteilung
+Standortförderung des
+Amtes für Wirtschaft
+
+Volkswirtschaftsdepartement jährliche Aufteilung der kantonalen Art. 1 der
+Leiter des Amtes für
+Zusicherungslimite auf die
+Wirtschaft
+Vollzugsverordnung zur
+Regionen
+Bundesgesetzgebung über
+Investitionshilfe für
+Berggebiete
 Volkswirtschaftsdepartement Ausübung der Klägerrechte in
 Art. 50 des
 Kantonsoberförster
-Strafverfahren bei Widerhandlungen Strafprozessgesetzes
-gegen umweltrelevante
-Bestimmungen des Waldrechts
-Volkswirtschaftsdepartement Zustimmung zum Verbot der
-Art. 33 Abs. 4 der
-Leiter des Amtes für
-Angelfischerei sowie Regelung der
-Natur, Jagd und
-Fischereiverordnung; Art. 3
-Fischereiausübung in öffentlichen
-Abs. 2 der Verordnung über die Fischerei
-Badeanstalten und Häfen
-Fischerei im Bodensee-Obersee
-Volkswirtschaftsdepartement Entscheid über Massnahmen
-Art. 50 Abs. 2 der
-Leiter des Amtes für
-zugunsten der Fischerei bei
-Natur, Jagd und
-Fischereiverordnung
-Verleihung von
-Fischerei
-Wassernutzungsrechten
-Volkswirtschaftsdepartement Genehmigung von
-Art. 14 des Gesetzes über die Leiter Abteilung
-Bewirtschaftungsverträgen,
-Natur- und
-Abgeltung ökologischer
-Auszahlungslisten und
-Leistungen und Anhang 2 der Landschaftsschutz
-Vernetzungsprojekten für die
-Verordnung über die Abgeltung des Amtes für Natur,
-Abgeltung von ökologischen
+Strafverfahren bei
+Strafprozessgesetzes
+Widerhandlungen gegen
+umweltrelevante Bestimmungen
+des Waldrechts
+Volkswirtschaftsdepartement Regelung der Fischereiausübung in Art. 3 Abs. 2 der
+Leiter des Amtes für Natur,
+öffentlichen Badeanstalten und
 Jagd und Fischerei
-ökologischer Leistungen
+Verordnung über die
+Häfen
+Fischerei im BodenseeObersee
+Volkswirtschaftsdepartement Genehmigung von
+Art. 14 des Gesetzes über Leiter des Amtes für Natur,
+Bewirtschaftungsverträgen,
+die Abgeltung ökologischer Jagd und Fischerei sowie
+Auszahlungslisten und
+Leistungen und Anhang 2 Leiter der Abteilung NaturVernetzungsprojekten für die
+und Landschaftsschutz des
+der Verordnung über die
+Abgeltung von ökologischen
+Amtes für Natur, Jagd und
+Abgeltung ökologischer
 Leistungen; Antrag für
+Fischerei
+Leistungen
 Bundesbeiträge
 Volkswirtschaftsdepartement Ausübung der Rechte eines Klägers Art. 50 des
-Leiter Abteilung
+Leiter und zuständiger
 bei Widerhandlungen gegen
-Natur- und
+Abteilungsleiter des Amtes
 Strafprozessgesetzes
 Bestimmungen des Umweltrechts
-Landschaftsschutz
-des Amtes für Natur,
-Jagd und Fischerei
+für Natur, Jagd und
+sowie in Jagd- und
+Fischerei
+Fischereiangelegenheiten
 
 Dienststellen
 
@@ -588,30 +587,35 @@ Besonderheit: Weisungen
 betreffend Weinlesekontrolle und
 kontrollierte Ursprungsbezeichnung
 Registrierung von Präparatoren und Art. 62 Abs. 2 und 3 der
-Stellvertreter des Amtsleiters
 Bewilligung von Ausnahmen für
 Jagdverordnung
-(Adjunkt Jagd)
-den gewerbsmässigen Handl
-Krebsfang mit Reusen sowie
-Art. 35 Abs. 1 und Art. 35 Abs. 3 Stellvertreter des Amtsleiters
-Bewilligung des Fischfangs mit
-i.V.m. Abs. 2 Bst. Ziff. 4 sowie (Adjunkt Fischerei
-elektrischem Strom und
-Art. 43 der Fischereiverordnung
-Bewilligung der Elektrofischerei
+den gewerbsmässigen Handel
+Bewilligung zum Krebsfang sowie Art. 15 Abs. 1 und Art. 19 der
+Bewilligung besonderer Geräte und Fischereiverordnung
+Fangmethoden für
+fischereiwirtschaftliche und
+wissenschaftliche Zwecke
 Bewilligungen und Verfügungen
 Art. 22 Abs. 1 und 2 des
-Leiter Abteilung Natur- und
 nach dem Bundesgesetz über den
-Bundesgesetzes über den Natur- Landschaftsschutz
-Natur- und Heimatschutz und nach und Heimatschutz; Art. 3 Abs. 1
+Bundesgesetzes über den NaturNatur- und Heimatschutz und nach und Heimatschutz; Art. 3 Abs. 1
 der Naturschutzverordnung
 und 2, Art. 4 Abs. 2, Art. 5
 Abs. 1, Art. 9 Abs. 1, Art. 11
 Abs. 1 und 3, Art. 23 Abs. 2 und
 Art. 26 der
 Naturschutzverordnung
+
+Leiter der Abteilung Jagd
+des Amtes für Natur, Jagd
+und Fischerei
+Leiter der Abteilung Jagd
+des Amtes für Natur, Jagd
+und Fischerei
+
+Leiter der Abteilung Naturund Landschaftsschutz des
+Amtes für Natur, Jagd und
+Fischerei
 
 Anhang 313
 Departement des Innern
@@ -624,10 +628,9 @@ Namen nach
 Art. 27 StVG
 gehandelt wird
 Umschreibung
+gesetzliche Grundlage
 
 ermächtigte Beamte und Angestellte
-
-gesetzliche Grundlage
 
 Departement Fristverlängerung zur
 Art. 15 Abs. 3 und Art. 45
@@ -978,12 +981,6 @@ Betriebsbewilligung für
 Kinder- und
 Jugendeinrichtungen
 
-Amt für
-Soziales
-
-Schliessung von
-Behinderteneinrichtungen
-
 Art. 6 ff. der eidgenössischen Verordnung über die Leiter der Abteilung
 Aufnahme von Pflegekindern;
 Kinder, Jugend und
@@ -997,10 +994,18 @@ Art. 2 Abs. 1 und Art. 8 der Verordnung über
 Sozialhilfe des Amtes für
 Soziales
 Kinder- und Jugendheime
+
+Amt für
+Soziales
+
+Schliessung von
+Behinderteneinrichtungen
+
 Art. 11 Abs. 2 der Verordnung über
+Behinderteneinrichtungen
+
 Leiter der Abteilung
 Alter und Behinderung
-Behinderteneinrichtungen
 des Amtes für Soziales
 
 Anhang 414
@@ -1032,14 +1037,6 @@ Bildungsdepartement Wahl und dienstrechtliche Verfügungen
 (ohne Beförderung und Kündigung) für
 das Verwaltungs- und Dienstpersonal
 der Mittelschulen
-Bildungsdepartement Wahl und dienstrechtliche Verfügungen
-(ohne Beförderung und Kündigung) für
-das Verwaltungs- und Dienstpersonal
-der Berufsbildungszentren
-Bildungsdepartement Wahl und dienstrechtliche Verfügungen
-(ohne Beförderung und Kündigung) für
-die Leitungen der Berufs- und
-Laufbahnberatungen
 
 gesetzliche Grundlage
 
@@ -1056,25 +1053,33 @@ Art. 6 Abs. 3 der Verordnung über Rektor der Mittelschule
 den Staatsdienst und Art. 92
 Abs. 1 des
 Staatsverwaltungsgesetzes
+
+Bildungsdepartement Wahl und dienstrechtliche Verfügungen
+(ohne Beförderung und Kündigung) für
+das Verwaltungs- und Dienstpersonal
+der Berufsbildungszentren
+
 Art. 6 Abs. 3 der Verordnung über Rektor des
 Berufsbildungszentrums
 den Staatsdienst und Art. 92
 Abs. 1 des
 Staatsverwaltungsgesetzes
-Art. 6 Abs. 3 der Verordnung über Leiter des Amtes für
+Bildungsdepartement Wahl und dienstrechtliche Verfügungen Art. 6 Abs. 3 der Verordnung über Leiter des Amtes für
+(ohne Beförderung und Kündigung) für den Staatsdienst und Art. 92
 Berufsbildung
-den Staatsdienst und Art. 92
+die Leitungen der Berufs- und
 Abs. 1 des
+Laufbahnberatungen
 Staatsverwaltungsgesetzes
-Art. 6 Abs. 3 der Verordnung über Leiter der Zentralstelle
-für Berufsberatung
-den Staatsdienst und Art. 92
-
 Bildungsdepartement Wahl und dienstrechtliche Verfügungen
 (ohne Beförderung und Kündigung) für
 das Personal der Berufs- und
-Abs. 1 des
 Laufbahnberatungen
+
+Art. 6 Abs. 3 der Verordnung über Leiter der Zentralstelle
+für Berufsberatung
+den Staatsdienst und Art. 92
+Abs. 1 des
 Staatsverwaltungsgesetzes
 
 Bildungsdepartement Genehmigung des Stellenplans der
@@ -1211,9 +1216,10 @@ Berufsbildung
 
 Dienststellen
 Dienststelle, für die nach Art. 27
-StVG gehandelt wird
 
 Angelegenheit nach Art. 27 StVG
+
+StVG gehandelt wird
 Umschreibung
 
 Stipendienabteilung
@@ -1258,83 +1264,70 @@ Gesetzgebung über die
 Lotterien und die
 gewerbsmässigen Wetten
 Finanzdepartement Vertretung in den Rechtsverfahren des
-Departementes und dessen Dienststellen
-
-Finanzdepartement Ernennung der Blitzschutzkontrolleure
-
-Finanzdepartement Genehmigung von rechtsetzenden Erlassen
-und Vereinbarungen betreffend
-Wasserversorgung
-Finanzdepartement Erteilung der Zustimmung zur Vergütung von
-Überzeit, die von Mitarbeitern in den
-Besoldungsklassen 23 und höher oder von
-Hauswarten geleistet worden ist
-Finanzdepartement Verbleib in der Versicherungskasse für das
-Staatspersonal beim Übertritt in eine andere
-öffentliche oder gemeinnützige Institution
-sowie Verlängerung des Anspruchs auf eine
-Waisenrente
-
 Klage in
+Leiter des Rechtsdienstes
+Departementes und dessen Dienststellen
 Mietstreitigkeiten,
 Rechtsmittel gegen
 Urteile
+Finanzdepartement Ernennung der Blitzschutzkontrolleure
 Art. 29 Abs. 3 des
+Leiter des Amtes für
+Feuerschutz
 Gesetzes über den
 Feuerschutz
+Finanzdepartement Genehmigung von rechtsetzenden Erlassen
 Art. 6 des
+Direktor der
+und Vereinbarungen betreffend
+Gebäudeversicherungsanstalt
 Gemeindegesetzes
-
-Leiter des Rechtsdienstes
-
-Art. 70 Bst. b i.V.m.
-Art. 24 Abs. 2 der
-Verordnung über den
-Staatsdienst
-Art. 23 Abs. 2 und
-Art. 48 Abs. 3 der
-Verordnung über die
-Versicherungskasse für
-das Staatspersonal
-
+Wasserversorgung
+Finanzdepartement Erteilung der Zustimmung zur Vergütung von Art. 70 Bst. b i.V.m.
 Leiter des Personalamtes
-
+Überzeit, die von Mitarbeitern in den
+Art. 24 Abs. 2 der
+Besoldungsklassen 23 und höher oder von
+Verordnung über den
+Hauswarten geleistet worden ist
+Staatsdienst
+Finanzdepartement Verbleib in der Versicherungskasse für das
+Art. 23 Abs. 2 und
+Leiter des Personalamtes
+Staatspersonal beim Übertritt in eine andere
+Art. 48 Abs. 3 der
+öffentliche oder gemeinnützige Institution
+Verordnung über die
+sowie Verlängerung des Anspruchs auf eine
+Versicherungskasse für
+Waisenrente
+das Staatspersonal
 Finanzdepartement Abschluss von Verträgen über den Kauf und
+Leiter der Abteilung
 Verkauf von Grundstücken, Begründung
+Liegenschaften des Amtes
 beschränkter dinglicher Rechte (insbesondere
+für Vermögensverwaltung
 Abschluss von Grunddienstbarkeits- und
 Grundlastverträgen) sowie Vollzug der
 Grundbuchgeschäfte im Bereich des
 Sondervermögens (Pensionskassen und
 Gebäudeversicherungsanstalt)
-Finanzdepartement Einreichung von Baugesuchen, Gestaltungsund Überbauungsplänen sowie Ergreifen von
+Finanzdepartement Einreichung von Baugesuchen, GestaltungsLeiter der Abteilung
+und Überbauungsplänen sowie Ergreifen von
+Liegenschaften des Amtes
 Rechtsmitteln im Bereich des
+für Vermögensverwaltung
 Sondervermögens (Pensionskassen und
 Gebäudeversicherungsanstalt)
 Finanzdepartement Zuschlag und Widerruf sowie Befugnisse nach Öffentliches
+Leiter der Abteilung
 Art. 5 dieses Erlasses im Bereich des
 Beschaffungswesen
+Liegenschaften des Amtes
 Sondervermögens (Pensionskassen und
+für Vermögensverwaltung
 Gebäudeversicherungsanstalt)
-
-Leiter des Amtes für
-Feuerschutz
-Direktor der
-Gebäudeversicherungsanstalt
-
-Leiter des Personalamtes
-
-Leiter der Abteilung
-Liegenschaften des Amtes
-für Vermögensverwaltung
-
-Leiter der Abteilung
-Liegenschaften des Amtes
-für Vermögensverwaltung
-
-Leiter der Abteilung
-Liegenschaften des Amtes
-für Vermögensverwaltung
 
 Dienststellen
 
@@ -1346,13 +1339,32 @@ Angelegenheit nach Art. 27 StVG
 
 Umschreibung
 
+gesetzliche Grundlage
+
 Amt für
-Begründung, Änderung und
+Begründung, Änderung und Art. 35 Abs. 3 Ziff. 1 der
 Vermögensverwaltung Löschung von
+Finanzhaushaltsverordnung
 Grundpfandrechten
+
 Amt für
 Abschluss und Kündigung
 Vermögensverwaltung der Geschäftsmietverträge
+
+ermächtigte Beamte und Angestellte
+
+Stellvertreter des Amtsleiters
+(Leiter der Abteilung
+Liegenschaften) oder
+Stellvertreter des Leiters der
+Abteilung Liegenschaften
+Leiter der Abteilung
+Liegenschaften oder Stellvertreter
+des Leiters der Abteilung
+Liegenschaften
+Mitarbeiter der Abteilung
+Liegenschaften
+
 Amt für
 Abschluss und Kündigung
 Vermögensverwaltung der Wohnmietverträge sowie
@@ -1360,20 +1372,33 @@ rechtsgeschäftlicher Verkehr
 mit den Mietern
 Amt für
 Vertretung in
+Mitarbeiter der Abteilung
 Vermögensverwaltung Schlichtungsverhandlungen
+Liegenschaften
 Amt für
 Erhebung von Einsprachen
+Mitarbeiter der Abteilung
 Vermögensverwaltung und Rekursen in Bau- und
+Liegenschaften
 Strassensachen
 Amt für
 Verkehr mit Unternehmern
+Mitarbeiter der Abteilung
 Vermögensverwaltung und Handwerkern
+Liegenschaften
 (Baukontrolle, Abnahme,
 Wahrnehmung der
 Mängelrechte usw.)
 Steueramt
-Veranlagungsverfahren und
+Veranlagungsverfahren und Art. 111 , 112 , 176 , 177 und 178 Hauptabteilungsleiter,
 Steuerveranlagungen
+Abteilungsleiter,
+des Steuergesetzes;
+Steuerkommissär,
+Art. 130 und 131 des
+Fachmann/Fachfrau
+Bundesgesetzes über die direkte
+Bundessteuer
 
 Steueramt
 
@@ -1382,110 +1407,45 @@ Steuerrechnungen,
 Steuerrückerstattungen und
 Zinsen
 
-ermächtigte Beamte und
-Angestellte
-
-gesetzliche Grundlage
-
-Art. 35 Abs. 3 Ziff. 1 der
-Finanzhaushaltsverordnung
-
-Stellvertreter des Amtsleiters
-(Leiter der Abteilung
-Liegenschaften)
-Leiter der Abteilung
-Liegenschaften
-Mitarbeiter der Abteilung
-Liegenschaften
-
-Mitarbeiter der Abteilung
-Liegenschaften
-Mitarbeiter der Abteilung
-Liegenschaften
-Mitarbeiter der Abteilung
-Liegenschaften
-
-Art. 111 , 112 , 176 , 177 und 178 Hauptabteilungsleiter,
-Abteilungsleiter,
-des Steuergesetzes;
-Steuerkommissär,
-Art. 130 und 131 des
-Fachmann/Fachfrau
-Bundesgesetzes über die direkte
-Bundessteuer
 Art. 210 ff. des Steuergesetzes;
+Art. 160 ff. des Bundesgesetzes
+über die direkte Bundessteuer
+
 Hauptabteilungsleiter,
-Art. 160 ff. des Bundesgesetzes über Abteilungsleiter,
-Steuerkommissär,
-die direkte Bundessteuer
-Sachbearbeiter Bezug
+Abteilungsleiter,
+Steuerkommissär, Sachbearbeiter
+Bezug
 
 Steueramt
 
 Vertretung im Steuerbezug
 
 Art. 216 ff. des Steuergesetzes;
+Art. 165 ff. des Bundesgesetzes
+über die direkte Bundessteuer
+
+Steueramt
+
 Hauptabteilungsleiter
-Art. 165 ff. des Bundesgesetzes über Spezialsteuern, Abteilungsleiter
+Spezialsteuern, Abteilungsleiter
 und Sachbearbeiter Bezug,
-die direkte Bundessteuer
 Mitarbeiter der Rechtsabteilung
-
-Steueramt
-
-Verfügungen über
-Grundstückwerte
-Einspracheverfahren und entscheide sowie Vertretung
-in Rekurs- und
-Beschwerdesachen
-
-Art. 178bis des Steuergesetzes
-
-Steueramt
-
-Steueramt
-Steueramt
-
-Steueramt
-
-Steueramt
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
-Steueramt
-
 Hauptabteilungsleiter,
 Steuerkommissär
 Hauptabteilungsleiter,
 Abteilungsleiter,
 Steuerkommissär,
-Fachmann/Fachfrau,
-Mitarbeiter der Rechtsabteilung
+Fachmann/Fachfrau, Mitarbeiter
+der Rechtsabteilung
 
-Art. 181 , 182 und 222 des
-Steuergesetzes;
+Verfügungen über
+Art. 178bis des Steuergesetzes
+Grundstückwerte
+Einspracheverfahren und - Art. 181 , 182 und 222 des
+entscheide sowie Vertretung Steuergesetzes;
+in Rekurs- und
 Art. 134, 135 und 142 des
+Beschwerdesachen
 Bundesgesetzes über die direkte
 Bundessteuer; Art. 53 bis 55 des
 Gesetzes über die
@@ -1499,12 +1459,10 @@ Mitarbeiter der Rechtsabteilung
 Beschwerdesachen
 Abs. 1 des Gesetzes über die
 Verwaltungsrechtspflege
-Bussenverfügungen wegen
-Art. 256 des Steuergesetzes;
+Bussenverfügungen wegen Art. 256 des Steuergesetzes;
 Hauptabteilungsleiter,
 Verletzung von
-Abteilungsleiter,
-Art. 174 des Bundesgesetzes über
+Art. 174 des Bundesgesetzes über Abteilungsleiter,
 Verfahrenspflichten
 Steuerkommissär
 die direkte Bundessteuer
@@ -1519,49 +1477,51 @@ Bundessteuer
 Entscheide über Revisionen Art. 197 des Steuergesetzes;
 Hauptabteilungsleiter,
 Art. 149 des Bundesgesetzes über Abteilungsleiter,
-Steuerkommissär, Mitarbeiter
+Steuerkommissär, Mitarbeiter der
 die direkte Bundessteuer
-der Rechtsabteilung
+Rechtsabteilung
 Berichtigungen
 Art. 198 des Steuergesetzes;
 Hauptabteilungsleiter,
-Abteilungsleiter,
-Art. 150 des Bundesgesetzes über
-Steuerkommissär, Mitarbeiter
+Art. 150 des Bundesgesetzes über Abteilungsleiter,
+Steuerkommissär, Mitarbeiter der
 die direkte Bundessteuer
-der Rechtsabteilung
+Rechtsabteilung
 Verfügungen über die
 Art. 13, 14, 71 und 72 des
 Hauptabteilungsleiter,
-Feststellung der Steuerpflicht Steuergesetzes;
+Feststellung der
 Abteilungsleiter,
-Steuerkommissär, Mitarbeiter
+Steuergesetzes;
+Steuerpflicht
+Steuerkommissär, Mitarbeiter der
 Art. 3, 4, 50 und 51 des
-der Rechtsabteilung
+Rechtsabteilung
 Bundesgesetzes über die direkte
 Bundessteuer
 Verfügungen über die
-Art. 165 Abs. 3 des Steuergesetzes; Hauptabteilungsleiter,
+Art. 165 Abs. 3 des
+Hauptabteilungsleiter,
 Verweigerung der
-Art. 114 Abs. 4 des Bundesgesetzes Abteilungsleiter,
+Abteilungsleiter,
+Steuergesetzes;
 Akteneinsicht
-Steuerkommissär, Mitarbeiter
+Art. 114 Abs. 4 des Bundesgesetzes Steuerkommissär, Mitarbeiter der
+Rechtsabteilung
 über die direkte Bundessteuer
-der Rechtsabteilung
 Verfügungen über
-Art. 199 bis 202 des Steuergesetzes; Abteilungsleiter und
+Art. 199 bis 202 des
+Hauptabteilungsleiter,
 Nachsteuern
-Fachmann/Fachfrau für
-Art. 151 und 153 des
-Nachsteuern und Steuerstrafen
-Bundesgesetzes über die direkte
+Steuergesetzes; Art. 151 und 153 Steuerkommissär
+des Bundesgesetzes über die direkte
 Bundessteuer
 Verfügungen über Stundung Art. 224 des Steuergesetzes;
 Hauptabteilungsleiter
 und Erlass
 Spezialsteuern, Abteilungsleiter
 Art. 166 und 167 des
-Bezug, Gruppenleiter und
+Bezug, Abteilungsleiter und
 Bundesgesetzes über die direkte
 Sachbearbeiter Stundung und
 Bundessteuer
@@ -1570,20 +1530,22 @@ Verfügungen über
 Art. 225 des Steuergesetzes;
 Hauptabteilungsleiter,
 Sicherstellungen
-Abteilungsleiter,
-Art. 169 des Bundesgesetzes über
-Steuerkommissär, Mitarbeiter
+Art. 169 des Bundesgesetzes über Abteilungsleiter,
+Steuerkommissär, Mitarbeiter der
 die direkte Bundessteuer
-der Rechtsabteilung
-Eröffnung und Durchführung Art. 257 ff. des Steuergesetzes;
-Abteilungsleiter und
-der Strafuntersuchung, Erlass Art. 182 und 183 des
-Fachmann/Fachfrau für
-von Strafbescheiden und
-Nachsteuern und Steuerstrafen
+Rechtsabteilung
+Eröffnung und
+Art. 257 ff. des Steuergesetzes;
+Mitarbeiter der Rechtsabteilung
+Durchführung der
+und Fachmann/Fachfrau für
+Art. 182 und 183 des
+Strafuntersuchung, Erlass
+Verfahrensbussen
 Bundesgesetzes über die direkte
-Strafverfügungen
+von Strafbescheiden und
 Bundessteuer
+Strafverfügungen
 Verfügungen über die
 Art. 186 und 188 des
 Abteilungsleiter und
@@ -1599,8 +1561,7 @@ Abteilungsleiter und
 Quellensteuersachen
 Fachmann/Fachfrau für
 Steuergesetzes;
-Quellensteuern
-Art. 139 des Bundesgesetzes über
+Art. 139 des Bundesgesetzes über Quellensteuern
 die direkte Bundessteuer
 Verfügungen über den
 Art. 190 des Steuergesetzes
@@ -1609,23 +1570,63 @@ Steueraufschub zufolge
 Fachmann/Fachfrau für
 Ersatzbeschaffung
 Grundstückgewinnsteuern
+
+Steueramt
+
+Steueramt
+Steueramt
+
+Steueramt
+
+Steueramt
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
+Steueramt
+
 Aufnahme von amtlichen
-Art. 204 des Steuergesetzes;
-Abteilungsleiter ErbschaftsInventaren
-und Schenkungssteuern,
-Art. 154 des Bundesgesetzes über
-Fachmann/Fachfrau für
-die direkte Bundessteuer
-Inventarisationen
+Inventaren
 
 Steueramt
 
 Siegelung
 
-Art. 208 Abs. 2 des Steuergesetzes; Abteilungsleiter ErbschaftsArt. 156 Abs. 2 des Bundesgesetzes und Schenkungssteuern,
+Art. 204 des Steuergesetzes;
+Art. 154 des Bundesgesetzes über
+die direkte Bundessteuer
+
+Abteilungsleiter Erbschafts- und
+Schenkungssteuern,
 Fachmann/Fachfrau für
-über die direkte Bundessteuer
 Inventarisationen
+Art. 208 Abs. 2 des
+Abteilungsleiter Erbschafts- und
+Schenkungssteuern,
+Steuergesetzes;
+Art. 156 Abs. 2 des Bundesgesetzes Fachmann/Fachfrau für
+Inventarisationen
+über die direkte Bundessteuer
 
 Anhang 616
 Baudepartement
@@ -1659,10 +1660,6 @@ im Bereich des Sondervermögens (Pensionskassen
 und Gebäudeversicherungsanstalt) und über
 Liegenschaften von Strassenprojekten und im
 Strassenunterhalt
-Baudepartement Erhebung und Rückzug von Einsprachen und
-Rechtsmitteln bei Baubewilligungsverfahren von
-Dritten, soweit kantonale Liegenschaften im
-Verwaltungsvermögen betroffen sind
 
 ermächtigte Beamte
 und Angestellte
@@ -1732,17 +1729,14 @@ Kantonsbaumeister
 
 Kantonsbaumeister
 
-Kantonsbaumeister
-
+Baudepartement Erhebung und Rückzug von Einsprachen und
+Rechtsmitteln bei Baubewilligungsverfahren von
+Dritten, soweit kantonale Liegenschaften im
+Verwaltungsvermögen betroffen sind
 Baudepartement Erlass von Verfügungen nach der Verordnung über
 das öffentliche Beschaffungswesen über
 Ausschreibungen, Ausschluss von Anbietern und
 Abbruch des Verfahrens
-
-Leiter der Zentralen
-Dienste des
-Hochbauamtes
-
 Baudepartement Abschluss der Verträge (über Kauf und Verkauf von
 Grundstücken, Regelung von Dienstbarkeiten und
 Grundlasten, Vormerkungen, Anmerkungen und
@@ -1758,18 +1752,22 @@ Baudepartement Erhebung und Rückzug von Straf- und Zivilklagen
 mit kantonalen Hochbauten sowie Kantons- und
 Nationalstrassen
 Baudepartement Persönliche Anzeige nach Strassengesetz
+Baudepartement Unterzeichnung der Zahlungsanweisungen im
+Zusammenhang mit dem Zahlungsverkehr mit dem
+Bundesamt für Strassen und mit dem Bundesamt für
+Umwelt
 
+Kantonsbaumeister
+
+Leiter der Zentralen
+Dienste des
+Hochbauamtes
 Leiter und
 Mitarbeiter Büro für
 Landerwerb/Dienst
 für
 Grundstückgeschäfte
 des Tiefbauamtes
-
-Baudepartement Unterzeichnung der Zahlungsanweisungen im
-Zusammenhang mit dem Zahlungsverkehr mit dem
-Bundesamt für Strassen und mit dem Bundesamt für
-Umwelt
 
 Kantonsbaumeister
 und
@@ -1865,12 +1863,8 @@ Art. 10 des Gesetzes über die Leiter des Amtes für
 Kantonsgrenze
 Umwelt und Energie
 Gewässernutzung
+
 Baudepartement Verleihung von Wassernutzungsrechten
-
-Art. 13 des Gesetzes über die Leiter des Amtes für
-Umwelt und Energie
-Gewässernutzung
-
 Baudepartement Verfügung über die gemeinsame Nutzung eines
 Gewässers
 Baudepartement Zustimmung zur Übertragung einer Verleihung
@@ -1880,6 +1874,9 @@ Baudepartement Ausübung der Rechte eines Klägers bei
 Widerhandlungen gegen Bestimmungen des
 Umweltrechts
 
+Art. 13 des Gesetzes über die Leiter des Amtes für
+Umwelt und Energie
+Gewässernutzung
 Art. 20 Abs. 1 des Gesetzes Leiter des Amtes für
 Umwelt und Energie
 über die Gewässernutzung
@@ -1890,10 +1887,9 @@ Art. 51 des Gesetzes über die Leiter des Amtes für
 Umwelt und Energie
 Gewässernutzung
 Art. 50 des
-Strafprozessgesetzes
-
 Leiter des Amtes für
 Umwelt und Energie
+Strafprozessgesetzes
 sowie Leiter
 Rechtsdienst des
 Amtes für Umwelt
@@ -1907,12 +1903,13 @@ Dienststellen
 
 Dienststelle, für die Angelegenheit nach Art. 27 StVG
 nach Art. 27
-StVG gehandelt
-wird
-Umschreibung
 
 ermächtigte Beamte und
 Angestellte
+
+StVG gehandelt
+wird
+Umschreibung
 
 gesetzliche Grundlage
 
@@ -2011,8 +2008,8 @@ Anhang 717
 Sicherheits- und Justizdepartement
 
 Ermächtigte Beamte und Angestellte nach Art. 27 des Staatsverwaltungsgesetzes
-Departement
 
+Departement
 Departement, in
 dessen Namen
 nach Art. 27
@@ -2103,13 +2100,16 @@ Justizdepartement Sektionschefs
 Zivilschutz
 das Militärwesen
 Sicherheits- und Erteilung und Entzug der
+Justizdepartement Anerkennung von
+Schiessvereinen sowie Prüfung
+der Statuten der Schiessvereine
+
 Art. 125 Abs. 1 des
 Leiter des Amtes für Militär und
-Justizdepartement Anerkennung von
 eidgenössischen
 Zivilschutz
-Schiessvereinen sowie Prüfung Militärgesetzes; Art. 19 und
-der Statuten der Schiessvereine 51 der eidgenössischen
+Militärgesetzes; Art. 19 und
+51 der eidgenössischen
 Schiessverordnung
 
 Dienststellen
@@ -2374,13 +2374,13 @@ Ermächtigte Beamte und Angestellte nach Art. 27 des Staatsverwaltungsgesetzes
 Departement
 Departement, in dessen
 Namen nach Art. 27
+StVG gehandelt wird
 
 ermächtigte Beamte und
 Angestellte
 
 Angelegenheit nach Art. 27 StVG
 
-StVG gehandelt wird
 Umschreibung
 
 gesetzliche Grundlage
@@ -2492,7 +2492,9 @@ Abteilung Gifte und Stoffe
 1 nGS 39-65; nGS 41-38. In Vollzug ab 1. Oktober2004. Geändert durch Abschnitt II des IV. Nachtrags
 zum GeschR vom 31. Mai 2005, nGS 40-48, (sGS 141.3); Nachtrag vom 31. Januar 2006, nGS 41-23; II.
 Nachtrag vom 9. Mai 2006, nGS 41-37; Abschnitt II Ziff. 1 des VI. Nachtrags zum GeschR vom
-30. Oktober 2007, nGS 42-101 (sGS 141.3); III. Nachtrag vom 12. Februar 2008, nGS 43-48.
+30. Oktober 2007, nGS 42-101 (sGS 141.3); III. Nachtrag vom 12. Februar 2008, nGS 43-48IV. Nachtrag
+vom 23. Dezember 2008, nGS 44-2; Art. 31 der Fischereiverordnung vom 2. Dezember 2008, nGS 44-32
+(sGS 854.11).
 2 sGS 140.1.
 3 sGS 951.1.
 4 sGS 151.2.
@@ -2503,10 +2505,10 @@ Nachtrag vom 9. Mai 2006, nGS 41-37; Abschnitt II Ziff. 1 des VI. Nachtrags zum 
 9 Geändert durch VI. Nachtrag zum GeschR.
 10 nGS 38-29 (sGS 141.41).
 11 Geändert durch VI. Nachtrag zum GeschR.
-12 Geändert durch VI. Nachtrag zum GeschR.
+12 Geändert durch Fischereiverordnung (sGS 854.11).
 13 Fassung gemäss III. Nachtrag.
 14 Geändert durch VI. Nachtrag zum GeschR
-15 Geändert durch VI. Nachtrag zum GeschR.
+15 Geändert durch IV. Nachtrag.
 16 Geändert durch VI. Nachtrag zum GeschR
 17 Geändert durch VI. Nachtrag zum GeschR.
 18 Geändert durch VI. Nachtrag zum GeschR.
