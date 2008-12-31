@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20070501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les médicaments et les dispositifs médicaux
 812.21
 
 (Loi sur les produits thérapeutiques, LPTh)
-du 15 décembre 2000 (Etat le 1er mai 2007)
+du 15 décembre 2000 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, de la Constitution1,
@@ -195,8 +195,10 @@ b.
 
 ajoute des médicaments aux aliments pour animaux.
 
-2 Le Conseil fédéral règle les dérogations au régime de l’autorisation. Il peut notamment:
+2 Le
 
+Conseil fédéral règle les dérogations au régime de l’autorisation. Il peut
+notamment:
 a.
 
 soumettre à une autorisation cantonale ou à l’obligation d’annoncer la fabrication de médicaments d’après une formule magistrale, une formule officinale ou une formule propre à l’établissement, conformément à la Pharmacopée ou à une autre pharmacopée ou un formularium reconnus par l’institut
@@ -587,8 +589,8 @@ médicaments à importer, l’institut peut délivrer ces pièces aux personnes 
 
 8
 
-Nouvelle teneur selon le ch. 17 de l'annexe à la loi du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.0).
+Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 18 mars 2005 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RS 631.0).
 
 Médicaments et les dispositifs médicaux
 
@@ -824,13 +826,14 @@ Autorisation du commerce de gros
 1 Quiconque fait le commerce de gros de médicaments doit posséder une autorisa-
 
 tion délivrée par l’institut.
-2 L’autorisation est délivrée:
 
 11
 
 812.21
 
 Substances thérapeutiques
+
+2 L’autorisation est délivrée:
 
 a.
 
@@ -2504,11 +2507,10 @@ Dispositions transitoires
 publique, par l’Office vétérinaire fédéral et par l’Office intercantonal de contrôle des
 médicaments sont valables pendant cinq ans au plus à compter de la date de l’entrée
 en vigueur de la présente loi.
-2 Les autorisations cantonales de médicaments sont valables pendant sept ans à
+2 Les autorisations cantonales de médicaments sont valables jusqu’au 31 décembre
 
-compter de la date de l’entrée en vigueur de la présente loi; les médicaments peuvent
-être autorisés par l’institut dans les deux ans suivant l’échéance du délai transitoire.
-Sont réservés:
+2013; les médicaments peuvent être autorisés par l’institut dans les deux ans suivant
+l’échéance du délai transitoire.30 Sont réservés:
 a.
 
 la révocation d’une autorisation par le canton;
@@ -2530,19 +2532,25 @@ l’entrée en vigueur de la présente loi.
 5 Les autorisations délivrées par la Confédération et par les cantons conformément à
 
 l’ancien droit sont valables jusqu’à l’expiration de la durée de leur validité ou pendant cinq ans au plus à compter de la date de l’entrée en vigueur de la présente loi.
+
+30
+
+34
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 4873 4875; FF 2007 2245).
+
+Médicaments et les dispositifs médicaux
+
+812.21
+
 6 Les personnes qui ne satisfont pas aux dispositions relatives à la remise de médi-
 
 caments (art. 24 et 25) doivent cesser d’en remettre dans le délai de sept ans à compter de la date de l’entrée en vigueur de la présente loi. Le Conseil fédéral peut cependant prévoir des dérogations pour les personnes qui apportent la preuve qu’elles
 possèdent une formation appropriée suffisante.
 7 Les mesures administratives prises par l’institut et visées à l’art. 66 sont réservées.
 
-34
-
-Médicaments et les dispositifs médicaux
-
 Section 2
-
-812.21
 
 Référendum et entrée en vigueur
 
@@ -2550,10 +2558,10 @@ Art. 96
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:30
+Date de l’entrée en vigueur:31
 art. 71 et 72:
 
-30
+31
 
 1er janv. 2002
 1er oct. 2001
@@ -2570,29 +2578,29 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi du 6 octobre 1989 sur la pharmacopée31 est abrogée.
+La loi du 6 octobre 1989 sur la pharmacopée32 est abrogée.
 II
 Le droit en vigueur est modifié comme suit:
 
 1. Loi fédérale du 17 mars 1972 encourageant la gymnastique et
-les sports32
+les sports33
 Préambule
-...
+…
 Art. 1, let. h
-...
-Vb. ...
+…
+Vb. …
 Art. 11b
-...
+…
 Art. 11c
-...
+…
 Art. 11d
-...
+…
 Art. 11e
-...
+…
 Art. 11f
-...
-31
+…
 32
+33
 
 36
 
@@ -2603,16 +2611,16 @@ Médicaments et les dispositifs médicaux
 
 812.21
 
-2. Loi fédérale du 21 juin 1991 sur la radio et la télévision33
+2. Loi fédérale du 21 juin 1991 sur la radio et la télévision34
 Préambule
-...
+…
 Art. 18, al. 5 et 6
-...
+…
 
-3. Loi du 3 octobre 1951 sur les stupéfiants34
+3. Loi du 3 octobre 1951 sur les stupéfiants35
 Préambule
-...
-Remplacement d’un terme:35
+…
+Remplacement d’un terme:36
 1 A l’art. 1, al. 4, le terme «Office fédéral de la santé publique» est remplacé par
 
 «Institut suisse des produits thérapeutiques (institut)».
@@ -2620,19 +2628,20 @@ Remplacement d’un terme:35
 
 fédéral de la santé publique» ou «office» sont remplacés par «institut».
 Art. 2, al. 1bis
-...
+…
 Art. 4, al. 1
-...
+…
 Art. 17, al. 2
-...
+…
 Art. 31, al. 1
-...
+…
 
-33
 34
 35
+36
 
-RS 784.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1992 601, 1993 3354, 1997 2187, 2000 1891, 2001 2790, 2002 1904, 2004 297 1633
+4929, 2006 1039. RO 2007 737 ch. I]
 RS 812.121. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 Dans les textes allemand et italien les 2 alinéas ci-après sont réunis en un seul paragraphe.
 
@@ -2642,33 +2651,33 @@ Dans les textes allemand et italien les 2 alinéas ci-après sont réunis en un 
 
 Substances thérapeutiques
 
-4. Loi du 7 octobre 1983 sur la protection de l’environnement36
+4. Loi du 7 octobre 1983 sur la protection de l’environnement37
 Préambule
-...
+…
 Art. 44, al. 3
-...
+…
 
-5. Loi du 9 octobre 1992 sur les denrées alimentaires37
+5. Loi du 9 octobre 1992 sur les denrées alimentaires38
 Préambule
-...
+…
 Art. 5, phrase introductive
-...
+…
 Art. 8, al. 6
-...
+…
 Art. 36, al. 5
-...
+…
 
-6. Loi du 18 décembre 1970 sur les épidémies38
+6. Loi du 18 décembre 1970 sur les épidémies39
 Préambule
-...
+…
 Art. 5, al. 1bis, 1ter et 2
-...
+…
 Art. 30 et 30a
 Abrogés
 
-36
 37
 38
+39
 
 38
 
@@ -2685,34 +2694,33 @@ k.
 
 Abrogée
 
-2 ...
+2…
 
 Art. 38a
 Abrogé
 
 7. Arrêté fédéral du 22 mars 1996 sur le contrôle du sang, des produits
-sanguins et des transplants39
+sanguins et des transplants40
 Titre
-...
+…
 Préambule
-...
+…
 Art. 1
-...
+…
 Art. 2
 Abrogé
 Art. 3
-...
+…
 Art. 3a
-...
+…
 Art. 4
-...
+…
 Chapitre 2 (art. 5 à 16)
 Abrogé
 
-39
+40
 
-RS 818.111. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
-Actuellement "AF sur le contrôle des transplants".
+[RO 1996 2296, 2001 1505 2790, 2002 3335, 2005 4779. RO 2007 1935 art. 72]
 
 39
 
@@ -2721,29 +2729,29 @@ Actuellement "AF sur le contrôle des transplants".
 Substances thérapeutiques
 
 Art. 20, al. 3
-...
+…
 Art. 21, al. 2
-...
+…
 Art. 22, al. 1, 1re phrase
-...
+…
 Art. 23
-...
+…
 Art. 24
-...
+…
 Art. 25, al. 1, phrase introductive, et 2
-...
+…
 Art. 26
-...
+…
 Art. 28
-...
+…
 Art. 29
-...
+…
 Art. 32, al. 1, phrase introductive, let. a et b
-...
+…
 Art. 33, al. 1, let. a à d
 a.
 
-...
+…
 
 b. à d. Abrogées
 Art. 36
@@ -2756,27 +2764,27 @@ Médicaments et les dispositifs médicaux
 812.21
 
 Art. 37, al. 3
-...
+…
 Annexe
 Abrogée
 
-8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie40
+8. Loi fédérale du 18 mars 1994 sur l’assurance-maladie41
 Préambule
-...
+…
 Art. 83, al. 2
-...
+…
 Art. 92, let. d
-...
+…
 
-9. Loi du 1er juillet 1966 sur les épizooties41
+9. Loi du 1er juillet 1966 sur les épizooties42
 Préambule
-...
+…
 Art. 27, al. 1 et 3
 1 Abrogé
-3 ...
+3…
 
-40
 41
+42
 
 RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2788,13 +2796,13 @@ RS 916.40. Les modifications mentionnées ci-dessous sont insérées dans ladite
 Substances thérapeutiques
 
 10. Loi fédérale du 5 octobre 1990 sur l’information des
-consommatrices et des consommateurs42
+consommatrices et des consommateurs43
 Préambule
-...
+…
 Art. 2, al. 5
-...
+…
 
-42
+43
 
 42
 
