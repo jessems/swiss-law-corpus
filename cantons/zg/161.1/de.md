@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107588/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 20
 3)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 2
@@ -143,7 +143,7 @@ Aufgehoben durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203).
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 121)
@@ -204,15 +204,14 @@ Die Justizkommission entscheidet über Beschwerden:
 3
 Die zivilrechtliche Abteilung entscheidet als Berufungsinstanz über alle
 Zivilstreitigkeiten, deren Wert wenigstens Fr. 8000.– beträgt oder unbestimmbar ist.2)
-2
-
 § 163)
 Das Obergericht regelt in seiner Geschäftsordnung die Einzelheiten:
 1. seiner Organisation;
 2. der Aufgabenteilung zwischen dem Gesamtgericht und den Abteilungen;
 3. der Delegierung von Aufgaben an den Obergerichtspräsidenten und den
-Vorsteher der Obergerichtskanzlei;
+Generalsekretär des Obergerichts;4)
 4. der Beschlussfassung.
+2
 
 5. Die Schiedsgerichte3)
 § 17
@@ -220,11 +219,11 @@ Die Schiedsgerichte sind befugt, die ihnen auf Grund von Parteivereinbarungen un
 entscheiden.
 2
 Das Verfahren richtet sich nach den Bestimmungen des Konkordates
-über die Schiedsgerichtsbarkeit vom 27. März 1969 sowie nach den Bestimmungen des IPRG.4)
+über die Schiedsgerichtsbarkeit vom 27. März 1969 sowie nach den Bestimmungen des IPRG.5)
 3
 Zuständige richterliche Behörde im Sinne von Art. 3 Bst. a bis e und g
 des Konkordates im Sinne von Art. 179, 180, 183, 184, 185 und 193 IPRG ist
-der Kantonsgerichtspräsident. Die Vorschriften über das summarische Verfahren (§§ 126 ff. ZPO) sind sinngemäss anwendbar.4)
+der Kantonsgerichtspräsident. Die Vorschriften über das summarische Verfahren (§§ 126 ff. ZPO) sind sinngemäss anwendbar.5)
 4
 Zuständige richterliche Behörde im Sinne von Art. 3 Bst. f und Art. 17
 des Konkordates sowie im Sinne von Art. 191 IPRG ist die zivilrechtliche
@@ -236,16 +235,18 @@ Fassung gemäss Änderung vom 16. Dez.1999 (GS 26, 549); in Kraft am 1. Jan. 200
 3)
 Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 215).
 4)
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+5)
 Fassung gemäss Änderung vom 31. Aug. 1989 (GS 23, 387).
 1)
 2)
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 18
-Streitigkeiten zwischen anerkannten Krankenkassen einerseits und Ärzten und Apothekern anderseits sind durch das vom Obergericht hiezu bestellte besondere Schiedsgericht zu erledigen.1)
+…1)
 2
 Für die gewerblichen Schiedsgerichte bleiben die besondern Vorschriften vorbehalten.
 1
@@ -286,17 +287,16 @@ Behörden zuzustellen.
 …5)
 1
 
-Materiell aufgehoben durch § 20 des Einführungsgesetzes vom 19. Nov. 1970 zum BG über die Krankenund Unfallversicherung (BGS 842.1).
+Aufgehoben durch Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
-3)
 Fassung gemäss § 28 Ziff. 5 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 4)
 BGS 321.1
 5)
 Aufgehoben durch § 19 des G über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Okt. 1988 (GS 23, 244).
 1)
-
 2)
+3)
 
 6
 
@@ -347,7 +347,7 @@ Behörden in allen Strafsachen die Untersuchung.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 2
@@ -384,8 +384,7 @@ Der Oberstaatsanwalt, die stellvertretenden Oberstaatsanwälte, die
 Leitenden Staatsanwälte, die Staatsanwälte, der Jugendanwalt, die Untersuchungsbeamten und das erforderliche weitere Personal werden vom
 Obergericht angestellt.
 2
-Anstellungsvoraussetzung für Staatsanwälte ist ein abgeschlossenes
-juristisches Hochschulstudium und der Besitz des Rechtsanwaltspatents. In
+Anstellungsvoraussetzung für Staatsanwälte ist ein abgeschlossenes juristisches Hochschulstudium und der Besitz des Rechtsanwaltspatents. In
 Ausnahmefällen kann bei anderer gleichwertiger, fachbezogener Ausbildung
 oder langjähriger Tätigkeit in Advokatur oder Rechtspflege vom Erfordernis
 des Rechtsanwaltspatents abgesehen werden.
@@ -439,7 +438,7 @@ Fassung gemäss Änderung vom 28. März 1996 (GS 25, 283), in Kraft am 7. Juni 1
 2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 301)
@@ -542,7 +541,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 39
@@ -622,7 +621,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 20
 2)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 441)
@@ -643,7 +642,8 @@ Das Gesuch ist schriftlich einzureichen und zu begründen. Wo das nicht
 möglich ist, hat sich der Gesuchsteller auf die gewissenhafte Erklärung des
 Abzulehnenden zu beziehen.
 4
-Das Ausstandsgesuch ist dem Betroffenen zur Vernehmlassung zuzustellen.
+Das
+Ausstandsgesuch ist dem Betroffenen zur Vernehmlassung zuzustellen.
 5
 Ein weiteres Beweisverfahren findet in der Regel nicht statt.
 1
@@ -716,7 +716,7 @@ Aufgehoben durch Änderung vom 28. März 1996 (GS 25, 285); in Kraft am 1. Jan. 
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 3
@@ -811,7 +811,7 @@ Fassung gemäss Änderung vom 16. Dez. 1999 (GS 26, 547); in Kraft am 1. Jan. 20
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 2
@@ -821,40 +821,41 @@ Fr. 500.– ausfällen.
 Die Bussbeträge fallen in die Gerichtskasse.
 
 § 591)
+1
 Das Kantonsgericht und das Obergericht führen je eine Kanzlei. Die
 Gerichtsschreiber und das Kanzleipersonal besorgen die Geschäfte.
 2
-Das Obergericht wählt die Gerichtsschreiber und stellt das Kanzleipersonal an. Es ernennt die Kanzleivorsteher.
-1
-
-§ 59bis 2)
+Das Obergericht wählt die Gerichtsschreiber und stellt das Kanzleipersonal an. Es ernennt den Generalsekretär des Obergerichts sowie die
+Kanzleivorsteher des Kantonsgerichts und des Strafgerichts.2)
+§ 59bis 3)
 Der Regierungsrat stellt der Zivil- und Strafrechtspflege nach Anhörung
 des Obergerichts die Arbeitsräume und Sitzungslokale zur Verfügung.
-§ 602)
+§ 603)
 Obergericht, Kantonsgericht und Strafgericht geben sich je eine Geschäftsordnung. Diese bedürfen der Genehmigung des Kantonsrates.
 2
-…3)
+…4)
 1
 
-§ 612)
+§ 613)
 Das Protokoll des Staatsanwalts sowie des Einzelrichters und des Haftrichters wird von einem Kanzlei- oder Polizeibeamten geführt.
 § 62
 Zur Bedienung der Kanzlei, der Gerichte und gerichtlichen Kommissionen, sowie zur Aufrechterhaltung von Ruhe und Ordnung anlässlich der Gerichts- und Augenscheinsverhandlungen steht der Standesweibel, nötigenfalls
-die Polizei zur Verfügung. Die notwendigen Anordnungen trifft der Gerichtspräsident.4)
+die Polizei zur Verfügung. Die notwendigen Anordnungen trifft der Gerichtspräsident.5)
 2
 Bei Haftfällen begleitet die Polizei den Angeklagten zu und von der Gerichtsverhandlung.
 1
 
 Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617) und vom 25. Jan. 2007 (GS 29, 123); in Kraft
 am 1. Jan. 2008.
-Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
+2)
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 3)
-Aufgehoben durch Änderung vom 25. Jan. 2007 (GS 29, 123).
+Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 4)
+Aufgehoben durch Änderung vom 25. Jan. 2007 (GS 29, 123).
+5)
 Fassung gemäss § 28 Ziff. 5 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 1)
-
-2)
 
 18
 
@@ -907,7 +908,7 @@ Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 19
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 2
@@ -1000,7 +1001,7 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 20
 BGS 152.4
 
 21
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 2
@@ -1080,7 +1081,7 @@ Erläuterung nachgesucht werden.
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 23
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 82
@@ -1171,7 +1172,7 @@ Säumnisfolgen stattfinden. Wider deren Willen ist sie nur möglich, wenn nachge
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 25
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 § 91
@@ -1262,18 +1263,18 @@ Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 
 27
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 161.1
 5. für Entscheide, durch welche Gesuche um Wiederaufnahme des Verfahrens als begründet erklärt werden;
 6. für zweitinstanzliche Entscheide, wenn ein Entscheid aufgehoben wird,
 der von keiner Partei beantragt worden ist.
-§ 981)
-Sämtliche Eingaben der Parteien, Vorladungen, eingelegten Akten und die
-den Parteien zuzustellenden Erkanntnisse und Verfügungen unterliegen der
-Stempelpflicht nach Massgabe des Steuergesetzes.
+§ 98 …1)
 § 992)
-Die Entschädigung der Zeugen und Sachverständigen in Zivil- und Straffällen wird, nach einer vom Obergericht zu erlassenden Verordnung, im einzelnen Fall durch das Gericht bzw. die untersuchenden Beamten bestimmt.
+Die Entschädigung der Zeugen und Sachverständigen in Zivil- und
+Straffällen wird, nach einer vom Obergericht zu erlassenden Verordnung,
+im einzelnen Fall durch das Gericht bzw. die untersuchenden Beamten
+bestimmt.
 § 1003)
 Die Verfahrenskosten sind, soweit sie nicht sofort bei Mitteilung von einer
 Partei bezogen werden können, binnen zwei Monaten nach eingetretener
@@ -1292,13 +1293,12 @@ Die Friedensrichter und ihre Ersatzmänner werden vor dem Obergericht
 beeidigt.
 1
 
-Materiell aufgehoben durch den Erlass des G vom 7. Dez. 1946 über die Kantons- und Gemeindesteuern
-(BGS 632.1).
-2)
+Aufgehoben durch Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 28. Juni 1990 (GS 23, 617).
 3)
 Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 2008.
 1)
+2)
 
 28
 
@@ -1342,4 +1342,4 @@ Fassung gemäss Änderung vom 25. Jan. 2007 (GS 29, 123); in Kraft am 1. Jan. 20
 2)
 
 29
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
