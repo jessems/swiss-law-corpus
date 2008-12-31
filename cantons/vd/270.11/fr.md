@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "270.11"
 title: "CODE de procédure civile"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/128637/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22911"
 format: "pdf"
 ---
 
-entrée en vigueur le 01.09.1971 - Etat au 01.01.2008 (en vigueur)
+entrée en vigueur le 01.09.1971 - Etat au 01.01.2009 (en vigueur)
 
 CODE
 de procédure civile
@@ -196,24 +196,23 @@ parties ont un mandataire commun, un seul exemplaire pour le mandataire suffit.
 S'il manque des exemplaires, le juge invite l'auteur de l'acte à les produire dans les dix jours, faute de quoi l'acte sera
 réputé non déposé.
 3
+4
 
 En cas de non-conformité entre des exemplaires, c'est celui transmis à la partie adverse qui fait règle.
 
-4
-
 Les actes dont la loi n'exige pas la notification peuvent être déposés en un exemplaire pour l'office, pourvu qu'une copie
 en soit communiquée directement et simultanément à chaque partie, avec mention de cette communication sur l'original.
+
+Procédure civile en général
+
+270.11
+
 ab) Actes irréguliers 5
 Art. 17
 1
 Lorsqu'un acte est illisible ou inconvenant, est rédigé dans une langue étrangère, ne renferme pas les indications ou n'est
 pas accompagné des annexes prescrites par la loi ou encore est entaché d'une irrégularité manifeste, le juge peut surseoir à
 la transmission et renvoyer l'acte à son auteur en lui impartissant un délai pour le refaire.
-
-Procédure civile en général
-
-270.11
-
 2
 
 Si le nouvel acte est produit dans le délai, il est réputé déposé à la date du dépôt de l'acte refusé et l'instance suit son cours.
@@ -309,6 +308,10 @@ Art. 24
 
 Hors du for, l'acte est notifié par l'huissier du juge exerçant les mêmes fonctions.
 
+270.11
+
+Code de procédure civile
+
 3
 
 La notification ordonnée par un juge du Tribunal cantonal est faite hors du siège du tribunal par l'huissier de la justice de
@@ -318,11 +321,6 @@ Art. 25
 1
 En cas d'empêchement ou de récusation de l'huissier, le juge commet un citoyen pour procéder à la notification; mention
 de cette commission est faite sur tous les exemplaires de l'acte.
-
-270.11
-
-Code de procédure civile
-
 cc) Forme de la notification
 Art. 26
 1
@@ -419,6 +417,10 @@ Les délais sont fixés par jours et s'entendent de jours pleins; ils ne compren
 
 Les délais d'assignation ne comprennent ni le jour de la notification de la citation, ni celui de la comparution.
 
+Procédure civile en général
+
+270.11
+
 3
 
 Les délais dont le point de départ dépend d'une notification ou d'une communication de l'office partent dès le jour de la
@@ -428,11 +430,6 @@ Art. 33
 1
 Les actes doivent parvenir à l'office compétent pour les recevoir ou avoir été remis à son adresse à un bureau de poste
 suisse ou, à l'étranger, à une représentation diplomatique ou consulaire suisse le dernier jour du délai au plus tard.
-
-Procédure civile en général
-
-270.11
-
 c) Prolongation
 Art. 34
 1
@@ -467,8 +464,8 @@ Le juge peut accorder la restitution d'un délai fixé par la loi si la partie, 
 empêché d'agir par force majeure.
 2
 
-La requête doit être présent¿e dans les dix jours dès la fin de l'empêchement; l'acte omis doit être accompli dans ce même
-délai.
+La requête doit être présentée dans les dix jours dès la fin de l'empêchement ; l'acte omis doit être accompli dans ce
+même délai.
 3
 
 Le juge statue définitivement sans débats, après avoir recueilli la détermination de la partie adverse.
@@ -516,6 +513,10 @@ après l'expiration de celles-ci.
 
 Il en va de même pour les délais légaux fixés en mois ou en années arrivant à échéance pendant l'une des féries annuelles.
 
+270.11
+
+Code de procédure civile
+
 bb) Exceptions 12
 Art. 40
 1
@@ -525,10 +526,6 @@ sommaire ou en la forme accélérée par la loi fédérale sur la poursuite pour
 Tribunal des baux, aux procès relatifs au contrat de travail, aux procédures en interdiction, en privation de liberté à des fins
 d'assistance, en limitation ou en retrait de l'autorité parentale et aux procédures concernant les relations personnelles entre
 enfants mineurs et leurs parents ou des tiers.
-
-270.11
-
-Code de procédure civile
 
 TITRE II
 
@@ -624,6 +621,8 @@ c) Instruction
 Art. 48
 1
 L'autorité fixe à la partie adverse un délai de dix jours pour se déterminer.
+
+Procédure civile en général
 2
 
 Elle prend les renseignements utiles et statue à bref délai à huis clos.
@@ -631,6 +630,8 @@ Elle prend les renseignements utiles et statue à bref délai à huis clos.
 3
 
 En cas de récusation spontanée, la décision est prise sans autre formalité, sur le vu de la demande.
+
+270.11
 
 Art. 49
 Remplacement
@@ -640,10 +641,6 @@ demande paraît d'emblée abusive, le juge suit à l'instruction sous réserve d
 2
 
 Lorsque la demande de récusation d'un corps est admise, le Tribunal cantonal délègue la cause à une autre autorité.
-
-Procédure civile en général
-
-270.11
 
 3
 
@@ -731,6 +728,10 @@ La partie qui oppose le déclinatoire procède en la forme incidente.
 
 Le déclinatoire est instruit et jugé en la forme incidente.
 
+270.11
+
+Code de procédure civile
+
 Art. 60
 Recours
 1
@@ -745,10 +746,6 @@ violation de la loi fédérale sur les fors A, le demandeur est éconduit d'inst
 Dans les autres cas, la cause est reportée, dans l'état où elle se trouve, devant l'autorité judiciaire compétente. Lorsque la
 procédure devant cette juridiction est différente de celle qui a été suivie jusqu'au déclinatoire, le juge peut fixer aux parties
 des délais pour compléter leur procédure.
-
-270.11
-
-Code de procédure civile
 
 TITRE III
 
@@ -833,6 +830,10 @@ b. pour une commune, une procuration de la municipalité, signée par le syndic 
 règlement spécial à cet effet, une autorisation du Conseil communal ou général, signée par le président et le
 secrétaire de ce corps.
 
+Procédure civile en général
+
+270.11
+
 3
 
 …
@@ -851,11 +852,6 @@ cantonal.
 Toutefois, les avocats, les stagiaires, les agents d'affaires brevetés et les employés agréés autorisés à pratiquer dans le
 canton ne doivent justifier de leurs pouvoirs que s'ils en sont expressément requis avant l'audience de jugement. L'article
 72, alinéa 3 est réservé.
-
-Procédure civile en général
-
-270.11
-
 c) Forme des pouvoirs
 Art. 70
 1
@@ -940,6 +936,10 @@ demandeur devant des juridictions différentes.
 
 Il procède en la forme incidente devant le juge saisi de la cause dont le capital litigieux est le plus élevé.
 
+270.11
+
+Code de procédure civile
+
 Art. 77
 Mode de procéder des consorts
 1
@@ -949,10 +949,7 @@ Les consorts procèdent en commun.
 Si l'un des consorts défendeurs a des moyens qui n'appartiennent qu'à lui seul, il peut les présenter séparément et se faire
 assister d'un avocat.
 
-270.11
 Chapitre III
-
-Code de procédure civile
 
 De l'intervention
 
@@ -1047,11 +1044,15 @@ Il y a recours au Tribunal cantonal contre le jugement statuant sur la demande d
 b) Par le demandeur
 Art. 85
 1
-La demande d'appel en cause de la part du demandeur est faite dans le délai de r¿plique ou, à défaut de réplique, au plus
+La demande d'appel en cause de la part du demandeur est faite dans le délai de réplique ou, à défaut de réplique, au plus
 tard par conclusions prises à l'audience préliminaire.
 2
 
 Elle suit les règles de l'appel en cause de la part du défendeur.
+
+Procédure civile en général
+
+270.11
 
 c) Déterminations de l'appelé 5, 19
 Art. 86
@@ -1060,18 +1061,14 @@ Avant de statuer sur l'appel en cause, le juge impartit un délai à la personne
 déchéance, contester la régularité de l'appel en cause et faire valoir en même temps tous les moyens de procédure qui lui
 permettraient de ne pas participer à l'instance engagée ou de l'invalider.
 2
-3
 
 A cette fin, il lui notifie une copie de la requête d'appel en cause et des écritures déjà produites, aux frais de l'appelant.
+
+3
 
 Le jugement incident est notifié à la personne dont l'appel est demandé. S'il autorise l'appel en cause, il reproduit les
 conclusions que l'appelant entend prendre contre l'appelé et mentionne le droit pour l'appelé de demander à son tour
 d'appeler en cause une autre personne.
-
-Procédure civile en général
-
-270.11
-
 d) Appel en cause de la part de l'appelé
 Art. 87
 1
@@ -1151,13 +1148,17 @@ Art. 93
 Le montant des dépens est arrêté globalement par le jugement qui les alloue ou, si le procès se termine sans jugement, par
 une décision du juge qui a instruit la cause.
 2
+3
 
 Un tarif, établi par le Tribunal cantonal A, fixe les honoraires qui peuvent être compris dans les dépens.
 
-3
-
 A l'audience de jugement, la partie peut produire une note indiquant séparément le total des déboursés et le montant
 global des honoraires.
+
+270.11
+
+Code de procédure civile
+
 d) Recours
 Art. 94
 1
@@ -1175,10 +1176,7 @@ en revoir le montant.
 
 La juridiction de recours revoit la question en fait et en droit.
 
-270.11
 Chapitre II
-
-Code de procédure civile
 
 Des sûretés
 
@@ -1262,6 +1260,11 @@ c. pour écarter la menace d'un dommage difficile à réparer;
 
 Il ne peut être ordonné de mesures provisionnelles pour la sûreté de créances dont l'exécution forcée est régie par la loi
 fédérale sur la poursuite pour dettes et la faillite A.
+
+Procédure civile en général
+
+270.11
+
 b) Nature
 Art. 102
 1
@@ -1276,11 +1279,6 @@ Dans les cas prévus à l'article précédent, le juge peut, entre autres mesure
 
 La partie contre laquelle est requise la mesure prévue par le chiffre 4 ci-dessus peut en être libérée moyennant une caution
 ou un dépôt suffisants.
-
-Procédure civile en général
-
-270.11
-
 c) Compétence 12, 25
 ca) Règle générale
 1
@@ -1374,6 +1372,10 @@ l'exprime et contienne les mentions prescrites à l'article 514 lettres b, c, d,
 
 Le juge peut modifier ou rapporter les mesures ordonnées si elles ne sont plus justifiées.
 
+270.11
+
+Code de procédure civile
+
 h) Dépens 12
 Art. 109
 1
@@ -1395,10 +1397,7 @@ trente jours dès que l'ordonnance est devenue définitive.
 
 Si l'action est ouverte par une requête de conciliation, ce délai est de dix jours.
 
-270.11
 3
-
-Code de procédure civile
 
 Si ces délais sont outrepassés, l'ordonnance devient caduque.
 
@@ -1485,6 +1484,10 @@ mentions prescrites par l'article 961, alinéa 3 du Code civil A.
 
 Elle est présentée d'office au conservateur du registre foncier.
 
+Procédure civile en général
+
+270.11
+
 3
 
 Lorsqu'une inscription provisoire est ordonnée en faveur d'un sous-traitant, l'ordonnance est notifiée au propriétaire des
@@ -1498,8 +1501,6 @@ S'il y a péril en la demeure, l'article 106 ci-dessus est applicable.
 En cas d'appel, le président du tribunal peut, sur requête du recourant, ordonner l'inscription provisoire jusqu'à droit connu
 sur l'appel.
 
-Procédure civile en général
-
 TITRE VI
 
 DE L'INSTANCE
@@ -1507,8 +1508,6 @@ DE L'INSTANCE
 Chapitre I
 
 Règles générales
-
-270.11
 
 Art. 119
 
@@ -1592,6 +1591,10 @@ indispensable.
 
 La cause suspendue est reprise dès la décision définitive sur la poursuite pénale.
 
+270.11
+
+Code de procédure civile
+
 ad) Recours 12
 Art. 124a
 1
@@ -1606,11 +1609,6 @@ parties, non soumise à la ratification du juge. Cette convention peut être ren
 
 Sauf ordonnance contraire du juge, cette suspension n'interrompt pas l'exécution des expertises ni des commissions
 rogatoires en cours.
-
-270.11
-
-Code de procédure civile
-
 3
 
 A l'expiration du délai de suspension, la cause est reprise sur réquisition.
@@ -1685,6 +1683,11 @@ Aucune des parties ne peut se prévaloir de ce qui a été dit ou proposé à l'
 
 Toutefois la partie qui maintient des offres ou un passé-expédient partiel et les fait consigner au procès-verbal peut s'en
 prévaloir dans l'instance.
+
+Procédure civile en général
+
+270.11
+
 h) Défaut à l'audience 12
 ha) En général
 1
@@ -1709,8 +1712,6 @@ arrêtés sur le siège par le juge.
 
 Le requérant peut toutefois demander le relief dans les dix jours dès la notification de l'acte de défaut; il demeure chargé
 des dépens de la première audience.
-
-Procédure civile en général
 3
 
 Le juge réassigne alors les parties à bref délai.
@@ -1722,8 +1723,6 @@ Il y a recours au Tribunal cantonal contre toute décision statuant sur une dema
 5
 
 Il ne peut y avoir qu'un relief.
-
-270.11
 
 hc) Des deux parties 12
 Art. 136
@@ -1795,6 +1794,10 @@ Le demandeur ne peut invoquer plus d'une fois dans le même procès le bénéfic
 
 L'article 34, alinéa 2, de la loi fédérale sur les fors Aest réservé.
 
+270.11
+
+Code de procédure civile
+
 d) Procédure
 Art. 142
 1
@@ -1826,14 +1829,9 @@ De l'incident
 a) Définition
 1
 L'incident est le conflit relatif à une mesure de l'instruction.
-
-270.11
-
-Code de procédure civile
-
 2
 
-L'irrégularité qui est sans intérêt réel ou qui a été acceptée expressément ou tacitement ne peut pas ¿tre l'objet d'un
+L'irrégularité qui est sans intérêt réel ou qui a été acceptée expressément ou tacitement ne peut pas être l'objet d'un
 incident.
 3
 
@@ -1912,6 +1910,10 @@ Le juge statue nonobstant le défaut d'une partie; il n'y a pas de relief.
 
 L'article 117a OJV Aest réservé.
 
+Procédure civile en général
+
+270.11
+
 f) Jugement immédiat
 Art. 151
 1
@@ -1940,8 +1942,6 @@ Conditions 12, 19
 1
 Sous réserve de l'article 36, la partie qui désire obtenir la restitution d'un délai, corriger ou compléter sa procédure, peut,
 jusqu'à la clôture de l'audience de jugement, demander l'autorisation de se réformer. L'article 317b est réservé.
-
-Procédure civile en général
 2
 
 La réforme ne sera accordée que si le requérant y a un intérêt réel.
@@ -1949,8 +1949,6 @@ La réforme ne sera accordée que si le requérant y a un intérêt réel.
 3
 
 La requête de réforme présentée dans le dessein de prolonger la procédure doit être écartée.
-
-270.11
 
 Art. 154
 Procédure
@@ -2015,6 +2013,10 @@ Les parties peuvent déposer une déclaration signée d'elles ou de leurs mandat
 
 Le juge en prend acte et raie la cause du rôle.
 
+270.11
+
+Code de procédure civile
+
 Du passé-expédient 5
 a) Définition et forme
 1
@@ -2043,17 +2045,13 @@ Art. 161
 1
 Le passé-expédient a force de chose jugée.
 2
-3
 
 Le juge atteste sur la déclaration que le passé-expédient vaut jugement exécutoire.
 
+3
+
 Dans les causes où, nonobstant le passé-expédient, il est nécessaire d'obtenir un jugement, la partie qui a passé expédient
 ne peut plus agir comme partie dans les opérations ultérieures du procès.
-
-270.11
-
-Code de procédure civile
-
 c) Dépens
 Art. 162
 1
@@ -2129,6 +2127,11 @@ admis ne peut être divisé contre son auteur.
 
 Cette règle ne s'applique pas si l'aveu est accompagné de l'allégation de circonstances de fait qui ne sont pas en rapport
 direct avec le fait admis ou qui constituent un moyen distinct d'attaque ou de défense.
+
+Procédure civile en général
+
+270.11
+
 cc) Rétractation
 Art. 168
 1
@@ -2157,11 +2160,7 @@ Les allégations qui peuvent se déduire de faits admis ou prouvés et celles qu
 peuvent être laissées à l'appréciation du juge; si le juge l'estime nécessaire, il commet un expert. Cette expertise peut être
 instituée également par la juridiction de réforme.
 
-Procédure civile en général
-
 Chapitre II
-
-270.11
 
 De la preuve par titres
 
@@ -2228,6 +2227,11 @@ Si, par jugement pénal, le titre est déclaré entaché de faux matériel, cett
 
 En cas contraire, le juge civil apprécie librement l'authenticité du titre, en tenant compte des éléments de conviction que
 lui fournit l'instruction pénale et de ceux qui résultent des preuves administrées dans l'instance civile.
+
+270.11
+
+Code de procédure civile
+
 Art. 176
 
 De la production des titres
@@ -2267,11 +2271,6 @@ Sauf dans le cas de l'article 963 du Code des obligations A, cette obligation ne
 registres domestiques et autres écritures faites par la partie pour son usage, ni aux lettres missives ou autres écrits émanant
 de tiers qui, s'ils étaient appelés à témoigner, ne seraient pas tenus de répondre, ni à la correspondance privée de nature
 confidentielle échangée avec des tiers.
-
-270.11
-
-Code de procédure civile
-
 d) Production par des tiers
 da) Principe
 1
@@ -2332,6 +2331,10 @@ empêcher qu'il n'en soit fait abus, notamment pour sauvegarder des secrets d'af
 
 Le juge peut ordonner que le titre ne sera consulté qu'en présence du greffier.
 
+Procédure civile en général
+
+270.11
+
 3
 
 Il peut autoriser que les passages qui ne servent pas à la preuve soient soustraits à la vue ou faire dresser par le greffier
@@ -2368,11 +2371,6 @@ de constatations personnelles.
 
 Le droit pour une partie de prouver un fait par témoins emporte toujours la faculté pour la partie adverse de faire entendre
 des témoins sur le même fait.
-
-Procédure civile en général
-
-270.11
-
 Art. 187
 
 Assignation des témoins
@@ -2443,6 +2441,11 @@ Art. 192
 1
 En cas de défaut d'un témoin, le juge peut ajourner l'audience et réassigner le témoin; il peut condamner le témoin
 défaillant, sans préjudice de l'amende, au paiement des frais de vacation de l'office et des parties.
+
+270.11
+
+Code de procédure civile
+
 2
 
 L'exploit de réassignation porte mention de cette condamnation et avise le témoin qu'il pourra en demander le relief à
@@ -2484,10 +2487,6 @@ Il peut recourir dans les dix jours au Tribunal cantonal par mémoire motivé.
 
 L'article 117a OJV An'est pas applicable.
 
-270.11
-
-Code de procédure civile
-
 b) Exceptions 23, 30
 ba) Incapables
 1
@@ -2522,7 +2521,7 @@ bc) Secret professionnel ou de fonction 5, 28
 bca) Principe
 1
 Nul n'est tenu de déposer comme témoin sur un fait qu'un devoir professionnel ou de fonction lui interdit de révéler, s'il
-n'est expressément déli¿ de ce devoir.
+n'est expressément délié de ce devoir.
 Art. 198
 
 2
@@ -2542,6 +2541,10 @@ secret professionnel ou de fonction et si les faits sur lesquels doit porter l'a
 2
 
 L'article 117 OJV An'est pas applicable.
+
+Procédure civile en général
+
+270.11
 
 bd) Secret d'affaires et faits confidentiels
 Art. 200
@@ -2574,10 +2577,6 @@ Art. 203
 2
 
 Les parties sont avisées de la date de cette audience et ont le droit d'y assister.
-
-Procédure civile en général
-
-270.11
 
 bb) En raison de la résidence du témoin 5
 Art. 204
@@ -2644,6 +2643,10 @@ complémentaires.
 
 Pendant l'audition, le juge peut faire retirer de l'audience les témoins qu'il désigne.
 
+270.11
+
+Code de procédure civile
+
 d) Procès-verbal
 Art. 209
 1
@@ -2678,11 +2681,6 @@ L'audition par commission rogatoire a lieu sur la base d'un questionnaire arrêt
 
 A moins que l'état du témoin ne permette pas leur présence, les parties peuvent assister aux auditions par commission
 rogatoire.
-
-270.11
-
-Code de procédure civile
-
 i) Renseignements écrits
 Art. 214
 1
@@ -2740,6 +2738,11 @@ Admissibilité de la preuve
 1
 L'expertise judiciaire est admise pour certifier une circonstance ou un état de fait, allégué avec précision, dont la
 vérification et l'appréciation exigent des connaissances spéciales, scientifiques, techniques ou professionnelles.
+
+Procédure civile en général
+
+270.11
+
 Art. 221
 
 Désignation des experts
@@ -2775,10 +2778,6 @@ qu'il puisse prétendre à aucune indemnité.
 3
 
 Le délai fixé peut être librement prolongé.
-
-Procédure civile en général
-
-270.11
 
 Exécution de l'expertise 12
 a) Mission
@@ -2847,7 +2846,11 @@ Art. 230
 1
 Si un tiers s'oppose à l'inspection des choses en sa possession ou à l'entrée dans ses locaux, l'expert en réfère au juge qui,
 après avoir entendu l'intéressé ou l'avoir cité à cet effet, peut, si les circonstances le permettent, ordonner l'ouverture forcée.
+
+270.11
 2
+
+Code de procédure civile
 
 L'ordonnance spécifie les lieux dont l'accès doit être ouvert, le jour et l'heure de l'exécution.
 
@@ -2888,13 +2891,8 @@ Si, pour répondre aux questions posées, l'expert doit préalablement entendre 
 au juge.
 2
 
-Après interpellation des parties, le juge décide si les témoins seront entendus en sa présence; dans ce cas, il entend les
-t¿moins en présence des parties et des experts, en conformité des règles régissant la preuve testimoniale.
-
-270.11
-
-Code de procédure civile
-
+Après interpellation des parties, le juge décide si les témoins seront entendus en sa présence ; dans ce cas, il entend les
+témoins en présence des parties et des experts, en conformité des règles régissant la preuve testimoniale.
 f) Rapport d'expertise
 fa) Forme
 1
@@ -2955,13 +2953,17 @@ Art. 240
 1
 Le juge peut citer l'expert à l'audience de jugement.
 2
+3
 
 Il est tenu de le faire si une partie le requiert dans le délai fixé pour le dépôt du mémoire de droit.
 
-3
-
 Les déclarations de l'expert sont notées au procès-verbal si elles précisent, complètent ou infirment les conclusions du
 rapport.
+
+Procédure civile en général
+
+270.11
+
 j) Pluralité d'expertises
 Art. 241
 1
@@ -3005,10 +3007,6 @@ Il peut ordonner des reconstitutions, des expériences ou encore que des photogr
 4
 
 Il est dressé procès-verbal des opérations et autant que possible des constatations.
-
-Procédure civile en général
-
-270.11
 
 b) Obligation de se prêter à l'inspection
 Art. 246
@@ -3065,7 +3063,11 @@ a. la partie contre laquelle elle est entreprise;
 b. les motifs qui justifient la requête;
 c. le genre de preuve requis;
 d. les faits qui doivent être l'objet de la preuve.
+
+270.11
 2
+
+Code de procédure civile
 
 Le juge notifie la requête à la partie intimée et l'assigne à bref délai.
 
@@ -3106,10 +3108,6 @@ honoraires auxquels elles prétendent.
 3
 
 Dans les dix jours dès l'expiration de ce délai, le juge arrête les dépens de chaque partie.
-
-270.11
-
-Code de procédure civile
 
 b) Effets 5
 Art. 255a
@@ -3166,6 +3164,11 @@ Simultanéité des moyens
 1
 Les parties sont tenues d'articuler en une fois autant que faire se peut, le demandeur dans la demande et le défendeur dans
 la réponse, tous leurs moyens d'attaque et de défense.
+
+Procédure civile en général
+
+270.11
+
 Art. 262
 De la demande
 1
@@ -3201,11 +3204,6 @@ Les titres en mains du demandeur sont joints à la demande, réunis en un onglet
 
 S'il y a eu tentative de conciliation préalable, la citation en conciliation et le procès-verbal de l'audience de conciliation
 sont également produits.
-
-Procédure civile en général
-
-270.11
-
 c) Conclusions
 ca) En général
 1
@@ -3268,13 +3266,17 @@ d. les conclusions.
 
 Les dispositions des articles 262, alinéas 3 et 4, 263 et 264 s'appliquent à la réponse.
 
+270.11
+
+Code de procédure civile
+
 b) Des déterminations
 Art. 271
 1
 Si les faits articulés lui sont personnels, le défendeur doit se déterminer par un aveu ou une négation.
 2
 
-S'ils ne lui sont pas personnels, il peut déclarer les ignorer ou se référer aux titres invoqu¿s.
+S'ils ne lui sont pas personnels, il peut déclarer les ignorer ou se référer aux titres invoqués.
 
 3
 
@@ -3304,10 +3306,6 @@ plus tard dans le délai de réplique.
 2
 
 Il y a recours au Tribunal cantonal contre la décision du juge instructeur.
-
-270.11
-
-Code de procédure civile
 
 Art. 274
 De la réplique et de la duplique
@@ -3379,6 +3377,11 @@ Exclusion des nova
 1
 Aucune des parties ne peut alléguer des faits nouveaux, ni soulever des exceptions nouvelles, ni produire des titres ou
 moyens de preuve nouveaux.
+
+Procédure civile en général
+
+270.11
+
 2
 
 Il n'y a d'exception que s'il apparaît que la partie a été sans sa faute dans l'impossibilité de le faire dans sa dernière écriture
@@ -3402,10 +3405,6 @@ Le juge discute ensuite avec les parties les preuves offertes et, s'il y a lieu,
 2
 
 Il provoque les déterminations des parties sur le choix des experts.
-
-Procédure civile en général
-
-270.11
 
 Art. 282
 
@@ -3483,7 +3482,10 @@ préliminaire aux conditions suivantes:
 – et s'il n'est pas opportun en l'état de tenter la conciliation.
 Art. 288
 
+270.11
 2
+
+Code de procédure civile
 
 Il rend une ordonnance sur preuves conformément à l'article 282 CPC.
 
@@ -3506,11 +3508,6 @@ Convocation et préparation
 1
 Dès que la cause est en état d'être plaidée, le président fixe l'audience du tribunal et assigne les parties par exploit de
 comparution.
-
-270.11
-
-Code de procédure civile
-
 2
 
 Le délai de comparution est de vingt jours au moins.
@@ -3602,6 +3599,11 @@ complète aux questions de fait résultant des allégués des parties.
 
 Si l'allégué ne comporte pas une solution purement et simplement affirmative ou négative, le tribunal expose les faits tels
 qu'il les estime établis, dans toutes leurs circonstances.
+
+Procédure civile en général
+
+270.11
+
 3
 
 Sous cette réserve, les solutions testimoniales ne doivent pas porter sur des questions de fait étrangères aux allégués et
@@ -3623,10 +3625,6 @@ des allégués des parties.
 2
 
 Il rend à cet effet une ordonnance indiquant avec précision le fait à prouver et la preuve à administrer.
-
-Procédure civile en général
-
-270.11
 
 3
 
@@ -3703,7 +3701,10 @@ Renonciation au recours
 Moyennant renonciation écrite des parties à leur droit de recours et moyennant l'agrément du Ministère public dans les
 causes prévues à l'article 463, le jugement devient immédiatement exécutoire.
 
+270.11
 Chapitre VI
+
+Code de procédure civile
 
 Du défaut à l'audience préliminaire et à l'audience de jugement
 
@@ -3736,10 +3737,7 @@ partie présente le requiert.
 
 Les faits allégués par la partie présente sont réputés vrais dans la mesure où le contraire ne résulte pas du dossier.
 
-270.11
 3
-
-Code de procédure civile
 
 Les faits allégués par la partie défaillante ne sont retenus qu'autant qu'ils sont prouvés.
 
@@ -3811,6 +3809,11 @@ Dans les autres cas, le juge notifie la requête à la partie adverse et assigne
 
 La partie qui conteste le droit au relief soulève l'incident dans un délai de dix jours dès la notification de la demande de
 relief.
+
+Procédure civile en général
+
+270.11
+
 3
 
 La demande de relief ou, en cas de contestation, le jugement accordant le relief annule le jugement par défaut et replace
@@ -3839,10 +3842,6 @@ cause rayée du rôle.
 3
 
 Il y a recours au Tribunal cantonal contre cette décision.
-
-Procédure civile en général
-
-270.11
 
 Art. 315
 Exécution du jugement par défaut
@@ -3913,6 +3912,11 @@ Art. 318a
 Suppression de l'audience de jugement 16
 1
 A la requête commune des parties, l'audience de jugement peut être supprimée.
+
+270.11
+
+Code de procédure civile
+
 Art. 318b 16, 19
 1
 
@@ -3928,7 +3932,7 @@ L'article 117a OJV Aest réservé pour les jugements rendus par défaut à l'aud
 
 TITRE IX
 
-DE LA PROCÉDURE DEVANT LE PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT A 22
+DE LA PROCÉDURE DEVANT LE PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT A22
 
 Art. 319
 Règle générale
@@ -3948,10 +3952,6 @@ accompagnée des titres classés et numérotés.
 2
 
 Le juge notifie la requête à la partie défenderesse et la cite à son audience dans un délai de dix jours au moins.
-
-270.11
-
-Code de procédure civile
 
 3
 
@@ -4028,7 +4028,10 @@ Sur exposition verbale des parties, le juge statue sur le retranchement des conc
 
 Il statue sur cette question en même temps que sur sa compétence.
 
+Procédure civile en général
 3
+
+270.11
 
 Il y a recours au Tribunal cantonal.
 
@@ -4062,10 +4065,6 @@ procès-verbal.
 2
 
 Il n'est pas rendu de solutions testimoniales.
-
-Procédure civile en général
-
-270.11
 
 De l'audience de jugement 25
 a) Opérations de l'audience
@@ -4134,7 +4133,10 @@ Art. 335
 
 Si la cause est dans la compétence du juge de paix, elle est instruite selon les dispositions du titre dixième du présent code.
 
+270.11
 SECTION II
+
+Code de procédure civile
 
 DEVANT LE PRÉSIDENT DU TRIBUNAL, LE TRIBUNAL D'ARRONDISSEMENT ET LA COUR CIVILE.
 
@@ -4172,10 +4174,6 @@ relation avec celles-ci.
 3
 
 En ce cas, le défendeur peut produire des déterminations écrites sur ces faits dans le délai fixé à l'article 339, alinéa 2.
-
-270.11
-
-Code de procédure civile
 
 c) Exceptions de procédure et de fond 22
 Art. 338
@@ -4247,6 +4245,11 @@ Sous réserve de règles particulières au présent titre, les règles des titre
 
 Le président ou le tribunal cantonal entend les témoins à l'audience de jugement, à moins que leur audition préalable à une
 autre mesure d'instruction, une expertise notamment, ne paraisse préférable.
+
+Procédure civile en général
+
+270.11
+
 Art. 341
 De l'audience de jugement 22
 1
@@ -4289,10 +4292,6 @@ Une copie du jugement est notifiée aux parties.
 
 L'article 117a OJV Aest réservé.
 
-Procédure civile en général
-
-270.11
-
 Art. 343
 Du défaut
 1
@@ -4303,10 +4302,12 @@ après audition de la partie présente.
 Les règles du chapitre VI du titre huitième sont au surplus applicables.
 
 SECTION III
+Art. 344
 
 DEVANT LA COUR CIVILE
 
-Art. 344 22
+22
+
 1
 
 Si la cause est dans la compétence de la Cour civile, elle est instruite selon les règles de la procédure ordinaire, sauf les
@@ -4341,6 +4342,11 @@ a. devant le juge de paix,
 b. devant le président du tribunal d'arrondissement Astatuant comme juge unique, lorsque le présent code ou une
 loi spéciale prévoit l'instruction et le jugement en la forme sommaire, sous réserve des dispositions
 particulières.
+
+270.11
+
+Code de procédure civile
+
 Art. 347
 Application des règles générales 4
 1
@@ -4383,10 +4389,6 @@ requérir l'assignation dans le délai que le juge fixe.
 2
 
 La requête est jointe à la convocation.
-
-270.11
-
-Code de procédure civile
 
 Art. 351
 Audience 25
@@ -4437,6 +4439,10 @@ Le dispositif du jugement est notifié aux parties au plus tard dans les quinze 
 
 Si la motivation est requise, le jugement complet est notifié dans les vingt jours dès le dépôt de la requête de motivation.
 
+Procédure civile en général
+
+270.11
+
 Art. 354
 Contenu du jugement
 1
@@ -4476,11 +4482,7 @@ Application des règles générales
 Les règles de la procédure ordinaire sont applicables aux causes comprises dans le présent titre toutes les fois que des
 dispositions des chapitres ci-après ne statuent pas des règles particulières.
 
-Procédure civile en général
-
 Chapitre I
-
-270.11
 
 De l'action en interdiction de mariage
 
@@ -4541,7 +4543,11 @@ c) Procédure
 Art. 364
 1
 Le président tente la conciliation.
+
+270.11
 2
+
+Code de procédure civile
 
 Si la conciliation n'aboutit pas, le président procède aux opérations d'instruction qu'il juge nécessaires.
 
@@ -4583,10 +4589,7 @@ notification de ce prononcé, par requête écrite.
 
 Le président qui a rendu le prononcé dont est appel ne siège pas.
 
-270.11
 3
-
-Code de procédure civile
 
 Sauf décision contraire du président, l'appel n'est pas suspensif.
 
@@ -4633,7 +4636,7 @@ curateur de l'enfant peut y assister.
 3
 
 La personne qui entend l'enfant l'informe de manière appropriée sur ses droits, notamment sur son droit de refuser de
-r¿pondre, et sur les motifs de son audition.
+répondre, et sur les motifs de son audition.
 4
 
 La décision de renoncer à l'audition de l'enfant est motivée et communiquée aux parties et à l'enfant capable de
@@ -4647,6 +4650,11 @@ Représentation de l'enfant 23
 1
 Le président est compétent pour appliquer l'article 146 du Code civil A, sous réserve de la compétence de l'autorité
 tutélaire lorsque celle-ci est saisie en vertu des articles 134, alinéas 3 et 4, 298, alinéa 2 et 298a du Code civil.
+
+Procédure civile en général
+
+270.11
+
 2
 
 La décision refusant la désignation d'un curateur dans le cas où l'autorité tutélaire ou l'enfant capable de discernement le
@@ -4682,7 +4690,7 @@ Les frais de ces mesures sont avancés par l'Etat, sous réserve de leur attribu
 Lorsque l'audition des parents est nécessaire, le président et le tribunal peuvent faire amener l'époux défaillant.
 
 Art. 371e
-Contenu du jugement 23
+Contenu du jugement 23, 31
 1
 La convention sur les effets du divorce ou de la séparation de corps doit figurer dans le dispositif du jugement ou être
 annexée au jugement, le dispositif y renvoyant expressément.
@@ -4693,13 +4701,9 @@ jugement définitif les concernant.
 3
 
 Après l'entrée en force des dispositions fixant les proportions du partage des prestations de sortie, le juge transmet d'office
-le dossier au juge instructeur du Tribunal des assurances.
-
-Procédure civile en général
+le dossier au Tribunal cantonal.
 
 SECTION II
-
-270.11
 
 PROCÉDURE EN DIVORCE OU EN SÉPARATION DE CORPS SUR REQUÊTE COMMUNE AVEC ACCORD
 COMPLET
@@ -4752,13 +4756,18 @@ Si les parties ou l'une d'elles ne déposent pas cette confirmation dans un dél
 l'échéance du délai de réflexion, le président fixe à chacune d'elles un délai pour remplacer la requête commune par une
 demande unilatérale. Si la ou les confirmations manquantes sont déposées dans ce délai, le président statue selon l'article
 371j du présent code.
+
+270.11
+
+Code de procédure civile
+
 3
 
 En l'absence de l'une ou des deux confirmations et à défaut du dépôt d'une demande unilatérale dans le délai imparti,
 l'instance est périmée et la cause rayée du rôle.
 4
 
-L'article 371g, alin¿a 3 est applicable.
+L'article 371g, alinéa 3 est applicable.
 
 Art. 371j
 Jugement 23
@@ -4790,11 +4799,6 @@ sens de l'article 371f du présent code et déclarent lui confier le soin de ré
 Art. 371m Comparution et audition des parties 23
 1
 Le président assigne les parties et les entend, comme dans le cas des articles 371g et 371h, alinéa 1 du présent code.
-
-270.11
-
-Code de procédure civile
-
 2
 
 Il tente la conciliation sur les effets du divorce ou de la séparation de corps et encourage le cas échéant les parties à faire
@@ -4848,7 +4852,11 @@ Sitôt la demande déposée, le président la communique au défendeur en lui fi
 le principe du divorce ou de la séparation de corps et pour déposer sa réponse.
 3
 
-Dès la fin de l'¿change des écritures, le président assigne les parties à comparaître personnellement à son audience.
+Dès la fin de l'échange des écritures, le président assigne les parties à comparaître personnellement à son audience.
+
+Procédure civile en général
+
+270.11
 
 4
 
@@ -4906,10 +4914,7 @@ Le notaire peut tenir compte d'autres faits que ceux allégués en procédure.
 
 Le président communique ce rapport aux parties en leur fixant un délai pour présenter leurs observations par écrit.
 
-Procédure civile en général
 5
-
-270.11
 
 Lorsqu'il y a lieu à estimation de biens à la valeur de rendement, l'article 578 CPC est applicable par analogie.
 
@@ -4944,7 +4949,11 @@ Moyens de recours 23
 1
 En dérogation à l'article 452 du présent code, les parties peuvent articuler des faits et moyens de preuves nouveaux et
 prendre des conclusions nouvelles au sens de l'article 138 du Code civil A.
+
+270.11
 Art. 375 23
+
+Code de procédure civile
 
 …
 
@@ -5000,11 +5009,6 @@ Art. 378a
 Maxime officielle 4
 1
 Le tribunal établit d'office les faits et apprécie librement les preuves.
-
-270.11
-
-Code de procédure civile
-
 2
 
 Le juge instructeur et le tribunal peuvent en tout état de cause ordonner d'office les enquêtes, les expertises et les autres
@@ -5041,7 +5045,11 @@ Art. 378d
 Le juge instructeur peut décerner un mandat d'amener contre la partie ou le tiers qui ne se présente pas à la convocation de
 l'expert.
 
+Procédure civile en général
+
 Chapitre IV
+
+270.11
 
 De l'interdiction et de la mainlevée d'interdiction
 
@@ -5109,10 +5117,6 @@ L'enquête faite par le juge de paix est communiquée au Ministère public, qui 
 
 Le Ministère public donne son préavis sur la décision à prendre.
 
-Procédure civile en général
-
-270.11
-
 Art. 382
 Procédure devant la justice de paix 12, 25
 1
@@ -5143,6 +5147,11 @@ Défaut 12, 25
 1
 Si, bien que régulièrement assigné, le dénoncé ne comparaît pas à l'audience, la justice de paix peut décerner contre lui un
 mandat d'amener.
+
+270.11
+
+Code de procédure civile
+
 Art. 384 12, 25 …
 Art. 385 25
 
@@ -5221,11 +5230,6 @@ Les frais de l'instance sont avancés par l'Etat, lorsque la dénonciation éman
 Les frais sont mis à la charge du dénoncé dans tous les cas où l'interdiction est prononcée et, si l'interdiction est refusée,
 lorsque le dénoncé a, par sa conduite, donné lieu à l'instance. Selon les circonstances, les frais peuvent être laissés à la
 charge de l'Etat, notamment s'il s'agit d'interdiction prononcée pour cause de maladie mentale ou de faiblesse d'esprit.
-
-270.11
-
-Code de procédure civile
-
 3
 
 Dans les autres cas les frais sont mis soit à la charge du dénonçant, si la dénonciation émane d'un particulier, soit à la
@@ -5253,6 +5257,11 @@ b) de conseil légal 25
 Art. 398
 1
 Les dispositions qui précèdent sont applicables à la mainlevée du conseil légal.
+
+Procédure civile en général
+
+270.11
+
 Art. 398bis Assistance juridique 14, 25
 1
 Les autorités judiciaires du présent chapitre peuvent octroyer un conseil d'office au dénoncé qui en a impérativement
@@ -5331,10 +5340,6 @@ domicile qui consulte la direction médicale de l'établissement de placement;
 b. si le placement a été ordonné par l'une des autorités désignées par la législation sanitaire, la direction médicale
 de l'établissement de placement.
 
-Procédure civile en général
-
-270.11
-
 5
 
 La décision mettant fin au placement provisoire est communiquée à l'intéressé et, le cas échéant, à son représentant, ainsi
@@ -5355,6 +5360,10 @@ a) Principe
 L'intéressé, son représentant ou une personne qui lui est proche peut recourir dans le délai de dix jours dès la notification
 de la décision contre les mesures de placement prises ou confirmées par la justice de paix.
 Art. 398d
+
+270.11
+
+Code de procédure civile
 
 2
 
@@ -5437,11 +5446,6 @@ Art. 398j 8
 
 Lorsque le recourant est indigent, le conseil d'office reçoit, à la charge de la caisse de l'Etat, une indemnité calculée selon
 les normes applicables en matière d'assistance judiciaire A.
-
-270.11
-
-Code de procédure civile
-
 2
 
 Lorsque le recourant n'est pas indigent, le conseil d'office a le droit de lui réclamer une indemnité correspondant à des
@@ -5457,16 +5461,20 @@ Les articles 398 a et suivants ci-dessus s'appliquent par analogie au mineur pla
 a CC A), sous réserve des dispositions ci-après.
 2
 
+3
+
 En cas d'urgence, le placement peut être ordonné par les autorités mentionnées à l'article 398 b, et en outre:
 a. par le Service de protection de la jeunesse;
 b. si le mineur est sous tutelle, par le tuteur.
 
-3
-
 Le mineur qui atteint l'âge de seize ans révolus peut exercer lui-même le droit d'en appeler à la justice de paix selon
 l'article 398 e.
 
+Procédure civile en général
+
 Chapitre V
+
+270.11
 
 Des mesures
 limitant l'exercice de l'autorité parentale et du retrait de l'autorité
@@ -5549,11 +5557,7 @@ Art. 402
 Préavis du Ministère public
 1
 L'enquête faite par le juge de paix est communiquée au Ministère public, qui peut requérir qu'elle soit complétée.
-
-Procédure civile en général
 2
-
-270.11
 
 Le Ministère public donne son préavis sur la décision à prendre.
 
@@ -5575,6 +5579,11 @@ Défaut des dénoncés 4, 25
 1
 Si, bien que régulièrement assignés, les dénoncés ne comparaissent pas à l'audience, le juge peut décerner contre eux un
 mandat d'amener.
+
+270.11
+
+Code de procédure civile
+
 2
 
 La même faculté appartient à l'autorité de surveillance en matière de retrait de l'autorité parentale à forme de l'article 311
@@ -5660,11 +5669,6 @@ La cause est instruite en la forme de la procédure accélérée.
 
 Le président a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office
 d'arbitres.
-
-270.11
-
-Code de procédure civile
-
 3
 
 En cas d'appel, la cause est reportée en son entier au Tribunal cantonal, qui n'est pas lié par l'appréciation des témoignages
@@ -5685,6 +5689,10 @@ requiert le juge de paix du lieu de situation de l'immeuble de constituer une co
 2
 
 Le juge assigne le requérant et le propriétaire voisin à son audience.
+
+Procédure civile en général
+
+270.11
 
 b) Constitution de la commission 12
 Art. 412
@@ -5768,11 +5776,6 @@ Art. 419
 1
 Les procès-verbaux de bornage devenus définitifs faute de recours dans le délai et les arrêts rendus en application des
 articles ci-dessus sont communiqués en expédition au bureau du registre foncier.
-
-Procédure civile en général
-
-270.11
-
 Du passage et de l'usage prétendus abusifs 25
 a) Défense publique
 1
@@ -5796,6 +5799,11 @@ b) Contravention 25
 Art. 421
 1
 La poursuite des infractions a lieu conformément à la loi sur les sentences municipales A.
+
+270.11
+
+Code de procédure civile
+
 2
 
 …
@@ -5868,11 +5876,6 @@ Art. 429
 1
 Le greffier du Tribunal cantonal est compétent pour recevoir et notifier la sentence arbitrale, ainsi que pour y apposer la
 mention du caractère exécutoire (art. 35, 44 du concordat Aet 193 de la loi fédérale sur le droit international privé B).
-
-270.11
-
-Code de procédure civile
-
 b) Procédure 1, 3
 ba) Procédure sommaire au sens de l'article 45 du concordat
 1
@@ -5891,6 +5894,10 @@ Les arbitres et les parties sont convoqués aux séances d'administration des pr
 2
 
 Les dispositions du titre septième, chapitres II à V, sont applicables pour le surplus.
+
+Procédure civile en général
+
+270.11
 
 bc) Procédure de recours 1, 3
 Art. 432
@@ -5985,11 +5992,6 @@ L'article 451a, alinéa 3, est applicable par analogie.
 
 Le jugement qui porte sur des conclusions tendant à invalider l'instance, totalement ou partiellement, est un jugement
 principal, même s'il est instruit en la forme incidente.
-
-Procédure civile en général
-
-270.11
-
 b) Contre un jugement de la Cour civile, d'un tribunal ou d'un président de tribunal 5, 12, 22
 Art. 445
 1
@@ -6002,6 +6004,11 @@ incidente, lorsque c'est à tort que le tribunal ou le juge n'a pas considéré 
 4. ...
 à la condition, dans ces deux cas, que l'irrégularité soit de nature à influer sur le jugement et ne puisse être corrigée par un
 recours en réforme cantonal ou fédéral.
+
+270.11
+
+Code de procédure civile
+
 2
 
 Il peut être formé contre tout jugement principal de la Cour civile ou d'un tribunal d'arrondissement pour violation de
@@ -6072,10 +6079,6 @@ tribunal d'arrondissement;
 7. dans les cas prévus par la loi, contre un jugement portant sur un incident de l'instruction.
 Art. 451
 
-270.11
-
-Code de procédure civile
-
 2
 
 …
@@ -6096,6 +6099,11 @@ Lorsque le Tribunal fédéral saisi d'un recours en réforme contre un jugement 
 irrecevable en raison de la nature de la cause, du droit applicable ou de l'insuffisance de la valeur litigieuse, les parties
 peuvent encore recourir au Tribunal cantonal contre ledit jugement dans les dix jours dès la communication de l'expédition
 complète de l'arrêt du Tribunal fédéral.
+
+Procédure civile en général
+
+270.11
+
 ab) Contre un jugement sur une question préalable 12
 Art. 451b
 1
@@ -6167,11 +6175,6 @@ Le Tribunal cantonal juge la cause à nouveau.
 Si le jugement dont est recours a rejeté les conclusions d'une partie en statuant uniquement sur une question de fait ou de
 droit préjudicielle sans se prononcer à titre éventuel sur les autres questions, et que le jugement soit réformé, la cause est
 renvoyée à la juridiction de première instance.
-
-Procédure civile en général
-
-270.11
-
 bf) Recours contre les jugements des tribunaux d'arrondissement et des présidents en procédure accélérée
 ou sommaire 22
 1
@@ -6193,6 +6196,10 @@ contradiction avec les pièces du dossier. Il peut compléter les faits sur la b
 2
 
 Le Tribunal cantonal apprécie librement la portée juridique des faits.
+
+270.11
+
+Code de procédure civile
 
 3
 
@@ -6276,11 +6283,6 @@ public.
 
 Cette communication est faite dès le délai de recours expiré ou dès que les parties ont déclaré renoncer à leur droit de
 recours.
-
-270.11
-
-Code de procédure civile
-
 3
 
 Le Ministère public peut recourir en nullité ou en réforme au Tribunal cantonal dans les dix jours dès cette
@@ -6301,6 +6303,11 @@ Art. 465
 1
 Si le recours ne paraît pas d'emblée irrecevable, le président du Tribunal cantonal fixe au recourant, puis si le recours n'est
 pas manifestement mal fondé, aux autres parties, un délai pour déposer un mémoire.
+
+Procédure civile en général
+
+270.11
+
 2
 
 S'il y a plusieurs parties intimées, le président détermine si les mémoires seront produits simultanément ou
@@ -6386,10 +6393,6 @@ recours au point de vue de la réforme.
 
 Si les moyens de nullité sont écartés ou que le recours ne tend qu'à la réforme, le Tribunal cantonal statue sur le fond.
 
-Procédure civile en général
-
-270.11
-
 4
 
 …
@@ -6400,6 +6403,8 @@ Contenu de l'arrêt 12
 L'arrêt est rédigé par le greffier sous la direction du président ou du juge rapporteur et approuvé par le Tribunal cantonal.
 2
 
+3
+
 Il énonce:
 1. les conclusions des parties;
 2. le dispositif du jugement dont est recours;
@@ -6408,10 +6413,13 @@ Il énonce:
 5. le dispositif sur le fond et les dépens;
 6. la déclaration, s'il y a lieu, que l'arrêt est exécutoire.
 
-3
-
 Lorsque le recours est manifestement mal fondé, l'arrêt est motivé sommairement. Le Tribunal cantonal peut se borner à
 confirmer les motifs du jugement attaqué s'ils sont complets.
+
+270.11
+
+Code de procédure civile
+
 Art. 472
 Notification 12
 1
@@ -6492,10 +6500,6 @@ liquidation du régime matrimonial.
 
 La demande de révision ne suspend pas l'exécution du jugement.
 
-270.11
-
-Code de procédure civile
-
 b) Procédure
 ba) Délai
 1
@@ -6514,6 +6518,10 @@ La demande de révision, accompagnée des pièces justificatives, est adressée 
 2
 
 La demande est communiquée par le greffe à la partie intéressée, à qui un délai est fixé pour produire une détermination.
+
+270.11
+
+Procédure civile en général
 
 bc) Arrêt
 Art. 479
@@ -6592,7 +6600,7 @@ DISPOSITIONS GÉNÉRALES
 
 Art. 486
 
-Règles de comp¿tence
+Règles de compétence
 a) A raison de la matière
 1
 Les compétences des autorités judiciaires en matière de juridiction non contentieuse sont réglées par la loi d'organisation
@@ -6605,9 +6613,9 @@ A défaut de dispositions spéciales de la loi, le for est au domicile ou au si�
 
 Le lieu de situation de l'objet est déterminant pour les actes gracieux relevant de la loi cantonale.
 
-Procédure civile en général
-
 270.11
+
+Code de procédure civile
 
 Art. 487a 12, 24…
 Art. 488
@@ -6704,15 +6712,16 @@ Art. 497
 1
 Lorsque le recours est dirigé contre un refus de procéder de l'office ou lorsqu'il allègue des informalités à la charge de
 l'autorité de première instance, cette autorité est invitée à présenter ses observations sur le recours.
+
+Procédure civile en général
+
+270.11
+
 2
 
 Si des moyens préjudiciels sont soulevés ou si des pièces nouvelles sont produites par la partie intimée ou par l'autorité,
 un délai peut être fixé au recourant pour y répondre.
-
-270.11
 3
-
-Code de procédure civile
 
 Le président du Tribunal cantonal peut ordonner que la cause sera plaidée.
 
@@ -6813,16 +6822,16 @@ Art. 505
 1
 Si le jugement subordonne la condamnation d'une partie à une condition ou à une contre-prestation, il n'est exécutoire que
 lorsque la condition est accomplie ou la contre-prestation fournie ou dûment offerte.
+
+270.11
+
+Code de procédure civile
+
 2
 
 Lorsque tel est le cas, le requérant à l'exécution demande au président du tribunal qui a statué en première instance ou au
 juge de paix dans les causes de sa compétence qu'il constate l'accomplissement de la condition ou l'exécution de la
 contre-prestation.
-
-Procédure civile en général
-
-270.11
-
 3
 
 Le président ou le juge de paix statue sans recours, après avoir entendu ou dûment cité la partie adverse et procédé, en la
@@ -6924,16 +6933,16 @@ soient remis dans un état convenable.
 
 En cas de nécessité, le juge peut ordonner que la personne sommée de s'exécuter soit détenue pendant le temps requis
 pour l'exécution, sans que cette détention puisse excéder cinq jours.
+
+Procédure civile en général
+
+270.11
+
 c) Règles à observer 30
 Art. 510
 1
 Sauf cas d'urgence, l'exécution ne peut avoir lieu les jours légalement fériés, ni dans un domicile avant sept heures ou
 après vingt heures.
-
-270.11
-
-Code de procédure civile
-
 2
 
 En cas de décès de la personne contre laquelle l'exécution est requise, de son conjoint ou de son partenaire enregistré, d'un
@@ -7025,15 +7034,16 @@ Le juge préside à l'exécution ou désigne un assesseur.
 
 Il est suivi à l'exécution forcée nonobstant recours, sauf si le président du Tribunal cantonal, saisi d'un recours, a ordonné
 qu'il soit sursis à l'exécution.
+
+270.11
+
+Code de procédure civile
+
 cd) Cas spéciaux
 cda) Jugement condamnant à une déclaration de volonté
 1
 Lorsque la partie est condamnée à faire une déclaration de volonté, le jugement tient lieu de la déclaration.
 Art. 516
-
-Procédure civile en général
-
-270.11
 
 cdb) Registres publics
 Art. 517
@@ -7124,6 +7134,11 @@ sous autorité parentale.
 
 Le juge de paix peut commettre un expert, notamment un notaire, avec mission de dresser cet inventaire. Les règles sur
 l'expertise et les articles 591 à 594 sont applicables par analogie.
+
+Procédure civile en général
+
+270.11
+
 b) Dans l'intérêt du fisc 27
 Art. 526
 1
@@ -7132,11 +7147,6 @@ c) Délai
 Art. 527
 1
 L'inventaire est dressé au plus tôt et, règle générale, dans les deux mois à compter du décès.
-
-270.11
-
-Code de procédure civile
-
 d) Clôture
 Art. 528
 1
@@ -7239,6 +7249,11 @@ Une photocopie de l'acte est classée séparément.
 
 Les testaments expressément révoqués par un acte postérieur dont la validité n'est pas contestée ne sont pas transcrits au
 registre mais simplement paraphés par le juge et déposés à l'onglet.
+
+270.11
+
+Code de procédure civile
+
 bc) Communications 25
 Art. 536
 1
@@ -7248,10 +7263,6 @@ aux frais de la succession.
 2
 
 Le juge de paix veille à ce que ces communications soient faites au plus tôt après l'ouverture du testament.
-
-Procédure civile en général
-
-270.11
 
 3
 
@@ -7349,17 +7360,16 @@ En cas de tardiveté, il attire son attention sur les prescriptions de l'article
 
 Il avise par écrit le déclarant de sa décision.
 
+Procédure civile en général
+
+270.11
+
 c) Prolongation du délai
 Art. 544
 1
 Pour obtenir, en application de l'article 576 du Code civil A, une prolongation du délai de répudiation ou la fixation d'un
 délai nouveau, les héritiers légaux ou institués doivent en faire la demande, écrite et motivée, au juge de paix, dont la
 décision sera transcrite au procès-verbal.
-
-270.11
-
-Code de procédure civile
-
 d) Avis aux appelés
 Art. 545
 1
@@ -7448,6 +7458,11 @@ hypothécaires.
 
 Si un inventaire estimatif a déjà été dressé en application des articles 525 et 526 ci-dessus, le juge de paix y apporte les
 compléments nécessaires.
+
+270.11
+
+Code de procédure civile
+
 5
 
 …
@@ -7464,10 +7479,6 @@ fixé par l'ordonnance de bénéfice d'inventaire.
 2
 
 L'intervention doit être accompagnée des pièces justificatives.
-
-Procédure civile en général
-
-270.11
 
 3
 
@@ -7571,6 +7582,11 @@ cités, s'il y a lieu, pour être entendus.
 
 Si la demande est admissible, mais qu'il appert d'emblée que la succession est insolvable, le juge de paix transmet la
 demande au président du tribunal, qui ordonne la liquidation par l'office des faillites selon les règles de la faillite.
+
+Procédure civile en général
+
+270.11
+
 Art. 561
 Sommation 25
 1
@@ -7586,10 +7602,6 @@ débiteurs qui ont déjà fait leurs déclarations sont dispensés de s'annoncer
 3
 
 L'ordonnance renferme l'avertissement que les héritiers ne répondent pas des dettes de la succession.
-
-270.11
-
-Code de procédure civile
 
 Art. 562
 Inventaire 25
@@ -7607,7 +7619,7 @@ L'ordonnance porte nomination d'un ou de plusieurs administrateurs chargés d'op
 l'article 596 du Code civil A.
 2
 
-L'administrateur est placé sous l'autorité du juge de paix, qui lui donne les directions n¿cessaires et statue, sur requête
+L'administrateur est placé sous l'autorité du juge de paix, qui lui donne les directions nécessaires et statue, sur requête
 écrite et après avoir entendu ou dûment cité les intéressés, sur les recours qui peuvent lui être adressés par les héritiers en
 vertu de l'article 595, alinéa 3 du Code civil.
 3
@@ -7668,6 +7680,10 @@ L'action est introduite par une requête au président du tribunal.
 
 Le président cite les cohéritiers à son audience, dans un délai de vingt jours au moins.
 
+270.11
+
+Code de procédure civile
+
 Art. 569
 Décision sur le principe du partage
 1
@@ -7690,11 +7706,6 @@ Nomination d'un notaire
 S'il n'est pas fait opposition à la demande de partage ou si l'opposition a été définitivement écartée, le président commet
 un notaire avec mission de stipuler le partage à l'amiable, si faire se peut, ou, à ce défaut, de constater les points sur lesquels
 porte le désaccord des parties et de faire des propositions en vue de partage.
-
-Procédure civile en général
-
-270.11
-
 2
 
 Autant que possible, le président ordonne en même temps les mesures qui peuvent être prises immédiatement, sans plus
@@ -7780,7 +7791,11 @@ Art. 577
 1
 En cas de désaccord sur l'estimation des immeubles, le président commet des experts pour en fixer la valeur en conformité
 des articles 617 et 618 du Code civil A.
+
+Procédure civile en général
 2
+
+270.11
 
 Il préside l'expertise.
 
@@ -7802,11 +7817,6 @@ Art. 579
 1
 La composition des lots est arrêtée, en cas de désaccord des parties, par décision du président sur le vu d'un projet de
 lotissement établi par le notaire, qui peut prendre l'avis d'experts.
-
-270.11
-
-Code de procédure civile
-
 2
 
 Avant de statuer, le président invite les parties à se déterminer, par mémoire ou verbalement à l'audience, sur le projet du
@@ -7880,6 +7890,11 @@ Représentant de l'autorité
 Dans le cas prévu à l'article 609 du Code civil A, le créancier saisit par une requête le président du tribunal, qui, les
 intéressés entendus ou dûment cités à cet effet, nomme en qualité de représentant de l'autorité une personne qualifiée
 chargée d'intervenir dans le partage au nom de l'héritier débiteur.
+
+270.11
+
+Code de procédure civile
+
 Art. 586
 Recours
 1
@@ -7897,8 +7912,6 @@ Dans ce cas, un délai est fixé au recourant pour répondre au recours joint.
 
 Le recours joint est caduc si le recours principal est retiré ou déclaré irrecevable.
 
-Procédure civile en général
-
 TITRE IV
 
 DE DIVERS ACTES NON CONTENTIEUX
@@ -7906,8 +7919,6 @@ DE DIVERS ACTES NON CONTENTIEUX
 Chapitre I
 
 Des scellés et de l'inventaire
-
-270.11
 
 Art. 587
 
@@ -8002,6 +8013,11 @@ Art. 593
 1
 Les objets revendiqués par des tiers sont néanmoins retenus, estimés et portés dans l'inventaire. La réclamation est portée
 en marge de l'article.
+
+Procédure civile en général
+
+270.11
+
 2
 
 Les linges de corps et les vêtements du conjoint, du partenaire enregistré, des enfants et des autres personnes de la maison
@@ -8011,10 +8027,7 @@ Art. 594
 1
 Pour fixer la valeur vénale des biens inventoriés, le juge peut requérir l'avis d'un ou de plusieurs experts.
 
-270.11
 Chapitre II
-
-Code de procédure civile
 
 Du partage des biens non successoraux
 
@@ -8106,6 +8119,10 @@ Cette communication est faite par l'envoi d'une copie du procès-verbal de vente
 
 La disposition de l'article ci-après est réservée.
 
+270.11
+
+Code de procédure civile
+
 b) Différée
 Art. 602
 1
@@ -8117,11 +8134,7 @@ En pareil cas, le notaire ne requiert l'inscription que sur le vu d'une déclara
 portant quittance du prix de vente. Cette déclaration demeure annexée à la minute du procès-verbal d'enchères et doit être
 transcrite sur la copie du procès-verbal présentée au bureau du registre foncier.
 
-Procédure civile en général
-
 Chapitre IV
-
-270.11
 
 De la consignation
 
@@ -8207,6 +8220,10 @@ l'inventaire des biens de l'absent, s'il y a lieu.
 
 Il charge en même temps le juge de paix de rechercher les dispositions testamentaires de l'absent.
 
+Procédure civile en général
+
+270.11
+
 d) Révocation
 Art. 609
 1
@@ -8217,11 +8234,6 @@ Art. 610
 1
 Si les sommations demeurent infructueuses, le président rend, après l'expiration du délai d'enquête, une ordonnance de
 déclaration d'absence, qui est publiée dans la Feuille des avis officiels.
-
-270.11
-
-Code de procédure civile
-
 2
 
 La publication porte que les droits subordonnés au décès de l'absent peuvent être exercés sous les conditions posées par
@@ -8306,6 +8318,11 @@ Des personnes détenues
 1
 Le juge qui ordonne une arrestation prend d'office, s'il y a urgence, les mesures conservatoires nécessaires dans l'intérêt de
 la personne arrêtée.
+
+270.11
+
+Code de procédure civile
+
 2
 
 Lorsqu'une personne en état de détention requiert la nomination d'un curateur, l'autorité administrative ou judiciaire dont
@@ -8320,11 +8337,6 @@ Expéditions
 1
 Les dépositaires des registres judiciaires, ainsi que les notaires pour ce qui concerne leurs minutes et registres, ne peuvent
 en délivrer des expéditions qu'aux parties ou à leurs ayants cause.
-
-Procédure civile en général
-
-270.11
-
 2
 
 Chaque expédition énonce les noms, le domicile et la qualité du requérant et indique qu'elle est délivrée comme première
@@ -8417,8 +8429,7 @@ Le juge de paix procède aux visas et légalisations selon les formes prévues p
 
 270.11
 
-Code de procédure civile
-
+Procédure civile en général
 2
 
 …
@@ -8451,46 +8462,67 @@ Art. 630
 
 Sont en outre abrogées toutes les dispositions contraires à la présente loi.
 
+270.11
+
+Code de procédure civile
+
 Art. 631
 1
 
-La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910, est modifiée comme il suit:
-Art. 3, ch. 4. - Pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de dation volontaire
-d'un conseil légal (art. 372 et 395), ainsi que sur les demandes de mainlevée de telles décisions, à l'exception de la
-tutelle volontaire.
-Art. 4, ch. 3, 34 quater et 42: abrogés.
-Art. 4, ch 34 quinquies. - La nomination d'un administrateur dans la propri¿té par étage, article 712 q, alinéa 1.
-Art. 4, ch 34 sexies. - La révocation d'un administrateur dans la propriété par étage, article 712 r, alinéas 2 et 3.
-Art. 4, al 2. - Les décisions prises sous paragraphes 31, 32, 33, 34 du présent article peuvent être rendues avec le
-concours d'experts fonctionnant en qualité d'arbitres suivant les règles de la procédure civile.
-Art. 5, ch 3bis. - Le recours d'un sociétaire contre une décision prétendument illégale ou contraire aux statuts d'une
-association, article 75.
-Art. 5, ch 16. - La contestation d'une décision de l'assemblée des copropriétaires, article 712m, alinéa 2.
-Art. 19. - Sous réserve des formalités prescrites par des dispositions spéciales, et pour autant qu'il ne s'agit pas de la
-simple réception d'une déclaration unilatérale, les décisions et mesures placées par l'article 2 ci-dessus dans la
-compétence du juge de paix sont prises en la forme sommaire (titre douzième du Code de procédure civile).
-Art 20. - Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé:
+La loi d'introduction dans le canton de Vaud du Code civil suisse, du 30 novembre 1910, est modifiée comme il suit :
+Art. 3, ch. 4. - Pour statuer sur les demandes d'interdiction volontaire, de
+curatelle volontaire ou de dation volontaire d'un conseil légal
+(art. 372 et 395), ainsi que sur les demandes de mainlevée de telles décisions,
+à l'exception de la tutelle volontaire.
+Art. 4, ch. 3, 34 quater et 42 : abrogés.
+Art. 4, ch 34 quinquies. - La nomination d'un administrateur dans la propriété
+par étage, article 712 q, alinéa 1.
+Art. 4, ch 34 sexies. - La révocation d'un administrateur dans la propriété par
+étage, article 712 r, alinéas 2 et 3.
+Art. 4, al 2. - Les décisions prises sous paragraphes 31, 32, 33, 34 du présent
+article peuvent être rendues avec le concours d'experts fonctionnant en
+qualité d'arbitres suivant les règles de la procédure civile.
+Art. 5, ch 3bis. - Le recours d'un sociétaire contre une décision prétendument
+illégale ou contraire aux statuts d'une association, article 75.
+Art. 5, ch 16. - La contestation d'une décision de l'assemblée des
+copropriétaires, article 712m, alinéa 2.
+Art. 19. - Sous réserve des formalités prescrites par des dispositions
+spéciales, et pour autant qu'il ne s'agit pas de la simple réception d'une
+déclaration unilatérale, les décisions et mesures placées par
+l'article 2 ci-dessus dans la compétence du juge de paix sont prises en la
+forme sommaire (titre douzième du Code de procédure civile).
+Art 20. - Dans les matières que l'article 4 ci-dessus place dans la compétence
+du président du tribunal, il est procédé :
 1.
-par une requête, dans les cas prévus sous chiffres 18, 19, 22, 43;
+par une requête, dans les cas prévus sous chiffres 18, 19, 22,
+43 ;
 2.
-en la forme des mesures provisionnelles, dans les cas prévus sous chiffres 10, 14, 26;
+en la forme des mesures provisionnelles, dans les cas prévus
+sous chiffres 10, 14, 26 ;
 3.
-en la forme sommaire, dans les cas prévus sous chiffres 4, 6, 7, 9, 11, 28 bis, 34 bis, 34 ter, 34 quinquies et 45;
-3 bis. en la forme accélérée, dans les cas prévus sous chiffres 20, 21, 34 sexies, 35 bis, 40 et 44;
+en la forme sommaire, dans les cas prévus sous chiffres 4, 6, 7,
+9, 11, 28 bis, 34 bis, 34 ter, 34 quinquies et 45 ;
+3 bis.
+en la forme accélérée, dans les cas prévus sous chiffres 20, 21,
+34 sexies, 35 bis, 40 et 44 ;
 4.
-selon les dispositions spéciales sur la matière:
-a. de la loi sur l'état civil, dans le cas prévu sous chiffre 2;
-b. de la procédure civile, dans les cas prévus sous chiffres 1, 5, 8, 23 à 25, 27, 28, 31 à 34;
-c. de la présente loi, dans les cas prévus sous chiffres 13, 30, 41.
+selon les dispositions spéciales sur la matière :
+a. de la loi sur l'état civil, dans le cas prévu sous
+chiffre 2 ;
+b. de la procédure civile, dans les cas prévus sous
+chiffres 1, 5, 8, 23 à 25, 27, 28, 31 à 34 ;
+c. de la présente loi, dans les cas prévus sous
+chiffres 13, 30, 41.
 5.
-selon les règles de la procédure civile qui régissent l'action en partage, dans les cas prévus sous chiffres 12, 17,
-29.
+selon les règles de la procédure civile qui régissent l'action en
+partage, dans les cas prévus sous chiffres 12, 17, 29.
 Art. 42, 51, 52, 55. - abrogés.
-Art. 60, al 4. - En cas de contestation, ou si le président juge que les faits ne sont pas suffisamment établis, il est procédé
-à une instruction préliminaire en la forme que prescrit le président et la cause est portée devant le tribunal.
-Art.
-87. abrogé
-Art. 91, al 4. - Les mêmes règles s'appliquent aux demandes de mainlevée d'une curatelle volontaire.
+Art. 60, al 4. - En cas de contestation, ou si le président juge que les faits ne
+sont pas suffisamment établis, il est procédé à une instruction préliminaire en
+la forme que prescrit le président et la cause est portée devant le tribunal.
+Art. 87. abrogé
+Art. 91, al 4. - Les mêmes règles s'appliquent aux demandes de mainlevée
+d'une curatelle volontaire.
 Art. 175, 182, 183. - abrogés.
 
 Procédure civile en général
@@ -8643,15 +8675,17 @@ Art. 641
 Les règles du présent code sur la révision, l'interprétation des jugements, l'exécution forcée s'appliquent lorsque ces
 mesures ont été requises après l'entrée en vigueur, même si elles ont pour objet un jugement ou un arrêt rendu sous l'empire
 de la loi ancienne.
+
+Procédure civile en général
+
+270.11
+
 Art. 641a 12
 1
 
 Les modifications introduites par la loi du 27 février 1990 s'appliquent aux procès pendants lors de son entrée en vigueur.
 
-Procédure civile en général
 2
-
-270.11
 
 Toutefois, l'autorité déjà régulièrement saisie reste compétente.
 
@@ -8683,14 +8717,13 @@ ci-dessus modifiant la loi d'introduction dans le canton de Vaud du Code civil s
 Vaud de la loi fédérale révisant les titres XXIV à XXXIII du Code des obligations, et la loi d'application dans le canton de
 Vaud de la loi fédérale sur la poursuite pour dettes et la faillite seront soumises à la sanction du Conseil fédéral,
 conformément aux articles 52 du titre final du Code civil et 29 de la loi fédérale sur la poursuite pour dettes et la faillite.
-Entrée en vigueur : 01.09.1971
 
 Tableau des modifications ( CPC )
 
 270.11
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Code de procédure civile (CPC)
 du 14.12.1966
@@ -8784,24 +8817,24 @@ modif. en
 
 (RA/FAO 1970 433)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.09.1970
 
@@ -8834,7 +8867,7 @@ modif. en
 
 (RA/FAO 1975 259)
 
-historique article
+historique
 
 ev le 10.10.1975
 
@@ -8886,19 +8919,19 @@ Alinéa(s)
 
 5
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 270.11-04
 
@@ -8962,44 +8995,79 @@ Etat
 Modification
 Introduction
 
+historique
+historique
+
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 Alinéa(s)
 
 1
 1 ch.2
 1 ch.3
 1 ch.4
-
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
 
 2
 1,2
@@ -9021,38 +9089,6 @@ Modification
 modif. en
 
 (RA/FAO 1979 180)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.10.1979
 
@@ -9088,10 +9124,13 @@ L1, T1, C3
 189
 190
 191
-191
-192
+
+Alinéa(s)
 
 En vigueur le
+
+3
+3
 
 Etat
 Modification
@@ -9113,10 +9152,39 @@ Modification
 Modification
 Introduction
 Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+191
+192
+
+4,5
+4
+
 Introduction
 Modification
 
-Alinéa(s)
+historique
+historique
+
 1
 
 3
@@ -9130,31 +9198,6 @@ Alinéa(s)
 1
 3
 2
-3
-3
-4,5
-4
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 198
 204
@@ -9225,28 +9268,28 @@ modif. en
 
 (RA/FAO 1979 189)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 03.08.1979
 
@@ -9279,7 +9322,7 @@ modif. en
 
 (RA/FAO 1979 592)
 
-historique article
+historique
 
 ev le 01.01.1981
 
@@ -9349,7 +9392,7 @@ Introduction
 Introduction
 Introduction
 
-historique article
+historique
 
 ev le 01.01.1981
 
@@ -9384,17 +9427,17 @@ Etat
 
 Alinéa(s)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1988
 
@@ -9463,17 +9506,18 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1988
 
@@ -9487,11 +9531,11 @@ Alinéa(s)
 2
 1
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 1987 545)
 
@@ -9575,7 +9619,6 @@ Art.
 89
 103a
 103b
-103
 
 En vigueur le
 
@@ -9602,13 +9645,12 @@ Modification
 Modification
 Introduction
 Introduction
-Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 18.05.1990
 
@@ -9623,32 +9665,30 @@ Alinéa(s)
 1 ch.3-11
 ch.1,2,12
 
-3-5
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+103
 103
 109
 120
@@ -9716,9 +9756,8 @@ historique article
 469b
 470
 471
-472
-472a
 
+3-5
 1,2
 
 3
@@ -9730,6 +9769,7 @@ historique article
 1 ch.1-2,2
 1 ch.2-4, ch.67
 
+Abrogation
 Modification
 Modification
 Modification
@@ -9788,63 +9828,64 @@ Introduction
 Abrogation
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Modification
 Modification
@@ -9856,22 +9897,25 @@ Introduction
 Introduction
 Modification
 Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+472
+
 Modification
-Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
 
+472a
 483
 487a
 492
@@ -9900,6 +9944,7 @@ historique article
 591
 641a
 
+Introduction
 Modification
 Introduction
 Modification
@@ -9927,6 +9972,35 @@ Modification
 Modification
 Modification
 Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 1,2
 
@@ -9934,46 +10008,13 @@ Introduction
 1,2
 
 3,4
+
+(RA/FAO 1991 83)
 
 270.11-13
 
 modif. en
 
-(RA/FAO 1991 83)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.07.1991
-
-(RA/FAO 1991 83)
-
-bloc le 27.02.1991
 EMPL :
 20.02.1991 am 1886
 
@@ -9992,6 +10033,12 @@ En vigueur le
 Etat
 Modification
 Modification
+
+ev le 01.07.1991
+
+(RA/FAO 1991 83)
+
+bloc le 27.02.1991
 
 Alinéa(s)
 4
@@ -10022,8 +10069,8 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.07.1991
 
@@ -10060,8 +10107,8 @@ Modification
 Modification
 Introduction
 
-historique article
-historique article
+historique
+historique
 
 ev le 07.02.1992
 
@@ -10079,14 +10126,6 @@ modif. en
 
 (RA/FAO 1993 219)
 
-historique article
-historique article
-historique article
-
-ev le 01.09.1993
-
-(RA/FAO 1993 219)
-
 bloc le 21.06.1993
 EMPL :
 14.06.1993 pm 664
@@ -10099,21 +10138,23 @@ EMPL :
 1067
 
 Art.
-18
-21
 
 En vigueur le
 
 Etat
-Introduction
-Modification
 
 Alinéa(s)
-3
 
-historique article
-historique article
+historique
+historique
+historique
 
+ev le 01.09.1993
+
+(RA/FAO 1993 219)
+
+18
+21
 31a
 78
 149
@@ -10142,6 +10183,37 @@ historique article
 465
 
 3
+
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+
+3
 1
 4
 2
@@ -10157,33 +10229,6 @@ historique article
 2
 3
 
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-
 4
 3
 4
@@ -10193,44 +10238,12 @@ Modification
 1
 1
 
+(RA/FAO 1993 306)
+
 270.11-17
 
 modif. en
 
-(RA/FAO 1993 306)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.1994
-
-(RA/FAO 1993 306)
-
-bloc le 13.09.1993
 EMPL :
 06.09.1993 pm 1310
 
@@ -10260,6 +10273,41 @@ Modification
 Introduction
 Introduction
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.1994
+
+(RA/FAO 1993 306)
+
+bloc le 13.09.1993
+
 Alinéa(s)
 5
 6
@@ -10269,12 +10317,25 @@ Alinéa(s)
 2
 2
 
-(RA/FAO 1993 606)
-
 270.11-18
 
 modif. en
 
+(RA/FAO 1993 606)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.03.1994
+
+(RA/FAO 1993 606)
+
+bloc le 22.12.1993
 EMPL :
 08.12.1993 am 3697
 
@@ -10294,37 +10355,24 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.03.1994
-
-(RA/FAO 1993 606)
-
-bloc le 22.12.1993
-
 Alinéa(s)
 2
 2
-
-(RA/FAO 1995 38)
-
-historique article
-historique article
-
-ev le 09.05.1995
-
-(RA/FAO 1995 38)
 
 270.11-19
 
 modif. en
 
+(RA/FAO 1995 38)
+
+historique
+historique
+
+ev le 09.05.1995
+
+(RA/FAO 1995 38)
+
+bloc le 27.02.1995
 EMPL :
 20.02.1995 pm 4244
 
@@ -10341,10 +10389,7 @@ Art.
 153
 164
 309
-
-Alinéa(s)
-2
-2
+309
 
 En vigueur le
 
@@ -10355,57 +10400,44 @@ Modification
 Modification
 Introduction
 Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-309
-309
-317b
-318b
-
-3
-1,2
-
 Abrogation
-Modification
-Introduction
-Introduction
 
-historique article
-historique article
-historique article
-historique article
-
-bloc le 27.02.1995
-
+Alinéa(s)
+2
+2
 1
 4
 1bis
+3
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+309
+317b
+318b
+374a
+
+1,2
+
+Modification
+Introduction
+Introduction
+Introduction
 
 3
 
-Introduction
-
-374a
+(RA/FAO 1995 41)
 
 270.11-20
 
 modif. en
 
-(RA/FAO 1995 41)
-
-historique article
-
-ev le 09.05.1995
-
-(RA/FAO 1995 41)
-
-bloc le 27.02.1995
 EMPL :
 20.02.1995 pm 4228
 
@@ -10427,16 +10459,36 @@ Modification
 Modification
 Modification
 
+historique
+historique
+historique
+historique
+
+ev le 09.05.1995
+
+(RA/FAO 1995 41)
+
+bloc le 27.02.1995
+
 Alinéa(s)
 2
 2
-
-(RA/FAO 1996 472)
 
 270.11-21
 
 modif. en
 
+(RA/FAO 1996 472)
+
+historique
+historique
+historique
+
+ev le 01.01.1997
+
+(RA/FAO 1996 472)
+
+bloc le 12.11.1996
 EMPL :
 30.10.1996 pm 4388
 
@@ -10454,31 +10506,22 @@ En vigueur le
 Etat
 Abrogation
 
-historique article
-historique article
-historique article
-
-ev le 01.01.1997
-
-(RA/FAO 1996 472)
-
-bloc le 12.11.1996
-
 Alinéa(s)
 1 ch.7-9
-
-(RA/FAO 1999 176)
-
-historique article
-
-ev le 01.10.2000
-
-(RA/FAO 1999 176)
 
 270.11-22
 
 modif. en
 
+(RA/FAO 1999 176)
+
+historique
+
+ev le 01.10.2000
+
+(RA/FAO 1999 176)
+
+bloc le 17.05.1999
 EMPL :
 03.03.1999 am 6176
 
@@ -10512,6 +10555,10 @@ L1, T9
 451a
 452
 452
+456a
+457
+641b
+641c
 
 En vigueur le
 
@@ -10539,46 +10586,10 @@ Abrogation
 Modification
 Modification
 Introduction
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Introduction
 Modification
 Introduction
 Introduction
-
-historique article
-historique article
-historique article
-historique article
-
-bloc le 17.05.1999
-
-456a
-457
-641b
-641c
 
 Alinéa(s)
 1
@@ -10600,9 +10611,49 @@ Alinéa(s)
 1bis,1ter
 1
 
+270.11-23
+
+modif. en
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
 (RA/FAO 1999 647)
 
 ev le 01.01.2000
+3ème débat :
+08.11.1999 pm 4836, 4841
+
+(RA/FAO 1999 647)
+
+bloc le 08.11.1999
+EMPL :
+02.11.1999 am 4487, 4636
 
 1er débat :
 02.11.1999 am 4654
@@ -10611,42 +10662,21 @@ ev le 01.01.2000
 2ème débat :
 08.11.1999 pm 4829, 4834
 
-3ème débat :
-08.11.1999 pm 4836, 4841
+Art.
+L1, T13, C3
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Abrogation
-Introduction
 
-270.11-23
+Alinéa(s)
 
-modif. en
+historique
 
-EMPL :
-02.11.1999 am 4487, 4636
-Art.
-L1, T13, C3
 129
 129
 196
-
-(RA/FAO 1999 647)
-
-bloc le 08.11.1999
-
-Alinéa(s)
-1 ch.1,3,6
-1 ch.2
-1 ch.3
-
-historique article
-historique article
-historique article
-
 358
 359
 360
@@ -10689,6 +10719,13 @@ historique article
 616
 641d
 
+1 ch.1,3,6
+1 ch.2
+1 ch.3
+
+Modification
+Abrogation
+Introduction
 Abrogation
 Abrogation
 Abrogation
@@ -10775,9 +10812,6 @@ Art.
 141
 409
 487
-487a
-488
-506
 
 En vigueur le
 
@@ -10799,51 +10833,51 @@ Introduction
 Modification
 Modification
 Modification
-Abrogation
-Introduction
-Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 17.04.2001
 
@@ -10859,56 +10893,62 @@ Alinéa(s)
 2
 4
 
-1 f,g
-2
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+487a
+488
+506
 519
 603
 606
 
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Modification
+
+1 f,g
+2
 2
 1
 1
-
-Modification
-Modification
-Modification
-
-(RA/FAO 2001 744)
-
-historique article
-historique article
-historique article
-
-ev le 01.10.2004
-
-(RA/FAO 2004 630)
 
 270.11-25
 
 modif. en
 
+(RA/FAO 2001 744)
+
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.10.2004
+
+(RA/FAO 2004 630)
+
+bloc le 05.12.2001
 EMPL :
 06.11.2001 pm 4300
 
@@ -10954,8 +10994,27 @@ Art.
 374b
 374b
 376
-
-Alinéa(s)
+379
+380
+380
+381
+382
+383
+384
+385
+386
+387
+388
+389
+390
+391
+392
+393
+393
+394
+395
+396
+397
 
 En vigueur le
 
@@ -10993,70 +11052,6 @@ Modification
 Modification
 Abrogation
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-379
-380
-380
-381
-382
-383
-384
-385
-386
-387
-388
-389
-390
-391
-392
-393
-393
-394
-395
-396
-397
-397
-398
-398bis
-
-1
-1-3
-4,5
-
 Modification
 Modification
 Introduction
@@ -11078,37 +11073,8 @@ Modification
 Modification
 Modification
 Modification
-Abrogation
-Modification
-Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-bloc le 05.12.2001
-
+Alinéa(s)
 3
 1
 1
@@ -11137,15 +11103,74 @@ bloc le 05.12.2001
 1
 t
 1
+1
+1-3
+4,5
 
 1
 5
 2
 t
 1,2
-3,4
-t
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+397
+398
+398bis
 399
 400
 404
@@ -11162,11 +11187,6 @@ t
 462
 504
 525
-
-3
-4
-1
-
 525
 529
 530
@@ -11200,15 +11220,64 @@ t
 565
 566
 
+3,4
+
+Abrogation
+Modification
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+t
 3
 4
-2
-3
-3
 1
-1
-2
-
 1
 2
 
@@ -11219,7 +11288,14 @@ t
 3
 2a
 2
-
+3
+4
+2
+3
+3
+1
+1
+2
 1,2
 2
 2,4
@@ -11241,107 +11317,59 @@ t
 
 modif. en
 
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Introduction
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 2004 478)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2005
 
@@ -11375,18 +11403,28 @@ Abrogation
 Abrogation
 Abrogation
 
+270.11-27
+
 Alinéa(s)
 2
 1
 2
 
-270.11-27
-
 modif. en
+bloc le 21.12.2004
 
 (RA/FAO 2004 1015)
 
-bloc le 21.12.2004
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2005
+
+(RA/FAO 2004 1015)
+
 EMPL :
 07.12.2004 pm 5337
 
@@ -11396,39 +11434,22 @@ EMPL :
 2ème débat :
 21.12.2004 pm 6667, 6689
 
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.2005
-
-(RA/FAO 2004 1015)
-
 Art.
 526
 
-Alinéa(s)
-
-270.11-28
-
 En vigueur le
-
-modif. en
 
 Etat
 Modification
 
+Alinéa(s)
+
 (RA/FAO 01.03.2005)
 
-historique article
+270.11-28
 
-ev le 01.05.2005
+modif. en
 
-(RA/FAO 26.04.2005)
-
-bloc le 18.01.2005
 EMPL :
 08.12.2004 pm 5995
 
@@ -11450,16 +11471,33 @@ Modification
 Modification
 Modification
 
+historique
+
+ev le 01.05.2005
+
+(RA/FAO 26.04.2005)
+
+bloc le 18.01.2005
+
 Alinéa(s)
 1
 3
-
-(RA/FAO 21.06.2005)
 
 270.11-29
 
 modif. en
 
+(RA/FAO 21.06.2005)
+
+historique
+historique
+historique
+
+ev le 01.01.2006
+
+(RA/FAO 30.08.2005)
+
+bloc le 24.05.2005
 EMPL :
 17.05.2005 am 220
 
@@ -11478,38 +11516,47 @@ En vigueur le
 Etat
 Introduction
 
-historique article
-historique article
-historique article
-
-ev le 01.01.2006
-
-(RA/FAO 30.08.2005)
-
-bloc le 24.05.2005
-
 Alinéa(s)
 2,3
+
+(RA/FAO 29.12.2006)
 
 270.11-30
 
 modif. en
 
-(RA/FAO 29.12.2006)
+EMPL :
+13.12.2006 am 6638
 
-historique article
+1er débat :
+13.12.2006 am 6794
 
-ev le 01.01.2007
+2ème débat :
+19.12.2006 pm 7105
 
-(RA/FAO 20.02.2007)
-
-bloc le 19.12.2006
 Art.
 196
 197
 476
 510
 593
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique
+
+ev le 01.01.2007
+
+(RA/FAO 20.02.2007)
+
+bloc le 19.12.2006
 
 Alinéa(s)
 1 ch.2
@@ -11520,24 +11567,15 @@ Alinéa(s)
 
 270.11-31
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
 
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -11556,7 +11594,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 Tableau des commentaires (CPC)
 
@@ -11567,7 +11605,7 @@ en vigueur
 lien vers acte en vigueur
 
 Code de procédure civile (CPC)
-du
+du 14.12.1966
 L1, T9
 Comm. A :
 
@@ -11628,7 +11666,8 @@ Art. 93
 
 lien vers article
 
-Comm. A : Voir Tarif du 17.06.1986 des honoraires d’avocat dus à titre de dépens ( RSV 177.11.3)
+Comm. A : Voir Tarif du 17.06.1986 des honoraires d’avocat dus à titre de dépens ( RSV 177.11.3). Abrogé
+par tarif du 23.11.2010 des dépens en matière civile (RSV 270.11.6)
 
 Art. 101 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
@@ -11672,7 +11711,6 @@ Art. 189 lien vers article
 Comm. A : Concordat du 15.04.1975 sur l'entraide judiciaire en matière civile ( RSV 274.91)
 
 Art. 191 lien vers article
-
 Comm. A : Loi du 12.12.1979 sur l'organisation judiciaire ( RSV 173.01)
 
 Art. 195 lien vers article
@@ -11809,9 +11847,9 @@ Art. 398c lien vers article
 Comm. A : Voir art. 57 de la loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 
 Art. 398j lien vers article
-Comm. A : Loi du 24.11.1981 sur l'assistance judiciaire en matière civile ( RSV 173.81) et règlement du
-03.06.1988 d'exécution de la loi du 24.111981 sur l'assistance judiciaire en matière civile ( RSV
-173.81.1)
+Comm. A : Loi du 24.11.1981 sur l'assistance judiciaire en matière civile ( RSV 173.81) et règlement
+du 03.06.1988 d'exécution de la loi du 24.111981 sur l'assistance judiciaire en matière civile (
+RSV 173.81.1), abrogé par Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 398k lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -11858,13 +11896,28 @@ Art. 415 lien vers article
 Comm. A : Loi du 12.12.1979 sur l'organisation judiciaire ( RSV 173.01)
 
 Art. 420 lien vers article
-Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
+Comm. A : Loi du 17.11.1969 sur les sentences
+du 19.05.2009 sur les contraventions
+
+municipales
+
+( RSV 312.15). Abrogé par loi
 
 Art. 421 lien vers article
-Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
+Comm. A : Loi du 17.11.1969 sur les sentences
+du 19.05.2009 sur les contraventions
+
+municipales
+
+( RSV 312.15). Abrogé par loi
 
 Art. 424 lien vers article
-Comm. A : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
+Comm. A : Loi du 17.11.1969 sur les sentences
+du 19.05.2009 sur les contraventions
+
+municipales
+
+( RSV 312.15). Abrogé par loi
 
 Art. 425 lien vers article
 Comm. A : Concordat du 27.08.1969 sur l'arbitrage ( RSV 278.91)
@@ -11882,6 +11935,7 @@ Art. 428 lien vers article
 Comm. A : Concordat du 27.08.1969 sur l'arbitrage ( RSV 278.91)
 
 Art. 429 lien vers article
+
 Comm. A : Concordat du 27.08.1969 sur l'arbitrage ( RSV 278.91)
 Comm. B : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
 
@@ -11927,7 +11981,6 @@ Art. 507a lien vers article
 Comm. A : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
 
 Art. 507b lien vers article
-
 Comm. A : Convention du 16.09.1988 concernant la compétence judiciaire et l’exécution des décisions en
 matière civile et commerciale (RS 0.275.11)
 
@@ -11971,7 +12024,6 @@ Art. 539 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 543 lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 544 lien vers article
@@ -12054,6 +12106,7 @@ Art. 613 lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 615 lien vers article
+
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 621 lien vers article
