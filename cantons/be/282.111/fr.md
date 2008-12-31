@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.111"
 title: "Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120098/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21743"
 format: "pdf"
 ---
@@ -451,7 +451,7 @@ Walliswil bei Niederbipp
 Wangen
 Wangenried
 
-4e cercle: [Teneur du 24. 10. 2007]
+4e cercle: [Teneur du 15. 10. 2008]
 
 Berken
 Bettenhausen
@@ -461,9 +461,7 @@ Heimenhausen
 Herzogenbuchsee
 Inkwil
 Niederönz
-Röthenbach bei Herzogenbuchsee
 Thörigen
-Wanzwil
 
 5e cercle:
 
@@ -529,6 +527,7 @@ Linden
 Oberdiessbach
 
 C. Laupen
+
 1er cercle:
 
 Ferenbalm sud-ouest de la ligne de chemin de fer
@@ -581,10 +580,9 @@ Wald (BE)
 
 Rüeggisberg (sans Hasli et Nünenenberg)
 
-4e cercle:
+4e cercle: [Teneur du 15. 10. 2008]
 
-Riggisberg (y compris Hasli)
-Rüti (y compris Nünenenberg)
+Riggisberg (avec Hasli et Nünenenberg)
 
 5e cercle:
 
@@ -807,11 +805,11 @@ Art. 3
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 Berne, 9 octobre 1996
-
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
 Approuvée le 12 novembre 1996 par le Département fédéral de justice et police
+
 Appendice
 9.10.1996 O
 ROB 96–87; en vigueur dès le 1. 1. 1997
@@ -822,3 +820,5 @@ ROB 04–6; en vigueur dès le 1. 1. 2004
 ROB 06–127; en vigueur dès le 1. 1. 2007
 24.10.2007 O
 ROB 07–131; en vigueur dès le 1. 1. 2008
+15.10.2008 O
+ROB 08–115; en vigueur dès le 1. 1. 2009
