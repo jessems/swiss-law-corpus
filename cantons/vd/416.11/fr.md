@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "416.11"
 title: "LOI sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/133205/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/133218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
 format: "pdf"
 ---
 
-Adopté le 11.09.1973, entrée en vigueur le 01.11.1973 - Etat au 01.01.2007 (en vigueur)
+Adopté le 11.09.1973, entrée en vigueur le 01.11.1973 - Etat au 01.07.2009 (en vigueur)
 
 LOI
 sur l'aide aux études et à la formation professionnelle
@@ -153,12 +153,10 @@ notamment en vue d'assurer le recrutement du personnel nécessaire à l'accompli
 sont régies par des règlements spéciaux.
 
 Chapitre II
-Art. 11
 
 Conditions de nationalité et de domicile
 
-6, 7
-
+Art. 11 6, 7
 1
 
 Bénéficient de l'aide aux études et à la formation professionnelle, à la condition que leurs parents soient domiciliés dans le
@@ -312,16 +310,16 @@ Art. 24 1
 
 Le changement de formation ou d'études au cours ou au terme de la première année pour laquelle le soutien de l'Etat a été
 accordé est sans effet sur le droit aux allocations.
-2
-
-Si le changement intervient ultérieurement, le soutien de l'Etat se fera dès lors sous forme de prêt, à moins que l'intéressé
-ne s'engage à rembourser les allocations reçues pour les études initiales, cela dès la deuxième année où il a bénéficié du
-soutien de l'Etat.
 
 Bourses, subsides et prêts de formation
 
 416.11
 
+2
+
+Si le changement intervient ultérieurement, le soutien de l'Etat se fera dès lors sous forme de prêt, à moins que l'intéressé
+ne s'engage à rembourser les allocations reçues pour les études initiales, cela dès la deuxième année où il a bénéficié du
+soutien de l'Etat.
 3
 
 Si un requérant entreprend une troisième formation, sans avoir achevé les deux précédentes, il n'a plus droit au soutien de
@@ -381,6 +379,10 @@ Il est institué:
 – une Commission cantonale des bourses d'études;
 – un Office cantonal des bourses d'études et d'apprentissage.
 
+416.11
+
+L. aide aux études et à la formation professionnelle
+
 2
 
 …
@@ -402,10 +404,6 @@ parmi elles.
 2
 
 Le directeur de l'Office cantonal des bourses d'études et d'apprentissage assiste aux séances avec voix consultative.
-
-416.11
-
-L. aide aux études et à la formation professionnelle
 
 Art. 35 1
 1
@@ -441,7 +439,7 @@ Art. 38 1
 
 …
 
-Art. 39 1
+Art. 39 1, 9
 1
 
 Les demandes sont adressées à l'Office. Si le requérant est mineur, la signature du représentant légal est exigée, sauf
@@ -451,18 +449,25 @@ d'eux.
 
 Le requérant, ainsi que ses parents, peuvent être convoqués par l'office. Ils doivent être entendus s'ils en font la demande.
 
+3
+
+La décision rendue par l'office peut faire l'objet d'une réclamation. La loi sur la procédure administrative Aest applicable.
+
 4
 
-La réclamation est adressée par écrit à l'Office dans les trente jours dès la notification de la décision. Elle est
-sommairement motivée. La réclamation a un effet suspensif. L'effet suspensif peut être levé, d'office ou sur requête, si un
-intérêt public prépondérant le commande.
+…
+
 5
 
-L'Office dispose d'un plein pouvoir d'examen. Il peut entendre les parties d'office ou sous requête.
+…
 
 6
 
-La procédure de réclamation est gratuite.
+…
+
+7
+
+L'autorité statue dans un délai de trente jours dès le dépôt de la réclamation.
 
 Art. 40 4
 1
@@ -478,7 +483,12 @@ l'office.
 
 Un montant est inscrit au budget annuel pour permettre au Conseil d'Etat d'accorder des aides et des prêts dans des cas
 dignes d'intérêt non prévus par la loi.
+
+Bourses, subsides et prêts de formation
+
 Art. 41 1, 5
+
+416.11
 
 …
 
@@ -498,23 +508,28 @@ La présente loi annule et remplace toutes les dispositions légales et régleme
 d'allocations et de prêts pour les études et la formation professionnelle, à l'exception des règlements régissant les
 allocations spéciales au sens de l'article 10. Les obligations contractées par les bénéficiaires d'allocations et de prêts
 octroyés en vertu de dispositions antérieures à la présente loi restent valables.
+Art. 43a
+1
+
+Jusqu'à l'entrée en vigueur de la loi du 2 juin 2009 modifiant celle du 24 novembre 2003 sur l'organisation et le
+financement de la politique sociale, les dépenses pour l'aide à la formation professionnelle des personnes faisant partie du
+programme d'insertion des jeunes adultes par la formation professionnelle (programme FORJAD), fondées sur la présente
+loi, sont assimilées à des mesures d'insertion sociale au sens des articles 47 et suivants de la loi du 2 décembre 2003 sur
+l'action sociale vaudoise (LASV) A et font l'objet d'une répartition entre l'Etat et les communes selon les principes établis
+dans la loi du 24 novembre 2003 sur l'organisation et le financement de la politique sociale (LOF) B.
 Art. 44
 1
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Bourses, subsides et prêts de formation
-
-Entrée en vigueur: 01.11.1973.
-
-416.11
+Entrée en vigueur : 01.11.1973.
 
 Tableau des modifications ( LAEF )
 
 416.11
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.07.2009
 
 Loi sur l'aide aux études et à la formation professionnelle (LAEF)
 du 11.09.1973
@@ -637,24 +652,24 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.05.1980
 
@@ -689,8 +704,8 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 12.07.1983
 
@@ -707,7 +722,7 @@ modif. en
 
 (RA/FAO 1986 454)
 
-historique article
+historique
 
 ev le 01.01.1987
 
@@ -733,8 +748,8 @@ Alinéa(s)
 
 En vigueur le
 
-historique article
-historique article
+historique
+historique
 
 416.11-05
 
@@ -771,22 +786,17 @@ Alinéa(s)
 
 modif. en
 
-EMPL :
-03.11.1997 pm 4515
-
-1er débat :
-03.11.1997 pm 4564, 4571
-
 (RA/FAO 1997 632)
 
-historique article
+historique
 
 ev le 01.07.1998
 
 (RA/FAO 1997 632)
 
 bloc le 10.11.1997
-
+EMPL :
+03.11.1997 pm 4515
 Art.
 6
 6
@@ -796,6 +806,9 @@ Art.
 12a
 17
 34
+
+1er débat :
+03.11.1997 pm 4564, 4571
 
 Alinéa(s)
 En vigueur le
@@ -813,7 +826,7 @@ En vigueur le
 Etat
 Modification
 
-historique article
+historique
 
 Introduction
 Modification
@@ -823,13 +836,13 @@ Introduction
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 2001 635)
 
@@ -875,32 +888,41 @@ modif. en
 
 (RA/FAO 29.12.2006)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
 Art.
 17
+
+En vigueur le
+
+Etat
+Modification
 
 Alinéa(s)
 
 416.11-09
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -923,9 +945,13 @@ modif. en
 Etat
 Introduction
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -933,20 +959,47 @@ Art.
 39
 39
 
+416.11-11
+
 Alinéa(s)
 3
 4-6
 
 En vigueur le
-Inconnue
-Inconnue
+
+modif. en
+bloc le 02.06.2009
 
 Etat
 Modification
 Abrogation
 
-historique article
-historique article
+(RA/FAO 23.06.2009)
+
+historique
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 18.08.2009)
+
+Actes liés
+Art.
+40
+43a
+
+Alinéa(s)
+2
+
+En vigueur le
+01.07.2009
+
+Etat
+Introduction
+Introduction
+
+historique
+historique
 
 416.11
 
@@ -958,9 +1011,12 @@ lien vers acte en vigueur
 
 Loi sur l'aide aux études et à la formation professionnelle (LAEF)
 du 11.09.1973
-Art. 6 lien vers article
+Art. 6
+
+lien vers article
+
 Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-Comm. B : Loi du 19.09.1990 sur la formation professionnelle ( RSV 413.01)
+Comm. B : Loi du 09.06.2009 sur la formation professionnelle ( RSV 413.01)
 
 Art. 21 lien vers article
 Comm. A : Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
@@ -969,6 +1025,16 @@ Art. 36 lien vers article
 Comm. A : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
 formation professionnelle ( RSV 416.11.1)
 
+Art. 39 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
+Art. 40 lien vers article
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
+
 Art. 42 lien vers article
 Comm. A : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
 formation professionnelle ( RSV 416.11.1)
+
+Art. 43a lien vers article
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
