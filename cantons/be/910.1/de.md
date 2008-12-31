@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101290/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -574,6 +574,10 @@ unterliegen der Beschwerde an die Volkswirtschaftsdirektion.
 2 Vorbehalten bleiben der Ausschluss des Rechtsmittelwegs gemäss Artikel 48 sowie die Zuständigkeiten
 
 anderer Instanzen nach der besonderen Gesetzgebung.
+3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+
+[Eingefügt am 10. 4. 2008]
+
 Art. 48
 Ausnahmen
 Das finanzkompetente Organ entscheidet endgültig über die Beitragsgewährung und den Beitragssatz bei
@@ -680,8 +684,8 @@ Folgende Erlasse werden aufgehoben:
 2. Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
 3. Einführungsgesetz vom 8. Dezember 1963 zum Bundesgesetz über Investitionskredite und
 Betriebshilfe in der Landwirtschaft,
-
 4. Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
+
 5. Viehversicherungsgesetz vom 5. Februar 1974,
 6. Dekret über den Naturschadenfonds,
 7. Dekret vom 14. September 1989 über Beiträge für die Umstellung auf biologischen Landbau,
@@ -712,3 +716,5 @@ BAG 01–43, in Kraft am 1. 8. 2001
 14.6.2005 G
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–142 (Art. 61), in Kraft am 1. 1.
 2006
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
