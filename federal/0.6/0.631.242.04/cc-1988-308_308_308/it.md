@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20080701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale l’8 ottobre 19872
 Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
 Entrata in vigore il 1° gennaio 1988
 
-(Stato 1° luglio 2008)
+(Stato 1° gennaio 2009)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,
 il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito
@@ -43,8 +43,7 @@ considerando inoltre il regime di transito nordico vigente tra la Finlandia, la 
 hanno deciso di stipulare la seguente convenzione:
 
 RU 1988 308; FF 1987 II 1218
-1
-La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica
+1 La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica
 europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di
 Norvegia, Regno di Svezia e Confederazione Svizzera.
 Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia
@@ -368,10 +367,10 @@ dette statistiche.
 24
 25
 
-Nuovo testo giusta l'art. 1 n. 1 della Dec. 1/2008 del Comitato congiunto del 16 giu. 2008,
-in vigore dal 1° lug. 2008 (RU 2009 1325).
-Nuovi termini giusta l'art. 1 n. 2 della Dec. 1/2008 del Comitato congiunto del 16 giu.
-2008, in vigore dal 1° lug. 2008 (RU 2009 1325).
+Nuovo testo giusta l'art. 1 cpv. 1 della Dec. 1/2008 del Comitato congiunto del
+16 giu. 2008, in vigore per la Svizzera dal 1° lug. 2009 (RU 2009 1325).
+Nuovi termini giusta l'art. 1 cpv. 2 della Dec. 1/2008 del Comitato congiunto del
+16 giu. 2008, in vigore per la Svizzera dal 1° lug. 2009 (RU 2009 1325).
 Nuove parole giusta l’art. 1 n. 7 della Dec. n. 1 /2000 della Commissione mista del
 20 dic. 2000 (RS 0.631.242.049).
 Nuovo riferimento giusta l’art. 1 n. 8 della Dec. n. 1 /2000 della Commissione mista
@@ -657,24 +656,26 @@ consegna una copia autentica a ciascuna Parte contraente.
 Fatto a Interlaken, il 20 maggio millenovecentottantasette.
 (Seguono le firme)
 
+Appendice I48
 45
 
 46
 47
+48
 
 [RU 1974 281, 1977 981 987 2182 2184, 1978 807 815, 1979 2107 2119,
 1980 647 651 1828 1833 2104, 1981 2113, 1982 1198 1202 2015, 1983 320 1839,
 1984 1574 1575, 1985 858, 1986 609 620 1430, 1987 503]
 [RU 1978 235]
 [RU 1986 2035], [RU 1986 2042], [RU 1986 2028]
+Nuovo testo giusta l'art. 1 cpv. 3 e 4 della Dec. 1/2008 del Comitato congiunto del 16 giu.
+2008 (RU 2009 1325). Gli art. 41, 41bis, 116, 118 par. 2 e 119 sono applicabili a partire
 
 13
 
 0.631.242.04
 
 Ordinamento generale
-
-Appendice I48
 
 Procedure di transito comune
 Titolo I: Disposizioni generali
@@ -704,11 +705,6 @@ Art. 3
 Definizioni
 
 Ai fini della presente Convenzione si intende per:
-
-48
-
-14
-
 a)
 
 «autorità competenti»:
@@ -718,21 +714,17 @@ della presente Convenzione;
 b)
 
 «dichiarazione di transito»:
+– l’atto con cui una persona manifesta, nelle forme e modalità prescritte,
+la volontà di vincolare una merce al regime di transito comune;
 
-Nuovo testo giusta l'art. 1 n. 3 e 4 della Dec. 1/2008 del Comitato congiunto
-del 16 giu. 2008, in vigore dal 1° lug. 2008, giusta l'art. 2 n. 3 gli art. 41, 41a, 116, 118,
-par. 2, e 119 si applicano con effetto a decorrere dal 1° lug. 2009 (RU 2009 1325).
+dal 1° lug. 2009 giusta l'art. 2 n. 3 di detta Dec.. Aggiornato giusta l'art. 1 della Dec. n.
+1/2009 del 31 lug. 2009, in vigore dal 1° gen. 2009 (RU 2010 91).
+
+14
 
 Regime comune di transito
 
-–
-
-49
-
 0.631.242.04
-
-l’atto con cui una persona manifesta, nelle forme e modalità prescritte,
-la volontà di vincolare una merce al regime di transito comune;
 
 c)
 
@@ -794,6 +786,11 @@ l)
 «obbligazione»:
 – i dazi all’importazione o all’esportazione e le altre imposizioni applicabili alle merci vincolate al regime di transito comune;
 
+m) «debitore»:
+– qualsiasi persona, fisica o giuridica, tenuta al pagamento dell’obbligazione;
+
+49
+
 RS 0.632.11
 
 15
@@ -801,11 +798,6 @@ RS 0.632.11
 0.631.242.04
 
 Ordinamento generale
-
-m) «debitore»:
-– qualsiasi persona, fisica o giuridica, tenuta al pagamento dell’obbligazione;
-
-16
 
 n)
 
@@ -862,16 +854,18 @@ v)
 – la Convenzione del 20 maggio 1987 relativa alla semplificazione delle
 formalità negli scambi di merci.
 
-Regime comune di transito
-
-0.631.242.04
-
 Capitolo II: Procedura normale
 Art. 4
 1. Le formalità connesse all’applicazione della procedura T1 o T2 sono effettuate
 mediante tecniche elettroniche di trattamento dei dati alle condizioni e secondo le
 modalità determinate dalle autorità competenti nel rispetto dei principi stabiliti dalla
 normativa doganale.
+16
+
+Regime comune di transito
+
+0.631.242.04
+
 a)
 
 le norme che definiscono e disciplinano i messaggi che gli uffici doganali si
@@ -912,13 +906,7 @@ riferisce o per un periodo più lungo se previsto da altre disposizioni.
 4. Le autorità competenti verificano periodicamente la sicurezza.
 5. Le autorità competenti interessate si informano reciprocamente in caso di
 sospette violazioni della sicurezza.
-
-17
-
-0.631.242.04
 Art. 7
-
-Ordinamento generale
 
 Tutela dei dati personali
 
@@ -929,6 +917,12 @@ che tali dati siano utilizzati a fini di analisi di rischio durante l’operazio
 comune nonché di indagine e di procedimento giudiziario a seguito dell’operazione
 stessa. In questo caso all’autorità competente che ha fornito dette informazioni viene
 notificato senza indugio un tale utilizzo.
+17
+
+0.631.242.04
+
+Ordinamento generale
+
 2. Le parti contraenti si impegnano a prendere le misure necessarie al fine di garantire, per quanto concerne il trattamento di dati personali scambiati nel quadro della
 presente Convenzione, una protezione dei dati personali conforme almeno ai principi
 della Convenzione del Consiglio d’Europa del 28 gennaio 198150 sulla protezione
@@ -966,17 +960,12 @@ Obbligo di garanzia
 
 1. L’obbligato principale fornisce una garanzia al fine di assicurare il pagamento
 dell’obbligazione che potrebbe sorgere in relazione alle merci in questione.
+2. La garanzia è:
+
 50
 
 18
 
-RS 0.235.1
-
-Regime comune di transito
-
-0.631.242.04
-
-2. La garanzia è:
 a)
 
 una garanzia isolata, relativa a una sola operazione di transito comune,
@@ -986,7 +975,13 @@ b)
 
 a fini di semplificazione ai sensi dell’articolo 44, una garanzia globale relativa a più operazioni.
 
+RS 0.235.1
+
+Regime comune di transito
+
 Art. 10
+
+0.631.242.04
 
 Costituzione della garanzia
 
@@ -1034,12 +1029,7 @@ b)
 viene attribuito e comunicato all’obbligato principale un codice di accesso
 associato al «Numero di riferimento della garanzia».
 
-19
-
-0.631.242.04
 Art. 11
-
-Ordinamento generale
 
 Esonero dalla garanzia
 
@@ -1052,6 +1042,11 @@ i tragitti aerei;
 b)
 
 i trasporti di merci sul Reno e sulle vie renane;
+19
+
+0.631.242.04
+
+Ordinamento generale
 
 c)
 
@@ -1095,13 +1090,6 @@ Ufficio accentratore
 Ciascun Paese comunica, se del caso, alla Commissione la creazione di uffici accentratori e le competenze attribuite a tali uffici nella gestione e nel controllo della
 procedura di transito comune, nonché nel ricevimento e nella trasmissione dei
 documenti, indicando il tipo di documenti in questione.
-
-20
-
-Regime comune di transito
-
-0.631.242.04
-
 La Commissione trasmette le informazioni agli altri Paesi.
 Art. 15
 
@@ -1109,6 +1097,12 @@ Infrazioni e sanzioni
 
 I Paesi adottano le disposizioni necessarie per reprimere le infrazioni o le irregolarità
 e per sanzionarle in modo effettivo, proporzionato e dissuasivo.
+
+20
+
+Regime comune di transito
+
+0.631.242.04
 
 Titolo II: Funzionamento del regime
 Capitolo I: Garanzia isolata
@@ -1143,19 +1137,20 @@ L’atto costitutivo è conservato dall’ufficio di garanzia.
 usi lo esigono, ogni Paese può permettere che la garanzia abbia una forma diversa da
 quella indicata al paragrafo 1, purché i suoi effetti giuridici siano identici a quelli
 dell’atto conforme al modello.
-
-21
-
-0.631.242.04
 Art. 18
-
-Ordinamento generale
 
 Modalità della garanzia isolata a mezzo di certificati
 
 1. Nel caso di cui all’articolo 16, paragrafo 3, la garanzia isolata mediante fideiussione deve essere oggetto di un atto costitutivo della garanzia conforme al modello
 figurante nell’allegato C2 dell’appendice III.
 L’articolo 17, paragrafo 2, si applica mutatis mutandis.
+
+21
+
+0.631.242.04
+
+Ordinamento generale
+
 2. Il garante fornisce all’ufficio di garanzia, secondo le modalità decise dalle autorità competenti, tutti i dati richiesti in merito ai certificati di garanzia isolata da lui
 emessi. La loro data limite di utilizzazione non può essere superiore a un anno a
 decorrere da quella di emissione.
@@ -1247,6 +1242,7 @@ destinazione doganale, l’ufficio di partenza può chiedere la presentazione de
 6. Le merci sono presentate insieme al documento di trasporto. L’ufficio di partenza
 può esonerare dalla presentazione di tale documento all’atto dell’espletamento delle
 formalità doganali, purché esso sia tenuto a sua disposizione.
+
 23
 
 0.631.242.04
@@ -1593,7 +1589,6 @@ Ricevuta
 1. Su richiesta della persona che presenta le merci e i documenti richiesti l’ufficio di
 destinazione vista una ricevuta.
 2. La ricevuta è conforme alle indicazioni che figurano nell’appendice III.
-3. La ricevuta deve essere previamente compilata dall’interessato. Essa può contenere, fuori dello spazio riservato all’ufficio di destinazione, altre indicazioni relative
 
 29
 
@@ -1601,6 +1596,7 @@ destinazione vista una ricevuta.
 
 Ordinamento generale
 
+3. La ricevuta deve essere previamente compilata dall’interessato. Essa può contenere, fuori dello spazio riservato all’ufficio di destinazione, altre indicazioni relative
 alla spedizione. La ricevuta non può servire come prova della fine del regime ai
 sensi dell’articolo 42, paragrafo 1.
 Art. 39
@@ -1643,8 +1639,6 @@ Procedura di ricerca
 merci all’ufficio di destinazione o non hanno ricevuto il messaggio «Risultati del
 controllo» entro il sesto giorno successivo al ricevimento del messaggio «Avviso di
 arrivo avvenuto», esse devono prendere in considerazione il ricorso alla procedura di
-ricerca al fine di raccogliere le informazioni necessarie all’appuramento del regime
-o, altrimenti, al fine di:
 
 30
 
@@ -1652,6 +1646,8 @@ Regime comune di transito
 
 0.631.242.04
 
+ricerca al fine di raccogliere le informazioni necessarie all’appuramento del regime
+o, altrimenti, al fine di:
 –
 
 stabilire le condizioni relative alla nascita dell’obbligazione doganale;
@@ -1696,8 +1692,6 @@ Art. 41a
 cui all’articolo 116, paragrafo 1, lettera c), le autorità competenti del Paese di partenza vengono in possesso, con qualsiasi mezzo, di prove circa il luogo in cui si sono
 verificati i fatti che hanno fatto sorgere l’obbligazione e se tale luogo si trova in
 un’altra parte contraente, dette autorità, in seguito «autorità richiedenti», inviano
-senza indugio alle autorità competenti per il luogo in questione, in seguito «autorità
-interpellate», tutte le informazioni disponibili.
 
 31
 
@@ -1705,6 +1699,8 @@ interpellate», tutte le informazioni disponibili.
 
 Ordinamento generale
 
+senza indugio alle autorità competenti per il luogo in questione, in seguito «autorità
+interpellate», tutte le informazioni disponibili.
 2. Le autorità interpellate confermano il ricevimento della comunicazione indicando
 se sono competenti per il recupero. In assenza di risposta entro 28 giorni, le autorità
 richiedenti devono immediatamente riprendere la procedura di ricerca.
@@ -3347,6 +3343,7 @@ Regime comune di transito
 Allegato I
 
 Merci che presentano ingenti rischi di frode
+(di cui all’art. 1, par. 3, dell’appendice I)
 1
 
 2
@@ -3362,115 +3359,40 @@ Codice SA
 Designazione delle merci
 
 Quantità
-minime
+minima
 
-Codice
-prodotti
+Codice merci
 sensibili51
 
-Aliquota minima
-di garanzia
+Importo minimo
+della garanzia
 isolata
 
-ex 0102.90
+0207.12
+0207.14
 
-Altri animali vivi della specie bovina
-domestica
-
-4 000 kg
-
-1
-
-1.500 €/t
-
-0201.10
-0201.20
-0201.30
-
-Carni di animali della specie bovina,
-fresche o refrigerate
+Carni e frattaglie commestibili,
+congelate, di volatili della voce
+0105, di galli e di galline
 
 3 000 kg
 
-2.700 €/t
-2.900 €/t
-5.200 €/t
-
-0202.10
-0202.20
-0202.30
-
-Carni di animali della specie bovina,
-congelate
-
-3 000 kg
-
-2.700 €/t
-2.900 €/t
-3.900 €/t
-
-0402.10
-0402.21
-0402.29
-0402.91
-0402.99
-
-Latte e crema di latte, concentrati
-o con aggiunta di zuccheri o di altri
-dolcificanti
-
-2 500 kg
-
-1.600 €/t
-1.900 €/t
-2.500 €/t
-1.400 €/t
-1.600 €/t
-
-0405.10
-0405.90
-
-Burro o altre materie grasse del latte
-
-3 000 kg
-
-2.600 €/t
-2.800 €/t
-
-ex 0803.00
-
-Banane fresche, escluse le banane
-da cuocere
-
-8 000 kg
+–
 
 1701.11
-1701.12
-1701.91
-1701.99
 
-Zuccheri di canna o di barbabietola
-o saccarosio chimicamente puro,
+Zuccheri di canna o di
+barbabietola e saccarosio
+chimicamente puro,
 allo stato solido
 
 7 000 kg
 
 –
-–
-–
-–
 
-2207.10
-
-Alcole etilico non denaturato,
-con titolo alcolometrico volumico
-uguale o superiore a 80 % vol
-
-3 hl
-
-2.500 €/hl
-di alcole puro
-
+1701.12
+1701.91
+1701.99
 2208.20
 2208.30
 2208.40
@@ -3478,33 +3400,40 @@ di alcole puro
 2208.60
 2208.70
 ex 2208.90
-2402.20
 
 51
 
+–
+–
+–
+
+Acquaviti, liquori ed altre bevande 5 hl
+contenenti alcole di distillazione
+2500 €/hl
+alcole puro
 1
 
-800 €/t
+2402.20
 
-Acquaviti, liquori ed altre bevande conte- 5 hl
-nenti alcole di distillazione
-
-1
 Sigarette contenenti tabacco
 
 35 000
 pezzi
 
-2.500 €/hl
-di alcole
-puro
-120 €/1000
-pezzi
+2403.10
 
-Quando si applicano le disposizioni del cap. VII del tit. II, occorre utilizzare il codice dei
-prodotti sensibili di cui alla colonna 4 in aggiunta al codice SA indicato nella colonna 1
-qualora quest’ultimo non consenta di identificare in maniera univoca le merci sensibili di
-cui alla colonna 2.
+35 kg
+Tabacco da fumo, anche
+contenente succedanei del tabacco
+in qualsiasi proporzione
+
+120 €/
+1000 pezzi
+–
+
+Ove i dati riguardanti il transito vengano trasmessi facendo ricorso a tecniche informatiche di elaborazione dati e il codice SA non sia sufficiente a identificare senza
+possibilità di dubbio le merci elencate nella colonna 2, Devono essere utilizzati sia
+il codice merci sensibili della colonna 4 che il codice SA della colonna 1.
 
 61
 
@@ -4383,8 +4312,8 @@ un’altra parte contraente.
 
 52
 
-Nuovo testo giusta l'art. 1 n. 5 della Dec. 1/2008 del Comitato congiunto del
-16 giu. 2008, in vigore dal 1° lug. 2008 (RU 2009 1325).
+Nuovo testo giusta l'art. 1 cpv. 5 della Dec. 1/2008 del Comitato congiunto del
+16 giu. 2008, in vigore per la Svizzera dal 1° lug. 2008 (RU 2009 1325).
 
 77
 
@@ -4901,8 +4830,8 @@ all’allegato A6.
 
 86
 
-Nuovo testo giusta l'art. 1 n. 6 e 7 della Dec. 1/2008 del Comitato congiunto del
-16 giu. 2008, in vigore dal 1° lug. 2008 (RU 2009 1325).
+Nuovo testo giusta l'art. 1 cpv. 6 e 7 della Dec. 1/2008 del Comitato congiunto del
+16 giu. 2008, in vigore per la Svizzera dal 1° lug. 2008 (RU 2009 1325).
 
 Regime comune di transito
 
@@ -6969,7 +6898,6 @@ Contenitore di grandi dimensioni per rinfuse, di legno naturale
 Contenitore di grandi dimensioni per rinfuse, di legno naturale,
 con rinforzo
 Contenitore di grandi dimensioni per rinfuse, di legno ricostituito
-Contenitore di grandi dimensioni per rinfuse, di legno ricostituito,
 
 116
 
@@ -7006,10 +6934,10 @@ WY
 ZW
 WU
 ZY
-WZ
 
 Regime comune di transito
 
+Contenitore di grandi dimensioni per rinfuse, di legno ricostituito,
 con rinforzo
 Contenitore di grandi dimensioni per rinfuse, di materia tessile,
 senza fodera o rivestimento
@@ -7056,10 +6984,9 @@ Damigiana protetta
 Definizione comune
 Fascio («truss»)
 Fiala
-Flacone
 
 0.631.242.04
-
+WZ
 WT
 WW
 WV
@@ -7089,7 +7016,6 @@ DP
 ZZ
 TS
 VI
-FL
 
 117
 
@@ -7097,6 +7023,7 @@ FL
 
 Ordinamento generale
 
+Flacone
 Fogli in pacchi/mazzi/fasci
 Foglio
 Foglio protettivo («slipsheet»)
@@ -7143,10 +7070,10 @@ Imballaggio composito, recipiente di plastica con fusto esterno
 di legno compensato
 Imballaggio composito, recipiente di vetro
 Imballaggio composito, recipiente di vetro con cassa esterna di alluminio
-Imballaggio composito, recipiente di vetro con cassa esterna di acciaio
 
 118
 
+FL
 SZ
 ST
 SL
@@ -7187,12 +7114,12 @@ YA
 YT
 6P
 YR
-YP
 
 Regime comune di transito
 
 0.631.242.04
 
+Imballaggio composito, recipiente di vetro con cassa esterna di acciaio
 Imballaggio composito, recipiente di vetro con cassa esterna di cartone
 Imballaggio composito, recipiente di vetro con cassa esterna di legno
 Imballaggio composito, recipiente di vetro con fusto esterno di acciaio
@@ -7239,8 +7166,8 @@ Paletta 100 × 110 cm
 Paletta con rivestimento termoretrattile
 Paletta modulare, con piedini, di 80 × 100 cm
 Paletta modulare, con piedini, di 80 × 120 cm
-Paletta modulare, con piedini, di 80 × 60 cm
 
+YP
 YX
 YS
 YN
@@ -7285,7 +7212,6 @@ AH
 AG
 PD
 PE
-AF
 
 119
 
@@ -7293,6 +7219,7 @@ AF
 
 Ordinamento generale
 
+Paletta modulare, con piedini, di 80 × 60 cm
 Paletta scatola («pallet box»)
 Pallone protetto
 Pallone, non protetto
@@ -7339,10 +7266,10 @@ Sacco di tessuto di materia plastica, stagno alle polveri
 Sacco di tessuto di plastica
 Sacco in film di plastica
 Sacco in rete («rednet»)
-Scaffalatura («rack»)
 
 120
 
+AF
 PB
 BP
 BF
@@ -7389,10 +7316,10 @@ XB
 5H
 XD
 RT
-RK
 
 Regime comune di transito
 
+Scaffalatura («rack»)
 Scatola
 Scatola di fiammiferi
 Secchio («bucket»)
@@ -7433,6 +7360,7 @@ Vergella
 Vergelle in pacchi/mazzi/fasci
 
 0.631.242.04
+RK
 BX
 MX
 BJ
@@ -7487,14 +7415,13 @@ T2F
 
 Dichiarazione di transito concernente una procedura di transito
 comune relativa a merci comunitarie provenienti da o a destinazione
-di una parte del territorio doganale della Comunità che non applica
-
 121
 
 0.631.242.04
 
 Ordinamento generale
 
+di una parte del territorio doganale della Comunità che non applica
 le norme IVA comunitarie.
 T2CIM
 
@@ -7570,8 +7497,6 @@ Bollettino di spedizione (pacchi postali)
 Documento di trasporto multimodale/combinato (termine generico)
 Manifesto di carico
 Bordereau
-Documento di spedizione modello T
-Documento di spedizione modello T1
 122
 
 2
@@ -7594,11 +7519,11 @@ Documento di spedizione modello T1
 760
 785
 787
-820
-821
 
 Regime comune di transito
 
+Documento di spedizione modello T
+Documento di spedizione modello T1
 Documento di spedizione modello T2
 Esemplare di controllo T5
 Documento di spedizione modello T2
@@ -7620,6 +7545,8 @@ Carnet ATA
 Altri
 
 0.631.242.04
+820
+821
 822
 823
 825
@@ -10118,6 +10045,7 @@ autorità competenti dei Paesi di cui al paragrafo 1, il pagamento delle somme r
 a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima
 della scadenza di tale termine, con soddisfazione delle autorità competenti, che il
 regime di transito in questione si è concluso.
+
 54
 55
 56
@@ -10183,10 +10111,13 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
+Fatto a .................................................... ,
 
 58
 
 166
+
+il ............................................................
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
 Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
@@ -10197,11 +10128,7 @@ garanzia.
 
 Regime comune di transito
 
-Fatto a .................................................... ,
-
 0.631.242.04
-
-il .............................................................
 
 (Firma)59 .......................................................................................................................
 II. Accettazione dell’ufficio di garanzia
@@ -10313,15 +10240,13 @@ Il(la) sottoscritto(a) riconosce la competenza del giudice dei luoghi in cui ha 
 domicilio.
 Il(la) sottoscritto(a) s’impegna a mantenere le elezioni di domicilio o, se indotto(a) a
 modificare uno o più domicili eletti, a informare preventivamente l’ufficio di garanzia.
+
 Fatto a .................................................... ,
 
 il .............................................................
 
 (Firma)65 .......................................................................................................................
-
 64
-
-65
 
 Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali
 Paesi, il garante designa, in questo Paese, un mandatario autorizzato a ricevere ogni
@@ -10329,8 +10254,6 @@ comunicazione a lui(lei) destinata e gli impegni previsti al paragrafo 4, second
 comma, devono essere stipulati mutatis mutandis. I giudici dei luoghi di domicilio del
 garante e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente
 garanzia.
-Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
-«Buono a titolo di garanzia».
 
 169
 
@@ -10344,7 +10267,12 @@ Impegno del garante accettato il ...............................................
 .......................................................................................................................................
 (Timbro e firma)
 
+65
+
 170
+
+Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta:
+«Buono a titolo di garanzia».
 
 0.631.242.04
 
@@ -10822,9 +10750,6 @@ domanda di assistenza.
 Campo di applicazione
 Art. 3
 La presente appendice si applica a:
-
-73
-
 a)
 
 a tutti i crediti relativi a un debito di cui all’articolo 3, lettera l) dell’appendice I che sono esigibili in relazione a un’operazione di transito comune
@@ -10834,10 +10759,14 @@ b)
 
 interessi e spese relativi al recupero dei crediti di cui sopra.
 
+Comunicazioni e uso delle informazioni
+Art. 4
+(1) L’autorità adita fornisce all’autorità richiedente, su sua richiesta, tutte le informazioni utili per il recupero di un credito.
+73
+
 Introdotta dall’Acc. del 22 nov. 1996, approvato dall’Assemblea federale il 7 dic. 1995 e
-in vigore dal 1° lug. 1996 (RU 1997 1055 1054; FF 1995 III 317). Aggiornata giusta
-l’art. 6 della Dec. n. 1 /2000 della Commissione mista del 20 dic. 2000
-(RS 0.631.242.049).
+in vigore dal 1° lug. 1996 (RU 1997 1055 1054; FF 1995 III 317). Aggiornata giusta l’art.
+6 della Dec. n. 1 /2000 della Commissione mista del 20 dic. 2000 (RS 0.631.242.049).
 
 181
 
@@ -10845,9 +10774,6 @@ l’art. 6 della Dec. n. 1 /2000 della Commissione mista del 20 dic. 2000
 
 Ordinamento generale
 
-Comunicazioni e uso delle informazioni
-Art. 4
-(1) L’autorità adita fornisce all’autorità richiedente, su sua richiesta, tutte le informazioni utili per il recupero di un credito.
 Al fine di ottenere queste informazioni, l’autorità adita esercita i poteri previsti dalle
 disposizioni legislative, regolamentari o amministrative applicabili per il recupero di
 crediti analoghi sorti nel paese in cui essa ha sede.
@@ -10888,18 +10814,17 @@ cui ha sede l’autorità richiedente.
 natura e l’oggetto dell’atto o della decisione da notificare e, se del caso, il nome e
 l’indirizzo del debitore, il credito cui si riferisce l’atto o la decisione ed ogni altra
 informazione utile.
+3. L’autorità adita informa immediatamente l’autorità richiedente circa il seguito
+dato alla domanda di notifica e, più in particolare, circa la data in cui l’atto o la
+decisione sono stati trasmessi al destinatario.
+4. La domanda di notifica è redatta secondo il modello di cui all’allegato III della
+presente appendice.
 
 182
 
 Regime comune di transito
 
 0.631.242.04
-
-3. L’autorità adita informa immediatamente l’autorità richiedente circa il seguito
-dato alla domanda di notifica e, più in particolare, circa la data in cui l’atto o la
-decisione sono stati trasmessi al destinatario.
-4. La domanda di notifica è redatta secondo il modello di cui all’allegato III della
-presente appendice.
 
 Esecuzione delle domande
 Art. 6
@@ -10938,15 +10863,16 @@ secondo le norme di legge in vigore nel paese in cui essa ha sede, e conferma ch
 sono soddisfatte le condizioni di cui al paragrafo 2.
 5. L’autorità richiedente invia all’autorità adita, non appena ne sia a conoscenza,
 ogni informazione utile relativa al caso che ha motivato la domanda di recupero.
+Art. 8
+Il titolo esecutivo per il recupero del credito è, all’occorrenza e secondo le disposizioni in vigore nel paese in cui ha sede l’autorità adita, omologato, riconosciuto,
+completato o sostituito con un titolo che ne permetta l’esecuzione nel suo territorio.
+
 183
 
 0.631.242.04
 
 Ordinamento generale
 
-Art. 8
-Il titolo esecutivo per il recupero del credito è, all’occorrenza e secondo le disposizioni in vigore nel paese in cui ha sede l’autorità adita, omologato, riconosciuto,
-completato o sostituito con un titolo che ne permetta l’esecuzione nel suo territorio.
 All’omologazione, al riconoscimento, al completamento o alla sostituzione del titolo
 si deve provvedere quanto prima a decorrere dalla data di ricevimento della domanda di recupero. Essi non possono essere rifiutati quando il titolo che permette l’esecuzione nel paese in cui ha sede l’autorità richiedente sia formalmente regolare.
 Nel caso in cui il compimento di una di queste formalità dia luogo ad un esame o ad
@@ -10973,6 +10899,10 @@ Art. 12
 1. Se nel corso della procedura di recupero un interessato contesta il credito o il
 titolo che ne permette l’esecuzione, emesso nel paese in cui ha sede l’autorità richiedente, egli deve adire l’organo competente del paese in cui ha sede l’autorità richiedente, in conformità delle norme vigenti in quest’ultimo. Quest’azione deve essere
 notificata dall’autorità richiedente all’autorità adita. Essa può inoltre essere notificata dall’interessato all’autorità adita.
+2. Non appena l’autorità adita abbia ricevuto la notifica di cui al paragrafo 1 da
+parte dell’autorità richiedente o da parte dell’interessato, essa sospende la procedura
+di esecuzione in attesa della decisione dell’organo competente in materia. Se lo
+ritiene necessario, e fatto salvo l’articolo 13, essa può ricorrere a provvedimenti
 
 184
 
@@ -10980,10 +10910,6 @@ Regime comune di transito
 
 0.631.242.04
 
-2. Non appena l’autorità adita abbia ricevuto la notifica di cui al paragrafo 1 da
-parte dell’autorità richiedente o da parte dell’interessato, essa sospende la procedura
-di esecuzione in attesa della decisione dell’organo competente in materia. Se lo
-ritiene necessario, e fatto salvo l’articolo 13, essa può ricorrere a provvedimenti
 cautelari per garantire il recupero, se le disposizioni legislative o regolamentari in
 vigore nel paese in cui essa ha sede lo consentono per crediti analoghi.
 3. Quando la contestazione riguarda i provvedimenti esecutivi adottati nel paese in
@@ -11017,12 +10943,7 @@ ad accettare il recupero di un credito se ritiene che ciò può contravvenire
 all’ordine pubblico o ad altro interesse essenziale del paese nel quale ha sede
 l’autorità;
 
-185
-
-0.631.242.04
 c)
-
-Ordinamento generale
 
 a procedere al recupero del credito quando l’autorità richiedente non ha
 esaurito, sul territorio del paese in cui essa ha sede, le azioni esecutive del
@@ -11030,6 +10951,12 @@ credito stesso.
 
 L’autorità adita informa l’autorità richiedente dei motivi che ostano all’accoglimento
 della domanda di assistenza.
+185
+
+0.631.242.04
+
+Ordinamento generale
+
 Art. 15
 1. I problemi concernenti la prescrizione sono disciplinati esclusivamente dalle
 norme di legge in vigore nel paese in cui ha sede l’autorità richiedente.
@@ -11065,15 +10992,14 @@ Art. 18
 I paesi interessati rinunciano da una parte e dall’altra a qualsiasi rimborso delle
 spese risultanti dall’assistenza reciproca che essi si prestano in applicazione della
 presente appendice.
+Tuttavia, il paese in cui ha sede l’autorità richiedente resta responsabile, nei confronti del paese in cui ha sede l’autorità adita, delle conseguenze pecuniarie di azioni
+riconosciute non fondate quanto alla realtà del credito o alla validità del titolo emesso dall’autorità richiedente.
 
 186
 
 Regime comune di transito
 
 0.631.242.04
-
-Tuttavia, il paese in cui ha sede l’autorità richiedente resta responsabile, nei confronti del paese in cui ha sede l’autorità adita, delle conseguenze pecuniarie di azioni
-riconosciute non fondate quanto alla realtà del credito o alla validità del titolo emesso dall’autorità richiedente.
 
 Autorità abilitate
 Art. 19

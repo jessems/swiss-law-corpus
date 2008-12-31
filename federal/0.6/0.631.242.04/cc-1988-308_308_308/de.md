@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll)"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20080701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1987
 In Kraft getreten am 1. Januar 1988
 
-(Stand am 1. Juli 2008)
+(Stand am 1. Januar 2009)
 
 Die Republik Österreich, die Republik Finnland, die Republik Island,
 das Königreich Norwegen, das Königreich Schweden und die Schweizerische
@@ -748,8 +748,10 @@ Kommission mitzuteilen, die die anderen Länder hiervon in Kenntnis setzt.
 
 50
 
-Fassung gemäss Art. 1 Ziff. 3 und 4 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom 16. Juni 2008, in Kraft seit 1. Juli 2008 (AS 2009 1325). Gemäss Art. 2
-Ziff. 3 dieses Beschlusses gelten die Art. 41, 41a, 116, 118 Absatz 2 und 119 in der geänderten Form mit Wirkung vom 1. Juli 2009.
+Fassung gemäss Art. 1 Ziff. 3 und 4 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses vom 16. Juni 2008 (AS 2009 1325). Gemäss Art. 2 Ziff. 3 dieses Beschlusses
+gelten die Art. 41, 41a, 116, 118 Absatz 2 und 119 in der geänderten Form mit Wirkung
+vom 1. Juli 2009. Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2009 des Gemischten
+Ausschusses vom 31. Juli 2009, in Kraft seit 1. Jan. 2009 (AS 2010 91).
 
 15
 
@@ -3351,62 +3353,27 @@ Code der empfindlichen Waren53
 Mindestsatz der
 Einzelsicherheit
 
-ex 0102.90
-0201.10
-0201.20
-0201.30
-0202.10
-0202.20
-0202.30
-0402.10
-0402.21
-0402.29
-0402.91
-0402.99
-0405.10
-0405.90
-ex 0803.00
+0207.12
+0207.14
 
-Andere lebende Hausrinder
-Fleisch von Rindern, frisch oder
-gekühlt
-
-4 000 kg
-3 000 kg
-
-1
-
-Fleisch von Rindern, gefroren
+Fleisch und geniessbare
+Schlachtnebenerzeugnisse von
+Hausgeflügel der Position 0105,
+von Hühnern, gefroren
 
 3 000 kg
 
-Milch und Rahm, eingedickt
-oder mit Zusatz von Zucker
-oder anderen Süssmitteln
-
-2 500 kg
-
-1 500 €/t
-2 700 €/t
-2 900 €/t
-5 200 €/t
-2 700 €/t
-2 900 €/t
-3 900 €/t
-1 600 €/t
-1 900 €/t
-2 500 €/t
-1 400 €/t
-1 600 €/t
-2 600 €/t
-2 800 €/t
-800 €/t
+–
 
 1701.11
-1701.12
-1701.91
-1701.99
-2207.10
+
+Rohr- und Rübenzucker und
+chemisch reine Saccharose, fest
+
+7 000 kg
+
+–
+
 2208.20
 2208.30
 2208.40
@@ -3414,54 +3381,50 @@ oder anderen Süssmitteln
 2208.60
 2208.70
 ex 2208.90
-2402.20
 
-53
-
-64
-
-Butter und andere Fettstoffe aus 3 000 kg
-der Milch
-Bananen, ausgenommen Mehlba- 8 000 kg
-nanen, frisch
-Rohr- und Rübenzucker und
-7 000 kg
-chemisch reine Saccharose, fest
-
-1
-
-–
-–
-–
-–
-2 500 €/hl
-reiner Alkohol
-
-Ethylalkohol mit einem Alkohol- 3 hl
-gehalt von 80 % vol oder mehr,
-unvergällt
-Branntwein, Likör und andere
-5 hl
+Branntwein, Liköre und andere
 alkoholhaltige Getränke
 
-1
+5 hl
+
+2402.20
+
 Zigaretten, Tabak enthaltend
 
 35 000
 Stück
 
-⎫
-⎪
-⎪ 2 500 €/hl
-⎬ reiner
-⎪ Alkohol
-⎪
-⎭
 120 €/
 1000 Stück
 
-Bei Anwendung des Titels II Kapitel VII wird der Code der empfindlichen Ware in
-Spalte 4 zusätzlich zu dem in Spalte 1 angegebenen HS-Code verwendet, sofern
+2403.10
+
+Rauchtabak, auch teilweise oder
+ganz aus Tabakersatzstoffen
+
+35 kg
+
+–
+
+1701.12
+1701.91
+1701.99
+
+53
+
+64
+
+–
+–
+–
+
+2500 €/hl
+reiner
+Alkohol
+1
+
+Werden die Versandangaben elektronisch übermittelt, wird der Code der empfindlichen
+Ware in Spalte 4 zusätzlich zu dem in Spalte 1 angegebenen HS-Code verwendet, sofern
 mit letzterem die Waren der Spalte 2 nicht zweifelsfrei beschrieben werden können.
 
 Gemeinsame Versandverfahren
