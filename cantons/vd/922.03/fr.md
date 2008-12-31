@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2638f33c-841e-4cbf-aee9-4b631feef4e8/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55eaf29a-8026-4f60-b840-dde8087806f1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "portal-html"
 ---
@@ -260,7 +260,7 @@ décrète
 
 ###### Art. 33 Recours[^23]
 
-<sup>1</sup> Le département statue en dernier ressort sur les recours contre les décisions en matière d'examen de chasse.
+<sup>1</sup> Les décisions en matière d'examen de chasse peuvent faire l'objet d'un recours au département.
 
 ###### Art. 34 Refus ou retrait du permis[^24]
 
@@ -420,7 +420,7 @@ décrète
 
 ###### Art. 55 Vente de gibier[^32]
 
-<sup>1</sup> Le Conseil d'Etat peut restreindre ou interdire la vente du gibier.
+<sup>1</sup> Le département peut restreindre ou interdire la vente du gibier.
 
 # Chapitre VI Statistiques
 
@@ -434,7 +434,7 @@ décrète
 
 ###### Art. 57 Limitation de certaines espèces[^33]
 
-<sup>1</sup> En tout temps, le Conseil d'Etat peut ordonner ou autoriser le tir ou la capture d'animaux d'une espèce déterminée lorsqu'ils :
+<sup>1</sup> En tout temps, le département peut ordonner ou autoriser le tir ou la capture d'animaux d'une espèce déterminée lorsqu'ils :
 
 - a. portent atteinte à leur habitat ;
 - b. mettent en péril la diversité des espèces ;
