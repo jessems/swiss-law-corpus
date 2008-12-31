@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2008-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -62,7 +62,6 @@ pour le trafic international ferroviaire,
 –
 
 considérant que les Etats devraient prendre, en tenant compte d’intérêts publics particuliers, des mesures plus efficaces pour éliminer les obstacles qui
-persistent lors du franchissement des frontières en trafic international ferroviaire,
 
 RO 2006 3101; FF 2001 3753
 1
@@ -76,6 +75,7 @@ RS 0.742.403.1
 
 Chemin de fer
 
+persistent lors du franchissement des frontières en trafic international ferroviaire,
 –
 
 considérant que dans l’intérêt des transports internationaux ferroviaires, il
@@ -265,12 +265,6 @@ Fait à Vilnius, le 3 juin 1999, en un seul exemplaire original dans chacune des
 Etats membres.
 (Suivent les signatures)
 
-5
-
-0.742.403.12
-
-Chemin de fer
-
 Convention
 relative aux transports internationaux
 ferroviaires
@@ -289,6 +283,12 @@ Organisation intergouvernementale
 Par. 1 Les Parties à la présente Convention constituent, en tant qu’Etats membres,
 l’Organisation intergouvernementale pour les transports internationaux ferroviaires
 (OTIF), ci-après appelée «l’Organisation».
+5
+
+0.742.403.12
+
+Chemin de fer
+
 Par. 2 Le siège de l’Organisation est à Berne. L’Assemblée générale peut décider de
 le fixer à un autre endroit situé dans l’un des Etats membres.
 Par. 3 L’Organisation a la personnalité juridique. Elle a notamment la capacité de
@@ -307,26 +307,19 @@ But de l’Organisation
 
 Par. 1 L’Organisation a pour but de favoriser, d’améliorer et de faciliter, à tout point
 de vue, le trafic international ferroviaire, notamment
-a)
 
 6
+
+a)
 
 en établissant des régimes de droit uniforme dans les domaines juridiques
 suivants:
 1. contrat concernant le transport de voyageurs et de marchandises en trafic international ferroviaire direct, y compris des transports complémentaires utilisant d’autres moyens de transport et faisant l’objet d’un
 seul contrat,
 2. contrat concernant l’utilisation de véhicules en tant que moyen de transport en trafic international ferroviaire,
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-3.
-4.
-
-0.742.403.12
-
-contrat concernant l’utilisation de l’infrastructure en trafic international
+3. contrat concernant l’utilisation de l’infrastructure en trafic international
 ferroviaire,
-transport de marchandises dangereuses en trafic international ferroviaire;
+4. transport de marchandises dangereuses en trafic international ferroviaire;
 
 b)
 
@@ -349,6 +342,10 @@ f)
 
 en développant les régimes de droit uniforme, règles et procédures visés aux
 let. a) à e) compte tenu des évolutions juridique, économique et technique.
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 Par. 2 L’Organisation peut
 a)
@@ -377,12 +374,7 @@ l’Espace économique européen, ne prévalent pas sur leurs obligations en tan
 Membres des Communautés européennes ou Etats parties à l’Accord sur l’Espace
 économique européen.
 
-7
-
-0.742.403.12
 Art. 4
-
-Chemin de fer
 
 Reprise et transfert d’attributions
 
@@ -391,9 +383,15 @@ en vertu d’accords conclus avec ces organisations.
 Par. 2 L’Organisation peut, sur décision de l’Assemblée générale, transférer à
 d’autres organisations intergouvernementales des attributions, ressources et obligations en vertu d’accords conclus avec ces organisations.
 Par. 3 L’Organisation peut, avec l’approbation du Comité administratif, prendre en
-charge des fonctions administratives ayant un lien avec ses buts et qui lui sont confiées par un Etat membre. Les dépenses de l’Organisation affectées à ces fonctions
-sont à la charge de l’Etat membre concerné.
+charge des fonctions administratives ayant un lien avec ses buts et qui lui sont
+confiées par un Etat membre. Les dépenses de l’Organisation affectées à ces fonctions sont à la charge de l’Etat membre concerné.
+
+7
+
+0.742.403.12
 Art. 5
+
+Chemin de fer
 
 Obligations particulières des Etats membres
 
@@ -439,10 +437,6 @@ c)
 
 le «Règlement concernant le transport international ferroviaire des marchandises dangereuses (RID)», formant l’Appendice C à la Convention;
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 d)
 
 les «Règles uniformes concernant les contrats d’utilisation de véhicules en
@@ -451,7 +445,8 @@ trafic international ferroviaire (CUV)», formant l’Appendice D à la Conventi
 e)
 
 les «Règles uniformes concernant le contrat d’utilisation de l’infrastructure
-en trafic international ferroviaire (CUI)», formant l’Appendice E à la Convention;
+en trafic international ferroviaire (CUI)», formant l’Appendice E à la
+Convention;
 
 f)
 
@@ -468,6 +463,10 @@ h)
 
 d’autres régimes de droit uniforme élaborés par l’Organisation en vertu de
 l’art. 2, par. 2, let. a) formant également des Appendices à la Convention.
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 Par. 2 Les Règles uniformes, le Règlement et les régimes énumérés au par. 1 y
 compris leurs Annexes, font partie intégrante de la Convention.
@@ -499,17 +498,6 @@ Unité de compte
 Par. 1 L’unité de compte prévue par les Appendices est le Droit de tirage spécial tel
 que défini par le Fonds Monétaire International4.
 Par. 2 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat membre qui est aussi Membre du Fonds Monétaire International est calculée selon la
-
-4
-
-RS 0.979.1
-
-9
-
-0.742.403.12
-
-Chemin de fer
-
 méthode appliquée par le Fonds Monétaire International pour ses propres opérations
 et transactions.
 Par. 3 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat membre qui n’est pas Membre du Fonds Monétaire International est calculée de la façon
@@ -524,6 +512,16 @@ Par. 5 Les Etats, dans les trois mois qui suivent la mise en vigueur de la Conve
 et chaque fois qu’un changement se produit dans leur méthode de calcul ou dans la
 valeur de leur monnaie nationale par rapport à l’unité de compte, communiquent au
 Secrétaire général leur méthode de calcul conformément au par. 3 ou les résultats de
+4
+
+RS 0.979.1
+
+9
+
+0.742.403.12
+
+Chemin de fer
+
 la conversion conformément au par. 4. Ce dernier notifie ces informations aux autres
 Etats membres.
 Par. 6 Un montant exprimé en unités de compte est converti dans la monnaie nationale de l’Etat du tribunal saisi. La conversion est effectuée conformément à la valeur
@@ -555,12 +553,6 @@ Exécution de jugements. Saisies
 Par. 1 Lorsque les jugements prononcés en vertu des dispositions de la Convention,
 contradictoirement ou par défaut, par le juge compétent, sont devenus exécutoires
 d’après les lois appliquées par ce juge, ils acquièrent force exécutoire dans chacun
-10
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 des autres Etats membres après l’accomplissement des formalités prescrites dans
 l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise. Ces dispositions s’appliquent également aux transactions judiciaires.
 Par. 2 Le par. 1 ne s’applique ni aux jugements qui ne sont exécutoires que provisoirement, ni aux condamnations à des dommages-intérêts qui seraient prononcées,
@@ -572,6 +564,13 @@ Par. 4 Les créances nées d’un contrat soumis aux Règles uniformes CUV ou au
 Règles uniformes CUI ne peuvent être saisies qu’en vertu d’un jugement rendu par
 l’autorité judiciaire de l’Etat membre dont relève l’entreprise titulaire des créances à
 saisir.
+
+10
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
 Par. 5 Les véhicules ferroviaires ne peuvent être saisis, sur un territoire autre que
 celui de l’Etat membre dans lequel le détenteur a son siège social, qu’en vertu d’un
 jugement rendu par l’autorité judiciaire de cet Etat. Le terme «détenteur» désigne
@@ -620,12 +619,6 @@ Par. 2 L’Assemblée générale peut décider la création à titre temporaire 
 commissions pour des tâches spécifiques.
 Par. 3 Lors de la détermination du quorum à l’Assemblée générale et aux Commissions visées au par. 1, let. c) à f), les Etats membres qui n’ont pas le droit de vote
 (art. 14, par. 5, art. 26, par. 7 ou art. 40, par. 4) ne sont pas pris en compte.
-11
-
-0.742.403.12
-
-Chemin de fer
-
 Par. 4 La présidence à l’Assemblée générale, la présidence au Comité administratif
 ainsi que la fonction de Secrétaire général doivent, en principe, être attribuées à des
 ressortissants d’Etats membres différents.
@@ -653,6 +646,11 @@ d)
 
 émet des directives concernant l’activité du Comité administratif et du
 Secrétaire général;
+11
+
+0.742.403.12
+
+Chemin de fer
 
 e)
 
@@ -694,9 +692,6 @@ décide des propositions tendant à modifier la Convention (art. 33, par. 2
 et 3);
 
 m) décide des demandes d’adhésion qui lui sont soumises (art. 37, par. 4);
-
-12
-
 n)
 
 décide des conditions d’adhésion d’une organisation régionale d’intégration
@@ -715,10 +710,6 @@ q)
 
 décide des autres questions inscrites à l’ordre du jour.
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 Par. 3 Le Secrétaire général convoque l’Assemblée générale une fois tous les trois
 ans ou à la demande soit d’un tiers des Etats membres soit du Comité administratif,
 ainsi que dans les cas visés à l’art. 33, par. 2 et 3 et à l’art. 37, par. 4. Il adresse aux
@@ -735,6 +726,12 @@ le droit de vote.
 Par. 6 L’Assemblée générale prend ses décisions à la majorité des Etats membres
 représentés lors du vote sauf dans les cas du par. 2, let. e), f), g), h), l) et p) ainsi que
 dans le cas de l’art. 34, par. 6, pour lesquels la majorité des deux tiers est requise.
+12
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
 Toutefois, dans le cas du par. 2, let. l) une majorité des deux tiers n’est requise que
 lorsqu’il s’agit des propositions tendant à modifier la Convention proprement dite, à
 l’exception des art. 9 et 27, par. 2 à 10, ainsi que le Protocole visé à l’art. 1, par. 4.
@@ -766,13 +763,6 @@ d’absence d’un membre lors de deux sessions consécutives du Comité, sans q
 fasse représenter par un autre membre conformément au par. 6, le membre suppléant
 désigné par l’Assemblée générale exerce les fonctions de celui-ci pour le reste de la
 période.
-
-13
-
-0.742.403.12
-
-Chemin de fer
-
 Par. 4 Abstraction faite du cas visé au par. 3, aucun Etat membre ne peut faire partie
 du Comité pendant plus de deux périodes consécutives et entières.
 Par. 5 Le Comité
@@ -807,9 +797,15 @@ g)
 fixe, sur la base des comptes approuvés, les contributions définitives dues
 par les Etats membres conformément à l’art. 26 pour les deux années civiles
 écoulées, ainsi que le montant de l’avance de trésorerie dû par les Etats
+
+13
+
+0.742.403.12
+
+Chemin de fer
+
 membres conformément à l’art. 26, par. 5, pour l’année en cours et pour
 l’année civile suivante;
-
 h)
 
 détermine les attributions de l’Organisation qui concernent tous les Etats
@@ -838,9 +834,6 @@ ainsi que ses décisions et recommandations;
 m) établit et communique aux Etats membres, en vue de l’Assemblée générale
 chargée de déterminer sa composition, au plus tard deux mois avant
 l’ouverture de la session, un rapport sur son activité ainsi que des propositions relatives à son renouvellement (art. 14, par. 2, let. b));
-
-14
-
 n)
 
 contrôle la gestion du Secrétaire général;
@@ -854,10 +847,6 @@ p)
 
 donne des avis motivés sur les questions qui peuvent intéresser l’activité de
 l’Organisation et qui lui sont soumises par un Etat membre ou par le Secrétaire général;
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
 
 q)
 
@@ -876,6 +865,9 @@ vote.
 Par. 8 Sauf décision contraire, le Comité se réunit au siège de l’Organisation. Les
 procès-verbaux des sessions sont envoyés à tous les Etats membres.
 Par. 9 Le président du Comité:
+
+14
+
 a)
 
 convoque le Comité au moins une fois par an ainsi qu’à la demande soit de
@@ -884,6 +876,10 @@ quatre de ses membres, soit du Secrétaire général;
 b)
 
 adresse aux membres du Comité le projet de l’ordre du jour;
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 c)
 
@@ -918,11 +914,6 @@ et
 b)
 
 supérieur au nombre des voix négatives.
-15
-
-0.742.403.12
-
-Chemin de fer
 
 Par. 5 Sur invitation du Secrétaire général, lancée en accord avec la majorité des
 Etats membres,
@@ -945,6 +936,13 @@ Par. 6 Les Commissions élisent pour chaque session ou pour une période déterm
 Par. 7 Les délibérations ont lieu dans les langues de travail. Les exposés faits en
 séance dans l’une des langues de travail sont traduits en substance dans les autres
 langues de travail, les propositions et les décisions sont traduites intégralement.
+
+15
+
+0.742.403.12
+
+Chemin de fer
+
 Par. 8 Les procès-verbaux résument les délibérations. Les propositions et les décisions sont reproduites intégralement. En ce qui concerne les décisions, seul le texte
 français fait foi. Les procès-verbaux sont transmis à tous les Etats membres.
 Par. 9 Les Commissions peuvent créer des groupes de travail chargés de traiter des
@@ -976,13 +974,7 @@ des propositions tendant à modifier la Convention.
 Par. 2 A la Commission d’experts du RID, le quorum (art. 13, par. 3) est atteint
 lorsqu’un tiers des Etats membres y sont représentés.
 
-16
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 19
-
-0.742.403.12
 
 Commission de la facilitation ferroviaire
 
@@ -1004,6 +996,13 @@ Art. 20
 Commission d’experts techniques
 
 Par. 1 La Commission d’experts techniques
+
+16
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
 a)
 
 décide, conformément à l’art. 5 des Règles uniformes APTU, de la validation d’une norme technique relative au matériel ferroviaire destiné à être utilisé en trafic international;
@@ -1041,13 +1040,7 @@ Par. 3 La Commission d’experts techniques peut, soit valider des normes techni
 ou adopter des prescriptions techniques uniformes, soit refuser de les valider ou de
 les adopter; elle ne peut en aucun cas les modifier.
 
-17
-
-0.742.403.12
-
 Art. 21
-
-Chemin de fer
 
 Secrétaire général
 
@@ -1066,6 +1059,12 @@ représenter l’Organisation vers l’extérieur;
 c)
 
 communiquer les décisions prises par l’Assemblée générale et par les Commissions aux Etats membres (art. 34, par. 1, art. 35, par. 1);
+
+17
+
+0.742.403.12
+
+Chemin de fer
 
 d)
 
@@ -1125,13 +1124,7 @@ tenir à jour et publier les listes des lignes visées à l’art. 24.
 
 Par. 4 Le Secrétaire général peut présenter de sa propre initiative des propositions
 tendant à modifier la Convention.
-18
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 22
-
-0.742.403.12
 
 Personnel de l’Organisation
 
@@ -1145,7 +1138,13 @@ Par. 1 L’Organisation édite un bulletin qui contient les communications offic
 ainsi que celles nécessaires et utiles en vue de l’application de la Convention.
 Par. 2 Les communications incombant au Secrétaire général en vertu de la Convention peuvent, le cas échéant, être effectuées sous forme d’une publication dans le
 bulletin.
+18
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 24
+
+0.742.403.12
 
 Listes des lignes
 
@@ -1186,12 +1185,6 @@ soumise aux dispositions de la Convention à l’expiration de trois mois à com
 la date de la notification de la radiation par le Secrétaire général, sauf en ce qui
 concerne les transports en cours, qui doivent être achevés.
 
-19
-
-0.742.403.12
-
-Chemin de fer
-
 Titre IV
 
 Finances
@@ -1205,7 +1198,13 @@ une période de deux années civiles.
 Par. 2 L’Organisation édite, au moins tous les deux ans, un rapport de gestion.
 Par. 3 Le montant des dépenses de l’Organisation est arrêté, pour chaque période
 budgétaire, par le Comité administratif, sur proposition du Secrétaire général.
+
+19
+
+0.742.403.12
 Art. 26
+
+Chemin de fer
 
 Financement des dépenses
 
@@ -1245,12 +1244,6 @@ par. 3.
 Par. 5 Les contributions des Etats membres aux dépenses de l’Organisation sont
 dues, sous forme d’avance de trésorerie payable en deux acomptes au plus tard
 jusqu’au 31 octobre de chacune des deux années que couvre le budget. L’avance de
-20
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 trésorerie est fixée sur la base des contributions des deux années précédentes définitivement dues.
 Par. 6 Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des
 comptes, le Secrétaire général communique le montant définitif de la contribution
@@ -1261,6 +1254,12 @@ conformément au par. 6, les sommes dues pour les deux années civiles écoulée
 portent intérêt à raison de cinq pour cent l’an. Si, un an après cette date, un Etat
 membre n’a pas payé sa part contributive, son droit de vote est suspendu jusqu’à ce
 qu’il ait satisfait à l’obligation de paiement. A l’expiration d’un délai supplémentaire
+20
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
 de deux ans, l’Assemblée générale examine si l’attitude de cet Etat doit être considérée comme une dénonciation tacite de la Convention, en fixant, le cas échéant, la
 date d’effet.
 Par. 8 Les contributions échues restent dues dans les cas de dénonciation en vertu
@@ -1296,12 +1295,6 @@ que les opérations financières dont les états rendent compte ont été menée
 en conformité avec les règles et les règlements, les dispositions budgétaires
 et les autres directives de l’Organisation;
 
-21
-
-0.742.403.12
-
-Chemin de fer
-
 c)
 
 que les valeurs et le numéraire déposés en banque ou en caisse ont été soit
@@ -1319,6 +1312,13 @@ déficits ont été comptabilisés selon des procédures qu’il juge satisfaisa
 
 Par. 3 Le Vérificateur est seul compétent pour accepter en tout ou en partie les attestations et justifications fournies par le Secrétaire général. S’il le juge opportun, il
 peut procéder à l’examen et à la vérification détaillée de toute pièce comptable relative soit aux opérations financières, soit aux fournitures et au matériel.
+
+21
+
+0.742.403.12
+
+Chemin de fer
+
 Par. 4 Le Vérificateur a librement accès, à tout moment, à tous les livres, écritures,
 documents comptables et autres informations dont il estime avoir besoin.
 Par. 5 Le Vérificateur n’est pas compétent pour rejeter telle ou telle rubrique des
@@ -1364,20 +1364,11 @@ comptes, y compris le cas échéant:
 1. les informations nécessaires à l’interprétation et à l’appréciation correctes des comptes,
 2. toute somme qui aurait dû être perçue mais qui n’a pas été passée en
 compte,
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-3.
-4.
-5.
-
-0.742.403.12
-
-toute somme qui a fait l’objet d’un engagement de dépense régulier ou
+3. toute somme qui a fait l’objet d’un engagement de dépense régulier ou
 conditionnel et qui n’a pas été comptabilisée ou dont il n’a pas été tenu
 compte dans les états financiers,
-les dépenses à l’appui desquelles il n’est pas produit de pièces justificatives suffisantes,
-la tenue des livres de comptes en bonne et due forme; il y a lieu de relever les cas où la présentation matérielle des états financiers s’écarte des
+4. les dépenses à l’appui desquelles il n’est pas produit de pièces justificatives suffisantes,
+5. la tenue des livres de comptes en bonne et due forme; il y a lieu de relever les cas où la présentation matérielle des états financiers s’écarte des
 principes comptables généralement reconnus et constamment appliqués;
 
 c)
@@ -1385,19 +1376,30 @@ c)
 les autres questions sur lesquelles il y a lieu d’appeler l’attention du Comité
 administratif, par exemple:
 1. les cas de fraude ou de présomption de fraude,
-2. le gaspillage ou l’utilisation irrégulière de fonds ou d’autres avoirs de
-l’Organisation (quand bien même les comptes relatifs à l’opération effectuée seraient en règle),
-3. les dépenses risquant d’entraîner ultérieurement des frais considérables
-pour l’Organisation,
-4. tout vice, général ou particulier, du système de contrôle des recettes et
-des dépenses ou des fournitures et du matériel,
-5. les dépenses non conformes aux intentions du Comité administratif,
-compte tenu des virements dûment autorisés à l’intérieur du budget,
-6. les dépassements de crédits, compte tenu des modifications résultant de
-virements dûment autorisés à l’intérieur du budget,
-7. les dépenses non conformes aux autorisations qui les régissent;
 
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+2.
+3.
+4.
+5.
+6.
+7.
 d)
+
+0.742.403.12
+
+le gaspillage ou l’utilisation irrégulière de fonds ou d’autres avoirs de
+l’Organisation (quand bien même les comptes relatifs à l’opération effectuée seraient en règle),
+les dépenses risquant d’entraîner ultérieurement des frais considérables
+pour l’Organisation,
+tout vice, général ou particulier, du système de contrôle des recettes et
+des dépenses ou des fournitures et du matériel,
+les dépenses non conformes aux intentions du Comité administratif,
+compte tenu des virements dûment autorisés à l’intérieur du budget,
+les dépassements de crédits, compte tenu des modifications résultant de
+virements dûment autorisés à l’intérieur du budget,
+les dépenses non conformes aux autorisations qui les régissent;
 
 l’exactitude ou l’inexactitude des comptes relatifs aux fournitures et au matériel, établie d’après l’inventaire et l’examen des livres.
 
@@ -1411,12 +1413,6 @@ les constatations faites lors de la vérification. Il peut, en outre, présenter
 Par. 10 Dans la mesure où le Vérificateur a procédé à une vérification sommaire ou
 n’a pas obtenu de justifications suffisantes, il doit le mentionner dans son attestation
 et son rapport, en précisant les raisons de ses observations ainsi que les conséquences qui en résultent pour la situation financière et les opérations financières comptabilisées.
-
-23
-
-0.742.403.12
-
-Chemin de fer
 
 Titre V
 
@@ -1433,6 +1429,12 @@ déterminent librement la composition du tribunal arbitral et la procédure arbi
 Par. 2 Les autres litiges nés de l’interprétation ou de l’application de la Convention
 et des autres conventions élaborées par l’Organisation conformément à l’art. 2,
 par. 2, s’ils n’ont pas été réglés à l’amiable ou soumis à la décision des tribunaux
+23
+
+0.742.403.12
+
+Chemin de fer
+
 ordinaires, peuvent, par accord entre les parties intéressées, être soumis à un tribunal
 arbitral. Les art. 29 à 32 s’appliquent pour la composition du tribunal arbitral et la
 procédure arbitrale.
@@ -1470,13 +1472,7 @@ liste visée au par. 1. Toutefois, si le compromis prévoit cinq arbitres, chacu
 parties peut choisir un arbitre en dehors de la liste. Si le compromis prévoit un arbitre unique, celui-ci est choisi d’un commun accord par les parties. Si le compromis
 prévoit trois ou cinq arbitres, chacune des parties choisit un ou deux arbitres, selon
 le cas; ceux-ci désignent d’un commun accord le troisième ou le cinquième arbitre,
-qui préside le tribunal arbitral. En cas de désaccord entre les parties sur la désigna24
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
-tion de l’arbitre unique ou entre les arbitres choisis sur celle du troisième ou du cinquième arbitre, cette désignation est faite par le Secrétaire général.
+qui préside le tribunal arbitral. En cas de désaccord entre les parties sur la désignation de l’arbitre unique ou entre les arbitres choisis sur celle du troisième ou du cinquième arbitre, cette désignation est faite par le Secrétaire général.
 Par. 3 L’arbitre unique, le troisième ou le cinquième arbitre doit être d’une nationalité autre que celle des parties, à moins que celles-ci ne soient de même nationalité.
 Par. 4 L’intervention au litige d’une tierce partie demeure sans effet sur la composition du tribunal arbitral.
 Art. 31
@@ -1486,13 +1482,20 @@ Procédure. Frais
 Par. 1 Le tribunal arbitral décide de la procédure à suivre en tenant compte notamment des dispositions ci-après:
 a)
 
+24
+
 il instruit et juge les causes d’après les éléments fournis par les parties, sans
 être lié, lorsqu’il est appelé à dire le droit, par les interprétations de celles-ci;
 
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
 b)
 
-il ne peut accorder plus ou autre chose que ce qui est demandé dans les conclusions du demandeur, ni moins que ce que le défendeur a reconnu comme
-étant dû;
+il ne peut accorder plus ou autre chose que ce qui est demandé dans les
+conclusions du demandeur, ni moins que ce que le défendeur a reconnu
+comme étant dû;
 
 c)
 
@@ -1528,15 +1531,7 @@ Compétence
 
 Par. 1 Le Secrétaire général porte immédiatement à la connaissance des Etats membres les propositions tendant à modifier la Convention qui lui ont été adressées par
 les Etats membres ou qu’il a lui-même élaborées.
-
-25
-
-0.742.403.12
-
-Chemin de fer
-
 Par. 2 L’Assemblée générale décide des propositions tendant à modifier la Convention pour autant que les par. 4 à 6 ne prévoient pas une autre compétence.
-
 Par. 3 Saisie d’une proposition de modification, l’Assemblée générale peut décider,
 à la majorité, prévue à l’art. 14, par. 6, qu’une telle proposition présente un caractère
 d’étroite connexité avec une ou plusieurs dispositions des Appendices à la Convention. Dans ce cas ainsi que dans les cas visés aux par. 4 à 6, deuxièmes phrases,
@@ -1547,6 +1542,12 @@ première phrase, la Commission de révision décide des propositions tendant à
 a)
 
 art. 9 et 27, par. 2 à 10;
+
+25
+
+0.742.403.12
+
+Chemin de fer
 
 b)
 
@@ -1587,14 +1588,7 @@ Par. 6 La Commission d’experts techniques décide des propositions tendant à 
 soumises à la Commission d’experts techniques, un tiers des Etats représentés dans
 la Commission peut exiger que ces propositions soient soumises à l’Assemblée
 générale pour décision.
-
-26
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 34
-
-0.742.403.12
 
 Décisions de l’Assemblée générale
 
@@ -1611,9 +1605,18 @@ phrase, pour tous les Etats membres à l’exception de ceux qui, avant leur ent
 vigueur, ont fait une déclaration aux termes de laquelle ils n’approuvent pas lesdites
 modifications et de ceux qui ont fait une déclaration conformément à l’art. 42, par.
 1, première phrase.
-Par. 4 Les Etats membres adressent, au Secrétaire général, leurs notifications concernant l’approbation des modifications de la Convention décidées par l’Assemblée
-générale ainsi que leurs déclarations aux termes desquelles ils n’approuvent pas ces
-modifications. Le Secrétaire général en informe les autres Etats membres.
+
+26
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
+Par. 4 Les Etats membres adressent, au Secrétaire général, leurs notifications
+concernant l’approbation des modifications de la Convention décidées par
+l’Assemblée générale ainsi que leurs déclarations aux termes desquelles ils
+n’approuvent pas ces modifications. Le Secrétaire général en informe les autres
+Etats membres.
 Par. 5 Le délai visé aux par. 2 et 3 court à compter du jour de la notification du
 Secrétaire général que les conditions pour l’entrée en vigueur des modifications sont
 remplies.
@@ -1635,17 +1638,10 @@ Par. 2 Les modifications de la Convention elle-même, décidées par la Commissi
 de révision, entrent en vigueur pour tous les Etats membres le premier jour du douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
 Etats membres. Les Etats membres peuvent formuler une objection dans les quatre
 mois à compter de la date de la notification. En cas d’objection d’un quart des Etats
-27
-
-0.742.403.12
-
-Chemin de fer
-
 membres, la modification n’entre pas en vigueur. Si un Etat membre formule une
 objection contre une décision de la Commission de révision dans le délai de quatre
 mois et qu’il dénonce la Convention, la dénonciation prend effet à la date prévue
 pour l’entrée en vigueur de cette décision.
-
 Par. 3 Les modifications des Appendices à la Convention, décidées par la Commission de révision, entrent en vigueur pour tous les Etats membres, le premier jour du
 douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
 Etats membres. Les modifications décidées par la Commission d’experts du RID ou
@@ -1653,6 +1649,12 @@ par la Commission d’experts techniques entrent en vigueur pour tous les Etats 
 général les a notifiées aux Etats membres.
 Par. 4 Les Etats membres peuvent formuler une objection dans un délai de quatre
 mois à compter du jour de la notification visée au par. 3. En cas d’objection formulée par un quart des Etats membres, la modification n’entre pas en vigueur. Dans les
+27
+
+0.742.403.12
+
+Chemin de fer
+
 Etats membres qui ont formulé une objection contre une décision dans les délais
 impartis, l’application de l’Appendice concerné est suspendue, dans son intégralité,
 pour le trafic avec et entre les Etats membres à compter du moment où les décisions
@@ -1665,9 +1667,6 @@ jour où le Secrétaire général a notifié aux autres Etats membres le retrait
 objection.
 Par. 6 Pour la détermination du nombre d’objections prévues aux par. 2 et 4, ne sont
 pas pris en compte les Etats membres qui:
-
-28
-
 a)
 
 n’ont pas le droit de vote (art. 14, par. 5, art. 26, par. 7 ou art. 40, par. 4);
@@ -1682,8 +1681,6 @@ c)
 ont fait une déclaration conformément à l’art. 9, par. 1 des Règles uniformes
 APTU.
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Titre VII
 
 Dispositions finales
@@ -1691,8 +1688,6 @@ Dispositions finales
 Art. 36
 
 Dépositaire
-
-0.742.403.12
 
 Par. 1 Le Secrétaire général est le dépositaire de la présente Convention. Ses fonctions en tant que dépositaire sont celles qui sont énoncées dans la Partie VII de la
 Convention de Vienne du 23 mai 1969 sur le droit des traités5.
@@ -1708,7 +1703,19 @@ Par. 1 L’adhésion à la Convention est ouverte à chaque Etat sur le territoi
 est exploitée une infrastructure ferroviaire.
 Par. 2 Un Etat qui désire adhérer à la Convention adresse une demande au dépositaire. Le dépositaire la communique aux Etats membres.
 Par. 3 La demande est admise de plein droit trois mois après la communication
-visée au par. 2, sauf opposition formulée auprès du dépositaire par cinq Etats membres. Le dépositaire en avise sans délai l’Etat demandeur ainsi que les Etats membres. L’adhésion prend effet le premier jour du troisième mois suivant cet avis.
+visée au par. 2, sauf opposition formulée auprès du dépositaire par cinq Etats mem-
+
+5
+
+28
+
+RS 0.111
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
+bres. Le dépositaire en avise sans délai l’Etat demandeur ainsi que les Etats membres. L’adhésion prend effet le premier jour du troisième mois suivant cet avis.
 Par. 4 En cas d’opposition d’au moins cinq Etats membres dans le délai prévu au
 par. 3, la demande d’adhésion est soumise à l’Assemblée générale qui en décide.
 Par. 5 Sous réserve de l’art. 42, toute adhésion à la Convention ne peut concerner
@@ -1728,16 +1735,6 @@ en vertu de la Convention, abstraction faite des obligations financières visée
 l’art. 26.
 Par. 3 En vue de l’exercice du droit de vote et du droit d’objection prévu à l’art. 35,
 par. 2 et 4, l’organisation régionale dispose d’un nombre de voix égal à celui de ses
-5
-
-RS 0.111
-
-29
-
-0.742.403.12
-
-Chemin de fer
-
 membres qui sont également Etats membres de l’Organisation. Ces derniers ne peuvent exercer leurs droits, notamment de vote, que dans la mesure admise au par. 2.
 L’organisation régionale ne dispose pas de droit de vote en ce qui concerne le
 Titre IV.
@@ -1754,7 +1751,13 @@ Par. 2 Un membre associé peut participer aux travaux des organes mentionnés à
 l’art. 13, par. 1, let. a) et c) à f) uniquement avec voix consultative. Un membre
 associé ne peut pas être désigné comme membre du Comité administratif. Il contribue aux dépenses de l’Organisation avec 0,25 % des contributions (art. 26, par. 3).
 Par. 3 Pour mettre fin à la qualité de membre associé, l’art. 41 s’applique par analogie.
+
+29
+
+0.742.403.12
 Art. 40
+
+Chemin de fer
 
 Suspension de la qualité de membre
 
@@ -1769,9 +1772,6 @@ décision du Comité administratif. La suspension de la qualité de membre prend
 avec la notification par l’Etat membre de la reprise du trafic international ferroviaire
 sur son territoire. Le Secrétaire général le notifie, sans délai, aux autres Etats membres.
 Par. 4 La suspension de la qualité de membre a pour conséquence:
-
-30
-
 a)
 
 d’exonérer l’Etat membre de son obligation de contribuer au financement
@@ -1786,11 +1786,7 @@ c)
 de suspendre le droit d’objection en vertu de l’art. 34, par. 2 et 3, et de
 l’art. 35, par. 2 et 4.
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 41
-
-0.742.403.12
 
 Dénonciation de la Convention
 
@@ -1809,7 +1805,14 @@ Par. 2 Les réserves ou les déclarations sont adressées au dépositaire. Elles
 effet au moment où la Convention entre en vigueur pour l’Etat concerné. Toute
 déclaration faite après cette entrée en vigueur prend effet le 31 décembre de l’année
 qui suit cette déclaration. Le dépositaire en informe les Etats membres.
+
+30
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 43
+
+0.742.403.12
 
 Dissolution de l’Organisation
 
@@ -1836,22 +1839,14 @@ Textes de la Convention
 Par. 1 La Convention est rédigée en langues française, allemande et anglaise. En cas
 de divergence, seul le texte français fait foi.
 Par. 2 Sur proposition de l’un des Etats concernés, l’Organisation publie des traductions officielles de la Convention dans d’autres langues, dans la mesure où l’une
-de ces langues est une langue officielle sur le territoire d’au moins deux Etats mem-
+de ces langues est une langue officielle sur le territoire d’au moins deux Etats membres. Ces traductions sont élaborées en coopération avec les services compétents des
+Etats membres concernés.
 
 31
 
 0.742.403.12
 
 Chemin de fer
-
-bres. Ces traductions sont élaborées en coopération avec les services compétents des
-Etats membres concernés.
-
-32
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
 
 Protocole
 sur les privilèges et immunités de l’Organisation
@@ -1905,11 +1900,12 @@ officielles de l’Organisation sont effectués ou utilisés par l’Organisatio
 prix de ces achats ou services comprend des taxes ou droits, des dispositions appropriées sont prises par les Etats membres, chaque fois qu’il est possible, en vue de
 l’exonération des taxes ou droits de cette nature ou en vue du remboursement de leur
 montant.
-33
+
+32
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Par. 2 Aucune exonération n’est accordée en ce qui concerne les impôts et taxes qui
 ne constituent que la simple rémunération de services rendus.
@@ -1954,20 +1950,20 @@ pour la durée de leurs voyages de services, des privilèges et immunités suiva
 le territoire de chaque Etat membre:
 a)
 
-34
-
 immunité de juridiction, même après la fin de leur mission, pour les actes, y
 compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs
 fonctions; cette immunité ne joue cependant pas en cas de dommages résultant d’un accident causé par un véhicule automoteur ou tout autre moyen de
 transport appartenant à un représentant d’un Etat ou conduit par lui ou en cas
-d’infraction à la réglementation de la circulation relative à ce moyen de
-transport;
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-b)
+33
 
 0.742.403.12
+
+Chemin de fer
+
+d’infraction à la réglementation de la circulation relative à ce moyen de
+transport;
+b)
 
 immunité d’arrestation et de détention préventive, sauf en cas de flagrant
 délit;
@@ -1997,6 +1993,9 @@ Privilèges et immunités des membres du personnel de l’Organisation
 
 Les membres du personnel de l’Organisation jouissent, dans l’exercice de leurs
 fonctions, des privilèges et immunités suivants sur le territoire de chaque Etat membre:
+
+34
+
 a)
 
 immunité de juridiction pour les actes, y compris leurs paroles et écrits,
@@ -2032,14 +2031,13 @@ en ce qui concerne les réglementations de change, mêmes privilèges que
 ceux généralement accordés aux membres du personnel des organisations
 internationales;
 
-35
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
-0.742.403.12
 f)
 
 Art. 10
 
-Chemin de fer
+0.742.403.12
 
 en période de crise internationale, mêmes facilités de rapatriement pour eux
 et les membres de leur famille faisant partie de leur ménage que celles généralement accordées aux membres du personnel des organisations internationales.
@@ -2093,19 +2091,18 @@ c)
 le Secrétaire général pour les autres agents de l’Organisation ainsi que pour
 les experts auxquels l’Organisation fait appel.
 
+35
+
+0.742.403.12
 Art. 12
+
+Chemin de fer
 
 Prévention d’abus
 
 Par. 1 Aucune des dispositions du présent Protocole ne peut mettre en cause le droit
 que possède chaque Etat membre de prendre toutes les précautions utiles dans
 l’intérêt de sa sécurité publique.
-36
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 Par. 2 L’Organisation coopère en tout temps avec les autorités compétentes des
 Etats membres en vue de faciliter une bonne administration de la justice, d’assurer le
 respect des lois et prescriptions des Etats membres concernés et d’empêcher tout
@@ -2138,11 +2135,11 @@ L’Organisation peut conclure avec un ou plusieurs Etats membres des accords co
 membre ou ces Etats membres, ainsi que d’autres accords en vue d’assurer le bon
 fonctionnement de l’Organisation.
 
-37
+36
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Règles uniformes concernant le contrat de transport
 international ferroviaire des voyageurs
@@ -2181,16 +2178,14 @@ ferroviaire doit être définie précisément et être reliée à l’infrastruc
 d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
 a)
 
-38
-
 que le lieu de départ ou de destination ainsi que l’itinéraire prévus dans le
 contrat de transport soient situés sur l’infrastructure désignée ou
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-b)
+37
 
 0.742.403.12
+b)
+
+Chemin de fer
 
 que l’infrastructure désignée relie l’infrastructure de deux Etats membres et
 qu’elle a été prévue dans le contrat de transport comme itinéraire pour un
@@ -2224,8 +2219,9 @@ conclu le contrat de transport en vertu de ces Règles uniformes, ou un transpor
 
 b)
 
-«transporteur substitué» désigne un transporteur, qui n’a pas conclu le contrat de transport avec le voyageur, mais à qui le transporteur visé à la let. a) a
-confié, en tout ou en partie, l’exécution du transport ferroviaire;
+«transporteur substitué» désigne un transporteur, qui n’a pas conclu le
+contrat de transport avec le voyageur, mais à qui le transporteur visé à la let.
+a) a confié, en tout ou en partie, l’exécution du transport ferroviaire;
 
 c)
 
@@ -2247,11 +2243,11 @@ Par. 1 Les Etats membres peuvent conclure des accords qui prévoient des déroga
 entre deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre
 gare entre elles.
 
-39
+38
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Par. 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
 non membre, les Etats concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
@@ -2293,23 +2289,22 @@ Par. 1 Les Conditions générales de transport déterminent la forme et le conte
 titres de transport ainsi que la langue et les caractères dans lesquels ils doivent être
 imprimés et remplis.
 Par. 2 Doivent au moins être inscrits sur le titre de transport:
-
-40
-
 a)
 
 le transporteur ou les transporteurs;
+
+39
+
+0.742.403.12
+
+Chemin de fer
 
 b)
 
 l’indication que le transport est soumis, nonobstant toute clause contraire,
 aux présentes Règles uniformes; cela peut se faire par le sigle CIV;
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 c)
-
-0.742.403.12
 
 toute autre indication nécessaire pour prouver la conclusion et le contenu du
 contrat de transport et permettant au voyageur de faire valoir les droits résultant de ce contrat.
@@ -2363,19 +2358,20 @@ incommodent de manière intolérable les autres voyageurs,
 
 et que ces personnes n’ont droit au remboursement ni du prix de transport ni du prix
 qu’elles ont payé pour le transport de leurs bagages.
+
+40
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 10
+
+0.742.403.12
 
 Accomplissement des formalités administratives
 
 Le voyageur doit se conformer aux formalités exigées par les douanes ou par
 d’autres autorités administratives.
-
-41
-
-0.742.403.12
 Art. 11
-
-Chemin de fer
 
 Suppression et retard d’un train. Correspondance manquée
 
@@ -2414,19 +2410,19 @@ présente pas ou s’il ne peut être atteint, le transporteur doit faire appel 
 témoins indépendants.
 Par. 2 Lorsqu’il est constaté que les conditions de transport n’ont pas été respectées,
 le transporteur peut exiger du voyageur le paiement des frais occasionnés par la vérification.
+
+41
+
+0.742.403.12
 Art. 14
+
+Chemin de fer
 
 Accomplissement des formalités administratives
 
 Le voyageur doit se conformer aux formalités exigées par les douanes ou par
 d’autres autorités administratives lors du transport, à l’occasion de son transport,
 d’objets (colis à main, bagages, véhicules y compris leur chargement) et d’animaux.
-42
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 Il doit assister à la visite de ces objets, sauf exception prévue par les lois et prescriptions de chaque Etat.
 
 Chapitre II Colis à main et animaux
@@ -2456,6 +2452,9 @@ Bulletin de bagages
 Par. 1 Les Conditions générales de transport déterminent la forme et le contenu du
 bulletin de bagages ainsi que la langue et les caractères dans lesquels il doit être imprimé et rempli. L’art. 7, par. 5, s’applique par analogie.
 Par. 2 Doivent au moins être inscrits sur le bulletin de bagages:
+
+42
+
 a)
 
 le transporteur ou les transporteurs;
@@ -2471,15 +2470,13 @@ toute autre indication nécessaire pour prouver les obligations contractuelles
 relatives à l’acheminement des bagages et permettant au voyageur de faire
 valoir les droits résultant du contrat de transport.
 
-Par. 3 Le voyageur doit s’assurer, à la réception du bulletin de bagages, que celui-ci
-a été émis selon ses indications.
-
-43
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-Art. 18
 
-Chemin de fer
+Par. 3 Le voyageur doit s’assurer, à la réception du bulletin de bagages, que celui-ci
+a été émis selon ses indications.
+Art. 18
 
 Enregistrement et transport
 
@@ -2527,15 +2524,15 @@ Livraison
 Par. 1 La livraison des bagages a lieu contre remise du bulletin de bagages et, le cas
 échéant, contre paiement des frais qui grèvent l’envoi. Le transporteur a le droit,
 sans y être tenu, de vérifier si le détenteur du bulletin a qualité pour prendre livraison.
-Par. 2 Sont assimilés à la livraison au détenteur du bulletin de bagages, lorsqu’ils
-sont effectués conformément aux prescriptions en vigueur au lieu de destination:
 
-44
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+43
 
 0.742.403.12
 
+Chemin de fer
+
+Par. 2 Sont assimilés à la livraison au détenteur du bulletin de bagages, lorsqu’ils
+sont effectués conformément aux prescriptions en vigueur au lieu de destination:
 a)
 
 la remise des bagages aux autorités de douane ou d’octroi dans leurs locaux
@@ -2580,14 +2577,13 @@ Par. 2 Les dispositions particulières pour le transport de véhicules contenues
 les Conditions générales de transport déterminent la forme et le contenu du bulletin
 de transport ainsi que la langue et les caractères dans lesquels il doit être imprimé et
 rempli. L’art. 7, par. 5, s’applique par analogie.
+Par. 3 Doivent au moins être inscrits sur le bulletin de transport:
+44
 
-45
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
-Par. 3 Doivent au moins être inscrits sur le bulletin de transport:
 a)
 
 le transporteur ou les transporteurs;
@@ -2648,11 +2644,12 @@ par. 2, let. c), il répond pour le tout dans les limites des présentes Règles
 et sans préjudice de son recours éventuel contre le tiers.
 Par. 4 Les présentes Règles uniformes n’affectent pas la responsabilité qui peut
 incomber au transporteur pour les cas non prévus au par. 1.
-46
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+45
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 5 Lorsqu’un transport faisant l’objet d’un contrat de transport unique est effectué par des transporteurs subséquents, est responsable, en cas de mort et de blessures
 de voyageurs, le transporteur à qui incombait, selon le contrat de transport, la prestation de service de transport au cours de laquelle l’accident s’est produit. Lorsque
@@ -2710,11 +2707,12 @@ droit visés à l’art. 27, par. 2, le demandent.
 Par. 2 Le montant des dommages-intérêts à allouer en vertu du par. 1 est déterminé
 selon le droit national. Toutefois, pour l’application des présentes Règles uniformes,
 il est fixé une limite maximale de 175 000 unités de compte en capital ou en rente
-47
+
+46
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 annuelle correspondant à ce capital, pour chaque voyageur, dans le cas où le droit
 national prévoit une limite maximale d’un montant inférieur.
@@ -2748,9 +2746,6 @@ frais raisonnables occasionnés par l’avertissement des personnes attendant le
 Par. 2 Le transporteur est déchargé de cette responsabilité, lorsque la suppression, le
 retard ou le manquement d’une correspondance sont imputables à l’une des causes
 suivantes:
-
-48
-
 a)
 
 des circonstances extérieures à l’exploitation ferroviaire que le transporteur,
@@ -2767,10 +2762,11 @@ requise d’après les particularités de l’espèce, ne pouvait pas éviter et
 conséquences duquel il ne pouvait pas obvier; une autre entreprise utilisant
 la même infrastructure ferroviaire n’est pas considérée comme un tiers; le
 droit de recours n’est pas affecté.
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+47
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 3 Le droit national détermine, si et dans quelle mesure, le transporteur doit verser des dommages-intérêts pour des préjudices autres que ceux prévus au par. 1.
 Cette disposition ne porte pas atteinte à l’art. 44.
@@ -2819,11 +2815,11 @@ Par. 1 Le transporteur est responsable du dommage résultant de la perte totale 
 partielle et de l’avarie des bagages survenues à partir de la prise en charge par le
 transporteur jusqu’à la livraison ainsi que du retard à la livraison.
 
-49
+48
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Par. 2 Le transporteur est déchargé de cette responsabilité dans la mesure où la
 perte, l’avarie ou le retard à la livraison a eu pour cause une faute du voyageur, un
@@ -2873,11 +2869,11 @@ substitué pour le transport effectué par ses soins. Les art. 48 et 52 s’appl
 lorsqu’une action est intentée contre les agents et toutes autres personnes au service
 desquelles le transporteur substitué recourt pour l’exécution du transport.
 
-50
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+49
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 3 Toute convention particulière par laquelle le transporteur assume des obligations qui ne lui incombent pas en vertu des présentes Règles uniformes, ou renonce à
 des droits qui lui sont conférés par ces Règles uniformes, est sans effet à l’égard du
@@ -2912,6 +2908,9 @@ Indemnité en cas de perte
 
 Par. 1 En cas de perte totale ou partielle des bagages, le transporteur doit payer, à
 l’exclusion de tous autres dommages-intérêts:
+
+50
+
 a)
 
 si le montant du dommage est prouvé, une indemnité égale à ce montant
@@ -2923,11 +2922,10 @@ b)
 si le montant du dommage n’est pas prouvé, une indemnité forfaitaire de
 20 unités de compte par kilogramme manquant de masse brute ou de
 300 unités de compte par colis.
-51
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Le mode d’indemnisation, par kilogramme manquant ou par colis, est déterminé
 dans les Conditions générales de transport.
@@ -2981,9 +2979,11 @@ Par. 5 En aucun cas, le cumul de l’indemnité prévue au par. 1 avec celles pr
 aux art. 41 et 42 ne donne lieu au paiement d’une indemnité excédant celle qui serait
 due en cas de perte totale des bagages.
 
-52
+51
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+0.742.403.12
+
+Chemin de fer
 
 Section 3
 
@@ -2992,8 +2992,6 @@ Véhicules
 Art. 44
 
 Indemnité en cas de retard
-
-0.742.403.12
 
 Par. 1 En cas de retard dans le chargement pour une cause imputable au transporteur
 ou de retard à la livraison d’un véhicule, le transporteur doit payer, lorsque l’ayant
@@ -3037,11 +3035,11 @@ Les limites de responsabilité prévues aux présentes Règles uniformes ainsi q
 dispositions du droit national qui limitent les indemnités à un montant déterminé, ne
 s’appliquent pas, s’il est prouvé que le dommage résulte d’un acte ou d’une omission que le transporteur a commis, soit avec l’intention de provoquer un tel dom-
 
-53
+52
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 mage, soit témérairement et avec conscience qu’un tel dommage en résultera probablement.
 Art. 49
@@ -3083,10 +3081,11 @@ Autres actions
 Par. 1 Dans tous les cas où les présentes Règles uniformes s’appliquent, toute action
 en responsabilité, à quelque titre que ce soit, ne peut être exercée contre le transporteur que dans les conditions et limitations de ces Règles uniformes.
 Par. 2 Il en est de même pour toute action exercée contre les agents et les autres personnes dont le transporteur répond en vertu de l’art. 51.
+53
 
-54
+0.742.403.12
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+Chemin de fer
 
 Titre V
 
@@ -3095,8 +3094,6 @@ Responsabilité du voyageur
 Art. 53
 
 Principes particuliers de responsabilité
-
-0.742.403.12
 
 Le voyageur est responsable envers le transporteur pour tout dommage:
 a)
@@ -3145,13 +3142,13 @@ Par. 1 Les réclamations relatives à la responsabilité du transporteur en cas 
 et de blessures de voyageurs doivent être adressées par écrit au transporteur contre
 qui l’action judiciaire peut être exercée. Dans le cas d’un transport faisant l’objet
 d’un contrat unique et effectué par des transporteurs subséquents, les réclamations
-55
+peuvent également être adressées au premier ou au dernier transporteur ainsi qu’au
+54
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
-peuvent également être adressées au premier ou au dernier transporteur ainsi qu’au
 transporteur ayant dans l’Etat de domicile ou de résidence habituelle du voyageur
 son siège principal ou la succursale ou l’établissement qui a conclu le contrat de
 transport.
@@ -3194,11 +3191,11 @@ Par. 1 Les actions judiciaires fondées sur les présentes Règles uniformes peu
 être intentées devant les juridictions des Etats membres désignées d’un commun
 accord par les parties ou devant la juridiction de l’Etat membre sur le territoire
 duquel le défendeur a son domicile ou sa résidence habituelle, son siège principal ou
-56
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+55
 
 0.742.403.12
+
+Chemin de fer
 
 la succursale ou l’établissement qui a conclu le contrat de transport. D’autres juridictions ne peuvent être saisies.
 Par. 2 Lorsqu’une action fondée sur les présentes Règles uniformes est en instance
@@ -3241,6 +3238,9 @@ Extinction de l’action née du transport des bagages
 Par. 1 L’acceptation des bagages par l’ayant droit éteint toute action contre le transporteur, née du contrat de transport, en cas de perte partielle, d’avarie ou de retard à
 la livraison.
 Par. 2 Toutefois, l’action n’est pas éteinte:
+
+56
+
 a)
 
 en cas de perte partielle ou d’avarie, si
@@ -3256,12 +3256,11 @@ l’acceptation des bagages par l’ayant droit, si celui-ci
 1. demande la constatation conformément à l’art. 54 immédiatement après
 la découverte du dommage et au plus tard dans les trois jours qui suivent la réception des bagages, et
 
-57
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
-0.742.403.12
 2.
 
-Chemin de fer
+0.742.403.12
 
 prouve, en outre, que le dommage s’est produit entre la prise en charge
 par le transporteur et la livraison;
@@ -3320,11 +3319,11 @@ partie de la réclamation qui reste litigieuse. La preuve de la réception de la
 qui invoque ce fait. Les réclamations ultérieures ayant le même objet ne suspendent
 pas la prescription.
 
-58
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+57
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 5 L’action prescrite ne peut plus être exercée, même sous forme d’une
 demande reconventionnelle ou d’une exception.
@@ -3381,11 +3380,11 @@ dûment assigné, a été mis à même d’intervenir au procès. Le juge, saisi
 principale, fixe les délais impartis pour la signification de l’assignation et pour
 l’intervention.
 
-59
+58
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Par. 2 Le transporteur qui exerce son recours doit former sa demande dans une seule
 et même instance contre tous les transporteurs avec lesquels il n’a pas transigé, sous
@@ -3406,11 +3405,11 @@ Accords au sujet des recours
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 61 et 62.
 
-60
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+59
 
 0.742.403.12
+
+Chemin de fer
 
 Règles uniformes concernant le contrat de transport
 international ferroviaire des marchandises
@@ -3451,11 +3450,12 @@ qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur 
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
 ferroviaire doit être définie précisément et être reliée à l’infrastructure ferroviaire
 d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
-61
+
+60
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 a)
 
@@ -3492,8 +3492,9 @@ conclu le contrat de transport en vertu de ces Règles uniformes, ou un transpor
 
 b)
 
-«transporteur substitué» désigne un transporteur, qui n’a pas conclu le contrat de transport avec l’expéditeur, mais à qui le transporteur visé à la let. a)
-a confié, en tout ou en partie, l’exécution du transport ferroviaire;
+«transporteur substitué» désigne un transporteur, qui n’a pas conclu le
+contrat de transport avec l’expéditeur, mais à qui le transporteur visé à la let.
+a) a confié, en tout ou en partie, l’exécution du transport ferroviaire;
 
 c)
 
@@ -3514,14 +3515,15 @@ Dérogations
 Par. 1 Les Etats membres peuvent conclure des accords qui prévoient des dérogations aux présentes Règles uniformes pour les transports effectués exclusivement
 entre deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre
 gare entre elles.
-Par. 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
-non membre, les Etats concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
-62
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+61
 
 0.742.403.12
 
+Chemin de fer
+
+Par. 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
+non membre, les Etats concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
 Par. 3 Les accords visés aux par. 1 et 2 de même que leur mise en vigueur sont
 communiqués à l’Organisation intergouvernementale pour les transports internationaux ferroviaires. Le Secrétaire général de l’Organisation en informe les Etats membres et les entreprises intéressées.
 Art. 5
@@ -3560,15 +3562,15 @@ européenne ou le territoire, sur lequel est appliquée la procédure de transit
 chaque envoi doit être accompagné d’une lettre de voiture répondant aux exigences
 de l’art. 7.
 Par. 8 Les associations internationales des transporteurs établissent les modèles uniformes de lettre de voiture en accord avec les associations internationales de la
-clientèle et les organismes compétents en matière douanière dans les Etats membres
-ainsi qu’avec toute organisation intergouvernementale d’intégration économique
-régionale ayant compétence pour sa propre législation douanière.
-63
+62
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
+clientèle et les organismes compétents en matière douanière dans les Etats membres
+ainsi qu’avec toute organisation intergouvernementale d’intégration économique
+régionale ayant compétence pour sa propre législation douanière.
 Par. 9 La lettre de voiture, y compris son duplicata, peut être établie sous forme
 d’enregistrement électronique des données, qui peuvent être transformées en signes
 d’écriture lisibles. Les procédés employés pour l’enregistrement et le traitement des
@@ -3633,9 +3635,6 @@ ou d’autres caractéristiques nécessaires à leur identification;
 
 m) la masse brute de la marchandise ou la quantité de la marchandise exprimée
 sous d’autres formes;
-
-64
-
 n)
 
 une énumération détaillée des documents requis par les douanes ou d’autres
@@ -3647,17 +3646,19 @@ o)
 
 les frais afférents au transport (prix de transport, frais accessoires, droits de
 douane et autres frais survenant à partir de la conclusion du contrat jusqu’à
+
+63
+
+0.742.403.12
+
+Chemin de fer
+
 la livraison), dans la mesure où ils doivent être payés par le destinataire ou
 toute autre indication que les frais sont dus par le destinataire;
-
 p)
 
 l’indication que le transport est soumis, nonobstant toute clause contraire,
 aux présentes Règles uniformes.
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
 
 Par. 2 Le cas échéant, la lettre de voiture doit contenir, en outre, les indications suivantes:
 a)
@@ -3722,15 +3723,16 @@ Marchandises dangereuses
 
 Lorsque l’expéditeur a omis les inscriptions prescrites par le RID, le transporteur
 peut, à tout moment, selon les circonstances, décharger ou détruire la marchandise
-ou la rendre inoffensive, sans qu’il y ait matière à indemnisation, sauf s’il a eu
-connaissance du caractère dangereux de la marchandise lors de sa prise en charge.
 
-65
+64
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-Art. 10
 
-Chemin de fer
+ou la rendre inoffensive, sans qu’il y ait matière à indemnisation, sauf s’il a eu
+connaissance du caractère dangereux de la marchandise lors de sa prise en charge.
+Art. 10
 
 Paiement des frais
 
@@ -3776,16 +3778,15 @@ le transporteur.
 Par. 2 Lorsque le transporteur a effectué le chargement, la lettre de voiture fait foi,
 jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué
 sur la lettre de voiture, ou à défaut de telles indications, du bon état apparent au
-moment de la prise en charge par le transporteur et de l’exactitude des énonciations
-de la lettre de voiture concernant le nombre de colis, leurs marques et leurs numéros
-ainsi que la masse brute ou la quantité autrement indiquée.
-
-66
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+65
 
 0.742.403.12
 
+Chemin de fer
+
+moment de la prise en charge par le transporteur et de l’exactitude des énonciations
+de la lettre de voiture concernant le nombre de colis, leurs marques et leurs numéros
+ainsi que la masse brute ou la quantité autrement indiquée.
 Par. 3 Lorsque l’expéditeur a effectué le chargement, la lettre de voiture fait foi,
 jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué
 sur la lettre de voiture ou à défaut de telles indications du bon état apparent et de
@@ -3823,14 +3824,13 @@ Par. 2 Le transporteur n’est pas tenu d’examiner si ces documents et renseig
 sont exacts ou suffisants. L’expéditeur est responsable envers le transporteur de tous
 les dommages qui pourraient résulter de l’absence, de l’insuffisance ou de
 l’irrégularité de ces documents et renseignements, sauf en cas de faute du transporteur.
-Par. 3 Le transporteur est responsable des conséquences de la perte ou de l’utilisation irrégulière des documents mentionnés sur la lettre de voiture et qui accompagnent celle-ci ou qui lui ont été confiés, à moins que la perte ou le dommage occasionné par l’utilisation irrégulière de ces documents a eu pour cause des circonstances que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne
+Par. 3 Le transporteur est responsable des conséquences de la perte ou de l’utilisation irrégulière des documents mentionnés sur la lettre de voiture et qui accompagnent celle-ci ou qui lui ont été confiés, à moins que la perte ou le dommage occa66
 
-67
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
+sionné par l’utilisation irrégulière de ces documents a eu pour cause des circonstances que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne
 pouvait pas obvier. Toutefois, l’éventuelle indemnité n’excède pas celle prévue en
 cas de perte de la marchandise.
 Par. 4 L’expéditeur, par une inscription portée sur la lettre de voiture, ou le destinataire qui donne un ordre conformément à l’art. 18, par. 3, peut demander:
@@ -3873,12 +3873,11 @@ Délais de livraison
 
 Par. 1 L’expéditeur et le transporteur conviennent du délai de livraison. A défaut
 d’une convention, ce délai ne peut être supérieur à celui résultant des par. 2 à 4.
-
-68
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+67
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 2 Sous réserve des par. 3 et 4, les délais maxima de livraison sont les suivants:
 a)
@@ -3939,11 +3938,11 @@ demander au transporteur de lui remettre la lettre de voiture et de lui livrer l
 arrivée à l’expiration du délai prévu à l’art. 29, par. 1, le destinataire peut faire valoir
 en son propre nom, à l’encontre du transporteur, les droits qui résultent pour lui du
 contrat de transport.
-69
+68
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Par. 4 L’ayant droit peut refuser l’acceptation de la marchandise, même après
 réception de la lettre de voiture et paiement des créances résultant du contrat de
@@ -4000,9 +3999,6 @@ Par. 3 Le droit de modifier le contrat de transport appartient au destinataire d
 l’établissement de la lettre de voiture, sauf mention contraire inscrite sur cette lettre
 par l’expéditeur.
 Par. 4 Le droit pour le destinataire de modifier le contrat de transport s’éteint lorsqu’il:
-
-70
-
 a)
 
 a retiré la lettre de voiture;
@@ -4019,9 +4015,11 @@ d)
 
 a prescrit conformément au par. 5 de livrer la marchandise à un tiers et lorsque celui-ci a fait valoir ses droits conformément à l’art. 17, par. 3.
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+69
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 5 Si le destinataire a prescrit de livrer la marchandise à un tiers, celui-ci n’est
 pas autorisé à modifier le contrat de transport.
@@ -4060,12 +4058,13 @@ Par. 2 Si la continuation du transport n’est pas possible, le transporteur dem
 instructions à celui qui a le droit de disposer de la marchandise. Si le transporteur ne
 peut obtenir des instructions en temps utile, il doit prendre les mesures qui lui paraissent les plus favorables aux intérêts de celui qui a le droit de disposer de la marchandise.
 
-71
+70
 
-0.742.403.12
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 21
 
-Chemin de fer
+0.742.403.12
 
 Empêchements à la livraison
 
@@ -4117,12 +4116,11 @@ valeur de la marchandise. Dans les autres cas, il peut également faire procéde
 vente lorsque, dans un délai raisonnable, il n’a pas reçu de l’ayant droit des instructions contraires dont l’exécution puisse équitablement être exigée.
 Par. 4 Si la marchandise a été vendue, le produit de la vente, déduction faite des
 frais grevant la marchandise, doit être mis à la disposition de l’ayant droit. Si le produit est inférieur à ces frais, l’expéditeur doit payer la différence.
-
-72
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+71
 
 0.742.403.12
+
+Chemin de fer
 
 Par. 5 La façon de procéder en cas de vente est déterminée par les lois et les prescriptions en vigueur au lieu où se trouve la marchandise, ou par les usages de ce lieu.
 Par. 6 Si, en cas d’empêchement au transport ou à la livraison, l’expéditeur ne
@@ -4148,6 +4146,9 @@ vice propre de la marchandise (détérioration intérieure, déchet de route, et
 circonstances que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier.
 Par. 3 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte
 ou l’avarie résulte des risques particuliers inhérents à un ou plusieurs des faits ciaprès:
+
+72
+
 a)
 
 transport effectué en wagon découvert en vertu des Conditions générales de
@@ -4168,16 +4169,13 @@ c)
 
 chargement des marchandises par l’expéditeur ou déchargement par le destinataire;
 
-73
-
-0.742.403.12
-
-Chemin de fer
-
 d)
 
-nature de certaines marchandises exposées, par des causes inhérentes à celleci même, à la perte totale ou partielle ou à l’avarie notamment par bris,
-rouille, détérioration intérieure et spontanée, dessiccation, déperdition;
+nature de certaines marchandises exposées, par des causes inhérentes à celleci même, à la perte totale ou partielle ou à l’avarie notamment par bris, rouille, détérioration intérieure et spontanée, dessiccation, déperdition;
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 e)
 
@@ -4227,13 +4225,12 @@ stipulations de la lettre de voiture et assume les obligations qui en découlent
 ce cas, chaque transporteur répond de l’exécution du transport sur le parcours total
 jusqu’à la livraison.
 
-74
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-Art. 27
+73
 
 0.742.403.12
+Art. 27
+
+Chemin de fer
 
 Transporteur substitué
 
@@ -4270,15 +4267,16 @@ antérieur à la réexpédition n’était pas soumis aux présentes Règles uni
 celles-ci avaient été applicables en cas d’expédition directe entre le premier lieu
 d’expédition et le dernier lieu de destination.
 Par. 3 Cette présomption est en outre applicable lorsque le contrat de transport antérieur à la réexpédition était soumis à une convention concernant le transport international ferroviaire direct de marchandises et de nature comparable aux présentes
-75
-
-0.742.403.12
-
-Chemin de fer
-
 Règles uniformes, et lorsque cette convention contient une même présomption de
 droit en faveur des envois expédiés conformément à ces Règles uniformes.
+
+74
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 29
+
+0.742.403.12
 
 Présomption de perte de la marchandise
 
@@ -4318,13 +4316,12 @@ douane acquittés et les autres sommes déboursées en relation avec le transpor
 marchandise perdue, à l’exception des droits d’accises portant sur des marchandises
 circulant en suspension de tels droits.
 
-76
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-Art. 31
+75
 
 0.742.403.12
+Art. 31
+
+Chemin de fer
 
 Responsabilité en cas de déchet de route
 
@@ -4377,13 +4374,13 @@ de perte.
 Par. 4 Le transporteur doit restituer, en outre, dans la proportion déterminée au
 par. 1, les frais prévus à l’art. 30, par. 4.
 
-77
+76
 
-0.742.403.12
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 Art. 33
 
-Chemin de fer
+0.742.403.12
 
 Indemnité en cas de dépassement du délai de livraison
 
@@ -4429,13 +4426,13 @@ art. 30, 32 à 35 ne s’appliquent pas, s’il est prouvé que le dommage résu
 ou d’une omission que le transporteur a commis, soit avec l’intention de provoquer
 un tel dommage, soit témérairement et avec conscience qu’un tel dommage en
 résultera probablement.
-78
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-Art. 37
+77
 
 0.742.403.12
+Art. 37
+
+Chemin de fer
 
 Conversion et intérêts
 
@@ -4486,14 +4483,15 @@ le dépassement du délai de livraison est dû à une faute du transporteur, du 
 des marins, du pilote ou des préposés du transporteur.
 Par. 4 Lorsqu’un même parcours maritime est desservi par plusieurs entreprises inscrites sur la liste des lignes conformément à l’art. 24, par. 1 de la Convention, le
 régime de responsabilité applicable à ce parcours doit être le même pour toutes ces
-entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la de79
+entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de plusieurs Etats membres l’adoption de ce régime doit au préalable faire
+l’objet d’un accord entre ces Etats.
+
+78
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
-mande de plusieurs Etats membres l’adoption de ce régime doit au préalable faire
-l’objet d’un accord entre ces Etats.
 Par. 5 Les mesures prises en conformité des par. 1 et 4 sont communiquées au
 Secrétaire général. Elles entrent en vigueur, au plus tôt, à l’expiration d’un délai de
 trente jours à partir du jour auquel le Secrétaire général les notifie aux autres Etats
@@ -4536,16 +4534,15 @@ Par. 2 Une copie du procès-verbal de constatation doit être remise gratuitemen
 l’ayant droit.
 Par. 3 Lorsque l’ayant droit n’accepte pas les constatations du procès-verbal, il peut
 demander que l’état et la masse de la marchandise ainsi que la cause et le montant
-80
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 du dommage soient constatés par un expert nommé par les parties au contrat de
 transport ou par voie judiciaire. La procédure est soumise aux lois et prescriptions de
 l’Etat où la constatation a lieu.
+79
+
+0.742.403.12
 Art. 43
+
+Chemin de fer
 
 Réclamations
 
@@ -4589,14 +4586,15 @@ personne désignée par le destinataire conformément à l’art. 18, par. 5, a 
 en vertu de l’art. 17, par. 3.
 Par. 3 L’action judiciaire en restitution d’une somme payée en vertu du contrat de
 transport n’appartient qu’à celui qui a effectué le paiement.
-81
+Par. 4 L’action judiciaire relative aux remboursements n’appartient qu’à
+l’expéditeur.
+
+80
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
-Par. 4 L’action judiciaire relative aux remboursements n’appartient qu’à
-l’expéditeur.
 Par. 5 L’expéditeur, pour exercer les actions judiciaires, doit produire le duplicata
 de la lettre de voiture. A défaut, il doit produire l’autorisation du destinataire ou
 apporter la preuve que celui-ci a refusé la marchandise. Au besoin, l’expéditeur doit
@@ -4634,20 +4632,20 @@ Par. 1 Les actions judiciaires fondées sur les présentes Règles uniformes peu
 être intentées devant les juridictions des Etats membres désignées d’un commun accord par les parties ou devant la juridiction de l’Etat sur le territoire duquel:
 a)
 
-82
-
 le défendeur a son domicile ou sa résidence habituelle, son siège principal ou
 la succursale ou l’agence qui a conclu le contrat de transport, ou
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 b)
-
-0.742.403.12
 
 le lieu de la prise en charge de la marchandise ou celui prévu pour la livraison est situé.
 
 D’autres juridictions ne peuvent être saisies.
+81
+
+0.742.403.12
+
+Chemin de fer
+
 Par. 2 Lorsqu’une action fondée sur les présentes Règles uniformes est en instance
 devant une juridiction compétente aux termes du par. 1, ou lorsque dans un tel litige
 un jugement a été prononcé par une telle juridiction, il ne peut être intenté aucune
@@ -4699,18 +4697,20 @@ Prescription
 
 Par. 1 L’action née du contrat de transport est prescrite par un an. Toutefois, la
 prescription est de deux ans s’il s’agit de l’action:
+
+82
+
 a)
 
 en versement d’un remboursement perçu du destinataire par le transporteur;
-83
-
-0.742.403.12
-
-Chemin de fer
 
 b)
 
 en versement du produit d’une vente effectuée par le transporteur;
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 c)
 
@@ -4763,19 +4763,19 @@ autres créances résultant du contrat de transport ou qui aurait dû encaisser 
 ou autres créances, doit payer aux transporteurs intéressés la part qui leur revient.
 Les modalités de paiement sont fixées par convention entre les transporteurs.
 Par. 2 L’art. 12 s’applique également aux relations entre transporteurs subséquents.
-
-84
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 50
-
-0.742.403.12
 
 Droit de recours
 
 Par. 1 Le transporteur qui a payé une indemnité en vertu des présentes Règles uniformes, a un droit de recours contre les transporteurs ayant participé au transport
 conformément aux dispositions suivantes:
+
+83
+
+0.742.403.12
+
+Chemin de fer
+
 a)
 
 le transporteur qui a causé le dommage en est seul responsable;
@@ -4818,20 +4818,14 @@ Par. 5 Lorsque l’action doit être intentée contre plusieurs transporteurs, l
 selon le par. 4, celle devant laquelle il introduira son recours.
 Par. 6 Des recours ne peuvent pas être introduits dans l’instance relative à la
 demande en indemnité exercée par l’ayant droit au contrat de transport.
-
-85
-
-0.742.403.12
 Art. 52
-
-Chemin de fer
 
 Conventions au sujet des recours
 
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 49 et 50.
 
-86
+84
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -4878,10 +4872,9 @@ Autres prescriptions
 Les transports auxquels s’applique le présent Règlement restent soumis aux prescriptions nationales ou internationales applicables de façon générale au transport
 ferroviaire de marchandises.
 
-87
+85
 
 0.742.403.12
-
 Art. 5
 
 Chemin de fer
@@ -4911,9 +4904,15 @@ Annexe
 
 L’Annexe fait partie intégrante du présent Règlement.
 L’Annexe recevra la teneur que la Commission d’experts pour le transport des marchandises dangereuses aura arrêtée, au moment de l’entrée en vigueur du Protocole
-du 3 juin 1999 portant modification à la Convention relative aux transports internationaux ferroviaires (COTIF) du 9 mai 1980, selon l’art. 19, par. 4 de cette Convention.
+du 3 juin 1999 portant modification à la Convention relative aux transports internationaux ferroviaires (COTIF) du 9 mai 1980, selon l’art. 19, par. 4 de cette Convention. 6
 
-88
+6
+
+86
+
+Le RID et ses modifications ne sont publiés ni dans le RO ni dans le RS. Des tirés à part
+sont disponibles sur demande à l’Office fédéral des constructions et de la logistique, vente
+des publications fédérales, 3003 Berne (voir RO 2009 1809).
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -4927,7 +4926,8 @@ Art. 1
 
 Champ d’application
 
-Les présentes Règles uniformes s’appliquent aux contrats bi- ou multilatéraux concernant l’utilisation de véhicules ferroviaires en tant que moyen de transport pour
+Les présentes Règles uniformes s’appliquent aux contrats bi- ou multilatéraux
+concernant l’utilisation de véhicules ferroviaires en tant que moyen de transport pour
 effectuer des transports selon les Règles uniformes CIV et selon les Règles uniformes CIM.
 Art. 2
 
@@ -4984,7 +4984,7 @@ d’autres signes et inscriptions convenus dans le contrat d’utilisation.
 Par. 2 Les signes et les inscriptions prévus au par. 1 peuvent être complétés par des
 moyens d’identification électronique.
 
-89
+87
 
 0.742.403.12
 Art. 4
@@ -5036,7 +5036,7 @@ confié le véhicule pour utilisation en tant que moyen de transport, que le vé
 soit remis, sans frais et contre restitution de l’indemnité, à la gare d’attache ou à un
 autre lieu convenu.
 
-90
+88
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -5086,7 +5086,7 @@ tant que moyen de transport, sont considérés comme des personnes au service de
 Par. 3 Les par. 1 et 2 s’appliquent également en cas de subrogation conformément à
 l’art. 8.
 
-91
+89
 
 0.742.403.12
 Art. 10
@@ -5122,7 +5122,7 @@ Prescription
 Par. 1 Les actions fondées sur les art. 4 et 7 sont prescrites par trois ans.
 Par. 2 La prescription court:
 
-92
+90
 
 a)
 
@@ -5189,7 +5189,7 @@ a)
 fixes dans la mesure où elles sont nécessaires à la circulation des véhicules
 ferroviaires et à la sécurité du trafic;
 
-93
+91
 
 0.742.403.12
 
@@ -5255,7 +5255,7 @@ contrat d’utilisation.
 Par. 2 Le contrat règle notamment les conditions administratives, techniques et
 financières de l’utilisation. Il comporte au moins les indications suivantes:
 
-94
+92
 
 a)
 
@@ -5327,7 +5327,7 @@ c)
 le transporteur est en retard de paiement, à savoir
 1. pour deux échéances successives et avec un montant qui dépasse une
 contre-valeur d’usage pour un mois ou
-95
+93
 
 0.742.403.12
 2.
@@ -5378,13 +5378,14 @@ ayant leur origine dans l’infrastructure.
 Par. 2 Le gestionnaire est déchargé de cette responsabilité:
 a)
 
-96
+94
 
 en cas de dommages corporels et de dommages pécuniaires résultant des
 dommages-intérêts dus par le transporteur en vertu des Règles uniformes
 CIV
 1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le gestionnaire, en dépit de la diligence requise
-d’après les particularités de l’espèce, ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier,
+d’après les particularités de l’espèce, ne pouvait pas éviter et aux
+conséquences desquelles il ne pouvait pas obvier,
 2. dans la mesure où l’événement dommageable est dû à une faute de la
 personne ayant subi le dommage,
 3. si l’événement dommageable est dû au comportement d’un tiers que le
@@ -5405,7 +5406,8 @@ ordre du transporteur qui n’est pas imputable au gestionnaire ou en raison de
 circonstances que le gestionnaire ne pouvait pas éviter et aux conséquences
 desquelles il ne pouvait pas obvier.
 
-Par. 3 Si l’événement dommageable est dû au comportement d’un tiers et si, en dépit de cela, le gestionnaire n’est pas entièrement déchargé de sa responsabilité conformément au par. 2, let. a), il répond pour le tout dans les limites des présentes
+Par. 3 Si l’événement dommageable est dû au comportement d’un tiers et si, en dépit de cela, le gestionnaire n’est pas entièrement déchargé de sa responsabilité
+conformément au par. 2, let. a), il répond pour le tout dans les limites des présentes
 Règles uniformes et sans préjudice de son recours éventuel contre le tiers.
 Par. 4 Les parties au contrat peuvent convenir si, et dans quelle mesure, le gestionnaire est responsable des dommages causés au transporteur par un retard ou par une
 perturbation dans l’exploitation.
@@ -5430,7 +5432,8 @@ a)
 
 en cas de dommages corporels
 1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le transporteur, en dépit de la diligence requise
-d’après les particularités de l’espèce, ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier,
+d’après les particularités de l’espèce, ne pouvait pas éviter et aux
+conséquences desquelles il ne pouvait pas obvier,
 2. dans la mesure où l’événement dommageable est dû à une faute de la
 personne ayant subi le dommage,
 3. si l’événement dommageable est dû au comportement d’un tiers que le
@@ -5445,7 +5448,7 @@ gestionnaire ou par un ordre du gestionnaire qui n’est pas imputable au
 transporteur ou en raison de circonstances que le transporteur ne pouvait pas
 éviter et aux conséquences desquelles il ne pouvait pas obvier.
 
-97
+95
 
 0.742.403.12
 
@@ -5496,21 +5499,23 @@ Dommages-intérêts en cas de blessures
 
 En cas de blessures ou de toute autre atteinte à l’intégrité physique ou psychique, les
 dommages-intérêts comprennent:
-a)
 
-98
+96
+
+a)
 
 les frais nécessaires, notamment ceux de traitement et de transport;
 
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 b)
+
+la réparation du préjudice causé, soit par l’incapacité de travail totale ou partielle, soit par l’accroissement des besoins.
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 Art. 13
 
 0.742.403.12
 
-la réparation du préjudice causé, soit par l’incapacité de travail totale ou partielle, soit par l’accroissement des besoins.
 Réparation d’autres préjudices corporels
 
 Le droit national détermine, si et dans quelle mesure le gestionnaire ou le transporteur doivent verser des dommages-intérêts pour des préjudices corporels autres que
@@ -5556,16 +5561,15 @@ Le gestionnaire et le transporteur sont déchargés de la responsabilité qui le
 incombe en vertu des présentes Règles uniformes lorsque le dommage a été causé
 par un accident nucléaire et qu’en application des lois et prescriptions d’un Etat
 réglant la responsabilité dans le domaine de l’énergie nucléaire, l’exploitant d’une
-99
-
-0.742.403.12
-
-Chemin de fer
-
 installation nucléaire ou une autre personne qui lui est substituée est responsable de
 ce dommage.
 
+97
+
+0.742.403.12
 Art. 18
+
+Chemin de fer
 
 Responsabilité pour les auxiliaires
 
@@ -5614,16 +5618,16 @@ Art. 23
 Recours
 
 Le bien-fondé du paiement effectué par le transporteur sur la base des Règles uniformes CIV ou des Règles uniformes CIM ne peut être contesté, lorsque l’indemnité
-100
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
-0.742.403.12
-
 a été fixée judiciairement et que le gestionnaire, dûment assigné, a été mis à même
 d’intervenir au procès.
 
+98
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
 Art. 24
+
+0.742.403.12
 
 For
 
@@ -5653,7 +5657,7 @@ Titre V de la Convention.
 Par. 6 Par ailleurs, la suspension et l’interruption de la prescription sont réglées par
 le droit national.
 
-101
+99
 
 0.742.403.12
 
@@ -5723,7 +5727,7 @@ i)
 «voiture» désigne un véhicule ferroviaire, non pourvu de moyen de traction,
 qui est destiné à transporter des voyageurs;
 
-102
+100
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -5789,7 +5793,7 @@ en la matière.
 Par. 2 La normalisation des produits et des procédures industriels est du ressort des
 organismes de normalisation nationaux et internationaux reconnus.
 
-103
+101
 
 0.742.403.12
 Art. 5
@@ -5845,7 +5849,8 @@ l’exercice de leur activité.
 
 Par. 2 La Commission d’experts techniques décide de l’adoption d’une prescription
 technique uniforme selon la procédure prévue aux art. 16, 20 et 33, par. 6, de la
-Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4, de la Convention.
+Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4, de la
+Convention.
 Art. 7
 
 Forme des demandes
@@ -5854,7 +5859,7 @@ Les demandes visées aux art. 5 et 6 doivent être complètes, cohérentes et mo
 Elles doivent être adressées au Secrétaire général de l’Organisation dans une des
 langues de travail de celle-ci.
 
-104
+102
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -5920,7 +5925,7 @@ pas pris en compte dans la fixation du nombre des Etats qui doivent formuler une
 objection conformément à l’art. 35, par. 4, de la Convention, afin qu’une décision de
 la Commission d’experts techniques n’entre pas en vigueur.
 
-105
+103
 
 0.742.403.12
 
@@ -5934,7 +5939,7 @@ Art. 10
 Abrogation de l’Unité Technique
 
 L’entrée en vigueur, dans tous les Etats parties à la Convention internationale sur
-l’Unité Technique des chemins de fer6, signée à Berne le 21 octobre 1882, dans sa
+l’Unité Technique des chemins de fer7, signée à Berne le 21 octobre 1882, dans sa
 teneur de 1938, des Annexes adoptées par la Commission d’experts techniques
 conformément à l’art. 8, par. 3, entraîne l’abrogation de ladite convention.
 Art. 11
@@ -5945,7 +5950,7 @@ Par. 1 Après l’entrée en vigueur des Annexes, adoptées par la Commission
 d’experts techniques conformément à l’art. 8, par. 3, les normes techniques et les
 prescriptions techniques uniformes, contenues dans ces Annexes, priment, dans les
 relations entre les Etats parties, sur les dispositions de la Convention internationale
-sur l’Unité Technique des chemins de fer7, signée à Berne le 21 octobre 1882, dans
+sur l’Unité Technique des chemins de fer8, signée à Berne le 21 octobre 1882, dans
 sa teneur de 1938.
 Par. 2 Après l’entrée en vigueur des Annexes, adoptées par la Commission
 d’experts techniques conformément à l’art. 8, par. 3, les présentes Règles uniformes
@@ -5961,10 +5966,10 @@ b)
 du Règlement pour l’emploi réciproque des wagons en trafic international
 (RIV).
 
-6
 7
+8
 
-106
+104
 
 Pas publiée au RO.
 Pas publiée au RO.
@@ -6044,7 +6049,7 @@ Annexe 3
 Normes techniques et prescriptions techniques uniformes relatives
 aux wagons
 
-107
+105
 
 0.742.403.12
 
@@ -6073,7 +6078,7 @@ Normes techniques et prescriptions techniques uniformes relatives
 Dans une première étape, les normes techniques et les prescriptions techniques uniformes relatives au matériel ferroviaire déjà existantes et reconnues au niveau international telles qu’elles figurent dans l’Unité Technique, dans le RIV et le RIC ainsi
 que dans les fiches techniques de l’UIC, seront intégrées dans les Annexes précitées.
 
-108
+106
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
@@ -6137,7 +6142,7 @@ h)
 
 «admission à l’exploitation» désigne le droit octroyé par l’autorité compétente pour chaque véhicule ferroviaire de circuler en trafic international;
 
-109
+107
 
 0.742.403.12
 
@@ -6208,15 +6213,14 @@ Autorité compétente
 Par. 1 L’admission technique de véhicules ferroviaires à la circulation en trafic
 international relève de l’autorité nationale ou internationale compétente en la
 matière conformément aux lois et prescriptions en vigueur dans chaque Etat partie.
-
-110
+Par. 2 Les autorités visées au par. 1 peuvent transférer à des organismes reconnus
+aptes la compétence d’octroyer l’admission technique à condition qu’elles en assu108
 
 Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
 
 0.742.403.12
 
-Par. 2 Les autorités visées au par. 1 peuvent transférer à des organismes reconnus
-aptes la compétence d’octroyer l’admission technique à condition qu’elles en assurent la surveillance. Le transfert de la compétence d’octroyer l’admission technique
+rent la surveillance. Le transfert de la compétence d’octroyer l’admission technique
 à une entreprise de transport ferroviaire excluant d’autres de cette compétence n’est
 pas permis. En outre, est exclu le transfert à un gestionnaire d’infrastructure qui participe directement ou indirectement à la construction de matériel ferroviaire.
 Art. 6
@@ -6269,15 +6273,14 @@ l’Organisation. Celui-ci communique cette information aux autres Etats parties
 Dans un délai d’un mois après réception de la communication du Secrétaire général,
 un Etat partie peut demander la convocation de la Commission d’experts techniques
 pour que celle-ci vérifie si les conditions pour l’application du par. 2 ou du par. 3
-111
-
-0.742.403.12
-
-Chemin de fer
-
 sont remplies. La Commission en décide dans un délai de trois mois à compter de la
 réception par le Secrétaire général de la demande de convocation.
+109
+
+0.742.403.12
 Art. 8
+
+Chemin de fer
 
 Prescriptions de construction applicables à d’autres matériels
 
@@ -6285,9 +6288,9 @@ Par. 1 Pour être admis à l’utilisation en trafic international les autres ma
 Annexes des Règles uniformes APTU.
 Par. 2 L’art. 7, par. 2 à 4, s’applique par analogie.
 Par. 3 Les obligations des Etats parties résultant pour eux de l’Accord européen sur
-les grandes lignes ferroviaires internationales8 (AGC) du 31 mai 1985 et de l’Accord
+les grandes lignes ferroviaires internationales9 (AGC) du 31 mai 1985 et de l’Accord
 européen sur les grandes lignes de transport international combiné et les installations
-connexes9 (AGTC) du 1er février 1991 auxquels ils sont également parties, restent
+connexes10 (AGTC) du 1er février 1991 auxquels ils sont également parties, restent
 applicables.
 Art. 9
 
@@ -6328,11 +6331,12 @@ le propriétaire du véhicule.
 
 La demande peut être faite auprès de toute autorité compétente, visée à l’art. 5, de
 l’un des Etats parties.
+Par. 3 Celui qui demande une admission à l’exploitation pour des véhicules ferroviaires selon la procédure simplifiée d’admission technique (art. 4, par. 1, let. b)),
+doit joindre à sa demande le certificat d’admission de type de construction, établi
+conformément à l’art. 11, par. 2, et prouver, d’une manière appropriée, que les véhi9
+10
 
-8
-9
-
-112
+110
 
 Pas publié au RO.
 RS 0.740.81
@@ -6341,9 +6345,7 @@ Modification de la conv. relative aux transports internationaux ferroviaires Pro
 
 0.742.403.12
 
-Par. 3 Celui qui demande une admission à l’exploitation pour des véhicules ferroviaires selon la procédure simplifiée d’admission technique (art. 4, par. 1, let. b)),
-doit joindre à sa demande le certificat d’admission de type de construction, établi
-conformément à l’art. 11, par. 2, et prouver, d’une manière appropriée, que les véhicules pour lesquels il demande l’admission à l’exploitation, correspondent à ce type
+cules pour lesquels il demande l’admission à l’exploitation, correspondent à ce type
 de construction.
 Par. 4 L’admission technique doit être accordée sans égard à la qualité du demandeur.
 Par. 5 L’admission technique est accordée pour une durée en principe illimitée; elle
@@ -6391,18 +6393,16 @@ lorsque l’autorité compétente en décide ainsi.
 
 Par. 10 L’admission à l’exploitation devient caduque en cas de mise hors service du
 véhicule ferroviaire. La mise hors service doit être communiquée à l’autorité compétente qui a accordé l’admission à l’exploitation.
-
-113
-
-0.742.403.12
-
-Chemin de fer
-
 Par. 11 A défaut de dispositions dans les présentes Règles uniformes, la procédure
 de l’admission technique est régie par le droit national de l’Etat partie dans lequel
 une demande d’admission technique est faite.
 
+111
+
+0.742.403.12
 Art. 11
+
+Chemin de fer
 
 Certificats
 
@@ -6461,21 +6461,20 @@ Modèles uniformes
 Par. 1 L’Organisation prescrit des modèles uniformes de «Certificat d’admission de
 type de construction» et de «Certificat d’admission à l’exploitation». Ils sont élaborés et adoptés par la Commission d’experts techniques.
 Par. 2 L’art. 35, par. 1 et 3 à 5 de la Convention s’applique par analogie.
-
-114
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 13
-
-0.742.403.12
 
 Banque de données
 
 Par. 1 Une banque de données concernant les véhicules ferroviaires admis à la circulation en trafic international est établie et mise à jour sous la responsabilité de
 l’Organisation.
 Par. 2 Les autorités compétentes, ou le cas échéant les organismes autorisés par
-celles-ci à admettre un véhicule ferroviaire à l’exploitation, transmettent à l’Organisation, sans délai, les données nécessaires aux fins des présentes Règles uniformes
+celles-ci à admettre un véhicule ferroviaire à l’exploitation, transmettent à l’Organi112
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
+
+sation, sans délai, les données nécessaires aux fins des présentes Règles uniformes
 relatives aux véhicules admis à la circulation en trafic international. La Commission
 d’experts techniques établit quelles sont les données nécessaires. Seules ces données
 sont enregistrées dans la banque de données. Dans tous les cas, les mises hors service, les immobilisations officielles, les retraits d’admission à l’exploi-tation et les
@@ -6526,13 +6525,6 @@ les autres inscriptions et signes prescrits dans les Annexes des Règles uniform
 Par. 2 La Commission d’experts techniques fixe le signe prévu au par. 1, let. a) ainsi
 que les délais de transition pendant lesquels les véhicules ferroviaires admis à la circulation en trafic international peuvent porter des inscriptions et signes dérogeant à
 ceux prescrits selon le par. 1.
-
-115
-
-0.742.403.12
-
-Chemin de fer
-
 Par. 3 L’art. 35, par. 1 et 3 à 5 de la Convention s’applique par analogie.
 Art. 15
 
@@ -6541,6 +6533,12 @@ Maintenance
 Les véhicules ferroviaires et les autres matériels ferroviaires doivent être en bon état
 d’entretien de façon à ce que leur état ne compromette en aucune manière la sécurité
 d’exploitation et ne nuise pas à l’environnement et à la santé publique lors de leur
+113
+
+0.742.403.12
+
+Chemin de fer
+
 circulation ou de leur utilisation en trafic international. A cet effet, les véhicules ferroviaires doivent être soumis aux révisions et aux opérations de maintenance prescrites dans les Annexes des Règles uniformes APTU, dans les conditions particulières d’une admission en application de l’art. 7, par. 2 ou par. 3 ou dans les
 prescriptions de construction et d’équipement contenues dans l’Annexe du RID.
 Art. 16
@@ -6577,14 +6575,7 @@ L’autorité compétente visée à l’art. 5, une autre entreprise de transpor
 un gestionnaire d’infrastructure ne peuvent pas refuser ou immobiliser des véhicules
 ferroviaires lorsque sont respectées les présentes Règles uniformes, les prescriptions
 des Annexes des Règles uniformes APTU, les conditions particulières d’une admission en application de l’art. 7, par. 2 ou par. 3 ainsi que les prescriptions de construction et d’équipement contenues dans l’annexe au RID.
-
-116
-
-Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
-
 Art. 18
-
-0.742.403.12
 
 Non-respect des prescriptions
 
@@ -6592,6 +6583,12 @@ Par. 1 Sous réserve du par. 2 et de l’art. 10, par. 9, let. c), les conséque
 des Annexes des Règles uniformes APTU sont réglées par le droit national de l’Etat
 partie dont l’autorité compétente a accordé l’admission à l’exploitation, y compris
 les règles relatives aux conflits de lois.
+
+114
+
+Modification de la conv. relative aux transports internationaux ferroviaires Prot. 1999
+
+0.742.403.12
 
 Par. 2 Les conséquences en droit civil et pénal résultant du non-respect des présentes Règles uniformes et des prescriptions des Annexes des Règles uniformes APTU
 sont réglées, en ce qui concerne l’infrastructure, par le droit national de l’Etat partie
@@ -6607,13 +6604,13 @@ s’ils n’ont pas réussi à le régler par voie de négociation directe. De t
 peuvent également être soumis, conformément à la procédure visée au Titre V de la
 Convention, au tribunal arbitral.
 
-117
+115
 
 0.742.403.12
 
 Chemin de fer
 
-Champ d’application le 1er janvier 200910
+Champ d’application le 1er janvier 200911
 Etats parties
 
 Ratification
@@ -6691,9 +6688,9 @@ Tunisie
 4 juillet
 31 août
 
-10
+11
 
-118
+116
 
 Entrée en vigueur
 
@@ -6846,10 +6843,10 @@ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Adhésion à la Convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
 
-119
+117
 
 0.742.403.12
 
-120
+118
 
 Chemin de fer

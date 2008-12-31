@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2008-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20081030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20081030-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -148,8 +148,8 @@ Art. 5
 Dichiarazioni e riserve
 
 Le dichiarazioni e riserve di cui all’articolo 42 paragrafo 1 della Convenzione nel
-tenore dell’Allegato al presente Protocollo possono essere fatte o emanate in qualsiasi momento, anche prima dell’entrata in vigore del presente Protocollo. Esse
-hanno effetto al momento dell’entrata in vigore del presente Protocollo.
+tenore dell’Allegato al presente Protocollo possono essere fatte o emanate in qualsiasi momento, anche prima dell’entrata in vigore del presente Protocollo. Esse hanno
+effetto al momento dell’entrata in vigore del presente Protocollo.
 Art. 6
 
 Disposizioni transitorie
@@ -4807,14 +4807,21 @@ spedirle come bagaglio o a bordo di veicoli automobilistici se non corrispondono
 alle particolari condizioni dell’Allegato.
 Art. 6
 
-Allegato
+Allegato7
 
 L’Allegato è parte integrante del presente Regolamento.
 L’Allegato avrà il tenore che la Commissione di esperti per il trasporto delle merci
 pericolose avrà stabilito, al momento dell’entrata in vigore del Protocollo del
 3 giugno 1999 recante modifica alla Convenzione sui trasporti internazionali ferroviari (COTIF) del 9 maggio 1980, secondo l’articolo 19 paragrafo 4 di detta Convenzione.
 
+7
+
 86
+
+Il RID e le sue modifiche non sono pubblicati né nella RU né nella RS. Estratti
+dell’Allegato e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
+delle costruzioni e della logistica, Vendita dipubblicazioni federali, 3003 Berna
+(vedi RU 2009 1809).
 
 Modifica della COTIF. Prot.
 
@@ -5803,11 +5810,11 @@ Art. 10
 Abrogazione dell’Unità Tecnica
 
 L’entrata in vigore, in tutti gli Stati parti della Convenzione internazionale sull’Unità
-Tecnica delle Ferrovie7 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
+Tecnica delle Ferrovie8 firmata a Berna il 21 ottobre 1882 secondo il suo tenore del
 1938, degli Allegati adottati dalla Commissione di esperti tecnici in conformità
 all’articolo 8 paragrafo 3 comporta l’abrogazione di detta Convenzione.
 
-7
+8
 
 Non pubblicata nella RU.
 
@@ -5824,7 +5831,7 @@ Prevalenza degli Allegati
 tecnici in conformità all’articolo 8 paragrafo 3, le norme tecniche e le prescrizioni
 tecniche uniformi contenute in questi Allegati prevalgono, nelle relazioni fra gli
 Stati parti, sulle disposizioni della Convenzione internazionale sull’Unità Tecnica
-delle Ferrovie8, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
+delle Ferrovie9, firmata a Berna il 21 ottobre 1882, secondo il suo tenore del 1938.
 § 2 Dopo l’entrata in vigore degli Allegati, adottati dalla Commissione di esperti
 tecnici in conformità all’articolo 8 paragrafo 3, le presenti Regole uniformi nonché
 le norme tecniche e le prescrizioni tecniche uniformi contenute nei loro Allegati
@@ -5838,7 +5845,7 @@ b)
 del Regolamento per l’impiego reciproco dei carri in traffico internazionale
 (RIV).
 
-8
+9
 
 104
 
@@ -5907,12 +5914,6 @@ In una prima fase, le norme tecniche e le prescrizioni tecniche uniformi relativ
 materiale ferroviario già esistenti e riconosciute a livello internazionale, quali figurano nell’Unità Tecnica, nel RIV e nel RIC nonché nelle schede tecniche dell’UIC,
 saranno integrate negli Allegati in questione.
 
-106
-
-Modifica della COTIF. Prot.
-
-0.742.403.12
-
 Regole uniformi
 concernenti l’ammissione tecnica di materiale ferroviario
 utilizzato in traffico internazionale
@@ -5925,7 +5926,14 @@ Campo d’applicazione
 Le presenti Regole uniformi stabiliscono la procedura in base alla quale i veicoli
 ferroviari sono ammessi a circolare ed altri materiali ferroviari ad essere utilizzati in
 traffico internazionale.
+
+106
+
+Modifica della COTIF. Prot.
+
 Art. 2
+
+0.742.403.12
 
 Definizioni
 
@@ -5977,12 +5985,6 @@ i)
 «veicolo ferroviario» designa ogni veicolo atto a circolare sulle proprie ruote
 su binari con o senza trazione;
 
-107
-
-0.742.403.12
-
-Ferrovie
-
 j)
 
 «altro materiale ferroviario» indica qualsiasi materiale ferroviario destinato
@@ -6003,6 +6005,12 @@ a)
 
 prescrizioni di costruzione contenute negli Allegati alle Regole uniformi
 APTU,
+
+107
+
+0.742.403.12
+
+Ferrovie
 
 b)
 
@@ -6041,12 +6049,6 @@ Autorità competente
 secondo le leggi e le prescrizioni in vigore in ciascuno Stato parte.
 § 2 Le autorità di cui al paragrafo 1 possono trasferire ad organismi riconosciuti
 idonei la competenza di concedere l’ammissione tecnica, a condizione che ne esercitino la sorveglianza. Non è consentito il trasferimento della competenza di concedere l’ammissione tecnica ad un’impresa di trasporto ferroviario escludendo altre
-108
-
-Modifica della COTIF. Prot.
-
-0.742.403.12
-
 imprese da tale competenza. Inoltre, è escluso il trasferimento ad un gestore di
 infrastruttura che partecipi direttamente o indirettamente alla costruzione del materiale ferroviario.
 Art. 6
@@ -6059,7 +6061,14 @@ nonché i certificati corrispondenti sono riconosciuti dalle autorità, dalle im
 trasporto ferroviario e dai gestori d’infrastruttura negli altri Stati parti, senza che
 occorra un altro esame ed una nuova ammissione tecnica in vista della circolazione e
 dell’utilizzazione sul territorio di questi altri Stati.
+
+108
+
+Modifica della COTIF. Prot.
+
 Art. 7
+
+0.742.403.12
 
 Prescrizioni di costruzione applicabili ai veicoli
 
@@ -6098,12 +6107,7 @@ affinché quest’ultima verifichi se le condizioni per l’applicazione del par
 sono soddisfatte. La Commissione decide entro tre mesi a decorrere dal momento in
 cui il Segretario generale ha ricevuto la domanda di convocazione.
 
-109
-
-0.742.403.12
 Art. 8
-
-Ferrovie
 
 Prescrizioni di costruzione applicabili ad altri materiali
 
@@ -6112,8 +6116,19 @@ ferroviari devono essere conformi alle prescrizioni di costruzione contenute neg
 Allegati alle Regole uniformi APTU.
 § 2 L’articolo 7 paragrafi da 2 a 4 si applica per analogia.
 § 3 Gli obblighi degli Stati parti risultanti per gli stessi dall’Accordo europeo sulle
-grandi linee ferroviarie internazionali (AGC) del 31 maggio 19859 e dall’Accordo
-europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)10 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
+grandi linee ferroviarie internazionali (AGC) del 31 maggio 198510 e dall’Accordo
+
+10
+
+Non pubblicato nella RU.
+
+109
+
+0.742.403.12
+
+Ferrovie
+
+europeo sulle grandi linee di trasporto internazionale combinato ed impianti connessi (AGTC)11 del 1° febbraio 1991 di cui sono altresì parti rimangono applicabili.
 Art. 9
 
 Prescrizioni di esercizio
@@ -6154,18 +6169,6 @@ procedura semplificata di ammissione tecnica (art. 4 par. 1 lett. b)), deve alle
 alla sua domanda il certificato di ammissione del tipo di costruzione stabilito in
 conformità all’articolo 11 paragrafo 2 e provare, in modo appropriato, che i veicoli
 per i quali chiede l’ammissione all’esercizio corrispondono a questo tipo di costruzione.
-9
-10
-
-110
-
-Non pubblicato nella RU.
-RS 0.740.81
-
-Modifica della COTIF. Prot.
-
-0.742.403.12
-
 § 4 L’ammissione tecnica deve essere concessa indipendentemente dalla qualifica
 del richiedente.
 § 5 L’ammissione tecnica è concessa per una durata in linea di massima illimitata;
@@ -6173,6 +6176,16 @@ essa può essere generale o ristretta.
 § 6 L’ammissione del tipo di costruzione può essere ritirata quando la sicurezza, la
 sanità pubblica o il rispetto dell’ambiente non sono più garantiti per via della circolazione di veicoli ferroviari che sono stati o che devono essere costruiti secondo il
 tipo di costruzione in questione.
+11
+
+110
+
+RS 0.740.81
+
+Modifica della COTIF. Prot.
+
+0.742.403.12
+
 § 7 L’ammissione all’esercizio può essere ritirata:
 a)
 
@@ -6219,12 +6232,6 @@ Certificati
 § 1 L’ammissione del tipo di costruzione e l’ammissione all’esercizio sono accertati
 mediante documenti distinti denominati: «Certificato di ammissione del tipo di
 costruzione» e «Certificato di ammissione all’esercizio».
-111
-
-0.742.403.12
-
-Ferrovie
-
 § 2 Il certificato di ammissione del tipo di costruzione deve specificare:
 a)
 
@@ -6241,6 +6248,12 @@ di un veicolo ferroviario ed i veicoli ferroviari che corrispondono a questo
 tipo di costruzione.
 
 § 3 Il certificato di ammissione all’esercizio deve specificare:
+111
+
+0.742.403.12
+
+Ferrovie
+
 a)
 
 il detentore del veicolo ferroviario;
@@ -6287,12 +6300,6 @@ tecnici stabilisce quali sono i dati necessari. Solo questi dati sono registrati
 banca dati. In tutti i casi il collocamento fuori servizio, le immobilizzazioni ufficiali,
 il ritiro delle ammissioni all’esercizio e le modifiche di un veicolo in deroga al tipo
 di costruzione ammesso, devono essere comunicati all’Organizzazione.
-112
-
-Modifica della COTIF. Prot.
-
-0.742.403.12
-
 § 3 I dati registrati nella banca dati non sono considerati come prova inconfutabile
 dell’ammissione tecnica di un veicolo ferroviario.
 § 4 I dati registrati possono essere consultati da:
@@ -6309,6 +6316,12 @@ c)
 
 i gestori di infrastruttura che hanno la loro sede in uno Stato parte sulla cui
 infrastruttura si effettua un traffico internazionale;
+
+112
+
+Modifica della COTIF. Prot.
+
+0.742.403.12
 
 d)
 
@@ -6350,12 +6363,7 @@ devono essere sottoposti alle revisioni ed alle operazioni di manutenzione presc
 negli Allegati alle Regole uniformi APTU, secondo le particolari condizioni per
 un’ammissione in applicazione dell’articolo 7 paragrafo 2 o 3, o secondo le prescrizioni in materia di costruzione e di equipaggiamenti contenute nell’Allegato al RID.
 
-113
-
-0.742.403.12
 Art. 16
-
-Ferrovie
 
 Incidenti ed avarie gravi
 
@@ -6366,7 +6374,12 @@ a)
 ad adottare immediatamente tutte le misure necessarie per garantire la sicurezza del traffico ferroviario, il rispetto dell’ambiente e della sanità pubblica,
 e
 
+113
+
+0.742.403.12
 b)
+
+Ferrovie
 
 a determinare le cause dell’incidente o della grave avaria.
 
@@ -6403,21 +6416,28 @@ giuridiche risultanti dall’inosservanza delle presenti Regole uniformi e delle
 sono disciplinate, per quanto riguarda l’infrastruttura, dal diritto nazionale dello
 Stato parte in cui il gestore dell’infrastruttura ha la sede, comprese le regole relative
 ai conflitti di leggi.
-114
-
-Modifica della COTIF. Prot.
-
 Art. 19
-
-0.742.403.12
 
 Controversie
 
 Due o più Stati parti che hanno una controversia relativa all’ammissione tecnica di
 veicoli e di altri materiali ferroviari destinati ad essere utilizzati in traffico internazionale possono deferirla alla Commissione di esperti tecnici, se non sono riusciti
 a risolverla mediante una negoziazione diretta. Tali controversie possono altresì
+
+114
+
+Modifica della COTIF. Prot.
+
+0.742.403.12
+
 essere sottoposte, in conformità alla procedura di cui al Titolo V della Convenzione,
 al tribunale arbitrale.
+
+Campo d'applicazione il 1° gennaio 200912
+12
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 115
 
@@ -6425,7 +6445,6 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d'applicazione il 1° gennaio 200911
 Stati partecipanti
 
 Ratifica
@@ -6503,12 +6522,6 @@ Turchia
 31 agosto
 3 aprile
 
-11
-
-116
-
-Entrata in vigore
-
 2000 A
 2003
 2004
@@ -6581,9 +6594,6 @@ Entrata in vigore
 1° luglio
 1° luglio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
 2006
 2006
 2006
@@ -6620,26 +6630,11 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 
-0.742.403.12
-
-Modifica della COTIF. Prot.
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
 Ucraina*
 Ungheria*
 
 26 ottobre
 15 aprile
-
-*
-
-a
-
-Entrata in vigore
 
 2007 A
 2004
@@ -6650,8 +6645,28 @@ Entrata in vigore
 2007
 2006
 
+*
+
+116
+
+Entrata in vigore
+
 Riserve e dichiarazioni
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+
+0.742.403.12
+
+Modifica della COTIF. Prot.
+
+Stati partecipanti
+
+a
+
+Ratifica
+Adesione (A)
+
+Entrata in vigore
+
 Il testo, in tedescho, francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF):
 http://www.otif.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
