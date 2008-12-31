@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.421"
 title: "Verordnung über den Abzug der Kosten bei Privatliegenschaften und der Investitionen, die dem Energiesparen und dem Umweltschutz dienen, sowie der Kosten für die Restaurationsarbeiten an unbeweglichen Kulturgütern"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/20455/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4691"
 format: "pdf"
 ---
@@ -104,12 +104,7 @@ propriétaire ne sont pas déductibles).
 Art. 6
 Frais non déductibles
 Ne sont notamment pas déductibles les frais d’entretien suivants :
-a) une part des dépenses reconnues comme frais d’entretien qu’un
-contribuable engage en vue de remettre en état un immeuble
-nouvellement acquis qui avait été mal entretenu par le propriétaire
-précédent, durant la période – en général les cinq premières années –
-qui suit l’acquisition (pratique du Tribunal fédéral en matière de frais
-encourus peu après l’acquisition) ;
+a) …
 b) les contributions uniques, auxquelles est soumis le propriétaire, pour
 les routes, trottoirs, berges, canalisations et conduites, taxes de
 raccordement à une nouvelle canalisation, épuration des eaux, gaz,
@@ -124,13 +119,6 @@ propriétaire d’un objet locatif qui les prend à sa charge sans se les faire
 rembourser par les locataires ;
 e) les rétributions au concierge pour les immeubles en PPE occupés par
 leurs propriétaires.
-
-3
-
-Déduction des frais relatifs aux immeubles privés – O
-
-631.421
-
 SECTION III
 Investissements destinés à économiser l’énergie et à ménager
 l’environnement
@@ -142,7 +130,14 @@ d’énergie ou de recourir aux énergies renouvelables. Ces investissements
 concernent le remplacement d’éléments de construction ou d’installations
 vétustes et l’adjonction d’éléments de construction ou d’installations dans
 des bâtiments existants.
+3
+
+Déduction des frais relatifs aux immeubles privés – O
+
+631.421
+
 2 Sont en particulier considérés comme mesures en faveur de l’utilisation
+
 rationnelle de l’énergie et du recours aux énergies renouvelables :
 a) les mesures tendant à réduire les déperditions énergétiques de
 l’enveloppe du bâtiment, par exemple :
@@ -169,15 +164,7 @@ l’utilisation des forces hydrauliques n’entre pas dans la catégorie
 des énergies renouvelables à encourager au sens de la LICD,
 5. pose et renouvellement d’installations servant avant tout à
 l’utilisation rationnelle de l’énergie, notamment :
-4
-
-Déduction des frais relatifs aux immeubles privés – O
-
-631.421
-
-–
-
-dispositifs de réglage, vannes thermostatiques de radiateurs,
+– dispositifs de réglage, vannes thermostatiques de radiateurs,
 pompes de recirculation, ventilateurs,
 – isolation thermique des conduites, de la robinetterie ou de la
 chaudière,
@@ -187,6 +174,12 @@ consommation et l’optimisation du fonctionnement,
 d’eau chaude,
 6. assainissement de cheminée lié au renouvellement d’un générateur
 de chaleur,
+4
+
+Déduction des frais relatifs aux immeubles privés – O
+
+631.421
+
 7. mesures de récupération de la chaleur, par exemple dans des
 installations de ventilation et de climatisation ;
 c) les analyses énergétiques et les plans directeurs de l’énergie ;
@@ -214,12 +207,6 @@ La déduction forfaitaire prévue à l’article premier al. 2 est la suivante :
 a) 10 % du rendement brut des loyers ou de la valeur locative
 déterminante pour l’impôt sur le revenu, si l’âge du bâtiment à la fin de
 la période fiscale est inférieur ou égal à 10 ans ;
-5
-
-Déduction des frais relatifs aux immeubles privés – O
-
-631.421
-
 b) 20 % du rendement brut des loyers ou de la valeur locative
 déterminante pour l’impôt sur le revenu, si l’âge du bâtiment à la fin de
 la période fiscale est supérieur à 10 ans.
@@ -230,6 +217,12 @@ suivants :
 a) immeubles faisant partie de la fortune commerciale ;
 b) immeubles utilisés par des tiers principalement à des fins
 commerciales ;
+5
+
+Déduction des frais relatifs aux immeubles privés – O
+
+631.421
+
 c) immeubles non bâtis (places d’entreposage, places de parc, etc.) ;
 d) immeubles pour lesquels le contribuable touche une rente pour l’octroi
 d’un droit de superficie.
