@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "428.93"
-title: "Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Soziale Arbeit"
+title: "Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Soziale Arbeit --> 432.12.59"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/30010/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6262"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 Reglement
 vom 12. März 2007
 
-über die Verwendung des Fonds für
-anwendungsorientierte Forschung und Entwicklung der
-Fachhochschule Freiburg für Soziale Arbeit
+über die Verwendung des Fonds für anwendungsorientierte
+Forschung und Entwicklung der Fachhochschule Freiburg
+für Soziale Arbeit
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 30–32 des Gesetzes vom 9. September 2005 über
@@ -26,9 +26,9 @@ beschliesst:
 Art. 1
 Zweck
 Der Fonds für anwendungsorientierte Forschung und Entwicklung (der
-Fonds) der Fachhochschule Freiburg für Soziale Arbeit (FHF-SA) dient
-der Finanzierung der anwendungsorientierten Forschung und Entwicklung
-der Schule. Mit dem Fonds müssen insbesondere die Kosten im
+Fonds) der Fachhochschule Freiburg für Soziale Arbeit (FHF-SA) dient der
+Finanzierung der anwendungsorientierten Forschung und Entwicklung der
+Schule. Mit dem Fonds müssen insbesondere die Kosten im
 Zusammenhang mit Projekten der anwendungsorientierten Forschung und
 Entwicklung gedeckt werden können (Lancierung, Realisierung,
 Nachwuchsförderung und Überwachung sowie Verwertung und
@@ -50,21 +50,24 @@ a) sie Artikel 1 entsprechen;
 b) das vorgestellte Projekt eine erhebliche strategische Bedeutung für die
 Entwicklung, Positionierung und die Partnerschaften der FHF-SA
 bedeutet, und
+c) die Finanzierung des Projekts nicht vollständig durch einen privaten
+oder öffentlichen Partner gedeckt werden kann.
 1
 
 Fachhochschule für Soziale Arbeit, Fonds für Forschung – R
 
 428.93
 
-c) die Finanzierung des Projekts nicht vollständig durch einen privaten
-oder öffentlichen Partner gedeckt werden kann.
-2
-Anhand der Kriterien von Absatz 1 entscheidet der
-Verwaltungsausschuss in erster Instanz über die Gewährung der gesamten
-oder eines Teils der beantragten Finanzierung.
+2 Anhand der Kriterien von Absatz 1 entscheidet der Verwaltungsausschuss
+
+in erster Instanz über die Gewährung der gesamten oder eines Teils der
+beantragten Finanzierung.
 Art. 4
+
 Gesuchsunterlagen
+
 1
+
 Das Beitragsgesuch für ein Projekt muss die gesamten
 Finanzierungsmöglichkeiten durch Dritte berücksichtigen. Dem Gesuch
 sind Unterlagen mit den folgenden Angaben beizulegen:
@@ -77,8 +80,12 @@ f) Liste der am Projekt beteiligten Personen und Partner.
 2 Für Beträge unter 5000 Franken reicht ein ausführliches Gesuch mit
 Begründung.
 Art. 5
+
 Verfahren und Rechtsmittel
-1 Das vollständige Beitragsgesuch ist an die Präsidentin oder den
+
+1
+
+Das vollständige Beitragsgesuch ist an die Präsidentin oder den
 Präsidenten des Fondsverwaltungsausschusses zu richten.
 2 Die betroffenen Departemente werden zur Stellungnahme eingeladen;
 diese wird den Gesuchsunterlagen beigefügt.
@@ -94,33 +101,42 @@ Monate nach Eingang des Gesuchs mit.
 6 Gegen den Entscheid des Verwaltungsausschusses kann die für das
 Projekt verantwortliche Person innert 30 Tagen nach Erhalt beim
 Direktionsrat der FHF-SA Beschwerde einreichen.
+7 Der Direktionsrat entscheidet an seiner nächsten auf den Eingang der
+Beschwerde folgenden ordentlichen Sitzung.
 
 2
 
 Fachhochschule für Soziale Arbeit, Fonds für Forschung – R
 
+Art. 6
+
 428.93
 
-7 Der Direktionsrat entscheidet an seiner nächsten auf den Eingang der
-
-Beschwerde folgenden ordentlichen Sitzung endgültig.
-
-Art. 6
 Sitzungen und Abstimmungsverfahren
+
 1 Die Sitzungen des Verwaltungsausschusses werden von der Präsidentin
+
 oder vom Präsidenten einberufen.
-2 Die Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder
+Die Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder
 gefasst. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den
 Stichentscheid.
 3 Beschlüsse durch schriftliche Befragung können mit der einfachen
 Mehrheit der Mitglieder des Verwaltungsausschusses gefasst werden.
+2
+
 Art. 7
+
 Unterschriften
+
 Die Zahlungsanweisungen des Fonds werden von zwei dazu ermächtigten
 Mitgliedern des Verwaltungsausschusses gegengezeichnet.
 Art. 8
+
 Kontrollen
-1 Die FHF-SA unterbreitet dem Finanzinspektorat jeweils Ende des
+
+1
+
+Die FHF-SA unterbreitet dem Finanzinspektorat jeweils Ende des
 Rechnungsjahres die Fondsbuchhaltung und einen Kurzbericht über den
 Stand der Projekte.
 2 Die FHF-SA kontrolliert den Fortschritt der vom Fonds finanzierten
