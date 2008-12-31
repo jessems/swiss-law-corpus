@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Geodatenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120601/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -4681,8 +4681,9 @@ Numerisierungen
 
 BALISKBS: Kataster der belasteten
 Standorte
-Amt für Gewässerschutz und
-Abfallwirtschaft
+Amt für Wasser und Abfall [Fassung
+vom 29. 10. 2008]
+
 Belastete Standorte
 
 22
@@ -6015,7 +6016,8 @@ Konsultationsbereich Gasleitung
 GHK_DOL: Gefahrenpotential
 Dolinen 1:25 000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Doline 1:25 000
 Prozessbereichscode
 
@@ -6048,7 +6050,8 @@ x
 GHK_LAW: Gefahrenpotential
 Lawinen 1:25 000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Lawine 1:25 000
 Prozessbereichscode
 
@@ -6057,7 +6060,8 @@ Prozessbereichscode
 GHK_MURG: Gefahrenpotential
 Murgänge 1:25'000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Murgang 1:25'000
 Prozessbereichscode
 
@@ -6065,9 +6069,9 @@ Prozessbereichscode
 
 GHK_RUT: Gefahrenpotential
 Rutschungen 1:25'000
-
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Rutschung kartiert
 1:25'000
 Prozessbereichscode
@@ -6138,7 +6142,8 @@ Prozessbereichscode
 GHK_STEI: Gefahrenpotential
 Steinschlag 1:25'000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Steinschlag
 1:25'000
 Prozessbereichscode
@@ -6148,7 +6153,8 @@ Prozessbereichscode
 GHK_SYN: Synoptische
 Gefahrenhinweiskarte 1:25'000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Synoptische Gefahrenhinweiskarte
 1:25'000
 Prozessbereichscode
@@ -6158,7 +6164,8 @@ Prozessbereichscode
 GHK_UEB: Gefahrenpotential
 Übersarung 1:25'000
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Gefahrenpotential Übersarung
 1:25'000
 Prozessbereichscode
@@ -6232,317 +6239,297 @@ x
 
 x
 
+Prozessgruppe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe
+
+x
+
+x
+
+x
+
+x
+
+Prozessgruppe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe
+
+x
+
+x
+
+x
+
+x
+
+Gefahrenstufe, französisch
+
+x
+
+x
+
+x
+
+x
+
+Prozess
+
+x
+
+x
+
+x
+
+x
+
+Prozess, französisch
+
+x
+
+x
+
+x
+
+x
+
+X-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Y-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Eintretenswahrscheinlichkeitsmatrix
+
+x
+
+x
+
+x
+
+x
+
+Prozess
+
+x
+
+x
+
+x
+
+x
+
+Prozess, französisch
+
+x
+
+x
+
+x
+
+x
+
+X-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Y-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Eintretenswahrscheinlichkeitsmatrix
+
+x
+
+x
+
+x
+
+x
+
+Prozess
+
+x
+
+x
+
+x
+
+x
+
+Prozess, französisch
+
+x
+
+x
+
+x
+
+x
+
+X-Koordinate
+
+x
+
+x
+
+x
+
+x
+
 Gefahrengebiete: Sturzgefahren
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
 
 Gefahrengebiete: Wassergefahren
 
@@ -6559,7 +6546,25 @@ Gefahrenindex: Sturzgefahren
 
 Gefahrenindex: Wassergefahren
 
-Gefahrenindex: Rutschgefahren
+Y-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Eintretenswahrscheinlichkeitsmatrix
+
+x
+
+x
+
+x
+
+x
 
 Prozess
 
@@ -6854,6 +6859,21 @@ x
 
 x
 
+Gefahrenindex: Rutschgefahren
+
+Gefahrenindex: Absenkung / Einsturz /
+Dolinen
+
+39
+
+GN5: Gewässernetz 1:5'000
+Tiefbauamt
+Gewässernetz (Abschnitte)
+
+Gewässernetz (Route)
+
+40
+
 Routennummer GN5 der
 Gewässerstrecken Kanton Bern
 
@@ -6884,19 +6904,6 @@ x
 x
 
 x
-
-Gefahrenindex: Absenkung / Einsturz /
-Dolinen
-
-39
-
-GN5: Gewässernetz 1:5'000
-Tiefbauamt
-Gewässernetz (Abschnitte)
-
-Gewässernetz (Route)
-
-40
 
 Lokalname
 
@@ -7129,6 +7136,28 @@ x
 
 x
 
+GRENZ5: Politische Grenzen 1:5'000
+Amt für Geoinformation
+Kantonsgrenzen
+
+Amtsbezirksgrenzen
+
+Seegrenzen
+
+Gemeindegrenzen
+
+41
+
+GSK25: Digitale
+Gewässerschutzkarte
+Amt für Wasser und Abfall [Fassung
+vom 29. 10. 2008]
+
+Zuströmbereiche
+
+Fassungen und Schüttungen bzw.
+Konzessionsentnahmemengen
+
 Interne Nummerierung WEA
 
 x
@@ -7160,26 +7189,6 @@ x
 x
 
 x
-
-GRENZ5: Politische Grenzen 1:5'000
-Amt für Geoinformation
-Kantonsgrenzen
-
-Amtsbezirksgrenzen
-
-Seegrenzen
-
-Gemeindegrenzen
-
-41
-
-GSK25: Digitale
-Gewässerschutzkarte
-Wasserwirtschaftsamt
-Zuströmbereiche
-
-Fassungen und Schüttungen bzw.
-Konzessionsentnahmemengen
 
 Quellschüttung in Liter pro Minute
 
@@ -7407,6 +7416,22 @@ x
 
 x
 
+Fassungen länger 40 m
+
+Überlagerte Schutzzonen
+Nummer der Schutzzone
+Fluss- und Seeflächen
+Typ der Gewässerfläche
+Gewässerschutzbereiche Schutzzonen
+und Areale
+
+42
+
+GW25: Digitale Grundwasserkarte
+Amt für Wasser und Abfall [Fassung
+vom 29. 10. 2008]
+
+Grundwassermessstellen (Punkte)
 Stationsnummer
 
 x
@@ -7446,21 +7471,6 @@ x
 x
 
 x
-
-Fassungen länger 40 m
-
-Überlagerte Schutzzonen
-Nummer der Schutzzone
-Fluss- und Seeflächen
-Typ der Gewässerfläche
-Gewässerschutzbereiche Schutzzonen
-und Areale
-
-42
-
-GW25: Digitale Grundwasserkarte
-Wasserwirtschaftsamt
-Grundwassermessstellen (Punkte)
 
 Y-Koordinate
 
@@ -7749,7 +7759,19 @@ x
 
 x
 
+Oberflächengewässer (Flächen)
+Typ der Gewässerfläche
+Grundwasserfliessrichtungen (Linien)
+
+Grundwasserspiegel-Isohypsen
+(Linien)
+
 x
+
+Grundwasservorkommen in
+Lockergesteinen
+
+43
 
 Fläche des Teilgebietes
 
@@ -7790,18 +7812,6 @@ x
 x
 
 x
-
-Oberflächengewässer (Flächen)
-Typ der Gewässerfläche
-Grundwasserfliessrichtungen (Linien)
-
-Grundwasserspiegel-Isohypsen
-(Linien)
-
-Grundwasservorkommen in
-Lockergesteinen
-
-43
 
 Beschreibung Gebietstyp
 
@@ -8063,6 +8073,23 @@ x
 
 x
 
+HISTGP: Historische Grenzpunkte
+Amt für Geoinformation
+Kantonsgrenzstein
+
+Historische Grenzsteine
+
+44
+
+HM_VEG: Vegetation der
+Hochmoore
+Naturschutzinspektorat
+Vegetation (Flächen)
+
+Erhebungsperimeter
+
+45
+
 Objektnummer Hochmoorinventar
 (numerisch)
 
@@ -8104,30 +8131,6 @@ x
 x
 
 x
-
-HISTGP: Historische Grenzpunkte
-Amt für Geoinformation
-Kantonsgrenzstein
-
-Historische Grenzsteine
-
-44
-
-HM_VEG: Vegetation der
-Hochmoore
-Naturschutzinspektorat
-Vegetation (Flächen)
-
-Erhebungsperimeter
-
-45
-
-IVS: Inventar historischer
-Verkehrswege der Schweiz
-Tiefbauamt
-Inventarkarte IVS
-
-46
 
 IVS Nummer
 
@@ -8320,23 +8323,12 @@ x
 
 x
 
-Bemerkungen
+IVS: Inventar historischer
+Verkehrswege der Schweiz
+Tiefbauamt
+Inventarkarte IVS
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+46
 
 KLEK: Kantonales
 Landschaftsentwicklungskonzept
@@ -8355,21 +8347,24 @@ KLEK Aufwertungsgebiete
 KLEK Verbreitungshindernisse für
 Wildtiere
 
+Bemerkungen
 47
 
-KM_NETZ: Kilometernetz
-Amt für Geoinformation
-Kilometernetz
-Masche
+x
 
-48
+x
 
-KRPS: Kantonaler Richtplan,
-Elemente Siedlung
-Amt für Gemeinden und Raumordnung
-Agglomerationsprogramme "Verkehr
-und Siedlung"
-Objektnummer
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 
 x
 
@@ -8576,6 +8571,36 @@ x
 
 x
 
+KM_NETZ: Kilometernetz
+Amt für Geoinformation
+Kilometernetz
+Masche
+
+48
+
+KRPS: Kantonaler Richtplan,
+Elemente Siedlung
+Amt für Gemeinden und Raumordnung
+Agglomerationsprogramme "Verkehr
+und Siedlung"
+Objektnummer
+
+Temporärsiedlungen in den Alpen
+Objektnummer
+Zentrenstruktur nach kantonalem
+Richtplan
+
+49
+
+KRPVE: Kantonaler Richtplan,
+Elemente Ver- und Entsorgung
+Amt für Gemeinden und Raumordnung
+Abbaustandorte
+
+Abfallentsorgungsanlagen
+
+Energieerzeugungsanlagen
+
 Objektnummer
 
 x
@@ -8635,26 +8660,6 @@ x
 x
 
 x
-
-Temporärsiedlungen in den Alpen
-Objektnummer
-Zentrenstruktur nach kantonalem
-Richtplan
-
-49
-
-KRPVE: Kantonaler Richtplan,
-Elemente Ver- und Entsorgung
-Amt für Gemeinden und Raumordnung
-Abbaustandorte
-
-Abfallentsorgungsanlagen
-
-Energieerzeugungsanlagen
-
-Grundwasserfassungen
-
-50
 
 Objektnummer
 
@@ -8896,6 +8901,24 @@ x
 
 x
 
+Grundwasserfassungen
+
+50
+
+KRPVRK: Kantonaler Richtplan,
+Elemente Verkehr
+Amt für Gemeinden und Raumordnung
+Prioritäre Ausbauten im öffentlichen
+Verkehr (Punkte)
+
+Prioritäre Ausbauten im öffentlichen
+Verkehr (Linien)
+
+Fertigstellung des
+Nationalstrassennetzes
+
+Aufwertung der Strassenklassen
+
 Abschnitt von ... bis …
 
 x
@@ -8936,32 +8959,15 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-KRPVRK: Kantonaler Richtplan,
-Elemente Verkehr
-Amt für Gemeinden und Raumordnung
-Prioritäre Ausbauten im öffentlichen
-Verkehr (Punkte)
-
-Prioritäre Ausbauten im öffentlichen
-Verkehr (Linien)
-
-Fertigstellung des
-Nationalstrassennetzes
-
-Aufwertung der Strassenklassen
-
-Fahrleistungsmodell
 Objektnummer
 
-51
+x
+
+x
+
+x
+
+x
 
 Standortgemeinde
 
@@ -9182,29 +9188,14 @@ x
 
 x
 
-x
+Fahrleistungsmodell
 
-Landrichtwert
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+51
 
 LAW_KAT: Lawinenkataster
 Amt für Wald, Abteilung Naturgefahren
-/ Tiefbauamt / Wasserwirtschaftsamt
+/ Tiefbauamt / Amt für Wasser und
+Abfall [Fassung vom 29. 10. 2008]
 Lawinenkataster
 
 52
@@ -9215,15 +9206,28 @@ Bewertung der Grundstücke und
 Wasserkräfte
 Landrichtwerte (Flächen)
 
+x
+
+Landrichtwert
 53
 
-LWEK74: Landwirtschaftliche
-Eignungskarte
-Amt für Landwirtschaft und Natur
-Landwirtschaftliche Eignungskarte
+x
+
+x
+
+x
+
+x
+
 Eignungsklasse
 
-54
+x
+
+x
+
+x
+
+x
 
 Eignungsnummer
 
@@ -9408,6 +9412,36 @@ x
 
 x
 
+LWEK74: Landwirtschaftliche
+Eignungskarte
+Amt für Landwirtschaft und Natur
+Landwirtschaftliche Eignungskarte
+
+54
+
+MOORDTKT: Bundesinventar der
+Moorlandschaften
+(Detailabgrenzung Kanton)
+Bundesamt für Umwelt (BAFU) / Amt
+für Gemeinden und Raumordnung
+Moorlandschaften (Detail Kanton)
+
+55
+
+MWK: Mietwertkategorien
+Steuerverwaltung, Abteilung Amtliche
+Bewertung der Grundstücke und
+Wasserkräfte
+Mietwertkategorien (Flächen)
+
+56
+
+NSG: Naturschutzgebiete
+Naturschutzinspektorat
+Perimeter der Naturschutzgebiete
+
+57
+
 Anzahl Vorranggebiete
 
 x
@@ -9457,29 +9491,6 @@ x
 x
 
 x
-
-MOORDTKT: Bundesinventar der
-Moorlandschaften
-(Detailabgrenzung Kanton)
-Bundesamt für Umwelt (BAFU) / Amt
-für Gemeinden und Raumordnung
-Moorlandschaften (Detail Kanton)
-
-55
-
-MWK: Mietwertkategorien
-Steuerverwaltung, Abteilung Amtliche
-Bewertung der Grundstücke und
-Wasserkräfte
-Mietwertkategorien (Flächen)
-
-56
-
-NSG: Naturschutzgebiete
-Naturschutzinspektorat
-Perimeter der Naturschutzgebiete
-
-57
 
 Schutzziele
 
@@ -9688,6 +9699,23 @@ x
 
 x
 
+O_BIEL: Orthofoto-Mosaik der
+Region Biel
+Amt für Geoinformation
+
+58
+
+O_STIM: Orthofoto-Mosaik der
+Region St-Imier
+Amt für Geoinformation
+
+59
+
+OEKOMORF: Ökomorphologie der
+Fliessgewässer
+Gewässer- und Bodenschutzlabor
+Abstürze
+
 Details zum Absturz
 
 x
@@ -9737,25 +9765,6 @@ x
 x
 
 x
-
-O_BIEL: Orthofoto-Mosaik der
-Region Biel
-Amt für Geoinformation
-
-58
-
-O_STIM: Orthofoto-Mosaik der
-Region St-Imier
-Amt für Geoinformation
-
-59
-
-OEKOMORF: Ökomorphologie der
-Fliessgewässer
-Gewässer- und Bodenschutzlabor
-Abstürze
-
-Bauwerke
 
 Bauwerknummer
 
@@ -10045,7 +10054,13 @@ x
 
 x
 
+Bauwerke
+
+Ökomorphologie der Fliessgewässer
+
 x
+
+60
 
 Bewuchs Uferbereich links
 
@@ -10096,10 +10111,6 @@ x
 x
 
 x
-
-Ökomorphologie der Fliessgewässer
-
-60
 
 Natürlichkeitsgrad
 
@@ -10363,56 +10374,6 @@ x
 
 x
 
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
 OEV: Linien, Haltestellen und
 Einzugsgebiete des öffentlichen
 Verkehrs
@@ -10425,26 +10386,6 @@ Bushaltestellen
 
 Seilbahnhaltestellen
 
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
 Haltestellennummer
 
 x
@@ -10585,7 +10526,7 @@ x
 
 x
 
-Linienabschnitt
+Haltestellennummer
 
 x
 
@@ -10595,7 +10536,37 @@ x
 
 x
 
-Linien
+Haltestellenname
+
+x
+
+x
+
+x
+
+x
+
+Gemeindenummer
+
+x
+
+x
+
+x
+
+x
+
+X-Koordinate
+
+x
+
+x
+
+x
+
+x
+
+Y-Koordinate
 
 x
 
@@ -10764,331 +10735,322 @@ Ortsverkehrslinien
 Buslinien
 
 Seilbahnlinien
+Linienabschnitt
+
+Linien
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Linienabschnitt
+
+x
+
+x
+
+x
+
+x
+
+Linien
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Linienabschnitt
+
+x
+
+x
+
+x
+
+x
+
+Linien
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Haltestellennummer
+
+x
+
+x
+
+x
+
+x
+
+Haltestellenname
+
+x
+
+x
+
+x
+
+x
+
+Einwohner im Einzugsgebiet (VZ
+1990)
+
+x
+
+x
+
+x
+
+x
+
+Grundlage
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Haltestellennummer
+
+x
+
+x
+
+x
+
+x
+
+Haltestellenname
+
+x
+
+x
+
+x
+
+x
+
+Einwohner im Einzugsgebiet (VZ
+1990)
+
+x
+
+x
+
+x
+
+x
+
+Grundlage
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Haltestellennummer
+
+x
+
+x
+
+x
+
+x
+
+Haltestellenname
+
+x
+
+x
+
+x
+
+x
+
+Einwohner im Einzugsgebiet (VZ
+1990)
+
+x
+
+x
+
+x
+
+x
+
+Grundlage
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
+Haltestellennummer
+
+x
+
+x
+
+x
+
+x
+
+Haltestellenname
+
+x
+
+x
+
+x
+
+x
 
 Schifflinien
-Linienabschnitt
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ
-1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ
-1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ
-1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ
-1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 Bahnlinien
 
@@ -11100,8 +11062,56 @@ Ortsverkehreinzugsgebiete
 
 Schiffeinzugsgebiet
 
-Seilbahneinzugsgebiet
+Einwohner im Einzugsgebiet (VZ
+1990)
+
+x
+
+x
+
+x
+
+x
+
+Grundlage
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel (Code)
+
+x
+
+x
+
+x
+
+x
+
+Verkehrsmittel
+
+x
+
+x
+
+x
+
+x
+
 Haltestellennummer
+
+x
+
+x
+
+x
+
+x
 
 Haltestellenname
 
@@ -11298,11 +11308,30 @@ x
 
 x
 
+2
+
+2
+
+Seilbahneinzugsgebiet
+
+Trameinzugsgebiete
+
+öV-Erschliessungsgüte
+
+61
+
+ORT: Ortschaften
+Amt für Geoinformation
+Ortschaften
+
+62
+
+RISIKAT: GefahrenstoffRisikokataster
+Kantonales Laboratorium
+Anlagenstandort
+Identifikation der Anlage
+
 1
-
-2
-
-2
 
 Kantonsinterne Identifikationsnummer 1
 der Anlage/Betrieb
@@ -11341,23 +11370,6 @@ Art der Einsatzplanung
 2
 
 2
-
-Trameinzugsgebiete
-
-öV-Erschliessungsgüte
-
-61
-
-ORT: Ortschaften
-Amt für Geoinformation
-Ortschaften
-
-62
-
-RISIKAT: GefahrenstoffRisikokataster
-Kantonales Laboratorium
-Anlagenstandort
-Identifikation der Anlage
 
 Menge der maximal vorliegenden
 Sonderabfälle mit berücksichtigten
@@ -11573,11 +11585,15 @@ der Leitung
 
 Brandradius
 
+2
+
+2
+
+Gasstationen KL
+
+Gasleitung KL
+
 1
-
-2
-
-2
 
 Dreifacher Brandradius
 
@@ -11596,10 +11612,6 @@ Linien) entlang der Gasleitung
 2
 
 2
-
-Gasstationen KL
-
-Gasleitung KL
 
 Konsultationsbereich Gasleitung
 
@@ -11735,6 +11747,37 @@ x
 
 x
 
+Lawinenverbauungsprojekte
+Nummer Lawinenverbauung
+64
+
+SCHW: Schutzfunktionen der
+Wälder 1:25'000
+Amt für Wald, Abteilung Naturgefahren
+Waldflächen mit Schutzfunktion
+Rastercode
+Waldflächen mit Schutzfunktion gegen
+Lawinen
+Rastercode
+Waldflächen mit Schutzfunktion gegen
+Murgang
+Rastercode
+Waldflächen mit Schutzfunktion gegen
+Rutschung
+Rastercode
+Waldflächen mit Schutzfunktion gegen
+Steinschlag
+Rastercode
+Waldflächen mit Schutzfunktion gegen
+Übersarung
+Rastercode
+
+65
+
+SNBE: Strassennetz
+Tiefbauamt
+Nationalstrassennetz
+
 Strassentyp
 
 x
@@ -11785,40 +11828,6 @@ x
 
 x
 
-Lawinenverbauungsprojekte
-Nummer Lawinenverbauung
-64
-
-SCHW: Schutzfunktionen der
-Wälder 1:25'000
-Amt für Wald, Abteilung Naturgefahren
-Waldflächen mit Schutzfunktion
-Rastercode
-Waldflächen mit Schutzfunktion gegen
-Lawinen
-Rastercode
-Waldflächen mit Schutzfunktion gegen
-Murgang
-Rastercode
-Waldflächen mit Schutzfunktion gegen
-Rutschung
-Rastercode
-Waldflächen mit Schutzfunktion gegen
-Steinschlag
-Rastercode
-Waldflächen mit Schutzfunktion gegen
-Übersarung
-Rastercode
-
-65
-
-SNBE: Strassennetz
-Tiefbauamt
-Nationalstrassennetz
-
-Hauptstrassennetz
-
-Übrige Hauptstrassen
 Erfassungsjahr
 
 x
@@ -12017,8 +12026,36 @@ x
 
 x
 
+Hauptstrassennetz
+
+Übrige Hauptstrassen
+
+Übrige Kantonsstrassen
+
+66
+
+STREU: Streusiedlungsgebiete
+Amt für Gemeinden und Raumordnung
+Streusiedlungsgebiete
+Streusiedlungsgebiet ja/nein
+
+67
+
+TAKA: Tankkataster 1:5'000
+Amt für Wasser und Abfall [Fassung
+vom 29. 10. 2008]
+
+Tankkataster
+
+68
+
+TRO_STA: Trockenstandorte
+Naturschutzinspektorat
+Trockenstandorte
+
 Objektnummer alphanumerisch,
 Aussparung ist leer
+69
 
 x
 
@@ -12059,39 +12096,6 @@ x
 
 x
 
-Übrige Kantonsstrassen
-
-66
-
-STREU: Streusiedlungsgebiete
-Amt für Gemeinden und Raumordnung
-Streusiedlungsgebiete
-Streusiedlungsgebiet ja/nein
-
-67
-
-TAKA: Tankkataster 1:5'000
-Amt für Gewässerschutz und
-Abfallwirtschaft
-Tankkataster
-
-68
-
-TRO_STA: Trockenstandorte
-Naturschutzinspektorat
-Trockenstandorte
-
-69
-
-UP5: Digitaler Übersichtsplan
-Amt für Geoinformation
-
-70
-
-UZP: Übersichtszonenplan 1:25'000
-Amt für Gemeinden und Raumordnung
-Perimeter der Überbauungsordnungen
-und der Zonen mit Planungspflicht
 Zonenabkürzung Deutsch
 
 x
@@ -12342,6 +12346,25 @@ x
 
 x
 
+UP5: Digitaler Übersichtsplan
+Amt für Geoinformation
+
+70
+
+UZP: Übersichtszonenplan 1:25'000
+Amt für Gemeinden und Raumordnung
+Perimeter der Überbauungsordnungen
+und der Zonen mit Planungspflicht
+
+Perimeter der Uferschutzplanungen
+nach See- und Flussufergesetz
+
+Bauzonen (23 Kategorien)
+
+Landschaftsschutzgebiete
+
+71
+
 Plannummer
 
 x
@@ -12372,29 +12395,15 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-Perimeter der Uferschutzplanungen
-nach See- und Flussufergesetz
-
-Bauzonen (23 Kategorien)
-
-Landschaftsschutzgebiete
-
-71
-
-VELO: Regionale Velowanderrouten
-Tiefbauamt, Fuss- und Veloverkehr
-Regionale Velowanderrouten
 Routennummer
 
-72
+x
+
+x
+
+x
+
+x
 
 Routenname
 
@@ -12551,6 +12560,12 @@ x
 
 x
 
+VELO: Regionale Velowanderrouten
+Tiefbauamt, Fuss- und Veloverkehr
+Regionale Velowanderrouten
+
+72
+
 WANDERN: Kantonaler Inventar-/
 Richtplan des Wanderroutennetzes
 Tiefbauamt und Bundesamt für
@@ -12576,9 +12591,13 @@ S = Sperrrecht gemäss Art. 8
 1 = freigegeben für BVE: alle Ämter; GEF: RA, KAPA, KAZA, KL; JGK: AGR,
 Regierungsstatthalterämter; POM: alle Ämter; STA: AI; VOL: alle Ämter ohne RAV
 2 = freigegeben für Gebäudeversicherung des Kantons Bern (GBV) und Gemeinden
+
 Anhang I
 27.4.2005 V
 BAG 05–36, in Kraft am 1. 7. 2005
 Änderungen
 17.10.2007 V
 BAG 07–105, in Kraft am 1. 1. 2008
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009

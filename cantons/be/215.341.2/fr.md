@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Geodatenverordnung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120601/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -4803,9 +4803,10 @@ x
 
 BALISKBS: Cadastre
 des sites pollués
-Office de la protection
-des eaux et de la gestion
-des déchets
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Sites pollués
 Numéro du site
 
@@ -6220,8 +6221,9 @@ potentiels des dolines
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
 
 1
 
@@ -6276,12 +6278,13 @@ avalanches 1:25 000
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Dangers potentiels des
 avalanches 1:25 000
 Code de la procédure
-
 33
 
 GHK_MURG: Dangers
@@ -6290,13 +6293,14 @@ torrentielles 1:25 000
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Dangers potentiels des
 laves torrentielles 1:25
 000
 Code de la procédure
-
 34
 
 GHK_RUT: Dangers
@@ -6306,8 +6310,10 @@ glissements de terrain
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Dangers potentiels des
 glissements de terrain
 (cartographie) 1:25 000
@@ -6316,17 +6322,18 @@ Dangers potentiels des
 glissements de terrain
 (modélisation) 1:25'000
 Code de la procédure
-
 35
 
 GHK_STEI: Dangers
 potentiels des chutes
 de pierres 1:25 000
+
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
 
 Dangers potentiels des
 chutes de pierres 1:25
@@ -6382,48 +6389,6 @@ x
 
 x
 
-Type de processus
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Type de processus, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
 GHK_SYN: Carte
 synoptique indicative
 des dangers naturels
@@ -6431,13 +6396,14 @@ des dangers naturels
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Carte synoptique
 indicative des dangers
 naturels 1:25 000
 Code de la procédure
-
 37
 
 GHK_UEB: Dangers
@@ -6447,13 +6413,14 @@ l'épandage alluvial 1:25
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Dangers potentiels de
 l'épandage alluvial 1:25
 000
 Code de la procédure
-
 38
 
 GK5: Cartes des
@@ -6466,206 +6433,264 @@ Périmètre du projet GK5
 Territoires dangereux:
 Danger d'avalanches
 
+Type de processus
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Type de processus, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Type de processus
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Type de processus, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Type de processus
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Type de processus, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Type de processus
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Type de processus, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Type de processus
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Type de processus, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger
+
+x
+
+x
+
+x
+
+x
+
+Degré de danger, en
+français
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Territoires dangereux:
 Danger d'éboulement
-Type de processus
 
-x
+Territoires dangereux:
+Danger d'inondations
 
-x
+Territoires dangereux:
+Danger de glissements
 
-x
+Territoires dangereux:
+Danger de dolines
+(affaissement)
 
-x
+Carte synoptique des
+dangers
 
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Type de processus, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Type de processus
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Type de processus, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Type de processus
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Type de processus, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Type de processus
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Type de processus, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger
-
-x
-
-x
-
-x
-
-x
-
-Degré de danger, en
-français
-
-x
-
-x
-
-x
-
-x
-
+Index du danger: Danger
+d'avalanches
 Processus
-
-x
-
-x
-
-x
-
-x
 
 Processus, en français
 
@@ -6705,22 +6730,6 @@ x
 x
 
 x
-
-Territoires dangereux:
-Danger d'inondations
-
-Territoires dangereux:
-Danger de glissements
-
-Territoires dangereux:
-Danger de dolines
-(affaissement)
-
-Carte synoptique des
-dangers
-
-Index du danger: Danger
-d'avalanches
 
 Index du danger: Danger
 d'éboulement
@@ -6929,6 +6938,12 @@ x
 
 x
 
+x
+
+x
+
+x
+
 GN5: Réseau
 hydrographique 1:5000
 Office des ponts et
@@ -6937,12 +6952,6 @@ Réseau hydrographique
 (tronçons)
 Type de tronçon de
 cours d'eau selon GN5
-
-x
-
-x
-
-x
 
 x
 
@@ -7167,7 +7176,12 @@ x
 
 x
 
+Réseau hydrographique
+(tracés géométriques)
+
 x
+
+40
 
 Longueur du tronçon du
 cours d'eau
@@ -7211,12 +7225,8 @@ x
 
 x
 
-Réseau hydrographique
-(tracés géométriques)
-
 Type de représentation
 de l'axe du cours d'eau
-40
 
 x
 
@@ -7399,6 +7409,12 @@ x
 
 x
 
+x
+
+x
+
+x
+
 Limites des communes
 
 41
@@ -7406,17 +7422,13 @@ Limites des communes
 GSK25: Carte
 numérique de la
 protection des eaux
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Aire d'alimentation
 Type de l'aire
 d'alimentation
-
-x
-
-x
-
-x
 
 x
 
@@ -7431,20 +7443,16 @@ x
 
 x
 
-x
-
-x
-
-x
-
-x
-
-Captages et débits des
-sources ou quantités
-d'eau octroyées par les
-concessions
 Numérotation interne
 OEH
+
+x
+
+x
+
+x
+
+x
 
 Numéro de classement
 (numéro de référence
@@ -7629,6 +7637,14 @@ x
 
 x
 
+Captages et débits des
+sources ou quantités
+d'eau octroyées par les
+concessions
+
+Captages de plus de 40
+m de longueur
+
 Indication du débit
 
 x
@@ -7657,19 +7673,6 @@ x
 x
 
 x
-
-Captages de plus de 40
-m de longueur
-
-Zone de protection
-chevauchante
-Numéro de la zone de
-protection
-
-Surface de cours d'eau
-ou lac
-Type de cours d'eau ou
-de lac
 
 x
 
@@ -7830,6 +7833,39 @@ x
 
 x
 
+Zone de protection
+chevauchante
+Numéro de la zone de
+protection
+Surface de cours d'eau
+ou lac
+Type de cours d'eau ou
+de lac
+Secteurs, zones et
+périmètres de protection
+des eaux
+
+42
+
+GW25: Carte
+numérique des
+gisements d'eau
+souterraine
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
+Stations limnimétriques
+(objets ponctuels)
+
+Lacs et cours d'eau
+(objets surfaciques)
+Type de cours d'eau ou
+de lac
+
+Directions d'écoulement
+des nappes (objets
+linéaires)
 Numéro d'identification x
 du bassin versant d'eaux
 souterraines
@@ -7861,29 +7897,6 @@ x
 x
 
 x
-
-Secteurs, zones et
-périmètres de protection
-des eaux
-
-42
-
-GW25: Carte
-numérique des
-gisements d'eau
-souterraine
-Office de l’économie
-hydraulique
-Stations limnimétriques
-(objets ponctuels)
-
-Lacs et cours d'eau
-(objets surfaciques)
-Type de cours d'eau ou
-de lac
-Directions d'écoulement
-des nappes (objets
-linéaires)
 
 Longueur de la flèche
 
@@ -8096,8 +8109,20 @@ x
 
 x
 
+Lignes isohypses des
+surfaces des nappes
+(objets linéaires)
+Longueur de la ligne
+isohypse
+
+Gisements d'eau
+souterraine en roches
+meubles
+
 Codage (numérique) du
 type de zone
+
+43
 
 x
 
@@ -8135,18 +8160,6 @@ x
 x
 
 x
-
-Lignes isohypses des
-surfaces des nappes
-(objets linéaires)
-Longueur de la ligne
-isohypse
-
-Gisements d'eau
-souterraine en roches
-meubles
-
-43
 
 HISTGP: Signes de
 démarcation
@@ -8354,6 +8367,16 @@ x
 
 x
 
+Bornes historiques
+
+44
+
+HM_VEG: Végétation
+des hauts-marais
+Inspection de la
+protection de la nature
+Végétation (surfaces)
+
 Perturbations et
 conséquences 1
 
@@ -8397,20 +8420,6 @@ x
 x
 
 x
-
-Bornes historiques
-
-44
-
-HM_VEG: Végétation
-des hauts-marais
-Inspection de la
-protection de la nature
-Végétation (surfaces)
-
-Périmètre du relevé
-
-45
 
 Numéro de l'objet dans
 l'inventaire des hautmarais
@@ -8538,6 +8547,37 @@ x
 
 x
 
+Périmètre du relevé
+
+45
+
+IVS: Inventaire des
+voies de
+communication
+historiques de la
+Suisse
+Office des ponts et
+chaussées, service du
+trafic pédestre et cycliste
+Carte d'inventaire IVS
+
+46
+
+KLEK: Projet cantonal
+d'aménagement du
+paysage (PCAP)
+Office des affaires
+communales et de
+l'organisation du territoire
+PCAP axes de liaison
+
+PCAP statut des pôles
+cantonaux de
+valorisation
+
+PCAP corridors
+migratoires d’importance
+suprarégionale
 Numéro d’objet
 
 x
@@ -8577,37 +8617,6 @@ x
 x
 
 x
-
-IVS: Inventaire des
-voies de
-communication
-historiques de la
-Suisse
-Office des ponts et
-chaussées, service du
-trafic pédestre et cycliste
-Carte d'inventaire IVS
-
-46
-
-KLEK: Projet cantonal
-d'aménagement du
-paysage (PCAP)
-Office des affaires
-communales et de
-l'organisation du territoire
-PCAP axes de liaison
-
-PCAP statut des pôles
-cantonaux de
-valorisation
-
-PCAP corridors
-migratoires d’importance
-suprarégionale
-
-PCAP périmètre de
-mesures pour la faune
 
 Nom d'objet
 
@@ -8734,6 +8743,48 @@ x
 
 x
 
+PCAP périmètre de
+mesures pour la faune
+
+PCAP secteurs de
+valorisation
+Numéro d’objet
+
+PCAP obstacles aux
+déplacements de la
+faune
+
+47
+
+KM_NETZ: Réseau
+kilométrique
+Office de l'information
+géographique
+Réseau kilométrique
+Maille
+
+48
+
+KRPS: Plan directeur
+cantonal, éléments
+d’urbanisation
+Office des affaires
+communales et de
+l'organisation du territoire
+Projet d’agglomération
+«urbanisation et
+transports"
+
+Territoires à habitat
+saisonnier désignés des
+Alpes
+Numéro d’objet
+
+Réseau de centres du
+plan directeur cantonal
+
+49
+
 Numéro d’objet
 
 x
@@ -8775,53 +8826,6 @@ x
 
 x
 
-PCAP secteurs de
-valorisation
-Numéro d’objet
-
-PCAP obstacles aux
-déplacements de la
-faune
-
-47
-
-KM_NETZ: Réseau
-kilométrique
-Office de l'information
-géographique
-Réseau kilométrique
-Maille
-
-48
-
-KRPS: Plan directeur
-cantonal, éléments
-d’urbanisation
-Office des affaires
-communales et de
-l'organisation du territoire
-Projet d’agglomération
-«urbanisation et
-transports"
-
-Territoires à habitat
-saisonnier désignés des
-Alpes
-Numéro d’objet
-Réseau de centres du
-plan directeur cantonal
-
-49
-
-KRPVE: Plan directeur
-cantonal, éléments
-d’approvisionnement
-et d’élimination des
-déchets
-Office des affaires
-communales et de
-l'organisation du territoire
-Sites d’extraction
 Numéro d’objet
 
 x
@@ -9013,15 +9017,35 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+KRPVE: Plan directeur
+cantonal, éléments
+d’approvisionnement
+et d’élimination des
+déchets
+Office des affaires
+communales et de
+l'organisation du territoire
+Sites d’extraction
+
+Installations d’élimination
+des déchets
+
+Infrastructures destinées
+à la production d’énergie
+
+Captages des eaux
+souterraines
 Numéro d’objet
 
-x
-
-x
-
-x
-
-x
+50
 
 Installation de captage
 des eaux souterraines
@@ -9084,28 +9108,6 @@ x
 
 x
 
-Installations d’élimination
-des déchets
-
-Infrastructures destinées
-à la production d’énergie
-
-Captages des eaux
-souterraines
-
-50
-
-KRPVRK: Plan
-directeur cantonal,
-éléments des
-transports
-Office des affaires
-communales et de
-l'organisation du territoire
-Extensions prioritaires
-des infrastructures des
-transports publics (objets
-ponctuels)
 Numéro d’objet
 
 x
@@ -9297,6 +9299,28 @@ x
 
 x
 
+KRPVRK: Plan
+directeur cantonal,
+éléments des
+transports
+Office des affaires
+communales et de
+l'organisation du territoire
+Extensions prioritaires
+des infrastructures des
+transports publics (objets
+ponctuels)
+
+Extensions prioritaires
+des infrastructures des
+transports publics (objets
+linéaires)
+
+Achèvement du réseau
+de routes nationales
+
+Reclassement de routes
+
 Type de reclassement
 
 x
@@ -9346,21 +9370,6 @@ x
 x
 
 x
-
-Extensions prioritaires
-des infrastructures des
-transports publics (objets
-linéaires)
-
-Achèvement du réseau
-de routes nationales
-
-Reclassement de routes
-
-Système de pondération
-du trafic
-
-51
 
 Emoluments du crédit de x
 trajets
@@ -9524,23 +9533,20 @@ x
 
 x
 
-x
+Système de pondération
+du trafic
 
-Numéro de la commune x
-
-x
-
-x
-
-x
+51
 
 LAW_KAT: Cadastre
 des avalanches
 Office des forêts, division
 dangers naturels / Office
 des ponts et chaussées /
-Office de l’économie
-hydraulique
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Cadastre des
 avalanches
 
@@ -9548,6 +9554,9 @@ avalanches
 
 LRW: Valeurs de base
 des terrains
+
+x
+
 Intendance des impôts,
 section évaluation
 officielle des immeubles
@@ -9557,6 +9566,14 @@ Valeurs de base des
 terrains (surfaces)
 
 53
+
+Numéro de la commune x
+
+x
+
+x
+
+x
 
 Numéro de
 l'arrondissement du
@@ -9676,20 +9693,6 @@ x
 
 x
 
-x
-
-Remarques concernant
-la délimitation détaillée
-du canton
-
-x
-
-x
-
-x
-
-x
-
 MOORDTKT: Inventaire
 fédéral des sites
 marécageux
@@ -9706,21 +9709,20 @@ canton)
 Numéro d’objet du site
 marécageux
 
+x
+
+Remarques concernant
+la délimitation détaillée
+du canton
 55
 
-MWK: Catégories de
-valeurs locatives
-Intendance des impôts,
-section évaluation
-officielle des immeubles
-et des forces
-hydrauliques
+x
 
-Catégories de valeurs
-locatives (objets
-surfaciques)
+x
 
-56
+x
+
+x
 
 Numéro de la commune x
 
@@ -9903,10 +9905,32 @@ x
 
 x
 
+MWK: Catégories de
+valeurs locatives
+Intendance des impôts,
+section évaluation
+officielle des immeubles
+et des forces
+hydrauliques
+Catégories de valeurs
+locatives (objets
+surfaciques)
+
+56
+
+NSG: Réserves
+naturelles
+Inspection de la
+protection de la nature
+Périmètres des réserves
+naturelles
+
 x
 
 Particularités
 zoologiques
+
+57
 
 x
 
@@ -9932,27 +9956,7 @@ x
 
 x
 
-NSG: Réserves
-naturelles
-Inspection de la
-protection de la nature
-Périmètres des réserves
-naturelles
-
-57
-
-O_BIEL: Mosaïque
-d'orthophotos de la
-région de Bienne
-Office de l'information
-géographique
-
 x
-
-Répartition des feuilles,
-1km x 1km (Bienne)
-
-58
 
 x
 
@@ -9980,6 +9984,16 @@ x
 x
 
 x
+
+O_BIEL: Mosaïque
+d'orthophotos de la
+région de Bienne
+Office de l'information
+géographique
+Répartition des feuilles,
+1km x 1km (Bienne)
+
+58
 
 O_STIM: Mosaïque
 d'orthophotos de la
@@ -10160,8 +10174,6 @@ x
 x
 
 x
-
-Ouvrages
 
 Numéro du tronçon (à
 partir de l'embouchure)
@@ -10392,6 +10404,13 @@ x
 
 x
 
+Ouvrages
+
+Écomorphologie des
+cours d'eau
+
+60
+
 Renforcement du pied de x
 la berge gauche
 
@@ -10420,11 +10439,6 @@ x
 x
 
 x
-
-Écomorphologie des
-cours d'eau
-
-60
 
 Matériau du
 x
@@ -10622,48 +10636,6 @@ x
 
 x
 
-x
-
-Coordonnées
-planimétrique Y
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 OEV: Lignes, arrêts et
 zones de desserte des
 transports publics
@@ -10671,283 +10643,283 @@ Office des transports
 publics
 Arrêts des trams
 
+x
+
+Coordonnées
+planimétrique Y
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
+
+Numéro de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Nom de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Numéro de la commune x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique X
+
+x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique Y
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
+
+Numéro de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Nom de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Numéro de la commune x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique X
+
+x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique Y
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
+
+Numéro de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Nom de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Numéro de la commune x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique X
+
+x
+
+x
+
+x
+
+x
+
+Coordonnées
+planimétrique Y
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
+
+Numéro de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Nom de l'arrêt
+
+x
+
+x
+
+x
+
+x
+
+Numéro de la commune x
+
+x
+
+x
+
+x
+
 Arrêts des transports
 locaux
-Numéro de l'arrêt
-
-Nom de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Numéro de la commune x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique X
-
-x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique Y
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
-
-Numéro de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Nom de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Numéro de la commune x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique X
-
-x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique Y
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
-
-Numéro de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Nom de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Numéro de la commune x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique X
-
-x
-
-x
-
-x
-
-x
-
-Coordonnées
-planimétrique Y
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
-
-Numéro de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Nom de l'arrêt
-
-x
-
-x
-
-x
-
-x
-
-Numéro de la commune x
-
-x
-
-x
-
-x
-
-Coordonnée
-planimétrique X
-
-x
-
-x
-
-x
-
-x
-
-Coordonnée
-planimétrique Y
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
 
 Arrêt des bus
 
@@ -10956,8 +10928,48 @@ câbles
 
 Arrêts des bateaux
 
-Arrêts des chemins de
-fer
+Coordonnée
+planimétrique X
+
+x
+
+x
+
+x
+
+x
+
+Coordonnée
+planimétrique Y
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
 
 Numéro de l'arrêt
 
@@ -11194,54 +11206,8 @@ x
 
 x
 
-Section de ligne
-
-x
-
-x
-
-x
-
-x
-
-Lignes
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-(code)
-
-x
-
-x
-
-x
-
-x
-
-Moyen de transport
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
+Arrêts des chemins de
+fer
 
 Lignes de trams
 
@@ -11254,9 +11220,56 @@ Lignes de transports à
 câbles
 
 Lignes de bateaux
-
-Lignes de chemins de fer
 Section de ligne
+
+x
+
+x
+
+x
+
+x
+
+Lignes
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+(code)
+
+x
+
+x
+
+x
+
+x
+
+Moyen de transport
+
+x
+
+x
+
+x
+
+x
+
+Section de ligne
+
+x
+
+x
+
+x
+
+x
 
 Lignes
 
@@ -11472,6 +11485,19 @@ x
 
 x
 
+Lignes de chemins de fer
+
+Zone de desserte des
+chemins de fer
+
+Zone de desserte des
+bus
+
+Zone de desserte des
+transports locaux
+
+Zone de desserte des
+bateaux
 Numéro de l'arrêt
 
 x
@@ -11509,18 +11535,6 @@ x
 x
 
 x
-
-Zone de desserte des
-chemins de fer
-
-Zone de desserte des
-bus
-
-Zone de desserte des
-transports locaux
-
-Zone de desserte des
-bateaux
 
 x
 
@@ -11712,7 +11726,25 @@ x
 
 x
 
+Zone de desserte des
+transports à câble
+
+Zone de desserte de
+tram
+
+Qualité de la desserte
+par les transports publics
+
+61
+
+ORT: Localités
+Office de l'information
+géographique
+Localité
+
 x
+
+62
 
 Combinaison de
 x
@@ -11746,24 +11778,6 @@ x
 x
 
 x
-
-Zone de desserte des
-transports à câble
-
-Zone de desserte de
-tram
-
-Qualité de la desserte
-par les transports publics
-
-61
-
-ORT: Localités
-Office de l'information
-géographique
-Localité
-
-62
 
 RISIKAT: Cadastre des
 risques chimiques
@@ -12091,6 +12105,7 @@ paravalanches 1:5000
 Office des forêts,
 Division des dangers
 naturels
+
 Périmètres de
 constructions
 paravalanches
@@ -12188,46 +12203,6 @@ x
 
 x
 
-Année du relevé
-
-x
-
-x
-
-x
-
-x
-
-Numéro de route
-
-x
-
-x
-
-x
-
-x
-
-Désignation du tronçon
-
-x
-
-x
-
-x
-
-x
-
-Genre de route
-
-x
-
-x
-
-x
-
-x
-
 Projets de constructions
 paravalanches
 Numéro de constructions x
@@ -12273,11 +12248,49 @@ Code de trame
 SNBE: Réseau routier
 Office des ponts et
 chaussées
-Réseau des routes
-nationales
 
 Réseau des routes
-principales
+nationales
+Année du relevé
+
+x
+
+x
+
+x
+
+x
+
+Numéro de route
+
+x
+
+x
+
+x
+
+x
+
+Désignation du tronçon
+
+x
+
+x
+
+x
+
+x
+
+Genre de route
+
+x
+
+x
+
+x
+
+x
+
 Année du relevé
 
 x
@@ -12466,25 +12479,8 @@ x
 
 x
 
-Code postal et lieu
-
-x
-
-x
-
-x
-
-x
-
-Année de montage
-
-x
-
-x
-
-x
-
-x
+Réseau des routes
+principales
 
 Autres routes principales
 
@@ -12506,21 +12502,33 @@ dispersé (oui/non)
 
 TAKA: Cadastre des
 citernes 1:5'000
-Office de la protection
-des eaux et de la gestion
-des déchets
+Office des eaux et des
+déchets [Teneur du 29.
+10. 2008]
+
 Cadastre des citernes
 
 68
 
-TRO_STA: Prairies
-maigres
-Inspection de la
-protection de la nature
+Code postal et lieu
 
-Prairies maigres
+x
 
-69
+x
+
+x
+
+x
+
+Année de montage
+
+x
+
+x
+
+x
+
+x
 
 Numéro de l'objet, 0 =
 espace
@@ -12590,6 +12598,14 @@ x
 x
 
 x
+
+TRO_STA: Prairies
+maigres
+Inspection de la
+protection de la nature
+Prairies maigres
+
+69
 
 UP5: Plan d’ensemble
 numérique
@@ -12676,6 +12692,11 @@ x
 
 x
 
+Périmètres des plans de
+protection au sens de la
+loi sur les rives des lacs
+et des rivières
+
 x
 
 Abréviation de la zone
@@ -12721,11 +12742,6 @@ x
 x
 
 x
-
-Périmètres des plans de
-protection au sens de la
-loi sur les rives des lacs
-et des rivières
 
 Numéro du plan
 
@@ -12917,17 +12933,6 @@ x
 
 x
 
-Classification de
-l’itinéraire
-
-x
-
-x
-
-x
-
-x
-
 Zones à bâtir (23
 catégories)
 
@@ -12944,21 +12949,17 @@ chaussées
 Itinéraires régionaux de
 randonnée cycliste
 
+Classification de
+l’itinéraire
 72
 
-WANDERN: Réseau
-des itinéraires de
-randonnée pédestre
-Office des ponts et
-chaussées et Office
-fédéral de topographie
+x
 
-Plan directeur du réseau
-des itinéraires de
-randonnée pédestre 1:25
-000
-Classification des
-segments de chemins
+x
+
+x
+
+x
 
 x
 
@@ -13088,6 +13089,18 @@ x
 
 x
 
+WANDERN: Réseau
+des itinéraires de
+randonnée pédestre
+Office des ponts et
+chaussées et Office
+fédéral de topographie
+Plan directeur du réseau
+des itinéraires de
+randonnée pédestre 1:25
+000
+Classification des
+segments de chemins
 Plan-inventaire du
 réseau des itinéraires de
 randonnée pédestre
@@ -13112,11 +13125,14 @@ x = accès libre (sans restrictions)
 S = bloqué conformément à l'article 8
 1 = accès libre pour TTE: tous les offices; SAP: OJ, OPHC, OMC, LC; JCE: OACOT, Préfectures;
 POM: tous les offices; CHA: OI; ECO: tous les offices sauf ORP
+
 2 = accès libre pour l’assurance immobilière Berne (AIB) et communes
 Appendice
 27.4.2005 O
 ROB 05–36; en vigueur dès le 1. 7. 2005
-Modification
-
+Modifications
 17.10.2007 O
 ROB 07–105; en vigueur dès le 1. 1. 2008
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
