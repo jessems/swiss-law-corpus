@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/102003/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/102020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -564,10 +564,9 @@ Besoldungs- und Weiterbildungsaufwendungen
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 151 600 Franken [Fassung vom 9. 1. 2008] .
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 177 000 Franken. Für das Fachpersonal in
 
-Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 21'600 Franken [Fassung
-vom 9. 1. 2008] gekürzt. [Fassung vom 15. 1. 2007]
+berufsbegleitender Ausbildung wird die Pauschale um 22 000 Franken gekürzt. [Fassung vom 4. 3. 2009]
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
@@ -624,16 +623,17 @@ Bedarfsbeurteilung notwendigen Angaben zu enthalten.
 3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf. Es
 
 berücksichtigt die Zahl der bearbeiteten Fälle, deren Zusammensetzung und Veränderung sowie
+
 spezifische regionale Verhältnisse.
 4 Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von 80 bis 100 Fällen pro
 
 Fachstelle und Jahr. Ist die Belastung höher, kann das SOA unter Würdigung der Gesamtsituation auf
 Antrag der Gemeinde eine Erhöhung, ist sie geringer, kann es eine Reduktion des für den Lastenausgleich
 massgeblichen Stellenplanes vornehmen.
-5 Für die Festlegung des Bedarfs an Fachpersonalstellen wird ebenfalls berücksichtigt, ob dem
+5 Für die Festlegung des Bedarfs an Fachpersonalstellen wird berücksichtigt, ob dem Fachpersonal
 
-Fachpersonal genügend Administrativpersonal zugeordnet ist. Pro Stelle Fachpersonal werden
-mindestens 30 Stellenprozente Administrativpersonal vorausgesetzt.
+genügend Administrativpersonal zugeordnet ist. Pro Stelle Fachpersonal werden mindestens 50
+Stellenprozente Administrativpersonal im Sozialdienst vorausgesetzt. [Fassung vom 4. 3. 2009]
 Art. 39
 ... [Aufgehoben am 20. 10. 2004]
 Art. 40
@@ -649,7 +649,12 @@ das Fachpersonal die erforderliche Qualifikation nicht aufweist,
 
 c
 
-die Stellen durch Drittmittel finanziert sind.
+die Stellen durch Drittmittel finanziert sind,
+
+d
+
+pro Fachpersonalstelle im Sozialdienst weniger als 50 Stellenprozente zugeordnetes
+Administrativpersonal beschäftigt wird. [Eingefügt am 4. 3. 2009]
 
 Art. 41
 Übrige Aufwendungen
@@ -688,8 +693,8 @@ für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung.
 beteiligten Gemeinden in ihrem Gesuch um Ermächtigung eine einzige Abrechnungsstelle zu bezeichnen.
 Gemeinsame Abrechnungsstelle ist in der Regel die Sitzgemeinde der Trägerschaft des
 Leistungsangebotes. Sofern die beteiligten Gemeinden einen gemeinsamen Sozialdienst führen, kann die
-Abrechnung der Trägerschaft des Sozialdienstes übertragen werden, sofern die Aufgaben der beteiligten
 
+Abrechnung der Trägerschaft des Sozialdienstes übertragen werden, sofern die Aufgaben der beteiligten
 Organe klar geregelt sind.
 Art. 43
 Rechnungsführung
@@ -812,9 +817,9 @@ BAG 08–16, in Kraft am 1. 1. 2008
 4.6.2008 V
 BAG 08–68, in Kraft am 1. 7. 2008
 Übergangsbestimmung
-Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die sich am 1. Juli 2008 seit mehr
-als sieben Jahren in der Schweiz aufhalten, von der Bemessung nach den Richtlinien gemäss Artikel 11
-Absatz 1 zur ordentlichen Bemessung nach Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
+Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die sich seit mehr als sieben Jahren
+in der Schweiz aufhalten, von der Bemessung nach den Richtlinien gemäss Artikel 11 Absatz 1 zur
+ordentlichen Bemessung nach Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
 a
 
 bis spätestens 31. Dezember 2008 für vorläufig Aufgenommene, die bis am 31. Dezember 1997
@@ -829,3 +834,6 @@ c
 
 bis spätestens 31. Dezember 2010 für vorläufig Aufgenommene, die bis am 31. Dezember 2003
 eingereist sind.
+
+4.3.2009 V
+BAG 09–31, in Kraft am 1. 1. 2009

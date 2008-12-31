@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/102003/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/102020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -563,10 +563,9 @@ Frais de traitement et de perfectionnement
 
 personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
 services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 151 600 francs [Teneur du 9. 1. 2008] . Il est
+2 Le forfait par poste de personnel spécialisé approuvé est de 177 000 francs. Il est réduit de 22 000
 
-réduit de 21 600 francs [Teneur du 9. 1. 2008] pour le personnel spécialisé suivant une formation en cours
-d’emploi. [Teneur du 21. 9. 2005]
+francs pour le personnel spécialisé suivant une formation en cours d’emploi. [Teneur du 4. 3. 2009]
 3 La SAP adapte les forfaits le 1er janvier en fonction de l’évolution des salaires du personnel cantonal
 
 arrêtée annuellement par le Conseil-exécutif. [Teneur du 21. 9. 2005]
@@ -633,10 +632,10 @@ du besoin.
 sur demande de la commune concernée et après examen de la situation globale, accorder une
 augmentation du nombre de postes. S'il est inférieur, l'OAS peut réduire le nombre de postes déterminant
 pour l'admission à la compensation des charges.
-5 La détermination de l'effectif en personnel spécialisé dépend également du pourcentage de postes de
+5 La détermination de l’effectif en personnel spécialisé dépend du pourcentage de postes de personnel
 
-personnel administratif dont il dispose. Un minimum de 30 pour cent de postes de personnel administratif
-est attribué à chaque poste de personnel spécialisé.
+administratif dont dispose le service social. Un minimum de 50 pour cent de postes de personnel
+administratif est attribué à chaque poste de personnel spécialisé. [Teneur du 4. 3. 2009]
 Art. 39
 ... [Abrogé le 20. 10. 2004]
 Art. 40
@@ -652,7 +651,12 @@ le personnel spécialisé ne satisfait pas aux qualifications requises;
 
 c
 
-les postes sont financés par des fonds de tiers.
+les postes sont financés par des fonds de tiers;
+
+d
+
+le service social dispose de moins de 50 pour cent de postes de personnel administratif par
+poste de personnel spécialisé. [Introduite le 4. 3. 2009]
 
 Art. 41
 Autres charges
@@ -683,9 +687,9 @@ Décompte avec l'Office des affaires sociales [Teneur du 20. 10. 2004]
 2 Les communes ayant un service social conjoint peuvent charger la commune-siège ou l'organe
 
 responsable du service social de procéder avec l'OAS au décompte des dépenses d'aide sociale
+
 individuelle ainsi que des frais de traitement admis à la compensation des charges et des dépenses
 découlant de la législation spéciale pour toutes les communes affiliées.
-
 3 Si les communes sont affiliées à un service social dont l'organe responsable est une association, elles
 
 assument la responsabilité solidaire pour les engagements de cette dernière envers la SAP découlant du
@@ -748,9 +752,10 @@ par l'OAS pour 2001.
 
 jeunesse qui étaient portées à la compensation des charges en vertu de l'ordonnance du 27 octobre 1999
 sur l'admission des frais de traitement à la répartition des charges [Abrogée par O du 24. 10. 2001 sur l'aide
-sociale (OASoc); RSB 860.111] continuent d'y être admises dans la même proportion pour un besoin
-équivalent jusqu'à la mise sur pied des prestations de l'aide sociale institutionnelle relevant de l'animation
 
+sociale (OASoc); RSB 860.111] continuent d'y être admises dans la même proportion pour un besoin
+
+équivalent jusqu'à la mise sur pied des prestations de l'aide sociale institutionnelle relevant de l'animation
 de jeunesse conformément aux dispositions de la LASoc.
 Art. 47
 Financement des hautes écoles spécialisées dans les domaines sanitaire et social
@@ -796,9 +801,9 @@ publiques dans les domaines de compétence de la Direction de la police et des a
 vigueur dès le 1. 1. 2004
 20.10.2004 O
 ROB 04–82; en vigueur dès le 1. 1. 2005
+
 21.9.2005 O
 ROB 05–110; en vigueur dès le 1. 1. 2006
-
 Dispositions transitoires
 1. Les services sociaux examinent le droit aux prestations des personnes qui touchaient une aide
 matérielle avant le 1er janvier 2006 et redéfinissent les prestations dues sur la base des
@@ -836,3 +841,6 @@ c
 
 au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu’au 31 décembre
 2003.
+
+4.3.2009 O
+ROB 09–31; en vigueur dès le 1. 1. 2009
