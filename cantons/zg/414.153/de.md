@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.153"
 title: "Promotionsordnung für die Wirtschaftsmittelschule Zug"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115010/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/115013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ GS 29, 97
 BGS 114.11
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.153
 4
@@ -121,7 +121,7 @@ Aufnahme in die neue Klasse.
 Im Semester, in welchem die Handelsdiplomprüfung abgelegt wird, darf
 eine Schülerin bzw. ein Schüler nicht zurückversetzt werden.
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.153
 §9
@@ -209,7 +209,7 @@ ein Wechsel in die Abteilung Handel verweigert wird.
 Fassung gemäss Änderung vom 24. Sept. 2007 (GS 29, 853); in Kraft am 1. Aug. 2008.
 
 5
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 414.153
 2
@@ -237,33 +237,26 @@ Ein schulinternes Reglement regelt weitere Einzelheiten.
 4. Abschnitt
 
 Schlussbestimmungen
-§ 16
-Rechtsmittel
-1
-Gegen einzelne Bewertungen im Semesterzeugnis kann gemäss § 84
-Bst. b des Schulgesetzes innert 20 Tagen seit der Mitteilung bei der Schulkommission Einsprache erhoben werden. Der Entscheid ist endgültig, wenn
-die angefochtene Bewertung keinen Einfluss auf die Promotion hat.
-2
-Gegen nicht endgültige Einspracheentscheide der Schulkommission
-kann gemäss § 85 Abs. 1 Bst. c des Schulgesetzes innert 20 Tagen seit der
-Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+§ 16 …1)
 § 17
 Übergangsbestimmungen
 1
 Für Schülerinnen und Schüler, die sich im Schuljahr 2006/07 in den 5.
-und 6. Klassen befinden, gilt weiterhin die Promotionsordnung für die Kantonsschule vom 1. Februar 19991).
-1)
-
-6
-
-BGS 414.13
-
-414.153
+und 6. Klassen befinden, gilt weiterhin die Promotionsordnung für die Kantonsschule vom 1. Februar 19992).
 2
 Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder
 eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden grundsätzlich die neuen Bestimmungen angewendet. Ergeben sich daraus im Einzelfall Unklarheiten, so sind diese vom zuständigen
 Rektorat zusammen mit der Direktion für Bildung und Kultur zu lösen.
 
+1)
+2)
+
+6
+
+Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1063); in Kraft am 1. Jan. 2009.
+BGS 414.13
+
+414.153
 § 18
 Änderung bisherigen Rechts
 Die Promotionsordnung für die Kantonsschule Zug vom 1. Februar 19991)
@@ -280,4 +273,4 @@ GS 26, 359 (BGS 414.13)
 Die Änderungen sind in der Promotionsordnung der Kantonsschule publiziert.
 
 7
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
