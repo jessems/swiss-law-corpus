@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "419.11"
 title: "LOI sur la Haute école pédagogique"
 lang: "fr"
-version: "2008-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2ee1b728-bdef-435d-b421-50fef2164da3/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/115cd769-1dbc-45ca-baa2-a5be186d0880/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24191"
 format: "portal-html"
 ---
@@ -484,11 +484,11 @@ décrète
 
 ###### Art. 58 Recours[^42]
 
-<sup>1</sup> Les décisions du Comité de direction peuvent faire l'objet d'un recours auprès de la Commission de recours.
+<sup>1</sup> Dans les 10 jours dès leur notification, les décisions du Comité de direction peuvent faire l'objet d'un recours auprès de la Commission de recours.
 
-<sup>2</sup> Le recours s'exerce par écrit, dans les dix jours qui suivent la communication de la décision.
+<sup>2</sup> …
 
-<sup>3</sup> Il a un effet suspensif.
+<sup>3</sup> …
 
 <sup>4</sup> Sont réservées les compétences du Tribunal de Prud'hommes de l'Administration cantonale.
 
@@ -498,7 +498,7 @@ décrète
 
 <sup>2</sup> Elle est composée de quatre à six membres et d'un président, désignés par le Conseil d'Etat.
 
-<sup>3</sup> Les dispositions de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives sont applicables par analogie à la procédure devant la Commission de recours.
+<sup>3</sup> La loi sur la procédure administrative[^44] est applicable à la procédure devant la Commission de recours.
 
 # Chapitre X Dispositions transitoires et finales
 
@@ -561,12 +561,12 @@ décrète
 [^41]: Historique: Modif. 4 du 31.03.2026 (Modification ; entrée en vigueur au 01.08.2026)
 [^42]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Introduction Art. 23, Al. 1, o; entrée en vigueur au 01.08.2026; Introduction Art. 57a; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026; Introduction Art. 59, Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
 [^43]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 4 du 31.03.2026 (Introduction Art. 23, Al. 1, o; entrée en vigueur au 01.08.2026; Introduction Art. 57a; entrée en vigueur au 01.08.2026; Introduction Art. 58, Al. 3bis,3quater,3quinquies,3ter,5; entrée en vigueur au 01.08.2026; Introduction Art. 58a; entrée en vigueur au 01.08.2026; Modification Al. 1; entrée en vigueur au 01.08.2026; Introduction Al. 2bis,2quater,2quinquies,2ter; entrée en vigueur au 01.08.2026; Abrogation Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 61b; entrée en vigueur au 01.08.2026)
-[^44]: Règlement du 04.02.2015 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.2)
-[^45]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^46]: Loi fédérale du 09.10.1992 sur le droit d’auteur et les droits voisins (RS 231.1)
-[^47]: Règlement du 26.08.2009 d'application des dispositions financières de la loi du 12 décembre 2007 sur la Haute école pédagogique (BLV 419.11.2)
-[^48]: Code des obligations du 30 mars 1911, RS 220
-[^49]: Règlement du 04.07.2018 sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein de la Haute école pédagogique (BLV 419.11.4)
-[^50]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^44]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^45]: Règlement du 04.02.2015 fixant la rémunération des assistants à l'Université de Lausanne (BLV 414.11.1.2)
+[^46]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^47]: Loi fédérale du 09.10.1992 sur le droit d’auteur et les droits voisins (RS 231.1)
+[^48]: Règlement du 26.08.2009 d'application des dispositions financières de la loi du 12 décembre 2007 sur la Haute école pédagogique (BLV 419.11.2)
+[^49]: Code des obligations du 30 mars 1911, RS 220
+[^50]: Règlement du 04.07.2018 sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein de la Haute école pédagogique (BLV 419.11.4)
 [^51]: Voir l'organigramme de l'Etat de Vaud
 [^52]: Règlement du 29.09.2010 sur les assistants à la Haute école pédagogique (BLV 419.11.3)
