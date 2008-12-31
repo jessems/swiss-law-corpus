@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/118272/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Arrêté du Grand Conseil
 fixant la circonscription des paroisses catholiques chrétiennes du
 canton de Berne
 Le Grand Conseil du canton de Berne,
-vu les articles 108 et 123, 2 e alinéa de la Constitution cantonale [RSB 101.1] et l'article 8, 1 er et 2 e alinéas
-de la loi du 6 mai 1945 sur l'organisation des cultes [RSB 410.11] ,
+vu les articles 108 et 123, 2e alinéa de la Constitution cantonale [RSB 101.1] et l'article 8, 1er et 2e alinéas
+de la loi du 6 mai 1945 sur l'organisation des cultes [RSB 410.11],
 sur proposition du Conseil-exécutif,
 arrête:
-Article premier
+Art. 1 [Teneur du 5. 8. 2008]
 L'Eglise nationale catholique chrétienne comprend, dans le canton de Berne, les paroisses de Berne,
 Bienne, St-Imier et Thoune qui couvrent les territoires suivants:
 Paroisse de Berne
@@ -28,18 +28,18 @@ Les districts de Berne, Aarwangen, Berthoud, Fraubrunnen, Laupen, Schwarzenbourg
 Trachselwald, Wangen, ainsi que les communes de Allmendingen bei Bern, Arni, Biglen, Bowil,
 Freimettigen, Grosshöchstetten, Häutligen, Konolfingen, Landiswil, Mirchel, Münsingen, Niederhünigen,
 Oberhünigen, Oberthal, Rubigen, Schlosswil, Tägertschi, Trimstein, Walkringen, Worb, Zäziwil du district
-de Konolfingen et Belp, Belpberg, Englisberg, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz,
-Kirchenthurnen, Lohnstorf, Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen,
-Rüti bei Riggisberg, Toffen et Zimmerwald du district de Seftigen.
+de Konolfingen et Belp, Belpberg, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen,
+Lohnstorf, Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen et Wald
+(BE) du district de Seftigen.
 Paroisse de Bienne
 Les districts de Bienne, Aarberg, Büren, Cerlier, La Neuveville et Nidau.
 Paroisse de St-Imier
 Les districts de Courtelary et Moutier.
 Paroisse de Thoune
-Les districts de Thoune, du Bas-Simmental, de Frutigen, Gessenay, du Haut-Simmental, d'Interlaken, de
-l'Oberhasli, ainsi que les communes de Aeschlen, Bleiken, Brenzikofen, Herbligen, Kiesen, Linden,
-Niederwichtrach, Oberdiessbach, Oberwichtrach et Oppligen du district de Konolfingen et Burgistein,
-Gurzelen, Jaberg, Kienersrüti, Kirchdorf, Noflen, Seftigen, Uttigen et Wattenwil du district de Seftigen.
+Les districts de Thoune, du Bas-Simmental, de Frutigen, de Gessenay, du Haut-Simmental, d'Interlaken,
+de l'Oberhasli, ainsi que les communes de Aeschlen, Bleiken, Brenzikofen, Herbligen, Kiesen, Linden,
+Oberdiessbach, Oppligen et Wichtrach du district de Konolfingen et Burgistein, Gurzelen, Jaberg,
+Kienersrüti, Kirchdorf, Noflen, Seftigen, Uttigen et Wattenwil du district de Seftigen.
 Art. 2
 Sont membres de l'Eglise catholique chrétienne tous les habitants des paroisses circonscrites ci-dessus
 qui remplissent les exigences statutaires ecclésiastiques de cette Eglise.
@@ -62,5 +62,9 @@ Au nom du Grand Conseil,
 le président: Emmenegger
 le vice-chancelier: Krähenbühl
 Appendice
-Modifications
-16. 1. 1996 A ROB 96-27; en vigueur dès le 1. 7. 1996
+16.1.1996 AGC
+ROB 96-27; en vigueur dès le 1. 7. 1996
+Modification
+5.8.2008 AGC
+ROB 08–105 (ch. 4); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
+Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
