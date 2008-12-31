@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081201-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° dicembre 2008)
+del 27 gennaio 2005 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -120,17 +120,11 @@ latte
 
 82,0 %
 
-2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso6:
+2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso:
 
 (cUE )
 
 (cmondo )
-
-(d )
-
-(eUE = cUE + d )
-
-(emondo = c mondo + d )
 
 Designazione
 abbreviata
@@ -141,8 +135,26 @@ prezzo tra la
 prezzo tra la
 Svizzera e l’UE Svizzera e gli
 altri Paesi
-(fr./100 kg)7
+(fr./100 kg)6
 (fr./100 kg)
+
+MMP
+VMP
+BUT
+
+167.05
+195.95
+543.20
+
+260.60
+361.25
+701.70
+
+(d )
+
+(eUE = cUE + d )
+
+(emondo = c mondo + d )
 
 Aiuto interno
 (fr./100 kg)
@@ -157,47 +169,32 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-MMP
-VMP
-BUT
-
 167.05
 195.95
 543.20
 
-0.00
-30.00
-60.00
-
-167.05
-225.95
-603.20
-
-260.60
-391.25
-761.70
-
 260.60
 361.25
 701.70
+
+0.00
+0.00
+0.00
 
 3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 
 4
 5
 6
-7
 
 2
 
-Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 31 lug. 2008
-(RU 2008 4149) e del 13 gen. 2009, in vigore dal 1° dic. 2008 (RU 2009 377).
+Aggiornato dai n. I delle O del DFF del 31 lug. 2008 (RU 2008 4149), del 13 gen. 2009
+(RU 2009 377) e del 13 gen. 2009, in vigore dal 1° gen. 2009 (RU 2009 381).
 RS 632.10, all.
-N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
-e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
-Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del 22 lug.
-1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
+Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
+per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2
+del 22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -231,11 +228,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-403.30
+286.80
 
 =
 
-484.30
+485.50
 
 Altre esportazioni
 
@@ -266,13 +263,13 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-779.80
+663.30
 
 =
 
-754.00
+755.20
 
-4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
+4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -299,11 +296,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-733.90
+661.30
 
 =
 
-140.50
+96.10
 Aliquota
 (fr./100 kg)
 
@@ -331,14 +328,15 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-921.50
+848.90
 
 =
 
-606.60
+562.20
 
 5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
 interni.
+
 3
 
 632.111.723.1
