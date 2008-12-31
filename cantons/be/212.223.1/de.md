@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.1"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/121916/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22022"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ Die Personalfürsorgestiftungen und die Vorsorgeeinrichtungen stehen unter der A
 Sozialversicherung und Stiftungsaufsicht.
 Art. 4
 Umwandlungs- und Abänderungsbehörden
-Umwandlungs- und Abänderungsbehörde ist
+Die zuständige Behörde im Sinne von Artikel 85, 86 und 86a ZGB ist [Fassung vom 29. 10. 2008]
 a
 
 für Stiftungen, die der Aufsicht der Gemeinde unterstellt sind (Art. 2 Abs. 1), das Amt für
@@ -236,19 +236,20 @@ der Personalfürsorgestiftung oder der Vorsorgeeinrichtung einsehen.
 
 Art. 12b [Eingefügt am 23. 10. 2002]
 Revisionsstelle für klassische Stiftungen [Fassung vom 26. 10. 2005]
-1 Das oberste Organ bezeichnet eine unabhängige Revisionsstelle nach Artikel 83a ZGB [SR 210].
+1 Das oberste Organ bezeichnet eine unabhängige Revisionsstelle nach Artikel 83b ZGB [SR 210].
 
-[Fassung vom 26. 10. 2005]
+[Fassung vom 29. 10. 2008]
 2 Die Revisionsstelle prüft die Rechnungsführung und die Vermögensanlage auf ihre Gesetzes-,
 
 Verordnungs-, Weisungs-, Statuten- und Reglementskonformität (Rechtmässigkeit). Sie prüft
 insbesondere auch, ob das Vermögen dem Zweck entsprechend verwendet worden ist (Art. 13). [Fassung
 vom 26. 10. 2005]
-3 Die Kontrollstelle muss dem obersten Organ der klassischen Stiftung schriftlich über das Ergebnis ihrer
+3 Die Revisionsstelle [Fassung vom 29. 10. 2008] muss dem obersten Organ der klassischen Stiftung
 
-Prüfung berichten. Sie empfiehlt Genehmigung, mit oder ohne Einschränkung, oder Rückweisung der
-Jahresrechnung. Stellt die Kontrollstelle bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz,
-Verordnung, Weisungen, Statuten oder Reglemente fest, so hält sie dies in ihrem Bericht fest.
+schriftlich über das Ergebnis ihrer Prüfung berichten. Sie empfiehlt Genehmigung, mit oder ohne
+Einschränkung, oder Rückweisung der Jahresrechnung. Stellt die Revisionsstelle [Fassung vom 29. 10.
+2008] bei der Durchführung ihrer Prüfung Verstösse gegen Gesetz, Verordnung, Weisungen, Statuten oder
+Reglemente fest, so hält sie dies in ihrem Bericht fest.
 4 Stellt die Revisionsstelle fest, dass die Stiftung überschuldet ist oder ihre Verbindlichkeiten längerfristig
 
 nicht erfüllen kann, so legt sie unabhängig von der Frist nach Artikel 12 Absatz 1 der Aufsichtsbehörde
@@ -258,10 +259,10 @@ vom 26. 10. 2005]
 
 Art. 12c [Eingefügt am 26. 10. 2005]
 Befreiung, eine Revisionsstelle zu bezeichnen
-1 Die Aufsichtsbehörde kann die Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen,
+1 Die Aufsichtsbehörde kann klassische Stiftungen von der Pflicht befreien, eine Revisionsstelle zu
 
-wenn die Voraussetzungen nach Artikel 83a Absatz 4 ZBG erfüllt sind und einfache finanzielle
-Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar.
+bezeichnen, wenn die Voraussetzungen nach Artikel 83b Absatz 2 ZGB erfüllt sind und einfache finanzielle
+Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar. [Fassung vom 29. 10. 2008]
 2 Das Gesuch um Befreiung ist der Aufsichtsbehörde spätestens drei Monate vor dem
 
 Rechnungsabschluss der Stiftung einzureichen. Die Befreiung erfolgt mit Wirkung für das nächste
@@ -306,7 +307,6 @@ Grundsätze für die Vermögensanlage im Anlagereglement festzulegen.
 4 Anstelle eines Anlagereglements kann die Aufsichtsbehörde bei besonderen Verhältnissen ein
 
 Anlagebeschluss des obersten Organs zulassen.
-
 Art. 14
 Reglementarische Beiträge in der beruflichen Vorsorge
 1 Personalfürsorgestiftungen und Vorsorgeeinrichtungen haben am Ende eines jeden Monats alle
@@ -400,21 +400,13 @@ IV. Änderung der Statuten, der Vorsorge- und der Stiftungsreglemente
 Art. 16
 Statutenänderungen
 a) Behörden
-1 Bei Änderungen der Statuten nach Artikel 85 und 86 ZGB hat das oberste Organ den begründeten
 
-Antrag der Aufsichtsbehörde (Art. 2 und 3) einzureichen.
+1 Bei Änderungen der Statuten nach Artikel 85, 86 und 86a ZGB [Fassung vom 29. 10. 2008] hat das
 
-2 Auf Antrag der Aufsichtsbehörde verfügt dann
+oberste Organ den begründeten Antrag der Aufsichtsbehörde (Art. 2 und 3) einzureichen.
+2 Auf Antrag der Aufsichtsbehörde verfügt die zuständige Behörde im Sinne von Artikel 85, 86 und 86a
 
-a
-
-die Umwandlungs- und Abänderungsbehörde (Art. 4) die Änderung des Zwecks oder der
-Organisation und
-
-b
-
-das Amt für Sozialversicherung und Stiftungsaufsicht alle andern Änderungen.
-
+ZGB (Art. 4) die Änderung des Zwecks oder der Organisation. [Fassung vom 29. 10. 2008]
 Art. 17
 b) Verfahren
 1 Die Anträge auf Änderung können bei der zuständigen Aufsichtsbehörde zur Vorprüfung eingereicht
@@ -478,8 +470,8 @@ mitzuteilen und ihm zu ermöglichen, den Verteilungsplan während 30 Tagen anzuf
 4 Das Amt für Sozialversicherung und Stiftungsaufsicht veröffentlicht die beantragte Verteilung im
 
 Amtsblatt und im jeweiligen Amtsanzeiger.
-
 Art. 21 [Fassung vom 26. 10. 2005]
+
 c) Genehmigung des Verteilungsplans und Verteilung
 1 Hat die Personalfürsorgestiftung oder Vorsorgeeinrichtung den Verteilungsplan mit den Betroffenen
 
@@ -539,10 +531,10 @@ Aufgaben und Kompetenzen
 
 Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge übertragenen
 Aufgaben aus.
-
 2 In dieser Eigenschaft werden sie von Amtes wegen oder auf Anzeige hin tätig und ergreifen die
 
 erforderlichen Massnahmen.
+
 3 Zur Erfüllung dieser Aufgaben stehen ihnen insbesondere folgende Aufsichtsmittel zur Verfügung:
 
 a
@@ -595,36 +587,12 @@ Streitigkeiten zwischen Arbeitgeberfirmen, Anspruchsberechtigten und Personalfü
 Vorsorgeeinrichtungen im Sinne von Artikel 73 BVG [SR 831.40] beurteilt das Verwaltungsgericht (Art. 87
 Bst. c VRPG [BSG 155.21]).
 Art. 28
-Verfügungen der Behörden
-a) bei klassischen Stiftungen
-1 Bei klassischen Stiftungen können die Betroffenen gegen Verfügungen der Aufsichtsbehörden (Art. 2)
-
-Verwaltungsbeschwerde (Art. 65 ff. VRPG) an die Justiz-, Gemeinde- und Kirchendirektion erheben.
-2 Gegen Verfügungen der Umwandlungs- und Abänderungs- behörde (Art. 4 Bst. a und b) können die
-
-Betroffenen
-a
-
-Verwaltungsbeschwerde (Art. 65 ff. VRPG [BSG 155.21]) an die Justiz-, Gemeinde- und
-Kirchendirektion erheben, wenn das Amt für Sozialversicherung und Stiftungsaufsicht verfügt hat,
-und
-
-b
-
-Einsprache (Art. 53 ff. VRPG) erheben, wenn die Justiz-, Gemeinde- und Kirchendirektion verfügt
-hat.
-
-3 Gegen den Beschwerdeentscheid oder die neue Verfügung können die Betroffenen Beschwerde an das
-
-Verwaltungsgericht erheben (Art. 74 ff. VRPG).
-Art. 29
+... [Aufgehoben am 29. 10. 2008]
+Art. 29 [Fassung vom 29. 10. 2008]
 b) bei Personalfürsorgestiftungen und Vorsorgeeinrichtungen
-1 Bei Personalfürsorgestiftungen und Vorsorgeeinrichtungen können die Betroffenen gegen Verfügungen
-
-der Aufsichtsbehörde Beschwerde bei der Eidgenössischen Beschwerdekommission (Art. 89bis Abs. 6 Ziff.
-19 ZGB [SR 210] und Art. 74 Abs. 2 BVG [SR 831.40]) erheben.
-2 ... [Aufgehoben am 26. 10. 2005]
-
+Bei Personalfürsorgestiftungen und Vorsorgeeinrichtungen können die Betroffenen gegen Verfügungen
+der Aufsichtsbehörde Beschwerde beim Bundesverwaltungsgericht erheben (Art. 89bis Abs. 6 Ziff. 19 ZGB
+und Art. 74 Abs. 1 BVG).
 VIII. Gebühren
 Art. 30
 Gebührenpflicht und -befreiung
@@ -642,6 +610,7 @@ Kantonsverwaltung [BSG 154.21] (Anhang IV A Ziff. 4). [Fassung vom 22. 2. 1995]
 2 Die Gebühren der Gemeindebehörden setzen die Gemeinden in einem Reglement fest. Soweit die
 
 Gemeinden die Gebühren nicht regeln, sind die Gebühren der Kantonsverwaltung anwendbar.
+
 IX. Schlussbestimmungen
 Art. 32
 Anwendbares Recht
@@ -673,7 +642,6 @@ GS 1993/672, in Kraft am 1. 1. 1994
 über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
 25.10.1995 V
 BAG 95–101, in Kraft am 1. 1. 1996
-
 29.10.1997 V
 BAG 97–96, in Kraft am 1. 1. 1998
 23.10.2002 V
@@ -682,3 +650,7 @@ BAG 02–84, in Kraft am 1. 1. 2003
 BAG 03–90, in Kraft am 1. 1. 2004
 26.10.2005 V
 BAG 05–127, in Kraft am 1. 1. 2006
+29.10.2008 V
+BAG 08–121, in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
