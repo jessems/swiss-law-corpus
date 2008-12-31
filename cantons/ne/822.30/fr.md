@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.30"
 title: "Règlement de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58500/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11060"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 de la Caisse cantonale de compensation
 
 Etat au
-24 mai 2006
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre
@@ -64,7 +65,7 @@ RS 836.1
 8)
 RS 836.11
 9)
-Actuellement L du 6 octobre 1993 (RSN 820.10
+Actuellement L du 6 octobre 1993 (RSN 820.10)
 10)
 RLN IV 523; actuellement L du 10 novembre 1999 (RSN 820.301)
 11)
@@ -84,33 +85,34 @@ RLN IV 633; actuellement R du 21 décembre 1988 (RSN 822.31)
 
 822.30
 I. Dispositions générales
-Article premier17) La Caisse cantonale de compensation instituée par la loi
-concernant l'introduction de la loi fédérale sur l'assurance-vieillesse et
-survivants et de la loi fédérale sur l'assurance-invalidité, du 26 octobre 1965,
-désignée ci-après par le nom de "Caisse" a son siège à Neuchâtel.
+Article premier17) 1La Caisse cantonale de compensation (ci-après: Caisse),
+instituée par la loi d'application de la loi fédérale sur l'assurance-vieillesse et
+survivants et de la loi fédérale sur l'assurance-invalidité, du 6 octobre 1993, a
+son siège à Neuchâtel.
 2
 
 La Caisse est placée sous la surveillance du Conseil d'Etat, au nom duquel
-agit le Département de l'économie (ci-après: le département).
+agit le Département de l'économie.
+3
+
+Le Conseil d'Etat nomme une commission de gestion de la Caisse.
+
 Art. 218) La Caisse pourvoit aux tâches que lui assignent:
 – la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre
 1946;
-– la loi fédérale sur l'assurance-invalidité, du 19 juin 1959,
-– la loi fédérale sur les allocations pour perte de gain en faveur des militaires
-et des personnes astreintes à servir dans l'organisation de la protection
-civile, du 25 septembre 1952;
-– la loi fédérale fixant le régime des allocations familiales aux travailleurs
-agricoles et aux petits paysans, du 21 juin 1952;
+– la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
+– la loi fédérale sur les allocations pour perte de gain en cas de service et de
+maternité, du 25 septembre 1952;
+– la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin
+1952;
 lui incombent également:
-– l'application des dispositions de la loi cantonale sur les prestations
-complémentaires à l'assurance-vieillesse, survivants et invalidité, du 15
-décembre 1970;
-– l'application de la loi instituant des allocations familiales en faveur des
-travailleurs indépendants de l'agriculture et de la viticulture, du 11 décembre
-1962;
+– l'application des dispositions de la loi d'introduction de la loi fédérale sur les
+prestations complémentaires à l'assurance-vieillesse, survivants et
+invalidité, du 10 novembre 199919);
 – l'administration de la Caisse cantonale de compensation pour allocations
-familiales instituée par la loi sur les allocations familiales, du 18 avril 1945.
-Art. 319) 1L'administration de la Caisse est séparée de celle de l'Etat. Elle
+familiales instituée par la loi sur les allocations familiales, du 24 mars
+199720).
+Art. 321) 1L'administration de la Caisse est séparée de celle de l'Etat. Elle
 possède sa propre comptabilité qui est soumise aux instructions de l'Office
 fédéral des assurances sociales. Celui-ci détermine entre autres le plan
 comptable et en contrôle l'exécution sur la base des relevés mensuels remis à
@@ -126,30 +128,52 @@ Il la représente auprès de l'administration fédérale, des agences et des tie
 4
 
 Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
-gestion et des comptes à l'intention du département.
+gestion et des comptes à l'intention du Département de l'économie.
 
-II. Agences
-Art. 4 1Il est institué une agence dans chaque commune du canton. Là où les
-circonstances le permettent, une seule agence peut être instituée pour
-plusieurs communes.
 17)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 19 décembre 1972 (RLN V 216)
-19)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 août 2008 (FO 2008 N° 41) avec
+er
+effet au 1 janvier 2009
 18)
+Teneur selon A du 19 décembre 1972 (RLN V 216) et A du 27 août 2008 (FO 2008 N° 41)
+avec effet au 1er janvier 2009
+19)
+FO 1999 N° 89; actuellement L du 6 novembre 2007 (RSN 820.30)
+20)
+RSN 822.10
+21)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 août 2008 (FO 2008 N° 41) avec
+er
+effet au 1 janvier 2009
 
 2
 
 822.30
+Statut du
+personnel
+
+Art. 3a22) 1Le Conseil d'Etat définit, par arrêté, quelles compétences qui lui
+sont conférées par la loi sur le statut de la fonction publique, du 28 juin 1995, il
+délègue à la direction de la Caisse.
 2
 
-La gestion des agences est confiée aux communes et les conseillers
-communaux désignent l'agent responsable. Le canton répond des dommages
-causés par des fonctionnaires ou employés communaux, au sens de l'article
-70, alinéa premier, de la loi fédérale AVS. Les communes répondent de ces
-dommages vis-à-vis du canton.
+La direction est composée du directeur et des sous-directeurs technique et
+administratif.
+
+II. Agences
+Art. 423) 1Les tâches des agences communales instituées au sens de l’article
+65, alinéa 2, de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS)
+sont confiées aux guichets sociaux régionaux.
+2
+
+La gestion des guichets sociaux régionaux est confiée aux communes. Les
+commissions sociales ou les comités, s’il y a un syndicat intercommunal,
+désignent l’agent responsable. Le canton répond des dommages causés par
+des fonctionnaires ou employés, au sens de l’article 70, alinéa 1, de la loi
+fédérale sur l’assurance-vieillesse et survivants (LAVS). Les communes
+répondent de ces dommages vis-à-vis du canton.
+
 Art. 5 1Les agences sont notamment chargées, conformément à l'article 116
 RAVS:
 – de donner des renseignements;
@@ -170,11 +194,22 @@ Art. 6 Une indemnité peut être allouée aux communes pour la gestion de leur
 agence; le montant en est fixé par le Conseil d'Etat.
 
 III. Contribution aux frais d'administration
-Art. 7 Les affiliés à la Caisse, employeurs, personnes de condition
+Art. 724) Les affiliés à la Caisse, employeurs, personnes de condition
 indépendante et personnes n'exerçant aucune activité lucrative, sont tenus de
 participer aux frais d'administration par le paiement d'une cotisation spéciale,
-dont le montant est fixé par le Conseil d'Etat.
+dont le taux est fixé par la direction de la Caisse, avec préavis de la
+commission de la gestion.
+22)
 
+Introduit par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+24)
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+23)
+
+3
+
+822.30
 IV. Révision
 Art. 8 La Caisse est révisée par un office de contrôle financier externe
 désigné par le Conseil d'Etat, conformément aux dispositions fédérales en la
@@ -184,17 +219,8 @@ V. Contrôle des employeurs et révision des agences
 Art. 9 Le contrôle des employeurs est effectué par la Caisse; il en est de
 même de la révision des agences.
 
-3
-
-822.30
-VI. Recours
-Art. 1020) 1Les décisions de la Caisse peuvent faire l'objet d'un recours au
-Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives.
-2
-
-L'article 84, alinéa premier, de la loi fédérale sur l'assurance-vieillesse et
-survivants, du 20 décembre 1946, est réservé.
+VI. Recours25)
+Art. 1026)
 
 VII. Dispositions finales
 Art. 11 Le présent règlement abroge et remplace celui du 15 octobre 1963; il
@@ -203,8 +229,16 @@ Recueil de la législation neuchâteloise.
 
 Règlement approuvé par le Département fédéral de l'intérieur le 13 juillet 1971.
 
-20)
+L'arrêté modifiant le règlement de la Caisse cantonale de compensation, du 27
+août 200827), a été approuvé par le Département fédéral de l'intérieur le 26
+novembre 2008.
+
+25)
+
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+27)
+FO 2008 N° 41
+26)
 
 4
-
-Teneur selon A du 27 juin 1980 (RLN VII 699)
