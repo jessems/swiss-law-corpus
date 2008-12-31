@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.1"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/58880/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11143"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la promotion de l'agriculture
 
 Etat au
 er
-1 septembre 2004
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 9 février 1996, et d'une commission
@@ -236,18 +236,8 @@ contrôle de la productivité du bétail, l'Etat peut notamment:
 a) veiller à l'organisation de concours d'appréciation des animaux d'élevage ou
 de rente, ou à d'autres formes d'appréciation;
 b) soutenir les marchés-concours;
-verser des subsides aux
+c) verser des subsides aux organisations d'élevage reconnues par la
 Confédération ou le canton.
-
-organisations
-
-d'élevage
-
-reconnues
-
-par
-
-la
 
 3
 
@@ -482,38 +472,8 @@ Art. 31 Le Conseil d'Etat édicte, conformément au droit fédéral, un contratt
 
 Allocations
 familiales
-a) principe
 
-Art. 32 Les travailleurs indépendants de l'agriculture, à l'exception des
-horticulteurs, ont droit à des allocations familiales, qui comprennent les
-allocations pour enfants et les allocations de formation professionnelle.
-
-b) montant
-
-Art. 33 1Les allocations pour enfants et les allocations de formation
-professionnelle versées aux travailleurs indépendants de l'agriculture sont
-égales à celles prévues par la législation cantonale en matière d'allocations
-familiales.
-2
-
-Elles incluent les allocations familiales aux petits paysans instituées par le
-droit fédéral.
-c) financement
-
-Art. 34 Le financement des allocations est assuré:
-a) par les cotisations des travailleurs indépendants de l'agriculture;
-
-6
-
-910.1
-b) par la contribution versée par la Confédération en vertu du droit fédéral;
-c) si nécessaire par une contribution du canton.
-d) dispositions
-d'exécution
-
-Art. 35 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires. Il
-détermine notamment les conditions d'octroi des allocations, et il fixe le taux
-des cotisations dues par les travailleurs.
+Art. 32 à 355)
 
 Aide au logement
 
@@ -523,14 +483,26 @@ ruraux en faveur des agriculteurs.
 2
 
 L'encouragement peut revêtir la forme des subventions prévues par la loi sur
-les améliorations foncières, du 17 décembre 19805), et ses dispositions
+les améliorations foncières, du 17 décembre 19806), et ses dispositions
 d'exécution.
+
+5)
+
+6)
+
+6
+
+Abrogés par L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+2009
+RSN 913.1
+
+910.1
 Cessation
 d'activité
 a) maintien de
 l'habitation
 
-Art. 36a6) L'Etat favorise les mesures visant à permettre le maintien de
+Art. 36a7) L'Etat favorise les mesures visant à permettre le maintien de
 l'habitation de l'exploitant sur son domaine après cessation d'activité, sous
 réserve des dispositions de la législation sur l'aménagement du territoire et sur
 le droit foncier rural.
@@ -538,7 +510,7 @@ le droit foncier rural.
 b) reconversion
 professionnelle
 
-Art. 36b7) 1L'Etat peut prendre ses propres mesures destinées à favoriser la
+Art. 36b8) 1L'Etat peut prendre ses propres mesures destinées à favoriser la
 reconversion professionnelle des agriculteurs pour compléter les mesures
 fédérales d'accompagnement social dans l'agriculture.
 2
@@ -586,19 +558,10 @@ Formation de base Art. 40 1La formation professionnelle de base et le perfection
 et
 professionnel des agriculteurs, ainsi que dans les professions agricoles
 perfectionnement
-5)
-6)
-7)
 
-RSN 913.1
-Introduit par L du 26 mai 2004 (FO 2004 N° 42) avec effet au 1er septembre 2004
-Introduit par L du 26 mai 2004 (FO 2004 N° 42) avec effet au 1er septembre 2004
-
-7
-
-910.1
 spéciales, sont assurés dans le cadre de la loi sur la formation professionnelle,
-du 23 juin 19818), et de ses dispositions d'exécution.
+du 23 juin 19819), et de ses dispositions d'exécution.
+
 2
 
 L'Etat peut en outre assurer la formation de base et le perfectionnement dans
@@ -619,6 +582,17 @@ l'agriculture.
 Il peut confier aux associations professionnelles le soin d'organiser un service
 de vulgarisation agricole. Il contribue à leurs frais par le versement d'une
 subvention fixée selon les exigences du droit fédéral.
+7)
+8)
+9)
+
+Introduit par L du 26 mai 2004 (FO 2004 N° 42) avec effet au 1er septembre 2004
+Introduit par L du 26 mai 2004 (FO 2004 N° 42) avec effet au 1er septembre 2004
+RSN 414.10
+
+7
+
+910.1
 3
 
 Le Conseil d'Etat arrête les dispositions d'exécution nécessaires.
@@ -666,20 +640,12 @@ b) d'un fonds pour l'aide en faveur des exploitations paysannes alimenté
 notamment par les parts fédérale et cantonale à l'aide financière temporaire
 en faveur des agriculteurs dans la gêne, ainsi que les remboursements et
 les intérêts des prêts accordés.
-
-8)
-
-8
-
-RSN 414.10
-
-910.1
 Fonds cantonal
 d'aménagement
 du territoire
 
 Art. 46 Aux conditions prévues par l'article 41, lettre b, de la loi cantonale sur
-l'aménagement du territoire (LCAT), du 2 octobre 19919), et ses dispositions
+l'aménagement du territoire (LCAT), du 2 octobre 199110), et ses dispositions
 d'exécution, l'Etat participe, par le fonds cantonal d'aménagement du territoire,
 à la prise en charge d'intérêts de fonds empruntés par des exploitants pour
 l'achat de terres agricoles à des prix non spéculatifs.
@@ -691,8 +657,16 @@ Principe
 Art. 47 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
 la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910), et la loi sur l'organisation du Conseil d'Etat et de l'administration
-cantonale, du 22 mars 198311).
+
+10)
+
+8
+
+RSN 701.0
+
+910.1
+197911), et la loi sur l'organisation du Conseil d'Etat et de l'administration
+cantonale, du 22 mars 198312).
 
 CHAPITRE 11
 Dispositions transitoires et finales
@@ -708,10 +682,10 @@ dispositions.
 Modification du
 Art. 49 Le chapitre 5 du titre II de la loi concernant l'introduction du code civil
 droit antérieur
-suisse, du 22 mars 191012), est complété par la section 5a suivante:
+suisse, du 22 mars 191013), est complété par la section 5a suivante:
 a) loi concernant
 l'introduction du
-Section 5a: De la mise à ban13)
+Section 5a: De la mise à ban14)
 code civil suisse
 b) loi d'introduction de la loi
 fédérale sur le
@@ -721,7 +695,7 @@ l'artisanat et le
 commerce
 
 Art. 50 L'article 4, alinéa 2, de la loi d'introduction de la loi fédérale sur le
-travail dans l'industrie, l'artisanat et le commerce, du 22 février 196614), est
+travail dans l'industrie, l'artisanat et le commerce, du 22 février 196615), est
 abrogé et remplacé par la disposition suivante:
 
 c) loi d'introduction de la loi
@@ -730,7 +704,7 @@ droit foncier
 rural
 
 Art. 51 La loi d'introduction de la loi fédérale sur le droit foncier rural
-(LILDFR), du 4 octobre 199316), est complétée par l'article 3a suivant:
+(LILDFR), du 4 octobre 199317), est complétée par l'article 3a suivant:
 
 d) loi d'introduction de la loi
 fédérale sur le
@@ -738,40 +712,16 @@ bail à ferme
 agricole
 
 Art. 52 La loi d'introduction de la loi fédérale sur le bail à ferme agricole, du
-14 octobre 198618), est complétée par l'article 12a suivant:
+14 octobre 198619), est complétée par l'article 12a suivant:
 
-Art. 415)
+Art. 416)
 
 cc) délégation
-Art. 3a17)
+Art. 3a18)
 
 dd) délégation
-9)
+Art. 12a20)
 
-RSN 701.0
-RSN 152.130
-11)
-RSN 152.100
-12)
-RSN 211.1
-13)
-Texte inséré dans ladite loi
-14)
-RSN 811.10
-15)
-Texte inséré dans ladite loi
-16)
-RSN 215.111
-17)
-Texte inséré dans ladite loi
-18)
-RSN 224.3
-10)
-
-9
-
-910.1
-Art. 12a19)
 Abrogation du droit Art. 53
 antérieur
 
@@ -779,21 +729,51 @@ Sont abrogés dès l'entrée en vigueur de la présente loi:
 
 a) la loi concernant l'introduction de la loi fédérale sur les crédits
 d'investissements dans l'agriculture et l'aide aux exploitations paysannes,
-du 21 novembre 196220);
-b) la loi sur la formation professionnelle agricole, du 21 novembre 196221);
+du 21 novembre 196221);
+b) la loi sur la formation professionnelle agricole, du 21 novembre 196222);
+
+11)
+
+RSN 152.130
+RSN 152.100
+13)
+RSN 211.1
+14)
+Texte inséré dans ladite loi
+15)
+RSN 811.10
+16)
+Texte inséré dans ladite loi
+17)
+RSN 215.111
+18)
+Texte inséré dans ladite loi
+19)
+RSN 224.3
+20)
+Texte inséré dans ladite loi
+21)
+RLN III 257
+22)
+RLN III 252
+12)
+
+9
+
+910.1
 c) le décret sur l'organisation de la vulgarisation agricole et viticole, du
-7 février 199522);
+7 février 199523);
 d) le décret concernant la garantie donnée par l'Etat en matière de stockage
-des céréales indigènes, du 26 octobre 196523);
+des céréales indigènes, du 26 octobre 196524);
 e) la loi concernant la participation financière de l'Etat aux primes d'assurance
-des récoltes contre la grêle, du 16 novembre 199224);
-f) la loi sur l'amélioration et le placement du bétail, du 18 octobre 198225);
+des récoltes contre la grêle, du 16 novembre 199225);
+f) la loi sur l'amélioration et le placement du bétail, du 18 octobre 198226);
 g) le décret concernant l'exécution de l'article 44 bis de l'arrêté de l'Assemblée
-fédérale, du 29 septembre 1953, sur le statut du lait, du 24 avril 196726);
-h) le code rural, du 15 mai 189927);
+fédérale, du 29 septembre 1953, sur le statut du lait, du 24 avril 196727);
+h) le code rural, du 15 mai 189928);
 i) la loi sur les allocations familiales et professionnelles en faveur des
 travailleurs indépendants de l'agriculture et de la viticulture, du
-25 mars 198028).
+25 mars 198029).
 Référendum
 
 Art. 54 La présente loi est soumise au référendum facultatif.
@@ -809,26 +789,20 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée le 10 septembre 1997.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1998.
 
-19)
-
-Texte inséré dans ladite loi
-RLN III 257
-21)
-RLN III 252
-22)
-FO 1995 No 14
 23)
+
+FO 1995 No 14
 RLN III 611
-24)
-FO 1992 No 91
 25)
-RLN IX 208
+FO 1992 No 91
 26)
-RLN III 820
+RLN IX 208
 27)
-RLN I 87
+RLN III 820
 28)
+RLN I 87
+29)
 RLN VII 588
-20)
+24)
 
 10
