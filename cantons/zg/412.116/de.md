@@ -1,216 +1,202 @@
 ---
 jurisdiction: "ZG"
 number: "412.116"
-title: "Reglement über die Diplomprüfungen an den privaten Handelsmittelschulen im Kanton Zug"
+title: "Reglement über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/114319/de"
+version: "2009-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.116/versions/930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21044"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.116
 
-Reglement über die Diplomprüfungen
-an den privaten Handelsmittelschulen im Kanton Zug
-vom 11. Dezember 19891)
-Der Erziehungsrat des Kantons Zug,
-gestützt auf § 44 Abs. 2 des Schulgesetzes vom 31. Oktober 19682),
+Reglement<br>über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug
+
+Vom 12. Dezember 2008 (Stand 1. Januar 2009)
+
+Die Direktion für Bildung und Kultur des Kantons Zug,
+
+gestützt auf Artikel 66 des Bundesgesetzes über die Berufsbildung (Berufsbildungsgesetz, BBG) vom 13. Dezember 2002[^1], § 2 Absatz 2 des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 2001[^2] sowie § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990[^3],
+
 beschliesst:
-§1
-Anerkennung
-Der Kanton Zug anerkennt die an den Instituten Montana, Zugerberg und
-Dr. Pfister, Oberägeri, abgegebenen Handelsdiplome. Voraussetzung ist die
-Erfüllung nachstehender Bestimmungen.
-§2
-Prüfungskommission
-1
-Die Diplomprüfungen werden unter Aufsicht einer vom Erziehungsrat
-gewählten Kommission durchgeführt.
-2
-Die Prüfungskommission hat folgende Aufgaben:
-a) Einsetzen von Prüfungsexperten;
-b) Überwachung des Prüfungsverfahrens;
-c) Validierung der Prüfungsergebnisse;
-d) Entscheid über Einsprachen.
-3
-In dringenden Einzelfällen bestimmt die Direktion für Bildung und Kul3)
-tur die Experten.
-GS 23, 487
-Aufgehoben. Es gilt das Schulgesetz vom 27. Sept.1990 (BGS 412.11).
-3)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-1)
-2)
 
-1
-2. A. – 1. 1. 2007 – 0
+# 1. Allgemeine Bestimmungen
 
-412.116
-§3
-Zeitpunkt der Prüfungen
-1
-Die Diplomprüfungen finden grundsätzlich am Ende der letzten Klasse
-statt. Die Direktionen können einzelne Prüfungen früher ansetzen.
-2
-Dem Bundesamt für Industrie, Gewerbe und Arbeit sowie den Mitgliedern der Prüfungskommission sind die Prüfungen rechtzeitig bekanntzugeben.
-§4
-Zulassung
-Zu den Diplomprüfungen werden solche Kandidaten zugelassen, die drei
-Jahreskurse einer vom Bund anerkannten Handelsschule besucht haben, wovon mindestens die letzten zwei Semester an der betreffenden Diplommittelschule.
-§5
-Anmeldung
-1
-Die Direktionen melden der Direktion für Bildung und Kultur1) die angemeldeten Kandidatinnen und Kandidaten.
-2
-Sie verlangen von diesen eine Prüfungsgebühr.
-§6
-Massgebende Fächer
-Für die Erteilung des Diplomzeugnisses sind die Noten in folgenden Fächern massgebend:
-1. Deutsch
-2. Französisch
-3. Englisch oder Italienisch
-4. Betriebswirtschaft und Recht
-5. Rechnungswesen
-6. Volkswirtschaft
-7. Geschichte
-8. Mathematik und Informatik
-9. Maschinenschreiben/Stenografie und Textverarbeitung
-10. Geografie
-11. Naturwissenschaften
-§7
-Prüfungsfächer
-1
-Die schriftliche Prüfung erstreckt sich auf die Fächer Deutsch, Französisch und Englisch einschliesslich Korrespondenz, Mathematik, Informatik
-oder Maschinenschreiben, Stenografie und Textverarbeitung, Rechnungswesen.
-1)
+###### § 1 Durchführung
 
-2
+<sup>1</sup> Die Prüfungen werden von den betreffenden Schulen durchgeführt.
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+<sup>2</sup> Das Rektorat bezeichnet auf Antrag der Fachlehrpersonen die zulässigen Hilfsmittel. Sie sind den Expertinnen und Experten zur Kenntnis zu bringen.
 
-412.116
-2
-Die mündliche Prüfung erstreckt sich auf die Fächer Deutsch, Französisch, Englisch, Betriebswirtschaft und Recht, Geografie oder Naturwissenschaften.
+###### § 2 Unregelmässigkeiten
 
-§8
-Anforderungen und Zuständigkeit für die Abnahme
-Die Prüfungen beschränken sich im Allgemeinen auf den Stoff des letzten
-Unterrichtsjahres. Hierbei ist ebensoviel Gewicht auf das Verständnis der Zusammenhänge wie auf den Umfang der erworbenen Kenntnisse zu legen. Die
-sprachliche Formulierung ist angemessen zu berücksichtigen. Die Prüfungen
-werden von den Fachlehrern unter Beizug von Experten abgenommen.
+<sup>1</sup> Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die Verweigerung oder die Ungültigerklärung des Eidgenössischen Fähigkeitszeugnisses oder des Berufsmaturitäts-Zeugnisses zur Folge haben. Die Prüfungskommission entscheidet, ob und gegebenenfalls wann die Prüfung wiederholt werden kann.
 
-§9
-Unregelmässigkeiten
-1
-Die Direktionen haben dafür zu sorgen, dass während den Prüfungen
-keine Unregelmässigkeiten vorkommen und insbesondere keine unerlaubten
-Hilfsmittel benutzt werden.
-2
-Liegt der begründete Verdacht einer Unregelmässigkeit vor, so kann die
-Direktion dem Kandidaten im betreffenden Fach neue Aufgaben zuweisen
-oder in schwerwiegenden Fällen den Kandidaten von den Prüfungen wegweisen.
-3
-Die Direktionen orientieren die Prüfungskommission über schwerwiegende Unregelmässigkeiten während den Prüfungen.
-§ 10
-Schriftliche Prüfungen
-1
-Die Dauer einer schriftlichen Prüfung beträgt 2 bis 4 Stunden.
-2
-Die Aufgaben werden im Einvernehmen mit der Direktion von den Fachlehrern gestellt.
-§ 11
-Mündliche Prüfungen
-1
-Die Direktoren haben den Plan für die mündlichen Prüfungen den Experten rechtzeitig bekanntzugeben.
-2
-Die Prüfungen dauern pro Kandidat und Fach 15 Minuten.
-3
-Sie werden durch den Fachlehrer in Anwesenheit eines der Experten abgenommen, die im Anschluss an die Prüfung auch die Noten gemeinsam festsetzen.
-3
-2. A. – 1. 1. 2007 – 0
+<sup>2</sup> Über jeden Vorfall ist von der Aufsichtsperson sofort ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
 
-412.116
-§ 12
-Notenskala und Ermittlung der Noten
-1
-Die Diplomnoten werden in ganzen und halben Zahlen ermittelt. 6 ist die
-beste, 1 die geringste Note.
-2
-Prüfungsfreie Fächer:
-Die Diplomnote dieser Fächer wird berechnet, indem der Durchschnitt der
-beiden letzten Zeugnisnoten gerundet wird. Liegt der Durchschnitt genau in
-der Mitte zwischen einer ganzen und einer halben Note, entscheidet der Lehrer über Auf- oder Abrunden.
-3
-Prüfungsfächer:
-a) Der Durchschnitt der beiden letzten Zeugnisnoten auf zwei Dezimalen
-ausgerechnet ergibt die Erfahrungsnote.
-b) Die Prüfungsnote ist in der Regel der auf zwei Dezimalen ausgerechnete
-Durchschnitt der Noten der schriftlichen und der mündlichen Prüfung.
-c) Die Diplomnote wird berechnet, indem der Durchschnitt von Erfahrungsnote und Prüfungsnote auf die nächste halbe bzw. ganze Zahl gerundet
-wird. Liegt der Durchschnitt genau zwischen einer halben und einer ganzen Note, so wird in Richtung auf die Erfahrungsnote gerundet, es sei
-denn, Experten und Fachlehrer entscheiden anders.
-4
-Anrechnung der Diplomnote für Repetenten:
-Repetenten, die das Diplomjahr noch nicht begonnen und in einzelnen Fächern die Diplomnote bereits erhalten haben (Erfahrungsnote = Diplomnote),
-können wählen, ob sie den Unterricht in diesem Fach noch einmal besuchen
-wollen (mit neuer Festsetzung der Diplomnote) oder ob sie die erhaltene
-Diplomnote akzeptieren. Im letzteren Falle werden sie vom Unterricht im betreffenden Fach dispensiert.
-§ 13
-Nichtbestehen des Diploms
-Das Diplom darf nicht erteilt werden, wenn die Punktzahl gemäss § 12
-weniger als 44 beträgt oder wenn unter den Diplomnoten
-eine Note 1
-oder zwei Noten unter 3
-oder eine Note unter 3 und zwei Noten unter 4
-oder mehr als drei Noten unter 4 vorkommen.
-§ 14
-Wiederholung der Prüfung
-1
-Ein Kandidat, der die Prüfung nicht bestanden hat, darf zu einer zweiten
-Prüfung erst zugelassen werden, nachdem er den Unterricht des letzten Jahres wiederholt hat.
-4
+<sup>3</sup> Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und mit Zustimmung der Aufsichtsperson verlassen werden.
 
-412.116
-2
-Bei der zweiten Prüfung ist der Kandidat von jenen Fächern befreit, in
-denen er bei der ersten Prüfung mindestens die Note 5 erreicht hat.
-3
-Kandidaten, die die Prüfung zweimal nicht bestanden haben, werden
-nicht mehr zugelassen.
+<sup>4</sup> Es darf nur das von der Schulleitung ausgeteilte Schreibpapier benützt werden.
 
-§ 15
-Diplomzeugnis
-Das Diplomzeugnis enthält:
-a) den Vermerk: «Dieses Diplom wird vom Bund als Prüfungsausweis im
-Sinne von Art. 47 des Bundesgesetzes über die Berufsbildung anerkannt»;
-b) Name, Vorname, Heimatort (für Ausländer: Staatsangehörigkeit und Geburtsort) und Geburtsdatum des Inhabers;
-c) Fächernoten gemäss § 6 mit einem besonderen Hinweis auf Wahlpflichtfächer;
-d) Punktzahl;
-f) Unterschrift der Vorsteherin oder des Vorstehers der Direktion für Bildung und Kultur1) sowie den Amtsstempel der Direktion für Bildung und
-Kultur1).
-§ 16
-Rechtsmittel
-1
-Gegen Verfügungen und Entscheide im Zusammenhang mit den Diplomprüfungen kann innert 20 Tagen seit der Mitteilung bei der Prüfungskommission Einsprache erhoben werden.
-2
-Gegen Entscheide der Prüfungskommission kann innert 20 Tagen seit
-der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
-§ 17
-Schlussbestimmungen
-1
-Dieses Reglement findet erstmals für die Diplomprüfungen 1992 Anwendung.
-2
-Mit dem Inkrafttreten dieses Reglementes wird die Verordnung IV
-zum Schulgesetz (Diplomprüfungen an privaten Handelsmittelschulen) vom
-28. Januar 19712) aufgehoben.
-Vom Regierungsrat genehmigt am 27. Februar 1990.
-Vom Bundesamt für Industrie, Gewerbe und Arbeit genehmigt
-am 19. März 1990.
-1)
-2)
+<sup>5</sup> Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen.
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-GS 20, 13
+# 2. Organe
 
-5
-2. A. – 1. 1. 2007 – 0
+###### § 3 Prüfungskommission
+
+<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Prüfungskommission. Sie setzt sich zusammen aus der Leiterin bzw. dem Leiter des Amtes für Mittelschulen (Präsident), zwei Vertreterinnen und Vertretern der Schulkommission und einer Vertretung der Schulleitung.
+
+<sup>2</sup> Die Prüfungskommission hat insbesondere folgende Aufgaben:
+
+- a) Beaufsichtigung der Prüfungen;
+- b) Entscheid über Gesuche betreffend Prüfungserleichterungen wegen einer Behinderung;
+- c) Bestimmung der Prüfungsexpertinnen und -experten;
+- d) Entscheid über Sanktionen bei Unregelmässigkeiten;
+- e) Entscheid über das Bestehen der Prüfungen auf Antrag der Rektorin bzw. des Rektors;
+- f) Entscheid über Einsprachen.
+
+<sup>3</sup> In dringenden Fällen bestimmt die Direktion für Bildung und Kultur die Expertinnen und Experten.
+
+###### § 4 Prüfungskonferenz
+
+<sup>1</sup> Die Prüfungskonferenz setzt sich zusammen aus der Rektorin bzw. dem Rektor, einem Mitglied der Prüfungskommission sowie aus jenen Lehrpersonen, welche die Prüfungen abgenommen oder in den für die Fachnoten relevanten Fächern den abschliessenden Unterricht erteilt haben.
+
+<sup>2</sup> Die Rektorin bzw. der Rektor leitet die Prüfungskonferenz.
+
+<sup>3</sup> Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf Korrektheit.
+
+###### § 5 Fachlehrpersonen und Expertinnen bzw. Experten
+
+<sup>1</sup> Die Fachlehrperson nimmt als Examinierende die Prüfungen ab.
+
+<sup>2</sup> Die Expertinnen und Experten sind in der Regel Fachleute des entsprechenden Prüfungsfachs. Sie begutachten die schriftlichen Prüfungsarbeiten und überwachen den ordnungsgemässen Ablauf der mündlichen Prüfungen.
+
+<sup>3</sup> Fachlehrperson und Expertin bzw. Experte setzen gemeinsam sowohl die Prüfungsnoten als auch die Fachnote.
+
+# 3. Handelsdiplom
+
+###### § 6 Prüfungszweck
+
+<sup>1</sup> Die Prüfung soll feststellen, ob die Kandidatinnen und Kandidaten die notwendigen Fähigkeiten und Kompetenzen für die Arbeit in der Praxis erlangt haben.
+
+###### § 7 Organisation
+
+<sup>1</sup> Zu den Prüfungen werden Kandidatinnen und Kandidaten zugelassen, die drei Jahreskurse an einer vom Bund anerkannten Handels- oder Wirtschaftsmittelschule besucht haben, wovon mindestens die letzten zwei Semester an der Wirtschaftsmittelschule der betreffenden Schule. Über Ausnahmen entscheidet die Prüfungskommission.
+
+<sup>2</sup> Die Prüfungen finden am Ende der letzten Klasse statt. Einzelne Prüfungen können früher angesetzt werden. Die Prüfungskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+
+<sup>3</sup> Die Prüfungstermine sind dem Bundesamt für Berufsbildung und Technologie sowie der Prüfungskommission rechtzeitig bekannt zu geben.
+
+<sup>4</sup> Die Anmeldung ist innerhalb der festgesetzten Frist dem Rektorat einzureichen. Gleichzeitig ist die Prüfungsgebühr zu entrichten.
+
+###### § 8 Fächer
+
+<sup>1</sup> Für die Erteilung des Handelsdiploms sind die Noten in folgenden Fächern massgebend:
+
+- a) Deutsch
+- b) Französisch
+- c) Englisch
+- d) Wirtschaft und Recht
+- e) Rechungswesen
+- f) IKA (Information, Kommunikation, Administration)
+- g) Geschichte und Geografie
+- h) Mathematik
+- i) Naturwissenschaften
+
+###### § 9 Schriftliche Prüfungen
+
+<sup>1</sup> Die schriftlichen Prüfungen erstrecken sich auf die Fächer Deutsch, Französisch, Englisch, Wirtschaft und Recht, Rechungswesen, IKA (Information, Kommunikation, Administration) und Mathematik.
+
+<sup>2</sup> Die Dauer der schriftlichen Prüfungen beträgt in der Regel drei Stunden.
+
+<sup>3</sup> Die Fachlehrpersonen stellen die Aufgaben, gestützt auf den Rahmenlehrplan und auf die Lehrpläne. Sie stellen die Aufgaben der Expertin bzw. dem Experten zu.
+
+<sup>4</sup> Das Rektorat bezeichnet diejenigen Lehrpersonen, die als Aufsichtspersonen für die korrekte Durchführung der Prüfung verantwortlich sind.
+
+<sup>5</sup> Die Fachlehrperson korrigiert und bewertet die schriftlichen Prüfungen. Sie stellt die korrigierten Prüfungen der Expertin bzw. dem Experten rechtzeitig vor den mündlichen Prüfungen mit dem Beurteilungsantrag zu.
+
+###### § 10 Mündliche Prüfungen
+
+<sup>1</sup> Die mündliche Prüfung erstreckt sich auf die Fächer Deutsch, Französisch, Englisch, Geografie oder Geschichte.
+
+<sup>2</sup> Die mündlichen Prüfungen dauern 15 Minuten.
+
+<sup>3</sup> Die Kandidatinnen und Kandidaten sind in der Regel in mindestens zwei Teilgebieten zu prüfen.
+
+<sup>4</sup> Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson.
+
+###### § 11 Notenskala
+
+<sup>1</sup> Die Leistungen werden in allen Fächern mit den Noten von 6,0 bis 1,0 bewertet. 6,0 ist die beste, 1,0 ist die schlechteste Note. 6,0 bis 4,0 sind Noten für genügende Leistungen; Noten unter 4,0 bezeichnen ungenügende Leistungen. Andere als halbe Zwischennoten sind nicht zulässig.
+
+###### § 12 Noten
+
+<sup>1</sup> Prüfungsfreie Fächer: Die Fachnote dieser Fächer wird berechnet, indem der Durchschnitt der Semesternoten aus den letzten beiden Zeugnisnoten, in denen das Fach unterrichtet wurde, gerundet wird. Liegt der Durchschnitt genau in der Mitte zwischen einer und einer halben Note, entscheidet die Lehrperson über Auf- oder Abrunden.
+
+<sup>2</sup> Prüfungsfächer
+
+- a) Die Erfahrungsnote entspricht dem arithmetischen Mittel aus den letzten beiden Semestern, in denen das Fach unterrichtet wurde. Die Erfahrungsnote wird auf eine Dezimale gerundet.
+- b) Wird ein Fach schriftlich und mündlich geprüft, ist die Prüfungsnote das arithmetische Mittel der Noten der schriftlichen und mündlichen Prüfung; sie wird auf halbe Noten gerundet.
+- c) Die Prüfungsnote in den nur schriftlich oder mündlich geprüften Fächern entspricht der in der Prüfung erteilten Note (auf halbe Noten gerundet).
+- d) Die Fachnote entspricht dem arithmetischen Mittel aus der Erfahrungs- und der Prüfungsnote und wird auf eine Dezimalstelle gerundet.
+
+<sup>3</sup> Das arithmetische Mittel aller Fachnoten ist die Gesamtnote. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
+
+<sup>4</sup> Besondere Fälle: Alle nicht speziell mit diesem Reglement aufgezeigten Fälle werden von den Schulleitungen in Rücksprache mit der Leiterin bzw. dem Leiter des Amtes für Mittelschulen geregelt.
+
+###### § 13 Bestehensnorm
+
+<sup>1</sup> Das Handelsdiplom wird erteilt, wenn
+
+- a) der Durchschnitt aus allen Noten (= Gesamtnote) mindestens den Wert von 4,0 erreicht;
+- b) nicht mehr drei Fachnoten ungenügend sind;
+- c) die Summe aller Notenabweichungen von 4,0 nach unten nicht mehr als 3 Punkte beträgt. Falls die Notenabweichung bereits bei den früher angesetzten Prüfungen mehr als 3 Punkte beträgt, muss das entsprechende Schuljahr wiederholt werden.
+
+###### § 14 Wiederholen der Prüfung
+
+<sup>1</sup> Kandidatinnen und Kandidaten, die die Prüfung nicht bestanden haben, dürfen zu einer zweiten Prüfung erst zugelassen werden, nachdem sie den Unterricht des letzten Jahres wiederholt haben.
+
+<sup>2</sup> Bei der zweiten Prüfung sind sie von jenen Fächern befreit, in denen sie bei der ersten Prüfung mindestens die Fachnote 5,0 erreicht haben.
+
+<sup>3</sup> Kandidatinnen und Kandidaten, die an den privaten Wirtschaftsmittelschulen im Kanton Zug oder an einer gleichwertigen Schule zweimal die Prüfung nicht bestanden haben, werden nicht mehr zugelassen.
+
+###### § 15 Handelsdiplom
+
+<sup>1</sup> Das Handelsdiplom enthält
+
+- a) den Vermerk «Dieses Handelsdiplom wird vom Bund als Prüfungsausweis im Sinne von Artikel 16.2 des Bundesgesetzes über die Berufsbildung anerkannt»;
+- b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und Geburtsdatum der Inhaberin bzw. des Inhabers;
+- c) die Art der Prüfung;
+- d) die Fächernoten gemäss § 8;
+- e) die Punktzahl;
+- f) die Unterschriften der Vorsteherin oder des Vorstehers der Direktion für Bildung und Kultur und der Rektorin oder des Rektors der Wirtschaftsmittelschule sowie den Amtsstempel der kantonalen Direktion für Bildung und Kultur.
+
+# 4. Schlussbestimmungen
+
+###### § 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement über die Diplomprüfungen an den privaten Handelsmittelschulen im Kanton Zug vom 11. Dezember 1989[^4] wird am 31. Dezember 2008 aufgehoben.
+
+###### § 17 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2009 in Kraft.
+
+GS 29, 1037
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 12.12.2008 | 01.01.2009 | Erlass | Erstfassung | GS 29, 1037 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.12.2008 | 01.01.2009 | Erstfassung | GS 29, 1037 |
+
+[^1]: SR 412.10
+[^2]: BGS 413.11
+[^3]: BGS 414.11
+[^4]: GS 23, 487
