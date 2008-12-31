@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 1° gennaio 2008)
+del 20 giugno 1952 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
@@ -84,9 +84,12 @@ b.
 i generi o le nuore del capo d’azienda, che verosimilmente assumeranno
 l’azienda in proprio.
 
-3 I lavoratori agricoli stranieri hanno diritto agli assegni familiari soltanto se soggiornano in Svizzera con la famiglia (art. 13 cpv. 2 LPGA9). Il Consiglio federale
-può, tuttavia, ordinare il pagamento degli assegni anche per i figli residenti all’estero
-e stabilire, in tale caso, la riserva della reciprocità.
+3 I lavoratori agricoli hanno diritto agli assegni per l’economia domestica soltanto se
+
+dimorano in Svizzera con la loro famiglia (art. 13 cpv. 2 LPGA9). Il versamento di
+assegni per i figli e di assegni di formazione per i figli residenti all’estero è retto
+dall’articolo 4 capoverso 3 della legge federale del 24 marzo 200610 sugli assegni
+familiari (LAFam).11
 4 Il Consiglio federale emana disposizioni particolari sulle nozioni di azienda agri-
 
 cola e di lavoratore agricolo.
@@ -94,25 +97,22 @@ Art. 2
 
 Specie di assegni; importi
 
-1 Gli assegni familiari ai lavoratori agricoli consistono in un assegno per l’economia
+1 Gli assegni familiari per i lavoratori agricoli comprendono un assegno per l’econo-
 
-domestica e in assegni per i figli.
-2 L’assegno per l’economia domestica è di 100 franchi il mese.10
-3 L’assegno per i figli è pagato per ogni figlio ai sensi dell’articolo 9. Esso ammonta
+mia domestica, nonché assegni per i figli e assegni di formazione secondo l’articolo 3 capoverso 1 LAFam12.13
+2 L’assegno per l’economia domestica è di 100 franchi il mese.14
+3 Gli importi degli assegni per i figli e degli assegni di formazione corrispondono a
 
-a 190 franchi al mese nella regione di pianura e a 210 franchi al mese nella regione
-di montagna.11
-4 Il Consiglio federale adatta periodicamente gli ammontari degli assegni per i figli,
+quelli minimi stabiliti nell’articolo 5 capoversi 1 e 2 LAFam15; nelle regioni di montagna tali importi sono aumentati di 20 franchi.16
+4 …17
 
-tenendo conto dell’evoluzione economica e di quella degli ammontari previsti nelle
-leggi cantonali sugli assegni familiari.12
 Art. 3
 
 Assegno per l’economia domestica
 
 1 Hanno diritto all’assegno per l’economia domestica:
 
-a.13 i lavoratori agricoli che vivono in comunione domestica con il coniuge o con
+a.18 i lavoratori agricoli che vivono in comunione domestica con il coniuge o con
 i figli;
 
 9
@@ -120,8 +120,36 @@ i figli;
 11
 12
 13
+14
+15
+16
+17
+
+18
 
 2
+
+RS 830.1
+RS 836.2
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+RS 836.2
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+Nuovo testo giusta il n. I della LF del 14 dic. 1973, in vigore dal 1° apr. 1974
+(RU 1974 689; FF 1973 I 1151).
+RS 836.2
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2; RU 2008 6255).
+Introdotto dal n. I della LF del 16 dic. 1983 (RU 1984 350; FF 1983 IV 205). Abrogato
+dal n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, con effetto dal
+1° gen. 2009 (RS 836.2).
+Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
+(RU 1980 276 280; FF 1979 II 693).
+
+Assegni familiari nell'agricoltura. LF
+
+836.1
 
 b.
 
@@ -134,24 +162,10 @@ c.
 i lavoratori agricoli che vivono nell’economia domestica del datore di lavoro
 con il loro coniuge o con i loro figli.
 
-RS 830.1
-Nuovo testo giusta il n. I della LF del 14 dic. 1973, in vigore dal 1° apr. 1974
-(RU 1974 689; FF 1973 I 1151).
-Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2008 323 324; FF 2006 5815).
-Introdotto dal n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
-(RU 1980 276 280; FF 1979 II 693).
-
-Assegni familiari nell'agricoltura – LF
-
-836.1
-
 2 Se ambedue i coniugi hanno diritto all’assegno per l’economia domestica come
 
 lavoratori agricoli, sarà pagato un solo assegno, spettante, per metà a ciascun coniuge. Di regola, i due importi sono versati insieme. L’assenza temporanea del coniuge
-o dei figli dalla comunione domestica non pregiudica il diritto all’assegno.14
+o dei figli dalla comunione domestica non pregiudica il diritto all’assegno.19
 3 I lavoratori agricoli vedovi senza figli hanno diritto all’assegno per l’economia
 
 domestica fintanto che conservano, dopo la morte del coniuge, la loro economia
@@ -160,7 +174,15 @@ domestica, ma al massimo per la durata di un anno.
 
 cui è costituita l’economia domestica. Esso si estingue alla fine del mese in cui
 l’economia domestica è sciolta.
-Art. 4
+Art. 420
+
+Diritto agli assegni familiari
+
+Per la manodopera a contratto fisso sono versati soltanto assegni interi. Ha diritto
+agli assegni chi paga i contributi AVS su un reddito annuo da attività lucrativa pari
+almeno alla metà dell’importo annuo della rendita completa minima di vecchiaia
+dell’AVS.
+Art. 4a21
 
 Pagamento del salario in uso nella località
 
@@ -168,8 +190,25 @@ Il versamento degli assegni familiari è subordinato alla condizione che il sala
 pagato dal datore di lavoro corrisponda almeno alle aliquote in uso nella località per
 i lavoratori agricoli.
 
-2. Assegni familiari per gli agricoltori indipendenti15
-Art. 516
+19
+20
+21
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
+(RU 1984 350 352; FF 1983 IV 205).
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+Introdotto dal n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore dal
+1° gen. 2009 (RS 836.2).
+
+3
+
+836.1
+
+Assegni familiari
+
+2. Assegni familiari per gli agricoltori indipendenti22
+Art. 523
 
 Persone aventi diritto
 
@@ -180,163 +219,126 @@ gli alpigiani indipendenti.
 2 Il Consiglio federale definisce le nozioni di attività agricola esercitata a titolo prin-
 
 cipale o accessorio e di attività di alpigiano.
-Art. 617
+Art. 624
 
 Delimitazione delle regioni di montagna
 
 Le disposizioni concernenti il catasto della produzione agricola sono determinanti
 per l’assegnazione delle aziende alla regione di montagna.
-
-14
-15
-16
-17
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
-Nuova espr. giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008 (RU 2008
-323 324; FF 2006 5815). Di detta modifica é stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2008 323 324; FF 2006 5815).
-Nuovo testo giusta il n. 114 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-3
-
-836.1
-
-Assegni familiari
-
-Art. 718
+Art. 725
 
 Specie e ammontare degli assegni
 
-1 L’assegno familiare per gli agricoltori indipendenti consiste in un assegno per i
-
-figli pagato per ogni figlio ai sensi dell’articolo 9. Esso ammonta a 190 franchi al
-mese nella regione di pianura e a 210 franchi al mese nella regione di montagna.19
-2 Il Consiglio federale adatta periodicamente gli ammontari degli assegni per i figli,
-
-tenendo conto dell’evoluzione economica e di quella degli ammontari previsti nelle
-leggi cantonali sugli assegni familiari.
+Gli assegni familiari per gli agricoltori indipendenti comprendono gli assegni per i
+figli e gli assegni di formazione secondo l’articolo 3 capoverso 1 LAFam26. Gli
+importi di questi assegni corrispondono a quelli stabiliti nell’articolo 5 capoversi 1
+e 2 LAFam; nelle regioni di montagna tali importi sono aumentati di 20 franchi.
 Art. 8
 
 Compensazione
 
 Gli assegni familiari agli agricoltori indipendenti possono essere compensati con le
-quote e i contributi dovuti dagli stessi conformemente alla legge federale del 20
-dicembre 194620 su l’assicurazione per la vecchiaia e per i superstiti (detta qui di
+quote e i contributi dovuti dagli stessi conformemente alla legge federale del
+20 dicembre 194627 su l’assicurazione per la vecchiaia e per i superstiti (detta qui di
 seguito «legge sull’AVS») e all’articolo 18 della presente legge.
 
-3. Disposizioni comuni
-Art. 921
-
-Assegno per i figli
-
-1 Gli assegni sono pagati per ogni figlio sino al compimento dei 16 anni d’età. Il
-
-diritto all’assegno dura fino al compimento dei 25 anni per i figli che sono agli studi
-o a tirocinio e fino al compimento dei 20 anni per quelli che per malattia o infermità
-sono incapaci di guadagnare e non ricevono una rendita intera dall’assicurazione per
-l’invalidità.
-2 Sono considerati figli anche:
-
-a.
-
-gli affiliati;
-
-b.
-
-i fratelli e le sorelle dell’avente diritto agli assegni, che sono da questo mantenuti in misura preponderante.
-
-3 Per lo stesso figlio può essere concesso solo un assegno.
-4 Se, giusta la presente legge o altre disposizioni, parecchie persone hanno diritto
-
-all’assegno per uno stesso figlio, tale diritto spetta:
-
-18
-19
-20
-21
-
-4
-
-a.
-
-alla persona che custodisce il figlio;
-
-b.
-
-al titolare dell’autorità parentale;
-
-c.
-
-alla persona che provvede preponderantemente a mantenere il figlio.
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
-Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2008 323 324; FF 2006 5815).
-RS 831.10
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
-(RU 1980 276 280; FF 1979 II 693).
-
-Assegni familiari nell'agricoltura – LF
-
-836.1
-
-5 Se dei coniugi viventi in comunione domestica hanno entrambi diritto all’assegno,
-quest’ultimo spetta, per metà, a ciascun coniuge. Di regola, i due importi sono versati insieme.22
-6 ...23
-7 Il diritto all’assegno per i figli nasce il primo giorno del mese nel corso del quale il
-
-figlio è nato. Esso si estingue alla fine del mese in cui cessano di essere adempite le
-condizioni per il godimento dell’assegno.
-Art. 1024
-
-Divieto di cumulare gli assegni; durata del diritto all’assegno
-
-1 I lavoratori agricoli, gli agricoltori indipendenti e gli alpigiani indipendenti hanno
-
-diritto ad assegni familiari conformemente alla presente legge soltanto se non riscuotono già altri assegni dello stesso genere per lo stesso figlio. Nessuno può ricevere
-simultaneamente gli assegni familiari come lavoratore agricolo, come agricoltore
-indipendente e come alpigiano indipendente. Il Consiglio federale disciplina i dettagli di questo concorso di diritti.25
-2 Gli agricoltori indipendenti che esercitano la propria attività a titolo principale pur
-
-avendo un’attività accessoria temporanea hanno diritto agli assegni anche per la
-durata di quest’ultima attività, salvo che ricevano già altri assegni familiari. Se sono
-assunti temporaneamente come lavoratori agricoli, possono scegliere per questo
-periodo tra i due generi di assegni.
-3 Gli agricoltori indipendenti che esercitano l’attività accessoriamente e gli alpigiani
-
-hanno diritto agli assegni familiari soltanto per il periodo di lavoro nel proprio
-podere agricolo o sull’alpe. Essi non possono pretendere gli assegni per un figlio che
-già dà diritto ad altri assegni familiari.
-4 Il diritto agli assegni familiari sussiste anche durante il congedo di maternità secon-
-
-do l’articolo 329f del Codice delle obbligazioni26.27
-Art. 11 e 1228
-
 22
+
 23
 24
 25
 26
 27
-28
 
-Nuovo testo giusta il n. I della LF del 16 dic. 1983, in vigore dal 1° apr. 1984
-(RU 1984 350 352; FF 1983 IV 205).
-Abrogato dal n. I della LF del 16 dic. 1983 (RU 1984 350; FF 1983 IV 205).
-Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
-(RU 1980 276 280; FF 1979 II 693).
+4
+
+Nuova espr. giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2008 323 324; FF 2006 5815). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2008 323 324; FF 2006 5815).
-RS 220
-Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005
-(RU 2005 1429 1437; FF 2202 6713, 2003 1014 2529).
-Abrogati dal n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali (RS 830.1).
+Nuovo testo giusta il n. 114 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2; RU 2008 6255).
+RS 836.2
+RS 831.10
+
+Assegni familiari nell'agricoltura. LF
+
+836.1
+
+3. Disposizioni comuni
+Art. 928
+
+Assegni per i figli e assegni di formazione
+
+1 Danno diritto agli assegni per i figli e agli assegni di formazione secondo l’artico-
+
+lo 3 capoverso 1 LAFam29 le persone di cui all’articolo 4 capoverso 1 LAFam.
+2 Le seguenti disposizioni della LAFam, con le relative deroghe alla LPGA30, si
+applicano per analogia:
+
+a.
+
+articolo 6 (divieto del cumulo degli assegni);
+
+b.
+
+articolo 7 (concorso di diritti);
+
+c.
+
+articolo 8 (assegni familiari e contributi di mantenimento);
+
+d.
+
+articolo 9 (versamento a terzi);
+
+e.
+
+articolo 10 (esclusione dell’esecuzione forzata).
+
+Art. 1031
+
+Esercizio concomitante delle attività di lavoratore agricolo
+e di piccolo contadino32
+
+1 I lavoratori agricoli, gli agricoltori indipendenti e gli alpigiani indipendenti hanno
+diritto ad assegni familiari conformemente alla presente legge soltanto se non riscuotono già altri assegni dello stesso genere per lo stesso figlio. Nessuno può ricevere
+simultaneamente gli assegni familiari come lavoratore agricolo, come agricoltore
+indipendente e come alpigiano indipendente. Il Consiglio federale disciplina i dettagli di questo concorso di diritti.33
+2 Gli agricoltori indipendenti che esercitano la loro attività a titolo principale e sono
+
+temporaneamente attivi come lavoratori agricoli possono scegliere per questo periodo tra i due tipi di assegni familiari.34
+3 Gli agricoltori indipendenti che esercitano la loro attività a titolo accessorio e gli
+
+alpigiani hanno diritto agli assegni familiari soltanto per il periodo di lavoro nel
+proprio podere agricolo o sull’alpe.35
+
+28
+29
+30
+31
+32
+33
+34
+35
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+RS 836.2
+RS 830.1
+Nuovo testo giusta il n. I della LF del 14 dic. 1979, in vigore dal 1° apr. 1980
+(RU 1980 276 280; FF 1979 II 693).
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2008 323 324; FF 2006 5815).
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
 
 5
 
@@ -344,12 +346,17 @@ assicurazioni sociali (RS 830.1).
 
 Assegni familiari
 
+4 Il diritto agli assegni familiari sussiste anche durante il congedo di maternità secon-
+
+do l’articolo 329f del Codice delle obbligazioni36.37
+Art. 11 e 1238
+
 II. Organizzazione
 Art. 13
 
 Compiti delle casse di compensazione
 
-La fissazione e il versamento degli assegni familiari, nonché la riscossione dei contributi dei datori di lavoro in conformità dell’articolo 18, spettano alle casse cantonali di compensazione istituite in virtù dell’articolo 61 della legge sull’AVS29 (dette
+La fissazione e il versamento degli assegni familiari, nonché la riscossione dei contributi dei datori di lavoro in conformità dell’articolo 18, spettano alle casse cantonali di compensazione istituite in virtù dell’articolo 61 della legge sull’AVS39 (dette
 qui di seguito «casse di compensazione»).
 Art. 14
 
@@ -358,13 +365,11 @@ Richiesta e versamento degli assegni familiari
 1 Chi pretende gli assegni familiari deve farne richiesta alla cassa di compensazione
 
 competente.
-2 In deroga all’articolo 19 capoverso 1 LPGA30, gli assegni familiari devono essere
+2 In deroga all’articolo 19 capoverso 1 LPGA40, gli assegni familiari devono essere
 
 versati trimestralmente agli agricoltori indipendenti occupati principalmente
-nell’agricoltura e alla fine dell’anno agli agricoltori indipendenti occupati accessoriamente nell’agricoltura e agli alpigiani.31
-3 Se gli assegni familiari non sono usati a favore delle persone cui sono destinati,
-queste o i loro rappresentanti legali possono, in deroga all’articolo 20 capoverso 1
-LPGA, chiederne il versamento diretto anche se non dipendono dall’assistenza pubblica.32
+nell’agricoltura e alla fine dell’anno agli agricoltori indipendenti occupati accessoriamente nell’agricoltura e agli alpigiani.41
+3 …42
 
 Art. 15
 
@@ -377,38 +382,44 @@ con l’Ufficio centrale di compensazione dell’assicurazione per la vecchiaia 
 superstiti.
 2 Per il regolamento dei conti e dei pagamenti sono applicabili per analogia le dispo-
 
-sizioni della legge sull’AVS33.
-Art. 16
+sizioni della legge sull’AVS43.
 
-Revisione delle casse e controllo dei datori di lavoro
-
-La revisione delle casse e gli eventuali controlli dei datori di lavoro in conformità
-dell’articolo 68 della legge sull’AVS34 devono estendersi anche all’esecuzione della
-presente legge.
-
-29
-30
-31
-32
-33
-34
+36
+37
+38
+39
+40
+41
+42
+43
 
 6
 
+RS 220
+Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003, in vigore dal 1° lug. 2005
+(RU 2005 1429 1437; FF 2202 6713, 2003 1014 2529).
+Abrogati dal n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali (RS 830.1).
 RS 831.10
 RS 830.1
 Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-RS 831.10
+Abrogato dal n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, con effetto dal
+1° gen. 2009 (RS 836.2).
 RS 831.10
 
-Assegni familiari nell'agricoltura – LF
+Assegni familiari nell'agricoltura. LF
+
+Art. 16
 
 836.1
 
-Art. 1735
+Revisione delle casse e controllo dei datori di lavoro
+
+La revisione delle casse e gli eventuali controlli dei datori di lavoro in conformità
+dell’articolo 68 della legge sull’AVS44 devono estendersi anche all’esecuzione della
+presente legge.
+Art. 1745
 
 III. Finanziamento
 Art. 18
@@ -418,7 +429,7 @@ Assegni familiari ai lavoratori agricoli
 1 I datori di lavoro nell’agricoltura devono pagare un contributo pari al 2 per cento
 
 dei salari in contanti e in natura versati al loro personale agricolo sempre che per
-detti salari siano dovuti contributi in conformità della legge sull’AVS36.37
+detti salari siano dovuti contributi in conformità della legge sull’AVS46.47
 2I
 
 contributi alle spese di amministrazione previsti nell’articolo 69 della legge
@@ -427,14 +438,14 @@ in conformità del capoverso 1.
 
 3 Per la riscossione dei contributi arretrati sono applicabili le disposizioni della legge
 
-sull’AVS, comprese le rispettive deroghe alla LPGA38.39
+sull’AVS, comprese le rispettive deroghe alla LPGA48.49
 4 La parte delle spese, incluse le spese di amministrazione, sostenute dalle casse di
 
 compensazione per il versamento degli assegni familiari, per quanto non sia coperta
 dai contributi dei datori di lavoro, è assunta per due terzi dalla Confederazione e per
 un terzo dai Cantoni. I Cantoni possono far partecipare i Comuni al pagamento del
-loro contributo.40
-Art. 1941
+loro contributo.50
+Art. 1951
 
 Assegni familiari agli agricoltori indipendenti
 
@@ -442,24 +453,17 @@ Le spese derivanti dal versamento degli assegni familiari agli agricoltori indip
 versamento di detti assegni, sono assunte per due terzi dalla Confederazione e per un
 terzo dai Cantoni. I Cantoni possono far partecipare i Comuni al pagamento del loro
 contributo.
-Art. 20
 
-Riserva per l’ordinamento degli assegni familiari ai lavoratori
-agricoli e agli agricoltori indipendenti
+44
+45
+46
+47
+48
+49
+50
+51
 
-1 Una riserva per l’ordinamento degli assegni familiari ai lavoratori agricoli e agli
-agricoltori indipendenti è costituita mediante prelevamento di un terzo del Fondo
-previsto dall’articolo 1 capoverso 1 lettera c del decreto federale del 24 marzo
-194742 che istituisce speciali fondi prelevati dalle entrate dei fondi centrali di compensazione.
-35
-36
-37
-38
-39
-40
-41
-42
-
+RS 831.10
 Abrogato dal n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
 RS 831.10
@@ -470,21 +474,28 @@ Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte gene
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Nuovo testo giusta il n. I della LF del 20 dic. 1957 (RU 1958 195).
 Nuovo testo giusta il n. I della LF del 20 dic. 1957 (RU 1958 195).
-RS 834.2
 
 7
 
 836.1
+Art. 20
 
 Assegni familiari
 
+Riserva per l’ordinamento degli assegni familiari ai lavoratori
+agricoli e agli agricoltori indipendenti
+
+1 Una riserva per l’ordinamento degli assegni familiari ai lavoratori agricoli e agli
+agricoltori indipendenti è costituita mediante prelevamento di un terzo del Fondo
+previsto dall’articolo 1 capoverso 1 lettera c del decreto federale del 24 marzo
+194752 che istituisce speciali fondi prelevati dalle entrate dei fondi centrali di compensazione.
 2 La riserva è alimentata mediante un versamento annuo stabilito dal Consiglio fede-
 
 rale ma assommante almeno al 4 per cento dell’ammontare della medesima all’inizio
-dell’anno.43
-3 ...44
+dell’anno.53
+3 …54
 
-Art. 2145
+Art. 2155
 
 Contributi dei Cantoni
 
@@ -496,90 +507,93 @@ pagati nel Cantone.
 versamento di cui all’articolo 20 capoverso 2.
 
 IV. Contenzioso e disposizioni penali
-Art. 2246
+Art. 2256
 
 Particolarità concernenti il contenzioso
 
-1 In deroga all’articolo 58 capoverso 1 LPGA47, i ricorsi sono giudicati dal tribunale
+1 In deroga all’articolo 58 capoverso 1 LPGA57, i ricorsi sono giudicati dal tribunale
 
 delle assicurazioni del luogo della cassa di compensazione.
 2 In deroga all’articolo 58 capoverso 2 LPGA , i ricorsi di persone all’estero sono
 giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
 che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui
 ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e
-3 LAVS48 è applicabile per analogia.49
+3 LAVS58 è applicabile per analogia.59
 
-Art. 23
+52
+53
+54
 
-Disposizioni penali
+55
 
-Gli articoli 87 a 91 della legge sull’AVS50 sono applicabili alle persone che violano
-le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
-
-43
-44
-
-45
-
-46
-47
-48
-49
-50
+56
+57
+58
+59
 
 8
 
+RS 834.2
 Nuovo testo giusta il n. I della LF del 10 ott. 1969, in vigore dal 1° gen. 1970
 (RU 1970 73 74; FF 1969 I 769).
 Abrogato dal n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Nuovo testo giusta il n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
 RS 831.10
 Nuovo testo giusta il n. 114 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 831.10
 
-Assegni familiari nell'agricoltura – LF
+Assegni familiari nell'agricoltura. LF
+
+Art. 23
 
 836.1
 
-V.51 Relazione con il diritto europeo
-Art. 23a52
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7153 e in relazione
+Disposizioni penali
+
+Gli articoli 87 a 91 della legge sull’AVS60 sono applicabili alle persone che violano
+le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
+
+V.61 Relazione con il diritto europeo
+Art. 23a62
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7163 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-l’Accordo del 21 giugno 199954 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200455
+l’Accordo del 21 giugno 199964 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200465
 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
-europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7256 nella loro
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7266 nella loro
 versione aggiornata;
 
-b.57 la Convenzione del 4 gennaio 196058 istitutiva dell’Associazione europea di
+b.67 la Convenzione del 4 gennaio 196068 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
 la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-51
+60
+61
 
-52
+62
 
-53
+63
 
-54
-55
-56
+64
+65
+66
 
-57
-58
+67
+68
 
+RS 831.10
 Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
@@ -600,7 +614,7 @@ di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 
 9
@@ -609,36 +623,21 @@ RS 0.632.31
 
 Assegni familiari
 
-VI.59 Disposizioni esecutive e finali
-Art. 2460
+VI.69 Disposizioni esecutive e finali
+Art. 2470
 
 Relazione con il diritto cantonale
 
-1 I Cantoni possono, a complemento della presente legge:
+A complemento della presente legge, i Cantoni possono stabilire assegni più elevati
+o diversi e finanziarli riscuotendo contributi speciali.
+Art. 25 71
 
-a.
+Applicabilità della LAFam72 e della LAVS73 74
 
-stabilire assegni più elevati o d’altre specie, e imporre dei contributi per
-finanziarli;
+1 Nella misura in cui la presente legge e la LPGA75 non prevedono un’esaustiva
 
-b.
-
-udite le organizzazioni agricole, subordinare la concessione degli assegni
-familiari per gli agricoltori indipendenti a condizioni intese a migliorarne
-l’esistenza.
-
-2 Qualora gli assegni familiari che i lavoratori agricoli e gli agricoltori indipendenti
-
-ricevano in virtù delle prescrizioni cantonali, siano almeno pari a quelli previsti nella
-presente legge, il Consiglio federale può, a domanda del Governo cantonale, dichiararla inapplicabile in quel Cantone.
-Art. 25 61
-
-Applicabilità della legge sull’AVS
-
-1 Per quanto la presente legge e la LPGA62 non contengano tutte le disposizioni
-
-esecutive necessarie, sono applicabili per analogia le disposizioni della legge
-sull’AVS63.
+regolamentazione d’esecuzione, si applicano per analogia le disposizioni della
+LAFam e della LAVS.76
 2 L’articolo 49a della legge sull’AVS si applica per analogia al trattamento di dati
 
 personali; l’articolo 50a della legge sull’AVS è applicabile alla comunicazione di
@@ -654,18 +653,26 @@ Entrata in vigore ed esecuzione
 1 La presente legge entra in vigore il 1° gennaio 1953.
 2 Il Consiglio federale è incaricato di eseguirla; esso emana le disposizioni esecutive.
 
-59
-60
-61
-62
-63
+69
+70
+71
+72
+73
+74
+75
+76
 
 10
 
-Originaria sezione V.
-Nuovo testo giusta il n. I della LF del 16 mar. 1962, in vigore dal 1° lug. 1962
-(RU 1962 815 818).
+Originaria Sez. V.
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
-RS 830.1
+RS 836.2
 RS 831.10
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
+RS 830.1
+Nuovo testo giusta il n. 2 dell’all. alla L del 24 mar. 2006 sugli assegni familiari, in vigore
+dal 1° gen. 2009 (RS 836.2).
