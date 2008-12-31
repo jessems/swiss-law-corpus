@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "270.1"
 title: "Zivilprozessordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18706/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4362"
 format: "pdf"
 ---
@@ -56,17 +56,25 @@ l’autre partie reconnaît lui devoir.
 2 Il ne peut fonder son jugement sur d’autres faits que ceux que les parties
 ont allégués en procédure.
 Art. 5
+
 4. Preuve des faits
+
 1 Les parties indiquent leurs moyens de preuve à l’appui des faits qu’elles
+
 allèguent.
 2 Sauf disposition contraire de la loi, le juge peut faire administrer d’office
 les preuves nécessaires à la manifestation de la vérité.
 3 Il apprécie librement les preuves, sous réserve des dispositions légales.
 Art. 6
+
 5. Droit
+
 1 Le juge applique d’office les règles du droit.
-2 Le droit étranger est établi conformément aux dispositions de la loi
+2
+
+Le droit étranger est établi conformément aux dispositions de la loi
 fédérale sur le droit international privé.
+
 3 ...
 
 Art. 7
@@ -175,12 +183,16 @@ ils émanent.
 greffe.
 3 Le greffier atteste par une mention sur les actes des parties le jour et
 l’heure auxquels ils ont été mis à la poste ou déposés en ses mains.
-
 Art. 16
+
 2. Nombre d’exemplaires
+
 1 Les requêtes et mémoires sont produits en nombre suffisant pour le juge
+
 et chaque partie adverse, mais au moins en deux exemplaires.
+
 2 Lorsque plusieurs demandeurs ou plusieurs défendeurs ont un mandataire
+
 commun, il suffit de leur notifier un exemplaire.
 
 4
@@ -216,14 +228,23 @@ matière.
 3 Toutefois, le président du tribunal peut ordonner exceptionnellement que
 la notification soit faite par un huissier ou, au besoin, par un gendarme.
 Art. 20
+
 2. Notification par la poste
+
 1 La notification postale a lieu, en règle générale, par envoi recommandé
+
 avec accusé de réception du destinataire.
+
 2 L’accusé de réception du destinataire est annexé à l’exemplaire de l’acte
+
 qui reste en mains du juge.
+
 3 L’accusé de réception fait preuve de la notification et certifie le contenu
+
 de l’envoi.
+
 4 En cas de notification par pli recommandé ordinaire, le greffe certifie la
+
 remise à la poste sur l’exemplaire de l’acte qui reste en mains du juge.
 Art. 21
 
@@ -241,16 +262,24 @@ Code de procédure civile
 
 L’huissier du Tribunal cantonal est compétent pour procéder aux
 notifications dans les causes portées devant cette autorité.
-
 Art. 22
+
 B. Forme
+
 1 La notification consiste dans la remise d’un exemplaire de l’acte à la
+
 personne à laquelle il est adressé.
+
 2 Si le destinataire ne peut être joint, l’acte peut être remis à l’une des
+
 personnes adultes de sa demeure, à charge de communication.
+
 3 Lorsque la notification ne peut être faite au destinataire en personne,
+
 l’acte est remis sous pli fermé.
+
 4 Le tiers auquel l’acte est notifié le remet sans retard à la personne à
+
 laquelle il est destiné ; si celle-ci prolonge son absence, il en avise
 immédiatement le président du tribunal.
 Art. 23
@@ -313,8 +342,11 @@ elle est adressée, la mention des parties en cause, l’indication de l’objet
 l’audience, le lieu, le jour et l’heure de la comparution et un bref
 avertissement sur les suites légales du défaut.
 Art. 32
+
 2. Délai de citation
+
 1 Les citations doivent être notifiées dix jours au moins avant celui qui a
+
 été fixé pour la comparution.
 2 Lorsqu’il y a urgence, le président du tribunal peut citer à plus bref délai.
 3 La comparution à l’audience corrige le vice de la citation.
@@ -350,10 +382,15 @@ jours.
 2 Il ne peut en aucun cas aller au-delà de trois mois.
 3 Lorsqu’il y a urgence, il peut limiter le délai à un jour.
 Art. 35
+
 IV. Prorogation des audiences et délais
+
 1 Pour des motifs légitimes dûment établis, le président du tribunal peut
+
 proroger les audiences et les délais qu’il a fixés.
+
 2 Il ne peut qu’exceptionnellement, à la requête d’une partie et après avoir
+
 entendu l’autre, proroger plus de deux fois la même audience ou le même
 délai.
 3 Toute prorogation par convention des parties est nulle.
@@ -403,16 +440,21 @@ Art. 39
 3. Citation
 La citation donnée sur un jour férié est non avenue.
 Art. 40
+
 4. Dernier jour d’un délai
+
 1 Lorsque le dernier jour d’un délai coïncide avec un jour férié, le délai
+
 expire le premier jour ouvrable suivant.
+
 2 ...
+
 Art. 40a VIbis. Suspensions
 1 Les délais fixés par la loi ou par le juge ne courent pas :
-a) du Jeudi-Saint au dimanche après Pâques inclusivement ;
+a) du septième jour avant Pâques au septième jour après Pâques
+inclusivement ;
 b) du 15 juillet au 15 août inclusivement ;
-c) du 24 décembre au 5 janvier inclusivement.
-
+c) du 18 décembre au 2 janvier inclusivement.
 9
 
 Code de procédure civile
@@ -520,19 +562,13 @@ Les intérêts, les fruits, les frais judiciaires et les dépens qui sont récla
 comme accessoires, les droits réservés et la publication du jugement ne
 sont pas comptés pour la détermination de la valeur litigieuse.
 Art. 52
-
 D. Revenus et prestations périodiques
-
 1 Les revenus et les prestations périodiques ont la valeur du capital qu’ils
-
 représentent.
-
 2 Si leur durée est indéterminée ou illimitée, le capital est égal au montant
-
 annuel du revenu ou de la prestation multiplié par vingt, ou s’il s’agit
 d’une rente viagère par la valeur actuelle du capital correspondant à la
 rente.
-
 Art. 53
 E. Cumul de demandes
 Les divers chefs de conclusions formés par le demandeur ou par les
@@ -576,10 +612,12 @@ pour connaître de l’autre, si les deux demandes s’excluent.
 
 demande principale, la cause tout entière est transportée en l’état devant le
 juge compétent et les dépens sont réservés.
-
 Art. 57
+
 II. Compétence à raison du lieu (for)
+
 1 La compétence à raison du lieu est déterminée par la législation fédérale
+
 et par les conventions internationales.
 2 Sauf for spécial, l’action contre l’Etat est portée devant le juge de la
 capitale.
@@ -624,14 +662,15 @@ CHAPITRE III
 De l’entraide judiciaire
 Art. 78
 I. Entre juges du canton
-Le juge fribourgeois peut exercer son office, dans une cause de sa
+1 Le juge fribourgeois peut exercer son office, dans une cause de sa
 compétence, sur tout le territoire du canton.
 2 Les juges du canton sont tenus de se prêter mutuellement assistance.
-1
-
 Art. 79
+
 II. Demandes des tribunaux suisses et étrangers
+
 1 Les demandes d’entraide judiciaire des tribunaux suisses sont adressées
+
 au président du tribunal d’arrondissement dans le ressort duquel est
 domiciliée la personne visée par la demande.
 2 Les demandes d’entraide judiciaire des tribunaux étrangers doivent être
@@ -677,10 +716,12 @@ II. Substitution de parties
 1 Si une partie décède en cours de procès, ses héritiers prennent sa place.
 2 Le procès est suspendu aussi longtemps que les héritiers sont en droit de
 répudier la succession ; les cas d’urgence demeurent réservés.
-
 Art. 85
+
 2. Entre vifs
+
 1 Lorsque, par acte entre vifs, un tiers succède pendant le procès dans les
+
 droits ou les obligations de l’une des parties, l’autre n’est tenue d’accepter
 la substitution que si des garanties, reconnues suffisantes par le juge saisi,
 sont constituées pour assurer l’exécution du jugement en principal et en
@@ -738,8 +779,11 @@ Celui qui a un intérêt juridique à ce que le litige pendant entre deux partie
 soit jugé dans un sens favorable à l’une d’elles peut se joindre à celle-ci en
 tout état de cause.
 Art.92
+
 2. Forme de l’intervention
+
 1 L’intervention a lieu par une déclaration à l’audience ou par le dépôt
+
 d’un mémoire en mains du président du tribunal, qui pourvoit à sa
 notification aux deux parties.
 
@@ -752,11 +796,14 @@ Code de procédure civile
 2 L’intervenant indique les motifs de son intervention et désigne la partie à
 
 laquelle il entend se joindre.
-
 Art. 93
+
 3. Contestation
+
 1 En cas de contestation, le juge décide en la forme sommaire.
-2 Il admet l’intervention dès que l’intervenant rend son intérêt
+2
+
+Il admet l’intervention dès que l’intervenant rend son intérêt
 vraisemblable.
 3 La décision sur la recevabilité de l’intervention, rendue par une
 juridiction inférieure, peut faire l’objet d’un recours en appel, dans les dix
@@ -774,19 +821,31 @@ adverse.
 3 L’intervenant reçoit toutes les notifications faites à la partie dont il
 soutient la cause.
 Art. 95
+
 5. Procès au nom de l’intervenant
+
 1 L’intervenant a la faculté, du consentement de la partie à laquelle il se
+
 joint, de se charger du procès en son propre nom.
+
 2 Toutefois la partie adverse n’est tenue d’accepter la substitution que si
+
 des garanties, reconnues suffisantes par le juge saisi, sont constituées pour
 assurer l’exécution du jugement en principal et en accessoires.
 Art. 96
+
 II. Intervention dans l’intérêt public
+
 1 Dans les contestations où l’intérêt public est en jeu, l’Etat peut intervenir
+
 par l’organe du Ministère public.
+
 2 L’intervention du Ministère public a lieu dans les formes prévues pour
+
 l’intervention d’un tiers.
+
 3 Le Ministère public reçoit toutes les notifications faites aux parties et
+
 peut exiger la communication de tous les actes du procès.
 
 17
@@ -798,12 +857,14 @@ Code de procédure civile
 4 Il peut articuler tous moyens, accomplir tous actes de procédure, prendre
 
 toutes conclusions et former tous recours qu’il juge utiles.
-
 CHAPITRE IV
 De la dénonciation du litige
 Art. 97
+
 I. En général
+
 1 Lorsqu’une partie estime avoir, si elle succombe, une action en garantie
+
 ou en dommages-intérêts contre un tiers, ou lorsqu’elle craint d’avoir à
 répondre envers un tiers de l’issue du procès, elle peut lui dénoncer le
 litige.
@@ -812,14 +873,22 @@ un tiers et ainsi de suite.
 3 Le dénonçant n’a pas à rendre plausible un intérêt juridique à la
 dénonciation.
 Art. 98
+
 II. Mode de procéder
+
 1 La dénonciation du litige peut avoir lieu en tout état de cause.
 2 Elle est signifiée au tiers, à la requête du dénonçant, par le juge saisi du
+
 litige, qui en informe la partie adverse.
+
 3 La requête indique les causes de la dénonciation.
+
 Art. 99
+
 III. Participation du tiers
+
 1 Le dénoncé peut prendre part au procès soit en assistant le dénonçant en
+
 qualité d’intervenant, soit en lui fournissant tous moyens d’attaque ou de
 défense.
 2 Si le dénonçant y consent, le dénoncé peut prendre sa place au procès ;
@@ -858,17 +927,25 @@ pièces nécessaires à la poursuite d’une affaire, moyennant qu’elle produi
 une procuration dans un délai fixé par le juge.
 3 S’il n’est pas satisfait à cette obligation, le juge prononce la nullité des
 actes faits sans pouvoirs et condamne le mandataire aux dépens.
-Art. 103 2. Etendue de la procuration
+Art. 103
+
+2. Etendue de la procuration
+
 1 La procuration donne au mandataire le pouvoir de faire tous les actes qui
+
 ont pour but de parvenir par les voies judiciaires à la solution du litige et à
 l’exécution du jugement.
 2 Le mandataire ne peut, sans pouvoir spécial, transiger, compromettre ou
 passer expédient.
 Art. 104 3. Notification au mandataire
 Lorsqu’un mandataire est constitué, les actes judiciaires lui sont notifiés.
-Art. 105 4. Retrait ou renonciation
+Art. 105
+
+4. Retrait ou renonciation
+
 1 La partie qui retire une procuration en avise le juge et la partie adverse.
 2 Le mandataire qui renonce à une procuration en avise son constituant, le
+
 juge et la partie adverse.
 
 19
@@ -930,8 +1007,12 @@ dans le délai fixé, la cause est rayée du rôle, frais et dépens à sa charg
 le défendeur ne fait pas le complément d’avance dans le délai fixé, sa
 réponse n’est pas prise en considération.
 5 Les mêmes règles s’appliquent par analogie dans l’instance de recours.
-Art. 110 III. Avance des débours
+Art. 110
+
+III. Avance des débours
+
 1 Chaque partie avance les débours occasionnés en cours d’instance par ses
+
 réquisitions (indemnités aux témoins et aux experts, frais de commission
 rogatoire, etc.) et sa part des débours occasionnés par des réquisitions
 communes ou par des actes faits d’office par le juge. Le président du
@@ -967,11 +1048,18 @@ règle générale, solidairement; toutefois, le juge peut les répartir entre eu
 par tête ou à raison de leur intérêt dans la contestation.
 2 Le juge apprécie si l’intervenant peut être condamné aux dépens de la
 partie adverse ou s’il peut en obtenir de celle-ci.
-Art. 113 II. Attribution des dépens, recours
+Art. 113
+
+II. Attribution des dépens, recours
+
 1 Sauf les exceptions prévues par la loi, les dépens sont adjugés par le
+
 jugement final.
+
 2 Le jugement sur les dépens peut faire séparément l’objet d’un recours en
+
 appel.
+
 Art. 114 III. Contenu des dépens
 1 Les dépens comprennent :
 a) les frais judiciaires ;
@@ -981,14 +1069,24 @@ c) les honoraires et débours des avocats.
 Art. 115 IV. Titre exécutoire
 L’état des dépens définitivement réglé par le juge constitue un jugement
 exécutoire.
-Art. 116 V. Distraction
+Art. 116
+
+V. Distraction
+
 1 Les honoraires et les débours des avocats sont dus directement à ces
+
 derniers par la partie qui est condamnée aux dépens.
+
 2 Les modalités d’application sont fixées par le tarif.
+
 CHAPITRE III
 Des sûretés
-Art. 117 I. Obligation de fournir des sûretés
+Art. 117
+
+I. Obligation de fournir des sûretés
+
 1 Le demandeur est tenu, à la requête de la partie adverse, de lui fournir
+
 des sûretés pour les dépens présumés du procès :
 
 22
@@ -1008,26 +1106,42 @@ loi fédérale sur la poursuite pour dettes et la faillite.
 les sûretés qu’il a fournies ne sont dégagées que s’il y est propriétaire de
 biens immobiliers offrant une garantie suffisante.
 3 Les conventions internationales sont réservées.
-Art. 118 II. Nature des sûretés
+Art. 118
+
+II. Nature des sûretés
+
 1 Les sûretés sont fournies par le dépôt d’espèces ou par cautionnement.
 2 Le juge peut admettre un autre mode de les constituer.
-Art. 119 III. Requête
+
+Art. 119
+
+III. Requête
+
 1 La requête aux fins de sûretés, sommairement motivée et accompagnée
+
 des pièces à l’appui, est adressée par écrit au tribunal avant toute défense à
 la demande, sauf les cas où le fait qui justifie la requête a surgi en cours
 d’instance.
 2 Le président du tribunal fixe au demandeur un délai pour se déterminer.
-Art. 120 IV. Décision
+Art. 120
+
+IV. Décision
+
 1 Si le demandeur ne conteste pas son obligation de fournir des sûretés, le
+
 président du tribunal en fixe le montant et communique par écrit sa
 décision aux parties.
 2 Si l’obligation est contestée, le tribunal statue et, s’il l’admet, il fixe en
 même temps le montant des sûretés.
 3 Dans les deux cas, le juge procède en la forme sommaire ; les parties sont
 admises à faire valoir leurs moyens oralement.
-Art. 121 V. Prestation des sûretés
+Art. 121
+
+V. Prestation des sûretés
+
 1 Le juge fixe un délai pour fournir les sûretés.
 2 Si elles ne sont pas fournies dans le délai fixé, qui peut être prolongé, la
+
 demande est irrecevable et le demandeur est condamné aux frais et dépens.
 
 23
@@ -1130,13 +1244,15 @@ des preuves administrées d’office par le juge.
 3 Les frais occasionnés par le retard sont à la charge de la partie qui aurait
 été en mesure de produire les nouveaux moyens en temps utile.
 Art. 131 III. Modification de la demande
-1 Le demandeur peut modifier ses conclusions ou en prendre de plus
+Le demandeur peut modifier ses conclusions ou en prendre de plus
 amples, pourvu que les conclusions nouvelles soient en connexité juridique
 avec la demande primitive.
 2 L’allégation de faits nouveaux à l’appui des conclusions modifiées n’est
 possible que dans les limites de l’article 130 al. 2 et 3.
 3 Chaque partie peut en tout état de cause restreindre ses conclusions.
 4 Les erreurs d’écriture et de calcul peuvent toujours être rectifiées.
+1
+
 Art. 132
 
 IV. Cumul de demandes et reconvention
@@ -1281,17 +1397,25 @@ Art. 144
 A. For
 La compétence du juge de paix à raison du lieu est réglée par les
 dispositions sur le for.
-Art. 145 B. Requête, citation
+Art. 145
+
+B. Requête, citation
+
 1 La requête aux fins de conciliation indique l’objet de la contestation. Elle
+
 est adressée au juge de paix qui la communique au défendeur et cite les
 parties à bref délai.
 2 La requête peut être formulée de vive voix ; dans ce cas, la citation
 indique l’objet de la contestation.
 3 Les parties peuvent aussi comparaître spontanément devant le juge de
 paix.
-Art. 146 C. Audience
+Art. 146
+
+C. Audience
+
 1 La procédure de conciliation est orale.
 2 Les conclusions des parties sont transcrites d’office au procès-verbal.
+
 29
 
 Code de procédure civile
@@ -1318,17 +1442,27 @@ charger le juge de statuer ; sa décision est brièvement motivés ; elle peut
 faire l’objet d’un recours en appel.
 3 L’accord des parties consigné au procès-verbal a les effets d’un jugement
 exécutoire.
+Art. 150
 
-Art. 150 B. Echec de la tentative
+B. Echec de la tentative
+
 1 S’il n’y a pas conciliation, le juge en prend acte au procès-verbal.
 2 L’inscription au procès-verbal constitue l’acte de non-conciliation; il en
+
 est donné copie aux parties.
 3 Les frais de citation et d’audience sont payés par le demandeur ; ils
 suivent le sort des dépens.
-Art. 151 C. Offres
+Art. 151
+
+C. Offres
+
 1 Aucune partie ne peut plus tard opposer à l’autre les déclarations qu’elle
+
 a faites à l’audience de conciliation.
-2 Toutefois la partie qui maintient des offres et les fait consigner au procèsverbal peut s’en prévaloir plus tard.
+
+2 Toutefois la partie qui maintient des offres et les fait consigner au procès-
+
+verbal peut s’en prévaloir plus tard.
 Art. 152
 
 4. Défaut
@@ -1347,11 +1481,18 @@ Art. 153 B. Du défendeur
 1 Lorsque le défendeur fait défaut, le demandeur peut requérir l’acte de
 non-conciliation.
 2 Les frais sont réglés comme en cas d’échec de la tentative de conciliation.
-Art. 154 C. Des deux parties
+Art. 154
+
+C. Des deux parties
+
 1 Lorsque les deux parties font défaut, l’instance est périmée et les frais et
+
 dépens sont mis à la charge du demandeur.
+
 2 Le demandeur peut se faire relever du défaut conformément à l’article
+
 186 al. 2.
+
 Art. 155 5. Durée de validité de l’acte de non-conciliation
 1 L’acte de non-conciliation est valable trente jours.
 2 Si, dans ce délai, le demandeur ne porte pas la cause devant le juge
@@ -1402,10 +1543,16 @@ comme ayant été déposée à la date de la première demande.
 3 Le président peut attirer l’attention du demandeur sur l’incompétence du
 juge saisi et sur d’autres fins de non-recevoir. Le demandeur est libre de
 retirer sa demande ou d’en exiger la signification.
-Art. 160 D. Notification de la demande
+Art. 160
+
+D. Notification de la demande
+
 1 Le président fait notifier la demande au défendeur en lui fixant un délai
+
 pour produire sa réponse.
+
 2 La requête aux fins de sûretés fait tomber le délai pour la réponse. Le
+
 président fixe un nouveau délai lorsque la requête est rejetée ou lorsque les
 sûretés sont fournies (art. 117 et suivants).
 Art. 161
@@ -1438,15 +1585,22 @@ Art. 162 B. Limitation de la réponse
 Le président du tribunal peut, d’office ou sur requête du défendeur
 adressée pendant le délai de réponse, ordonner que la réponse soit limitée
 aux moyens contre la recevabilité de la demande.
-Art. 163 C. Notification de la réponse
+Art. 163
+
+C. Notification de la réponse
+
 1 La réponse est notifiée au demandeur. L’article 159 al. 2, est applicable
+
 par analogie.
-2 Lorsque le défendeur a formé une demande reconventionnelle, le
+Lorsque le défendeur a formé une demande reconventionnelle, le
 président du tribunal procède à sa vérification comme il est dit à l’article
 159 al. 2 et 3, et fixe au demandeur un délai pour répondre à cette
 demande. Les articles 161 et 162 sont applicables.
+
+2
+
 Art. 164 3. Echange ultérieur d’écritures
-1 L’échange d’écritures sur l’action ou la reconvention est, en règle
+L’échange d’écritures sur l’action ou la reconvention est, en règle
 générale, limité à la demande et à la réponse.
 2 Toutefois le président du tribunal, d’office ou sur requête, ordonne une
 réplique s’il est indiqué que le demandeur se détermine par écrit sur les
@@ -1455,6 +1609,7 @@ allégations de la réponse.
 présenter une duplique.
 4 La réplique et la duplique sont notifiées respectivement au défendeur et
 au demandeur.
+1
 
 33
 
@@ -1496,9 +1651,12 @@ allégations et leurs offres de preuves.
 5 Dans tous les cas, il envisage avec les parties la possibilité de mettre fin
 au litige à l’amiable ; il a la faculté de s’entretenir successivement avec
 chaque partie en l’absence de l’autre.
+Art. 168
 
-Art. 168 B. Défaut
+B. Défaut
+
 1 Lorsqu’une partie fait défaut à l’audience préparatoire, le président du
+
 tribunal discute l’affaire avec la partie comparante et prend les mesures en
 vue des débats d’après le résultat de cette audience.
 2 Si les deux parties font défaut, il peut, suivant les circonstances, les
@@ -1534,12 +1692,14 @@ instruites et jugées préjudiciellement.
 adverse, le juge peut en tout état de cause constater l’irrecevabilité d’une
 demande principale ou reconventionnelle.
 Art. 171 B. Instruction et jugement
-1 Le tribunal ordonne au besoin des preuves sur les faits dont la
+Le tribunal ordonne au besoin des preuves sur les faits dont la
 constatation est nécessaire pour juger de la recevabilité.
 2 Pour le surplus, il est procédé comme aux débats sur le fond ; la parole
 est accordée en premier lieu à la partie instante à l’exception.
 3 Lorsque le tribunal admet la fin de non-recevoir, il déclare la demande ou
 la reconvention irrecevable.
+1
+
 Art. 172
 
 3. Débats sur le fond
@@ -1565,13 +1725,16 @@ procède comme il est dit à l’article 167.
 
 avec les parties la possibilité de mettre fin au litige à l’amiable (art. 167 al.
 5).
-
 Art. 173 B. Restriction des débats
 Le tribunal peut, même si le président n’en a pas ainsi décidé, ordonner
 que les débats ne porteront d’abord que sur une ou plusieurs questions dont
 la solution est de nature à mettre fin au litige.
-Art. 174 C. Contestations relatives à l’instruction
+Art. 174
+
+C. Contestations relatives à l’instruction
+
 1 Hormis les questions relatives à la recevabilité de la demande ou de la
+
 reconvention, les difficultés auxquelles donne lieu l’instruction sont
 traitées suivant la procédure sommaire.
 2 Les parties sont admises à plaider brièvement.
@@ -1581,17 +1744,27 @@ opérations de procédure.
 4 Si la décision n’est pas susceptible de recours séparé, les motifs,
 communiqués oralement à l’audience, ne figurent que dans le jugement
 final.
-Art. 175 D. Administration des preuves
+Art. 175
+
+D. Administration des preuves
+
 1 Le tribunal fait administrer les preuves sur les faits dont la constatation
+
 est nécessaire pour trancher les questions qui sont l’objet des débats.
+
 2 L’administration des preuves a lieu, dans la mesure du possible, en une
+
 seule audience.
-Art. 176 E. Plaidoiries
+Art. 176
+
+E. Plaidoiries
+
 1 La procédure probatoire étant close, le tribunal entend les plaidoiries.
 2 Chaque partie a le droit de prendre deux fois la parole.
 3 Les parties peuvent renoncer aux plaidoiries.
 4 Le président peut limiter leur durée.
 5 Les parties peuvent déposer en mains du tribunal un résumé écrit de leurs
+
 moyens.
 
 36
@@ -1628,8 +1801,12 @@ c) si le juge sait que la partie qui fait défaut ou son mandataire sont
 empêchés de comparaître pour des causes sérieuses, telles que maladie,
 décès d’un proche parent, service militaire, exercice d’un mandat
 politique.
-Art. 186 B. Défaut du demandeur
+Art. 186
+
+B. Défaut du demandeur
+
 1 Lorsque le demandeur fait défaut à la première audience, le défendeur
+
 peut requérir la radiation de la cause au rôle, dépens à la charge du
 demandeur.
 2 Dans les dix jours dès la notification de l’ordonnance de radiation, le
@@ -1659,17 +1836,21 @@ Lorsque la procédure a été limitée à l’examen de conditions de recevabili
 ou de certaines questions de fond, l’instruction et le jugement ne porteront
 que sur ces objets.
 Art. 189 E. Notification du procès-verbal à la partie défaillante
-1 Le président du tribunal fait notifier une copie du procès-verbal de
+Le président du tribunal fait notifier une copie du procès-verbal de
 l’audience à la partie défaillante.
 2 La notification n’a pas lieu lorsqu’elle devrait se faire par publication
 selon l’article 29.
+1
+
 Art. 190 F. Continuation des débats
-1 Si les débats ne sont pas clos à l’audience, la partie défaillante peut
+Si les débats ne sont pas clos à l’audience, la partie défaillante peut
 comparaître à l’audience suivante.
 2 Elle peut, à cette audience, demander que des preuves soient refaites en
 sa présence, moyennant qu’elle en fasse la requête dans les dix jours dès la
 notification du procès-verbal et qu’elle paie les frais et dépens
 correspondants.
+1
+
 Art. 191 2. Défaut des deux parties
 1 Si les deux parties font défaut à une audience, le président du tribunal
 leur fixe un délai pour s’expliquer par écrit.
@@ -1687,7 +1868,6 @@ Code de procédure civile
 
 Si des excuses suffisantes sont produites, le président du tribunal
 réappointe la cause.
-
 Art. 191a VI. Procédure devant le président du tribunal
 Dans les causes de sa compétence, le président du tribunal
 d’arrondissement exerce toutes les prérogatives confiées par le présent
@@ -1696,11 +1876,20 @@ TITRE VI
 De la procédure probatoire
 CHAPITRE PREMIER
 Dispositions générales
-Art. 192 I. Fardeau de la preuve
+Art. 192
+
+I. Fardeau de la preuve
+
 1 Chaque partie doit, si la loi n’en dispose autrement, prouver les faits
+
 qu’elle allègue pour en déduire un droit.
-2 La partie à laquelle la preuve n’incombe pas peut entreprendre la contrepreuve, sans que le fardeau de la preuve en soit inversé.
+
+2 La partie à laquelle la preuve n’incombe pas peut entreprendre la contre-
+
+preuve, sans que le fardeau de la preuve en soit inversé.
+
 3 Lorsque la loi présume l’existence d’un fait, la preuve du contraire est
+
 ouverte à la partie adverse, à moins que la loi ne l’exclue.
 Art. 193
 
@@ -1710,7 +1899,6 @@ II. Faits à prouver
 2 La preuve n’est admise que pour établir des faits pertinents.
 3 Elle ne porte que sur des faits contestés, sauf le cas où le juge doit
 d’office faire la lumière et sous réserve de l’article 187 al. 3.
-
 Art. 194
 
 2. Aveu
@@ -1744,13 +1932,23 @@ restrictions apportées à l’aveu lui font perdre sa valeur.
 Art. 197 B. Aveu extrajudiciaire
 Le juge apprécie librement la valeur de l’aveu extrajudiciaire et décide
 jusqu’à quel point il rend la preuve superflue.
-Art. 198 III. Genres de preuve
+Art. 198
+
+III. Genres de preuve
+
 1 La preuve est faite par :
-a) l’interrogatoire des parties ;
-b) le témoignage ;
-c) la production de titres ;
-d) l’inspection ;
-e) l’expertise.
+
+a)
+b)
+c)
+d)
+e)
+
+l’interrogatoire des parties ;
+le témoignage ;
+la production de titres ;
+l’inspection ;
+l’expertise.
 2 Peuvent en outre être invoqués comme moyens de preuve les
 constatations de fait résultant des procès-verbaux d’autorités civiles,
 pénales ou administratives de la Confédération et des cantons, de leurs
@@ -1773,15 +1971,19 @@ Code de procédure civile
 2 Une partie peut requérir l’administration d’une preuve annoncée par sa
 
 partie adverse, même si celle-ci a déclaré la retirer.
+Art. 200
 
-Art. 200 2. Pouvoirs du juge
+2. Pouvoirs du juge
+
 1 Le juge n’est pas lié par les offres de preuves des parties. Il écarte les
+
 moyens de preuve que, sur le vu du dossier et d’après sa connaissance du
 litige, il estime sans hésitation superflus, même s’ils sont invoqués à
 l’appui de faits pertinents.
 2 Il peut ordonner des preuves que les parties n’ont pas offertes, à moins
 que dans les causes où l’intérêt public n’est pas en jeu les deux parties ne
 s’y opposent formellement.
+
 Art. 201 3. Contestations relatives aux preuves
 1 Les contestations relatives à l’admissibilité d’une preuve ou aux
 modalités de son administration sont tranchées au début de la procédure
@@ -1821,9 +2023,12 @@ en considération l’attitude des parties au cours du procès, par exemple le
 défaut d’obtempérer à une convocation personnelle, le refus de répondre à
 une question du juge, de prêter serment ou de faire une assertion
 solennelle, l’omission de produire des moyens de preuve requis.
+Art. 204
 
-Art. 204 VII. Interprète
+VII. Interprète
+
 1 Le juge peut faire appel à un interprète pour traduire les déclarations des
+
 parties, témoins et experts qui sont faites dans une langue différente de
 celle dans laquelle s’instruit la cause.
 2 Le président du tribunal peut ordonner que l’interprète qui n’a pas prêté
@@ -1848,9 +2053,12 @@ interroge l’une et l’autre.
 juge des déclarations.
 3 Le juge peut interroger les parties même sur des faits que l’interrogatoire
 mettrait nouvellement à jour.
+Art. 206
 
-Art. 206 2. Mode de procéder
+2. Mode de procéder
+
 1 Avant d’interroger les parties, le juge les exhorte à dire la vérité et les
+
 avise qu’elles pourront être obligées à renouveler leurs déclarations sous
 les peines de droit et, le cas échéant, à prêter serment sur elles ou à faire
 une assertion solennelle.
@@ -1870,23 +2078,35 @@ réciproquement.
 
 3
 
-Art. 207 3. Empêchement de comparaître
+Art. 207
+
+3. Empêchement de comparaître
+
 1 Si une partie domiciliée dans le canton est empêchée de comparaître par
+
 l’âge, la maladie ou d’autres causes légitimes, l’interrogatoire se fera à son
 domicile par le président ou une délégation du tribunal, assistés du greffier.
 2 Si le domicile de la partie est éloigné du siège du tribunal, l’interrogatoire
 pourra aussi avoir lieu par commission rogatoire, comme il est dit à
 l’article suivant.
-Art. 208 4. Partie résidant hors du canton
+Art. 208
+
+4. Partie résidant hors du canton
+
 1 Si la partie n’a pas de domicile dans le canton, le juge peut, à son choix,
+
 ordonner sa comparution personnelle à moins d’empêchement légitime ou
 la faire interroger par le juge de sa résidence.
 2 Dans ce dernier cas, il joint à la commission rogatoire un questionnaire
 précisant les faits sur lesquels la partie doit être interrogée ; il soumet au
 préalable ce questionnaire aux parties, en leur fixant un bref délai pour
 requérir, le cas échéant, des questions complémentaires.
-Art. 209 5. Personnes soumises à l’interrogatoire
+Art. 209
+
+5. Personnes soumises à l’interrogatoire
+
 1 La partie qui procède par l’organe d’un représentant légal est interrogée
+
 personnellement si elle est capable de discernement et si elle a elle-même
 constaté le fait ; sinon, le juge entend le représentant.
 2 Si la partie est une personne morale, le juge désigne parmi les membres
@@ -1896,9 +2116,10 @@ interrogé.
 3 Dans les procès d’une masse en faillite, le juge peut interroger comme
 une partie aussi bien l’administrateur que le failli.
 Art. 210 II. Affirmation renouvelée, serment ou assertion solennelle
-1 Lorsque, après l’interrogatoire des parties et, le cas échéant,
+Lorsque, après l’interrogatoire des parties et, le cas échéant,
 l’administration d’autres preuves, le juge garde encore des doutes sur un
 ou plusieurs faits, il ordonne d’office ou sur requête que l’une des parties,
+1
 
 43
 
@@ -1968,13 +2189,18 @@ témoin à garder le secret l’emporte sur celui de la partie à la révélatio
 sont tenus de témoigner sur des faits dont ils ont eu connaissance dans
 l’exercice de leurs fonctions que dans les limites du droit administratif
 fédéral ou cantonal.
-Art. 215 3. Décision sur la légitimité du refus de témoigner
+Art. 215
+
+3. Décision sur la légitimité du refus de témoigner
+
 1 Le juge statue sur la légitimité du refus de déposer.
 2 Le témoin dont l’obligation de déposer est admise par un juge inférieur
+
 peut demander sur-le-champ que cette décision soit revue par la cour
 d’appel. Dans ce cas, le dossier est transmis sans retard à cette juridiction,
 avec la décision motivée et, le cas échéant, avec les observations du témoin
 quant à l’obligation de déposer. Le recours a effet suspensif.
+
 Art. 216 III. Citation
 La citation énonce au besoin sommairement les faits sur lesquels le
 témoin sera entendu ; mention est faite du droit du témoin à être indemnisé
@@ -1983,9 +2209,12 @@ et des conséquences d’une absence injustifiée.
 1
 
 Art. 217 IV. Défaut du témoin, refus de déposer
-1 Le témoin qui se prévaut du droit de refuser de déposer n’est pas
+Le témoin qui se prévaut du droit de refuser de déposer n’est pas
 dispensé d’obtempérer à la citation, à moins qu’elle n’ait été expressément
 révoquée.
+
+1
+
 45
 
 Code de procédure civile
@@ -2018,18 +2247,30 @@ débiteur, s’il a quelque autre relation avec elle.
 témoigner, l’informe des peines que l’article 307 du code pénal suisse
 attache aux faux témoignages et l’avertit qu’il pourra être appelé à prêter
 serment sur ses déclarations ou à faire une assertion solennelle.
+Art. 219
 
-Art. 219 2. Déposition
+2. Déposition
+
 1 Le président du tribunal procède lui-même à l’audition du témoin.
 2 Les parties ont la faculté de déposer, cinq jours avant l’audience, un
+
 questionnaire en ses mains.
+
 3 L’audition par le président terminée, les juges et les parties peuvent, par
+
 l’intermédiaire du président, poser des questions complémentaires.
-4 A la fin de l’audition, le président demande au témoin s’il a des
+A la fin de l’audition, le président demande au témoin s’il a des
 déclarations à faire sur des faits pertinents au sujet desquels il n’a pas été
 questionné.
-Art. 220 3. Récolement et confrontation
+
+4
+
+Art. 220
+
+3. Récolement et confrontation
+
 1 Un témoin peut être entendu à nouveau sur les mêmes faits lorsque sa
+
 déposition est en désaccord avec des preuves administrées ultérieurement.
 
 46
@@ -2041,9 +2282,12 @@ Code de procédure civile
 2 Si les déclarations d’un témoin sont en contradiction avec celles d’autres
 
 témoins ou d’une partie, il peut être confronté avec eux.
+Art. 221
 
-Art. 221 4. Audition à domicile
+4. Audition à domicile
+
 1 Si un témoin domicilié dans le canton est empêché de comparaître par
+
 l’âge, la maladie ou d’autres causes légitimes, il pourra être entendu à son
 domicile par le président ou une délégation du tribunal, assistés du greffier,
 ou, si cela paraît indispensable, par le tribunal in corpore.
@@ -2054,18 +2298,26 @@ l’article 224.
 4 Si les faits invoqués par le témoin pour ne pas comparaître se révèlent
 inexacts, il peut être condamné aux frais de l’audience qui a lieu à son
 domicile.
-Art. 222 5. Serment ou assertion solennelle
+Art. 222
+
+5. Serment ou assertion solennelle
+
 1 Le juge ordonne, d’office ou sur requête, qu’un témoin prête serment sur
+
 ses dépositions ou fasse une assertion solennelle.
 2 Dans ce cas, le président informe derechef le témoin des peines que
 l’article 307 du code pénal suisse attache au faux témoignage et lui fait
 relire par le greffier le procès-verbal de ses dépositions.
 3 Les dispositions de l’article 210 al. 4 à 6 sont applicables au serment et à
 l’assertion solennelle des témoins.
-Art. 223 6. Indemnisation du témoin
+Art. 223
+
+6. Indemnisation du témoin
+
 1 Le président du tribunal fixe l’indemnité due au témoin.
 2 Celui-ci a droit au remboursement de ses frais de déplacement.
 3 Si la comparution en justice lui a causé une perte de gain, il en est aussi
+
 indemnisé ; il l’est pleinement s’il a besoin de ce gain pour vivre ; sinon, le
 juge lui alloue une indemnité équitable.
 Art. 224
@@ -2106,16 +2358,25 @@ Un titre dressé à l’étranger est considéré comme un acte authentique
 lorsqu’il résulte d’une attestation officielle que, dans le pays où il a été
 fait, il est réputé tel et a été reçu par les offices compétents d’après les lois
 en vigueur.
-Art. 228 2. Acte sous seing privé
+Art. 228
+
+2. Acte sous seing privé
+
 1 L’acte sous seing privé fait foi contre la partie qui l’a souscrit et ses
+
 ayants cause des faits qu’il constate et dont l’inexactitude n’est pas
 prouvée.
 2 Les écrits signés délivrés par une partie à un tiers sont laissés à
 l’appréciation du juge.
-Art. 229 3. Autres écrits
+Art. 229
+
+3. Autres écrits
+
 1 Le juge apprécie librement la force probante des écrits non signés.
 2 Pour les livres domestiques, livres de commerce, documents comptables,
+
 il tient compte notamment de leur tenue et de leur clarté.
+
 48
 
 Code de procédure civile
@@ -2142,9 +2403,13 @@ formes des articles 205 et suivants.
 intentionnellement disparaître ou le rend inutilisable, refuse de dire où il se
 trouve ou refuse à ce sujet de prêter serment ou de faire une assertion
 solennelle, le juge apprécie cette attitude conformément à l’article 203.
-Art. 232 2. Tiers
+Art. 232
+
+2. Tiers
+
 1 Les tiers sont tenus de produire en justice les titres qu’ils détiennent.
 2 Ils sont dispensés de cette obligation lorsque les titres se rapportent à des
+
 faits sur lesquels ils auraient le droit de refuser de témoigner ; si le refus
 n’est fondé que pour certains passages qui peuvent être soustraits aux
 regards par l’apposition de scellés ou d’une autre manière, le détenteur doit
@@ -2153,8 +2418,12 @@ produire le titre moyennant l’application de ces procédés.
 comme témoin pour fournir tous renseignements sur le lieu où il se trouve.
 4 Le tiers qui refuse, sans motif légitime, de produire le titre qu’il détient
 est passible des sanctions prévues contre le témoin récalcitrant.
-Art. 233 3. Administrations publiques
+Art. 233
+
+3. Administrations publiques
+
 1 Les administrations publiques du canton sont tenues de produire les titres
+
 qui concernent les affaires privées conclues par elles ; la production
 d’autres titres est laissée à leur appréciation.
 2 Les administrations publiques d’autres cantons et de la Confédération
@@ -2184,9 +2453,12 @@ le titre.
 2 A cet effet, et sans préjudice de l’article 202 al. 4, le juge peut permettre
 que les passages qui ne servent pas à la preuve soient soustraits à sa vue et
 à celle des parties par l’apposition de scellés ou d’une autre manière.
+Art. 236
 
-Art. 236 3. Consultation sur place ou par voie de commission rogatoire
+3. Consultation sur place ou par voie de commission rogatoire
+
 1 Le président ou une délégation du tribunal peut consulter les titres sur
+
 place, lorsque leur production en justice est très difficile en raison de leur
 nature ou qu’elle léserait des intérêts légitimes.
 2 Lorsque, dans les mêmes conditions, les titres se trouvent dans un endroit
@@ -2220,10 +2492,16 @@ Art. 238 2. Fardeau de la preuve
 ou d’un registre public incombe à la partie contre laquelle il est invoqué.
 2 La preuve de l’authenticité d’un titre sous seing privé incombe à celui qui
 l’invoque.
-Art. 239 3. Poursuite pénale
+Art. 239
+
+3. Poursuite pénale
+
 1 Si la contrefaçon ou la falsification d’un titre est l’objet d’une poursuite
+
 pénale, le juge peut suspendre le procès jusqu’à droit connu.
+
 2 La décision du juge pénal ne lie pas le juge civil.
+
 CHAPITRE V
 De l’inspection
 Art. 240 I. But de l’inspection
@@ -2235,16 +2513,21 @@ II. Obligation de se prêter à l’inspection
 1 Chaque partie est tenue de se prêter à l’inspection des choses en sa
 possession.
 2 Le juge apprécie le refus d’une partie conformément à l’article 203.
-
 Art. 242 2. Tiers
-1 Les tiers sont tenus de se prêter à l’inspection des choses en leur
+Les tiers sont tenus de se prêter à l’inspection des choses en leur
 possession en tant qu’ils ne sont pas fondés à s’y opposer en vertu des
 dispositions concernant le droit de refuser de témoigner, appliquées par
 analogie.
 2 Un refus injustifié entraîne les sanctions prévues contre le témoin
 récalcitrant.
-Art. 243 3. Ouverture forcée des lieux
+1
+
+Art. 243
+
+3. Ouverture forcée des lieux
+
 1 Si, pour procéder à l’inspection, il est nécessaire de pénétrer dans des
+
 lieux dont l’accès est refusé, le président du tribunal peut en ordonner
 l’ouverture forcée, après avoir entendu l’opposant.
 
@@ -2284,11 +2567,17 @@ Art. 245 2. Participation des parties, de témoins, d’experts
 l’inspection (art. 202 al. 4).
 2 Le tribunal peut entendre les témoins lors de l’inspection.
 3 Il peut aussi procéder à l’inspection en présence de l’expert.
-Art. 246 3. Procès-verbal
+Art. 246
+
+3. Procès-verbal
+
 1 La description de l’objet ou des lieux peut être remplacée par des plans,
+
 dessins, photographies, etc., qui sont annexés au procès-verbal.
-2 Si l’expert a pris part à l’inspection, il peut tout de suite dicter ses
+Si l’expert a pris part à l’inspection, il peut tout de suite dicter ses
 conclusions au greffier ou verser son rapport au procès-verbal.
+
+2
 
 52
 
@@ -2322,15 +2611,19 @@ II. Experts
 à un seul expert.
 2 Le juge peut recourir à deux ou plusieurs experts lorsque l’importance de
 la cause ou la difficulté de la question le justifie.
-
 Art. 251 2. Nomination
 Le président du tribunal nomme les experts, en tenant compte, autant que
 possible, des présentations et des objections des parties ; il ne peut
 désigner une personne au choix de laquelle toutes les parties sont
 opposées.
-Art. 252 3. Récusation
+Art. 252
+
+3. Récusation
+
 1 Les causes de récusation des experts sont celles que la loi d’organisation
+
 judiciaire prévoit pour les juges et les fonctionnaires judiciaires.
+
 53
 
 Code de procédure civile
@@ -2342,13 +2635,13 @@ Code de procédure civile
 Le président du tribunal statue souverainement sur la demande de
 récusation d’un expert, selon la procédure réglée par l’article 43 du présent
 code.
-
 Art. 253 4. Notification de la nomination
 Les experts reçoivent communication par écrit de leur nomination ; il leur
 est indiqué en même temps s’ils doivent donner leur avis de vive voix ou
 dans un rapport écrit.
+
 Art. 254 5. Devoirs
-1 Toute personne soumise à l’obligation de témoigner, qui possède les
+Toute personne soumise à l’obligation de témoigner, qui possède les
 connaissances spéciales nécessaires et n’est pas âgée de plus de soixante
 ans, est tenue d’accepter le mandat d’expert.
 2 La personne désignée, domiciliée dans le canton, qui refuse, sans motif
@@ -2359,8 +2652,14 @@ parfaite impartialité ; il est rendu attentif à ce devoir dès sa nomination.
 4 L’expert qui se rend coupable de négligence dans l’exercice de son
 mandat peut être condamné à une amende disciplinaire de cinquante à cinq
 cents francs.
-Art. 255 6. Serment de l’expert
+1
+
+Art. 255
+
+6. Serment de l’expert
+
 1 Le président du tribunal peut ordonner que l’expert qui n’a pas prêté de
+
 serment professionnel soit préalablement assermenté ; le serment peut,
 pour des motifs de conscience, être remplacé par une promesse solennelle.
 2 Le président fait prêter serment à l’expert selon la formule suivante : «Je
@@ -2387,12 +2686,17 @@ Code de procédure civile
 
 tribunal ; il est cité à l’audience comme un témoin et sous les mêmes
 sanctions.
+Art. 257
 
-Art. 257 2. Obligation de se soumettre à l’expertise
+2. Obligation de se soumettre à l’expertise
+
 1 L’obligation des parties et des tiers de se soumettre à l’expertise est régie
+
 par les dispositions concernant l’inspection (art. 241 à 243).
+
 2 Une partie est tenue de se prêter à l’examen de sa personne par un expert.
 3 Si, pour remplir sa mission, l’expert doit pénétrer dans des lieux dont
+
 l’entrée lui est refusée, il en réfère au président du tribunal qui peut
 ordonner l’ouverture forcée des lieux comme il est dit à l’article 243.
 Art. 258 3. Rapport
@@ -2434,14 +2738,12 @@ futur sur des faits qu’elle entend invoquer dans un procès déjà pendant ou
 dans un procès éventuel, en vue de prévenir la perte d’un moyen de preuve
 ou de trop grandes difficultés dans l’administration de la preuve.
 Art. 262 II. Compétence
-Lorsque la preuve à futur est requise après la litispendance, le juge
+1 Lorsque la preuve à futur est requise après la litispendance, le juge
 compétent est le président de l’autorité judiciaire qui est ou sera saisie de
 la cause.
 2 Lorsqu’elle est requise avant le procès, le juge compétent est le président
 du tribunal d’arrondissement dans le ressort duquel se trouve l’objet à
 inspecter ou à expertiser ou la personne à entendre.
-1
-
 Art. 263
 
 III. Mode de procéder
@@ -2573,7 +2875,6 @@ rectifiées en tout temps, d’office ou sur avis d’une partie, par le présid
 du tribunal qui a rendu le jugement ; le greffier fait mention de la
 rectification sur l’original du jugement en possession du tribunal et en
 avise les parties.
-
 Art. 274
 
 2. Force de chose jugée
@@ -2593,22 +2894,19 @@ d’organisation judiciaire.
 
 Code de procédure civile
 
-Art. 275
-
 270.1
 
-B. Effet des demandes de révision et d’interprétation
-
+Art. 275 B. Effet des demandes de révision et d’interprétation
 1 Les demandes de révision et d’interprétation n’enlèvent au jugement la
-
 force de chose jugée que si et dans la mesure où il est révisé ou interprété.
-Les dispositions prévoyant la suspension de l’exécution demeurent
+2 Les dispositions prévoyant la suspension de l’exécution demeurent
 réservées.
+Art. 276
 
-2
+3. Autorité de la chose jugée
 
-Art. 276 3. Autorité de la chose jugée
 1 Le jugement passé en force a l’autorité de la chose jugée entre les mêmes
+
 parties à l’égard de ce qui a été l’objet de la demande ; les jugements qui
 modifient un droit ont effet envers les tiers.
 2 L’autorité de la chose jugée s’étend à la décision portant sur l’existence
@@ -2617,8 +2915,12 @@ demande, jusqu’à concurrence du montant avec lequel la compensation
 devrait avoir lieu.
 CHAPITRE II
 Du jugement par défaut
-Art. 277 I. En général
+Art. 277
+
+I. En général
+
 1 Lorsqu’une partie fait défaut à l’audience et que la cause est en état d’être
+
 jugée, le tribunal rend, à la requête de la partie présente, un jugement par
 défaut sur la base de l’instruction à laquelle il a procédé (art. 187 et 188).
 2 Toutes les dispositions sur le jugement sont applicables au jugement par
@@ -2677,7 +2979,6 @@ circonstances particulières, il était trop bref ;
 c) si la partie ou son mandataire ont été empêchés de comparaître pour
 une cause sérieuse (art. 185 let. c).
 2 Le requérant doit faire l’avance des frais frustratoires.
-
 Art. 283 B. Procédure
 L’article 281 s’applique à la procédure du second relief sous réserve des
 modifications suivantes :
@@ -2712,13 +3013,18 @@ ses conclusions ou le défendeur acquiesce à la demande, met fin au procès.
 2 Il est signifié à la partie adverse par déclaration à l’audience ou par
 mémoire adressé au juge qui pourvoit à sa notification.
 3 Le passe-expédient est assimilé à un jugement.
-Art. 288 II. Transaction
+Art. 288
+
+II. Transaction
+
 1 La transaction passée entre les parties devant le juge ou remise au juge
+
 pour être consignée au procès-verbal met fin au procès.
-2 La transaction judiciaire peut aussi porter sur des points qui, bien
+La transaction judiciaire peut aussi porter sur des points qui, bien
 qu’étrangers au procès, sont litigieux entre les parties ou entre une partie et
 un tiers, si cela peut hâter la fin du procès.
 3 La transaction judiciaire est assimilée à un jugement.
+2
 
 62
 
@@ -2752,8 +3058,12 @@ appeler du jugement qui termine la contestation.
 l’ont précédé ; font exception les jugements sur déclinatoire qui auraient
 pu être portés à la cour d’appel (art. 77) et les jugements qui ont été portés
 devant elle conformément à l’article 292 et sur lesquels elle a statué.
-Art. 292 2. Autres jugements
+Art. 292
+
+2. Autres jugements
+
 1 L’appel est recevable exceptionnellement contre des jugements qui ne
+
 terminent pas la contestation : lorsqu’ils sont rendus sur des conditions de
 recevabilité de la demande ou de la reconvention ou sur des questions de
 fond jugées séparément, et lorsque la solution du procès peut de la sorte
@@ -2823,8 +3133,12 @@ n’a lieu qu’exceptionnellement.
 Art. 298 IV. Effet dévolutif de l’appel
 L’effet dévolutif de l’appel est limité à la partie du jugement attaquée par
 l’appelant ou l’intimé qui se joint au recours.
-Art. 299 V. Effet suspensif, exécution provisoire
+Art. 299
+
+V. Effet suspensif, exécution provisoire
+
 1 Tant qu’il n’a pas été déclaré irrecevable, l’appel principal ou l’appel
+
 joint suspend l’exécution du jugement dans la mesure des conclusions
 formulées, à moins que le juge de première instance n’en ait ordonné, au
 besoin moyennant sûretés, l’exécution provisoire nonobstant l’appel.
@@ -2835,6 +3149,7 @@ défendre ou suspendre l’exécution provisoire, en tout ou en partie.
 Art. 299a VI. Cognition
 1 La cour d’appel revoit librement la cause en fait et en droit.
 2 Toutefois, sa cognition en fait est limitée à l’arbitraire :
+
 a) dans les causes qui sont de la compétence du président du tribunal
 d’arrondissement selon la loi d’organisation judiciaire ;
 b) dans les contestations soumises à la procédure sommaire ;
@@ -2884,7 +3199,6 @@ cause n’est pas suffisamment préparée par l’échange des écritures, cite 
 préalable les parties pour discuter librement avec elles l’objet du litige.
 2 Dans tous les cas, il envisage avec les parties la possibilité de mettre fin
 au litige à l’amiable.
-
 Art. 302
 ...
 
@@ -2919,12 +3233,20 @@ temps que sur l’appel, lorsqu’elle est susceptible de recevoir tout de suite
 une décision définitive, notamment lorsque les faits sont acquis, lorsque
 l’affaire est suffisamment instruite ou lorsqu’elle peut l’être aisément
 devant les juges d’appel sans prolonger notablement l’instance de recours.
-Art. 306 2. Communication du dispositif
+Art. 306
+
+2. Communication du dispositif
+
 1 L’arrêt est rendu séance tenante ou, en cas d’impossibilité, dans les trente
+
 jours.
 2 L’article 268 s’applique à la communication du dispositif.
-Art. 307 3. Communication de l’arrêt motivé
+Art. 307
+
+3. Communication de l’arrêt motivé
+
 1 L’arrêt motivé est notifié aux parties par le greffe du Tribunal cantonal,
+
 en principe dans les soixante jours dès le prononcé.
 2 L’arrêt motivé est également communiqué au juge inférieur ; le greffe de
 ce dernier fait mention de l’arrêt en marge de la minute du jugement ; il est
@@ -3030,17 +3352,32 @@ Art. 327 4. Effets de la demande
 La demande de révision ne suspend pas l’exécution du jugement ; toutefois
 le tribunal ou son président peut, au besoin moyennant sûretés, suspendre
 l’exécution ou ordonner des mesures provisionnelles.
-Art. 328 5. Instruction et jugement
+Art. 328
+
+5. Instruction et jugement
+
 1 La demande de révision est instruite et jugée comme toute autre demande
+
 principale.
+
 2 Lorsque le tribunal admet la demande de révision, il statue à nouveau ; il
+
 prononce en même temps sur la restitution quant au fond et aux dépens.
+
 3 Le greffe fait mention du jugement de révision sur la minute du jugement
+
 primitif.
-Art. 329 6. Recours, nouvelle demande
+
+Art. 329
+
+6. Recours, nouvelle demande
+
 1 Les voies de recours prévues par la loi sont ouvertes contre le jugement
+
 statuant sur une demande de révision.
+
 2 Lorsqu’une demande de révision a été rejetée, la partie succombante ne
+
 peut en former une seconde que si elle la fonde sur d’autres motifs.
 Art. 330
 
@@ -3049,10 +3386,15 @@ II. Interprétation
 Il y a lieu à interprétation d’un jugement lorsque le dispositif en est obscur,
 incomplet ou équivoque, ou que les éléments du dispositif sont
 contradictoires entre eux ou avec les motifs.
-Art. 331 2. Mode de procéder
+Art. 331
+
+2. Mode de procéder
+
 1 La demande d’interprétation est portée devant le tribunal qui a prononcé
+
 le jugement, dans les trente jours dès la notification du jugement.
 2 Elle indique les points sur lesquels l’interprétation est demandée.
+
 70
 
 Code de procédure civile
@@ -3110,8 +3452,12 @@ est exécutoire.
 exécutoire.
 4 Les dispositions du présent titre sont applicables à l’exécution des actes
 que la loi assimile aux jugements.
-Art. 342 2. Condition ou contre-prestation
+Art. 342
+
+2. Condition ou contre-prestation
+
 1 Si le jugement subordonne la condamnation d’une partie à une condition
+
 ou à une contre-prestation, il n’est exécutoire que dès le moment où la
 condition est accomplie ou la contre-prestation fournie.
 2 Lorsque tel est le cas, l’ayant droit adresse au président du tribunal qui a
@@ -3159,8 +3505,12 @@ fédérale sur le droit international privé relatives aux conditions de la
 reconnaissance et de l’exécution des jugements étrangers sont applicables.
 3 Lorsque l’exequatur est accordé, le jugement rendu par un tribunal
 étranger est exécuté comme un jugement des tribunaux fribourgeois.
-Art. 347 2. Procédure d’exequatur
+Art. 347
+
+2. Procédure d’exequatur
+
 1 L’autorité compétente, en application de l’article 346 al. 1, statue sur
+
 pièces, sans débats publics, après avoir recueilli la détermination de la
 partie contre laquelle l’exécution est requise ; exceptionnellement, un
 échange ultérieur d’écritures peut être ordonné.
@@ -3180,9 +3530,10 @@ Code de procédure civile
 
 obtenir des mesures conservatoires ; les articles 367 et suivants CPC sont
 applicables au surplus.
-
 Art. 347a 3. Recours
+
 1 Les décisions prises en application de l’article 346 al. 1 peuvent faire
+
 l’objet d’un recours en appel.
 2 Dans les cas soumis à la Convention de Lugano, les délais de recours
 fixés par cette convention sont applicables. Le délai de recours est de
@@ -3233,8 +3584,12 @@ droit l’instant à l’exécution.
 Art. 352 III. Recours
 En matière d’exécution des jugements, il ne peut être interjeté appel que si
 une opposition a été formée contre l’exécution.
-Art. 353 IV. Refus d’exécuter, exécution défectueuse, retard injustifié
+Art. 353
+
+IV. Refus d’exécuter, exécution défectueuse, retard injustifié
+
 1 Les réclamations contre le refus d’exécuter, l’exécution défectueuse ou le
+
 retard injustifié, dans les cas où aucune opposition n’a été formée contre
 l’exécution, sont adressées en deux exemplaires à la cour d’appel dans les
 trente jours à compter de celui où l’intéressé a eu connaissance du fait.
@@ -3291,8 +3646,12 @@ Si le jugement condamne une partie à délivrer un objet mobilier, reconnu
 en sa possession ou en celle d’un tiers auquel le jugement est opposable, le
 juge, à la requête de l’ayant droit, ordonne qu’il soit enlevé par la force
 publique et remis au requérant.
-Art. 358 5. Attribution de la possession d’un immeuble
+Art. 358
+
+5. Attribution de la possession d’un immeuble
+
 1 Si le jugement condamne une partie à abandonner la possession d’un
+
 immeuble, le juge, à la requête de l’ayant droit, la somme de délaisser ou
 d’évacuer l’immeuble, et, si elle n’obtempère pas dans le délai fixé, fait
 procéder à l’expulsion par la force publique sans préjudice du droit pour
@@ -3348,8 +3707,12 @@ débats.
 d’elles ou des deux ; l’article 186 n’est pas applicable.
 3 Le juge procède d’office aux constatations de fait nécessaires, même hors
 la présence des parties.
-Art. 365 VI. Décision
+Art. 365
+
+VI. Décision
+
 1 Le juge rend sa décision sans délai ; il notifie aux parties, au plus tard
+
 dans les dix jours, la décision rédigée ou seulement son dispositif. L’article
 269 est applicable par analogie lorsque seul le dispositif a été notifié ;
 toutefois, les délais prévus à l’article 269 al. 1 et 3 sont de dix jours.
@@ -3384,9 +3747,12 @@ Code de procédure civile
 2 Il ne peut être pris de mesures provisionnelles pour la sûreté de créances
 
 soumises à la loi fédérale sur la poursuite pour dettes et la faillite.
+Art. 368
 
-Art. 368 2. Espèces de mesures, limites, libération moyennant sûretés
+2. Espèces de mesures, limites, libération moyennant sûretés
+
 1 Le juge peut, entre autres mesures, ordonner selon sa prudence et sans
+
 être lié par les conclusions des parties :
 a) la réintégration de la partie qui a été dépossédée sans droit d’un meuble
 ou d’un immeuble ;
@@ -3441,7 +3807,10 @@ S’il y a péril en la demeure, le juge peut, dès la présentation de la requ�
 et avant d’entendre la partie adverse, ordonner les mesures qu’il estime
 nécessaires pour sauvegarder les droits du requérant jusqu’à prononcé sur
 la requête.
-Art. 373 5. Ordonnance
+Art. 373
+
+5. Ordonnance
+
 1 Le juge entend les parties présentes à son audience et statue sans délai.
 2 Si le déclinatoire est opposé, le juge prononce séance tenante ; s’il admet
 sa compétence, il procède nonobstant recours.
@@ -3449,6 +3818,7 @@ sa compétence, il procède nonobstant recours.
 rédigée ou seulement son dispositif. L’article 269 est applicable par
 analogie lorsque seul le dispositif a été notifié ; toutefois, les délais prévus
 à l’article 269 al. 1 et 3 sont de dix jours.
+
 Art. 374 6. Sûretés
 Si la partie contre laquelle les mesures provisionnelles sont requises risque
 d’en éprouver un dommage, le juge astreindra le requérant à fournir des
@@ -3469,7 +3839,6 @@ Code de procédure civile
 
 En cas de recours contre l’ordonnance, le délai tombe et l’autorité
 supérieure en fixera, le cas échéant, un nouveau.
-
 Art. 376
 
 III. Recours
@@ -3491,13 +3860,23 @@ suspendent pas l’exécution de l’ordonnance.
 2 Toutefois le magistrat qui préside l’autorité de recours peut décider que
 l’ordonnance ne sera provisoirement pas exécutée ou ne le sera que dans la
 mesure qu’il fixera.
-Art. 379 IV. Exécution
+Art. 379
+
+IV. Exécution
+
 1 Les mesures provisionnelles sont exécutées comme des jugements sous
+
 l’autorité du juge qui les a ordonnées ; il n’y a pas d’opposition.
+
 2 Si les mesures ont été ordonnées par un tribunal, elles sont exécutées
+
 sous l’autorité de son président.
-Art. 380 V. Modification et fin des mesures provisionnelles
+Art. 380
+
+V. Modification et fin des mesures provisionnelles
+
 1 Le juge compétent pour ordonner les mesures provisionnelles peut, de
+
 son chef ou sur requête, les modifier, les restreindre ou les rapporter par
 une nouvelle ordonnance lorsque les conditions ont changé.
 2 Le juge révoque l’ordonnance lorsque les mesures provisionnelles se
@@ -3513,9 +3892,12 @@ Code de procédure civile
 
 Les mesures provisionnelles cessent leurs effets dès qu’un jugement
 exécutoire a été rendu sur la cause.
+Art. 381
 
-Art. 381 VI. Dommages-intérêts
+VI. Dommages-intérêts
+
 1 La partie contre laquelle des mesures provisionnelles ou des mesures
+
 d’urgence ont été exécutées peut, par la voie d’un procès ordinaire,
 demander au requérant réparation du dommage subi, si la prétention en
 raison de laquelle elles ont été requises n’existait pas ou n’était pas
@@ -3595,14 +3977,22 @@ légales qui prévoient la consignation au lieu de l’exécution de l’obligat
 de la situation de l’objet ou dans un autre lieu demeurent réservées.
 2 Le juge qui ordonne une consignation la fait, en règle générale, opérer en
 ses mains.
-Art. 411 II. Procès-verbal, avis au créancier
+Art. 411
+
+II. Procès-verbal, avis au créancier
+
 1 Le juge fait dresser par le greffier procès-verbal de la consignation et en
+
 informe le créancier par pli recommandé ou, s’il n’a pas de résidence
 connue, par avis publié deux fois dans la Feuille officielle et, suivant les
 circonstances, dans d’autres journaux.
 2 Le consignant peut exiger un reçu du juge.
-Art. 412 III. Dépôt
+Art. 412
+
+III. Dépôt
+
 1 S’il s’agit d’une somme d’argent, le juge la fait déposer auprès d’un
+
 établissement qui est soumis à la loi fédérale sur les banques et les caisses
 d’épargne et qui a son siège, une succursale ou une agence dans le canton.
 Il bonifie à l’ayant droit l’intérêt servi.
@@ -3610,6 +4000,7 @@ Il bonifie à l’ayant droit l’intérêt servi.
 faire déposer, contre reçu, dans un entrepôt ou entre les mains d’un tiers.
 3 Les titres, les papiers-valeurs et les documents consignés sont placés en
 lieu sûr.
+
 Art. 413 IV. Perte ou dommage
 En cas de perte ou de dommage, le lésé peut agir directement contre
 l’établissement ou le tiers responsable en mains de qui le juge a fait
@@ -3643,8 +4034,12 @@ sujets à dépréciation ou dispendieux à conserver.
 mains du juge ; l’article 412 al. 1, est applicable.
 3 La sommation prévue au 1er alinéa ci-dessus peut, suivant les
 circonstances, être faite en même temps que l’avis prévu à l’article 411.
-Art. 416 3. Frais
+Art. 416
+
+3. Frais
+
 1 En cas de consignation volontaire, les frais sont acquittés par la personne
+
 à qui la somme d’argent ou les objets consignés sont remis ; en cas de
 consignation forcée, le juge qui a ordonné la consignation décide.
 2 Lorsque l’ayant droit ne prend pas possession de la somme ou des objets
@@ -3678,16 +4073,29 @@ Art. 419 2. Présence des intéressés, témoins
 1 Le juge appelle, si possible, les intéressés ou leurs représentants à assister
 à l’opération.
 2 A leur défaut, il appelle un ou plusieurs témoins.
-Art. 420 3. Procès-verbal
+Art. 420
+
+3. Procès-verbal
+
 1 Le greffier dresse procès-verbal des opérations d’apposition ou de levée
+
 des scellés et des opérations d’inventaire.
+
 2 Le procès-verbal est signé par le juge, le greffier et les personnes qui ont
+
 assisté à l’opération.
-Art. 421 4. Opposition, résistance
+Art. 421
+
+4. Opposition, résistance
+
 1 Le juge procède à l’apposition des scellés et à l’inventaire nonobstant
+
 toute opposition.
+
 2 Si le lieu est fermé ou si le juge rencontre de la résistance, il prend, de
+
 son chef, les mesures nécessaires pour remplir son office.
+
 Art. 422 5. Délégation
 Si des biens se trouvent hors de son cercle mais dans le canton, le juge
 commet le juge de paix du lieu ; si les biens se trouvent hors du canton, le
@@ -3739,11 +4147,15 @@ estimation, sa valeur est indiquée.
 vendus par parties sont portés en un seul article et sous un seul numéro.
 4 Les objets analogues ou de même nature doivent, autant que possible,
 être classés ensemble.
+Art. 427
 
-Art. 427 2. Objets en mains tierces et objets revendiqués
+2. Objets en mains tierces et objets revendiqués
+
 1 Les objets à revendiquer en mains tierces sont portés à l’inventaire.
 2 Les objets revendiqués par des tiers sont estimés et portés à l’inventaire ;
+
 la revendication est notée en marge de l’article.
+
 Art. 428 3. Immeubles
 Les immeubles sont portés à l’inventaire avec leur désignation au registre
 foncier, leur contenance et l’indication des récoltes, s’il y a lieu.
