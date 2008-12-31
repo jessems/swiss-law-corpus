@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/47091/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/47093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -472,11 +472,20 @@ figure en tête de liste.8)
 
 6
 
-Un électeur ne peut apposer sa signature sur plus d'une liste.
-
 Domicile
 
-Art. 34 Le député est domicilié dans sa circonscription électorale.
+Un électeur ne peut apposer sa signature sur plus d'une liste.
+
+Art. 34 1 Le député est domicilié dans sa circonscription électorale.
+2
+
+En cas de fusion de sa commune de domicile et du rattachement de celle-ci
+à un autre district, le député exerce son mandat jusqu'à la fin de la législature
+pour laquelle il a été élu.31)
+
+8
+
+161.1
 
 Candidatures
 multiples
@@ -484,10 +493,6 @@ multiples
 Art. 35 Nul ne peut être candidat dans plus d'un district ou sur plus d'une liste
 du même district. S'il y a lieu, un délai d'option est imparti. Faute d'option dans
 le délai imparti, le sort décide.
-
-8
-
-161.1
 
 Corrections et
 compléments
@@ -537,17 +542,16 @@ que le nom d'un ou de plusieurs candidats.10)
 
 Aucun candidat ne peut recevoir plus de deux suffrages par bulletin.
 
+9
+
+161.1
+
 4
 
 Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) les bulletins blancs, les derniers noms inscrits.
-
-9
-
-161.1
-
 Détermination du
 résultat
 
@@ -596,16 +600,14 @@ suffrages nominatifs.
 Les candidats non élus sont rangés selon le nombre des suffrages
 nominatifs obtenus par eux.
 
+10
+
+161.1
 3
 
 En cas d'égalité des suffrages, est élu le candidat qui a obtenu le plus de
 suffrages sur la liste où son nom figurait. En cas de nouvelle égalité, le sort
 décide.
-
-10
-
-161.1
-
 Election tacite
 
 Art. 42 Si les candidats présentés ne sont pas plus nombreux que les sièges
@@ -655,17 +657,20 @@ membres du Parlement.
 
 Les suppléants remplacent les membres du Parlement lors des séances
 plénières.
+
+11
+
+161.1
+
 3
 
 Les suppléants ont les mêmes droits et obligations que les titulaires. Ils
 peuvent être désignés pour représenter leur groupe dans les commissions.
+
 4
 
 Toutefois, ils ne peuvent être ni président du Parlement, ni vice-président, ni
 scrutateur.18)
-11
-
-161.1
 
 Listes
 
@@ -721,17 +726,15 @@ plus tard le lundi de la cinquième semaine qui précède l'élection, à 18 heu
 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 profession, le domicile (adresse exacte) et le lieu d'origine du candidat.
 
+12
+
+161.1
 3
 
 Il doit porter la signature manuscrite du candidat et celle d'au moins
 cinquante électeurs domiciliés dans le Canton, dont deux mandataires et un
 suppléant; si ceux-ci ne sont pas désignés, sont considérés comme tels les
 électeurs dont le nom figure en tête de liste.8)
-
-12
-
-161.1
-
 4
 
 Les signataires peuvent grouper les candidatures. Ils n'en peuvent pas
@@ -782,6 +785,11 @@ Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) sur les bulletins blancs, les derniers noms inscrits.
+
+13
+
+161.1
+
 Détermination du
 résultat
 
@@ -791,10 +799,6 @@ a) le nombre des électeurs et celui des votants;
 b) le nombre des bulletins valables et celui des bulletins non valables, ce
 dernier correspondant à la somme des bulletins blancs et nuls;8)
 c) le nombre des suffrages obtenus par chaque candidat.
-
-13
-
-161.1
 
 Désignation des
 élus
@@ -847,6 +851,10 @@ Manière de voter
 Art. 65 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir.
 
+14
+
+161.1
+
 Désignation des
 élus au second
 tour
@@ -859,10 +867,6 @@ Renvoi
 
 Art. 67 Sous réserve des dispositions qui précèdent, les règles valables pour
 le premier tour sont applicables au second.
-
-14
-
-161.1
 
 Election tacite
 
@@ -913,6 +917,10 @@ Renvoi
 Art. 74 Les dispositions qui régissent l'élection du Parlement sont applicables
 par analogie, sous réserve de celles qui suivent.
 
+15
+
+161.1
+
 Listes
 
 Art. 75 1 Les listes de candidats doivent parvenir à la Chancellerie d'Etat le
@@ -923,12 +931,11 @@ Chaque liste doit porter la signature manuscrite du ou des candidats et celle
 d'au moins cinquante électeurs domiciliés dans le Canton, dont deux
 mandataires et un suppléant; si ceux-ci ne sont pas désignés, sont considérés
 comme tels les électeurs dont le nom figure en tête de liste.8)
+
 3
 
 La candidature, une fois signée, ne peut plus être déclinée.
-15
 
-161.1
 4
 
 Les listes peuvent être corrigées jusqu'au lundi de la sixième semaine qui
@@ -971,6 +978,10 @@ la représentation proportionnelle.8)
 
 Les députés élus en cours de période le sont pour la fin de la période.
 
+16
+
+161.1
+
 TITRE Vbis : Election des députés au Conseil national11)
 Listes
 
@@ -978,12 +989,8 @@ Art. 78a11) Les listes de candidats doivent parvenir à la Chancellerie d’Etat
 lundi de la septième semaine qui précède l’élection, à 18 heures.
 TITRE VI9)
 Art. 79 et 809)
-
-16
-
-161.1
-
 TITRE VII : Elections communales19)
+
 Dispositions
 communes
 
@@ -1021,26 +1028,27 @@ c) de tous les autres organes des communes municipales, mixtes, bourgeoises
 et des sections de commune qui, en vertu d'une disposition du règlement
 d'organisation, a lieu aux urnes selon le système de la représentation
 proportionnelle.
+
+17
+
+161.1
 2
 
 Sous réserve de l'article 82a, les dispositions qui régissent l'élection du
 Parlement sont applicables par analogie.7)
+
 3
 
 Le règlement d'organisation peut prévoir la possibilité de supprimer le cumul
 des candidats; il peut aussi prévoir l’élection de suppléants pour le conseil
 général.
+
 Listes,
 corrections et
 compléments
 
 Art. 82a14) 1 Les listes des candidats doivent parvenir au conseil communal au
 plus tard le lundi de la quatrième semaine qui précède l'élection, à 18 heures.
-
-17
-
-161.1
-
 2
 
 Les personnes qui déclinent leur candidature le font savoir au conseil
@@ -1085,11 +1093,14 @@ corrections
 Art. 83a14) 1 Les actes de candidature doivent parvenir au conseil communal
 au plus tard le lundi de la quatrième semaine qui précède l’élection, à 18
 heures.
+
+18
+
+161.1
 2
 
 Les actes de candidature peuvent être corrigés au plus tard le lundi de la
 troisième semaine qui précède l'élection, à 18 heures.
-
 Elections selon
 le règlement
 d’organisation
@@ -1097,12 +1108,8 @@ d’organisation
 Art. 848) Dans les cas non visés aux articles 82 et 83, le règlement
 d'organisation peut prévoir que l'élection des autorités et des fonctionnaires a
 lieu en assemblée, selon les dispositions dudit règlement.
-
-18
-
-161.1
-
 TITRE XI : Initiative populaire cantonale
+
 Listes de
 signatures
 
@@ -1146,9 +1153,13 @@ prénom, son année de naissance, son adresse et sa signature sur la liste de
 signatures.
 2
 
-Attestation
-
 Il ne peut signer qu'une fois la même initiative.
+
+19
+
+161.1
+
+Attestation
 
 Art. 87 1 Les signatures doivent être attestées par l'administration communale.
 2
@@ -1156,10 +1167,6 @@ Art. 87 1 Les signatures doivent être attestées par l'administration communale
 L'attestation n'est pas donnée lorsque le signataire ne peut pas être identifié
 ou lorsqu'il n'est pas inscrit dans le registre des électeurs de la commune
 politique qui est indiquée sur la liste de signatures.
-
-19
-
-161.1
 
 Signatures nulles
 
@@ -1219,16 +1226,16 @@ a) en élaborant des dispositions constitutionnelles ou légales;
 b) en opposant à l'initiative un contre-projet conçu en termes généraux;
 c) ou encore en décidant de n'édicter aucune norme constitutionnelle ou
 légale, à savoir de ne pas donner suite à l'initiative.
-2
-
-Les normes constitutionnelles ou légales élaborées à la suite d'une initiative
-conçue en termes généraux (al. 1, lettre a) sont adoptées selon la procédure
-législative ordinaire applicable à ces normes.
 
 20
 
 161.1
 
+2
+
+Les normes constitutionnelles ou légales élaborées à la suite d'une initiative
+conçue en termes généraux (al. 1, lettre a) sont adoptées selon la procédure
+législative ordinaire applicable à ces normes.
 c) Initiative
 rédigée de
 toutes pièces
@@ -1287,6 +1294,11 @@ suivent le vote populaire.
 Les normes constitutionnelles ou légales consécutives à une initiative
 conçue en termes généraux ou à un contre-projet sont adoptées selon la
 procédure législative ordinaire applicable à ces normes.
+
+21
+
+161.1
+
 Initiative rédigée
 de toutes pièces
 ou contre-projet
@@ -1295,10 +1307,6 @@ accepté
 Art. 90f29) Si le peuple accepte l'initiative rédigée de toutes pièces ou, le cas
 échéant, le contre-projet, le Gouvernement en fixe, si nécessaire, l'entrée en
 vigueur au plus tard dans l'année qui suit.
-
-21
-
-161.1
 
 Retrait d’une
 initiative
@@ -1360,15 +1368,14 @@ suivantes :
 a) la commune politique où le signataire est enregistré;
 b) la désignation de l'acte attaqué, avec le titre et la date de l'adoption par le
 Parlement.
-2
-
-Les auteurs du référendum déposent des listes dans les secrétariats
-communaux.8)
-
 22
 
 161.1
 
+2
+
+Les auteurs du référendum déposent des listes dans les secrétariats
+communaux.8)
 Renvoi
 
 Art. 96 1 Les dispositions relatives à l'initiative populaire qui concernent la
@@ -1420,16 +1427,17 @@ ou par le conseil général.
 
 Le délai prescrit pour le retrait d'une initiative populaire vaut pour le retrait
 d'une initiative de communes.
+
+23
+
+161.1
+
 TITRE XIV : Initiative populaire dans les communes
 Principe
 
 Art. 1027) Un dixième des électeurs de la commune ou une fraction inférieure
 à celui-ci fixée dans le règlement communal peuvent demander l'adoption, la
 modification ou l'abrogation d'un règlement communal.
-
-23
-
-161.1
 
 Communes sans
 conseil général
@@ -1477,6 +1485,10 @@ Délai
 
 Art. 106 1 La demande doit être faite dans les trente jours qui suivent la
 publication de la décision contestée.
+
+24
+
+161.1
 2
 
 Renvoi
@@ -1485,12 +1497,8 @@ La demande de référendum est remise au conseil communal.10)
 
 Art. 1078) Les dispositions relatives au référendum cantonal sont applicables
 par analogie.
-
-24
-
-161.1
-
 TITRE XVI : Voies de recours
+
 Recours
 à la Cour
 constitutionnelle
@@ -1530,8 +1538,12 @@ b) aux référendums (votes populaires) en matière communale.
 Droit de recours
 
 Art. 1118) 1 Dans les cas visés à l'article 110, le droit de recours appartient à
-chaque électeur de la commune; demeure réservé l'article 58, alinéa 1, de la loi
-sur les communes22).
+chaque électeur de la commune; demeure réservé l'article 58, alinéa 1, de la
+loi sur les communes22).
+
+25
+
+161.1
 2
 
 Recours contre
@@ -1543,9 +1555,6 @@ L'article 108, alinéa 3, est applicable pour le délai de recours.
 Art. 1128) 1 Les décisions du juge administratif en matière d'élection ou de
 vote populaire (référendum) peuvent être portées, dans les dix jours qui suivent
 la décision attaquée, devant la Cour constitutionnelle.
-25
-
-161.1
 2
 
 Le droit de recourir appartient aux personnes et aux autorités qui ont
@@ -1553,7 +1562,8 @@ participé à la procédure devant le juge administratif.
 TITRE XVII : Dispositions pénales et disciplinaires23)
 Dispositions
 pénales et
-disciplinaires23)
+23)
+disciplinaires
 
 Art. 113 1 Sont applicables les articles 279 à 283 du Code pénal suisse24).
 2
@@ -1591,6 +1601,10 @@ officiel blanc. Les bulletins officiels imprimés portant le nom des candidats
 sont mis en temps utile à disposition des électeurs dans les secrétariats
 communaux et dans les bureaux de vote. L'Assemblée constituante prend
 par décret les dispositions d'application nécessaires;
+
+26
+
+161.1
 5. dans le premier Parlement, le district de Delémont dispose de vingt-sept
 sièges, celui de Porrentruy de vingt-trois sièges, celui des FranchesMontagnes de dix sièges;
 6. l'Assemblée constituante nomme une commission de neuf membres et
@@ -1598,10 +1612,6 @@ cinq suppléants pour statuer sur le contentieux électoral. Le délai de
 recours est fixé par décret. La commission statue sans retard. Elle
 constate le résultat de l'élection du Parlement, du Gouvernement et des
 députés au Conseil des Etats. Ses décisions sont définitives;
-
-26
-
-161.1
 7. le renouvellement de la députation au Conseil des Etats aura lieu en
 octobre 1979. Celui des autorités cantonales et des juges de district aura
 lieu en octobre 1982;
@@ -1721,6 +1731,8 @@ Nouvelle teneur selon le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1e
 Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
 30)
 Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
+31)
+Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1er janvier 2009
 2)
 
 28
