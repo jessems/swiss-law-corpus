@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.1"
 title: "Gesetz über die Gesetzessammlung und das Amtsblatt"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67521/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/67522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13163"
 format: "pdf"
 ---
@@ -334,21 +334,21 @@ mit kantonalen Verwaltungsaufgaben betraut sind, veröffentlicht.26
 3
 
 Im Amtsblatt des Kantons können private Anzeigen natürlicher und
-juristischer Personen aufgenommen werden, wenn sie in Darstellung und
-Inhalt nicht rechts- oder sittenwidrig sind. Anzeigen und Aufrufe politischen
-Inhalts müssen durch den Namen einer verantwortlichen natürlichen oder
-juristischen Person gezeichnet sein.
+juristischer Personen aufgenommen werden. Es besteht kein Anspruch auf
+Aufnahme. Aufgenommene Anzeigen und Aufrufe politischen Inhalts
+müssen durch den Namen einer verantwortlichen natürlichen oder
+juristischen Person gezeichnet sein.27
 4
 Die Herausgabe und/oder die Herstellung des Amtsblatts können vom
 Regierungsrat durch Vertrag Dritten übertragen werden.
 
-Art. 1327
+Art. 1328
 
 Redaktion
 
 1
 Der Staatskanzlei obliegt die Redaktion des amtlichen Teils des Amtsblatts.
-Sie entscheidet endgültig über die Aufnahme privater Anzeigen.
+Sie kann private Anzeigen ohne Begründung ablehnen.29
 2
 Die aufgebenden Behörden und Amtsstellen sind für den Inhalt ihrer
 amtlichen Bekanntmachungen, die aufgebenden Privaten für den Inhalt ihrer
@@ -357,7 +357,7 @@ Anzeigen verantwortlich.
 
 Der Regierungsrat kann die Redaktion des amtlichen Teils und/oder
 Anzeigengeschäfts vertraglich Dritten übertragen.
-Art. 1428
+Art. 1430
 
 Datenübernahme
 
@@ -365,7 +365,7 @@ Die mechanische und elektronische Übernahme von Daten der amtlichen
 Bekanntmachungen und deren Verwertung bedarf einer Bewilligung der
 Staatskanzlei. Für kommerzielle Verwertungen kann eine Abgeltung verlangt
 werden.
-Art. 1529
+Art. 1531
 
 Gebühren, Preise und Anzeigebedingungen
 
@@ -391,20 +391,20 @@ Publikationsgesetz
 Ausgenommen von der Kostenpflicht sind die amtlichen Bekanntmachungen der kantonalen Behörden oder Amtsstellen sowie Dritter, die im
 Auftrag des Kantons öffentliche Aufgaben erfüllen. Der Regierungsrat kann
 im Rahmen von Kostenträgerrechnungen interne Verrechnungen vorsehen.
-V. Schlussbestimmungen30
+V. Schlussbestimmungen32
 Art. 16
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a. der Landratsbeschluss betreffend die Errichtung eines Amtsblattes vom
-10. Juni 185431,
+10. Juni 185433,
 b. die Vollziehungsverordnung über Errichtung eines Amtsblattes vom
-21. Juni 185432,
+21. Juni 185434,
 c. der Beschluss des Kantonsrates betreffend Herausgabe einer
-systematischen Gesetzessammlung vom 3. Dezember 189633,
+systematischen Gesetzessammlung vom 3. Dezember 189635,
 d. Art. 19 der Gebührenordnung für die Staatsverwaltung vom 26. Januar
-197934.
+197936.
 Art. 17
 
 Vollzugsbestimmungen
@@ -416,7 +416,7 @@ Art. 18
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.35 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.37 Es unterliegt
 dem fakultativen Referendum.
 
 1
@@ -446,14 +446,14 @@ dem fakultativen Referendum.
 24
 25
 26
-27
-28
 
 ABl 2000, 668; geändert durch das Gesetz über das Entlastungsprogramm (GAP) für
 den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. Januar 2005, Art. 15 Abs. 2
-seit 1. März 2005 (ABl 2004, 1486), und das Gesetz über die Bereinigung der
-amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (ABl 2007, 420 und 776)
+seit 1. März 2005 (ABl 2004, 1486), das Gesetz über die Bereinigung der amtlichen
+Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
+2007 (ABl 2007, 420 und 776), und die Ausführungsbestimmungen über die
+Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
+2009 (ABl 2008, 1987)
 GDB 101
 Fassung gemäss Bereinigungsgesetz II
 Fassung gemäss Bereinigungsgesetz II
@@ -480,13 +480,11 @@ Geändert durch Bereinigungsgesetz II
 Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
 (Ziff. I. 1.a)
 Geändert durch Bereinigungsgesetz II
-Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
-(Ziff. I. 1.b)
-Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
-(Ziff. I. 1.c)
 
 Publikationsgesetz
 
+27
+28
 29
 30
 31
@@ -494,9 +492,19 @@ Publikationsgesetz
 33
 34
 35
+36
+37
 
 131.1
 
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 2.a.)
+Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
+(Ziff. I. 1.b)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 2.b.)
+Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
+(Ziff. I. 1.c)
 Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt
 (Ziff. I. 1.d)
 Geändert durch Bereinigungsgesetz II
