@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73775/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/73776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "pdf"
 ---
@@ -287,7 +287,8 @@ Nachtrags zum StG vom 24. September 2006, nGS 41-85 (sGS 811.1);
 Abschnitt II Ziff. 10 des V. Nachtrags zur VRP vom 23. Januar 2007, nGS
 42-55 (sGS 951.1); Art. 5 des G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
-vom 23. September 2007, nGS 43-40 (sGS 813.6).
+vom 23. September 2007, nGS 43-40 (sGS 813.6); Abschnitt III des III.
+Nachtrags zum StG vom 28. September 2008, nGS 43-159 (sGS 811.1).
 2 ABl 1991, 305.
 3 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung, SR 831.3.
@@ -341,8 +342,8 @@ vom 6. Oktober 2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen
 Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
 34 Art. 38 ff. des BG über den Allgemeinen Teil des
 Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-35 Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen
 
+35 Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen
 Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
 36 Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
 vom 6. Oktober 2000, SR 830.1.
@@ -353,8 +354,10 @@ Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 39 Geändert durch EG zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung, sGS 350.1.
 40 Eingefügt durch III. NG.
-41 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+41 Geändert durch III. Nachtrag zum Steuergesetz vom 28. September 2008,
+nGS 43-159 (sGS 811.1). Die Änderung wird ab 1. Januar 2011 angewendet
+und ist aus publikationstechnischen Gründen in der elektronischen Fassung
+der Gesetzessammlung noch nicht nachgeführt!
 42 Aufgehoben durch II. NG.
 43 Überholt durch SHG, sGS 381.1.
 44 sGS 951.1.
