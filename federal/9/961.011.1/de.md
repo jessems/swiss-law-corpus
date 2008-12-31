@@ -5,27 +5,30 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/736"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 9. November 2005 über die Beaufsichtigung von privaten Versicherungsunternehmen (Versicherungsaufsichtsverordnung-FINMA, AVO-FINMA)"
 short: "AVO-FINMA"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/736/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-736-20060101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/736/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-736-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des BPV
+Verordnung
+der Eidgenössischen Finanzmarktaufsicht
 über die Beaufsichtigung
 von privaten Versicherungsunternehmen
 
 961.011.1
 
-(Aufsichtsverordnung-BPV, AVO-BPV)
-vom 9. November 2005 (Stand am 6. Dezember 2005)
+(Versicherungsaufsichtsverordnung-FINMA, AVO-FINMA)1
+vom 9. November 2005 (Stand am 1. Januar 2009)
 
-Das Bundesamt für Privatversicherungen,
-gestützt auf das Versicherungsaufsichtsgesetz vom 17. Dezember 20041 (VAG)
-und die Aufsichtsverordnung vom 9. November 20052 (AVO)
-sowie in Anwendung des Abkommens vom 10. Oktober 19893 zwischen der
+Die Eidgenössische Finanzmarktaufsicht (FINMA),2
+gestützt auf das Versicherungsaufsichtsgesetz vom 17. Dezember 20043 (VAG) und
+die Aufsichtsverordnung vom 9. November 20054 (AVO)
+sowie in Anwendung des Abkommens vom 10. Oktober 19895 zwischen der
 Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung
 mit Ausnahme der Lebensversicherung und
-des Abkommens vom 19. Dezember 19964 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Direktversicherung,
+des Abkommens vom 19. Dezember 19966 zwischen der Schweizerischen
+Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend
+die Direktversicherung,
 verordnet:
 
 1. Abschnitt:
@@ -49,12 +52,20 @@ nehmen kein Anlagerisiko trägt.
 
 AS 2005 5383
 1
-SR 961.01
+Fassung gemäss Ziff. I 7 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
 2
-SR 961.011
+Fassung gemäss Ziff. I 7 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
 3
-SR 0.961.1
+SR 961.01
 4
+SR 961.011
+5
+SR 0.961.1
+6
 SR 0.961.514
 
 1
@@ -109,25 +120,31 @@ Beendigung des Zusammenarbeitsverhältnisses
 
 Bei Beendigung des Zusammenarbeitsverhältnisses des verantwortlichen Aktuars
 oder der verantwortlichen Aktuarin mit dem Versicherungsunternehmen informieren
-beide Parteien unabhängig voneinander die Aufsichtsbehörde über die Gründe der
-Trennung, Demission oder Abberufung.
+beide Parteien unabhängig voneinander die FINMA7 über die Gründe der Trennung,
+Demission oder Abberufung.
 
 3. Abschnitt: Rechnungslegung
 Art. 5
-Die Zuweisung an die gesetzlichen Reserven (Art. 671 bzw. 860 OR 5 ) hat bei
+Die Zuweisung an die gesetzlichen Reserven (Art. 671 bzw. 860 OR 8 ) hat bei
 Versicherungsunternehmen, welche die Lebensversicherung betreiben, mindestens
 10 Prozent und bei den übrigen Versicherungsunternehmen mindestens 20 Prozent
-des Jahresgewinns zu betragen bis der Reservefonds 50 Prozent des statutarischen
-Kapitals erreicht oder wieder erreicht hat.
-5
+7
+
+8
 
 2
 
+Ausdruck gemäss Ziff. I 7 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
 SR 220
 
-Aufsichtsverordnung-BPV
+Versicherungsaufsichtsverordnung-FINMA
 
 961.011.1
+
+des Jahresgewinns zu betragen bis der Reservefonds 50 Prozent des statutarischen
+Kapitals erreicht oder wieder erreicht hat.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 6
