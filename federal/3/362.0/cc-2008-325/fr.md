@@ -4,17 +4,19 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/325"
 title: "Ordonnance du 7 mai 2008 sur la partie nationale du Système d'information Schengen (N-SIS) et sur le bureau SIRENE (Ordonnance N-SIS)"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/325/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-325-20081205-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/325/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-325-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-362.0
 Ordonnance
-sur la partie nationale du Système d’information Schengen
-(N-SIS) et sur le bureau SIRENE
+sur la partie nationale du Système d’information
+Schengen (N-SIS) et sur le bureau SIRENE
+
+362.0
+
 (Ordonnance N-SIS)
-du 7 mai 2008 (Etat le 5 décembre 2008)
+du 7 mai 2008 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la
@@ -76,8 +78,8 @@ RO 2008 2229
 1
 RS 361
 2
-Nouvelle teneur selon le ch. I 21 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur
+Nouvelle teneur selon le ch. I 21 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
 3
 Supplementary Information REquest at the National Entry (informations supplémentaires
@@ -252,19 +254,16 @@ peuvent accéder en ligne aux données du SIS:
 7
 8
 9
+10
 
 4
 
 a.
 
 auprès de fedpol:
-1. le Service d’analyse et de prévention (SAP):
-– pour vérifier les mesures d’éloignement prises en vue de sauvegarder la sécurité intérieure et extérieure de la Suisse conformément à l’art. 67, al. 2, de la loi fédérale du 16 décembre 2005 sur
-les étrangers (LEtr)8
-– pour établir le lieu de séjour de personnes et la localisation de
-véhicules, conformément aux tâches qui lui incombent en vertu de
-la loi fédérale du 21 mars 1997 instituant des mesures visant au
-maintien de la sûreté intérieure9,
+1.8 le Service juridique pour décider de mesures d’éloignement en vue de
+sauvegarder la sécurité intérieure et extérieure de la Suisse conformément à l’art. 67, al. 2, de la loi fédérale du 16 décembre 2005 sur les
+étrangers (LEtr)9,
 2. le service responsable du système de recherches RIPOL (Section
 Recherches RIPOL): exclusivement pour contrôler et émettre des signalements de personnes et d’objets dans le SIS,
 3. les services chargés de l’échange de la correspondance avec Interpol, la
@@ -286,21 +285,26 @@ le Ministère public de la Confédération: exclusivement dans le cadre de ses
 compétences en matière de lutte contre les crimes et les délits internationaux
 et pour poursuivre des délits soumis à la juridiction fédérale;
 
-RS 311.0
-RS 142.20
-RS 120
-
-Ordonnance N-SIS
-
-362.0
-
 c.
 
 auprès de l’Office fédéral de la justice (OFJ):
 1. le domaine de direction Entraide judiciaire internationale: exclusivement dans le cadre de procédures d’entraide judiciaire internationale en
 vertu de la loi fédérale du 20 mars 1981 sur l’entraide internationale en
 matière pénale10,
-2. l’autorité centrale en matière d’enlèvement international d’enfants:
+
+RS 311.0
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+RS 142.20
+RS 351.1
+
+Ordonnance N-SIS
+
+2.
+
+362.0
+
+l’autorité centrale en matière d’enlèvement international d’enfants:
 exclusivement dans le cadre de ses tâches en vertu de la Convention du
 25 octobre 1980 sur les aspects civils de l’enlèvement international
 d’enfants11;
@@ -336,31 +340,38 @@ g.
 les représentations suisses à l’étranger: exclusivement pour vérifier les
 demandes de visas;
 
-h.
-
-les autorités cantonales de migration: exclusivement pour l’octroi d’un titre
+h.12 le SAP:
+– pour vérifier les mesures d’éloignement prises en vue de sauvegarder la
+sécurité intérieure et extérieure de la Suisse conformément à l’art. 67,
+al. 2, LEtr,
+– pour établir le lieu de séjour de personnes et la localisation de véhicules, conformément aux tâches qui lui incombent en vertu de la LMSI;
+i.13 les autorités cantonales de migration: exclusivement pour l’octroi d’un titre
 de séjour à des ressortissants d’Etats tiers;
-
-i.
-
-les offices de la circulation routière: exclusivement pour vérifier si les véhicules qui leur sont amenés ont été volés ou s’ils sont recherchés pour établir
+j.14 les offices de la circulation routière: exclusivement pour vérifier si les véhicules qui leur sont amenés ont été volés ou s’ils sont recherchés pour établir
 des preuves dans le cadre de procédures pénales.
 
-2 Les droits des autorités en matière d’accès et de traitement des différentes données
-
-du SIS sont réglés de manière exhaustive à l’annexe 2.
-
-10
 11
+12
+13
+14
 
-RS 351.1
 RS 0.211.230.02
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Introduite par le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 
 5
 
 362.0
 
 Coordination et prestation de service de la police
+
+2 Les droits des autorités en matière d’accès et de traitement des différentes données
+
+du SIS sont réglés de manière exhaustive à l’annexe 2.
 
 Chapitre 4
 
@@ -372,7 +383,7 @@ Organisation
 
 1 Fedpol gère le bureau SIRENE de la Suisse conformément aux dispositions du
 
-manuel SIRENE12. Il peut édicter d’autres directives d’ordre organisationnel et
+manuel SIRENE15. Il peut édicter d’autres directives d’ordre organisationnel et
 technique qui précisent les tâches du bureau SIRENE.
 2 Le bureau SIRENE est le point de contact:
 
@@ -393,7 +404,7 @@ Tâches
 
 Le bureau SIRENE accomplit les tâches suivantes:
 
-12
+15
 
 6
 
@@ -441,16 +452,15 @@ i.
 
 sur demande de l’autorité responsable du signalement, il assure l’échange
 d’opinions selon l’art. 40;
-
-j.
-
-il réceptionne, échange et conserve les informations supplémentaires;
-
 JO L 317 du 16.11.2006, p. 43
 
 Ordonnance N-SIS
 
 362.0
+
+j.
+
+il réceptionne, échange et conserve les informations supplémentaires;
 
 k.
 
@@ -648,24 +658,24 @@ ches RIPOL émet les données dans le SIS.
 qui ont été saisis dans le RIPOL par le biais de l’un des systèmes d’information
 suivants:
 
-13
-14
-15
+16
+17
+18
 
 a.
 
 le registre automatisé des véhicules et des détenteurs de véhicules (MOFIS)
-au sens de l’art. 104a de la loi fédérale du 19 décembre 1958 sur la circulation routière13;
+au sens de l’art. 104a de la loi fédérale du 19 décembre 1958 sur la circulation routière16;
 
 b.
 
 le système d’information relatif aux documents d’identité (ISA) ou le système d’information relatif à la carte d’identité (CI 95) au sens de l’art. 11 de
-la loi fédérale du 22 juin 2001 sur les documents d’identité14;
+la loi fédérale du 22 juin 2001 sur les documents d’identité17;
 
 c.
 
 le système d’information sur les documents de voyage (ISR) au sens de
-l’art. 111 LEtr15.
+l’art. 111 LEtr18.
 
 RS 741.01
 RS 143.1
@@ -743,13 +753,14 @@ Procédure de signalement
 1 L’ODM enregistre dans le SIS les signalements aux fins de non-admission à l’en-
 
 contre de ressortissants d’Etats tiers lorsqu’il prononce une interdiction d’entrée au
-sens de l’art. 67, al. 1, LEtr16.
+sens de l’art. 67, al. 1, LEtr19.
 2 La procédure de signalement prévue à l’art. 16 s’applique pour les interdictions
 
-d’entrée prononcées par le SAP selon l’art. 67, al. 2, LEtr.
-3 L’ODM et le SAP veillent à ce que le bureau SIRENE reçoive en temps utile les
+d’entrée prononcées par fedpol selon l’art. 67, al. 2, LEtr.20
+3 L’ODM et le Service juridique de fedpol veillent à ce que le bureau SIRENE
 
-documents nécessaires liés aux interdictions d’entrée aux fins de l’échange d’informations supplémentaires au sens de l’art. 15.
+reçoive en temps utile les documents nécessaires liés aux interdictions d’entrée aux
+fins de l’échange d’informations supplémentaires au sens de l’art. 15.21
 Art. 22
 
 Mesures
@@ -759,14 +770,14 @@ Mesures
 toire est refusée, dans la mesure où la procédure prévue à l’al. 3 ne s’applique pas.
 2 En cas de réponse positive à une interrogation en Suisse, l’ODM et les services
 
-cantonaux chargés de l’exécution de la LEtr17 déterminent la mesure à prendre dans
+cantonaux chargés de l’exécution de la LEtr22 déterminent la mesure à prendre dans
 le cas d’espèce en vertu des dispositions applicables, dans la mesure où la procédure
 prévue à l’al. 3 ne s’applique pas.
 3 Lorsque des ressortissants d’Etats tiers qui jouissent de la libre circulation des
 personnes en vertu de l’accord du 21 juin 1999 entre la Confédération suisse d’une
 part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre
-circulation des personnes18 ou de la Convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange19 font l’objet d’un signalement, le bureau
+circulation des personnes23 ou de la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange24 font l’objet d’un signalement, le bureau
 SIRENE s’accorde avec le bureau SIRENE de l’Etat Schengen qui a émis le signalement sur les mesures à mettre en œuvre.
 
 Section 2
@@ -778,22 +789,22 @@ Conditions
 
 Le signalement de personnes en vue de l’arrestation aux fins d’extradition ne peut
 avoir lieu que:
-
-16
-17
-18
-19
-
 a.
+
+19
+20
+21
+22
+23
+24
 
 sur demande de l’OFJ;
 
-b.
-
-si un mandat d’arrêt, un acte ayant la même force ou un jugement exécutoire
-existe.
-
 RS 142.20
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 RS 142.20
 RS 0.142.112.681
 RS 0.632.31
@@ -801,9 +812,15 @@ RS 0.632.31
 11
 
 362.0
-Art. 24
 
 Coordination et prestation de service de la police
+
+b.
+
+si un mandat d’arrêt, un acte ayant la même force ou un jugement exécutoire
+existe.
+
+Art. 24
 
 Procédure de signalement
 
@@ -870,7 +887,6 @@ compris le moment, le lieu et le degré de participation.
 3 Il peut aussi transmettre les autres éléments mentionnés à l’annexe 3 à tous les
 
 Etats Schengen, en même temps que le signalement.
-
 12
 
 Ordonnance N-SIS
@@ -1021,7 +1037,7 @@ Ordonnance N-SIS
 
 4 Sont des infractions graves au sens des al. 2 et 3 les infractions visées à l’art. 4,
 
-al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète20.
+al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète25.
 Art. 34
 
 Mesures
@@ -1073,7 +1089,7 @@ Conditions
 Les objets suivants peuvent être signalés en vue de leur saisie ou de la sauvegarde de
 preuves dans des procédures pénales:
 
-20
+25
 
 a.
 
@@ -1160,7 +1176,7 @@ prévention d’une infraction grave.
 
 3 Sont des infractions graves au sens de l’al. 2, let. c, les infractions visées à l’art. 4,
 
-al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète21.
+al. 2, de la loi fédérale du 20 juin 2003 sur l’investigation secrète26.
 Art. 39
 
 Qualité des données
@@ -1175,7 +1191,7 @@ données incorrectes ou qui ne sont pas traitées conformément au droit, il pre
 immédiatement les mesures nécessaires en vue de les adapter. Pour les signalements
 entrants, il transmet l’information à l’Etat Schengen qui a émis le signalement dans
 les dix jours.
-21
+26
 
 16
 
@@ -1211,7 +1227,7 @@ Signalements multiples
 1 Une personne ne peut faire l’objet que d’un signalement sortant dans le SIS.
 2 S’il apparaît, lors du signalement d’une personne, que celle-ci fait déjà l’objet d’un
 
-signalement sortant dans le SIS, le bureau SIRENE recherche le signalement prioritaire selon le manuel SIRENE22 et d’entente avec les autorités responsables des
+signalement sortant dans le SIS, le bureau SIRENE recherche le signalement prioritaire selon le manuel SIRENE27 et d’entente avec les autorités responsables des
 signalements.
 3 S’il apparaît, lors du signalement d’une personne, que celle-ci fait déjà l’objet d’un
 
@@ -1233,7 +1249,7 @@ Données complémentaires pour traiter les cas d’usurpation d’identité
 dans la mesure où elle a donné son accord exprès.
 2 Les données complémentaires ne peuvent être utilisées qu’aux fins suivantes:
 
-22
+27
 
 a.
 
@@ -1454,15 +1470,16 @@ Droit d’être informé lors d’une décision de non-admission
 1 Les ressortissants d’Etats tiers qui font l’objet d’un signalement aux fins de non-
 
 admission reçoivent les informations mentionnées à l’art. 8 de la loi fédérale du
-19 juin 1992 sur la protection des données (LPD)23.
-2 Le SAP ou l’ODM transmettent ces informations d’office et par écrit lors de la
+19 juin 1992 sur la protection des données (LPD)28.
+2 Le Service juridique de fedpol ou l’ODM transmettent ces informations d’office et
 
-notification de la décision de non-admission selon l’art. 20.
+par écrit lors de la notification de la décision de non-admission selon l’art. 20.29
 3 La communication des informations selon l’al. 1 n’est pas nécessaire dans les cas
 
 suivants:
 
-23
+28
+29
 
 20
 
@@ -1481,6 +1498,8 @@ c.
 une restriction du droit à l’information au sens de l’art. 9 LPD est prévue.
 
 RS 235.1
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 
 Ordonnance N-SIS
 
@@ -1491,7 +1510,7 @@ Art. 51
 Dommages-intérêts
 
 La responsabilité en cas de dommages liés à l’exploitation du SIS se fonde sur les
-art. 19a à 19c de la loi du 14 mars 1958 sur la responsabilité24.
+art. 19a à 19c de la loi du 14 mars 1958 sur la responsabilité30.
 
 Section 3
 Sécurité des données, conseillers à la protection des données et
@@ -1505,11 +1524,11 @@ Sécurité des données
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données25;
+données31;
 
 b.
 
-la section relative à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale26;
+la section relative à la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale32;
 
 c.
 
@@ -1531,9 +1550,9 @@ données en coordonnant l’exécution des tâches des conseillers à la protect
 données des offices du département concernés.
 2 Les conseillers à la protection des données des offices concernés veillent:
 
-24
-25
-26
+30
+31
+32
 
 a.
 
@@ -1609,23 +1628,23 @@ Annexe 1
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-27
-28
-29
-30
-31
+33
+34
+35
+36
+37
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS) 27;
+Schengen (AAS) 33;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs28;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs34;
 
 c.
 
@@ -1633,13 +1652,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège29;
+d’asile introduite en Suisse, en Islande ou en Norvège35;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne30;
+instituant la Communauté européenne36;
 
 e.
 
@@ -1647,7 +1666,7 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Suisse et la Principauté de Liechtenstein sur l’adhésion de la
 Principauté de Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
-Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen31.
+Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen37.
 
 RS 0.360.268.1
 RS 0.360.268.10
@@ -1665,50 +1684,50 @@ B
 
 vide
 
-Corps des gardes-frontière
-
-Cgfr
-
 24
 
-Auprès de l’Office fédéral des migrations: le domaine de direction Entrée, séjour et retour
+38
 
-ODM
+Nouvelle teneur selon le ch. 17 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+
+Auprès de l’Office fédéral de la justice: l’autorité centrale en matière d’enlèvement international d’enfants
+
+OFJ II
+
+DDPS: Service d’analyse et de prévention
+
+SAP
 
 Ministère public de la Confédération
-
-MPC
-
-Auprès de l’Office fédéral de la justice: le domaine de direction Entraide judiciaire internationale
 
 Auprès de l’Office fédéral de la police: le service responsable de la gestion du système automatique d’identification des empreintes
 digitales (AFIS)
 
 fedpol V
 
-Auprès de l’Office fédéral de la justice: l’autorité centrale en matière d’enlèvement international d’enfants
+Auprès de l’Office fédéral de la justice: le domaine de direction Entraide judiciaire internationale
 
 Auprès de l’Office fédéral de la police: la Section Documents d’identité
 
 fedpol IV
 
-OFJ II
+OFJ I
 
 Auprès de l’Office fédéral de la police: la Police judiciaire fédérale, les services responsables de la correspondance avec Interpol,
 le Bureau de communication en matière de blanchiment d’argent
 
 fedpol III
 
-OFJ I
+MPC
 
-Auprès de l’Office fédéral de la police: le Service d’analyse et de prévention
+Auprès de l’Office fédéral de la police: le Service juridique
 
 Auprès de l’Office fédéral de la police: la Section Recherches RIPOL, la Centrale d’engagement, le bureau SIRENE
 
 fedpol II
 
-Annexe 2
-(art. 7, al. 2 et art. 11)
+Annexe 238
+(art. 7, al. 2, et art. 11)
 
 362.0
 
@@ -1730,6 +1749,8 @@ Offices de la circulation routière
 
 Représentations suisses à l’étranger
 
+Pol. étr.
+
 OCR
 
 RSE
@@ -1740,22 +1761,28 @@ Autorités de police, de poursuite pénale, de justice, d’exécution des peine
 
 Police des étrangers, office des migrations, autorités régionales et communales compétentes en matière d’étrangers
 
-Pol. étr.
-
-AFD III
-
 Pol. cant.
 
 Auprès de l’Administration fédérale des douanes: les bureaux de douane
 
 Auprès des bureaux de douane: l’inspection de douane des aéroports suisses (BE, BS, ZH)
 
-AFD II
-
 Auprès de l’Administration fédérale des douanes: la section antifraude douanière des directions d’arrondissement et l’Office
 central antifraude douanière
 
 AFD I
+
+AFD III
+
+Corps des gardes-frontière
+
+Cgfr
+
+AFD II
+
+Auprès de l’Office fédéral des migrations: le domaine de direction Entrée, séjour et retour
+
+ODM
 
 Ordonnance N-SIS
 
@@ -1790,36 +1817,35 @@ Visage:
 Couleur des cheveux:
 Coiffure:
 Couleur des yeux:
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 fedpol I
 
-Confédération
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 B
 B
@@ -1850,7 +1876,7 @@ B
 
 fedpol II
 
-Dénominations des champs de données
+Confédération
 
 fedpol III
 
@@ -1911,6 +1937,35 @@ A
 A
 
 fedpol V
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+SAP
 
 A
 A
@@ -2173,36 +2228,38 @@ A
 
 Pol. cant.
 
-Coordination et prestation de service de la police
+Dénominations des champs de données
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 Pol. étr.
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+Coordination et prestation de service de la police
 
 Etranger
 
@@ -2316,16 +2373,15 @@ A
 A
 A
 A
-A
-A
 
 fedpol I
 
-Confédération
+A
+A
 
 fedpol II
 
-Dénominations des champs de données
+Confédération
 
 fedpol III
 
@@ -2362,6 +2418,35 @@ A
 A
 
 fedpol V
+
+A
+A
+
+SAP
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -2554,12 +2639,14 @@ A
 
 Pol. cant.
 
-Ordonnance N-SIS
+Dénominations des champs de données
+
+A
+A
 
 Pol. étr.
 
-A
-A
+Ordonnance N-SIS
 
 OCR
 
@@ -2666,24 +2753,52 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
 
 fedpol I
 
-Confédération
+A
+A
+A
+A
+A
+A
+A
+A
 
 fedpol II
 
-Dénominations des champs de données
+Confédération
 
 fedpol III
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+SAP
 
 A
 A
@@ -2887,6 +3002,10 @@ B
 B
 
 Pol. cant.
+
+Dénominations des champs de données
+
+Pol. étr.
 
 Coordination et prestation de service de la police
 
@@ -2925,8 +3044,6 @@ Etranger
 
 RSE
 
-Pol. étr.
-
 ODM
 
 OFJ II
@@ -2957,8 +3074,8 @@ Cas/article de loi:
 Catalogue des données sur les objets:
 Nationalité de l’objet:
 Numéro d’identification de l’objet (précis):
-i) Documents émis «passeport, carte d’identité, permis
-de conduire, vignette de visa»
+i) Documents émis «passeport, carte d’identité, permis de
+conduire, vignette de visa»
 Entité principale/Domaine du catalogue des données:
 Cas/article de loi:
 Catalogue des données sur les objets:
@@ -2966,13 +3083,11 @@ Nationalité de l’objet:
 Numéro d’identification de l’objet (précis):
 Date de traitement du cas:
 
-A
-A
-A
-
 fedpol I
 
-Confédération
+A
+A
+A
 
 A
 A
@@ -3025,7 +3140,7 @@ B
 
 fedpol II
 
-Dénominations des champs de données
+Confédération
 fedpol IV
 
 A
@@ -3037,6 +3152,12 @@ A
 
 A
 A
+A
+A
+A
+
+SAP
+
 A
 A
 A
@@ -3213,22 +3334,24 @@ B
 
 Pol. cant.
 
-Ordonnance N-SIS
+Dénominations des champs de données
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
 
 Pol. étr.
 
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
+Ordonnance N-SIS
 
 OCR
 
@@ -3289,11 +3412,6 @@ Numéro d’identification de l’objet (général):
 Montant:
 Nombre d’objets/autre description de l’objet:
 Autre description de l’objet:
-
-fedpol I
-
-Confédération
-
 A
 A
 A
@@ -3345,7 +3463,9 @@ B
 
 fedpol II
 
-Dénominations des champs de données
+fedpol I
+
+Confédération
 fedpol IV
 
 A
@@ -3493,6 +3613,10 @@ B
 
 Pol. cant.
 
+Dénominations des champs de données
+
+Pol. étr.
+
 Coordination et prestation de service de la police
 
 Etranger
@@ -3503,8 +3627,6 @@ RSE
 
 OCR
 
-Pol. étr.
-
 ODM
 
 OFJ II
@@ -3512,6 +3634,8 @@ OFJ II
 OFJ I
 
 MPC
+
+SAP
 
 fedpol V
 
