@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542h"
 title: "Studien- und Prüfungsordnung für den Masterstudiengang Religion - Wirtschaft - Politik"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/62007/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/62010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11719"
 format: "pdf"
 ---
@@ -131,9 +131,6 @@ a.
 Grundlagenvorlesung;
 
 b. Basismodule:
-
-c.
-
 –
 
 Religion;
@@ -145,6 +142,8 @@ Wirtschaft;
 –
 
 Politik;
+
+c.
 
 Modul Methoden;
 
@@ -365,7 +364,7 @@ Rechtsmittel
 Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 beim
 Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 
-2 Die Beschwerdefrist beträgt 20 Tage.
+2 Die Beschwerdefrist beträgt 30 Tage. 5
 
 § 22
 
@@ -385,3 +384,42 @@ Der Rektor: Prof. Dr. Rudolf Stichweh
 2 SRL Nr. 544
 3 SRL Nr. 539
 4 SRL Nr. 40
+5 Fassung gemäss Änderung vom 29. April 2009, in Kraft seit dem 1. Januar 2009 (G 2009 154).
+
+Tabelle der Änderungen der Studien- und Prüfungsordnung für den Masterstudiengang Religion –
+Wirtschaft – Politik vom 25. Juni 2008 (G 2008 306)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+29. 4. 09
+
+—
+
+G 2009 154
+
+§ 21
+
+geändert
+
+1
