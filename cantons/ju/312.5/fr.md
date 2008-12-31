@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "312.5"
 title: "Loi portant introduction à la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50525/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9551"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Loi
 portant introduction à la loi fédérale sur l'aide aux victimes
 d'infractions (LiLAVI)
+(Version en vigueur du 1er janvier 2009 au 29 février 2016)
 du 20 juin 2001
-
 Le Parlement de la République et Canton du Jura,
-vu la loi fédérale du 4 octobre 1991 sur l'aide aux victimes d'infractions
-(LAVI)1),
+vu la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions
+(LAVI)1),9)
 vu l'ordonnance fédérale du 18 novembre 1992 sur l'aide aux victimes
 d'infractions (OAVI)2),
 arrête :
@@ -37,24 +37,14 @@ Le Code de procédure pénale3) règle la protection et les droits de la victime
 dans la procédure pénale.
 Victime
 
-Art. 2 1 On entend par victime toute personne qui a subi, du fait d'une
-infraction, une atteinte directe à son intégrité corporelle, sexuelle ou
-psychique, que l'auteur ait été ou non découvert ou que le comportement de
-celui-ci soit ou non fautif.
-2
+Art. 210) La notion de victime est définie par le droit fédéral.
 
-Pour le surplus, la notion de la victime est définie par le droit fédéral (art. 2
-LAVI).
 Terminologie
 
 Art. 3 Les termes de la présente loi désignant des personnes s'appliquent
 indifféremment aux femmes et aux hommes.
-
-1
-
-312.5
-
 SECTION 2 : Centres de consultation
+
 Principe
 
 Art. 4 1 L'Etat veille à ce que les victimes d'infractions puissent s'adresser à
@@ -64,6 +54,9 @@ un centre de consultation.
 A cet effet, l'Etat peut reconnaître la qualité de centre de consultation à un
 ou plusieurs centres situés à l'intérieur du Canton ou confier les tâches d'un
 centre de consultation, en tout ou partie, à une institution intercantonale.
+1
+
+312.5
 3
 
 Reconnaissance
@@ -85,9 +78,8 @@ conventions intercantonales et autoriser les dépenses qui en découlent.
 
 4
 
-Pour le surplus, la procédure de reconnaissance est réglée par voie
-d'ordonnance.
-
+Le Gouvernement peut régler, par voie d'ordonnance, la procédure de
+reconnaissance.10)
 Autonomie des
 centres de
 consultation
@@ -111,26 +103,31 @@ consultation
 a) En général
 
 Art. 7 1 Il incombe aux centres de consultation :
-a) de donner des informations et des conseils sur l'aide aux victimes;
-b) de fournir ou de procurer l'aide immédiate aux victimes;
-c) d'offrir, en cas de besoin, l'aide de plus longue durée aux victimes.
-
-2
-
-312.5
+a)
+de donner des informations et des conseils sur l'aide aux victimes;
+b)
+de fournir ou de procurer l'aide immédiate aux victimes;
+c)10) d'offrir aux victimes, en cas de besoin, l'aide à plus long terme.
 2
 
 Les centres de consultation sont tenus de fournir l'aide immédiate
 indispensable en tout temps.
+
 3
 
 Les centres de consultation doivent offrir eux-mêmes l'aide sociale et
 matérielle aux victimes; ils peuvent faire appel à des tiers pour l'aide
 médicale, psychologique et juridique (art. 8).
+
 4
 
 Le Gouvernement peut préciser, par voie d'ordonnance, la nature et
 l'étendue des prestations à fournir par les centres de consultation.
+
+2
+
+312.5
+
 b) Appel à des
 tiers
 
@@ -167,33 +164,36 @@ immédiate.
 
 Le Gouvernement peut définir l'étendue du financement des prestations
 d'aide immédiate dans le respect de l'obligation de les fournir à toute victime.
-b) de l'aide de
-plus longue
-durée
+b) de l'aide à
+plus long terme
 
-Art. 10 1 Le centre de consultation assume les frais de l'aide de plus longue
-durée accordée à la victime dont le revenu ne dépasse pas la limite
-supérieure fixée par la loi fédérale du 19 mars 1965 sur les prestations
-complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC)4), à
-condition que ces frais ne puissent pas être couverts par un assureur ou une
-autre personne tenue au paiement.
+Art. 1010) 1 L'aide à plus long terme fournie directement par le centre de
+consultation est gratuite.
+2
+
+L'aide à plus long terme sous forme d'assistance matérielle est octroyée
+conformément aux barèmes applicables en matière d'aide sociale.
+3
+
+L'aide à plus long terme fournie par un tiers est octroyée conformément au
+droit fédéral.
+4
+
+Lorsque le revenu de la victime dépasse la limite applicable, le centre de
+consultation assume tout ou partie des frais de l'aide à plus long terme
+accordée, pour autant que la complexité de l'affaire, l'état de santé de la
+victime, la gravité de l'atteinte ou d'autres circonstances similaires le justifient
+et qu'on ne puisse pas exiger de la victime ou de ses proches qu'ils assument
+de tels frais par leurs propres moyens.
+
 3
 
 312.5
+5
 
-2
-
-Lorsque le revenu des victimes dépasse la limité fixée à l'alinéa 1, le centre
-de consultation assume tout ou partie des frais de l'aide de plus longue durée
-accordée, pour autant que la complexité de l'affaire, l'état de santé des
-victimes, la gravité de l'atteinte ou d'autres circonstances similaires le justifient
-et qu'on ne puisse pas exiger des victimes ou de leurs proches qu'ils
-assument de tels frais par leurs propres moyens.
-3
-
-Le Gouvernement peut arrêter un barème de référence permettant de fixer
-la participation du centre de consultation aux frais de l'aide de plus longue
-durée.
+Dans les limites du droit fédéral, le Gouvernement peut arrêter un barème
+de référence permettant de fixer la participation du centre de consultation aux
+frais de l'aide à plus long terme.
 Financement
 des centres de
 consultation
@@ -212,9 +212,10 @@ comptes du centre de consultation. Les montants assumés par l'Etat sont mis
 à la répartition des charges instituée par la loi sur l'action sociale5).
 3
 
-Les modalités de présentation du budget et des comptes ainsi que les autres
-aspects des relations financières entre l'Etat et le centre de consultation sont
-réglés par voie d'ordonnance.
+Le Gouvernement peut régler, par voie d'ordonnance, les modalités de
+présentation du budget et des comptes, ainsi que les autres aspects des
+relations financières entre l'Etat et le centre de consultation.10)
+
 b) Aide
 financière
 pour la mise en
@@ -230,7 +231,7 @@ Secret
 
 Art. 13 1 Les personnes qui travaillent pour un centre de consultation doivent
 garder, à l'égard des autorités et des particuliers, le secret sur leurs
-constatations (art. 4 LAVI).
+constatations (art. 11 LAVI).10)
 
 2
 
@@ -239,7 +240,7 @@ charges instituées par la loi sur l'action sociale5).
 
 2
 
-Sont tenus au secret :
+Sont notamment tenus au secret10) :
 
 a) tous les collaborateurs du centre de consultation, y compris le personnel
 administratif et les auxiliaires;
@@ -265,19 +266,17 @@ L'obligation de garder le secret subsiste même après que le travail pour le
 centre de consultation a pris fin.
 5
 
-Elle est levée lorsque la personne concernée y consent; elle ne peut pas
-être levée par une autorité.
+Elle est levée lorsque la personne concernée y consent.10)
+
 6
 
-La personne qui viole son obligation de garder le secret est punie
-conformément à l'article 4 de la loi fédérale sur l'aide aux victimes d'infractions
-(LAVI)1).8)
+…8)
+
 SECTION 3 : Indemnisation et réparation morale
 Bénéficiaires
 
-Art. 14 Le droit fédéral (art. 11 ss LAVI) détermine le cercle des bénéficiaires
-et l'étendue de l'indemnisation ou de la réparation morale en faveur des
-victimes d'infractions.
+Art. 1410) Le droit fédéral détermine le cercle des bénéficiaires et l'étendue de
+l'indemnisation ou de la réparation morale en faveur des victimes d'infractions.
 
 Autorité
 compétente
@@ -297,47 +296,35 @@ ou judiciaires engagées en relation avec l'infraction dont elle est la victime.
 2
 
 La victime joint les pièces utiles à sa demande, notamment les documents
-qui attestent son revenu (art. 12 LAVI).
-b) Délai
-
-Art. 17 La victime doit introduire ses demandes d'indemnisation et de
-réparation morale dans un délai de deux ans à compter de la date de
-l'infraction; à défaut, ses prétentions sont périmées.
-
-c) Examen
+qui attestent son revenu.10)
+Art. 1711)
+b) Examen
 
 Art. 18 1 Le Service juridique examine les faits et applique le droit d'office.
+2
+
+Il peut se contenter d'apprécier la vraisemblance prépondérante de faits dont
+la preuve stricte paraît difficile à apporter.
+Art. 1911)
 
 5
 
 312.5
 
-2
-
-Il peut se contenter d'apprécier la vraisemblance prépondérante de faits dont
-la preuve stricte paraît difficile à apporter.
-d) Célérité
-
-Art. 19 1 Le Service juridique examine, dans un bref délai, s'il y a lieu
-d'accorder une provision à la victime (art. 15 LAVI).
-2
-
-Il n'attend pas l'issue des procédures introduites devant les autorités
-judiciaires.
-e) Décision,
+c) Décision,
 recours
 
 Art. 20 1 Le Service juridique rend une décision brièvement motivée.
 2
 
-La décision est sujette à opposition au Service juridique. La décision sur
-opposition est soumise à recours à la Chambre administrative; le délai de
-recours est de 30 jours.
-f) Frais
+…11)
 
-Art. 21 Il n'est perçu ni émolument ni débours pour les décisions.
+d) Frais
 
-g) Renvoi
+Art. 2110) Sous réserve du droit fédéral, il n'est perçu ni émolument ni
+débours pour la décision.
+
+e) Renvoi
 
 Art. 22 Pour le surplus, la procédure de demande d'indemnisation ou de
 réparation morale ainsi que la procédure de recours sont régies par le Code
@@ -347,8 +334,8 @@ Versement des
 montants fixés
 par décision
 
-Art. 23 1 Le Service juridique communique au Service de l'action sociale les
-décisions entrées en force.
+Art. 23 1 Le Service juridique communique au Service de l'action sociale la
+décision entrée en force et, si besoin, le dossier.10)
 2
 
 Le Service de l'action sociale verse à la victime le montant de
@@ -366,100 +353,43 @@ sociale5).
 SECTION 4 : Recouvrement des prestations versées
 Principes
 
-Art. 25 1 L'Etat procède au recouvrement des prestations versées à titre
-d'aide immédiate (art. 9), d'aide de plus longue durée (art. 10),
-d'indemnisation et de réparation morale (art. 23).
+Art. 25 1 Dans les limites du droit fédéral, l'Etat procède au recouvrement des
+prestations versées à titre d'aide immédiate (art. 9), d'aide à plus long terme
+(art. 10), d'indemnisation et de réparation morale (art. 23).10)
+2
+
+Autorité de
+recouvrement
+Procédure
+
+…11)
+
+Art. 26 1 Le Service de l'action sociale est chargé du recouvrement des
+montants versés; il représente l'Etat à l'égard des débiteurs de prestations en
+faveur de la victime et des autres cantons au sens de l'article 18 de la loi
+fédérale sur l'aide aux victimes d'infractions (LAVI)1).10)
+2
+
+En vue du recouvrement des montants versés, le Service de l'action sociale
+applique la procédure de recouvrement des prestations d'aide sociale.
 
 6
 
 312.5
 
+Centre de
+consultation
+
+Art. 2710) 1 Le centre de consultation transmet au Service de l'action sociale
+le décompte et les données nécessaires au recouvrement des montants
+versés.
 2
 
-L'Etat peut renoncer à faire valoir ses droits à l'égard de l'auteur de
-l'infraction lorsque cela se révèle nécessaire pour la réinsertion sociale de
-celui-ci.
-Autorité de
-recouvrement
-Procédure
-
-Art. 26 1 Le Service de l'action sociale est chargé du recouvrement des
-montants versés; il représente l'Etat à l'égard des débiteurs de prestations en
-faveur de la victime.
-2
-
-En vue du recouvrement des montants versés, le Service de l'action sociale
-applique la procédure de recouvrement des prestations d'aide sociale.
-Recouvrement
-des frais de
-l'aide immédiate
-
-Art. 27 1 Lorsqu'un centre de consultation finance des prestations d'aide
-immédiate fournies par des tiers, l'Etat est subrogé, à concurrence des
-prestations versées, dans les prétentions que la victime peut faire valoir en
-raison de l'infraction.
-2
-
-Le Service de l'action sociale procède au recouvrement selon les articles 25
-et 26 sur la base des décomptes et autres indications du centre de
-consultation.
-3
-
-Le recouvrement des frais des prestations fournies par le centre de
-consultation lui-même est exclu.
-4
-
-Le recouvrement des frais de l'aide immédiate auprès de la victime est
-prohibé.
-Recouvrement
-de l'aide de plus
-longue durée
-
-Art. 28 1 Lorsqu'un centre de consultation accorde des prestations d'aide de
-plus longue durée à la victime, l'Etat est subrogé, à concurrence du montant
-assumé par lui, dans les prétentions que la victime peut faire valoir en raison
-de l'infraction.
-2
-
-Le centre de consultation établit, périodiquement, un décompte de l'aide de
-plus longue durée versée à la victime.
-3
-
-Il transmet le décompte et les données indispensables au recouvrement au
-Service de l'action sociale qui procède au recouvrement selon les règles des
-articles 25 et 26.
-4
-
-Le recouvrement des frais de l'aide de plus longue durée auprès de la
-victime est prohibé.
-
-7
-
-312.5
-
-Recouvrement
-des
-indemnisations
-et réparations
-morales
-
-Art. 29 1 Lorsque l'Etat a accordé une indemnité ou une somme à titre de
-réparation morale, il est subrogé, à concurrence du montant versé, dans les
-prétentions que la victime peut faire valoir en raison de l'infraction. Les
-prétentions priment celles que la victime peut encore faire valoir ainsi que les
-droits de recours de tiers.
-2
-
-Le Service de l'action sociale procède au recouvrement selon les règles des
-articles 25 et 26.
-
+Il établit régulièrement un décompte de l'aide à plus long terme versée à la
+victime.
+Art. 28 et 2911)
 SECTION 5 : Dispositions transitoire et finales
-Procédures en
-suspens
-
-Art. 30 Les procédures en suspens lors de l'entrée en vigueur de la présente
-loi sont traitées selon l'ancien droit.
-
+Art. 3011)
 Référendum
 
 Art. 31 La présente loi est soumise au référendum facultatif.
@@ -476,22 +406,31 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
 
 RS 312.5
 RS 312.51
+3)
 RSJU 321.1
+4)
 Voir les art. 2 à 4 (RS 831.30); voir également l'art. 12 LAVI (RS 312.5)
+5)
 RSJU 850.1
+6)
 RSJU 175.1
+7)
 1er janvier 2002
+8)
 Nouvelle teneur selon le ch. Xl de la loi du 22 novembre 2006 modifiant les actes législatifs
-liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007. Abrogé par le
+ch. I de la loi du 3 septembre 2008, en vigueur depuis le 1er janvier 2009
+9)
+Nouvelle teneur du préambule selon le ch. I de la loi du 3 septembre 2008, en vigueur
+depuis le 1er janvier 2009
+10)
+Nouvelle teneur selon le ch. I de la loi du 3 septembre 2008, en vigueur depuis le
+1er janvier 2009
+11)
+Abrogé(s) par le ch. I de la loi du 3 septembre 2008, en vigueur depuis le 1er janvier 2009
+2)
 
-8
+7
