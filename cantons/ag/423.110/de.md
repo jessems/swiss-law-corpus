@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.110"
 title: "Dekret über die Organisation der Mittelschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/2649/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2653/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/867"
 format: "pdf"
 ---
@@ -464,17 +464,10 @@ c) Wegweisung aus der Schule durch das Departement Bildung, Kultur
 und Sport auf Antrag der Schulleitung.
 § 23 2)
 1
-Gegen Disziplinar- und Promotionsentscheide kann innert 20 Tagen seit Rechtsmittel
-der Zustellung beim Departement Bildung, Kultur und Sport Beschwerde
-geführt werden.
+Gegen Disziplinar- und Promotionsentscheide kann innert 30 Tagen seit Rechtsmittel
+der Zustellung beim Regierungsrat Beschwerde geführt werden. 3)
 2
-Erstinstanzliche
-Disziplinarund
-Beschwerdeentscheide
-des
-Departements Bildung, Kultur und Sport sowie Maturitätsentscheide des
-Erziehungsrats sind innert 20 Tagen seit der Zustellung mit Beschwerde
-an den Regierungsrat weiterziehbar.
+… 4)
 
 F. Schlussbestimmungen
 § 24
@@ -489,8 +482,9 @@ bisherigen
 2
 Rechts,
 Mit dem Inkrafttreten des Dekretes sind aufgehoben:
-Übergangsa) das Dekret über die Organisation der Kantonsschulen vom bestimmungen 3)
-11. Oktober 1960 4);
+
+Übergangsbestimmungen 5)
+
 1) Fassung
 
 gemäss Dekret über die Löhne der Lehrpersonen (Lohndekret
@@ -499,9 +493,14 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 2) Fassung gemäss Dekret über die Löhne der Lehrpersonen (Lohndekret
 Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 2004 S. 215).
-3) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+3) Fassung gemäss Ziff. 6. des Dekrets über die Anpassung der kantonalen Dekrete
+an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 393).
+4) Aufgehoben durch Ziff. 6. des Dekrets über die Anpassung der kantonalen
+Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 393).
+5) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 2002 S. 85).
-4) AGS Bd. 5 S. 51; Bd. 6 S. 1; Bd. 8 S. 684, 727; Bd. 9 S. 265
 
 9
 
@@ -509,35 +508,38 @@ Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005 (AGS
 
 Mittelschuldekret
 
-b)
+a)
 
-das Dekret über die Errichtung und Organisation einer Kantonsschule
-in Zofingen vom 27. Januar 1976 1);
+das Dekret über die Organisation der Kantonsschulen vom
+11. Oktober 1960 1);
+b) das Dekret über die Errichtung und Organisation einer Kantonsschule
+in Zofingen vom 27. Januar 1976 2);
 c) das Dekret über die Errichtung und Organisation einer Kantonsschule
-in Wohlen vom 23. März 1976 2);
-d) § 2 Abs. 1 und 2 sowie die §§ 3–19 des Dekretes über die Organisation der kantonalen Lehrerbildung vom 19. Dezember 1972 3).
+in Wohlen vom 23. März 1976 3);
+d) § 2 Abs. 1 und 2 sowie die §§ 3–19 des Dekretes über die Organisation der kantonalen Lehrerbildung vom 19. Dezember 1972 4).
 3
 Die Lehrgänge der Wirtschaftsdiplomschule, welche im Schuljahr
 1999/2000 begonnen haben, werden nach bisherigem Recht zu Ende
-geführt. 4)
+geführt. 5)
 4
 Diplomierte mit Abschluss im Jahr 2001 oder 2002 können in einer
 Nachqualifikation die kaufmännische Berufsmaturität erlangen. Dazu
 gehören insbesondere ein betrieblicher Praxisaufenthalt von mindestens
 39 Wochen, eine berufspraktische Prüfung und eine Prüfung im Fach
-Mathematik. Der Regierungsrat regelt die Einzelheiten der Nachqualifikation. 5)
+Mathematik. Der Regierungsrat regelt die Einzelheiten der Nachqualifikation. 6)
 
-Inkrafttreten: 12. August 1991 6)
+Inkrafttreten: 12. August 1991 7)
 
-1) AGS Bd. 9 S. 270
-2) AGS Bd. 9 S. 289
-3) SAR 425.110
-4) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
-
-2002 S. 85).
-5) Eingefügt durch Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+1) AGS Bd. 5 S. 51; Bd. 6 S. 1; Bd. 8 S. 684, 727; Bd. 9 S. 265
+2) AGS Bd. 9 S. 270
+3) AGS Bd. 9 S. 289
+4) SAR 425.110
+5) Fassung gemäss Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
 
 2002 S. 85).
-6) RRB vom 16. September 1991 (AGS Bd. 13 S. 588).
+6) Eingefügt durch Dekret vom 25. Februar 2002, in Kraft seit 1. Mai 2002 (AGS
+
+2002 S. 85).
+7) RRB vom 16. September 1991 (AGS Bd. 13 S. 588).
 
 10
