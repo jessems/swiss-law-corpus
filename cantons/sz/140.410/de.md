@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.410"
 title: "Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/81783/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16595"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ a) öffentliche Organe: Regierungsrat, Erziehungsrat, Behörden, Kommissionen,
 Verwaltungsstellen und Anstalten des Kantons, der Bezirke und Gemeinden.
 Ebenfalls als öffentliche Organe gelten Organisationen und Personen des öffentlichen und privaten Rechts, soweit sie mit der Erfüllung öffentlicher
 Aufgaben betraut sind.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -159,7 +159,7 @@ vorgesehen ist.
 Personendaten müssen durch angemessene technische und organisatorische
 Massnahmen gegen unbefugtes Bearbeiten geschützt werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -210,7 +210,7 @@ mindestens über den Zweck der Bearbeitung und allfällige weitere Datenempfäng
 Ist die Information der betroffenen Person unmöglich, erfordert sie einen unverhältnismässigen Aufwand oder ist die Datenbearbeitung durch ein Gesetz
 ausdrücklich vorgesehen, kann auf die Information verzichtet werden.
 
-§ 12
+§ 12 5
 
 3. Bekanntgabe von Personendaten
 a) Grundsätze
@@ -219,10 +219,9 @@ Andern öffentlichen Organen und Privaten dürfen bekannt gegeben werden:
 a) Name, Vorname, Adresse und Geburtsdatum einer Person;
 b) Daten, welche die betroffene Person allgemein zugänglich gemacht hat.
 2
-Die Einwohnerkontrolle kann auf Gesuch hin neben den in Abs. 1 erwähnten
-Daten Heimatort bzw. Staatsangehörigkeit, Beruf, Datum und Ort des Zuzugs
-und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen
-bekannt geben, wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
+Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten
+Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
+wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
 1
 
 4
@@ -285,7 +284,7 @@ f) Veröffentlichung
 
 Personendaten können veröffentlicht werden, wenn:
 a) die Publikation gesetzlich vorgesehen ist, oder
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
 
@@ -398,7 +397,7 @@ a) wichtige öffentliche Interessen oder besonders schutzwürdige Interessen
 Dritter es erfordern, oder
 b) die Daten ausschliesslich zu einem nicht personenbezogenen Zweck bearbeitet werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 7
 
@@ -511,7 +510,7 @@ Die beauftragte Person für Öffentlichkeit und Datenschutz, ihre Stellvertretun
 sowie ihre Hilfspersonen sind in Bezug auf Informationen und Personendaten,
 die sie bei ihrer Tätigkeit erfahren, zur gleichen Verschwiegenheit verpflichtet
 wie das zuständige öffentliche Organ.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 9
 
@@ -573,7 +572,7 @@ Das Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und
 Datenschutz ist formlos.
 2
 Im Übrigen richten sich Verfahren und Rechtsschutz nach der Verordnung über
-die Verwaltungsrechtspflege.5
+die Verwaltungsrechtspflege.6
 
 10
 
@@ -584,7 +583,7 @@ die Verwaltungsrechtspflege.5
 
 Für die Bearbeitung von Gesuchen Privater wird eine Gebühr nach Massgabe
 der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
-Schwyz6 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
+Schwyz7 erhoben. Eignen sich amtliche Dokumente für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Marktwert richtet.
 2
 Keine Gebühr wird erhoben:
 a) wenn der Zugang zu amtlichen Dokumenten einen geringen Aufwand erfordert;
@@ -618,26 +617,26 @@ einem öffentlichen Organ erstellt oder empfangen wurden.
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 19927 aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird die Verordnung über den Datenschutz vom 29. Januar 19928 aufgehoben.
 § 41
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 11
 
 140.410
 a) Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom
-14. Mai 19878
+14. Mai 19879
 
 § 14
 Die Einwohnerkontrolle darf Dritten Personendaten nach Massgabe von § 12 des
 Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz bekannt
 geben.
 Abs. 2 und 3 werden aufgehoben.
-b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 19879
+b) Gesetz über die amtlichen Veröffentlichungen vom 15. Dezember 198710
 
 § 1 Abs. 1
 1
@@ -670,7 +669,7 @@ und massgebend.
 Abschnittstitel B und § 8
 werden aufgehoben
 c) Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April
-197710
+197711
 12
 
 140.410
@@ -684,7 +683,7 @@ Rechts- und Justizkommission (erster Spiegelstrich)
 − Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und
 Datenschutz
 d) Verordnung über die Kantonspolizei (Polizeiverordnung) vom 22. März
-200011
+200012
 
 § 4 Abs. 1 und 5
 1
@@ -703,14 +702,14 @@ Volksabstimmung, Vollzug, Inkrafttreten
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens12 und erlässt die
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens13 und erlässt die
 erforderlichen Vollzugsbestimmungen.
 1
 2
 
 1
 
-GS 21-153.
+GS 21-153 mit Änderung vom 17. Dezember 2008 (Einwohnermeldewesen, GS 22-54b).
 Angenommen an der Volksabstimmung vom 24. Februar 2008 mit 24 781 Ja gegen 9011
 Nein.
 3
@@ -718,23 +717,26 @@ SRSZ 210.100.
 4
 SRSZ 451.100.
 5
-SRSZ 234.110.
+Abs. 2 in der Fassung vom 17. Dezember 2008
 6
-SRSZ 173.111.
+SRSZ 234.110.
 7
-SRSZ 140.410; GS 18-215.
+SRSZ 173.111.
 8
-SRSZ 111.110; GS 17-659.
+SRSZ 140.410; GS 18-215.
 9
-SRSZ 140.200; GS 17-681.
+SRSZ 111.110; GS 17-659.
 10
-SRSZ 142.110; GS 16-841.
+SRSZ 140.200; GS 17-681.
 11
-SRSZ 520.110; GS 19-572.
+SRSZ 142.110; GS 16-841.
 12
-1. November 2008 (Abl 2008 2245).
+SRSZ 520.110; GS 19-572.
+13
+Inkrafttreten am 1. November 2008 (Abl 2008 2245); Änderung vom 17. Dezember 2008 am
+1. Januar 2009 (Abl 2009 307).
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 13
