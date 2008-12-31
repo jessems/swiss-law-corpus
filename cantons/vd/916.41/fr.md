@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.41"
 title: "LOI d'application de la législation fédérale sur les épizooties"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/07be909c-fdef-4119-bc0e-7d9c0daf0a6b/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dacf73d5-7888-44e2-a79c-03b8b27fd7d6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18345"
 format: "portal-html"
 ---
@@ -19,13 +19,13 @@ du 25 mai 1970
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 1er juillet 1966 sur les mesures à prendre pour combattre les épizooties (abrégé LE)
+vu la loi fédérale du 1er juillet 1966 sur les mesures à prendre pour combattre les épizooties (abrégé LE)[^1]
 
-vu l'ordonnance fédérale d'exécution du 15 décembre 1967 (abrégé OE)
+vu l'ordonnance fédérale d'exécution du 15 décembre 1967 (abrégé OE)[^2]
 
-vu la loi fédérale du 3 octobre 1951 sur l'amélioration de l'agriculture et le maintien de la population paysanne
+vu la loi fédérale du 3 octobre 1951 sur l'amélioration de l'agriculture et le maintien de la population paysanne[^3]
 
-vu l'ordonnance du 29 août 1958 concernant l'élevage du bétail bovin et du menu bétail
+vu l'ordonnance du 29 août 1958 concernant l'élevage du bétail bovin et du menu bétail[^4]
 
 vu l'ordonnance du 17 juillet 1959 sur l'assurance du bétail
 
@@ -35,9 +35,9 @@ décrète
 
 # Chapitre I Disposition générale
 
-###### Art. 1[^1]
+###### Art. 1[^5]
 
-<sup>1</sup> La présente loi détermine les modalités d'application dans le canton de la législation fédérale sur les épizooties[^2] et de l'ordonnance concernant l'élimination des déchets animaux 2/3 .
+<sup>1</sup> La présente loi détermine les modalités d'application dans le canton de la législation fédérale sur les épizooties[^6] et de l'ordonnance concernant l'élimination des déchets animaux 2/3[^7] .
 
 <sup>2</sup> Sont considérées comme épizooties les maladies désignées comme telles dans la loi fédérale sur les épizooties (article premier, alinéa 1) et toutes les autres maladies contre lesquelles le Conseil fédéral décide de lutter en vertu de cette loi (article premier, alinéas 2, 3 et 4).
 
@@ -45,25 +45,25 @@ décrète
 
 ## Section I Conseil d'Etat
 
-###### Art. 2[^3]
+###### Art. 2[^8]
 
 <sup>1</sup> Le Conseil d'Etat veille à l'application dans le canton de la législation fédérale et cantonale sur les épizooties, sur l'assurance du bétail et sur l'assurance des ruches d'abeilles.
 
-<sup>2</sup> Il arrête les dispositions d'exécution[^4] , les modalités de lutte pour combattre les maladies contagieuses comportant un danger général et les dispositions réglant l'abattage, l'estimation et les conditions d'indemnisation. Il arrête en outre les modalités d'exécution réglant l'élimination des déchets animaux ainsi que celles concernant la fourrière cantonale. Il fixe le tarif des émoluments ou taxes à percevoir.
+<sup>2</sup> Il arrête les dispositions d'exécution[^9] , les modalités de lutte pour combattre les maladies contagieuses comportant un danger général et les dispositions réglant l'abattage, l'estimation et les conditions d'indemnisation. Il arrête en outre les modalités d'exécution réglant l'élimination des déchets animaux ainsi que celles concernant la fourrière cantonale. Il fixe le tarif des émoluments ou taxes à percevoir.
 
-## Section II Département de l'intérieur et de la santé publique[^5]
+## Section II Département en charge des affaires vétérinaires[^10]
 
-###### Art. 3[^6]
+###### Art. 3[^11]
 
-<sup>1</sup> Le Département de l'intérieur et de la santé publique (ci-après : le département) assure, par l'intermédiaire du Service vétérinaire, l'exécution de la législation fédérale et cantonale sur les épizooties et sur l'inspection des viandes (sous réserve des attributions que cette législation confère expressément à l'autorité fédérale ou au gouvernement cantonal), ainsi que sur l'assurance obligatoire du bétail et des ruches d'abeilles contre les maladies contagieuses. Il assure en outre l'exécution de la législation fédérale et cantonale sur l'élimination des déchets d'animaux.
+<sup>1</sup> Le département en charge des affaires vétérinaires (ci-après : le département)[^12] assure, par l'intermédiaire du service en charge des affaires vétérinaires (ci-après : le service)[^13] l'exécution de la législation fédérale et cantonale sur les épizooties et sur l'inspection des viandes[^14] (sous réserve des attributions que cette législation confère expressément à l'autorité fédérale ou au gouvernement cantonal), ainsi que sur l'assurance obligatoire du bétail et des ruches d'abeilles contre les maladies contagieuses. Il assure en outre l'exécution de la législation fédérale et cantonale sur l' élimination des déchets d'animaux[^4] .
 
-<sup>2</sup> Le Service vétérinaire est dirigé par le vétérinaire cantonal.
+<sup>2</sup> …
 
 ## Section III Vétérinaire cantonal
 
-###### Art. 4[^7]
+###### Art. 4[^15]
 
-<sup>1</sup> Le vétérinaire cantonal est le principal responsable de la lutte contre les épizooties et de l'élimination des déchets animaux. Il assume les tâches fixées par l'ordonnance fédérale sur les épizooties[^8] (art. 3.2).
+<sup>1</sup> Le vétérinaire cantonal est le principal responsable de la lutte contre les épizooties et de l'élimination des déchets animaux. Il assume les tâches fixées par l'ordonnance fédérale sur les épizooties[^2] (art. 3.2).
 
 <sup>2</sup> En outre, il a la surveillance:
 
@@ -85,9 +85,9 @@ décrète
 
 ## Section IV Vétérinaires-délégués
 
-###### Art. 5[^9]
+###### Art. 5[^16]
 
-<sup>1</sup> La nomination et les tâches des vétérinaires-délégués sont réglées par la loi du 29 mai 1985 sur la santé publique[^10] .
+<sup>1</sup> La nomination et les tâches des vétérinaires-délégués sont réglées par la loi du 29 mai 1985 sur la santé publique[^17] .
 
 ## Section V Vétérinaires
 
@@ -95,11 +95,11 @@ décrète
 
 <sup>1</sup> Les vétérinaires sont tenus de se conformer aux ordres et directives donnés par l'autorité compétente, concernant la police de santé des animaux, et de prendre part aux cours d'instruction et de perfectionnement organisés à leur intention.
 
-###### Art. 7[^11]
+###### Art. 7[^18]
 
 <sup>1</sup> Les vétérinaires doivent procéder à l'autopsie d'un animal toutes les fois qu'ils en sont requis par les préfets ou les agents chargés de la police sanitaire.
 
-<sup>2</sup> Ils dressent un procès-verbal, qu'ils envoient au Service vétérinaire.
+<sup>2</sup> Ils dressent un procès-verbal, qu'ils envoient au service.
 
 ###### Art. 8
 
@@ -111,7 +111,7 @@ décrète
 
 ###### Art. 9
 
-<sup>1</sup> Le territoire du canton est divisé en arrondissements d'inspection du bétail qui correspondent, en règle générale, aux limites du territoire des communes. Le nombre et la délimitation de ces arrondissements sont déterminés par le Conseil d'Etat[^12] sur proposition du département.
+<sup>1</sup> Le territoire du canton est divisé en arrondissements d'inspection du bétail qui correspondent, en règle générale, aux limites du territoire des communes. Le nombre et la délimitation de ces arrondissements sont déterminés par le Conseil d'Etat[^19] sur proposition du département.
 
 <sup>2</sup> Ces arrondissements sont l'équivalent des cercles, au sens de la législation fédérale sur les épizooties.
 
@@ -127,13 +127,13 @@ décrète
 
 <sup>3</sup> Ils peuvent être révoqués en tout temps.
 
-###### Art. 12[^13]
+###### Art. 12[^20]
 
 <sup>1</sup> Les inspecteurs et les suppléants du même arrondissement ne peuvent être entre eux parents ou alliés en ligne directe, ni parents ou alliés en ligne collatérale jusqu'au deuxième degré inclusivement.
 
 <sup>2</sup> Ils doivent être domiciliés dans l'arrondissement d'inspection.
 
-<sup>3</sup> Les inspecteurs de bétail et leurs suppléants ne peuvent être, sans autorisation du Département de l'intérieur et de la santé publique, propriétaires ou amodiateurs de pâturages placés sous leur surveillance.
+<sup>3</sup> Les inspecteurs de bétail et leurs suppléants ne peuvent être, sans autorisation du département, propriétaires ou amodiateurs de pâturages placés sous leur surveillance.
 
 <sup>4</sup> Sans autorisation du vétérinaire cantonal, ils ne peuvent engager leur propre bétail.
 
@@ -185,8 +185,8 @@ décrète
 
 <sup>1</sup> Sont soumis aux règlements élaborés par le Conseil d'Etat :
 
-- a. les techniciens de l'insémination artificielle[^14] ;
-- b. les ongleurs[^15] ;
+- a. les techniciens de l'insémination artificielle[^21] ;
+- b. les ongleurs[^22] ;
 - c. les personnes exerçant une autre activité déclarée profession paravétérinaire par le Conseil d'Etat.
 
 ###### Art. 22
@@ -207,74 +207,74 @@ décrète
 
 # Chapitre III Trafic d'animaux, de produits d'animaux, surveillance d'entreprises et élimination des déchets animaux
 
-###### Art. 24[^16]
+###### Art. 24[^23]
 
 <sup>1</sup> Le Conseil d'Etat est chargé d'arrêter les dispositions d'exécution sur le trafic d'animaux, de produits d'animaux ainsi que sur la surveillance d'entreprises s'y rapportant, notamment en ce qui concerne:
 
 - 1. l'identification des animaux de l'espèce bovine;
 - 2. les laissez-passer pour les animaux des espèces bovine, ovine, caprine ou porcine et les abeilles;
-- 3. le transport d'animaux[^17] ;
+- 3. le transport d'animaux[^24] ;
 - 4. les marchés, expositions de bétail ou autres manifestations;
 - 5. l'estivage, l'hivernage et la stabulation libre ;
-- 6. les mesures de police des épizooties dans le commerce du bétail[^18] ;
+- 6. les mesures de police des épizooties dans le commerce du bétail[^25] ;
 - 7. la transhumance;
-- 8. les abattoirs et boucheries[^19] ;
+- 8. les abattoirs et boucheries[^26] ;
 - 9. l'élimination des déchets animaux;
 - 10. l'équarrissage;
 - 11. l'emploi de produits d'origine animale et de restes de repas comme aliments pour les animaux;
 - 12. les tanneries, commerces de cuirs et de peaux, filatures de crin;
-- 13. la protection des animaux[^20] ;
-- 14. les laboratoires de diagnostic vétérinaire et les cliniques vétérinaires[^21] .
+- 13. la protection des animaux[^27] ;
+- 14. les laboratoires de diagnostic vétérinaire et les cliniques vétérinaires[^28] .
 
-###### Art. 25[^22]
+###### Art. 25[^29]
 
-<sup>1</sup> Le Conseil d'Etat définit la filière d'élimination des déchets à haut risque au sens de l'article 3 de l'OELDA[^23] et désigne les centres collecteurs prévus à l'article 16 alinéa 3 OELDA, ainsi que leur aire d'activité.
+<sup>1</sup> Le Conseil d'Etat définit la filière d'élimination des déchets à haut risque au sens de l'article 3 de l'OELDA[^7] et désigne les centres collecteurs prévus à l'article 16 alinéa 3 OELDA, ainsi que leur aire d'activité.
 
-###### Art. 26[^24]
+###### Art. 26[^30]
 
 <sup>1</sup> En cas de force majeure, le département, après consultation de l'hydrogéologue cantonal, désigne les emplacements pour d'éventuels enfouissements de cadavres d'animaux.
 
-###### Art. 27[^25]
+###### Art. 27[^31]
 
-<sup>1</sup> Les communes exploitent les centres collecteurs désignés par le Conseil d'Etat. A cet effet, elles peuvent collaborer dans les formes prévues par la législation sur les communes[^26] .
+<sup>1</sup> Les communes exploitent les centres collecteurs désignés par le Conseil d'Etat. A cet effet, elles peuvent collaborer dans les formes prévues par la législation sur les communes[^32] .
 
 <sup>2</sup> …
 
-###### Art. 27a[^27]
+###### Art. 27a[^33]
 
-<sup>1</sup> Celui qui, professionnellement, abat des animaux ou transforme de la viande, doit éliminer à ses frais les déchets animaux qu'il produit conformément à l'OELDA[^23] .
+<sup>1</sup> Celui qui, professionnellement, abat des animaux ou transforme de la viande, doit éliminer à ses frais les déchets animaux qu'il produit conformément à l'OELDA[^7] .
 
 <sup>2</sup> A cet effet, il présente au département les conventions prouvant que l'élimination des déchets animaux qu'il produit est garantie à long terme.
 
-###### Art. 27b[^28]
+###### Art. 27b[^34]
 
-<sup>1</sup> Le département est compétent pour délivrer les autorisations d'exploiter aux entreprises d'élimination des déchets animaux et les autres autorisations prévues par l'article 27 de l'OELDA[^23] .
+<sup>1</sup> Le département est compétent pour délivrer les autorisations d'exploiter aux entreprises d'élimination des déchets animaux et les autres autorisations prévues par l'article 27 de l'OELDA[^7] .
 
-###### Art. 27c[^29]
+###### Art. 27c[^35]
 
 <sup>1</sup> L'Etat peut participer au financement de la construction des centres collecteurs de déchets animaux.
 
-###### Art. 27d[^30]
+###### Art. 27d[^36]
 
 <sup>1</sup> Le détenteur transporte à ses frais ses déchets animaux jusqu'au centre collecteur désigné.
 
-###### Art. 27e[^31]
+###### Art. 27e[^37]
 
 <sup>1</sup> Les frais d'exploitation des centres collecteurs sont à la charge des communes d'où proviennent les déchets.
 
-###### Art. 27f[^32]
+###### Art. 27f[^38]
 
-<sup>1</sup> Conformément à l'article 22 de l'OELDA[^23] , les communes reportent en principe sur les détenteurs les frais cités à l'article 27e.
+<sup>1</sup> Conformément à l'article 22 de l'OELDA[^7] , les communes reportent en principe sur les détenteurs les frais cités à l'article 27e.
 
-###### Art. 27g[^33]
+###### Art. 27g[^39]
 
 <sup>1</sup> Les frais d'élimination, à partir des centres collecteurs, des cadavres d'animaux assurés à la caisse cantonale d'assurance du bétail sont pris en charge par celle-ci.
 
-###### Art. 27h[^34]
+###### Art. 27h[^40]
 
 <sup>1</sup> Les frais d'élimination des cadavres d'animaux sauvages indigènes sont pris en charge par le département.
 
-###### Art. 27i[^35]
+###### Art. 27i[^41]
 
 <sup>1</sup> Les frais d'élimination des cadavres d'animaux non cités aux articles 27g et h sont à la charge des remettants.
 
@@ -284,33 +284,33 @@ décrète
 
 ###### Art. 28
 
-<sup>1</sup> L'obligation d'annoncer une épizootie, ou une suspicion d'épizootie, est régie par l'article 11 de la loi fédérale sur les épizooties[^36] .
+<sup>1</sup> L'obligation d'annoncer une épizootie, ou une suspicion d'épizootie, est régie par l'article 11 de la loi fédérale sur les épizooties[^42] .
 
-###### Art. 29[^37]
+###### Art. 29[^43]
 
 <sup>1</sup> Lorsqu'une pièce de bétail périt sans avoir présenté de symptôme d'épizootie, le détenteur doit en avertir dans les 24 heures l'inspecteur du bétail qui lui donne les instructions nécessaires pour la destruction du cadavre.
 
 <sup>2</sup> Lorsqu'il s'agit d'un animal de plus de six mois des espèces chevaline, asine et bovine, l'inspecteur du bétail requiert un vétérinaire pour procéder à l'autopsie.
 
-<sup>3</sup> Le Service vétérinaire peut désigner dans chaque district des vétérinaires chargés de faire les autopsies.
+<sup>3</sup> Le service peut désigner dans chaque district des vétérinaires chargés de faire les autopsies.
 
-###### Art. 30[^38]
+###### Art. 30[^44]
 
-<sup>1</sup> Le vétérinaire qui constate ou suspecte une épizootie en fait la déclaration au Service vétérinaire et à l'inspecteur du bétail intéressé. Il doit prendre toutes les mesures provisoires nécessaires pour en empêcher la propagation (isolement, interdiction de sortir du bétail de l'arrondissement, etc.).
+<sup>1</sup> Le vétérinaire qui constate ou suspecte une épizootie en fait la déclaration au service et à l'inspecteur du bétail intéressé. Il doit prendre toutes les mesures provisoires nécessaires pour en empêcher la propagation (isolement, interdiction de sortir du bétail de l'arrondissement, etc.).
 
-###### Art. 30a[^39]
+###### Art. 30a[^45]
 
 <sup>1</sup> Les animaux errants ou suspects de maladies épizootiques sont placés en fourrière.
 
-<sup>2</sup> Le vétérinaire cantonal peut ordonner la mise à mort, la restitution ou le placement des animaux mis en fourrière. Le Conseil d'Etat règle les modalités[^40] .
+<sup>2</sup> Le vétérinaire cantonal peut ordonner la mise à mort, la restitution ou le placement des animaux mis en fourrière. Le Conseil d'Etat règle les modalités[^46] .
 
 <sup>3</sup> Les frais encourus sont à la charge du détenteur de l'animal saisi.
 
 <sup>4</sup> L'organisation et l'administration de la fourrière cantonale peuvent être déléguées à un organisme public ou privé extérieur à l'administration.
 
-###### Art. 31[^41]
+###### Art. 31[^47]
 
-<sup>1</sup> L'inspecteur régional des ruchers qui constate ou suspecte une épizootie des abeilles en fait la déclaration à l'inspecteur cantonal des ruchers qui applique les mesures provisoires nécessaires contre la propagation de la maladie et déclare lui-même le cas au Service vétérinaire.
+<sup>1</sup> L'inspecteur régional des ruchers qui constate ou suspecte une épizootie des abeilles en fait la déclaration à l'inspecteur cantonal des ruchers qui applique les mesures provisoires nécessaires contre la propagation de la maladie et déclare lui-même le cas au service.
 
 ## Section II Enquêtes et mesures diverses
 
@@ -333,11 +333,11 @@ décrète
 
 <sup>1</sup> A moins de décision contraire motivée, les frais de mesures d'interdiction sont à la charge du détenteur.
 
-###### Art. 35[^42]
+###### Art. 35[^48]
 
 <sup>1</sup> Les détenteurs et les amodiateurs ont l'obligation de se conformer aux ordres et directives des autorités compétentes dans la police des épizooties.
 
-<sup>2</sup> En cas de résistance à ces ordres et directives, le Conseil d'Etat prend les mesures d'exécution nécessaires, aux frais des contrevenants.
+<sup>2</sup> En cas de résistance à ces ordres et directives, le département prend les mesures d'exécution nécessaires, aux frais des contrevenants.
 
 ###### Art. 36
 
@@ -345,19 +345,19 @@ décrète
 
 ## Section III Nettoyage et désinfection
 
-###### Art. 37[^43]
+###### Art. 37[^49]
 
-<sup>1</sup> Pour toutes les épizooties, le nettoyage et la désinfection doivent être faits suivant les prescriptions du Service vétérinaire.
+<sup>1</sup> Pour toutes les épizooties, le nettoyage et la désinfection doivent être faits suivant les prescriptions du service.
 
-###### Art. 38[^44]
+###### Art. 38[^50]
 
-<sup>1</sup> Pour les désinfections d'étables exécutées par le Service vétérinaire, les frais de désinfection, hormis le nettoyage des locaux et installations, sont à la charge de l'Etat.
+<sup>1</sup> Pour les désinfections d'étables exécutées par le service, les frais de désinfection, hormis le nettoyage des locaux et installations, sont à la charge de l'Etat.
 
 <sup>2</sup> Lors de désinfections d'étables soumises au contrôle de l'autorité sanitaire, les désinfectants sont fournis par les communes à leurs frais.
 
 <sup>3</sup> Pour le nettoyage et la désinfection des routes, fontaines, places et bâtiments publics, le personnel, le matériel et les désinfectants sont fournis par les communes à leurs frais.
 
-###### Art. 39[^45]
+###### Art. 39[^51]
 
 <sup>1</sup> Les frais de réparation d'immeubles ainsi que ceux de destruction de fourrages ne sont pas compris dans les frais de désinfection. Toutefois, dans des cas extraordinaires, sur demande dûment motivée, le département peut accorder au propriétaire une indemnité.
 
@@ -377,21 +377,21 @@ décrète
 
 ### Sous-section I Généralités
 
-###### Art. 41[^46]
+###### Art. 41[^52]
 
-<sup>1</sup> Le département, Service vétérinaire, administre une Caisse d'assurance du bétail (ci-après : la caisse).
+<sup>1</sup> Le département, service, administre une Caisse d'assurance du bétail (ci-après : la caisse).
 
 <sup>2</sup> Le Conseil d'Etat fixe les règles de fonctionnement et de gestion de la caisse. Il consulte au préalable la Commission de surveillance.
 
 <sup>3</sup> …
 
-###### Art. 42[^47]
+###### Art. 42[^53]
 
 <sup>1</sup> Les fonds de la caisse sont gérés par le Département des finances.
 
-<sup>2</sup> Les comptes de la caisse sont tenus séparément de ceux du Service vétérinaire. Sur proposition du département et du Département des finances , le Conseil d'Etat désigne l'organe de contrôle chargé de vérifier les comptes annuels. Il peut faire appel à l'Inspection des finances ou à un organisme de révision privé.
+<sup>2</sup> Les comptes de la caisse sont tenus séparément de ceux du service. Sur proposition du département et du Département des finances[^12] , le Conseil d'Etat désigne l'organe de contrôle chargé de vérifier les comptes annuels. Il peut faire appel à l'Inspection des finances ou à un organisme de révision privé.
 
-###### Art. 43[^48]
+###### Art. 43[^54]
 
 <sup>1</sup> La caisse est alimentée par:
 
@@ -402,19 +402,19 @@ décrète
 
 <sup>2</sup> Les excédents annuels sont virés au fonds de réserve.
 
-###### Art. 44[^49]
+###### Art. 44[^55]
 
 <sup>1</sup> En cas de déficit, un prélèvement est fait au fonds de réserve.
 
 <sup>2</sup> Dans le cas où le fonds de réserve est épuisé, le déficit est pris en charge par des avances de l'Etat. Ces avances sont remboursées, sans intérêts, au moyen des bénéfices des exercices suivants.
 
-###### Art. 45[^50]
+###### Art. 45[^56]
 
 <sup>1</sup> La caisse est exemptée de tout impôt cantonal ou communal.
 
-###### Art. 46[^51]
+###### Art. 46[^57]
 
-<sup>1</sup> Sauf décision contraire du Conseil fédéral au sens de l'article 44 de la LE[^36] et sous réserve des indemnités versées par la Confédération, la caisse prend en charge les frais de lutte contre les épizooties et de prophylaxie, à l'exception des frais de gestion du système de lutte assuré par le Service vétérinaire, et couvre les pertes d'animaux des espèces équines, bovines, ovines, caprines et porcines qui sont abattus ou éliminés sur ordre du vétérinaire cantonal ou succombent à l'une des épizooties mentionnées aux articles 3 et 4 de l'OE[^8] .
+<sup>1</sup> Sauf décision contraire du Conseil fédéral au sens de l'article 44 de la LE[^42] et sous réserve des indemnités versées par la Confédération, la caisse prend en charge les frais de lutte contre les épizooties et de prophylaxie, à l'exception des frais de gestion du système de lutte assuré par le service, et couvre les pertes d'animaux des espèces équines, bovines, ovines, caprines et porcines qui sont abattus ou éliminés sur ordre du vétérinaire cantonal ou succombent à l'une des épizooties mentionnées aux articles 3 et 4 de l'OE[^2] .
 
 <sup>2</sup> La caisse peut compléter les indemnités versées par la Confédération pour les pertes d'animaux assurés dues aux épizooties dites hautement contagieuses au sens de l'OE.
 
@@ -422,33 +422,33 @@ décrète
 
 <sup>4</sup> La caisse prend en charge les frais d'élimination, à partir des centres collecteurs, des cadavres d'animaux assurés.
 
-###### Art. 47[^52]
+###### Art. 47[^58]
 
 <sup>1</sup> Les prestations de la caisse sont octroyées sur décision du vétérinaire cantonal.
 
-<sup>2</sup> Ces décisions sont susceptibles d'un recours auprès à la Cour de droit administratif et public.
+<sup>2</sup> …
 
-###### Art. 48[^53]
+###### Art. 48[^59]
 
 <sup>1</sup> Tous les détenteurs de bétail des espèces citées à l'article 46, alinéa 1, ont l'obligation d'être affiliés à la caisse. Le nombre des animaux assurés est déterminé chaque année sur la base du relevé prescrit par la législation sur l'agriculture.
 
-<sup>2</sup> La contribution par animal est fixée annuellement par un arrêté du Conseil d'Etat[^54] sur proposition de la Commission de surveillance. Cet arrêté contient les comptes de la caisse pour l'année précédente.
+<sup>2</sup> La contribution par animal est fixée annuellement par un arrêté du Conseil d'Etat[^60] sur proposition de la Commission de surveillance. Cet arrêté contient les comptes de la caisse pour l'année précédente.
 
-###### Art. 49[^55]
+###### Art. 49[^61]
 
 <sup>1</sup> Une Commission de surveillance est nommée par le Conseil d'Etat pour quatre ans dans la première année de chaque législature.
 
 <sup>2</sup> Elle se compose du vétérinaire cantonal, président, d'un représentant de la Société vaudoise des vétérinaires et de trois représentants des éleveurs.
 
-###### Art. 50 …[^56]
+###### Art. 50 …[^62]
 
-###### Art. 51 …[^57]
+###### Art. 51 …[^63]
 
-###### Art. 52 …[^58]
+###### Art. 52 …[^64]
 
 ## Section II Indemnités pour lapins atteints de myxomatose
 
-###### Art. 53[^59]
+###### Art. 53[^65]
 
 <sup>1</sup> Le département arrête les dispositions réglant l'estimation des lapins atteints de myxomatose et fixe les conditions d'indemnisation.
 
@@ -456,7 +456,7 @@ décrète
 
 ### Sous-section I Généralités
 
-###### Art. 54[^60]
+###### Art. 54[^66]
 
 <sup>1</sup> La Caisse cantonale d'assurance contre les pertes causées par les loques et les acarioses des abeilles (dans le présent chapitre: la caisse) assume le paiement des indemnités allouées pour les colonies et ruches détruites par ordre de l'autorité compétente, ou des frais de traitement et de désinfection occasionnés par la lutte contre les maladies des abeilles prévues à l'article premier, deuxième alinéa.
 
@@ -464,7 +464,7 @@ décrète
 
 <sup>3</sup> La caisse prend en charge les mesures de prophylaxie qu'elle juge nécessaires. Elle peut encourager la formation des apiculteurs.
 
-###### Art. 55[^61]
+###### Art. 55[^67]
 
 <sup>1</sup> La caisse est alimentée par:
 
@@ -476,9 +476,9 @@ décrète
 
 <sup>1</sup> Le fonds de réserve de la caisse ne peut être inférieur à 30 000 francs.
 
-###### Art. 57[^62]
+###### Art. 57[^68]
 
-<sup>1</sup> La caisse est administrée par le département, Service vétérinaire. Les fonds sont gérés par le Département des finances .
+<sup>1</sup> La caisse est administrée par le département, service. Les fonds sont gérés par le Département des finances[^12] .
 
 ###### Art. 58
 
@@ -486,11 +486,11 @@ décrète
 
 ### Sous-section II Contributions
 
-###### Art. 59[^63]
+###### Art. 59[^69]
 
-<sup>1</sup> Tout détenteur de colonies d'abeilles est tenu de payer une contribution annuelle dont le montant est fixé par un arrêté du Conseil d'Etat[^64] . Cet arrêté publiera les comptes de la caisse de l'année précédente.
+<sup>1</sup> Tout détenteur de colonies d'abeilles est tenu de payer une contribution annuelle dont le montant est fixé par un arrêté du Conseil d'Etat[^70] . Cet arrêté publiera les comptes de la caisse de l'année précédente.
 
-###### Art. 60[^65]
+###### Art. 60[^71]
 
 <sup>1</sup> Chaque année, à la date du recensement officiel, le détenteur de colonies d'abeilles doit annoncer par écrit à l'inspecteur régional des ruchers, l'effectif de ses colonies.
 
@@ -498,27 +498,31 @@ décrète
 
 ## Section I Pénalités et recours
 
-###### Art. 61[^66]
+###### Art. 61[^72]
 
-<sup>1</sup> Les infractions aux prescriptions de la législation fédérale sont réprimées conformément aux dispositions des articles 47 à 52 de la loi fédérale sur les épizooties (LE)[^36] .
+<sup>1</sup> Les infractions aux prescriptions de la législation fédérale sont réprimées conformément aux dispositions des articles 47 à 52 de la loi fédérale sur les épizooties (LE)[^42] .
 
 <sup>2</sup> Les infractions aux prescriptions de la présente loi, aux règlements et arrêtés d'exécution, pour autant qu'elles ne sont pas déjà prévues par la législation fédérale, sont punies d'une amende de 20 à 1 000 francs.
 
 ###### Art. 62
 
-<sup>1</sup> La poursuite de ces infractions a lieu conformément aux dispositions de la loi sur les contraventions[^67] .
+<sup>1</sup> La poursuite de ces infractions a lieu conformément aux dispositions de la loi sur les contraventions[^73] .
 
-###### Art. 63[^68]
+###### Art. 63[^74]
 
-<sup>1</sup> Les prononcés et jugements définitifs rendus en application des articles 47 à 52 de la loi fédérale sur les épizooties (LE)[^36] sont immédiatement communiqués, sans frais, au Service vétérinaire, à destination des autorités fédérales.
+<sup>1</sup> Les prononcés et jugements définitifs rendus en application des articles 47 à 52 de la loi fédérale sur les épizooties (LE)[^42] sont immédiatement communiqués, sans frais, au service, à destination des autorités fédérales.
 
-###### Art. 64[^69]
+###### Art. 64[^75]
 
-<sup>1</sup> Les décisions du Service vétérinaire et du vétérinaire cantonal peuvent faire l'objet d'un recours au département.
+<sup>1</sup> Les décisions du service et du vétérinaire cantonal peuvent faire l'objet d'un recours au département.
 
 <sup>2</sup> Le droit de recours s'exerce dans les dix jours dès celui où l'intéressé a été avisé de la décision prise à son égard.
 
 <sup>3</sup> …
+
+<sup>4</sup> Le recours n'a pas d'effet suspensif.
+
+<sup>5</sup> Le département peut d'office ou sur requête accorder l'effet suspensif, si aucun intérêt public prépondérant ne s'y oppose. La loi sur la procédure administrative[^76] est applicable.
 
 ## Section II Dispositions finales
 
@@ -534,81 +538,81 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-[^1]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997)
-[^2]: Loi du 01.07.1966 sur les épizooties (RS 916.40) et ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-[^3]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 2; entrée en vigueur au 01.03.1997) / Modif. 9 du 20.12.2022 (Modification Al. 2; entrée en vigueur au 01.04.2023)
-[^4]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
-[^5]: Historique: Modif. 7 du 06.05.2008 (Modification ; entrée en vigueur au 01.01.2009)
-[^6]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^7]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 2; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997)
-[^8]: Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-[^9]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 5; entrée en vigueur au 18.07.1989)
-[^10]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^11]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^12]: Règlement du 07.06.2004 concernant les commissaires régionaux et les préposés agricoles ( BLV 916.1053.1). Abrogé par règlement du 15.12.2010 d'application de la loi sur l'agriculture (BLV 910.03.1)
-[^13]: Historique: Modif. 1 du 23.02.1972 (Modification Al. 3; entrée en vigueur au 01.04.1972) / Modif. 7 du 06.05.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
-[^14]: Règlement du 18.10.1963 concernant l’insémination artificielle et les inséminateurs (BLV 916.41.9.1)
-[^15]: Abrogé par arrêté du 22.01.1997 épurant la législation vaudoise à fin 1996 (R 1997, p. 15)
-[^16]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 24; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1 ch.9; entrée en vigueur au 01.03.1997)
-[^17]: Voir art. 25 ss de l'ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
-[^18]: Convention du 13.09.1943 sur le commerce du bétail (BLV 916.91) et règlement du 07.12.1943 de la convention intercantonale sur le commerce du bétail (BLV 916.91.1)
-[^19]: Règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
-[^20]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
-[^21]: Règlement du 29.04.1987 sur les laboratoires d'analyses vétérinaires et sur les cliniques vétérinaires (BLV 811.41.1)
-[^22]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 25; entrée en vigueur au 01.03.1997)
-[^23]: Ordonnance du 23.06.2004 concernant l’élimination des sous-produits animaux (RS 916.441.22)
-[^24]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 26; entrée en vigueur au 01.03.1997)
-[^25]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997; Abrogation Al. 2; entrée en vigueur au 01.03.1997)
-[^26]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^27]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27a; entrée en vigueur au 01.03.1997)
-[^28]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27b; entrée en vigueur au 01.03.1997)
-[^29]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27c; entrée en vigueur au 01.03.1997)
-[^30]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27d; entrée en vigueur au 01.03.1997)
-[^31]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27e; entrée en vigueur au 01.03.1997)
-[^32]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27f; entrée en vigueur au 01.03.1997)
-[^33]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27g; entrée en vigueur au 01.03.1997)
-[^34]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27h; entrée en vigueur au 01.03.1997)
-[^35]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27i; entrée en vigueur au 01.03.1997)
-[^36]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
-[^37]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
-[^38]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 30; entrée en vigueur au 01.01.2009)
-[^39]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 30a; entrée en vigueur au 01.03.1997)
-[^40]: Règlement du 14.05.1997 sur le séquestre et la mise en fourrière d'animaux (BLV 922.05.1.1)
-[^41]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
-[^42]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^43]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009)
-[^44]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^45]: Historique: Modif. 1 du 23.02.1972 (Modification Art. 39; entrée en vigueur au 01.04.1972)
-[^46]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1,3; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1,2; entrée en vigueur au 01.03.1997; Abrogation Al. 3; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^47]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 42; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^48]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 43; entrée en vigueur au 01.03.1997)
-[^49]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 44; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Art. 44; entrée en vigueur au 01.03.1997)
-[^50]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 45; entrée en vigueur au 01.03.1997)
-[^51]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 46; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Art. 46; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^52]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 47; entrée en vigueur au 01.03.1997) / Modif. 6 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 7 du 06.05.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^53]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 48; entrée en vigueur au 01.03.1997)
-[^54]: Non publié au RSV, mais figurant au Receuil annuel
-[^55]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 49; entrée en vigueur au 01.03.1997)
-[^56]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Abrogation Art. 50; entrée en vigueur au 01.03.1997)
-[^57]: Historique: Modif. 5 du 16.12.1996 (Abrogation Art. 51; entrée en vigueur au 01.03.1997)
-[^58]: Historique: Modif. 5 du 16.12.1996 (Abrogation Art. 52; entrée en vigueur au 01.03.1997)
-[^59]: Historique: Modif. 1 du 23.02.1972 (Modification Art. 53; entrée en vigueur au 01.04.1972)
-[^60]: Historique: Modif. 2 du 11.05.1981 (Modification Art. 54; entrée en vigueur au 14.07.1981) / Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989)
-[^61]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 55; entrée en vigueur au 18.07.1989)
-[^62]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 57; entrée en vigueur au 01.01.2009)
-[^63]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 59; entrée en vigueur au 18.07.1989)
-[^64]: En fait la contribution n'est prélevée que si l'état des comptes de la caisse l'exige. Il s'agit d'une décision et non d'un arrêté du Conseil d'Etat
-[^65]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 60; entrée en vigueur au 18.07.1989)
-[^66]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989)
-[^67]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^68]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 63; entrée en vigueur au 18.07.1989) / Modif. 7 du 06.05.2008 (Modification Art. 63; entrée en vigueur au 01.01.2009)
-[^69]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 3; entrée en vigueur au 18.07.1989) / Modif. 4 du 18.12.1989 (Modification Al. 1; entrée en vigueur au 01.07.1991; Abrogation Al. 3; entrée en vigueur au 01.07.1991) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 8 du 28.10.2008 (Introduction Al. 4-5; entrée en vigueur au 01.01.2009)
-[^70]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[^71]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^72]: Le service de la consommation et des affaires vétérinaires
-[^73]: Voir l'organigramme de l'Etat de Vaud
-[^74]: Loi fédérale du 01.07.1996 sur les épizooties (RS 916.40)
-[^75]: Ordonnance du 14.11.2007 sur l’élevage (RS 916.310)
-[^76]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^77]: Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
-[^78]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[^1]: Loi fédérale du 01.07.1996 sur les épizooties (RS 916.40)
+[^2]: Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
+[^3]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^4]: Ordonnance du 14.11.2007 sur l’élevage (RS 916.310)
+[^5]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997)
+[^6]: Loi du 01.07.1966 sur les épizooties (RS 916.40) et ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
+[^7]: Ordonnance du 23.06.2004 concernant l’élimination des sous-produits animaux (RS 916.441.22)
+[^8]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 2; entrée en vigueur au 01.03.1997) / Modif. 9 du 20.12.2022 (Modification Al. 2; entrée en vigueur au 01.04.2023)
+[^9]: Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41)
+[^10]: Historique: Modif. 7 du 06.05.2008 (Modification ; entrée en vigueur au 01.01.2009)
+[^11]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^12]: Voir l'organigramme de l'Etat de Vaud
+[^13]: Le service de la consommation et des affaires vétérinaires
+[^14]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^15]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 2; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997)
+[^16]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 5; entrée en vigueur au 18.07.1989)
+[^17]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^18]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^19]: Règlement du 07.06.2004 concernant les commissaires régionaux et les préposés agricoles ( BLV 916.1053.1). Abrogé par règlement du 15.12.2010 d'application de la loi sur l'agriculture (BLV 910.03.1)
+[^20]: Historique: Modif. 1 du 23.02.1972 (Modification Al. 3; entrée en vigueur au 01.04.1972) / Modif. 7 du 06.05.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
+[^21]: Règlement du 18.10.1963 concernant l’insémination artificielle et les inséminateurs (BLV 916.41.9.1)
+[^22]: Abrogé par arrêté du 22.01.1997 épurant la législation vaudoise à fin 1996 (R 1997, p. 15)
+[^23]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 24; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1 ch.9; entrée en vigueur au 01.03.1997)
+[^24]: Voir art. 25 ss de l'ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
+[^25]: Convention du 13.09.1943 sur le commerce du bétail (BLV 916.91) et règlement du 07.12.1943 de la convention intercantonale sur le commerce du bétail (BLV 916.91.1)
+[^26]: Règlement du 12.07.1995 sur les abattoirs et les contrôles en relations avec l'abattage (BLV 817.21.1)
+[^27]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[^28]: Règlement du 29.04.1987 sur les laboratoires d'analyses vétérinaires et sur les cliniques vétérinaires (BLV 811.41.1)
+[^29]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 25; entrée en vigueur au 01.03.1997)
+[^30]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 26; entrée en vigueur au 01.03.1997)
+[^31]: Historique: Modif. 5 du 16.12.1996 (Modification Al. 1; entrée en vigueur au 01.03.1997; Abrogation Al. 2; entrée en vigueur au 01.03.1997)
+[^32]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^33]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27a; entrée en vigueur au 01.03.1997)
+[^34]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27b; entrée en vigueur au 01.03.1997)
+[^35]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27c; entrée en vigueur au 01.03.1997)
+[^36]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27d; entrée en vigueur au 01.03.1997)
+[^37]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27e; entrée en vigueur au 01.03.1997)
+[^38]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27f; entrée en vigueur au 01.03.1997)
+[^39]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27g; entrée en vigueur au 01.03.1997)
+[^40]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27h; entrée en vigueur au 01.03.1997)
+[^41]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 27i; entrée en vigueur au 01.03.1997)
+[^42]: Loi fédérale du 01.07.1966 sur les épizooties (RS 916.40)
+[^43]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009)
+[^44]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 30; entrée en vigueur au 01.01.2009)
+[^45]: Historique: Modif. 5 du 16.12.1996 (Introduction Art. 30a; entrée en vigueur au 01.03.1997)
+[^46]: Règlement du 14.05.1997 sur le séquestre et la mise en fourrière d'animaux (BLV 922.05.1.1)
+[^47]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
+[^48]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^49]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009)
+[^50]: Historique: Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^51]: Historique: Modif. 1 du 23.02.1972 (Modification Art. 39; entrée en vigueur au 01.04.1972)
+[^52]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1,3; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Al. 1,2; entrée en vigueur au 01.03.1997; Abrogation Al. 3; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^53]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 42; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^54]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 43; entrée en vigueur au 01.03.1997)
+[^55]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 44; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Art. 44; entrée en vigueur au 01.03.1997)
+[^56]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 45; entrée en vigueur au 01.03.1997)
+[^57]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 46; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Modification Art. 46; entrée en vigueur au 01.03.1997) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^58]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 47; entrée en vigueur au 01.03.1997) / Modif. 6 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 7 du 06.05.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^59]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 48; entrée en vigueur au 01.03.1997)
+[^60]: Non publié au RSV, mais figurant au Receuil annuel
+[^61]: Historique: Modif. 5 du 16.12.1996 (Modification Art. 49; entrée en vigueur au 01.03.1997)
+[^62]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989) / Modif. 5 du 16.12.1996 (Abrogation Art. 50; entrée en vigueur au 01.03.1997)
+[^63]: Historique: Modif. 5 du 16.12.1996 (Abrogation Art. 51; entrée en vigueur au 01.03.1997)
+[^64]: Historique: Modif. 5 du 16.12.1996 (Abrogation Art. 52; entrée en vigueur au 01.03.1997)
+[^65]: Historique: Modif. 1 du 23.02.1972 (Modification Art. 53; entrée en vigueur au 01.04.1972)
+[^66]: Historique: Modif. 2 du 11.05.1981 (Modification Art. 54; entrée en vigueur au 14.07.1981) / Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989)
+[^67]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 55; entrée en vigueur au 18.07.1989)
+[^68]: Historique: Modif. 7 du 06.05.2008 (Modification Art. 57; entrée en vigueur au 01.01.2009)
+[^69]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 59; entrée en vigueur au 18.07.1989)
+[^70]: En fait la contribution n'est prélevée que si l'état des comptes de la caisse l'exige. Il s'agit d'une décision et non d'un arrêté du Conseil d'Etat
+[^71]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 60; entrée en vigueur au 18.07.1989)
+[^72]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 1; entrée en vigueur au 18.07.1989)
+[^73]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^74]: Historique: Modif. 3 du 16.05.1989 (Modification Art. 63; entrée en vigueur au 18.07.1989) / Modif. 7 du 06.05.2008 (Modification Art. 63; entrée en vigueur au 01.01.2009)
+[^75]: Historique: Modif. 3 du 16.05.1989 (Modification Al. 3; entrée en vigueur au 18.07.1989) / Modif. 4 du 18.12.1989 (Modification Al. 1; entrée en vigueur au 01.07.1991; Abrogation Al. 3; entrée en vigueur au 01.07.1991) / Modif. 7 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 8 du 28.10.2008 (Introduction Al. 4-5; entrée en vigueur au 01.01.2009)
+[^76]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^77]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
+[^78]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
