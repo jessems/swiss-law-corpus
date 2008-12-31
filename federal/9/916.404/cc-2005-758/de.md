@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ Verordnung
 916.404
 
 (TVD-Verordnung)
-vom 23. November 2005 (Stand am 1. August 2008)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15a Absatz 4 und 53 Absatz 1 des Tierseuchengesetzes
 vom 1. Juli 19661
-sowie die Artikel 177 Absatz 1 und 185 Absätze 2 und 3 des Landwirtschaftsgesetzes
-vom 29. April 19982,3
+sowie die Artikel 177 Absatz 1 und 185 Absätze 2 und 3
+des Landwirtschaftsgesetzes vom 29. April 19982,3
 verordnet:
 
 1. Abschnitt: Gegenstand und Begriffe

@@ -4,8 +4,8 @@ sr: "916.404"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/758"
 title: "Ordonnance du 23 novembre 2005 concernant la banque de données sur le trafic des animaux (Ordonnance sur la BDTA)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/758/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-758-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant la banque de données sur le trafic des animaux
 (Ordonnance sur la BDTA)
-du 23 novembre 2005 (Etat le 1er août 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 15a, al. 4, et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -216,9 +216,6 @@ lors de l’importation d’un animal:
 6. la date de l’importation,
 7. la date de la notification;
 
-c.
-
-lors de l’entrée d’un animal provenant d’une autre unité d’élevage en Suisse:
 RS 817.190
 Introduite par le ch. II de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4659).
@@ -230,19 +227,17 @@ Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
 3
 
 916.404
-1.
-2.
-3.
-4.
-5.
 
 Agriculture
 
-le numéro de l’unité d’élevage,
-le numéro de l’unité d’élevage d’où provient l’animal,
-le numéro d’identification de l’animal,
-la date d’entrée,
-la date de la notification;
+c.
+
+lors de l’entrée d’un animal provenant d’une autre unité d’élevage en Suisse:
+1. le numéro de l’unité d’élevage,
+2. le numéro de l’unité d’élevage d’où provient l’animal,
+3. le numéro d’identification de l’animal,
+4. la date d’entrée,
+5. la date de la notification;
 
 d.
 
@@ -284,8 +279,7 @@ type d’utilisation d’une mère:
 1. le numéro de l’unité d’élevage,
 2. le numéro d’identification de la mère,
 3.
-4.
-5.
+
 13
 
 4
@@ -293,15 +287,19 @@ type d’utilisation d’une mère:
 le type d’utilisation de la mère:
 – vache laitière
 – autre vache,
-la date à partir de laquelle le type d’utilisation s’applique,
-la date de la notification;
 
 Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 
 Ordonnance sur la BDTA
 
+4.
+5.
+
 916.404
+
+la date à partir de laquelle le type d’utilisation s’applique,
+la date de la notification;
 
 gter.14 le type d’utilisation de l’unité d’élevage;
 h.
@@ -350,20 +348,13 @@ par catégories d’animaux et par unité d’élevage durant la période de ré
 paiements directs.
 2 Chaque année, l’exploitant doit déterminer les données visées à l’al. 1 ou les calculer sur la base des données visées à l’art. 4 et les sauvegarder dans la banque de
 données.
-Art. 4b20
 
-Rectification des données
-
-1 Le détenteur de l’animal peut en tout temps demander à l’exploitant de la banque
-
-de données la rectification des données qu’il a notifiées.
 14
 15
 16
 17
 18
 19
-20
 
 Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
@@ -374,15 +365,19 @@ Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 
 RS 910.13
 RS 919.117.71
 RS 910.133
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
 
 5
 
 916.404
+Art. 4b20
 
 Agriculture
 
+Rectification des données
+
+1 Le détenteur de l’animal peut en tout temps demander à l’exploitant de la banque
+
+de données la rectification des données qu’il a notifiées.
 2 Si la rectification des données doit être prise en considération pour les paiements
 
 directs, le détenteur de l’animal doit la demander à l’exploitant de la banque de
@@ -424,12 +419,8 @@ peuvent être consultés à tout moment par le public.25
 
 de code d’accès pour la consultation des données. L’utilisateur se procure lui-même
 ces codes.
-Art. 7
 
-Instances publiques
-
-1 L’office est autorisé à traiter les données visées aux art. 3 et 4.
-
+20
 21
 22
 23
@@ -438,6 +429,8 @@ Instances publiques
 
 6
 
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3579).
 RS 916.401
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
@@ -450,14 +443,18 @@ Nouvelle teneur selon le ch. II 2 de l’O du 14 mai 2008, en vigueur depuis le
 
 Ordonnance sur la BDTA
 
+Art. 7
+
 916.404
 
+Instances publiques
+
+1 L’office est autorisé à traiter les données visées aux art. 3 et 4.
 2 L’Office vétérinaire fédéral, les offices fédéraux de la statistique et de la santé
 
 publique, l’Office fédéral pour l’approvisionnement économique du pays, le Bureau
 fédéral de la consommation et Swissmedic peuvent acquérir auprès de l’exploitant et
-utiliser26 les données visées aux art. 3 et 4 dont ils ont besoin dans
-l’accomplissement de leurs tâches.
+utiliser26 les données visées aux art. 3 et 4 dont ils ont besoin dans l’accomplissement de leurs tâches.
 3 Les
 
 organes cantonaux compétents peuvent consulter et acquérir auprès de
@@ -507,7 +504,21 @@ la relation postale ou bancaire visée à l’art. 4, al. 1, let. i.
 ces sanitaires peuvent acquérir auprès de l’exploitant et utiliser les autres données de
 leurs membres visées aux art. 3 et 4, à condition que ceux-ci ne l’aient pas interdit
 par écrit.
+
+26
+27
+
+Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3579).
+Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
+1er août 2008 (RO 2008 3579).
+
+7
+
+916.404
 Art. 928
+
+Agriculture
 
 Détenteur de l’animal
 
@@ -515,23 +526,6 @@ Détenteur de l’animal
 
 relatives à sa personne, à sa propre unité d’élevage et aux animaux qui séjournent ou
 qui ont séjourné chez lui, ainsi que l’historique de ces animaux et leur statut BVD. Il
-26
-27
-28
-
-Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3579).
-Nouvelle expression selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le
-1er août 2008 (RO 2008 3579).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3579).
-
-7
-
-916.404
-
-Agriculture
-
 peut obtenir ces données auprès de l’exploitant et les utiliser sans restriction et sans
 frais.
 2 Il peut consulter sans restriction et sans frais la liste de son propre effectif, à la date
@@ -568,8 +562,7 @@ Tâches de l’exploitant
 
 1 L’exploitant gère la banque de données conformément au mandat de prestations de
 
-l’office. Le contrat régit notamment la durée, l’ampleur, les conditions et
-l’indemnisation des prestations demandées.
+l’office. Le contrat régit notamment la durée, l’ampleur, les conditions et l’indemnisation des prestations demandées.
 2 Il attribue à chaque unité d’élevage un numéro conformément à l’art. 2, let. e.
 3 Il met à jour les données visées à l’art. 3 en accord avec l’office.
 4 Il vérifie les données visées à l’art. 4 quant à leur intégralité et à leur plausibilité. Il
@@ -579,15 +572,13 @@ lui offre la possibilité de les compléter ou de les rectifier.
 5 Une fois par an au moins, il envoie aux détenteurs d’animaux un registre des
 
 animaux contenant les données mises à jour.
-6 Il assure un service d’assistance aux détenteurs d’animaux, en donnant notamment
-
-des renseignements sur le trafic d’animaux et la correction de données, ainsi que des
-conseils.
-
+28
 29
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
+(RO 2008 3579).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 
@@ -595,6 +586,10 @@ Ordonnance sur la BDTA
 
 916.404
 
+6 Il assure un service d’assistance aux détenteurs d’animaux, en donnant notamment
+
+des renseignements sur le trafic d’animaux et la correction de données, ainsi que des
+conseils.
 7 Il publie des évaluations relatives aux animaux enregistrés dans la banque de
 
 données. Les données sont présentées de sorte à exclure toute conclusion individuelle quant aux unités d’élevage, aux organisations d’élevage, de producteurs, de
@@ -646,6 +641,15 @@ en particulier:
 
 30
 
+Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3579).
+
+9
+
+916.404
+
+Agriculture
+
 a.
 
 des données d’intérêt zootechnique;
@@ -658,14 +662,6 @@ sous label ou à des services sanitaires;
 c.
 
 le mode de production;
-Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3579).
-
-9
-
-916.404
-
-Agriculture
 
 d.
 
@@ -711,12 +707,6 @@ Art. 17
 Exécution
 
 L’office est chargé de l’exécution.
-Art. 18
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux37 est abrogée.
 
 31
 32
@@ -725,26 +715,31 @@ animaux37 est abrogée.
 
 35
 36
-37
 
 10
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 RS 910.15
-Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
+inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
 fax: 052 224 54 74, courriel: verkauf@snv.ch.
 RS 946.512
 Introduit par le ch. 3 de l’annexe à l’O du 14 nov. 2007 sur la coordination des
 inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
-[RO 1999 2622, 2001 1349 art. 7, 2002 4321]
 
 Ordonnance sur la BDTA
 
+Art. 18
+
 916.404
 
+Abrogation du droit en vigueur
+
+L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
+animaux37 est abrogée.
 Art. 19 et 2038
 Art. 20a39
 
@@ -765,9 +760,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
+37
 38
 39
 
+[RO 1999 2622, 2001 1349 art. 7, 2002 4321]
 Abrogés par le ch. IV 75 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
