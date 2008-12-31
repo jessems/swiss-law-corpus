@@ -3,61 +3,59 @@ jurisdiction: "ZG"
 number: "921.12"
 title: "Verordnung zum Vollzug der landwirtschaftlichen Deklarationsverordnung"
 lang: "de"
-version: "2002-10-26"
-source: "https://www.lexfind.ch/tolv/110949/de"
+version: "2009-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/921.12/versions/843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20682"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.12
 
-Verordnung zum Vollzug der
-landwirtschaftlichen Deklarationsverordnung
-vom 22. Oktober 20021)
+Verordnung<br>zum Vollzug der landwirtschaftlichen Deklarationsverordnung
+
+Vom 22. Oktober 2002 (Stand 1. Januar 2009)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf Art. 178 Abs. 1 bis 3 des Bundesgesetzes über die Landwirtschaft
-(Landwirtschaftsgesetz, LwG) vom 29. April 19982) und auf Art. 7 der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der
-Schweiz verbotener Produktion (landwirtschaftliche Deklarationsverordnung, LDV) vom 3. November 19993),
+
+gestützt auf Art. 178 Abs. 1 bis 3 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^1] und auf Art. 7 der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (landwirtschaftliche Deklarationsverordnung, LDV) vom 3. November 1999[^2],
+
 beschliesst:
-§1
-Zuständigkeit
-Das Amt für Lebensmittelkontrolle ist für den Vollzug der Verordnung
-über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz
-verbotener Produktion zuständig.
-§2
-Vollzugs- und Strafmassnahmen
-1
-Die Vollzugs- und Strafmassnahmen richten sich grundsätzlich nach den
-Bestimmungen von Art. 28 ff. und Art. 47 ff. des Bundesgesetzes über
-Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom
-9. Oktober 19924).
+
+###### § 1 Zuständigkeit
+
+<sup>1</sup> Das Amt für Verbraucherschutz ist für den Vollzug der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion zuständig. \*
+
+###### § 2 Vollzugs- und Strafmassnahmen
+
+<sup>1</sup> Die Vollzugs- und Strafmassnahmen richten sich grundsätzlich nach den Bestimmungen von Art. 28 ff. und Art. 47 ff. des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober 1992[^3].
+
+<sup>2</sup> Das Amt für Verbraucherschutz kann in besonderen Fällen dem Landwirtschaftsamt Verwaltungs- und Strafmassnahmen nach den Bestimmungen von Art. 169 ff. und Art. 175 ff. LwG beantragen. \*
+
+###### § 3 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist im Amtsblatt zu publizieren und in die Gesetzessammlung aufzunehmen.
+
+<sup>2</sup> Sie tritt am Tage nach der Publikation im Amtsblatt in Kraft[^4].
 
 GS 27, 539
-SR 910.1
-3)
-SR 916.51
-4)
-SR 817.0
-1)
-2)
 
-1
-2. A. – 1. 1. 2007 – 0
+# Änderungstabelle - Nach Beschluss
 
-921.12
-2
-Das Amt für Lebensmittelkontrolle kann in besonderen Fällen dem
-Landwirtschaftsamt Verwaltungs- und Strafmassnahmen nach den Bestimmungen von Art. 169 ff. und Art. 175 ff. LwG beantragen.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.10.2002 | 26.10.2002 | Erlass | Erstfassung | GS 27, 539 |
+| 11.11.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | GS 29, 961 |
+| 11.11.2008 | 01.01.2009 | § 2 Abs. 2 | geändert | GS 29, 961 |
 
-§3
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist im Amtsblatt zu publizieren und in die Gesetzessammlung aufzunehmen.
-2
-Sie tritt am Tage nach der Publikation im Amtsblatt in Kraft1).
+# Änderungstabelle - Nach Artikel
 
-1)
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2002 | 26.10.2002 | Erstfassung | GS 27, 539 |
+| § 1 Abs. 1 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
+| § 2 Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
 
-2
-
-Inkrafttreten am 26. Oktober 2002
+[^1]: SR 910.1
+[^2]: SR 916.51
+[^3]: SR 817.0
+[^4]: Inkrafttreten am 26. Oktober 2002
