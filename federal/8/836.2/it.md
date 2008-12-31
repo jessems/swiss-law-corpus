@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam)"
 short: "LAFam"
 lang: "it"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20070301-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.2
 
 (Legge sugli assegni familiari, LAFam)
-del 24 marzo 2006 (Stato 1° marzo 2007)
+del 24 marzo 2006 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoversi 2 e 4 della Costituzione federale1;
@@ -134,9 +134,9 @@ Importo e adeguamento degli assegni familiari
 RS 830.1
 RS 210
 
-Legge sugli assegni familiari
-
 836.2
+
+Legge federale
 
 3 Il Consiglio federale adegua al rincaro gli importi minimi degli assegni allorché
 
@@ -271,9 +271,9 @@ assegni nasce e si estingue con il diritto allo stipendio. Per il periodo succes
 
 RS 831.10
 
-Legge sugli assegni familiari
-
 836.2
+
+Legge federale
 
 all’estinzione del diritto allo stipendio, il diritto agli assegni è disciplinato dal Consiglio federale.
 3 Sono versati soltanto assegni interi. Ha diritto agli assegni chi paga i contributi
@@ -430,11 +430,11 @@ e che non vengano riscosse prestazioni complementari all’AVS/AI.
 
 RS 836.1
 
-Legge sugli assegni familiari
+836.2
+
+Legge federale
 
 Art. 20
-
-836.2
 
 Finanziamento
 
@@ -571,9 +571,9 @@ RS 0.632.31
 RS 830.1
 RS 831.10
 
-Legge sugli assegni familiari
-
 836.2
+
+Legge federale
 
 3 Le disposizioni cantonali d’esecuzione sono portate a conoscenza delle autorità
 
@@ -605,7 +605,7 @@ Referendum ed entrata in vigore
 
 alla scadenza inutilizzata del termine di referendum o il primo giorno del quarto
 mese dopo l’accettazione della legge in votazione popolare.
-Data dell'entrata in vigore: 1° gennaio 200923
+Data dell’entrata in vigore: 1° gennaio 200923
 Art. 17 e 26 cpv. 3: 1° marzo 2007
 
 22
@@ -628,165 +628,59 @@ Le leggi federali qui appresso sono modificate come segue:
 
 1. Legge federale del 24 marzo 200024 sul personale federale
 Art. 31 cpv. 1
-1 Il Consiglio federale disciplina le prestazioni versate agli impiegati per il manteni-
-
-mento dei figli a complemento degli assegni familiari versati secondo gli ordinamenti cantonali sugli assegni familiari.
+…
 
 2. Legge federale del 20 giugno 195225 sugli assegni familiari
 nell’agricoltura
 Art. 1a cpv. 3
-3 I lavoratori agricoli hanno diritto agli assegni per l’economia domestica soltanto se
-
-dimorano in Svizzera con la loro famiglia (art. 13 cpv. 2 LPGA26). Il versamento di
-assegni per i figli e di assegni di formazione per i figli residenti all’estero è retto
-dall’articolo 4 capoverso 3 della legge federale del 24 marzo 200627 sugli assegni
-familiari (LAFam).
+…
 Art. 2, rubrica (concerne soltanto il testo francese), nonché cpv. 1, 3 e 4
-1 Gli assegni familiari per i lavoratori agricoli comprendono un assegno per l’econo-
-
-mia domestica, nonché assegni per i figli e assegni di formazione secondo l’articolo 3 capoverso 1 LAFam28.
-3 Gli importi degli assegni per i figli e degli assegni di formazione corrispondono a
-quelli minimi stabiliti nell’articolo 5 capoversi 1 e 2 LAFam; nelle regioni di montagna tali importi sono aumentati di 20 franchi.
+…
 4 Abrogato
+
+Art. 4
+…
+Art. 4a
+…
+Art. 7
+…
+Art. 9
+…
 
 24
 25
-26
-27
-28
 
 10
 
-RS 172.220.1
-RS 836.1
-RS 830.1
-RS 836.2
-RS 836.2
+RS 172.220.1. La modifica qui appresso é inserita nella LF menzionata.
+RS 836.1. Le modifiche qui appresso sono inserite nella LF menzionata.
 
-Legge sugli assegni familiari
-
-Art. 4
+Legge federale
 
 836.2
 
-Diritto agli assegni familiari
+Art. 10 rubrica, nonché cpv. 2 e 3
+…
+Art. 14 cpv. 3
+Abrogato
+Art. 24
+…
+Art. 25 rubrica e cpv. 1
+…
 
-Per la manodopera a contratto fisso sono versati soltanto assegni interi. Ha diritto
-agli assegni chi paga i contributi AVS su un reddito annuo da attività lucrativa pari
-almeno alla metà dell’importo annuo della rendita completa minima di vecchiaia
-dell’AVS.
-Art. 4a
+3. Legge del 25 giugno 198226 sull’assicurazione contro
+la disoccupazione
+Art. 22 cpv. 1
+…
 
-Pagamento del salario in uso nella località
+26
 
-Il versamento degli assegni familiari è subordinato alla condizione che il salario
-pagato dal datore di lavoro corrisponda almeno alle aliquote in uso nella località per
-i lavoratori agricoli.
-Art. 7
-
-Specie e ammontare degli assegni
-
-Gli assegni familiari per i piccoli contadini comprendono gli assegni per i figli e gli
-assegni di formazione secondo l’articolo 3 capoverso 1 LAFam29. Gli importi di
-questi assegni corrispondono a quelli stabiliti nell’articolo 5 capoversi 1 e 2 LAFam;
-nelle regioni di montagna tali importi sono aumentati di 20 franchi.
-Art. 9
-
-Assegni per i figli e assegni di formazione
-
-1 Danno diritto agli assegni per i figli e agli assegni di formazione secondo l’artico-
-
-lo 3 capoverso 1 LAFam30 le persone di cui all’articolo 4 capoverso 1 LAFam.
-2 Le seguenti disposizioni della LAFam, con le relative deroghe alla LPGA31, si
-
-applicano per analogia:
-a.
-
-articolo 6 (divieto del cumulo degli assegni);
-
-b.
-
-articolo 7 (concorso di diritti);
-
-c.
-
-articolo 8 (assegni familiari e contributi di mantenimento);
-
-d.
-
-articolo 9 (versamento a terzi);
-
-e.
-
-articolo 10 (esclusione dell’esecuzione forzata).
-
-Art. 10, rubrica, nonché cpv. 2 e 3
-Esercizio concomitante delle attività di lavoratore agricolo
-e di piccolo contadino
-2 I piccoli contadini che esercitano la loro attività a titolo principale e sono tempora-
-
-neamente attivi come lavoratori agricoli possono scegliere per questo periodo tra i
-due tipi di assegni familiari.
-3 I piccoli contadini che esercitano la loro attività a titolo accessorio e gli alpigiani
-
-hanno diritto agli assegni familiari soltanto per il periodo di lavoro nel proprio
-podere agricolo o sull’alpe.
-29
-30
-31
-
-RS 836.2
-RS 836.2
-RS 830.1
+RS 837.0. La modifica qui appresso é inserita nella LF menzionata.
 
 11
 
 836.2
 
-Assegni familiari
-
-Art. 14 cpv. 3
-Abrogato
-Art. 24
-
-Relazione con il diritto cantonale
-
-A complemento della presente legge, i Cantoni possono stabilire assegni più elevati
-o diversi e finanziarli riscuotendo contributi speciali.
-Art. 25, rubrica e cpv. 1
-Applicabilità della LAFam32 e della LAVS33
-1 Nella misura in cui la presente legge e la LPGA34 non prevedono un’esaustiva
-
-regolamentazione d’esecuzione, si applicano per analogia le disposizioni della
-LAFam e della LAVS.
-
-3. Legge del 25 giugno 198235 sull’assicurazione contro
-la disoccupazione
-Art. 22 cpv. 1
-1 L’indennità giornaliera intera ammonta all’80 per cento del guadagno assicurato.
-
-L’assicurato riceve inoltre un supplemento che corrisponde agli assegni legali per i
-figli e agli assegni legali di formazione convertiti in un importo giornaliero cui
-avrebbe diritto nell’ambito di un rapporto di lavoro. Questo supplemento è pagato
-soltanto se:
-
-32
-33
-34
-35
-
 12
 
-a.
-
-gli assegni per i figli non sono versati all’assicurato durante la disoccupazione; e
-
-b.
-
-per lo stesso figlio non sussiste alcun diritto di una persona che eserciti
-un’attività lucrativa.
-
-RS 836.2
-RS 831.10
-RS 830.1
-RS 837.0
+Assegni familiari
