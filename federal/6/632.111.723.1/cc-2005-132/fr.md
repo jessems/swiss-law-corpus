@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20081201-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er décembre 2008)
+du 27 janvier 2005 (Etat le 1er janvier 2009)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -115,7 +115,7 @@ Beurre (BUT)
 
 0,01
 
-2. Les différences de prix et les aides intérieures6 ci-après sont applicables au calcul
+2. Les différences de prix et les aides intérieures ci-après sont applicables au calcul
 des taux des contributions à l’exportation:
 
 (cUE )
@@ -129,7 +129,7 @@ Sigle
 Différence
 de prix
 Suisse – UE
-fr./100 kg7
+fr./100 kg6
 
 Différence
 de prix
@@ -163,35 +163,32 @@ BUT
 701,70
 
 0,00
-30,00
-60,00
+00,00
+00,00
 
 260,60
-391,25
-761,70
+361,25
+701,70
 
 4
+
 5
 6
-
-7
 
 2
 
 (eUE = cUE + d )
 
 167,05
-225,95
-603,20
+195,95
+543,20
 
 (e monde = c monde + d )
 
-Mise à jour selon le ch. I des O du DFF du 31 juillet 2008 (RO 2008 4149) et
-du 13 janv. 2009, en vigueur depuis le 1er déc. 2008 (RO 2009 377).
+Mise à jour selon le ch. I des O du DFF du 31 juillet 2008 (RO 2008 4149),
+du 13 janv. 2009 (RO 2009 377) et du 13 janv. 2009, en vigueur depuis le 1er janv. 2009
+(RO 2009 381).
 RS 632.10 annexe
-Ch. 1 de l’annexe à l’O du DFE du 7 déc. 1998 concernant le montant des aides pour les
-produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
-(RS 916.350.21).
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
@@ -231,11 +228,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-403,30
+286,80
 
 =
 
-484,30
+485,50
 
 Autres exportations
 
@@ -266,11 +263,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-779,80
+663,30
 
 =
 
-754,00
+755,20
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -301,11 +298,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-733,90
+661,30
 
 =
 
-140,50
+96,10
 
 Autres exportations
 
@@ -332,11 +329,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-921,50
+848,90
 
 =
 
-606,60
+562,20
 
 3
 
