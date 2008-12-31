@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "767.25"
 title: "Verordnung über die Erhebung von Abgaben bei gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen Gewässern"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/106042/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20202"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ anneaux muraux et les pieux.
 
 Art. 2
 Calcul de la redevance
-La redevance annuelle est calculée en multipliant le nombre de mètres carrés de surface d'eau utilisée par
-les taux de redevance applicable.
+La redevance annuelle est calculée en multipliant le nombre de mètres carrés de surface d'eau utilisée
+par les taux de redevance applicable.
 Art. 3
 Surface d'eau déterminante
 1 La surface déterminante est égale à la surface de la voie d'eau publique régulièrement occupée par des
@@ -118,8 +118,8 @@ pour la perception des redevances dues.
 2 Les décisions de l’Office des immeubles et des constructions [Teneur du 20. 10. 2004] peuvent faire
 
 l'objet d'un recours déposé dans les trente jours auprès de la Direction des travaux publics, des transports
-et de l’énergie. [Teneur du 20. 10. 2004] Au surplus, la procédure est régie par les prescriptions sur la
-procédure et la juridiction administratives.
+et de l’énergie. [Teneur du 20. 10. 2004] Au surplus, la procédure est régie par les prescriptions de la loi du
+23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
 Art. 10
 Modification d'un texte législatif
 L'ordonnance du 26 octobre 1977 concernant les émoluments de la Direction des finances [Abrogée;
@@ -151,3 +151,6 @@ ROB 03–71; en vigueur dès le 1. 1. 2004
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
