@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Verordnung vom 24. Oktober 2007 über die Organisation der sicherheitspolitischen Führung des Bundesrats"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20071201-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sicherheitspolitischen Führung des Bundesrats
 
 120.71
 
-vom 24. Oktober 2007 (Stand am 1. Dezember 2007)
+vom 24. Oktober 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 des Bundesgesetzes vom 21. März 19971 über Massnahmen
@@ -123,8 +123,7 @@ d.
 Er koordiniert departementsübergreifende sicherheitspolitische Geschäfte.
 Insbesondere bespricht er departementsübergreifende Anträge von EDA,
 EJPD oder VBS an den Bundesrat zu sicherheitspolitisch relevanten Fragen.
-Der Antrag an den Bundesrat wird von den jeweils primär betroffenen
-Departementen gestellt.
+Der Antrag an den Bundesrat wird von den jeweils primär betroffenen Departementen gestellt.
 
 4 Der oder die Vorsitzende des SiA veranlasst, im Einvernehmen mit den anderen
 
@@ -176,8 +175,7 @@ der sicherheitspolitischen Führungsorgane.
 
 d.
 
-Er dient den Bundesbehörden, Kantonen und Dritten als Auskunfts- und
-Ansprechstelle des Bundes für das Krisenmanagement und stellt die Verbindung mit Partnern im In- und Ausland sicher.
+Er dient den Bundesbehörden, Kantonen und Dritten als Auskunfts- und Ansprechstelle des Bundes für das Krisenmanagement und stellt die Verbindung mit Partnern im In- und Ausland sicher.
 
 e.
 
@@ -194,8 +192,7 @@ Er führt die Sekretariate des SiA und der LGSi.
 
 h.
 
-Er unterstützt die im SiA vertretenen Departemente in der Aufbereitung
-departementsübergreifender nachrichtendienstbezogener Geschäfte.
+Er unterstützt die im SiA vertretenen Departemente in der Aufbereitung departementsübergreifender nachrichtendienstbezogener Geschäfte.
 
 i.
 
@@ -246,10 +243,7 @@ f.
 
 der Direktor oder die Direktorin des Bundesamts für Migration;
 
-g.
-
-der Chef oder die Chefin des Dienstes für Analyse und Prävention;
-
+g.5 die Direktorin oder der Direktor des Dienstes für Analyse und Prävention;
 h.
 
 der Direktor oder die Direktorin der Direktion für Sicherheitspolitik;
@@ -316,7 +310,12 @@ Teilnahme stellen.
 Staatssekretärin des EDA und dem Direktor oder der Direktorin des Bundesamts für
 Polizei.
 
+5
+
 4
+
+Fassung gemäss Anhang Ziff. 6 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 
 Organisation der sicherheitspolitischen Führung des Bundesrats
 
@@ -363,7 +362,7 @@ Massnahmen zur Bewältigung der Situation.
 2 Wenn zeitlich möglich werden die Massnahmen im SiA vorbesprochen.
 3 Die Massnahmen sind insbesondere:
 
-5
+6
 
 a.
 
@@ -376,16 +375,14 @@ Abstimmung der Einsätze der Armee mit kantonalen Polizeieinsätzen;
 
 c.
 
-Aufgebot und Einsatz von maximal 2000 Angehörigen der Armee bis
-maximal 3 Wochen für den Assistenzdienst, beispielsweise für die Kontrolle
+Aufgebot und Einsatz von maximal 2000 Angehörigen der Armee bis maximal 3 Wochen für den Assistenzdienst, beispielsweise für die Kontrolle
 und den Schutz des Luftraums, die Unterstützung des Grenzwachtkorps, den
 Schutz von Schlüsselräumen und Einrichtungen, das Offenhalten von Transversalen (Strasse, Schiene, Energieträger, Übermittlungsstränge), den Schutz
-eigener Truppen, Personen und besonders schutzwürdiger Sachen, die
-Unterstützung der Polizei bei Sicherungseinsätzen;
+eigener Truppen, Personen und besonders schutzwürdiger Sachen, die Unterstützung der Polizei bei Sicherungseinsätzen;
 
 d.
 
-Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 17. Oktober 20075 über die Einsatzorganisation bei erhöhter
+Einsatz der Mittel des Bundes bei erhöhter Radioaktivität gemäss der Verordnung vom 17. Oktober 20076 über die Einsatzorganisation bei erhöhter
 Radioaktivität;
 
 SR 520.17
@@ -431,10 +428,9 @@ lichkeit, wenn möglich in Absprache mit dem Chef oder der Chefin des VBS.
 wie möglich über die Lage und die getroffenen Entscheide. Über Massnahmen nach
 Artikel 8 Absatz 3 wird im Einvernehmen mit dem Chef oder der Chefin des VBS
 informiert.
-5 Die
+5 Die getroffenen Entscheide werden dem Bundesrat so bald wie möglich zur Ge-
 
-getroffenen Entscheide werden dem Bundesrat so bald wie möglich zur
-Genehmigung unterbreitet.
+nehmigung unterbreitet.
 
 4. Abschnitt: Geschäftsverkehr
 Art. 10
@@ -460,7 +456,7 @@ Organisation der sicherheitspolitischen Führung des Bundesrats
 
 120.71
 
-Militärgesetzes vom 3. Februar 19956 und Artikel 17 des Bundesgesetzes vom
+Militärgesetzes vom 3. Februar 19957 und Artikel 17 des Bundesgesetzes vom
 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit.
 Art. 12
 
@@ -473,24 +469,24 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Weisungen vom 5. Juli 20067 über die Organisation der sicherheitspolitischen
+Die Weisungen vom 5. Juli 20068 über die Organisation der sicherheitspolitischen
 Führung des Bundesrats werden aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 7. März 20038 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird wie folgt geändert:
+Die Organisationsverordnung vom 7. März 20039 für das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport wird wie folgt geändert:
 Art. 6
-...
+…
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft.
 
-6
 7
 8
+9
 
 SR 510.10
 BBl 2006 6641

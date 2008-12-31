@@ -4,8 +4,8 @@ sr: "120.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/738"
 title: "Ordinanza del 24 ottobre 2007 sull'organizzazione della condotta in materia di politica di sicurezza del Consiglio federale"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20071201-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/738/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-738-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di politica di sicurezza del Consiglio federale
 
 120.71
 
-del 24 ottobre 2007 (Stato 1° dicembre 2007)
+del 24 ottobre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 della legge federale del 21 marzo 19971 sulle misure
@@ -149,7 +149,7 @@ sicurezza
 
 presidente della GSic e aggregato amministrativamente alla Segreteria generale del
 DDPS.
-2 Il capo dello Stato maggiore della GSic, d'accordo con i capi di linea competenti,
+2 Il capo dello Stato maggiore della GSic, d’accordo con i capi di linea competenti,
 
 può rafforzare lo Stato maggiore, per un periodo limitato oppure per determinati
 compiti, con rappresentanti (esperti) dei Dipartimenti, dei Cantoni o di terzi.
@@ -249,10 +249,7 @@ f.
 
 il direttore dell’Ufficio federale della migrazione;
 
-g.
-
-il capo del Servizio di analisi e prevenzione;
-
+g.5 il direttore del Servizio di analisi e prevenzione;
 h.
 
 il direttore della Direzione della politica di sicurezza;
@@ -312,21 +309,27 @@ dell’ODSic; essi stessi possono chiedere di parteciparvi.
 7 La presidenza è di regola assunta annualmente a turno dal segretario di Stato del
 
 DFAE o dal direttore dell’Ufficio federale di polizia.
+
+5
+
+4
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+
+Organizzazione della condotta in materia
+di politica di sicurezza del Consiglio federale
+
 Art. 7
+
+120.71
 
 Compiti dell’ODSic
 
 L’ODSic assume i compiti seguenti:
 a.
 
-4
-
 osserva costantemente la situazione negli ambiti rilevanti in materia di sicurezza;
-
-Organizzazione della condotta in materia
-di politica di sicurezza del Consiglio federale
-
-120.71
 
 b.
 
@@ -356,9 +359,6 @@ di mezzi della protezione della popolazione o dell’esercito, il capo del DDPS 
 2 Le misure sono discusse preliminarmente in seno alla GSic se il tempo disponibile
 lo consente.
 3 Le misure sono segnatamente:
-
-5
-
 a.
 
 l’assunzione del coordinamento e della condotta nell’impiego dei mezzi della protezione della popolazione, quando differenti Cantoni, l’intero Paese o
@@ -378,17 +378,15 @@ guardie di confine, per proteggere settori chiave e installazioni, per mantenere
 particolare protezione e per appoggiare la polizia nell’ambito di impieghi di
 sicurezza;
 
-d.
-
-l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 17 ottobre 20075 concernente l’organizzazione d’intervento in caso di aumento della radioattività;
-
-RS 520.17
-
 5
 
 120.71
 
 Sicurezza della Confederazione
+
+d.
+
+l’impiego dei mezzi della Confederazione in caso di aumento della radioattività conformemente all’ordinanza del 17 ottobre 20076 concernente l’organizzazione d’intervento in caso di aumento della radioattività;
 
 e.
 
@@ -410,7 +408,7 @@ capo del DDPS.
 GSic convoca l’ODSic o parti di esso.
 Art. 9
 
-Procedura in caso d'urgenza
+Procedura in caso d’urgenza
 
 1 Se, in situazioni di crisi in occasione di minacce strategiche o catastrofi, una deli-
 
@@ -424,7 +422,7 @@ Confederazione e fornisce consulenza e assistenza alla Cancelleria federale.
 possibile d’intesa con il capo del DDPS.
 4 Il presidente della Confederazione informa al più presto il Consiglio federale sulla
 
-situazione e sulle decisioni adottate. Informa sulle misure di cui all’articolo 8 capoverso 3 d'accordo con il capo del DDPS.
+situazione e sulle decisioni adottate. Informa sulle misure di cui all’articolo 8 capoverso 3 d’accordo con il capo del DDPS.
 5 Le decisioni adottate sono sottoposte al più presto al Consiglio federale per appro-
 
 vazione.
@@ -440,26 +438,27 @@ rale incombono alle unità amministrative competenti.
 2 Lo Stato maggiore della GSic collabora con i servizi d’informazione della Confe-
 
 derazione e con gli altri fornitori d’informazioni della Confederazione.
+
+6
+
+6
+
+RS 520.17
+
+Organizzazione della condotta in materia
+di politica di sicurezza del Consiglio federale
+
 Art. 11
+
+120.71
 
 Obbligo d’annuncio e obbligo di dare informazioni
 
 Al capo dello Stato maggiore della GSic sono comunicate tutte le informazioni che
 questi richiede negli ambiti della sicurezza interna e della sicurezza esterna. Sono
-fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 19956 e all’articolo 17 della legge federale
+fatte salve le disposizioni sulla protezione delle fonti di cui all’articolo 99 capoverso 4 della legge militare del 3 febbraio 19957 e all’articolo 17 della legge federale
 del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna.
-6
-
-6
-
-RS 510.10
-
-Organizzazione della condotta in materia
-di politica di sicurezza del Consiglio federale
-
 Art. 12
-
-120.71
 
 Protezione, sicurezza e tutela del segreto
 
@@ -471,13 +470,13 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-Le istruzioni del 5 luglio 20067 sull’organizzazione della condotta in materia di
+Le istruzioni del 5 luglio 20068 sull’organizzazione della condotta in materia di
 politica di sicurezza del Consiglio federale sono abrogate.
 Art. 14
 
 Modifica del diritto vigente
 
-L’ordinanza del 7 marzo 20038 sull’organizzazione del Dipartimento federale della
+L’ordinanza del 7 marzo 20039 sull’organizzazione del Dipartimento federale della
 difesa, della protezione della popolazione e dello sport è modificata come segue:
 Art. 6
 ...
@@ -489,7 +488,9 @@ La presente ordinanza entra in vigore il 1° dicembre 2007.
 
 7
 8
+9
 
+RS 510.10
 FF 2006 6123
 RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
 
