@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 7 ottobre 2005 (Stato 1° gennaio 2008)
+del 7 ottobre 2005 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 126 e 173 capoverso 2 della Costituzione federale (Cost.)1;
@@ -1016,19 +1016,19 @@ Principi di valutazione
 1 I beni patrimoniali sono iscritti a bilancio al valore di mercato.
 2 I beni amministrativi sono iscritti a bilancio:
 
-14
-
 a.
+
+14
 
 al valore di acquisto, dedotti gli ammortamenti pianificati, oppure, se inferiore, al valore di mercato;
 
-b.
-
-in caso di partecipazioni rilevanti, proporzionalmente al valore del loro capitale proprio.
-
 Finanze della Confederazione
 
+b.
+
 611.0
+
+in caso di partecipazioni rilevanti, proporzionalmente al valore del loro capitale proprio.
 
 3 Si applica il principio della valutazione singola.
 
@@ -1090,16 +1090,18 @@ Mezzi di terzi e cofinanziamenti
 
 po o di accordi di cooperazione possono essere contabilizzate su conti di bilancio, al
 di fuori del conto economico.
-2 Il Consiglio federale disciplina la procedura e le condizioni per la conclusione di
 
-simili mandati e accordi. Tale disciplina richiede il benestare della Delegazione delle
-finanze; la Delegazione delle finanze consulta in merito il Controllo federale delle
-finanze.
 15
 
 611.0
 
 Getione finanziaria
+
+2 Il Consiglio federale disciplina la procedura e le condizioni per la conclusione di
+
+simili mandati e accordi. Tale disciplina richiede il benestare della Delegazione delle
+finanze; la Delegazione delle finanze consulta in merito il Controllo federale delle
+finanze.
 
 Sezione 4: Consuntivo consolidato
 Art. 55
@@ -1160,6 +1162,10 @@ provvedono a una visione globale delle finanze delle unità amministrative
 loro attribuite e promuovono la qualità del sistema contabile nell’ambito di
 loro competenza;
 
+Finanze della Confederazione
+
+611.0
+
 c.
 
 emanano, se necessario, istruzioni complementari per l’attuazione delle prescrizioni del Consiglio federale, del Dipartimento federale delle finanze
@@ -1169,11 +1175,7 @@ d.
 
 coadiuvano il DFF nella preparazione del preventivo e delle relative aggiunte, del consuntivo e del piano finanziario.
 
-Finanze della Confederazione
-
 Art. 57
-
-611.0
 
 Unità amministrative
 
@@ -1219,7 +1221,12 @@ finanziarie nell’Amministrazione federale.
 pretese pecuniarie contestate o la reiezione di pretese pecuniarie infondate. Essa può
 rinunciare all’esazione ove appaia che sarà infruttuosa o che il dispendio amministrativo e la spesa risulteranno sproporzionati all’ammontare litigioso.
 
+17
+
+611.0
 Art. 60
+
+Getione finanziaria
 
 Tesoreria centrale e raccolta di fondi
 
@@ -1231,12 +1238,7 @@ quello finanziario.
 3 Il piano finanziario, il preventivo e il consuntivo includono un prospetto, rispetti-
 
 vamente un rendiconto annuale concernente la tesoreria e la raccolta di fondi.
-17
-
-611.0
 Art. 61
-
-Getione finanziaria
 
 Aggregazione alla tesoreria centrale
 
@@ -1270,6 +1272,8 @@ Esecuzione
 1 Il Consiglio federale emana le disposizioni esecutive.
 2 Il Consiglio federale determina in particolare:
 
+18
+
 a.
 
 il piano contabile generale;
@@ -1286,25 +1290,16 @@ d.
 
 le sottocategorie dei crediti a preventivo e d’impegno.
 
+Finanze della Confederazione
+
 Art. 64
+
+611.0
 
 Diritto previgente: abrogazione
 
 La legge del 6 ottobre 19896 sulle finanze della Confederazione è abrogata.
-
-6
-
-18
-
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
-1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
-2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
-
-Finanze della Confederazione
-
 Art. 65
-
-611.0
 
 Modifica del diritto vigente
 
@@ -1342,9 +1337,14 @@ e di 1 miliardo per l’esercizio 2006.
 verso 2 per gli anni 2004–2006 superano gli addebiti da operare nello stesso periodo
 di tempo, alla fine del 2006 il saldo del condo è azzerato.
 
+6
+
 7
 8
 
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
+1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
+2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
 RS 171.10. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 172.010. La modifica qui appresso è inserita nella L menzionata.
 
@@ -1372,11 +1372,13 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore: 1° maggio 200610
-L’entrata in vigore degli articoli 41 e 55 sarà fissata ulteriormente
+Art. 55: 1° gennaio 200911
+L’entrata in vigore dell'art. 41 sarà fissata ulteriormente
 
 9
 
 10
+11
 
 20
 
@@ -1384,3 +1386,4 @@ L’entrata in vigore degli articoli 41 e 55 sarà fissata ulteriormente
 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143]
 DCF del 5 apr. 2006 (RU 2006 1294).
+O del 5 dic. 2008 (RU 2008 6453).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.0
 
 (Loi sur les finances, LFC)
-du 7 octobre 2005 (Etat le 1er janvier 2008)
+du 7 octobre 2005 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 126 et 173, al. 2, de la Constitution (Cst.)1,
@@ -1419,11 +1419,13 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur: 1er mai 200610
-L’entrée en vigueur des art. 41 et 55 sera fixée ultérieurement.
+Art. 55: 1er janvier 200911
+L’entrée en vigueur de l'art. 41 sera fixée ultérieurement.
 
 9
 
 10
+11
 
 20
 
@@ -1432,3 +1434,4 @@ ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch.
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
 ACF du 5 avril 2006 (RO 2006 1294)
+O du 5 déc. 2008 (RO 2008 6453).
