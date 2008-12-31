@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "312.15"
 title: "LOI sur les sentences municipales"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/94503/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18743"
 format: "pdf"
 ---
 
-Adopté le 17.11.1969, entrée en vigueur le 01.04.1970 - Etat au 01.01.2007 (en vigueur)
+Adopté le 17.11.1969, entrée en vigueur le 01.04.1970 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les sentences municipales
@@ -31,19 +31,21 @@ Dispositions générales
 Art. 1
 Champ d'application de la loi 3
 1
-La présente loi est applicable à la poursuite des contraventions:
-a. aux règlements communaux de police, à moins qu'une loi n'en dispose autrement;
-b. au Code rural et foncier a, sauf disposition contraire de ce code;
-c. aux autres dispositions légales ou réglementaires, notamment en matière de circulation, que la loi charge les
+La présente loi est applicable à la poursuite des contraventions :
+a.
+b.
+c.
+
+aux règlements communaux de police, à moins qu'une loi n'en dispose autrement ;
+au Code rural et foncier A, sauf disposition contraire de ce code ;
+aux autres dispositions légales ou réglementaires, notamment en matière de circulation, que la loi charge les
 autorités communales de réprimer.
 2
-
 Elle n'est pas applicable à la répression de la soustraction d'impôts et taxes communaux.
-
 Art. 2
 Dispositions générales du Code pénal a
 1
-Les dispositions générales du Code pénal ne sont pas applicables, sauf pour les contraventions de droit fédéral dont la
+Les dispositions générales du Code pénal Ane sont pas applicables, sauf pour les contraventions de droit fédéral dont la
 répression est de la compétence des autorités municipales.
 Art. 3
 Conditions de la répression
@@ -79,7 +81,7 @@ récidive lorsque le contrevenant a déjà été condamné pour une contraventio
 nouvelle contravention.
 3
 
-Les dispositions de la loi vaudoise sur la circulation routière asont réservées.
+Les dispositions de la loi vaudoise sur la circulation routière Asont réservées.
 
 Art. 6a
 Travail d'intérêt général 6
@@ -129,6 +131,11 @@ par une créance compensatrice d'un montant équivalent.
 
 Les articles 70 et suivants du Code pénal Asont, pour le surplus, applicables par analogie.
 
+Art. 6d
+Séquestre à des fins de garantie 8
+1
+L'article 223a du code de procédure pénale Aest applicable au séquestre du patrimoine du prévenu en garantie du paiement
+de l'amende et des frais.
 Art. 7
 Contravention commise par un mineur 1, 7
 1
@@ -158,7 +165,7 @@ Lorsque ces personnes ne peuvent être déterminées, la peine est prononcée co
 Art. 10
 Prescription de la poursuite
 1
-Sauf disposition contraire de la loi réprimant la contravention a, la poursuite se prescrit par un an dès la commission de
+Sauf disposition contraire de la loi réprimant la contravention A, la poursuite se prescrit par un an dès la commission de
 l'infraction.
 Art. 11
 Prescription de la peine
@@ -196,21 +203,22 @@ Suspension de la poursuite
 1
 L'autorité municipale suspend la poursuite de la contravention, lorsqu'il importe de connaître au préalable le sort d'une
 instance judiciaire ou administrative ou d'une enquête sur une autre contravention. Elle en informe le contrevenant.
+
+312.15
+
+Contraventions
+
 Art. 15
 Concours d'infraction judiciaire et de contravention municipale
 1
 Lorsque, par un seul acte, un dénoncé a commis un crime ou un délit et une contravention municipale ou plusieurs
 contraventions dont l'une est dans la compétence judiciaire et l'autre dans la compétence municipale, l'autorité judiciaire est
 seule compétente pour juger l'ensemble des diverses infractions. L'autorité municipale adresse le dossier administratif au
-juge instructeur, qui procède conformément au Code de procédure pénale a.
+juge instructeur, qui procède conformément au Code de procédure pénale A.
 2
 
 Si, lors du jugement, l'autorité municipale a déjà rendu une sentence, celle-ci est réputée nulle et non avenue, et l'autorité
 judiciaire prononce sur l'ensemble des infractions retenues contre l'inculpé.
-
-312.15
-
-Contraventions
 3
 
 En cas de retrait de plainte, le juge instructeur ou le tribunal se conforme à l'article 92 du Code de procédure pénale. En
@@ -239,7 +247,7 @@ notamment les liens de parenté sont de nature à compromettre son impartialité
 
 Lorsque la demande de récusation concerne un fonctionnaire désigné par la municipalité ou un membre de la
 municipalité, celle-ci désigne, si elle admet la demande, un autre fonctionnaire ou un des membres de la municipalité pour
-statuer en lieu et place de la personne r¿cusée. Elle peut également se saisir de la cause en corps et statuer en l'absence du
+statuer en lieu et place de la personne récusée. Elle peut également se saisir de la cause en corps et statuer en l'absence du
 conseiller municipal récusé.
 3
 
@@ -253,7 +261,7 @@ d'opposition.
 Art. 18
 Délais
 1
-Les délais prévus par la présente loi sont régis par les articles 132 à 139 du Code de procédure pénale a.
+Les délais prévus par la présente loi sont régis par les articles 132 à 139 du Code de procédure pénale A.
 2
 
 Il n'y a ni vacances ni féries.
@@ -261,8 +269,8 @@ Il n'y a ni vacances ni féries.
 Art. 19
 Frais
 1
-Le Conseil d'Etat arrête le tarif des frais aque l'autorité municipale peut percevoir, et celui des indemnités aux témoins
-assignés et interprètes.
+Le Conseil d'Etat arrête le tarif des frais que l'autorité municipale peut percevoir, et celui des indemnités aux témoins
+assignés et interprètes A.
 
 Chapitre III
 
@@ -290,6 +298,11 @@ Dépôt de garantie
 1
 Lors de la constatation de la contravention, l'agent de police ou fonctionnaire peut exiger du contrevenant, non domicilié
 dans le canton, le dépôt d'une garantie suffisante pour assurer le paiement de l'amende et des frais.
+
+312.15
+
+L. sentences municipales
+
 Art. 23
 Consultation du dossier
 1
@@ -303,11 +316,7 @@ municipale peut statuer sans le citer à son audience.
 
 La sentence doit contenir les indications prévues à l'article 35, lettres a) à e), g), h) et j). La communication se fait dans les
 cinq jours, de la manière prévue à l'article 27.
-
-312.15
 3
-
-L. sentences municipales
 
 La sentence est également communiquée au représentant légal ou au détenteur de l'autorité domestique.
 
@@ -388,6 +397,9 @@ a) séance tenante
 La sentence est rendue et communiquée séance tenante, verbalement ou par écrit, au dénoncé présent.
 Art. 31
 
+312.15
+
+Contraventions
 2
 
 Elle est dans tous les cas rédigée, signée et notifiée, avec avis du droit de faire appel dans les dix jours, soit
@@ -404,10 +416,6 @@ Art. 33
 Défaut du dénoncé
 1
 Si le dénoncé ne se présente pas, ou ne se fait pas représenter régulièrement, l'autorité municipale statue par défaut.
-
-312.15
-
-Contraventions
 2
 
 Elle renvoie l'audience si elle constate que le dénoncé n'a pas été régulièrement cité ou si elle a connaissance d'un
@@ -481,6 +489,11 @@ Art. 39
 Effet de l'opposition
 1
 La sentence municipale qui fait l'objet d'une opposition régulière est caduque.
+
+312.15
+
+L. sentences municipales
+
 Art. 40
 Procédure ensuite d'opposition
 1
@@ -496,10 +509,7 @@ seconde opposition.
 Lorsque l'opposition est irrecevable, l'autorité municipale peut l'écarter par une sentence motivée, sans citer le dénoncé à
 une séance.
 
-312.15
 Chapitre V
-
-L. sentences municipales
 
 De l'appel
 
@@ -582,11 +592,14 @@ b) règles de forme 4
 Art. 48
 1
 Les débats sont oraux et publics, sous réserve de huis clos ordonné conformément aux dispositions du code de procédure
-pénale a.
+pénale A.
 2
 
 D'office ou sur requête, le président peut décider qu'ils se tiendront sur les lieux de l'infraction.
 
+312.15
+
+Contraventions
 3
 
 Il est tenu un procès-verbal sommaire qui indique en tout cas:
@@ -604,14 +617,10 @@ c) défaut de l'appelant 4
 Art. 49
 1
 L'instance est périmée si l'appelant, régulièrement cité, ne se présente pas à l'audience.
-
-312.15
-
-Contraventions
 2
 
-Le président constate le défaut conformément à l'article 401 du code de proc¿dure pénale a, déclare la sentence municipale
-exécutoire et met les frais à la charge du défaillant.
+Le président constate le défaut conformément à l'article 401 du code de procédure pénale A, déclare la sentence
+municipale exécutoire et met les frais à la charge du défaillant.
 3
 
 Si l'appelant établit qu'il a été empêché par force majeure de se présenter à l'audience, il peut requérir le relief. Les articles
@@ -695,6 +704,11 @@ Poursuites 4, 6
 1
 A défaut de paiement dans le délai prescrit à l'article précédent, le boursier intente contre lui une poursuite pour dettes
 pour autant qu'un résultat puisse en être attendu.
+
+312.15
+
+L. sentences municipales
+
 Art. 59
 Exécution de la peine privative de liberté de substitution 1, 4, 6
 1
@@ -710,11 +724,6 @@ Personnes morales ou mineurs de moins de 18 ans 4, 6
 1
 Si la condamnation est prononcée contre une personne morale ou contre un mineur, l'autorité municipale ne prononce pas
 de peine privative de liberté de substitution.
-
-312.15
-
-L. sentences municipales
-
 2
 
 Contre une personne morale, seule la poursuite peut être ordonnée. Contre un mineur, seuls le travail d'intérêt général et la
@@ -744,14 +753,14 @@ Art. 65
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Entrée en vigueur: 01.04.1970.
+Entrée en vigueur : 01.04.1970.
 
 Tableau des modifications ( LSM )
 
 312.15
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur les sentences municipales (LSM)
 du 17.11.1969
@@ -811,9 +820,9 @@ modif. en
 
 (RA/FAO 1983 334)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 03.02.1984
 
@@ -846,7 +855,7 @@ modif. en
 
 (RA/FAO 1987 473)
 
-historique article
+historique
 
 ev le 01.05.1988
 
@@ -879,8 +888,8 @@ modif. en
 
 (RA/FAO 1989 84)
 
-historique article
-historique article
+historique
+historique
 
 ev le 02.05.1989
 
@@ -915,8 +924,6 @@ Art.
 53
 54
 55
-56
-57
 
 En vigueur le
 
@@ -938,31 +945,29 @@ Modification
 Modification
 Modification
 Abrogation
-Abrogation
-Modification
 
 Alinéa(s)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
+Abrogation
+Modification
 Modification
 Modification
 Modification
@@ -970,6 +975,8 @@ Abrogation
 Abrogation
 Abrogation
 
+56
+57
 58
 59
 60
@@ -977,24 +984,12 @@ Abrogation
 62
 64
 
-312.15-05
-
 (RA/FAO 1999 104)
+
+312.15-05
 
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.10.1999
-
-(RA/FAO 1999 104)
-
-bloc le 09.03.1999
 EMPL :
 03.03.1999 am 6176
 
@@ -1014,16 +1009,31 @@ Etat
 Modification
 Modification
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.10.1999
+
+(RA/FAO 1999 104)
+
+bloc le 09.03.1999
+
 Alinéa(s)
 
 312.15-06
 
-(RA/FAO 25.07.2006)
-
 modif. en
 
-historique article
-historique article
+(RA/FAO 25.07.2006)
+
+historique
+historique
 
 ev le 01.01.2007
 
@@ -1052,6 +1062,17 @@ Alinéa(s)
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
 En vigueur le
 
+t,2-3
+1
+t,1
+2
+1
+2
+
+312.15-07
+
+modif. en
+
 Etat
 Modification
 Introduction
@@ -1064,29 +1085,18 @@ Abrogation
 Modification
 Introduction
 
-t,2-3
-1
-t,1
-2
-1
-2
-
-312.15-07
-
 (RA/FAO 17.11.2006)
 
-modif. en
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
@@ -1103,8 +1113,6 @@ Art.
 41
 42
 
-312.15-08
-
 Alinéa(s)
 1,2
 3
@@ -1115,6 +1123,13 @@ Alinéa(s)
 24.10.2006 pm 4527
 En vigueur le
 
+1
+1
+
+312.15-08
+
+modif. en
+
 Etat
 Modification
 Introduction
@@ -1123,54 +1138,52 @@ Modification
 Modification
 Modification
 
-1
-1
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 30.12.2008)
 
-modif. en
-bloc le 17.12.2008
+historique
+historique
+historique
+historique
+historique
+historique
 
+ev le 01.01.2009
+
+(RA/FAO 27.02.2009)
+
+bloc le 17.12.2008
 Actes liés
 Art.
+6d
 
 Alinéa(s)
 
 En vigueur le
 
 Etat
+Introduction
+
+historique
+
+312.15
 
 Tableau des commentaires (LSM)
 
-312.15
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur les sentences municipales (LSM)
 du 17.11.1969
-Art. 1
+Art. 1 lien vers article
+Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
 
-lien vers article
-
+Art. 2 lien vers article
 Comm. a :
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-Art. 2
-
-lien vers article
-
-Comm. a :
-
-Art. 6
-
-lien vers article
-
-Comm. a :
+Art. 6 lien vers article
+Comm. A : Loi du 25.11.1974 sur la circulation routière ( RSV 741.01)
 
 Art. 6a lien vers article
 Comm. A : Loi du 04.07.2006 sur l'exécution des condamnations pénales ( RSV 340.01)
@@ -1178,33 +1191,30 @@ Comm. A : Loi du 04.07.2006 sur l'exécution des condamnations pénales ( RSV 34
 Art. 6c lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
-Art. 7
+Art. 6d lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
-
-Comm. A :
-
-Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
+Art. 7 lien vers article
+Comm. A : Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
 
 Art. 10 lien vers article
-Comm. a :
+Comm. A : Voir loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
 Art. 15 lien vers article
-Comm. a :
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
 Art. 18 lien vers article
-Comm. a :
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
 Art. 19 lien vers article
-Comm. a :
+Comm. A : Règlement du 01.09.2004 ﬁxant le tarif des frais en matière de sentences municipales ( RSV
+312.15.1)
 
 Art. 48 lien vers article
-Comm. a :
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
 Art. 49 lien vers article
-Comm. a :
-
-en vigueur
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
 Art. 59 lien vers article
 Comm. A : Loi du 04.07.2006 sur l'exécution des condamnations pénales ( RSV 340.01)
