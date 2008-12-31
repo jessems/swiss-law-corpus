@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.11"
 title: "Steuergesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109967/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20589"
 format: "pdf"
 ---
@@ -669,7 +669,7 @@ remboursement des versements, primes et cotisations.
 2 Sont en particulier considérées comme revenus provenant d’institutions de prévoyance professionnelle
 
 les prestations des caisses de prévoyance, des assurances d’épargne et de groupe ainsi que des polices
-de libre-passage.
+de libre passage.
 3 Les revenus au sens des 1er et 2e alinéas qui ne sont pas versés à l’ayant droit initial mais à ses
 
 héritiers et héritières ou à des tierces personnes sont uniquement imposés au titre de revenu.
@@ -730,7 +730,7 @@ du régime matrimonial;
 b
 
 les versements provenant d'assurances de capitaux privées susceptibles de rachat, à l'exception
-des polices de libre-passage. L'article 24 est réservé pour les assurances de capitaux à prime
+des polices de libre passage. L'article 24 est réservé pour les assurances de capitaux à prime
 unique;
 
 c
@@ -738,7 +738,7 @@ c
 les prestations en capital versées par l'employeur ou une institution de prévoyance
 professionnelle lors d'un changement d'emploi, à condition que le ou la bénéficiaire les
 réinvestisse dans le délai d'un an dans une institution de prévoyance professionnelle ou les
-utilise pour acquérir une police de libre-passage;
+utilise pour acquérir une police de libre passage;
 
 d
 
@@ -3744,10 +3744,10 @@ effective.
 l'assujettissement. Si tel est le cas dans plusieurs communes, la commune compétente est celle où se
 trouve la majeure partie des éléments imposables.
 4 La situation prévalant à la fin de la période fiscale ou de l'assujettissement est déterminante.
-5 En cas de doute, l'Intendance cantonale des impôts détermine la commune compétente. La décision sur
+5 En cas de doute, l’Intendance cantonale des impôts détermine la commune compétente. [Teneur du 10.
 
-réclamation de l'Intendance cantonale des impôts peut faire l'objet d'un recours directement devant le
-Tribunal administratif.
+4. 2008]
+
 Art. 166
 Tâches de l'Intendance cantonale des impôts
 1 L'Intendance cantonale des impôts est compétente pour la taxation.
@@ -5753,9 +5753,8 @@ personne contribuable.
 Art. 284
 Cessions à titre d'avancement d'hoirie antérieures à 1975
 Pour les cessions à titre d'avancement d'hoirie au sens de l'article 80, lettre f de la loi du 29 octobre 1944
-sur les impôts directs de l'Etat et des communes qui ont été inscrites au registre foncier avant le 1er
-janvier 1975, la déduction pour durée de possession se calcule, en cas de revente, selon l'article 144, 2e
-alinéa.
+sur les impôts directs de l'Etat et des communes qui ont été inscrites au registre foncier avant le 1er janvier
+1975, la déduction pour durée de possession se calcule, en cas de revente, selon l'article 144, 2 e alinéa.
 Art. 285
 Prestations périodiques antérieures à 1975
 1 Le produit constitué de prestations périodiques (rente, droit d'habitation et autres prestations
@@ -5800,6 +5799,7 @@ avant l'entrée en vigueur de la présente loi.
 2 Les dispositions de droit pénal fiscal s'appliquent dès l'entrée en vigueur de la présente loi, même si
 
 l'infraction a été consommée avant cette date.
+
 Art. 288
 Assurances à prime unique
 1 Les rendements des assurances de capitaux acquittées au moyen d'une prime unique selon l'article 24,
@@ -5830,7 +5830,8 @@ Modification d'actes législatifs
 (LSH); RSB 812.11 et ROB 05–141]:
 3. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1]:
 4. Loi du 16 mars 1994 sur les impôts paroissiaux (LIP) [RSB 415.0]:
-5. Loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (LAE) [RSB 832.71]:
+5. Loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (LAE) [Abrogée par
+L cantonale du 11. 6. 2008 sur les allocations familiales (LCAFam); RSB 832.71]:
 Art. 291
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -5846,8 +5847,8 @@ Art. 292
 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 2001.
 Art. 293
-
 Vote populaire obligatoire
+
 La présente loi est soumise au vote populaire obligatoire.
 Berne, 22 novembre 1999
 Au nom du Grand Conseil,
@@ -5983,7 +5984,9 @@ son entreprise.
 Art. 40
 1 Les personnes physiques taxées à titre indépendant peuvent déduire 4900 francs de leur revenu net.
 Les époux vivant en ménage commun peuvent déduire 4900 francs chacun.
+
 2 Les personnes veuves, divorcées ou célibataires, ainsi que les conjoints ayant chacun un domicile
+
 indépendant ou taxés séparément peuvent déduire 2200 francs supplémentaires, pour autant qu’ils
 tiennent un ménage indépendant seuls, avec leurs enfants ou avec des personnes nécessiteuses.
 3 Pour les enfants, la personne contribuable peut déduire:
@@ -6090,7 +6093,6 @@ Revenu imposable en francs
 145 800 suivants
 
 6,50 pour le surplus
-
 2 Pour les autres contribuables, l’impôt sur le revenu s’élève à:
 
 Impôt simple en pour cent
@@ -6282,3 +6284,6 @@ de 50 100 à 200 000
 au-delà
 
 3,2
+
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
