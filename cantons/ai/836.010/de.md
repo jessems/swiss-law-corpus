@@ -1,257 +1,99 @@
 ---
 jurisdiction: "AI"
 number: "836.010"
-title: "Verordnung über die Kinderzulagen"
+title: "Verordnung über die Familienzulagen"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187819/de"
+version: "2009-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/836.010/versions/1343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/764"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+836.010
 
-952
+Verordnung über die Familienzulagen
 
-Verordnung
-über die Kinderzulagen (KZV)
-vom 9. Juni 19801
+(FZV)
+
+vom 20.10.2008 (Stand 01.01.2009)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 14 des Gesetzes über die Kinderzulagen vom 29. April 1962 (KZG),2
+
+gestützt auf Art. 5 Abs. 2 und Art. 8 des Gesetzes vom 27. April 2008 über die Familienzulagen (FZG) und Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-l. Kinderzulagen
-Art. 13
-1
-
-Als hauptberuflich unselbständig gilt ein Arbeitnehmer, der im Verlaufe eines Jahres
-vorwiegend als nichtlandwirtschaftlicher Arbeitnehmer tätig ist.
-
-Hauptberuf
-
-2
-
-Ist ein Gesuchsteller gleichzeitig Unselbständigerwerbender und Selbständigerwerbender, so gilt jene Tätigkeit als Hauptberuf, welche das grössere Einkommen abwirft.
-3
-
-Bei der Festsetzung des Hauptberufes wird ausschliesslich auf das Arbeitseinkommen abgestellt. Eine hauptberufliche Tätigkeit wird jedoch in der Regel nur angenommen, wenn der Arbeitnehmer oder Selbständigerwerbende mindestens ein
-Arbeitseinkommen von Fr. 12000.— im Jahre erzielt.
-Art. 24
-1
-
-Bei jeder wesentlichen Änderung des Einkommens ist entsprechend den neuen
-Verhältnissen eine Neuveranlagung vorzunehmen.
-2
-
-Für die Zeit, da für das gleiche Kind aufgrund eines Gesetzes eines andern Kantons
-oder des Bundes ein Anspruch auf Kinderzulagen geltend gemacht werden kann,
-besteht kein Anspruch gemäss dieser Verordnung.
-3
 
-AHV- und IV-Rentner haben Anspruch auf die vollen Kinderzulagen, sofern ihr Arbeitseinkommen mindestens Fr. 6000.— im Jahr beträgt. In Härtefällen können die
-Zulagen auch ausgerichtet werden, wenn das Arbeitseinkommen weniger als Fr.
-6000.—, aber mindestens Fr. 2400.— im Jahr beträgt. Ein Härtefall liegt vor, wenn
-1 Mit Revisionen vom 19. November 1985, 28. November 1989, 22. November 1993 und 31. Oktober
-2005.
-2 Titel und Abkürzung ergänzt und Ingress abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert durch GrRB vom 28. November 1989 (Abs. 3; Inkraftsetzung: 1. Januar 1990).
-4 Neu gefasst durch GrRB vom 19. November 1985. Ergänzt (Abs. 6) durch GrRB vom 22. November
-1993 (Inkrafttreten: 1. Januar 1994). Abgeändert (Abs. 3 und 4) durch GrRB vom 31. Oktober 2005.
-
-Änderung
-der
-Anspruchsberechtigung
+# I. Allgemeine Bestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+###### Art. 1 Aufsicht
 
-952
+<sup>1</sup> Die Standeskommission übt die Aufsicht über die Familienausgleichskassen aus.
 
-2
+<sup>2</sup> Sie nimmt die Registrierungen von Durchführungsstellen nach Art. 14 lit. c des Bundesgesetzes über die Familienzulagen (FamZG) vom 24. März 2006 entgegen.
 
-das Einkommen des Rentners (Arbeits-, Renten- und Kapitaleinkommen) unter angemessener Berücksichtigung des Vermögens für den Unterhalt der Familie nicht
-ausreicht.
-4
+<sup>3</sup> Sie überwacht die gesamte Geschäftsführung der kantonalen Familienausgleichskasse und erlässt das Geschäftsreglement.
 
-Arbeitnehmer, die bei einem beitragspflichtigen Arbeitgeber in Arbeit gestanden
-sind, aber zufolge Krankheit, Unfall oder Arbeitslosigkeit keine Erwerbstätigkeit ausüben (Art. 3 lit. b KZG), haben für die Zeit, während welcher sie eine Kinderzulage
-von der Unfall- oder Arbeitslosenversicherung beziehen, Anspruch auf eine Teilzulage in der Höhe der Differenz zwischen der kantonalen Kinderzulage pro Monat und
-der Kinderzulage gemäss dem Bundesgesetz über die Unfallversicherung bzw. dem
-Arbeitslosenversicherungsgesetz.
-5
+<sup>4</sup> Sie erstattet dem Grossen Rat jährlich Bericht.
 
-lst ein Arbeitnehmer beim gleichen Arbeitgeber während eines ganzen Monats beschäftigt und hat er mindestens 120 Arbeitsstunden geleistet, so hat er Anspruch auf
-die volle Zulage. Beträgt die monatliche Arbeitszeit weniger als 120 Stunden, mindestens aber 40 Stunden, so wird eine im Verhältnis der Teilarbeitszeit zur Normalarbeitszeit herabgesetzte Zulage vergütet. Für im Taglohn beschäftigte Arbeitnehmer
-beträgt diese je Arbeitstag den fünfundzwanzigsten Teil einer Monatszulage und für
-Arbeitnehmer mit Stundenlohn je Arbeitsstunde den achten Teil einer Tageszulage.
-6
+###### Art. 2 Kassenrevision und Arbeitgeberkontrolle
 
-Den nicht vollbeschäftigten Arbeitnehmerinnen und Arbeitnehmern, unter deren Obhut ein zulagenberechtigtes Kind steht und die dieses alleine erziehen, wird die volle
-Zulage ausgerichtet, wenn sie einer regelmässigen Erwerbstätigkeit nachgehen, die
-mindestens 50% der betriebsüblichen Arbeitzeit entspricht, oder bei verschiedenen,
-dem Gesetz unterstellten Arbeitgebern stundenweise, pro Monat insgesamt aber
-mindestens 80 Stunden, tätig sind.
-Art. 3
-Nachforderung
+<sup>1</sup> Die Familienausgleichskassen sind jährlich zu revidieren.
 
-Wer eine ihm zustehende Kinderzulage nicht bezogen oder eine niedrigere Zulage
-erhalten hat, als er zu beziehen berechtigt war, kann den ihm zustehenden Betrag
-nachfordern. Die Nachforderung nicht bezogener Kinderzulagen ist auf die letzten
-sechs Monate vor der Geltendmachung des Anspruches beschränkt.
-Art. 4
+<sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu überprüfen.
 
-Rückerstattung
+<sup>3</sup> Die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 über die Kassenrevisionen und die Arbeitgeberkontrollen sind anwendbar.
 
-Wer Kinderzulagen bezogen hat, auf die ihm ein Anspruch überhaupt nicht oder nur
-in geringerem Masse zustand, hat den zu Unrecht bezogenen Betrag zurückzuerstatten.
-Art. 5
+###### Art. 3 Auskünfte
 
-Kinderzulagen an
-Arbeitgeber
+<sup>1</sup> Die Verwaltungs- und Rechtspflegebehörden des Kantons und die Bezirke sind verpflichtet, den Organen der Familienausgleichskassen die zur Durchführung des Gesetzes über die Familienzulagen erforderlichen Auskünfte kostenlos zu erteilen.
 
-Arbeitgeber, die die Kinderzulagen für sich beanspruchen wollen, haben der Familienausgleichskasse ein schriftliches Gesuch einzureichen und den Nachweis zu
-erbringen, dass die Voraussetzungen gemäss Art. 7 Abs. 2 KZG erfüllt sind.
+###### Art. 4 Auskunfts- und Meldepflicht
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+<sup>1</sup> Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der Zulagenordnung für Arbeitnehmende unterstellt ist, muss
 
-952
+- a) den Durchführungsstellen über die massgebenden Verhältnisse wahrheitsgetreu und vollständig Auskunft erteilen;
+- b) den Durchführungsstellen Tatsachen, die den Anspruch auf Zulagen oder deren Berechtigung verändern, melden.
 
-II. Beitragspflicht
-Art. 6
-Als beitragspflichtige Löhne gelten Bar- und Naturallöhne, soweit diese der Beitragspflicht gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung
-unterstehen.
+# II. Kantonale Familienausgleichskasse
 
-Beitragspflichtige
-Löhne
+###### Art. 5 Kassenvorsteher
 
-Art. 7
-Als Betriebsstätte im Sinne von Art. 8 Abs. 2 KZG gilt eine Geschäfts- oder sonstige
-Einrichtung, in der dauernd oder nur vorübergehend eine gewerbliche, industrielle,
-kaufmännische oder anderweitige Tätigkeit ausgeübt wird.
+<sup>1</sup> Der Kassenvorsteher ist das geschäftsführende Organ der kantonalen Familienausgleichskasse. Er ist für die Geschäftsführung gegenüber der Standeskommission verantwortlich.
 
-Betriebsstätte
+###### Art. 6 Kasse
 
-Art. 8
-In gemischten Betrieben beschränkt sich die Beitragsbefreiung gemäss Art. 8 Abs. 4
-lit. b KZG auf Löhne, für die bereits gemäss Bundesgesetz über die Familienzulagen
-für landwirtschaftliche Arbeitnehmer und Bergbauern abgerechnet werden muss.
+<sup>1</sup> Für die Verwaltung der kantonalen Familienausgleichskasse wird eine eigenständige Rechnung geführt. Die Jahresrechnung ist zusammen mit dem Jahresbericht der Standeskommission zuhanden des Grossen Rates vorzulegen.
 
-Gemischte
-triebe
+###### Art. 7 Anmeldung
 
-III. Organisation
-Art. 91
-1
+<sup>1</sup> Der Anspruch auf Kinderzulagen ist bei der kantonalen Familienausgleichskasse mit dem vorgeschriebenen Formular (Meldeschein) geltend zu machen.
 
-Der Grosse Rat übt die Oberaufsicht über die kantonale Familienausgleichskasse
-(nachfolgend Familienausgleichskasse genannt) aus.
+###### Art. 8 Verwaltungskosten
 
-Aufsicht
+<sup>1</sup> Die kantonale Familienausgleichskasse hat der kantonalen AHV-Ausgleichskasse die aus dem Vollzug der Familienzulagengesetzgebung entstehenden Verwaltungskosten zu vergüten.
 
-2
+<sup>2</sup> Die Verwaltungskosten der kantonalen Familienausgleichskasse werden gestützt auf Art. 7 FZG gemäss dem jeweiligen Anteil der ausgerichteten Familienzulagen am gesamten Familienzulagenvolumen aufgeteilt auf die Arbeitgeber einerseits sowie den Kanton für die Nichterwerbstätigen andererseits.
 
-Die Aufsicht wird der Standeskommission übertragen. Sie überwacht die gesamte
-Geschäftsführung der Familienausgleichskasse und erlässt das Geschäftsreglement.
-Art. 10
-Die Organe der Familienausgleichskasse sind:
-1. die Aufsichtskommission,
-2. der Kassenvorsteher,
-3. die Kontrollstelle.
+###### Art. 9 Kantonsbeitrag
 
-Organe
+<sup>1</sup> Der Kantonsbeitrag wird jährlich aufgrund der Vorjahreszahlen ausgerichtet.
 
-Art. 112
-Als Aufsichtskommission amtet diejenige der kantonalen AHV-Ausgleichskasse.
-Diese erstattet den Jahresbericht an die Standeskommission zu Handen des Grossen Rates.
+# III. Schlussbestimmung
 
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
+###### Art. 10 Inkrafttreten
 
-Aufsichtskommission
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 2009 in Kraft.
 
-Be-
+cGS -
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+# Änderungstabelle – Nach Beschluss
 
-952
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 20.10.2008 | 01.01.2009 | Erlass | Erstfassung | - |
 
-4
+# Änderungstabelle – Nach Artikel
 
-Art. 12
-Kassenvorsteher
-
-Der Kassenvorsteher ist das geschäftsführende Organ der Familienausgleichskasse und ist für die Geschäftsführung der Aufsichtskommission verantwortlich.
-Art. 13
-
-Kasse
-
-Die Kasse verwaltet sich selbst, sie unterhält eine eigene Rechnungsführung. Die
-Jahresrechnung ist zusammen mit dem Jahresbericht der Standeskommission zu
-Handen des Grossen Rates vorzulegen.
-Art. 141
-
-Verwaltungskosten
-
-Die Familienausgleichskasse vergütet der Ausgleichskasse die aus der Durchführung des Gesetzes über die Kinderzulagen und dieser Verordnung entstehenden
-Verwaltungskosten.
-Art. 152
-
-Kassenrevision
-
-Die Kassenrevision durch die externe Kontrollstelle der Ausgleichskasse sowie allfällige Arbeitgeberkontrollen haben sich auch auf die Kinderzulagen und die Arbeitgeberbeiträge gemäss Art. 8 KZG zu erstrecken.
-IV. Verschiedene Bestimmungen
-Art. 163
-
-Anmeldung
-
-1
-
-Der Anspruch auf Kinderzulagen ist bei der Familienausgleichskasse mit dem vorgeschriebenen Formular (Meldeschein) geltend zu machen.
-2
-
-Den Kassenorganen ist zudem für die Feststellung der Anspruchsberechtigung und
-die Bemessung der Kinderzulagen massgebenden Verhältnisse wahrheitsgetreu
-Auskunft zu geben.
-Art. 174
-Art. 185
-Auskünfte
-
-Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Bezirke sind verpflichtet, den Organen der Familienausgleichskasse die zur Durchführung des Gesetzes über die Kinderzulagen erforderlichen Auskünfte kostenlos zu erteilen.
-
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
-3 Abgeändert (Abs.1)durch GrRB vom 31. Oktober 2005.
-4 Aufgehoben durch GrRB vom 31. Oktober 2005.
-5 Abgeändert durch GrRB vom 31. Oktober 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
-
-952
-
-Art. 19
-Die Verfügungen und Weisungen der ausführenden Organe sind mit der Zustellung
-an die Betreffenden oder mit der Publikation im amtlichen Publikationsorgan verbindlich.
-
-Amtliche Publikation
-
-Art. 201
-Soweit die kantonalen Erlasse über die Familienausgleichskasse keine Vorschriften
-enthalten, kommt die Gesetzgebung über die Alters- und Hinterlassenenversicherung inklusive der Verfahrensbestimmungen im Bundesgesetz über den Allgemeinen
-Teil des Sozialversicherungsrechts (ATSG) sinngemäss zur Anwendung.
-
-Andere
-schriften
-
-V. Schlussbestimmungen
-Art. 212
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Juli 1980 in
-Kraft.
-
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
-2 Abgeändert durch GrRB vom 31. Oktober 2005.
-
-Inkrafttreten
-
-Vor-
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 20.10.2008 | 01.01.2009 | Erstfassung | - |
