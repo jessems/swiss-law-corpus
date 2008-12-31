@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "824.761"
 title: "Lärmschutz-Verordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104263/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20026"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ l'article 144, 1er alinéa de la loi du 9 juin 1985 sur les constructions [RSB 7
 
 –
 
-l'article 86, 2e alinéa de la loi du 2 février 1964 sur la construction et l'entretien des routes [RSB
-732.11],
+l'article 86, 2e alinéa de la loi du 2 février 1964 sur la construction et l'entretien des routes
+[Abrogée par L du 4. 6. 2008 sur les routes (LR); RSB 732.11] ,
 
 –
 
@@ -76,8 +76,8 @@ pour le bruit des installations industrielles et artisanales: l'Office de l'éco
 
 d
 
-pour le bruit des installations de tir et des installations de la défense nationale: l'Office de
-l'aménagement du territoire;
+pour le bruit des installations de tir et des installations de la défense nationale: l'Office des
+affaires communales et de l’organisation du territoire [Teneur du 29. 10. 2008] ;
 
 e
 
@@ -126,8 +126,9 @@ Détermination cas par cas
 alinéa OPB, appartient
 a
 
-à l'Office de l'aménagement du territoire, en cas de construction, de modification importante ou
-d'assainissement d'installations fixes (art. 2, 1er al. OPB [RS 814.41]);
+à l'Office des affaires communales et de l’organisation du territoire [Teneur du 29. 10. 2008] , en
+cas de construction, de modification importante ou d'assainissement d'installations fixes (art. 2,
+1er al. OPB [RS 814.41]);
 
 b
 
@@ -139,8 +140,8 @@ Art. 8
 Consultation de l'OFEFP
 Pour les zones sises dans le voisinage d'installations existantes de la Confédération (art. 44, 4e al. OPB
 [RS 814.41]), l'Office fédéral de l'environnement, des forêts et du paysage (OFEFP) est entendu par
+l'Office des affaires communales et de l’organisation du territoire [Teneur du 29. 10. 2008] .
 
-l'Office de l'aménagement du territoire.
 3. Zones à bâtir et permis de construire
 Art. 9
 Exigences quant aux zones à bâtir
@@ -153,16 +154,16 @@ d'établissement des plans, conformément à la législation sur les constructio
 que les zones à bâtir qui ne satisfont pas aux exigences de la protection contre le bruit soient équipées
 dans les limites prévues par l'article 30 OPB [RS 814.41].
 Art. 10
-Octroi du permis de construire dans des secteurs exposés au bruit
 
+Octroi du permis de construire dans des secteurs exposés au bruit
 1 L'autorité d'octroi du permis de construire est compétente pour accorder des permis de construire dans
 
 des secteurs exposés au bruit (art. 22 LPE, art. 31, 1er al. OPB [RS 814.41]).
 2 En cas de dépassement des valeurs limites d'immission (art. 31, 2e al. OPB), l'octroi du permis de
 
-construire est soumis à l'assentiment de l'Office de l'aménagement du territoire. Ce dernier peut, dans des
-cas particuliers, poser des exigences en matière d'insonorisation des éléments extérieurs (art. 32, 2e al.
-OPB [RS 814.41]).
+construire est soumis à l'assentiment de l'Office des affaires communales et de l’organisation du territoire
+[Teneur du 29. 10. 2008] . Ce dernier peut, dans des cas particuliers, poser des exigences en matière
+d'insonorisation des éléments extérieurs (art. 32, 2e al. OPB [RS 814.41]).
 Art. 11
 Isolation acoustique des bâtiments neufs
 L'autorité d'octroi du permis de construire est compétente pour l'exécution des prescriptions relatives à
@@ -237,7 +238,6 @@ particuliers.
 2 L'Office des ponts et chaussées exerce la surveillance sur l'établissement par les communes des
 
 programmes d'assainissement. Il peut ordonner à une commune d'établir un programme d'assainissement
-
 (art. 19 OPB [RS 814.41]).
 3 Les plans communaux d'assainissement des routes sont soumis à l'approbation de l'Office des ponts et
 
@@ -371,13 +371,14 @@ d'exempter des bâtiments exposés au bruit de la réalisation de mesures d'isol
 
 8. Installations de tir
 Art. 21
-L'Office de l'aménagement du territoire veille, d'entente avec la Direction cantonale des affaires militaires,
-à l'exécution des prescriptions relatives à la limitation des émissions (art. 4 et 7 à 12 OPB [RS 814.41]),
-aux assainissements (art. 13 à 18 et 20 OPB [RS 814.41]) et à la détermination des immissions de bruit
-des installations de tir (art. 36 et 40 OPB [RS 814.41]).
+L'Office des affaires communales et de l’organisation du territoire [Teneur du 29. 10. 2008] veille, d'entente
+avec la Direction cantonale des affaires militaires, à l'exécution des prescriptions relatives à la limitation
+des émissions (art. 4 et 7 à 12 OPB [RS 814.41]), aux assainissements (art. 13 à 18 et 20 OPB [RS
+814.41]) et à la détermination des immissions de bruit des installations de tir (art. 36 et 40 OPB [RS
+814.41]).
 9. Installations de la défense nationale
 Art. 22
-L'Office de l'aménagement du territoire veille
+L'Office des affaires communales et de l’organisation du territoire [Teneur du 29. 10. 2008] veille
 a
 
 à l'exécution des prescriptions relatives à l'obligation de prendre des mesures d'isolation
@@ -394,6 +395,7 @@ acoustique en cas d'assainissement d'installations de la défense nationale (art
 10. Procédure
 Art. 23
 Application de procédures existantes
+
 1 Si les prescriptions relatives au bruit sont imposées dans le cadre d'une procédure existante, les règles
 
 de cette procédure sont applicables.
@@ -420,13 +422,13 @@ propriétaires des bâtiments exposés au bruit un délai d'exécution appropri�
 effectuer, par des tiers et aux frais de celui-ci, les mesures d'isolation acoustique.
 Art. 26
 Voies de droit
-1 Les décisions des autorités cantonales peuvent être attaquées conformément à la loi sur la procédure et
+1 Les décisions des autorités cantonales peuvent être attaquées conformément à la loi du 23 mai 1989
 
-la juridiction administratives [RSB 155.21].
-2 Les décisions des autorités communales peuvent faire l'objet d'un recours administratif auprès de la
+sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
+2 Les décisions des autorités communales peuvent faire l'objet d'un recours [Teneur du 29. 10. 2008]
 
-Direction cantonale compétente. Les compétences sont fixées par l'article 2, 1er alinéa; cette procédure
-est régie par la loi sur la procédure et la juridiction administratives [RSB 155.21]
+auprès de la Direction cantonale compétente. Les compétences sont fixées par l'article 2, 1er alinéa; cette
+procédure est régie par la loi sur la procédure et la juridiction administratives [RSB 155.21]
 11. Dispositions finales
 Art. 27 [Teneur du 22. 2. 1995]
 Emoluments
@@ -448,9 +450,12 @@ Modifications
 22.2.1995 O
 ROB 95–24 (art. 37); O fixant les émoluments de l'administration cantonale; en vigueur dès le 1. 5. 1995
 26.2.2003 O
+
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 26.10.2005 O
-
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
