@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "935.27"
 title: "LOI sur les entreprises de sécurité"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/181680/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/181685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32169"
 format: "pdf"
 ---
 
-Adopté le 22.09.1998, entrée en vigueur le 01.01.1999 - Etat au 01.01.2007 (en vigueur)
+Adopté le 22.09.1998, entrée en vigueur le 01.01.1999 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les entreprises de sécurité
@@ -242,21 +242,20 @@ Disposition pénale 2
 Les contraventions à la présente loi et à ses dispositions d'application sont punies de l'amende.
 2
 
-La loi sur les contraventions Aest applicable.
+La loi sur les contraventions A est applicable.
 
 3
 
 La complicité et la négligence sont punissables.
 
 Art. 24
-Recours 1
+Recours 1, 3
 1
-Les décisions prises en application de la présente législation peuvent faire l'objet d'un recours conformément à la loi sur la
-juridiction et la procédure administratives A.
+La loi sur la procédure administrative Aest applicable aux recours contre les décisions rendues en application de la
+présente loi.
 2
 
-Les autorités compétentes en vertu du chapitre IV de la présente loi ont qualité pour recourir au sens de l'article 37,
-alinéa 2, lettre a de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives.
+Le département et la police cantonale ont qualité pour recourir contre les décisions incidentes.
 
 Chapitre VI
 
@@ -279,14 +278,14 @@ Disposition finale
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.01.1999.
+Entrée en vigueur : 01.01.1999.
 
 Tableau des modifications ( LESéc )
 
 935.27
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur les entreprises de sécurité (LESéc)
 du 22.09.1998
@@ -363,15 +362,16 @@ modif. en
 
 (RA/FAO 25.07.2006)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
@@ -398,9 +398,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -410,65 +414,82 @@ Art.
 Alinéa(s)
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
 
 Tableau des commentaires (LESéc)
 
 935.27
-
-en vigueur
-
 lien vers acte en vigueur
 
 Loi sur les entreprises de sécurité (LESéc)
 du 22.09.1998
 Préambule
-Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
+Comm. A :
 
 Art. 1
 
 lien vers article
 
-Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
+Comm. A :
 
 Art. 3
 
-lien vers article
-
-Comm. A : Règlement du 07.07.2004 sur les entreprises de sécurité ( RSV 935.27.1)
-Comm. B : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
-
 Art. 16
 
-lien vers article
+Comm. A :
 
-Comm. A : Règlement du 07.07.2004 sur les entreprises de sécurité ( RSV 935.27.1)
+Règlement du 07.07.2004 sur les entreprises de sécurité (RSV 935.27.1)
 
-Art. 21
+Comm. B :
 
-lien vers article
-
-Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
-
-Art. 22
+Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
 
 lien vers article
 
-Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
-
-Art. 23
+Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A :
 
 Art. 24
 
+Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
+
 lien vers article
 
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A :
+
+Art. 23
+
+Règlement du 07.07.2004 sur les entreprises de sécurité (RSV 935.27.1)
+
+lien vers article
+
+Comm. A :
+
+Art. 22
+
+Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
+
+lien vers article
+
+Comm. A :
+
+Art. 21
+
+Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
+
+Loi du 19.05.2009 sur les contraventions (RSV 312.11)
+
+lien vers article
+
+Comm. A :
+
+Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+
+en vigueur
