@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56071/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/56073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des remorques et des bateaux
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -538,7 +538,7 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 produit de la
 taxe
 
-Art. 168) 1Les 3% du produit des taxes, y compris les droits supplémentaires
+Art. 168) 1Les 2% du produit des taxes, y compris les droits supplémentaires
 perçus en vertu de l'article précédent, sont versés dans un fonds spécial
 dénommé "fonds des routes communales", géré par l'Etat.
 2
@@ -611,8 +611,8 @@ A l'échéance de ce droit, les plaques de contrôle doivent être mises aux
 enchères ou vendues à un tarif défini par l’autorité.
 8)
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 20 février 2007 (RSN 561.1) avec
-effet au 1er septembre 2007
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 20 février 2007 (RSN 561.1) avec
+effet au 1er septembre 2007 et L du 2 décembre 2008 (FO 2008 N° 56)
 9)
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
 10)
