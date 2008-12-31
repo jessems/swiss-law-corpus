@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2007-09-13"
-source: "https://www.lexfind.ch/tolv/16051/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/16054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "pdf"
 ---
@@ -45,8 +45,10 @@ II. Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Persönliche Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Briefliche Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Elektronische Stimmabgabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Stimmabgabe durch Dritte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
+7
 7
 7
 7
@@ -107,7 +109,7 @@ Validierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 10
 
 1
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -314,7 +316,7 @@ Anwendbare Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 23
 
 3
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -418,7 +420,7 @@ Ingress in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratsc
 2)
 
 5
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -473,12 +475,12 @@ Wahlgesetz
 II. Stimmabgabe
 
 Grundsatz
-§ 6. Die Stimmabgabe erfolgt persönlich an der Urne oder brieflich.
+§ 6. Die Stimmabgabe erfolgt persönlich an der Urne, brieflich oder
+elektronisch.5a)
+2
 Es müssen die amtlichen Wahl- und Stimmzettel verwendet werden.
 3
 Das Stimmgeheimnis ist zu wahren.
-2
-
 Persönliche Stimmabgabe
 § 7. Für die persönliche Stimmabgabe bestehen Wahllokale mit versiegelbaren Urnen.
 2
@@ -489,20 +491,33 @@ Briefliche Stimmabgabe
 Büro für Wahlen und Abstimmungen bzw. bei der Gemeindekanzlei
 eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben
 in jedem Fall unberücksichtigt.
+Elektronische Stimmabgabe
+§ 8a.6a) Die Stimmabgabe kann auf elektronischem Weg ausgeübt
+werden, wenn die technischen und organisatorischen Voraussetzungen
+für eine ordnungsgemässe Durchführung erfüllt sind.
+2
+Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, zeitlich und sachlich eingrenzen.
+3
+Wird eine Stimme auf verschiedene Arten abgegeben, gilt die von
+der Wahlbehörde zuerst registrierte Stimmabgabe; andere bleiben unberücksichtigt. Vorbehalten bleiben die strafrechtlichen Bestimmungen über die Wahlfälschung.
 Stimmabgabe durch Dritte
 § 9. Stimmberechtigte, die durch eine körperliche Behinderung nicht
 in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen
 (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
 2
 Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
+5a)
 
+§ 6 Abs. 1 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit 1. 1. 2009;
+Ratschlag Nr. 07.1956.01, Kommissionsbericht 07.1976.02).
+§ 8 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
+6a)
+§ 8a eingefügt durch GRB vom 17. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
+Nr. 07.1956.01, Kommissionsbericht 07.1976.02).
 6)
 
-§ 8 in der Fassung des GRB vom 27. 6. 2007 (wirksam seit 13. 9. 2007); Ratschlag
-Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
-
 7
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -584,7 +599,7 @@ Leere Stimmen
 von mehreren Fragen nicht beantwortet ist.
 
 9
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -649,7 +664,7 @@ Für die Ermittlung des Ergebnisses einer bedingten Eventualabstimmung gilt § 2
 SG 131.100.
 
 11
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -741,7 +756,7 @@ und verpflichtet, alle erforderlichen Erklärungen verbindlich abzugeben.
 § 35: Siehe Fussnote 13.
 
 13
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -835,7 +850,7 @@ Die Listen derselben Partei oder Gruppierung tragen in allen Wahlkreisen identis
 Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
 
 15
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -919,7 +934,7 @@ Quotienten aufweist.
 Dieses Verfahren wird wiederholt, bis alle Mandate vergeben sind.
 
 17
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -1000,7 +1015,7 @@ Bei Vorliegen der entsprechenden Voraussetzungen kann § 32 Abs. 1
 und 2 zur Anwendung gelangen.
 
 19
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -1090,7 +1105,7 @@ Wahlhandlung
 Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
 
 21
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -1184,7 +1199,7 @@ SG 154.100.
 Ratschlag Nr. 06.1970.01, Kommissionsbericht Nr. 06.1970.02).
 
 23
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
@@ -1257,7 +1272,7 @@ ihre Wahl rechtskräftig für gültig erklärt worden ist.
 § 87: Siehe Fussnote 27.
 
 25
-1. 5. 2008 79
+1. 1. 2009 81
 
 132.100
 
