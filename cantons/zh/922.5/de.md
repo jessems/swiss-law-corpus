@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.5"
 title: "Wildschadenverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/922.5-054.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/922.5-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22501"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,7 +35,7 @@ Der Regierungsrat beschliesst:
 
 <sup>1</sup> Ist der Jungwald nicht mehr gefährdet oder mangels Unterhalt der Schutzeinrichtungen nicht mehr geschützt, müssen diese beseitigt werden. Die Jagdgesellschaft oder der Forstdienst können die Beseitigung verlangen.
 
-<sup>2</sup> An die Kosten der Beseitigung können Beiträge ausgerichtet werden, wenn die Schutzeinrichtungen ordnungsgemäss unterhalten und diese nicht länger als nötig stehen gelassen worden sind.
+<sup>2</sup> ...[^2]
 
 ###### § 3 Biotophege
 
@@ -45,15 +45,19 @@ An die Kosten für die Biotophege wie die Pflanzung von Verbiss- und Fegegehölz
 
 Der Beitragsanteil für Massnahmen, die im Januar, Februar oder März vor Beginn einer neuen Pachtperiode bewilligt werden, ist von der neuen Jagdgesellschaft zu tragen.
 
+###### § 4a[^3] Nichteinhalten des Abschussplanes
+
+Werden die vom Amt für Landschaft und Natur verfügten Rehwildabschüsse in einem Jagdjahr nicht erreicht, können Beiträge, die gestützt auf § 45<sup>bis</sup> des Jagdgesetzes[^4] ausgerichtet worden sind, ganz oder teilweise von der Jagdgesellschaft zurückgefordert werden.
+
 ###### § 5 Zuständigkeit
 
 <sup>1</sup> Streitigkeiten über die Erstellung und Beseitigung von Schutzeinrichtungen entscheidet der Gemeinderat.
 
-<sup>2</sup> Gegen diesen Entscheid kann Rekurs an die Baudirektion[^2] erhoben werden.
+<sup>2</sup> Gegen diesen Entscheid kann Rekurs an die Baudirektion[^5] erhoben werden.
 
 ## 2. Wildschadenverhütung in der offenen Flur
 
-###### § 6 Schutzmassnahmen
+###### § 6[^6] Schutzmassnahmen
 
 <sup>1</sup> Die Bewirtschafterin oder der Bewirtschafter erstellt im Einvernehmen mit der Jagdgesellschaft und der Fischerei- und Jagdverwaltung die notwendigen Wildschadenverhütungsmassnahmen.
 
@@ -63,11 +67,16 @@ Der Beitragsanteil für Massnahmen, die im Januar, Februar oder März vor Beginn
 - b. Gemüse ohne Konservengemüse, Kartoffeln und andere Kulturen mit hohem Deckungsbeitrag, wenn erste Wildschäden aufgetreten sind,
 - c. besonders wildschadengefährdete Wiesen, in welchen wiederholt Schäden durch Schwarzwild verursacht worden sind. An Stelle solcher Beiträge kann ein pauschaler Flächenbeitrag ausgerichtet werden. Bei Flächenbeiträgen entfällt der Anspruch auf die Vergütung von Schäden.
 - d. Reben an besonders wildschadengefährdeten Stellen,
-- e. Mais, Konservengemüse, Getreide und andere Kulturen mit tiefem Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse Schäden verhindert und diese nicht in andere Gebiete verlagert werden. Bei diesen Kulturen besteht keine Pflicht zur Verhütung von Wildschaden.
+- e. Mais, Konservengemüse, Getreide und andere Kulturen mit tiefem Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse Schäden verhindert und diese nicht in andere Gebiete verlagert werden.
 
-###### § 7 Wildaustritt
+<sup>3</sup> Zusätzlich zu den Beiträgen gemäss Abs. 2 können weitere Vergütungen ausbezahlt werden, insbesondere für
 
-Beiträge an Schutzmassnahmen, die länger als zwei Jahre bestehen bleiben, werden nur ausgerichtet, wenn vom Waldrand ein Abstand von mindestens fünf Metern eingehalten wird.
+- a. Nachsaaten und die Instandstellung von Feldkulturen,
+- b. das Ergreifen weiterer Kulturmassnahmen zur Vermeidung wildschadenbedingter Ertragsausfälle in Folgekulturen.
+
+###### § 7[^6] Wildaustritt
+
+Beiträge an Schutzmassnahmen werden nur ausgerichtet, wenn vom Waldrand ein Abstand von mindestens fünf Metern eingehalten wird.
 
 ###### § 8 Beseitigung der Anlagen
 
@@ -77,19 +86,17 @@ Die Jagdgesellschaft kann den Abbruch mangelhaft erstellter oder unterhaltener A
 
 Wird eine Schutzmassnahme vor Ablauf von acht Jahren seit der Erstellung für andere Zwecke verwendet, muss der Beitrag anteilmässig zurückerstattet werden.
 
-###### § 10 Zuständigkeit
+###### § 10
 
 Streitigkeiten über die Erstellung und Beseitigung von Schutzmassnahmen entscheidet das Amt für Landschaft und Natur.
 
 ## 3. Gemeinsame Bestimmungen
 
-###### § 11 Beitragsvoraussetzung, Verfahren
+###### § 11 Beitragsvoraussetzungen
 
-<sup>1</sup> Beiträge werden nur ausgerichtet für Massnahmen, die den Richtlinien der Baudirektion[^2] entsprechen.
+<sup>1</sup> Beiträge werden nur ausgerichtet für Massnahmen, die den Richtlinien der Baudirektion[^5] entsprechen.
 
-<sup>2</sup> Massnahmen, die vor der Beitragszusicherung ausgeführt werden, sind nicht beitragsberechtigt.
-
-<sup>3</sup> Beitragsgesuche sind auf dem Formular der Fischerei- und Jagdverwaltung einzureichen.
+<sup>2</sup> und[^5]. . .[^2]
 
 ###### § 12 Eigenleistung der Jagdgesellschaft, verfügbares Material
 
@@ -103,13 +110,17 @@ Die Jagdgesellschaft ist verpflichtet, an Besprechungen zur Planung von Schutzma
 
 # II. Ermittlung und Entschädigung von Wildschaden
 
-###### § 14 Meldung des Schadens
+###### § 14[^6] Meldung des Schadens
 
-Geschädigte haben einen Wildschaden sofort nach der Feststellung einem Mitglied der Jagdgesellschaft zu melden.
+<sup>1</sup> Geschädigte melden einen Wildschaden sofort nach der Feststellung der von der Jagdgesellschaft bezeichneten Stelle.
 
-###### § 15 Ermittlung des Schadens
+<sup>2</sup> Das für Wildschäden zuständige Mitglied der Jagdgesellschaft vereinbart mit der oder dem Geschädigten umgehend die zu ergreifenden Sofortmassnahmen, um weitere Schäden möglichst zu verhindern.
 
-Die Höhe des Wildschadens wird von den Geschädigten und der Jagdgesellschaft gemeinsam ermittelt.
+###### § 15[^6] Ermittlung des Schadens, Entschädigungsansätze
+
+<sup>1</sup> Die Baudirektion legt das Verfahren zur Ermittlung und die Ansätze zur Entschädigung von Wildschäden fest.
+
+<sup>2</sup> Sie bestimmt eine Fachperson, die mit den Parteien die Höhe des Wildschadens ermittelt. Im Übrigen richtet sich das Verfahren nach §§ 21 ff.
 
 ###### § 16 Schätzung des Schadens – a. An Waldbäumen
 
@@ -125,7 +136,7 @@ Die Höhe des Wildschadens wird von den Geschädigten und der Jagdgesellschaft g
 - b. der geschätzte Ertrag, der trotz Beschädigung noch zu erwarten ist,
 - c. der geschätzte Ertrag, der durch Wiederanbau im selben Jahr noch erzielt werden kann, abzüglich Wiederanbaukosten.
 
-<sup>2</sup> Lässt sich die Schadenhöhe nicht mit genügender Sicherheit feststellen, kann jede Partei verlangen, dass der Schaden zur Zeit der Reife auf Grund der dann gültigen Preise festgesetzt wird.
+<sup>2</sup> ...[^2]
 
 ###### § 18 c. An Obstbäumen und Reben
 
@@ -152,13 +163,13 @@ Die Jagdgesellschaft hat den Wildschaden zu ersetzen.
 - e. Nutztiere, die üblicherweise innerhalb eines raubwilddichten Zaunes oder Stalles gehalten werden, nicht so geschützt haben,
 - f. Weisungen des Schiedsrichters oder des Schiedsgerichtes nicht befolgt haben.
 
-<sup>3</sup> Der Schadenersatz entfällt in den Fällen gemäss § 45 Abs. 5 des Jagdgesetzes[^3] sowie bei Schäden an Ziergeflügel und Heimtieren.
+<sup>3</sup> Der Schadenersatz entfällt in den Fällen gemäss § 45 Abs. 5 des Jagdgesetzes[^4] sowie bei Schäden an Ziergeflügel und Heimtieren.
 
 # III. Schiedsverfahren
 
 ###### § 21 Schiedsverfahren
 
-<sup>1</sup> Kann nicht sofort eine Einigung über die Höhe des Wildschadens erzielt werden, kommt das Schiedsverfahren gemäss § 46 des Jagdgesetzes[^3] zur Anwendung.
+<sup>1</sup> Kann nicht sofort eine Einigung über die Höhe des Wildschadens erzielt werden, kommt das Schiedsverfahren gemäss § 46 des Jagdgesetzes[^4] zur Anwendung.
 
 <sup>2</sup> Den Vorsitz des Schiedsgerichts führt der vom Gemeinderat gewählte Schiedsrichter.
 
@@ -198,7 +209,7 @@ Soweit das Gesetz nichts anderes bestimmt, gilt diese Verordnung sinngemäss auc
 
 ###### § 29 Ausführungsbestimmungen
 
-Die Baudirektion[^2] erlässt Richtlinien, insbesondere
+Die Baudirektion[^5] erlässt Richtlinien, insbesondere
 
 - a. über die Anforderungen an die beitragsberechtigten Schutzmassnahmen,
 - b. über die anrechenbaren Kosten für Schutzmassnahmen,
@@ -213,5 +224,8 @@ Die Verordnung über die Festsetzung der Wildschadenvergütung vom 27. August 19
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 [^1]: OS 55, 534.
-[^2]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^3]: LS 922.1.
+[^2]: Aufgehoben durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
+[^3]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
+[^4]: LS 922.1.
+[^5]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^6]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In Kraft seit 1. Januar 2009.
