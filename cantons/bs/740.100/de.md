@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "740.100"
 title: "Gesetz über Enteignung und Impropriation"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/15280/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/15281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3607"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ I. Legitimation, Verleihung an Dritte
 2
 Der Kanton kann das Enteignungsrecht durch Gesetz oder Grossratsbeschluss an Dritte erteilen.
 II. Zulässigkeit und Umfang der Enteignung
-§ 3.1a) Die Enteignung ist zulässig für Werke, die im öffentlichen Interesse liegen, sowie für die Inanspruchnahme von Land während der
+§ 3.2) Die Enteignung ist zulässig für Werke, die im öffentlichen Interesse liegen, sowie für die Inanspruchnahme von Land während der
 Bauarbeiten.
 2
 Die Enteignung ist auch zulässig für die künftige Erweiterung eines
@@ -52,14 +52,14 @@ das öffentliche Interesse gerechtfertigt wird. Wird Eigentum entzogen,
 können die Enteigneten bis zum Abschluss des Verfahrens verlangen,
 dass ihnen die zur Erreichung des Zwecks entbehrlichen Rechte zurückübertragen werden. Vorbehalten bleibt die Ausdehnung der Enteignung.
 1)
-1a)
+2)
 
 In Wirksamkeit erklärt mit RRB vom 2. 4. 1975.
 § 3 in der Fassung von § 193 des Bau- und Planungsgesetzes vom 17. 11. 1999
 (wirksam seit 1. 1. 2001, SG 730.100).
 
 1
-1. 1. 2001 57
+1. 1. 2009 81
 
 740.100
 
@@ -85,7 +85,7 @@ auch ohne die Hauptsache nützlich sind.
 Der Enteignete hat das gleiche Recht, wenn Bestandteile und Zugehör ohne unverhältnismässige Kosten abtrennbar und für das Werk des
 Enteigners entbehrlich sind.
 VI. Ausdehnung der Enteignung
-§ 7.2) Verliert ein Grundstück oder das Recht an einem solchen durch
+§ 7.3) Verliert ein Grundstück oder das Recht an einem solchen durch
 Teilenteignung, durch vorübergehende Enteignung, durch das Errichten einer Dienstbarkeit oder durch materielle Enteignung seinen
 hauptsächlichen Wert oder wird es dadurch in seiner bisherigen Verwendung wesentlich benachteiligt, so kann der Enteignete die Enteignung des ganzen Grundstücks verlangen.
 2
@@ -99,7 +99,7 @@ den der Totalenteignung fest.
 Die Parteien können innert 30 Tagen nach Rechtskraft des Entschädigungsurteils auf die Ausdehnung verzichten. Sie erklären dies gegenüber den beteiligten Gegenparteien sowie gegenüber der Behörde, die
 als letzte entschieden hat.
 
-2)
+3)
 
 2
 
@@ -127,7 +127,7 @@ VIII. Materielle Enteignung
 § 9. Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist volle Entschädigung zu leisten.
 2
 Soweit keine spezielle gesetzliche Regelung besteht, ist der Entschädigungsanspruch des Grundeigentümers durch Klage bei der Expropriationskommission geltend zu machen und verjährt in zehn Jahren
-seit Erlass der Eigentumsbeschränkung.3)
+seit Erlass der Eigentumsbeschränkung.4)
 
 dritter abschnitt: die entschädigung
 I. Grundsatz
@@ -146,13 +146,13 @@ b) bei Teilenteignung: die Differenz der Verkehrswerte des Besitzstandes vor und
 c) die weiteren Nachteile, die sich als Folge der Enteignung voraussehen lassen.
 2
 Für selbstverschuldete Nachteile gibt es keinen Ersatz.
-3)
+4)
 
 § 9 Abs. 2 in der Fassung des G vom 16. 6. 1977 (anstelle der früheren Abs. 2
 und 3).
 
 3
-1. 1. 2001 57
+1. 1. 2009 81
 
 740.100
 
@@ -176,8 +176,7 @@ zu berücksichtigen, bei fehlender Vormerkung der Miet- und Pachtrechte jedoch n
 V. Entschädigung von beschränkt dinglich und von persönlich
 Berechtigten
 1. Dienstbarkeiten und persönliche Rechte
-§ 16. Dienstbarkeitsberechtigte, Mieter und Pächter sind für den
-Verlust oder die vorzeitige Aufhebung ihrer Rechte voll zu entschädigen.
+§ 16. Dienstbarkeitsberechtigte, Mieter und Pächter sind für den Verlust oder die vorzeitige Aufhebung ihrer Rechte voll zu entschädigen.
 2
 Andere persönlich Berechtigte werden entschädigt, wenn ihre
 Rechte im Grundbuch vorgemerkt sind. Was ihnen zufällt, wird von der
@@ -213,79 +212,88 @@ absehbarer Zeit nicht gefährdet gewesen wären.
 
 vierter abschnitt: das planauflageverfahren
 I. Vorbereitende Handlungen
-§ 19. Der Zutritt zu fremdem Besitz für Vermessungen, Aussteckungen, Bohrungen und dergleichen bedarf der Ermächtigung durch das
-Baudepartement, wenn der Eigentümer nicht zustimmt. Der Zutritt
-kann schon vor Beginn des Enteignungsverfahrens gewährt werden.
+§ 19.5) Der Zutritt zu fremdem Besitz für Vermessungen, Aussteckungen, Bohrungen und dergleichen bedarf der Ermächtigung durch das
+zuständige Departement, wenn der Eigentümer nicht zustimmt. Der
+Zutritt kann schon vor Beginn des Enteignungsverfahrens gewährt
+werden.
 2
-Das Baudepartement benachrichtigt den Eigentümer rechtzeitig. Es
-teilt ihm zugleich mit, dass seine Schadenersatzansprüche verjähren,
-wenn er sie nicht innert eines Jahres, seitdem er den Schaden kennt,
-spätestens jedoch fünf Jahre nach der Schädigung beim Baudepartement geltend macht.
+Das zuständige Departement benachrichtigt den Eigentümer rechtzeitig. Es teilt ihm zugleich mit, dass seine Schadenersatzansprüche verjähren, wenn er sie nicht innert eines Jahres, seitdem er den Schaden
+kennt, spätestens jedoch fünf Jahre nach der Schädigung beim zuständigen Departement geltend macht.
 3
 Über streitige Schadenersatzansprüche urteilt der Präsident der Expropriationskommission. Sein Entscheid ist beim Verwaltungsgericht
 anfechtbar.
 II. Einleitung des Verfahrens
 1. Begehren um Erlass des Enteignungsbeschlusses
-§ 20. Das Begehren um Erlass des Enteignungsbeschlusses ist vom
-Enteigner beim Baudepartement zuhanden des Regierungsrates einzureichen.
+§ 20.6) Das Begehren um Erlass des Enteignungsbeschlusses ist vom
+Enteigner beim zuständigen Departement zuhanden des Regierungsrates einzureichen.
 2
-Vertritt das Baudepartement den Enteigner, so stellt es selber das
-Begehren beim Regierungsrat.
+Vertritt das zuständige Departement den Enteigner, so stellt es selber
+das Begehren beim Regierungsrat.
 3
 Dem Begehren sind beizulegen:
 a) der Enteignungsplan;
 b) die Enteignungstabelle;
-c) ein Auszug aus dem Enteignungsplan und der Enteignungstabelle
-für jeden bekannten Abtretungspflichtigen (Eigentümer, Mieter,
-Pächter, Dienstbarkeitsberechtigte, vorgemerkte persönlich Berechtigte);
-d) ein Plan, aus dem die Auswirkungen des Vorhabens auf die beanspruchten und auf die umliegenden Grundstücke ersichtlich sind.
+
+5)
+
+§§ 19 Abs. 1 und 2, 20 Abs. 1 und 2, 21 Abs. 2, 22 Abs. 1 und 3 sowie 23 Abs. 1
+und 2 in der Fassung von Abschn. II. 21. des GRB vom 10. 12. 2008 (wirksam
+seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+6)
+§ 20 Abs. 1 und 2: Siehe Fussnote 5.
 
 5
-1. 1. 2001 57
+1. 1. 2009 81
 
 740.100
 
 Enteignung
 
+c) ein Auszug aus dem Enteignungsplan und der Enteignungstabelle
+für jeden bekannten Abtretungspflichtigen (Eigentümer, Mieter,
+Pächter, Dienstbarkeitsberechtigte, vorgemerkte persönlich Berechtigte);
+d) ein Plan, aus dem die Auswirkungen des Vorhabens auf die beanspruchten und auf die umliegenden Grundstücke ersichtlich sind.
 2. Aussteckungen, Modelle, Profile
 § 21. Der Enteigner hat bis spätestens zum Beginn der Planauflage
 das Werk so darzustellen, dass für die Betroffenen ersichtlich wird, ob
 und wie sie beeinträchtigt werden.
 2
-Das Baudepartement entscheidet über die nötigen Vorkehren (Aussteckungen, Modelle, Profile usw.).
+Das zuständige Departement entscheidet über die nötigen Vorkehren (Aussteckungen, Modelle, Profile usw.).7)
 III. Planauflage
 1. Auflage und Publikation
-§ 22. Das Baudepartement legt das Begehren und die Beilagen, sobald sie vollständig und in Ordnung sind, während mindestens 30 Tagen
-öffentlich auf und unterrichtet die Abtretungspflichtigen hierüber mit
-öffentlicher und mit persönlicher Anzeige.
+§ 22.8) Das zuständige Departement legt das Begehren und die Beilagen, sobald sie vollständig und in Ordnung sind, während mindestens
+30 Tagen öffentlich auf und unterrichtet die Abtretungspflichtigen
+hierüber mit öffentlicher und mit persönlicher Anzeige.
 2
 Die in der Enteignungstabelle aufgeführten Personen erhalten
 zudem die gemäss § 20 Abs. 2 lit. c erstellten Auszüge.
 3
-Das Baudepartement macht die Abtretungspflichtigen auf ihre Obliegenheiten und Rechte im Planauflageverfahren und auf den Enteignungsbann aufmerksam.
+Das zuständige Departement macht die Abtretungspflichtigen auf
+ihre Obliegenheiten und Rechte im Planauflageverfahren und auf den
+Enteignungsbann aufmerksam.
 2. Obliegenheiten der Abtretungspflichtigen
-§ 23. Die Abtretungspflichtigen haben innert der Auflagefrist beim
-Baudepartement zuhanden des Regierungsrates einzureichen:
+§ 23.9) Die Abtretungspflichtigen haben innert der Auflagefrist beim
+zuständigen Departement zuhanden des Regierungsrates einzureichen:
 a) Einsprachen gegen die Enteignung und ihren Umfang;
 b) Begehren um Änderung und Vervollständigung der Pläne;
 c) Begehren aus Rechten, die in der Enteignungstabelle fehlen;
 d) Begehren um Ersatz öffentlicher Einrichtungen (§ 4 Abs. 2).
 2
-Innert der gleichen Frist sind beim Baudepartement zuhanden der
-Expropriationskommission einzureichen:
+Innert der gleichen Frist sind beim zuständigen Departement zuhanden der Expropriationskommission einzureichen:
 a) die Entschädigungsbegehren;
 b) Begehren um Ausdehnung der Enteignung.
 3
 Die Grundeigentümer haben die Mieter und Pächter, deren Rechte
 im Grundbuch nicht vorgemerkt sind, unverzüglich von der Planauflage und der Eingabefrist zu unterrichten. Sie sind auf diese Pflicht und
 auf die zivilrechtlichen Unterlassungsfolgen hinzuweisen.
-3. Nachträgliche Anmeldung
-§ 24. Wird die Anmeldung von Entschädigungs- und Ausdehnungsbegehren versäumt, so kann der Präsident der Expropriationskommission dem Abtretungspflichtigen eine Nachfrist setzen.
-2
-Einsprachen und Begehren gemäss § 23 Abs. 1 lit. a und b können
-nachträglich nur dann eingereicht werden, wenn die Säumnis auf entschuldbaren Gründen oder mangelhafter Rechtsbelehrung gemäss § 22
-Abs. 3 beruht und die Bauarbeiten noch nicht begonnen haben. Sie
-müssen innert 30 Tagen seit Wegfall des entschuldbaren Grundes angemeldet werden.
+
+7)
+
+§ 21 Abs. 1: Siehe Fussnote 5.
+§ 22 Abs. 1 und 3: Siehe Fussnote 5.
+9)
+§ 23 Abs. 1 und 2: Siehe Fussnote 5.
+8)
 
 6
 
@@ -293,14 +301,22 @@ Enteignungsgesetz
 
 740.100
 
+3. Nachträgliche Anmeldung
+§ 24. Wird die Anmeldung von Entschädigungs- und Ausdehnungsbegehren versäumt, so kann der Präsident der Expropriationskommission dem Abtretungspflichtigen eine Nachfrist setzen.
+2
+Einsprachen und Begehren gemäss § 23 Abs. 1 lit. a und b können
+nachträglich nur dann eingereicht werden, wenn die Säumnis auf entschuldbaren Gründen oder mangelhafter Rechtsbelehrung gemäss § 22
+Abs. 3 beruht und die Bauarbeiten noch nicht begonnen haben. Sie
+müssen innert 30 Tagen seit Wegfall des entschuldbaren Grundes angemeldet werden.
 4. Abgekürztes Verfahren
 § 25. Öffentliche Auflage der Pläne und öffentliche Anzeige der
 Planauflage können unterbleiben, wenn nur wenige Abtretungspflichtige betroffen und wenn sie dem Enteigner alle bekannt sind. Der Enteigner holt hiezu die Bewilligung des Präsidenten der Expropriationskommission ein.
 2
 Planauflage und Anhörung der Abtretungspflichtigen können unterbleiben, wenn seit der Auflage der Nutzungspläne noch keine fünf
-Jahre vergangen sind und die Abtretungspflichtigen ihre Rechte damals umfassend wahren konnten. In diesem Fall setzt das Baudepartement den Abtretungspflichtigen eine Frist von 30 Tagen zur Eingabe
-der noch nicht beurteilten Begehren. Innert der gleichen Frist sind Begehren um Durchführung des vollständigen Planauflageverfahrens einzureichen; sie können lediglich mit einer Veränderung der Verhältnisse
-begründet werden.
+Jahre vergangen sind und die Abtretungspflichtigen ihre Rechte damals umfassend wahren konnten. In diesem Fall setzt das zuständige
+Departement den Abtretungspflichtigen eine Frist von 30 Tagen zur
+Eingabe der noch nicht beurteilten Begehren. Innert der gleichen Frist
+sind Begehren um Durchführung des vollständigen Planauflageverfahrens einzureichen; sie können lediglich mit einer Veränderung der Verhältnisse begründet werden.10)
 IV. Enteignungsbann
 § 26. Vom Beginn der Eingabefrist an dürfen die Abtretungspflichtigen ohne Zustimmung des Enteigners nichts mehr tun, was die Enteignung verteuert. Bei Streitigkeiten entscheidet der Präsident der Expropriationskommission endgültig.
 2
@@ -312,44 +328,66 @@ mit der Entschädigung für die Enteignung geschätzt.
 4
 Dauert der Enteignungsbann bereits zwei Jahre, so kann der Abtretungspflichtige bei der Expropriationskommission die Feststellung des
 Schadens in einem besonderen Verfahren verlangen.
-V. Weiterer Gang des Verfahrens
-§ 27. Das Baudepartement lässt den Enteigner zu den gemäss § 23
-Abs. 1 eingegangenen Einsprachen und Begehren Stellung nehmen
-oder nimmt selber dazu Stellung.
-2
-Dagegen sind Entschädigungs- und Ausdehnungsbegehren gemäss
-§ 23 Abs. 2, soweit sie nicht schon gütlich erledigt wurden, an den Präsidenten der Expropriationskommission zur Durchführung des Schätzungsverfahrens gemäss den §§ 32ff. weiterzuleiten.
-VI. Einspracheentscheid und Enteignungsbeschluss; Rekurs
-§ 28. Über die unerledigten Einsprachen und Begehren gemäss § 23
-Abs. 1 entscheidet, auf Antrag des Baudepartements, der Regierungsrat. Zugleich fasst er den Enteignungsbeschluss.
-2
-Wer mit seinem Begehren vom Regierungsrat abgewiesen wurde,
-kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege an das Verwaltungsgericht rekurrieren.
+
+10)
+
+§§ 25 Abs. 2, 27 Abs. 1, 28 Abs. 1, 29 Abs. 1 und 2 sowie 30 in der Fassung von
+Abschn. II. 21. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
+Nr. 08.1209.01).
 
 7
-1. 1. 2001 57
+1. 1. 2009 81
 
 740.100
 
 Enteignung
 
-VII. Nachträgliche Enteignung
-§ 29. Wer von einem öffentlichen Werk in seinen Nachbarrechten
-verletzt wird, kann, sofern der Verursacher eine zivilrechtliche Unterlassungs- oder Beseitigungspflicht bestreitet, die Einleitung des Enteignungsverfahrens verlangen. Das Begehren ist beim Baudepartement zuhanden des Regierungsrates zu stellen.
+V. Weiterer Gang des Verfahrens
+§ 27. Das zuständige Departement lässt den Enteigner zu den gemäss
+§ 23 Abs. 1 eingegangenen Einsprachen und Begehren Stellung nehmen oder nimmt selber dazu Stellung.11)
 2
-Das Baudepartement untersucht Ursache und Umfang der Schädigung und hört die Parteien an. Der Regierungsrat entscheidet alsdann,
-ob und wie der störende Betrieb verändert werden muss. Zugleich fasst
-er Beschluss darüber, welche Rechte des Gesuchstellers zu enteignen
-sind.
+Dagegen sind Entschädigungs- und Ausdehnungsbegehren gemäss
+§ 23 Abs. 2, soweit sie nicht schon gütlich erledigt wurden, an den Präsidenten der Expropriationskommission zur Durchführung des Schätzungsverfahrens gemäss den §§ 32ff. weiterzuleiten.
+VI. Einspracheentscheid und Enteignungsbeschluss; Rekurs
+§ 28. Über die unerledigten Einsprachen und Begehren gemäss § 23
+Abs. 1 entscheidet, auf Antrag des zuständigen Departements, der
+Regierungsrat. Zugleich fasst er den Enteignungsbeschluss.12)
+2
+Wer mit seinem Begehren vom Regierungsrat abgewiesen wurde,
+kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege an das Verwaltungsgericht rekurrieren.
+VII. Nachträgliche Enteignung
+§ 29.13) Wer von einem öffentlichen Werk in seinen Nachbarrechten
+verletzt wird, kann, sofern der Verursacher eine zivilrechtliche Unterlassungs- oder Beseitigungspflicht bestreitet, die Einleitung des Enteignungsverfahrens verlangen. Das Begehren ist beim zuständigen Departement zuhanden des Regierungsrates zu stellen.
+2
+Das zuständige Departement untersucht Ursache und Umfang der
+Schädigung und hört die Parteien an. Der Regierungsrat entscheidet
+alsdann, ob und wie der störende Betrieb verändert werden muss. Zugleich fasst er Beschluss darüber, welche Rechte des Gesuchstellers zu
+enteignen sind.
 3
 Können sich die Parteien über die abzutretenden Rechte einigen
 oder ist aus anderen Gründen nur über die Entschädigung zu entscheiden, so wendet sich der Beeinträchtigte unmittelbar an die Expropriationskommission.
 VIII. Enteignung durch die Einwohnergemeinden
 Riehen und Bettingen und durch die Bürgergemeinde der Stadt Basel
-§ 30. Bei der Enteignung durch die Einwohnergemeinden Riehen
+§ 30.14) Bei der Enteignung durch die Einwohnergemeinden Riehen
 und Bettingen und durch die Bürgergemeinde der Stadt Basel obliegen
 dem Gemeinderat oder Bürgerrat jene Aufgaben, die bei der Enteignung durch den Kanton oder die Einwohnergemeinde der Stadt Basel
-dem Baudepartement zukommen.
+dem zuständigen Departement zukommen.
+
+11)
+
+§ 27 Abs. 1: Siehe Fussnote 10.
+§ 28 Abs. 1: Siehe Fussnote 10.
+13)
+§ 29 Abs. 1 und 2: Siehe Fussnote 10.
+14)
+§ 30: Siehe Fussnote 10.
+12)
+
+8
+
+Enteignungsgesetz
+
+740.100
 
 fünfter abschnitt: das schätzungsverfahren
 I. Die Expropriationskommission
@@ -363,25 +401,12 @@ sind je zwei Stellvertreter zu wählen.
 Sekretariat, Kanzleigeschäfte und Kassawesen werden durch das Zivilgericht besorgt.
 4
 Für Ausstand und Ablehnung von Mitgliedern der Expropriationskommission ist das Gesetz über Wahl und Organisation der Gerichte,
-für die Verantwortlichkeit das Beamtengesetz3a) massgebend.
+für die Verantwortlichkeit das Beamtengesetz15) massgebend.
 II. Grundsätze des Schätzungsverfahrens
 § 32. Die Expropriationskommission ist an die Anträge der Parteien
 nicht gebunden. Offenkundige Rechte werden auch ohne Parteiantrag
 eingeschätzt.
-
-3a)
-
-8
-
-§ 31 Abs. 4: Dieses G ist aufgehoben. Massgebend ist jetzt das Personalgesetz
-vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-Enteignungsgesetz
-
-740.100
-
 2
-
 Die Expropriationskommission ermittelt den Sachverhalt von Amts
 wegen. Sie kann den Parteien Beweise auferlegen, Sachverständige
 beiziehen, die öffentlichen Bücher einsehen und Zeugen einvernehmen. Nötigenfalls stellt sie das Verfahren bis zur Klärung des Sachverhalts aus.
@@ -406,6 +431,19 @@ zwischen Eigentümer und Enteigner auch für sie verbindlich.
 4
 Bleibt der Enteigner aus, so muss eine weitere Einigungsverhandlung
 angesetzt werden. Bleiben Enteignete aus, so steht eine zweite Verhandlung im Ermessen des Präsidenten.
+
+15)
+
+§ 31 Abs. 4: Dieses G ist aufgehoben. Massgebend ist jetzt das Personalgesetz
+vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+
+9
+1. 1. 2009 81
+
+740.100
+
+Enteignung
+
 IV. Abschlagszahlungen
 § 34. Führt die Einigungsverhandlung zu keiner Verständigung, so
 kann der Eigentümer eine Abschlagszahlung verlangen. Der Präsident
@@ -426,14 +464,6 @@ als Zwischenentscheid unanfechtbar. Er wird bei der endgültigen
 Schätzung von Amtes wegen überprüft.
 6
 War die Abschlagszahlung zu gering, so ist die Differenz zum üblichen Zinsfuss zu verzinsen.
-
-9
-1. 1. 2001 57
-
-740.100
-
-Enteignung
-
 V. Bestrittene Rechte
 § 35. Bestreitet der Enteigner den Bestand von angemeldeten Rechten, so hat er auf dem Zivilweg zu klagen. Der Präsident der Expropriationskommission setzt ihm hiezu eine Frist; nach deren unbenütztem
 Ablauf gilt das Recht als bestehend.
@@ -451,6 +481,13 @@ VII. Entscheid
 einen ersten und nötigenfalls einen zweiten Schriftenwechsel an. Alsdann entscheidet die Expropriationskommission.
 2
 Auf Antrag der Parteien kann der Präsident als Einzelrichter entscheiden.
+
+10
+
+Enteignungsgesetz
+
+740.100
+
 VIII. Rekurs
 § 38. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht; die Gegenpartei kann binnen sieben Tagen den Anschluss erklären.
 2
@@ -464,12 +501,6 @@ nötig, durch Photographien, Skizzen usw. festzuhalten.
 Über das Gesuch entscheidet der Präsident der Expropriationskommission frühestens in der Einigungsverhandlung. Sein Entscheid kann
 an das Verwaltungsgericht weitergezogen werden. Dieses entscheidet
 in beschleunigtem Verfahren.
-
-10
-
-Enteignungsgesetz
-
-740.100
 
 sechster abschnitt: vollzug der enteignung
 I. Fälligkeit der Entschädigung; Verzug
@@ -490,6 +521,14 @@ Gegenteiliges vorgesehen wurde.
 Steht die endgültige Vermessung der beanspruchten Fläche noch aus,
 so hat die Zahlung einer vorläufig näherungsweise festgesetzten
 Summe die gleichen Rechtswirkungen.
+
+11
+1. 1. 2009 81
+
+740.100
+
+Enteignung
+
 IV. Aufstellen des Verteilungsplanes
 § 43. Können sich die Anspruchsberechtigen über die Auszahlung
 der Entschädigung nicht einigen, so entwirft der Vorsteher des Betreibungs- und Konkursamtes einen Verteilungsplan in sinngemässer Anwendung der Vorschriften über die Zwangsverwertung von Grundstükken.
@@ -503,14 +542,6 @@ Frist verlängert.
 Behauptet der Kläger, sein Anspruch sei zu Unrecht abgewiesen
 oder herabgesetzt worden, so ist die Klage gegen die übrigen Beteiligten zu richten; dieses werden durch den Vorsteher des Betreibungsund Konkursamtes vertreten. Bestreitet der Kläger die Zulassung eines
 andern Beteiligten, so hat er gegen ihn allein zu klagen.
-
-11
-1. 1. 2001 57
-
-740.100
-
-Enteignung
-
 VI. Auszahlung
 § 45. Die Grundpfand- und Grundlastberechtigten erhalten ihre Anteile, sobald diese rechtskräftig festgestellt und die Pfandtitel im Besitze des Betreibungs- und Konkursamtes sind. Der Rest fällt an die
 übrigen Beteiligten.
@@ -528,6 +559,12 @@ bei der Gerichtskasse hinterlegt. Der Vorsteher des Betreibungs- und
 Konkursamtes veranlasst die Änderungen im Grundbuch gleichwohl
 und macht den Inhaber in angemessener Weise darauf aufmerksam,
 dass die Veräusserung oder Verpfändung des Titels ohne Berücksichtigung des Ausfalls strafbar ist.
+
+12
+
+Enteignungsgesetz
+
+740.100
 
 siebenter abschnitt: rückforderung
 I. Voraussetzungen
@@ -548,17 +585,8 @@ gewidmet.
 3
 Das Rückforderungsrecht ist, wenn der Abtretungspflichtige auf die
 Rückforderung nicht ausdrücklich verzichtet hat, im Grundbuch anzumerken.
-
-12
-
-Enteignungsgesetz
-
-740.100
-
 II. Berechtigte
-§ 48. Rückforderungsberechtigt sind der ehemals Abtretungspflichtige und seine Erben, bei Teilenteignung oder Enteignung einer
-Dienstbarkeit jedoch nur, wenn sie noch Eigentümer des ihnen damals
-verbliebenen Grundstücks sind.
+§ 48. Rückforderungsberechtigt sind der ehemals Abtretungspflichtige und seine Erben, bei Teilenteignung oder Enteignung einer Dienstbarkeit jedoch nur, wenn sie noch Eigentümer des ihnen damals verbliebenen Grundstücks sind.
 III. Anzeige an den Berechtigten
 § 49. Der Enteigner muss den Rückforderungsberechtigten benachrichtigen, wenn er das enteignete Recht veräussern oder einem Zweck
 zuführen will, für den das Enteignungsrecht nicht bewilligt ist.
@@ -573,7 +601,15 @@ zurück. Verwendungen kann er wegnehmen, soweit dies ohne Beschädigung der Sach
 2
 Der Rückfordernde gibt die empfangene Verkehrswertentschädigung und, soweit es sich rechtfertigt, die Entschädigung für weitere
 Nachteile zurück. Er schuldet keinen Zins.
+13
+1. 1. 2009 81
+
+740.100
+
+Enteignung
+
 3
+
 Hat der Enteigner die Sache mittlerweile verändert oder vernachlässigt und dadurch auf ihren gegenwärtigen Wert eingewirkt, so ist die zurückzuzahlende Entschädigung entsprechend zu erhöhen oder zu vermindern.
 VI. Streitigkeiten; Vollzug
 § 52. Bestreitet der Enteigner das Rückforderungsrecht oder kommt
@@ -583,13 +619,6 @@ der Rückforderungsberechtigte innert drei Monaten bei der Expropriationskommiss
 Der Rückfordernde hat innert drei Monaten seit der Vereinbarung
 oder rechtskräftigen Festsetzung der gegenseitigen Leistungen seine
 Pflichten zu erfüllen. Andernfalls erlischt das Rückforderungsrecht.
-
-13
-1. 1. 2001 57
-
-740.100
-
-Enteignung
 
 achter abschnitt: die impropriation
 I. Materielle Bestimmungen
@@ -613,14 +642,20 @@ Er hat in diesem Fall soviel von seinem Grundstück abzutreten, als
 für die bauliche Verwertung der zur Impropriation bestimmten Fläche
 nötig ist, und er hat sein Grundstück ganz abzutreten, wenn der ihm
 verbleibende Rest nicht mehr zur baulichen Verwertung geeignet ist.
+
+14
+
+Enteignungsgesetz
+
+740.100
+
 5. Lastenbereinigung
 § 57. Für die Lastenbereinigung gelten die Bestimmungen der §§ 21
-bis 23 des Gesetzes über Bodenordnungsmassnahmen3b) sinngemäss.
+bis 23 des Gesetzes über Bodenordnungsmassnahmen16) sinngemäss.
 II. Verfahren
 1. Einleitung des Verfahrens
 § 58. Das Begehren um Erlass des Impropriationsbeschlusses ist vom
-Improprianten beim Baudepartement zuhanden des Regierungsrates
-einzureichen.
+Improprianten beim zuständigen Departement zuhanden des Regierungsrates einzureichen.17)
 2
 Vertritt dieses den Improprianten, so stellt es selber das Begehren.
 3
@@ -628,60 +663,58 @@ Dem Begehren sind beizulegen:
 a) der Zuteilungsplan;
 b) die Begehren um Vergütung;
 c) die Impropriationstabelle, in der alle beteiligten Grundeigentümer aufgeführt sein müssen.
-
-3b)
-
-14
-
-§ 57: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
-
-Enteignungsgesetz
-
-740.100
-
 2. Planauflage und Anzeige an die Beteiligten
-§ 59. Das Baudepartement legt das Begehren und die Beilagen, sobald sie vollständig und in Ordnung sind, den beteiligten Grundeigentümern während mindestens 30 Tagen zur Einsicht auf und unterrichtet
-sie darüber durch persönliche Anzeige.
+§ 59.18) Das zuständige Departement legt das Begehren und die Beilagen, sobald sie vollständig und in Ordnung sind, den beteiligten Grundeigentümern während mindestens 30 Tagen zur Einsicht auf und unterrichtet sie darüber durch persönliche Anzeige.
 2
-Das Baudepartement macht sie auf ihre Obliegenheiten und Rechte
-im Auflageverfahren aufmerksam.
+Das zuständige Departement macht sie auf ihre Obliegenheiten und
+Rechte im Auflageverfahren aufmerksam.
 3
 Als beteiligt gelten auch die Anstösser, die nach dem Zuteilungsplan
 nichts von der zur Impropriation bestimmten Fläche erhalten sollen.
 3. Obliegenheiten der Beteiligten
-§ 60. Die Beteiligten haben innert der Auflagefrist beim Baudepartement zuhanden des Regierungsrates einzureichen:
+§ 60.19) Die Beteiligten haben innert der Auflagefrist beim zuständigen Departement zuhanden des Regierungsrates einzureichen:
 a) Einsprachen gegen die Impropriation und ihren Umfang;
 b) Begehren um Änderung des Zuteilungsplans;
 c) Begehren um Vervollständigung der Impropriationstabelle.
 2
-Innert der gleichen Frist sind dem Baudepartement zuhanden der
-Expropriationskommission die Einsprachen gegen die Impropriationsvergütung einzureichen.
+Innert der gleichen Frist sind dem zuständigen Departement zuhanden der Expropriationskommission die Einsprachen gegen die Impropriationsvergütung einzureichen.
 4. Weiterer Gang des Verfahrens
-§ 61. Für das weitere Verfahren und für die Verlegung der Kosten
-gelten die Bestimmungen der §§ 27, 28, 32–38, 64 und 65 sinngemäss.
+§ 61. Für das weitere Verfahren und für die Verlegung der Kosten gelten die Bestimmungen der §§ 27, 28, 32–38, 64 und 65 sinngemäss.
+
+16)
+
+§ 57: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
+§§ 58 Abs. 1, 59 Abs. 1 und 2, 60, 62 sowie 63 Abs. 2 in der Fassung von Abschn.
+II. 21. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
+Nr. 08.1209.01).
+18)
+§ 59 Abs. 1 und 2: Siehe Fussnote 17.
+19)
+§ 60: Siehe Fussnote 17.
+17)
+
+15
+1. 1. 2009 81
+
+740.100
+
+Enteignung
+
 III. Impropriation durch die Einwohnergemeinden Riehen
 und Bettingen
-§ 62. Bei der Impropriation durch die Einwohnergemeinden Riehen
-und Bettingen obliegen dem Gemeinderat jene Aufgaben, die bei der
-Impropriation durch den Kanton oder die Einwohnergemeinde der
-Stadt Basel dem Baudepartement zukommen.
+§ 62.20) Bei der Impropriation durch die Einwohnergemeinden Riehen und Bettingen obliegen dem Gemeinderat jene Aufgaben, die bei
+der Impropriation durch den Kanton oder die Einwohnergemeinde der
+Stadt Basel dem zuständigen Departement zukommen.
 IV. Vollzug der Impropriation
 § 63. Die Vergütung ist innert 20 Tagen seit Rechtskraft des Entscheids oder Vergleichs zu zahlen; nachher ist sie zum üblichen Zinsfuss
 zu verzinsen.
 2
 In Härtefällen kann der Regierungsrat die Vergütung stunden. In
 diesem Fall haftet sie als öffentlich-rechtliche Grundlast auf dem
-Grundstück des Impropriaten; das Baudepartement veranlasst ihre
-Eintragung im Grundbuch.
+Grundstück des Impropriaten; das zuständige Departement veranlasst
+ihre Eintragung im Grundbuch.21)
 3
 Im übrigen gelten die Bestimmungen über den Vollzug der Enteignung sinngemäss.
-
-15
-1. 1. 2001 57
-
-740.100
-
-Enteignung
 
 neunter abschnitt: kosten
 I. Gebühren
@@ -703,7 +736,23 @@ auferlegt werden.
 Der Kostenentscheid im Rückforderungsverfahren folgt dem Entscheid in der Hauptsache. Von dieser Regel kann bei Unterliegen des
 Rückfordernden abgewichen werden, wenn ihm der Enteigner begründeten Anlass zur Rückforderung gegeben hat.
 5
-Für die Aufteilung der Kosten im Verfahren wegen materieller Enteignung gelten die Vorschriften der Zivilprozessordnung.4)
+Für die Aufteilung der Kosten im Verfahren wegen materieller Enteignung gelten die Vorschriften der Zivilprozessordnung.22)
+
+20)
+
+§ 62: Siehe Fussnote 17.
+§ 63 Abs. 2: Siehe Fussnote 17.
+22)
+§ 65 Abs. 5 eingefügt durch § 33 des G über den Denkmalschutz vom 20. 3.
+1980.
+21)
+
+16
+
+Enteignungsgesetz
+
+740.100
+
 III. Rekurs
 § 66. Gegen den Kostenentscheid unterer Instanzen steht der Rekurs
 an das Verwaltungsgericht offen.
@@ -713,21 +762,8 @@ I. Aufgehobene und abgeänderte Erlasse
 § 67.
 1. Gesetz über die Abtretung von Liegenschaften zum allgemeinen
 Nutzen vom 15. Juni 1837. Das Gesetz wird aufgehoben.
-2.–9.5)
+2.–9.23)
 10. Weitere Gesetzesbestimmungen, die zu diesem Gesetz in Widerspruch stehen, werden aufgehoben oder sind sinngemäss anzupassen. Der Regierungsrat ist ermächtigt, entsprechende Änderungen auf dem Verordnungswege vorzunehmen.
-
-4)
-5)
-
-§ 65 Abs. 5 eingefügt durch § 33 des G über den Denkmalschutz vom 20. 3. 1980.
-§ 67 Ziff. 2–9 enthalten hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Gesetze.
-
-16
-
-Enteignungsgesetz
-
-740.100
-
 II. Vollzug
 § 68. Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Verordnungen.
 III. Übergangsbestimmungen
@@ -737,11 +773,13 @@ Verspätete Forderungsanmeldungen und Rückforderungen aus abgeschlossenen Verfa
 
 Das Gesetz ist zu publizieren und unterliegt dem Referendum. Der
 Regierungsrat bestimmt, auf welchen Zeitpunkt es wirksam wird, wenn
-es rechtskräftig geworden ist.6)
+es rechtskräftig geworden ist.24)
 
-6)
+23)
 
+§ 67 Ziff. 2–9 enthalten hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Gesetze.
+24)
 Mit RRB vom 2. 4. 1975 in Wirksamkeit erklärt.
 
 17
-1. 1. 2001 57
+1. 1. 2009 81
