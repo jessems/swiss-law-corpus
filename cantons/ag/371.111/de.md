@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.111"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/460/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/99"
 format: "pdf"
 ---
@@ -17,7 +17,9 @@ Verordnung
 Vom 22. Januar 1990
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 61 des Gesundheitsgesetzes vom 10. November 1987 1),
+gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und
+§ 61 des Gesundheitsgesetzes (GesG) vom 10. November 1987 2), 3)
 beschliesst:
 
 A. Allgemeines
@@ -32,19 +34,23 @@ Friedhöfe dürfen die öffentliche Gesundheit und die Umwelt nicht Anlage von
 gefährden. Sie sind in einem Gelände anzulegen, dessen natürliche oder Friedhöfen
 künstlich hergerichtete Bodenbeschaffenheit die Verwesung nicht behindert.
 2
-Die Neuanlage oder Erweiterung eines Friedhofes bedarf der Zustimmung des Departements Bau, Verkehr und Umwelt. Dem Bewilligungsgesuch sind die Projektpläne und ein geologischer Bericht beizulegen. Im
-übrigen unterliegen Friedhöfe der ordentlichen Baubewilligungspflicht. 2)
+Die Neuanlage oder Erweiterung eines Friedhofes bedarf der Zustimmung des Departements Bau, Verkehr und Umwelt. Dem Bewilligungs-
 
-1) SAR 301.100
-2) Fassung
+1) SAR 271.200
+2) SAR 301.100
+3) Fassung gemäss Ziff. 21. der Verordnung über die Anpassung der kantonalen
 
-gemäss Ziff. 48 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 399).
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 462).
 
 1
 
 371.111
+
+Bestattungsverordnung
+
+gesuch sind die Projektpläne und ein geologischer Bericht beizulegen. Im
+übrigen unterliegen Friedhöfe der ordentlichen Baubewilligungspflicht. 1)
 
 Friedhofreglement
 
@@ -56,8 +62,6 @@ Belegungsplan,
 Nummerierung
 der Gräber,
 Bestattungsregister
-
-Bestattungsverordnung
 
 § 3
 1
@@ -91,24 +95,26 @@ hervorgeht, welche Person wo beerdigt ist, oder die Gräber sind zu nummerieren.
 Datum der Beisetzung zu enthalten. Wo kein Belegungsplan geführt wird,
 ist auch die Grabnummer ins Register aufzunehmen.
 
-C. Einsargung und Bestattung
+1) Fassung
 
-Einsargung
+gemäss Ziff. 48 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 399).
 
 2
 
+Bestattungsverordnung
+
+371.111
+
+C. Einsargung und Bestattung
 § 7
 1
-Die Leiche ist in einem Sarg beizusetzen, der die Verwesung möglichst
+Die Leiche ist in einem Sarg beizusetzen, der die Verwesung möglichst Einsargung
 wenig behindert.
 2
 Grundsätzlich ist für jede Leiche ein gesonderter Sarg zu verwenden.
 Ausnahmen können vom Gemeinderat bewilligt werden.
-
-371.111
-
-Bestattungsverordnung
-
 § 8
 1
 Als Bestattungsarten sind sowohl die Erdbestattung (Beisetzung der Bestattungsart
@@ -144,7 +150,12 @@ Friedhöfen erfolgen und ist durch die Gemeinden zu gewährleisten.
 1
 Die Bestattung hat innert ortsüblicher Frist zu erfolgen, in der Regel Zeitpunkt
 nicht vor 48 Stunden seit Todeseintritt.
-2
+3
+
+371.111
+
+Bestattungsverordnung
+
 Die Bestattung darf erst vorgenommen werden, wenn die Freigabe zur
 Bestattung und vom zuständigen Zivilstandsamt die Bestätigung der
 Anmeldung eines Todesfalles vorliegen. 1)
@@ -152,22 +163,10 @@ Anmeldung eines Todesfalles vorliegen. 1)
 In Ausnahmefällen, insbesondere bei ansteckenden Krankheiten, kann
 der Gemeinderat, gestützt auf das Zeugnis des Bezirksarztes, eine frühere
 Bestattung anordnen.
-1) Fassung
-
-gemäss der Kantonalen Zivilstandsverordnung (KZStV)
-Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
-
-vom 23.
-
-3
-
-371.111
-
-Bestattungsverordnung
-
+4
 Ist eine amtliche Untersuchung über den Todesfall im Gang, so ist in
 jedem Fall die Einwilligung der Untersuchungsbehörde erforderlich.
-4
+2
 
 D. Aufhebung von Gräbern
 
@@ -198,31 +197,29 @@ Die in den Gräberfeldern aufgefundenen Gebeine und Urnen werden in
 einem Gemeinschaftsgrab oder an der Sohle der neuen Gräber wieder
 beigesetzt.
 
-E. Schlussbestimmungen
-
-Verwaltungszwang, Rechtsmittel, Strafbestimmung
-
-§ 15
-1
-Gegen die gestützt auf diese Verordnung oder das kommunale Friedhofreglement ergehenden Entscheide des Gemeinderates kann innert 20
-Tagen beim Departement Volkswirtschaft und Inneres Beschwerde erhoben werden. 1)
 1) Fassung
 
-gemäss Ziff. 48 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 399).
+gemäss der Kantonalen Zivilstandsverordnung (KZStV)
+Februar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
 
 4
+
+vom 23.
 
 Bestattungsverordnung
 
 371.111
 
+E. Schlussbestimmungen
+§ 15
+1
+Gegen die gestützt auf diese Verordnung oder das kommunale Friedhof- VerwaltungsRechtsreglement ergehenden Entscheide des Gemeinderats kann innert 30 Tagen zwang,
+mittel, Strafbeim Departement Volkswirtschaft und Inneres Beschwerde erhoben bestimmung
+werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. 1)
 2
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968 1).
-
+… 2)
 § 16
-Die Verordnung über das Bestattungswesen von 9. Dezember 1946 2) ist Aufhebung
+Die Verordnung über das Bestattungswesen von 9. Dezember 1946 3) ist Aufhebung
 bisherigen Rechts
 aufgehoben.
 § 17
@@ -230,7 +227,13 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttr
 Vollzug
 am 1. März 1990 in Kraft.
 
-1) SAR 271.100
-2) AGS Bd. 3 S. 492
+1) Fassung gemäss Ziff. 21. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 462).
+2) Aufgehoben durch Ziff. 21. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 462).
+3) AGS Bd. 3 S. 492
 
 5
