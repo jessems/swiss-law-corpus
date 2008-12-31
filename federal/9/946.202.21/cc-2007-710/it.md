@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordinanza del 17 ottobre 2007 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul controllo dei composti chimici, OCCC)"
 short: "OCCC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ utilizzabili a scopi civili e militari
 946.202.21
 
 (Ordinanza sul controllo dei composti chimici, OCCC)
-del 17 ottobre 2007 (Stato 1° gennaio 2008)
+del 17 ottobre 2007 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 11 e 22 della legge del 13 dicembre 19961 sul controllo dei beni a
@@ -677,8 +677,8 @@ Autorità competente per il rilascio delle autorizzazioni
 
 1 L’autorità concedente è la SECO.
 2 Per domande di importanza fondamentale, in particolare politica, decide la SECO
-
 d’intesa con le autorità competenti del Dipartimento federale degli affari esteri e del
+
 5
 6
 
@@ -692,8 +692,7 @@ RS 0.515.08
 Commercio con l'estero
 
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
-(DDPS) e previa consultazione della competente autorità del Dipartimento federale
-di giustizia e polizia.
+(DDPS) e previa consultazione delle unità del servizio informazioni civile.7
 3 Se non è possibile raggiungere un’intesa, decide il Consiglio federale su proposta
 
 del DFE.
@@ -707,14 +706,14 @@ mente del Laboratorio AC di Spiez (LACS), della Società svizzera delle industri
 chimiche (SSIC) o di altre organizzazioni del ramo e di periti.
 2 Il personale di tali organizzazioni e i periti sono tenuti a tutelare il segreto d’ufficio
 
-secondo l’articolo 320 del Codice penale7.
+secondo l’articolo 320 del Codice penale8.
 Art. 26
 
 Autorità competente per ricevere le dichiarazioni
 
 L’autorità competente per ricevere le dichiarazioni è il LACS che, in qualità di
 servizio tecnico incaricato dalla SECO, raccoglie le dichiarazioni, le verifica e le
-compila secondo i criteri della CAC8.
+compila secondo i criteri della CAC9.
 Art. 27
 
 Modalità per la domanda di autorizzazione e la dichiarazione
@@ -739,7 +738,7 @@ Art. 29
 
 Rifiuto dell’autorizzazione
 
-1 L’autorizzazione è rifiutata se l’attività prevista è contraria alla CAC9.
+1 L’autorizzazione è rifiutata se l’attività prevista è contraria alla CAC10.
 2 L’autorizzazione a produrre, lavorare, consumare o stoccare i composti chimici
 
 figuranti nella tabella 1 è rifiutata specialmente se:
@@ -748,10 +747,13 @@ a.
 7
 8
 9
+10
 
 10
 
 l’attività prevista non si prefigge scopi di ricerca, scopi medici o farmaceutici;
+Nuovo testo giusta il n. 22 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
 RS 311.0
 RS 0.515.08
 RS 0.515.08
@@ -823,9 +825,9 @@ Permesso generale d’esportazione
 La SECO può rilasciare un permesso generale d’esportazione (PGO) per
 l’esportazione dei composti chimici menzionati nelle tabelle 2 e 3, se questi sono
 destinati a utilizzatori finali con sede o domicilio in uno Stato contraente della
-CAC10.
+CAC11.
 
-10
+11
 
 RS 0.515.08
 
@@ -843,7 +845,7 @@ Condizioni per il rilascio del permesso generale d’esportazione
 commercio svizzero o del Liechtenstein, se può provare che:
 a.
 
-le attività dell’utilizzatore finale sono compatibili con la CAC11;
+le attività dell’utilizzatore finale sono compatibili con la CAC12;
 
 b.
 
@@ -865,8 +867,8 @@ la legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego;
 b.
 
 le disposizioni in materia d’importazione, d’esportazione o di transito della
-legge del 13 dicembre 199612 sul materiale bellico, della legge federale del
-25 giugno 198213 sulle misure economiche esterne o della legge del 21 marzo 200314 sull’energia nucleare;
+legge del 13 dicembre 199613 sul materiale bellico, della legge federale del
+25 giugno 198214 sulle misure economiche esterne o della legge del 21 marzo 200315 sull’energia nucleare;
 
 Art. 34
 
@@ -897,10 +899,10 @@ Divieto di trasmissione e durata di validità
 1 Il PGO non è trasmissibile.
 2 Esso è valido per due anni.
 
-11
 12
 13
 14
+15
 
 12
 
@@ -994,7 +996,7 @@ nonché i nomi dei membri del gruppo d’accompagnamento.
 
 particolare:
 
-15
+16
 
 14
 
@@ -1035,7 +1037,7 @@ dell’ispezione e non vi si oppongano considerazioni di sicurezza;
 g.
 
 su richiesta della direzione del gruppo d’accompagnamento, nell’ambito di
-ispezioni secondo l’articolo IX della CAC15, raccogliere dati relativi a tutte
+ispezioni secondo l’articolo IX della CAC16, raccogliere dati relativi a tutte
 le uscite di veicoli per via terrestre, per via d’acqua o per via aerea oppure
 assistere a tal fine il gruppo d’accompagnamento;
 
@@ -1076,7 +1078,7 @@ Art. 41
 
 Competenze in materia d’ispezione
 
-1 Se l’esecuzione di ispezioni secondo gli articoli VI e IX della CAC16 lo esige, la
+1 Se l’esecuzione di ispezioni secondo gli articoli VI e IX della CAC17 lo esige, la
 
 squadra ispettiva è in particolare autorizzata a:
 a.
@@ -1140,7 +1142,7 @@ all’esecuzione di un’ispezione efficace e tempestiva, tutelando gli interess
 protezione dell’avente diritto. La responsabilità del gruppo d’accompagnamento
 comprende in particolare:
 
-16
+17
 
 RS 0.515.08
 
@@ -1189,7 +1191,7 @@ squadra ispettiva e la rimessa di una copia di tale rapporto all’avente diritt
 2 La responsabilità per i danni provocati dall’illecito comportamento dei rappresen-
 
 tanti della Confederazione nel gruppo d’accompagnamento è disciplinata dalla legge
-del 14 marzo 195817 sulla responsabilità.
+del 14 marzo 195818 sulla responsabilità.
 
 Sezione 6: Disposizioni penali
 Art. 43
@@ -1210,19 +1212,19 @@ Abrogazione del diritto vigente
 
 Sono abrogate le seguenti ordinanze:
 
-17
 18
 19
+20
 
 16
 
 1.
 
-ordinanza del 3 settembre 199718 sul controllo dei composti chimici;
+ordinanza del 3 settembre 199719 sul controllo dei composti chimici;
 
 2.
 
-ordinanza DFE del 12 settembre 199719 sul controllo dei composti chimici.
+ordinanza DFE del 12 settembre 199720 sul controllo dei composti chimici.
 
 RS 170.32
 [RU 1997 2090, 2000 187 art. 21 n. 12, 2001 316, 2007 1469 all. 4 n. 64]
@@ -1253,9 +1255,9 @@ Commercio con l'estero
 Allegato
 (art. 3)
 
-Tabelle dei composti chimici20
+Tabelle dei composti chimici21
 (cfr. anche il numero di controllo d’esportazione 1C350 dell’all. 2 parte 2 dell’O del
-25 giu. 199721 sul controllo dei beni a duplice impiego)
+25 giu. 199722 sul controllo dei beni a duplice impiego)
 Tabella 1A
 
 Composti chimici tossici
@@ -1310,9 +1312,9 @@ Lewisite 3: tris (2-clorovinil)-arsina
 40334-69-8
 40334-70-1
 
-20
-
 21
+
+22
 
 18
 
@@ -1405,7 +1407,7 @@ e sali alchilati o protonati corrispondenti
 
 382-21-8
 
-3. BZ: Benzylato di 3-quinuclidinile (*)22
+3. BZ: Benzylato di 3-quinuclidinile (*)23
 
 6581-06-2
 
@@ -1459,7 +1461,7 @@ protonati corrispondenti
 
 464-07-3
 
-22
+23
 
 20
 

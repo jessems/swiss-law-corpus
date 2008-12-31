@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Verordnung vom 17. Oktober 2007 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Kontrolle von Chemikalien mit
 ziviler und militärischer Verwendungsmöglichkeit
 (Chemikalienkontrollverordnung, ChKV)
-vom 17. Oktober 2007 (Stand am 1. Januar 2008)
+vom 17. Oktober 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 des Güterkontrollgesetzes
@@ -45,8 +45,7 @@ Produktion: die Bildung einer Chemikalie durch chemische oder biochemische Reakt
 b.
 
 Verarbeitung: ein physikalischer Prozess, wie zum Beispiel Formulieren,
-Extrahieren oder Reinigen, in dem eine Chemikalie nicht in eine andere
-umgewandelt wird;
+Extrahieren oder Reinigen, in dem eine Chemikalie nicht in eine andere umgewandelt wird;
 
 c.
 
@@ -225,8 +224,7 @@ spätestens 90 Tage vor Jahresbeginn eine Meldung über die voraussichtlichen T�
 
 a.
 
-Angaben über das Werk, seinen genauen Standort mit Adresse und die
-Bezeichnung der Firma, die es betreibt;
+Angaben über das Werk, seinen genauen Standort mit Adresse und die Bezeichnung der Firma, die es betreibt;
 
 3
 
@@ -265,17 +263,13 @@ a.
 
 der Liste 2A:
 1. in Mischungen mit einer Konzentration von über 1 Gewichtsprozent,
-2. die nur als Zwischen- oder Nebenprodukte auftreten und allenfalls
-unmittelbar wieder vernichtet werden, sofern die Konzentration in
-irgendeinem Zeitpunkt höher ist als 1 Gewichtsprozent;
+2. die nur als Zwischen- oder Nebenprodukte auftreten und allenfalls unmittelbar wieder vernichtet werden, sofern die Konzentration in irgendeinem Zeitpunkt höher ist als 1 Gewichtsprozent;
 
 b.
 
 der Liste 2B:
 1. in Mischungen mit einer Konzentration von über 30 Gewichtsprozent,
-2. die nur als Zwischen- oder Nebenprodukte auftreten und allenfalls
-unmittelbar wieder vernichtet werden, sofern die Konzentration in
-irgendeinem Zeitpunkt höher ist als 30 Gewichtsprozent.
+2. die nur als Zwischen- oder Nebenprodukte auftreten und allenfalls unmittelbar wieder vernichtet werden, sofern die Konzentration in irgendeinem Zeitpunkt höher ist als 30 Gewichtsprozent.
 
 2 Ausgenommen sind Zwischenprodukte, die so schnell weiterreagieren, dass auch
 
@@ -286,8 +280,8 @@ Meldepflichten für Chemikalien der Liste 3
 
 1 Die Produktion von Chemikalien der Liste 3 ist jährlich zu melden, sofern im
 
-abgelaufenen Kalenderjahr in einem Werk mehr als 30 t einer Chemikalie der
-Liste 3 produziert wurden oder im kommenden Kalenderjahr voraussichtlich produziert werden.
+abgelaufenen Kalenderjahr in einem Werk mehr als 30 t einer Chemikalie der Liste 3 produziert wurden oder im kommenden Kalenderjahr voraussichtlich produziert
+werden.
 2 Die jährlichen Meldungen umfassen:
 
 4
@@ -309,14 +303,12 @@ Chemikalienkontrollverordnung
 
 a.
 
-Angaben über das Werk, seinen genauen Standort mit Adresse und die
-Bezeichnung der Firma, die es betreibt;
+Angaben über das Werk, seinen genauen Standort mit Adresse und die Bezeichnung der Firma, die es betreibt;
 
 b.
 
 Angaben über alle Betriebe innerhalb des Werkes, in denen mehr als 30 t
-einer Chemikalie der Liste 3 produziert wurden, mit Bezeichnung der
-genauen Standorte und der Firmen, die sie betreiben, sowie ihre hauptsächlichen Tätigkeiten;
+einer Chemikalie der Liste 3 produziert wurden, mit Bezeichnung der genauen Standorte und der Firmen, die sie betreiben, sowie ihre hauptsächlichen Tätigkeiten;
 
 c.
 
@@ -577,8 +569,8 @@ Chemikalie anzugeben.
 2 Die Einfuhr von Chemikalien der Listen 2 und 3 unterliegt der Meldepflicht. Der
 
 Importeur hat spätestens 60 Tage nach Jahresende eine Meldung über die effektiv
-eingeführten Mengen an Chemikalien der Listen 2 und 3 je Herkunftsland zu erstatten. Diese Meldepflicht gilt auch für die in den Artikeln 18 Absatz 2 und 19
-Absatz 2 genannten Mischungen. Bei Mischungen ist der Anteil der meldepflichtigen Chemikalie anzugeben.
+eingeführten Mengen an Chemikalien der Listen 2 und 3 je Herkunftsland zu erstatten. Diese Meldepflicht gilt auch für die in den Artikeln 18 Absatz 2 und 19 Absatz 2 genannten Mischungen. Bei Mischungen ist der Anteil der meldepflichtigen
+Chemikalie anzugeben.
 Art. 21
 
 Diplomatische oder konsularische Vertretungen und internationale
@@ -620,10 +612,9 @@ Durchfuhr
 Abklärungen anhalten.
 2 Soweit
 
-das Ursprungsland die Ausfuhr von Chemikalien der Listen 1–3
-beschränkt, ist deren Durchfuhr verboten, wenn die verfügungsberechtigte Person
-nicht einen nach den Vorschriften des Ursprungslandes rechtmässigen Versand nach
-dem neuen Bestimmungsland nachweisen kann.
+das Ursprungsland die Ausfuhr von Chemikalien der Listen 1–3 beschränkt, ist deren Durchfuhr verboten, wenn die verfügungsberechtigte Person nicht
+einen nach den Vorschriften des Ursprungslandes rechtmässigen Versand nach dem
+neuen Bestimmungsland nachweisen kann.
 
 3 Der Nachweis des rechtmässigen Versands nach dem neuen Bestimmungsland ist
 
@@ -645,8 +636,8 @@ Bewilligungsstelle
 2 Über Gesuche von grundsätzlicher, insbesondere politischer Tragweite entscheidet
 
 das SECO im Einvernehmen mit den zuständigen Stellen des Eidgenössischen
-Departements für auswärtige Angelegenheiten und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) sowie nach Anhören
-der zuständigen Stelle des Eidgenössischen Justiz- und Polizeidepartements.
+Departements für auswärtige Angelegenheiten und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) sowie nach Anhörung
+der Dienststellen des zivilen Nachrichtendienstes.7
 3 Kommt keine Einigung zustande, so entscheidet auf Antrag des EVD der Bundes-
 
 rat.
@@ -660,27 +651,29 @@ Labor Spiez (LS), sowie die Schweizerische Gesellschaft für Chemische Industrie
 (SGCI) oder andere fachkundige Organisationen und Experten beiziehen.
 2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
 
-des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuchs7 verpflichtet.
-Art. 26
+des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuchs8 verpflichtet.
 
-Meldestelle
-
-Meldestelle ist das LS, das als Fachstelle im Auftrag des SECO die Meldungen
-sammelt, überprüft und nach Massgabe des CWÜ8 zusammenstellt.
 6
 7
 8
 
 SR 0.515.08
+Fassung gemäss Anhang Ziff. 22 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 SR 311.0
-SR 0.515.08
 
 9
 
 946.202.21
-Art. 27
+Art. 26
 
 Aussenhandel
+
+Meldestelle
+
+Meldestelle ist das LS, das als Fachstelle im Auftrag des SECO die Meldungen
+sammelt, überprüft und nach Massgabe des CWÜ9 zusammenstellt.
+Art. 27
 
 Anforderungen an Bewilligungsgesuche und Meldungen
 
@@ -704,7 +697,7 @@ Art. 29
 
 Verweigerung der Bewilligung
 
-1 Bewilligungen werden verweigert, wenn die beabsichtigte Tätigkeit dem CWÜ9
+1 Bewilligungen werden verweigert, wenn die beabsichtigte Tätigkeit dem CWÜ10
 
 widerspricht.
 2 Die
@@ -718,8 +711,7 @@ der Pharmazeutik dient;
 
 b.
 
-die verwendeten Chemikalien nach Art und Menge nicht streng auf das
-beschränkt sind, was für solche Zwecke gerechtfertigt werden kann;
+die verwendeten Chemikalien nach Art und Menge nicht streng auf das beschränkt sind, was für solche Zwecke gerechtfertigt werden kann;
 
 c.
 
@@ -737,14 +729,22 @@ Gesamtmenge von Chemikalien der Liste 1 in der Schweiz 1 Tonne übersteigen
 würde.
 4 Die Ausfuhrbewilligung wird insbesondere verweigert, wenn:
 
+a.
+
 9
+10
 
 10
 
-a.
-
 Chemikalien der Liste 1 für andere als für Zwecke der Forschung, der Medizin, der Pharmazeutik oder für Schutzzwecke bestimmt sind oder in einen
 Drittstaat wieder ausgeführt werden sollen;
+
+SR 0.515.08
+SR 0.515.08
+
+Chemikalienkontrollverordnung
+
+946.202.21
 
 b.
 
@@ -754,13 +754,8 @@ c.
 
 Chemikalien der Liste 3 in einen Nichtvertragsstaat ausgeführt werden sollen, ohne dass durch entsprechende Bescheinigung sichergestellt ist, dass die
 Chemikalien nur für in Buchstabe b bezeichnete Zwecke verwendet werden.
-SR 0.515.08
-
-Chemikalienkontrollverordnung
 
 Art. 30
-
-946.202.21
 
 Verbot der Übertragung und Gültigkeitsdauer
 
@@ -787,7 +782,7 @@ Art. 32
 Generalausfuhrbewilligung
 
 Für die Ausfuhr von Chemikalien der Listen 2 und 3 kann das SECO eine Generalausfuhrbewilligung (GAB) erteilen, wenn die Chemikalien für Endverwender mit
-Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ10 bestimmt sind.
+Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ11 bestimmt sind.
 Art. 33
 
 Voraussetzungen für die Generalausfuhrbewilligung
@@ -798,7 +793,7 @@ oder liechtensteinischen Handelsregister eingetragen ist, erteilt werden, wenn s
 nachweisen kann, dass:
 a.
 
-die Tätigkeiten des Endverwenders mit dem CWÜ11 vereinbar sind;
+die Tätigkeiten des Endverwenders mit dem CWÜ12 vereinbar sind;
 
 b.
 
@@ -813,11 +808,17 @@ sie eine zuverlässige firmeninterne Kontrolle bei der Ausfuhr von kontrollierte
 den letzten zwei Jahren rechtskräftig verurteilt worden sind wegen Widerhandlungen
 gegen:
 
-10
 11
 12
-13
-14
+
+SR 0.515.08
+SR 0.515.08
+
+11
+
+946.202.21
+
+Aussenhandel
 
 a.
 
@@ -826,21 +827,10 @@ das Güterkontrollgesetz vom 13. Dezember 1996,
 b.
 
 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes vom
-13. Dezember 199612, des Bundesgesetzes vom 25. Juni 198213 über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes vom 21. März
-200314.
+13. Dezember 199613, des Bundesgesetzes vom 25. Juni 198214 über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes vom 21. März
+200315.
 
-SR 0.515.08
-SR 0.515.08
-SR 514.51
-SR 946.201
-SR 732.1
-
-11
-
-946.202.21
 Art. 34
-
-Aussenhandel
 
 Auflagen
 
@@ -858,9 +848,8 @@ Hinweis versehen: «Diese Güter unterliegen internationalen Exportkontrollen»;
 
 b.
 
-alle für die Ausfuhr wesentlichen Unterlagen während fünf Jahren vom
-Datum der Zollabfertigung an aufbewahren und den zuständigen Behörden
-auf Verlangen aushändigen.
+alle für die Ausfuhr wesentlichen Unterlagen während fünf Jahren vom Datum der Zollabfertigung an aufbewahren und den zuständigen Behörden auf
+Verlangen aushändigen.
 
 Art. 35
 
@@ -888,11 +877,24 @@ Art. 37
 Inspektionen
 
 1 Meldungen können durch Inspektionen vor Ort überprüft werden.
-2 Meldungen
+2 Meldungen über die Produktion von Chemikalien der Liste 1 können neben In-
 
-über die Produktion von Chemikalien der Liste 1 können neben
-Inspektionen auch durch eigens installierte Instrumente vor Ort überprüft werden.
+spektionen auch durch eigens installierte Instrumente vor Ort überprüft werden.
+13
+14
+15
+
+12
+
+SR 514.51
+SR 946.201
+SR 732.1
+
+Chemikalienkontrollverordnung
+
 Art. 38
+
+946.202.21
 
 Inspektionsteam und Begleitequipe
 
@@ -901,13 +903,6 @@ Inspektionsteam und Begleitequipe
 senheit einer Begleitequipe statt. Diese setzt sich aus Vertretern der Bundesbehörden
 zusammen. Die Begleitequipe arbeitet eng mit den Vertretern der Inspektionsstätten
 zusammen.
-
-12
-
-Chemikalienkontrollverordnung
-
-946.202.21
-
 2 Die Leitung der Begleitequipe obliegt dem SECO, mit Ausnahme von Inspektio-
 
 nen im Verantwortungsbereich des VBS und im Umfeld von militärischen Anlagen.
@@ -961,18 +956,16 @@ eine Person zu benennen, die befugt ist, alle zur Durchführung der Inspektion e
 b.
 
 das Inspektionsteam in Bezug auf die Inspektionsstätte, die dort durchgeführten Tätigkeiten, die für die Inspektion notwendigen Sicherheitsmassnahmen und die dazugehörige Verwaltung und Logistik zu informieren;
-
-c.
-
-dem Inspektionsteam und der Begleitequipe Fernmeldeeinrichtungen,
-Arbeitsräume mit elektrischen Anschlüssen und die erforderlichen Transportmittel innerhalb der Inspektionsstätte zur Verfügung zu stellen, soweit
-dies für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
-
 13
 
 946.202.21
 
 Aussenhandel
+
+c.
+
+dem Inspektionsteam und der Begleitequipe Fernmeldeeinrichtungen, Arbeitsräume mit elektrischen Anschlüssen und die erforderlichen Transportmittel innerhalb der Inspektionsstätte zur Verfügung zu stellen, soweit dies
+für die ordnungsgemässe Durchführung der Inspektion erforderlich ist;
 
 d.
 
@@ -993,17 +986,15 @@ Inspektion geboten ist und dem keine Sicherheitsbedenken entgegenstehen;
 
 g.
 
-auf Verlangen der Leitung der Begleitequipe bei Inspektionen nach Artikel IX CWÜ15 Daten über alle Ausfahrbewegungen von Fahrzeugen zu
+auf Verlangen der Leitung der Begleitequipe bei Inspektionen nach Artikel IX CWÜ16 Daten über alle Ausfahrbewegungen von Fahrzeugen zu
 Land, zu Wasser und in der Luft zu sammeln oder die Begleitequipe hierbei
 zu unterstützen;
 
 h.
 
 dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige
-Weise darzulegen, dass Teile und Gegenstände der Inspektionsstätte, zu
-denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt
-wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem
-CWÜ verboten sind;
+Weise darzulegen, dass Teile und Gegenstände der Inspektionsstätte, zu denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem CWÜ
+verboten sind;
 
 i.
 
@@ -1012,8 +1003,7 @@ von Zweifelsfragen beizutragen;
 
 k.
 
-den Bundesbehörden die für die Aushandlung und den Abschluss von
-Inspektionsvereinbarungen erforderlichen Auskünfte zu erteilen.
+den Bundesbehörden die für die Aushandlung und den Abschluss von Inspektionsvereinbarungen erforderlichen Auskünfte zu erteilen.
 
 3 Die Verpflichteten tragen die ihnen aus der Durchführung der Inspektionen entste-
 
@@ -1027,20 +1017,26 @@ Art. 41
 
 Inspektionsbefugnisse
 
-1 Soweit es zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ16
+1 Soweit es zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ17
 
 erforderlich ist, ist das Inspektionsteam insbesondere befugt:
+a.
 
-15
 16
+17
 
 14
 
-a.
-
 Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
 
+SR 0.515.08
+SR 0.515.08
+
+Chemikalienkontrollverordnung
+
 b.
+
+946.202.21
 
 die nach dem CWÜ zugelassene Ausrüstung unter Berücksichtigung der in
 der Anlage bestehenden Sicherheitsvorschriften zu benützen;
@@ -1053,13 +1049,6 @@ d.
 
 Unterlagen, Akten und Aufzeichnungen einzusehen;
 
-SR 0.515.08
-SR 0.515.08
-
-Chemikalienkontrollverordnung
-
-946.202.21
-
 e.
 
 mit Einwilligung der Verpflichteten oder der Leitung der Begleitequipe Proben zu entnehmen;
@@ -1067,23 +1056,20 @@ mit Einwilligung der Verpflichteten oder der Leitung der Begleitequipe Proben zu
 f.
 
 Proben innerhalb der Inspektionsstätte mit der zugelassenen Ausrüstung zu
-analysieren oder Proben zur Analyse in von der Organisation festgelegte
-Laboratorien ausserhalb der Inspektionsstätte weiterzugeben;
+analysieren oder Proben zur Analyse in von der Organisation festgelegte Laboratorien ausserhalb der Inspektionsstätte weiterzugeben;
 
 g.
 
 in Anlagen, in denen eine bewilligte Produktion von Chemikalien der Liste 1
-stattfindet, Instrumente zur ständigen Überwachung dieser Anlagen zu
-installieren, soweit dies die Funktionalität nicht behindert, sowie Behälter
-für Fotografien, Pläne und sonstige Unterlagen zu lagern.
+stattfindet, Instrumente zur ständigen Überwachung dieser Anlagen zu installieren, soweit dies die Funktionalität nicht behindert, sowie Behälter für
+Fotografien, Pläne und sonstige Unterlagen zu lagern.
 
 2 Soweit es zur Durchführung von Inspektionen nach Artikel IX CWÜ erforderlich
 
 ist, ist das Inspektionsteam zudem insbesondere befugt:
 a.
 
-Grundstücke und Räume auch ausserhalb der üblichen Betriebs- und
-Geschäftszeiten zu betreten und zu besichtigen;
+Grundstücke und Räume auch ausserhalb der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
 
 b.
 
@@ -1129,6 +1115,12 @@ f.
 mit dem Inspektionsteam spezielle Verfahren und Vorgehensweisen zum
 Schutz sensitiver Anlageteile und Objekte auszuhandeln;
 
+15
+
+946.202.21
+
+Aussenhandel
+
 g.
 
 über Beschwerden zu entscheiden und diesen allenfalls aufschiebende Wirkung zu- oder abzuerkennen;
@@ -1137,16 +1129,10 @@ h.
 
 den Bericht mit den vorläufigen Feststellungen des Inspektionsteams entgegenzunehmen und den Verpflichteten eine Kopie zugänglich zu machen.
 
-15
-
-946.202.21
-
-Aussenhandel
-
 2 Die Haftung für Schäden, die auf widerrechtliches Verhalten der Bundesvertreter
 
 in der Begleitequipe zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz
-vom 14. März 195817.
+vom 14. März 195818.
 
 6. Abschnitt: Strafbestimmungen
 Art. 43
@@ -1169,11 +1155,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Chemikalienkontrollverordnung vom 3. September 199718;
+Chemikalienkontrollverordnung vom 3. September 199719;
 
 2.
 
-Chemikalienkontrollverordnung EVD vom 12. September 199719.
+Chemikalienkontrollverordnung EVD vom 12. September 199720.
 
 Art. 45
 
@@ -1187,9 +1173,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-17
 18
 19
+20
 
 16
 
@@ -1203,8 +1189,8 @@ Chemikalienkontrollverordnung
 Anhang
 (Art. 3)
 
-Chemikalienlisten20
-(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199721)
+Chemikalienlisten21
+(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199722)
 Liste 1A
 
 Toxische Chemikalien
@@ -1261,9 +1247,9 @@ Lewisit 3: Tris-(2-chlorvinyl)-arsin
 40334-69-8
 40334-70-1
 
-20
-
 21
+
+22
 
 2625-76-5
 505-60-2
@@ -1348,11 +1334,11 @@ und entsprechende alkylierte und protonierte Salze
 
 382-21-8
 
-3. BZ: 3-Chinuclidinylbenzilat (*)22
+3. BZ: 3-Chinuclidinylbenzilat (*)23
 
 6581-06-2
 
-22
+23
 
 18
 
