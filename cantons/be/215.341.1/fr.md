@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/120711/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -181,9 +181,9 @@ définitif qu'après avoir été inscrites au second.
 
 registre foncier sont régies par les instructions de la Direction de la justice, des affaires communales et
 des affaires ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie.
-4 Le Conseil-exécutif tranche en dernier ressort les litiges survenant entre le géomètre conservateur ou la
+4 Le Conseil-exécutif tranche en dernière instance cantonale [Teneur du 29. 10. 2008] les litiges survenant
 
-géomètre conservatrice et le bureau du registre foncier.
+entre le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier.
 Art. 12a [Introduit le 9. 8. 2000]
 Réquisition d'inscription et suppression des affaires en cours
 1 L'inscription au registre foncier des affaires en cours relevant de la couche d'information «biens-fonds»
@@ -3864,8 +3864,8 @@ Modifications
 9.8.2000 O
 ROB 00–61; en vigueur dès le 1. 10. 2000
 Dispositions transitoires
-
 Le conservateur ou la conservatrice du registre foncier impartit au mandant ou à la mandante, ou, à
+
 défaut, au propriétaire foncier ou à la propriétaire foncière, un délai approprié pour requérir l'inscription des
 affaires relevant de la couche d'information «biens-fonds» en cours mais non encore inscrites au registre
 foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur ou la géomètre conservatrice les
@@ -3877,3 +3877,6 @@ ROB 01–73; en vigueur dès le 1. 1. 2002
 26.1.2005 O
 ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
 l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
