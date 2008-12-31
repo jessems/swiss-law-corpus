@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.153.22"
 title: "Normalarbeitsvertrag für den Hausdienst"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/120471/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21806"
 format: "pdf"
 ---
@@ -368,7 +368,7 @@ oder er zur Entrichtung des Lohns verpflichtet, ohne dass die Arbeitnehmenden zu
 verpflichtet sind. Dies gilt insbesondere für die vereinbarte Arbeitszeit.
 Art. 27
 Zulagen
-1 Familien- und Kinderzulagen sind zusätzlich zum vereinbarten Lohn auszurichten.
+1 Familienzulagen [Fassung vom 17. 9. 2008] sind zusätzlich zum vereinbarten Lohn auszurichten.
 2 Sie dürfen weder bei der Festsetzung des Lohns berücksichtigt noch von diesem abgezogen werden.
 
 Art. 28
@@ -838,3 +838,6 @@ sind im Bruttolohn nicht inbegriffen.
 Anhang 2
 25.4.2007 V
 BAG 07–46, in Kraft am 1. 7. 2007
+Änderungen
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
