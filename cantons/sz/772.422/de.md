@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.422"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81580/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16551"
 format: "pdf-layout"
 ---
@@ -85,9 +85,9 @@ Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandes
 
 # C. Angelfischerei
 
-###### § 10 Freiangelfischerei
+###### § 10[^3] Freiangelfischerei
 
-Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
+Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
 ###### § 11 Patente
 
@@ -220,11 +220,11 @@ Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflicht
 
 ###### § 29 Inkraftsetzung
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^3] auf den 1. Januar 2008 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^4] auf den 1. Januar 2008 in Kraft.
 
 ###### § 30 Aufhebung
 
-Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 aufgehoben.[^4]
+Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 aufgehoben.[^5]
 
 ###### § 31 Veröffentlichung
 
@@ -277,5 +277,6 @@ Mittelmarkierung Bei mehr als 5 zusammengehängten Netzen: ein mindestens 5-l-Sc
 
 [^1]: GS 21-167.
 [^2]: SRSZ 772.421.1.
-[^3]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober 2007 genehmigt.
-[^4]: GS 19-12.
+[^3]: Fassung vom 13. November 2008; in Kraft getreten am 1. Januar 2009.
+[^4]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 18. Oktober 2007 genehmigt.
+[^5]: GS 19-12.
