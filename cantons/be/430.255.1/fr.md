@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.255.1"
 title: "Verordnung über die Anstellung und Gehälter an den Musikschulen"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116373/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21242"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ Ordonnance
 sur les conditions d'engagement et de rémunération dans les écoles
 de musique (OERM) [Teneur du 4. 6. 2008]
 Le Conseil-exécutif du canton de Berne,
-vu l’article 2, alinéa 3 de la loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) [RSB
-430.250] et l’article 10, alinéa 3 du décret du 24 novembre 1983 sur les écoles de musique et les
-conservatoires (DEM) [RSB 423.413], [Teneur du 4. 6. 2008]
+vu l'article 2, alinéa 3 de la loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) [RSB
+430.250] et l'article 10, alinéa 3 du décret du 24 novembre 1983 sur les écoles de musique et les
+conservatoires (DEM) [Abrogé par L du 8. 6. 2011 sur les écoles de musique (LEMu); RSB 432.31] , [Teneur du
+4. 6. 2008]
+
 sur proposition de la Direction de l'instruction publique,
 arrête:
 I. Dispositions générales
@@ -31,7 +33,7 @@ Droit applicable
 Sauf disposition contraire dans la présente ordonnance, le personnel enseignant ainsi que les titulaires de
 fonctions de direction des écoles de musique [Teneur du 4. 6. 2008] sont soumis aux dispositions du Code
 des obligations.
-II. Dispositions relatives à l’engagement [Teneur du 4. 6. 2008]
+II. Dispositions relatives à l'engagement [Teneur du 4. 6. 2008]
 Art. 3
 Mandat de l'enseignant ou de l'enseignante
 1 Le mandat du corps enseignant comprend l’ensemble des activités prévues aux articles 52 à 59 de
@@ -146,27 +148,29 @@ Les activités annexes du corps enseignant des écoles de musique sont régies p
 2 OSE.
 Art. 12
 Applicabilité du droit sur le personnel
-Le droit général sur le personnel du canton s'applique pour
+Le droit général sur le personnel s'applique pour [Teneur du 15. 10. 2008]
 a
 
 le droit aux allocations de renchérissement,
 
 b
 
-le droit aux allocations d'entretien,
+le droit aux allocations familiales, [Teneur du 15. 10. 2008]
 
 c
 
-le droit aux primes de fidélité,
+le droit aux allocations d'entretien, [Ancienne lettre b]
 
 d
 
-la jouissance du traitement après décès pour les membres de la famille.
+le droit aux primes de fidélité, [Ancienne lettre c]
+
+d
+
+la poursuite du versement du traitement aux membres de la famille. [Teneur du 15. 10. 2008]
 
 Art. 13
-Allocation pour enfant
-L'allocation pour enfant est régie par la loi cantonale sur les allocations pour enfants aux personnes
-salariées [RSB 832.71].
+... [Abrogé le 15. 10. 2008]
 Art. 14
 Classement du personnel enseignant des écoles de musique
 Le traitement du personnel enseignant des écoles de musique correspond à la classe de traitement 6.
@@ -200,9 +204,10 @@ Art. 22
 
 Prééminence du décret
 Jusqu'à la modification du décret du 24 novembre 1983 sur les écoles de musique et les conservatoires
-[RSB 423.413], les écoles de musique et les conservatoires sont habilités à subordonner la progression du
+[Abrogé par L du 8. 6. 2011 sur les écoles de musique (LEMu); RSB 432.31] , les écoles de musique et les
 
-traitement à partir du 17e échelon aux prestations fournies par l'enseignant ou l'enseignante.
+conservatoires sont habilités à subordonner la progression du traitement à partir du 17e échelon aux
+prestations fournies par l'enseignant ou l'enseignante.
 Art. 23
 Principe de transfert
 Le passage de l'ancien au nouveau système de rémunération s'effectue conformément aux dispositions
@@ -635,6 +640,10 @@ Nombre d'élèves
 Appendice
 4.6.1997 O
 ROB 97–48; en vigueur dès le 1. 8. 1997
-Modification
+Modifications
 4.6.2008 O
 ROB 08–69; en vigueur dès le 1. 8. 2008
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+15.10.2008 O
+ROB 08–114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
