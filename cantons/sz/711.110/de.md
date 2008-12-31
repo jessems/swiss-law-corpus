@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "711.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84937/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17214"
 format: "pdf-layout"
 ---
@@ -274,13 +274,13 @@ Die kantonale Umweltschutzfachstelle kann gegen Verfügungen und Entscheide der 
 
 <sup>3</sup> Das zuständige Departement gibt Kontrollausweise ab.
 
-###### § 35 6. Ersatzvornahme
+###### § 35[^7] 6. Ersatzvornahme
 
 <sup>1</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch.
 
 <sup>2</sup> Vernachlässigt eine Gemeinde die ihr obliegenden Verpflichtungen, verfügt oder erlässt das zuständige Departement nach erfolgloser Mahnung und gleichzeitiger Androhung der Ersatzvornahme die notwendigen Massnahmen. Die Kosten trägt die säumige Gemeinde.
 
-<sup>3</sup> Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement kann die betroffene Gemeinde nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben. Dieser entscheidet endgültig.
+<sup>3</sup> Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement kann die betroffene Gemeinde nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
 
 # VI. Straf-, Übergangs- und Schlussbestimmungen
 
@@ -306,7 +306,7 @@ Abfallreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursach
 
 ###### § 39 3. Aufhebung von Erlassen
 
-Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Umweltschutz vom 18. September 1985[^7] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Umweltschutz vom 18. September 1985[^8] aufgehoben.
 
 ###### § 40 4. Inkrafttreten
 
@@ -314,14 +314,15 @@ Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zu
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^8] den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^9] den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 19-603 mit Änderung vom 19. September 2007 (PBG, GS 21-146b).
+[^1]: GS 19-603 mit Änderungen vom 19. September 2007 (PBG, GS 21-146b) und vom 24. Oktober 2007 (VRP, GS 21-148h).
 [^2]: SR 814.01.
 [^3]: SRSZ 100.000.
 [^4]: SR 814.49.
 [^5]: Abs. 1 in der Fassung vom 19. September 2007.
 [^6]: SRSZ 210.100.
-[^7]: GS 17-707.
-[^8]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
-[^9]: 1. Januar 2001 (Abl 2000 1900). Änderung vom 19. September 2007 ist am 1. Juli 2008 (Abl 2008 1314) in Kraft getreten.
+[^7]: Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+[^8]: GS 17-707.
+[^9]: Vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation am 21. September 2000 genehmigt
+[^10]: 1. Januar 2001 (Abl 2000 1900). Inkrafttreten der Änderungen: vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
