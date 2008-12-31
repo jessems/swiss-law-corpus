@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107788/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -200,11 +200,11 @@ Distances conformes à l'usage local
 Dans les lieux où, en vertu de la tradition ou du droit existant, les bâtiments sont construits en ordre
 contigu ou ne sont séparés que par des distances réduites (ordre presque contigu), l'ordre usuel sera
 maintenu dans la mesure exigée par la sauvegarde de l'originalité du lieu.
-Art. 16
+Art. 16 [Teneur du 4. 6. 2008]
 Distance par rapport aux routes publiques
 La distance d'un ouvrage par rapport à la voie publique et les constructions et éléments de constructions
-tolérés dans les limites de cette distance sont régis par les dispositions de la loi sur la construction et
-l'entretien des routes [RSB 732.11].
+tolérés dans les limites de cette distance sont régis par les dispositions de la loi du 4 juin 2008 sur les
+routes (LR) [RSB 732.11].
 VI. Nombre des niveaux, hauteur du bâtiment
 Art. 17
 Nombre des niveaux
@@ -362,3 +362,6 @@ du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 fév
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
+4.6.2008 D
+ROB 08–132 (II.); D concernant la procédure d’octroi du permis de construire (DPC); en vigueur dès le 1.
+1. 2009
