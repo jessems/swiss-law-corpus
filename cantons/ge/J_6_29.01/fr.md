@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178563/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/178564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -28,9 +28,7 @@ Art. 1 But
 Le présent règlement a pour but de préciser :
 a) les conditions d’autorisation et de surveillance des structures de la petite enfance, des familles d’accueil et des structures de coordination au sens de l’ordonnance fédérale
 réglant le placement d’enfants à des fins d’entretien et en vue d’adoption, du 19 octobre 1977 (ci-après : l’ordonnance fédérale);
-b) les conditions d’octroi des subventions accordées aux communes au titre du soutien aux structures d’accueil de la petite enfance et aux structures de coordination de l’accueil
-familial à la journée;
-c) la mission de la commission cantonale et de l’observatoire de la petite enfance.
+b) la mission de la commission cantonale et de l’observatoire de la petite enfance. (3)
 Art. 2 Autorité d'application et d'exécution
 1 Le département de l'instruction publique (ci-après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de surveillance au sens de
 l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
@@ -61,7 +59,7 @@ employeur et à l’autorité communale concernée. Elle comprend l’indication
 nombre de postes de personnel éducatif correspondant à la capacité d’accueil.
 2 La personne titulaire de l'autorisation est responsable devant l’autorité de surveillance; elle doit veiller au respect des conditions mises à la délivrance de l’autorisation ainsi qu'aux
 directives.
-3 Elle est en outre garante de la mise en oeuvre du projet éducatif.
+3 Elle est en outre garante de la mise en œuvre du projet éducatif.
 Art. 7 Réactualisation de l'autorisation
 1 Tout changement de direction ou de responsable pédagogique est soumis à l’autorisation de l’autorité de surveillance.
 2 Il en va de même de tout projet de modification des locaux, des horaires d'ouverture, de l’âge et du nombre d'enfants pouvant être accueillis.
@@ -98,8 +96,8 @@ les conditions de logement offrent toute garantie que l’enfant placé bénéfi
 développement et que le bien-être des autres enfants vivant dans la famille sera sauvegardé.
 3 Par ailleurs, les requérantes et requérants doivent être majeurs, avoir l’expérience de l’éducation d’enfants, présenter un extrait du casier judiciaire, maîtriser la langue française
 parlée et répondre aux exigences de formation de l’article 16 du présent règlement.
-
 4 L’autorisation délivrée par l’autorité de surveillance est établie pour une durée limitée et indique explicitement le nom de la personne qui assure le travail d’accueil et le nombre
+
 maximum d’enfants pouvant être accueillis simultanément.
 Art. 11 Surveillance des familles d'accueil
 1 L'autorité de surveillance fait, au domicile des familles d'accueil, des visites aussi fréquentes que nécessaire, mais au moins une visite par an.
@@ -155,35 +153,10 @@ répondant aux exigences d'admission du certificat romand de coordinateur de ré
 2 Les coordinatrices et coordinateurs responsables doivent être titulaires du certificat mentionné à l'alinéa 1 ou attester d’une formation équivalente, avec au minimum deux années
 d'expérience professionnelle dans le domaine de l'éducation ou de l'appui social aux familles.
 
-Chapitre V Subventions cantonales
-Art. 18 Conditions d’octroi
-1 Les subventions cantonales prévues à l’article 12 de la loi sont destinées en priorité à soutenir l’exploitation et le développement des structures d’accueil à prestations élargies de
-type crèche ou espace de vie enfantine (caractérisées par un horaire hebdomadaire de plus de 40 heures, avec repas de midi, et une ouverture annuelle sur au moins 45 semaines).
-2 Les structures d’accueil pour lesquelles les communes peuvent solliciter les subventions cantonales doivent être autorisées par l’autorité cantonale de surveillance, être reconnues
-sans but lucratif, être ouvertes à tous les enfants sans distinction, être subventionnées par la commune concernée et justifier de manière explicite du respect des exigences de l'article7,
-alinéa 4, lettre f, de la loi.
-3 Les communes qui subventionnent une crèche familiale ou une structure de coordination de l’accueil familial à la journée ayant fixé la participation financière des parents en fonction
-de leur capacité économique peuvent bénéficier des contributions ordinaires et extraordinaires prévues pour les structures d’accueil.
-Art. 19 Demande
-1 La demande de subvention, accompagnée des pièces justificatives, doit être adressée à l’autorité de surveillance.
-2 Les demandes présentées par un ensemble de communes pour des structures d’accueil qu’elles subventionnent en commun, sont examinées en fonction de l'engagement financier
-de chacune d'entre elles.
-Art. 20 Forfait annuel et supplément péréquatif
-1 Les communes obtiennent une contribution ordinaire d’exploitation correspondant à un forfait annuel par place offerte pour les structures d’accueil qu’elles subventionnent. Le nombre
-de places offertes correspond à la capacité d’accueil établie par l’autorité de surveillance et figurant sur l’autorisation d’exploitation.
-2 Le montant du forfait annuel est fixé à 250 F au minimum. Il est réexaminé chaque année par le Conseil d'Etat en fonction des possibilités budgétaires.
-3 Le supplément péréquatif octroyé aux communes financièrement faibles représente un montant compris entre 2 et 5 fois le forfait annuel de base, en fonction de l’indice de capacité
-financière de chaque commune concernée.
-Art. 21 Contributions extraordinaires lors de la création de nouvelles places
-1 La contribution extraordinaire pour les nouvelles places représente un montant correspondant à 5 à 10 fois le forfait annuel.
-2 Elle est unique pour les communes qui ne bénéficient pas du supplément péréquatif et est versée durant cinq ans, de manière linéairement dégressive, aux communes qui bénéficient
-du supplément péréquatif.
-3 Elle est déterminée en fonction de l’indice de capacité financière de chaque commune concernée.
-Art. 22 Subvention d’investissement
-La demande de subvention doit comporter le descriptif précis du projet et tout document utile à son examen.
+Chapitre V(3)
+[Art. 18, 19, 20, 21, 22] (3)
 
 Chapitre VI Commission cantonale de la petite enfance
-
 Art. 23 Compétences et mission
 1 La commission émet des préavis et peut formuler des recommandations ou énoncer toute proposition utile concernant la politique de la petite enfance.
 2 Elle favorise la communication et la coordination entre les instances, services ou partenaires privés et publics qui agissent dans le domaine de la petite enfance.
@@ -206,9 +179,10 @@ b) de 3 représentants des communes, à savoir :
 c) de 4 représentants des services spécialisés du département de l’instruction publique, à savoir :
 1° 1 représentant du service d’évaluation des lieux de placement (2),
 2° 1 représentant de la division petite enfance du service de santé de la jeunesse,
-3° 1 représentant du service de la recherche en éducation,;
+3° 1 représentant du service de la recherche en éducation,
 4° 1 représentant de l’école d’éducatrices et éducateurs du jeune enfant;
 d) de 6 représentants des associations ou employeurs privés actifs dans le secteur de la petite enfance, à savoir :
+
 1° 1 représentant de Pro Juventute-Genève,
 2° 2 représentants des associations d’accueil familial à la journée,
 3° 1 représentant de l'association des crèches d’entreprises,
@@ -229,8 +203,7 @@ Art. 27 Rôle de l’office de la jeunesse
 1 La direction générale de l’office de la jeunesse, en tant qu’autorité de surveillance, tient à jour :
 a) le répertoire des structures d’accueil de la petite enfance et des structures de coordination de l’accueil familial à la journée autorisées et soumises à surveillance;
 b) le répertoire des familles d’accueil à la journée autorisées;
-c) le répertoire des projets d’ouverture de nouvelles structures d’accueil ou d’augmentation de la capacité d’accueil;
-d) le répertoire des données annuelles sur les subventions accordées et des dimensions financières du soutien public à l’accueil de la petite enfance.
+c) le répertoire des projets d’ouverture de nouvelles structures d’accueil ou d’augmentation de la capacité d’accueil.
 2 Elle transmet régulièrement au service de la recherche en éducation les données statistiques résultant de l’activité administrative de ses services.
 Art. 28 Rôle du service de la recherche en éducation
 1 Le service de la recherche en éducation anime, en collaboration avec la direction générale de l’office de la jeunesse, un observatoire cantonal de la petite enfance.
@@ -256,6 +229,9 @@ Art. 30 Mesures transitoires
 1 Les structures de coordination de l’accueil familial à la journée existantes au moment de l’entrée en vigueur du présent règlement disposent d’un délai de trois ans pour s’adapter et
 répondre à l’ensemble des exigences qui y sont énoncées.
 2 Dès l’entrée en vigueur du contrat-cadre prévu à l’article 10, alinéa 4, de la loi, seules les familles d’accueil engagées par une structure de coordination peuvent être autorisées.
+Modification du 18 décembre 2008
+
+3 Le délai fixé à l'alinéa 1 est prolongé jusqu'au 31 décembre 2009. (3)
 Art. 31 Entrée en vigueur
 Le présent règlement entre en vigueur dès le lendemain de sa parution dans la Feuille d'avis officielle.
 
@@ -277,10 +253,14 @@ Entrée en vigueur
 
 20.02.2007
 11.11.2008
+18.12.2008
 
 20.02.2007
 11.11.2008
+01.01.2009
 
 Modifications :
 1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
 2. n.t. : rectification selon 7C/1, B 2 05 (25/1c 1°)
+3. n. : 30/3;
+a. : 1/b (d. : 1/c >> 1/b), chap. V, 18, 19, 20, 21, 22, 27/1d
