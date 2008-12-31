@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114394/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -229,7 +229,8 @@ des actions d'évaluation et
 
 c
 
-des travaux préparatoires pour la nomination des professeurs et professeures ordinaires.
+des travaux préparatoires pour l'engagement [Teneur du 2. 4. 2008] des professeurs et
+professeures ordinaires.
 
 Art. 14
 Informations, propositions
@@ -237,8 +238,8 @@ Les membres de la communauté universitaire sont informés des affaires les conc
 l'Université, les décanats, les instituts et les autres services compétents. Ils peuvent également interroger
 ces services et leur soumettre des propositions.
 Art. 15
-Institutions sociales ou culturelles
 
+Institutions sociales ou culturelles
 1 L'Université peut gérer ou soutenir des institutions sociales ou culturelles ouvrant pour les membres de
 
 la communauté universitaire.
@@ -262,10 +263,14 @@ si la présente loi ou ses textes d'application ne fixent pas de dispositions pa
 2 Le Grand Conseil fixe par voie de décret les principes de la réglementation applicable en matière de
 
 traitements.
-3 Le Conseil-exécutif règle par voie d'ordonnance les modalités d'application concernant les traitements et
+3 Le Conseil-exécutif règle par voie d’ordonnance les modalités d’application concernant les traitements
 
-l'engagement. Pour le personnel exerçant des activités de recherche et d'enseignement, il peut prévoir des
-termes et des délais de résiliation dérogeant à la loi sur le personnel.
+et l’engagement. Pour le personnel exerçant des activités de recherche et d’enseignement, il peut prévoir
+des réglementations dérogeant à la loi sur le personnel; cela vaut pour la durée des rapports de travail
+d’employé, le montant du traitement dans le cadre des plafonds légaux, les termes et les délais de
+résiliation des rapports de travail d’employé ainsi que les conséquences de cette résiliation. [Teneur du 2.
+4. 2008]
+
 Art. 19
 Activité annexe
 1 Le personnel universitaire ne peut exercer d'activité annexe sans autorisation. Cette activité ne doit pas
@@ -302,9 +307,9 @@ la formation complémentaire spécialisée et interdisciplinaire de son personne
 2 Lorsqu'un enseignant ou une enseignante manque de compétences didactiques, il ou elle est astreinte à
 
 suivre une formation complémentaire correspondante.
+
 2.2 Corps enseignant
 Art. 21
-
 Catégories
 1 Le corps enseignant comprend
 
@@ -344,7 +349,7 @@ une activité de recherche ou de formation.
 
 Art. 23
 Professorat ordinaire
-1. Nomination
+1. Engagement [Teneur du 2. 4. 2008]
 1 Les charges de professorat ordinaire ne sont pourvues que s'il est établi que l'engagement d'un
 
 professeur ou d'une professeure répond à un besoin.
@@ -357,10 +362,10 @@ ordinaires qui ne sont pas rattachés à une faculté.
 avec les candidats ou candidates.
 Art. 24
 2. Participation au financement du rachat à la caisse de pension
-1 Lors de la nomination à un professorat ordinaire, l'Université peut exceptionnellement aider la personne
+1 Lors de l'engagement [Teneur du 2. 4. 2008] à un professorat ordinaire, l'Université peut
 
-nommée à financer la somme de rachat qu'elle doit verser à la caisse de pension en lui consentant un prêt
-d'un montant approprié.
+exceptionnellement aider la personne nommée à financer la somme de rachat qu'elle doit verser à la
+caisse de pension en lui consentant un prêt d'un montant approprié.
 2 Le Grand Conseil définit par voie de décret les principes régissant l'octroi de prêts.
 
 Art. 25
@@ -373,13 +378,13 @@ association pour défendre leurs intérêts. L'association exerce leurs droits d
 2.3 Assistants et assistantes
 Art. 27
 Principes
+
 1 Les assistants et les assistantes participent aux activités d'enseignement, de recherche et de services
 
 de l'Université.
 2 Ils sont autorisés à consacrer une partie adéquate de leur temps de travail à une formation
 
 complémentaire et à des travaux scientifiques personnels, notamment à la préparation d'une thèse ou d'un
-
 mémoire d'habilitation.
 3 Les assistants et les assistantes sont engagés pour une durée déterminée.
 4 Le Conseil-exécutif définit les catégories d'assistants et d'assistantes.
@@ -448,7 +453,6 @@ autres membres de la communauté universitaire.
 3 L'Université perçoit une taxe auprès des membres de l'Association des étudiants et des étudiantes pour
 
 en financer les activités.
-
 III. Organisation
 1. Dispositions générales
 Art. 33
@@ -547,7 +551,6 @@ représenter au sénat.
 consultative.
 Art. 36
 Compétences
-
 1 Le sénat
 
 a
@@ -582,8 +585,8 @@ ordinaire;
 
 h
 
-fait des propositions pour la désignation ou la nomination des membres de la direction de
-l'Université;
+fait des propositions pour la désignation ou l'engagement [Teneur du 2. 4. 2008] des membres de
+la direction de l'Université;
 
 i
 
@@ -667,7 +670,8 @@ gère le patrimoine de l'Université;
 
 g
 
-nomme le personnel universitaire à l'exception des professeurs et professeures ordinaires;
+engage [Teneur du 2. 4. 2008] le personnel universitaire à l'exception des professeurs et
+professeures ordinaires;
 
 h
 
@@ -794,10 +798,10 @@ l'Université.
 Art. 50
 ... [Abrogé le 8. 9. 2004]
 IV. Collaboration de l'Université avec des tiers
+
 Art. 51
 Conventions, participation
 Afin de s'acquitter au mieux de sa mission, l'Université peut
-
 a
 
 conclure des conventions avec des tiers;
@@ -834,10 +838,10 @@ exécutif de trancher.
 Art. 54
 2. Rapports avec l'Université
 1 Les hôpitaux universitaires sont soumis à la législation sur les hôpitaux.
-2 La nomination et le statut des professeurs et professeures ordinaires qui exercent dans les hôpitaux
+2 L'engagement [Teneur du 2. 4. 2008] et le statut des professeurs et professeures ordinaires qui exercent
 
-universitaires sont soumis à la présente loi. L'activité privée des médecins est régie par la législation sur
-les hôpitaux.
+dans les hôpitaux universitaires sont soumis à la présente loi. L'activité privée des médecins est régie par
+la législation sur les hôpitaux.
 3 L'engagement et le statut des collaborateurs et collaboratrices investis d'un mandat universitaire et
 
 exerçant dans les hôpitaux universitaires sont régis par la réglementation de ces hôpitaux. Les statuts de
@@ -859,8 +863,8 @@ les décisions en matière d'organisation;
 
 b
 
-la nomination des professeurs et professeures ordinaires qui exercent dans les hôpitaux
-universitaires;
+l'engagement [Teneur du 2. 4. 2008] des professeurs et professeures ordinaires qui exercent dans
+les hôpitaux universitaires;
 
 c
 
@@ -942,10 +946,10 @@ Art. 61
 Gestion des postes
 Dans le cadre des moyens à sa disposition, l'Université gère les postes occupés par le personnel
 universitaire selon un système qui lui est propre.
+
 Art. 62 [Teneur du 19. 6. 2003]
 Compte spécial
 1 L'Université tient un compte spécial.
-
 2 Le Grand Conseil déclare le plan intégré «mission-financement» obligatoire pour une ou plusieurs
 
 années.
@@ -1001,6 +1005,7 @@ Services permanents
 1 L'Université prélève des émoluments [Teneur du 8. 9. 2004] pour les services permanents qu'elle fournit.
 
 En règle générale, les taxes doivent couvrir la totalité des coûts et s'aligner sur les tarifs du marché.
+
 2 La Direction de l'instruction publique fixe les tarifs auxquels ces services sont rétribués. Elle peut
 
 déclarer obligatoires des conventions tarifaires conclues avec les services de santé ou avec les services
@@ -1092,8 +1097,7 @@ désigne le recteur ou la rectrice ainsi que les vice-recteurs ou vice-rectrices
 
 f
 
-nomme le directeur ou la directrice académique et le directeur administratif ou la directrice
-administrative;
+engage le directeur administratif ou la directrice administrative; [Teneur du 2. 4. 2008]
 
 g
 
@@ -1101,7 +1105,7 @@ statue sur la création, la modification et la suppression des charges de profes
 
 h
 
-nomme les professeurs et les professeures ordinaires.
+engage [Teneur du 2. 4. 2008] les professeurs et les professeures ordinaires.
 
 3 Il remplit les autres tâches qui lui sont assignées par voie de loi ou de décret.
 
@@ -1136,11 +1140,9 @@ Recours
 1 Recours peut être formé auprès d'une commission de recours contre les décisions émanant des
 
 organes des facultés ou d'autres unités administratives.
-2 Recours peut être formé auprès de la Direction de l'instruction publique contre les décisions sur recours
+2 Recours peut être formé auprès du Tribunal administratif contre les décisions sur recours émanant de la
 
-émanant de la commission de recours. La Direction de l'instruction publique statue en dernier ressort à
-moins que le recours de droit administratif ne soit recevable selon la loi sur la procédure et la juridiction
-administratives. [RSB 155.21]
+commission de recours. [Teneur du 10. 4. 2008]
 3 Recours peut être formé auprès de la Direction de l'instruction publique contre les décisions émanant du
 
 sénat ou de la direction de l'Université.
@@ -1187,7 +1189,7 @@ les activités annexes,
 
 d
 
-la procédure de nomination des professeurs et professeures ordinaires,
+la procédure d'engagement [Teneur du 2. 4. 2008] des professeurs et professeures ordinaires,
 
 e
 
@@ -1317,3 +1319,7 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
+2.4.2008 L
+ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009

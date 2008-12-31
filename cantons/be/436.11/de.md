@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114394/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -221,7 +221,8 @@ der Evaluation und
 
 c
 
-der Vorbereitung der Ernennung von ordentlichen Professorinnen und Professoren.
+der Vorbereitung der Anstellung [Fassung vom 2. 4. 2008] von ordentlichen Professorinnen und
+Professoren.
 
 Art. 14
 Information, Anträge
@@ -236,7 +237,6 @@ Einrichtungen unterstützen.
 2 Das Universitätsstatut regelt das Nähere.
 
 Art. 16
-
 Beratung
 Die Universität bietet Beratung und Information an zur Studiengestaltung, zum wirksamen Lernen und
 Lehren sowie zur Bewältigung von Schwierigkeiten im Studium.
@@ -257,8 +257,10 @@ Dienstrecht.
 Dekret fest.
 3 Der Regierungsrat regelt das Nähere zum Gehalt und zur Anstellung durch Verordnung. Er kann für die
 
-in Forschung und Lehre tätigen Mitarbeiterinnen und Mitarbeiter Fristen und Termine für die Beendigung
-des Angestelltenverhältnisses vorsehen, die vom Personalgesetz abweichen.
+in Forschung und Lehre tätigen Mitarbeiterinnen und Mitarbeiter Regelungen vorsehen, die vom
+Personalgesetz abweichen; dies gilt für Befristungen des Angestelltenverhältnisses, die Bemessung des
+Gehalts innerhalb der gesetzlichen Höchstbeträge, Fristen und Termine für die Beendigung des
+Angestelltenverhältnisses sowie Folgen von dessen Beendigung. [Fassung vom 2. 4. 2008]
 Art. 19
 Nebenbeschäftigung
 1 Nebenbeschäftigungen sind bewilligungspflichtig. Sie dürfen die dienstliche Tätigkeit und den
@@ -334,21 +336,22 @@ Forschungs- und Bildungsurlaube
 
 Art. 23
 Ordentliche Professorinnen und Professoren
-1. Ernennung
+1. Anstellung [Fassung vom 2. 4. 2008]
 1 Die Besetzung einer ordentlichen Professur setzt einen Bedarfsnachweis voraus.
 2 Die Fakultät schlägt geeignete Kandidatinnen oder Kandidaten vor. Bei nichtfakultären ordentlichen
 
 Professuren bestimmt das Universitätsstatut, welches Organ oder welche Kommission für die Vorbereitung
 zuständig ist.
-3 Die Universitätsleitung führt nach Absprache mit der Erziehungsdirektion die Ernennungsverhandlung
+3 Die Universitätsleitung führt nach Absprache mit der Erziehungsdirektion die Anstellungsverhandlung
 
-mit der Kandidatin oder dem Kandidaten.
+[Fassung vom 2. 4. 2008] mit der Kandidatin oder dem Kandidaten.
+
 Art. 24
 2. Beitrag an den Einkauf in die Pensionskasse
-1 Die Universität kann bei der Ernennung von ordentlichen Professorinnen und Professoren
+1 Die Universität kann bei der Anstellung [Fassung vom 2. 4. 2008] von ordentlichen Professorinnen und
 
-ausnahmsweise einen angemessenen Beitrag als Darlehen an den Einkauf in die Pensionskasse
-gewähren.
+Professoren ausnahmsweise einen angemessenen Beitrag als Darlehen an den Einkauf in die
+Pensionskasse gewähren.
 2 Der Grosse Rat legt die Grundsätze durch Dekret fest.
 
 Art. 25
@@ -370,8 +373,8 @@ Arbeiten zu verwenden, namentlich für Promotion und Habilitation.
 4 Der Regierungsrat legt die Kategorien der Assistentinnen und Assistenten fest.
 
 Art. 28
-Interessenvertretung
 
+Interessenvertretung
 Die Assistentinnen und Assistenten können sich zur Wahrung ihrer Interessen in einem Verein
 zusammenschliessen. Dieser nimmt ihre Mitwirkungs- und Mitbestimmungsrechte wahr.
 3 Studierende
@@ -559,7 +562,8 @@ Veränderung und Aufhebung von ordentlichen Professuren verbunden ist;
 
 h
 
-stellt Antrag für die Wahl beziehungsweise Ernennung der Mitglieder der Universitätsleitung;
+stellt Antrag für die Wahl beziehungsweise Anstellung [Fassung vom 2. 4. 2008] der Mitglieder der
+Universitätsleitung;
 
 i
 
@@ -643,8 +647,8 @@ verwaltet das Vermögen der Universität;
 
 g
 
-ernennt die Mitarbeiterinnen und Mitarbeiter mit Ausnahme der ordentlichen Professorinnen und
-Professoren;
+stellt die Mitarbeiterinnen und Mitarbeiter mit Ausnahme der ordentlichen Professorinnen und
+Professoren an; [Fassung vom 2. 4. 2008]
 
 h
 
@@ -731,7 +735,6 @@ Dekanin oder Dekan
 2 Sie oder er ist für alle fakultären Angelegenheiten zuständig, die keinem anderen Organ übertragen
 
 sind.
-
 3 Die Amtsdauer der Dekanin oder des Dekans beträgt mindestens zwei Jahre. Wiederwahl ist möglich.
 4 Das Fakultätsreglement regelt die Entlastung der Dekanin oder des Dekans.
 
@@ -789,10 +792,10 @@ Forschung und Lehre nicht beeinträchtigen.
 3 Der Regierungsrat sieht bei Aufträgen ab einer bestimmten Auftragssumme eine Genehmigungspflicht
 
 vor.
+
 4 Er bezeichnet die Organisationseinheiten, die ein ständiges Dienstleistungsangebot gegenüber der
 
 Öffentlichkeit aufrechterhalten müssen, und umschreibt dessen Umfang.
-
 Art. 53 [Fassung vom 5. 6. 2005]
 Universitätsspitäler
 1. Aufgabenübertragung
@@ -806,10 +809,10 @@ Aufgaben in Lehre und Forschung ab.
 Art. 54
 2. Verhältnis zur Universität
 1 Die Universitätsspitäler unterstehen der Spitalgesetzgebung.
-2 Für die Ernennung und das Angestelltenverhältnis der in den Universitätsspitälern tätigen ordentlichen
+2 Für die Anstellung [Fassung vom 2. 4. 2008] und das Angestelltenverhältnis der in den
 
-Professorinnen und Professoren gilt dieses Gesetz. Die privatärztliche Tätigkeit richtet sich nach den
-Bestimmungen der Spitalgesetzgebung.
+Universitätsspitälern tätigen ordentlichen Professorinnen und Professoren gilt dieses Gesetz. Die
+privatärztliche Tätigkeit richtet sich nach den Bestimmungen der Spitalgesetzgebung.
 3 Für die Anstellung und das Angestelltenverhältnis der in den Universitätsspitälern tätigen
 
 Mitarbeiterinnen und Mitarbeiter mit universitärem Auftrag gelten die Bestimmungen der
@@ -831,8 +834,8 @@ Entscheidungen über die Organisation,
 
 b
 
-der Ernennung der in den Universitätsspitälern tätigen ordentlichen Professorinnen und
-Professoren,
+der Anstellung [Fassung vom 2. 4. 2008] der in den Universitätsspitälern tätigen ordentlichen
+Professorinnen und Professoren,
 
 c
 
@@ -863,9 +866,9 @@ V. Hochschulplanung und Finanzierung
 Art. 57
 Finanzrecht
 Für den Finanzhaushalt der Universität gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine
+
 besonderen Vorschriften enthält.
 Art. 58
-
 Hochschulplanung
 1. Grundsatz
 1 Die Hochschulplanung ist eine gemeinsame Aufgabe von Kanton und Universität.
@@ -927,10 +930,10 @@ Vereinbarungen über Hochschulbeiträge
 2 Die Beiträge sind unter angemessener Berücksichtigung der Kosten der einzelnen Studiengänge und
 
 der Standortvorteile grundsätzlich kostendeckend festzulegen.
+
 Art. 65
 Gebühren für die Ausbildung [Fassung vom 29. 11. 2000]
 1 Die Universität erhebt für ihre Leistungen in der Ausbildung Gebühren.
-
 2 Die Studiengebühren betragen 500 bis 1000 Franken pro Semester. [Fassung vom 29. 11. 2000]
 3 Für Studierende, welche die durch das Studienreglement vorgesehene Studiendauer ohne wichtigen
 
@@ -997,6 +1000,7 @@ eigenen selbständigen Rechnung. [Fassung vom 30. 4. 1997]
 Zinserträge finanziert. Im Falle von Überschüssen kann die Universität damit besondere
 Forschungsvorhaben finanzieren. [Fassung vom 30. 4. 1997]
 Art. 70
+
 Erträge aus Immaterialgüterrechten [Fassung vom 19. 6. 2003]
 1 Als Drittmittel gelten die Erträge aus der Verwertung von Immaterialgüterrechten, die im Rahmen des
 
@@ -1051,8 +1055,7 @@ wählt die Rektorin oder den Rektor und die Vizerektorinnen oder Vizerektoren;
 
 f
 
-ernennt die akademische Direktorin oder den akademischen Direktor und die
-Verwaltungsdirektorin oder den Verwaltungsdirektor;
+stellt die Verwaltungsdirektorin oder den Verwaltungsdirektor an; [Fassung vom 2. 4. 2008]
 
 g
 
@@ -1060,7 +1063,7 @@ beschliesst über die Schaffung, Veränderung und Aufhebung von ordentlichen Pro
 
 h
 
-ernennt die ordentlichen Professorinnen und Professoren.
+stellt die ordentlichen Professorinnen und Professoren an. [Fassung vom 2. 4. 2008]
 
 3 Er erfüllt die weiteren Aufgaben, die ihm durch Gesetz und Dekret übertragen sind.
 
@@ -1087,19 +1090,18 @@ die Studienreglemente.
 eidgenössischen Behörde übertragen sind.
 VII. Verfahren, Rechtspflege, Straf- und Disziplinarrecht [Fassung vom 8. 9. 2004]
 Art. 75
+
 Verfahren
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gilt das Gesetz über die
 Verwaltungsrechtspflege [BSG 155.21].
-
 Art. 76
 Rechtsweg
 1 Gegen Verfügungen der Organe der Fakultäten und der weiteren Organisationseinheiten kann
 
 Beschwerde bei einer Rekurskommission erhoben werden.
-2 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde bei der Erziehungsdirektion
+2 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
-erhoben werden. Diese entscheidet endgültig, soweit nicht nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege die Verwaltungsgerichtsbeschwerde zulässig ist.
+geführt werden. [Fassung vom 10. 4. 2008]
 3 Gegen Verfügungen des Senats und der Universitätsleitung kann Beschwerde bei der
 
 Erziehungsdirektion geführt werden.
@@ -1149,7 +1151,8 @@ die Nebenbeschäftigungen,
 
 d
 
-das Verfahren für die Ernennung der ordentlichen Professorinnen und Professoren,
+das Verfahren für die Anstellung [Fassung vom 2. 4. 2008] der ordentlichen Professorinnen und
+Professoren,
 
 e
 
@@ -1256,3 +1259,8 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+2.4.2008 G
+Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
+
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
