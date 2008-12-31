@@ -5,22 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/670"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 24. Oktober 2006 über die Verhinderung von Geldwäscherei und Terrorismusfinanzierung im Privatversicherungsbereich (Geldwäschereiverordnung-FINMA 2, GwV-FINMA 2)"
 short: "GwV-FINMA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des BPV
-über die Bekämpfung der Geldwäscherei
-
 955.032
+Verordnung
+der Eidgenössischen Finanzmarktaufsicht
+über die Verhinderung von Geldwäscherei und
+Terrorismusfinanzierung im Privatversicherungsbereich
+(Geldwäschereiverordnung-FINMA 2, GwV-FINMA 2)1
+vom 24. Oktober 2006 (Stand am 1. Januar 2009)
 
-(GwV BPV)
-vom 24. Oktober 2006 (Stand am 14. November 2006)
-
-Das Bundesamt für Privatversicherungen,
-gestützt auf die Artikel 16 Absatz 1 und 41 des Geldwäschereigesetzes
-vom 10. Oktober 19971 (GwG),
+Die Eidgenössische Finanzmarktaufsicht (FINMA),2
+gestützt auf Artikel 17 des Geldwäschereigesetzes vom 10. Oktober 19973 (GwG),4
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -40,10 +39,34 @@ den rechtlichen Rahmen für die Selbstregulierungsorganisationen der Privatversi
 
 c.
 
-die Aufgaben und Massnahmen der Aufsichtsbehörde zur Bekämpfung der
-Geldwäscherei zu konkretisieren.
+die Aufgaben und Massnahmen der FINMA5 zur Bekämpfung der Geldwäscherei zu konkretisieren.
 
+AS 2006 4413
+1
+Fassung gemäss Ziff. I 5 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+2
+Fassung gemäss Ziff. I 5 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+3
+SR 955.0
+4
+Fassung gemäss Ziff. I 5 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+5
+Ausdruck gemäss Ziff. I 5 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+1
+
+955.032
 Art. 2
+
+Geldwäscherei
 
 Geltungsbereich
 
@@ -52,7 +75,7 @@ Geltungsbereich
 a.
 
 die Versicherungsunternehmen nach dem Versicherungsaufsichtsgesetz vom
-17. Dezember 20042 (VAG), welche die direkte Lebensversicherung betreiben oder Anteile eines Anlagefonds anbieten oder vertreiben;
+17. Dezember 20046 (VAG), welche die direkte Lebensversicherung betreiben oder Anteile eines Anlagefonds anbieten oder vertreiben;
 
 b.
 
@@ -61,20 +84,7 @@ die Selbstregulierungsorganisationen der Privatversicherungsunternehmen.
 2 Das schweizerische Versicherungsunternehmen sorgt dafür, dass seine Zweignie-
 
 derlassungen oder im Versicherungsbereich tätigen Gruppengesellschaften im Ausland die grundlegenden Prinzipien des GwG befolgen.
-
-AS 2006 4413
-1
-SR 955.0
-2
-SR 961.01
-
-1
-
-955.032
-
-Geldwäscherei
-
-3 Es informiert die Aufsichtsbehörde, wenn:
+3 Es informiert die FINMA, wenn:
 
 a.
 
@@ -119,9 +129,19 @@ Massgebliche Beträge
 
 a.
 
+6
+
+2
+
 beim Abschluss eines Lebensversicherungsvertrages mit Sparanteil, wenn die
 Einmalprämie oder die periodischen Prämien den Betrag von 25 000 Franken
 pro Vertrag innert fünf Jahren übersteigen;
+
+SR 961.01
+
+Geldwäschereiverordnung-FINMA 2
+
+955.032
 
 b.
 
@@ -139,14 +159,7 @@ Abschluss eines Kollektivversicherungsvertrages im Rahmen der beruflichen Vorsor
 3 Der Vertragspartner ist in jedem Fall zu identifizieren, wenn Verdachtsmomente für
 
 Geldwäscherei vorliegen.
-
-2
-
-Bekämpfung – V des BPV
-
 Art. 5
-
-955.032
 
 Beweiskräftige Dokumente für natürliche Personen
 
@@ -190,7 +203,12 @@ Person, die mit dem Versicherungsunternehmen durch einen Arbeits-, einen Handels
 Dritten indirekt verbunden ist, sofern sie hauptberuflich für das betreffende Versicherungsunternehmen tätig ist. Diesen Mitarbeitern und Mitarbeiterinnen des
 Versicherungsunternehmens gleichgestellt sind die Mitarbeiter und Mitarbeiterinnen
 von Geschäftsstellen, Vertretungen oder Konzerngesellschaften des Versicherungsunternehmens.
+3
+
+955.032
 Art. 6
+
+Geldwäscherei
 
 Beweiskräftige Dokumente für juristische Personen
 
@@ -207,11 +225,6 @@ die Statuten;
 b.
 
 die Gesellschaftsverträge;
-3
-
-955.032
-
-Geldwäscherei
 
 c.
 
@@ -219,7 +232,8 @@ die Gründungsurkunden;
 
 d.
 
-das letzte Testat der Revisionsstelle, sofern es nicht älter als zwölf Monate ist;
+das letzte Testat der Prüfgesellschaft7, sofern es nicht älter als zwölf Monate
+ist;
 
 e.
 
@@ -267,6 +281,18 @@ identifiziert und die wirtschaftlich berechtigte Person festgestellt hat.
 2 Verzichtet das Versicherungsunternehmen aus einem dieser Gründe auf die Identi-
 
 fizierung des Vertragspartners, so hält sie den Grund aktenkundig fest. In den Fällen
+7
+
+4
+
+Ausdruck gemäss Ziff. I 5 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Geldwäschereiverordnung-FINMA 2
+
+955.032
+
 nach Absatz 1 Buchstaben a, c und d sind die Kopien der Dokumente, die der Identifizierung zu Grunde lagen, zu den Akten zu legen.
 Art. 9
 
@@ -276,12 +302,6 @@ Soll bei einem bestehenden Vertrag der Versicherungsnehmer durch einen anderen
 Versicherungsnehmer ersetzt werden, so ist auch dessen Identität nach Massgabe der
 Artikel 4–8 und allenfalls die wirtschaftlich berechtigte Person nach Massgabe der
 Artikel 10 und 11 festzustellen.
-
-4
-
-Bekämpfung – V des BPV
-
-955.032
 
 2. Abschnitt: Feststellung der wirtschaftlich berechtigten Person
 Art. 10
@@ -331,27 +351,23 @@ a.
 
 deren Name, Vorname, Adresse, Wohnsitz, Geburtsdatum und Nationalität,
 wenn es sich um eine natürliche Person handelt;
+5
 
+955.032
 b.
-
-deren Firma, Domiziladresse, Domizilstaat und Gründungsdatum, wenn es
-sich um eine juristische Person handelt.
 
 Art. 12
 
+Geldwäscherei
+
+deren Firma, Domiziladresse, Domizilstaat und Gründungsdatum, wenn es
+sich um eine juristische Person handelt.
 Feststellung des Zahlungsempfängers oder der Zahlungsempfängerin
 
 1 Das Versicherungsunternehmen muss ausserdem vom Versicherungsnehmer eine
 
 schriftliche Erklärung nach den Artikeln 10 und 11 betreffend den Zahlungsempfänger oder die Zahlungsempfängerin einholen, wenn die Überweisung der
 Versicherungsleistung den Betrag von 10 000 Franken übersteigt.
-
-5
-
-955.032
-
-Geldwäscherei
-
 2 Die Feststellung des Zahlungsempfängers oder der Zahlungsempfängerin erübrigt
 
 sich, wenn die Versicherungsleistung auf das Konto einer Bank, die der schweizerischen Bankengesetzgebung untersteht, oder der Schweizerischen Post überwiesen
@@ -398,10 +414,15 @@ Besondere Abklärungspflicht bei Geschäftsbeziehungen
 mit erhöhten Risiken
 
 Das Versicherungsunternehmen muss besondere Abklärungen treffen, wenn die
-wirtschaftlichen Hintergründe des Geschäftes oder die Interessenlage der Berechtigten nicht verständlich oder nicht plausibel oder der Vertragsschluss sonst wie ungewöhnlich erscheinen, insbesondere wenn:
+wirtschaftlichen Hintergründe des Geschäftes oder die Interessenlage der Berechtig-
 
 6
 
+Geldwäschereiverordnung-FINMA 2
+
+955.032
+
+ten nicht verständlich oder nicht plausibel oder der Vertragsschluss sonst wie ungewöhnlich erscheinen, insbesondere wenn:
 a.
 
 der Vertragspartner einen Betrag von mehr als 25 000 Franken in bar bezahlen will;
@@ -416,10 +437,6 @@ c.
 eine Geschäftsbeziehung mit Personenverbindungen, Trusts oder anderen
 Vermögenseinheiten, an denen keine bestimmte Person wirtschaftlich
 berechtigt ist, eingegangen wird;
-
-Bekämpfung – V des BPV
-
-955.032
 
 d.
 
@@ -478,7 +495,12 @@ bei Personenverbindungen, Trusts oder anderen Vermögenseinheiten, an
 denen keine bestimmte Person wirtschaftlich berechtigt ist: wer diese
 gegründet hat.
 
+7
+
+955.032
 Art. 17
+
+Geldwäscherei
 
 Verantwortung des obersten Geschäftsführungsorgans
 
@@ -493,19 +515,14 @@ b.
 die Anordnung regelmässiger Kontrollen aller Geschäftsbeziehungen mit
 erhöhten Risiken.
 
-7
-
-955.032
 Art. 18
-
-Geldwäscherei
 
 Dokumentationspflicht
 
 Das Versicherungsunternehmen muss über die getätigten Versicherungsabschlüsse
 und über die Identifizierungen und Abklärungen nach den Artikeln 4–16 Belege so
-erstellen, dass es fachkundigen Dritten, insbesondere der Aufsichtsbehörde, jederzeit
-möglich ist:
+erstellen, dass es fachkundigen Dritten, insbesondere der FINMA, jederzeit möglich
+ist:
 a.
 
 sich ein zuverlässiges Urteil darüber zu bilden, wie das Versicherungsunternehmen den Vorschriften des GwG und der vorliegenden Verordnung nachkommt;
@@ -561,7 +578,14 @@ zuständigen Behörden zu vernichten.
 
 Versicherungsunternehmen Auskunfts- und Beschlagnahmebegehren der Strafverfolgungsbehörden innert der auferlegten Frist nachkommen kann. Sie müssen für die
 dazu ermächtigten Personen jederzeit zugänglich sein.
+
+8
+
+Geldwäschereiverordnung-FINMA 2
+
 Art. 20
+
+955.032
 
 Delegation der Sorgfaltspflichten an Dritte
 
@@ -569,9 +593,6 @@ Delegation der Sorgfaltspflichten an Dritte
 
 Bedingungen mit der Identifizierung der Vertragspartei, der Feststellung der wirtschaftlich berechtigten Person sowie mit den besonderen Abklärungspflichten
 schriftlich beauftragen:
-
-8
-
 a.
 
 Es vergewissert sich, dass die beauftragte Person die Sorgfaltspflichten mit
@@ -581,11 +602,7 @@ b.
 
 Es instruiert sie über ihre Aufgaben.
 
-Bekämpfung – V des BPV
-
 c.
-
-955.032
 
 Es stellt sicher, dass es die sorgfältige Erfüllung des Auftrages kontrollieren
 kann.
@@ -607,10 +624,9 @@ Form der Meldungen
 1 Die Meldungen nach Artikel 9 GwG erfolgen schriftlich, durch Telefax oder mit
 
 A-Post, auf dem von der Meldestelle zur Bekämpfung der Geldwäscherei (Meldestelle) abgegebenen Formular.
-2 Das
+2 Das Versicherungsunternehmen gibt der FINMA unter Wahrung des Datenschutzes
 
-Versicherungsunternehmen gibt der Aufsichtsbehörde unter Wahrung des
-Datenschutzes Kenntnis von den Meldungen an die Meldestelle.
+Kenntnis von den Meldungen an die Meldestelle.
 Art. 22
 
 Interne Fachstelle für Massnahmen zur Bekämpfung
@@ -642,8 +658,12 @@ erfasst, begrenzt und überwacht werden;
 c.
 
 die Geschäftspolitik hinsichtlich politisch exponierter Personen;
+9
 
+955.032
 d.
+
+Geldwäscherei
 
 die Fälle, in denen das oberste Geschäftsführungsorgan einbezogen werden
 muss;
@@ -660,14 +680,9 @@ g.
 
 die Zuständigkeit für Meldungen an die Meldestelle für Geldwäscherei.
 
-4 Die interne Fachstelle erstattet der Aufsichtsbehörde jährlich einen Bericht.
+4 Die interne Fachstelle erstattet der FINMA jährlich einen Bericht.
 
-9
-
-955.032
 Art. 23
-
-Geldwäscherei
 
 Systematische Risikoüberwachung
 
@@ -679,21 +694,20 @@ Art. 24
 Gesellschaftsexterne Kontrolle über die Einhaltung
 der Sorgfaltspflichten
 
-1 Die externe Revisionsstelle kontrolliert im Rahmen einer besonderen Prüfung nach
-
-Artikel 29 Absatz 3 VAG3 mindestens alle vier Jahre die Einhaltung der Sorgfaltspflichten.
+1 Die Prüfgesellschaft kontrolliert im Rahmen einer besonderen Prüfung nach Artikel
+29 Absatz 3 VAG8 mindestens alle vier Jahre die Einhaltung der Sorgfaltspflichten.
 2 Die Kosten dieser externen Kontrolle trägt das Versicherungsunternehmen.
-3 Die externe Revisionsstelle erstattet der Aufsichtsbehörde über die Einhaltung der
+3 Die Prüfgesellschaft erstattet der FINMA über die Einhaltung der Sorgfaltspflichten
 
-Sorgfaltspflichten einen Bericht.
+einen Bericht.
 
 3. Kapitel: Selbstregulierungsorganisationen
 Art. 25
 
 Anerkennung
 
-Die Aufsichtsbehörde erteilt den Selbstregulierungsorganisationen die Anerkennung,
-sofern sie:
+Die FINMA erteilt den Selbstregulierungsorganisationen die Anerkennung, sofern
+sie:
 a.
 
 über ein Reglement verfügen;
@@ -712,14 +726,18 @@ Reglement
 
 Reglement konkretisiert die Sorgfaltspflichten, die den angeschlossenen
 Versicherungsunternehmen gemäss dem 2. Kapitel obliegen, und regelt deren Vollzug. Es bestimmt ausserdem:
+a.
 
-3
+8
 
 10
 
-a.
-
 unter welchen Voraussetzungen Versicherungsunternehmen zur Selbstregulierungsorganisation zugelassen oder davon ausgeschlossen werden;
+SR 961.01
+
+Geldwäschereiverordnung-FINMA 2
+
+955.032
 
 b.
 
@@ -730,13 +748,7 @@ c.
 angemessene Strafen. Die Höchststrafe darf eine Busse in der Höhe von
 1 Million Franken nicht übersteigen.
 
-SR 961.01
-
-Bekämpfung – V des BPV
-
 Art. 27
-
-955.032
 
 Verzeichnis
 
@@ -744,22 +756,22 @@ Verzeichnis
 
 Versicherungsunternehmen. Dieses enthält Name, Adresse und interne Fachstelle des
 Versicherungsunternehmens.
-2 Die Selbstregulierungsorganisationen übermitteln der Aufsichtsbehörde das Ver-
+2 Die Selbstregulierungsorganisationen übermitteln der FINMA das Verzeichnis und
+alle späteren Änderungen.
 
-zeichnis und alle späteren Änderungen.
 Art. 28
 
 Informationspflicht
 
-Die Selbstregulierungsorganisationen erstatten der Aufsichtsbehörde nach deren
-Richtlinien jährlich Bericht über ihre Tätigkeiten.
+Die Selbstregulierungsorganisationen erstatten der FINMA nach deren Richtlinien
+jährlich Bericht über ihre Tätigkeiten.
 
 4. Kapitel: Aufsicht
 Art. 29
 
 Aufgaben und Kompetenzen
 
-1°Die Aufsichtsbehörde hat folgende Aufgaben:
+1°Die FINMA hat folgende Aufgaben:
 
 a.
 
@@ -782,14 +794,20 @@ Art. 30
 
 Massnahmen
 
-Bei Widerhandlungen gegen diese Verordnung kann die Aufsichtsbehörde die
-Massnahmen nach Massgabe der Aufsichtsgesetzgebung und die Massnahmen nach
-Artikel 20 GwG ergreifen.
+Bei Widerhandlungen gegen diese Verordnung kann die FINMA die Massnahmen
+nach Massgabe der Aufsichtsgesetzgebung und die Massnahmen nach Artikel 20
+GwG ergreifen.
 Art. 31
 
 Anzeigepflicht
 
-Die Anzeigepflicht der Aufsichtsbehörde richtet sich nach Artikel 21 GwG.
+Die Anzeigepflicht der FINMA richtet sich nach Artikel 21 GwG.
+
+11
+
+955.032
+
+Geldwäscherei
 
 5. Kapitel: Schlussbestimmungen
 Art. 32
@@ -800,12 +818,6 @@ Art. 32
 
 Vorschriften dieser Verordnung sind auf im Zeitpunkt des Inkrafttretens
 bestehende Vertragsverhältnisse anwendbar.
-
-11
-
-955.032
-
-Geldwäscherei
 
 2°Die Selbstregulierungsorganisationen haben ihr Reglement innerhalb eines Jahres
 
@@ -818,14 +830,14 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BPV vom 30. August 19994 über die Bekämpfung der Geldwäscherei wird aufgehoben.
+Die Verordnung des BPV vom 30. August 19999 über die Bekämpfung der Geldwäscherei wird aufgehoben.
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-4
+9
 
 12
 
