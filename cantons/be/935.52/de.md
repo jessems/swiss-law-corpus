@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99650/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -288,15 +288,13 @@ der für sie geltenden Gebührenvorschriften.
 Art. 30
 1 Gegen Verfügungen der zuständigen Stelle sowie gegen solche der Regierungsstatthalterinnen und
 
-Regierungsstatthalter kann Verwaltungsbeschwerde bei der Polizei- und Militärdirektion erhoben werden.
-2 Gegen Beschwerdeentscheide der Polizei- und Militärdirektion kann Verwaltungsgerichtsbeschwerde
-
+Regierungsstatthalter kann Beschwerde [Fassung vom 29. 10. 2008] bei der Polizei- und Militärdirektion
 erhoben werden.
-3 Gegen Verfügungen der Polizei- und Militärdirektion kann Verwaltungsbeschwerde beim Regierungsrat
+2 ... [Aufgehoben am 10. 4. 2008]
+3 ... [Aufgehoben am 10. 4. 2008]
+4 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-erhoben werden. Dieser entscheidet endgültig.
-4 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
-
+(VRPG [BSG 155.21]). [Fassung vom 10. 4. 2008]
 8. Strafen und Verwaltungsmassnahmen
 Art. 31
 Strafbestimmungen
@@ -433,8 +431,8 @@ Art. 43
 Rechtsschutz
 1 Gegen eine Verfügung, mit der ein Gesuch abgelehnt oder ein Beitrag bewilligt wird, der betragsmässig
 
-unter dem Antrag der Gesuchstellerin oder des Gesuchstellers liegt, kann Verwaltungsbeschwerde beim
-Regierungsrat erhoben werden. [Fassung vom 13. 9. 2004]
+unter dem Antrag der Gesuchstellerin oder des Gesuchstellers liegt, kann Beschwerde beim
+Verwaltungsgericht [Fassung vom 10. 4. 2008] erhoben werden. [Fassung vom 13. 9. 2004]
 2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
 
 [BSG 155.21].
@@ -741,3 +739,7 @@ Umsetzung von Artikel 48a zur Gewährung wiederkehrender Beiträge.
 Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009

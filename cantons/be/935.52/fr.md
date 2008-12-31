@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99650/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -285,15 +285,12 @@ prescriptions qui leur sont applicables.
 Art. 30
 1 Les décisions rendues par le service compétent ou par le préfet ou la préfète sont susceptibles de
 
-recours administratif à la Direction de la police et des affaires militaires.
-2 Les décisions sur recours rendues par la Direction de la police et des affaires militaires sont susceptibles
+recours [Teneur du 29. 10. 2008] à la Direction de la police et des affaires militaires.
+2 ... [Abrogé le 10. 4. 2008]
+3 ... [Abrogé le 10. 4. 2008]
+4 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-de recours au Tribunal administratif.
-3 Les décisions rendues par la Direction de la police et des affaires militaires sont susceptibles de recours
-
-administratif au Conseil-exécutif qui statue en dernier ressort.
-4 La procédure est régie par la loi sur la procédure et la juridiction administratives [RSB 155.21] .
-
+(LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2008]
 8. Peines et mesures administratives
 Art. 31
 Dispositions pénales
@@ -318,7 +315,6 @@ Blocage des autorisations
 charges ou aux prescriptions ou qui ne se soumet pas aux ordres exécutoires des autorités de
 surveillance, peut être interdit d'autorisation au sens de la présente loi pendant une durée d'un an au
 moins et de trois ans au plus.
-
 2 Les organisateurs ou leurs organes qui ont été condamnés pour infraction à la loi fédérale ou à la
 
 présente loi ou qui n'ont pas acquitté des redevances ou des émoluments fixés par décision entrée en
@@ -376,8 +372,8 @@ déterminant la compétence financière.
 4 Si un projet est financé à la fois par les moyens ordinaires de l'Etat et par les recettes de loterie, les
 
 deux montants sont additionnés et soumis, dans une même affaire, à l'approbation de l'autorité
-
 financièrement compétente. Le Conseil-exécutif règle la procédure.
+
 Art. 38
 Promesses de subvention
 1 Seule l'autorité financièrement compétente peut valablement promettre le versement de subventions.
@@ -433,16 +429,16 @@ Art. 43
 Protection juridique
 1 Une décision qui rejette une demande ou alloue une subvention dont le montant est inférieur à la
 
-proposition du requérant ou de la requérante est susceptible de recours administratif au Conseil-exécutif.
-[Teneur du 13. 9. 2004]
+proposition du requérant ou de la requérante est susceptible de recours devant le Tribunal administratif
+[Teneur du 10. 4. 2008] .
 2 La procédure est régie par la loi sur la procédure et la juridiction administratives [RSB 155.21] .
 3 Si la Direction envisage l'octroi d'une subvention entrant dans la compétence du Conseil-exécutif ou du
 
 Grand Conseil et la fixation d'un montant inférieur à la proposition du requérant ou de la requérante, elle
 doit exposer les arguments de ces derniers dans le rapport.
 Art. 44
-
 Contrôle, restitution des subventions
+
 1 Les bénéficiaires des recettes de loterie sont tenus de fournir des renseignements sur l'affectation des
 
 recettes au service compétent ou à la Direction et de produire tous les documents nécessaires au
@@ -530,7 +526,6 @@ Fonds pour les actions culturelles
 productions culturelles de tous genres.
 Art. 48
 Principes régissant l'octroi des suventions
-
 1 Les subventions financées par le Fonds de loterie et par le Fonds pour les actions culturelles sont
 
 généralement réservées
@@ -651,8 +646,8 @@ droit.
 
 2. Fonds
 Art. 77
-
 Dissolution et nouvelle dénomination de fonds
+
 1 Le Fonds de la protection du patrimoine rural de la Direction de l'instruction publique et le Fonds des
 
 transports de la Direction des travaux publics, des transports et de l'énergie sont dissous à l'entrée en
@@ -752,3 +747,8 @@ ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la min
 bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
