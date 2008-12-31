@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.11"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/129890/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23105"
 format: "pdf"
 ---
@@ -140,14 +140,13 @@ Abweisung unzulässiger Veröffentlichungen
 Rechtsmittelbelehrung zu versehen.
 Art. 15
 Rechtsmittel
-1 Gegen die Verfügung der Verlegerin oder des Verlegers kann bei der Staatskanzlei
+1 Gegen die Verfügung der Verlegerin oder des Verlegers kann bei der Staatskanzlei Beschwerde
 
-Verwaltungsbeschwerde erhoben werden.
-2 Gegen den Entscheid der Staatskanzlei kann beim Regierungsrat Verwaltungsbeschwerde erhoben
+[Fassung vom 29. 10. 2008] erhoben werden.
+2 ... [Aufgehoben am 29. 10. 2008]
+3 Im übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-werden. Dieser entscheidet endgültig.
-3 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
-
+(VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] .
 3. Bernische Systematische Gesetzessammlung (BSG)
 Art. 16
 Nachführung
@@ -193,3 +192,5 @@ Submissionsverordnung, BAG 95–105 (II.), in Kraft am 1. 1. 1996
 BAG 02–19, in Kraft am 1. 5. 2002
 18.10.2006 V
 BAG 06–107, in Kraft am 1. 1. 2007
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
