@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.367"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/106387/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20238"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 414.365
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 414.367
 Art. 21)
@@ -123,16 +123,16 @@ Art. 8
 Dozentinnen und Dozenten eines Moduls
 Die verantwortliche Dozentin oder der verantwortliche Dozent eines
 Moduls ist für sämtliche Belange der Ausbildung im Rahmen des Moduls
+zuständig, soweit das übergeordnete Recht keine anderen Zuständigkeiten
+vorsieht. Insbesondere
 1)
 
 Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 414.367
-zuständig, soweit das übergeordnete Recht keine anderen Zuständigkeiten
-vorsieht. Insbesondere
 a) legt sie oder er das Anspruchsniveau der Prüfungen, der Qualifikationsschritte oder anderer im Rahmen des Moduls zu erbringenden Leistungsnachweise fest,
 b) legt sie oder er die Voraussetzungen für das Bestehen des Moduls fest,
 c) entscheidet sie oder er über das Bestehen des Moduls und
@@ -143,8 +143,9 @@ Prüfungskommission
 1
 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die
 aus vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem
-Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie einer Vertreterin oder einem Vertreter einer anderen
-Teilschule zusammensetzt.
+Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen
+Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter
+einer anderen Teilschule zusammensetzt.1)
 2
 Sie entscheidet
 a) am Ende des Grundstudiums über die Zulassung zum Hauptstudium,
@@ -156,17 +157,20 @@ Examinierende
 1
 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
 2
-Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den Studierenden erbrachten Leistungen.
-Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen
+und -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.1)
 Art. 11
 Fachexpertinnen und -experten
 1
-Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und
--experten ein, die bei der Bachelor- und der Masterprüfung mitwirken und
-den ordnungsgemässen Verlauf der Prüfungen überwachen.
+Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten
+ein, die bei der Bachelor- und der Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.1)
 2
 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
+1)
+
 4
+
+Fassung gemäss Änderung vom 18. Dezember 2008 (GS 30, 71); in Kraft am 1. Jan. 2009.
 
 414.367
 III. Ausbildungen
@@ -204,7 +208,7 @@ Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht b
 Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 414.367
 Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
@@ -279,7 +283,7 @@ abgeschlossen.
 Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 414.367
 Art. 21
@@ -304,6 +308,7 @@ Masterprüfung, das Thema und die Bewertung der Bachelor- oder Masterarbeit enth
 b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt
 und mit Bezug auf die Lern- und Leistungsdokumentation eine Fremdund Selbstevaluation im Hinblick auf die Ausbildungsziele enthält und
 c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
+
 IV. Schlussbestimmungen
 Art. 23
 Wiederholung
@@ -354,18 +359,20 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde geführt werden.
 2
-Die Beschwerdefrist beträgt 20 Tage.
-Art. 27bis 1)
+Die Beschwerdefrist beträgt 30 Tage.1)
+Art. 27bis 2)
 Übergangsregelung
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen
 gilt bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008
 beginnen, kantonal luzernisches Recht.
 1)
+2)
 
+Fassung gemäss Änderung vom 18. Dezember 2008 (GS 30, 71); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 4. Juli 2007 (GS 29, 295); in Kraft am 1. Aug. 2007.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 414.367
 Art. 28
