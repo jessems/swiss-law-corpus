@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2005-03-09"
-source: "https://www.lexfind.ch/tolv/18183/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ d) Abweichende Vereinbarungen . . . . . . . . . . . . . . . . . . . . . . . . . 
 16
 
 1
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -315,7 +315,7 @@ c) Nebenbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 37
 
 3
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -364,6 +364,8 @@ VI. Rechtspflege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Abschnitt: Richtplanung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 40
+
+2. teil: planung, bodenordnung, erschliessung
 
 3. Abschnitt: Nutzungsplanung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -424,8 +426,6 @@ V. Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 45
 45
 46
-
-2. teil: planung, bodenordnung, erschliessung
 
 4
 
@@ -538,7 +538,7 @@ XI. Nutzungspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 55
 
 5
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -696,7 +696,7 @@ III. Geänderte Erlasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 3. teil: übergangs- und schlussvorschriften
 
 7
-1. 5. 2005 70
+1. 1. 2009 81
 
 leer
 
@@ -744,7 +744,7 @@ SR 843.
 SR 814.01.
 
 9
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -820,7 +820,7 @@ Die Ausnutzungsziffer bezeichnet das Verhältnis der Bruttogeschossfläche zur G
 § 6 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 11
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -921,7 +921,7 @@ liegenden Wohnungen verbunden sein.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 13
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1003,7 +1003,7 @@ Nr. 9230, Kommissionsbericht Nr. 9422).
 10)
 
 15
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1066,8 +1066,8 @@ aa) Höchsthöhe
 In den
 der Zone
 Zonen5a2 und 2a 188 m
-In der Zone 4
 14 m
+In der Zone 4
 In der Zone 3
 11 m
 In den Zonen 2 und 2a 8 m
@@ -1111,7 +1111,7 @@ verschiedenen Messpunkten ist zulässig.14)
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 17
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1210,7 +1210,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 19
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1308,7 +1308,7 @@ die Abstandsvorschriften zulassen.
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 21
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1385,7 +1385,7 @@ Gebäudehöhen auf der gegenüberliegenden Strassenseite ebenfalls durch den Bau
 § 36 lit. d in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 23
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1464,7 +1464,7 @@ zulässige Nutzung der weder als Grünanlagen noch als Landwirtschaftsgebiete be
 für Landwirtschaftsgebiete.
 
 25
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1556,7 +1556,7 @@ Ohne Zustimmung der anderen Partei ist die Benutzung erst zulässig,
 wenn die Schadenersatzleistung sichergestellt ist. Höhe und Art der Sicherstellung werden durch Verfügung des Zivilgerichts bestimmt.
 
 27
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1650,7 +1650,7 @@ Nr. 9230, Kommissionsbericht Nr. 9422).
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 29
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1750,7 +1750,7 @@ der Baubewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im 
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 31
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1847,7 +1847,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 3 beigefügt durch
 denselben GRB.
 
 33
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -1931,7 +1931,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 35
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2009,7 +2009,7 @@ II. Art und Umfang
 Er kann Vorschriften bezeichnen, deren Einhaltung von den Vollzugsorganen nicht, nur teilweise oder nur auf Antrag überwacht werden muss, sofern es das übergeordnete Recht zulässt und der Rechtsschutz nicht beschränkt wird.
 
 37
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2098,7 +2098,7 @@ nach den vom Bund festgelegten Grundsätzen der Raumplanung zu erfüllen.
 Insbesondere haben sich alle Planungen und die Projektierung öffentlicher Bauten und Anlagen nach den Zielen und den Planungsgrundsätzen des Bundesgesetzes über die Raumplanung zu richten.
 
 39
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2204,7 +2204,7 @@ der Ausstattung oder Verzierung der Fassaden dienen.
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 41
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2296,7 +2296,7 @@ oder dem Gemeinderat delegieren.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 43
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2393,7 +2393,7 @@ andere Arten der Eröffnung vorsehen.
 2
 
 45
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2455,6 +2455,7 @@ Wenn die Frist aus zureichenden Gründen nicht eingehalten werden
 kann, kann die Geltungsdauer auf höchstens acht Jahre verlängert werden.
 3. Verfahren
 § 118. Für die öffentliche Auflage und die Anfechtung von Planungszonen gelten die Vorschriften über die Nutzungsplanung.
+2
 Die Anzeige der Planauflage hat die Planung zu bezeichnen, deren
 Vollzug nicht erschwert werden darf.
 3
@@ -2463,7 +2464,6 @@ die öffentliche Planauflage unterbleiben.
 4
 Die Anzeige ist Grundlage für die Anmerkung der Planungszone im
 Grundbuch.
-2
 
 4. Abschnitt: Öffentlichkeit der Pläne
 
@@ -2479,7 +2479,7 @@ führen. Sie können in den Grundbuchplänen dargestellt werden.
 Linien und in Leitungsplänen festgelegte Teile öffentlicher Leitungsnetze auf Grundstücken werden in die Grundbuchpläne eingetragen.
 
 47
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2562,7 +2562,7 @@ der Zustellung des Entscheides durch Klage bei der Expropriationskommission gelt
 Entscheide der Expropriationskommission können nach den allgemeinen Bestimmungen an das Verwaltungsgericht weitergezogen werden. Kanton und Gemeinden sind rekursberechtigt.
 
 49
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2648,10 +2648,10 @@ Grundbuch, wenn der Gebietsabgrenzungsplan vollstreckbar geworden ist.
 48)
 
 § 131 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422);
 
 51
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2739,7 +2739,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 4 aufgehoben durch
 denselben GRB.
 
 53
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2824,7 +2824,7 @@ dient.
 Kosten, die bei der Auflage des Zuteilungsplanes noch nicht feststehen, werden den Beteiligten durch Verfügungen der Umlegungskommission auferlegt. Gegen die Verfügungen kann Einsprache bei der Behörde erhoben werden, die das Verfahren eingeleitet hat.
 
 55
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -2885,14 +2885,18 @@ Für Kosten und Entschädigungen haften die Grundstücke wie für
 Umlegungskosten.
 
 c. veränderungsverbot
-§ 152. Grundstücksgrenzen dürfen nicht in einer dem Zweck der
+§ 152.50) Grundstücksgrenzen dürfen nicht in einer dem Zweck der
 Bauordnung zuwiderlaufenden Weise verändert werden.
 2
 Unzulässig ist namentlich die Abtrennung von Grundstücksteilen,
 wenn sie auf der verbleibenden Grundstücksfläche zu einer Verkleinerung des bei Neubauten einzuhaltenden Freiflächenanteils oder zur
 Überschreitung der zulässigen Bruttogeschossfläche führt, sofern
 damit nicht der Bauordnung entsprechende Ziele wie die Angleichung
-der Gebäudetiefen im Blockrandbereich verfolgt werden.50)
+der Gebäudetiefen im Blockrandbereich verfolgt werden.
+3
+Neu zu bildende Parzellen haben über einen für die zonenkonforme
+Nutzung genügenden Zugang zum öffentlichen Strassennetz zu verfügen. Das zuständige Departement kann unter den Voraussetzungen
+von § 80 Ausnahmen von der Zugangspflicht bewilligen.
 
 8. Kapitel: Erschliessung
 1. Abschnitt: Erschliessungspflicht
@@ -2911,11 +2915,13 @@ Kosten einzustehen.
 
 50)
 
-§ 152 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+§ 152: Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 3 beigefügt durch
+Abschn. II. 15. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
+Nr. 08.1209.01).
 
 57
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -3010,7 +3016,7 @@ Handelt das Gemeinwesen, haben ihm die Pflichtigen die Kosten zu
 ersetzen.
 
 59
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -3114,7 +3120,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 54)
 
 61
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -3210,7 +3216,7 @@ wird, kann die Anmerkung der Grundlasten im Grundbuch durch Verfügung angeordne
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 63
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -3285,7 +3291,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 5 beigefügt durch
 denselben GRB.
 
 65
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
@@ -3362,7 +3368,7 @@ eigener Beitragsordnungen bleibt vorbehalten.
 § 185. Die Änderung der Zonenvorschriften des Hochbautengesetzes vom 11. Mai 1939 durch dieses Gesetz begründet keine Abgabepflicht.
 
 67
-1. 5. 2005 70
+1. 1. 2009 81
 
 730.100
 
