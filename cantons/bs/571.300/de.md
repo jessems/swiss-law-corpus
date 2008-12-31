@@ -1,44 +1,54 @@
 ---
 jurisdiction: "BS"
 number: "571.300"
-title: "Beschluss des Regierungsrates betreffend kantonale Zuständigkeitsvorschriften zur Verordnung des Bundesrates über das militärische Kontrollwesen"
+title: "Verordnung betreffend Vollzug der Bundesverordnung über das militärische Kontrollwesen"
 lang: "de"
-version: "1980-01-08"
-source: "https://www.lexfind.ch/tolv/18525/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/571.300/versions/6240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4331"
-format: "pdf"
+format: "lexwork"
 ---
-
-Militärisches Kontrollwesen: RRB
 
 571.300
 
-Beschluss des Regierungsrates betreffend kantonale
-Zuständigkeitsvorschriften zur Verordnung des Bundesrates
-über das militärische Kontrollwesen1)
-Vom 8. Januar 1980
-1. Zur erstinstanzlichen Bestrafung gemäss eidgenössischer Verordnung über das militärische Kontrollwesen (VmPISA Art. 141 Abs. 1
-lit. a) mit Verweis, Busse, Arrest und zur Umwandlung von Bussen in
-Arrest sind zuständig:
-a) das Kreiskommando Basel-Stadt (Sektionschef, Kontrollwesen),
-b) die Militärverwaltung Basel-Stadt.
-2. Als Beschwerdeinstanz (VmPISA Art. 145 Abs. 2 lit. a) gegen Strafverfügungen und Verfügungen über Umwandlung von Bussen in Arrest werden bezeichnet:
-a) die Militärverwaltung Basel-Stadt für Verfügungen des Kreiskommandos,
-b) das Polizei- und Militärdepartement Basel-Stadt für Verfügungen
-der Militärverwaltung.
-3. Zuständig zum Vollzug der Bussen, zur Festsetzung der Fristen, zur
-Einleitung der Betreibung und zur Umwandlung der Bussen in Arrest (VmPISA Art. 154 Abs. 1–4) werden gestützt auf VmPISA
-Art. 154 Abs. 7 bestimmt:
-a) das Kreiskommando Basel-Stadt für von ihm verfügte Bussen,
-b) die Militärverwaltung Basel-Stadt für von ihr verfügte Bussen.
+Verordnung betreffend Vollzug der Bundesverordnung über das militärische Kontrollwesen
 
-1)
+Vom 9. Dezember 2008 (Stand 1. Januar 2009)
 
-Dieser RRB bezieht sich jetzt auf die eidg. V über das militärische Kontrollwesen vom 29. 10. 1986 (VmPISA, SR 511.22). Die hier zitierten Bestimmungen
-dieser V wurden gemäss RRB vom 20. 12. 1988 (nicht publiziert) redaktionell
-angepasst.
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 5. 1998
+gestützt auf Art. 189 Abs. 5, 191 Abs. 5, 198 Abs. 2 und 206 Abs. 2 lit. d des Militärstrafgesetzes (MStG) vom 13. Juni 1927[^1] und Art. 39 lit. a der Bundesverordnung über das militärische Kontrollwesen (VmK) vom 10. Dezember 2004[^2],
 
-49
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Zur erstinstanzlichen Bestrafung (Art. 39 lit. a VmK) mit Verweis, Busse, Arrest und zur Umwandlung von Bussen in Arrest ist das Kreiskommando Basel-Stadt zuständig.
+
+###### § 2
+
+<sup>1</sup> Als Beschwerdeinstanz (Art. 206 Abs. 2 lit. d MStG) gegen Strafverfügungen und Verfügungen über Umwandlung von Bussen in Arrest wird der Bereichsleiter Rettung Basel-Stadt bezeichnet.
+
+###### § 3
+
+<sup>1</sup> Zuständig zum Vollzug der Disziplinarstrafen (Art. 198 Abs. 2 MStG), zur Festsetzung der Fristen, zur Einleitung der Betreibung und zur Umwandlung der Bussen (Art. 189 Abs. 5 und Art. 191 MStG) in Arrest ist in Verbindung mit Art. 39 lit. a VmK das Kreiskommando Basel-Stadt.
+
+Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der Änderung des Organisationsgesetzes rückwirkend auf den 1. Januar 2009 wirksam.[^3] Auf den gleichen Zeitpunkt wird der Beschluss des Regierungsrates betreffend kantonale Zuständigkeitsvorschriften zur Verordnung des Bundesrates über das militärische Kontrollwesen vom 8. Januar 1980 aufgehoben.
+
+KB 14.03.2009
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.12.2008 | 01.01.2009 | Erlass | Erstfassung | KB 14.03.2009 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.12.2008 | 01.01.2009 | Erstfassung | KB 14.03.2009 |
+
+[^1]: SR 321.0.
+[^2]: SR 511.22.
+[^3]: Publiziert am 14. 3. 2009.
