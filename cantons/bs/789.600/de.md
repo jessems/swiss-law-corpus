@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "789.600"
 title: "Verordnung über Abgeltungsbeiträge zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/17135/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/17137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3945"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ dadurch wurden die bisherigen lit. c und d zu lit. d und e; Abs. 3 und 4 eingef�
 Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Bewirtschaftungsverträge, welche vor Wirksamkeit dieser Änderung abgeschlossen worden sind, laufen im bisherigen Rahmen weiter bis zum Ende der Vertragsdauer.
 
 1
-1. 1. 2006 72
+1. 1. 2009 81
 
 789.600
 
@@ -175,7 +175,7 @@ Fläche ausgerichtet.
 Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 
 3
-1. 1. 2006 72
+1. 1. 2009 81
 
 789.600
 
@@ -185,10 +185,6 @@ Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und extensiv
 genutzte Weiden6)
 § 11.6) Die Beiträge werden im Rahmen der folgenden Ansätze pro
 Are und Jahr festgelegt:
-extensiv
-genutzte
-Wiesen
-
 wenig
 intensiv
 genutzte
@@ -216,6 +212,10 @@ Total . . . . . . . . . . . . . . . . . . . . . . .
 
 9.–
 
+extensiv
+genutzte
+Wiesen
+
 30.–
 
 Streuobstbestände
@@ -226,6 +226,10 @@ Pro beitragsberechtigten Obstbaum wird ein jährlicher Grundbeitrag von 35 Frank
 3
 Für ökologisch besonders wertvolle Objekte wird ein jährlicher Zuschlag von höchstens 10 Franken pro Baum ausbezahlt.
 4
+Weist der Streuobstbestand mindestens 20 Prozent junge Bäume
+unter 15 Jahren auf, wird für den ganzen Bestand ein Zuschlag von
+10 Franken pro Baum ausbezahlt.
+5
 Zusätzlich können die Beiträge für extensiv genutzte Wiesen, wenig
 intensiv genutzte Wiesen und extensiv genutzte Weiden ausbezahlt
 werden.
@@ -236,13 +240,15 @@ Ausnahmen
 
 6)
 
-§ 11 samt Titel in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006).
-Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 7)
-§ 12: Abs. 2–4 in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006).
-Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 
 4
+
+§ 11 samt Titel in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006).
+Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
+§ 12: Abs. 2, 3 und 5 (bisher Abs. 4) in der Fassung des RRB vom 5. 7. 2005
+(wirksam seit 1. 1. 2006). Bezüglich der Übergangsbestimmung: Siehe Fussnote 1. Abs. 4 eingefügt durch RRB vom 23. 12. 2008 (wirksam seit 1. 1. 2009);
+dadurch wurde der bisherige Abs. 4 zu Abs. 5.
 
 Abgeltungsbeiträge für ökologische Ausgleichsflächen: V
 
@@ -281,7 +287,7 @@ RRB. Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 Abs. 3 und 4 aufgehoben durch denselben RRB. Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 
 5
-1. 1. 2006 72
+1. 1. 2009 81
 
 789.600
 
@@ -330,9 +336,8 @@ Reversibilität
 § 21. Alle aufgrund von Bewirtschaftungsvereinbarungen neu erstellten ökologischen Ausgleichsflächen können, sofern nicht andere
 Schutzmassnahmen ergriffen worden sind, nach Ablauf der Vereinbarungsdauer wieder rückgängig gemacht werden.
 2
-Das Baudepartement ist im Rahmen der gesetzlichen Bestimmungen
-verpflichtet, die Bewilligung um Rodung der neuerstellten Hecken zu
-erteilen.10)
+Das Bau- und Verkehrsdepartement ist im Rahmen der gesetzlichen
+Bestimmungen verpflichtet, die Bewilligung um Rodung der neuerstellten Hecken zu erteilen.10)
 
 f. organisation
 Kommission
@@ -359,12 +364,14 @@ Subkommission oder geeigneten Dritten übertragen.11)
 
 10)
 
-§ 21 Abs. 2 in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006). Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
+§ 21 Abs. 2 in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006). Bezüglich der Übergangsbestimmung: Siehe Fussnote 1. Abs. 2 geändert durch § 3
+Ziff. 98 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert
+am 18. 3. 2009, SG 153.110).
 11)
 § 22 Abs. 3 in der Fassung des RRB vom 5. 7. 2005 (wirksam seit 1. 1. 2006). Bezüglich der Übergangsbestimmung: Siehe Fussnote 1.
 
 7
-1. 1. 2006 72
+1. 1. 2009 81
 
 789.600
 
