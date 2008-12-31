@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.13"
 title: "Verordnung über die Besondere Rechnung der Berner Fachhochschule"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111027/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20689"
 format: "pdf"
 ---
@@ -87,6 +87,16 @@ domaines essentiels, le bénéfice ou la perte inscrits au bilan sont corrigés.
 
 définitif du bénéfice ou de la perte à reporter et sur les écritures de correction devant éventuellement être
 passées. Celles-ci sont présentées dans l’exercice suivant dans le cadre du rapport de gestion.
+Art. 4b [Introduit le 3. 9. 2008]
+3. Limitation du report
+1 Le montant définitif du bénéfice ou de la perte à reporter ne peut dépasser chaque année plus de dix
+
+pour cent du solde du budget approuvé au titre de la comptabilité financière et de la comptabilité
+analytique d’exploitation.
+2 Les postes du bilan concernant les attributions au compte «Réserves des domaines de l’enveloppe
+
+budgétaire» ne peuvent dépasser au total 20 pour cent du solde du budget approuvé au titre de la
+comptabilité financière et de la comptabilité analytique d’exploitation.
 Art. 5
 Système d’informations financières de la Haute école spécialisée bernoise (FIS HESB)
 1 La Haute école spécialisée bernoise élabore et gère son propre système d'informations financières (FIS
@@ -119,6 +129,7 @@ Comptabilité analytique d’exploitation et calcul des prestations
 
 manuel sur le calcul des coûts publié par l’Office fédéral de la formation professionnelle et de la
 technologie (OFFT), édition de décembre 2006 [Teneur du 3. 9. 2008] . Les alinéas 2 et 3 sont réservés.
+
 2 Dans le système FIS HESB, le compte spécial peut être subdivisé en segments et en domaines
 
 fonctionnels.
@@ -129,7 +140,6 @@ Rechnung Fachhochschulen», version 2 du 28 mai 2003, ainsi qu’aux consignes e
 de la Direction des finances.
 Art. 9
 Calcul des marges contributives
-
 1 Les marges contributives sont calculées conformément au manuel sur le calcul des coûts publié par
 
 l’Office fédéral de la formation professionnelle et de la technologie (OFFT), édition de décembre 2006
@@ -188,6 +198,7 @@ L’ordonnance du 13 janvier 1999 sur la Haute école spécialisée bernoise (OH
 Art. 15
 Entrée en vigueur
 La présente ordonnance entre en vigueur en même temps que la loi du 26 mars 2002 sur le pilotage des
+
 finances et des prestations [RSB 620.0].
 Berne, le 15 octobre 2003
 Au nom du Conseil-exécutif,
@@ -219,4 +230,4 @@ Modifications
 ROB 06–61 (art. 12); O sur le compte spécial de la Haute école pédagogique germanophone; en vigueur
 dès le 1. 1. 2006
 3.9.2008 O
-ROB 08–100; en vigueur dès le 1. 12. 2008
+ROB 08–100; en vigueur dès le 1. 12. 2008 et le 1. 1. 2009 (art. 4b)
