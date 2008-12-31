@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/128810/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -259,18 +259,19 @@ radiation de l'inscription dans ledit registre, [Teneur du 21. 9. 1994]
 a
 
 le droit de vote en matière fédérale ou cantonale est violé, il peut être formé recours en matière
-de droit de vote selon les articles 86 et suivants de la loi sur les droits politiques [RSB 141.1];
+de droit de vote selon les articles 86 et suivants LDP [RSB 141.1]; [Teneur du 29. 10. 2008]
 
 b
 
-seul le droit de vote en matière communale est violé, il peut être formé recours en matière
-communale (art. 93 ss de la loi sur les communes [RSB 170.11]); [Teneur du 23. 10. 2002]
+seul le droit de vote en matière communale est violé, il peut être formé recours conformément
+aux articles 60 ss de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)
+[RSB 155.21]; [Teneur du 29. 10. 2008]
 
 c
 
 le droit de vote en matière fédérale ou cantonale et le droit de vote en matière communale sont
 simultanément violés, il peut être formé recours en matière de droit de vote selon les articles 86
-ss de la loi sur les droits politiques [RSB 141.1]. [Teneur du 23. 10. 2002]
+ss LDP [RSB 141.1]. [Teneur du 29. 10. 2008]
 
 2 La décision doit être rendue aussi rapidement que possible, afin qu'elle puisse encore prendre effet pour
 
@@ -321,3 +322,6 @@ ROB 94–126; O sur l'information du public (art. 35); en vigueur dès le 1. 1. 
 ROB 02–80; en vigueur dès le 1. 1. 2003
 12.3.2008 O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
