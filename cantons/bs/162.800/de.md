@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.800"
 title: "Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. -assistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/17924/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/17925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4179"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.800
 
@@ -88,8 +88,7 @@ Die Hilfsassistentinnen bzw. -assistenten bzw. Assistenten der übrigen Fachrich
 
 2
 
-§§ 7, 9, 10 und 13 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1.
-2008).
+§§ 7, 9 und 10 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008).
 
 162.800
 
@@ -181,7 +180,7 @@ CHF 103'457.25
 § 10: Siehe Fussnote 3.
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.800
 
@@ -197,8 +196,8 @@ Der Lohn wird entsprechend der für das übrige Staatspersonal geltenden Regelun
 Lohnfestsetzung
 § 12. Die Lohnfestsetzung der Assistentinnen bzw. Assistenten erfolgt durch die zuständigen dezentralen Personaldienste.
 Entlöhnung der Hilfsassistentinnen bzw. -assistenten
-§ 13.6) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 19.96 (Wert 1. Januar 2008) zuzüglich Ferienentschädigung (CHF 1.66) und Anteil 13. Monatslohn (CHF 1.80). Total
-CHF 23.42. Dazu kommen allfällige Kinder- sowie Unterhaltszulagen.
+§ 13.6) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 20.28 (Wert 1. Januar 2009) zuzüglich Ferienentschädigung von 9,24% (CHF 1.87) und Anteil 13. Monatslohn (CHF 1.85).
+Total CHF 24.00. Dazu kommen allfällige Familien- sowie Unterhaltszulagen.
 
 v. schlussbestimmungen
 § 14. Übersteigt der bisherige Lohnanspruch den Lohn gemäss den
@@ -211,9 +210,10 @@ Besserstellung erfolgt.
 wirksam.7)
 
 6)
+
+§ 13 in der Fassung des RRB vom 17. 3. 2009 (wirksam seit 1. 1. 2009, publiziert
+am 21. 3. 2009).
 7)
+Publiziert am 10. 1. 2004.
 
 4
-
-§ 13: Siehe Fussnote 3.
-Publiziert am 10. 1. 2004.
