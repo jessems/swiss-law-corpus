@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/37228/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7379"
 format: "pdf"
 ---
@@ -394,7 +394,7 @@ b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
 VI. Normalarbeitsvertrag nach Artikel 359 OR
 Art. 34
 Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch
-einen Normalarbeitsvertrag1) gemäss Artikel 359 OR.
+einen Normalarbeitsvertrag2) gemäss Artikel 359 OR.
 
 VII. Verwaltungsmassnahmen, Gebühren, Rechtsschutz und
 Strafbestimmungen
@@ -413,7 +413,7 @@ Zusammenhang mit Strukturverbesserungen nach den Artikeln 24 ff. Gebühren verla
 
 GS IX D/7/1
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 9
 
@@ -426,28 +426,23 @@ Kant. Landwirtschaftsgesetz
 festgelegt.
 Art. 37 *
 Rechtsschutz
-1 Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichun-
+1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Abwei-
 
-gen nach dem Verwaltungsrechtspflegegesetz1).
+chung nach dem Verwaltungsrechtspflegegesetz1).
 2
 Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
-3 Endgültig sind:
-a. Verfügungen betreffend die Verlegung des Alpabfahrtstermins gemäss
-Artikel 14 Absatz 1 und
-b. Entscheide von Experten über die Rangierung von Tieren, die an vom
-Kanton oder in seinem Auftrag durchgeführten Viehschauen ergehen.
 Art. 38 *
 Strafbestimmungen
-1
+1 Mit Haft oder Busse wird bestraft, wer vorsätzlich
 
-Mit Haft oder Busse wird bestraft, wer vorsätzlich
 a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen
 unwahre oder täuschende Angaben macht;
 b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3);
 c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4);
 d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2);
 e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
-2 Versuch und Gehilfenschaft sind strafbar.
+2
+Versuch und Gehilfenschaft sind strafbar.
 3 Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
 VIII. Schlussbestimmungen
@@ -460,6 +455,11 @@ Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz);
 b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März
 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft;
 c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen;
+d. das Gesetz von 1865 über den Wildheuet;
+e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom
+Wildheuet;
+f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung;
+g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 1) GS III G/1
 
 10
@@ -468,11 +468,6 @@ Kant. Landwirtschaftsgesetz
 
 IX D/1/1
 
-d. das Gesetz von 1865 über den Wildheuet;
-e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom
-Wildheuet;
-f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung;
-g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 Art. 40
 Übergangsbestimmung
 Solange die landwirtschaftliche Grundausbildung und Weiterbildung im
@@ -499,16 +494,21 @@ LG 7. Mai 2006
 (SBE 10. Bd. Heft 1 S. 81)
 Art. 2, 3 Sachüberschrift, 4 Abs. 3 (n), 5 Abs. 2, (6 Abs. 3 [n]), 10 Abs.1,
 13 Abs. 2, 14 Abs. 1, 15 Abs. 1, 17 Abs. 2, 18 Abs. 2 und 3, 20 Abs. 3
-(n), 21 Abs. 3 (n), 26 Abs. 3, 30 Abs. 2, 33 Abs. 1, 37 in Kraft ab sofort
+(n), 21 Abs. 3 (n), 26 Abs. 3, 30 Abs. 2, 33 Abs. 1, (37) in Kraft ab sofort
 (RVO)
 LG 6. Mai 2007
 (SBE 10. Bd. Heft 5 S. 326)
 Art. 6, 24, 25, 25a (n), 26 Abs. 2 Bst. a, 27 Abs. 1 in Kraft ab 1. Januar
 2008 (NFA)
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 521)
+Art. 37 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Ziff. III
+
 1)
 
 B des RR vom 12. September 2000
 
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 11
