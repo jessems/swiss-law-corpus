@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.211"
 title: "Dekret über die Wahl der Abgeordneten in die evangelisch-reformierte Kirchensynode"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/118809/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21543"
 format: "pdf"
 ---
@@ -156,9 +156,10 @@ Art. 15
 Beschwerden
 1 Beschwerden gegen die Wahl von Abgeordneten sind dem Synodalrat innert 10 Tagen einzureichen.
 2 ... [Aufgehoben am 17. 9. 1992]
-3 Der Synodalrat leitet die Beschwerden mit einem Bericht zum endgültigen Entscheid an die Synode
+3 Der Synodalrat leitet die Beschwerden mit einem Bericht zum kantonal letztinstanzlichen [Fassung vom
 
-weiter.
+29. 10. 2008] Entscheid an die Synode weiter.
+
 Art. 16
 Erwahrung der Wahlergebnisse
 Die bereinigten Ergebnisse der Wahlen werden aufgrund eines Berichts des Synodalrates von der Synode
@@ -672,3 +673,5 @@ Kirchgemeinden Heimberg und Steffisburg, GS 1987/175 (Art. 5), in Kraft am 1. 7.
 GS 1992/332, in Kraft am 15. 12. 1992
 10.11.1993 V
 GS 1993/696, in Kraft am 1. 1. 1994
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
