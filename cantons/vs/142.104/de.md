@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/98578/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "pdf"
 ---
@@ -58,22 +58,22 @@ Gesuch um Ausstellung eines Auszuges aus dem Strafregis- Fr. 25.-ter
 Für ledige Kinder unter 18 Jahren beläuft sich die unter Ziffer 1 aufgeführte
 Gebühr auf 30 Franken und die unter Ziffer 3 aufgeführte Gebühr auf 12.50
 Franken.
-Art. 52
-Zwischen Kanton und Gemeinden zu erhebende Gebühren
+Art. 52,3
+Zwischen Kanton und Gemeinden zu verteilende Gebühren
 1.
 Einreisebewilligung, Zusicherung einer Aufenthaltsbewilligung
 Fr. 65.-2.
 Kurzfristige Aufenthaltsbewilligung, Aufenthaltsbewilligung oder Grenzgängerbewilligung oder deren Verlängerung
 Fr. 65.-3.
 Niederlassungsbewilligung
-Fr. 95.-3bis Verlängerung der Kontrollfrist der Niederlassungsbewilligung
+Fr. 95.-bis
+3
+Verlängerung der Kontrollfrist der Niederlassungsbewilligung
 Fr. 65.-4.
-Änderung der Bewilligung (bei Änderung des Zivilstandes
-mit Namensänderung, Gemeindewechsel, Kantonswechsel,
-Änderung des Aufenthaltszwecks oder des Statuts) oder
-Ersatz des Ausländerausweises
+Änderung der Bewilligung oder Ersatz des Ausländerausweises
 Fr. 65.-5.
-Adresswechsel in der gleichen Gemeinde
+Adresswechsel im Zentralen Migrationsinformationssystem
+(ZEMIS)
 Fr. 25.-6.
 Adresswechsel im Ausland oder Wechsel der Postadresse
 für Grenzgänger
@@ -91,9 +91,7 @@ Art. 6
 Den Gemeinden zukommenden Gebühren
 Folgende Gebühr fällt den Gemeinden zu:
 Anmeldung
-1
-
-Art. 7
+Art. 71
 
 Fr. 25.--
 
@@ -122,7 +120,7 @@ Die Gebühr kommt dem Kanton zu.
 
 II. Gebühren für Ausländer, die nicht den Bestimmungen des
 FZA unterstellt sind
-Art. 82
+Art. 82,3
 Dem Kanton zukommende Gebühren
 1
 Folgende Gebühren fallen dem Staat zu:
@@ -131,14 +129,16 @@ Zusicherung einer Aufenthaltsbewilligung, Ermächtigung
 zur Visaerteilung, Einreisebewilligung für Grenzgänger,
 interne Zusicherung der Bewilligung bei erstmaliger Arbeitsaufnahme
 Fr. 95.-2.
-Erteilung der internen Bewilligung zur Arbeitsaufnahme für
-Kantons-, Stellen- oder Berufswechsel
-Fr. 95.-3.
+aufgehoben
+3.
 Verlängerung der Frist, während der die Niederlassungsbewilligung bei Auslandabwesenheit bestehen bleibt
 Fr. 65.-4.
-Rückreisevisa oder Änderung eines Visa, welches vom
-Bundesamt für Migration oder durch eine dipl. Schweizervertretung im Ausland erteilt worden ist
-Fr. 45.-5.
+Rückreisevisa oder Änderung eines Visums, welches vom
+Bundesamt für Migration oder durch eine diplomatische
+oder konsularische. Schweizervertretung im Ausland erteilt
+worden ist
+60 Euro
+5.
 Überprüfung und Zustimmung einer Verpflichtungserklärung
 Fr. 30.-6.
 Erteilung eines Passierscheines
@@ -147,10 +147,10 @@ Für ledige Kinder unter 18 Jahren beläuft sich die unter Ziffer 1 und 2 aufgef
 3
 Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Ausländerfragen für die Behandlung der Angaben im Zentralen Ausländerregister
 erhobenen Taxe dem Kanton überwiesen.
-Art. 92
+Art. 92,3
 Zwischen Kanton und Gemeinde zu verteilende Gebühren
-1.
-Kurzaufenthaltsbewilligung, Aufenthaltsbewilligung oder
+1
+1. Kurzaufenthaltsbewilligung, Aufenthaltsbewilligung oder
 Grenzgängerbewilligung sowie deren Verlängerung
 Fr. 95.-2.
 Aufgehoben
@@ -161,11 +161,11 @@ Niederlassungsbewilligung
 Fr. 95.-5.
 Verlängerung der Kontrollfrist der Niederlassungsbewilligung
 Fr. 65.-6.
-Änderung der Bewilligung (bei Änderung des Zivilstandesmit Namensänderung, Gemeindewechsel, Kantonswechsel,
-Änderung des Aufenthaltszwecks oder des Statuts) oder
-Ersatz des Ausländerausweises
+Änderung oder Ersatz des Ausländerausweises oder der
+Ausländerkarte
 Fr. 65.-7.
-Adresswechsel in der gleichen Gemeinde
+Adresswechsel im Zentralen Migrationsinformationssystem
+(ZEMIS)
 Fr. 25.-8.
 Änderung des Arbeitgebers oder des Arbeitsortes für
 Grenzgänger
@@ -179,10 +179,9 @@ Fr. 65.-2
 Für ledige Kinder unter 18 Jahren beläuft sich die unter Ziffer 1, 4, und 8
 aufgeführte Gebühr auf 60 Franken und die unter Ziffer 5, 6, 10 und 11 aufgeführte Gebühr auf 30 Franken.
 3
-Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Ausländerfragen für die Behandlung der Angaben im Zentralen Ausländerregister
-erhobenen Taxe, welche pro Fall sechs Franken betragen, unter dem Kanton
-und den Gemeinden im Verhältnis 50 Prozent Staat und 50 Prozent Gemeinde
-aufgeteilt.
+Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Migration erhobenen Gebühren für die Behandlung der im ZEMIS vorhandenen
+Angaben, welche pro Fall sechs Franken betragen und gegebenenfalls der
+Produktionskosten der Ausländerkarte in der Höhe von acht Franken, im Verhältnis 50 Prozent für den Kanton und 50 Prozent für die Gemeinden aufgeteilt.
 Art. 102
 Den Gemeinden zukommende Gebühren
 Folgende Gebühren fallen den Gemeinden zu:
@@ -196,7 +195,6 @@ Fr. 20.-Fr. 25.-Fr. 10.--
 Art. 11
 
 Gebühren für Vorentscheide zu Bewilligungen durch die Dienststelle für Industrie, Handel und Arbeit
-1
 Folgende Gebühren werden erhoben:
 1. Jahresaufenthaltsbewilligung
 Fr. 400.-2. kontingentierte Kurzaufenthaltsbewilligung
@@ -209,6 +207,8 @@ Fr. 60.-8. aufgehoben
 2
 Der Arbeitgeber schuldet die Gebühr bei Erhalt des positiven Vorentscheids.
 Die Gebühr kommt dem Kanton zu.
+1
+
 Art. 12
 Andere Verteilung
 Folgende Gebühren können sowohl vom Kanton wie auch von den Gemeinden erhoben werden:
@@ -246,6 +246,9 @@ Dezember 2002
 2
 Änderung vom 9. Januar 2008: n.W.: Art. 5, 8
 bis 10
+3
+Änderung vom 14. Januar 2009: n.W.: Art. 5, 8,
+9
 a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
 
 Publikation
@@ -263,3 +266,7 @@ GS/VS 2006, 202
 Abl. Nr. 2/2008
 
 1.1.2008
+
+Abl. Nr. 6/2009
+
+1.1.2009

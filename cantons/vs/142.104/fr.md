@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/98578/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ d’un étranger séjournant hors de Suisse reste valable
 2
 Pour les enfants célibataires de moins de 18 ans, la taxe selon le chiffre 1
 s’élève à 30 francs et la taxe selon le chiffre 3 s’élève à 12 francs 50.
-Art. 52
+Art. 52,3
 Taxes réparties entre l’Etat et les communes
 1. Autorisation d’entrée, assurance d’une autorisation
 65 francs
@@ -74,13 +74,10 @@ frontalier, ou son renouvellement
 3bis Prolongation du délai de contrôle de l’autorisation
 d’établissement
 65 francs
-4. Modification (changement d’état civil avec changement de
-nom, changement de commune, changement de canton,
-changement du but de séjour ou statut) ou remplacement
-du livret pour étranger
+4. Modification ou remplacement du livret pour étrangers
 65 francs
-5. Changement d’une adresse à l’intérieur de la commune
-de domicile
+5. Changement d’adresse dans le système d’information central
+sur la migration (SYMIC)
 25 francs
 6. Changement d’adresse à l’étranger et de l’adresse de
 correspondance pour les frontaliers
@@ -100,7 +97,9 @@ Art. 6
 Taxes revenant aux communes
 La taxe suivante revient aux communes:
 Annonce d’arrivée
-Art. 71
+1
+
+Art. 7
 
 25 francs
 
@@ -116,18 +115,19 @@ Durant la phase transitoire, les taxes suivantes sont perçues:
 4. autorisation de séjour de courte durée CE/AELE
 non contingentée
 50 francs
-
-142.104
--35. autorisation frontalière
+5. autorisation frontalière
 50 francs
 6. abrogé
 2
 La taxe est due par l’employeur dès la notification de la décision préalable
 positive. Elle revient à l’Etat.
 
+142.104
+-3-
+
 II. Taxes pour les étrangers auxquels ne s’applique pas l’accord
 sur la libre circulation des personnes
-Art. 82
+Art. 82,3
 Taxes revenant à l’Etat
 1
 Les taxes suivantes reviennent à l’Etat:
@@ -136,9 +136,7 @@ représentation suisse à l’étranger à délivrer un visa, autorisation
 d’entrée pour frontaliers, assurance interne d’une première
 autorisation de travail
 95 francs
-2. Décision interne de prise d’emploi, de changement de canton,
-de place ou de profession
-95 francs
+2. abrogé
 3. Prolongation du délai pendant lequel l’autorisation
 d’établissement d’un étranger séjournant hors de Suisse demeure
 valable
@@ -146,7 +144,7 @@ valable
 4. Visa de retour ou modification d’un visa délivré par l’Office
 fédéral des migrations ou par une représentation diplomatique
 ou consulaire suisse
-45 francs
+60 euros
 5. Examen et approbation d’une déclaration de prise en charge
 30 francs
 6. Octroi d’un sauf-conduit
@@ -158,36 +156,31 @@ Pour les enfants célibataires de moins de 18 ans, la taxe selon les chiffres 1 
 Les montants ci-dessus reviennent à l’Etat, le cas échéant après déduction de
 la taxe de l’Office fédéral des étrangers pour le traitement des données dans le
 Registre central des étrangers.
-Art. 92
+Art. 92,3
 Taxes réparties entre l’Etat et les communes
+1
 1. Autorisation de séjour de courte durée, de séjour ou pour
 frontaliers, ou son renouvellement ou sa prolongation
+95 francs
 2. abrogé
 3. abrogé
 4. Autorisation d’établissement
+95 francs
 5. Prolongation du délai de contrôle de l’autorisation
 d’établissement
-6. Modification (changement d’état civil avec changement
-de nom, changement de commune, changement de canton,
-changement du but de séjour ou statut) ou remplacement
-du livret pour étranger
-7. Changement d’une adresse à l’intérieur de la commune de
-domicile
+65 francs
+6. Modification ou remplacement du livret ou de la carte
+pour étrangers
+65 francs
+7. Changement d’adresse dans le système d’information central
+sur la migration (SYMIC)
+25 francs
 8. Changement d’employeur ou de lieu de travail pour les
 frontaliers
+95 francs
 9. Changement d’adresse à l’étranger pour les frontaliers
-
-95 francs
-95 francs
-65 francs
-
-65 francs
 25 francs
-95 francs
-25 francs
-
-142.104
--410. Prolongation de l’admission provisoire
+10. Prolongation de l’admission provisoire
 65 francs
 11. Modification ou remplacement d’un livret pour étrangers
 des personnes admises provisoirement
@@ -199,8 +192,11 @@ francs.
 3
 Les montants ci-dessus sont répartis entre l’Etat et les communes à raison de
 50 pour cent pour l’Etat et 50 pour cent pour les communes, après déduction
-de la taxe de l’Office fédéral des étrangers pour le traitement des données
-dans le Registre central des étrangers qui s’élève à 6 francs par prestation.
+de la taxe de l’Office fédéral des migrations pour le traitement des données
+
+142.104
+-4dans SYMIC qui s’élève à 6 francs par prestation et, cas échéant, des frais de
+production de la carte pour étrangers qui s’élèvent à huit francs par carte.
 Art. 102
 Taxes revenant aux communes
 Les taxes suivantes reviennent aux communes:
@@ -252,10 +248,7 @@ Dispositions finales
 Toutes les dispositions contraires au présent règlement, en particulier l’arrêté
 fixant les taxes de police des étrangers du 29 mai 2002 et le règlement
 d’exécution fixant le mode de répartition des taxes perçues en matière de police des étrangers du 10 octobre 1967, sont abrogées.
-
-142.104
--52
-
+2
 Le département de l’économie, des institutions et de la sécurité est chargé de
 son application.
 3
@@ -264,13 +257,17 @@ Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur 
 Ainsi arrêté en séance du Conseil d’Etat à Sion, le 18 décembre 2002.
 Le président du Conseil d’Etat: Thomas Burgener
 Le chancelier d’Etat: Henri v. Roten
-Intitulé et modifications
+
+142.104
+-5Intitulé et modifications
 R fixant les taxes de police des étrangers et leur
 mode de répartition entre l’Etat et les communes du 18 décembre 2002
 1
 Modification du 6 décembre 2006: n.t.: art. 7, 11
 2
 Modification du 9 janvier 2008: n.t.: art. 5, 8 à 10
+3
+Modification du 14 janvier 2009: n.t.: art. 5, 8, 9
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -281,7 +278,9 @@ en vigueur
 RO/VS 2002, 220
 RO/VS 2006, 194
 BO No 2/2008
+BO No 6/2009
 
 1.1.2003
 1.11.2006
 1.1.2008
+1.1.2009
