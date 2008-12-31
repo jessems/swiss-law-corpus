@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.11"
 title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/104017/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Organisation
 Organe
 Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 15. Dezember 1967 werden durch folgende Organe
 vollzogen:
-a) die Gesundheitsdirektion5)
 g) den Bieneninspektor
+a) die Gesundheitsdirektion5)
 b) den Kantonstierarzt
 h) …6)
 c) die Kontrolltierärzte
@@ -52,7 +52,7 @@ Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 5)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 §2
@@ -133,7 +133,7 @@ Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 20
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 2
@@ -201,30 +201,30 @@ Zum Vollzug der Tierseuchen- und Tierschutzgesetzgebung, zur Kontrolle der Hunde
 für polizeiliche Ermittlungen dürfen diejenigen registrierten Daten verwendet
 werden, welche für die jeweilige Aufgabenerfüllung erforderlich sind.
 2
-Das kantonale Veterinäramt und die Einsatzleitzentrale der Zuger Polizei erhalten kostenlosen Zugang zu den registrierten Daten über alle Hundehaltungen im Kanton, die Einwohnergemeinden über alle Hundehaltungen in
-ihrer Gemeinde.
+Der Kantonstierarzt2) und die Einsatzleitzentrale der Zuger Polizei erhalten kostenlosen Zugang zu den registrierten Daten über alle Hundehaltungen
+im Kanton, die Einwohnergemeinden über alle Hundehaltungen in ihrer Gemeinde.
 3
 Kostenlosen Zugang zur Datenbank für die Abfrage von einzelnen
-Kennzeichnungsnummern erhalten das kantonale Veterinäramt, das Amt für
-Fischerei und Jagd, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle
-für Findeltiere.
+Kennzeichnungsnummern erhalten der Kantonstierarzt2), das Amt für Fischerei und Jagd, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle für
+Findeltiere.
 § 18b1)
 Gebühren
 1
 Die Kosten für die Kennzeichnung und die Registrierung trägt die Hundehalterin oder der Hundehalter.
 2
-Die Tierärztin oder der Tierarzt stellt der Halterin oder dem Halter die
-Registrierungsgebühr zusammen mit den Kosten der Kennzeichnung des
-Hundes in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
+Die Tierärztin oder der Tierarzt stellt der Halterin oder dem Halter die Registrierungsgebühr zusammen mit den Kosten der Kennzeichnung des Hundes
+in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
 3
 Die ANIS kann für telefonische Auskünfte an Hundehalterinnen und
 Hundehalter sowie andere Private ausserhalb der Bürozeiten eine gebührenpflichtige Telefonnummer betreiben (max. Fr. 1.50 in der Minute).
 1)
+2)
 
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 § 19
@@ -306,7 +306,7 @@ Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandsp
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 § 26
@@ -373,7 +373,7 @@ GS 18, 157
 2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 Anhang 1
@@ -501,7 +501,7 @@ Die Gebühr für die Registrierung eines Hundes beträgt Fr. 25.– zuzüglich M
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 925.11
 Keine Gebühren werden erhoben für:
@@ -572,8 +572,4 @@ BGS 925.21
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2008 – 3
-
-925.11
-
-14
+2. A. – 1. 1. 2009 – 6
