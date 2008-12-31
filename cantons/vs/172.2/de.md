@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/96084/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/96085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -281,14 +281,14 @@ Anwendung.
 
 5. Kapitel: Rechte des Beamten
 a) Besoldung
-Art. 231
-Anspruch auf Besoldung
+Art. 231,5 Anspruch auf Besoldung
 1
 Der Beamte bat Anspruch auf eine Besoldung.
 2
 Das Gesetz bestimmt das Minimum und das Maximum der Grundbesoldung
 im Rahmen einer Besoldungstabelle und erlässt die Bestimmungen betreffend
-die personenbezogenen Lohnbestandteile sowie der Familien-, Teuerungsund anderen Zulagen.
+die personenbezogenen Lohnbestandteile sowie die Sozial-, Teuerungs- und
+andere Zulagen.
 
 b) Ferien
 Art. 24
@@ -296,7 +296,7 @@ Anspruch auf Ferien
 Der Beamte hat alljährlich Anspruch auf bezahlte Ferien deren Dauer vom
 Grossen Rate festgelegt wird.
 
-c) Verschiedene Besti mmungen
+c) Verschiedene Bestimmungen
 Art. 25
 Dienstliche Unterredung
 Der Beamte hat das Recht, bei seinem Vorgesetzten jederzeit um eine dienstliche Unterredung nachzusuchen.
@@ -441,6 +441,9 @@ Art. 29, 32
 4
 Änderung vom 14. Februar 2008: n.W.: Art. 1,
 2
+5
+Änderung vom 11. September 2008: n.W.: Art.
+23
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
@@ -466,3 +469,7 @@ GS/VS 2007, 54
 Abl. Nr. 10/2008
 
 1.8.2008
+
+Abl. Nr. 39/2008
+
+1.1.2009
