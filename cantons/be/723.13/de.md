@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107788/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -198,7 +198,8 @@ Art. 16
 
 Abstand von öffentlichen Strassen
 Für den Bauabstand zu öffentlichen Strassen und Plätzen und die innerhalb dieses Bauabstandes
-zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassenbaugesetzes [BSG 732.11].
+zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG
+[BSG 732.11]) [Fassung vom 4. 6. 2008] .
 VI. Geschosszahl, Gebäudehöhe
 Art. 17
 Geschosszahl
@@ -263,7 +264,6 @@ Strassenreklame [Aufgehoben, jetzt V vom 17. 11. 1999 über die Aussen- und Stra
 [Eingefügt am 11. 9. 1984]
 
 Art. 21
-
 Stellung der Gebäude
 In Gebieten mit traditioneller Bauweise sind Neubauten in der Stellung und Firstrichtung der überlieferten
 Bauart anzupassen.
@@ -322,8 +322,8 @@ die Befolgung der Bauvorschriften verantwortlich. [Fassung vom 11. 9. 1984]
 40 000 Franken bestraft. In schweren Fällen kann die Busse bis auf 100 000 Franken erhöht werden. In
 leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken. [Fassung vom 14. 12. 2004]
 XI. Schlussbestimmung
-Art. 27
 
+Art. 27
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens [1. 1. 1971] des Normalbaureglements.
 Bern, 10. Februar 1970
@@ -349,3 +349,5 @@ November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen
 November 1876 betreffend das Begräbniswesen, des Dekretes vom 10. Februar 1970 über das
 Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligungsverfahren
 (Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
+4.6.2008 D
+über das Baubewilligungsverfahren, BAG 08–132 (II.), in Kraft am 1. 1. 2009
