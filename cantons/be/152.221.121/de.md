@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127477/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Fürsorgedirektion
 (Organisationsverordnung GEF, OrV GEF)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 28 und 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des
-Regierungsrates und der Verwaltung [BSG 152.01](Organisationsgesetz, OrG),
+Regierungsrates und der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
 1. Aufgaben der Gesundheits- und Fürsorgedirektion
@@ -180,8 +180,8 @@ einem Amt oder einer anderen Organisationseinheit übertragen ist.
 Einzelnen, insbesondere
 a
 
-die Verteilung von Aufgaben, Kompetenzen und Verantwortung innerhalb der Direktion, soweit nicht durch die
-Gesetzgebung festgelegt,
+die Verteilung von Aufgaben, Kompetenzen und Verantwortung innerhalb der Direktion, soweit nicht durch
+die Gesetzgebung festgelegt,
 
 b
 
@@ -212,9 +212,9 @@ Vorsteherinnen und Vorsteher
 
 Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen
 Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
-2 Sie umschreiben die Organisation ihrer Organisationseinheit in einem Reglement und legen Aufgaben, Kompetenzen
+2 Sie umschreiben die Organisation ihrer Organisationseinheit in einem Reglement und legen Aufgaben,
 
-und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest.
+Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest.
 3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen,
 
 Unterabteilungen und Dienststellen.
@@ -225,8 +225,8 @@ Generalsekretariat (GS GEF)
 Das Generalsekretariat
 a
 
-berät und unterstützt die Gesundheits- und Fürsorgedirektorin oder den Gesundheits- und Fürsorgedirektor bei
-der Erfüllung ihrer oder seiner Aufgaben,
+berät und unterstützt die Gesundheits- und Fürsorgedirektorin oder den Gesundheits- und Fürsorgedirektor
+bei der Erfüllung ihrer oder seiner Aufgaben,
 
 b
 
@@ -245,9 +245,9 @@ Federführung fest,
 
 e
 
-betreut die gleichgestellten Organisationseinheiten in allen Verwaltungsobliegenheiten und übrigen Belangen,
-soweit diese durch die Gesetzgebung oder die Geschäftsordnung nicht der Organisationseinheit selbst oder
-durch die nachfolgenden Bestimmungen einem Amt übertragen sind,
+betreut die gleichgestellten Organisationseinheiten in allen Verwaltungsobliegenheiten und übrigen
+Belangen, soweit diese durch die Gesetzgebung oder die Geschäftsordnung nicht der Organisationseinheit
+selbst oder durch die nachfolgenden Bestimmungen einem Amt übertragen sind,
 
 f
 
@@ -260,8 +260,9 @@ Grossen Rates,
 
 h
 
-ist verantwortlich für die Bearbeitung der Antworten auf parlamentarische Vorstösse, betreut die Vorbereitung
-parlamentarischer Geschäfte und überwacht den Vollzug überwiesener Motionen und Postulate,
+ist verantwortlich für die Bearbeitung der Antworten auf parlamentarische Vorstösse, betreut die
+Vorbereitung parlamentarischer Geschäfte und überwacht den Vollzug überwiesener Motionen und
+Postulate,
 
 i
 
@@ -271,16 +272,16 @@ k
 
 koordiniert gemeinsam mit den anderen beteiligten Direktionen die Tätigkeit in allen Bereichen des
 Gesundheits- und Sozialwesens, sorgt für die Vertretung des Kantons in den interkantonalen
-Koordinationsorganen des Gesundheits- und Sozialwesens und sichert die Verbindung zu den Behörden des
-Bundes. [Fassung vom 22. 11. 2006]
+Koordinationsorganen des Gesundheits- und Sozialwesens und sichert die Verbindung zu den Behörden
+des Bundes. [Fassung vom 22. 11. 2006]
 
 Art. 8
 2. Querschnitts- und Dienstleistungsaufgaben
 Das Generalsekretariat
 a
 
-sichert durch Koordination und methodische Unterstützung Planung, Vollzug, Controlling und Berichterstattung
-im Bereich der Aufgaben (Ziele und Massnahmen) und Ressourcen der Direktion,
+sichert durch Koordination und methodische Unterstützung Planung, Vollzug, Controlling und
+Berichterstattung im Bereich der Aufgaben (Ziele und Massnahmen) und Ressourcen der Direktion,
 
 b
 
@@ -318,58 +319,16 @@ sorgt für die Erhebung der obligatorischen Bundesstatistiken der stationären B
 Gesundheitswesens, betreut den Gesundheits- und Sozialbericht und berät die Ämter in Fragen der
 Datenerhebung sowie der Evaluationsmethodik. [Fassung vom 22. 11. 2006]
 
-Art. 8a [Eingefügt am 22. 11. 2006]
-3. Aufgaben im Bereich Psychiatrie
-1 Das Generalsekretariat betreut den Fachbereich Psychiatrie der Direktion (Dienststelle Psychiatrie).
-2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Fachbereich Psychiatrie insbesondere
-
-zuständig für
-a
-
-die Erarbeitung und Umsetzung der Versorgungsplanung,
-
-b
-
-die Vorbereitung der Leistungsverträge mit den Leistungserbringern,
-
-c
-
-die Prüfung und Begleitung von Investitionsprojekten,
-
-d
-
-die Festsetzung der Abgeltungen für die erbrachten Leistungen und für die Investitionen in den jeweiligen
-Endabrechnungen,
-
-e
-
-die Kontrolle der Verwendung der erbrachten Abgeltungen auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
-
-f
-
-die Aufsicht über die Leistungserbringer,
-
-g
-
-den Vollzug des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG),
-
-h
-
-die Erteilung und den Entzug von Bewilligungen,
-
-i
-
-die Beratung von Leistungserbringern in Fachfragen sowie Fragen des Finanz-, Rechnungs- und
-Personalwesens.
-
+Art. 8a
+... [Aufgehoben am 21. 1. 2009]
 Art. 9
 4. Weitere Aufgaben
 Das Generalsekretariat
 a
 
-koordiniert die dem Kanton gemäss Artikel 52 des Gesetzes vom 22. November 1989 über die fürsorgerische
-Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG [BSG 213.316]) übertragenen
-Aufgaben, [Fassung vom 22. 11. 2006]
+koordiniert die dem Kanton gemäss Artikel 52 des Gesetzes vom 22. November 1989 über die
+fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG [BSG
+213.316]) übertragenen Aufgaben, [Fassung vom 22. 11. 2006]
 
 b
 
@@ -390,8 +349,8 @@ Spitalversorgungsverordnung vom 30. November 2005 (SpVV [BSG 812.112]), [Fassung
 
 e
 
-behandelt alle Geschäfte, für die kein Amt der Direktion zuständig ist, oder weist sie einem Amt zu. [Entspricht
-dem bisherigen Buchstaben d]
+behandelt alle Geschäfte, für die kein Amt der Direktion zuständig ist, oder weist sie einem Amt zu.
+[Entspricht dem bisherigen Buchstaben d]
 
 Art. 10
 Rechtsamt (RA GEF)
@@ -425,8 +384,8 @@ die Sicherstellung einer einheitlichen Rechtsanwendung innerhalb der Gesundheits
 
 f
 
-Datenschutzfragen der Direktion und ist Anlaufstelle für alle einschlägigen Fragen des Generalsekretariats, der
-Ämter und der gleichgestellten Organisationseinheiten. [Eingefügt am 3. 8. 2005]
+Datenschutzfragen der Direktion und ist Anlaufstelle für alle einschlägigen Fragen des Generalsekretariats,
+der Ämter und der gleichgestellten Organisationseinheiten. [Eingefügt am 3. 8. 2005]
 
 Art. 11
 Alters- und Behindertenamt (ALBA)
@@ -456,8 +415,8 @@ Sozialwesen, [Fassung vom 24. 10. 2001]
 
 e
 
-die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der institutionellen Sozialhilfe in seinem
-Bereich, unter Vorbehalt der Ausgabenkompetenzen der Direktorin oder des Direktors und des
+die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der institutionellen Sozialhilfe in
+seinem Bereich, unter Vorbehalt der Ausgabenkompetenzen der Direktorin oder des Direktors und des
 Regierungsrates, sowie die Kontrolle der Verwendung der Beiträge auf Gesetzmässigkeit und
 Wirtschaftlichkeit hin, [Fassung vom 24. 10. 2001]
 
@@ -474,7 +433,8 @@ die Aufsicht über die Institutionen im Alters- und Behindertenbereich und die B
 
 h
 
-den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich, [Fassung vom 19. 12. 2007]
+den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich, [Fassung vom 19. 12.
+2007]
 
 i
 
@@ -482,8 +442,8 @@ Bewilligungen und Zulassungen in seinem Bereich, [Entspricht dem bisherigen Buch
 
 k
 
-die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen in
-seinem Bereich, [Entspricht dem bisherigen Buchstaben l]
+die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen
+in seinem Bereich, [Entspricht dem bisherigen Buchstaben l]
 
 l
 
@@ -517,8 +477,8 @@ Controllings,
 
 d
 
-die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der institutionellen Sozialhilfe in seinem
-Bereich, unter Vorbehalt der Ausgabenkompetenzen der Direktorin oder des Direktors und des
+die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der institutionellen Sozialhilfe in
+seinem Bereich, unter Vorbehalt der Ausgabenkompetenzen der Direktorin oder des Direktors und des
 Regierungsrates, sowie die Kontrolle der Verwendung der Beiträge auf Gesetzmässigkeit und
 Wirtschaftlichkeit hin, [Fassung vom 24. 10. 2001]
 
@@ -536,34 +496,35 @@ entsprechen den bisherigen Buchstaben e bis p]
 g
 
 Massnahmen und Einrichtungen zur sozialen und beruflichen Integration (insbesondere präventive und
-familienunterstützende Institutionen, Einrichtungen der familienergänzenden Kinderbetreuung, Frauenhäuser,
-Beschäftigungsmassnahmen), [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
+familienunterstützende Institutionen, Einrichtungen der familienergänzenden Kinderbetreuung,
+Frauenhäuser, Beschäftigungsmassnahmen), [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e
+bis p]
 
 h
 
-die Entwicklung einer kantonalen Integrationspolitik sowie die Koordination zwischen den Direktionen und die
-Vernetzung mit Bund, anderen Kantonen, Gemeinden und privaten Organisationen, [Die Buchstaben f bis q
-entsprechen den bisherigen Buchstaben e bis p]
+die Entwicklung einer kantonalen Integrationspolitik sowie die Koordination zwischen den Direktionen und
+die Vernetzung mit Bund, anderen Kantonen, Gemeinden und privaten Organisationen, [Die Buchstaben f bis
+q entsprechen den bisherigen Buchstaben e bis p]
 
 i
 
-den Vollzug der kantonalen, interkantonalen und internationalen Sozialhilfe, [Die Buchstaben f bis q entsprechen
-den bisherigen Buchstaben e bis p]
+den Vollzug der kantonalen, interkantonalen und internationalen Sozialhilfe, [Die Buchstaben f bis q
+entsprechen den bisherigen Buchstaben e bis p]
 
 k
 
-die Opferhilfe, einschliesslich der Vorbereitung von Eingaben und die Vertretung der Direktion vor kantonalen
-und eidgenössischen Verwaltungsjustizbehörden und Gerichten, [Die Buchstaben f bis q entsprechen den
-bisherigen Buchstaben e bis p]
+die Opferhilfe, einschliesslich der Vorbereitung von Eingaben und die Vertretung der Direktion vor
+kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten, [Die Buchstaben f bis q
+entsprechen den bisherigen Buchstaben e bis p]
 
 l
 
-die Prüfung der Sozialhilfeaufwendungen der Gemeinden im Hinblick auf die Zulassung zum Lastenausgleich,
-die Durchführung des Lastenausgleichs und die Festsetzung der Burgergutsbeiträge, [Die Buchstaben f bis q
-entsprechen den bisherigen Buchstaben e bis p]
+die Prüfung der Sozialhilfeaufwendungen der Gemeinden im Hinblick auf die Zulassung zum
+Lastenausgleich, die Durchführung des Lastenausgleichs und die Festsetzung der Burgergutsbeiträge, [Die
+Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
 
 m die Aufsicht über die Sozialhilfetätigkeit der Gemeinden und privaten Trägerschaften sowie die in seinem
-Bereich tätigen Institutionen,
+Bereich tätigen Institutionen, [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
 n
 
 den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich, soweit nicht die
@@ -572,8 +533,8 @@ den bisherigen Buchstaben e bis p]
 
 o
 
-die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen in
-seinem Bereich, [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
+die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen
+in seinem Bereich, [Die Buchstaben f bis q entsprechen den bisherigen Buchstaben e bis p]
 
 p
 
@@ -582,18 +543,18 @@ Buchstaben e bis p]
 
 q
 
-die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in
-Fachfragen und Fragen der Fort- und Weiterbildung. [Die Buchstaben f bis q entsprechen den bisherigen
+die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen
+in Fachfragen und Fragen der Fort- und Weiterbildung. [Die Buchstaben f bis q entsprechen den bisherigen
 Buchstaben e bis p]
 
 Art. 13
 Spitalamt (SPA)
-1 Das Spitalamt vollzieht die dem Kanton obliegenden Aufgaben im Bereich der Spital- und Gesundheitsgesetzgebung,
+1 Das Spitalamt vollzieht die dem Kanton obliegenden Aufgaben im Bereich der Spital- und
 
-soweit nicht andere Ämter zuständig sind.
-2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Bereich somatischer Leistungen insbesondere
+Gesundheitsgesetzgebung, soweit nicht andere Ämter zuständig sind.
+2 Es ist im Rahmen des Vollzugs der Spitalversorgungsgesetzgebung im Bereich somatischer Leistungen und im
 
-zuständig für [Absatz 2 Fassung vom 22. 11. 2006]
+Fachbereich Psychiatrie insbesondere zuständig für [Einleitungssatz Fassung vom 21. 1. 2009]
 a
 
 die Erarbeitung und Umsetzung der Versorgungsplanung mit Einschluss der Aus- und
@@ -687,9 +648,9 @@ Bewilligungen und Zulassungen in seinem Bereich.
 
 Art. 15
 Kantonsarztamt (KAZA)
-1 Das Kantonsarztamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine Mitwirkung
+1 Das Kantonsarztamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine
 
-als Fachinstanz erfordert.
+Mitwirkung als Fachinstanz erfordert.
 2 Es ist insbesondere zuständig für
 
 a
@@ -710,7 +671,8 @@ die medizinischen Fragen des Spital- und Heimwesens und der Krankenbehandlung im
 
 e
 
-die Aufsicht über die Berufe des Gesundheitswesens mit Ausnahme der pharmazeutischen und pflegerischen,
+die Aufsicht über die Berufe des Gesundheitswesens mit Ausnahme der pharmazeutischen und
+pflegerischen,
 
 f
 
@@ -732,8 +694,9 @@ die Entgegennahme von Meldungen gemäss Artikel 44 Absatz 2 KVG, [Fassung vom 24
 k
 
 die Erteilung von Bewilligungen gemäss Artikel 8 des Bundesgesetzes vom 18. Dezember 1998 über die
-medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG [SR 814.90]) und die Erfüllung
-der weiteren Aufgaben der kantonalen Bewilligungsbehörde nach diesem Gesetz, [Fassung vom 24. 10. 2001]
+medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG [SR 814.90]) und die
+Erfüllung der weiteren Aufgaben der kantonalen Bewilligungsbehörde nach diesem Gesetz, [Fassung vom
+24. 10. 2001]
 
 l
 
@@ -743,8 +706,8 @@ vom 27. Juni 1995 über die Krankenversicherung (KVV [SR 832.102]), [Fassung vom
 m die Erteilung und den Entzug von Bewilligungen, [Fassung vom 22. 11. 2006]
 n
 
-den Vollzug von Artikel 119 und 120 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StBG
-[SR 311.0]) (Schwangerschaftsabbruch), [Fassung vom 23. 10. 2002]
+den Vollzug von Artikel 119 und 120 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937
+(StBG [SR 311.0]) (Schwangerschaftsabbruch), [Fassung vom 23. 10. 2002]
 
 o
 
@@ -757,9 +720,9 @@ die Entgegennahme von Meldungen gemäss Artikel 10 Absatz 2 des Bundesgesetzes v
 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz, SterG [SR 211.111.1]).
 [Eingefügt am 3. 8. 2005]
 
-3 Das Kantonsarztamt ist zuständig für den Vollzug der Spitalversorgungsgesetzgebung betreffend die Versorgung mit
+3 Das Kantonsarztamt ist zuständig für den Vollzug der Spitalversorgungsgesetzgebung betreffend die Versorgung
 
-Rettungsleistungen, insbesondere für [Absatz 3 Fassung vom 22. 11. 2006]
+mit Rettungsleistungen, insbesondere für [Absatz 3 Fassung vom 22. 11. 2006]
 a
 
 die Erarbeitung und Umsetzung der Versorgungsplanung,
@@ -805,35 +768,36 @@ Kantonales Laboratorium (KL)
 Mitwirkung als Fachinstanz erfordert.
 2 Es ist Fachstelle für Biologische Sicherheit gemäss Artikel 42 des Bundesgesetzes vom 7. Oktober 1983 über den
 
-Umweltschutz (Umweltschutzgesetz, USG) [SR 814.01]und koordiniert den Vollzug in diesem Bereich. [Fassung vom 24.
-10. 2001]
+Umweltschutz (Umweltschutzgesetz, USG) [SR 814.01]und koordiniert den Vollzug in diesem Bereich. [Fassung vom
+24. 10. 2001]
 3 Es ist insbesondere zuständig für
 
 a
 
-den Vollzug der Lebensmittel- und Trinkwasserkontrolle einschliesslich der Verordnung des Bundesrates vom
-23. November 2005 über die Primärproduktion (VPrP [SR 916.020]), der Verordnung des EVD vom 23.
-November 2005 über die Hygiene bei der Primärproduktion (VHyPrP [SR 916.020.1]) und der Verordnung des
-EVD vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP [SR 916.351.021.1]) sowie für
-die Kontrolle von Gebrauchsgegenständen im Rahmen der Lebensmittelgesetzgebung, [Fassung vom 22. 11.
-2006]
+den Vollzug der Lebensmittel- und Trinkwasserkontrolle einschliesslich der Verordnung des Bundesrates
+vom 23. November 2005 über die Primärproduktion (VPrP [SR 916.020]), der Verordnung des EVD vom 23.
+November 2005 über die Hygiene bei der Primärproduktion (VHyPrP [SR 916.020.1]) und der Verordnung
+des EVD vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP [SR 916.351.021.1])
+sowie für die Kontrolle von Gebrauchsgegenständen im Rahmen der Lebensmittelgesetzgebung, [Fassung
+vom 22. 11. 2006]
 
 b
 
 den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den Bestimmungen der
-Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG [BSG
-813.151]), [Fassung vom 22. 11. 2006]
+Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG
+[BSG 813.151]), [Fassung vom 22. 11. 2006]
 
 c
 
-die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 über die Schwimmbäder
-[BSG 815.171], [Fassung vom 23. 10. 2002]
+die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 über die
+Schwimmbäder [BSG 815.171], [Fassung vom 23. 10. 2002]
 
 d
 
 den Vollzug der Verordnung des Bundesrates vom 27. Februar 1991 über den Schutz vor Störfällen
 (Störfallverordnung, StFV [SR 814.012]) nach den Bestimmungen der Einführungsverordnung vom 22.
-September 1993 zur eidgenössischen Störfallverordnung (EV StFV [BSG 820.131]), [Fassung vom 22. 11. 2006]
+September 1993 zur eidgenössischen Störfallverordnung (EV StFV [BSG 820.131]), [Fassung vom 22. 11.
+2006]
 
 e
 
@@ -842,11 +806,12 @@ den Vollzug der Strahlenschutzgesetzgebung, soweit der Vollzug nicht dem Bund vo
 f
 
 den Vollzug der Verordnung vom 5. Juli 2000 über Getränkeverpackungen (VGV [SR 814.621]), der
-Verordnung vom 25. August 1999 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung,
-FSV [SR 814.911]) und der Verordnung vom 25. August 1999 über den Umgang mit Organismen in
-geschlossenen Systemen (Einschliessungsverordnung, ESV [SR 814.912]), der Verordnung vom 15. Juni 2001
-über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern
-(Gefahrgutbeauftragtenverordnung, GGBV [SR 741.622]), [Fassung vom 3. 8. 2005]
+Verordnung vom 25. August 1999 über den Umgang mit Organismen in der Umwelt
+(Freisetzungsverordnung, FSV [SR 814.911]) und der Verordnung vom 25. August 1999 über den Umgang
+mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV [SR 814.912]), der
+Verordnung vom 15. Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf
+Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV [SR 741.622]), [Fassung vom 3.
+8. 2005]
 
 g
 
@@ -858,8 +823,8 @@ Selbsteinkellerer nach den Bestimmungen der Rebbauverordnung vom 29. Mai 1996 (R
 
 h
 
-den Vollzug der Marktüberwachung nach der Verordnung vom 10. Januar 2001 über das Inverkehrbringen von
-Düngern [SR 916.171], [Fassung vom 23. 10. 2002]
+den Vollzug der Marktüberwachung nach der Verordnung vom 10. Januar 2001 über das Inverkehrbringen
+von Düngern [SR 916.171], [Fassung vom 23. 10. 2002]
 
 i
 
@@ -869,9 +834,10 @@ k
 
 das Bewilligungswesen in seinem Bereich. [Entspricht dem bisherigen Buchstaben i]
 
-4 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms
+4 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen
 
-sein. [Entspricht dem bisherigen Absatz 3]
+Lebensmittelchemikerdiploms sein. [Entspricht dem bisherigen Absatz 3]
+
 Art. 17 [Fassung vom 3. 7. 2002]
 Kantonale Psychiatrieinstitutionen [Fassung vom 19. 12. 2007]
 1 Die drei kantonalen Psychiatrieinstitutionen [Fassung vom 19. 12. 2007] gemäss Artikel 3 Buchstaben a bis c erfüllen
@@ -879,8 +845,8 @@ Kantonale Psychiatrieinstitutionen [Fassung vom 19. 12. 2007]
 die ihnen erteilten Leistungsaufträge.
 2 Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor legt die
 
-Organisationsstrukturen, Leitungsfunktionen und Verantwortlichkeitsbereiche in den kantonalen Psychiatrieinstitutionen
-[Fassung vom 19. 12. 2007] fest.
+Organisationsstrukturen, Leitungsfunktionen und Verantwortlichkeitsbereiche in den kantonalen
+Psychiatrieinstitutionen [Fassung vom 19. 12. 2007] fest.
 3 Die kantonalen Psychiatrieinstitutionen [Fassung vom 19. 12. 2007] regeln im Übrigen die internen Abläufe und
 
 Zuständigkeiten in Geschäftsreglementen, welche durch die Gesundheits- und Fürsorgedirektorin oder den
@@ -900,7 +866,8 @@ erfüllen den ihnen erteilten Leistungsauftrag,
 b
 
 legen ihre Organisationsstrukturen und die Verantwortlichkeitsbereiche für ihre Abteilungen, Gruppen und
-Dienste in Organisations- oder Geschäftsreglementen und Organigrammen fest, welche von der Gesundheitsund Fürsorgedirektorin oder vom Gesundheits- und Fürsorgedirektor zu genehmigen sind,
+Dienste in Organisations- oder Geschäftsreglementen und Organigrammen fest, welche von der
+Gesundheits- und Fürsorgedirektorin oder vom Gesundheits- und Fürsorgedirektor zu genehmigen sind,
 
 c
 
@@ -930,28 +897,29 @@ Klinikdirektor des PZM und der PDBBJ, [Fassung vom 22. 11. 2006]
 
 e
 
-drei Vorsteherinnen oder Vorsteher der beiden kantonalen Schulheime und der Kantonalen Sprachheilschule
-Münchenbuchsee. [Eingefügt am 22. 11. 2006]
+drei Vorsteherinnen oder Vorsteher der beiden kantonalen Schulheime und der Kantonalen
+Sprachheilschule Münchenbuchsee. [Eingefügt am 22. 11. 2006]
 
 2 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
 6. Schlussbestimmungen
-
 Art. 21
 Aufhebung eines Erlasses
-Die Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion vom 18. Oktober 1995
-wird aufgehoben.
+Die Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion vom 18. Oktober
+1995 wird aufgehoben.
 Art. 22
 Inkrafttreten
 1 Diese Verordnung tritt, unter Vorbehalt von Absatz 2, am 1. Februar 2001 in Kraft.
 2 Artikel 16 Absatz 2 Buchstabe h tritt am 1. Januar 2002 in Kraft.
 
 Bern, 29. November 2000
+
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
+
 Anhang I:
-Organigramm [Fassung vom 26. 10. 2005]
+Organigramm [Fassung vom 21. 1. 2009]
 
 Anhang II
 29.11.2000 V
@@ -964,7 +932,6 @@ BAG 02–49, in Kraft am 1. 8. 2002
 23.10.2002 V
 BAG 02–75, in Kraft am 1. 1. 2003
 3.12.2003 V
-
 BAG 04–1, in Kraft am 1. 1. 2004
 3.8.2005 V
 BAG 05–71, in Kraft am 1. 7. 2005
@@ -972,7 +939,10 @@ BAG 05–71, in Kraft am 1. 7. 2005
 BAG 05–123, in Kraft am 1. 1. 2006
 30.11.2005 V
 Spitalversorgungsverordnung, BAG 06–10 (Art. 123), in Kraft am 1. 1. 2006
+
 22.11.2006 V
 BAG 07–11, in Kraft am 1. 2. 2007
 19.12.2007 V
 BAG 08–6, in Kraft am 1. 1. 2008
+21.1.2009 V
+BAG 09–18, in Kraft am 1. 1. 2009
