@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.5"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/85160/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/85162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17272"
 format: "pdf-layout"
 ---
@@ -50,11 +50,11 @@ beschliesst:
 
 A Hervorragend: ausgezeichnete Leistungen, nur wenig unbedeutende Fehler
 
-| B | Sehr gut: | überdurchschnittliche Leistungen, aber einige Fehler |
-|---|---|---|
-| C | Gut: | insgesamt gute und solide Arbeit, jedoch mit einigen grundlegenden Fehlern |
-| D | Befriedigend: | mittelmässig, jedoch deutliche Mängel |
-| E | Ausreichend: | die gezeigten Leistungen entsprechen den Mindestanforderungen |
+| B Sehr gut: | überdurchschnittliche Leistungen, aber einige Fehler |
+|---|---|
+| C Gut: | insgesamt gute und solide Arbeit, jedoch mit einigen grundlegenden Fehlern |
+| D Befriedigend: | mittelmässig, jedoch deutliche Mängel |
+| E Ausreichend: | die gezeigten Leistungen entsprechen den Mindestanforderungen |
 
 FX Nicht bestanden: das heisst es sind Verbesserungen erforderlich, bevor die Leistungen anerkannt werden F Nicht bestanden: es sind erhebliche Verbesserungen erforderlich
 
@@ -94,9 +94,9 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist f�
 - c) entscheidet sie oder er über das Bestehen des Moduls und
 - d) ist sie oder er für die Informationen der Studierenden gemäss Art. 12 Abs. 2 verantwortlich.
 
-###### Art. 9 Prüfungskommission
+###### Art. 9[^8] Prüfungskommission
 
-<sup>1</sup> Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
+<sup>1</sup> Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
 
 <sup>2</sup> Sie entscheidet
 
@@ -104,15 +104,15 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist f�
 - b) bei der Ausbildung zur Lehrperson der Sekundarstufe I am Ende des dritten Studienjahrs über das Bestehen der Bachelorprüfung gemäss den Art. 16 und 17 und die Zulassung zur Masterausbildung und
 - c) am Ende des Studiums über das Bestehen der Bachelor- oder Masterprüfung und das Erteilen des entsprechenden Lehrdiploms.
 
-###### Art. 10 Examinierende
+###### Art. 10[^9] Examinierende
 
 <sup>1</sup> Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
 
-<sup>2</sup> Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+<sup>2</sup> Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen und -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
 
-###### Art. 11 Fachexpertinnen und -experten
+###### Art. 11[^10] Fachexpertinnen und -experten
 
-<sup>1</sup> Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und -experten ein, die bei der Bachelor- und der Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.
+<sup>1</sup> Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten ein, die bei der Bachelor- und der Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.
 
 <sup>2</sup> Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
 
@@ -128,7 +128,7 @@ Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist f�
 
 <sup>3</sup> Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-###### Art. 13[^8] Schlussprüfungen
+###### Art. 13[^11] Schlussprüfungen
 
 Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der Masterprüfung abgeschlossen.
 
@@ -147,7 +147,7 @@ Im Rahmen des stufenübergreifenden Grundstudiums wird
 
 <sup>3</sup> Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-## 2. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I[^9]
+## 2. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I[^12]
 
 ###### Art. 16 Grundsatz
 
@@ -159,7 +159,7 @@ Im Rahmen des stufenübergreifenden Grundstudiums wird
 
 Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung berücksichtigt werden.
 
-## 3. Bachelor- und Masterprüfung bei Studienabschluss[^10]
+## 3. Bachelor- und Masterprüfung bei Studienabschluss[^13]
 
 ###### Art. 18 Zulassung zur Bachelor- oder Masterprüfung
 
@@ -169,7 +169,7 @@ Zur Bachelor- oder Masterprüfung gemäss Art. 13 wird zugelassen
 - b) sich fristgerecht angemeldet und
 - c) die festgelegte Prüfungsgebühr bezahlt hat.
 
-###### Art. 19[^11] Bachelor- oder Masterarbeit
+###### Art. 19[^14] Bachelor- oder Masterarbeit
 
 <sup>1</sup> Mit der Bachelor- oder Masterarbeit zeigen Studierende, dass sie eine Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten und in schriftlicher Form dokumentieren sowie die Ergebnisse präsentieren und in einem kritischen Diskurs begründen können. Die Bachelor- oder Masterarbeit ist Bestandteil der Bachelor- oder Masterprüfung.
 
@@ -179,7 +179,7 @@ Zur Bachelor- oder Masterprüfung gemäss Art. 13 wird zugelassen
 
 <sup>4</sup> Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht bestanden.
 
-###### Art. 20[^12] Bachelor- oder Masterprüfung
+###### Art. 20[^15] Bachelor- oder Masterprüfung
 
 <sup>1</sup> Die Bachelor- oder Masterprüfung besteht aus schriftlichen, mündlichen oder praktischen Teilprüfungen
 
@@ -198,11 +198,11 @@ Zur Bachelor- oder Masterprüfung gemäss Art. 13 wird zugelassen
 
 Die Bachelor- oder Masterprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden.
 
-###### Art. 22[^13] Diplom, Diplomzusatz und Diplomzeugnis
+###### Art. 22[^16] Diplom, Diplomzusatz und Diplomzeugnis
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen der Bachelor- oder Masterprüfung in einem Studiengang der Pädagogischen Hochschule Zentralschweiz und die damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe und für die Primarstufe, für die Sekundarstufe I oder in Schulischer Heilpädagogik. Die Urkunde wird von der PHZ ausgestellt und von der Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen[^14] sowie dem Titelreglement[^15] der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen[^17] sowie dem Titelreglement[^18] der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
@@ -234,37 +234,41 @@ Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Quali
 
 <sup>2</sup> Wer eine andere Prüfung, einen Qualifikationsschritt oder ein Praktikum aus wichtigen Gründen nicht antreten oder vollenden kann, hat die verantwortliche Dozentin oder den verantwortlichen Dozenten des Moduls umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 
-###### Art. 27 Rechtsmittel
+###### Art. 27[^19] Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-###### Art. 27<sup>bis</sup>[^16] Übergangsregelung
+###### Art. 27<sup>bis</sup>[^20] Übergangsregelung
 
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 
 ###### Art. 28 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^17] Es ist zu veröffentlichen.
+<sup>1</sup> Dieses Reglement tritt am 1. August 2006 in Kraft.[^21] Es ist zu veröffentlichen.
 
-<sup>2</sup> Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz vom 6. Februar 2004[^18] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz vom 6. Februar 2004[^22] aufgehoben.
 
-[^1]: GS 21-86 mit Änderung vom 4. Juli 2007 (GS 21-137).
+[^1]: GS 21-86 mit Änderungen vom 4. Juli 2007 (GS 21-137) und vom 18. Dezember 2008..
 [^2]: Fassung vom 4. Juli 2007.
 [^3]: SRSZ 631.510.1.
 [^4]: SRSZ 631.510.2.
 [^5]: Abs. 2 in der Fassung vom 4. Juli 2007.
 [^6]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 4. Juli 2007; bisheriger Abs. 2 wird zu Abs. 3.
 [^7]: Fassung vom 4. Juli 2007.
-[^8]: Fassung vom 4. Juli 2007.
-[^9]: Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
-[^10]: Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
-[^11]: Abs. 2 und 3 in der Fassung vom 4. Juli 2007.
-[^12]: Abs. 1 in der Fassung vom 4. Juli 2007.
-[^13]: Abs. 1 in der Fassung vom 4. Juli 2007.
-[^14]: Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2. 4. Erlasssammlung der EDK).
-[^15]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK).
-[^16]: Neu eingefügt am 4. Juli 2007.
-[^17]: Abl 2006 1534. Die Änderung vom 4. Juli 2007 ist am 1. August 2007 (Abl 2007 1410) in Kraft getreten.
-[^18]: GS 20-512.
+[^8]: Abs. 1 in der Fassung vom 18. Dezember 2008.
+[^9]: Abs. 2 in der Fassung vom 18. Dezember 2008.
+[^10]: Abs. 1 in der Fassung vom 18. Dezember 2008.
+[^11]: Fassung vom 4. Juli 2007.
+[^12]: Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
+[^13]: Neu nummeriert in der Fassung vom 4. Juli 2007; Untertitel vor Art. 14 aufgehoben.
+[^14]: Abs. 2 und 3 in der Fassung vom 4. Juli 2007.
+[^15]: Abs. 1 in der Fassung vom 4. Juli 2007.
+[^16]: Abs. 1 in der Fassung vom 4. Juli 2007.
+[^17]: Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2. 4. Erlasssammlung der EDK).
+[^18]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK).
+[^19]: Abs. 2 in der Fassung vom 18. Dezember 2008.
+[^20]: Neu eingefügt am 4. Juli 2007.
+[^21]: Abl 2006 1534. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl 2007 1410) und vom 18. Dezember 2008 am 1. Januar 2009 (Abl 2009 386).
+[^22]: GS 20-512.
