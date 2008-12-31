@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/76494/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/76496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-KRB vom 28. Oktober 1997 (Stand 1. Januar 2008)
+KRB vom 28. Oktober 1997 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom
@@ -52,6 +52,9 @@ ________________
 
 2
 3
+
+)
+
 4
 
 )
@@ -1104,33 +1107,37 @@ Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerl
 Grenchen, Bettlach, Selzach
 
 b) Bezirke Thal, Gäu, Olten und Gösgen
-1. Hägendorf-Gäu-Thal
-Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach, Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf,
-Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil,
-Welschenrohr
 1
 
-2. Olten-Starrkirch )
-Olten, Wangen b. Olten, Starrkirch-Will, Dulliken
-
-3. Schönenwerd-Niedergösgen
-Schönenwerd, Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach
+1. Region Olten )
+Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau,
+Wiesen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach, Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr
 2
 
+2. ... )
+3. Schönenwerd-Niedergösgen
+Schönenwerd, Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach
+3
+
 4. ... )
-5. Trimbach
-Trimbach, Hauenstein-Ifenthal, Winznau, Wisen
+4
+5. ... )
 
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
 
-§ 5 Buchstabe. b Ziffer 2 Fassung vom 8. September 1999.
+§ 5 Buchstabe b Ziffer 1 Fassung vom 24. Juni 2009.
+§ 5 Buchstabe b Ziffer 2 aufgehoben am 24. Juni 2009.
 § 5 Buchstabe b Ziffer 4 aufgehoben am 8. September 1999.
+§ 5 Buchstabe b Ziffer 5 aufgehoben am 24. Juni 2009.
 
 13
 
@@ -1283,4 +1290,5 @@ Inkrafttreten der Änderungen vom:
 - 11. Mai 2005 am 1. Januar 2005;
 - 24. Januar 2006 am 1. Januar 2006;
 - 15. Mai 2007 am 1. Januar 2007;
-- 11. März 2008 am 1. Januar 2008.
+- 11. März 2008 am 1. Januar 2008;
+- 24. Juni 2009 am 1. Januar 2009.
