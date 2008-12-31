@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/121931/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Gemeindegesetz3.
 3 Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo
 nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 1
 
@@ -58,8 +58,12 @@ die Überwachung dieser Leistungen zuständigen Direktionen.
 
 Ausnahmen
 
-§ 3. Die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Sozialversicherungsanstalt des Kantons Zürich
-unterliegen nicht der Finanzaufsicht der Finanzkontrolle, die Gebäudeversicherung nur soweit, als sie im Rahmen des Staatsbeitragsgesetzes4 finanzielle Leistungen ausrichtet.
+§ 3.10 1 Die Zürcher Kantonalbank und die Elektrizitätswerke des
+Kantons Zürich unterstehen nicht der Finanzaufsicht der Finanzkontrolle.
+2 Die Sozialversicherungsanstalt des Kantons Zürich untersteht
+ihr, wo sie für den Kanton tätig ist.
+3 Die Gebäudeversicherung untersteht ihr, wenn sie im Rahmen
+des Staatsbeitragsgesetzes4 finanzielle Leistungen ausrichtet.
 
 Begleitender
 Ausschuss
@@ -81,25 +85,21 @@ der Mitglieder des Ausschusses und bezeichnet dessen Sekretariat.
 
 Leitung
 
-§ 5. 1 Die Finanzkontrolle wird von einer in Revisionsfragen ausgewiesenen Fachperson geleitet. Sie wird in der höchsten Lohnklasse
-für kantonale Angestellte eingereiht.
-2 Der Regierungsrat wählt die Leiterin oder den Leiter der Finanzkontrolle nach Anhörung des Begleitenden Ausschusses auf eine
-Amtsdauer von sechs Jahren. Wiederwahl ist zulässig. Die Wahl bedarf
-der Genehmigung durch den Kantonsrat.
-3 Die Leistungen der Leiterin oder des Leiters der Finanzkontrolle
-werden alle zwei Jahre durch den Begleitenden Ausschuss beurteilt.
-Der Ausschuss entscheidet über Beförderungen. Der Entscheid ist
-endgültig.
-
+§ 5.10 1 Als Leiterin oder Leiter der Finanzkontrolle wird eine in
+Revisionsfragen ausgewiesene Fachperson gewählt.
+2 Der Kantonsrat wählt die Leiterin oder den Leiter auf Antrag des
+Regierungsrates auf eine Amtsdauer von vier Jahren. Wiederwahl ist
+möglich.
+3 Der Kantonsrat kann die Leiterin oder den Leiter bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen
+auf Antrag des Begleitenden Ausschusses vor Ablauf der Amtsdauer
+abwählen. Für diesen Beschluss ist die Mehrheit der Mitglieder des
+Kantonsrates erforderlich.
+4 Der Lohn der Leiterin oder des Leiters entspricht dem Höchstbetrag der obersten Lohnklasse der kantonalen Angestellten.
 2
 
 Finanzkontrollgesetz
 
 614
-
-4 Der Begleitende Ausschuss kann dem Regierungsrat bei erheblicher Amtspflichtverletzung oder fachlichem Ungenügen die Abberufung der Leiterin oder des Leiters vor Ablauf der Amtsdauer
-beantragen. Die Abberufung bedarf der Genehmigung durch den
-Kantonsrat.
 
 § 6. 1 Das Personalrecht des Kantons findet auf die Leiterin oder Personal
 den Leiter sowie das Personal der Finanzkontrolle Anwendung.
@@ -119,12 +119,13 @@ nung.
 § 10. Die Finanzkontrolle stellt den öffentlichrechtlichen An- Verrechnung
 stalten des Kantons sowie Organisationen im Sinn von § 15 Abs. 1 lit. f der Leistungen
 für ihre Aufwendungen zu marktüblichen Ansätzen Rechnung.
-§ 11. Der Begleitende Ausschuss beauftragt eine externe Revi- Revisionsstelle
+§ 11.10 1 Der Begleitende Ausschuss beauftragt eine externe Revi- Revisionsstelle
 sionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
+2 Er beauftragt die Revisionsstelle oder eine andere, fachlich geeignete Institution mit der periodischen Qualitäts- und Leistungsbeurteilung der Finanzkontrolle.
 § 12. Die Finanzkontrolle verkehrt direkt mit denjenigen Stellen, Geschäftsverkehr
 die ihrer Finanzaufsicht unterstehen.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 3
 
@@ -202,12 +203,16 @@ den Regierungsrat, die obersten kantonalen Gerichte und die obersten
 Organe der selbstständigen öffentlichrechtlichen Anstalten semesterweise über ihre Prüftätigkeit. Die Orientierung erfolgt erst, wenn die
 Stellungnahmen im Sinn von § 19 Abs. 2 vorliegen oder die Frist zu
 ihrer Einreichung unbenutzt abgelaufen ist.
-§ 19. 1 Werden unwesentliche Mängel, insbesondere Fehler for- Beanstanmeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle dungen
-auf, innert dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
+§ 19.10 1 Werden unwesentliche Mängel, insbesondere Fehler for- Beanstandungen
+meller Art festgestellt, fordert die Finanzkontrolle die geprüfte Stelle
+auf, innert 60 Tagen einen schriftlichen Bericht über die Behebung der
+Mängel zu erstatten.
 2 Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle
-der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
+der geprüften Stelle eine Frist von 60 Tagen, um auf dem Dienstweg
+schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen
+oder eingeleiteten Massnahmen zu erteilen.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 5
 
@@ -220,8 +225,8 @@ Beanstandungen
 
 § 20. Wird der festgestellte Mangel durch die geprüfte Stelle nicht
 behoben, werden keine Massnahmen zu seiner Behebung eingeleitet
-oder erstattet sie bei wesentlichen Mängeln innert der dreimonatigen
-Frist keinen Bericht,
+oder erstattet sie bei wesentlichen Mängeln innert der 60-tägigen Frist
+keinen Bericht,10
 a. entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die
 Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren, auf Antrag der Finanzkontrolle der Regierungsrat, das betroffene oberste kantonale Gericht oder das oberste Organ der
 betroffenen selbstständigen öffentlichrechtlichen Anstalt über die
@@ -248,8 +253,12 @@ der Finanzkommission schriftlich und begründet mitgeteilt.
 
 Tätigkeitsbericht
 
-§ 22. Die Finanzkontrolle erstattet jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie über wichtige Feststellungen und Beurteilungen
-informiert. Der Bericht wird veröffentlicht.
+§ 22.10 1 Die Finanzkontrolle erstattet dem Kantonsrat und dem
+Regierungsrat jährlich einen Bericht über ihre Tätigkeit, in dem sie
+über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie
+über wichtige Feststellungen und Beurteilungen informiert.
+2 Der Begleitende Ausschuss nimmt zuhanden der Finanzkommission des Kantonsrates und des Regierungsrates zum Bericht Stellung.
+3 Der Bericht wird veröffentlicht.
 
 6
 
@@ -287,7 +296,7 @@ er auf Verlangen die notwendigen Unterlagen vor und erteilt die erforderlichen A
 § 27. Mängel von wesentlicher finanzieller Bedeutung sind auf Anzeigepflicht
 dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
 
-1. 10. 08 - 62
+1. 1. 09 - 63
 
 7
 
@@ -326,6 +335,8 @@ In Kraft seit 1. Juli 2001 (OS 56, 500).
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 9 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+10 Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft
+seit 1. Januar 2009.
 2
 
 8
