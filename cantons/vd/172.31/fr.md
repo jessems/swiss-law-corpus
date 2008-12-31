@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2004-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c58e9c92-8293-45e5-a03d-d9e1270cb579/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e4bec3fb-b953-4a5e-8e80-c3db0ea79e46/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "portal-html"
 ---
@@ -344,6 +344,42 @@ décrète
 
 <sup>1</sup> L'Etat et les collaborateurs partagent la responsabilité du maintien d'une formation suffisante.
 
+###### Art. 37a[^14]
+
+<sup>1</sup> L'Etat confie à la "Fondation pour un Centre d'éducation permanente (CEP)" la conception, le développement et la mise en œuvre de la formation continue destinée aux collaborateurs et aux apprentis de l'Administration cantonale ainsi qu'aux membres des autorités cantonales.
+
+<sup>2</sup> La collaboration entre l'Etat et le CEP fait l'objet d'une convention de subventionnement.
+
+<sup>3</sup> Le Conseil d'Etat est compétent pour adopter la convention.
+
+<sup>4</sup> La convention mentionne l'autorité qui assure le suivi et le contrôle des subventions et définit notamment le mandat du CEP, les modalités de facturation des cours et les conditions d'engagement du personnel du CEP. Elle est conclue pour une durée minimale de deux ans, mais au maximum pour cinq ans.
+
+###### Art. 37b[^15]
+
+<sup>1</sup> L'organe suprême du CEP est composé majoritairement de représentants de l'Etat.
+
+###### Art. 37c[^16]
+
+<sup>1</sup> L'Etat de Vaud accorde au CEP une subvention pour l'accomplissement de son mandat.
+
+<sup>2</sup> La subvention sert à financer les prestations délivrées aux entités de l'Etat ainsi que les frais d'investissement et de fonctionnement de la fondation qui en découlent.
+
+<sup>3</sup> La subvention est intégrée au budget du Service du personnel qui en assure l'administration.
+
+###### Art. 37d[^17]
+
+<sup>1</sup> La subvention consiste en une prestation pécuniaire annuelle.
+
+<sup>2</sup> Le Conseil d'Etat fixe chaque année son montant sur la base des besoins en formation identifiés par le Service du personnel.
+
+<sup>3</sup> Lorsque au terme de l'exercice comptable, le montant de la subvention dépasse le montant des dépenses effectives occasionnées pour la mise en oeuvre des formations, le CEP rembourse l'excédent à l'Etat.
+
+###### Art. 37e[^18]
+
+<sup>1</sup> Le CEP établit chaque année un rapport de gestion portant notamment sur l'activité de la fondation et sur l'utilisation de la subvention. Il le remet au Conseil d'Etat avec le compte de résultats, le bilan et le rapport du vérificateur des comptes.
+
+<sup>2</sup> Le CEP est en outre tenu de fournir à l'autorité chargée du suivi et du contrôle de la subvention tout renseignement nécessaire à l'exécution de ses tâches.
+
 ###### Art. 38 Formation imposée
 
 <sup>1</sup> L'autorité d'engagement peut imposer une formation qu'elle juge nécessaire au maintien du niveau des prestations du collaborateur. Le Conseil d'Etat détermine dans quelle mesure elle met à disposition le temps et les moyens nécessaires.
@@ -354,13 +390,13 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat peut instaurer d'autres congés formation de durée plus importante, rétribués ou non.
 
-<sup>3</sup> Un règlement[^14] définit les modalités et précise l'étendue de ces droits.
+<sup>3</sup> Un règlement[^19] définit les modalités et précise l'étendue de ces droits.
 
 ## Section IV Responsabilités civile et pénale
 
 ###### Art. 40 Responsabilité civile
 
-<sup>1</sup> La responsabilité des collaborateurs pour le dommage causé aux tiers dans l'exercice de leurs tâches est réglée par la loi cantonale sur la responsabilité de l'Etat, des communes et de leurs agents[^15] ou par les dispositions du droit fédéral.
+<sup>1</sup> La responsabilité des collaborateurs pour le dommage causé aux tiers dans l'exercice de leurs tâches est réglée par la loi cantonale sur la responsabilité de l'Etat, des communes et de leurs agents[^20] ou par les dispositions du droit fédéral.
 
 <sup>2</sup> Le Conseil d'Etat détermine l'aide financière qu'il apporte aux collaborateurs dont la responsabilité est régie par le droit fédéral.
 
@@ -451,7 +487,7 @@ décrète
 
 <sup>5</sup> Un service minimum est assuré dans les secteurs où un arrêt de travail mettrait en péril les prestations indispensables à la population. Le Conseil d'Etat détermine les secteurs d'activité et prévoit les modalités du service minimum.
 
-###### Art. 53 Organe de conciliation et d'arbitrage[^16]
+###### Art. 53 Organe de conciliation et d'arbitrage[^21]
 
 <sup>1</sup> L'organe de conciliation est composé de trois personnes désignées pour quatre ans par le Tribunal cantonal au début de chaque législature.
 
@@ -459,7 +495,7 @@ décrète
 
 <sup>3</sup> Après le constat de l'échec de la conciliation, les parties peuvent décider, au plus tard dix jours après réception de l'acte de non-conciliation, de soumettre le différend à l'arbitrage des personnes désignées à l'alinéa premier. La sentence arbitrale est définitive et obligatoire pour les parties.
 
-<sup>4</sup> Un règlement[^17] précise les modalités.
+<sup>4</sup> Un règlement[^22] précise les modalités.
 
 # Chapitre VI Fin des rapports de travail
 
@@ -474,9 +510,9 @@ décrète
 - e. la résiliation du contrat;
 - f. la suppression du poste.
 
-###### Art. 55 Mise à la retraite[^18]
+###### Art. 55 Mise à la retraite[^23]
 
-<sup>1</sup> Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions[^19] , le contrat de travail entre l'Etat et le collaborateur prend fin automatiquement.
+<sup>1</sup> Dès l'âge de la retraite, tel que fixé par la loi sur la Caisse de pensions[^24] , le contrat de travail entre l'Etat et le collaborateur prend fin automatiquement.
 
 ###### Art. 56 Retraite anticipée
 
@@ -565,7 +601,7 @@ décrète
 
 <sup>1</sup> A l'exception des articles 49, 51, 51bis, 52 et 53, alinéa 1, la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales est abrogée.
 
-<sup>2</sup> Le Conseil d'Etat est habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets[^20] .
+<sup>2</sup> Le Conseil d'Etat est habilité à abroger les dispositions légales mentionnées à l'alinéa premier au fur et à mesure de l'adoption et de l'entrée en vigueur des normes réglementaires portant sur ces objets[^25] .
 
 <sup>3</sup> Par voie d'arrêté, le Conseil d'Etat peut modifier l'article 53, alinéa 1 de la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales pour fixer le montant des augmentations annuelles.
 
@@ -598,20 +634,25 @@ décrète
 [^11]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 [^12]: Historique: Modif. 7 du 16.06.2015 (Modification Al. 1 e; entrée en vigueur au 01.10.2015) / Modif. 10 du 17.11.2020 (Modification Al. 1, c; entrée en vigueur au 01.02.2021)
 [^13]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^14]: Règlement du 09.12.2002 sur la formation continue (BLV 172.31.2)
-[^15]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^16]: Historique: Modif. 5 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
-[^17]: Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage (BLV 172.31.5)
-[^18]: Historique: Modif. 8 du 10.05.2016 (Introduction Art. 20a; entrée en vigueur au 01.01.2017; Modification Al. t,1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
-[^19]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
-[^20]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
-[^21]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^22]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^23]: Voir l'organigramme de l'Etat de Vaud
-[^24]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^25]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^26]: Code des obligations du 30 mars 1911, RS 220
-[^27]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^28]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^29]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^30]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^14]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37a; entrée en vigueur au 01.01.2009)
+[^15]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37b; entrée en vigueur au 01.01.2009)
+[^16]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37c; entrée en vigueur au 01.01.2009)
+[^17]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37d; entrée en vigueur au 01.01.2009)
+[^18]: Historique: Modif. 3 du 17.12.2008 (Introduction Art. 37e; entrée en vigueur au 01.01.2009)
+[^19]: Règlement du 09.12.2002 sur la formation continue (BLV 172.31.2)
+[^20]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^21]: Historique: Modif. 5 du 30.11.2010 (Modification Al. 1; entrée en vigueur au 01.02.2011)
+[^22]: Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage (BLV 172.31.5)
+[^23]: Historique: Modif. 8 du 10.05.2016 (Introduction Art. 20a; entrée en vigueur au 01.01.2017; Modification Al. t,1; entrée en vigueur au 01.01.2017; Introduction Al. 2; entrée en vigueur au 01.01.2017)
+[^24]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
+[^25]: Voir arrêté du 28.11.2008 relatif à la mise en œuvre de la nouvelle politique salariale de l’Etat de Vaud (BLV 172.320.1)
+[^26]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^27]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^28]: Voir l'organigramme de l'Etat de Vaud
+[^29]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^30]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^31]: Code des obligations du 30 mars 1911, RS 220
+[^32]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^33]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^34]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^35]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
