@@ -1,18 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "121.12"
-title: "Verordnung über das Einbürgerungsverfahren"
+title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76269/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/76270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15263"
 format: "pdf"
 ---
 
 121.12
 
-Verordnung über das Einbürgerungsverfahren
-vom 19. Dezember 2006 1
+Verordnung
+über das Kantons- und Gemeindebürgerrecht
+vom 2. Dezember 2008 1
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001 2
@@ -20,7 +21,7 @@ als Verordnung:
 I.
 Das Bürgerrechtsgesetz vom 5. Dezember 1955 3 wird wie folgt geändert:
 
-Art. 6. wird aufgehoben.
+Art. 6 wird aufgehoben.
 Einbürgerung im Allgemeinen
 a) Schweizer
 
@@ -37,37 +38,56 @@ b) Ausländer
 Art. 7bis.6
 1 Ausländer können eingebürgert werden, wenn sie nach
 Massgabe des Bundesrechts zur Einbürgerung geeignet sind.7
-Art. 8 Randtitel. 2. Wohnsitz im Kanton
-Art. 8bis Randtitel. 3. Einbürgerung von Ehegatten
+2. Wohnsitz im Kanton
+
+Art. 8.8
+1 Das Kantonsbürgerrecht kann dem ausländischen Bewerber
+erteilt werden, wenn dieser die letzten zwei Jahre vor
+Einreichung des Gesuchs und insgesamt fünf Jahre im Kanton
+gewohnt hat.
+2 Jahre zwischen dem vollendeten zehnten und dem vollendeten
+zwanzigsten Altersjahr werden doppelt angerechnet.
+3. Einbürgerung von Ehegatten
+
+Art. 8bis.9
+1 Bewerben sich Ehegatten oder eingetragene Partner
+gleichzeitig um das Bürgerrecht und erfüllt der eine die
+Voraussetzungen nach Art. 8 dieses Gesetzes, genügt für den
+anderen ein Wohnsitz im Kanton von drei Jahren, wenn sie seit
+drei Jahren in ehelicher Gemeinschaft oder in eingetragener
+Partnerschaft leben.
+2 Auf den Bewerber, dessen Ehegatte oder eingetragener Partner
+bereits Bürger ist, wird Abs. 1 dieser Bestimmung sachgemäss
+angewendet.
 Besondere Einbürgerung
 
-Art. 8ter. 8
-1 Schweizer werden nach Art. 105 der Kantonsverfassung vom
-10. Juni 20019 eingebürgert.
+Art. 8ter. 10
+1
+Schweizer werden nach Art. 105 der Kantonsverfassung vom
+10. Juni 200111 eingebürgert.
 2
 Ausländische und staatenlose Jugendliche, welche die
 Voraussetzungen nach Art. 7bis dieses Erlasses erfüllen, werden
 nach Art. 106 Abs. 1 der Kantonsverfassung vom 10. Juni
-200110 selbständig eingebürgert.
+
+200112 selbständig eingebürgert.
 3 Verfügungen des Einbürgerungsrates können mit Rekurs beim
-zuständigen Departement11 angefochten werden.
+zuständigen Departement13 angefochten werden.
 Gemeindebürgerrecht
 a) Verfahren
 
-Art. 9.12
-1
-Gesuche um Erteilung des Gemeindebürgerrechts sind an den
+Art. 9.14
+1 Gesuche um Erteilung des Gemeindebürgerrechts sind an den
 Einbürgerungsrat oder an die von ihm bezeichnete Stelle zu
 richten.
 abis) Einbürgerungsrat
 
-Art. 9bis.13
-1
-Der Einbürgerungsrat zählt wenigstens vier Mitglieder. Der
+Art. 9bis.15
+1 Der Einbürgerungsrat zählt wenigstens vier Mitglieder. Der
 Rat der politischen Gemeinde bestimmt nach Anhörung des
 Rates der Ortsgemeinde die Zahl.
-2 Der Einbürgerungsrat:
-
+2
+Der Einbürgerungsrat:
 a)organisiert und leitet das Einbürgerungsverfahren;
 b)stellt die für die Einbürgerung massgebenden Sachverhalte
 fest;
@@ -77,7 +97,7 @@ Wohnsitzdauer und Eignung der zuständigen Stelle des
 Kantons mit.
 ater) Verwaltungsvereinbarung
 
-Art. 9ter. 14
+Art. 9ter. 16
 1 Politische Gemeinde und Ortsgemeinde schliessen eine
 Verwaltungsvereinbarung ab, wenn sie:
 a)Aufgaben nach diesem Erlass auf politische Gemeinde und
@@ -86,23 +106,26 @@ b)eine Aufteilung der Verwaltungskosten auf politische
 Gemeinde und Ortsgemeinde regeln.
 c) Wohnsitzdauer
 
-Art. 10ter.15
-1 Die politische Gemeinde erlässt ein Reglement, wenn sie die
+Art. 10ter.17
+1
+Die politische Gemeinde erlässt ein Reglement, wenn sie die
 Einbürgerung von der Wohnsitzdauer in der Gemeinde abhängig
 macht.
-2 Erlässt die politische Gemeinde kein Reglement, gelten die
+2
+Erlässt die politische Gemeinde kein Reglement, gelten die
 Einbürgerungsreglemente der bei Vollzugsbeginn der
-Verfassung des Kantons St.Gallen vom 10. Juni 200116
+Verfassung des Kantons St.Gallen vom 10. Juni 200118
 bestehenden Ortsgemeinden. Wo keine Ortsgemeinde besteht,
 gelten die gesetzlichen Bestimmungen über die Wohnsitzdauer.
 d) Einbürgerungsantrag
 
-Art. 10quater.17
+Art. 10quater.19
 1
 Der Einbürgerungsrat stellt dem für die Erteilung des
 Gemeinde- und Ortsbürgerrechts zuständigen Organ der
 Gemeinde Antrag.
-2 Das Gutachten des Einbürgerungsrates enthält:
+2
+Das Gutachten des Einbürgerungsrates enthält:
 a)Vorname und Name sowie Geburtsdatum und Geburtsort des
 Bewerbers sowie der in die Einbürgerung einbezogenen
 Personen;
@@ -112,34 +135,33 @@ d)Wohnsitzdauer in der Schweiz, im Kanton und in der
 politischen Gemeinde;
 e)die Feststellung, dass der Bewerber für die Einbürgerung
 geeignet ist.
-3 Der Einbürgerungsrat kann im Gutachten Ausführungen zu
-Zivilstand, Religion und familiären Verhältnissen, zu besuchten
-Schulen und absolvierten Ausbildungen sowie zur
-Berufstätigkeit und zum beruflichen Lebenslauf machen oder
-dem zuständigen Organ darüber Auskunft erteilen.
+3
+Der Einbürgerungsrat kann im Gutachten Ausführungen zu
+Zivilstand, familiären Verhältnissen, besuchten Schulen und
+absolvierten Ausbildungen sowie zur Berufstätigkeit und zum
+beruflichen Lebenslauf machen oder dem zuständigen Organ
+darüber Auskunft erteilen.
+
 Kantonsbürgerrecht
 a) Verfahren
 
-Art. 11.18
-1
-Gesuche um Erteilung des Kantonsbürgerrechts sind dem
-zuständigen Departement19 einzureichen, nachdem das
+Art. 11.20
+1 Gesuche um Erteilung des Kantonsbürgerrechts sind dem
+zuständigen Departement21 einzureichen, nachdem das
 Gemeindebürgerrecht erteilt worden ist.
 2
 Über die Erteilung des Kantonsbürgerrechts beschliesst die
 Regierung.
 c) Gebühr
 
-Art. 12quater.20
-1 Das Einbürgerungsverfahren ist gebührenpflichtig.
-2
-Die Regierung regelt die Ansätze durch Verordnung.
+Art. 12quater.22
+1
+Das Einbürgerungsverfahren ist gebührenpflichtig.
+2 Die Regierung regelt die Ansätze durch Verordnung.
 Bearbeitung von Personendaten
 
-Art. 12quinquies. 21
-
+Art. 12quinquies. 23
 1 Einbürgerungsrat und zuständiges Departement sowie die von
-
 ihnen beauftragten Stellen können für die Erfüllung ihrer
 Aufgaben nach diesem Erlass Personendaten bearbeiten.
 2
@@ -149,7 +171,10 @@ Persönlichkeitsprofils notwendigen Auskünfte einholen sowie
 besonders geschützte Daten bearbeiten, namentlich über:
 a)Religion und weltanschauliche Ansichten;
 b)politische Tätigkeiten;
-c)Erfüllung von familienrechtlichen Unterhaltspflichten;
+b bis)Vorkommnisse in der Schule und Hinweise zum Verhalten
+von Schülerinnen und Schülern sowie deren Bewertung;
+c)Vernachlässigung von familienrechtlichen
+Unterhaltspflichten;
 d)Massnahmen der Sozialhilfe;
 e)Betreibungs- und Konkursverfahren;
 f)Steuerrückstände und Steuerstrafen;
@@ -157,8 +182,9 @@ g)strafrechtliche sowie administrative Verfahren und
 Massnahmen.
 Rechtswirksamkeit
 
-Art. 13.22
-1 Die Erteilung des Kantons- und des Gemeindebürgerrechts an
+Art. 13.24
+1
+Die Erteilung des Kantons- und des Gemeindebürgerrechts an
 Nichtkantonsbürger wird mit dem Beschluss der Regierung
 rechtswirksam.
 2
@@ -167,14 +193,14 @@ Kantonsbürger wird mit dem Beschluss der politischen
 Gemeinde rechtswirksam.
 Verfahren vor Bundesbehörden
 
-Art. 16.23
+Art. 16.25
 1 Das zuständige Departement vertritt den Kanton im
 bundesbehördlichen Verfahren der Erteilung der
 Einbürgerungsbewilligung, der Wiedereinbürgerung und der
 erleichterten Einbürgerung.
 2
 Die Bestimmung des Gemeindebürgerrechts eines irrtümlich
-als Schweizerbürger behandelten Ausländers und die
+als Schweizer Bürger behandelten Ausländers und die
 Zustimmung zur bundesbehördlichen Nichtigerklärung einer
 Einbürgerung stehen dem zuständigen Departement zu.
 3
@@ -182,46 +208,54 @@ Der Einbürgerungsrat trifft die für die zuständigen
 Bundesbehörden erforderlichen Abklärungen für
 Einbürgerungsentscheide des Bundes.
 II.
-Dieser Erlass wird ab 1. Januar 2007 bis zum Vollzugsbeginn der Änderung
-des Bürgerrechtsgesetzes vom 5. Dezember 1955 24 im ordentlichen
-Verfahren, längstens bis 31. Dezember 2008, angewendet.
+Dieser Erlass wird ab 1. Januar 2009 bis zum Vollzugsbeginn der Änderung
+des Bürgerrechtsgesetzes vom 5. Dezember 1955 26 im ordentlichen
+Verfahren, längstens bis 31. Dezember 2010, angewendet.
 Die Präsidentin der Regierung:
-Karin Keller-Sutter
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+Heidi Hanselmann
 
-1 Im Amtsblatt veröffentlicht am 8. Januar 2007, ABl 2007, 132 ff.; in
-Vollzug ab 1. Januar 2007.
+Der Leiter der Staatskanzlei a. i.:
+Rolf Vorburger
+
+1 Im Amtsblatt veröffentlicht am 15. Dezember 2008, ABl 2008, 3887 ff.; in
+Vollzug ab 1. Januar2009.
 2 sGS 111.1.
 3 sGS 121.1.
-4 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
+4 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
 5 sGS 111.1.
-6 Eingefügt durch V über das Einbürgerungsverfahren, sGS 121.12.
-7 Art. 14 des eidg Bürgerrechtsgesetzes vom 29. September 1952, SR 141.0.
-8 Eingefügt durch V über das Einbürgerungsverfahren, sGS 121.12.
-9 sGS 111.1.
-10 sGS 111.1.
-11 Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
-12 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-13 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-14 Eingefügt durch V über das Einbürgerungsverfahren, sGS 121.12.
-15 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-16 sGS 111.1.
-
-17
-18
-19
-20
-21
-22
-23
-24
-
-Eingefügt durch V über das Einbügerungsverfahren, sGS 121.12.
-Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
-Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-Eingefügt durch V über das Einbürgerungsverfahren, sGS 121.12.
-Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-sGS 121.1.
+6 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+7 Art. 14 des eidg Bürgerrechtsgesetzes, SR 141.0.
+8 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+9 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+10 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+11 sGS 111.1.
+12 sGS 111.1.
+13 Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
+14 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+15 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+16 Eingefügt durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+17 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+18 sGS 111.1.
+19 Eingefügt durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+20 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+21 Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
+22 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+23 Eingefügt durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+24 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+25 Geändert durch V über das Kantons- und Gemeindebürgerrecht, sGS
+121.12.
+26 sGS 121.1.
