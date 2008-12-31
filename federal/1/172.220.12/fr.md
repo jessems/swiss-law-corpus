@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordonnance du 19 décembre 2003 sur la rémunération et sur d'autres conditions contractuelles convenues avec les cadres du plus haut niveau hiérarchique et les membres des organes dirigeants des entreprises et des établissements de la Confédération (Ordonnance sur les salaires des cadres)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,18 +18,22 @@ convenues avec les cadres du plus haut niveau hiérarchique et
 les membres des organes dirigeants des entreprises et
 des établissements de la Confédération
 (Ordonnance sur les salaires des cadres)
-du 19 décembre 2003 (Etat le 14 novembre 2006)
+du 19 décembre 2003 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
-vu les art. 6a et 15, al. 6, de la loi du 24 mars 2000 sur le personnel de
-la Confédération (LPers)1,
+vu les art. 6a et 15, al. 6, de la loi du 24 mars 2000 sur le personnel de la
+Confédération (LPers)1,
 vu les art. 4, al. 5, et 8, al. 3, de la loi fédérale du 24 mars 1995 sur le statut et
 les tâches de l’Institut fédéral de la propriété intellectuelle2,
-vu les art. 71, al. 2, et 75, al. 2, de la loi fédérale du 15 décembre 2000 sur les
-médicaments et les dispositifs médicaux3,
-vu l’art. 63, al. 2 et 3, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents4,
+vu les art. 6, al. 4, et 9, al. 2, de la loi du 22 juin 2007 sur l’Inspection fédérale de
+la sécurité nucléaire3,
+vu les art. 71, al. 2, et 75, al. 2, de la loi fédérale du 15 décembre 2000 sur
+les médicaments et les dispositifs médicaux4,
+vu l’art. 63, al. 2 et 3, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents5,
 vu les art. 24, al. 5, et 27, al. 3, de la loi fédérale du 16 décembre 2005 sur
-l’Assurance suisse contre les risques à l’exportation5,6
+l’Assurance suisse contre les risques à l’exportation6,
+vu les art. 9, al. 3, et 13, al. 3, de la loi du 22 juin 2007 sur la surveillance des
+marchés financiers7,8
 arrête:
 
 Section 1
@@ -50,6 +54,31 @@ b.
 
 à l’Institut fédéral de la propriété intellectuelle;
 
+RO 2004 439
+1
+RS 172.220.1
+2
+RS 172.010.31
+3
+RS 732.2
+4
+RS 812.21
+5
+RS 832.20
+6
+RS 946.10
+7
+RS 956.1
+8
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+1
+
+172.220.12
+
+Personnel fédéral
+
 c.
 
 à Swissmedic;
@@ -58,31 +87,10 @@ d.
 
 à la Caisse nationale suisse d’assurance en cas d’accidents (CNA);
 
-e.7 à l’Assurance suisse contre les risques à l’exportation.
-RO 2004 439
-1
-RS 172.220.1
-2
-RS 172.010.31
-3
-RS 812.21
-4
-RS 832.20
-5
-RS 946.10
-6
-Phrase introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre
-les risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
-7
-Introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les
-risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
-
-1
-
-172.220.12
+e.9 à l’Assurance suisse contre les risques à l’exportation;
+f.10 à l’Inspection fédérale de la sécurité nucléaire;
+g.11 à l’Autorité fédérale de surveillance des marchés financiers.
 Art. 2
-
-Personnel fédéral
 
 Champ d’application personnel
 
@@ -131,7 +139,24 @@ Honoraires
 direction pour l’accomplissement de leur tâche.
 2 Les honoraires peuvent être complétés par des prestations annexes selon l’art. 5.
 
+9
+10
+11
+
+2
+
+Introduite par l’art. 30 ch. 2 de l’O du 25 oct. 2006 sur l’Assurance suisse contre les
+risques à l’exportation, en vigueur depuis le 1er janv. 2007 (RS 946.101).
+Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Introduite par le ch. 3 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+Salaires des cadres
+
 Art. 5
+
+172.220.12
 
 Prestations annexes
 
@@ -147,11 +172,7 @@ Autres conditions contractuelles
 Les autres conditions contractuelles comprennent notamment des clauses concernant:
 a.
 
-2
-
 la nature et la taille des plans de prévoyance et les parts respectives des cotisations prises en charge par l’employeur et par l’employé;
-
-Salaires des cadres
 
 b.
 
@@ -160,8 +181,6 @@ d’éventuelles indemnités de départ;
 c.
 
 les délais de résiliation du contrat de travail.
-
-172.220.12
 
 Section 3
 Principes régissant l’évaluation des prestations et la rétrocession
@@ -196,34 +215,28 @@ Bonifications
 Les bonifications sont calculées en principe sur la base des résultats moyens de deux
 années consécutives au minimum et augmentent ou diminuent en conséquence. Les
 critères d’évaluation utilisés doivent être de nature tant financière que qualitative.
+
+3
+
+172.220.12
 Art. 9
+
+Personnel fédéral
 
 Prestations affectées à la prévoyance professionnelle
 
 1 Le montant assuré selon la primauté des prestations dans le cadre de la prévoyance
 
-professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité8.
+professionnelle ne doit pas dépasser deux fois et demie le montant de la limite supérieure fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité12.
 2 En règle générale, l’employeur ne prend pas en charge de prestations d’entrée ni de
 
 prestations de rachat d’années supplémentaires pour la prévoyance professionnelle.
 Dans les cas particuliers où une telle prise en charge s’avère nécessaire, il y participe
 au maximum à raison de la moitié.
-3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage9 s’applique
-
+3 L’art. 7 de la loi fédérale du 17 décembre 1993 sur le libre passage13 s’applique
 dans tous les cas.
 
-8
-9
-
-RS 831.40
-RS 831.42
-
-3
-
-172.220.12
 Art. 10
-
-Personnel fédéral
 
 Délai de résiliation du contrat de travail et prestations
 en cas de sortie
@@ -258,12 +271,25 @@ c.
 
 l’exercice d’une activité de conseil.
 
-2 Tout cadres du plus haut niveau hiérarchique est tenu d’annoncer à l’instance supé-
+2 Tout cadre du plus haut niveau hiérarchique est tenu d’annoncer à l’instance supé-
 
 rieure qu’il a accepté d’exercer une activité accessoire rétribuée visée à l’al. 1. Si
 l’organe de direction constate que l’activité accessoire mobilise ce cadre dans une
 mesure susceptible de compromettre ses prestations au sens de l’al. 3 ou risque de
 conduire à des conflits d’intérêts au sens de l’al. 4, il le notifie au département compétent. Celui-ci examine si le Conseil fédéral doit donner son accord.
+
+12
+13
+
+4
+
+RS 831.40
+RS 831.42
+
+Salaires des cadres
+
+172.220.12
+
 3 Les prestations sont réputées compromises si la charge de travail totale de l’activité
 
 principale et de l’activité accessoire dépasse de 10 % une charge de travail entière.
@@ -281,12 +307,9 @@ Art. 12
 
 Consultation du Conseil fédéral
 
-Dans des cas dûment motivés, le DFF peut charger les départements concernés de
-soumettre certaines conditions du contrat au Conseil fédéral pour consultation.
-
-4
-
-Salaires des cadres
+Dans des cas dûment motivés, le Département des finances (DFF) peut charger les
+départements concernés de soumettre certaines conditions du contrat au Conseil
+fédéral pour consultation.
 
 Section 4
 
@@ -295,8 +318,6 @@ Rapports et publication
 Art. 13
 
 Rapports
-
-172.220.12
 
 1 Les entreprises et les établissements rendent compte chaque année, sous une forme
 
@@ -320,12 +341,19 @@ al. 2 dans leur rapport annuel ou dans un organe d’information comparable. Ils
 commentent les écarts par rapport aux chiffres de l’exercice précédent.
 2 Sont réputées fonctions des cadres du plus haut niveau hiérarchique de l’administration fédérale visées à l’art. 15, al. 6, LPers, les fonctions des classes de salaires
 34 à 38.
+
+5
+
+172.220.12
+
+Personnel fédéral
+
 3 Les entreprises et les établissements communiquent sur demande les indemnités
 
 versées aux cadres du plus haut niveau hiérarchique au titre:
 a.
 
-d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)10;
+d’indemnités de résidence selon l’art. 43 de l’O du 3 juillet 2001 sur le personnel de la Confédération (OPers)14;
 
 b.
 
@@ -354,19 +382,14 @@ Disposition transitoire
 
 Les conditions contractuelles qui ne correspondent pas à la présente ordonnance
 devront être adaptées d’ici au 31 décembre 2004.
-10
-
-RS 172.220.111.3
-
-5
-
-172.220.12
 Art. 17
-
-Personnel fédéral
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
+14
+
 6
+
+RS 172.220.111.3
