@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.12"
 title: "Reglement über die kaufmännische Berufsmaturität"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26620/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/26624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5801"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ concernant la maturité professionnelle commerciale
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 25 et 39 de la loi fédérale du 13 décembre 2002 sur la
 formation professionnelle (LFPr) ;
-Vu les articles 6 et 22 de l’ordonnance fédérale du 19 novembre 2003 sur
-la formation professionnelle (OFPr) ;
+Vu les articles 6 et 22 de l’ordonnance fédérale du 19 novembre 2003 sur la
+formation professionnelle (OFPr) ;
 Vu l’ordonnance fédérale du 30 novembre 1998 sur la maturité
 professionnelle ;
 Vu le programme d’études cadre pour la maturité professionnelle,
@@ -42,16 +42,15 @@ législations fédérale et cantonale y relatives.
 2 L’ouverture d’une telle section est soumise aux conditions fixées dans la
 réglementation concernant les effectifs des classes du secondaire du
 deuxième degré.
+3 Le présent règlement détermine la structure des études et l’organisation
+des examens finals conduisant à l’obtention de la MPC.
 1
 
 Maturité professionnelle commerciale – R
 
-412.3.12
-
-3 Le présent règlement détermine la structure des études et l’organisation
-
-des examens finals conduisant à l’obtention de la MPC.
 Art. 2
+
+412.3.12
 
 Admission
 
@@ -66,18 +65,20 @@ premier semestre d’études.
 3 Les élèves dont l’admission n’est pas confirmée peuvent poursuivre leur
 formation en section diplôme de commerce, à la condition qu’ils répondent
 aux exigences de cette section.
-4 Les candidats et candidates titulaires d’un diplôme d’études
-commerciales peuvent être admis en troisième année de section MPC, sur
-dossier, à des conditions définies de cas en cas et précisant les disciplines à
-suivre, les stages à accomplir, les examens à subir avec succès.
+4 Les candidats et candidates titulaires d’un diplôme d’études commerciales
+peuvent être admis en troisième année de section MPC, sur dossier, à des
+conditions définies de cas en cas et précisant les disciplines à suivre, les
+stages à accomplir, les examens à subir avec succès.
 Art. 3
+
 Durée des études
+
+1
+
 La durée des études est de trois ans à trois ans et demi, selon les
 disponibilités en matière de stages professionnels.
 2 Une partie des vacances scolaires est consacrée à des stages
 professionnels.
-1
-
 Art. 4
 
 Plan des études
@@ -96,14 +97,15 @@ l’instruction publique, de la culture et du sport (ci-après : la Direction).
 – formation et application pratique
 dans le cadre scolaire
 17 semaines
+soit, au total, pour la formation pratique
+39 semaines
+
 2
 
 Maturité professionnelle commerciale – R
 
 412.3.12
 
-soit, au total, pour la formation pratique
-39 semaines
 Les stages professionnels proprement dits sont répartis entre la fin du
 degré 1 et la fin du degré 3, en partie sur le temps de classe et en
 majeure partie sur le temps des vacances scolaires.
@@ -116,63 +118,79 @@ l’organisation et du suivi des stages pratiques.
 confiée à des professeur-e-s de l’école, en collaboration avec les maîtres et
 maîtresses de stage.
 Art. 5
+
 Promotion
+
 Pour être promu-e à la classe supérieure, l’élève doit obtenir 4,3 :
 – en moyenne générale ;
 – en branches fondamentales et en mathématiques.
 Art. 6
+
 Disciplines
+
 1 Les disciplines fondamentales sont : la langue 1, la langue 2, la gestion
+
 financière, l’économie d’entreprise.
 2 Les autres disciplines sont prescrites dans le plan des études.
+
 2. EXAMENS
 A. Composition des jurys
 Art. 7
+
 Jury des examens
-Les jurys des écoles mentionnées à l’article 1, constitués conformément à
-la réglementation concernant le diplôme d’études commerciales, sont
-chargés de l’organisation des examens finals conduisant à la MPC.
+
+Les jurys des écoles mentionnées à l’article 1, constitués conformément à la
+réglementation concernant le diplôme d’études commerciales, sont chargés
+de l’organisation des examens finals conduisant à la MPC.
 Art. 8
+
 Collaboration OFFT
+
 Le président ou la présidente du jury et le recteur ou la rectrice de l’école
 de commerce assurent la collaboration et la coordination avec la
 Commission fédérale de maturité professionnelle (CFMP) et avec la
 Commission cantonale de surveillance de la maturité professionnelle
 (CCSMP).
+
 3
 
 Maturité professionnelle commerciale – R
 
+Art. 9
+
 412.3.12
 
-Art. 9
 Coordination entre écoles
+
 La Commission cantonale des examens de maturité et de diplôme d’études
 commerciales assume la coordination des examens finals de MPC entre les
 écoles de commerce des Collèges.
 B. Dispositions générales
 Art. 10
 Conditions d’admission et inscription aux examens finals
-Les candidats et candidates subissent leurs examens dans l’école où ils
-sont élèves réguliers durant leur dernière année d’études.
+Les candidats et candidates subissent leurs examens dans l’école où ils sont
+élèves réguliers durant leur dernière année d’études.
 Art. 11
+
 Admission aux examens
+
 1 Le bureau des examens décide des admissions.
 2 Pour être admise aux examens, une personne candidate doit :
+
 a) avoir 18 ans révolus à la fin de l’année des examens ;
 b) avoir accompli neuf degrés de scolarité obligatoire ;
 c) avoir suivi au moins trois années d’études en section MPC dans une
 école de commerce reconnue, sous réserve de l’article 2 al. 4 ;
-d) avoir suivi, en principe, la deuxième et la troisième classes de la
-section MPC d’une des écoles indiquées à l’article 1 ;
+d) avoir suivi, en principe, la deuxième et la troisième classes de la section
+MPC d’une des écoles indiquées à l’article 1 ;
 e) avoir réalisé le travail interdisciplinaire centré sur un projet (TIP) ;
 f) déposer une demande écrite d’admission aux examens.
 3 L’article 35 al. 2 est en outre réservé.
 Art. 12
 Inscription
 La personne candidate aux examens s’inscrit auprès de la direction de son
-école, jusqu’au 15 février de l’année des examens, au moyen d’une
-formule officielle comprenant :
+école, jusqu’au 15 février de l’année des examens, au moyen d’une formule
+officielle comprenant :
 a) ses nom, prénom, date de naissance et lieu d’origine ;
 b) son adresse ;
 c) l’indication du temps passé comme élève régulier ou régulière dans
@@ -180,25 +198,29 @@ l’école, avec la date précise de son entrée ;
 d) le détail de la scolarité et des stages qui ont précédé cette date ;
 e) la langue maternelle et les langues étrangères qui font l’objet d’un
 examen ;
-
+f) la demande éventuelle d’épreuves orales avancées (art. 25) ou
+d’épreuves orales complémentaires (art. 21) ;
 4
 
 Maturité professionnelle commerciale – R
 
 412.3.12
 
-f) la demande éventuelle d’épreuves orales avancées (art. 25) ou
-d’épreuves orales complémentaires (art. 21) ;
 g) les disciplines facultatives qu’elle souhaite voir figurer sur le certificat
 (art. 27 al. 3) ;
 h) le montant de la taxe d’inscription.
 Art. 13
+
 Taxe
+
 1 La personne candidate verse la taxe d’inscription au secrétariat de son
+
 école avant l’ouverture de la session.
 2 Elle peut retirer son inscription par déclaration écrite au président ou à la
+
 présidente du jury avant le début des épreuves écrites.
 3 La taxe d’inscription est restituée lorsque le désistement a lieu plus de
+
 huit jours avant le début des épreuves et, dans les autres cas, si la personne
 candidate avait un motif valable de se désister.
 4 La personne candidate qui est empêchée pour un motif valable de se
@@ -211,39 +233,39 @@ Art. 14
 
 Types d’épreuves et programme
 
-1 Les examens comprennent des épreuves écrites, des épreuves orales et
+1 Les examens comprennent des épreuves écrites, des épreuves orales et des
 
-des épreuves pratiques.
+épreuves pratiques.
+2 Ils portent essentiellement sur le programme des deux dernières années de
 
-2 Ils portent essentiellement sur le programme des deux dernières années
-
-de la section MPC de l’école concernée.
-
+la section MPC de l’école concernée.
 Art. 15
+
 Validation de notes extérieures
+
 Les notes acquises dans d’autres établissements que les écoles indiquées à
 l’article 1 ne peuvent être validées que s’il s’agit de notes finales attribuées
 par une école reconnue selon les dispositions de l’OFFT. Lorsqu’une note
 n’est pas validée, le président ou la présidente du jury décide si la personne
 candidate doit suivre un cours et si elle doit passer un examen.
 Art. 16
+
 Disciplines et modalités d’examen
+
+1
+
 L’examen final pour l’obtention de la maturité professionnelle
 commerciale par des élèves auprès des ESC+ est réglé conformément aux
 dispositions intitulées « Section 4a, Maturité professionnelle » de
 l’ordonnance de l’OFFT régissant les écoles professionnelles supérieures.
-
-1
+2 Les disciplines et les modalités de l’examen final sont fixées comme il
+suit :
 
 5
 
 412.3.12
 
 Maturité professionnelle commerciale – R
-
-2 Les disciplines et les modalités de l’examen final sont fixées comme il
-
-suit :
 
 Examen final pour la maturité professionnelle commerciale
 Disciplines obligatoires
@@ -301,10 +323,14 @@ Travail MPC
 
 C. Epreuves écrites et pratiques
 Art. 17
+
 Epreuves écrites et pratiques
+
 1 Les sujets et les questions des épreuves écrites et pratiques sont choisis
+
 par les examinateurs et examinatrices, par les experts et expertes.
 2 Dans une même école, les personnes candidates appartenant à des classes
+
 parallèles de même langue maternelle et de même option doivent recevoir
 les mêmes questions.
 3 Les sujets et les questions sont soumis au président ou à la présidente du
@@ -315,21 +341,20 @@ Art. 18
 
 Déroulement des épreuves écrites et pratiques
 
-1 Le président ou la présidente du jury prend, en accord avec la direction
+1 Le président ou la présidente du jury prend, en accord avec la direction de
 
-de l’école, les mesures d’organisation nécessaires pour assurer le bon
+l’école, les mesures d’organisation nécessaires pour assurer le bon
 déroulement des examens et pour éviter toute fraude.
+2 La fraude à une épreuve écrite entraîne l’exclusion de la session par le
+président ou la présidente du jury.
 
 6
 
 Maturité professionnelle commerciale – R
 
-412.3.12
-
-2 La fraude à une épreuve écrite entraîne l’exclusion de la session par le
-
-président ou la présidente du jury.
 Art. 19
+
+412.3.12
 
 Evaluation
 
@@ -369,35 +394,38 @@ trois semaines avant le début des épreuves orales.
 inscrite, mais elle ne compte pas dans la moyenne qui en détermine
 l’obtention.
 Art. 22
-Questions
-Les questions sont préparées par l’examinateur ou l’examinatrice
-chargé-e de l’interrogation et inscrites à l’avance sur des billets tirés au
-sort par la personne candidate.
 
-1
+Questions
+
+1 Les questions sont préparées par l’examinateur ou l’examinatrice chargé-e
+
+de l’interrogation et inscrites à l’avance sur des billets tirés au sort par la
+personne candidate.
+2 L’examinateur ou l’examinatrice garde toutefois la possibilité d’interroger
+durant l’épreuve sur toute la matière d’examen.
 
 7
 
 Maturité professionnelle commerciale – R
 
+Art. 23
+
 412.3.12
 
-2
-
-L’examinateur ou l’examinatrice garde toutefois la possibilité
-d’interroger durant l’épreuve sur toute la matière d’examen.
-Art. 23
 Durée
+
 La durée de chaque épreuve orale est de quinze minutes. La personne
 candidate dispose de quinze minutes immédiatement avant l’épreuve pour
 sa préparation.
 Art. 24
+
 Evaluation
-La note de l’examen oral est fixée d’entente entre les deux membres du
-jury qui ont fait passer l’examen. Chacun d’eux conserve pendant une
-année un bref procès-verbal de l’examen, qui doit indiquer l’heure du
-début et de la fin de l’examen, les questions posées et une appréciation
-générale des réponses de la personne candidate.
+
+La note de l’examen oral est fixée d’entente entre les deux membres du jury
+qui ont fait passer l’examen. Chacun d’eux conserve pendant une année un
+bref procès-verbal de l’examen, qui doit indiquer l’heure du début et de la
+fin de l’examen, les questions posées et une appréciation générale des
+réponses de la personne candidate.
 Art. 25
 
 Epreuves orales avancées
@@ -405,12 +433,10 @@ Epreuves orales avancées
 1 Les épreuves orales d’une personne candidate peuvent être avancées si
 
 d’impérieux motifs le justifient.
-
 2 La personne candidate en fera la demande écrite au président ou à la
 
 présidente du jury le plus tôt possible.
 3. CERTIFICAT
-
 Art. 26
 Octroi du certificat
 Le certificat est délivré par la Direction, sur rapport du président ou de la
@@ -429,6 +455,7 @@ e)
 f)
 g)
 h)
+i)
 
 la langue 1, soit le français ou l’allemand ;
 la langue 2, soit le français, l’allemand ou l’italien ;
@@ -438,15 +465,16 @@ l’économie et le droit ;
 les mathématiques ;
 l’informatique ;
 l’histoire ;
+une branche complémentaire au choix (géographie, sciences naturelles
+ou italien) ;
+j) le travail MPC ;
+
 8
 
 Maturité professionnelle commerciale – R
 
 412.3.12
 
-i) une branche complémentaire au choix (géographie, sciences naturelles
-ou italien) ;
-j) le travail MPC ;
 k) le travail interdisciplinaire ;
 l) l’éducation physique.
 2 La note d’éducation physique ne compte pas dans la moyenne du
@@ -456,7 +484,9 @@ les deux dernières années peuvent, à la demande de la personne candidate,
 figurer sur le certificat. Les notes obtenues dans ces branches ne comptent
 pas dans la moyenne du certificat.
 Art. 28
+
 Présentation du certificat
+
 La formule de certificat est celle qui est établie par la Confédération. Elle
 comprend entre autres les indications suivantes :
 a) la mention « Canton de Fribourg » ;
@@ -482,18 +512,11 @@ Echelle des notes
 
 1 La valeur des travaux exécutés est indiquée par des notes échelonnées de
 
-1 à 6. Les notes égales ou supérieures à 4 expriment des résultats
-suffisants, celles qui sont inférieures à 4 traduisent des résultats
-insuffisants. Les notes sont exprimées en entiers ou en demis.
+1 à 6. Les notes égales ou supérieures à 4 expriment des résultats suffisants,
+celles qui sont inférieures à 4 traduisent des résultats insuffisants. Les notes
+sont exprimées en entiers ou en demis.
 2 L’échelle des notes est la suivante :
-
-9
-
-Maturité professionnelle commerciale – R
-
 Note
-
-412.3.12
 
 Travail fourni
 
@@ -514,6 +537,9 @@ bon, répondant bien aux objectifs
 =
 
 satisfaisant aux exigences minimales
+9
+
+Maturité professionnelle commerciale – R
 
 3
 
@@ -533,6 +559,8 @@ très faible
 
 inutilisable ou non exécuté
 
+412.3.12
+
 Art. 31
 Détermination des notes moyennes
 1 Dans chaque branche, la note d’année doit représenter la moyenne de
@@ -543,16 +571,20 @@ demis.
 3 La note finale de chaque discipline ne peut comprendre d’autre fraction
 que la demie. A partir de 0,25 on arrondit au demi-point supérieur et à
 partir de 0,75 on arrondit au point supérieur.
-4 Le jury des examens reçoit, contrôle et prend acte des résultats. Il
-entérine la réussite ou l’échec de toutes les personnes candidates.
+4 Le jury des examens reçoit, contrôle et prend acte des résultats. Il entérine
+la réussite ou l’échec de toutes les personnes candidates.
 Art. 32
+
 Pondération des notes
-1 L’obtention du certificat MPC dépend des résultats du travail scolaire,
-des stages pratiques et de ceux des examens du certificat.
+
+1 L’obtention du certificat MPC dépend des résultats du travail scolaire, des
+
+stages pratiques et de ceux des examens du certificat.
 2 Pour le calcul de la note du certificat dans les disciplines qui font l’objet
+
 d’une épreuve, la note d’année et la note d’examen ont la même
-pondération. La note d’examen est établie par la moyenne simple de la
-note écrite et de celle de l’épreuve orale.
+pondération. La note d’examen est établie par la moyenne simple de la note
+écrite et de celle de l’épreuve orale.
 3 Dans la discipline où une épreuve unique écrite ou orale est prévue, la
 note obtenue constitue à elle seule la note d’examen.
 4 La note de certificat du travail MPC correspond à la note d’examen.
@@ -561,12 +593,6 @@ année d’enseignement obligatoire de cette discipline.
 Art. 33
 Conditions d’octroi
 Pour recevoir le certificat MPC, les personnes candidates doivent :
-10
-
-Maturité professionnelle commerciale – R
-
-412.3.12
-
 a) obtenir la note moyenne de 4 pour l’ensemble des disciplines inscrites
 au certificat, à l’exclusion de l’éducation physique et d’autres
 disciplines non imposées au certificat ; pour ce calcul, les disciplines
@@ -574,17 +600,19 @@ fondamentales et le travail MPC sont affectés du coefficient 2 et toutes
 les autres disciplines, du coefficient 1 ;
 b) obtenir la moyenne de 4 dans le groupe formé par les branches
 fondamentales (coefficient 2) et les mathématiques (coefficient 1) ;
+10
+
+Maturité professionnelle commerciale – R
+
+412.3.12
+
 c) obtenir la note de 4 pour le travail MPC ;
 d) ne pas avoir, dans l’ensemble des notes comptant pour la moyenne,
 – plus de deux notes au-dessous de 4,
-– une somme des écarts à 4 des notes insuffisantes dépassant 2
-points.
+– une somme des écarts à 4 des notes insuffisantes dépassant 2 points.
 Art. 34
-
 Communication des résultats
-
 1 A la fin de chaque session, le président ou la présidente du jury établit et
-
 signe pour chaque personne candidate un tableau des résultats obtenus. La
 remise de ce procès-verbal à la personne candidate constitue la
 communication des résultats.
@@ -596,8 +624,8 @@ Répétition des épreuves de certificat
 
 1 La personne candidate qui a échoué selon l’article 33 ne peut être admise
 
-à un second examen que lorsqu’elle a répété la dernière année scolaire
-dans toutes les disciplines.
+à un second examen que lorsqu’elle a répété la dernière année scolaire dans
+toutes les disciplines.
 2 La personne candidate ne peut se présenter plus de deux fois à l’examen.
 3 L’abandon sans motif légitime au cours des examens ou l’exclusion pour
 fraude équivaut à un échec.
@@ -609,24 +637,14 @@ Réclamation
 1 Le refus du certificat et l’exclusion de la session peuvent faire l’objet
 
 d’une réclamation écrite et motivée au bureau des examens.
-
 2 La réclamation est adressée au président à la présidente du jury, dans les
 
 cinq jours dès la communication des résultats selon l’article 34.
-
-11
-
-Maturité professionnelle commerciale – R
-
-412.3.12
-
 3 A moins de circonstances spéciales, dont la personne réclamante doit être
 
 avisée, le bureau des examens rend sa nouvelle décision dans un délai de
 vingt jours.
-4 Seuls l’arbitraire et la violation de règles d’organisation ou de procédure
-peuvent être invoqués à l’encontre de la décision de refus du certificat et
-d’exclusion de la session.
+4…
 Art. 37
 
 Recours
@@ -634,12 +652,17 @@ Recours
 1 La décision sur réclamation du bureau des examens peut, dans les dix
 
 jours dès sa communication, faire l’objet d’un recours à la Direction.
-
 2 La décision de la Direction peut faire l’objet d’un recours au Tribunal
 
 cantonal, dans les trente jours dès sa communication.
-5. DISPOSITIONS FINALES
 
+11
+
+Maturité professionnelle commerciale – R
+
+412.3.12
+
+5. DISPOSITIONS FINALES
 Art. 38
 Renvoi à d’autres dispositions applicables
 Le règlement du 21 janvier 1992 concernant le diplôme d’études
@@ -651,7 +674,9 @@ Le règlement du 13 juin 1995 concernant la maturité professionnelle
 commerciale délivrée dans les écoles supérieures de commerce (RSF
 412.3.12) est abrogé.
 Art. 40
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1er septembre 2006.
 
 12
