@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.311"
 title: "Verordnung über Skonto, Vergütungs- und Verzugszinsen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2953/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/937"
 format: "pdf"
 ---
@@ -78,13 +78,13 @@ pro Jahr
 
 pro Jahr
 
-Einkommensund Vermögenssteuern
-
 Gewinn- und
-Kapitalsteuern
-
-bei einer Vorauszahlung bis zum
-30. April
+Einkommensund Vermögens- Kapitalsteuern
+steuern
+bei einer
+Vorauszahlung
+bis zum 30.
+April
 
 bei einer
 Vorauszahlung
@@ -94,84 +94,94 @@ von 360 Tagen
 
 1,5 %
 
-3 %
+3%
 
-5 %
+5%
 
-3 %
+3%
 
 2002
 
-1 %
+1%
 
-2 %
+2%
 
-5 %
+5%
 
-3 %
+3%
 
 2003
 
-1 %
+1%
 
-2 %
+2%
 
-4 %
+4%
 
-2 %
+2%
 
 2004
 
-0,75 %
+0.75 %
 
-1,5 %
+1.5 %
 
-3,5 %
+3.5 %
 
-1,5 %
+1.5 %
 
 2005
 
-0,75 %
+0.75 %
 
-1,5 %
+1.5 %
 
-5,5 %
+5.5 %
 
-1,5 %
+1.5 %
 
 2006
 
-0,75 %
+0.75 %
 
-1,5 %
+1.5 %
 
-5,5 %
+5.5 %
 
-1,5 %
+1.5 %
 
 2007
 
-0,75 %
+0.75 %
 
-1,5 %
+1.5 %
 
-5,5 %
+5.5 %
 
-1,5 %
+1.5 %
 
 2008
 
-1 %
+1%
 
-2 %
+2%
 
-6 %
+6%
 
-2 %
+2%
 
-1) Fassung gemäss Verordnung vom 14. November 2007, in Kraft seit 1. Januar
+2009
 
-2008 (AGS 2007 S. 534).
+1%
+
+2%
+
+6%
+
+2%
+
+1) Fassung gemäss Verordnung vom 12. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 517).
 
 3
