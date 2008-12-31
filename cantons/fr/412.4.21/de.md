@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/30327/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
@@ -33,13 +33,8 @@ beschliesst:
 Art. 1
 1 Dieses Reglement legt die Bestimmungen über die Ausbildung an den
 Fachmittelschulen (FMS) des Kantons fest, namentlich an der
-Fachmittelschule
-Freiburg
-(FMSF),
-ehemals
-Kantonale
-Diplommittelschule (KDMS), und an der FMS-Abteilung des Kollegiums
-des Südens in Bulle.
+Fachmittelschule Freiburg (FMSF), ehemals Kantonale Diplommittelschule
+(KDMS), und an der FMS-Abteilung des Kollegiums des Südens in Bulle.
 2 Es gilt für zwei Ausbildungsbereiche: das Berufsfeld Gesundheit und das
 Sozialerzieherische Berufsfeld.
 3 Es hat zum Zweck, in gegenseitiger Rücksicht und Toleranz die besten
@@ -70,9 +65,9 @@ Art. 3
 
 Gesuche
 
-1 Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS
+1 Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS mit
 
-mit Angabe des gewählten Berufsfeldes gerichtet werden.
+Angabe des gewählten Berufsfeldes gerichtet werden.
 Informationen über die Aufnahmegesuche, insbesondere was die
 Anmeldefrist betrifft, werden im Januar von der Direktion für Erziehung,
 Kultur und Sport (die Direktion) im Amtsblatt veröffentlicht.
@@ -92,22 +87,25 @@ Vertreter und der mündigen Kandidatin oder dem mündigen Kandidaten
 den Entscheid über die Aufnahme oder Nichtaufnahme mit und geben das
 Berufsfeld an, für das die Schülerin oder der Schüler aufgenommen wurde.
 Art. 5
+
 Verteilung
+
 1 Die aufgenommenen Schülerinnen und Schüler werden wie folgt auf die
+
 Fachmittelschulen verteilt:
 a) Die Schülerinnen und Schüler des südlichen Kantonsteils besuchen
 grundsätzlich die FMS-Abteilung des Kollegiums des Südens, wo der
 Unterricht auf Französisch erteilt wird.
-
+b) Die übrigen Schülerinnen und Schüler besuchen die FMSF, wo der
+Unterricht in beiden Amtssprachen des Kantons erteilt wird.
 2
 
 Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-b) Die übrigen Schülerinnen und Schüler besuchen die FMSF, wo der
-Unterricht in beiden Amtssprachen des Kantons erteilt wird.
 2 Die Schülerinnen und Schüler, die im Einzugsgebiet des Interkantonalen
+
 Gymnasiums der Region Broye (GYB) wohnhaft sind, besuchen die
 Handels- und Fachmittelschule dieser Institution. Das vorliegende
 Reglement gilt nicht für sie.
@@ -119,7 +117,6 @@ Unterrichtsfächer
 1 Der Lehrplan der FMS umfasst Fächer und integrierte Fächer, die in vier
 
 Lernbereiche unterteilt werden.
-
 2 Der Lernbereich Sprachen und Kommunikation umfasst folgende Fächer:
 
 a) die Erstsprache (1. Sprache), die die Unterrichtssprache ist und
@@ -143,14 +140,14 @@ a) Sozialwissenschaften 1:
 – Geschichte
 – Geografie
 – Wirtschaft und Recht;
+b) Sozialwissenschaften 2:
+– Philosophie und Ethik
 3
 
 Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-b) Sozialwissenschaften 2:
-– Philosophie und Ethik
 – Psychologie
 – Soziologie
 – Pädagogik.
@@ -159,10 +156,14 @@ a) Musik;
 b) Bildnerisches Gestalten;
 c) Sport.
 Art. 7
+
 Berufsfeldfächer
+
 1 Die Wahl des Ausbildungsbereiches bedingt zwangsläufig die Vertiefung
+
 der Berufsfeldfächer.
 2 Das Berufsfeld Gesundheit umfasst folgende Berufsfeldfächer:
+
 a) Biologie
 b) Menschenkunde und Physiologie.
 3 Das Sozialerzieherische Berufsfeld umfasst folgende Berufsfeldfächer:
@@ -179,13 +180,23 @@ gewissen Umfangs selbstständig ausführen.
 2 Die Kriterien für die Beurteilung dieser selbstständigen Arbeit sind im
 Reglement über die Abschlussprüfungen festgehalten.
 Art. 9
+
 Ergänzungsfach
+
+1
+
 Unter den von der Schule angebotenen Ergänzungsfächern muss jede
 Kandidatin und jeder Kandidat ein Unterrichtsfach wählen.
 2 Der Lehrplan umfasst ebenfalls den Unterricht von Freifächern,
 namentlich die Vertiefung der 1. und der 2. Sprache, der Mathematik und
 der englischen Sprache.
-1
+Art. 10
+
+Künstler und Spitzensportler
+
+Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor der
+betreffenden FMS trifft gemäss den Richtlinien der Direktion Massnahmen,
+damit künstlerisch oder sportlich besonders talentierte Schülerinnen und
 
 4
 
@@ -193,18 +204,16 @@ Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-Art. 10
-Künstler und Spitzensportler
-Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor der
-betreffenden FMS trifft gemäss den Richtlinien der Direktion
-Massnahmen, damit künstlerisch oder sportlich besonders talentierte
-Schülerinnen und Schüler die Ausübung einer hochstehenden
-künstlerischen oder sportlichen Tätigkeit besser mit der Ausbildung
-vereinbaren können.
+Schüler die Ausübung einer hochstehenden künstlerischen oder sportlichen
+Tätigkeit besser mit der Ausbildung vereinbaren können.
 4. Beförderung im Fachmittelschulunterricht
 Art. 11
+
 Unterrichtsfächer
-1 Folgende Fächer und integrierte Fächer sind für die Beförderung von
+
+1
+
+Folgende Fächer und integrierte Fächer sind für die Beförderung von
 einer Stufe in die nächste massgebend:
 a) 1. Sprache;
 b) 2. Sprache;
@@ -226,6 +235,12 @@ h) Sozialwissenschaften 2:
 i) die spezifischen Fächer des gewählten Berufsfeldes;
 j) Musik;
 k) Bildnerisches Gestalten.
+2 Die Zahl der Fächer und der integrierten Fächer hängt von der Schulstufe
+ab. Sie werden in einer Wochenstundentafel aufgeführt, die von der
+Direktion festgesetzt wird.
+3 Das Fach Sport wird benotet; diese Note steht im Zeugnis, wird jedoch
+weder für die Beförderung noch für die Berechnung des Durchschnitts
+berücksichtigt.
 
 5
 
@@ -233,20 +248,19 @@ Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-2 Die Zahl der Fächer und der integrierten Fächer hängt von der Schulstufe
+4
 
-ab. Sie werden in einer Wochenstundentafel aufgeführt, die von der
-Direktion festgesetzt wird.
-3 Das Fach Sport wird benotet; diese Note steht im Zeugnis, wird jedoch
-weder für die Beförderung noch für die Berechnung des Durchschnitts
-berücksichtigt.
-4 Die Note des Ergänzungsfachs kann im Zeugnis stehen, wird jedoch
+Die Note des Ergänzungsfachs kann im Zeugnis stehen, wird jedoch
 weder für die Beförderung noch für die Berechnung des Durchschnitts
 berücksichtigt. Handelt es sich um eine Ergänzung eines Faches nach
 Absatz 1, so wird die Note für den Durchschnitt dieses Faches
 mitgerechnet.
 Art. 12
+
 Bewertung
+
+1
+
 Die Leistungen und die Arbeit der Schülerinnen und Schüler werden
 kontinuierlich anhand von Noten bewertet, wobei Zehntelnoten möglich
 sind. Die beste Note ist 6 (sehr gut), die schlechteste 1 (sehr schwach).
@@ -254,8 +268,6 @@ sind. Die beste Note ist 6 (sehr gut), die schlechteste 1 (sehr schwach).
 ungenügend.
 3 Alle Fächer nach den Artikeln 6 und 7 dieses Reglements werden mit
 Noten bewertet.
-1
-
 Art. 13
 
 Semester- und Jahreszeugnisse
@@ -279,6 +291,12 @@ Beförderungsbedingungen
 
 ist erreicht, wenn:
 a) der Gesamtdurchschnitt mindestens 4,00 beträgt;
+b) von allen Noten, die für den Gesamtdurchschnitt zählen, höchstens drei
+Noten unter 4,0 liegen;
+c) die Summe aller Notenabweichungen von 4,0 nach unten höchstens drei
+Punkte beträgt;
+d) bei allen Noten, die für den Gesamtdurchschnitt zählen, keine Note
+unter 2,0 liegt.
 
 6
 
@@ -286,23 +304,22 @@ Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-b) von allen Noten, die für den Gesamtdurchschnitt zählen, höchstens drei
-Noten unter 4,0 liegen;
-c) die Summe aller Notenabweichungen von 4,0 nach unten höchstens
-drei Punkte beträgt;
-d) bei allen Noten, die für den Gesamtdurchschnitt zählen, keine Note
-unter 2,0 liegt.
 2 Der Gesamtdurchschnitt berechnet sich aus sämtlichen Noten aller Fächer
+
 des Jahresprogramms, wobei die Noten der 1. Sprache und der Mathematik
 doppelt zählen.
 Art. 15
+
 Entscheidungsbefugnis
-Am Ende des Schuljahres entscheidet die Direktorin oder der Direktor
-bzw. die Rektorin oder der Rektor im Einvernehmen mit allen
-Lehrpersonen der Klasse über die Beförderung oder Nichtbeförderung der
-Schülerin oder des Schülers.
+
+Am Ende des Schuljahres entscheidet die Direktorin oder der Direktor bzw.
+die Rektorin oder der Rektor im Einvernehmen mit allen Lehrpersonen der
+Klasse über die Beförderung oder Nichtbeförderung der Schülerin oder des
+Schülers.
 Art. 16
+
 Ausserordentliche Umstände
+
 Die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor kann
 die Beförderung bewilligen, wenn die schulischen Resultate wegen
 Krankheit oder Unfall oder wegen Umständen, auf die die Schülerin oder
@@ -327,7 +344,10 @@ Wechsel des Berufsfeldes
 Ein Wechsel vom Berufsfeld Gesundheit zum Sozialerzieherischen
 Berufsfeld und umgekehrt ist nur am Ende des Schuljahrs möglich;
 besondere Umstände bleiben vorbehalten.
-
+2 Schülerinnen und Schüler, die sich an einer bestimmten Fachhochschule
+im Bereich Gesundheit oder im sozialerzieherischen Bereich einschreiben
+wollen, müssen mindestens das letzte Schuljahr im entsprechenden
+Berufsfeld absolvieren.
 1
 
 7
@@ -336,18 +356,10 @@ Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-2 Schülerinnen und Schüler, die sich an einer bestimmten Fachhochschule
-
-im Bereich Gesundheit oder im sozialerzieherischen Bereich einschreiben
-wollen, müssen mindestens das letzte Schuljahr im entsprechenden
-Berufsfeld absolvieren.
 5. Selbstständigkeit und Verantwortung
 Art. 19
-
 Verhalten der Schülerinnen und Schüler
-
 1 Die Fachmittelschulen und die FMS-Ausbildung werden so organisiert,
-
 dass die Selbstständigkeit der Schülerinnen und Schüler und ihr Sinn für
 Verantwortung
 und
@@ -366,15 +378,28 @@ der Umwelt entspricht.
 4 Disziplinlosigkeit, ungerechtfertigtes Fernbleiben vom Unterricht und
 Betrug werden bestraft.
 Art. 20
+
 Internes Reglement
+
 Jede FMS erlässt ein internes Reglement, das der Genehmigung der
 Direktion bedarf.
 6. Praktika
 Art. 21
 Ein obligatorisches ausserschulisches Praktikum von mindestens zwei
 Wochen unter fachkundiger Verantwortung verstärkt die persönlichen und
-sozialen Fähigkeiten und verleiht eine berufliche Einsicht zur Festigung
-des Berufsfeldes.
+sozialen Fähigkeiten und verleiht eine berufliche Einsicht zur Festigung des
+Berufsfeldes.
+7. Warenverkauf und Veröffentlichungen
+Art. 22
+Bewilligungen
+Wollen Schülerinnen und Schüler, Lehrpersonen der FMS oder
+Drittpersonen Waren verkaufen, Schriften verbreiten oder Anschläge
+anbringen, so müssen sie vorgängig von der Direktorin oder vom Direktor
+bzw. von der Rektorin oder vom Rektor eine Bewilligung einholen.
+2 Jegliche Veröffentlichung, die verteilt oder aufgehängt wird, muss von
+den Urheberinnen oder Urhebern unterschrieben werden. Sie darf weder
+verletzend noch beleidigend, noch verleumdend sein.
+1
 
 8
 
@@ -382,21 +407,17 @@ Ausbildung an Fachmittelschulen – R
 
 412.4.21
 
-7. Warenverkauf und Veröffentlichungen
-Art. 22
-Bewilligungen
-1 Wollen Schülerinnen und Schüler, Lehrpersonen der FMS oder
-Drittpersonen Waren verkaufen, Schriften verbreiten oder Anschläge
-anbringen, so müssen sie vorgängig von der Direktorin oder vom Direktor
-bzw. von der Rektorin oder vom Rektor eine Bewilligung einholen.
-2 Jegliche Veröffentlichung, die verteilt oder aufgehängt wird, muss von
-den Urheberinnen oder Urhebern unterschrieben werden. Sie darf weder
-verletzend noch beleidigend, noch verleumdend sein.
-3 Ideologische Propaganda und kommerzielle Werbung sind auf dem
+3
+
+Ideologische Propaganda und kommerzielle Werbung sind auf dem
 Schulgelände untersagt.
 8. Rechtsmittel
 Art. 23
+
 Zulassungsentscheid
+
+1
+
 Gegen den Entscheid der Nichtaufnahme einer Schülerin oder eines
 Schülers kann innert 10 Tagen nach Mitteilung bei der Direktorin oder
 beim Direktor bzw. bei der Rektorin oder beim Rektor der betreffenden
@@ -405,41 +426,43 @@ FMS Einsprache erhoben werden.
 Rektorin oder des Rektors kann innert 10 Tagen ab Mitteilung bei der
 Direktion Beschwerde eingereicht werden. Die Direktion entscheidet unter
 Vorbehalt einer Beschwerde an das Kantonsgericht.
-1
-
 Art. 24
+
 Nichtbeförderungsentscheid
-Gegen den Entscheid über die Nichtbeförderung am Ende des
-Schuljahres kann innert 10 Tagen ab Mitteilung bei der Direktorin oder
-beim Direktor bzw. bei der Rektorin oder beim Rektor Einsprache erhoben
-werden.
+
+1 Gegen den Entscheid über die Nichtbeförderung am Ende des Schuljahres
+
+kann innert 10 Tagen ab Mitteilung bei der Direktorin oder beim Direktor
+bzw. bei der Rektorin oder beim Rektor Einsprache erhoben werden.
 2 Gegen den neuen Entscheid der Direktorin oder des Direktors bzw. der
 Rektorin oder des Rektors kann innert 10 Tagen ab Mitteilung eine
 Beschwerde bei der Direktion eingereicht werden; diese entscheidet unter
 Vorbehalt einer Beschwerde an das Kantonsgericht.
-3 Mit einer Beschwerde im Zusammenhang mit der Bewertung der Arbeit
-oder dem Verhalten der Schülerin oder des Schülers kann jedoch nur
-Willkür gerügt werden.
-1
+3…
+9. Schlussbestimmungen
+Art. 25
+
+Änderung bisherigen Rechts
+
+Das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (MSR)
+(SGF 412.0.11) wird wie folgt geändert:
+…
+Art. 26
+
+Aufhebung bisherigen Rechts
+
+Das Reglement vom 17. Januar 1989 für die Schüler der Kantonalen
+Diplommittelschule (RSF 412.4.23) wird aufgehoben.
+Art. 27
+
+Inkrafttreten
+
+Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
 
 9
 
 Ausbildung an Fachmittelschulen – R
 
 412.4.21
-
-9. Schlussbestimmungen
-Art. 25
-Änderung bisherigen Rechts
-Das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (MSR)
-(SGF 412.0.11) wird wie folgt geändert:
-…
-Art. 26
-Aufhebung bisherigen Rechts
-Das Reglement vom 17. Januar 1989 für die Schüler der Kantonalen
-Diplommittelschule (RSF 412.4.23) wird aufgehoben.
-Art. 27
-Inkrafttreten
-Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
 
 10
