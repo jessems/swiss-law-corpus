@@ -1,23 +1,23 @@
 ---
 jurisdiction: "SO"
 number: "124.21"
-title: "Gesetz über die Haftung des Staates, der Gemeinden der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
+title: "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/79157/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/79160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15932"
 format: "pdf"
 ---
 
 124.21
 Gesetz über die Haftung des Staates, der
-Gemeinden der öffentlich-rechtlichen
+Gemeinden, der öffentlich-rechtlichen
 Körperschaften und Anstalten und die
 Verantwortlichkeit der Behörden,
 Beamten und öffentlichen Angestellten
 und Arbeiter
 (Verantwortlichkeitsgesetz)
-Vom 26. Juni 1966 (Stand 1. Januar 2006)
+Vom 26. Juni 1966 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 7 der Kantonsverfassung
@@ -264,19 +264,19 @@ Zivilgerichte sind für die Disziplinarbehörde nicht verbindlich.
 Disziplinarbehörden sind:
 a) der Kantonsrat gegenüber den Mitgliedern des Regierungsrates und
 der letztinstanzlichen kantonalen Gerichte, gegenüber dem Ratssekretär oder der Ratssekretärin und dem Staatsschreiber oder der Staats2
-schreiberin. ) Gegen Disziplinarentscheide, die eine Disziplinarstrafe
-nach § 25 Absatz 1 Ziffer 3-8 aussprechen, kann innert 30 Tagen seit
-Eröffnung Verwaltungsgerichtsbeschwerde beim Bundesgericht eingereicht werden.
+schreiberin. ) Gegen Disziplinarentscheide kann innert 10 Tagen seit
+3
+Eröffnung beim Verwaltungsgericht Beschwerde eingereicht werden. )
 bis
 a )die Gerichtsverwaltungskommission gegenüber den Mitgliedern der
 Amtsgerichte und der unterinstanzlichen kantonalen Gerichte. Gegen
-Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Ver3
+Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Ver4
 waltungsgericht Beschwerde eingereicht werden. )
 b) der Regierungsrat gegenüber den übrigen Mitgliedern staatlicher
 Behörden und dem diesem Gesetz unterstellten Staatspersonal. Gegen
-Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Ver4
+Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Ver5
 waltungsgericht Beschwerde eingereicht werden. )
-c) die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten Be5
+c) die in den §§ 70, 92 und 97 des Gemeindegesetzes bezeichneten Be6
 hörden gegenüber den diesem Gesetz unterstellten Personen. ) Gegen
 Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim zuständigen Departement Beschwerde eingereicht werden. Der Entscheid
 des Departementes kann innert 10 Tagen an das Verwaltungsgericht
@@ -284,7 +284,7 @@ weitergezogen werden.
 d) die Wahlbehörde gegenüber den diesem Gesetz unterstellten übrigen
 Behörden und dem Personal der öffentlich-rechtlichen Körperschaften
 und Anstalten. Ist der Kantonsrat Wahlbehörde, so amtet der Regierungsrat als Disziplinarbehörde. Gegen Disziplinarentscheide kann innert 10 Tagen seit Eröffnung beim Verwaltungsgericht Beschwerde
-6
+7
 eingereicht werden. )
 § 25. Disziplinarstrafen
 1
@@ -293,8 +293,9 @@ Die Disziplinarstrafen sind:
 2. Busse bis 3000 Franken;
 3. vorübergehende Einstellung im Amt mit Entzug der Besoldung;
 4. Herabsetzung der Besoldung im Rahmen der für das Amt massgebenden Ansätze;
-7
+8
 5. ... )
+
 ________________
 1
 
@@ -312,6 +313,8 @@ ________________
 )
 7
 )
+8
+)
 4
 5
 
@@ -320,6 +323,7 @@ ________________
 § 24 Fassung nach § 37 DelG vom 5. April 1981; GS 88, 683.
 § 24 Buchstabe a Satz 1 Fassung nach § 58 StPG vom 27. September 1992; GS 92,
 594.
+§ 24 Buchtabe a Satz 2 Fassung vom 29. Oktober 2008 GO.
 bis
 § 24 Buchstabe a eingefügt am 24. Juni 2004.
 § 24 Buchstabe b Fassung vom 24. Juni 2004.
@@ -493,6 +497,7 @@ Vollständig aufgehoben durch GO vom 13. März 1977; GS 87, 195.
 Inkrafttreten der Änderungen vom
 - 8. November 2000 am 1. August 2001;
 - 24. Juni 2004 am 1. August 2005;
-- 12. Mai 2004 am 1. Januar 2006.
+- 12. Mai 2004 am 1. Januar 2006;
+- 29. Oktober 2008 am 1. Januar 2009.
 
 9
