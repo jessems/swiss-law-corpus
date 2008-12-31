@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "510.11"
 title: "LOI sur la protection de la population"
 lang: "fr"
-version: "2007-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8372672e-267b-496c-bc7f-c3b4134600d2/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/510.11?id=daef13a5-078d-4ee6-a464-4998d97b530a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22526"
 format: "portal-html"
 ---
@@ -37,7 +37,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat exerce la haute surveillance sur la protection de la population dans le canton et en détermine l'organisation.
 
-<sup>2</sup> Il peut déléguer tout ou partie de ses compétences au département en charge de la protection de la population (ci-après le département).
+<sup>2</sup> Il peut déléguer tout ou partie de ses compétences au département en charge de la protection de la population (ci-après le département)[^3].
 
 ###### Art. 3 b) compétences générales
 
@@ -92,7 +92,7 @@ décrète
 
 ###### Art. 7 Observatoire des risques
 
-<sup>1</sup> En vue de définir et coordonner les mesures préparatoires qu'il prend ou commande en tenant compte des besoins locaux spécifiques, le service chargé de la protection de la population dispose d'un observatoire cantonal des risques (OCRi) réunissant un ou plusieurs délégués des partenaires mentionnés à l'article 5.
+<sup>1</sup> En vue de définir et coordonner les mesures préparatoires qu'il prend ou commande en tenant compte des besoins locaux spécifiques, le service chargé de la protection de la population[^3] dispose d'un observatoire cantonal des risques (OCRi) réunissant un ou plusieurs délégués des partenaires mentionnés à l'article 5.
 
 <sup>2</sup> Le Conseil d'Etat fixe les missions et compétences de l'observatoire.
 
@@ -167,11 +167,11 @@ décrète
 
 # Chapitre IV Garantie de l'activité gouvernementale
 
-###### Art. 17 …[^3]
+###### Art. 17 …[^4]
 
-###### Art. 18 …[^4]
+###### Art. 18 …[^5]
 
-###### Art. 19 …[^5]
+###### Art. 19 …[^6]
 
 # Chapitre V Demandes d'aide
 
@@ -268,21 +268,21 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat arrête la liste des documents classifiés et, le cas échéant, définit les mesures de préservation du secret.
 
-###### Art. 36 Recours[^6]
+###### Art. 36 Recours[^7]
 
-<sup>1</sup> Les recours contre des décisions fondées sur la présente loi ou ses dispositions d'application sont régis par la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> La loi sur la procédure administrative[^8] est applicable.
 
 ###### Art. 37 Exécution par substitution
 
 <sup>1</sup> En cas de carence dans l'exécution d'une mesure de protection de la population, le Conseil d'Etat y pourvoit aux frais du responsable.
 
-###### Art. 38 Dispositions pénales[^7]
+###### Art. 38 Dispositions pénales[^9]
 
 <sup>1</sup> Sous réserve des dispositions fédérales, celui qui a contrevenu intentionnellement à celles de la présente loi ou à des décisions des autorités compétentes est puni d'une amende de cinquante mille francs au plus. Dans les cas graves ou en cas de récidive, le montant de l'amende peut être supérieur.
 
 <sup>2</sup> L'amende est de deux mille francs au plus s'il a agi par négligence.
 
-<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^8] .
+<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^10] .
 
 # Chapitre X Dispositions finales et entrée en vigueur
 
@@ -296,11 +296,11 @@ décrète
 
 [^1]: Loi fédérale du 20.06.2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (RS 520.1)
 [^2]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^3]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 17; entrée en vigueur au 01.07.2007)
-[^4]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 18; entrée en vigueur au 01.07.2007)
-[^5]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 19; entrée en vigueur au 01.07.2007)
-[^6]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 36; entrée en vigueur au 01.01.2009)
-[^7]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^8]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^9]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^10]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 17; entrée en vigueur au 01.07.2007)
+[^5]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 18; entrée en vigueur au 01.07.2007)
+[^6]: Historique: Modif. 2 du 06.03.2007 (Abrogation Art. 19; entrée en vigueur au 01.07.2007)
+[^7]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 36; entrée en vigueur au 01.01.2009)
+[^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^9]: Historique: Modif. 1 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^10]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
