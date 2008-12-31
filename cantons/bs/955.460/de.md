@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "955.460"
 title: "Hafenordnung für die Rheinhäfen beider Basel"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/19494/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/19495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4518"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Diese Vereinbarung ist aufgehoben. Massgebend ist jetzt die Interkantonale
 Vereinbarung vom 24. 6. / 6. 10. / 21. 11. 1997 (SG 955.700).
 
 1
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -136,7 +136,7 @@ Die Hafenabgaben gemäss Anhang I werden im Kantonsblatt des
 Kantons Basel-Stadt und in der Gesetzessammlung des Kantons BaselLandschaft veröffentlicht.
 
 3
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -214,7 +214,7 @@ abzubrennen.
 Die Regierungsräte können auf dem Hafengebiet ihres Kantons weitere polizeiliche Bestimmungen erlassen und der allgemeinen Sicherheit dienende Anordnungen treffen.
 
 5
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -294,7 +294,7 @@ durchgeführt hat.
 § 16 Abs. 2: Gemäss RRB vom 26. 7. 1994 sind sämtliche Aufgaben der Feuerpolizei ans Baudepartement, Bauinspektorat, übertragen worden.
 
 7
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -389,7 +389,7 @@ an den am freien Strom gelegenen Quaianlagen höchstens drei Schiffe
 nebeneinander liegen. Das Rheinschiffahrtsamt kann Ausnahmen bewilligen.
 
 9
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -489,7 +489,7 @@ dass alle einschlägigen Sicherheitsvorschriften eingehalten werden und
 die Umschlagsstelle nicht durch mehr als ein Schiff belegt ist.
 
 11
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -563,7 +563,7 @@ Tankschiffe, die gemäss Zulassungszeugnis ausschliesslich zur Beförderung von 
 Güter der Kategorie K3 befördern oder befördert haben, jedoch aufgrund ihres Zulassungszeugnisses auch zur Beförderung höher klassierter Güter (z. B. der Kategorie K2) zugelassen sind, dürfen die in Absatz 1 bezeichneten Liegeplätze benützen.
 
 13
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -650,7 +650,7 @@ der Sicherheitsvorschriften, muss der Güterumschlag unterbrochen
 werden.
 
 15
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -731,7 +731,7 @@ Druckproben sind auf einem Flansch einzuschlagen. Die Prüfungsergebnisse sind i
 Unterschrift des Prüfers zu versehen. Das Kontrollbuch ist der zuständigen Behörde auf Verlangen vorzulegen.
 
 17
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -820,7 +820,7 @@ von Gütern in das Hafengebiet gelangen, und nur solange ihr Aufenthalt für die
 der Rheinhäfen für den Lastwagenverkehr ist das Parkieren von Lastwagen und Anhängern untersagt. Das Rheinschiffahrtsamt kann Ausnahmen bewilligen.
 
 19
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -898,7 +898,7 @@ Auf diesen Zeitpunkt werden die Hafenordnung vom 2./22./30. Juni
 2
 
 21
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -1049,7 +1049,7 @@ Rundholz . . . . . . . . . . . . 2.30
 Ziff. 24 und 25 in der Fassung der Beschlüsse der Regierungsräte von BaselStadt und Basel-Landschaft vom 3. 8. / 14. 9. 1993 (wirksam seit 1. 1. 1994).
 
 23
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 Säcke, leer . . . . . . . . . . . 2.30
@@ -1111,119 +1111,14 @@ Hafenordnung
 Anhang II8)
 betreffend verschiedene Gebühren im Schiffahrts- und Hafenbetrieb
 Vom 7./14. September 1993
-Der Regierungsrat des Kantons Basel-Stadt und der Regierungsrat
-des Kantons Basel-Landschaft, gestützt auf § 50 der Hafenordnung für
-die Rheinhäfen beider Basel vom 21./8. März 19779), beschliessen:
-1
-
-Gebühren für die Eichaufnahmen zur Ermittlung des Gewichts der
-Schiffsladung
-(§ 11 Abs. 1 der Hafenordnung)
-
-11
-
-Die Eichgebühren betragen innerhalb der regulären Arbeitszeiten:
-Montag bis Donnerstag, 7.00–12.00 und 13.15–17.00 Uhr
-Freitag,
-7.00–12.00 und 13.15–16.30 Uhr
-je Fr. 40.– für eine Leereichung und für eine Volleichung.
-
-12
-
-Die Eichgebühren betragen ausserhalb der in Ziff. 11 aufgeführten Zeiten:
-Montag bis Freitag, 5.00–21.00 Uhr je Fr. 150.– und
-Samstag,
-5.00–17.00 Uhr je Fr. 225.–
-für eine Leereichung und für eine Volleichung.
-121 Eichaufnahmen gemäss Ziff. 12 sind vor 10.45 Uhr bzw. 16.00 Uhr
-anzumelden.
-122 An Sonntagen und gesetzlichen Feiertagen wird nicht geeicht.
-123 Eichaufnahmen gemäss Ziff. 12 erfolgen im Rahmen der personellen und zeitlichen Möglichkeiten.
-13
-
-Im Bereich der baselstädtischen Rheinhäfen wird auf dem Strom
-nur geeicht, wenn das Schiff auf dem Strom ladet oder löscht und
-der Wasserstand am Pegel Rheinfelden 3,5 m nicht überschreitet.
-
-14
-
-Für angesetzte oder angefangene Eichungen, die aus Gründen, die
-beim Gesuchsteller oder beim Schiff liegen, nicht durchgeführt
-werden können, werden die Gebühren gemäss Ziff. 11 bzw. 12 erhoben.
 
 8)
 
-Anhang II: Ziff. 1–4 in der Fassung der Beschlüsse der Regierungsräte von Basel-Stadt und Basel-Landschaft vom 7./14. 9. 1993 (wirksam seit 1. 1. 1994);
-Ziff. 5 in der Fassung der Beschlüsse der Regierungsräte von Basel-Stadt und
-Basel-Landschaft vom 6. 11. 2001 / 7. 1. 2002 (wirksam seit 1. 1. 2001, publiziert
-am 24. 8. 2002).
-9)
-SG 955.460.
+Anhang II: aufgehoben durch § 10 des Gebührentarifs der Schweizerischen
+Rheinhäfen vom 4. 12. 2008 (wirksam seit 1. 1. 2009, SG 955.470).
 
 25
-1. 9. 2002 62
-
-955.460
-2
-
-Schiffahrt / Rheinhäfen
-
-Platzgelder für Überschreiten der Liegefristen
-(§ 22 Abs. 4 der Hafenordnung)
-
-21 Das Platzgeld für die Überschreitung der Liegefristen beträgt für
-alle Schiffstypen 8 Rp. pro Tonne Tragfähigkeit und Tag oder pro
-Kubikmeter Wasserverdrängung und Tag, mindestens aber Fr. 80.–
-pro Tag.
-22 Angebrochene Tage werden ganz berechnet.
-3
-
-Platzgelder für Lagerschiffe, Werkstattschiffe usw.
-(§ 29 Abs. 2 der Hafenordnung)
-
-31 Das Platzgeld für die Haltung von Lagerschiffen, Werkstattschiffen, schwimmenden Geräten oder sonstigen schwimmfähig gemachten Gegenständen beträgt für alle Schiffstypen 1,1 Rp. pro
-Tonne Tragfähigkeit und Tag oder pro Kubikmeter Wasserverdrängung und Tag.
-32 Angebrochene Tage werden ganz berechnet.
-4
-
-Platzgelder für Kleinfahrzeuge
-(§ 30 Abs. 2 der Hafenordnung)
-
-41 Das Platzgeld für Kleinfahrzeuge beträgt Fr. 15.– pro Tag.
-42 Angebrochene Tage werden ganz berechnet.
-
-26
-
-Hafenordnung
-
-5
-
-955.460
-
-Anlegegebühr für die internationale Personenschiffahrt
-(§ 30 Abs. 1 der Hafenordnung)
-
-51 Die Gebühr für Personenschiffe mit Passagier-Kabinenbetten beträgt bei einer Liegezeit bis zu 24 Stunden Fr. 3.20 pro Passagierbett, jedoch mindestens Fr. 160.–. Für alle weiteren 24 Stunden
-oder einen Bruchteil davon beträgt die Anlegegebühr 60% des
-vorstehenden Gebührensatzes.
-52 Die Gebühr für Personenschiffe ohne Kabinenbetten beträgt bei
-einer Liegezeit bis zu 4 Stunden Fr. 160.– und bei einer solchen von
-über 4 bis 24 Stunden Fr. 300.– pro Schiff. Für alle weiteren
-24 Stunden oder einen Bruchteil davon beträgt die Gebühr
-Fr. 160.–.
-53
-
-Für Strombezüge ab den Landanlagen wird eine Gebühr von
-Fr. –.26/kWh verrechnet. Personenschiffe dürfen ihre bordeigenen
-Stromaggregate während der Liegezeit nicht benützen. Die
-Rheinschifffahrtsdirektion kann auf begründetes Gesuch Ausnahmen bewilligen.
-
-Der bisherige Anhang II betreffend verschiedene Gebühren im
-Schiffahrts- und Hafenbetrieb vom 23./30. August 1983 wird aufgehoben. Dieser Anhang II ist zu publizieren; er wird am 1. Januar 1994
-wirksam.
-
-27
-1. 9. 2002 62
+1. 1. 2009 81
 
 955.460
 
@@ -1269,13 +1164,13 @@ Schiffsführer auf der Karte zu vermerken.
 Abmeldung
 Jedes Schiff, welches den Hafen verlässt, ist vor der Abfahrt abzumelden. Findet die Abfahrt nach Schalterschluss statt, muss die Abmeldung vorher erfolgen.
 
-28
-
-955.460
+26
 
 Hafenordnung
 
 5
+
+955.460
 
 Besondere Bestimmungen
 Für Schiffe, die ausserhalb der Schalterstunden ankommen und
@@ -1288,6 +1183,13 @@ sich bei der zuständigen Meldestelle abzumelden.
 
 Der bisherige Anhang III wird aufgehoben.
 Dieser Anhang III ist zu publizieren; er wird am 1. Januar 1984 wirksam.
+
+27
+1. 1. 2009 81
+
+955.460
+
+Schiffahrt / Rheinhäfen
 
 Anhang IV
 Bunkerauftrag
@@ -1309,16 +1211,15 @@ Strafanzeige zur Folge.
 Basel/Birsfelden/Au*, den
 Stempel der Umschlagsfirma:
 
-Unterschrift:
-
 * Nichtzutreffendes streichen
 
-29
-1. 9. 2002 62
+28
+
+Unterschrift:
+
+Hafenordnung
 
 955.460
-
-Schiffahrt / Rheinhäfen
 
 Anhang V
 Regelung des Schiffsverkehrs im Hafengebiet
@@ -1351,14 +1252,7 @@ gezeigt, hat sich die Schiffahrt nach den Vorschriften von § 6.16 Ziffer 1 der 
 den Hafen einzufahren, hat der Bergfahrer Vortritt.
 25 Die gleichzeitige Ein- und Ausfahrt in den bzw. aus dem Hafen ist
 für alle Schiffe mit Ausnahme von Behördenfahrzeugen verboten.
-
-30
-
-Hafenordnung
-
 3
-
-955.460
 
 Weisungen für den Schiffsverkehr in den beiden Hafenbecken des
 Rheinhafens Basel-Kleinhüningen sowie bei der Ausfahrt zum
@@ -1370,6 +1264,14 @@ Wird grünes festes Licht gezeigt, ist die Ausfahrt nach dem Rhein
 frei.
 32 Beabsichtigen Schiffe, die gleichzeitig aus den Hafenbecken I und
 II kommen, den Hafen zu verlassen, hat das aus Richtung Hafenbecken II kommende Schiff Vortritt.
+
+29
+1. 1. 2009 81
+
+955.460
+
+Schiffahrt / Rheinhäfen
+
 33 An den beiden Enden des Zufahrtskanals zum Hafenbecken II befinden sich Lichtsignalanlagen. Sie dienen der Regelung der Einund Ausfahrt zum oder vom Hafenbecken II. Solange rotes festes
 Licht gezeigt wird, ist die Durchfahrt durch den Zufahrtskanal in
 Richtung dieses Lichtes gesperrt. Wird grünes festes Licht gezeigt,
@@ -1378,12 +1280,11 @@ ist die Durchfahrt in dieser Richtung frei.
 keine Lichter gezeigt, hat sich die Schiffahrt entsprechend den Vorschriften von § 6.16 Ziffer 1 der Rheinschiffahrtpolizeiverordnung
 zu verhalten.
 
-31
-1. 9. 2002 62
+30
+
+Hafenordnung
 
 955.460
-
-Schiffahrt / Rheinhäfen
 
 Anhang VI
 Vorschriften über das Gasfreimachen von Tankschiffen
@@ -1415,4 +1316,5 @@ sind.
 
 Auf dem Entgasungsplatz gelten, mit Ausnahme der in den Ziffern 3 und 4 gewährten Erleichterungen, die gleichen Sicherheitsvorschriften wie beim Umschlag.
 
-32
+31
+1. 1. 2009 81
