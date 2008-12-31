@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Verordnung betreffend Gastarife"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/15479/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/15481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs v
 1996 (wirksam seit 1. 1. 1996, publiziert am 24. 2. 1996).
 
 1
-1. 10. 2008 80
+1. 1. 2009 81
 
 772.530
 
@@ -90,7 +90,7 @@ Dieser Tarif gilt für alle Benützer der Gasversorgung, die Geräte für die Ra
 Energiepreis
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der
 Netzbelastung der angeschlossenen Apparate richtet.
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 8,50 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . . 7.90 Rp./kWh
 zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999.
 Grundpreis: . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 12.–/kW/Jahr
 im Minimum . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 144.–/Jahr
@@ -122,12 +122,11 @@ Der Vertrag unterliegt der Genehmigung durch das für die Industriellen Werke Ba
 
 § 2: Ziff. 2.1 in der Fassung des RRB vom 13. 8. 1991 (wirksam seit 1. 10. 1991);
 Ziff. 2.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996,
-publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 14. 10. 2008
-(wirksam seit 1. 10. 2008, publiziert am 18. 10. 2008); Ziff. 2.3.1. und 2.3.2. in der
-Fassung des vorgenannten RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch
-denselben RRB vom 13. 2. 1996. Abschn. II dieses letztgenannten RRB enthält
-folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und
-nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
+publiziert am 24. 2. 1996); Ziff. 2.2.1. in der Fassung des RRB vom 16. 12. 2008
+(wirksam seit 1. 1. 2009); Ziff. 2.3.1. und 2.3.2. in der Fassung des vorgenannten
+RRB vom 13. 2. 1996; Ziff. 2.3.3 aufgehoben durch denselben RRB vom 13. 2.
+1996. Abschn. II dieses letztgenannten RRB enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt
+der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
 4)
 § 3: Ziff. 3.1 in der Fassung des RRB vom 13. 2. 1996 (wirksam seit 1. 1. 1996,
 publiziert am 24. 2. 1996); Abschn. II enthält folgende Übergangsbestimmung:
@@ -176,4 +175,4 @@ einem Anteil vor dem 1. Januar 1995 und in einen Anteil nach dem 31. Dezember 19
 (wirksam seit 1. 1. 2008).
 
 3
-1. 10. 2008 80
+1. 1. 2009 81
