@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.312"
 title: "Verordnung über das Dienstverhältnis der evangelisch-reformierten Lernvikarinnen und Lernvikare"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/117999/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21447"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ l'allocation d'entretien,
 
 c
 
-l'allocation pour enfant.
+les allocations familiales. [Teneur du 17. 9. 2008]
 
 Art. 4
 Degré d'occupation
@@ -65,11 +65,11 @@ Art. 5 [Teneur du 23. 10. 1996]
 Classification et traitement [Teneur du 23. 10. 1996]
 Pendant leur stage, les stagiaires sont rémunérés selon le traitement de base de la classe de traitement
 8, sans possibilité de progression dans les échelons de traitement.
-Art. 6 [Teneur du 23. 10. 1996]
+Art. 6 [Teneur du 17. 9. 2008]
 
-Allocation d'entretien et pour enfants [Teneur du 23. 10. 1996]
-Les allocations d'entretien et pour enfants sont versées conformément aux articles 19 à 23 du décret sur
-les traitements [Abrogé par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] .
+Allocation d’entretien et allocations familiales [Teneur du 17. 9. 2008]
+L’allocation d’entretien et les allocations familiales sont versées conformément aux articles 19 à 23 du
+décret sur les traitements [Abrogé par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] .
 Art. 7
 Vacances
 Les stagiaires ont droit à des vacances d'une durée de quatre semaines par année civile qui sont
@@ -124,6 +124,8 @@ le chancelier: Nuspliger
 Appendice
 7.6.1995 O
 ROB 95–39; en vigueur dès le 1. 12. 1995
-Modification
+Modifications
 23.10.1996 O
 ROB 96–107; en vigueur dès le 1. 1. 1997
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
