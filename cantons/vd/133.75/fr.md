@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.75"
 title: "LOI sur la police des chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134790/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/134795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24158"
 format: "pdf"
 ---
 
-Adopté le 31.10.2006, entrée en vigueur le 01.01.2008 - Etat au 01.01.2008 (en vigueur)
+Adopté le 31.10.2006, entrée en vigueur le 01.01.2008 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la police des chiens
@@ -28,7 +28,6 @@ décrète
 TITRE I
 
 BUT, CHAMP D'APPLICATION ET DEFINITIONS
-
 Art. 1
 But
 1
@@ -79,7 +78,11 @@ Errance
 Tout chien qui échappe à la maîtrise de son détenteur est considéré comme errant. Restent réservées les dispositions de la
 loi sur la faune A.
 
+133.75
+
 TITRE II
+
+L. police des chiens
 
 DISPOSITIONS GÉNÉRALES
 
@@ -87,11 +90,6 @@ Art. 8
 Identification et enregistrement
 1
 Le Conseil d'Etat règle l'identification des chiens et leur enregistrement.
-
-133.75
-
-L. police des chiens
-
 2
 
 Il règle notamment :
@@ -168,21 +166,21 @@ Art. 16
 Sociabilisation et maîtrise
 1
 Le détenteur doit maintenir une sociabilisation suffisante de son chien envers les êtres humains et les autres animaux.
+
+133.75
+
+Ordre public
+
 2
 
 Tout détenteur d'un chien doit être en mesure de le maîtriser à tout moment par un moyen sonore ou par le geste, en
 particulier en présence de public ou d'animaux. A défaut, le chien doit être tenu en laisse et si nécessaire porter une
-muselière. Restent réservées les dispositions de la loi sur la faune A.
+muselière. Restent réservées les dispositions de la loi sur la faune.
 Art. 17
 Lieux publics
 1
 Les communes peuvent désigner les lieux publics interdits aux chiens ainsi que ceux où la tenue en laisse est obligatoire.
 Elles prennent les mesures individuelles prévues à l'article 26.
-
-Ordre public
-
-133.75
-
 Art. 18
 Interdictions
 1
@@ -230,8 +228,12 @@ Annonces
 1
 Les vétérinaires, les médecins, les communes, les organes de la police et les éducateurs canins sont tenus d'annoncer au
 service les cas où un chien :
-a. a blessé ou agressé des êtres humains ou des animaux;
-b. présente des signes de troubles comportementaux, notamment des dispositions agressives élevées.
+a.
+b.
+
+a blessé ou agressé des êtres humains ou des animaux ;
+présente des signes de troubles comportementaux, notamment des dispositions agressives élevées.
+
 Art. 25
 Enquête
 1
@@ -242,6 +244,11 @@ Expertise
 1
 Tout chien suspect d'agressivité fait l'objet d'une expertise. Le cas échéant, sur préavis préfectoral, il est séquestré sans
 délai et mis en fourrière.
+
+133.75
+
+L. police des chiens
+
 2
 
 Le service est compétent pour ordonner une expertise et pour proposer aux communes les mesures de proximité à prendre
@@ -265,20 +272,22 @@ Devoir d'informer
 Lors d'une enquête ou d'une expertise, tout propriétaire ou tout détenteur d'un chien est tenu de fournir au service, ainsi
 qu'aux experts désignés par ce dernier, les informations demandées, et de laisser libre accès aux locaux, installations,
 véhicules, objets et animaux.
-
-133.75
-
-L. police des chiens
-
 Art. 28
 Mesures d'intervention
 1
 Le service prend des mesures graduées en fonction de l'ampleur des dispositions agressives, telles que :
-a. faire suivre une thérapie comportementale au chien;
-b. interdire la détention d'un chien particulier;
-c. prononcer une interdiction temporaire ou définitive de détenir un chien;
-d. ordonner une stérilisation ou une castration;
-e. ordonner l'euthanasie d'un chien ou d'une portée, sous réserve de l'article 120 du code rural et foncier A.
+a.
+b.
+c.
+d.
+e.
+
+faire suivre une thérapie comportementale au chien ;
+interdire la détention d'un chien particulier ;
+prononcer une interdiction temporaire ou définitive de détenir un chien ;
+ordonner une stérilisation ou une castration ;
+ordonner l'euthanasie d'un chien ou d'une portée, sous réserve de l'article 120 du code rural et foncier A.
+
 2
 
 Il prend les mesures appropriées envers les élevages et les commerces dont les produits sont réputés agressifs. Ces
@@ -331,6 +340,10 @@ et à la qualification des éducateurs canins.
 
 Un règlement fixe la composition et les règles de fonctionnement de la commission.
 
+133.75
+
+Ordre public
+
 Art. 33
 Prévention
 1
@@ -357,20 +370,17 @@ Les détenteurs et propriétaires de chiens potentiellement dangereux ou dangere
 annoncer leurs chiens auprès du département dès la date de parution de la liste dressée par le Conseil d'Etat conformément
 à l'article 3, alinéa 1 de la présente loi.
 
-133.75
-
-Ordre public
-
 TITRE IV
 
 DISPOSITIONS FINALES
-
 Art. 37
-Recours 1
+Recours au département 1, 2
 1
-Les décisions prises en vertu de la présente loi peuvent faire l'objet d'un recours auprès du département. Les décisions du
-département peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public selon la loi sur la juridiction
-et la procédure administratives.
+Les décisions prises en vertu de la présente loi peuvent faire l'objet d'un recours auprès du département.
+2
+
+Au surplus, la loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi
+qu'aux recours contre dites décisions.
 Art. 38
 1
 
@@ -378,19 +388,17 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2008
 
+en vigueur
+Etat au 01.01.2009
+
 Tableau des modifications ( LPolC )
 
 133.75
-
-en vigueur
-Etat au 01.01.2008
 
 Loi sur la police des chiens (LPolC)
 du 31.10.2006
 EMPL :
 05.09.2006 am 2802
-
-133.75-01
 
 (RA/FAO 19.12.2006)
 
@@ -400,7 +408,10 @@ ev le 01.01.2008
 
 1er débat :
 2ème débat :
-05.09.2006 am 2854, 12.09.2006 pm 3220, 19.09.2006 pm 3282 26.09.2006 pm 4079, 4122
+3ème débat :
+05.09.2006 am 2854, 12.09.2006 pm 3220, 19.09.2006 pm 3282 26.09.2006 pm 4079, 4122 31.10.2006 am 4658
+
+133.75-01
 
 modif. en
 
@@ -427,9 +438,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -438,13 +453,207 @@ Art.
 
 Alinéa(s)
 
+133.75-03
+
 En vigueur le
-Inconnue
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 13.12.2013)
+
+historique
+
+ev le 01.05.2014
+
+(RA/FAO 22.04.2014)
+
+bloc le 03.12.2013
+Actes liés
+Art.
+3
+
+Alinéa(s)
+t,1
+
+3
+
+3
+
+12a
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+16
+
+2
+
+Modification
+
+historique
+
+16
+
+3
+
+Introduction
+
+historique
+
+17
+
+t
+
+Modification
+
+historique
+
+17
+
+2-5
+
+Introduction
+
+historique
+
+19
+
+1
+
+Modification
+
+historique
+
+19
+
+3
+
+Introduction
+
+historique
+
+23
+
+2
+
+Introduction
+
+historique
+
+24
+
+1
+
+Modification
+
+historique
+
+26
+
+t,1-3
+
+Modification
+
+historique
+
+27
+
+t,1
+
+Modification
+
+historique
+
+27
+
+2-3
+
+Introduction
+
+historique
+
+28
+
+1
+
+Modification
+
+historique
+
+28
+
+1f,4
+
+Introduction
+
+historique
+
+30
+
+2-4
+
+Introduction
+
+historique
+
+31
+
+t,1,2
+
+Modification
+
+historique
+
+31
+
+3
+
+Introduction
+
+historique
+
+32
+
+Abrogation
+
+historique
+
+33a
+
+Introduction
+
+historique
+
+37
+
+t,2
+
+Modification
+
+historique
+
+37
+
+1
+
+Abrogation
+
+historique
 
 Tableau des commentaires (LPolC)
 
@@ -456,20 +665,15 @@ lien vers acte en vigueur
 
 Loi sur la police des chiens (LPolC)
 du 31.10.2006
+
 Préambule
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 28.02.1989 sur la faune ( RSV 922.03)
-
-Art. 16
-
-lien vers article
-
-Comm. A : Loi du 28.02.1989 sur la faune ( RSV 922.03)
+Comm. A : Loi du 28.02.1989 sur la faune (RSV 922.03)
 
 Art. 22
 
@@ -487,4 +691,10 @@ Art. 28
 
 lien vers article
 
-Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. A : Code rural et foncier du 08.12.1987 (RSV 211.41)
+
+Art. 37
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
