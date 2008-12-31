@@ -3,134 +3,113 @@ jurisdiction: "AG"
 number: "910.121"
 title: "Verordnung über Vollzugszuständigkeiten im Bereich der Landwirtschaftsgesetzgebung des Bundes"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/2391/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.121/versions/338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/813"
-format: "pdf"
+format: "lexwork"
 ---
 
 910.121
 
-Verordnung
-über Vollzugszuständigkeiten im Bereich der
-Landwirtschaftsgesetzgebung des Bundes
+Verordnung<br>über Vollzugszuständigkeiten im Bereich der Landwirtschaftsgesetzgebung des Bundes
+
 (Landwirtschaftliche Zuständigkeits-Verordnung)
-Vom 9. Juli 2003
+
+Vom 09.07.2003 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 178 Abs. 3 des Bundesgesetzes über die Landwirtschaft
-(Landwirtschaftsgesetz, LwG) vom 29. April 1998 1) sowie auf § 5 Abs. 2
-des Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985 2),
+
+gestützt auf Art. 178 Abs. 3 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^1] sowie auf § 5 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^2],
+
 beschliesst:
-§ 1 3)
-Gestützt auf Art. 30 Abs. 2 der Verordnung über die Zulassung von Pflan- Pflanzenschutzzenschutzmitteln (Pflanzenschutzmittel-Verordnung) vom 23. Juni 1999 4) mittel
-sind zuständig:
-1. Das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) für die Marktüberwachung von Pflanzenschutzmitteln. 5)
-2. Das Departement Finanzen und Ressourcen (Abteilung Landwirtschaft) für die Kontrolle der vorschriftsgemässen Anwendung von
-Pflanzenschutzmitteln.
 
-1) SR 910.1
-2) SAR 153.100
-3) Fassung
+###### § 1 \* Pflanzenschutzmittel
 
-gemäss Ziff. 108 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 449).
-4) SR 916.161
-5) Fassung gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 769).
+<sup>1</sup> Gestützt auf Art. 30 Abs. 2 der Verordnung über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung) vom 23. Juni 1999[^3] sind zuständig:
 
-1
+- 1. \* Das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) für die Marktüberwachung von Pflanzenschutzmitteln.
+- 2. Das Departement Finanzen und Ressourcen (Abteilung Landwirtschaft) für die Kontrolle der vorschriftsgemässen Anwendung von Pflanzenschutzmitteln.
 
-910.121
+###### § 2 \* Deklaration landwirtschaftlicher Erzeugnisse
 
-Deklaration
-landwirtschaftlicher
-Erzeugnisse
+<sup>1</sup> Gestützt auf Art. 7 Abs. 1 der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung; LDV) vom 3. November 1999[^4] ist das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) für die Kontrolle und Überwachung der Deklarationspflicht zuständig.
 
-Düngemittel
+###### § 3 \* Düngemittel
 
-Biologische
-Landwirtschaft
+<sup>1</sup> Gestützt auf Art. 29 Abs. 2 der Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001[^5] ist das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für die Kontrolle, ob inverkehrgebrachte Dünger die Vorschriften der Dünger- Verordnung erfüllen (Marktüberwachung).
 
-Landwirtschaftliche Zuständigkeits-Verordnung
+###### § 4 \* Biologische Landwirtschaft
 
-§ 2 1)
-Gestützt auf Art. 7 Abs. 1 der Verordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion
-(Landwirtschaftliche Deklarationsverordnung; LDV) vom 3. November
-1999 2) ist das Departement Gesundheit und Soziales (Amt für
-Verbraucherschutz) für die Kontrolle und Überwachung der Deklarationspflicht zuständig.
-§ 3 3)
-Gestützt auf Art. 29 Abs. 2 der Verordnung über das Inverkehrbringen
-von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001 4) ist das
-Departement Gesundheit und Soziales (Amt für Verbraucherschutz)
-zuständig für die Kontrolle, ob inverkehrgebrachte Dünger die Vorschriften der Dünger- Verordnung erfüllen (Marktüberwachung).
-§ 4 5)
-Gestützt auf Art. 34 Abs. 1 der Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse
-und Lebensmittel (Bio-Verordnung) vom 22. September 1997 6) ist das
-Departement Gesundheit und Soziales (Amt für Verbraucherschutz)
-zuständig für den Vollzug der Bio-Verordnung im Rahmen seiner
-Kompetenzen nach der Lebensmittelgesetzgebung.
+<sup>4</sup> Gestützt auf Art. 34 Abs. 1 der Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung) vom 22. September 1997[^6] ist das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für den Vollzug der Bio-Verordnung im Rahmen seiner Kompetenzen nach der Lebensmittelgesetzgebung.
 
-1) Fassung
+###### § 5 \* Ursprungsbezeichnungen und geographische Angaben
 
-gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 769).
-2) SR 916.51
-3) Fassung gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 769).
-4) SR 916.171
-5) Fassung gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 769).
-6) SR 910.18
+<sup>1</sup> Gestützt auf Art. 21 Abs. 2 der Verordnung über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung) vom 28. Mai 1997[^7] ist das Departement Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für die Kontrolle der Verwendung der geschützten Bezeichnungen im Rahmen seiner Kompetenzen nach der Lebensmittelgesetzgebung.
 
-2
+###### § 6 \* …
 
-Landwirtschaftliche Zuständigkeits-Verordnung
+###### § 7 \* Rechtsschutz
 
-910.121
+<sup>1</sup> Für Entscheide im Rahmen des Vollzugs der Landwirtschaftlichen Deklarationsverordnung, der Bio-Verordnung, der GUB/GGA-Verordnung und der Verordnung über die Kontrolle des Handels mit Wein gelten die Rechtsschutzbestimmungen gemäss § 11 der Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995[^8].
 
-§ 5 1)
-Gestützt auf Art. 21 Abs. 2 der Verordnung über den Schutz von UrsprungsUrsprungsbezeichnungen und geographischen Angaben für landwirt- bezeichnungen
-und geoschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse graphische
-(GUB/GGA-Verordnung) vom 28. Mai 1997 2) ist das Departement Angaben
-Gesundheit und Soziales (Amt für Verbraucherschutz) zuständig für die
-Kontrolle der Verwendung der geschützten Bezeichnungen im Rahmen
-seiner Kompetenzen nach der Lebensmittelgesetzgebung.
-§ 6 3)
-§ 7
-1
-Für Verfügungen im Rahmen des Vollzugs der Landwirtschaftlichen Rechtsschutz
-Deklarationsverordnung, der Bio-Verordnung, der GUB/GGA-Verordnung und der Verordnung über die Kontrolle des Handels mit Wein gelten
-die Rechtsschutzbestimmungen gemäss § 11 der Verordnung über den
-Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Lebensmittelverordnung) vom 21. Juni 1995 4).
-2
-Für die übrigen Verfügungen gelten die Rechtsbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 5).
-§ 8
-Die Vollziehungsverordnung zum Bundesratsbeschluss über die Aus- Aufhebung
-bisherigen Rechts
-übung des Handels mit Wein vom 11. Januar 1945 6) wird aufgehoben.
-§ 9
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
-Inkrafttreten
-am 1. Oktober 2003 in Kraft.
+<sup>2</sup> Für die übrigen Entscheide gelten die Rechtsschutzbestimmungen der Gesetzgebung über die Verwaltungsrechtspflege.
 
-1) Fassung
+###### § 8 Aufhebung bisherigen Rechts
 
-gemäss Ziffer 34 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 770).
-2) SR 910.12
-3) Aufgehoben durch Ziff. II./2. der Verordnung über den Weinbau
-(Weinbauverordnung) vom 25. Juni 2008, in Kraft seit 1. September 2008 (AGS
-2008 S. 287).
-4) SAR 361.111
-5) SAR 271.100
-6) AGS Bd. 3 S. 340; Bd. 6 S. 524 (SAR 965.351)
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesratsbeschluss über die Ausübung des Handels mit Wein vom 11. Januar 1945[^9] wird aufgehoben.
 
-3
+###### § 9 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Oktober 2003 in Kraft.
+
+Aarau, 9. Juli 2003
+
+Regierungsrat Aargau
+
+Landammann:
+
+Beyeler
+
+Staatsschreiber:
+
+Pfirter
+
+2003 S. 220
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 09.07.2003 | 01.10.2003 | Erlass | Erstfassung | 2003 S. 220 |
+| 10.08.2005 | 01.09.2005 | § 1 | totalrevidiert | 2005 S. 449 |
+| 23.11.2005 | 01.01.2006 | § 1 Abs. 1, lit. 1. | geändert | 2005 S. 769 |
+| 23.11.2005 | 01.01.2006 | § 2 | totalrevidiert | 2005 S. 769 |
+| 23.11.2005 | 01.01.2006 | § 3 | totalrevidiert | 2005 S. 769 |
+| 23.11.2005 | 01.01.2006 | § 4 | totalrevidiert | 2005 S. 769 |
+| 23.11.2005 | 01.01.2006 | § 5 | totalrevidiert | 2005 S. 770 |
+| 21.05.2008 | 01.01.2009 | § 7 | totalrevidiert | 2008 S. 471 |
+| 25.06.2008 | 01.09.2008 | § 6 | totalrevidiert | 2008 S. 287 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.07.2003 | 01.10.2003 | Erstfassung | 2003 S. 220 |
+| § 1 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 449 |
+| § 1 Abs. 1, lit. 1. | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 769 |
+| § 2 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 769 |
+| § 3 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 769 |
+| § 4 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 769 |
+| § 5 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 770 |
+| § 6 | 25.06.2008 | 01.09.2008 | totalrevidiert | 2008 S. 287 |
+| § 7 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 471 |
+
+[^1]: SR 910.1
+[^2]: SAR 153.100
+[^3]: AS 1999 2045; aufgehoben (AS 2005 3035)
+[^4]: AS 1999 2854; aufgehoben (AS 2003 4957)
+[^5]: SR 916.171
+[^6]: SR 910.18
+[^7]: SR 910.12
+[^8]: SAR 361.111
+[^9]: AGS Bd. 3 S. 340; Bd. 6 S. 524
