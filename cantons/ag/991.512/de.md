@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.512"
 title: "Verordnung über das Ordnungsbussenverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4957/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1353"
 format: "pdf"
 ---
@@ -95,13 +95,20 @@ in Anhang 1 aufgeführt.
 Ordnungsbussenverfahrens bestraft werden, sofern dies im Polizeireglement oder in anderen Reglementen ausdrücklich bestimmt wird und die
 strafbare Handlung nicht mit einer Busse von mehr als Fr. 300.– bedroht
 ist.
-2
-Das Verfahren richtet sich nach den Bestimmungen der §§ 1–5.
+1bis
+Erfüllt die Täterin oder der Täter durch eine oder mehrere Widerhandlungen mehrere Ordnungsbussentatbestände, werden die Bussen
+zusammengezählt und es wird eine Gesamtbusse auferlegt. Übersteigt die
+Summe mehrerer Ordnungsbussen den Betrag von Fr. 600.–, ist auf alle
+Übertretungen das im Gesetz über die Einwohnergemeinden (Gemeinde-
 
 Ordnungsbussenverfahrenverordnung, OBVV
 
 991.512
 
+gesetz) vom 19. Dezember 1978 1) geregelte Strafbefehlsverfahren des
+Gemeinderats als ordentliches Verfahren anzuwenden. 2)
+2
+Das Verfahren richtet sich nach den Bestimmungen der §§ 1–5.
 § 8
 1
 Widerhandlungen gegen Vorschriften des Ausländerrechts, die im Ord- Ordnungsbussenim
@@ -110,7 +117,7 @@ Ausländerrecht
 Bussenbeträgen in Anhang 2 aufgeführt.
 2
 Besonders leichte Fälle, in denen in analoger Anwendung von Art. 52
-des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 1)
+des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 3)
 von einer Strafe Umgang genommen werden kann, bleiben vorbehalten.
 § 9
 Die Ausfällung von Ordnungsbussen im Strassenverkehrsrecht richtet Ordnungsbussenverfahren im
@@ -122,7 +129,7 @@ sowie deren polizeiliche Assistentinnen und Assistenten berechtigt, in
 Zivil Ordnungsbussen zu erheben.
 3
 Bei Nichtbezahlung der Ordnungsbusse ist bei den nachfolgend aufgeführten Tatbeständen das im Gesetz über die Einwohnergemeinden
-(Gemeindegesetz) vom 19. Dezember 1978 2) geregelte Strafbefehlsverfahren des Gemeinderats als ordentliches Verfahren anzuwenden:
+(Gemeindegesetz) vom 19. Dezember 1978 4) geregelte Strafbefehlsverfahren des Gemeinderats als ordentliches Verfahren anzuwenden:
 a) Übertretungen von Strassenverkehrsvorschriften durch Motorfahrradfahrerinnen und Motorfahrradfahrer sowie durch Radfahrerinnen und
 Radfahrer,
 b) Übertretungen von Strassenverkehrsvorschriften durch Benützerinnen und Benützer von fahrzeugähnlichen Geräten sowie durch Fussgängerinnen und Fussgänger,
@@ -135,10 +142,20 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikati
 Inkrafttreten
 am 1. Januar 2008 in Kraft.
 
-1) SR 311.0
-2) SAR 171.100
+1) SAR 171.100
+2) Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 568).
+3) SR 311.0
+4) SAR 171.100
 
 3
+
+991.512
+
+4
+
+Ordnungsbussenverfahrenverordnung, OBVV
 
 991.512
 
@@ -183,7 +200,7 @@ Fr. 100.–
 1) SAR 393.300
 2) SAR 393.311
 
-4
+5
 
 991.512
 
@@ -221,7 +238,7 @@ Fr. 100.–
 1) SAR 970.100
 2) SAR 970.111
 
-5
+6
 
 991.512
 
@@ -232,8 +249,6 @@ Anhang 2
 (§ 8)
 Ordnungsbussenverfahren im Ausländerrecht
 
-6
-
 1.
 
 Widerhandlungen gegen das Bundesgesetz
@@ -243,6 +258,10 @@ Widerhandlungen gegen das Bundesgesetz
 1.1
 
 Verletzung der Meldepflicht bei gewerbsmässiger Beherbergung durch Logisgeber gemäss
-Art. 16 AuG1)
+Art. 16 AuG 1)
 
 Fr. 100.–
+
+1) SR 142.20
+
+7
