@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/13290/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Titel II in der Fassung des RRB vom 25. 8. 1998 (wirksam seit 1. 1. 1999).
 § 3: Siehe Fussnote 7.
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.710
 
@@ -73,23 +73,21 @@ Für Behandlungen in auswärtigen Heilanstalten wird die für die
 Krankenkassen massgebende Taxe (Allgemeinabteilung) berücksichtigt.
 v. heimtaxen
 § 5.10) Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die durch die Abteilung Langzeitpflege des Gesundheitsdepartements vereinbarten Taxen, bei gemäss der Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober
-2007 anerkannten Institutionen die durch die Abteilung Erwachsene
-Behinderte des Erziehungsdepartements vereinbarten Taxen und bei
-den übrigen Heimen (Nichtvertragsheime) die als Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung.
+2007 anerkannten Institutionen die durch die Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt vereinbarten Taxen und bei den übrigen Heimen (Nichtvertragsheime) die als
+Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung.
 2
 In den Vertragsheimen mit Alterspflege kann das Amt für Sozialbeiträge die Berücksichtigung der nach Pflegestufen differenzierten Taxen
 von der Beurteilung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. In den anerkannten Heimen ist eine
-Kostenübernahmegarantie der Abteilung Erwachsene Behinderte des
-Erziehungsdepartements gemäss der Verordnung betreffend die
-Kostenübernahme von Leistungen in anerkannten Institutionen für invalide Erwachsene (Kostenübernahmeverordnung) vom 16. Oktober
-2007 erforderlich.
+Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt gemäss der Verordnung
+
 9)
 
 § 4: Abs. 1 und 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1.
 2008); Abs. 4 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
 2003).
 10)
-§ 5: Siehe Fussnote 5.
+§ 5: Siehe Fussnote 5. Abs. 1 und 2 geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
 
 2
 
@@ -97,8 +95,9 @@ Ergänzungsleistungen zur AHV/ IV: V
 
 832.710
 
+betreffend die Kostenübernahme von Leistungen in anerkannten Institutionen für invalide Erwachsene (Kostenübernahmeverordnung) vom
+16. Oktober 2007 erforderlich.
 3
-
 Versicherungsleistungen für Pflege, Unterkunft und Verpflegung
 werden als Einkünfte angerechnet, Hilflosenentschädigungen nur,
 wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person
@@ -113,23 +112,28 @@ Auswärtiger Heimaufenthalt
 oder aus medizinisch pflegerischen Gründen bzw. weil (innert zumutbarer Frist) kein geeigneter Heimplatz in Basel-Stadt zur Verfügung
 steht, erfolgen, kann anstelle der Taxen gemäss § 8 dieser Verordnung,
 die von der zuständigen Stelle des Heimkantons genehmigte oder in
-einer interkantonalen Vereinbarung geregelte Taxe berücksichtigt werden. Zuständig zum Entscheid über das Vorliegen der genannten Voraussetzungen ist bei Betagten die Abteilung Langzeitpflege des Gesundheitsdepartements und bei Behinderten die Abteilung Erwachsene Behinderte des Erziehungsdepartements.
+einer interkantonalen Vereinbarung geregelte Taxe berücksichtigt werden. Zuständig zum Entscheid über das Vorliegen der genannten Voraussetzungen ist bei Betagten die Abteilung Langzeitpflege des Gesundheitsdepartements und bei Behinderten die Abteilung Behindertenhilfe des Departements für Wirtschaft, Soziales und Umwelt.
 Urlaub und Spitalaufenthalt
 § 7. Bleibt ein Heimplatz bei Urlaub der Heimbewohnerin oder des
 Heimbewohners frei, findet während höchstens 30 Tagen die Reservationstaxe (Pensionstaxe abzüglich Verpflegungskosten) Berücksichtigung.
 2
 Bleibt ein Heimplatz wegen vorübergehenden Spitalaufenthalts frei,
 wird während höchstens 60 Tagen die Reservationstaxe berücksichtigt.
-Längere Freihaltungen werden nur mit Zustimmung des Gesundheitsdepartements, Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von AHV-Leistungen bzw. des Erziehungsdepartements, Abteilung Erwachsene Behinderte, bei Bezügerinnen und Bezügern von IVLeistungen anerkannt12).
+Längere Freihaltungen werden bei Bezügerinnen und Bezügern von
+AHV-Leistungen nur mit Zustimmung des Gesundheitsdepartements,
+Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von IV-Leistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt12).
 
 11)
-12)
 
-§ 6: Siehe Fussnote 5.
-§ 7 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 6: Siehe Fussnote 5. Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
+12)
+§ 7 Abs. 2 erster Satz in der Fassung des RRB vom 18. 12. 2007 (wirksam seit
+1. 1. 2008); Abs. 2 zweiter Satz in der Fassung von § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.710
 
@@ -178,17 +182,17 @@ Ergänzungsleistungen die anerkannten Ausgaben, unter Einbezug des
 nachstehenden, erhöhten Betrages für den allgemeinen Lebensbedarf,
 nicht zu decken vermögen:
 a) Alleinstehende
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 19 500.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 480.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 320.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 160.–
+ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 20 090.–
+1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 780.–
+3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 520.–
+5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 260.–
 b) Ehepaare und eingetragene Partnerschaften
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 29 250.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 480.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 320.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 160.–
+ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30 130.–
+1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 780.–
+3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 520.–
+5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 260.–
 c) Waisen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 10 180.–
+Fr. 10 490.–
 
 ix. pflegebeihilfe
 § 13.19)
@@ -209,7 +213,7 @@ weitere sechs Monate verlängert werden.
 17)
 
 Titel VIII in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-§ 12 in der Fassung des RRB vom 12. 12. 2006 (wirksam seit 1. 1. 2007).
+§ 12 in der Fassung des RRB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
 § 13: Siehe Fussnote 16.
 20)
 § 14: Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1.
@@ -220,7 +224,7 @@ vom 11. 7. 2006.
 19)
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.710
 
@@ -246,24 +250,26 @@ wird das Amt für Sozialbeiträge mit dem Vollzug der Bestimmungen
 betreffend Ergänzungsleistungen und Beihilfe betraut.
 2
 Zuständig für den Abschluss der durch den Regierungsrat zu genehmigenden Subventionsverträge sind für den Bereich der Alters- und
-Pflegeheime das Gesundheitsdepartement, für den Bereich der Behindertenheime das Erziehungsdepartement22).
+Pflegeheime das Gesundheitsdepartement, für den Bereich der Behindertenheime das Departement für Wirtschaft, Soziales und Umwelt22).
 Aufsicht
 § 16.23) Das Gesundheitsdepartement überwacht die Leistungen für
 Pflege, Unterkunft und Verpflegung und die Einhaltung vertraglicher
 Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss den Bestimmungen des EG/ELG im Bereich der Alters- und
 Pflegeheime, der Spitäler sowie der ambulanten Leistungen für
-Betagte. Das Erziehungsdepartement erfüllt dieselben Funktionen im
-Bereich der Behindertenheime und der ambulanten Leistungen für
-Behinderte.
+Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt
+dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte.
 
 21)
 
 Titel XI und § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
 2003, publiziert am 21. 6. 2003).
-22)
-§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008)
+und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2009 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 23)
-§ 16: Siehe Fussnote 5.
+§ 16: Siehe Fussnote 5. Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
+22)
 
 6
 
@@ -313,7 +319,7 @@ VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947
 26)
 
 7
-1. 1. 2008 78
+1. 1. 2009 81
 
 832.710
 
