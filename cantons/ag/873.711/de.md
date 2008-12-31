@@ -3,180 +3,140 @@ jurisdiction: "AG"
 number: "873.711"
 title: "Vollziehungsverordnung zum Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1294/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/873.711/versions/1395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/465"
-format: "pdf"
+format: "lexwork"
 ---
 
 873.711
 
-Vollziehungsverordnung
-zum Gesetz über die Förderung des Baues von
-Alters-, Invaliden- und Familienwohnungen 1)
-Vom 21. August 1969
+Vollziehungsverordnung zum Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen \*
+
+Vom 21.08.1969 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 10 Abs. 2 des Gesetzes über die Förderung des Baues von
-Alters-, Invaliden- und Familienwohnungen sowie die Regional- und
-Ortsplanung vom 14. Januar 1969 2), § 16 Abs. 2 des Gesetzes über die
-Grundstückgewinnsteuer vom 22. Januar 1962 3),
-in Ausführung des Bundesgesetzes über Massnahmen zur Förderung des
-Wohnungsbaues vom 19. März 1965 4) und der zugehörigen Vollzugsverordnung I (Mittelbare Bundeshilfe) vom 22. Februar 1966 5) sowie der
-Vollzugsverordnung II (Unmittelbare Bundeshilfe) vom 22. Februar
-1966 6),
+
+gestützt auf § 10 Abs. 2 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^1], § 16 Abs. 2 des Gesetzes über die Grundstückgewinnsteuer vom 22. Januar 1962[^2],
+
+in Ausführung des Bundesgesetzes über Massnahmen zur Förderung des Wohnungsbaues vom 19. März 1965[^3] und der zugehörigen Vollzugsverordnung I (Mittelbare Bundeshilfe) vom 22. Februar 1966[^4] sowie der Vollzugsverordnung II (Unmittelbare Bundeshilfe) vom 22. Februar 1966[^5],
+
 beschliesst:
 
-I. Förderung des Wohnungsbaues
-§ 1
-1
-Der Regierungsrat entscheidet, ob und in welchem Umfange den Gesu- Zuständigkeit
-chen um Wohnbauhilfe entsprochen werden kann. Die Hilfe wird an
-Bedingungen und Auflagen des Bundes und des Kantons geknüpft.
-2
-Im Übrigen obliegt der Vollzug dem Departement Finanzen und
-Ressourcen. Dieses erlässt die erforderlichen Weisungen hinsichtlich
+# 1. Förderung des Wohnungsbaues
 
-1) Fassung
+###### § 1 Zuständigkeit
 
-gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 767).
-2) SAR 873.700
-3) AGS Bd. 5 S. 259
-4) SR 842
-5) SR 842.1
-6) SR 842.2
+<sup>1</sup> Der Regierungsrat entscheidet, ob und in welchem Umfange den Gesuchen um Wohnbauhilfe entsprochen werden kann. Die Hilfe wird an Bedingungen und Auflagen des Bundes und des Kantons geknüpft.
 
-1
+<sup>2</sup> Im Übrigen obliegt der Vollzug dem Departement Finanzen und Ressourcen. Dieses erlässt die erforderlichen Weisungen hinsichtlich Vorprojekte, Gesuche, Bauabrechnung und Auszahlung der Kapitalzinsübernahme. \*
 
-873.711
+###### § 2 Projektierung
 
-VV Wohnungsbau
+<sup>1</sup> Die Projektierung der Wohnbauten hat nach den in den kantonalen Richtlinien niedergelegten Mindestanforderungen zu erfolgen. Die Richtlinien und Empfehlungen für die Erstellung von Alterswohnungen der Eidgenössischen Forschungskommission Wohnungsbau sind zu berücksichtigen.
 
-Vorprojekte, Gesuche,
-Kapitalzinsübernahme. 1)
+###### § 3 Annahmeerklärung
 
-Projektierung
+<sup>1</sup> Der Gesuchsteller hat dem Departement Finanzen und Ressourcen schriftlich mitzuteilen, ob er die Beitragszusicherung mit den daran geknüpften Bedingungen und Auflagen annimmt. \*
 
-Annahmeerklärung
+<sup>2</sup> Erfolgt innert der gesetzten Frist keine Annahmeerklärung, wird die erteilte Zusicherung hinfällig.
 
-Beginn und
-Weiterführung
-der Arbeiten
+###### § 4 Beginn und Weiterführung der Arbeiten
 
-Mietzinsfestsetzung
+<sup>1</sup> Vor dem Entscheid über das Gesuch darf mit den Bauarbeiten nicht begonnen werden.
 
-Bauabrechnung
+<sup>2</sup> Arbeiten sind innerhalb von sechs Monaten seit dem Entscheid des Regierungsrates zu beginnen und ohne Unterbruch weiterzuführen, ansonst die Zusicherung dahinfällt.
 
-und
+<sup>3</sup> Aus wichtigen Gründen kann diese Frist vom Departement Finanzen und Ressourcen erstreckt werden. \*
 
-Auszahlung
+###### § 5 \* Mietzinsfestsetzung
 
-der
+<sup>1</sup> Die Mietzinse und ihre Veränderungen werden durch das Departement Finanzen und Ressourcen festgesetzt.
 
-§ 2
-Die Projektierung der Wohnbauten hat nach den in den kantonalen
-Richtlinien niedergelegten Mindestanforderungen zu erfolgen. Die
-Richtlinien und Empfehlungen für die Erstellung von Alterswohnungen
-der Eidgenössischen Forschungskommission Wohnungsbau sind zu
-berücksichtigen.
-§ 3
-1
-Der Gesuchsteller hat dem Departement Finanzen und Ressourcen
-schriftlich mitzuteilen, ob er die Beitragszusicherung mit den daran
-geknüpften Bedingungen und Auflagen annimmt. 2)
-2
-Erfolgt innert der gesetzten Frist keine Annahmeerklärung, wird die
-erteilte Zusicherung hinfällig.
-§ 4
-1
-Vor dem Entscheid über das Gesuch darf mit den Bauarbeiten nicht
-begonnen werden.
-2
-Arbeiten sind innerhalb von sechs Monaten seit dem Entscheid des
-Regierungsrates zu beginnen und ohne Unterbruch weiterzuführen,
-ansonst die Zusicherung dahinfällt.
-3
-Aus wichtigen Gründen kann diese Frist vom Departement Finanzen und
-Ressourcen erstreckt werden. 3)
-§ 5 4)
-Die Mietzinse und ihre Veränderungen werden durch das Departement
-Finanzen und Ressourcen festgesetzt.
+###### § 6 Zweckerhaltung
 
-1) Fassung
+<sup>1</sup> Der Gemeinderat hat darüber zu wachen, dass die Hauseigentümer während der Dauer der Kapitalzinszuschüsse die verbilligten Wohnungen ihrem Zwecke erhalten und die genehmigten Höchstmietzinse einhalten.
 
-gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
-2) Fassung gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
-3) Fassung gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
-4) Fassung gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
+<sup>2</sup> Stellt er eine Zweckentfremdung fest oder sind die Voraussetzungen für die Ausrichtung der Zuschüsse aus anderen Gründen nicht mehr erfüllt, so hat er es dem Departement Finanzen und Ressourcen zu melden. \*
 
-2
+<sup>3</sup> Alle zwei Jahre hat der Gemeinderat die bedingungsgemässe Belegung der Wohnungen, die Einkommens- und Vermögensverhältnisse der Bewohner sowie die Einhaltung der genehmigten Mietzinse zu kontrollieren.
 
-VV Wohnungsbau
+<sup>4</sup> Dem Departement Finanzen und Ressourcen ist innert einer von ihm festzusetzenden Frist schriftlich über das Ergebnis der Kontrolle zu berichten. \*
 
-873.711
+###### § 7 \* …
 
-§ 6
-1
-Der Gemeinderat hat darüber zu wachen, dass die Hauseigentümer Zweckerhaltung
-während der Dauer der Kapitalzinszuschüsse die verbilligten Wohnungen
-ihrem Zwecke erhalten und die genehmigten Höchstmietzinse einhalten.
-2
-Stellt er eine Zweckentfremdung fest oder sind die Voraussetzungen für
-die Ausrichtung der Zuschüsse aus anderen Gründen nicht mehr erfüllt, so
-hat er es dem Departement Finanzen und Ressourcen zu melden. 1)
-3
-Alle zwei Jahre hat der Gemeinderat die bedingungsgemässe Belegung
-der Wohnungen, die Einkommens- und Vermögensverhältnisse der
-Bewohner sowie die Einhaltung der genehmigten Mietzinse zu kontrollieren.
-4
-Dem Departement Finanzen und Ressourcen ist innert einer von ihm
-festzusetzenden Frist schriftlich über das Ergebnis der Kontrolle zu
-berichten. 2)
-§ 7
-Gegen Verfügungen und Entscheide des Departementes in Anwendung Rechtsmittel
-des Gesetzes kann innert 20 Tagen nach deren Zustellung beim Regierungsrat Beschwerde eingereicht werden.
-§ 8
-Rechtskräftige Entscheide der kantonalen Vollzugsorgane sind einem Rechtsöffnungsvollstreckbaren gerichtlichen Urteil nach Art. 80 des Bundesgesetzes über titel
-Schuldbetreibung und Konkurs gleichgestellt.
+###### § 8 Rechtsöffnungstitel
 
-1) Fassung
+<sup>1</sup> Rechtskräftige Entscheide der kantonalen Vollzugsorgane sind einem vollstreckbaren gerichtlichen Urteil nach Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
-gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
-2) Fassung gemäss Ziffer 33 der Verordnung 2 über die Umsetzung der
-Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
-2005 S. 768).
+# 2. Förderung der Regional- und Ortsplanung
 
-3
+###### § 9 \* …
 
-873.711
+###### § 10 \* …
 
-VV Wohnungsbau
+###### § 11 \* …
 
-II. Förderung der Regional- und Ortsplanung
-§ 9–12 1)
+###### § 12 \* …
 
-III. Schlussbestimmung
+# 3. Schlussbestimmung
 
-Inkrafttreten
+###### § 13 Inkrafttreten
 
-§ 13
-Diese Verordnung tritt am 1. Oktober 1969 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 1969 in Kraft.
 
-1) Aufgehoben durch § 4 Abs. 3 lit. b des Dekretes über die Beiträge an die
+Aarau, den 21. August 1969
 
-Raumplanung vom 15. November 1994, in Kraft seit 28. Dezember 1994 (AGS
-Bd. 14 S. 702).
+Im Namen des Regierungsrates
 
-4
+Der Landammann
+
+Dr. Schmid
+
+Der Staatsschreiber
+
+Dr. Suter
+
+Bd. 7 S. 304
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 21.08.1969 | 01.10.1969 | Erlass | Erstfassung | Bd. 7 S. 304 |
+| 15.11.1994 | 28.12.1994 | § 9 | aufgehoben | Bd. 14 S. 702 |
+| 15.11.1994 | 28.12.1994 | § 10 | aufgehoben | Bd. 14 S. 702 |
+| 15.11.1994 | 28.12.1994 | § 11 | aufgehoben | Bd. 14 S. 702 |
+| 15.11.1994 | 28.12.1994 | § 12 | aufgehoben | Bd. 14 S. 702 |
+| 23.11.2005 | 01.01.2006 | Erlasstitel | geändert | 2005 S. 767 |
+| 23.11.2005 | 01.01.2006 | § 1 Abs. 2 | geändert | 2005 S. 768 |
+| 23.11.2005 | 01.01.2006 | § 3 Abs. 1 | geändert | 2005 S. 768 |
+| 23.11.2005 | 01.01.2006 | § 4 Abs. 3 | geändert | 2005 S. 768 |
+| 23.11.2005 | 01.01.2006 | § 5 | totalrevidiert | 2005 S. 768 |
+| 23.11.2005 | 01.01.2006 | § 6 Abs. 2 | geändert | 2005 S. 768 |
+| 23.11.2005 | 01.01.2006 | § 6 Abs. 4 | geändert | 2005 S. 768 |
+| 21.05.2008 | 01.01.2009 | § 7 | aufgehoben | 2008 S. 470 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.08.1969 | 01.10.1969 | Erstfassung | Bd. 7 S. 304 |
+| Erlasstitel | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 767 |
+| § 1 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 768 |
+| § 3 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 768 |
+| § 4 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 768 |
+| § 5 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 768 |
+| § 6 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 768 |
+| § 6 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 768 |
+| § 7 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 470 |
+| § 9 | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 702 |
+| § 10 | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 702 |
+| § 11 | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 702 |
+| § 12 | 15.11.1994 | 28.12.1994 | aufgehoben | Bd. 14 S. 702 |
+
+[^1]: SAR 873.700
+[^2]: AGS Bd. 5 S. 259
+[^3]: SR 842
+[^4]: SR 842.1
+[^5]: SR 842.2
