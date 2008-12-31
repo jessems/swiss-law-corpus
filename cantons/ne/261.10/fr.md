@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/62284/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/62286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'organisation de l'office des poursuites
 et de l'office des faillites1)
 
 Etat au
-1er février 2008
+1er janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
@@ -34,7 +34,7 @@ Article premier4) 1L'office des poursuites a son siège à La Chaux-de-Fonds
 et une agence à Neuchâtel.
 2
 
-Il dispose d’antennes à Fleurier, au Locle et à Cernier.
+Il dispose d’antennes à Val-de-Travers (Fleurier), au Locle et à Cernier.
 
 3
 
@@ -71,8 +71,8 @@ RS 281.1
 3)
 RSN 261.1
 4)
-Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) avec effet rétroactif au 8 octobre 2007
-et A du 28 janvier 2008 (FO 2008 N° 9)
+Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) avec effet rétroactif au 8 octobre 2007,
+A du 28 janvier 2008 (FO 2008 N° 9) et A du 22 décembre 2008 (FO 2008 N° 58)
 5)
 Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
 6)
@@ -132,7 +132,7 @@ Le présent arrêté entre en vigueur le 1er janvier 2006.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise
+neuchâteloise.
 
 7)
 8)
