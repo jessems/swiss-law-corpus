@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.120"
 title: "Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Naturschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131059/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23305"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung
 zwischen Bund und Kantonen im Bereich Naturschutz (EV NFA
 Naturschutz)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung, [BSG 101]
+gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung, [BSG 101.1]
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 
@@ -39,7 +39,7 @@ Gesuchsverfahren
 Massnahmen geltenden Weisungen des Bundes.
 Art. 3
 Rechtspflege
-1 Verfügungen des NSI können innert 30 Tagen mit Verwaltungsbeschwerde bei der
+1 Verfügungen des NSI können innert 30 Tagen mit Beschwerde [Fassung vom 29. 10. 2008] bei der
 
 Volkswirtschaftsdirektion angefochten werden.
 2 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
@@ -55,3 +55,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 24.10.2007 EV
 BAG 07–127, in Kraft am 1. 1. 2008
+Änderungen
+29.10.2008 EV
+BAG 08–122, in Kraft am 1. 1. 2009
