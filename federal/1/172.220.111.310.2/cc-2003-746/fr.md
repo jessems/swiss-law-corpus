@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil)"
 short: "O pers mil"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel militaire
 172.220.111.310.2
 
 (O pers mil)
-du 9 décembre 2003 (Etat le 1er janvier 2008)
+du 9 décembre 2003 (Etat le 1er janvier 2009)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -1086,7 +1086,7 @@ Appendice 132
 Montant des indemnités
 Fr.
 
-1.
+1
 
 Les indemnités versées pour un logement au lieu de travail s’élèvent
 à:
@@ -1136,22 +1136,23 @@ al. 2bis, et 28, al. 3bis:
 
 en cas de travail de nuit selon l’art. 24
 
+L’indemnité versée pour l’utilisation de véhicules privés à des fins
+de service selon l’art. 26 s’élève à un montant forfaitaire annuel de:
+
 15.50
 
 7.—
 10.—
-12.50
-25.—
-
-L’indemnité versée pour l’utilisation de véhicules privés pour les pilotes militaires de carrière, les opérateurs de bord de carrière, les opérateurs FLIR de carrière et les photographes de bord de carrière selon
-l’art. 26 s’élève à un montant forfaitaire annuel de
-4800.–
+14.—
+27.50
+5040.—
 
 Pour les autres frais, les art. 41 ss de l’ordonnance du DFF du 6 décembre 2001
 concernant l’ordonnance sur le personnel de la Confédération (O-Opers)33
 s’applique, notamment:
 
 32
+
 33
 
 –
@@ -1167,8 +1168,9 @@ le remboursement des nuits d’hôtel selon l’art. 44;
 le remboursement des frais de déménagement pour des raison de service
 selon l’art. 49.
 
-Mis à jour selon le ch. II de l’O du DDPS du 6 déc. 2007 (RO 2007 6631) et le ch. I de
-l'O du DDPS du 15 oct. 2008, en vigueur depuis le 1er janv. 2008 (RO 2008 4957).
+Mis à jour selon le ch. II de l’O du DDPS du 6 déc. 2007 (RO 2007 6631), le ch. I des O
+du DDPS du 15 oct. 2008 (RO 2008 4957) et du 23 sept. 2009, en vigueur depuis le
+1er janv. 2009 (RO 2009 5171).
 RS 172.220.111.31
 
 17

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers)"
 short: "V Mil Pers"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 172.220.111.310.2
 
 (V Mil Pers)
-vom 9. Dezember 2003 (Stand am 1. Januar 2008)
+vom 9. Dezember 2003 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -479,8 +479,7 @@ kann im Einzelfall davon abgesehen werden.
 Friedensförderungs- und Assistenzdienste.17
 3 Einsätze zur Friedensförderung erfolgen nach der Verordnung vom 2. Dezember
 
-200518 über das Personal für die Friedensförderung, die Stärkung der Menscherechte
-und die humanitäre Hilfe.19
+200518 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe.19
 Art. 17
 
 Versetzungen
@@ -947,11 +946,6 @@ Verordnung des VBS vom 24. Oktober 200129 über das Instruktionskorps
 
 Verordnung des VBS vom 3. Dezember 199130 über das Überwachungsgeschwader (UeG-V VBS);
 
-3.
-
-Verordnung des VBS vom 30. November 199531 über die Instruktorenwagen
-(VIW-VBS).
-
 SR 741.01
 SR 170.32
 SR 510.10
@@ -960,9 +954,14 @@ SR 510.10
 
 Militärisches Personal
 
-Art. 40
-
 172.220.111.310.2
+
+3.
+
+Verordnung des VBS vom 30. November 199531 über die Instruktorenwagen
+(VIW-VBS).
+
+Art. 40
 
 Übergangsbestimmung für die Ausrichtung von Vergütungen
 bei Unterkunft am Arbeitsort vor dem 1. Januar 2004
@@ -1057,26 +1056,25 @@ und 28 Absatz 3bis:
 – Frühstück
 – Nachtessen
 
-4
+14.—
+27.50
 
-Die Vergütung für die Benützung privater Motorfahrzeuge
-für Berufsmilitärpilotinnen und -piloten, Berufsbordoperateure,
-Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und
--fotografen nach Artikel 26 beträgt pro Jahr pauschal
+Die Vergütung für die dienstliche Benützung privater Motorfahrzeuge nach Artikel 26 beträgt pro Jahr pauschal
+
+5040.—
+
+4
 
 15.50
 
 7.—
 10.—
-12.50
-25.—
-
-4800.—
 
 Für die übrigen Spesen gelten die Artikel 41 ff. der Verordnung des EFD vom
 6. Dezember 200133 zur Bundespersonalverordnung (VBPV), insbesondere:
 
 32
+
 33
 
 16
@@ -1093,8 +1091,9 @@ die Vergütung von Übernachtungen nach Artikel 44;
 
 die Vergütung bei Umzug aus dienstlichen Gründen nach Artikel 49.
 
-Bereinigt gemäss Ziff. II der V des VBS vom 6. Dez. 2007 (AS 2007 6631) und Ziff. I
-der V des VBS vom 15. Okt. 2008, in Kraft seit 1. Jan. 2008 (AS 2008 4957).
+Bereinigt gemäss Ziff. II der V des VBS vom 6. Dez. 2007 (AS 2007 6631), Ziff. I der
+V des VBS vom 15. Okt. 2008 (AS 2008 4957) und vom 23. Sept. 2009, in Kraft seit
+1. Jan. 2009 (AS 2009 5171).
 SR 172.220.111.31
 
 Militärisches Personal
