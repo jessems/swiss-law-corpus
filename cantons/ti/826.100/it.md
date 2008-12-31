@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "826.100"
 title: "Legge di applicazione all’ Ordinanza federale concernente l’ eliminazione dei rifiuti di origine animale"
 lang: "it"
-version: "1997-05-09"
-source: "https://www.lexfind.ch/tolv/117529/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117544/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21379"
 format: "pdf"
 ---
+
+8.3.2.2: L di applicazione dell’ Ordinanza federale concernente l’ eliminazione dei riﬁuti di origine animale 8 marzo 1995
 
 8.3.2.2
 Legge
@@ -67,6 +69,7 @@ a. le carcasse di bestiame grosso di cui all’ art. 10 della presente legge;
 b. le carcasse di singoli animali di piccola taglia ﬁno ad un peso di 10 chilogrammi che possono essere
 seppellite;
 c. gli scarti provenienti dalla macellazione o dalla lavorazione delle carni di cui agli artt. 7 e 8 cpv. 5 della
+
 presente legge.
 3I centri di raccolta disciplinano le modalità di consegna.
 
@@ -126,15 +129,15 @@ Ripartizione:
 a) Comuni (art. 22 OERA)
 Art. 14
 Sono a carico dei Comuni:
-a. le spese di costruzione e di gestione dei centri regionali, secondo il riparto operato dal Comune-sede,
-in proporzione alla popolazione di ogni Comune facente parte del comprensorio;
-b. le spese di raccolta delle carcasse di selvaggina o di animali di ignota proprietà
+a. le spese di costruzione e di gestione dei centri regionali, secondo il riparto operato dal Comune-sede, in
 
--
+b.
 
+proporzione alla popolazione di ogni Comune facente parte del comprensorio;
+le spese di raccolta delle carcasse di selvaggina o di animali di ignota proprietà
 dal luogo del ritrovamento ﬁno al luogo raggiungibile con automezzo per le carcasse di animali
 grossi;
-dal luogo del ritrovamento fino al centro di raccolta per le carcasse di altri animali.
+- dal luogo del ritrovamento fino al centro di raccolta per le carcasse di altri animali.
 
 b) Cantone (artt. 22 e 23 OERA)
 Art. 15
@@ -158,16 +161,23 @@ Tasse e regolamento (art. 22 OERA)
 Art. 17
 a. una tassa di smaltimento dei riﬁuti animali provenienti da macellazione o trattamento di carni a scopo di
 lucro, per i quali i proprietari non sono in grado di provvedere all’ eliminazione;
-b. una tassa di smaltimento di altri riﬁuti di origine animale ad esclusione del bestiame da reddito agricolo.
+[1]
+b) una tassa di smaltimento di altri rifiuti di origine animale.
 2Il Consiglio di Stato stabilisce inoltre le modalità di incasso e di ripartizione delle tasse.
 3Esso fissa anche altre norme relative all’ applicazione della presente legge.
 CAPITOLO V
-Rimedi giuridici1)
+Rimedi giuridici
+
+[2]
+
 Ricorso al tribunale cantonale amministrativo
-Art. 17a2) 1Contro le decisioni emanate dal Consiglio di Stato in base alla presente legge è dato ricorso al
-Tribunale cantonale amministrativo.
+[3] 1
+Art. 17a
+Contro le decisioni emanate dal Consiglio di Stato in base alla presente legge è dato ricorso
+al Tribunale cantonale amministrativo.
 2E' applicabile la legge di procedura per le cause amministrative.
-CAPITOLO VI3)
+[4]
+CAPITOLO VI
 Norme finali
 Contravvenzioni
 1Chi viola le norme della presente legge o le relative norme di applicazione può essere punito
@@ -183,24 +193,18 @@ Entrata in vigore
 1Decorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 20
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’ entrata in vigore. 4)
+2Il Consiglio di Stato ne fissa l’ entrata in vigore. [5]
 
 Pubblicata nel BU 1995, 231.
 
-Note:
+[1]
+[2]
+[3]
+[4]
+[5]
 
-1)
-
+Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 83.
 Capitolo introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-
-2)
-
 Art. introdotto dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-
-3)
-
 Numero del capitolo modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 217.
-
-4)
-
 Entrata in vigore: 1°.6.1995 - BU 1995, 231.
