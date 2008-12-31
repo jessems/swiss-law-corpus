@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101211/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -412,12 +412,13 @@ Rechtspflege
 1 Gegen Beitragsverfügungen des LANAT nach den Artikeln 15 und 20 kann innert 30 Tagen bei diesem
 
 Einsprache erhoben werden. [Fassung vom 19. 5. 2004]
-2 Verfügungen des Kantonalen Laboratoriums können innert 30 Tagen mit Verwaltungsbeschwerde bei
+2 Verfügungen des Kantonalen Laboratoriums können innert 30 Tagen mit Beschwerde [Fassung vom 29.
 
-der Gesundheits- und Fürsorgedirektion angefochten werden. [Fassung vom 25. 10. 2006]
-3 Verfügungen und Einspracheverfügungen des LANAT können innert 30 Tagen mit
+10. 2008] bei der Gesundheits- und Fürsorgedirektion angefochten werden. [Fassung vom 25. 10. 2006]
+3 Verfügungen und Einspracheverfügungen des LANAT können innert 30 Tagen mit Beschwerde
 
-Verwaltungsbeschwerde bei der Volkswirtschaftsdirektion angefochten werden. [Fassung vom 25. 10. 2006]
+[Fassung vom 29. 10. 2008] bei der Volkswirtschaftsdirektion angefochten werden. [Fassung vom 25. 10.
+2006]
 4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
 
 Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 25. 10. 2006]
@@ -441,9 +442,9 @@ Aufhebung von Erlassen
 1. Verordnung vom 17. November 1993 über die Ausrichtung von Direktzahlungen für die
 Landwirtschaft,
 2. Reglement vom 23. April 1954 für die Kantonale Zentralstelle für Obstbau,
+
 3. Verordnung vom 9. November 1965 zum Bundesgesetz vom 2. Oktober 1964 betreffend die
 Änderung des Milchbeschlusses,
-
 4. Verordnung vom 18. Dezember 1974 über den milchwirtschaftlichen Kontroll- und
 Beratungsdienst und den Eutergesundheitsdienst,
 5. Viehversicherungsverordnung vom 21. Dezember 1988,
@@ -496,3 +497,5 @@ Nachfolgeorganisationen übertragen. Den Betroffenen ist vor der Übertragung Ge
 geben, die Vernichtung ihrer Daten zu verlangen.
 22.8.2007 V
 BAG 07–83, in Kraft am 1. 1. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009

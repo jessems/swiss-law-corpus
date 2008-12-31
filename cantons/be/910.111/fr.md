@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101211/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -419,11 +419,12 @@ Voies de droit
 par voie d'opposition auprès de celui-ci dans les 30 jours. [Teneur du 19. 5. 2004]
 2 Les décisions du Laboratoire cantonal peuvent être contestées dans les 30 jours par voie de recours
 
-administratif auprès de la Direction de la santé publique et de la prévoyance sociale. [Teneur du 25. 10.
-2006]
+[Teneur du 29. 10. 2008] auprès de la Direction de la santé publique et de la prévoyance sociale. [Teneur
+du 25. 10. 2006]
 3 Les décisions et les décisions sur opposition de l’OAN peuvent être contestées dans les 30 jours par
 
-voie de recours administratif auprès de la Direction de l’économie publique. [Teneur du 25. 10. 2006]
+voie de recours [Teneur du 29. 10. 2008] auprès de la Direction de l’économie publique. [Teneur du 25. 10.
+2006]
 4 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
 administratives (LPJA) [RSB 155.21]. [Teneur du 25. 10. 2006]
@@ -507,3 +508,6 @@ organisations succédant au SICL mandatées par l’économie laitière. Les int
 l’opportunité d’exiger la destruction des données les concernant avant le transfert.
 22.8.2007 O
 ROB 07–83; en vigueur dès le 1. 1. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
