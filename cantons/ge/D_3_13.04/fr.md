@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 13.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’imposition des personnes physiques – Impôt sur la fortune"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/177145/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/177146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31575"
 format: "pdf"
 ---
@@ -35,17 +35,17 @@ Art. 2 Indexation des barèmes
 2 L’indexation porte sur les limites supérieures des tranches des barèmes figurant à l’article 16 de la loi. Les tranches indexées sont arrondies au franc.
 
 Chapitre II Adaptation périodique des barèmes
-Art. 3 Calcul de l'impôt pour l'année 2008 (7)
-1 L'indice de renchérissement It selon l'article 1 est, pour l'année 2008, de 114,9. (7)
+Art. 3 Calcul de l'impôt pour l'année 2009 (8)
+1 L'indice de renchérissement It selon l'article 1 est, pour l'année 2009, de 117,5. (8)
 2 Les barèmes figurant à l'article 16 de la loi sont adaptés comme suit :
-Impôt sur la fortune pour l'année 2008 (indice 114,9) (7)
+a) Impôt sur la fortune pour l'année 2009 (indice 117,5) (8)
 Tranches
 F
 
 Taux de la tranche Impôt maximum de la tranche Impôt total
 F
 
-‰
+%o
 
 F
 
@@ -53,93 +53,93 @@ F
 
 1 à
 
-108 601
+111 059
 
 1,75
 
-190,05
+194,35
 
-190,05
+194,35
 
-108 602 à
+111 060 à
 
-217 202
+222 117
 
 2,25
 
-244,35
+249,90
 
-434,40
+444,25
 
-217 203 à
+222 118 à
 
-325 803
+333 176
 
 2,75
 
-298,65
+305,40
 
-733,05
+749,65
 
-325 804 à
+333 177 à
 
-434 405
+444 234
 
 3,--
 
-325,80
+333,15
 
-1 058,85
+1 082,80
 
-434 406 à
+444 235 à
 
-651 607
+666 352
 
 3,25
 
-705,90
+721,90
 
-1 764,75
+1 804,70
 
-651 608 à
+666 353 à
 
-868 809
+888 469
 
 3,50
 
-760,20
+777,40
 
-2 524,95
+2 582,10
 
-868 810 à 1 086 011
+888 470 à 1 110 586
 
 3,75
 
-814,50
+832,95
 
-3 339,45
+3 415,05
 
-1 086 012 à 1 303 214
+1 110 587 à 1 332 703
 
 4,--
 
-868,80
+888,45
 
-4 208,25
+4 303,50
 
-1 303 215 à 1 629 017
+1 332 704 à 1 665 879
 
 4,25
 
-1 384,65
+1 416,00
 
-5 592,90
+5 719,50
 
-plus de 1 629 017
+plus de 1 665 879
 
 4,50
 
-Impôt supplémentaire sur la fortune pour l'année 2008 (indice 114,9) (7)
+b) Impôt supplémentaire sur la fortune pour l'année 2009 (indice 117,5) (8)
 Tranches
 F
 
@@ -150,13 +150,13 @@ F
 
 F
 
-‰
+%o
 
-‰
+%o
 
 1 à
 
-108 601
+111 059
 
 0,----
 
@@ -166,111 +166,111 @@ F
 
 0,----
 
-108 602 à
+111 060 à
 
-217 202
+222 117
 
-12,20
+12,50
 
-12,20
+12,50
 
 0,1125
 
-0,0562
+0,0563
 
-217 203 à
+222 118 à
 
-325 803
+333 176
 
-14,95
+15,25
 
-27,15
+27,75
 
 0,1375
 
 0,0833
 
-325 804 à
+333 177 à
 
-434 405
+444 234
 
-32,60
+33.30
 
-59,75
+61,05
 
 0,3000
 
-0,1375
+0,1374
 
-434 406 à
+444 235 à
 
-651 607
+666 352
 
-70,60
+72,20
 
-130,35
+133,25
 
 0,3250
 
 0,2000
 
-651 608 à
+666 353 à
 
-868 809
+888 469
 
-114,05
+116,60
 
-244,40
+249,85
 
 0,5250
 
-0,2813
+0,2812
 
-868 810 à 1 086 011
+888 470 à 1 110 586
 
-122,20
+124,95
 
-366,60
+374,80
 
 0,5625
 
-0,3376
+0,3375
 
-1 086 012 à 1 303 214
+1 110 587 à 1 332 703
 
-173,75
+177,70
 
-540,35
+552,50
 
 0,8000
 
 0,4146
 
-1 303 215 à 1 629 017
+1 332 704 à 1 665 879
 
-276,95
+283,20
 
-817,30
+835,70
 
 0,8500
 
 0,5017
 
-1 629 018 à 3 258 034
+1 665 880 à 3 331 758
 
-1 832,65
+1 874,10
 
-2 649,95
+2 709,80
 
 1,1250
 
-0,8134
+0,8133
 
 1,3500
 
 tendant vers 1,3500
 
-plus de 3 258 034
+plus de 3 331 758
 
 3 L’impôt sur la fortune déterminé conformément au premier barème illustré à l’alinéa 2 sert de base au calcul des centimes additionnels cantonaux et communaux.
 
@@ -303,6 +303,7 @@ Entrée en vigueur
 28.11.2005
 22.11.2006
 07.11.2007
+19.11.2008
 
 01.01.2002
 01.01.2003
@@ -311,12 +312,14 @@ Entrée en vigueur
 01.01.2006
 01.01.2007
 01.01.2008
+01.01.2009
 
 Modifications :
-1. n.t. : 3 (note), 3/1-2
-2. n.t. : 3/1-2
-3. n.t. : 3/1-2
-4. n.t. : 3/1-2
-5. n.t. : 3/1-2
-6. n.t. : 3/1-2
-7. n.t. : 3 (note), 3/1-2
+1. n.t. : 3 (note), 3/1, 3/2
+2. n.t. : 3 (note), 3/1, 3/2
+3. n.t. : 3 (note), 3/1, 3/2
+4. n.t. : 3 (note), 3/1, 3/2
+5. n.t. : 3 (note), 3/1, 3/2
+6. n.t. : 3 (note), 3/1, 3/2
+7. n.t. : 3 (note), 3/1, 3/2
+8. n.t. : 3 (note), 3/1, 3/2
