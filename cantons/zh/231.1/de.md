@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/231.1-059.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/231.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,7 +116,7 @@ Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligator
 
 # F. Amtstätigkeit
 
-###### § 14 Gerichts- und Verwaltungsentscheide – a. Zuständigkeit für die Beurkundung
+###### § 14 Gerichts- und Verwaltungsentscheide – a. Zuständigkeit für die Beurkundung im Allgemeinen
 
 <sup>1</sup> Für Zivilstandsfälle, die im Kanton Zürich zu beurkunden sind, sind die Zivilstandsämter in folgender Reihenfolge zuständig:
 
@@ -126,7 +126,11 @@ Die kantonale Aufsichtsbehörde kann Aus- und Weiterbildungskurse für obligator
 
 <sup>2</sup> Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2 ZStV[^4] und ausländische Entscheidungen oder Urkunden gemäss Art. 23 Abs. 1 ZStV[^4] werden vom Zivilstandsamt am Heimatort einer der beteiligten Personen beurkundet.
 
-###### § 15 b. Mitteilung
+###### § 14a[^7] b. Bei Bürgerrechtsentlassungen
+
+Wird eine Person nur aus dem Gemeindebürgerrecht oder dem Kantonsbürgerrecht entlassen, ist das Zivilstandsamt am Sitz der Entlassungsbehörde für die Beurkundung zuständig.
+
+###### § 15 c. Mitteilung
 
 <sup>1</sup> Gerichte, Verwaltungsbehörden und weitere Organe teilen ihre Entscheidungen dem gemäss § 14 zuständigen Zivilstandsamt mit.
 
@@ -187,23 +191,26 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 <sup>1</sup> Neben der vom Bundesrat vorgeschriebenen ereignisbezogenen Rückerfassung erfolgt eine systematische Rückerfassung und Überführung von Personendaten in die zentrale Datenbank Infostar.
 
-<sup>2</sup> Die systematische Rückerfassung bezieht sich auf die seit dem 1. Januar 1988 neu angelegten Familienregisterblätter. Sie ist bis 31. Dezember 2008 abzuschliessen.
+<sup>2</sup> Die systematische Rückerfassung ist abzuschliessen[^8]
 
-<sup>3</sup> In erster Priorität werden Personendaten auf Grund eines zivilstandsamtlichen Ereignisses oder auf Grund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
+- a. bis 31. Dezember 2008, soweit sie sich auf die seit dem 1. Januar 1988 neu angelegten Familienregisterblätter bezieht,
+- b. bis 31. Dezember 2012 für alle lebenden Personen.
+
+<sup>3</sup> In erster Priorität werden Personendaten aufgrund eines zivilstandsamtlichen Ereignisses oder aufgrund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
 
 <sup>4</sup> Die Zivilstandsämter erstatten jährlich Bericht an die kantonale Aufsichtsbehörde über den Stand der Rückerfassung in ihrem Zivilstandskreis.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^7] durch den Bund auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^9] durch den Bund auf den 1. Januar 2005 in Kraft.
 
 <sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV[^4] in Kraft.
 
-# Anhang
+# Anhang[^8]
 
 (§§ 1 und 21)
 
-## Zivilstandskreise im Kanton Zürich
+# Zivilstandskreise im Kanton Zürich
 
 | Name: | Sitz: | Beteiligte Gemeinden: |
 |---|---|---|
@@ -218,9 +225,8 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 | Horgen | Horgen | Hirzel, Horgen und Oberrieden |
 | Illnau-Effretikon | Illnau-Effretikon | Illnau-Effretikon, Kyburg, Lindau und Weisslingen |
 | Kloten | Kloten | Bassersdorf, Dietlikon, Kloten, Nürensdorf, Opfikon und Rümlang |
-| Küsnacht | Küsnacht | Erlenbach, Küsnacht und Zumikon |
-| Männedorf | Männedorf | Männedorf und Oetwil a. S. |
-| Meilen-Herrliberg-Uetikon am See | Meilen | Herrliberg, Meilen und Uetikon a. S. |
+| Küsnacht | Küsnacht | Erlenbach, Herrliberg, Küsnacht und Zumikon |
+| Männedorf | Männedorf | Männedorf, Meilen, Oetwil a. S. und Uetikon a. S. |
 | Pfäffikon | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon und Wildberg |
 | Rüti | Rüti | Bubikon, Dürnten, Rüti und Wald |
 | Sihltal | Adliswil | Adliswil und Langnau a. A. |
@@ -240,4 +246,6 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 [^4]: SR 211.112.2.
 [^5]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
 [^6]: LS 211.17.
-[^7]: Vom Bund genehmigt am 22. Dezember 2004.
+[^7]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^8]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^9]: Vom Bund genehmigt am 22. Dezember 2004.
