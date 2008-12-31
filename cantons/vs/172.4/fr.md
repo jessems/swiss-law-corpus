@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97044/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ des fonctions énumérées dans l'organigramme de l'administration cantonale, de
 établissements de l'Etat et du personnel administratif des tribunaux.
 
 Chapitre 2: Traitement des fonctionnaires
-Art. 22, 4 Droit
+Art. 22,4,6 Droit
 1
 Le fonctionnaire a droit à un traitement. Celui-ci, à l'exception du treizième
 salaire, est versé à la fin de chaque mois et se compose des postes suivants:
@@ -39,7 +39,7 @@ salaire, est versé à la fin de chaque mois et se compose des postes suivants:
 2. Augmentation progressive liée à la prestation
 3. Treizième salaire
 4. Prime de performance
-5. Allocations familiales
+5. Allocations sociales
 6. Frais de déplacement et autres indemnités
 2
 Le fonctionnaire engagé à temps partiel obtient un traitement correspondant
@@ -265,10 +265,7 @@ l'accouchement, le droit au traitement sera réduit pro rata temporis.
 En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité
 obligatoire, le fonctionnaire est mis au bénéfice du congé d'adoption; le Conseil
 d'Etat règle les dispositions d'application.
-Art. 15
-
-Traitement versé en cas de service militaire et de protection
-civile
+Art. 15 Traitement versé en cas de service militaire et de protection civile
 1
 En temps de paix, l'Etat doit le traitement entier au fonctionnaire durant son
 absence pour l'accomplissement d'un service militaire et de protection civile
@@ -288,14 +285,14 @@ d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de
 chaque service obligatoire ou non.
 5
 En temps de service actif, le Conseil d'Etat édicte des prescriptions spéciales.
-
-172.4
--6Art. 16
+Art. 16
 Réduction de traitement
 Le Département des finances opère, après audition du fonctionnaire concerné,
 les réductions qui s'imposent sur le traitement des fonctionnaires qui ne se
 conforment pas aux dispositions en tant qu'elles concernent les avis de congé,
-de service extérieur, de maladie ou de service militaire.
+
+172.4
+-6de service extérieur, de maladie ou de service militaire.
 Art. 175
 Abrogé
 Art. 18
@@ -315,9 +312,9 @@ Prestations aux survivants
 Lorsqu'un fonctionnaire, soutien de famille, décède pendant qu'il est au service
 de l'Etat, le traitement est versé à sa famille pendant trois mois sous déduction
 des prestations de la Caisse de prévoyance.
-Art. 19bis4 Renchérissement
+Art. 19bis4,6 Renchérissement
 1
-Les éléments du traitement, à l'exception des allocations familiales et des
+Les éléments du traitement, à l'exception des allocations sociales et des
 indemnités, sont adaptés au renchérissement une fois par an, le 1er janvier, sur
 la base de l'indice suisse des prix à la consommation du mois de décembre
 précédent.
@@ -331,27 +328,25 @@ financière de l'Etat, faire l'objet d'un rattrapage en tout ou en partie, sans
 compensation.
 
 Chapitre 3: Allocations sociales
-Art. 204
-Abrogé.
-Art. 214
+Art. 204,6
 Allocations familiales
+Les allocations familiales sont régies par les dispositions de la législation
+fédérale et cantonale, spéciale.
+Art. 214,6
+
+Allocation sociale pour enfant incapable d'exercer une activité
+lucrative
 1
-Le fonctionnaire avec charge de famille reçoit, conformément à l'annexe 2:
-a) une allocation pour enfant, majorée pour le troisième enfant et les enfants
-suivants jusqu'à l'âge de 18 ans;
-b) une allocation de formation professionnelle en faveur des enfants de 16 à 25
+Le fonctionnaire reçoit une allocation sociale pour l'enfant âgé de plus de 20
+ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens
+de l'article 213 alinéa 1 lettre b de la loi fédérale du 14 décembre 1990 sur
+l'impôt fédéral direct.
 
 172.4
--7révolus qui poursuivent leurs études ou font un apprentissage;
-c) une allocation de naissance ou d'accueil.
-2
-L'allocation pour enfant est servie sans limite d'âge et pendant toute la durée
-de l'invalidité pour les enfants malades ou infirmes à condition que leur degré
-d'invalidité atteigne 50%.
-3
-Pour le reste, et notamment la question de l'adaptation au renchérissement,
-sont applicables les dispositions de la législation cantonale concernant les
-allocations familiales aux salariés.
+-72
+
+Le montant de cette allocation correspond à celui de l'allocation pour enfant
+prévue par la législation cantonale sur les allocations familiales.
 Art. 22 à 244
 Abrogé.
 
@@ -394,15 +389,14 @@ L'Etat prend à sa charge au moins le versement des cotisations de prévoyance
 professionnelle de l'employeur afférentes à la part d'activité réduite, et
 permettant de maintenir le traitement assuré à son niveau antérieur.
 
-172.4
--8-
-
 Chapitre 6: Vacances
 Art. 28
 Droit aux vacances
 Le droit aux vacances annuelles payées de chaque fonctionnaire s'établit
 comme suit:
-a) quatre semaines: jusqu'à 44 ans;
+
+172.4
+-8a) quatre semaines: jusqu'à 44 ans;
 b) cinq semaines: dès 45 ans.
 Art. 294
 Jours chômés
@@ -446,16 +440,16 @@ Par voie de décision, le Grand Conseil peut lever cette mesure si la situation
 du ménage financier de l'Etat le permet.
 Art. 313
 Abrogé.
-
-172.4
--9Art. 324
+Art. 324
 Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 Ainsi donné en seconds débats en séance du Grand Conseil, à Sion, le
 12 novembre 1982.
 Le président du Grand Conseil: A. Arlettaz
 Les secrétaires: A. Burrin, P. Amherd
-Intitulé et modifications
+
+172.4
+-9Intitulé et modifications
 L fixant le traitement des fonctionnaires
 et employés de l’Etat du Valais du 12
 novembre 1982
@@ -475,6 +469,9 @@ modification du 20 juin 1995: titre, n.t.: art.
 20, 22-24
 5
 modification du 12 octobre 2006: a.: art. 17
+6
+modification du 11 septembre 2008: a.:
+annexe 2; n.t.: art. 2, 19bis, 20, 21
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -502,9 +499,13 @@ RO/VS 1995, 34
 1.1.1996
 1.1.1999
 
-BO No 43/2006
+RO/VS 2006, 54
 
 1.1.2007
+
+BO No 39/2008
+
+1.1.2009
 
 Annexe 1
 Echelle des traitements de l'administration cantonale
@@ -568,14 +569,24 @@ Maximum
 13
 55 107.–
 77 150.–
+13,5
+53 820.–
+75 348.–
+14
+52 533.–
+73 546.–
+15
+50 079.–
+70 111.–
+16
+47 739.–
+66 835.–
+17
+45 510.–
+63 714.–
 
 172.4
-- 10 13,5
-14
-15
-16
-17
-18
+- 10 18
 19
 20
 21
@@ -585,11 +596,6 @@ Maximum
 25
 26
 
-53 820.–
-52 533.–
-50 079.–
-47 739.–
-45 510.–
 43 384.–
 41 357.–
 39 425.–
@@ -600,11 +606,9 @@ Maximum
 31 039.–
 29 589.–
 
-75 348.–
-73 546.–
-70 111.–
-66 835.–
-63 714.–
+Annexe 26
+Allocations familiales
+
 60 738.–
 57 900.–
 55 195.–
@@ -614,24 +618,3 @@ Maximum
 45 583.–
 43 455.–
 41 425.–
-
-Annexe 2
-Allocations familiales
-Indice: 135,7 points (état au 1.1.1993)
-Art. 21
-Objet
-Allocation mensuelle pour enfant*
-– premier et deuxième enfant
-
-Montant
-
-200 francs
-par enfant
-– dès le troisième enfant
-80 francs
-en plus
-Allocation mensuelle supplémentaire de formation professionnelle 80 francs
-Allocation de naissance*
-1300 francs
-*Demeurent réservées les adaptations périodiques correspondant à la
-législation cantonale en la matière.
