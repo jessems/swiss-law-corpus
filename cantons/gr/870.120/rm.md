@@ -3,361 +3,123 @@ jurisdiction: "GR"
 number: "870.120"
 title: "Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger"
 lang: "rm"
-version: "2001-10-09"
-source: "https://www.lexfind.ch/tolv/40913/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/263422/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7860"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-870.120 Ordinaziun davart la taglia da traffic per vehichels a motor e per chars annexs
-sa basond sin l'art. 15 al. 3 da la constituziun chantunala 1 e sin l'art. 14 da la lescha davart la finanziaziun da las vias 2
-e sin l'art. 16 al. 1 OECG tar la LTV 3
-relaschada dal cussegl grond ils 2 d’october 1995 4
-I.
-Art.
-
-1
-
-Tariffas da taglia
-
-Per vehichels a motor e chars annexs valan en il chantun Grischun las suandantas taglias da traffic:
-1.
-
-autos da persunas
-enfin 3,49 PS
-
-fr.
-
-da 3,5 enfin 5,49 PS
-
-311.70
-fr.
-
-331.80
-
-da 5,5 PS per mintga ulteriur PS
-2.
-
-fr.
-
-47.70
-
-rulotta a motor da passa 3500 kg, autos da furniziun, minibus, autocars, vehichels a motor cun scharniers e
-trolleybus vegnan suttamess a la taglia tenor las suandantas tariffas segund lur pais total:
-enfin 2'000 kg
-
-fr.
-
-450.50
-
-dapli enfin 16'000 kg per mintga ulteriurs 100 kg cumenzads
-
-fr.
-
-15.10
-
-supplementarmain a partir da 16'001 kg per mintga ulteriurs 100 kg cumenzads
-
-fr.
-
-11.30
-
-camiuns a sella e tractors vegnan suttamess a la taglia cun la mesadad da questas tariffas.
-3.
-
-5 camiuns e camiuns cun remortga a sella vegnan suttamess a la taglia tenor las suandantas tariffas segund lur
-
-pais total:
-enfin 3'500 kg
-
-fr.
-
-595.80
-
-da 3'501 kg enfin 6'500 kg supplementarmain per mintga ulteriurs 100 kg cumenzads
-
-fr.
-
-12.00
-
-da 6'501 kg enfin 16'000 kg supplementarmain per mintga ulteriurs 100 kg cumenzads
-
-fr.
-
-9.30
-
-davent da 16'001 kg supplementarmain per mintga ulteriurs 100 kg cumenzads
-4.
-
-5.
-
-fr.
-
-8.50
-
-vehichels cun tracziun electrica u ibrida vegnan suttamess a la taglia en moda correspundenta a lur pais total tenor
-las tariffas en cif. 2, e quai sco suonda:
-a)
-
-camiuns, autocars, camiuns cun remortga a sella e rulottas a motor grevas
-
-20 %
-
-b)
-
-autos da persunas, autos da furniziun, minicars, rulottas a motor, camiuns a sella e tractors
-
-c)
-
-motos e motos pitschnas
-
-d)
-
-tut las autras sorts da vehichels
-
-20 %
-
-10 %
-20 %
-
-6 chars annexs, e chars annexs excepziunals e remortgas da camiuns a sella vegnan suttamess a la taglia tenor
-
-las suandantas tariffas e segund lur pais total:
-enfin 500 kg
-
-fr.
-
-87.20
-
-da 501 kg enfin 3'500 kg supplementarmain per mintga ulteriurs 500 kg cumenzads
-
-fr.
-
-34.60
-
-chars annexs e chars annexs excepziunals da 3'501 kg enfin 6'500 kg supplementarmain per mintga ulteriurs 500 kg
-cumenzads fr. 28.00
-da 6'501 kg enfin 18'000 kg supplementarmain per mintga ulteriurs 500 kg cumenzads
-
-fr.
-
-davent da 18'001 kg supplementarmain per mintga ulteriurs 1'000 kg cumenzads
-
-18.00
-
-fr.
-
-18.50
-
-remortgas a sella da 3'501 kg enfin 22'000 kg supplementarmain per mintga ulteriurs 500 kg cumenzads
-34.60
-
-fr.
-
-davent da 22'001 kg supplementarmain per mintga ulteriurs 1'000 kg cumenzads
-6.
-
-motos e motos pitschnas per mintga PS cumenzà
-
-7.
-
-chars annexs per motos e motos pitschnas
-
-8.
-
-numers dals vendiders per vehichels a motor
-
-fr.
-
-fr.
-
-fr.
-
-17.30
-
-56.70
-
-21.50
-fr.
-
-796.50
-
-per motos, velos a trais rodas, chars annexs, vehichels agriculs a motor, maschinas da lavur e chars annex da lavur
-fr. 198.80
-9.
-
-numers collectivs cun restricziun
-per vehichels a motor
-
-fr.
-
-per chars annexs
-
-198.80
-
-10.
-
-fr.
-
-397.50
-
-maschinas da lavur, chars da lavur
-enfin 3'500 kg pais total
-
-fr.
-
-104.40
-
-passa 3'500 kg pais total
-
-fr.
-
-198.80
-
-11.
-
-chars annexs da lavur
-enfin 500 kg pais total
-
-fr.
-
-42.90
-
-passa 500 kg pais total
-
-fr.
-
-85.80
-
-12.
-
-chars artisanals a motor, vehichels a motor d’in
-ischigl sco er vehichels cumbinads cun ina
-spertadad maximala d ’enfin 30 km/h
-
-13.
-
-50% da la taglia da
-
-traffic per autos
-
-da persunas
-
-vehichels agriculs da motor
-enfin 2,49 PS
-
-fr.
-
-2,5 enfin 4,49 PS
-
-37.20
-fr.
-
-60.10
-
-4,5 PS enfin 9,49 PS
-
-fr.
-
-104.40
-
-9,5 PS enfin 14,49 PS
-
-fr.
-
-125.80
-
-14,5 PS enfin 19,49 PS
-
-fr.
-
-147.30
-
-19,5 PS e daplirs PS
-
-fr.
-
-168.70
-
-14.
-
-chars annexs agriculs
-
-gratuit.
-
-15.
-
-attest d’in di per vehichels a motor ligers e grevs, tractors artisanals e maschinas da lavur per l’emprim di
-15.70
-vehichels agriculs a motor, motos e chars annexs per l’emprim di
-tut las categorias per mintga ulteriur di
-
-fr.
-
-fr.
-
-fr.
-
-7.90
-
-7.90
-
-per emetter attests d’in di ston ins deponer ina contribuziun da:
-
-fr.
-
-50.00 enfin
-
-sco garanzia per eventuals pajaments
-supplementars
-Art.
-
-2
-
-fr.
-
-500.00.
-
-Aboliziun dal dretg vertent
-
-Il conclus davart la taglia da traffic per vehichels a motor e chars annexs en il chantun Grischun dals 29 da settember
-1993 7 vegn abolida.
-Art.
-
-3
-
-Entrada en vigur
-
-Questa revisiun entra en vigur ensemen cun la revisiun parziala da la lescha davart la finanziaziun da las vias 8 .
-annotaziun finala
-1
-
-en la nova CC art. 32 al. 1; DG 110.100
-
-2
-
-ussa art. 57 al. 2 lescha davart las vias; DG 807.100
-
-3
-
-DG 870.100
-
-4
-
-M dals 14 da favrer 1995, 15 e M dals 15 d’avust 1995, 225; PCG 1995/96, 148 e PCG 1995/96, 259
-
-5
-
-versiun tenor CCG dals 9 d'october 2001; M dals 22 da matg 2001, 37; PCG 2001/2002, 235
-
-6
-
-versiun tenor CCG dals 9 d‘october 2001; M dals 22 da matg 2001, 37; PCG 2001/2002, 235
-
-7
-
-DG 870.120
-
-8
-
-il 1. da fanadur 1997
+Ordinaziun davart la taglia da traffic per vehichels a motor e per chars annexs
+
+dals 02-10-1995 (versiun dals 01-01-2009)
+
+sa basond sin l'art. 15 al. 3 da la constituziun chantunala[^1], sin l'art. 14 da la lescha davart la finanziaziun da las vias[^2] e sin l'art. 16 al. 1 OECG tar la LTV[^3]
+
+relaschada dal cussegl grond ils 2 d'october 1995[^4]
+
+###### Art. 1 Tariffas da taglia
+
+<sup>1</sup> Per vehichels a motor e per chars annexs valan en il chantun Grischun las suandantas taglias da traffic:
+
+- 1. \* autos da persunas
+  - a) fin 685 ccm: fr. 311.70
+  - b) a partir da 686 fin 1078 ccm: fr. 331.80
+  - c) a partir da 1079 ccm per mintga ulteriurs 196.35 ccm: fr. 47.70
+- 2. rulotta a motor da passa 3500 kg, autos da furniziun, minibus, autocars, vehichels a motor cun scharniers e trolleybus vegnan suttamess a la taglia tenor las suandantas tariffas tenor lur pais total:
+  - a) fin 2000 kg: fr. 450.50
+  - b) dapli fin 16 000 kg per mintga ulteriurs 100 kg cumenzads: fr. 15.10
+  - c) supplementarmain a partir da 16 001 kg per mintga ulteriurs 100 kg cumenzads: fr. 11.30
+  - d) camiuns a sella e tractors vegnan suttamess a la taglia cun la mesadad da questas tariffas
+- 3. \* camiuns e camiuns cun remortga a sella vegnan suttamess a la taglia tenor las suandantas tariffas tenor lur pais total:
+  - a) fin 3500 kg: fr. 595.80
+  - b) da 3501 kg fin 6500 kg supplementarmain per mintga ulteriurs 100 kg cumenzads: fr. 12.00
+  - c) da 6501 kg fin 16 000 kg supplementarmain per mintga ulteriurs 100 kg cumenzads: fr. 9.30
+  - d) a partir da 16 001 kg supplementarmain per mintga ulteriurs 100 kg cumenzads: fr. 8.50
+- 4. \* vehichels, als quals ins na po – pervia da lur tecnologia da tracziun – betg attribuir ina cilindrada, sco electro, ibrid, cellas da carburant e.u.v., vegnan suttamess a la taglia tenor lur pais total e tenor las tariffas en la cifra 2
+  - a) \*…
+  - b) \*…
+  - c) \*…
+  - d) \*…
+- 5. \* chars annexs, chars annexs exepziunals e remortgas da camiuns a sella vegnan suttamess a la taglia tenor las suandantas tariffas tenor lur pais total:
+  - a) fin 500 kg: fr. 87.20
+  - b) da 501 kg fin 3500 kg supplementarmain per mintga ulteriurs 500 kg cumenzads: fr. 34.60
+  - c) chars annexs e chars annexs excepziunals da 3501 kg fin 6500 kg supplementarmain per mintga ulteriurs 500 kg cumenzads: fr. 28.00
+  - d) da 6501 kg fin 18 000 kg supplementarmain per mintga ulteriurs 500 kg cumenzads: fr. 18.50
+  - e) a partir da 18 001 kg supplementarmain per mintga ulteriurs 1 000 kg cumenzads: fr. 18.00
+  - f) remortgas da camiuns a sella da 3 501 kg fin 22 000 kg supplementarmain per mintga ulteriurs 500 kg cumenzads: fr. 34.60
+  - g) a partir da 22 001 kg supplementarmain per mintga ulteriurs 1000 kg cumenzads: fr. 17.30
+- 6. \* motos e motos pitschens per mintga 196.35 ccm cumenzads: fr. 56.70
+- 7. chars annexs per motos e per motos pitschens: fr. 21.50
+- 8. numers da vendidras e da vendiders
+  - a) per vehichels a motor: fr. 796.50
+  - b) per motos, per velos a trais rodas, per chars annexs, per vehichels agriculs a motor, per maschinas da lavur e per chars annexs da lavur: fr. 198.80
+- 9. numers collectivs cun restricziun
+  - a) per vehichels a motor: fr. 397.50
+  - b) per chars annexs: fr. 198.80
+- 10. maschinas da lavur, chars da lavur
+  - a) fin 3500 kg pais total: fr. 104.40
+  - b) passa 3500 kg pais total: fr. 198.80
+- 11. chars annexs da lavur
+  - a) fin 500 kg pais total: fr. 42.90
+  - b) passa 500 kg pais total: fr. 85.80
+- 12. chars artisanals a motor, vehichels a motor d'in ischigl sco er vehichels cumbinads cun ina sveltezza maximala da fin 30 km/h: 50 % da la taglia da traffic per autos da persunas
+- 13. \* vehichels agriculs a motor
+  - a) fin 489 ccm: fr. 37.20
+  - b) da 490 fin 882 ccm: fr. 60.10
+  - c) da 883 fin 1863 ccm: fr. 104.40
+  - d) da 1864 fin 2 845 ccm: fr. 125.80
+  - e) da 2846 fin 3 827 ccm: fr. 147.30
+  - f) da 3828 ccm e dapli: fr. 168.70
+- 14. chars annexs agriculs: liber
+- 15. attest d'in di
+  - a) per vehichels a motor levs e grevs, tractors artisanals e maschinas da lavur per l'emprim di: fr. 15.70
+  - b) per vehichels agriculs a motor, motos e chars annexs per l'emprim di: fr. 7.90
+  - c) per tut las categorias per mintga ulteriur di: fr. 7.90
+  - d) per emetter attests d'in di ston ins deponer ina contribuziun da fr. 50.00 fin fr. 500.00 sco garanzia per eventuals pajaments supplementars.
+
+###### Art. 2 Aboliziun dal dretg vertent
+
+<sup>1</sup> Il conclus davart la taglia da traffic per vehichels a motor e chars annexs en il chantun Grischun dals 29 da settember 1993[^5] vegn abolì.
+
+###### Art. 3 Entrada en vigur
+
+<sup>1</sup> Questa revisiun entra en vigur ensemen cun la revisiun parziala da la lescha davart la finanziaziun da las vias[^6].
+
+Tabella da las modificaziuns - tenor conclus
+
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 02-10-1995 | 01-07-1997 | relasch | emprima versiun | - |
+| 09-10-2001 | 01-01-2002 | Art. 1 al. 1, 3. | midada | - |
+| 09-10-2001 | 01-01-2002 | Art. 1 al. 1, 5. | midada | - |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 1. | midada | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 4. | midada | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 4., a) | aboliziun | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 4., b) | aboliziun | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 4., c) | aboliziun | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 4., d) | aboliziun | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 6. | midada | 2008, 4486 |
+| 11-06-2008 | 01-01-2009 | Art. 1 al. 1, 13. | midada | 2008, 4486 |
+
+Tabella da las modificaziuns - tenor element
+
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 02-10-1995 | 01-07-1997 | emprima versiun | - |
+| Art. 1 al. 1, 1. | 11-06-2008 | 01-01-2009 | midada | 2008, 4486 |
+| Art. 1 al. 1, 3. | 09-10-2001 | 01-01-2002 | midada | - |
+| Art. 1 al. 1, 4. | 11-06-2008 | 01-01-2009 | midada | 2008, 4486 |
+| Art. 1 al. 1, 4., a) | 11-06-2008 | 01-01-2009 | aboliziun | 2008, 4486 |
+| Art. 1 al. 1, 4., b) | 11-06-2008 | 01-01-2009 | aboliziun | 2008, 4486 |
+| Art. 1 al. 1, 4., c) | 11-06-2008 | 01-01-2009 | aboliziun | 2008, 4486 |
+| Art. 1 al. 1, 4., d) | 11-06-2008 | 01-01-2009 | aboliziun | 2008, 4486 |
+| Art. 1 al. 1, 5. | 09-10-2001 | 01-01-2002 | midada | - |
+| Art. 1 al. 1, 6. | 11-06-2008 | 01-01-2009 | midada | 2008, 4486 |
+| Art. 1 al. 1, 13. | 11-06-2008 | 01-01-2009 | midada | 2008, 4486 |
+
+[^1]: en la nova CC art. 32 al. 1; DG 110.100
+[^2]: ussa art. 57 al. 2 da la lescha davart las vias; DG 807.100
+[^3]: DG 870.100
+[^4]: M dals 14 da favrer 1995, 15 e M dals 15 d'avust 1995, 255; PCG 1995/96, 148 e PCG 1995/96, 259
+[^5]: DG 870.120
+[^6]: il 1. da fanadur 1997

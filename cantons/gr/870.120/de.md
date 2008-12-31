@@ -3,337 +3,123 @@ jurisdiction: "GR"
 number: "870.120"
 title: "Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2001-10-09"
-source: "https://www.lexfind.ch/tolv/40913/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/263422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7860"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-870.120 Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger
-Gestützt auf Art. 15 Abs. 3 Kantonsverfassung 1 und Art. 14 Strassenfinanzierungsgesetz 2 und Art. 16 Abs. 1
-GAVzSVG 3
-vom Grossen Rat erlassen am 2. Oktober 1995 4
-I.
-Art.
-
-1
-
-Steuersätze
-
-1 Für Motorfahrzeuge und Anhänger gelten im Kanton Graubünden folgende Verkehrssteuern:
-
-1.
-
-2.
-
-Personenwagen
-bis 3,49 PS
-
-Fr. 311.70
-
-von 3,5 bis 5,49 PS
-
-Fr. 331.80
-
-von 5,5 PS an für jede weitere PS
-
-Fr. 47.70
-
-Wohnmotorwagen über 3500 kg,
-Lieferwagen, Kleinbusse,
-Gesellschaftswagen,
-Gelenkmotorwagen und
-Trolleybusse werden gemäss
-folgenden Ansätzen nach ihrem
-Gesamtgewicht besteuert:
-bis 2000 kg
-
-Fr. 450.50
-
-darüber bis 16 000 kg für jede
-weiteren angebrochenen 100 kg
-
-Fr. 15.10
-
-zusätzlich ab 16 001 kg für jede
-weiteren angebrochenen 100 kg
-
-Fr. 11.30
-
-Sattelschlepper und Traktoren
-werden mit der Hälfte dieser Ansätze
-besteuert.
-3.
-
-5 Lastwagen und
-
-Sattelmotorfahrzeuge werden
-gemäss folgenden Ansätzen nach
-ihrem Gesamtgewicht besteuert:
-
-4.
-
-bis 3500 kg
-
-Fr. 595.80
-
-von 3501 kg bis 6500 kg zusätzlich
-für jede weiteren angebrochenen
-100 kg
-
-Fr. 12.00
-
-von 6501 kg bis 16000 kg zusätzlich
-für jede weiteren angebrochenen
-100 kg
-
-Fr. 9.30
-
-ab 16001 kg zusätzlich für jede
-weiteren angebrochenen 100 kg
-
-Fr. 8.50
-
-Fahrzeuge mit elektrischem oder
-Hybridantrieb werden, entsprechend
-ihrem Gesamtgewicht, nach den
-Ansätzen in Ziff. 2 wie folgt
-besteuert:
-a)
-
-Lastwagen, Gesellschaftswagen,
-Sattelmotorfahrzeuge und schwere
-Wohnmotorwagen
-
-20 %
-
-b)
-
-5.
-
-Personenwagen, Lieferwagen, Kleinbusse,
-leichte Wohnmotorwagen, Sattelschlepper
-und Traktoren
-
-20 %
-
-c)
-
-Motorräder und Kleinmotorräder
-
-10 %
-
-d)
-
-alle übrigen Fahrzeugarten
-
-20 %
-
-6 Anhänger, Ausnahmeanhänger und
-
-Sattelanhänger werden gemäss
-folgenden Ansätzen nach ihrem
-Gesamtgewicht besteuert:
-bis 500 kg
-
-Fr. 87.20
-
-von 501 kg bis 3500 kg zusätzlich für
-jede weiteren angebrochenen 500 kg Fr. 34.60
-Anhänger und Ausnahmeanhänger
-von 3501 kg bis 6500 kg zusätzlich
-für jede weiteren angebrochenen
-500 kg
-
-Fr. 28.00
-
-von 6501 kg bis 18000 kg zusätzlich
-für jede weiteren angebrochenen
-500 kg
-
-Fr. 18.50
-
-ab 18001 kg zusätzlich für jede
-weiteren angebrochenen 1000 kg
-
-Fr. 18.00
-
-Sattelanhänger von 3501 kg bis
-22000 kg zusätzlich für jede weiteren
-angebrochenen 500 kg
-Fr. 34.60
-
-6.
-7.
-8.
-
-ab 22 001 kg zusätzlich für jede
-weiteren angebrochenen 1000 kg
-
-Fr. 17.30
-
-Motorräder und Kleinmotorräder je
-angebrochene PS
-
-Fr. 56.70
-
-Anhänger für Motorräder und
-Kleinmotorräder
-
-Fr. 21.50
-
-Händlerschilder für Motorwagen
-
-Fr. 796.50
-
-für Motorräder, Dreiräder, Anhänger,
-landwirtschaftliche Motorfahrzeuge,
-Arbeitsmaschinen und
-Arbeitsanhänger
-Fr. 198.80
-9.
-
-10.
-
-11.
-
-12.
-
-Kollektivschilder mit Einschränkung
-für Motorwagen
-
-Fr. 397.50
-
-für Anhänger
-
-Fr. 198.80
-
-Arbeitsmaschinen, Arbeitskarren
-bis 3500 kg Gesamtgewicht
-
-Fr. 104.40
-
-über 3500 kg Gesamtgewicht
-
-Fr. 198.80
-
-Arbeitsanhänger
-bis 500 kg Gesamtgewicht
-
-Fr. 42.90
-
-über 500 kg Gesamtgewicht
-
-Fr. 85.80
-
-Gewerbliche Motorkarren,
-Motoreinachser sowie
-
-50% der Verkehrssteuer für
-Personenwagen
-
-Kombinationsfahrzeuge mit einer
-Höchstgeschwindigkeit bis 30 km/h
-13.
-
-Landwirtschaftliche Motorfahrzeuge
-
-14.
-
-bis 2,49 PS
-
-Fr. 37.20
-
-2,5 bis 4,49 PS
-
-Fr. 60.10
-
-4,5 PS bis 9,49 PS
-
-Fr. 104.40
-
-9,5 PS bis 14,49 PS
-
-Fr. 125.80
-
-14,5 PS bis 19,49 PS
-
-Fr. 147.30
-
-19,5 PS und mehr PS
-
-Fr. 168.70
-
-Landwirtschaftliche Anhänger
-
-frei
-15.
-
-Tagesausweis leichte und schwere
-Motorwagen, gewerbliche Traktoren
-und Arbeitsmaschinen für den ersten
-Tag
-Fr. 15.70
-landwirtschaftliche Motorfahrzeuge,
-Motorräder und Anhänger für den
-ersten Tag
-
-Fr. 7.90
-
-sämtliche Kategorien für jeden
-weiteren Tag
-
-Fr. 7.90
-
-Bei Ausstellung von Tagesausweisen
-ist ein Betrag von
-Fr. 50.00 bis Fr. 500.00
-als Sicherheit für eventuelle
-Nachzahlungen zu hinterlegen
-Art.
-
-2
-
-Aufhebung bisherigen Rechts
-
-Der Beschluss über die Verkehrssteuern für Motorfahrzeuge und Anhänger im Kanton Graubünden vom 29. September
-1993 7 wird aufgehoben.
-Art.
-
-3
-
-Inkrafttreten
-
-Diese Revision tritt zusammen mit der Teilrevision des Gesetzes über die Strassenfinanzierung in Kraft 8 .
-Endnoten
-1
-
-In der neuen KV Art. 32 Abs. 1; BR 110.100
-
-2
-
-Nunmehr Art. 57 Abs. 2 Strassengesetz; BR 807.100
-
-3
-
-BR 870.100
-
-4
-
-B vom 14. Februar 1995, 15 und B vom 15. August 1995, 255; GRP 1995/96, 148 und GRP 1995/96, 259
-
-5
-
-Fassung gemäss GRB vom 9. Oktober 2001; B vom 22. Mai 2001, 37; GRP 2001/2002, 235
-
-6
-
-Fassung gemäss GRB vom 9. Oktober 2001; B vom 22. Mai 2001, 37; GRP 2001/2002, 235
-
-7
-
-BR 870.120
-
-8
-
-Am 1. Juli 1997
+Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger
+
+Vom 2. Oktober 1995 (Stand 1. Januar 2009)
+
+Gestützt auf Art. 15 Abs. 3 Kantonsverfassung[^1] und Art. 14 Strassenfinanzierungsgesetz[^2] und Art. 16 Abs. 1 GAVzSVG[^3])
+
+vom Grossen Rat erlassen am 2. Oktober 1995[^4]
+
+###### Art. 1 Steuersätze
+
+<sup>1</sup> Für Motorfahrzeuge und Anhänger gelten im Kanton Graubünden folgende Verkehrssteuern:
+
+- 1. \* Personenwagen
+  - a) bis 685 ccm: Fr. 311.70
+  - b) von 686 bis 1078 ccm: Fr. 331.80
+  - c) von 1079 ccm an für jede weiteren 196.35 ccm: Fr. 47.70
+- 2. Wohnmotorwagen über 3500 kg, Lieferwagen, Kleinbusse, Gesellschaftswagen, Gelenkmotorwagen und Trolleybusse werden gemäss folgenden Ansätzen nach ihrem Gesamtgewicht besteuert:
+  - a) bis 2000 kg: Fr. 450.50
+  - b) darüber bis 16 000 kg für jede weiteren angebrochenen 100 kg: Fr. 15.10
+  - c) zusätzlich ab 16 001 kg für jede weiteren angebrochenen 100 kg: Fr. 11.30
+  - d) Sattelschlepper und Traktoren werden mit der Hälfte dieser Ansätze besteuert.
+- 3. \* Lastwagen und Sattelmotorfahrzeuge werden gemäss folgenden Ansätzen nach ihrem Gesamtgewicht besteuert:
+  - a) bis 3500 kg: Fr. 595.80
+  - b) von 3501 kg bis 6500 kg zusätzlich für jede weiteren angebrochenen 100 kg: Fr. 12.00
+  - c) von 6501 kg bis 16 000 kg zusätzlich für jede weiteren angebrochenen 100 kg: Fr. 9.30
+  - d) ab 16 001 kg zusätzlich für jede weiteren angebrochenen 100 kg: Fr. 8.50
+- 4. \* Fahrzeuge, denen infolge ihrer Antriebstechnologie kein Hubraum zugewiesen werden kann, wie Elektro, Hybrid, Brennstoffzelle usw., werden entsprechend ihrem Gesamtgewicht nach den Ansätzen in Ziffer 2 besteuert.
+  - a) \*…
+  - b) \*…
+  - c) \*…
+  - d) \*…
+- 5. \* Anhänger, Ausnahmeanhänger und Sattelanhänger werden gemäss folgenden Ansätzen nach ihrem Gesamtgewicht besteuert:
+  - a) bis 500 kg: Fr. 87.20
+  - b) von 501 kg bis 3500 kg zusätzlich für jede weiteren angebrochenen 500 kg: Fr. 34.60
+  - c) Anhänger und Ausnahmeanhänger von 3501 kg bis 6500 kg zusätzlich für jede weiteren angebrochenen 500 kg: Fr. 28.00
+  - d) von 6501 kg bis 18 000 kg zusätzlich für jede weiteren angebrochenen 500 kg: Fr. 18.50
+  - e) ab 18 001 kg zusätzlich für jede weiteren angebrochenen 1000 kg: Fr. 18.00
+  - f) Sattelanhänger von 3501 kg bis 22 000 kg zusätzlich für jede weiteren angebrochenen 500 kg: Fr. 34.60
+  - g) ab 22 001 kg zusätzlich für jede weiteren angebrochenen 1000 kg: Fr. 17.30
+- 6. \* Motorräder und Kleinmotorräder je angebrochene 196.35 ccm: Fr. 56.70
+- 7. Anhänger für Motorräder und Kleinmotorräder: Fr. 21.50
+- 8. Händlerschilder
+  - a) für Motorwagen: Fr. 796.50
+  - b) für Motorräder, Dreiräder, Anhänger, landwirtschaftliche Motorfahrzeuge, Arbeitsmaschinen und Arbeitsanhänger: Fr. 198.80
+- 9. Kollektivschilder mit Einschränkung
+  - a) für Motorwagen: Fr. 397.50
+  - b) für Anhänger: Fr. 198.80
+- 10. Arbeitsmaschinen, Arbeitskarren
+  - a) bis 3500 kg Gesamtgewicht: Fr. 104.40
+  - b) über 3500 kg Gesamtgewicht: Fr. 198.80
+- 11. Arbeitsanhänger
+  - a) bis 500 kg Gesamtgewicht: Fr. 42.90
+  - b) über 500 kg Gesamtgewicht: Fr. 85.80
+- 12. Gewerbliche Motorkarren, Motoreinachser sowie Kombinationsfahrzeuge mit einer Höchstgeschwindigkeit bis 30 km/h: 50% der Verkehrssteuer für Personenwagen
+- 13. \* Landwirtschaftliche Motorfahrzeuge
+  - a) bis 489 ccm: Fr. 37.20
+  - b) von 490 bis 882 ccm: Fr. 60.10
+  - c) von 883 bis 1863 ccm: Fr. 104.40
+  - d) von 1864 bis 2845 ccm: Fr. 125.80
+  - e) von 2846 bis 3827 ccm: Fr. 147.30
+  - f) von 3828 und mehr ccm: Fr. 168.70
+- 14. Landwirtschaftliche Anhänger: frei
+- 15. Tagesausweis
+  - a) leichte und schwere Motorwagen, gewerbliche Traktoren und Arbeitsmaschinen für den ersten Tag: Fr. 15.70
+  - b) landwirtschaftliche Motorfahrzeuge, Motorräder und Anhänger für den ersten Tag: Fr. 7.90
+  - c) sämtliche Kategorien für jeden weiteren Tag: Fr. 7.90
+  - d) Bei Ausstellung von Tagesausweisen ist ein Betrag von Fr. 50.00 bis Fr. 500.00 als Sicherheit für eventuelle Nachzahlungen zu hinterlegen.
+
+###### Art. 2 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss über die Verkehrssteuern für Motorfahrzeuge und Anhänger im Kanton Graubünden vom 29. September 1993[^5] wird aufgehoben.
+
+###### Art. 3 Inkrafttreten
+
+<sup>1</sup> Diese Revision tritt zusammen mit der Teilrevision des Gesetzes über die Strassenfinanzierung in Kraft[^6].
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 02.10.1995 | 01.07.1997 | Erlass | Erstfassung | - |
+| 09.10.2001 | 01.01.2002 | Art. 1 Abs. 1, 3. | geändert | - |
+| 09.10.2001 | 01.01.2002 | Art. 1 Abs. 1, 5. | geändert | - |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 1. | geändert | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 4. | geändert | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 4., a) | aufgehoben | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 4., b) | aufgehoben | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 4., c) | aufgehoben | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 4., d) | aufgehoben | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 6. | geändert | 2008, 4486 |
+| 11.06.2008 | 01.01.2009 | Art. 1 Abs. 1, 13. | geändert | 2008, 4486 |
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.10.1995 | 01.07.1997 | Erstfassung | - |
+| Art. 1 Abs. 1, 1. | 11.06.2008 | 01.01.2009 | geändert | 2008, 4486 |
+| Art. 1 Abs. 1, 3. | 09.10.2001 | 01.01.2002 | geändert | - |
+| Art. 1 Abs. 1, 4. | 11.06.2008 | 01.01.2009 | geändert | 2008, 4486 |
+| Art. 1 Abs. 1, 4., a) | 11.06.2008 | 01.01.2009 | aufgehoben | 2008, 4486 |
+| Art. 1 Abs. 1, 4., b) | 11.06.2008 | 01.01.2009 | aufgehoben | 2008, 4486 |
+| Art. 1 Abs. 1, 4., c) | 11.06.2008 | 01.01.2009 | aufgehoben | 2008, 4486 |
+| Art. 1 Abs. 1, 4., d) | 11.06.2008 | 01.01.2009 | aufgehoben | 2008, 4486 |
+| Art. 1 Abs. 1, 5. | 09.10.2001 | 01.01.2002 | geändert | - |
+| Art. 1 Abs. 1, 6. | 11.06.2008 | 01.01.2009 | geändert | 2008, 4486 |
+| Art. 1 Abs. 1, 13. | 11.06.2008 | 01.01.2009 | geändert | 2008, 4486 |
+
+[^1]: In der neuen KV Art. 32 Abs. 1; BR 110.100
+[^2]: Nunmehr Art. 57 Abs. 2 Strassengesetz; BR 807.100
+[^3]: BR 870.100
+[^4]: B vom 14. Februar 1995, 15 und B vom 15. August 1995, 255; GRP 1995/96, 148 und GRP 1995/96, 259
+[^5]: BR 870.120
+[^6]: Am 1. Juli 1997
