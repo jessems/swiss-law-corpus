@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.1"
 title: "Loi sur les transports publics"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58973/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11166"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les transports publics (LTP)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -404,8 +404,11 @@ informations inexactes ou par la dissimulation de faits.
 
 Le Conseil d'Etat décide du montant à restituer.
 
-Art. 27a8) Les vitres latérales des véhicules des entreprises de transport
-neuchâteloises subventionnées doivent rester libre d'inscriptions publicitaires.
+Publicité
+
+Art. 27a8) Les vitres latérales des véhicules des entreprises de transports
+neuchâteloises subventionnées doivent rester libres d'inscriptions publicitaires
+sur 70% de leur surface au moins.
 
 CHAPITRE 5
 Répartition financière
@@ -426,24 +429,25 @@ Art. 2910) 1L’Etat prend en charge 46% de la part cantonale de la subvention
 (indemnité) concernant le trafic régional; le solde est supporté à raison de 50%
 par l’Etat et de 50% par les communes selon la répartition prévue à l’article
 suivant.
+
+8)
+
+Introduit par L du 22 novembre 2000 (FO 2000 N° 92) et modifié par L du 2 décembre 2008
+(FO 2008 N° 56)
+9)
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+10)
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du
+6 novembre 2007 (FO 2007 N° 86)
+
+6
+
+765.1
 2
 
 La part cantonale de la subvention (indemnité) concernant le trafic local est
 supportée à raison de 50% par l’Etat et de 50% par les communes selon la
 répartition prévue à l’article suivant.
-
-8)
-
-Introduit par L du 22 novembre 2000 (FO 2000 N° 92)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-10)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du
-6 novembre 2007 (FO 2007 N° 86)
-9)
-
-6
-
-765.1
 Clé de répartition
 
 Art. 3011)
@@ -508,13 +512,6 @@ coûts
 Art. 3615) 1L'Etat et les communes subventionnent, sous forme d'indemnité,
 les entreprises pour les coûts non couverts découlant de l'application de la
 convention.
-2
-
-Le montant de la subvention est pris en charge à 50% par l'Etat et à 50% par
-les communes.
-3
-
-La part de l'Etat est inscrite au budget annuel de fonctionnement.
 
 11)
 
@@ -525,17 +522,26 @@ Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 14)
 Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 15)
-Teneur selon L du 26 mars 2001 (FO 2001 N° 26) et L du 31 août 2004 (FO 2004 N° 70)
-avec effet au 1er janvier 2005
+Teneur selon L du 26 mars 2001 (FO 2001 N° 26), du 31 août 2004 (FO 2004 N° 70) avec
+effet au 1er janvier 2005 et L du 2 décembre 2008 (FO 2008 N° 56)
 12)
 
 7
 
 765.1
+2
+
+Le montant de la subvention est pris en charge à 50% par l'Etat et à 50% par
+les communes.
+3
+
+La part de l'Etat est inscrite au budget annuel de fonctionnement.
+
 4
 
-Le montant de l'indemnité correspond au minimum à 2.820.000 francs,
-conformément à la convention.
+L'indemnisation des entreprises pour les coûts non couverts découlant de
+l'application de la convention est fixée dans le cadre de la commande des
+prestations.
 
 Section 4: Nouvelle ligne
 Indemnité
@@ -590,18 +596,6 @@ Art. 4218) Les subventions, sous forme d'aides financières, de l'Etat, selon le
 articles 40 et 41, présupposent que les communes concernées y participent à
 raison de 50%.
 
-CHAPITRE 6
-Droit d'expropriation et voies de recours
-Droit
-d'expropriation:
-champ
-d'application
-
-Art. 43 1Sont reconnus d'utilité publique les constructions, ouvrages ou
-installations nécessaires à la réalisation et à l'exploitation des entreprises, ainsi
-qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de parc
-près des gares réservées aux usagers des transports publics.
-
 16)
 
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
@@ -613,6 +607,17 @@ Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 8
 
 765.1
+CHAPITRE 6
+Droit d'expropriation et voies de recours
+Droit
+d'expropriation:
+champ
+d'application
+
+Art. 43 1Sont reconnus d'utilité publique les constructions, ouvrages ou
+installations nécessaires à la réalisation et à l'exploitation des entreprises, ainsi
+qu'à l'accès des voyageurs aux gares ou à l'aménagement de places de parc
+près des gares réservées aux usagers des transports publics.
 2
 
 Les terrains ou droits qui doivent être acquis à cette fin peuvent l'être par voie
@@ -668,6 +673,16 @@ dispositions de la présente loi.
 En outre, elles s'acquitteront du troisième tiers de leur participation aux coûts
 non couverts planifiés des entreprises pour 1996, conformément aux
 dispositions de la présente loi.
+
+19)
+20)
+
+RSN 152.130
+RLN VI 426
+
+9
+
+765.1
 Abrogation
 
 Art. 49 1La loi concernant la participation financière de l'Etat et des
@@ -677,19 +692,6 @@ février 199221), est abrogée dès le 1er janvier 1997.
 
 Le décret concernant l'introduction d'une communauté tarifaire dans le
 canton, du 27 juin 199022), est abrogé.
-19)
-
-RSN 152.130
-RLN VI 426
-21)
-RLN XVI 426
-22)
-RLN XV 226
-20)
-
-9
-
-765.1
 Promulgation
 
 Art. 50
@@ -709,16 +711,19 @@ Elle entre en vigueur le 1er janvier 1997.
 Loi promulguée par le Conseil d'Etat, le 27 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
+21)
+22)
+
 10
+
+RLN XVI 426
+RLN XV 226
 
 765.1
 TABLE DES MATIERES
 
 Loi sur les transports publics (LTP)
 CHAPITRE PREMIER
-
-Article
-
 Dispositions générales
 But ...................................................................................................
 Champ d'application ........................................................................
@@ -730,6 +735,7 @@ Plan directeur .................................................................
 Réseau cantonal .............................................................................
 Coordination ....................................................................................
 
+Article
 1
 2
 3
@@ -745,7 +751,7 @@ Autorités compétentes
 Grand Conseil ..................................................................................
 Conseil d'Etat ..................................................................................
 Département ....................................................................................
-Conseil des transports publics: .......................................................
+Conseil des transports publics
 1. Nomination ..................................................................................
 2. Composition et organisation .......................................................
 3. Tâches ........................................................................................
@@ -753,22 +759,14 @@ Conférences régionales des transports
 1. Principe .......................................................................................
 2. Rôle ............................................................................................
 
-10
-11
-12
-13
-13
-14
-15
 15a
 15b
 
 CHAPITRE 3
 Offres et commande des prestations
 Trafic régional ..................................................................................
-Conférences régionales des transports
-1. Trafic local ..................................................................................
-2. Prestations supplémentaires ......................................................
+Trafic local .......................................................................................
+Prestations supplémentaires ...........................................................
 Procédure cantonale .......................................................................
 
 16
@@ -778,78 +776,78 @@ Procédure cantonale ...........................................................
 
 CHAPITRE 4
 Indemnités et contributions d'investissement
-Indemnités: ......................................................................................
+Indemnités:
 1. Trafic régional .............................................................................
 2. Trafic local ..................................................................................
 3. Crédits ........................................................................................
 4. Trafic d'excursion ........................................................................
-Contributions d'investissement: .......................................................
+Contributions d'investissement:
 1. Principe .......................................................................................
 2. Formes ........................................................................................
 3. Dispositions applicables .............................................................
 4. Crédits ........................................................................................
 5. Conditions et charges .................................................................
 6. Sanctions: restitution de contributions ........................................
+Publicité ...........................................................................................
 
-18
+10
+11
+12
+13
+14
+15
+
 18
 19
 20
 21
-22
 22
 23
 24
 25
 26
 27
-
-CHAPITRE 5
+27a
 
 11
 
 765.1
+CHAPITRE 5
 Répartition financière
 Section 1: Trafic régional et local
 Répartition entre la Confédération et le canton ...............................
 Répartition entre l'Etat et les communes .........................................
 Clé de répartition .............................................................................
 Avances ...........................................................................................
-
-28
-29
-30
-31
-
 Section 2: titre abrogé
 Abrogé .............................................................................................
 Abrogé .............................................................................................
-
-32
-33
-
 Section 3: Communauté tarifaire
 But ...................................................................................................
 Constitution .....................................................................................
 Répartition des coûts .......................................................................
-
-34
-35
-36
-
 Section 4: Nouvelle ligne
 Indemnité .........................................................................................
 Répartition .......................................................................................
-
-37
-38
-
 Section 5: Autres mesures d'encouragement
 Liaisons internationales ...................................................................
 Trafic d'excursion ............................................................................
 Projets de tiers, information au public .............................................
 Participation des communes ...........................................................
 
+12
+
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
 39
 40
 41
@@ -857,11 +855,10 @@ Participation des communes .....................................................
 
 CHAPITRE 6
 Droit d'expropriation et voies de recours
-Droit d'expropriation: .......................................................................
-champ d'application .........................................................................
+Droit d'expropriation
+Champ d'application ........................................................................
 Recours ...........................................................................................
 
-43
 43
 44
 
@@ -873,8 +870,6 @@ Exercice 1998 ..................................................................
 Exercice 1999 ..................................................................................
 Abrogation .......................................................................................
 Promulgation ...................................................................................
-
-12
 
 45
 46
