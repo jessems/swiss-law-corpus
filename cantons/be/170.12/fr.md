@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/122764/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -112,9 +112,10 @@ service compétent de la Direction de la justice, des affaires communales et des
 
 ecclésiastiques accorde l'aide financière à la commune issue de la fusion dans les limites des ressources
 libérées par le Conseil-exécutif et le Grand Conseil.
-4 La décision au sens de l'alinéa 3 est susceptible de recours administratif devant la Direction de la
+4 La décision au sens de l'alinéa 3 est susceptible de recours [Teneur du 29. 10. 2008] devant la Direction
 
-justice, des affaires communales et des affaires ecclésiastiques qui statue en dernier ressort.
+de la justice, des affaires communales et des affaires ecclésiastiques qui statue en dernière instance
+cantonale [Teneur du 10. 4. 2008] .
 Art. 10
 Disposition transitoire
 Une aide financière au sens de la présente loi peut être accordée rétroactivement aux communes qui ont
@@ -123,16 +124,23 @@ Art. 11
 Modification d'un acte législatif
 La loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC) [RSB
 631.1] est modifiée comme suit:
+
 Art. 12
 Entrée en vigueur, durée de validité
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 2 La présente loi est valable pendant douze ans, au terme desquels elle sera automatiquement abrogée.
 
 Berne, le 25 novembre 2004
+
 Au nom du Grand Conseil,
 le président: Dätwyler
 le chancelier: Nuspliger
-
 Appendice
 25.11.2004 L
 ROB 05–28; en vigueur dès le 1. 6. 2005
+Modifications
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009

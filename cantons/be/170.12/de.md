@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/122764/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -114,9 +114,10 @@ Gemeinde- und Kirchendirektion gemeinsam ein Gesuch um Finanzhilfe.
 3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion bewilligt die Finanzhilfe an die neu
 
 entstandene Gemeinde im Rahmen der vom Regierungsrat und vom Grossen Rat bereitgestellten Mittel.
-4 Die Verfügung nach Absatz 3 kann mit Verwaltungsbeschwerde bei der Justiz-, Gemeinde- und
+4 Die Verfügung nach Absatz 3 kann mit Beschwerde [Fassung vom 29. 10. 2008] bei der Justiz-,
 
-Kirchendirektion angefochten werden. Deren Entscheid ist endgültig.
+Gemeinde- und Kirchendirektion angefochten werden. Deren Entscheid ist kantonal letztinstanzlich
+[Fassung vom 10. 4. 2008] .
 Art. 10
 Übergangsbestimmung
 An Gemeinden, die sich vor dem Inkrafttreten dieses Gesetzes, aber nach dem 1. Januar 2003
@@ -124,8 +125,8 @@ zusammengeschlossen haben, kann rückwirkend eine Finanzhilfe nach diesem Gesetz
 werden.
 Art. 11
 Änderung eines Erlasses
-Das Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) wird wie
-folgt geändert:
+Das Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) wird
+wie folgt geändert:
 Art. 12
 Inkrafttreten, Befristung
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -136,6 +137,13 @@ Bern, 25. November 2004
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
+RRB Nr. 1368 vom 27. April 2005:
+Inkraftsetzung auf den 1. Juni 2005
 Anhang
 25.11.2004 G
 BAG 05–28, in Kraft am 1. 6. 2005
+Änderungen
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
