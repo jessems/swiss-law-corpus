@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/15252/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/15254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Ausführungsbestimmungen erlassen.
 § 1 Abs. 3 beigefügt durch GRB vom 17. 1. 2007 (wirksam seit 4. 3. 2007; Ratschlag Nr. 06.1796.01).
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -129,7 +129,7 @@ Woche gekündigt werden. Danach beträgt die Kündigungsfrist 30 Tage
 jeweils auf das Ende eines Monats.
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -145,8 +145,9 @@ und wirtschaftlich auszuführen und dabei die Interessen des Arbeitgebers zu wah
 Sofern erforderlich haben die Mitarbeiterinnen und Mitarbeiter
 neue Aufgaben bzw. ein der Ausbildung und den Fähigkeiten entsprechendes anderes Aufgabengebiet am selben oder an einem anderen Arbeitsort zu übernehmen.
 Ferien und Urlaub
-§ 13. Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw.
-60. Altersjahr vollendet wird, beträgt der Anspruch fünf bzw. sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen.
+§ 13. Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw. 60. Altersjahr vollendet wird, beträgt der Anspruch mindestens fünf bzw.
+sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen
+weitergehende Ferienansprüche festsetzen.1a)
 2
 In Ausnahmefällen können zusätzliche Ferien bewilligt werden. Ausserdem kann in besonderen Fällen bezahlter oder unbezahlter Urlaub
 gewährt werden. Der Regierungsrat regelt die Voraussetzungen und
@@ -164,9 +165,15 @@ mit ihrer Tätigkeit ein Verfahren angehoben wird, können den Arbeitgeber um Re
 Der Regierungsrat entscheidet über die Art und den Umfang des
 Rechtsschutzes.
 3
-Im übrigen gelten die Bestimmungen des Haftungsgesetzes.
+Im Übrigen gelten die Bestimmungen des Haftungsgesetzes.
+
+1a)
 
 4
+
+§ 13 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 1. 2009;
+publiziert am 17. 1. 2009; Ratschlag Nr. 08.0948.01, Kommissionsbericht
+Nr. 08.0948.02).
 
 Personalgesetz
 
@@ -208,7 +215,7 @@ Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses besteh
 Keine Geheimhaltungspflicht besteht in Fällen, in denen die Gesetzgebung die Aussage- oder Publikationspflicht vorsieht.
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -298,7 +305,7 @@ h) Ablauf der Amtsdauer oder vorzeitige Auflösung des Arbeitsverhältnisses wä
 Nr. 05.1314.02).
 
 7
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -374,7 +381,7 @@ Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung 
 Kommissionsbericht Nr. 05.1314.02).
 
 9
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -440,7 +447,7 @@ Im Einverständnis mit der gekündigten Person kann der Regierungsrat anstelle d
 zwei Jahresgehältern ausrichten.
 
 11
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
@@ -526,7 +533,7 @@ Regierungsrat
 am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
 
 13
-1. 1. 2008 78
+1. 1. 2009 81
 
 162.100
 
