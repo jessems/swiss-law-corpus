@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2008"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/4132/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2008
-vom 18. Dezember 2007
+für das Jahr 2009
+vom 3. Februar 2009
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -58,8 +58,6 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 741.011
 
@@ -135,29 +133,32 @@ A. Fahrzeuge
 - Motorschlitten
 - Pistenfahrzeuge
 B. Übergewicht
-- Gesamtzuggewicht bis 50 t
+- Gesamtzuggewicht
 je weitere 10 t
-- Achslastzuschlag über 12 t - 13 t
+- Achslastzuschlag
 je weitere t
 C. Übermass
 - Länge
+über 30 m
 - Überhang vorne
+über 30 m
 - Überhang hinten
-- Breite
-
-- Höhe
-
-bis 30 m
-über 30 m
-3-5m
-über 30 m
-5-8m
 über 8 m
-bis 3 m
+- Breite
 3 - 3.5 m
 über 3.5 m
-bis 4.8 m
+- Höhe
 über 4.8 m
+
+bis 50 t
+über 12 t - 13 t
+
+bis 30 m
+3-5m
+5-8m
+bis 3 m
+
+bis 4.8 m
 
 D. Diverse
 - Führen eines Mofa vor Erreichen des
@@ -168,11 +169,17 @@ D. Diverse
 - Andere
 
 II. Strassenverkehrsamt
-1. Lernfahrausweise
-1.1 Lernfahrausweis für alle Kategorien
-1.2 Ersatzlernfahrausweis
-1.3 Bewilligung für Prüfung in anderem Kanton
-1.4 Umschreibung Kantonswechsel
+1.
+1.1
+1.2
+1.3
+1.4
+
+Lernfahrausweise
+Lernfahrausweis für alle Kategorien
+Ersatzlernfahrausweis
+Bewilligung für Prüfung in anderem Kanton
+Umschreibung Kantonswechsel
 
 Fr.
 Fr.
@@ -184,18 +191,25 @@ Fr.
 20.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 3
+
+2.
+2.1
 
 741.011
 
-2. Führerausweise
-2.1 Führerausweise
+2.2
+2.3
+2.4
+
+Führerausweise
+Führerausweise
 2.1.1 Neuausstellung
 2.1.2 Ersatz / Umtausch
-2.2 Anmeldekarte zur Führerprüfung der Kat. D und D1
-2.3 Umschreibung des ausländischen Führerausweises
-2.4 Internationaler Führerausweis
+Anmeldekarte zur Führerprüfung der Kat. D und D1
+Umschreibung des ausländischen Führerausweises
+Internationaler Führerausweis
 
 Fr.
 Fr.
@@ -209,16 +223,27 @@ Fr.
 80.—
 40.—
 
-3. Fahrzeugausweise
-3.1 Fahrzeugausweis
-3.2 Duplikat
-3.3 Interimsbewilligung
-3.4 Verlängerung Interimsausweis
-3.5 Fahrzeugausweis Ersatz
-3.6 Verlängerung befristeter Ausweise
-3.7 Änderung von Daten
-3.8 Motorfahrrad - Fahrzeugausweis
-3.9 Eintrag Leasingfahrzeuge
+3.
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+3.8
+3.9
+
+Fahrzeugausweise
+Fahrzeugausweis
+Duplikat
+Interimsbewilligung
+Verlängerung Interimsausweis
+Fahrzeugausweis Ersatz
+Verlängerung befristeter Ausweise
+Änderung von Daten
+Motorfahrrad - Fahrzeugausweis
+Eintrag Leasingfahrzeuge
 
 Fr.
 Fr.
@@ -240,7 +265,8 @@ Fr.
 20.—
 40.—
 
-4. Kontrollschilder
+4.
+Kontrollschilder
 4.1 Kontrollschilder (Paar)
 4.2 Kontrollschild (Einzelschild)
 4.3 Ersatzschilder (Paar)
@@ -274,23 +300,29 @@ Fr.
 50.—
 50.—
 
-5. Verschiedene Gebühren
-5.1 Mahngebühr
-5.2 Schilderübertragungen
+5.
+5.1
+5.2
+
+Verschiedene Gebühren
+Mahngebühr
+Schilderübertragungen
 
 Fr.
 20.—
 Fr. 200.—
 
-6. Führerprüfungen
+6.
+
+Führerprüfungen
 Kategorien
-6.1 Kat. A
-6.2 Kat. B
-6.3 Kat. C
-6.4 Kat. D
-6.5 Kat. BE
-6.6 Kat CE
-6.7 Kat DE
+Kat. A
+Kat. B
+Kat. C
+Kat. D
+Kat. BE
+Kat CE
+Kat DE
 
 Fr.
 Fr.
@@ -299,6 +331,14 @@ Fr.
 Fr.
 Fr.
 Fr.
+
+6.1
+6.2
+6.3
+6.4
+6.5
+6.6
+6.7
 
 75.—
 100.—
@@ -307,8 +347,6 @@ Fr.
 100.—
 150.—
 150.—
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 741.011
 
@@ -350,40 +388,28 @@ Fr.
 Fr.
 20.—
 6.19 Ausbleibegebühr:
-Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
+Bei Nichterscheinen oder verspäteter Abmeldung ist die entsprechende
+Prüfungsgebühr als Ausbleibegebühr zu entrichten.
 7. Fahrzeugprüfungen
-7.1
-Personenwagen
+7.1 Personenwagen
 7.1.1. Abnahme
 7.1.2. periodische Kontrolle
-7.2
-Lieferwagen, Kleinbus
-7.3
-Lastwagen, Gesellschaftswagen, Sattelschlepper
-7.4
-Gewerbliche Traktoren, gewerbliche Motorkarren
-7.5
-Motorfahrräder
-7.6
-Kleinmotorräder
-7.7
-Motorräder
-7.8
-Landw. Traktoren
-7.9
-Landw. Motorkarren
-7.10
-Landw. Motoreinachser
-7.11
-Arbeitskarren
+7.2 Lieferwagen, Kleinbus
+7.3 Lastwagen, Gesellschaftswagen, Sattelschlepper
+7.4 Gewerbliche Traktoren, gewerbliche Motorkarren
+7.5 Motorfahrräder
+7.6 Kleinmotorräder
+7.7 Motorräder
+7.8 Landw. Traktoren
+7.9 Landw. Motorkarren
+7.10 Landw. Motoreinachser
+7.11 Arbeitskarren
 < 3.5 t
 > 3.5 t
-7.12
-Arbeitsmaschinen
+7.12 Arbeitsmaschinen
 < 3.5 t
 > 3.5 t
-7.13
-Anhänger
+7.13 Anhänger
 < 2.0 t
 < 3.5 t
 > 3.5 t
@@ -430,7 +456,7 @@ nach Zeitaufwand siehe Punkt. 7.18
 7.16 Zuschlag für Eiltermine
 100 %
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Januar 2009
 
 741.011
 
@@ -445,15 +471,23 @@ Stunde Fr. 100.— resp. Fr. 1.66 pro Minute.
 entsprechende Prüfungsgebühr als Ausbleibegebühr zu entrichten.
 7.20 Zuschlag für die Prüfung von ausserkantonalen Fahrzeugen
 Fr. 10. — bis Fr.100. —
-7.21 Ausserordentliche Teminzuteilung resp. -verschiebung
+7.21 Ausserordentliche Terminzuteilung respektive -verschiebung
 Fr. 10. —
-8. Spruchgebühren
-8.1 Anordnung von Administrativmassnahmen
-8.2 Schilderentzugsverfügung
-8.3 Verfügung polizeilicher Einzug der Kontrollschilder
-8.4 Rekursentscheid des Justiz-, Polizeiund Militärdepartementes oder
+8.
+8.1
+8.2
+8.3
+8.4
+
+Spruchgebühren
+Anordnung von Administrativmassnahmen
+Schilderentzugsverfügung
+Verfügung polizeilicher Einzug der Kontrollschilder
+Rekursentscheid des Justiz-, Polizeiund Militärdepartementes oder
 der Standeskommission
-9. Ausnahmebewilligungen
+
+9.
+Ausnahmebewilligungen
 Gemäss separatem Tarif
 
 10. Übrige Bewilligungen
@@ -481,28 +515,24 @@ Fr. 600.—
 Fr. 300.—
 Fr. 600.—
 Fr. 150.—
-Fr.
-80.—
+Fr. 80.—
 Fr. 5.— bis Fr. 100.—
 Fr. 20.— bis Fr. 60.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
 741.011
 
 6
 
 III. Inkrafttreten
-Dieser Beschluss tritt nach Annahme durch die Standeskommission auf 1. Januar
-2008 in Kraft.
+Dieser Beschluss tritt rückwirkend auf den 1. Januar 2009 in Kraft.
 
-Appenzell, 18. Dezember 2007
+Appenzell, 3. Februar 2009
 Namens Landammann und Standeskommission
 Der reg. Landammann:
 Der Ratschreiber:
-Bruno Koster
+Carlo Schmid-Sutter
 
 Franz Breitenmoser
