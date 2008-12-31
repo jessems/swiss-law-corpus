@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "780.31"
 title: "Chemiewehr- und Strahlenschutzverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65197/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12614"
 format: "pdf"
 ---
@@ -15,9 +15,22 @@ vom 10. Juni 19881
 
 Der Kantonsrat des Kantons Obwalden
 erlässt,
-in Ausführung von Artikel 10, 37 und 65 des Bundesgesetzes über den
+in Ausführung von Artikel 10 und 37 des Bundesgesetzes über den
 Umweltschutz (USG) vom 7. Oktober 19832,
-gestützt auf Artikel 31 Absatz 3 und Artikel 72 Absatz 2 der Kantonsverfassung vom 19. Mai 19683,
+gestützt
+auf
+Artikel 31
+Absatz 3
+Kantonsverfassung vom 19. Mai 19683, 4
+
+und
+
+Artikel 72
+
+Ziffer 2
+
+der
+
 als Verordnung:
 
 I. Grundsätze
@@ -31,7 +44,7 @@ a. die Sicherstellung der vorsorglichen Massnahmen sowie die Schaffung
 der Schadenwehrorganisation bei Störfällen mit chemischen Stoffen;
 b. die Sicherstellung der Sofortmassnahmen zum Schutz bei Störfällen mit
 radioaktiven Stoffen und ionisierenden Strahlen bis zum Einsatz der
-Schadenwehrorganisation gemäss der Strahlenschutzverordnung4.
+Schadenwehrorganisation gemäss der Strahlenschutzverordnung5.
 Art. 2
 
 Aufgabenteilung
@@ -54,19 +67,19 @@ Art. 3
 
 Risikobeurteilung
 
-...5
+...6
 
 2
 
 Das für den Umweltschutz zuständige Departement legt aufgrund der
 vorgelegten Risikobeurteilung im Einvernehmen mit den zuständigen
 kantonalen Fachstellen die Betriebe mit erheblichen Gefahrenpotentialen
-fest.6
+fest.7
 3
 
 Das für den Umweltschutz zuständige Departement kann Richtlinien zur
 allfälligen Koordination der Lagerung giftiger Stoffe unter den Betrieben
-erlassen.7
+erlassen.8
 
 Chemiewehr- und Strahlenschutzverordnung
 
@@ -84,7 +97,7 @@ auszuarbeiten.
 2
 Das für die Feuerwehr zuständige Departement bezeichnet im Einvernehmen mit den zuständigen kantonalen Fachstellen die Betriebe, welche
 eine besondere, betriebseigene Schadenwehr für Störfälle zu organisieren,
-auszubilden und auszurüsten haben.8
+auszubilden und auszurüsten haben.9
 3
 
 Die zuständigen kantonalen Fachstellen überprüfen die betrieblichen
@@ -109,7 +122,7 @@ vorsorglich gewarnt und, sofern notwendig, zum Verlassen des Gefahrengebietes au
 3. Organisation
 Art. 7
 
-Amt für Landwirtschaft und Umwelt 9
+Amt für Landwirtschaft und Umwelt 10
 
 1
 Das Amt für Landwirtschaft und Umwelt koordiniert die vorsorglichen
@@ -127,7 +140,7 @@ Die kantonalen Amtsstellen und das Kantonsspital bearbeiten in ihrem
 Zuständigkeitsbereich in enger Zusammenarbeit mit dem Amt für
 Landwirtschaft und Umwelt die Fragen der Chemiewehr und des
 Strahlenschutzes.
-Art. 910
+Art. 911
 
 Chemiewehr- und Strahlenschutz-Stützpunkt
 
@@ -147,18 +160,18 @@ Art. 10
 
 780.31
 
-Zusammenarbeit und Hilfeleistung11
+Zusammenarbeit und Hilfeleistung12
 
 1
 
 Der Regierungsrat kann mit Nachbarkantonen und geeigneten
 Organisationen Vereinbarungen über eine Zusammenarbeit und die
-gegenseitige Hilfeleistung abschliessen.12
+gegenseitige Hilfeleistung abschliessen.13
 2
 Der kantonale Stützpunkt ist im Rahmen der Verwaltungsvereinbarungen
 und gegen Ersatz der Auslagen zur gegenseitigen Hilfeleistung verpflichtet.
 
-Art. 1113
+Art. 1114
 1
 
 Alarmzentrale und Sonderstab
@@ -188,7 +201,7 @@ d. beurteilt das Genügen des kantonalen Stützpunktes und stellt allenfalls
 Ergänzungsanträge;
 e. berät die Feuerwehr-Offiziere für Chemiewehr des kantonalen Stützpunktes;
 f. arbeitet mit dem AC-Schutzdienst des kantonalen Führungsstabes
-zusammen.14
+zusammen.15
 Art. 13
 
 Fachberater
@@ -196,13 +209,13 @@ Fachberater
 1
 
 Dem kantonalen Stützpunkt werden von dem für den Umweltschutz
-zuständigen Departement Chemiefachberater zugewiesen.15
+zuständigen Departement Chemiefachberater zugewiesen.16
 2
 Der Regierungsrat legt die Entschädigung sowie die Haftpflicht- und
 Unfallversicherung der Fachberater fest. Die Fachberater können im
 Feuerwehrdienst des kantonalen Stützpunktes eingeteilt werden.
 
-Art. 1416
+Art. 1417
 
 Gemeindefeuerwehren
 
@@ -210,7 +223,7 @@ Die Gemeindefeuerwehr erstellt in Zusammenarbeit mit dem kantonalen
 Stützpunkt gestützt auf die Risikobeurteilung die Einsatzakten. Sie überprüft
 und ergänzt die Einsatzakten periodisch und sofern erforderlich.
 4. Ausrüstung und Ausbildung
-Art. 1517
+Art. 1518
 
 Ausrüstung
 a. kantonaler Stützpunkt
@@ -237,7 +250,7 @@ b. Kantonspolizei und Kantonsspital
 Das für die Feuerwehr zuständige Departement beantragt dem
 Regierungsrat im Einvernehmen mit dem Polizeikommando und dem
 Kantonsexperten die besondere Ausrüstung der Polizeiorgane für
-Chemiewehr und Strahlenschutz.18
+Chemiewehr und Strahlenschutz.19
 2
 
 Der Kantonsexperte sorgt dafür, dass das Kantonsspital eine
@@ -270,10 +283,10 @@ mit chemischen Stoffen ohne Verzug der kantonalen Alarmzentrale zu
 melden.
 2
 
-Strahlenunfälle gemäss Art. 49 Abs. 2 der Strahlenschutzverordnung19 sind
+Strahlenunfälle gemäss Art. 49 Abs. 2 der Strahlenschutzverordnung20 sind
 dem Bundesamt für Gesundheitswesen und der kantonalen Alarmzentrale
 zu melden.
-Art. 1920
+Art. 1921
 
 Aufgebot
 
@@ -289,7 +302,7 @@ Rettungsdienste und Fachstellen gemäss Alarmplan aufzubieten;
 b. auf Antrag des Chemiewehreinsatzleiters die Notstandsorganisationen
 zu alarmieren;
 c. unverzüglich die nationale Alarmzentrale (NAZ) zu orientieren.
-Art. 2021
+Art. 2022
 
 Information
 a. der Behörden
@@ -309,7 +322,7 @@ b. der Bevölkerung und der Medien
 
 Die Alarmierung der direkt betroffenen Bevölkerung ist Sache des
 Chemiewehreinsatzleiters. Die Information der Bevölkerung ist Sache des
-Einwohnergemeinderates bzw. der Gemeindeführungsorganisation.22
+Einwohnergemeinderates bzw. der Gemeindeführungsorganisation.23
 2
 Wenn ausserordentliche Umstände es angezeigt erscheinen lassen,
 können Aufrufe und Verhaltensanweisungen zur Ausstrahlung über das
@@ -348,12 +361,12 @@ Die Führung obliegt dem Schadenplatzkommandanten. In der Regel obliegt
 diese Aufgabe für den Ersteinsatz dem Kommandanten der Gemeindefeuerwehr.
 2
 
-Bei Einsatz des kantonalen Stützpunktes geht das Schadenplatzkommando an den Chemiewehreinsatzleiter über.23
+Bei Einsatz des kantonalen Stützpunktes geht das Schadenplatzkommando an den Chemiewehreinsatzleiter über.24
 3
 
 Bei einem Notstandsereignis setzt der Regierungsrat eine kantonale
 Einsatzleitung ein.
-Art. 2624
+Art. 2625
 
 Einsatz der Chemiefachberater
 
@@ -366,7 +379,7 @@ Einsatz von Polizei und Verhöramt
 
 Die Polizei und das Verhöramt ermitteln selbständig. Die Feuerwehr bzw.
 Chemie- und Strahlenwehr sind zur Unterstützung verpflichtet.
-Art. 2825
+Art. 2826
 
 Einsatz der Notstandsorganisation
 
@@ -374,7 +387,7 @@ Zur Unterstützung der Einsatzformationen und zur Bewältigung der direkten
 und indirekten Folgen können, soweit notwendig, die Notstandsorganisationen der Gemeinden und des Kantons eingesetzt werden.
 
 Chemiewehr- und Strahlenschutzverordnung
-Art. 2926
+Art. 2927
 
 780.31
 
@@ -407,7 +420,7 @@ für die sichere Entsorgung radioaktiver Abfälle.
 2
 
 Das zuständige Departement bestimmt im Einvernehmen mit den
-zuständigen kantonalen Fachstellen über:27
+zuständigen kantonalen Fachstellen über:28
 a. die Entsorgungsart (Deponie, Verbrennung, Wiederaufbereitung usw.);
 b. die Vorbehandlung der Schadstoffe (Neutralisation, Entgiftung usw.);
 c. die Überwachung der sachgemässen Reinigung von Anlagen und
@@ -428,7 +441,7 @@ Berichterstattung
 
 Das zuständige Departement erstattet dem Regierungsrat zuhanden des
 Kantonsrates und der Öffentlichkeit periodisch Bericht über die
-Entsorgung.28
+Entsorgung.29
 
 IV. Kosten
 Art. 34
@@ -458,7 +471,7 @@ Einsatzkosten bei Störfällen
 a. Pflicht zum Kostenersatz
 
 Die Einsatzkosten bei Störfällen werden nach Massgabe der Umweltschutzgesetzgebung bzw. Gewässerschutzgesetzgebung dem Verursacher
-belastet, soweit die Hilfeleistungen die nach Art. 13 des Feuerschutzgesetzes29 vorgesehene Unentgeltlichkeit übersteigen.
+belastet, soweit die Hilfeleistungen die nach Art. 13 des Feuerschutzgesetzes30 vorgesehene Unentgeltlichkeit übersteigen.
 Art. 36
 
 b. Anrechenbare Kosten
@@ -484,7 +497,7 @@ Das Amt für Landwirtschaft und Umwelt koordiniert die Rechnungsstellung
 an den Ersatzpflichtigen.
 
 V. Schlussbestimmungen
-Art. 3930
+Art. 3931
 
 Art. 40
 
@@ -492,7 +505,7 @@ Inkrafttreten und Vollzug
 
 1
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat31, wann diese Verordnung in Kraft tritt.32
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bundesrat32, wann diese Verordnung in Kraft tritt.33
 2
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
@@ -510,16 +523,17 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 10
 11
 12
-13
-14
 
 LB XX, 208; geändert durch Nachtrag vom 30. Januar 1997, vom Eidgenössischen
 Departement des Innern genehmigt am 23. April 1997, in Kraft rückwirkend seit
-1. Januar 1997 (LB XXIV, 250), und das Gesetz über die Bereinigung der amtlichen
+1. Januar 1997 (LB XXIV, 250), das Gesetz über die Bereinigung der amtlichen
 Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
+2007 (ABl 2007, 420), und das Gesetz über den vorbeugenden Brandschutz und die
+Feuerwehr (Feuerwehrgesetz) vom 23. Oktober 2008, in Kraft seit 1. Januar 2009
+(ABl 2008, 1726)
 SR 814.01
 GDB 101
+Ingress geändert durch Art. 39 Abs. 1 des Feuerwehrgesetzes
 SR 814.501
 Aufgehoben durch Nachtrag vom 30. Januar 1997
 Geändert durch Nachtrag vom 30. Januar 1997
@@ -529,12 +543,11 @@ Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3
 diese Änderung ist im ganzen Erlass berücksichtigt
 Fassung gemäss Nachtrag vom 30. Januar 1997
 Geändert durch Nachtrag vom 30. Januar 1997
-Geändert durch Nachtrag vom 30. Januar 1997
-Fassung gemäss Nachtrag vom 30. Januar 1997
-Fassung von Abs. 2 gemäss Nachtrag vom 30. Januar 1997
 
 Chemiewehr- und Strahlenschutzverordnung
 
+13
+14
 15
 16
 17
@@ -553,9 +566,13 @@ Chemiewehr- und Strahlenschutzverordnung
 30
 31
 32
+33
 
 780.31
 
+Geändert durch Nachtrag vom 30. Januar 1997
+Fassung gemäss Nachtrag vom 30. Januar 1997
+Fassung von Abs. 2 gemäss Nachtrag vom 30. Januar 1997
 Geändert durch Nachtrag vom 30. Januar 1997
 Fassung gemäss Nachtrag vom 30. Januar 1997
 Fassung gemäss Nachtrag vom 30. Januar 1997
