@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/177.111-061.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/177.111-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -362,7 +362,7 @@ Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteil
 - c. Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
 - d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
 - e. Hinweis auf andere Arbeitsverhältnisse,
-- f. für den Bezug von Kinderzulagen: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Kinderzulage ausgerichtet wird.
+- f. für den Bezug von Familienzulagen[^12]: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Familienzulage[^12] ausgerichtet wird.
 - g. Stellenbeschreibung,
 - h. Stellenplan,
 - i. Ausbildung und berufliche Laufbahn,
@@ -494,9 +494,9 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 
 ###### § 45 Dienstaltersgeschenk – a. Bemessung
 
-<sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Kinderzulage, berechnet.
+<sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Familienzulage[^12], berechnet.
 
-<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^12]
+<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^13]
 
 ###### § 46 b. Unterschiedlicher Beschäftigungsgrad, Sonderfälle
 
@@ -517,11 +517,11 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 - c. 45%, wenn mehr als zwei, aber höchstens drei,
 - d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^14]
 
 ###### § 48 d. Bezug als Urlaub
 
-1 ... 18
+<sup>1</sup> . . .[^14]
 
 <sup>2</sup> Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in anderer geeigneter Form bezogen werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann einen Aufschub bis zu einem weiteren Jahr gewähren.
 
@@ -555,17 +555,17 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 - a. Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung[^3],
 - b. Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags- und Schichtdienst,
-- d. Kinderzulagen.
+- d. [^12] Familienzulagen.
 
 ###### § 53 Sonderfälle
 
 Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direktion des Regierungsrates im Einvernehmen mit dem Personalamt, für das Personal der Rechtspflege durch das zuständige oberste kantonale Gericht oder dessen Verwaltungskommission geregelt.
 
-## D. Kommissionen und Nebenämter[^14]
+## D. Kommissionen und Nebenämter[^15]
 
-###### § 54[^15]
+###### § 54[^16]
 
-###### § 55[^14] Taggelder, Sitzungsgelder, Spesen
+###### § 55[^15] Taggelder, Sitzungsgelder, Spesen
 
 <sup>1</sup> Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung[^3] betragen für eine ganztägige Beanspruchung <sup>1</sup>⁄<sub>260</sub> des Jahreslohnes gemäss Erfahrungsstufe 0 der jeweiligen Einreihungsklasse.
 
@@ -579,7 +579,7 @@ Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direkt
 
 <sup>6</sup> Beträgt die voraussichtliche oder tatsächliche Entschädigung der Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss Lohnklasse 18, Erfahrungsstufe 4, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung[^3] sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
 
-# IV. Teuerungszulage und Kinderzulagen
+# IV. Teuerungszulage und Familienzulagen[^12]
 
 ## A. Teuerungszulage
 
@@ -593,7 +593,7 @@ Die Teuerungszulage wird ausgerichtet auf
 
 ###### § 57 Periodische Anpassung, besondere Vereinbarung, Zweifelsfälle
 
-<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^14] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
+<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^15] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
 
 - b. den Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
@@ -602,51 +602,23 @@ Die Teuerungszulage wird ausgerichtet auf
 
 <sup>3</sup> In Zweifelsfällen in Bezug auf den Anspruch oder die Berechnung der Teuerungszulage entscheiden beim Personal der Verwaltung die Finanzdirektion und beim Personal der Rechtspflege die obersten kantonalen Gerichte.
 
-## B. Kinderzulagen
+## B. Familienzulagen[^12]
 
-###### § 58 Anspruch, Teilzeitbeschäftigung
+###### § 58[^12] Anspruch bei Krankheit und Unfall
 
-<sup>1</sup> Bei Eintritt oder Austritt im Laufe eines Kalendermonats wird die Zulage anteilmässig ausgerichtet.
+Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung der Taggelder unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und dem kantonalen Einführungsrecht fällt.
 
-<sup>2</sup> Bei Lohnkürzung wegen Krankheit, Unfall oder Militärdienst wird die Zulage ungekürzt ausgerichtet.
+§§ 59–62.[^17]
 
-<sup>3</sup> Angestellte mit einem Beschäftigungsgrad von weniger als 44% erhalten die Zulage im Verhältnis der tatsächlichen zu der für eine volle Zulage massgebenden Beschäftigung.
-
-<sup>4</sup> Lohnzulagen und Vergütungen, die den Beschäftigungsgrad nicht verändern, wie namentlich die Vergütung von Überzeit bei Teilzeitbeschäftigten mit einem Beschäftigungsgrad von weniger als 44%, bewirken keinen Anspruch auf die Zulage.
-
-###### § 59 Begrenzung der Zulage, Doppelbezug
-
-<sup>1</sup> Die Zulage darf im Monat und im Kalenderjahr pro Kind den Betrag einer vollen Zulage nicht überschreiten.
-
-<sup>2</sup> Vorbehalten bleiben Fälle erheblicher Schwankungen des Beschäftigungsgrades, für die ein Ausgleich bis auf den Jahresbetrag einer Zulage vorgenommen werden kann.
-
-<sup>3</sup> Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion teilzeitbeschäftigt sind, erhalten die Zulage nur für die Vollbeschäftigung.
-
-###### § 60 Auswärts wohnhafte Kinder
-
-Wohnt ein Kind nicht im Haushalt der oder des anspruchsberechtigten Angestellten, kann die Zulage direkt dem andern Elternteil oder der Person, Fürsorgestelle oder Anstalt ausgerichtet werden, die für das Kind sorgt.
-
-###### § 61 Bestätigung eines Ausbildungsverhältnisses
-
-Für Kinder nach vollendetem 18. bis zum vollendeten 25. Altersjahr, die sich in Ausbildung befinden, ist eine Bestätigung der Ausbildungsstätte, wie Schule, Lehr- oder Praktikumsbetrieb, beizubringen.
-
-###### § 62 Nachforderung, Rückerstattung
-
-<sup>1</sup> Angestellte, welche die ihnen zustehende Zulage nicht oder nicht vollständig erhalten haben, können den ihnen zustehenden Betrag rückwirkend auf fünf Jahre nachfordern, gerechnet ab dem Zeitpunkt, da die Forderung bei der Finanzdirektion schriftlich geltend gemacht wird.
-
-<sup>2</sup> Eine zu Unrecht bezogene Zulage ist zurückzuerstatten. In Härtefällen können die Finanzdirektion für Personal der Verwaltung und die obersten kantonalen Gerichte für Personal der Rechtspflege die Rückerstattung ganz oder teilweise erlassen.
-
-<sup>3</sup> Der Anspruch auf Rückerstattung verjährt ein Jahr, nachdem die Zahlstelle davon Kenntnis erhalten hat, spätestens jedoch fünf Jahre seit der unrechtmässigen Zahlung.
-
-###### § 63 Festsetzung der Zulage, Abzüge, Zweifelsfälle
+###### § 63 Zuständigkeit, Zweifelsfälle
 
 <sup>1</sup> Die Zulage wird durch die Zahlstelle festgesetzt, welche den Lohn berechnet.
 
-<sup>2</sup> Für die Alters-, Hinterlassenen- und Invalidenversicherung, für die Arbeitslosenversicherung sowie für die Versicherungskasse für das Staatspersonal bildet die Zulage nicht Bestandteil des anrechenbaren Lohnes.
+<sup>2</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden im Einvernehmen mit dem Personalamt entschieden.[^12]
 
-<sup>3</sup> Die Zulage gilt nach dem Bundesgesetz über die Unfallversicherung[^16] als Bestandteil des versicherten Lohnes, ohne dass auf ihr eine Prämie erhoben wird.
+<sup>3</sup> ...[^17]
 
-<sup>4</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden von den gemäss § 53 zuständigen Instanzen entschieden.
+<sup>4</sup> ...[^17]
 
 # V. Ersatz der dienstlichen Auslagen, Sachschaden
 
@@ -684,12 +656,12 @@ Für Kinder nach vollendetem 18. bis zum vollendeten 25. Altersjahr, die sich in
 
 <sup>2</sup> Die Kosten für den Gebrauch eines privaten Fahrzeuges werden nur vergütet, wenn durch dessen Benützung eine wesentliche Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung stehen.
 
-<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines
+<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^18]
 
-| Autos: | 60 Rp. |
+| Autos: | 70 Rp. |
 |---|---|
-| Motorrades mit Hubraum über 50 cm<sup>3</sup> | :35 Rp. |
-| Motorfahrrades und Fahrrades: | 25 Rp. |
+| Motorrades mit Hubraum über 50 cm<sup>3</sup>: | 40 Rp. |
+| Motorfahrrades und Fahrrades: | 30 Rp. |
 
 <sup>4</sup> Massgebend für die Kilometerentschädigung ist der kürzeste oder schnellste Weg vom Wohnort über die Dienststelle oder direkt nach den auswärtigen Arbeitsorten und von dort über die Dienststelle oder direkt zurück. Wird das private Fahrzeug täglich für den Arbeitsweg benützt, werden nur die zusätzlich zum normalen Arbeitsweg zurückgelegten Kilometer vergütet.
 
@@ -831,7 +803,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ###### § 85 Bezahlter Urlaub – a. Familiäre Ereignisse
 
-<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^17]
+<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^19]
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
@@ -842,10 +814,10 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 | Ereignis | Urlaub |
 |---|---|
 | b. Hochzeit oder Eintragung der 1 Arbeitstag Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter |  |
-| c.<sup>[^18]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^18]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
+| c.<sup>[^20]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
+| d.<sup>[^20]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
 | e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
-| – bei Familien mit eigenen Kleinkindern oder Kindern im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, höchstens 5 Arbeitstage pro Ereignis 2 Arbeitstage |
+| – bei Familien mit eigenen Kleinkindern oder Kindern höchstens im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, 5 Arbeitstage pro Ereignis 2 Arbeitstage |
 | f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
 | g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen und Geschwistern | 2 Arbeitstage |
 | h. Tod von Grosseltern, Ehegatten oder eingetragenen Partnerinnen und Partnern von Geschwistern, Geschwistern der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Enkeln, Tanten oder Onkeln | 1 Arbeitstag, im Falle der Erledigung von Formali-täten im Zusammenhang mit dem Todesfall 2 Arbeitstage |
@@ -902,7 +874,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^4]
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
 ###### § 92 Unbezahlter Urlaub
 
@@ -910,7 +882,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
 ###### § 93 Abordnung
 
@@ -968,7 +940,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^16] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^22] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^4]
 
@@ -993,7 +965,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>4</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können jederzeit eine dienstrechtliche vertrauensärztliche Untersuchung anordnen.
 
-###### § 100a[^20] Fallbegleitung
+###### § 100a[^23] Fallbegleitung
 
 <sup>1</sup> Die Vorgesetzten oder die Personaldienste halten Kontakt mit den kranken oder verunfallten Angestellten.
 
@@ -1083,7 +1055,7 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^16] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^22] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
@@ -1097,13 +1069,13 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^16] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung auf Grund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^22] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung auf Grund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
 ###### § 111 Bemessung
 
-<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über die Versicherungskasse für das Staatspersonal wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung. Die Kinderzulagen werden für den Sterbemonat und die drei darauf folgenden Monate ausgerichtet.[^4]
+<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über die Versicherungskasse für das Staatspersonal wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.[^12]
 
 <sup>2</sup> Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
@@ -1231,7 +1203,7 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, wird die Überzeit ausnahmsweise vergütet.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> ...[^21]
 
 ###### § 127 c. Zeitzuschlag und Vergütung
 
@@ -1464,13 +1436,13 @@ Das Personalamt
 
 # X. Besondere Bestimmungen für einzelne Personalgruppen
 
-## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^21]
+## A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte[^24]
 
 ###### § 153 Arbeitszeit, Präsenzzeit
 
 Der Regierungsrat regelt die Höchstarbeitszeit, die maximale Präsenzzeit sowie die Kompensationsansprüche.
 
-###### § 154[^21] Versicherungen
+###### § 154[^24] Versicherungen
 
 Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des Verhältnisses zur Versicherungskasse für das Staatspersonal[^5] vorbehalten.
 
@@ -1572,7 +1544,7 @@ Die Anpassung der bestehenden Personaldossiers an die Bestimmungen gemäss § 22
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^22]
+<sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^25]
 
 <sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^8], der Personalverordnung[^3] und dieser Verordnung nicht widersprechen.
 
@@ -1620,7 +1592,7 @@ Technische/r Angestellte/r
 
 Tierpflegergehilfe/-gehilfin
 
-# Klasse 6[^23]
+# Klasse 6[^26]
 
 Betriebsangestellte/r
 
@@ -1650,7 +1622,7 @@ Tierpflegergehilfe/-gehilfin
 
 Waldarbeiter/in
 
-# Klasse 7[^23]
+# Klasse 7[^26]
 
 Betriebsangestellte/r
 
@@ -1690,7 +1662,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^23]
+# Klasse 8[^26]
 
 Betriebsangestellte/r
 
@@ -1734,7 +1706,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 9[^23]
+# Klasse 9[^26]
 
 Bibliotheksangestellte/r
 
@@ -1784,7 +1756,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 10[^23]
+# Klasse 10[^26]
 
 Bibliothekar/in
 
@@ -1838,7 +1810,7 @@ Wasserbauarbeiter/in
 
 Weibel/in
 
-# Klasse 11[^23]
+# Klasse 11[^26]
 
 Bibliothekar/in
 
@@ -1886,7 +1858,7 @@ Verwaltungssekretär/in
 
 Weibel/in
 
-# Klasse 12[^23]
+# Klasse 12[^26]
 
 Aufseher/in
 
@@ -1950,7 +1922,7 @@ Vorarbeiter/in
 
 Weibel/in
 
-# Klasse 13[^23]
+# Klasse 13[^26]
 
 Aspirant des Polizeikorps
 
@@ -2018,7 +1990,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 14[^23]
+# Klasse 14[^26]
 
 Aufseher/in mbA
 
@@ -2096,7 +2068,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^23]
+# Klasse 15[^26]
 
 Aufseher/in mbA
 
@@ -2178,7 +2150,7 @@ Wachtmeister der Berufsfeuerwehr
 
 Wachtmeister der Flughafensicherheitspolizei
 
-# Klasse 16[^23]
+# Klasse 16[^26]
 
 Berufsberater/in
 
@@ -2256,7 +2228,7 @@ Werkstattchef/in
 
 Zugführer/in der Berufsfeuerwehr
 
-# Klasse 17[^23]
+# Klasse 17[^26]
 
 Adjunkt/in
 
@@ -2338,7 +2310,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^23]
+# Klasse 18[^26]
 
 Abteilungschef/in
 
@@ -2424,7 +2396,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^23]
+# Klasse 19[^26]
 
 Abteilungschef/in
 
@@ -2496,7 +2468,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^23]
+# Klasse 20[^26]
 
 Abteilungschef/in
 
@@ -2560,7 +2532,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^23]
+# Klasse 21[^26]
 
 Abteilungschef/in
 
@@ -2710,7 +2682,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^24]
+# Klasse 24[^27]
 
 Amtschef/in
 
@@ -2748,7 +2720,7 @@ Staatsanwalt/-anwältin
 
 Statthalter/in
 
-# Klasse 25[^24]
+# Klasse 25[^27]
 
 Amtschef/in
 
@@ -2776,7 +2748,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^24]
+# Klasse 26[^27]
 
 Amtschef/in
 
@@ -2800,7 +2772,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^24]
+# Klasse 27[^27]
 
 Amtschef/in
 
@@ -2834,7 +2806,7 @@ Präsident/in des Bezirksgerichts Zürich
 
 Verwaltungsdirektor/in
 
-# Klasse 29[^24]
+# Klasse 29[^27]
 
 Chef/in des Steueramtes
 
@@ -2850,55 +2822,57 @@ Staatsschreiber/in
 
 Verwaltungsdirektor/in des Universitätsspitals
 
-# Anhang 2:[^25]
+# Anhang 2:
+
+## [^28]
 
 ## Beträge der Lohnklassen
 
 | Lohnklasse | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Leistungsstufe 6 | 64 546 | 65 402 | 66 487 | 67 821 | 69 440 | 71 366 | 73 626 | 76 248 | 79 267 | 82 705 | 86 599 | 90 982 | 95 105 | 100 557 | 106 595 |
-| Leistungsstufe 5 | 63 253 | 64 088 | 65 150 | 66 463 | 68 046 | 69 933 | 72 147 | 74 715 | 77 669 | 81 038 | 84 851 | 89 143 | 93 942 | 98 507 | 104 419 |
-| Leistungsstufe 4 | 61 960 | 62 779 | 63 815 | 65 099 | 66 649 | 68 497 | 70 664 | 73 180 | 76 074 | 79 370 | 83 104 | 87 306 | 92 002 | 96 456 | 102 248 |
-| Leistungsstufe 3 | 60 664 | 61 466 | 62 481 | 63 739 | 65 257 | 67 061 | 69 184 | 71 644 | 74 475 | 77 704 | 81 358 | 85 468 | 90 063 | 94 405 | 100 071 |
-| Leistungsstufe 2 | 59 371 | 60 154 | 61 149 | 62 376 | 63 862 | 65 628 | 67 703 | 70 111 | 72 878 | 76 036 | 79 610 | 83 631 | 88 124 | 93 129 | 97 896 |
-| Leistungsstufe 1 | 58 077 | 58 842 | 59 814 | 61 013 | 62 465 | 64 194 | 66 223 | 68 573 | 71 282 | 74 368 | 77 862 | 81 792 | 86 187 | 91 080 | 95 725 |
+| Leistungsstufe 6 | 65 643 | 66 514 | 67 617 | 68 974 | 70 620 | 72 579 | 74 878 | 77 544 | 80 615 | 84 111 | 88 071 | 92 529 | 96 722 | 102 266 | 108 407 |
+| Leistungsstufe 5 | 64 328 | 65 177 | 66 258 | 67 593 | 69 203 | 71 122 | 73 373 | 75 985 | 78 989 | 82 416 | 86 293 | 90 658 | 95 539 | 100 182 | 106 194 |
+| Leistungsstufe 4 | 63 013 | 63 846 | 64 900 | 66 206 | 67 782 | 69 661 | 71 865 | 74 424 | 77 367 | 80 719 | 84 517 | 88 790 | 93 566 | 98 096 | 103 986 |
+| Leistungsstufe 3 | 61 695 | 62 511 | 63 543 | 64 823 | 66 366 | 68 201 | 70 360 | 72 862 | 75 741 | 79 025 | 82 741 | 86 921 | 91 594 | 96 010 | 101 772 |
+| Leistungsstufe 2 | 60 380 | 61 177 | 62 189 | 63 436 | 64 948 | 66 744 | 68 854 | 71 303 | 74 117 | 77 329 | 80 963 | 85 053 | 89 622 | 94 712 | 99 560 |
+| Leistungsstufe 1 | 59 064 | 59 842 | 60 831 | 62 050 | 63 527 | 65 285 | 67 349 | 69 739 | 72 494 | 75 632 | 79 186 | 83 182 | 87 652 | 92 628 | 97 352 |
 | 1. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfahrungsstufe 8 | 56 782 | 57 530 | 58 480 | 59 654 | 61 071 | 62 760 | 64 741 | 67 039 | 69 684 | 72 700 | 76 115 | 79 954 | 84 252 | 89 030 | 93 548 |
-| Erfahrungsstufe 7 | 55 270 | 55 999 | 56 922 | 58 065 | 59 445 | 61 085 | 63 012 | 65 251 | 67 820 | 70 755 | 74 076 | 77 810 | 81 990 | 86 637 | 91 786 |
-| Erfahrungsstufe 6 | 53 762 | 54 468 | 55 367 | 56 475 | 57 816 | 59 411 | 61 285 | 63 459 | 65 958 | 68 810 | 72 036 | 75 668 | 79 728 | 84 246 | 89 250 |
-| Erfahrungsstufe 5 | 52 249 | 52 939 | 53 810 | 54 886 | 56 191 | 57 737 | 59 555 | 61 668 | 64 095 | 66 863 | 69 999 | 73 522 | 77 467 | 81 853 | 86 712 |
-| Erfahrungsstufe 4 | 50 739 | 51 406 | 52 251 | 53 295 | 54 563 | 56 064 | 57 830 | 59 878 | 62 233 | 64 919 | 67 958 | 71 379 | 75 204 | 79 461 | 84 174 |
-| Erfahrungsstufe 3 | 49 230 | 49 875 | 50 696 | 51 708 | 52 934 | 54 392 | 56 101 | 58 086 | 60 369 | 62 973 | 65 922 | 69 236 | 72 943 | 77 070 | 81 640 |
-| Erfahrungsstufe 2 | 47 720 | 48 346 | 49 139 | 50 121 | 51 305 | 52 718 | 54 374 | 56 297 | 58 508 | 61 027 | 63 882 | 67 091 | 70 683 | 74 677 | 79 104 |
-| Erfahrungsstufe 1 | 46 208 | 46 816 | 47 584 | 48 531 | 49 677 | 51 040 | 52 645 | 54 505 | 56 645 | 59 081 | 61 841 | 64 948 | 68 421 | 72 285 | 76 564 |
-| Erfahrungsstufe 0 | 44 702 | 45 286 | 46 027 | 46 943 | 48 050 | 49 369 | 50 915 | 52 717 | 54 783 | 57 135 | 59 803 | 62 803 | 66 159 | 69 894 | 74 030 |
-| Anlaufstufe 1 | 43 141 | 43 724 | 44 466 | 45 353 | 46 423 | 47 696 | 49 190 | 50 924 | 52 918 | 55 192 | 57 764 | 60 660 | 63 897 | 67 501 | 71 492 |
-| Anlaufstufe 2 | 41 575 | 42 139 | 42 853 | 43 736 | 44 796 | 46 023 | 47 461 | 49 131 | 51 054 | 53 244 | 55 724 | 58 516 | 61 635 | 65 108 | 68 956 |
+| Erfahrungsstufe 8 | 57 747 | 58 508 | 59 474 | 60 668 | 62 109 | 63 827 | 65 842 | 68 179 | 70 869 | 73 936 | 77 409 | 81 313 | 85 684 | 90 544 | 95 138 |
+| Erfahrungsstufe 7 | 56 210 | 56 951 | 57 890 | 59 052 | 60 456 | 62 123 | 64 083 | 66 360 | 68 973 | 71 958 | 75 335 | 79 133 | 83 384 | 88 110 | 93 346 |
+| Erfahrungsstufe 6 | 54 676 | 55 394 | 56 308 | 57 435 | 58 799 | 60 421 | 62 327 | 64 538 | 67 079 | 69 980 | 73 261 | 76 954 | 81 083 | 85 678 | 90 767 |
+| Erfahrungsstufe 5 | 53 137 | 53 839 | 54 725 | 55 819 | 57 146 | 58 719 | 60 567 | 62 716 | 65 185 | 68 000 | 71 189 | 74 772 | 78 784 | 83 245 | 88 186 |
+| Erfahrungsstufe 4 | 51 602 | 52 280 | 53 139 | 54 201 | 55 491 | 57 017 | 58 813 | 60 896 | 63 291 | 66 023 | 69 113 | 72 592 | 76 482 | 80 812 | 85 605 |
+| Erfahrungsstufe 3 | 50 067 | 50 723 | 51 558 | 52 587 | 53 834 | 55 317 | 57 055 | 59 073 | 61 395 | 64 044 | 67 043 | 70 413 | 74 183 | 78 380 | 83 028 |
+| Erfahrungsstufe 2 | 48 531 | 49 168 | 49 974 | 50 973 | 52 177 | 53 614 | 55 298 | 57 254 | 59 503 | 62 064 | 64 968 | 68 232 | 71 885 | 75 947 | 80 449 |
+| Erfahrungsstufe 1 | 46 994 | 47 612 | 48 393 | 49 356 | 50 522 | 51 908 | 53 540 | 55 432 | 57 608 | 60 085 | 62 892 | 66 052 | 69 584 | 73 514 | 77 866 |
+| Erfahrungsstufe 0 | 45 462 | 46 056 | 46 809 | 47 741 | 48 867 | 50 208 | 51 781 | 53 613 | 55 714 | 58 106 | 60 820 | 63 871 | 67 284 | 71 082 | 75 289 |
+| Anlaufstufe 1 | 43 874 | 44 467 | 45 222 | 46 124 | 47 212 | 48 507 | 50 026 | 51 790 | 53 818 | 56 130 | 58 746 | 61 691 | 64 983 | 68 649 | 72 707 |
+| Anlaufstufe 2 | 42 282 | 42 855 | 43 582 | 44 480 | 45 558 | 46 805 | 48 268 | 49 966 | 51 922 | 54 149 | 56 671 | 59 511 | 62 683 | 66 215 | 70 128 |
 
 ## Beträge der Lohnklassen
 
 | Lohnklasse | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Leistungsstufe 6 | 112 481 | 119 796 | 127 807 | 136 546 | 146 056 | 156 369 | 167 530 | 179 577 | 192 548 | 206 486 | 221 432 | 237 431 |  |  |
-| Leistungsstufe 5 | 110 169 | 117 334 | 125 181 | 133 742 | 143 054 | 153 158 | 164 088 | 175 887 | 188 591 | 202 244 | 216 884 | 232 553 | 249 294 |  |
-| Leistungsstufe 4 | 108 631 | 114 874 | 122 553 | 130 935 | 140 051 | 149 943 | 160 644 | 172 196 | 184 634 | 198 001 | 212 335 | 227 675 | 244 064 | 261 544 |
-| Leistungsstufe 3 | 106 322 | 112 412 | 119 929 | 128 129 | 137 051 | 146 731 | 157 204 | 168 506 | 180 678 | 193 759 | 207 782 | 222 795 | 238 834 | 255 940 |
-| Leistungsstufe 2 | 104 010 | 109 950 | 117 302 | 125 323 | 134 050 | 143 517 | 153 761 | 164 817 | 176 723 | 189 515 | 203 235 | 217 916 | 233 606 | 250 333 |
-| Leistungsstufe 1 | 101 699 | 108 262 | 114 675 | 122 518 | 131 050 | 140 305 | 150 320 | 161 126 | 172 765 | 185 272 | 198 683 | 213 038 | 228 375 | 244 730 |
+| Leistungsstufe 6 | 114 393 | 121 833 | 129 980 | 138 867 | 148 539 | 159 027 | 170 378 | 182 630 | 195 821 | 209 996 | 225 196 | 241 467 |  |  |
+| Leistungsstufe 5 | 112 042 | 119 329 | 127 309 | 136 016 | 145 486 | 155 762 | 166 877 | 178 877 | 191 797 | 205 682 | 220 571 | 236 506 | 253 532 |  |
+| Leistungsstufe 4 | 110 478 | 116 827 | 124 636 | 133 161 | 142 432 | 152 492 | 163 375 | 175 123 | 187 773 | 201 367 | 215 945 | 231 545 | 248 213 | 265 990 |
+| Leistungsstufe 3 | 108 129 | 114 323 | 121 968 | 130 307 | 139 381 | 149 225 | 159 876 | 171 371 | 183 750 | 197 053 | 211 314 | 226 583 | 242 894 | 260 291 |
+| Leistungsstufe 2 | 105 778 | 111 819 | 119 296 | 127 453 | 136 329 | 145 957 | 156 375 | 167 619 | 179 727 | 192 737 | 206 690 | 221 621 | 237 577 | 254 589 |
+| Leistungsstufe 1 | 103 428 | 110 102 | 116 624 | 124 601 | 133 278 | 142 690 | 152 875 | 163 865 | 175 702 | 188 422 | 202 061 | 216 660 | 232 257 | 248 890 |
 | 1. Maximum |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfahrungsstufe 8 | 99 387 | 105 802 | 112 050 | 119 712 | 128 049 | 137 090 | 146 876 | 157 437 | 168 809 | 181 030 | 194 135 | 208 161 | 223 145 | 239 127 |
-| Erfahrungsstufe 7 | 96 691 | 102 930 | 109 761 | 116 438 | 124 548 | 133 343 | 142 859 | 153 131 | 164 193 | 176 080 | 188 826 | 202 466 | 217 043 | 232 589 |
-| Erfahrungsstufe 6 | 93 995 | 100 058 | 106 696 | 113 164 | 121 045 | 129 593 | 138 842 | 148 828 | 159 577 | 171 128 | 183 518 | 196 775 | 210 942 | 226 049 |
-| Erfahrungsstufe 5 | 92 073 | 97 184 | 103 633 | 109 892 | 117 542 | 125 846 | 134 827 | 144 522 | 154 961 | 166 179 | 178 210 | 191 085 | 204 838 | 219 510 |
-| Erfahrungsstufe 4 | 89 376 | 94 315 | 100 567 | 107 393 | 114 042 | 122 097 | 130 813 | 140 217 | 150 346 | 161 229 | 172 901 | 185 392 | 198 738 | 212 972 |
-| Erfahrungsstufe 3 | 86 681 | 92 217 | 97 504 | 104 120 | 110 542 | 118 348 | 126 796 | 135 912 | 145 729 | 156 280 | 167 590 | 179 700 | 192 637 | 206 433 |
-| Erfahrungsstufe 2 | 83 982 | 89 347 | 94 442 | 100 846 | 107 815 | 114 600 | 122 778 | 131 608 | 141 114 | 151 330 | 162 282 | 174 010 | 186 535 | 199 894 |
-| Erfahrungsstufe 1 | 81 287 | 86 473 | 92 151 | 97 573 | 104 313 | 110 853 | 118 762 | 127 303 | 136 498 | 146 378 | 156 976 | 168 317 | 180 434 | 193 357 |
-| Erfahrungsstufe 0 | 78 591 | 83 603 | 89 087 | 94 300 | 100 814 | 107 877 | 114 747 | 122 998 | 131 884 | 141 430 | 151 668 | 162 623 | 174 333 | 186 817 |
-| Anlaufstufe 1 | 75 893 | 80 730 | 86 022 | 91 800 | 97 311 | 104 130 | 110 732 | 118 693 | 127 266 | 136 479 | 146 359 | 156 933 | 168 230 | 180 280 |
-| Anlaufstufe 2 | 73 198 | 77 856 | 82 961 | 88 527 | 93 809 | 100 381 | 107 490 | 114 388 | 122 650 | 131 529 | 141 049 | 151 240 | 162 130 | 173 741 |
+| Erfahrungsstufe 8 | 101 077 | 107 601 | 113 955 | 121 747 | 130 226 | 139 421 | 149 373 | 160 113 | 171 679 | 184 108 | 197 435 | 211 700 | 226 938 | 243 192 |
+| Erfahrungsstufe 7 | 98 335 | 104 680 | 111 627 | 118 417 | 126 665 | 135 610 | 145 288 | 155 734 | 166 984 | 179 073 | 192 036 | 205 908 | 220 733 | 236 543 |
+| Erfahrungsstufe 6 | 95 593 | 101 759 | 108 510 | 115 088 | 123 103 | 131 796 | 141 202 | 151 358 | 162 290 | 174 037 | 186 638 | 200 120 | 214 528 | 229 892 |
+| Erfahrungsstufe 5 | 93 638 | 98 836 | 105 395 | 111 760 | 119 540 | 127 985 | 137 119 | 146 979 | 157 595 | 169 004 | 181 240 | 194 333 | 208 320 | 223 242 |
+| Erfahrungsstufe 4 | 90 895 | 95 918 | 102 277 | 109 219 | 115 981 | 124 173 | 133 037 | 142 601 | 152 902 | 163 970 | 175 840 | 188 544 | 202 117 | 216 593 |
+| Erfahrungsstufe 3 | 88 155 | 93 785 | 99 162 | 105 890 | 112 421 | 120 360 | 128 952 | 138 223 | 148 206 | 158 937 | 170 439 | 182 755 | 195 912 | 209 942 |
+| Erfahrungsstufe 2 | 85 410 | 90 866 | 96 048 | 102 560 | 109 648 | 116 548 | 124 865 | 133 845 | 143 513 | 153 903 | 165 041 | 176 968 | 189 706 | 203 292 |
+| Erfahrungsstufe 1 | 82 669 | 87 943 | 93 718 | 99 232 | 106 086 | 112 738 | 120 781 | 129 467 | 138 818 | 148 866 | 159 645 | 171 178 | 183 501 | 196 644 |
+| Erfahrungsstufe 0 | 79 927 | 85 024 | 90 601 | 95 903 | 102 528 | 109 711 | 116 698 | 125 089 | 134 126 | 143 834 | 154 246 | 165 388 | 177 297 | 189 993 |
+| Anlaufstufe 1 | 77 183 | 82 102 | 87 484 | 93 361 | 98 965 | 105 900 | 112 614 | 120 711 | 129 430 | 138 799 | 148 847 | 159 601 | 171 090 | 183 345 |
+| Anlaufstufe 2 | 74 442 | 79 180 | 84 371 | 90 032 | 95 404 | 102 087 | 109 317 | 116 333 | 124 735 | 133 765 | 143 447 | 153 811 | 164 886 | 176 695 |
 
 [^1]: OS 55, 249.
 [^2]: SR 412.10.
@@ -2911,20 +2885,23 @@ Verwaltungsdirektor/in des Universitätsspitals
 [^9]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
 [^10]: LS 432.11.
 [^11]: LS 432.111.
-[^12]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^13]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^14]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^15]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^16]: SR 832.20.
-[^17]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^18]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
-[^19]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^20]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^21]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
-[^22]: Text siehe OS 55, 296.
-[^23]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^24]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^25]: Fassung gemäss RRB vom 5. Dezember 2007 (OS 62, 561). In Kraft seit 1. Januar 2008.
-[^26]: Aufgehoben; OS 48, 389.
-[^27]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^28]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^12]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^13]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^14]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^15]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^16]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^17]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^18]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
+[^19]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^20]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
+[^21]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^22]: SR 832.20.
+[^23]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^24]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
+[^25]: Text siehe OS 55, 296.
+[^26]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^27]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^28]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^29]: Aufgehoben; OS 48, 389.
+[^30]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^31]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
