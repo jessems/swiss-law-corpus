@@ -4,8 +4,8 @@ sr: "817.022.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/801"
 title: "Verordnung des EDI vom 23. November 2005 über Lebensmittel tierischer Herkunft"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20080401-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/801/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-801-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.108
 
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -371,20 +371,13 @@ Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 
 5
 
 817.022.108
-b.
 
 Lebensmittel und Gebrauchsgegenstände
 
-einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
-1. «Fleisch» oder branchenübliche Bezeichnung der Fleischstücke für
-Fleisch,
-2. «Fleischzubereitung (oder branchenübliche Bezeichnung der Fleischstücke) zum Gekochtessen» für Fleischzubereitungen, die vor dem Verzehr erhitzt werden müssen (für rohe Hackfleischwaren, rohe Würste
-usw.),
-2bis.14 «Fleischzubereitung (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fleischzubereitungen die roh gegessen werden können (Tatar usw.),
-3. «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Gekochtessen» für Fleischerzeugnisse, die vor dem Verzehr erhitzt werden müssen (rohe Kochpökelwaren usw.),
-4. «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) zum Rohessen» für Fleischerzeugnisse, die roh gegessen werden können (Rohpökelwaren, Rohwurstwaren usw.),
-5. «Fleischerzeugnis (oder branchenübliche Bezeichnung der Fleischstücke) gekocht» für alle gekochten Fleischerzeugnisse (für Kochpökelwaren, Brühwürste und Brühwurstwaren, Kochwürste und Kochwurstwaren, Pasteten, Terrinen, Mousse usw.).
-
+b.14 einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
+1. «Fleisch» oder branchenübliche Bezeichnung der Fleischstücke,
+2. «Fleischzubereitung» oder branchenübliche Bezeichnung der Fleischstücke gefolgt vom Begriff «-zubereitung»,
+3. «Fleischerzeugnis» oder branchenübliche Bezeichnung der Fleischstücke gefolgt vom Begriff «-erzeugnis».
 2 Kann das Produkt keiner der in Absatz 1 Buchstabe b genannten Produktegruppen
 
 zugeordnet werden, so muss stattdessen die Herstellungstechnologie oder die Art der
@@ -394,37 +387,30 @@ Behandlung angegeben werden.
 sen fleischfremde, nicht übliche Zutaten zusätzlich angegeben werden.
 4 An Stelle einer Sachbezeichnung nach Absatz 1 darf nur bei folgenden Fleisch-
 
-erzeugnissen die nachstehende Bezeichnung als Sachbezeichnung verwendet werden: (Rahm-)Blutwurst, Bündnerfleisch, Cervelas, (Bauern-, Deli-)Fleischkäse,
-Kalbsbratwurst, Landjäger, Leberwurst, Lyoner, Mortadella, Rohessspeck, Rohschinken, Salami (Milano, Nostrano, Varzi), (Bauern-, Hinter-, Koch-, Model-)Schinken, Schüblig, Schweinsbratwurst, Tessiner Trockenfleisch, Walliser
-Trockenfleisch, Wienerli.15
+erzeugnissen die nachstehende Bezeichnung als Sachbezeichnung verwendet werden: (Rahm-)Blutwurst, Bündnerfleisch, Cervelas, (Bauern-, Deli-)Fleischkäse, Kalbsbratwurst, Landjäger, Leberwurst, Lyoner, Mortadella, Rohessspeck, Rohschinken,
+Salami (Milano, Nostrano, Varzi), (Bauern-, Hinter-, Koch-, Model-)Schinken, Schüblig, Schweinsbratwurst, Tessiner Trockenfleisch, Walliser Trockenfleisch, Wienerli.15
 5 Ein Hinweis auf die Tierarten ist nicht erforderlich bei Fleischerzeugnissen, die
 
 ausschliesslich aus Fleisch von Tieren der Rinder- oder Schweinegattung zusammengesetzt sind, sowie bei Verwendung einer allgemein üblichen Bezeichnung nach
 Absatz 4. Wird in der Sachbezeichnung auf eine der beiden Tierarten hingewiesen,
 so muss deren Fleischanteil mehr als 50 Massenprozent des im Fleischerzeugnis
 verarbeiteten Fleisches betragen.
-
-14
-15
-
-6
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
 Art. 9
-
-817.022.108
 
 Übrige Kennzeichnung
 
 1 Die Zutaten aus Fleisch in Fleischzubereitungen und -erzeugnissen müssen im
 
 Verzeichnis der Zutaten wie folgt angegeben werden:
+
+14
+15
+16
+17
+18
+
+6
+
 a.
 
 Skelettmuskeln: «…16-Fleisch»; werden die für diese Zutat in Anhang 1
@@ -440,6 +426,17 @@ Innereien (Organe): «…17 (Angabe des Organs)»;
 c.
 
 Fettgewebe: «…18-Fett»;
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Tierart
+Tierart
+Tierart
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 d.
 
@@ -465,10 +462,25 @@ gefärbte oder mit Tauchmasse behandelte Wursthüllen: «gefärbte Hülle».
 
 4 Bei
 
-Hackfleisch, Fleischzubereitungen oder Fleischerzeugnissen zum Gekochtessen und bei Fleischzubereitungen mit Separatorenfleisch, die zur Abgabe an
-Konsumentinnen und Konsumenten bestimmt sind, ist auf der Verpackung und der
-Umhüllung darauf hinzuweisen, dass die Erzeugnisse vor dem Verzehr vollständig
-erhitzt werden müssen.20
+den folgenden Lebensmitteln ist auf der Verpackung und der Umhüllung
+darauf hinzuweisen, dass die Erzeugnisse vor dem Verzehr vollständig erhitzt werden müssen:
+a.
+
+Hackfleisch und Fleischzubereitungen, die zum Verzehr in durcherhitztem
+Zustand bestimmt sind;
+
+b.
+
+Fleischerzeugnisse aus Geflügelfleisch, die zum Verzehr in durcherhitztem
+Zustand bestimmt sind;
+
+c.
+
+Hackfleisch von Geflügel oder Pferden;
+
+d.
+
+Fleischzubereitungen mit Separatorenfleisch.20
 
 5 Bei Fleisch, Fleischzubereitungen und -erzeugnissen, die nicht für die Abgabe an
 
@@ -478,29 +490,9 @@ datiert werden. An Stelle des Mindesthaltbarkeitsdatums oder des Verbrauchsdatum
 kann angegeben werden:
 a.
 
-16
-17
-18
-19
-20
-21
-
 bei Fleisch: das Abpackdatum;
 
-Tierart
-Tierart
-Tierart
-Tierart
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-SR 817.022.21
-
-7
-
-817.022.108
 b.
-
-Lebensmittel und Gebrauchsgegenstände
 
 bei Fleischzubereitungen oder Fleischerzeugnissen: das Herstellungsdatum.22
 
@@ -511,6 +503,12 @@ Absatz 3 LKV.
 7 Bei Hackfleisch sind auf der Verpackung und der Umhüllung gemäss Anhang 1a
 
 zusätzlich folgende Angaben anzubringen:
+
+19
+20
+21
+22
+
 a.
 
 «Fettgehalt weniger als …»;
@@ -519,31 +517,58 @@ b.
 
 «Verhältnis zwischen Bindegewebe- und Fleischeiweiss weniger als …».23
 
+Tierart
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+7
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 8 Bei
 
 Fleisch nach Artikel 31 Absatz 2 Buchstabe b der Verordnung vom
 23. November 200524 über das Schlachten und die Fleischkontrolle, das keiner
-Trichinellenuntersuchung unterzogen wurde, muss bei der Abgabe an die Konsumentinnen und Konsumenten auf der Verpackung und der Umhüllung ein Kennzeichen nach Anhang 7 angebracht werden. Vorverpackte Fleischzubereitungen und
-Fleischerzeugnisse, die aus solchem Fleisch hergestellt wurden, sind ebenfalls so zu
-kennzeichnen.25
-9 Bei Hackfleisch und Fleischzubereitungen zum Gekochtessen, sowie bei Fleisch-
+Trichinellenuntersuchung unterzogen wurde, sowie daraus hergestellten Fleischzubereitungen und Fleischerzeugnissen muss mit geeigneten Massnahmen sichergestellt werden, dass sie nur für den nationalen Markt bestimmt sind. Diese müssen bei
+der Abgabe an die Konsumentinnen und Konsumenten auf der Verpackung oder der
+Umhüllung mit einem quadratischen Kennzeichen, in dem die Angabe «nur CH»
+enthalten ist, versehen sein. Fleischerzeugnisse, die offen zur Selbstbedienung
+angeboten werden, sind entsprechend zu kennzeichnen.25
+9 Hackfleisch
 
-erzeugnissen aus Geflügelfleisch zum Gekochtessen, welche den mikrobiologischen
-Kriterien für Salmonella spp. gemäss Anhang 1 der Hygieneverordnung des EDI
-vom 23. November 200526 entsprechen und nur für den Verkauf auf dem schweizerischen Markt bestimmt sind, muss bei der Abgabe an die Konsumentinnen und
-Konsumenten auf der Verpackung und der Umhüllung ein Kennzeichen nach Anhang 8 angebracht werden.27
+und Fleischzubereitungen sowie Fleischerzeugnisse aus Geflügelfleisch müssen auf der Verpackung und der Umhüllung mit einem quadratischen
+Kennzeichen, in dem die Angabe «nur CH» enthalten ist, gekennzeichnet sein, wenn
+sie:
+a.
+
+zum Verzehr in durcherhitztem Zustand bestimmt sind;
+
+b.
+
+den mikrobiologischen Kriterien für Salmonella spp. gemäss Anhang 1 der
+Hygieneverordnung des EDI vom 23. November 200526 entsprechen; und
+
+c.
+
+nur für den schweizerischen Markt bestimmt sind.27
 
 7. Abschnitt:28 Ausfuhrbeschränkungen
 Art. 9a
 Fleisch, Fleischzubereitungen und Fleischerzeugnisse, die nach Artikel 9 Absätze 8
 und 9 gekennzeichnet sind, dürfen nicht in folgende Staaten ausgeführt werden:
 
-22
 23
 24
 25
+
 26
 27
+
 28
 
 8
@@ -555,21 +580,6 @@ Staaten der Europäischen Union und des europäischen Wirtschaftsraums;
 b.
 
 Vereinigte Staaten von Amerika;
-
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-SR 817.190
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-SR 817.024.1
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
 
 c.
 
@@ -590,6 +600,21 @@ San Marino;
 g.
 
 Andorra.
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+SR 817.190
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4949). Fassung
+gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+SR 817.024.1
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4949). Fassung
+gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+Lebensmittel tierischer Herkunft
 
 817.022.108
 
@@ -654,12 +679,6 @@ tel bestimmt sind oder die einem Gerbungsprozess unterzogen wurden, ist verboten
 
 aufweisen.
 
-9
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 2. Abschnitt: Kollagen
 Art. 12
 
@@ -681,6 +700,11 @@ Häute und Felle von als Nutztieren gehaltenen Wiederkäuern;
 b.
 
 Schweinehäute und -knochen;
+9
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
 
 c.
 
@@ -725,10 +749,6 @@ aus dem Wasser ernähren.
 2 Lebende Muscheln müssen folgende Merkmale aufweisen, die auf Frischezustand
 
 und Lebensfähigkeit schliessen lassen:
-10
-
-Lebensmittel tierischer Herkunft
-
 a.
 
 schmutzfreie Schalen;
@@ -741,8 +761,6 @@ c.
 
 normale Mengen von Schalenflüssigkeit.
 
-817.022.108
-
 3 Konsumentengerechte
 
 Einzelverpackungen lebender Muscheln müssen bis zur
@@ -750,32 +768,16 @@ Abgabe an Konsumenten und Konsumentinnen fest verschlossen sein.
 
 4 Austern müssen mit der konkaven Seite nach unten umhüllt oder verpackt sein.
 
-Art. 16
+10
 
-Sachbezeichnung
+Lebensmittel tierischer Herkunft
 
-1 Die Sachbezeichnung für lebende Muscheln, lebende Stachelhäuter, lebende Man-
+817.022.108
 
-teltiere und lebende Meeresschnecken muss sich zusammensetzen aus:
-a.
-
-einem Hinweis auf die Tierart;
-
-b.
-
-einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
-1. «…29zum Gekochtessen» für lebende Muscheln, lebende Stachelhäuter,
-lebende Manteltiere und lebende Meeresschnecken, die vor dem Verzehr erhitzt werden müssen (Muscheln, Meeresschnecken, Seewalzen,
-Seegurken usw.),
-2. «…30zum Rohessen» für lebende Muscheln, die roh gegessen werden
-können (Austern usw.).
-
-2 Auf die Nennung der Tierart nach Absatz 1 Buchstabe a kann verzichtet werden,
-
-wenn sie in der Bezeichnung nach Buchstabe b aufgeführt wird.
+Art. 1629
 Art. 17
 
-Übrige Kennzeichnung
+Kennzeichnung30
 
 1 Bei
 
@@ -798,18 +800,6 @@ se Tiere müssen zum Zeitpunkt des Verkaufs lebend sein».
 
 von Verpackungen und Umhüllungen lebender Muscheln, die keine
 konsumgerechten Einzelpackungen sind, müssen vom Einzelhändler nach Aufteilung des Inhalts der Sendung für mindestens 60 Tage aufbewahrt werden.
-
-29
-30
-
-Tierart oder branchenübliche Bezeichnung
-Tierart oder branchenübliche Bezeichnung
-
-11
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
 
 5. Kapitel: Fischereierzeugnisse
 Art. 18
@@ -838,7 +828,21 @@ in ihrer anatomischen Beschaffenheit verändert wurden.
 Fischereierzeugnisse sind Fischereierzeugnisse, die aus frischen,
 zubereiteten oder verarbeiteten Fischereierzeugnissen und aus weiteren Zutaten
 bestehen können.
+
+29
+30
+
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6037).
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+
+11
+
+817.022.108
 Art. 19
+
+Lebensmittel und Gebrauchsgegenstände
 
 Sachbezeichnung
 
@@ -848,37 +852,13 @@ a.
 
 einem Hinweis auf die Tierart;
 
-b.
-
-einer der folgenden Bezeichnungen, entsprechend der Eigenart des Produktes:
-1. «Fischereierzeugnis (oder branchenübliche Bezeichnung) zum Gekochtessen», für Fischereierzeugnisse die vor dem Verzehr erhitzt werden
-müssen (Forelle, Egli, Fischfilets, rohe Krebstiere usw.),
-2.31 «Fischereierzeugnis (oder branchenübliche Bezeichnung) zum Rohessen» für Fischereierzeugnisse, die roh gegessen werden können (geräucherter Lachs, Sushi, Rollmops, Schillerlocken usw.),
-3.32 «Fischereierzeugnis (oder branchenübliche Bezeichnung) gekocht» für
-alle gekochten Fischereierzeugnisse (gekochte Krebstiere, gekochte
-Muscheln, Surimi usw.).
-
+b.31 der Bezeichnung «Fischereierzeugnis» oder einer branchenüblichen Bezeichnung.
 2 In
 
 der Sachbezeichnung von Fischereierzeugnissen müssen fischfremde, nicht
-übliche Zutaten zusätzlich angegeben werden.33
+übliche Zutaten zusätzlich angegeben werden.32
 
-31
-32
-33
-
-12
-
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
-Art. 2034
-
-817.022.108
+Art. 2033
 
 Übrige Kennzeichnung sowie Verpackung
 
@@ -889,7 +869,7 @@ Dies gilt nicht für kleine Mengen von Erzeugnissen, die von Fischern oder Aquak
 
 2 Fischereierzeugnissen, welche nach Artikel 42 der Hygieneverordnung des EDI
 
-vom 23. November 200535 behandelt wurden, muss beim Inverkehrbringen eine
+vom 23. November 200534 behandelt wurden, muss beim Inverkehrbringen eine
 Bescheinigung des Herstellers beigelegt werden, aus der hervorgeht, welcher Art
 von Behandlung sie unterzogen wurden. Davon ausgenommen ist die direkte Abgabe an Konsumentinnen und Konsumenten.
 3 Fischereierzeugnisse der Familie der Gempylidae, insbesondere Ruvettus pretiosus
@@ -918,18 +898,33 @@ kende Toxine enthalten, dürfen nicht in Verkehr gebracht werden.
 2 Ausgenommen sind Fischereierzeugnisse aus Muscheln, Stachelhäutern, Mantel-
 
 tieren und Meeresschnecken, die die Anforderungen der Verordnung (EG)
-Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 200436 mit
+
+31
+32
+33
+34
+
+12
+
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
+UeB dieser Änd. am Schluss dieses Textes.
+SR 817.024.1
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
+
+Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 200435 mit
 spezifischen Hygienevorschriften für Lebensmittel tierischer Herkunft erfüllen.
 3 Unverarbeitete Fischereierzeugnisse der nachfolgenden Artenkategorien gelten als
 
 untauglich zum Genuss für Menschen, wenn die organoleptische Prüfung Zweifel an
 der Frische des Erzeugnisses aufkommen lässt und chemische Kontrollen ergeben,
 dass die Grenzwerte für flüchtige Basenstickstoffe (TVB-N) überschritten wurden:
-
-34
-35
-36
-
 a.
 
 Sebastes spp., Helicolenus dactylopterus, Sebastichthys capensis;
@@ -938,21 +933,9 @@ b.
 
 Arten der Familie der Pleuronectidae (mit Ausnahme des Heilbutts: Hippoglossus spp.);
 
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
-UeB dieser Änd. am Schluss dieses Textes.
-SR 817.024.1
-ABl. L 226 vom 25.06.2004, S. 22–82. Der Text dieser Verordnung kann beim Bundesamt für Gesundheit eingesehen, beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen oder unter der Internetadresse http://www.europa.eu.int/eurolex/de/index.html
-abgerufen werden.
-
-13
-
-817.022.108
 c.
 
-Lebensmittel und Gebrauchsgegenstände
-
-Salmo salar, Arten der Familie der Merluciidae und der Familie der Gadidae.37
+Salmo salar, Arten der Familie der Merluciidae und der Familie der Gadidae.36
 
 6. Kapitel: Schnecken und Froschschenkel
 Art. 22
@@ -986,25 +969,32 @@ der Ranidae).
 2 Sie müssen im Querschnitt hinter den Vordergliedmassen abgetrennt, ausgeweidet
 
 und enthäutet sein.
-Art. 24
+Art. 2437
 
 Sachbezeichnung
 
-1 Die Sachbezeichnung für Schnecken und Froschschenkel muss sich zusammenset-
+Die Sachbezeichnung für Schnecken und Froschschenkel muss einen Hinweis auf
+die Tierart enthalten.
 
-zen aus:
-a.
+35
 
-einem Hinweis auf die Tierart;
+36
+37
 
-b.
+ABl. L 226 vom 25.06.2004, S. 22–82. Der Text dieser Verordnung kann beim Bundesamt für Gesundheit eingesehen, beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen oder unter der Internetadresse http://www.europa.eu.int/eurolex/de/index.html
+abgerufen werden.
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
 
-einer Bezeichnung: «…38 zum Gekochtessen» für Schnecken und Froschschenkel, die vor dem Verzehr erhitzt werden müssen.
+13
 
-2 Auf die Nennung der Tierart nach Absatz 1 Buchstabe a kann verzichtet werden,
-
-wenn sie in der Bezeichnung nach Buchstabe b aufgeführt wird.
+817.022.108
 Art. 25
+
+Lebensmittel und Gebrauchsgegenstände
 
 Kontrolle
 
@@ -1017,19 +1007,6 @@ unterzogen werden.
 
 Schnecken nicht für den menschlichen Konsum verwendet werden.
 
-37
-38
-
-14
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Tierart oder branchenübliche Bezeichnung
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-
 7. Kapitel: Milch
 1. Abschnitt: Definitionen und Grundsätze
 Art. 26
@@ -1041,7 +1018,7 @@ molken werden.
 mit ähnlicher Wirkung unterzogen wurde.
 3 Milch gilt als genussfertig, wenn sie einer Behandlung nach Artikel 49 der Hygie-
 
-neverordnung des EDI vom 23. November 200539 unterzogen worden ist.
+neverordnung des EDI vom 23. November 200538 unterzogen worden ist.
 
 2. Abschnitt: Anforderungen
 Art. 27
@@ -1055,7 +1032,13 @@ a.
 Vollmilch muss einen Fettgehalt von mindestens 35 g pro Kilogramm aufweisen. Der Fettgehalt darf weder durch Hinzufügung oder Entnahme von
 Milchfett noch durch Mischung mit im Fettgehalt veränderter Milch geändert werden.
 
-abis.40 Standardisierte Vollmilch muss einen Fettgehalt von mindestens 35 g, jedoch weniger als 50 g pro Kilogramm aufweisen.
+abis.39 Standardisierte Vollmilch muss einen Fettgehalt von mindestens 35 g, jedoch weniger als 50 g pro Kilogramm aufweisen.
+
+38
+39
+
+14
+
 b.
 
 Teilentrahmte Milch muss einen Fettgehalt von mehr als 5 g, jedoch weniger
@@ -1075,6 +1058,12 @@ e.
 Rahmangereicherte Milch (fettangereicherte Milch) muss einen Fettgehalt
 von mindestens 50 g pro Kilogramm und weniger als 150 g pro Kilogramm
 aufweisen.
+SR 817.024.1
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 2 Die Einstellung des Fettgehaltes darf nur über die Zugabe oder Wegnahme von
 
@@ -1086,18 +1075,6 @@ Art. 28
 Vollmilch
 
 Vollmilch muss:
-39
-40
-
-SR 817.024.1
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-15
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 a.
 
 bei einem Fettgehalt von 35 g pro Kilogramm und einer Temperatur von
@@ -1132,7 +1109,7 @@ zulässig.
 se in Glukose und Galaktose gestattet.
 
 3. Abschnitt: Kennzeichnung
-Art. 3041
+Art. 3040
 
 Sachbezeichnung für genussfertige Milch
 
@@ -1144,20 +1121,23 @@ Artikel 27 Absatz 1 zu verwenden.
 2 Vollmilch nach Artikel 27 Absatz 1 Buchstabe a kann zusätzlich einen Hinweis
 
 wie «mit natürlichem Fettgehalt» tragen.
-Art. 3142
+
+40
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+15
+
+817.022.108
+Art. 3141
+
+Lebensmittel und Gebrauchsgegenstände
 
 Übrige Kennzeichnung für genussfertige Milch
 
-1 Bei genussfertiger Milch sind zusätzlich zu den Angaben nach Artikel 2 LKV43
+1 Bei genussfertiger Milch sind zusätzlich zu den Angaben nach Artikel 2 LKV42
 
 anzugeben:
-
-41
-42
-43
-
-16
-
 a.
 
 die Art der Behandlung; Abkürzungen wie «Past», «Hochpast», «UHT» oder
@@ -1168,14 +1148,6 @@ b.
 der Fettgehalt als «Gramm pro Kilogramm» oder als Prozentangabe («%»);
 bei Vollmilch nach Artikel 27 Absatz 1 Buchstabe a ist die Angabe des
 Mindestfettgehaltes zulässig;
-
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-SR 817.022.21
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
 
 c.
 
@@ -1202,15 +1174,37 @@ Art. 32
 
 1 Wird Rohmilch vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach
 
-Artikel 2 LKV44 anzugeben:
-a.45 ein Hinweis auf die Lagertemperatur;
-b.46 ein Hinweis, dass es sich um Rohmilch handelt, die vor dem Konsum auf
+Artikel 2 LKV43 anzugeben:
+a.44 ein Hinweis auf die Lagertemperatur;
+b.45 ein Hinweis, dass es sich um Rohmilch handelt, die vor dem Konsum auf
 mindestens 70 °C erhitzt werden muss.
-c.47 der Hinweis «vor Licht geschützt aufbewahren».
+c.46 der Hinweis «vor Licht geschützt aufbewahren».
 2 Wird Rohmilch offen abgegeben, so hat die Abgabestelle die Konsumentinnen und
 
 Konsumenten in geeigneter Form zu informieren, dass die Rohmilch nicht genussfertig ist und vor dem Konsum auf mindestens 70 °C erhitzt werden muss. Zudem ist
 die Abgabestelle verpflichtet, über die Haltbarkeit und die Aufbewahrungsbedingungen von Rohmilch zu informieren.
+
+41
+42
+43
+44
+45
+46
+
+16
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+SR 817.022.21
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 8. Kapitel: Milchprodukte
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1228,28 +1222,11 @@ Art. 34
 Milchprodukte mit milchfremden Zutaten
 
 Milchprodukte dürfen höchstens 300 g milchfremde Zutaten pro Kilogramm enthalten. Die milchfremden Zutaten dürfen die Milchbestandteile weder ganz noch teilweise funktionell ersetzen.
-44
-45
-46
-47
-
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-17
-
-817.022.108
 Art. 35
-
-Lebensmittel und Gebrauchsgegenstände
 
 Kennzeichnung
 
-1 Für Milchprodukte sind zusätzlich zu den Angaben nach Artikel 2 LKV48 an-
+1 Für Milchprodukte sind zusätzlich zu den Angaben nach Artikel 2 LKV47 an-
 
 zugeben:
 a.
@@ -1257,8 +1234,8 @@ a.
 der Fettgehalt im Milchanteil als Gramm pro Kilogramm, Gramm pro
 100 Gramm oder als Prozentangabe («%»);
 
-b.49 wenn sie kühl gelagert werden: ein Hinweis auf die Lagertemperatur;
-c.50 die Art der Hitzebehandlung.
+b.48 wenn sie kühl gelagert werden: ein Hinweis auf die Lagertemperatur;
+c.49 die Art der Hitzebehandlung.
 2 Produktspezifische Kennzeichnungsvorschriften bleiben vorbehalten.
 3 Bei Erzeugnissen von höchstens 20 g je Einheit, welche in Mehrfachpackungen
 
@@ -1268,11 +1245,30 @@ die Angaben nach Artikel 2 Absatz 1 Buchstaben a, n und o LKV.
 4 Milchprodukte, die mit Rohmilch nach Artikel 26 Absatz 2 hergestellt wurden, und
 
 bei denen der Herstellungsprozess keinerlei Hitzebehandlung oder physikalische
-oder chemische Behandlung umfasst, sind als «mit Rohmilch hergestellt» zu kennzeichnen.51
+oder chemische Behandlung umfasst, sind als «mit Rohmilch hergestellt» zu kennzeichnen.50
 5 Auf
 
 bei der Herstellung verwendete spezifische Mikroorganismen darf hingewiesen werden, wenn sie im Endprodukt in einer Menge von mindestens 1 Million
 koloniebildenden Einheiten (KbE) pro Gramm vorliegen.
+
+47
+48
+49
+50
+
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+17
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
 
 2. Abschnitt: Käse
 Art. 36
@@ -1292,26 +1288,6 @@ genussfertig ist; dazu gehören namentlich Quark, Mozzarella, Hüttenkäse, Fris
 
 ten Zeit und unter definierten Bedingungen gereift worden ist; dazu gehören namentlich Käse mit schimmelgereifter Rinde, mit geschmierter Rinde, mit trockener Rinde
 oder auch rindenlos gereifter Käse.
-
-48
-49
-50
-51
-
-18
-
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-817.022.108
-
-Lebensmittel tierischer Herkunft
-
 4 Bei der Herstellung von gereiftem Käse dürfen nebst den Stoffen nach Artikel 37
 
 lediglich Milchbestandteile zugegeben werden.
@@ -1334,7 +1310,7 @@ die Verwendung von Verarbeitungshilfsstoffen (Art. 16 LGV) und von Speisesalz.
 a.
 
 die Behandlung mit Spirituosen nach den Artikeln 57–77 der Verordnung
-des EDI vom 23. November 200552 über alkoholische Getränke sowie mit
+des EDI vom 23. November 200551 über alkoholische Getränke sowie mit
 Wein, Obstwein und Essig;
 
 b.
@@ -1352,6 +1328,11 @@ Fettgehalts- und Festigkeitsstufen
 1 Käse wird nach dem Fettgehalt in der Trockenmasse (Fett i. T.) in folgende Fett-
 
 gehaltsstufen eingeteilt:
+
+51
+
+18
+
 a.
 
 Doppelrahmkäse
@@ -1375,6 +1356,12 @@ d.
 Dreiviertelfettkäse
 
 350–449 g/kg;
+
+SR 817.022.110
+
+817.022.108
+
+Lebensmittel tierischer Herkunft
 
 e.
 
@@ -1425,27 +1412,14 @@ mehr als 650 g/kg.
 
 Bei der Frischkäsegallerte muss der wff-Wert mehr als 880 und höchstens 890 g/kg
 betragen.
-52
+Art. 3952
 
-SR 817.022.110
+Anforderungen an Käse mit Ursprungbezeichnung oder
+geschützter geografischer Angabe
 
-19
-
-817.022.108
-Art. 39
-
-Lebensmittel und Gebrauchsgegenstände
-
-Anforderungen an Käse mit Ursprungbezeichnung oder geschützter
-geografischer Angabe53
-
-1 Für Käse, der als geschützte Ursprungsbezeichnung oder geschützte geografische
-
-Angabe nach der GUB/GGA-Verordnung vom 28. Mai 199754 eingetragen ist,
-gelten zusätzlich die spezifischen Vorschriften des hinterlegten Pflichtenheftes.55
-2 Für Walliser Raclettekäse gelten die Anforderungen nach Anhang 3.56
-3 ... 57
-
+Für Käse, der als geschützte Ursprungsbezeichnung oder geschützte geografische
+Angabe nach der GUB/GGA-Verordnung vom 28. Mai 199753 eingetragen ist,
+gelten zusätzlich die spezifischen Vorschriften des hinterlegten Pflichtenheftes.
 Art. 40
 
 Kennzeichnung
@@ -1455,12 +1429,18 @@ Kennzeichnung
 darf an Stelle einer Sachbezeichnung eine Käsebezeichnung tragen. Als
 solche gelten Ursprungs- und Herkunftsbezeichnungen sowie Herkunftsangaben.
 
-2 Für Walliser Raclettekäse gelten die Vorschriften nach Artikel 39 Absatz 2.58
-2bis Einer Herkunftsangabe muss die Sachbezeichnung «Käse» beigefügt werden.59
+2 …54
+2bis Einer Herkunftsangabe muss die Sachbezeichnung «Käse» beigefügt werden.55
 3 Käse mit einer Fantasiebezeichnung oder einer nicht geschützten Käsebezeichnung
 
 muss die Sachbezeichnung «Käse» tragen.
-4 Zusätzlich zu den Angaben nach Artikel 2 LKV60 sind anzugeben:
+4 Zusätzlich zu den Angaben nach Artikel 2 LKV56 sind anzugeben:
+
+52
+53
+54
+55
+56
 
 a.
 
@@ -1476,63 +1456,41 @@ c.
 bei gereiftem Käse: die Festigkeitsstufe (hart, halbhart usw.) nach Artikel 38
 Absatz 2;
 
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+SR 910.12
+Aufgehoben durch Ziff. I der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6037).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+SR 817.022.21
+
+19
+
+817.022.108
 d.
 
-...61
+Lebensmittel und Gebrauchsgegenstände
 
-e.62
+…57
 
-die Bezeichnung «mit Rohmilch hergestellt», sofern ein Teil der bei der
+e.58 die Bezeichnung «mit Rohmilch hergestellt», sofern ein Teil der bei der
 Herstellung verwendeten Milch der Definition von Rohmilch nach Artikel 26 Absatz 2 entspricht und der Herstellungsprozess keinerlei Hitzebehandlung oder physikalische oder chemische Behandlung umfasst;
 
 f.
 
-... 63
+… 59
 
 5 Die Bezeichnung «aus thermisierter Milch» kann verwendet werden, wenn die für
 
 die Käseherstellung verwendete Milch auf eine Temperatur von über 40 °C und
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-
-20
-
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-SR 910.12
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-SR 817.022.21
-Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit 1. Jan.
-2007(AS 2006 4949).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
-UeB dieser Änd. am Schluss dieses Textes.
-Augehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-
 weniger als 72 °C während mindestens 15 Sekunden erwärmt wurde und die Milch
-einen positiven Phosphatasetest aufweist.64
+einen positiven Phosphatasetest aufweist.60
 5bis Die Bezeichnung «pasteurisiert» oder «aus pasteurisierter Milch» kann verwendet werden, wenn die Milch oder die Käsemasse zu einem Zeitpunkt des Herstellungsprozesses eine der Pasteurisation nach Artikel 49 Absatz 1 Buchstabe a der
-Hygieneverordnung des EDI vom 23. November 200565 entsprechende Hitzebehandlung erfahren hat.66
+Hygieneverordnung des EDI vom 23. November 200561 entsprechende Hitzebehandlung erfahren hat.62
 5ter In Abweichung von Absatz 4 Buchstabe e kann, wenn die gesamte für die Käse-
 
 fabrikation verwendete Milchmenge Rohmilch gemäss Definition nach Artikel 26
-Absatz 2 ist, in geeigneter Weise darauf hingewiesen werden.67
+Absatz 2 ist, in geeigneter Weise darauf hingewiesen werden.63
 6 An Stelle des Fettgehalts nach Artikel 35 Absatz 1 Buchstabe a ist die Fettgehalts-
 
 stufe nach Artikel 38 Absatz 1 anzugeben.
@@ -1541,9 +1499,21 @@ Art. 41
 Stempeln der Käserinde
 
 Zum Stempeln von Käserinde dürfen verwendet werden:
+
+57
+58
+59
+60
+61
+62
+63
+64
+
+20
+
 a.
 
-die gemäss Zusatzstoffverordnung vom 23. November 200568 zum Färben
+die gemäss Zusatzstoffverordnung vom 23. November 200564 zum Färben
 von Lebensmitteln zugelassenen Zusatzstoffe;
 
 b.
@@ -1554,6 +1524,24 @@ c.
 
 Methylviolett B (CI-Nr. 42535).
 
+Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
+UeB dieser Änd. am Schluss dieses Textes.
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+SR 817.024.1
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
+UeB dieser Änd. am Schluss dieses Textes.
+SR 817.022.31
+
+817.022.108
+
+Lebensmittel tierischer Herkunft
+
 Art. 42
 
 Geriebener Käse und Käsemischungen
@@ -1561,7 +1549,7 @@ Geriebener Käse und Käsemischungen
 1 Geriebener
 
 Käse und Käsemischungen für Fondue, Käsekuchen und ähnliche
-Produkte dürfen nur Käse enthalten.69
+Produkte dürfen nur Käse enthalten.65
 
 2 Das Mitreiben von Käserinde ist verboten.
 
@@ -1572,30 +1560,6 @@ Käsezubereitungen
 
 1 Käsezubereitungen sind Produkte aus Käse mit Zutaten.
 2 Der Anteil an Käse muss mehr als 500 g pro Kilogramm betragen.
-
-64
-65
-66
-67
-68
-69
-
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-SR 817.024.1
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009). Siehe auch die
-UeB dieser Änd. am Schluss dieses Textes.
-SR 817.022.31
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-21
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
 
 Art. 44
 
@@ -1658,7 +1622,18 @@ Regel unter Verwendung von Schmelzsalzen, hergestellt werden.
 werden:
 a.
 
+65
+
 Milch und Milchprodukte;
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+21
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
 
 b.
 
@@ -1715,23 +1690,6 @@ Vollfett
 500
 
 400
-
-22
-
-817.022.108
-
-Lebensmittel tierischer Herkunft
-
-Fettgehaltsstufe
-
-mindestens
-Fett i.T. in g/kg
-
-Schmelzkäse
-mind. T in g/kg
-
-Streichschmelzkäse
-mind. T in g/kg
 
 Dreiviertelfett
 
@@ -1798,6 +1756,8 @@ Trinkwasser.
 
 8 Für die Zusammensetzung gelten folgende Anforderungen:
 
+22
+
 a.
 
 Wird zusammen mit der Sachbezeichnung eine Ursprungsbezeichnung verwendet, so darf ausschliesslich der genannte Käse eingeschmolzen sein.
@@ -1808,12 +1768,15 @@ Wird zusammen mit der Sachbezeichnung eine Herkunftsbezeichnung verwendet, so mu
 des genannten Käses enthalten. Der übrige Käse muss dem genannten Käse
 ähnlich sein.
 
-c.
+Lebensmittel tierischer Herkunft
 
-Wird eine andere Käsebezeichnung verwendet, so muss die Schmelzmischung zu mehr als 500 g pro Kilogramm aus dem betreffenden Käse bestehen.
+c.
 
 Art. 46
 
+817.022.108
+
+Wird eine andere Käsebezeichnung verwendet, so muss die Schmelzmischung zu mehr als 500 g pro Kilogramm aus dem betreffenden Käse bestehen.
 Schmelzkäsezubereitungen
 
 1 Schmelzkäsezubereitungen bestehen aus Schmelzkäse und Zutaten.
@@ -1831,12 +1794,7 @@ b.
 
 bei weniger als 450 g/kg (Fett i.T.): mindestens 200 g pro Kilogramm.
 
-23
-
-817.022.108
 Art. 47
-
-Lebensmittel und Gebrauchsgegenstände
 
 Kennzeichnung
 
@@ -1881,6 +1839,12 @@ c.
 
 «Doppelrahm»: mindestens 450 g Milchfett/kg.
 
+23
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 4 Sauerrahm (einschliesslich Crème fraîche) ist ein durch geeignete Mikroorganis-
 
 men gesäuerter, wärmebehandelter Rahm.
@@ -1888,7 +1852,7 @@ men gesäuerter, wärmebehandelter Rahm.
 
 Rahm ist ein Rahm, der durch Verdickungsmittel dickflüssig bis
 streichbar geworden ist. Für verdickten Rahm gelten die Absätze 1, 2 und 4 sinngemäss.
-Art. 4970
+Art. 4966
 
 Kennzeichnung
 
@@ -1897,20 +1861,10 @@ Kennzeichnung
 zeichnungen zu verwenden.
 2 Wird Rohrahm vorverpackt abgegeben, so sind zusätzlich zu den Angaben nach
 
-Artikel 2 LKV71 anzugeben:
+Artikel 2 LKV67 anzugeben:
 a.
-70
-71
-
-24
 
 ein Hinweis auf die Lagertemperatur;
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-SR 817.022.21
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
 
 b.
 
@@ -1943,11 +1897,27 @@ Erzeugnisse in Form einer festen, plastischen Emulsion, überwiegend vom Typ
 Wasser in Öl, ausschliesslich bestehend aus Milch oder bestimmten Milchprodukten
 mit Fett als wesentlichem Wertbestandteil; andere zu ihrer Herstellung notwendige
 Stoffe dürfen zugesetzt werden, sofern diese Stoffe nicht dazu bestimmt sind, einen
-Milchbestandteil ganz oder teilweise zu ersetzen.72
+Milchbestandteil ganz oder teilweise zu ersetzen.68
 
 3 Butterzubereitungen sind Mischungen von Butter mit Zutaten, die eine deutliche
 
 Veränderung der sensorischen Eigenschaften ergeben.
+
+66
+67
+68
+
+24
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+817.022.108
+
+Lebensmittel tierischer Herkunft
+
 4 entwässerte Butter ist ein Butterprodukt, das ausser Milchfett Milchbestandteile
 
 und Wasser nur noch in Spuren enthält.
@@ -1961,8 +1931,6 @@ Süssrahmbutter und gesäuerte Butter
 1 Zur Herstellung von Süssrahmbutter darf ausschliesslich Rahm verwendet werden.
 2 Zur Herstellung von gesäuerter Butter dürfen verwendet werden:
 
-72
-
 a.
 
 Butter, die mit auf Milchbasis mikrobiell hergestelltem Milchsäurekonzentrat gesäuert wurde; oder
@@ -1971,15 +1939,7 @@ b.
 
 Sauerrahm.
 
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-25
-
-817.022.108
 Art. 52
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
@@ -2054,6 +2014,12 @@ c.
 2 Bei Milchstreichfetten ist die Sachbezeichnung mit der Angabe des Fettgehaltes in
 
 Prozenten zu ergänzen.
+25
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Werden Butter oder Milchstreichfette aus nicht wärmebehandelten Rohstoffen oder
 
 Zutaten hergestellt, so ist die Sachbezeichnung mit dem Hinweise «unpasteurisiert»
@@ -2066,17 +2032,7 @@ Sirtenrahm hergestellt worden ist.
 5 Sirtenrahmbutter, die in einer Käserei hergestellt worden ist, kann als «Käsereibut-
 
 ter» bezeichnet werden.
-6 ... 73
-73
-
-26
-
-Augehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-
+6 … 69
 7 Zur Herstellung von Lebensmitteln, die in der Sachbezeichnung einen Hinweis auf
 
 Butter tragen (z. B. Buttergebäck, Margarine mit Butter), darf als Zutat Butter jeder
@@ -2118,9 +2074,21 @@ Joghurt
 1 Joghurt wird durch Fermentation von Milch mit Lactobacillus delbrueckii ssp
 
 bulgaricus und Streptococcus thermophilus hergestellt.
+69
+
+26
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
+
+1bis Joghurt mit anderen Kulturen wird durch die Fermentation von Milch mit Streptococcus thermophilus und gesundheitlich unbedenklichen Lactobacillus-Species
+hergestellt.70
 2 Im Endprodukt müssen insgesamt mindestens 10 Millionen koloniebildende Ein-
 
-heiten der Mikroorganismen nach Absatz 1 je Gramm vorhanden sein.
+heiten der Mikroorganismen nach Absatz 1 oder 1bis je Gramm vorhanden sein.71
 3 Joghurt kann zusätzlich andere geeignete Mikroorganismen enthalten.
 4 Bezüglich des Milchfettgehaltes gilt für:
 
@@ -2141,15 +2109,18 @@ d.
 rahmangereichertes Joghurt, aus Milch und Rahm hergestellt: mindestens
 50 g pro Kilogramm.
 
-27
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
 5 Bei teilentrahmtem und bei rahmangereichertem Joghurt ist unmittelbar bei der
 
 Sachbezeichnung der Fettgehalt in Massenprozent anzugeben. Die Fettgehaltsangabe bezieht sich auf den Milchanteil.
+Art. 56a72
+
+Sachbezeichnung von Joghurt
+
+1 Joghurt nach Artikel 56 Absatz 1 ist als «Joghurt» zu bezeichnen.
+2 Joghurt mit anderer Kultur nach Artikel 56 Absatz 1bis ist als «Joghurt» ergänzt mit
+
+einem Ausdruck zu bezeichnen, welcher in geeigneter Art über die durch die spezifischen Lactobacilli erreichte Änderung der Eigenschaften des Joghurts Auskunft
+geben muss (z. B. «Joghurt mild»).
 Art. 57
 
 Kefir
@@ -2169,6 +2140,23 @@ Buttermilch, saure Buttermilch
 1 Buttermilch (süsse Buttermilch) ist die beim Butterungsprozess von ungesäuertem
 
 Rahm anfallende Flüssigkeit.
+70
+71
+72
+
+Eingefügt durch Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+Eingefügt durch Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6037).
+
+27
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Sie muss mindestens 80 g fettfreie Milchtrockenmasse pro Kilogramm enthalten.
 3 Saure Buttermilch ist die beim Butterungsprozess von angesäuertem Rahm anfal-
 
@@ -2195,7 +2183,7 @@ Mikroorganismen zu Milchsäure vergoren ist.
 hergestellt.
 4 Entmineralisierte Molke, ist Molke, der mit geeigneten Verfahren die Mineral-
 
-stoffe zum Teil oder vollständig entfernt wurden.74
+stoffe zum Teil oder vollständig entfernt wurden.73
 Art. 60
 
 Milchserum
@@ -2203,25 +2191,19 @@ Milchserum
 1 Milchserum ist die verbleibende Flüssigkeit nach Entzug des Proteins und des
 
 Fettes aus Milch oder Molke.
-74
-
-28
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-
 2 Für saures und gesäuertes Milchserum gilt Artikel 59 Absätze 2 und 3 sinngemäss.
 
-8. Abschnitt:75 Molkenkäse
+8. Abschnitt:74 Molkenkäse
 Art. 61
 
 Definition und Anforderungen
 
 1 Molkenkäse ist ein Erzeugnis, das gewonnen wird:
+
+73
+74
+
+28
 
 a.
 
@@ -2232,7 +2214,16 @@ b.
 
 durch Eindampfen (Aufkonzentrieren etc. ) und Ausformen der Molke oder
 einer Mischung aus Molke und Milch, Rahm oder weiteren Zutaten aus
-Milch .
+Milch.
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 2 Der Entzug von Flüssigkeit vor der Säurefällung ist gestattet.
 3 Dem
@@ -2281,8 +2272,6 @@ andere gesundheitlich unbedenkliche koagulierende Stoffe.
 
 7 Zur Geschmacksgebung sind zulässig:
 
-75
-
 a.
 
 Speisesalz;
@@ -2294,15 +2283,8 @@ Gewürze und Kräuter sowie daraus hergestellte Extrakte;
 c.
 
 Räuchern.
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
 
-29
-
-817.022.108
 Art. 61a
-
-Lebensmittel und Gebrauchsgegenstände
 
 Sachbezeichnung
 
@@ -2317,6 +2299,13 @@ Konzentrierte Milch
 1 Konzentrierte Milch ist gezuckerte oder ungezuckerte Milch, der ein wesentlicher
 
 Teil des Wassers entzogen worden ist.
+
+29
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Sie muss folgende Trockenmasse und Fettgehalte aufweisen:
 T in g/kg
 
@@ -2366,38 +2355,26 @@ Milchpulver
 
 a.
 
-76
-77
-
-30
-
 Magermilchpulver
 
 höchstens 15 g/kg
 
-b.76 fettreduziertes oder teilentrahmtes Milchpulver
+b.75 fettreduziertes oder teilentrahmtes Milchpulver
 
 mehr als 15 g/kg
 und weniger als 260 g/kg
 
-c.77 Vollmilchpulver
+c.76 Vollmilchpulver
 
 mindestens 260 g/kg
 und weniger als 420 g/kg
 
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-817.022.108
-
-Lebensmittel tierischer Herkunft
-
 d.
+
+mindestens 420 g/kg
 
 Milchpulver mit hohem Fettgehalt
 (fettangereichertes Milchpulver, Rahmpulver)
-
-mindestens 420 g/kg
 
 4 Artikel 62 Absatz 4 gilt sinngemäss.
 
@@ -2414,6 +2391,18 @@ Milchprotein
 1 Milchprotein ist ein Konzentrat oder Pulver von einzelnen oder allen Proteinen der
 
 Milch.
+75
+76
+
+30
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
+
 2 Die Trockenmasse von Milchproteinen muss mindestens 500 g Proteine pro Kilo-
 
 gramm enthalten.
@@ -2445,19 +2434,9 @@ zugeben (z.B. «Erdbeerjoghurtpulver mit 260 g Fett/kg Milchanteil»).
 angegeben werden.
 5 Milchprodukte, die unter Verwendung von Vollmilchpulver hergestellt wurden,
 
-dürfen nicht als Vollmilchprodukte bezeichnet werden.78
+dürfen nicht als Vollmilchprodukte bezeichnet werden.77
 
-78
-
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-31
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
-8a. Kapitel:79 Kolostrum und Erzeugnisse auf Kolostrumbasis
+8a. Kapitel:78 Kolostrum und Erzeugnisse auf Kolostrumbasis
 Art. 66a
 
 Definition
@@ -2479,45 +2458,41 @@ Kennzeichnung
 
 «kolostrumhaltig» tragen.
 
+77
+78
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+31
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 9. Kapitel: Milch und Milchprodukte anderer Säugetierarten
 Art. 67
 1 Für Milch, Milchprodukte, Kolostrum und Erzeugnisse auf Kolostrumbasis anderer
 
 Säugetierarten gelten die Bestimmungen der Kapitel 7, 8 und 8a sinngemäss. Ausgenommen sind die Bestimmungen über die Hitzebehandlung für Milch, die aus
-technischen Gründen keiner Wärmebehandlung unterzogen werden darf (z.B. Stutenmilch).80
+technischen Gründen keiner Wärmebehandlung unterzogen werden darf (z.B. Stutenmilch).79
 2 Milch und Kolostrum anderer Säugetierarten, Milchprodukte aus Milch anderer
 
 Säugetierarten sowie Erzeugnisse auf Kolostrumbasis anderer Säugetierarten müssen
-als solche bezeichnet werden.81
+als solche bezeichnet werden.80
 3 Beim Mischen von Milch oder Kolostrum verschiedener Tierarten für den Konsum
 
-sowie für die Herstellung von Milchprodukten oder Erzeugnissen auf Kolostrumbasis müssen die Tierarten und das Mischverhältnis angegeben werden (z.B. «Kuhmilch mit X % Ziegenmilch», «Schafkolostrum mit Y % Kuhkolostrum»).82
+sowie für die Herstellung von Milchprodukten oder Erzeugnissen auf Kolostrumbasis müssen die Tierarten und das Mischverhältnis angegeben werden (z.B. «Kuhmilch mit X % Ziegenmilch», «Schafkolostrum mit Y % Kuhkolostrum»).81
 4 Für Käse aus Ziegen- oder Schafmilch sind, wenn sie nicht ausschliesslich aus
 
 Ziegen- oder Schafmilch hergestellt wurden, folgende Sachbezeichnungen zu verwenden:
 a.
 
-79
-80
-81
-82
-
-32
-
 «Halb-Ziegenkäse» oder «Halb-Schafkäse», wenn die für die Fabrikation
 bestimmte Milch mindestens aus 500 g pro Kilogramm Ziegenmilch oder
 Schafmilch besteht;
 
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
-
-Lebensmittel tierischer Herkunft
-
 b.
-
-817.022.108
 
 «Käse mit Zugabe von X % Ziegenmilch» oder «Käse mit Y % Schafmilch», wenn der für die Fabrikation bestimmten Milch weniger als 500 g
 Ziegen- beziehungsweise Schafmilch pro Kilogramm Milch zugegeben
@@ -2538,8 +2513,22 @@ geeignet sind.
 
 a.
 
+79
+80
+81
+
+32
+
 dem Eidotter (Eigelb): dem homogen gelblich durchscheinenden innersten
 Teil des Eis;
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1009).
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 b.
 
@@ -2577,12 +2566,7 @@ dieser Wert jedoch dem vor der Fermentierung ermittelten Wert entsprechen.
 dürfen 100 mg/kg Eiprodukt nicht überschreiten.
 5 Eier verschiedener Tierarten dürfen nicht gemischt werden.
 
-33
-
-817.022.108
 Art. 70
-
-Lebensmittel und Gebrauchsgegenstände
 
 Eier mit Mängeln
 
@@ -2618,7 +2602,13 @@ b.
 4 Umfasst die kontrollierte Partie nach Absatz 3 weniger als 180 Eier, so sind die
 
 Fehlertoleranzen für Qualitätsmängel zu verdoppeln.
+
+33
+
+817.022.108
 Art. 71
+
+Lebensmittel und Gebrauchsgegenstände
 
 Eier für die Herstellung von Eiprodukten
 
@@ -2636,19 +2626,12 @@ Art. 72
 
 Eier
 
-1 Auf Detailverkaufspackungen von Eiern sind die Angaben nach Artikel 2 LKV83
+1 Auf Detailverkaufspackungen von Eiern sind die Angaben nach Artikel 2 LKV82
 
 zu ergänzen durch:
-
-83
-84
-85
-
-34
-
 a.
 
-einen Hinweis wie «zu verkaufen bis …84»;
+einen Hinweis wie «zu verkaufen bis …83»;
 
 b.
 
@@ -2657,38 +2640,52 @@ wird;
 
 c.
 
-die Eierstückzahl und das Nettogewicht oder die Eierstückzahl und das Mindestgewicht pro Ei in Gramm.85
-
-SR 817.022.21
-Ergänzt mit der Angabe des 21. Tages nach dem Legedatum.
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
+die Eierstückzahl und das Nettogewicht oder die Eierstückzahl und das Mindestgewicht pro Ei in Gramm.84
 
 2 Wird das Legedatum angegeben, so muss es deutlich als solches erkennbar sein.
 3 Die Angabe des Produktionslandes kann auch abgekürzt werden. Als Abkürzung
 
-ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif86 in der Fassung vom 1. Januar 2004 zugelassen.
+ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif85 in der Fassung vom 1. Januar 2004 zugelassen.
 Art. 73
 
 Eiprodukte
 
-Zusätzlich zu den Angaben nach Artikel 2 LKV87 sind anzugeben:
+Zusätzlich zu den Angaben nach Artikel 2 LKV86 sind anzugeben:
 a.
 
 bei Eiprodukten, die nicht für den Einzelhandel, sondern als Zutaten für die
 Herstellung eines anderen Erzeugnisses bestimmt sind: bei welcher Temperatur die Eiprodukte aufbewahrt werden müssen und für wie lange die Haltbarkeit des Erzeugnisses bei Einhaltung dieser Temperatur gewährleistet
 werden kann;
 
-b.88 bei Eiprodukten, denen andere Lebensmittel zugesetzt werden: der Eigehalt
+b.87 bei Eiprodukten, denen andere Lebensmittel zugesetzt werden: der Eigehalt
 in Massenprozenten bezogen auf das Endprodukt;
+82
+83
+84
+85
+86
+87
+
+34
+
+SR 817.022.21
+Ergänzt mit der Angabe des 21. Tages nach dem Legedatum.
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
+eingesehen und bezogen werden.
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4949).
+
+Lebensmittel tierischer Herkunft
+
 c.
 
+817.022.108
+
 bei Flüssigei gemäss Artikel 57 Absatz 7 der Hygieneverordnung des EDI
-vom 23. November 200589: zusätzlich zur Angabe nach Buchstabe b «nichtpasteurisiertes Flüssigei – am Bestimmungsort zu behandeln» sowie das Datum und die Uhrzeit des Aufschlagens.
+vom 23. November 200588: zusätzlich zur Angabe nach Buchstabe b «nichtpasteurisiertes Flüssigei – am Bestimmungsort zu behandeln» sowie das Datum und die Uhrzeit des Aufschlagens.
 
 Art. 74
 
@@ -2706,24 +2703,6 @@ eine Aufschrift tragen wie: «Vor Genuss mindestens 10 Minuten kochen!».
 Art. 75
 Zum Färben von Eierschalen und zum Stempeln von Eiern dürfen die Farbstoffe
 nach Anhang 6 verwendet werden.
-
-86
-87
-88
-89
-
-Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
-eingesehen und bezogen werden.
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4949).
-SR 817.024.1
-
-35
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
 
 11. Kapitel: Honig, Gelée royale und Blütenpollen
 1. Abschnitt: Honig
@@ -2747,6 +2726,17 @@ Waben gehandelt wird.
 6 Tropfhonig ist Honig, der durch Austropfen der entdeckelten, brutfreien Waben
 
 gewonnen wird.
+
+88
+
+SR 817.024.1
+
+35
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 7 Schleuderhonig ist Honig, der durch Schleudern der entdeckelten, brutfreien Wa-
 
 ben gewonnen wird.
@@ -2772,7 +2762,7 @@ bei Heidehonig (Calluna) und Kleehonig (Trifolium sp.): 23 Massenprozent.
 Honigdiastase und der Hydroxymethylfurfural-Gehalt des Honigs.
 3 Im Übrigen gelten die Anforderungen nach Kapitel 23A «Honig» des Schweizeri-
 
-schen Lebensmittelbuches90.
+schen Lebensmittelbuches89.
 Art. 78
 
 Kennzeichnung
@@ -2781,11 +2771,6 @@ Kennzeichnung
 
 Stelle der Sachbezeichnung «Honig» dürfen folgende Sachbezeichnungen
 verwendet werden:
-
-90
-
-36
-
 a.
 
 Blütenhonig;
@@ -2793,11 +2778,6 @@ Blütenhonig;
 b.
 
 Honigtauhonig;
-
-In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
-3003 Bern.
-
-Lebensmittel tierischer Herkunft
 
 c.
 
@@ -2810,8 +2790,6 @@ Schleuderhonig;
 e.
 
 Presshonig.
-
-817.022.108
 
 2 Waben-
 
@@ -2828,6 +2806,12 @@ oder «Industriehonig» bezeichnet werden.
 
 Sachbezeichnung kann, ausser bei Backhonig und Industriehonig, ergänzt
 werden durch:
+
+89
+90
+
+36
+
 a.
 
 die Angabe der Herkunft aus bestimmten Blüten oder Pflanzen, wenn der
@@ -2836,7 +2820,15 @@ Honig überwiegend aus diesen stammt und wenn er deren sensorische, physikalisch
 b.
 
 einen regionalen, territorialen oder topografischen Namen, wenn der Honig
-aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 199791 bleiben vorbehalten.
+aus der angegebenen Gegend stammt; die Bestimmungen der GUB/GGAVerordnung vom 28. Mai 199790 bleiben vorbehalten.
+
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Verkauf Bundespublikationen,
+3003 Bern.
+SR 910.12
+
+Lebensmittel tierischer Herkunft
+
+817.022.108
 
 2. Abschnitt: Gelée royale
 Art. 79
@@ -2865,17 +2857,7 @@ Definition
 
 1 Blütenpollen sind die von Bienen gesammelten männlichen Keimzellen aus den
 
-Staubbeuteln von Blütenpflanzen. Sie sind mit Nektar oder Honigtau aus dem Bie91
-
-SR 910.12
-
-37
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
-nenmagen befeuchtet, dabei mit körpereigenen Enzymen bereichert, als Pollenhöschen zu Nahrungszwecken ins Bienenvolk eingetragen und mit speziellen Pollenfallen geerntet worden.
+Staubbeuteln von Blütenpflanzen. Sie sind mit Nektar oder Honigtau aus dem Bienenmagen befeuchtet, dabei mit körpereigenen Enzymen bereichert, als Pollenhöschen zu Nahrungszwecken ins Bienenvolk eingetragen und mit speziellen Pollenfallen geerntet worden.
 2 Aufgeschlossener Pollen ist Pollen, dessen Hülle mechanisch so verändert wird,
 
 dass der Inhalt für den menschlichen Organismus besser verwertbar wird.
@@ -2890,6 +2872,12 @@ Art. 84
 Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
 dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 
+37
+
+817.022.108
+
+Lebensmittel und Gebrauchsgegenstände
+
 13. Kapitel: Schlussbestimmungen
 Art. 85
 
@@ -2898,11 +2886,11 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 1.
 
-Verordnung vom 22. Dezember 200092 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen;
+Verordnung vom 22. Dezember 200091 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen;
 
 2.
 
-Verordnung des EDI vom 10. Dezember 198193 über die Bezeichnungen von
+Verordnung des EDI vom 10. Dezember 198192 über die Bezeichnungen von
 Schweizer Käse.
 
 Art. 86
@@ -2911,26 +2899,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Schlussbestimmung der Änderungen vom 15. November 200694
+Schlussbestimmung der Änderungen vom 15. November 200693
 Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürfen
 noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und
 gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-92
-93
-94
-
-38
-
-[AS 2001 17]
-[AS 1982 3, 1990 765, 2002 848, 2004 1261]
-AS 2006 4949
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-
-Übergangsbestimmungen zur Änderung vom 7. März 200895
+Übergangsbestimmungen zur Änderung vom 7. März 200894
 1 Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
 
 entsprechen, dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt
@@ -2939,15 +2913,29 @@ werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen un
 Konsumenten abgegeben werden.
 2 Für die Artikel 20 und 40 Absätze 4 Buchstabe e und 5ter gilt keine Übergangsfrist.
 
+Übergangsbestimmung zur Änderung vom 26. November 200895
+Lebensmittel, die den Bestimmungen gemäss der Änderung vom 26. November
+2008 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Dezember 2009
+nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie
+dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+
+91
+92
+93
+94
 95
 
-AS 2008 1009
+38
 
-39
+[AS 2001 17]
+[AS 1982 3, 1990 765, 2002 848, 2004 1261]
+AS 2006 4949
+AS 2008 1009
+AS 2008 6037
 
 817.022.108
 
-Lebensmittel und Gebrauchsgegenstände
+Lebensmittel tierischer Herkunft
 
 Anhang 1
 (Art. 9 Abs. 1 Bst. a)
@@ -2985,14 +2973,14 @@ Spezies
 1
 2
 
-40
-
 Tierart
 Der Bindegewebeanteil wird berechnet aufgrund des Verhältnisses zwischen Kollagengehalt und Fleischeiweissgehalt. Als Kollagengehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
 
+39
+
 817.022.108
 
-Lebensmittel tierischer Herkunft
+Lebensmittel und Gebrauchsgegenstände
 
 Anhang 1a96
 (Art. 5 Abs. 4 und 9 Abs. 7)
@@ -3035,6 +3023,8 @@ Hackfleisch von anderen Tierarten
 
 96
 
+40
+
 Als Bindegewebeeiweiss (Kollagen) gilt der mit dem Faktor 8 vervielfältigte Gehalt an
 Hydroxyprolin.
 Als Fleischeiweiss gilt der mit dem Faktor 6.25 vervielfältigte Gehalt an Gesamtstickstoff.
@@ -3042,172 +3032,30 @@ Als Fleischeiweiss gilt der mit dem Faktor 6.25 vervielfältigte Gehalt an Gesam
 Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
 2007 (AS 2006 4949).
 
+Lebensmittel tierischer Herkunft
+
+817.022.108
+Anhang 297
+
+97
+
+Aufgehoben durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, mit Wirkung seit 1.
+Jan. 2007 (AS 2006 4949).
+
 41
 
 817.022.108
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 297
-
-97
-
-42
-
-Aufgehoben durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006, mit Wirkung seit 1.
-Jan. 2007 (AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
 Anhang 398
-(Art. 39 Abs. 2)
-
-Anforderungen an Käse mit Ursprungsbezeichnung
-Walliser Raclettekäse
-a.
-
-Ursprungsbezeichnung
-deutsch: Walliser Raclettekäse
-französisch: Fromage à raclette valaisan
-italienisch: Formaggio vallesano da raclette
-Walliser Raclettekäse muss in der Rinde eingeprägt eine der folgenden
-Ursprungsbezeichnungen tragen:
-Anniviers
-Illiez
-Arbey
-Isérables
-Arbignon
-L’Alé
-Arolla
-Larzey
-Arpalles
-Le Coeur
-Arpille
-Le Tronc
-Ausserberg
-Les Planches
-Bagnes
-Lettaz
-Bagnes-Chaux
-Lötschental
-B-Nendaz (Basse-Nendaz)
-Marais
-Bavon
-Merdechon
-Binn
-Miège
-Binneralp
-Moiry
-Boveresse
-Mollens
-Chamoson
-Orsières
-Champéry
-Ovronnaz
-Champoussin
-Spittelmatten
-Chandonne
-Sapinhaut
-Conthey
-Savièse
-Corbyre
-Saxon
-Creux du Mât
-Sembrancher
-Dixence
-Serin-Ayent
-Drône
-Simplon
-Er de Lens
-Sion
-Evolène
-Tanay
-Fey
-Tracuit
-Forclaz
-Tsan
-Fouly
-Valais
-Frid
-Verbier
-Gomser
-Vex
-Haudères
-Vissoie
-Heida
-Wallis
 
 98
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 7. März 2008 (AS 2008 1009).
+42
 
-43
-
-817.022.108
-
-Lebensmittel und Gebrauchsgegenstände
-
-Wasmer
-b.
-
-Herstellungsgebiet
-Die in Buchstabe a genannten Gebiete.
-
-c.
-
-Herstellung und Behandlung
-Walliser Raclettekäse wird aus Rohmilch mit Milchsäurebakterien-Kulturen
-und Labstoffen hergestellt. Der Käsebruch wird auf mindestens 35°C erhitzt
-und gepresst. Das Korn wird nicht gewaschen. Zur Bildung der Rindenschmiere wird der Käse während der Reifung regelmässig mit
-Brevibacterium linens und Salzwasser behandelt.
-
-d.
-
-Zusatzstoffe
-Keine.
-
-e.
-
-Reifung
-Walliser Raclettekäse ist frühestens im Alter von 90 Tagen konsumreif.
-
-f.
-
-Beschreibung
-Form und Aussehen:
-Höhe:
-Durchmesser:
-Gewicht:
-Lochung:
-Teig:
-Geschmack:
-
-g.
-
-Zusammensetzung
-Fettgehalt:
-Festigkeit:
-
-44
-
-Laib mit rotbrauner, geschmierter Rinde
-6–7 cm
-30–42 cm
-5–7 kg
-mehrheitlich 2–3 mm gross, rund, eher spärlich,
-gleichmässig verteilt
-schnitt- und schmelzfähig, elfenbeinfarbig bis
-hellgelb
-mild, mit fortschreitender Reifung aromatischer
-– mindestens 50 Gewichtsprozent Fett in
-der Trockenmasse (Fett i.T.)
-– mindestens 29 Gewichtsprozent Fett im Käse
-– halbhart: Wasser im fettfreien Käse
-55–62 Gewichtsprozent (wff)
-– höchstens 42,5 Gewichtsprozent Wasser, d.h.
-mindestens 57,5 Gewichtsprozent Trockenmasse
-im Käse
+Aufgehoben durch Ziff. II der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6037).
 
 Lebensmittel tierischer Herkunft
 
@@ -3218,7 +3066,7 @@ Anhang 499
 
 Aufgehoben durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1009).
 
-45
+43
 
 817.022.108
 
@@ -3254,7 +3102,7 @@ für gesäuerter Butter höchstens 5,5.
 3. Klar-Schmelzpunkt für Butterfraktionen
 Der Klar-Schmelzpunkt für Butterfraktionen muss im Bereich von 30–38 °C liegen.
 
-46
+44
 
 Lebensmittel tierischer Herkunft
 
@@ -3329,49 +3177,18 @@ Methylviolett B (CI-Nr. 42535).
 
 SR 817.022.31
 
-47
+45
 
 817.022.108
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 7101
-(Art. 9 Abs. 8)
-
-Kennzeichen von Fleisch, das keiner Trichinellenuntersuchung
-unterzogen wurde
-Fleisch, das keiner Trichinellenuntersuchung unterzogen wurde, muss mit einem
-quadratischen Kennzeichen, in dem die Angabe «nur CH» enthalten ist, gekennzeichnet sein
+Anhang 7 und 8101
 
 101
 
-48
+46
 
-Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
-2007 (AS 2006 4949).
-
-Lebensmittel tierischer Herkunft
-
-817.022.108
-Anhang 8102
-(Art. 9 Abs. 9)
-
-Kennzeichnung von Hackfleisch und Fleischzubereitungen zum
-Gekochtessen sowie von Fleischerzeugnissen aus Geflügelfleisch
-zum Gekochtessen
-Hackfleisch und Fleischzubereitungen zum Gekochtessen, sowie Fleischerzeugnisse
-aus Geflügelfleisch zum Gekochtessen, welche für den Verkauf auf dem schweizerischen Markt bestimmt sind, müssen mit einem quadratischen Kennzeichen, in dem
-die Angabe «nur CH» enthalten ist, gekennzeichnet sein.
-
-102
-
-Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan.
-2007(AS 2006 4949).
-
-49
-
-817.022.108
-
-50
-
-Lebensmittel und Gebrauchsgegenstände
+Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 15. Nov. 2006 (AS 2006 4949).
+Aufgehoben durch Ziff. II der V des EDI vom 26. Nov. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6037).
