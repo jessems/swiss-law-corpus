@@ -3,255 +3,498 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/45824/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/45830/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
 
-500.010 Ordinaziun tar la lescha da sanadad
-sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg / 14 da settember 2003 1
-relaschada da la regenza ils 28 da mars 2006
+500.010
+
+Ordinaziun tar la lescha da sanadad
+sa basond sin l'art. 45 da la constituziun chantunala dals 18 da matg /
+14 da settember 2003
+relaschada da la regenza ils 16 da december 2008
+
 I.
 
 Promoziun da la sanadad e prevenziun
 
-Art.
+Art. 1
+1
+L'uffizi da sanadad è cumpetent per la promoziun da la sanadad e per la Incumbensas
+1. chantun
+prevenziun. El coordinescha ils projects interdisciplinars.
+2
+La promoziun da la sanadad e la prevenziun en il sectur da la scola è –
+en il sectur da la scolina e da la scola populara – chaussa da l'uffizi per la
+scola populara ed il sport, en il sectur da las scolas medias e da las scolas
+autas chaussa da l'uffizi per la furmaziun media-superiura ed en la scola
+professiunala chaussa da l'uffizi per la furmaziun professiunala.
+3
+La prevenziun secundara e terziara en il sectur da la dependenza da
+l'alcohol, da drogas e dal gieu è chaussa da l'uffizi dal servetsch social.
+Art. 2
+2. vischnancas
+Las vischnancas han:
+a) da designar in post ch'è cumpetent per la promoziun da la sanadad e
+per la prevenziun sin plaun communal e sin plaun da la scola;
+b) ademplind lur incumbensas, d'observar soluziuns che tegnan quint da
+la sanadad.
+Art. 3
+Scumond da far
+Betg sco reclama en il senn da la lescha na valan en spezial:
+reclama per
+a) l'infurmaziun equilibrada e neutrala davart ils products e davart las alcohol, per tubac
+e per products da
+marcas;
+tubac
+b) l'exposiziun da products en ina vaidrina da la producenta u dal producent ubain da la vendidra u dal vendider;
+c) la purschida da products a stans da fiera u da vendita;
+d) l'inscripziun da vehichels che appartegnan a la firma cun il num da la
+firma u dals products.
+
+1-1-2009
 
 1
 
-Incumbensas
-1. chantun
+500.010
 
-1 La promoziun da la sanadad e la prevenziun en il sectur da la scola è chaussa dals uffizis ch'èn cumpetents en il
+Protecziun da las
+nunfimadras e
+dals nunfimaders
+1. localitads per
+fimadras e per
+fimaders
 
-champ da furmaziun mintgamai per il stgalim respectiv.
-2 La prevenziun secundara e terziara en il champ da la dependenza da l'alcohol, da drogas e dal gieu è chaussa da
+2. procedura da
+multas
+disciplinaras
+a) premissas
 
-l'uffizi dal servetsch social.
-3 L'uffizi da sanadad è cumpetent per la promoziun da la sanadad e per la prevenziun en tut ils ulteriurs champs. El
-
-coordinescha ils projects interdisciplinars.
-Art.
+b) procedura
 
 2
 
-2. vischnancas
+Ordinaziun tar la lescha da sanadad
 
-Las vischnancas han:
-a)
+Art. 4
+1
+La surfatscha da las localitads per fimadras e per fimaders dastga importar maximalmain in terz da la surfatscha da las localitads serradas ch'èn
+accessiblas al public, e quai durant l'entir temp ch'il manaschi è avert. Tar
+manaschis da restauraziun è decisiva la surfatscha ch'è destinada a la consumaziun da spaisas u da bavrondas. Er dancings, discotecas, bars (cun
+excepziun da las bars dals hotels) e nightclubs ston garantir per la protecziun da las nunfimadras e dals nunfimaders.
+2
+Localitads, da las qualas duas u dapli da las varts che las cunfineschan èn
+avertas cumplettamain, na valan betg sco localitads serradas.
+3
+Las localitads per fimadras e per fimaders ston vegnir marcadas sco talas
+cun in pictogram.
+4
+Las localitads per fimadras e per fimaders ston esser separadas uschia
+che las nunfimadras e ch'ils nunfimaders na vegnan betg mulestads dal
+fim.
+5
+L'access a las localitads per nunfimadras e per nunfimaders na dastga
+betg manar tras las localitads per fimadras e per fimaders.
+6
+Igl è chaussa da las vischnancas da controllar che questas prescripziuns
+vegnian observadas.
+Art. 5
+1
+La commembra u il commember da la suprastanza communala ch'è cumpetent per il sectur da la polizia respectivamain las terzas persunas ch'èn
+incaricadas da la vischnanca cun incumbensas da polizia èn autorisads da
+chastiar surpassaments da las disposiziuns davart la protecziun da las
+nunfimadras e dals nunfimaders tenor l'artitgel 15a alinea 1 da la lescha
+cun ina multa disciplinara da 50 francs.
+2
+La multa disciplinara dastga vegnir incassada sin il lieu mo, sche la cuntravenziun è vegnida observada da l'organ da polizia sez, sch'ils fatgs èn
+legalmain e realmain clers sco er sche la persuna fallibla renconuscha ils
+fatgs che la vegnan renfatschads e sch'ella admetta d'esser culpabla.
+Art. 6
+La persuna fallibla po pajar l'import directamain u entaifer 30 dis.
+2
+Sch'ina persuna fallibla paja immediatamain la multa, survegn ella ina
+quittanza. Cun pajar la multa va quella en vigur legala.
+3
+Sch'ina persuna fallibla na paja betg immediatamain la multa, survegn
+ella in formular da multa. Sch'ella paja la multa entaifer il termin, vegn il
+formular destruì. Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala cumpetenta ed i vegn exequida la procedura penala administrativa
+ordinaria cun adossar ils custs a la persuna fallibla.
+1
 
-da designar in post ch'è cumpetent per la promoziun da la sanadad e per la prevenziun sin plaun communal e per
-la scola;
+1-1-2009
 
-b)
+Ordinaziun tar la lescha da sanadad
 
-– ademplind lur incumbensas – d'observar soluziuns che tegnan quint da la sanadad.
+500.010
 
-Art.
+Sch'ina persuna fallibla che ha ses domicil ordaifer la Svizra na paja betg
+immediatamain la multa, sto ella deponer l'import u prestar in'autra garanzia adequata.
+5
+En cas da cuntravenziuns d'uffants e da giuvenils che n'han betg anc
+cumplenì il 15avel onn da vegliadetgna il mument ch'il fatg vegn commess, na vegn betg applitgada la procedura da multas disciplinaras.
+4
+
+Art. 7
+1
+La quittanza conferma mo che l'import da la multa disciplinara è vegnì c) cuntegn da la
+quittanza e dal
+pajà. Ella è anonima.
+formular da multa
+2
+Il formular da multa sto cuntegnair las suandantas indicaziuns:
+a) num, prenum, data da naschientscha e domicil da la persuna fallibla;
+b) ura e lieu da la cuntravenziun cunter l'artitgel 15a alinea 1 da la
+lescha davart ils fatgs da sanadad dal chantun Grischun;
+c) l'import da la multa;
+d) l'indicaziun ch'i vegnia exequida la procedura penala administrativa
+ordinaria, sche la multa na vegn betg pajada entaifer 30 dis;
+e) la data da la consegna dal formular da multa;
+f) la suttascripziun da l'organ da polizia.
+Art. 8
+Adattadas da vegnir consumadas sco narcotics èn tut las spezias da Cultivaziun da
+chonv cun ina concentraziun da tetraidrocannabinol (THC) che surpassa chonv
+1. princip
+probablamain 0,3 pertschient en il stadi madir.
+2
+L'uffizi da sanadad ha il dretg da prender emprovas per sclerir, sch'il
+chonv cultivà è adattà da vegnir consumà sco narcotic.
+1
+
+Art. 9
+La cultivaziun da spezias da chonv ch'èn adattadas da vegnir consumadas 2. excepziuns
+sco narcotics po – sin dumonda – vegnir permessa da l'uffizi da sanadad
+sut la cundiziun ch'i vegnian prendidas mesiras da segirezza suffizientas,
+sche la persuna u sche la firma che fa la dumonda dispona d'ina permissiun excepziunala correspundenta da l'uffizi federal da sanadad
+publica e sche l'applicaziun da la substanza che vegn gudagnada dal
+chonv e ch'è adattada da vegnir consumada sco narcotic, vegn fatga sut in
+accumpagnament medicinal.
+Art. 10
+1
+Persunas che cultiveschan diesch e dapli plantas da chonv han d'annun- 3. obligaziun
+ziar quai a l'uffizi da sanadad. Questa annunzia sto vegnir fatga avant che d'annunzia
+las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
+dal cumenzament da la ragisch fin al piz da la planta.
+
+1-1-2009
 
 3
 
-Scumond da far reclama per alcohol, per tubac e per products da tubac
+500.010
+
+Ordinaziun tar la lescha da sanadad
+2
+L'annunzia sto cumpigliar las suandantas indicaziuns u ils suandants
+documents:
+a) la spezia che vegn plantada;
+b) la derivanza da la semenza;
+c) il lieu precis e la grondezza precisa da la surfatscha da la plantaziun;
+d) las producentas ed ils producents responsabels;
+e) l'intent previs da l'utilisaziun;
+f) il contract da cumpra.
+3
+L'obligaziun d'annunzia croda, sch'igl è vegnida fatga ordavant – en il
+rom da la registraziun da las datas da structura – in'annunzia davart la
+cultivaziun a l'uffizi d'agricultura e da geoinfurmaziun, e quai cun las
+indicaziuns e cun ils documents tenor l'alinea 2.
+
+Inoltraziun da las
+dumondas
+
+Durada da las
+permissiuns
+
+Persunal per la
+tgira e per
+l'assistenza
 
-1 L'infurmaziun equilibrada e neutrala davart il product e davart la marca na vala betg sco reclama en il senn da la
-
-lescha 2 .
-2 Betg sco reclama en il senn da la lescha na valan en spezial:
-
-a)
-
-l'exposiziun da products en ina vaidrina da la producenta respectivamain dal producent u da la vendidra
-respectivamain dal vendider;
-
-b)
-
-la purschida da products a stans da fiera u da vendita;
-
-c)
-
-l'inscripziun da vehichels che appartegnan a la firma cun nums da firma u da products.
-
-Art.
-1
-
-3a 3
-
-Localitads per fimadras e per fimaders
-
-4 La surfatscha da las localitads per fimadras e per fimaders dastga importar maximalmain in terz da la surfatscha da
-
-las localitads serradas ch'èn accessiblas al public, e quai durant l'entir temp ch'il manaschi è avert. Tar manaschis da
-restauraziun e d'hotellaria è decisiva la surfatscha ch'è destinada a la consumaziun da spaisas u da bavrondas. Er
-dancings, discotecas, bars (cun excepziun da las bars dals hotels) e nightclubs ston garantir per la protecziun da las
-nunfimadras e dals nunfimaders.
-2 Localitads, da las qualas duas u dapli da las varts che las cunfineschan èn avertas cumplettamain, na valan betg sco
-
-localitads serradas.
-3 Las localitads per fimadras e per fimaders ston vegnir marcadas sco talas cun in pictogram.
-4 Las localitads per fimadras e per fimaders ston esser separadas uschia che las nunfimadras e ch'ils nunfimaders na
-
-vegnan betg mulestads dal fim.
-5 L'access a las localitads per nunfimadras e per nunfimaders na dastga betg manar tras las localitads per fimadras e
-
-per fimaders.
-6 Igl è chaussa da las vischnancas da controllar che questas prescripziuns vegnian observadas.
-
-Art.
-
-3b 5
-
-Procedura da multas disciplinaras
-1. premissas
-
-1 La commembra u il commember da la suprastanza communala ch'è cumpetent per il sectur da la polizia
-
-respectivamain las terzas persunas ch'èn incaricadas da la vischnanca cun incumbensas da polizia èn autorisads da
-chastiar surpassaments da la disposiziun davart la protecziun da las nunfimadras e dals nunfimaders tenor l'artitgel 15a
-
-alinea 1 da la lescha cun ina multa disciplinara da 50 francs.
-2 La multa disciplinara dastga vegnir incassada sin il lieu mo, sche la cuntravenziun è vegnida observada da l'organ da
-
-polizia sez, sch'ils fatgs èn legalmain e realmain clers sco er sche la persuna fallibla renconuscha ils fatgs che la vegnan
-renfatschads e sch'ella admetta d'esser culpabla.
-3c 6
-
-Art.
-
-2. procedura
-
-1 La persuna fallibla po pajar l'import directamain u entaifer 30 dis.
-2 Sch'ina persuna fallibla paja immediatamain la multa, survegn ella ina quittanza. Cun pajar la multa va quella en vigur
-
-legala.
-3 Sch'ina persuna fallibla na paja betg immediatamain la multa, survegn ella in formular da multa. Sch'ella paja la multa
-
-entaifer il termin, vegn il formular destruì. Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala cumpetenta ed
-i vegn exequida la procedura penala administrativa ordinaria che custa.
-4 Sch'ina persuna fallibla che ha ses domicil ordaifer la Svizra na paja betg immediatamain la multa, sto ella deponer
-
-l'import u prestar in'autra garanzia adequata.
-5 En cas da cuntravenziuns d'uffants e da giuvenils che n'han anc betg ademplì il 15avel onn da vegliadetgna il mument
-
-ch'il fatg vegn commess, na vegn betg applitgada la procedura da multas disciplinaras.
-Art.
-
-3d 7
-
-3. cuntegn da la quittanza e dal formular da multa
-
-1 La quittanza conferma mo che l'import da la multa disciplinara saja vegnì pajà. Ella è anonima.
-2 Il formular da multa sto cuntegnair las suandantas indicaziuns:
-
-a)
-
-num, prenum, data da naschientscha e domicil da la persuna fallibla;
-
-b)
-
-ura e lieu da la cuntravenziun cunter l'artitgel 15a alinea 1 da la lescha davart ils fatgs da sanadad dal chantun
-Grischun;
-
-c)
-
-l'import da la multa;
-
-d)
-
-l'indicaziun ch'i vegnia exequida la procedura penala administrativa ordinaria, sche la multa na vegn betg pajada
-entaifer 30 dis;
-
-e)
-
-la data da la consegna dal formular da multa;
-
-f)
-
-la suttascripziun da l'organ da polizia.
-
-Art.
-
-3e 8
-
-Cultivaziun da chonv
-1. princip
-
-1 Tut las spezias da chonv cun ina concentraziun da tetraidrocannabinol (THC) che surpassa probablamain
-
-0,3 pertschient en il stadi madir, èn adattadas da vegnir consumadas sco narcotics.
-2 L'uffizi da sanadad ha il dretg da prender emprovas per sclerir, sch'il chonv cultivà è adattà da vegnir consumà sco
-
-narcotic.
-Art.
-
-3f 9
-
-2. excepziuns
-
-La cultivaziun da spezias da chonv ch'èn adattadas da vegnir consumadas sco narcotics po – sin dumonda – vegnir
-permessa da l'uffizi da sanadad sut la cundiziun ch'i vegnian prendidas mesiras da segirezza suffizientas, sche la
-persuna che fa la dumonda u sche la firma che fa la dumonda dispona d'ina permissiun excepziunala correspundenta da
-l'uffizi federal da sanadad publica e sche l'applicaziun da la substanza che vegn gudagnada dal chonv e ch'è adattada
-da vegnir consumada sco narcotic, vegn fatga sut in accumpagnament medicinal.
-Art.
-
-3g 10
-
-3. obligaziun d'annunzia
-
-1 Persunas che cultiveschan 10 u dapli plantas da chonv ston annunziar quai a l'uffizi d'agricultura e da geoinfurmaziun.
-
-Questa annunzia sto vegnir fatga avant che las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
-dal cumenzament da la ragisch fin tar il piz da la planta.
-2 L'annunzia sto cuntegnair las suandantas indicaziuns:
-
-a)
-
-la sorta che vegn plantada;
-
-b)
-
-la derivanza da la semenza;
-
-c)
-
-il lieu precis e la grondezza precisa da la surfatscha da la plantaziun;
-
-d)
-
-las producentas ed ils producents responsabels;
-
-e)
-
-l'intent previs da l'utilisaziun;
-
-f)
-
-il contract da cumpra.
-
-3 L'uffizi d'agricultura e da geoinfurmaziun transmetta l'annunzia a l'uffizi da sanadad.
-
-II.
-Art.
-
-Permissiuns da manaschi
 4
 
-Premissas
+II.
 
-Il departament po concretisar las premissas per permetter da manar instituziuns dal sectur da la sanadad en furma da
-directivas.
-Art.
+Permissiuns da manaschi per purschidas per la tgira e
+per l'assistenza staziunara da pazientas e da pazients
+stabels e da persunas attempadas sco er per servetschs
+da la tgira e da l'assistenza a chasa
+
+1.
+
+EN GENERAL
+
+Art. 11
+1
+Dumondas per dar e per renovar permissiuns da manaschi ston vegnir inoltradas tenor las directivas ch'èn publitgadas sin la pagina d'internet da
+l'uffizi da sanadad.
+2
+La cumprova che las premissas per survegnir ina permissiun èn
+ademplidas sto vegnir structurada tenor las directivas da l'uffizi da
+sanadad.
+Art. 12
+Las permissiuns ston vegnir limitadas ad ina durada da maximalmain 4
+onns.
+Art. 13
+1
+Lavurs da tgira dastgan vegnir fatgas mo da persunal spezialisà e da persunal d'assistenza dal sectur da la tgira e da l'assistenza.
+2
+Sco persunal spezialisà dal sectur da la tgira e da l'assistenza valan:
+tgirunza u tgirunz cun ina scolaziun tenor CQ CCS, spezialista u spezialist
+da sanadad ESS, tgirunza u tgirunz DN I, tgirunza u tgirunz diplomà DN
+II (TPsi, TGM), tgirunza u tgirunz diplomà SPS, spezialista u spezialist
+d'assistenza ESA, assistenta u assistent da persunas attempadas (AFQ u
+cun ina renconuschientscha da la CDAS) sco er tgirunza u tgirunz da
+chasa AFQ ubain tgirunza u tgirunz da chasa qualifitgà che ha ina
+1-1-2009
+
+Ordinaziun tar la lescha da sanadad
+
+500.010
+
+renconuschientscha chantunala e che ha absolvì ina furmaziun supplementara, ch'è renconuschida da l'uffizi da sanadad, en tractament da tgira
+ed en farmacologia e persunas che han in diplom ester ch'è renconuschì da
+la crusch cotschna svizra (CCS) u che han ina scolaziun equivalenta.
+3
+Sco persunal d'assistenza dal sectur da la tgira e da l'assistenza valan:
+gidantra u gidanter da tgira CCS, assistenta u assistent da tgira, assistenta
+u assistent da persunas attempadas (AFQ u cun ina renconuschientscha da
+la CDAS) sco er tgirunza u tgirunz da chasa AFQ ubain tgirunza u tgirunz
+da chasa qualifitgà che ha ina renconuschientscha chantunala u che ha ina
+scolaziun equivalenta.
+
+2.
+
+CHASAS DA TGIRA, GRUPPAS DA TGIRA ED
+ABITAZIUNS DA TGIRA
+
+Art. 14
+Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns Premissas per la
+permissiun
+da tgira adempleschan las pretensiuns areguard il spazi, sche:
+1. areguard il
+a) la concepziun dal spazi correspunda a la norma SN 521 500 "Con- spazi
+struir tenor ils basegns da persunas cun impediments" da
+l'associaziun svizra da las persunas invalidas, als fegls d'infurmaziun
+7/95 e 5/98 dal post svizzer spezialisà per la construcziun adattada a
+las persunas cun impediments, sco er a las pretensiuns che l'uffizi da
+sanadad fa per las localitads e per ils implants al liber sco er per las
+staziuns per persunas cun demenza da chasas da persunas attempadas
+e da tgira subvenziunadas. L'uffizi da sanadad po permetter excepziuns en il cas singul;
+b) il concept da spazi è coordinà cun il concept da gestiun.
+Art. 15
+Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns 2. areguard la
+gestiun
+da tgira adempleschan las pretensiuns areguard la gestiun, sch'ellas:
+a) han in concept da gestiun sco er in concept da tgira e d'assistenza per
+tgirar e per assister en moda adequata las abitantas ed ils abitants inclusiv las persunas cun demenza;
+b) garanteschan il provediment medicinal da las abitantas e dals abitants
+che vegn fatg d'ina media u d'in medi;
+c) han ina media u in medi da chasa;
+d) garanteschan l'assistenza psichiatrica da las abitantas e dals abitants;
+e) han in'apotecra conciliara u in apotecher conciliar;
+f) han persunal spezialisà per la tgira e per l'assistenza durant 24 uras;
+g) han ils indrizs, ils apparats ed ils meds auxiliars ch'èn necessaris per
+la tgira e per l'assistenza da las abitantas e dals abitants.
+
+1-1-2009
 
 5
 
-Qualitad da las chasas da persunas attempadas e da tgira sco er da las organisaziuns da la spitex
+500.010
 
-Las instituziuns purtadras da purschidas per la tgira ed assistenza staziunara da pazientas e da pazients stabels e da
-persunas attempadas sco er las instituziuns purtadras da servetschs per la tgira ed assistenza a chasa èn obligadas
-d'inoltrar al departament – ensemen cun la dumonda per renovar la permissiun da manaschi – ina decleraziun davart
-l'adempliment dals indicaturs da qualitad definids dal departament. Questa decleraziun sto vegnir structurada tenor las
-prescripziuns dal departament.
+3. areguard il
+persunal
+a) en moda
+qualitativa
+
+b) en moda
+quantitativa
+
+6
+
+Ordinaziun tar la lescha da sanadad
+
+Art. 16
+1
+Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns
+da tgira adempleschan las pretensiuns qualitativas areguard il persunal,
+sche:
+a) la manadra u il manader da la purschida ha in diplom ch'è renconuschì
+da l'uffizi da sanadad sco directura u sco directur da la chasa u ina
+scolaziun equivalenta;
+b) la manadra u il manader dal sectur da la tgira e da l'assistenza ha in
+diplom federal sco tgirunza u sco tgirunz ubain in diplom equivalent,
+ina furmaziun supplementara ch'è renconuschida da l'uffizi da sanadad
+en il sectur da la gestiun ed ina furmaziun supplementara ch'è
+renconuschida da l'uffizi da sanadad en la tgira ed en
+l'accumpagnament d'umans che han malsognas psichicas;
+c) la manadra u il manader da la partiziun u da la structura dal di per
+persunas cun demenza ha in diplom federal sco tgirunza u sco tgirunz
+ubain in diplom equivalent sco er ina scolaziun supplementara ch'è
+renconuschida da l'uffizi da sanadad en psicogeriatria;
+d) la quota dal persunal spezialisà importa 40 pertschient dal persunal dal
+sectur da la tgira e da l'assistenza ch'è minimalmain necessari tenor
+l'artitgel 17;
+e) 20 pertschient dal persunal dal sectur da la tgira e da l'assistenza ch'è
+minimalmain necessari tenor l'artitgel 17 han ina scolaziun cun in
+diplom en tgira ed en assistenza.
+2
+L'uffizi da sanadad po conceder excepziuns, sch'il manaschi cumprova
+ch'el n'ha betg pudì recrutar u ch'el n'ha betg pudì recrutar suffizientamain
+persunal che correspunda a las pretensiuns. 85 pertschient da l'effectiv da
+persunal ch'è necessari tenor l'artitgel 17 na dastgan en quest connex betg
+vegnir sutpassads.
+Art. 17
+1
+Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns
+da tgira adempleschan las pretensiuns quantitativas areguard il persunal,
+sch'igl è avant maun l'effectiv da persunal ch'è necessari per ina tgira e per
+in'assistenza adequata da las abitantas e dals abitants, per garantir la qualitad e per assister las emprendistas ed ils emprendists.
+2
+L'effectiv da persunal necessari sto vegnir eruì sco suonda:
+multiplicaziun dals puncts SCRA da tut las abitantas e da tut ils abitants
+da l'onn precedent cun il temp da 3 minutas e 6 secundas (u 186 secundas)
+per di e per punct SCRA che sto vegnir impundì per ina tgira adequata.
+3
+Tar l'effectiv da persunal che resulta da l'alinea 2 ston vegnir adids ils
+suandants supplements:
+a) 15 pertschient per prestaziuns che n'èn betg suttamessas a la LAM;
+b) in temp da 10 minutas per di e per abitanta u per abitant dal stgalim
+SCRA 0.
+1-1-2009
+
+Ordinaziun tar la lescha da sanadad
+
+500.010
+
+Tar l'effectiv da persunal che resulta da l'alinea 3 ston vegnir adids ils
+suandants supplements:
+a) 10 pertschient per il temp betg productiv;
+b) 10 pertschient per conceder bunificaziuns da temp per il servetsch da
+notg (da las 23.00 fin las 6.00);
+c) 4 pertschient per plazza da lavur per garantir la qualitad e per manar
+il persunal sin il stgalim da staziun;
+d) 0.1 plazzas da lavur per emprendista u per emprendist da la scolaziun
+en tgira ed en assistenza;
+e) 0.2 plazzas da lavur per abitanta u per abitant che fa diever da
+purschidas renconuschidas per persunas cun demenza.
+5
+La lavur che vegn prestada da las emprendistas e dals emprendists da la
+scolaziun en tgira ed en assistenza vegn messa a quint cun 30 pertschient.
+6
+L'uffizi da sanadad po permetter excepziuns en il cas singul.
+4
+
+Art. 18
+Chasas da persunas attempadas e da tgira, gruppas da tgira ed abitaziuns 4. prescripziuns
+da qualitad
+da tgira ston ademplir las suandantas prescripziuns da qualitad:
+a) il manaschi utilisescha in sistem per il manaschament da la qualitad
+ch'è orientà al process e che cuntegna ils standards per ils secturs che
+vegnan fixads da l'uffizi da sanadad. Il sistem per il manaschament da
+la qualitad sto esser certifitgà d'in post ch'è accredità dal servetsch
+d'accreditaziun svizzer per ils fatgs da sanadad;
+b) il manaschi garantescha ina qualitad adequata da la tgira e da
+l'assistenza.
+
+3.
+
+SERVETSCHS DA LA TGIRA E DA L'ASSISTENZA A
+CHASA
+
+Art. 19
+Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las Premissas per la
+permissiun
+pretensiuns areguard la gestiun, sche:
+1. areguard la
+a) els han in concept da gestiun sco er in concept da tgira e d'assistenza; gestiun
+b) l'administraziun è cuntanschibla per telefon ils lavurdis durant almain
+5 uras;
+c) i po vegnir mess a disposiziun a curta vista in servetsch da pichet da
+24 uras per clientas e per clients, tar las qualas e tar ils quals i sto vegnir fatg quint cun ina situaziun da crisa;
+d) ina tgirunza u in tgirunz diplomà stat a disposiziun per instruir e per
+assister il persunal che lavura en la tgira durant ils temps da tgira
+usitads.
+
+1-1-2009
+
+7
+
+500.010
+
+2. areguard il
+persunal
+a) en moda
+qualitativa
+
+b) en moda
+quantitativa
+
+3. qualitad da la
+structura
+
+8
+
+Ordinaziun tar la lescha da sanadad
+
+Art. 20
+1
+Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las
+pretensiuns areguard il persunal, sche:
+a) la directura u il directur ha terminà ina scolaziun da l'economia da
+manaschi ch'è renconuschida da l'uffizi da sanadad u ina scolaziun
+equivalenta;
+b) la manadra u il manader dal sectur da la tgira e da l'assistenza ha in
+diplom federal sco tgirunza u sco tgirunz sco er in diplom supplementar en tgira ch'è renconuschì da l'uffizi da sanadad u ina
+furmaziun supplementara equivalenta;
+c) la manadra u il manader d'acziun ha in diplom federal sco tgirunza u
+sco tgirunz e po cumprovar d'avair fatg ina furmaziun supplementara
+ch'è renconuschida da l'uffizi da sanadad sco manadra u sco manader
+d'acziun sco er ina scolaziun ch'è renconuschida da l'uffizi da sanadad
+per sclerir il basegn da tgira e d'assistenza;
+d) il persunal d'assistenza ch'è responsabel per la tgira e per l'assistenza
+ha absolvì almain il curs da gidantras e da gidanters da tgira da la
+crusch cotschna svizra.
+2
+Per in temp limità po l'uffizi da sanadad conceder excepziuns per las
+premissas a la furmaziun supplementara tenor las literas b e c, sch'il
+servetsch cumprova ch'el n'ha betg pudì recrutar il persunal che
+ademplescha questas pretensiuns.
+Art. 21
+Ils servetschs da la tgira e da l'assistenza a chasa adempleschan las
+pretensiuns quantitativas areguard il persunal, sche:
+a) la structura dal persunal tenor l'artitgel 22 literas c e d è dada;
+b) igl èn avant maun per mintga plazza a temp cumplain 4 pertschient
+da plazzas che vegnan impundids per la garanzia da la qualitad e per
+la direcziun dal persunal;
+c) igl èn avant maun 0.1 plazzas per l'accumpagnament da mintga
+emprendista u da mintga emprendist da la scolaziun en tgira ed en
+assistenza.
+Art. 22
+Ils servetschs da la tgira e da l'assistenza a chasa han d'ademplir las suandantas prescripziuns da qualitad:
+a) ils princips da qualitad dal chapitel 8 dal concept da qualitad dals
+servetschs da la spitex dal Grischun dals 9 da december 1999 èn
+realisads;
+b) las collavuraturas ed ils collavuraturs absolvan furmaziuns
+supplementaras internas u externas en la dimensiun d'almain 1 pertschient da las uras da lavur che vegnan prestadas;
+
+1-1-2009
+
+Ordinaziun tar la lescha da sanadad
+c)
+
+d)
+
+500.010
+
+la structura dal persunal sto esser uschia che las prestaziuns da tgira
+tenor l'artitgel 7 alinea 2 litera b da l'ordinaziun davart las prestaziuns
+per la tgira da persunas malsaunas vegnan furnidas per maximalmain
+15 pertschient da persunal d'assistenza ch'è responsabel per la tgira;
+la structura dal persunal sto esser uschia che las prestaziuns da tgira
+tenor l'artitgel 7 alinea 2 litera c da l'ordinaziun davart las prestaziuns
+per la tgira da persunas malsaunas vegnan furnidas per maximalmain
+75 pertschient da persunal d'assistenza ch'è responsabel per la tgira.
+
 III.
 
 Permissiuns per pratitgar la professiun
@@ -260,377 +503,242 @@ Permissiuns per pratitgar la professiun
 
 DISPOSIZIUNS GENERALAS
 
-Art.
-
-6
-
-Premissas per la permissiun
-
-Il departament po concretisar las premissas per permetter da pratitgar professiuns dal sectur da la sanadad en furma da
-directivas.
-Art.
-
-7
-
-Champ d'activitad
-
-1 Pratitgond lur professiun han persunas che possedan ina permissiun per pratitgar la professiun da sa restrenscher al
-
-champ da lavur che correspunda a la scolaziun ed al perfecziunament ch'èn specifics per la professiun.
-2 Sch'il tractament dal stadi d'ina persuna surpassa lur enconuschientschas e lur qualificaziuns specificas per la
-
-professiun, èn ellas obligadas da consultar ina persuna che posseda quellas enconuschientschas e quellas
-qualificaziuns specificas per la professiun.
-Art.
-
-7a 11
-
-Consegna da medicaments tras medias e tras medis
-
-1 Per mintga diagnosa principala che vegn fatga da nov dastga vegnir consegnada ina giada la stgatla originala la pli
-
-pitschna d'in medicament.
-2 La stgatla originala la pli pitschna sa drizza tenor il cumpendi svizzer dals medicaments.
-
-Art.
-
-7b 12
-
-Servetsch d'urgenza da las apotecas
-
-Il servetsch d'urgenza permanent è garantì, sch'ina titulara respectivamain sch'in titular d'in diplom federal renconuschì u
-d'in diplom renconuschì en tut la Svizra sco apotecra respectivamain sco apotecher è cuntanschibla respectivamain
-cuntanschibel telefonicamain di e notg e sch'ella respectivamain sch'el cumpara entaifer 20 minutas en l'apoteca.
+Art. 23
+1
+Pratitgond lur professiun han persunas che possedan ina permissiun per Champ d'activitad
+pratitgar la professiun da sa restrenscher al champ da lavur che
+correspunda a la scolaziun ed a la furmaziun supplementara ch'èn
+specificas per la professiun.
+2
+Sch'il tractament dal stadi d'ina persuna surpassa lur enconuschientschas
+e lur qualificaziuns specificas per la professiun, èn ellas obligadas da consultar ina persuna che posseda quellas enconuschientschas e quellas qualificaziuns specificas per la professiun.
 
 2.
-Art.
 
-DISPOSIZIUNS TAR SINGULAS PROFESSIUNS
-8
+DISPOSIZIUNS PER SINGULAS PROFESSIUNS
 
-Igienicra / igienicher da dents; applicaziun da medicaments
+Art. 24
+L'igienicra u l'igienicher da dents è autorisà da retrair, d'applitgar e da re- Igienicra u igienida dents;
+cumandar medicaments ch'èn usitads per pratitgar la professiun e che na cher
+applicaziun da
+pretendan betg in recept.
+medicaments
+Art. 25
+La spendrera u il spendrer è autorisà d'applitgar ils medicaments desi- Spendrera u
+gnads dal departament, e quai senza in'ordinaziun da la media u dal medi. spendrer
+1. applicaziun da
+medicaments
 
-L'igienicra respectivamain l'igienicher da dents è autorisà da retrair, d'applitgar e da recumandar medicaments ch'èn
-usitads per pratitgar la professiun e che na pretendan betg in recept.
-Art.
+Art. 26
+1
+En cas da cumplicaziuns durant la gravidanza, durant la naschientscha u 2. obligaziuns
+durant la pagliola è la spendrera u il spendrer obligà da consultar ina me- professiunalas
+dia u in medi.
+2
+Diagnosas extraordinarias tar la mamma e tar l'uffant sto ella u el annunziar immediatamain a la media u al medi.
+3
+En cas da naschientschas d'in uffant mort è la spendrera u il spendrer
+obligà d'infurmar la media districtuala u il medi districtual.
+1-1-2009
 
 9
 
-Spendrera / spendrer
-1. applicaziun da medicaments
+500.010
 
-La spendrera respectivamain il spendrer è autorisà d'applitgar ils medicaments designads dal departament, e quai senza
-in'ordinaziun da la media u dal medi.
-Art.
+Naturopata u
+naturopat
+1. premissas da
+permissiun
+
+2. concessiun da
+la permissiun
+
+3. applicaziun da
+medicaments
+
+4. obligaziuns
+professiunalas
 
 10
 
-2. obligaziuns professiunalas
+Ordinaziun tar la lescha da sanadad
 
-1 En cas da cumplicaziuns durant la gravidanza, durant la naschientscha u durant la pagliola è la spendrera u il spendrer
+Art. 27
+La permissiun per pratitgar la professiun sco naturopata u sco naturopat
+vegn dada a persunas che sa legitimeschan:
+a) per il sectur spezial da l'omeopatia: tras ina registraziun en il register
+da medischina empirica, cun avair absolvì cun success l'examen tar
+l'uniun da l'examen svizzer d'omeopatia u tras il titel da furmaziun
+supplementara da la Fœderatio Pharmaceutica Helvetiæ en omeopatia
+classica;
+b) per il sectur spezial da la medischina tradiziunala chinaisa: tras ina
+registraziun en il register da medischina empirica u cun avair absolvì
+cun success l'examen tar l'organisaziun professiunala svizra da la medischina tradiziunala chinaisa;
+c) per il sectur spezial da la naturopatia europeica tradiziunala: tras ina
+registraziun en il register da medischina empirica u cun avair absolvì
+cun success l'examen tar la cumissiun d'examen e da certificaziun da
+l'associaziun svizra da las naturopatas e dals naturopats.
+Art. 28
+La permissiun per pratitgar la professiun sco naturopata u sco naturopat
+vegn dada en la dimensiun, en la quala la naturopata u il naturopat è
+registrà en il register da medischina empirica, u en la dimensiun da la
+metoda u da la gruppa da metodas ch'è vegnida examinada d'expertas e
+d'experts da l'organisaziun professiunala correspundenta.
+Art. 29
+1
+A la naturopata u al naturopat èsi permess d'applitgar medicaments admess che na basegnan betg in recept ubain medicaments che na basegnan
+betg in'admissiun, e quai sco suonda:
+a) en il sectur spezial da l'omeopatia: per medicaments omeopatics;
+b) en il sectur spezial da la medischina chinaisa tradiziunala: per
+medicaments da la medischina chinaisa tradiziunala;
+c) en il sectur spezial da la naturopatia europeica: per medicaments da la
+medischina alternativa, cun excepziun da tals dals secturs spezials da
+l'omeopatia e da la medischina chinaisa tradiziunala.
+2
+Igl è scumandà ad ella u ad el da recumandar a pazientas ed a pazients
+l'applicaziun da medicaments che basegnan in recept. Ella u el sto segnar
+recumandaziuns en scrit da medicaments da las categorias da consegna D
+fin E sco "recumandaziun per in medicament".
+Art. 30
+A la naturopata u al naturopat èsi scumandà:
+a) da prender giu sang e da far injecziuns u d'applitgar autras praticas
+che pon avair per consequenza blessuras corporalas u perditas da
 
-obligà da consultar ina media respectivamain in medi.
-2 Diagnosas extraordinarias tar la mamma e tar l'uffant sto ella u el annunziar immediatamain a la media respectivamain
+1-1-2009
 
-al medi.
-3 En cas da naschientschas d'in uffant mort è la spendrera u il spendrer obligà d'infurmar la media districtuala
+Ordinaziun tar la lescha da sanadad
 
-respectivamain il medi districtual.
-Art.
+b)
+c)
+d)
+e)
+f)
+
+500.010
+
+sang. Exceptà da quai èn l'applicaziun da ventosas, l'applicaziun da la
+tecnica tenor Baunscheidt e l'applicaziun da sanguettas;
+d'applitgar substanzas e meds fisicals che pericliteschan la sanadad;
+da far intervenziuns medicinalas e chirurgicas ed intervenziuns da
+l'assistenza al part;
+da tractar malsognas transmissiblas che ston vegnir annunziadas,
+inclusiv malsognas sexualas;
+da far manipulaziuns vi da la spina dorsala e vi da l'apparat motoric;
+d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns uffizialas.
+
+Art. 31
+La permissiun per l'activitad sco psicoterapeuta u sco psicoterapeut vegn Psicoterapeuta u
+concedida a petentas ed a petents senza diplom da media u da medi fede- psicoterapeut;
+pretensiun
+ral, sch'ellas u sch'els cumprovan:
+d'admissiun
+a) d'avair fatg in diplom universitar en psicologia sco rom principal u en
+ina cumbinaziun da roms correspundenta ad in'universitad svizra. En
+cas motivads po l'uffizi da sanadad renconuscher ina scolaziun
+fundamentala divergenta;
+b) d'avair fatg ina scolaziun che sa basa sin ina metoda da psicoterapia
+renconuschida scientificamain, da la quala l'efficacitad cumpiglia in
+vast sectur d'applicaziun;
+c) d'avair applitgà pli profundamain la metoda da psicoterapia
+tschernida sin l'atgna persuna sco er sin autras persunas, e quai sut
+ina controlla professiunala;
+d) d'avair enconuschientschas teoreticas suffizientas dal sectur general
+dal svilup da la persunalitad e da ses disturbis (inclusiv l'uffanza e la
+giuventetgna) sin ina basa ch'è renconuschida da la scienza;
+e) d'avair absolvì in'activitad pratica che cumpiglia l'entir sectur da
+stadis psicopatologics da la vegliadetgna da persunas creschidas e/u
+da l'uffanza e da la giuventetgna. Ella po esser ina part da la
+scolaziun psicoterapeutica;
+f) d'avair manà 400 sesidas terapeuticas.
+Art. 32
+La direcziun medicinala dal servetsch da salvament e la media u il medi Sanitara u sanitar
+salvament;
+ch'è preschent al lieu da l'accident pon autorisar la sanitara u il sanitar da da
+applicaziun da
+salvament d'applitgar medicaments.
+medicaments
+Art. 33
+1
+Osteopatia
+Per lavurar sco osteopata u sco osteopat basegni ina permissiun.
+2
+La permissiun per lavurar sco osteopata u sco osteopat vegn concedida,
+sche la petenta u sch'il petent posseda il diplom interchantunal ed ademplescha las ulteriuras premissas tenor l'artitgel 30 da la lescha da sanadad.
+
+1-1-2009
 
 11
 
-Naturopata / naturopat
-1. premissas da permissiun
+500.010
 
-La permissiun per pratitgar la professiun sco naturopata respectivamain sco naturopat vegn dada a persunas che sa
-legitimeschan:
-1.
-
-per il sectur spezial da l'omeopatia: tras ina registraziun en il register da medischina empirica u cun avair absolvì
-cun success l'examen tar l'uniun da l'examen svizzer d'omeopatia (ESO);
-
-2.
-
-per il sectur spezial da la medischina tradiziunala chinaisa: tras ina registraziun en il register da medischina
-empirica u cun avair absolvì cun success l'examen tar l'organisaziun professiunala svizra da la medischina
-tradiziunala chinaisa (OPS-MTC);
+Ordinaziun tar la lescha da sanadad
 
 3.
+Durada
 
-per il sectur spezial da la naturopatia europeica tradiziunala: tras ina registraziun en il register da medischina
-empirica u cun avair absolvì cun success l'examen tar la cumissiun d'examen e da certificaziun (SPAK) da
-l'associaziun svizra da las naturopatas e dals naturopats.
+Art. 34
+1
+La permissiun per far ina substituziun vegn concedida fin ad 1 onn.
+2
+La permissiun per manar transitoricamain ina pratica d'ina persuna
+defuncta vegn concedida fin ad 1 onn.
+3
+La permissiun po vegnir prolungada.
 
-Art.
+4.
+Consegna da
+medicaments tras
+medias e tras
+medis
+Servetsch
+d'urgenza da las
+apotecas
+
+2. naturopatia
+
+Aboliziun dal
+dretg vertent,
+entrada en vigur
 
 12
 
-2. concessiun da la permissiun
+DRETGS ED OBLIGAZIUNS
 
-La permissiun per pratitgar la professiun sco naturopata respectivamain sco naturopat vegn dada per quella metoda u
-per quella gruppa da metodas, per la quala la petenta u il petent po cumprovar d'esser registrà u d'avair absolvì cun
-success l'examen.
-Art.
+Art. 35
+La stgatla originala la pli pitschna sa drizza tenor il cumpendi svizzer dals
+medicaments®.
+Art. 36
+Il servetsch d'urgenza permanent è garantì, sch'ina titulara u sch'in titular
+d'in diplom federal renconuschì ubain d'in diplom renconuschì en tut la
+Svizra sco apotecra u sco apotecher è cuntanschibel per telefon di e notg e
+sche la consegna dals medicaments entaifer 30 minutas è garantida.
 
-13
-
-3. applicaziun da medicaments
-
-1 A la naturopata respectivamain al naturopat èsi permess d'applitgar medicaments admess che na basegnan betg in
-
-recept u medicaments che na basegnan betg in'admissiun, e quai sco suonda:
-a)
-
-en il sectur spezial da l'omeopatia per medicaments omeopatics;
-
-b)
-
-en il sectur spezial da la medischina chinaisa tradiziunala per medicaments da la medischina chinaisa tradiziunala;
-
-c)
-
-en il sectur spezial da la naturopatia europeica per medicaments da la medischina alternativa, cun excepziun da
-tals dals secturs spezials da l'omeopatia e da la medischina chinaisa tradiziunala.
-
-2 Igl è scumandà ad ella respectivamain ad el da recumandar a pazientas ed a pazients l'applicaziun da medicaments
-
-che basegnan in recept. Ella u el sto segnar recumandaziuns en scrit da medicaments da las categorias da consegna D
-fin E sco "recumandaziun per in medicament".
-Art.
-
-14
-
-4. obligaziuns professiunalas
-
-A la naturopata respectivamain al naturopat èsi scumandà:
-a)
-
-da prelevar sang e da far injecziuns u d'applitgar autras praticas che pon avair per consequenza blessuras
-corporalas u perditas da sang. Exceptà da quai èn il sbluttar sanguinus, l'applicaziun da la tecnica tenor
-Baunscheidt e l'applicaziun da sanguettas;
-
-b)
-
-d'applitgar substanzas u meds fisicals che pericliteschan evidentamain la sanadad;
-
-c)
-
-da far intervenziuns medicinalas e chirurgicas ed intervenziuns da l'assistenza al part;
-
-d)
-
-da tractar malsognas transmissiblas cun obligaziun d'annunzia, inclusiv las malsognas sexualas;
-
-e)
-
-da far manipulaziuns vi da la spina dorsala e vi da l'apparat motoric;
-
-f)
-
-d'emetter expertisas uffizialas, attestats uffizials ed attestaziuns uffizialas.
-
-Art.
-
-15
-
-Psicoterapeuta / psicoterapeut; necessitad d'admissiun
-
-La permissiun per l'activitad sco psicoterapeuta respectivamain sco psicoterapeut vegn concedida a petentas ed a
-petents senza in diplom da media federala respectivamain da medi federal, sch'ellas u sch'els cumprovan:
-a)
-
-in diplom universitar en psicologia sco rom principal u en ina cumbinaziun da roms correspundenta ad ina
-universitad svizra. En cas motivads po l'uffizi da sanadad renconuscher ina scolaziun fundamentala divergenta;
-
-b)
-
-ina scolaziun che sa basa sin ina metoda da psicoterapia renconuschida scientificamain, da la quala l'efficacitad
-cumpiglia in vast sectur d'applicaziun;
-
-c)
-
-in'applicaziun pli approfundada da la metoda da psicoterapia tschernida sin l'atgna persuna sco er sin autras
-persunas, e quai sut ina controlla professiunala;
-
-d)
-
-enconuschientschas teoreticas suffizientas dal sectur general dal svilup da la persunalitad e da ses disturbis
-(inclusiv da l'uffanza e da la giuventetgna) sin ina basa renconuschida scientificamain;
-
-e)
-
-in'activitad pratica che cumpiglia il sectur general dal stadi psicopatologic da la vegliadetgna da persunas
-creschidas e/u da l'uffanza e da la giuventetgna. Ella po esser part da la scolaziun psicoterapeutica;
-
-f)
-
-ina pratica da – per regla – totalmain dus onns en il contact direct controllà professiunalmain cun persunas
-malsaunas da spiert.
-
-Art.
-
-16
-
-Sanitara / sanitar da salvament; applicaziun da medicaments
-
-La direcziun medicinala dal servetsch da salvament e la media u il medi ch'è preschent al lieu da l'accident pon delegar
-a la sanitara respectivamain al sanitar da salvament l'autorisaziun d'applitgar medicaments.
-
-3.
+IV.
+Cundiziuns
+transitoricas
+1. permissiuns
 
 SUBSTITUZIUN
 
-Art.
-
-17
-
-Durada
-
-1 La permissiun per far ina substituziun vegn concedida fin ad in onn.
-2 La permissiun per manar transitoricamain ina pratica d'ina persuna defuncta che aveva ina permissiun per pratitgar la
-
-professiun vegn concedida fin ad in onn.
-3 Las permissiuns pon vegnir prolungadas.
-
-IV.
-
 Disposiziuns finalas
 
-Art.
-
-18
-
-Permissiuns existentas
-
-En il rom da la permissiun concedida èsi vinavant permess da pratitgar ina professiun che sa basa sin ina permissiun
-ch'è vegnida concedida avant l'entrada en vigur da questa ordinaziun.
-Art.
-
-19
-
-Naturopatia
-1. dispensaziun da l'examen
-
-A persunas ch'èn vegnidas dispensadas da l'examen avant l'entrada en vigur da questa ordinaziun sa basond sin ils
-reglaments u sin ils statuts dal ESO, da la OPS-MTC u da la SPAK vegn dada la permissiun per pratitgar la professiun
-senza che las premissas per la permissiun tenor l'artitgel 11 sajan ademplidas.
-Art.
-
-20
-
-2. acupunctura
-
-Persunas che pratitgeschan l'acupunctura il mument da l'entrada en vigur da questa lescha ston ademplir las premissas
-da permissiun tenor l'artitgel 11 litera b u tenor l'artitgel 19, e quai fin ils 31 da fanadur 2006.
-Art.
-
-20a 13
-
-Midada ed aboliziun da relaschs
-
-Las suandantas ordinaziuns vegnan midadas respectivamain abolidas sco suonda:
-1.
-
-Ordinaziun davart l'incassament da multas disciplinaras sin il lieu (DG 350.100)
-Art. 2 cifra 6 14
-abolì
-
-2.
-
-Ordinaziun davart l'obligaziun d'annunziar la cultivaziun da chonv (cannabis sativa) e sia utilisaziun en il
-
-chantun Grischun (DG 504.360)
-abolì
-Art.
-
-21
-
-Entrada en vigur, aboliziun dal dretg vertent
-
-1 Questa ordinaziun entra en vigur il 1. d'avrigl 2006.
-2 Per quest termin vegnan abolidas:
-
-a)
-
-las disposiziuns executivas tar l'ordinaziun per pratitgar professiuns da sanadad dals 26 d'avust 1997 15 ;
-
-b)
-
-l'ordinaziun davart l'examen per medis che lavuran cun metodas natiralas dals 17 da december 1996 16 ;
-
-c)
-
-l'ordinaziun davart substituts ed assistents da persunas medicinalas dals 27 d'october 1998 17 .
-
-annotaziun finala
+Art. 37
 1
-
-DG 110.100
-
+En il rom da la permissiun concedida èsi vinavant permess da pratitgar
+ina professiun che sa basa sin ina permissiun ch'è vegnida concedida
+avant l'entrada en vigur da questa ordinaziun.
 2
-
-DG 500.000
-
-3
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
-
-4
-
-versiun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
-
-5
-
-integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
-
-6
-
-integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
-
-7
-
-integraziun tenor CR dals 29 d'avrigl 2008; entrà en vigur il 1. da matg 2008
-
-8
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia da
-l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
-
-9
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia da
-l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
-
-10
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008; nova numeraziun da l'artitgel pervia
-da l'integraziun dals artitgels 3b fin 3d tenor CR dals 29 d'avrigl 2008
-
-11
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
-
-12
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
-
-13
-
-integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
-
-14
-
-aboliziun tenor CR dals d'avrigl 2008; entrà en vigur il 1. da matg 2008
-
-15
-
-CUL 1997, 3956; CUL 2001, FUC 4209; CUL 2002, FUC 786
-
-16
-
-CUL 1996, 3786; CUL 2003, FUC 3010
-
-17
-
-CUL 1998, 4239
+Purschidas per la tgira e per l'assistenza staziunara da pazientas e da pazients stabels e da persunas attempadas sco er per servetschs da la tgira e
+da l'assistenza a chasa ston ademplir las premissas per la permissiun tenor
+ils artitgels 14 ss. respectivamain 19 ss. il pli tard fin ils 31 da december
+2010.
+Art. 38
+A persunas ch'èn vegnidas dispensadas da l'examen avant il 1. d'avrigl
+2006 sin basa dals reglaments u sin basa dals statuts dal ESO, da la OPSMTC u da la SPAK vegn dada la permissiun per pratitgar la professiun,
+senza che las premissas per la permissiun tenor l'artitgel 27 sajan ademplidas.
+Art. 39
+1
+L'ordinaziun tar la lescha da sanadad dals 28 da mars 2006 vegn abolida.
+2
+Questa ordinaziun entra en vigur il 1. da schaner 2009.
+1-1-2009
