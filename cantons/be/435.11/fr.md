@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115190/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/115213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -332,7 +332,7 @@ supérieure suivantes:
 a
 
 cours préparatoires à un examen professionnel fédéral ou à un examen professionnel fédéral
-superieur,
+supérieur,
 
 b
 
@@ -500,7 +500,7 @@ Art. 43
 Cantines, internats
 Le canton participe au plus aux frais d’infrastructure annuels de cantines ou d’internats, pour autant que
 de telles institutions soient nécessaires pour des raisons pédagogiques ou liées à l’organisation de
-l’enseignement et ne puissent pas être gérées demanière à couvrir les coûts.
+l’enseignement et ne puissent pas être gérées de manière à couvrir les coûts.
 Art. 44
 Autres efforts en faveur de la formation
 Le canton peut soutenir financièrement d’autres efforts en faveur de la formation tels que des projets
@@ -615,16 +615,14 @@ Le Conseil-exécutif est habilité à conclure avec d’autres cantons des conve
 6. Voies de droit
 Art. 55
 Juridiction administrative
-1 Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un recours administratif auprès
+1 Les décisions rendues en vertu de la présente loi peuvent faire l’objet d’un recours [Teneur du 29. 10.
 
-de la Direction de l’instruction publique.
+2008] auprès de la Direction de l’instruction publique.
 2 Les décisions et les décisions sur recours rendues par la Direction de l’instruction publique peuvent être
 
 attaquées conformément aux dispositions de la loi sur la procédure et la juridiction administratives (LPJA)
 [RSB 155.21].
-3 Les décisions rendues par la Direction de l’instruction publique concernant des subventions cantonales
-
-à l’octroi desquelles il existe un droit peuvent faire l’objet d’une opposition.
+3 ... [Abrogé le 10. 4. 2008]
 4 En cas de recours relatif aux notes du bulletin et aux résultats d’examen, la décision contestée ne sera
 
 examinée qu’au regard des violations du droit.
@@ -754,6 +752,11 @@ entrée en vigueur le 1er janvier 2006
 Appendice
 14.6.2005 L
 ROB 05–142, en vigueur dès le 1. 1. 2006
-Modification
+Modifications
 27.3.2007 L
 ROB 08-7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
