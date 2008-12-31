@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2008"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2009"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27264/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Ordonnance
-du 21 novembre 2007
+du 18 décembre 2008
 
 relative à la perception des créances fiscales pour l’année
-2008
+2009
 
 La Direction des finances
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts
@@ -33,7 +33,7 @@ moratoires et compensatoires afférents aux paiements d’impôts périodiques
 et non périodiques, à l’impôt à la source et aux amendes. Elle détermine en
 outre les conditions auxquelles il n’est pas compté d’intérêt pour des
 raisons d’économie ou par simplification administrative.
-Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2008.
+Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2009.
 
 Ordonne :
 Art. 1
@@ -45,7 +45,7 @@ Intérêt rémunératoire sur les acomptes
 manière anticipée est fixé à 1,5 %.
 1
 
-Perception des créances fiscales pour l'année 2008 – O
+Perception des créances fiscales pour l'année 2009 – O
 
 631.131
 
@@ -98,7 +98,7 @@ acomptes.
 application de l’alinéa 2, tous les intérêts sur les impôts de l’année fiscale
 2
 
-Perception des créances fiscales pour l'année 2008 – O
+Perception des créances fiscales pour l'année 2009 – O
 
 631.131
 
@@ -111,6 +111,6 @@ contribuable n’excède pas 10 francs, il n’y a respectivement ni
 encaissement ni remboursement de ce montant.
 Art. 7
 Disposition finale
-Cette ordonnance est applicable pour l’année civile 2008.
+Cette ordonnance est applicable pour l’année civile 2009.
 
 3
