@@ -4,8 +4,8 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Regolamento di organizzazione della Banca nazionale svizzera del 14 maggio 2004"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20060701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ della Banca nazionale svizzera
 
 951.153
 
-del 14 maggio 2004 (Stato 27 giugno 2006)
+del 14 maggio 2004 (Stato 1° gennaio 2009)
 Approvato dal Consiglio federale il 23 giugno 2004
 
 Il Consiglio di banca della Banca nazionale svizzera (Consiglio di banca),
@@ -63,7 +63,7 @@ RS 951.11
 951.153
 Art. 4
 
-Credito
+Istituti di credito
 
 Ambiti di attività
 
@@ -188,86 +188,94 @@ della LBN o liquidazione della Banca nazionale) possono essere oggetto di decisi
 soltanto se almeno la metà di tutte le azioni è rappresentata.
 
 Sezione 4: Consiglio di banca
-Art. 10
+Art. 104
 
 Compiti
 
 1 Il Consiglio di banca esercita la vigilanza e il controllo sull’attività d’affari della
 
 BNS.
-2 Oltre ai compiti enumerati all’articolo 42 capoverso 2 LBN, al Consiglio di banca
+2 Il Consiglio di banca:
 
-competono:
 a.
 
-l’approvazione di modifiche essenziali dell’organizzazione interna;
+4
 
-b.
+stabilisce i principi di organizzazione della Banca nazionale, decide in merito alla creazione o alla soppressione di succursali, agenzie e rappresentanze;
+adotta regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata
+dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
 
-l’adozione di regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui consultori economici regionali, come pure sui rapporti di lavoro dei
-membri della Direzione generale e dei loro supplenti;
 3
 
 951.153
 
-Credito
+Istituti di credito
 
-c.4 la valutazione della gestione dei rischi e la sorveglianza della relativa attuazione;
+comitati consultivi regionali, nonché sulle norme di firma giuridicamente
+vincolante in nome della Banca nazionale;
+b.
+
+regola l’organizzazione della contabilità e del controllo finanziario nonché
+l’allestimento del piano finanziario, sorveglia l’attività della revisione interna ed esterna e valuta l’efficacia del sistema interno di controllo (SCI);
+
+c.
+
+adotta il preventivo annuale e approva investimenti e spese amministrative
+non iscritti nel preventivo che comportano costi unici di oltre 500 000 franchi all’anno o costi ricorrenti di oltre 100 000 franchi all’anno. I nuovi progetti che comportano costi unici di oltre 5 milioni di franchi o costi ricorrenti
+di oltre 1 milione di franchi devono essergli sottoposti con una richiesta
+separata. Approva il conteggio degli attingimenti dal preventivo;
+
 d.
 
-la valutazione dei principi del processo di investimento e la sorveglianza della relativa osservanza;
+approva il volume degli accantonamenti;
 
-e.5 l’approvazione del preventivo annuale della Banca, ritenuto che i nuovi progetti con costi unici di oltre 5 milioni di franchi rispettivamente costi ricorrenti di oltre 1 milione di franchi all’anno devono essere sottoposti con una
-richiesta separata, nonché il conteggio degli attingimenti dal preventivo;
+e.
+
+valuta la gestione dei rischi di credito e di mercato e sorveglia la sua attuazione. Valuta i principi del processo di investimento e ne sorveglia l’osservanza;
+
 f.
 
-l’approvazione degli investimenti e delle spese amministrative unici non
-iscritti nel preventivo, che superano 500 000 franchi per singolo caso;
+prende atto delle strategie di gestione delle risorse della Banca nazionale, in
+particolare nei settori dell’informatica, del personale e degli immobili e ne
+ordina il controllo periodico;
 
 g.
 
-l’approvazione di spese amministrative ricorrenti non iscritte nel preventivo
-che superano 100 000 franchi all’anno;
+presenta, a destinazione del Consiglio federale, proposte di nomina dei
+membri e supplenti della Direzione generale e decide in merito all’assunzione, alla promozione e al licenziamento dei direttori;
 
 h.
 
-l’autorizzazione della compravendita di immobili per importi superiori a
-500 000 franchi;
+stabilisce in un regolamento le indennità corrisposte ai suoi membri e la
+rimunerazione dei membri e supplenti della Direzione generale e stabilisce i
+principi di rimunerazione del personale;
 
 i.
 
-l’autorizzazione dell’acquisto e dell’alienazione di partecipazioni durevoli al
-capitale di società o di altre persone giuridiche per importi superiori a
-500 000 franchi;
+esercita l’alta vigilanza sull’attività d’affari da parte della Direzione generale
+allargata, in particolare per quanto riguarda l’osservanza di leggi, statuti,
+regolamenti e direttive (compliance);
 
 j.
 
-la designazione dei membri dei consultori economici regionali;
+valuta la gestione dei rischi operativi e ne sorveglia l’attuazione;
 
 k.
 
-l’ assunzione, la promozione e il licenziamento dei collaboratori a livello
-direttoriale;
+adotta il rapporto annuale di gestione e il consuntivo annuale a destinazione
+del Consiglio federale e dell’Assemblea generale, prepara l’Assemblea generale e ne esegue le decisioni;
 
 l.
 
-le decisioni relative ai principi di politica del personale e l’approvazione delle condizioni generali di assunzione;
+approva le convenzioni in materia di distribuzione degli utili concluse con il
+Dipartimento federale delle finanze;
 
-m. lo scioglimento dei membri della Direzione generale e dei loro supplenti
-dall’obbligo del segreto di cui all’articolo 49 LBN;
+m. decide in merito all’aspetto delle banconote;
 n.
-
-l’approvazione delle convenzioni in materia di distribuzione degli utili concluse con il Dipartimento federale delle finanze;
-
-o.
-
-la decisione relativa all’aspetto delle banconote.
-
-3 Il Consiglio di banca decide in merito a tutti gli affari che la legge o il regolamento
-
-di organizzazione non attribuiscono a un altro organo.
 Art. 11
 
+designa i membri dei consultori economici regionali.
 Comitato di verifica
 
 1 Il Consiglio di banca istituisce un Comitato di verifica. Esso consta di almeno due
@@ -276,21 +284,13 @@ membri del Consiglio di banca.
 2 Esso coadiuva il Consiglio di banca in materia di vigilanza sulla contabilità e di
 
 rendiconto finanziario, come pure di osservanza delle leggi e delle disposizioni di
-regolazione. Il Comitato valuta l’efficacia del sistema interno di controllo (SIC) e
 4
-5
-
-4
-
-Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
-dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
-dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
 
 Banca nazionale svizzera. Regolamento di organizzazione
 
 951.153
 
+regolazione. Il Comitato valuta l’efficacia del sistema interno di controllo (SIC) e
 sorveglia l’attività della revisione interna ed esterna. I compiti del Comitato di
 verifica sono disciplinati da un apposito regolamento.
 Art. 12
@@ -303,7 +303,7 @@ membri del Consiglio di banca.
 2 Esso coadiuva il Consiglio di banca nella valutazione e sorveglianza della gestione
 
 dei rischi e del processo di investimento. I compiti del Comitato dei rischi sono
-disciplinati da un apposito regolamento.6
+disciplinati da un apposito regolamento.5
 Art. 13
 
 Comitato di rimunerazione
@@ -315,7 +315,7 @@ almeno tre membri del Consiglio di banca, fra i quali il suo presidente.
 
 indennizzo della BNS e gli presenta proposte relativamente alla fissazione degli
 stipendi dei membri della Direzione generale e dei loro supplenti. A tale scopo esso
-si orienta sui principi dell’articolo 6a capoversi 1–6 della legge del 24 marzo 20007
+si orienta sui principi dell’articolo 6a capoversi 1–6 della legge del 24 marzo 20006
 sul personale federale. I compiti del Comitato di rimunerazione sono disciplinati da
 un apposito regolamento.
 Art. 14
@@ -336,14 +336,14 @@ Diritto e obbligo di informazione
 1 La Direzione generale trasmette al Consiglio di banca, unitamente ad un breve
 
 commento, i risultati intermedi che sono pubblicati trimestralmente, come pure i
-valori di riferimento del risultato annuale.8
+valori di riferimento del risultato annuale.7
 2 Su richiesta del Consiglio di banca essa gli mette a disposizione tutti i documenti
 
 necessari all’adempimento del suo compito.
 
+5
 6
 7
-8
 
 Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
 dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
@@ -355,12 +355,12 @@ dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
 
 951.153
 
-Credito
+Istituti di credito
 
 3 Inoltre essa orienta regolarmente il Consiglio di banca sulla situazione economica,
 
 sulla situazione sul fronte dei mercati finanziari, sulla politica monetaria, sulla
-stabilità del sistema finanziario e sull’investimento degli attivi.9
+stabilità del sistema finanziario e sull’investimento degli attivi.8
 Art. 16
 
 Sedute
@@ -408,7 +408,7 @@ di rendiconto di cui all’articolo 7 LBN.
 
 le competono:
 
-9
+8
 
 6
 
@@ -496,7 +496,7 @@ importanti, anche la relativa motivazione.
 
 951.153
 
-Credito
+Istituti di credito
 
 3 Il verbale della Direzione generale è inviato anche al presidente del Consiglio di
 
@@ -508,93 +508,81 @@ Art. 21
 Composizione
 
 La Direzione generale allargata della BNS consta dei membri della Direzione generale e dei loro supplenti.
-Art. 22
+Art. 229
 
 Compiti
 
 1 La Direzione generale allargata è responsabile della gestione operativa e aziendale
 
 della BNS.
-2 Alla Direzione generale allargata competono i seguenti compiti:
+2 La Direzione generale allargata:
 
 a.
 
-l’adozione di direttive interne;
+emana le direttive interne;
 
-b.10
+b.
 
-l’adozione dei progetti strategici e della pianificazione del personale;
+adotta i progetti strategici, stabilisce le esigenze relative al sistema interno di
+controllo e alla gestione dei rischi operativi, determina le strategie in materia
+di risorse e la pianificazione del personale;
 
-c.11 l’esame preliminare del preventivo annuale della Banca, ritenuto che i nuovi
-progetti con costi unici di oltre 5 milioni di franchi rispettivamente costi
-ricorrenti di oltre 1 milione di franchi all’anno devono essere sottoposti con
-una richiesta separata, nonché il conteggio degli attingimenti dal preventivo;
+c.
 
-10
-11
-
-8
+prepara il preventivo annuale dalla Banca e il conteggio degli attingimenti
+dal preventivo;
 
 d.
 
-l’esame preliminare degli investimenti e delle spese amministrative non iscritti nel preventivo, degli affari immobiliari e di partecipazioni che devono
-essere sottoposti per approvazione al Consiglio di banca (art. 10 cpv. 2
-lett. f–i);
+prepara gli investimenti e le spese amministrative non iscritti nel preventivo,
+gli affari immobiliari e le partecipazioni che devono essere sottoposti per
+approvazione al Consiglio di banca (art. 10 cpv. 2 lett. c);
 
 e.
 
-l’approvazione degli investimenti e delle spese amministrative unici non iscritti nel preventivo inferiori a 500 000 franchi per singolo caso e di spese
-amministrative ricorrenti non iscritte nel preventivo inferiori a 100 000 franchi all’anno;
+approva investimenti e spese amministrative non iscritti nel preventivo fino
+a 500 000 franchi per singolo caso nonché investimenti e spese amministrative non iscritti nel preventivo fino a 100 000 franchi all’anno, se si tratta di
+importi ricorrenti.
 
 f.
 
-l’approvazione della compravendita di immobili come pure l’acquisto e
-l’alienazione di partecipazioni in capitale inferiori a 500 000 franchi;
+approva la compravendita di immobili come pure l’acquisto e l’alienazione
+di partecipazioni in capitale fino a 500 000 franchi;
 
 g.
 
-le decisioni relative a questioni di personale e di formazione di importanza
-interdipartimentale;
+decide in merito all’assunzione, alla promozione e al licenziamento dei
+membri della direzione ad eccezione dei direttori;
 
 h.
 
-l’ assunzione, la promozione e il licenziamento dei collaboratori che non
-fanno parte della direzione;
+scioglie i collaboratori dall’obbligo del segreto di cui all’articolo 49 LBN;
 
 i.
 
-lo scioglimento dei collaboratori dall’obbligo del segreto di cui all’articolo 49 LBN;
-
-Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
-dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
-dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
-
-Banca nazionale svizzera. Regolamento di organizzazione
-
-951.153
+decide in merito a questioni organizzative di importanza interdipartimentale;
 
 j.
 
-le decisioni relative a questioni organizzative di importanza interdipartimentale;
-
-k.
-
-le decisioni relative a questioni informatiche di importanza interdipartimentale;
-
-l.
-
-le decisioni relative a questioni immobiliari di importanza interdipartimentale;
-
-m
-
-le decisioni di ricorso a consulenti esterni.
+decide in merito a questioni immobiliari di importanza interdipartimentale.
 
 3 La Direzione generale allargata può istituire comitati per la preparazione di singoli
 
-affari e delegare a supplenti il disbrigo di singoli affari. Nel caso di affari di importanza interdipartimentale, i supplenti provvedono al coordinamento necessario. I
-dettagli sono disciplinati dalle istruzioni interne.
+affari e delegare al Collegio dei supplenti il disbrigo di singoli affari. Può decidere in
+qualsiasi momento di trattare direttamente gli affari che, secondo l’articolo 24b,
+rientrano nelle competenze del Collegio dei supplenti.
+9
+
+8
+
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata
+dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
+
+Banca nazionale svizzera. Regolamento di organizzazione
+
 Art. 23
+
+951.153
 
 Sedute
 
@@ -630,11 +618,111 @@ questioni importanti, anche la relativa motivazione.
 
 Consiglio di banca.
 
+Sezione 6a:10 Collegio dei supplenti
+Art. 24a
+
+Composizione
+
+1 Il Collegio dei supplenti (Collegio) consta dei supplenti dei membri della Dire-
+
+zione generale.
+2 La presidenza è esercitata per un anno. Il nuovo turno comincia all’inizio di ogni
+
+anno.
+3 In caso di assenza di un membro del Collegio, la direzione del dipartimento può
+
+designare un altro membro del dipartimento, che partecipa con diritto di voto alle
+sedute del Collegio.
+
+10
+
+Introdotta dal n. I della Dec. del Consiglio di banca del 24 ott. 2008, approvata
+dal CF il 19 dic. 2008 ed in vigore dal 1° gen. 2009 (RU 2009 51).
+
 9
 
 951.153
+Art. 24b
 
-Credito
+Istituti di credito
+
+Compiti
+
+1 Il Collegio è responsabile della gestione operativa corrente della Banca nazionale e
+
+assicura il coordinamento in tutti gli affari aziendali di importanza interdipartimentale.
+2 Il Collegio:
+
+a.
+
+decide in merito a questioni di importanza interdipartimentale riguardanti il
+personale e la formazione;
+
+b.
+
+decide in merito all’assunzione, alla promozione e al licenziamento dei
+membri dei quadri e conferisce il diritto di firma e la procura;
+
+c.
+
+scioglie i collaboratori che non sono membri della direzione dall’obbligo del
+segreto di cui all’articolo 49 LBN;
+
+d.
+
+decide in merito a questioni informatiche di importanza interdipartimentale;
+
+e.
+
+è competente per l’adempimento, in tutta la Banca, delle esigenze concernenti il sistema interno di controllo e la gestione dei rischi operativi;
+
+f.
+
+approva spese e investimenti non iscritti nel preventivo fino a 100 000 franchi per i casi unici e fino a 20 000 franchi per i casi ricorrenti e autorizza i
+sorpassi del preventivo dei settori principali;
+
+g.
+
+adotta istruzioni di lavoro destinate a unità organizzative di più di un dipartimento.
+
+3 Il Collegio ha il compito di preparare:
+
+a.
+
+le direttive interne;
+
+b.
+
+i progetti strategici, la strategia in materia di risorse e la pianificazione del
+personale;
+
+c.
+
+le esigenze strategiche del sistema interno di controllo e della gestione dei
+rischi operativi e i relativi rapporti alla Direzione generale allargata;
+
+d.
+
+le decisioni in merito a questioni organizzative di importanza interdipartimentale.
+
+Art. 24c
+
+Sedute e decisioni
+
+1 Il Collegio delibera all’unanimità. Se non giunge a una decisione, il Collegio
+
+sottopone la questione, per decisione, alla Direzione generale allargata.
+2 Il
+
+presidente informa la Direzione generale allargata delle decisioni prese dal
+Collegio. Tali decisioni sono discusse in seno alla Direzione generale allargata
+soltanto su espressa richiesta di un dipartimento.
+
+10
+
+Banca nazionale svizzera. Regolamento di organizzazione
+
+951.153
 
 Sezione 7: Altre disposizioni
 Art. 25
@@ -709,4 +797,10 @@ Entrata in vigore
 
 Il presente regolamento entra retroattivamente in vigore il 1° maggio 2004.
 
-10
+11
+
+951.153
+
+12
+
+Istituti di credito
