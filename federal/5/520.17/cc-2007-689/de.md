@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/689"
 title: "Verordnung vom 17. Oktober 2007 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR)"
 short: "VEOR"
 lang: "de"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/689/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-689-20071101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/689/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-689-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einsatzorganisation bei erhöhter Radioaktivität
 (VEOR)
-vom 17. Oktober 2007 (Stand am 1. November 2007)
+vom 17. Oktober 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -102,11 +102,7 @@ a.
 in allen Ereignisfällen von der Informationszentrale der Bundeskanzlei
 (Info-Zen);
 
-b.
-
-bei Gefährdung in der Folge von Kernkraftwerk-Unfällen im In- und Ausland zusätzlich von der Hauptabteilung für die Sicherheit von Kernanlagen
-(HSK) des Bundesamtes für Energie (BFE).
-
+b.5 bei Gefährdung in der Folge von Kernkraftwerk-Unfällen im In- und Ausland zusätzlich vom Eidgenössischen Nuklearsicherheitsinspektorat (ENSI).
 Art. 6
 
 LAR
@@ -159,8 +155,12 @@ l.
 der Direktor des Bundesamtes für Verkehr (BAV);
 
 m. der Direktor des Bundesamtes für Umwelt (BAFU);
+5
 
 2
+
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 
 Einsatzorganisation bei erhöhter Radioaktivität
 
@@ -173,8 +173,9 @@ der Bundesratssprecher;
 o.
 
 weitere vom Chef LAR bestimmte Direktoren von Bundesämtern, soweit
-dies erforderlich erscheint.
+dies erforderlich erscheint;
 
+p.6 der Direktor des Eidgenössischen Nuklearsicherheitsinspektorats.
 2 Soweit die Stellvertretung nicht durch Absatz 1 vorgegeben ist, bezeichnet jedes
 
 Mitglied des LAR einen Stellvertreter; die Amtsdirektoren bezeichnen dafür ein
@@ -205,10 +206,7 @@ b.
 die Eidgenössische Kommission für Strahlenschutz und Überwachung der
 Radioaktivität (KSR);
 
-c.
-
-die Eidgenössische Kommission für die Sicherheit von Kernanlagen (KSA).
-
+c.7 die Eidgenössische Kommission für nukleare Sicherheit (KNS).
 6 Mitglieder und Experten dieser Kommissionen werden vom Chef LAR im Einver-
 
 nehmen mit den entsprechenden Präsidenten aufgeboten.
@@ -229,9 +227,9 @@ a.
 
 das entsprechend bezeichnete Personal der NAZ;
 
-b.
+b.8
 
-zusätzliche Fachleute aus Wissenschaft, Wirtschaft und weiteren Verwaltungsstellen sowie aus den Kommissionen KomABC, KSR und KSA;
+zusätzliche Fachleute aus Wissenschaft, Wirtschaft und weiteren Verwaltungsstellen sowie aus den Kommissionen KomABC, KSR und KNS;
 
 c.
 
@@ -240,6 +238,23 @@ Unterstützungspersonal.
 2 Fachleute und Unterstützungspersonal sind in der Regel im Stab Bundesrat NAZ
 
 (Art. 19) eingeteilt.
+6
+7
+8
+
+Eingefügt durch Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+3
+
+520.17
+
+Bevölkerungs- und Zivilschutz
+
 Art. 8
 
 Zusätzliche Stellen und Mittel
@@ -252,12 +267,6 @@ die Alarmstelle NAZ (ASNAZ);
 b.
 
 Dienststellen des Bundes und des ETH-Bereiches;
-
-3
-
-520.17
-
-Bevölkerungs- und Zivilschutz
 
 c.
 
@@ -308,12 +317,24 @@ zur Verfügung.
 4 Die Probenahme- und Messorganisation wird bei einem Ereignis durch die NAZ
 
 eingesetzt.
-Art. 10
+Art. 109
 
 Information
 
-Der Info-Zen stehen Spezialisten, insbesondere aus den im LAR vertretenen Bundesämtern sowie aus den Kommissionen KomABC, KSR und KSA, für die fachtechnische Unterstützung bei der Information zur Verfügung.
+Der Info-Zen stehen Fachleute, insbesondere aus den im LAR vertretenen Bundesämtern sowie aus den Kommissionen KomABC, KSR und KNS für die fachtechnische Unterstützung bei der Information zur Verfügung.
+
+9
+
+4
+
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+Einsatzorganisation bei erhöhter Radioaktivität
+
 Art. 11
+
+520.17
 
 Einsatzstandorte
 
@@ -321,12 +342,6 @@ Einsatzstandorte
 
 Bundesrates.
 2 Einsatzort der NAZ ist die Anlage KNAZ.
-
-4
-
-Einsatzorganisation bei erhöhter Radioaktivität
-
-520.17
 
 3. Abschnitt: Aufgaben und Zuständigkeiten in der EOR
 Art. 12
@@ -341,7 +356,7 @@ Bedarf über den Stand der Arbeiten.
 3 Er sorgt dafür, dass die EOR oder Teile davon durch Übungen auf ihre Funktions-
 
 tüchtigkeit überprüft werden. Im Einvernehmen mit den zuständigen Stellen kann er
-dafür gegebenenfalls die Info-Zen, die HSK und weitere Stellen miteinbeziehen.
+dafür gegebenenfalls die Info-Zen, das ENSI und weitere Stellen miteinbeziehen.10
 Art. 13
 
 LAR
@@ -361,6 +376,9 @@ Art. 14
 Stab LAR
 
 Der Stab LAR unterstützt den Chef LAR administrativ. Ihm obliegen insbesondere:
+
+10
+
 a.
 
 die Sicherstellung der Verbindungen, insbesondere zu den im LAR vertretenen Bundesämtern und Experten;
@@ -373,6 +391,15 @@ c.
 
 die rechtzeitige Orientierung der Bundesämter, die von einem Ereignis betroffen sind.
 
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+
+5
+
+520.17
+
+Bevölkerungs- und Zivilschutz
+
 Art. 15
 
 NAZ
@@ -381,11 +408,8 @@ NAZ
 2 Sie handelt bis zur Bereitschaft des LAR in eigener Kompetenz und ordnet in
 
 Fällen höchster Dringlichkeit Sofortmassnahmen zum Schutz der Bevölkerung an
-(Art. 2 Abs. 1 der V vom 17. Okt. 20075 über die Nationale Alarmzentrale
-[VNAZ]).
+(Art. 2 Abs. 1 der V vom 17. Okt. 200711 über die Nationale Alarmzentrale [VNAZ]).
 3 Ihr obliegen im Ereignisfall insbesondere folgende weitere Aufgaben:
-
-5
 
 a.
 
@@ -394,14 +418,6 @@ sofortige Verbindungsaufnahme mit dem Chef LAR oder dessen Stellvertreter, mit d
 b.
 
 Warnung der Behörden von Bund und Kantonen sowie ausgewählter Speziallaboratorien;
-
-SR 520.18
-
-5
-
-520.17
-
-Bevölkerungs- und Zivilschutz
 
 c.
 
@@ -447,41 +463,40 @@ Aufgaben aus ihrem Amtsbereich zeitgerecht erfüllen kann.
 4 Sie arbeiten im Rahmen der EOR in der Vorbereitung, in der Ausbildung und in
 
 Übungen mit.
-Art. 18
-
-HSK
-
-1 Die HSK sorgt in Anwendung der Notfallschutzverordnung vom 28. November
-
-19836 für eine rasche Orientierung der NAZ über die Vorgänge in schweizerischen
-Kernanlagen, die eine Gefährdung der Umgebung durch Radioaktivität zur Folge
-haben können.
-2 Sie erstellt Prognosen betreffend Entwicklung des Störfalles in der Anlage, mög-
-
-liche Ausbreitung der Radioaktivität in der Umgebung und deren Konsequenzen. Sie
-beurteilt die Zweckmässigkeit der vom Betreiber der Kernanlage getroffenen Massnahmen zum Schutz des Personals und der Umgebung.
+11
 
 6
 
-6
-
-SR 732.33
+SR 520.18
 
 Einsatzorganisation bei erhöhter Radioaktivität
 
+Art. 1812
+
 520.17
 
-3 Sie HSK berät die NAZ über die Anordnung von Schutzmassnahmen für die
+ENSI
 
-Bevölkerung.
-4 Sie HSK betreibt einen eigenen Pikettdienst und stellt eine eigene interne Notfall-
+1 Das ENSI sorgt in Anwendung der Notfallschutzverordnung vom 28. November
 
-organisation sicher.
+198313 für eine rasche Orientierung der NAZ über die Vorgänge in schweizerischen
+Kernanlagen, die eine Gefährdung der Umgebung durch Radioaktivität zur Folge
+haben können.
+2 Es erstellt Prognosen betreffend Entwicklung des Störfalles in der Anlage, mög-
+
+liche Ausbreitung der Radioaktivität in der Umgebung und deren Konsequenzen. Es
+beurteilt die Zweckmässigkeit der vom Betreiber der Kernanlage getroffenen Massnahmen zum Schutz des Personals und der Umgebung.
+3 Es berät die NAZ über die Anordnung von Schutzmassnahmen für die Bevölke-
+
+rung.
+4 Es betreibt einen eigenen Pikettdienst und stellt eine eigene interne Notfallorgani-
+
+sation sicher.
 Art. 19
 
 Stab Bundesrat NAZ
 
-Bei einem Ereignis wird die NAZ durch den Stab Bundesrat NAZ gemäss VNAZ7
+Bei einem Ereignis wird die NAZ durch den Stab Bundesrat NAZ gemäss VNAZ14
 verstärkt.
 
 4. Abschnitt: Schlussbestimmungen
@@ -495,7 +510,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 19918 über die Einsatzorganisation bei erhöhter
+Die Verordnung vom 26. Juni 199115 über die Einsatzorganisation bei erhöhter
 Radioaktivität wird aufgehoben.
 Art. 22
 
@@ -503,9 +518,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-7
-8
+12
+13
+14
+15
 
+Fassung gemäss Anhang Ziff. 11 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+SR 732.33
 SR 520.18
 [AS 1991 1459, 1996 3027 Art. 18 Ziff. 2, 1997 2779 Ziff. II 42, 1999 704 Ziff. II 18]
 
