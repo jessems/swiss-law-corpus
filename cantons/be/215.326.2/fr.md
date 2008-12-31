@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120877/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -329,10 +329,11 @@ du 10. 11. 1993]
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993]
 accorde, sur requête, la remise ou le sursis de la totalité ou d'une partie de l'impôt lorsque le paiement
 implique une rigueur manifeste pour la personne concernée ou compromet son existence matérielle.
-Art. 24 [Teneur du 26. 1. 1999]
+Art. 24 [Teneur du 10. 4. 2008]
 2. Accordé par le Conseil-exécutif
-Le Conseil-exécutif peut, sur requête, accorder la remise totale ou partielle de l'impôt lorsque des intérêts
-importants de l'économie bernoise, en particulier de la promotion économique, le justifient.
+Le Conseil-exécutif peut, sur requête, accorder la remise totale ou partielle de l’impôt lorsque des intérêts
+importants de l’économie bernoise, en particulier de la promotion économique, le justifient. Il statue en
+qualité de dernière instance cantonale.
 Art. 25
 3. Dispositions communes
 a Dépôt de la requête
@@ -352,21 +353,23 @@ Procédure
 1 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
 
 [RSB 155.21] à moins que la présente loi n'en dispose autrement.
+
 2 Devant les instances cantonales, la personne assujettie peut se faire représenter par un ou une notaire
 
 inscrite au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
 Art. 27
 Voies de droit
 1 La taxation à laquelle a procédé le bureau du registre foncier peut être frappée d'opposition.
-2 La décision sur opposition peut faire l'objet d'un recours administratif devant la Direction de la justice,
+2 La décision sur opposition peut faire l'objet d'un recours [Teneur du 29. 10. 2008] devant la Direction de
 
-des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
+la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
 3 La décision sur recours de la Direction de la justice, des affaires communales et des affaires
 
 ecclésiastiques [Teneur du 10. 11. 1993] peut faire l'objet d'un recours devant le Tribunal administratif.
 4 La décision de remise ou de sursis rendue par la Direction de la justice, des affaires communales et des
 
-affaires ecclésiastiques [Teneur du 10. 11. 1993] peut faire l'objet d'un recours devant le Conseil-exécutif.
+affaires ecclésiastiques [Teneur du 10. 11. 1993] peut faire l'objet d'un recours devant le Tribunal
+administratif [Teneur du 10. 4. 2008] .
 VII. Infractions et impôt supplémentaire
 Art. 28 [Teneur du 21. 5. 2000]
 1 Les dispositions sur les infractions et le rappel d'impôt de la loi sur les impôts s'appliquent par analogie.
@@ -399,11 +402,11 @@ Art. 33
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 18 mars 1992
+
 Au nom du Grand Conseil,
 le président: Suter
 le vice-chancelier: Krähenbühl
 ACE no 3404 du 2 septembre 1992:
-
 entrée en vigueur le 1er octobre 1992
 Appendice
 18.3.1992 O
@@ -424,3 +427,8 @@ ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
