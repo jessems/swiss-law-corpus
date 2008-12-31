@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "333.110"
 title: "Dekret über die Rechte und Pflichten der Krankenhauspatienten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2065/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/745"
 format: "pdf"
 ---
@@ -428,8 +428,8 @@ Rechte und Pflichten der Krankenhauspatienten
 4
 Im Streitfall entscheidet der Kantonsarzt über die Vorlagepflicht. Ihm
 sind die vollständigen Krankenunterlagen auszuhändigen. Gegen seinen
-Entscheid kann innert 20 Tagen seit Zustellung beim Regierungsrat
-Beschwerde erhoben werden.
+Entscheid kann innert 30 Tagen seit Zustellung beim Regierungsrat
+Beschwerde erhoben werden. 1)
 
 § 28
 1
@@ -464,30 +464,36 @@ IX. Schlussbestimmungen
 § 30
 Der Regierungsrat kann zum Vollzug dieses Dekrets weitere Vorschriften Vollzug
 erlassen.
-§ 31
-1
-Können sich Patient und Spital- beziehungsweise Heimleitung über die Rechtsschutz
-in diesem Dekret enthaltenen Rechte und Pflichten nicht einigen,
+
+1) Fassung gemäss Ziff. 5. des Dekrets über die Anpassung der kantonalen Dekrete
+
+an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 393).
 
 9
 
 333.110
 
+Rechtsschutz
+
+Inkrafttreten
+
 Rechte und Pflichten der Krankenhauspatienten
 
+§ 31
+1
+Können sich Patient und Spital- beziehungsweise Heimleitung über die
+in diesem Dekret enthaltenen Rechte und Pflichten nicht einigen,
 entscheidet darüber das Gesundheitsdepartement 1). Streitigkeiten über die
 Verletzung der Regeln der Fachkunde fallen nicht unter dieses
 Verfahren. 2)
 2
-Gegen Verfügungen und Entscheide des Gesundheitsdepartementes 3)
-kann innert 20 Tagen seit Zustellung beim Regierungsrat Beschwerde
-geführt werden.
+Gegen Verfügungen und Entscheide des Gesundheitsdepartementes kann
+innert 30 Tagen seit Zustellung beim Regierungsrat Beschwerde geführt
+werden. 3)
 3
 Im Übrigen richtet sich das Verfahren nach den Bestimmungen des
-Gesetzes über die Verwaltungsrechtspflege 4).
-
-Inkrafttreten
-
+Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 4). 5)
 § 32
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am
 1. September 1990 in Kraft.
@@ -496,7 +502,13 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am
 2) Fassung gemäss § 27 Abs. 3 des Spitalgesetzes (SpiG) vom 25. Februar 2003, in
 
 Kraft seit 1. Januar 2004 (AGS 2003 S. 286).
-3) Heute: Departement Gesundheit und Soziales
-4) SAR 271.100
+3) Fassung gemäss Ziff. 5. des Dekrets über die Anpassung der kantonalen Dekrete
+
+an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 393).
+4) SAR 271.200
+5) Fassung gemäss Ziff. 5. des Dekrets über die Anpassung der kantonalen Dekrete
+an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 393).
 
 10
