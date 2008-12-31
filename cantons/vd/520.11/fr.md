@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "520.11"
 title: "LOI d'exécution de la législation fédérale sur la protection civile"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d9dee36c-d503-45a0-92dd-d3eee2731664/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f4b9515c-bcaa-4818-9648-1d27cbe884ef/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18666"
 format: "portal-html"
 ---
@@ -237,7 +237,7 @@ décrète
 
 ###### Art. 27 Obligation de servir[^31]
 
-<sup>1</sup> Les décisions en matière d'incorporation, de services d'instruction ou de toute autre activité liée à l'obligation de servir la protection civile peuvent être contestées par déclaration écrite dans les trente jours qui suivent leur notification auprès du département qui statue définitivement.
+<sup>1</sup> Les décisions en matière d'incorporation, de services d'instruction ou de toute autre activité liée à l'obligation de servir la protection civile peuvent faire l'objet d'un recours au département. La loi sur la procédure administrative est applicable.
 
 ###### Art. 28 …[^32]
 
