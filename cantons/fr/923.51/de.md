@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.51"
 title: "Ausführungsreglement zum Konkordat über die Fischerei im Neuenburgersee"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/27442/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5905"
 format: "pdf"
 ---
@@ -62,7 +62,6 @@ Fischerei im Neuenburgersee – Interkantonales R
 
 Gerichtsbehörde vom Fischereirecht ausgeschlossen wurden, dürfen nicht
 ohne Patent fischen.
-
 Art. 2
 Patentkategorien
 Es gibt folgende Patente:
@@ -76,14 +75,53 @@ d) Das Sportfischereipatent (Patent D) berechtigt zur Fischerei mit den
 Geräten nach Artikel 12 Abs. 1 Bst. e, f und h–o.
 e) Das Zusatzpatent für Gastfischer berechtigt den Inhaber eines
 Sportfischereipatents, mit jeweils einem Gastfischer zu fischen.
+Art. 2a
+
+Dauer und Gültigkeit des Patents
+
+1 Die Jahrespatente sind für das laufende Kalenderjahr gültig.
+2 Das Tagespatent C oder D ist auf einen Tag beschränkt. Für die ersten 15
+
+Tage der Fangzeiten der Forelle und der Hegenenfischerei im Juli
+(Barsche/Egli) kann es nicht ausgestellt werden.
+Art. 2b
+Sachkundenachweis (SaNa)
+Alle Bezüger eines Sportfischereipatents müssen gemäss den
+Bestimmungen von Artikel 5a der Verordnung vom 24. November 1993
+zum Bundesgesetz über die Fischerei (VBGF) ausreichende Kenntnisse
+über Fische und Krebse und die tierschutzgerechte Ausübung der Fischerei
+haben.
+2 Der Nachweis dieser Kenntnisse ist durch einen Sachkundenachweis
+(SaNa) zu erbringen, der nach dem Besuch eines Ausbildungskurses erteilt
+wird.
+3 Inhaber eines Wochen- oder Tagespatents sowie Personen, die die
+Fischerei ohne Patent ausüben, sind nicht zum Sachkundenachweis
+verpflichtet. Den Inhabern eines Wochen- oder Tagespatents wird beim
+Erwerb des Fischereipatents ein Faltblatt über ein tierschutzgerechtes
+Verhalten beim Fischen abgegeben. Der Besuch eines Ausbildungskurses
+wird dennoch empfohlen.
+1
+
+2
+
+Fischerei im Neuenburgersee – Interkantonales R
+
+923.51
+
 Art. 3
 Bedingungen für das Zusatzpatent für Gastfischer
 1 Der Inhaber eines Zusatzpatents für Gastfischer muss volljährig sein.
+1bis Der Inhaber des Zusatzpatents «Gastfischer» muss Inhaber eines
+Jahrespatents (Patent C oder D) sein.
 2 Der Gastfischer darf nur unter der Kontrolle und Verantwortung des
 Patentinhabers fischen. Er muss vom selben Wasserfahrzeug aus wie der
 Patentinhaber fischen.
+2bis Der Gastfischer ist nicht zum Sachkundenachweis verpflichtet. Dem
+Inhaber des Zusatzpatents «Gastfischer» wird jedoch ein Faltblatt über ein
+tierschutzgerechtes Verhalten beim Fischen abgegeben.
 3 Der Gastfischer ist berechtigt:
-a) mit den Geräten nach Artikel 12 Abs. 1 Bst. f und h – o zu fischen;
+a) mit der gleichen Anzahl Geräten nach Artikel 12 Abs. 1 Bst. f und h–o
+zu fischen wie der Inhaber des Zusatzpatents für «Gastfischer»;
 b) die Schleppangeln des Inhabers des Patents C, den er begleitet, zu
 benutzen.
 4 Inhaber eines Sportfischereipatents (Patent C und D) haben lediglich
@@ -96,44 +134,55 @@ a) Preise
 Fr.
 
 a) Berufspatent (Patent A)
-b) Spezialberufspatent (Patent B)
-c) Sportfischereipatent mit Schleppangel (Patent C)
-
 850.–
+b) Spezialberufspatent (Patent B)
 450.–
+c) Sportfischereipatent mit Schleppangel (Patent C)
 140.–
-2
+d) Sportfischereipatent (Patent D)
+80.–
+e) Zusatzpatent für Gastfischer
+50.–
+f) Tagespatent (C)
+20.–
+g) Tagespatent (D)
+15.–
+2 Die Preise für die Jahrespatente und das Patent «Gastfischer» werden für
+Personen verdoppelt, die ihren zivilrechtlichen Wohnsitz nicht in einem
+der drei Konkordatskantone haben, wenn sie ihr Gesuch stellen.
+3 Für das Jahrespatent D wird Jugendlichen, die am 31. Dezember vor dem
+Gültigkeitsjahr des Patents das 18. Lebensjahr noch nicht vollendet haben,
+eine Reduktion von 50 % gewährt.
+
+3
 
 Fischerei im Neuenburgersee – Interkantonales R
 
 923.51
 
-d) Sportfischereipatent (Patent D)
-80.–
-e) Zusatzpatent für Gastfischer
-50.–
-2 Für Personen, die ihren zivilrechtlichen Wohnsitz nicht in einem der drei
-Konkordatskantone haben, wenn sie ihr Gesuch stellen, werden diese
-Preise verdoppelt.
-3 Für das Patent D wird Jugendlichen, die am 31. Dezember des Jahres,
-bevor das Patent gültig ist, das 18. Lebensjahr noch nicht vollendet haben,
-eine Reduktion von 50 % gewährt.
 4 Für den Inhaber eines Patents A wird eine zusätzliche Taxe von 100
+
 Franken und für den Inhaber eines Patents B eine zusätzliche Taxe von 50
 Franken erhoben. Diese Taxe wird ausschliesslich für Massnahmen zur
 Absatzförderung von einheimischem Fisch verwendet.
 Art. 5
 b) Dokumente
-1 Die von den Kantonen Waadt und Neuenburg ausgestellten Patente
+Die von den Kantonen Waadt und Neuenburg ausgestellten Patente
 werden von ihrem Inhaber unterzeichnet.
-2 Mit Ausnahme des Zusatzpatents für Gastfischer müssen sie mit einem
-neueren Foto des Inhabers versehen sein.
+2 Mit Ausnahme des Zusatzpatentes für «Gastfischer» und der
+Tagespatente müssen sie mit einem neueren Foto des Inhabers versehen
+sein.
 3 Der Inhaber eines vom Kanton Freiburg ausgestellten Fischereipatents
 muss nebst dem Fischereipatent einen amtlichen Identitätsausweis mit Foto
 auf sich tragen.
+1
+
 Art. 6
+
 c) Kollektivpatente
+
 1 Die Kollektivpatente werden von einer der für die Fischerei zuständigen
+
 Dienststellen der Konkordatskantone ausgestellt.
 2 Für kommerzielle Veranstaltungen können keine Kollektivpatente
 ausgestellt werden.
@@ -145,22 +194,23 @@ d) Anzahl Berufspatente
 werden.
 2 Für die Festlegung dieser Anzahl entsprechen zwei Spezialberufspatente
 einem Berufspatent.
+2. KAPITEL
+Berufsfischereiprüfung
+Art. 8
+Organisation
+Die Prüfung zur Erlangung eines Patents A wird vom Vorsitzkanton
+durchgeführt.
+2 Sie findet vor einer Kommission statt, die sich zusammensetzt aus einem
+Vertreter der für die Fischerei zuständigen Dienststelle des Vorsitzkantons,
+der die Kommission präsidiert, je einem Vertreter der für die Fischerei
+1
 
-3
+4
 
 Fischerei im Neuenburgersee – Interkantonales R
 
 923.51
 
-2. KAPITEL
-Berufsfischereiprüfung
-Art. 8
-Organisation
-1 Die Prüfung zur Erlangung eines Patents A wird vom Vorsitzkanton
-durchgeführt.
-2 Sie findet vor einer Kommission statt, die sich zusammensetzt aus einem
-Vertreter der für die Fischerei zuständigen Dienststelle des Vorsitzkantons,
-der die Kommission präsidiert, je einem Vertreter der für die Fischerei
 zuständigen Dienststelle der beiden anderen Konkordatskantone, zwei vom
 Vorsitzkanton ernannten Berufsfischern und je einem von den anderen
 beiden Konkordatskantonen ernannten Berufsfischern.
@@ -173,10 +223,14 @@ Die Prüfung umfasst folgende Fächer:
 a) Kenntnisse der Wasserfauna des Sees;
 b) Fanggeräte und -methoden;
 c) Ausübung der Fischerei;
-d) Kantons- und Bundesgesetzgebung über die Fischerei.
+d) Kantons- und Bundesgesetzgebung über die Fischerei;
+e) Kenntnisse im Bereich Tierschutz.
 Art. 10
+
 Bewertung
+
 1 Jedes Kommissionsmitglied bewertet die Kenntnisse der Kandidaten und
+
 erteilt ihnen für jedes Fach eine Note gemäss folgender Skala:
 5 Punkte = sehr gut
 4 Punkte = gut
@@ -188,23 +242,21 @@ erteilt ihnen für jedes Fach eine Note gemäss folgender Skala:
 Fächern erzielten Noten zählen einfach.
 3 Die Prüfung ist bestanden, wenn der Kandidat einen Gesamtdurchschnitt
 von 3 Punkten und in jedem Fach mindestens 2 Punkte erzielt.
-4
-
-Fischerei im Neuenburgersee – Interkantonales R
-
-923.51
-
-4
-
-Der Beschluss der Prüfungskommission ist endgültig. Er wird der
+4 Der Beschluss der Prüfungskommission ist endgültig. Er wird der
 Interkantonalen Kommission für die Fischerei im Neuenburgersee (die
 Interkantonale Kommission) mitgeteilt.
-
 Art. 11
 Misserfolg
 Besteht der Kandidat die Prüfung nicht, so kann er sie frühestens nach
 einem Jahr wiederholen. Er kann jedoch insgesamt höchstens zweimal zur
 Prüfung antreten.
+
+5
+
+Fischerei im Neuenburgersee – Interkantonales R
+
+923.51
+
 3. KAPITEL
 Bewilligte Fischereigeräte und Methoden
 Art. 12
@@ -229,13 +281,6 @@ o) die Krebswaage.
 Reglement über die Ausübung der Fischerei im Neuenburgersee festgelegt.
 3 Wenn nötig, kann die Interkantonale Kommission die Verwendung
 anderer Fischereigeräte bewilligen.
-
-5
-
-Fischerei im Neuenburgersee – Interkantonales R
-
-923.51
-
 Art. 13
 
 Begriffe
@@ -249,16 +294,25 @@ Gerät, das auf dem Grund aufliegt;
 c) geschlepptes Gerät:
 Gerät, das von einem absichtlich getriebenen
 Wasserfahrzeug gezogen wird;
+6
+
+Fischerei im Neuenburgersee – Interkantonales R
+
 d) passive Fischerei:
+
+e) aktive Fischerei:
+f) Wasserfahrzeug:
+
+923.51
+
 der Fischer beschränkt sich auf das Setzen und
 Heben des Geräts, bedient es aber während des
 eigentlichen Fangaktes nicht;
-e) aktive Fischerei:
 der Fischer bedient das Fischereigerät während
 des Fangaktes;
-f) Wasserfahrzeug:
 jegliche Boote, Flosse oder ähnliche Geräte, ob
 vertäut oder nicht.
+
 Art. 14
 b) Netz
 Es gelten folgende Begriffsbestimmungen:
@@ -284,29 +338,25 @@ Netz, das für die aktive Fischerei benutzt wird
 und aus einem rinnenförmig gefalteten, an
 beiden Enden geschlossenen Maschengeflecht
 besteht;
+f) Feumer oder Kescher: taschenförmiges Netz, das an einem starren
+Rahmen befestigt und mit einem Griff
+versehen ist;
+g) Satz:
+Reihe miteinander verbundener Netze;
+h) Treibfischerei:
+absichtliches Treiben des Fisches in Richtung
+eines Netzes;
+i) Länge eines Netzes:
+wird durch die Länge der Oberleine bestimmt;
+j) Höhe eines Netzes:
+wird ohne Berücksichtigung der Gabelmaschen
+und bei geöffneten Maschen bestimmt.
 
-6
+7
 
 Fischerei im Neuenburgersee – Interkantonales R
 
-f) Feumer oder Kescher:
-
-g) Satz:
-h) Treibfischerei:
-i) Länge eines Netzes:
-j) Höhe eines Netzes:
-
 923.51
-
-taschenförmiges Netz, das an einem starren
-Rahmen befestigt und mit einem Griff
-versehen ist;
-Reihe miteinander verbundener Netze;
-absichtliches Treiben des Fisches in Richtung
-eines Netzes;
-wird durch die Länge der Oberleine bestimmt;
-wird ohne Berücksichtigung der Gabelmaschen
-und bei geöffneten Maschen bestimmt.
 
 Art. 15
 c) Falle
@@ -346,13 +396,6 @@ e) Schnur
 oder schwimmend sein.
 2 Das Schäubli ist eine schwimmende, frei treibende, an einem freien
 Schwimmer aufgerollte und herabhängende Schnur.
-
-7
-
-Fischerei im Neuenburgersee – Interkantonales R
-
-923.51
-
 Art. 18
 f) Angel
 Es gelten folgende Begriffsbestimmungen:
@@ -367,25 +410,32 @@ aufliegt;
 c) Gambe (Hegene):
 Senkangel ohne Schwimmer, die von Hand
 oder mit einer Rute auf und ab bewegt wird;
+
+8
+
+Fischerei im Neuenburgersee – Interkantonales R
+
 d) Setzangel:
+e) Wurfangel:
+
+f) Schleppangel:
+
+923.51
+
 beschwerte Angel, deren Beschwerung auf
 dem Grund aufliegt;
-e) Wurfangel:
 beschwerte Angel ohne Schwimmer oder mit
 einem Laufzapfen, deren Köder ausgeworfen
 und dann vom Fischer zurückgezogen wird;
-f) Schleppangel:
 durch
 ein
 absichtlich
 getriebenes
 Wasserfahrzeug gezogene Angel.
+
 Art. 19
-
 Maschenweite der Netze
-
 1 Abgesehen von den Zugnetzen entspricht die Maschenweite der Netze
-
 dem Mittelwert von 10 Maschen, die in nassem Zustand mit dem von der
 Interkantonalen Kommission anerkannten Gerät gemessen werden.
 2 Dieses Gerät ist mit einem Stempel versehen, der ein «N» und den
@@ -403,12 +453,6 @@ befinden, die einer Masche entspricht.
 4 Die Maschenweite entspricht dieser Markierung.
 5 Die Maschenweite der Zugnetze entspricht dem Mittelwert von 10
 aufeinander folgenden Maschen, die in nassem Zustand mit einem Meter
-8
-
-Fischerei im Neuenburgersee – Interkantonales R
-
-923.51
-
 (oder einem Massstab mit Skala) gemäss der kürzesten Distanz zwischen
 zwei Knoten und ohne Berücksichtigung der Schnurstärke gemessen
 werden.
@@ -418,6 +462,13 @@ Die Maschenweite der Reusen entspricht dem Mittelwert von
 10 aufeinander folgenden Maschen, die mit einem Massstab gemäss der
 kürzesten Distanz zwischen zwei gegenüberliegenden Seiten und ohne
 Berücksichtigung der Schnurstärke gemessen werden.
+
+9
+
+Fischerei im Neuenburgersee – Interkantonales R
+
+923.51
+
 Art. 21
 Verbotene Methoden
 Es ist verboten:
@@ -432,44 +483,57 @@ Fische zu harpunieren oder zu verletzen, zu fischen.
 4. KAPITEL
 Statistik und Kontrollheft
 Art. 22
+
 Statistikbogen
+
 1 Die Inhaber des Berufspatents müssen ihren Statistikbogen innert fünf
+
 Tagen nach Ende jedes Monats und entsprechend den Weisungen der
 Technischen Kommission der Dienststelle, die ihn ausgestellt hat,
 zurücksenden.
 2 Neben den gefangenen Fischen und Krebsen müssen auch die irrtümlich
 gefangenen Vögel aufgeführt werden.
 Art. 23
-
 Kontrollheft
-
-1 Die Inhaber eines Sportfischereipatents müssen ihr Kontrollheft, in dem
-
-sie die Zahl und das Gewicht ihrer Fänge und der Fänge ihrer Gäste mit
+Die Inhaber eines Jahrespatents für Sportfischerei müssen ihr
+Kontrollheft, in dem sie die Zahl und das Gewicht ihrer Fänge und der
+Fänge ihrer Gäste mit unlöschbarer Tinte eingetragen haben, bei sich
+haben.
+1bis Die Inhaber eines Tagespatents für Sportfischerei müssen ihren
+Statistikbogen, in dem sie die Zahl und das Gewicht ihrer Fänge mit
 unlöschbarer Tinte eingetragen haben, bei sich haben.
+2 Das Kontrollheft muss den mit der Fischereiaufsicht beauftragten
+Organen auf Verlangen vorgewiesen und innert 15 Tagen nach Jahresende
+der Dienststelle, die es ausgestellt hat, abgegeben werden.
+2bis Der Statistikbogen muss den mit der Fischereiaufsicht beauftragten
+Organen auf Verlangen vorgewiesen und der Dienststelle, die ihn
+ausgestellt hat, abgegeben werden. Die Vorschriften, die im Sinne von
+1
 
-9
+10
 
 Fischerei im Neuenburgersee – Interkantonales R
 
 923.51
 
-2 Dieses Heft muss den mit der Fischereiaufsicht beauftragten Organen auf
-
-Verlangen vorgewiesen und innert 15 Tagen nach Jahresende der
-Dienststelle, die es ausgestellt hat, abgegeben werden.
-3 Wenn der Inhaber den Forderungen nach Absatz 1 nicht nachkommt,
-beschlagnahmt die mit der Fischereiaufsicht beauftragte Person das
-Kontrollheft und das Fischereipatent und überweist es an die Dienststelle,
-die die Dokumente ausgestellt hat; diese behält die Dokumente, bis im
-Administrativ- und im Strafverfahren entschieden ist.
-4 Ein Patentinhaber darf nicht mehr als ein Kontrollheft besitzen.
+Artikel 12 Abs. 1 Bst. f des Konkordats über die Fischerei im
+Neuenburgersee erlassen wurden, gelten nicht.
+3 Wenn der Inhaber den Forderungen nach den Absätzen 1 oder 1bis nicht
+nachkommt, beschlagnahmt die mit der Fischereiaufsicht beauftragte
+Person das Kontrollheft oder den Statistikbogen sowie das Fischereipatent
+und gibt sie der Dienststelle ab, die die Dokumente ausgestellt hat; diese
+behält die Dokumente, bis im Administrativ- und im Strafverfahren
+entschieden ist.
+4 Ein Inhaber eines Jahrespatents darf nicht mehr als ein Kontrollheft
+besitzen.
 5. KAPITEL
 Entzug des Fischereirechts und des Patents
-
 Art. 24
+
 Grundsatz
+
 1 Im Falle einer schweren Widerhandlung wird das Fischereipatent von der
+
 Dienststelle, die es ausgestellt hat, entzogen, sobald der strafrechtliche
 Entscheid vollstreckbar ist.
 2 Das Patent wird insbesondere entzogen wenn:
@@ -493,7 +557,7 @@ e) eine erneute Widerhandlung gegen die Bestimmungen der Reglemente
 zum Konkordat in Bezug auf die Tiefe, in der die Fanggeräte benutzt
 werden dürfen, oder gegen die Bestimmungen dieses Reglements über
 die Pflicht, die Fanggeräte zu heben, festgestellt wird.
-10
+11
 
 Fischerei im Neuenburgersee – Interkantonales R
 
@@ -506,7 +570,6 @@ Die Zeitspanne, während der das Patent und das Berufsfischereirecht
 entzogen werden, beginnt ein Jahr nach Begehung der Widerhandlung. Sie
 wird um ein Jahr aufgeschoben, wenn der strafrechtliche Entscheid mehr
 als ein Jahr nach der Widerhandlung vollstreckbar wird.
-
 Art. 25
 
 Dauer
@@ -533,7 +596,6 @@ Widerhandlungen kann sie ausnahmsweise gekürzt werden.
 Konsultativkommission
 Art. 26
 Organisation
-1
 Die Mitglieder der Konsultativkommission werden von der
 Interkantonalen Kommission beim Vorsitzwechsel der Kantone bestimmt.
 2 Sie werden aus den verschiedenen Fischereiorganisationen ausgewählt,
@@ -543,7 +605,9 @@ Vorsitzkantons hat den Vorsitz der Konsultativkommission inne.
 4 Die Konsultativkommission tritt mindestens einmal jährlich zusammen;
 sie wird ausserdem immer dann einberufen, wenn mindestens 3 ihrer
 Mitglieder dies verlangen.
-11
+1
+
+12
 
 Fischerei im Neuenburgersee – Interkantonales R
 
@@ -560,6 +624,16 @@ des Fischereirechts aufgrund ähnlicher Widerhandlungen;
 b) die Tatbestände, die vor diesem Zeitpunkt entstanden sind und gemäss
 den nach diesem Zeitpunkt geltenden Vorschriften eine Widerhandlung
 darstellen.
+Art. 27a Übergangsbestimmungen
+1 Wer zwischen 2004 und 2008 ein Jahrespatent erworben hat, gilt im
+Sinne einer Übergangslösung als Fischer mit ausreichenden Kenntnissen
+im Sinne von Artikel 5a VBGF.
+2 Alle übrigen Personen, die ein Patent erwerben möchten und die die
+erforderliche Ausbildung bis zum Tag, an dem sie das Patent erwerben
+möchten, aus einem triftigen Grund nicht besuchen konnten, müssen sich
+schriftlich verpflichten, den Sachkundenachweis im laufenden Jahr zu
+erwerben. Wird diese Verpflichtung nicht eingehalten, so kann die
+betreffende Person in den darauf folgenden Jahren kein Patent erwerben.
 Art. 28
 
 Inkrafttreten, Aufhebung bisherigen Rechts und
@@ -573,9 +647,18 @@ Beschlüsse.
 3 Es wird in den amtlichen Publikationsorganen der Konkordatskantone
 veröffentlicht.
 
+13
+
+Fischerei im Neuenburgersee – Interkantonales R
+
+923.51
+
 Genehmigung
 Die Artikel 1, 2, 8, 11 bis 20 und 26 Abs. 1 dieses Reglements sind vom
 Eidgenössischen Departement für Umwelt, Verkehr, Energie und
 Kommunikation am 6.10.2003 genehmigt worden.
+Die durch das Reglement vom 2.12.2008 geänderten Artikel 2b, 3 Abs. 2bis
+und 9 Bst. e sind vom Eidgenössischen Departement für Umwelt, Verkehr,
+Energie und Kommunikation am 16.3.2009 genehmigt worden.
 
-12
+14
