@@ -3,16 +3,16 @@ jurisdiction: "VD"
 number: "173.33"
 title: "LOI sur la rémunération et les pensions des juges cantonaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/98207/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19250"
 format: "pdf"
 ---
 
-Adopté le 06.12.1967, entrée en vigueur le 01.01.1968 - Etat au 01.01.2007 (en vigueur)
+Adopté le 06.12.1967, entrée en vigueur le 01.01.1968 - Etat au 01.01.2009 (en vigueur)
 
 LOI
-sur la rémunération et les pensions des juges cantonaux
+sur la rémunération et les pensions des juges cantonaux8, 11
 (Lr-JC)
 
 173.33
@@ -42,10 +42,10 @@ Les articles 28 et 30 à 33 de la loi sur le personnel de l'Etat de Vaud s'appli
 
 Les frais de représentation et de déplacement des juges cantonaux sont prévus au budget.
 
-Art. 2
+Art. 2 14
 1
 
-Le président du Tribunal cantonal reçoit une indemnité annuelle de deux mille francs.
+Le président du Tribunal cantonal reçoit une indemnité annuelle de cinq mille francs.
 
 Art. 2a
 Prévoyance professionnelle 8, 10, 11, 13
@@ -83,7 +83,12 @@ Art. 5 3, 8
 
 …
 
-Art. 6 8, 12, 13 …
+Art. 6
+
+8, 12, 13
+
+…
+
 Art. 6a 8, 12, 13 …
 Art. 6b 8, 12, 13 …
 Art. 7 3, 8, 13
@@ -138,12 +143,12 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Entrée en vigueur : 01.01.1968
 
+en vigueur
+Etat au 01.01.2009
+
 Tableau des modifications ( Lr-JC )
 
 173.33
-
-en vigueur
-Etat au 01.01.2007
 
 Loi sur la rémunération et les pensions des juges cantonaux (LrJC)
 du 06.12.1967
@@ -165,6 +170,15 @@ modif. en
 
 (RA/FAO 1971 329)
 
+ev le 01.01.1968
+
+(RA/FAO 1967 347)
+
+ev le 01.01.1972
+
+(RA/FAO 1971 329)
+
+bloc le 08.12.1971
 EMPL :
 06.12.1971 pm 259
 
@@ -182,25 +196,22 @@ En vigueur le
 Etat
 Modification
 
-ev le 01.01.1968
-
-(RA/FAO 1967 347)
-
-ev le 01.01.1972
-
-(RA/FAO 1971 329)
-
-bloc le 08.12.1971
-
 Alinéa(s)
 1a
-
-(RA/FAO 1974 293)
 
 173.33-02
 
 modif. en
 
+(RA/FAO 1974 293)
+
+historique
+
+ev le 01.01.1975
+
+(RA/FAO 1974 293)
+
+bloc le 27.11.1974
 EMPL :
 18.11.1974 pm 75
 
@@ -218,18 +229,10 @@ En vigueur le
 Etat
 Modification
 
-historique article
-
-ev le 01.01.1975
-
-(RA/FAO 1974 293)
-
-bloc le 27.11.1974
-
 Alinéa(s)
 1a
 
-(RA/FAO 1978 148)
+historique
 
 173.33-03
 
@@ -246,29 +249,63 @@ EMPL :
 
 Art.
 3
-4a
-5
-7
-7a
-8
-10
-11
-11a
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
+
+historique
+
+4a
+
 Introduction
 
-historique article
+historique
+
+5
+
+Modification
+
+historique
+
+7
+
+Modification
+
+historique
+
+7a
+
+Introduction
+
+historique
+
+8
+
+Modification
+
+historique
+
+10
+
+Modification
+
+historique
+
+11
+
+Modification
+
+historique
+
+11a
+
+Introduction
+
+historique
+
+(RA/FAO 1978 148)
 
 ev le 26.07.1978
 
@@ -278,12 +315,17 @@ bloc le 24.05.1978
 
 Alinéa(s)
 
-(RA/FAO 1979 62)
-
 173.33-04
 
 modif. en
 
+(RA/FAO 1979 62)
+
+ev le 01.07.1979
+
+(RA/FAO 1979 62)
+
+bloc le 26.02.1979
 EMPL :
 20.02.1979 pm 2128
 
@@ -301,22 +343,6 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.07.1979
-
-(RA/FAO 1979 62)
-
-bloc le 26.02.1979
-
 Alinéa(s)
 1a
 
@@ -326,7 +352,7 @@ modif. en
 
 (RA/FAO 1979 473)
 
-historique article
+historique
 
 ev le 01.01.1980
 
@@ -353,7 +379,7 @@ Introduction
 Alinéa(s)
 2
 
-historique article
+historique
 
 173.33-06
 
@@ -377,24 +403,27 @@ EMPL :
 
 Art.
 3
-12
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
 
+historique
+
 Alinéa(s)
+
+12
 
 173.33-07
 
 modif. en
 
 (RA/FAO 1980 266)
-
-historique article
-historique article
 
 ev le 01.01.1981
 
@@ -412,24 +441,28 @@ EMPL :
 
 Art.
 3
-4
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+4
+
+1
+
 Modification
 
-Alinéa(s)
-2
-1
+historique
 
 173.33-08
 
 modif. en
-
-historique article
-historique article
 
 (RA/FAO 1984 195)
 
@@ -454,65 +487,157 @@ pm1522
 
 Art.
 Titre
-1
-2a
-2b
-3
-3
-4
-4a
-5
-6a
-6b
-6
-7
-7a
-8
-9
-10
-11a
-11
-12
-14
-15
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+1
+
 Modification
+
+historique
+
+2a
+
 Introduction
+
+historique
+
+2b
+
 Introduction
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Introduction
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
+
+historique
 
 Alinéa(s)
 
+3
+
 2
+
+Abrogation
+
+historique
+
+3
+
 1 b,c
 
-(RA/FAO 1987 221)
+Modification
+
+historique
+
+4
+
+Modification
+
+historique
+
+4a
+
+Abrogation
+
+historique
+
+5
+
+Abrogation
+
+historique
+
+6a
+
+Introduction
+
+historique
+
+6b
+
+Introduction
+
+historique
+
+6
+
+Modification
+
+historique
+
+7
+
+Modification
+
+historique
+
+7a
+
+Abrogation
+
+historique
+
+8
+
+Modification
+
+historique
+
+9
+
+Modification
+
+historique
+
+10
+
+Modification
+
+historique
+
+11a
+
+Modification
+
+historique
+
+11
+
+Abrogation
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+14
+
+Abrogation
+
+historique
+
+15
+
+Modification
+
+historique
 
 173.33-09
 
 modif. en
 
+(RA/FAO 1987 221)
+
+ev le 01.01.1987
+
+(RA/FAO 1987 221)
+
+bloc le 02.06.1987
 EMPL :
 25.05.1987 pm 913
 
@@ -530,38 +655,8 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.1987
-
-(RA/FAO 1987 221)
-
-bloc le 02.06.1987
-
 Alinéa(s)
 1
-
-(RA/FAO 1990 187)
 
 173.33-10
 
@@ -573,43 +668,56 @@ EMPL :
 1er débat :
 22.05.1990 am 658
 
+(RA/FAO 1990 187)
+
+bloc le 29.05.1990
 2ème débat :
 29.05.1990 am 831
 
-Art.
-1
-2a
-2b
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Abrogation
-
-historique article
+historique
 
 ev le 01.04.1990
 
 (RA/FAO 1990 187)
 
-bloc le 29.05.1990
+Art.
 
 Alinéa(s)
+
 1
 
-historique article
-historique article
-historique article
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2a
 
 Modification
-Modification
+
+historique
+
+2b
+
+Abrogation
+
+historique
 
 11
+
+Modification
+
+historique
+
 11a
 
-(RA/FAO 04.02.2005)
+Modification
+
+historique
 
 173.33-11
 
@@ -626,26 +734,27 @@ EMPL :
 
 Art.
 Titre
-1
-2a
-4
-8
-9
-10
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
+1
+
 Modification
 
-historique article
-historique article
+historique
+
+2a
+
+Modification
+
+historique
+
+(RA/FAO 04.02.2005)
 
 ev le 01.03.2005
 
@@ -655,58 +764,94 @@ bloc le 18.01.2005
 
 Alinéa(s)
 
+4
+
 1
+
+Modification
+
+historique
+
+8
+
 1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+9
+10
+
 1
 
 173.33-12
 
-(RA/FAO 29.12.2006)
-
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 29.12.2006)
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 am 7105
+
 Art.
 6
-6a
-6b
-8
-
-Alinéa(s)
-1,3
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
+
+historique
+
 Modification
 
+historique
+
+Alinéa(s)
+1,3
+
+6a
+6b
+
 1
+
+Modification
+
+historique
+
+8
+
 1
+
+Modification
+
+historique
 
 173.33-13
 
-(RA/FAO 29.06.2007)
-
 modif. en
 
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 29.06.2007)
 
 ev le 01.01.2008
 
@@ -716,73 +861,118 @@ bloc le 12.06.2007
 Actes liés
 Art.
 1
-2a
-3
-4
-6
-6a
-6b
-7
-8
-9
-10
-11
-11a
-15
-
-173.33-14
 
 Alinéa(s)
 1
 
-En vigueur le
-
 Etat
 Modification
+
+historique
+
+2a
+
 Modification
+
+historique
+
+3
+
 Modification
+
+historique
+
+4
+
 Abrogation
+
+historique
+
+6
+
 Abrogation
+
+historique
+
+6a
+
 Abrogation
+
+historique
+
+6b
+
 Abrogation
+
+historique
+
+7
+
 Abrogation
+
+historique
+
+8
+
 Abrogation
+
+historique
+
+9
+
 Abrogation
+
+historique
+
+10
+
 Abrogation
+
+historique
+
+11
+
 Abrogation
+
+historique
+
+11a
+
 Abrogation
+
+historique
+
+15a
+
 Introduction
 
-a
+historique
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+173.33-14
+
+En vigueur le
+
+modif. en
 
 (RA/FAO 30.12.2008)
 
-modif. en
-bloc le 17.12.2008
+ev le 01.01.2009
 
+(RA/FAO 27.02.2009)
+
+bloc le 17.12.2008
 Actes liés
 Art.
+2
 
 Alinéa(s)
 
 En vigueur le
 
 Etat
+Modification
+
+historique
 
 Tableau des commentaires (Lr-JC)
 
@@ -794,19 +984,20 @@ lien vers acte en vigueur
 
 Loi sur la rémunération et les pensions des juges cantonaux (Lr-JC)
 du 06.12.1967
+
 Préambule
-Comm. A : Actuellement loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-Comm. B : Loi du 30.11.1954 sur l’organisation du ministère public ( RSV 173.21)
+Comm. A : Actuellement loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
+Comm. B : Actuellement Loi du 19.05.2009 sur le Ministère public ( RSV 173.21)
 
 Art. 1
 
 lien vers article
 
 Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
