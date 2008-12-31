@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131090/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -230,7 +230,7 @@ RVK Bern- Mittelland]
 
 81. Roches (BE)
 
-23. Crémines
+24. Crémines
 
 82. Romont (BE)
 
@@ -404,7 +404,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 9. Busswil bei Melchnau
 
-36. Röthenbach bei Herzogenbuchsee
+36. ... [Aufgehoben am 15. 10. 2008]
 
 10. Dürrenroth (bis spätestens 31.12.2009)
 
@@ -460,7 +460,7 @@ Gemeinden der RVK 2 / Regionalkonferenz Oberaargau
 
 23. Lotzwil
 
-50. Wanzwil
+50. ... [Aufgehoben am 15. 10. 2008]
 
 24. Madiswil
 
@@ -744,7 +744,7 @@ RVK Emmental]
 
 32. Guggisberg
 
-86. Rüti bei Riggisberg
+86. ... [Aufgehoben am 15. 10. 2008]
 
 33. Gurbrü
 
@@ -1012,7 +1012,10 @@ Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost
 29. Wilderswil
 
 15. Interlaken
-
 Anhang 2
 24.10.2007 V
 BAG 07–118, in Kraft am 1. 1. 2008
+Änderungen
+15.10.2008 V
+über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
+Kraft am 1. 1. 2009

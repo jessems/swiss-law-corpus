@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131090/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -387,7 +387,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 9. Busswil bei Melchnau
 
-36. Röthenbach bei Herzogenbuchsee
+36. ... [Abrogé le 15. 10. 2008]
 
 10. Dürrenroth (au plus tard jusqu’au 31.12.2009) 37. Rumisberg
 11. Eriswil
@@ -440,7 +440,7 @@ Communes de la CRT 2/ Conférence régionale de la Haute-Argovie
 
 23. Lotzwil
 
-50. Wanzwil
+50. ... [Abrogé le 15. 10. 2008]
 
 24. Madiswil
 
@@ -741,7 +741,7 @@ le 1.1.2010) [auparavant: CRT Emmental]
 
 32. Guggisberg
 
-86. Rüti bei Riggisberg
+86. ... [Abrogé le 15. 10. 2008]
 
 33. Gurbrü
 
@@ -1004,3 +1004,7 @@ Communes de la CRT 6/ Conférence régionale de l’Oberland oriental
 Appendice
 24.10.2007 O
 ROB 07–118; en vigueur dès le 1. 1. 2008
+Modification
+15.10.2008 O
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009
