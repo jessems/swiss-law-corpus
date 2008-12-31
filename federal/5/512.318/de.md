@@ -4,15 +4,18 @@ sr: "512.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/680"
 title: "Verordnung des VBS vom 11. Dezember 2002 über die Munitionspreise im Schiesswesen ausser Dienst"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20060101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/680/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-680-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-512.318
 Verordnung des VBS
-über die Munitionspreise im Schiesswesen ausser Dienst
-vom 11. Dezember 2002 (Stand am 27. Dezember 2005)
+über die Munitionspreise
+im Schiesswesen ausser Dienst
+
+512.318
+
+vom 11. Dezember 2002 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 41 Absatz 2 der Verordnung vom 5. Dezember 20031 über
@@ -33,6 +36,9 @@ Inkrafttreten und Geltungsdauer
 2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2008 verlän-
 
 gert.3
+3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
+
+gert.4
 
 AS 2002 4204
 1
@@ -41,6 +47,9 @@ SR 512.31
 Fassung gemäss Ziff. I der V des VBS vom 9. Dez. 2005 (AS 2005 5729).
 3
 Eingefügt durch Ziff. I der V des VBS vom 9. Dez. 2005 (AS 2005 5729).
+4
+Eingefügt durch Ziff. I der V des VBS vom 17. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2009 3).
 
 1
 
