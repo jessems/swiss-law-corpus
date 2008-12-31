@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "833.100"
 title: "Verordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/18772/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4374"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenenund Invali
 
 i. geltungsbereich
 § 1. Die Verordnung regelt die behördliche Aufsicht über Vorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG,
-Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen. Zuständig für die Aufsichtsführung ist das Justizdepartement, Aufsichtsbehörde BVG und Stiftungsaufsicht.
+Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen. Zuständig für die Aufsichtsführung ist das Justiz- und Sicherheitsdepartement,
+Aufsichtsbehörde BVG und Stiftungsaufsicht.3)
 2
 Die Aufsichtsbehörde BVG und Stiftungsaufsicht führt auch das kantonale Register über die berufliche Vorsorge.
 3
@@ -43,11 +44,14 @@ Handelsregister das Statut zur Eintragung ein.
 
 Vom Eidg. Departement des Innern formell zur Kenntnis genommen am 26. 4.
 2005.
-2)
 SR 831.40.
+3)
+§ 1 Abs. 1 geändert durch § 3 Ziff. 111 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+2)
 
 1
-1. 5. 2005 70
+1. 1. 2009 81
 
 833.100
 
@@ -114,7 +118,7 @@ Stellt die Aufsichtsbehörde anlässlich der Einsichtnahme in die Berichterstatt
 eine Kopie zur Überprüfung in steuerlicher Hinsicht.
 
 3
-1. 5. 2005 70
+1. 1. 2009 81
 
 833.100
 
@@ -220,7 +224,7 @@ Fr.
 1 000 000.– Fr. 500.–
 
 5
-1. 5. 2005 70
+1. 1. 2009 81
 
 833.100
 
