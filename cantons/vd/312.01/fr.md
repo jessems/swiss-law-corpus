@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.01"
 title: "CODE de procédure pénale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117584/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21370"
 format: "pdf"
 ---
@@ -2520,7 +2520,7 @@ L'ordonnance de séquestre est notifiée au détenteur par remise d'une copie.
 Le juge ordonne la levée du séquestre dès que l'état de l'enquête le permet; l'article 261 est applicable.
 
 Art. 223a
-Séquestre à fins de garantie 23
+Séquestre à fins de garantie 23, 27
 1
 Le patrimoine d'un prévenu peut être séquestré dans la mesure qui paraît nécessaire pour couvrir :
 a. les frais de procédure et les indemnités à verser ;
@@ -2528,11 +2528,11 @@ b. les peines pécuniaires et les amendes.
 2
 Lors du séquestre, l'autorité pénale tient compte du revenu et de la fortune du prévenu et de sa famille.
 3
-A
 
 Les valeurs patrimoniales insaisissables selon les articles 92 à 94 de la loi fédérale sur la poursuite pour dettes et la faillite
 sont exclues du séquestre.
 
+A
 4
 
 Le séquestre à fin de garantie peut être remplacé par la fourniture de sûretés, les articles 69 et suivants étant applicables
@@ -6071,8 +6071,6 @@ quelles que soient les circonstances qui permettent au juge d'augmenter le maxim
 – Il peut allouer à chaque partie civile des dommages-intérêts jusqu'à 7 999 francs en capital.
 – Art. 113, al.2: abrogé.
 
-Entrée en vigueur : 01.04.1968
-
 Tableau des modifications ( CPP )
 
 312.01
@@ -6131,19 +6129,12 @@ Etat
 Modification
 66
 
+(RA/FAO 1979 57)
+
 312.01-02
 
 modif. en
 
-(RA/FAO 1979 57)
-
-ev le 01.05.1979
-
-historique article
-
-(RA/FAO 1979 57)
-
-bloc le 26.02.1979
 EMPL :
 21.02.1979 am 2186
 
@@ -6162,6 +6153,14 @@ En vigueur le
 Etat
 Modification
 Introduction
+
+ev le 01.05.1979
+
+historique article
+
+(RA/FAO 1979 57)
+
+bloc le 26.02.1979
 
 Alinéa(s)
 2
@@ -6374,30 +6373,6 @@ Art.
 229
 265
 265
-267
-267a
-270
-280
-294
-295
-298
-304
-306
-315
-336
-348
-373
-378a
-386
-397
-398
-404
-411
-413
-414
-415
-420
-424a
 
 En vigueur le
 
@@ -6433,6 +6408,39 @@ Modification
 Modification
 Modification
 Abrogation
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 Modification
 Introduction
 Modification
@@ -6455,8 +6463,52 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Introduction
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+267
+267a
+270
+280
+294
+295
+298
+304
+306
+315
+336
+348
+373
+378a
+386
+397
+398
+404
+411
+413
+414
+415
 
 Alinéa(s)
 
@@ -6470,62 +6522,8 @@ Alinéa(s)
 1
 2
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+Modification
+Introduction
 Modification
 Introduction
 Modification
@@ -6536,6 +6534,8 @@ Introduction
 Modification
 Introduction
 
+420
+424a
 425
 433a
 434
@@ -6546,12 +6546,10 @@ Introduction
 447
 480a
 
-312.01-08
-
-modif. en
-
 (RA/FAO 1992 474)
 
+historique article
+historique article
 historique article
 historique article
 historique article
@@ -6566,7 +6564,10 @@ ev le 05.03.1993
 
 (RA/FAO 1992 474)
 
-bloc le 16.12.1992
+312.01-08
+
+modif. en
+
 EMPL :
 14.12.1992 pm 2988
 
@@ -6606,13 +6607,6 @@ Art.
 418a
 419
 422
-424b
-
-Alinéa(s)
-4
-4
-3
-2
 
 En vigueur le
 
@@ -6646,50 +6640,56 @@ Introduction
 Introduction
 Introduction
 Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
 Introduction
+Modification
+Modification
 
 historique article
 historique article
 historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
+bloc le 16.12.1992
+
+424b
 442
 446
 
+Alinéa(s)
+4
+4
+3
 2
-
-Modification
-Modification
-
-historique article
-historique article
-
 1
 
 2
@@ -6708,6 +6708,7 @@ historique article
 t
 
 4 bis
+2
 2
 
 312.01-09
@@ -6995,6 +6996,8 @@ Alinéa(s)
 
 1
 
+(RA/FAO 1999 360)
+
 312.01-14
 
 modif. en
@@ -7005,11 +7008,18 @@ EMPL :
 1er débat :
 08.06.1999 pm 1386
 
-(RA/FAO 1999 360)
-
-bloc le 15.06.1999
 2ème débat :
 15.06.1999 pm 1854
+
+Art.
+
+En vigueur le
+
+Etat
+
+bloc le 15.06.1999
+
+Alinéa(s)
 
 historique article
 historique article
@@ -7027,10 +7037,6 @@ ev le 01.01.2000
 
 (RA/FAO 1999 360)
 
-Art.
-
-Alinéa(s)
-
 93a
 267
 294
@@ -7039,28 +7045,16 @@ Alinéa(s)
 4 bis
 1b
 
-312.01-15
-
-En vigueur le
-
-Etat
 Introduction
 Introduction
 Modification
 
+(RA/FAO 2000 567)
+
+312.01-15
+
 modif. en
 
-(RA/FAO 2000 567)
-
-historique article
-historique article
-historique article
-
-ev le 01.12.2000
-
-(RA/FAO 2000 567)
-
-bloc le 26.09.2000
 EMPL :
 12.09.2000 pm 2563
 
@@ -7078,21 +7072,24 @@ En vigueur le
 Etat
 Modification
 
+historique article
+historique article
+historique article
+
+ev le 01.12.2000
+
+(RA/FAO 2000 567)
+
+bloc le 26.09.2000
+
 Alinéa(s)
+
+(RA/FAO 2000 739)
 
 312.01-16
 
 modif. en
 
-(RA/FAO 2000 739)
-
-historique article
-
-ev le 30.01.2001
-
-(RA/FAO 2000 739)
-
-bloc le 14.11.2000
 EMPL :
 31.10.2000 pm 3646
 
@@ -7109,6 +7106,14 @@ En vigueur le
 
 Etat
 Modification
+
+historique article
+
+ev le 30.01.2001
+
+(RA/FAO 2000 739)
+
+bloc le 14.11.2000
 
 Alinéa(s)
 
@@ -7145,12 +7150,17 @@ Modification
 historique article
 5
 
-(RA/FAO 2002 32)
-
 312.01-18
 
 modif. en
 
+(RA/FAO 2002 32)
+
+ev le 19.04.2002
+
+(RA/FAO 2002 32)
+
+bloc le 12.02.2002
 EMPL :
 05.02.2002 pm 8395
 
@@ -7170,30 +7180,16 @@ Etat
 Modification
 Abrogation
 
-ev le 19.04.2002
-
-(RA/FAO 2002 32)
-
-bloc le 12.02.2002
-
 Alinéa(s)
 1-4
 5,6
+
+(RA/FAO 2004 675)
 
 312.01-19
 
 modif. en
 
-(RA/FAO 2004 675)
-
-historique article
-historique article
-
-ev le 01.01.2005
-
-(RA/FAO 2004 675)
-
-bloc le 21.09.2004
 EMPL :
 15.09.2004 am 3483
 
@@ -7221,16 +7217,21 @@ Modification
 Modification
 Abrogation
 
+historique article
+historique article
+
+ev le 01.01.2005
+
+(RA/FAO 2004 675)
+
+bloc le 21.09.2004
+
 Alinéa(s)
 1,2
 2
 
 1-3
 4-6
-
-312.01-20
-
-modif. en
 
 (RA/FAO 01.03.2005)
 
@@ -7245,7 +7246,10 @@ ev le 01.05.2005
 
 (RA/FAO 26.04.2005)
 
-bloc le 18.01.2005
+312.01-20
+
+modif. en
+
 EMPL :
 08.12.2004 pm 5995
 
@@ -7258,48 +7262,61 @@ EMPL :
 Art.
 29
 32
+41
 
 Alinéa(s)
 1
 
 En vigueur le
 
+1
+
 Etat
 Modification
 Modification
-
-historique article
-historique article
-
-41
-
-1
-
 Modification
 
+historique article
+historique article
 historique article
 
 137
 185
+
+1
+1
+
+Modification
+Modification
+
+historique article
+historique article
+
+bloc le 18.01.2005
+
 196
 334
 
-1
-1
 2
 4
 
-Modification
-Modification
-Modification
-Modification
-
-(RA/FAO 22.04.2005)
-
 312.01-21
+
+Modification
+Modification
 
 modif. en
 
+(RA/FAO 22.04.2005)
+
+historique article
+historique article
+
+ev le 15.06.2005
+
+(RA/FAO 14.06.2005)
+
+bloc le 05.04.2005
 EMPL :
 15.03.2005 pm 8296
 
@@ -7320,22 +7337,15 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-historique article
-historique article
-
-ev le 15.06.2005
-
-(RA/FAO 14.06.2005)
-
-bloc le 05.04.2005
-
 Alinéa(s)
 t
 
 Introduction
 Introduction
+
+312.01-22
+
+modif. en
 
 historique article
 historique article
@@ -7343,6 +7353,14 @@ historique article
 (RA/FAO 27.09.2005)
 
 ev le 01.01.2006
+3ème débat :
+20.09.2005 am 3685
+
+(RA/FAO 18.11.2005)
+
+bloc le 20.09.2005
+EMPL :
+23.08.2005 pm 2421
 
 1er débat :
 23.08.2005 pm 2446
@@ -7352,8 +7370,20 @@ ev le 01.01.2006
 30.08.2005 pm 2925
 13.09.2005 pm 3104
 
-3ème débat :
-20.09.2005 am 3685
+Art.
+157
+158
+159
+160
+161
+161a
+167
+174a
+190
+258a
+258b
+270
+270a
 
 En vigueur le
 
@@ -7371,31 +7401,6 @@ Modification
 Introduction
 Abrogation
 Introduction
-
-312.01-22
-
-modif. en
-
-EMPL :
-23.08.2005 pm 2421
-Art.
-157
-158
-159
-160
-161
-161a
-167
-174a
-190
-258a
-258b
-270
-270a
-
-(RA/FAO 18.11.2005)
-
-bloc le 20.09.2005
 
 Alinéa(s)
 1,3
@@ -7457,6 +7462,8 @@ T5, C1BIS
 227a
 258a
 261
+266
+289
 
 Alinéa(s)
 1-2
@@ -7478,6 +7485,8 @@ Alinéa(s)
 1
 
 3
+4
+2
 
 1er débat :
 2ème débat :
@@ -7508,6 +7517,8 @@ Modification
 Introduction
 Modification
 Modification
+Modification
+Modification
 
 historique article
 historique article
@@ -7531,9 +7542,9 @@ historique article
 historique article
 historique article
 historique article
+historique article
+historique article
 
-266
-289
 298
 298
 336
@@ -7579,8 +7590,6 @@ historique article
 491
 492
 
-4
-2
 1a
 1c
 1
@@ -7596,8 +7605,6 @@ historique article
 3
 2
 
-Modification
-Modification
 Modification
 Introduction
 Modification
@@ -7699,8 +7706,6 @@ historique article
 historique article
 historique article
 historique article
-historique article
-historique article
 
 ev le 01.01.2007
 
@@ -7722,10 +7727,6 @@ En vigueur le
 
 2
 
-312.01-25
-
-modif. en
-
 Etat
 Modification
 Abrogation
@@ -7739,7 +7740,10 @@ ev le 01.01.2007
 
 (RA/FAO 16.01.2007)
 
-bloc le 07.11.2006
+312.01-25
+
+modif. en
+
 EMPL :
 31.10.2006 am 4677
 
@@ -7753,6 +7757,7 @@ Art.
 62
 63
 64
+65
 
 En vigueur le
 
@@ -7760,37 +7765,54 @@ Etat
 Abrogation
 Abrogation
 Abrogation
+Abrogation
 
+historique article
 historique article
 historique article
 historique article
 
 Abrogation
-Abrogation
 
 historique article
-historique article
 
-65
+bloc le 07.11.2006
+
 66
 
 Alinéa(s)
 
 312.01-26
 
-modif. en
-
 (RA/FAO 29.12.2006)
+
+modif. en
 
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+13.12.2006 am 6638
+
+1er débat :
+13.12.2006 am 6794
+
+2ème débat :
+19.12.2006 pm 7105
+
 Art.
 67
 194
 486
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
 
 Alinéa(s)
 1
@@ -7799,26 +7821,25 @@ Alinéa(s)
 
 312.01-27
 
-En vigueur le
+(RA/FAO 30.12.2008)
 
 modif. en
 
-Etat
-Modification
-Introduction
-Modification
-
 historique article
 historique article
 historique article
 
-(RA/FAO 30.12.2008)
+ev le 01.01.2009
+
+(RA/FAO 27.02.2009)
 
 bloc le 17.12.2008
 Actes liés
 Art.
 223a
 223a
+
+312.01-28
 
 Alinéa(s)
 1-3
@@ -7832,6 +7853,20 @@ Introduction
 
 historique article
 historique article
+
+(RA/FAO 06.03.2009)
+
+modif. en
+bloc le 24.02.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 Tableau des commentaires (CPP)
 
@@ -7854,13 +7889,13 @@ Art. 5
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. B : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 6
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 Comm. B : Loi fédérale du 20.03.1981 sur l'entraide internationale en matière pénale (RS 351.1)
 Comm. C : Concordat du 05.11.1992 sur l'entraide et la coopération en matière pénale ( RSV 351.91)
 
@@ -7875,7 +7910,7 @@ Art. 8
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 9
 
@@ -7960,7 +7995,7 @@ Art. 45
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 49
 
@@ -7998,7 +8033,7 @@ Art. 93a
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 99
 
@@ -8025,7 +8060,7 @@ Art. 146
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 155
 
@@ -8060,25 +8095,16 @@ Art. 198
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 199
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 223a lien vers article
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite ( RS 281.1)
-
-Art. 229
-
-lien vers article
-
-Comm. A : Loi fédérale du 06.10.2000 sur la surveillance de la correspondance par poste et
-télécommunication (RS 780.1)
-Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 229
 
@@ -8105,7 +8131,7 @@ Comm. A : Loi du 27.11.1972 sur les expertises médico-légales en matière pén
 
 Art. 258b lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. B : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 261
 
@@ -8146,37 +8172,37 @@ Art. 334
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 337
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 340
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 341
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 342
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 350
 
 lien vers article
 
-Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
+Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 351
 
@@ -8295,7 +8321,6 @@ Art. 492
 lien vers article
 
 Comm. A : Actuellement Département des institutions et des relations extérieures
-
 Art. 493
 
 lien vers article
