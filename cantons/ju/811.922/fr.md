@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "811.922"
 title: "Ordonnance fixant les honoraires des médecins agissant à la requête des autorités en matière de police sanitaire et de médecine légale"
 lang: "fr"
-version: "1982-05-01"
-source: "https://www.lexfind.ch/tolv/45745/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/45746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8539"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ Le Gouvernement de la République et Canton du Jura,
 vu l'article 9 de la loi du 26 octobre 1978 concernant l'exercice des
 professions médicales1),
 arrête :
+
 Article premier Le tarif qui suit s'applique aux honoraires des médecins
 agissant à la requête des autorités en matière de police sanitaire et de
 médecine légale :
@@ -71,15 +72,15 @@ vivante (le procès-verbal rétribué selon la position 9)
 
 10 pts
 
-Tout examen de l'état mental, par heure
-
-20 pts
-
 2.
 3.
 
 6.
 7.
+
+3)
+
+…
 
 1
 
@@ -94,97 +95,62 @@ Rétribution
 
 8.
 
-Examen microscopiques et expertises
-toxicologiques
+Examen microscopiques et
+expertises toxicologiques
 
-9.
+selon tarif de
+la CNA
 
-Rapports d'expertise (art. 158 à 167 du Code de
-procédure pénale2))
-a) pour rapport d'expertise allant jusqu'à deux
-pages de format normal, non compris le procèsverbal d'examen (pos. 1) ou le procès-verbal
-d'autopsie (pos. 2)
-b) pour rapport de plus grande ampleur : par page
-de format normal écrite à la machine, à raison de
-trente lignes
-pour le rapport entier au maximum
+9. à 11.
 
-6 pts
-100 pts
+…3)
 
-Pour l'étude du dossier en cas d'expertise
-psychiatrique, il peut être établi une note spéciale
-basée sur le temps employé. La rétribution est de 10
-pts par heure, toutefois au maximum de
-
-60 pts
-
-10.
-
-11.
 12.
+
+Travaux de police sanitaire
 
 13.
 
 14.
 
-15.
-
-Pour tests psychologiques effectués ou ordonnés
-par le médecin, suivant l'ampleur
-
-selon tarif de
-la CNA
-
-20 pts
-
-25 à 50 pts
-
-Travaux de police sanitaire
 pour la première heure
 pour tout quart d'heure en plus
 
 20 pts
 4 pts
 
-Pour comparution en qualité d'expert devant le juge
-d'instruction et les tribunaux pénaux, par demijournée commencée
+Pour comparution en qualité d'expert devant le
+juge d'instruction et les tribunaux pénaux, par
+demi-journée commencée
 
 20 pts
 
-Indemnité de déplacement en supplément à partir du
-deuxième kilomètre (distance kilométrique calculée
-au simple) :
+Indemnité de déplacement en supplément à
+partir du deuxième kilomètre (distance
+kilométrique calculée au simple) :
 par kilomètre
-Les médecins rétribués par l'Etat calculent les frais
-de déplacement conformément aux dispositions
-cantonales applicables.
+Les médecins rétribués par l'Etat calculent les
+frais de déplacement conformément aux
+dispositions cantonales applicables.
 
-0,5 pt
+15.
 
-Les examens et expertises en procédure civile sont
-taxés un tiers de plus que les travaux analogues
-accomplis en procédure pénale.
+Les examens et expertises en procédure civile
+sont taxés un tiers de plus que les travaux
+analogues accomplis en procédure pénale.
 
-2
-
-811.922
-
-Position
 16.
 
-Objet
-
-Rétribution
-(points CNA)
-
-Examens cliniques en cas de présomption d'ivresse,
-en appliquant la formule officielle, y compris prise de
-sang
+Examens cliniques en cas de présomption
+d'ivresse, en appliquant la formule officielle, y
+compris prise de sang
 de jour
 de nuit
-Un supplément de 16 francs est autorisé dans les
-cas compliqués ou prenant beaucoup de temps.
+Un supplément de 16 francs est autorisé dans
+les cas compliqués ou prenant beaucoup de
+temps.
+
+0,5 pt
 
 13 pts
 20 pts
@@ -194,6 +160,11 @@ accomplis avec indication des positions tarifaires correspondantes.
 Art. 3 L'ordonnance du 6 décembre 1978 fixant les honoraires des
 médecins agissant à la requête des autorités en matière de police
 sanitaire et de médecine légale est abrogée.
+
+2
+
+811.922
+
 Art. 4 La présente ordonnance entre en vigueur le 1er mai 1982.
 Delémont, le 23 février 1982
 
@@ -204,8 +175,12 @@ Le chancelier : Joseph Boinay
 
 1)
 2)
+3)
 
 RSJU 811.01
 RSJU 321.1
+Abrogé(s) par l'article 6 de l'ordonnance du 9 décembre 2008 concernant les tarifs
+du Centre médico-psychologique, en vigueur depuis le 1er janvier 2009 (RSJU
+811.924)
 
 3
