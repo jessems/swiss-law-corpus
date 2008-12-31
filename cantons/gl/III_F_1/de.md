@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1"
 title: "Strafprozessordnung des Kantons Glarus"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/35518/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/35519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7130"
 format: "pdf"
 ---
@@ -40,6 +40,7 @@ Zuständigkeit
 
 Die örtliche Zuständigkeit richtet sich nach den Vorschriften des
 Schweizerischen Strafgesetzbuches.
+Art. 5 *
 
 Zuständigkeit
 des Einzelrichters in
@@ -47,13 +48,13 @@ Strafsachen
 
 1 Der Einzelrichter in Strafsachen beurteilt durch Strafverfügung
 
-Art. 5 *
 die Übertretungen gemäss eidgenössischem und kantonalem
 Recht. Vorbehalten bleibt die Zuständigkeit von Bundesinstanzen.
 2 Für die Beurteilung von Übertretungen des Gemeinderechts
 ist der Einzelrichter in Strafsachen zuständig, wenn die Strafkompetenz der Gemeindevorsteherschaften gemäss Artikel 89
 Absatz 2 des Gemeindegesetzes3) überschritten wird.
 Art. 5 a
+
 Zuständigkeit
 des Verhörrichters
 
@@ -225,14 +226,13 @@ und kann diesen in allen Belangen vertreten, mit Ausnahme des
 Erlasses von Strafmandaten. Die Bestimmungen dieses Gesetzes betreffend den Verhörrichter gelten sinngemäss auch für
 den Adjunkten. Der Adjunkt kann ferner für Obliegenheiten des
 Verhörschreibers herangezogen werden.
+Art. 14 *
 
 Stellung der
 Polizei
 
-1 Die Polizei steht zur Verfügung des Verhörrichters. Der Verhör-
+1 Die Polizei steht zur Verfügung des Verhörrichters. Der Verhörrichter unterrichtet die Polizei über den Gang der Untersuchung,
 
-Art. 14 *
-richter unterrichtet die Polizei über den Gang der Untersuchung,
 4
 
 Strafprozessordnung
@@ -461,13 +461,11 @@ Ergreifen des
 Täters durch
 Privatpersonen
 
-1
+1 Privatpersonen sind berechtigt, den bei der Begehung eines
 
-Privatpersonen sind berechtigt, den bei der Begehung eines
 Verbrechens oder Vergehens oder unmittelbar nachher aufgegriffenen Täter bis zum Eintreffen der Polizei festzuhalten oder
 ihn dieser zuzuführen.
-2
-Der Staat haftet für den Schaden, den Privatpersonen durch
+2 Der Staat haftet für den Schaden, den Privatpersonen durch
 diese Mithilfe erleiden.
 Art. 34 *
 
@@ -510,9 +508,9 @@ Art. 39 *
 
 Kontrollen
 
-1
+1 Der Verhörrichter führt über alle Untersuchungsfälle eine Kon-
 
-Der Verhörrichter führt über alle Untersuchungsfälle eine Kontrolle.
+trolle.
 2 In diese sind das Datum des Eingangs der Anzeigen, der
 Übersendung der Untersuchungsakten und das Urteil einzutragen.
 1. 7. 2007– 32
@@ -570,8 +568,8 @@ Befragung des
 Angeschuldigten
 
 1 Der Verhörrichter ladet den Angeschuldigten vor oder sucht ihn
-persönlich auf und befragt ihn vorerst über Namen, Alter, Wohnort, Heimat, Beruf, Familienverhältnisse, militärische Einteilung
 
+persönlich auf und befragt ihn vorerst über Namen, Alter, Wohnort, Heimat, Beruf, Familienverhältnisse, militärische Einteilung
 10
 
 Strafprozessordnung
@@ -616,7 +614,8 @@ Mittel
 1
 Die an die Angeschuldigten gestellten Fragen sollen klar und
 deutlich sein.
-2 Fragen, in denen eine nicht feststehende Tatsache als bereits
+2
+Fragen, in denen eine nicht feststehende Tatsache als bereits
 erwiesen angenommen wird, sind untersagt.
 3
 Es dürfen weder Versprechungen, Vorspiegelungen, Drohungen, noch Mittel zur Erforschung der Wahrheit, welche die Einsicht oder die Willensfreiheit beeinträchtigen, angewendet werden, um den Angeschuldigten zu einer Aussage oder zu einem
@@ -651,11 +650,13 @@ Verteidigung
 Bei Beginn des Untersuchungsverfahrens ist dem Angeschuldigten Gelegenheit zu geben, einen Verteidiger zu bezeichnen.
 Dabei ist ihm mitzuteilen, ob Verteidigungszwang besteht oder
 nicht. Seine Erklärung ist ins Protokoll aufzunehmen.
-Art. 48 *
 
 Verhaftungen
 
-1 Verhaftungen können vom Verhörrichter in folgenden Fällen
+1 Verhaftungen
+
+Art. 48 *
+können vom Verhörrichter in folgenden Fällen
 angeordnet werden:
 1. wenn jemand bei einem Verbrechen betroffen worden ist
 oder sich selbst eines solchen anklagt;
@@ -672,7 +673,6 @@ zur Erhebung der Beweismittel notwendig ist.
 zuständigen Gerichts nach Abschluss der Untersuchung angeordnet werden, wenn ein Haftgrund gemäss Absatz 1 besteht.
 Gegen seinen Entscheid kann innert zehn Tagen beim Obergerichtspräsidium schriftlich Beschwerde erhoben werden. Die
 Beschwerde hat keine aufschiebende Wirkung.
-
 Art. 49 *
 Verfahren bei
 Verhaftungen
@@ -762,8 +762,7 @@ Kaution
 
 1 Wird zur Freilassung eine Kaution verlangt, so sind bei ihrer
 Bemessung die Schwere der Anschuldigung und die Vermögensverhältnisse des Angeschuldigten zu berücksichtigen.
-2
-Die Kaution verfällt, wenn sich der Angeschuldigte der weiteren Strafverfolgung entzieht. Der nach Deckung der Untersuchungs-, Gerichts- und Vollstreckungskosten und einer allfälligen Busse verbleibende Rest fällt in die Staatskasse.
+2 Die Kaution verfällt, wenn sich der Angeschuldigte der weiteren Strafverfolgung entzieht. Der nach Deckung der Untersuchungs-, Gerichts- und Vollstreckungskosten und einer allfälligen Busse verbleibende Rest fällt in die Staatskasse.
 3 Die nicht verfallene Kaution wird frei im Falle einer Wiederverhaftung sowie mit Rechtskraft des Urteils.
 4 Über den Verfall der Kaution, ihre Verwendung und eine allfällige Rückerstattung entscheidet der zuständige Richter.
 
@@ -794,13 +793,15 @@ Strafprozessordnung
 
 III F/1
 
-Art. 57a **
+Art. 57 a **
 ......
 Art. 57b
 Aufgaben des
 Verhörrichters
 
-1 Jede weggewiesene Person ist innert fünf Tagen nach der
+1 Jede
+
+weggewiesene Person ist innert fünf Tagen nach der
 polizeilichen Wegweisung vom Verhörrichter einzuvernehmen,
 welcher bis zum Ablauf dieser Frist über Aufhebung, Abänderung oder Verlängerung der Wegweisungsmassnahmen zu entscheiden hat. Die Wegweisung kann höchstens um zehn Tage
 verlängert werden.
@@ -817,11 +818,10 @@ rechtlichen Möglichkeiten, insbesondere über die Möglichkeit
 der Anrufung des Zivilrichters.
 4
 Einer allfälligen Beschwerde gegen die Entscheidung des Verhörrichters (Art. 86d StPO) betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
-
 Art. 57 c
-1
-Verlängerung
-Ersucht die gefährdete Person vor Ablauf der vom Verhörrichder Wegweiter angesetzten Wegweisungsdauer, längstens jedoch innert
+
+1 Ersucht die gefährdete Person vor Ablauf der vom VerhörrichVerlängerung
+der Wegweiter angesetzten Wegweisungsdauer, längstens jedoch innert
 sung und des
 Zutrittsverbotes fünf Tagen nach Zustellung der Wegweisungsverfügung des
 
@@ -830,7 +830,8 @@ Schutzmassnahmen nach den Artikeln 28 ff., 137 oder 175 ff.
 ZGB, verlängert sich die Wegweisung und das Zutrittsverbot
 bis zum zivilrichterlichen Entscheid, längstens jedoch um zehn
 Tage.
-2 Der Zivilrichter teilt den Betroffenen und dem Verhörrichter
+2
+Der Zivilrichter teilt den Betroffenen und dem Verhörrichter
 unverzüglich den Eingang des Gesuches und die Verlängerung
 der Wegweisung mit.
 ** Aufgehoben LG 6. Mai 2007
@@ -916,7 +917,9 @@ mit möglichster Schonung des Privatgeheimnisses zu erfolgen.
 Art. 62
 Hausdurchsuchung
 
-1 Hausdurchsuchungen dürfen gegen den Willen des Bewohners eines Hauses oder Hausteils nur vorgenommen werden,
+1 Hausdurchsuchungen dürfen
+
+gegen den Willen des Bewohners eines Hauses oder Hausteils nur vorgenommen werden,
 wenn es wahrscheinlich ist:
 1. dass ein Angeschuldigter sich darin verborgen hält;
 2. dass Spuren, Gegenstände oder Akten vorzufinden sind, die
@@ -935,7 +938,6 @@ wie ein Ort nach dem andern durchsucht und was daselbst
 bemerkt und vorgefunden wurde, zu beschreiben ist.
 5
 Für die Durchsuchung bleibt Artikel 59 vorbehalten.
-
 1. 7. 2007– 32
 
 17
@@ -1181,8 +1183,7 @@ EinvernahmeVerfahren
 Bei der Einvernahme über die Sache selbst ist der Zeuge zur
 Angabe der den Gegenstand des Zeugnisses bildenden Tatsachen und sodann nötigenfalls zur Ergänzung seiner Aussagen und zur Beseitigung von Unklarheiten oder Widersprüchen zu veranlassen. Auch ist er aufzufordern, den Grund
 seines Wissens anzugeben.
-2
-Fragen, in denen eine nicht feststehende Tatsache als bereits
+2 Fragen, in denen eine nicht feststehende Tatsache als bereits
 bewiesen angenommen wird, sind zu vermeiden.
 
 Art. 82
@@ -1205,8 +1206,7 @@ Auskunftspersonen
 angehört werden.
 2 Der Verhörrichter kann den Anzeiger und andere Personen,
 die befangen erscheinen, statt unter Zeugenpflicht als Auskunftspersonen abhören, sofern dadurch der Zweck der Untersuchung nicht beeinträchtigt wird.
-3
-Kinder, die das zwölfte Altersjahr noch nicht zurückgelegt
+3 Kinder, die das zwölfte Altersjahr noch nicht zurückgelegt
 haben, sind nur als Auskunftspersonen einzuvernehmen.
 4 Über die Ausrichtung des Zeugengeldes entscheidet der Verhörrichter. Artikel 76 ist entsprechend anwendbar.
 
@@ -1295,8 +1295,7 @@ Art. 86 c
 
 Wiederaufnahme
 
-1
-Eine endgültig eingestellte Strafuntersuchung ist durch das
+1 Eine endgültig eingestellte Strafuntersuchung ist durch das
 Verhöramt wieder aufzunehmen, wenn sich neue Anhaltspunkte
 für ein strafbares Verhalten oder die Täterschaft ergeben.
 2
@@ -1466,8 +1465,7 @@ der Mitteilung gemäss Artikel 93 sowohl gegen den Beschluss
 auf Fallenlassen des Prozesses als auch gegen alle weitern
 damit in Zusammenhang stehenden Beschlüsse (Kostentragung oder Entschädigung) schriftlich Einsprache an die Strafgerichtskommission des Kantonsgerichts bzw. schriftliche
 Berufung an das Obergericht einzureichen.
-2
-Sie haben während der Berufungsfrist das Recht auf Akteneinsicht in der Gerichtskanzlei.
+2 Sie haben während der Berufungsfrist das Recht auf Akteneinsicht in der Gerichtskanzlei.
 
 Art. 96
 Verfahren
@@ -1525,7 +1523,8 @@ Geschädigten
 Angeschuldigten an den zuständigen Richter, so hat der Verteidiger die Zeugen, Auskunftspersonen und Sachverständigen zu
 bezeichnen, deren Vorladung er zur Hauptverhandlung verlangt.
 2 Das gleiche Recht steht auch dem Geschädigten zu.
-3 Das Verfahren richtet sich nach Artikel 90 Absatz 3.
+3
+Das Verfahren richtet sich nach Artikel 90 Absatz 3.
 Art. 101
 
 Beschluss des
@@ -1613,6 +1612,7 @@ Art. 107*
 Ansetzung der 1 Der Präsident ordnet so beförderlich wie möglich die HauptHauptverhandverhandlung an.
 lung
 2
+
 Die Mitglieder des Gerichtes, der Gerichtsschreiber, der
 Staatsanwalt und der Verteidiger sind mindestens sieben Tage
 vorher vom Gerichtsweibel einzuladen.
@@ -1628,7 +1628,6 @@ des ordentlichen Verfahrens verlangen.
 Gericht als Zivilpartei zu erscheinen, sich zu diesem Zwecke
 durch einen Anwalt vertreten zu lassen oder ihre Ansprüche
 durch eine schriftliche Eingabe geltend zu machen.
-
 Art. 108
 Besetzung des
 Gerichtes
@@ -1643,11 +1642,11 @@ Art. 109
 1
 
 Das Hauptverfahren ist öffentlich und mündlich.
-
-2 Das Gericht kann eine geschlossene Sitzung anordnen, wenn
-
+Das Gericht kann eine geschlossene Sitzung anordnen, wenn
 die Sittlichkeit es erfordert oder wenn öffentliches Ärgernis entstehen könnte.
 3 Minderjährigen ist der Zutritt nur mit ausdrücklicher Bewilligung des Gerichtspräsidenten gestattet.
+2
+
 30
 
 Strafprozessordnung
@@ -1724,9 +1723,7 @@ Zudringlichkeiten möglichst vermieden werden.
 Art. 115
 Beeidigung
 
-1 Auf Begehren eines Mitgliedes des Gerichtes, des Staatsan-
-
-waltes oder des Verteidigers ist die Beeidigung der Zeugen oder
+1 Auf Begehren eines Mitgliedes des Gerichtes, des Staatsanwaltes oder des Verteidigers ist die Beeidigung der Zeugen oder
 Sachverständigen, nicht aber einer Auskunftsperson, sofort vorzunehmen, sofern keine gesetzlichen Gründe im Wege stehen.
 2 Nach Verlesen einer protokollarischen Aussage und nachdem
 er den Zeugen auf die strafrechtlichen Folgen eines falschen
@@ -2053,8 +2050,7 @@ schriftlich begründetes Urteil darf höchstens das Doppelte der
 einfachen Gerichtsgebühr betragen.
 3 Für die vom Gericht verfügte Kostentragung bleibt unerheblich, welche Partei die Begründung verlangt.
 ** Aufgehoben LG 6. Mai 2007
-1)
-Gerichtsorganisationsgesetz vom 6. Mai 1990: Art. 74; V über die
+1) Gerichtsorganisationsgesetz vom 6. Mai 1990: Art. 74; V über die
 amtlichen Kosten im Zivil- und Strafprozess, GS III A/5
 
 1. 7. 2007– 32
@@ -2237,14 +2233,12 @@ Inhalt
 5. die Entschädigung für ungerechtfertigte Haft;
 6. die Zivilforderung;
 7. die Kosten.
-2
-In der Appellationserklärung ist genau anzugeben, gegen welche Punkte des erstinstanzlichen Urteils die Appellation ergriffen
+2 In der Appellationserklärung ist genau anzugeben, gegen welche Punkte des erstinstanzlichen Urteils die Appellation ergriffen
 wird.
 Art. 148
 Berechtigung
 
 1 Zur Ergreifung der Appellation sind befugt:
-
 1. der Staatsanwalt;
 2. der Zivilkläger;
 3. der Angeklagte;
@@ -2253,17 +2247,19 @@ Berechtigung
 Dem Zivilkläger steht die Appellation nur in Bezug auf seine
 Zivilforderung oder ihm überbundene Kosten zu.
 3 Die Appellation des Anzeigers kann sich nur gegen ihm auferlegte Kosten und Entschädigungen richten.
+
 Art. 149
 Anschlussappellation
 
 1 Alle im Artikel 148 genannten Parteien sind berechtigt, innert
+
 einer Frist von zehn Tagen nach Kenntnisnahme der Appellation
 die Anschlussappellation zu erklären, sofern sich die Appellation auf einen Punkt des Urteils bezieht, gegen den sie selber
 appellieren könnten.
-2 Zu diesem Zwecke wird den Berechtigten durch die Gerichtskanzlei vom Eingang der Appellationserklärung Kenntnis gegeben.
+2
+Zu diesem Zwecke wird den Berechtigten durch die Gerichtskanzlei vom Eingang der Appellationserklärung Kenntnis gegeben.
 3 Desgleichen wird allen im Appellationsverfahren beteiligten
 Parteien vom Eingang der Anschlussappellation Kenntnis gegeben.
-
 ** Aufgehoben LG 6. Mai 2007
 
 1. 7. 2007– 32
@@ -2423,9 +2419,9 @@ Art. 159
 Inhalt der
 Beschwerde
 
-1
+1 Die
 
-Die Nichtigkeitsbeschwerde ist in dreifacher Ausfertigung
+Nichtigkeitsbeschwerde ist in dreifacher Ausfertigung
 innert zehn Tagen nach der Zustellung des anzufechtenden
 Urteils dem Obergerichtspräsidenten einzureichen.
 2
@@ -2490,9 +2486,7 @@ II. Revision
 Art. 164
 Revisionsgründe
 
-1
-
-Die Revision eines durch Urteil, Beschluss oder Verfügung
+1 Die Revision eines durch Urteil, Beschluss oder Verfügung
 beendeten Verfahrens, inkl. Übertretungen, ist zugunsten eines
 
 7. 5. 2006 – 30/31
@@ -2527,8 +2521,8 @@ Art. 167
 
 Verfahren
 
-1
-Über die Zulassung der Revision entscheidet das Obergericht
+1 Über die Zulassung der Revision entscheidet das Obergericht
+
 ohne Parteiverhandlung nach Einholung einer Vernehmlassung
 der Gegenpartei.
 2
@@ -2540,7 +2534,6 @@ Obergericht direkt erfolgen.
 4
 Das frühere Urteil bleibt in Kraft, bis es durch ein neues
 rechtskräftiges geändert wird.
-
 Art. 168*
 Aufschub oder 1 Der Vollzug des angefochtenen Entscheides wird durch die
 Einstellung des
@@ -2548,7 +2541,8 @@ zuständige kantonale Verwaltungsbehörde auf Anordnung des
 Vollzuges
 
 Obergerichtspräsidenten eingestellt.
-2 Lassen erst die Ergebnisse der neuen Untersuchung die
+2
+Lassen erst die Ergebnisse der neuen Untersuchung die
 Änderung des früheren Urteils zugunsten des Verurteilten wahr46
 
 Strafprozessordnung
@@ -2557,15 +2551,15 @@ III F/1
 
 scheinlich erscheinen, so steht dieses Anordnungsrecht auch
 dem Verhöramt zu.
-Art. 169–176 ** (Abschnitt H)
+Art. 169 –176 ** (Abschnitt H)
 ......
 I. Begnadigung
-Art. 177 *
-Begnadigungsbehörden
+Art. 177*
+Begnadigungs- Begnadigungsbehörde im Sinne der Artikel 381– 383 StGB ist
+behörden
 
-Begnadigungsbehörde im Sinne der Artikel 381– 383 StGB ist
-für Freiheitsstrafen von über sechs Monaten der Landrat und
-für geringere Strafen der Regierungsrat.
+für Freiheitsstrafen von über sechs Monaten der Landrat und für
+geringere Strafen der Regierungsrat.
 Art. 178
 
 Begnadigungs- 1 Das
@@ -2575,8 +2569,7 @@ Begnadigungsgesuch ist schriftlich und mit allfälligen
 Unterlagen versehen an die Begnadigungsbehörde zu richten.
 2 Zur Begutachtung wählt der Landrat aus seiner Mitte eine
 Kommission von sieben Mitgliedern.
-3
-Die Begnadigungskommission oder der Regierungsrat zieht
+3 Die Begnadigungskommission oder der Regierungsrat zieht
 die Strafakten bei und führt die notwendigen Erhebungen
 durch.
 Art. 179
@@ -2588,13 +2581,18 @@ Der Landrat entscheidet ohne weitere Diskussion über den
 Antrag der Begnadigungskommission in geheimer Abstimmung.
 Zur Begnadigung ist die absolute Mehrheit der anwesenden
 Mitglieder erforderlich.
-Art. 180 *
+Art. 180*
 
 Wartefrist bei
 Ablehnung
 
 Die Begnadigungsinstanz kann bestimmen, dass ein abgelehntes Begnadigungsgesuch vor Ablauf eines gewissen Zeitraumes
 nicht erneuert werden darf (Art. 382 Abs. 3 StGB).
+Art. 180 a
+
+Endgültigkeit
+
+Die Begnadigungsentscheide des Landrates und des Regierungsrates sind endgültig.
 K. Verfahren gegen abwesende und flüchtige Angeschuldigte
 Art. 181
 
@@ -2604,10 +2602,9 @@ Ediktalladung
 Das Gericht ordnet die Ediktalladung in folgenden Fällen an:
 1. wenn die steckbriefliche Verfolgung des Angeschuldigten
 durch das Verhöramt (Art. 50) erfolglos geblieben ist;
-2. wenn der Aufenthaltsort des Angeschuldigten unbekannt ist;
-** Art. 169 –176 (Abschnitt H.) aufgehoben LG 6. Mai 2007
+** Art. 169 –176 (Abschnitt H.) aufgehoben LG 6. Mai 2007 per sofort
 
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 47
 
@@ -2615,6 +2612,7 @@ III F/1
 
 Strafprozessordnung
 
+2. wenn der Aufenthaltsort des Angeschuldigten unbekannt ist;
 3. wenn der sich im Ausland befindliche Angeschuldigte der
 erlassenen Vorladung vor die hiesigen Strafbehörden keine
 Folge leistet und hiefür keine Auslieferungspflicht besteht
@@ -2623,8 +2621,8 @@ Deliktes wegen nicht lohnt.
 Art. 182
 Inhalt der Edik- 1 Die Ediktalladung ist zweimal im Amtsblatt des Kantons Glarus
 talladung
-
 und, soweit das Gericht es als angezeigt erachtet, einmal in
+
 schweizerischen oder ausländischen Zeitungen zu veröffentlichen.
 2 Sie hat zu enthalten:
 1. Name, Stand und Heimat des Vorgeladenen;
@@ -2637,7 +2635,6 @@ Adresse zu melden;
 der Akten geurteilt würde;
 5. das Datum und die Unterschrift der die Ediktalladung erlassenden Behörde.
 Art. 183
-
 Folgeleistung
 
 Leistet der Angeschuldigte der Ediktalladung Folge, so wird der
@@ -2655,8 +2652,7 @@ und der Vorträge von Staatsanwalt und Verteidiger geurteilt.
 Sind keine genügenden Beweise für die Schuld des Abwesenden vorhanden, so erkennt das Gericht auf Vertagung des Prozesses, falls es nicht zu einem Freispruch gelangt. Andernfalls
 spricht es ein Kontumazialurteil aus, das im Dispositiv im Amtsblatt zu veröffentlichen ist, sofern es dem Verurteilten nicht
 zugestellt werden kann.
-3
-Gegen den Verurteilten ist durch das Verhöramt ein Steckbrief
+3 Gegen den Verurteilten ist durch das Verhöramt ein Steckbrief
 zu erlassen, sofern dies nicht bereits geschehen ist.
 48
 
@@ -2674,8 +2670,7 @@ Besteht ein Kontumazialurteil, so kann der Verurteilte durch
 begründetes schriftliches Gesuch innert zehn Tagen, nachdem
 er Kenntnis von dem in seiner Abwesenheit gefällten Urteil
 erhalten hat, die Wiederaufnahme des Verfahrens verlangen.
-2
-Erachtet das zuständige Gericht die Begründung als genügend, so wird das Verfahren gemäss den Artikeln 107ff. neu
+2 Erachtet das zuständige Gericht die Begründung als genügend, so wird das Verfahren gemäss den Artikeln 107ff. neu
 aufgenommen. Bleibt der Verurteilte der Hauptverhandlung
 unentschuldigt fern oder konnte er aus eigenem Verschulden
 nicht gehörig vorgeladen werden, so wird Rückzug des Begehrens um Wiederaufnahme des Verfahrens angenommen.
@@ -2751,8 +2746,7 @@ Einvernahme, 1 Vor Erlass der Strafverfügung haben der Einzelrichter oder die
 Strafverfügung
 
 zuständige Gemeindevorsteherschaft eine Einvernahme durchzuführen oder durchführen zu lassen.
-2
-Liegt eine behördliche Anzeige vor, die allen Erfordernissen
+2 Liegt eine behördliche Anzeige vor, die allen Erfordernissen
 entspricht, und konnte sich der Verzeigte gegenüber der anzeigenden Behörde zur Sache äussern, so liegt es im Ermessen
 der Strafbehörde, ob sie lediglich auf Grundlage der Akten entscheidet oder den Verzeigten vorerst noch einvernimmt oder
 einvernehmen lässt.
@@ -2905,9 +2899,9 @@ Art. 198 *
 
 Urteilsfällung
 
-1 Die Strafgerichtskommission des Kantonsgerichts urteilt auf-
+1
 
-grund der Akten und der Ergebnisse der Hauptverhandlung. Sie
+Die Strafgerichtskommission des Kantonsgerichts urteilt aufgrund der Akten und der Ergebnisse der Hauptverhandlung. Sie
 ist dabei weder an die ausgesprochene Strafe noch an die
 rechtliche Würdigung des Tatbestandes gebunden.
 2 Richtet sich das Begehren nur gegen die Auflage von Kosten
@@ -3012,9 +3006,8 @@ Art. 200 c
 
 Einsprache
 
-1
+1 Der Angeschuldigte und die Staatsanwaltschaft können innert
 
-Der Angeschuldigte und die Staatsanwaltschaft können innert
 20 Tagen seit Empfang des Strafmandates unter Beilage desselben beim Verhöramt schriftlich Einsprache erheben.
 2 Wird rechtzeitig Einsprache erhoben, so findet das ordentliche
 Verfahren statt. Das Strafmandat kann den Schlussbericht des
@@ -3024,7 +3017,6 @@ Richtet sich die Einsprache nur gegen den Entscheid über die
 Verfahrens- und allfälligen Vollzugskosten oder die Entschädigungen, so muss sie einen begründeten Antrag enthalten. Das
 Gericht kann ohne Parteiverhandlung entscheiden.
 Art. 200 d
-
 Rechtskraft,
 Rückzug der
 Einsprache
@@ -3073,14 +3065,13 @@ Untersuchung
 
 In Ausnahmefällen kann der Gerichtspräsident auf begründetes
 Gesuch hin oder von Amtes wegen das schriftliche Vorverfahren anordnen.
+Art. 204 *
 
 Verfahren bei
 unbekannter
 Täterschaft
 
 1
-
-Art. 204 *
 Bei Ehrverletzungsklagen gegen unbekannte Täterschaft richtet sich das gerichtliche Verfahren nach den Bestimmungen des
 Zweiten Abschnittes dieses Gesetzes.
 2 Ist der Täter durch die Untersuchung mit genügender Bestimmtheit ermittelt worden, so wird dieses Ergebnis dem
@@ -3198,9 +3189,8 @@ Strafanzeigen
 Anzeigen gegen Jugendliche sind bei der Polizei einzureichen,
 welche erste Sachverhaltsabklärungen trifft.
 Art. 212 *
-1
 
-Untersuchungs- Die Polizei steht der Jugendanwaltschaft in gleicher Weise zur
+Untersuchungs- 1 Die Polizei steht der Jugendanwaltschaft in gleicher Weise zur
 verfahren und Verfügung wie dem Verhöramt.
 Einvernahmen
 
@@ -3464,9 +3454,8 @@ Art. 226 *
 Persönliches
 Erscheinen
 
-1
+1 Der Jugendliche hat zu den Einvernahmen und Verhandlungen
 
-Der Jugendliche hat zu den Einvernahmen und Verhandlungen
 persönlich zu erscheinen, wenn er nicht ausdrücklich auf
 Gesuch hin davon dispensiert worden ist. Für die gesetzlichen
 Vertreter gilt Artikel 225 dieses Gesetzes.
@@ -3598,13 +3587,13 @@ Art. 231b
 Bewährungsdienst
 
 Der Sozialdienst des Kantons ist für den Vollzug des angeordneten Bewährungsdienstes zuständig.
-Art. 231c
 
 Vollzugs- und
 Massnahmekosten
 
 1 Die Verteilung der Vollzugskosten und Kosten der Schutzmass-
 
+Art. 231c
 nahmen richten sich nach Artikel 43 Jugendstrafgesetz.
 2
 Die Eltern tragen im Rahmen ihrer Unterhaltspflicht (Art. 276 ff.
@@ -3622,7 +3611,6 @@ der Schutzmassnahmen entscheidet.
 Der Rechtsschutz gegen Entscheide richtet sich nach dem
 Verwaltungsrechtspflegegesetz1).
 Art. 231d
-
 Einrichtungen für Der Regierungsrat bestimmt
 den Vollzug der
 zug der Unterbringung und
@@ -3676,9 +3664,9 @@ Art. 232 a
 zum sechsten
 Abschnitt
 
-1
+1 Rechtsmittelinstanz gegenüber nach bisherigem Recht gefäll-
 
-Rechtsmittelinstanz gegenüber nach bisherigem Recht gefällten erstinstanzlichen Entscheiden ist nach dem Inkrafttreten
+ten erstinstanzlichen Entscheiden ist nach dem Inkrafttreten
 des neuen Rechts1) die Strafgerichtskommission des Kantonsgerichts.
 2
 Im Übrigen richtet sich das Übergangsrecht nach den Artikeln
@@ -3798,7 +3786,9 @@ LG 6. Mai 2007
 LG 6. Mai 2007
 LG 6. Mai 2007
 
-1. 7. 2007– 32
+LG 4. Mai 2008
+
+1. 7. 2008 – 33
 
 III F/1
 
@@ -3814,7 +3804,7 @@ Art. 76 Abs. 1 Ziff. 2, 165 (Partnerschaftsgesetz), in
 Kraft ab 1. Januar 2007
 (SBE 10. Bd. Heft 1 S. 37)
 Art. (6), 7, 8, 17, 21, 23 Abs. 5, 37, 39 Abs. 4, (41 Abs.1),
-49, 57, 61, 78 Abs. 2, 86b Abs. 2, 86d Abs. 1, 2, 5, 6 und
+49, 57, 61, 78 Abs. 2, 86b Abs. 2, 86 d Abs. 1, 2, 5, 6 und
 7, 87 Abs. 1, 89 Abs. 2, (92), 94, 95 Abs. 1, 117 Abs. 1
 Ziff. 4 (+), 145, 146 Abs. 1, 158 Abs. 3, 168, (169), (170),
 (171), (173a Abs. 2), (174 Abs. 2 und 3), 191 Abs. 1, 2
@@ -3829,7 +3819,7 @@ Abs. 2 Ziff. 8 (n), 86 a Abs. 1 Ziff. 3 (n), 87 Abs. 4, 89
 Abs. 1 Ziff. 1, 92, 122 Abs. 3, 135 Ziff. 4, 136 Abs. 2 und
 3 (+), 139 Abs. 2, 144a Abs. 5, 147 Abs. 1 Ziff. 3 und 4
 (+), 169 –176 (+; Abschnitt H.), 177, 180,190, 200 Abs.1,
-200a, 204 Abs. 2, 205, 206, 207, 208, 209, 210, 211,
+200 a, 204 Abs. 2, 205, 206, 207, 208, 209, 210, 211,
 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222,
 223, 224, 225, 226, 227, 228, 229, 230, 231, 231a (n),
 231b (n), 231c (n), 231d (n), 231e (n), 231f (n), 232 a Abs. 2
@@ -3840,5 +3830,7 @@ Art. 39a (n) in Kraft ab 1. Januar 2008
 (SBE 10. Bd. Heft 5 S. 293)
 Art. 14 Abs. 2 (n), 57a (+) in Kraft ab 1. Mai 2008
 (Polizeigesetz Art. 46)
+(SBE 10. Bd. Heft 7 S. 515)
+Art. 180 a (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
 
 69
