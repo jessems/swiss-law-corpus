@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/670"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 24 octobre 2006 sur la prévention du blanchiment d'argent et du financement du terrorisme dans le domaine des assurances privées (Ordonnance 2 de la FINMA sur le blanchiment d'argent, OBA-FINMA 2)"
 short: "OBA-FINMA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance de l’OFAP
-sur la lutte contre le blanchiment d’argent
-
 955.032
+Ordonnance
+de l’Autorité fédérale de surveillance
+des marchés financiers sur la prévention
+du blanchiment d’argent et du financement
+du terrorisme dans le domaine des assurances privées
+(Ordonnance 2 de la FINMA sur le blanchiment d’argent, OBAFINMA 2)1
+du 24 octobre 2006 (Etat le 1er janvier 2009)
 
-(OBA OFAP)
-du 24 octobre 2006 (Etat le 14 novembre 2006)
-
-L’Office fédéral des assurances privées,
-vu les art. 16, al. 1, et 41 de la loi du 10 octobre 1997 sur le blanchiment d’argent
-(LBA)1,
+L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
+vu les art. 17 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)3, 4
 arrête:
 
 Chapitre 1
@@ -43,10 +43,35 @@ des entreprises d’assurance privées;
 
 c.
 
-préciser les tâches et mesures incombant à l’autorité de surveillance dans le
-domaine de la lutte contre le blanchiment d’argent.
+préciser les tâches et mesures incombant à la FINMA5 dans le domaine de la
+lutte contre le blanchiment d’argent.
 
+RO 2006 4413
+1
+Nouvelle teneur selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+2
+Nouvelle teneur selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+3
+RS 955.0
+4
+Nouvelle teneur selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+5
+Nouvelle expression selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+
+1
+
+955.032
 Art. 2
+
+Blanchiment d'argent
 
 Champ d’application
 
@@ -54,7 +79,7 @@ Champ d’application
 
 a.
 
-aux entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)2 qui exercent une activité en matière
+aux entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)6 qui exercent une activité en matière
 d’assurance directe sur la vie ou proposent ou distribuent des parts de fonds
 de placement;
 
@@ -68,7 +93,7 @@ entreprises d’assurance suisses veillent à ce que leurs succursales ou les
 sociétés appartenant au même groupe actives dans le domaine de l’assurance à
 l’étranger respectent les principes fondamentaux de la LBA.
 
-3 Elles informent l’autorité de surveillance:
+3 Elles informent la FINMA:
 
 a.
 
@@ -80,18 +105,7 @@ lorsqu’elles subissent de ce fait un désavantage concurrentiel grave.
 
 4 Les dispositions de traités internationaux sont réservées.
 
-RO 2006 4413
-1
-RS 955.0
-2
-RS 961.01
-
-1
-
-955.032
 Art. 3
-
-Blanchiment d'argent
 
 Définitions
 
@@ -129,9 +143,19 @@ Montants déterminants
 
 a.
 
+6
+
+2
+
 lors de la conclusion d’un contrat d’assurance sur la vie avec composante
 épargne, si la prime unique ou les primes périodiques dépassent le montant
 de 25 000 francs par contrat, en cinq ans;
+
+RS 961.01
+
+Ordonnance 2 de la FINMA sur le blanchiment d’argent
+
+955.032
 
 b.
 
@@ -155,8 +179,6 @@ Documents probants pour les personnes physiques
 
 1 L’identité d’une personne physique est vérifiée au moyen:
 
-2
-
 a.
 
 d’une pièce d’identité officielle valable, munie d’une photo et d’une signature, établie par une autorité publique, lorsqu’il y a un contact direct entre le
@@ -166,10 +188,6 @@ b.
 
 d’une copie certifiée conforme du passeport ou de la carte d’identité valables
 lorsque les relations d’affaires s’établissent sans contact personnel, notamment par correspondance, par téléphone, électroniquement ou par des intermédiaires indépendants de l’entreprise d’assurance.
-
-Lutte contre le blanchiment d’argent – O de l’OFAP
-
-955.032
 
 2 L’entreprise d’assurance se fait confirmer l’adresse du domicile du cocontractant
 
@@ -201,7 +219,13 @@ elle par le contrat d’agence d’un tiers, si elle exerce pour l’entreprise 
 une activité à titre principal. Les collaborateurs d’agences, de représentations ou de
 sociétés du groupe de l’entreprise d’assurance sont assimilés à ces collaborateurs de
 l’entreprise d’assurance.
+
+3
+
+955.032
 Art. 6
+
+Blanchiment d'argent
 
 Documents probants pour les personnes morales
 
@@ -227,7 +251,7 @@ les actes de fondation;
 
 d.
 
-la dernière attestation de l’organe de révision, pour autant qu’elle ne date pas
+la dernière attestation de la société d’audit7, pour autant qu’elle ne date pas
 de plus de douze mois;
 
 e.
@@ -238,13 +262,7 @@ une autorisation de police du commerce.
 
 tre du commerce, on vérifie en plus l’identité de la personne physique représentant
 la personne morale conformément à l’art. 5.
-
-3
-
-955.032
 Art. 7
-
-Blanchiment d'argent
 
 Absence des documents de vérification
 
@@ -256,6 +274,10 @@ Art. 8
 Dérogation à l’obligation de vérification
 
 1 Il n’est pas nécessaire de vérifier l’identité du cocontractant:
+
+7
+
+4
 
 a.
 
@@ -276,6 +298,14 @@ d.
 lorsque la proposition d’assurance a été reçue par un intermédiaire financier
 soumis à la LBA, dans la mesure où celui-ci a déjà vérifié l’identité du
 co-contractant et identifié l’ayant droit économique.
+
+Nouvelle expression selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+Ordonnance 2 de la FINMA sur le blanchiment d’argent
+
+955.032
 
 2 Si l’entreprise d’assurance renonce à vérifier l’identité du cocontractant en vertu
 
@@ -302,9 +332,6 @@ Indices
 
 d’assurance doit requérir du cocontractant une déclaration écrite
 désignant l’ayant droit économique, si le cocontractant n’est pas l’ayant droit économique ou qu’il y a un doute à ce sujet, en particulier:
-
-4
-
 a.
 
 si le cocontractant se fait représenter par un tiers muni de pouvoirs;
@@ -323,10 +350,6 @@ d.
 si la relation d’affaires a été établie sans contact personnel au sens de l’art. 5,
 al. 1, let. b.
 
-Lutte contre le blanchiment d’argent – O de l’OFAP
-
-955.032
-
 2 Par sociétés de domicile au sens de l’al. 1, let. b, on entend les sociétés, les établis-
 
 sements, les fondations (y compris les fondations de famille), les trusts ou les organisations fiduciaires qui n’exercent pas dans l’Etat de leur siège une activité de
@@ -340,7 +363,13 @@ de leurs membres par une action commune ou qui poursuivent essentiellement des
 buts politiques, religieux, scientifiques, artistiques, de bienfaisance, de récréation ou
 des buts analogues, pour autant qu’elles se consacrent effectivement à la réalisation
 de leurs buts statutaires.
+
+5
+
+955.032
 Art. 11
+
+Blanchiment d'argent
 
 Informations requises
 
@@ -386,15 +415,9 @@ ou de l’identification de l’ayant droit économique
 1 Lorsque, au cours de la relation d’affaires, des doutes surviennent quant à l’identité
 du cocontractant ou de l’ayant droit économique, l’entreprise d’assurance renouvelle
 la vérification de l’identité du cocontractant ou l’identification de l’ayant droit
-
-5
-
-955.032
-
-Blanchiment d'argent
-
 économique selon les art. 4 à 11. Elle procède à ce renouvellement notamment
 lorsque survient un doute sur:
+
 a.
 
 l’exactitude des indications données sur l’identité du cocontractant;
@@ -411,7 +434,14 @@ la crédibilité de la déclaration du cocontractant au sujet de l’ayant droit
 
 renouveler l’identification de l’ayant droit économique lorsque celui-ci n’est pas la
 même personne que lors de la conclusion du contrat.
+
+6
+
+Ordonnance 2 de la FINMA sur le blanchiment d’argent
+
 Art. 15
+
+955.032
 
 Obligation particulière de clarification pour les relations d’affaires
 comportant des risques accrus
@@ -420,9 +450,6 @@ L’entreprise d’assurance doit procéder à des clarifications particulières
 l’arrière-plan économique d’une affaire ou les intérêts des ayants droit ne sont pas
 clairs ou plausibles, ou que la conclusion du contrat semble inhabituelle d’une autre
 manière, notamment si:
-
-6
-
 a.
 
 le cocontractant entend verser en espèces un montant dépassant 25 000
@@ -462,11 +489,7 @@ la relation d’affaires ou la transaction est liée à des personnes physiques 
 morales dont le domicile ou le siège est situé dans des pays qui ne prévoient
 pas de mesures en matière de lutte contre le blanchiment d’argent correspondant aux principes fondamentaux de la LBA.
 
-Lutte contre le blanchiment d’argent – O de l’OFAP
-
 Art. 16
-
-955.032
 
 Informations requises
 
@@ -502,7 +525,12 @@ g.
 pour les organisations corporatives, les trusts ou autres entités patrimoniales
 dont aucune personne déterminée n’est l’ayant droit économique, la personne qui les a créés.
 
+7
+
+955.032
 Art. 17
+
+Blanchiment d'argent
 
 Responsabilité de l’organe suprême de direction
 
@@ -521,8 +549,8 @@ Obligation d’établir des documents
 
 L’entreprise d’assurance doit établir des documents relatifs aux contrats d’assurance
 conclus, ainsi qu’aux identifications et clarifications au sens des art. 4 à 16 de façon
-à ce que des tiers experts en la matière, en particulier l’autorité de surveillance,
-puissent en tout temps:
+à ce que des tiers experts en la matière, en particulier la FINMA, puissent en tout
+temps:
 a.
 
 se faire une idée objective de la façon dont l’entreprise d’assurance respecte
@@ -556,12 +584,6 @@ d.
 
 le dossier mentionné à l’art. 8, al. 2;
 
-7
-
-955.032
-
-Blanchiment d'argent
-
 e.
 
 la déclaration écrite du cocontractant au sens des art. 10 et 11 et de l’art. 4
@@ -584,7 +606,14 @@ communiquées aux autorités compétentes.
 
 d’assurance puisse donner suite à une demande d’information ou de séquestre présentée par les autorités de poursuite pénale dans le délai imparti. Ils sont accessibles
 en tout temps aux personnes autorisées.
+
+8
+
+Ordonnance 2 de la FINMA sur le blanchiment d’argent
+
 Art. 20
+
+955.032
 
 Délégation des obligations de diligence à des tiers
 
@@ -626,17 +655,10 @@ Forme des communications
 
 par courrier A, au moyen de la formule remise par le Bureau de communication en
 matière de blanchiment d’argent (Bureau de communication).
-2 L’entreprise d’assurance informe l’autorité de surveillance des communications
+2 L’entreprise d’assurance informe la FINMA des communications faites au Bureau
 
-faites au Bureau de communication, en respectant la protection des données.
-
-8
-
-Lutte contre le blanchiment d’argent – O de l’OFAP
-
+de communication, en respectant la protection des données.
 Art. 22
-
-955.032
 
 Organe interne chargé des mesures en matière de lutte contre
 le blanchiment d’argent
@@ -669,6 +691,12 @@ d.
 
 les cas dans lesquels l’organe suprême de direction doit être impliqué;
 
+9
+
+955.032
+
+Blanchiment d'argent
+
 e.
 
 les cas dans lesquels l’organe interne doit intervenir;
@@ -682,7 +710,7 @@ g.
 la compétence en matière de communications au Bureau de communication
 en matière de blanchiment d’argent.
 
-4 L’organe interne fait chaque année rapport à l’autorité de surveillance.
+4 L’organe interne fait chaque année rapport à la FINMA.
 
 Art. 23
 
@@ -696,24 +724,14 @@ Art. 24
 
 Contrôle externe de l’observation des obligations de diligence
 
-1 L’organe externe de révision contrôle, tous les quatre ans au moins, l’observation
+1 La société d’audit8 contrôle, tous les quatre ans au moins, l’observation des obliga-
 
-des obligations de diligence dans le cadre d’un contrôle particulier au sens de
-l’art. 29, al. 3 LSA3.
+tions de diligence dans le cadre d’un contrôle particulier au sens de l’art. 29, al. 3
+LSA9.
 2 Les frais de ce contrôle externe sont à la charge de l’entreprise d’assurance.
-3 L’organe externe de révision fait rapport à l’autorité de surveillance sur l’obser-
+3 La société d’audit fait rapport à la FINMA sur l’observation des obligations de
 
-vation des obligations de diligence.
-
-3
-
-RS 961.01
-
-9
-
-955.032
-
-Blanchiment d'argent
+diligence.
 
 Chapitre 3
 
@@ -723,7 +741,7 @@ Art. 25
 
 Reconnaissance
 
-L’autorité de surveillance reconnaît les organismes d’autorégulation s’ils:
+La FINMA reconnaît les organismes d’autorégulation s’ils:
 a.
 
 disposent d’un règlement;
@@ -740,6 +758,13 @@ Règlement
 2 Le règlement précise les obligations définies au chap. 2 qui incombent aux entre-
 
 prises d’assurance affiliées et règle les modalités d’application. Il définit en outre:
+
+8
+
+9
+
+10
+
 a.
 
 les conditions auxquelles les entreprises d’assurance sont affiliées à l’organisme d’autorégulation ou en sont exclues;
@@ -748,7 +773,16 @@ b.
 
 la manière de contrôler si les obligations de diligence sont respectées;
 
+Nouvelle expression selon le ch. I 5 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+RS 961.01
+
+Ordonnance 2 de la FINMA sur le blanchiment d’argent
+
 c.
+
+955.032
 
 des peines appropriées. La peine maximale ne peut excéder une amende de
 1 million de francs.
@@ -762,14 +796,14 @@ Liste
 liées. Cette liste mentionne le nom, l’adresse et l’organe interne de l’entreprise
 d’assurance.
 2 Les organismes d’autorégulation transmettent la liste et toutes ses modifications à
-l’autorité de surveillance.
+la FINMA.
 
 Art. 28
 
 Obligation d’informer
 
-Les organismes d’autorégulation établissent chaque année à l’intention de l’autorité
-de surveillance et selon ses directives un rapport sur leurs activités.
+Les organismes d’autorégulation établissent chaque année à l’intention de la FINMA
+et selon ses directives un rapport sur leurs activités.
 
 Chapitre 4
 
@@ -779,9 +813,7 @@ Art. 29
 
 Tâches et compétences
 
-1 L’autorité de surveillance a les tâches suivantes:
-
-10
+1 La FINMA a les tâches suivantes:
 
 a.
 
@@ -793,11 +825,7 @@ b.
 elle veille à ce que les organismes d’autorégulation fassent appliquer ces
 règlements;
 
-Lutte contre le blanchiment d’argent – O de l’OFAP
-
 c.
-
-955.032
 
 elle veille à ce que les entreprises d’assurance qui ne sont pas affiliées à un
 organisme d’autorégulation respectent les obligations définies au chap. 2.
@@ -808,13 +836,19 @@ Art. 30
 
 Mesures
 
-En cas d’infraction à la présente ordonnance, l’autorité de surveillance peut prendre
-les mesures prévues par la législation de surveillance et l’art. 20 LBA.
+En cas d’infraction à la présente ordonnance, la FINMA peut prendre les mesures
+prévues par la législation de surveillance et l’art. 20 LBA.
 Art. 31
 
 Obligation de dénoncer
 
-L’autorité de surveillance dénonce les cas prévus à l’article 21 LBA.
+La FINMA dénonce les cas prévus à l’article 21 LBA.
+
+11
+
+955.032
+
+Blanchiment d'argent
 
 Chapitre 5
 
@@ -839,21 +873,15 @@ Art. 33
 Abrogation du droit en vigueur
 
 L’ordonnance de l’OFAP du 30 août 1999 sur la lutte contre le blanchiment
-d’argent4 est abrogée.
+d’argent10 est abrogée.
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-4
-
-[RO 1999 3063]
-
-11
-
-955.032
+10
 
 12
 
-Blanchiment d'argent
+[RO 1999 3063]
