@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel sowie zum kantonalen Gesetz über Wildschutz, Vogelschutz und Jagd"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/3313/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1010"
 format: "pdf"
 ---
@@ -761,10 +761,9 @@ Jagdverordnung
 1
 Über die schriftlich einzureichenden Begehren entscheiden die Kommissionen nach Recht und Billigkeit.
 2
-Die Rechtsmittelfrist läuft 20 Tage ab schriftlicher Eröffnung des
-erstinstanzlichen Entscheides.
+… 1)
 3
-Die Ausstandsgründe des Gesetzes über die Verwaltungsrechtspflege 1)
+Die Ausstandsgründe des Gesetzes über die Verwaltungsrechtspflege 2)
 finden Anwendung.
 § 53
 
@@ -776,13 +775,11 @@ Bezirksämter
 
 Gemeinderäte
 
-1
-
-2)
-
+… 3)
 Jede Instanz verpflichtet die unterliegende Partei zur Bezahlung einer
 Spruchgebühr von Fr. 50.– bis Fr. 500.–.
 
+1
 2
 
 § 54
@@ -802,14 +799,17 @@ Die Zuständigkeit der Gemeinderäte richtet sich, ohne Rücksicht auf die
 Reviergrenzen, nach den Gemeindegrenzen.
 3
 Bei Meinungsverschiedenheiten zwischen einzelnen Gemeinderäten
-entscheidet das zuständige Regierungsdepartement 3).
+entscheidet das zuständige Regierungsdepartement 4).
 
-1) SAR 271.100
-2) Aufgehoben durch § 17 Abs. 7 der Verordnung über Spesen, Sitzungsgelder
+1) Aufgehoben durch Ziff. 48. der Verordnung über die Anpassung der kantonalen
 
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 474).
+2) SAR 271.200
+3) Aufgehoben durch § 17 Abs. 7 der Verordnung über Spesen, Sitzungsgelder
 und übrige Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001
 (AGS 2001 S. 22).
-3) Heute: Departement
+4) Heute: Departement
 
 14
 
