@@ -1,270 +1,387 @@
 ---
 jurisdiction: "TI"
 number: "188.200"
-title: "Legge sull’elezione degli uffici e dei consigli patriziali"
+title: "Legge sulle elezioni patriziali"
 lang: "it"
-version: "2005-02-11"
-source: "https://www.lexfind.ch/tolv/117603/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117630/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21388"
 format: "pdf"
 ---
 
-2.2.2.1
+188.200
+
 Legge
-sull’elezione degli uffici e dei consigli patriziali
-(del 25 marzo 1965)
+sulle elezioni patriziali
+(LElPatr)
+(del 10 novembre 2008)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 20 novembre 1964 n. 1258 del Consiglio di Stato,
-d e c r e t a :
-Epoca e sistema di elezione
-Art. 11)
-Le elezioni patriziali avvengono alla data ﬁssata dal Consiglio di Stato ai sensi dell’art. 65 della
-Legge organica patriziale, a scrutinio segreto, per schede separate, secondo il sistema della maggioranza
-relativa.
-L’assemblea, nella forma dello scrutinio popolare, elegge il presidente, i membri ed i supplenti dell’uﬃcio
-patriziale e, laddove è istituito, il consiglio patriziale.
+–
+–
+
+visto il messaggio 9 luglio 2008 n. 6094 del Consiglio di Stato;
+visto il rapporto 22 ottobre 2008 n. 6094R della Commissione della legislazione,
+decreta:
+Capitolo I
+Disposizioni generali
+
+Oggetto e sistema di elezione
+1La presente legge disciplina le elezioni dell’ufficio patriziale, del suo presidente, dei
+Art. 1
+supplenti e, laddove è istituito, del consiglio patriziale.
+2Le elezioni avvengono a scrutinio segreto secondo il sistema della maggioranza relativa.
 Norme sussidiarie
-Art. 22)
-I preliminari per l’elezione e le operazioni di voto e di spoglio si svolgono secondo le disposizioni
-generali della legge sull’esercizio dei diritti politici del 7 ottobre 1998 in quanto la presente legge non
-disponga diversamente, e ciò per quanto concerne:
-a) la convocazione dell’assemblea;
-b) la presentazione delle candidature;
-c) il voto agevolato;
-d) il funzionamento degli uffici elettorali;
-e) i locali di voto;
-f) le operazioni di voto;
-g) le operazioni di spoglio;
-h) la decorrenza dei termini.
-Proposte di candidati
-1
+Art. 2
+Qualora la presente legge non disponga diversamente, si applica per analogia la legge
+del 7 ottobre 1998 sull’esercizio dei diritti politici.
+Convocazione dell’assemblea dei patrizi
+1L’ufficio patriziale convoca l’assemblea dei cittadini patrizi mediante decreto pubblicato
 Art. 3
-Le proposte di candidati devono essere deposte in doppio esemplare entro le ore 18.00 del
-sett’ultimo lunedì antecedente il giorno dell’elezione presso la sede dell’Uﬃcio patriziale, con allegate le
-dichiarazioni di accettazione dei candidati.3)
-2
-Le proposte non devono recare denominazioni di gruppo; esse devono essere fatte separatamente per la
-carica di presidente, di membro, di supplente e di consigliere patriziale.
-3
-Per ogni proposta è rilasciata una dichiarazione attestante l’ora, la data e il numero progressivo del
-deposito.
-4
-Il presidente dell’uﬃcio patriziale esamina le proposte secondo la norma dell’art. 62 della legge
-sull’esercizio dei diritti politici del 7 ottobre 1998.4)
-Proposte definitive
-1
+all’albo patriziale al più tardi sessanta giorni prima del giorno dell’elezione.
+2Il decreto indica lo scopo della convocazione, la data, l’ora e il luogo delle operazioni di voto, le
+cariche e il numero dei candidati da eleggere e il termine di presentazione delle candidature.
+3Nei mesi di luglio e di agosto non possono aver luogo elezioni in materia patriziale.
+Capitolo II
+Presentazione delle candidature
+Proposte di candidati
+1Le proposte di candidati devono essere depositate in originale entro il termine fissato
 Art. 4
-Le proposte di candidati devono essere deﬁnitivamente stabilite entro le ore 18.00 del lunedì
-successivo a quello di deposito.5)
-2
-Esse sono subito pubblicate all’albo, con il nome dei proponenti, dal presidente dell’ufficio patriziale.
-3
-L’elenco dei candidati dev’essere aﬃsso nei locali dove si svolge lo scrutinio e nelle cabine elettorali, al
-momento della elezione.
-Orari di scrutinio
-1L’uﬃcio patriziale ﬁssa gli orari di scrutinio: quest’ultimo deve aver luogo, di regola, al mattino
+dal Consiglio di Stato nella sede dell’ufficio patriziale, con allegate le dichiarazioni di accettazione
+dei candidati.
+2All’atto del deposito della proposta di candidati è rilasciata una dichiarazione che attesta la data,
+l’ora e il numero progressivo del deposito.
+3Le proposte di candidati devono essere presentate separatamente per la carica di presidente, di
+membro, di supplente e di consigliere patriziale; esse devono recare una denominazione.
+4I candidati devono essere designati con cognome, nome, data di nascita e domicilio; essi devono
+inoltre indicare:
+–
+il nome del padre o della madre, per i figli di un genitore patrizio;
+–
+il nome e il cognome del padre, per le donne patrizie sposate a un non patrizio;
+–
+il nome del marito, per le donne sposate a un patrizio.
+Proponenti
+1La proposta di candidati deve essere firmata:
 Art. 5
-tra le 9 e le 12 e al pomeriggio tra le 14 e le 17.
-2L’uﬃcio può stabilire uno scrutinio anticipato al sabato tra le 14 e le 18, in considerazione del numero degli
-iscritti in catalogo o di ogni altra esigenza particolare.
-Sede delle operazioni di scrutinio e di spoglio; uffici elettorali
-1Le operazioni di scrutinio e di spoglio si svolgono alla sede del patriziato e sono dirette da un
+a) da tre patrizi nei patriziati aventi meno di cinquanta patrizi domiciliati nel Canton Ticino;
+b) da cinque patrizi nei patriziati aventi almeno cinquanta ma meno di trecento patrizi domiciliati
+nel Canton Ticino;
+c) da sette patrizi nei patriziati aventi almeno trecento ma meno di cinquecento patrizi domiciliati
+nel Canton Ticino;
+d) da dieci patrizi nei patriziati aventi almeno cinquecento patrizi domiciliati nel Canton Ticino.
+2I proponenti devono firmare la proposta e indicare di proprio pugno cognome, nome, data di
+nascita e domicilio; essi devono inoltre indicare:
+1
+
+188.200
+–
+il nome del padre o della madre, per i figli di un genitore patrizio;
+–
+il nome e il cognome del padre, per le donne patrizie sposate a un non patrizio;
+–
+il nome del marito, per le donne sposate a un patrizio.
+3Un patrizio non può firmare più di una proposta per la stessa carica, né ritirare la firma dopo il
+deposito.
+4Se un patrizio ha firmato più di una proposta per la stessa carica, il suo nome è mantenuto sulla
+prima proposta depositata.
+Rappresentanza dei proponenti
 Art. 6
-uﬃcio elettorale composto del presidente e di due membri dell’uﬃcio patriziale. Se, per ragioni diverse,
-l’ufficio non può esser così composto, devono essere assunti altri patrizi.
-
-2Il segretario patriziale funge da segretario dell’ufficio.
-3L’ufficio elettorale decide a maggioranza.
-4Alle operazioni di scrutinio e di spoglio ha diritto di assistere, senza diritto di voto, un proponente per ogni
-
-proposta di candidati.
-5In considerazione del numero degli elettori o per i patriziati che si estendono a più Comuni, l’uﬃcio
-patriziale può decidere l’istituzione di più uﬃci elettorali. In tal caso dev’essere designato un uﬃcio
-elettorale principale secondo la norma dell’art. 50 LVE.
-Distribuzione del materiale di voto
-1L’uﬃcio patriziale mette a disposizione dei votanti, nelle cabine elettorali, schede bianche,
+Il primo proponente è il rappresentante della proposta ed è autorizzato ad agire e
+firmare in nome di tutti i proponenti e a ricevere validamente le comunicazioni ufficiali, riservate le
+eccezioni stabilite dalla legge.
+Candidature
+1Ogni proposta non può contenere un numero di candidati superiore a quello degli
 Art. 7
-schede stampate secondo le liste proposte e buste ufficiali.
-2È facoltativa la distribuzione, da parte dell’ufficio patriziale, del materiale di voto al domicilio dei patrizi.
-3I proponenti possono, inoltre, provvedere alla distribuzione a domicilio di schede uﬃciali stampate, da
-fornire dall’ufficio patriziale.
-Moduli delle schede
+eleggendi, né un candidato può figurare su più liste per la stessa carica.
+2I candidati non possono firmare la proposta sulla quale essi sono designati, né quelle di altre
+proposte per la stessa carica.
+3Se un candidato è designato su due o più proposte per la stessa carica alle quali ha dato la sua
+adesione o figura candidato di un proposta e risulta contemporaneamente firmatario di un’altra per
+la stessa carica, la candidatura rispettivamente la proposta sono stralciate da tutte le proposte.
+Esame delle proposte di candidati
+1Il presidente dell’ufficio patriziale esamina le proposte e assegna al rappresentante un
 Art. 8
-Il Consiglio di Stato stabilisce i moduli delle schede e delle buste ufficiali.
-Espressione del voto
-1L’elettore può esprimere il voto riempiendo di propria mano la scheda bianca oppure usando la
+termine di tre giorni:
+a) per modificare le denominazioni che si prestano a confusione;
+b) per sostituire candidati stralciati, d’ufficio siccome ineleggibili;
+c) per stralciare candidati eccedenti;
+d) per completare la proposta nel caso di presentazione di una sola proposta con un numero
+inferiore agli eleggendi;
+e) per depositare le dichiarazioni di accettazione;
+f) per rimediare a semplici vizi formali.
+2I candidati proposti per la sostituzione o la completazione devono firmare la dichiarazione di
+accettazione.
+3La mancata correzione in tempo utile della proposta da parte del rappresentante dei proponenti
+comporta lo stralcio della stessa; l’imperfetta designazione di un candidato o la sua mancata
+adesione comporta tuttavia solo lo stralcio dello stesso; se la proposta contiene un numero di
+candidati superiore, il presidente dell’ufficio patriziale ne stralcia gli ultimi eccedenti.
+4La decisione di rettificazione o di stralcio di una proposta dev’essere immediatamente notificata
+per iscritto al rappresentante del gruppo, succintamente motivata con l’indicazione dei rimedi
+giuridici.
+Ritiro di proposte e di candidati
 Art. 9
-scheda stampata: nel secondo caso può cancellare il nome dei candidati per cui non intende votare
-sostituendoli con altri, come pure completare la scheda con nomi di altri candidati.
-2Le schede per l’elezione dell’uﬃcio e del consiglio patriziale vanno racchiuse in buste separate e deposte
-nelle rispettive urne.
-Spoglio
-a) inizio
+I proponenti o il loro rappresentante a ciò espressamente autorizzato possono, con il
+consenso dei candidati, dichiarare per iscritto il ritiro della proposta o ridurre il numero dei
+candidati unicamente per permettere l’elezione tacita, entro le ore 18.00 del lunedì successivo alla
+scadenza del termine di presentazione delle proposte.
+Rinuncia alla candidatura
+1Ogni candidato può dichiarare al presidente dell’ufficio patriziale, per iscritto entro tre
 Art. 10
-Chiuso lo scrutinio, si procede allo spoglio. In caso d’elezione contemporanea dell’uﬃcio e del
-consiglio patriziale, si provvede prima allo spoglio dell’elezione del primo, quindi a quello del secondo.
-b) procedura
-1Si contano dapprima le buste contenute nell’urna, riscontrando il loro numero con quello dei
+giorni dal termine ultimo di deposito delle proposte che rinuncia alla sua candidatura; in questo
+caso il nome è stralciato d’ufficio dalla proposta.
+2La rinuncia non dà diritto alla sostituzione da parte dei proponenti.
+Proposte definitive sorteggio e pubblicazione
+1Le proposte di candidati sono definitivamente stabilite entro le ore 18.00 del lunedì
 Art. 11
-votanti.
-2In seguito le schede sono estratte a una a una e numerate; quindi l’uﬃcio elettorale decide circa la loro
-validità, classificandole in schede valide, schede nulle e schede bianche.
-3Il numero progressivo delle schede nulle dev’essere messo a verbale con l’indicazione, per ogni scheda,
-dei motivi della decisione dell’ufficio.
-4L’uﬃcio elettorale accerta poi, elencandoli separatamente, i voti ottenuti dai singoli candidati alla carica di
-presidente, di membro o di supplente, rispettivamente di consigliere patriziale.
-5Le schede così ripartite vengono racchiuse e sigillate in plichi separati.
-Nullità e validità delle schede
-1Sono nulle:
+successivo al termine di deposito.
+2Le proposte definitivamente stabilite prendono il nome di liste.
+3L’ufficio patriziale determina di volta in volta mediante sorteggio l’ordine di successione delle liste;
+in caso di elezioni contemporanee, un gruppo ha diritto allo stesso numero per tutte le liste
+presentate.
+2
+
+188.200
+4I candidati ricevono, un numero progressivo; l’ordine di successione dei candidati in ogni gruppo
+
+è stabilito dai proponenti con la presentazione della proposta.
+5Le liste con il nome dei candidati e dei proponenti sono pubblicate all’albo patriziale a cura del
+presidente o di chi ne fa le veci.
+Elezione tacita
+1Se il numero dei candidati proposti non supera quello degli eleggendi la consultazione
 Art. 12
-a) le schede che portano segni di riconoscimento o contenute in buste riferentesi ad altre votazioni o con
-segni di riconoscimento;
-b) le schede racchiuse in buste contenenti scritti o cose estranee all’elezione;
-c) le schede non racchiuse nelle buste ufficiali;
-d) le schede con indicazioni, qualifiche o diciture estranee all’elezione;
-e) le schede illeggibili;
-f) le schede multiple; se però sono due sole, invariate e identiche, una di esse è da ritenere valida;
-g) le schede che portano il nome di una persona che non sia fra i candidati;
-h) le schede sulle quali un candidato figura per una carica alla quale non è stato proposto;
-i) le schede che portano più di una volta il nome di un candidato.
-2Se una scheda porta un numero di candidati superiore a quello degli eleggendi, gli ultimi nomi sono radiati
-e gli altri voti considerati validi.
-3Le buste senza scheda sono parificate alle schede bianche.
-Maggioranza relativa
-1Sono eletti al primo scrutinio i candidati che hanno ottenuto il maggior numero di voti.
+popolare non ha luogo.
+2Di ciò si dà avviso all’albo patriziale, pubblicando il nome dei candidati non appena le proposte
+sono definitive e revocando la convocazione dell’assemblea patriziale.
+Mancata presentazione di candidature,
+elezioni prorogate
+1Se nei termini non vengono proposti candidati, il Dipartimento fissa una nuova data
 Art. 13
-2Per ogni candidato sono conteggiati separatamente i voti per la carica alla quale è stato proposto.
-
-Parità di voti
+per l’elezione, il termine di presentazione delle proposte e le modalità delle operazioni di voto e di
+spoglio dell’elezione prorogata.
+2Se il nuovo termine di presentazione delle proposte trascorre infruttuosamente, il Consiglio di
+Stato adotta le misure necessarie.
+Capitolo III
+Operazioni di voto
+Luogo e orari di voto
+1Le operazioni di voto e di spoglio si svolgono nella sede del patriziato o in altro luogo
 Art. 14
-
-In caso di parità di voti tra due o più candidati, l’elezione è determinata per sorteggio.
-
-Proclamazione dei risultati e degli eletti
+designato dall’ufficio patriziale.
+2L’ufficio patriziale può istituire più uffici elettorali; in tal caso designa l’ufficio elettorale principale.
+3L’ufficio patriziale fissa i giorni e gli orari di voto, tenuto conto che la domenica il voto deve essere
+possibile almeno durante tre ore.
+Materiale di voto
+1Il Consiglio di Stato emana le prescrizioni sul materiale di voto e stabilisce i modelli di
 Art. 15
-Ultimato lo spoglio, il presidente dell’uﬃcio procede pubblicamente alla lettura del verbale, alla
-proclamazione degli eletti e rilascia a questi ultimi le credenziali.
+scheda.
+2L’ufficio patriziale provvede alla stampa del materiale di voto.
+Distribuzione del materiale di voto
+1Il materiale di voto è messo a disposizione negli uffici elettorali; l’ufficio patriziale può
+Art. 16
+inviare il materiale di voto al domicilio dei patrizi.
+2I proponenti possono provvedere alla distribuzione del materiale di voto al domicilio degli elettori;
+il materiale di voto è messo a disposizione dall’ufficio patriziale.
+Custodia del materiale di voto
+1Ad ogni sospensione delle operazioni di voto, le urne vengono aperte: le schede
+Art. 17
+vengono conteggiate per verificarne la corrispondenza con il numero dei votanti e, con gli elenchi
+dei votanti, rinchiuse in un plico sigillato, firmato dai membri dell’ufficio elettorale e dai delegati. Il
+materiale di voto viene depositato in luogo sicuro fino al termine delle operazioni di voto.
+2Di tale formalità viene fatta menzione a verbale.
+3Analogamente si procede nel caso di voto anticipato.
+Ufficio elettorale
+a) composizione e funzionamento
+1L’ufficio elettorale è designato dall’ufficio patriziale e si compone di un presidente e di
+Art. 18
+due membri nominati fra i cittadini patrizi.
+2Alle operazioni di voto ha diritto di assistere, senza diritto di voto, quale delegato, un proponente
+per ogni lista.
+3L’ufficio elettorale decide a maggioranza.
+b) competenze
+1L’ufficio elettorale patriziale tiene il verbale delle operazioni di voto e di spoglio e
+Art. 19
+allestisce l’elenco dei votanti.
+
+3
+
+188.200
+2L’ufficio
+
+elettorale presiede alle operazioni di voto e di spoglio, assicura la regolarità delle
+operazioni di voto, decide sulle questioni che gli vengono sottoposte dai delegati, si pronuncia
+sulla validità delle schede, esegue la ricapitolazione e pubblica i risultati.
+Capitolo IV
+Diritto di voto
+Esercizio del diritto di voto
+1L’avente diritto di voto si presenta all’ufficio elettorale, dichiara e, se necessario,
+Art. 20
+documenta la propria identità.
+2In seguito, va direttamente all’urna e su invito del presidente vi depone la scheda; dopo di che
+lascia immediatamente il locale e l’edificio dove si svolgono le operazioni di voto.
+Agevolazioni di voto
+a) voto accompagnato
+Art. 21
+Il cittadino patrizio che per evidente incapacità fisica non è in grado di esprimere il voto
+da solo può essere autorizzato dall’ufficio elettorale a farsi accompagnare in cabina.
+b) voto anticipato
+Art. 22
+L’avente diritto di voto può votare all’ufficio elettorale in via anticipata prima
+dell’apertura ufficiale delle operazioni di voto nelle due settimane prima la data dell’elezione,
+presentando la domanda scritta all’ufficio patriziale.
+c) voto per corrispondenza
+Art. 23
+Il patrizio può votare per corrispondenza qualora sia:
+a) impedito di recarsi nel locale di voto, essendo ospite o degente, di ospedali, case per anziani
+e altri istituti analoghi stabiliti dal Consiglio di Stato e siti nel Cantone Ticino;
+b) impedito di recarsi nel locale di voto, essendo ospite o degente, di ospedali, case per anziani
+e altri istituti analoghi siti in Svizzera con la presentazione di un’attestazione di degenza;
+c) impedito di recarsi nel locale di voto dalla propria abitazione per malattia o incapacità fisica;
+d) detenuto in un carcere sito in Svizzera;
+e) in servizio militare o presti servizio nella protezione civile;
+f) patrizio domiciliato in Ticino residente in un altro Cantone o all’estero.
+Capitolo V
+Espressione del voto
+Espressione del voto
+Art. 24
+L’elettore esprime il voto secondo le modalità indicate nel decreto di convocazione,
+considerato che:
+–
+il voto è espresso mediante l’apposizione di una croce nella casella che affianca il nome dei
+candidati prescelti;
+–
+il numero massimo di voti che può essere espresso corrisponde al numero dei seggi da
+attribuire;
+–
+per ogni candidato può essere espresso al massimo un voto.
+Capitolo VI
+Spoglio
+Spoglio
+1Terminate le operazioni di voto si procede allo spoglio delle schede.
+Art. 25
+2Si contano dapprima le schede contenute nell’urna, riscontrando il loro numero con quello dei
+votanti.
+3In seguito le schede sono numerate; quindi l’ufficio elettorale decide circa la loro validità,
+classificandole in schede valide, schede nulle e schede bianche.
+4Il numero progressivo delle schede nulle dev’essere messo a verbale con l’indicazione, per ogni
+scheda, dei motivi della decisione dell’ufficio.
+5L’ufficio elettorale accerta poi, elencandoli separatamente, i voti ottenuti dai singoli candidati alla
+carica di presidente, di membro o di supplente, rispettivamente di consigliere patriziale.
+6Le schede così ripartite vengono racchiuse e sigillate in plichi separati.
+4
+
+188.200
+Validità e nullità delle schede
+Art. 26
+Sono nulle le schede:
+a) recanti segni di riconoscimento o espressioni estranee all’elezione;
+b) contenute in buste estranee all’elezione o nelle quali figurano scritti o cose estranee
+all’elezione;
+c) illeggibili;
+d) non compilate a mano;
+e) recanti il nome di una persona che non figura fra i candidati;
+f) recanti un numero di candidati superiore a quello degli eleggendi;
+g) nel voto per corrispondenza sono contenute in buste non ufficiali o non sono accompagnate
+dalla carta di legittimazione compilata e firmata.
+Maggioranza relativa
+1Sono eletti i candidati che hanno ottenuto il maggior numero di voti.
+Art. 27
+2In caso di parità di voti tra due o più candidati, l’elezione è determinata per sorteggio.
 Verbale
 1L’ufficio elettorale tiene un verbale da cui devono risultare:
-Art. 16
-a) i nomi dei membri dell’uﬃcio elettorale e del segretario e di coloro che assistono alle operazioni giusta
-l’art. 6, quarto capoverso;
+Art. 28
+a) i nomi dei membri dell’ufficio elettorale e dei delegati;
 b) il numero degli iscritti in catalogo e quello dei votanti;
 c) lo svolgimento cronologico dello scrutinio e dello spoglio;
-d)
-le eventuali osservazioni e le contestazioni dei membri dell’uﬃcio o di coloro che assistono alle
-operazioni giusta l’art. 6, quarto capoverso;
+d) le eventuali osservazioni e le contestazioni dei membri dell’ufficio o dei delegati;
 e) le decisioni dell’ufficio succintamente motivate;
-f) i risultati dell’elezione, con l’elenco degli eletti e dei subentranti;
-g) la proclamazione dei risultati.
-2Il verbale è ﬁrmato dai membri dell’uﬃcio elettorale e dal segretario; esso è consegnato in copia sia
-all’ufficio patriziale sia al giudice di pace per il giuramento o la promessa degli eletti.
-Incompatibilità per parentela fra presidente, membri e
-supplenti
-1Se risultano eletti due o più candidati alle diverse cariche in grado di parentela incompatibile
-Art. 17
-secondo la Legge organica patriziale si proclama eletto il candidato alla carica principale.
-2In caso di parità di carica si proclama eletto il candidato che ha ottenuto il maggior numero di voti; a parità
-di voti l’elezione è determinata per sorteggio.
-3Se l’incompatibilità di parentela sorge in seguito a un’elezione complementare, la priorità spetta a chi è già
-in carica.
-Opzione
-1L’uﬃcio che provvede alla proclamazione ﬁssa un termine di quindici giorni per l’opzione a chi
-Art. 18
-occupa una carica incompatibile o fosse eletto alla carica di presidente, membro o supplente dell’uﬃcio
-patriziale e contemporaneamente membro del consiglio patriziale.
-2Se l’eletto non opta si presume abbia rinunciato alla carica o alle cariche di più recente elezione; in caso di
-elezione alla carica di presidente, membro o supplente dell’uﬃcio e contemporaneamente di membro del
-consiglio patriziale, si presume che egli rinunci alla seconda.
-3In caso di elezione alla carica di presidente e contemporaneamente a quella di membro o supplente, si
-presume pure che egli rinunci alle seconde. L’opzione dovrà avvenire entro 15 giorni dalla proclamazione
-dei risultati.
-4Il giuramento o la promessa solenne equivalgono ad opzione.
-Elenco dei subentranti; pubblicazione dei risultati
-1Stabilito l’elenco degli eletti, l’uﬃcio allestisce quello dei subentranti alla carica di membro o di
-Art. 19
-supplente dell’uﬃcio o membro del consiglio patriziale secondo il numero dei voti ottenuti dai candidati non
-eletti.
-I risultati dell’elezione, con l’elenco dei subentranti, sono pubblicati all’albo per cura del presidente
-dell’ufficio elettorale.
-Contestazioni; ricorso
-1Sulle contestazioni circa la validità, la nullità delle schede o le elezioni in genere decide il
-Art. 206)
-Consiglio di Stato a seguito di ricorso da interporre secondo le norme della legge sulle cause
-amministrative.
-2Il ricorso non sospende l’entrata in carica delle persone elette.
-3La decisione del Consiglio di Stato è definitiva.
-Custodia e distruzione del materiale
-1A spoglio terminato, il materiale dell’elezione dev’essere chiuso in plico e ﬁrmato dai membri
-Art. 21
-dell’ufficio elettorale.
+f) i risultati dell’elezione.
+2Il verbale dell’ufficio elettorale principale include anche:
+a) i risultati complessivi dell’elezione, con l’elenco degli eletti e dei subentranti;
+b) la proclamazione dei risultati.
+3Il verbale è firmato dai membri dell’ufficio elettorale; esso è consegnato in copia all’ufficio
+patriziale e al giudice di pace ed è pubblicato all’albo patriziale a cura del presidente dell’ufficio
+elettorale.
+Proclamazione dei risultati e degli eletti
+1Terminato lo spoglio, il presidente dell’ufficio elettorale principale proclama gli eletti.
+Art. 29
+2Le credenziali agli eletti alle cariche di presidente, di membri e di supplente dell’ufficio patriziale
+sono rilasciate dal presidente dell’ufficio elettorale principale; le credenziali agli eletti alle cariche di
+membro del consiglio patriziale sono rilasciate dal presidente dell’ufficio patriziale nella seduta
+costitutiva.
+Conservazione e distruzione del materiale di voto
+1A spoglio terminato, il materiale dell’elezione dev’essere chiuso in plico e firmato dai
+Art. 30
+membri dell’ufficio elettorale.
 2Esso è custodito dall’ufficio patriziale e distrutto dopo un mese sotto sorveglianza di quest’ultimo.
+3In caso di ricorso il materiale dell’elezione è tenuto a disposizione del Consiglio di Stato: esso è
+distrutto entro un mese dall’intimazione della decisione definitiva.
+Capitolo VII
+Disposizioni varie
+Incompatibilità
+1Se risultano eletti due o più candidati alle diverse cariche in grado di parentela
+Art. 31
+incompatibile secondo la legge organica patriziale del 28 aprile 1992, è proclamato eletto il
+candidato alla carica principale.
+2In caso di parità di carica si proclama eletto il candidato che ha ottenuto il maggior numero di voti;
+a parità di voti l’elezione è determinata per sorteggio.
+3Se l’incompatibilità di parentela sorge in seguito a un’elezione complementare, la priorità spetta a
+chi è già in carica.
+Opzione
+1All’atto della proclamazione dei risultati è fissato un termine di quindici giorni agli eletti
+Art. 32
+che occupano una carica incompatibile per esercitare il diritto d’opzione.
+5
 
-3In caso di ricorso il materiale dell’elezione è tenuto a disposizione del Consiglio di Stato: esso è distrutto
+188.200
+2Se l’eletto non opta, si presume abbia rinunciato alla carica o alle cariche di più recente elezione;
 
-entro due mesi dall’intimazione della decisione definitiva.
+in caso di elezione alla carica di presidente, membro o supplente dell’ufficio e
+contemporaneamente di membro del consiglio patriziale, si presume che egli rinunci alla seconda.
+3In caso di elezione alla carica di presidente e contemporaneamente a quella di membro o
+supplente, si presume che egli rinunci alle seconde.
+4Il rilascio della dichiarazione di fedeltà alla Costituzione e alle leggi equivale ad opzione.
+Dichiarazione di fedeltà
+1Gli eletti alla carica di presidente, membro o supplente dell’ufficio patriziale rilasciano
+Art. 33
+la dichiarazione di fedeltà alla Costituzione ed alle leggi, firmando l’attestato consegnato dal
+giudice di pace, del seguente tenore:
+«Dichiaro di essere fedele alle Costituzioni federale e cantonale, alle leggi e di adempiere
+coscienziosamente tutti i doveri del mio ufficio».
+2Gli eletti alla carica di membro del consiglio patriziale rilasciano la dichiarazione di fedeltà davanti
+al presidente dell’ufficio patriziale nella seduta costitutiva.
 Sostituzioni
-1Se durante il periodo di elezione un seggio diventa vacante per decesso, dimissioni o altra
-Art. 22
-causa, subentra il candidato che, nelle elezioni generali, ha ottenuto il maggior numero di voti secondo
-l’elenco dei subentranti.
-2In caso di vacanza della carica di presidente o quando la lista dei subentranti è esaurita si procede come
-nel caso di elezioni generali, nei termini fissati dall’ufficio patriziale.
-Norme penali
-1I membri degli uﬃci patriziali o degli uﬃci elettorali che contravvengono alle norme della
-Art. 23
-presente legge possono essere puniti disciplinarmente dal Consiglio di Stato con una multa da fr. 20.- a fr.
-1’000.-.
-2Le infrazioni commesse dagli elettori sono punibili dal Dipartimento competente con una multa da fr. 20.- a
-fr. 1’000.- secondo le norme della legge di procedura per le contravvenzioni.
-3È particolarmente punibile:
-a) chiunque asporta o altera il materiale di votazione deposto nelle cabine o altrove;
-b)
-chiunque, all’atto di votare, dichiara falsa identità o presenta documenti di legittimazione non propri,
-falsi o alterati;
-c) chiunque, dopo aver esercitato il diritto di voto, sosta nell’ediﬁcio dove ha luogo lo scrutinio o vi ritorna
-a spoglio non ancora ultimato;
-d) chiunque, durante le operazioni di scrutinio o di spoglio, procura con manovre di conoscere il voto degli
-elettori;
-e) chiunque contraffà o altera l’espressione del voto sulle schede o il risultato dell’elezione.
-4È riservata l’azione penale.
-Norme abrogative e finali
-1L’art. 44, secondo capoverso della Legge organica patriziale del 29 gennaio 1962 è modiﬁcato
-Art. 24
-come segue:
-“La prima esamina il rapporto della commissione della gestione sull’esercizio precedente e delibera sullo
-stesso”.
-2È abrogata la Legge sull’elezione degli uffici patriziali del 19 novembre 1956.
-3Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino
-ufficiale delle leggi e degli atti esecutivi: il Consiglio di Stato ne fissa l’entrata in vigore.7)
+1Se durante il periodo di elezione un seggio diventa vacante per decesso, dimissioni o
+Art. 34
+altra causa, subentra il candidato che, nelle elezioni generali, ha ottenuto il maggior numero di voti
+secondo l’elenco dei subentranti.
+2In caso di vacanza della carica di presidente o quando la lista dei subentranti è esaurita si
+procede come nel caso di elezioni generali, nei termini fissati dall’ufficio patriziale.
+Capitolo VIII
+Rimedi di diritto e sanzioni disciplinari
+Rimedi di diritto
+1I ricorsi contro gli atti preparatori e i risultati delle elezioni sono decisi dal Tribunale
+Art. 35
+cantonale amministrativo a seguito di un ricorso da interporre entro tre giorni nel primo caso e
+entro quindici giorni nel secondo caso.
+2Il ricorso non sospende l’entrata in carica delle persone elette.
+Sanzioni disciplinari
+1Il Consiglio di Stato può infliggere multe disciplinari fino ad un massimo di 5000.–
+Art. 36
+franchi ai membri dell’ufficio patriziale e degli uffici elettorali colpevoli di inosservanza della
+presente legge e delle norme di applicazione.
+2Le infrazioni commesse dagli aventi diritto di voto sono punibili con la multa fino ad un massimo
+di 1000.– franchi dal Consiglio di Stato.
+3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+Capitolo IX
+Disposizioni finali
+Abrogazione e modificazione del diritto vigente
+1La legge del 25 marzo 1965 sull’elezione degli uffici e dei consigli patriziali è abrogata.
+Art. 37
+2La modifica del diritto vigente figura nell’allegato.
+Entrata in vigore
+Art. 38
+Trascorsi i termini per l’esercizio del diritto di referendum, la legge è pubblicata nel
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 2009.
+Pubblicata nel BU 2009, 1.
 
-Pubblicata nel BU 1965, 223.
-
-Note:
-1)
-
-Art. modificato dalla L 28.4.1992; in vigore dal 25.8.1992 - BU 1992, 273.
-
-2)
-Art. modiﬁcato dalla L 15.12.2004; in vigore dall’11.2.2005 - BU 2005, 54; precedenti modiﬁche:
-BU 1998, 391; FU 1999, 5138.
-3)
-
-Cpv. modificato dalla L 15.12.2004; in vigore dall’11.2.2005 - BU 2005, 54.
-
-4)
-
-Cpv. modificato dalla L 15.12.2004; in vigore dall’11.2.2005 - BU 2005, 54.
-
-5)
-
-Cpv. modificato dalla L 15.12.2004; in vigore dall’11.2.2005 - BU 2005, 54.
-
-6)
-
-Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 207.
-
-7)
-
-Entrata in vigore: 1° gennaio 1966 - BU 1965, 223.
+6
