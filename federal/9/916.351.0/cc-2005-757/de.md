@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Milchqualitätsverordnung vom 23. November 2005 (MQV)"
 short: "MQV"
 lang: "de"
-version: "2008-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchqualitätsverordnung
 916.351.0
 
 (MQV)
-vom 23. November 2005 (Stand am 1. März 2008)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -171,10 +171,10 @@ Prüflaboratorien
 1 Das
 
 Bundesamt bestimmt die Prüflaboratorien, die mit der Durchführung der
-Qualitätskontrolle beauftragt werden. Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über «Allgemeine Anforderungen an die
-Kompetenz von Prüf- und Kalibrierlaboratorien»6 betrieben, bewertet und nach der
+Qualitätskontrolle beauftragt werden. Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über «Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien» 6 betrieben, bewertet und nach der
 Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996 7 durch die
 Schweizerische Akkreditierungsstelle (SAS) akkreditiert sein.
+
 2 Es kann die Prüflaboratorien ermächtigen, einzelne Aufgaben an fachlich ausge-
 
 wiesene Stellen zu übertragen.
@@ -248,8 +248,7 @@ Bundesamt erlässt technische Weisungen über die Durchführung der Kontrollen.
 kontrolliert werden; sie oder er überprüft:
 a.
 
-ob die Gesundheitsanforderungen im Hinblick auf die Milchproduktion
-erfüllt sind;
+ob die Gesundheitsanforderungen im Hinblick auf die Milchproduktion erfüllt sind;
 
 b.
 
@@ -258,38 +257,34 @@ ob die Vorschriften über die Arzneimittel eingehalten sind.
 3 Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforde-
 
 rungen nicht entspricht, muss es tierärztlich untersucht werden.
-4 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
+4 Die amtlichen Tierärztinnen und Tierärzte übermitteln die Ergebnisse der tierärzt-
 
-vom 14. November 200710.11
-5 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
-
-Norm ISO/IEC 1702012 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert sind.14
+lichen Untersuchungen dem kantonalen Veterinäramt zur Eingabe in das zentrale
+Informationssystem nach Artikel 65a der Tierseuchenverordnung vom 27. Juni
+199510.11
 
 9
 10
 11
-12
-
-13
-14
 
 4
 
 SR 946.512
-SR 910.15
-Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom
-14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
-Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
-SR 946.512
-Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom
-14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
+SR 916.401
+Eingefügt durch Anhang Ziff. 5 der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2009
+(AS 2006 5217, 2008 5587 Abs. 1 Bst. b).
 
 Milchqualitätsverordnung
 
 916.351.0
+
+5 Die Kantone können zur Inspektion Stellen beiziehen, die nach der europäischen
+
+Norm ISO/IEC 1702012 «Allgemeine Kriterien für den Betrieb verschiedener Typen
+von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert sind.14
+6 Die Inspektionsfrequenz richtet sich nach der Inspektionskoordinationsverordnung
+
+vom 14. November 200715.16
 
 5. Abschnitt: Beratung und Weiterbildung
 Art. 13
@@ -309,9 +304,9 @@ Milchliefersperre, Kriterien
 
 zuständige kantonale Vollzugsstelle verfügt die Milchliefersperre gegen
 Milchproduzentinnen oder Milchproduzenten:
-a.15 bei der fünften Beanstandung der Keimzahl innert fünf Untersuchungsmonaten; eine Probe mit einer Keimzahl von 300 000 oder mehr in Kuhmilch
+a.17 bei der fünften Beanstandung der Keimzahl innert fünf Untersuchungsmonaten; eine Probe mit einer Keimzahl von 300 000 oder mehr in Kuhmilch
 zählt als zwei Beanstandungen;
-b.16 bei der fünften Beanstandung der somatischen Zellen in Kuhmilch innert fünf
+b.18 bei der fünften Beanstandung der somatischen Zellen in Kuhmilch innert fünf
 Untersuchungsmonaten;
 c.
 
@@ -320,6 +315,33 @@ bei jedem Nachweis von Hemmstoffen.
 2 Das Eidgenössische Volkswirtschaftsdepartement legt die Kriterien und Anforde-
 
 rungen für die Qualitätskontrolle fest.
+
+12
+
+13
+14
+15
+16
+17
+18
+
+Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
+Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
+SR 946.512
+Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15).
+SR 910.15
+Ursprünglich Abs. 4. Eingefügt durch Anhang Ziff. 2 der Inspektionskoordinationsverordnung vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 910.15; AS 2009 559).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
+
+5
+
+916.351.0
+
+Landwirtschaft
+
 3 Die Untersuchungs- und die Verfahrenskosten werden den fehlbaren Betrieben ganz
 
 oder teilweise belastet.
@@ -329,18 +351,6 @@ Rechtsschutz
 
 Der Rechtsschutz richtet sich nach den Artikeln 166-168 des Landwirtschaftsgesetzes
 vom 29. April 1998.
-
-15
-16
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
-
-5
-
-916.351.0
-
-Landwirtschaft
 
 7. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -352,14 +362,14 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 7. Dezember 199817 wird aufgehoben.
+Die Milchqualitätsverordnung vom 7. Dezember 199819 wird aufgehoben.
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-17
+19
 
 6
 
