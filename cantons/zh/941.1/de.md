@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "941.1"
 title: "Verordnung über das Messwesen"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120777/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21859"
 format: "pdf"
 ---
@@ -24,15 +24,15 @@ Einhaltung und Durchsetzung der Bestimmungen über das Messwesen.
 2 Die Sicherheitsdirektion3 übt die Aufsicht über den Vollzug der
 Bestimmungen über das Messwesen aus.
 3 Diese Zuständigkeitsordnung gilt auch für den Vollzug des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken.
-§ 2. 1 Der Kanton wird in folgende Eichkreise eingeteilt:
+§ 2. 1 Der Kanton wird in folgende Eichkreise eingeteilt:4
 Eichkreise
-Eichkreis ZH+1: Bezirk Zürich: Stadtkreise 1, 2, 6, 7, 8, 10, 11 und 12
-sowie die Bezirke Bülach und Dielsdorf.
-Eichkreis ZH+2: Bezirk Zürich: Stadtkreise 3, 4, 5 und 9 sowie die
-Bezirke Affoltern, Dietikon und Horgen.
-Eichkreis ZH+3: die Bezirke Hinwil, Meilen und Uster.
-Eichkreis ZH+4: die Bezirke Andelfingen, Pfäffikon und Winterthur.
-Eichkreis ZH+5: ganzes Kantonsgebiet zum Vollzug der Deklarationsverordnung.
+Eichkreis ZH+1: ganzes Kantonsgebiet zum Vollzug der Deklarationsverordnung vom 8. Juni 1998.
+Eichkreis ZH+2: Bezirk Zürich: Stadtkreise 2, 3, 4, 5, 9 und 10 sowie
+die Bezirke Affoltern, Dietikon und Horgen.
+Eichkreis ZH+3: Bezirk Zürich: Stadtkreise 1, 6, 7, 8, 11 und 12, die
+Bezirke Hinwil, Meilen und Uster sowie die Gemeinden Wallisellen, Dietlikon, Bassersdorf und
+Nürensdorf.
+Eichkreis ZH+4: Bezirke Andelfingen, Bülach (ohne Wallisellen, Dietlikon, Bassersdorf und Nürensdorf), Dielsdorf, Pfäffikon und Winterthur.
 2 Für den Vollzug besonderer Aufgaben im Bereich des Messwesens kann die Sicherheitsdirektion3 weitere Eichkreise festlegen.
 § 3. 1 Die Sicherheitsdirektion3 kann die Eichmeisterinnen und Eichämter
 Eichmeister mit fester Besoldung anstellen oder sie ermächtigen, stattdessen den Ertrag der für die Eicharbeiten zu erhebenden Gebühren
@@ -40,17 +40,20 @@ und Spesen einzubehalten.
 2 Die zur Einbehaltung der Gebühren und Spesen ermächtigten
 Eichmeisterinnen und Eichmeister richten auf ihre Kosten in ihrem
 Eichkreis ein Eichlokal ein.
-§ 4. 1 Die Sicherheitsdirektion3 kann Hilfseichämter errichten.
-Hilfseichämter
-2 Die Hilfseichmeisterinnen und Hilfseichmeister dürfen sich nur
-mit der ihnen zugewiesenen Art von Eichgeschäften befassen.
-1. 7. 06 - 53
+
+1. 4. 09 - 64
 
 1
 
 941.1
 
 Verordnung über das Messwesen
+
+Hilfseichämter
+
+§ 4. 1 Die Sicherheitsdirektion3 kann Hilfseichämter errichten.
+2 Die Hilfseichmeisterinnen und Hilfseichmeister dürfen sich nur
+mit der ihnen zugewiesenen Art von Eichgeschäften befassen.
 
 Ernennung
 und Anstellung
@@ -79,8 +82,8 @@ Verkaufseinrichtungen sowie Labors, zu gewähren.
 Unterstützungspflicht der
 Gemeinden
 
-§ 9. Die Gemeinden unterstützen die mit dem Vollzug des Messwesens betrauten Personen bei deren Amtstätigkeit im Bedarfsfall
-unentgeltlich.
+§ 9. Die Gemeinden unterstützen die mit dem Vollzug des
+Messwesens betrauten Personen bei deren Amtstätigkeit im Bedarfsfall unentgeltlich.
 
 Nachschau
 
@@ -131,7 +134,7 @@ Bundesvorschriften Güter messen. Einsetzung und Entlassung dieser von Gütern
 Personen werden dem Eichamt und der Sicherheitsdirektion3 mitgeteilt. Die mit Messaufträgen versehenen Personen werden von dem
 für die Gemeinde zuständigen Statthalteramt vereidigt.
 
-1. 7. 06 - 53
+1. 4. 09 - 64
 
 3
 
@@ -152,6 +155,8 @@ OS 54, 112.
 LS 177.111.
 3 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+4 Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 113; ABl 2009, 421). In
+Kraft seit 1. Januar 2009.
 2
 
 4
