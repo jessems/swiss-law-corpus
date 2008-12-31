@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/66"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 21 dicembre 2006 sugli investimenti collettivi di capitale (Ordinanza FINMA sugli investimenti collettivi, OICol-FINMA)"
 short: "OICol-FINM"
 lang: "it"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20070215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20070215-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza della CFB
-sugli investimenti collettivi di capitale
-
 951.312
+Ordinanza
+dell’Autorità federale di vigilanza sui mercati finanziari
+sugli investimenti collettivi di capitale
+(Ordinanza FINMA sugli investimenti collettivi, OICol-FINMA)1
+del 21 dicembre 2006 (Stato 1° gennaio 2009)
 
-(OICol-CFB)
-del 21 dicembre 2006 (Stato 6 febbraio 2007)
-
-La Commissione federale delle banche (CFB),
+L’Autorità federale di vigilanza sui mercati finanziari (FINMA),2
 visti gli articoli 55 capoverso 3, 56 capoverso 3, 71 capoverso 2, 91 e 128
-capoverso 5 della legge del 23 giugno 20061 sugli investimenti collettivi (LICol),
+capoverso 2 della legge del 23 giugno 20063 sugli investimenti collettivi
+(LICol),4
 ordina:
 
 Titolo 1: Tecniche d’investimento e derivati
 Capitolo 1: Fondi in valori mobiliari
 Sezione 1: Prestito di valori mobiliari («securities lending»)
-(art. 55 cpv. 1 lett. a LICol e art. 76 dell’O del 22 nov. 20062 sugli investimenti collettivi, OICol)
+(art. 55 cpv. 1 lett. a LICol e art. 76 dell’O del 22 nov. 20065 sugli investimenti collettivi, OICol)
 
 Art. 1
 
@@ -42,25 +42,37 @@ Principi
 
 1 Riservate le prescrizioni della presente sezione, la direzione o la SICAV può
 
-prestare valori mobiliari a un mutuatario a proprio nome e per proprio conto («principal») o dare il mandato a un intermediario di mettere a disposizione di un mutuatario i valori mobiliari, sia per rappresentanza indiretta («agent»), sia per rappresentanza diretta («finder»).
-2 La direzione o la SICAV stipula con ogni mutuatario, rispettivamente con ogni
-intermediario un contratto quadro standardizzato di prestito di valori mobiliari.
-3 La direzione o la SICAV disciplina in una direttiva interna il prestito di valori
-
-mobiliari. Essa deve essere aggiornata almeno una volta l’anno.
-
-RU 2007 301
+prestare valori mobiliari a un mutuatario a proprio nome e per proprio conto («principal») o dare il mandato a un intermediario di mettere a disposizione di un mutuataRU 2007 301
 1
-RS 951.31
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
 2
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+3
+RS 951.31
+4
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+5
 RS 951.311
 
 1
 
 951.312
-Art. 3
 
-Credito
+Istituti di credito
+
+rio i valori mobiliari, sia per rappresentanza indiretta («agent»), sia per rappresentanza diretta («finder»).
+2 La direzione o la SICAV stipula con ogni mutuatario, rispettivamente con ogni
+intermediario un contratto quadro standardizzato di prestito di valori mobiliari.
+3 La direzione o la SICAV disciplina in una direttiva interna il prestito di valori
+
+mobiliari. Essa deve essere aggiornata almeno una volta l’anno.
+Art. 3
 
 Mutuatari e intermediari ammessi
 
@@ -108,7 +120,14 @@ nuovo disporre giuridicamente dei valori mobiliari, essa non può prestare più 
 te alla direzione o alla SICAV che, il giorno feriale stesso o quello successivo, essa
 potrà di nuovo disporre giuridicamente dei valori mobiliari prestati, essa potrà dare
 in prestito la totalità di ogni genere che può essere oggetto di un prestito.
+
+2
+
+Investimenti collettivi. O FINMA
+
 Art. 7
+
+951.312
 
 Contenuto minimo del contratto quadro standardizzato
 
@@ -119,13 +138,6 @@ li in vigore.
 
 quali i valori mobiliari possono essere in linea di principio dati in prestito come pure
 i valori mobiliari che sono esclusi dal prestito.
-
-2
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 3 Nel contratto quadro standardizzato la direzione o la SICAV convengono con il
 
 mutuatario o con l’intermediario che:
@@ -139,8 +151,7 @@ il valore delle garanzie deve corrispondere in ogni momento ad almeno il
 105 per cento del valore venale dei valori mobiliari prestati o al 102 per cento quando le garanzie sono costituite da:
 1. liquidità, o
 2. valori mobiliari a interesse fisso o variabile cui un’agenzia di rating
-riconosciuta dall’autorità di vigilanza ha attribuito un rating attuale sul
-lungo termine di almeno «AAA», «Aaa» o equivalente;
+riconosciuta dalla FINMA6 ha attribuito un rating attuale sul lungo termine di almeno «AAA», «Aaa» o equivalente;
 
 c.
 
@@ -168,6 +179,8 @@ Garanzie
 
 1 Come garanzie sono ammesse:
 
+6
+
 a.
 
 le liquidità;
@@ -177,7 +190,18 @@ b.
 gli investimenti collettivi che investono esclusivamente in liquidità o in
 strumenti del mercato monetario e dispongono di un rating attuale sul lungo
 termine di almeno «AAA», «Aaa» o equivalente di un’agenzia di rating
-riconosciuta dall’autorità di vigilanza;
+riconosciuta dalla FINMA;
+
+Nuova espressione giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta mod. è tenuto conto in tutto
+il presente testo.
+
+3
+
+951.312
+
+Istituti di credito
 
 c.
 
@@ -185,20 +209,15 @@ i valori mobiliari a interesse fisso o variabile della Confederazione, dei Canto
 
 d.
 
-i valori mobiliari a interesse fisso o variabile cui un’agenzia di rating riconosciuta dall’autorità di vigilanza ha attribuito un rating attuale sul lungo termine di almeno «A-», «A3» o equivalente;
+i valori mobiliari a interesse fisso o variabile cui un’agenzia di rating riconosciuta dalla FINMA ha attribuito un rating attuale sul lungo termine di almeno «A-», «A3» o equivalente;
 
 e.
 
 lettere di credito irrevocabili (letters of credit) di banche terze, cui
-un’agenzia di rating riconosciuta dall’autorità di vigilanza ha attribuito un
-rating attuale sul lungo termine di almeno «A-», «A3» o equivalente;
+un’agenzia di rating riconosciuta dalla FINMA ha attribuito un rating attuale
+sul lungo termine di almeno «A-», «A3» o equivalente;
 
-3
-
-951.312
 f.
-
-Credito
 
 le azioni, negoziate in borsa o su un altro mercato regolamentato aperto al
 pubblico in Svizzera, in uno Stato membro dell’Unione europea, in uno
@@ -229,6 +248,9 @@ Obblighi particolari della banca depositaria
 
 Per l’esecuzione dei prestiti di valori mobiliari, la banca depositaria deve adempiere
 i seguenti obblighi:
+
+4
+
 a.
 
 informare regolarmente la direzione o la SICAV sulle operazioni di prestito
@@ -240,7 +262,7 @@ calcolare almeno una volta al mese le commissioni scadute;
 
 c.
 
-provvedere a garantire un’esecuzione sicura e conforme al contratto dei presti di valori mobiliari e verificare in particolare il rispetto delle esigenze
+provvedere a garantire un’esecuzione sicura e conforme al contratto dei prestiti di valori mobiliari e verificare in particolare il rispetto delle esigenze
 concernenti le garanzie;
 
 d.
@@ -248,8 +270,12 @@ d.
 compiere anche durante le operazioni di prestito di valori mobiliari gli atti
 di amministrazione che le incombono sulla base del regolamento deposito
 e esercitare tutti i diritti collegati ai valori mobiliari dati in prestito nella
-misura in cui non sono stati ceduti conformemente al contratto quadro standardizzato.
 
+Investimenti collettivi. O FINMA
+
+951.312
+
+misura in cui non sono stati ceduti conformemente al contratto quadro standardizzato.
 Art. 10
 
 Inventario, conto patrimoniale, rispettivamente bilancio, computo
@@ -259,19 +285,12 @@ sulle limitazioni d’investimento
 
 nio del fondo in valori mobiliari con l’indicazione «prestati» e anche inclusi nel
 conto patrimoniale, rispettivamente nel bilancio.
-
-4
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 2 I valori mobiliari dati in prestito devono sempre essere presi in considerazione ai
 
 fini dell’osservanza delle limitazioni d’investimento legali e regolamentari.
 
 Sezione 2: Pensione di valori mobiliari («repo, reverse repo»)
-(art. 55 cpv. 1 lett. b LICol e art. 76 OICol3)
+(art. 55 cpv. 1 lett. b LICol e art. 76 OICol7)
 
 Art. 11
 
@@ -315,7 +334,17 @@ diario un contratto quadro relativo alle operazioni di pensione.
 3 La direzione o la SICAV disciplina in una direttiva interna le operazioni di pensio-
 
 ne. Tale direttiva deve essere aggiornata almeno una volta l’anno.
+
+7
+
+RS 951.311
+
+5
+
+951.312
 Art. 13
+
+Istituti di credito
 
 Controparti o intermediari ammessi
 
@@ -326,17 +355,7 @@ mobiliari riconosciuti che garantiscono un’esecuzione ineccepibile delle opera
 di pensione.
 2 La direzione o la SICAV deve ottenere il consenso scritto della banca depositaria
 
-quando quest’ultima non partecipa alle operazioni di pensione né in quanto controparte né in quanto intermediario. La banca depositaria può rifiutare il proprio con3
-
-RS 951.311
-
-5
-
-951.312
-
-Credito
-
-senso unicamente nel caso in cui non è garantito ch’essa possa adempiere ai suoi
+quando quest’ultima non partecipa alle operazioni di pensione né in quanto controparte né in quanto intermediario. La banca depositaria può rifiutare il proprio consenso unicamente nel caso in cui non è garantito ch’essa possa adempiere ai suoi
 obblighi legali e contrattuali di regolamento, di deposito, d’informazione e di controllo.
 Art. 14
 
@@ -361,8 +380,8 @@ i valori mobiliari a interesse fisso o variabile della Confederazione, dei Canto
 
 b.
 
-i valori mobiliari a interesse fisso o variabile cui un’agenzia di rating riconosciuta dall’autorità di vigilanza ha attribuito un rating attuale a lungo termine
-di almeno «A-», «A3» o equivalente.
+i valori mobiliari a interesse fisso o variabile cui un’agenzia di rating riconosciuta dalla FINMA ha attribuito un rating attuale a lungo termine di almeno
+«A-», «A3» o equivalente.
 
 2 Qualora il rating di un emittente, rispettivamente dei valori mobiliari acquistati o di
 
@@ -383,7 +402,14 @@ zioni di pensione devono poter essere disdetti in ogni momento.
 2 Se un termine di disdetta è stato convenuto, la sua durata non può superare i dieci
 
 giorni feriali bancari.
+
+6
+
+Investimenti collettivi. O FINMA
+
 Art. 17
+
+951.312
 
 Volume e durata del repo
 
@@ -396,13 +422,6 @@ di operazioni di pensione.
 
 mente alla direzione o alla SICAV che, il giorno bancario feriale stesso o quello
 successivo, essa potrà di nuovo disporre giuridicamente dei valori mobiliari messi in
-
-6
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 pensione, essa può mettere in pensione la totalità di ogni genere che può oggetto di
 una messa in pensione.
 Art. 18
@@ -449,7 +468,12 @@ il cedente è responsabile nei confronti del cessionario:
 da versare secondo l’articolo 18 durante il periodo di pensione, e
 2. del riacquisto conforme al contratto dei valori mobiliari dati in pensione.
 
+7
+
+951.312
 c.
+
+Istituti di credito
 
 è escluso il rischio di compensazione dei crediti in denaro e in titoli derivante da operazioni di pensione con crediti della controparte, rispettivamente
 dell’intermediario.
@@ -460,13 +484,6 @@ Obblighi particolari della banca depositaria
 
 Nell’espletamento delle operazioni di pensione, la banca depositaria deve adempiere
 ai seguenti obblighi particolari:
-
-7
-
-951.312
-
-Credito
-
 a.
 
 provvedere all’esecuzione sicura e conforme al contratto dell’operazione di
@@ -490,7 +507,7 @@ Repo quali assunzione di credito
 
 1 La conclusione di repo equivale per i fondi in valori mobiliari a un’assunzione di
 
-credito ai sensi dell’articolo 77 capoverso 2 OICol4.
+credito ai sensi dell’articolo 77 capoverso 2 OICol8.
 2 Gli impegni in denaro derivanti da repo come pure eventuali altri crediti assunti
 
 devono ottemperare insieme alle limitazioni giuridiche e regolamentari in materia di
@@ -506,7 +523,7 @@ Delimitazione dei rever repo rispetto alla concessione di crediti
 
 1 La conclusione di reverse repo non è considerata concessione di credito ai sensi
 
-dell’articolo 77 capoverso 1 OICol5.
+dell’articolo 77 capoverso 1 OICol9.
 2 I crediti in denaro derivanti dalla conclusione di reverse repo sono considerati delle
 
 liquidità ai sensi dell’articolo 75 OICol.
@@ -517,6 +534,19 @@ Computo sulle limitazioni d’investimento
 1 I valori mobiliari venduti mediante repo devono continuare a essere presi in consi-
 
 derazione ai fini dell’osservanza delle limitazioni d’investimento legali e regolamentari.
+
+8
+9
+
+8
+
+RS 951.311
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
+951.312
+
 2 I crediti in denaro acquisiti mediante riverse repo devono essere presi in considera-
 
 zione ai fini dell’osservanza delle limitazioni d’investimento legali e regolamentari.
@@ -529,18 +559,6 @@ economico
 
 patrimonio del fondo in valori mobiliari con l’indicazione «messi in pensione» e
 inclusi nel conto patrimoniale, rispettivamente nel bilancio.
-4
-5
-
-8
-
-RS 951.311
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 2 Gli impegni in denaro derivanti da repo devono figurare nel conto patrimoniale,
 rispettivamente nel bilancio sotto la posta «Impegni da operazioni di pensione» al
 valore calcolato al momento della loro valutazione, partendo dal presupposto di uno
@@ -561,7 +579,7 @@ sviluppo lineare del loro valore.
 «Redditi da reverse repo» del conto economico.
 
 Sezione 3: Strumenti finanziari derivati
-(art. 56 cpv. 3 LICol e art. 72 OICol6)
+(art. 56 cpv. 3 LICol e art. 72 OICol10)
 
 Art. 25
 
@@ -570,9 +588,12 @@ Definizioni
 1 Sono considerati strumenti finanziari derivati (derivati) ai sensi dell’articolo 56
 
 LICol, gli strumenti il cui valore dipende da investimenti ai sensi dell’articolo 70
-capoverso 1 lettere a–d OICol7 o da indici finanziari, da tassi d’interesse, di crediti,
+capoverso 1 lettere a–d OICol11 o da indici finanziari, da tassi d’interesse, di crediti,
 da tassi di cambio o da valute.
 2 I derivati possono essere configurati come:
+
+10
+11
 
 a.
 
@@ -590,13 +611,21 @@ d.
 
 cartevalori (warrant) o diritti valori;
 
+RS 951.311
+RS 951.311
+
+9
+
+951.312
+
+Istituti di credito
+
 3 Possono essere negoziati in borsa o su un altro mercato regolamentato aperto al
 
 pubblico o conclusi OTC (over-the-counter).
 4 Ai fini della presente sezione si intende per:
 
-6
-7
+10
 
 a.
 
@@ -607,15 +636,6 @@ b.
 
 delta: variazione del prezzo di un’opzione a fronte della variazione di
 un’unità del valore base (sensitività);
-
-RS 951.311
-RS 951.311
-
-9
-
-951.312
-
-Credito
 
 c.
 
@@ -632,7 +652,7 @@ dal valore del sottostante;
 d.
 
 aumentanti l’impegno: impegno in derivati che per effetto economico è
-comparabile all’acquisto di un valore di base (p. es. acquisto di un opzione
+comparabile all’acquisto di un valore di base (p. es. acquisto di un'opzione
 call, acquisto di un future, vendita di un opzione put, scambio del pagamento
 dell’interesse variabile contro il pagamento dell’interesse fisso o la conclusione di un credit default swap in qualità di garante);
 
@@ -667,7 +687,14 @@ j.
 
 valore contrattuale:
 1. per uno swap, il prodotto del valore nominale del sottostante e del moltiplicatore,
-2. per tutti gli altri derivati, il prodotto del valore venale del sottostante e
+
+Investimenti collettivi. O FINMA
+
+2.
+
+951.312
+
+per tutti gli altri derivati, il prodotto del valore venale del sottostante e
 del moltiplicatore;
 
 k.
@@ -681,12 +708,6 @@ moltiplicatore: numero del sottostante contenuti in un contratto di derivati
 (entità del contratto);
 
 m. OTC (over-the-counter): operazioni fuori borsa o al di fuori di un altro mercato regolamentato aperto al pubblico;
-10
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 n.
 
 path dependent: dipendenza del derivato dal corso globale del sottostante
@@ -745,7 +766,13 @@ può superare 210 per cento del patrimonio netto.
 4 La direzione o la SICAV si assicura che può soddisfare in ogni momento gli obbli-
 
 ghi di pagamento e consegna contratti con i derivati.
+
+11
+
+951.312
 Art. 27
+
+Istituti di credito
 
 Condizioni per l’utilizzo di derivati
 
@@ -764,12 +791,8 @@ c.
 
 le persone incaricate dell’esecuzione e della sorveglianza sono qualificate e
 possono comprendere e verificare in ogni tempo il funzionamento dei derivati utilizzati; e
-11
 
-951.312
 d.
-
-Credito
 
 dispongono, in particolare per il controllo dei rischi, la gestione dei rischi e
 per la valutazione dei mezzi tecnici atti a garantire un utilizzo regolare.
@@ -778,6 +801,8 @@ per la valutazione dei mezzi tecnici atti a garantire un utilizzo regolare.
 
 derivati. Tale direttiva dovrà essere aggiornata almeno una volta l’anno.
 3 La direttiva interna regolamenta i punti seguenti:
+
+12
 
 a.
 
@@ -811,7 +836,11 @@ politica dei rischi:
 – si compensano posizioni opposte, e
 – se si coprono degli impegni di consegna fisica con altri investimenti;
 
+Investimenti collettivi. O FINMA
+
 d.
+
+951.312
 
 esecuzione e valutazione:
 1. la documentazione delle operazioni,
@@ -825,14 +854,8 @@ Fondi multicomparto, prodotti strutturati e warrants
 1 Le disposizioni della presente sezione si applicano ai fondi in valori mobiliari
 
 individuali o a ogni comparto, nel caso di un fondo multicomparto.
-
-12
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 2 In presenza di un prodotto strutturato, i relativi sottostanti e emittenti devono
+
 essere presi in considerazione del quadro del rispetto delle prescrizioni legali e
 regolamentari in materia di ripartizione dei rischi.
 3 Se un prodotto strutturato contiene una o più componenti derivate, esse devono
@@ -848,7 +871,7 @@ Derivati creditizi
 
 1 Un derivato creditizio ad aumento dell’impegno non è considerato una fideiussione
 
-ai sensi dell’articolo 77 capoverso 1 lettera a OICol8.
+ai sensi dell’articolo 77 capoverso 1 lettera a OICol12.
 2 Il debitore di riferimento di un derivato creditizio deve avere in essere dei titoli di
 
 partecipazione o diritti di credito o dei diritti valori che sono negoziati in borsa o su
@@ -875,11 +898,20 @@ II, i derivati esotici devono essere ponderati, per la conversione nel rispettiv
 elevato possibile (valore assoluto). Inoltre deve essere coperto come segue:
 a.
 
+12
+
 con delta massimo positivo, il derivato esotico deve essere ponderato con il
 delta massimo ed essere costantemente coperto da dei mezzi prossimi a
 liquidità ai sensi dell’articolo 37 capoverso 5;
 
+RS 951.311
+
+13
+
+951.312
 b.
+
+Istituti di credito
 
 con delta minimo negativo, il derivato esotico deve essere ponderato con il
 delta minimo e essere costantemente coperto da corrispondenti valori base.
@@ -893,17 +925,7 @@ ponderato, rispettando i limiti massimi legali e regolamentari (art. 48 cpv. 1),
 questo delta massimo. Se il delta minimo del derivato esotico è negativo, il derivato
 esotico deve essere ponderato rispettando i limiti minimi regolamentari (art. 48
 cpv. 2), con questo delta minimo.
-
-8
-
-RS 951.311
-
-13
-
-951.312
 Art. 31
-
-Credito
 
 Conclusione del contratto
 
@@ -942,6 +964,9 @@ un’operazione di compensazione in ogni momento e al valore venale.
 4 Se per un derivato concluso fuori borsa (OTC) non è disponibile un prezzo di
 
 mercato:
+
+14
+
 a.
 
 il prezzo deve essere verificato in ogni momento partendo dal valore venale
@@ -960,17 +985,18 @@ c.
 la conclusione del contratto e la determinazione del prezzo devono essere
 documentate in modo comprensibile.
 
+Investimenti collettivi. O FINMA
+
 Art. 33
+
+951.312
 
 Solvibilità
 
 1 Per le operazioni fuori borsa (OTC), la controparte o il suo garante deve presentare
 
-il seguente rating minimo attuale attribuito da un’agenzia di rating riconosciuta
-dall’autorità di vigilanza:
-
-14
-
+il seguente rating minimo attuale attribuito da un’agenzia di rating riconosciuta dalla
+FINMA:
 a.
 
 per impegni fino ad un anno, il più elevato rating a breve termine («P1» o
@@ -980,10 +1006,6 @@ b.
 
 per impegni superiori ad un anno, un rating a lungo termine di almeno «A-»,
 «A3» o equivalente.
-
-Investimenti collettivi – O della CFB
-
-951.312
 
 2 Qualora il rating di una controparte o di un garante scenda al di sotto del minimo
 
@@ -1025,12 +1047,18 @@ Procedura di calcolo dei rischi
 ci Commitment I o Commitment II.
 2 Per i fondi in valori mobiliari complessi, essa applica l’approccio per modello e
 
-effettua delle simulazioni di crisi. L’approvazione dell’autorità di vigilanza è necessario.
+effettua delle simulazioni di crisi. L’approvazione della FINMA è necessario.
 3 La direzione o la SICAV armonizza le procedure di calcolo del rischio applicate in
 
 funzione degli obiettivi e della politica d’investimento come pure del profilo di
 rischi di ogni fondo in valori mobiliari.
+
+15
+
+951.312
 Art. 37
+
+Istituti di credito
 
 Approccio Commitment I
 
@@ -1041,13 +1069,6 @@ consentito unicamente l’utilizzo di derivati in senso stretto.
 
 stanti corrispondenti. Se il delta è calcolato, può essere preso in considerazione per il
 calcolo dei sottostanti necessari. L’articolo 45 capoverso 3, è applicabile per analogia.
-
-15
-
-951.312
-
-Credito
-
 3 Una copertura mediante altri investimenti è permessa se il derivato a riduzione di
 
 impegno si fonda su un indice calcolato da un istituto esterno e indipendente.
@@ -1061,7 +1082,7 @@ liquidità.
 
 a.
 
-le liquidità ai sensi dell’articolo 75 OICol9;
+le liquidità ai sensi dell’articolo 75 OICol13;
 
 b.
 
@@ -1112,7 +1133,17 @@ delta. Se il delta non è calcolato, un delta di uno deve essere applicato.
 
 2 Le posizioni opposte in derivati dello stesso sottostante e in investimenti nello
 
-stesso sottostante possono essere compensati. Le posizioni opposte di diversi sottostanti possono essere compensate solo sei loro rischi, quali quelli di mercato, di
+stesso sottostante possono essere compensati. Le posizioni opposte di diversi sotto13
+
+16
+
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
+951.312
+
+stanti possono essere compensate solo sei loro rischi, quali quelli di mercato, di
 credito e di cambio sono simili e altamente correlati.
 3 Le opzioni call vendute come pure le opzioni put acquistate possono essere incluse
 
@@ -1122,16 +1153,6 @@ nella compensazione solo se il loro delta è stato calcolato.
 mercato, di credito e di cambio. Se un derivato comprende più categorie di rischio,
 esso deve essere imputato con il proprio equivalente di sottostante in ognuna di tali
 categorie di rischio.
-9
-
-16
-
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-951.312
-
 5 Per ogni categoria di rischio, l’importo assoluto degli equivalenti dei sottostanti dei
 
 derivati di un fondo in valori mobiliare devono essere sommati. È riservata la compensazione reciproca ai sensi del capoverso 2. In nessuna delle tre categorie di
@@ -1177,10 +1198,17 @@ b.
 
 un periodo di detenzione di 20 giorni lavorativi.
 
-3 Il periodo di osservazione per la previsione delle modifiche future, rispettivamente
+3 Il periodo di osservazione per l'audit delle modifiche future, rispettivamente della
 
-della volatilità dei fattori di rischio, ivi compresa la correlazione fra gli stessi, su
-quale il quale il calcolo della VAR si basa, deve essere almeno di un anno.
+volatilità dei fattori di rischio, ivi compresa la correlazione fra gli stessi, su quale il
+quale il calcolo della VAR si basa, deve essere almeno di un anno.
+
+17
+
+951.312
+
+Istituti di credito
+
 4 La VAR prende in considerazione il rischio di fluttuazione del tasso di interesse, il
 rischio di cambio, il rischio di corso delle azioni e il rischio materie prime. Inoltre
 vanno considerati:
@@ -1196,12 +1224,7 @@ residuali, di rischi di evento speciale e i rischi di inadempimento.
 
 5 I calcoli devono essere documentati in modo comprensibile.
 
-17
-
-951.312
 Art. 41
-
-Credito
 
 c. Portafoglio comparativo
 
@@ -1233,8 +1256,8 @@ rappresentativo degli obbiettivi di investimento, della politica di investimento
 
 5 Se in ragione degli obiettivi di investimento specifici e della politica di investimen-
 
-to di un fondo in valori mobiliari non è possibile costituire un portafoglio comparativo rappresentativo, il limite della VAR deve essere concordato con l’autorità di
-vigilanza. Tale limite va menzionato nel prospetto e nel prospetto semplificato.
+to di un fondo in valori mobiliari non è possibile costituire un portafoglio comparativo rappresentativo, il limite della VAR deve essere concordato con la FINMA.
+Tale limite va menzionato nel prospetto e nel prospetto semplificato.
 Art. 42
 
 d. Controllo del modello di calcolo del rischio
@@ -1246,27 +1269,23 @@ effettive del valore netto di inventario nel corso di una giornata di negoziazio
 devono essere paragonate quotidianamente con la VAR calcolata il medesimo giorno (backtesting).
 2 Il paragone deve essere documentato in modo comprensibile.
 3 Il campione si compone di 250 osservazioni realizzate in precedenza.
-4 Se
-
-il modello di calcolo dei rischi si dimostra impraticabile nel backtesting,
-l’ufficio di revisione e l’autorità di vigilanza devono essere informati immediatamente.
-
-5 Se più di sei eccezioni appaiono nel backtesting, l’idoneità del modello di calcolo
-
-deve essere verificata e l’ufficio di revisione nonché l’autorità di vigilanza devono
-essere informate immediatamente.
-6 Nel caso di inidoneità, l’autorità di sorveglianza può esigere una regolarizzazione
-
-rapida delle insufficienze del modello e ordinare una limitazione supplementare del
-rischio.
 
 18
 
-Investimenti collettivi – O della CFB
-
-Art. 43
+Investimenti collettivi. O FINMA
 
 951.312
+
+4 Se il modello di calcolo dei rischi si dimostra impraticabile nel backtesting, la
+
+società di audit14 e la FINMA devono essere informate immediatamente.
+5 Se più di sei eccezioni appaiono nel backtesting, l’idoneità del modello di calcolo
+
+deve essere verificata e la società di audit nonché la FINMA devono essere informate immediatamente.
+6 Nel caso di inidoneità, la FINMA può esigere una regolarizzazione rapida delle
+
+insufficienze del modello e ordinare una limitazione supplementare del rischio.
+Art. 43
 
 e. Simulazione di crisi
 
@@ -1286,13 +1305,13 @@ Art. 44
 
 f. Deroghe e modifiche
 
-1 L’autorità di vigilanza può autorizzare deroghe alle prescrizioni degli articoli 39–43.
+1 La FINMA può autorizzare deroghe alle prescrizioni degli articoli 39–43.
 2 Essa può autorizzare altri modelli di calcolo dei rischi se garantiscono una prote-
 
 zione adeguata.
 3 Se sono previste delle modifiche del modello del calcolo dei rischi, del backte-
 
-sting o delle simulazioni di crisi, esse vanno sottoposte preventivamente all’ autorizzazione dell’autorità di vigilanza.
+sting o delle simulazioni di crisi, esse vanno sottoposte preventivamente all’ autorizzazione della FINMA.
 Art. 45
 
 Copertura dell’impegno di consegna fisica
@@ -1301,6 +1320,8 @@ Copertura dell’impegno di consegna fisica
 
 il derivato deve essere coperto con il rispettivo sottostante.
 2 Una copertura di impegno di consegna fisica con altri investimenti è autorizzata se:
+
+14
 
 a.
 
@@ -1314,6 +1335,16 @@ gli investimenti e il sottostante sono altamente correlati e
 c.
 
 gli investimenti e i sottostanti sono altamente liquidi e a una richiesta di consegna possono essere acquistati o venduti in ogni momento.
+Nuova espressione giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta mod. è tenuto conto in tutto il
+presente testo.
+
+19
+
+951.312
+
+Istituti di credito
 
 3 La direzione o la SICAV deve poter disporre in ogni tempo e senza restrizioni di
 tali sottostanti o investimenti.
@@ -1329,13 +1360,6 @@ Copertura dell’impegno di pagamento
 
 quest’ultimo deve essere coperto in permanenza con dei mezzi prossimi alle liquidità
 ai sensi dell’articolo 37 capoverso 5.
-
-19
-
-951.312
-
-Credito
-
 2 Per i fondi in valori mobiliari che applicano l’approccio Commitment II o
 l’approccio per modelli, sono riconosciuti anche quali coperture:
 
@@ -1371,7 +1395,7 @@ Prescrizioni generali di conteggio
 (limiti massimi e minimi) devono essere presi in considerazione:
 a.
 
-gli investimenti (compresi i derivati) ai sensi dell’articolo 70 OICol10;
+gli investimenti (compresi i derivati) ai sensi dell’articolo 70 OICol15;
 
 b.
 
@@ -1385,6 +1409,16 @@ i crediti nei confronti delle controparti risultanti da operazioni OTC.
 3 Se una restrizione di investimento e violata a causa della modifica del delta, in
 
 deroga all’articolo 67 capoverso 2 OICol, l’ordine legale deve essere ristabilito al
+15
+
+20
+
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
+951.312
+
 più tardi entro tre giorni lavorativi bancari salvaguardando gli interessi degli investitori.
 Art. 48
 
@@ -1394,11 +1428,6 @@ Conteggio dei derivati
 
 delle prescrizioni sulla ripartizione del rischio, i derivati devono essere considerati
 come segue:
-
-10
-
-20
-
 a.
 
 per futures e forwards acquistati o la parte aumentante l’impegno degli
@@ -1408,12 +1437,6 @@ b.
 
 per futures e forwards venduti o la parte diminuente l’impegno degli swap: il
 prodotto del numero di contratti (negativo) per il valore del contratto;
-
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-951.312
 
 c.
 
@@ -1473,7 +1496,13 @@ le opzioni put vendute non vanno considerate.
 
 d’impegno è consentito scendere temporaneamente al di sotto di un limite minimo,
 salvaguardando gli interessi degli investitori.
+
+21
+
+951.312
 Art. 49
+
+Istituti di credito
 
 Conteggio dei crediti nei confronti delle controparti
 
@@ -1486,18 +1515,7 @@ sicurezza del 5 percento.
 relativi a operazioni su derivati con la stessa controparte possono essere compensati
 se con tale controparte è stato stipulato un accordo di compensazione (contratto di
 netting) che adempie i presupposti dell’articolo 12f dell’ordinanza del 17 maggio
-197211 sulle banche.
-
-11
-
-RS 952.02
-
-21
-
-951.312
-
-Credito
-
+197216 sulle banche.
 3 I crediti relativi a operazioni su derivati con una centrale di compensazione di una
 
 borsa o di un altro mercato regolamentato accessibile al pubblico non devono essere
@@ -1535,25 +1553,24 @@ prospetto e nel prospetto semplificato come pure nei documenti pubblicitari.
 
 prospetto semplificato.
 
+16
+
+22
+
+RS 952.02
+
+Investimenti collettivi. O FINMA
+
+951.312
+
 Capitolo 2: Altri fondi in investimenti tradizionali
 Art. 51
 1 Le prescrizioni per i fondi in valori mobiliari relative ai prestiti di valori mobiliari
 
 (art. 1 segg.), alle operazioni di pensione (art. 11 segg.) e ai derivati (art. 25 segg.)
 sono applicabili per analogia agli altri fondi in investimenti tradizionali.
-2 È fatto salvo l’articolo 100 OICol12.
-3 L’autorità di vigilanza può concedere delle deroghe a tali prescrizioni (art. 101
-OICol).
-
-12
-
-22
-
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-951.312
+2 È fatto salvo l’articolo 100 OICol17.
+3 La FINMA può concedere delle deroghe a tali prescrizioni (art. 101 OICol).
 
 Titolo 2: Contabilità, valutazione, rendiconto e obbligo di pubblicazione
 Capitolo 1: Contabilità
@@ -1569,7 +1586,7 @@ cano:
 a.
 
 le disposizioni sulla contabilità commerciale (art. 957–963 del Codice delle
-obbligazioni13, CO);
+obbligazioni18, CO);
 
 b.
 
@@ -1582,12 +1599,12 @@ immagine corrispondente alla reale situazione del patrimonio e dei risultati.
 3 Le transazioni comprese le operazioni fuori bilancio, devono essere rilevate imme-
 
 diatamente dopo la conclusione del contratto.
-4 Le
+4 Le transazioni devono essere registrate in modo che la società di audit e la FINMA
 
-transazioni devono essere registrate in modo che l’ufficio di Revisione e
-l’autorità di vigilanza possano ricostruirle e verificarle.
+possano ricostruirle e verificarle.
+5 I valori base vincolati a operazioni su strumenti finanziari derivati o a delle opera-
 
-5 I valori base vincolati a operazioni su strumenti finanziari derivati o a delle operazioni di pensione devono essere distinti nell’inventario.
+zioni di pensione devono essere distinti nell’inventario.
 6 La contabilità deve tenere conto delle esigenze del diritto fiscale.
 
 Art. 53
@@ -1597,6 +1614,9 @@ Unità di conto
 
 1 Una valuta estera può essere designata quale unità di conto:
 
+17
+18
+
 a.
 
 nel regolamento del fondo o dei suoi comparti;
@@ -1605,7 +1625,15 @@ b.
 
 nel regolamento di investimento dei comparti della SICAV;
 
+RS 951.311
+RS 220
+
+23
+
+951.312
 c.
+
+Istituti di credito
 
 nel contratto della società in accomandita per investimenti collettivi di capitale.
 
@@ -1613,21 +1641,11 @@ nel contratto della società in accomandita per investimenti collettivi di capit
 
 è l’unità di conto del conto globale ai sensi dell’articolo 71 e la procedura di conversione.
 
-13
-
-RS 220
-
-23
-
-951.312
-
-Credito
-
 Sezione 2: Investimenti collettivi aperti
 Art. 54
 
 Comparti e classi di quote
-(art. 92–94 LICol e art. 112–113 OICol14)
+(art. 92–94 LICol e art. 112–113 OICol19)
 
 1 Nel caso di investimenti collettivi di capitale multicompartimentali, le disposizioni
 
@@ -1677,32 +1695,31 @@ ratamente.
 3 La banca depositaria registra separatamente le emissioni e il riscatto di certificati di
 
 quote.
+
+19
+
+24
+
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
 Art. 56
 
+951.312
+
 Fondi immobiliari
-(art. 59 cpv. 1 lett. b e 83 LICol, art. 86 cpv. 3 lett. b e art. 93 OICol15)
+(art. 59 cpv. 1 lett. b e 83 LICol, art. 86 cpv. 3 lett. b e art. 93 OICol20)
 
 1 I fondi immobiliari e le società immobiliari di loro proprietà devono chiudere
 
-l’esercizio contabile lo stesso giorno. L’autorità di sorveglianza può accordare
-deroghe se l’allestimento di una contabilità consolidata è garantito.
+l’esercizio contabile lo stesso giorno. La FINMA può accordare deroghe se
+l’allestimento di una contabilità consolidata è garantito.
 2 Le imposte relative alla eventuale liquidazione di un fondo immobiliare devono
 
 essere prese in considerazione nel calcolo del valore netto di inventario (imposte
 immobiliari e se del caso diritti di mutazione).
 3 In una misura economicamente appropriata, gli ammortamenti su immobili, compresi gli accessori, possono essere addebitati al conto economico.
-
-14
-15
-
-24
-
-RS 951.311
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-951.312
 
 Capitolo 2: Valutazione
 Sezione 1: Disposizioni comuni
@@ -1717,8 +1734,8 @@ Art. 58
 Private Equity
 (art. 88 cpv. 2 e 108 LICol)
 
-1 La valutazione degli investimenti in Private Equity deve essere fatta conformemente a standard internazionali riconosciuti o a altri standard approvati dall’autorità di
-sorveglianza, sempreché la valutazione non sia regolata nella presente ordinanza.
+1 La valutazione degli investimenti in Private Equity deve essere fatta conformemente a standard internazionali riconosciuti o a altri standard approvati dalla FINMA,
+sempreché la valutazione non sia regolata nella presente ordinanza.
 2 Gli standard applicati devono essere descritti dettagliatamente nel prospetto o nel
 
 regolamento.
@@ -1735,6 +1752,17 @@ ammortamenti economicamente necessari.
 2 I costi di costituzione e di organizzazione della SICAV possono essere portati
 
 all’attivo. Essi devono essere ammortizzati linearmente su un periodo di cinque anni.
+
+20
+
+RS 951.311
+
+25
+
+951.312
+
+Istituti di credito
+
 3 I principi di valutazione degli attivi fissi materiali o immateriali devono essere
 
 pubblicati nella rubrica informazioni supplementari. Se sono modificati, devono
@@ -1748,13 +1776,7 @@ Società in accomandita per investimenti di capitali
 (art. 88 cpv. 2 e 108 LICol)
 
 Per la valutazione, gli articoli 57 a 59 si applicano per analogia.
-
-25
-
-951.312
 Art. 61
-
-Credito
 
 Società di investimento a capitale fisso (SICAF)
 (art. 117 LICol)
@@ -1800,8 +1822,11 @@ quest’ultimo deve essere pubblicato.
 patrimonio in Private Equity, le informazioni minime seguenti devono apparire ed
 essere strutturate, per ogni investimento, secondo il tipo e lo stadio di sviluppo, se
 superano il 2 per cento del patrimonio dell’investimento collettivo:
-
 26
+
+Investimenti collettivi. O FINMA
+
+951.312
 
 a.
 
@@ -1823,14 +1848,10 @@ e.
 
 entità degli impegni contratti (Commitments).
 
-Investimenti collettivi – O della CFB
-
 Art. 64
 
-951.312
-
 Filiali
-(art. 90 cpv. 1 LICol e 68 OICol16)
+(art. 90 cpv. 1 LICol e 68 OICol21)
 
 1 Se le filiali sono utilizzate per mettere in opera una politica di investimento, per la
 
@@ -1846,7 +1867,7 @@ Sezione 1: Conto annuale
 Art. 65
 
 SICAV
-(art. 36 cpv. 1 lett. b LICol e art. 68, 70, 86 e 99 OICol17)
+(art. 36 cpv. 1 lett. b LICol e art. 68, 70, 86 e 99 OICol22)
 
 1 Il conto economico della SICAV si compone del conto economico di ogni compar-
 
@@ -1867,6 +1888,18 @@ aziendale della SICAV.
 5 I conti annuali di uno o più comparti degli azionisti investitori scelti possono essere
 
 unicamente pubblicati con il conto globale della SICAV.
+21
+22
+
+RS 951.311
+RS 951.311
+
+27
+
+951.312
+
+Istituti di credito
+
 6 Il conto annuale fa parte del rapporto annuale che sostituisce il rapporto di gestione
 
 secondo il codice delle obbligazioni.
@@ -1877,25 +1910,12 @@ del conto economico
 (art. 91 LICol)
 
 I fondi di investimento e i comparti degli azionisti investitori, il conto patrimoniale, rispettivamente il bilancio e il conto economico devono essere pubblicati nel
-
-16
-17
-
-RS 951.311
-RS 951.311
-
-27
-
-951.312
-
-Credito
-
 rapporto annuale e semestrale e devono contenere almeno le voci previste negli
 articoli 67–71.
 Art. 67
 
 Fondi in valori mobiliari
-(art. 53–57 e 89 LICol e art. 70–85 OICol18)
+(art. 53–57 e 89 LICol e art. 70–85 OICol23)
 
 Il conto patrimoniale, rispettivamente il bilancio e il conto economico presentano
 almeno le seguenti voci:
@@ -1921,6 +1941,10 @@ almeno le seguenti voci:
 1.13
 1.14
 
+23
+
+28
+
 Averi in banca, compresi i piazzamenti fiduciari presso banche terze,
 suddividi in:
 Averi a vista
@@ -1945,13 +1969,15 @@ Patrimonio netto del fondo
 Numero di parti in circolazione
 Valore di inventario di ogni quota
 
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
+951.312
+
 2. Informazioni supplementari
 2.1
 2.1.1
-
-18
-
-28
 
 Derivati
 In caso di approccio Commitment I:
@@ -1964,26 +1990,7 @@ sottostante)
 b. Totale delle posizioni diminuenti gli impegni (equivalente del
 sottostante)
 
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
 2.1.2
-
-2.1.3
-
-2.2
-2.3
-2.4
-2.5
-2.5.1
-2.5.2
-2.5.3
-2.5.4
-2.6
-2.7
-
-951.312
 
 In caso di approccio Commitment II:
 l’importo e la percentuale del patrimonio netto del fondo
@@ -2014,11 +2021,33 @@ Portfolio Turnover Rate (PTR) conformemente agli standard professionali
 Indicazioni su Soft Commission Agreements
 Principi di valutazione e calcolo del valore netto di inventario
 
+2.1.3
+
+2.2
+2.3
+2.4
+2.5
+2.5.1
+2.5.2
+2.5.3
+2.5.4
+2.6
+2.7
+
 3. Conto economico
 3.1
 3.2
 3.3
 3.4
+
+Reddito degli averi in banca
+Reddito degli strumenti del mercato monetario
+Reddito della messa in pensione
+Redditi dei valori mobiliari, suddivisi in:
+
+29
+
+951.312
 3.4.1
 3.4.2
 3.4.3
@@ -2029,27 +2058,6 @@ Principi di valutazione e calcolo del valore netto di inventario
 3.8
 3.9
 3.10
-
-Reddito degli averi in banca
-Reddito degli strumenti del mercato monetario
-Reddito della messa in pensione
-Redditi dei valori mobiliari, suddivisi in:
-Obbligazioni, obbligazioni convertibili, obbligazioni a opzione nonché altri
-titoli e diritti di credito
-Prodotti strutturati
-Azioni a altri titoli e diritti di partecipazione, compresi redditi di delle
-azioni gratuite
-Quote di altri investimenti collettivi
-Redditi di altri investimenti
-Altri redditi
-Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi netti
-trascorsi
-Totale dei redditi, dedotti:
-Interessi passivi
-Spese di Revisione
-29
-
-951.312
 3.11
 3.11.1
 3.11.2
@@ -2063,9 +2071,23 @@ Spese di Revisione
 3.16
 3.17
 3.18
+Art. 68
 
-Credito
+Istituti di credito
 
+Obbligazioni, obbligazioni convertibili, obbligazioni a opzione nonché altri
+titoli e diritti di credito
+Prodotti strutturati
+Azioni a altri titoli e diritti di partecipazione, compresi redditi di delle
+azioni gratuite
+Quote di altri investimenti collettivi
+Redditi di altri investimenti
+Altri redditi
+Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi netti
+trascorsi
+Totale dei redditi, dedotti:
+Interessi passivi
+Spese di audit24
 Rimunerazioni regolamentari:
 Alla direzione
 Agli azionisti imprenditori
@@ -2079,11 +2101,8 @@ Utili e perdite di capitale realizzato
 Risultato economico
 Utili e perdite di capitale non realizzato
 Risultato economico globale
-
-Art. 68
-
 Fondi immobiliari
-(art. 58–67 e 89 LICol e art. 86–98 OICol19)
+(art. 58–67 e 89 LICol e art. 86–98 OICol25)
 
 Il conto patrimoniale, rispettivamente il bilancio e il conto economico contengono
 almeno le seguenti posizioni:
@@ -2091,6 +2110,30 @@ almeno le seguenti posizioni:
 1.1
 1.2
 1.3
+24
+
+25
+26
+
+30
+
+Cassa, averi postali26 e averi bancari a vista, compresi gli investimenti
+fiduciari presso banche terze
+Averi bancari a termine, compresi gli investimenti fiduciari presso banche
+terze
+Valori mobiliari a breve termine a interesse fisso, suddivisi in:
+Nuova espressione giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+RS 951.311
+Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con
+ragione sociale "Posta Svizzera SA" e della Postfinance in una società anonima di diritto
+privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai
+conti postali è divenuto privo d'oggetto.
+
+Investimenti collettivi. O FINMA
+
 1.3.1
 1.3.2
 1.4
@@ -2106,15 +2149,17 @@ almeno le seguenti posizioni:
 1.7
 1.8
 1.8.1
-19
+1.8.2
+1.8.3
+1.9
+1.10
+1.11
+1.12
+1.13
+1.14
 
-30
+951.312
 
-Cassa, averi postali e averi bancari a vista, compresi gli investimenti
-fiduciari presso banche terze
-Averi bancari a termine, compresi gli investimenti fiduciari presso banche
-terze
-Valori mobiliari a breve termine a interesse fisso, suddivisi in:
 Garanzie e progetti di costruzione (art. 90 OICol)
 Altri (art. 89 OICol)
 Immobili, suddivisi in:
@@ -2135,22 +2180,6 @@ Altri attivi
 Patrimonio globale del fondo, dedotti:
 Impegni, suddivisi in:
 Ipoteche e altri impegni garantiti da ipoteche
-
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-1.8.2
-1.8.3
-1.9
-1.10
-1.11
-1.12
-1.13
-1.14
-
-951.312
-
 Prestiti e crediti
 Altri impegni
 Quote degli azionisti di minoranza a società immobiliari
@@ -2178,9 +2207,6 @@ Valore di inventario di ogni quota
 2.6.8
 2.6.9
 2.6.10
-2.7
-2.8
-2.9
 
 Importo del conto ammortamenti degli immobili
 Importo del conto accantonamenti per riparazioni future
@@ -2198,11 +2224,21 @@ Reddito dei fondi propri
 Agio o disagio
 Performance
 Reddito degli investimenti
+31
+
+951.312
+2.7
+2.8
+
+Istituti di credito
+
 Informazione su derivati (art. 67 per analogia)
 Principi di valutazione e del calcolo del valore netto di inventario
 (metodo di stima, tasso di capitalizzazione e di sconto)
 Informazioni sul tasso effettivo di rimunerazione il cui tasso minimo è
 indicato nel regolamento
+
+2.9
 
 3. Conto economico
 3.1
@@ -2218,23 +2254,6 @@ indicato nel regolamento
 3.11
 3.11.1
 3.11.2
-
-Redditi dagli averi postali e bancari
-Redditi dei valori mobiliari a breve termine a interesse fisso
-Pigioni (redditi lordi)
-Interessi per il periodo di avviamento, portati all’attivo
-Altri redditi
-Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
-Totale dei redditi, dedotti:
-Interessi ipotecari e interessi di impegni garantiti da ipoteca
-Altri interessi passivi
-Manutenzione e riparazioni
-Amministrazione di immobili, suddivisa in:
-Spese per immobili
-Spese di amministrazione
-31
-
-951.312
 3.12
 3.13
 3.14
@@ -2253,9 +2272,24 @@ Spese di amministrazione
 3.22
 3.23
 
-Credito
+27
 
-Spese di stima e di Revisione
+32
+
+Redditi dagli averi postali27 e bancari
+Redditi dei valori mobiliari a breve termine a interesse fisso
+Pigioni (redditi lordi)
+Interessi per il periodo di avviamento, portati all’attivo
+Altri redditi
+Pagamenti dei sottoscrittori per acquisizione del diritto ai redditi trascorsi
+Totale dei redditi, dedotti:
+Interessi ipotecari e interessi di impegni garantiti da ipoteca
+Altri interessi passivi
+Manutenzione e riparazioni
+Amministrazione di immobili, suddivisa in:
+Spese per immobili
+Spese di amministrazione
+Spese di stima e di audit
 Ammortamenti degli immobili
 Accantonamenti per riparazioni future
 Rimunerazioni regolamentari versati:
@@ -2273,10 +2307,19 @@ Risultato economico
 Utile e perdite di capitale non realizzato
 Risultato economico globale
 
+Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con
+ragione sociale "Posta Svizzera SA" e della Postfinance in una società anonima di diritto
+privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai
+conti postali è divenuto privo d'oggetto.
+
+Investimenti collettivi. O FINMA
+
 Art. 69
 
+951.312
+
 Altri fondi
-(art. 68–71 e 89 LICol e art. 99–102 OICol20)
+(art. 68–71 e 89 LICol e art. 99–102 OICol28)
 
 Le prescrizioni concernenti la struttura minima per i fondi in valori mobiliari
 (art. 67) sono applicabili per analogia agli altri fondi. Esse comprendono inoltre gli
@@ -2285,7 +2328,7 @@ Art. 70
 
 Struttura minima del bilancio e del conto economico del comparto
 degli azionisti imprenditori
-(art. 53 segg. LICol e art. 68 OICol21)
+(art. 53 segg. LICol e art. 68 OICol29)
 
 1 I comparti degli azionisti imprenditori devono essere suddivisi in:
 
@@ -2298,7 +2341,7 @@ b.
 patrimonio di esercizio.
 
 2 Gli articoli 67–69 sono applicabili alla struttura degli investimenti.
-3 Gli articoli 663 e 663a CO22 sono applicabili per analogia al patrimonio di eser-
+3 Gli articoli 663 e 663a CO30 sono applicabili per analogia al patrimonio di eser-
 
 cizio. Le spese di costituzione di organizzazione devono essere indicate separatamente.
 4 Per le informazioni supplementari, l’articolo 663b CO è applicabile per analogia.
@@ -2309,18 +2352,6 @@ azionisti imprenditori devono essere pubblicati.
 
 detengono 5 per cento o più delle azioni devono essere menzionati nel rapporto
 annuale nel modo seguente:
-20
-21
-22
-
-32
-
-RS 951.311
-RS 951.311
-RS 220
-
-Investimenti collettivi – O della CFB
-
 a.
 
 nome o ragione sociale;
@@ -2335,14 +2366,12 @@ partecipazione espressa in percentuale.
 
 Art. 71
 
-951.312
-
 Conto globale della SICAV
 (art. 91 LICol)
 
 1 Il conto globale della SICAV si compone del bilancio, del conto economico e delle
 
-informazioni supplementari nonché di un allegato conformemente al CO23 e include
+informazioni supplementari nonché di un allegato conformemente al CO31 e include
 i comparti degli azionisti investitori e il comparto degli azionisti imprenditori.
 2 Per l’allestimento del bilancio e del conto economico, le posizioni degli azionisti
 
@@ -2352,6 +2381,22 @@ investitori devono essere sommate. La struttura deve rispettare gli articoli 67�
 bilancio e nel conto economico. Gli articoli 67–69 per gli investimenti nonché gli
 articoli 663 e 663a CO per il patrimonio di esercizio si applicano per analogia alla
 struttura delle posizioni.
+28
+29
+30
+31
+
+RS 951.311
+RS 951.311
+RS 220
+RS 220
+
+33
+
+951.312
+
+Istituti di credito
+
 4 Il conto globale della SICAV deve indicare i comparti degli azionisti investitori, il
 
 comparto degli azionisti imprenditori e il patrimonio totale della SICAV.
@@ -2377,8 +2422,6 @@ mento collettivo di capitale devono essere indicati per ogni gruppo o sotto grup
 rispetto al patrimonio globale dell’investimento collettivo di capitale.
 4 I valori mobiliari devono essere divisi nel modo seguente:
 
-23
-
 a.
 
 quelli quotati in borsa;
@@ -2388,17 +2431,9 @@ b.
 quelli quotati in borsa o su un altro mercato regolamentato accessibile al
 pubblico;
 
-RS 220
-
-33
-
-951.312
-
-Credito
-
 c.
 
-secondo l’articolo 70 capoverso 3 OICol24;
+secondo l’articolo 70 capoverso 3 OICol32;
 
 d.
 
@@ -2417,6 +2452,10 @@ Inventario di fondi immobiliari
 (art. 89 cpv. 1 lett. c e 90 LICol)
 
 1 L’inventario deve contenere almeno le posizioni seguenti:
+
+32
+
+34
 
 a.
 
@@ -2437,6 +2476,9 @@ proprietà per piani;
 e.
 
 terreni edificabili, compresi gli stabili da demolire e gli immobili in costruzione;
+RS 951.311
+
+Investimenti collettivi. O FINMA
 
 f.
 
@@ -2453,6 +2495,8 @@ quote in altri fondi immobiliari e società immobiliari;
 i.
 
 ipoteche e altri prestiti garantiti da ipoteche.
+
+951.312
 
 2 Per ogni immobile devono figurare le indicazioni seguenti:
 
@@ -2482,18 +2526,7 @@ tasso e la durata.
 5 Per ogni fondo immobiliare deve essere pubblicata una lista delle società immobi-
 
 liari loro appartenenti, indicante la partecipazione rispettiva.
-
-24
-
-34
-
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
 Art. 74
-
-951.312
 
 Lista degli acquisti, delle vendite e di altre operazioni
 (art. 89 cpv. 1 lett. e LICol)
@@ -2501,7 +2534,7 @@ Lista degli acquisti, delle vendite e di altre operazioni
 1 Qualsiasi
 
 modifica della composizione dell’investimento collettivo (acquisti,
-vendite, operazioni fuori bilancio, azioni gratuite, diritti preferenziali di sottoscriione, Splits, ecc.) deve essere pubblicata nel rapporto annuale. Ogni elemento del
+vendite, operazioni fuori bilancio, azioni gratuite, diritti preferenziali di sottoscrizione, Splits, ecc.) deve essere pubblicata nel rapporto annuale. Ogni elemento del
 patrimonio va indicato con precisione.
 
 2 Per i fondi immobiliari, ogni valore immobiliare acquistato o venduto deve essere
@@ -2530,6 +2563,11 @@ del patrimonio netto del fondo comprendente almeno le rubriche seguenti:
 a.
 
 patrimonio netto del fondo all’inizio dell’esercizio;
+35
+
+951.312
+
+Istituti di credito
 
 b.
 
@@ -2562,12 +2600,6 @@ rispettivamente nel conto economico e nel bilancio anche i dati dell’esercizio
 
 valore di inventario per quota degli ultimi tre esercizi. Il giorno di riferimento è
 l’ultimo giorno dell’esercizio.
-
-35
-
-951.312
-
-Credito
 
 Sezione 3:Utilizzo del risultato economico e distribuzioni
 Art. 77
@@ -2620,6 +2652,10 @@ Distribuzione
 1 Le distribuzioni intermedie di redditi sono autorizzate solo se previste nel regolamento.
 2 Gli utili di capitale possono essere distribuiti solo alle seguenti condizioni:
 
+36
+
+Investimenti collettivi. O FINMA
+
 a.
 
 la distribuzione deve essere prevista nel regolamento.
@@ -2632,23 +2668,19 @@ c.
 
 Non si tratta di distribuzione intermedia.
 
+951.312
+
 3 La distribuzione degli utili di capitale è ammessa, anche se vi sono state perdite
 
 negli esercizi contabili precedenti.
 4 L’attribuzione di una partecipazione agli utili non è ammessa.
-
-36
-
-Investimenti collettivi – O della CFB
-
-951.312
 
 Sezione 4: Obblighi di pubblicazione
 Art. 79
 
 Pubblicazioni del prezzo di emissione, del prezzo di riscatto,
 rispettivamente del valore netto di inventario
-(art. 26 cpv. 3 lett. h, 79, 80, 83 cpv. 4 LICol e art. 39 OICol25)
+(art. 26 cpv. 3 lett. h, 79, 80, 83 cpv. 4 LICol e art. 39 OICol33)
 
 1 Il prezzo d’emissione, il prezzo di riscatto, rispettivamente il valore netto di inven-
 
@@ -2677,7 +2709,7 @@ deve essere aggiunta.
 Art. 80
 
 Prospetto semplificato
-(art. 76 LICol e 107 OICol26)
+(art. 76 LICol e 107 OICol34)
 
 1 Gli investimenti collettivi o i loro comparti con più classi di quote devono pubbli-
 
@@ -2690,6 +2722,17 @@ pubblicate per ogni comparto.
 3 Gli investimenti collettivi o i loro comparti con più classi di quote pubblicano le
 
 informazioni di tutte le classi nello stesso prospetto semplificato.
+33
+34
+
+RS 951.311
+RS 951.311
+
+37
+
+951.312
+
+Istituti di credito
 
 Capitolo 5: Presentazione dei conti di investimenti collettivi chiusi
 Art. 81
@@ -2700,23 +2743,10 @@ Società in accomandita per investimenti collettivi di capitale
 1 La presentazione dei conti deve essere effettuata, per analogia, conformemente alle
 
 disposizioni concernenti gli investimenti collettivi aperti.
-
-25
-26
-
-RS 951.311
-RS 951.311
-
-37
-
-951.312
-
-Credito
-
 2 Le partecipazioni detenute esclusivamente a fini di investimento non devono essere
+
 consolidate, indipendentemente dalla percentuale di voto e di capitale detenuta
 nell’impresa.
-
 Art. 82
 
 SICAF
@@ -2725,300 +2755,88 @@ SICAF
 1 La presentazione dei conti della chiusura individuale va effettuata, per analogia,
 
 conformemente alle disposizioni concernenti gli investimenti collettivi aperti.
-2 L’obbligo di consolidamento si adempie secondo il CO27. Il consolidamento può
+2 L’obbligo di consolidamento si adempie secondo il CO35. Il consolidamento può
 
 effettuarsi secondo standard internazionali riconosciuti.
 
-Titolo 3: Revisione e rapporto di Revisione
-Capitolo 1: Revisione
-Sezione 1: Principi
+Titolo 3: Audit36 e rapporto di audit37
+Capitolo 1:38 Audit
 Art. 83
 
-Ripartizione in revisione dei conti annuali e revisione di sorveglianza e estensione della revisione
-(art. 128 cpv. 5 LICol)
+Ripartizione in audit dei conti annuali e audit di sorveglianza e
+estensione dell'audit
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari39)40
 
-1 Le revisioni annuali ai sensi dell’articolo 128 capoverso 1 LICol sono ripartite
+1 Gli audit annuali ai sensi dell’articolo 128 capoverso 1 LICol sono ripartite in audit
+dei conti annuali e audit di sorveglianza. La suddivisione si effettua in considerazione della stesura del rapporto secondo l’articolo 104 capoverso 1 lettera a.
+2 Per i fondi immobiliari, gli audit comprendono anche le società immobiliari da loro
+dominate.
 
-in revisione dei conti annuali e revisione di sorveglianza. La suddivisione si effettua
-in considerazione della stesura del rapporto secondo l’articolo 104 capoverso 1
-lettera a.
-2 Per i fondi immobiliari, le revisioni comprendono anche le società immobiliari da
+35
+36
 
-loro dominate.
-3 Se i titolari dell’autorizzazione ricorrono a delle filiali secondo l’articolo 64, queste
+37
 
-ultime devono essere integrate nelle revisioni.
-Art. 84
+38
 
-Standard di revisione
-
-1 La revisione dei conti annuali si effettua secondo le norme di revisione applicabili
-
-e generalmente riconosciute dalla categoria professionale, adattate ai principi di
-allestimento dei conti applicati dai titolari dell’autorizzazione.
-2 La
-
-revisione di sorveglianza si effettua conformemente alle disposizioni della
-presente ordinanza.
-
-3 Le norme riconosciute nonché le misure generalmente prese dalla professione al
-
-fine di garantire la qualità della revisione (metodologia di revisione, controlli di
-qualità, «Second Partner Review», ecc.) sono applicabili alla revisione dei conti e
-alla revisione di sorveglianza.
-
-27
+39
+40
 
 38
 
 RS 220
+Nuova espressione giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+Nuova espressione giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto
+il presente testo.
+Le Sezioni del Capitolo 1 sono abrogate dal n. I 1 dell’O della FINMA del 20 nov. 2008
+che adegua alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati
+finanziari, con effetto dal 1° gen. 2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
 
-Investimenti collettivi – O della CFB
-
-Art. 85
-
-951.312
-
-Approccio della revisione
-(art. 128 cpv. 5 LICol)
-
-1 Le revisioni avvengono secondo un approccio orientato sui rischi.
-2 L’apprezzamento del rischio comporta una registrazione automatica e un’analisi
-
-dei rischi che sono essenziali per permettere all’ufficio di revisione di formare un
-giudizio sull’oggetto delle revisioni.
-Art. 86
-
-Regolamentazione dettagliata
-(art. 128 cpv. 5 LICol)
-
-Le revisioni sono regolate in una circolare dell’autorità di sorveglianza.
-
-Sezione 2: Doveri di annuncio
-Art. 87
-
-Annunci all’autorità di sorveglianza
-(art. 128 cpv. 4 LICol)
-
-1 Se l’ufficio di revisione constata inadempienze alle prescrizioni dell’articolo 128
-capoverso 1 LICol, irregolarità o infrazioni penali, ne informa immediatamente
-l’autorità di sorveglianza.
-2 In caso di inadempienze o irregolarità di minore importanza, in particolare quelle
-
-che in alcun modo mettono in pericolo il patrimonio dell’investimento collettivo, si
-può, invece di informare immediatamente l’autorità di vigilanza conformemente
-all’articolo 128 capoverso 4 LICol, assegnare un termine ragionevole al titolare
-dell’autorizzazione per ripristinare l’ordine legale. La regolarizzazione di tali inadempienze o irregolarità di minore importanza deve essere menzionata nel rapporto
-di revisione particolareggiato.
-3 Se il termine non è stato rispettato, l’ufficio di revisione ne informa l’autorità di
-sorveglianza.
-
-Sezione 3: Oggetto e scopo della revisione
-Art. 88
-
-Revisione dei conti annuali
-(art. 128 cpv. 1 e 5 LICol)
-
-1 La revisione dei conti annuali ha per oggetto i conti annuali in senso lato.
-2 L’ufficio di revisione prende inoltre posizione sull’adeguatezza dell’organizza-
-
-zione e del controllo interno nel corso dell’allestimento delle chiusure annuali e
-intermedie nonché sulla valutazione della stima degli attivi, dei passivi e delle operazioni fuori bilancio.
-3 Lo scopo della revisione dei conti annuali è il rilascio di un’attestazione concer-
-
-nente la conformità del conto annuale con le disposizioni sull’allestimento dei conti.
-L’attestazione di revisione si basa sugli standard di revisione applicati.
-
-39
+Investimenti collettivi. O FINMA
 
 951.312
-Art. 89
 
-Credito
+3 Se i titolari dell’autorizzazione ricorrono a delle filiali secondo l’articolo 64, queste
 
-Revisione di sorveglianza
-(art. 14 segg., 20 segg., 54 segg., 128 cpv. 1 e 5 LICol)
-
-1 La revisione di sorveglianza ha per oggetto il rispetto delle disposizioni legali,
-
-statutarie e regolamentari (art. 128 cpv. 1 LICol), in particolare le condizioni di
-autorizzazione (art. 14 segg. LICol), le norme di comportamento (art. 20 segg.
-LICol) e le prescrizioni sugli investimenti ammessi (art. 54 segg. LICol).
-2 Lo scopo della revisione di sorveglianza è il rilascio di un’attestazione di revisione
-
-concernente il rispetto delle disposizioni del capoverso 1.
-
-Sezione 4: Concetto di revisione dei conti annuali
-(art. 128 cpv. 1 e 5 LICol)
-
+ultime devono essere integrate negli audit.
+Art. 84 a 8941
 Art. 90
-1 La revisione dei conti annuali dei fondi di investimento, della SICAV, della società
-in accomandita per investimenti collettivi di capitale e della SICAF include le indicazioni previste dagli articoli 89 capoverso 1 lettere a–e ed h, nonché 90 LICol.
-2 La revisione dei conti annuali della direzione, del gestore nonché del rappresentan-
 
-te è retto dall’articolo 728 CO28. L’autorità di vigilanza può prevedere deroghe per il
-rappresentante.
+Concetto di audit dei conti annuali42
+
+1 L'audit dei conti annuali dei fondi di investimento, della SICAV, della società in
+
+accomandita per investimenti collettivi di capitale e della SICAF include le indicazioni previste dagli articoli 89 capoverso 1 lettere a–e ed h, nonché 90 LICol.
+2 L'audit dei conti annuali della direzione, del gestore nonché del rappresentante è
+
+retto dall’articolo 728 CO43. La FINMA può prevedere deroghe per il rappresentante.
 3 Non
 
-vi è revisione dei conti annuali e l’allestimento di un rapporto ai sensi
+vi è audit dei conti annuali e l’allestimento di un rapporto ai sensi
 della presente ordinanza per la banca depositaria e per altri istituti liberati
-dall’obbligo di ottenere un’autorizzazione conformemente all’articolo 8 OICol29.
+dall’obbligo di ottenere un’autorizzazione conformemente all’articolo 8 OICol44.
 
-Sezione 5: Concetto di revisione di sorveglianza
-Art. 91
-
-Tipi di revisione
-(art. 128 cpv. 1 e 5 LICol)
-
-Le revisioni da effettuare nel contesto della revisione di sorveglianza comprendono:
-
-28
-29
-
-40
-
-a.
-
-revisioni orientate sui rischi destinati a coprire i rischi essenziali di revisione;
-
-b.
-
-revisioni obbligatorie;
-
-c.
-
-aree di revisione supplementari prescritte dall’autorità di vigilanza;
-
-d.
-
-revisioni approfondite.
-
-RS 220
-RS 951.311
-
-Investimenti collettivi – O della CFB
-
-Art. 92
-
-951.312
-
-Revisione dei rischi essenziali di revisione
-(art. 128 cpv. 1 e 5 LICol)
-
-1 I rischi essenziali di revisione sono circostanze di fatto che possono avere un
-
-influsso significativo sul giudizio dell’ufficio di revisione circa i risultati della
-revisione di sorveglianza.
-2 L’ufficio di revisione identifica i rischi essenziali di revisione procurandosi infor-
-
-mazioni supplementari complete sull’attività e sull’ambiente del titolare dell’autorizzazione analizzando i rischi significativi di quest’ultimo e identificando il rischio
-inerente.
-3 Esso verifica il rischio di controllo sottoponendo il sistema del controllo interno, la
-
-gestione dei rischi e la compliance a revisioni orientate ai processi.
-4 Esso verifica il rischio combinato ponderando il rischio inerente con il rischio di
-
-controllo. La strategia di revisione è stabilita per ogni area di revisione, sulla base
-del rischio combinato.
-Art. 93
-
-Revisioni obbligatorie
-(art. 128 cpv. 1 e 5 LICol)
-
-1 Le revisioni obbligatorie garantiscono che le aree di revisione essenziali sono
-
-revisionate annualmente e che le attestazioni corrispondenti possono essere consegnate.
-2 La strategia di revisione deve essere determinata, per ogni area di revisione e deve
-essere effettuata un’estensione minima di revisione ai sensi dell’articolo 96 capoverso 2 lettera b.
-3 Le revisioni obbligatorie per i diversi titolari dell’autorizzazione risultano dalla
-
-circolare dell’autorità di vigilanza (art. 86).
-Art. 94
-
-Aree di revisione supplementari prescritte dall’autorità di vigilanza
-(art. 128 cpv. 1 e 5 LICol)
-
-L’autorità di sorveglianza può prescrivere annualmente delle aree di revisione supplementari per un solo o più titolari dell’autorizzazione o per una categoria di titolari
-dell’autorizzazione. La strategia di revisione si determina secondo i loro obbiettivi.
-Art. 95
-
-Revisioni approfondite
-(art. 128 cpv. 1 e 5 LICol)
-
-1 L’ufficio di revisione procede ogni anno a una revisione approfondita. L’autorità di
-
-vigilanza può accordare deroghe.
-2 La revisione approfondita permette all’ufficio di revisione di farsi, sulla base di un
-
-ciclo pluriennale, un’idea fedele della qualità e dell’efficacia dei controlli interni che
-sono necessari in particolare al rispetto delle condizioni di autorizzazione, delle
-norme di comportamento e le prescrizioni sugli investimenti ammessi.
-3 La revisione approfondita può coprire le aree di revisione determinate dall’autorità
-
-di vigilanza o altre aree di revisione che in principio, nel corso dell’esercizio prece41
-
-951.312
-
-Credito
-
-dente, non sono state sottoposte a una revisione ai sensi dell’articolo 96 capoverso 2
-lettera a.
-Art. 96
-
-Grado di attendibilità e estensione della revisione
-(art. 128 cpv. 1 e 5 LICol)
-
-1 Il grado di affidabilità delle dichiarazioni dell’ufficio di revisione è determinato
-
-dalla natura delle procedure di revisione (estensione della revisione).
-2 Il grado di affidabilità è definito come segue:
-
-a.
-
-assicurazione di grado elevato («High Assurance»), che si basa su una revisione e porta a un’attestazione di revisione formulata positivamente;
-
-b.
-
-assicurazione di grado meno elevato («Moderate Assurance»), che si basa su
-una verifica succinta e porta a un’attestazione di revisione formulata negativamente;
-
-c.
-
-assicurazione di grado basso, che si basa su una revisione di plausibilità e
-porta a un’attestazione di revisione formulata negativamente con la menzione dell’estensione della «revisione di plausibilità»;
-
-d.
-
-nessuna assicurazione («No Assurance») se non è stato fatto alcun sondaggio.
-
-Sezione 6: Procedimento di revisione
-Art. 97
-
-Pianificazione della revisione
-(art. 128 cpv. 2 e 5 LICol)
-
-L’ufficio di revisione pianifica la sua attività conformemente alle norme applicabili
-e generalmente riconosciute dalla professione.
-Art. 98
-
-Garanzia di procedere a revisioni periodiche e complete
-(art. 128 cpv. 2 e 5 LICol)
-
-Nel quadro della propria pianificazione pluriennale della revisione, l’ufficio di
-revisione si assicura che i titolari di autorizzazione siano sottoposti periodicamente a
-revisioni in tutte le aree importanti non coperte da revisioni annuali obbligatorie.
+Art. 91 a 9845
 Art. 99
 
-Revisioni intermedie
-(art. 128 cpv. 1 e 5 LICol)
+Audit intermedi
 
-1 L’ufficio di revisione effettua annualmente almeno una revisione intermedia senza
+(art. 128 cpv. 1 e 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari46)47
 
-preavviso presso i titolari di autorizzazione, all’eccezione del rappresentante
-(art. 128 cpv. 1 LICol).
+1 La società di audit effettua annualmente almeno un'audit intermedio senza preavvi-
+
+so presso i titolari di autorizzazione, all’eccezione del rappresentante (art. 128 cpv. 1
+LICol).
 2 Esso verifica in particolare:
-
-42
 
 a.
 
@@ -3028,13 +2846,43 @@ b.
 
 l’esistenza dei valori conservati.
 
-Investimenti collettivi – O della CFB
+3 Nel corso dell'audit intermedio, la società di audit esamina ugualmente tenendo
+
+conto dell’approccio orientato sul rischio:
+
+41
+
+42
+
+43
+44
+45
+
+46
+47
+
+Abrogati dal n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune ordinanze
+alle disposizioni della legge sulla vigilanza dei mercati finanziari, con effetto dal 1° gen.
+2009 (RU 2008 5613).
+Introdotto dal n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune ordinanze
+alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal 1° gen.
+2009 (RU 2008 5613).
+RS 220
+RS 951.311
+Abrogati dal n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune ordinanze
+alle disposizioni della legge sulla vigilanza dei mercati finanziari, con effetto dal 1° gen.
+2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+
+39
 
 951.312
 
-3 Nel corso della revisione intermedia, l’ufficio di revisione esamina ugualmente
+Istituti di credito
 
-tenendo conto dell’approccio orientato sul rischio:
 a.
 
 il rispetto delle condizioni di autorizzazione, rispettivamente di approvazione;
@@ -3056,153 +2904,164 @@ e.
 il flusso di informazioni regolare tra i titolari dell’autorizzazione e i loro
 mandatari.
 
-4 Se dalla revisione intermedia risulta una situazione regolare, tale punto deve essere
+4 Se dall'audit intermedio risulta una situazione regolare, tale punto deve essere
 
-menzionato nel rapporto di revisione particolareggiato. In caso contrario, l’ufficio di
-revisione informa immediatamente l’autorità di vigilanza e le inoltra entro 30 giorni
-un rapporto di revisione intermedia.
-5 In caso di inadempienze o irregolarità di minore importanza che in alcun modo
-mettono in pericolo il patrimonio dell’investimento collettivo, l’ufficio di revisione
-può procedere conformemente all’articolo 87 capoversi 2 e 3.
+menzionato nel rapporto di audit particolareggiato. In caso contrario, la società di
+audit informa immediatamente la FINMA e le inoltra entro 30 giorni un rapporto di
+audit intermedio.
+5 In caso di inadempienze o irregolarità di minore importanza, segnatamente quelle
 
-Art. 100
-
-Revisioni successive
-(art. 128 cpv. 5 LICol)
-
-1 Se l’ufficio di revisione assegna un termine per ripristinare l’ordine legale, procede
-
-a una revisione dopo la scadenza del termine.
-2 Se si evince dalla revisione successiva che l’irregolarità è risolta, ne fa menzione
-
-nel rapporto di revisione particolareggiato.
-3 Se le misure necessarie per risolvere l’irregolarità non sono state adottate nel
-
-termine impartito, un rapporto concernente i risultati della revisione successiva deve
-essere consegnato senza indugio all’autorità di vigilanza.
-Art. 101
-
-Coordinamento con la revisione interna del titolare
-dell’autorizzazione
-(art. 128 cpv. 5 LICol)
-
-1 Se
-
-il titolare dell’autorizzazione dispone di una revisione interna, l’ufficio di
-revisione e la revisione interna coordinano le loro attività nel quadro della determinazione delle rispettive strategie di revisione. La responsabilità dell’esecuzione della
-revisione rimane presso gli uffici di revisione.
-
-2 I rapporti della revisione interna devono essere consegnati all’ufficio di revisione.
-3 L’ufficio
-
-di revisione prende in considerazione i risultati di tali rapporti
-nell’ambito delle proprie revisioni.
-
-4 Esso può richiedere alla revisione interna dei titolari dell’autorizzazione le infor-
-
-mazioni supplementari che abbisogna per garantire l’esecuzione dei suoi compiti.
-
-43
-
-951.312
-
-Credito
-
-Sezione 7: Collaborazione tra gli uffici di revisione
+che in nessun modo mettono in pericolo il patrimonio dell’investimento collettivo, la
+società di audit può, anziché informare senza indugio la FINMA, procedere secondo
+l’articolo 27 capoverso 2 della legge del 22 giugno 200748 sulla vigilanza dei mercati finanziari. La regolarizzazione di tali inadempienze o irregolarità di minore importanza deve essere menzionata nel rapporto di audit particolareggiato.49
+Art. 100 e 10150
 Art. 102
 
-Collaborazione con l’ufficio di revisione della banca depositaria
-(art. 128 cpv. 5 LICol)
+Collaborazione con la società di audit della banca depositaria
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari51)52
 
-1 L’ufficio di revisione della banca depositaria esamina di sua iniziativa se la banca
+1 La società di audit della banca depositaria esamina di sua iniziativa se la banca
 
 depositaria rispetta i propri obblighi ai sensi della LICol, delle ordinanze e del
 contratto.
-2 Se l’ufficio di revisione della banca depositaria constata inadempienze nell’orga-
+2 Se la società di audit della banca depositaria constata inadempienze nell’orga-
 
 nizzazione o nel controllo della banca depositaria, violazioni della LICol, delle
 ordinanze, degli statuti o del regolamento da parte della banca depositaria, della
 direzione, della SICAV o dei suoi mandatari o scopre indizi che lasciano supporre
 che i loro organi, i loro mandatari o le persone loro prossime hanno violato i loro
-obblighi, in particolare quello di fedeltà, ne informa immediatamente l’autorità di
-vigilanza e l’ufficio di revisione della direzione o la SICAV.
-3 L’ufficio di revisione della banca depositaria consegna, al più tardi tre mesi dopo
+obblighi, in particolare quello di fedeltà, ne informa immediatamente la FINMA e la
+società di audit della direzione o la SICAV.
 
-la data di chiusura dell’esercizio commerciale della direzione rispettivamente della
-SICAV, all’autorità di vigilanza e all’ufficio di revisione della direzione o della
-SICAV, un rapporto concernente la revisione di sorveglianza degli investimenti
-collettivi; esso menziona le eventuali irregolarità del rapporto di revisione prudenziale della banca depositaria.
-4 La società di revisione della direzione o della SICAV tiene conto dei risultati di
+48
+49
 
-tale rapporto nell’ambito delle proprie revisioni.
-5 Essa può richiedere all’ufficio di revisione della banca depositaria le informazioni
+50
 
-supplementari che abbisogna per garantire l’esecuzione dei propri compiti.
-Art. 103
+51
+52
 
-Collaborazione con l’ufficio di revisione di altri mandatari
-(art. 126 cpv. 3 e 4 e 128 cpv. 5 LICol)
+40
 
-1 Se la SICAV delega l’amministrazione a una direzione che non è soggetta a revi-
+RS 956.1
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+Abrogati dal n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune ordinanze
+alle disposizioni della legge sulla vigilanza dei mercati finanziari, con effetto dal 1° gen.
+2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
 
-sione dello stesso all’ufficio di revisione, i due uffici di revisione collaborano strettamente.
-2 Se la direzione, la SICAV, la società in accomandita per investimenti collettivi di
-
-capitale o la SICAF incaricano un gestore, i due uffici di revisione collaborano.
-3 Per le revisioni particolareggiate ai sensi dell’articolo 95, l’ufficio di revisione di
-
-una SICAV eterogestita si basa sui rapporti di revisione corrispondenti dell’ufficio
-di revisione della direzione incaricata.
-
-44
-
-Investimenti collettivi – O della CFB
+Investimenti collettivi. O FINMA
 
 951.312
 
-Capitolo 2: Rapporti di revisione
+3 La società di audit della banca depositaria consegna, al più tardi tre mesi dopo la
+
+data di chiusura dell’esercizio commerciale della direzione rispettivamente della
+SICAV, alla FINMA e alla società di audit della direzione o della SICAV, un rapporto concernente l'audit di sorveglianza degli investimenti collettivi; esso menziona
+le eventuali irregolarità del rapporto di audit prudenziale della banca depositaria.
+4 e 5 ...53
+
+Art. 103
+
+Collaborazione con la società di audit di altri mandatari
+
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari54)55
+
+1 Se la SICAV delega l’amministrazione a una direzione che non è soggetta a audit
+
+dello stesso alla società di audit, le due società di audit collaborano strettamente.
+2 Se la direzione, la SICAV, la società in accomandita per investimenti collettivi di
+
+capitale o la SICAF incaricano un gestore, le due società di audit collaborano.
+3 Per gli audit particolareggiati la società di audit di una SICAV eterogestita si basa
+
+sui rapporti di audit corrispondenti della società di audit della direzione incaricata.56
+
+Capitolo 2: Rapporti di audit
 Sezione 1: Allestimento del rapporto
 Art. 104
 
 Tipi di rapporti
-(art. 128 cpv. 3 LICol)
 
-1 L’ufficio di revisione allestisce:
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari57)58
+
+1 La società di audit allestisce:
 
 a.
 
-rapporti di revisione particolareggiati sulla revisione del titolare dell’autorizzazione e la revisione del fondo di investimento nonché sul rappresentante
-non soggetto all’obbligo di autorizzazione;
+rapporti di audit particolareggiati sull'audit del titolare dell’autorizzazione e
+l'audit del fondo di investimento nonché sul rappresentante non soggetto
+all’obbligo di autorizzazione;
 
 b.
 
-rapporti succinti sulla revisione degli investimenti collettivi.
+rapporti succinti sull'audit degli investimenti collettivi.
 
 2 Per gli investimenti collettivi multicompartimentali, esso riferisce separatamente su
 
 ogni comparto.
-3 Per l’allestimento dei rapporti secondo il capoverso 1 lettera a, la revisione dei
 
-conti annuali e la revisione di sorveglianza sono riunite in un solo documento.
+53
+
+54
+55
+
+56
+
+57
+58
+
+Abrogati dal n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune ordinanze
+alle disposizioni della legge sulla vigilanza dei mercati finanziari, con effetto dal 1° gen.
+2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+
+41
+
+951.312
+
+Istituti di credito
+
+3 Per l’allestimento dei rapporti secondo il capoverso 1 lettera a, l'audit dei conti
+
+annuali e l'audit di sorveglianza sono riuniti in un solo documento.
 Art. 105
 
-Rapporto di revisione particolareggiato
-(art. 128 cpv. 3 e 5 LICol)
+Rapporto di audit particolareggiato
 
-1 L’ufficio di revisione allestisce i rapporti di revisione particolareggiati entro sei
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari59)60
 
-mesi dalla chiusura dell’esercizio contabile. L’autorità di vigilanza può per speciali
-motivi, accorciare o prolungare tale termine.
-2 I rapporti di revisione particolareggiati della direzione includono i fondi di investimento che sono gestiti dalla stessa. Se l’esercizio contabile della direzione non
-corrisponde con quello del fondo di investimento, i rapporti di revisione di questi
-ultimi saranno allestiti tenendo conto del termine secondo il capoverso 1, trimestralmente a complemento del rapporto di revisione della direzione.
-3 I rapporti di revisione particolareggiati sono redatti in modo conciso, chiaro e
+1 La società di audit allestisce i rapporti di audit particolareggiati entro sei mesi dalla
 
-critico e contengono tutte le constatazioni essenziali per i destinatari.
+chiusura dell’esercizio contabile. La FINMA può per speciali motivi, accorciare o
+prolungare tale termine.
+2 I rapporti di audit particolareggiati della direzione includono i fondi di investimen-
+
+to che sono gestiti dalla stessa. Se l’esercizio contabile della direzione non corrisponde con quello del fondo di investimento, i rapporti di audit di questi ultimi
+saranno allestiti tenendo conto del termine secondo il capoverso 1, trimestralmente a
+complemento del rapporto di audit della direzione.
+3 I rapporti di audit particolareggiati sono redatti in modo conciso, chiaro e critico e
+
+contengono tutte le constatazioni essenziali per i destinatari.
 4 Essi contengono ugualmente le constatazioni e raccomandazioni essenziali che
 
 sono state emesse nei rapporti complementari (quali le Management Letters, ecc.).
-5 I rapporti di revisione particolareggiati devono essere firmati:
+5 I rapporti di audit particolareggiati devono essere firmati:
 
 a.
 
@@ -3210,46 +3069,54 @@ dal revisore responsabile competente;
 
 b.
 
-da un altro collaboratore dell’ufficio di revisione con facoltà di firma.
+da un altro collaboratore della società di audit con facoltà di firma.
 
-6 L’ufficio di revisione consegna i rapporti di revisioni particolareggiati direttamente
+6 La società di audit consegna i rapporti di revisioni particolareggiati direttamente
 
 all’organo responsabile dell’alta direzione, della sorveglianza e del controllo del
 titolare dell’autorizzazione conformemente alle disposizioni di legge, agli statuti o al
-contratto di società, nonché all’autorità di vigilanza.
-7 I rapporti di revisione particolareggiati dei titolari dell’autorizzazione e dei fondi di
+contratto di società, nonché alla FINMA.
+7 I rapporti di audit particolareggiati dei titolari dell’autorizzazione e dei fondi di
 investimento devono essere messi in circolazione fra i membri dell’organo responsabile dell’alta direzione, della sorveglianza e del controllo. Ogni membro di tali
 organi attesta con la propria firma di aver preso conoscenza dei rapporti. I rapporti di
+audit devono essere discussi e figurare nel processo verbale nel corso di una seduta
+dell’organo.
 
-45
+59
+60
+
+42
+
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+
+Investimenti collettivi. O FINMA
+
+Art. 106
 
 951.312
 
-Credito
-
-revisione devono essere discussi e figurare nel processo verbale nel corso di una
-seduta dell’organo.
-Art. 106
-
 Annunci
-(art. 128 cpv. 5 LICol)
+
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari61)62
 
 1 Se i rapporti particolareggiati della direzione o della SICAV contengono delle
 
-irregolarità in relazione alla gestione degli investimenti collettivi aperti, l’ufficio di
-revisione ne informa l’organo di gestione e l’ufficio di revisione della banca depositaria.
+irregolarità in relazione alla gestione degli investimenti collettivi aperti, la società di
+audit ne informa l’organo di gestione e la società di audit della banca depositaria.
 2 Se i rapporti particolareggiati del gestore contengono delle irregolarità in relazione
 
-alla gestione degli investimenti collettivi, l’ufficio di revisione ne informa l’organo
-di gestione e l’ufficio di revisione dei rispettivi investimenti collettivi nonché della
-direzione.
+alla gestione degli investimenti collettivi, la società di audit ne informa l’organo di
+gestione e la società di audit dei rispettivi investimenti collettivi nonché della direzione.
 Art. 107
 
 Rapporto succinto
-(art. 89 cpv. 1 lett. i e 128 cpv. 3 e 5 LICol)
 
-1 L’ufficio di revisione allestisce i rapporti succinti prima della pubblicazione dei
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari63)64
 
+1 La società di audit allestisce i rapporti succinti prima della pubblicazione dei
 rapporti annuali. I rapporti succinti sono inclusi nei rapporti annuali (art. 89 cpv. 1
 lett. i LICol).
 2 I rapporti succinti devono essere firmati:
@@ -3260,20 +3127,49 @@ dal revisore responsabile competente;
 
 b.
 
-e da un altro collaboratore dell’ufficio di revisione con facoltà di firma.
+e da un altro collaboratore della società di audit con facoltà di firma.
 
 Sezione 2: Forma e contenuti dei rapporti
 Art. 108
 
-Rapporti di revisione particolareggiati
-(art. 128 cpv. 3 e 5 LICol)
+Rapporti di audit particolareggiati
 
-La forma e il contenuto dei rapporti di revisione particolareggiati saranno regolati
-dettagliatamente in una circolare dell’autorità di vigilanza.
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari65)66
+
+La forma e il contenuto dei rapporti di audit particolareggiati saranno regolati dettagliatamente in una circolare della FINMA.
+
+61
+62
+
+63
+64
+
+65
+66
+
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+
+43
+
+951.312
 Art. 109
 
+Istituti di credito
+
 Rapporti succinti
-(art. 89 cpv. 1 e 128 cpv. 1, 3 e 5 LICol)
+
+(art. 128 cpv. 2 LICol, art. 20 ordinanza sugli audit dei mercati finanziari67)68
 
 1 Il rapporto succinto si pronuncia sul rispetto delle disposizioni legali, contrattuali,
 
@@ -3282,27 +3178,17 @@ capoverso 1 LICol e inoltre, per i fondi immobiliari, secondo l’articolo 90 LI
 2 Per la SICAV e la SICAF, il rapporto succinto può anche comprendere l’allesti-
 
 mento del rapporto dell’ufficio di revisione del diritto della società anonima ai sensi
-dell’articolo 728 CO30.
+dell’articolo 728 CO69.70
+3 La
 
-30
-
-46
-
-RS 220
-
-Investimenti collettivi – O della CFB
-
-951.312
-
-3 L’autorità di vigilanza può riconoscere valida un’attestazione standard dell’asso-
-
-ciazione professionale degli uffici di revisione.
+FINMA può riconoscere valida un’attestazione standard dell’associazione
+professionale degli uffici di revisione.71
 
 Titolo 4: Rilevamento dati
 Art. 110
 
 Dati fissi e variabili, documenti
-(art. 144 cpv. 1 LICol e art. 142 OICol31)
+(art. 144 cpv. 1 LICol e art. 142 OICol72)
 
 1 Le direzioni, le SICAV, le società in accomandita per investimenti collettivi di
 
@@ -3316,12 +3202,41 @@ nanza.
 
 presente ordinanza.
 
+67
+68
+
+69
+70
+
+71
+
+72
+
+44
+
+RS 956.161
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+RS 220
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+Nuovo testo giusta il n. I 1 dell’O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+RS 951.311
+
+Investimenti collettivi. O FINMA
+
+951.312
+
 Titolo 5: Disposizioni finali e transitorie
 Art. 111
 
 Diritto previgente: abrogazione
 
-L’ordinanza della CFB del 24 gennaio 200132 sui fondi di investimento è abrogata.
+L’ordinanza della CFB del 24 gennaio 200173 sui fondi di investimento è abrogata.
 Art. 112
 
 Disposizioni transitorie
@@ -3334,29 +3249,27 @@ applicabile a tali fondi a meno che il contratto del fondo non sia stato adattat
 all’approccio Commitment II o all’approccio per modello.
 2 Le disposizioni della presente ordinanza concernenti l’allestimento dei conti, la
 
-valutazione, la presentazione dei conti nonché la revisione e il rapporto di revisione
-sono applicabili all’esercizio commerciale, rispettivamente all’esercizio contabile
-del titolare dell’autorizzazione e dei fondi di investimento che inizia il 1° gennaio
-2007 o successivamente.
+valutazione, la presentazione dei conti nonché l'audit e il rapporto di audit sono
+applicabili all’esercizio commerciale, rispettivamente all’esercizio contabile del
+titolare dell’autorizzazione e dei fondi di investimento che inizia il 1° gennaio 2007
+o successivamente.
 3 L’obbligo di annuncio e di consegna dei documenti secondo l’articolo 108 decorre
 
 a partire dall’entrata in vigore dell’allegato della presente ordinanza.
-
-31
-32
-
-RS 951.311
-[RU 2001 1130, 2005 1449 5217, 2006 3867]
-
-47
-
-951.312
 Art. 113
-
-Credito
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 febbraio 2007.
 
-48
+73
+
+[RU 2001 1130, 2005 1449 5217, 2006 3867]
+
+45
+
+951.312
+
+46
+
+Istituti di credito

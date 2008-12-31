@@ -5,28 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/66"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 21. Dezember 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung-FINMA, KKV-FINMA)"
 short: "KKV-FINMA"
 lang: "de"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20070215-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/66/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-66-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung der EBK
+Verordnung
+der Eidgenössischen Finanzmarktaufsicht
 über die kollektiven Kapitalanlagen
 
 951.312
 
-(KKV-EBK)
-vom 21. Dezember 2006 (Stand am 6. Februar 2007)
+(Kollektivanlagenverordnung-FINMA, KKV-FINMA)1
+vom 21. Dezember 2006 (Stand am 1. Januar 2009)
 
-Die Eidgenössische Bankenkommission (EBK),
-gestützt auf die Artikel 55 Absatz 3, 56 Absatz 3, 71 Absatz 2, 91 und 128 Absatz 5
-des Kollektivanlagengesetzes vom 23. Juni 20061 (KAG),
+Die Eidgenössische Finanzmarktaufsicht (FINMA),2
+gestützt auf die Artikel 55 Absatz 3, 56 Absatz 3, 71 Absatz 2, 91 und 128 Absatz 2
+des Kollektivanlagengesetzes vom 23. Juni 20063 (KAG),4
 verordnet:
 
 1. Titel: Anlagetechniken und Derivate
 1. Kapitel: Effektenfonds
 1. Abschnitt: Effektenleihe («Securities Lending»)
-(Art. 55 Abs. 1 Bst. a KAG und Art. 76 Kollektivanlagenverordnung vom 22. Nov. 20062, KKV)
+(Art. 55 Abs. 1 Bst. a KAG und Art. 76 Kollektivanlagenverordnung vom 22. Nov. 20065, KKV)
 
 Art. 1
 
@@ -46,6 +47,31 @@ Grundsätze
 
 eigene Rechnung einem Borger ausleihen («Principal») oder einen Vermittler damit
 beauftragen, die Effekten entweder treuhänderisch in indirekter Stellvertretung
+
+AS 2007 301
+1
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+2
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+3
+SR 951.31
+4
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+5
+SR 951.311
+
+1
+
+951.312
+
+Kreditinstitute
+
 («Agent») oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses Abschnitts einem Borger zur Verfügung zu stellen.
 2 Die Fondsleitung oder die SICAV schliesst mit jedem Borger beziehungsweise mit
 
@@ -53,29 +79,15 @@ jedem Vermittler einen standardisierten Rahmenvertrag über die Effektenleihe ab
 3 Die Fondsleitung oder die SICAV regelt die Effektenleihe in einer internen Richt-
 
 linie und überprüft diese mindestens einmal jährlich.
-
-AS 2007 301
-1
-SR 951.31
-2
-SR 951.311
-
-1
-
-951.312
 Art. 3
-
-Kredit
 
 Zulässige Borger und Vermittler
 
-1 Die
+1 Die Fondsleitung oder die SICAV tätigt die Effektenleihe nur mit auf diese Ge-
 
-Fondsleitung oder die SICAV tätigt die Effektenleihe nur mit auf diese
-Geschäftsart spezialisierten, erstklassigen Borgern beziehungsweise Vermittlern wie
+schäftsart spezialisierten, erstklassigen Borgern beziehungsweise Vermittlern wie
 Banken, Brokern und Versicherungsgesellschaften sowie anerkannten Effektenclearing-Organisationen, die eine einwandfreie Durchführung der Effektenleihe
 gewährleisten.
-
 2 Die Fondsleitung oder die SICAV hat die schriftliche Zustimmung der Depotbank
 
 einzuholen, wenn diese weder als Borger noch als Vermittler an der Effektenleihe
@@ -115,7 +127,14 @@ sie vom ausleihfähigen Bestand einer Art nicht mehr als 50 Prozent ausleihen.
 
 der SICAV vertraglich zu, dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich über die ausgeliehenen Effekten verfügen kann, so darf der
 gesamte ausleihfähige Bestand einer Art ausgeliehen werden.
+
+2
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 7
+
+951.312
 
 Mindestinhalt des standardisierten Rahmenvertrags
 
@@ -126,13 +145,6 @@ entsprechen.
 
 deren Effekten für die Effektenleihe grundsätzlich zur Verfügung stehen, wie auch
 die Effekten, die von der Effektenleihe ausgeschlossen sind.
-
-2
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 3 Die Fondsleitung oder die SICAV vereinbart im standardisierten Rahmenvertrag
 
 mit dem Borger oder dem Vermittler, dass:
@@ -147,14 +159,14 @@ b.
 der Wert der Sicherheiten jederzeit mindestens 105 Prozent des Verkehrswerts der ausgeliehenen Effekten betragen muss oder 102 Prozent, wenn die
 Sicherheiten bestehen aus:
 1. flüssigen Mitteln, oder
-2. fest oder variabel verzinslichen Effekten, welche ein langfristiges aktuelles Rating einer von der Aufsichtsbehörde anerkannten RatingAgentur von mindestens «AAA», «Aaa» oder gleichwertig aufweisen;
+2. fest oder variabel verzinslichen Effekten, welche ein langfristiges aktuelles Rating einer von der FINMA6 anerkannten Rating-Agentur von
+mindestens «AAA», «Aaa» oder gleichwertig aufweisen;
 
 c.
 
 dieser der Fondsleitung oder der SICAV haftet für:
 1. die pünktliche und uneingeschränkte Vergütung der während der Effektenleihe anfallenden Erträge,
-2. die Geltendmachung anderer Vermögensrechte wie Wandel- und
-Bezugsrechte, und
+2. die Geltendmachung anderer Vermögensrechte wie Wandel- und Bezugsrechte, und
 3. die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge
 und Güte;
 
@@ -174,6 +186,8 @@ Sicherheiten
 
 1 Als Sicherheiten werden zugelassen:
 
+6
+
 a.
 
 flüssige Mittel;
@@ -182,8 +196,18 @@ b.
 
 kollektive Kapitalanlagen, welche ausschliesslich in flüssigen Mitteln oder
 Geldmarktinstrumenten anlegen und ein langfristiges aktuelles Rating einer
-von der Aufsichtsbehörde anerkannten Rating-Agentur von mindestens
-«AAA», «Aaa» oder gleichwertig aufweisen;
+von der FINMA anerkannten Rating-Agentur von mindestens «AAA»,
+«Aaa» oder gleichwertig aufweisen;
+
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+3
+
+951.312
+
+Kreditinstitute
 
 c.
 
@@ -192,21 +216,15 @@ fest oder variabel verzinsliche Effekten von Bund, Kantonen und Gemeinden;
 d.
 
 fest oder variabel verzinsliche Effekten, welche ein langfristiges aktuelles
-Rating einer von der Aufsichtsbehörde anerkannten Rating-Agentur von
-mindestens «A-», «A3» oder gleichwertig aufweisen;
+Rating einer von der FINMA anerkannten Rating-Agentur von mindestens
+«A-», «A3» oder gleichwertig aufweisen;
 
 e.
 
 unwiderrufliche Akkreditive (Letters of Credit) von Drittbanken, welche ein
-langfristiges aktuelles Rating einer von der Aufsichtsbehörde anerkannten
-Rating-Agentur von mindestens «A-», «A3» oder gleichwertig aufweisen;
+langfristiges aktuelles Rating einer von der FINMA anerkannten RatingAgentur von mindestens «A-», «A3» oder gleichwertig aufweisen;
 
-3
-
-951.312
 f.
-
-Kredit
 
 Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum
 offen stehenden Markt der Schweiz, eines Mitgliedstaates der Europäischen
@@ -237,6 +255,9 @@ Besondere Pflichten der Depotbank
 
 Der Depotbank obliegen im Zusammenhang mit der Abwicklung der Effektenleihe
 folgende besondere Pflichten:
+
+4
+
 a.
 
 Sie informiert die Fondsleitung oder die SICAV regelmässig über die getätigten Leihgeschäfte.
@@ -251,11 +272,14 @@ c.
 Sie sorgt für eine sichere und vertragskonforme Abwicklung der Effektenleihe und überwacht namentlich die Einhaltung der Anforderungen an die
 Sicherheiten.
 
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 d.
 
-Sie besorgt auch während der Dauer der Leihgeschäfte die ihr gemäss
-Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den ausgeliehenen Effekten, soweit diese nicht
-gemäss dem standardisierten Rahmenvertrag abgetreten wurden.
+Sie besorgt auch während der Dauer der Leihgeschäfte die ihr gemäss Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung
+sämtlicher Rechte auf den ausgeliehenen Effekten, soweit diese nicht gemäss dem standardisierten Rahmenvertrag abgetreten wurden.
 
 Art. 10
 
@@ -268,18 +292,12 @@ Effekten sind mit dem Vermerk «ausgeliehen» im Inventar des
 Vermögens des Effektenfonds zu belassen und weiterhin in die Vermögensrechnung
 beziehungsweise in die Bilanz einzubeziehen.
 
-4
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 2 Ausgeliehene Effekten sind bei der Einhaltung der gesetzlichen und reglementari-
 
 schen Anlagebeschränkungen weiterhin zu berücksichtigen.
 
 2. Abschnitt: Pensionsgeschäft («Repo, Reverse Repo»)
-(Art. 55 Abs. 1 Bst. b KAG und Art. 76 KKV3)
+(Art. 55 Abs. 1 Bst. b KAG und Art. 76 KKV7)
 
 Art. 11
 
@@ -293,8 +311,7 @@ Repo oder Reverse Sale and Repurchase Agreement;
 
 b.
 
-Repo: Rechtsgeschäft, durch welches eine Partei (Pensionsgeber) gegen
-Bezahlung vorübergehend das Eigentum an Effekten auf eine andere Partei
+Repo: Rechtsgeschäft, durch welches eine Partei (Pensionsgeber) gegen Bezahlung vorübergehend das Eigentum an Effekten auf eine andere Partei
 (Pensionsnehmer) überträgt, wobei diese sich verpflichtet, dem Pensionsgeber bei Fälligkeit Effekten gleicher Art, Menge und Güte sowie die während
 der Dauer des Pensionsgeschäftes anfallenden Erträge zurückzuerstatten.
 Der Pensionsgeber trägt das Kursrisiko der Effekten während der Dauer des
@@ -315,8 +332,20 @@ Grundsätze
 
 1 Die Fondsleitung oder die SICAV kann Pensionsgeschäfte im eigenen Namen und
 
-auf eigene Rechnung mit einer Gegenpartei abschliessen («Principal») oder einen Vermittler damit beauftragen, entweder treuhänderisch in indirekter Stellvertretung («Agent») oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses
-Abschnitts Pensionsgeschäfte mit einer Gegenpartei zu tätigen.
+auf eigene Rechnung mit einer Gegenpartei abschliessen («Principal») oder einen
+Vermittler damit beauftragen, entweder treuhänderisch in indirekter Stellvertretung
+(«Agent») oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses Abschnitts Pensionsgeschäfte mit einer Gegenpartei zu tätigen.
+
+7
+
+SR 951.311
+
+5
+
+951.312
+
+Kreditinstitute
+
 2 Die Fondsleitung oder die SICAV schliesst mit jeder Gegenpartei beziehungsweise
 
 mit jedem Vermittler einen standardisierten Rahmenvertrag über das Pensionsgeschäft ab.
@@ -327,22 +356,11 @@ Art. 13
 
 Zulässige Gegenparteien und Vermittler
 
-1 Die
+1 Die Fondsleitung oder die SICAV tätigt Pensionsgeschäfte nur mit auf diese Ge-
 
-Fondsleitung oder die SICAV tätigt Pensionsgeschäfte nur mit auf diese
-Geschäftsart spezialisierten, erstklassigen Gegenparteien beziehungsweise Vermittlern wie Banken, Brokern und Versicherungsgesellschaften sowie anerkannten
-
-3
-
-SR 951.311
-
-5
-
-951.312
-
-Kredit
-
-Effektenclearing-Organisationen, die eine einwandfreie Durchführung des Pensionsgeschäfts gewährleisten.
+schäftsart spezialisierten, erstklassigen Gegenparteien beziehungsweise Vermittlern
+wie Banken, Brokern und Versicherungsgesellschaften sowie anerkannten Effektenclearing-Organisationen, die eine einwandfreie Durchführung des Pensionsgeschäfts
+gewährleisten.
 2 Die Fondsleitung oder die SICAV hat die schriftliche Zustimmung der Depotbank
 
 einzuholen, wenn diese weder als Gegenpartei noch als Vermittler am Pensionsgeschäft beteiligt werden soll. Die Depotbank kann ihre Zustimmung nur verweigern, wenn nicht sichergestellt ist, dass sie ihren gesetzlichen und vertraglichen
@@ -362,9 +380,9 @@ Art. 15
 
 Zulässigkeit von Reverse Repos
 
-1 Die Fondsleitung oder die SICAV darf im Rahmen von Reverse Repos nur folgen-
+1 Die Fondsleitung oder die SICAV darf im Rahmen von Reverse Repos nur fol-
 
-de Effekten erwerben:
+gende Effekten erwerben:
 a.
 
 fest oder variabel verzinsliche Effekten von Bund, Kantonen und Gemeinden;
@@ -372,8 +390,8 @@ fest oder variabel verzinsliche Effekten von Bund, Kantonen und Gemeinden;
 b.
 
 fest oder variabel verzinsliche Effekten, welche ein langfristiges aktuelles
-Rating einer von der Aufsichtsbehörde anerkannten Rating-Agentur von
-mindestens «A-», «A3» oder gleichwertig aufweisen.
+Rating einer von der FINMA anerkannten Rating-Agentur von mindestens
+«A-», «A3» oder gleichwertig aufweisen.
 
 2 Sinkt das Rating eines Emittenten beziehungsweise der erworbenen Effekten oder
 
@@ -383,7 +401,14 @@ Wahrung der Interessen der Anlegerinnen und Anleger innerhalb einer angemessenen
 
 Reverse Repos erworben hat, weder ausleihen, verkaufen noch als Deckung von
 Verpflichtungen aus derivativen Finanzinstrumenten verwenden.
+
+6
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 16
+
+951.312
 
 Kündigungstermine und -fristen
 
@@ -401,13 +426,6 @@ Umfang und Dauer des Repos
 1 Wenn die Fondsleitung oder die SICAV eine Kündigungsfrist einhalten muss,
 
 bevor sie wieder über die in Pension gegebenen Effekten rechtlich verfügen kann, so
-
-6
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 darf sie vom repofähigen Bestand einer Art nicht mehr als 50 Prozent für Repos
 verwenden.
 2 Sichert hingegen die Gegenpartei beziehungsweise der Vermittler der Fondsleitung
@@ -445,9 +463,17 @@ a.
 
 der Pensionsnehmer dem Pensionsgeber haftet für:
 1. die pünktliche und uneingeschränkte Vergütung der während des Pensionsgeschäfts anfallenden Erträge und der nach Artikel 18 zu erbringenden Ausgleichsleistungen,
-2. die Geltendmachung anderer Vermögensrechte wie Wandel- und
-Bezugsrechte, und
-3. die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge
+
+7
+
+951.312
+2.
+3.
+
+Kreditinstitute
+
+die Geltendmachung anderer Vermögensrechte wie Wandel- und Bezugsrechte, und
+die vertragskonforme Rückerstattung von Effekten gleicher Art, Menge
 und Güte;
 
 b.
@@ -462,12 +488,8 @@ c.
 das Risiko der Verrechnung der geld- und titelmässigen Forderungen aus
 Pensionsgeschäften mit Forderungen der Gegenpartei beziehungsweise des
 Vermittlers ausgeschlossen wird.
-7
 
-951.312
 Art. 20
-
-Kredit
 
 Besondere Pflichten der Depotbank
 
@@ -483,9 +505,9 @@ Sie sorgt für den täglichen Ausgleich in Geld oder Effekten der Wertveränderu
 c.
 
 Sie besorgt auch während der Dauer des Pensionsgeschäfts die ihr gemäss
-Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten
-Effekten, soweit diese nicht gemäss dem standardisierten Rahmenvertrag
-abgetreten wurden.
+Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten Effekten,
+soweit diese nicht gemäss dem standardisierten Rahmenvertrag abgetreten
+wurden.
 
 Art. 21
 
@@ -493,7 +515,7 @@ Repos als Kreditaufnahme
 
 1 Der Abschluss von Repos gilt für den Effektenfonds als Kreditaufnahme im Sinn
 
-von Artikel 77 Absatz 2 KKV4.
+von Artikel 77 Absatz 2 KKV8.
 2 Die geldmässigen Verpflichtungen aus Repos haben zusammen mit den allfälli-
 
 gen anderen aufgenommenen Krediten den gesetzlichen und reglementarischen
@@ -503,16 +525,27 @@ Beschränkungen der Kreditaufnahme zu entsprechen.
 erhaltenen Mittel für die Übernahme von Effekten gleicher Art, Güte, Bonität und
 Laufzeit in Verbindung mit dem Abschluss eines Reverse Repos, so gilt dies nicht
 als Kreditaufnahme.
+
+8
+
+8
+
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 22
+
+951.312
 
 Abgrenzung von Reverse Repos zur Kreditgewährung
 
 1 Der Abschluss von Reverse Repos gilt nicht als Kreditgewährung im Sinn von
 
-Artikel 77 Absatz 1 Buchstabe a KKV5.
-2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Rever-
+Artikel 77 Absatz 1 Buchstabe a KKV9.
+2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Re-
 
-se Repos gelten als flüssige Mittel im Sinn von Artikel 75 KKV.
+verse Repos gelten als flüssige Mittel im Sinn von Artikel 75 KKV.
 Art. 23
 
 Anrechnung an Anlagebeschränkungen
@@ -523,20 +556,7 @@ reglementarischen Anlagebeschränkungen weiterhin zu berücksichtigen.
 2 Durch Reverse Repos erworbene geldmässige Forderungen sind bei der Einhaltung
 
 der gesetzlichen und reglementarischen Anlagebeschränkungen zu berücksichtigen.
-
-4
-5
-
-8
-
-SR 951.311
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
 Art. 24
-
-951.312
 
 Inventar, Vermögensrechnung beziehungsweise Bilanz
 und Erfolgsrechnung
@@ -562,8 +582,18 @@ zum Wert, der diesen unter der Annahme einer linearen Wertentwicklung im Berechn
 
 Reverse Repos» auszuweisen.
 
+9
+
+SR 951.311
+
+9
+
+951.312
+
+Kreditinstitute
+
 3. Abschnitt: Derivative Finanzinstrumente
-(Art. 56 Abs. 3 KAG und Art. 72 KKV6)
+(Art. 56 Abs. 3 KAG und Art. 72 KKV10)
 
 Art. 25
 
@@ -571,7 +601,7 @@ Begriffe
 
 1 Als derivative Finanzinstrumente (Derivate) im Sinn von Artikel 56 KAG gelten
 
-Instrumente, deren Wert von Anlagen im Sinn von Artikel 70 Absatz 1 Buchstaben a–d KKV7 oder von Finanzindizes, Zinssätzen, Krediten, Wechselkursen oder
+Instrumente, deren Wert von Anlagen im Sinn von Artikel 70 Absatz 1 Buchstaben a–d KKV11 oder von Finanzindizes, Zinssätzen, Krediten, Wechselkursen oder
 Währungen abgeleitet wird.
 2 Derivate können wie folgt ausgestaltet sein:
 
@@ -594,20 +624,10 @@ als Wertpapier (Warrant) oder Wertrecht.
 3 Sie können an einer Börse oder an einem anderen geregelten, dem Publikum offen
 
 stehenden Markt gehandelt oder OTC (over-the-counter) abgeschlossen sein.
-
-6
-7
-
-SR 951.311
-SR 951.311
-
-9
-
-951.312
-
-Kredit
-
 4 In diesem Abschnitt bedeuten:
+
+10
+11
 
 10
 
@@ -628,15 +648,21 @@ oder negativen Differenz zwischen dem Verkehrswert des Basiswerts
 und dem Ausübungspreis abhängt und null wird, wenn die Differenz
 das andere Vorzeichen hat,
 2. Credit Default Swap (CDS),
-3. Swap, dessen Zahlungen linear und pfadunabhängig vom Wert des
-Basiswertes oder einem absoluten Betrag abhängen,
+3. Swap, dessen Zahlungen linear und pfadunabhängig vom Wert des Basiswertes oder einem absoluten Betrag abhängen,
 4. Termingeschäft (Future oder Forward), dessen Wert linear vom Wert
 des Basiswertes abhängt;
 
 d.
 
-engagementerhöhend: Derivatengagement, das in seiner ökonomischen Wirkung dem Kauf eines Basiswertes ähnlich ist (z. B. der Kauf einer CallOption, der Kauf eines Futures, der Verkauf einer Put-Option, der Tausch
-von variablen gegen fixe Zinszahlungen oder der Abschluss eines CreditDefault-Swaps als Sicherungsgeber);
+engagementerhöhend: Derivatengagement, das in seiner ökonomischen Wirkung dem Kauf eines Basiswertes ähnlich ist (z. B. der Kauf einer Call-Option, der Kauf eines Futures, der Verkauf einer Put-Option, der Tausch von
+variablen gegen fixe Zinszahlungen oder der Abschluss eines Credit-Default-Swaps als Sicherungsgeber);
+
+SR 951.311
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
 
 e.
 
@@ -648,8 +674,7 @@ Credit-Default-Swaps als Sicherungsnehmer);
 
 f.
 
-exotisches Derivat: Derivat, dessen Wirkungsweise weder durch eine Derivat-Grundform noch durch eine Kombination von Derivat-Grundformen
-beschrieben werden kann (z.B. pfadabhängige Option, Option mit mehreren
+exotisches Derivat: Derivat, dessen Wirkungsweise weder durch eine Derivat-Grundform noch durch eine Kombination von Derivat-Grundformen beschrieben werden kann (z.B. pfadabhängige Option, Option mit mehreren
 Faktoren oder Option mit Kontraktmodifikationen);
 
 g.
@@ -674,15 +699,7 @@ j.
 Kontraktwert:
 1. bei einem Swap das Produkt aus dem Nominalwert des Basiswertes und
 dem Multiplikator,
-
-Kollektive Kapitalanlagen -V der EBK
-
-2.
-
-951.312
-
-bei allen anderen Derivaten das Produkt aus dem Verkehrswert des
-Basiswertes und dem Multiplikator;
+2. bei allen anderen Derivaten das Produkt aus dem Verkehrswert des Basiswertes und dem Multiplikator;
 
 k.
 
@@ -718,10 +735,14 @@ Vega: Veränderung des Preises einer Option bei einer Änderung der Volatilität
 
 r.
 
-Zinssatz-Derivat: Derivat auf eine Obligation, einen Zinssatz oder -index
-usw.
+Zinssatz-Derivat: Derivat auf eine Obligation, einen Zinssatz oder -index usw.
 
+11
+
+951.312
 Art. 26
+
+Kreditinstitute
 
 Grundsätze
 
@@ -732,9 +753,8 @@ Effektenfonds eingesetzt werden.
 
 a.
 
-er in seiner ökonomischen Wirkung auch unter ausserordentlichen Marktverhältnissen nicht zu einer Abweichung von den im Fondsreglement, im
-Prospekt und im vereinfachten Prospekt genannten Anlagezielen beziehungsweise zu einer Veränderung des Anlagecharakters des Effektenfonds
-führt; und
+er in seiner ökonomischen Wirkung auch unter ausserordentlichen Marktverhältnissen nicht zu einer Abweichung von den im Fondsreglement, im Prospekt und im vereinfachten Prospekt genannten Anlagezielen beziehungsweise zu einer Veränderung des Anlagecharakters des Effektenfonds führt;
+und
 
 b.
 
@@ -750,12 +770,7 @@ eines Effektenfonds nicht überschreiten.
 4 Die Fondsleitung oder die SICAV stellt sicher, dass sie den mit Derivaten einge-
 
 gangenen Zahlungs- und Lieferverpflichtungen jederzeit nachkommen kann.
-11
-
-951.312
 Art. 27
-
-Kredit
 
 Voraussetzungen für den Einsatz von Derivaten
 
@@ -787,16 +802,19 @@ Richtlinie und überprüft diese mindestens einmal jährlich.
 3 Die interne Richtlinie regelt nach Massgabe der Struktur und der Risiken der
 
 Fondsleitung oder der SICAV Folgendes:
+a.
 
 12
-
-a.
 
 Organisation:
 1. Aufbau- und Ablauforganisation,
 2. Internes Kontrollsystem (IKS) einschliesslich Compliance,
 3. Instruktion, Überwachung und Kontrolle der Beauftragten,
 4. Genehmigungsverfahren der Richtlinie;
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
 
 b.
 
@@ -821,11 +839,7 @@ Risikopolitik:
 – bei der Aufrechnung von gegenläufigen Positionen und
 – bei der Deckung von physischen Lieferverpflichtungen mit anderen Anlagen;
 
-Kollektive Kapitalanlagen -V der EBK
-
 d.
-
-951.312
 
 Abwicklung und Bewertung:
 1. Dokumentation der Geschäfte,
@@ -849,13 +863,19 @@ diese gemäss den Bestimmungen dieses Abschnitts zu behandeln und nachvollziehba
 4 Warrants sind als Derivat gemäss den Bestimmungen dieses Abschnitts zu behan-
 
 deln. Die zu einer Optionsanleihe gehörende Option gilt als Warrant.
+
+13
+
+951.312
 Art. 29
+
+Kreditinstitute
 
 Kreditderivate
 
 1 Ein engagementerhöhendes Kreditderivat gilt nicht als Bürgschaft im Sinn von
 
-Artikel 77 Absatz 1 Buchstabe a KKV8.
+Artikel 77 Absatz 1 Buchstabe a KKV12.
 2 Der Referenzschuldner eines Kreditderivats muss Beteiligungs- oder Forderungs-
 
 wertpapiere oder -wertrechte ausstehend haben, die an einer Börse oder an einem
@@ -869,8 +889,7 @@ Exotische Derivate
 sie:
 a.
 
-das minimale und maximale Delta über das gesamte Preis-Spektrum der
-Basiswerte berechnen kann; und
+das minimale und maximale Delta über das gesamte Preis-Spektrum der Basiswerte berechnen kann; und
 
 b.
 
@@ -879,27 +898,15 @@ seine Wirkungsweise wie auch die Faktoren, die seine Preisbildung beeinflussen, 
 2 Bei einfachen Effektenfonds, auf die der Commitment-Ansatz II angewendet wird,
 
 ist das exotische Derivat für die Umrechnung in sein Basiswertäquivalent nach
-Artikel 38 Absatz 1 mit seinem maximal möglichen Delta (absoluter Wert) zu
-gewichten. Zudem muss es wie folgt gedeckt sein:
+Artikel 38 Absatz 1 mit seinem maximal möglichen Delta (absoluter Wert) zu gewichten. Zudem muss es wie folgt gedeckt sein:
 a.
 
-8
-
-Ist das maximale Delta positiv, so muss es, mit dem maximalen Delta
-gewichtet, dauernd durch geldnahe Mittel nach Artikel 37 Absatz 5 gedeckt
+Ist das maximale Delta positiv, so muss es, mit dem maximalen Delta gewichtet, dauernd durch geldnahe Mittel nach Artikel 37 Absatz 5 gedeckt
 sein.
 
-SR 951.311
-
-13
-
-951.312
 b.
 
-Kredit
-
-Ist das minimale Delta negativ, so muss es, mit dem minimalen Delta
-gewichtet, dauernd durch entsprechende Basiswerte gedeckt sein.
+Ist das minimale Delta negativ, so muss es, mit dem minimalen Delta gewichtet, dauernd durch entsprechende Basiswerte gedeckt sein.
 
 3 Bei komplexen Effektenfonds muss das jeweilige Risikomess-Modell in der Lage
 
@@ -920,7 +927,18 @@ oder an einem anderen geregelten, dem Publikum offen stehenden Markt ab.
 2 OTC-Geschäfte sind zulässig, wenn die Voraussetzungen nach den Artikeln 32
 
 und 33 erfüllt sind.
+
+12
+
+14
+
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 32
+
+951.312
 
 OTC-Geschäft
 
@@ -949,8 +967,6 @@ glattgestellt werden können.
 
 4 Ist für ein OTC abgeschlossenes Derivat kein Marktpreis erhältlich, so:
 
-14
-
 a.
 
 muss der Preis jederzeit anhand von Bewertungsmodellen, die angemessen
@@ -961,25 +977,19 @@ b.
 
 müssen vor einem Vertragsabschluss konkrete Offerten von mindestens zwei
 möglichen Gegenparteien eingeholt und unter Berücksichtigung des Preises,
-der Bonität, der Risikoverteilung und des Dienstleistungsangebots der
-Gegenparteien das vorteilhafteste Angebot akzeptiert werden; und
+der Bonität, der Risikoverteilung und des Dienstleistungsangebots der Gegenparteien das vorteilhafteste Angebot akzeptiert werden; und
 
 c.
 
-sind der Vertragsabschluss und die Preisbestimmung nachvollziehbar zu
-dokumentieren.
-
-Kollektive Kapitalanlagen -V der EBK
+sind der Vertragsabschluss und die Preisbestimmung nachvollziehbar zu dokumentieren.
 
 Art. 33
-
-951.312
 
 Bonität
 
 1 Bei OTC-Geschäften muss die Gegenpartei oder deren Garant folgendes aktuelles
 
-Mindestrating einer von der Aufsichtsbehörde anerkannten Rating-Agentur aufweisen:
+Mindestrating einer von der FINMA anerkannten Rating-Agentur aufweisen:
 a.
 
 für Verpflichtungen bis zu einem Jahr das höchste kurzfristige Rating («P1»
@@ -1004,6 +1014,12 @@ Bewertung
 zuletzt bezahlten Kursen zu bewerten. Die Kurse müssen von einer externen, von
 der Fondsleitung oder der SICAV und ihren Beauftragten unabhängigen und auf
 diese Geschäftsart spezialisierten Quelle bezogen werden.
+15
+
+951.312
+
+Kreditinstitute
+
 2 Sind für Derivate keine aktuellen Marktpreise erhältlich, so müssen sie anhand von
 
 Bewertungsmodellen, die angemessen und in der Praxis anerkannt sind, aufgrund
@@ -1029,18 +1045,12 @@ Risikomessverfahren
 den Commitment-Ansatz I oder den Commitment-Ansatz II an.
 2 Sie wendet bei komplexen Effektenfonds den Modell-Ansatz an und führt Stress-
 
-tests durch. Dazu bedarf es der Genehmigung der Aufsichtsbehörde.
+tests durch. Dazu bedarf es der Genehmigung der FINMA.
 3 Sie
 
 stimmt das angewandte Risikomessverfahren auf die Anlageziele und die
 Anlagepolitik sowie das Risikoprofil des jeweiligen Effektenfonds ab.
-
-15
-
-951.312
 Art. 37
-
-Kredit
 
 Commitment-Ansatz I
 
@@ -1054,10 +1064,12 @@ liegenden Basiswerten gedeckt sein. Wird das Delta berechnet, so darf es bei der
 Berechnung der notwendigen Basiswerte berücksichtigt werden. Die Bestimmung
 nach Artikel 45 Absatz 3 gilt analog.
 
-3 Eine Deckung mit anderen Anlagen ist zulässig, wenn das engagementreduzieren-
+3 Eine Deckung mit anderen Anlagen ist zulässig, wenn das engagementreduzie-
 
-de Derivat auf einen Index lautet, welcher von einer externen, unabhängigen Stelle
-berechnet wird. Der Index muss für die als Deckung dienenden Anlagen repräsentativ sein, und zwischen dem Index und diesen Anlagen muss eine adäquate Korrelation bestehen.
+rende Derivat auf einen Index lautet, welcher von einer externen, unabhängigen
+Stelle berechnet wird. Der Index muss für die als Deckung dienenden Anlagen
+repräsentativ sein, und zwischen dem Index und diesen Anlagen muss eine adäquate
+Korrelation bestehen.
 4 Bei
 
 engagementerhöhenden Derivaten muss das Basiswertäquivalent (Art. 38
@@ -1065,9 +1077,13 @@ Abs. 1) dauernd durch geldnahe Mittel gedeckt sein.
 
 5 Als geldnahe Mittel gelten:
 
+13
+
+16
+
 a.
 
-flüssige Mittel im Sinn von Artikel 75 KKV9;
+flüssige Mittel im Sinn von Artikel 75 KKV13;
 
 b.
 
@@ -1077,12 +1093,16 @@ c.
 
 kollektive Kapitalanlagen, welche ausschliesslich in flüssigen Mitteln oder
 Geldmarktinstrumenten anlegen;
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
 
 d.
 
-Forderungswertpapiere und -rechte, deren Restlaufzeit höchstens zwölf
-Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen
-nach Artikel 33 Absatz 1 erfüllt;
+Forderungswertpapiere und -rechte, deren Restlaufzeit höchstens zwölf Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen nach
+Artikel 33 Absatz 1 erfüllt;
 
 e.
 
@@ -1101,9 +1121,9 @@ Art. 38
 
 Commitment-Ansatz II
 
-1 Die
+1 Die Derivatpositionen eines einfachen Effektenfonds mit dem Commitment-An-
 
-Derivatpositionen eines einfachen Effektenfonds mit dem CommitmentAnsatz II sind wie folgt in ihre Basiswertäquivalente umzurechnen:
+satz II sind wie folgt in ihre Basiswertäquivalente umzurechnen:
 a.
 
 Futures, Forwards und Swaps mit dem Produkt aus der Anzahl Kontrakte
@@ -1117,16 +1137,6 @@ dem Delta. Wird das Delta nicht berechnet, so ist ein Delta von eins einzusetzen
 2 Gegenläufige Positionen in Derivaten des gleichen Basiswerts und in Anlagen in
 
 diesem Basiswert dürfen gegeneinander aufgerechnet werden. Gegenläufige Positionen von verschiedenen Basiswerten dürfen nur gegeneinander aufgerechnet werden,
-9
-
-16
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 wenn deren Risiken wie Markt-, Kredit- und Währungsrisiken ähnlich und sie hoch
 korreliert sind.
 3
@@ -1153,6 +1163,12 @@ komplexen Effektenfonds die Risiken als Value-at-Risk (VaR).
 2 Das Modell ist eingehend zu dokumentieren. Die Dokumentation muss insbeson-
 
 dere Auskunft geben über die Spezifikation des Risikomess-Modells, das Backtesting und die Stresstests.
+17
+
+951.312
+
+Kreditinstitute
+
 3 Die Fondsleitung oder die SICAV verifiziert periodisch, jedoch mindestens jährlich die Angemessenheit des Modells. Die Ergebnisse sind nachvollziehbar zu
 dokumentieren.
 4 Der VaR eines Effektenfonds darf das Doppelte des VaR des zu diesem Effekten-
@@ -1185,13 +1201,6 @@ Jahr betragen.
 4 Der VaR berücksichtigt Zinsänderungs-, Währungs-, Aktienkurs- und Rohstoffri-
 
 siken. Zusätzlich zu berücksichtigen sind:
-
-17
-
-951.312
-
-Kredit
-
 a.
 
 bei Optionspositionen die Gamma- und Vega-Risiken;
@@ -1222,6 +1231,9 @@ Zusammensetzung sowie deren Änderungen sind nachvollziehbar zu dokumentieren.
 
 gleichsmassstab (Benchmark) wie ein Aktienindex definiert, so darf dieser zur
 Ermittlung des VaR herangezogen werden. Der Vergleichsmassstab muss:
+
+18
+
 a.
 
 derivatfrei sein;
@@ -1235,11 +1247,15 @@ c.
 für die Anlageziele, die Anlagepolitik und die Limiten des Effektenfonds
 repräsentativ sein.
 
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 5 Ist es aufgrund der spezifischen Anlageziele und der Anlagepolitik eines Effekten-
 
 fonds nicht möglich, ein repräsentatives Vergleichsportefeuille zu bilden, so kann
-mit der Aufsichtsbehörde eine VaR-Limite vereinbart werden. Diese ist im Prospekt
-und im vereinfachten Prospekt festzuhalten.
+mit der FINMA eine VaR-Limite vereinbart werden. Diese ist im Prospekt und im
+vereinfachten Prospekt festzuhalten.
 Art. 42
 
 d. Überprüfung des Risikomess-Modells
@@ -1247,28 +1263,22 @@ d. Überprüfung des Risikomess-Modells
 1 Das Risikomess-Modell ist in Bezug auf seine Prognosegüte zu überprüfen. Dazu
 
 sind für einen komplexen Effektenfonds täglich die im Verlauf eines Handelstages
-tatsächlich eingetretenen Wertveränderungen seines Nettovermögens mit dem
-jeweils ermittelten 1-Tages-VaR zu vergleichen (Backtesting).
+tatsächlich eingetretenen Wertveränderungen seines Nettovermögens mit dem jeweils ermittelten 1-Tages-VaR zu vergleichen (Backtesting).
 2 Der Vergleich ist nachvollziehbar zu dokumentieren.
-3 Die zu verwendende Stichprobe setzt sich aus den 250 vorangegangenen Beobach-
+3 Die zu verwendende Stichprobe setzt sich aus den 250 vorangegangenen Beo-
 
-tungen zusammen.
+bachtungen zusammen.
 4 Erweist sich im Backtesting das Risikomess-Modell als nicht praxistauglich, so
 
-sind unverzüglich die Revisionsstelle und die Aufsichtsbehörde zu informieren.
+sind unverzüglich die Prüfgesellschaft14 und die FINMA zu informieren.
 5 Treten im Backtesting mehr als sechs Ausreisser auf, so sind die Praxistauglichkeit
 
-des Risikomess-Modells vertieft abzuklären und die Revisionsstelle und die Aufsichtsbehörde unverzüglich zu informieren.
-6 Die Aufsichtsbehörde kann bei Praxisuntauglichkeit eine rasche Behebung allfälli-
+des Risikomess-Modells vertieft abzuklären und die Prüfgesellschaft und die
+FINMA unverzüglich zu informieren.
+6 Die FINMA kann bei Praxisuntauglichkeit eine rasche Behebung allfälliger Mo-
 
-ger Modellmängel verlangen und eine weitere Beschränkung des Risikos anordnen.
-18
-
-Kollektive Kapitalanlagen -V der EBK
-
+dellmängel verlangen und eine weitere Beschränkung des Risikos anordnen.
 Art. 43
-
-951.312
 
 e. Stresstests
 
@@ -1287,9 +1297,11 @@ Art. 44
 
 f. Änderungen unter dem Modell-Ansatz
 
-1 Die Aufsichtsbehörde kann Abweichungen zulassen von den Anforderungen nach
+1 Die
 
-den Artikeln 39-43.
+FINMA kann Abweichungen zulassen von den Anforderungen nach den
+Artikeln 39-43.
+
 2 Sie
 
 kann andere Risikomess-Modelle zulassen, wenn damit ein angemessener
@@ -1297,9 +1309,19 @@ Schutz gewährleistet ist.
 
 3 Werden Änderungen am Risikomess-Modell, am Backtesting oder an den Stress-
 
-tests vorgenommen, so sind diese von der Aufsichtsbehörde vorgängig genehmigen
-zu lassen.
+tests vorgenommen, so sind diese von der FINMA vorgängig genehmigen zu lassen.
+14
+
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+19
+
+951.312
 Art. 45
+
+Kreditinstitute
 
 Deckung einer physischen Lieferverpflichtung
 
@@ -1335,25 +1357,18 @@ Art. 46
 
 Deckung einer Zahlungsverpflichtung
 
-1 Geht die Fondsleitung oder die SICAV mit einem Derivat eine Zahlungsverpflich-
+1 Geht
 
-tung ein, so muss diese dauernd durch geldnahe Mittel nach Artikel 37 Absatz 5
-gedeckt sein.
-
-19
-
-951.312
-
-Kredit
+die Fondsleitung oder die SICAV mit einem Derivat eine Zahlungsverpflichtung ein, so muss diese dauernd durch geldnahe Mittel nach Artikel 37 Absatz
+5 gedeckt sein.
 
 2 Bei Effektenfonds, auf die der Commitment-Ansatz II oder der Modell-Ansatz
 
 angewendet wird, werden zusätzlich als Deckung anerkannt:
 a.
 
-Forderungswertpapiere und -rechte, deren Restlaufzeit mehr als zwölf
-Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen
-nach Artikel 33 Absatz 1 erfüllt;
+Forderungswertpapiere und -rechte, deren Restlaufzeit mehr als zwölf Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen nach
+Artikel 33 Absatz 1 erfüllt;
 
 b.
 
@@ -1374,7 +1389,14 @@ beinhalten und sich auf die gleichen Basiswerte beziehen.
 6 Kann bei einer Anlage eine Nachschusszahlung fällig werden, so gilt diese als
 
 Zahlungsverpflichtung.
+
+20
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 47
+
+951.312
 
 Allgemeine Anrechnungsvorschriften
 
@@ -1383,7 +1405,7 @@ Allgemeine Anrechnungsvorschriften
 (Maximal- und Minimallimiten) sind zu berücksichtigen:
 a.
 
-die Anlagen, einschliesslich Derivate, im Sinn von Artikel 70 KKV10;
+die Anlagen, einschliesslich Derivate, im Sinn von Artikel 70 KKV15;
 
 b.
 
@@ -1401,14 +1423,9 @@ Art. 48
 
 Anrechnung von Derivaten
 
-1 Derivate sind bei der Einhaltung der gesetzlichen und reglementarischen Maximal-
+1 Derivate sind bei der Einhaltung der gesetzlichen und reglementarischen Maxi-
 
-limiten, namentlich der Risikoverteilungsvorschriften, wie folgt zu berücksichtigen:
-
-10
-
-20
-
+mallimiten, namentlich der Risikoverteilungsvorschriften, wie folgt zu berücksichtigen:
 a.
 
 gekaufte Futures und Forwards oder die engagementerhöhende Seite von
@@ -1418,12 +1435,6 @@ b.
 
 verkaufte Futures und Forwards oder die engagementreduzierende Seite von
 Swaps mit dem Produkt aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
 
 c.
 
@@ -1448,6 +1459,9 @@ Kontraktwert.
 2 Derivate sind bei der Einhaltung der reglementarischen Minimallimiten wie folgt
 
 zu berücksichtigen:
+
+15
+
 a.
 
 gekaufte Futures und Forwards oder die engagementerhöhende Seite von
@@ -1457,6 +1471,14 @@ b.
 
 verkaufte Futures und Forwards oder die engagementreduzierende Seite von
 Swaps mit dem Produkt aus der Anzahl Kontrakte (negativ) und dem Kontraktwert;
+
+SR 951.311
+
+21
+
+951.312
+
+Kreditinstitute
 
 c.
 
@@ -1495,18 +1517,7 @@ von 5 Prozent auf diesen zu berechnen.
 aus Geschäften mit Derivaten mit derselben Gegenpartei können aufgerechnet
 werden, wenn mit dieser Gegenpartei eine Vereinbarung (Nettingvertrag) besteht,
 welche die Voraussetzungen von Artikel 12f der Bankenverordnung vom 17. Mai
-197211 erfüllt.
-
-11
-
-SR 952.02
-
-21
-
-951.312
-
-Kredit
-
+197216 erfüllt.
 3 Forderungen aus Geschäften mit Derivaten gegen eine zentrale Clearingstelle einer
 
 Börse oder eines anderen geregelten, dem Publikum offen stehenden Marktes sind
@@ -1526,20 +1537,30 @@ Offenlegung
 
 1 Ist bei der Verwaltung eines Effektenfonds der Einsatz von Derivaten zulässig, so
 
-sind diese im Fondsreglement, im Prospekt und im vereinfachten Prospekt zu
-umschreiben.
+sind diese im Fondsreglement, im Prospekt und im vereinfachten Prospekt zu umschreiben.
 2 Im Prospekt und im vereinfachten Prospekt ist anzugeben, ob die Derivate als Teil
 
 der Anlagestrategie oder lediglich zur Absicherung von Anlagepositionen eingesetzt
 werden. Zudem ist im Prospekt zu erläutern, wie sich deren Einsatz auf das Risikoprofil des Effektenfonds auswirkt.
-3 Im Fondsreglement sowie im Prospekt und im vereinfachten Prospekt ist festzule-
+3 Im Fondsreglement sowie im Prospekt und im vereinfachten Prospekt ist festzu-
 
-gen, ob es sich um einen einfachen oder komplexen Effektenfonds handelt und
+legen, ob es sich um einen einfachen oder komplexen Effektenfonds handelt und
+
+16
+
+22
+
+SR 952.02
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 welches Risikomessverfahren angewandt wird. Im Prospekt und im vereinfachten
 Prospekt ist zudem das Risikomessverfahren zu umschreiben.
-4 Kann ein Effektenfonds aufgrund des Einsatzes von Derivaten eine erhöhte Volati-
+4 Kann ein Effektenfonds aufgrund des Einsatzes von Derivaten eine erhöhte Vola-
 
-lität oder Hebelwirkung aufweisen, so ist auf diese Eigenschaft im Prospekt und im
+tilität oder Hebelwirkung aufweisen, so ist auf diese Eigenschaft im Prospekt und im
 vereinfachten Prospekt sowie in den Werbeunterlagen besonders hinzuweisen.
 5 Im Prospekt und im vereinfachten Prospekt ist auf die Gegenparteirisiken von
 
@@ -1550,21 +1571,8 @@ Art. 51
 1 Die Vorschriften für Effektenfonds bezüglich Effektenleihe (Art. 1 ff.), Pensions-
 
 geschäft (Art. 11 ff.) und Derivate (Art. 25 ff.) gelten für Übrige Fonds für traditionelle Anlagen analog.
-2 Vorbehalten bleibt Artikel 100 KKV12.
-3 Die
-
-Aufsichtsbehörde kann Abweichungen von diesen Vorschriften zulassen
-(Art. 101 KKV).
-
-12
-
-22
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
+2 Vorbehalten bleibt Artikel 100 KKV17.
+3 Die FINMA kann Abweichungen von diesen Vorschriften zulassen (Art. 101 KKV).
 
 2. Titel:
 Buchführung, Bewertung, Rechenschaftsablage und Publikationspflicht
@@ -1581,7 +1589,7 @@ Buchführung:
 a.
 
 die Bestimmungen über die kaufmännische Buchführung (Art. 957–963 des
-Obligationenrechts13, OR);
+Obligationenrechts18, OR);
 
 b.
 
@@ -1595,9 +1603,21 @@ jahresberichte (Art. 89 ff. KAG) auszurichten und so zu führen, dass die Rechen
 Transaktionen sind einschliesslich der Ausserbilanzgeschäfte sofort nach
 Vertragsabschluss zu erfassen.
 
-4 Sie sind so aufzuzeichnen, dass die Revisionsstelle und die Aufsichtsbehörde sie
+17
+18
 
-nachvollziehen und überprüfen können.
+SR 951.311
+SR 220
+
+23
+
+951.312
+
+Kreditinstitute
+
+4 Sie sind so aufzuzeichnen, dass die Prüfgesellschaft und die FINMA sie nachvoll-
+
+ziehen und überprüfen können.
 5 Durch derivative Finanzinstrumente, Effektenleihe und Pensionsgeschäfte gebun-
 
 dene Basiswerte sind im Inventar zu kennzeichnen.
@@ -1626,21 +1646,11 @@ die Kommanditgesellschaft für kollektive Kapitalanlagen im Gesellschaftsvertrag
 
 nach Artikel 71 massgebende Währung als Rechnungseinheit und das Umrechnungsverfahren fest.
 
-13
-
-SR 220
-
-23
-
-951.312
-
-Kredit
-
 2. Abschnitt: Offene kollektive Kapitalanlagen
 Art. 54
 
 Teilvermögen und Anteilsklassen
-(Art. 92–94 KAG, Art. 112 und 113 KKV14)
+(Art. 92–94 KAG, Art. 112 und 113 KKV19)
 
 1 Bei kollektiven Kapitalanlagen mit Teilvermögen sind die Bestimmungen dieses
 
@@ -1660,14 +1670,24 @@ Anteil- und Anteilscheinkontrolle
 1 Die Depotbank zeichnet die Ausgabe und die Rücknahme der Anteile inklusive
 
 Fraktionen fortlaufend auf. Dabei erfasst sie folgende Angaben:
+
+19
+
+24
+
 a.
 
 das Datum der Ausgabe beziehungsweise der Rücknahme;
 
 b.
 
-die Anzahl der ausgegebenen beziehungsweise der zurückgenommenen
-Anteile;
+die Anzahl der ausgegebenen beziehungsweise der zurückgenommenen Anteile;
+
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
 
 c.
 
@@ -1696,28 +1716,16 @@ auf.
 Art. 56
 
 Immobilienfonds
-(Art. 59 Abs. 1 Bst. b und 83 KAG, Art. 86 Abs. 3 Bst. b und 93 KKV15)
+(Art. 59 Abs. 1 Bst. b und 83 KAG, Art. 86 Abs. 3 Bst. b und 93 KKV20)
 
 1 Der Immobilienfonds und die zu ihm gehörenden Immobiliengesellschaften haben
 
-ihre Rechnung auf den gleichen Tag abzuschliessen. Die Aufsichtsbehörde kann
-Ausnahmen bewilligen, sofern die Erstellung einer konsolidierten Rechnung sichergestellt ist.
+ihre Rechnung auf den gleichen Tag abzuschliessen. Die FINMA kann Ausnahmen
+bewilligen, sofern die Erstellung einer konsolidierten Rechnung sichergestellt ist.
 2 Für die Berechnung des Nettoinventarwertes sind die bei einer allfälligen Liquida-
 
 tion des Immobilienfonds anfallenden Steuern (Grundstück- und gegebenenfalls
 Handänderungssteuern) zu berücksichtigen.
-14
-15
-
-24
-
-SR 951.311
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 3 Abschreibungen auf Grundstücken einschliesslich Zugehör zu Lasten der Erfolgs-
 
 rechnung sind im betriebswirtschaftlich angemessenen Rahmen zulässig.
@@ -1737,12 +1745,22 @@ Private Equity
 
 1 Die Bewertung von Private-Equity-Anlagen ist nach anerkannten internationalen
 
-oder anderen von der Aufsichtsbehörde zugelassenen Standards vorzunehmen,
-soweit die Bewertung in dieser Verordnung nicht geregelt wird.
+oder anderen von der FINMA zugelassenen Standards vorzunehmen, soweit die
+Bewertung in dieser Verordnung nicht geregelt wird.
 2 Die angewendeten Standards sind im Prospekt oder im Reglement ausführlich zu
 
 umschreiben.
 3 Abweichungen sind im Jahresbericht offen zu legen.
+
+20
+
+SR 951.311
+
+25
+
+951.312
+
+Kreditinstitute
 
 2. Abschnitt: Offene kollektive Kapitalanlagen
 (Art. 88 Abs. 2 KAG)
@@ -1759,12 +1777,6 @@ sind linear innerhalb von fünf Jahren abzuschreiben.
 sind unter den weiteren Informationen offen zu legen. Werden diese geändert, so
 sind zusätzlich angepasste Daten zu Informationszwecken für das Vorjahr auszuweisen.
 4 Das übrige Vermögen der SICAV wird gemäss den Artikeln 57 und 58 bewertet.
-
-25
-
-951.312
-
-Kredit
 
 3. Abschnitt: Geschlossene kollektive Kapitalanlagen
 Art. 60
@@ -1795,7 +1807,14 @@ Grundsätze
 2 Aktiven und Passiven beziehungsweise Aufwand- und Ertragspositionen dürfen
 
 vorbehältlich besonderer Bestimmungen nicht miteinander verrechnet werden.
+
+26
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 63
+
+951.312
 
 Private Equity
 (Art. 88 und 108 KAG)
@@ -1811,14 +1830,11 @@ anwendbar erklärten Standards sind zu begründen.
 3 Ist eine Anlage unter ihrem Anschaffungswert eingesetzt, so ist dieser offen zu
 
 legen.
-4 Bei kollektiven Kapitalanlagen, die mehr als 10 Prozent ihres Vermögens in Priva-
+4 Bei kollektiven Kapitalanlagen, die mehr als 10 Prozent ihres Vermögens in Pri-
 
-te Equity anlegen können, sind mindestens folgende Angaben zu den einzelnen nach
-Art und Entwicklungsphase zu gliedernden Private-Equity-Anlagen zu machen,
+vate Equity anlegen können, sind mindestens folgende Angaben zu den einzelnen
+nach Art und Entwicklungsphase zu gliedernden Private-Equity-Anlagen zu machen,
 sofern deren Anteil 2 Prozent des Vermögens der kollektiven Kapitalanlage übersteigt:
-
-26
-
 a.
 
 Beschrieb der Anlage (Firma, Sitz, Zweck, Kapital und Beteiligungsquote);
@@ -1832,10 +1848,6 @@ c.
 
 Angaben über die Verwaltung und die Geschäftsleitung;
 
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 d.
 
 Typisierung nach Entwicklungsphase (wie «Seed», «Early Stage», «Buyout»);
@@ -1847,7 +1859,7 @@ Umfang eingegangener Verpflichtungen (Commitments).
 Art. 64
 
 Tochtergesellschaften
-(Art. 90 Abs. 1 KAG und Art. 68 KKV16)
+(Art. 90 Abs. 1 KAG und Art. 68 KKV21)
 
 1 Werden zur Umsetzung der Anlagepolitik Tochtergesellschaften eingesetzt, so ist
 
@@ -1863,14 +1875,27 @@ sem Zweck ist deren Buchführung auf die Konsolidierung auszurichten.
 Art. 65
 
 SICAV
-(Art. 36 Abs. 1 Bst. b KAG, Art. 68, 70, 86 und 99 KKV17)
+(Art. 36 Abs. 1 Bst. b KAG, Art. 68, 70, 86 und 99 KKV22)
 
 1 Die
 
 Jahresrechnung der SICAV besteht aus der Jahresrechnung der einzelnen
-Teilvermögen der Anlegeraktionärinnen und -aktionäre sowie aus der Jahresrechnung des Teilvermögens der Unternehmeraktionärinnen und -aktionäre und der
-Gesamtrechnung der SICAV.
+Teilvermögen der Anlegeraktionärinnen und -aktionäre sowie aus der Jahresrech-
 
+21
+22
+
+SR 951.311
+SR 951.311
+
+27
+
+951.312
+
+Kreditinstitute
+
+nung des Teilvermögens der Unternehmeraktionärinnen und -aktionäre und der
+Gesamtrechnung der SICAV.
 2 Die
 
 Jahresrechnung weist für die Teilvermögen der Anlegeraktionärinnen und
@@ -1884,8 +1909,9 @@ der betrieblichen Tätigkeit der SICAV unerlässlich ist, und die aktivierten Gr
 
 4 Ebenfalls weist die Jahresrechnung für das Teilvermögen der Unternehmeraktionä-
 
-rinnen und -aktionäre die zulässigen Verbindlichkeiten aus. Zulässig sind kurzfristige sowie hypothekarisch gedeckte Verbindlichkeiten, die im Zusammenhang mit der
-unmittelbaren Ausübung der betrieblichen Tätigkeit der SICAV eingegangen werden.
+rinnen und -aktionäre die zulässigen Verbindlichkeiten aus. Zulässig sind kurzfristige sowie hypothekarisch gedeckte Verbindlichkeiten, die im Zusammenhang mit
+der unmittelbaren Ausübung der betrieblichen Tätigkeit der SICAV eingegangen
+werden.
 5 Die Jahresrechnungen eines oder mehrerer ausgewählter Teilvermögen für Anle-
 
 geraktionärinnen und -aktionäre dürfen nur zusammen mit der Gesamtrechnung der
@@ -1894,19 +1920,6 @@ SICAV veröffentlicht werden.
 
 Jahresrechnung ist Teil des Jahresberichts, der den Geschäftsbericht nach
 Obligationenrecht ersetzt.
-
-16
-17
-
-SR 951.311
-SR 951.311
-
-27
-
-951.312
-
-Kredit
-
 Art. 66
 
 Mindestgliederung der Vermögensrechnung beziehungsweise
@@ -1918,7 +1931,7 @@ Artikeln 67–71 zu veröffentlichen.
 Art. 67
 
 Effektenfonds
-(Art. 53–57 und 89 KAG und Art. 70–85 KKV18)
+(Art. 53–57 und 89 KAG und Art. 70–85 KKV23)
 
 Die Vermögensrechnung beziehungsweise die Bilanz und die Erfolgsrechnung
 weisen folgende Mindestgliederung auf:
@@ -1929,6 +1942,24 @@ weisen folgende Mindestgliederung auf:
 1.2
 1.3
 1.4
+
+23
+
+28
+
+Bankguthaben, einschliesslich Treuhandanlagen bei Drittbanken, aufgeteilt
+in:
+Sichtguthaben
+Zeitguthaben
+Geldmarktinstrumente
+Forderungen aus Pensionsgeschäften
+Effekten, einschliesslich ausgeliehene und pensionierte Effekten, aufgeteilt
+in:
+
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
 1.4.1
 1.4.2
 1.4.3
@@ -1944,14 +1975,8 @@ weisen folgende Mindestgliederung auf:
 1.13
 1.14
 
-Bankguthaben, einschliesslich Treuhandanlagen bei Drittbanken, aufgeteilt
-in:
-Sichtguthaben
-Zeitguthaben
-Geldmarktinstrumente
-Forderungen aus Pensionsgeschäften
-Effekten, einschliesslich ausgeliehene und pensionierte Effekten, aufgeteilt
-in:
+951.312
+
 Obligationen, Wandelobligationen, Optionsanleihen und sonstige
 Forderungswertpapiere und -rechte
 Strukturierte Produkte
@@ -1972,20 +1997,6 @@ Inventarwert pro Anteil
 2.1
 2.1.1
 
-18
-
-28
-
-Derivate:
-Bei Anwendung des Commitment-Ansatzes I:
-betragsmässig und in Prozenten des Nettofondsvermögens und gegliedert
-nach Marktrisiko (Aktienkursänderungsrisiko, Zinsänderungsrisiko),
-Kreditrisiko und Währungsrisiko
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
 2.1.2
 
 2.1.3
@@ -1996,13 +2007,12 @@ Kollektive Kapitalanlagen -V der EBK
 2.5
 2.5.1
 2.5.2
-2.5.3
-2.5.4
-2.6
-2.7
 
-951.312
-
+Derivate:
+Bei Anwendung des Commitment-Ansatzes I:
+betragsmässig und in Prozenten des Nettofondsvermögens und gegliedert
+nach Marktrisiko (Aktienkursänderungsrisiko, Zinsänderungsrisiko),
+Kreditrisiko und Währungsrisiko
 a. Total der engagementerhöhenden Positionen (Basiswertäquivalent)
 b. Total der engagementreduzierenden Positionen (Basiswertäquivalent)
 Bei Anwendung des Commitment-Ansatzes II:
@@ -2027,6 +2037,16 @@ Informationen über Kosten:
 Angaben über die effektiven Vergütungssätze, wo im Fondsreglement
 Maximalsätze angegeben sind
 Angabe und Erläuterung der Performance gemäss Branchenstandard
+29
+
+951.312
+2.5.3
+2.5.4
+2.6
+2.7
+
+Kreditinstitute
+
 Total Expense Ratio (TER) gemäss Branchenstandard
 Portfolio Turnover Rate (PTR) gemäss Branchenstandard
 Hinweis auf Soft Commission Agreements
@@ -2047,6 +2067,20 @@ Grundsätze für die Bewertung sowie Berechnung des Nettoinventarwertes
 3.8
 3.9
 3.10
+3.11
+3.11.1
+3.11.2
+3.11.3
+3.11.4
+3.11.5
+3.12
+3.13
+3.14
+3.15
+3.16
+3.17
+3.18
+Art. 68
 
 Erträge der Bankguthaben
 Erträge der Geldmarktinstrumente
@@ -2063,26 +2097,7 @@ Sonstige Erträge
 Einkauf in laufende Nettoerträge bei der Ausgabe von Anteilen
 Total Erträge abzüglich:
 Passivzinsen
-Revisionsaufwand
-29
-
-951.312
-3.11
-3.11.1
-3.11.2
-3.11.3
-3.11.4
-3.11.5
-3.12
-3.13
-3.14
-3.15
-3.16
-3.17
-3.18
-
-Kredit
-
+Prüfaufwand24
 Reglementarische Vergütungen an:
 die Fondsleitung
 die Unternehmeraktionärinnen und -aktionäre
@@ -2096,14 +2111,27 @@ Realisierte Kapitalgewinne und -verluste
 Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und -verluste
 Gesamterfolg
-
-Art. 68
-
 Immobilienfonds
-(Art. 58–67 und 89 KAG und Art. 86–98 KKV19)
+(Art. 58–67 und 89 KAG und Art. 86–98 KKV25)
 
 Die Vermögensrechnung beziehungsweise die Bilanz und die Erfolgsrechnung
 weisen folgende Mindestgliederung auf:
+
+24
+
+25
+
+30
+
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 1. Vermögensrechnung und Bilanz
 1.1
 1.2
@@ -2123,12 +2151,16 @@ weisen folgende Mindestgliederung auf:
 1.7
 1.8
 1.8.1
-19
+1.8.2
+1.8.3
+1.9
+1.10
+1.11
+1.12
+1.13
+1.14
 
-30
-
-Kasse, Post- und Bankguthaben auf Sicht, einschliesslich Treuhandanlagen
-bei Drittbanken
+Kasse, Post-26 und Bankguthaben auf Sicht, einschliesslich Treuhandanlagen bei Drittbanken
 Bankguthaben auf Zeit, einschliesslich Treuhandanlagen bei Drittbanken
 Kurzfristige festverzinsliche Effekten, aufgeteilt in:
 Sicherstellung von Bauvorhaben (Art. 90 KKV)
@@ -2151,22 +2183,6 @@ Sonstige Vermögenswerte
 Gesamtfondsvermögen abzüglich:
 Verbindlichkeiten, aufgeteilt in:
 Hypotheken und andere hypothekarisch sichergestellte Verbindlichkeiten
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-1.8.2
-1.8.3
-1.9
-1.10
-1.11
-1.12
-1.13
-1.14
-
-951.312
-
 Darlehen und Kredite
 Sonstige Verbindlichkeiten
 Anteile der Minderheitsaktionäre an Immobiliengesellschaften
@@ -2184,6 +2200,22 @@ Inventarwert pro Anteil
 2.5
 2.6
 2.6.1
+26
+
+Höhe des Abschreibungskontos der Grundstücke
+Höhe des Rückstellungskontos für künftige Reparaturen
+Höhe des Kontos der zur Wiederanlage zurückbehaltenen Erträge
+Anzahl der auf Ende des nächsten Rechnungsjahres gekündigten Anteile
+Gesamtversicherungswert des Vermögens
+Kennzahlen gemäss Branchenstandards:
+Mietausfallrate
+
+Infolge des BRB vom 7. Juni 2013 (BBl 2013 4645) der die Anstalt Post in die spezialgesetzliche Schweizerische Post AG umgewandelt und die PostFinance in eine privatrechtliche Aktiengesellschaft ausgegliedert hat, ist der Hinweis auf die Postguthaben seit dem
+26. Juni 2013 gegenstandslos.
+
+31
+
+951.312
 2.6.2
 2.6.3
 2.6.4
@@ -2197,13 +2229,8 @@ Inventarwert pro Anteil
 2.8
 2.9
 
-Höhe des Abschreibungskontos der Grundstücke
-Höhe des Rückstellungskontos für künftige Reparaturen
-Höhe des Kontos der zur Wiederanlage zurückbehaltenen Erträge
-Anzahl der auf Ende des nächsten Rechnungsjahres gekündigten Anteile
-Gesamtversicherungswert des Vermögens
-Kennzahlen gemäss Branchenstandards:
-Mietausfallrate
+Kreditinstitute
+
 Fremdfinanzierungsquote
 Ausschüttungsrendite
 Ausschüttungsquote
@@ -2232,8 +2259,24 @@ Maximalsätze angegeben sind
 3.11
 3.11.1
 3.11.2
+3.12
+3.13
+3.14
+3.15
+3.15.1
+3.15.2
+3.15.3
+3.15.4
+3.15.5
+3.16
+3.17
+3.18
 
-Erträge der Bank- und Postguthaben
+27
+
+32
+
+Erträge der Bank- und Postguthaben27
 Erträge der kurzfristigen festverzinslichen Effekten
 Mietzinseinnahmen (erzielte Bruttoerträge)
 Aktivierte Bauzinsen
@@ -2247,30 +2290,7 @@ Unterhalt und Reparaturen
 Liegenschaftenverwaltung, aufgeteilt in:
 Liegenschaftsaufwand
 Verwaltungsaufwand
-31
-
-951.312
-3.12
-3.13
-3.14
-3.15
-3.15.1
-3.15.2
-3.15.3
-3.15.4
-3.15.5
-3.16
-3.17
-3.18
-3.19
-3.20
-3.21
-3.22
-3.23
-
-Kredit
-
-Schätzungs- und Revisionsaufwand
+Schätzungs- und Prüfaufwand
 Abschreibungen auf Grundstücken
 Rückstellungen für künftige Reparaturen
 Reglementarische Vergütungen an:
@@ -2282,16 +2302,29 @@ weitere Dritte
 Sonstige Aufwendungen
 Ausrichtung laufender Nettoerträge bei der Rücknahme von Anteilen
 Anteile der Minderheitsaktionärinnen und -aktionäre an Immobiliengesellschaften
+
+Infolge des BRB vom 7. Juni 2013 (BBl 2013 4645) der die Anstalt Post in die spezialgesetzliche Schweizerische Post AG umgewandelt und die PostFinance in eine privatrechtliche Aktiengesellschaft ausgegliedert hat, ist der Hinweis auf die Postguthaben seit dem
+26. Juni 2013 gegenstandslos.
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 Nettoertrag
 Realisierte Kapitalgewinne und -verluste
 Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und -verluste
 Gesamterfolg
 
+3.19
+3.20
+3.21
+3.22
+3.23
 Art. 69
 
 Übrige Fonds
-(Art. 68–71 und 89 KAG und Art. 99–102 KKV20)
+(Art. 68–71 und 89 KAG und Art. 99–102 KKV28)
 
 Die Mindestgliederungsvorschriften für Effektenfonds (Art. 67) gelten für übrige
 Fonds sinngemäss. Sie beziehen zusätzlich die für übrige Fonds zulässigen Anlagen
@@ -2300,7 +2333,7 @@ Art. 70
 
 Mindestgliederung der Bilanz und der Erfolgsrechnung
 des Teilvermögens der Unternehmeraktionärinnen und -aktionäre
-(Art. 53 ff. KAG und Art. 68 KKV21)
+(Art. 53 ff. KAG und Art. 68 KKV29)
 
 1 Das Teilvermögen der Unternehmeraktionärinnen und -aktionäre ist zu gliedern in:
 
@@ -2313,7 +2346,7 @@ b.
 Betriebsvermögen
 
 2 Für die Gliederung der Anlagen gelten die Artikel 67–69.
-3 Für die Gliederung des Betriebsvermögens gelten die Artikel 663 und 663a OR22
+3 Für die Gliederung des Betriebsvermögens gelten die Artikel 663 und 663a OR30
 
 sinngemäss. Die Gründungs- und Organisationskosten sind separat auszuweisen.
 4 Für die weiteren Informationen gilt Artikel 663b OR sinngemäss. Zusätzlich sind
@@ -2322,18 +2355,6 @@ die Bewertungsgrundsätze für das materielle und immaterielle Anlagevermögen d
 Unternehmeraktionärinnen und -aktionäre offen zu legen.
 5 Unternehmeraktionärinnen und -aktionäre und stimmrechtsverbundene Aktionärsgruppen, die 5 Prozent der Aktien oder mehr halten, sind im Jahresbericht wie folgt
 aufzuführen:
-
-20
-21
-22
-
-32
-
-SR 951.311
-SR 951.311
-SR 220
-
-Kollektive Kapitalanlagen -V der EBK
 
 a.
 
@@ -2349,14 +2370,28 @@ Höhe der Beteiligung in Prozenten.
 
 Art. 71
 
-951.312
-
 Gesamtrechnung der SICAV
 (Art. 91 KAG)
 
 1 Die Gesamtrechnung der SICAV besteht aus Bilanz, Erfolgsrechnung und weiteren
 
-Informationen beziehungsweise Anhang gemäss OR23 und umfasst die Teilvermögen der Anlegeraktionärinnen und -aktionäre und das Teilvermögen der Unternehmeraktionärinnen und -aktionäre.
+Informationen beziehungsweise Anhang gemäss OR31 und umfasst die Teilvermögen der Anlegeraktionärinnen und -aktionäre und das Teilvermögen der Unternehmeraktionärinnen und -aktionäre.
+28
+29
+30
+31
+
+SR 951.311
+SR 951.311
+SR 220
+SR 220
+
+33
+
+951.312
+
+Kreditinstitute
+
 2 Für die Erstellung der Bilanz und der Erfolgsrechnung sind die Positionen der
 
 Teilvermögen der Anlegeraktionärinnen und -aktionäre zu addieren. Die Gliederung
@@ -2390,17 +2425,6 @@ am Gesamtvermögen der kollektiven Kapitalanlage anzugeben.
 3
 
 Für jeden einzelnen im Inventar ausgewiesenen Wert ist der Anteil am Gesamtvermögen der kollektiven Kapitalanlage anzugeben.
-
-23
-
-SR 220
-
-33
-
-951.312
-
-Kredit
-
 4 Effekten sind darüber hinaus zu gliedern in solche:
 
 a.
@@ -2409,12 +2433,11 @@ die an einer Börse gehandelt werden;
 
 b.
 
-die an einem andern geregelten, dem Publikum offen stehenden Markt
-gehandelt werden;
+die an einem andern geregelten, dem Publikum offen stehenden Markt gehandelt werden;
 
 c.
 
-nach Artikel 70 Absatz 3 der KKV24;
+nach Artikel 70 Absatz 3 der KKV32;
 
 d.
 
@@ -2427,7 +2450,18 @@ die nicht unter die Buchstaben a–d fallen.
 5 Bei den unter Absatz 3 aufgeführten Effekten ist nur das Subtotal je Kategorie
 
 anzugeben und jede Position entsprechend zu kennzeichnen.
+
+32
+
+34
+
+SR 951.311
+
+Kollektivanlagenverordnung-FINMA
+
 Art. 73
+
+951.312
 
 Inventar von Immobilienfonds
 (Art. 89 Abs. 1 Bst. c und 90 KAG)
@@ -2498,17 +2532,7 @@ Ende Jahr ausstehenden Hypotheken und anderen hypothekarisch sichergestellten Ve
 5 Für jeden Immobilienfonds ist ein Verzeichnis der zu diesem gehörenden Immobi-
 
 liengesellschaften unter Angabe der jeweiligen Beteiligungsquote zu publizieren.
-24
-
-34
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
 Art. 74
-
-951.312
 
 Aufstellung der Käufe, Verkäufe und anderer Geschäfte
 (Art. 89 Abs. 1 Bst. e KAG)
@@ -2525,6 +2549,13 @@ Preis bekannt zu geben.
 
 der gleichen oder von verbundenen Fondsleitungen oder SICAV verwaltet werden,
 speziell auszuweisen.
+
+35
+
+951.312
+
+Kreditinstitute
+
 4 Die
 
 im Laufe des Geschäftsjahres gewährten Hypotheken und hypothekarisch
@@ -2581,12 +2612,6 @@ auszuweisen.
 gen sowie den Inventarwert pro Anteil der vergangenen drei Berichtsjahre. Stichtag
 ist der letzte Tag des Berichtsjahres.
 
-35
-
-951.312
-
-Kredit
-
 3. Abschnitt: Verwendung des Erfolges und Ausschüttungen
 Art. 77
 
@@ -2594,6 +2619,8 @@ Verwendung des Erfolges
 (Art. 89 Abs. 1 Bst. a KAG)
 
 1 Die Aufstellung über die Verwendung des Erfolges ist mindestens zu gliedern in:
+
+36
 
 a.
 
@@ -2614,6 +2641,10 @@ Vortrag des Vorjahres;
 e.
 
 zur Verteilung verfügbarer Erfolg;
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
 
 f.
 
@@ -2662,21 +2693,11 @@ Art. 79
 
 Publikation des Ausgabe- und Rücknahmepreises beziehungsweise
 des Inventarwertes
-(Art. 26 Abs. 3 Bst. h, 79, 80, 83 Abs. 4 KAG und Art. 39 KKV25)
+(Art. 26 Abs. 3 Bst. h, 79, 80, 83 Abs. 4 KAG und Art. 39 KKV33)
 
 1 Der Ausgabe- und Rücknahmepreis beziehungsweise der Inventarwert ist in den
+
 im Prospekt genannten Printmedien oder elektronischen Plattformen bei jeder Ausgabe und Rücknahme von Anteilen zu publizieren.
-
-25
-
-36
-
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 2 Die Preise für Effektenfonds und übrige Fonds sind zudem mindestens zweimal
 
 pro Monat zu veröffentlichen.
@@ -2699,10 +2720,19 @@ und 3 stattfindet, sind im Prospekt festzulegen.
 5 Wird der Inventarwert publiziert, so ist der Hinweis «exklusive Kommissionen»
 
 anzufügen.
+33
+
+SR 951.311
+
+37
+
+951.312
 Art. 80
 
+Kreditinstitute
+
 Vereinfachter Prospekt
-(Art. 76 KAG und Art. 107 KKV26)
+(Art. 76 KAG und Art. 107 KKV34)
 
 1 Kollektive Kapitalanlagen oder deren Teilvermögen mit mehreren Anteilsklassen
 
@@ -2711,8 +2741,7 @@ legen.
 2 Kollektive Kapitalanlagen mit mehreren Teilvermögen dürfen für jedes Teilver-
 
 mögen einen separaten vereinfachten Prospekt veröffentlichen. Werden alle Teilvermögen in einem vereinfachten Prospekt wiedergegeben, so sind die Angaben
-nach Anhang II der Kollektivanlagenverordnung (Ziff. 3.3) für jedes Teilvermögen
-einzeln offen zu legen.
+nach Anhang II KKV (Ziff. 3.3) für jedes Teilvermögen einzeln offen zu legen.
 3 Kollektive Kapitalanlagen oder Teilvermögen mit mehreren Anteilsklassen veröf-
 
 fentlichen im gleichen vereinfachten Prospekt die Angaben sämtlicher Anteilsklassen.
@@ -2727,21 +2756,11 @@ Kommanditgesellschaft für kollektive Kapitalanlagen
 1 Die Rechenschaftsablage richtet sich sinngemäss nach den Bestimmungen über die
 
 offenen kollektiven Kapitalanlagen.
-2 Beteiligungen, die zu reinen Anlagezwecken gehalten werden, sind nicht zu konso-
+2 Beteiligungen, die zu reinen Anlagezwecken gehalten werden, sind nicht zu kon-
 
-lidieren, unabhängig vom prozentualen Anteil der Stimmen und des Kapitals an der
-gehaltenen Unternehmung.
-
-26
-
-SR 951.311
-
-37
-
-951.312
+solidieren, unabhängig vom prozentualen Anteil der Stimmen und des Kapitals an
+der gehaltenen Unternehmung.
 Art. 82
-
-Kredit
 
 SICAF
 (Art. 117 KAG)
@@ -2749,21 +2768,31 @@ SICAF
 1 Die Rechenschaftsablage des Einzelabschlusses richtet sich sinngemäss nach den
 
 Bestimmungen für die offenen kollektiven Kapitalanlagen.
-2 Die Konsolidierungspflicht richtet sich nach dem OR27. Die Konsolidierung kann
+2 Die Konsolidierungspflicht richtet sich nach dem OR35. Die Konsolidierung kann
 
 nach international anerkannten Standards erfolgen.
 
-3. Titel: Revision und Revisionsberichte
-1. Kapitel: Revision
-1. Abschnitt: Grundsätze
+34
+35
+
+38
+
+SR 951.311
+SR 220
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
+3. Titel: Prüfung36 und Prüfberichte37
+1. Kapitel:38 Prüfung
 Art. 83
 
 Aufteilung in Rechnungsprüfung und Aufsichtsprüfung und Umfang
 der Prüfungen
-(Art. 128 Abs. 5 KAG)
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung39)40
 
 1 Die jährlichen Prüfungen nach Artikel 128 Absatz 1 KAG werden unterteilt in die
-
 Rechnungsprüfung und die Aufsichtsprüfung. Die Unterteilung erfolgt im Hinblick
 auf die Berichterstattung nach Artikel 104 Absatz 1 Buchstabe a.
 2 Bei Immobilienfonds umfassen die Prüfungen auch die von diesen beherrschten
@@ -2772,265 +2801,75 @@ Immobiliengesellschaften.
 3 Bei Bewilligungsträgern, die Tochtergesellschaften gemäss Artikel 64 einsetzen,
 
 sind diese in die Prüfungen einzubeziehen.
-Art. 84
-
-Prüfungsstandards
-(Art. 128 Abs. 5 KAG)
-
-1 Die Rechnungsprüfung erfolgt im Rahmen der Prüfstandards, die für den Berufsstand massgebend und allgemein anerkannt sind und die abgestimmt sind auf die
-vom geprüften Bewilligungsträger angewandten Rechnungslegungsgrundsätze.
-2 Die
-
-Aufsichtsprüfung erfolgt insbesondere gemäss den Bestimmungen dieser
-Verordnung.
-
-3 Bei der Rechnungsprüfung und der Aufsichtsprüfung sind die anerkannten Stan-
-
-dards und berufsüblichen Massnahmen zur Gewährleistung der Prüfqualität anzuwenden (Prüfmethodologie, Qualitätskontrollen, «second partner review» usw.).
-Art. 85
-
-Prüfansatz
-(Art. 128 Abs. 5 KAG)
-
-1 Die Prüfungen erfolgen aufgrund eines risikoorientierten Ansatzes.
-2 Die Risikobeurteilung beinhaltet eine systematische Erfassung und Analyse der
-Risiken, die für die Urteilsbildung der Revisionsstelle hinsichtlich des Prüfgegenstandes wesentlich sind.
-27
-
-38
-
-SR 220
-
-Kollektive Kapitalanlagen -V der EBK
-
-Art. 86
-
-951.312
-
-Detailregelung
-(Art. 128 Abs. 5 KAG)
-
-Die Prüfungen werden in einem Rundschreiben der Aufsichtsbehörde geregelt.
-
-2. Abschnitt: Meldepflichten
-Art. 87
-
-Meldungen an die Aufsichtsbehörde
-(Art. 128 Abs. 4 KAG)
-
-1 Stellt die Revisionsstelle Verstösse gegen Vorschriften von Artikel 128 Absatz 1
-
-KAG oder Missstände oder strafbare Handlungen fest, so benachrichtigt sie unverzüglich die Aufsichtsbehörde.
-2 Sie
-
-kann bei Verstössen oder Missständen von nur geringfügiger Bedeutung,
-namentlich bei solchen, die das Vermögen der kollektiven Kapitalanlage in keiner
-Weise gefährden, anstelle der sofortigen Benachrichtigung der Aufsichtsbehörde
-nach Artikel 128 Absatz 4 KAG dem Bewilligungsträger eine angemessene Frist zur
-Wiederherstellung des ordnungsgemässen Zustands ansetzen. Die Bereinigung
-solcher geringfügiger Verstösse oder Missstände ist im ausführlichen Revisionsbericht aufzuführen.
-
-3 Wird die Frist nicht eingehalten, so benachrichtigt die Revisionsstelle die Auf-
-
-sichtsbehörde.
-
-3. Abschnitt: Prüfgegenstände und Ziel der Prüfungen
-Art. 88
-
-Rechnungsprüfung
-(Art. 128 Abs. 1 und 5 KAG)
-
-1 Prüfgegenstand der Rechnungsprüfung ist die Jahresrechnung im weiteren Sinne.
-2 Die Revisionsstelle nimmt zudem Stellung zur Angemessenheit der Organisation
-
-und der internen Kontrolle bei der Erstellung der Jahres- und Zwischenabschlüsse
-und zur Bewertung der Aktiven und Passiven und der Ausserbilanzgeschäfte.
-3 Ziel der Rechnungsprüfung ist die Abgabe eines Prüfurteils betreffend die Über-
-
-einstimmung der Jahresrechnung mit den angewandten Rechnungslegungsvorschriften. Das Prüfurteil basiert auf den angewandten Prüfstandards.
-Art. 89
-
-Aufsichtsprüfung
-(Art. 14 ff., 20 ff., 54 ff., 128 Abs. 1 und 5 KAG)
-
-1 Prüfgegenstand der Aufsichtsprüfung ist die Einhaltung der gesetzlichen, vertraglichen, statutarischen und reglementarischen Bestimmungen (Art. 128 Abs. 1 KAG),
-namentlich der Bewilligungsvoraussetzungen (Art. 14 ff. KAG), der Verhaltensvorschriften (Art. 20 ff. KAG) und der Anlagevorschriften (Art. 54 ff. KAG).
-2 Ziel der Aufsichtsprüfung ist die Abgabe eines Prüfurteils über die Einhaltung der
-
-Bestimmungen von Absatz 1.
-39
-
-951.312
-
-Kredit
-
-4. Abschnitt: Prüfkonzept für die Rechnungsprüfung
-(Art. 128 Abs. 1 und 5 KAG)
-
+Art. 84–8941
 Art. 90
+
+Prüfkonzept für die Rechnungsprüfung42
+
 1 Die Rechnungsprüfung beim Anlagefonds, bei der SICAV, der Kommanditgesell-
 
 schaft für kollektive Kapitalanlagen und der SICAF beinhaltet die Angaben nach
 den Artikeln 89 Absatz 1 Buchstaben a–e und h sowie 90 KAG.
 2 Die Rechnungsprüfung bei der Fondsleitung, bei der Vermögensverwalterin und
 
-dem Vermögensverwalter sowie dem Vertreter richtet sich nach Artikel 728 OR28.
-Für den Vertreter kann die Aufsichtsbehörde Abweichungen vorsehen.
-3 Bei der Depotbank und den weiteren von der Bewilligungspflicht im Sinne von
+dem Vermögensverwalter sowie dem Vertreter richtet sich nach Artikel 728 OR43.
+Für den Vertreter kann die FINMA Abweichungen vorsehen.
 
-Artikel 8 KKV29 ausgenommenen Entitäten erfolgt keine Rechnungsprüfung und
-Berichterstattung nach dieser Verordnung.
+36
 
-5. Abschnitt: Prüfkonzept für die Aufsichtsprüfung
-Art. 91
+37
 
-Art der Prüfungen
-(Art. 128 Abs. 1 und 5 KAG)
+38
 
-Die im Rahmen der Aufsichtsprüfungen durchzuführenden Prüfungen umfassen:
-a.
-
-risikoorientierte Prüfungen zur Abdeckung von Schlüssel-Prüfrisiken;
-
-b.
-
-Pflichtprüfungen;
-
-c.
-
-von der Aufsichtsbehörde zusätzlich festgelegte Prüffelder;
-
-d.
-
-Schwerpunktprüfungen.
-
-Art. 92
-
-Prüfung von Schlüssel-Prüfrisiken
-(Art. 128 Abs. 1 und 5 KAG)
-
-1 Schlüssel-Prüfrisiken sind Sachverhalte, die einen wesentlichen Einfluss auf die
-
-Urteilsbildung der Revisionsstelle hinsichtlich der Ergebnisse der Aufsichtsprüfung
-haben können.
-2 Die Revisionsstelle identifiziert die Schlüssel-Prüfrisiken, indem sie sich umfas-
-
-sende Kenntnisse über die Tätigkeit und das Umfeld des Bewilligungsträgers verschafft, die für diesen wesentlichen Geschäftsrisiken analysiert und das inhärente
-Risiko ermittelt.
-3 Sie ermittelt das Kontrollrisiko, indem sie das interne Kontrollsystem, das Risiko-
-
-management und die Compliance verfahrensorientierten Prüfungen unterzieht.
-
-28
-29
-
+39
 40
-
-SR 220
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
-4 Sie ermittelt das kombinierte Risiko, indem sie das inhärente Risiko mit dem
-
-Kontrollrisiko gewichtet. Sie legt auf der Grundlage des kombinierten Risikos für
-jedes Prüffeld die Prüfstrategie fest.
-Art. 93
-
-Pflichtprüfungen
-(Art. 128 Abs. 1 und 5 KAG)
-
-1 Die Pflichtprüfungen stellen sicher, dass die wesentlichen Prüffelder jedes Jahr
-geprüft werden und entsprechende Bestätigungen abgegeben werden können.
-2 Für jedes Prüffeld ist die Prüfstrategie festzulegen, und es ist mindestens eine
-
-prüferische Durchsicht im Sinne von Artikel 96 Absatz 2 Buchstabe b vorzunehmen.
-3 Die Pflichtprüfungen bei den einzelnen Bewilligungsträgern ergeben sich aus dem
-
-Rundschreiben der Aufsichtsbehörde (Art. 86).
-Art. 94
-
-Von der Aufsichtsbehörde zusätzlich festgelegte Prüffelder
-(Art. 128 Abs. 1 und 5 KAG)
-
-Die Aufsichtsbehörde kann jährlich für einzelne oder mehrere Bewilligungsträger
-oder Kategorien von Bewilligungsträgern zusätzliche Prüffelder festlegen. Die
-Prüfstrategie richtet sich nach ihren Vorgaben.
-Art. 95
-
-Schwerpunktprüfungen
-(Art. 128 Abs. 1 und 5 KAG)
-
-1 Die Revisionsstelle führt jährlich eine Schwerpunktprüfung durch. Die Aufsichtsbehörde kann Ausnahmen zulassen.
-2 Die
-
-Revisionsstelle verschafft sich durch die Schwerpunktprüfung über einen
-Mehrjahres-Zyklus hinweg ein zuverlässiges Bild über die Qualität und die Funktionstüchtigkeit der internen Kontrollen, die für die Einhaltung namentlich der Bewilligungsvoraussetzungen, der Verhaltens- und der Anlagevorschriften erforderlich
-sind.
-
-3 Die Schwerpunktprüfung kann das von der Aufsichtsbehörde festgelegte Prüffeld
-
-beschlagen oder ein anderes Prüffeld, das in der Regel in den vergangenen Jahren
-nicht einer Prüfung im Sinne von Artikel 96 Absatz 2 Buchstabe a unterzogen wurde.
-Art. 96
-
-Grad der Verlässlichkeit und Prüftiefe
-(Art. 128 Abs. 1 und 5 KAG)
-
-1 Der Grad der Verlässlichkeit der Aussagen der Revisionsstelle wird bestimmt
-durch die Art der Prüfungshandlungen (Prüftiefe).
-2 Der Verlässlichkeitsgrad ist wie folgt definiert:
-
-a.
-
-Zusicherung hohen Grades (high assurance), welche auf einer Prüfung
-beruht und zu einem positiv formulierten Prüfurteil führt;
 
 41
 
+42
+
+43
+
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Abschnittsüberschriften aufgehoben durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008
+über die Anpassung von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, mit
+Wirkung seit 1. Jan. 2009 (AS 2008 5613).
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Aufgehoben durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5613).
+Eingefügt durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 220
+
+39
+
 951.312
 
-Kredit
+Kreditinstitute
 
-b.
+3 Bei der Depotbank und den weiteren von der Bewilligungspflicht im Sinne von
 
-Zusicherung weniger hohen Grades (moderate assurance), welche auf einer
-prüferischen Durchsicht (review) beruht und zu einem negativ formulierten
-Prüfurteil führt;
-
-c.
-
-Zusicherung tiefen Grades, welche auf einer Plausibilisierung beruht und zu
-einem negativ formulierten Prüfurteil mit der Angabe der Prüftiefe «Plausibilisierung» führt;
-
-d.
-
-keine Zusicherung (no assurance), welcher keine Erhebungen zu Grunde liegen.
-
-6. Abschnitt: Prüfvorgehen
-Art. 97
-
-Prüfplanung
-(Art. 128 Abs. 2 und 5 KAG)
-
-Die Revisionsstelle plant ihre Prüftätigkeit in Übereinstimmung mit den anwendbaren und allgemein anerkannten Grundsätzen des Berufsstandes.
-Art. 98
-
-Sicherstellung von periodisch umfassenden Prüfungshandlungen
-(Art. 128 Abs. 2 und 5 KAG)
-
-Die Revisionsstelle stellt im Rahmen ihrer Mehrjahres-Prüfplanung sicher, dass bei
-einem Bewilligungsträger in allen wichtigen Bereichen, die nicht durch die jährlichen Pflichtprüfungen abgedeckt sind, periodisch Prüfungshandlungen vorgenommen werden.
+Artikel 8 KKV44 ausgenommenen Entitäten erfolgt keine Rechnungsprüfung und
+Berichterstattung nach dieser Verordnung.
+Art. 91–9845
 Art. 99
 
-Zwischenrevision
-(Art. 128 Abs. 1 und 5 KAG)
+Zwischenprüfung46
+(Art. 128 Abs. 1 und 2 KAG, Art. 20 Finanzmarktprüfverordnung47)48
 
-1 Die Revisionsstelle führt bei den Bewilligungsträgern mit Ausnahme der Vertreter
+1 Die Prüfgesellschaft führt bei den Bewilligungsträgern mit Ausnahme der Vertreter
 
-jährlich mindestens eine unangemeldete Zwischenrevision durch (Art. 128 Abs. 1
+jährlich mindestens eine unangemeldete Zwischenprüfung durch (Art. 128 Abs. 1
 KAG).
 2 Sie prüft dabei namentlich, ob:
 
@@ -3042,12 +2881,9 @@ b.
 
 die aufbewahrten Werte vorhanden sind.
 
-3 Anlässlich der Zwischenrevision prüft die Revisionsstelle unter Beachtung des
+3 Anlässlich der Zwischenprüfung prüft die Prüfgesellschaft unter Beachtung des
 
 risikoorientierten Ansatzes auch:
-
-42
-
 a.
 
 die Einhaltung der Bewilligungs- beziehungsweise der Genehmigungsvoraussetzungen;
@@ -3068,119 +2904,128 @@ e.
 
 die ordnungsgemässe Funktion des Informationsflusses zwischen den Bewilligungsträgern und ihren Beauftragten.
 
-Kollektive Kapitalanlagen -V der EBK
+4 Ergibt die Zwischenprüfung Ordnungsmässigkeit, so ist dies in den ausführlichen
+
+Prüfbericht zu übernehmen. Andernfalls benachrichtigt die Prüfgesellschaft unverzüglich die FINMA und reicht ihr innert 30 Tagen einen Bericht über die Zwischenprüfung ein.
+5 Bei Verstössen oder Missständen von nur geringfügiger Bedeutung, namentlich bei
+
+solchen, die das Vermögen der kollektiven Kapitalanlage in keiner Weise gefährden,
+kann die Prüfgesellschaft nach Artikel 27 Absatz 2 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200749 vorgehen, statt die FINMA unverzüglich zu benachrich44
+45
+
+46
+
+47
+48
+
+49
+
+40
+
+SR 951.311
+Aufgehoben durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5613).
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 956.1
+
+Kollektivanlagenverordnung-FINMA
 
 951.312
 
-4 Ergibt die Zwischenrevision Ordnungsmässigkeit, so ist dies in den ausführlichen
+tigen. Die Bereinigung solcher geringfügiger Verstösse oder Missstände ist im
+ausführlichen Prüfbericht aufzuführen.50
+Art. 100 und 10151
 
-Revisionsbericht zu übernehmen. Andernfalls benachrichtigt die Revisionsstelle
-unverzüglich die Aufsichtsbehörde und reicht ihr innert 30 Tagen einen Bericht über
-die Zwischenrevision ein.
-5 Die Revisionsstelle kann bei Verstössen oder Missständen von nur geringfügiger
-
-Bedeutung, namentlich solchen, die das Vermögen der kollektiven Kapitalanlage in
-keiner Weise gefährden, gemäss Artikel 87 Absätze 2 und 3 vorgehen.
-Art. 100
-
-Nachprüfungen
-(Art. 128 Abs. 5 KAG)
-
-1 Setzt die Revisionsstelle eine Frist zur Herstellung des ordnungsgemässen Zustan-
-
-des, so führt sie nach Ablauf derselben eine Nachprüfung durch.
-2 Zeigt die Nachprüfung die Bereinigung der Beanstandung, so erfolgt die Bericht-
-
-erstattung im ausführlichen Revisionsbericht.
-3 Sind die für die Behebung der Beanstandung nötigen Massnahmen innerhalb der
-
-Frist nicht umgesetzt worden, so ist der Aufsichtsbehörde unverzüglich ein Bericht
-über die Ergebnisse der Nachprüfung zuzustellen.
-Art. 101
-
-Verhältnis zur internen Revision des Bewilligungsträgers
-(Art. 128 Abs. 5 KAG)
-
-1 Verfügt der Bewilligungsträger über eine interne Revision, so stimmen sich die
-
-Revisionsstelle und die interne Revision im Rahmen der Festlegung ihrer jeweiligen
-Prüfstrategien ab. Die Verantwortung für die Durchführung der Prüfungen bleibt bei
-der Revisionsstelle.
-2 Die Berichte der internen Revision sind der Revisionsstelle zuzustellen.
-3 Die Revisionsstelle berücksichtigt die Ergebnisse dieser Berichte im Rahmen ihrer
-
-eigenen Prüfungen.
-4 Sie kann bei der internen Revision des Bewilligungsträgers zusätzliche Angaben
-
-anfordern, die sie zur Wahrnehmung ihrer Aufgaben benötigt.
-
-7. Abschnitt: Zusammenarbeit der Revisionsstellen
+7. Abschnitt: Zusammenarbeit der Prüfgesellschaften
 Art. 102
 
-Zusammenarbeit mit der Revisionsstelle der Depotbank
-(Art. 128 Abs. 5 KAG)
+Zusammenarbeit mit der Prüfgesellschaft der Depotbank
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung52)53
 
-1 Die Revisionsstelle der Depotbank prüft von sich aus, ob die Depotbank ihre
-
+1 Die Prüfgesellschaft der Depotbank prüft von sich aus, ob die Depotbank ihre
 Pflichten gemäss KAG, Verordnungen und Vertrag einhält.
-2 Stellt die Revisionsstelle der Depotbank Mängel in der Organisation oder der
+2 Stellt die Prüfgesellschaft der Depotbank Mängel in der Organisation oder der
 
 Kontrolle der Depotbank, Verletzungen des KAG, der Verordnungen, der Statuten
 oder des Fondsreglements durch die Depotbank, die Fondsleitung beziehungsweise
 die SICAV oder deren Beauftragte fest oder erhält sie Anhaltspunkte dafür, dass
 deren Organe, Beauftragte oder nahe stehende Personen ihre Pflichten, namentlich
+die Treuepflicht, verletzt haben, so benachrichtigt sie unverzüglich die FINMA und
+die Prüfgesellschaft der Fondsleitung beziehungsweise der SICAV.
+3 Die Prüfgesellschaft der Depotbank stellt bis spätestens drei Monate nach Abschluss des Geschäftsjahres der Fondsleitung beziehungsweise der SICAV der
+FINMA und der Prüfgesellschaft der Fondsleitung oder der SICAV einen auf die
+kollektiven Kapitalanlagen bezogenen Bericht über die Aufsichtsprüfung zu; sie hat
+allfällige Beanstandungen in den Bericht über die Aufsichtsprüfung der Depotbank
+aufzunehmen.
+4 und 5 …54
 
-43
+50
+
+51
+
+52
+53
+
+54
+
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Aufgehoben durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5613).
+SR 956.161
+Fassung gemäss Ziff. I 1 der Vder FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Aufgehoben durch Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5613).
+
+41
 
 951.312
-
-Kredit
-
-die Treuepflicht, verletzt haben, so benachrichtigt sie unverzüglich die Aufsichtsbehörde und die Revisionsstelle der Fondsleitung beziehungsweise der SICAV.
-3 Die Revisionsstelle der Depotbank stellt bis spätestens drei Monate nach Ab-
-
-schluss des Geschäftsjahres der Fondsleitung beziehungsweise der SICAV der
-Aufsichtsbehörde und der Revisionsstelle der Fondsleitung oder der SICAV einen
-auf die kollektiven Kapitalanlagen bezogenen Bericht über die Aufsichtsprüfung zu;
-sie hat allfällige Beanstandungen in den Bericht über die Aufsichtsprüfung der
-Depotbank aufzunehmen.
-4 Die Revisionsstelle der Fondsleitung beziehungsweise der SICAV berücksichtigt
-
-die Ergebnisse dieses Berichtes im Rahmen ihrer eigenen Prüfungen.
-5 Sie kann bei der Revisionsstelle der Depotbank zusätzliche Angaben anfordern, die
-
-sie zur Wahrnehmung ihrer Aufgaben benötigt.
 Art. 103
 
-Zusammenarbeit mit der Revisionsstelle anderer Beauftragten
-(Art. 126 Abs. 3 und 4 und 128 Abs. 5 KAG)
+Kreditinstitute
+
+Zusammenarbeit mit der Prüfgesellschaft anderer Beauftragten
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung55)56
 
 1 Delegiert die SICAV die Administration an eine Fondsleitung, die nicht von der
 
-gleichen Revisionsstelle geprüft wird, so sorgen die beiden Revisionsstellen für eine
-enge Zusammenarbeit.
+gleichen Prüfgesellschaft geprüft wird, so sorgen die beiden Prüfgesellschaften für
+eine enge Zusammenarbeit.
 2 Beauftragt die Fondsleitung, die SICAV, die Kommanditgesellschaft für kollektive
 
 Anlagen oder die SICAF eine Vermögensverwalterin oder Vermögensverwalter, so
-sorgen die beiden Revisionsstellen für eine Zusammenarbeit.
+sorgen die beiden Prüfgesellschaften für eine Zusammenarbeit.
 3 Bei
 
-Schwerpunktprüfungen gemäss Artikel 95 stellt die Revisionsstelle einer
-fremdverwalteten SICAV auf die entsprechenden Revisionsberichte der Revisionsstelle der beauftragten Fondsleitung ab.
+Schwerpunktprüfungen stellt die Prüfgesellschaft einer fremdverwalteten
+SICAV auf die entsprechenden Prüfberichte der Prüfgesellschaft der beauftragten
+Fondsleitung ab.57
 
-2. Kapitel: Revisionsberichte
+2. Kapitel: Prüfberichte
 1. Abschnitt: Berichterstattung
 Art. 104
 
 Art der Berichte
-(Art. 128 Abs. 3 KAG)
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung58)59
 
-1 Die Revisionsstelle erstattet:
+1 Die Prüfgesellschaft erstattet:
 
 a.
 
-ausführliche Revisionsberichte über die Prüfung der Bewilligungsträger und
-der Anlagefonds sowie der nicht bewilligungspflichtigen Vertreter;
+ausführliche Prüfberichte über die Prüfung der Bewilligungsträger und der
+Anlagefonds sowie der nicht bewilligungspflichtigen Vertreter;
 
 b.
 
@@ -3191,29 +3036,47 @@ Kurzberichte über die Prüfung der kollektiven Kapitalanlagen.
 
 und die Aufsichtsprüfung jeweils in einem einzigen Bericht.
 
-44
+55
+56
 
-Kollektive Kapitalanlagen -V der EBK
+57
+
+58
+59
+
+42
+
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+
+Kollektivanlagenverordnung-FINMA
 
 Art. 105
 
 951.312
 
-Ausführlicher Revisionsbericht
-(Art. 128 Abs. 3 und 5 KAG)
+Ausführlicher Prüfbericht
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung60)61
 
-1 Die
+1 Die Prüfgesellschaft erstattet die ausführlichen Prüfberichte innert sechs Monaten
+nach Abschluss des Rechnungsjahres. Die FINMA kann aus besonderen Gründen
+diese Frist verkürzen oder erstrecken.
+2 Die ausführlichen Prüfberichte über die Fondsleitung beinhalten die von ihr ver-
 
-Revisionsstelle erstattet die ausführlichen Revisionsberichte innert sechs
-Monaten nach Abschluss des Rechnungsjahres. Die Aufsichtsbehörde kann aus
-besonderen Gründen diese Frist verkürzen oder erstrecken.
-2 Die ausführlichen Revisionsberichte über die Fondsleitung beinhalten die von ihr
+walteten Anlagefonds. Stimmt das Rechnungsjahr der Fondsleitung nicht mit demjenigen der Anlagefonds überein, so sind deren Prüfberichte unter Beachtung der
+Fristen nach Absatz 1 als Ergänzung zum Prüfbericht über die Fondsleitung quartalsweise zu erstatten.
+3 Sie sind knapp, eindeutig und kritisch zu verfassen und enthalten alle für die Ad-
 
-verwalteten Anlagefonds. Stimmt das Rechnungsjahr der Fondsleitung nicht mit
-demjenigen der Anlagefonds überein, so sind deren Revisionsberichte unter Beachtung der Fristen nach Absatz 1 als Ergänzung zum Revisionsbericht über die Fondsleitung quartalsweise zu erstatten.
-3 Sie sind knapp, eindeutig und kritisch zu verfassen und enthalten alle für die
-
-Adressaten wesentlichen Feststellungen.
+ressaten wesentlichen Feststellungen.
 4 Sie
 
 enthalten auch die wesentlichen Feststellungen und Empfehlungen in der
@@ -3223,110 +3086,145 @@ ergänzenden schriftlichen Berichterstattung (wie Management Letters usw.).
 
 a.
 
-von der zuständigen leitenden Revisorin oder vom zuständigen leitenden
-Revisor;
+von der zuständigen leitenden Prüferin62 oder vom zuständigen leitenden
+Prüfer;
 
 b.
 
-von einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter der Revisionsstelle mit Zeichnungsberechtigung.
+von einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter der Prüfgesellschaft mit Zeichnungsberechtigung.
 
-6 Die Revisionsstelle stellt die ausführlichen Revisionsberichte direkt dem nach den
+6 Die
 
+Prüfgesellschaft stellt die ausführlichen Prüfberichte direkt dem nach den
 gesetzlichen Bestimmungen, den Statuten oder dem Gesellschaftsvertrag für die
-Oberleitung, Aufsicht und Kontrolle verantwortlichen Organ des Bewilligungsträgers sowie der Aufsichtsbehörde zu.
-7 Die ausführlichen Revisionsberichte der Bewilligungsträger und der Anlagefonds
+Oberleitung, Aufsicht und Kontrolle verantwortlichen Organ des Bewilligungsträgers sowie der FINMA zu.
 
-sind unter den Mitgliedern von deren Organ für die Oberleitung, Aufsicht und Kontrolle in Umlauf zu setzen. Jedes Mitglied dieses Organs hat die Einsichtnahme in
-die Berichte unterschriftlich zu bestätigen. Die Revisionsberichte sind in einer
-Sitzung dieses Organs unter Protokollaufnahme zu besprechen.
+7 Die ausführlichen Prüfberichte der Bewilligungsträger und der Anlagefonds sind
+
+unter den Mitgliedern von deren Organ für die Oberleitung, Aufsicht und Kontrolle
+in Umlauf zu setzen. Jedes Mitglied dieses Organs hat die Einsichtnahme in die
+Berichte unterschriftlich zu bestätigen. Die Prüfberichte sind in einer Sitzung dieses
+Organs unter Protokollaufnahme zu besprechen.
 Art. 106
 
 Meldungen
-(Art. 128 Abs. 5 KAG)
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung63)64
 
-1 Enthalten die ausführlichen Revisionsberichte der Fondsleitung oder der SICAV
+1 Enthalten die ausführlichen Prüfberichte der Fondsleitung oder der SICAV Beanstandungen mit Bezug auf die Verwaltung offener kollektiver Kapitalanlagen, so
 
-Beanstandungen mit Bezug auf die Verwaltung offener kollektiver Kapitalanlagen,
-so bringt die Revisionsstelle dies der Geschäftsleitung und der Revisionsstelle der
-betroffenen Depotbank zur Kenntnis.
-2 Enthalten die ausführlichen Revisionsberichte der Vermögensverwalterin oder des
+60
+61
 
-Vermögensverwalters Beanstandungen mit Bezug auf die Verwaltung kollektiver
-Kapitalanlagen, so bringt die Revisionsstelle dies der Geschäftsleitung und der
-Revisionsstelle der betroffenen kollektiven Kapitalanlagen beziehungsweise der
-Fondsleitung zur Kenntnis.
+62
 
-45
+63
+64
+
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Ausdruck gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2009 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+
+43
 
 951.312
+
+Kreditinstitute
+
+bringt die Prüfgesellschaft dies der Geschäftsleitung und der Prüfgesellschaft der
+betroffenen Depotbank zur Kenntnis.
+2 Enthalten
+
+die ausführlichen Prüfberichte der Vermögensverwalterin oder des
+Vermögensverwalters Beanstandungen mit Bezug auf die Verwaltung kollektiver
+Kapitalanlagen, so bringt die Prüfgesellschaft dies der Geschäftsleitung und der
+Prüfgesellschaft der betroffenen kollektiven Kapitalanlagen beziehungsweise der
+Fondsleitung zur Kenntnis.
 Art. 107
 
-Kredit
-
 Kurzbericht
-(Art. 89 Abs. 1 Bst. i und 128 Abs. 3 und 5 KAG)
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung65)66
 
-1 Die Revisionsstelle erstattet die Kurzberichte rechtzeitig vor der Publikation der
-
+1 Die Prüfgesellschaft erstattet die Kurzberichte rechtzeitig vor der Publikation der
 Jahresberichte. Die Kurzberichte sind in die Jahresberichte aufzunehmen (Art. 89
 Abs. 1 Bst. i KAG).
 2 Die Kurzberichte sind zu unterzeichnen:
 
 a.
 
-von der zuständigen leitenden Revisorin oder vom zuständigen leitenden
-Revisor;
+von der zuständigen leitenden Prüferin oder vom zuständigen leitenden Prüfer;
 
 b.
 
-von einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter der Revisionsstelle mit Zeichnungsberechtigung.
+von einer weiteren Mitarbeiterin oder einem weiteren Mitarbeiter der Prüfgesellschaft mit Zeichnungsberechtigung.
 
 2. Abschnitt: Form und Inhalt der Berichte
 Art. 108
 
-Ausführlicher Revisionsbericht
-(Art. 128 Abs. 3 und 5 KAG)
+Ausführlicher Prüfbericht
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung67)68
 
-Form und Inhalt der ausführlichen Revisionsberichte werden in einem Rundschreiben der Aufsichtsbehörde detailliert geregelt.
+Form und Inhalt der ausführlichen Prüfberichte werden in einem Rundschreiben der
+FINMA detailliert geregelt.
 Art. 109
 
 Kurzbericht
-(Art. 89 Abs. 1 und 128 Abs. 1, 3 und 5 KAG)
+(Art. 128 Abs. 2 KAG, Art. 20 Finanzmarktprüfverordnung69)70
 
-1 Der Kurzbericht äussert sich zur Einhaltung der gesetzlichen, vertraglichen, statu-
-
-tarischen und reglementarischen Vorschriften und zu den Prüfungen der Angaben
+1 Der Kurzbericht äussert sich zur Einhaltung der gesetzlichen, vertraglichen, statutarischen und reglementarischen Vorschriften und zu den Prüfungen der Angaben
 nach Artikel 89 Absatz 1 KAG, bei den Immobilienfonds zusätzlich zu denjenigen
 nach Artikel 90 KAG.
+65
+66
+
+67
+68
+
+69
+70
+
+44
+
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 956.161
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+
+Kollektivanlagenverordnung-FINMA
+
+951.312
+
 2 Bei der SICAV und der SICAF kann der Kurzbericht auch die Berichterstattung
 
-der aktienrechtlichen Revisionsstelle gemäss Artikel 728 OR30 umfassen.
-3 Die Aufsichtsbehörde kann eine Standard-Bestätigung der Branchenorganisation
+der aktienrechtlichen Prüfgesellschaft gemäss Artikel 728 OR71 umfassen.72
+3 Die FINMA kann eine Standard-Bestätigung der Branchenorganisation der Prüfge-
 
-der Revisionsstellen für allgemein verbindlich erklären.
+sellschaften für allgemeinverbindlich erklären.73
 
 4. Titel: Erhebung von Daten
 Art. 110
 
 Stamm- und Bewegungsdaten, Dokumente
-(Art. 144 Abs. 1 KAG und Art. 142 KKV31)
+(Art. 144 Abs. 1 KAG und Art. 142 KKV74)
 
 1 Fondsleitungen, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen,
 SICAF und Vertreter ausländischer kollektiver Kapitalanlagen melden Stamm- und
 Bewegungsdaten gemäss dem Anhang zu dieser Verordnung der von ihnen verwalteten oder vertretenen kollektiven Kapitalanlagen.
-
-30
-31
-
-46
-
-SR 220
-SR 951.311
-
-Kollektive Kapitalanlagen -V der EBK
-
-951.312
-
 2 Die Form der Meldungen und der Zustellungsempfänger sind aus dem Anhang zu
 
 dieser Verordnung ersichtlich.
@@ -3339,7 +3237,7 @@ Art. 111
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung der EBK vom 24. Januar 200132 über die Anlagefonds wird aufgehoben.
+Die Verordnung der EBK vom 24. Januar 200175 über die Anlagefonds wird aufgehoben.
 Art. 112
 
 Übergangsbestimmungen
@@ -3350,26 +3248,40 @@ gefonds, unter Ausschluss von übrigen Fonds mit besonderem Risiko und Immobilie
 Commitment-Ansatz I anwendbar, es sei denn, der Fondsvertrag ist an den Commitment-Ansatz II oder den Modell-Ansatz angepasst worden.
 2 Die Vorschriften dieser Verordnung über die Buchführung, die Bewertung, die
 
-Rechenschaftsablage sowie die Revision und den Revisionsbericht gelten für das am
-1. Januar 2007 oder später beginnende Geschäftsjahr beziehungsweise Rechnungsjahr der Bewilligungsträger und der Anlagefonds.
-3 Die
+Rechenschaftsablage sowie die Prüfung und den Prüfbericht gelten für das am
 
-Pflicht, nach Artikel 108 Daten zu melden und Dokumente zuzustellen,
-beginnt mit der Inkraftsetzung des Anhangs zu dieser Verordnung.
+71
+72
+
+73
+
+74
+75
+
+SR 220
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+Fassung gemäss Ziff. I 1 der V der FINMA vom 20. Nov. 2008 über die Anpassung von
+Behördeverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+SR 951.311
+[AS 2001 1130, 2005 1449 5217, 2006 3867]
+
+45
+
+951.312
+
+Kreditinstitute
+
+1. Januar 2007 oder später beginnende Geschäftsjahr beziehungsweise Rechnungsjahr der Bewilligungsträger und der Anlagefonds.
+3 Die Pflicht, nach Artikel 108 Daten zu melden und Dokumente zuzustellen, be-
+
+ginnt mit der Inkraftsetzung des Anhangs zu dieser Verordnung.
 Art. 113
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Februar 2007 in Kraft.
 
-32
-
-[AS 2001 1130, 2005 1449 5217, 2006 3867]
-
-47
-
-951.312
-
-48
-
-Kredit
+46
