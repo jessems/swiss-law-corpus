@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.171"
 title: "Verordnung über die Kantonale Ethikkommission"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/166/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33"
 format: "pdf"
 ---
@@ -144,7 +144,7 @@ Ethikkommission Geschäfte auf dem Korrespondenzweg behandeln.
 
 1) Fassung
 
-gemäss Ziffer 5 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 747).
 
@@ -192,13 +192,16 @@ einzureichenden Unterlagen, etc. geregelt sind.
 
 Ausstand
 
-§ 16
+§ 16 1)
 Kommissionsmitglieder, welche am Beurteilungsverfahren teilnehmen,
-haben Interessenkonflikte offen zu legen und bei Vorliegen der im Gesetz
-über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 1) oder in Art. 32 Abs. 2 VKlin genannten Gründe in den Ausstand zu treten.
+haben Interessenkonflikte offen zu legen und bei Vorliegen der in der
+Gesetzgebung über die Verwaltungsrechtspflege oder in Art. 32 Abs. 2
+VKlin genannten Gründe in den Ausstand zu treten.
 
-1) SAR 271.100
+1) Fassung gemäss Ziff. 11. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 457).
 
 4
 
@@ -236,10 +239,10 @@ pauschal entschädigt.
 
 1) Fassung
 
-gemäss Ziffer 5 der Verordnung 2 über die Umsetzung der
+gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 747).
-2) Fassung gemäss Ziffer 5 der Verordnung 2 über die Umsetzung der
+2) Fassung gemäss Ziff. 5 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 748).
 3) SAR 165.170
