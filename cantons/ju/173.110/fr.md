@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.110"
 title: "Arrêté dressant la liste des emplois dont les titulaires ont qualité de fonctionnaire"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/47330/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/47332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8888"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 173.110
 
 Arrêté
-dressant la liste des emplois dont les titulaires ont qualité
-de fonctionnaire
+dressant la liste des emplois dont les titulaires ont
+qualité de fonctionnaire
 du 25 octobre 1990
 
 Le Parlement de la République et Canton du Jura,
 vu l’article premier, alinéa 4, de la loi du 26 octobre 1978 sur le statut
-des magistrats, fonctionnaires et employés de la République et Canton
-du Jura1),
+des magistrats, fonctionnaires et employés de la République et
+Canton du Jura1),
 arrête :
 
 Article premier La liste des emplois dont les titulaires ont qualité de
@@ -62,57 +62,27 @@ Agent administratif
 Secrétaires
 
 1.1.13)
-1.1.2
-
-Clinique dentaire scolaire ambulante
-1,00
-1,00
-
-2,00
-
-Médecin-dentiste
-Aide en médecine dentaire
 
 1
 
 173.110
 
 Nombre d’emplois
-1.2
+1.1.2
 
-Service de l’aide sociale
+Clinique dentaire scolaire ambulante
 1,00
 1,00
-4,00
-1,00
-1,00
-1,00
+
+1.2
 
 1.2.1
 
-2.
+2.1
 
 2.1.2
 
 2.2
-
-2.3
-
-6,75
-
-Chef du service
-Inspecteur du travail
-Inspecteur des poids et mesures
-Agents administratifs
-Hygiéniste du travail
-Médecin du travail
-Secrétaire de la médecine du travail
-
-Service de la formation professionnelle
-1,00
-1,00
-1,00
-1,00
 
 2,00
 
@@ -155,7 +125,7 @@ Secrétaire-comptable
 DEPARTEMENT DE L’ECONOMIE
 1,00
 
-2.1
+9,00
 
 Chef du service
 Adjoint au chef du service
@@ -169,21 +139,50 @@ alimentaires
 1,00
 1,00
 
-9,00
+2.
 
+Médecin-dentiste
+Aide en médecine dentaire
+
+Service de l’aide sociale
+1,00
+1,00
 4,00
+1,00
+1,00
+1,00
+
+2,00
+
+6,75
 
 Chef du service
-Adjoint au chef du service
-Comptable
-Secrétaire
+Inspecteur du travail
+Inspecteur des poids et mesures
+Agents administratifs
+Hygiéniste du travail
+Médecin du travail
+Secrétaire de la médecine du travail
 
 2
 
 173.110
 
 Nombre d’emplois
+2.3
+
+Service de la formation professionnelle
+1,00
+1,00
+1,00
+1,00
+
 2.4
+
+Chef du service
+Adjoint au chef du service
+Comptable
+Secrétaire
 
 Service de l’économie rurale
 1,00
@@ -191,6 +190,8 @@ Service de l’économie rurale
 4,50
 1,00
 1,00
+
+4,00
 
 8,50
 
@@ -211,24 +212,11 @@ Service vétérinaire
 
 3.1
 
-7,00
-
-Chef du service
-Géomètre cantonal, adjoint au chef du service
-Urbaniste
-Inspecteur de la police des constructions
-Technicien-géomètre
-Dessinateur-constructeur
+Vétérinaire cantonal
 Secrétaire
 
-Office des eaux et de la protection de la nature
-1,00
-1,00
-1,00
-4,00
-1,00
-1,00
-1,00
+DEPARTEMENT DE L’ENVIRONNEMENT ET DE
+L’EQUIPEMENT
 1,00
 
 1,00
@@ -244,18 +232,41 @@ Service de l’aménagement du territoire
 1,00
 1,00
 
-3.2
+1,00
 
-Vétérinaire cantonal
+7,00
+
+Chef du service
+Géomètre cantonal, adjoint au chef du service
+Urbaniste
+Inspecteur de la police des constructions
+Technicien-géomètre
+Dessinateur-constructeur
 Secrétaire
 
-DEPARTEMENT DE L’ENVIRONNEMENT ET DE
-L’EQUIPEMENT
+3
+
+173.110
+
+Nombre d’emplois
+3.2
+
+Office des eaux et de la protection de la nature
+1,00
+1,00
+1,00
+4,00
+1,00
+1,00
+1,00
+1,00
+5,00
+3,00
+1,00
+1,00
 1,00
 
-1,00
-
-22,00
+3.3
 
 Chef de l’office
 Adjoint au chef de l’office
@@ -265,18 +276,12 @@ Inspecteur de la pêche
 Inspecteur de la protection de la nature
 Inspecteur de la chasse
 Inspecteur de la protection des eaux
-
-3
-
-173.110
-
-Nombre d’emplois
-5,00
-3,00
-1,00
-1,00
-1,00
-3.3
+Gardes de la faune et de la protection de la
+nature
+Pisciculteurs et gardes-pêche
+Concierge
+Secrétaire-comptable
+Secrétaire
 
 Service des forêts
 1,00
@@ -288,14 +293,9 @@ Service des forêts
 1,00
 4,00
 
-3.4
+22,00
 
-Gardes de la faune et de la protection de la
-nature
-Pisciculteurs et gardes-pêche
-Concierge
-Secrétaire-comptable
-Secrétaire
+21,00
 
 Chef du service
 Adjoint au chef du service
@@ -306,64 +306,71 @@ Dessinateur-constructeur
 Comptable
 Agents administratifs
 
-Service des ponts et chaussées
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-1,00
-3,00
-3,00
-11,00
-2,00
-3,00
-13,00
-26,00
+4
 
-21,00
+173.110
+
+Nombre d’emplois
+3.4
+
+Service des ponts et chaussées
 
 77,00
+
+1,00
+1,00
+1,00
+1,00
+1,00
+1,00
 
 Chef du service
 Chef de la section administrative
 Agent administratif
 Secrétaire-comptable
 Secrétaire
-Ingénieur, responsable des routes nationales
-Ingénieur, responsable des routes cantonales
-Ingénieur, responsable de la section technique
+Ingénieur,
+responsable
+des
+routes
+nationales
+1,00
+Ingénieur,
+responsable
+des
+routes
+cantonales
+1,00
+Ingénieur, responsable de la section
+technique
+1,00
 Chef de l’entretien des routes
+1,00
 Inspecteur des chantiers routiers
+1,00
 Surveillant de chantiers
+1,00
 Dessinateur-constructeur
+1,00
 Chef du centre d’entretien
+1,00
 Peintre
+1,00
 Serrurier
+1,00
 Menuisier
+3,00
 Mécaniciens
+3,00
 Chefs de région à l’entretien des routes
-Cantonniers, chefs d’équipe
+11,00 Cantonniers, chefs d’équipe
+2,00
 Magasiniers
+3,00
 Chauffeurs de balayeuse
-Cantonniers-chauffeurs
-Cantonniers
+13,00 Cantonniers-chauffeurs
+26,00 Cantonniers
 
-4
-
-173.110
-
-Nombre d’emplois
 3.5
 
 Service des constructions et des domaines
@@ -378,13 +385,88 @@ Service des constructions et des domaines
 
 3.5.1
 
+Chef du service
+Architecte
+Surveillant de chantiers
+Dessinateur
+Agent administratif
+Secrétaire-comptable
+Secrétaire
+Concierges (Morépont, Justice 2, Château
+de Porrentruy)
+
+Section des permis de construire
+1,00
+1,00
+
+9,50
+
+2,00
+
+Adjoint au chef du service
+Secrétaire
+
+5
+
+173.110
+
+Nombre d’emplois
 3.6
+
+Service des transports et de l’énergie
+1,00
+1,00
+
+4.
 
 4.1
 
+3,00
 2,00
 2,00
 4,00
+
+1,00
+2,00
+4.2
+
+10,00
+
+Directeur du centre (psychologue)
+Adjoint au directeur du centre (psychologue)
+Conseillers d’orientation et psychologues
+scolaires
+Documentaliste
+Secrétaires
+
+Service financier de l’enseignement
+1,00
+1,50
+1,00
+
+15,50
+
+Chef du service
+Responsable de l’enseignement primaire
+Responsable de l’enseignement secondaire
+Conseiller pédagogique spécialisé
+Conseiller
+pédagogique
+des
+écoles
+enfantines
+Conseillers pédagogiques des écoles
+primaires
+Conseillers pédagogiques des écoles
+secondaires
+Agents administratifs
+Secrétaires
+
+Centre d’orientation scolaire et professionnelle
+et de psychologie scolaire4)
+1,00
+1,00
+5,00
 
 1,00
 
@@ -396,9 +478,8 @@ Service de l’enseignement4)
 1,00
 0,50
 1,00
-3,00
 
-2,00
+4.1.1
 
 Chef du service
 Secrétaire
@@ -408,69 +489,48 @@ DEPARTEMENT DE L’EDUCATION
 
 2,00
 
-Adjoint au chef du service
-Secrétaire
-
-Service des transports et de l’énergie
-1,00
-1,00
-
-4.
+3,50
 
 Chef du service
-Architecte
-Surveillant de chantiers
-Dessinateur
-Agent administratif
-Secrétaire-comptable
-Secrétaire
-Concierges (Morépont, Justice 2, Château de
-Porrentruy)
-
-Section des permis de construire
-1,00
-1,00
-
-9,50
-
-15,00
-
-Chef du service
-Responsable de l’enseignement primaire
-Responsable de l’enseignement secondaire
-Conseiller pédagogique spécialisé
-Conseiller pédagogique des écoles enfantines
-Conseillers pédagogiques des écoles
-primaires
-Conseillers pédagogiques des écoles
-secondaires
 Agents administratifs
-Secrétaires
+Secrétaire
 
-5
+6
 
 173.110
 
 Nombre d’emplois
-4.1.1
+4.3
 
-Centre d’orientation scolaire et professionnelle
-et de psychologie scolaire4)
-1,00
-1,00
-5,00
+Office du patrimoine historique
 1,00
 2,00
+1,00
+1,00
+1,00
+1,00
 
-4.2
-
-4.3
+4.4
 
 4.5
 
-5.
-
 5.1
+
+5.1.1
+
+5,50
+
+Chef du service
+Economistes
+Comptable
+Agent administratif
+Secrétaire
+
+Section "Caisse et Comptabilité"
+1,00
+1,00
+0,50
+1,00
 
 1,00
 
@@ -481,6 +541,7 @@ Trésorerie générale
 2,00
 1,00
 0,50
+1,00
 
 1,50
 
@@ -500,7 +561,7 @@ Délégué aux affaires culturelles
 1,00
 0,50
 
-7,00
+5.
 
 Chef de l’office
 Historiens
@@ -514,62 +575,30 @@ Office des sports
 3,00
 1,00
 
+7,00
+
 3,50
 
-Chef du service
-Agents administratifs
-Secrétaire
-
-Office du patrimoine historique
-1,00
-2,00
-1,00
-1,00
-1,00
-1,00
-
-4.4
-
-Directeur du centre (psychologue)
-Adjoint au directeur du centre (psychologue)
-Conseillers d’orientation et psychologues
-scolaires
-Documentaliste
-Secrétaires
-
-Service financier de l’enseignement
-1,00
-1,50
-1,00
-
-10,00
-
-5,50
-
-Chef du service
-Economistes
+Comptable, chef de la section
 Comptable
+Secrétaire-comptable
 Agent administratif
 
-6
+7
 
 173.110
 
 Nombre d’emplois
-1,00
-5.1.1
-
-Section "Caisse et Comptabilité"
-1,00
-1,00
-0,50
-1,00
-
 5.2
 
-5.2.2
+Service des contributions
+1,00
+2,00
+1,00
 
-5.2.3
+5.2.1
+
+5.2.2
 
 5.2.4
 
@@ -602,7 +631,7 @@ impôts
 2,00
 4,00
 
-4,00
+5.2.3
 
 Chef du service
 Juristes
@@ -615,21 +644,7 @@ Section des personnes physiques
 2,00
 2,00
 
-3,50
-
-Comptable, chef de la section
-Comptable
-Secrétaire-comptable
-Agent administratif
-
-Service des contributions
-1,00
-2,00
-1,00
-
-5.2.1
-
-Secrétaire
+4,00
 
 4,50
 
@@ -656,7 +671,7 @@ District des Franches-Montagnes
 
 Chef de la recette
 
-7
+8
 
 173.110
 
@@ -758,7 +773,7 @@ Contrôle des finances
 
 Statisticien
 
-8
+9
 
 173.110
 
@@ -854,7 +869,7 @@ District de Porrentruy
 
 Agents administratifs
 
-9
+10
 
 173.110
 
@@ -945,7 +960,7 @@ Chef de la police des accidents
 Chef de la police de la route
 Agents
 
-10
+11
 
 173.110
 
@@ -1036,7 +1051,7 @@ Chef du bureau
 Bibliothécaire-documentaliste
 Secrétaire
 
-11
+12
 
 173.110
 
@@ -1129,7 +1144,7 @@ Service de la coopération
 Assistants sociaux
 Commis-greffier
 
-12
+13
 
 173.110
 
@@ -1221,7 +1236,7 @@ Bibliothécaire-documentaliste
 Concierge
 Secrétaires
 
-13
+14
 
 173.110
 
@@ -1237,15 +1252,13 @@ Ecole de culture générale
 
 9.6
 
-9.7
+9.77)
 
 0,50
 
 Secrétaire
 
-Ecole de soins infirmiers
-1,00
-2,50
+Ecole des métiers de la santé et du social
 0,50
 
 10.
@@ -1261,13 +1274,11 @@ Ecole supérieure de commerce
 
 5,00
 
-4,00
+0,50
 
-Directrice
-Enseignants-infirmiers
 Secrétaire
 
-RECAPITULATION (état au 1er janvier 2005)
+RECAPITULATION (état au 1er janvier 2009)
 Département de la Santé et des Affaires sociales
 Département de I’Economie
 Département de l’Environnement et de I’Equipement
@@ -1286,16 +1297,16 @@ Ecoles d’Etat
 21,50
 184,50
 26,00
-29,00
+25,50
 
 Total général
 
-579,05
+575,55
 
 Art. 2 L’arrêté du 6 décembre 1984 dressant la liste des emplois dont
 les titulaires ont qualité de fonctionnaire est abrogé.
 
-14
+15
 
 173.110
 
@@ -1309,20 +1320,29 @@ Le secrétaire : Jean-Claude Montavon
 
 1)
 2)
+
 3)
+
 4)
+
 5)
 6)
+
+7)
 
 RSJU 173.11
 Nouvelle teneur selon le ch. IV du décret du 20 mai 1992, en vigueur depuis le 1er
 juillet 1992
-Abrogé par le ch. IV du décret du 20 mai 1992, en vigueur depuis le 1er juillet 1992
-Nouvelle teneur selon l'art. 159 de la loi scolaire du 20 décembre 1990, en vigueur
-depuis le 1er août 1991 (RSJU 410.11)
+Abrogé par le ch. IV du décret du 20 mai 1992, en vigueur depuis le 1er juillet
+1992
+Nouvelle teneur selon l'art. 159 de la loi scolaire du 20 décembre 1990, en
+vigueur depuis le 1er août 1991 (RSJU 410.11)
 15 janvier 1991
 Abrogé par l'article 26, alinéa 5, de la loi du 19 mai 2004 sur la formation
 professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur
 depuis le 1er août 2004
+Nouvelle teneur selon l'article 124 de la loi du 1er octobre 2008 sur l'enseignement
+et la formation des niveaux secondaire II et tertiaire et sur la formation continue,
+en vigueur depuis le 1er janvier 2009 (RSJU 412.11)
 
-15
+16
