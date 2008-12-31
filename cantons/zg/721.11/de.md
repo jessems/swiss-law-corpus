@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105445/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Fassung gemäss Änderung vom 27. März 2003 (GS 27, 759); in Kraft am 7. Juli 2
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 §3
@@ -97,12 +97,14 @@ c) genehmigt gemeindliche Richtpläne.
 §6
 5. Direktion des Innern
 1
-Die Direktion des Innern ist allein zuständig für im Wald gelegene forstliche Bauten und Anlagen und erfüllt im Wald die baupolizeilichen Aufgaben.
+Die Direktion des Innern ist allein zuständig für im Wald gelegene forstliche Bauten und Anlagen und erfüllt im Wald die baupolizeilichen Aufgaben;
+davon ausgenommen ist der forstliche Wasserbau.1)
 2
 Die Zustimmung der Direktion des Innern ist erforderlich für
 a) Ausnahmebewilligungen für nichtforstliche Kleinbauten oder -anlagen
 im Wald;
-b) Ausnahmebewilligungen zur Unterschreitung des Waldabstandes1).
+b) Ausnahmebewilligungen zur Unterschreitung des Waldabstandes2);
+c) den forstlichen Wasserbau.1)
 §7
 6. Einwohnergemeinden
 1
@@ -121,14 +123,14 @@ Entscheide für die Einwohnergemeinde und erfüllt vorbehältlich von § 6 die
 baupolizeilichen Aufgaben.
 4
 Der Gemeinderat kann seine Befugnisse als Baubewilligungs- und Baupolizeibehörde teilweise an eine untere gemeindliche Behörde delegieren.
-
 1)
+2)
 
-Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
-8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
+Fassung gemäss § 97a Ziff. 1 Änd. GewG vom 30. Okt. 2008 (GS 30, 39); in Kraft am 1. Jan. 2009.
+Genehmigt vom UVEK am 8. März 1999 (Art. 52 BG Wald; SR 921.0).
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 2. Abschnitt
@@ -219,7 +221,7 @@ Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kom
 2)
 
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 § 14
@@ -300,7 +302,7 @@ Die Reserve-Bauzonen sind den Bauzonen gleichgestellt. Sie umfassen
 Land, dessen künftige Nutzung bestimmt und dessen Erschliessung etappiert
 ist.
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 2
@@ -384,7 +386,7 @@ Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 19
 über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1).
 
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 § 311)
@@ -468,7 +470,7 @@ Die Beschwerdemöglichkeit gemäss § 41 entfällt.
 SR 700
 
 11
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 § 38
@@ -545,7 +547,7 @@ Art. 26 RPG; § 36 Abs. 1 Ziff. 2 Gemeindegesetz vom 4. Sept. 1980 (BGS 171.1).
 SR 700
 
 13
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 2
@@ -621,7 +623,7 @@ Das bäuerliche Bodenrecht1) bleibt insbesondere für Grenzverbesserungen bei la
 Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs-Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
 
 15
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 § 49
@@ -706,7 +708,7 @@ a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhaltliche T
 Fassung gemäss Änderung durch § 97 Bst. g GewG vom 25. Nov. 1999 (GS 26, 591); in Kraft am 1. Mai 2000.
 
 17
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
@@ -784,7 +786,7 @@ Schätzungskommission
 Der Regierungsrat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus der Präsidentin oder dem Präsidenten, der
 Stellvertreterin oder dem Stellvertreter, drei Mitgliedern und zwei Ersatzmitgliedern.
 19
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 2
@@ -862,7 +864,7 @@ BGS 211.1
 BGS 162.1
 
 21
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung und
@@ -940,7 +942,7 @@ SR 311.0
 2)
 
 23
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
 
 721.11
 10. Abschnitt
@@ -1020,4 +1022,4 @@ Inkrafttreten am 1. Januar 2000
 2)
 
 25
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 4. 2009 – 7
