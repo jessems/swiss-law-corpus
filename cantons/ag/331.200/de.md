@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.200"
 title: "Spitalgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/156/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32"
 format: "pdf"
 ---
@@ -47,8 +47,6 @@ Ziele und
 Massnahmen
 
 1) SR 832.10
-
-22 – 1.6.2004
 
 1
 
@@ -104,8 +102,6 @@ August 2005 (AGS 2005 S. 229).
 
 2
 
-22 – 1.6.2004
-
 Spitalgesetz
 
 331.200
@@ -146,7 +142,6 @@ rung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1.
 August 2005 (AGS 2005 S. 229).
 2) Eingefügt durch § 40 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1.
 August 2005 (AGS 2005 S. 229).
-22 – 1.6.2004
 
 3
 
@@ -203,8 +198,6 @@ Instruktion durch den Grossen Rat.
 
 4
 
-22 – 1.6.2004
-
 Spitalgesetz
 
 331.200
@@ -244,8 +237,6 @@ Im Übrigen gelten die §§ 14–21.
 1) Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
 2) Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
 3) Inkraftsetzung: 1. September 2003 (AGS 2003 S. 230)
-
-22 – 1.6.2004
 
 5
 
@@ -297,8 +288,6 @@ Bei Zweckentfremdung oder Veräusserung der Anlagen und Liegenschaften fällt de
 Die übrigen Investitionen, wie zum Beispiel Mobilien und Medizintechnik, sowie der Unterhalt von Gebäuden und Anlagen werden den Spitälern im Rahmen der Leistungsfinanzierung abgegolten. Strukturbildende
 neue Investitionen bedürfen der Genehmigung des Regierungsrats.
 
-22 – 1.6.2004
-
 Spitalgesetz
 
 331.200
@@ -341,17 +330,12 @@ Kraft seit 1. August 2005 (AGS 2005 S. 229).
 2) Fassung gemäss § 40 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1.
 August 2005 (AGS 2005 S. 229).
 3) Heute: Departement Gesundheit und Soziales
-22 – 1.6.2004
 
 7
 
 331.200
 
-Spitalgesetz
-
 Rechtsschutz
-
-1
 
 Verhandlungskoordination
 Kanton und
@@ -359,14 +343,16 @@ Versicherer
 
 Controlling
 
+Spitalgesetz
+
 § 18
+1
 Können sich Kanton und Spital über Inhalt und Modalitäten des Leistungsvertrags nicht einigen, erlässt der Kanton eine Verfügung, die vom
 Spital mit Beschwerde an das Verwaltungsgericht weitergezogen werden
 kann.
 2
-Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Regierungsrats ist ausgeschlossen. Der Entscheid
-des Verwaltungsgerichts ist abschliessend. Das übrige Verfahren wird in
-einem Dekret geregelt.
+Das Verwaltungsgericht entscheidet innert 2 Monaten. Eine Überprüfung des Ermessens des Regierungsrats ist ausgeschlossen. Das übrige
+Verfahren wird durch Dekret geregelt. 1)
 § 19
 Wenn der Bund im Rahmen der Krankenversicherungsgesetzgebung die
 Pflicht zur Übernahme der Vergütungen der stationären Behandlung
@@ -381,7 +367,7 @@ sicher. Einzelheiten regelt der Rahmenvertrag.
 
 Auskunftspflicht
 
-Das Spital ist verpflichtet, dem Gesundheitsdepartement 1) die zu dessen
+Das Spital ist verpflichtet, dem Gesundheitsdepartement 2) die zu dessen
 Aufgabenerfüllung erforderlichen Informationen und die entsprechenden
 Daten zur Verfügung zu stellen.
 
@@ -395,19 +381,22 @@ Der Kanton beschafft die zur Finanzierung seiner Abgeltungen notwendigen Mittel:
 a) aus den allgemeinen Staatsmitteln sowie aus einer Spitalsteuer als
 Zuschlag zur einfachen Kantonssteuer von höchstens 15 %;
 b) durch Beiträge Dritter.
-2
-Der Grosse Rat legt mit dem Budget den Steuersatz der Spitalsteuer
-fest. 1)
 
-1) Heute: Departement Gesundheit und Soziales
+1) Fassung gemäss Ziff. II./14. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 363).
+2) Heute: Departement Gesundheit und Soziales
 
 8
-
-22 – 1.6.2004
 
 Spitalgesetz
 
 331.200
+
+2
+Der Grosse Rat legt mit dem Budget den Steuersatz der Spitalsteuer
+fest. 1)
 
 § 23
 1
@@ -440,15 +429,11 @@ oder anderweitige Leistungen abschliessen. Die Genehmigung des Grossen Rats gem�
 2
 Die Ausrichtung von finanziellen Beiträgen an die Leistungen von ausserkantonalen Spitälern erfolgt im Rahmen von Leistungsverträgen. Die
 §§ 16, 17, 20 und 21 gelten sinngemäss.
-3
-Die zur Erfüllung der Leistungsverträge notwendigen Mittel werden
-vom Grossen Rat gemäss § 16 Abs. 3 bewilligt.
 
 1) Fassung gemäss § 40 Abs. 5 des Gesetzes über die wirkungsorientierte Steue-
 
 rung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft seit 1.
 August 2005 (AGS 2005 S. 229).
-22 – 1.6.2004
 
 9
 
@@ -456,19 +441,22 @@ August 2005 (AGS 2005 S. 229).
 
 Spitalgesetz
 
+Die zur Erfüllung der Leistungsverträge notwendigen Mittel werden
+vom Grossen Rat gemäss § 16 Abs. 3 bewilligt.
+3
+
 Beiträge an
 Institutionen
 
-1
-
 § 25
+1
 Der Kanton kann Institutionen des Spital- und Gesundheitswesens, die
 der Forschung, Grundlagenbeschaffung, Beratung und Zusammenarbeit
 sowie der Ausbildung von Personal des Gesundheitswesens dienen, mit
 Beiträgen unterstützen.
 2
 Über die Beitragsleistungen entscheidet der Regierungsrat auf der
-Grundlage eines Leistungsvertrags abschliessend.
+Grundlage eines Leistungsvertrags. 1)
 3
 Die zur Erfüllung des Leistungsvertrags notwendigen Mittel werden
 vom Grossen Rat gemäss § 16 Abs. 3 bewilligt.
@@ -483,53 +471,50 @@ bisherigen Rechts
 Mit Ausnahmen der §§ 4–8, 16 und 17, soweit sie sich auf die in § 4a
 des Spitalgesetzes aufgeführten Kranken- und Pflegeheime beziehen, wird
 das Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der
-Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 1) aufgehoben.
+Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 2) aufgehoben.
 2
 Die §§ 5 und 6 des Einführungsgesetzes zum Bundesgesetz über die
-Krankenversicherung (EG KVG) vom 5. September 1995 2) werden aufgehoben.
+Krankenversicherung (EG KVG) vom 5. September 1995 3) werden aufgehoben.
 3
 Mit dem Inkrafttreten dieses Gesetzes werden zudem aufgehoben:
-a) das Dekret über die Kantonsspitäler vom 25. März 1997 3);
+a) das Dekret über die Kantonsspitäler vom 25. März 1997 4);
 b) das Dekret über die psychiatrischen Dienste des Kantons Aargau
-vom 28. März 1995 4);
-c) das Dekret über die Taxen in den kantonalen Krankenanstalten (Taxdekret) vom 3. Dezember 1974 5).
-§ 27
+vom 28. März 1995 5);
+c) das Dekret über die Taxen in den kantonalen Krankenanstalten (Taxdekret) vom 3. Dezember 1974 6).
 
-Änderung
-bisherigen Rechts
+1) Fassung gemäss Ziff. II./14. des Gesetzes über die Verwaltungsrechtspflege
 
-1
-Das Gesundheitsgesetz (GesG) vom 10. November 1987 6) wird wie folgt
-geändert:
-
-1) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143; 1996 S. 44 (SAR 331.100)
-2) AGS 1996 S. 36; 1999 S. 391 (SAR 837.100)
-3) AGS 1997 S. 98 (SAR 331.310)
-4) AGS 1995 S. 46, 165; 1997 S. 101 (SAR 331.320)
-5) AGS Bd. 8 S. 763; Bd. 10 S. 347, 731; Bd. 11 S. 207; Bd. 12 S. 1, 529; Bd. 13
-
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 363).
+2) AGS Bd. 7 S. 719; Bd. 12 S. 575; 1995 S. 143; 1996 S. 44 (SAR 331.100)
+3) AGS 1996 S. 36; 1999 S. 391 (SAR 837.100)
+4) AGS 1997 S. 98 (SAR 331.310)
+5) AGS 1995 S. 46, 165; 1997 S. 101 (SAR 331.320)
+6) AGS Bd. 8 S. 763; Bd. 10 S. 347, 731; Bd. 11 S. 207; Bd. 12 S. 1, 529; Bd. 13
 S. 211; Bd. 14 S. 1, 229, 455, 517, 714; 1996 S. 6; 1997 S. 24, 2002 S. 303
 (SAR 335.310)
-6) AGS Bd. 12 S. 553; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393; 2002 S. 273,
-388 (SAR 301.100)
 
 10
-
-22 – 1.6.2004
 
 Spitalgesetz
 
 331.200
 
+§ 27
+1
+Das Gesundheitsgesetz (GesG) vom 10. November 1987 1) wird wie folgt Änderung
+bisherigen Rechts
+geändert:
+
 Text im betreffenden Erlass eingefügt.
 Das Gesetz über Katastrophenhilfe und Bevölkerungsschutz (KBG) vom
-18. Januar 1983 1) wird wie folgt geändert:
+18. Januar 1983 2) wird wie folgt geändert:
 2
 
 Text im betreffenden Erlass eingefügt.
-Das Dekret über die Rechte und Pflichten der Krankenhauspatienten
-(Patientendekret [PD]) vom 21. August 1990 2) wird wie folgt geändert:
 3
+Das Dekret über die Rechte und Pflichten der Krankenhauspatienten
+(Patientendekret [PD]) vom 21. August 1990 3) wird wie folgt geändert:
 
 Text im betreffenden Erlass eingefügt.
 § 28
@@ -556,12 +541,12 @@ lung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des In- Inkrafttre
 krafttretens.
 
 Angenommen in der Volksabstimmung vom 18. Mai 2003.
-Inkrafttreten: 1. Januar 2004 3)
+Inkrafttreten: 1. Januar 2004 4)
+1) AGS Bd. 12 S. 553; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393; 2002 S. 273,
 
-1) AGS Bd. 11 S. 97; 1995 S. 139; 1998 S. 241 (SAR 515.100)
-2) AGS Bd. 13 S. 283 (SAR 333.110)
-3) RRB vom 5. November 2003 (AGS 2003 S. 287)
-
-22 – 1.6.2004
+388 (SAR 301.100)
+2) AGS Bd. 11 S. 97; 1995 S. 139; 1998 S. 241 (SAR 515.100)
+3) AGS Bd. 13 S. 283 (SAR 333.110)
+4) RRB vom 5. November 2003 (AGS 2003 S. 287)
 
 11
