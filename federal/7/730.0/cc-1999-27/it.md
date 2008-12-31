@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Legge sull'energia del 26 giugno 1998 (LEne)"
 short: "LEne"
 lang: "it"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’energia
 730.0
 
 (LEne)
-del 26 giugno 1998 (Stato 1° maggio 2008)
+del 26 giugno 1998 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies e 24octies della Costituzione federale1;
@@ -46,6 +46,39 @@ c.
 
 favorire un maggiore impiego delle energie indigene e rinnovabili.
 
+3 La generazione annua media di elettricità a partire da energie rinnovabili deve essere
+
+aumentata entro il 2030 di almeno 5400 GWh rispetto al livello del 2000. Come parte
+integrante di questo aumento il Consiglio federale può considerare, fino al 10 per
+cento, anche l’elettricità generata all’estero a partire da energie rinnovabili.3
+4 La generazione annua media di elettricità proveniente da centrali idroelettriche deve
+essere aumentata entro il 2030 di almeno 2000 GWh rispetto al livello del 2000.4
+5 Il consumo energetico finale delle economie domestiche private deve essere stabi-
+
+lizzato entro il 2030 almeno al suo livello al momento dell’entrata in vigore della
+presente disposizione.5
+
+RU 1999 197
+1
+[CS 1 3]
+2
+FF 1996 IV 872
+3
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+4
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+5
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+
+1
+
+730.0
+
+Energia
+
 Art. 2
 
 Collaborazione con i Cantoni, l’economia e altre organizzazioni
@@ -61,25 +94,9 @@ l’esecuzione della presente legge con le organizzazioni economiche.
 
 dell’economia. Se è possibile e necessario, riprendono, parzialmente o totalmente,
 convenzioni nel diritto d’esecuzione. Sono fatte salve la legge federale del 6 ottobre
-19953 sui cartelli e altre limitazioni alla concorrenza, come pure la legge federale del
-6 ottobre 19954 sugli ostacoli tecnici al commercio.
-
-RU 1999 197
-1
-[CS 1 3]
-2
-FF 1996 IV 872
-3
-RS 251
-4
-RS 946.51
-
-1
-
-730.0
+19956 sui cartelli e altre limitazioni alla concorrenza, come pure la legge federale del
+6 ottobre 19957 sugli ostacoli tecnici al commercio.
 Art. 3
-
-Energia
 
 Principi
 
@@ -130,6 +147,18 @@ Nozione e competenze
 1 L’approvvigionamento energetico comprende la produzione, la trasformazione, il
 
 deposito, la preparazione, il trasporto, la trasmissione e la distribuzione di vettori
+6
+7
+
+2
+
+RS 251
+RS 946.51
+
+730.0
+
+Legge
+
 energetici ed energia sino al consumatore finale, compresi l’importazione, l’esportazione e il transito.
 2 L’approvvigionamento energetico è compito dell’economia energetica. La Confe-
 
@@ -142,13 +171,6 @@ Linee direttrici per l’approvvigionamento energetico
 1 Un approvvigionamento energetico sicuro presuppone una sufficiente disponibilità,
 
 un’offerta differenziata e sistemi di distribuzione tecnicamente sicuri ed efficaci.
-
-2
-
-730.0
-
-Legge
-
 2 Un approvvigionamento energetico economico si basa sulle forze di mercato, la
 
 trasparenza dei costi e la capacità concorrenziale internazionale, come pure su una
@@ -158,12 +180,12 @@ politica energetica coordinata a livello internazionale.
 energetico compatibile con le esigenze della protezione
 dell’ambiente significa utilizzare le risorse naturali in modo parsimonioso, impiegare
 energie rinnovabili ed evitare effetti nocivi o molesti per l’uomo e l’ambiente.
-Art. 5bis 5
+Art. 5a8
 
-Caratterizzazione dell’elettricità
+Caratterizzazione dell’elettricità e attestazione della sua provenienza
 
 A tutela dei consumatori finali il Consiglio federale può emanare disposizioni sulla
-caratterizzazione dell’elettricità, segnatamente sul tipo di produzione e sulla provenienza dell’elettricità. Esso può introdurre un obbligo di caratterizzazione.
+caratterizzazione dell’elettricità, segnatamente sul tipo di generazione e sulla provenienza dell’elettricità. Esso può introdurre un obbligo di caratterizzazione e di attestazione della provenienza.
 Art. 6
 
 Impianti produttori di elettricità alimentati con combustibili fossili
@@ -180,34 +202,24 @@ b.
 
 in che modo può essere ragionevolmente utilizzato il calore residuo prodotto.
 
-Art. 7
+Art. 6a9
 
-Condizioni di raccordo per produttori indipendenti
+Sicurezza dell’approvvigionamento
 
-1 Le aziende incaricate dell’approvvigionamento pubblico in energia devono accettare
+1 Se si prospetta che l’approvvigionamento della Svizzera in elettricità non è suffi-
 
-l’energia in eccesso prodotta regolarmente da produttori indipendenti e offerta in una
-forma appropriata per la rete. Per gli impianti di cogenerazione, questo obbligo è
-applicabile solo a condizione che simultaneamente il calore prodotto sia utilizzato.
-2 Per l’elettricità prodotta da impianti di cogenerazione alimentati con energie fossili,
+cientemente assicurato a lungo termine, nel quadro delle loro competenze la Confederazione e i Cantoni creano tempestivamente le condizioni necessarie affinché si
+possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano
+che:
+8
 
-la rimunerazione si fonda sui prezzi d’acquisto di energia equivalente praticati sul
-mercato.
-3 Le aziende incaricate dell’approvvigionamento pubblico in energia devono accettare
+9
 
-l’energia in eccesso ottenuta con energie rinnovabili anche se la produzione non è
-regolare. Detta energia è rimunerata in funzione del prezzo applicabile alla fornitura
-di energia equivalente da parte di nuovi impianti nazionali di produzione.
-4 Per le centrali idroelettriche, la rimunerazione conformemente al capoverso 3 è
-
-riservata agli impianti la cui potenza non supera 1 MW. L’autorità competente in virtù
-del diritto cantonale può, in singoli casi, ridurre la rimunerazione in modo adeguato se
-vi è una manifesta sproporzione tra il prezzo di ripresa e i costi di produzione.
-
-5
-
-Introdotto dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
-1° gen. 2005 (RS 732.1).
+Originario art. 5bis. Introdotto dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia
+nucleare (RS 732.1). Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007
+sull’approvvigionamento elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
 
 3
 
@@ -215,17 +227,38 @@ Introdotto dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nuclea
 
 Energia
 
-5 Le aziende forniscono l’energia ai produttori indipendenti agli stessi prezzi che
+a.
 
-richiedono agli altri acquirenti.
-6 Il Cantone designa l’autorità incaricata di fissare, in caso di controversia, le condi-
+i processi e le procedure necessari siano eseguiti rapidamente;
 
-zioni di raccordo per i produttori indipendenti.
-7 Le spese supplementari delle imprese di distribuzione dell’elettricità per la ripresa di
+b.
 
-energia elettrica da produttori indipendenti sono finanziate dagli esercenti della rete di
-trasmissione con un supplemento sui costi di trasmissione delle reti ad alta tensione.6
-Art. 7a7
+a proposito di costruzioni, impianti, pianificazioni, finanziamenti e altre loro
+attività, vengano privilegiate le tecnologie di generazione improntate all’economicità e alla neutralità dell’impatto climatico, nonché idonee all’ubicazione
+corrispondente;
+
+c.
+
+assicurano che lo Stato collabori con l’economia energetica.
+
+2 La Confederazione si adopera per una collaborazione sufficiente con l’estero.
+
+Art. 710
+
+Condizioni di raccordo per le energie fossili e per quelle rinnovabili
+
+1 I gestori di rete sono tenuti, nel loro comprensorio, a ritirare in una forma appro-
+
+priata per la rete e a rimunerare l’energia fossile e quella rinnovabile, eccettuata
+l’elettricità proveniente da centrali idroelettriche, con una prestazione superiore a
+10 MW. Per quanto concerne la produzione di elettricità generata a partire da energie
+fossili, tale obbligo vige soltanto se l’elettricità è prodotta periodicamente e se contemporaneamente il calore generato viene recuperato.
+2 La rimunerazione si fonda su prezzi d’acquisto di energia equivalente orientati al
+mercato. Il Consiglio federale disciplina i particolari.
+3 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
+
+altri acquirenti.
+Art. 7a11
 
 Condizioni di raccordo per l’elettricità generata a partire
 da energie rinnovabili; bandi di gara per misure efficienti sotto il
@@ -243,6 +276,12 @@ ampliati considerevolmente o rinnovati dopo il 1° gennaio 2006.
 riferimento corrispondenti alla tecnologia più efficiente. L’economicità a lungo
 termine della tecnologia costituisce un presupposto. Il Consiglio federale disciplina i
 dettagli, in particolare:
+
+10
+11
+
+4
+
 a.
 
 il prezzo di costo per ogni tecnologia di generazione, categoria e classe di
@@ -251,6 +290,16 @@ prestazione;
 b.
 
 la riduzione annua dell’ammontare della rimunerazione;
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 ad eccezione dei cpv. 2 e 3 in vigore dal 1° mag. 2008
+(RS 734.7).
+
+Legge
+
+730.0
 
 c.
 
@@ -272,12 +321,6 @@ sotto il profilo energetico, in particolare per l’uso razionale e parsimonioso
 4 Della somma dei supplementi di cui all’articolo 15b capoverso 4 si può rivendicare
 
 al massimo:
-
-6
-7
-
-4
-
 a.
 
 per la forza idrica, il 50 per cento;
@@ -285,24 +328,10 @@ per la forza idrica, il 50 per cento;
 b.
 
 per la tecnologia fotovoltaica:
-
-Nuovo testo giusta il n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore
-dal 1° gen. 2005 (RS 732.1).
-Introdotto dal n. 2 dell'all. alla L del 23 mar. 2007 sull'approvvigionamento elettrico, in
-vigore dal 1° gen. 2009 ad eccezione dei cpv. 2 e 3 in vigore dal 1° mag. 2008 (RS 734.7).
-
-730.0
-
-Legge
-
-1.
-2.
-3.
-
-il 5 per cento se le spese scoperte superano i 50 centesimi per kWh,
-il 10 per cento se le spese scoperte si situano tra i 40 e i 50 centesimi per
+1. il 5 per cento se le spese scoperte superano i 50 centesimi per kWh,
+2. il 10 per cento se le spese scoperte si situano tra i 40 e i 50 centesimi per
 kWh,
-il 20 per cento se le spese scoperte si situano tra i 30 e i 40 centesimi per
+3. il 20 per cento se le spese scoperte si situano tra i 30 e i 40 centesimi per
 kWh;
 
 c.
@@ -317,13 +346,63 @@ per i bandi di gara secondo il capoverso 3, il 5 per cento.
 5 I gestori di rete forniscono l’energia ai produttori agli stessi prezzi praticati per gli
 
 altri acquirenti.
+Art. 7b12
+
+Fornitura di elettricità generata a partire da energie rinnovabili
+
+1 Per conseguire gli obiettivi di cui all’articolo 1 capoversi 3–5, le imprese d’approv-
+
+vigionamento elettrico concludono tra di loro convenzioni sulla fornitura di quantità
+aggiuntive di elettricità generata a partire da energie rinnovabili ai propri clienti e
+sulla negoziazione del plusvalore ecologico di tale elettricità.
+2 L’elettricità ritirata e rimunerata secondo l’articolo 7a è accreditata a tutte le imprese
+
+d’approvvigionamento elettrico proporzionalmente alla loro quota di fornitura di
+elettricità rispetto al consumo finale complessivo.
+3 Le imprese d’approvvigionamento elettrico adottano misure volte a promuovere il
+
+consumo parsimonioso e razionale dell’elettricità e l’utilizzazione di energie indigene
+e rinnovabili.
+
+12
+
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+
+5
+
+730.0
+
+Energia
+
+4 Se si prospetta che gli obiettivi di cui all’articolo 1 capoversi 3 e 4 non possono
+essere conseguiti, il Consiglio federale può impartire alle imprese d’approvvigionamento elettrico, al più presto per il 2016, direttive vincolanti per la fornitura di elettricità generata a partire da energie rinnovabili. Esso disciplina i dettagli, in particolare:
+
+a.
+
+le quantità aggiuntive necessarie di elettricità generata a partire da energie
+rinnovabili;
+
+b.
+
+le esigenze poste all’emissione e alla negoziazione di certificati;
+
+c.
+
+la designazione degli uffici competenti per l’emissione e la negoziazione dei
+certificati;
+
+d.
+
+i pagamenti sostitutivi, qualora le quantità aggiuntive non possano essere
+raggiunte o i certificati non possano essere esibiti.
 
 Capitolo 3: Impiego parsimonioso e razionale dell’energia
 Art. 8
 
 Impianti, veicoli e apparecchi prodotti in serie
 
-1 Il Consiglio federale emana prescrizioni concernenti:8
+1 Il Consiglio federale emana prescrizioni concernenti:13
 
 a.
 
@@ -345,7 +424,7 @@ apparecchi prodotti in serie il cui consumo di energia non è trascurabile.
 
 non sono rispettati, il Consiglio federale può prescrivere le esigenze applicabili alla
 commercializzazione di tali impianti, veicoli e apparecchi. Esso emana simili esigenze per gli apparecchi dal consumo elettrico considerevole, ampiamente diffusi e
-tecnicamente aggiornati, nonché per il consumo standby.9
+tecnicamente aggiornati, nonché per il consumo standby.14
 4 Al posto delle esigenze relative alla commercializzazione, il Consiglio federale può
 
 introdurre strumenti economici.
@@ -353,20 +432,19 @@ introdurre strumenti economici.
 
 di organizzazioni specializzate riconosciute. Le esigenze relative alla commercializzazione e gli obiettivi degli strumenti economici devono essere adeguati secondo
 lo stato della tecnica e gli sviluppi internazionali.
+13
+14
 
-8
-9
+6
 
 Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
 23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7).
 Nuovo testo giusta il n. 2 dell’all. alla L sull’approvvigionamento elettrico del
 23 mar. 2007, in vigore dal 1° apr. 2008 (RS 734.7).
-
-5
 
 730.0
 
-Energia
+Legge
 
 6 Tutti i provvedimenti che il Consiglio federale prende in virtù dei capoversi 1–5
 
@@ -379,15 +457,30 @@ Edifici
 1 Nell’ambito della loro legislazione, i Cantoni istituiscono condizioni quadro favo-
 
 revoli all’impiego parsimonioso e razionale dell’energia e all’impiego di energie rinnovabili.
-2 Emanano
+2 I Cantoni emanano disposizioni sull’impiego parsimonioso e razionale dell’energia
 
-prescrizioni sull’impiego parsimonioso e razionale dell’energia nelle
-nuove costruzioni e negli edifici esistenti. Tengono conto al riguardo del livello della
-tecnica ed evitano ingiustificati ostacoli tecnici al commercio.
+nelle nuove costruzioni e negli edifici esistenti e sostengono l’attuazione dei pertinenti
+standard di consumo. A tal fine tengono conto del livello della tecnica ed evitano
+ingiustificati ostacoli tecnici al commercio.15
+3 I Cantoni emanano in particolare disposizioni concernenti:
 
-3 Emanano in particolare prescrizioni sul conteggio individuale delle spese di riscal-
+a.
 
-damento e di acqua calda nelle nuove costruzioni.
+la quota massima ammissibile di energie non rinnovabili a copertura dell’approvvigionamento termico, per il riscaldamento e l’acqua calda;
+
+b.
+
+l’installazione di nuovi riscaldamenti elettrici fissi a resistenza e la loro
+sostituzione;
+
+c.
+
+le convenzioni sugli obiettivi concluse con i grandi consumatori;
+
+d.
+
+il conteggio individuale delle spese di riscaldamento e di acqua calda nelle
+nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.16
 
 Capitolo 4: Promozione
 Sezione 1: Provvedimenti
@@ -406,7 +499,21 @@ prevalentemente l’informazione, ai Cantoni principalmente la consulenza.
 Cantoni possono istituire organizzazioni di informazione e consulenza al pubblico. La
 Confederazione può sostenere i Cantoni e le organizzazioni private nelle loro attività
 di informazione e di consulenza.
+
+15
+16
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+
+7
+
+730.0
 Art. 11
+
+Energia
 
 Formazione e perfezionamento
 
@@ -424,12 +531,6 @@ Ricerca, sviluppo e dimostrazione
 sviluppo iniziale di nuove tecnologie energetiche, in particolare nell’ambito dell’impiego parsimonioso e razionale dell’energia e dell’impiego di energie rinnovabili.
 Tiene conto al riguardo degli sforzi dei Cantoni e dell’economia.
 2 Sentito il Cantone interessato, può sostenere:
-
-6
-
-730.0
-
-Legge
 
 a.
 
@@ -479,6 +580,13 @@ secondo i profitti conseguiti.
 
 computabili i maggiori costi non ammortizzabili rispetto a quelli delle tecniche
 convenzionali. Per gli altri aiuti finanziari sono computabili le spese effettive assolutamente necessarie all’adempimento del compito.
+
+8
+
+730.0
+
+Legge
+
 4 Eccezionalmente, gli aiuti finanziari di cui al capoverso 2 possono essere aumentati
 al 60 per cento dei costi computabili. L’eccezione è determinata dalla qualità del
 progetto, dall’interesse particolare della Confederazione e dalla situazione finanziaria
@@ -495,13 +603,6 @@ Contributi globali
 
 (art. 13), la Confederazione può versare contributi globali annui ai Cantoni. Sostiene
 singoli progetti in questo settore solo in casi eccezionali.
-
-7
-
-730.0
-
-Energia
-
 2 I contributi globali sono versati ai Cantoni che attuano propri programmi promo-
 
 zionali a sostegno di provvedimenti per l’impiego parsimonioso e razionale
@@ -520,6 +621,78 @@ finanziari messi loro a disposizione.
 Confederazione. Invece del rimborso, l’Ufficio federale può autorizzarne il riporto sul
 programma da realizzare nell’anno successivo.
 
+Art. 15a17
+
+Garanzie contro i rischi
+
+1 Per conseguire gli obiettivi di cui all’articolo 1 capoversi 3 e 4, i gestori di rete
+
+possono prestare, sotto forma di fideiussione, garanzie contro i rischi; l’importo della
+fideiussione non può superare il 50 per cento dei costi d’investimento di impianti per
+lo sfruttamento della geotermia.
+2 Il Consiglio disciplina i dettagli. Può segnatamente imporre esigenze minime agli
+
+impianti per lo sfruttamento della geotermia secondo il capoverso 1.
+Art.15b18
+
+Supplementi sui costi di trasporto delle reti ad alta tensione
+
+1 La società di rete riscuote un supplemento sui costi di trasporto delle reti ad alta
+
+tensione per finanziare:
+17
+18
+
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+
+9
+
+730.0
+
+Energia
+
+a.
+
+i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
+elettricità secondo gli articoli 7a capoverso 1 e 28a capoverso 1;
+
+b.
+
+i costi dei bandi di gara di cui all’articolo 7a capoverso 3;
+
+c.
+
+le perdite da fideiussione secondo l’articolo 15a capoverso 1.
+
+2 La società di rete può traslare il supplemento sui gestori delle reti subalterne. Questi
+
+possono a loro volta traslarlo sui consumatori finali.
+3 Per i consumatori finali i cui costi per l’elettricità superano il 10 per cento del plus-
+
+valore lordo, il supplemento 1 può ammontare al massimo al 3 per cento dei costi
+dell’elettricità. Nei casi di rigore, il Consiglio federale può prevedere una percentuale
+massima anche per altri consumatori finali che a causa del supplemento risultassero
+considerevolmente menomati nella loro competitività.
+4 La somma dei supplementi non può superare 0,6 centesimi per kWh sul consumo
+
+finale per anno; almeno 0,5 centesimi di tale somma è riservato alla rimunerazione per
+l’immissione di energia di cui all’articolo 7a. La somma delle fideiussioni in corso e
+delle perdite da fideiussione traslate sui costi di trasporto delle reti ad alta tensione
+non può superare i 150 milioni di franchi.
+5 Con i supplementi la società di rete può istituire un fondo alimentato in funzione dei
+
+bisogni.
+
+Capitolo 4a:19 Convenzioni internazionali
+Art. 15c
+Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 1997 20
+sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
+concludere convenzioni internazionali che rientrano nel campo d’applicazione della
+presente legge.
+
 Capitolo 5: Esecuzione e disposizioni d’applicazione
 Art. 16
 
@@ -531,6 +704,19 @@ zione necessarie. Esso può delegare al Dipartimento il compito di emanare dispo
 2 Per l’esecuzione, il Consiglio federale può avvalersi di organizzazioni private.
 3 L’Ufficio federale può delegare a terzi compiti di verifica, controllo e vigilanza.
 
+19
+20
+
+10
+
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+RS 172.010
+
+730.0
+
+Legge
+
 Art. 17
 
 Compiti affidati a organizzazioni dell’economia
@@ -538,9 +724,6 @@ Compiti affidati a organizzazioni dell’economia
 1 Il Consiglio federale può affidare a organizzazioni dell’economia in particolare i
 
 seguenti compiti:
-
-8
-
 a.
 
 convenire indicazioni uniformi e comparabili del consumo energetico di
@@ -568,10 +751,6 @@ f.
 fungere da intermediario, segnatamente mediante l’informazione, la consulenza e la concessione di fideiussioni, per il finanziamento da parte di terzi di
 impianti destinati alla produzione poco inquinante e all’impiego parsimonioso
 e razionale dell’energia;
-
-Legge
-
-730.0
 
 g.
 
@@ -608,13 +787,19 @@ al Consiglio federale.
 3 Rappresentanti della Confederazione non possono far parte degli organi dirigenti
 
 delle organizzazioni incaricate.
+
+11
+
+730.0
 Art. 19
+
+Energia
 
 Esecuzione da parte dei Cantoni
 
-1 I Cantoni eseguono i provvedimenti di cui agli articoli 6, 7 e 9; sono sostenuti al
+1 I Cantoni eseguono i provvedimenti di cui agli articoli 6 e 9; a tal fine sono sostenuti
 
-riguardo dalla Confederazione. Se una legge federale attribuisce a un’autorità federale
+dalla Confederazione. 21 Se una legge federale attribuisce a un’autorità federale
 l’esecuzione in un ambito specifico, questa autorità esegue anche le corrispondenti
 disposizioni della presente legge.
 2 I Cantoni informano regolarmente il Dipartimento sui loro provvedimenti d’ese-
@@ -628,10 +813,12 @@ Verifica dell’efficacia
 
 sente legge hanno contribuito a raggiungere gli obiettivi menzionati nell’articolo 1.
 2 I risultati delle verifiche sono pubblicati.
-3 Ogni sei anni almeno, il Consiglio federale valuta l’effetto dei provvedimenti pro-
+3 Il Consiglio federale valuta ogni cinque anni l’effetto dei provvedimenti della pre-
 
-mozionali, e in particolare quello dei contributi finanziari, e riferisce alle Camere
-federali sui risultati.
+sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungimento degli
+obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
+essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
+necessari.22
 Art. 21
 
 Obbligo di informare
@@ -641,13 +828,6 @@ Obbligo di informare
 chi che consumano energia è tenuto a fornire alle autorità federali le informazioni
 indispensabili per la preparazione e la realizzazione dei provvedimenti, come pure per
 la verifica della loro efficacia.
-
-9
-
-730.0
-
-Energia
-
 2 Gli interessati forniscono i documenti necessari alle autorità e garantiscono loro
 l’accesso agli impianti durante il normale orario di lavoro.
 
@@ -672,6 +852,20 @@ segreto d’ufficio.
 
 2 Il segreto di fabbricazione e il segreto d’affari sono garantiti in ogni caso.
 
+21
+22
+
+12
+
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+Nuovo testo giusta il n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2009 (RS 734.7).
+
+730.0
+
+Legge
+
 Art. 24
 
 Tasse
@@ -690,7 +884,9 @@ Protezione giuridica
 
 1 La procedura di ricorso e la protezione giuridica sono rette dalle disposizioni gene-
 
-rali sull’amministrazione della giustizia federale.10
+rali sull’amministrazione della giustizia federale.23
+1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a) sono
+giudicate dalla Commissione dell’energia elettrica.24
 2 Le controversie in materia di conteggio delle spese di riscaldamento e di acqua calda
 
 (art. 9 cpv. 3) sottostanno alla giurisdizione civile. In caso di rapporti di locazione, si
@@ -702,18 +898,6 @@ Ricorso delle autorità
 L’Ufficio federale è legittimato ad avvalersi dei rimedi giuridici previsti dal diritto
 federale contro le decisioni delle autorità cantonali prese in virtù della presente legge e
 delle sue disposizioni d’applicazione.
-
-10
-
-10
-
-Nuovo testo giusta il n. 69 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-730.0
-
-Legge
-
 Art. 27
 
 Espropriazione
@@ -724,7 +908,7 @@ della geotermia o degli idrocarburi o al recupero del calore residuo, i Cantoni 
 procedere a espropriazioni o delegare questo diritto a terzi.
 2 Nelle loro disposizioni, i Cantoni possono dichiarare applicabile la legge federale
 
-del 20 giugno 193011 sull’espropriazione. Essi prevedono che:
+del 20 giugno 193025 sull’espropriazione. Essi prevedono che:
 a.
 
 il Governo cantonale decide in merito a opposizioni rimaste controverse;
@@ -737,8 +921,23 @@ dall’espropriazione.
 3 Per gli impianti conformemente al capoverso 1 che si estendono sul territorio di più
 
 Cantoni è applicabile la legislazione federale in materia di espropriazione.
+23
+24
+25
 
-Capitolo 7:12 Disposizione penale
+Nuovo testo giusta il n. 69 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+RS 711
+
+13
+
+730.0
+
+Energia
+
+Capitolo 7:26 Disposizione penale
 Art. 28
 1 Chiunque, intenzionalmente:
 
@@ -746,8 +945,8 @@ a.
 
 viola le prescrizioni su impianti, veicoli e apparecchi prodotti in serie (art. 8);
 
-abis. 13 viola le prescrizioni concernenti la caratterizzazione dell’elettricità (art.
-5bis);
+abis. 27 viola le prescrizioni concernenti la caratterizzazione dell’elettricità
+(art. 5bis);
 b.
 
 rifiuta di fornire le informazioni richieste dall’autorità competente o fornisce a
@@ -762,35 +961,54 @@ dichiarata punibile oppure contravviene a una decisione che gli è stata notific
 2 L’infrazione colposa è punita con una multa sino a 10 000 franchi.
 3 Le infrazioni contro la presente legge sono perseguite e giudicate conformemente
 
-alla legge federale del 22 marzo 197414 sul diritto penale amministrativo. L’autorità
+alla legge federale del 22 marzo 197428 sul diritto penale amministrativo. L’autorità
 competente è l’Ufficio federale.
 
-11
-12
+Capitolo 8: Disposizioni finali
+Art. 28a29
 
-13
+Disposizioni transitorie della modifica del 23 marzo 2007
+
+1 Per quanto concerne i contratti vigenti tra gestori di rete e produttori indipendenti per
+
+il ritiro di elettricità proveniente da impianti che sfruttano energie rinnovabili, le
+condizioni di raccordo di cui all’articolo 7 nella versione del 26 giugno 199830 si
+applicano alle centrali idroelettriche sino al 31 dicembre 2035 e a tutti gli altri
+impianti sino al 31 dicembre 2025.
+2 Per quanto concerne i contratti secondo il capoverso 1 che regolano il ritiro di elet-
+
+tricità proveniente da centrali idroelettriche, la Commissione dell’energia elettrica
+può, nel singolo caso, ridurre adeguatamente la rimunerazione se tra il prezzo di
+ripresa e i costi di produzione vi è una sproporzione evidente.
+
+26
+
+27
+28
+29
+30
+
 14
 
-RS 711
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
-chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della
+chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della
 LF del 13. dic. 2002 (RU 2006 3459).
 Introdotta dal n. II 6 dell’all. alla L del 21 mar. 2003 sull’energia nucleare, in vigore dal
 1° gen. 2005 (RS 732.1).
 RS 313.0
-
-11
+Introdotto dal n. 2 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
+in vigore dal 1° gen. 2009 (RS 734.7).
+RU 1999 197
 
 730.0
 
-Energia
+Legge
 
-Capitolo 8: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 14 dicembre 199015 sull’impiego parsimonioso e razionale
+Il decreto federale del 14 dicembre 199031 sull’impiego parsimonioso e razionale
 dell’energia è abrogato.
 Art. 30
 
@@ -799,13 +1017,19 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:16 1° gennaio 1999
+Data dell’entrata in vigore:32 1° gennaio 1999
 L’articolo 15 entra in vigore il 1° gennaio 2000.
 
-15
-16
-
-12
+31
+32
 
 [RU 1991 1018]
 DCF del 7 dic. 1998 (RU 1999 206).
+
+15
+
+730.0
+
+16
+
+Energia

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Energiegesetz vom 26. Juni 1998 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20080501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energiegesetz
 730.0
 
 (EnG)
-vom 26. Juni 1998 (Stand am 1. Mai 2008)
+vom 26. Juni 1998 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24septies und 24octies der Bundesverfassung1,
@@ -44,22 +44,18 @@ c.
 
 die verstärkte Nutzung von einheimischen und erneuerbaren Energien.
 
-Art. 2
+3 Die durchschnittliche Jahreserzeugung von Elektrizität aus erneuerbaren Energien
 
-Zusammenarbeit mit den Kantonen, der Wirtschaft und anderen
-Organisationen
+ist bis zum Jahr 2030 gegenüber dem Stand im Jahr 2000 um mindestens 5400 GWh
+zu erhöhen. Der Bundesrat kann Elektrizität, welche aus erneuerbaren Energien im
+Ausland erzeugt wurde, bis zu einem Anteil von 10 Prozent diesem Ziel anrechnen.3
+4 Die durchschnittliche Jahreserzeugung von Elektrizität aus Wasserkraftwerken ist
 
-1 Bund und Kantone koordinieren ihre Energiepolitik und berücksichtigen die An-
+bis zum Jahr 2030 gegenüber dem Stand im Jahr 2000 um mindestens 2000 GWh zu
+erhöhen.4
+5 Der Endenergieverbrauch der privaten Haushalte ist bis zum Jahr 2030 mindestens
 
-strengungen der Wirtschaft. Der Bundesrat kann in Zusammenarbeit mit den Kantonen und den betroffenen Organisationen Massnahmen zur Zielerreichung festlegen.
-2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone arbeiten für den Voll-
-
-zug dieses Gesetzes mit den Organisationen der Wirtschaft zusammen.
-3 Vor dem Erlass von Ausführungsvorschriften prüfen sie freiwillige Massnahmen
-
-der Wirtschaft. Soweit möglich und notwendig, übernehmen sie Vereinbarungen
-ganz oder teilweise in das Ausführungsrecht. Vorbehalten bleiben das Kartellgesetz
-vom 6. Oktober 19953 und das Bundesgesetz vom 6. Oktober 19954 über die technischen Handelshemmnisse.
+auf dem Niveau im Zeitpunkt des Inkrafttretens dieser Bestimmung zu stabilisieren.5
 
 AS 1999 197
 1
@@ -67,9 +63,14 @@ AS 1999 197
 2
 BBl 1996 IV 1005
 3
-SR 251
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
 4
-SR 946.51
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+5
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
 
 1
 
@@ -77,6 +78,26 @@ SR 946.51
 
 Energie
 
+Art. 2
+
+Zusammenarbeit mit den Kantonen, der Wirtschaft und anderen
+Organisationen
+
+1 Bund
+
+und Kantone koordinieren ihre Energiepolitik und berücksichtigen die
+Anstrengungen der Wirtschaft. Der Bundesrat kann in Zusammenarbeit mit den
+Kantonen und den betroffenen Organisationen Massnahmen zur Zielerreichung
+festlegen.
+
+2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone arbeiten für den Voll-
+
+zug dieses Gesetzes mit den Organisationen der Wirtschaft zusammen.
+3 Vor dem Erlass von Ausführungsvorschriften prüfen sie freiwillige Massnahmen
+
+der Wirtschaft. Soweit möglich und notwendig, übernehmen sie Vereinbarungen
+ganz oder teilweise in das Ausführungsrecht. Vorbehalten bleiben das Kartellgesetz
+vom 6. Oktober 19956 und das Bundesgesetz vom 6. Oktober 19957 über die technischen Handelshemmnisse.
 Art. 3
 
 Grundsätze
@@ -120,6 +141,18 @@ die sie verursachen.
 lich möglich und wirtschaftlich tragbar sind. Überwiegende öffentliche Interessen
 sind zu wahren.
 
+6
+7
+
+2
+
+SR 251
+SR 946.51
+
+730.0
+
+Gesetz
+
 2. Kapitel: Energieversorgung
 Art. 4
 
@@ -148,25 +181,21 @@ koordinierten Politik im Energiebereich.
 
 den natürlichen Ressourcen, den Einsatz erneuerbarer Energien und die Vermeidung
 schädlicher oder lästiger Einwirkungen auf Mensch und Umwelt.
+Art. 5a8
 
-2
+Kennzeichnung und Herkunftsnachweis von Elektrizität
 
-730.0
-
-Gesetz
-
-Art. 5bis 5
-
-Kennzeichnung von Elektrizität
-
-Zum Schutz der Endverbraucher kann der Bundesrat Vorschriften über die Kennzeichnung von Elektrizität erlassen, insbesondere über die Art der Elektrizitätserzeugung und die Herkunft der Elektrizität. Er kann eine Kennzeichnungspflicht
-einführen.
+Zum Schutz der Endverbraucher kann der Bundesrat Vorschriften über die Kennzeichnung von Elektrizität erlassen, insbesondere über die Art der Elektrizitätserzeugung und die Herkunft der Elektrizität. Er kann eine Pflicht zur Kennzeichnung
+sowie zum Nachweis der Herkunft von Elektrizität einführen.
 Art. 6
 
 Mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen
 
 Bevor die nach kantonalem Recht zuständige Behörde über den Bau neuer oder die
 Änderung bestehender, mit fossilen Brennstoffen betriebener Elektrizitätserzeugungsanlagen entscheidet, prüft sie:
+
+8
+
 a.
 
 ob der Energiebedarf mittels erneuerbarer Energien sinnvoll gedeckt werden
@@ -176,36 +205,8 @@ b.
 
 wie die erzeugte Abwärme sinnvoll genutzt werden kann.
 
-Art. 7
-
-Anschlussbedingungen für unabhängige Produzenten
-
-1 Die Unternehmungen der öffentlichen Energieversorgung sind verpflichtet, die von
-
-unabhängigen Produzenten angebotene Überschussenergie, die regelmässig produziert wird, in einer für das Netz geeigneten Form abzunehmen. Bei Wärme-KraftKopplungs-Anlagen gilt diese Abnahmepflicht nur, wenn gleichzeitig die erzeugte
-Wärme genutzt wird.
-2 Bei
-
-Elektrizität, die aus mit fossilen Energieträgern betriebenen Wärme-KraftKopplungs-Anlagen gewonnen wird, richtet sich die Vergütung nach marktorientierten Bezugspreisen für gleichwertige Energie.
-
-3 Wird elektrische Energie angeboten, die durch Nutzung erneuerbarer Energien
-
-gewonnen wird, ist auch die nicht regelmässig produzierte Überschussenergie abzunehmen. Die Vergütung richtet sich in diesem Fall nach den Kosten für die Beschaffung gleichwertiger Energie aus neuen inländischen Produktionsanlagen.
-4 Bei Wasserkraftwerken ist die Vergütung nach Absatz 3 beschränkt auf Anlagen
-
-mit einer Leistung bis zu 1 MW. Die nach kantonalem Recht zuständige Behörde
-kann in Einzelfällen die Vergütung angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
-5 Die Unternehmungen liefern die Energie zu Bezugspreisen, die sie von den übrigen
-
-Abnehmern verlangen.
-6 Der Kanton bestimmt die Behörde, die in Streitfällen die Anschlussbedingungen
-
-für unabhängige Produzenten festlegt.
-
-5
-
-Eingefügt durch Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2005 (SR 732.1).
+Ursprünglich Art. 5bis. Eingefügt durch Anhang Ziff. II 6 des Kernenergiegesetzes vom
+21. März 2003 (SR 732.1). Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007, in Kraft seit 1. Jan. 2009 (SR 734.7).
 
 3
 
@@ -213,11 +214,46 @@ seit 1. Jan. 2005 (SR 732.1).
 
 Energie
 
-7 Die Mehrkosten der Elektrizitäts-Verteilunternehmen für die Übernahme von
-elektrischer Energie von unabhängigen Produzenten werden von den Betreiberinnen
-des Übertragungsnetzes mit einem Zuschlag auf die Übertragungskosten der Hochspannungsnetze finanziert.6
+Art. 6a9
 
-Art. 7a7
+Versorgungssicherheit
+
+1 Zeichnet sich ab, dass die Versorgung der Schweiz mit Elektrizität längerfristig
+
+nicht genügend gesichert ist, schaffen Bund und Kantone im Rahmen ihrer Zuständigkeiten zeitgerecht die Voraussetzungen, dass möglichst im Inland Produktionskapazitäten bereitgestellt werden können. Sie stellen sicher, dass:
+a.
+
+die notwendigen Abläufe und Verfahren rasch durchgeführt werden;
+
+b.
+
+bei ihren Bauten sowie Anlagen, Planungen, Finanzierungen und anderen
+Tätigkeiten die Erzeugungstechnologien bevorzugt werden, die wirtschaftlich sowie klimaneutral sind und sich am betreffenden Standort eignen;
+
+c.
+
+der Staat mit der Energiewirtschaft zusammenarbeitet.
+
+2 Der Bund setzt sich für eine genügende Zusammenarbeit mit dem Ausland ein.
+
+Art. 710
+
+Anschlussbedingungen für fossile und erneuerbare Energie
+
+1 Netzbetreiber sind verpflichtet, in ihrem Netzgebiet die fossile und erneuerbare
+
+Energie, ausgenommen Elektrizität aus Wasserkraftanlagen mit einer Leistung über
+10 MW, in einer für das Netz geeigneten Form abzunehmen und zu vergüten. Bei
+der Produktion von Elektrizität aus fossilen Energien gilt die Abnahmepflicht nur,
+wenn die Elektrizität regelmässig produziert und gleichzeitig die erzeugte Wärme
+genutzt wird.
+2 Die Vergütung richtet sich nach marktorientierten Bezugspreisen für gleichwertige
+
+Energie. Der Bundesrat regelt die Einzelheiten.
+3 Die Netzbetreiber liefern die Energie den Produzenten zu Bezugspreisen, die sie
+
+von den übrigen Abnehmern verlangen.
+Art. 7a11
 
 Anschlussbedingungen für Elektrizität aus erneuerbaren Energien,
 wettbewerbliche Ausschreibungen für Effizienzmassnahmen
@@ -230,6 +266,25 @@ wird, in einer für das Netz geeigneten Form abzunehmen und zu vergüten, sofern
 diese Neuanlagen sich am betreffenden Standort eignen. Als Neuanlagen gelten
 Anlagen, die nach dem 1. Januar 2006 in Betrieb genommen, erheblich erweitert
 oder erneuert werden.
+
+9
+10
+11
+
+4
+
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009, mit Ausnahme der Abs. 2 und 3, in Kraft seit 1. Mai 2008
+(SR 734.7).
+
+730.0
+
+Gesetz
+
 2 Die Vergütung richtet sich nach den im Erstellungsjahr geltenden Gestehungskos-
 
 ten von Referenzanlagen, die der jeweils effizientesten Technologie entsprechen.
@@ -262,12 +317,6 @@ Gebäuden und Unternehmen.
 4 Von der Summe der Zuschläge nach Artikel 15b Absatz 4 dürfen höchstens bean-
 
 spruchen:
-
-6
-7
-
-4
-
 a.
 
 die Wasserkraft: 50 Prozent;
@@ -277,20 +326,7 @@ b.
 die Photovoltaik:
 1. solange die ungedeckten Kosten 50 Rp./kWh übersteigen: 5 Prozent,
 2. solange die ungedeckten Kosten zwischen 40 und 50 Rp./kWh betragen: 10 Prozent,
-
-Fassung gemäss Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, in Kraft
-seit 1. Jan. 2005 (SR 732.1).
-Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2009, mit Ausnahme der Abs. 2 und 3, in Kraft seit 1. Mai 2008 (SR
-734.7).
-
-730.0
-
-Gesetz
-
-3.
-
-solange die ungedeckten Kosten zwischen 30 und 40 Rp./kWh betragen: 20 Prozent;
+3. solange die ungedeckten Kosten zwischen 30 und 40 Rp./kWh betragen: 20 Prozent;
 
 c.
 
@@ -304,13 +340,60 @@ die Kosten für wettbewerbliche Ausschreibungen nach Absatz 3: 5 Prozent.
 5 Die Netzbetreiber liefern den Produzenten die Energie zu Bezugspreisen, die sie
 
 von den übrigen Abnehmern verlangen.
+Art. 7b12
+
+Lieferung von Elektrizität aus erneuerbaren Energien
+
+1 Zur Erreichung der Ziele nach Artikel 1 Absätze 3–5 treffen die Elektrizitätsver-
+
+sorgungsunternehmen untereinander Vereinbarungen über die Zubaumengen von
+Elektrizität aus erneuerbaren Energien sowie den Handel mit dem ökologischen
+Mehrwert dieser Elektrizität.
+
+12
+
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+
+5
+
+730.0
+
+Energie
+
+2 Elektrizität, die nach Artikel 7a abgenommen und vergütet werden muss, wird
+allen Elektrizitätsversorgungsunternehmen entsprechend ihrem Lieferanteil von
+Elektrizität am gesamten Endverbrauch gutgeschrieben.
+3 Die Elektrizitätsversorgungsunternehmen treffen Massnahmen zur Förderung des
+
+sparsamen und rationellen Elektrizitätsverbrauchs sowie der Nutzung von einheimischen und erneuerbaren Energien.
+4 Falls sich abzeichnet, dass die Ziele nach Artikel 1 Absätze 3 und 4 nicht erreicht
+
+werden können, kann der Bundesrat den Elektrizitätsversorgungsunternehmen
+frühestens für das Jahr 2016 verpflichtende Vorgaben für die Lieferung von Elektrizität aus erneuerbaren Energien machen. Der Bundesrat regelt die Einzelheiten,
+insbesondere:
+a.
+
+die erforderlichen Zubaumengen von Elektrizität aus erneuerbaren Energien;
+
+b.
+
+die Anforderungen an die Ausgabe und den Handel von Zertifikaten;
+
+c.
+
+die Bezeichnung der für die Ausgabe und den Handel der Zertifikate zuständigen Stellen;
+
+d.
+
+die Ersatzzahlungen, wenn die Zubaumengen nicht erreicht oder die Zertifikate nicht erbracht werden können.
 
 3. Kapitel: Sparsame und rationelle Energienutzung
 Art. 8
 
 Serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
 
-1 Der Bundesrat erlässt Vorschriften über:8
+1 Der Bundesrat erlässt Vorschriften über:13
 
 a.
 
@@ -330,8 +413,20 @@ Energie verbrauchen.
 
 Zielwerte nicht erreicht, so kann der Bundesrat Anforderungen für das Inverkehrbringen derartiger Anlagen, Fahrzeuge und Geräte vorschreiben. Für Geräte, die
 in erheblichem Ausmass Elektrizität verbrauchen, eine breite Anwendung finden
+
+13
+
+6
+
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. April 2008 (SR 734.7).
+
+730.0
+
+Gesetz
+
 und technisch ausgereift sind, sowie für den Standby-Verbrauch, erlässt er solche
-Anforderungen.9
+Anforderungen.14
 4 Der Bundesrat kann anstelle von Anforderungen für das Inverkehrbringen markt-
 
 wirtschaftliche Instrumente einführen.
@@ -343,21 +438,7 @@ Ziele marktwirtschaftlicher Instrumente sind dem Stand der Technik und den inter
 6 Bei allen Massnahmen des Bundesrates nach den Absätzen 1–5 sind die Vor-
 
 schriften dieses Gesetzes über die Zusammenarbeit mit der Wirtschaft zu beachten.
-
-8
-9
-
-Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. April 2008 (SR 734.7).
-Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. April 2008 (SR 734.7).
-
-5
-
-730.0
 Art. 9
-
-Energie
 
 Gebäudebereich
 
@@ -365,13 +446,29 @@ Gebäudebereich
 
 gen für die sparsame und rationelle Energienutzung sowie die Nutzung erneuerbarer
 Energien.
-2 Sie erlassen Vorschriften über die sparsame und rationelle Energienutzung in Neu-
+2 Die Kantone erlassen Vorschriften über die sparsame und rationelle Energienut-
 
-bauten und bestehenden Gebäuden. Dabei berücksichtigen sie den Stand der Technik
-und vermeiden ungerechtfertigte technische Handelshemmnisse.
-3 Sie erlassen insbesondere Vorschriften über die verbrauchsabhängige Heiz- und
+zung in Neubauten und bestehenden Gebäuden und unterstützen die Umsetzung
+entsprechender Verbrauchsstandards. Dabei berücksichtigen sie den Stand der
+Technik und vermeiden ungerechtfertigte technische Handelshemmnisse.15
+3 Sie erlassen insbesondere Vorschriften über:
 
-Warmwasserkostenabrechnung in Neubauten.
+a.
+
+den maximal zulässigen Anteil nicht erneuerbarer Energien zur Deckung des
+Wärmebedarfs für Heizung und Warmwasser;
+
+b.
+
+die Neuinstallation und den Ersatz von ortsfesten elektrischen Widerstandsheizungen;
+
+c.
+
+Zielvereinbarungen mit Grossverbrauchern;
+
+d.
+
+die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung bei Neubauten und bei wesentlichen Erneuerungen bestehender Gebäude.16
 
 4. Kapitel: Förderung
 1. Abschnitt: Massnahmen
@@ -383,6 +480,23 @@ Information und Beratung
 
 die Öffentlichkeit und die Behörden über die Sicherstellung einer wirtschaftlichen
 und umweltverträglichen Energieversorgung, die Möglichkeiten einer sparsamen
+14
+15
+16
+
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. April 2008 (SR 734.7).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+
+7
+
+730.0
+
+Energie
+
 und rationellen Energienutzung sowie über die Nutzung erneuerbarer Energien. Sie
 koordinieren ihre Tätigkeiten. Dem Bundesamt obliegt vorwiegend die Information,
 den Kantonen hauptsächlich die Beratung.
@@ -410,8 +524,6 @@ der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer
 Energien. Er berücksichtigt dabei die Anstrengungen der Kantone und der Wirtschaft.
 2 Er kann nach Anhörung des Standortkantons unterstützen:
 
-6
-
 a.
 
 Pilot- und Demonstrationsanlagen sowie -projekte;
@@ -420,10 +532,6 @@ b.
 
 Feldversuche und Analysen, die der Erprobung und Beurteilung von Energietechniken, der Evaluation von energiepolitischen Massnahmen oder der
 Erfassung der erforderlichen Daten dienen.
-
-730.0
-
-Gesetz
 
 Art. 13
 
@@ -453,6 +561,13 @@ Finanzhilfen und Bereitstellung der Mittel
 
 durch objektgebundene Finanzhilfen erfolgt, werden diese in der Regel in Form von
 nicht rückzahlbaren Geldleistungen gewährt. Betriebsbeiträge werden nur ausnahmsweise gewährt. Die rückwirkende Unterstützung ist ausgeschlossen.
+
+8
+
+730.0
+
+Gesetz
+
 2 Die Finanzhilfen dürfen 40 Prozent der anrechenbaren Kosten nicht übersteigen.
 
 Wird ein Gewinn erwirtschaftet, müssen die Finanzhilfen nach Massgabe der erzielten Erträge zurückerstattet werden.
@@ -483,12 +598,6 @@ erneuerbaren Energien und Abwärme. Mindestens 50 Prozent des einem Kanton
 zugesprochenen Globalbeitrages sind zur Förderung von Massnahmen Privater
 reserviert.
 
-7
-
-730.0
-
-Energie
-
 3 Die Globalbeiträge dürfen den vom Kanton zur Durchführung des Programms
 
 bewilligten jährlichen Kredit nicht überschreiten. Ihre Höhe richtet sich nach Massgabe des kantonalen Kredits und der Wirksamkeit des kantonalen Förderprogramms.
@@ -499,6 +608,88 @@ Wirksamkeit und die Auswirkungen des durchgeführten Programms und die Verwendun
 
 ten. Anstelle einer Rückerstattung kann das Bundesamt den Übertrag zugunsten des
 im Folgejahr durchzuführenden Programms bewilligen.
+Art. 15a17
+
+Risikoabsicherungen
+
+1 Zur Erreichung der Ziele nach Artikel 1 Absätze 3 und 4 können die Netzbetreiber
+
+Bürgschaften zur Risikoabsicherung von Anlagen zur Nutzung von Geothermie
+leisten, deren Höhe höchstens 50 Prozent der Investitionskosten beträgt.
+
+17
+
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+
+9
+
+730.0
+
+Energie
+
+2 Der Bundesrat regelt die Einzelheiten. Er kann insbesondere Mindestanforderun-
+
+gen an die Anlagen zur Nutzung von Geothermie nach Absatz 1 vorsehen.
+Art. 15b18
+
+Zuschläge auf die Übertragungskosten der Hochspannungsnetze
+
+1 Die Netzgesellschaft erhebt einen Zuschlag auf die Übertragungskosten der Hoch-
+
+spannungsnetze zur Finanzierung:
+a.
+
+der nicht durch Marktpreise gedeckten Kosten der Netzbetreiber für die
+Übernahme von Elektrizität nach den Artikeln 7a Absatz 1 und 28a
+Absatz 1;
+
+b.
+
+der Kosten für wettbewerbliche Ausschreibungen nach Artikel 7a Absatz 3;
+
+c.
+
+der Verluste aus Bürgschaften nach Artikel 15a Absatz 1.
+
+2 Die Netzgesellschaft kann den Zuschlag auf die Betreiber der unterliegenden Netze
+
+überwälzen. Diese können den Zuschlag auf die Endverbraucher überwälzen.
+3 Der Zuschlag darf für Endverbraucher, deren Elektrizitätskosten mehr als 10 Pro-
+
+zent der Bruttowertschöpfung ausmachen, höchstens 3 Prozent der Elektrizitätskosten betragen. Der Bundesrat kann in Härtefällen auch für andere Endverbraucher, die
+durch den Zuschlag in ihrer Wettbewerbsfähigkeit erheblich beeinträchtigt würden,
+einen Maximalsatz vorsehen.
+4 Die Summe der Zuschläge darf 0,6 Rappen pro kWh auf dem Endverbrauch pro
+
+Jahr nicht überschreiten; davon sind mindestens 0,5 Rappen für die Einspeisevergütung nach Artikel 7a reserviert. Die Summe der laufenden Bürgschaften und der auf
+die Übertragungskosten der Hochspannungsnetze überwälzten Bürgschaftsverluste
+darf 150 Millionen Franken nicht übersteigen.
+5 Die
+
+Netzgesellschaft kann einen Fonds einrichten, der bedarfsgerecht aus den
+Zuschlägen nach Absatz 1 geäufnet wird.
+
+4a. Kapitel:19 Internationale Vereinbarungen
+Art. 15c
+Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 Regierungs- und
+Verwaltungsorganisationsgesetz vom 21. März 199720 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+
+18
+19
+20
+
+10
+
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+SR 172.010
+
+730.0
+
+Gesetz
 
 5. Kapitel: Vollzug und Ausführungsvorschriften
 Art. 16
@@ -520,9 +711,6 @@ Aufgaben von Organisationen der Wirtschaft
 1 Der Bundesrat kann Organisationen der Wirtschaft namentlich folgende Aufgaben
 
 übertragen:
-
-8
-
 a.
 
 Vereinbarung von einheitlichen und vergleichbaren Angaben des Energieverbrauchs von serienmässig hergestellten Anlagen, Fahrzeugen und Geräten
@@ -548,16 +736,13 @@ Vereinbarung und Durchführung von Programmen zur Förderung der sparsamen und r
 
 f.
 
-Vermittlung der Dritt-Finanzierung von Anlagen zur umweltschonenden Erzeugung sowie sparsamen und rationellen Verwendung von Energie, insbesondere mittels Information, Beratung und Bürgschaften;
+Vermittlung der Dritt-Finanzierung von Anlagen zur umweltschonenden
+Erzeugung sowie sparsamen und rationellen Verwendung von Energie, insbesondere mittels Information, Beratung und Bürgschaften;
 
 g.
 
 Vereinbarung von Zielen für die Entwicklung des Energieverbrauchs von
 Grossverbrauchern.
-
-730.0
-
-Gesetz
 
 2 Der Bund und, im Rahmen ihrer Zuständigkeit, die Kantone können Vereinbarun-
 
@@ -572,6 +757,13 @@ Leistungsauftrag und Aufsicht der öffentlichen Hand
 1 Das Departement trifft mit den betroffenen Organisationen nach Anhörung der
 
 Kantone namentlich Vereinbarungen über:
+
+11
+
+730.0
+
+Energie
+
 a.
 
 die Ziele und Grundsätze für die einzelnen Aufgaben;
@@ -594,10 +786,11 @@ Art. 19
 
 Vollzug durch die Kantone
 
-1 Die Kantone vollziehen die Artikel 6, 7 und 9; sie werden dabei vom Bund unter-
+1 Die Kantone vollziehen die Artikel 6 und 9; sie werden dabei vom Bund unter-
 
-stützt. Soweit ein Bundesgesetz in einem bestimmten Sachgebiet den Vollzug einer
-Bundesbehörde überträgt, vollzieht diese auch die entsprechenden Vorschriften dieses Gesetzes.
+stützt.21 Soweit ein Bundesgesetz in einem bestimmten Sachgebiet den Vollzug
+einer Bundesbehörde überträgt, vollzieht diese auch die entsprechenden Vorschriften
+dieses Gesetzes.
 2 Die Kantone informieren das Departement regelmässig über ihre Vollzugsmass-
 
 nahmen.
@@ -609,10 +802,11 @@ Untersuchung der Auswirkungen
 
 zur Erreichung der in Artikel 1 genannten Ziele beigetragen haben.
 2 Die Ergebnisse der Untersuchungen sind zu veröffentlichen.
-3 Im Rhythmus von mindestens sechs Jahren beurteilt der Bundesrat die Wirkung
+3 Der Bundesrat beurteilt alle fünf Jahre die Wirkung der Massnahmen dieses Geset-
 
-der Förderungsmassnahmen, insbesondere der finanziellen Beiträge, und erstattet der
-Bundesversammlung über die Ergebnisse Bericht.
+zes und erstattet der Bundesversammlung Bericht über die Ergebnisse sowie den
+Stand zur Erreichung der in Artikel 1 genannten Ziele. Zeichnet sich ab, dass die
+Ziele nicht erreicht werden können, beantragt er gleichzeitig die zusätzlich notwendigen Massnahmen.22
 Art. 21
 
 Auskunftspflicht
@@ -621,16 +815,24 @@ Auskunftspflicht
 
 Verkehr bringt oder betreibt, muss den Bundesbehörden die Auskünfte erteilen,
 welche für die Vorbereitung, die Durchführung und die Untersuchung der Wirksamkeit der Massnahmen erforderlich sind.
-
-9
-
-730.0
-
-Energie
-
 2 Den Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es
 
 ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Anlagen zu ermöglichen.
+
+21
+22
+
+12
+
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+Fassung gemäss Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+
+730.0
+
+Gesetz
+
 Art. 22
 
 Bearbeitung von Personendaten
@@ -667,7 +869,11 @@ Rechtspflege
 
 1 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestim-
 
-mungen über die Bundesrechtspflege.10
+mungen über die Bundesrechtspflege.23
+1bis Streitigkeiten im Zusammenhang mit den Anschlussbedingungen für Energie-
+
+erzeugungsanlagen und den Zuschlägen auf die Übertragungskosten (Art. 7, 7a, 15b
+und 28a) beurteilt die Elektrizitätskommission.24
 2 Streitigkeiten im Zusammenhang mit der Abrechnung der Heiz- und Warmwasser-
 
 kosten (Art. 9 Abs. 3) beurteilt das Zivilgericht. Bei Mietverhältnissen gilt das
@@ -680,18 +886,20 @@ Das Bundesamt ist berechtigt, gegen Verfügungen der kantonalen Behörden in
 Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des
 eidgenössischen Rechts zu ergreifen.
 
-10
-
-10
+23
+24
 
 Fassung gemäss Anhang Ziff. 69 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+
+13
 
 730.0
-
-Gesetz
-
 Art. 27
+
+Energie
 
 Enteignung
 
@@ -699,7 +907,7 @@ Enteignung
 
 stoffen oder zur Nutzung von Abwärme, welche im öffentlichen Interesse stehen,
 können die Kantone enteignen oder dieses Recht Dritten übertragen.
-2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193011
+2 Die Kantone können in ihren Vorschriften das Bundesgesetz vom 20. Juni 193025
 über die Enteignung für anwendbar erklären. Sie sehen vor, dass:
 
 a.
@@ -716,7 +924,7 @@ genau bestimmen lassen.
 
 das eidgenössische Enteignungsrecht.
 
-7. Kapitel: Strafbestimmung12
+7. Kapitel: Strafbestimmung26
 Art. 28
 1 Mit Haft oder Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
 
@@ -725,7 +933,7 @@ a.
 Vorschriften über serienmässig hergestellte Anlagen, Fahrzeuge und Geräte
 verletzt (Art. 8);
 
-abis.13 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
+abis.27 Vorschriften über die Kennzeichnung von Elektrizität verletzt (Art. 5bis);
 b.
 
 von der zuständigen Behörde verlangte Auskünfte verweigert oder unrichtige Angaben macht (Art. 21);
@@ -739,13 +947,15 @@ an ihn gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
 3 Die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz richtet
 
-sich nach dem Bundesgesetz vom 22. März 197414 über das Verwaltungsstrafrecht.
+sich nach dem Bundesgesetz vom 22. März 197428 über das Verwaltungsstrafrecht.
 Zuständige Behörde ist das Bundesamt.
 
-11
-12
+25
+26
 
-13
+27
+28
+
 14
 
 SR 711
@@ -756,18 +966,30 @@ Eingefügt durch Anhang Ziff. II 6 des Kernenergiegesetzes vom 21. März 2003, i
 seit 1. Jan. 2005 (SR 732.1).
 SR 313.0
 
-11
-
 730.0
 
-Energie
+Gesetz
 
 8. Kapitel: Schlussbestimmungen
+Art. 28a29
+
+Übergangsbestimmungen zur Änderung vom 23. März 2007
+
+1 Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten
+
+für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen,
+gelten die Anschlussbedingungen nach Artikel 7 in der Fassung vom 26. Juni 199830
+für Wasserkraftwerke bis zum 31. Dezember 2035 und für alle übrigen Anlagen bis
+zum 31. Dezember 2025.
+2 Die
+
+Elektrizitätskommission kann bei Verträgen nach Absatz 1, welche die
+Abnahme von Elektrizität aus Wasserkraftwerken regeln, in Einzelfällen die Vergütung angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
 Art. 29
 
 Aufhebung bisherigen Rechts
 
-Der Energienutzungsbeschluss vom 14. Dezember 199015 wird aufgehoben.
+Der Energienutzungsbeschluss vom 14. Dezember 199031 wird aufgehoben.
 Art. 30
 
 Referendum und Inkrafttreten
@@ -775,13 +997,24 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:16 1. Januar 1999
+Datum des Inkrafttretens:32 1. Januar 1999
 Artikel 15: 1. Januar 2000
 
-15
-16
+29
+30
+31
+32
 
-12
-
+Eingefügt durch Anhang Ziff. 2 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2009 (SR 734.7).
+AS 1999 197
 [AS 1991 1018]
 BRB vom 7. Dez. 1998 (AS 1999 206).
+
+15
+
+730.0
+
+16
+
+Energie
