@@ -1,94 +1,250 @@
 ---
 jurisdiction: "NE"
 number: "822.10"
-title: "Loi sur les allocations familiales"
+title: "Loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58579/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11078"
 format: "pdf"
 ---
 
 822.10
-24
-mars
-1997
+3
+septembre
+2008
 
 Loi
-sur les allocations familiales (LAF)1)
-
-Etat au
-er
-1 janvier 2008
+d'introduction de la loi fédérale sur les allocations
+familiales (LILAFam)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition de la commission législative, du 20 septembre 1996,
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
+vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre
+20072);
+sur la proposition du Conseil d'Etat, du 2 juillet 2008,
 décrète:
 
-TITRE PREMIER
-Dispositions générales
 CHAPITRE PREMIER
-But
-But
+Dispositions générales
+Objet
 
-Article premier2) La présente loi a pour but d'instituer et de rendre obligatoire
-pour les employeurs le versement d'allocations familiales aux salariés;
+Article premier La présente loi a pour but d'assurer l'application dans le
+canton de la loi fédérale sur les allocations familiales (LAFam), du 24 mars
+2006, et de ses dispositions d'exécution.
+
+Genre
+d'allocations
+
+Art. 2 Les allocations familiales comprennent:
+a) les allocations pour enfant (art. 3, al. 1, let. a, LAFam);
+b) les allocations de formation professionnelle (art. 3, al. 1, let. b, LAFam);
+c) les allocations de naissance (art. 3, al. 2 et 3, LAFam);
+d) les allocations d'adoption (art. 3, al. 2 et 3, LAFam).
+
+Montant
+
+Art. 3 1Les montants des allocations familiales sont fixés par le Conseil d'Etat
+après consultation des caisses de compensation pour allocations familiales.
+2
+
+Les allocations pour enfant et les allocations de formation professionnelle sont
+majorées à partir du troisième enfant. Le nombre d'enfants pris en
+considération pour la majoration est celui des enfants donnant droit aux
+allocations et vivant dans le ménage propre de l'ayant droit.
 
 CHAPITRE 2
-Caisses de compensation
-Régime de
-l'autorisation
+Caisses de compensation pour allocations familiales
+Section 1: Dispositions communes
+Principe
 
-Art. 23) 1Aucune caisse de compensation pour allocations familiales ne peut
-exercer son activité sans avoir été autorisée par le Conseil d'Etat; elle doit
-verser les allocations minimales prévues par la présente loi.
-2
+Art. 4 Les caisses de compensation pour allocations familiales actives dans
+le canton doivent respecter les dispositions de la présente loi et de la LAFam
+ainsi que les dispositions d'exécution de ces deux lois.
 
-Elle soumet au Conseil d'Etat, pour approbation, ses statuts et son règlement.
-
-3
-
-Elle lui remet régulièrement son rapport annuel, un extrait des comptes et le
-rapport des vérificateurs.
-4
-
-L'autorisation du Conseil d'Etat ne peut être accordée qu'aux caisses qui
-offrent des garanties suffisantes et qui sauvegardent le principe de solidarité et
-le jeu normal de la compensation, qui servent de base à l'institution des
-allocations prévues par la présente loi.
-5
-
-Le Conseil d'Etat peut, en tout temps, retirer l'autorisation donnée à une
-caisse lorsque celle-ci ne remplit plus les conditions légales.
-Caisses privées
-
-Art. 3 1Les caisses privées de compensation, créées sur le plan cantonal,
-sont professionnelles ou interprofessionnelles; elles doivent avoir une
-personnalité juridique distincte.
-2
-
-L'administration de chaque caisse doit être séparée de celle des organisations
-professionnelles ou interprofessionnelles; elle est assumée par un organisme
-paritaire comprenant un nombre égal d'employeurs et d'employés.
+FO 2008 No 43
 1)
-
+RS 836.2
 2)
-3)
-
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-FO 1997 No 26
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
+RS 836.21
 
 1
 
 822.10
+Responsabilité
+
+Art. 5 Les caisses, subsidiairement les entités fondatrices, répondent de tous
+dommages que causeraient leurs organes par des actes punissables ou par
+une violation des prescriptions intentionnelle ou due à une négligence grave.
+
+Révision
+
+Art. 6
+
+1
+
+Les caisses doivent être révisées au moins une fois par année.
+
+2
+
+Elles confient la révision soit à un réviseur au sens de la loi sur l'agrément et
+la surveillance des réviseurs (loi sur la surveillance de la révision) (LSR), du 16
+décembre 20053), qui doit être indépendant de la caisse à réviser, soit à un
+organe de révision remplissant les conditions fixées par la législation en
+matière d'AVS pour la révision des caisses de compensation AVS.
+3
+
+Les modalités sont arrêtées par le Conseil d'Etat.
+
+4
+
+Les caisses doivent adresser le rapport de l'organe de révision à l'autorité de
+surveillance.
+Compensation
+
+Art. 7 Les caisses de compensation pour allocations familiales peuvent
+compenser, pour les salariés au sens de l'article 11, alinéa 1, lettre b, LAFam,
+les cotisations avec les allocations familiales.
+
+Affiliation
+a) contrôle
+
+Art. 8 1La Caisse cantonale de compensation pour allocations familiales
+contrôle l'affiliation de tous les employeurs assujettis à la loi.
+2
+
+Elle procède d'office à l'affiliation des assujettis qui ne sont membres
+d'aucune autre caisse dans les délais fixés par la procédure régissant l'AVS.
+3
+
+La nouvelle caisse est tenue d'informer la Caisse cantonale de compensation
+pour allocations familiales de tout changement de caisse.
+b) libre passage
+
+Art. 9 Les conditions du passage d'une caisse à une autre sont fixées par le
+Conseil d'Etat.
+
+Contrôle des
+employeurs
+
+Art. 10 1Les caisses doivent s'assurer par des contrôles de l'exactitude des
+décomptes présentés par les employeurs affiliés.
+2
+
+Les modalités sont réglées par le Conseil d'Etat.
+
+Surveillance
+a) autorité
+
+Art. 11 Les caisses de compensation pour allocations familiales sont
+soumises à la surveillance de l'entité désignée par le Conseil d'Etat.
+
+b) tâches et
+moyens
+
+Art. 12 1L'autorité de surveillance veille à ce que les caisses respectent la
+législation en matière d'allocations familiales.
+2
+
+Elle peut requérir de la part des caisses tous documents ou informations
+nécessaires.
+3
+
+Elle prend les mesures propres à remédier aux insuffisances constatées, si la
+caisse concernée ne l'a pas fait dans le délai qui lui a été imparti.
+
+3)
+
+2
+
+RS 221.302
+
+822.10
+Section 2: Caisses de compensation pour allocations familiales
+reconnues par les cantons et caisses de compensation pour allocations
+familiales gérées par des caisses de compensation AVS
+Statuts
+
+Art. 13 1Les caisses de compensation pour allocations familiales au sens de
+l'article 14, lettres a et c, LAFam adoptent des statuts ou un texte similaire
+dans lesquels elles règlent notamment les questions ayant trait à l'octroi des
+prestations, au prélèvement des cotisations et à leur organisation.
+2
+
+Les caisses doivent soumettre ces textes et leur modification à l'approbation
+de l'autorité de surveillance.
+
+Gestion
+
+Art. 14 L'administration de chaque caisse doit être séparée de celle des
+organisations professionnelles ou interprofessionnelles.
+
+Fusion de caisses
+
+Art. 15 La législation fédérale relative à l'AVS est applicable par analogie à la
+fusion de caisses de compensation pour allocations familiales.
+
+Dissolution
+
+Art. 16 La décision prise par l'organe compétent d'une caisse de
+compensation pour allocations familiales de dissoudre celle-ci doit être
+communiquée sans délai à l'autorité de surveillance. Celle-ci fixe la date de la
+dissolution et détermine, si nécessaire, les mesures à prendre en matière de
+liquidation.
+
+Caisses
+Art. 17 1La reconnaissance d'une caisse au sens de l'article 14, lettre a,
+reconnues
+LAFam est du ressort de l'autorité de surveillance.
+a) reconnaissance
+2
+
+Les modalités de la procédure de reconnaissance sont fixées par le Conseil
+d'Etat.
+3
+
+La reconnaissance d'une caisse par l'autorité de surveillance n'implique
+aucune responsabilité pour l'Etat.
+4
+
+L'autorité de surveillance peut, en tout temps, cesser de reconnaître une
+caisse lorsque celle-ci ne remplit plus les conditions légales. Sauf dans les cas
+graves, elle prononce préalablement un avertissement.
+b) conditions
+
+Art. 18 1Seules les caisses de compensation pour allocations familiales
+groupant au moins un nombre minimal d'employeurs occupant au moins un
+nombre minimal de salariés peuvent être reconnues. Les nombres minimaux
+d'employeurs assujettis et de salariés concernés sont arrêtés par le Conseil
+d'Etat.
+2
+
+Pour déterminer si une caisse a la taille minimale, il est tenu compte du
+nombre total d'employeurs et de salariés de cette caisse soumis à la LAFam.
+Caisses gérées
+par des caisses
+AVS
+
+Art. 19 1Les caisses de compensation pour allocations familiales gérées par
+des caisses de compensation AVS, au sens de l'article 14, lettre c, LAFam,
+souhaitant déployer une activité dans le canton doivent s'annoncer auprès de
+l'autorité de surveillance.
+2
+
+L'autorité de surveillance peut, en tout temps, interdire à une caisse d'être
+active sur le territoire du canton si celle-ci ne remplit pas ses obligations. Sauf
+dans les cas graves, elle prononce préalablement un avertissement.
+
+3
+
+822.10
+Section 3: Caisse cantonale de compensation pour allocations familiales
 Caisse cantonale
 a) organisation
 
-Art. 44) 1Il est institué une "Caisse cantonale de compensation pour
-allocations familiales" (ci-après: la caisse) qui forme un établissement public
-distinct de l'Etat et doté de la personnalité juridique.
+Art. 20 1Il est institué une Caisse cantonale de compensation pour allocations
+familiales (ci-après: la caisse) qui forme un établissement public distinct de
+l'Etat et doté de la personnalité juridique.
 2
 
 La caisse a son siège à Neuchâtel.
@@ -99,593 +255,214 @@ L'administration de la caisse est séparée de celle de l'Etat.
 
 4
 
-La caisse est placée sous la surveillance et le contrôle du Conseil d'Etat.
+Le Conseil d'Etat édicte un règlement d'organisation.
 
 b) garantie des
 prestations
 
-Art. 5 1L'Etat garantit les prestations dues par la caisse en vertu de la
-présente loi.
-2
-
-La caisse est dispensée de l'obligation de disposer d'un fonds de réserve au
-sens de l'article 8 ci-après.
-Libre passage
-
-Art. 6 Les conditions de libre passage d'une caisse à une autre caisse sont
-fixées par le Conseil d'Etat.
-
-Surveillance
-
-Art. 75) Les caisses de compensation pour allocations familiales (ci-après: les
-caisses de compensation) sont placées sous la surveillance du Conseil d'Etat,
-qui peut exercer un contrôle sur leur gestion et leurs comptes.
+Art. 21 L'Etat garantit les prestations dues par la caisse en vertu de la LAFam
+et de la présente loi.
 
 CHAPITRE 3
-Financement
+Financement des allocations familiales versées aux salariés
+exerçant une activité lucrative non agricole
 Cotisations
+a) principe
 
-Art. 86) Les caisses de compensation prélèvent les cotisations nécessaires à
-la couverture de toutes leurs dépenses en vue du paiement des allocations,
-des frais d'administration et de la constitution du fonds de réserve.
+Art. 22 Les employeurs et les salariés assujettis conformément à l'article 11,
+alinéa 1, LAFam doivent verser des cotisations à la caisse de compensation
+pour allocations familiales à laquelle ils sont affiliés.
 
-Budget de l'Etat
+b) taux de
+cotisation
 
-Art. 8a7)
-
-Péréquation des
-charges
-
-Art. 9 1Le Conseil d'Etat, après avoir consulté les caisses de compensation,
-peut instituer entre elles une péréquation des charges.
+Art. 23 1Sous réserve de l'alinéa 2, les caisses de compensation pour
+allocations familiales fixent le taux de cotisation leur permettant de prélever les
+cotisations nécessaires au sens de l'article 13 OAFam.
 2
 
-Cette péréquation peut être décidée, sur requête d'une caisse qui démontre
-que pendant deux ans consécutifs au moins, elle a dû verser, conformément à
-la présente loi, des prestations dépassant les 2% des salaires payés par ses
-affiliés.
-3
-
-Seules les caisses de compensation dont les prestations versées sont
-inférieures à 2% des salaires payés par leurs affiliés peuvent être tenues à
-verser des contributions au fonds de péréquation.
-4
-
-Le Conseil d'Etat désigne l'organe responsable de réaliser la péréquation dont
-les modalités d'application feront l'objet d'un règlement soumis à son
-approbation.
-
-4)
-5)
-6)
-
-7)
-
-2
-
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-Teneur selon L du 24 octobre 2000 (FO 2000 N° 84) avec effet au 1er avril 2001 et L du 7
-décembre 2005 (FO 2005 N° 96)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-
-822.10
-Montant des
-allocations
-
-Art. 108) 1Les montants des allocations familiales sont fixés dans le règlement
-d'exécution. La somme totale des allocations ne devra pas dépasser les 2% du
-montant des revenus des salariés soumis à la cotisation AVS, compte tenu
-d'une réserve globale permettant d'assurer le paiement des prestations durant
-une année.
-2
-
-Le Conseil d'Etat consulte les caisses de compensation avant d'arrêter le
-montant des allocations. Il règle les modalités d'utilisation des réserves.
-Sociétés de
-bienfaisance
-
-Art. 11 Les caisses de compensation peuvent réduire les contributions et les
-cotisations dues par les sociétés de bienfaisance ne poursuivant pas de but
-lucratif.
+Le taux de cotisation pour le financement des allocations familiales cantonales
+minimales ne doit pas excéder 3 pour cent du revenu soumis à l'AVS.
 
 CHAPITRE 4
-Dispositions diverses
-Renseignements à Art. 12
-fournir
+Personnes exerçant une activité lucrative agricole
+Art. 24 Les personnes exerçant une activité lucrative agricole sont soumises
+à la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin
+19524).
+
+CHAPITRE 5
+Personnes sans activité lucrative
+Section 1: Assujettissement et organe compétent
+Assujettissement
+
+Art. 25 Sont également assujetties au régime d'allocations familiales pour
+personnes sans activité lucrative les personnes exerçant une activité lucrative
+qui, en vertu de l'article 13, alinéa 3, LAFam, n'ont pas droit aux allocations
+familiales pour personnes exerçant une activité lucrative.
+
+Organe compétent Art. 26
 
 1
 
-L'ayant droit doit fournir à la caisse de compensation tous
-renseignements et pièces justificatives nécessaires à l'examen de sa
-demande.
+Sous réserve de l'alinéa 3, la Caisse cantonale de compensation
+pour allocations familiales est l'organe compétent en matière d'allocations
+familiales versées aux personnes sans activité lucrative.
 
-2
+4)
 
-Il est tenu de lui communiquer immédiatement toute modification de nature à
-influencer le droit aux prestations.
-3
-
-Les autorités administratives et judiciaires fournissent gratuitement les
-informations et les documents nécessaires à l'application de la présente loi.
 4
 
-Les dispositions de la loi cantonale sur la protection de la personnalité, du 14
-décembre 19829), et de son règlement d'exécution, du 20 juin 198810), sont
-réservées.
-Secret de fonction
+RS 836.1
 
-Art. 13 Les personnes chargées de l'application de la présente loi sont
-tenues de garder à l'égard des tiers le secret sur leurs constatations et leurs
-observations.
-
-Incessibilité et
-insaisissabilité
-
-Art. 14 1Les allocations prévues par la présente loi sont incessibles,
-insaisissables et soustraites à toute exécution forcée.
+822.10
 2
 
-Elles peuvent toutefois être payées, sur demande motivée, à une autre
-personne ou à une autorité, si l'ayant droit ne les utilise pas ou risque de ne
-pas les utiliser pour son entretien et celui des autres personnes avec
-lesquelles il vit, ou dont il a la charge.
-Restitution des
-prestations
-indûment perçues
+Elle reçoit les demandes, les traite, verse les prestations, calcule les
+contributions et les prélève.
+3
 
-Art. 15 1Les prestations indûment perçues doivent être restituées par l'ayant
-droit ou ses héritiers.
+Lorsque l'employeur verse des cotisations sur la base du salaire d'une
+personne visée par l'article 25, la caisse auprès de laquelle cet employeur est
+affilié est compétente.
+
+Section 2: Financement
+Art. 27 1Le financement des allocations familiales versées aux personnes
+sans activité lucrative, y compris des frais de gestion, est à la charge de l'Etat
+et des communes.
 2
 
-La restitution peut ne pas être demandée lorsque l'ayant droit était de bonne
-foi et qu'elle entraînerait des conséquences financières pénibles pour lui ou
-pour ses héritiers.
+La répartition s'effectue en application des modalités instituées par la loi sur
+l'action sociale, du 25 juin 19965).
 
+CHAPITRE 6
+Dispositions d'exécution et finales
+Voies de droit
+
+Art. 28 1Les décisions des caisses de compensation pour allocations
+familiales peuvent faire l'objet d'une opposition auprès de celles-ci.
+2
+
+Les décisions sur opposition des caisses de compensation pour allocations
+familiales peuvent faire l'objet d'un recours auprès du Tribunal administratif.
+3
+
+Les décisions de l'autorité de surveillance peuvent faire l'objet d'un recours,
+dans un délai de 30 jours, auprès du département désigné par le Conseil
+d'Etat, puis, dans le même délai, auprès du Tribunal administratif. La loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19796), est
+applicable.
+Dispositions
+d'exécution
+
+Art. 29 Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi.
+Il consulte préalablement les caisses de compensation pour allocations
+familiales.
+
+Droit supplétif
+
+Art. 30 A défaut d'une prescription suffisante dans la LAFam et ses
+dispositions d'exécution, de la loi fédérale sur la partie générale du droit des
+assurances sociales (LPGA), du 6 octobre 20007), et ses dispositions
+d'exécution et dans la présente loi et ses dispositions d'exécution, la législation
+en matière d'AVS est applicable par analogie.
+
+Modifications de
+lois
+a) loi sur la
+promotion de
+l'agriculture
+
+Art. 31 La loi sur la promotion de l'agriculture, du 23 juin 19978), est modifiée
+comme suit:
+Art. 32 à 35
+Abrogés
+
+5)
+6)
+7)
 8)
 
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-RSN 150.30
-10)
-RSN 150.31
-9)
-
-3
-
-822.10
-Responsabilité de
-l'employeur
-
-Art. 15a11) L'employeur qui, intentionnellement ou par négligence grave,
-n'observe pas les prescriptions légales et cause ainsi un dommage à la caisse
-est tenu à réparation.
-
-Prescription
-
-Art. 1612) Les créances en paiement d'allocations familiales se prescrivent par
-deux ans à compter de la fin du mois pour lequel elles étaient dues.
-
-Allocation de
-maternité
-
-Art. 1713)
-
-Prestations
-indûment perçues
-
-Art. 1814) 1Le droit de demander la restitution expire une année après que la
-caisse de compensation a eu connaissance du fait, mais au plus tard cinq ans
-après le paiement des prestations.
-2
-
-Si le droit de demander la restitution naît d'un acte punissable pour lequel la
-loi pénale prévoit un délai de prescription plus long, ce délai est alors
-déterminant.
-
-TITRE II
-Allocations familiales
-CHAPITRE PREMIER
-Champ d'application
-Assujettissement
-des employeurs
-a) règle générale
-
-Art. 19 Sont assujettis à la présente loi:
-a) les corporations de droit public, ainsi que tous les services et
-établissements qui en dépendent;
-b) les employeurs, personnes physiques ou morales:
-– qui ont leur domicile dans le canton, pour les travailleurs à leur service;
-– qui ont un siège ou une succursale ou un établissement dans le canton,
-pour les travailleurs au service de ce siège, de cette succursale ou de
-cet établissement.
-
-b) exceptions
-
-Art. 20 Ne sont pas assujettis à la présente loi:
-a) les administrations et institutions fédérales;
-b) les employeurs étrangers et les organisations internationales et
-intergouvernementales exempts de l'obligation de payer des cotisations en
-vertu de la loi fédérale sur l'assurance-vieillesse et survivants, du 20
-décembre 194615).
-
-Affiliation à une
-caisse de
-compensation
-a) obligation
-
-Art. 21 1Les employeurs assujettis à la présente loi ont l'obligation de s'affilier
-à une caisse de compensation pour allocations familiales, privée,
-professionnelle ou interprofessionnelle, créée sur le plan cantonal, à moins
-qu'ils ne se rattachent déjà à une autre caisse servant des allocations d'un
-montant au moins égal à celui fixé par la présente loi.
-11)
-
-Introduit par L du 24 octobre 2000 (FO 2000 N° 84) avec effet au 1er avril 2001
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-13)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-14)
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-15)
-RS 831.10
-12)
-
-4
-
-822.10
-2
-
-Tous les employeurs soumis à cotisations qui ne s'affilient pas à une caisse
-privée sont rattachés à la Caisse cantonale de compensation.
-b) dispense
-
-Art. 22 1Les employeurs ayant à leur service uniquement du personnel de
-maison, affecté exclusivement aux soins du ménage, sont libérés de l'affiliation
-obligatoire.
-2
-
-Le droit éventuel de ce personnel aux allocations familiales est réservé.
-
-3
-
-Le service des allocations est assuré par la Caisse cantonale de
-compensation.
-Salariés
-
-Art. 23 Sont réputées salariées au sens de la présente loi et peuvent
-prétendre au versement d'allocations familiales les personnes qui sont
-considérées comme exerçant une activité lucrative dépendante au sens de la
-loi fédérale sur l'assurance-vieillesse et survivants, y compris:
-a) les salariés étrangers qui vivent en Suisse avec leur famille;
-b) les salariés étrangers dont les enfants vivent à l'étranger, mais uniquement
-s'agissant des allocations pour enfant.
-
-Indépendants
-
-Art. 24 1Les personnes qui exercent, à titre principal, une activité lucrative
-indépendante au sens de la loi fédérale sur l'assurance-vieillesse et survivants,
-n'ont pas droit aux allocations prévues par la présente loi.
-2
-
-Toutefois, celui qui, de par sa collaboration à l'entreprise du conjoint, réalise
-un salaire a droit aux allocations familiales.
-3
-
-Dans ce dernier cas, le Conseil d'Etat fixe le montant minimum de salaire
-ouvrant le droit aux allocations familiales.
-
-CHAPITRE 2
-Prestations
-Définition
-
-Art. 25 1Les allocations familiales sont des prestations sociales
-indépendantes du montant du salaire ou de pensions alimentaires fixées par
-décision judiciaire en vertu du droit de famille.
-2
-
-Le règlement d'exécution détermine dans quelle mesure l'allocation peut être
-fractionnée, lorsqu'une durée minimale de travail mensuel n'est pas atteinte.
-Sortes
-d'allocations
-
-Art. 26 Les allocations familiales comprennent:
-a) les allocations pour enfant;
-b) les allocations de formation professionnelle;
-c) les allocations de naissance.
-
-Droit aux
-allocations
-a) règle générale
-
-Art. 27 Le droit aux allocations familiales prend naissance et fin avec le droit
-au salaire, sous réserve des exceptions prévues à l'article 28.
-
-b) exceptions
-
-Art. 28 1Le droit aux allocations familiales est maintenu lorsque l'ayant droit
-est empêché de travailler sans sa faute, notamment en cas d'accident,
-maladie, chômage, service militaire.
+RSN 831.0
+RSN 152.130
+RS 830.1
+RSN 910.1
 
 5
 
 822.10
+b) loi sur le statut
+de la fonction
+publique
+
+Art. 32 La loi sur le statut de la fonction publique (LSt), du 28 juin 19959), est
+modifiée comme suit:
+Art. 58, al. 510)
+
+c) loi sur le fonds
+pour la
+formation et le
+perfectionnement professionnels
+
+Art. 33 La loi sur le fonds pour la formation et le perfectionnement
+professionnels, du 17 août 199911), est modifiée comme suit:
+Art. 4, al. 212)
+Art. 6, al.313)
+Art. 7, al. 114)
+
+Disposition
+transitoire
+
+Art. 34 1Les autorisations délivrées aux caisses de compensation pour
+allocations familiales avant l'entrée en vigueur de la présente loi restent
+valables durant une année à compter de l'entrée en vigueur de la présente loi.
 2
 
-Les personnes qui ne sont pas ou plus salariées, pour des raisons
-indépendantes de leur volonté et sans faute de leur part (invalidité, maladie,
-chômage, service militaire) – qui n'exercent pas d'activité indépendante –
-peuvent faire valoir un droit aux allocations familiales pour les enfants qu'elles
-ont à charge.
+Si elles souhaitent continuer à déployer une activité dans le canton, les
+caisses doivent déposer une demande en vue de leur reconnaissance et
+remplir toutes les conditions prévues par les législations fédérale et cantonale
+en matière d'allocations familiales, à l'exception de celle ayant trait aux
+nombres minimaux d'employeurs assujettis et de salariés concernés prévue
+par l'article 18 de la présente loi.
 3
 
-Toutefois, il sera tenu compte des allocations versées en vertu d'autres
-dispositions légales auxquelles les salariés sont obligatoirement soumis.
-4
-
-Dans les cas prévus à l'alinéa 2, le Conseil d'Etat est autorisé à verser des
-allocations familiales ou de formation professionnelle. Ce service est assumé
-par la Caisse cantonale de compensation. Le Conseil d'Etat peut prévoir la
-création d'un fonds de compensation et, en cas de nécessité, une alimentation
-financière par le budget de l'Etat. Cas échéant, le fonds sera géré par la
-caisse.
-c) dispositions
-particulières
-
-Art. 29 1Tout enfant de père ou de mère salarié donne droit au paiement
-d'une seule allocation qui ne peut être cumulée avec d'autres allocations
-légales versées en faveur du même enfant.
-2
-
-La naissance d'un enfant inscrit à l'état civil en Suisse donne droit à une
-allocation unique dont le montant est fixé par le Conseil d'Etat.
-Enfants donnant
-droit aux
-allocations
-
-Art. 3016) Sont considérés comme enfants au sens de la présente loi, les
-enfants de parents mariés ou non mariés, les enfants du conjoint ou du
-partenaire enregistré au sens de la loi fédérale sur le partenariat, les enfants
-adoptés ou recueillis.
-
-Allocation pour
-Art. 31 1L'allocation pour enfant est servie pour tout enfant de moins de 16
-enfant et allocation
-ans révolus.
-de formation
-2
-professionnelle
-Elle est payée jusqu'à 20 ans révolus si l'enfant est incapable d'exercer une
-
-activité lucrative en raison d'une maladie ou d'une infirmité et ne bénéficie pas
-d'une rente entière de l'assurance-invalidité.
-3
-
-L'allocation pour enfant est remplacée par une allocation de formation
-professionnelle lorsque l'enfant, entre l'âge de 16 à 25 ans révolus, est en
-apprentissage ou poursuit des études.
-4
-
-L'allocation pour enfant est versée aux salariés étrangers pour leurs enfants
-âgés de moins de 16 ans révolus.
-Majoration
-
-Art. 32 1Les allocations pour enfant et les allocations de formation
-professionnelle sont majorées à partir du deuxième enfant.
-2
-
-Le nombre d'enfants pris en considération pour la majoration est celui des
-enfants donnant droit aux allocations et vivant dans le ménage propre de
-l'ayant droit.
-Ayant droit
-
-Art. 33 1Lorsque plusieurs personnes peuvent prétendre à des allocations
-pour le même enfant en vertu de la présente loi et d'autres prescriptions
-légales, le droit aux prestations appartient dans l'ordre suivant:
-a) à la personne qui a la garde de l'enfant;
-b) au détenteur de l'autorité parentale;
-16)
-
-6
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-822.10
-c) à la personne qui subvient en majeure partie à l'entretien de l'enfant.
-2
-
-A la demande de l'enfant majeur, la caisse peut, pour de justes motifs, lui
-verser l'allocation.
-Cas particulier
-
-Art. 34 1La Caisse cantonale de compensation est exceptionnellement
-autorisée à servir aux employés ou ouvriers agricoles ou viticoles une
-allocation inférieure au montant fixé par le Conseil d'Etat.
-2
-
-Cette allocation sera cumulée avec l'allocation versée en application des
-dispositions de la loi fédérale sur les allocations familiales dans l'agriculture.
-
-TITRE III17)
-Allocation de maternité
-CHAPITRE PREMIER
-Champ d'application
-Ayants droit
-
-Art. 3518)
-
-Conditions
-économiques
-
-Art. 3619)
-
-CHAPITRE 2
-Prestations
-Nature et durée
-
-Art. 3720)
-
-Naissance et fin
-du droit
-
-Art. 3821)
-
-Montant de
-l'allocation
-
-Art. 3922)
-
-Exercice du droit
-
-Art. 4023)
-
-Versement de
-l'allocation
-
-Art. 4124)
-
-Organe
-d'exécution
-
-Art. 4225)
-
-17)
-
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-19)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-20)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-21)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-22)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-23)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-24)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-25)
-Abrogé par L du 7 décembre 2005 (FO 2005 N° 96)
-18)
-
-7
-
-822.10
-TITRE IV
-Dispositions d'exécution, pénales et finales
-CHAPITRE PREMIER
-Dispositions d'exécution
-Règlement
-d'exécution
-
-Art. 43
-loi.
-
-1
-
-Le Conseil d'Etat arrête les dispositions d'exécution de la présente
-
-2
-
-Il présente tous les deux ans au Grand Conseil un rapport sur les
-conséquences financières de l'application de la présente loi pour la Caisse
-cantonale de compensation.
-Conventions
-intercantonales
-
-Art. 44 Le Conseil d'Etat est autorisé, sur une base de réciprocité et afin
-d'éviter des conflits de compétences, à conclure avec d'autres cantons des
-conventions dont les dispositions peuvent déroger aux prescriptions de la
-présente loi en ce qui concerne, notamment, le champ d'application.
-
-Dispositions
-supplétives
-
-Art. 45 A défaut d'une prescription suffisante dans la présente loi ou son
-règlement d'exécution, sont applicables, par analogie, les dispositions de la loi
-fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur les
-allocations familiales dans l'agriculture.
-
-Voies de droit
-
-Art. 4626) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
-des commissions d'arbitrage qu'elles ont la faculté d'instituer.
-2
-
-Les décisions des caisses qui n'ont pas institué de commission d'arbitrage et
-les décisions des commissions d'arbitrage peuvent faire l'objet d'un recours,
-auprès du département désigné par le Conseil d'Etat, puis du Tribunal
-administratif.
-3
-
-En plus des différends en matière d'affiliation entre une caisse et ses affiliés
-ou entre une caisse et ses ayants droit, le Tribunal administratif connaît des
-différends entre caisses.
-4
-
-La loi sur la procédure et la juridiction administratives est applicable.
-
-Décisions
-exécutoires
-
-Art. 47 Les décisions des caisses passées en force sont assimilées à un
-jugement exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale sur la
-poursuite pour dettes et la faillite.
-
-CHAPITRE 2
-Dispositions pénales
-En général
-
-Art. 4827) Celui qui contrevient à la présente loi ou à ses dispositions
-d'exécution, notamment:
-a) celui qui, assujetti à la présente loi, ne s'affilie pas à une caisse de
-compensation;
-b) celui qui élude ou tente d'éluder de payer ses contributions;
-
-26)
-27)
-
-8
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-822.10
-c) celui qui s'oppose aux contrôles prescrits pour assurer l'application de la
-présente loi ou l'empêche;
-d) celui qui, étant astreint à donner des renseignements, en fournit sciemment
-de faux ou d'incomplets, ou refuse d'en fournir;
-est passible de l'amende.
-En matière d'ordre
-et de contrôle
-
-Art. 49 Celui qui se rend coupable d'infraction aux prescriptions d'ordre et de
-contrôle sera, après sommation préalable notifiée par la caisse de
-compensation concernée, puni d'une amende.
-
-CHAPITRE 3
-Dispositions finales
+Les caisses de compensation pour allocations familiales gérées par des
+caisses de compensation AVS doivent s'annoncer auprès de l'autorité de
+surveillance dans un délai de trois mois à compter de l'entrée en vigueur de la
+présente loi.
 Abrogation
 
-Art. 50 La loi sur les allocations familiales, du 25 juin 198628), est abrogée.
+Art. 35 La loi sur les allocations familiales (LAF), du 24 mars 199715), est
+abrogée.
 
 Référendum
 
-Art. 51 La présente loi est soumise au référendum facultatif.
+Art. 36 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 52 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+Art. 37 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 21 mai 1997.
-L'entrée en vigueur est fixée au 1er janvier 1998.
+Loi promulguée par le Conseil d'Etat le 15 octobre 2008.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
 
-28)
+9)
 
-RLN XII 25
+RSN 152.510
+Texte inséré dans ladite L
+11)
+RSN 414.111
+12)
+Texte inséré dans ladite L
+13)
+Texte inséré dans ladite L
+14)
+Texte inséré dans ladite L
+15)
+FO 1997 N° 26
+10)
 
-9
+6
