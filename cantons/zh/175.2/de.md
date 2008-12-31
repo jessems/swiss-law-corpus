@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/175.2-062.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/175.2-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -397,7 +397,11 @@ Soweit gesetzlich nichts anderes vorgesehen ist, richtet sich das Verfahren für
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen letztinstanzliche Anordnungen von Verwaltungsbehörden sowie gegen Anordnungen der Baurekurskommissionen, soweit dieses oder ein anderes Gesetz keine abweichende Zuständigkeit vorsieht oder eine Anordnung als endgültig bezeichnet.
 
-<sup>2</sup> Gegen Anordnungen der Aufsichtskommission über die Anwältinnen und Anwälte und der Anwaltsprüfungskommission ist die Beschwerde an das Verwaltungsgericht zulässig.[^31]
+<sup>2</sup> Ausserdem ist die Beschwerde zulässig gegen Anordnungen[^31]
+
+- a. des Obergerichts im Zusammenhang mit der Erteilung des Anwaltspatentes und mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises für Betreibungsbeamte und des Fähigkeitsausweises oder Wahlfähigkeitszeugnisses für Notare;
+- b. der Prüfungskommissionen betreffend die Fähigkeitsprüfung für Betreibungsbeamte und Notare;
+- c. der Aufsichtskommission über die Anwältinnen und Anwälte und der Anwaltsprüfungskommission.
 
 ###### § 42[^3] 2. Ausnahmen – a. Weiterzug an eine Verwaltungsbehörde oder Rekurskommission des Bundes
 
@@ -422,17 +426,9 @@ Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verw
 
 <sup>2</sup> Soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht oder wenn es sich um Angelegenheiten gemäss Art. 6 Ziffer 1 EMRK handelt, ist die Beschwerde auch in den Fällen von Abs. 1 zulässig.\*\*
 
-<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Zwischenentscheide, Entscheide über Verfahrenskosten und Entschädigungen.
+<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Zwischenentscheide, Entscheide über Verfahrenskosten und Entschädigungen. \* Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können ( OS 61, 480). \*\* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen ( OS 61, 480).
 
 §§ 44–47.[^11]
-
-\* Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können (
-
-OS 61, 480).
-
-\*\* Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (
-
-OS 61, 480).
 
 ###### § 48 3. Art der anfechtbaren Anordnung
 
@@ -877,7 +873,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^28]: LS 175.21.
 [^29]: LS 175.252.
 [^30]: Eingefügt durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^31]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
+[^31]: Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft seit 1. Januar 2009.
 [^32]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar 2006.
 [^33]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
 [^34]: §§ 133 ff. der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
@@ -905,4 +901,5 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^56]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
 [^57]: Text siehe OS 40, 566 ff.
 [^58]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^59]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
+[^59]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
+[^60]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
