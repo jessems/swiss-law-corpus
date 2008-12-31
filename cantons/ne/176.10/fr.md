@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "176.10"
 title: "Arrêté fixant les prestations des communes en faveur de l'Eglise réformée évangélique, des paroisses catholiques romaines et de la paroisse catholique chrétienne"
 lang: "fr"
-version: "1943-07-01"
-source: "https://www.lexfind.ch/tolv/55628/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/55629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10483"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ fixant les prestations des communes
 en faveur de l'Eglise réformée évangélique,
 des paroisses catholiques romaines
 et de la paroisse catholique chrétienne
+
+Etat au
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant l'application des articles 71 et 73 de la Constitution
@@ -49,6 +53,10 @@ appliquées au moment de l'entrée en vigueur des concordats;
 sur la proposition du conseiller d'Etat, chef du département des Cultes,
 arrête:
 
+I. Prestations des communes
+A. Eglise réformée évangélique
+Article premier Les communes sont tenues d'assurer à l'Eglise, pour le
+service des cultes, les prestations suivantes:
 RLN I 828
 1)
 RSN 181.1
@@ -56,10 +64,6 @@ RSN 181.1
 1
 
 176.10
-I. Prestations des communes
-A. Eglise réformée évangélique
-Article premier Les communes sont tenues d'assurer à l'Eglise, pour le
-service des cultes, les prestations suivantes:
 1. Entretien, réparation, chauffage et éclairage des temples qui sont propriété
 des communes, ainsi que l'entretien du mobilier des temples.
 2. Entretien et réparation des orgues, harmoniums, etc., qui sont propriété des
@@ -109,10 +113,6 @@ par un Conseil de paroisse.
 Art. 8 1Sauf dispositions contraires approuvées par le Conseil d'Etat, le
 Conseil de paroisse se compose de trois délégués du Conseil communal de
 chacune des communes intéressées.
-
-2
-
-176.10
 2
 
 Le Conseil de paroisse se constitue lui-même. Toutes les décisions sont
@@ -121,6 +121,10 @@ prises à la majorité des votants et non par localité.
 
 Le Conseil de paroisse entend les délégués du Conseil d'Eglise avant de
 prendre des décisions.
+
+2
+
+176.10
 Art. 9 A moins de convention contraire liant les communes, les prestations
 dues à l'Eglise se répartissent entre les communes de la paroisse, au prorata
 de leur population.
@@ -132,11 +136,10 @@ d'entrée en vigueur du concordat.
 Art. 11 Les allocations annuelles à verser par les communes aux paroisses
 doivent être d'un montant au moins égal à celui des allocations versées en
 1942 et dont le tableau est déposé au département des Cultes.
-Art. 12 1En plus de leurs allocations aux paroisses, les communes ci-dessous
-désignées assument les prestations suivantes:
-Peseux: entretien de la Chapelle catholique;
-Fleurier: éclairage pour la paroisse catholique;
-La Chaux-de-Fonds: traitement de l'organiste et du concierge, chauffage.
+Art. 122) 1En plus de leurs allocations aux paroisses, les communes cidessous désignées assument les prestations suivantes:
+a) Peseux: entretien de la Chapelle catholique;
+b) Val-de-Travers: éclairage pour la paroisse catholique;
+c) La Chaux-de-Fonds: traitement de l'organiste et du concierge, chauffage.
 2
 
 Pour autant que ces prestations soient assurées dans les mêmes conditions
@@ -149,18 +152,24 @@ prestations concernant l'organiste, le concierge-marguillier et le chauffage, au
 mêmes conditions qu'au moment de l'entrée en vigueur du concordat.
 
 II. Usage des cloches
-Art. 142) L'usage des cloches est régi par la loi sur l'usage des cloches par
-les Eglises et les associations religieuses, du 29 octobre 19513), d'une part, et
+Art. 143) L'usage des cloches est régi par la loi sur l'usage des cloches par
+les Eglises et les associations religieuses, du 29 octobre 19514), d'une part, et
 par l'arrêté sur l'usage des cloches dans les cérémonies funèbres, du 3 mars
-18824), d'autre part.
+18825), d'autre part.
 
 III. Dispositions finales
 Art. 15 Les différends entre les communes ou les Conseils de paroisses et
 l'Eglise réformée évangélique ou les paroisses catholiques romaines ou la
+paroisse catholique chrétienne concernant les prestations des communes pour
+les cultes sont tranchés par le Conseil d'Etat.
+Art. 16 Le règlement sur les rapports des autorités locales avec les Cultes,
+du 23 avril 1875, est abrogé.
 2)
 3)
 4)
+5)
 
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 Teneur selon A du 25 janvier 1952
 RSN 564.1
 RSN 564.12
@@ -168,15 +177,11 @@ RSN 564.12
 3
 
 176.10
-paroisse catholique chrétienne concernant les prestations des communes pour
-les cultes sont tranchés par le Conseil d'Etat.
-Art. 16 Le règlement sur les rapports des autorités locales avec les Cultes,
-du 23 avril 1875, est abrogé.
-Art. 175) Le Département de la justice, de la sécurité et des finances est
+Art. 176) Le Département de la justice, de la sécurité et des finances est
 chargé de l'exécution du présent arrêté, qui déploie ses effets dès le 1er juillet
 1943 et sera inséré au Recueil de la législation neuchâteloise.
 
-5)
+6)
 
 4
 
