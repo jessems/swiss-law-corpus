@@ -5,353 +5,231 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/418"
 title: "Ordinanza del 3 luglio 2002 sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell'assicurazione malattie (OCPre)"
 short: "OCPre"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-418-20030101-it-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/418/20090101/it/xml/fedlex-data-admin-ch-eli-cc-2002-418-20090101-it-xml-7.xml"
+format: "akn"
 ---
 
 832.104
-Ordinanza
-sul calcolo dei costi e la registrazione delle prestazioni
-da parte degli ospedali e delle case di cura
-nell’assicurazione malattie (OCPre)
-del 3 luglio 2002 (Stato 17 settembre 2002)
+
+Ordinanza <br>sul calcolo dei costi e la registrazione delle prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura nell’assicurazione malattie[^1]
+
+(OCPre)
+
+del 3 luglio 2002 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
-visto l’articolo 49 capoverso 6 della legge federale del 18 marzo 19941
-sull’assicurazione malattie (legge),
+
+visto l’articolo 96 della legge federale del 18 marzo 1994[^2] sull’assicurazione malattie (legge),[^3]
+
 ordina:
 
-Sezione 1: In generale
-Art. 1
+# Sezione 1: In generale
 
-Oggetto e campo d’applicazione
+###### Art. 1 Oggetto e campo d’applicazione
 
-1 La presente ordinanza disciplina il calcolo uniforme dei costi e la registrazione
+<sup>1</sup> La presente ordinanza disciplina il calcolo uniforme dei costi e la registrazione uniforme delle prestazioni negli ospedali e nelle case di cura.
 
-uniforme delle prestazioni negli ospedali e nelle case di cura.
-2 È applicabile agli ospedali e alle case di cura autorizzati ai sensi dell’articolo 39
+<sup>2</sup> È applicabile agli ospedali, alle case per partorienti e alle case di cura autorizzati ai sensi dell’articolo 39 della legge.[^4]
 
-della legge.
-Art. 2
+###### Art. 2 Obiettivi
 
-Obiettivi
+<sup>1</sup>
 
-1 Il calcolo dei costi e la registrazione delle prestazioni devono essere effettuati in
+Il calcolo dei costi e la registrazione delle prestazioni devono essere effettuati in modo che forniscano le basi per:
 
-modo che forniscano le basi per:
-a.
+- a.[^5] operare una distinzione delle prestazioni e dei costi attinenti alla cura ospedaliera, ambulatoriale e per pazienti lungodegenti;
+- b.[^6] determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure medico-sanitarie, in relazione con la cura ospedaliera in ospedale e in una casa per partorienti;
+- c.[^7] ...
+- d.[^8] determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure medico-sanitarie, in relazione con la cura ambulatoriale in ospedale e in una casa per partorienti;
+- e. determinare le prestazioni e i costi delle cure come pure le altre prestazioni dispensate nelle case di cura e nell’ambito della cura per pazienti lungodegenti in ospedale che sono prese a carico dall’assicurazione obbligatoria delle cure medico-sanitarie e i loro costi;
+- f. determinare le prestazioni e i costi delle cure per ogni livello dei bisogni di cure nelle case di cura e nell’ambito della cura per pazienti lungodegenti in ospedale;
+- g.[^9] escludere le prestazioni economicamente di interesse generale ai sensi dell’articolo 49 capoverso 3 della legge e i loro costi.
 
-operare una distinzione delle prestazioni e dei costi attinenti alla cura ospedaliera, semiospedaliera, ambulatoriale e per pazienti lungodegenti;
+<sup>2</sup>
 
-b.
+La distinzione e la determinazione dei costi e delle prestazioni summenzionati devono permettere:
 
-determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure
-medico-sanitarie, in relazione con la cura ospedaliera in ospedale;
+- a. di elaborare indicatori;
+- b. di comparare gli istituti a livello regionale, cantonale e intercantonale allo scopo di analizzare i costi e le prestazioni;
+- c. di calcolare tariffe;
+- d. di calcolare stanziamenti globali di bilancio;
+- e. di approntare le pianificazioni cantonali;
+- f. di valutare l’economicità e l’equità della fornitura di prestazioni;
+- g. di controllare l’evoluzione e il livello dei costi.
 
-c.
+# Sezione 2: Definizioni
 
-determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure
-medico-sanitarie, in relazione con la cura semiospedaliera in ospedale;
+###### Art. 3[^10] Cura ospedaliera
 
-d.
+Sono considerate cure ospedaliere ai sensi dell’articolo 49 capoverso 1 della legge le degenze relative a esami, terapie e cure in ospedale o in case per partorienti:
 
-determinare le prestazioni e i costi dell’assicurazione obbligatoria delle cure
-medico-sanitarie, in relazione con la cura ambulatoriale in ospedale;
+- a. di una durata di almeno 24 ore;
+- b. di una durata inferiore a 24 ore, nel corso delle quali un letto viene occupato durante una notte;
+- c. in ospedale in caso di trasferimento in un altro ospedale;
+- d. in una casa per partorienti in caso di trasferimento in ospedale;
+- e. in caso di decesso.
 
-e.
+###### Art. 4[^11]
 
-determinare le prestazioni e i costi delle cure come pure le altre prestazioni
-dispensate nelle case di cura e nell’ambito della cura per pazienti lungodegenti in ospedale che sono prese a carico dall’assicurazione obbligatoria
-delle cure medico-sanitarie e i loro costi;
+###### Art. 5[^12] Cura ambulatoriale
 
-RU 2002 2835
-1
-RS 832.10
+Sono considerate ambulatoriali ai sensi dell’articolo 49 capoverso 6 della legge le cure che non sono considerate ospedaliere. Sono pure considerate cure ambulatoriali le degenze ripetute in cliniche di giorno o di notte.
 
-1
+###### Art. 6[^13] Cura per pazienti lungodegenti
 
-832.104
+Sono considerate cure per pazienti lungodegenti ai sensi degli articoli 49 capoverso 4 e 50 della legge le degenze in ospedale o in casa di cura senza che, secondo l’indicazione medica, siano necessarie cure e assistenza o una riabilitazione medica in ospedale.
 
-Assicurazione contro le malattie
+###### Art. 7[^14] Costi di formazione universitaria e di ricerca
 
-f.
+<sup>1</sup>
 
-determinare le prestazioni e i costi delle cure per ogni livello dei bisogni di
-cure nelle case di cura e nell’ambito della cura per pazienti lungodegenti in
-ospedale;
+Sono considerati costi di formazione universitaria ai sensi dell’articolo 49 capoverso 3 lettera b della legge i mezzi impiegati per:
 
-g.
+- a. la formazione di base teorica e pratica degli studenti di una professione medica disciplinata nella legge federale del 23 giugno 2006[^15] sulle professioni mediche, fino al conseguimento del diploma federale;
+- b. il perfezionamento degli studenti secondo la lettera a fino all’ottenimento del titolo federale di perfezionamento.
 
-escludere i costi non computabili all’assicurazione obbligatoria delle cure
-medico-sanitarie, in relazione con la cura ospedaliera in ospedale.
+<sup>2</sup> Sono considerati costi per la ricerca ai sensi dell’articolo 49 capoverso 3 della legge i mezzi impiegati per i lavori creativi intrapresi in modo sistematico e lo sviluppo sperimentale allo scopo di accrescere il livello delle conoscenze come pure la loro utilizzazione per permettere nuove applicazioni. Ne fanno parte i progetti realizzati per accrescere le conoscenze scientifiche come pure per migliorare la prevenzione, la diagnosi o la cura di malattie.
 
-2 La distinzione e la determinazione dei costi e delle prestazioni summenzionati
+<sup>3</sup> Sono considerati costi di formazione universitaria e di ricerca anche i costi indiretti come pure i mezzi impiegati per le attività di formazione e di ricerca finanziate da terzi.
 
-devono permettere:
-a.
+###### Art. 8[^16] Investimenti
 
-di elaborare indicatori;
+<sup>1</sup> Sono considerati investimenti ai sensi dell’articolo 49 capoverso 7 della legge i beni mobili e immobili come pure le altre immobilizzazioni che sono necessari per l’adempimento del mandato di prestazioni ai sensi dell’articolo 39 capoverso 1 lettera e della legge.
 
-b.
+<sup>2</sup> Sono assimilate alle operazioni di acquisto le operazioni di acquisto rateale e di locazione. I costi delle operazioni di acquisto rateale e di locazione sono giustificati separatamente come costi d’utilizzazione delle immobilizzazioni.
 
-di comparare gli istituti a livello regionale, cantonale e intercantonale allo
-scopo di analizzare i costi e le prestazioni;
+# Sezione 3: Calcolo dei costi e registrazione delle prestazioni
 
-c.
+###### Art. 9 Esigenze per il calcolo dei costi e la registrazione delle prestazioni
 
-di calcolare tariffe;
+<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una contabilità analitica nella quale i costi sono giustificati in modo appropriato secondo il luogo dove la prestazione è fornita e per rapporto alla prestazione.[^17]
 
-d.
+<sup>2</sup> La contabilità analitica deve comprendere in particolare i tipi di costo, i centri di costo, le unità finali d’imputazione e la registrazione delle prestazioni.
 
-di calcolare stanziamenti globali di bilancio;
+<sup>3</sup> La contabilità analitica deve permettere una giustificazione appropriata dei costi delle prestazioni. I costi sono imputati alle prestazioni in una forma adeguata.
 
-e.
+<sup>4</sup> La contabilità analitica deve essere elaborata in modo che non si possano trarre conclusioni sulla persona curata.
 
-di approntare le pianificazioni cantonali;
+<sup>5</sup> La contabilità analitica deve essere approntata per ogni anno civile e messa a disposizione a partire dal 30 aprile dell’anno seguente.
 
-f.
+<sup>6</sup> Il Dipartimento federale dell’interno (Dipartimento) può emanare disposizioni più dettagliate riguardanti l’elaborazione tecnica della contabilità analitica. In tal caso consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
 
-di valutare l’economicità e l’equità della fornitura di prestazioni;
+###### Art. 10[^18] Esigenze nei confronti di ospedali e case per partorienti
 
-g.
+<sup>1</sup> Gli ospedali e le case per partorienti devono tenere una contabilità finanziaria.
 
-di controllare l’evoluzione e il livello dei costi.
+<sup>2</sup> Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura della statistica ospedaliera attuata secondo l’allegato all’ordinanza del 30 giugno 1993[^19] sull’esecuzione di rilevazioni statistiche federali.
 
-Sezione 2: Definizioni
-Art. 3
+<sup>3</sup> Gli ospedali e le case per partorienti devono tenere una contabilità dei salari.
 
-Cura ospedaliera
+<sup>4</sup> Dev’essere tenuta una contabilità dei costi e delle prestazioni.
 
-Sono considerate cure ospedaliere ai sensi dell’articolo 49 capoverso 1 della legge le
-degenze in ospedale di una durata di almeno 24 ore relative a esami, terapie e cure.
-Le degenze in ospedale di una durata inferiore a 24 ore, nel corso delle quali un letto
-viene occupato durante una notte, come pure le degenze in ospedale in caso di trasferimento in un altro ospedale o in caso di decesso sono pure considerate come cura
-ospedaliera.
-Art. 4
+<sup>5</sup> Per il calcolo dei costi d’utilizzazione delle immobilizzazioni gli ospedali e le case per partorienti devono tenere una contabilità delle immobilizzazioni. Sono considerati investimenti ai sensi dell’articolo 8 gli oggetti con un valore di acquisto di 10 000 franchi o più.
 
-Cura semiospedaliera
+###### Art. 10a[^20] Dati degli ospedali e delle case per partorienti
 
-Sono considerate cure semiospedaliere ai sensi dell’articolo 49 capoverso 5 della
-legge le degenze pianificate relative a esami, terapie e cure che necessitano di sorveglianza o di cure immediatamente successive alla terapia come pure dell’utilizzazione di un letto. Sono pure considerate cure semiospedaliere le degenze ripetute in
-cliniche di giorno o di notte.
-Art. 5
+<sup>1</sup>
 
-Cura ambulatoriale
+La contabilità delle immobilizzazioni deve contenere, per ogni immobilizzazione, almeno i dati concernenti:
 
-Sono considerate ambulatoriali ai sensi dell’articolo 49 capoverso 5 della legge le
-cure che non sono considerate né ospedaliere né semiospedaliere.
-Art. 6
+- a. l’anno di acquisto;
+- b. la durata d’utilizzazione prevista in anni;
+- c. il valore di acquisto;
+- d. il valore contabile dell’immobilizzazione all’inizio dell’anno;
+- e. il tasso di ammortamento;
+- f. l’ammortamento annuo;
+- g. il valore contabile dell’immobilizzazione alla fine dell’anno;
+- h. il tasso d’interesse calcolatorio;
+- i. l’interesse calcolatorio annuo;
+- j. i costi annui d’utilizzazione delle immobilizzazioni come somma dell’ammortamento annuo e degli interessi calcolatori annui.
 
-Cura per pazienti lungodegenti
+<sup>2</sup> Le immobilizzazioni necessarie per l’esercizio e per l’adempimento del mandato di prestazioni dell’istituto possono essere prese in considerazione al massimo con il loro valore di acquisto.
 
-Sono considerate cure per pazienti lungodegenti ai sensi degli articoli 49 capoverso
-3 e 50 della legge le degenze in ospedale o in casa di cura senza che, secondo
-2
+<sup>3</sup> Gli ammortamenti annui massimi sono calcolati a partire dal valore d’acquisto con ammortamento lineare per la durata d’utilizzazione prevista in funzione di un valore residuo pari a zero.
 
-Calcolo dei costi e registrazione delle prestazioni
-da parte degli ospedali e delle case di cura
+<sup>4</sup> Gli interessi calcolatori delle immobilizzazioni necessarie per l’esercizio e per la fornitura delle prestazioni ospedaliere sono calcolati in base al metodo del valore medio. Il tasso d’interesse ammonta al 3,7 per cento. Esso è verificato periodicamente.
 
-832.104
+###### Art. 11 Case di cura
 
-l’indicazione medica, siano necessarie cure e assistenza o una riabilitazione medica
-in ospedale.
-Art. 7
+<sup>1</sup> Le case di cura devono tenere una contabilità finanziaria.
 
-Costi di formazione e di ricerca
+<sup>2</sup> Per il calcolo dei costi degli investimenti deve essere tenuta una contabilità degli investimenti.
 
-1 I costi di formazione ai sensi dell’articolo 49 capoverso 1 della legge comprendono
+<sup>3</sup> Deve essere tenuta una contabilità dei costi e delle prestazioni.
 
-i mezzi impiegati per:
-a.
+# Sezione 4: Giustificazione delle prestazioni fornite
 
-la formazione di base teorica e pratica degli studenti in medicina fino al conseguimento dell’esame di Stato;
+###### Art. 12 Esigenze per la statistica delle prestazioni
 
-b.
+<sup>1</sup> Gli ospedali, le case per partorienti e le case di cura devono tenere una statistica delle prestazioni.[^21]
 
-il perfezionamento dei medici fino al conseguimento di un titolo di specialista;
+<sup>2</sup> La statistica delle prestazioni deve permettere una giustificazione appropriata delle prestazioni fornite.
 
-c.
+<sup>3</sup> La statistica delle prestazioni deve essere elaborata in modo che non si possano trarre conclusioni sulla persona curata.
 
-la formazione di base e il perfezionamento del restante personale medico
-accademico;
+<sup>4</sup> La statistica delle prestazioni deve essere approntata per ogni anno civile e messa a disposizione a partire dal 30 aprile dell’anno seguente.
 
-d.
+<sup>5</sup> Il Dipartimento può emanare disposizioni più dettagliate riguardanti l’elaborazione tecnica della statistica delle prestazioni. In tal caso consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
 
-la formazione di base e il perfezionamento teorici e pratici del personale di
-cura;
+###### Art. 13[^22] Ospedali e case per partorienti
 
-e.
+<sup>1</sup> La statistica delle prestazioni degli ospedali deve essere elaborata in coordinamento con la statistica ospedaliera e la statistica medica degli stabilimenti ospedalieri elaborate secondo l’allegato all’ordinanza del 30 giugno 1993[^23] sull’esecuzione di rilevazioni statistiche federali. Questa disposizione si applica per analogia alle case per partorienti.
 
-la formazione di base e il perfezionamento teorici e pratici del personale
-medico-tecnico o medico-terapeutico.
+<sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, movimento dei pazienti, giornate di cura, durata di degenza e numero di punti effettuati.
 
-2 I costi per la ricerca ai sensi dell’articolo 49 capoverso 1 della legge comprendono
-i mezzi impiegati per i lavori creativi intrapresi in modo sistematico e lo sviluppo
-sperimentale allo scopo di accrescere il livello delle conoscenze come pure la loro
-utilizzazione per permettere nuove applicazioni. Ne fanno parte i progetti realizzati
-per accrescere le conoscenze scientifiche come pure per migliorare la prevenzione,
-la diagnosi o la cura di malattie.
-3 Sono considerati costi di formazione e di ricerca anche i costi indiretti come pure i
+###### Art. 14 Case di cura
 
-mezzi impiegati per le attività di formazione e di ricerca finanziate da terzi.
-Art. 8
+<sup>1</sup> La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la statistica degli stabilimenti sanitari non ospedalieri elaborata secondo l’allegato all’ordinanza del 30 giugno 1993[^24] sull’esecuzione di rilevazioni statistiche federali.
 
-Investimenti
+<sup>2</sup> La statistica delle prestazioni deve comprendere segnatamente gli elementi descrizione delle prestazioni, giornate di soggiorno e giornate di cura per livello dei bisogni di cure.
 
-Sono considerati investimenti ai sensi dell’articolo 49 capoverso 1 della legge i beni
-mobili e immobili come pure le altre immobilizzazioni che sono necessari per
-l’adempimento del mandato di prestazioni ai sensi dell’articolo 39 capoverso 1 lettera e della legge. Ne fanno parte, oltre alle operazioni di acquisto, l’insieme delle
-operazioni di acquisto rateale e di locazione.
+# Sezione 5: Consultazione dei documenti
 
-Sezione 3: Calcolo dei costi e registrazione delle prestazioni
-Art. 9
+###### Art. 15[^25]
 
-Esigenze per il calcolo dei costi e la registrazione delle prestazioni
+Gli ospedali, le case per partorienti e le case di cura devono tenere a disposizione per consultazione i documenti di un anno, a partire dal 1° maggio dell’anno seguente. Sono autorizzati a consultarli le autorità che approvano, le autorità della Confederazione competenti in materia e i partner tariffali.
 
-1 Gli ospedali e le case di cura devono tenere una contabilità analitica nella quale i
+# Sezione 6: Disposizioni finali
 
-costi sono giustificati in modo appropriato secondo il luogo dove la prestazione è
-fornita e per rapporto alla prestazione.
-2 La contabilità analitica deve comprendere in particolare i tipi di costo, i centri di
+###### Art. 16[^26]
 
-costo, le unità finali d’imputazione e la registrazione delle prestazioni.
-3
-
-832.104
-
-Assicurazione contro le malattie
-
-3 La contabilità analitica deve permettere una giustificazione appropriata dei costi
-
-delle prestazioni. I costi sono imputati alle prestazioni in una forma adeguata.
-4 La contabilità analitica deve essere elaborata in modo che non si possano trarre
-
-conclusioni sulla persona curata.
-5 La contabilità analitica deve essere approntata per ogni anno civile e messa a
-
-disposizione a partire dal 30 aprile dell’anno seguente.
-6 Il Dipartimento federale dell’interno (Dipartimento) può emanare disposizioni più
-
-dettagliate riguardanti l’elaborazione tecnica della contabilità analitica. In tal caso
-consulta i Cantoni, i fornitori di prestazioni e gli assicuratori.
-Art. 10
-
-Ospedali
-
-1 Gli ospedali devono tenere una contabilità finanziaria. La base è la nomenclatura
-
-del piano contabile di H+ Gli Ospedali Svizzeri (edizione invariata 1999).
-2 Gli ospedali devono calcolare i costi dei centri di costo secondo la nomenclatura
-
-dell’offerta di prestazioni della statistica ospedaliera attuata secondo l’allegato
-all’ordinanza del 30 giugno 19932 sull’esecuzione di rilevazioni statistiche federali.
-3 Per il calcolo dei costi degli investimenti deve essere tenuta una contabilità degli
-
-investimenti. Sono considerati investimenti ai sensi dell’articolo 8 gli oggetti con un
-valore di acquisto di 3000 franchi o più.
-4 Deve essere tenuta una contabilità dei costi e delle prestazioni.
-
-Art. 11
-
-Case di cura
-
-1 Le case di cura devono tenere una contabilità finanziaria.
-2 Per il calcolo dei costi degli investimenti deve essere tenuta una contabilità degli
-
-investimenti.
-3 Deve essere tenuta una contabilità dei costi e delle prestazioni.
-
-Sezione 4: Giustificazione delle prestazioni fornite
-Art. 12
-
-Esigenze per la statistica delle prestazioni
-
-1 Gli ospedali e le case di cura devono tenere una statistica delle prestazioni.
-2 La statistica delle prestazioni deve permettere una giustificazione appropriata delle
-
-prestazioni fornite.
-3 La statistica delle prestazioni deve essere elaborata in modo che non si possano
-
-trarre conclusioni sulla persona curata.
-4 La statistica delle prestazioni deve essere approntata per ogni anno civile e messa a
-
-disposizione a partire dal 30 aprile dell’anno seguente.
-
-2
-
-4
-
-RS 431.012.1
-
-Calcolo dei costi e registrazione delle prestazioni
-da parte degli ospedali e delle case di cura
-
-832.104
-
-5 Il Dipartimento può emanare disposizioni più dettagliate riguardanti l’elaborazione
-
-tecnica della statistica delle prestazioni. In tal caso consulta i Cantoni, i fornitori di
-prestazioni e gli assicuratori.
-Art. 13
-
-Ospedali
-
-1 La statistica delle prestazioni degli ospedali deve essere elaborata in coordina-
-
-mento con la statistica ospedaliera e la statistica medica degli stabilimenti ospedalieri elaborate secondo l’allegato all’ordinanza del 30 giugno 19933 sull’esecuzione
-di rilevazioni statistiche federali.
-2 La statistica delle prestazioni deve comprendere segnatamente gli elementi descri-
-
-zione delle prestazioni, movimento dei pazienti, giornate di cura, durata di degenza
-e numero di punti effettuati.
-Art. 14
-
-Case di cura
-
-1 La statistica delle prestazioni delle case di cura è elaborata in coordinamento con la
-
-statistica degli stabilimenti sanitari non ospedalieri elaborata secondo l’allegato
-all’ordinanza del 30 giugno 19934 sull’esecuzione di rilevazioni statistiche federali.
-2 La statistica delle prestazioni deve comprendere
-
-segnatamente gli elementi descrizione delle prestazioni, giornate di soggiorno e giornate di cura per livello dei bisogni di cure.
-
-Sezione 5: Consultazione dei documenti
-Art. 15
-Gli ospedali e le case di cura devono tenere a disposizione per consultazione i
-documenti di un anno, a partire dal 1° maggio dell’anno seguente. Sono autorizzati a
-consultarli le autorità che approvano, le autorità della Confederazione competenti in
-materia e i partner tariffali.
-
-Sezione 6: Disposizioni finali
-Art. 16
-
-Valutazione
-
-1 L’Ufficio federale delle assicurazioni sociali (UFAS), tre anni dopo l’entrata in
-
-vigore della presente ordinanza, procede, in collaborazione con i fornitori di prestazioni, gli assicuratori e i Cantoni, a uno studio per determinare se gli obiettivi menzionati all’articolo 2 sono raggiunti.
-
-3
-4
-
-RS 431.012.1
-RS 431.012.1
-
-5
-
-832.104
-
-Assicurazione contro le malattie
-
-2 Per eseguire questo studio, l’UFAS può far capo a istituti scientifici e istituire
-
-gruppi di esperti.
-Art. 17
-
-Entrata in vigore
+###### Art. 17 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-6
+# Disposizioni finali della modifica del 22 ottobre 2008[^27]
+
+<sup>1</sup> Gli investimenti effettuati prima del passaggio alla remunerazione degli ospedali mediante importi forfettari riferiti alle prestazioni possono essere inclusi nel calcolo dei costi, se al momento del passaggio è stata registrata nella contabilità delle immobilizzazioni dell’ospedale o della casa per partorienti un’immobilizzazione con il suo valore contabile attuale.
+
+<sup>2</sup> Al momento del passaggio, il valore contabile di cui al capoverso 1 non deve superare il valore contabile che sarebbe risultato dal calcolo di tale valore in base all’articolo 10*a*.
+
+<sup>3</sup> L’ammortamento si effettua a partire dal valore contabile con la durata d’utilizzazione residua prevista. Gli interessi calcolatori si calcolano mediante il metodo del valore medio, sostituendo il valore di acquisto con il valore contabile al momento del passaggio.
+
+[^1]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^2]: RS 832.10
+[^3]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^6]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^7]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^8]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^9]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^10]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^11]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^12]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^13]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^14]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^15]: RS 811.11
+[^16]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^17]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^18]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^19]: RS 431.012.1
+[^20]: Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^21]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^22]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^23]: RS 431.012.1
+[^24]: RS 431.012.1
+[^25]: Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5105).
+[^26]: Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5105).
+[^27]: RU 2008 5105
