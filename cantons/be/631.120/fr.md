@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.120"
 title: "Einführungsverordnung zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Bereich Naturschutz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131059/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23305"
 format: "pdf"
 ---
@@ -40,9 +40,9 @@ de la protection de la nature du canton de Berne (IPN).
 vigueur pour les tâches et les mesures propres au canton.
 Art. 3
 Voies de droit
-1 Les décisions de l’IPN peuvent faire l’objet d’un recours administratif dans les 30 jours auprès de la
+1 Les décisions de l’IPN peuvent faire l’objet d’un recours [Teneur du 29. 10. 2008] dans les 30 jours
 
-Direction de l’économie publique.
+auprès de la Direction de l’économie publique.
 2 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
 (LPJA) [RSB 155.21]sont applicables.
@@ -57,3 +57,8 @@ le chancelier: Nuspliger
 Appendice
 24.10.2007 O
 ROB 07–127; en vigueur dès le 1. 1. 2008
+Modification
+
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
