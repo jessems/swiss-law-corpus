@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/126201/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -50,12 +50,10 @@ Begriffe
 1 Mitarbeiterinnen und Mitarbeiter sind Personen, die in einem voll– oder teilzeitlichen Arbeitsverhältnis
 
 zum Kanton stehen.
-2 Angestellte sind Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis unbefristet ist und durch
+2 Angestellte sind Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis unbefristet oder befristet ist
 
-Ernennung begründet wird.
-3 Aushilfen sind Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis befristet ist und durch öffentlich-
-
-rechtlichen Vertrag begründet wird.
+und mit öffentlich-rechtlichem Vertrag begründet wird. [Fassung vom 2. 4. 2008]
+3 ... [Aufgehoben am 2. 4. 2008]
 4 Hauptamtliche Behördenmitglieder sowie Geistliche sind Mitarbeiterinnen und Mitarbeiter, deren
 
 Arbeitsverhältnis durch Wahl auf eine bestimmte Amtsdauer begründet wird.
@@ -68,9 +66,10 @@ Amtsdauer gewählt werden.
 7 Kommissionsmitglieder sind nebenamtlich tätige Personen, die auf eine bestimmte Amtsdauer ernannt
 
 werden.
-8 Nebenamtlich ernannte Personen sind unbefristet nebenamtlich tätig.
+8 ... [Aufgehoben am 2. 4. 2008]
 
 1.2 Grundsätze der Personalpolitik
+
 Art. 4
 Grundlagen und Ziele
 Die Personalpolitik des Kantons
@@ -118,8 +117,8 @@ Stellensuche, wenn es die Arbeitsmarktlage erfordert,
 
 k
 
-fördert die Beschäftigung und Integration von Behinderten und Arbeitslosen in der
-Kantonsverwaltung,
+fördert die Beschäftigung und Integration von Menschen mit einer Behinderung [Fassung vom 2.
+4. 2008] und Arbeitslosen in der Kantonsverwaltung,
 
 l
 
@@ -159,8 +158,8 @@ sowie die Weiterbildung.
 Personaleinsatz verantwortlich.
 Art. 7
 Steuerungsinstrumente
-
 Der Regierungsrat schafft Instrumente zur Überwachung und Steuerung der Personalkosten- und der
+
 Stellenentwicklung.
 1.3 Mitwirkung und Sozialpartnerschaft
 Art. 8
@@ -176,13 +175,7 @@ Gehaltsmassnahmen beschliesst.
 3 Eine Delegation des Regierungsrates führt nach Bedarf Gespräche mit den Personalverbänden.
 
 Art. 9
-Personalkommission
-1 Der Regierungsrat setzt eine paritätisch zusammengesetzte Personalkommission ein.
-2 Er bestimmt deren Mitgliederzahl.
-3 Die Wahl der Personalvertretung erfolgt auf Vorschlag der Personalverbände.
-4 Die Kommission stellt der Finanzdirektion zuhanden des Regierungsrates Antrag zu
-
-Personalangelegenheiten.
+... [Aufgehoben am 2. 4. 2008]
 Art. 10
 Betriebskommissionen
 Für die Behandlung betrieblicher Personalangelegenheiten können die Direktionen, die Staatskanzlei, die
@@ -224,13 +217,13 @@ Sicherheit, der Ordnung, der Gesundheit, des Schulbetriebs und der pfarramtliche
 zwingend notwendig ist. Die für den Streik verantwortlichen Personalverbände sind gehalten, bei der
 Umsetzung solcher Massnahmen mitzuhelfen.
 3 Der Regierungsrat kann die Aussperrung beschliessen.
-
 4 Gegenüber streikenden oder ausgesperrten Mitarbeiterinnen und Mitarbeitern ruht die
 
 Gehaltszahlungspflicht.
 2. Begründung, Änderung und Beendigung des Arbeitsverhältnisses
 2.1 Allgemeine Bestimmungen
 Art. 13
+
 Voraussetzungen für die Begründung eines Arbeitsverhältnisses
 1 Die Begründung eines Arbeitsverhältnisses setzt persönliche und fachliche Eignung voraus.
 2 Weiter gehende Voraussetzungen der besonderen Gesetzgebung bleiben vorbehalten.
@@ -241,14 +234,11 @@ Allgemeine Beendigungsgründe
 
 dem die betroffene Person ihr 65. Lebensjahr vollendet hat. Der Regierungsrat bestimmt die
 Berufsgruppen, die auf einen anderen Zeitpunkt innerhalb des Kalenderjahres zurücktreten.
-2 Ausnahmsweise können Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis nach Absatz 1
+2 Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis nach Absatz 1 beendet worden ist, können
 
-beendet worden ist, als Aushilfen jeweils auf ein Jahr befristet weiterbeschäftigt werden, höchstens aber
-bis zur Vollendung des 70. Lebensjahres.
-3 Das Mandat der Kantonsvertreterinnen und -vertreter in Behörden, Kommissionen oder
-
-Verwaltungsorganen endet mit dem Austritt aus dem Kantonsdienst. Aus wichtigen Gründen kann die
-zuständige Behörde die Weiterführung des Mandats bewilligen.
+jeweils auf ein Jahr befristet weiterbeschäftigt werden, höchstens aber bis zur Vollendung des 70.
+Lebensjahres. [Fassung vom 2. 4. 2008]
+3 ... [Aufgehoben am 2. 4. 2008]
 4 Das Arbeitsverhältnis endet im Umfang des Invaliditätsgrades mit Beginn einer Invalidenrente der
 
 zuständigen Vorsorgeeinrichtung.
@@ -282,57 +272,46 @@ Beendigung des Arbeitsverhältnisses erfordert.
 Lehrerversicherungskasse (BLVK) wird auch bei voller oder teilweiser Aussetzung der Gehaltszahlung
 unverändert weitergeführt. Die entsprechenden Arbeitnehmer- und Arbeitgeberbeiträge werden vom
 Kanton weiterbezahlt.
-2.2 Arbeitsverhältnis der Angestellten und Aushilfen
-2.2.1 Begründung des Arbeitsverhältnisses
-Art. 16
-Begründung durch Verfügung
-Angestellte werden durch Verfügung ernannt.
-Art. 17
+2.2 Arbeitsverhältnis der Angestellten [Titel Fassung vom 2. 4. 2008]
+2.2.1 Begründung und Dauer des Arbeitsverhältnisses [Titel Fassung vom 2. 4. 2008]
+Art. 16 [Fassung vom 2. 4. 2008]
+Arbeitsvertrag
+1 Das Arbeitsverhältnis der Angestellten wird durch öffentlich-rechtlichen Vertrag schriftlich begründet.
+2 Der Regierungsrat regelt die wesentlichen Vertragsinhalte und die Formerfordernisse durch Verordnung.
 
-Begründung durch Vertrag
-1 Der Regierungsrat oder die durch ihn ermächtigten Organisationseinheiten begründen
+Art. 16a [Eingefügt am 2. 4. 2008]
+Vertragsdauer
+1 Das Arbeitsverhältnis ist in der Regel unbefristet. Ausnahmsweise kann im Arbeitsvertrag eine
 
-Arbeitsverhältnisse zu Aushilfen durch öffentlich-rechtlichen Arbeitsvertrag, wenn
-a
+Befristung vorgesehen werden.
+2 Das befristete Arbeitsverhältnis darf für eine Vertragsdauer von längstens fünf Jahren geschlossen
 
-die Beschäftigung befristet ist,
+werden. Ohne Unterbruch an-einandergereihte befristete Arbeitsverhältnisse, die zusammen über fünf
+Jahre dauern, gelten als ein unbefristetes Arbeitsverhältnis.
+Art. 17 [Fassung vom 2. 4. 2008]
 
-b
+Abweichende Regelungen für Personalkategorien
+Der Regierungsrat kann in begründeten Fällen für bestimmte Personalkategorien von diesem Gesetz
+abweichende Regelungen erlassen, namentlich für Personal in Ausbildung sowie für Praktikantinnen und
+Praktikanten.
+Art. 18 [Fassung vom 2. 4. 2008]
+Abweichende Regelungen im Einzelfall
+In begründeten Einzelfällen können von den Bestimmungen der Personalgesetzgebung punktuell
+abweichende Arbeitsverträge abgeschlossen werden.
+2 Abweichungen sind insbesondere zulässig für Beendigungsfristen und -gründe, Folgen der Beendigung,
 
-das durchschnittliche monatliche Arbeitspensum unter fünfzig Stunden liegt,
+die Bemessung des Gehalts, die Regelung von Nebenbeschäftigung, Ferien und Urlaub.
+3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss des Arbeitsvertrags zuständig
 
-c
-
-das Gehalt aus Drittmitteln finanziert wird
-
-d
-
-Mitarbeiterinnen oder Mitarbeiter nach zurückgelegtem 65. Altersjahr weiterbeschäftigt werden
-oder
-
-e
-
-es sich um Arbeitsverhältnisse im Rahmen von befristeten experimentellen Verwaltungsformen
-handelt.
-
-2 Zudem können der Regierungsrat oder die von ihm ermächtigten Organisationseinheiten zur Gewinnung
-
-von speziell qualifiziertem Personal öffentlich-rechtliche Arbeitsverträge abschliessen.
-Art. 18
-Vertragsinhalt
-Öffentlich-rechtliche Arbeitsverträge dürfen ausnahmsweise Regelungen enthalten, die von diesem
-Gesetz und seinen Ausführungserlassen abweichen, wenn die besonderen Umstände es erfordern.
-Abweichungen sind namentlich zulässig für die Beendigungsfristen und -gründe, Folgen der Beendigung,
-die Bemessung des Gehalts innerhalb der gesetzlichen Höchstbeträge, die Regelung von
-Nebenbeschäftigung, Ferien, Urlaub, Gehaltsfortzahlung bei Krankheit oder Unfall sowie von bezahltem
-Mutterschaftsurlaub. Die zwingenden Mindestansprüche nach Schweizerischem Obligationenrecht [SR
-220] sind gewährleistet.
+ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle der
+Finanzdirektion. Der Arbeitsvertrag wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion
+abgeschlossen, wenn die Finanzdirektion betroffen ist.
 Art. 19
-Ernennungsbehörde
-1 Ernennungsbehörden sind der Regierungsrat, das Obergericht, das Verwaltungsgericht und die übrigen
+Anstellungsbehörde [Fassung vom 2. 4. 2008]
+1 Anstellungsbehörde [Fassung vom 2. 4. 2008] sind der Regierungsrat, das Obergericht, das
 
-verwaltungsunabhängigen Verwaltungsjustizbehörden sowie die diesem Gesetz unterstellten Anstalten mit
-eigener Rechtspersönlichkeit.
+Verwaltungsgericht und die übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden sowie die
+diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit.
 2 Der Regierungsrat kann seine Befugnis auf die Direktionen und die Staatskanzlei übertragen. Diese
 
 können die Befugnis durch Verordnung an ihnen unterstellte Organisationseinheiten übertragen.
@@ -340,18 +319,18 @@ können die Befugnis durch Verordnung an ihnen unterstellte Organisationseinheit
 
 Art. 20
 Aufsichtsbehörde
-1 Aufsichtsbehörde ist in der Regel die Ernennungsbehörde.
+1 Aufsichtsbehörde ist in der Regel die Anstellungsbehörde [Fassung vom 2. 4. 2008] .
 2 Aufsichtsbehörden sind jedoch
 
 a
 
-die Direktionen bzw. die Staatskanzlei, wenn die Ernennungsbehörde eine unterstellte
-Organisationseinheit ist, sowie
+die Direktionen bzw. die Staatskanzlei, wenn die Anstellungsbehörde [Fassung vom 2. 4. 2008]
+eine unterstellte Organisationseinheit ist, sowie
 
 b
 
-die Abteilungen des Obergerichts bzw. des Verwaltungsgerichts für ihre Angestellten und
-Aushilfen.
+die Abteilungen des Obergerichts bzw. des Verwaltungsgerichts für ihre Angestellten. [Fassung
+vom 2. 4. 2008]
 
 Art. 21
 Stellenbesetzung
@@ -361,9 +340,9 @@ Stellenbesetzung
 oder den Inhaber einer anderen Stelle besetzt werden kann.
 Art. 22
 Probezeit
-1 Unter Vorbehalt einer abweichenden Regelung im Einzelfall stellt die Ernennungsbehörde die
+1 Unter Vorbehalt einer abweichenden Regelung im Einzelfall stellt die Anstellungsbehörde die
 
-Angestellten und Aushilfen in der Regel auf Probe an.
+Angestellten in der Regel auf Probe an. [Fassung vom 2. 4. 2008]
 2 Während der Probezeit kann das Arbeitsverhältnis von beiden Seiten auf das Ende eines Monats
 
 gekündigt werden. Während des ersten Monats beträgt die Kündigungsfrist sieben Tage, während der
@@ -371,34 +350,37 @@ weiteren Probezeit einen Monat.
 3 Die Probezeit dauert unter Vorbehalt von Absatz 4 höchstens sechs Monate. Erfolgt während der
 
 Probezeit keine Kündigung, wird das Arbeitsverhältnis definitiv.
-4 Verkürzt sich die Beurteilungszeit infolge Abwesenheit vom Arbeitsplatz, kann die Ernennungsbehörde
+4 Verkürzt sich die Beurteilungszeit infolge Abwesenheit vom Arbeitsplatz, kann die Anstellungsbehörde
 
-die Probezeit entsprechend verlängern.
+[Fassung vom 2. 4. 2008] die Probezeit entsprechend verlängern.
+
 2.2.2 Änderung des Arbeitsverhältnisses
+
 Art. 23
-1 Die Ernennungsbehörde kann den Angestellten und Aushilfen unter Beibehaltung des bisherigen
+1 Die Anstellungsbehörde kann den Angestellten unter Beibehaltung des bisherigen Gehalts
 
-Gehalts vorübergehend oder dauernd eine andere zumutbare Arbeit zuweisen, wenn die
-Aufgabenerfüllung oder der zweckmässige und wirtschaftliche Personaleinsatz es erfordert.
-2 Unter den gleichen Voraussetzungen können Angestellte und Aushilfen an einen anderen Arbeitsort
+vorübergehend oder dauernd eine andere zumutbare Arbeit zuweisen, wenn die Aufgabenerfüllung oder
+der zweckmässige und wirtschaftliche Personaleinsatz es erfordert. [Fassung vom 2. 4. 2008]
+2 Unter den gleichen Voraussetzungen können Angestellte [Fassung vom 2. 4. 2008] an einen anderen
 
-versetzt werden, soweit dieser für die betroffene Person zumutbar ist.
+Arbeitsort versetzt werden, soweit dieser für die betroffene Person zumutbar ist.
 3 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 2.2.3 Beendigung des Arbeitsverhältnisses
 Art. 24
-Kündigung durch die Angestellten und Aushilfen
-Die Angestellten und Aushilfen können das Arbeitsverhältnis schriftlich unter Wahrung einer Frist von drei
-Monaten jeweils auf Ende eines Monats kündigen.
+Kündigung durch die Angestellten [Fassung vom 2. 4. 2008]
+Die Angestellten [Fassung vom 2. 4. 2008] können das Arbeitsverhältnis schriftlich unter Wahrung einer
+Frist von drei Monaten jeweils auf Ende eines Monats kündigen.
 Art. 25
-Kündigung durch die Ernennungsbehörde
-1 Die Ernennungsbehörde kann das Arbeitsverhältnis schriftlich unter Wahrung einer Frist von drei
+Kündigung durch die Anstellungsbehörde [Fassung vom 2. 4. 2008]
+1 Die Anstellungsbehörde kann das Arbeitsverhältnis unter Wahrung einer Frist von drei Monaten jeweils
 
-Monaten jeweils auf Ende eines Monats kündigen. Der Regierungsrat kann durch Verordnung für
-besondere Personalkategorien abweichende Kündigungsfristen und -termine festlegen.
-2 Sie hat für die Kündigung triftige Gründe anzugeben. Diese liegen insbesondere vor, wenn die oder der
+auf Ende eines Monats durch Verfügung kündigen. Der Regierungsrat kann durch Verordnung für
+besondere Personalkategorien abweichende Kündigungsfristen und -termine festlegen. [Fassung vom 2. 4.
+2008]
+2 Die Anstellungsbehörde hat für die Kündigung triftige Gründe anzugeben. Diese liegen insbesondere
 
-Angestellte oder die Aushilfe
+vor, wenn die oder der Angestellte [Einleitungssatz Fassung vom 2. 4. 2008]
 a
 
 ungenügende Leistungen erbringt,
@@ -416,9 +398,9 @@ d
 Arbeitskolleginnen, Arbeitskollegen oder in einem Betreuungs- oder Abhängigkeitsverhältnis
 stehende Personen sexuell belästigt.
 
-3 Sie kann eine im gekündigten Arbeitsverhältnis stehende Person freistellen, wenn es im öffentlichen
+3 Die Anstellungsbehörde [Fassung vom 2. 4. 2008] kann eine im gekündigten Arbeitsverhältnis stehende
 
-Interesse liegt.
+Person freistellen, wenn es im öffentlichen Interesse liegt.
 Art. 26
 Fristlose Kündigung
 Das Arbeitsverhältnis kann von beiden Parteien fristlos gekündigt werden, wenn wichtige Gründe
@@ -427,33 +409,51 @@ Arbeitsverhältnisses nach Treu und Glauben nicht mehr zugemutet werden kann.
 Art. 27
 Befristetes Arbeitsverhältnis
 Das befristete Arbeitsverhältnis endet ohne Kündigung mit Ablauf der festgelegten Dauer.
+Art. 27a [Eingefügt am 2. 4. 2008]
+Austrittsvereinbarung
+1 Ein Arbeitsverhältnis kann im gegenseitigen Einvernehmen durch Austrittsvereinbarung aufgelöst
+
+werden.
+2 Abweichungen von diesem Gesetz sind zulässig betreffend Kündigungsfrist (Art. 25 Abs. 1) und
+
+Abgangsentschädigung (Art. 32), wobei die Abgangsentschädigung den gesetzlich vorgesehenen
+Maximalbetrag nicht überschreiten darf. Überdies können Beiträge an die Kosten einer externen
+Unterstützung bei der beruflichen Neuorientierung gewährt werden.
+3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss der Austrittsvereinbarung
+
+zuständig ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle
+der Finanzdirektion. Die Austrittsvereinbarung wird im Einvernehmen mit der Justiz-, Gemeinde- und
+Kirchendirektion abgeschlossen, wenn die Finanzdirektion betroffen ist.
+
 Art. 28
 Kündigung zur Unzeit
-1 Nach Ablauf der Probezeit darf die Ernennungsbehörde das Arbeitsverhältnis nicht kündigen,
+1 Nach Ablauf der Probezeit darf die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis
 
+nicht kündigen,
 a
 
-während die Angestellten oder Aushilfen schweizerischen Militärdienst, Zivildienst,
+während die Angestellten [Fassung vom 2. 4. 2008] schweizerischen Militärdienst, Zivildienst,
 Zivilschutzdienst oder Rotkreuzdienst leisten sowie vier Wochen davor und danach, wenn die
 Dienstleistung mehr als zwölf Tage dauert,
 
 b
 
-während die Angestellten oder Aushilfen ohne eigenes Verschulden durch Krankheit oder durch
-Unfall ganz oder teilweise an der Arbeitsleistung verhindert sind, und zwar ab zweitem bis und
-mit fünftem Dienstjahr während 60 Tagen, ab sechstem bis und mit neuntem Dienstjahr während
-150 Tagen und ab zehntem Dienstjahr während 180 Tagen seit Beginn der Arbeitsunfähigkeit,
+während die Angestellten [Fassung vom 2. 4. 2008] ohne eigenes Verschulden durch Krankheit
+oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert sind, und zwar ab
+zweitem bis und mit fünftem Dienstjahr während 60 Tagen, ab sechstem bis und mit neuntem
+Dienstjahr während 150 Tagen und ab zehntem Dienstjahr während 180 Tagen seit Beginn der
+Arbeitsunfähigkeit,
 
 c
 
-während die Angestellten oder Aushilfen mit Zustimmung der Behörde an einer von der
+während die Angestellten [Fassung vom 2. 4. 2008] mit Zustimmung der Behörde an einer von der
 zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland
 teilnehmen,
 
 d
 
-für weibliche Angestellte oder Aushilfen während der Schwangerschaft und 16 Wochen nach der
-Geburt,
+für weibliche Angestellte [Fassung vom 2. 4. 2008] während der Schwangerschaft und 16 Wochen
+nach der Geburt,
 
 e
 
@@ -464,7 +464,7 @@ Frau und Mann (Gleichstellungsgesetz, GIG [SR 151.1]) sowie sechs Monate darübe
 f
 
 während der Dauer eines rechtmässigen Streiks oder einer Aussperrung, sofern die Angestellten
-oder Aushilfen am Streik teilnehmen oder von der Aussperrung betroffen sind.
+[Fassung vom 2. 4. 2008] am Streik teilnehmen oder von der Aussperrung betroffen sind.
 
 2 Kündigungen, die während einer Sperrfrist erklärt werden, sind nichtig. Bei Arbeitsverhältnissen, die vor
 
@@ -482,14 +482,16 @@ Folgen unbegründeter Kündigung
 
 ohne wichtigen Grund im Sinne von Artikel 26 verfügt worden, wird die betroffene Person
 weiterbeschäftigt.
-2 Wenn die Ernennungsbehörde die Unmöglichkeit einer Weiterbeschäftigung feststellt aus Gründen,
+2 Wenn die Anstellungsbehörde [Fassung vom 2. 4. 2008] die Unmöglichkeit einer Weiterbeschäftigung
 
-welche die betroffene Person nicht zu vertreten hat, entsteht ein Anspruch nach Artikel 32 oder 33.
+feststellt aus Gründen, welche die betroffene Person nicht zu vertreten hat, entsteht ein Anspruch nach
+Artikel 32 oder 33.
 Art. 30
 Kündigung infolge Aufhebung der Stelle
-1 Die Ernennungsbehörde verfügt die Kündigung des Arbeitsverhältnisses, wenn eine Stelle aufgehoben
+1 Die Anstellungsbehörde verfügt die Kündigung des Arbeitsverhältnisses, wenn eine Stelle aufgehoben
 
-wird und die oder der Angestellte oder die Aushilfe nicht im Sinn von Artikel 23 versetzt werden kann.
+wird und die oder der Angestellte nicht im Sinn von Artikel 23 versetzt werden kann. [Fassung vom 2. 4.
+2008]
 2 Sie strebt an, den betroffenen Personen eine zumutbare Stelle anzubieten.
 3 Der Regierungsrat sieht durch Verordnung Massnahmen vor, um die Stellenvermittlung zu erleichtern
 
@@ -543,7 +545,9 @@ gegenüber der zuständigen Vorsorgeeinrichtung Anspruch auf Ausrichtung einer S
 der Invalidenrente und, bei Vorliegen der Voraussetzungen, auf Kinderrenten, wenn sie zum Zeitpunkt der
 Auflösung das 56. Lebensjahr vollendet haben und mindestens 16 Beitragsjahre bei der
 Vorsorgeeinrichtung nachweisen.
-2 Die Sonderrente wird bis zum vollendeten 65. Lebensjahr ausgerichtet.
+2 Die Sonderrente wird bis zum Erreichen des vollen reglementarischen Altersrentenanspruchs
+
+ausgerichtet. [Fassung vom 2. 4. 2008]
 3 Wer zu einer Sonderrente berechtigt ist, hat gegenüber der Vorsorgeeinrichtung zudem Anspruch auf
 
 eine Überbrückungsrente.
@@ -562,23 +566,23 @@ Bei Kündigung des Arbeitsverhältnisses nach Artikel 30 gelten Personen als unv
 wenn ihnen keine andere zumutbare Stelle im Sinn von Artikel 31 angeboten worden ist.
 Art. 35
 Vorsorgerechtliche Verschuldensfeststellung
-1 Kündigt die Ernennungsbehörde das Arbeitsverhältnis, wird festgestellt, ob die Entlassung im Sinn der
+1 Kündigt die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis, wird festgestellt, ob die
 
-Anspruchsvoraussetzungen für besondere vorsorgerechtliche Leistungen bzw. für die
-Abgangsentschädigung unverschuldet ist oder nicht. Diese Feststellung ist für die Vorsorgeeinrichtung
+Entlassung im Sinn der Anspruchsvoraussetzungen für besondere vorsorgerechtliche Leistungen bzw. für
+die Abgangsentschädigung unverschuldet ist oder nicht. Diese Feststellung ist für die Vorsorgeeinrichtung
+
 unter Vorbehalt des Entscheides der BVG-Rechtspflegeinstanzen verbindlich.
 2 Zuständig für die Verschuldensfeststellung ist die Direktion oder die Staatskanzlei im Einvernehmen mit
 
-der Finanzdirektion, wenn sie selber oder eine ihr unterstellte Organisationseinheit Ernennungsbehörde
-ist. Das Verschulden wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion festgestellt,
-wenn die Finanzdirektion betroffen ist.
-3 Der Regierungsrat stellt das Verschulden fest, wenn er Ernennungsbehörde ist. Die zuständige Behörde
+der Finanzdirektion, wenn sie selber oder eine ihr unterstellte Organisationseinheit Anstellungsbehörde
+[Fassung vom 2. 4. 2008] ist. Das Verschulden wird im Einvernehmen mit der Justiz-, Gemeinde- und
+Kirchendirektion festgestellt, wenn die Finanzdirektion betroffen ist.
+3 Der Regierungsrat stellt das Verschulden fest, wenn er Anstellungsbehörde [Fassung vom 2. 4. 2008] ist.
 
-gemäss Absatz 2 kann den Entscheid der Verschuldensfeststellung an den Regierungsrat überweisen,
-wenn das Verschulden verwaltungsintern umstritten ist.
+Die zuständige Behörde gemäss Absatz 2 kann den Entscheid der Verschuldensfeststellung an den
+Regierungsrat überweisen, wenn das Verschulden verwaltungsintern umstritten ist.
 Art. 36
 Finanzierung der Kosten
-
 Der Kanton ersetzt der BPK bzw. der BLVK die aus den besonderen Rentenansprüchen nach Artikel 33
 anfallenden Mehrleistungen und Mindereinnahmen sowie den damit verbundenen administrativen
 Mehraufwand.
@@ -640,6 +644,7 @@ Gründe in Kenntnis. Die fristgerechte Ankündigung ist Voraussetzung für die G
 Nichtwiederwahl.
 Art. 40
 Rücktritt während der Amtsdauer
+
 Hauptamtliche Behördenmitglieder und Geistliche, die während der Amtsdauer zurücktreten wollen,
 haben mindestens drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den
 Rücktritt einzureichen. Die Aufsichtsbehörde entscheidet über dessen Annahme. Er ist zu gewähren, wenn
@@ -668,8 +673,9 @@ Verwaltungsgerichts, für die Mitglieder der erstinstanzlichen Gerichte, für di
 oder den Generalprokurator, für die Untersuchungsrichterinnen und -richter, für die
 Prokuratorinnen und Prokuratoren, für die Jugendgerichtspräsidentinnen und -präsidenten, für
 die Jugendstaatsanwältinnen und -anwälte, für die Mitglieder des Schiedsgerichts in
-Sozialversicherungsstreitigkeiten, für die Präsidentin, den Präsidenten und die Mitglieder der
-Steuerrekurskommission, der Enteignungsschätzungskommission, der
+Sozialversicherungsstreitigkeiten, für die vollamtlichen Richterinnen und Richter sowie die
+Mitglieder der Steuerrekurskommission, für die Präsidentin, den Präsidenten und die Mitglieder
+[Fassung 22. 11. 2007] , der Enteignungsschätzungskommission, der
 Bodenverbesserungskommission und der Rekurskommission für Massnahmen gegenüber
 Fahrzeugführern, für die Ersatzrichterinnen und -richter des Obergerichts und des
 Verwaltungsgerichts, für die nebenamtlichen Richterinnen und Richter sowie für die Präsidentin
@@ -704,14 +710,16 @@ Folgen unverschuldeter Abberufung oder Nichtwiederwahl
 
 31 bis 36. Unter Vorbehalt von Absatz 2 stellt das Abberufungsgericht fest, ob die Nichtwiederwahl oder
 die Auflösung vor Ablauf der Amtsdauer unverschuldet ist oder nicht.
-2 Für Geistliche obliegt die Verschuldensfeststellung dem Regierungsrat.
+2 Für Geistliche obliegt die Verschuldensfeststellung dem Regierungsrat nach Anhörung der kirchlichen
 
+Oberbehörde und des zuständigen Kirchgemeinderats. [Fassung vom 2. 4. 2008]
 Art. 44
 Besondere Lastenverteilung bei Geistlichen
 1 Bei unverschuldeter Nichtwiederwahl oder Abberufung von Geistlichen erstattet die Kirchgemeinde dem
 
-Kanton den von ihm gemäss Artikel 36 geleisteten Ersatz der Mehrleistungen der BPK ganz oder teilweise
-zurück.
+Kanton die von ihm gemäss Artikel 32 ausgerichtete Abgangsentschädigung oder den von ihm gemäss
+Artikel 36 geleisteten Ersatz der Mehrleistungen der BPK ganz oder teilweise zurück. [Fassung vom 2. 4.
+2008]
 2 Der Regierungsrat legt den durch die Kirchgemeinde dem Kanton zu erstattenden Anteil fest.
 
 3. Allgemeine Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
@@ -722,11 +730,10 @@ Niederlassungsfreiheit
 2 Der Regierungsrat kann durch Verordnung für bestimmte Berufsgruppen eine grundsätzliche
 
 Wohnsitzpflicht festlegen, wenn überwiegende öffentliche Interessen es verlangen.
-
 3 Wo die Funktion dies verlangt, können die Mitarbeiterinnen und Mitarbeiter durch die
 
-Ernennungsbehörde verpflichtet werden, an einem bestimmten Ort oder in einem bestimmten Gebiet zu
-wohnen. Ferner kann ihnen eine Dienstwohnung zugewiesen werden.
+Anstellungsbehörde [Fassung vom 2. 4. 2008] verpflichtet werden, an einem bestimmten Ort oder in einem
+bestimmten Gebiet zu wohnen. Ferner kann ihnen eine Dienstwohnung zugewiesen werden.
 Art. 46
 Personaldaten
 Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in ihre eigenen Personaldaten.
@@ -741,9 +748,9 @@ Die Vorgesetzten führen periodisch, aber mindestens jährlich, mit jeder Mitarb
 Mitarbeiter ein Gespräch im Sinne einer zukunftsgerichteten Standortbestimmung. Kernpunkte dieses
 Gesprächs sind die Leistungs- und Verhaltensbeurteilung, die Zielvereinbarung, Arbeitsbedingungen und
 Arbeitsklima, berufliche Entwicklung und Perspektiven.
-2 Die Angestellten und Aushilfen können jederzeit ein Gespräch über einzelne oder mehrere der
+2 Die Angestellten [Fassung vom 2. 4. 2008] können jederzeit ein Gespräch über einzelne oder mehrere
 
-genannten Kernpunkte nach Absatz 1 verlangen.
+der genannten Kernpunkte nach Absatz 1 verlangen.
 3 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er kann für bestimmte Funktionen vom
 
 Gesetz abweichende Regelungen treffen.
@@ -765,6 +772,7 @@ Kostenersatz
 
 gezogen, übernimmt der Arbeitgeber auf Gesuch hin die Gerichts- und Anwaltskosten ganz oder teilweise
 nach Massgabe des Verschuldens.
+
 2 Die Gerichts- oder Anwaltskosten können als Vorschuss geleistet werden.
 
 Art. 52
@@ -822,17 +830,24 @@ Amtsgeheimnis, Aussagen vor Gericht
 1 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, über die Angelegenheiten zu schweigen, die ihnen
 
 in ihrer dienstlichen Stellung zur Kenntnis gelangen und die ihrer Natur nach oder nach besonderer
+
 Vorschrift geheim zu halten sind. Diese Verpflichtung bleibt auch nach Beendigung des
 Arbeitsverhältnisses bestehen.
 2 Über diese Angelegenheiten dürfen Mitarbeiterinnen und Mitarbeiter vor Gerichten, vor andern
 
 verwaltungsunabhängigen Justizbehörden, in erstinstanzlichen Verwaltungsverfahren sowie im
-verwaltungsinternen Beschwerdeverfahren nur aussagen, wenn die zuständige Aufsichtsbehörde sie dazu
-ermächtigt. Für Organe der gerichtlichen Polizei gilt eine generelle Ermächtigung.
-3 Die Ermächtigung darf nur verweigert werden, wenn überwiegende öffentliche oder private Interessen es
+verwaltungsinternen Beschwerdeverfahren nur aussagen, wenn die zuständige Behörde [Fassung vom 2.
+4. 2008] sie dazu ermächtigt. Für Organe der gerichtlichen Polizei gilt eine generelle Ermächtigung.
+3 Zuständig für die Ermächtigung zur Aussage ist die Aufsichtsbehörde. Ist der Regierungsrat
 
-verlangen.
-4 Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten.
+Aufsichtsbehörde, liegt die Zuständigkeit bei der betreffenden Direktion oder der Staatskanzlei. [Fassung
+vom 2. 4. 2008]
+4 Die Ermächtigung darf nur verweigert werden, wenn überwiegende öffentliche oder private Interessen es
+
+verlangen. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
+5 Die Mitteilungsrechte und -pflichten nach der besonderen Gesetzgebung bleiben vorbehalten. [Die
+
+Absätze 4 und 5 entsprechen den bisherigen Absätzen 3 und 4]
 
 Art. 59
 Ausstandspflicht
@@ -879,9 +894,9 @@ weiteres als dem Arbeitgeber abgetreten.
 Verpflichtungen geschaffene immaterielle Arbeitsergebnisse sind dem Arbeitgeber bekannt zu geben;
 dieser kann sie gegen Bezahlung einer angemessenen Vergütung innert sechs Monaten ab Bekanntgabe
 erwerben.
-3 Die Ernennungsbehörde kann durch Verfügung oder Vertrag ganz oder teilweise auf die Rechte des
+3 Die Anstellungsbehörde [Fassung vom 2. 4. 2008] kann durch Verfügung oder Vertrag ganz oder
 
-Arbeitgebers verzichten.
+teilweise auf die Rechte des Arbeitgebers verzichten.
 Art. 61
 Annahme von Geschenken
 1 Den Mitarbeiterinnen und Mitarbeitern ist es untersagt, Geschenke oder andere Vergünstigungen, die im
@@ -894,6 +909,7 @@ anzunehmen oder sich versprechen zu lassen.
 4.1 Gehalt
 4.1.1 Allgemeine Bestimmungen
 Art. 62
+
 Gehaltsanspruch
 1 Die Mitarbeiterinnen und Mitarbeiter haben während der Dauer des Arbeitsverhältnisses Anspruch auf
 
@@ -947,8 +963,8 @@ Art. 65
 Gehalt bei Krankheit oder Unfall
 1 Werden die Mitarbeiterinnen und Mitarbeiter infolge Krankheit oder Unfall ohne ihr Verschulden an der
 
-Arbeitsleistung gehindert, wird das Gehalt unter Berücksichtigung der Dauer des Arbeitsverhältnisses ganz
-oder teilweise befristet weiterentrichtet.
+Arbeitsleistung gehindert, wird das Gehalt ganz oder teilweise befristet weiter ausgerichtet. [Fassung vom
+2. 4. 2008]
 2 Der Regierungsrat regelt die Einzelheiten durch Verordnung. Er bestimmt namentlich Umfang und
 
 Dauer der Zahlungen. Die maximale Gehaltsfortzahlungsdauer beträgt zwei Jahre.
@@ -962,13 +978,14 @@ Gehaltsfortzahlung für Familienangehörige
 
 Person war, vom Todestag an Anspruch auf das Gehalt für den Rest des laufenden Monats und für drei
 weitere Monate.
-2 Bei einer Aufteilung der Gehaltsfortzahlung auf mehrere Berechtigte darf die Gesamtleistung das
+2 Bei einer Aufteilung der Gehaltsfortzahlung auf mehrere Berechtigte darf die Gesamtleistungen den
 
-entsprechende Gehalt für drei Monate nicht übersteigen. Haben Berechtigte Unterhaltsleistungen erhalten,
-die auf Vertrag oder Urteil beruhen, werden diese Leistungen höchstens im bisherigen Umfang längstens
-drei Monate weiter ausgerichtet.
+Betrag gemäss Absatz 1 nicht übersteigen. [Fassung vom 2. 4. 2008] Haben Berechtigte
+Unterhaltsleistungen erhalten, die auf Vertrag oder Urteil beruhen, werden diese Leistungen höchstens im
+bisherigen Umfang längstens drei Monate weiter ausgerichtet.
 4.1.2 Gehaltssystem
 Art. 68
+
 Gehaltsbestandteile
 1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
@@ -986,7 +1003,6 @@ Gesetz festgelegt.
 einschliesslich des 13. Monatsgehalts. Sie werden im Ausmass des gewährten generellen
 Gehaltsaufstiegs jeweils angepasst.
 Art. 70
-
 Einreihung der Funktionen
 Der Regierungsrat reiht durch Verordnung jede Funktion in eine Gehaltsklasse ein. Er aktualisiert die
 Einreihungen periodisch nach Massgabe allfällig veränderter Verhältnisse.
@@ -1030,6 +1046,7 @@ Genereller Gehaltsaufstieg
 
 Kaufkraft, anheben. Er berücksichtigt dabei die Verhältnisse auf dem Arbeitsmarkt, die
 Teuerungsentwicklung und die Finanzlage des Kantons.
+
 2 Auf den generellen Gehaltsaufstieg besteht kein Anspruch.
 
 Art. 75
@@ -1045,21 +1062,20 @@ Auslagenersatz
 1 Den Mitarbeiterinnen und Mitarbeitern werden Auslagen ersetzt, die bei der Aufgabenerfüllung
 
 entstanden sind.
-
 2 Der Regierungsrat regelt das Nähere und legt die Entschädigungsansätze fest.
 
 Art. 77
 Besondere Verhältnisse
 1 Der Regierungsrat regelt die zusätzliche Entschädigung oder Abgeltung für Arbeit unter besonderen
 
-Verhältnissen (Überzeit-, Pikett-, Nacht-, Wochenend-, Schichtarbeit u. a.).
+Verhältnissen (Pikett-, Nacht-, Wochenend-, Schichtarbeit u. a.). [Fassung vom 2. 4. 2008]
 2 Er bestimmt die Berufsgruppen, die keinen Anspruch auf Entschädigung oder Abgeltung haben.
 
 Art. 78
 Entschädigung bei Versetzung
 Der Regierungsrat regelt die Entschädigungen bei Härtefällen im Falle von Versetzungen.
 Art. 79
-Personal in Ausbildung, Personal bis zum 18. Lebensjahr und Aushilfen
+Abweichende Gehälter [Fassung vom 2. 4. 2008]
 1 Der Regierungsrat kann von den Gehaltsklassen abweichende Gehälter festlegen für
 
 a
@@ -1072,11 +1088,11 @@ Praktikantinnen und Praktikanten,
 
 c
 
-Personal bis zum 18. Lebensjahr und
+Personal bis zum 18. Lebensjahr.
 
 d
 
-Aushilfen.
+... [Aufgehoben am 2. 4. 2008]
 
 2 Er ist an das minimale Grundgehalt gemäss Anhang zu diesem Gesetz nicht gebunden.
 
@@ -1090,13 +1106,14 @@ Regierungsrat oder durch die von ihm ermächtigte Organisationseinheit festgeleg
 4.1.4 Sonderregelungen
 Art. 81
 Gerichtsbehörden
-1 Die Mitglieder des Obergerichts, die Mitglieder des Verwaltungsgerichts, die Präsidentin oder der
+1 Die Mitglieder des Obergerichts, die Mitglieder des Verwaltungsgerichts, die vollamtlichen Richterinnen
 
-Präsident der Steuerrekurskommission, die Generalprokuratorin oder der Generalprokurator sind in der
-höchsten Gehaltsklasse eingereiht.
+und Richter [Fassung vom 22. 11 .2007] der Steuerrekurskommission, die Generalprokuratorin oder der
+Generalprokurator sind in der höchsten Gehaltsklasse eingereiht.
 2 Die Präsidentin oder der Präsident des Obergerichts bzw. des Verwaltungsgerichts erhalten eine
 
 jährliche Zulage von 4000 Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
+
 Art. 82
 Staatsschreiberin oder Staatsschreiber
 1 Die Staatsschreiberin oder der Staatsschreiber ist in der höchsten Gehaltsklasse eingereiht.
@@ -1106,75 +1123,57 @@ Regierungsrat kann den Betrag der Teuerung anpassen.
 3 Im Übrigen findet die Spesenregelung für Mitglieder des Regierungsrates sinngemäss Anwendung.
 
 4.2 Zulagen
-4.2.1 Kinderzulagen
-Art. 83
-Anspruchsberechtigung
-1 Ein Anspruch auf Kinderzulage besteht für jedes Kind bis zu dessen zurückgelegtem 18. Altersjahr. Der
-
-Anspruch besteht zudem für in Ausbildung stehende nicht voll erwerbstätige Kinder bis zum 25. Altersjahr.
-
-2 Für dauernd ganz- oder teilweise erwerbsunfähige Kinder wird die Kinderzulage auf Gesuch hin ohne
-
-Begrenzung des Alters weitergewährt, sofern sie zusätzlich zur Rente der Invalidenversicherung von
-keiner anderen Seite eine Rente oder eine dauernde Zuwendung erhalten und die Erwerbsunfähigkeit vor
-dem 20. Altersjahr entstanden ist.
-3 Stief- und Pflegekinder sind den leiblichen Kindern gleichgestellt.
-
-Art. 84
-Höhe und Ausrichtung
-1 Die Kinderzulage beträgt jährlich 1800 Franken für Kinder bis zu zwölf Jahren und 2160 Franken für
-
-Kinder über zwölf Jahren.
-2 Beträgt der Beschäftigungsgrad mindestens 50 Prozent, besteht ein Anspruch auf eine ganze
-
-Kinderzulage. Bei tieferem Beschäftigungsgrad bemisst sich die Zulage nach dem doppelten
-Beschäftigungsgrad. Teilzeitlich beim Arbeitgeber beschäftigte Eltern gemeinsamer Kinder erhalten die
-volle Kinderzulage, wenn ihr Beschäftigungsgrad zusammengerechnet mehr als 50 Prozent ergibt.
-3 Bei allein Erziehenden sowie bei Mitarbeiterinnen und Mitarbeitern, deren nicht erwerbstätige Ehegatten
-
-oder eingetragene Partner eine Rente gestützt auf das Bundesgesetz vom 19. Juni 1959 über die
-Invalidenversicherung (IVG [SR 831.20]) beziehen, besteht ab einem Beschäftigungsgrad von 25 Prozent
-Anspruch auf eine ganze Kinderzulage. [Fassung vom 8. 9. 2005]
-4 Die Kinderzulagen werden auf Grund der Bestimmungen des Gesetzes vom 5. März 1961 über die
-
-Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG [BSG 832.71]) der Teuerung angepasst.
-5 Ausländische Mitarbeiterinnen und Mitarbeiter haben nur dann Anspruch auf Kinderzulagen, wenn sie
-
-mit ihren Kindern in der Schweiz wohnen. Der Regierungsrat ist befugt, für Angehörige bestimmter Staaten
-auf diese Voraussetzung zu verzichten und besondere Vorschriften über den Anspruch auf Kinderzulagen
-zu erlassen.
+4.2.1 Familienzulagen [Fassung vom 2. 4. 2008]
+Art. 83 [Fassung vom 2. 4. 2008]
+Kinder- und Ausbildungszulagen
+Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Familienzulagen (Kinder- und
+Ausbildungszulagen) nach dem Bundesgesetz vom 24. März 2006 über die Familienzulagen
+(Familienzulagengesetz, FamZG [SR 836.2]) und dem Gesetz vom 11. Juni 2008 über die Familienzulagen
+(KFamZG [BSG 832.71]).
+Art. 84 [Fassung vom 2. 4. 2008]
+Familienausgleichskasse
+Der Kanton als Arbeitgeber schliesst sich einer bestehenden Familienausgleichskasse an oder beteiligt
+sich an einer Neugründung.
 Art. 85
-Anspruchskonkurrenz
-1 Pro Kind darf nur eine Kinderzulage bezogen werden.
-2 Besteht das Arbeitsverhältnis mit dem Kanton sowohl mit der Mutter als auch mit dem Vater, so wird die
-
-Kinderzulage ausbezahlt
-a
-
-dem von beiden Eltern übereinstimmend bestimmten Elternteil, wenn sie das Sorgerecht
-gemeinsam ausüben,
-
-b
-
-dem Elternteil, unter dessen Obhut das Kind gestellt wird, oder
-
-c
-
-dem Elternteil, der überwiegend für den Unterhalt des Kindes aufkommt.
-
+... [Aufgehoben am 2. 4. 2008]
 4.2.2 Betreuungszulagen
-Art. 86
-1 Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf Kinderzulagen nach Artikel 83 haben, erhalten
+Art. 86 [ [Fassung vom 2. 4. 2008]]
+1 Mitarbeiterinnen und Mitarbeiter, die einen Anspruch auf Familienzulagen nach Artikel 83 haben,
 
-zusätzlich eine Betreuungszulage, die 200 Prozent einer Kinderzulage für Kinder bis zu zwölf Jahren
-entspricht.
-2 Erhalten beide Elternteile gleichzeitig Betreuungszulagen nach diesem Gesetz oder vergleichbare von
+erhalten zusätzlich eine Betreuungszulage. Diese wird vom Regierungsrat festgesetzt und beträgt jährlich
+je nach Anzahl der zulagenberechtigten Kinder höchstens:
+a
+b
+c
+d
+e
+f
 
-andern Arbeitgebern ausgerichtete Zulagen, darf der Gesamtbetrag der bezogenen Betreuungszulagen
-die Obergrenze gemäss Absatz 1 nicht überschreiten.
-3 Für Teilzeitbeschäftigte wird die Betreuungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
-4 Die Artikel 83 und 85 sind sinngemäss anwendbar.
+bei einem Kind
+bei zwei Kindern
+bei drei Kindern
+bei vier Kindern
+bei fünf Kindern
+bei sechs Kindern
 
+3600 Franken
+3000 Franken
+2400 Franken
+1800 Franken
+1200 Franken
+600 Franken
+
+2 Eltern von mehr als sechs zulagenberechtigten Kindern erhalten keine Betreuungszulage.
+3 Der Anspruch auf Betreuungszulage besteht auch für Mitarbeiterinnen und Mitarbeiter, deren Anspruch
+
+auf Familienzulagen wegen einer Anspruchskonkurrenz nicht zum Zug kommt. Erhalten beide Elternteile
+gleichzeitig Betreuungszulagen nach diesem Gesetz oder vergleichbare von andern Arbeitgebern
+ausgerichtete Zulagen, darf der Gesamtbetrag der bezogenen Betreuungszulagen die Obergrenze
+gemäss Absatz 1 nicht überschreiten.
+4 Für Teilzeitbeschäftigte wird die Betreuungszulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
+4 Der Regierungsrat passt die Betreuungszulagen periodisch nach dem für die Grundgehälter
+
+massgebenden Ansatz (Art. 74) der Teuerung an.
 4.2.3 Funktionsbezogene Zulagen
 Art. 87
 1 Den Mitarbeiterinnen und Mitarbeitern kann für die vorübergehende Übernahme von zusätzlichen
@@ -1246,7 +1245,18 @@ nachgewiesen ist.
 
 die Form und die Modalitäten der Rückzahlungsverpflichtung.
 
-4.5 Weitere Leistungen
+4.5 Vergünstigungen und weitere Leistungen [Fassung vom 2. 4. 2008]
+Art. 93a [Eingefügt am 2. 4. 2008]
+Vergünstigungen
+1 Der Regierungsrat kann den Mitarbeiterinnen und Mitarbeitern Vergünstigungen zukommen lassen,
+
+namentlich durch Finanzierung von Personalanlässen, Verbilligung von Abonnementen des öffentlichen
+Verkehrs und Bereitstellung von Krippenplätzen.
+2 Die finanziellen Leistungen gemäss Absatz 1 dürfen insgesamt fünf Promille der jährlichen
+
+Gehaltssumme nicht übersteigen.
+3 Der Regierungsrat regelt die Einzelheiten.
+
 Art. 94
 Ferien
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf mindestens vier Wochen Ferien.
@@ -1273,13 +1283,16 @@ Ansprüche aus Arbeitsverhältnissen einschliesslich Abgangsentschädigungen nac
 Ersatzansprüchen nach Artikel 51 und 54 verjähren mit Ablauf von fünf Jahren seit ihrer Fälligkeit.
 5. Versicherungsschutz
 Art. 98
-Unfallversicherung
+Versicherungen [Fassung vom 2. 4. 2008]
 1 Die Mitarbeiterinnen und Mitarbeiter sind nach den Vorschriften des Bundesgesetzes vom 20. März
 
 1981 über die Unfallversicherung (UVG [SR 832.20]) versichert.
 2 Der Regierungsrat kann UVG-Zusatzversicherungen abschliessen und bestimmen, in welchem Umfang
 
 sich der Kanton als Arbeitgeber an deren Prämien beteiligt.
+3 Er kann zudem Krankentaggeldversicherungen abschliessen. Der Kanton als Arbeitgeber beteiligt sich
+
+zur Hälfte an der Prämie. [Eingefügt am 2. 4. 2008]
 Art. 99
 Berufliche Vorsorge
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf angemessene Versicherung gegen die Risiken
@@ -1289,6 +1302,7 @@ Alter, Tod und Invalidität.
 
 werden.
 6. Haftung
+
 Art. 100
 Staatshaftung
 1 Der Kanton haftet für den Schaden, den die Mitarbeiterinnen und Mitarbeiter und die nebenamtlich
@@ -1301,7 +1315,6 @@ tragen.
 3 Für Verletzungen der körperlichen Integrität und schwere Persönlichkeitsverletzungen haben die
 
 Geschädigten Anspruch auf eine angemessene Genugtuung.
-
 Art. 101
 Haftung von Organisationen oder Personen ausserhalb der Kantonsverwaltung
 1 Öffentliche Organisationen des kantonalen Rechts und private Organisationen oder Personen, die
@@ -1340,16 +1353,41 @@ anteilsmässig nach dem Grad ihres Verschuldens, wenn sie den Schaden gemeinsam 
 Personen ganz oder teilweise verzichten, wenn es nach den Umständen gerechtfertigt erscheint. Dabei
 sind insbesondere die Entstehung der Schädigung, das bisherige Verhalten und eine allfällige finanzielle
 Notlage der Betroffenen zu berücksichtigen.
-Art. 104
+Art. 104 [Fassung vom 10. 4. 2008]
 Verfahren
-1 Ansprüche auf Grund dieses Gesetzes gegenüber dem Kanton bzw. den Personen oder Organisationen
+1. bei Ansprüchen gegen den Kanton
+1 Über streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung erlässt die Direktion,
 
-ausserhalb der Kantonsverwaltung sind durch Klage nach den Vorschriften des VRPG geltend zu machen.
-2 Auf eine Klage gegen den Kanton darf erst eingetreten werden, wenn sich die Klagenden vorgängig
+in deren Aufgabenbereich sich der anspruchsbegründende Sachverhalt ereignet hat, eine Verfügung.
+2 Die Begehren auf Schadenersatz oder Genugtuung sind der zuständigen Direktion schriftlich, begründet
 
-erfolglos an den Regierungsrat gewendet haben oder wenn dieser das Begehren nicht innert 90 Tagen
-seit Einreichung beantwortet hat.
-3 Das Forderungsbegehren an den Regierungsrat unterbricht die Verjährung.
+und im Doppel einzureichen.
+3 Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des VRPG.
+
+Art. 104a [Eingefügt am 10. 4. 2008]
+2. bei Ansprüchen gegen Organisationen oder Personen ausserhalb der Kantonsverwaltung
+
+1 Hat sich der anspruchsbegründende Sachverhalt im Rahmen der Aufgabenerfüllung einer Organisation
+
+oder Person gemäss Artikel 101 ereignet, so sind Begehren auf Schadenersatz oder Genugtuung an die
+jeweilige Organisation oder Person zu richten. Diese erlässt eine Verfügung.
+2 Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den Vorschriften des VRPG
+
+geführt werden.
+Art. 104b [Eingefügt am 10. 4. 2008]
+3. bei Ansprüchen gegen den Kanton aus der Amtstätigkeit von hauptamtlichen Behördenmitgliedern
+1 Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung aus der Amtstätigkeit von
+
+Mitgliedern des Regierungsrates und von Behördenmitgliedern gemäss Artikel 38 Absatz 1 sind durch
+Klage beim Verwaltungsgericht geltend zu machen. Vorbehalten bleibt Absatz 2.
+2 Entsprechende Ansprüche aus der Amtstätigkeit von Mitgliedern des Verwaltungsgerichts sind durch
+
+Klage beim Obergericht geltend zu machen.
+3 Auf eine Klage darf erst eingetreten werden, wenn sich die Klägerin oder der Kläger vorgängig erfolglos
+
+an den Regierungsrat gewandt hat oder wenn dieser das Begehren nicht innert 90 Tagen seit Einreichung
+beantwortet hat.
+4 Das Forderungsbegehren an den Regierungsrat unterbricht die Verjährung.
 
 Art. 105
 Ergänzende und konkurrierende Vorschriften
@@ -1363,7 +1401,6 @@ durch Vorgesetzte oder Arbeitskolleginnen und -kollegen an die Aufsichtsbehörde
 2 Bevor die Betroffenen eine Anzeige einreichen, ersuchen sie in der Regel um eine persönliche
 
 Aussprache mit ihren Vorgesetzten. Die Anzeige ist schriftlich einzureichen und zu begründen.
-
 3 Die Erledigung der Anzeige ist zu begründen. Das Verfahren ist kostenlos. Es werden keine
 
 Parteikosten gesprochen.
@@ -1383,9 +1420,9 @@ entscheiden ist,
 
 b
 
-die Ernennungsbehörde, die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion oder
-die am Vertragsverhältnis für den Kanton beteiligte Organisationseinheit in den übrigen Fällen
-sowie bei Streitigkeiten über den Gehaltsaufstieg nach Artikel 72.
+die Anstellungsbehörde [Fassung vom 2. 4. 2008] , die zuständige Stelle der Justiz-, Gemeindeund Kirchendirektion oder die am Vertragsverhältnis für den Kanton beteiligte
+Organisationseinheit in den übrigen Fällen sowie bei Streitigkeiten über den Gehaltsaufstieg nach
+Artikel 72.
 
 3 Das Verfahren ist kostenlos.
 
@@ -1395,10 +1432,9 @@ Verfahren
 2 Beschwerden gegen die Kündigung von Arbeitsverhältnissen und gegen die vorläufige Einstellung
 
 haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
-3 Mit Verwaltungsgerichtsbeschwerde können unrichtige oder unvollständige Feststellungen des
 
-Sachverhalts und andere Rechtsverletzungen einschliesslich Rechtsfehler bei der Ausübung des
-Ermessens gerügt werden.
+3 ... [Aufgehoben am 10. 4. 2008]
+
 8. Vollzug
 Art. 109
 Verordnung des Regierungsrates
@@ -1436,7 +1472,6 @@ Solidaritätsbeitrag beträgt höchstens zwei Promille eines Bruttojahresgrundge
 Gehaltsskala. Der GAV regelt den Bezug und die Verwendung des Solidaritätsbeitrags.
 9. Übergangs- und Schlussbestimmungen
 Art. 111
-
 Bestehende Arbeitsverhältnisse
 1 Laufende Amtsperioden werden mit dem Inkrafttreten dieses Gesetzes nicht unterbrochen.
 2 Unbefristete Arbeitsverhältnisse, die bei Inkrafttreten dieses Gesetzes bestehen, werden nach neuem
@@ -1462,6 +1497,7 @@ Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich tätige
 bisherigen Vorschriften entschädigt
 Art. 114
 Hängige Verfahren
+
 Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die
 Rechtsmittel richten sich nach neuem Recht.
 Art. 115
@@ -1498,7 +1534,6 @@ legt den Wert der Gehaltsstufen durch Verordnung fest.
 
 kann eine für die Ausübung der Funktion dienliche Fort- und Weiterbildung für den Gehaltsaufstieg
 berücksichtigt werden.
-
 3 Ausnahmsweise kann einzelnen Mitarbeiterinnen und Mitarbeitern oder einer Berufsgruppe ein
 
 ausserordentlicher Gehaltsaufstieg gewährt werden, wenn es die besonderen Verhältnisse erfordern.
@@ -1523,6 +1558,7 @@ Folgende Erlasse werden geändert:
 und Mann (EG GIG) [BSG 152.072]:
 3. Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) [BSG 153.41]:
 4. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]:
+
 5. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
 (GOG) [BSG 161.1]:
 6. Gemeindegesetz vom 16. März 1998 (GG) [BSG 170.11]:
@@ -1530,7 +1566,7 @@ und Mann (EG GIG) [BSG 152.072]:
 8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung der Schiffe
 (Schifffahrtsgesetz): [BSG 767.1]
 9. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG)
-[BSG 832.71]:
+[Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen; BSG 832.71] :
 10. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]:
 11. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
@@ -1548,7 +1584,6 @@ Verwaltung (Stellenvermittlungsverordnung, StvV) (BSG 153.011.2)
 Kantonsverwaltung (Gehaltsdekret) (153.311)
 5. Gehaltsverordnung vom 26. Juni 1996 (GehV) (BSG 153.311.1)
 Art. 119
-
 Veröffentlichung
 Die Bekanntgabe gemäss Artikel 54 des Gesetzes vom 5. Mai 1980 über die politischen Rechte (GPR
 [BSG 141.1]) erfolgt nach der Erwahrung des Ergebnisses der Volksabstimmung zum «Volksvorschlag für
@@ -1695,5 +1730,27 @@ BAG 05–45, in Kraft am 1. 7. 2005
 Änderungen
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+22.11.2007 G
+über die Steuerrekurskommission, BAG 08–49 (II.), in Kraft am 1. 1. 2009
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+2.4.2008 G
+BAG 08–108, in Kraft am 1. 1. 2009
+III.
+Übergangsbestimmung
+
+1. Vor dem 31. Dezember 2008 mit Verfügung begründete Arbeitsverhältnisse werden ohne
+weiteres nach neuem Recht weitergeführt. Sie werden jedoch durch einen öffentlich-rechtlichen
+Vertrag ersetzt, wenn sie eine Änderung erfahren.
+2. Mitarbeitende, die mit der Neuregelung dieses Gesetzes für Familien- und Betreuungszulage ab
+1. Januar 2009 gegenüber der bisherigen Regelung für Kinder- und Betreuungszulage
+schlechtergestellt werden, haben für ihre vor dem 1. Januar 2009 geborenen Kinder Anspruch
+auf die Leistungen gemäss der bisherigen Regelung.
+3. Sie können die gesamthafte Differenz bei der zuständigen Stelle der Finanzdirektion nachfordern,
+sobald die Leistungspflicht des Kantons erlischt.
+4. Die Übergangsbestimmung betreffend Ziffern 2 und 3 gilt für zehn Jahre.
+Bereinigung von Gesetzen und Dekreten
+Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, die bloss die
+Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
