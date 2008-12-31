@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Zollgesetz vom 18. März 2005 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070701-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Zollgesetz
 (ZG)
-vom 18. März 2005 (Stand am 1. Juli 2007)
+vom 18. März 2005 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 101, 121 Absatz 1 und 133 der
@@ -132,7 +132,7 @@ Person:
 
 b.
 
-Waren: die im Anhang zum Zolltarifgesetz vom 9. Oktober 1986 3 (Zolltarifgesetz) erfassten Waren;
+Waren: die im Anhang zum Zolltarifgesetz vom 9. Oktober 19863 (Zolltarifgesetz) erfassten Waren;
 
 SR 632.10
 
@@ -213,6 +213,10 @@ c.
 
 Übersiedlungs-, Ausstattungs- und Erbschaftsgut;
 
+d.
+
+Waren für gemeinnützige Organisationen, Hilfswerke oder bedürftige Personen;
+
 SR 632.10
 SR 632.10
 
@@ -221,10 +225,6 @@ SR 632.10
 631.0
 
 Zollordnung im Allgemeinen
-
-d.
-
-Waren für gemeinnützige Organisationen, Hilfswerke oder bedürftige Personen;
 
 e.
 
@@ -294,7 +294,8 @@ Art. 11
 Ausländische Rückwaren
 
 ausländische Waren, die wegen Annahmeverweigerung oder Rückgängigmachung des Vertrags, auf Grund dessen sie ins Zollgebiet eingeführt worden sind,
-oder wegen Unverkäuflichkeit innerhalb von drei Jahren unverändert an die Ver-
+oder wegen Unverkäuflichkeit innerhalb von drei Jahren unverändert an die Versenderin oder den Versender im Zollausland zurückgesandt werden, werden die
+erhobenen Einfuhrzollabgaben zurückerstattet und keine Ausfuhrzollabgaben erhoben.
 
 4
 
@@ -302,8 +303,6 @@ oder wegen Unverkäuflichkeit innerhalb von drei Jahren unverändert an die Ver-
 
 Zollgesetz
 
-senderin oder den Versender im Zollausland zurückgesandt werden, werden die
-erhobenen Einfuhrzollabgaben zurückerstattet und keine Ausfuhrzollabgaben erhoben.
 2 Für verändert wieder ausgeführte Waren werden Rückerstattung und Zollbefreiung
 
 gewährt, wenn sie wegen eines bei ihrer Verarbeitung im Zollgebiet entdeckten
@@ -354,6 +353,9 @@ Menge, Beschaffenheit und Qualität ersetzt worden sind.
 
 sehen, wenn die Zollbemessung nach dem Mehrgewicht den Veredelungsmehrwert
 nicht zu erfassen vermag.
+4 Er regelt, in welchem Ausmass Rückerstattung, Zollermässigung oder Zollbefreiung
+
+für Waren gewährt wird, die nicht wieder eingeführt, sondern auf Antrag im Zollausland vernichtet werden.
 
 5
 
@@ -361,9 +363,6 @@ nicht zu erfassen vermag.
 
 Zollordnung im Allgemeinen
 
-4 Er regelt, in welchem Ausmass Rückerstattung, Zollermässigung oder Zollbefreiung
-
-für Waren gewährt wird, die nicht wieder eingeführt, sondern auf Antrag im Zollausland vernichtet werden.
 Art. 14
 
 Zollerleichterungen für Waren je nach Verwendungszweck
@@ -380,9 +379,10 @@ b.
 das Departement die im Zolltarifgesetz festgesetzten Zollansätze herabgesetzt
 hat.
 
-2 Das Departement darf die Zollansätze für bestimmte Verwendungen nur herabset-
+2 Das Departement darf die Zollansätze für bestimmte Verwendungen nur herab-
 
-zen, wenn eine wirtschaftliche Notwendigkeit nachgewiesen wird und keine überwiegenden öffentlichen Interessen entgegenstehen.
+setzen, wenn eine wirtschaftliche Notwendigkeit nachgewiesen wird und keine
+überwiegenden öffentlichen Interessen entgegenstehen.
 3 Die Oberzolldirektion kann die vom Departement festgesetzten Zollansätze anpas-
 
 sen, wenn veränderte Zollansätze für landwirtschaftliche Erzeugnisse mit Schwellenpreis oder Importrichtwert dies erfordern.
@@ -417,6 +417,14 @@ Waren umfassen.
 2 Waren des Reiseverkehrs sind Waren, die jemand auf einer Reise über die Zoll-
 
 grenze mitführt, ohne dass sie für den Handel bestimmt sind.
+Art. 17
+
+Zollfreiläden; Lagerung von Vorräten für Bordbuffetdienste
+und Zollfreiläden
+
+1 Das Departement kann den Halterinnen und Haltern von Flugplätzen mit ständig
+
+besetzter Zollstelle das Betreiben von Zollfreiläden bewilligen.
 
 6
 
@@ -428,14 +436,6 @@ SR 632.10
 
 Zollgesetz
 
-Art. 17
-
-Zollfreiläden; Lagerung von Vorräten für Bordbuffetdienste
-und Zollfreiläden
-
-1 Das Departement kann den Halterinnen und Haltern von Flugplätzen mit ständig
-
-besetzter Zollstelle das Betreiben von Zollfreiläden bewilligen.
 2 Die Zollverwaltung kann den Luftverkehrs- und anderen Unternehmen bewilligen,
 
 auf den Zollflugplätzen oder in deren Nähe unverzollte Vorräte für ihre Bordbuffetdienste und für Zollfreiläden anzulegen sowie aus solchen Vorräten Speisen und
@@ -492,17 +492,18 @@ Zolltarif- und Ursprungsauskünfte
 1 Die Zollverwaltung erteilt auf schriftliche Anfrage schriftliche Auskunft über die
 
 zolltarifarische Einreihung und den präferenziellen Ursprung von Waren.
+2 Sie beschränkt die Gültigkeit ihrer Auskunft über die zolltarifarische Einreihung auf
+
+sechs Jahre und über den Ursprung auf drei Jahre. Die berechtigte Person muss in der
+Zollanmeldung nachweisen, dass die angemeldete Ware der in der Auskunft
+beschriebenen in jeder Hinsicht entspricht.
+
 7
 
 631.0
 
 Zollordnung im Allgemeinen
 
-2 Sie beschränkt die Gültigkeit ihrer Auskunft über die zolltarifarische Einreihung auf
-
-sechs Jahre und über den Ursprung auf drei Jahre. Die berechtigte Person muss in der
-Zollanmeldung nachweisen, dass die angemeldete Ware der in der Auskunft
-beschriebenen in jeder Hinsicht entspricht.
 3 Die Auskunft ist nicht verbindlich, wenn sie auf unrichtigen oder unvollständigen
 
 Angaben der anfragenden Person beruht.
@@ -533,8 +534,7 @@ Zollstrassen, Schiffszolllandestellen und Zollflugplätze
 
 1 Der Warenverkehr über die Zollgrenze zu Land, zu Wasser und in der Luft muss
 
-über bestimmte Strassen (Zollstrassen), Häfen und Landestellen (Schiffszolllandestellen) und Flugplätze (Zollflugplätze) erfolgen, die von der Zollverwaltung
-bezeichnet werden.
+über bestimmte Strassen (Zollstrassen), Häfen und Landestellen (Schiffszolllandestellen) und Flugplätze (Zollflugplätze) erfolgen, die von der Zollverwaltung bezeichnet werden.
 2 Soweit sie über die Zollgrenze führen, gelten überdies als Zollstrassen:
 
 a.
@@ -550,13 +550,6 @@ andere Verkehrs- und Kommunikationsverbindungen, die von der Zollverwaltung als 
 3 Die Zollverwaltung kann mit Rücksicht auf besondere Verhältnisse den Waren-
 
 verkehr auch anderswo bewilligen. Sie legt die Bedingungen und Auflagen fest.
-
-8
-
-631.0
-
-Zollgesetz
-
 Art. 23
 
 Zollüberwachung und Zollprüfung
@@ -567,8 +560,13 @@ bringens an bis zur Wiederausfuhr oder zur Überführung in den zollrechtlich fr
 Verkehr der Zollüberwachung und der Zollprüfung.
 2 Die Zollüberwachung umfasst allgemeine Massnahmen der Zollverwaltung, um die
 
-Einhaltung des Zollrechts und der nichtzollrechtlichen Erlasse des Bundes zu
-gewährleisten.
+Einhaltung des Zollrechts und der nichtzollrechtlichen Erlasse des Bundes zu gewährleisten.
+8
+
+631.0
+
+Zollgesetz
+
 3 Die Zollprüfung umfasst die besonderen Amtshandlungen, die dieses Gesetz zur
 
 Gewährleistung der Einhaltung des Zollrechts und der nichtzollrechtlichen Erlasse
@@ -625,12 +623,7 @@ d.
 
 Personen, die den Verwendungszweck einer Ware ändern.
 
-9
-
-631.0
 Art. 27
-
-Zollordnung im Allgemeinen
 
 Zollrechtliche Bestimmung
 
@@ -646,6 +639,12 @@ in ein Zollfreilager verbracht werden (Art. 62–67);
 c.
 
 aus dem Zollgebiet wieder ausgeführt werden;
+
+9
+
+631.0
+
+Zollordnung im Allgemeinen
 
 d.
 
@@ -702,9 +701,10 @@ den Ort, an dem die Veranlagung stattfindet (Amtsplatz).
 2 Sie berücksichtigt die nationalen und die regionalen Bedürfnisse und gibt ihre
 
 Anordnungen auf geeignete Weise bekannt.
-3 Die Zollstellen können die Veranlagung auch ausserhalb des Amtsplatzes vorneh-
+3 Die Zollstellen können die Veranlagung auch ausserhalb des Amtsplatzes vor-
 
-men, namentlich am Domizil der Versenderin oder des Versenders oder der Empfängerin oder des Empfängers.
+nehmen, namentlich am Domizil der Versenderin oder des Versenders oder der
+Empfängerin oder des Empfängers.
 Art. 30
 
 Kontrollen im Zollgebiet
@@ -719,12 +719,6 @@ durchgeführt worden ist.
 3 Das Kontrollrecht endet ein Jahr nach der Wareneinfuhr. Vorbehalten bleibt die
 Eröffnung einer Strafuntersuchung.
 
-10
-
-631.0
-
-Zollgesetz
-
 Art. 31
 
 Kontrollen am Domizil
@@ -734,11 +728,16 @@ Kontrollen am Domizil
 sonen durchführen, die anmeldepflichtig, Zollschuldnerinnen oder Zollschuldner in
 einem Veranlagungsverfahren sind oder waren oder die nach diesem Gesetz zur
 Buchführung verpflichtet sind.
+10
+
+631.0
+
+Zollgesetz
+
 2 Sie kann die physische Kontrolle der Art, der Menge und der Beschaffenheit von
 
-Waren vornehmen, alle erforderlichen Auskünfte verlangen sowie Daten und
-Dokumente, Systeme und Informationen überprüfen, die für den Vollzug dieses
-Gesetzes von Bedeutung sein können.
+Waren vornehmen, alle erforderlichen Auskünfte verlangen sowie Daten und Dokumente, Systeme und Informationen überprüfen, die für den Vollzug dieses Gesetzes
+von Bedeutung sein können.
 3 Das Kontrollrecht endet fünf Jahre nach der Wareneinfuhr. Vorbehalten bleibt die
 
 Eröffnung einer Strafuntersuchung.
@@ -788,12 +787,6 @@ b.
 
 keine Beschau angeordnet hat.
 
-11
-
-631.0
-
-Zollordnung im Allgemeinen
-
 2 Der Bundesrat kann für Waren, die den Gewahrsam der Zollverwaltung bereits
 
 verlassen haben, eine kurze Frist zur Berichtigung der angenommenen Zollanmeldung vorsehen.
@@ -802,6 +795,12 @@ verlassen haben, eine kurze Frist zur Berichtigung der angenommenen Zollanmeldun
 Zollverwaltung verlassen haben, kann die anmeldepflichtige Person der Zollstelle ein
 Gesuch um Änderung der Veranlagung einreichen; gleichzeitig muss sie eine
 berichtigte Zollanmeldung einreichen.
+11
+
+631.0
+
+Zollordnung im Allgemeinen
+
 4 Die Zollstelle gibt dem Gesuch statt, wenn die anmeldepflichtige Person nachweist,
 
 dass:
@@ -856,18 +855,19 @@ mit aller Sorgfalt vorzunehmen. Unter dieser Voraussetzung werden Wertverminderu
 3 Das Ergebnis der Beschau wird schriftlich festgehalten. Es bildet die Grundlage für
 die Veranlagung und für allfällige weitere Verfahren.
 
-12
-
-631.0
-
-Zollgesetz
-
 Art. 38
 
 Veranlagungsverfügung
 
 Die Zollstelle setzt die Zollabgaben fest, stellt die Veranlagungsverfügung aus und
 eröffnet diese der anmeldepflichtigen Person.
+
+12
+
+631.0
+
+Zollgesetz
+
 Art. 39
 
 Provisorische Veranlagung
@@ -931,15 +931,16 @@ periodische Sammelanmeldungen vorsehen;
 d.
 
 am Zollveranlagungsverfahren beteiligten Personen Aufgaben der Zollverwaltung übertragen.
+
+2 Die Zollverwaltung kann zur weiteren Vereinfachung des Zollveranlagungsver-
+
+fahrens oder zur Durchführung von Pilotversuchen Vereinbarungen mit am Zollveranlagungsverfahren beteiligten Personen schliessen, soweit dadurch die Wettbewerbsverhältnisse nicht wesentlich beeinträchtigt werden.
 13
 
 631.0
 
 Zollordnung im Allgemeinen
 
-2 Die Zollverwaltung kann zur weiteren Vereinfachung des Zollveranlagungsver-
-
-fahrens oder zur Durchführung von Pilotversuchen Vereinbarungen mit am Zollveranlagungsverfahren beteiligten Personen schliessen, soweit dadurch die Wettbewerbsverhältnisse nicht wesentlich beeinträchtigt werden.
 3 Vereinfachungen
 
 des Zollveranlagungsverfahrens sind nur zulässig, soweit die
@@ -998,18 +999,19 @@ Elektrische Energie
 
 Der Bundesrat regelt das Zollveranlagungsverfahren für elektrische Energie.
 
-14
-
-Zollgesetz
-
-631.0
-
 4. Kapitel: Die Zollverfahren
 1. Abschnitt: Wählbare Zollverfahren
 Art. 47
 1 Waren, die in ein Zollverfahren übergeführt werden sollen, sind zum betreffenden
 
 Verfahren anzumelden.
+
+14
+
+Zollgesetz
+
+631.0
+
 2 Wählbar sind folgende Zollverfahren:
 
 a.
@@ -1076,12 +1078,6 @@ Waren, die unverändert durch das Zollgebiet befördert werden
 (Durchfuhr) oder die im Zollgebiet zwischen zwei Orten befördert werden, sind zum
 Transitverfahren anzumelden.
 
-15
-
-631.0
-
-Zollordnung im Allgemeinen
-
 2 Im Transitverfahren:
 
 a.
@@ -1099,6 +1095,12 @@ wird die Frist für das Transitverfahren festgesetzt;
 d.
 
 werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
+
+15
+
+631.0
+
+Zollordnung im Allgemeinen
 
 3 Wird das Transitverfahren nicht ordnungsgemäss abgeschlossen, so werden Waren,
 
@@ -1129,8 +1131,6 @@ Verfahren
 werden sollen, sind zum Zolllagerverfahren anzumelden.
 2 Im Zolllagerverfahren:
 
-16
-
 a.
 
 wird bei offenen Zolllagern auf die Veranlagung der Einfuhrzollabgaben, auf
@@ -1159,15 +1159,18 @@ f.
 
 werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
 
-631.0
-
-Zollgesetz
-
 3 Wird das Zolllagerverfahren nicht ordnungsgemäss abgeschlossen, so werden die
 
 Einfuhrzollabgaben fällig; dies gilt nicht, wenn die Waren innerhalb der gegebenenfalls gesetzten Frist in ein anderes Zollverfahren übergeführt worden sind und ihre
 Identität nachgewiesen wird. Bei Lagern für Massengüter ist das entsprechende
 Gesuch innerhalb von 60 Tagen nach Ablauf der Lagerdauer zu stellen.
+
+16
+
+631.0
+
+Zollgesetz
+
 Art. 52
 
 Lagerhalterin und Lagerhalter; Einlagererin und Einlagerer
@@ -1223,13 +1226,7 @@ die mit der Bewilligung verbundenen Auflagen eingehalten werden.
 6 Die Zollverwaltung kann verlangen, dass die Lagerhalterin oder der Lagerhalter für
 
 die Einhaltung der Pflichten nach Absatz 5 eine Sicherheit leistet.
-
-17
-
-631.0
 Art. 54
-
-Zollordnung im Allgemeinen
 
 Bewilligung für offene Zolllager
 
@@ -1245,6 +1242,12 @@ b.
 
 die Zollüberwachung und die Zollprüfung für die Zollverwaltung nicht mit
 einem unverhältnismässigen Verwaltungsaufwand verbunden sind.
+
+17
+
+631.0
+
+Zollordnung im Allgemeinen
 
 3 Die Bewilligung kann:
 
@@ -1293,18 +1296,14 @@ wäre, übergeführt oder zum Transitverfahren angemeldet und ausgeführt werden
 Zollverfahren übergeführt werden. Bei der Überführung in den zollrechtlich freien
 Verkehr sind die Einfuhrzollabgaben zu entrichten.
 
-18
-
-Zollgesetz
-
-631.0
-
 5. Abschnitt: Verfahren der vorübergehenden Verwendung
 Art. 58
 1 Waren, die zur vorübergehenden Verwendung ins Zollgebiet oder aus dem Zoll-
 
 gebiet verbracht werden sollen, sind zum Verfahren der vorübergehenden Verwendung anzumelden.
 2 Im Verfahren der vorübergehenden Verwendung:
+
+18
 
 a.
 
@@ -1315,6 +1314,8 @@ b.
 
 wird die Identität der Waren gesichert;
 
+Zollgesetz
+
 c.
 
 wird die Dauer der vorübergehenden Verwendung festgesetzt;
@@ -1322,6 +1323,8 @@ wird die Dauer der vorübergehenden Verwendung festgesetzt;
 d.
 
 werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
+
+631.0
 
 3 Wird
 
@@ -1364,11 +1367,6 @@ werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
 so werden die Einfuhrzollabgaben fällig; dies gilt nicht, wenn die veredelten Waren
 innerhalb der festgesetzten Frist nachweislich ausgeführt worden sind. Das entsprechende Gesuch ist innerhalb von 60 Tagen nach Ablauf der festgesetzten Frist zu
 stellen.
-19
-
-631.0
-
-Zollordnung im Allgemeinen
 
 7. Abschnitt: Verfahren der passiven Veredelung
 Art. 60
@@ -1380,6 +1378,11 @@ zum Verfahren der passiven Veredelung anzumelden.
 Waren zur passiven Veredelung ins Zollausland verbringt, braucht eine
 Bewilligung der Zollverwaltung. Die Bewilligung kann mit Auflagen verbunden und
 namentlich mengenmässig und zeitlich beschränkt werden.
+19
+
+631.0
+
+Zollordnung im Allgemeinen
 
 3 Im Verfahren der passiven Veredelung:
 
@@ -1409,9 +1412,8 @@ werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
 
 so werden Ausfuhrzollabgaben fällig und das Recht auf Wiedereinfuhr der Waren mit
 Zollermässigung oder Zollbefreiung erlischt; dies gilt nicht, wenn die veredelten
-Waren innerhalb der festgesetzten Frist nachweislich ins Zollgebiet eingeführt
-worden sind. Das entsprechende Gesuch ist innerhalb von 60 Tagen nach Ablauf der
-für dieses Zollverfahren festgesetzten Frist zu stellen.
+Waren innerhalb der festgesetzten Frist nachweislich ins Zollgebiet eingeführt worden sind. Das entsprechende Gesuch ist innerhalb von 60 Tagen nach Ablauf der für
+dieses Zollverfahren festgesetzten Frist zu stellen.
 
 8. Abschnitt: Ausfuhrverfahren
 Art. 61
@@ -1419,8 +1421,6 @@ Art. 61
 
 sollen, sind zum Ausfuhrverfahren anzumelden.
 2 Im Ausfuhrverfahren:
-
-20
 
 a.
 
@@ -1439,10 +1439,6 @@ d.
 
 werden die nichtzollrechtlichen Erlasse des Bundes angewendet.
 
-631.0
-
-Zollgesetz
-
 3 Das Ausfuhrverfahren gilt als abgeschlossen, wenn die Waren ordnungsgemäss ins
 
 Zollausland oder in ein Zollfreilager verbracht oder ins Transitverfahren übergeführt
@@ -1451,6 +1447,12 @@ worden sind.
 
 das Ausfuhrverfahren nicht ordnungsgemäss abgeschlossen, so kann es
 widerrufen werden.
+
+20
+
+631.0
+
+Zollgesetz
 
 5. Kapitel: Zollfreilager
 Art. 62
@@ -1475,9 +1477,9 @@ in denen Waren des zollrechtlich nicht freien Verkehrs gelagert werden dürfen.
 
 nach ihrer Auslagerung ausgeführt werden. Der Bundesrat kann die Lagerung von
 Waren vorsehen, die nicht ausgeführt werden.
-3 Die eingelagerten Waren unterliegen weder den Einfuhrzollabgaben noch han-
+3 Die eingelagerten Waren unterliegen weder den Einfuhrzollabgaben noch handels-
 
-delspolitischen Massnahmen.
+politischen Massnahmen.
 Art. 63
 
 Lagerhalterin und Lagerhalter; Einlagererin und Einlagerer
@@ -1515,12 +1517,6 @@ b.
 die Zollüberwachung und die Zollprüfung für die Zollverwaltung nicht mit
 einem unverhältnismässigen Verwaltungsaufwand verbunden sind; und
 
-21
-
-631.0
-
-Zollordnung im Allgemeinen
-
 c.
 
 Gewähr geboten ist, dass das Zollfreilager grundsätzlich allen Personen unter
@@ -1537,8 +1533,12 @@ b.
 
 vorschreiben, dass bestimmte Risikogüter in besonderen Räumlichkeiten
 gelagert werden.
+21
 
+631.0
 Art. 65
+
+Zollordnung im Allgemeinen
 
 Einlagerung, Lagerdauer und Bearbeitung der Waren
 
@@ -1589,12 +1589,6 @@ Waren werden ausgelagert, indem sie in ein Zollverfahren, das für solche Waren 
 der Einfuhr oder beim Verbringen ins Zollgebiet zulässig wäre, übergeführt oder zum
 Transitverfahren angemeldet und ausgeführt werden.
 
-22
-
-631.0
-
-Zollgesetz
-
 3. Titel: Erhebung der Zollabgaben
 1. Kapitel: Zollschuld
 Art. 68
@@ -1603,6 +1597,13 @@ Begriff
 
 Die Zollschuld ist die Verpflichtung, die von der Zollverwaltung zu veranlagenden
 Zollabgaben zu bezahlen.
+
+22
+
+631.0
+
+Zollgesetz
+
 Art. 69
 
 Entstehung der Zollschuld
@@ -1664,14 +1665,7 @@ Rückgriff unter ihnen richtet sich nach dem Obligationenrecht7.
 sofern die Zollschuld:
 
 7
-
-SR 220
-
-23
-
-631.0
-
-Zollordnung im Allgemeinen
+8
 
 a.
 
@@ -1686,6 +1680,15 @@ und die Person, welche die Zollanmeldung gewerbsmässig ausgestellt hat, an
 der Widerhandlung gegen die Verwaltungsgesetzgebung des Bundes kein
 Verschulden trifft; bei nicht schwerwiegenden Widerhandlungen kann der
 Betrag der solidarischen Haftung verringert werden.
+
+SR 220
+SR 313.0
+
+23
+
+631.0
+
+Zollordnung im Allgemeinen
 
 5 Die Zollschuld geht auf die Erben der Zollschuldnerin oder des Zollschuldners über,
 
@@ -1731,17 +1734,6 @@ Zinsen
 1 Wird die Zollschuld nicht fristgerecht bezahlt, so ist ab ihrer Fälligkeit ein Ver-
 
 zugszins geschuldet.
-
-8
-
-24
-
-SR 313.0
-
-631.0
-
-Zollgesetz
-
 2 Der Verzugszins ist nicht geschuldet:
 
 a.
@@ -1764,6 +1756,12 @@ Verjährung
 1 Die Zollschuld verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem sie fällig
 
 geworden ist.
+24
+
+631.0
+
+Zollgesetz
+
 2 Die Verjährung wird durch jede Einforderungshandlung und durch jede Berichti-
 
 gung durch die zuständige Behörde unterbrochen. Sie steht still, solange die Zollschuldnerin oder der Zollschuldner in der Schweiz nicht betrieben werden kann oder
@@ -1791,9 +1789,6 @@ Zollverwaltung, auch wenn die Zollforderung noch nicht fällig ist, eine Sichers
 3 Die Zahlung kann namentlich als gefährdet erscheinen, wenn die Zollschuldnerin
 
 oder der Zollschuldner:
-
-9
-
 a.
 
 mit der Zahlung in Verzug ist; oder
@@ -1803,14 +1798,6 @@ b.
 keinen Wohnsitz in der Schweiz hat oder Anstalten trifft, den Wohn- oder
 Geschäftssitz oder die Betriebsstätte in der Schweiz aufzugeben oder sich im
 schweizerischen Handelsregister löschen zu lassen.
-
-SR 313.0
-
-25
-
-631.0
-
-Zollordnung im Allgemeinen
 
 4 Der Bundesrat legt fest, in welchen Fällen keine oder nur teilweise Sicherstellung
 
@@ -1823,6 +1810,8 @@ Inhalt und Form
 
 1 Durch die Zollbürgschaft als Solidarbürgschaft können sichergestellt werden:
 
+9
+
 a.
 
 eine bestimmte Zollforderung (Einzelbürgschaft); oder
@@ -1831,6 +1820,14 @@ b.
 
 alle Zollforderungen gegenüber der Zollschuldnerin oder dem Zollschuldner
 (Generalbürgschaft).
+
+SR 313.0
+
+25
+
+631.0
+
+Zollordnung im Allgemeinen
 
 2 Die Bürgschaft ist auf amtlichem Formular zu errichten; darin ist namentlich der
 
@@ -1871,15 +1868,6 @@ Anwendbares Recht
 
 des Bürgen gegenüber dem Bund richtet sich nach diesem Gesetz.
 2 Im Übrigen gilt das Obligationenrecht10.
-10
-
-26
-
-SR 220
-
-631.0
-
-Zollgesetz
 
 3. Abschnitt: Sicherstellungsverfügung und Zollpfandrecht
 Art. 81
@@ -1896,6 +1884,16 @@ anzugeben.
 
 Beschwerde gegen eine Sicherstellungsverfügung hat keine aufschiebende
 Wirkung.
+
+10
+
+26
+
+SR 220
+
+631.0
+
+Zollgesetz
 
 3 Die Sicherstellungsverfügung ist einem gerichtlichen Urteil im Sinne von Artikel 80
 
@@ -1937,17 +1935,7 @@ gerichtet wird.
 
 lich ins Zollgebiet verbracht worden sind, so sind sie als Zollpfand zu beschlagnahmen. Falls der Wert der Waren es rechtfertigt, versucht die Zollverwaltung, die
 berechtigte Person ausfindig zu machen.
-
-11
-
-SR 281.1
-
-27
-
-631.0
 Art. 84
-
-Zollordnung im Allgemeinen
 
 Freigabe
 
@@ -1958,6 +1946,9 @@ gegen Sicherstellung freigegeben werden.
 
 Sicherstellung werden beschlagnahmte Waren beziehungsweise Sachen
 freigegeben, sofern die Eigentümerin oder der Eigentümer:
+
+11
+
 a.
 
 für die gesicherte Zollforderung nicht selber haftet; und
@@ -1967,6 +1958,14 @@ b.
 nachweist, dass die Waren beziehungsweise Sachen ohne ihre oder seine
 Schuld zur Widerhandlung benutzt worden sind oder dass sie oder er das
 Eigentum oder den Anspruch auf Erwerb von Eigentum vor der Beschlagnahme erworben hat, ohne von der Nichterfüllung der Zollpflicht zu wissen.
+
+SR 281.1
+
+27
+
+631.0
+
+Zollordnung im Allgemeinen
 
 3. Kapitel: Nachforderung und Erlass von Zollabgaben
 Art. 85
@@ -2011,12 +2010,6 @@ gungsverfügung bei der Stelle einzureichen, welche die Veranlagung vorgenommen
 hat. Bei Veranlagungen mit bedingter Zahlungspflicht beträgt die Frist ein Jahr vom
 Abschluss des gewählten Zollverfahrens an.
 
-28
-
-631.0
-
-Zollgesetz
-
 4. Kapitel: Vollstreckung von Zollforderungen
 Art. 87
 
@@ -2039,6 +2032,12 @@ Zollverwaltung kann Waren beziehungsweise Sachen, die einer schnellen
 Wertverminderung ausgesetzt sind oder einen kostspieligen Unterhalt erfordern,
 sofort und ohne Einverständnis der Pfandeigentümerin oder des Pfandeigentümers
 verwerten.
+
+28
+
+631.0
+
+Zollgesetz
 
 3 Das Pfand wird in der Regel durch öffentliche Versteigerung verwertet. Der Bun-
 
@@ -2076,16 +2075,6 @@ Sinne von Artikel 80 SchKG gleichgestellt.
 endgültige Kollokation einer bestrittenen Forderung unterbleibt, bis eine
 rechtskräftige Verfügung der Zollverwaltung vorliegt.
 
-12
-
-SR 281.1
-
-29
-
-631.0
-
-Zollordnung im Allgemeinen
-
 5. Kapitel: Gebühren
 Art. 89
 1 Die Zollverwaltung kann Gebühren erheben für:
@@ -2106,6 +2095,16 @@ vorsehen, welche die Zollverwaltung nach der Zollgesetzgebung vornimmt.
 4 Für die Erhebung, die Sicherstellung, die Nachforderung und die Vollstreckung der
 
 Gebühren gelten die Artikel 68–88 sinngemäss.
+
+12
+
+SR 281.1
+
+29
+
+631.0
+
+Zollordnung im Allgemeinen
 
 4. Titel: Abgaben nach nichtzollrechtlichen Bundesgesetzen
 Art. 90
@@ -2140,12 +2139,6 @@ Einsätze im Rahmen internationaler Massnahmen
 Ausland mitwirken.
 2 Für das Personal der Zollverwaltung sind solche Einsätze freiwillig.
 
-30
-
-631.0
-
-Zollgesetz
-
 Art. 93
 
 Wohlfahrtskasse des Zollpersonals
@@ -2170,6 +2163,12 @@ Nichtzollrechtliche Aufgaben
 1 Die Zollverwaltung wirkt beim Vollzug nichtzollrechtlicher Erlasse des Bundes mit,
 
 soweit die betreffenden Erlasse dies vorsehen.
+30
+
+631.0
+
+Zollgesetz
+
 2 Sind Abgaben zweckgebunden, so zieht die Zollverwaltung ihre Erhebungskosten
 
 vom Rohertrag ab.
@@ -2208,11 +2207,6 @@ Art. 99
 Leistungsziele
 
 Das Departement kann der Zollverwaltung periodisch Leistungsziele für die Erfüllung ihrer Aufgaben setzen.
-31
-
-631.0
-
-Zollordnung im Allgemeinen
 
 3. Kapitel: Befugnisse
 Art. 100
@@ -2238,6 +2232,11 @@ die Identität von Personen festzuhalten;
 c.
 
 den Verkehr von Waren zu kontrollieren;
+31
+
+631.0
+
+Zollordnung im Allgemeinen
 
 d.
 
@@ -2247,9 +2246,13 @@ e.
 
 den Grenzraum zu überwachen.
 
-2 Die Zollverwaltung bezeichnet das Personal, dem die Befugnisse nach den Arti-
+1bis Soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, ist das
 
-keln 101–105 im Einzelnen zustehen.
+Zwangsanwendungsgesetz vom 20. März 200813 anwendbar.14
+2 Die Zollverwaltung bezeichnet im Einzelnen das Personal, das polizeilichen Zwang
+
+und polizeiliche Massnahmen anwenden darf und dem die Befugnisse nach den
+Artikeln 101–105 im Einzelnen zustehen.15
 Art. 101
 
 Anhalten und Abtasten
@@ -2293,12 +2296,6 @@ Aufschub duldet.
 3 Die körperliche Untersuchung darf nur von einer Ärztin oder einem Arzt vor-
 
 genommen werden.
-32
-
-631.0
-
-Zollgesetz
-
 Art. 103
 
 Festhalten der Identität einer Person
@@ -2306,6 +2303,23 @@ Festhalten der Identität einer Person
 1 Die Zollverwaltung darf durch Fotografieren oder durch Abnahme biometrischer
 
 Daten die Identität einer Person festhalten, sofern:
+
+13
+14
+15
+
+32
+
+SR 364
+Eingefügt durch Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
+in Kraft seit 1. Jan. 2009 (SR 364).
+Fassung gemäss Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
+in Kraft seit 1. Jan. 2009 (SR 364).
+
+631.0
+
+Zollgesetz
+
 a.
 
 diese Person begangener oder möglicherweise bevorstehender schwerer
@@ -2346,7 +2360,7 @@ Kontrolle abführen. Sie kann der zuständigen Behörde Anzeige erstatten.
 
 2 Bei Gefahr im Verzug oder im Falle von Widerstand darf die Zollverwaltung die
 
-abgeführte Person nach Artikel 19 VStrR13 vorläufig festnehmen.
+abgeführte Person nach Artikel 19 VStrR16 vorläufig festnehmen.
 3 Sie
 
 führt die vorläufig festgenommene Person unverzüglich der zuständigen
@@ -2355,9 +2369,9 @@ Art. 106
 
 Waffentragen und Waffengebrauch
 
-1 Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waf-
+1 Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waffen-
 
-fengesetzes vom 20. Juni 199714 oder andere Selbstverteidigungs- und Zwangsmittel,
+gesetzes vom 20. Juni 199717 oder andere Selbstverteidigungs- und Zwangsmittel,
 deren es zur Erfüllung seines Auftrags bedarf, einsetzen:
 a.
 
@@ -2375,25 +2389,23 @@ Rechtsgüter dies rechtfertigen.
 2 Der Bundesrat regelt:
 
 a.
+b.
 
-13
-14
+16
+17
 
 inwieweit das übrige Personal der Zollverwaltung Waffen oder andere
 Selbstverteidigungs- und Zwangsmittel tragen und einsetzen darf;
+den Gebrauch der Waffe und der übrigen Selbstverteidigungs- und Zwangsmittel im Einzelnen.
 
 SR 313.0
-SR 514.54; BBl 2004 7149
+SR 514.54
 
 33
 
 631.0
 
 Zollordnung im Allgemeinen
-
-b.
-
-den Gebrauch der Waffe und der übrigen Selbstverteidigungs- und Zwangsmittel im Einzelnen.
 
 Art. 107
 
@@ -2408,7 +2420,7 @@ Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
 3 Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar
 
 zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die
-Voraussetzungen nach Artikel 48 VStrR15.
+Voraussetzungen nach Artikel 48 VStrR18.
 Art. 108
 
 Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen
@@ -2449,7 +2461,8 @@ Informationssysteme der Zollverwaltung
 
 Personendaten und Persönlichkeitsprofile, bearbeiten, sofern dies für den Vollzug der
 von ihr anzuwendenden Erlasse notwendig ist.
-15
+
+18
 
 34
 
@@ -2608,11 +2621,13 @@ c.
 Daten aus Informationssystemen des Grenzwachtkorps: den zuständigen
 Polizeibehörden.
 
-5 Der Bundesrat regelt die Einzelheiten, namentlich Zweck und Inhalt der Datenbekanntgabe.
+5 Der Bundesrat regelt die Einzelheiten, namentlich Zweck und Inhalt der Daten-
+
+bekanntgabe.
 6 Die bekannt gegebenen Daten sind ausschliesslich zweckkonform zu verwenden.
 
 Sie dürfen ohne Zustimmung der Zollverwaltung nicht an Dritte weitergeleitet
-werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 16 über den
+werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 19 über den
 Datenschutz bleibt vorbehalten.
 Art. 113
 
@@ -2622,7 +2637,7 @@ Die Zollverwaltung darf Behörden anderer Staaten sowie supranationaler und inte
 schützenswerter Personendaten und Persönlichkeitsprofile, im Einzelfall oder im
 Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 
-16
+19
 
 36
 
@@ -2670,8 +2685,7 @@ soweit ihnen ein gesetzliches Berufsgeheimnis zusteht.
 tung eine Verfügung über die Mitwirkungs- und Editionspflicht.
 
 7. Titel: Rechtsschutz
-Art. 11617
-1 Verwaltungsbeschwerde kann erhoben werden:
+Art. 11620
 1 Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde
 
 geführt werden.
@@ -2687,7 +2701,8 @@ Ausstellen der Veranlagungsverfügung.
 4 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
 
 mungen über die Bundesrechtspflege.
-17
+
+20
 
 Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.32).
 
@@ -2740,7 +2755,7 @@ b.
 sich oder einer anderen Person sonst wie einen unrechtmässigen Zollvorteil
 verschafft.
 
-2 Artikel 14 VStrR18 bleibt vorbehalten.
+2 Artikel 14 VStrR21 bleibt vorbehalten.
 3 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2765,7 +2780,7 @@ werden.
 
 Rahmen des Verwaltungsverfahrens geschätzt.
 
-18
+21
 
 38
 
@@ -2864,13 +2879,13 @@ Art. 125
 
 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 19 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 22 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann
 die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den
 Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 Art. 126
 
-Konkurrenz20
+Konkurrenz23
 
 1 Erfüllt
 
@@ -2907,11 +2922,11 @@ mit Busse bis zu 2000 Franken bestraft. Für die Anordnung ist kein Hinweis auf 
 Strafdrohung dieses Artikels erforderlich.
 3 Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286
 
-des Strafgesetzbuchs21.
+des Strafgesetzbuchs24.
 
-19
-20
-21
+22
+23
+24
 
 40
 
@@ -2928,16 +2943,18 @@ Art. 128
 
 Strafverfolgung
 
-1 Widerhandlungen werden nach diesem Gesetz und dem VStrR22 verfolgt und beur-
+1 Widerhandlungen
 
-teilt.
+werden nach diesem Gesetz und dem VStrR 25 verfolgt und
+
+beurteilt.
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
 
 Art. 129
 
 Verfolgungsverjährung
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 23 gilt für sämtliche
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 26 gilt für sämtliche
 Zollwiderhandlungen.
 
 9. Titel: Schlussbestimmungen
@@ -2950,7 +2967,7 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Zollgesetz vom 1. Oktober 192524 wird aufgehoben.
+1 Das Zollgesetz vom 1. Oktober 192527 wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Art. 132
@@ -2966,7 +2983,7 @@ abgeschlossen.
 2 Bewilligungen und Vereinbarungen, die bei Inkrafttreten dieses Gesetzes bestehen,
 
 bleiben höchstens zwei Jahre lang gültig.
-3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192525
+3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192528
 
 dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach
 bisherigem Recht weitergeführt werden.
@@ -2978,18 +2995,18 @@ gültig; es gilt das neue Recht.
 Gesetzes bei den Zollkreisdirektionen hängig sind, werden von der zuständigen
 Zollkreisdirektion entschieden; Beschwerden gegen diese Entscheide unterliegen der
 Beschwerde an die Zollrekurskommission nach Artikel 116.
-22
-23
-24
-
 25
+26
+27
+
+28
 
 SR 313.0
 SR 313.0
 [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7,
-1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang
-2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1
-Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
+1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
 [BS 6 465; AS 1973 644, 1995 1816, 1996 3371 Anhang 2 Ziff. 2]
 
 41
@@ -3004,11 +3021,9 @@ gegen Beschwerdeentscheide der Zollkreisdirektionen, die bei
 Inkrafttreten dieses Gesetzes bei der Oberzolldirektion hängig sind, werden von
 dieser entschieden.
 
-7 Für
+7 Für landwirtschaftliche Erzeugnisse und landwirtschaftliche Grundstoffe, die vor-
 
-landwirtschaftliche Erzeugnisse und landwirtschaftliche Grundstoffe, die
-vorübergehend ausgeführt werden, gewährt die Zollverwaltung bis Ende 2011
-Zollermässigung oder Zollbefreiung, sofern dadurch nicht wesentliche Interessen der
+übergehend ausgeführt werden, gewährt die Zollverwaltung bis Ende 2011 Zollermässigung oder Zollbefreiung, sofern dadurch nicht wesentliche Interessen der
 Wirtschaft im Inland beeinträchtigt werden.
 Art. 133
 
@@ -3017,9 +3032,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200726
+Datum des Inkrafttretens: 1. Mai 200729
 
-26
+29
 
 42
 
@@ -3035,30 +3050,30 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 20. Dezember 196827
+1. Bundesgesetz vom 20. Dezember 196830
 über das Verwaltungsverfahren
 Art. 3 Bst. e
-...
-Art. 5028
-...
+…
+Art. 5031
+…
 
-2. Obligationenrecht29
+2. Obligationenrecht32
 Übergangsbestimmungen zum XX. Titel
-...
+…
 
-3. Bundesgesetz vom 22. März 197430 über das Verwaltungsstrafrecht
+3. Bundesgesetz vom 22. März 197433 über das Verwaltungsstrafrecht
 Art. 65 Abs. 1
-...
+…
 
-4. Militärgesetz vom 3. Februar 199531
+4. Militärgesetz vom 3. Februar 199534
 Art. 110 Abs. 4
-...
+…
 
-27
-28
-29
 30
 31
+32
+33
+34
 
 SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Die Änd. dieses Art. ist gegenstandslos (siehe Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 - SR 173.32).
@@ -3072,33 +3087,33 @@ SR 510.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-5. Kriegsmaterialgesetz vom 13. Dezember 199632
+5. Kriegsmaterialgesetz vom 13. Dezember 199635
 Art. 17 Abs. 2
-...
+…
 Art. 33 Abs. 1 Bst. c
-...
+…
 
-6. Waffengesetz vom 20. Juni 199733
-Art. 22a Abs. 234
-...
+6. Waffengesetz vom 20. Juni 199736
+Art. 22a Abs. 237
+…
 Art. 23 Sachüberschrift und Abs. 1
-...
+…
 Art. 34 Abs. 1 Bst. f
-...
+…
 Art. 36 Abs. 2
-...
+…
 
-7. Mehrwertsteuergesetz vom 2. September 199935
+7. Mehrwertsteuergesetz vom 2. September 199938
 Art. 3 Abs. 1 Bst. a
-...
+…
 Art. 19 Abs. 2 Ziff. 3 und 6
-...
-
-32
-33
-34
+…
 
 35
+36
+37
+
+38
 
 44
 
@@ -3116,25 +3131,25 @@ SR 641.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Zollgesetz
 
 Art. 38 Abs. 7 Bst. c
-...
+…
 Art. 74
-...
+…
 Art. 75 Abs. 2 Einleitungssatz und Bst. d sowie Abs. 3
-...
+…
 Art. 76 Abs. 1 Bst. e und g sowie Abs. 4
-...
+…
 Art. 78 Abs. 1 und 2
-...
+…
 Art. 80 Abs. 2
-...
+…
 Art. 81 Abs. 1 Bst. b und Abs. 4
-...
+…
 Art. 84
-...
+…
 Art. 90 Abs. 3 Bst. a
-...
+…
 Gliederungstitel vor Art. 91
-...
+…
 Art. 91
 
 Sachüberschrift
@@ -3149,32 +3164,32 @@ Aufgehoben
 
 Zollordnung im Allgemeinen
 
-8. Bundesgesetz vom 21. März 196936 über die Tabakbesteuerung
+8. Bundesgesetz vom 21. März 196939 über die Tabakbesteuerung
 Einführen eines Kurztitels und einer Abkürzung:
-...
+…
 Art. 4 Abs. 4
-...
+…
 Art. 5 Bst. a und b
-a. ...
+a. …
 b. Aufgehoben
 Art. 6 Bst. b
-...
+…
 Art. 9 Abs. 1 Bst. b
-...
+…
 Art. 16 Abs. 1 letzter Satz
-...
+…
 Art. 18 Abs. 3
-...
+…
 Art. 19 Abs. 2
-...
+…
 Art. 20 Abs. 1 zweiter Satz
-...
+…
 Art. 21 Abs. 1 erster Satz
-...
+…
 Art. 24 Abs. 1 Bst. a
-...
+…
 
-36
+39
 
 46
 
@@ -3185,31 +3200,31 @@ SR 641.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Zollgesetz
 
 Art. 32
-...
+…
 Art. 43 Abs. 2
-...
+…
 Art. 47
 Aufgehoben
 
-9. Mineralölsteuergesetz vom 21. Juni 199637
+9. Mineralölsteuergesetz vom 21. Juni 199640
 Art. 19 Abs. 1
-...
+…
 Art. 35 Abs. 1
-...
+…
 Art. 43
 Aufgehoben
 
-10. CO2-Gesetz vom 8. Oktober 199938
+10. CO2-Gesetz vom 8. Oktober 199941
 Art. 8 Bst. a
-...
+…
 
-11. Schwerverkehrsabgabegesetz vom 19. Dezember 199739
+11. Schwerverkehrsabgabegesetz vom 19. Dezember 199742
 Art. 14 Abs. 2
-...
+…
 
-37
-38
-39
+40
+41
+42
 
 SR 641.61. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 641.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3221,32 +3236,32 @@ SR 641.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-12. Alkoholgesetz vom 21. Juni 193240
+12. Alkoholgesetz vom 21. Juni 193243
 Art. 49 Abs. 2 erster Satz
 …
 
-13. Kernenergiegesetz vom 21. März 200341
+13. Kernenergiegesetz vom 21. März 200344
 Art. 89 Abs. 1 Bst. c
-...
+…
 
-14. Strassenverkehrsgesetz vom 19. Dezember 195842
+14. Strassenverkehrsgesetz vom 19. Dezember 195845
 Art. 25 Abs. 2 Bst. f
-...
+…
 Art. 27 Abs. 2
-...
+…
 Art. 99 Ziff. 5
-...
+…
 Art. 100 Ziff. 4
-...
+…
 
-15. Eisenbahngesetz vom 20. Dezember 195743
+15. Eisenbahngesetz vom 20. Dezember 195746
 Art. 46
 Aufgehoben
 
-40
-41
-42
 43
+44
+45
+46
 
 48
 
@@ -3259,36 +3274,36 @@ SR 742.101
 
 Zollgesetz
 
-16. Betäubungsmittelgesetz vom 3. Oktober 195144
+16. Betäubungsmittelgesetz vom 3. Oktober 195147
 Art. 2 Abs. 2 Ziff. 2
-...
+…
 
-17. Heilmittelgesetz vom 15. Dezember 200045
+17. Heilmittelgesetz vom 15. Dezember 200048
 Art. 18 Abs. 4
-...
+…
 
-18. Jagdgesetz vom 20. Juni 198646
+18. Jagdgesetz vom 20. Juni 198649
 Art. 21 Abs 2 zweiter Satz
-...
+…
 
-19. Edelmetallkontrollgesetz vom 20. Juni 193347
+19. Edelmetallkontrollgesetz vom 20. Juni 193350
 Art. 20 Abs. 4
-...
+…
 Art. 22 Abs. 3
-...
+…
 
-20. Bundesgesetz vom 25. Juni 198248 über aussenwirtschaftliche
+20. Bundesgesetz vom 25. Juni 198251 über aussenwirtschaftliche
 Massnahmen
 Art. 3
-...
+…
 Art. 7 Abs. 5
-...
+…
 
-44
-45
-46
 47
 48
+49
+50
+51
 
 SR 812.121. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 812.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3302,11 +3317,11 @@ SR 946.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-21. Güterkontrollgesetz vom 13. Dezember 199649
+21. Güterkontrollgesetz vom 13. Dezember 199652
 Art. 14 Abs. 1 Bst. d
-...
+…
 
-49
+52
 
 50
 

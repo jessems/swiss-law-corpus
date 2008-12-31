@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Legge del 18 marzo 2005 sulle dogane (LD)"
 short: "LD"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20070701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle dogane
 631.0
 
 (LD)
-del 18 marzo 2005 (Stato 1° luglio 2007)
+del 18 marzo 2005 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 57 capoverso 2, 101, 121 capoverso 1 e 133 della Costituzione
@@ -809,7 +809,7 @@ zione.
 
 7
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 - LParl).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 – LParl).
 
 11
 
@@ -1171,7 +1171,7 @@ consumo.
 
 16
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 - LParl).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 – LParl).
 
 631.0
 
@@ -1562,11 +1562,9 @@ Art. 64
 
 Autorizzazione
 
-1 Per
+1 Per gestire un deposito franco doganale è necessaria un’autorizzazione dell’Am-
 
-gestire un deposito franco doganale è necessaria un’autorizzazione
-dell’Amministrazione delle dogane.
-
+ministrazione delle dogane.
 2 L’Amministrazione delle dogane rilascia l’autorizzazione se:
 
 a.
@@ -2108,7 +2106,7 @@ a.
 
 un credito doganale esigibile non è garantito da un pegno doganale realizzabile o non è interamente coperto con il ricavo della realizzazione del pegno;
 e
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 - LParl).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 – LParl).
 RS 281.1
 
 29
@@ -2229,9 +2227,9 @@ Compiti di polizia di sicurezza
 1 L’Amministrazione delle dogane svolge compiti di sicurezza nell’area di confine
 
 coordinando le sue attività con quelle della polizia federale e cantonale per contribuire alla sicurezza interna del Paese e alla protezione della popolazione.
-2 Sono salvaguardate le competenze delle autorità penali nonché della polizia federa-
+2 Sono salvaguardate le competenze delle autorità penali nonché della polizia fede-
 
-le e cantonale. Rimane salvo l’articolo 97.
+rale e cantonale. Rimane salvo l’articolo 97.
 
 31
 
@@ -2297,9 +2295,27 @@ e.
 
 controllare l’area di confine.
 
-2 L’Amministrazione delle dogane designa il personale cui spettano le competenze
+1bis Sempreché la presente legge non contenga norme speciali, è applicabile la legge
 
-di cui agli articoli 101–105.
+del 20 marzo 200817 sulla coercizione.18
+
+17
+18
+
+32
+
+RS 364
+Introdotto dal n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore
+dal 1° gen. 2009 (RS 364).
+
+631.0
+
+L sulle dogane
+
+2 L’Amministrazione delle dogane designa le persone che possono applicare la coer-
+
+cizione di polizia e misure di polizia e a cui sono conferite le facoltà di cui agli
+articoli 101–105.19
 Art. 101
 
 Intercettazione e tastamento
@@ -2307,13 +2323,6 @@ Intercettazione e tastamento
 1 L’Amministrazione delle dogane può intercettare e interrogare una persona se le
 
 circostanze lasciano presumere che essa possa fornire indicazioni utili all’adempimento di un compito che incombe all’Amministrazione stessa.
-
-32
-
-631.0
-
-L sulle dogane
-
 2 Una persona può essere tastata se:
 
 a.
@@ -2373,6 +2382,18 @@ Salvaguardia dei mezzi di prova e sequestro provvisorio
 la salvaguardia dei mezzi di prova che possono essere utilizzati in un procedimento
 penale.
 2 Essa sequestra oggetti e valori patrimoniali che sono presumibilmente confiscabili.
+
+19
+
+Nuovo testo giusta il n. 5 dell’all. alla L del 20 mar. 2008 sulla coercizone, in vigore
+dal 1° gen. 2009 (RS 364).
+
+33
+
+631.0
+
+Ordinamento generale
+
 3 Consegna immediatamente alle autorità competenti gli oggetti, i valori patrimoniali
 e i mezzi di prova di cui ai capoversi 1 e 2.
 
@@ -2384,16 +2405,9 @@ Scorta al posto e fermo
 
 persona sospettata di aver commesso o di essere potenzialmente in procinto di
 commettere gravi infrazioni. Essa può sporgere denuncia all’autorità competente.
-
-33
-
-631.0
-
-Ordinamento generale
-
 2 In caso di pericolo nel ritardo o di resistenza, l’Amministrazione delle dogane può
 
-mettere in stato di fermo la persona scortata al posto secondo l’articolo 19 DPA17.
+mettere in stato di fermo la persona scortata al posto secondo l’articolo 19 DPA20.
 3 Essa consegna immediatamente la persona fermata all’autorità competente.
 
 Art. 106
@@ -2402,7 +2416,7 @@ Porto e uso dell’arma
 
 1 Il personale del Corpo delle guardie di confine può far uso delle armi di cui
 
-all’articolo 4 capoverso 1 della legge del 20 giugno 199718 sulle armi o di altri mezzi
+all’articolo 4 capoverso 1 della legge del 20 giugno 199721 sulle armi o di altri mezzi
 di autodifesa e coattivi che necessita per l’adempimento del suo mandato:
 a.
 
@@ -2440,7 +2454,7 @@ perquisire fondi nell’area di confine.
 riva di acque confinarie, eccettuate le abitazioni.
 3 Alla perquisizione di abitazioni e altri locali come pure di immobili cintati e attigui
 
-a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA19.
+a una casa o di costruzioni si applicano le condizioni di cui all’articolo 48 DPA22.
 Art. 108
 
 Impiego di telecamere, videoregistratori e altri apparecchi
@@ -2450,6 +2464,21 @@ di sorveglianza
 
 delle dogane può impiegare telecamere e videoregistratori
 automatici nonché altri apparecchi di sorveglianza:
+
+20
+21
+22
+
+34
+
+RS 313.0
+RS 514.54
+RS 313.0
+
+631.0
+
+L sulle dogane
+
 a.
 
 al fine di accertare tempestivamente i passaggi illegali del confine o i pericoli per la sicurezza nel traffico transfrontaliero;
@@ -2460,20 +2489,6 @@ in particolare per la ricerca nonché per la sorveglianza di depositi franchi
 doganali e di locali in cui si trovano valori o persone scortate al posto o fermate.
 
 2 Il Consiglio federale disciplina i particolari.
-
-17
-18
-19
-
-34
-
-RS 313.0
-RS 514.54; FF 2004 6343
-RS 313.0
-
-631.0
-
-L sulle dogane
 
 Art. 109
 
@@ -2546,6 +2561,11 @@ i cataloghi dei dati da registrare;
 c.
 
 l’accesso ai dati;
+35
+
+631.0
+
+Ordinamento generale
 
 d.
 
@@ -2558,12 +2578,6 @@ la durata di conservazione dei dati;
 f.
 
 l’archiviazione e la distruzione dei dati.
-
-35
-
-631.0
-
-Ordinamento generale
 
 Art. 111
 
@@ -2627,13 +2641,17 @@ indicazioni concernenti la situazione finanziaria ed economica di persone.
 
 cati dall’Amministrazione delle dogane di controllare la solvibilità dei debitori. I
 terzi devono garantire all’Amministrazione delle dogane di utilizzare i dati esclusivamente ai fini dell’espletamento dell’incarico.
+
+36
+
+631.0
+
+L sulle dogane
+
 4 L’Amministrazione delle dogane può rendere accessibili alle autorità menzionate
 
 qui appresso i seguenti dati mediante procedura di richiamo, sempre che essi siano
 necessari per l’esecuzione dei disposti che queste autorità devono applicare:
-
-36
-
 a.
 
 dati di dichiarazioni doganali: alle autorità svizzere;
@@ -2642,10 +2660,6 @@ b.
 
 dati provenienti da sistemi d’informazione dell’Amministrazione delle
 dogane: agli organi di quest’ultima;
-
-631.0
-
-L sulle dogane
 
 c.
 
@@ -2659,7 +2673,7 @@ della comunicazione di dati.
 
 scopo previsto. Essi non possono essere trasmessi a terzi senza il consenso
 dell’Amministrazione delle dogane. È fatto salvo l’articolo 6 capoverso 1 della legge
-federale del 19 giugno 199220 sulla protezione dei dati.
+federale del 19 giugno 199223 sulla protezione dei dati.
 Art. 113
 
 Comunicazione di dati ad autorità estere
@@ -2692,6 +2706,17 @@ re a richiesta assistenza amministrativa alle autorità estere nell’esecuzione
 compiti, segnatamente per garantire la corretta applicazione del diritto doganale
 nonché per prevenire, scoprire e perseguire infrazioni contro il diritto doganale,
 sempre che ciò sia previsto da un trattato internazionale.
+
+23
+
+RS 235.1
+
+37
+
+631.0
+
+Ordinamento generale
+
 2 Se
 
 le viene chiesta assistenza amministrativa da parte di un’autorità estera,
@@ -2705,18 +2730,8 @@ segreto professionale in virtù della legge.
 
 emana una decisione sull’obbligo di collaborare e di edizione.
 
-20
-
-RS 235.1
-
-37
-
-631.0
-
-Ordinamento generale
-
 Titolo settimo: Protezione giuridica
-Art. 11621
+Art. 11624
 1 Contro le decisioni degli uffici doganali è ammissibile il ricorso presso le direzioni
 
 di circondario.
@@ -2738,6 +2753,11 @@ Art. 117
 Infrazioni doganali
 
 Sono infrazioni doganali:
+
+24
+
+38
+
 a.
 
 la frode doganale;
@@ -2758,6 +2778,13 @@ e.
 
 la distrazione del pegno doganale.
 
+Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale
+(RS 173.32).
+
+631.0
+
+L sulle dogane
+
 Art. 118
 
 Frode doganale
@@ -2774,21 +2801,7 @@ b.
 
 procaccia altrimenti a sé o a un terzo un profitto doganale indebito.
 
-2 È fatto salvo l’articolo 14 DPA22.
-
-21
-22
-
-38
-
-Nuovo testo giusta l’art. 50 della L del 17 giu. 2005 sul Tribunale amministrativo federale
-(RS 173.32).
-RS 313.0
-
-631.0
-
-L sulle dogane
-
+2 È fatto salvo l’articolo 14 DPA25.
 3 In caso di circostanze aggravanti, l’importo massimo della multa comminata è
 
 aumentato della metà. Può inoltre essere pronunciata una pena detentiva fino a un
@@ -2838,6 +2851,16 @@ anno.
 
 interno al momento in cui è scoperta l’infrazione. Se tale prezzo non è noto, il valore
 della merce è stabilito da periti.
+25
+
+RS 313.0
+
+39
+
+631.0
+
+Ordinamento generale
+
 5 In caso d’infrazione dei divieti devono essere pagati i tributi doganali che sarebbe-
 
 ro riscossi all’atto di un’importazione o di un’esportazione autorizzate. Se la merce
@@ -2849,13 +2872,6 @@ Ricettazione doganale
 Chiunque acquista, accetta in dono, in pegno o in custodia, occulta, spaccia, aiuta a
 spacciare o mette in commercio merci soggette a dazio o vietate, di cui egli sa o
 deve supporre che sono state sottratte all’obbligo doganale oppure introdotte nel
-
-39
-
-631.0
-
-Ordinamento generale
-
 territorio doganale o importate in violazione di un divieto o di una limitazione, è
 punito con la pena comminata per l’antefatto.
 Art. 122
@@ -2901,36 +2917,33 @@ Art. 125
 Infrazioni commesse nell’azienda
 
 Se la multa applicabile non supera i 100 000 franchi e l’individuazione delle persone
-punibili in virtù dell’articolo 6 DPA23 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
+punibili in virtù dell’articolo 6 DPA26 implica provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro
 dette persone e, in loro vece, condannare l’azienda (art. 7 DPA) al pagamento della
 multa.
+
+26
+
+40
+
+RS 313.0
+
+631.0
+
+L sulle dogane
+
 Art. 126
 
-Concorso di infrazioni24
+Concorso di infrazioni27
 
 1 Se una fattispecie costituisce in pari tempo una frode o una messa in pericolo del
 
-dazio e una ricettazione doganale, si applica la pena prevista per l’infrazione più
+dazio e una ricettazione doganale28, si applica la pena prevista per l’infrazione più
 grave; tale pena può essere adeguatamente aumentata.
 2 Se
 
 una fattispecie costituisce in pari tempo un’infrazione doganale e un’altra
 infrazione il cui perseguimento incombe all’Amministrazione delle dogane, si applica la pena prevista per l’infrazione più grave; tale pena può essere adeguatamente
 aumentata.
-
-23
-24
-
-40
-
-RS 313.0
-Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
-dal 1° lug. 2007 (RS 641.411).
-
-631.0
-
-L sulle dogane
-
 Art. 127
 
 Inosservanza di prescrizioni d’ordine
@@ -2955,13 +2968,13 @@ dogane o di un ordine impartito mediante segnali o tavole è punita con la multa
 a 2000 franchi. L’ordine impartito non deve necessariamente comminare la pena
 prevista nel presente articolo.
 
-3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale25.
+3 È fatto salvo il rinvio a giudizio giusta gli articoli 285 o 286 del Codice penale29.
 
 Art. 128
 
 Azione penale
 
-1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA26.
+1 Le infrazioni sono perseguite e giudicate secondo la presente legge e il DPA30.
 2 L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il
 
 giudizio.
@@ -2969,8 +2982,27 @@ Art. 129
 
 Prescrizione dell’azione penale
 
-La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA27 si
+La prescrizione dell’azione penale a tenore dell’articolo 11 capoverso 2 DPA31 si
 applica a tutte le infrazioni doganali.
+
+27
+28
+29
+30
+31
+
+Nuovo testo giusta l’art. 44 della L del 6 ott. 2006 sull’imposizione della birra, in vigore
+dal 1° lug. 2007 (RS 641.411).
+Corretto: Infrazione dei divieti.
+RS 311.0
+RS 313.0
+RS 313.0
+
+41
+
+631.0
+
+Ordinamento generale
 
 Titolo nono: Disposizioni finali
 Art. 130
@@ -2982,28 +3014,10 @@ Art. 131
 
 Abrogazione e modifica del diritto vigente
 
-1 La legge del 1º ottobre 192528 sulle dogane è abrogata.
+1 La legge del 1º ottobre 192532 sulle dogane è abrogata.
 2 La modifica del diritto vigente è disciplinata in allegato.
 
-25
-26
-27
-28
-
-RS 311.0
-RS 313.0
-RS 313.0
-[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
-1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
-1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
-2004 4763 all. n. II 1, 2006 2197 all. n. 50]
-
-41
-
-631.0
 Art. 132
-
-Ordinamento generale
 
 Disposizioni transitorie
 
@@ -3016,7 +3030,7 @@ assegnato dallo stesso.
 presente legge rimangono validi per un periodo massimo di due anni.
 3 A contare dall’entrata in vigore della presente legge i depositi doganali a tenore
 
-degli articoli 42 e 46a della legge federale del 1° ottobre 192529 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
+degli articoli 42 e 46a della legge federale del 1° ottobre 192533 sulle dogane possono essere ancora gestiti secondo il diritto previgente per un periodo massimo di due
 anni.
 4 Le fideiussioni doganali esistenti al momento dell’entrata in vigore della presente
 legge rimangono valide; si applica il nuovo diritto.
@@ -3037,6 +3051,23 @@ i prodotti agricoli, compresi quelli di base, esportati temporaneamente,
 l’Amministrazione delle dogane accorda sino alla fine del 2011 riduzioni di dazio o
 relative esenzioni, sempre che non ne risultino pregiudicati interessi essenziali
 dell’economia indigena.
+
+32
+
+33
+
+42
+
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7,
+1980 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2,
+1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41,
+2004 4763 all. n. II 1, 2006 2197 all. n. 50]
+CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2
+
+631.0
+
+L sulle dogane
+
 Art. 133
 
 Referendum ed entrata in vigore
@@ -3044,58 +3075,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200730
+Data dell’entrata in vigore: 1° maggio 200734
 
-29
-30
-
-42
-
-CS 6 475; RU 1973 644, 1995 1816, 1996 3371 all. 2 n. 2
-DCF del 4 apr. 2007 (RU 2007 1454).
-
-631.0
-
-L sulle dogane
-
-Allegato
-(art. 131 cpv. 2)
-
-Modifica del diritto vigente
-Le leggi federali qui appresso sono modificate come segue:
-
-1. Legge federale del 20 dicembre 196831 sulla procedura amministrativa
-Art. 3 lett. e
-...
-Art. 5032
-...
-
-...
-
-2. Codice delle obbligazioni33
-Disposizioni transitorie del titolo XX
-...
-
-3. Legge federale del 22 marzo 197434 sul diritto penale amministrativo
-Art. 65 cpv. 1
-...
-
-4. Legge militare del 3 febbraio 199535
-Art. 110 cpv. 4
-...
-
-31
-32
-33
 34
-35
 
-RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
-La modifica di questo art. è priva d’oggetto (vedi n. 10 dell’all. della L del 17 giu. 2005
-sul Tribunale amministrativo federale - RS 173.32).
-RS 220. La modifica qui appresso é inserita nel Codice menzionato.
-RS 313.0. La modifica qui appresso é inserita nella L menzionata.
-RS 510.10. La modifica qui appresso é inserita nella L menzionata.
+DCF del 4 apr. 2007 (RU 2007 1454).
 
 43
 
@@ -3103,35 +3087,78 @@ RS 510.10. La modifica qui appresso é inserita nella L menzionata.
 
 Ordinamento generale
 
-5. Legge federale del 13 dicembre 199636 sul materiale bellico
-Art. 17 cpv. 2
-...
-Art. 33 cpv. 1 lett. c
-...
+Allegato
+(art. 131 cpv. 2)
 
-6. Legge del 20 giugno 199737 sulle armi
-Art. 22a cpv. 238
-...
-Art. 23 rubrica e cpv. 1
-...
-Art. 34 cpv. 1 lett. f
-...
-Art. 36 cpv. 2
-...
+Modifica del diritto vigente
+Le leggi federali qui appresso sono modificate come segue:
 
-7. Legge del 2 settembre 199939 sull’IVA
-Art. 3 cpv. 1 lett. a
-...
-Art. 19 cpv. 2 n. 3 e 6
-...
+1. Legge federale del 20 dicembre 196835 sulla procedura amministrativa
+Art. 3 lett. e
+…
+Art. 5036
+…
 
+…
+
+2. Codice delle obbligazioni37
+Disposizioni transitorie del titolo XX
+…
+
+3. Legge federale del 22 marzo 197438 sul diritto penale amministrativo
+Art. 65 cpv. 1
+…
+
+4. Legge militare del 3 febbraio 199539
+Art. 110 cpv. 4
+…
+
+35
 36
 37
 38
-
 39
 
 44
+
+RS 172.021. Le modifiche qui appresso sono inserite nella L menzionata.
+La modifica di questo art. è priva d’oggetto (vedi n. 10 dell’all. della L del 17 giu. 2005
+sul Tribunale amministrativo federale – RS 173.32).
+RS 220. La modifica qui appresso é inserita nel Codice menzionato.
+RS 313.0. La modifica qui appresso é inserita nella L menzionata.
+RS 510.10. La modifica qui appresso é inserita nella L menzionata.
+
+L sulle dogane
+
+631.0
+
+5. Legge federale del 13 dicembre 199640 sul materiale bellico
+Art. 17 cpv. 2
+…
+Art. 33 cpv. 1 lett. c
+…
+
+6. Legge del 20 giugno 199741 sulle armi
+Art. 22a cpv. 242
+…
+Art. 23 rubrica e cpv. 1
+…
+Art. 34 cpv. 1 lett. f
+…
+Art. 36 cpv. 2
+…
+
+7. Legge del 2 settembre 199943 sull’IVA
+Art. 3 cpv. 1 lett. a
+…
+Art. 19 cpv. 2 n. 3 e 6
+…
+
+40
+41
+42
+
+43
 
 RS 514.51. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 514.54. Le modifiche qui appresso sono inserite nella L menzionata.
@@ -3142,111 +3169,70 @@ l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino
 2 Rimangono salvi gli articoli 22b, 23, 25a e 25b.
 RS 641.20. Le modifiche qui appresso sono inserite nella L menzionata.
 
-L sulle dogane
+45
 
 631.0
-
 Art. 38 cpv. 7 lett. c
-...
+…
 Art. 74
-...
+…
 Art. 75 cpv. 2 frase introduttiva e lett. d nonché cpv. 3
-...
+…
 Art. 76 cpv. 1 lett. e e g nonché cpv. 4
-...
+…
 Art. 78 cpv. 1 e 2
-...
+…
 Art. 80 cpv. 2
-...
+…
 Art. 81 cpv. 1 lett. b e 4
-...
+…
 Art. 84
-...
+…
 Art. 90 cpv. 3 lett. a
-...
+…
 Titolo prima dell’art. 91
-...
-Art. 91
-
-rubrica
-
+…
+Art. 91 rubrica
 Abrogata
 Art. 92
 Abrogato
 
-45
-
-631.0
-
-Ordinamento generale
-
-8. Legge federale del 21 marzo 196940 sull’imposizione del tabacco
-Introduzione di un titolo abbreviato e di un’abbreviazione:
-...
-Art. 4 cpv. 4
-...
-Art. 5 lett. a e b
-...
-b. Abrogata
-Art. 6 lett. b
-...
-Art. 9 cpv. 1 lett. b
-...
-Art. 16 cpv. 1 ultimo periodo
-...
-Art. 18 cpv. 3
-...
-Art. 19 cpv. 2
-...
-Art. 20 cpv. 1 secondo periodo
-...
-Art. 21 cpv. 1 primo periodo
-…
-Art. 24 cpv. 1 lett. a
-...
-
-40
-
 46
 
-RS 641.31. Le modifiche qui appresso sono inserite nella L menzionata.
+Ordinamento generale
 
 631.0
 
 L sulle dogane
 
-Art. 32
-...
+8. Legge federale del 21 marzo 196944 sull’imposizione del tabacco
+Introduzione di un titolo abbreviato e di un’abbreviazione:
+…
+Art. 4 cpv. 4
+…
+Art. 5 lett. a e b
+…
+b. Abrogata
+Art. 6 lett. b
+…
+Art. 9 cpv. 1 lett. b
+…
+Art. 16 cpv. 1 ultimo periodo
+…
+Art. 18 cpv. 3
+…
+Art. 19 cpv. 2
+…
+Art. 20 cpv. 1 secondo periodo
+…
+Art. 21 cpv. 1 primo periodo
+…
+Art. 24 cpv. 1 lett. a
+…
 
-...
-Art. 43 cpv. 2
-Concerne soltanto il testo tedesco.
-Art. 47
-Abrogato
+44
 
-9. Legge del 21 giugno 199641 sull’imposizione degli oli minerali
-Art. 19 cpv. 1
-...
-Art. 35 cpv. 1
-...
-Art. 43
-Abrogato
-
-10. Legge dell’8 ottobre 199942 sul CO2
-Art. 8 lett. a
-...
-
-11. Legge del 19 dicembre 199743 sul traffico pesante
-Art. 14 cpv. 2
-...
-
-41
-42
-43
-
-RS 641.61. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 641.71. La modifica qui appresso é inserita nella L menzionata.
-RS 641.81. La modifica qui appresso é inserita nella L menzionata.
+RS 641.31. Le modifiche qui appresso sono inserite nella L menzionata.
 
 47
 
@@ -3254,74 +3240,115 @@ RS 641.81. La modifica qui appresso é inserita nella L menzionata.
 
 Ordinamento generale
 
-12. Legge del 21 giugno 193244 sull’alcool
-Art. 49 cpv. 2 primo periodo
-...
+Art. 32
+…
 
-13. Legge federale del 21 marzo 200345 sull’energia nucleare
-Art. 89 cpv. 1 lett. c
-...
-
-14. Legge federale del 19 dicembre 195846 sulla circolazione stradale
-Art. 25 cpv. 2 lett. f
-...
-Art. 27 cpv. 2
-...
-Art. 99 n. 5
-...
-Art. 100 n. 4
-...
-
-15. Legge del 20 dicembre 195747 sulle ferrovie
-Art. 46
+…
+Art. 43 cpv. 2
+Concerne soltanto il testo tedesco
+Art. 47
 Abrogato
 
-44
+9. Legge del 21 giugno 199645 sull’imposizione degli oli minerali
+Art. 19 cpv. 1
+…
+Art. 35 cpv. 1
+…
+Art. 43
+Abrogato
+
+10. Legge dell’8 ottobre 199946 sul CO2
+Art. 8 lett. a
+…
+
+11. Legge del 19 dicembre 199747 sul traffico pesante
+Art. 14 cpv. 2
+…
+
 45
 46
 47
 
 48
+
+RS 641.61. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 641.71. La modifica qui appresso é inserita nella L menzionata.
+RS 641.81. La modifica qui appresso é inserita nella L menzionata.
+
+631.0
+
+L sulle dogane
+
+12. Legge del 21 giugno 193248 sull’alcool
+Art. 49 cpv. 2 primo periodo
+…
+
+13. Legge federale del 21 marzo 200349 sull’energia nucleare
+Art. 89 cpv. 1 lett. c
+…
+
+14. Legge federale del 19 dicembre 195850 sulla circolazione stradale
+Art. 25 cpv. 2 lett. f
+…
+Art. 27 cpv. 2
+…
+Art. 99 n. 5
+…
+Art. 100 n. 4
+…
+
+15. Legge del 20 dicembre 195751 sulle ferrovie
+Art. 46
+Abrogato
+
+48
+49
+50
+51
 
 RS 680. Questo art. ha ora un nuovo testo.
 RS 732.1. La modifica qui appresso é inserita nella L menzionata.
 RS 741.01. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 742.101
 
+49
+
 631.0
 
-L sulle dogane
+Ordinamento generale
 
-16. Legge del 3 ottobre 195148 sugli stupefacenti
+16. Legge del 3 ottobre 195152 sugli stupefacenti
 Art. 2 cpv. 2 n. 2
-...
+…
 
-17. Legge del 15 dicembre 200049 sugli agenti terapeutici
+17. Legge del 15 dicembre 200053 sugli agenti terapeutici
 Art. 18 cpv. 4
-...
+…
 
-18. Legge del 20 giugno 198650 sulla caccia
+18. Legge del 20 giugno 198654 sulla caccia
 Art. 21 cpv. 2 secondo periodo
-...
+…
 
-19. Legge del 20 giugno 193351 sul controllo dei metalli preziosi
+19. Legge del 20 giugno 193355 sul controllo dei metalli preziosi
 Art. 20 cpv. 4
-...
+…
 Art. 22 cpv. 3
-...
+…
 
-20. Legge federale del 25 giugno 198252 sulle misure economiche
+20. Legge federale del 25 giugno 198256 sulle misure economiche
 esterne
 Art. 3
-...
+…
 Art. 7 cpv. 5
-...
+…
 
-48
-49
-50
-51
 52
+53
+54
+55
+56
+
+50
 
 RS 812.121. La modifica qui appresso é inserita nella L menzionata.
 RS 812.21. La modifica qui appresso é inserita nella L menzionata.
@@ -3329,18 +3356,22 @@ RS 922.0. La modifica qui appresso é inserita nella L menzionata.
 RS 941.31. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 946.201. Le modifiche qui appresso sono inserite nella L menzionata.
 
-49
+L sulle dogane
 
 631.0
 
-Ordinamento generale
-
-21. Legge del 13 dicembre 199653 sul controllo dei beni a duplice impiego
+21. Legge del 13 dicembre 199657 sul controllo dei beni a duplice impiego
 Art. 14 cpv. 1 lett. d
-...
+…
 
-53
-
-50
+57
 
 RS 946.202. La modifica qui appresso é inserita nella L menzionata.
+
+51
+
+631.0
+
+52
+
+Ordinamento generale
