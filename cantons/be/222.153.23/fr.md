@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.153.23"
 title: "Normalarbeitsvertrag für den Detailhandel"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130340/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23169"
 format: "pdf"
 ---
@@ -319,7 +319,7 @@ il reste tenu de payer le salaire sans que le travailleur ou la travailleuse doi
 ultérieure. Ce principe est en particulier valable pour le temps de travail convenu.
 Art. 26
 Allocations
-1 Les allocations familiales et les allocations pour enfants doivent être versées en sus du salaire convenu.
+1 Les allocations familiales [Teneur du 17. 9. 2008] doivent être versées en sus du salaire convenu.
 2 Elles ne doivent ni être prises en considération lors de la fixation du salaire, ni être déduites de celui-ci.
 
 Art. 27
@@ -512,8 +512,14 @@ Berne, le 15 novembre 2006
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-Annexe
+Annexe [Teneur du 22. 10. 2008]
 
 Appendice
 15.11.2006 CT
 ROB 06–128; en vigueur dès le 1. 1. 2007
+Modifications
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+
+22.10.2008 CT
+ROB 08–118; en vigueur dès le 1. 1. 2009
