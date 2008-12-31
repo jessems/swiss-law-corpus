@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.311"
 title: "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81570/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/81573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16550"
 format: "pdf-layout"
 ---
@@ -73,15 +73,14 @@ Die Ausübung der Fischerei im Zugersee hat nach diesen Ausführungsbestimmungen
 
 ###### § 7[^5] Schonzeiten
 
-Für Fische und Krebse der nachgenannten Arten gelten folgende Schonzeiten: Forelle 1. Oktober bis 25. Dezember
+Für Fische und Krebse der nachgenannten Arten gelten folgende Schonzeiten:
 
+| Forelle | 1. Oktober bis 25. Dezember |
+|---|---|
 | Rötel | 1. Oktober bis 31. Dezember |
-|---|---|
-
-Felchen 1. November bis 15. Januar Hecht 1. März bis 30. April
-
+| Felchen | 1. November bis 15. Januar |
+| Hecht | 1. März bis 30. April |
 | Krebs | ganzjährig |
-|---|---|
 
 ###### § 8[^6] Fangmindestmasse
 
@@ -91,11 +90,8 @@ Für Fische der nachgenannten Arten gelten folgende Mindestfangmasse:
 |---|---|
 | Rötel | 22 cm |
 | Felchen | 28 cm |
-
-Hecht 50 cm
-
+| Hecht | 50 cm |
 | Egli (Barsch) | 15 cm |
-|---|---|
 | Aal | 50 cm |
 
 ###### § 9[^7] Fang geschonter Tiere
@@ -120,16 +116,14 @@ Der Berufsfischer mit dem grösseren Fanggerät hat das Platzvorrecht gegenüber
 |---|---|---|---|
 | Schwebnetze | 90 | 8 ab 32 | 8 Netze pro Satz Kt. Zug 7 Sätze Kt. Schwyz 3 Sätze Kt. Luzern 1 Satz |
 | Bodennetze | 90 | 6 ab 24 (Egli) ab 28 (Rötel) ab 32 (Felchen) Berufsfischer ab 45 (Hecht) | max. 20 Netze pro Berufsfischerin oder |
-|  |  | Bären ab 12 |  |
+| Bären |  | ab 12 |  |
 | Trappnetze |  | ab 20 | 2 Netze pro Berufsfischerin oder Berufsfischer |
 
 <sup>2</sup> Die Geschäftsstelle legt in Absprache mit den Fischereifachstellen der Kantone Schwyz und Luzern die detaillierten Anforderungen und Einsatzmöglichkeiten der Netze, Bären und Garne nach fischereibiologischen und fischereiwirtschaftlichen Kriterien fest und gibt die Bewilligungen aus.
 
 Bisherige Abs. 2 und 3 werden zu Abs. 3 und 4
 
-<sup>3</sup> Im Einzelfall können weitere Geräte (Garne, Treibnetze, usw.) bewilligt werden.
-
-Dabei ist dem Schutz der natürlichen Artenvielfalt und des Bestandes der einheimischen Fische und Krebse sowie dem Prinzip der nachhaltigen Nutzung Rechnung zu tragen.
+<sup>3</sup> Im Einzelfall können weitere Geräte (Garne, Treibnetze, usw.) bewilligt werden. Dabei ist dem Schutz der natürlichen Artenvielfalt und des Bestandes der einheimischen Fische und Krebse sowie dem Prinzip der nachhaltigen Nutzung Rechnung zu tragen.
 
 <sup>4</sup> Um eine Übernutzung des Fischbestandes oder einen übermässigen Beifang geschonter Tiere zu verhindern, können Art und Anzahl der zulässigen Netze und Bären vorübergehend beschränkt werden.
 
@@ -163,16 +157,18 @@ Es ist verboten, lebende Köderfische zu verwenden.
 - b) die Zapfenfischerei mit der Angelrute mit bis zu fünf einfachen Angelhaken oder einem mehrendigen Haken;
 - c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner, Blinker mit bis zu drei mehrendigen Haken;
 - d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
-- e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken;
+- e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken, mit oder ohne Widerhaken;
 - f) die Juckerfischerei mit einem mehrendigen Haken;
-- g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken;
-- h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken.
+- g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken;
+- h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken.
 
 <sup>2</sup> Jede Patentinhaberin oder Patentinhaber darf gleichzeitig maximal zwei der oben beschriebenen Gerätschaften einsetzen.
 
 <sup>3</sup> Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 
 <sup>4</sup> Als Hilfsgeräte dürfen nur der Feumer zur Anlandung von Fischen sowie elektronische Geräte zur Ortung von Fischen verwendet werden.
+
+<sup>5</sup> Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und bei der Schleppangelfischerei ist nur Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis verfügen.
 
 ###### § 15[^12] Geräte für den Fang von Köderfischen
 
@@ -224,7 +220,7 @@ Die Inhaber von Privatfischenzen im Zugersee haben einen jährlichen Beitrag an 
 
 <sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse[^18] der Konkordatskommission aufgehoben.
 
-[^1]: GS 19-128 mit Änderung vom 25. Juni 2007 (GS 21-166).
+[^1]: GS 19-128 mit Änderungen vom 25. Juni 2007 (GS 21-166) und vom 3. November 2009 (GS 22-79).
 [^2]: SRSZ 772.310.1.
 [^3]: Abs. 2 in der Fassung vom 25. Juni 2007.
 [^4]: Abs. 3 in der Fassung vom 25. Juni 2007.
@@ -234,11 +230,11 @@ Die Inhaber von Privatfischenzen im Zugersee haben einen jährlichen Beitrag an 
 [^8]: Fassung vom 25. Juni 2007; Abs. 2 neu, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
 [^9]: Abs. 2 und 4 in der Fassung vom 25. Juni 2007.
 [^10]: Neu eingefügt am 25. Juni 2007.
-[^11]: Fassung vom 25. Juni 2007; Abs. 3 und 4 neu.
+[^11]: Abs. 1 Bst. e, g und h und Abs. 5 (neu) in der Fassung vom 3. November 2008; Abs. 3 und 4 (neu) in der Fassung vom 25. Juni 2007.
 [^12]: Fassung vom 25. Juni 2007; Abs. 2 neu.
 [^13]: Abs. 1 in der Fassung vom 25. Juni 2007.
 [^14]: Abs. 3 und 4 in der Fassung vom 25. Juni 2007.
 [^15]: Fassung vom 25. Juni 2007l.
-[^16]: Vom Eidgenössischen Departement des Innern genehmigt am 11. Juli 1996. Die Änderung vom 25. Juni 2007 ist vom Departement für Umwelt, Verkehr, Energie und Kommunikation am 14. Dezember 2007 genehmigt worden.
-[^17]: Änderung vom 25. Juni 2007 ist am 1. Januar 2008 (Abl 2008 20) in Kraft getreten.
+[^16]: Vom Eidgenössischen Departement des Innern genehmigt am 11. Juli 1996. Die Änderung vom 25. Juni 2007 ist vom Departement für Umwelt, Verkehr, Energie und Kommunikation am 14. Dezember 2007 genehmigt worden; diejenige vom 3. November 2008 am 28. November 2008.
+[^17]: Inkrafttreten der Änderungen: vom 25. Juni 2007 am 1. Januar 2008 (Abl 2008 20) und vom 3. November 2008 am 1. Januar 2009 (Abl 2009 2483).
 [^18]: GS 17-378, 17-400, 18-52.
