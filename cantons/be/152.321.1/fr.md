@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321.1"
 title: "Verordnung über die Obliegenheiten der Regierungsstatthalter"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126456/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22617"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Ordonnance
 concernant les attributions des préfets
 Le Conseil-exécutif du canton de Berne,
-en application de l'article 18, 2e alinéa, de la loi du 3 septembre 1939 concernant les préfets [Abrogée par
-L du 16. 3. 1995 sur les préfets et les préfètes; RSB 152.321],
+en application de l'article 18, 2e alinéa, de la loi du 3 septembre 1939 concernant les préfets [Abrogée,
+actuellement L du 28. 3. 2006 sur les préfets et les préfètes (LPr); RSB 152.321],
 arrête:
 I. Dispositions générales
 Article premier
@@ -90,8 +90,8 @@ actuellement L du 16. 3. 1998 sur les communes; RSB 170.11]);
 
 e
 
-en statuant sur les plaintes en matière communale (art. 63 ss. de la loi sur l'organisation
-communale [Abrogée, actuellement L du 16. 3. 1998 sur les communes; RSB 170.11] ).
+en statuant sur les recours conformément à l’article 63 de la loi du 23 mai 1989 sur la procédure
+et la juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
 
 Art. 6
 Irrégularités
@@ -110,34 +110,13 @@ Art. 7
 Décisions administratives
 Le préfet édicte des ordonnances, prend les mesures qui s'imposent et accorde des autorisations dans
 les limites de ses attributions légales.
-Art. 8
+Art. 8 [Teneur du 29. 10. 2008]
 Procédure
-1 La procédure doit être conduite d'une manière pratique, simple et rapide.
-2 Avant de prendre une décision (autorisation, approbation, interdiction, instruction, retrait,
-
-assujettissement, désignation d'un représentant de la communauté héréditaire, etc.), le préfet donne aux
-intéressés l'occasion de se prononcer, à moins qu'il n'y ait péril en la demeure.
-3 La décision est en règle générale notifiée par écrit aux intéressés; elle est brièvement motivée dans les
-
-cas prévus par la loi ou si pareille mesure est indiquée.
+La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
 Art. 9
-Plainte
-1 Si la décision est attaquée par voie de plainte (art. 11 de la loi concernant les préfets), la partie adverse
-
-en est informée, et il lui est imparti un délai pour fournir ses observations; le préfet transmet ensuite le
-dossier à l'autorité compétente.
-2 Si le plaignant a demandé l'effet suspensif ou si pareille mesure s'impose, le préfet transmet le dossier
-
-sans délai au président du Conseil-exécutif (art. 11, 2e al., de la loi concernant les préfets).
-3 Il y joint son propre rapport, si pareil mode de procéder permet de mieux établir les faits.
-
+... [Abrogé le 29. 10. 2008]
 Art. 10
-Reprise en considération
-La reprise en considération d'une décision est admise lorsque des raisons importantes la justifient;
-
-demeurent réservées les dispositions légales contraires. L'annulation d'une décision donnant naissance à
-des droits subjectifs n'est admise que si le bénéficiaire y consent ou si la décision a été obtenue grâce à
-des indications inexactes.
+... [Abrogé le 29. 10. 2008]
 Art. 11
 Interdiction
 1 Lorsqu'une personne demande sa propre interdiction ou que l'autorité tutélaire en fait la proposition, le
@@ -153,6 +132,7 @@ président du tribunal, à l'intention du tribunal de district.
 
 l'intéressé, son domicile, ainsi que la disposition légale appliquée. Elle mentionnera, si l'interdit le
 demande, qu'il s'agit d'une interdiction volontaire.
+
 5 Le préfet communique en outre l'interdiction et la levée de l'interdiction d'adultes à l'office de l'état civil
 
 du lieu d'origine (art. 132, ch. 4, de l'ordonnance du 1er juin 1953 sur le service de l'état civil [RS
@@ -162,12 +142,10 @@ Rapport et compte de tutelle
 Le compte du tuteur et son rapport sur la situation personnelle du pupille sont soumis à l'apuration du
 préfet.
 IV. Justice administrative
-Art. 13
+Art. 13 [Teneur du 29. 10. 2008]
 Procédure
-La procédure en matière de litiges de droit administratif est régie par les prescriptions de la loi (art. 16 et
-suivants de la loi sur la justice administrative [Abrogée, actuellement L du 23. 5. 1989 sur la procédure et la
-juridiction administratives; RSB 155.21], art. 66 de la loi sur l'organisation communale [Abrogée, actuellement
-L du 16. 3. 1998 sur les communes; RSB 170.11], etc.).
+La procédure en matière de litiges de droit administratif est régie par les dispositions de la loi sur la
+procédure et la juridiction administratives.
 V. Dossiers et frais
 Art. 14
 Dossiers
@@ -211,6 +189,7 @@ Entraide judiciaire
 1 L'entraide judiciaire est gratuite à l'intention d'autres autorités administratives ou de justice
 
 administrative du canton. Les débours seront indiqués à l'autorité requérante; celle-ci les portera au
+
 compte de ses frais avec les émoluments éventuels.
 2 On n'exigera des autorités d'autres cantons que le remboursement des frais; demeurent réservées les
 
@@ -250,7 +229,6 @@ Entrée en vigueur
 
 concernant les préfets.
 Berne, 23 décembre 1955
-
 Au nom du Conseil-exécutif,
 le président: Gafner
 le chancelier: Schneider
@@ -264,3 +242,7 @@ BL 1993/725; en vigueur dès le 1. 1. 1994
 ROB 02–47 (art. 18); O sur le Comité directeur des préfets et des préfètes; en vigueur dès le 1. 10. 2002
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+
+administratives; en vigueur dès le 1. 1. 2009
