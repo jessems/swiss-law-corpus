@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.100"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3335/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1015"
 format: "pdf"
 ---
@@ -204,9 +204,8 @@ Die Beratungen sind geheim.
 3
 Ohne Bewilligung des Gerichtes sind Bild- und Tonaufnahmen im
 Gerichtsgebäude und bei dessen Zugängen untersagt. Widerhandlungen
-können mit Ordnungsbussen bis 500 Franken geahndet werden. 1)
+können mit Ordnungsbussen bis Fr. 500.– geahndet werden. 1)
 § 15
-1
 Berichterstattungen über Gerichtsverhandlungen durch Presse, Radio
 und Fernsehen müssen sachlich sein und dürfen niemanden unnötig blossstellen.
 2
@@ -216,11 +215,13 @@ zu veröffentlichen.
 3
 Gerichtsberichterstatter, die gegen die für Berichterstattung aufgestellten
 Regeln verstossen, können durch Entscheid des Obergerichtes von den
+1
 
-1) Fassung gemäss Ziffer I./2. der Übergangsverordnung über die Umsetzung der
+1) Fassung
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 315).
+gemäss Ziff. 3. des Gesetzes über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht 18. März 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 414).
 
 4
 
@@ -725,6 +726,7 @@ Gerichtstritt ihn ein Gerichtsschreiber des Obergerichtes oder eines vom Ober- d
 schreibers bei
 gericht bezeichneten Bezirksgerichtes.
 Verhinderung
+
 1) Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen zur Erneuerung der
 
 Justiz vom 19. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 352).
@@ -775,8 +777,11 @@ Die Organisation wird durch ein Reglement festgelegt, das der Kommission für Ju
 rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 243).
 2) Fassung gemäss Ziff. 1 des Gesetzes über Massnahmen zur Erneuerung der
+
 Justiz vom 19. September 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 352).
-3) Fassung gemäss § 50 Abs. 3 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
+3) Fassung gemäss § 50 Abs. 3 des Gesetzes über die Grundzüge des Personal-
+
+rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
 (AGS 2000 S. 243).
 4) Eingefügt durch Gesetz vom 18. Oktober 2005, in Kraft seit 1. März 2006 (AGS
 2006 S. 18).
@@ -789,25 +794,117 @@ Gerichtsorganisationsgesetz
 
 155.100
 
+5. Das Verwaltungsgericht 1)
+§ 67b 2)
+1
+Das Verwaltungsgericht besteht aus voll- oder teilamtlichen und neben- A. Richter
+amtlichen Richtern.
+2
+Die Zahl der Richter und Ersatzrichter wird durch Dekret des Grossen
+Rates bestimmt.
+3
+Die voll- oder teilamtlichen Richter sind Mitglieder des Obergerichtes.
+Stellvertretend können die übrigen Mitglieder des Obergerichtes oder die
+nebenamtlichen Richter und Ersatzrichter, die Juristen sind, beigezogen
+werden.
+4
+Die nebenamtlichen Richter sollen entweder als Juristen die Voraussetzungen von § 67d Satz 2 erfüllen oder solchen Berufen angehören, deren
+Fachkenntnis für die Praxis des Verwaltungsgerichtes erforderlich ist
+(z.B. Architekt, Landwirt, Bücherexperte).
+§ 67c 3)
+Der Grosse Rat wählt die Richter und Ersatzrichter. Aus dem Kreis der B. Bestellung
+Oberrichter am Verwaltungsgericht bezeichnet er den Präsidenten.
+§ 67d 4)
+Für die Richter und Ersatzrichter gelten die in § 4 Abs. 1 aufgestellten C. Wählbarkeit
+Wählbarkeitsvoraussetzungen. Die Mehrzahl muss zudem ein juristisches
+Hochschulstudium abgeschlossen haben oder einen Fähigkeitsausweis zur
+Ausübung des Anwaltsberufes besitzen.
+
+1) Eingefügt
+
+durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+2) Eingefügt durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+3) Eingefügt durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+4) Eingefügt durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+
+15
+
+155.100
+
+Gerichtsorganisationsgesetz
+
+D. Gliederung
+des Verwaltungsgerichtes
+
+§ 67e 1)
+1
+Das Verwaltungsgericht erledigt seine Geschäfte als Gesamtgericht und
+in Kammern mit drei oder fünf Mitgliedern.
+2
+Das Gesamtverwaltungsgericht weist die Richter den Kammern zu und
+wählt deren Präsidenten.
+
+E. Kanzlei
+
+§ 67f 2)
+Das Obergericht stellt Gerichtsschreiber und Kanzlei des Verwaltungsgerichtes.
+
+F. Übrige
+Vorschriften
+
+§ 67g 3)
+Im Übrigen kommen auf das Verwaltungsgericht die Vorschriften über
+die Organisation des Obergerichtes zur Anwendung.
+
 II. Die Aufsicht über die richterlichen Behörden
 1. Die Aufsicht der Gerichtspräsidenten über die
 Friedensrichter
+
+A. Allgemeine
+Aufsicht
+I. Der Gerichtspräsident als Aufsichtsbehörde
+
+II. Berichterstattung der
+Friedensrichter
+
 § 68
 1
-Der Gerichtspräsident beaufsichtigt die Geschäftsführung der Friedens- A. Allgemeine
-Aufsicht
-richter und der Statthalter seines Bezirkes.
-I. Der Gerichts2
-präsident als AufDem Obergericht steht die Oberaufsicht zu.
-sichtsbehörde
-
+Der Gerichtspräsident beaufsichtigt die Geschäftsführung der Friedensrichter und der Statthalter seines Bezirkes.
+2
+Dem Obergericht steht die Oberaufsicht zu.
 § 69
 1
-Die Friedensrichter berichten dem Gerichtspräsidenten alle zwei Jahre II. Berichterstattung der
+Die Friedensrichter berichten dem Gerichtspräsidenten alle zwei Jahre
 über ihre Tätigkeit.
-Friedensrichter
 2
 Die Gerichtspräsidenten berichten dem Obergericht hierüber gesamthaft.
+
+1) Eingefügt
+
+durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+2) Eingefügt durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+3) Eingefügt durch Ziff. II./6. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 356).
+
+16
+
+Gerichtsorganisationsgesetz
+
+155.100
+
 § 70
 Der Gerichtspräsident prüft mindestens alle zwei Jahre die Geschäftsfüh- III. Prüfung der
 Geschäftsführung
@@ -830,28 +927,27 @@ Der Gerichtspräsident kann einem Friedensrichter oder Statthalter wegen II. Dis
 Verletzung von Amtspflichten einen Verweis erteilen oder ihn mit einer strafen
 Massnahmen
 Ordnungsbusse bis 100 Franken belegen.
-
-15
-
-155.100
-
-Gerichtsorganisationsgesetz
-
+2
 Erachtet der Gerichtspräsident eine vorübergehende Einstellung im
 Amte oder eine Amtsenthebung als gerechtfertigt, unterbreitet er die
 Akten dem Bezirksgericht zum Entscheid.
 3
 Der auf Einstellung im Amte oder Amtsenthebung lautende Entscheid
 des Bezirksgerichtes kann innert 20 Tagen mit Beschwerde beim Obergericht angefochten werden.
-2
 
 2. Die Aufsicht des Obergerichtes über die Gerichtspräsidenten und die Bezirksgerichte
-
-A. Allgemeine
+§ 75
+Die Geschäftsführung der Gerichtspräsidenten und der Bezirksgerichte A. Allgemeine
 Aufsicht
+steht unter der Aufsicht des Obergerichtes.
 I. Das
 Obergericht als
 Aufsichtsbehörde
+
+17
+
+155.100
+
 II. Berichterstattung der
 Gerichtspräsidenten und der
 Bezirksgerichte
@@ -863,11 +959,8 @@ IV. Weisungen
 
 V. Richtertagungen
 
-16
+Gerichtsorganisationsgesetz
 
-§ 75
-Die Geschäftsführung der Gerichtspräsidenten und der Bezirksgerichte
-steht unter der Aufsicht des Obergerichtes.
 § 76
 1
 Gerichtspräsidenten und Bezirksgerichte erstatten dem Obergericht alle
@@ -887,22 +980,33 @@ der fachlichen Weiterbildung dienen.
 2
 Richter, Ersatzrichter und Gerichtsschreiber sind verpflichtet, daran teilzunehmen.
 
+§ 80 1)
+B. DisziplinarDas Obergericht eröffnet von Amtes wegen oder auf Beschwerde hin ein
+aufsicht
+Disziplinarverfahren gegen einen Richter, wenn Anzeichen für eine VerI. Einschreiten
+von Amtes wegen letzung von Amtspflichten, insbesondere für eine Rechtsverweigerung
+oder auf Beoder Rechtsverzögerung, vorliegen.
+schwerde hin
+
+II. Disziplinarstrafen und
+Massnahmen
+
+§ 81
+Das Obergericht kann dem fehlbaren Beamten einen Verweis erteilen, ihn
+mit einer Ordnungsbusse bis zu 500 Franken belegen oder in schweren
+Fällen die vorübergehende Einstellung im Amte oder die Amtsenthebung
+anordnen.
+
+1) Fassung gemäss § 50 Abs. 3 des Gesetzes über die Grundzüge des Personal-
+
+rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
+(AGS 2000 S. 243).
+
+18
+
 Gerichtsorganisationsgesetz
 
 155.100
-
-§ 80 1)
-Das Obergericht eröffnet von Amtes wegen oder auf Beschwerde hin ein B. DisziplinarDisziplinarverfahren gegen einen Richter, wenn Anzeichen für eine Ver- aufsicht
-I. Einschreiten
-letzung von Amtspflichten, insbesondere für eine Rechtsverweigerung von Amtes wegen
-oder auf Beoder Rechtsverzögerung, vorliegen.
-schwerde hin
-§ 81
-Das Obergericht kann dem fehlbaren Beamten einen Verweis erteilen, ihn II. Disziplinarund
-mit einer Ordnungsbusse bis zu 500 Franken belegen oder in schweren strafen
-Massnahmen
-Fällen die vorübergehende Einstellung im Amte oder die Amtsenthebung
-anordnen.
 
 3. Die Aufsicht des Grossen Rates über die richterlichen
 Behörden
@@ -937,33 +1041,32 @@ Beschwerde hin
 Der Grosse Rat kann einen Oberrichter bei schwerer Pflichtverletzung II. Amtsenthebung
 seines Amtes entheben.
 
-1) Fassung gemäss § 50 Abs. 3 des Gesetzes über die Grundzüge des Personal-
-
-rechts (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001
-(AGS 2000 S. 243).
-
-17
-
-155.100
-
-Gerichtsorganisationsgesetz
-
 III. Die Justizverwaltung
+§ 86
+Das Obergericht steht der Verwaltung der richterlichen Behörden vor.
 
 A. Stellung des
 Obergerichtes
 
-B. Voranschlag
-und
+§ 87
+Die Erstellung und der Vollzug des jährlichen Voranschlages sowie das B. Voranschlag
+Rechnungswesen richten sich nach dem für die staatliche Verwaltung und
 Rechnungswesen
-I. Geltung des
+geltenden Finanzrecht, soweit sich aus diesem Gesetz nicht etwas anderes I. Geltung des
 staatlichen
+ergibt.
 Finanzrechtes
-
-II. Voranschlag
-a) Erstellung
+§ 88
+Das Obergericht erstellt den Voranschlag der richterlichen Behörden. Es II. Voranschlag
+Erstellung
+beachtet die vom Regierungsrat aufgestellten Richtlinien und holt die a)
 durch das
+Anträge der andern richterlichen Instanzen ein.
 Obergericht
+
+19
+
+155.100
 
 b) Weiterleitung
 an den
@@ -979,17 +1082,17 @@ I. Friedensrichter
 II. Gerichte
 a) Rechnungsführung
 
-§ 86
-Das Obergericht steht der Verwaltung der richterlichen Behörden vor.
-§ 87
-Die Erstellung und der Vollzug des jährlichen Voranschlages sowie das
-Rechnungswesen richten sich nach dem für die staatliche Verwaltung
-geltenden Finanzrecht, soweit sich aus diesem Gesetz nicht etwas anderes
-ergibt.
-§ 88
-Das Obergericht erstellt den Voranschlag der richterlichen Behörden. Es
-beachtet die vom Regierungsrat aufgestellten Richtlinien und holt die
-Anträge der andern richterlichen Instanzen ein.
+b) Rechnungsabschluss;
+Weiterleitung an
+das Finanzdepartement 4)
+
+D. Kostenbeschwerden
+I. Gegen
+Verfügungen des
+Friedensrichters
+
+Gerichtsorganisationsgesetz
+
 § 89
 1
 Das Obergericht leitet den Voranschlag an den Regierungsrat weiter.
@@ -1015,32 +1118,30 @@ Es lässt die Rechnungsführung in angemessenen Abständen überprüfen.
 Es erstattet hierüber dem Obergericht Bericht.
 1
 
+§ 92
+1
+Die Bezirksgerichte und das Obergericht prüfen die ihnen vom Rechnungsführer vorgelegten Jahresrechnungen.
+2
+Die Bezirksgerichte stellen ihre Rechnungen dem Obergericht zu, das sie
+mit seiner Rechnung an das Finanzdepartement 5) weiterleitet.
+§ 93
+Die Verfügungen des Friedensrichters über die Leistung von Kostenvorschüssen und die Festsetzung der Höhe von Kosten sowie die Verweigerung der unentgeltlichen Rechtspflege können innert 20 Tagen von der
+Mitteilung an gerechnet beim Gerichtspräsidenten mit Beschwerde angefochten werden.
+
 1) Heute: Departement Finanzen und Ressourcen
 2) Heute: Departement Finanzen und Ressourcen
 3) Heute: Departement Finanzen und Ressourcen
+4) Heute: Departement Finanzen und Ressourcen
+5) Heute: Departement Finanzen und Ressourcen
 
-18
+20
 
 Gerichtsorganisationsgesetz
 
 155.100
 
-§ 92
-1
-Die Bezirksgerichte und das Obergericht prüfen die ihnen vom Rech- b) Rechnungsabschluss;
-nungsführer vorgelegten Jahresrechnungen.
-Weiterleitung an
-2
-Die Bezirksgerichte stellen ihre Rechnungen dem Obergericht zu, das sie das Finanz- 1)
-departement
-mit seiner Rechnung an das Finanzdepartement 2) weiterleitet.
-§ 93
-Die Verfügungen des Friedensrichters über die Leistung von Kosten- D. Kostenvorschüssen und die Festsetzung der Höhe von Kosten sowie die Verwei- beschwerden
-I. Gegen
-gerung der unentgeltlichen Rechtspflege können innert 20 Tagen von der Verfügungen des
-Mitteilung an gerechnet beim Gerichtspräsidenten mit Beschwerde ange- Friedensrichters
-fochten werden.
 § 94
+1
 Verfügungen und Entscheide des Gerichtspräsidenten oder des Bezirks- II. Gegen Verund
 gerichtes über die Leistung Rückerstattung von Kostenvorschüssen, die fügungen
 Entscheide des
@@ -1052,7 +1153,6 @@ beim Obergericht mit Beschwerde angefochten werden.
 2
 Legt eine Partei gegen einen Entscheid ein ordentliches Rechtsmittel ein,
 ist die Kostenbeschwerde mit diesem zu verbinden.
-1
 
 C. Schlussbestimmungen
 § 95
@@ -1060,32 +1160,30 @@ Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden A. Aufhebun
 von
 Bestimmungen aufgehoben, insbesondere
 Organisationsa) die §§ 1–5 und 118–124 des Gesetzes über Aufstellung und Verfah- gesetzen
-ren der Friedensrichter vom 22. Dezember 1852/5. November 1901 3),
-b) das Gesetz über die Organisation der Bezirksgerichte vom 22. Dezember 1852 4),
-c) das Gesetz über die Organisation des Obergerichtes vom 22. Dezember 1852 1) und die Verordnung über die kommissionelle Behandlung
-der Geschäfte beim Obergericht vom 8. Januar 1952 2).
+ren der Friedensrichter vom 22. Dezember 1852/5. November 1901 1),
+b) das Gesetz über die Organisation der Bezirksgerichte vom 22. Dezember 1852 2),
+c) das Gesetz über die Organisation des Obergerichtes vom 22. Dezember 1852 3) und die Verordnung über die kommissionelle Behandlung
+der Geschäfte beim Obergericht vom 8. Januar 1952 4).
+§ 96
+§ 29 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung) B. Änderung des
+Gesetzes über die
+vom 11. November 1958/24. Januar 1977 5) ist aufgehoben.
+Strafrechtspflege
+§ 97
+Gerichtspräsidenten, Oberrichter, Ersatzrichter des Obergerichtes und C. ÜbergangsGerichtsschreiber, die beim Inkrafttreten dieses Gesetzes im Amt stehen, bestimmungen
+I. Wählbarkeitsaber die Voraussetzungen der Wählbarkeit nach diesem Gesetz nicht voraussetzungen
+erfüllen (§§ 4 Abs. 2 und 3, 41, 63), bleiben im Amt und sind für dieses
+Amt wieder wählbar.
 
-1) Heute: Departement Finanzen und Ressourcen
-2) Heute: Departement Finanzen und Ressourcen
-3) AGS Bd. 1 S. 451
-4) AGS Bd. 1 S. 105
+1) AGS Bd. 1 S. 451
+2) AGS Bd. 1 S. 105
+3) AGS Bd. 1 S. 94
+4) AGS Bd. 4 S. 2
+5) SAR 251.100
 
-19
+21
 
 155.100
-
-Gerichtsorganisationsgesetz
-
-B. Änderung des
-Gesetzes über die
-Strafrechtspflege
-
-§ 96
-§ 29 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung)
-vom 11. November 1958/24. Januar 1977 3) ist aufgehoben.
-
-C. Übergangsbestimmungen
-I. Wählbarkeitsvoraussetzungen
 
 II. Dekret über
 die Organisation
@@ -1097,15 +1195,11 @@ Disziplinarverfahren
 
 D. Inkrafttreten
 
-§ 97
-Gerichtspräsidenten, Oberrichter, Ersatzrichter des Obergerichtes und
-Gerichtsschreiber, die beim Inkrafttreten dieses Gesetzes im Amt stehen,
-aber die Voraussetzungen der Wählbarkeit nach diesem Gesetz nicht
-erfüllen (§§ 4 Abs. 2 und 3, 41, 63), bleiben im Amt und sind für dieses
-Amt wieder wählbar.
+Gerichtsorganisationsgesetz
+
 § 98
 Das Dekret über die Organisation des Bezirksgerichtes Bremgarten vom
-1. Juli 1980 4) bleibt bis zu seiner Aufhebung durch Beschluss des Grossen
+1. Juli 1980 1) bleibt bis zu seiner Aufhebung durch Beschluss des Grossen
 Rates in Kraft.
 § 99
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Disziplinarverfahren werden nach bisherigem Recht zu Ende geführt.
@@ -1114,12 +1208,9 @@ Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
 in Kraft gesetzt und in der Gesetzessammlung publiziert.
 
 Angenommen in der Volksabstimmung vom 1. Dezember 1985.
-Inkrafttreten: 1. Januar 1988 5)
+Inkrafttreten: 1. Januar 1988 2)
 
-1) AGS Bd. 1 S. 94
-2) AGS Bd. 4 S. 2
-3) SAR 251.100
-4) SAR 155.330
-5) RRB vom 23. November 1987 (AGS Bd. 12 S. 292).
+1) SAR 155.330
+2) RRB vom 23. November 1987 (AGS Bd. 12 S. 292).
 
-20
+22
