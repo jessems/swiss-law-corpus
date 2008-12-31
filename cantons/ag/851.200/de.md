@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/30/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -891,11 +891,10 @@ Beschwerde beim Bezirksamt angefochten werden.
 2
 Die Entscheide des Bezirksamtes können an das Verwaltungsgericht
 weitergezogen werden.
+2bis
+Im Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. 3)
 3
-Die Beschwerdefrist beträgt 20 Tage.
-4
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
-1968 3).
+Die Beschwerdefrist beträgt 30 Tage. 4)
 
 1) Aufgehoben
 
@@ -904,13 +903,25 @@ Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2.
 Mai 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 133).
 2) Aufgehoben durch Ziff. II./2. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
 Kraft seit 1. Januar 2008 (AGS 2007 S. 356).
-3) SAR 271.100
+3) Eingefügt durch Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 373).
+4) Fassung gemäss Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 373).
 
 17
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
+
+Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz,
+VRPG)
+vom
+4. Dezember 2007 1). 2)
+4
 
 Achter Teil
 
@@ -923,7 +934,7 @@ Leistungen
 1
 Mit Busse wird bestraft, wer durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer
 Weise für sich oder andere Leistungen nach diesem Gesetz unrechtmässig
-erwirkt. Gehilfenschaft und Versuch sind strafbar. 1)
+erwirkt. Gehilfenschaft und Versuch sind strafbar. 3)
 2
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches (StGB) betreffend Übertretungen.
 3
@@ -937,7 +948,7 @@ Neunter Teil
 § 60
 1
 Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über
-die Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten
+die Armenfürsorge vom 12. März 1936 4) dauernd durch ihn unterstützten
 Personen mit Aargauer Bürgerrecht.
 2
 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht
@@ -947,19 +958,15 @@ Inkrafttreten geht.
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes beim Regierungsrat
 hängigen Beschwerdeverfahren werden durch diesen zu Ende geführt.
 4
-Die Zuständigkeit zur Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung sowie die Vereinnahmung der daraus resultierenden Geldbeträge verbleiben bezüglich jener
-Leistungen, deren Kosten der Kanton getragen hat, bis zum Ablauf von
-5 Jahren seit Inkrafttreten dieses Gesetzes beim Kanton, wobei der
-Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit
-verbleibt darüber hinaus beim Kanton, wenn
-a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau
-Wohnsitz hat oder
+Die Zuständigkeit zur Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung sowie die Vereinnah1) SAR 271.200
+2) Fassung gemäss Ziff. II./29. des Gesetzes über die Verwaltungsrechtspflege
 
-1) Fassung gemäss Ziffer I./18. der Übergangsverordnung über die Umsetzung der
-
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom
-22. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 332).
-2) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 373).
+3) Fassung gemäss Ziff. 15. des Gesetzes über die Umsetzung der neuen
+Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 18. März 2008,
+in Kraft seit 1. Januar 2009 (AGS 2008 S. 419).
+4) AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11
 S. 26)
 
 18
@@ -968,9 +975,14 @@ Sozialhilfe- und Präventionsgesetz (SPG)
 
 851.200
 
-b)
-
-der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
+mung der daraus resultierenden Geldbeträge verbleiben bezüglich jener
+Leistungen, deren Kosten der Kanton getragen hat, bis zum Ablauf von
+5 Jahren seit Inkrafttreten dieses Gesetzes beim Kanton, wobei der
+Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit
+verbleibt darüber hinaus beim Kanton, wenn
+a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau
+Wohnsitz hat oder
+b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine
 pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 5
 Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben
@@ -990,7 +1002,8 @@ werden.
 Aufhebung
 Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 und Änderung
-a) das Sozialhilfegesetz vom 2. März 1982 2) mit Ausnahme der §§ 42 bisherigen Rechts
+2)
+a) das Sozialhilfegesetz vom 2. März 1982 mit Ausnahme der §§ 42 bisherigen Rechts
 und 44;
 b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche
 Vorsorge
@@ -1003,29 +1016,26 @@ c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
 Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt
 geändert:
 Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
+Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1) wird wie folgt geändert:
 3
-
-Text im betreffenden Erlass eingefügt.
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
-vom 27. März 1911 1) wird wie folgt geändert:
-4
 
 1) Heute: Departement Gesundheit und Soziales
 2) AGS Bd. 11 S. 13; 1995 S. 146 (SAR 851.100)
 3) AGS Bd. 3 S. 479; Bd. 5 S. 303 (SAR 855.100)
 4) AGS Bd. 2 S. 128; Bd. 10 S. 310 (SAR 853.100)
 5) AGS Bd. 12 S. 533; 1995 S. 146; 1996 S. 44; 1999 S. 372, 393 (SAR 301.100)
-6) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
-
-S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
-242 (SAR 271.100)
 
 19
 
 851.200
 
 Sozialhilfe- und Präventionsgesetz (SPG)
+
+Text im betreffenden Erlass eingefügt.
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB)
+vom 27. März 1911 2) wird wie folgt geändert:
+
+4
 
 Text im betreffenden Erlass eingefügt.
 
@@ -1048,12 +1058,15 @@ Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu publizi
 Inkrafttretens.
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 2)
+Inkrafttreten: 1. Januar 2003 3)
 
-1) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
+1) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
 
+S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120; 2000 S.
+242 (SAR 271.100)
+2) AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305,
 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S.
 116, 367 (SAR 210.100)
-2) RRB vom 6. März 2002 (AGS 2002 S. 275)
+3) RRB vom 6. März 2002 (AGS 2002 S. 275)
 
 20
