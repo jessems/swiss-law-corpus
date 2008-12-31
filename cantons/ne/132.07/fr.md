@@ -1,328 +1,356 @@
 ---
 jurisdiction: "NE"
 number: "132.07"
-title: "Arrêté fixant les taxes perçues en matière de police des étrangers"
+title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55712/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/55714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10497"
 format: "pdf"
 ---
 
 132.07
-18
-décembre
-2002
+13
+mai
+2009
 
 Arrêté
-fixant les taxes perçues en matière de police des étrangers
-
-Etat au
-24 mai 2006
+concernant les émoluments perçus en application de la loi
+fédérale sur les étrangers (Aem-LEtr)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
-mars 19311);
-vu l'ordonnance du Conseil fédéral sur les taxes perçues en application de la
-loi fédérale sur le séjour et l'établissement des étrangers (Tarif des taxes
-LSEE), du 20 mai 19872);
-vu l'ordonnance fédérale sur la remise de documents de voyage à des
-étrangers (ODV), du 11 mai 19993);
+vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et
+la Communauté européenne et ses Etats membres, d’autre part, sur la libre
+circulation des personnes (accord sur la libre circulation des personnes;
+ALCP), ainsi que la Convention du 4 janvier 1960 instituant l’Association
+européenne de Libre-Echange (Convention instituant l’AELE) et les accords
+d'association à Schengen;
+vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 20051);
+vu l’ordonnance fédérale sur les émoluments perçus en application de la loi sur
+les étrangers (Tarif sur les émoluments LEtr, Oem-LEtr), du 24 octobre 20072);
+vu l’ordonnance fédérale sur l’établissement de documents de voyage pour
+étrangers (ODV), du 27 octobre 20043);
 vu la loi concernant les émoluments, du 10 novembre 19204);
-vu la loi sur le contrôle des habitants, du 3 février 19985);
-sur la proposition de la conseillère d'Etat, cheffe du Département des finances
-et des affaires sociales, et du conseiller d'Etat, chef du Département de
-l'économie publique,
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
-But de l'arrêté
+But
 
-Article premier Le présent arrêté fixe les taxes et émoluments requis pour
-les prestations fournies notamment en application de la LSEE et de l'accord,
-du 21 juin 1999, entre la Communauté européenne et ses Etats membres,
-d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des
-personnes, ainsi que de l'accord, du 21 juin 2001, amendant la convention
-instituant l'Association européenne de libre-échange (AELE).
-
-Autorités
-compétentes
-1. Service des
-étrangers
-
-Art. 2 1Le service des étrangers est chargé de la perception des taxes et
-émoluments prévus par le présent arrêté, notamment par l'intermédiaire du
-contrôle des habitants, sous réserve de l'article 3.
+Article premier 1Le présent arrêté fixe les émoluments et les débours perçus
+par le service des migrations pour les décisions et prestations fournies en
+application de la LEtr et de l'ALCP, ainsi que de la Convention instituant l’AELE
+et des accords d’association à Schengen.
 2
 
-Il fixe le mode de paiement et règle les cas spéciaux.
+Demeurent réservés les émoluments perçus pour l’octroi d’autorisations en
+matière de main-d'œuvre étrangère.
 
-2. OPRA
+Emoluments
+a) assujettissement
 
-Art. 3 1L'office de la procédure d'asile du service de l'asile et des réfugiés (ciaprès: l'OPRA) est chargé de la perception des taxes et émoluments dus par
-les requérants d'asile (livret N), les personnes admises à titre provisoire (livret
-F) et les personnes à protéger (livret S), notamment par l'intermédiaire du
-contrôle des habitants.
+Art. 2 1La personne qui sollicite une prestation au sens de l'article premier est
+tenue d'acquitter un émolument. Les débours sont calculés à part.
 2
 
-Il fixe le mode de paiement et règle les cas spéciaux.
+Les personnes ayant présenté une demande en faveur d'un ressortissant
+étranger en répondent solidairement avec ce dernier.
+3
 
-FO 2002 No 97
+Lorsque plusieurs personnes requièrent ensemble une même prestation, leur
+responsabilité est solidaire.
+
+b) calcul
+
+Art. 3
+
+1
+
+Les émoluments fixés à l'article 9 sont individuels.
+
+2
+
+Lorsqu'un émolument comprend un minimum et un maximum, il est fixé en
+fonction du temps consacré.
+
+o
+
+FO 2009 N 19
 1)
 RS 142.20
 2)
-RS 142.241
+RS 142.209
 3)
 RS 143.5
 4)
 RSN 152.150
-5)
-RSN 132.0
 
 1
 
 132.07
-3. Autorités de
-recours
+c) encaissement
 
-Art. 4 Les émoluments prélevés par les autorités de recours dans le domaine
-de la police des étrangers le sont conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+Art. 4 1Les émoluments peuvent être
+remboursement ou au moyen d’une facture.
 
-Taxes
+perçus
 
-Art. 5
-à:
+d’avance,
 
-1
-
-Les taxes cantonales dues par les ressortissants étrangers s'élèvent
-Fr.
-
-a) pour l'autorisation habilitant à délivrer un visa ou pour
-l'assurance d'une autorisation ...............................................
-b) pour l'autorisation de séjour de courte durée,
-de séjour ou pour frontalier, ou son renouvellement .............
-c) pour l'autorisation d'établissement ........................................
-d) pour la prolongation de la validité du livret pour étrangers
-établis ...................................................................................
-e) pour la prolongation du délai pendant lequel l'autorisation
-d'établissement d'un étranger séjournant hors de Suisse
-demeure valable ...................................................................
-f) pour l'autorisation de changement de canton (décision
-interne) ..................................................................................
-g) pour la modification du livret pour étrangers .........................
-h) pour le remplacement du livret pour étrangers .....................
-i) pour l'autorisation de prise d'emploi, de changement de
-place ou de profession (décisions internes) .........................
-j) pour l'assentiment au sens de l'article 8, alinéa 2,
-LSEE .....................................................................................
-k) pour le changement d'adresse à l'intérieur de la commune
-de domicile ............................................................................
-l) pour le changement des adresses d'un frontalier .................
-m) pour la demande d'un extrait du casier judiciaire ..................
-n) pour une décision d'expulsion, de suspension provisoire ou
-de levée d'une décision d'expulsion ......................................
-o) pour un avertissement, une menace d'expulsion ou de
-renvoi ....................................................................................
-p) pour la délivrance d'un sauf-conduit .....................................
-q) pour l'établissement d'une attestation, par page ...................
-r) pour l'examen et l'approbation d'une déclaration de garantie
-s) pour un visa de retour ou la modification d'un visa délivré
-par le service des étrangers, par l'Office fédéral des
-étrangers ou par une représentation diplomatique ou
-consulaire suisse ..................................................................
-t) pour les autres décisions ......................................................
-u) pour le traitement des demandes visant à l'obtention de
-documents de voyage pour étrangers sans papiers délivrés
-par l'Office fédéral des réfugiés ............................................
-v) pour le traitement d'une demande d'information ...................
-2
-
-65.–
-65.–
-65.–
-65.–
-
-65.–
-65.–
-65.–
-65.–
-65.–
-65.–
-25.–
-25.–
-25.–
-50.– à 300.–
-50.– à 100.–
-50.–
-20.–
-20.–
-
-36.–
-20.– à 100.–
-
-50.–
-20.– à 50.–
-
-Pour les enfants célibataires de moins de 18 ans, la taxe selon l'alinéa 1,
-lettres a à j, s'élève à 30 francs et à 12 fr. 50 pour les lettres k à m.
-6)
+contre
 
 2
 
-RSN 152.130
+Le service des migrations fixe le mode de paiement.
 
-132.07
-3
+d) réduction ou
+suppression
 
-Si des ressortissants étrangers, qui peuvent se prévaloir des dispositions de
-l'accord, du 21 juin 1999, entre la Communauté européenne et ses Etats
-membres, d'une part, et la Confédération suisse, d'autre part, sur la libre
-circulation des personnes, ainsi que de l'accord, du 21 juin 2001, amendant la
-Convention instituant l'AELE, produisent une assurance d'autorisation (al. 1,
-let. a), une autorisation de séjour de courte durée, de séjour ou
-d'établissement leur sera délivrée gratuitement.
-Taxes OPRA
+Art. 5 Si des circonstances particulières le justifient, le service des migrations
+peut réduire ou supprimer les émoluments prélevés en vertu du présent arrêté,
+sur présentation d'une demande motivée.
 
-Art. 6
-
-1
-
-Les taxes perçues par l'OPRA s'élèvent à:
-Fr.
-
-a) pour le premier établissement d'un livret pour requérant
-d'asile (livret N) pour 6 mois .................................................
-b) pour la prolongation d'un livret pour requérant d'asile (livret
-N) pour 6 mois ......................................................................
-c) pour l'admission provisoire (livret F) ......................................
-d) pour la prolongation de l'admission provisoire (livret F) ........
-...............................................................................................
-e) pour le premier établissement d'un livret pour personnes à
-protéger (livret S) ...................................................................
-f) pour la prolongation d'un livret pour personnes à protéger
-(livret S) ................................................................................
-g) pour la modification d'un livret pour étrangers N, F
-ou S ......................................................................................
-h) pour un changement de canton .............................................
-i) pour le remplacement d'un livret pour étrangers N,
-F ou S ...................................................................................
-j) pour l'autorisation de prise d'emploi ou de changement de
-place ou de profession (décisions internes) .........................
-k) pour un assentiment ..............................................................
-l) pour la modification d'une adresse à l'intérieur de la
-commune de domicile ...........................................................
-
-32.50
-32.50
-65.–
-65.–
-
-65.–
-65.–
-65.–
-65.–
-65.–
-65.–
-65.–
-25.–
-
-2
-
-Pour les enfants célibataires de moins de 18 ans, la taxe s'élève à:
-
-a) selon l'alinéa 1, lettre a .........................................................
-b) selon l'alinéa 1, lettre l ..........................................................
-c) dans les autres cas ...............................................................
-
-15.–
-12.50
-30.–
-
-3
-
-L'OPRA peut percevoir un émolument de 10 à 50 francs pour une attestation,
-une information écrite ou un préavis.
-Répartition des
+e) répartition des
 taxes Etatcommunes
 
-Art. 7 Les communes de domicile ont droit, après déduction de la taxe pour le
-traitement des données dans le Registre central des étrangers, à la moitié du
-produit des taxes perçues conformément aux lettres b à g, k et l de l'alinéa 1
-de l'article 5, ainsi qu'aux lettres b à d, f à h et l de l'alinéa 1 de l'article 6.
+Art. 6 Après déduction de l'émolument pour le traitement des données dans
+SYMIC dû à l'Office fédéral des migrations, les communes de domicile ont droit
+à la moitié du produit des émoluments perçus conformément aux lettres b à h
+et m de l'article 9.
 
-Communes, taxe
+f) communes,
+émolument
 d'annonce
 
-Art. 8 Les communes peuvent percevoir une taxe d'annonce de 20 francs au
-maximum.
+Art. 7 Les communes peuvent percevoir un émolument d'annonce de
+20 francs au maximum.
 
-Réduction ou
-suppression des
-taxes
+Débours
 
-Art. 9 Le service des étrangers et l'OPRA peuvent réduire ou supprimer la
-taxe si l'assujetti est dans le besoin ou pour justes motifs.
+Art. 8 1Sont réputés débours les frais supplémentaires afférents à une
+prestation donnée, notamment:
+– les honoraires d'experts et du médecin-conseil et les indemnités versées
+aux traducteurs et aux interprètes;
+– les frais des investigations effectuées à l'étranger;
+– et les frais afférents aux travaux exécutés par des tiers.
+2
+
+Les frais de port, de téléphone ou de fax sont facturés selon les frais effectifs
+et les photocopies au tarif de un franc par page.
+
+Montant des
+émoluments
+
+Art. 9 1Les émoluments perçus par le service des migrations sont les
+suivants:
+Fr.
+
+2
+
+a) autorisation habilitant à délivrer un visa ou une assurance
+d’autorisation ............................................................................
+
+95.–
+
+b) octroi, renouvellement ou prolongation d'une autorisation de
+séjour de courte durée, de séjour, ou pour frontalier.................
+
+95.–
+
+c) autorisation de prise d'emploi, de changement de canton, de
+place ou de profession .............................................................
+
+95.–
+
+d) octroi d’une autorisation d’établissement ..................................
+
+95.–
+
+e) prolongation de la validité du livret pour étrangers établis.........
+
+65.–
+
+f) prolongation du délai pendant lequel l’autorisation
+d’établissement d’un étranger séjournant hors de Suisse
+demeure valable.......................................................................
+
+65.–
+
+g) octroi ou prolongation du livret pour personne admise à titre
+provisoire, requérant d'asile ou personne à protéger ................
+
+65.–
+
+h) toute autre modification du livret pour étrangers .......................
+
+65.–
+
+i) remplacement (duplicata) du livret pour étrangers ou du titre
+de séjour ..................................................................................
+
+65.–
+
+132.07
+j) autorisation de prise d’emploi ou de changement de canton,
+de place ou de profession pour les personnes admises à titre
+provisoire ou les requérants d’asile ..........................................
+
+65.–
+
+k) visa de catégorie D ou des catégories D et C délivré en
+Suisse par le service des migrations ........................................
+
+60 euros
+
+l) changement d’adresse dans le système d’information central
+sur la migration (SYMIC) ..........................................................
+
+25.–
+
+m) changement d’adresse à l'intérieur de la commune de
+domicile et changement d’adresse d'un frontalier ....................
+
+25.–
+
+n) demande d’un extrait du casier judiciaire..................................
+
+25.–
+
+o) traitement de demande visant à l’obtention de documents de
+voyage et de visas de retour pour étrangers délivrés par
+l’Office fédéral des migrations ..................................................
+
+20.–
+
+2
+
+Les ressortissants étrangers célibataires de moins de 18 ans paient les
+émoluments suivants:
+Fr.
+
+Ressortissants
+CE/AELE
+
+a) pour les émoluments s'élevant à 95 francs et à 65 francs.........
+
+30.–
+
+b) pour les émoluments visés à l’alinéa 1, lettres m et n ...............
+
+12.50
+
+Art. 10 1Les ressortissants étrangers, qui peuvent se prévaloir des
+dispositions de l’accord sur la libre circulation des personnes ou de la
+Convention instituant l’AELE, paient un émolument de 65 francs au maximum
+pour les prestations visées à l'article 9, alinéa 1, lettres a, b et c.
+2
+
+Si des ressortissants étrangers, qui peuvent se prévaloir des dispositions de
+l’accord sur la libre circulation des personnes ou de la Convention instituant
+l’AELE, produisent une assurance d’autorisation (art. 9, al. 1, let. a), une
+autorisation de séjour de courte durée, de séjour ou d’établissement leur est
+délivrée gratuitement.
+
+Autres décisions
+
+Art. 11 1Pour les autres décisions ou prestations du service des migrations,
+les émoluments suivants sont perçus :
+Fr.
+a) refus d'une autorisation ............................................................
+
+60.– à 350.–
+
+b) avertissement (menace) de refus de renouvellement, de
+prolongation et de révocation d'une autorisation ainsi que de
+renvoi ......................................................................................
+
+60.– à 150.–
+
+c) refus de renouvellement ou de prolongation d'une
+autorisation, révocation d'une autorisation ou décision de
+renvoi .......................................................................................
+
+60.– à 350.–
+
+d) suspension provisoire de la décision de renvoi.........................
+
+65.–
+
+e) refus d'octroi du délai pendant lequel l’autorisation
+d’établissement d’un étranger séjournant hors de Suisse
+demeure valable.......................................................................
+
+65.–
+
+f) autres décisions .......................................................................
+
+60.– à 250.–
+
+g) délivrance d'un sauf-conduit ....................................................
+
+50.–
 
 3
 
 132.07
-Garantie
+h) prolongation du délai de départ ................................................
 
-Art. 10 1Les étrangers dépourvus de pièces de légitimation nationales
-reconnues et valables et âgés de moins de 70 ans sont tenus de fournir une
-garantie en espèces afin d'assurer l'exécution des obligation de droit public qui
-leur incombent ainsi que l'observation des conditions qui leur sont imposées.
+50.–
+
+i) traitement d'une demande d'information ...................................
+
+20.– à 50.–
+
+j) examen et approbation d'une déclaration de garantie ..............
+
+20.–
+
+k) établissement d'une attestation ................................................
+
+20.–
+
+l) prestations effectuées sur demande en dehors des heures
+normales d’ouverture des bureaux ...........................................
+
+60.–
+
 2
 
-La garantie est de 8000 francs; elle est de 11.000 francs si l'étranger est
-marié et si l'épouse est dépourvue elle-même d'une pièce de légitimation
-nationale reconnue et valable.
-3
+Les décisions de reconsidération, les refus de reconsidération et les
+reconsidérations irrecevables sont soumises aux mêmes émoluments que
+ceux applicables aux demandes initiales.
 
-Le service des étrangers fixe les modalités de paiement de la garantie.
+Droit fédéral
 
-Dépôt de la
-garantie
+Art. 12 Pour le surplus, l'ordonnance fédérale sur les émoluments perçus en
+application de la loi sur les étrangers est applicable.
 
-Art. 117) 1Les dépôts de garantie effectués en vertu de l'article 10 du présent
-arrêté sont gérés par le Département de la justice, de la sécurité et des
-finances.
-2
+Exécution
 
-Pour couvrir les frais de gérance, l'Etat perçoit chaque année une taxe égale
-à 0,5% du montant versé, mais de 26 francs au maximum.
-3
+Art. 13 Le Département de l'économie est chargé de l'exécution du présent
+arrêté.
 
-Les dépôts de garantie ne peuvent être retirés qu'avec l'autorisation du
-service des étrangers; lors de l'établissement du décompte final, il est perçu
-une taxe d'un montant égal à celui de la dernière taxe annuelle de gérance.
-Art. 12 Pour le surplus, l'ordonnance fédérale sur les taxes perçues en
-application de la loi fédérale sur le séjour et l'établissement des étrangers, du
-20 mai 1987, est applicable.
 Abrogation
 
-Art. 13 L'arrêté fixant les taxes perçues en matière de police des étrangers,
-du 27 novembre 20028), est abrogé.
+Art. 14 L'arrêté fixant les taxes perçues en matière de police des étrangers,
+du 18 décembre 20025), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 14
+Art. 15
+2009.
 
 1
 
-Le présent arrêté entre en vigueur le 1er janvier 2003.
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-8)
+5)
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-FO 2002 N° 91
+FO 2002 N° 97
