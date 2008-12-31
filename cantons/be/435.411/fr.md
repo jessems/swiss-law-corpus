@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114521/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -570,9 +570,9 @@ l'instruction publique;
 
 l
 
-nomme le recteur ou la rectrice;
+engage le recteur ou la rectrice; [Teneur du 2. 4. 2008]
 
-m nomme les responsables de département;
+m engage les responsables de département; [Teneur du 2. 4. 2008]
 n
 
 édicte les règlements d'études et d'examens;
@@ -874,7 +874,7 @@ diplôme;
 
 c
 
-prend connaissance du rapport sur la mise en uvre de la convention de prestations de la Haute
+prend connaissance du rapport sur la mise en œuvre de la convention de prestations de la Haute
 école spécialisée bernoise.
 
 2 Il règle par voie d'ordonnance en particulier
@@ -924,13 +924,11 @@ conseil de l'école, de la direction de l'école ainsi que du recteur ou de la r
 2 Recours peut être formé auprès de la commission de recours de la Haute école spécialisée bernoise
 
 contre les autres décisions rendues en vertu de la présente loi.
-3 Recours peut être formé auprès de la Direction de l'instruction publique contre les décisions sur recours
+3 Recours peut être formé auprès du Tribunal administratif contre les décisions sur recours émanant de la
 
-émanant de la commission de recours. La Direction de l'instruction publique statue en dernier ressort, pour
-autant que le recours de droit administratif ne soit pas recevable en vertu de la loi sur la procédure et la
-
-juridiction administratives.
+commission de recours. [Teneur du 10. 4. 2008]
 4 Le grief d'inopportunité n'est pas recevable dans les recours formés contre des résultats d'examen.
+
 5 Le Conseil-exécutif édicte les dispositions concernant l'organisation de la commission de recours et la
 
 désignation de ses membres.
@@ -993,6 +991,7 @@ l'alinéa 2.
 
 responsables actuels continuent de mettre à disposition leurs immeubles dans des proportions
 inchangées, à des conditions inchangées et dans un état conforme aux besoins de l'exploitation.
+
 Art. 65
 Projet particulier de reprise
 Si aucun accord n'est trouvé pour la cantonalisation d'ici à fin 2006, le Conseil-exécutif soumet au Grand
@@ -1044,8 +1043,8 @@ Les actes législatifs suivants sont abrogés :
 1. loi cantonale du 6 novembre 1996 sur les hautes écoles spécialisées (LCHES) (RSB 435.411),
 2. décret du 16 juin 1997 sur les principes régissant la rémunération des collaborateurs et des
 collaboratrices des hautes écoles spécialisées cantonales (DHES) (RSB 435.412).
-
 Art. 71
+
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, le 19 juin 2003
@@ -1065,3 +1064,7 @@ ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); e
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
+2.4.2008 L
+ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
