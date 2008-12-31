@@ -3,256 +3,194 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/3894/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
-format: "pdf"
+format: "lexwork"
 ---
 
 150.300
 
 Unvereinbarkeitsgesetz
-Vom 29. November 1983
+
+Vom 29.11.1983 (Stand 01.01.2009)
 
 Der Grosse Rat des Kantons Aargau,
+
 gestützt auf §§ 69 Abs. 3 und 4, 130 Abs. 2 und 132 Abs. 2 der Kantonsverfassung,
+
 beschliesst:
 
-A. Verwandtenausschluss
-§ 1
-1
-Verwandte und Verschwägerte bis und mit dem 2. Grade, Ehegatten, Verwandtschaft
-ausschlieseingetragene Partner sowie Ehegatten und eingetragene Partner von in
-sendem Grade
-1)
-Geschwistern dürfen nicht Mitglieder der gleichen Behörde sein.
-2
-Der gleiche Verwandtenausschluss gilt auch zwischen
-a) Regierungsräten und Staatsschreiber,
-b) Regierungsräten und Bezirksamtmännern sowie deren Stellvertretern,
-c) Bezirksamtmännern und deren Stellvertretern,
-d) 2) Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des Kantons,
-e) Richtern und Gerichtsschreibern sowie deren Stellvertretern,
-f) Gemeinderäten und Mitgliedern der Finanzkommission,
-g) Gemeindeammann und Gemeindeschreiber sowie dessen Stellvertreter.
-3
-Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den
-Ausschlussgrund der Schwägerschaft nicht auf. 3)
-1) Fassung gemäss Ziff. I. / 2. des Gesetzes über die Anpassungen der kantonalen
+# 1. Verwandtenausschluss
 
-Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
-2008 (AGS 2007 S. 317).
-2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
-(AGS 2005 S. 199).
-3) Fassung gemäss Ziff. I. / 2. des Gesetzes über die Anpassungen der kantonalen
-Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
-2008 (AGS 2007 S. 317).
+###### § 1 Verwandtschaft in ausschliessendem Grade
 
-1
+<sup>1</sup> Verwandte und Verschwägerte bis und mit dem 2. Grade, Ehegatten, eingetragene Partner sowie Ehegatten und eingetragene Partner von Geschwistern dürfen nicht Mitglieder der gleichen Behörde sein. \*
 
-150.300
+<sup>2</sup> Der gleiche Verwandtenausschluss gilt auch zwischen
 
-Unvereinbarkeitsgesetz
+- a) Regierungsräten und Staatsschreiber,
+- b) Regierungsräten und Bezirksamtmännern sowie deren Stellvertretern,
+- c) Bezirksamtmännern und deren Stellvertretern,
+- d) \* Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des Kantons,
+- e) Richtern und Gerichtsschreibern sowie deren Stellvertretern,
+- f) Gemeinderäten und Mitgliedern der Finanzkommission,
+- g) Gemeindeammann und Gemeindeschreiber sowie dessen Stellvertreter.
 
-4
+<sup>3</sup> Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den Ausschlussgrund der Schwägerschaft nicht auf. \*
 
-Personenbezeichnungen
+<sup>4</sup> Der Grosse Rat kann in Härtefällen Ausnahmen bewilligen.
 
-Behörden
+###### § 1a \* Personenbezeichnungen
 
-Vorgehen bei
-Verwandtenausschluss
+<sup>1</sup> Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
-Der Grosse Rat kann in Härtefällen Ausnahmen bewilligen.
+###### § 2 Behörden
 
-§ 1a 1)
-Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich
-auf beide Geschlechter.
-§ 2
-Behörden im Sinne dieses Gesetzes sind die Kollegialorgane mit Entscheidungsbefugnissen, ausgenommen der Grosse Rat und der Einwohnerrat.
-§ 3
-Werden bei einer Gesamterneuerungswahl im ersten Wahlgang Verwandte in ausschliessendem Grade in die gleiche Behörde gewählt und
-erklären diese die Annahme der Wahl, so gilt diejenige Person als
-gewählt, die am meisten Stimmen auf sich vereinigt hat. Bei Stimmengleichheit entscheidet das Los.
-2
-Wird in einem nachfolgenden Wahlgang oder in einer Ersatzwahl eine
-mit einem Mitglied in ausschliessendem Grade verwandte Person in die
-gleiche Behörde gewählt, so kann sie das Amt nur ausüben, wenn das
-Mitglied auf sein Amt verzichtet.
-3
-Bei einem Verwandtschaftsverhältnis gemäss § 1 Abs. 2 gilt das übergeordnete Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die weitere Ausübung seines Amtes.
-1
+<sup>1</sup> Behörden im Sinne dieses Gesetzes sind die Kollegialorgane mit Entscheidungsbefugnissen, ausgenommen der Grosse Rat und der Einwohnerrat.
 
-B. Weitere Unvereinbarkeiten
+###### § 3 Vorgehen bei Verwandtenausschluss
 
-Grosser Rat
+<sup>1</sup> Werden bei einer Gesamterneuerungswahl im ersten Wahlgang Verwandte in ausschliessendem Grade in die gleiche Behörde gewählt und erklären diese die Annahme der Wahl, so gilt diejenige Person als gewählt, die am meisten Stimmen auf sich vereinigt hat. Bei Stimmengleichheit entscheidet das Los.
 
-§ 4 2)
-Dem Grossen Rat können nicht angehören:
-a) Personen, die in einem öffentlichrechtlichen Dienstverhältnis des
-kantonalen Rechts stehen; ausgenommen sind die Lehrkräfte der
-Volksschule, die Aushilfsmitarbeiter, die Praktikanten sowie die in
-Teilzeit angestellten Mitarbeiter mit einem Pensum von 20 % und
-weniger,
-b) Bezirksamtmänner und ihre Stellvertreter,
+<sup>2</sup> Wird in einem nachfolgenden Wahlgang oder in einer Ersatzwahl eine mit einem Mitglied in ausschliessendem Grade verwandte Person in die gleiche Behörde gewählt, so kann sie das Amt nur ausüben, wenn das Mitglied auf sein Amt verzichtet.
 
-1) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+<sup>3</sup> Bei einem Verwandtschaftsverhältnis gemäss § 1 Abs. 2 gilt das übergeordnete Behördemitglied als gewählt, es sei denn, dieses verzichte ausdrücklich auf die weitere Ausübung seines Amtes.
 
-(AGS 2005 S. 199).
-2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+# 2. Weitere Unvereinbarkeiten
 
-(AGS 2005 S. 199).
+###### § 4 \* Grosser Rat
 
-2
+<sup>1</sup> Dem Grossen Rat können nicht angehören:
 
-Unvereinbarkeitsgesetz
+- a) Personen, die in einem öffentlichrechtlichen Dienstverhältnis des kantonalen Rechts stehen; ausgenommen sind die Lehrkräfte der Volksschule, die Aushilfsmitarbeiter, die Praktikanten sowie die in Teilzeit angestellten Mitarbeiter mit einem Pensum von 20 % und weniger,
+- b) Bezirksamtmänner und ihre Stellvertreter,
+- c) Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen sowie der Bezirks-, Arbeits- und Jugendgerichte.
 
-c)
+###### § 5 Verwaltungsbehörden a) Gemeinderat
 
-150.300
+<sup>1</sup> Das Amt als Gemeinderat sowie die Tätigkeit des Gemeindeschreibers und dessen Stellvertreters können nicht gleichzeitig ausüben:
 
-Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen sowie der Bezirks-, Arbeits- und Jugendgerichte.
+- a) die Mitglieder des Regierungsrates und der Staatsschreiber,
+- b) \* die Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen und die Mitglieder sowie Gerichtsschreiber der Bezirks-, Arbeits- und Jugendgerichte,
+- c) der Bezirksamtmann und sein Stellvertreter, der Friedensrichter und sein Statthalter.
 
-§ 5
-Das Amt als Gemeinderat sowie die Tätigkeit des Gemeindeschreibers Verwaltungsbehörden
-und dessen Stellvertreters können nicht gleichzeitig ausüben:
-a) Gemeinderat
-a) die Mitglieder des Regierungsrates und der Staatsschreiber,
-b) 1) die Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und
-Schätzungskommissionen und die Mitglieder sowie Gerichtsschreiber
-der Bezirks-, Arbeits- und Jugendgerichte,
-c) der Bezirksamtmann und sein Stellvertreter, der Friedensrichter und
-sein Statthalter.
-2
-Mit dem Amte eines Mitgliedes des Gemeinderates sind zusätzlich nicht
-vereinbar die Tätigkeit als Finanzverwalter sowie Arbeitsverhältnisse von
-Mitarbeitern der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr als 20 %. 2)
-1
+<sup>2</sup> Mit dem Amte eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar die Tätigkeit als Finanzverwalter sowie Arbeitsverhältnisse von Mitarbeitern der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
 
-§ 6 3)
-Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder b) Finanzdes Gemeinderates, Mitarbeiter der Gemeinde oder von Gemeindeanstal- kommission
-ten sein. Die Führung des Aktuariates durch einen Mitarbeiter ist zulässig.
-§ 7
-Die gleiche Person darf nicht gleichzeitig Mitglied von Schulbehörden c) Schulbehörden
-sein, die einander unter- oder übergeordnet sind.
-2
-Die Mitglieder des Erziehungsrates dürfen keiner anderen Schulbehörde
-angehören.
-3
-Die Unvereinbarkeit gilt nicht für den Vorsteher des Erziehungsdepartementes 4), soweit er anderen Schulbehörden von Amtes wegen angehört.
-4
-Die Lehrer aller Stufen, eingeschlossen die Hilfslehrer 5), dürfen nicht
-Mitglieder der ihnen unmittelbar vorgesetzten Schulbehörde sein.
-1
+###### § 6 \* b) Finanzkommission
 
-1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+<sup>1</sup> Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des Gemeinderates, Mitarbeiter der Gemeinde oder von Gemeindeanstalten sein. Die Führung des Aktuariates durch einen Mitarbeiter ist zulässig.
 
-(AGS 2005 S. 199).
-2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+###### § 7 c) Schulbehörden
 
-(AGS 2005 S. 199).
-3) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+<sup>1</sup> Die gleiche Person darf nicht gleichzeitig Mitglied von Schulbehörden sein, die einander unter- oder übergeordnet sind.
 
-(AGS 2005 S. 199).
-4) Heute: Departement Bildung, Kultur und Sport
-5) Heute: Fachlehrer und Lehrbeauftragte
+<sup>2</sup> Die Mitglieder des Erziehungsrates dürfen keiner anderen Schulbehörde angehören.
 
-3
+<sup>3</sup> Die Unvereinbarkeit gilt nicht für den Vorsteher des Erziehungsdepartementes[^1], soweit er anderen Schulbehörden von Amtes wegen angehört.
 
-150.300
+<sup>4</sup> Die Lehrer aller Stufen, eingeschlossen die Hilfslehrer[^2], dürfen nicht Mitglieder der ihnen unmittelbar vorgesetzten Schulbehörde sein.
 
-Richterliche
-Behörden
+###### § 8 Richterliche Behörden
 
-Unvereinbarkeitsgesetz
+<sup>1</sup> Der Friedensrichter und sein Statthalter dürfen kein anderes richterliches Amt ausüben.
 
-§ 8
-1
-Der Friedensrichter und sein Statthalter dürfen kein anderes richterliches
-Amt ausüben.
-2
-Mitarbeiter der kantonalen Verwaltung und Mitglieder der kantonalen
-Rekurs- und Schätzungskommissionen dürfen dem Verwaltungsgericht
-nicht angehören. 1)
-3
-Anderen Gerichten dürfen die Mitarbeiter der kantonalen Verwaltung als
-nebenamtliche Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. Der Regierungsrat entscheidet abschliessend. 2)
+<sup>2</sup> Mitarbeiter der kantonalen Verwaltung und Mitglieder der kantonalen Rekurs- und Schätzungskommissionen dürfen dem Verwaltungsgericht nicht angehören. \*
 
-C. Schlussbestimmungen
+<sup>3</sup> Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. \*
 
-Aufhebung
-bisherigen Rechts
+# 3. Schlussbestimmungen
 
-§ 9
-Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden
-Bestimmungen aufgehoben, insbesondere
-a) § 12 des Gesetzes über die Organisation des Obergerichtes vom 22.
-Dezember 1852 3),
-b) § 12 des Gesetzes über die Organisation der Bezirksgerichte vom 22.
-Dezember 1852 4),
-c) § 3 des Gesetzes über die Einrichtung der Bezirksämter vom 16.
-März 1854 5),
-d) § 13 Abs. 4 des Gesetzes über Wahlen und Abstimmungen vom 6.
-September 1937 6),
-e) Verordnung über den Verwandtenausschluss, die Unvereinbarkeit
-und den Austritt in den Schulbehörden vom 17. September 1943 7),
-f) § 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9.
-Juli 1968 8),
-g) § 2 des Dekretes über die Organisation und Geschäftsführung des
-Regierungsrates und seiner Departemente (Organisationsdekret) vom
-17. März 1969 9),
-1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+###### § 9 Aufhebung bisherigen Rechts
 
-(AGS 2005 S. 199).
-2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 
-(AGS 2005 S. 199).
-3) AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
-4) AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
-5) AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
-6) AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
-7) AGS Bd. 3 S. 265
-8) SAR 271.100
-9) AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
+- a) § 12 des Gesetzes über die Organisation des Obergerichtes vom 22. Dezember 1852[^3],
+- b) § 12 des Gesetzes über die Organisation der Bezirksgerichte vom 22. Dezember 1852[^4],
+- c) § 3 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^5],
+- d) § 13 Abs. 4 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^6],
+- e) Verordnung über den Verwandtenausschluss, die Unvereinbarkeit und den Austritt in den Schulbehörden vom 17. September 1943[^7],
+- f) § 11 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968[^8],
+- g) § 2 des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente (Organisationsdekret) vom 17. März 1969[^9],
+- h) § 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli 1973[^10],
+- i) §§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^11].
 
-4
+###### § 10 Änderung bisherigen Rechts
 
-Unvereinbarkeitsgesetz
+<sup>1</sup> Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^12] wird wie folgt geändert:
 
-h)
-i)
+*Text im betreffenden Erlass eingefügt.*
 
-150.300
+###### § 11 Inkrafttreten
 
-§ 21 des Gesetzes über die Aargauische Kantonalbank vom 3. Juli
-1973 1),
-§§ 41 und 47 Abs. 2 des Gesetzes über die Einwohnergemeinden
-(Gemeindegesetz) vom 19. Dezember 1978 2).
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt und in der Gesetzessammlung publiziert.
 
-§ 10
-Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Änderung
-bisherigen Rechts
-Dezember 1978 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-§ 11
-1
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungs- Inkrafttreten
-rat in Kraft gesetzt und in der Gesetzessammlung publiziert.
-2
-Die Behörden und die Beamten beenden die bei Inkrafttreten dieses
-Gesetzes laufende Amtsperiode nach bisherigem Recht.
-§ 12 4)
-Personen, die unter die Unvereinbarkeitsregelung von § 5 Abs. 2 dieses Übergangsrecht
-Gesetzes fallen und in der Amtsperiode 2002/05 Mitglied des Gemeinderates waren, können für die Amtsperiode 2006/09 wieder gewählt werden.
-Angenommen in der Volksabstimmung vom 20. Mai 1984.
-Inkrafttreten: 1. Juli 1984 5)
+<sup>2</sup> Die Behörden und die Beamten beenden die bei Inkrafttreten dieses Gesetzes laufende Amtsperiode nach bisherigem Recht.
 
-1) SAR 681.100
-2) SAR 171.100
-3) SAR 171.100
-4) Eingefügt durch Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+###### § 12 \* Übergangsrecht
 
-(AGS 2005 S. 199).
-5) RRB vom 28. Mai 1984 (AGS Bd. 11 S. 217).
+<sup>1</sup> Personen, die unter die Unvereinbarkeitsregelung von § 5 Abs. 2 dieses Gesetzes fallen und in der Amtsperiode 2002/05 Mitglied des Gemeinderates waren, können für die Amtsperiode 2006/09 wieder gewählt werden.
 
-5
+Aarau, den 29. November 1983
+
+Präsident des Grossen Rates
+
+Hüssy
+
+Staatsschreiber
+
+i.V. Salm
+
+*Angenommen in der Volksabstimmung vom 20. Mai 1984.*
+
+*Inkrafttreten: 1. Juli 1984*[^13]
+
+Bd. 11 S. 213
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 29.11.1983 | 01.07.1984 | Erlass | Erstfassung | Bd. 11 S. 213 |
+| 11.01.2005 | 01.08.2005 | § 1 Abs. 2, lit. d) | geändert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 1a | totalrevidiert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 4 | totalrevidiert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 5 Abs. 1, lit. b) | geändert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 5 Abs. 2 | geändert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 6 | totalrevidiert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 8 Abs. 2 | geändert | 2005 S. 199 |
+| 11.01.2005 | 01.08.2005 | § 12 | totalrevidiert | 2005 S. 199 |
+| 20.03.2007 | 01.01.2008 | § 1 Abs. 1 | geändert | 2007 S. 317 |
+| 20.03.2007 | 01.01.2008 | § 1 Abs. 3 | geändert | 2007 S. 317 |
+| 04.12.2007 | 01.01.2009 | § 8 Abs. 3 | geändert | 2008 S. 355 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.11.1983 | 01.07.1984 | Erstfassung | Bd. 11 S. 213 |
+| § 1 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 317 |
+| § 1 Abs. 2, lit. d) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 1 Abs. 3 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 317 |
+| § 1a | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 4 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 5 Abs. 1, lit. b) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 5 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 6 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 8 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 355 |
+| § 12 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+
+[^1]: Heute: Departement Bildung, Kultur und Sport
+[^2]: Heute: Fachlehrer und Lehrbeauftragte
+[^3]: AGS Bd. 1 S. 94; aufgehoben (AGS Bd. 12. S. 290).
+[^4]: AGS Bd. 1 S. 105; aufgehoben (AGS Bd. 12 S. 290).
+[^5]: AGS Bd. 1 S. 121; aufgehoben (AGS Bd. 11 S. 475).
+[^6]: AGS Bd. 2 S. 613; aufgehoben (AGS Bd. 14 S. 189).
+[^7]: AGS Bd. 3 S. 265
+[^8]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^9]: AGS Bd. 7 S. 229; aufgehoben (AGS Bd. 11 S. 576; Bd. 14 S. 421).
+[^10]: AGS Bd. 8 S. 593; aufgehoben (AGS 2001 S. 126)
+[^11]: SAR 171.100
+[^12]: SAR 171.100
+[^13]: RRB vom 28. Mai 1984 (AGS Bd. 11 S. 217).
