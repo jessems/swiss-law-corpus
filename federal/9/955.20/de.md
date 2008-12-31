@@ -5,23 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/381"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 20. August 2002 über die berufsmässige Ausübung der Finanzintermediation im Sinne des Geldwäschereigesetzes (VBAF-FINMA)"
 short: "VBAF-FINMA"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20060501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-der Kontrollstelle für die Bekämpfung der
-Geldwäscherei über die berufsmässige Ausübung der
-Finanzintermediation im Nichtbankensektor
-
 955.20
+Verordnung
+der Eidgenössischen Finanzmarktaufsicht
+über die berufsmässige Ausübung der
+Finanzintermediation im Sinne des Geldwäschereigesetzes
+(VBAF-FINMA)1
+vom 20. August 2002 (Stand am 1. Januar 2009)
 
-(VB-GwG)
-vom 20. August 2002 (Stand am 25. April 2006)
-
-Die Kontrollstelle für die Bekämpfung der Geldwäscherei (Kontrollstelle),
-gestützt auf Artikel 41 des Geldwäschereigesetzes vom 10. Oktober 19971 (GwG),
+Die Eidgenössische Finanzmarktaufsicht (FINMA),2
+gestützt auf Artikel 41 des Geldwäschereigesetzes vom 10. Oktober 19973 (GwG),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -49,9 +47,29 @@ Artikel 2 Absatz 3 GwG.
 
 b.
 
-Erlös: sämtliche Einnahmen aus Lieferungen und Leistungen nach Artikel 663 Absatz 2 des Obligationenrechts2, die mit unterstellungspflichtigen
+Erlös: sämtliche Einnahmen aus Lieferungen und Leistungen nach Artikel 663 Absatz 2 des Obligationenrechts4, die mit unterstellungspflichtigen
 Tätigkeiten erzielt werden. Massgebend ist der Bruttoerlös ohne Abzug von
 Erlösminderungen.
+
+AS 2002 2687
+1
+Fassung gemäss Ziff. I 6 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenver-ordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+2
+Fassung gemäss Ziff. I 6 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenver-ordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+3
+SR 955.0
+4
+SR 220
+
+1
+
+955.20
+
+Geldwäscherei
 
 c.
 
@@ -62,24 +80,12 @@ d.
 dauernde Geschäftsbeziehungen: Geschäftsbeziehungen, die sich nicht in
 der Vornahme einmaliger unterstellungspflichtiger Tätigkeiten erschöpfen.
 
-AS 2002 2687
-1
-SR 955.0
-2
-SR 220
-
-1
-
-955.20
-
-Geldwäscherei
-
-e.3 nahestehende Personen: Verwandte und Verschwägerte in gerader Linie,
+e.5 nahestehende Personen: Verwandte und Verschwägerte in gerader Linie,
 Verwandte bis zum dritten Grad der Seitenlinie, Ehegatten (auch nach einer
 Scheidung), Personen in eingetragener Partnerschaft, Miterben bis zum
 Abschluss der Erbteilung, Nacherben und Nachvermächtnisnehmer nach
-Artikel 488 des Zivilgesetzbuches4.
-f.5
+Artikel 488 des Zivilgesetzbuches6.
+f.7
 
 Erlös des Kreditgeschäfts: alle Einnahmen aus Kreditgeschäften unter
 Abzug des Anteils, der der Kreditrückzahlung dient.
@@ -117,20 +123,10 @@ Transaktionen durchführt, deren Gesamtvolumen 2 Millionen Franken im Kalenderja
 2 Bei dauernden Geschäftsbeziehungen werden folgende Transaktionen nicht be-
 
 rücksichtigt:
-a.
 
-der Zufluss von Vermögenswerten;
-
-b.
-
-Umschichtungen innerhalb desselben Depots.
-
-3 Bei zweiseitig verpflichtenden Verträgen ist nur die von der Gegenpartei erbrachte
-
-Leistung dem Gesamtvolumen der Transaktionen zuzurechnen.
-3
-4
 5
+6
+7
 
 2
 
@@ -140,11 +136,22 @@ SR 210
 Eingefügt durch Ziff. I der V der Kontrollstelle vom 21. März 2006, in Kraft seit
 1. Mai 2006 (AS 2006 1359).
 
-Berufsmässige Ausübung der Finanzintermediation im Nichtbankensektor
+Berufsmässige Ausübung der Finanzintermediation
 
-Art. 8
+a.
+
+der Zufluss von Vermögenswerten;
+
+b.
+
+Umschichtungen innerhalb desselben Depots.
 
 955.20
+
+3 Bei zweiseitig verpflichtenden Verträgen ist nur die von der Gegenpartei erbrachte
+
+Leistung dem Gesamtvolumen der Transaktionen zuzurechnen.
+Art. 8
 
 Akzessorischer Geldwechsel
 
@@ -152,7 +159,7 @@ Wer den Geldwechsel als akzessorische Nebentätigkeit zu einer Haupttätigkeit
 ausserhalb des Finanzsektors betreibt, handelt immer berufsmässig, wenn er einzelne
 oder mehrere miteinander verbundene Geldwechselgeschäfte im Betrag von über
 5000 Franken durchführt oder bereit ist, solche durchzuführen.
-Art. 96
+Art. 98
 Art. 10
 
 Tätigkeiten für nahestehende Personen
@@ -160,7 +167,7 @@ Tätigkeiten für nahestehende Personen
 Unterstellungspflichtige Tätigkeiten für nahestehende Personen werden für die
 Beurteilung der Berufsmässigkeit nur berücksichtigt, wenn damit ein Erlös nach
 Artikel 4 Absatz 1 erzielt wird.
-Art. 10a7
+Art. 10a9
 
 Kreditgeschäft
 
@@ -184,22 +191,9 @@ Wechsel zur berufsmässigen Finanzintermediation
 1 Wer von einer nichtberufsmässigen zu einer berufsmässigen Finanzintermediation
 
 nach dem 2. Abschnitt wechselt, muss:
-a.
 
-die Sorgfaltspflichten nach dem 2. Kapitel GwG umgehend einhalten;
-
-b.
-
-innerhalb von zwei Monaten einer Selbstregulierungsorganisation angeschlossen sein oder bei der Kontrollstelle ein Gesuch um Bewilligung für die
-Ausübung der Tätigkeit einreichen.
-
-2 Finanzintermediären nach Absatz 1 ist es untersagt, bis zum Anschluss an eine
-
-Selbstregulierungsorganisation oder bis zur Erteilung einer Bewilligung durch die
-Kontrollstelle:
-
-6
-7
+8
+9
 
 Aufgehoben durch Ziff. I der V der Kontrollstelle vom 21. März 2006, mit Wirkung seit
 1. Mai 2006 (AS 2006 1359).
@@ -212,6 +206,19 @@ Eingefügt durch Ziff. I der V der Kontrollstelle vom 21. März 2006, in Kraft s
 
 Geldwäscherei
 
+a.
+
+die Sorgfaltspflichten nach dem 2. Kapitel GwG umgehend einhalten;
+
+b.
+
+innerhalb von zwei Monaten einer Selbstregulierungsorganisation angeschlossen sein oder bei der FINMA10 ein Gesuch um Bewilligung für die
+Ausübung der Tätigkeit einreichen.
+
+2 Finanzintermediären nach Absatz 1 ist es untersagt, bis zum Anschluss an eine
+
+Selbstregulierungsorganisation oder bis zur Erteilung einer Bewilligung durch die
+FINMA:
 a.
 
 neue unterstellungspflichtige Geschäftsbeziehungen aufzunehmen;
@@ -227,4 +234,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. September 2002 in Kraft.
 
+10
+
 4
+
+Ausdruck gemäss Ziff. I 6 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
