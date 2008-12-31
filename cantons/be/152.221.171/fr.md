@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/126980/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -287,10 +287,10 @@ est compétent pour assurer le service juridique de la Direction des finances et
 offices qui ne disposent pas de leur propre service juridique, et assiste les services juridiques des
 offices dans l’exécution de leurs tâches; [Teneur du 27. 4. 2005]
 
-m instruit les recours administratifs contre les décisions des offices et représente la Direction et,
-pour les affaires relevant du domaine d'activité de celle-ci, le Conseil-exécutif, devant les
-autorités de justice administrative et les tribunaux cantonaux et fédéraux, pour autant que cette
-tâche ne soit pas attribuée à un office;
+m instruit les recours [Teneur du 29. 10. 2008] contre les décisions des offices et représente la
+Direction et, pour les affaires relevant du domaine d'activité de celle-ci, le Conseil-exécutif,
+devant les autorités de justice administrative et les tribunaux cantonaux et fédéraux, pour autant
+que cette tâche ne soit pas attribuée à un office;
 n
 
 coordonne et assiste les travaux des offices quant à la planification des tâches et des
@@ -698,3 +698,6 @@ le 1. 1. 2005
 ROB 05–35; en vigueur dès le 1. 7. 2005
 12.3.2008 O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
