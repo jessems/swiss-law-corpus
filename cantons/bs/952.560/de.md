@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über das unbeschränkte Parkieren in Blauen Zonen"
 lang: "de"
-version: "1994-03-20"
-source: "https://www.lexfind.ch/tolv/14720/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "pdf"
 ---
@@ -30,27 +30,25 @@ Parkierungsbewilligung an Berechtigte
 Parkierungsbewilligung zum zeitlich unbeschränkten Parkieren (gesteigerter Gemeingebrauch) an den hierfür speziell signalisierten Örtlichkeiten innerhalb einer bestimmten Zone (in der Regel Postleitzahlkreis).
 ii. berechtigte
 Anwohner
-§ 3.2a) Schriftenpolizeilich gemeldete Anwohner erhalten für jeden
+§ 3.3) Schriftenpolizeilich gemeldete Anwohner erhalten für jeden
 auf ihren Namen und ihre Adresse in der entsprechenden Zone eingetragenen leichten Motorwagen eine Parkierungsbewilligung für diese
 Zone, sofern dieser dort Standort hat.
 Geschäftsbetriebe
-§ 4.2b) In der entsprechenden Zone ansässige Geschäftsbetriebe erhalten für jeden auf ihren Namen eingelösten leichten Motorwagen
-eine Parkierungsbewilligung für diese Zone, sofern dieser dort Standort hat.
+§ 4.4) In der entsprechenden Zone ansässige Geschäftsbetriebe erhalten für jeden auf ihren Namen eingelösten leichten Motorwagen eine
+Parkierungsbewilligung für diese Zone, sofern dieser dort Standort hat.
 
 1)
 
 SG 724.100.
 SG 153.800.
-2a)
+3)
 §§ 3 und 4 in der Fassung des RRB vom 15. 3. 1994 (wirksam seit 20. 3. 1994).
-2b)
-§ 4: Siehe Fussnote 2a.
+4)
+§ 4: Siehe Fussnote 3.
 2)
 
 1
-1. 5. 1998
-
-49
+1. 1. 2009 81
 
 952.560
 
@@ -109,8 +107,8 @@ Beweismitteln nachzuweisen.
 2
 Die Bewilligung ist jährlich zu erneuern.
 Rechtsmittel
-§ 12. Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
-kann an das Polizei- und Militärdepartement rekurriert werden. Im
+§ 12.5) Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
+kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Im
 übrigen gelten die Bestimmungen von § 41ff. des Gesetzes betreffend
 die Organisation des Regierungsrates und der Verwaltung des Kantons
 Basel-Stadt vom 22. April 1976.
@@ -125,20 +123,23 @@ mehr bestehen oder wenn die Parkkarte missbräuchlich verwendet
 wurde.
 
 x. vollzugsbestimmungen
-§ 15.3) Das Polizei- und Militärdepartement kann die nötigen Vollzugsbestimmungen erlassen.
+§ 15.6) Das Justiz- und Sicherheitsdepartement kann die nötigen Vollzugsbestimmungen erlassen.
 2
 Es erhebt pro Parkkarte eine jährliche Gebühr von Fr. 120.–.
 3
 Während Versuchsperioden werden keine Gebühren erhoben.
 
-3)
+5)
 
-§ 15 in der Fassung des RRB vom 8. 12. 1992 (wirksam seit 1. 1. 1993).
+6)
+
+§ 12 geändert durch § 3 Ziff. 126 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 15 in der Fassung des RRB vom 8. 12. 1992 (wirksam seit 1. 1. 1993); Abs. 1 geändert durch § 3 Ziff. 126 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1.
+1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 5. 1998
-
-49
+1. 1. 2009 81
 
 952.560
 
@@ -151,9 +152,9 @@ werden, werden gemäss § 23 des kantonalen Übertretungsstrafgesetzes
 vom 15. Juni 1978 bestraft, soweit nicht eidgenössische Strafbestimmungen Anwendung finden.
 
 xii. inkrafttreten
-§ 17. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.4)
+§ 17. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.7)
 
-4)
+7)
 
 4
 
