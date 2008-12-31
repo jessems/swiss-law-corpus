@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/118936/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -85,13 +85,13 @@ gültig. Ein Austritt aus einer einzelnen Kirchgemeinde ist nicht möglich. [Fas
 II. Die Kirchgemeinden
 Art. 8
 Umschreibung und Bildung der Kirchgemeinden
-1 Die gegenwärtige Einteilung des Kantonsgebietes [Fassung am 12. 9. 1995] in Kirchgemeinden der drei
+1 Die gegenwärtige Einteilung des Kantonsgebietes [Fassung vom 12. 9. 1995] in Kirchgemeinden der drei
 
 Landeskirchen wird beibehalten.
 2 Die Bildung neuer, die Vereinigung sowie die Veränderung in der Umschreibung bestehender
 
 Kirchgemeinden geschieht nach Anhörung der beteiligten Kirchgemeinden und der kirchlichen
-Oberbehörde durch Beschluss des Grossen Rates. [Fassungvom 12. 9. 1995]
+Oberbehörde durch Beschluss des Grossen Rates. [Fassung vom 12. 9. 1995]
 3 Änderungen in der Umschreibung von Kirchgemeinden im Gebiet von Gesamtkirchgemeinden
 
 unterliegen der Genehmigung durch das Amt für Gemeinden und Raumordnung. [Fassung vom 23. 6. 1993]
@@ -346,7 +346,7 @@ der Justiz-, Gemeinde- und Kirchendirektion auf eine von Fall zu Fall bestimmte 
 zuständigen Kirchgemeinderat besetzt.
 2 Die Verfügung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion unterliegt der
 
-Verwaltungsbeschwerde an diese Direktion, welche letztinstanzlich entscheidet.
+Beschwerde [Fassung vom 29. 10. 2008] an diese Direktion. [Fassung vom 10. 4. 2008]
 Art. 33a [Eingefügt am 9. 12. 1985]
 Altersgrenze
 1 Die vom Staat besoldeten Geistlichen gemäss Artikel 31–33 treten auf Ende des Monats, in dem sie das
@@ -405,10 +405,10 @@ Stimmberechtigten, wenn die Kirchgemeinde weniger als 200 Stimmberechtigte zähl
 
 Art. 52
 ... [Aufgehoben am 12. 9. 1995]
-Art. 53 [Fassung vom 12. 9. 1995]
-Rechtsmittel [Fassung vom 12. 9. 1995]
-Die Bestimmungen des Gemeindegesetzes über die Gemeindebeschwerde finden auf Pfarrwahlen
-Anwendung.
+Art. 53 [Fassung vom 10. 4. 2008]
+Rechtspflege
+Die Rechtspflege richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
+(VRPG [BSG 155.21]).
 V. Finanzordnung
 [Titel Fassung vom 12. 9. 1995]
 
@@ -536,13 +536,13 @@ bisherigen Absatz 3]
 
 Organisationsreglement fest. Aufgaben, die über die von der Kirchensynode festgelegten hinausgehen
 (Abs. 4), bedürfen der Zustimmung der Mehrheit aller Kirchgemeinden. [Eingefügt am 12. 9. 1995]
-Art. 63
+Art. 63 [Fassung vom 11. 12. 1985]
 Kirchensynode
-1
+1 Oberste Vertretung der evangelisch-reformierten Landeskirche ist die kantonale Kirchensynode. Sie wird
 
-[Fassung vom 11. 12. 1985] Oberste Vertretung der evangelisch-reformierten Landeskirche ist die
-kantonale Kirchensynode. Sie wird jeweils auf eine Amtsdauer von vier Jahren durch die in kirchlichen
-Angelegenheiten Stimmberechtigten gewählt.
+jeweils auf eine Amtsdauer von vier Jahren durch die in kirchlichen Angelegenheiten Stimmberechtigten
+gewählt.
+Wählbarkeit [Randtitel eingefügt am 11. 12. 1985]
 2 Wählbar in die Kirchensynode sind alle in kirchlichen Angelegenheiten Stimmberechtigten. [Fassung
 
 vom 12. 9. 1995]
@@ -554,10 +554,12 @@ Wahlkreise, Wahlverfahren [Randtitel Fassung vom 11. 12. 1985]
 
 in die Kirchensynode; vorbehalten bleiben die Bestimmungen der Übereinkunft vom 23. Dezember 1958
 zwischen den Ständen Bern und Solothurn [BSG 411.232.12] mit den seitherigen Ergänzungen.
-2 Das Wahlverfahren wird durch Dekret des Grossen Rates geordnet.
+2 Das Wahlverfahren wird durch Dekret des Grossen Rates geordnet. Die Synode entscheidet kantonal
 
+letztinstanzlich über Beschwerden gegen die Wahl von Abgeordneten. [Fassung vom 10. 4. 2008]
 Art. 65
 Synodalrat
+
 1 Oberste Vollzugs-, Aufsichts- und Verwaltungsbehörde der evangelisch-reformierten Landeskirche ist
 
 der Synodalrat. [Fassung vom 5. 11. 1980]
@@ -616,8 +618,8 @@ Stellung zum Bistum Basel
 Herstellung und neuen Umschreibung des Bistums Basel [BSG 410.331] diejenige der hohen Stände
 Luzern, Bern, Solothurn und Zug vom 28. März/24. April/2. Mai 1828 für die Organisation des Bistums
 Basel [BSG 410.332] die Übereinkunft vom 11./12. Juni 1864/28. Juli 1865 betreffend die Einverleibung
-des alten Kantonsteils Bern in das Bistum Basel [BSG 410.334] sowie alle seither ergangenen, in Kraft
 
+des alten Kantonsteils Bern in das Bistum Basel [BSG 410.334] sowie alle seither ergangenen, in Kraft
 stehenden Beschlüsse der Diözesankonferenz des Bistums Basel, soweit ihnen der Kanton Bern
 zugestimmt hat.
 3 Die Vertretung des Staates in der Diözesankonferenz des Bistums Basel wird durch den Regierungsrat
@@ -676,8 +678,8 @@ Art. 73 [Fassung vom 12. 9. 1995]
 Zugehörigkeit
 Angehörige der christkatholischen Landeskirche sind alle Einwohner des Kantons Bern, welche die von
 dieser Landeskirche aufgestellten kirchlichen Erfordernisse erfüllen. Vorbehalten bleiben die
-Bestimmungen von Artikel 6.
 
+Bestimmungen von Artikel 6.
 Art. 74
 Organisation
 Die inneren Angelegenheiten der christkatholischen Kirche werden nach Massgabe ihrer Verfassung
@@ -726,8 +728,8 @@ Inkrafttreten des Gesetzes. Aufhebung von Erlassen
 1 Dieses Gesetz tritt nach Annahme durch das Volk auf den 1. Januar 1946 in Kraft. Auf diesen Zeitpunkt
 
 werden aufgehoben:
-1. das Gesetz vom 18. Januar 1874 über die Organisation des Kirchenwesens im Kanton Bern;
 
+1. das Gesetz vom 18. Januar 1874 über die Organisation des Kirchenwesens im Kanton Bern;
 2. das Gesetz vom 3. November 1929 über die Pfarrwahlen und die Erweiterung des kirchlichen
 Frauenstimmrechtes;
 3. alle mit dem neuen Gesetz im Widerspruch stehenden Erlasse und Vorschriften.
@@ -823,3 +825,7 @@ BAG 04–72, in Kraft am 1. 1. 2005
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 23.2.2005 G
 BAG 05–107, in Kraft am 1. 1. 2006
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
