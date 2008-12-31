@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "813.310"
 title: "Vollziehungsverordnung zum Gesetz betreffend das ständige staatliche Einigungsamt vom 9. November 1911"
 lang: "de"
-version: "1992-03-08"
-source: "https://www.lexfind.ch/tolv/16008/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/16009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3734"
 format: "pdf"
 ---
@@ -14,37 +14,43 @@ Einigungsamt: VV
 813.310
 
 Vollziehungsverordnung zum Gesetz betreffend das ständige
-staatliche Einigungsamt vom 9. November 1911
+staatliche Einigungsamt vom 9. November 19111)
 Vom 10. Februar 1912
 Der Regierungsrat des Kantons Basel-Stadt, in Ausführung der §§ 2,
-27 Abs. 1, 34 und 39 des Gesetzes betreffend das ständige staatliche Einigungsamt vom 9. November 19111), erlässt nachstehende Vollziehungsverordnung:
+27 Abs. 1, 34 und 39 des Gesetzes betreffend das ständige staatliche Einigungsamt vom 9. November 19112), erlässt nachstehende Vollziehungsverordnung:
 I. Allgemeines
 § 1. Das staatliche Einigungsamt hat seine für den Regierungsrat bestimmten Anträge, Anregungen, Aufschlüsse, Gutachten und Berichte
-(§ 4 lit. d und f des G) dem Wirtschafts- und Sozialdepartement einzugeben.
+(§ 4 lit. d und f des G) dem Departement für Wirtschaft, Soziales und
+Umwelt einzugeben.
 2
-Diese Eingaben sind vom Wirtschafts- und Sozialdepartement mit
-Bericht und Antrag an den Regierungsrat weiterzuleiten.
+Diese Eingaben sind vom Departement für Wirtschaft, Soziales und
+Umwelt mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
 3
 Seinen alljährlichen Tätigkeitsbericht (§ 4 lit. f des G) hat das Einigungsamt jeweilen bis Mitte Februar einzureichen.
 § 2. Für Beschaffung von Kanzleihilfe, Bedienung und Lokalitäten
-(§ 2 Abs. 2 des G) hat sich das Einigungsamt nötigenfalls an das Wirtschafts-und Sozialdepartement zu wenden.
-§ 3. Die Akten und Protokolle des Einigungsamtes sind beim Wirtschafts- und Sozialdepartement, das sich hierüber mit dem Einigungsamt zu verständigen hat, gesondert aufzubewahren und zu registrieren
-(§ 2 Abs. 2 und § 9 des G und § 10 dieser V). Sie stehen den ständigen
-Mitgliedern des Einigungsamtes und ihren Ersatzmännern, ebenso
-dem Sekretär des Einigungsamtes und seinen Stellvertretern jederzeit
-zur Einsicht offen und können von ihnen vorübergehend zur amtlichen
-Benützung bezogen werden. Drittpersonen wird die Einsicht in Akten
-und Protokolle nur gewährt, wenn sie hiefür eine schriftliche Bewilligung des Vorsitzenden des Einigungsamtes vorweisen.
+(§ 2 Abs. 2 des G) hat sich das Einigungsamt nötigenfalls an das Departement für Wirtschaft, Soziales und Umwelt zu wenden.
+§ 3. Die Akten und Protokolle des Einigungsamtes sind beim Departement für Wirtschaft, Soziales und Umwelt, das sich hierüber mit dem
+Einigungsamt zu verständigen hat, gesondert aufzubewahren und zu
+registrieren (§ 2 Abs. 2 und § 9 des G und § 10 dieser V). Sie stehen den
+ständigen Mitgliedern des Einigungsamtes und ihren Ersatzmännern,
+ebenso dem Sekretär des Einigungsamtes und seinen Stellvertretern jederzeit zur Einsicht offen und können von ihnen vorübergehend zur
+amtlichen Benützung bezogen werden. Drittpersonen wird die Einsicht in Akten und Protokolle nur gewährt, wenn sie hiefür eine schriftliche Bewilligung des Vorsitzenden des Einigungsamtes vorweisen.
 2
 Vorbehalten bleiben die Bestimmungen über die Ablieferung der
 Archivalien an das Staatsarchiv.
 
 1)
 
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 104 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 1 und 2; 2; 3 Abs. 1;
+4 Abs. 1, 2 und 3; 5 Abs. 3; 8 Abs. 1 und 4; 9 Abs. 1 und 2; 10 Abs. 1, 2 lit. b und 4;
+16 Abs. 1 und 2; 17 Abs. 1 und 2; 18 Abs. 1 und 2; 22 Abs. 4; 23; 24 Abs. 1 und 2;
+25 Abs. 2 und 3; 26).
+2)
 SG 810.300.
 
 1
-1. 1. 2002 60
+1. 1. 2009 81
 
 813.310
 
@@ -52,26 +58,27 @@ Kollektivstreitigkeiten
 
 § 4. Wenn beim Regierungsrat aus seiner Mitte oder von dritter Seite
 das Einschreiten des Einigungsamtes gemäss § 3 Abs. 2 oder § 8 Abs. 1
-und 3 des Gesetzes angeregt worden ist, so wird der Regierungsrat zunächst Bericht und Antrag des Wirtschafts- und Sozialdepartements
-einholen. Hievon kann jedoch in sehr dringenden Fällen Umgang genommen werden.
+und 3 des Gesetzes angeregt worden ist, so wird der Regierungsrat zunächst Bericht und Antrag des Departements für Wirtschaft, Soziales
+und Umwelt einholen. Hievon kann jedoch in sehr dringenden Fällen
+Umgang genommen werden.
 2
-Das Wirtschafts- und Sozialdepartement ist befugt, auch aus eigener
-Initiative beim Regierungsrat das Einschreiten des Einigungsamtes zu
-beantragen.
+Das Departement für Wirtschaft, Soziales und Umwelt ist befugt,
+auch aus eigener Initiative beim Regierungsrat das Einschreiten des Einigungsamtes zu beantragen.
 3
-Das Einigungsamt ist befugt, bei Streitigkeiten, die über das Kantonsgebiet hinausreichen, unter Anzeige an das Wirtschafts- und Sozialdepartement, das Eidgenössische Volkswirtschaftsdepartement direkt zu benachrichtigen.2)
+Das Einigungsamt ist befugt, bei Streitigkeiten, die über das Kantonsgebiet hinausreichen, unter Anzeige an das Departement für Wirtschaft, Soziales und Umwelt, das Eidgenössische Volkswirtschaftsdepartement direkt zu benachrichtigen.3)
 II. Entschädigungen und Rechnungswesen
 § 5. Die ständigen Mitglieder des Einigungsamtes und ihre Ersatzmänner, die sachverständigen Beisitzer des Einigungsamtes und ihre
 Stellvertreter, der ständige Sekretär des Einigungsamtes und seine
 Stellvertreter beziehen als Entschädigungen für jede halbtägige
 Sitzung, der sie beiwohnen, Fr. 150.–. Für den Leiter der Sitzung beträgt
 die Entschädigung Fr. 225.–. Dauert die Sitzung nicht länger als
-1½ Stunden, so wird nur die Hälfte dieser Entschädigungsansätze ausgerichtet.3)
+1½ Stunden, so wird nur die Hälfte dieser Entschädigungsansätze ausgerichtet.4)
 2
 Die ständigen Mitglieder des Einigungsamtes erhalten ausserdem
-ein Honorar, das für den Vorsitzenden Fr. 400.– und für die beiden ständigen Mitglieder je Fr. 200.– beträgt.4)
+ein Honorar, das für den Vorsitzenden Fr. 400.– und für die beiden ständigen Mitglieder je Fr. 200.– beträgt.5)
 3
-Das Wirtschafts- und Sozialdepartement wird ermächtigt, die notwendigen Stellvertreter des Sekretärs zu bezeichnen und allfällige besondere Entschädigungen festzusetzen.5)
+Das Departement für Wirtschaft, Soziales und Umwelt wird ermächtigt, die notwendigen Stellvertreter des Sekretärs zu bezeichnen und
+allfällige besondere Entschädigungen festzusetzen.6)
 § 6. Zeugen (§§ 18 und 19 des G), denen Kosten erwachsen oder die
 an ihrem Arbeitsverdienst Einbusse erleiden, haben Anspruch auf billige Entschädigung.
 2
@@ -80,17 +87,17 @@ Experten (§§ 18 und 19 des G) haben für Mühewalt und Zeitversäumnis sowie f
 Die Entschädigung (§ 2 Abs. 1 des G) wird in jedem Falle durch das
 Einigungsamt festgesetzt.
 
-2)
+3)
 
 § 4 Abs. 3 beigefügt durch V vom 16. 6. 1981.
 § 5 Abs. 1 in der Fassung vom 7. 9. 1976 (im Kantonsblatt nicht publizierter
 RRB Nr. 2708). Entschädigungen erhöht durch RRB vom 3. 3. 1992 (wirksam
 seit 8. 3. 1992).
-4)
-§ 5 Abs. 2 und 3 in der Fassung vom 25. 7. 1930.
 5)
-§ 5 Abs. 3: Siehe Fussnote 4.
-3)
+§ 5 Abs. 2 und 3 in der Fassung vom 25. 7. 1930.
+6)
+§ 5 Abs. 3: Siehe Fussnote 5.
+4)
 
 2
 
@@ -98,10 +105,11 @@ Einigungsamt: VV
 
 813.310
 
-§ 7.6) Das Verfügungsrecht über die vom Grossen Rate für die Kosten
+§ 7.7) Das Verfügungsrecht über die vom Grossen Rate für die Kosten
 des Einigungsamtes (§ 2 Abs. 1 des G) erteilten Kredite steht dem Einigungsamt als Geschäftsleitung zu.
-§ 8. Das Rechnungswesen des Einigungsamtes wird nach den Weisungen des Wirtschafts- und Sozialdepartements, vom Sekretär des Einigungsamtes unter der unmittelbaren Aufsicht des Vorsitzenden des
-Einigungsamtes besorgt.
+§ 8. Das Rechnungswesen des Einigungsamtes wird nach den Weisungen des Departements für Wirtschaft, Soziales und Umwelt, vom
+Sekretär des Einigungsamtes unter der unmittelbaren Aufsicht des
+Vorsitzenden des Einigungsamtes besorgt.
 2
 Bezüge bei der Finanzverwaltung sind vom Vorsitzenden des Einigungsamtes zu visieren und vom Sekretär als Rechnungsführer zu quittieren.
 3
@@ -109,26 +117,26 @@ Ordnungsbussen (§§ 35 und 36 des G und § 25 dieser V) sind von den
 Gebüssten unter Voweisung der bezüglichen Strafverfügung an die Finanzverwaltung zu zahlen. Von jeder Bussenzahlung hat die Finanzverwaltung in den Fällen von § 35 des Gesetzes dem Sekretär des Einigungsamtes und in den Fällen von § 36 des Gesetzes der Staatskanzlei
 sofort Mitteilung zu machen.
 4
-Das Einigungsamt als Geschäftsleitung hat alljährlich dem Wirtschafts- und Sozialdepartement zuhanden des Regierungsrates bis
-Ende Januar Rechnung abzulegen.
+Das Einigungsamt als Geschäftsleitung hat alljährlich dem Departement für Wirtschaft, Soziales und Umwelt zuhanden des Regierungsrates bis Ende Januar Rechnung abzulegen.
 III. Private Einigungsämter
 § 9. Gesuche an den Regierungsrat um Zulassung von privaten Einigungsämtern, Schiedsgerichten und ähnlichen Organen an Stelle des
 staatlichen Einigungsamtes nach Massgabe von § 5 des Gesetzes sind
 von den beteiligten Berufsverbänden der Geschäftsinhaber und der
-Arbeiter unter Beilage der in Betracht kommenden Vertragsbestimmungen dem Wirtschafts- und Sozialdepartement einzugeben.
+Arbeiter unter Beilage der in Betracht kommenden Vertragsbestimmungen dem Departement für Wirtschaft, Soziales und Umwelt einzugeben.
 2
-Diese Gesuche sind vom Wirtschafts- und Sozialdepartement mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
+Diese Gesuche sind vom Departement für Wirtschaft, Soziales und
+Umwelt mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
 3
 Das gleiche gilt, wenn die Vertragsbestimmungen, die der vom Regierungsrat erteilten Bewilligung zugrunde gelegen haben, abgeändert
 oder durch andere ersetzt werden.
 
-6)
+7)
 
 § 7: Ein früherer Abs. 2 gestrichen durch V vom 16. 1. 1979 (Anpassung an das
 Organisationsgesetz).
 
 3
-1. 1. 2002 60
+1. 1. 2009 81
 
 813.310
 
@@ -137,21 +145,20 @@ Kollektivstreitigkeiten
 IV. Hinterlegung von kollektiven Abmachungen
 im Archive des staatlichen Einigungsamtes
 § 10. Die in § 9 des Gesetzes vorgeschriebene Hinterlegung von kollektiven Abmachungen aller Art über das Arbeitsverhältnis zwischen
-Geschäftsinhabern und Arbeitern im Archive des staatlichen Einigungsamtes hat beim Wirtschafts- und Sozialdepartement (§ 3 dieser
-V) zu erfolgen.
+Geschäftsinhabern und Arbeitern im Archive des staatlichen Einigungsamtes hat beim Departement für Wirtschaft, Soziales und Umwelt (§ 3 dieser V) zu erfolgen.
 2
 Die Hinterlegung solcher Abmachungen im Original oder in beglaubigter Abschrift muss sofort, nachdem sie von den Parteien vereinbart
 worden sind, geschehen, und zwar:
 a) durch den Sekretär des staatlichen Einigungsamtes, wenn die Abmachungen vor dieser Behörde erfolgt sind;
 b) durch die vertragsschliessenden Parteien selbst oder das in Betracht kommende private Einigungsamt (§ 5 des G und § 9 dieser
 V), wenn die Abmachungen aus privaten Vereinbarungen oder
-privaten Einigungsämtern, Schiedsgerichten und dergleichen hervorgegangen sind. In diesen Fällen hat das Wirtschafts- und Sozialdepartement von der Hinterlegung dem Einigungsamt unverzüglich Mitteilung zu machen.
+privaten Einigungsämtern, Schiedsgerichten und dergleichen hervorgegangen sind. In diesen Fällen hat das Departement für Wirtschaft, Soziales und Umwelt von der Hinterlegung dem Einigungsamt unverzüglich Mitteilung zu machen.
 3
 Das gleiche gilt für Abänderungen und Zusätze zu solchen Abmachungen.
 4
-Von den im Laufe eines Jahres erfolgten Hinterlegungen hat das
-Wirtschafts- und Sozialdepartement jeweilen anlässlich des Verwaltungsberichtes dem Regierungsrate zuhanden des Grossen Rates
-Kenntnis zu geben.
+Von den im Laufe eines Jahres erfolgten Hinterlegungen hat das Departement für Wirtschaft, Soziales und Umwelt jeweilen anlässlich des
+Verwaltungsberichtes dem Regierungsrate zuhanden des Grossen
+Rates Kenntnis zu geben.
 V. Verhandlungen und Verfahren
 § 11. Bei Verhinderung eines ständigen Mitgliedes des Einigungsamtes hat der Vorsitzende einen der Ersatzmänner (§§ 10, 11 und 12 des
 G), unter Berücksichtigung der Natur der Kollektivstreitigkeit und mit
@@ -195,13 +202,15 @@ Für weitere Vorladungen eines Zeugen oder Experten gelten die
 Vorschriften des letzten Absatzes von § 14 dieser Verordnung.
 § 16. Wenn bei einer Kollektivstreitigkeit der Vermittlungsversuch
 des Einigungsamtes gescheitert ist und beide Parteien das schiedsgerichtliche Verfahren ablehnen (§ 22 Abs. 3 des G), so hat das Einigungsamt hievon sofort, mit oder ohne Antragstellung in bezug auf die Frage
-der Einleitung des schiedsgerichtlichen Verfahrens im öffentlichen Interesse, dem Wirtschafts- und Sozialdepartement Mitteilung zu machen.
+der Einleitung des schiedsgerichtlichen Verfahrens im öffentlichen Interesse, dem Departement für Wirtschaft, Soziales und Umwelt Mitteilung zu machen.
 2
-Das Wirtschafts- und Sozialdepartement hat sodann dem Regierungsrate darüber Bericht und Antrag vorzulegen, ob das schiedsgerichtliche Verfahren im öffentlichen Interesse einzuleiten sei oder
-nicht.
+Das Departement für Wirtschaft, Soziales und Umwelt hat sodann
+dem Regierungsrate darüber Bericht und Antrag vorzulegen, ob das
+schiedsgerichtliche Verfahren im öffentlichen Interesse einzuleiten sei
+oder nicht.
 
 5
-1. 1. 2002 60
+1. 1. 2009 81
 
 813.310
 
@@ -213,15 +222,16 @@ von diesem erlassenen rechtskräftigen Schiedsspruch Kenntnis erhält,
 ohne dass das Einigungsamt behufs Feststellung und Veröffentlichung
 des Tatbestandes eingeschritten ist oder dasselbe von einer Partei zu
 diesem Zweck angerufen worden ist (§ 27 Abs. 1 des G), so wird er auf
-den Bericht und Antrag des Wirtschafts- und Sozialdepartements entscheiden, ob das Einigungsamt zur Feststellung und Veröffentlichung
-des Tatbestandes anzuhalten sei oder nicht.
+den Bericht und Antrag des Departements für Wirtschaft, Soziales und
+Umwelt entscheiden, ob das Einigungsamt zur Feststellung und Veröffentlichung des Tatbestandes anzuhalten sei oder nicht.
 2
-Das Wirtschafts- und Sozialdepartement ist befugt, auch aus eigener
-Initiative beim Regierungsrat das Einschreiten des Einigungsamtes zu
-beantragen.
-§ 18. Gesuche um Fristverlängerung im einigungsamtlichen Verfahren, für deren Bewilligung gemäss § 31 Abs. 3 des Gesetzes der Regierungsrat zuständig ist, sind durch das Einigungsamt, mit oder ohne Antragstellung, dem Wirtschafts-und Sozialdepartement einzureichen.
+Das Departement für Wirtschaft, Soziales und Umwelt ist befugt,
+auch aus eigener Initiative beim Regierungsrat das Einschreiten des Einigungsamtes zu beantragen.
+§ 18. Gesuche um Fristverlängerung im einigungsamtlichen Verfahren, für deren Bewilligung gemäss § 31 Abs. 3 des Gesetzes der Regierungsrat zuständig ist, sind durch das Einigungsamt, mit oder ohne Antragstellung, dem Departement für Wirtschaft, Soziales und Umwelt
+einzureichen.
 2
-Diese Gesuche hat das Wirtschafts- und Sozialdepartement mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
+Diese Gesuche hat das Departement für Wirtschaft, Soziales und
+Umwelt mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
 § 19. Über jede Sitzung des Einigungsamtes hat dessen Sekretär ein
 Protokoll zu führen.
 2
@@ -287,7 +297,7 @@ gegen Vereinbarungen und Schiedssprüche) den vom Einigungsamt festgestellten Ta
 f) die Unterschriften des Vorsitzenden und des Sekretärs des Einigungsamtes.
 
 7
-1. 1. 2002 60
+1. 1. 2009 81
 
 813.310
 
@@ -304,19 +314,28 @@ eine zuhanden der Finanzverwaltung zu entrichtende Gebühr. Die Zustellung von P
 4
 Das Einigungsamt als Geschäftsleitung hat hiefür die nötigen Vorschriften aufzustellen und die Gebühren festzusetzen. Diese Gebühren
 unterliegen der Genehmigung des Regierungsrates und sind zu dessen
-Handen dem Wirtschafts- und Sozialdepartement mitzuteilen.
+Handen dem Departement für Wirtschaft, Soziales und Umwelt mitzuteilen.
 § 23. Mit Bezug auf jede von ihm behandelte Kollektivstreitigkeit hat
 das Einigungsamt das schliessliche Ergebnis der Verhandlungen sofort
-dem Wirtschafts- und Sozialdepartement zuhanden des Regierungsrates summarisch mitzuteilen.
+dem Departement für Wirtschaft, Soziales und Umwelt zuhanden des
+Regierungsrates summarisch mitzuteilen.
 § 24. Beschwerden gegen Anordnungen und Verfügungen des Einigungsamtes wegen gesetzwidrigen Einschreitens oder wegen gesetzwidriger Verweigerung des Einschreitens oder wegen wesentlicher
 Mängel im Verfahren (§ 33 des G) sind von den Parteien innerhalb drei
 Tagen, vom Tage an gerechnet, an dem die betreffende Anordnung
 oder Verfügung während einer Verhandlung des Einigungsamtes mit
 den Parteivertretern getroffen oder diesen mündlich eröffnet oder den
-Parteien schriftlich angezeigt worden ist, dem Wirtschafts- und Sozialdepartement schriftlich einzureichen.
+Parteien schriftlich angezeigt worden ist, dem Departement für Wirtschaft, Soziales und Umwelt schriftlich einzureichen.
 2
-Diese Beschwerden sind vom Wirtschafts- und Sozialdepartement
-nach Einholung einer schriftlichen Vernehmlassung des Einigungsamtes mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
+Diese Beschwerden sind vom Departement für Wirtschaft, Soziales
+und Umwelt nach Einholung einer schriftlichen Vernehmlassung des
+Einigungsamtes mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
+
+8
+
+Einigungsamt: VV
+
+813.310
+
 VI. Strafverfügungen
 § 25. Strafverfügungen des Einigungsamtes und des Regierungsrates
 (§§ 35 und 36 des G und § 8 Abs. 3 dieser V) sind den Betroffenen
@@ -325,21 +344,15 @@ Hinweis auf das den Betroffenen zustehende Beschwerderecht (§ 38
 des G).
 2
 Beschwerde gegen Strafverfügungen des Einigungsamtes sind von
-den Betroffenen innert drei Tagen, vom Tage der Zustellung an gerechnet, dem Wirtschafts- und Sozialdepartement schriftlich einzureichen.
+den Betroffenen innert drei Tagen, vom Tage der Zustellung an gerechnet, dem Departement für Wirtschaft, Soziales und Umwelt schriftlich
+einzureichen.
 3
-Diese Beschwerden sind vom Wirtschafts- und Sozialdepartement
-nach Einholung einer schriftlichen Vernehmlassung des Einigungsamtes mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
-
-8
-
-Einigungsamt: VV
-
-813.310
-
+Diese Beschwerden sind vom Departement für Wirtschaft, Soziales
+und Umwelt nach Einholung einer schriftlichen Vernehmlassung des
+Einigungsamtes mit Bericht und Antrag an den Regierungsrat weiterzuleiten.
 VII. Schlussbestimmungen
-§ 26. In allen Fällen, in denen das Wirtschafts- und Sozialdepartement nach Massgabe dieser Verordnung dem Regierungsrate Bericht
-und Antrag vorzulegen hat, ist es befugt, Beteiligte, Zeugen und Sachverständige einzuvernehmen.
+§ 26. In allen Fällen, in denen das Departement für Wirtschaft, Soziales und Umwelt nach Massgabe dieser Verordnung dem Regierungsrate Bericht und Antrag vorzulegen hat, ist es befugt, Beteiligte, Zeugen und Sachverständige einzuvernehmen.
 § 27. Gegenwärtige Verordnung tritt am 1. März 1912 in Wirksamkeit.
 
 9
-1. 1. 2002 60
+1. 1. 2009 81
