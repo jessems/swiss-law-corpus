@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.36.5.1"
 title: "TARIF des frais judiciaires en matière de droit administratif et public"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/135283/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/135285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
 format: "pdf"
 ---
 
-Adopté le 11.12.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2008 (en vigueur)
+Adopté le 11.12.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2009 (en vigueur)
 
 TARIF
 des frais judiciaires en matière de droit administratif et public
@@ -113,16 +113,19 @@ cause, notamment sur le plan économique, et des difficultés particulières qu'
 l'application du droit.
 
 173.36.5.1
+
+T. frais judiciaires droit administratif et public
+
 Art. 6
 Réduction de l'émolument
 1
 L'émolument ordinaire peut être réduit dans les causes liquidées avant jugement, ainsi que dans les affaires
 particulièrement simples ou encore si l'équité l'exige.
 Art. 7
-Dépôt de garantie
+Dépôt de garantie 1
 1
 En règle générale, le montant que le recourant est invité à déposer pour garantir le paiement de l'émolument et des frais
-(art. 39, al. 1, LJPA) correspond au minimum à l'émolument ordinaire.
+(art. 47, al. 2 LPA-VD A) correspond au minimum à l'émolument ordinaire.
 Art. 8
 Frais
 1
@@ -151,7 +154,7 @@ Tableau des modifications ( TFJAP )
 173.36.5.1
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Tarif des frais judiciaires en matière de droit administratif et
 public (TFJAP)
@@ -181,10 +184,35 @@ Art.
 
 Alinéa(s)
 
+173.36.5.1-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
+
+(RA/FAO 24.03.2009)
+
+historique article
+
+ev le 01.04.2009
+
+(RA/FAO 24.03.2009)
+
+bloc le 10.03.2009
+Actes liés
+Art.
+4
+
+Alinéa(s)
+4
+
+En vigueur le
+
+Etat
+Introduction
 
 historique article
 
@@ -200,7 +228,7 @@ Tarif des frais judiciaires en matière de droit administratif et public (TFJAP)
 du 11.12.2007
 Préambule
 
-Art. 7
+Art. 4
 
 Comm. A :
 
@@ -209,6 +237,14 @@ Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
 Comm. B :
 
 Actuellement loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+
+lien vers article
+
+Comm. A :
+
+Art. 7
+
+Tarif du 04.12.1984 des frais judiciaires en matière civile ( RSV 270.11.5)
 
 lien vers article
 
