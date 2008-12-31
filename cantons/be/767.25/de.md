@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "767.25"
 title: "Verordnung über die Erhebung von Abgaben bei gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen Gewässern"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/106042/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20202"
 format: "pdf"
 ---
@@ -116,16 +116,17 @@ b
 
 für das Inkasso der verfügten Abgaben.
 
-2 Gegen Verfügungen des Amts für Grundstücke und Gebäude [Fassung vom 20. 10. 2004] kann innert 30
+2 Gegen Verfügungen des Amts für Grundstücke und Gebäude kann innert 30 Tagen bei der Bau-,
 
-Tagen bei der Bau-, Verkehrs- und Energiedirektion [Fassung vom 20. 10. 2004] Verwaltungsbeschwerde
-geführt werden. Im übrigen richtet sich das Verfahren nach den Bestimmungen über die
-Verwaltungsrechtspflege.
+Verkehrs- und Energiedirektion Beschwerde geführt werden. Im Übrigen richtet sich das Verfahren nach
+den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG
+155.21]). [Fassung vom 29. 10. 2008]
 Art. 10
 Änderung eines Erlasses
 Folgender Erlass wird geändert:
 Verordnung vom 26. Oktober 1977 über die Gebühren der Finanzdirektion [Aufgehoben, jetzt V vom 22. 2.
 1995 über die Gebühren der Kantonsverwaltung; BSG 154.21].
+
 Art. 11
 Inkrafttreten
 1 Diese Verordnung tritt auf den 1. Januar 1991 in Kraft.
@@ -149,3 +150,5 @@ BAG 95–81, in Kraft am 1. 1. 1997
 BAG 03–71, in Kraft am 1. 1. 2004
 20.10.2004 V
 BAG 04–86, in Kraft am 1. 1. 2005
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
