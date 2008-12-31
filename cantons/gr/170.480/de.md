@@ -1,99 +1,75 @@
 ---
 jurisdiction: "GR"
 number: "170.480"
-title: "Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe"
+title: "Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49786/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/263056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9409"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.480 Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und
-Schulbetriebe
+Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden \*
+
+Vom 21. August 1963 (Stand 1. Januar 2009)
+
 Von der Regierung erlassen am 21. August 1963
-Art.
 
-1
+###### Art. 1 \* Zweck
 
-Zweck
+<sup>1</sup> Zur teilweisen oder vollen Deckung von Schäden, die aus nichtversicherten Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden entstehen und die der Kanton oder die Psychiatrischen Dienste Graubünden zu übernehmen haben oder freiwillig übernehmen, besteht ein Fonds (Konto 997.000).
 
-Zur teilweisen oder vollen Deckung von Schäden, die aus nichtversicherten Risiken der kantonalen Verwaltungs- und
-Schulbetriebe entstehen und die der Kanton zu übernehmen hat oder freiwillig übernimmt, besteht ein Fonds (Konto
-997.000).
-Art.
+###### Art. 2 Verwaltung und Verzinsung
 
-2
+<sup>1</sup> Die Verwaltung des Fonds besorgt die Standesbuchhaltung. Das Vermögen wird zum mittleren Zinssatz für langfristige Kapitalanlagen verzinst.
 
-Verwaltung und Verzinsung
+###### Art. 3 Verfügbare Mittel
 
-Die Verwaltung des Fonds besorgt die Standesbuchhaltung. Das Vermögen wird zum mittleren Zinssatz für langfristige
-Kapitalanlagen verzinst.
-Art.
+<sup>1</sup> Für die Deckung von Schäden im sinne von Artikel 1 können die Zinserträgnisse und Teile des Vermögens verwendet werden. Nicht verwendete Zinse werden zum Vermögen geschlagen.
 
-3
+###### Art. 4 Zuständige Behörde
 
-Verfügbare Mittel
+<sup>1</sup> Gesuche um Gewährung von Leistungen aus dem Fonds sind schriftlich beim Departement für Finanzen und Gemeinden einzureichen. \*
 
-Für die Deckung von Schäden im sinne von Art. 1 können die Zinserträgnisse und Teile des Vermögens verwendet
-werden. Nicht verwendete Zinse werden zum Vermögen geschlagen.
-Art.
-1
+<sup>2</sup> Die Entscheidungsbefugnis in Bezug auf den geltend gemachten Gesamtschaden für ein Schadenereignis steht folgenden Instanzen zu: \*
 
-4
+- a) \* bis 50 000 Franken dem Departement für Finanzen und Gemeinden;
+- b) \* über 50 000 Franken der Regierung.
 
-Zuständige Behörde
+<sup>3</sup> Vorbehalten bleibt das Urteil des Richters gemäss Verantwortlichkeitsgesetz[^1]. \*
 
-1 Gesuche um Gewährung von Leistungen aus dem Fonds sind schriftlich beim Departement für Finanzen und
+###### Art. 5 Bemessung
 
-Gemeinden einzureichen.
-2
+<sup>1</sup> Bei der Übernahme von Schäden im Sinne von Artikel 1 und bei der Bemessung der Ersatzleistung sind das Verschulden des Geschädigten und die besonderen Umstände des Falles angemessen zu berücksichtigen.
 
-2 Die Entscheidungsbefugnis in Bezug auf den geltend gemachten Gesamtschaden für ein Schadenereignis steht
+###### Art. 6 Inkrafttreten
 
-folgenden Instanzen zu:
-a)
+<sup>1</sup> Dieses Reglement tritt am 1. September 1963 in Kraft.
 
-3 bis zu einem Betrag von 10 000 Franken dem Departement für Finanzen und Gemeinden;
+Änderungstabelle - Nach Beschluss
 
-b)
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 21.08.1963 | 01.09.1963 | Erlass | Erstfassung | - |
+| 21.03.1972 | 01.04.1972 | Art. 4 Abs. 3 | geändert | - |
+| 26.10.1999 | 01.11.1999 | Art. 4 Abs. 2 | geändert | - |
+| 25.11.2002 | 01.01.2002 | Erlasstitel | geändert | - |
+| 25.11.2002 | 01.01.2002 | Art. 1 | totalrevidiert | - |
+| 24.10.2006 | 01.01.2007 | Art. 4 Abs. 1 | geändert | 2006, 4281 |
+| 28.10.2008 | 01.01.2009 | Art. 4 Abs. 2, a) | geändert | - |
+| 28.10.2008 | 01.01.2009 | Art. 4 Abs. 2, b) | geändert | - |
 
-bei Beträgen über 10 000 Franken der Regierung.
+Änderungstabelle - Nach Artikel
 
-3 4 Vorbehalten bleibt das Urteil des Richters gemäss Verantwortlichkeitsgesetz. 5
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.08.1963 | 01.09.1963 | Erstfassung | - |
+| Erlasstitel | 25.11.2002 | 01.01.2002 | geändert | - |
+| Art. 1 | 25.11.2002 | 01.01.2002 | totalrevidiert | - |
+| Art. 4 Abs. 1 | 24.10.2006 | 01.01.2007 | geändert | 2006, 4281 |
+| Art. 4 Abs. 2 | 26.10.1999 | 01.11.1999 | geändert | - |
+| Art. 4 Abs. 2, a) | 28.10.2008 | 01.01.2009 | geändert | - |
+| Art. 4 Abs. 2, b) | 28.10.2008 | 01.01.2009 | geändert | - |
+| Art. 4 Abs. 3 | 21.03.1972 | 01.04.1972 | geändert | - |
 
-Art.
-
-5
-
-Bemessung
-
-Bei der Übernahme von Schäden im Sinne von Art. 1 und bei der Bemessung der Ersatzleistung sind das Verschulden
-des Geschädigten und die besonderen Umstände des Falles angemessen zu berücksichtigen.
-Art.
-
-6
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. September 1963 in Kraft.
-Endnoten
-1
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4281; am 1. Januar 2007 in Kraft getreten
-
-2
-
-Fassung gemäss RB vom 26. Oktober 1999
-
-3
-
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4281; am 1. Januar 2007 in Kraft getreten
-
-4
-
-Fassung gemäss RB vom 21. März 1972
-
-5
-
-BR 170.050
+[^1]: BR 170.050

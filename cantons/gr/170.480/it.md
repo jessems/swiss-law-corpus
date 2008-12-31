@@ -1,100 +1,75 @@
 ---
 jurisdiction: "GR"
 number: "170.480"
-title: "Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe"
+title: "Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe sowie der Psychiatrischen Dienste Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49786/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/263056/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9409"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-170.480 Regolamento concernente il fondo per i rischi non assicurati degli esercizi amministrativi e scolastici
-cantonali
+Regolamento concernente il fondo per i rischi non assicurati degli esercizi amministrativi e scolastici cantonali e dei Servizi psichiatrici dei Grigioni \*
+
+del 21 agosto 1963 (stato 1 gennaio 2009)
+
 emanato dal Governo il 21 agosto 1963
-Art.
 
-1
+###### Art. 1 \* Scopo
 
-Scopo
+<sup>1</sup> Il Cantone dispone di un fondo (Voce 997.000) destinato alla copertura parziale o intera di danni derivanti da rischi non assicurati degli esercizi amministrativi e scolastici cantonali e dei Servizi psichiatrici dei Grigioni, danni che il Cantone o i Servizi psichiatrici dei Grigioni devono assumersi o si assumono volontariamente.
 
-Il Cantone dispone di un fondo (Voce 997.000) destinato alla copertura parziale o intera di danni derivanti da rischi non
-assicurati degli esercizi amministrativi e scolastici cantonali, danni che il Cantone deve assumersi o si assume
-volontariamente.
-Art.
+###### Art. 2 Amministrazione e investimenti
 
-2
+<sup>1</sup> La Ragioneria di Stato provvede ad amministrare il fondo, il cui patrimonio va investito al tasso medio per investimenti di lunga durata.
 
-Amministrazione e investimenti
+###### Art. 3 Mezzi a disposizione
 
-La Ragioneria di Stato provvede ad amministrare il fondo, il cui patrimonio va investito al tasso medio per investimenti di
-lunga durata.
-Art.
+<sup>1</sup> Per la copertura di danni ai sensi dell'articolo 1 possono essere usati gli interessi e parte del patrimonio. Gli interessi non usati vengono aggiunti al patrimonio.
 
-3
+###### Art. 4 Autorità competenti
 
-Mezzi a disposizione
+<sup>1</sup> Le domande di erogazione dal fondo vanno presentate per iscritto al Dipartimento delle finanze e dei comuni. \*
 
-Per la copertura di danni ai sensi dell'articolo 1 possono essere usati gli interessi e parte del patrimonio. Gli interessi non
-usati vengono aggiunti al patrimonio.
-Art.
+<sup>2</sup> La competenza di decisione circa il danno totale fatto valere per un evento spetta alle seguenti autorità: \*
 
-4
+- a) \* al Dipartimento delle finanze e dei comuni fino all&#x27;importo di 50 000 franchi;
+- b) \* al Governo per importi superiori ai 50 000 franchi.
 
-Autorità competenti
+<sup>3</sup> È riservata una sentenza giudiziaria a norma della legge sulla responsabilità.[^1] \*
 
-1
+###### Art. 5 Calcolo
 
-1 Le domande di erogazione dal fondo vanno presentate per iscritto al Dipartimento delle finanze e dei comuni.
+<sup>1</sup> Nell'assumere danni ai sensi dell'articolo 1 e nel calcolare il risarcimento si dovrà tener giusto conto della colpa del danneggiato e delle speciali circostanze dell'evento.
 
-2
+###### Art. 6 Entrata in vigore
 
-2 La competenza di decisione circa il danno totale fatto valere per un evento spetta alle seguenti autorità:
+<sup>1</sup> Il presente regolamento entra in vigore il 1° settembre 1963.
 
-a)
+Tabella modifiche - Secondo decisione
 
-3 al Dipartimento delle finanze e dei comuni fino all'importo di 10 000 franchi;
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 21.08.1963 | 01.09.1963 | atto normativo | prima versione | - |
+| 21.03.1972 | 01.04.1972 | Art. 4 cpv. 3 | modifica | - |
+| 26.10.1999 | 01.11.1999 | Art. 4 cpv. 2 | modifica | - |
+| 25.11.2002 | 01.01.2002 | titolo dell'atto normativo | modifica | - |
+| 25.11.2002 | 01.01.2002 | Art. 1 | revisione totale | - |
+| 24.10.2006 | 01.01.2007 | Art. 4 cpv. 1 | modifica | 2006, 4281 |
+| 28.10.2008 | 01.01.2009 | Art. 4 cpv. 2, a) | modifica | - |
+| 28.10.2008 | 01.01.2009 | Art. 4 cpv. 2, b) | modifica | - |
 
-b)
+Tabella modifiche - Secondo articolo
 
-al Governo per importi superiori ai 10 000 franchi.
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 21.08.1963 | 01.09.1963 | prima versione | - |
+| titolo dell'atto normativo | 25.11.2002 | 01.01.2002 | modifica | - |
+| Art. 1 | 25.11.2002 | 01.01.2002 | revisione totale | - |
+| Art. 4 cpv. 1 | 24.10.2006 | 01.01.2007 | modifica | 2006, 4281 |
+| Art. 4 cpv. 2 | 26.10.1999 | 01.11.1999 | modifica | - |
+| Art. 4 cpv. 2, a) | 28.10.2008 | 01.01.2009 | modifica | - |
+| Art. 4 cpv. 2, b) | 28.10.2008 | 01.01.2009 | modifica | - |
+| Art. 4 cpv. 3 | 21.03.1972 | 01.04.1972 | modifica | - |
 
-3
-
-4 È riservata una sentenza giudiziaria a norma della legge sulla responsabilità. 5
-
-Art.
-
-5
-
-Calcolo
-
-Nell'assumere danni ai sensi dell'articolo 1 e nel calcolare il risarcimento si dovrà tener giusto conto della colpa del
-danneggiato e delle speciali circostanze dell'evento.
-Art.
-
-6
-
-Entrata in vigore
-
-Il presente regolamento entra in vigore il 1o settembre 1963.
-Note finali
-1
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il 1° gen. 2007
-
-2
-
-Testo giusta DG del 26 ott. 1999
-
-3
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4281; entrato in vigore il 1° gen. 2007
-
-4
-
-Testo giusta DG del 21 mar. 1972
-
-5
-
-CSC 170.050
+[^1]: CSC 170.050
