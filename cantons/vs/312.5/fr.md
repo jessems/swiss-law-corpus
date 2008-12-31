@@ -1,184 +1,399 @@
 ---
 jurisdiction: "VS"
 number: "312.5"
-title: "Ausführungsgesetz des Bundesgesetzes über die Hilfe an Opfer von Straftaten"
+title: "Ausführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/98746/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/98752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19334"
 format: "pdf"
 ---
 
 312.5
--1-
 
-Loi d'application
-de la loi fédérale sur l'aide
-aux victimes d'infractions
-du 11 novembre 1992
+Loi
+d'application de la loi fédérale sur l'aide aux
+victimes d'infractions
+(LALAVI)
+du 10.04.2008 (état 01.01.2009)
 
 Le Grand Conseil du canton du Valais
-vu l'article 30, chiffre 3, lettre b, de la Constitution cantonale;
-vu la loi fédérale sur l'aide aux victimes d'infractions du 4 octobre 1991
+vu les articles 31 alinéa 3 et 42 alinéas 1 et 2 de la Constitution cantonale;
+vu la loi fédérale sur l'aide aux victimes d'infractions du 23 mars 2007
 (LAVI);
 sur la proposition du Conseil d'Etat,
 ordonne:
 
-Article premier Centre de consultation
+1 Dispositions générales
+Art. 1
+
+Champ d'application
+
+La présente loi règle l'application de la législation fédérale sur l'aide aux
+victimes d'infractions.
 1
-Les tâches dévolues par la LAVI à un centre de consultation sont assumées
-par les organismes médicaux, médico-sociaux et sociaux reconnus par le canton, notamment les établissements sanitaires, les institutions psychiatriques
-cantonales, le Service médicopédagogique, les centres médico-sociaux, l'Office cantonal des mineurs, les centres de consultation en matière de grossesse,
-de consultation conjugale et de planning familial et les services de police.
-Ceux-ci peuvent faire appel à d'autres organismes et à des spécialistes pour
-apporter l'aide médicale, psychologique, sociale, matérielle ou juridique requise dans un cas particulier.
+
+Les dispositions du code de procédure pénale, concernant l'aide aux victimes d'infractions, sont réservées.
 2
-La coordination est assurée par la commission cantonale d'aide aux victimes
-dont la composition, l'organisation et le cahier des charges sont arrêtés par le
-Conseil d'Etat.
+
 Art. 2
-Financement
+
+Egalité des sexes
+
+Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 1
-Les organismes appelés à fonctionner comme centre de consultation prennent
-en charge les frais liés à cette activité dans le cadre de leur budget ordinaire.
-2
-Les coûts de l'aide matérielle et des collaborations particulières requises qui
-sont conformes aux directives de la commission cantonale d'aide aux victimes
-sont décomptés séparément et pris en charge par la caisse d'Etat en cas d'échec
-du recouvrement.
-Art. 2bis1 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
+
+* Tableaux des modifications à la fin du document
+
+1
 
 312.5
--2Art. 3
-Prestations à la charge du centre et recouvrement
+Art. 3
+
+Réserve de la loi sur les subventions
+
+Les dispositions de la loi cantonale sur les subventions du 13 novembre
+1995 sont applicables directement et dans leur intégralité aux subventions
+prévues par la présente loi. Les dispositions de celle-ci demeurent applicables dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 1
-Les prestations de tiers qui ne relèvent pas de l'aide immédiate (al. 4) sont à
-la charge de l'organisme requérant si le revenu de la victime, après infraction,
-n'est pas une fois et demi supérieur à la limite fixée selon les articles 2 à 4 de
-la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité.
+
+Art. 4
+
+Information par la police et formation
+
+Le Conseil d'Etat, par les départements concernés, veille à ce que la police cantonale et les polices municipales remplissent les obligations d'information prévues à l'article 8 alinéas 1 et 2 LAVI. Il peut à cette fin requérir la
+collaboration des autorités municipales.
+1
+
+Il soutient la formation et le perfectionnement des personnes chargées de
+l'aide aux victimes d'infractions.
 2
-Les organismes veillent au recouvrement des prestations mises à leur charge
-par la LAVI et la présente loi auprès des tiers obligés, notamment auprès de
-l'auteur de l'infraction et de ses assureurs, de l'assurance privée de la victime
-ou de son assurance maladie ou accidents.
+
+2 Centres de consultation
+Art. 5
+
+Organisation
+
+Le département dont relèvent les affaires sociales, par son service compétent, veille à ce qu'il y ait des centres de consultation, de caractère privé
+ou public, autonomes dans leur secteur d'activité, qui répondent aux besoins particuliers des différentes catégories de victimes.
+1
+
+A cet effet, il peut instituer un ou plusieurs centres cantonaux ou intercantonaux, désigner des services de l'Etat ou faire appel à des organismes sanitaires, médico-sociaux, sociaux ou spécialisés, publics ou privés.
+2
+
+Le département dont relèvent les affaires sociales, par son service compétent, assure le financement des centres qu'il institue.
 3
-En cas de contestation, le recouvrement devant les autorités judiciaires
-s'opère conformément aux dispositions de la loi du 24 juin 1980 sur la gestion
-et le contrôle administratifs et financiers du canton et du règlement du 22 juin
-1988 concernant la représentation de l'Etat devant les tribunaux.
+
+Il peut instituer une commission consultative d'aide aux victimes d'infractions dont il nomme les membres et fixe les attributions.
 4
-L'aide immédiate s'entend d'un dépannage comprenant en particulier:
-a) des mesures permettant de parer au plus pressé en procurant à la victime
-l'assistance indispensable dont elle a besoin pour surmonter les conséquences immédiates de l'infraction;
-b) d'une consultation juridique simple destinée à aider la victime dans les
-démarches qu'elle pourrait être appelée à entreprendre ultérieurement.
-Art. 42
-Indemnisation et réparation morale a) Autorité compétente
+
+Art. 6
 1
-Le département en charge de l'exécution des peines et mesures (ci-après département) connaît en première instance des demandes d'indemnisation et de
-réparation morale.
+
+Les centres de consultation sont chargés:
+
+a)
+
 2
-Il traite, en priorité et dans les plus courts délais, les demandes de provision.
-Art. 52
-b) Procédure
-1
-L'instance est introduite par le dépôt d'une requête motivée, même simplement, avec pièces à l'appui, dans un délai de deux ans à compter de la date de
-l'infraction, sous peine de péremption.
-2
-Lorsque l'infraction a été commise dans le canton du Valais, le délai de péremption commence à courir:
-a) pour la victime, mineure lors de la commission de l'infraction, du jour où
-elle a eu 18 ans révolus;
-b) pour la victime faisant ménage commun avec l'auteur de l'infraction, dès la
-fin du ménage commun.
-3
-La requête peut être présentée au moyen des formulaires officiels établis par
-le département.
-4
-Le Conseil d'Etat peut rendre obligatoire l'utilisation de ces formulaires.
-5
-Pour le surplus, la procédure est réglée par la loi sur la procédure et la juridiction administratives.
-Art. 5a2
-c) Instruction
-1
-Le département vérifie les faits et ordonne d'office les preuves nécessaires.
-En particulier, il peut entendre la victime personnellement et formuler des
-propositions de règlement.
+
+Tâches
+
+de donner aux victimes des informations et des conseils sur l'aide aux
+victimes d'infractions;
 
 312.5
--32
+b)
+c)
+d)
 
-La personne requérante est tenue de libérer les tiers liés par le secret et de
-fournir tous les renseignements et toutes les pièces justificatives nécessaires à
-l'examen de la demande. Elle doit signaler immédiatement toute modification
-intervenue dans sa situation personnelle ou économique.
+de fournir aux victimes, dans un délai approprié, l'aide immédiate prévue par la LAVI;
+d'offrir, en cas de besoin, l'aide à plus long terme prévue par la LAVI;
+d'assurer la tâche d'accompagnement prévue à l'article 36 alinéa 1
+LAVI.
+
+Les centres de consultation fournissent aux victimes l'assistance médicale, psychologique, sociale, matérielle et juridique appropriée dont elles
+ont besoin, soit eux-mêmes, soit en recourant à des tiers publics ou privés,
+désignés ou reconnus.
+2
+
+Les centres de consultation sont tenus de rendre compte de leur gestion
+financière au service compétent du département dont relèvent les affaires
+sociales.
 3
-Les autorités judiciaires fournissent au département, sous une forme appropriée, tous les renseignements et documents nécessaires au traitement de la
-requête.
+
+Art. 7
+
+Assistance juridique
+
+Les frais d'avocat pris en charge par les centres LAVI sont calculés au tarif de l'assistance judiciaire gratuite.
+1
+
+Art. 8
+
+Procédure
+
+Les décisions prises par les centres de consultation peuvent faire l'objet
+d'une réclamation au sens des articles 34a et suivants de la loi sur la procédure et la juridiction administratives (LPJA).
+1
+
+Les décisions sur réclamation prises par les centres de consultation
+peuvent faire l'objet d'un recours au Conseil d'Etat.
+2
+
+3 Indemnisation et réparation morale
+Art. 9
+
+Autorité compétente
+
+Le département en charge de l'exécution des peines et mesures (ciaprès: le département) connaît en première instance des demandes d'indemnisation et de réparation morale.
+1
+
+Il traite, en priorité et dans les plus courts délais, les demandes de provi sion.
+2
+
+3
+
+312.5
+Art. 10
+
+Procédure
+
+L'instance est introduite par le dépôt d'une requête motivée, même simplement, avec pièces à l'appui, dans un délai de cinq ans à compter de la
+date de l'infraction ou de la connaissance de l'infraction, sous peine de péremption.
+1
+
+Les exceptions à la péremption quinquennale, prévues par la LAVI, sont
+réservées.
+2
+
+La requête doit être présentée au moyen des formulaires officiels établis
+par le département.
+3
+
 4
+
+Pour le surplus, la procédure est réglée par la LPJA.
+
+Art. 11
+
+Instruction
+
+Le département établit les faits d'office sur la base des pièces versées au
+dossier par la personne requérante. Au besoin, il peut demander une expertise dont les frais sont pris en charge par l'Etat du Valais.
+1
+
+La personne requérante est tenue de libérer les tiers liés par le secret et
+de fournir tous les renseignements et toutes les pièces justificatives nécessaires à l'examen de la demande. Elle doit signaler immédiatement toute
+modification intervenue dans sa situation personnelle ou économique.
+2
+
+Si, après avoir reçu une sommation écrite, adressée en courrier recom mandé, lui signifiant la conséquence de son inaction, la personne requérante n'apporte pas dans le délai imparti la coopération que l'on peut exiger
+d'elle compte tenu des circonstances, la requête LAVI peut faire l'objet
+d'une décision de classement sommairement motivée.
+3
+
+Les autorités judiciaires fournissent au département, sous une forme appropriée, tous les renseignements et documents nécessaires au traitement
+de la requête.
+4
+
 Les renseignements sont fournis gratuitement par les autorités et les tiers
 appelés à coopérer.
-Art. 62
-d) Décision
+5
+
+Art. 12
+
+Décision
+
+Lorsque l'instruction est terminée, le département rend une décision à
+bref délai.
 1
-Lorsque l'instruction est terminée, le département rend une décision à bref
-délai.
+
+Si des sommes ont été versées à titre de provision, le département peut
+renoncer à en réclamer le remboursement total ou partiel lorsque celui-ci
+exposerait la victime à la gêne.
 2
-Si des sommes ont été versées à titre de provision, le département peut renoncer à en réclamer le remboursement total ou partiel lorsque celui-ci exp oserait la victime à la gêne.
-3
-Les décisions du département peuvent faire l'objet d'un recours de droit administratif au Tribunal cantonal, qui statue avec un plein pouvoir d'examen.
+
 4
-Il n'est pas perçu de frais, ni alloué de dépens.
-Art. 72
-e) Action récursoire
-1
-Le canton, représenté par le département en charge des finances, est subrogé
-dans les droits de la victime envers des tiers à concurrence du montant versé
-au titre de l'indemnisation et de la réparation morale.
-2
-Avant de faire valoir les droits du canton à l'endroit de l'auteur de l'infraction, il s'assure auprès de l'autorité compétente que l'action récursoire ne compromet pas la réinsertion sociale de l'intéressé.
-Art. 8
-Instruction et jugement des infractions contre l'intégrité sexuelle
-En cas de besoin, le Tribunal cantonal désigne, sur requête du juge d'instruction pénale ou du président du tribunal saisi, un juge ad hoc pour garantir l'application des articles 6, alinéa 3, et 10 LAVI.
-Art. 92
-Dispositions finales
-1
-Le Conseil d'Etat arrête les dispositions complémentaires nécessaires à la
-mise en oeuvre de la LAVI.
-2
-Le Département en charge de la santé prend les décisions et mesures qui ne
-sont pas expressément attribuées par la présente loi à une autre autorité.
-3
-Prise en application d'une loi fédérale, la présente loi n'est pas soumise à
-votation populaire.
-4
-Elle entre en vigueur le 1er janvier 1993.
-Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 11 novembre 1992.
-Le président du Grand Conseil: Herbert Volken
-Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
 
 312.5
--4Intitulé et modifications
+Les décisions du département peuvent faire l'objet d'un recours de droit
+administratif au Tribunal cantonal, qui statue avec un plein pouvoir d'examen.
+3
 
-Publication
+4
 
-L d'application de la loi fédérale sur l’aide aux
-victimes d'infractions du 11 novembre 1992 RO/VS 1992, 247
+Il n'est pas perçu de frais, ni alloué de dépens.
+
+5
+
+Les frais peuvent être mis à la charge de la partie téméraire.
+
+4 Subrogation et recouvrement
+Art. 13
+
+Subrogation
+
+Si des prestations d'aide immédiate, d'aide à plus long terme, des indemnités ou des réparations morales sont accordées par l'Etat en vertu de la
+LAVI, celui-ci est subrogé dans les prétentions de même nature que l'ayant
+droit peut faire valoir envers l'auteur de l'infraction ou un tiers.
 1
-L sur les subventions du 13 novembre 1995: n.:
-2bis
-RO/VS 1996, 54
+
+Art. 14
+
+Recouvrement
+
+Le département en charge des finances veille au recouvrement des montants versés auprès des tiers obligés, notamment auprès de l'auteur de l'infraction et de ses assureurs, de l'assurance privée de la victime ou de son
+assurance maladie ou accidents.
+1
+
+Avant de faire valoir les droits du canton à l'endroit de l'auteur de l'infraction, le département en charge des finances s'assure auprès de l'autorité
+compétente que l'action récursoire ne compromet pas les intérêts dignes
+de protection de la victime ou de ses proches ou la réinsertion sociale de
+l'auteur de l'infraction.
 2
-modification du 8 mai 2003: n.: art. 5a; n.t.: art. 4
-à 7, 9
-BO No 26/2003
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Lorsque la participation d'un débiteur primaire à la couverture du dom mage est établie, le centre de consultation transmet au département en
+charge des finances un décompte de l'aide versée à la victime ainsi que les
+données indispensables au recouvrement.
+3
+
+Art. 15
+
+Contestation
+
+En cas de contestation, le recouvrement devant les autorités judiciaires
+s'opère conformément aux dispositions de la loi sur la gestion et le contrôle
+administratifs et financiers du canton du 24 juin 1980 et du règlement
+concernant la représentation de l'Etat devant les tribunaux du 22 juin 1988.
+1
+
+5
+
+312.5
+5 Protection et droits particuliers dans la procédure pénale
+Art. 16
+
+Instruction et jugement des infractions contre l'intégrité
+sexuelle
+
+En cas de besoin, le Tribunal cantonal désigne, sur requête du juge d'instruction pénale ou du président du tribunal saisi, un juge ad hoc pour garantir l'application de l'article 35 lettres a et b LAVI.
+1
+
+6 Dispositions finales
+Art. 17
+
+Exécution
+
+Le Conseil d'Etat arrête les dispositions complémentaires nécessaires à la
+mise en oeuvre de la LAVI et de son ordonnance.
+1
+
+Le département en charge des affaires sociales prend les décisions et
+mesures qui ne sont pas expressément attribuées par la présente loi à une
+autre autorité.
+2
+
+Art. 18
+
+Modification et abrogation du droit en vigueur
+
+La loi d'application de la loi fédérale sur l'aide aux victimes d'infractions du
+11 novembre 1992 est abrogée.
+1
+
+Le règlement concernant la commission cantonale d'aide aux victimes
+d'infractions du 12 avril 1995 est abrogé.
+2
+
+Le code de procédure pénale du canton du Valais du 22 février 1962 est
+modifié.
+3
+
+Art. 19
+1
+
+Sont régis par l'ancien droit:
+
+a)
+
+6
+
+Droit transitoire
+
+le droit d'obtenir une indemnité et une réparation morale pour des
+faits qui se sont déroulés avant l'entrée en vigueur de la LAVI du 23
+mars 2007 et de la présente loi; les délais prévus à l'article 10 de la
+présente loi et à l'article 25 de la LAVI sont applicables au droit d'obtenir une indemnité et une réparation morale pour des faits qui se
+sont déroulés moins de deux ans avant l'entrée en vigueur de ces
+lois;
+
+312.5
+b)
+
+les demandes de contributions aux frais qui sont pendantes à l'entrée
+en vigueur de la présente loi et de la LAVI du 23 mars 2007.
+
+Art. 20
+
+Référendum et entrée en vigueur
+
+Prise en application d'une loi fédérale, la présente loi n'est pas soumise à
+votation populaire.
+1
+
+2
+
+Le Conseil d'Etat fixe la date de son entrée en vigueur.
+
+7
+
+312.5
+
+Tableau des modifications par date de décision
+Décision
+10.04.2008
+
+8
 
 Entrée en
 vigueur
-1.1.1993
-1.5.1996
-1.10.2003
+01.01.2009
+
+Elément
+
+Modification
+
+Source publication
+
+Acte législatif
+
+première
+version
+
+BO/Abl. 26/2008
+
+312.5
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+10.04.2008
+
+Entrée en
+vigueur
+01.01.2009
+
+Modification
+
+Source publication
+
+première
+version
+
+BO/Abl. 26/2008
+
+9
