@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et invalidité facultative
 831.111
 
 (OAF)1
-du 26 mai 1961 (Etat le 1er janvier 2008)
+du 26 mai 1961 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -135,7 +135,7 @@ s’assurer facultativement les personnes qui remplissent les conditions
 d’assurance de l’art. 2, al. 1, LAVS, y compris celles qui sont assujetties à l’AVS
 obligatoire pour une partie de leur revenu.
 
-2 ...14
+2 …14
 
 Art. 815
 
@@ -289,37 +289,37 @@ Taux de cotisation AVS/AI
 1 Les cotisations des assurés exerçant une activité lucrative sont égales à 9,8 % du
 
 revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
-864 francs par an.
+892 francs par an.
 2 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
-entre 864 francs et 9800 francs par an, déterminée sur la base de leur fortune et du
+entre 892 francs et 9800 francs par an, déterminée sur la base de leur fortune et du
 revenu acquis sous forme de rente. La cotisation se calcule comme suit:
-Fortune ou revenu annuel acquis sous forme
-de rente, multiplié par 20
+Fortune ou revenu annuel
+acquis sous forme de rente, multiplié par 20
 
 Cotisation
 annuelle
 
-fr.
+Fr.
 
-fr.
+Fr.
 
-Supplément pour chaque tranche de
-50 000 francs de fortune ou de revenu
-acquis sous forme de rente, multiplié
-par 20
-fr.
+Supplément pour chaque tranche
+de 50 000 francs de fortune ou de revenu
+acquis sous forme de rente,
+multiplié par 20
+Fr.
 
-864
-882
-3332
-9800
+892
+980
+3 332
+9 800
 
 –
 98
 147
 –
 
-Moins de
+moins de
 
 26
 27
@@ -327,8 +327,8 @@ Moins de
 29
 30
 
-500 000
-500 000
+550 000
+550 000
 1 750 000
 4 000 000 et plus
 
@@ -341,7 +341,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5633).
 Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
-ch. I de l’O du 22 sept. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4149).
+ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4719).
 
 5
 
@@ -424,7 +424,7 @@ Paiement des cotisations
 
 sursis jusqu’au moment où le transfert est possible. Si le risque se réalise pendant le
 sursis, les cotisations non prescrites sont compensées par les arrérages de rente.40
-4 ...41
+4 …41
 
 Art. 17
 
@@ -560,10 +560,10 @@ vie et si leur état civil s’est modifié. A cet effet elle leur demande un ce
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
 ils sont attestés par la représentation suisse.52
 
-F. ...
+F. …
 Art. 2253
 
-G. ...
+G. …
 Art. 23 et 2454
 
 H. Dispositions finales
@@ -768,12 +768,6 @@ Art. 16, al. 2
 pensation, elles peuvent être versées à la représentation suisse à l’étranger ou au
 service AVS/AI dans la monnaie du pays de séjour ou, exceptionnellement, dans une
 autre monnaie.75
-Art. 20, al. 1
-1 Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à
-
-l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.76
-Sur demande, elles seront versées en francs suisses par la caisse de compensation en
-main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse
 
 70
 71
@@ -781,7 +775,6 @@ main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr
 73
 74
 75
-76
 
 12
 
@@ -791,12 +784,17 @@ RO 1999 2685
 RO 2000 2828
 RO 2000 2828
 RO 1999 2685
-RO 1999 2685
 
 Assurance-vieillesse, survivants et invalidité facultative
 
 831.111
 
+Art. 20, al. 1
+1 Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à
+
+l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.76
+Sur demande, elles seront versées en francs suisses par la caisse de compensation en
+main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse
 de compensation peut autoriser le versement sur un compte postal ou un compte en
 banque, en Suisse ou dans le pays de résidence de l’ayant droit.77
 Art. 21, al. 2
@@ -805,9 +803,11 @@ Art. 21, al. 2
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
 ils seront attestés par la représentation suisse ou par le service AVS/AI.78
 
+76
 77
 78
 
+RO 1999 2685
 RO 1996 686, 1982 1282
 RO 1999 2685
 

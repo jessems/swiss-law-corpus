@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.111
 
 (VFV)1
-vom 26. Mai 1961 (Stand am 1. Januar 2008)
+vom 26. Mai 1961 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -111,7 +111,7 @@ Voraussetzungen
 rungsvoraussetzungen nach Artikel 2 Absatz 1 AHVG erfüllen, einschliesslich jener,
 die für einen Teil ihres Einkommens der obligatorischen Versicherung unterstellt
 sind.
-2 ...13
+2 …13
 
 Art. 814
 
@@ -261,7 +261,7 @@ Beitragssatz für die AHV/IV
 
 1 Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 9,8 Prozent des
 
-massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 864 Franken im Jahr entrichten.
+massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 892 Franken im Jahr entrichten.
 22
 23
 24
@@ -284,7 +284,7 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5633).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I
-der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4149).
+der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4719).
 
 831.111
 
@@ -292,7 +292,7 @@ Freiwillige AHV/IV
 
 2 Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und
 
-ihres Renteneinkommens einen Beitrag zwischen 864 und 9800 Franken im Jahr.
+ihres Renteneinkommens einen Beitrag zwischen 892 und 9800 Franken im Jahr.
 Der Beitrag berechnet sich wie folgt:
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
@@ -309,10 +309,10 @@ Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
 Franken
 
-864
-882
-3332
-9800
+892
+980
+3 332
+9 800
 
 –
 98
@@ -321,8 +321,8 @@ Franken
 
 weniger als
 
-500 000
-500 000
+550 000
+550 000
 1 750 000
 4 000 000 und mehr
 
@@ -402,7 +402,7 @@ Beitragszahlung
 zum Zeitpunkt, an dem sie überwiesen werden können, als gestundet. Vorbehalten
 bleibt die Verrechnung der gestundeten und nicht verjährten Beiträge mit fälligen
 Renten bei Eintritt des Versicherungsfalles.38
-4 ...39
+4 …39
 
 Art. 17
 
@@ -529,10 +529,10 @@ von ihnen ein.
 sitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der
 Ausgleichskasse werden sie von der Auslandsvertretung bestätigt.49
 
-F. ...
+F. …
 Art. 2250
 
-G. ...
+G. …
 Art. 23–2451
 
 H. Schlussbestimmungen
@@ -595,7 +595,8 @@ schaft können der freiwilligen Versicherung bis spätestens am 31. März 2001 b
 2 Schweizer Bürger in Mitgliedstaaten der Europäischen Gemeinschaft, die während
 
 der in Absatz 1 genannten Frist der freiwilligen Versicherung beigetreten sind, können versichert bleiben bis längstens am 31. März 2007, diejenigen, welche ihr
-50. Altersjahr vor dem 1. April 2001 vollendet haben, bis zum Erreichen des gesetzlichen Rentenalters.
+50. Altersjahr vor dem 1. April 2001 vollendet haben, bis zum Erreichen des
+gesetzlichen Rentenalters.
 3 Schweizer Bürger, die ihren Wohnsitz vor dem 31. März 2007 von einem Mit-
 
 gliedstaat der Europäischen Gemeinschaft in einen Nichtmitgliedsstaat verlegen,
@@ -645,7 +646,8 @@ Aufgaben der Auslandsvertretungen60
 nen Personen insbesondere folgende Aufgaben und stehen dafür mit der Ausgleichskasse in unmittelbarem Geschäftsverkehr:61
 a.
 
-Entgegennahme der Beitrittserklärungen und Überprüfung der darin enthaltenen Angaben;
+Entgegennahme der Beitrittserklärungen und Überprüfung der darin
+enthaltenen Angaben;
 
 b.
 
