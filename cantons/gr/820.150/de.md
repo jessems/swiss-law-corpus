@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.150"
 title: "Kantonale Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41365/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7906"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Zuständige Behörde und massgebliches Verfahren
 
 8 Die UVP wird von der Behörde des Kantons oder einer Gemeinde durchgeführt, die im Rahmen eines Bewilligungs-,
 
-Genehmigungs- oder Konzessionsverfahrens (massgebliches Verfahren) über das Projekt ent- scheidet (zuständige
+Genehmigungs- oder Konzessionsverfahrens (massgebliches Verfahren) über das Projekt entscheidet (zuständige
 Behörde).
 2 ... 9
 3 ... 10
@@ -177,7 +177,7 @@ Bekanntmachung des Berichts
 
 27 Die zuständige Behörde sorgt dafür, dass im Kantonsamtsblatt sowie in allfälligen weiteren ortsüblichen
 
-Publikationsorganen bekannt ge-geben wird, wo der Bericht während 30 Tagen eingesehen werden kann. Vorbehalten
+Publikationsorganen bekannt gegeben wird, wo der Bericht während 30 Tagen eingesehen werden kann. Vorbehalten
 bleiben abweichende Fristen über Auflagen im massgeblichen Verfahren.
 2
 
@@ -283,6 +283,10 @@ Nr.
 
 Anlagetyp 37
 
+massgebliches Verfahren
+
+zuständige Behörde
+
 1
 
 Verkehr
@@ -296,29 +300,22 @@ Strassenverkehr
 *) Hauptstrassen, die mit
 Bundeshilfe ausgebaut werden
 
-11.3
-
-Andere Hochleistungs- und
-Hauptverkehrsstrassen (HLS und
-HVS)
-
-11.4
-
-Parkhäuser und -plätze für mehr
-als 300 Motorwagen
-
-massgebliches Verfahren
-
-zuständige Behörde
-
 kantonales
 Projektgenehmigungsverfahren (Art. 33
 ff. Strassengesetz 38 )
 
 Regierung
 
-39 Nutzungsplangenehmigungsverfahren Regierung
+11.3
 
+Andere Hochleistungs- und
+Hauptverkehrsstrassen (HLS
+und HVS)
+
+11.4
+
+Parkhäuser und -plätze für mehr 39 Nutzungsplangenehmigungsverfahren Regierung
+als 300 Motorwagen
 (Art. 37 KRG 40 ), sofern dieses eine
 umfassende Prüfung ermöglicht;
 In den übrigen Fällen
@@ -334,9 +331,9 @@ Gemeinde
 
 13.2
 
-Industriehafen mit ortsfesten Lade- Baubewilligungsverfahren (Art. 5 Abs. 1 Gemeinde
-und Entlade-Einrichtungen
-KRG 43 )
+Industriehafen mit ortsfesten
+Baubewilligungsverfahren (Art. 5 Abs. 1 Gemeinde
+Lade- und Entlade-Einrichtungen KRG 43 )
 
 13.3
 
@@ -358,81 +355,87 @@ Energieerzeugung mit einer
 Feuerleistung von mehr als
 100 MWth
 
-46 Gemeinde/Departement für
+21.3
+
+*) Speicher- und Laufkraftwerke 48 Mehrstufige UVP:
+sowie Pumpspeicherwerke mit
+mehr als 3 MW
+1. Stufe:
+
+46 Gemeinde/Departement
 Baubewilligungs- bzw.
 44
 Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 47
-45
-und 2 KRG )
+(Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 45 )
+Soziales 47
 
-21.3
+Regierung
 
-*) Speicher- und Laufkraftwerke
-sowie Pumpspeicherwerke mit
-mehr als 3 MW
-
-48 Mehrstufige UVP:
-
-21.4
-
-1. Stufe:
 Konzessionsgenehmigungsverfahren
 (Art. 52 ff. Wasserrechtsgesetz,
 BWRG 49 ) 50
+2. Stufe:
 
 Regierung
 
-2. Stufe:
 Projektgenehmigungsverfahren (Art. 57
 ff. Wasserrechtsgesetz, BWRG)
-
-Regierung
+21.4
 
 Anlagen zur Nutzung der
 Erdwärme (einschliesslich der
 Wärme von Grundwasser) mit
 mehr als 5 MWth
 
-53 Gemeinde/Departement für
+53 Gemeinde/Departement
 Baubewilligungs- bzw.
-51
-Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 54
-52
-und 2 KRG )
+Zustimmungsverfahren 51 (Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 52 )
+Soziales 54
 
 21.5 55 Gaswerke, Kokereien,
 Kohlenverflüssigungsanlagen
 
-59 Gemeinde/Departement für
+59 Gemeinde/Departement
 Baubewilligungs- bzw.
-Zustimmungsverfahren 56 (Art. 5 Abs. 1 Volkswirtschaft und Soziales 60
+56
+Zustimmungsverfahren
+(Art. 5 Abs. 1 für Volkswirtschaft und
 und 2 KRG 57 ),
+Soziales 60
 
 falls kein Baubewilligungsverfahren
 durchgeführt wird,
 Plangenehmigungsverfahren (Art. 7
 ArG 58 )
 21.6 61 *) Erdölraffinerien
-21.7 62 Anlagen zur Gewinnung von Erdöl,
-Erdgas oder Kohle
+21.7 62 Anlagen zur Gewinnung von
+Erdöl, Erdgas oder Kohle
 22
 
 Übertragung und Lagerung von Energie
 
 22.3
 
-63 Lager für Gas, Brennstoff und
-
+63 Lager für Gas, Brennstoff und Baubewilligungs- bzw.
+66 Gemeinde/Departement
 Treibstoff, die bei
+Zustimmungsverfahren 64 (Art. 5 Abs. 1 für Volkswirtschaft und
 Normalbedingungen mehr als
+und 2 KRG 65 )
+Soziales 67
 50 000 m3 Gas bzw. 5 000 m3
 Flüssigkeit enthalten.
+
 22.4
 
-Kohlenlager mit mehr als 50 000
+Kohlenlager mit mehr als 50 000 Baubewilligungs- bzw.
+Gemeinde/Departement des
 m3 Lagerkapazität
+Zustimmungsverfahren 68 (Art. 5 Abs. 1 Innern und der
+Volkswirtschaft 70
+und 2 KRG 69 )
 
 3
 
@@ -447,60 +450,62 @@ von mehr als 0,5 km2 mittlerer
 Seeoberfläche einschl.
 Betriebsvorschriften
 
-66 Gemeinde/Departement für
-Baubewilligungs- bzw.
-64
-Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 67
-65
-und 2 KRG )
-
-Baubewilligungs- bzw.
-Gemeinde/Departement des
-Zustimmungsverfahren 68 (Art. 5 Abs. 1 Innern und der Volkswirtschaft 70
-und 2 KRG 69 )
-
-73 Gemeinde/Departement für
+73 Gemeinde/Departement
 Baubewilligungs- bzw.
 71
 Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 74
-72
-und 2 KRG )
+(Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 72 )
+Soziales 74
 
 30.2
 
-75 Wasserbauliche Massnahmen
+75 Wasserbauliche Massnahmen 76 kantonales
+
+78 Regierung
 
 wie: Verbauungen,
+Projektgenehmigungsverfahren (Art. 10
 Eindämmungen, Korrektionen,
+ff. Wasserbaugesetz, KWBG) 77
 Geschiebe- und
 Hochwasserrückhalteanlagen im
 Kostenvoranschlag von mehr als
 15 Mio. Franken.
 30.3
 
-Schüttungen in Seen von mehr als
-10 000 m3
+Schüttungen in Seen von mehr
+als 10 000 m3
+
+81 Gemeinde/Departement
+Baubewilligungs- bzw.
+Zustimmungsverfahren 79 (Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 80 )
+Soziales 82
 
 30.4
 
 Ausbeutung von Kies, Sand und
+anderem Material aus
+Gewässern von mehr als
+50 000 m3/Jahr (ohne einmalige
+Entnahme aus Gründen der
+Hochwassersicherheit)
+
 Nutzungsplangenehmigungsverfahren
-anderem Material aus Gewässern (Art. 37 KRG 76 ), sofern dieses eine
-von mehr als 50 000 m3/Jahr (ohne umfassende Prüfung ermöglicht, in den
-einmalige Entnahme aus Gründen übrigen Fällen
-der Hochwassersicherheit)
+(Art. 37 KRG 83 ), sofern dieses eine
+umfassende Prüfung ermöglicht, in den
+übrigen Fällen
 
 Regierung
 
-79 Gemeinde/Departement für
+86 Gemeinde/Departement
 Baubewilligungs- bzw.
-77
+84
 Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 80
-78
-und 2 KRG )
+(Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 85 )
+Soziales 87
 
 4
 
@@ -510,8 +515,8 @@ Entsorgung
 
 Autoschredder-Anlagen
 
-Baubewilligungsverfahren (Art. 5
-KRG 81 )
+Baubewilligungsverfahren
+(Art. 5 KRG 88 )
 
 Gemeinde
 
@@ -522,20 +527,18 @@ Deponievolumen von mehr als
 500 000 m3
 
 Nutzungsplangenehmigungsverfahren
-(Art. 37 KRG 82 ), sofern dieses eine
+(Art. 37 KRG 89 ), sofern dieses eine
 umfassende Prüfung ermöglicht, in den
 übrigen Fällen
 
 Regierung
 
+92 Gemeinde/Departement
+
 Baubewilligungs- bzw.
-Zustimmungsverfahren 83 (Art. 5 Abs. 1
-und 2 KRG 84 )
-
-85 Gemeinde/Departement für
-
-Volkswirtschaft und Soziales 86
-
+für Volkswirtschaft und
+Zustimmungsverfahren 90 (Art. 5 Abs. 1 Soziales 93
+und 2 KRG 91 )
 40.5
 
 Reaktordeponien
@@ -546,76 +549,78 @@ Reststoffdeponien
 
 40.7
 
-89 Gemeinde/Departement für
-Anlagen zum Sortieren, Behandeln Baubewilligungs- bzw.
-87
-und Verbrennen von Abfällen mit
-Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 90
-Behandlungskapazität von mehr
-88
+96 Gemeinde/Departement
+Anlagen zum Sortieren,
+Baubewilligungs- bzw.
+94
+Behandeln und Verbrennen von Zustimmungsverfahren
+(Art. 5 Abs. 1 für Volkswirtschaft und
+Abfällen mit
+95
 und 2 KRG )
+Soziales 97
+Behandlungskapazität von mehr
 als 1 000 t/Jahr
 
 40.8
 
-Zwischenlager für mehr als 1000 t
-flüssige oder mehr als 5000 t feste
-oder schlammförmige
+Zwischenlager für mehr als 1000
+t flüssige oder mehr als 5000 t
+feste oder schlammförmige
 Sonderabfälle
 
 40.9
 
 Abwasserreinigungsanlagen für
-eine Kapazität von mehr als 20 000
-Einwohnergleichwerten
+eine Kapazität von mehr als
+20 000 Einwohnergleichwerten
 
 5
 
-Landesverteidigung 91
+Landesverteidigung 98
 
-52 92
-52.1 93
-50.5 94 300-m-Schiessanlagen mit mehr
+52 99
+52.1 100
+104 Gemeinde/Departement
+50.5 101 300-m-Schiessanlagen mit mehr Baubewilligungs- bzw.
 als 15 Scheiben
-6 99
+Zustimmungsverfahren 102 (Art. 5 Abs. 1 für Volkswirtschaft und
+und 2 KRG 103 )
+Soziales 105
+
+6 106
 
 Sport, Tourismus und Freizeit
 
-97 Gemeinde/Departement für
-Baubewilligungs- bzw.
-Zustimmungsverfahren 95 (Art. 5 Abs. 1 Volkswirtschaft und Soziales 98
-und 2 KRG 96 )
-
 60.2
 
-Pistenanlagen für motorsportliche
-Veranstaltungen
-
+Pistenanlagen für
 Nutzungsplangenehmigungsverfahren
-(Art. 37 KRG 100 ), sofern dieses eine
+motorsportliche Veranstaltungen (Art. 37 KRG 107 ), sofern dieses eine
 umfassende Prüfung ermöglicht, in den
 übrigen Fällen
 
 Regierung
 
+110 Gemeinde/Departement
 Baubewilligungs- bzw.
-103 Gemeinde/Departement für
-Zustimmungsverfahren 101 (Art. 5 Abs. 1
-Volkswirtschaft und Soziales 104
-und 2 KRG 102 )
+Zustimmungsverfahren 108 (Art. 5 Abs. 1 für Volkswirtschaft und
+Soziales 111
+und 2 KRG 109 )
+
 60.3
 
 Skipisten mit
 Terrainveränderungen von mehr
-als 2000 m2, die nicht im Verfahren
-über Luftseilbahnen oder Skilifte
-beurteilt worden sind
+als 2000 m2, die nicht im
+Verfahren über Luftseilbahnen
+oder Skilifte beurteilt worden
+sind
 
 60.4
 
-Beschneiungsanlagen, sofern die
-beschneite Fläche über 5 ha
+Beschneiungsanlagen, sofern
+die beschneite Fläche über 5 ha
 beträgt
 
 60.5
@@ -626,13 +631,14 @@ Tribünenanlagen für mehr als
 
 60.6
 
-Vergnügungsparks mit einer Fläche
-von mehr als 75 000 m2 oder für
-mehr als 4000 Besucher/Tag
+Vergnügungsparks mit einer
+Fläche von mehr als 75 000 m2
+oder für mehr als 4000
+Besucher/Tag
 
-60.7 105 Golfplätze mit neun und mehr
+60.7 112 Golfplätze mit neun und mehr
 Löchern
-7 106
+7 113
 
 Industrielle Betriebe
 
@@ -640,6 +646,20 @@ Industrielle Betriebe
 
 *) Aluminiumhütten
 
+117 Gemeinde/Departement
+Baubewilligungs- bzw.
+114
+Zustimmungsverfahren
+(Art. 5 Abs. 1 für Volkswirtschaft und
+115
+und 2 KRG
+),
+Soziales 118
+
+falls kein Baubewilligungsverfahren
+durchgeführt werden muss,
+Plangenehmigungsverfahren (Art. 7
+ArG 116 ).
 70.2
 
 Stahlwerke
@@ -673,27 +693,27 @@ mehr als 10 000 t/Jahr
 70.7
 
 Chemikalienlager mit einer
-Lagerkapazität von mehr als 1000 t
+Lagerkapazität von mehr als
+1000 t
 
 70.8
 
-Sprengstoff- und Munitionsfabriken
-
-110 Gemeinde/Departement für
-Baubewilligungs- bzw.
-Zustimmungsverfahren 107 (Art. 5 Abs. 1 Volkswirtschaft und Soziales 111
-und 2 KRG 108 ),
-falls kein Baubewilligungsverfahren
-durchgeführt werden muss,
-Plangenehmigungsverfahren (Art. 7
-ArG 109 ).
+Sprengstoff- und
+Munitionsfabriken
 
 70.9
 
+122 Gemeinde/Departement
 Schlächtereien und
-fleischverarbeitende Betriebe mit
-einer Produktionskapazität von
+Baubewilligungs- bzw.
+fleischverarbeitende Betriebe mit Zustimmungsverfahren 119 (Art. 5 Abs. 1 für Volkswirtschaft und
+einer Produktionskapazität von und 2 KRG 120 ),
+Soziales 123
 mehr als 5000 t im Jahr
+falls kein Baubewilligungsverfahren
+durchgeführt werden muss,
+Plangenehmigungsverfahren (Art. 7
+ArG 121 ).
 
 70.10
 
@@ -702,8 +722,8 @@ Zementfabriken
 70.11
 
 Glashütten mit einer
-Produktionskapazität von mehr als
-30 000 t/Jahr
+Produktionskapazität von mehr
+als 30 000 t/Jahr
 
 70.12
 
@@ -723,43 +743,30 @@ Spanplattenwerke
 
 70.15
 
-117 Weitere Anlagen, deren
-
-115 Gemeinde/Departement für
-Baubewilligungs- bzw.
-112
-Zustimmungsverfahren
-(Art. 5 Abs. 1 Volkswirtschaft und Soziales 116
-113
-und 2 KRG
-),
-falls kein Baubewilligungsverfahren
-durchgeführt werden muss,
-Plangenehmigungsverfahren (Art. 7
-ArG 114 ).
+124 Weitere Anlagen, deren
 
 Rohgasmassenstrom (bei Ausfall
 der Rauchgasreinigung) im
 Vollastbetrieb die
 Emissionsbegrenzungen der
-Luftreinhalte-Verordnung 118
-a) für Stoffe nach Anhang 1 Ziff. 5
-um mehr als das 20fache oder
-b) für andere Stoffe nach Anhang 1
-um mehr als das 100fache
-überschreitet
+Luftreinhalte-Verordnung 125
+a) für Stoffe nach Anhang 1 Ziff.
+5 um mehr als das 20fache oder
+b) für andere Stoffe nach
+Anhang 1 um mehr als das
+100fache überschreitet
 8
 
 Andere Anlagen
 
 80.1
 
-119 Projektgenehmigungsverfahren (Art. 121 Departement für
+126 Projektgenehmigungsverfahren (Art. 128 Departement für
 Gesamtmeliorationen, d.h.
 Güterzusammenlegungen von
 44bis ff. Meliorationsgesetz des Kantons Volkswirtschaft und Soziales
 mehr als 400 ha oder mit
-Graubünden 120 )
+Graubünden 127 )
 kulturtechnischen Massnahmen,
 wie Bewässerungen und
 Entwässerungen von Kulturland
@@ -767,51 +774,47 @@ von mehr als 20 ha oder mit
 Terrainveränderungen von mehr
 als 5 ha, sowie generelle
 landwirtschaftliche
-Gesamterschliessungsprojekte von
-mehr als 400 ha
+Gesamterschliessungsprojekte
+von mehr als 400 ha
 
 80.2
 
-122 Generelle
+129 Generelle
 
-123 Projektgenehmigungsverfahren (Art.
+130 Projektgenehmigungsverfahren (Art.
 
 Waldzusammenlegungsprojekte
 und forstliche
 Erschliessungsprojekte von mehr
-als 400 ha (gemäss Perimeter der
-Vorstudie)
+als 400 ha (gemäss Perimeter
+der Vorstudie)
 
-14 des kantonalen Waldgesetzes 124 )
+14 des kantonalen Waldgesetzes 131 )
 
-Kies- und Sandgruben,
-Steinbrüche und andere nicht der
-Energiegewinnung dienende
-Materialentnahmen aus dem
-Boden mit einem abbaubaren
-Gesamtvolumen von mehr als
-300 000 m3
-
-Nutzungsplangenehmigungsverfahren
-(Art. 37 KRG 125 ), sofern dieses eine
-umfassende Prüfung ermöglicht, in den
-übrigen Fällen
+Regierung
 
 80.3
 
+Kies- und Sandgruben,
+Nutzungsplangenehmigungsverfahren
 Regierung
-
-Regierung
-
-128 Gemeinde/Departement für
+132
+Steinbrüche und andere nicht
+(Art. 37 KRG
+), sofern dieses eine
+der Energiegewinnung dienende umfassende Prüfung ermöglicht, in den
+Materialentnahmen aus dem
+übrigen Fällen
+135 Gemeinde/Departement
+Boden mit einem abbaubaren
+Gesamtvolumen von mehr als
 Baubewilligungs- bzw.
-Volkswirtschaft und Soziales 129
-126
-Zustimmungsverfahren
-(Art. 5 Abs. 1
-und 2 KRG 127 )
+für Volkswirtschaft und
+300 000 m3
+Zustimmungsverfahren 133 (Art. 5 Abs. 1 Soziales 136
+und 2 KRG 134 )
 
-80.4 130 Anlagen für die Haltung
+80.4 137 Anlagen für die Haltung
 landwirtschaftlicher Nutztiere mit
 mehr als
 –
@@ -826,34 +829,34 @@ oder
 
 –
 
-75 Plätzen für Mutterschweine
-oder
+75 Plätzen für
+Mutterschweine oder
 
 –
 
-500 Plätzen für Mastschweine
-oder
+500 Plätzen für
+Mastschweine oder
 
 –
 
-6 000 Plätzen für Leghennen
-oder
+6 000 Plätzen für
+Leghennen oder
 
 –
 
-6 000 Plätzen für Mastpoulets
-oder
+6 000 Plätzen für
+Mastpoulets oder
 
 –
 
 1 500 Masttruten
 
-80.5 131 Einkaufszentren mit mehr als 5 000
-m2 Verkaufsfläche
-80.6 132 Güterumschlagsplätze mit
+80.5 138 Einkaufszentren mit mehr als
+5 000 m2 Verkaufsfläche
+80.6 139 Güterumschlagsplätze mit
 Verteilzentren mit mehr als
 20 000 m2 Lagerfläche
-80.7 133 134 Ortsfeste Funkanlagen (nur
+80.7 140 141 Ortsfeste Funkanlagen (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Sendeleistung
 Endnoten
@@ -1057,11 +1060,11 @@ BR 810.100
 50
 
 Die Konzessionsgemeinden können vor der Konzessionserteilung die Beurteilung des Berichts durch die Fachstelle
-verlangen. Diese kann zu diesem Zweck direkt mit den Verfahrensbeteiligten verkehren. Antragstellendes
-Departementen ist das Erziehungs-, Kultur- und Umweltschutzdepartement. Für den Fall dieses vorgezogenen
-Verfahrens sorgen die Konzessionsgemeinden für die Bekanntmachung des Berichts und gegebenenfalls der
-Beurteilung zuhanden der stimmberechtigten Gemeindeeinwohner (diese Bekanntmachung gilt nicht als öffentliche
-Auflage im Sinne von Art. 7 KVUVP).
+verlangen. Diese kann zu diesem Zweck direkt mit den Verfahrensbeteiligten verkehren. Antragstellendes Departement
+ist das Erziehungs-, Kultur- und Umweltschutzdepartement. Für den Fall dieses vorgezogenen Verfahrens sorgen die
+Konzessionsgemeinden für die Bekanntmachung des Berichts und gegebenenfalls der Beurteilung zuhanden der
+stimmberechtigten Gemeindeeinwohner (diese Bekanntmachung gilt nicht als öffentliche Auflage im Sinne von Art. 7
+KVUVP).
 
 51
 
@@ -1165,139 +1168,139 @@ Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 76
 
-Nunmehr Art. 49, KRG; BR 801.100
+Fassung gemäss RB vom 16. Dezember 2008; am 1. Januar 2009 in Kraft getreten.
 
 77
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+BR 807.700
 
 78
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Fassung gemäss RB vom 16. Dezember 2008; am 1. Januar 2009 in Kraft getreten.
 
 79
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 80
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 81
 
-Nunmehr Art. 86 Abs. 1 KRG; BR 801.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 82
 
-Nunmehr Art. 49, KRG; BR 801.100
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 83
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Nunmehr Art. 49, KRG; BR 801.100
 
 84
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 85
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 86
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 87
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 88
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Nunmehr Art. 86 Abs. 1 KRG; BR 801.100
 
 89
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Nunmehr Art. 49, KRG; BR 801.100
 
 90
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 91
 
-neu: Militärische Bauten und Anlagen, vgl. UVPV; SR 814.011
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 92
 
-überholt, vgl. UVPV; SR 814.011
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 93
 
-überholt, vgl. UVPV; SR 814.011
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 94
 
-Neue Nummerierung, vgl. UVPV; SR 814.011
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 95
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 96
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 97
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 98
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+neu: Militärische Bauten und Anlagen, vgl. UVPV; SR 814.011
 
 99
 
-Fassung gemäss RB vom 27. Oktober 1998 (ausgenommen Anlagetyp 60.4)
+überholt, vgl. UVPV; SR 814.011
 
 100
 
-Nunmehr Art. 49 KRG; BR 801.100
+überholt, vgl. UVPV; SR 814.011
 
 101
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Neue Nummerierung, vgl. UVPV; SR 814.011
 
 102
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 103
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 104
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 105
 
-Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 106
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 27. Oktober 1998 (ausgenommen Anlagetyp 60.4)
 
 107
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Nunmehr Art. 49 KRG; BR 801.100
 
 108
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 109
 
-SR 822.11
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 110
 
@@ -1309,67 +1312,67 @@ Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 112
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 113
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+Fassung gemäss RB vom 27. Oktober 1998
 
 114
 
-SR 822.11
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 115
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 116
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+SR 822.11
 
 117
 
-Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 118
 
-SR 814.318.142.1
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 119
 
-Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 120
 
-BR 915.100
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
 
 121
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+SR 822.11
 
 122
 
-Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 123
 
-Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
 
 124
 
-BR 920.100
+Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 125
 
-Nunmehr Art. 49 KRG; BR 801.100
+SR 814.318.142.1
 
 126
 
-Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
+Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 127
 
-Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+BR 915.100
 
 128
 
@@ -1377,24 +1380,52 @@ Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft get
 
 129
 
-Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 130
 
-Fassung gemäss RB vom 27. Oktober 1998
+Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
 
 131
 
-Fassung gemäss RB vom 27. Oktober 1998
+BR 920.100
 
 132
 
-Fassung gemäss RB vom 27. Oktober 1998
+Nunmehr Art. 49 KRG; BR 801.100
 
 133
 
-Fassung gemäss RB vom 27. Oktober 1998
+Gemäss neuem KRG: Baubewilligungs- bzw. BAB-Bewilligungsverfahren
 
 134
+
+Nunmehr Art. 86 Abs. 1 und Art. 87 KRG; BR 801.100
+
+135
+
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+
+136
+
+Zuständige Behörde gemäss neuem KRG: Gemeinde/Amt für Raumentwicklung
+
+137
+
+Fassung gemäss RB vom 27. Oktober 1998
+
+138
+
+Fassung gemäss RB vom 27. Oktober 1998
+
+139
+
+Fassung gemäss RB vom 27. Oktober 1998
+
+140
+
+Fassung gemäss RB vom 27. Oktober 1998
+
+141
 
 Fassung gemäss RB vom 27. Februar 1996, siehe FN zu Art. 2
