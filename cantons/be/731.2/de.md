@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/107500/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -277,7 +277,7 @@ Art. 13
 
 Buchstabe b und der von ihnen mehrheitlich beherrschten oder konzessionierten Auftraggeberinnen oder
 Auftraggeber nach Artikel 2 Absatz 1 Buchstabe c kann bei der Regierungsstatthalterin oder beim
-Regierungsstatthalter Verwaltungsbeschwerde erhoben werden.
+Regierungsstatthalter Beschwerde [Fassung vom 29. 10. 2008] erhoben werden.
 2 Die Beschwerdeentscheide der Regierungsstatthalterin oder des Regierungsstatthalters sind mit
 
 Beschwerde beim Verwaltungsgericht anfechtbar.
@@ -1007,3 +1007,6 @@ Anhang 3
 
 11.6.2002 G
 BAG 02–92, in Kraft am 1. 1. 2003
+Änderungen
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009

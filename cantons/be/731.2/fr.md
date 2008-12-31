@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2"
 title: "Gesetz über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/107500/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
 format: "pdf"
 ---
@@ -271,8 +271,8 @@ Art. 13
 1 Les décisions des autorités adjudicatrices communales au sens de l'article 2, alinéa 1, lettre b, des
 
 adjudicateurs ou des adjudicatrices qu'elles contrôlent majoritairement ou à qui elles ont accordé une
-concession au sens de l'article 2, alinéa 1, lettre c peuvent faire l'objet d'un recours administratif auprès du
-préfet ou de la préfète.
+concession au sens de l'article 2, alinéa 1, lettre c peuvent faire l'objet d'un recours [Teneur du 29. 10.
+2008] auprès du préfet ou de la préfète.
 2 Les décisions sur recours rendues par le préfet ou la préfète sont susceptibles de recours au Tribunal
 
 administratif.
@@ -429,11 +429,11 @@ Seuils
 1 Les seuils de marchés aux traités internationaux sont mentionnés dans l'annexe 1. [Teneur du 15. 3.
 
 2001]
+1bis Les seuils des marchés publics non soumis aux traités internationaux sont mentionnés dans l'annexe
 
-Les seuils des marchés publics non soumis aux traités internationaux sont mentionnés dans l'annexe 2.
-[Introduit le 15. 3. 2001]
+2. [Introduit le 15. 3. 2001]
+1ter La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
 
-La taxe sur la valeur ajoutée n'est pas prise en considération pour l'estimation de la valeur du marché.
 [Introduit le 15. 3. 2001]
 2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités internationaux pour la
 
@@ -670,7 +670,8 @@ Droit et délai [Teneur du 15. 3. 2001]
 1 Les décisions de l'adjudicateur peuvent faire l'objet d'un recours auprès d'une autorité juridictionnelle
 
 cantonale. Celle-ci statue de manière définitive.
-Sont réputées décisions sujettes à recours: [Alinéa 1bisintroduit le 15. 3. 2001]
+1bis Sont réputées décisions sujettes à recours: [Alinéa 1bisintroduit le 15. 3. 2001]
+
 a
 
 l'appel d'offres;
@@ -694,7 +695,7 @@ l'adjudication, sa révocation ou l'interruption d'une procédure d'adjudication
 2 Le recours, dûment motivé, doit être déposé dans les dix jours dès la notification de la décision
 
 d'adjudication.
-Les féries judiciaires ne s'appliquent pas. [Introduit le 15. 3. 2001]
+2bis Les féries judiciaires ne s'appliquent pas. [Introduit le 15. 3. 2001]
 3 En l'absence de dispositions d'exécution cantonale, le Tribunal fédéral est compétent pour connaître de
 
 tous recours concernant l'application du présent accord.
@@ -781,7 +782,8 @@ Adjudicateurs
 
 Cantons
 
-Valeurs-seuils en Fr. (valeurseuils en DTS)
+Valeurs-seuils en Fr.
+(valeur-seuils en DTS)
 marchés de construction
 (valeur totale)
 
@@ -801,12 +803,13 @@ marchés de services
 
 (200 000)
 
-Autorités/entreprises 9 575 000
-publiques dans les
-secteurs de l'eau,
-de l'énergie, des
+Autorités/entreprises
+publiques dans les secteurs
+de l'eau, de l'énergie, des
 transports et des
 télécommunications
+
+9 575 000
 
 766 000
 
@@ -822,7 +825,8 @@ b) En vertu de l'accord entre la Communauté européenne et la Confédération, 
 sont également soumis aux dispositions des traités internationaux
 Adjudicateurs
 
-Valeurs-seuils en Fr. (valeurseuils en Euro)
+Valeurs-seuils en Fr.
+(valeur-seuils en Euro)
 marchés de construction
 (valeur totale)
 
@@ -844,15 +848,13 @@ Communes
 
 (240 000)
 
-Entreprises privées 9 575 000
-ayant des droits
-spéciaux ou
-exclusifs dans les
-secteurs de l'eau,
-de l'énergie et du
-transport (y compris
-les téléphériques et
-les remontepentes)
+Entreprises privées ayant
+9 575 000
+des droits spéciaux ou
+exclusifs dans les secteurs
+de l'eau, de l'énergie et du
+transport (y compris les
+téléphériques et les remontepentes)
 
 766 000
 
@@ -864,19 +866,15 @@ les remontepentes)
 
 766 000
 
-Entreprises
+Entreprises publiques ou
 8 000 000
-publiques ou
-privées ayant des
-droits spéciaux ou
-exclusifs dans le
-secteur du
-transport ferroviaire
-et dans le secteur
+privées ayant des droits
+spéciaux ou exclusifs dans le
+secteur du transport
+ferroviaire et dans le secteur
 énergétique
-(approvisionnement
-en gaz et en
-chaleur)
+(approvisionnement en gaz
+et en chaleur)
 
 640 000
 
@@ -886,12 +884,10 @@ chaleur)
 
 (400 000)
 
-Entreprises
+Entreprises publiques ou
 8 000 000
-publiques ou
-privées ayant des
-droits spéciaux ou
-exclusifs dans le
+privées ayant des droits
+spéciaux ou exclusifs dans le
 secteur des
 télécommunications
 
@@ -909,22 +905,18 @@ télécommunications
 
 Annexe 2 [Teneur du 15. 3. 2001]
 Valeurs-seuils et procédures applicables aux marchés non soumis aux traités internationaux
-Champ
-d'application
+Champ d'application
 
-Fournitures (valeursseuils en Fr.)
+Fournitures (valeurs- Services (valeursseuils en Fr.)
+seuils en Fr.)
 
-Services (valeursseuils en Fr.)
-
-Construction (valeursseuils en Fr.)
+Construction
+(valeurs-seuils en Fr.)
 Second uvre
 
 Gros uvre
 
-Procédure de
-gré à gré
-
-jusqu'à 100 000
+Procédure de gré à gré jusqu'à 100 000
 
 jusqu'à 150 000
 
@@ -932,10 +924,7 @@ jusqu'à 150 000
 
 jusqu'à 300 000
 
-Procédure sur
-invitation
-
-jusqu'à 250 000
+Procédure sur invitation jusqu'à 250 000
 
 jusqu'à 250 000
 
@@ -943,19 +932,23 @@ jusqu'à 250 000
 
 jusqu'à 500 000
 
+Procédure
+ouverte/sélective
+
 dès 250 000
 
 dès 250 000
 
 dès 500 000
 
-Procédure
 dès 250 000
-ouverte/sélective
 
 Appendice
 11.6.2002 L
 ROB 02–92; en vigueur dès le 1. 1. 2003
-Modification
+Modifications
 9.2.2004 L
 ROB 04–56; en vigueur dès le 23. 8. 2004
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
