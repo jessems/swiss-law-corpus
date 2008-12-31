@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34467/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/34469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6967"
 format: "pdf"
 ---
@@ -649,26 +649,26 @@ beim Regierungsrat und gegen dessen Entscheide nach Massgabe des Verwaltungsrech
 
 Art. 55 *
 Rechtsschutz in den übrigen Planungsverfahren
-1
+1 Gegen die übrigen planerischen Entscheide des Gemeinderates kann bin-
 
-Gegen die übrigen planerischen Entscheide des Gemeinderates kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+nen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 2 Die erstinstanzlichen planerischen Entscheide des Regierungsrates sowie
-dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. Die
-Beschwerdeentscheide des Regierungsrates über Planungszonen gemäss
-Artikel 17 sind endgültig.
-3 Vorbehalten bleibt der Rechtsschutz gegen Beschlüsse der Stimmberechtigten nach den Artikeln 72 und 144 des Gemeindegesetzes.1)
+dessen Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
+3
+Vorbehalten bleibt der Rechtsschutz gegen Beschlüsse der Stimmberechtigten nach den Artikeln 72 und 144 des Gemeindegesetzes.1)
+4 Gegen Erlass und Genehmigung des kantonalen Richtplanes ist kein
+Rechtsmittel zulässig.
 Art. 56
 Rechtsschutz in den übrigen baurechtlichen Verfahren
 1
-
 Gegen alle Verfügungen der baupolizeilichen Organe der Gemeinden und
 des Kantons kann binnen 14 Tagen beim Regierungsrat Beschwerde erhoben werden.
 2 Die erstinstanzlichen Entscheide des Regierungsrates sowie dessen
 Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
+
 Art. 57*
 Strafbestimmung
 1 Übertretungen dieses Gesetzes und seiner Ausführungserlasse werden auf
-
 Antrag des Gemeinderates oder des Departements vom zuständigen Richter mit Busse bestraft. Übertretungen der baupolizeilichen Vorschriften der
 Gemeinden werden vom Gemeinderat, beziehungsweise auf Antrag desselben oder des Departements vom zuständigen Richter, mit Busse bestraft.
 Bei schwerwiegenden Übertretungen kann der Richter zusätzlich auf Haft
@@ -680,7 +680,7 @@ Stellung eines Anzeigers ein.
 
 GS II E/2
 
-7. 5. 2006 – 30/31
+1. 7. 2008– 33
 
 15
 
@@ -714,6 +714,10 @@ Art. 53 a (n) in Kraft ab 1. Juli 2004
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 6 Abs. 1 und 3, 16 Abs. 3, 34, 35 Abs. 1, 36 Abs. 1, 37 Abs. 3, 38, 45
 Abs. 1 und 2, 48 Abs. 2, 53 Abs. 3 und 4, 57 Abs. 1 und 2 in Kraft ab LG 2006
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 518)
+Art. 55 Abs. 2 und 4 (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE
+10. Bd. Heft 7 S. 521 Ziff. III
 
 1) B des RR vom 6. Juni 1989
 
