@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116591/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -154,7 +154,7 @@ wenn die Voraussetzungen nach Artikel 9 nicht erfüllt sind.
 Anstellungen für Einzellektionen und für Stellvertretungen durch Verordnung.
 Art. 11
 Probezeit
-Für die Probezeit gilt Artikel 22 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01].
+Für die Probezeit gilt Artikel 22 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]).
 2.2 Auflösung eines Anstellungsverhältnisses infolge von Reorganisation
 2.2.1 Meldung und Prüfung
 Art. 12
@@ -423,16 +423,12 @@ gehaltswirksam, wenn die Lehrkraft zu diesem Zeitpunkt über ein zusätzliches g
 3.4 Gehaltsausrichtung bei Krankheit und Unfall
 Art. 33
 Gehaltsfortzahlung
-1 Die Gehaltsausrichtung bei Krankheit und Unfall richtet sich für unbefristet angestellte Lehrkräfte nach
+1 Die Gehaltsausrichtung bei Krankheit und Unfall richtet sich für unbefristet und befristet angestellte
 
-Artikel 52 der Personalverordnung vom 18. Mai 2005 (PV [BSG 153.011.1]).
-2 Befristet angestellte Lehrkräfte mit weniger als fünf Dienstjahren erhalten das volle Gehalt während
-
-maximal zwölf Monaten ausgerichtet, längstens jedoch bis zum Ende der Anstellung.
-3 Ab Beginn des sechsten Dienstjahres richtet sich die Gehaltsausrichtung von befristet angestellten
-
-Lehrkräften bei Krankheit und Unfall nach Artikel 52 PV. Massgebend sind die im bernischen Schuldienst
-geleisteten Schuljahre.
+Lehrkräfte nach Artikel 52 der Personalverordnung vom 18. Mai 2005 (PV [BSG 153.011.1]). [Fassung vom
+15. 10. 2008]
+2 ... [Aufgehoben am 15. 10. 2008]
+3 ... [Aufgehoben am 15. 10. 2008]
 4 Stellvertreterinnen und Stellvertretern, deren Anstellungsverhältnis für mehr als drei Monate
 
 eingegangen worden ist, wird das volle Gehalt während höchstens sechs Monaten ausgerichtet, längstens
@@ -477,8 +473,8 @@ diese Massnahmen einleiten.
 
 kooperativ und aktiv, insbesondere auch indem sie die vereinbarten Massnahmen umsetzen.
 4. Besondere Leistungen
-
 4.1 Zulagen und Prämien
+
 Art. 36
 Allgemeines
 Die Gewährung von Natural-, Gemeinde-, Funktions- und Arbeitsmarktzulagen sowie von Leistungs- und
@@ -494,8 +490,8 @@ Jahreslektionenzahl des zum Zeitpunkt der Anspruchsberechtigung geltenden Besch�
 teilweise Umwandlung in das entsprechende Entgelt erfolgt im Verhältnis zu 1/24 der Jahreslektionen.
 Art. 38
 Ergänzendes Recht
-Für Kinderzulagen und für Betreuungszulagen sowie für Treueprämien gelten die Bestimmungen der
-Personalgesetzgebung.
+Für Familienzulagen [Fassung vom 17. 9. 2008] und für Betreuungszulagen sowie für Treueprämien gelten
+die Bestimmungen der Personalgesetzgebung.
 4.2 Entschädigung für Fahrkosten und andere Spesen
 Art. 39
 Die Erziehungsdirektion regelt die Entschädigung von Fahrkosten und anderen Spesen durch
@@ -589,10 +585,10 @@ Maximaler Beschäftigungsgrad
 Gründen durch Verordnung höher oder tiefer ansetzen.
 5.3 Altersentlastung
 Art. 48
-
 1 Lehrkräfte erhalten nach zurückgelegtem 50., 54. und 58. Altersjahr auf Beginn des nächsten Semesters
 
 eine Altersentlastung. Diese beträgt je vier Prozent des individuellen Beschäftigungsgrads.
+
 2 Die Anstellungsbehörde kann Schulleitungen und die Schulleitung kann Lehrkräften mit einem
 
 Beschäftigungsgrad von mindestens 20 Prozent auf Gesuch hin die Äufnung der Altersentlastung
@@ -672,6 +668,7 @@ Art. 51
 
 nicht Anstellungsbehörde ist, verfügt sie über Urlaubsgesuche der Lehrkräfte bis zu fünf Arbeitstagen.
 2 Dabei sind die Bedürfnisse der Schule zu berücksichtigen.
+
 3 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 6. Berufsauftrag
@@ -728,8 +725,8 @@ nach Anweisung der Schulleitung mit.
 3 Sie arbeiten sowohl fachlich, methodisch-didaktisch wie auch bezüglich der Schulkultur aktiv an der
 
 Qualitätsentwicklung mit.
-
 Art. 58
+
 Zusammenarbeit
 1 Die Lehrkräfte arbeiten mit den Schülerinnen und Schülern und den Lernenden, den
 
@@ -783,9 +780,9 @@ eingegangen worden ist, periodisch eine Standortbestimmung in Form eines Mitarbe
 
 Standortbestimmung in Form eines Mitarbeitergesprächs durch.
 Art. 64
-
 Gesprächsinhalt
 1 Das Mitarbeitergespräch ist ein Führungs- und Qualitätsentwicklungsinstrument.
+
 2 Kernpunkte des Mitarbeitergesprächs sind insbesondere
 
 a
@@ -856,10 +853,10 @@ Nachweis der Weiterbildung
 Weiterbildung der Lehrkräfte der Volksschule und des Kindergartens.
 Art. 70
 Bewilligungspflicht
-
 1 Die Lehrkräfte müssen für Weiterbildungsveranstaltungen, die während der Unterrichtszeit besucht
 
 werden, ein Urlaubsgesuch bei der Schulleitung einreichen.
+
 2 Für Lehrkräfte der Volksschule und des Kindergartens dürfen pro Jahr Urlaube gemäss Absatz 1 für
 
 insgesamt höchstens sechs Arbeitstage gewährt werden.
@@ -926,9 +923,9 @@ spätestens acht Jahre vor der gesetzlichen Pensionierung gewährt.
 4 Ein höchstens dreimonatiger Bildungsurlaub kann bis vier Jahre vor dem Zeitpunkt der gesetzlichen
 
 Pensionierung gewährt werden.
-
 Art. 74
 Gesuchseinreichung
+
 1 Lehrkräfte stellen der zuständigen Kommission für Bildungsurlaube Gesuche um Bildungsurlaube in der
 
 Regel mindestens ein Jahr zum Voraus zu.
@@ -984,7 +981,6 @@ Anstellungsbehörde.
 den Rückerstattungsanspruch mit der Lohnforderung verrechnen, soweit dadurch nicht ins
 betreibungsrechtliche Existenzminimum eingegriffen wird.
 Art. 80
-
 Kommissionen für die Beurteilung von Bildungsurlauben
 1. Zusammensetzung
 1 Die Erziehungsdirektion ernennt für die Beurteilung von Bildungsurlauben je eine Kommission für den
@@ -1149,6 +1145,7 @@ die Informations- und Öffentlichkeitsarbeit.
 
 geregelt.
 9.2 Pools
+
 Art. 90
 Schuladministration
 1 Die Schuladministration erfüllt Spezialaufgaben im Interesse der gesamten Schule, die nicht Bestandteil
@@ -1231,10 +1228,10 @@ für die Sekundarstufe II und die höheren Fachschulen in der besonderen Gesetzg
 
 9.3 Gehalt
 Art. 94
-
 Sonderpool
 Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informatikpool zugeordnet
 werden können, kann zeitlich befristet ein Sonderpool in Beschäftigungsgradprozenten bewilligt werden
+
 a
 
 für die Volksschule und den Kindergarten durch die Erziehungsdirektion,
@@ -1292,7 +1289,6 @@ Regelung bis zur Pensionierung.
 2 Im Übrigen gilt Artikel 48 Absätze 2, 3, 4 und 5.
 
 Art. 101
-
 Überführung ins neue Gehaltssystem
 1 Lehrkräfte, die mit Inkrafttreten dieser Verordnung nach Anhang 1 oder 2 in eine andere Gehaltsklasse
 
@@ -1331,12 +1327,14 @@ Folgende Erlasse werden geändert:
 1. Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der
 Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ [BSG 152.221.181]):
 2. Kindergartenverordnung vom 30. Januar 1985 (KGV [BSG 432.111]):
-3. Volksschulverordnung vom 4. August 1993 (VSV [BSG 432.211.1]):
-4. Maturitätsschulverordnung vom 27. November 1996 (MaSV [BSG 433.111]):
+3. Volksschulverordnung vom 4. August 1993 (VSV [Aufgehoben durch Volksschulverordnung vom 28.
+5. 2008, BSG 432.211.1]):
+4. Maturitätsschulverordnung vom 27. November 1996 (MaSV [Aufgehoben durch
+Mittelschulverordnung vom 7. 11. 2007, BSG 433.121] ):
 5. Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die
 Berufsberatung (BerV [BSG 435.111]):
 6. Verordnung vom 5. April 2005 über die kantonalen Fachmittelschulen mit Fachmaturität (FMSV
-[BSG 433.515]):
+[Aufgehoben durch Mittelschulverordnung vom 7. 11. 2007, BSG 433.121] ):
 Art. 105
 Aufhebung eines Erlasses
 Die Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte (LAV; BSG 430.251.0) wird
@@ -1348,8 +1346,8 @@ Bern, 28. März 2007
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-
 Anhang 1
+
 Zu Artikel 27
 Einstufung der Lehrkräftekategorien in Gehaltsklassen und Bestimmung des Vorstufenabzugs in
 Prozent
@@ -1426,11 +1424,17 @@ mindestens 0,5 Prozent vorgenommen.
 des Leitungspools Spezialunterricht legt das Amt für Kindergarten, Volksschule und Beratung
 fest.
 3. Ressourcen für Spezialaufgaben
-3.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines Schulpools
-administriert werden.
+3.1
 
-3.2 Mithilfe der Ressourcen des Schulpools kann die Schulleitung insbesondere in folgenden
-Bereichen unterstützt werden:
+Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines
+Schulpools administriert werden.
+
+3.2
+
+3.3
+
+Mithilfe der Ressourcen des Schulpools kann die Schulleitung insbesondere in
+folgenden Bereichen unterstützt werden:
 –
 
 Unterrichtsorganisation und -abläufe (z. B. Stundenplanung, Betreuung von
@@ -1438,19 +1442,23 @@ Fachräumen),
 
 –
 
-Schul- und Qualitätsentwicklung (z. B. Organisation spezieller Anlässe und Projekte,
-Planung und Leitung der Umsetzung von kantonalen Entwicklungsschwerpunkten),
+Schul- und Qualitätsentwicklung (z. B. Organisation spezieller Anlässe und
+Projekte, Planung und Leitung der Umsetzung von kantonalen
+Entwicklungsschwerpunkten),
 
 –
 
-Informations- und Weiterbildungsmöglichkeiten für Schülerinnen, Schüler und Lehrkräfte
-(z. B. Mediothek bzw. Bibliothek).
+Informations- und Weiterbildungsmöglichkeiten für Schülerinnen, Schüler und
+Lehrkräfte (z. B. Mediothek bzw. Bibliothek).
 
-3.3 Der Schulpool wird in Beschäftigungsgradprozenten festgelegt. Er macht 35 Prozent des
+Der Schulpool wird in Beschäftigungsgradprozenten festgelegt. Er macht 35 Prozent des
 Schulleitungspools gemäss Ziffer 1.3 aus.
-3.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei Schulen
-vergrössern, wenn diese Unterricht in der anderen Landessprache als Unterrichtssprache in
-einzelnen Fächern durchführen: [Fassung vom 28. 5. 2008]
+
+3.4 [Fassung Das Amt für Kindergarten, Volksschule und Beratung kann den Schulpool bei Schulen
+vom 28. 5.
+vergrössern, wenn diese Unterricht in der anderen Landessprache als
+2008]
+Unterrichtssprache in einzelnen Fächern durchführen:
 –
 
 bis neun beteiligte Klassen um 3,5 Prozent pro Schule,
@@ -1459,10 +1467,16 @@ bis neun beteiligte Klassen um 3,5 Prozent pro Schule,
 
 - ab zehn beteiligte Klassen um 7 Prozent pro Schule.
 
-3.5 Die Umwandlung der Beschäftigungsgradprozente des Schulpools in
+3.5
+
+Die Umwandlung der Beschäftigungsgradprozente des Schulpools in
 Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
-3.6 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die
-einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.
+
+3.6
+
+Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf
+die einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.
+
 4. Ressourcen für die Betreuung der Informatik
 Für die Betreuung der Informatik werden folgende Beschäftigungsgradprozente festgelegt: 0,33
 Beschäftigungsgradprozente pro Informatikgerät, das durch die Schülerinnen und Schüler der Klassen der
@@ -1482,3 +1496,7 @@ am 1. 1. 2008
 Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 28.5.2008 V
 Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
