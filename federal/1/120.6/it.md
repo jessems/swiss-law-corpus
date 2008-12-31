@@ -4,8 +4,8 @@ sr: "120.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/11"
 title: "Ordinanza del 1° dicembre 1999 sulle prestazioni finanziarie ai Cantoni per la salvaguardia della sicurezza interna (Ordinanza LMSI sulle prestazioni finanziarie)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/11/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-11-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ per la salvaguardia della sicurezza interna
 120.6
 
 (Ordinanza LMSI sulle prestazioni finanziarie)1
-del 1° dicembre 1999 (Stato 19 dicembre 2006)
+del 1° dicembre 1999 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 e 30 della legge federale del 21 marzo 19972
@@ -45,15 +45,15 @@ LMSI rappresenta una parte importante della loro regolare attività.
 denza professionale, i premi assicurativi previsti dalla legge e le indennità per
 inconvenienti. In tal modo, e non con un rimborso successivo, risultano coperti
 anche ulteriori costi salariali accessori, costi relativi al posto di lavoro, alla formazione o all’infrastruttura o altri costi.
-4 L’Ufficio federale di polizia (Ufficio federale) controlla che i compiti dei Cantoni
+4 Il Servizio di analisi e prevenzione (SAP) controlla che i compiti dei Cantoni siano
 
-siano adempiuti e verifica che essi corrispondano ai dati e ai documenti giustificativi
-che i Cantoni devono sottoporgli in merito al numero dei posti, delle persone occupate e dei costi salariali che ne risultano. Esso stabilisce inoltre ogni due anni il
-diritto all’indennità. Il salario medio determinante a questo scopo è stabilito, parimenti ogni due anni, dal Dipartimento federale di giustizia e polizia (Dipartimento).
-5 Qualora l’Ufficio federale e il Cantone non trovassero un accordo sull’importo
+adempiuti e verifica che essi corrispondano ai dati e ai documenti giustificativi che i
+Cantoni devono sottoporgli in merito al numero dei posti, delle persone occupate e
+dei costi salariali che ne risultano. Esso stabilisce inoltre ogni due anni il diritto
+all’indennità. Il salario medio determinante a questo scopo è stabilito, parimenti ogni
+due anni, dal Dipartimento federale della difesa, della protezione della popolazione e
+dello sport (DDPS).4
 
-dell’indennità, il Dipartimento decide dopo aver sentito la direzione cantonale della
-polizia.
 RU 2000 61
 1
 Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1369).
@@ -61,6 +61,9 @@ Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2
 RS 120
 3
 Cfr. art. 6 cpv. 2 LMSI
+4
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
 
 1
 
@@ -68,14 +71,17 @@ Cfr. art. 6 cpv. 2 LMSI
 
 Sicurezza della Confederazione
 
+5 Qualora il SAP e il Cantone non trovassero un accordo sull’importo dell’indennità,
+
+il DDPS decide dopo aver sentito la direzione cantonale della polizia.5
 Art. 3
 
 Indennità per i compiti di protezione
 
-1 La Confederazione versa l’indennità se, su incarico dell’Ufficio federale, un Can-
+1 La Confederazione versa l’indennità se, su incarico dell’Ufficio federale di polizia
 
-tone adempie ripetutamente o permanentemente compiti di protezione i cui costi
-ammontano a più di un milione di franchi o a oltre il cinque per cento dei costi salariali annuali del corpo di polizia interessato.
+(fedpol), un Cantone adempie ripetutamente o permanentemente compiti di protezione i cui costi ammontano a più di un milione di franchi o a oltre il cinque per
+cento dei costi salariali annuali del corpo di polizia interessato.6
 2 Le modalità d’indennizzo di prestazioni elevate e permanenti sono disciplinate da
 
 un contratto, tenendo conto delle condizioni particolari e degli eventuali vantaggi
@@ -114,12 +120,29 @@ intercantonale in materia di polizia con partecipazione della Confederazione.
 
 prese in considerazione. Il compenso dei Cantoni che hanno prestato aiuti è a carico
 del Cantone richiedente.
-4 Se l’indennità concerne determinati costi, il Cantone invia all’Ufficio federale le
+4 Se l’indennità concerne determinati costi, il Cantone invia a fedpol le indicazioni
 
-indicazioni necessarie dopo l’adempimento del mandato. Qualora l’Ufficio federale
-e il Cantone non trovassero un accordo sull’importo dell’indennità, il Dipartimento
-decide dopo aver sentito la direzione cantonale della polizia.
-Art. 4a4
+necessarie dopo l’adempimento del mandato. Qualora fedpol e il Cantone non trovassero un accordo sull’importo dell’indennità, il Dipartimento federale di giustizia
+e polizia decide dopo aver sentito la direzione cantonale della polizia.7
+
+5
+6
+7
+
+2
+
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+
+Ordinanza LMSI sulle prestazioni finanziarie
+
+Art. 4a8
+
+120.6
 
 Interventi intercantonali della polizia a favore della Confederazione
 
@@ -131,18 +154,7 @@ interi. Le spese sono rimborsate separatamente.
 2 Per il servizio di picchetto è corrisposta un’indennità forfettaria di 200 franchi per
 
 persona e per giorno iniziato.
-4
-
-2
-
-Introdotto dal n. I dell’O del 25 apr. 2001 (RU 2001 1369). Nuovo testo giusta il n. I
-dell'O del 8 dic. 2006 (RU 2006 5249).
-
-Ordinanza LMSI sulle prestazioni finanziarie
-
 Art. 5
-
-120.6
 
 Sovvenzioni all’Istituto svizzero di polizia
 
@@ -160,6 +172,11 @@ Art. 6
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
+
+8
+
+Introdotto dal n. I dell’O del 25 apr. 2001 (RU 2001 1369). Nuovo testo giusta il n. I
+dell’O del 8 dic. 2006 (RU 2006 5249).
 
 3
 
