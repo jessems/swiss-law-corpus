@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Ordinanza del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20070501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nella procedura amministrativa
 
 172.041.0
 
-del 10 settembre 1969 (Stato 1° maggio 2007)
+del 10 settembre 1969 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del
@@ -200,7 +200,7 @@ libero apprezzamento quali siano le spese ripetibili.
 8
 
 Introdotto dal n. 2 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
-proedura delle commisioni federali di ricorso e di arbitrato (RS 173.31). Nuovo testo
+proedura delle commisioni federali di ricorso e di arbitrato [RU 1993 879]. Nuovo testo
 giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
 
 3
@@ -213,7 +213,7 @@ Procedura amministrativa – Tasse e spese
 
 ripetibili nelle cause dinanzi al Tribunale amministrativo federale sono applicabili
 per analogia alle spese ripetibili.10
-3 e 4 ...11
+3 e 4 …11
 5 Le spese inutili, quelle delle autorità federali e, di regola, quelle delle altre autorità
 ricorrenti non danno diritto all’indennità.
 6 Se la parte vince solo parzialmente, le spese ripetibili sono ridotte in proporzione.
@@ -259,7 +259,7 @@ ed è iscritto nel dispositivo della decisione del ricorso.
 
 4
 
-RS 173.320.2
+[RU 2006 5305. RU 2008 2209 art. 22]. Ora: R del 21 feb. 2008 (RS 173.320.2).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
 Abrogati dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007
@@ -268,7 +268,7 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 200
 (RU 2007 1075).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
-RS 173.320.2
+[RU 2006 5305. RU 2008 2209 art. 22]. Ora: R del 21 feb. 2008 (RS 173.320.2).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1978 (RU 1978 2053).
 
 Procedura amministrativa – Tasse e spese
@@ -367,7 +367,7 @@ Art. 1824
 
 Legalizzazioni e attestazioni
 
-La tassa per una legalizzazione o un’attestazione è di franchi 40. Se l’attestazione è
+La tassa per una legalizzazione o un’attestazione è di franchi 20. Se l’attestazione è
 emanata in forma di decisione è applicabile l’articolo 13.
 
 IIIa. Applicabilità dell’ordinanza generale sugli emolumenti25
@@ -392,8 +392,8 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 200
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
 Abrogato dal n. I dell’O del 21 feb. 2007, con effetto dal 1° mag. 2007 (RU 2007 1075).
-Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
-(RU 2007 1075).
+Nuovo testo giusta il n. 2 dell'all. all'O del 29 ott. 2008 sull’organizzazione della
+Cancelleria federale, in vigore dal 1° gen. 2009 (RS 172.210.10).
 Introdotta dal n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007 (RU 2007 1075).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2007, in vigore dal 1° mag. 2007
 (RU 2007 1075).
@@ -419,7 +419,7 @@ eventuali disposizioni contrarie; restano riservate quelle di cui agli articoli 
 194930 concernente l’amministrazione dell’esercito svizzero rimane provvisoriamente in vigore.
 3 L’articolo 14 capoverso 1 dell’ordinanza del 10 luglio 196831 su le tasse e le indennità da riscuotere nella procedura di espropriazione è modificato come segue:
 
-...32
+…32
 
 29
 30
