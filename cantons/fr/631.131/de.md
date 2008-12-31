@@ -1,26 +1,26 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2008"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27264/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Verordnung
-vom 21. November 2007
+vom 18. Dezember 2008
 
-über den Bezug der Steuerforderungen für das Jahr 2008
+über den Bezug der Steuerforderungen für das Jahr 2009
 
 Die Finanzdirektion
 gestützt auf die Artikel 201 ff. des Gesetzes vom 6. Juni 2000 über die
 direkten Kantonssteuern (DStG);
 gestützt auf die Artikel 50 Abs. 2 und 58 Abs. 3 des Gesetzes vom 14.
 September 2007 über die Erbschafts- und Schenkungssteuer (ESchG);
-gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes vom 1. Mai
+gestützt auf die Artikel 42 Abs. 2 und 48 Abs. 3 des Gesetzes von 1. Mai
 1996 über die Handänderungs- und Grundpfandrechtssteuern (HGStG);
 gestützt auf die Artikel 41 ff. des Gesetzes vom 10. Mai 1963 über die
 Gemeindesteuern (GStG);
@@ -34,7 +34,7 @@ Bedingungen, unter denen auf die Berechnung eines Zinses aus
 Billigkeitsgründen oder zur Vermeidung unnötiger Umtriebe verzichtet
 wird.
 Demzufolge sind diese Zinssätze und Bedingungen für das Kalenderjahr
-2008 festzusetzen.
+2009 festzusetzen.
 
 verordnet:
 Art. 1
@@ -43,7 +43,7 @@ Der Zinssatz des Verzugszinses beträgt 4,0 %.
 
 1
 
-Bezug der Steuerforderungen für das Jahr 2008 – V
+Bezug der Steuerforderungen für das Jahr 2009 – V
 
 631.131
 
@@ -95,7 +95,7 @@ Franken betragen.
 Steuerjahres, die im Voraus bezahlt werden, werden berücksichtigt, wenn
 2
 
-Bezug der Steuerforderungen für das Jahr 2008 – V
+Bezug der Steuerforderungen für das Jahr 2009 – V
 
 631.131
 
@@ -114,6 +114,6 @@ steuerpflichtigen Person nicht mehr als 10 Franken, so erfolgt weder ein
 Bezug noch eine Rückerstattung dieses Betrags.
 Art. 7
 Schlussbestimmung
-Diese Verordnung gilt für das Kalenderjahr 2008.
+Diese Verordnung gilt für das Kalenderjahr 2009.
 
 3
