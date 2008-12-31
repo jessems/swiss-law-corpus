@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/662"
 title: "Ordonnance du 29 septembre 2006 sur les fonds propres et la répartition des risques des banques et des négociants en valeurs mobilières (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 29 septembre 2006 (Etat le 7 novembre 2006)
+du 29 septembre 2006 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4 al. 2 et 4, art. 4bis, al. 2 et 56 de la loi du 8 novembre 1934
@@ -78,7 +78,7 @@ RS 954.1
 952.03
 Art. 4
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Définitions
 
@@ -114,8 +114,8 @@ instrument de taux d’intérêt qualifié: un instrument de taux d’intérêt:
 deux agences de notation reconnues,
 2. bénéficiant d’une notation des classes 1 à 4, accordée par une agence de
 notation reconnue, à condition qu’aucune autre agence de notation
-reconnue par l’autorité de surveillance n’ait attribué une notation d’une
-classe inférieure,
+reconnue par l’Autorité fédérale de surveillance des marchés financiers
+(FINMA)3 n’ait attribué une notation d’une classe inférieure,
 3. sans notation d’une agence de notation reconnue, mais avec un rendement à l’échéance et une durée résiduelle comparables aux titres disposant d’une notation des classes 1 à 4 dans la mesure où des titres de cet
 émetteur sont négociés auprès d’une bourse régulée ou d’un marché
 représentatif, ou
@@ -132,7 +132,15 @@ positions en instruments financiers et marchandises qui sont détenues à des fi
 négoce ou qui servent à couvrir d’autres positions.
 2 Elles ne peuvent attribuer au portefeuille de négoce que les positions:
 
+3
+
 2
+
+Nouvelle expression selon le ch. 8 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
+de cette modification dans toute la présente ordonnance.
+
+Ordonnance sur les fonds propres
 
 a.
 
@@ -141,8 +149,6 @@ dont la négociabilité n’est pas limitée par des accords contractuels, ou
 b.
 
 qui peuvent être couvertes intégralement en tout temps.
-
-Ordonnance sur les fonds propres
 
 952.03
 
@@ -178,7 +184,7 @@ Obligation de consolidation
 niveau du groupe financier ou du conglomérat financier (obligation de consolidation).
 2 La consolidation englobe toutes les sociétés du groupe actives dans le secteur
 
-financier au sens des art. 11 et 13 de l’ordonnance du 17 mai 1972 sur les banques3,
+financier au sens des art. 11 et 13 de l’ordonnance du 17 mai 1972 sur les banques4,
 exception faite:
 a.
 
@@ -208,10 +214,7 @@ globalement.
 sont intégrées proportionnellement, lorsque la banque exerce de manière directe ou
 indirecte une influence dominante avec d’autres détenteurs. Les fonds propres pris
 en compte et nécessaires, de même que les gros risques, sont ainsi pris en considération conformément au taux de détention.
-3 La banque peut également choisir de déduire les participations minoritaires selon
-l’al. 2 des fonds propres de base et des fonds propres complémentaires (art. 31, al. 1,
-
-3
+4
 
 RS 952.02
 
@@ -219,8 +222,10 @@ RS 952.02
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
+3 La banque peut également choisir de déduire les participations minoritaires selon
+l’al. 2 des fonds propres de base et des fonds propres complémentaires (art. 31, al. 1,
 let. b). Dans ce cas, elles ne doivent pas être intégrées dans la répartition des risques
 sur une base consolidée.
 4 Les participations détenues à hauteur de 50 % des voix avec un second actionnaire
@@ -260,12 +265,12 @@ Art. 9
 
 Prescriptions particulières
 
-1 Dans des cas particuliers, l’autorité de surveillance peut dispenser intégralement ou
+1 Dans des cas particuliers, la FINMA peut dispenser intégralement ou partiellement
 
-partiellement une banque de respecter les dispositions sur les fonds propres et la
-répartition des risques sur une base individuelle, notamment lorsque les conditions
-de l’art. 4, al. 3, de l’ordonnance du 17 mai 1972 sur les banques4 sont remplies.
-2 L’autorité de surveillance peut, dans des cas justifiés, exiger:
+une banque de respecter les dispositions sur les fonds propres et la répartition des
+risques sur une base individuelle, notamment lorsque les conditions de l’art. 4, al. 3,
+de l’ordonnance du 17 mai 1972 sur les banques5 sont remplies.
+2 La FINMA peut, dans des cas justifiés, exiger:
 
 a.
 
@@ -277,13 +282,11 @@ b.
 la consolidation intégrale de sociétés contrôlées conjointement (art. 7, al. 4)
 et de participations majoritaires selon l’art. 8, al. 2.
 
-3 L’autorité de surveillance peut, pour ce qui concerne les prescriptions relatives aux
+3 La FINMA peut, pour ce qui concerne les prescriptions relatives aux fonds propres
 
-fonds propres qui doivent être respectées au niveau du groupe financier ou du
-conglomérat financier, prescrire des obligations complémentaires concernant la
-capitalisation appropriée d’une entreprise faîtière non surveillée sur une base individuelle.
+qui doivent être respectées au niveau du groupe financier ou du conglomérat financier, prescrire des obligations complémentaires concernant la capitalisation appropriée d’une entreprise faîtière non surveillée sur une base individuelle.
 
-4
+5
 
 4
 
@@ -304,10 +307,11 @@ Sous-groupes financiers
 1 L’obligation de consolidation s’applique à tout groupe financier, même lorsqu’un
 
 tel groupe est intégré dans un groupe financier ou un conglomérat financier dont il
-dépend et qui est déjà soumis à la surveillance de l’autorité de surveillance.
-2 L’autorité de surveillance peut, dans certains cas, exonérer un sous-groupe finan-
+dépend et qui est déjà soumis à la surveillance de la FINMA.
+2 La
 
-cier de l’obligation de consolidation, notamment:
+FINMA peut, dans certains cas, exonérer un sous-groupe financier de
+l’obligation de consolidation, notamment:
 a.
 
 lorsque les sociétés du groupe sont actives exclusivement en Suisse, et
@@ -322,9 +326,10 @@ Art. 11
 
 «Captives» en matière de risques opérationnels
 
-Les sociétés du groupe qui ont pour but exclusif l’assurance des risques opérationnels internes du groupe (assurances captives) peuvent, avec l’approbation de
-l’autorité de surveillance, être consolidées intégralement à l’instar des sociétés du
-groupe actives dans le domaine financier et, cas échéant, faire l’objet d’une préconsolidation (art. 9, al. 4).
+Les sociétés du groupe qui ont pour but exclusif l’assurance des risques opérationnels internes du groupe (assurances captives) peuvent, avec l’approbation de la
+FINMA, être consolidées intégralement à l’instar des sociétés du groupe actives
+dans le domaine financier et, cas échéant, faire l’objet d’une préconsolidation (art. 9,
+al. 4).
 Art. 12
 
 Participations hors du secteur financier
@@ -357,16 +362,15 @@ Etat des fonds propres
 
 1 Les banques attestent trimestriellement que leurs fonds propres sont adéquats, au
 
-moyen d’un formulaire établi par l’autorité de surveillance et le communiquent dans
-un délai de deux mois à la Banque nationale suisse.
+moyen d’un formulaire établi par la FINMA et le communiquent dans un délai de
+deux mois à la Banque nationale suisse.
+2 L’état des fonds propres sur une base consolidée est transmis semestriellement.
 
 5
 
 952.03
 
-Crédit
-
-2 L’état des fonds propres sur une base consolidée est transmis semestriellement.
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Art. 14
 
@@ -375,11 +379,10 @@ Bases de calcul
 1 La banque calcule les fonds propres pris en compte et nécessaires, qui sont rappor-
 
 tés dans l’état des fonds propres, en se basant sur le bouclement établi selon les
-prescriptions comptables de l’autorité de surveillance. Cette dernière règle les dérogations y relatives.
+prescriptions comptables de la FINMA. Cette dernière règle les dérogations y relatives.
 2 Les banques qui appliquent un des standards internationaux d’établissement des
 
-comptes reconnus par l’autorité de surveillance doivent observer les instructions de
-ladite autorité.
+comptes reconnus par la FINMA doivent observer les instructions de ladite autorité.
 
 Chapitre 4
 
@@ -388,8 +391,8 @@ Application simplifiée
 Art. 15
 1 Les banques peuvent mettre en œuvre sous une forme simplifiée diverses disposi-
 
-tions de cette ordonnance et des prescriptions d’exécution techniques émises par
-l’autorité de surveillance:
+tions de cette ordonnance et des prescriptions d’exécution techniques émises par la
+FINMA:
 a.
 
 si elles peuvent ainsi éviter des coûts disproportionnés;
@@ -430,6 +433,7 @@ rang après l’ensemble des créances non subordonnées de tous les créanciers
 
 ayant la forme juridique de la coopérative au sens de l’art. 28, al. 2, est reconnu
 comme fonds propres, nonobstant les al. 1 à 3.
+
 6
 
 Ordonnance sur les fonds propres
@@ -457,8 +461,8 @@ les fonds propres supplémentaires («tier 3», art. 29).
 
 2 Les fonds propres complémentaires («tier 2») et les fonds propres supplémentaires
 
-(«tier 3») ne peuvent être pris en compte qu’à concurrence des taux prescrits à l’art.
-30.
+(«tier 3») ne peuvent être pris en compte qu’à concurrence des taux prescrits à
+l’art. 30.
 3 Les réductions de fonds propres sont effectuées à différents niveaux et en trois
 
 étapes selon les art. 23, 31 et 32 afin de déterminer les fonds propres pris en compte.
@@ -491,10 +495,10 @@ d.
 
 le bénéfice de l’exercice en cours, limité au montant net après déduction de
 la part prévisible des dividendes, dans la mesure où une revue succincte du
-bouclement intermédiaire a été effectuée conformément aux exigences de
-l’autorité de surveillance et qu’elle porte sur un compte de résultat complet
-selon l’art. 25a, al. 1, de l’ordonnance du 17 mai 1972 sur les banques5 ou
-selon un standard international d’établissement des comptes reconnu.
+bouclement intermédiaire a été effectuée conformément aux exigences de la
+FINMA et qu’elle porte sur un compte de résultat complet selon l’art. 25a,
+al. 1, de l’ordonnance du 17 mai 1972 sur les banques6 ou selon un standard
+international d’établissement des comptes reconnu.
 
 Art. 19
 
@@ -507,9 +511,9 @@ l’art. 16 et être à la disposition de la banque de manière illimitée.
 
 lorsque le régime légal des fonds propres de base innovateurs a évolué sensiblement
 au détriment de la banque. L’initiative du remboursement appartient à la banque. Le
-remboursement est subordonné à l’assentiment de l’autorité de surveillance.
+remboursement est subordonné à l’assentiment de la FINMA.
 
-5
+6
 
 RS 952.02
 
@@ -517,7 +521,7 @@ RS 952.02
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 3 Les fonds propres de base innovateurs ne doivent pas être liés à un quelconque
 
@@ -613,7 +617,7 @@ les «goodwills» et les valeurs immatérielles, à l’exception des «software
 
 a.
 
-les déductions prévues par les standards minimaux de Bâle6 dans le cadre
+les déductions prévues par les standards minimaux de Bâle7 dans le cadre
 des titrisations;
 
 b.
@@ -646,7 +650,7 @@ Fonds propres complémentaires supérieurs («upper tier 2»)
 
 a.
 
-6
+7
 
 les instruments hybrides:
 1. s’ils remplissent les exigences de l’art. 16,
@@ -663,7 +667,7 @@ Source de référence: Bank for International Settlements, Centralplatz 2, 4002 
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 b.
 
@@ -672,7 +676,7 @@ les réserves latentes contenues dans la rubrique correctifs de valeurs et provi
 c.
 
 les réserves latentes de l’actif immobilisé jusqu’à hauteur de la différence
-entre la valeur maximale selon l’art. 665 du code des obligations (CO)7 et la
+entre la valeur maximale selon l’art. 665 du code des obligations (CO)8 et la
 valeur comptable, mais au maximum jusqu’à 45 % de la différence entre la
 valeur de marché et la valeur comptable;
 
@@ -712,13 +716,13 @@ les fonds propres complémentaires supérieurs un éventuel surplus de correctif
 valeurs.
 2 Il y a surplus lorsque les correctifs de valeurs pris en compte selon les standards
 
-minimaux de Bâle8 excèdent les pertes attendues déterminées selon l’IRB.
+minimaux de Bâle9 excèdent les pertes attendues déterminées selon l’IRB.
 3 Le surplus ne peut être pris en compte qu’à concurrence de 0,6 % des positions
 
 pondérées selon l’IRB.
 
-7
 8
+9
 
 10
 
@@ -762,7 +766,7 @@ la banque ne sont pas couverts par une garantie de l’Etat.
 
 de fonds propres complémentaires inférieurs additionnels 50 % de la somme de
 l’engagement de versement supplémentaire par sociétaire, s’il existe un engagement
-écrit irrévocable du sociétaire conformément à l’art. 840, al. 2, CO9.
+écrit irrévocable du sociétaire conformément à l’art. 840, al. 2, CO10.
 
 Section 3
 
@@ -771,7 +775,7 @@ Fonds propres supplémentaires («tier 3»)
 Art. 29
 Sont considérés comme fonds propres supplémentaires les engagements de la banque qui:
 
-9
+10
 
 a.
 
@@ -783,8 +787,8 @@ ont une durée initiale de deux ans au moins;
 
 c.
 
-sont non remboursables avant la date convenue, sauf consentement de
-l’autorité de surveillance; et
+sont non remboursables avant la date convenue, sauf consentement de la
+FINMA; et
 
 d.
 
@@ -799,7 +803,7 @@ RS 220
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 Section 4
 
@@ -834,13 +838,13 @@ complémentaires
 1 Les éléments ci-après doivent notamment être déduits paritairement des fonds
 propres de base ajustés et des fonds propres complémentaires:
 
-10
+11
 
 12
 
 a.
 
-les déductions prévues par les standards minimaux de Bâle10 lors des opérations de titrisation;
+les déductions prévues par les standards minimaux de Bâle11 lors des opérations de titrisation;
 
 b.
 
@@ -932,7 +936,14 @@ réduite à concurrence de 12,5 % au maximum si ceux-ci ne sont pas contrebalanc
 par des engagements de rang subordonné pris en compte selon l’art. 28, al. 1.
 4 La banque qui ne remplit pas les exigences minimales de fonds propres doit infor-
 
-mer sans délai l’autorité de surveillance et la société d’audit.
+mer sans délai la FINMA et la société d’audit.
+
+13
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 Art. 34
 
 Fonds propres additionnels (pilier 2)
@@ -940,19 +951,12 @@ Fonds propres additionnels (pilier 2)
 1 Il est attendu des banques qu’elles détiennent des fonds propres additionnels afin
 
 d’être en mesure de faire face aux risques non pris en compte par les exigences
-
-13
-
-952.03
-
-Crédit
-
 minimales et de garantir le respect de ces normes également en cas d’événements
 défavorables.
 2 Lorsqu’une banque ne détient pas de fonds propres additionnels au sens de l’al. 1,
 
-l’autorité de surveillance peut ordonner des mesures particulières portant sur
-l’observation et le contrôle de la situation en matière de fonds propres et de risques.
+la FINMA peut ordonner des mesures particulières portant sur l’observation et le
+contrôle de la situation en matière de fonds propres et de risques.
 3 Elle peut, dans des circonstances particulières, exiger d’une banque des fonds
 
 propres additionnels, notamment lorsque les fonds propres nécessaires ne garantissent plus une sécurité suffisante par rapport aux risques pris, à la stratégie d’affaires,
@@ -966,10 +970,9 @@ Publication (pilier 3)
 
 fonds propres. Les banquiers privés qui ne font pas appel au public pour obtenir des
 dépôts de fonds sont exemptés de cette obligation.
-2 L’autorité de surveillance édicte des prescriptions d’exécution techniques. Elle
+2 La FINMA édicte des prescriptions d’exécution techniques. Elle définit en particu-
 
-définit en particulier les informations qui doivent être publiées en sus de ce qui
-figure dans le bouclement annuel ou les bouclements intermédiaires.
+lier les informations qui doivent être publiées en sus de ce qui figure dans le bouclement annuel ou les bouclements intermédiaires.
 
 Chapitre 2
 Section 1
@@ -997,11 +1000,16 @@ Positions à pondérer en fonction du risque
 
 1 Les positions doivent être pondérées en fonction du risque si elles présentent un
 
-risque de crédit et qu’aucune déduction des fonds propres n’est prévue par les art.
-23, 31 et 32.
-2 Le terme positions désigne:
+risque de crédit et qu’aucune déduction des fonds propres n’est prévue par les
+art. 23, 31 et 32.
 
 14
+
+Ordonnance sur les fonds propres
+
+952.03
+
+2 Le terme positions désigne:
 
 a.
 
@@ -1014,10 +1022,6 @@ les créances liées à des opérations de titrisation;
 c.
 
 les autres opérations hors bilan converties en leur équivalent-crédit;
-
-Ordonnance sur les fonds propres
-
-952.03
 
 d.
 
@@ -1059,12 +1063,12 @@ c.
 l’approche fondée sur les notations internes (IRB).
 
 2 Seules l’IRB et l’AS-BRI peuvent être combinées.
-3 L’application de l’IRB requiert une autorisation de l’autorité de surveillance. Cette
+3 L’application de l’IRB requiert une autorisation de la FINMA. Cette dernière
 
-dernière définit les conditions d’autorisation.
-4 L’autorité de surveillance édicte les dispositions d’application techniques relatives
+définit les conditions d’autorisation.
+4 La FINMA édicte les dispositions d’application techniques relatives aux risques de
 
-aux risques de crédit et aux opérations de titrisation.
+crédit et aux opérations de titrisation.
 
 Section 2
 
@@ -1084,6 +1088,11 @@ achats au comptant et à terme non exécutés (y compris les «financial futures
 ./.
 
 ventes au comptant et à terme non exécutées (y compris les «financial futures» et les «swaps»)
+15
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 +
 
@@ -1093,12 +1102,6 @@ engagements fermes de reprise liés aux émissions, déduction faite des souspar
 +
 
 prétentions à la livraison liées à l’achat de «calls» pondérés au facteur delta
-
-15
-
-952.03
-
-Crédit
 
 ./.
 
@@ -1164,23 +1167,21 @@ c.
 la méthode des modèles relative à l’exposition positive attendue (méthode
 des modèles EPE).
 
-2 L’utilisation de la méthode des modèles EPE requiert l’autorisation de l’autorité de
+2 L’utilisation de la méthode des modèles EPE requiert l’autorisation de la FINMA.
 
-surveillance. Cette dernière définit les conditions d’autorisation.
-3 L’équivalent-crédit peut être égal à zéro lorsque les conditions d’une pondération-
-
-risque de 0 %, selon l’art. 56, al. 2 et 3, sont remplies pour les risques de crédit.
-
+Cette dernière définit les conditions d’autorisation.
 16
 
 Ordonnance sur les fonds propres
 
 952.03
 
-4 L’autorité de surveillance précise le calcul de l’équivalent-crédit pour les cas de
+3 L’équivalent-crédit peut être égal à zéro lorsque les conditions d’une pondération-
 
-compensation juridique ou contractuelle selon l’art. 47 impliquant plus de deux
-parties.
+risque de 0 %, selon l’art. 56, al. 2 et 3, sont remplies pour les risques de crédit.
+4 La FINMA précise le calcul de l’équivalent-crédit pour les cas de compensation
+
+juridique ou contractuelle selon l’art. 47 impliquant plus de deux parties.
 Art. 43
 
 Méthode de la valeur de marché
@@ -1188,10 +1189,9 @@ Méthode de la valeur de marché
 1 L’équivalent-crédit de la méthode de la valeur de marché correspond à la somme
 
 de la valeur de remplacement actuelle et de la majoration de sécurité («add-on»).
-2 L’autorité de surveillance définit les bases sur lesquelles les majorations respecti-
+2 La FINMA définit les bases sur lesquelles les majorations respectives des diffé-
 
-ves des différents types d’instruments doivent être déterminées ainsi que le niveau
-de ces majorations.
+rents types d’instruments doivent être déterminées ainsi que le niveau de ces majorations.
 Art. 44
 
 Méthode standard
@@ -1212,9 +1212,9 @@ Méthode des modèles EPE
 1 Le calcul de l’équivalent-crédit des dérivés selon la méthode des modèles EPE est
 
 effectué au moyen de la multiplication de l’EPE effectif par le facteur EPE.
-2 L’autorité de surveillance définit spécifiquement le facteur EPE. Ce dernier s’élève
+2 La FINMA définit spécifiquement le facteur EPE. Ce dernier s’élève au minimum
 
-au minimum à 1,2.
+à 1,2.
 Art. 46
 
 Instruments de taux d’intérêt et titres de participation
@@ -1249,7 +1249,7 @@ les garanties;
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 c.
 
@@ -1259,11 +1259,10 @@ d.
 
 des autres sûretés.
 
-2 Sur demande, les banques doivent démontrer à la société d’audit ou à l’autorité de
+2 Sur demande, les banques doivent démontrer à la société d’audit ou à la FINMA
 
-surveillance que les mesures visant à atténuer le risque ont force de loi dans les
-différentes juridictions concernées.
-3 L’autorité de surveillance précise les mesures visant à atténuer le risque.
+que les mesures visant à atténuer le risque ont force de loi dans les différentes juridictions concernées.
+3 La FINMA précise les mesures visant à atténuer le risque.
 
 Art. 48
 
@@ -1286,7 +1285,7 @@ l’approche globale.
 3 Dans l’approche globale, la position est compensée à concurrence de la part ados-
 
 sée aux sûretés. La position nette demeure dans la classe de positions initiale.
-4 L’autorité de surveillance précise les approches.
+4 La FINMA précise les approches.
 
 Section 3
 Classes de positions et leur pondération selon l’AS-CH et l’AS-BRI
@@ -1371,10 +1370,10 @@ Utilisation de notations externes
 1 Les banques qui utilisent l’AS-CH ou l’AS-BRI peuvent pondérer les positions au
 
 moyen des notations émises par les agences de notation si celles-ci sont reconnues
-par l’autorité de surveillance.
-2 L’autorité de surveillance attribue les notations des agences reconnues aux diverses
+par la FINMA.
+2 La FINMA attribue les notations des agences reconnues aux diverses classes de
 
-classes de notation et détermine la pondération-risque qui leur est applicable.
+notation et détermine la pondération-risque qui leur est applicable.
 3 L’utilisation des notations externes doit être appliquée de façon cohérente par les
 
 établissements selon un concept précis et spécifique.
@@ -1399,7 +1398,7 @@ Art. 52
 
 Reconnaissance des agences de notation
 
-1 L’autorité de surveillance reconnaît une agence de notation si:
+1 La FINMA reconnaît une agence de notation si:
 
 a.
 
@@ -1432,7 +1431,7 @@ elle est crédible, tout comme ses notations.
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 3 Elle révoque la reconnaissance lorsqu’elle constate qu’une agence de notation
 agréée ne remplit plus les conditions requises.
@@ -1469,7 +1468,7 @@ c.
 sont pris en compte en qualité de fonds propres complémentaires inférieurs
 ou de fonds propres supplémentaires, selon les art. 27 à 29.
 
-Art. 54
+Art. 5412
 
 Positions en monnaie locale sur des gouvernements centraux
 ou des banques centrales
@@ -1489,19 +1488,26 @@ que s’ils sont soumis à une surveillance comparable à celle des banques.
 2 Les positions compensées provenant d’opérations hors bilan sont attribuées à la
 
 tranche d’échéances la plus courte des positions compensées.
-Art. 56
-1 Les
 
-Bourses et chambres de compensation
-
-chambres de compensation sont des institutions par lesquelles s’effectue
-l’exécution de la prestation découlant de contrats négociés.
+12
 
 20
 
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
 Ordonnance sur les fonds propres
 
+Art. 56
+
 952.03
+
+Bourses et chambres de compensation
+
+1 Les
+
+chambres de compensation sont des institutions par lesquelles s’effectue
+l’exécution de la prestation découlant de contrats négociés.
 
 2 La pondération-risque de 0 % pour les risques de crédit selon les annexes 2 et 3
 
@@ -1552,11 +1558,20 @@ aux objets d’habitation situés en Suisse est assurée.
 
 nantis et aux prétentions de prestations de prévoyance nanties selon l’art. 30b de la
 loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants
-et invalidité11 et l’art. 4 de l’ordonnance du 13 novembre 1985 sur les déductions
-admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance12:
+et invalidité13 et l’art. 4 de l’ordonnance du 13 novembre 1985 sur les déductions
+admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance14:
 
-11
-12
+13
+14
+
+RS 831.40
+RS 831.461.3
+
+21
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 a.
 
@@ -1567,15 +1582,7 @@ b.
 
 s’il s’agit d’un objet d’habitation affecté à l’usage propre du preneur de crédit.
 
-RS 831.40
-RS 831.461.3
-
-21
-
-952.03
 Art. 59
-
-Crédit
 
 Titres de participation
 
@@ -1629,14 +1636,17 @@ classes de positions correspondantes des diverses positions.
 2 Dans l’AS-CH, seule la différence entre la garantie et la position en valeurs mobi-
 
 lières résultant des opérations de prêt, de mise en pension et des opérations similaires doit être couverte par des fonds propres:
+a.
 
 22
-
-a.
 
 si la garantie est constituée par le nantissement, ou par une autre forme de
 sûreté de qualité au moins équivalente, de dépôts de fonds, de valeurs mobilières ou de matières premières négociées auprès d’une bourse régulée ou sur
 un marché représentatif;
+
+952.03
+
+Ordonnance sur les fonds propres
 
 b.
 
@@ -1648,10 +1658,6 @@ si d’éventuels excédents ou insuffisances de couverture par rapport à la
 garantie convenue initialement sont rectifiés quotidiennement par des adaptations de la marge ou des garanties déposées et les opérations sont liquidées
 dans les délais usuels prévus par les bourses d’options et de «futures» si la
 demande de versement supplémentaire n’est pas honorée.
-
-952.03
-
-Ordonnance sur les fonds propres
 
 Art. 62
 
@@ -1710,8 +1716,12 @@ a.
 la banque qui a procédé au règlement de sa prestation traite l’opération
 comme un crédit jusqu’à l’obtention de la contreprestation. Lorsque les positions ne sont pas matérielles, il est possible d’avoir recours à une pondération-risque de 100 % en lieu et place de la pondération-risque découlant
 d’une notation;
+23
 
+952.03
 b.
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 lorsque la contreprestation n’a pas été obtenue dans les cinq jours ouvrables
 qui suivent la date de règlement convenue, la valeur livrée et une éventuelle
@@ -1721,13 +1731,6 @@ de base et pour l’autre moitié des fonds propres complémentaires.
 3 Les mises et prises en pension ainsi que les emprunts et prêts de titres sont traités
 
 exclusivement selon l’art. 61.
-
-23
-
-952.03
-
-Crédit
-
 Art. 64
 
 Multiplicateurs dans l’AS-BRI
@@ -1753,15 +1756,15 @@ du risque et déterminer les fonds propres nécessaires pour couvrir les risques
 crédit ont le choix entre:
 a.
 
-l’IRB simple (F-IRB13), ou
+l’IRB simple (F-IRB15), ou
 
 b.
 
-l’IRB avancée (A-IRB14).
+l’IRB avancée (A-IRB16).
 
-2 L’autorité de surveillance précise le calcul. Elle se fonde à cet égard sur les stan-
+2 La FINMA précise le calcul. Elle se fonde à cet égard sur les standards minimaux
 
-dards minimaux de Bâle15.
+de Bâle17.
 3 Elle peut fixer pour l’établissement un multiplicateur spécifique pour la détermina-
 
 tion du niveau des fonds propres nécessaires.
@@ -1769,8 +1772,25 @@ tion du niveau des fonds propres nécessaires.
 
 applicables par analogie.
 
+15
+16
+17
+
+24
+
+Soit la «foundation IRB»
+Soit l’«advanced IRB»
+«International Convergence of Capital Measurement and Capital Standards – A Revised
+Framework/Comprehensive Version» de juin 2006 du Comité de Bâle sur le contrôle
+bancaire.
+Source de référence: Bank for International Settlements, Centralplatz 2, 4002 Bâle.
+
+Ordonnance sur les fonds propres
+
 Chapitre 3
 Art. 66
+
+952.03
 
 Risques sans contrepartie
 Définition
@@ -1786,24 +1806,7 @@ Pondération
 
 a.
 
-13
-14
-15
-
-24
-
 à 0 %, le solde actif du compte de compensation;
-
-Soit la «foundation IRB»
-Soit l’«advanced IRB»
-«International Convergence of Capital Measurement and Capital Standards – A Revised
-Framework/Comprehensive Version» de juin 2006 du Comité de Bâle sur le contrôle
-bancaire.
-Source de référence: Bank for International Settlements, Centralplatz 2, 4002 Bâle.
-
-Ordonnance sur les fonds propres
-
-952.03
 
 b.
 
@@ -1838,10 +1841,8 @@ Principe
 
 tion du portefeuille de négoce ainsi que les positions en devises, or et matières
 premières de l’ensemble de la banque doivent être couverts par des fonds propres.
-2 L’autorité
+2 La FINMA édicte les prescriptions techniques applicables aux risques de marché.
 
-de surveillance édicte les prescriptions techniques applicables aux
-risques de marché.
 Art. 69
 
 Définition
@@ -1857,6 +1858,12 @@ Approches de calcul
 1 Les fonds propres nécessaires pour couvrir les risques de marché peuvent être
 
 calculés selon:
+25
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 a.
 
 l’approche «de minimis»;
@@ -1874,13 +1881,7 @@ l’approche des modèles relative aux risques de marché.
 propres correspondent à la somme des fonds propres calculés selon les approches
 utilisées.
 
-25
-
-952.03
-
 Section 2
-
-Crédit
 
 Approche «de minimis»
 
@@ -1889,7 +1890,7 @@ Art. 71
 
 fonds propres requis pour les instruments de taux d’intérêt et les titres de participation du portefeuille de négoce selon les art. 53 à 64. Elles appliquent, ce faisant, les
 dispositions régissant l’approche choisie pour couvrir les risques de crédit.
-2 L’autorité de surveillance fixe les valeurs-limites.
+2 La FINMA fixe les valeurs-limites.
 
 Section 3
 Art. 72
@@ -1920,7 +1921,14 @@ chaque émetteur selon l’art. 39 et à 2 % des contrats sur indices d’action
 3 Les fonds propres nécessaires pour couvrir le risque général de marché des instru-
 
 ments sur actions s’élèvent à 8 % de la somme des positions nettes de chaque marché national.
+
+26
+
+Ordonnance sur les fonds propres
+
 Art. 74
+
+952.03
 
 Positions en devises
 
@@ -1934,13 +1942,6 @@ Positions en or et matières premières
 1 Les fonds propres nécessaires pour couvrir les positions en or s’élèvent à 10 % de
 
 la position nette.
-
-26
-
-Ordonnance sur les fonds propres
-
-952.03
-
 2 Les fonds propres nécessaires pour couvrir les positions en matières premières
 
 correspondent à la somme de 20 % de la position nette par groupe de matières premières et de 3 % de la position brute par groupe de matières premières. La position
@@ -1956,8 +1957,7 @@ Calcul
 
 1 L’utilisation de l’approche des modèles relative aux risques de marché requiert
 
-l’autorisation de l’autorité de surveillance. Cette dernière fixe les conditions
-d’autorisation.
+l’autorisation de la FINMA. Cette dernière fixe les conditions d’autorisation.
 2 Les fonds propres nécessaires pour couvrir les risques de marché quantifiés au
 
 moyen d’approche des modèles correspondent au montant le plus élevé des deux
@@ -1971,11 +1971,11 @@ b.
 la moyenne des VAR quotidiennes des 60 jours de négociation précédents,
 multipliée par le facteur spécifique de l’établissement.
 
-3 L’autorité de surveillance fixe le multiplicateur pour chaque établissement, ce
+3 La FINMA fixe le multiplicateur pour chaque établissement, ce faisant, elle tient
 
-faisant, elle tient compte des exigences minimales et de l’exactitude des prévisions
-du modèle d’agrégation des risques propre à l’établissement. Le multiplicateur
-s’élève au minimum à 3.
+compte des exigences minimales et de l’exactitude des prévisions du modèle
+d’agrégation des risques propre à l’établissement. Le multiplicateur s’élève au
+minimum à 3.
 
 Chapitre 5
 Section 1
@@ -1991,6 +1991,13 @@ On entend par risques opérationnels le risque de perte lié à l’inadéquatio
 défaillance de procédures internes, aux personnes ou aux systèmes ou encore à des
 facteurs externes. Sont compris les risques juridiques, contrairement aux risques
 stratégiques et de réputation.
+
+27
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 Art. 78
 
 Approches de calcul
@@ -1998,9 +2005,6 @@ Approches de calcul
 1 Les banques peuvent déterminer les fonds propres nécessaires pour couvrir les
 
 risques opérationnels selon:
-
-16
-
 a.
 
 l’approche de l’indicateur de base;
@@ -2011,21 +2015,14 @@ l’approche standard, ou
 
 c.
 
-les approches spécifiques aux établissements (AMA16).
-Soit les «Advanced Measurement Approaches».
-
-27
-
-952.03
-
-Crédit
+les approches spécifiques aux établissements (AMA18).
 
 2 L’utilisation d’une approche spécifique à l’établissement requiert l’autorisation de
 
-l’autorité de surveillance.
-3 L’autorité de surveillance édicte les dispositions techniques applicables aux appro-
+la FINMA.
+3 La FINMA édicte les dispositions techniques applicables aux approches citées à
 
-ches citées à l’al. 1.
+l’al. 1.
 Art. 79
 
 Indicateur des revenus
@@ -2064,11 +2061,19 @@ dans l’indicateur des revenus.
 
 peuvent déduire les charges correspondantes de l’indicateur des revenus que si
 l’externalisation est effectuée au sein même du groupe financier et qu’elle est englobée dans la consolidation.
-4 Les banques peuvent, avec l’assentiment de l’autorité de surveillance, déterminer
+4 Les banques peuvent, avec l’assentiment de la FINMA, déterminer l’indicateur des
 
-l’indicateur des revenus sur la base des prescriptions internationales reconnues
-régissant l’établissement des comptes en lieu et place des prescriptions suisses
-applicables en la matière.
+revenus sur la base des prescriptions internationales reconnues régissant l’établissement des comptes en lieu et place des prescriptions suisses applicables en la matière.
+
+18
+
+28
+
+Soit les «Advanced Measurement Approaches».
+
+952.03
+
+Ordonnance sur les fonds propres
 
 Section 2
 
@@ -2082,18 +2087,9 @@ Approche de l’indicateur de base
 
 déterminé par la moyenne des trois dernières années. Seules les années présentant un
 indicateur positif des revenus sont prises en compte.
-2 L’autorité
+2 La FINMA peut subordonner l’utilisation de l’approche de l’indicateur de base à
 
-de surveillance peut subordonner l’utilisation de l’approche de
-l’indicateur de base à des exigences qualitatives supplémentaires en matière de
-gestion des risques.
-
-28
-
-952.03
-
-Ordonnance sur les fonds propres
-
+des exigences qualitatives supplémentaires en matière de gestion des risques.
 Art. 81
 
 Approche standard
@@ -2114,7 +2110,8 @@ avec les valeurs positives d’autres segments;
 
 c.
 
-les fonds propres nécessaires correspondent au montant moyen des trois années. Les sommes éventuellement négatives sont mises à zéro lors de la
+les fonds propres nécessaires correspondent au montant moyen des trois
+années. Les sommes éventuellement négatives sont mises à zéro lors de la
 détermination de la moyenne.
 
 2 Les activités sont réparties dans les segments d’affaires ci-après et multipliées par
@@ -2168,9 +2165,9 @@ opérations de commissions sur titres
 
 12 %
 
-3 L’autorité de surveillance peut subordonner l’utilisation de l’approche standard à
+3 La FINMA peut subordonner l’utilisation de l’approche standard à des exigences
 
-des exigences qualitatives supplémentaires en matière de gestion des risques.
+qualitatives supplémentaires en matière de gestion des risques.
 Art. 82
 
 Approches spécifiques aux établissements (AMA)
@@ -2178,17 +2175,18 @@ Approches spécifiques aux établissements (AMA)
 1 Les banques peuvent calculer les fonds propres nécessaires pour couvrir les risques
 
 opérationnels au moyen d’une approche spécifique à l’établissement.
-2 L’autorité de surveillance octroie l’autorisation requise lorsque la banque dispose
-
-d’un modèle lui permettant de quantifier les risques opérationnels par l’utilisation de
-données des pertes internes et externes, d’analyses de scénarios et des facteurs
-déterminants de l’environnement des affaires et du système de contrôle interne.
 
 29
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
+2 La FINMA octroie l’autorisation requise lorsque la banque dispose d’un modèle lui
+
+permettant de quantifier les risques opérationnels par l’utilisation de données des
+pertes internes et externes, d’analyses de scénarios et des facteurs déterminants de
+l’environnement des affaires et du système de contrôle interne.
 
 Titre 4
 Chapitre 1
@@ -2219,7 +2217,7 @@ Art. 85
 
 Dispositions d’exécution
 
-L’autorité de surveillance édicte les dispositions techniques applicables à la répartition des risques.
+La FINMA édicte les dispositions techniques applicables à la répartition des risques.
 
 Section 2
 
@@ -2245,19 +2243,21 @@ a.
 30
 
 en cas d’utilisation de l’approche suisse:
-1. les positions sur la BRI, le FMI et les banques multilatérales de développement désignées par l’autorité de surveillance,
+1. les positions sur la BRI, le FMI et les banques multilatérales de développement désignées par la FINMA,
 2. les positions d’une durée résiduelle de trois mois au plus sur les banques ainsi que sur les négociants en valeurs mobilières qui sont soumis
 à une surveillance comparable à celles des banques,
-3. les positions sur les établissements créés en commun par les banques et
-reconnus par l’autorité de surveillance,
-4. les positions sur l’Association de garantie des dépôts,
 
 Ordonnance sur les fonds propres
 
+3.
+4.
 5.
 
 952.03
 
+les positions sur les établissements créés en commun par les banques et
+reconnus par la FINMA,
+les positions sur l’Association de garantie des dépôts,
 les positions sur les bourses régulées lorsque les contrats et la couverture sont soumis quotidiennement à une évaluation aux cours du marché
 ainsi qu’à des appels de marge;
 
@@ -2313,6 +2313,13 @@ gros risque, cela doit ressortir de l’état des fonds propres selon l’art. 1
 3 Le dépassement selon l’al. 1, let. b, ne peut pas augmenter. Il doit être résorbé dans
 
 le délai de deux ans après l’accomplissement juridique du rapprochement.
+
+31
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 Art. 89
 
 Positions internes du groupe
@@ -2326,12 +2333,8 @@ propres et de la répartition des risques (consolidation intégrale) et:
 a.
 
 si elles sont soumises individuellement à une surveillance appropriée, ou
-31
 
-952.03
 b.
-
-Crédit
 
 si elles n’ont en qualité de contrepartie que des sociétés du groupe soumises
 individuellement à une surveillance appropriée.
@@ -2352,9 +2355,9 @@ Annonce des gros risques
 1 La banque est tenue d’annoncer trimestriellement à son organe préposé à la haute
 
 direction, à la surveillance et au contrôle et, dans le délai d’un mois, à la société
-d’audit bancaire instituée par la loi, sur la base d’un formulaire établi par l’autorité
-de surveillance, un inventaire de tous les gros risques existant au niveau individuel
-aux échéances choisies.
+d’audit bancaire instituée par la loi, sur la base d’un formulaire établi par la FINMA,
+un inventaire de tous les gros risques existant au niveau individuel aux échéances
+choisies.
 2 En sus, une annonce sur une base consolidée doit être effectuée semestriellement,
 
 dans un délai de deux mois.
@@ -2381,8 +2384,15 @@ Annonce de dépassements non autorisés
 
 Lorsque la banque constate qu’un gros risque dépasse la limite maximale, sans qu’il
 s’agisse d’une exception selon l’art. 88, al. 1, elle doit en informer immédiatement la
-société d’audit et l’autorité de surveillance.
+société d’audit et la FINMA.
+
+32
+
+Ordonnance sur les fonds propres
+
 Art. 92
+
+952.03
 
 Annonce de positions internes du groupe
 
@@ -2392,10 +2402,6 @@ société d’audit et à l’organe préposé à la haute direction, à la surv
 contrôle. Une distinction doit être opérée entre les sociétés du groupe selon l’art. 89,
 al. 1 et 2.
 
-32
-
-Ordonnance sur les fonds propres
-
 Section 4
 
 Principes de calcul
@@ -2403,8 +2409,6 @@ Principes de calcul
 Art. 93
 
 Approches
-
-952.03
 
 1 Les banques qui calculent les fonds propres nécessaires relatifs aux risques de
 
@@ -2447,6 +2451,12 @@ fonds propres de base (art. 23, al. 2), des fonds propres de base ajustés et de
 propres complémentaires (art. 31) ou qui sont déduits des fonds propres ou pondérés
 à 1250 % selon l’art. 53, al. 3 et 5, ne doivent pas être pris en compte lors du calcul
 de la position globale.
+33
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 Art. 96
 
 Correctifs de valeurs individuels et provisions individuelles
@@ -2454,13 +2464,6 @@ Correctifs de valeurs individuels et provisions individuelles
 Les correctifs de valeurs individuels ainsi que les provisions individuelles constitués
 sur les positions, les opérations hors bilan et les positions nettes longues doivent être
 déduits avant la pondération individuelle des positions.
-
-33
-
-952.03
-
-Crédit
-
 Art. 97
 
 Positions résultant de transactions non exécutées
@@ -2493,7 +2496,8 @@ entité:
 a.
 
 lorsque l’une d’entre elles détient directement ou indirectement dans l’autre
-une participation de plus de la moitié des voix ou exerce de toute autre manière une influence dominante sur elle;
+une participation de plus de la moitié des voix ou exerce de toute autre
+manière une influence dominante sur elle;
 
 b.
 
@@ -2518,6 +2522,13 @@ les consorts individuels ne doivent pas être additionnées.
 entreprises juridiquement indépendantes en mains publiques ne sont pas
 considérées comme formant entre elles ou avec la collectivité de droit public qui les
 domine des contreparties liées:
+
+34
+
+Ordonnance sur les fonds propres
+
+952.03
+
 a.
 
 si la collectivité de droit public n’est pas tenue légalement de répondre des
@@ -2531,13 +2542,6 @@ s’il s’agit d’une banque.
 
 lectifs de capitaux à compartiments (fonds «umbrella»), sont réputés constituer une
 contrepartie indépendante. Lorsqu’une banque dispose d’informations récentes sur la
-
-34
-
-Ordonnance sur les fonds propres
-
-952.03
-
 composition des placements, elle peut à titre alternatif attribuer les composantes
 correspondantes aux positions globales des émetteurs respectifs.
 Art. 101
@@ -2562,9 +2566,9 @@ Section 5
 Allégements et renforcements
 
 Art. 103
-1 L’autorité de surveillance peut, dans certains cas, octroyer des allégements ou
+1 La FINMA peut, dans certains cas, octroyer des allégements ou ordonner des
 
-ordonner des renforcements.
+renforcements.
 2 Elle peut notamment:
 
 a.
@@ -2586,8 +2590,8 @@ d.
 
 déclarer non applicable l’exception de l’art. 89, al. 1, relative à la limite
 maximale pour certaines ou la totalité des sociétés du groupe ou l’étendre à
-certaines sociétés du groupe qui ne remplissent pas les conditions de l’art.
-89, al. 1;
+certaines sociétés du groupe qui ne remplissent pas les conditions de
+l’art. 89, al. 1;
 
 e.
 
@@ -2598,6 +2602,11 @@ f.
 
 libérer des participations non englobées dans la consolidation, selon l’art. 8,
 al. 1, let. a, de l’intégration dans la position agrégée selon l’art. 89, al. 2;
+35
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 g.
 
@@ -2607,12 +2616,6 @@ déterminée;
 h.
 
 fixer un autre délai que celui prévu à l’art. 88, al. 3.
-
-35
-
-952.03
-
-Crédit
 
 Chapitre 2
 
@@ -2688,16 +2691,16 @@ b.
 
 s’il n’existe aucune prétention juridiquement fondée à la prestation, et
 
+Ordonnance sur les fonds propres
+
 c.
+
+952.03
 
 si l’utilisation des limites est surveillée quotidiennement afin de garantir le
 respect permanent des prescriptions en matière de répartition des risques.
 
-Ordonnance sur les fonds propres
-
 Art. 106
-
-952.03
 
 Pondération-risque
 
@@ -2749,8 +2752,8 @@ Crédits lombards
 1 Les banques appliquant l’approche simple (art. 48, al. 1, let. a), uniquement ou
 
 communément avec l’approche forfaitaire (art. 60), peuvent pondérer à 50 % les
-crédits lombards qui remplissent les conditions relatives à l’approche forfaitaire (art.
-60, al. 2).
+crédits lombards qui remplissent les conditions relatives à l’approche forfaitaire
+(art. 60, al. 2).
 2 La banque doit traiter les crédits lombards qui ne remplissent pas les conditions
 
 relatives à l’approche forfaitaire comme suit:
@@ -2764,18 +2767,18 @@ b.
 répartir la garantie dans les diverses positions et les attribuer aux positions
 globales correspondantes.
 
+37
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 3 Les banques appliquant l’approche simple, uniquement ou communément avec
 
 l’approche globale (art. 48, al. 1, let. b), doivent traiter les positions calculées selon
 l’approche simple d’après l’al. 2 et les positions calculées selon l’approche globale
 selon l’art. 118, al. 1.
-
-37
-
-952.03
 Art. 108
-
-Crédit
 
 Opérations hors bilan
 
@@ -2789,8 +2792,8 @@ Engagements conditionnels et engagements irrévocables
 1 L’équivalent-crédit des engagements conditionnels et des engagements irrévoca-
 
 bles est obtenu par la multiplication de la valeur nominale ou de la valeur actualisée
-de chaque transaction par son facteur de conversion en équivalent-crédit selon l’art.
-41, al. 1.
+de chaque transaction par son facteur de conversion en équivalent-crédit selon
+l’art. 41, al. 1.
 2 Les engagements irrévocables sont traités, indépendamment de leur durée, comme
 
 des limites consenties par l’organe compétent et utilisables sans nouvelle décision
@@ -2820,7 +2823,14 @@ portant sur des valeurs mobilières
 Les positions résultant des opérations de prêt, de mise en pension et les opérations
 similaires portant sur des valeurs mobilières doivent être calculées selon l’art. 61 et
 être pondérées selon les art. 53 à 60.
+
+38
+
+Ordonnance sur les fonds propres
+
 Art. 112
+
+952.03
 
 Positions globales inhérentes à l’émetteur
 
@@ -2830,13 +2840,6 @@ bénéficiant de la même pondération-risque, dans et hors du portefeuille de n
 se calcule conformément à l’art. 39. Toutefois les engagements fermes de reprises
 résultant d’émissions doivent être traités selon l’art. 94. Le montant résultant de ces
 calculs doit être pondéré selon les art. 53 à 60.
-
-38
-
-Ordonnance sur les fonds propres
-
-952.03
-
 2 Les participations hors des domaines bancaire, financier et des assurances, qui ne
 doivent pas être consolidées au sens des prescriptions sur les fonds propres et la
 répartition des risques, sont pondérées à 166⅔ %.
@@ -2853,8 +2856,8 @@ La position globale d’une contrepartie résulte, dans l’approche internation
 somme des positions suivantes:
 a.
 
-les positions pondérées selon l’art. 115, sous réserve des exceptions de l’art.
-114;
+les positions pondérées selon l’art. 115, sous réserve des exceptions de
+l’art. 114;
 
 b.
 
@@ -2884,7 +2887,7 @@ les positions sur:
 1. les banques centrales et les gouvernements centraux qui sont pondérées
 à 0 %, et
 2. la BRI, le FMI et certaines banques multilatérales de développement
-désignées comme telles par l’autorité de surveillance;
+désignées comme telles par la FINMA;
 
 b.
 
@@ -2900,6 +2903,12 @@ d.
 
 les positions en monnaie locale sur une banque centrale ou sur un gouvernement central si elles sont refinancées dans cette monnaie locale et que les
 conditions de l’art. 54 sont respectées;
+
+39
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
 e.
 
@@ -2918,12 +2927,8 @@ les positions sur une contrepartie centrale selon l’art. 56, al. 2 et 3;
 h.
 
 les positions en lettres de gage suisses;
-39
 
-952.03
 i.
-
-Crédit
 
 les positions garanties par des droits de gages immobiliers sur des objets
 d’habitation en Suisse et à l’étranger, utilisés par le preneur de crédit ou
@@ -2969,9 +2974,12 @@ Prise en compte des sûretés dans l’approche simple
 1 Les banques qui utilisent l’approche simple dans le cadre de l’AS-BRI ne peuvent
 
 prendre en compte les sûretés que lorsque ces dernières:
+
+40
+
 a.
 
-sont admises par l’autorité de surveillance dans cette approche;
+sont admises par la FINMA dans cette approche;
 
 b.
 
@@ -2987,6 +2995,10 @@ d.
 sont nanties ou cédées à titre de sûretés pour une durée qui correspond au
 moins à celle de la position garantie.
 
+Ordonnance sur les fonds propres
+
+952.03
+
 2 Les dépôts de fonds, les placements fiduciaires ainsi que les obligations de caisse
 
 peuvent être pris en compte à la valeur nominale.
@@ -2994,17 +3006,10 @@ peuvent être pris en compte à la valeur nominale.
 
 a.
 
-40
-
 33 % pour les titres de dette émis par:
 1. des gouvernements centraux et des banques centrales ayant une notation des classes 3 ou 4,
 2. des corporations de droit public ayant une notation des classes 1 à 3, et
-
-Ordonnance sur les fonds propres
-
-3.
-
-des banques et négociants en valeurs mobilières, soumis à une surveillance et une régulation comparable à celle des banques, ayant une notation des classes 1 à 4;
+3. des banques et négociants en valeurs mobilières, soumis à une surveillance et une régulation comparable à celle des banques, ayant une notation des classes 1 à 4;
 
 b.
 
@@ -3015,8 +3020,6 @@ c.
 50 % pour toutes les autres garanties reconnues.
 
 Art. 118
-
-952.03
 
 Prise en compte des sûretés dans l’approche globale et l’IRB
 
@@ -3059,6 +3062,13 @@ Engagements conditionnels et engagements irrévocables
 1 L’équivalent-crédit des engagements conditionnels est obtenu par la multiplication
 
 de la valeur nominale ou de la valeur actualisée de chaque transaction par son facteur de conversion en équivalent-crédit selon les art. 40, al. 2 ou 41, al. 1.
+
+41
+
+952.03
+
+Surveillance des banques, des caisses d’épargne et des fonds de placement
+
 2 En dérogation à ce qui précède, la valeur nominale de chaque engagement irrévo-
 
 cable est multipliée par l’un des facteurs de conversion en équivalent-crédit ci-après:
@@ -3074,13 +3084,6 @@ b.
 3 Les engagements de crédit irrévocables émis dans le cadre d’un crédit syndiqué
 
 sont soumis aux facteurs de conversion en équivalent-crédit suivants:
-
-41
-
-952.03
-
-Crédit
-
 a.
 
 0,0 depuis le moment de l’émission de l’engagement par la banque jusqu’à
@@ -3102,8 +3105,8 @@ d.
 
 4 Les engagements conditionnels et les engagements irrévocables pour lesquels la
 
-banque a cédé des sous-participations sont traités de manière analogue à l’art. 116 al.
-1.
+banque a cédé des sous-participations sont traités de manière analogue à l’art. 116,
+al. 1.
 Art. 121
 
 Dérivés
@@ -3128,6 +3131,10 @@ Sous réserve des exceptions de l’art. 114, les positions nettes longues de ch
 portefeuille de négoce et du portefeuille de banque, selon l’art. 39, mais les engagements fermes de reprise résultant d’émission peuvent être traités selon l’art. 94. La
 somme des diverses positions nettes longues correspond à la position globale inhérente à l’émetteur.
 
+42
+
+Ordonnance sur les fonds propres
+
 Titre 5
 
 Dispositions finales
@@ -3136,6 +3143,8 @@ Art. 124
 
 Calcul parallèle et exigences minimales de fonds propres
 
+952.03
+
 1 Les banques qui couvrent les risques de crédit selon l’IRB ou les risques opéra-
 
 tionnels selon une approche spécifique à l’établissement doivent procéder, à titre
@@ -3143,26 +3152,19 @@ transitoire, à un calcul de leurs fonds propres selon le nouveau droit et, para
 suivantes sont applicables:
 a.
 
-42
-
 lors du calcul selon le nouveau droit, les fonds propres nécessaires selon
 l’art. 33, al. 2 sont majorés à concurrence des déductions effectuées conformément aux art. 31 et 32 et les correctifs de valeurs et le surplus pris en
 compte selon les art. 25 et 26 doivent être portés en déduction;
 
-Ordonnance sur les fonds propres
-
 b.
-
-952.03
 
 lors du calcul selon l’ancien droit, les fonds propres nécessaires pour couvrir
 les risques de marché selon l’art. 12, al. 5, de l’ordonnance du 17 mai 1972
 sur les banques ainsi que les déductions imputées sur les fonds propres selon
 l’art. 11d de l’ordonnance du 17 mai 1972 sur les banques doivent être ajoutés au 8 % des positions pondérées en fonction du risque selon l’art. 12, al. 2,
-de l’ordonnance du 17 mai 1972 sur les banques17.
+de l’ordonnance du 17 mai 1972 sur les banques19.
 
-2 L’autorité de surveillance peut admettre d’autres adaptations des fonds propres
-selon l’al. 1.
+2 La FINMA peut admettre d’autres adaptations des fonds propres selon l’al. 1.
 3 Les fonds propres selon l’al. 1, let. a, doivent correspondre au minimum aux pour-
 
 centages ci-après appliqués aux fonds propres selon l’al. 1, let. b, sous réserve des
@@ -3186,10 +3188,10 @@ de ces pourcentages.
 5 Le calcul parallèle est effectué sur la base des positions d’un jour de référence
 
 identique.
-6 L’autorité de surveillance peut définir des seuils minimaux correspondants pour les
+6 La FINMA peut définir des seuils minimaux correspondants pour les banques qui
 
-banques qui appliquent pour la première fois l’IRB ou une approche spécifique à
-l’établissement après le 1er janvier 2008.
+appliquent pour la première fois l’IRB ou une approche spécifique à l’établissement
+après le 1er janvier 2008.
 Art. 125
 
 Dispositions transitoires
@@ -3198,37 +3200,34 @@ Dispositions transitoires
 
 1er janvier 2007.
 2 Elles doivent les respecter au plus tard à partir du 1er janvier 2008.
-3 L’A-IRB pour les risques de crédit et les approches spécifiques à l’établissement
-pour les risques opérationnels ne peuvent pas être utilisées pour déterminer les fonds
-propres nécessaires avant le 1er janvier 2008.
-4 Les prescriptions de l’ordonnance sur les banques du 17 mai 197218 demeurent en
 
-vigueur jusqu’au 31 décembre 2007, soit jusqu’à ce que chaque banque applique la
-présente ordonnance.
-5 Le passage à l’application des nouvelles prescriptions en matière de fonds propres
-
-et des nouvelles prescriptions en matière de répartition des risques doit survenir
-simultanément. L’autorité de surveillance peut octroyer des exceptions.
-6 Les positions qui, lors de la mise en application des prescriptions de cette ordon-
-
-nance sur la répartition des risques, excèdent la limite maximale selon l’art. 86, ne
-17
-18
+19
 
 RO 1995 253, 1998 16
-RO 1972 821, 1995 253, 1996 45, 1998 16, 2004 2777
 
 43
 
 952.03
 
-Crédit
+Surveillance des banques, des caisses d’épargne et des fonds de placement
 
+3 L’A-IRB pour les risques de crédit et les approches spécifiques à l’établissement
+pour les risques opérationnels ne peuvent pas être utilisées pour déterminer les fonds
+propres nécessaires avant le 1er janvier 2008.
+4 Les prescriptions de l’ordonnance sur les banques du 17 mai 197220 demeurent en
+vigueur jusqu’au 31 décembre 2007, soit jusqu’à ce que chaque banque applique la
+présente ordonnance.
+5 Le passage à l’application des nouvelles prescriptions en matière de fonds propres
+
+et des nouvelles prescriptions en matière de répartition des risques doit survenir
+simultanément. La FINMA peut octroyer des exceptions.
+6 Les positions qui, lors de la mise en application des prescriptions de cette ordon-
+
+nance sur la répartition des risques, excèdent la limite maximale selon l’art. 86, ne
 peuvent pas être augmentées. Les dépassements doivent être résorbés dans un délai
 de deux ans.
-7 L’autorité de surveillance peut prolonger ces délais transitoires sur la base d’une
+7 La FINMA peut prolonger ces délais transitoires sur la base d’une requête fondée.
 
-requête fondée.
 Art. 126
 
 Modification du droit en vigueur
@@ -3240,7 +3239,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
+20
+
 44
+
+RO 1972 821, 1995 253, 1996 45, 1998 16, 2004 2777
 
 Prestations de garantie qui se liquident d’elles-mêmes dans le cadre de transactions sur marchandises
 
@@ -3572,7 +3575,7 @@ durée résiduelle de la créance > 3 ans
 
 Etablissements créés en commun
 Etablissements créés en commun par les banques,
-reconnus par l’autorité de surveillance
+reconnus par la FINMA
 Engagements de versement à l’égard de l’Association
 de garantie des dépôts
 
@@ -3950,7 +3953,7 @@ durée initiale > 3 mois
 
 Etablissements créés en commun
 Etablissements créés en commun par les banques,
-reconnus par l’autorité de surveillance
+reconnus par la FINMA
 Engagements de versement à l’égard de l’Association
 de garantie des dépôts
 
@@ -4294,11 +4297,11 @@ AS-CH
 
 53
 
+23
+
+22
+
 21
-
-20
-
-19
 
 1.1
 non
@@ -4317,8 +4320,8 @@ non
 
 AS-CH
 
-100 %20
-150 %21
+100 %22
+150 %23
 100 %
 150 %
 
@@ -4347,7 +4350,7 @@ compte des titres détenus indirectement par le
 biais de parts à des placements collectifs de
 capitaux) représentant une participation qualifiée
 au sens de l’art. 3, al. 2, let. cbis, de la loi du
-8 nov. 1934 sur les banques19
+8 nov. 1934 sur les banques21
 
 Classe de positions «titres de participation et parts de placements collectifs de capitaux»
 
@@ -4371,10 +4374,10 @@ bancaire, financier et des assurances
 
 54
 
-23
-24
+25
+26
 
-22
+24
 
 1.6
 
@@ -4425,17 +4428,17 @@ AS-CH
 
 100 %
 150 %
+–26
+
+100 %
+150 %
+
+100 %
+150 %
+150 %
+
 –24
-
-100 %
-150 %
-
-100 %
-150 %
-150 %
-
-–22
-–23
+–25
 
 AS-BRI
 
@@ -4529,27 +4532,27 @@ Annexe 7
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 17 mai 1972 sur les banques25
+1. Ordonnance du 17 mai 1972 sur les banques27
 Art. 4 al. 2
-...
+…
 Titre précédant l’art. 11
-...
+…
 Art. 11 à 14a
-...
+…
 Art. 18 al. 3
-...
+…
 Titre précédant l’art. 21
 Abrogé
 Art. 21 à 22
 Abrogés
 
-2. Ordonnance du 2 décembre 1996 sur les bourses26
+2. Ordonnance du 2 décembre 1996 sur les bourses28
 Art. 22, al. 6
-...
+…
 Art. 29
-...
-25
-26
+…
+27
+28
 
 56
 
@@ -4562,13 +4565,14 @@ Ordonnance sur les fonds propres
 
 952.03
 
-3. Ordonnance du 2 décembre 1996 sur les émoluments de la CFB27
+3. Ordonnance du 2 décembre 1996 sur les émoluments de la CFB29
 Art. 12, al. 1, let. i
-...
+…
 
-27
+29
 
-RS 611.014. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343. RO 2008 5343 art. 38 al. 1
+let. a].
 
 57
 
