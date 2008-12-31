@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127984/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -71,9 +71,9 @@ wesentlicher Bedeutung im Verantwortungsbereich ihrer Direktion.
 Art. 5
 Ausstand
 
-Entscheidet der Regierungsrat über Verwaltungsbeschwerden, tritt das Mitglied des Regierungsrates, das
-die angefochtene Verfügung oder den angefochtenen Entscheid unterzeichnet hat, in den Ausstand. Es
-kann sich vorgängig zum Geschäft äussern.
+Entscheidet der Regierungsrat über Beschwerden [Fassung vom 29. 10. 2008] , tritt das Mitglied des
+Regierungsrates, das die angefochtene Verfügung oder den angefochtenen Entscheid unterzeichnet hat,
+in den Ausstand. Es kann sich vorgängig zum Geschäft äussern.
 Art. 6
 Traktandenliste der Sitzungen
 1 Jede Direktion stellt der Staatskanzlei bis spätestens am Freitagmorgen die Liste der Beschlussentwürfe
@@ -260,3 +260,5 @@ BAG 95–82, in Kraft am 1. 1. 1996.
 Änderungen
 2.7.2008 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
