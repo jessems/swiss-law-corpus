@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2008-07-31"
-source: "https://www.lexfind.ch/tolv/176203/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/176204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -167,6 +167,13 @@ Art. 27 Restitution
 2 Si tel n’est pas le cas, l’intéressé ou ses ayants droit doivent, soit les restituer en bon état à l’administration, soit les payer au prix fixé par elle.
 Art. 28 Indemnité pour service de nuit et travaux spéciaux
 L’indemnité mensuelle pour service de nuit et travaux spéciaux est fixée par le Conseil d’Etat.
+Art. 28A(7) Indemnité pour surpopulation carcérale
+1 Jusqu’à l’entrée en vigueur du nouveau système d’évaluation des fonctions, le personnel en uniforme de la prison de Champ-Dollon reçoit une indemnité mensuelle dont le montant
+est fixé ainsi :
+a) 150 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 380 et 430;
+b) 200 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 431 et 480;
+c) 250 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe au-delà de 480.
+2 L'indemnité est fixée proportionnellement au taux d'activité.
 Art. 29
 Sont en outre applicables les dispositions :
 Soins médicaux
@@ -182,8 +189,7 @@ Statut du personnel
 
 d) de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d'application, du 24
 février 1999, à titre subsidiaire et sous réserve des nécessités du service.(4)
-
-Art. 29A(5) Délégation de compétence
+Art. 29A(5) Délégation de compétences
 1 Le chef du département des institutions est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, et 15A, alinéa 2, de la loi.
 2 La délégation de compétences de l'alinéa 1 ne s'étend pas à la fonction de directeur de la prison.
 
@@ -215,6 +221,7 @@ Entrée en vigueur
 30.04.2002
 25.06.2008
 23.07.2008
+18.02.2009
 
 21.04.1988
 09.06.1988
@@ -222,6 +229,7 @@ Entrée en vigueur
 09.05.2002
 01.10.2008
 31.07.2008
+01.01.2009
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -230,3 +238,4 @@ Modifications :
 4. n.t. : 1, 2/1c, 5/1, 6/1, 7, 29/d
 5. n. : 29A
 6. n. : 9A
+7. n. : 28A
