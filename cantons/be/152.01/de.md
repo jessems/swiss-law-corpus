@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/128353/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -472,10 +472,49 @@ aufgehoben wird.
 Art. 39
 Aufgaben der Bezirksverwaltung
 Die Aufgaben der Bezirksverwaltung bezeichnet die besondere Gesetzgebung.
+4. Dezentrale kantonale Verwaltung [ [Titel eingefügt am 28. 3. 2006]]
+Art. 39a [Eingefügt am 28. 3. 2006]
+
+Verwaltungsregionen und Verwaltungskreise
+1 Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen
+
+Verwaltungseinheiten des Kantons.
+2 Eine Verwaltungsregion umfasst einen oder mehrere Verwaltungskreise und legt die
+
+Zuständigkeitsgebiete für die Enteignungsschätzungskommissionen, die Einigungsämter, die
+Grundbuchführung und die Durchführung von Schuldbetreibungen und Konkursen fest.
+3 Das Kantonsgebiet wird wie folgt in fünf Verwaltungsregionen und in die entsprechenden
+
+Verwaltungskreise eingeteilt:
+a
+
+Verwaltungsregion Berner Jura: Verwaltungskreis Berner Jura,
+
+b
+
+Verwaltungsregion Seeland: Verwaltungskreise Biel/Bienne und Seeland,
+
+c
+
+Verwaltungsregion Emmental-Oberaargau: Verwaltungskreise Emmental und Oberaargau,
+
+d
+
+Verwaltungsregion Bern-Mittelland: Verwaltungskreis Bern-Mittelland,
+
+e
+
+Verwaltungsregion Oberland: Verwaltungskreise Thun, Obersimmental-Saanen, FrutigenNiedersimmental und Interlaken-Oberhasli.
+
+4 Die Zugehörigkeit der Gemeinden zu einem Verwaltungskreis wird in Anhang 2 umschrieben.
+5 Der Grosse Rat passt den Anhang an, wenn durch seinen Beschluss eine Gemeinde neu gebildet oder
+
+aufgehoben wird.
+6 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
+
 Art. 40
 Amtssprache im Amtsbezirk Biel
 1 Im zweisprachigen Amtsbezirk Biel richtet sich die Sprache nach der am Verfahren beteiligten Person.
-
 2 Sind mehrere Personen an einem Verfahren beteiligt, so richtet sich die Sprache nach der Mehrheit der
 
 Parteien.
@@ -519,6 +558,7 @@ Ersuchen mit den Vernehmlassungsunterlagen bedient.
 4 Die Eingaben können bei der zuständigen Stelle der Direktion oder der Staatskanzlei eingesehen
 
 werden.
+
 Art. 42
 Wahrung der Gemeindeautonomie
 Der Regierungsrat prüft bei allen Rechtsetzungsgeschäften, die er dem Grossen Rat unterbreitet, und bei
@@ -612,6 +652,7 @@ Unterordnung stehen.
 
 Art. 46
 Verwandtschaft und Schwägerschaft
+
 1 Im Regierungsrat dürfen nicht gleichzeitig Einsitz nehmen
 
 a
@@ -644,7 +685,6 @@ zuständigen Direktion oder der Staatskanzlei im Rahmen ihrer Ausgabenbefugnisse
 Beträgen entscheidet der Regierungsrat endgültig.
 Art. 48
 Kantonsvertreterinnen und Kantonsvertreter
-
 1 Die Interessen des Kantons in Organen von juristischen Personen und Aufsichtskommissionen werden
 
 von besonderen Vertreterinnen oder Vertretern wahrgenommen, soweit es die Gesetzgebung vorsieht
@@ -679,6 +719,7 @@ Verwaltung Leistungsvergleiche innerhalb der Kantonsverwaltung und mit Amtsstell
 Verwaltungen durchführen oder sich an Leistungsvergleichen, die durch Dritte durchgeführt werden,
 beteiligen.
 IV. Schlussbestimmungen
+
 Art. 49
 Dekret des Grossen Rats
 Der Grosse Rat regelt durch Dekret das Gehalt und die Zulagen der Mitglieder des Regierungsrates und
@@ -721,7 +762,6 @@ h
 die Sicherung der Qualität der Verwaltungstätigkeit. [Eingefügt am 26. 3. 2002]
 
 Art. 51
-
 Verhältnis zum bisherigen Recht
 1 Aufgabenzuteilungen an die Direktionen, die Staatskanzlei, die Ämter und ihnen gleichgestellte
 
@@ -752,6 +792,7 @@ Folgende Erlasse werden aufgehoben:
 des Amtsbezirks Laufen an einen benachbarten Kanton
 3. Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die neuen Bezeichnungen
 der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
+
 4. Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in 27 Amtsbezirke
 5. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
 6. Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
@@ -771,13 +812,12 @@ Inkrafttreten
 2 Die Inkraftsetzung kann zeitlich gestaffelt erfolgen.
 
 Bern, 20. Juni 1995
-
 Im Namen des Grossen Rates
 Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
-Anhang I
+Anhang 1
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 1. Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
@@ -1195,13 +1235,14 @@ Einwohnergemeinde Kaufdorf,
 19. Einwohnergemeinde Riggisberg,
 20. Einwohnergemeinde Rüeggisberg,
 21. Einwohnergemeinde Rümligen,
-22. Einwohnergemeinde Rüti bei Riggisberg,
+22. ... [Aufgehoben am 5. 8. 2008]
 23. Einwohnergemeinde Seftigen,
 24. Einwohnergemeinde Toffen,
 25. Einwohnergemeinde Uttigen,
 25a. Einwohnergemeinde Wald (BE), [Eingefügt am 26. 11. 2003]
 26. Einwohnergemeinde Wattenwil,
 27. ... [Aufgehoben am 26. 11. 2003]
+
 23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
 1. Einwohnergemeinde Eggiwil,
 2. Einwohnergemeinde Langnau im Emmental,
@@ -1271,7 +1312,7 @@ Gemeinden.
 13. Einwohnergemeinde Oberbipp,
 14. ... [Aufgehoben am 16.10.2007]
 15. Einwohnergemeinde Ochlenberg,
-16. Gemischte Gemeinde Röthenbach bei Herzogenbuchsee,
+16. ... [Aufgehoben am 29. 4. 2008]
 17. Einwohnergemeinde Rumisberg,
 18. Einwohnergemeinde Seeberg,
 19. Einwohnergemeinde Thörigen,
@@ -1279,11 +1320,476 @@ Gemeinden.
 21. Einwohnergemeinde Walliswil bei Wangen,
 22. Einwohnergemeinde Wangen an der Aare,
 23. Einwohnergemeinde Wangenried,
-24. Einwohnergemeinde Wanzwil,
+24. ... [Aufgehoben am 29. 4. 2008]
 25. Einwohnergemeinde Wiedlisbach,
 26. Gemischte Gemeinde Wolfisberg.
+Anhang 2 [Eingefügt am 28. 3. 2006]
+zu Artikel 39a
+Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
+Gemeinden:
+1. Französischsprachige Verwaltungsregion Berner Jura und französischsprachiger
+Verwaltungskreis Berner Jura
+1. Gemischte Gemeinde Belprahon,
+2. Einwohnergemeinde Bévilard,
+3. Gemischte Gemeinde Champoz,
+4. Gemischte Gemeinde Châtelat,
+5. Gemischte Gemeinde Corcelles (BE),
+6. Einwohnergemeinde Corgémont,
+7. Einwohnergemeinde Cormoret,
+8. Einwohnergemeinde Cortébert,
+9. Einwohnergemeinde Court,
 
-Anhang II
+10. Einwohnergemeinde Courtelary,
+11. Gemischte Gemeinde Crémines,
+12. Gemischte Gemeinde Diesse,
+13. Gemischte Gemeinde Eschert,
+14. Einwohnergemeinde Grandval,
+15. Einwohnergemeinde La Ferrière,
+16. Einwohnergemeinde La Heutte,
+17. Gemischte Gemeinde Lamboing,
+18. Einwohnergemeinde La Neuveville,
+19. Gemischte Gemeinde Loveresse,
+20. Einwohnergemeinde Malleray,
+21. Gemischte Gemeinde Monible,
+22. Einwohnergemeinde Mont-Tramelan,
+23. Einwohnergemeinde Moutier,
+24. Einwohnergemeinde Orvin,
+25. Gemischte Gemeinde Nods,
+26. Einwohnergemeinde Perrefitte,
+27. Einwohnergemeinde Péry,
+28. Einwohnergemeinde Plagne,
+29. Gemischte Gemeinde Pontenet,
+30. Einwohnergemeinde Prêles,
+31. Einwohnergemeinde Rebévelier,
+32. Einwohnergemeinde Reconvilier,
+33. Einwohnergemeinde Renan (BE),
+34. Gemischte Gemeinde Roches (BE),
+35. Einwohnergemeinde Romont (BE),
+36. Einwohnergemeinde Saicourt,
+37. Einwohnergemeinde Saint-Imier,
+38. Gemischte Gemeinde Saules (BE),
+39. Einwohnergemeinde Schelten,
+40. Einwohnergemeinde Seehof,
+41. Einwohnergemeinde Sonceboz-Sombeval,
+42. Einwohnergemeinde Sonvilier,
+43. Gemischte Gemeinde Sornetan,
+44. Einwohnergemeinde Sorvilier,
+45. Gemischte Gemeinde Souboz,
+46. Einwohnergemeinde Tavannes,
+47. Einwohnergemeinde Tramelan,
+48. Einwohnergemeinde Vauffelin,
+49. Einwohnergemeinde Villeret.
+2. Zweisprachige Verwaltungsregion Seeland
+
+a) Verwaltungskreis Biel/Bienne
+1. Einwohnergemeinde Aegerten,
+2. Einwohnergemeinde Bellmund,
+3. Einwohnergemeinde Biel/Bienne,
+4. Einwohnergemeinde Brügg,
+5. Einwohnergemeinde Ipsach,
+6. Einwohnergemeinde Lengnau (BE),
+7. Einwohnergemeinde Leubringen,
+8. Einwohnergemeinde Ligerz,
+9. Einwohnergemeinde Meinisberg,
+10. Einwohnergemeinde Mörigen,
+11. Einwohnergemeinde Nidau,
+12. Einwohnergemeinde Orpund,
+13. Einwohnergemeinde Pieterlen,
+14. Einwohnergemeinde Port,
+15. Einwohnergemeinde Safnern,
+16. Einwohnergemeinde Scheuren,
+17. Einwohnergemeinde Schwadernau,
+18. Einwohnergemeinde Sutz-Lattrigen,
+19. Einwohnergemeinde Tüscherz-Alfermée,
+20. Einwohnergemeinde Twann.
+b) Verwaltungskreis Seeland
+1. Einwohnergemeinde Aarberg,
+2. Einwohnergemeinde Arch,
+3. Einwohnergemeinde Bangerten,
+4. Einwohnergemeinde Bargen (BE),
+5. Einwohnergemeinde Brüttelen,
+6. Einwohnergemeinde Büetigen,
+7. Einwohnergemeinde Bühl,
+8. Einwohnergemeinde Büren an der Aare,
+9. Einwohnergemeinde Busswil bei Büren,
+10. Einwohnergemeinde Diessbach bei Büren,
+11. Einwohnergemeinde Dotzigen,
+12. Einwohnergemeinde Epsach,
+13. Einwohnergemeinde Erlach,
+14. Einwohnergemeinde Finsterhennen,
+15. Einwohnergemeinde Gals,
+16. Einwohnergemeinde Gampelen,
+17. Einwohnergemeinde Grossaffoltern,
+18. Einwohnergemeinde Hagneck,
+19. Einwohnergemeinde Hermrigen,
+
+20. Einwohnergemeinde Jens,
+21. Einwohnergemeinde Ins,
+22. Einwohnergemeinde Kallnach,
+23. Einwohnergemeinde Kappelen,
+24. Einwohnergemeinde Leuzigen,
+25. Einwohnergemeinde Lüscherz,
+26. Einwohnergemeinde Lyss,
+27. Einwohnergemeinde Meienried,
+28. Einwohnergemeinde Merzligen,
+29. Einwohnergemeinde Müntschemier,
+30. Einwohnergemeinde Niederried bei Kallnach,
+31. Einwohnergemeinde Oberwil bei Büren,
+32. Einwohnergemeinde Radelfingen,
+33. Einwohnergemeinde Rapperswil (BE),
+34. Einwohnergemeinde Ruppoldsried,
+35. Einwohnergemeinde Rüti bei Büren,
+36. Einwohnergemeinde Schüpfen,
+37. Einwohnergemeinde Seedorf (BE),
+38. Einwohnergemeinde Siselen,
+39. Einwohnergemeinde Studen,
+40. Einwohnergemeinde Täuffelen,
+41. Gemischte Gemeinde Treiten,
+42. Einwohnergemeinde Tschugg,
+43. Gemischte Gemeinde Vinelz,
+44. Einwohnergemeinde Walperswil,
+45. Einwohnergemeinde Wengi,
+46. Einwohnergemeinde Worben.
+Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern–
+Neuenburg.
+
+3. Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
+a) Verwaltungskreis Oberaargau
+
+1. Einwohnergemeinde Aarwangen,
+2. Einwohnergemeinde Attiswil,
+3. Einwohnergemeinde Auswil,
+4. Einwohnergemeinde Bannwil,
+5. Einwohnergemeinde Berken,
+6. Einwohnergemeinde Bettenhausen,
+7. Einwohnergemeinde Bleienbach,
+8. Einwohnergemeinde Bollodingen,
+9. Einwohnergemeinde Busswil bei Melchnau,
+10. Einwohnergemeinde Eriswil,
+11. Einwohnergemeinde Farnern,
+12. Einwohnergemeinde Gondiswil,
+13. Einwohnergemeinde Graben,
+14. Einwohnergemeinde Gutenburg,
+15. Einwohnergemeinde Heimenhausen,
+16. Einwohnergemeinde Hermiswil,
+17. Einwohnergemeinde Herzogenbuchsee,
+18. Einwohnergemeinde Huttwil,
+19. Einwohnergemeinde Inkwil,
+20. Einwohnergemeinde Kleindietwil,
+21. Einwohnergemeinde Langenthal,
+22. Einwohnergemeinde Leimiswil,
+23. Einwohnergemeinde Lotzwil,
+24. Einwohnergemeinde Madiswil,
+25. Einwohnergemeinde Melchnau,
+26. Einwohnergemeinde Niederbipp,
+27. Einwohnergemeinde Niederönz,
+28. Einwohnergemeinde Obersteckholz,
+29. Einwohnergemeinde Oberbipp,
+30. Einwohnergemeinde Oberönz,
+31. Einwohnergemeinde Ochlenberg,
+32. Einwohnergemeinde Oeschenbach,
+33. Einwohnergemeinde Reisiswil,
+34. Einwohnergemeinde Roggwil (BE),
+35. Einwohnergemeinde Rohrbach,
+36. Einwohnergemeinde Rohrbachgraben,
+37. Gemischte Gemeinde Röthenbach bei Herzogenbuchsee,
+38 Einwohnergemeinde Rumisberg,
+39. Einwohnergemeinde Rütschelen,
+40. Einwohnergemeinde Schwarzhäusern,
+41. Einwohnergemeinde Seeberg,
+42. Einwohnergemeinde Thörigen,
+
+43. Einwohnergemeinde Thunstetten,
+44. Einwohnergemeinde Untersteckholz,
+45. Einwohnergemeinde Ursenbach,
+46. Einwohnergemeinde Walliswil bei Niederbipp,
+47. Einwohnergemeinde Walliswil bei Wangen,
+48. Einwohnergemeinde Walterswil (BE),
+49. Einwohnergemeinde Wangen an der Aare,
+50. Einwohnergemeinde Wangenried,
+51. Einwohnergemeinde Wanzwil,
+52. Einwohnergemeinde Wiedlisbach,
+53. Gemischte Gemeinde Wolfisberg,
+54. Einwohnergemeinde Wynau,
+55. Einwohnergemeinde Wyssachen.
+b) Verwaltungskreis Emmental
+1. Einwohnergemeinde Aefligen,
+2. Einwohnergemeinde Affoltern im Emmental,
+3. Einwohnergemeinde Alchenstorf,
+4. Einwohnergemeinde Bätterkinden,
+5. Einwohnergemeinde Burgdorf,
+6. Einwohnergemeinde Dürrenroth,
+7. Einwohnergemeinde Eggiwil,
+8. Einwohnergemeinde Ersigen,
+9. Einwohnergemeinde Hasle bei Burgdorf,
+10. Einwohnergemeinde Heimiswil,
+11. Einwohnergemeinde Hellsau,
+12. Einwohnergemeinde Hindelbank,
+13. Einwohnergemeinde Höchstetten,
+14. Einwohnergemeinde Kernenried,
+15. Einwohnergemeinde Kirchberg (BE),
+16. Einwohnergemeinde Koppigen,
+17. Einwohnergemeinde Krauchthal,
+18. Einwohnergemeinde Langnau im Emmental,
+19. Einwohnergemeinde Lauperswil,
+20. Einwohnergemeinde Lützelflüh,
+21. Einwohnergemeinde Lyssach,
+22. Einwohnergemeinde Mötschwil,
+23. Einwohnergemeinde Niederösch,
+24. Einwohnergemeinde Oberburg,
+25. Einwohnergemeinde Oberösch,
+26. Einwohnergemeinde Röthenbach im Emmental,
+27. Einwohnergemeinde Rüderswil,
+28. Einwohnergemeinde Rüdtligen-Alchenflüh,
+
+29. Einwohnergemeinde Rüegsau,
+30. Einwohnergemeinde Rumendingen,
+31. Einwohnergemeinde Rüti bei Lyssach,
+32. Einwohnergemeinde Schangnau,
+33. Einwohnergemeinde Signau,
+34. Einwohnergemeinde Sumiswald,
+35. Einwohnergemeinde Trachselwald,
+36. Einwohnergemeinde Trub,
+37. Einwohnergemeinde Trubschachen,
+38. Einwohnergemeinde Utzenstorf,
+39. Einwohnergemeinde Willadingen,
+40. Einwohnergemeinde Wynigen,
+41. Einwohnergemeinde Wiler bei Utzenstorf,
+42. Einwohnergemeinde Zielebach.
+
+4. Deutschsprachige Verwaltungsregion Bern-Mittelland
+Verwaltungskreis Bern-Mittelland
+1.
+
+Einwohnergemeinde Aeschlen,
+
+2.
+
+Einwohnergemeinde Albligen,
+
+3.
+
+Einwohnergemeinde Allmendingen,
+
+4.
+
+Einwohnergemeinde Arni,
+
+5.
+
+Einwohnergemeinde Ballmoos,
+
+6.
+
+Einwohnergemeinde Bäriswil,
+
+7.
+
+Einwohnergemeinde Belp,
+
+8.
+
+Einwohnergemeinde Belpberg,
+
+9.
+
+Einwohnergemeinde Bern,
+
+10. Einwohnergemeinde Biglen,
+11. Einwohnergemeinde Bleiken bei Oberdiessbach,
+12. Einwohnergemeinde Bolligen,
+13. Einwohnergemeinde Bowil,
+14. Einwohnergemeinde Bremgarten bei Bern,
+15. Einwohnergemeinde Brenzikofen,
+16. Einwohnergemeinde Büren zum Hof,
+17. Einwohnergemeinde Clavaleyres,
+18. Einwohnergemeinde Diemerswil,
+19. Einwohnergemeinde Deisswil bei Münchenbuchsee,
+20. Einwohnergemeinde Etzelkofen,
+21. Einwohnergemeinde Fraubrunnen,
+22. Einwohnergemeinde Ferenbalm,
+23. Einwohnergemeinde Frauenkappelen,
+24. Einwohnergemeinde Freimettigen,
+25. Einwohnergemeinde Gelterfingen,
+
+26. Einwohnergemeinde Gerzensee,
+27. Einwohnergemeinde Golaten,
+28. Einwohnergemeinde Grafenried,
+29. Einwohnergemeinde Grosshöchstetten,
+30. Einwohnergemeinde Guggisberg,
+31. Einwohnergemeinde Gurbrü,
+32. Einwohnergemeinde Häutligen,
+33. Einwohnergemeinde Herbligen,
+34. Einwohnergemeinde Iffwil,
+35. Einwohnergemeinde Ittigen,
+36. Einwohnergemeinde Jaberg,
+37. Einwohnergemeinde Jegenstorf,
+38. Einwohnergemeinde Kaufdorf,
+39. Einwohnergemeinde Kehrsatz,
+40. Einwohnergemeinde Kiesen,
+41. Einwohnergemeinde Kirchdorf (BE),
+42. Einwohnergemeinde Kirchenthurnen,
+43. Einwohnergemeinde Kirchlindach,
+44. Einwohnergemeinde Konolfingen,
+45. Einwohnergemeinde Köniz,
+46. Einwohnergemeinde Kriechenwil,
+47. Einwohnergemeinde Landiswil,
+48. Einwohnergemeinde Laupen,
+49. Einwohnergemeinde Limpach,
+50. Einwohnergemeinde Linden,
+51. Einwohnergemeinde Lohnstorf,
+52. Einwohnergemeinde Mattstetten,
+53. Einwohnergemeinde Meikirch,
+54. Einwohnergemeinde Mirchel,
+55. Einwohnergemeinde Moosseedorf,
+56. Einwohnergemeinde Mühleberg,
+57. Einwohnergemeinde Mühledorf (BE),
+58. Einwohnergemeinde Mühlethurnen,
+59. Einwohnergemeinde Mülchi,
+60. Einwohnergemeinde Münchenbuchsee,
+61. Einwohnergemeinde Münchringen,
+62. Einwohnergemeinde Münchenwiler,
+63. Einwohnergemeinde Münsingen,
+64. Einwohnergemeinde Muri bei Bern,
+65. Einwohnergemeinde Neuenegg,
+66. Einwohnergemeinde Niederhünigen,
+
+67. Einwohnergemeinde Niedermuhlern,
+68. Einwohnergemeinde Noflen,
+69. Einwohnergemeinde Oberbalm,
+70. Einwohnergemeinde Oberdiessbach,
+71. Einwohnergemeinde Oberhünigen,
+72. Einwohnergemeinde Oberthal,
+73. Einwohnergemeinde Oppligen,
+74. Einwohnergemeinde Ostermundigen,
+75. Einwohnergemeinde Riggisberg,
+76. Einwohnergemeinde Rubigen,
+77. Einwohnergemeinde Rüeggisberg,
+78. Einwohnergemeinde Rümligen,
+79. Einwohnergemeinde Rüschegg,
+80. Einwohnergemeinde Rüti bei Riggisberg,
+81. Einwohnergemeinde Schalunen,
+82. Einwohnergemeinde Scheunen,
+83. Einwohnergemeinde Schlosswil,
+84. Einwohnergemeinde Stettlen,
+85. Einwohnergemeinde Tägertschi,
+86. Einwohnergemeinde Toffen,
+87. Einwohnergemeinde Trimstein,
+88. Einwohnergemeinde Urtenen-Schönbühl,
+89. Einwohnergemeinde Vechigen,
+90. Einwohnergemeinde Wahlern,
+91. Einwohnergemeinde Wald (BE),
+92. Einwohnergemeinde Walkringen,
+93. Einwohnergemeinde Wichtrach,
+94. Einwohnergemeinde Wiggiswil,
+95. Einwohnergemeinde Wileroltigen,
+96. Einwohnergemeinde Wohlen bei Bern,
+97. Einwohnergemeinde Worb,
+98. Einwohnergemeinde Zauggenried,
+99. Einwohnergemeinde Zäziwil,
+100. Einwohnergemeinde Zollikofen,
+101. Einwohnergemeinde Zuzwil (BE).
+
+5. Deutschsprachige Verwaltungsregion Oberland:
+
+a) Verwaltungskreis Thun
+1. Einwohnergemeinde Amsoldingen,
+2. Einwohnergemeinde Blumenstein,
+3. Einwohnergemeinde Buchholterberg,
+4. Einwohnergemeinde Burgistein,
+5. Einwohnergemeinde Eriz,
+6. Einwohnergemeinde Fahrni,
+7. Einwohnergemeinde Forst,
+8. Einwohnergemeinde Gurzelen,
+9. Einwohnergemeinde Heiligenschwendi,
+10. Einwohnergemeinde Heimberg,
+11. Einwohnergemeinde Hilterfingen,
+12. Einwohnergemeinde Höfen,
+13. Einwohnergemeinde Homberg,
+14. Einwohnergemeinde Horrenbach-Buchen,
+15. Einwohnergemeinde Kienersrüti,
+16. Einwohnergemeinde Längenbühl,
+17. Einwohnergemeinde Niederstocken,
+18. Einwohnergemeinde Oberhofen am Thunersee,
+19. Einwohnergemeinde Oberlangenegg,
+20. Einwohnergemeinde Oberstocken,
+21. Einwohnergemeinde Pohlern,
+22. Einwohnergemeinde Reutigen,
+23. Einwohnergemeinde Schwendibach,
+24. Einwohnergemeinde Seftigen,
+25. Einwohnergemeinde Sigriswil,
+26. Einwohnergemeinde Steffisburg,
+27. Einwohnergemeinde Teuffenthal (BE),
+28. Einwohnergemeinde Thierachern,
+29. Einwohnergemeinde Thun,
+30. Einwohnergemeinde Uebeschi,
+31. Einwohnergemeinde Uetendorf,
+32. Einwohnergemeinde Unterlangenegg,
+33. Einwohnergemeinde Uttigen,
+34. Einwohnergemeinde Wachseldorn,
+35. Einwohnergemeinde Wattenwil,
+36. Einwohnergemeinde Zwieselberg.
+Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der
+anliegenden Gemeinden.
+
+b) Verwaltungskreis Obersimmental-Saanen
+1. Gemischte Gemeinde Boltigen,
+2. Einwohnergemeinde Gsteig,
+3. Einwohnergemeinde Lauenen,
+4. Einwohnergemeinde Lenk,
+5. Einwohnergemeinde Saanen,
+6. Einwohnergemeinde St. Stephan,
+7. Einwohnergemeinde Zweisimmen.
+c) Verwaltungskreis Frutigen-Niedersimmental
+1. Einwohnergemeinde Adelboden,
+2. Gemischte Gemeinde Aeschi bei Spiez,
+3. Einwohnergemeinde Därstetten,
+4. Gemischte Gemeinde Diemtigen,
+5. Einwohnergemeinde Erlenbach im Simmental,
+6. Einwohnergemeinde Frutigen,
+7. Einwohnergemeinde Kandergrund,
+8. Einwohnergemeinde Kandersteg,
+9. Einwohnergemeinde Krattigen,
+10. Einwohnergemeinde Oberwil im Simmental,
+11. Einwohnergemeinde Reichenbach im Kandertal,
+12. Einwohnergemeinde Spiez,
+13. Einwohnergemeinde Wimmis.
+
+d) Verwaltungskreis Interlaken-Oberhasli
+1. Einwohnergemeinde Beatenberg,
+2. Einwohnergemeinde Bönigen,
+3. Einwohnergemeinde Brienz (BE),
+4. Gemischte Gemeinde Brienzwiler,
+5. Einwohnergemeinde Därligen,
+6. Einwohnergemeinde Gadmen,
+7. Einwohnergemeinde Grindelwald,
+8. Einwohnergemeinde Gsteigwiler,
+9. Einwohnergemeinde Gündlischwand,
+10. Einwohnergemeinde Guttannen,
+11. Einwohnergemeinde Habkern,
+12. Einwohnergemeinde Hasliberg,
+13. Einwohnergemeinde Hofstetten bei Brienz,
+14. Einwohnergemeinde Interlaken,
+15. Einwohnergemeinde Innertkirchen,
+16. Gemischte Gemeinde Iseltwald,
+17. Einwohnergemeinde Lauterbrunnen,
+18. Einwohnergemeinde Leissigen,
+19. Gemischte Gemeinde Lütschental,
+20. Einwohnergemeinde Matten bei Interlaken,
+21. Einwohnergemeinde Meiringen,
+22. Einwohnergemeinde Niederried bei Interlaken,
+23. Gemischte Gemeinde Oberried am Brienzersee,
+24. Einwohnergemeinde Ringgenberg (BE),
+25. Einwohnergemeinde Saxeten,
+26. Gemischte Gemeinde Schattenhalb,
+27. Einwohnergemeinde Schwanden bei Brienz,
+28. Einwohnergemeinde Unterseen,
+29. Einwohnergemeinde Wilderswil.
+Dazu kommt das Gebiet des Brienzersees zwischen den Grenzen der
+anliegenden Gemeinden.
+
+Anhang 3
+
 20.6.1995 G
 BAG 95–116, in Kraft am 1. 1. 1996
 Änderungen
@@ -1297,7 +1803,6 @@ BAG 01–54, in Kraft am 1. 10. 2001
 BAG 02–5, in Kraft am 25. 2. 2002
 17.2.2003 GRB
 BAG 03–32, in Kraft am 1. 5. 2003
-
 26.6.2003 G
 BAG 03–111, in Kraft am 1. 1. 2004
 26.6.2003 G
@@ -1326,13 +1831,21 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 2006
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2009
 8.8.2006 GRB
 BAG 06–98, in Kraft am 1. 1. 2007
 8.8.2006 GRB
 BAG 06–99, in Kraft am 1. 1. 2007
 28.11.2006 G
+
 BAG 07–88, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+29.4.2008 GRB
+BAG 08–59, in Kraft am 1. 1. 2009
+5.8.2008 GRB
+BAG 08–105, in Kraft am 1. 1. 2009
