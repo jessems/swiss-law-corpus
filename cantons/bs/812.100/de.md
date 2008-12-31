@@ -3,262 +3,236 @@ jurisdiction: "BS"
 number: "812.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/15085/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/812.100/versions/2486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3576"
-format: "pdf"
+format: "lexwork"
 ---
 
-Einführungsgesetz zum eidg. Arbeitsgesetz
-
 812.100
 
-Einführungsgesetz zum Bundesgesetz über die Arbeit in
-Industrie, Gewerbe und Handel (Arbeitsgesetz)1)
-Vom 29. Juni 1967
-Der Grosse Rat des Kantons Basel-Stadt, in Ausführung des Bundesgesetzes vom 13. März 19642) über die Arbeit in Industrie, Gewerbe
-und Handel und der dazugehörigen Verordnungen, beschliesst:
+Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel
 
-i. vollzugsbehörden
-Zuständigkeit
-§ 1.3) Zuständig für den Vollzug des Bundesgesetzes über die Arbeit
-in Industrie, Gewerbe und Handel (Arbeitsgesetz) ist das Wirtschaftsund Sozialdepartement.
-2
-Die Durchführung im einzelnen, insbesondere die Kontrolle über die
-Einhaltung von Gesetz und Verordnungen sowie die Erteilung der in
-die Zuständigkeit des Kantons fallenden Bewilligungen, obliegt dem
-Amt für Wirtschaft und Arbeit (AWA).
-3
-Das Wirtschafts- und Sozialdepartement und das Amt für Wirtschaft
-und Arbeit (AWA) sind befugt, andere staatliche Organe zur Mitwirkung beim Vollzug heranzuziehen.
+(Arbeitsgesetz)
 
-ii. geltungsbereich
-Betriebsverzeichnisse
-§ 2. Das Amt für Wirtschaft und Arbeit (AWA) führt Verzeichnisse
-über die dem Arbeitsgesetz unterstellten Betriebe.
+Vom 29. Juni 1967 (Stand 1. Januar 2009)
 
-1)
+Der Grosse Rat des Kantons Basel-Stadt,
 
-Gemäss V vom 16. 1. 1979 (Anpassung an das Organisationsgesetz) wurde der
-Ausdruck «Departement des Innern» in den §§ 13 und 15 durch «Departement» ersetzt. Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)»
-eingefügt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche
-Bezeichnung: «Amt für Gewerbe, Industrie und Berufsbildung» gemäss § 7
-Ziff. 5 des G betr. die Baurekurskommission vom 7. 6. 2000 in den §§ 1 Abs. 2
-und 3, 2, 3 Abs. 1, 4, 5 Abs. 1 und 4, 6 Abs. 1, 8, 10 Abs. 1 und 3, 12, 13, 14, 15
-Abs. 1 sowie 17 Abs. 1 durch «Kantonales Amt für Industrie, Gewerbe und Arbeit» ersetzt.
-2)
-SR 822.11.
-3)
-§ 1: Abs. 1 und 3 in der Fassung des RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29
-und 56 des Organisationsgesetzes, wirksam seit 9. 4. 1995); letzter Satz von
-Abs. 2 und ganzer Abs. 4 gestrichen durch denselben RRB.
+in Ausführung des Bundesgesetzes vom 13. März 1964[^1] über die Arbeit in Industrie, Gewerbe und Handel und der dazugehörigen Verordnungen,
 
-1
-1. 1. 2006 72
+beschliesst:
 
-812.100
+# I. Vollzugsbehörden
 
-Arbeitnehmerschutz
+###### § 1 Zuständigkeit
 
-Industrielle Betriebe
-§ 3. Das Amt für Wirtschaft und Arbeit (AWA) ist zuständig, dem
-Bundesamt für Industrie, Gewerbe und Arbeit4) die Unterstellung
-unter die besonderen Vorschriften des Arbeitsgesetzes für industrielle
-Betriebe sowie die Änderung oder Aufhebung der Unterstellung zu beantragen.
-Zweifelsfälle
-2
+<sup>1</sup> Der Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) obliegt dem zuständigen Departement. \*
+
+<sup>2</sup> Die Durchführung im Einzelnen, insbesondere die Kontrolle über die Einhaltung von Gesetz und Verordnungen sowie die Erteilung der in die Zuständigkeit des Kantons fallenden Bewilligungen, obliegt dem Amt für Wirtschaft und Arbeit (AWA)[^2]. \*
+
+<sup>3</sup> Das Departement und das zuständige Amt sind befugt, andere staatliche Organe zur Mitwirkung beim Vollzug heranzuziehen. \*
+
+<sup>4</sup> … \*
+
+# II. Geltungsbereich
+
+###### § 2 \* Betriebsverzeichnisse
+
+<sup>1</sup> Das Amt führt Verzeichnisse über die dem Arbeitsgesetz unterstellten Betriebe.
+
+###### § 3 \* Industrielle Betriebe
+
+<sup>1</sup> Das Amt ist zuständig, dem Bundesamt für Industrie, Gewerbe und Arbeit die Unterstellung unter die besonderen Vorschriften des Arbeitsgesetzes für industrielle Betriebe sowie die Änderung oder Aufhebung der Unterstellung zu beantragen.
+
+<sup>2</sup> *Zweifelsfälle*
+
 Im Rahmen der Zuständigkeit des Kantons entscheidet das Departement in Zweifelsfällen über die Anwendbarkeit des Gesetzes.
 
-iii.5) gesundheitsvorsorge
-Allgemeines
-§ 4.6) Das Amt für Wirtschaft und Arbeit (AWA) befasst sich mit der
-allgemeinen Gesundheitsvorsorge, soweit dies Sache des Kantons ist.
-Planbegutachtung, Plangenehmigung und Betriebsbewilligung7)
-§ 5.7) Sämtliche Gesuche um Erteilung einer Bewilligung zur Errichtung oder Umgestaltung eines Betriebes sind dem Bauinspektorat einzureichen. Das Bauinspektorat leitet diese Gesuche an das Amt für
-Wirtschaft und Arbeit (AWA) weiter. Dieses überprüft die Pläne im
-Hinblick auf die Einhaltung der Arbeitnehmerschutzbestimmungen.
-2
-Bei Gesuchen, welche nichtindustrielle Betriebe betreffen, nimmt
-das Amt für Wirtschaft und Arbeit (AWA) eine Planbegutachtung vor.
-Diese Planbegutachtung wird als integrierter Bestandteil in den Bauentscheid aufgenommen.
-3
-Gesuche, welche industrielle Betriebe im Sinne von Art. 5 des Arbeitsgesetzes betreffen, unterliegen dem Plangenehmigungsverfahren
-gemäss Art. 7 Abs. 1 und 2 des Arbeitsgesetzes. Das Amt für Wirtschaft
-und Arbeit (AWA) führt das Plangenehmigungsverfahren durch. Die
-Stellungnahme des Amtes für Wirtschaft und Arbeit (AWA) wird als
-integrierter Bestandteil in den Bauentscheid aufgenommen.
+# III. Gesundheitsvorsorge \*
 
-4)
+###### § 4 \* Allgemeines
 
-§ 3: Jetzt Staatssekretariat für Wirtschaft.
-Teil des Abschnittitels III. gestrichen durch RRB vom 28. 3. 1995 (gestützt auf
-§§ 26, 29 und 56 des Organisationsgesetzes, wirksam seit 9. 4. 1995).
-6)
-§§ 4 und 5, Titel sowie Abs. 1 und 4 in der Fassung des RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29 und 56 des Organisationsgesetzes, wirksam seit 9. 4. 1995).
-7)
-§ 5: Titel sowie Abs. 1 und 4: Siehe Fussnote 6. Abs. 2 und 3 in der Fassung von
-§ 7 Ziff. 5 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit
-1. 7. 2001, SG 790.100).
-5)
+<sup>1</sup> Das Amt befasst sich mit der allgemeinen Gesundheitsvorsorge, soweit dies Sache des Kantons ist.
 
-2
+###### § 5 \* Planbegutachtung, Plangenehmigung und Betriebsbewilligung \*
 
-Einführungsgesetz zum eidg. Arbeitsgesetz
+<sup>1</sup> Sämtliche Gesuche um Erteilung einer Bewilligung zur Errichtung oder Umgestaltung eines Betriebes sind dem Bauinspektorat[^3] einzureichen. Das Bauinspektorat[^4] leitet diese Gesuche an das Amt weiter. Dieses überprüft die Pläne im Hinblick auf die Einhaltung der Arbeitnehmerschutzbestimmungen.
 
-812.100
+<sup>2</sup> Bei Gesuchen, welche nichtindustrielle Betriebe betreffen, nimmt das Amt eine Planbegutachtung vor. Diese Planbegutachtung wird als integrierter Bestandteil in den Bauentscheid aufgenommen.
 
-4
+<sup>3</sup> Gesuche, welche industrielle Betriebe im Sinne von Art. 5 des Arbeitsgesetzes betreffen, unterliegen dem Plangenehmigungsverfahren gemäss Art. 7 Abs. 1 und 2 des Arbeitsgesetzes. Das Amt führt das Plangenehmigungsverfahren durch. Die Stellungnahme des Amtes wird als integrierter Bestandteil in den Bauentscheid aufgenommen.
 
-Vor Aufnahme der betrieblichen Tätigkeit in einem dem Plangenehmigungsverfahren unterstehenden Betrieb ist beim Amt für Wirtschaft
-und Arbeit (AWA) um die Betriebsbewilligung gemäss Art. 7 Abs. 3
-des Arbeitsgesetzes nachzusuchen. Die Betriebsbewilligungen werden
-vom Amt für Wirtschaft und Arbeit (AWA) erteilt. Dieses ist ermächtigt, bei Vorliegen technischer oder wirtschaftlicher Gründe provisorische Betriebsbewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile auszustellen.
-Beseitigung nachträglich erkannter Übelstände
-§ 6.8) Das Amt für Wirtschaft und Arbeit (AWA) trifft die erforderlichen Anordnungen zur Beseitigung von Übelständen im Sinne von
-Art. 52 des Arbeitsgesetzes.
-2
-Die Befugnis zur Einstellung eines Betriebes und zur Stillstellung
-einzelner Betriebsteile steht dem Regierungsrat zu.
+<sup>4</sup> Vor Aufnahme der betrieblichen Tätigkeit in einem dem Plangenehmigungsverfahren unterstehenden Betrieb ist beim Amt um die Betriebsbewilligung gemäss Art. 7 Abs. 3 des Arbeitsgesetzes nachzusuchen. Die Betriebsbewilligungen werden vom Amt erteilt. Dieses ist ermächtigt, bei Vorliegen technischer oder wirtschaftlicher Gründe provisorische Betriebsbewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile auszustellen.
 
-iv. arbeits- und ruhezeit
-Stundenpläne
-§ 7.9)
-Arbeitszeitbewilligungen
-§ 8. Das Amt für Wirtschaft und Arbeit (AWA) erteilt die Arbeitszeitbewilligungen, für die gemäss Arbeitsgesetz die kantonale Behörde
-zuständig ist.
-Feiertage
-§ 9.10) Gemäss § 3 Abs. 2 des Gesetzes betreffend die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen
-(Ruhetags- und Ladenschlussgesetz) vom 13. Oktober 1993 gelten
-Neujahr, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag,
-Weihnachtstag und Stephanstag als Feiertage im Sinne von Art. 18
-Abs. 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel vom 13. März 1964.
+###### § 6 Beseitigung nachträglich erkannter Übelstände
 
-8)
+<sup>1</sup> Das Amt trifft die erforderlichen Anordnungen zur Beseitigung von Übelständen im Sinne von Art. 52 des Arbeitsgesetzes. \*
 
-§ 6: Abs. 2 aufgehoben durch RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29 und
-56 des Organisationsgesetzes, wirksam seit 9. 4. 1995); dadurch wurde der bisherige Abs. 3 zu Abs. 2.
-9)
-§ 7 aufgehoben durch RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29 und 56 des
-Organisationsgesetzes, wirksam seit 9. 4. 1995).
-10)
-§ 9 in der Fassung von § 12 des Ruhetags- und Ladenschlussgesetzes vom
-13. 10. 1993 (wirksam seit 1. 1. 1994).
+<sup>2</sup> Die Befugnis zur Einstellung eines Betriebes und zur Stillstellung einzelner Betriebsteile steht dem Regierungsrat zu. \*
 
-3
-1. 1. 2006 72
+# IV. Arbeits- und Ruhezeit
 
-812.100
+###### § 7 \* …
 
-Arbeitnehmerschutz
+###### § 8 \* Arbeitszeitbewilligungen
 
-v. sonderschutz der jugendlichen arbeitnehmer
-Jugendliche unter 15 Jahren
-§ 10.
-a) Bewilligungspflicht
-Die Beschäftigung von schulpflichtigen oder schulentlassenen Kindern unter 15 Jahren bedarf einer Bewilligung des Amtes für Wirtschaft
-und Arbeit (AWA).
-2
-Gesuche um Bewilligung sind vom Arbeitgeber schriftlich einzureichen.
-b) Ärztliche Untersuchung
-Das Amt für Wirtschaft und Arbeit (AWA) hat vor der Bewilligungserteilung Jugendliche unter 15 Jahren dem Schularzt zuzuweisen, der
-sich darüber auszusprechen hat, ob der vorgesehenen Beschäftigung
-des Jugendlichen nicht eine Krankheit, ein Gebrechen oder eine
-Entwicklungsstörung entgegenstehen. Im weiteren ist abzuklären, ob
-der vorgesehene Arbeitsplatz für die Beschäftigung eines Kindes unter
-15 Jahren geeignet ist.
-3
+<sup>1</sup> Das Amt erteilt die Arbeitszeitbewilligungen, für die gemäss Arbeitsgesetz die kantonale Behörde zuständig ist.
 
-c)11)
-Vorbehalt weiterer Vorschriften
-§ 11.12) Der Regierungsrat kann im Rahmen der Vorschriften des Arbeitsgesetzes Bestimmungen über die ärztliche Untersuchung von
-15 bis 19 Jahre alten Jugendlichen erlassen.
+###### § 9 \* Feiertage
 
-vi. betriebsordnung
-Kontrolle der Betriebsordnung13)
-§ 12.13) Das Amt für Wirtschaft und Arbeit (AWA) kontrolliert die
-Betriebsordnungen und deren Änderungen.
+<sup>1</sup> Gemäss § 3 Abs. 2 des Gesetzes betreffend die öffentlichen Ruhetage sowie die Ladenschlusszeiten der Verkaufslokale an Werktagen (Ruhetags- und Ladenschlussgesetz) vom 13. Oktober 1993 gelten Neujahr, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Weihnachtstag und Stephanstag als Feiertage im Sinne von Art. 18 Abs. 2 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964.
 
-11)
+# V. Sonderschutz der jugendlichen Arbeitnehmer
 
-§ 10 lit. c aufgehoben durch RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29 und 56
-des Organisationsgesetzes, wirksam seit 9. 4. 1995).
-§§ 11 und 12 samt Titel in der Fassung des RRB vom 28. 3. 1995 (gestützt auf
-§§ 26, 29 und 56 des Organisationsgesetzes, wirksam seit 9. 4. 1995).
-13)
-§ 12 samt Titel: Siehe Fussnote 12.
-12)
+###### § 10 Jugendliche unter 15 Jahren
 
-4
+<sup>1</sup> a) Bewilligungspflicht
 
-Einführungsgesetz zum eidg. Arbeitsgesetz
+Die Beschäftigung von schulpflichtigen oder schulentlassenen Kindern unter 15 Jahren bedarf einer Bewilligung des Amtes. \*
 
-812.100
+<sup>2</sup> Gesuche um Bewilligung sind vom Arbeitgeber schriftlich einzureichen.
 
-vii. verfahren und rechtsmittel
-Verfügungen
-§ 13. Verfügungen im Sinne von Art. 51 Abs. 2 und 52 des Arbeitsgesetzes erlässt, soweit hiervor nicht ausdrücklich das Amt für Wirtschaft
-und Arbeit (AWA) als zuständig erklärt wird, das Departement.
-Anzeigen
-§ 14. Anzeigen wegen Nichtbefolgung des Arbeitsgesetzes, einer
-Verordnung oder einer Verfügung sind an das Amt für Wirtschaft und
-Arbeit (AWA) zu richten.
-Beschwerden
-§ 15.14) Gegen Verfügungen des Amtes für Wirtschaft und Arbeit
-(AWA) kann innert 30 Tagen, vom Datum der Zustellung an gerechnet,
-beim Departement Beschwerde erhoben werden.
-2
-Verfügungen des Departements können innert 30 Tagen, vom Datum
-der Zustellung an gerechnet, an den Regierungsrat weitergezogen werden.
+<sup>3</sup> b) Ärztliche Untersuchung
 
-viii. gebühren
-§ 16. Für Bewilligungen gemäss dem Arbeitsgesetz und diesem Einführungsgesetz sind Gebühren im Rahmen einer vom Regierungsrat zu
-erlassenden Verordnung zu erheben.
+Das Amt hat vor der Bewilligungserteilung Jugendliche unter 15 Jahren dem Schularzt zuzuweisen, der sich darüber auszusprechen hat, ob der vorgesehenen Beschäftigung des Jugendlichen nicht eine Krankheit, ein Gebrechen oder eine Entwicklungsstörung entgegenstehen. Im Weiteren ist abzuklären, ob der vorgesehene Arbeitsplatz für die Beschäftigung eines Kindes unter 15 Jahren geeignet ist. \*
 
-ix. verzeigungen
-§ 17. Verzeigungen wegen Zuwiderhandlungen gegen das Arbeitsgesetz und dieses Einführungsgesetz erfolgen durch das Amt für Wirtschaft und Arbeit (AWA).
-2
-Das Strafverfahren richtet sich nach den Art. 59ff. des Arbeitsgesetzes, den Vorschriften des Polizeistrafgesetzes vom 23. September
-187215) sowie der Strafprozessordnung vom 15. Oktober 1931.16)
+<sup>4</sup> c) ... \*
 
-14)
+###### § 11 \* Vorbehalt weiterer Vorschriften
 
-§ 15: Abs. 3 aufgehoben durch RRB vom 28. 3. 1995 (gestützt auf §§ 26, 29 und
-56 des Organisationsgesetzes, wirksam seit 9. 4. 1995); Abs. 4 aufgehoben
-durch § 53 Ziff. 46 des Organisationsgesetzes vom 22. 4. 1976.
-15)
-Jetzt: Kantonales Übertretungsstrafgesetz vom 15. 6. 1978.
-16)
-Diese Strafprozessordnung ist aufgehoben und ersetzt worden durch die Strafprozessordnung vom 8. 1. 1997 (wirksam seit 1. 1. 1998, SG 257.100).
+<sup>1</sup> Der Regierungsrat kann im Rahmen der Vorschriften des Arbeitsgesetzes Bestimmungen über die ärztliche Untersuchung von 15 bis 19 Jahre alten Jugendlichen erlassen.
 
-5
-1. 1. 2006 72
+# VI. Betriebsordnung
 
-812.100
+###### § 12 \* Kontrolle der Betriebsordnung \*
 
-Arbeitnehmerschutz
+<sup>1</sup> Das Amt kontrolliert die Betriebsordnungen und deren Änderungen.
 
-x. schlussbestimmungen
-Aufhebung kantonaler Vorschriften
-§ 18. Mit Inkrafttreten dieses Gesetzes werden gemäss Art. 73 des
-Arbeitsgesetzes folgende kantonale Vorschriften, die von diesem Bundesgesetz geregelte Sachgebiete betreffen, aufgehoben:17)
-1. das Arbeitsgesetz vom 18. Juni 1959/21. März 1963.
-3. das Gesetz betreffend den Schutz der Arbeiterinnen vom 27. April
-1905.
-Abänderung kantonaler Vorschriften
-§ 19.18)
-Inkrafttreten
-§ 20. Dieses Gesetz tritt sofort in Wirksamkeit. Es ist zu publizieren
-und unterliegt dem Referendum. Die Genehmigung der §§ 18 und 19
-durch den Schweizerischen Bundesrat bleibt vorbehalten.19)
+# VII. Verfahren und Rechtsmittel
 
-17)
+###### § 13 \* Verfügungen
 
-§ 18: Ziff. 2, 4, 5, 6 und 7 (Aufhebung einzelner Vorschriften anderer Erlasse)
-werden hier nicht abgedruckt.
-18)
-§ 19 wird nicht abgedruckt.
-19)
-Genehmigt am 28. 8. 1967.
+<sup>1</sup> Verfügungen im Sinne von Art. 51 Abs. 2 und 52 des Arbeitsgesetzes erlässt, soweit hiervor nicht ausdrücklich das Amt als zuständig erklärt wird, das Departement.
 
-6
+###### § 14 \* Anzeigen
+
+<sup>1</sup> Anzeigen wegen Nichtbefolgung des Arbeitsgesetzes, einer Verordnung oder einer Verfügung sind an das Amt zu richten.
+
+###### § 15 Beschwerden
+
+<sup>1</sup> Gegen Verfügungen des Amtes kann innert 30 Tagen, vom Datum der Zustellung an gerechnet, beim Departement Beschwerde erhoben werden. \*
+
+<sup>2</sup> Verfügungen des Departements können innert 30 Tagen, vom Datum der Zustellung an gerechnet, an den Regierungsrat weitergezogen werden. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+# VIII. Gebühren
+
+###### § 16
+
+<sup>1</sup> Für Bewilligungen gemäss dem Arbeitsgesetz und diesem Einführungsgesetz sind Gebühren im Rahmen einer vom Regierungsrat zu erlassenden Verordnung zu erheben.
+
+# IX. Verzeigungen
+
+###### § 17
+
+<sup>1</sup> Verzeigungen wegen Zuwiderhandlungen gegen das Arbeitsgesetz und dieses Einführungsgesetz erfolgen durch das Amt. \*
+
+<sup>2</sup> Das Strafverfahren richtet sich nach den Art. 59ff. des Arbeitsgesetzes, den Vorschriften des Polizeistrafgesetzes vom 23. September 1872[^5] sowie der Strafprozessordnung vom 15. Oktober 1931[^6].
+
+# X. Schlussbestimmungen
+
+###### § 18 Aufhebung kantonaler Vorschriften
+
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden gemäss Art. 73 des Arbeitsgesetzes folgende kantonale Vorschriften, die von diesem Bundesgesetz geregelte Sachgebiete betreffen, aufgehoben:[^7]
+
+- 1. das Arbeitsgesetz vom 18. Juni 1959/21. März 1963.
+- 2. das Gesetz betreffend den Schutz der Arbeiterinnen vom 27. April 1905.
+
+###### § 19 Abänderung kantonaler Vorschriften
+
+###### § 20 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt sofort in Wirksamkeit. Es ist zu publizieren und unterliegt dem Referendum. Die Genehmigung der §§ 18 und 19 durch den Schweizerischen Bundesrat bleibt vorbehalten.[^8]
+
+KB 01.07.1967
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.06.1967 | 29.06.1967 | Erlass | Erstfassung | KB 01.07.1967 |
+| 22.04.1976 | *keine Angabe* | § 15 Abs. 4 | aufgehoben | - |
+| 16.01.1979 | *keine Angabe* | § 15 Abs. 2 | geändert | - |
+| 13.10.1993 | 01.01.1994 | § 9 | totalrevidiert | - |
+| 28.03.1995 | 09.04.1995 | § 1 Abs. 4 | aufgehoben | - |
+| 28.03.1995 | 09.04.1995 | Titel III. | geändert | - |
+| 28.03.1995 | 09.04.1995 | § 5 | Titel geändert | - |
+| 28.03.1995 | 09.04.1995 | § 6 Abs. 2 | geändert | - |
+| 28.03.1995 | 09.04.1995 | § 7 | aufgehoben | - |
+| 28.03.1995 | 09.04.1995 | § 10 Abs. 4 | aufgehoben | - |
+| 28.03.1995 | 09.04.1995 | § 11 | totalrevidiert | - |
+| 28.03.1995 | 09.04.1995 | § 12 | Titel geändert | - |
+| 28.03.1995 | 09.04.1995 | § 15 Abs. 3 | aufgehoben | - |
+| 10.12.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 1 Abs. 3 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 2 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 3 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 4 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 5 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 6 Abs. 1 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 8 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 10 Abs. 1 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 10 Abs. 3 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 12 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 13 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 14 | totalrevidiert | - |
+| 10.12.2008 | 01.01.2009 | § 15 Abs. 1 | geändert | - |
+| 10.12.2008 | 01.01.2009 | § 17 Abs. 1 | geändert | - |
+| 16.04.2013 | 09.04.1995 | § 1 Abs. 2 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.06.1967 | 29.06.1967 | Erstfassung | KB 01.07.1967 |
+| § 1 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 1 Abs. 2 | 16.04.2013 | 09.04.1995 | geändert | - |
+| § 1 Abs. 3 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 1 Abs. 4 | 28.03.1995 | 09.04.1995 | aufgehoben | - |
+| § 2 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 3 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| Titel III. | 28.03.1995 | 09.04.1995 | geändert | - |
+| § 4 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 5 | 28.03.1995 | 09.04.1995 | Titel geändert | - |
+| § 5 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 6 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 6 Abs. 2 | 28.03.1995 | 09.04.1995 | geändert | - |
+| § 7 | 28.03.1995 | 09.04.1995 | aufgehoben | - |
+| § 8 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 9 | 13.10.1993 | 01.01.1994 | totalrevidiert | - |
+| § 10 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 10 Abs. 3 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 10 Abs. 4 | 28.03.1995 | 09.04.1995 | aufgehoben | - |
+| § 11 | 28.03.1995 | 09.04.1995 | totalrevidiert | - |
+| § 12 | 28.03.1995 | 09.04.1995 | Titel geändert | - |
+| § 12 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 13 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 14 | 10.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 15 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+| § 15 Abs. 2 | 16.01.1979 | *keine Angabe* | geändert | - |
+| § 15 Abs. 3 | 28.03.1995 | 09.04.1995 | aufgehoben | - |
+| § 15 Abs. 4 | 22.04.1976 | *keine Angabe* | aufgehoben | - |
+| § 17 Abs. 1 | 10.12.2008 | 01.01.2009 | geändert | - |
+
+[^1]: SR 822.11.
+[^2]: § 1 Abs. 2: Heutige Bezeichnung «Amt für Wirtschaft und Arbeit (AWA)» eingefügt durch RRB vom 4. 11. 2003 (wirksam seit 1. 1. 2004). Ursprüngliche Bezeichnung: «Amt für Gewerbe, Industrie und Berufsbildung» gemäss § 7 Ziff. 5 des G betr. die Baurekurskommission vom 7. 6. 2000, in § 1 Abs. 2 durch «Kantonales Amt für Industrie, Gewerbe und Arbeit» ersetzt.
+[^3]: § 5 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+[^4]: § 5 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+[^5]: Jetzt: Kantonales Übertretungsstrafgesetz vom 15. 6. 1978.
+[^6]: Diese Strafprozessordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+[^7]: § 18: Ziff. 2, 4, 5, 6 und 7 (Aufhebung einzelner Vorschriften anderer Erlasse) werden hier nicht abgedruckt.
+[^8]: Genehmigt am 28. 8. 1967.
