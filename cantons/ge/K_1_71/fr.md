@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/172312/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/172314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -33,31 +33,31 @@ Art. 2 Autorité
 sites pollués, de la présente loi et de son règlement d'application.
 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
 Art. 3 Définitions
-1 On entend par sites pollués les emplacements d'une étendue limitée pollués par des déchets. Ces sites comprennent :
+1 On entend par sites pollués les emplacements d’une étendue limitée pollués par des déchets. Ces sites comprennent :
 a) les sites de stockage définitifs: décharges désaffectées ou encore exploitées et tout autre lieu de stockage définitif de déchets; sont exclus les sites dans lesquels sont déposés
-exclusivement des matériaux d'excavation et des déblais non pollués;
-b) les aires d'exploitation: sites pollués par des installations ou des exploitations désaffectées ou encore exploitées dans lesquelles ont été utilisées des substances dangereuses
-pour l'environnement;
-c) les lieux d'accident: sites pollués à la suite d'événements extraordinaires; pannes d'exploitation y comprises.
-2 Les sites pollués nécessitent un assainissement s'ils engendrent des atteintes nuisibles ou incommodantes ou s'il existe un danger concret que de telles atteintes apparaissent.
+exclusivement des matériaux d’excavation et des déblais non pollués;
+b) les aires d’exploitation: sites pollués par des installations ou des exploitations désaffectées ou encore exploitées dans lesquelles ont été utilisées des substances dangereuses
+pour l’environnement;
+c) les lieux d’accident: sites pollués à la suite d’événements extraordinaires; pannes d’exploitation y comprises.
+2 Les sites pollués nécessitent un assainissement s’ils engendrent des atteintes nuisibles ou incommodantes ou s’il existe un danger concret que de telles atteintes apparaissent.
 3 Les sites contaminés sont des sites pollués qui nécessitent un assainissement.
 
 Chapitre II Cadastre des sites pollués
 Art. 4 Elaboration du cadastre
 1 Le département recense les sites pollués en vue d'établir un cadastre en dépouillant les données disponibles telles que cartes, inventaires et informations. Il peut demander des
 renseignements aux détenteurs des sites ou à des tiers.
-2 Il communique au détenteur les données qu'il prévoit d'inscrire au cadastre et lui donne la possibilité de se prononcer et de fournir des éclaircissements. A la demande de celui-ci, il
+2 Il communique au détenteur les données qu’il prévoit d’inscrire au cadastre et lui donne la possibilité de se prononcer et de fournir des éclaircissements. A la demande de celui-ci, il
 rend une décision constatant la pollution établie ou très probable du site.
 Art. 5 Gestion du cadastre
 1 Sur la base des investigations demandées par le département au détenteur, le département complète le cadastre par des indications sur :
-a) la nécessité d'assainir ou de surveiller le site;
-b) les buts et l'urgence de l'assainissement;
-c) les mesures qu'il a prises ou prescrites en vue de protéger l'environnement.
+a) la nécessité d’assainir ou de surveiller le site;
+b) les buts et l’urgence de l’assainissement;
+c) les mesures qu’il a prises ou prescrites en vue de protéger l’environnement.
 2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site.
-3 Il supprime l'inscription d'un site pollué au cadastre :
-si les investigations démontrent qu'il n'est pas pollué par des substances dangereuses pour l'environnement; ousi les substances dangereuses pour l'environnement ont été
-éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l'Etat si celles-ci démontrent que le site n'est pas pollué par des substances
-dangereuses pour l'environnement.
+3 Il supprime l’inscription d’un site pollué au cadastre :
+si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ousi les substances dangereuses pour l’environnement ont été
+éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances
+dangereuses pour l’environnement.
 Art. 6 Mention « site contaminé »
 1 La nécessité d'assainir un site, figurant sur le cadastre des sites pollués, fait l'objet d'une mention « site contaminé » inscrite au registre foncier.
 2 La réquisition émane du département une fois la décision constatant la nécessité d'assainir entrée en force. Elle est accompagnée des renseignements prescrits par l'ordonnance.
@@ -87,38 +87,38 @@ coordination avec les autres autorisations visées à l'alinéa 2 et prend en co
 Chapitre IV Mesures administratives
 Art. 9 Nature des mesures
 Le département peut ordonner les mesures suivantes :
-a) l'exécution d'investigations, de surveillance et de travaux d'assainissement;
-b) la suspension de travaux d'assainissement;
-c) la remise en état, la réparation et la modification d'une installation ou d'un bien naturel ou environnemental lésé;
-d) toutes mesures nécessaires à la réhabilitation d'un bien naturel ou environnemental lésé.
+a) l’exécution d'investigations, de surveillance et de travaux d'assainissement;
+b) la suspension de travaux d’assainissement;
+c) la remise en état, la réparation et la modification d’une installation ou d’un bien naturel ou environnemental lésé;
+d) toutes mesures nécessaires à la réhabilitation d’un bien naturel ou environnemental lésé.
 Art. 10 Procédure
-Le département notifie aux intéressés les mesures qu'il ordonne. Il fixe un délai pour leur exécution, à moins qu'il n'invoque le danger imminent.
+Le département notifie aux intéressés les mesures qu’il ordonne. Il fixe un délai pour leur exécution, à moins qu’il n’invoque le danger imminent.
 Art. 11 Travaux d'office
-1 En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d'office.
+1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d’office.
 
 2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
-3 Dans les autres cas, si le délai d'exécution est expiré sans résultat, il n'est procédé d'office aux mesures ordonnées qu'à l'échéance d'un nouveau délai de 5 jours au moins.
+3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins.
 Art. 12 Réfection des travaux
-Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l'art doivent être refaits sur demande du département et sont, au besoin, exécutés
-d'office.
+Les travaux qui ne sont pas exécutés conformément aux mesures prescrites et dans les règles de l’art doivent être refaits sur demande du département et sont, au besoin, exécutés
+d’office.
 Art. 13 Responsabilité civile et pénale
 L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de l'intéressé pour les dommages causés à des tiers avant, pendant ou après l'exécution des travaux, ni ne le
 libère des conséquences civiles, pénales et administratives des infractions commises.
 
 Chapitre V Sanctions
 Art. 14 Amendes
-1 Est passible d'une amende administrative de 100 à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 à 60 000 F tout contrevenant :
 a) à la présente loi;
 b) au règlement d'application édicté en vertu de la présente loi;
 c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
 2 L'action pénale se prescrit par 7 ans. (1)
 Art. 15 Procès-verbaux
-1 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi.
+1 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 2 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes, délits ou contraventions prévus par la loi fédérale sur la protection de
-l'environnement et de tous dommages-intérêts éventuels.
+l’environnement et de tous dommages-intérêts éventuels.
 
 Chapitre VI Financement
-Art. 16 Etude et assainissements de peu d'importance
+Art. 16 Etude et assainissements de peu d’importance
 1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au
 sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année. Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance.
 2 Il en informe régulièrement le Grand Conseil.
@@ -128,33 +128,32 @@ est impliqué en qualité de perturbateur ou pour lesquels il entend se substitu
 
 Chapitre VII Recouvrement des frais
 Art. 18 Emoluments
-1 Le département peut percevoir un émolument pour les demandes de renseignements et les autres prestations découlant de la présente loi et de ses dispositions d'exécution.
-2 Le Conseil d'Etat arrête le tarif des émoluments.
+1 Le département peut percevoir un émolument pour les demandes de renseignements et les autres prestations découlant de la présente loi et de ses dispositions d’exécution.
+2 Le Conseil d’Etat arrête le tarif des émoluments.
 Art. 19 Frais des travaux d'office
-1 Les frais résultant de l'exécution de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau par le département.
-2 Ce bordereau peut être frappé d'un recours, conformément aux dispositions de la présente loi.
-3 La créance du département est productive d'intérêts au taux de 5% l'an à partir de la notification du bordereau.
+1 Les frais résultant de l’exécution de travaux d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département.
+2 Ce bordereau peut être frappé d’un recours, conformément aux dispositions de la présente loi.
+3 La créance du département est productive d’intérêts au taux de 5% l’an à partir de la notification du bordereau.
 Art. 20 Poursuites
 1 Le recouvrement se fait conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985.
 2 Il est poursuivi à la requête du conseiller d'Etat chargé du département, représentant l'Etat de Genève, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes
 et la faillite, du 11 avril 1889.
 Art. 21 Hypothèque légale
-1 Le remboursement au département des frais entraînés par l'exécution de travaux d'office, imputable au propriétaire du fonds, ainsi que le paiement des émoluments administratifs
+1 Le remboursement au département des frais entraînés par l’exécution de travaux d’office, imputable au propriétaire du fonds, ainsi que le paiement des émoluments administratifs
 prévus par la présente loi, sont garantis par une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives.
-2 L'hypothèque prend naissance, sans inscription, en même temps que la créance qu'elle garantit. Elle est en premier rang en concours avec les autres hypothèques légales de droit
+2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang en concours avec les autres hypothèques légales de droit
 public et prime tout autre gage immobilier.
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
-4 Si les créances visées à l'alinéa 1 intéressent plusieurs immeubles, chacun d'eux n'est grevé par l'hypothèque que pour la part le concernant.
-5 L'hypothèque est inscrite au registre foncier, à titre déclaratif, sur la seule réquisition du département, accompagnée de la décision ou du bordereau définitif de l'autorité compétente,
+4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
+5 L’hypothèque est inscrite au registre foncier, à titre déclaratif, sur la seule réquisition du département, accompagnée de la décision ou du bordereau définitif de l’autorité compétente,
 dûment visé par le département.
 
 Chapitre VIII Voie de recours
-Art. 22 Recours à la commission cantonale en matière
-de constructions
-Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant la commission cantonale de recours en matière de constructions; les
-articles 145 et suivants de la loi sur les constructions et installations diverses, du 14 avril 1988, sont réservés.
+Art. 22(2) Recours à la commission cantonale de recours en matière administrative
+Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant la commission cantonale de recours en matière administrative dans sa
+composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988; les articles 145 et suivants de cette loi sont réservés.
 Art. 23 Recours au Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
+Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
 administrative, du 12 septembre 1985.
 
 Chapitre IX Dispositions finales et transitoires
@@ -163,9 +162,9 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 Art. 25 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 26 Dispositions transitoires
-Une année après l'entrée en vigueur de la présente loi, le Conseil d'Etat rédige un rapport relatif à son application.
-Ce rapport rend compte de l'avancement des travaux d'élaboration du cadastre, de l'évolution de la législation fédérale relative aux sites pollués et propose, le cas échéant, les
-modifications législatives cantonales qui en découlent, notamment en ce qui concerne la prise en charge des investigations mentionnées à l'article 5.
+Une année après l’entrée en vigueur de la présente loi, le Conseil d’Etat rédige un rapport relatif à son application.
+Ce rapport rend compte de l’avancement des travaux d’élaboration du cadastre, de l’évolution de la législation fédérale relative aux sites pollués et propose, le cas échéant, les
+modifications législatives cantonales qui en découlent, notamment en ce qui concerne la prise en charge des investigations mentionnées à l’article 5.
 
 RSG
 
@@ -184,9 +183,11 @@ Entrée en vigueur
 27.03.2003
 
 17.11.2006
+18.09.2008
 
 27.01.2007
+01.01.2009
 
 Modifications :
-
-1. n.t. : 14/2; a. : 14/3-4
+1. n.t. : 14/2; a. : 14/3, 14/4
+2. n.t. : 22
