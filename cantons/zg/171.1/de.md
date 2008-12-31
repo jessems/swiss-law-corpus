@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/113722/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 22, 95. Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 BGS 111.1
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 §3
@@ -126,7 +126,7 @@ BGS 111.1
 BGS 131.1
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 3. Abschnitt: Grundsätze der Geschäftsführung
@@ -209,7 +209,7 @@ Gegenwart der bisherigen Amtsinhaber von einem Beauftragten des Gemeinderates in
 2
 Über die Amtsübergabe ist ein Protokoll zu erstellen.
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 16
@@ -293,7 +293,7 @@ Genehmigung.
 Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 231)
@@ -372,7 +372,7 @@ Untersuchung zu äussern.
 Fassung gemäss § 3 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 39
@@ -450,7 +450,7 @@ Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung
 des Regierungsrates.
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 46
@@ -535,7 +535,7 @@ Die Liquidation obliegt den Verbandsorganen.
 BGS 162.1
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 4. 2009 – 7
 
 171.1
 C. Übrige Formen der Zusammenarbeit
@@ -560,7 +560,7 @@ Bei der Benützung von Einrichtungen und der Beanspruchung von Personal einer an
 2. TITEL
 Die Einwohnergemeinden
 1. Abschnitt: Allgemeine Bestimmungen
-A. Bestand
+A. Bestand sowie Aufenthalt und Niederlassung von Schweizern
 § 55
 Gliederung
 Der Kanton Zug ist in folgende Einwohnergemeinden gegliedert:
@@ -581,20 +581,76 @@ Die Gemeinden können ihre Grenzen durch Vereinbarung ändern.
 14
 
 171.1
-§ 57
+§ 571)
 Einwohner
+Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung)2).
+§ 57a1)
+Meldepflicht
 1
-Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen (§ 70 Kantonsverfassung1)).
+Wer sich in einer Einwohnergemeinde niederlassen oder sich, bei auswärtigem Wohnsitz, länger als drei Monate aufhalten will, hat sich innert
+14 Tagen nach Ankunft bei der Einwohnerkontrolle anzumelden. Der Umzug
+innerhalb der Gemeinde oder des Gebäudes ist ebenfalls innert 14 Tagen zu
+melden.
 2
-Wer sich in einer Gemeinde niederlassen oder sich, bei auswärtigem
-Wohnsitz, länger als drei Monate aufhalten will, hat sich innert 10 Tagen nach
-Ankunft anzumelden. Die Anmeldepflicht besteht in allen Fällen nach dreimonatigem Aufenthalt im Kanton.
+Angemeldete Personen haben sich innert 14 Tagen nach Beendigung der
+Niederlassung oder des Aufenthalts abzumelden.
 3
-Vorbehalten bleiben die besonderen Vorschriften für die Ausländer.
-§ 57a2)
+Wer sich niederlässt, muss einen Heimatschein, wer Aufenthalt nimmt,
+einen Heimatausweis hinterlegen. Verheiratete Personen oder Personen in
+eingetragener Partnerschaft erbringen den Nachweis über die Familienverhältnisse. Zudem ist eine Kopie der Versicherungspolice über die obligatorische Krankenversicherung beizubringen.
+4
+Vorbehalten bleiben die besonderen Vorschriften für die Ausländerinnen
+und Ausländer.
+§ 57b1)
+Meldepflichten von Kollektivhaushalten
+1
+Die verantwortlichen Leiterinnen und Leiter von Kollektivhaushalten
+melden der Einwohnerkontrolle für die Führung der Einwohner- und Stimmregister alle Bewohnerinnen und Bewohner, die sich seit mindestens drei Monaten in ihrem Kollektivhaushalt aufhalten. Stichtage für die Datenlieferungen
+sind der 31. März, der 30. Juni, der 30. September und der 31. Dezember. Die
+Meldung muss spätestens am 15. des dem Stichtag folgenden Monats schriftlich bei der Amtsstelle eintreffen.
+2
+Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+§ 57c1)
+Auskunftspflicht
+1
+Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz3) über die
+meldepflichtigen Personen:
+Fassung gemäss § 13 EG RHG vom 30. Okt. 2008 (GS 30, 31); in Kraft am 1. Jan. 2009.
+BGS 111.1
+3)
+SR 431.02
+1)
+2)
+
+15
+2. A. – 1. 4. 2009 – 7
+
+171.1
+a) Arbeitgeberinnen und Arbeitgeber über die bei ihnen beschäftigten
+Personen;
+b) Vermieterinnen und Vermieter und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
+c) Logisgebende über die in ihrem Haushalt wohnhaften Personen;
+d) Verwaltung der Stockwerkeigentümerinnen und Stockwerkeigentümer.
+2
+Die Auskunftspflicht umfasst die gemäss dem Registerharmonisierungsgesetz zu erfassenden Daten.
+§ 57d1)
+Strafbestimmung
+Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss § 8 des Polizeistrafgesetzes2) mit Busse bestraft.
+§ 57e1)
+Einwohnerkontrolle
+1
+Die Einwohnerkontrolle nimmt die An- und Abmeldungen entgegen,
+bewahrt die Schriften auf und führt die Register.
+2
+Sie kann Personen zu Bereichen befragen, die bei der Anmeldung bzw.
+Abmeldung bekannt zu geben sind. Insbesondere haben die Meldepflichtigen
+Art. 11 Bst. b des Registerharmonisierungsgesetzes zu beachten.
+3
+Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+§ 57f1)
 Auskünfte und Ausweise über Einwohner
 1
-Auskünfte über Einwohner werden gemäss den Bestimmungen des Datenschutzgesetzes erteilt.
+Auskünfte über Einwohner werden gemäss den Bestimmungen des Datenschutzgesetzes3) erteilt.
 2
 Die Einwohnerkontrollen stellen Schriftenempfangsscheine aus und bestätigen auf Gesuch hin die Handlungsfähigkeit sowie die Niederlassung oder
 den Aufenthalt.
@@ -604,6 +660,16 @@ Einwohnerkontrolle lediglich die Niederlassung. Angaben über ihren Ruf hat
 die interessierte Person selber beizubringen.
 4
 Vorbehalten bleiben die Bestimmungen über den Pass und die Identitätskarte.
+Fassung gemäss § 13 EG RHG vom 30. Okt. 2008 (GS 30, 31); in Kraft am 1. Jan. 2009.
+BGS 311.1
+3)
+BGS 157.1
+1)
+2)
+
+16
+
+171.1
 B. Aufgaben
 § 58
 Grundsatz
@@ -615,16 +681,6 @@ Einzelne Aufgaben
 Der Einwohnergemeinde obliegt im Rahmen der Gesetze insbesondere:
 1. die Durchführung von Wahlen und Abstimmungen;
 2. die Sicherstellung der elementaren Lebensbedürfnisse;
-1)
-2)
-
-BGS 111.1
-Eingefügt durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
-
-15
-2. A. – 1. 1. 2008 – 3
-
-171.1
 3. die Aufrechterhaltung von Ruhe und Ordnung sowie die Gewährleistung
 der öffentlichen Sicherheit. Vorbehalten bleiben Regelungen in andern
 Erlassen, insbesondere im Polizeirecht;1)
@@ -653,6 +709,14 @@ Die Einwohnergemeinde kann die Erfüllung einzelner Aufgaben durch
 Vertrag einer gemischtwirtschaftlichen oder privaten Unternehmung oder Organisation übertragen.
 2
 Die Aufsicht über die übertragene Tätigkeit führt der Gemeinderat.
+1)
+
+Fassung gemäss § 28 Ziff. 7 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
+
+17
+2. A. – 1. 4. 2009 – 7
+
+171.1
 2. Abschnitt: Organisation
 A. Geltungsbereich
 § 62
@@ -662,13 +726,6 @@ Die Bestimmungen dieses Abschnittes gelten für alle Einwohnergemeinden, die nic
 2
 Für Einwohnergemeinden mit Grossem Gemeinderat gelten die Bestimmungen dieses Abschnittes unter dem Vorbehalt der Vorschriften des dritten
 Abschnittes.
-1)
-
-Fassung gemäss § 28 Ziff. 7 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
-
-16
-
-171.1
 § 63
 Stimmrecht
 Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung1) stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
@@ -688,7 +745,6 @@ Organe der Einwohnergemeinden sind:2)
 3
 Bei der Gemeindeorganisation mit Grossem Gemeinderat tritt der
 Grosse Gemeinderat an die Stelle der Gemeindeversammlung.
-
 B. Urnenabstimmung
 § 652)
 Wahlen
@@ -698,20 +754,19 @@ bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung).
 Sachabstimmungen
 1
 Der Gemeinderat kann einen Antrag direkt der Urnenabstimmung unterstellen.
-2
-Der Urnenabstimmung unterliegt unter Vorbehalt von Absatz 3 ein Geschäft der Gemeindeversammlung:
-1. wenn ein entsprechendes Begehren von einem Zwanzigstel der Stimmberechtigten spätestens 3 Tage vor der Gemeindeversammlung bis 18 Uhr
-der Gemeindekanzlei eingereicht wird;
 1)
 2)
 
 BGS 111.1
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
-17
-2. A. – 1. 1. 2008 – 3
+18
 
 171.1
+2
+Der Urnenabstimmung unterliegt unter Vorbehalt von Absatz 3 ein Geschäft der Gemeindeversammlung:
+1. wenn ein entsprechendes Begehren von einem Zwanzigstel der Stimmberechtigten spätestens 3 Tage vor der Gemeindeversammlung bis 18 Uhr
+der Gemeindekanzlei eingereicht wird;
 2. wenn in der Gemeindeversammlung spätestens unmittelbar nach der
 Schlussabstimmung ein Drittel der anwesenden Stimmberechtigten eine
 Urnenabstimmung verlangt.
@@ -735,7 +790,6 @@ werden. Es sind höchstens zwei Varianten zulässig.
 2
 Der Gemeinderat legt nach Massgabe von § 28 des Gesetzes über die
 Wahlen und Abstimmungen das Abstimmungsverfahren fest.
-
 § 68
 Konsultativabstimmungen
 1
@@ -750,7 +804,8 @@ An das Ergebnis sind weder die Stimmbürger noch die Behörden gebunden.
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 BGS 131.1
 
-18
+19
+2. A. – 1. 4. 2009 – 7
 
 171.1
 C. Gemeindeversammlung
@@ -803,8 +858,7 @@ Der Gemeinderat hat die Gemeindeversammlung innert drei Monaten durchzuführen.
 Vorlagen
 1
 Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor.
-Er erstattet zu jedem Geschäft einen Bericht und stellt einen Antrag. Der Be19
-2. A. – 1. 1. 2008 – 3
+Er erstattet zu jedem Geschäft einen Bericht und stellt einen Antrag. Der Be20
 
 171.1
 richt hat insbesondere über die finanziellen Auswirkungen des Antrages Aufschluss zu geben.
@@ -846,7 +900,8 @@ beschränken. Eine Beschränkung der Redezeit gilt nicht für die Berichterstatt
 Beratung verlangt hat oder noch verlangt, kann zur Sache noch sprechen.
 4
 Der Präsident kann einem Redner nach erfolgter Mahnung das Wort entziehen, wenn dieser offensichtlich nicht zur Sache oder ungebührlich spricht.
-20
+21
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 76
@@ -891,8 +946,7 @@ dazwischen eine Beratung durchgeführt wird.
 2
 Ergibt auch die Wiederholung Stimmengleichheit, ist der Beschluss
 nicht zustandegekommen.
-21
-2. A. – 1. 1. 2008 – 3
+22
 
 171.1
 § 80
@@ -933,7 +987,8 @@ Beantwortung frei.2)
 Eingefügt durch Änderung vom 27. April 1989 (GS 23, 309). Siehe dazu die Übergangsregelung in: GS 23, 309.
 Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
 
-22
+23
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 82
@@ -980,8 +1035,7 @@ Gemeindeversammlung. Diese erstreckt sich auch auf allfällige Rechtsmittel.
 
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
-23
-2. A. – 1. 1. 2008 – 3
+24
 
 171.1
 § 86
@@ -1019,7 +1073,8 @@ Reihenfolge.
 7. Bei Abstimmungen und Wahlen entscheidet unter Vorbehalt von Ziff. 4
 das einfache Mehr, bei Stimmengleichheit entscheidet die Stimme des
 Präsidenten.
-24
+25
+2. A. – 1. 4. 2009 – 7
 
 171.1
 8. Auf ein Geschäft, das dem Präsidenten und den Mitgliedern vor der Sitzung nicht bekannt war, darf nur eingetreten werden, wenn kein Mitglied
@@ -1052,8 +1107,7 @@ an der nächsten Sitzung über die getroffenen Massnahmen.
 § 91
 Stellvertretung
 Der Gemeinderat bestimmt den Vizepräsidenten. Ist auch dieser verhindert, vertritt das amtsälteste Mitglied den Gemeindepräsidenten.
-25
-2. A. – 1. 1. 2008 – 3
+26
 
 171.1
 F. Gemeindeschreiber
@@ -1090,7 +1144,8 @@ Die Organe der Gemeinde sind verpflichtet, der Rechnungsprüfungskommission zur 
 
 Fassung gemäss § 22 Bst. c Archivgesetz vom 29. Jan. 2004 (GS 28, 55); in Kraft am 9. April 2004.
 
-26
+27
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 96
@@ -1123,8 +1178,7 @@ Grundsatz
 1
 Die Rechte und Pflichten der Gemeindebeamten und Angestellten richten sich nach dem Gesetz und nach dem Dienst- und Besoldungsreglement
 der Gemeinde.
-27
-2. A. – 1. 1. 2008 – 3
+28
 
 171.1
 2
@@ -1155,7 +1209,8 @@ Die Einwohnergemeinde kann durch den Erlass einer entsprechenden Gemeindeordnung
 § 103
 Zeitpunkt
 Die Einführung kann nur auf den Beginn einer Amtsperiode erfolgen.
-28
+29
+2. A. – 1. 4. 2009 – 7
 
 171.1
 B. Grosser Gemeinderat
@@ -1195,8 +1250,7 @@ Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie besondere 
 2
 Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderates
 und an Stelle der Rechnungsprüfungskommission den Voranschlag.
-29
-2. A. – 1. 1. 2008 – 3
+30
 
 171.1
 3
@@ -1233,7 +1287,8 @@ Betrag nicht erreichen;
 2. Genehmigung des Voranschlages und der Jahresrechnung.
 2
 Die Gemeindeordnung kann weitere Geschäfte dem fakultativen Referendum entziehen.
-30
+31
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 112
@@ -1272,8 +1327,7 @@ einreichen. Ein solches Begehren ist unter dem Vorbehalt von § 114 Abs.1
 Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
-31
-2. A. – 1. 1. 2008 – 3
+32
 
 171.1
 nur dann der Urnenabstimmung zu unterstellen, wenn es vom Grossen Gemeinderat beschlossen wird. In diesem Falle ist § 114 Abs. 2 und 3 anwendbar.
@@ -1306,7 +1360,8 @@ Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 K
 
 BGS 111.1
 
-32
+33
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 120
@@ -1343,8 +1398,7 @@ Die Bürgergemeinde kann einzelne Aufgaben der Einwohnergemeinde
 
 BGS 111.1
 
-33
-2. A. – 1. 1. 2008 – 3
+34
 
 171.1
 § 126
@@ -1383,7 +1437,8 @@ kirchliche Tätigkeit.
 § 130
 Steuerhoheit
 Die Kirchgemeinde kann zur Erfüllung ihrer Aufgaben Kirchensteuern erheben.
-34
+35
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 131
@@ -1425,8 +1480,7 @@ Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde
 BGS 111.1
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 905); in Kraft am 16. Dez. 2006.
 
-35
-2. A. – 1. 1. 2008 – 3
+36
 
 171.1
 2
@@ -1471,7 +1525,8 @@ sowie die §§ 7 und 8 keine Anwendung.
 
 BGS 111.1
 
-36
+37
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 141
@@ -1507,8 +1562,7 @@ III. …2)
 BGS 632.1
 Die Änderungen sind im Beurkundungsgesetz eingebaut (vgl. BGS 223.1).
 
-37
-2. A. – 1. 1. 2008 – 3
+38
 
 171.1
 2. Abschnitt: Aufgehobene Erlasse
@@ -1549,7 +1603,8 @@ GS 17, 285
 1)
 2)
 
-38
+39
+2. A. – 1. 4. 2009 – 7
 
 171.1
 § 147
@@ -1577,5 +1632,4 @@ Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens1).
 
 In Kraft seit 1. Jan. 1982 (GS 22, 137).
 
-39
-2. A. – 1. 1. 2008 – 3
+40
