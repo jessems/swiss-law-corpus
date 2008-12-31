@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/20879/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "pdf"
 ---
@@ -70,13 +70,16 @@ f) organiser le test d’aptitude pour les chiens et les maîtres chiens.
 3 Il prend en outre toutes les décisions et les mesures qui ne sont pas
 attribuées par le présent arrêté à une autre autorité.
 Art. 4
+
 c) Commission d’examen pour les entreprises de sécurité
+
 1 La Commission d’examen pour les entreprises de sécurité (ci-après : la
+
 Commission d’examen) est composée de trois membres, soit d’un
 président, choisi à l’extérieur de l’administration, du chef du Service et
 d’un représentant de la Police cantonale.
-2 Les membres sont nommés pour une période administrative de quatre ans.
-Le secrétariat de la Commission d’examen est assumé par le Service.
+2 Les membres sont nommés pour une période administrative de quatre
+ans. Le secrétariat de la Commission d’examen est assumé par le Service.
 3 La Commission d’examen est notamment compétente pour :
 a) organiser les examens portant sur la connaissance de la législation
 applicable aux entreprises et aux agents de sécurité (art. 8 al. 1 let. f et
@@ -95,12 +98,13 @@ Entreprises de sécurité – A
 
 2 Elle donne son préavis sur les demandes d’autorisations.
 3 Elle est chargée de vérifier si les personnes soumises au concordat sont
-autorisées. Elle peut être chargée, par le Service, de procéder à d’autres
-contrôles.
 
+autorisées. Elle peut être chargée, par la Direction de la sécurité et de la
+justice ou par le Service, de procéder à d’autres contrôles.
 II. Personnel de surveillance d’établissements publics
 Art. 6
 1 Les personnes chargées du maintien de l’ordre dans les établissements
+
 publics, notamment dans les dancings et les restaurants de nuit, ne peuvent
 exercer cette tâche que si l’exploitant a obtenu, en application du présent
 arrêté, une autorisation d’engager ce personnel conformément à l’article 9
@@ -122,11 +126,8 @@ moyen de la formule prévue à cet effet.
 Art. 9 et 10
 …
 Art. 11
-
 Examen pour les chefs d’entreprises et de succursales
-
 1 L’examen est organisé selon les besoins, en principe au moins une fois
-
 par année.
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit
 être inscrit à l’examen par l’entreprise de sécurité.
@@ -146,8 +147,8 @@ Service par l’entreprise de sécurité ou par l’exploitant de l’établisse
 public, au moyen de la formule prévue à cet effet.
 2 La demande de renouvellement doit être présentée à l’autorité compétente
 au moins quatre mois avant l’échéance de l’autorisation.
-3 La Commission d’examen détermine si et pour quelle matière l’examen
-doit être à nouveau effectué par les chefs d’entreprises et de succursales.
+3 Le Service détermine si et pour quelle matière l’examen doit être à
+nouveau effectué par les chefs d’entreprises et de succursales.
 Art. 13
 
 Traitement des données concernant les personnes soumises au
@@ -163,53 +164,57 @@ moyen d’une procédure d’appel.
 le surplus.
 IV. Emoluments et voies de droit
 Art. 14
-
 Emoluments
-
 1 Les émoluments suivants sont perçus :
-
 a) octroi, renouvellement, refus ou retrait d’autorisations
 d’exploiter ou d’engager un chef de succursale
 b) octroi, renouvellement, refus ou retrait de l’autorisation
 d’engager un agent de sécurité ou de l’autorisation
 d’exercer
 c) reconnaissance d’autorisations ou de certificats de
-capacité émanant d’autres cantons
+capacité émanant d’autres cantons non concordataires
+(sous réserve de l’application de la loi fédérale sur le
+marché intérieur)
 d) octroi, refus ou retrait d’autorisations temporaires (par
 personne)
 e) examens
-– 1 partie
-– 2 parties
 
 Fr.
 
-200 à 500.–
+500.–
 
-100 à 300.–
-50 à 100.–
-50 à 100.–
-200.–
-400.–
+300.–
+
+200 à 300.–
+100.–
+
 4
 
 Entreprises de sécurité – A
 
 559.61
 
+– 1 partie
+200.–
+– 2 parties
+400.–
 – 3 parties
 500.–
 f) avertissements ou suspensions d’autorisations
-150 à 500.–
+– chefs d’entreprises en cause
+200 à 500.–
+– agents en cause
+200 à 300.–
 g) octroi, renouvellement, refus ou retrait de l’autorisation
 d’utiliser un chien
 50 à 100.–
 h) test d’aptitude pour les chiens et maîtres chiens
 300.–
 i) approbation ou refus des matériels utilisés
-100 à 200.–
+100.–
 2 Le montant de l’émolument est fixé en tenant compte de l’importance du
 travail et des frais.
-3…
+3 Les préavis négatifs non suivis de décisions sont facturés 100 francs.
 Art. 15
 Voies de droit
 Les décisions prises en application du concordat et du présent arrêté sont
