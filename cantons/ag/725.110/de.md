@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.110"
 title: "Dekret über die Grundbuchgebühren"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/2041/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/742"
 format: "pdf"
 ---
@@ -255,14 +255,14 @@ Der Regierungsrat setzt die von den Grundbuchämtern zu erhebenden Kanzleigebüh
 Kanzleigebühren fest.
 
 C. Schlussbestimmungen
-§ 20
+§ 20 3)
 1
-Gegen Gebührenrechnungen kann innert 20 Tagen seit Zustellung beim Beschwerden
+Gegen Gebührenrechnungen kann innert 30 Tagen seit Zustellung beim Beschwerden
 GebührenRegierungsrat Beschwerde geführt werden. Hierzu sind sowohl die Par- gegen
 rechnungen
 teien als auch die Urkundsperson, die das Geschäft angemeldet hat, legitimiert.
 2
-Der Entscheid des Regierungsrates kann innert 20 Tagen seit Zustellung
+Der Entscheid des Regierungsrats kann innert 30 Tagen seit Zustellung
 an das Verwaltungsgericht weitergezogen werden.
 
 1) Fassung gemäss Dekret vom 13. Januar 2004, in Kraft seit 1. Mai 2004 (AGS
@@ -271,6 +271,11 @@ an das Verwaltungsgericht weitergezogen werden.
 2) Fassung gemäss Dekret vom 13. Januar 2004, in Kraft seit 1. Mai 2004 (AGS
 
 2004 S. 29).
+gemäss Ziff. 12. des Dekrets über die Anpassung der kantonalen
+Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 395).
+
+3) Fassung
 
 5
 
