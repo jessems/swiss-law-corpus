@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "60.1113"
 title: "KANTONALES LANDWIRTSCHAFTSREGLEMENT"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/90123/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/90126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18163"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 60.1113
 KANTONALES LANDWIRTSCHAFTSREGLEMENT
 (KLWR)
-(vom 22. Oktober 2002 1 ; Stand am 1. August 2008)
+(vom 22. Oktober 2002 1 ; Stand am 1. Januar 2009)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 34 der Kantonalen Landwirtschaftsverordnung 2 ,
@@ -36,9 +36,9 @@ Artikel 2
 
 Voraussetzungen
 
-1 Der Kanton kann Beiträge an innovative Projekte leisten, wenn eine ange-
+1 Der Kanton kann Beiträge an innovative Projekte leisten, wenn eine an-
 
-messene Selbsthilfe gewährleistet ist und das Vorhaben:
+gemessene Selbsthilfe gewährleistet ist und das Vorhaben:
 a) die Wettbewerbsfähigkeit fördert;
 b) zur Steigerung der Wertschöpfung beiträgt oder einen beispielhaften
 Beitrag zur Verbesserung der Umwelt, des Tierschutzes oder des Naturund Landschaftsschutzes leistet;
@@ -82,9 +82,9 @@ Artikel 5
 Entscheid und Verwirklichung des Vorhabens
 
 1 Der Entscheid kann mit Bedingungen und Auflagen verbunden werden.
-2 Vor dem Entscheid darf das Vorhaben weder ausgeführt noch dürfen da-
+2 Vor dem Entscheid darf das Vorhaben weder ausgeführt noch dürfen dar-
 
-rauf ausgerichtete Investitionen getätigt werden.
+auf ausgerichtete Investitionen getätigt werden.
 2. Abschnitt:
 
 Beiträge an besonders umwelt- und tiergerechte
@@ -97,7 +97,8 @@ Voraussetzung
 1 Der Kanton kann Bewirtschaftern und Bewirtschafterinnen, die bereit sind,
 
 ihren Betrieb ganz oder teilweise auf Biolandbau umzustellen, flächenbezogene Umstellungsbeiträge gewähren.
-2 Vorausgesetzt ist, dass die Bewirtschafter und Bewirtschafterinnen die Bedingungen nach Artikel 57 Absatz 1 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) 5 erfüllen.
+2 Vorausgesetzt ist, dass die Bewirtschafter und Bewirtschafterinnen die
+Bedingungen nach Artikel 57 Absatz 1 der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) 5 erfüllen.
 
 ___________
 3
@@ -162,6 +163,7 @@ Kontroll- und Inspektionsdienst
 
 (MIBD) im Sinne der Milchqualitätsverordnung 7 gemeinsam mit anderen
 Zentralschweizer Kantonen führen.
+
 ___________
 6
 7
@@ -172,11 +174,9 @@ SR 916.351.0
 3
 
 60.1113
-2 Zu
+2 Zu diesem Zweck schliesst die Volkswirtschaftsdirektion mit den beteilig-
 
-diesem Zweck schliesst die Volkswirtschaftsdirektion mit den
-beteiligten Kantonen und Organisationen eine Vereinbarung ab. Der Kanton
-übernimmt die Kostenanteile, die gemäss Bundesrecht auf ihn entfallen.
+ten Kantonen und Organisationen eine Vereinbarung ab. Der Kanton übernimmt die Kostenanteile, die gemäss Bundesrecht auf ihn entfallen.
 3 Der Kanton kann weitere Qualitätssicherungsdienste finanziell unterstützen, wenn das sachlich begründet ist.
 Artikel 13
 
@@ -191,9 +191,10 @@ Artikel 13a 9
 
 Grundsatz
 
-1 Die
+1 Die Voraussetzungen zur Ausrichtung von Qualitäts- und Vernetzungsbei-
 
-Voraussetzungen zur Ausrichtung von Qualitäts- und Vernetzungsbeiträgen richten sich nach den Bestimmungen der Öko-Qualitätsverordnung 10 , soweit dieses Reglement nichts anderes bestimmt.
+trägen richten sich nach den Bestimmungen der Öko-Qualitätsverordnung 10 ,
+soweit dieses Reglement nichts anderes bestimmt.
 2 Das Amt für Landwirtschaft erlässt im Einvernehmen mit der kantonalen
 Fachstelle für Natur- und Landschaftsschutz eine Wegleitung dazu.
 Artikel 13b 11 Anforderungen an die biologische Qualität
@@ -201,10 +202,9 @@ Artikel 13b 11 Anforderungen an die biologische Qualität
 
 Bewirtschaftungsfläche, für die im Einzelfall Qualitätsbeiträge beantragt werden, muss mindestens zehn Aren mit biologischer Qualität aufweisen.
 2 Für Wiesen und Streueflächen der Bergzonen 3 und 4 ist die Liste B und
-für die Hügelzone sowie für die Bergzonen 1 und 2 die Liste C der
-Weisungen nach Artikel 20 der Öko-Qualitätsverordnung 12 anwendbar. 13
+für die Hügelzone sowie für die Bergzonen 1 und 2 die Liste C der Weisungen nach Artikel 20 der Öko-Qualitätsverordnung 12 anwendbar. 13
 3 Für Weiden bis 1000 m.ü.M. ist die Liste L (leicht), ab 1000 m.ü.M. ist die
-Liste S (schwer) der Weisungen nach Artikel 20 der Öko-Qualitätsverordnung 14 anwendbar. Für Weiden ab 1000 m.ü.M. in den Silikatalpen
+Liste S (schwer) der Weisungen nach Artikel 20 der Öko-Qualitätsverordnung 14 anwendbar. Für Weiden ab 1000 m.ü.M. in den Silikatalpen kann in
 ___________
 8
 
@@ -229,8 +229,7 @@ SR 910.14
 4
 
 60.1113
-kann in Absprache mit dem zuständigen Bundesamt ein leichterer Schlüssel
-angewendet werden. 15
+Absprache mit dem zuständigen Bundesamt ein leichterer Schlüssel angewendet werden. 15
 Artikel 13c 16 Anforderungen an Vernetzungen
 Ein Vernetzungsprojekt muss eine landschaftlich, geografisch oder ökologisch begründete Einheit mit einer Gesamtfläche von mindestens 50 Hektaren umfassen. In begründeten Fällen kann die Volkswirtschaftsdirektion
 Ausnahmen von dieser Mindestfläche erlauben.
@@ -246,12 +245,31 @@ darauf prüft und beurteilt es das Gesuch.
 4 Das Amt für Landwirtschaft prüft und beurteilt im Einvernehmen mit der
 kantonalen Fachstelle für Naturschutz die eingereichten Vernetzungsprojekte.
 5 Das Amt für Landwirtschaft reicht das Gesuch um Finanzhilfen dem zuständigen Bundesamt ein.
+
+___________
+15
+
+Eingefügt durch RRB vom 7. Juli 2008, in Kraft gesetzt auf den 1. August 2008
+(AB vom 25. Juli 2008).
+16
+Eingefügt durch RRB vom 29. April 2003, in Kraft gesetzt auf den 1. Mai 2003
+(AB vom 16. Mai 2003).
+17
+Eingefügt durch RRB vom 29. April 2003, in Kraft gesetzt auf den 1. Mai 2003
+(AB vom 16. Mai 2003).
+
+5
+
+60.1113
 Artikel 13e 18 Beitragshöhe
 1 Der jährliche Qualitätsbeitrag beträgt:
 
 Extensiv genutzte Wiesen
 wenig intensiv genutzte
 Wiesen und Streueflächen
+Extensiv genutzte Weiden
+und Waldweiden
+(Wytweiden und Selven)
 
 Für die biologische Qualität
 (Fr. pro ha und Jahr bzw. pro
@@ -281,28 +299,6 @@ III–IV
 
 500.–
 
-___________
-15
-
-Eingefügt durch RRB vom 7. Juli 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 25. Juli 2008).
-16
-Eingefügt durch RRB vom 29. April 2003, in Kraft gesetzt auf den 1. Mai 2003
-(AB vom 16. Mai 2003).
-17
-Eingefügt durch RRB vom 29. April 2003, in Kraft gesetzt auf den 1. Mai 2003
-(AB vom 16. Mai 2003).
-18
-Fassung gemäss RRB vom 7. Juli 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 25. Juli 2008).
-
-5
-
-60.1113
-Extensiv genutzte Weiden
-und Waldweiden
-(Wytweiden und Selven)
-
 500.–
 
 300.–
@@ -315,8 +311,7 @@ Der Betrag wird zu je höchstens
 50 % für die Flora- und die
 Strukturqualität ausgerichtet
 
-Hecken, Feld- und
-Ufergehölze
+Hecken, Feld- und Ufergehölze
 
 2000.–
 
@@ -347,10 +342,6 @@ Hochstamm-Feldobstbäume
 
 5.–
 
-Einheimische
-standortgerechte
-Einzelbäume und Alleen
-
 5.–
 
 5.–
@@ -359,14 +350,12 @@ Einzelbäume und Alleen
 
 500.–
 
-Weitere ökologische
-Ausgleichsflächen auf
-landwirtschaftlicher
-Nutzfläche
+Einheimische standortgerechte Einzelbäume und
+Alleen
+Weitere ökologische Ausgleichsflächen auf landwirtschaftlicher Nutzfläche
 
-2 Der Bundesbeitrag nach der Öko-Qualitätsverordnung 19 ist in diesen Bei-
+2 Der Bundesbeitrag nach der Öko-Qualitätsverordnung 19 ist in diesen Beiträgen enthalten.
 
-trägen enthalten.
 5. Abschnitt:
 
 Absatzförderung
@@ -380,6 +369,19 @@ Absatzveranstaltungen
 Volkswirtschaftsdirektion kann im Rahmen der Schlachtviehverordnung 20 für Schlachtvieh periodisch Schlachtviehmärkte durchführen.
 2 Der Kanton kann weitere Absatzveranstaltungen, die der Förderung der
 Viehwirtschaft dienen, personell oder finanziell unterstützen.
+___________
+18
+
+Fassung gemäss RRB vom 2. Dezember 2008, in Kraft gesetzt auf den 1. Januar 2009
+(AB vom 12. Dezember 2008).
+19
+SR 910.14
+20
+SR 916.341
+
+6
+
+60.1113
 Artikel 15
 
 Weitere Massnahmen
@@ -389,19 +391,6 @@ Weitere Massnahmen
 a) Beiträge nach der Verordnung über die Unterstützung der Absatzförderung für Landwirtschaftsprodukte 21 gewähren;
 b) weitere Projekte und Massnahmen für den Absatz regionaler Produkte
 unterstützen.
-
-___________
-19
-20
-21
-
-6
-
-SR 910.14
-SR 916.341
-SR 916.010
-
-60.1113
 6. Abschnitt:
 
 Tiergesundheitsdienste
@@ -441,22 +430,24 @@ Duldungspflicht
 Brachland im Sinne von Artikel 71 des Bundesgesetzes über die
 Landwirtschaft 24 bewirtschaften oder pflegen will, hat das dem Amt für
 Landwirtschaft zu beantragen.
-2 Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen
-Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche
-an und entscheidet alsdann über das Gesuch.
-
 ___________
-22
-23
-24
+21
 
+SR 916.010
 SR 916.314.1; 916.405.4
+23
 SR 910.1 Art. 150
+24
 SR 910.1
+22
 
 7
 
 60.1113
+2 Das Amt für Landwirtschaft hört den Gemeinderat am Ort der gelegenen
+
+Sache und die Eigentümerin oder den Eigentümer der betroffenen Fläche
+an und entscheidet alsdann über das Gesuch.
 9. Abschnitt:
 
 Beratung und Weiterbildung
@@ -494,22 +485,22 @@ Artikel 22
 Kantonsbeiträge an Buchstellen
 
 1 Der Kanton kann landwirtschaftliche Buchstellen unterstützen.
-2 Der Kantonsbeitrag setzt voraus, dass die Buchstellen für Landwirtschafts-
+2 Der
 
-betriebe Buchhaltungsabschlüsse vornimmt und ihnen weitere buchhalterische Dienstleistungen anbietet.
+Kantonsbeitrag setzt voraus, dass die Buchstellen für Landwirtschaftsbetriebe Buchhaltungsabschlüsse vornimmt und ihnen weitere buchhalterische Dienstleistungen anbietet.
 3 Landwirtschaftliche Buchstellen, die Kantonsbeiträge erhalten, sind verpflichtet, jährlich einen Bericht über die Einkommenssituation in der Urner
 Landwirtschaft zu erstellen und diese Daten dem Kanton zur Verfügung zu
 stellen.
 4 Die Volkswirtschaftsdirektion regelt die Einzelheiten in einer Vereinbarung.
+
+8
+
+60.1113
 Artikel 23
 
 Kantonsbeiträge an weitere Beratungsinstitutionen
 
 Der Kanton kann weitere Beratungsinstitutionen unterstützen.
-
-8
-
-60.1113
 3. Kapitel:
 
 STRUKTURVERBESSERUNGSMASSNAHMEN
@@ -531,12 +522,11 @@ Allgemeine Bestimmungen
 
 Kantonale Investitionshilfen mit Bundesbeteiligung
 
-1 Die Höhe der Investitionshilfe des Kantons bemisst sich nach den Grund-
+1 Die
 
-sätzen des Bundesrechts.
-2 Einzelbetriebliche Projekte und gemeinschaftliche Massnahmen mit Vor-
-
-bildcharakter und zukunftsweisenden Neuerungen können mit einem Zuschlag von höchstens zehn Prozent zu den ordentlichen Ansätzen unterstützt werden.
+Höhe der Investitionshilfe des Kantons bemisst sich nach den
+Grundsätzen des Bundesrechts.
+2 Einzelbetriebliche Projekte und gemeinschaftliche Massnahmen mit Vorbildcharakter und zukunftsweisenden Neuerungen können mit einem Zuschlag von höchstens zehn Prozent zu den ordentlichen Ansätzen unterstützt werden.
 Artikel 26
 
 Kantonale Investitionshilfen ohne Bundesbeteiligung
@@ -555,11 +545,12 @@ c) die Löhne für notwendige Fremdarbeiten;
 d) weitere Kosten, die in der Regel beim Bauen in Selbsthilfe unvermeidbar
 sind.
 2 Der Kanton leistet Baubeiträge von 30 bis 60 Prozent der beitragsberechtigten Kosten, höchstens aber 60 000 Franken im Einzelfall.
-3 Massgeblich sind die finanziellen Verhältnisse der Bauherrschaft. Allfällige
-Beiträge der Korporationen sind zu berücksichtigen. Die Landwirtschaftskommission kann für einzelne Massnahmenarten pauschale Ansätze festlegen.
 9
 
 60.1113
+3 Massgeblich sind die finanziellen Verhältnisse der Bauherrschaft. Allfällige
+
+Beiträge der Korporationen sind zu berücksichtigen. Die Landwirtschaftskommission kann für einzelne Massnahmenarten pauschale Ansätze festlegen.
 Artikel 28
 
 c) Darlehen
@@ -604,12 +595,11 @@ e) Betriebsvoranschlag bei einer Investition ab 200 000 Franken sowie bei
 angespannten finanziellen Verhältnissen;
 f) weitere Unterlagen, die für die Beurteilung des Gesuchs von besonderer
 Bedeutung sind.
-3 Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korporationen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben ebenfalls finanziell unterstützen können. Es erstrebt dabei eine Koordination der
-Gesuchsbehandlung.
-
-10
+3 Das Amt für Landwirtschaft leitet das Gesuch dem Bund, den Korporationen, den Gemeinden und Dritten weiter, sofern diese das Vorhaben eben10
 
 60.1113
+falls finanziell unterstützen können. Es erstrebt dabei eine Koordination der
+Gesuchsbehandlung.
 Artikel 32
 
 Grundsatz- und Zusicherungsentscheid
@@ -628,20 +618,19 @@ Artikel 33
 Baubeginn
 
 1 Die Bauherrschaft darf mit den Bauarbeiten erst beginnen, wenn:
-
 a) das Projekt genehmigt ist;
 b) die Investitionshilfen rechtskräftig zugesichert sind;
 c) die Finanzierung und Tragbarkeit der Massnahme sichergestellt und
 d) die Baubewilligung rechtskräftig ist.
 2 Das Amt für Landwirtschaft kann ausnahmsweise den vorzeitigen Baubeginn bewilligen, wenn besondere Gründe vorliegen.
+
 Artikel 34
 
 Projektänderungen
 
 Projektänderungen müssen vor der Ausführung vom Amt für Landwirtschaft
 bewilligt sein. Nicht bewilligte Projektänderungen führen zu einer Kürzung
-der Investitionshilfe, wenn nicht besondere Gründe vorliegen, die das
-Vorgehen der Bauherrschaft rechtfertigen.
+der Investitionshilfe, wenn nicht besondere Gründe vorliegen, die das Vorgehen der Bauherrschaft rechtfertigen.
 Artikel 35
 
 Kontrolle und Abnahme des Werks
@@ -659,18 +648,20 @@ Auszahlung
 
 nung befunden und die Schlussabrechnung geprüft hat, veranlasst es die
 Auszahlung der Investitionshilfe.
-2 Im Rahmen der bewilligten Kredite kann die Volkswirtschaftsdirektion, je
-nach Baufortschritt, Teilzahlungen bis höchstens 80 Prozent der zugesicherten Investitionshilfe auszahlen.
 11
 
 60.1113
+2 Im Rahmen der bewilligten Kredite kann die Volkswirtschaftsdirektion, je
+
+nach Baufortschritt, Teilzahlungen bis höchstens 80 Prozent der zugesicherten Investitionshilfe auszahlen.
 Artikel 37
 
 Anmerkung im Grundbuch und Aufsicht
 
 1 Das Amt für Landwirtschaft lässt die mit der Investitionshilfe verbundene
 
-Unterhalts-, Bewirtschaftungs- und Rückerstattungspflicht sowie das Zweckentfremdungs- und Zerstückelungsverbot im Grundbuch anmerken. Bei umfassenden Bodenverbesserungen kann eine Erklärung des Werkeigentümers die Anmerkung im Grundbuch ersetzen.
+Unterhalts-, Bewirtschaftungs- und Rückerstattungspflicht sowie das Zweckentfremdungs- und Zerstückelungsverbot im Grundbuch anmerken. Bei
+umfassenden Bodenverbesserungen kann eine Erklärung des Werkeigentümers die Anmerkung im Grundbuch ersetzen.
 2 Es übt die Aufsicht aus über die zweckgebundene Verwendung des Werks
 sowie über die Unterhalts- und die Bewirtschaftungspflicht.
 2. Abschnitt:
@@ -702,6 +693,15 @@ Rechtsgrundlage
 
 Die Bestimmungen dieses Kapitels vollziehen das Bundesgesetz über das
 bäuerliche Bodenrecht (BGBB) 25 .
+
+___________
+25
+
+SR 211.412.11
+
+12
+
+60.1113
 Artikel 41
 
 Zuständigkeiten
@@ -709,20 +709,7 @@ Zuständigkeiten
 1 Das Amt für Landwirtschaft ist die kantonale Fachstelle für das bäuerliche
 
 Bodenrecht. Gesuche nach dem BGBB 26 sind dieser Amtsstelle zu unterbreiten.
-
-___________
-25
-26
-
-SR 211.412.11
-SR 211.412.11
-
-12
-
-60.1113
-2 Die
-
-Volkswirtschaftsdirektion ist die Bewilligungsbehörde im Sinne des
+2 Die Volkswirtschaftsdirektion ist die Bewilligungsbehörde im Sinne des
 BGBB 27 . Sie hat insbesondere:
 a) Ausnahmen vom Realteilungs- und Zerstückelungsverbot zu erteilen
 (Art. 60 BGBB);
@@ -758,6 +745,21 @@ Beitragshöhe
 Soweit das übergeordnete Recht oder dieses Reglement die Beitragshöhe
 nicht näher bestimmt, richtet sie sich nach der Bedeutung, die die einzelne
 Massnahme für die urnerische Landwirtschaft hat.
+
+___________
+26
+
+SR 211.412.11
+SR 211.412.11
+28
+RB 9.2111
+29
+SR 211.412.11
+27
+
+13
+
+60.1113
 Artikel 44
 
 Zuständigkeit
@@ -767,18 +769,6 @@ Reglement nichts anderes bestimmt, sind zuständig, Beiträge zuzusichern
 und auszuzahlen:
 a) das Amt für Landwirtschaft: für Beiträge, die nach dem Bundesrecht
 zwingend vorgesehen sind oder die 5 000 Franken nicht übersteigen;
-___________
-27
-28
-29
-
-SR 211.412.11
-RB 9.2111
-SR 211.412.11
-
-13
-
-60.1113
 b) die Volkswirtschaftsdirektion: für wiederkehrende Beiträge bis 10 000
 Franken im Jahr oder für Beiträge im Einzelfall bis 20 000 Franken;
 c) der Regierungsrat: für alle übrigen Beiträge.
@@ -786,7 +776,8 @@ Artikel 45
 
 Rechtsanspruch
 
-Soweit das übergeordnete Recht nichts anderes bestimmt, hat niemand einen Rechtsanspruch auf Beiträge oder Darlehen nach diesem Reglement.
+Soweit das übergeordnete Recht nichts anderes bestimmt, hat niemand
+einen Rechtsanspruch auf Beiträge oder Darlehen nach diesem Reglement.
 Artikel 46
 
 Gebühren
@@ -799,7 +790,8 @@ Verfahren
 
 1 Gesuche um Beiträge oder Darlehen nach diesem Reglement sind dem
 
-Amt für Landwirtschaft einzureichen, bevor wesentliche Entscheide zur Verwirklichung der Massnahme getroffen werden.
+Amt für Landwirtschaft einzureichen, bevor wesentliche Entscheide zur
+Verwirklichung der Massnahme getroffen werden.
 2 Im Übrigen und soweit das übergeordnete Recht oder dieses Reglement
 nichts anderes bestimmt, richtet sich das Verfahren nach der Verordnung
 über die Verwaltungsrechtspflege 32 .
@@ -813,39 +805,30 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a) das Reglement vom 23. Dezember 1991 über das landwirtschaftliche
-Beitragswesen 33 ;
-b) das Reglement vom 18. August 1969 über die landwirtschaftliche Betriebsberatung 34 ;
-c) das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft 35 ;
-d) das Reglement vom 31. Januar 1983 über die Beitragsleistungen des
-Kantons an Alp- und Bodenverbesserungen 36 ;
+Beitragswesen;
+b) das Reglement vom 18. August 1969 über die landwirtschaftliche Betriebsberatung;
+c) das Reglement vom 24. Oktober 1983 über die Förderung der Viehwirtschaft;
 ___________
 30
+31
+32
 
 RB 3.2512
 RB 3.2521
 RB 2.2345
-33
-RB 60.1321
-34
-RB 60.1231
-35
-RB 60.2315
-36
-RB 40.1315
-31
-32
 
 14
 
 60.1113
-e) das Reglement vom 30. August 1993 zum Bundesgesetz über das
-bäuerliche Bodenrecht 37 .
+d) das Reglement vom 31. Januar 1983 über die Beitragsleistungen des
+Kantons an Alp- und Bodenverbesserungen;
+e) das Reglement vom 30. August 1993 zum Bundesgesetz über das bäuerliche Bodenrecht.
 Artikel 49
 ...
 
 Änderung bisherigen Rechts
 
-38
+33
 
 Artikel 50
 
@@ -858,10 +841,8 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-37
-38
+33
 
-RB 9.5101
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
 
 15
