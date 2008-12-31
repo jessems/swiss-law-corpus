@@ -3,35 +3,64 @@ jurisdiction: "AG"
 number: "271.132"
 title: "Verordnung über die Rechtspflege in Unfallversicherungssachen"
 lang: "de"
-version: "1984-05-14"
-source: "https://www.lexfind.ch/tolv/382/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.132/versions/567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/82"
-format: "pdf"
+format: "lexwork"
 ---
 
 271.132
 
-Verordnung
-über die Rechtspflege in Unfallversicherungssachen
-Vom 14. Mai 1984
+Verordnung<br>über die Rechtspflege in Unfallversicherungssachen
+
+Vom 14.05.1984 (Stand 01.01.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 107 des Bundesgesetzes über die Unfallversicherung
-(UVG) vom 20. März 1981 1),
+
+gestützt auf Art. 57 Abs. 3 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981[^1], \*
+
 beschliesst:
-§ 1
-1
-Verwaltungsgerichtsbeschwerden gemäss Art. 106 UVG beurteilt das
-kantonale Versicherungsgericht gestützt auf Art. 107 und 108 UVG.
-2
-Für das Verfahren gelten im Übrigen die Vorschriften der Verordnung
-über die Rechtspflege in Sozialversicherungssachen vom 22. Dezember
-1964 2) sinngemäss.
-§ 2
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-sofort in Kraft.
 
-1) SR 832.20
-2) SAR 271.131
+###### § 1 \*
 
-1
+<sup>1</sup> Das Schiedsgericht nach Art. 57 UVG besteht aus der Präsidentin oder dem Präsidenten des kantonalen Versicherungsgerichts (Vorsitz) und zwei oder vier Mitgliedern, die vom Regierungsrat von Fall zu Fall nach Anhören der Beteiligten paritätisch bestellt werden.
+
+<sup>2</sup> Eine Obergerichtsschreiberin oder ein Obergerichtsschreiber erledigt die Gerichtsschreiberarbeiten; die Obergerichtskanzlei besorgt die Kanzleigeschäfte.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften über das Klageverfahren vor Versicherungsgericht.
+
+###### § 2
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt sofort in Kraft.
+
+Aarau, den 14. Mai 1984
+
+Regierungsrat Aargau
+
+Landstatthalter
+
+Huber
+
+Staatsschreiber
+
+Sieber
+
+Bd. 11 S. 212
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 14.05.1984 | 14.05.1984 | Erlass | Erstfassung | Bd. 11 S. 212 |
+| 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 455 |
+| 21.05.2008 | 01.01.2009 | § 1 | totalrevidiert | 2008 S. 455 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.05.1984 | 14.05.1984 | Erstfassung | Bd. 11 S. 212 |
+| Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
+| § 1 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 455 |
+
+[^1]: SR 832.20
