@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20080701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul risanamento dei siti inquinati
 814.680
 
 (Ordinanza sui siti contaminati, OSiti)
-del 26 agosto 1998 (Stato 1° luglio 2008)
+del 26 agosto 1998 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32c capoverso 1 secondo periodo e 39 capoverso 1
@@ -360,13 +360,20 @@ inquinato deve essere risanato se nell’aria contenuta nei pori del suolo si su
 dei valori di concentrazione giusta l’allegato 2 e le emissioni provenienti dal sito
 pervengono in zone nelle quali delle persone possono trattenersi regolarmente per un
 certo tempo.
-Art. 12
+Art. 126
 
 Protezione contro il deterioramento del suolo
 
-Gli effetti sui suoli da parte dei siti inquinati nonché gli effetti sull’uomo, sulla fauna
-e sulla flora da parte di suoli che sono siti inquinati sono valutati secondo gli articoli
-34 e 35 LPAmb.
+1 Un suolo, che è un sito inquinato o costituisce parte di esso, deve essere risanato se
+
+una delle sostanze in esso contenute supera il valore di concentrazione di cui
+all’allegato 3. Ciò vale anche per i suoli per i quali è stata decisa una limitazione
+dell’utilizzazione.
+2 I suoli che, secondo il capoverso 1, non devono essere risanati nonostante siano siti
+
+inquinati o costituiscano parte di essi, e gli effetti dei siti inquinati sui suoli sono
+valutati conformemente all’ordinanza del 1° luglio 19987 contro il deterioramento
+del suolo.
 Art. 13
 
 Procedura dell’autorità
@@ -374,6 +381,19 @@ Procedura dell’autorità
 1 Se un sito inquinato deve essere sorvegliato, l’autorità esige che si adottino i prov-
 
 vedimenti che permettano di accertare un pericolo concreto di effetti nocivi o molesti prima che tale pericolo si realizzi. I provvedimenti di sorveglianza devono essere
+6
+7
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
+dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+RS 814.12
+
+5
+
+814.680
+
+Protezione dell’equilibrio ecologico
+
 applicati fino a che non sussiste più la necessità della sorveglianza giusta gli articoli 9–12.
 2 Se un sito inquinato deve essere risanato (sito contaminato), l’autorità esige che:
 
@@ -384,12 +404,6 @@ entro un termine adeguato venga eseguita un’indagine dettagliata;
 b.
 
 il sito venga sorvegliato fino alla conclusione del risanamento.
-
-5
-
-814.680
-
-Protezione dell’equilibrio ecologico
 
 Sezione 4: Obiettivi e urgenza del risanamento
 Art. 14
@@ -435,7 +449,7 @@ b.
 
 altrimenti i costi risulterebbero sproporzionati; e
 
-c.6 è assicurata l’utilizzabilità delle acque sotterranee che si trovano nel settore
+c.8 è assicurata l’utilizzabilità delle acque sotterranee che si trovano nel settore
 di protezione delle acque Au oppure se le acque superficiali, che si trovano in
 collegamento con acque sotterranee al di fuori del settore di protezione delle
 acque Au, soddisfano le esigenze della legislazione sulla protezione delle
@@ -443,6 +457,18 @@ acque in merito alla qualità delle acque;
 3 Nel caso di un risanamento ai fini della protezione delle acque superficiali si può
 
 derogare all’obiettivo se:
+
+8
+
+6
+
+Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezioen delle acque,
+in vigore dal 1° gen. 1999 (RS 814.201).
+
+O sui siti contaminati
+
+814.680
+
 a.
 
 in tal modo il carico per l’ambiente risulta complessivamente inferiore;
@@ -462,35 +488,26 @@ cata oppure direttamente minacciata.
 5 Sulla base dell’indagine dettagliata l’autorità valuta gli obiettivi e l’urgenza del
 
 risanamento.
-6
-
-6
-
-Nuovo testo giusta il n. 5 dell’all. 5 all’O del 28 ott. 1998 sulla protezioen delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201).
-
-O sui siti contaminati
-
-814.680
 
 Sezione 5: Risanamento
-Art. 16
+Art. 169
 
 Provvedimenti di risanamento
 
-L’obiettivo del risanamento deve essere raggiunto mediante provvedimenti che:
+1 L’obiettivo del risanamento deve essere raggiunto mediante provvedimenti che
+
+consentono di:
 a.
 
-rimuovano le sostanze pericolose per l’ambiente (decontaminazione);
+rimuovere le sostanze pericolose per l’ambiente (decontaminazione); oppure
 
 b.
 
-impediscano e sorveglino a lungo termine la diffusione delle sostanze pericolose per l’ambiente (circoscrizione); oppure
+impedire e sorvegliare a lungo termine la diffusione delle sostanze pericolose per l’ambiente (circoscrizione).
 
-c.
+2 Questi provvedimenti di risanamento devono essere attuati anche nel caso di suoli
 
-limitino l’utilizzazione in caso di suoli deteriorati (art. 34 cpv. 2 LPAmb).
-
+per i quali è già stata decisa una limitazione dell’utilizzazione.
 Art. 17
 
 Progetto di risanamento
@@ -523,6 +540,8 @@ Determinazione dei provvedimenti necessari
 
 1 L’autorità valuta il progetto di risanamento. Considera segnatamente:
 
+9
+
 a.
 
 le ripercussioni dei provvedimenti sull’ambiente;
@@ -530,6 +549,15 @@ le ripercussioni dei provvedimenti sull’ambiente;
 b.
 
 la loro efficacia a lungo termine;
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
+dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+
+7
+
+814.680
+
+Protezione dell’equilibrio ecologico
 
 c.
 
@@ -561,22 +589,12 @@ c.
 
 ulteriori oneri e condizioni per la protezione dell’ambiente.
 
-7
+Art. 1910
 
-814.680
-Art. 19
+Controllo dei risultati
 
-Protezione dell’equilibrio ecologico
-
-Controllo dei risultati e obblighi di notificazione
-
-1 Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di risana-
-
-mento attuati e fornire la prova che gli obiettivi del risanamento sono stati raggiunti.
+Chi è tenuto al risanamento deve notificare all’autorità i provvedimenti di risanamento attuati e fornire la prova che gli obiettivi del risanamento sono stati raggiunti.
 L’autorità si pronuncia in merito.
-2 L’autorità notifica all’Ufficio federale dell’ambiente7 (Ufficio federale) i siti risa-
-
-nati, le indicazioni giusta l’articolo 17 e i provvedimenti ordinati.
 
 Sezione 6:
 Obbligo di adottare provvedimenti d’indagine, di sorveglianza
@@ -595,14 +613,29 @@ sito.
 progetto di risanamento e ad applicare i provvedimenti di risanamento se, con il loro
 comportamento, hanno causato l’inquinamento del sito.
 
+10
+
+8
+
+Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
+dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+
+O sui siti contaminati
+
+814.680
+
 Sezione 7: Disposizioni finali
-Art. 218
+Art. 2111
 
 Esecuzione
 
-1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attri-
+1 I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribui-
 
-buiti alla Confederazione.
+ti alla Confederazione. Alla fine di ogni anno civile comunicano all’UFAM le
+informazioni di cui agli articoli 5 capoverso 3 e 6 e, per i siti risanati, le informazioni
+di cui all’articolo 17.12
+1bis L’UFAM valuta le informazioni e informa regolarmente l’opinione pubblica
+sullo stato della gestione dei siti contaminati.13
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
@@ -610,21 +643,6 @@ in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio fede
 dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della LPAmb; sono salve le
 disposizioni legali sull’obbligo di tutela del segreto. Allorché rinunciano a emettere
 decisioni concernenti provvedimenti di risanamento (art. 23 cpv. 3), le autorità federali consultano previamente l’Ufficio federale e i Cantoni interessati.
-
-7
-8
-
-8
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-
-O sui siti contaminati
-
-814.680
-
 3 Le autorità federali stabiliscono la procedura per quanto riguarda la suddivisione
 
 dei siti inquinati (art. 5 cpv. 4), la definizione dell’ordine di priorità (art. 5 cpv. 5) e
@@ -633,7 +651,7 @@ federale.
 4 Esse informano regolarmente i Cantoni interessati sul contenuto del catasto (art. 5
 
 e 6). Questi includono nel loro catasto un rinvio ai siti inquinati corrispondenti.
-Art. 229
+Art. 2214
 Art. 23
 
 Collaborazione con gli interessati
@@ -649,7 +667,27 @@ scopo consultano il più presto possibile i diretti interessati.
 3 Possono rinunciare a emettere decisioni quando l’attuazione dei necessari provve-
 
 dimenti d’indagine, di sorveglianza e di risanamento è garantita in altra maniera.
+
+11
+12
+13
+14
+
+Nuovo testo giusta il n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento
+dei siti contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
+contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+9
+
+814.680
 Art. 24
+
+Protezione dell’equilibrio ecologico
 
 Deroga a prescrizioni procedurali
 
@@ -678,36 +716,22 @@ Direttive
 
 Nell’elaborazione di direttive per l’applicazione della presente ordinanza, l’Ufficio
 federale collabora con i Cantoni e con le organizzazioni dell’economia interessate.
-Art. 25a10
+Art. 25a15
 
 Geoinformazione
 
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
-9
-10
-
-Abrogato dal n. II 16 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. 11 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
-dal 1° lug. 2008 (RS 510.620).
-
-9
-
-814.680
-
-Protezione dell’equilibrio ecologico
-
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200811 sulla geoinformazione.
+del 21 maggio 200816 sulla geoinformazione.
 Art. 26
 
 Modifica del diritto vigente
 
-L’ordinanza tecnica del 10 dicembre 199012 sui rifiuti è modificata come segue:
+L’ordinanza tecnica del 10 dicembre 199017 sui rifiuti è modificata come segue:
 Art. 23 cpv. 1 secondo periodo, cpv. 2 frase introduttiva e cpv. 3
-1 ...
-2 ...
+1…
+2…
 3 Abrogato
 
 Art. 27
@@ -721,27 +745,31 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-11
-12
+15
+16
+17
 
 10
 
+Introdotto dal n. 11 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
+dal 1° lug. 2008 (RS 510.620).
 RS 510.620
 RS 814.600. Le modifiche qui appresso sono inserite nel testo menzionato.
 
 O sui siti contaminati
 
 814.680
-Allegato 1
+Allegato 118
 (art. 9 e 10)
 
-Valori di concentrazione per valutare gli effetti
-sulle acque da parte dei siti inquinati
-1 Per valutare gli effetti sulle acque da parte dei siti inquinati fanno testo i valori di
+Valori di concentrazione ai fini della valutazione degli effetti
+dei siti inquinati sulle acque
+1 Per valutare gli effetti dei siti inquinati sulle acque fanno testo i valori di concen-
 
-concentrazione riportati nelle tabelle seguenti. Se mancano i valori di concentrazione
-delle sostanze presenti nel sito e suscettibili di inquinare le acque, la necessità di
-risanare o di sorvegliare il sito viene valutata secondo le prescrizioni della legislazione sulla protezione delle acque.
+trazione riportati nelle tabelle seguenti. Se per sostanze suscettibili di inquinare le
+acque e che hanno inquinato un sito non sono stati fissati valori di concentrazione,
+l’autorità valuta con il consenso dell’Ufficio federale la necessità di sorvegliare e di
+risanare il sito secondo le prescrizioni della legislazione sulla protezione delle acque.
 2 Se la valutazione si riferisce all’eluito del materiale del sito, per il prelievo di cam-
 
 pioni, la preparazione dell’eluito e la sua analisi valgono le seguenti esigenze:
@@ -765,7 +793,7 @@ il valore di concentrazione più basso di ogni singola sostanza.
 
 è possibile prelevare campioni dell’acqua d’infiltrazione, detti campioni possono
 essere considerati come eluito.
-4 Per la valutazione degli effetti di sostanze facilmente volatili13, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
+4 Per la valutazione degli effetti di sostanze facilmente volatili19, l’acqua d’infiltrazione vale come eluito; se il prelievo di campioni dell’acqua d’infiltrazione non è
 possibile, la concentrazione dell’acqua d’infiltrazione viene calcolata partendo da
 misurazioni delle concentrazioni dell’aria contenuta nei pori del suolo.
 5 Si può rinunciare all’esecuzione di una prova dell’eluito secondo il capoverso 2
@@ -775,9 +803,11 @@ deduzione calcolata sulla base del tenore totale.
 6 L’Ufficio federale emana direttive sul prelievo di campioni, sulla preparazione
 
 dell’eluito e sulla sua analisi nonché sulla valutazione degli effetti di sostanze facilmente volatili.
+18
+19
 
-13
-
+Aggiornato dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
+contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
 Indicati nella tabella con *)
 
 11
@@ -999,7 +1029,7 @@ nei pori del suolo dei siti inquinati
 di concentrazione riportati nella tabella seguente. Se provoca emissioni per le quali
 non sono stati definiti valori di concentrazione, segnatamente odori o polveri, un sito
 deve essere risanato se le emissioni possono portare a immissioni eccessive ai sensi
-dell’ordinanza del 16 dicembre 198514 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 198520 contro l’inquinamento atmosferico.
 2 Per il prelievo di campioni e per l’esecuzione delle analisi dell’aria contenuta nei
 pori del suolo valgono le seguenti esigenze:
 
@@ -1041,7 +1071,7 @@ Benzina (esente da composti aromatici)
 Benzina leggera (tenore di composti aromatici 0–10vol.%)
 Metano
 
-14
+20
 
 14
 
@@ -1112,6 +1142,130 @@ Idrocarburi policiclici aromatici (PAK)
 
 814.680
 
+Protezione dell’equilibrio ecologico
+
+Allegato 321
+(art. 12 cpv. 1)
+
+Valori di concentrazione per valutare la necessità
+di risanamento di suoli
+Per valutare la necessità di risanamento di suoli fanno testo i valori di concentrazione riportati nelle tabelle seguenti. Se per sostanze suscettibili di inquinare le
+acque e che hanno inquinato un sito non sono fissati valori di concentrazione,
+l’autorità valuta in sintonia con l’Ufficio federale la necessità di sorvegliare e di
+risanare il sito secondo le prescrizioni della legislazione sulla protezione
+dell’ambiente.
+
+1
+
+Siti utilizzati a scopo agricolo o orticolo
+
+Sostanze
+
+Valori di concentrazione
+
+Inorganiche
+Piombo
+Cadmio
+Rame
+Zinco
+
+2000 mg Pb/kg
+30 mg Cd/kg
+1000 mg Cu/kg
+2000 mg Zn/kg
+
+Organiche
+Bifenili policlorurati (PCB)
+Idrocarburi policiclici aromatici (PAH)*
+Benzo(a)pirene
+
+3 mg/kg
+100 mg/kg
+10 mg/kg
+
+* ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene,
+fluorantene, pirene, benz[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene,
+benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene
+
+21
+
 16
+
+Introdotto dal n. II 2 dell’all. all’O del 26 set. 2008 sulla tassa per il risanamento dei siti
+contaminati, in vigore dal 1° gen. 2009 (RS 814.681).
+
+O sui siti contaminati
+
+2
+
+814.680
+
+Siti in orti e giardini privati, in parchi giochi e altre aree
+su cui i bambini giocano regolarmente
+
+Sostanze
+
+Valore di concentrazione
+
+Inorganiche
+Antimonio
+Arsenico
+Piombo
+Cadmio
+Cromo (VI)
+Rame
+Nichel
+Mercurio
+Argento
+Zinco
+
+50 mg Sb/kg
+50 mg As/kg
+1000 mg Pb/kg
+20 mg Cd/kg
+100 mg CrVI/kg
+1000 mg Cu/kg
+1000 mg Ni/kg
+5 mg Hg/kg
+500 mg Ag/kg
+2000 mg Zn/kg
+
+Organiche
+Idrocarburi clorurati volatili (VCHC)*
+Bifenili policlorurati (PCB)**
+Idrocarburi alifatici da C5 fino a C10***
+Idrocarburi alifatici C11–C40
+Idrocarburi monociclici aromatici (BTEX)****
+Benzene
+Idrocarburi policiclici aromatici (PAH)*****
+Benzo(a)pirene
+
+1 mg/kg
+1 mg/kg
+5 mg/kg
+500 mg/kg
+500 mg/kg
+1 mg/kg
+100 mg/kg
+10 mg/kg
+
+∑7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene,
+1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per)
+**
+∑6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180
+***
+Idrocarburi da ∑C5 a C10: superficie cromatogramma FID tra n-pentano e n-decano,
+moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX
+**** ∑6BTEX: benzene, toluolo, etilbenzene, o-xilolo, m-xilolo, p-xilolo
+***** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,
+antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene,
+indeno[1,2,3-c,d]pirene
+*
+
+17
+
+814.680
+
+18
 
 Protezione dell’equilibrio ecologico
