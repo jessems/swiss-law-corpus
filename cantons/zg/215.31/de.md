@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.31"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111664/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20758"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 20
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.31
 b) übt die Vermessungsaufsicht aus unter der Leitung einer patentierten
@@ -125,7 +125,7 @@ sorgt für deren zeitliche und sachliche Umsetzung.
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.31
 §9
@@ -146,14 +146,18 @@ Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer ein.
 Sie hält das Verhandlungsergebnis protokollarisch fest und orientiert die
 Parteien über die damit verbundenen Rechtsfolgen.
 3
-Über Einsprachen gegen Flur-, Orts- und Geländenamen entscheidet die
-Nomenklaturkommission unter Vorbehalt des Interventionsrechts der Bundesstellen (Art. 4 V über Orts-, Gemeinde- und Stationsnamen) endgültig.
-
+…2)
+§ 10bis 3)
+Rechtsschutz gegen Entscheide
+der Nomenklaturkommission
+1
+Der Rechtsschutz gegen Entscheide der Nomenklaturkommission richtet sich nach dem Verwaltungsrechtspflegegesetz.
+2
+Gegen Entscheide der Nomenklaturkommission kann Einsprache erhoben werden.
 § 11
 Flächenänderung von Liegenschaften
 Ändert das Flächenmass von Liegenschaften ohne Grenzveränderung, ist
 das neue Mass im Grundbuch einzutragen. Das Grundbuch- und Vermessungsamt1) teilt das neue Flächenmass den Eigentümerinnen und Eigentümern von Grundstücken im Sinne von Art. 655 ZGB mit.
-
 § 12
 Genehmigung und Anerkennung
 1
@@ -161,12 +165,14 @@ Die Direktion des Innern genehmigt die Erneuerung gestützt auf den
 Verifikationsbericht der kantonalen Vermessungsaufsicht.
 2
 Sie veranlasst die Anerkennung des Vermessungswerks durch den Bund.
-
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
+Aufgehoben durch Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
+3)
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
 1)
+2)
 
 4
-
-Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 
 215.31
 4. Abschnitt
@@ -200,7 +206,7 @@ die Nachführung benötigt werden. Es melden namentlich
 Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.31
 a) die gemeindlichen Baubehörden: Bau- und Abbruchbewilligungen, sowie
@@ -282,7 +288,7 @@ Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 20
 GS 25, 149 (BGS 215.315)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 215.31
 6. Abschnitt
