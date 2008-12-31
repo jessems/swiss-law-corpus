@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2008)
+vom 23. November 2005 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -49,10 +49,7 @@ d.
 
 die Beförderung von Primärprodukten zum Erstabnehmer.
 
-3 Die
-
-Primärproduktion im Jagd- und Fischereibereich wird in der Verordnung
-vom 23. November 20053 über das Schlachten und die Fleischkontrolle geregelt.
+3 …3
 
 Art. 2
 
@@ -61,8 +58,7 @@ Begriffe
 In dieser Verordnung gelten die folgenden Begriffe:
 a.
 
-Primärproduktion: die Erzeugung, die Aufzucht und der Anbau von Primärprodukten einschliesslich das Ernten, das Melken und die Aufzucht und
-Haltung landwirtschaftlicher Nutztiere vor dem Schlachten.
+Primärproduktion: die Erzeugung, die Aufzucht und der Anbau von Primärprodukten einschliesslich das Ernten, das Melken und die Aufzucht und Haltung landwirtschaftlicher Nutztiere vor dem Schlachten.
 
 b.
 
@@ -76,7 +72,8 @@ SR 817.0
 2
 SR 910.1
 3
-SR 817.190
+Aufgehoben durch Ziff. II der V vom 29. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 5169).
 
 1
 
@@ -277,8 +274,7 @@ Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem
 Bundesamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
 Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhören der
 der zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
-Vorbehalten bleibt Artikel 16 der Milchqualitätsverordnung vom 23. November
-20059.
+Vorbehalten bleibt Artikel 16 der Milchqualitätsverordnung vom 23. November 20059.
 
 2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
 

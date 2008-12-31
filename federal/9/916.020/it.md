@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 1° gennaio 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
@@ -48,11 +48,8 @@ d.
 
 al trasporto di prodotti primari per la consegna al primo acquirente.
 
-3 La
+3 …3
 
-produzione primaria nei settori della caccia e della pesca è disciplinata
-dall’ordinanza del 23 novembre 20053 concernente la macellazione di animali e il
-controllo delle carni.
 Art. 2
 
 Definizioni
@@ -73,7 +70,7 @@ RS 817.0
 2
 RS 910.1
 3
-RS 817.190
+Abrogato dal n. II dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
 
 1
 
