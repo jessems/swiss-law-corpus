@@ -3,149 +3,130 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/76604/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/76610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "pdf"
 ---
 
 113.111
-Gesetz über die politischen Rechte
-(GpR)
-vom 22. September 1996 (Stand 1. Mai 2007)
+Gesetz über die politischen Rechte (GpR)
+Vom 22. September 1996 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
-1
-gestützt auf Artikel 25 ff. der Kantonsverfassung vom 8. Juni 1986 )
+gestützt auf Artikel 25 ff. der Kantonsverfassung vom 8. Juni 1986 1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 26. Juni 1995 und vom 1. April 1996
 beschliesst:
-Erster Titel
 
-Geltungsbereich und Gegenstand des Gesetzes
-§ 1.
+1. Geltungsbereich und Gegenstand des
+Gesetzes
+§ 1
 I. Wahlen und Abstimmungen
 1
-Das Gesetz findet Anwendung auf alle kantonalen, regionalen und
-kommunalen Volkswahlen und -abstimmungen. Als regional gelten
-Volkswahlen und -abstimmungen in Amteien, Bezirken, Kreisen und
-Zweckverbänden.
+Das Gesetz findet Anwendung auf alle kantonalen, regionalen und kommunalen Volkswahlen und -abstimmungen. Als regional gelten Volkswahlen und -abstimmungen in Amteien, Bezirken, Kreisen und Zweckverbänden.
 2
 Auf die eidgenössischen Volkswahlen und -abstimmungen ist das Gesetz
 anwendbar, soweit die Bundesgesetzgebung nicht etwas anderes vorsieht.
 3
 Sinngemäss ergänzende Anwendung findet das Gesetz auf kommunale
-Wahlen und Abstimmungen, die an der Gemeindeversammlung und in
-den Gemeindebehörden stattfinden.
-2
-
-§ 2.
-II. Volksinitiative, Volksauftrag ) und fakultatives Referendum
+Wahlen und Abstimmungen, die an der Gemeindeversammlung und in den
+Gemeindebehörden stattfinden.
+§ 2
+II. Volksinitiative, Volksauftrag 2) und fakultatives Referendum
 1
 Das Gesetz regelt das Zustandekommen
-3
-a) der Volksinitiative und Volksauftrag ) nach den Artikeln 29-34 der
+a)
+der Volksinitiative und Volksauftrag nach den Artikeln 29-34 der
 Kantonsverfassung (KV);
-b) des fakultativen Referendums nach Artikel 36 KV;
-c) des Begehrens auf Abberufung des Kantonsrates oder des Regierungsrates nach Artikel 28 KV
+b)
+des fakultativen Referendums nach Artikel 36 KV;
+c)
+des Begehrens auf Abberufung des Kantonsrates oder des Regierungsrates nach Artikel 28 KV.
 2
 Es regelt ferner die Abstimmung über solche Begehren sowie die Durchführung von Vernehmlassungen nach Artikel 39 KV.
 
-________________
-1
-
-)
-)
-)
-
-2
-3
+1)
+2)
 
 BGS 111.1.
-Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
+Bezeichnung im ganzen Erlass Fassung vom 03.09.2003 (WoV-Gesetz).
+
+GS 93, 1060
 
 1
 
 113.111
-Zweiter Titel
-1. Abschnitt
-
-Die Stimmfähigkeit
-§ 3.
+2.
+2.1. Die Stimmfähigkeit
+§ 3
 I. Begriff
+1
 Stimmfähig sind Schweizerinnen und Schweizer, die das 18. Altersjahr
 vollendet haben und von der Stimmfähigkeit nicht ausgeschlossen sind.
-§ 4.
+§ 4
 II. Ausschluss
-Von der Stimmfähigkeit ist ausgeschlossen, wer wegen Geisteskrankheit
-oder Geistesschwäche entmündigt wurde (Art. 369 des Schweizerischen
 1
-Zivilgesetzbuches vom 10. Dezember 1907). )
-2. Abschnitt
+Von der Stimmfähigkeit ist ausgeschlossen, wer wegen Geisteskrankheit
+oder Geistesschwäche entmündigt wurde (Art. 369 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907)1).
 
-Die Stimmberechtigung
-§ 5.
+2.2. Die Stimmberechtigung
+§ 5
 I. Allgemeine Regelung
 1
 Stimmberechtigt sind Stimmfähige, die tatsächlich am Orte wohnen und
-nicht anderswo im Stimmregister eingetragen sind:
-1. in der Einwohnergemeinde:
-Schweizer und Schweizerinnen, die ihre Schriften hinterlegt haben sowie niedergelassene Ausländer und Ausländerinnen, denen die Einwohnergemeinde das Stimmrecht gewährt hat;
-2. in der Bürgergemeinde:
-Ortsbürger und Ortsbürgerinnen, die sich angemeldet haben;
-3. in der Kirchgemeinde:
-die unter Ziffer 1 aufgeführten Einwohner und Einwohnerinnen des
-Kirchgemeindegebietes, die der betreffenden Konfession angehören;
-bei den niedergelassenen Ausländer und Ausländerinnen jedoch nur,
-wenn ihnen die Kirchgemeinde das Stimmrecht gewährt hat; wenn die
-Kirchgemeinde das Stimm- und Wahlrechtsalter gesenkt hat, diejenigen welche das 16. Altersjahr vollendet haben;
-4. in kantonalen Angelegenheiten:
-Schweizer und Schweizerinnen, welche in einer solothurnischen Ein2
-wohnergemeinde ihre Schriften hinterlegt haben. )
+nicht anderswo im Stimmregister eingetragen sind: 2)*
+a)
+in der Einwohnergemeinde: Schweizer und Schweizerinnen, die ihre
+Schriften hinterlegt haben sowie niedergelassene Ausländer und
+Ausländerinnen, denen die Einwohnergemeinde das Stimmrecht gewährt hat;
+b)
+in der Bürgergemeinde: Ortsbürger und Ortsbürgerinnen, die sich
+angemeldet haben;
+c)
+in der Kirchgemeinde: die unter Ziffer 1 aufgeführten Einwohner
+und Einwohnerinnen des Kirchgemeindegebietes, die der betreffenden Konfession angehören; bei den niedergelassenen Ausländer und
+Ausländerinnen jedoch nur, wenn ihnen die Kirchgemeinde das
+Stimmrecht gewährt hat; wenn die Kirchgemeinde das Stimm- und
+Wahlrechtsalter gesenkt hat, diejenigen welche das 16. Altersjahr
+vollendet haben;
+d)
+in kantonalen Angelegenheiten: Schweizer und Schweizerinnen,
+welche in einer solothurnischen Einwohnergemeinde ihre Schriften
+hinterlegt haben.
 2
 Das Stimmrechtsdomizil in eidgenössischen, in kantonalen und in regionalen Angelegenheiten befindet sich in der Einwohnergemeinde, in welcher der oder die Stimmfähige stimmberechtigt ist (politischer Wohnsitz).
-
-________________
+§ 6
+II. Auslandschweizer und Auslandschweizerinnen
 1
-
-)
-)
-
+Wer nach dem Bundesgesetz über die politischen Rechte der Auslandschweizer befugt ist, die politischen Rechte in Bundesangelegenheiten auszuüben, kann diese auch in kantonalen Belangen ausüben.
 2
+Voraussetzungen und Verfahren richten sich nach dem Bundesgesetz
+über die politischen Rechte der Auslandschweizer und nach diesem Gesetz.
+1)
+2)
 
 2
 
 SR 210.
-§ 5 Absatz 1 Fassung vom 26. Januar 2005.
+Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 113.111
-§ 6.
-II. Auslandschweizer und Auslandschweizerinnen
-Wer nach dem Bundesgesetz über die politischen Rechte der Auslandschweizer befugt ist, die politischen Rechte in Bundesangelegenheiten
-auszuüben, kann diese auch in kantonalen Belangen ausüben.
-2
-Voraussetzungen und Verfahren richten sich nach dem Bundesgesetz
-über die politischen Rechte der Auslandschweizer und nach diesem Gesetz.
-1
-
-§ 7.
+§ 7
 Die Wählbarkeit
 1
 Mit Ausnahme der Auslandschweizer und Auslandschweizerinnen ist
 wählbar, wer stimmberechtigt ist.
 2
 Besondere Wählbarkeitsvoraussetzungen bleiben vorbehalten.
-Dritter Titel
 
-Die Wahl- und Abstimmungsorganisation
-1. Abschnitt
-
-Das Stimmregister
-§ 8.
+3. Die Wahl- und Abstimmungsorganisation
+3.1. Das Stimmregister
+§ 8
 I. Definition
+1
 Das Stimmregister ist ein Verzeichnis der Stimmberechtigten.
-§ 9.
+§ 9
 II. Führung und Nachführung
 1
 Jede Gemeinde führt ein Stimmregister.
@@ -154,7 +135,8 @@ Im Stimmregister sind auch die bei der zuständigen Schweizer Vertretung
 immatrikulierten und für die Wahrnehmung der politischen Rechte angemeldeten Auslandschweizer und Auslandschweizerinnen aufzunehmen.
 3
 Das Stimmregister ist laufend nachzuführen.
-§ 10. III. Abklärung der Stimmberechtigung
+§ 10
+III. Abklärung der Stimmberechtigung
 1
 Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung von Amtes wegen zu prüfen.
 2
@@ -163,29 +145,32 @@ nicht an einem anderen Ort, wo der Heimatschein oder ein Heimatausweis
 deponiert ist, im Stimmregister eingetragen sind.
 3
 Bestehen beim Wahlbüro begründete Zweifel oder werden Tatsachen
-geltend gemacht, die den Ausschluss von der Stimmberechtigung bewirken könnten, verlangt es schriftliche Beweise.
-§ 11. IV. Öffentlichkeit
+geltend gemacht, die den Ausschluss von der Stimmberechtigung bewirken
+könnten, verlangt es schriftliche Beweise.
+§ 11
+IV. Öffentlichkeit
 1
-Das Stimmregister steht den Stimmberechtigten während des ganzen
-Jahres zu den vom Gemeinderat festgesetzten und publizierten Zeiten zur
-Einsichtnahme offen.
+Das Stimmregister steht den Stimmberechtigten während des ganzen Jahres zu den vom Gemeinderat festgesetzten und publizierten Zeiten zur Einsichtnahme offen.
+2
+Nicht öffentlich sind Kopien des Stimmregisters, die als Grundlage für die
+Stimmkontrolle und die Stimmrechtsbescheinigungen zu Initiativen, Referenden und Volksaufträgen verwendet werden.
+§ 12
+V. Datenschutz
+1
+Angaben für die Stimmkontrolle und die Stimmrechtsbescheinigungen zu
+Initiativen, Referenden und Volksaufträgen sind zu vernichten, wenn sie
+für die amtliche Bearbeitung nicht mehr benötigt werden.
+§ 13
+VI. Schliessung des Stimmregisters
+1
+Am Vortag zum Urnengang wird das Stimmregister geschlossen.
 
 3
 
 113.111
-2
-
-Nicht öffentlich sind Kopien des Stimmregisters, die als Grundlage für die
-Stimmkontrolle und die Stimmrechtsbescheinigungen zu Initiativen, Refe1
-renden und Volksaufträgen ) verwendet werden.
-§ 12. V. Datenschutz
-Angaben für die Stimmkontrolle und die Stimmrechtsbescheinigungen zu
-2
-Initiativen, Referenden und Volksaufträgen ) sind zu vernichten, wenn sie
-für die amtliche Bearbeitung nicht mehr benötigt werden.
-§ 13. VI. Schliessung des Stimmregisters
-Am Vortag zum Urnengang wird das Stimmregister geschlossen.
-§ 14. VII. Stimmabgabe bei fehlendem Eintrag und bei Zuzug
+§ 14
+VII. Stimmabgabe bei fehlendem Eintrag und bei Zuzug
+1
 Will eine Person, die im Stimmregister nicht eingetragen ist, ihr Stimmrecht am Abstimmungs- oder an einem Vortag geltend machen, hat sie ihr
 Begehren dem Wahlbüro zu unterbreiten und zu begründen. Das gleiche
 gilt, wenn die Stimmberechtigung einer Person bestritten wird.
@@ -195,12 +180,9 @@ die briefliche Stimmabgabe in einer Gemeinde zuziehen, haben sich
 schriftlich darüber auszuweisen, dass sie ihr Stimmrecht für den betreffenden Urnengang am bisherigen Wohnort noch nicht ausgeübt haben.
 3
 Das Wahlbüro entscheidet ohne Verzug.
-1
 
-2. Abschnitt
-
-Die Wahlbüros
-§ 15.
+3.2. Die Wahlbüros
+§ 15
 
 I. Gemeindewahlbüros
 1. Bestand
@@ -208,32 +190,23 @@ I. Gemeindewahlbüros
 Jede Einwohner-, Bürger- und Kirchgemeinde hat mindestens ein Wahlbüro zu bestellen.
 2
 Eine Bürger- oder Kirchgemeinde kann im Einverständnis mit der Einwohnergemeinde deren Wahlbüro anerkennen.
-§ 16. 2. Aufgaben
+§ 16
+2. Aufgaben
+1
 Die Gemeindewahlbüros überwachen die Stimmabgabe und ermitteln die
 Resultate der Urnengänge in den Gemeinden.
-§ 17. 3. Mitgliederzahl
+§ 17
+3. Mitgliederzahl
 1
 Die Wahlbüros bestehen aus mindestens 3 Mitgliedern und 2 Ersatzmitgliedern. Die Zahl der Mitglieder und Ersatzmitglieder kann in der Gemeindeordnung höher festgelegt werden.
 2
 Der Präsident oder die Präsidentin des Wahlbüros kann
-a) für grosse Auszählarbeiten Stimmberechtigte der Gemeinde einsetzen;
-________________
-1
-
-)
-)
-
-2
-
-4
-
-Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
-
-113.111
-b) das Wahlbüro aus dem Kreis der Stimmberechtigten ergänzen, wenn
+a)
+für grosse Auszählarbeiten Stimmberechtigte der Gemeinde einsetzen;
+b)
+das Wahlbüro aus dem Kreis der Stimmberechtigten ergänzen, wenn
 dieses nicht vollzählig ist.
-§ 18.
+§ 18
 
 4. Konstituierung
 Einberufung
@@ -243,14 +216,19 @@ Das Wahlbüro konstituiert sich selbst. Es wird vom Präsidenten oder von
 der Präsidentin einberufen.
 2
 Kandidaten oder Kandidatinnen können nicht als Mitglieder der Wahlbüros amten.
-§ 19. 5. Beachtung der Rechtsnormen
+§ 19
+5. Beachtung der Rechtsnormen
 1
 Das Wahlbüro wahrt das Wahl- und Stimmgeheimnis und ist verantwortlich für die Einhaltung der Gesetzesbestimmungen.
+
+4
+
+113.111
+Werden seine Anordnungen nicht respektiert, hat es nötigenfalls die Polizei um Hilfe anzugehen. Die Polizeiorgane sind zur Hilfeleistung verpflichtet. Falls ein Straftatbestand vorliegt, hat das Wahlbüro Strafanzeige einzureichen.
 2
-Werden seine Anordnungen nicht respektiert, hat es nötigenfalls die
-Polizei um Hilfe anzugehen. Die Polizeiorgane sind zur Hilfeleistung verpflichtet. Falls ein Straftatbestand vorliegt, hat das Wahlbüro Strafanzeige
-einzureichen.
-§ 20. II. Gemeindezentralwahlbüros
+
+§ 20
+II. Gemeindezentralwahlbüros
 1
 Gemeinden mit mehreren Wahlbüros bestellen ein Gemeindezentralwahlbüro. Dieses stellt anhand der Wahl- und Abstimmungsprotokolle der
 verschiedenen Wahlbüros das Ergebnis der Gemeinde fest.
@@ -259,257 +237,241 @@ Die §§ 17-19 sind auf das Gemeindezentralwahlbüro analog anwendbar.
 3
 Der Gemeinderat kann die Funktionen des Zentralwahlbüros einem
 Wahlbüro übertragen.
-§ 21. III. Regionale Wahlbüros
+§ 21
+III. Regionale Wahlbüros
 1
-Die Oberämter amten als regionale Wahlbüros. Sie ermitteln die Ergebnisse der eidgenössischen, kantonalen und regionalen Wahlen und Abstimmungen und erstellen die Wahl- und Abstimmungsprotokolle für den
-Bezirk, Kreis oder Zweckverband.
+Die Oberämter amten als regionale Wahlbüros. Sie ermitteln die Ergebnisse der eidgenössischen, kantonalen und regionalen Wahlen und Abstimmungen und erstellen die Wahl- und Abstimmungsprotokolle für den Bezirk, Kreis oder Zweckverband.
 2
 Die Oberämter können bei grossem Kontrollaufwand Stimmberechtigte
 der Amtei einsetzen.
-§ 22. IV. Kantonales Wahlbüro
+§ 22
+IV. Kantonales Wahlbüro
+1
 Die Staatskanzlei amtet als kantonales Wahlbüro. Sie ermittelt die Ergebnisse der eidgenössischen und kantonalen Wahlen und Abstimmungen.
-§ 23. V. Aufsicht
+§ 23
+V. Aufsicht
 1
 Die Oberämter üben die Aufsicht über die Wahlbüros der Gemeinden
 aus. Sie sorgen dafür, dass die Tätigkeit der Wahlbüros reibungslos und
 ohne Verzögerung vor sich geht.
 2
 Die Staatskanzlei übt die Oberaufsicht aus.
-
-5
-
-113.111
-bis 1
-
-§ 23 . ) Elektronische und technische Hilfsmittel
+§ 23bis* Elektronische und technische Hilfsmittel
 1
 Der Kanton unterhält ein elektronisches Wahl- und Abstimmungssystem,
-mit welchem die Ergebnisse der Wahlen und Abstimmungen ermittelt
-werden.
+mit welchem die Ergebnisse der Wahlen und Abstimmungen ermittelt werden.
 2
 Die Wahlbüros verwenden dieses System für alle eidgenössischen, kantonalen und regionalen Urnenwahlen und -abstimmungen.
 3
 Die Gemeinden sind berechtigt, dieses System auch für kommunale
 Wahlen und Abstimmungen einzusetzen.
 4
-Die Staatskanzlei bewilligt den Einsatz technischer Geräte für die Ermittlung der Ergebnisse. Sie kann die Bewilligung mit bestimmten Auflagen verbinden.
-3. Abschnitt
+Die Staatskanzlei bewilligt den Einsatz technischer Geräte für die Ermittlung der Ergebnisse. Sie kann die Bewilligung mit bestimmten Auflagen
+verbinden.
 
-Das Wahllokal
+3.3. Das Wahllokal
+§ 24
 1
-
-§ 24.
 Die Gemeinden haben für jedes Wahlbüro ein Wahllokal einzurichten.
 2
 Das Wahllokal muss ungehindert betreten werden können.
-4. Abschnitt
 
-Die Wahlzellen
-§ 25. Im Wahllokal ist mindestens eine Wahlzelle aufzustellen oder ein
-Raum zu bezeichnen, in dem die Stimmberechtigten ihre Wahl- oder
-Stimmzettel ungestört und unter Wahrung des Stimmgeheimnisses ausfüllen können.
-5. Abschnitt
+5
 
-Die Wahlurnen
-§ 26. Obligatorium
+113.111
+3.4. Die Wahlzellen
+§ 25
+1
+Im Wahllokal ist mindestens eine Wahlzelle aufzustellen oder ein Raum
+zu bezeichnen, in dem die Stimmberechtigten ihre Wahl- oder Stimmzettel
+ungestört und unter Wahrung des Stimmgeheimnisses ausfüllen können.
+
+3.5. Die Wahlurnen
+§ 26
+Obligatorium
+1
 Für sämtliche Wahlen und Abstimmungen nach diesem Gesetz sind Urnen
 zu verwenden.
 
-________________
-1
-
-)
-
-6
-
-bis
-
-§ 23 eingefügt am 6. Dezember 2006.
-
-113.111
-6. Abschnitt
-
-Die Stimmrechtsausweise
-§ 27. I. Legitimation
+3.6. Die Stimmrechtsausweise
+§ 27
+I. Legitimation
 1
 Der Stimmrechtsausweis berechtigt zur Teilnahme am Urnengang, für
 den er ausgestellt wurde.
 2
 Er ist bei der Stimmabgabe abzugeben.
-§ 28. II. Zustellung und Aufdruck
+§ 28
+II. Zustellung und Aufdruck
 1
 Die Gemeinden stellen die Stimmrechtsausweise den Stimmberechtigten
 vor jedem Urnengang zu.
 2
-Wird das Stimmrecht nach § 14 anerkannt, stellt das Wahlbüro einen
-provisorischen Stimmrechtsausweis aus.
+Wird das Stimmrecht nach § 14 anerkannt, stellt das Wahlbüro einen provisorischen Stimmrechtsausweis aus.
 3
 Die Staatskanzlei erlässt Weisungen über die Stimmrechtsausweise.
-bis 1
-
-§ 28 . ) Verlust von Stimmrechtsausweisen
+§ 28bis* Verlust von Stimmrechtsausweisen
 1
 Bei Verlust eines Stimmrechtsausweises kann bei der Gemeindeverwaltung ein Ersatzausweis verlangt werden.
 2
 Der Ersatzausweis wird nur der stimmberechtigten Person gegen Identitätsnachweis ausgehändigt.
 3
-Die Gemeindeverwaltung übergibt dem Wahlbüro vor der Wahl oder
-Abstimmung eine Liste mit den Namen jener Stimmberechtigten, welche
+Die Gemeindeverwaltung übergibt dem Wahlbüro vor der Wahl oder Abstimmung eine Liste mit den Namen jener Stimmberechtigten, welche
 einen Ersatzausweis erhalten haben.
-2
 
-Wahl- und Stimmmaterial )
-ter 3
-
-§ 28 . ) Aufbewahren von Wahl- und Stimmmaterial
+3.7. Wahl- und Stimmmaterial*
+§ 28ter* Aufbewahren von Wahl- und Stimmmaterial
+1
 Die Gemeindeverwaltung bewahrt Blanko-Stimmrechtsausweise, leere
 Zustellkuverts sowie Wahl- und Stimmzettel in einem verschlossenen Archivraum oder Kasten auf, zu welchem nur die in der Sache zuständigen
 Personen Zugang haben.
-Vierter Titel
 
-Die Wahlarten
-§ 29. Die Wahlen (Kantons-, Regional- und Gemeindewahlen) erfolgen
-nach dem Majorzverfahren (Mehrheitsprinzip), sofern sie nicht auf Grund
-der Kantonsverfassung oder besonderer gesetzlicher Vorschriften nach
-dem Proporzverfahren (Verhältniswahlprinzip) vorzunehmen sind.
-________________
+6
+
+4. Die Wahlarten
+
+113.111
+
+§ 29
 1
+Die Wahlen (Kantons-, Regional- und Gemeindewahlen) erfolgen nach
+dem Majorzverfahren (Mehrheitsprinzip), sofern sie nicht auf Grund der
+Kantonsverfassung oder besonderer gesetzlicher Vorschriften nach dem
+Proporzverfahren (Verhältniswahlprinzip) vorzunehmen sind.
 
-)
-)
-3
-)
+5. Die Vorbereitung der Wahlen und
+Abstimmungen
+5.1. Die Ansetzung der Wahl- und Abstimmungstage und
+die Einberufung der Stimmberechtigten
+§ 30
+I. Zuständigkeit
+1
+Die Ansetzung der Wahl- und Abstimmungstage und die Einberufung der
+Stimmberechtigten erfolgt:
+a)
+durch den Regierungsrat für die:
+1.
+eidgenössischen Ergänzungs- und Ersatzwahlen;
+2.
+kantonalen, regionalen und kommunalen Erneuerungswahlen;
+3.
+kantonalen Ersatzwahlen;
+4.
+kantonalen Abstimmungen.
+b)
+durch den Vorsteher oder die Vorsteherin des Oberamtes für die:
+1.
+regionalen Ersatzwahlen;
+2.
+regionalen Abstimmungen.
+c)
+durch den Gemeinderat für die:
+1.
+kommunalen Ersatzwahlen;
+2.
+kommunalen Abstimmungen.
 2
-
-bis
-
-§ 28 eingefügt am 28. Januar 2004.
-Titel eingefügt am 28. Januar 2004.
-ter
-§ 28 eingefügt am 28. Januar 2004.
+Die Staatskanzlei bewilligt Gesuche um Verschiebung von Erneuerungswahlen.
+§ 31
+II. Fristen
+1
+Die Stimmberechtigten sind vor dem Wahl- oder Abstimmungstag spätestens einzuberufen:
+a)
+bei Nationalratswahlen am 11. letzten, bei den übrigen Proporzwahlen am 9. letzten Samstag;
+b)* bei Majorzwahlen zum ersten Wahltag am 7. letzten Samstag;
+gleichzeitig mit dem ersten Wahlgang ist der zweite Wahlgang anzusetzen. Der zweite Wahlgang findet frühestens 4 Wochen nach
+dem ersten Wahlgang statt;
+c)
+bei eidgenössischen, kantonalen und kommunalen Abstimmungen
+am 6. letzten Samstag.
 
 7
 
 113.111
-Fünfter Titel
-
-Die Vorbereitung der Wahlen und
-Abstimmungen
-1. Abschnitt
-
-Die Ansetzung der Wahl- und Abstimmungstage und die
-Einberufung der Stimmberechtigten
-§ 30. I. Zuständigkeit
-1
-Die Ansetzung der Wahl- und Abstimmungstage und die Einberufung der
-Stimmberechtigten erfolgt:
-a) durch den Regierungsrat für die:
-1. eidgenössischen Ergänzungs- und Ersatzwahlen;
-2. kantonalen, regionalen und kommunalen Erneuerungswahlen;
-3. kantonalen Ersatzwahlen;
-4. kantonalen Abstimmungen.
-b) durch den Vorsteher oder die Vorsteherin des Oberamtes für die:
-1. regionalen Ersatzwahlen;
-2. regionalen Abstimmungen.
-c) durch den Gemeinderat für die:
-1. kommunalen Ersatzwahlen;
-2. kommunalen Abstimmungen.
-2
-Die Staatskanzlei bewilligt Gesuche um Verschiebung von Erneuerungswahlen.
-§ 31. II. Fristen
-Die Stimmberechtigten sind vor dem Wahl- oder Abstimmungstag spätestens einzuberufen:
-a) bei Nationalratswahlen am 11. letzten, bei den übrigen Proporzwahlen
-am 9. letzten Samstag;
-b) bei Majorzwahlen zum ersten Wahltag am 7. letzten Samstag; gleichzeitig mit dem ersten Wahlgang ist der zweite Wahlgang anzusetzen.
-Der zweite Wahlgang findet frühestens 4 Wochen nach dem ersten
-Wahlgang statt1);
-c) bei eidgenössischen, kantonalen und kommunalen Abstimmungen am
-6. letzten Samstag.
-§ 32. III. Publikation
+§ 32
+III. Publikation
 1
 Mit der Einberufung der Stimmberechtigten sind zu veröffentlichen :
-a) Art, Zeit und Ort der Wahl oder Abstimmung;
-________________
-1
-
-)
-
-8
-
-§ 31 litera b Satz 2 Fassung vom 28. Januar 2004.
-
-113.111
-b) das Anmeldeverfahren;
-c) die Eingabefristen für das Wahlmaterial der Parteien;
-d) das Datum der Zustellung des Wahl- und Abstimmungsmaterials an die
-Stimmberechtigten;
-e) die Frist, während der brieflich gestimmt werden kann;
-f) bei Kantonsratswahlen: die vom Kantonsrat festgestellte Zahl der Sitze
-in den einzelnen Bezirken.
+a)
+Art, Zeit und Ort der Wahl oder Abstimmung;
+b)
+das Anmeldeverfahren;
+c)
+die Eingabefristen für das Wahlmaterial der Parteien;
+d)
+das Datum der Zustellung des Wahl- und Abstimmungsmaterials an
+die Stimmberechtigten;
+e)
+die Frist, während der brieflich gestimmt werden kann;
+f)
+bei Kantonsratswahlen: die vom Kantonsrat festgestellte Zahl der
+Sitze in den einzelnen Bezirken.
 2
 Bei den Gesamterneuerungswahlen sind sämtliche Termine mindestens 3
 Monate vor der ersten Wahl anzuzeigen.
-§ 33. IV. Zweiter Wahlgang bei Majorzwahlen
+§ 33
+IV. Zweiter Wahlgang bei Majorzwahlen
+1
 Die Behörde oder Amtsstelle, welche den ersten Wahlgang angeordnet
 hat, erlässt die Einberufung zum zweiten.
-2. Abschnitt
 
-Das Anmeldeverfahren
-§ 34.
+5.2. Das Anmeldeverfahren
+§ 34
 
 I. Proporzwahlen
 1. Eingabestelle und Wahlanmeldeschluss
 1
-Die Wahlvorschläge müssen jeweils bis 17.00 Uhr eintreffen;
-a) bei der Staatskanzlei spätestens am 9. letzten Montag vor dem Wahltag für die Nationalratswahlen;
-b) beim Oberamt nach dem veröffentlichten Wahlkalender, spätestens
+Die Wahlvorschläge müssen jeweils bis 17 00 Uhr eintreffen;
+a)
+bei der Staatskanzlei spätestens am 9. letzten Montag vor dem
+Wahltag für die Nationalratswahlen;
+b)
+beim Oberamt nach dem veröffentlichten Wahlkalender, spätestens
 aber am 7. letzten Montag für die Kantonsratswahlen und die regionalen Wahlen;
-c) bei der Gemeindeverwaltung nach dem veröffentlichten Wahlkalender, spätestens aber am 7. letzten Montag für die kommunalen Wahlen.
+c)
+bei der Gemeindeverwaltung nach dem veröffentlichten Wahlkalender, spätestens aber am 7. letzten Montag für die kommunalen
+Wahlen.
 2
-Es dürfen sich nur Kandidaten und Kandidatinnen an der Wahl beteiligen, die innert der Frist angemeldet worden sind.
+Es dürfen sich nur Kandidaten und Kandidatinnen an der Wahl beteili gen, die innert der Frist angemeldet worden sind.
 3
 Die Staatskanzlei kann die Fristen für das Anmelde- und Bereinigungsverfahren dem Bundesrecht anpassen.
-§ 35.
+§ 35
 
 2. Wahlvorschläge
 a) Anzahl Namen
+1
 Ein Wahlvorschlag enthält höchstens so viele Namen wählbarer Personen
 wie im Wahlkreis Sitze zu vergeben sind, und keinen Namen mehr als
 zweimal. Enthält ein Wahlvorschlag zu viele Namen, werden die überzähligen am Schluss der Liste gestrichen.
-§ 36. b) Angaben/Annahme des Wahlvorschlages
+§ 36
+b) Angaben/Annahme des Wahlvorschlages
 1
-1
-Die Wahlvorschläge enthalten: Familien- und Vornamen, Geburtsdatum ),
-Beruf, Wohnadresse und Heimatort der Vorgeschlagenen.
-________________
-1
-
-)
-
-Fassung vom 28. Januar 2004.
-
-9
-
-113.111
+Die Wahlvorschläge enthalten: Familien- und Vornamen, Geburtsdatum,
+Beruf, Wohnadresse und Heimatort der Vorgeschlagenen.*
 2
-
 Jede vorgeschlagene Person hat schriftlich zu bestätigen, dass sie den
 Wahlvorschlag annimmt. Fehlt die Bestätigung, wird ihr Name gestrichen.
-§ 37. c) Bezeichnung
+8
+
+113.111
+§ 37
+c) Bezeichnung
+1
 Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von andern
 Wahlvorschlägen geeignete Bezeichnung tragen.
-§ 38. d) Unterzeichnungsquoren
+§ 38
+d) Unterzeichnungsquoren
 1
 Jeder Wahlvorschlag muss handschriftlich von einer Mindestzahl Stimmberechtigter mit politischem Wohnsitz im Wahlkreis unterzeichnet sein.
 Die Mindestzahl beträgt 2mal soviel als im Wahlkreis Sitze zu vergeben
 sind. Das Unterzeichnungsquorum gilt nicht für Parteien, welche bei den
 letzten Nationalratswahlen vom Beibringen der Unterschriften dispensiert
-1
-waren. )
+waren.*
 2
 Ein Stimmberechtigter oder eine Stimmberechtigte darf nicht mehr als
 einen Wahlvorschlag unterzeichnen. Die Unterschrift kann nach der Einreichung des Wahlvorschlages nicht mehr zurückgezogen werden.
-§ 39. e) Vertretung des Wahlvorschlages
+§ 39
+e) Vertretung des Wahlvorschlages
 1
 Die unterzeichnenden Personen haben eine Vertretung und eine Stellvertretung zu bezeichnen. Verzichten sie darauf, so gelten die erst- und die
 zweitunterzeichnende Person als Vertretung und Stellvertretung.
@@ -517,10 +479,12 @@ zweitunterzeichnende Person als Vertretung und Stellvertretung.
 Die Vertretung und, wenn diese verhindert ist, die Stellvertretung, sind
 berechtigt und verpflichtet, im Namen der unterzeichnenden Personen die
 zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
-§ 40. f) Formular
+§ 40
+f) Formular
+1
 Für die Einreichung von Wahlvorschlägen ist das von der Staatskanzlei zur
 Verfügung gestellte Formular zu verwenden.
-§ 41.
+§ 41
 
 II. Majorzwahlen
 1. Vakante Stelle
@@ -534,48 +498,42 @@ Wahlgang.
 3
 Die Anmeldefrist ist spätestens auf den 5. letzten Montag, 17.00 Uhr, vor
 dem Wahltag anzusetzen.
-§ 42. b) Wiederholte Ausschreibung
+§ 42
+b) Wiederholte Ausschreibung
+1
 Die Ausschreibung darf wiederholt werden, wenn sie kein genügendes
 Ergebnis gezeitigt hat.
+§ 43
 
-________________
+c) Form der Anmeldungen, Unterzeichnungsquoren und Eingabestelle
 1
-
-)
-
-10
-
-§ 38 Absatz 1 dritter Satz angefügt am 28. Januar 2004.
+Für eine Majorzwahl kann pro Person nur ein Wahlvorschlag eingereicht
+werden; alle weiteren Wahlvorschläge sind ungültig. Die Anmeldungen erfolgen schriftlich und enthalten: Familien- und Vornamen, Geburtsdatum,
+Beruf, Wohnadresse und Heimatort. Sie müssen datiert, vom Kandidaten
+oder von der Kandidatin sowie von weiteren Stimmberechtigten mit politischem Wohnsitz im Wahlkreis unterzeichnet sein:*
+a)
+bei kantonalen Wahlen von mindestens 100 Stimmberechtigten;
+9
 
 113.111
-§ 43.
-
-c) Form der Anmeldungen, Unterzeichnungsquoren und
-Eingabestelle
-Für eine Majorzwahl kann pro Person nur ein Wahlvorschlag eingereicht
-1
-werden; alle weiteren Wahlvorschläge sind ungültig. ) Die Anmeldungen
-erfolgen schriftlich und enthalten: Familien- und Vornamen, Geburtsda2
-tum ), Beruf, Wohnadresse und Heimatort. Sie müssen datiert, vom Kandidaten oder von der Kandidatin sowie von weiteren Stimmberechtigten mit
-politischem Wohnsitz im Wahlkreis unterzeichnet sein:
-a) Bei kantonalen Wahlen von mindestens 100 Stimmberechtigten.
-b) Bei regionalen Wahlen von mindestens 20 Stimmberechtigten.
-c) Bei kommunalen Wahlen von mindestens 10 Stimmberechtigten.
+b)
+bei regionalen Wahlen von mindestens 20 Stimmberechtigten;
+c)
+bei kommunalen Wahlen von mindestens 10 Stimmberechtigten.
 2
 Ein Stimmberechtigter oder eine Stimmberechtigte darf nicht mehr als
 einen Wahlvorschlag für eine vakante Stelle unterzeichnen. Die Unterschrift kann nach der Einreichung des Wahlvorschlages nicht mehr zurückgezogen werden.
 3
 Die Anmeldungen sind für kantonale Majorzwahlen bei der Staatskanzlei, für regionale Wahlen beim Oberamt und für kommunale Wahlen bei
 der Gemeindeverwaltung einzureichen.
+§ 44
+d) Teilnahme an der Wahl
 1
-
-§ 44. d) Teilnahme an der Wahl
-Es dürfen sich nur Kandidaten und Kandidatinnen an der Wahl beteiligen,
-die sich innert der Frist angemeldet haben.
-§ 45. 2. Erneuerungswahlen
+Es dürfen sich nur Kandidaten und Kandidatinnen an der Wahl beteili gen, die sich innert der Frist angemeldet haben.
+§ 45
+2. Erneuerungswahlen
 1
-Liegt für Stellen mit besonderen Wählbarkeitsvoraussetzungen keine
-Demission vor, unterbleiben die Ausschreibung und das Anmeldeverfahren
+Liegt für Stellen mit besonderen Wählbarkeitsvoraussetzungen keine Demission vor, unterbleiben die Ausschreibung und das Anmeldeverfahren
 für den ersten Wahlgang. Teilnahmeberechtigt ist einzig der bisherige
 Stelleninhaber oder die bisherige Stelleninhaberin.
 2
@@ -584,16 +542,12 @@ zweiten Wahlgang auszuschreiben. Die §§ 41-44 sind anwendbar.
 3
 Sind besondere Wählbarkeitsvoraussetzungen nicht erforderlich, ist die
 Stelle oder das Amt auszuschreiben. Die §§ 41-44 sind anwendbar.
-3
-
-§ 46. ) 3. Zweiter Wahlgang
+§ 46* 3. Zweiter Wahlgang
 1
 Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und
-Kandidatinnen des ersten Wahlganges teil, welche mindestens 5% der
-gültigen Stimmen erhalten haben. Vorbehalten bleiben Absätze 2 und 3.
+Kandidatinnen des ersten Wahlganges teil, welche mindestens 5% der gültigen Stimmen erhalten haben. Vorbehalten bleiben Absätze 2 und 3.
 2
-Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis zum
-Mittwoch nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.
+Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis zum Mittwoch nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.
 3
 Zieht eine Person ihre Kandidatur zurück, können sich neue Kandidaten
 und Kandidatinnen zur Wahl anmelden. Die Anmeldung erfolgt nach § 43
@@ -602,78 +556,59 @@ der Eingabestelle einzureichen.
 4
 Steht keine Person mehr zur Wahl, hat die Einberufungsbehörde den
 Wahltag zu verschieben, einen Anmeldetermin für neue Kandidaten und
-Kandidatinnen festzusetzen und die Stimmberechtigten erneut zum zwei________________
-1
-
-)
-)
-)
-
-2
-3
-
-§ 43 Absatz 1 Satz 1 eingefügt am 28. Januar 2004.
-Fassung vom 28. Januar 2004.
-§ 46 Fassung vom 28. Januar 2004.
-
-11
-
-113.111
-ten Wahlgang einzuberufen. Die Anmeldung zur Wahl erfolgt nach § 43
+Kandidatinnen festzusetzen und die Stimmberechtigten erneut zum zweiten Wahlgang einzuberufen. Die Anmeldung zur Wahl erfolgt nach § 43
 und ist bis zum Anmeldetermin bei der Eingabestelle einzureichen.
-3. Abschnitt
 
-Die Bereinigung und Veröffentlichung der
+5.3. Die Bereinigung und Veröffentlichung der
 Wahlvorschläge
-§ 47.
+§ 47
 
 I. Proporzwahlverfahren
 1. Öffentliche Auflage
-Die Wahlvorschläge sind von der Eingabestelle öffentlich zur Einsicht
-aufzulegen.
+1
+Die Wahlvorschläge sind von der Eingabestelle öffentlich zur Einsicht aufzulegen.
 2
 Für die Erneuerungswahlen des Gemeinderates sind in allen Gemeinden
 Kopien der Wahllisten öffentlich aufzulegen.
-3
-Die Auflagefrist beginnt am Mittwochmorgen nach Ablauf der Eingabefrist und endet am darauffolgenden Freitag.
-1
+10
 
-§ 48. 2. Einwendungen
+113.111
+Die Auflagefrist beginnt am Mittwochmorgen nach Ablauf der Eingabefrist und endet am darauffolgenden Freitag.
+3
+
+§ 48
+2. Einwendungen
+1
 Einwendungen gegen die Wählbarkeit der vorgeschlagenen Kandidaten
 oder Kandidatinnen und gegen die Stimmberechtigung der Unterzeichnenden der Wahlvorschläge sind während der Auflagefrist bei der Eingabestelle schriftlich geltend zu machen.
-§ 49. 3. Behebung von Mängeln
+§ 49
+3. Behebung von Mängeln
 1
 Die Eingabestelle prüft die Wahlvorschläge und setzt nötigenfalls der
 Vertretung des Wahlvorschlages eine Frist zur Behebung der Mängel an.
 2
-Wird ein Mangel nicht fristgemäss behoben, ist der Wahlvorschlag ungültig. Betrifft der Mangel nur eine vorgeschlagene Person, wird lediglich
-deren Name gestrichen.
+Wird ein Mangel nicht fristgemäss behoben, ist der Wahlvorschlag ungültig. Betrifft der Mangel nur eine vorgeschlagene Person, wird lediglich deren Name gestrichen.
 3
 Steht der Name eines Vorgeschlagenen oder einer Vorgeschlagenen auf
 mehr als einem Wahlvorschlag eines Wahlkreises oder auf Wahlvorschlägen verschiedener Wahlkreise, so wird er von der Eingabestelle unverzüglich auf dem zweiten und den folgenden Wahlvorschlägen gestrichen.
 4
 Ab dem nächsten Montag nach Wahlanmeldeschluss, 17.00 Uhr, kann
 kein Wahlvorschlag mehr geändert werden.
-§ 50. 4. Ersatzvorschläge
+§ 50
+4. Ersatzvorschläge
 1
 Die Eingabestelle hat nach Ablauf der Eingabefrist der Vertretung der
 Wahlvorschläge vom Wegfall von Kandidaten oder Kandidatinnen unverzüglich Kenntnis zu geben und sie zum Ersatz aufzufordern.
 2
-Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass
-sie den Wahlvorschlag annehmen. Fehlt diese Bestätigung oder steht der
-betreffende Name schon auf einem anderen Wahlvorschlag oder ist die
-vorgeschlagene Person nicht wahlfähig, so wird der Ersatzvorschlag gestrichen.
+Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass sie
+den Wahlvorschlag annehmen. Fehlt diese Bestätigung oder steht der betreffende Name schon auf einem anderen Wahlvorschlag oder ist die vorgeschlagene Person nicht wahlfähig, so wird der Ersatzvorschlag gestrichen.
 3
 Gehen bis spätestens am nächsten Montag nach Wahlanmeldeschluss,
 17.00 Uhr, keine Ersatzvorschläge ein, bleiben nur die gültig Vorgeschlagenen in der Wahl.
-
-12
-
-113.111
 4
-
 Ein Ersatzvorschlag entfällt, wenn die vorgeschriebene Mindestzahl gültiger Unterschriften nicht erreicht ist.
-§ 51. 5. Die Listen und ihre Publikation
+§ 51
+5. Die Listen und ihre Publikation
 1
 Die definitiven Wahlvorschläge heissen Listen.
 2
@@ -684,31 +619,33 @@ Das Oberamt hat die Listen für die Kantonsratswahlen der Staatskanzlei
 unverzüglich nach der Bereinigung schriftlich bekannt zu geben.
 4
 Die Listen mit ihren Bezeichnungen und Ordnungsnummern sind zu veröffentlichen.
-§ 52. 6. Verbundene Listen
+
+11
+
+113.111
+§ 52
+6. Verbundene Listen
 1
 Innerhalb des Wahlkreises können zwei oder mehr Listen spätestens bis
-am Ende der Bereinigungsfrist (§ 49 Abs. 4) durch übereinstimmende Erklärung der unterzeichneten Stimmberechtigten oder ihrer Vertretung
-miteinander verbunden werden. Innerhalb einer Listenverbindung sind
-einzig Unterlistenverbindungen zulässig.
+am Ende der Bereinigungsfrist (§ 49 Abs. 4) durch übereinstimmende Erklärung der unterzeichneten Stimmberechtigten oder ihrer Vertretung miteinander verbunden werden. Innerhalb einer Listenverbindung sind einzig
+Unterlistenverbindungen zulässig.
 2
 Unterlistenverbindungen sind nur gültig zwischen Listen gleicher Bezeichnung, die sich einzig durch einen Zusatz zur Kennzeichnung des Geschlechts, der Flügel einer Gruppierung, der Region oder des Alters unterscheiden.
 3
 Listen- und Unterlistenverbindungen sind bei der Veröffentlichung der
 Listen anzugeben und auf den Wahlzetteln mit Vordruck zu vermerken.
 4
-Erklärungen über Listen- und Unterlistenverbindungen können nicht
-widerrufen werden.
-§ 53. II. Majorzwahlverfahren
+Erklärungen über Listen- und Unterlistenverbindungen können nicht widerrufen werden.
+§ 53
+II. Majorzwahlverfahren
 1
-Bei den Majorzwahlen hat die Eingabestelle zu überprüfen, ob die angemeldeten Kandidaten oder Kandidatinnen allfällige Wählbarkeitsvor1
-aussetzungen erfüllen. Die Kandidatennamen sind zu veröffentlichen. )
+Bei den Majorzwahlen hat die Eingabestelle zu überprüfen, ob die angemeldeten Kandidaten oder Kandidatinnen allfällige Wählbarkeitsvoraussetzungen erfüllen. Die Kandidatennamen sind zu veröffentlichen.*
 2
 Bei Gemeindebeamtenwahlen kann der Gemeinderat Wahlempfehlungen abgeben. Nicht empfohlene Kandidaten oder Kandidatinnen behalten
 das Recht, an der Wahl teilzunehmen.
-4. Abschnitt
 
-Die Wahl- und Stimmzettel
-§ 54.
+5.4. Die Wahl- und Stimmzettel
+§ 54
 
 I. Die Wahlzettel
 1. Herstellung
@@ -719,23 +656,11 @@ Für Wahlen in Zweckverbänden und Kreisen erstellt der Zweckverband
 oder Kreis die Wahlzettel.
 3
 Für kommunale Wahlen erstellt die Gemeinde die Wahlzettel.
-________________
-1
-
-)
-
-§ 53 Absatz 1 Satz 2 angefügt am 28. Januar 2004.
-
-13
-
-113.111
 4
-
 Erstunterzeichnende Personen von Wahlvorschlägen und Kandidaten
 oder Kandidatinnen können zusätzliche Wahlzettel zum Selbstkostenpreis
-1
-beziehen. Diese werden nicht mit dem Zustellkuvert versandt. )
-§ 55.
+beziehen. Diese werden nicht mit dem Zustellkuvert versandt.*
+§ 55
 
 2. Inhalt
 a) Proporzwahlzettel
@@ -746,70 +671,63 @@ Die Wahlzettel enthalten die Bezeichnung der Wahl, eine Listenbezeichnung, eine 
 3
 Der Wahlzettel ohne Parteibezeichnung enthält so viele leere Linien als
 Mandate zu besetzen sind.
-2
 
-§ 56. ) b) Majorzwahlzettel
+12
+
+113.111
+§ 56* b) Majorzwahlzettel
+1
 Für Majorzwahlen wird ein leerer Wahlzettel und ein Informationsblatt
 mit den Kandidaten und Kandidatinnen erstellt.
-§ 57. II. Die Stimmzettel
+§ 57
+II. Die Stimmzettel
+1
 Die Staatskanzlei erstellt für kantonale und regionale Abstimmungen
 Stimmzettel.
 2
 Für Abstimmungen in Zweckverbänden und Kreisen erstellt der Zweckverband oder Kreis die Stimmzettel.
 3
 Für kommunale Abstimmungen erstellt die Gemeinde die Stimmzettel.
+§ 58
+III. Lieferung
 1
+Die Staatskanzlei liefert den Gemeinden kostenlos die vom Kanton herzustellenden Wahl- und Stimmzettel bis zum 5. letzten Freitag vor dem Wahlund Abstimmungstag.
 
-§ 58. III. Lieferung
-Die Staatskanzlei liefert den Gemeinden kostenlos die vom Kanton herzustellenden Wahl- und Stimmzettel bis zum 5. letzten Freitag vor dem
-Wahl- und Abstimmungstag.
-5. Abschnitt
-
-Die Zustellkuverts
+5.5. Die Zustellkuverts
+§ 59
 1
-
-§ 59.
-Die Zustellkuverts dürfen keine Angaben über die Stimmberechtigten enthalten.
+Die Zustellkuverts dürfen keine Angaben über die Stimmberechtigten
+enthalten.
 2
 Die Staatskanzlei erlässt Weisungen über die Zustellkuverts.
 
-________________
+5.6. Die Zustellung des amtlichen Wahl- und
+Stimmaterials
+§ 60
+1. Begriff
 1
-
-)
-)
-
-2
-
-14
-
-§ 54 Absatz 4 Satz 2 angefügt am 28. Januar 2004.
-§ 56 Fassung vom 28. Januar 2004.
-
-113.111
-6. Abschnitt
-
-Die Zustellung des amtlichen Wahl- und Stimmaterials
-§ 60. 1. Begriff
 Das amtliche Wahl- und Stimmaterial besteht aus den amtlichen Wahlund Stimmzetteln, dem Zustellkuvert mit Stimmrechtsausweis sowie allfälligen Botschaften.
-§ 61. 2. Pflicht zur Zustellung
+§ 61
+2. Pflicht zur Zustellung
 1
 Die Einwohnergemeinden stellen den Stimmberechtigten das amtliche
 Wahl- und Stimmaterial zu.
 2
 Propagandamaterial in Abstimmungsfragen darf nicht zugestellt werden.
-§ 62. 3. Zustellfrist
+§ 62
+3. Zustellfrist
 1
 Das amtliche Wahl- und Stimmaterial ist den Stimmberechtigten bis spätestens am 4. letzten Samstag vor dem Wahl- und Abstimmungstag zuzustellen. Für zweite Wahlgänge legt die Einberufungsbehörde die Zustellfrist fest; die Frist für die briefliche Stimmabgabe darf bis auf eine Woche
-1
-verkürzt werden. )
+verkürzt werden.*
 2
 Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.
-Sechster Titel
 
-Wahlpropagandamaterial von Parteien,
+13
+
+113.111
+6. Wahlpropagandamaterial von Parteien,
 Gruppen, Kandidaten und Kandidatinnen
-§ 63.
+§ 63
 
 Zustellung des Wahlpropagandamaterials durch die Gemeinden
 a) Pflicht zur unentgeltlichen Zustellung
@@ -818,131 +736,95 @@ Die Einwohnergemeinden sind verpflichtet, das ihnen bei den eidgenössischen, ka
 2
 Die gleiche Verpflichtung obliegt, im Bereiche ihrer eigenen Wahlen, den
 Bürger- und Kirchgemeinden.
-§ 64. b) Berechtigung
+§ 64
+b) Berechtigung
+1
 Das Recht zum Versand eines Prospektes durch die Gemeinden steht bei
 Proporzwahlen jeder politischen Partei beziehungsweise jeder Gruppe zu,
 die eine Liste eingereicht hat. Bei Majorzwahlen steht das Recht den Kandidaten und Kandidatinnen sowie den sie vertretenden Gruppen zu.
-
-________________
-1
-
-)
-
-§ 62 Absatz 1 Satz 2 angefügt am 28. Januar 2004.
-
-15
-
-113.111
-§ 65. c) Eingabefrist
+§ 65
+c) Eingabefrist
 1
 Das Wahlpropagandamaterial ist bis spätestens am 5. letzten Freitag,
 17.00 Uhr, vor dem Wahltag bei den Gemeindeverwaltungen einzureichen.
 Für zweite Wahlgänge legt die Einberufungsbehörde die Eingabefrist
-1
-fest. )
+fest.*
 1bis
-Ein abweichender Termin ist in der Einberufung zum Urnengang fest2
-zulegen. )
+Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.*
 2
 Verspätet eingereichtes Wahlpropagandamaterial wird nicht versandt.
-§ 66. d) Zustellfrist
+§ 66
+d) Zustellfrist
 1
 Das Wahlpropagandamaterial ist den Stimmberechtigten bis spätestens
-am 4. letzten Samstag vor dem Wahltag zuzustellen. Für zweite Wahlgänge legt die Einberufungsbehörde die Zustellfrist fest; die Frist für die
-3
-briefliche Stimmabgabe darf bis auf eine Woche verkürzt werden. )
+am 4. letzten Samstag vor dem Wahltag zuzustellen. Für zweite Wahlgänge legt die Einberufungsbehörde die Zustellfrist fest; die Frist für die briefliche Stimmabgabe darf bis auf eine Woche verkürzt werden.*
 2
 Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.
-Siebenter Titel
 
-Stille Wahlen
-1. Abschnitt
-
-Proporzwahlen
-§ 67. I. Grundsatz
+7. Stille Wahlen
+7.1. Proporzwahlen
+§ 67
+I. Grundsatz
+1
 Wird bei Proporzwahlen nur eine gültige Liste eingereicht oder überschreitet die Gesamtzahl der vorgeschlagenen Kandidaten oder Kandidatinnen aller Listen die Zahl der zu Wählenden nicht, gelten die Vorgeschlagenen als in stiller Wahl gewählt. Der Wahlakt unterbleibt.
-§ 68. II. Feststellung, Mitteilung und Publikation
+
+14
+
+113.111
+§ 68
+II. Feststellung, Mitteilung und Publikation
 1
 Die Eingabestelle stellt das Zustandekommen stiller Wahlen fest.
 2
 Das Ergebnis ist mit den Bezeichnungen der Listen und der Namen der
 Gewählten der Vertretung der Wahlvorschläge mitzuteilen und zu veröffentlichen.
 
-________________
+7.2. Majorzwahlen
+§ 69
+I. Grundsatz
 1
-
-)
-)
-)
-
-2
-3
-
-16
-
-§ 65 Absatz 1 Satz 2 angefügt am 28. Januar 2004.
-bis
-§ 65 Absatz 1 eingefügt am 28. Januar 2004.
-§ 66 Absatz 1 Satz 2 angefügt am 28. Januar 2004.
-
-113.111
-2. Abschnitt
-
-Majorzwahlen
-§ 69. I. Grundsatz
 Werden bei Majorzwahlen während der Anmeldefrist zum zweiten Wahlgang nicht mehr Kandidaten und Kandidatinnen vorgeschlagen als Stellen
 zu besetzen sind, so gelten die Vorgeschlagenen als in stiller Wahl gewählt; der angesetzte zweite Wahlgang findet nicht statt.
-§ 70. II. Ausnahmen
+§ 70
+II. Ausnahmen
 1
 Werden bei den Amts- und Friedensrichterwahlen während der Anmeldefrist zum ersten und zweiten Wahlgang nicht mehr Kandidaten und Kandidatinnen vorgeschlagen als Stellen zu besetzen sind, so gelten die Vorgeschlagenen als in stiller Wahl gewählt; der angesetzte Wahlgang findet
 nicht statt.
 2
-Die Gemeinden können in der Gemeindeordnung jene Majorzwahlen
-bezeichnen, bei welchen die als einzige vorgeschlagene Person bereits
-anstelle des ersten Wahlgangs still gewählt wird. § 69 gilt in diesen Fällen
+Die Gemeinden können in der Gemeindeordnung jene Majorzwahlen bezeichnen, bei welchen die als einzige vorgeschlagene Person bereits anstelle des ersten Wahlgangs still gewählt wird. § 69 gilt in diesen Fällen sinngemäss.*
+§ 71
+III. Feststellung, Mitteilung und Publikation
 1
-sinngemäss. )
-§ 71. III. Feststellung, Mitteilung und Publikation
 Die Eingabestelle stellt das Zustandekommen stiller Wahlen fest.
 2
-Das Ergebnis ist den Gewählten mitzuteilen und mit ihren Namen zu
-veröffentlichen.
-1
+Das Ergebnis ist den Gewählten mitzuteilen und mit ihren Namen zu veröffentlichen.
 
-Achter Titel
-
-Die Ausübung des Wahl- und Stimmrechts
-1. Abschnitt
-
-Das Ausfüllen und Abändern der Wahl- und Stimmzettel
-durch die Stimmberechtigten
-§ 72. I. Allgemeine Bestimmung
+8. Die Ausübung des Wahl- und Stimmrechts
+8.1. Das Ausfüllen und Abändern der Wahl- und
+Stimmzettel durch die Stimmberechtigten
+§ 72.
+I. Allgemeine Bestimmung
 1
 Die Stimmberechtigten haben amtliche Wahl- und Stimmzettel zu verwenden.
 2
 Wahl- und Stimmzettel sind durch die Stimmberechtigten handschriftlich
 auszufüllen oder zu ändern.
-
-________________
-1
-
-)
-
-§ 70 Absatz 2 angefügt am 28. Januar 2004.
-
-17
-
-113.111
-§ 73. II. Initiative und Gegenvorschlag/Eventualabstimmung
+§ 73
+II. Initiative und Gegenvorschlag/Eventualabstimmung
 1
 Die Stimmberechtigten können die erste und zweite Frage mit Ja oder
 Nein beantworten oder unbeantwortet lassen; sie können auch beiden
 Vorlagen zustimmen oder beide ablehnen.
 2
 Bei der dritten Frage ist das entsprechende Feld anzukreuzen.
-§ 74. III. Mehrfachabstimmungen
+15
+
+113.111
+§ 74
+III. Mehrfachabstimmungen
+1
 Mehrfachabstimmungen sind nach dem Verfahren mit bedingter Eventualabstimmung (Doppel-JA mit Stichfrage) durchzuführen. § 73 gilt sinngemäss.
-§ 75.
+§ 75
 
 IV. Wahlzettel
 1. Proporzwahlen
@@ -954,7 +836,7 @@ Wer einen Wahlzettel mit Parteibezeichnung benutzt, kann vorgedruckte
 Kandidatennamen streichen, Kandidatennamen aus andern Listen eintragen (panaschieren) oder die vorgedruckte Ordnungsnummer und Listenbezeichnung streichen und durch eine andere ersetzen.
 3
 Kandidatennamen können auf dem Wahlzettel zweimal aufgeführt werden (kumulieren).
-§ 76.
+§ 76
 
 2. Majorzwahlen
 AusfüIIen des Wahlzettels
@@ -962,168 +844,121 @@ AusfüIIen des Wahlzettels
 Es dürfen nur so viele Kandidaten oder Kandidatinnen gewählt werden
 als Stellen zu besetzen sind.
 2
-1
-... )
-2. Abschnitt
+…*
 
-Zuständigkeit der Wahlbüros
+8.2. Zuständigkeit der Wahlbüros
+§ 77
 1
-
-§ 77.
-Bei eidgenössischen, kantonalen, regionalen und kommunalen
-Wahlen und Abstimmungen wird die Wahl- und Stimmabgabe vor den
-Wahlbüros der Einwohnergemeinden vollzogen.
+Bei eidgenössischen, kantonalen, regionalen und kommunalen Wahlen
+und Abstimmungen wird die Wahl- und Stimmabgabe vor den Wahlbüros
+der Einwohnergemeinden vollzogen.
 2
-Bei Wahlen und Abstimmungen der Bürger- und Kirchgemeinden und
-ihrer Zweckverbände wird die Wahl- und Stimmabgabe unter Vorbehalt
-von § 15 Absatz 2 vor den gemeindeeigenen Wahlbüros vollzogen.
+Bei Wahlen und Abstimmungen der Bürger- und Kirchgemeinden und ihrer Zweckverbände wird die Wahl- und Stimmabgabe unter Vorbehalt von
+§ 15 Absatz 2 vor den gemeindeeigenen Wahlbüros vollzogen.
 
-________________
-1
-
-)
-
-18
-
-§ 76 Absatz aufgehoben am 28. Januar 2004.
-
-113.111
-3. Abschnitt
-
-Die briefliche Wahl- und Stimmabgabe
-§ 78.
+8.3. Die briefliche Wahl- und Stimmabgabe
+§ 78
 
 I. Ordentliches Verfahren
 1. Beginn der Frist
+1
 Die Stimmberechtigten können brieflich wählen und stimmen, sobald sie
 das amtliche Wahl- und Stimmaterial erhalten haben.
-§ 79. 2. Ende der Frist und Abgabestelle
+§ 79
+2. Ende der Frist und Abgabestelle
 1
 Die Zustellkuverts sind bis zum letzten Samstag vor dem Wahl- oder Abstimmungstag der Gemeinde abzugeben. Die Gemeinde bezeichnet Abgabestellen und Zeit.
-2
-Die Gemeinde stellt einen genügend grossen und verschlossenen Wahlund Abstimmungsbriefkasten bereit, der während der Zeit der brieflichen
-1
-Wahl- und Stimmabgabe durchgehend öffentlich zugänglich ist. )
-§ 80. 3. Verfahren
-Um brieflich zu wählen oder zu stimmen, ist wie folgt vorzugehen:
-a) die Wahl- oder Stimmzettel sind offen in das Zustellkuvert zu legen;
-2
-b) der Stimmrechtsausweis ist zu unterschreiben; )
-3
-c) das Zustellkuvert ist zuzukleben. )
-2
-Nichtamtliche oder unverschlossene Zustellkuverts werden als "nicht
-gestimmt" oder nicht "gewählt", gewertet.
-1
 
-§ 81. 4. Übermittlungsarten
+16
+
+113.111
+Die Gemeinde stellt einen genügend grossen und verschlossenen Wahlund Abstimmungsbriefkasten bereit, der während der Zeit der brieflichen
+Wahl- und Stimmabgabe durchgehend öffentlich zugänglich ist.*
+2
+
+§ 80
+3. Verfahren
+1
+Um brieflich zu wählen oder zu stimmen, ist wie folgt vorzugehen:
+a)
+die Wahl- oder Stimmzettel sind offen in das Zustellkuvert zu legen;
+b)* der Stimmrechtsausweis ist zu unterschreiben;
+c)*
+das Zustellkuvert ist zuzukleben.
+2
+Nichtamtliche oder unverschlossene Zustellkuverts werden als "nicht gestimmt" oder nicht "gewählt", gewertet.
+§ 81
+4. Übermittlungsarten
 1
 Das Zustellkuvert kann der Abgabestelle persönlich, durch eine Drittperson oder durch die Post übergeben werden.
 2
-Nach der Abgabe kann das Zustellkuvert nicht mehr zurückverlangt wer4
-den. )
-bis 5
-
-§ 81 . ) Leeren des Wahl- und Abstimmungsbriefkastens und
-Aufbewahren der Zustellkuverts
+Nach der Abgabe kann das Zustellkuvert nicht mehr zurückverlangt werden.*
+§ 81bis* Leeren des Wahl- und Abstimmungsbriefkastens und Aufbewahren der Zustellkuverts
 1
 Die Gemeindeverwaltung ist dafür verantwortlich, dass der Wahl- und
 Abstimmungsbriefkasten regelmässig, letztmals am Ende der Frist für die
-briefliche Stimmabgabe, zu der von der Gemeinde festgesetzten Zeit,
-geleert wird.
+briefliche Stimmabgabe, zu der von der Gemeinde festgesetzten Zeit, geleert wird.
 2
 Sie legt die eingegangenen Zustellkuverts bis zur Übergabe an das Wahlbüro in eine verschlossene Urne, welche in einem verschlossenen Kasten
 aufbewahrt wird.
-
-________________
+§ 82
+5. Übergabe an das Wahlbüro
 1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-§ 79 Absatz 2 angefügt am 28. Januar 2004.
-§ 80 Absatz 1 litera b Fassung vom 28. Januar 2004.
-§ 80 Absatz 1 litera c Fassung vom 28. Januar 2004.
-§ 81 Absatz 2 angefügt am 28. Januar 2004.
-bis
-§ 81 eingefügt am 28. Januar 2004.
-
-19
-
-113.111
-§ 82. 5. Übergabe an das Wahlbüro
-Die Gemeinde übergibt die eingegangenen Zustellkuverts am Tag der
-ersten Urnenöffnung dem Wahlbüro. Sie leitet die bis zum Abgabeschluss
-eingegangenen Zustellkuverts dem Wahlbüro weiter.
-§ 83. 6. Öffnen der Kuverts und Urneneinwurf
+Die Gemeinde übergibt die eingegangenen Zustellkuverts am Tag der ersten Urnenöffnung dem Wahlbüro. Sie leitet die bis zum Abgabeschluss eingegangenen Zustellkuverts dem Wahlbüro weiter.
+§ 83
+6. Öffnen der Kuverts und Urneneinwurf
 1
-Die Stimmrechtsausweise sind vor versammeltem Wahlbüro von den
-Zustellkuverts zu trennen.
+Die Stimmrechtsausweise sind vor versammeltem Wahlbüro von den Zustellkuverts zu trennen.
 2
 Die Zustellkuverts sind zu öffnen. Die darin enthaltenen Wahl- und
 Stimmzettel sind auf der Rückseite abzustempeln und unverzüglich uneingesehen und unkontrolliert in die entsprechende Urne zu legen.
 3
 Die Wahlbüros können zur Stempelung der brieflich eingegangenen
-Wahl- und Stimmzettel ein gleichwertiges maschinelles Verfahren der
+Wahl- und Stimmzettel ein gleichwertiges maschinelles Verfahren der amtlichen Kennzeichnung verwenden.*
+§ 84
+7. Mangelnde Stimmabgabe
 1
-amtlichen Kennzeichnung verwenden. )
-§ 84. 7. Mangelnde Stimmabgabe
-Zustellkuverts ohne Stimmrechtsausweis, leere oder zu spät eingegangene
-Zustellkuverts werden als «nicht gestimmt oder nicht gewählt» gewertet.
-§ 85. II. Stimmabgabe durch Dritte
+Zustellkuverts ohne Stimmrechtsausweis, leere oder zu spät eingegangene Zustellkuverts werden als «nicht gestimmt oder nicht gewählt» gewertet.
+
+17
+
+113.111
+§ 85
+II. Stimmabgabe durch Dritte
+1
 Stimmberechtigte, die den Wahl- oder Stimmzettel wegen körperlicher
 Behinderung nicht selbst ausfüllen können, dürfen eine andere stimmberechtigte Person damit beauftragen.
-4. Abschnitt
 
-Die persönliche Wahl- und Stimmabgabe
-§ 86.
+8.4. Die persönliche Wahl- und Stimmabgabe
+§ 86
 
 I. Abstimmungszeit
 1. Grundsatz
 1
 Wahlen und Abstimmungen finden an Sonntagen von 10.00-12.00 Uhr
-statt. Der Gemeinderat kann mit Bewilligung der Staatskanzlei andere
-Urnenöffnungszeiten festlegen, um den Gewohnheiten der Stimmberech2
-tigten entgegenzukommen. )
+statt. Der Gemeinderat kann mit Bewilligung der Staatskanzlei andere Urnenöffnungszeiten festlegen, um den Gewohnheiten der Stimmberechtigten entgegenzukommen.*
 2
 An eidgenössischen und kantonalen Feiertagen dürfen keine Wahlen und
 Abstimmungen stattfinden.
-§ 87. 2. Vorzeitige Wahl- und Stimmabgabe
-Bei Wahlen und Abstimmungen können die Gemeinden den Stimmberechtigten an den beiden dem Abstimmungs- oder Wahltag vorausgehenden
-Tagen durch Urnenöffnung Gelegenheit zur persönlichen Wahl- und
-Stimmabgabe bieten.
-
-________________
+§ 87
+2. Vorzeitige Wahl- und Stimmabgabe
 1
-
-)
-)
-
-2
-
-20
-
-§ 83 Absatz 3 angefügt am 6. Dezember 2006.
-§ 86 Absatz 1 Satz 2 angefügt am 6. Dezember 2006.
-
-113.111
-§ 88.
+Bei Wahlen und Abstimmungen können die Gemeinden den Stimmberechtigten an den beiden dem Abstimmungs- oder Wahltag vorausgehenden Tagen durch Urnenöffnung Gelegenheit zur persönlichen Wahl- und
+Stimmabgabe bieten.
+§ 88
 
 II. Vorbereitungen des Wahlbüros zur Wahl- und Stimmabgabe
 1. Wahl- und Stimmaterial
+1
 Das Wahlbüro hat genügend amtliche Wahl- und Stimmzettel aufzulegen.
-§ 89. 2. Versiegelung und Verwahrung der Urne
+§ 89
+2. Versiegelung und Verwahrung der Urne
+1
 Wird an Vortagen abgestimmt, so sind die Urnen jeweils nach Ablauf der
 Öffnungszeit vom Wahlbüro zu versiegeln oder zu plombieren und samt
-dem Stimmregister in einem verschlossenen Raum sowie in einem ebenfalls verschlossenen Kasten aufzubewahren.
-§ 90.
+dem Stimmregister in einem verschlossenen Raum sowie in einem ebenfalls
+verschlossenen Kasten aufzubewahren.
+§ 90
 
 III. Wahl- und Stimmabgabe
 1. Freier Zutritt zur Urne
@@ -1137,7 +972,8 @@ dem Vorplatz jegliche politische und kommerzielle Propaganda untersagt.
 3
 Die Stimmenden dürfen sich nur so lange im Abstimmungslokal und in
 den Zugängen aufhalten, als es für die Wahl- und Stimmabgabe nötig ist.
-§ 91. 2. Abstempeln und Urneneinwurf
+§ 91
+2. Abstempeln und Urneneinwurf
 1
 Zur Wahl- und Stimmabgabe ist der Stimmrechtsausweis abzugeben und
 die Rückseite der Wahl- und Stimmzettel einem Wahlbüromitglied zum
@@ -1145,10 +981,13 @@ Abstempeln vorzulegen.
 2
 Anschliessend sind die Zettel in die entsprechende Urne zu legen. Damit
 ist die Wahl- und Stimmabgabe vollzogen.
-5. Abschnitt
-bis 1
+18
 
-§ 91 . ) Elektronische Wahl- und Stimmabgabe
+8.5.
+
+113.111
+
+§ 91bis* Elektronische Wahl- und Stimmabgabe
 1
 Der Regierungsrat kann mit der Genehmigung des Bundesrates und im
 Einvernehmen mit interessierten Gemeinden örtlich, zeitlich und sachlich
@@ -1160,81 +999,70 @@ Missbräuche ausgeschlossen bleiben.
 Der Regierungsrat regelt die Einzelheiten. Er kann soweit nötig von den
 Bestimmungen dieses Gesetzes abweichen.
 
-________________
-1
-
-)
-
-bis
-
-§ 91 eingefügt am 28. Januar 2004.
-
-21
-
-113.111
-Neunter Titel
-
-Die Feststellung und Auswertung der
+9. Die Feststellung und Auswertung der
 Ergebnisse
-1. Abschnitt
-
-Die Feststellung der Ergebnisse durch die
+9.1. Die Feststellung der Ergebnisse durch die
 Gemeindewahlbüros
-§ 92. I. Grundsätze
+§ 92
+I. Grundsätze
 1
-Die Ergebnisse der an den Vortagen persönlich oder brieflich abgegebenen Wahl- und Stimmzettel werden am Wahl- oder Abstimmungstag in
-1
-einem vom Wahllokal getrennten Raum festgestellt. )
+Die Ergebnisse der an den Vortagen persönlich oder brieflich abgegebenen Wahl- und Stimmzettel werden am Wahl- oder Abstimmungstag in einem vom Wahllokal getrennten Raum festgestellt.*
 2
 Die Meldung von Zwischenergebnissen und Trends ist nicht gestattet.
 3
 Sogleich nach Beendigung der Wahl- und Stimmabgabe sind die Ergebnisse des Urnenganges festzustellen.
-§ 93. II. Vorgehen
+§ 93
+II. Vorgehen
+1
 Die Wahl- und Stimmzettel sind in gültige, ungültige und leere, die Kandidatenstimmen in gültige, ungültige und leere aufzuteilen.
-§ 94. III. Ungültige Wahl- und Stimmzettel
+§ 94
+III. Ungültige Wahl- und Stimmzettel
 1
 Wahl- und Stimmzettel sind ungültig, wenn sie
-a) ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen
+a)
+ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen
 enthalten;
-b) nicht in die richtige Urne eingelegt wurden;
-c) durch die Stimmberechtigten anders als handschriftlich ausgefüllt oder
-abgeändert sind;
-d) zu einer Wahl oder Vorlage mehrfach in das Zustellkuvert gelegt werden;
-e) nicht abgestempelt sind;
-f) nicht amtlich sind;
-g) bei Proporzwahlen keinen Namen eines Kandidaten oder einer Kandidatin des Wahlkreises enthalten.
+b)
+nicht in die richtige Urne eingelegt wurden;
+c)
+durch die Stimmberechtigten anders als handschriftlich ausgefüllt
+oder abgeändert sind;
+d)
+zu einer Wahl oder Vorlage mehrfach in das Zustellkuvert gelegt
+werden;
+e)
+nicht abgestempelt sind;
+f)
+nicht amtlich sind;
+g)
+bei Proporzwahlen keinen Namen eines Kandidaten oder einer Kandidatin des Wahlkreises enthalten.
 2
-Stimmzettel sind zudem ungültig, wenn sie unleserlich sind oder den
-Willen des oder der Stimmenden nicht eindeutig erkennen lassen.
-§ 95.
+Stimmzettel sind zudem ungültig, wenn sie unleserlich sind oder den Willen des oder der Stimmenden nicht eindeutig erkennen lassen.
+
+19
+
+113.111
+§ 95
 
 IV. Ungültige Stimmen, Zusatzstimmen und leere Stimmen auf
 gültigen Wahlzetteln.
 1. Ungültige Stimmen
-Ungültige Kandidatenstimmen auf gültigen Wahlzetteln entstehen in
-folgenden Fällen:
-________________
 1
-
-)
-
-22
-
-§ 92 Absatz 1 Fassung vom 28. Januar 2004.
-
-113.111
-a) wenn ein Kandidatenname nicht eindeutig zugeordnet werden kann
-oder unleserlich ist;
-b) wenn die Stimme für eine nicht wählbare Person abgegeben wird;
-bis 1
-vorbehalten bleibt § 97 ; )
-c) wenn bei Proporzwahlen ein Kandidatenname mehr als doppelt angeführt wurde.
-§ 96. 2. Zusatzstimmen und leere Stimmen
+Ungültige Kandidatenstimmen auf gültigen Wahlzetteln entstehen in folgenden Fällen:
+a)
+wenn ein Kandidatenname nicht eindeutig zugeordnet werden
+kann oder unleserlich ist;
+b)*
+wenn die Stimme für eine nicht wählbare Person abgegeben wird;
+vorbehalten bleibt § 97bis;
+c)
+wenn bei Proporzwahlen ein Kandidatenname mehr als doppelt angeführt wurde.
+§ 96
+2. Zusatzstimmen und leere Stimmen
 1
-Enthält ein Wahlzettel weniger gültige Kandidatenstimmen, als im
-Wahlkreis Mandate zu besetzen sind, so gelten die leeren Linien als Zusatzstimmen für die Liste, deren Bezeichnung oder Ordnungsnummer auf
-dem Wahlzettel angegeben ist. Fehlen Bezeichnung und Ordnungsnummer oder enthält der Wahlzettel mehr als eine Listenbezeichnung oder
-Ordnungsnummer, so zählen die leeren Linien nicht (leere Stimmen).
+Enthält ein Wahlzettel weniger gültige Kandidatenstimmen, als im Wahlkreis Mandate zu besetzen sind, so gelten die leeren Linien als Zusatzstimmen für die Liste, deren Bezeichnung oder Ordnungsnummer auf dem
+Wahlzettel angegeben ist. Fehlen Bezeichnung und Ordnungsnummer
+oder enthält der Wahlzettel mehr als eine Listenbezeichnung oder Ordnungsnummer, so zählen die leeren Linien nicht (leere Stimmen).
 2
 Sind in einem Wahlkreis mehrere regionale Listen gleicher Bezeichnung
 eingereicht worden, so werden Zusatzstimmen auf einem Wahlzettel, der
@@ -1244,13 +1072,15 @@ der Wahlzettel abgegeben wurde.
 Bei Unterlistenverbindungen werden die Zusatzstimmen jener Liste zugerechnet, deren Bezeichnung der Wahlzettel trägt.
 4
 Namen, die auf keiner Liste des Wahlkreises stehen, werden gestrichen.
-Die auf sie entfallenden Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht (leere Stimmen).
+Die auf sie entfallenden Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder Ordnungsnummer trägt. Fehlt eine solche, so zählen diese Stimmen nicht (leere
+Stimmen).
 5
 Bei einem Widerspruch zwischen Listenbezeichnung und Ordnungsnummer gilt die Listenbezeichnung.
 6
 Leere Stimmen auf gültigen Stimmzetteln entstehen und sind als solche
 zu zählen, wenn die Zettel unausgefüllt abgegeben werden.
-§ 97. 3. Streichen ungültiger Stimmen
+§ 97
+3. Streichen ungültiger Stimmen
 1
 Steht ein Kandidatenname mehr als zweimal auf einem Wahlzettel, so
 werden die überzähligen Wiederholungen gestrichen.
@@ -1258,40 +1088,29 @@ werden die überzähligen Wiederholungen gestrichen.
 Enthält ein Wahlzettel mehr Namen als Mandate zu besetzen sind, so
 werden die überzähligen Namen von unten nach oben und von rechts
 nach links gestrichen.
-bis 2
+§ 97bis* Stimmen für Verstorbene und Weggezogene
+1
+Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach
+dem Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als
+Kandidatenstimmen gezählt.1)
 
-§ 97 . ) Stimmen für Verstorbene und Weggezogene
-Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach dem
-Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als Kandida3
-tenstimmen gezählt. )
-§ 98. V. Protokolle-, Wahl- und Stimmzettelpakete
+1)
+
+20
+
+Gilt nicht für Nationalratswahlen (s. § 1 GpR).
+
+113.111
+§ 98
+V. Protokolle-, Wahl- und Stimmzettelpakete
+1
 Für jede Wahl und jede Abstimmungsvorlage ist ein Protokoll zu erstellen, in welchem das Wahlbüro das Ergebnis festhält.
 2
 Die Wahl- und Stimmzettel sind zu verpacken und zu versiegeln.
+§ 99
+
+VI. Feststellung des Gemeindeergebnisses durch das Gemeindezentralwahlbüro
 1
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-§ 95 litera b Fassung vom 28. Januar 2004.
-bis
-§ 97 eingefügt am 28. Januar 2004.
-Gilt nicht für Nationalratswahlen (s. § 1 GpR).
-
-23
-
-113.111
-§ 99.
-
-VI. Feststellung des Gemeindeergebnisses durch das
-Gemeindezentralwahlbüro
 In Gemeinden mit mehreren Wahlbüros übergeben diese ihre Protokolle
 und versiegelten Wahl- und Stimmzettelpakete nach Verrichtung ihrer
 Aufgabe unverzüglich dem Gemeindezentralwahlbüro zur Feststellung des
@@ -1301,46 +1120,47 @@ Das Gemeindezentralwahlbüro ist anlässlich der Feststellung der Wahlund Abstim
 zu öffnen und zu prüfen.
 3
 Das Gemeindezentralwahlbüro hat über das Gemeindeergebnis ein Protokoll zu erstellen.
-1
+§ 100
 
-§ 100. VII. Weiterleitung der Protokolle sowie der Wahl- und
-Stimmzettelpakete
-1
+VII. Weiterleitung der Protokolle sowie der Wahl- und Stimmzettelpakete
+
 Nach Feststellung des Gemeindeergebnisses übergibt das Gemeindezentralwahlbüro oder, wo kein solches besteht, das Gemeindewahlbüro die
 Protokolle und die versiegelten Wahl- und Stimmzettelpakete unverzüglich dem Oberamt oder in Gemeindeangelegenheiten der Gemeindeverwaltung zur Aufbewahrung.
 2
 Die Protokolle der Gemeinderats- und Gemeindebeamtenwahlen sind
 dem Oberamt zur Aufbewahrung zu übergeben.
-2. Abschnitt
-
-Die Feststellung der Ergebnisse durch das Oberamt und
-durch die Staatskanzlei
-§ 101. I. Das Oberamt
-1. Feststellung der Ergebnisse
-Das Oberamt hat über das Bezirks- und gegebenenfalls über das Amteiergebnis ein Protokoll zu erstellen.
-§ 102. 2. Weiterleitung der Protokolle und der Wahl- und
-Stimmzettelpakete
 1
-Das Oberamt übergibt die Protokolle bei eidgenössischen und kantonalen Wahlen und Abstimmungen der Staatskanzlei zur Feststellung des
-kantonalen Ergebnisses und zur Aufbewahrung, diejenigen der regionalen
+
+9.2. Die Feststellung der Ergebnisse durch das Oberamt
+und durch die Staatskanzlei
+§ 101
+
+I. Das Oberamt
+1. Feststellung der Ergebnisse
+1
+Das Oberamt hat über das Bezirks- und gegebenenfalls über das Amteiergebnis ein Protokoll zu erstellen.
+§ 102
+
+2. Weiterleitung der Protokolle und der Wahl- und Stimmzettelpakete
+1
+Das Oberamt übergibt die Protokolle bei eidgenössischen und kantonalen
+Wahlen und Abstimmungen der Staatskanzlei zur Feststellung des kantonalen Ergebnisses und zur Aufbewahrung, diejenigen der regionalen
 Wahlen bleiben beim Oberamt zur Aufbewahrung.
 2
 Die versiegelten Wahl- und Stimmzettelpakete bleiben beim Oberamt zur
 Aufbewahrung.
-§ 103. II. Die Staatskanzlei
-Bei den eidgenössischen und kantonalen Wahlen und Abstimmungen stellt
-die Staatskanzlei auf Grund der Bezirksergebnisse das kantonale Ergebnis
-fest.
-
-24
+§ 103 II. Die Staatskanzlei
+1
+Bei den eidgenössischen und kantonalen Wahlen und Abstimmungen
+stellt die Staatskanzlei auf Grund der Bezirksergebnisse das kantonale Ergebnis fest.
+21
 
 113.111
-3. Abschnitt
-
-Die Überprüfung der Wahl- und Stimmzettelpakete
+9.3. Die Überprüfung der Wahl- und Stimmzettelpakete
+§ 104
 1
-
-§ 104. Die Oberämter und die Staatskanzlei sind berechtigt, die Wahlund Stimmzettelpakete zu überprüfen.
+Die Oberämter und die Staatskanzlei sind berechtigt, die Wahl- und
+Stimmzettelpakete zu überprüfen.
 2
 Die Überprüfung hat im Beisein von zwei Stimmberechtigten zu erfolgen,
 weIche nicht derselben Partei angehören.
@@ -1348,59 +1168,66 @@ weIche nicht derselben Partei angehören.
 Die Überprüfung und Berichtigung des Ergebnisses ist im Protokoll festzuhalten.
 4
 Die Wahl- und Stimmzettelpakete sind nach der Überprüfung zu versiegeln.
-4. Abschnitt
 
-Meldung der Ergebnisse eidgenössischer und kantonaler
-Wahlen und Abstimmungen
-§ 105. Das Meldeverfahren ist in der Vollzugsverordnung zu regeln.
-5. Abschnitt
+9.4. Meldung der Ergebnisse eidgenössischer und
+kantonaler Wahlen und Abstimmungen
+§ 105
+1
+Das Meldeverfahren ist in der Vollzugsverordnung zu regeln.
 
-Die Auswertung der Ergebnisse
-§ 106. I. Proporzwahlen
+9.5. Die Auswertung der Ergebnisse
+§ 106
+
+I. Proporzwahlen
 1. Zuständigkeit
-Bei Nationalratswahlen stellt die Staatskanzlei, bei Kantonsratswahlen und
-regionalen Wahlen das Oberamt, bei kommunalen Wahlen das Gemeindewahlbüro, gegebenenfalls das Gemeindezentralwahlbüro, die Anzahl
-der auf die einzelnen Listen entfallenden Mandate und die Stimmenzahl
-jedes Kandidaten und jeder Kandidatin fest.
-§ 107. 2. Erste Verteilung der Mandate auf die Listen
+1
+Bei Nationalratswahlen stellt die Staatskanzlei, bei Kantonsratswahlen
+und regionalen Wahlen das Oberamt, bei kommunalen Wahlen das Gemeindewahlbüro, gegebenenfalls das Gemeindezentralwahlbüro, die Anzahl der auf die einzelnen Listen entfallenden Mandate und die Stimmenzahl jedes Kandidaten und jeder Kandidatin fest.
+§ 107 2. Erste Verteilung der Mandate auf die Listen
 1
 Die Zahl der gültigen Parteistimmen aller Listen wird durch die um eins
-vergrösserte Zahl der Sitze geteilt. Die nächsthöhere ganze Zahl heisst
-Verteilungszahl.
+vergrösserte Zahl der Sitze geteilt. Die nächsthöhere ganze Zahl heisst Verteilungszahl.
 2
 Jeder Liste werden so viele Mandate zugeteilt, als die Verteilungszahl in
 ihrer Stimmenzahl enthalten ist.
-§ 108. 3. Weitere Verteilung
+§ 108 3. Weitere Verteilung
 1
 Sind noch nicht alle Mandate verteilt, so werden die verbliebenen einzeln
 und nacheinander nach folgenden Regeln zugeteilt:
-a) Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl der ihr bereits zugeteilten Mandate geteilt.
-25
+a)
+Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl der ihr bereits zugeteilten Mandate geteilt.
+b)
+Das nächste Mandat wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist.
+c)
+Haben mehrere Listen aufgrund des gleichen Quotienten den gleichen Anspruch auf das nächste Mandat, so erhält jene unter diesen
+Listen das nächste Mandat, welche bei der Teilung nach § 107 den
+grössten Rest erzielte.
+22
 
 113.111
-b) Das nächste Mandat wird derjenigen Liste zugeteilt, die den grössten
-Quotienten aufweist.
-c) Haben mehrere Listen aufgrund des gleichen Quotienten den gleichen
-Anspruch auf das nächste Mandat, so erhält jene unter diesen Listen
-das nächste Mandat, welche bei der Teilung nach § 107 den grössten
-Rest erzielte.
-d) Falls noch immer mehrere Listen den gleichen Anspruch haben, geht
+d)
+
+Falls noch immer mehrere Listen den gleichen Anspruch haben, geht
 das Mandat an jene dieser Listen, welche die grösste Parteistimmenzahl aufweist.
-e) Haben immer noch mehrere Listen den gleichen Anspruch, so erhält
-jene dieser Listen das nächste Mandat, bei welcher der für die Wahl in
-Betracht kommende Kandidat oder die in Betracht kommende Kandidatin die grösste Stimmenzahl aufweist.
-f) Falls mehrere solche Kandidaten oder Kandidatinnen die gleiche Stimmenzahl aufweisen, entscheidet das Los.
+e)
+Haben immer noch mehrere Listen den gleichen Anspruch, so erhält
+jene dieser Listen das nächste Mandat, bei welcher der für die Wahl
+in Betracht kommende Kandidat oder die in Betracht kommende
+Kandidatin die grösste Stimmenzahl aufweist.
+f)
+Falls mehrere solche Kandidaten oder Kandidatinnen die gleiche
+Stimmenzahl aufweisen, entscheidet das Los.
 2
 Dieses Vorgehen wird solange wiederholt, bis alle Mandate zugeteilt
 sind.
-§ 109. 4. Verteilung der Mandate an verbundenen Listen
+§ 109 4. Verteilung der Mandate an verbundenen Listen
 1
 Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der
 Mandate zunächst wie eine einzige Liste behandelt.
 2
 Auf die einzelne Liste der Gruppe werden die Mandate nach den §§ 107
 und 108 verteilt. § 96 Absätze 2 und 3 bleiben vorbehalten.
-§ 110. 5. Wahl ohne Listen
+§ 110 5. Wahl ohne Listen
 1
 Sind keine Listen vorhanden, so kann jeder wählbaren Person gestimmt
 werden. Gewählt sind die Personen mit den höchsten Stimmenzahlen.
@@ -1408,7 +1235,7 @@ werden. Gewählt sind die Personen mit den höchsten Stimmenzahlen.
 Enthält der Wahlzettel ohne Parteibezeichnung mehr Namen, als Mandate zu vergeben sind, so werden die letzten Namen gestrichen.
 3
 Im übrigen gelten die Bestimmungen über das Majorzverfahren.
-§ 111. 6. Ermittlung der Gewählten und der Ersatzmitglieder
+§ 111 6. Ermittlung der Gewählten und der Ersatzmitglieder
 1
 Auf jeder Liste sind diejenigen Kandidaten oder Kandidatinnen gewählt,
 welche die meisten Stimmen erhalten haben.
@@ -1417,17 +1244,15 @@ Die nichtgewählten Kandidaten oder Kandidatinnen einer Liste sind in
 der Reihenfolge ihrer Stimmenzahl Ersatzmitglieder.
 3
 Bei Stimmengleichheit entscheidet über die Wahl und über die Reihenfolge unter den Ersatzmitgliedern das Los.
-§ 112. 7. Liste mit mehr Mandaten als Kandidaten oder Kandidatinnen
+§ 112 7. Liste mit mehr Mandaten als Kandidaten oder Kandidatinnen
 1
 Fallen einer Liste mehr Mandate zu, als Kandidaten oder Kandidatinnen
 aufgestellt sind, hat die Eingabestelle die Vertretung der Listenunterzeichnenden aufzufordern, innert einer angemessenen Frist die Ersatzkandidaten oder die Ersatzkandidatinnen zu bezeichnen.
 2
 Dabei findet § 127 sinngemäss Anwendung.
+§ 113
 
-26
-
-113.111
-§ 113. II. Majorzwahlen
+II. Majorzwahlen
 1. Erster Wahlgang
 1
 Bei den Majorzwahlen gilt im ersten Wahlgang das absolute Mehr.
@@ -1437,11 +1262,16 @@ Betracht. Die Gesamtzahl der gültigen und leeren Stimmen wird durch
 zwei geteilt; die nächsthöhere ganze Zahl stellt das absolute Mehr dar.
 3
 Gewählt sind die Kandidaten oder Kandidatinnen, welche das absolute
-Mehr erreicht haben. Haben mehr Kandidaten oder Kandidatinnen das
-absolute Mehr erreicht, als Stellen zu besetzen sind, so sind die Kandidaten oder Kandidatinnen mit den höchsten Stimmenzahlen gewählt.
+Mehr erreicht haben. Haben mehr Kandidaten oder Kandidatinnen das absolute Mehr erreicht, als Stellen zu besetzen sind, so sind die Kandidaten
+oder Kandidatinnen mit den höchsten Stimmenzahlen gewählt.
+23
+
+113.111
 4
+
 Bei gleicher Stimmenzahl entscheidet das Los.
-§ 114. 2. Zweiter Wahlgang
+
+§ 114 2. Zweiter Wahlgang
 1
 Erreichen nicht so viele Kandidaten oder Kandidatinnen das absolute
 Mehr, als Stellen zu besetzen sind, so findet für die nicht gewählten Kandidaten oder Kandidatinnen ein zweiter Wahlgang statt. Beim zweiten
@@ -1450,18 +1280,19 @@ Stimmen so viele Kandidaten oder Kandidatinnen als gewählt zu erklären,
 als noch Stellen zu besetzen sind.
 2
 Bei gleicher Stimmenzahl entscheidet das Los.
-§ 115. III. Abstimmungen
+§ 115
+
+III. Abstimmungen
 1. Einfache Abstimmung
 1
 Eine Abstimmungsvorlage ist angenommen, wenn das einfache Mehr, die
 Mehrheit der gültigen Stimmen, für die Annahme lautet. Bei Stimmengleichheit gilt die Vorlage als verworfen.
 2
 Leere und ungültige Stimmen fallen ausser Betracht.
-§ 116. 2. Initiative und Gegenvorschlag/Eventualabstimmung
+§ 116 2. Initiative und Gegenvorschlag/Eventualabstimmung
 1
 Die Vorlagen sind angenommen, wenn die Mehrheit der gültigen Stimmen für die Annahme lautet. Das Mehr wird für jede Frage getrennt ermittelt. Bei der Berechnung des Mehrs fallen die leeren und ungültigen
-Stimmzettel ausser Betracht, ebenso die unbeantworteten Fragen auf
-gültigen Stimmzetteln.
+Stimmzettel ausser Betracht, ebenso die unbeantworteten Fragen auf gültigen Stimmzetteln.
 2
 Werden beide Vorlagen angenommen, so entscheidet das Ergebnis der
 dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Stimmen
@@ -1471,94 +1302,91 @@ Ja-Stimmen erzielt hat.
 Die Stimme ist auch gültig, wenn die dritte Frage nicht beantwortet wird
 oder wenn nur die dritte Frage beantwortet wird.
 
-27
-
-113.111
-6. Abschnitt
-
-Unvereinbarkeit
-§ 117. I. Wahl in unvereinbare Ämter oder Behörden
+9.6. Unvereinbarkeit
+§ 117 I. Wahl in unvereinbare Ämter oder Behörden
 1
 Wer in unvereinbare Ämter oder Behörden gewählt wird, hat der nach
-§ 119 zuständigen Behörde innert 4 Tagen zu erklären, ob der Bestand
-eines Unvereinbarkeitsgrundes anerkannt und auf welches Amt verzichtet
+§ 119 zuständigen Behörde innert 4 Tagen zu erklären, ob der Bestand eines Unvereinbarkeitsgrundes anerkannt und auf welches Amt verzichtet
 wird.
 2
-Wird die Unvereinbarkeit nicht bestritten und keine Erklärung abgegeben, stellt die Behörde fest, es werde Verzicht auf das neue Amt angenommen.
+Wird die Unvereinbarkeit nicht bestritten und keine Erklärung abgegeben, stellt die Behörde fest, es werde Verzicht auf das neue Amt angenom men.
 3
 Wird die Unvereinbarkeit bestritten, entscheidet die nach § 119 zuständige Behörde.
-§ 118. II. Verwandtschaftliche Unvereinbarkeit der Gewählten
+§ 118 II. Verwandtschaftliche Unvereinbarkeit der Gewählten
 1
 Werden wegen Verwandtschaft nicht wählbare Personen in Behörden
 oder Ämter gewählt, so hat die nach § 119 zuständige Behörde zunächst
 eine Verhandlung zum Zwecke der gütlichen Erledigung anzuordnen.
-2
+
+24
+
+113.111
 Wenn keine Einigung zustande kommt, hat die Behörde zu entscheiden,
 welche Wahl dahinfällt. Dabei sind in erster Linie bisherige Inhaber oder
 Inhaberinnen hauptamtlicher Stellen und danach die übrigen bisherigen
-Amtsinhaber oder Amtsinhaberinnen oder Behördemitglieder zu bestätigen. Von zwei bisherigen Amtsinhabern oder Amtsinhaberinnen oder
-Behördemitgliedern hat das Vorrecht, wer länger im Amte ist, von zwei
-Neugewählten im Falle von Majorzwahlen, wer am meisten Stimmen auf
-sich vereinigte, im Falle von Proporzwahlen, wer im Verhältnis zur Listenstimmenzahl der Partei das bessere Resultat aufweist.
-Zehnter Titel
-
-Die Validierung der Wahlen, die Erwahrung der
-Abstimmungsergebnisse und die Publikation
-§ 119. I. Validierung der Wahlen
-Die Validierung der Wahlen erfolgt:
-a) bei den Kantonsrats- und Regierungsratswahlen durch den Kantonsrat;
-b) bei den Ständeratswahlen durch den Regierungsrat;
-c) bei den regionalen Wahlen durch den Vorsteher oder die Vorsteherin
-des Oberamtes;
-d) bei den Gemeindewahlen durch den Gemeinderat; bei der ausserordentlichen Gemeindeorganisation durch das Gemeindeparlament.
-§ 120. II. Erwahrung der Abstimmungsergebnisse
-1
-Die Staatskanzlei erklärt auf Grund der Protokolle die kantonalen Abstimmungsvorlagen als angenommen oder verworfen.
-28
-
-113.111
+Amtsinhaber oder Amtsinhaberinnen oder Behördemitglieder zu bestätigen. Von zwei bisherigen Amtsinhabern oder Amtsinhaberinnen oder Behördemitgliedern hat das Vorrecht, wer länger im Amte ist, von zwei Neugewählten im Falle von Majorzwahlen, wer am meisten Stimmen auf sich
+vereinigte, im Falle von Proporzwahlen, wer im Verhältnis zur Listenstimmenzahl der Partei das bessere Resultat aufweist.
 2
 
+10. Die Validierung der Wahlen, die Erwahrung
+der Abstimmungsergebnisse und die
+Publikation
+§ 119 I. Validierung der Wahlen
+1
+Die Validierung der Wahlen erfolgt:
+a)
+bei den Kantonsrats- und Regierungsratswahlen durch den Kantonsrat;
+b)
+bei den Ständeratswahlen durch den Regierungsrat;
+c)
+bei den regionalen Wahlen durch den Vorsteher oder die Vorsteherin des Oberamtes;
+d)
+bei den Gemeindewahlen durch den Gemeinderat; bei der ausserordentlichen Gemeindeorganisation durch das Gemeindeparlament.
+§ 120 II. Erwahrung der Abstimmungsergebnisse
+1
+Die Staatskanzlei erklärt auf Grund der Protokolle die kantonalen Abstimmungsvorlagen als angenommen oder verworfen.
+2
 Bei Gemeindeabstimmungen erwahrt das Gemeindepräsidium die Abstimmungsergebnisse.
-§ 121. III. Publikationen
+§ 121 III. Publikationen
+1
 Die Ergebnisse der Wahlen und die Erwahrung der Abstimmungsergebnisse sind mit den Abstimmungszahlen zu veröffentlichen; ebenso die Validierung durch den Kantonsrat. Die übrigen Validierungsakte sind nur zu
 publizieren, wenn ein Wahlergebnis nicht validiert werden kann.
-Elfter Titel
 
-Die Aufbewahrung der Zählbögen, Wahl- und
-Stimmzettelpakete, Wahlvorschläge und
+11. Die Aufbewahrung der Zählbögen, Wahlund Stimmzettelpakete, Wahlvorschläge und
 Protokolle
-§ 122. I. Zählbögen sowie Wahl- und Stimmzettelpakete
-1. Aufbewahrung
-Die Zählbögen sowie die Wahl- und Stimmzettelpakete sind von der
-Staatskanzlei, dem Oberamt oder den Gemeinden bis zum Ablauf der
-Beschwerdefrist beziehungsweise bis zur rechtskräftigen Erledigung allfälliger Beschwerden aufzubewahren.
-1
+§ 122
 
-§ 123. Bei eidgenössischen Abstimmungen dauert die Aufbewahrung bis
-zur erfolgten Erwahrung der Ergebnisse durch den Bundesrat.
+I. Zählbögen sowie Wahl- und Stimmzettelpakete
+1. Aufbewahrung
+1
+Die Zählbögen sowie die Wahl- und Stimmzettelpakete sind von der
+Staatskanzlei, dem Oberamt oder den Gemeinden bis zum Ablauf der Beschwerdefrist beziehungsweise bis zur rechtskräftigen Erledigung allfälliger Beschwerden aufzubewahren.
+
+25
+
+113.111
+§ 123
+1
+Bei eidgenössischen Abstimmungen dauert die Aufbewahrung bis zur erfolgten Erwahrung der Ergebnisse durch den Bundesrat.
 2
 Bei den Nationalrats-, Kantonsrats- und Regierungsratswahlen dauert die
 Aufbewahrung bis zur Feststellung, dass die Wahl- und Stimmzettel zur
 amtlichen statistischen Bearbeitung nicht mehr benötigt werden.
-§ 124. 2. Vernichtung
-Nach Ablauf der Aufbewahrungsfrist hat die für die Aufbewahrung zuständige Amtsstelle die Zählbögen sowie die Wahl- und Stimmzettelpakete ungeöffnet zu vernichten.
-§ 125. II. Wahlvorschläge und Protokolle
+§ 124 2. Vernichtung
+1
+Nach Ablauf der Aufbewahrungsfrist hat die für die Aufbewahrung zuständige Amtsstelle die Zählbögen sowie die Wahl- und Stimmzettelpakete
+ungeöffnet zu vernichten.
+§ 125 II. Wahlvorschläge und Protokolle
+1
 Wahlvorschläge für Proporzwahlen und Protokolle sind von der Eingabestelle während der ganzen Amtsperiode aufzubewahren.
 
-29
-
-113.111
-Zwölfter Titel
-
-Proporzwahlverfahren: Nachrücken gewählter
-Ersatzmitglieder und Ersatzwahlen
-§ 126. I. Nachrücken
+12. Proporzwahlverfahren: Nachrücken
+gewählter Ersatzmitglieder und Ersatzwahlen
+§ 126 I. Nachrücken
 1
-Wird während der Amtsperiode ein nach dem Proporzwahlverfahren
-bestellter Sitz frei, hat die Eingabestelle als gewählt zu erklären, wer auf
-der betreffenden Liste unter den Nichtgewählten am meisten Stimmen
-erzielt hat.
+Wird während der Amtsperiode ein nach dem Proporzwahlverfahren bestellter Sitz frei, hat die Eingabestelle als gewählt zu erklären, wer auf der
+betreffenden Liste unter den Nichtgewählten am meisten Stimmen erzielt
+hat.
 2
 Wurde die Behörde zu Beginn der Amtsperiode in stiller Wahl bestellt, so
 rücken die Ersatzleute in der Reihenfolge nach, wie sie auf der Liste stehen.
@@ -1567,7 +1395,7 @@ Sind in einer Kirchgemeinde, welche die Konfessionsangehörigen aus
 mehreren Einwohnergemeinden umfasst, die Gemeinderatssitze auf die
 einzelnen Einwohnergemeinden aufgeteilt, so rückt bei einem frei werdenden Sitz das Ersatzmitglied aus der betreffenden Einwohnergemeinde
 nach. Diese Regelung gilt analog für regionale Wahlen.
-§ 127. II. Ersatzwahlen
+§ 127 II. Ersatzwahlen
 1
 Kann ein Sitz nicht durch Nachrücken besetzt werden, hat die Eingabestelle die Listenvertretung aufzufordern, innert einer angemessenen Frist
 einen Wahlvorschlag einzureichen.
@@ -1575,94 +1403,90 @@ einen Wahlvorschlag einzureichen.
 Der Wahlvorschlag bedarf der Zustimmung von mindestens drei Fünfteln
 aller noch stimmberechtigten Unterzeichnenden der Liste. War die Partei
 bei der Einreichung des Wahlvorschlags vom Beibringen der Unterschriften
-dispensiert (§ 38 Abs. 1 Satz 3), so kann der Vorstand der kantonalen Partei bzw. bei kommunalen Wahlen der Vorstand der Ortspartei, welche die
-betreffende Liste einreichte, einen Wahlvorschlag unterbreiten. Sofern bei
+dispensiert (§ 38 Abs. 1 Satz 3), so kann der Vorstand der kantonalen Partei
+bzw. bei kommunalen Wahlen der Vorstand der Ortspartei, welche die betreffende Liste einreichte, einen Wahlvorschlag unterbreiten. Sofern bei
 kommunalen Wahlen keine politische Gruppierung mehr existiert, kann
-1
-der Gemeinderat einen Wahlvorschlag unterbreiten. )
+der Gemeinderat einen Wahlvorschlag unterbreiten.*
 3
 Der oder die Vorgeschlagene gilt als in stiller Wahl gewählt.
-4
+
+26
+
+113.111
 Kommt auf diese Weise kein Vorschlag zustande, so hat eine Ersatzwahl
 zu erfolgen, und zwar nach dem Majorzwahlverfahren, wenn es sich um
 ein einziges Mandat handelt, und nach dem Proporzwahlverfahren, wenn
 gleichzeitig mehrere Kandidaten oder Kandidatinnen zu wählen sind.
 5
 Die Namen der Gewählten sind von der Eingabestelle zu publizieren.
+4
 
-________________
-1
+13. Volksinitiative, Volksauftrag und
+fakultatives Referendum
+§ 128
 
-)
-
-30
-
-§ 127 Absatz 2 Satz 2 und 3 angefügt am 6. Dezember 2006.
-
-113.111
-Dreizehnter Titel
-
-Volksinitiative, Volksauftrag1) und fakultatives
-Referendum
-§ 128. I. Volksinitiative
+I. Volksinitiative
 1. Vorverfahren
 a) Unterschriftenliste
 1
 Die Unterschriftenliste (Bogen, Blatt oder Karte) muss folgende Angaben
 enthalten:
-a) die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt
-sind;
-b) den Titel und den Wortlaut des Initiativbegehrens;
-c) das Datum der amtlichen Publikation des Initiativtextes,
-d) die Namen und Adressen von mindestens sieben im Kanton stimmberechtigten Urhebern oder Urheberinnen der Initiative (Initiativkomitee);
-e) die Rückzugsklausel;
-f) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
+a)
+die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt sind;
+b)
+den Titel und den Wortlaut des Initiativbegehrens;
+c)
+das Datum der amtlichen Publikation des Initiativtextes,
+d)
+die Namen und Adressen von mindestens sieben im Kanton stimmberechtigten Urhebern oder Urheberinnen der Initiative (Initiativkomitee);
+e)
+die Rückzugsklausel;
+f)
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
 2
-Die Unterschriftenliste kann weitere Angaben, namentlich eine kurze
-Begründung des Initiativbegehrens enthalten. Kommerzielle oder persönliche Werbung ist unzulässig.
+Die Unterschriftenliste kann weitere Angaben, namentlich eine kurze Begründung des Initiativbegehrens enthalten. Kommerzielle oder persönliche
+Werbung ist unzulässig.
 3
-Die Angaben nach Absatz 1 literae b-f und nach Absatz 2 müssen auf
-allen Unterschriftenlisten gleich lauten.
-§ 129. b) Anmeldung
+Die Angaben nach Absatz 1 literae b-f und nach Absatz 2 müssen auf allen Unterschriftenlisten gleich lauten.
+§ 129 b) Anmeldung
 1
 Das Initiativbegehren muss vor Beginn der Unterschriftensammlung bei
 der Staatskanzlei angemeldet werden.
 2
 Die Anmeldung muss enthalten:
-a) den Titel und den Wortlaut des Initiativbegehrens;
-b) ein Verzeichnis der Mitglieder des Initiativkomitees mit Name, Vorname, Jahrgang und Adresse;
-c) eine allfällige kurze Begründung;
-d) die Rückzugsklausel;
-e) Bestätigungen, dass alle Mitglieder des Initiativkomitees im Kanton
+a)
+den Titel und den Wortlaut des Initiativbegehrens;
+b)
+ein Verzeichnis der Mitglieder des Initiativkomitees mit Name, Vorname, Jahrgang und Adresse;
+c)
+eine allfällige kurze Begründung;
+d)
+die Rückzugsklausel;
+e)
+Bestätigungen, dass alle Mitglieder des Initiativkomitees im Kanton
 stimmberechtigt sind.
-§ 130. c) Formelle Vorprüfung
+§ 130 c) Formelle Vorprüfung
+1
 Die Staatskanzlei prüft, ob die vorgesehene Unterschriftenliste den Vorschriften der Verfassung und dieses Gesetzes entspricht. Sie teilt das Ergebnis der Prüfung dem Initiativkomitee mit.
-§ 131. d) Publikation
-1
-Die Staatskanzlei veröffentlicht das Initiativbegehren im Amtsblatt.
-________________
-1
 
-)
-
-Fassung vom 3. September 2003 (WoV-Gesetz).
-
-31
+27
 
 113.111
+§ 131 d) Publikation
+1
+Die Staatskanzlei veröffentlicht das Initiativbegehren im Amtsblatt.
 2
-
 Ist der Titel eines Initiativbegehrens offensichtlich irreführend, enthält er
 kommerzielle oder persönliche Werbung oder gibt er zu Verwechslungen
 Anlass, so wird er von der Staatskanzlei geändert.
 3
-Publiziert werden Titel und Wortlaut des Initiativbegehrens sowie die
-Angaben nach § 129 Absatz 2 litera b und das Datum, bis zu welchem das
-Initiativbegehren eingereicht werden kann.
+Publiziert werden Titel und Wortlaut des Initiativbegehrens sowie die Angaben nach § 129 Absatz 2 litera b und das Datum, bis zu welchem das Initiativbegehren eingereicht werden kann.
 4
 Ist die Initiative bis zu diesem Datum nicht eingereicht worden, so gibt
 dies die Staatskanzlei im Amtsblatt bekannt.
-§ 132. 2. Unterstützung durch Stimmberechtigte
+§ 132
+
+2. Unterstützung durch Stimmberechtigte
 a) Unterzeichnung
 1
 Wer ein Initiativbegehren unterstützen will, muss die Unterschriftenliste
@@ -1674,7 +1498,9 @@ Unterzeichnung im Namen Dritter ist untersagt.
 3
 Auf einer Unterschriftenliste dürfen nur stimmberechtigte Personen der
 genannten Einwohnergemeinde unterzeichnen.
-§ 133. b) Stimmrechtsbescheinigung
+§ 133
+
+b) Stimmrechtsbescheinigung
 aa) Grundsatz und Zuständigkeit
 1
 Die Unterschrift wird nur anerkannt, wenn die Amtsperson der Einwohnergemeinde bescheinigt, dass die unterzeichnende Person bei Eingang
@@ -1684,7 +1510,7 @@ hat und in kantonalen Angelegenheiten stimmberechtigt ist.
 Zuständig zur Stimmrechtsbescheinigung sind der Gemeindepräsident
 oder die Gemeindepräsidentin, der Vizepräsident oder die Vizepräsidentin,
 der Gemeindeschreiber und sein Stellvertreter oder die Gemeindeschreiberin und ihre Stellvertreterin, der Stimmregisterführer oder die Stimmregisterführerin und der Schriftenkontrollführer oder die Schriftenkontrollführerin.
-§ 134. bb) Verfahren
+§ 134 bb) Verfahren
 1
 Die Amtsperson streicht unter Angabe des Grundes die Unterschriften,
 welche die Voraussetzungen von § 132 nicht erfüllen.
@@ -1693,29 +1519,30 @@ Sie bescheinigt die Stimmberechtigung der Unterzeichnenden, datiert
 und unterzeichnet die Bescheinigung und fügt den Amtsstempel oder die
 Bezeichnung ihrer amtlichen Stellung bei.
 3
-Die Bescheinigung kann für mehrere Unterschriftenlisten gesamthaft
-ausgestellt werden.
+Die Bescheinigung kann für mehrere Unterschriftenlisten gesamthaft ausgestellt werden.
 4
-Die Behörde hat die Unterschriftenliste spätestens nach 10 Tagen den
-Einreichenden zurückzugeben.
-§ 135. 3. Unterstützung durch Einwohnergemeinden
+Die Behörde hat die Unterschriftenliste spätestens nach 10 Tagen den Einreichenden zurückzugeben.
+
+28
+
+113.111
+§ 135 3. Unterstützung durch Einwohnergemeinden
 1
 Einwohnergemeinden, die eine Initiative unterstützen wollen, müssen die
-Unterschriftenliste aufgrund eines Gemeindebeschlusses durch den Gemeindepräsidenten oder durch die Gemeindepräsidentin und den Gemeindeschreiber oder die Gemeindeschreiberin unterzeichnen und einen
-Protokollauszug beilegen.
+Unterschriftenliste aufgrund eines Gemeindebeschlusses durch den Gemeindepräsidenten oder durch die Gemeindepräsidentin und den Gemeindeschreiber oder die Gemeindeschreiberin unterzeichnen und einen Protokollauszug beilegen.
 2
 Der Gemeindebeschluss geht von der Gemeindeversammlung oder vom
 Gemeindeparlament aus.
-32
+§ 136
 
-113.111
-§ 136. 4. Einreichung und Erwahrung
+4. Einreichung und Erwahrung
 a) Einreichung
 1
-Die Listen mit den Stimmrechtsbescheinigungen sind bei der Staatskanzlei gesamthaft einzureichen.
+Die Listen mit den Stimmrechtsbescheinigungen sind bei der Staatskanzlei
+gesamthaft einzureichen.
 2
 Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
-§ 137. b) Zustandekommen
+§ 137 b) Zustandekommen
 1
 Die Staatskanzlei prüft, ob die Unterschriftenlisten den Formvorschriften
 entsprechen.
@@ -1723,84 +1550,68 @@ entsprechen.
 Sie lässt Mängel der Stimmrechtsbescheinigungen oder der Gemeindebeschlüsse beheben, soweit das Zustandekommen der Initiative davon abhängt. Diese Mängel können auch nach Ablauf der Eingabefrist behoben
 werden.
 3
-Ungültig sind:
-a) Unterschriften auf Listen, welche den Formvorschriften nicht entsprechen;
-b) Unterschriften von Personen, deren Stimmrecht nicht bescheinigt worden ist;
-c) Unterschriften auf Listen, die nach Ablauf von 18 Monaten seit der
-1
-amtlichen Publikation des Initiativtextes eingereicht werden. )
+Ungültig sind:*
+a)
+Unterschriften auf Listen, welche den Formvorschriften nicht entsprechen;
+b)
+Unterschriften von Personen, deren Stimmrecht nicht bescheinigt
+worden ist;
+c)
+Unterschriften auf Listen, die nach Ablauf von 18 Monaten seit der
+amtlichen Publikation des Initiativtextes eingereicht werden.
 4
 Die Staatskanzlei zählt die gültigen Unterschriften nur bis zur Erreichung
 des verfassungsmässigen Quorums. Sie stellt mittels Verfügung fest, ob die
-2
-Initiative zustande gekommen ist und veröffentlicht diese im Amtsblatt. )
+Initiative zustande gekommen ist und veröffentlicht diese im Amtsblatt.*
 5
-3
-... )
-§ 138. 5. Ungültigerklärung
+…*
+§ 138 5. Ungültigerklärung
+1
 Die Initiative ist ungültig, wenn sie rechtswidrig ist oder die Einheit der
 Materie oder der Form nicht gewahrt ist.
 2
-Hält der Regierungsrat die Initiative für ungültig, beantragt er dem Kantonsrat die Ungültigerklärung.
+Hält der Regierungsrat die Initiative für ungültig, beantragt er dem
+Kantonsrat die Ungültigerklärung.
 3
 Der Kantonsrat entscheidet.
-1
-
-§ 139. 6. Materielle Behandlung
+§ 139 6. Materielle Behandlung
 1
 Hält der Regierungsrat die Initiative für gültig, so gibt er dem Kantonsrat
 vom Initiativbegehren Kenntnis.
 2
 Er erstellt Botschaft und Entwurf und stellt Antrag an den Kantonsrat auf
-Annahme oder Ablehnung des Begehrens, allenfalls auf Ausarbeitung
-eines Gegenvorschlages.
-§ 140. 7. Rückzug
-1
-Eine Initiative kann bis zehn Tage nach dem Kantonsratsbeschluss über
-die Annahme oder Ablehnung des Begehrens zurückgezogen werden.
-4
-Vorbehalten bleibt Absatz 2. )
-________________
-1
+Annahme oder Ablehnung des Begehrens, allenfalls auf Ausarbeitung eines Gegenvorschlages.
 
-)
-)
-)
-4
-)
-2
-3
-
-§ 137 Absatz 3 Fassung vom 28. Januar 2004.
-§ 137 Absatz 4 Fassung vom 28. Januar 2004.
-§ 137 Absatz 5 aufgehoben am 28. Januar 2004.
-§ 140 Absatz 1 Fassung vom 6. Dezember 2006.
-
-33
+29
 
 113.111
+§ 140 7. Rückzug
+1
+Eine Initiative kann bis zehn Tage nach dem Kantonsratsbeschluss über
+die Annahme oder Ablehnung des Begehrens zurückgezogen werden. Vorbehalten bleibt Absatz 2.*
 2
-
-Wird der Initiative ein Gegenvorschlag gegenübergestellt, ist der Rückzug der Initiative bis zehn Tage nach der Schlussabstimmung des Kantonsrates über die Initiative bzw. den Umsetzungserlass und den Gegenvor1
-schlag zulässig. )
+Wird der Initiative ein Gegenvorschlag gegenübergestellt, ist der Rückzug
+der Initiative bis zehn Tage nach der Schlussabstimmung des Kantonsrates
+über die Initiative bzw. den Umsetzungserlass und den Gegenvorschlag zulässig.*
 3
 Die Rückzugserklärung ist schriftlich bei der Staatskanzlei einzureichen.
 Der Rückzug wird im Amtsblatt veröffentlicht.
 4
 Bei einem Rückzug der Initiative entfällt der Umsetzungserlass, und der
-Gegenvorschlag unterliegt als ordentlicher Kantonsratsbeschluss dem
-2
-Referendum. )
-§ 141. 8. Volksabstimmung bei einem Gegenvorschlag
+Gegenvorschlag unterliegt als ordentlicher Kantonsratsbeschluss dem Referendum.*
+§ 141 8. Volksabstimmung bei einem Gegenvorschlag
+1
 Bei einer Initiative und einem Gegenvorschlag werden den Stimmberechtigten auf dem gleichen Stimmzettel 3 Fragen vorgelegt. Die Fragen lauten:
-1. Wollen Sie die Initiative «. . . (Titel) . . . » vom . . . annehmen?
-2. Wollen Sie den Gegenvorschlag des Kantonsrates vom . . . annehmen?
-3. Falls sowohl die Initiative als auch der Gegenvorschlag des Kantonsrates angenommen werden: Soll die Initiative (1) oder der Gegenvorschlag (2) in Kraft treten?
-§ 142. 9. Weitere Bestimmungen
+1.
+Wollen Sie die Initiative «. . . (Titel) . . . » vom . . . annehmen?
+2.
+Wollen Sie den Gegenvorschlag des Kantonsrates vom . . . annehmen?
+3.
+Falls sowohl die Initiative als auch der Gegenvorschlag des Kantonsrates angenommen werden: Soll die Initiative (1) oder der Gegenvorschlag (2) in Kraft treten?
+§ 142 9. Weitere Bestimmungen
+1
 Das Bundesrecht findet sinngemäss ergänzende Anwendung.
-bis 3
-
-§ 142 . )10. Globalbudgetinitiative
+§ 142bis*10. Globalbudgetinitiative
 1
 Die Globalbudgetinitiative bezweckt, ein vom Kantonsrat beschlossenes
 mehrjähriges Globalbudget mit Wirkung für die nächste Globalbudgetperiode in bestimmter Richtung zu ändern.
@@ -1811,152 +1622,122 @@ Er sorgt für ein ausgewogenes Leistungsverhältnis innerhalb des Staatshaushalt
 3
 Der Kantonsrat kann in seiner Vorlage an das Volk Antrag auf Änderung
 des Steuerfusses stellen. Der Zuschlag gilt für die ganze Dauer des Globalbudgets. Die Kompetenz des Kantonsrates zur Erhebung von Zuschlägen
-4
-gemäss § 5 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern )
+gemäss § 5 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern 1)
 wird davon nicht betroffen.
 4
-Die §§ 128 bis 142 finden sinngemäss Anwendung.
-5
-
-§ 143. ) Volksauftrag
+Die §§ 128 - 142 finden sinngemäss Anwendung.
+§ 143* Volksauftrag
 1. Gegenstand
-1
-6
-Der Volksauftrag nach Artikel 34 Kantonsverfassung ) kann alles betref7
-fen, was Gegenstand eines Auftrags nach § 35 des Kantonsratsgesetzes )
-sein kann, insbesondere alle Fragen der Rechtsetzung und der politischen
-________________
-1
 
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
+1)
 
-34
+30
 
-§ 140 Absatz 2 Fassung vom 6. Dezember 2006.
-§ 140 Absatz 4 angefügt am 6. Dezember 2006.
-bis
-§ 142 eingefügt am 3. September 2003 (WoV-Gesetz).
 BGS 614.11.
-§ 143 Fassung vom 3. September 2003 (WoV-Gesetz).
-BGS 111.1.
-BGS 121.1.
 
 113.111
+Der Volksauftrag nach Artikel 34 Kantonsverfassung1) kann alles betreffen, was Gegenstand eines Auftrags nach § 35 des Kantonsratsgesetzes 2)
+sein kann, insbesondere alle Fragen der Rechtsetzung und der politischen
 Planung. Wirkung und Verfahren im Kantonsrat richten sich nach dem
 Kantonsratsgesetz und dem Geschäftsreglement des Kantonsrates.
 2
 Der Volksauftrag muss sich auf ein einheitliches Sachgebiet beziehen.
-§ 144. 2. Ausnahmen
-1
-Unzulässig sind Volksaufträge ) über:
-2
-a) die Zulässigkeit einer Volksinitiative oder eines Volksauftrages );
-b) die Kürzung oder Streichung eines beschlossenen Globalbudgets oder
-3
-über den Voranschlag als Ganzes; )
-c) die genehmigte Staatsrechnung;
-d) Wahlen;
-e) Begnadigungen;
-f) Beschwerden und Petitionen;
-g) Stellungnahmen zu Vernehmlassungen des Regierungsrates an Bundesbehörden;
-h) Personalangelegenheiten;
-i) Verfahrensbeschlüsse;
-j) die Validierung der Kantonsrats- und der Regierungsratswahlen.
-§ 145. 3. Unterschriftenliste
-Die Unterschriftenliste (Bogen, Blatt oder Karte) muss folgende Angaben
-enthalten:
-a) die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt
-sind;
-b) den Wortlaut des Antrages und eine kurze Begründung;
-c) den Namen und die Adresse des Erstunterzeichners oder der Erstunterzeichnerin;
-d) die Rückzugsklausel;
-e) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
-2
-Die Angaben nach Absatz 1 literae b-e müssen auf allen Unterschriftenlisten gleich lauten. Kommerzielle oder persönliche Werbung ist unzulässig.
 1
 
-§ 146. 4. Weitere Bestimmungen
+§ 144 2. Ausnahmen
+1
+Unzulässig sind Volksaufträge über:
+a)
+die Zulässigkeit einer Volksinitiative oder eines Volksauftrages;
+b)* die Kürzung oder Streichung eines beschlossenen Globalbudgets
+oder über den Voranschlag als Ganzes;
+c)
+die genehmigte Staatsrechnung;
+d)
+Wahlen;
+e)
+Begnadigungen;
+f)
+Beschwerden und Petitionen;
+g)
+Stellungnahmen zu Vernehmlassungen des Regierungsrates an Bundesbehörden;
+h)
+Personalangelegenheiten;
+i)
+Verfahrensbeschlüsse;
+j
+die Validierung der Kantonsrats- und der Regierungsratswahlen.
+§ 145 3. Unterschriftenliste
+1
+Die Unterschriftenliste (Bogen, Blatt oder Karte) muss folgende Angaben
+enthalten:
+a)
+die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt sind;
+b)
+den Wortlaut des Antrages und eine kurze Begründung;
+c)
+den Namen und die Adresse des Erstunterzeichners oder der Erstunterzeichnerin;
+d)
+die Rückzugsklausel;
+e)
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
+2
+Die Angaben nach Absatz 1 literae b-e müssen auf allen Unterschriftenlisten gleich lauten. Kommerzielle oder persönliche Werbung ist unzulässig.
+§ 146 4. Weitere Bestimmungen
 1
 Die für die Initiative aufgestellten Bestimmungen über Unterzeichnung,
 Stimmrechtsbescheinigung, Einreichung und Erwahrung gelten sinngemäss
-4
-auch für den Volksauftrag ).
+auch für den Volksauftrag.
 2
 Die Staatskanzlei zählt die gültigen Unterschriften nur bis zur Erreichung
-des verfassungsmässigen Quorums und stellt mittels Verfügung fest, ob
-5
-6
-der Volksauftrag ) zustande gekommen ist. ) Die Verfügung wird dem
-Erstunterzeichner oder der Erstunterzeichnerin eröffnet.
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
+des verfassungsmässigen Quorums und stellt mittels Verfügung fest, ob der
+Volksauftrag zustande gekommen ist. Die Verfügung wird dem Erstunterzeichner oder der Erstunterzeichnerin eröffnet.*
 3
+Ist der Volksauftrag zustande gekommen, so übermittelt die Staatskanzlei
+ihre Verfügung und den Auftragstext der Ratsleitung des Kantonsrates.
+1)
+2)
 
-Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
-§ 144 litera b Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
-§ 146 Absatz 2 Satz 1 Fassung vom 28. Januar 2004.
+BGS 111.1.
+BGS 121.1.
 
-35
+31
 
 113.111
-3
-
+§ 147 5. Rückzug
 1
-
-Ist der Volksauftrag ) zustande gekommen, so übermittelt die Staatskanzlei ihre Verfügung und den Auftragstext der Ratsleitung des Kantonsrates.
-§ 147. 5. Rückzug
 Bis zum Beginn der Beratung im Kantonsrat kann der Erstunterzeichner
-2
-oder die Erstunterzeichnerin den Volksauftrag ) zurückziehen.
-§ 148. III. Fakultatives Referendum
+oder die Erstunterzeichnerin den Volksauftrag zurückziehen.
+§ 148
+
+III. Fakultatives Referendum
 1. Ausnahmen
 1
 Vom fakultativen Referendum ausgenommen sind Kantonsratsbeschlüsse,
 die
-a) lediglich auf Kenntnisnahme lauten;
-b) Empfehlungen zur Annahme oder Ablehnung eines Initiativbegehrens
-abgeben;
-c) Erlasse in Kraft setzen;
-d) gestützt auf § 43 Absatz 4 des Gesetzes über die wirkungsorientierte
-3
-Verwaltungsführung ergehen. )
+a)
+lediglich auf Kenntnisnahme lauten;
+b)
+Empfehlungen zur Annahme oder Ablehnung eines Initiativbegehrens abgeben;
+c)
+Erlasse in Kraft setzen;
+d)*
+gestützt auf § 43 Absatz 4 des Gesetzes über die wirkungsorientierte
+Verwaltungsführung ergehen.
 2
 Ferner sind ausgenommen Verfahrensbeschlüsse sowie Kantonsratsbeschlüsse über
-a) die Validierung der Kantonsrats- und der Regierungsratswahlen;
-4
-b) ... )
-c) die Zuteilung der Kantonsratsmandate an die Wahlkreise;
-d) die Festsetzung von Wahlvoraussetzungen für die vom Kantonsrat zu
-wählenden Beamten und Beamtinnen;
-e) die Übertragung von Rechtsetzungsbefugnissen an den Regierungsrat
-(Art. 71 Abs. 2 KV).
-§ 149. 2. Publikation
+a)
+die Validierung der Kantonsrats- und der Regierungsratswahlen;
+b)*
+…
+c)
+die Zuteilung der Kantonsratsmandate an die Wahlkreise;
+d)
+die Festsetzung von Wahlvoraussetzungen für die vom Kantonsrat
+zu wählenden Beamten und Beamtinnen;
+e)
+die Übertragung von Rechtsetzungsbefugnissen an den Regierungsrat (Art. 71 Abs. 2 KV).
+§ 149 2. Publikation
 1
 Die Staatskanzlei veröffentlicht den dem Referendum unterliegenden
 Kantonsratsbeschluss im Amtsblatt. Besonders umfangreiche Beschlüsse
@@ -1965,50 +1746,34 @@ kann.
 2
 Die Publikation weist auf das fakultative Referendum und den Ablauf der
 Referendumsfrist hin.
-§ 150. 3. Unterschriftenliste
+§ 150 3. Unterschriftenliste
 1
 Die Unterschriftenliste (Bogen, Blatt oder Karte) muss folgende Angaben
 enthalten:
-a) die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt
-sind;
-b) die Bezeichnung des Kantonsratsbeschlusses, über den die Volksabstimmung verlangt wird (Titel und Datum);
-c) das Datum der amtlichen Publikation des Kantonsratsbeschlusses;
-________________
-1
-
-)
-)
-)
-4
-)
+a)
+die Einwohnergemeinde, in der die Unterzeichnenden stimmberechtigt sind;
+b)
+die Bezeichnung des Kantonsratsbeschlusses, über den die Volksabstimmung verlangt wird (Titel und Datum);
+c)
+das Datum der amtlichen Publikation des Kantonsratsbeschlusses;
+d)
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
 2
+Die Unterschriftenliste kann weitere Angaben, namentlich eine kurze Begründung des Referendumsbegehrens enthalten. Kommerzielle oder persönliche Werbung ist unzulässig.
 3
+Die Angaben nach Absatz 1 literae b-d und nach Absatz 2 müssen auf allen Unterschriftenlisten gleich lauten.
 
-36
-
-Fassung vom 3. September 2003 (WoV-Gesetz).
-Fassung vom 3. September 2003 (WoV-Gesetz).
-§ 148 Absatz 1 litera d angefügt am 3. September 2003 (WoV-Gesetz).
-§ 148 Absatz 2 litera b aufgehoben am 28. Januar 2004.
+32
 
 113.111
-d) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht (Art. 282 StGB).
-2
-Die Unterschriftenliste kann weitere Angaben, namentlich eine kurze
-Begründung des Referendumsbegehrens enthalten. Kommerzielle oder
-persönliche Werbung ist unzulässig.
-3
-Die Angaben nach Absatz 1 literae b-d und nach Absatz 2 müssen auf
-allen Unterschriftenlisten gleich lauten.
-§ 151. 4. Begehren von Einwohnergemeinden
+§ 151 4. Begehren von Einwohnergemeinden
 1
 Einwohnergemeinden, die das Referendum ergreifen wollen, müssen die
-Unterschriftenliste aufgrund eines Gemeindebeschlusses durch den Gemeindepräsidenten oder durch die Gemeindepräsidentin und den Gemeindeschreiber oder die Gemeindeschreiberin unterzeichnen und einen
-Protokollauszug beilegen.
+Unterschriftenliste aufgrund eines Gemeindebeschlusses durch den Gemeindepräsidenten oder durch die Gemeindepräsidentin und den Gemeindeschreiber oder die Gemeindeschreiberin unterzeichnen und einen Protokollauszug beilegen.
 2
 Der Gemeindebeschluss geht von der Gemeindeversammlung oder vom
 Gemeindeparlament aus.
-§ 152. 5. Weitere Bestimmungen
+§ 152 5. Weitere Bestimmungen
 1
 Die für die Initiative aufgestellten Bestimmungen über Unterzeichnung,
 Stimmrechtsbescheinigung, Einreichung und Erwahrung gelten sinngemäss
@@ -2016,309 +1781,762 @@ auch für das Referendum.
 2
 Die Staatskanzlei zählt die gültigen Unterschriften nur bis zur Erreichung
 des verfassungsmässigen Quorums. Sie stellt mittels Verfügung fest, ob das
-Referendum zustande gekommen ist und veröffentlicht diese im Amts1
-blatt. )
+Referendum zustande gekommen ist und veröffentlicht diese im Amtsblatt.*
 3
 Der Rückzug eines Referendums ist nicht zulässig.
 4
 Das Bundesrecht findet sinngemäss ergänzende Anwendung.
-§ 153. 6. Volksabstimmung
-Wenn das Referendum zustande gekommen ist, wird den Stimmberechtigten die Frage vorgelegt: Wollen Sie den Kantonsratsbeschluss «... (Titel)...»
-vom ... annehmen?
-Vierzehnter Titel
-
-Abberufungsbegehren
-§ 154. Die für die Initiative aufgestellten Bestimmungen über Unterzeichnung, Stimmrechtsbescheinigung, Einreichung und Erwahrung gelten
-sinngemäss auch für das Abberufungsbegehren nach Artikel 28 KV. Für
-den Rückzug des Abberufungsbegehrens gelten die Absätze 2 und 3 von
-§ 140.
-
-________________
+§ 153 6. Volksabstimmung
 1
+Wenn das Referendum zustande gekommen ist, wird den Stimmberechtigten die Frage vorgelegt: Wollen Sie den Kantonsratsbeschluss «...
+(Titel)...» vom ... annehmen?
 
-)
+14. Abberufungsbegehren
+§ 154
+1
+Die für die Initiative aufgestellten Bestimmungen über Unterzeichnung,
+Stimmrechtsbescheinigung, Einreichung und Erwahrung gelten sinngemäss
+auch für das Abberufungsbegehren nach Artikel 28 KV. Für den Rückzug
+des Abberufungsbegehrens gelten die Absätze 2 und 3 von § 140.
 
-§ 152 Absatz 2 Fassung vom 28. Januar 2004.
-
-37
-
-113.111
-Fünfzehnter Titel
-
-Vernehmlassungen
-§ 155. Verfahren und Publikation
+15. Vernehmlassungen
+§ 155 Verfahren und Publikation
 1
 Vernehmlassungen nach Artikel 39 KV werden vom Regierungsrat angeordnet und vom zuständigen Departement durchgeführt. Der Regierungsrat bezeichnet jeweils die Adressaten.
 2
 Die Eröffnung des Vernehmlassungsverfahrens wird im Amtsblatt publiziert. Die Publikation enthält:
-a) den Titel der Vorlage;
-b) den Hinweis, wo die Vorlage eingesehen und bezogen werden kann;
-c) das Datum, bis zu welchem die Stellungnahme eingereicht werden
+a)
+den Titel der Vorlage;
+b)
+den Hinweis, wo die Vorlage eingesehen und bezogen werden
+kann;
+c)
+das Datum, bis zu welchem die Stellungnahme eingereicht werden
 kann, und den Hinweis, wo die Stellungnahmen eingesehen werden
 können.
-Sechzehnter Titel
+33
 
-Beschwerdeverfahren
-§ 156. I. Bei eidgenössischen Wahlen und Abstimmungen
+113.111
+16. Beschwerdeverfahren
+§ 156 I. Bei eidgenössischen Wahlen und Abstimmungen
 1
 Beschwerden gegen eidgenössische Wahlen und Abstimmungen sind
 beim Regierungsrat einzureichen.
 2
 Das Beschwerderecht richtet sich nach Bundesrecht.
-1
-
-§ 157. ) II. Bei kantonalen, regionalen und kommunalen Wahlen und
-Abstimmungen
+§ 157* II. Bei kantonalen, regionalen und kommunalen Wahlen und Abstimmungen
 1. Zuständigkeit
 1
-Gegen die Kantonsrats- und Regierungsratswahlen kann beim Verwaltungsgericht, gegen alle übrigen kantonalen, regionalen und kommunalen
-Wahlen und Abstimmungen kann beim Regierungsrat Beschwerde erhoben werden.
+Gegen alle kantonalen, regionalen und kommunalen Wahlen und Abstimmungen kann beim Verwaltungsgericht Beschwerde erhoben werden.
+Ausgeschlossen ist die Beschwerde gegen Akte des Kantonsrates und der
+Regierung.*
 2
 Beschwerde kann geführt werden:
-a) wegen Verletzung des Stimmrechts (Stimmrechtsbeschwerde);
-b) wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung
-von Abstimmungen (Abstimmungsbeschwerde);
-c) wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung
-von Wahlen (Wahlbeschwerde).
-§ 158. Verfügungen der Wahlbüros sind mit einer Wahl- oder Abstimmungsbeschwerde anzufechten.
-§ 159. Verfügungen des Stimmregisterführers oder der Stimmregisterführerin sind mit einer Stimmrechtsbeschwerde anzufechten.
-________________
+a)
+wegen Verletzung des Stimmrechts (Stimmrechtsbeschwerde);
+b)
+wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen (Abstimmungsbeschwerde);
+c)
+wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen (Wahlbeschwerde).
+§ 158
 1
-
-)
-
-38
-
-§ 157 Fassung vom 28. Januar 2004.
-
-113.111
+Verfügungen der Wahlbüros sind mit einer Wahl- oder Abstimmungsbeschwerde anzufechten.
+§ 159
 1
-
-§ 160. ) 2. Frist
-Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der
-Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.
-§ 161. 3. Inhalt der Beschwerdeschrift
+Verfügungen des Stimmregisterführers oder der Stimmregisterführerin
+sind mit einer Stimmrechtsbeschwerde anzufechten.
+§ 160* 2. Frist
+1
+Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.
+§ 161 3. Inhalt der Beschwerdeschrift
+1
 Die Beschwerdeschrift muss einen Antrag, eine kurze Darstellung des
 Sachverhaltes und eine Begründung enthalten.
-2
-
-§ 162. 4. Verfahren bei Beschwerden an den Regierungsrat )
+§ 162 4. Verfahren bei Beschwerden an den Regierungsrat*
+1
 Die Staatskanzlei klärt den Sachverhalt ab und stellt dem Regierungsrat
-3
-Antrag. ... )
+Antrag.*
 2
-Die Staatskanzlei ist befugt, die zur Abklärung des Tatbestandes notwendigen Beweiserhebungen von Amtes wegen vorzunehmen und die
-entsprechenden Verfügungen zu erlassen. Zu diesem Zwecke kann sie die
+Die Staatskanzlei ist befugt, die zur Abklärung des Tatbestandes notwendigen Beweiserhebungen von Amtes wegen vorzunehmen und die entsprechenden Verfügungen zu erlassen. Zu diesem Zwecke kann sie die
 Wahl- und Stimmzettelpakete durch den Vorsteher oder die Vorsteherin
 des Oberamtes öffnen lassen und die Wahl- und Stimmzettel zu den Beschwerdeakten herausverlangen. § 104 Absatz 2 ist anwendbar.
 3
-Die Staatskanzlei kann die Untersuchung des Tatbestandes ganz oder
-teilweise dem zuständigen Oberamt übertragen.
-4
+Die Staatskanzlei kann die Untersuchung des Tatbestandes ganz oder teilweise dem zuständigen Oberamt übertragen.
+34
+
+113.111
 Auf querulatorische oder missbräuchliche Beschwerden wird nicht eingetreten.
 5
-Im übrigen richtet sich das Verfahren nach den Bestimmungen des Geset4
-zes über den Rechtsschutz in Verwaltungssachen vom 15. November 1970 )
-5
-und des Gemeindegesetzes vom 16. Februar 1992. )
-1
+Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 15. November
+19701)und des Gemeindegesetzes vom 16. Februar 19922).
+4
 
-bis 6
-
-§ 162 . )Verfahren bei Beschwerden an das Verwaltungsgericht
+§ 162bis* Verfahren bei Beschwerden an das Verwaltungsgericht
 1
 Das Verwaltungsgericht hat die in § 162 Absatz 2 genannten Befugnisse
 und kann die Staatskanzlei oder die Oberämter zur Abklärung des Sachverhalts beiziehen.
 2
 § 162 Absatz 4 und § 163 sind anwendbar.
-§ 163. 5. Beschwerdeentscheid
-7
-a) Aufhebung der Wahl- oder Abstimmung / Erledigungsfrist )
+§ 163
+
+5. Beschwerdeentscheid
+a) Aufhebung der Wahl- oder Abstimmung / Erledigungsfrist*
 1
 Wahl- oder Abstimmungsbeschwerden sind ohne nähere Prüfung abzuweisen, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art
 noch nach ihrem Umfang dazu geeignet waren, das Hauptresultat der
 Wahl oder Abstimmung wesentlich zu beeinflussen.
 2
 Das Verwaltungsgericht entscheidet in der Regel innert eines Monats
-8
-nach Eingang der Beschwerde. )
+nach Eingang der Beschwerde.*
+§ 164
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-8
-)
-2
-3
-
-§ 160 Fassung vom 28. Januar 2004.
-Marginalie zu § 162 Fassung vom 28. Januar 2004.
-§ 162 Absatz 1 Satz 2 aufgehoben am 28. Januar 2004.
-BGS 124.11.
-BGS 131.1.
-bis
-§ 162 eingefügt am 28. Januar 2004.
-Marginalie zu § 163 Fassung vom 28. Januar 2004.
-§ 163 Absatz 2 angefügt am 28. Januar 2004.
-
-39
-
-113.111
-§ 164. b) Folgen der Aufhebung / Kostentragung bei Vergehen gegen den
-1
-Volkswillen )
+b) Folgen der Aufhebung / Kostentragung bei Vergehen gegen
+den Volkswillen*
 1
 Wird eine Wahl oder Abstimmung aufgehoben, so muss sie wiederholt
 werden.
 2
 Bei Vergehen gegen den Volkswillen können dem oder der Schuldigen
-die Kosten des Administrativverfahrens, des Beschwerdeverfahrens und
-2
-der Wiederholung eines Urnenganges auferlegt werden. )
-§ 165. c) Richtigstellung des Ergebnisses
+die Kosten des Administrativverfahrens, des Beschwerdeverfahrens und der
+Wiederholung eines Urnenganges auferlegt werden.*
+§ 165 c) Richtigstellung des Ergebnisses
 1
 Zeigt die Untersuchung, dass gültige oder ungültige Stimmzettel vom
-Wahlbüro nicht richtig beurteilt und behandelt worden sind, so ist das
-Ergebnis richtigzustellen, sofern die Wahl oder Abstimmung nicht aufgehoben werden muss.
+Wahlbüro nicht richtig beurteilt und behandelt worden sind, so ist das Ergebnis richtigzustellen, sofern die Wahl oder Abstimmung nicht aufgehoben werden muss.
 2
 Ergibt die Richtigstellung der Resultate einer Wahl Stimmengleichheit, so
 entscheidet das Los.
 3
 Ergibt die Richtigstellung der Resultate einer Abstimmung Stimmengleichheit, so gilt die Vorlage als verworfen.
-§ 166. 6. Aufsichtsrecht
+§ 166 6. Aufsichtsrecht
 1
-Der Regierungsrat kann in jedem Falle von sich aus eine Überprüfung
-anordnen, wenn der Verdacht eines Wahlvergehens besteht oder wenn
-ihm Unregelmässigkeiten im Wahl- oder Abstimmungsverfahren bekannt
-werden, welche geeignet waren, das Ergebnis zu beeinflussen.
+Der Regierungsrat kann in jedem Falle von sich aus eine Überprüfung anordnen, wenn der Verdacht eines Wahlvergehens besteht oder wenn ihm
+Unregelmässigkeiten im Wahl- oder Abstimmungsverfahren bekannt werden, welche geeignet waren, das Ergebnis zu beeinflussen.
 2
 Untersuchende und antragstellende Behörde ist die Staatskanzlei. Sie
-3
-überweist Straftatbestände der Staatsanwaltschaft. )
-§ 167. III. Bei Volksbegehren
-Gegen die Verweigerung der Stimmrechtsbescheinigung kann innert 10
-Tagen seit Rückgabe der Unterschriftenliste, spätestens aber am Tag des
-Ablaufs der Eingabefrist für die Initiative, das Referendum oder das Abberufungsbegehren, beim Regierungsrat schriftlich und unter Angabe der
-Gründe Stimmrechtsbeschwerde erhoben werden.
-2
-Gegen Verfügungen der Staatskanzlei kann innert 10 Tagen beim Regierungsrat schriftlich und unter Angabe der Gründe Stimmrechtsbeschwerde
-erhoben werden.
-3
-§ 162 Absätze 4 und 5 sind anwendbar.
-1
+überweist Straftatbestände der Staatsanwaltschaft.*
 
-________________
-1
+1)
+2)
 
-)
-)
-)
+BGS 124.11.
+BGS 131.1.
 
-2
-3
-
-40
-
-Marginalie zu § 164 Fassung vom 28. Januar 2004.
-§ 164 Absatz 2 Fassung vom 28. Januar 2004.
-§ 166 Absatz 2 Fassung vom 5. November 2003.
+35
 
 113.111
-Siebzehnter Titel
+§ 167 III. Bei Volksbegehren
+1
+Gegen die Verweigerung der Stimmrechtsbescheinigung kann innert 10
+Tagen seit Rückgabe der Unterschriftenliste, spätestens aber am Tag des
+Ablaufs der Eingabefrist für die Initiative, das Referendum oder das Abberufungsbegehren, beim Verwaltungsgericht schriftlich und unter Angabe
+der Gründe Stimmrechtsbeschwerde erhoben werden.*
+2
+Gegen Verfügungen der Staatskanzlei kann innert 10 Tagen beim Verwaltungsgericht schriftlich und unter Angabe der Gründe Stimmrechtsbeschwerde erhoben werden.*
+3
+§ 162 Absätze 4 und 5 sind anwendbar.
 
-Strafbestimmungen
-§ 168. I. Mit Haft oder Busse bedrohte Übertretungen
+17. Strafbestimmungen
+§ 168 I. Mit Haft oder Busse bedrohte Übertretungen
 1
 Mit Haft bis zu 10 Tagen oder mit Busse bis zu 4000 Franken wird bestraft:
-a) wer ein Zustellkuvert ohne Zustimmung des oder der Stimmberechtigten oder unter falschen Angaben abgibt oder, trotz eines angenommenen Auftrages, nicht abgibt;
-b) wer im Wahllokal, in der Umgebung zu demselben, auf dem Vorplatz
-oder in einem Durchgang zum Wahllokal systematisch politische oder
-kommerzielle Propaganda betreibt oder die Stimmenden zu beeinflussen oder zu kontrollieren versucht;
-c) wer in den Wahlzellen oder in den Vorräumen zum Wahllokal aufliegende Wahl- oder Stimmzettel beschädigt, in Unordnung bringt oder
-entfernt;
-d) wer absichtlich mehr als einen Wahl- oder Stimmzettel zu einer Vorlage in dieselbe Urne einwirft.
+a)
+wer ein Zustellkuvert ohne Zustimmung des oder der Stimmberechtigten oder unter falschen Angaben abgibt oder, trotz eines angenommenen Auftrages, nicht abgibt;
+b)
+wer im Wahllokal, in der Umgebung zu demselben, auf dem Vorplatz oder in einem Durchgang zum Wahllokal systematisch politische oder kommerzielle Propaganda betreibt oder die Stimmenden
+zu beeinflussen oder zu kontrollieren versucht;
+c)
+wer in den Wahlzellen oder in den Vorräumen zum Wahllokal aufliegende Wahl- oder Stimmzettel beschädigt, in Unordnung bringt
+oder entfernt;
+d)
+wer absichtlich mehr als einen Wahl- oder Stimmzettel zu einer Vorlage in dieselbe Urne einwirft.
 2
 Strafbar sind auch der Versuch und die Gehilfenschaft.
-§ 169. II Mit Busse bedrohte Übertretungen
+§ 169
+
+II Mit Busse bedrohte Übertretungen
 1. Pflichtverletzung der Wahlbüromitglieder
+1
 Mit Busse bis zu 300 Franken werden Wahlbüromitglieder bestraft:
-a) die ohne Entschuldigung Wahl- und Abstimmungshandlungen fernbleiben;
-b) die es unterlassen, die ihnen durch dieses Gesetz auferlegten Pflichten
-zu erfüllen.
-§ 170. 2. Nichtbefolgen der Anordnungen des Wahlbüros
+a)
+die ohne Entschuldigung Wahl- und Abstimmungshandlungen fernbleiben;
+b)
+die es unterlassen, die ihnen durch dieses Gesetz auferlegten Pflichten zu erfüllen.
+§ 170 2. Nichtbefolgen der Anordnungen des Wahlbüros
+1
 Mit Busse bis zu 300 Franken wird bestraft:
 wer den Anordnungen des Wahlbüros nicht unverzüglich Folge leistet.
-§ 171. III. Strafbestimmungen des Bundesrechts
+§ 171 III. Strafbestimmungen des Bundesrechts
+1
 Die weitergehenden Strafbestimmungen des Bundesrechts sind anwendbar (Art. 279 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember
-1
-1937). )
+1937)1).
+1)
 
-________________
-1
-
-)
+36
 
 SR 311.0.
 
-41
+18. Schlussbestimmungen
 
 113.111
-Achtzehnter Titel
 
-Schlussbestimmungen
-§ 172. I. Kompetenzdelegation
+§ 172 I. Kompetenzdelegation
+1
 Der Gemeinderat kann alle ihm in diesem Gesetz übertragenen Kompetenzen an die Gemeinderatskommission delegieren.
-§ 173. II. Aufhebung alten Rechts
+§ 173 II. Aufhebung alten Rechts
+1
 Durch dieses Gesetz werden aufgehoben:
+a)
+das Gesetz über Abstimmungen und Wahlen vom 2. März 1980; 1)
+b)
+die Verordnung über die Ausübung der Volksrechte vom 28. September 1987;2)
+c)
+alle übrigen, mit diesem Gesetz in Widerspruch stehenden kantonalen und kommunalen Vorschriften.
+§ 174 III. Inkrafttreten
 1
-1. das Gesetz über Abstimmungen und Wahlen vom 2. März 1980; )
-2. die Verordnung über die Ausübung der Volksrechte vom 28. Septem2
-ber 1987; )
-3. alle übrigen, mit diesem Gesetz in Widerspruch stehenden kantonalen
-und kommunalen Vorschriften.
-§ 174. III. Inkrafttreten
 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
-3
+Von der Bundeskanzlei genehmigt am 2. Oktober 1996.
+Inkrafttreten am 1. Januar 1997.
 
-Von der Bundeskanzlei genehmigt am 2. Oktober 1996. )
-4
-Inkrafttreten am 1. Januar 1997. )
-
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-4
-
-)
-
-42
+1)
+2)
 
 GS 88, 349 (BGS 113.111).
 GS 90, 967 (BGS 113.21).
-Bundesgenehmigung der Änderungen vom:
-- 28. Januar 2004 am 17.Mai 2004
-- 6. Dezember 2006 am 27. März 2007.
-Inkrafttreten der Änderungen vom:
-- 28. Januar 2004 am 1. August 2004;
-- 3. September 2003 am 1. Januar 2005;
-- 5. November 2003 am 1. August 2005;
-- 26. Januar 2005 am 1. Juni 2005
-- 6. Dezember 2006 am 1. Mai 2007.
+
+37
+
+113.111
+* Änderungstabelle - Nach Beschluss
+Beschluss
+03.09.2003
+03.09.2003
+03.09.2003
+03.09.2003
+05.11.2003
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.08.2005
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+
+Element
+§ 142bis
+§ 143
+§ 144 Abs. 1, b)
+§ 148 Abs. 1, d)
+§ 166 Abs. 2
+§ 28bis
+Titel 3.7.
+§ 28ter
+§ 31 Abs. 1, b)
+§ 36 Abs. 1
+§ 38 Abs. 1
+§ 43 Abs. 1
+§ 46
+§ 53 Abs. 1
+§ 54 Abs. 4
+§ 56
+§ 62 Abs. 1
+§ 65 Abs. 1
+§ 65 Abs. 1bis
+§ 66 Abs. 1
+§ 70 Abs. 2
+§ 76 Abs. 2
+§ 79 Abs. 2
+§ 80 Abs. 1, b)
+§ 80 Abs. 1, c)
+§ 81 Abs. 2
+§ 81bis
+§ 91bis
+§ 92 Abs. 1
+§ 95 Abs. 1, b)
+§ 97bis
+§ 137 Abs. 3
+§ 137 Abs. 4
+§ 137 Abs. 5
+§ 146 Abs. 2
+§ 148 Abs. 2, b)
+§ 152 Abs. 2
+§ 157
+§ 160
+§ 162
+
+28.01.2004
+28.01.2004
+28.01.2004
+
+01.08.2004
+01.08.2004
+01.08.2004
+
+§ 162 Abs. 1
+§ 162bis
+§ 163
+
+28.01.2004
+28.01.2004
+
+01.08.2004
+01.08.2004
+
+§ 163 Abs. 2
+§ 164
+
+28.01.2004
+
+01.08.2004
+
+§ 164 Abs. 2
+
+38
+
+Änderung
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+
+GS Fundstelle
+-
+
+113.111
+Beschluss
+26.01.2005
+06.12.2006
+06.12.2006
+06.12.2006
+06.12.2006
+06.12.2006
+06.12.2006
+06.12.2006
+29.10.2008
+29.10.2008
+29.10.2008
+
+Inkrafttreten
+01.06.2005
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.05.2007
+01.01.2009
+01.01.2009
+01.01.2009
+
+Element
+§ 5 Abs. 1
+§ 23bis
+§ 83 Abs. 3
+§ 86 Abs. 1
+§ 127 Abs. 2
+§ 140 Abs. 1
+§ 140 Abs. 2
+§ 140 Abs. 4
+§ 157 Abs. 1
+§ 167 Abs. 1
+§ 167 Abs. 2
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+-
+
+39
+
+113.111
+* Änderungstabelle - Nach Artikel
+Element
+§ 5 Abs. 1
+§ 23bis
+§ 28bis
+Titel 3.7.
+§ 28ter
+§ 31 Abs. 1, b)
+§ 36 Abs. 1
+§ 38 Abs. 1
+§ 43 Abs. 1
+§ 46
+§ 53 Abs. 1
+§ 54 Abs. 4
+§ 56
+§ 62 Abs. 1
+§ 65 Abs. 1
+§ 65 Abs. 1bis
+§ 66 Abs. 1
+§ 70 Abs. 2
+§ 76 Abs. 2
+§ 79 Abs. 2
+§ 80 Abs. 1, b)
+§ 80 Abs. 1, c)
+§ 81 Abs. 2
+§ 81bis
+§ 83 Abs. 3
+§ 86 Abs. 1
+§ 91bis
+§ 92 Abs. 1
+§ 95 Abs. 1, b)
+§ 97bis
+§ 127 Abs. 2
+§ 137 Abs. 3
+§ 137 Abs. 4
+§ 137 Abs. 5
+§ 140 Abs. 1
+§ 140 Abs. 2
+§ 140 Abs. 4
+§ 142bis
+§ 143
+§ 144 Abs. 1, b)
+§ 146 Abs. 2
+§ 148 Abs. 1, d)
+§ 148 Abs. 2, b)
+§ 152 Abs. 2
+§ 157
+§ 157 Abs. 1
+§ 160
+§ 162
+
+40
+
+Beschluss
+26.01.2005
+06.12.2006
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+06.12.2006
+06.12.2006
+28.01.2004
+28.01.2004
+28.01.2004
+28.01.2004
+06.12.2006
+28.01.2004
+28.01.2004
+28.01.2004
+06.12.2006
+06.12.2006
+06.12.2006
+03.09.2003
+03.09.2003
+03.09.2003
+28.01.2004
+03.09.2003
+28.01.2004
+28.01.2004
+28.01.2004
+29.10.2008
+28.01.2004
+28.01.2004
+
+Inkrafttreten
+01.06.2005
+01.05.2007
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.05.2007
+01.05.2007
+01.08.2004
+01.08.2004
+01.08.2004
+01.08.2004
+01.05.2007
+01.08.2004
+01.08.2004
+01.08.2004
+01.05.2007
+01.05.2007
+01.05.2007
+01.01.2005
+01.01.2005
+01.01.2005
+01.08.2004
+01.01.2005
+01.08.2004
+01.08.2004
+01.08.2004
+01.01.2009
+01.08.2004
+01.08.2004
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+
+GS Fundstelle
+-
+
+113.111
+Element
+§ 162 Abs. 1
+§ 162bis
+§ 163
+
+Beschluss
+28.01.2004
+28.01.2004
+28.01.2004
+
+Inkrafttreten
+01.08.2004
+01.08.2004
+01.08.2004
+
+§ 163 Abs. 2
+§ 164
+
+28.01.2004
+28.01.2004
+
+01.08.2004
+01.08.2004
+
+§ 164 Abs. 2
+§ 166 Abs. 2
+§ 167 Abs. 1
+§ 167 Abs. 2
+
+28.01.2004
+05.11.2003
+29.10.2008
+29.10.2008
+
+01.08.2004
+01.08.2005
+01.01.2009
+01.01.2009
+
+Änderung
+geändert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+-
+
+41
