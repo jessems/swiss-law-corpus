@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/75716/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/75718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "pdf"
 ---
 
 711.1
 Planungs- und Baugesetz1)
-Vom 3. Dezember 1978 (Stand 1. Januar 2008)
+Vom 3. Dezember 1978 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 73, 118 und 119 der Kantonsverfassung vom 8. Juni
@@ -99,17 +99,24 @@ auf Enteignungen, öffentlich-rechtliche Eigentumsbeschränkungen und
 Nutzungen öffentlicher Sachen beziehen, kann beim Verwaltungsgericht
 5
 Beschwerde geführt werden. )
+bis 6
+
+§ 5 . ) Zugang zu amtlichen Dokumenten
+In den Verfahren, die gestützt auf dieses Gesetz durchgeführt werden,
+richtet sich der Zugang zu amtlichen Dokumenten allein nach dem Gesetz
+7
+über den Rechtsschutz in Verwaltungssachen ).
 § 6.
 6. Raumplanungskommission
-1
 Der Regierungsrat wählt eine Raumplanungskommission, welche aus
-6
+8
 ihrer Mitte Ausschüsse bildet. )
 2
 Die Kommission und die Ausschüsse beraten den Regierungsrat und das
 zuständige Departement bei der Anwendung des Gesetzes. Sie können
-7
+9
 von sich aus Anträge und Anregungen unterbreiten. )
+1
 
 ________________
 1
@@ -125,6 +132,10 @@ ________________
 )
 7
 )
+8
+)
+9
+)
 2
 3
 
@@ -135,6 +146,9 @@ ________________
 BGS 124.11.
 BGS 125.12.
 § 5 Absatz 2 Fassung vom 4. Mai 1997.
+bis
+§ 5 eingefügt am 29. Oktober 2008 GO.
+BGS 124.11.
 § 6 Absatz 1 Fassung vom 26. Juni 2007.
 § 6 Absatz 2 Fassung vom 17. Mai 1992.
 
@@ -309,18 +323,19 @@ werden für Bauvorhaben, welche auch dem neuen Plan entsprechen. )
 ... )
 § 16. b) Einsprachen
 Während der Auflagefrist kann jedermann, der durch den Nutzungsplan
-berührt ist und an dessen Inhalt ein schutzwürdiges Interesse hat, beim
-Gemeinderat Einsprache erheben.
+besonders berührt ist und an dessen Inhalt ein schutzwürdiges Interesse
+4
+hat, beim Gemeinderat Einsprache erheben. )
 2
 Regionalplanungsorganisationen und kantonale Vereinigungen, die sich
 nach ihren Statuten vorwiegend dem Natur- und Heimatschutz oder der
 Siedlungs- und Landschaftsgestaltung widmen, sind einspracheberechtigt,
 sofern sie mindestens zehn Jahre vor Erhebung der Einsprache gegründet
-wurden. Der Regierungsrat bezeichnet die einspracheberechtigten Organi4
+wurden. Der Regierungsrat bezeichnet die einspracheberechtigten Organi5
 sationen. )
 3
 Der Gemeinderat entscheidet über die Einsprachen und beschliesst über
-5
+6
 den Plan. )
 1
 
@@ -328,7 +343,7 @@ den Plan. )
 1
 Gegen Entscheide des Gemeinderates kann innert 10 Tagen beim Regierungsrat Beschwerde geführt werden.
 2
-6
+7
 ... )
 § 18. d) Genehmigung
 Die Nutzungspläne sind durch den Regierungsrat zu genehmigen.
@@ -349,12 +364,15 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
 § 15 Absatz 1 Fassung vom 26. Juni 2007.
 § 15 Absatz 2 Fassung vom 26. Juni 2007.
 § 15 Absatz 3 aufgehoben am 17. Mai 1992.
+§ 16 Absatz 1 Fassung vom 29. Oktober 2008 GO.
 § 16 Absatz 2 Fassung vom 17. Mai 1992.
 § 16 Absatz 2 a.F. wird zu Absatz 3.
 § 17 Absatz 2 aufgehoben am 4. Mai 1997.
@@ -2979,5 +2997,6 @@ Inkrafttreten der Änderungen vom:
 - 27. September 1998 am 1. Januar 1999;
 - 11. April 2000 am 1. August 2000;
 - 8. November 2000 am 1. März 2001;
-- 26. Juni 2007 am 1. Januar 2008.
+- 26. Juni 2007 am 1. Januar 2008;
+- 29. Oktober 2008 am 1. Januar 2009.
 GS 64, 72.
