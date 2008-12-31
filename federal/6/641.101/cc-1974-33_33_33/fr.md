@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Ordonnance du 3 décembre 1973 sur les droits de timbre (OT)"
 short: "OT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.101
 
 (OT)
-du 3 décembre 1973 (Etat le 5 décembre 2006)
+du 3 décembre 1973 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 22, let. a, et 54 de la loi fédérale du 27 juin 1973
@@ -64,7 +64,7 @@ RS 641.10
 2
 Nouvelle teneur selon le ch. I de l’O du 9 mars 1998 (RO 1998 961).
 3
-Introduit par le ch. II 44 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du
+Introduit par le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 4
@@ -145,7 +145,7 @@ la Confédération6.
 2 Les sûretés fournies sont libérées dès que les droits, intérêts et frais qu’elles garan-
 
 tissent ont été payés ou que la cause de la garantie a disparu.
-3 ...7
+3 …7
 
 Art. 7
 
@@ -156,10 +156,11 @@ Radiation dans le registre du commerce
 limitée ou société coopérative ne peut être radiée du registre du commerce que si
 l’Administration fédérale des contributions a informé le bureau cantonal du registre
 du commerce que les droits de timbre dus ont été payés.
-2 L’al. 1 est applicable à la radiation d’une autre entreprise au sens de l’art. 10 de
+2 L’al. 1 est applicable à la radiation d’une autre entité juridique au sens de l’art. 2,
+let. a de l’ordonnance du 17 octobre 2007 sur le registre du commerce8, si l’Administration fédérale des contributions a informé le bureau cantonal du registre du
+commerce que l’entité juridique est devenue contribuable en vertu de la loi fédérale
+sur les droits de timbre.9
 
-l’ordonnance du 7 juin 1937 sur le registre du commerce8, si l’Administration fédérale des contributions a informé le bureau cantonal du registre du commerce que
-l’entreprise est devenue contribuable en vertu de la loi fédérale sur les droits de timbre.
 Art. 8
 
 Restitution de droits non dus
@@ -178,22 +179,21 @@ dépassant cet impôt.
 4 Le droit à la restitution se prescrit par cinq ans dès la fin de l’année civile au cours
 
 de laquelle le paiement a été effectué.
-5 Les dispositions de la loi et de l’ordonnance sur la perception des droits sont appli-
 
-cables par analogie; la demande est rejeté lorsque le requérant ne satisfait pas à ses
-obligations de donner des renseignements et que le droit à la restitution ne peut être
-déterminé sans les renseignements requis par l’Administration fédérale des contributions.
 6
 
 7
 8
+9
 
 [RO 1957 509, 1975 2373 art. 19 al. 1 let. b. RO 1986 154 art. 51 ch. 3]. Voir
 actuellement l’art. 49 de l’O du 5 avril 2006 sur les finances de la Confédération
 (RS 611.01).
 Abrogé par le ch. 13 de l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+procédure des commissions fédérales de recours et d’arbitrage [RO 1993 879].
 RS 221.411
+Nouvelle teneur selon le ch. I 1 de l'O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
 
 3
 
@@ -201,12 +201,18 @@ RS 221.411
 
 Impôts
 
+5 Les dispositions de la loi et de l’ordonnance sur la perception des droits sont appli-
+
+cables par analogie; la demande est rejeté lorsque le requérant ne satisfait pas à ses
+obligations de donner des renseignements et que le droit à la restitution ne peut être
+déterminé sans les renseignements requis par l’Administration fédérale des contributions.
+
 2
 21
 
 Droit de timbre d’émission
 Droit sur les actions, sur les bons de participation et sur
-les parts sociales de sociétés à responsabilité limitée9
+les parts sociales de sociétés à responsabilité limitée10
 
 Art. 9
 
@@ -221,24 +227,22 @@ dans les trente jours après l’inscription, selon un relevé établi sur formu
 Pour les droits de participation qui sont émis dans le cadre d’une augmentation
 conditionnelle du capital, le droit doit être payé dans les trente jours après
 l’expiration du trimestre durant lequel les droits de participation ont été émis, selon
-un relevé établi sur formule officielle.10
+un relevé établi sur formule officielle.11
 2 Le relevé doit être accompagné de l’acte authentique relatif à la création ou à
 
 l’augmentation du capital, d’un exemplaire signé des statuts ou du procès-verbal de
 l’assemblée générale ayant décidé la modification des statuts, de la décision du conseil d’administration relative à l’augmentation autorisée du capital, du prospectus
 d’émission et, en cas d’apports en nature, du contrat d’apport, du bilan d’entrée et
 d’une déclaration sur formule officielle concernant la valeur vénale des apports,
-ainsi que de l’attestation de vérification du réviseur.11
-3 ...12
-4 Toute société anonyme, société en commandite par actions ou société à responsabi-
+ainsi que de l’attestation de vérification du réviseur.12
+3 …13
+4 Toute société anonyme, société en commandite par actions ou société à responsa-
 
-lité limitée suisse est tenue de remettre spontanément à l’Administration fédérale des
-contributions, dans les trente jours qui suivent l’approbation du compte annuel, le
-rapport de gestion ou une copie signée du compte annuel (bilan et compte de pertes
-et profits).
-5 ...13
+bilité limitée suisse est tenue de remettre spontanément à l’Administration fédérale
+des contributions, dans les 30 jours qui suivent l’approbation du compte annuel, le
+rapport de gestion ou une copie signée du compte annuel (bilan, compte de pertes et
+profits), pour autant que la somme du bilan dépasse cinq millions de francs. Dans les
 
-9
 10
 11
 12
@@ -253,11 +257,14 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
 (RO 1993 228).
 Abrogé par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-Abrogés par le ch. I de l’O du 28 oct. 1992 (RO 1993 228).
 
 641.101
 
 OT
+
+autres cas, la société remet les documents sur demande de l’Administration fédérale
+des contributions.14
+5 …15
 
 Art. 10
 
@@ -288,7 +295,7 @@ Droit sur les bons de jouissance de sociétés anonymes,
 sociétés en commandite par actions et sociétés à
 responsabilité limitée
 
-Art. 1114
+Art. 1116
 1 Toute société anonyme, société en commandite par actions ou société à responsabi-
 
 lité limitée suisse qui décide la création de bons de jouissance est tenue d’adresser
@@ -297,6 +304,11 @@ exemplaire signé de la décision.
 2 Le droit doit être payé spontanément à l’Administration fédérale des contributions
 
 selon un relevé établi sur formule officielle:
+
+14
+15
+16
+
 a.
 
 si le délai d’émission est d’un mois au maximum: dans les trente jours après
@@ -308,12 +320,9 @@ si le délai d’émission est supérieur à un mois: trente jours après l’ex
 de chaque trimestre de l’exercice pour les bons de jouissance qui ont été
 émis pendant cette période.
 
-3 Le relevé doit être accompagné des décisions relatives à l’émission des bons de
-
-jouissance, et du prospectus d’émission.
-
-14
-
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
+Abrogés par le ch. I de l’O du 28 oct. 1992 (RO 1993 228).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
 (RO 1993 228).
 
@@ -321,9 +330,13 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 
 641.101
 
-23
-
 Impôts
+
+3 Le relevé doit être accompagné des décisions relatives à l’émission des bons de
+
+jouissance, et du prospectus d’émission.
+
+23
 
 Droit sur les parts sociales et les bons de jouissance de
 sociétés coopératives
@@ -336,25 +349,16 @@ jouissance est tenue de s’annoncer spontanément et sans délai à l’Adminis
 fédérale des contributions dès son inscription au registre du commerce ou dès
 l’adoption de telles dispositions dans ses statuts; un exemplaire signé des statuts en
 vigueur doit être joint à la déclaration.
-2 L’Administration fédérale des contributions invite les sociétés coopératives dont
+2 Toute société coopérative suisse est tenue de remettre spontanément à l’Adminis-
 
-les statuts prévoient un capital social ou des bons de jouissance à lui déclarer chaque
-année sur formule officielle les modifications subies au cours de l’année écoulée par
-le capital social versé, le montant des bons de jouissance et celui des versements
-supplémentaires reçus, au sens de l’art. 5, al. 2, let. a, de la loi. La déclaration doit
-être accompagnée du rapport de gestion ou du compte annuel, des décisions relatives
-à l’augmentation du capital social versé ou des bons de jouissance, du prospectus
-d’émission et, en cas d’apports en nature, du contrat d’apports et d’une déclaration
-sur formule officielle concernant la valeur vénale des apports.
-3 Les droits sont fixés par taxation de l’Administration fédérale des contributions; la
+tration fédérale des contributions, dans les 30 jours qui suivent l’approbation du
+compte annuel, le rapport de gestion ou une copie signée du compte annuel (bilan,
+compte de pertes et profits), pour autant que la somme du bilan dépasse cinq millions de francs. Dans les autres cas, la société remet les documents sur demande de
+l'Administration fédérale des contributions.17
+3 et 4 …18
 
-taxation est notifiée par une décision au sens de l’art. 38 de la loi.
-4 La société coopérative doit payer le droit dans les trente jours qui suivent la notifi-
-
-cation de la taxation.
-
-24 ...
-Art. 13 à 1515
+24 …
+Art. 13 à 1519
 
 25
 
@@ -364,20 +368,26 @@ Art. 16
 
 Exonération
 
-1 La demande d’exonération selon l’art. 6, al. 1, let. a, c, d, f et g, de la loi doit être
+1 La demande d’exonération selon l’art. 6, al. 1, let. a, c, d, f, g et j, de la loi doit être
 
-adressée à l’Administration fédérale des contributions.16 Elle doit indiquer les motifs
+adressée à l’Administration fédérale des contributions. Elle doit indiquer les motifs
 et les moyens de preuve; les pièces invoquées comme moyens de preuve seront
-jointes à la demande.
+jointes à la demande.20
 
-15
-16
+17
+18
+19
+20
 
 6
 
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
+Abrogés par le ch. I 1 de l’O du 15 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5073).
 Abrogés par le ch. I de l’O du 28 oct. 1992 (RO 1993 228).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
+Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5073).
 
 641.101
 
@@ -405,9 +415,9 @@ importants pour le sursis ou la remise; si le requérant ne satisfait pas à cet
 3 Le recours contre les décisions sur réclamation de l’Administration fédérale des
 
 contributions concernant le sursis à la perception ou la remise des droits de timbre
-est régi par les dispositions générales de la procédure fédérale.17
+est régi par les dispositions générales de la procédure fédérale.21
 
-2618
+2622
 
 Droit sur les obligations et les documents assimilés
 aux obligations
@@ -429,11 +439,11 @@ de la loi, sont soumis au droit d’émission.
 allant du jour de la libération jusque et y compris au jour où échoit l’obligation du
 débiteur envers le créancier. Pour les titres dont la durée contractuelle n’est pas
 
-17
+21
 
-18
+22
 
-Nouvelle teneur selon le ch. II 44 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+Nouvelle teneur selon le ch. II 44 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
@@ -484,7 +494,7 @@ et aux créances comptables émis d’une manière continue.
 
 Droit de timbre de négociation
 
-Art. 1819
+Art. 1823
 
 Début de l’assujettissement au droit
 
@@ -494,9 +504,9 @@ vité commerciale.
 2 Les sociétés, les institutions de prévoyance professionnelle et de prévoyance liée
 
 ainsi que les pouvoirs publics mentionnés à l’art. 13, al. 3, let. d et f de la loi sont
-assujettis au droit six mois après l’expiration de l’exercice au cours duquel les condi
+assujettis au droit six mois après l’expiration de l’exercice au cours duquel les conditions prévues par cette disposition se sont réalisées. Les titres dont la gérance fiduciaire est prouvée ne sont pas des actifs au sens de cette disposition en tant qu’ils
 
-19
+23
 
 8
 
@@ -507,8 +517,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 
 OT
 
-tions prévues par cette disposition se sont réalisées. Les titres dont la gérance fiduciaire est prouvée ne sont pas des actifs au sens de cette disposition en tant qu’ils
-figurent séparément dans le bilan à présenter à l’Administration fédérale des contributions.20
+figurent séparément dans le bilan à présenter à l’Administration fédérale des contributions.24
 Art. 19
 
 Déclaration de la qualité de contribuable
@@ -544,8 +553,6 @@ avec certitude, sans trop de difficultés, les faits déterminants pour la fixat
 droit.
 2 Le registre doit contenir, dans l’ordre indiqué, les rubriques suivantes:
 
-20
-
 1.
 
 date de la conclusion de l’opération;
@@ -562,8 +569,14 @@ nombre ou valeur nominale des titres;
 
 désignation des titres;
 
+5.25 cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
+24
+25
+
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
 (RO 2006 2349).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
+(RO 1993 228).
 
 9
 
@@ -571,28 +584,27 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 
 Impôts
 
-5.21 cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
-6.22 nom, domicile, Etat de résidence et numéro du commerçant de titres du vendeur et de l’acheteur;
+6.26 nom, domicile, Etat de résidence et numéro du commerçant de titres du vendeur et de l’acheteur;
 7.
 
 contre-valeur en monnaie suisse:
 a. négociations soumises au droit:
-aa. titres suisses,
-bb. titres étrangers;
+aa. titres suisses
+bb. titres étrangers,
 b. négociations non soumises au droit.
 
 3 Chaque opération doit être inscrite au registre dans les trois jours qui suivent sa
 
 conclusion ou la réception du décompte, en tant qu’elle n’est pas exemptée du droit
 en vertu de l’art. 14, al. 1, let. a, b ou d à g de la loi. A la demande de l’Administration fédérale des contributions, le contribuable lui donne accès aux données des
-opérations qui ne doivent pas être inscrites au registre en vue de leur contrôle.23
+opérations qui ne doivent pas être inscrites au registre en vue de leur contrôle.27
 4 A moins qu’il ne s’agisse d’une simple opération d’achat ou de vente, il faut indi-
 
 quer le genre de l’opération (par ex. transformation, sous-participation, report,
 échange) sous la rubrique «Nature de l’opération». Sous la rubrique «Nom, domicile, Etat de résidence et numéro de commerçant de titres du vendeur et de
 l’acheteur», il faut indiquer l’Etat de résidence ou préciser au moins si l’opération
 concerne la Suisse/Le Liechtenstein ou l’étranger; le domicile ne sera indiqué que si
-aucun droit n’est dû.24
+aucun droit n’est dû.28
 5 Pour
 
 éviter des complications disproportionnées, l’Administration fédérale des
@@ -601,23 +613,25 @@ du contribuable doit être motivée et accompagnée d’un modèle.
 
 6 Les contre-valeurs des négociations soumises au droit doivent être additionnées à
 
-la fin de chaque trimestre, page par page ou jour par jour.25
+la fin de chaque trimestre, page par page ou jour par jour.29
 7 Les pages du registre doivent être numérotées de façon continue; agrafées, rangées
 
 dans un classeur ou reliées, elles seront conservées pendant cinq ans après l’expiration de l’année civile au cours de laquelle la dernière inscription a été faite. Elles
-peuvent également être conservées sous forme électronique si les conditions énumérées à l’art. 2 sont remplies.26
+peuvent également être conservées sous forme électronique si les conditions énumérées à l’art. 2 sont remplies.30
+8 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi
 
-21
-22
-23
-24
-25
+ne sont pas obligés d’inscrire au registre les opérations effectuées avec des banques
+suisses au sens de la loi fédérale sur les banques ni les opérations effectuées avec des
+commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi, à condi-
+
 26
+27
+28
+29
+30
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
 (RO 2006 2349).
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
@@ -633,12 +647,8 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 
 OT
 
-8 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi
-
-ne sont pas obligés d’inscrire au registre les opérations effectuées avec des banques
-suisses au sens de la loi fédérale sur les banques ni les opérations effectuées avec des
-commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi, à condition qu’ils n’aient pas justifié de leur qualité de commerçant de titres lors de la
-conclusion de ces opérations.27
+tion qu’ils n’aient pas justifié de leur qualité de commerçant de titres lors de la
+conclusion de ces opérations.31
 Art. 22
 
 Inscription de la contre-valeur
@@ -661,13 +671,13 @@ francs suisses (art. 28 de la loi).
 
 ciés séparément, la contre-valeur entière doit être inscrite sous la rubrique «Titres
 suisses».
-Art. 2328
+Art. 2332
 
 Décompte entre commerçants de titres
 
 1 Les banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les
 
-caisses d’épargne29, la Banque nationale suisse et les centrales d’émission de lettres
+caisses d’épargne33, la Banque nationale suisse et les centrales d’émission de lettres
 de gage sont considérées comme des commerçants de titres enregistrés sans qu’elles
 aient à justifier de cette qualité.
 2 Tous les autres commerçants de titres doivent justifier de leur qualité de commer-
@@ -677,13 +687,17 @@ aient à justifier de cette qualité.
 qu’ils tiendront à la disposition de l’Administration fédérale des contributions.
 3 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi,
 
-peuvent s’abstenir de justifier de leur qualité de commerçant de titres dans les relations commerciales qu’ils entretiennent avec des banques suisses et des commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi (art. 21, al. 8).30
+peuvent s’abstenir de justifier de leur qualité de commerçant de titres dans les relations commerciales qu’ils entretiennent avec des banques suisses et des commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi (art. 21, al. 8).34
+4 Le contribuable doit tenir à la disposition de l’Administration fédérale des contri-
 
-27
-28
+butions les cartes qui lui ont été remises, classées dans l’ordre des numéros attribués
+aux commerçants de titres.
 
-29
-30
+31
+32
+
+33
+34
 
 Introduit par le ch. I de l’O du 28 oct. 1992 (RO 1993 228). Nouvelle teneur selon le ch. I
 de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006 (RO 2006 2349).
@@ -697,14 +711,9 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 11
 
 641.101
+Art. 24
 
 Impôts
-
-4 Le contribuable doit tenir à la disposition de l’Administration fédérale des contri-
-
-butions les cartes qui lui ont été remises, classées dans l’ordre des numéros attribués
-aux commerçants de titres.
-Art. 24
 
 Relevé du droit
 
@@ -734,17 +743,27 @@ effet.
 
 ou les pouvoirs publics rendent vraisemblable que, bientôt, ils rempliront de nouveau les conditions posées par l’art. 13, al. 3, let. d et f de la loi, ils peuvent, à leur
 demande, rester volontairement enregistrés en qualité de commerçants de titres, mais
-au maximum pendant deux ans.31
+au maximum pendant deux ans.35
 4 L’intéressé doit, pour la date de radiation de son enregistrement en tant que commerçant de titres, révoquer au moyen d’une formule officielle toutes les déclarations
 qu’il avait remises; il en informera l’Administration fédérale des contributions et lui
-enverra la liste mentionnée à l’art. 23, al. 2.32
+enverra la liste mentionnée à l’art. 23, al. 2.36
 5 Le relevé définitif sera adressé et les droits payés à l’Administration fédérale des
 
 contributions dans les trente jours suivant la radiation de l’enregistrement en tant que
 commerçant de titres.
+Art. 25a37
 
-31
-32
+Stock commercial du commerçant de titres professionnel
+
+1 Les banques et les sociétés financières à caractère bancaire au sens de la loi fédé-
+
+rale du 8 novembre 1934 sur les banques et les caisses d’épargne38, ainsi que la Banque nationale suisse, sont des commerçants de titres professionnels au sens de
+l’art. 14, al. 3, de la loi.
+
+35
+36
+37
+38
 
 12
 
@@ -752,19 +771,14 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 (RO 2006 2349).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
 (RO 1993 228).
+Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
+(RO 1993 228).
+RS 952.0
 
 641.101
 
 OT
 
-Art. 25a33
-
-Stock commercial du commerçant de titres professionnel
-
-1 Les banques et les sociétés financières à caractère bancaire au sens de la loi fédé-
-
-rale du 8 novembre 1934 sur les banques et les caisses d’épargne34, ainsi que la Banque nationale suisse, sont des commerçants de titres professionnels au sens de
-l’art. 14, al. 3, de la loi.
 2 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 1, de la loi ne
 
 peuvent prétendre à l’exonération du stock commercial que s’ils ont apporté la
@@ -779,12 +793,12 @@ stock commercial de la Banque nationale.
 
 a.
 
-que le commerçant de titres a fait figurer au bilan à leur prix d’achat, conformément à l’art. 665 du code des obligations35;
+que le commerçant de titres a fait figurer au bilan à leur prix d’achat, conformément à l’art. 665 du code des obligations39;
 
 b.
 
 qui constituent des participations permanentes au sens de l’art. 23, ch. 1.12
-de l’ordonnance du 17 mai 1972 sur les banques36;
+de l’ordonnance du 17 mai 1972 sur les banques40;
 
 c.
 
@@ -800,12 +814,6 @@ qui sont pris ferme par le commerçant de titres lors d’une émission.
 5 Le commerçant de titres professionnel doit acquitter pour lui-même la moitié du
 
 droit de négociation lorsqu’il transfère:
-
-33
-34
-35
-36
-
 a.
 
 des titres acquis sans droit de négociation du stock commercial dans un autre
@@ -814,18 +822,6 @@ stock;
 b.
 
 des titres d’un autre stock dans le stock commercial.
-
-Introduit par le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1er avril 1993
-(RO 1993 228).
-RS 952.0
-RS 220
-RS 952.02
-
-13
-
-641.101
-
-Impôts
 
 4
 
@@ -840,6 +836,19 @@ Déclaration de la qualité de contribuable
 suisses ayant un statut de droit public doivent s’annoncer spontanément à l’Administration fédérale des contributions avant de pratiquer l’assurance. Les assureurs qui
 n’exploitent que des assurances dont les primes sont exemptées du droit (art. 22 de
 la loi) ne sont pas astreints à la déclaration.
+
+39
+40
+
+RS 220
+RS 952.02
+
+13
+
+641.101
+
+Impôts
+
 2 La déclaration indiquera: le nom (raison sociale) et le siège de l’entreprise, ainsi
 
 que toutes les succursales en Suisse qui remplissent les conditions de l’assujettissement au droit (art. 21 s. de la loi), l’exercice comptable, le début de l’activité et les
@@ -854,7 +863,7 @@ droit s’annoncera spontanément à l’Administration fédérale des contribut
 la conclusion du contrat. La déclaration indiquera le nom et l’adresse du preneur
 d’assurance, la branche d’assurance, l’assureur étranger et la date d’échéance de la
 prime.
-Art. 26a37
+Art. 26a41
 
 Assurance sur la vie susceptible de rachat
 
@@ -866,7 +875,7 @@ l’assurance décès vie entière et l’assurance de rentes avec restitution d
 2 Lorsqu’un contrat combine une assurance susceptible de rachat et une assurance
 
 non susceptible de rachat, seule est soumise au droit de timbre la prime de l’assurance susceptible de rachat qui est indiquée séparément dans le contrat.
-Art. 26b38
+Art. 26b42
 
 Versement périodique des primes
 
@@ -874,12 +883,6 @@ Versement périodique des primes
 
 paiement des primes est périodique au sens de l’art. 22, let. a, de la loi, les assurances qui sont financées par des primes annuelles d’un montant pratiquement égal,
 réparties sur toute la durée du contrat. Tombent aussi dans cette catégorie:
-
-37
-38
-
-14
-
 a.
 
 les assurances dont les primes croissent régulièrement;
@@ -887,13 +890,6 @@ les assurances dont les primes croissent régulièrement;
 b.
 
 les assurances dont les primes sont indexées;
-
-Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-
-641.101
-
-OT
 
 c.
 
@@ -908,6 +904,19 @@ les assurances décès vie entière à durée réduite du paiement des primes.
 2 Il n’y a pas paiement périodique des primes au sens de l’art. 22, let. a, de la loi en
 
 particulier:
+
+41
+42
+
+14
+
+Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
+Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
+
+641.101
+
+OT
+
 a.
 
 lorsque la durée du contrat est inférieure à cinq ans ou
@@ -947,12 +956,16 @@ font l’objet de taux différents.
 
 chaque assureur doit payer le droit selon l’al. 1 pour la partie de la prime qui le
 concerne. Toutefois, si tous les participants au contrat de coassurance sont des assureurs soumis à la surveillance de la Confédération ou des assureurs suisses de droit
-public, l’apériteur de la coassurance doit acquitter la totalité du droit.39
+public, l’apériteur de la coassurance doit acquitter la totalité du droit.43
 3 Dans les trente jours suivant l’expiration de chaque trimestre, le preneur d’assu-
 
 rance suisse assujetti au droit (art. 25, 2e phrase, de la loi) doit le payer spontanément à l’Administration fédérale des contributions, au moyen d’une formule officielle, pour les primes versées pendant cette période.
+4 Pour
 
-39
+éviter des complications disproportionnées, l’Administration fédérale des
+contributions peut permettre ou instituer une procédure d’acquittement du droit dérogeant aux al. 1 et 3.
+
+43
 
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
 (RO 2006 2349).
@@ -961,19 +974,14 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 
 641.101
 
-Impôts
-
-4 Pour
-
-éviter des complications disproportionnées, l’Administration fédérale des
-contributions peut permettre ou instituer une procédure d’acquittement du droit dérogeant aux al. 1 et 3.
-
 5
+
+Impôts
 
 Dispositions transitoires
 
-Art. 29 et 3040
-Art. 30a41
+Art. 29 et 3044
+Art. 30a45
 
 Assurances sur la vie
 
@@ -993,19 +1001,19 @@ dès le 1er juillet 1974:
 –
 
 l’ordonnance d’exécution des lois fédérales concernant les droits de timbre,
-du 7 juin 192842, à l’exception des art. 75 à 83;
+du 7 juin 192846, à l’exception des art. 75 à 83;
 
 –
 
 l’ordonnance d’exécution de la loi fédérale du 24 juin 1937 complétant et
 modifiant la législation fédérale sur les droits de timbre, du 1er octobre
-193743;
+193747;
 
 dès le 1er janvier 1975:
 –
 
 les art. 75 à 83 de l’ordonnance d’exécution des lois fédérales concernant les
-droits de timbre, du 7 juin 192844.
+droits de timbre, du 7 juin 192848.
 
 Art. 32
 
@@ -1015,36 +1023,39 @@ La présente ordonnance entre en vigueur:
 le 1er juillet 1974, pour les art. 1 à 25 et 29 à 31;
 le 1er janvier 1975, pour les art. 26 à 28.
 
-40
-41
-42
-43
+Dispositions finales de la modification du 28 octobre 199249
+1 Les déclarations relatives à la qualité de commerçant de titres qui ont été remises
+
+avant l’entrée en vigueur de la présente modification ne sont plus valables à partir du
+1er avril 1993.
+
 44
+45
+46
+47
+48
+49
 
 16
 
 Abrogés par le ch. I de l’O du 24 mai 2006, avec effet au 1er juillet 2006 (RO 2006 2349).
 Introduit par le ch. I de l’O du 9 mars 1998 (RO 1998 961).
-[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1,
-1966 385 art. 71 al. 1 1749]
+[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1, 1966 385 art. 71
+al. 1 1749]
 [RS 6 173; RO 1954 1167 ch. II 1202]
 [RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1,
 1966 385 art. 71 al. 1 1749]
+RO 1993 228
 
 641.101
 
 OT
 
-Dispositions finales de la modification du 28 octobre 199245
-1 Les déclarations relatives à la qualité de commerçant de titres qui ont été remises
-
-avant l’entrée en vigueur de la présente modification ne sont plus valables à partir du
-1er avril 1993.
 2 Outre les banques et les centrales d’émission de lettres de gage mentionnées à
 
 l’art. 23, al. 1, le commerçant de titres ne peut considérer comme commerçants de
 titres que les contreparties qui lui prouvent qu’elles ont été enregistrées en tant que
-contribuables, conformément à la modification du 4 octobre 199146 de la loi.
+contribuables, conformément à la modification du 4 octobre 199150 de la loi.
 3 Pour
 
 les sociétés mentionnées à l’art. 13, al. 3, let. d, de la loi, l’obligation
@@ -1052,10 +1063,8 @@ d’acquitter le droit de négociation commence le 1er avril 1993, pour autant q
 dernier bilan établi avant le 30 septembre 1992 ou à cette date, se compose pour plus
 de 10 millions de francs de documents imposables.
 
-45
-46
+50
 
-RO 1993 228
 RO 1993 222
 
 17
