@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/128244/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -59,9 +59,16 @@ des Mitberichtsverfahrens mit der Staatskanzlei abgesprochen.
 4 Die Erlassentwürfe werden dem Amt für Sprachen- und Rechtsdienste spätestens während des
 
 Mitberichtsverfahrens in beiden Amtssprachen zur Überprüfung der Übersetzung unterbreitet.
+Art. 3a [Eingefügt am 22. 10. 2008]
+Koordination mit der Aufsichtsstelle für Datenschutz
+Erlassentwürfe und andere Massnahmen nach Artikel 34 Absatz 1 Buchstabe k des Datenschutzgesetzes
+vom 19. Februar 1986 (KDSG) [BSG 152.04], welche die Bearbeitung von Personendaten und den
+Datenschutz betreffen, werden der Aufsichtsstelle für Datenschutz vorgelegt.
+
 2. Konsultation während des Vorverfahrens
 2.1 Vernehmlassungsverfahren
 2.1.1 Grundsätzliches
+
 Art. 4 [Fassung vom 17. 5. 2006]
 Grundsatz
 1 Im Vernehmlassungsverfahren werden kantonale Behörden, Gemeinden, Landeskirchen, politische
@@ -147,6 +154,7 @@ und Organisationen.
 Art. 8
 Sprachen
 Die Unterlagen für die Vernehmlassung werden in deutscher und französischer Sprache bereitgestellt und
+
 grundsätzlich an alle Adressaten in beiden Sprachen versandt.
 Art. 9
 Frist
@@ -217,6 +225,7 @@ Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
 
 Art. 15
 Öffentlichkeitsprinzip
+
 1 Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie
 
 der Auswertungsbericht sind öffentlich zugänglich. [Fassung vom 17. 5. 2006]
@@ -306,6 +315,7 @@ Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel
 ebenfalls eine schriftliche Stellungnahme einreichen.
 Art. 17b [Eingefügt am 17. 5. 2006]
 Behandlung der Stellungnahmen
+
 1 Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
 2 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf Antwort oder zusätzliche
 
@@ -314,7 +324,6 @@ Anhörung.
 Art. 18 [Fassung vom 17. 5. 2006]
 Unentgeltliche Abgabe
 Die Vernehmlassungsunterlagen sind im Internet unentgeltlich zugänglich.
-
 Art. 19 [Fassung vom 17. 5. 2006]
 Abgabe gegen Entgelt
 Gegen Entrichtung einer Gebühr (Art. 25 der Verordnung vom 22. Februar 1995 über die Gebühren der
@@ -373,6 +382,7 @@ Form
 2 Für Erlasse kann das Mitberichtsverfahren in Papierform oder in elektronischer Form durchgeführt
 
 werden.
+
 Art. 24
 Frist
 1 Die Frist zur Stellungnahme beträgt mindestens drei Wochen.
@@ -387,7 +397,6 @@ b
 wenn im Vorverfahren die Direktionen und die Staatskanzlei bereits begrüsst worden sind.
 
 Art. 25
-
 Ergebnis
 Der Vortrag an den Regierungsrat enthält das Ergebnis des Mitberichtsverfahrens. Er zeigt Änderungen
 der Vorlage aufgrund des Mitberichtsverfahrens und abweichende Meinungen auf.
@@ -428,9 +437,12 @@ Anhang zur Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren [A
 
 Anhang
 26.6.1996 V
+
 BAG 96–49, in Kraft am 1. 8. 1996
 Änderungen
 17.5.2006 V
 BAG 06–63, in Kraft am 1. 8. 2006
 2.7.2008 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
+22.10.2008 V
+Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
