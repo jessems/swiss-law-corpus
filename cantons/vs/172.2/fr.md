@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/96084/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/96085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "pdf"
 ---
@@ -280,7 +280,7 @@ Chapitre 5:
 
 Droits du fonctionnaires a) Traitement
 
-1
+1,5
 
 Art. 23
 Droit au traitement
@@ -289,7 +289,7 @@ Le fonctionnaire a droit à un traitement
 2
 La loi fixe le minimum et le maximum des traitements de base dans le cadre
 d’une échelle des traitements et arrête les dispositions concernant les éléments
-du traitement liés à la personne du fonctionnaire, ainsi que les allocations familiales, de renchérissement et autres.
+du traitement liés à la personne du fonctionnaire, ainsi que les allocations sociales, de renchérissement et autres.
 
 b) Vacances
 Art. 24
@@ -447,6 +447,8 @@ modification du 15 décembre 2004: n.t.: art. 3
 modification du 12 octobre 2006: n.t.: art. 29, 32
 4
 modification du 14 février 2008: n.t.: art. 1, 2
+5
+modification du 11 septembre 2008: n.t.: art. 23
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 1984, 1
@@ -454,9 +456,11 @@ RO/VS 1995, 34
 RO/VS 2005, 43
 RO/VS 2007, 54
 BO No 10/2008
+BO No 39/2008
 
 1.8.1984
 1.1.1996
 1.5.2005
 1.1.2007
 1.8.2008
+1.1.2009
