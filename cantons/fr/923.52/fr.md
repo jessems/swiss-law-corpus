@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.52"
 title: "Reglement über die Ausübung der Fischerei im Neuenburgersee in den Jahren 2007, 2008 und 2009"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27671/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27675/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5933"
 format: "pdf"
 ---
@@ -32,9 +32,12 @@ des engins autorisés par les articles 4 à 10 et 12 à 14.
 2 Ils n’ont pas le droit d’utiliser la senne ainsi que des filets de plus de 2
 mètres de hauteur.
 Art. 2
+
 Senne
+
 1 Seuls les titulaires d’un permis A ont le droit d’utiliser une senne.
 2 Les bras de la senne ne doivent pas avoir plus de 130 mètres de long.
+
 Tout dispositif permettant de la refermer par le bas est interdit. La
 dimension des mailles du sac doit être au minimum de 35 millimètres.
 3 Sitôt tendue, la senne doit être relevée ; il est interdit de la traîner.
@@ -109,8 +112,11 @@ les autres parties du lac ;
 importantes, la commission technique peut fixer de nouvelles profondeurs.
 3 Les dispositions de l’article 6 sont réservées.
 Art. 5
+
 c) Filet de fond de 33 à 39,9 mm
+
 1 L’usage du filet de fond de 33 à 39,9 mm de maille est soumis aux
+
 restrictions suivantes :
 a) il est interdit de tendre plus de 40 de ces filets si leur hauteur est de 2
 mètres au maximum et plus de 2 de ces filets si leur hauteur est de plus
@@ -238,7 +244,6 @@ une hauteur ou un diamètre de plus de 1,25 m.
 2 Elle peut avoir une ou deux entrées.
 3 La dimension des mailles de la nasse doit être de 23 millimètres au
 minimum.
-
 Art. 12
 b) Nasse de 23 à 39,9 mm
 L’usage de la nasse de 23 à 39,9 mm de maille est limité comme il suit :
@@ -259,8 +264,11 @@ Les titulaires d’un permis A sont autorisés à utiliser au maximum 6 nasses
 à écrevisses d’un volume unitaire de 100 litres au maximum comprenant
 une ou deux entrées, pour la capture des écrevisses exclusivement.
 Art. 15
+
 Obligation de relever les engins
+
 1 Les titulaires de permis sont tenus de relever leurs engins de pêche dans
+
 les quarante-huit heures. Ce délai est de vingt-quatre heures, s’il s’agit
 6
 
@@ -274,10 +282,14 @@ profondeur dans la période du 1er mai au 30 septembre.
 l’article 29 du concordat du 19 mai 2003 sur la pêche dans le lac de
 Neuchâtel (ci-après : le concordat), ils en informent le garde-pêche.
 Art. 16
+
 Signalisation des filets et des nasses
+
 1 Le filet de fond tendu isolément doit être muni d’une boille de 5 litres au
+
 moins.
 2 La couble de 2 à 5 filets de fond ou tendue à moins de 20 mètres de
+
 profondeur doit être munie à chaque extrémité d’une boille de 10 litres au
 moins ou d’un drapeau émergeant de 60 centimètres au moins.
 3 La couble de plus de 5 filets de fond ou tendue à plus de 20 mètres de
@@ -286,8 +298,9 @@ moins ou d’un drapeau émergeant de 60 centimètres au moins.
 4 Les coubles de filets flottants doivent être munies, à chaque extrémité,
 d’un drapeau bien visible ou d’une boille de 20 litres au moins.
 5 Les insignes qui marquent une même couble doivent être de même type
-(boilles ou drapeaux) et de même couleur. Chaque insigne doit porter le
-nom et le prénom du propriétaire des filets.
+(boilles ou drapeaux) et de même couleur. Toutefois, ils ne doivent pas être
+de couleur jaune. Chaque insigne doit porter le nom et le prénom du
+propriétaire des filets.
 6 Toute nasse doit être munie d’une boille de 5 litres au moins ou d’un
 insigne flottant émergeant de 30 centimètres au minimum, marqués de la
 lettre majuscule « N ».
@@ -308,6 +321,14 @@ Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
 
 923.52
 
+Art. 17a Hameçons munis d’un ardillon
+L’utilisation d’hameçons munis d’un ardillon est interdite ; seuls les
+pêcheurs professionnels et les pêcheurs titulaires d’une attestation de
+compétence peuvent utiliser des hameçons munis d’ardillon pour :
+– la pêche à la gambe ;
+– la pêche à la ligne traînante ;
+– la pêche à la ligne dormante ;
+– la pêche au fil dormant, flottant et au torchon.
 Art. 18
 Fil
 1 Les titulaires d’un permis de pêche professionnelle ont le droit d’utiliser
@@ -337,6 +358,13 @@ posé à l’intérieur du carré fixé par les coordonnées 559.000/196.000,
 562.000/199.000, 560.000/201.000 et 557.000/198.000 (comprenant
 les hauts-fonds de La Motte) ;
 f) il doit être posé perpendiculairement à la rive ;
+
+8
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
+923.52
+
 g) il doit être ancré et signalé à chaque extrémité par une boille de 5 litres
 au minimum, munie du nom du propriétaire.
 Art. 19
@@ -347,21 +375,10 @@ a) Généralités
 interdit d’utiliser plus de 8 leurres au total.
 2 Utilisée de terre, aucune ligne ne peut se trouver à plus de 10 mètres du
 pêcheur.
-
-8
-
-Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
-
-923.52
-
 3 La pêche à la ligne ne peut être pratiquée simultanément d’une même
-
 embarcation avec plus de 16 lignes.
-
 4 Seule la ligne traînante peut être utilisée depuis une embarcation mue
-
 volontairement.
-
 Art. 20
 b) Ligne plongeante
 Une seule ligne plongeante peut être utilisée.
@@ -377,22 +394,17 @@ volontairement et il est interdit d’attacher l’embarcation à une boille ou
 d) il est interdit de lancer la gambe depuis une embarcation ;
 e) le lest de la gambe ne peut être fixé qu’à l’extrémité de la ligne ou audessus du dernier hameçon.
 Art. 22
+
 d) Ligne traînante
+
 1 L’usage de la ligne traînante est interdit du 1er novembre à la fin de la
+
 période de protection de la truite et de l’omble chevalier ainsi que le
 dimanche suivant la fin de cette période de protection.
 2 Chaque leurre peut être muni de 5 hameçons au maximum. Les hameçons
 doivent être fixés directement sur le leurre.
 3 Les pêcheurs à la traîne sont autorisés à avoir sur leur embarcation des
 lignes de rechange non montées.
-4 En application des dispositions de l’article 53 al. 2 de l’ordonnance
-fédérale du 8 novembre 1978 sur la navigation intérieure, les titulaires
-d’un permis C ont le droit de naviguer parallèlement à la rive dans la zone
-riveraine intérieure et avec une embarcation portant la signalisation
-prescrite, cela dans le cadre de la pratique de la pêche à la traîne
-uniquement. La vitesse maximale est limitée à 10 km/h.
-5 Les dispositions sur les zones de protection ou les réserves d’oiseaux
-d’eau et de migrateurs d’importance internationale sont réservées.
 
 9
 
@@ -400,6 +412,16 @@ Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
 
 923.52
 
+4
+
+En application des dispositions de l’article 53 al. 2 de l’ordonnance
+fédérale du 8 novembre 1978 sur la navigation intérieure, les titulaires
+d’un permis C ont le droit de naviguer parallèlement à la rive dans la zone
+riveraine intérieure et avec une embarcation portant la signalisation
+prescrite, cela dans le cadre de la pratique de la pêche à la traîne
+uniquement. La vitesse maximale est limitée à 10 km/h.
+5 Les dispositions sur les zones de protection ou les réserves d’oiseaux
+d’eau et de migrateurs d’importance internationale sont réservées.
 Art. 23
 e) Autres lignes
 1 Il est permis d’utiliser au maximum 3 lignes flottantes, 1 ligne dormante
@@ -407,23 +429,37 @@ et 1 ligne au lancer.
 2 La ligne au lancer ne peut être munie que d’un seul leurre avec 3
 hameçons au maximum, à condition qu’ils soient fixés à ce leurre.
 Art. 24
+
 Bouteille à vairons
+
 1 Il est permis d’utiliser au maximum 2 bouteilles à vairons.
 2 La bouteille à vairons ne peut servir qu’à la capture des amorces dont le
+
 pêcheur a personnellement besoin.
 Art. 25
 Filoche ou épuisette
 La filoche ou épuisette ne peut servir qu’à retirer le poisson pêché au
 moyen d’un autre engin.
 Art. 26
+
 Balance
+
 1 Chaque titulaire d’un permis de pêche a le droit d’utiliser 10 balances à
+
 écrevisses.
 2 L’usage de la balance à écrevisses est soumis aux restrictions suivantes :
+
 a) son diamètre ne doit pas dépasser 30 centimètres ;
 b) elle ne peut être posée que jusqu’à une profondeur maximale de 5
 mètres ;
 c) elle doit demeurer sous le contrôle visuel du pêcheur.
+
+10
+
+923.52
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
 CHAPITRE 3
 Protection du poisson et des écrevisses
 Art. 27
@@ -432,13 +468,6 @@ Taille minimale et période de protection
 prévue par le présent article ou s’il n’atteint pas la longueur minimale
 suivante, mesurée du bout du museau à l’extrémité de la nageoire caudale
 normalement déployée :
-
-10
-
-923.52
-
-Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
-
 Longueur
 minimale
 
@@ -470,11 +499,12 @@ le 15 janvier
 
 25 cm
 
+Palée
+
 du 15 octobre au 31 décembre
 
 30 cm
 
-Palée
 Brochet
 
 du 15 mars au 15 avril
@@ -510,7 +540,6 @@ toute l’année
 2 La période de protection de la truite et de l’omble chevalier est fixée
 
 comme il suit :
-
 Premier jour
 de protection
 
@@ -542,16 +571,10 @@ de pêche
 
 31 décembre 2009
 
-3 La capture des écrevisses est interdite, à l’exception de l’écrevisse
+3
+
+La capture des écrevisses est interdite, à l’exception de l’écrevisse
 américaine (orconecte) et de l’écrevisse à pattes grêles.
-4 Sous réserve des dispositions des alinéas 5 et 6, tout poisson mentionné à
-l’alinéa 1 du présent article, pêché durant sa période de protection ou qui
-n’atteint pas la longueur minimale prescrite, doit être immédiatement et
-soigneusement remis à l’eau.
-5 Les corégones (palées et bondelles) et les perches capturés au moyen de
-filets ou de nasses durant leur période de protection ou qui n’atteignent pas
-la longueur minimale prescrite peuvent toutefois être conservés, sauf les
-corégones capturés au moyen de la senne.
 
 11
 
@@ -559,20 +582,28 @@ Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
 
 923.52
 
-6 Pour la pêche à la gambe, la mesure minimale des corégones (palées et
+4 Sous réserve des dispositions des alinéas 5 et 6, tout poisson mentionné à
 
+l’alinéa 1 du présent article, pêché durant sa période de protection ou qui
+n’atteint pas la longueur minimale prescrite, qui est jugé non viable par le
+pêcheur doit être immédiatement mis à mort et remis à l’eau. S’il est jugé
+viable, il ne doit pas être mis à mort et doit être remis immédiatement à
+l’eau.
+5 Les corégones (palées et bondelles) et les perches capturés au moyen de
+filets ou de nasses durant leur période de protection ou qui n’atteignent pas
+la longueur minimale prescrite peuvent toutefois être conservés, sauf les
+corégones capturés au moyen de la senne.
+6 Pour la pêche à la gambe, la mesure minimale des corégones (palées et
 bondelles) est de 25 centimètres.
-Les écrevisses pêchées dans le lac de Neuchâtel ne peuvent pas être
+7 Les écrevisses pêchées dans le lac de Neuchâtel ne peuvent pas être
 transportées vivantes hors du plan d’eau.
 8 Tous les filets doivent être relevés au plus tard à l’heure de la fermeture
 de la pêche le jour précédant une période d’interdiction de pêcher ; ils ne
 peuvent être tendus avant l’heure d’ouverture de la pêche suivant une telle
 période.
-7
-
 Art. 28
 Heures de pêche
-1 Exercée de terre, même en pénétrant dans l’eau, la pêche peut se
+Exercée de terre, même en pénétrant dans l’eau, la pêche peut se
 pratiquer à toute heure.
 2 Les heures pendant lesquelles la pêche exercée d’une embarcation peut se
 pratiquer sont les suivantes :
@@ -584,9 +615,24 @@ fixée une heure plus tard.
 lac avec des engins de pêche secs.
 5 Une heure après la fermeture de la pêche, il est interdit de se trouver sur
 le lac avec des engins de pêche ou avec du poisson.
+1
+
 Art. 29
 Appâts
-1 L’usage de poissons d’appât vivants n’est autorisé que pour la pêche au
+L’utilisation des poissons d’appât vivants pour la pêche de poissons
+carnassiers est permise uniquement aux pêcheurs professionnels et aux
+détenteurs d’une attestation de compétence.
+
+1
+
+12
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
+923.52
+
+2 L’usage de poissons d’appât vivants n’est autorisé que pour la pêche au
+
 moyen des engins suivants :
 a) le fil utilisé par les titulaires d’un permis de pêche professionnelle ;
 b) le torchon utilisé par les titulaires d’un permis de pêche de loisir dans
@@ -595,16 +641,9 @@ c) la ligne flottante, plongeante et dormante, pratiquée depuis une
 embarcation non mue volontairement et dans des zones envahies par
 les plantes aquatiques ou encombrées par des obstacles tels que des
 champs de bouées.
-2 Les poissons d’appât vivants doivent être fixés à l’hameçon uniquement
+3 Les poissons d’appât vivants doivent être fixés à l’hameçon uniquement
 par la bouche.
-3 Il est interdit d’utiliser comme amorces :
-
-12
-
-Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
-
-923.52
-
+4 Il est interdit d’utiliser comme amorces :
 a) les poissons ou les écrevisses n’ayant pas été capturés dans le lac de
 Neuchâtel ;
 b) des poissons et des écrevisses appartenant à des espèces étrangères au
@@ -612,16 +651,50 @@ lac de Neuchâtel ;
 c) les poissons partiellement ou entièrement protégés selon les
 dispositions de l’article 27 al. 1 ;
 d) des œufs de poissons et de batraciens.
-4 Les poissons d’appât vivants doivent être remis à l’eau au plus tard à
+5 Les poissons d’appât vivants doivent être remis à l’eau au plus tard à
 l’heure de fermeture de la pêche.
 Art. 30
-Contrôle du poisson pêché
-Les poissons capturés d’une embarcation ne doivent pas, tant et aussi
+Contrôle et détention du poisson pêché
+La capture des poissons et des écrevisses doit être effectuée avec
+ménagement.
+2 Les poissons destinés à la consommation doivent être mis à mort sans
+tarder. Toutefois, les pêcheurs professionnels et les pêcheurs titulaires
+d’une attestation de compétence, au sens de l’article 5a de l’ordonnance du
+24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP), peuvent
+stocker pour une courte durée des poissons vivants ; ces poissons ne
+doivent pas souffrir du fait du stockage.
+3 Par courte durée, on entend, en principe, jusqu’à la fin de la journée de
+pêche. Des exceptions sont possibles pour les poissons qui sentent la vase
+(carpes et autres cyprinidés en été).
+4 Les poissons blessés ne doivent pas être détenus vivants.
+5 Les poissons capturés par les pêcheurs professionnels, dont la mise à
+mort immédiate n’est pas possible en raison des conditions
+1
+
+13
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
+923.52
+
+météorologiques défavorables ou de la masse de poissons capturés,
+peuvent être transportés sur de la glace et doivent être mis à mort dès que
+possible, mais au plus tard après le retour dans l’entreprise.
+6 Les poissons capturés d’une embarcation ne doivent pas, tant et aussi
 longtemps qu’ils s’y trouvent, être mutilés d’une manière ne permettant
 plus de déterminer leur taille ou leur nombre.
+7 Il est interdit de remettre à l’eau un poisson qui a été stocké.
+8 Les prescriptions des alinéas 2 à 4 ne sont pas applicables pour les
+poissons d’appât vivants.
+9 La mise à mort des poissons et des écrevisses doit être effectuée
+conformément aux exigences de l’ordonnance fédérale du 23 avril 2008
+sur la protection des animaux (OPAn) (art. 177ss).
 Art. 31
+
 Nombre maximal de poissons capturés
+
 1 Le titulaire des permis de pêche de loisir ainsi que la personne pratiquant
+
 un mode de pêche non soumis au régime des permis ne peuvent capturer
 plus de 100 perches par jour et 2000 perches par année civile.
 2 Le titulaire des permis de pêche de loisir ainsi que la personne pratiquant
@@ -640,16 +713,19 @@ réservées.
 CHAPITRE 4
 Lieux où la pêche est interdite
 Art. 32
+
 Zones de protection du poisson
+
 1 Il est interdit de pêcher :
-13
+
+a) durant toute l’année, dans la gouille de Châble-Perron, la gouille située
+au nord de la route nationale N5 à Auvernier, la gouille de Witzwil, la
+14
 
 Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
 
 923.52
 
-a) durant toute l’année, dans la gouille de Châble-Perron, la gouille située
-au nord de la route nationale N5 à Auvernier, la gouille de Witzwil, la
 gouille d’Ostende et les fossés adjacents ainsi que dans la réserve
 ornithologique de la Broye, cette dernière étant délimitée comme il
 suit : de l’extrémité du môle droit de la Broye à la barrière de Witzwil
@@ -687,16 +763,17 @@ Grandson–Champ-Pittet ;
 b) entre le canal de la Broye et le canal de la Thielle (dans la réserve
 Fanel–Chablais-de-Cudrefin) :
 1. durant toute l’année dans la zone marquée interdite à la navigation ;
+2. du 1er octobre au 31 mars à l’est de la ligne reliant les extrémités
+des môles de ces deux canaux.
 
-14
+15
 
 Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
 
 923.52
 
-2. du 1er octobre au 31 mars à l’est de la ligne reliant les extrémités
-des môles de ces deux canaux.
 2 Dans les autres réserves naturelles, la pêche n’est autorisée que dans les
+
 parties accessibles au public, soit les zones ouvertes à la navigation et sur
 la rive depuis les chemins balisés.
 Art. 34
@@ -716,7 +793,7 @@ CHAPITRE 5
 Pêches destinées à la pisciculture
 Art. 35
 Généralités
-1 Les services de la pêche des cantons concordataires désignent les
+Les services de la pêche des cantons concordataires désignent les
 pêcheurs habilités à pêcher, en période de protection, des brochets, ombles
 et corégones pour les besoins de la pisciculture.
 2 Sous réserve des articles 36 à 38 du présent règlement, la commission
@@ -730,12 +807,7 @@ truites non viables capturées accidentellement pendant leur période de
 protection.
 4 Sauf dans les circonstances prévues à l’article 30 du concordat, les filets
 ne peuvent être relevés que le jour suivant celui où ils ont été tendus.
-
-15
-
-Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
-
-923.52
+1
 
 Art. 36
 
@@ -743,10 +815,23 @@ Catégories
 a) Généralités
 Les agents chargés de la surveillance de la pêche sont en outre compétents
 pour :
-a) fixer le point de départ et d’arrivée des bateaux ;
-b) fixer l’heure de relève des filets et l’heure d’arrivée des bateaux ;
-c) fixer les vendredis où les filets peuvent être tendus ;
-d) limiter les profondeurs auxquelles les filets peuvent être tendus.
+
+16
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
+a)
+b)
+c)
+d)
+
+923.52
+
+fixer le point de départ et d’arrivée des bateaux ;
+fixer l’heure de relève des filets et l’heure d’arrivée des bateaux ;
+fixer les vendredis où les filets peuvent être tendus ;
+limiter les profondeurs auxquelles les filets peuvent être tendus.
+
 Art. 37
 b) Palée
 1 La pêche de pisciculture de la palée peut se pratiquer avec au maximum 5
@@ -770,13 +855,6 @@ maximum de 35 millimètres de maille au minimum. Les poissons doivent
 être démaillés dans le bateau, immédiatement après que les filets ont été
 relevés. Les géniteurs matures doivent être gardés vivants dans des
 récipients contenant de l’eau.
-
-16
-
-Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
-
-923.52
-
 CHAPITRE 6
 Dispositions finales
 Art. 39
@@ -786,10 +864,19 @@ Neuchâtel en 2004, 2005 et 2006 (RSF 923.52) est abrogé.
 Art. 40
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2007.
+17
+
+Exercice de la pêche dans le lac de Neuchâtel – R intercantonal
+
+923.52
 
 Approbation
 Les articles 1 à 32, 35 à 38 et 40 de ce règlement ont été approuvés par le
 Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication le 6.9.2006.
+Les articles 16 al. 5, 17a, 27 al. 4, 29 et 30 modifiés par le règlement du
+2.12.2008 ont été approuvés par le Département fédéral de
+l’environnement, des transports, de l’énergie et de la communication le
+16.3.2009.
 
-17
+18
