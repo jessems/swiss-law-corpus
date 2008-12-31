@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Loi fédérale du 2 avril 1908 sur le contrat d'assurance (Loi sur le contrat d'assurance, LCA)"
 short: "LCA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrat d’assurance
 221.229.1
 
 (Loi sur le contrat d’assurance, LCA)1
-du 2 avril 1908 (Etat le 1er janvier 2008)
+du 2 avril 1908 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 en exécution de l’art. 64 de la constitution2,3
@@ -741,17 +741,21 @@ seignement sur les faits à sa connaissance qui peuvent servir à déterminer le
 fixer les conséquences du sinistre.
 2 Il peut être convenu:
 
-1.
-
 20
+
+1.
 
 que l’ayant droit devra produire des pièces déterminées,
 notamment des certificats médicaux, à condition qu’il lui soit
 possible de se les procurer sans grands frais;
 
+2.
+
+que, sous peine d’être déchu de son droit aux prestations de
+l’assurance, l’ayant droit devra faire les communications pré-
+
 L’ouverture de la faillite n’entraîne pas l’extinction des assurances sur la vie garanties
-par la fortune liée (art. 55 de la loi du 17 déc. 2004 sur la surveillance des assurances –
-RS 961.01).
+par la fortune liée (art. 55 LSA – RS 961.01).
 
 11
 
@@ -759,14 +763,10 @@ RS 961.01).
 
 Dispositions complémentaires et d’exécution de CO
 
-2.
-
-que, sous peine d’être déchu de son droit aux prestations de
-l’assurance, l’ayant droit devra faire les communications prévues à l’al. 1 et à l’al. 2, ch. 1, du présent article, dans un délai
+vues à l’al. 1 et à l’al. 2, ch. 1, du présent article, dans un délai
 déterminé suffisant. Ce délai court du jour où l’assureur a mis
 par écrit l’ayant droit en demeure de faire ces communications,
 en lui rappelant les conséquences de la demeure.
-
 Art. 39a21
 Détection
 précoce
@@ -823,7 +823,7 @@ frauduleuse
 
 Si l’ayant droit ou son représentant, dans le but d’induire l’assureur en
 erreur, dissimule ou déclare inexactement des faits qui auraient exclu
-ou restreint l’obligation de l’assureur, ou si, dans le but d’induire l’as-
+ou restreint l’obligation de l’assureur, ou si, dans le but d’induire l’assureur en erreur, il ne fait pas ou fait tardivement les communications
 
 Introduite par le ch. 1 de l’annexe à la LF du 6 oct. 2006 (5e révision AI), en vigueur
 depuis le 1er janv. 2008 (RO 2007 5129 5147; FF 2005 4215).
@@ -836,7 +836,6 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
-sureur en erreur, il ne fait pas ou fait tardivement les communications
 que lui impose l’art. 39 de la présente loi, l’assureur n’est pas lié par le
 contrat envers l’ayant droit.
 Art. 41
@@ -884,14 +883,16 @@ adresse
 1 Pour toutes les communications qui doivent lui être faites à teneur du
 
 Art. 44
-
-25
-26
-
 contrat ou de la présente loi, l’assureur est tenu d’indiquer au moins
 une adresse en Suisse et de la faire connaître au preneur d’assurance,
 ainsi qu’à tout ayant droit qui lui a fait par écrit la notification de son
 droit.
+2 Si l’assureur n’a pas satisfait à ces obligations, il ne peut pas se pré-
+
+valoir des conséquences que le contrat ou la présente loi prévoient
+pour le cas de défaut de déclaration ou de déclaration tardive.
+25
+26
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -904,10 +905,6 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1
 
 Dispositions complémentaires et d’exécution de CO
 
-2 Si l’assureur n’a pas satisfait à ces obligations, il ne peut pas se pré-
-
-valoir des conséquences que le contrat ou la présente loi prévoient
-pour le cas de défaut de déclaration ou de déclaration tardive.
 3 Le preneur ou l’ayant droit peut faire les communications qui lui
 
 incombent, à son choix, ou bien à l’adresse indiquée, ou bien à l’assureur directement ou à tout agent de l’assureur. Les parties peuvent
@@ -987,15 +984,14 @@ Art. 47a31
 Numéro d’assuré
 AVS
 
-Les entreprises d’assurances privées soumises à la loi du 17 décembre
-2004 sur la surveillance des assurances32 ne sont habilitées à utiliser
-systématiquement le numéro d’assuré AVS conformément à la loi
-fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants33 que pour l’accomplissement de leur tâches dans le cadre de
-l’assurance complémentaire à l’assurance-maladie ou à l’assuranceaccident, aux conditions suivantes:
+Les entreprises d’assurances privées soumises à la LSA32 ne sont
+habilitées à utiliser systématiquement le numéro d’assuré AVS conformément à la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants33 que pour l’accomplissement de leur tâches
+dans le cadre de l’assurance complémentaire à l’assurance-maladie ou
+à l’assurance-accident, aux conditions suivantes:
 a.
 
 pratiquent les assurances complémentaires à l’assurancemaladie sociale prévues à l’art. 12, al. 2, de la loi fédérale du
-18 mars 1994 sur l’assurance-maladie34;
+18 mars 1994 sur l’assurance-maladie (LAMal)34;
 
 b.
 
@@ -1785,8 +1781,7 @@ d.
 
 l’assureur doit renseigner le proposant sur le droit de se départir du contrat, sur le délai et la forme d’exercice de ce droit et
 lui indiquer l’adresse de l’établissement avec lequel le contrat
-est conclu dans le formulaire de proposition et dans les conditions générales de l’assurance. S’il n’est pas remis de formulaire de proposition, ces indications doivent figurer dans la
-police et dans les conditions générales de l’assurance. Si cette
+est conclu dans le formulaire de proposition et dans les conditions générales de l’assurance. S’il n’est pas remis de formulaire de proposition, ces indications doivent figurer dans la police et dans les conditions générales de l’assurance. Si cette
 prescription n’est pas respectée, le client peut se départir en
 tout temps du contrat.
 
@@ -1822,20 +1817,16 @@ réduction et de la valeur de rachat.
 2 Les règles concernant la réduction et le rachat doivent faire partie des
 
 conditions générales d’assurance.
-3 Le
+3 L’Autorité fédérale de surveillance des marchés financiers (FINMA)
 
-Conseil fédéral, en qualité d’autorité de surveillance dans le
-domaine de l’assurance privée, décide si les valeurs de règlement prévues sont équitables.
+décide si les valeurs de règlement prévues sont équitables.55
 Art. 92
-
 c. Obligation
 de l’assureur;
 vérification par
-l’Office fédéral
-des assurances
-privées55;
+la FINMA;
 échéance du
-prix de rachat
+prix de rachat56
 
 1 Si
 
@@ -1844,9 +1835,9 @@ semaines, de calculer la valeur de réduction ou de rachat de l’assurance et d
 requiert, lui fournir les données qui sont nécessaires à des experts pour
 calculer la valeur de réduction ou de rachat.
 
-2 A la demande de l’ayant droit, l’Office fédéral des assurances privées
+2 A la demande de l’ayant droit, la FINMA revise gratuitement ces
 
-revise gratuitement ces calculs.
+calculs. 57
 3 Si l’ayant droit demande le rachat, le prix de rachat est échu trois
 
 mois après que la demande est parvenue à l’assureur.
@@ -1855,6 +1846,8 @@ d. Nondéchéance
 
 54
 55
+56
+57
 
 1 Si
 
@@ -1866,8 +1859,12 @@ rachat, la valeur de rachat; il en doit donner sur demande communication à l’
 
 Voir toutefois l’art. 1 de l’O du 1er mars 1966 supprimant des restrictions relatives à la
 liberté des conventions pour les contrats d’assurance (RS 221.229.11).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 27
 
@@ -1889,7 +1886,7 @@ Les dispositions de la présente loi concernant la réduction et le rachat
 des assurances sur la vie sont aussi applicables aux prestations que
 l’assureur a accordées à l’ayant droit comme participation aux bénéfices de l’entreprise sous la forme d’une augmentation des prestations
 d’assurance.
-Art. 94a56
+Art. 94a58
 Art. 95
 
 Droit de gage
@@ -1918,15 +1915,15 @@ qui ne peuvent
 1 Ne peuvent pas être modifiées par convention les dispositions sui-
 
 vantes: art. 9, 10, 13, 24, 41, al. 2, 46a, 47, 51, 53, 62, 63, 65, al. 2, 67,
-al. 4, 71, al. 1, 73 et 74, al. 1.57
+al. 4, 71, al. 1, 73 et 74, al. 1.59
 2 Cette
 
 règle n’est pas applicable aux assurances-transport, en tant
 qu’elle concerne les art. 47 et 71, al. 1, de la présente loi.
 
-56
+58
 
-57
+59
 
 28
 
@@ -1954,7 +1951,7 @@ de l’ayant droit
 d’assurance ou de l’ayant droit, les dispositions suivantes: art. 1, 2, 3,
 al. 1 à 3, 3a, 6, 11, 12, 14, al. 4, 15, 19, al. 2, 20 à 22, 28, 29, al. 2, 30,
 32, 34, 39, al. 2, ch. 2, 2e phrase, 42, al. 1 à 3, 44 à 46, 54 à 57, 59, 60,
-72, al. 3, 76, al. 1, 77, al. 1, 87, 88, al. 1, 89, 89a, 90 à 94, 95 et 96.58
+72, al. 3, 76, al. 1, 77, al. 1, 87, 88, al. 1, 89, 89a, 90 à 94, 95 et 96.60
 2 Cette règle n’est pas applicable aux assurances-transport.
 
 Art. 99
@@ -1977,13 +1974,13 @@ des obligations
 ce qui n’est pas réglé par la présente loi.
 2 Pour les preneurs d’assurance et les assurés qui, en vertu de l’art. 10
 
-de la loi du 25 juin 1982 sur l’assurance-chômage59 sont réputés chômeurs, les art. 71, al. 1 et 2, et 73 de la loi fédérale du 18 mars 1994
-sur l’assurance-maladie60 sont en outre applicables par analogie.61
+de la loi du 25 juin 1982 sur l’assurance-chômage61 sont réputés chômeurs, les art. 71, al. 1 et 2, et 73, LAMal 62 sont en outre applicables
+par analogie.63
 
-58
-59
 60
 61
+62
+63
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -1999,7 +1996,7 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1
 
 Dispositions complémentaires et d’exécution de CO
 
-Art. 10162
+Art. 10164
 Rapports de
 droit échappant
 à la loi
@@ -2010,13 +2007,13 @@ droit échappant
 
 aux contrats de réassurance;
 
-2.63 aux rapports de droit privé entre les entreprises d’assurance qui
+2.65 aux rapports de droit privé entre les entreprises d’assurance qui
 ne sont pas soumises à la surveillance en vertu de l’art. 2, al. 2,
-LSA64 et leurs assurés, à l’exception des rapports de droit pour
+LSA66 et leurs assurés, à l’exception des rapports de droit pour
 l’exécution desquels les entreprises sont soumises à la surveillance des assurances.
-2 Ces rapports de droit sont régis par le code des obligations65.
+2 Ces rapports de droit sont régis par le code des obligations67.
 
-Art. 101a66
+Art. 101a68
 Disposition
 particulière
 concernant la loi
@@ -2026,7 +2023,7 @@ contractants
 
 Les art. 101b et 101c de la présente loi sont applicables aussi longtemps qu’est en vigueur un accord de droit international public prévoyant la reconnaissance de prescriptions et de mesures de droit de
 surveillance et garantissant que cet Etat applique des règles équivalentes à celles de la Suisse.
-Art. 101b67
+Art. 101b69
 
 Loi applicable
 dans le domaine
@@ -2035,14 +2032,14 @@ directe autre que
 l’assurance sur
 la vie
 
-62
-63
 64
 65
 66
 67
 68
 69
+70
+71
 
 30
 
@@ -2050,8 +2047,8 @@ la vie
 
 dispositions suivantes s’appliquent aux contrats d’assurance
 portant sur des branches d’assurance directe autres que l’assurance sur
-la vie désignées par le Conseil fédéral en vertu de l’art. 6 LSA68 lorsqu’ils couvrent des risques situés sur le territoire d’un Etat contractant
-au sens de l’al. 5:69
+la vie désignées par le Conseil fédéral en vertu de l’art. 6 LSA70 lorsqu’ils couvrent des risques situés sur le territoire d’un Etat contractant
+au sens de l’al. 5:71
 a.
 
 lorsque le preneur d’assurance a sa résidence habituelle ou son
@@ -2105,7 +2102,7 @@ sinistres qui peuvent survenir dans un Etat contractant autre
 que celui où le risque est situé, les parties peuvent choisir le
 droit du premier Etat;
 
-f.70 pour l’assurance des grands risques au sens de l’al. 6, les parties peuvent choisir n’importe quelle loi;
+f.72 pour l’assurance des grands risques au sens de l’al. 6, les parties peuvent choisir n’importe quelle loi;
 g.
 
 lorsque les éléments essentiels de la situation tels que le preneur d’assurance, le lieu où le risque est situé, sont localisés
@@ -2129,10 +2126,10 @@ contrat. Il est présumé que le contrat présente les liens les plus
 2 Sont réservées les dispositions du droit suisse impératives quel que
 
 soit le droit applicable, au sens de l’art. 18 de la loi fédérale du
-18 décembre 1987 sur le droit international privé71.
+18 décembre 1987 sur le droit international privé73.
 
-70
-71
+72
+73
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -2172,12 +2169,12 @@ d’un voyage ou de vacances, nonobstant la branche concernée;
 d.
 
 le preneur d’assurance a sa résidence habituelle ou, si le preneur est une personne morale, l’établissement auquel le contrat
-se rapporte.72
+se rapporte.74
 
 6 Par grands risques on entend:
 
-72
-73
+74
+75
 
 32
 
@@ -2201,7 +2198,7 @@ deux des trois critères suivants:
 1. total du bilan: 6,2 millions d’euros;
 2. montant net du chiffre d’affaires: 12,8 millions d’euros;
 3. nombre de membres du personnel employé en moyenne
-au cours de l’exercice: 250.73
+au cours de l’exercice: 250.75
 
 Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -2212,7 +2209,7 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
-Art. 101c74
+Art. 101c76
 Loi applicable
 dans le domaine
 de l’assurance
@@ -2220,19 +2217,19 @@ sur la vie
 
 1 La loi applicable aux contrats d’assurance sur la vie désignés par le
 
-Conseil fédéral en vertu de l’art. 6 LSA75 est la loi de l’Etat contractant dans lequel le preneur d’assurance a sa résidence habituelle ou, si
+Conseil fédéral en vertu de l’art. 6 LSA77 est la loi de l’Etat contractant dans lequel le preneur d’assurance a sa résidence habituelle ou, si
 le preneur est une personne morale, l’établissement auquel le contrat se
 rapporte. Toutefois, lorsque le droit de l’Etat contractant le permet, les
-parties peuvent choisir la loi d’un autre pays.76
+parties peuvent choisir la loi d’un autre pays.78
 2 Lorsque le preneur est une personne physique ayant sa résidence
 
 habituelle dans un Etat contractant autre que celui dont il est ressortissant, les parties peuvent choisir la loi de l’Etat contractant dont il est
 ressortissant.
-3 ...77
+3 …79
 4 Sont réservées les dispositions du droit suisse impératives quel que
 
 soit le droit applicable au contrat, au sens de l’art. 18 de la loi fédérale
-du 18 décembre 1987 sur le droit international privé78.
+du 18 décembre 1987 sur le droit international privé80.
 5 Sont également réservées les dispositions impératives au sens de l’ar-
 
 t. 19 de la loi fédérale du 18 décembre 1987 sur le droit international
@@ -2260,11 +2257,11 @@ présente loi, mais qui, après l’entrée en vigueur, peuvent être dénoncés
 à teneur des conventions, sont soumis de plus aux dispositions énumérées dans les art. 97 et 98 à partir de la date pour laquelle ils pouvaient
 être dénoncés.
 
-74
-75
 76
 77
 78
+79
+80
 
 Introduit par le ch.I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3175 3179; FF 1993 I 757).
@@ -2283,13 +2280,13 @@ Dispositions complémentaires et d’exécution de CO
 
 4 Au surplus, les art. 882 et 883 du code fédéral des obligations du
 
-14 juin 188179 sont applicables par analogie.
+14 juin 188181 sont applicables par analogie.
 Art. 103
 Abrogation
 
 1 Sous réserve de l’art. 102, al. 4, de la présente loi, seront abrogés, dès
 
-l’entrée en vigueur de celle-ci, l’art. 896 du code fédéral des obligations du 14 juin 188180, ainsi que toutes les prescriptions contraires des
+l’entrée en vigueur de celle-ci, l’art. 896 du code fédéral des obligations du 14 juin 188182, ainsi que toutes les prescriptions contraires des
 lois et ordonnances cantonales.
 2 Sont toutefois réservées les règles de droit cantonal qui régissent l’as-
 
@@ -2300,14 +2297,14 @@ de la loi
 
 Le Conseil fédéral est chargé, conformément à la loi fédérale du
 17 juin 1874 concernant les votations populaires sur les lois et arrêtés
-fédéraux81, de publier la présente loi et de fixer la date de son entrée en
+fédéraux83, de publier la présente loi et de fixer la date de son entrée en
 vigueur.
-Date de l’entrée en vigueur: 1er janvier 191082
+Date de l’entrée en vigueur: 1er janvier 191084
 
-79
-80
 81
 82
+83
+84
 
 34
 

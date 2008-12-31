@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Legge federale del 2 aprile 1908 sul contratto d'assicurazione (Legge sul contratto d'assicurazione, LCA)"
 short: "LCA"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul contratto d’assicurazione
 221.229.1
 
 (Legge sul contratto d’assicurazione, LCA)1
-del 2 aprile 1908 (Stato 1° gennaio 2008)
+del 2 aprile 1908 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 in esecuzione dell’articolo 64 della Costituzione federale2;3
@@ -147,8 +147,8 @@ dell’obbligo.
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal
 1° gen. 2007 (RU 2005 5245 5251; FF 2003 3233).
-Testo rettificato dalla Commissione di redazione dell’Ass. Fed. (art. 58 cpv. 2 Lparl - RS
-171.10). Vedi RU 2006 4211.
+Testo rettificato dalla Commissione di redazione dell’Ass. Fed. (art. 58 cpv. 2 Lparl –
+RS 171.10). Vedi RU 2006 4211.
 Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2007
 (RU 2005 5245 5251; FF 2003 3233).
 
@@ -1007,8 +1007,12 @@ dell’assicurazione vecchiaia
 e superstiti
 (AVS)
 
-Le imprese di assicurazione private soggette alla legge del 17 dicembre 200430 sulla sorveglianza degli assicuratori sono autorizzate a utilizzare sistematicamente il numero d’assicurato dell’AVS conformemente alle disposizioni della legge federale del 20 dicembre 194631
-sull’assicurazione per la vecchiaia e per i superstiti, ai fini dell’esercizio delle assicurazioni complementari private nel quadro dell’assicurazione malattie o dell’assicurazione contro gli infortuni, soltanto se:
+Le imprese di assicurazione private soggette alla LSA30 sono autorizzate a utilizzare sistematicamente il numero d’assicurato dell’AVS
+conformemente alle disposizioni della legge federale del 20 dicembre
+194631 sull’assicurazione per la vecchiaia e per i superstiti, ai fini
+dell’esercizio delle assicurazioni complementari private nel quadro
+dell’assicurazione malattie o dell’assicurazione contro gli infortuni,
+soltanto se:
 a.
 
 esercitano le assicurazioni complementari all’assicurazione
@@ -1846,31 +1850,30 @@ trasformazione e del valore di riscatto.
 2 Le disposizioni relative alla trasformazione ed al riscatto devono
 
 essere inserte nelle condizioni generali di assicurazione.
-3 I Consiglio federale, quale autorità di sorveglianza in materia di assi-
+3 L’Autorità
 
-curazione privata, decide se i valori di trasformazione e di riscatto previsti siano adeguati.
+federale di vigilanza sui mercati finanziari (FINMA)
+decide se i valori di trasformazione e di riscatto previsti siano adeguati.53
+
 Art. 92
 1 Su domanda dell’avente diritto, l’assicuratore è tenuto a calcolare
 c. Obblighi
 dell’assicuratore;
-verifica ufficiale entro quattro settimane il valore di trasformazione od il valore di
-da parte
+ulteriore verifica entro quattro settimane il valore di trasformazione od il valore di
+da parte della
 riscatto dell’assicurazione ed a farglielo conoscere. A richiesta
-dell’Ufficio
+FINMA;
 dell’avente diritto l’assicuratore deve inoltre fornirgli i dati necessari
-federale delle
-assicurazioni
-per calcolare a mezzo di periti il valore di trasformazione o di riscatto.
-private53;
 scadenza del
-2 Ad istanza dell’avente diritto, l’Ufficio federale delle assicurazioni
-prezzo di riscatto
+prezzo di
+per calcolare a mezzo di periti il valore di trasformazione o di riscatto.
+riscatto54
+2 Ad istanza dell’avente diritto, la FINMA verifica gratuitamente
 
-private verificherà gratuitamente l’esattezza dei valori calcolati dall’assicuratore.
-
+l’esattezza dei valori calcolati dall’assicuratore.55
 3 Se l’avente diritto domanda il riscatto, il prezzo di riscatto scade tre
-mesi dopo che la domanda sia giunta all’assicuratore.
 
+mesi dopo che la domanda sia giunta all’assicuratore.
 Art. 93
 d. Non
 caducità
@@ -1884,14 +1887,19 @@ valore di riscatto, dandone comunicazione all’avente diritto che ne faccia ric
 
 dere entro sei settimane da quando ricevette questa comunicazione,
 invece della trasformazione, il valore di riscatto dell’assicurazione.
-
 52
 53
+54
+55
 
 Vedi nondimeno l’art. 1 dell’O del 1° mar. 1966 che abroga le restrizioni alla libertà
 contrattuale per i contratti d’assicurazione (RS 221.229.11).
-Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione é stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. 7 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 27
 
@@ -1907,7 +1915,7 @@ Le disposizioni della presente legge, relative alla trasformazione ed al
 riscatto dell’assicurazione sulla vita, si applicano anche alle prestazioni
 che l’assicuratore ha concesso all’avente diritto come partecipazioni
 agli utili dell’impresa sotto forma d’aumento delle prestazioni di assicurazione.
-Art. 94a54
+Art. 94a56
 Art. 95
 
 Diritto di
@@ -1938,16 +1946,16 @@ inderogabili
 1 Non si possono modificare mediante convenzione gli articoli 9, 10,
 
 13, 24, 41 capoverso 2, 46a, 47, 51, 53, 62, 63, 65 capoverso 2, 67
-capoverso 4, 71 capoverso 1, 73 e 74 capoverso 1 della presente legge.55
+capoverso 4, 71 capoverso 1, 73 e 74 capoverso 1 della presente legge.57
 2 Questa
 
 disposizione non si applica alle assicurazioni-trasporti in
 quanto si tratti delle prescrizioni degli articoli 47 e 71 capoverso 1
 della presente legge.
 
-54
+56
 
-55
+57
 
 28
 
@@ -1968,11 +1976,11 @@ essere modificate modificate mediante convenzione a danno dello stipulante o del
 te diritto: articoli 1, 2, 3 capoversi 1–3, 3a, 6, 11, 12, 14 capoverso 4,
 stipulante o
 15, 19 capoverso 2, 20–22, 28, 29 capoverso 2, 30, 32, 34, 39 capoverdell’avente
-diritto56
+diritto58
 so 2 numero 2, secondo periodo, 42 capoversi 1–3, 44–46, 54–57, 59,
 
 60, 72 capoverso 3, 76 capoverso 1, 77 capoverso 1, 87, 88 capoverso
-1, 89, 89a, 90–94, 95 e 96.57
+1, 89, 89a, 90–94, 95 e 96.59
 2 Questa disposizione non si applica alle assicurazioni-trasporti.
 
 Art. 99
@@ -1993,16 +2001,16 @@ d’assicurazione è retto dalle disposizioni del diritto delle obbligazioni.
 2 Per
 
 gli stipulanti e gli assicurati considerati disoccupati ai sensi
-dell’articolo 10 della legge del 25 giugno 198258 sull’assicurazione
+dell’articolo 10 della legge del 25 giugno 198260 sull’assicurazione
 contro la disoccupazione sono inoltre applicabili per analogia gli
 articoli 71 capoversi 1 e 2 e 73 della legge federale del 18 marzo
-199459 sull’assicurazione malattie.60
+199461 sull’assicurazione malattie.62
 
-56
-57
 58
 59
 60
+61
+62
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2020,7 +2028,7 @@ in vigore dal 1° gen. 2006 (RU 2005 5245 5251; FF 2003 3233).
 
 Disposizioni di complemento e d’applicazione del CO
 
-Art. 10161
+Art. 10163
 Rapporti di diritto non soggetti
 alla presente
 legge
@@ -2031,12 +2039,12 @@ legge
 
 ai contratti di riassicurazione;
 
-2.62 ai rapporti di diritto privato tra le imprese di assicurazione non
-sottoposte alla sorveglianza (art. 2 cpv. 2 LSA63) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio
+2.64 ai rapporti di diritto privato tra le imprese di assicurazione non
+sottoposte alla sorveglianza (art. 2 cpv. 2 LSA65) e i loro assicurati, ad eccezione dei rapporti di diritto per il cui esercizio
 tali imprese di assicurazione sono sottoposte alla sorveglianza.
-2 Questi rapporti di diritto sono retti dal Codice delle obbligazioni64.
+2 Questi rapporti di diritto sono retti dal Codice delle obbligazioni66.
 
-Art. 101a65
+Art. 101a67
 Disposizione
 particolare concernente l’applicazione del
 diritto nei
@@ -2047,21 +2055,21 @@ Gli articoli 101b e 101c della presente legge si applicano finché rimane in vig
 di prescrizioni e provvedimenti di sorveglianza e garantisca che lo
 Stato contraente interessato applichi normative equivalenti a quelle
 svizzere.
-Art. 101b66
+Art. 101b68
 
 Diritto applicabile nel campo
 dell’assicurazione diretta
 diversa dall’assicurazione sulla
 vita
 
-61
-62
 63
 64
 65
 66
 67
 68
+69
+70
 
 30
 
@@ -2069,8 +2077,8 @@ vita
 
 disposizioni seguenti si applicano ai contratti relativi a rami
 dell’assicurazione diretta diversa dall’assicurazione sulla vita designati
-dal Consiglio federale conformemente all’articolo 6 LSA67 qualora
-essi coprano rischi situati, ai sensi del capoverso 5, in uno Stato contraente:68
+dal Consiglio federale conformemente all’articolo 6 LSA69 qualora
+essi coprano rischi situati, ai sensi del capoverso 5, in uno Stato contraente:70
 a.
 
 se lo stipulante ha la residenza abituale o l’amministrazione
@@ -2121,7 +2129,7 @@ possono verificarsi in uno Stato contraente diverso da quello in
 cui il rischio è situato, le parti possono sempre scegliere il
 diritto del primo Stato;
 
-f.69 per l’assicurazione dei grandi rischi secondo il capoverso 6, le
+f.71 per l’assicurazione dei grandi rischi secondo il capoverso 6, le
 parti contraenti possono scegliere qualsiasi diritto;
 g.
 
@@ -2148,7 +2156,7 @@ contraente in cui il rischio è situato.
 2 Sono
 
 fatte salve le disposizioni del diritto svizzero che, ai sensi
-dell’articolo 18 della legge federale del 18 dicembre 198770 sul diritto
+dell’articolo 18 della legge federale del 18 dicembre 198772 sul diritto
 internazionale privato, disciplinano imperativamente la fattispecie
 indipendentemente dal diritto applicabile.
 
@@ -2156,8 +2164,8 @@ indipendentemente dal diritto applicabile.
 
 colo 19 della legge federale del 18 dicembre 1987 sul diritto internazionale privato, dello Stato contraente in cui il rischio è situato o di
 
-69
-70
+71
+72
 
 Nuovo testo giusta il n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2193,12 +2201,12 @@ quattro mesi che copre i rischi di viaggio o vacanza, indipendentemente dal ramo
 d.
 
 lo stipulante dimora abitualmente oppure, se è una persona
-giuridica, possiede uno stabilimento a cui si riferisce il contratto.71
+giuridica, possiede uno stabilimento a cui si riferisce il contratto.73
 
 6 Per grandi rischi s’intendono:
 
-71
-72
+73
+74
 
 32
 
@@ -2223,7 +2231,7 @@ stipulante superi almeno due dei tre valori seguenti:
 1. totale del bilancio: 6,2 milioni di euro,
 2. importo netto del volume d’affari: 12,8 milioni di euro,
 3. 250 dipendenti a tempo pieno occupati in media durante
-l’esercizio.72
+l’esercizio.74
 
 Introdotto dal n. I della LF del 17 dic. 2004, in vigore dal 1° gen. 2006
 (RU 2005 5245 5251; FF 2003 3233).
@@ -2234,25 +2242,25 @@ Contratto d’assicurazione
 
 221.229.1
 
-Art. 101c73
+Art. 101c75
 Diritto applicabile nel campo
 dell’assicurazione sulla vita
 
 1 Il diritto applicabile ai contratti d’assicurazione sulla vita nei rami
 
-assicurativi designati dal Consiglio federale conformemente all’articolo 6 LSA74 è quello dello Stato contraente in cui lo stipulante dimora
+assicurativi designati dal Consiglio federale conformemente all’articolo 6 LSA76 è quello dello Stato contraente in cui lo stipulante dimora
 abitualmente oppure, se è una persona giuridica, possiede uno stabilimento a cui si riferisce il contratto. Tuttavia, se il diritto di tale Stato lo
-consente, le parti possono scegliere il diritto di un altro Stato.75
+consente, le parti possono scegliere il diritto di un altro Stato.77
 2 Quando lo stipulante è una persona fisica e ha la residenza abituale in
 
 uno Stato contraente diverso da quello di cui ha la cittadinanza, le parti
 possono scegliere il diritto dello Stato contraente di cui lo stipulante ha
 la cittadinanza.
-3 ...76
+3 ...78
 4 Sono
 
 fatte salve le disposizioni del diritto svizzero che, ai sensi
-dell’articolo 18 della legge federale del 18 dicembre 198777 sul diritto
+dell’articolo 18 della legge federale del 18 dicembre 198779 sul diritto
 internazionale privato, disciplinano imperativamente la fattispecie
 indipendentemente dal diritto applicabile.
 
@@ -2283,11 +2291,11 @@ dello stipulante o dell’avente diritto un indirizzo nella Svizzera.
 sente legge, ma che dopo l’entrata in vigore di questa possono essere
 denunciati a norma delle relative clausole, soggiacciono inoltre dalla
 
-73
-74
 75
 76
 77
+78
+79
 
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3175 3179; FF 1993 I 609).
@@ -2308,7 +2316,7 @@ data alla quale potevano essere denunciati alle disposizioni indicate
 negli articoli 97 e 98 della presente legge.
 4 Nel rimanente si applicano per analogia gli articoli 882 e 883 del
 
-Codice federale delle obbligazioni del 14 giugno 188178.
+Codice federale delle obbligazioni del 14 giugno 188180.
 Art. 103
 Abrogazione
 di disposizioni
@@ -2318,7 +2326,7 @@ esistenti
 
 prescrizione dell’articolo 102 capoverso 4 della stessa, le disposizioni
 dell’articolo 896 del Codice federale delle obbligazioni del 14 giugno
-188179 e tutte quelle contrarie contenute nelle leggi e ordinanze cantonali.
+188181 e tutte quelle contrarie contenute nelle leggi e ordinanze cantonali.
 2 Tuttavia, la presente legge non modifica le disposizioni delle leggi e
 
 ordinanze cantonali che reggono gli istituti di assicurazione organizzati
@@ -2329,15 +2337,15 @@ in vigore
 della legge
 
 Il Consiglio federale è incaricato, conformemente alle disposizioni
-della legge federale del 17 giugno 187480 concernente le votazioni
+della legge federale del 17 giugno 187482 concernente le votazioni
 popolari su leggi e risoluzioni federali, di pubblicare la presente legge
 e di fissare la data della sua entrata in vigore.
-Data dell’entrata in vigore: 1° gennaio 191081
+Data dell’entrata in vigore: 1° gennaio 191083
 
-78
-79
 80
 81
+82
+83
 
 34
 
