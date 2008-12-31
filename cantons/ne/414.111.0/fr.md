@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/60004/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/60006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -20,10 +20,12 @@ pour la formation et le perfectionnement professionnels
 
 Etat au
 er
-1 mars 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
+1)
+
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 ;
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
 vu la loi sur le fonds pour la formation et le perfectionnement professionnels,
 du 17 août 19993);
@@ -33,22 +35,29 @@ arrête:
 
 l. Modalités de perception
 Période et
-Article premier 1La contribution totale due par un employeur au fonds est
+Article premier4) 1La contribution totale due par un employeur au fonds est
 modalités de
 calculée sur la base de l'effectif de tous les salariés (à plein temps et à temps
 relevés de l'effectif
 partiel) occupés dans le courant du mois de décembre de l'année civile
 des personnes
-précédant la fixation de la contribution.
 assujetties
+précédant la fixation de la contribution.
 2
 
 Cet effectif doit être indiqué dans la rubrique correspondante du formulaire
 des caisses de compensation pour allocations familiales et de maternité (ciaprès: les caisses).
+
 3
 
 Pour les entreprises de travail temporaire, l'effectif est fixé forfaitairement en
 moyenne sur l'année.
+
+4
+
+Les employeurs ayant à leur service uniquement du personnel de maison,
+affecté exclusivement aux soins du ménage, sont libérés du paiement de la
+contribution.
 Taxation d'office
 
 Art. 2 L'employeur qui n'a pas fourni les renseignements nécessaires à la
@@ -63,27 +72,33 @@ transferts au fonds
 
 Les montants perçus sont transférés à l'administration du fonds, en principe
 dans le mois qui suit l'encaissement, déduction faite des frais administratifs.
+
 Contentieux
 
 Art. 4 1Les caisses informent trimestriellement l'administration du fonds du
 volume du contentieux.
-2
+o
 
-Les caisses délivrent aux entreprises qui le sollicitent une attestation du
-paiement des contributions.
-
-FO 2000 No 35
+FO 2000 N 35
 1)
 RS 412.10
 2)
 RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 3)
 RSN 414.111
+4)
+er
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) avec effet rétroactif au 1 janvier 2009
 
 1
 
 414.111.0
-Frais administratifs Art. 54)
+2
+
+Les caisses délivrent aux entreprises qui le sollicitent une attestation du
+paiement des contributions.
+
+Frais administratifs Art. 55)
 des caisses
 
 1
@@ -103,7 +118,8 @@ relative à du
 personnel occupé
 à titre accessoire
 
-Art. 6 1Un salarié qui travaille pour le compte de plusieurs employeurs donne
+1
+Art. 6 Un salarié qui travaille pour le compte de plusieurs employeurs donne
 lieu à plusieurs contributions.
 
 Restitution
@@ -123,16 +139,17 @@ moyen d'un formulaire ad hoc, la restitution de la contribution.
 
 Cette procédure exceptionnelle fait l'objet d'une décision du Conseil de
 direction (ci-après: le conseil).
+
 3
 
 Le conseil édicte des directives d'application de la présente disposition.
 
 Voies de droit
 
-Art. 85) Les décisions des caisses peuvent faire l'objet d'un recours au
+Art. 86) Les décisions des caisses peuvent faire l'objet d'un recours au
 Département de l'économie, puis auprès du Tribunal administratif,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19796).
+du 27 juin 19797).
 
 lI. Conditions de prise en charge des actions
 Prestations du
@@ -163,32 +180,35 @@ a) salaires et frais liés à l'enseignement;
 b) frais liés à l'occupation de salles;
 c) matériel didactique.
 
-4)
-
 5)
 6)
+7)
 
 2
 
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) avec effet rétroactif au 1er janvier
+er
+
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) avec effet rétroactif au 1 janvier
 2001 et A du 22 décembre 2004 (FO 2004 N° 101)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A d u 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 
 414.111.0
 Cas particulier
 
-Art. 127) 1L'allocation d'une indemnité forfaitaire au sens de l'article 3, lettre a,
+Art. 128) 1L'allocation d'une indemnité forfaitaire au sens de l'article 3, lettre a,
 de la loi bénéficie d'une procédure simplifiée. Aucune demande n'est
 nécessaire.
 2
 
 L'administrateur procède au versement à l'entreprise formatrice sans décision
 du conseil.
+
 3
 
 L'indemnité forfaitaire est fixée à 150 francs par année de formation et par
 apprenant.
+
 4
 
 L'indemnité forfaitaire est versée annuellement.
@@ -246,16 +266,21 @@ omettant volontairement de signaler certains faits.
 
 La poursuite pénale est réservée.
 
-7)
+8)
 
-Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) avec effet au 1er janvier 2002 et A du 7
+er
+
+Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) av ec effet au 1 janvier 2002 et A du 7
 février 2007 (FO 2007 N° 12) avec effet au début de l'année scolaire 2007/2008
 
 3
 
 414.111.0
+
 V. Collaboration entre direction et caisses
-Art. 19 1Le conseil et les caisses collaborent dans l'application des
+1
+
+Art. 19 Le conseil et les caisses collaborent dans l'application des
 dispositions légales et réglementaires.
 2
 
@@ -265,7 +290,12 @@ VI. Conseil de direction
 Nomination et
 composition
 
-Art. 208) 1Le conseil est composé de six membres nommés par le Conseil
+9)
+
+1
+
+Art. 20
+Le conseil est composé de six membres nommés par le Conseil
 d'Etat pour une période législative, renouvelable, à savoir:
 a) deux représentants de l'Etat:
 – un représentant du service de la formation professionnelle;
@@ -277,6 +307,7 @@ c) deux représentants des syndicats.
 
 Le Conseil d'Etat peut consulter les associations professionnelles avant de
 désigner les membres du conseil.
+
 Compétences
 
 Art. 21 Le conseil est responsable de la gestion générale du fonds. A cet
@@ -299,6 +330,7 @@ moins une fois par trimestre.
 
 Le conseil siège valablement quand deux tiers de ses membres sont
 présents.
+
 3
 
 Deux de ses membres peuvent en demander la convocation.
@@ -319,8 +351,7 @@ Présidence et
 vice-présidence
 
 Art. 24
-
-8)
+9)
 
 4
 
@@ -334,8 +365,9 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 2
 
 Il désigne pour un an son président et son vice-président choisis
-successivement parmi les représentants des employeurs, des travailleurs et de
-l'Etat.
+successivement parmi les représentants des employeurs, des travailleurs et
+de l'Etat.
+
 Indemnités
 
 Art. 25 Les membres du conseil reçoivent une indemnité.
@@ -416,11 +448,13 @@ Art. 33 Le présent règlement entre en vigueur immédiatement.
 Exécution et
 publication
 
-Art. 349) Le Département de l'éducation, de la culture et des sports est
+10)
+Le Département de l'éducation, de la culture et des sports est
+Art. 34
 chargé de l'exécution du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-9)
+10)
 
 6
 
