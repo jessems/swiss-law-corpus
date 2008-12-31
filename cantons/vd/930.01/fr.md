@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "930.01"
 title: "LOI sur l'exercice des activités économiques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d4092c8b-eb30-41b0-bbde-9772a54d09c1/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7dab5cbd-931d-4249-8fd9-f9b97cb32298/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20623"
 format: "portal-html"
 ---
@@ -682,9 +682,9 @@ décrète
 
 <sup>1</sup> Les décisions communales peuvent faire l'objet d'un recours administratif auprès du département.
 
-<sup>2</sup> Les décisions de la préfecture et du département peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
+<sup>2</sup> …
 
-<sup>3</sup> Le règlement fixant la procédure de recours devant les autorités administratives inférieures et la loi sur la juridiction et la procédure administratives sont applicables.
+<sup>3</sup> La loi sur la procédure administrative[^72] est applicable.
 
 ## Section II Procédure de surveillance
 
@@ -704,7 +704,7 @@ décrète
 
 <sup>2</sup> Elle établit un procès-verbal lors de chaque audition.
 
-###### Art. 96 Séquestre[^72]
+###### Art. 96 Séquestre[^73]
 
 <sup>1</sup> L'autorité qui constate une infraction peut séquestrer immédiatement les objets qui ont servi ou devaient servir à commettre cette infraction ou qui sont le produit d'une infraction, si ces objets compromettent la sécurité des personnes, la morale ou l'ordre public.
 
@@ -714,7 +714,7 @@ décrète
 
 <sup>1</sup> Au surplus, les dispositions du Code pénal sur la confiscation sont applicables au gain illicite.
 
-###### Art. 98 Vente dans le cadre du séquestre[^73]
+###### Art. 98 Vente dans le cadre du séquestre[^74]
 
 <sup>1</sup> Les objets séquestrés peuvent être vendus après un délai de trois mois depuis le séquestre, sauf pour les objets se détériorant rapidement.
 
@@ -724,7 +724,7 @@ décrète
 
 # Titre VI Dispositions pénales et poursuite des infractions
 
-###### Art. 99 Sanction[^74]
+###### Art. 99 Sanction[^75]
 
 <sup>1</sup> Est passible d'une amende jusqu'à Fr. 20'000.-, ou jusqu'à Fr. 50'000.-, en cas de récidive dans les deux ans à compter du moment de l'infraction :
 
@@ -733,7 +733,7 @@ décrète
 - c. celui qui contrevient de façon grave et répétée aux obligations liées à son autorisation ;
 - d. celui qui pratique des activités ou des conditions contractuelles interdites par la présente loi.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^75] .
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^76] .
 
 ###### Art. 100 Droits éludés
 
@@ -850,14 +850,14 @@ décrète
 [^69]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 4, Al. 1 l; entrée en vigueur au 01.11.2014; Introduction Art. 18a; entrée en vigueur au 01.11.2014; Introduction Art. 18b; entrée en vigueur au 01.11.2014; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 20a; entrée en vigueur au 01.11.2014; Introduction Art. 21, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 21a; entrée en vigueur au 01.11.2014; Introduction Art. 21b; entrée en vigueur au 01.11.2014; Introduction Art. 30, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 66a; entrée en vigueur au 01.01.2016; Introduction Art. 66b; entrée en vigueur au 01.01.2016; Introduction Art. 66c; entrée en vigueur au 01.01.2016; Introduction Art. 66d; entrée en vigueur au 01.01.2016; Introduction Art. 66e; entrée en vigueur au 01.01.2016; Introduction Art. 66f; entrée en vigueur au 01.01.2016; Introduction Art. 66g; entrée en vigueur au 01.01.2016; Introduction Art. 66h; entrée en vigueur au 01.11.2014; Introduction Art. 66i; entrée en vigueur au 01.11.2014; Introduction Art. 66j; entrée en vigueur au 01.11.2014; Introduction Art. 66k; entrée en vigueur au 01.01.2016; Introduction Art. 66l; entrée en vigueur au 01.01.2016; Introduction Art. 66m; entrée en vigueur au 01.01.2016; Introduction Art. 66n; entrée en vigueur au 01.11.2014; Modification Al. 1 b; entrée en vigueur au 01.11.2014; Introduction Art. 88a; entrée en vigueur au 01.11.2014; Introduction Art. 88b; entrée en vigueur au 01.11.2014; Introduction Art. 88c; entrée en vigueur au 01.11.2014; Introduction Art. 88d; entrée en vigueur au 01.11.2014; Introduction Art. 98a; entrée en vigueur au 01.11.2014; Introduction Art. 98b; entrée en vigueur au 01.11.2014; Introduction Art. 98c; entrée en vigueur au 01.11.2014; Introduction Art. 99, Al. 3; entrée en vigueur au 01.11.2014)
 [^70]: Historique: Modif. 9 du 15.03.2022 (Introduction Art. 4a; entrée en vigueur au 01.07.2022; Introduction Art. 74b; entrée en vigueur au 01.07.2022; Introduction Art. 74c; entrée en vigueur au 01.07.2022; Introduction Art. 74d; entrée en vigueur au 01.07.2022; Introduction Art. 74e; entrée en vigueur au 01.07.2022; Modification Al. 1; entrée en vigueur au 01.07.2022)
 [^71]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009; Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 03.06.2014 (Introduction Art. 4, Al. 1 l; entrée en vigueur au 01.11.2014; Introduction Art. 18a; entrée en vigueur au 01.11.2014; Introduction Art. 18b; entrée en vigueur au 01.11.2014; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 20a; entrée en vigueur au 01.11.2014; Introduction Art. 21, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 21a; entrée en vigueur au 01.11.2014; Introduction Art. 21b; entrée en vigueur au 01.11.2014; Introduction Art. 30, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 66a; entrée en vigueur au 01.01.2016; Introduction Art. 66b; entrée en vigueur au 01.01.2016; Introduction Art. 66c; entrée en vigueur au 01.01.2016; Introduction Art. 66d; entrée en vigueur au 01.01.2016; Introduction Art. 66e; entrée en vigueur au 01.01.2016; Introduction Art. 66f; entrée en vigueur au 01.01.2016; Introduction Art. 66g; entrée en vigueur au 01.01.2016; Introduction Art. 66h; entrée en vigueur au 01.11.2014; Introduction Art. 66i; entrée en vigueur au 01.11.2014; Introduction Art. 66j; entrée en vigueur au 01.11.2014; Introduction Art. 66k; entrée en vigueur au 01.01.2016; Introduction Art. 66l; entrée en vigueur au 01.01.2016; Introduction Art. 66m; entrée en vigueur au 01.01.2016; Introduction Art. 66n; entrée en vigueur au 01.11.2014; Introduction Art. 88a; entrée en vigueur au 01.11.2014; Introduction Art. 88b; entrée en vigueur au 01.11.2014; Introduction Art. 88c; entrée en vigueur au 01.11.2014; Introduction Art. 88d; entrée en vigueur au 01.11.2014; Modification Al. 1; entrée en vigueur au 01.11.2014; Abrogation Al. 3; entrée en vigueur au 01.11.2014; Introduction Art. 98a; entrée en vigueur au 01.11.2014; Introduction Art. 98b; entrée en vigueur au 01.11.2014; Introduction Art. 98c; entrée en vigueur au 01.11.2014; Introduction Art. 99, Al. 3; entrée en vigueur au 01.11.2014)
-[^72]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
-[^73]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
-[^74]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 4, Al. 1 l; entrée en vigueur au 01.11.2014; Introduction Art. 18a; entrée en vigueur au 01.11.2014; Introduction Art. 18b; entrée en vigueur au 01.11.2014; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 20a; entrée en vigueur au 01.11.2014; Introduction Art. 21, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 21a; entrée en vigueur au 01.11.2014; Introduction Art. 21b; entrée en vigueur au 01.11.2014; Introduction Art. 30, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 66a; entrée en vigueur au 01.01.2016; Introduction Art. 66b; entrée en vigueur au 01.01.2016; Introduction Art. 66c; entrée en vigueur au 01.01.2016; Introduction Art. 66d; entrée en vigueur au 01.01.2016; Introduction Art. 66e; entrée en vigueur au 01.01.2016; Introduction Art. 66f; entrée en vigueur au 01.01.2016; Introduction Art. 66g; entrée en vigueur au 01.01.2016; Introduction Art. 66h; entrée en vigueur au 01.11.2014; Introduction Art. 66i; entrée en vigueur au 01.11.2014; Introduction Art. 66j; entrée en vigueur au 01.11.2014; Introduction Art. 66k; entrée en vigueur au 01.01.2016; Introduction Art. 66l; entrée en vigueur au 01.01.2016; Introduction Art. 66m; entrée en vigueur au 01.01.2016; Introduction Art. 66n; entrée en vigueur au 01.11.2014; Introduction Art. 88a; entrée en vigueur au 01.11.2014; Introduction Art. 88b; entrée en vigueur au 01.11.2014; Introduction Art. 88c; entrée en vigueur au 01.11.2014; Introduction Art. 88d; entrée en vigueur au 01.11.2014; Introduction Art. 98a; entrée en vigueur au 01.11.2014; Introduction Art. 98b; entrée en vigueur au 01.11.2014; Introduction Art. 98c; entrée en vigueur au 01.11.2014; Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
-[^75]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^76]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
-[^77]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[^78]: Voir l'organigramme de l'Etat de Vaud
-[^79]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^72]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^73]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 96; entrée en vigueur au 01.01.2011)
+[^74]: Historique: Modif. 3 du 19.05.2009 (Abrogation Art. 98; entrée en vigueur au 01.01.2011)
+[^75]: Historique: Modif. 5 du 03.06.2014 (Introduction Art. 4, Al. 1 l; entrée en vigueur au 01.11.2014; Introduction Art. 18a; entrée en vigueur au 01.11.2014; Introduction Art. 18b; entrée en vigueur au 01.11.2014; Introduction Art. 20, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 20a; entrée en vigueur au 01.11.2014; Introduction Art. 21, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 21a; entrée en vigueur au 01.11.2014; Introduction Art. 21b; entrée en vigueur au 01.11.2014; Introduction Art. 30, Al. 2; entrée en vigueur au 01.11.2014; Introduction Art. 66a; entrée en vigueur au 01.01.2016; Introduction Art. 66b; entrée en vigueur au 01.01.2016; Introduction Art. 66c; entrée en vigueur au 01.01.2016; Introduction Art. 66d; entrée en vigueur au 01.01.2016; Introduction Art. 66e; entrée en vigueur au 01.01.2016; Introduction Art. 66f; entrée en vigueur au 01.01.2016; Introduction Art. 66g; entrée en vigueur au 01.01.2016; Introduction Art. 66h; entrée en vigueur au 01.11.2014; Introduction Art. 66i; entrée en vigueur au 01.11.2014; Introduction Art. 66j; entrée en vigueur au 01.11.2014; Introduction Art. 66k; entrée en vigueur au 01.01.2016; Introduction Art. 66l; entrée en vigueur au 01.01.2016; Introduction Art. 66m; entrée en vigueur au 01.01.2016; Introduction Art. 66n; entrée en vigueur au 01.11.2014; Introduction Art. 88a; entrée en vigueur au 01.11.2014; Introduction Art. 88b; entrée en vigueur au 01.11.2014; Introduction Art. 88c; entrée en vigueur au 01.11.2014; Introduction Art. 88d; entrée en vigueur au 01.11.2014; Introduction Art. 98a; entrée en vigueur au 01.11.2014; Introduction Art. 98b; entrée en vigueur au 01.11.2014; Introduction Art. 98c; entrée en vigueur au 01.11.2014; Modification Al. 1,2; entrée en vigueur au 01.11.2014; Introduction Al. 3; entrée en vigueur au 01.11.2014)
+[^76]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^77]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[^78]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[^79]: Voir l'organigramme de l'Etat de Vaud
 [^80]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [^81]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
 [^82]: Loi du 01.09.2015 d'application de la législation fédérale sur la protection des animaux (BLV 922.05)
