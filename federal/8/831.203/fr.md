@@ -4,8 +4,8 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance»"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20050801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le projet pilote «Budget d’assistance»
 
 831.203
 
-du 10 juin 2005 (Etat le 26 juillet 2005)
+du 10 juin 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la let. b des dispositions finales de la modification du 21 mars 2003
@@ -100,7 +100,7 @@ Inscription
 l’office AI compétent en utilisant le formulaire officiel et autoriser les organes de
 l’assurance à prendre d’autres renseignements. L’art. 28, al. 3, de la loi fédérale du
 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)2 ainsi
-que les art. 65, al. 2 et 3, et 66 du règlement du 17 janvier 1961 sur l’assurance-invalidité (RAI)3 sont applicables par analogie.
+que les art. 65, al. 2 et 3, et 66 du règlement du 17 janvier 1961 sur l’assuranceinvalidité (RAI)3 sont applicables par analogie.
 2 Les inscriptions peuvent être déposées jusqu’au 30 juin 2007.
 3 Lors de la procédure d’inscription, les personnes intéressées doivent être informées
 
@@ -172,7 +172,8 @@ Art. 7
 
 Choix des personnes fournissant des prestations
 
-Les participants choisissent librement les personnes appelées à fournir des prestations. Dans le cas des personnes mineures ou interdites, cette responsabilité est assumée si nécessaire par leur représentant légal.
+Les participants choisissent librement les personnes appelées à fournir des prestations. Dans le cas des personnes mineures ou interdites, cette responsabilité est
+assumée si nécessaire par leur représentant légal.
 
 Section 4
 
@@ -258,15 +259,16 @@ un centre de jour selon l’art. 73, al. 2, let. b ou c, LAI;
 
 b.
 
-aux thérapies et aux soins médicaux fournis par le personnel paramédical selon l’art. 14, al. 1, let. a, LAI et rémunérés par l’assurance-invalidité à titre
+aux thérapies et aux soins médicaux fournis par le personnel paramédical
+selon l’art. 14, al. 1, let. a, LAI et rémunérés par l’assurance-invalidité à titre
 de mesure médicale;
 
 c.
 
-aux thérapies, aux traitements et aux soins de base selon l’art. 7 de
-l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des
-soins5 qui sont effectués par des fournisseurs de prestations selon les art. 49
-et 51 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie6 et remboursés conformément à la loi fédérale du 18 mars 1994 sur l’assurance-maladie7;
+aux thérapies, aux traitements et aux soins de base selon l’art. 7 de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins5 qui
+sont effectués par des fournisseurs de prestations selon les art. 49 et 51 de
+l’ordonnance du 27 juin 1995 sur l’assurance-maladie6 et remboursés
+conformément à la loi fédérale du 18 mars 1994 sur l’assurance-maladie7;
 
 d.
 
@@ -418,7 +420,8 @@ est applicable.
 4 Le séjour des bénéficiaires d’assistance dans une structure de jour selon l’art. 73
 
 LAI ou dans une institution pour l’exécution de mesures de réadaptation selon
-l’art. 8, al. 3, LAI réduit le supplément durant les phases aiguës de 5 % par jour ouvrable, mais au maximum de 25 %.
+l’art. 8, al. 3, LAI réduit le supplément durant les phases aiguës de 5 % par jour
+ouvrable, mais au maximum de 25 %.
 Art. 16
 
 Participation aux coûts des personnes bénéficiant d’une assistance
@@ -478,7 +481,8 @@ Art. 20
 Traitement
 
 Lorsque la personne qui bénéficie d’une assistance séjourne dans un établissement
-hospitalier aux frais d’une assurance sociale, l’indemnité d’assistance peut être réduite proportionnellement.
+hospitalier aux frais d’une assurance sociale, l’indemnité d’assistance peut être
+réduite proportionnellement.
 
 Section 6
 
@@ -514,7 +518,7 @@ projet pilote.
 13
 
 RS 831.301
-RS 831.301.1
+[RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
 RS 831.201
 RS 831.232.51
 
@@ -527,7 +531,14 @@ Assurance-invalidité
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 1er août 2005 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er août 2005 et a effet jusqu’au
+
 31 décembre 2008.
+2 La présente ordonnance est prorogée jusqu’au 31 décembre 2009.14
+
+14
 
 8
+
+Introduit par le ch. I de l’O du 21 déc. 2007, en vigueur depuis le 1er janv. 2009
+(RO 2008 129).

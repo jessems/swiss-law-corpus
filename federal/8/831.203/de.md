@@ -4,8 +4,8 @@ sr: "831.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/506"
 title: "Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget»"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20050801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/506/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-506-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 831.203
 
-vom 10. Juni 2005 (Stand am 26. Juli 2005)
+vom 10. Juni 2005 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Buchstaben b der Schlussbestimmungen der Änderung vom
@@ -59,10 +59,6 @@ d.
 nicht vor dem 31. Dezember 2008 einen Anspruch auf eine Altersrente der
 Alters- und Hinterlassenenversicherung haben;
 
-e.
-
-sich verpflichten, während der Teilnahme am Versuch auf die Hilflosenentschädigung und den Intensivpflegezuschlag nach den Artikeln 42–42ter IVG
-
 AS 2005 3529
 1
 SR 831.20
@@ -73,7 +69,11 @@ SR 831.20
 
 Invalidenversicherung
 
+e.
+
+sich verpflichten, während der Teilnahme am Versuch auf die Hilflosenentschädigung und den Intensivpflegezuschlag nach den Artikeln 42–42ter IVG
 sowie Dienstleistungen Dritter nach Artikel 21bis Absatz 2 IVG zu verzichten;
+
 f.
 
 sich einverstanden erklären, dass ihre Daten im Rahmen des Pilotversuches
@@ -115,6 +115,12 @@ Ende der Teilnahme
 1 Die Teilnahme endet spätestens mit dem Ende des Pilotversuchs.
 2 Die Berechtigung zur Teilnahme erlischt, sobald die assistenznehmende Person:
 
+2
+3
+4
+
+2
+
 a.
 
 die Voraussetzungen nach Artikel 2 nicht mehr erfüllt;
@@ -133,16 +139,6 @@ d.
 sich ohne wesentlichen Unterbruch während mindestens zwei Monaten in
 einer Heilanstalt aufhält.
 
-3 Ein Austritt aus dem Pilotversuch ist jederzeit möglich. Er ist der zuständigen
-
-IV-Stelle schriftlich mitzuteilen.
-
-2
-3
-4
-
-2
-
 SR 830.1
 SR 831.201
 SR 830.1
@@ -151,6 +147,9 @@ Pilotversuch «Assistenzbudget»
 
 831.203
 
+3 Ein Austritt aus dem Pilotversuch ist jederzeit möglich. Er ist der zuständigen
+
+IV-Stelle schriftlich mitzuteilen.
 4 Die zuständige IV-Stelle hält den Austritt aus dem Pilotversuch oder das Erlöschen
 
 der Teilnahmeberechtigung sowie den Zeitpunkt des Wiederauflebens der Unterstellung unter das ordentliche Recht mittels Verfügung fest.
@@ -204,9 +203,14 @@ bei mittelschwerer Hilflosigkeit: 600 Franken;
 
 c.
 
-bei leichter Hilflosigkeit: 300 Franken.
+bei leichter Hilflosigkeit: 300 Franken.´
 
+3
+
+831.203
 Art. 10
+
+Invalidenversicherung
 
 Für das Assistenzbudget anrechenbare Assistenzleistungen
 
@@ -223,11 +227,6 @@ im Bereich Haushaltsführung;
 c.
 
 im Bereich gesellschaftliche Teilhabe und Freizeitgestaltung;
-3
-
-831.203
-
-Invalidenversicherung
 
 d.
 
@@ -275,6 +274,12 @@ Vergütungsansätze
 Stunde vergütet.
 2 Besondere Ansätze gelten für:
 
+5
+6
+7
+
+4
+
 a.
 
 Assistenzleistungen, die nur von qualifiziertem Personal erbracht werden
@@ -288,7 +293,15 @@ c.
 
 Präsenz während der Nacht: 50 Franken pro Nacht.
 
+SR 832.112.31
+SR 832.102
+SR 832.10
+
+Pilotversuch «Assistenzbudget»
+
 Art. 12
+
+831.203
 
 Festlegung des Assistenzbudgets
 
@@ -299,21 +312,8 @@ durchschnittlichen täglichen Zeitbedarf und die jeweils anwendbaren Vergütungs
 
 ziert.
 3 Das Ergebnis wird auf einen monatlichen Frankenbetrag berechnet.
-5
-6
-7
-
-4
-
-SR 832.112.31
-SR 832.102
-SR 832.10
-
-Pilotversuch «Assistenzbudget»
 
 Art. 13
-
-831.203
 
 Höchstbetrag des Assistenzbudgets
 
@@ -367,8 +367,17 @@ Assistenzbudget nicht gedeckt, so kann ein Zuschlag zum Höchstbetrag nach Artik
 
 a.
 
+8
+
 im Umfang von mindestens 10 Stunden pro Woche eine nicht von der IV
 finanzierte Aus- oder Weiterbildung besucht;
+SR 831.201
+
+5
+
+831.203
+
+Invalidenversicherung
 
 b.
 
@@ -382,17 +391,7 @@ nachweisbar im Umfang von mindestens 10 Stunden pro Woche gemeinnützige Arbeit 
 3 Der Höchstbetrag des Assistenzbudgets samt Zuschlag darf den zehnfachen Betrag
 
 der Assistenzpauschale nicht übersteigen.
-
-8
-
-SR 831.201
-
-5
-
-831.203
 Art. 15
-
-Invalidenversicherung
 
 Zuschlag während akuten Phasen psychisch und
 geistig behinderter Personen
@@ -439,15 +438,6 @@ gung.
 3 Ändert sich der Schweregrad der Hilflosigkeit oder der anrechenbare Zeitbedarf
 
 für regelmässige Assistenzleistungen, so finden die Artikel 87–88bis IVV9 sinngemäss Anwendung.
-Art. 18
-
-Auszahlung
-
-1 Das Assistenzgeld wird von der Zentralen Ausgleichsstelle (ZAS) ausbezahlt.
-2 Die
-
-Auszahlung erfolgt frühestens in dem Monat, in welchem die Verfügung
-erlassen wird.
 
 9
 
@@ -457,7 +447,17 @@ SR 831.201
 
 Pilotversuch «Assistenzbudget»
 
+Art. 18
+
 831.203
+
+Auszahlung
+
+1 Das Assistenzgeld wird von der Zentralen Ausgleichsstelle (ZAS) ausbezahlt.
+2 Die
+
+Auszahlung erfolgt frühestens in dem Monat, in welchem die Verfügung
+erlassen wird.
 
 5. Abschnitt: Leistungskoordination
 Art. 19
@@ -485,9 +485,9 @@ Art. 21
 zur Entgegennahme und Prüfung der Anmeldung sind die mit der
 Durchführung des Pilotversuches beauftragten IV-Stellen.
 
-2 Ist die Zuständigkeit streitig, so bestimmt das Bundesamt für Sozialversicherung
+2 Ist die Zuständigkeit streitig, so bestimmt das Bundesamt für Sozialversicherun-
 
-die zuständige IV-Stelle.
+gen12 die zuständige IV-Stelle.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -495,36 +495,48 @@ Art. 22
 Beginn des Pilotversuchs
 
 Der Pilotversuch beginnt am 1. Januar 2006.
-Art. 23
-
-Nicht anwendbares Recht
-
-Soweit diese Verordnung nichts anderes bestimmt, finden die Artikel 21bis Absatz 2
-und 42–42ter IVG, die Artikel 14 Buchstabe c, 35bis, 36, 39 IVV12 sowie Artikel 9
-der Verordnung vom 29. November 197613 über die Abgabe von Hilfsmitteln durch
-die Invalidenversicherung während der Dauer der Teilnahme am Pilotversuch keine
-Anwendung.
 
 10
 11
 12
-13
 
 SR 831.301
-SR 831.301.1
-SR 831.201
-SR 831.232.51
+[AS 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. AS 2007 5823 Ziff. II 9]
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 7
 
 831.203
-Art. 24
+Art. 23
 
 Invalidenversicherung
 
+Nicht anwendbares Recht
+
+Soweit diese Verordnung nichts anderes bestimmt, finden die Artikel 21bis Absatz 2
+und 42–42ter IVG, die Artikel 14 Buchstabe c, 35bis, 36, 39 IVV13 sowie Artikel 9
+der Verordnung vom 29. November 197614 über die Abgabe von Hilfsmitteln durch
+die Invalidenversicherung während der Dauer der Teilnahme am Pilotversuch keine
+Anwendung.
+Art. 24
+
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. August 2005 in Kraft und gilt bis zum 31. Dezember
+1 Diese Verordnung tritt am 1. August 2005 in Kraft und gilt bis zum 31. Dezember
+
 2008.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
+
+gert.15
+
+13
+14
+15
 
 8
+
+SR 831.201
+SR 831.232.51
+Eingefügt durch Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Jan. 2009
+(AS 2008 129).
