@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/77922/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/77925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
@@ -389,13 +389,78 @@ Strassenbauprogramms (2009 bis 2013);
 5. die übrigen Bestimmungen dieses Erlasses am Tag nach der
 Veröffentlichung dieses Erlasses.
 
+Bestimmungen des G über die Umsetzung der Neugestaltung
+des Finanzausgleichs und der Aufgabenteilung zwischen
+Bund und Kantonen17
+1.
+1 Die Nationalstrasse A1, Kantonsgrenze TG–Wil–
+St.Gallen–St.Margrethen (einschliesslich der Anschlüsse),
+wird aus dem Kantonsstrassenplan gestrichen.
+2.
+1 Die Nationalstrasse A1, Ostumfahrung Wil, wird aus dem
+Kantonsstrassenplan gestrichen.
+3.
+1 Die Nationalstrasse A1, Querverbindung Oberbüren, wird
+aus dem Kantonsstrassenplan gestrichen.
+4.
+1 Die Nationalstrasse A1, Westumfahrung Gossau, wird
+aus dem Kantonsstrassenplan gestrichen.
+5.
+1 Die Nationalstrasse A1, Schorentunnel St.Gallen, wird
+aus dem Kantonsstrassenplan gestrichen.
+6.
+1 Die Nationalstrasse A1, Querverbindung St.Fiden,
+St.Gallen, wird aus dem Kantonsstrassenplan gestrichen.
+7.
+1 Die Nationalstrasse A 1, Querverbindung Neudorf,
+St.Gallen, wird aus dem Kantonsstrassenplan gestrichen.
+8.
+1 Die Nationalstrasse A 1.1, Zubringer Arbon, Meggenhus–
+Kantonsgrenze TG (einschliesslich der Anschlüsse), wird
+aus dem Kantonsstrassenplan gestrichen.
+9.
+1 Die Nationalstrasse A 3, Kantonsgrenze SZ–Benken–
+Kantonsgrenze GL sowie Kantonsgrenze GL–Murg–Flums–
+Sargans–Verzweigung A 13 (einschliesslich der
+Anschlüsse), wird aus dem Kantonsstrassenplan
+gestrichen.
+10.
+1 Die Nationalstrasse A 3b, Reichenburg–Schmerikon
+(einschliesslich aller Anschlüsse), wird aus dem
+Kantonsstrassenplan gestrichen.
+11.
+1 Die Nationalstrasse A 13, St.Margrethen–Au–Widnau–
+Buchs–Sargans–Bad Ragaz–Kantonsgrenze GR
+(einschliesslich der Anschlüsse), wird aus dem
+Kantonsstrassenplan gestrichen.
+
+Bestimmungen des V. Nachtrags vom 24. September 200818
+
+I.
+Der Kantonsstrassenplan vom 28. September 198719 wird wie folgt
+geändert:
+1.
+1 Die Rampe Waldau in der politischen Gemeinde
+Rorschacherberg wird als Bestandteil der Kantonsstrasse
+zweiter Klasse Nr. 63 ins Kantonsstrassennetz
+aufgenommen.
+2.
+1 Die Verbindungsstrasse von der Kantonsstrasse Nr. 1,
+Neuseeland, bis Seebleichestrasse/Wilenstrasse in der
+politischen Gemeinde Rorschacherberg wird aus dem
+Kantonsstrassenplan gestrichen.
+
 1 Vom Grossen Rat erlassen am 28. September 1987; in Vollzug ab
 1. Januar 1989. Geändert durch Ziff. 5 des GRB über den Bau einer
 Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der
 Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43);
 Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom
 24. September 1997, nGS 37–48; III. Nachtrag vom 29. November
-2001, nGS 37–49; IV. Nachtrag vom 25. September 2006, nGS 41–84.
+2001, nGS 37–49; IV. Nachtrag vom 25. September 2006, nGS 41–84;
+Art. 11 des G über die Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und
+Kantonen vom 23. September 2007, nGS 43–40 (sGS 813.6);V.
+Nachtrag vom 24. September 2008, nGS 43–157.
 2 ABl 1986, 1585 und 1706.
 3 sGS 732.1.
 4 Fassung gemäss IV. Nachtrag.
@@ -411,3 +476,6 @@ Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom
 14 sGS 732.15.
 15 nGS 41–82.
 16 sGS 732.15.
+17 nGS 43–40 (sGS 813.6.
+18 nGS 43–157.
+19 sGS 732.15.
