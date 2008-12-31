@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "410.76"
 title: "Verordnung über die Entschädigung der FR-IKT-Ausbildenden für die Ausbildung der Lehrpersonen und das Informatikmaterial"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/24491/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5485"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Ordonnance
 du 6 juillet 2004
 
 fixant le montant des indemnités versées aux formateurs et
-formatrices FRI-TIC pour le temps consacré à la formation
-et pour le matériel informatique
+formatrices fri-tic pour le temps consacré à la formation et
+pour le matériel informatique
 
 Le Conseil d’Etat du canton de Fribourg
 Vu le décret du 18 septembre 2001 relatif à une conception générale de
@@ -50,32 +50,30 @@ une différence potentielle de quatre paliers en classe 27 (classe minimale
 d’une personne enseignant à l’Université pour la formation des enseignants
 et enseignantes du secondaire I et II), soit 158 fr. 50 × 4.
 Par ailleurs, le matériel informatique faisant partie des outils de travail des
-formateurs et formatrices FRI-TIC, il convient que soit allouée à ce
-personnel une indemnité pour l'utilisation de matériel privé.
+formateurs et formatrices fri-tic, il convient que soit allouée à ce personnel
+une indemnité pour l'utilisation de matériel privé.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
 Art. 1
 1 L’enseignant ou l’enseignante qui a suivi une formation certifiée et qui
-exerce la fonction de formateur ou formatrice FRI-TIC reçoit une
-indemnité en sus du traitement fixé dans la classe attribuée à sa fonction.
+exerce la fonction de formateur ou formatrice fri-tic reçoit une indemnité
+en sus du traitement fixé dans la classe attribuée à sa fonction.
 2 L’indemnité est proportionnelle au taux d’activité consacré à la
 formation.
 3 Le montant est de 832 francs par année pour un taux d’activité, en tant
-que formateur ou formatrice FRI-TIC, de 10 %.
+que formateur ou formatrice fri-tic, de 10 %.
 4 L’indemnité est versée deux fois par année, en février et en août.
 5 Elle est soumise au renchérissement et est assurée auprès de la Caisse de
 prévoyance du personnel de l’Etat.
 6 Elle est versée pour autant que la formation soit effectivement dispensée.
 Art. 2
 L’enseignant ou l’enseignante qui exerce la fonction de formateur ou
-formatrice FRI-TIC reçoit une indemnité de débours annuelle de 375
-francs pour l'utilisation de matériel informatique privé.
+formatrice fri-tic reçoit une indemnité de débours annuelle de 375 francs
+pour l'utilisation de matériel informatique privé.
 Art. 3
-Les indemnités mentionnées aux articles 1 et 2 seront supprimées dès que
-l’ensemble du corps enseignant aura reçu la formation nécessaire, mais au
-plus tard en 2008, conformément au décret du 18 septembre 2001.
+…
 Art. 4
 Cette ordonnance entre en vigueur le 1er septembre 2004.
 
