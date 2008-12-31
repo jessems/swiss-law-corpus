@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "415.01"
 title: "LOI d'application dans le Canton de Vaud de la législation fédérale encourageant la gymnastique et les sports"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/109169/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20527"
 format: "pdf"
 ---
 
-Adopté le 24.02.1975, entrée en vigueur le 11.03.1975 - Etat au 01.05.2005 (en vigueur)
+Adopté le 24.02.1975, entrée en vigueur le 11.03.1975 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'application dans le Canton de Vaud de la législation fédérale encourageant la
@@ -22,9 +22,9 @@ du 24 février 1975
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports (ci-après: la loi fédérale, et ses ordonnances
+vu la loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports (ci-après : la loi fédérale, et ses ordonnances
 d'application) A
-vu le projet de loi présenté par le Conseil d'Etat B
+vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Art. 1
@@ -42,11 +42,17 @@ Organisation
 Art. 2
 Autorités diverses
 1
-Les autorités chargées d'appliquer la législation fédérale et cantonale encourageant la gymnastique et les sports sont:
-a. le Conseil d'Etat;
-b. le Département de l'instruction publique et des cultes A(ci-après: le département);
-c. le Département de l'agriculture, de l'industrie et du commerce B;
-d. l'Office cantonal de l'éducation physique de la jeunesse C(ci-après: l'office).
+Les autorités chargées d'appliquer la législation fédérale et cantonale encourageant la gymnastique et les sports sont :
+a.
+b.
+c.
+d.
+
+le Conseil d'Etat ;
+le Département de l'instruction publique et des cultes (ci-après : le département) A ;
+le Département de l'agriculture, de l'industrie et du commerce B ;
+l'Office cantonal de l'éducation physique de la jeunesse (ci-après : l'office) C.
+
 Art. 3
 Conseil d'Etat 1, 3
 1
@@ -364,9 +370,10 @@ Chapitre VIII
 Dispositions diverses
 
 Art. 35
-Décisions
+Décisions 5
 1
-Les décisions prises en vertu de la présente loi doivent être motivées et indiquer les voies et délais de recours.
+La loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux
+recours contre dites décisions.
 Art. 36 1
 
 …
@@ -381,14 +388,14 @@ Art. 38
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Entrée en vigueur: 11.03.1975
+Entrée en vigueur : 11.03.1975
 
 Tableau des modifications ( LVLGS )
 
 415.01
 
 en vigueur
-Etat au 01.05.2005
+Etat au 01.01.2009
 
 Loi d'application dans le Canton de Vaud de la législation fédérale
 encourageant la gymnastique et les sports (LVLGS)
@@ -467,8 +474,8 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2001
 
@@ -491,7 +498,7 @@ EMPL :
 
 (RA/FAO 2000 96)
 
-historique article
+historique
 
 ev le 01.08.2001
 
@@ -535,16 +542,16 @@ modif. en
 
 (RA/FAO 01.03.2005)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.05.2005
 
@@ -578,25 +585,30 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
 Art.
-35
 
 Alinéa(s)
 
 En vigueur le
-Inconnue
 
 Etat
+
+35
+
 Modification
 
-historique article
+historique
 
 Tableau des commentaires (LVLGS)
 
@@ -610,8 +622,7 @@ Loi d'application dans le Canton de Vaud de la législation fédérale
 encourageant la gymnastique et les sports (LVLGS)
 du 24.02.1975
 Préambule
-Comm. A : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
-Comm. B :
+Comm. A : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
 
 C6
 Comm. A : Voir la loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0) et
@@ -627,66 +638,66 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
+Comm. A : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
+Comm. A : Actuellement Département de l'intérieur
+Comm. B : Actuellement Département de l'économie et du sport
+Comm. C : Actuellement service de l'éducation physique et du sport
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
-Comm. B : Règlement du 20.05.1977 sur l'éducation physique dans les écoles ( RSV 415.01.1)
-Comm. C : Règlement du 20.05.1977 sur « Jeunesse et Sport » ( RSV 415.11.1)
+Comm. A : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
+Comm. B : Règlement du 20.05.1977 sur l'éducation physique dans les écoles (RSV 415.01.1)
+Comm. C : Règlement du 20.05.1977 sur « Jeunesse et Sport » (RSV 415.11.1)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Département de l'économie et du sport
 
 Art. 6
 
 lien vers article
 
 Comm. A :
-Comm. B : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
+Comm. B : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
+Comm. A : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
 
 Art. 22
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 
 Art. 23
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 27
 
 lien vers article
 
-Comm. A : Règlement du 20.05.1977 sur « Jeunesse et Sport » ( RSV 415.11.1)
+Comm. A : Règlement du 20.05.1977 sur « Jeunesse et Sport » (RSV 415.11.1)
 Comm. B : Ordonnance du 21.10.1987 sur la formation des maîtres d’éducation physique dans les
 universités (RS 415.023)
 
@@ -694,14 +705,14 @@ Art. 28
 
 lien vers article
 
-Comm. A : Loi fédérale du 17.03.1972 encourageant la gymnastique et les sports (RS 415.0)
+Comm. A : Actuellement loi fédérale du 17.06.2011 encourageant la gymnastique et les sports (RS 415.0)
 
 Art. 30
 
 lien vers article
 
 Comm. A : Actuellement art. 113 de la loi du 04.12.1985 sur l'aménagement du territoire et les
-constructions ( RSV 700.11)
+constructions (RSV 700.11)
 
 Art. 31
 
@@ -709,3 +720,9 @@ lien vers article
 
 Comm. A : Règlement du 14.08.2000 sur les constructions scolaires primaires et secondaires ( RSV
 400.01.3)
+
+Art. 35
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
