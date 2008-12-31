@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20081001-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la pêche
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er octobre 2008)
+du 24 novembre 1993 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -45,6 +45,7 @@ truites (Salmo trutta, toutes les sous-espèces)
 – dans les eaux dormantes
 omble-chevalier (Salvelinus alpinus)
 corégones (Coregonus spp.)
+Ombre de rivière (Thymallus thymallus)
 
 semaines
 
@@ -52,6 +53,7 @@ semaines
 12
 8
 6
+10
 
 RO 1993 3384
 1
@@ -61,8 +63,8 @@ en vigeur depuis le 15 nov. 1997 (RO 1997 2278).
 RS 923.0
 3
 [RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
-16 déc. 2005 (RS 455).
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du 16 déc.
+2005 (RS 455).
 4
 RS 916.40
 5
@@ -84,13 +86,11 @@ Nouvelle teneur selon le ch. I de l’O du 8 nov. 2000, en vigueur depuis le 1er
 
 Pêche
 
-semaines
-
-Ombre de rivière (Thymallus thymallus)
 Alborella (Alburnus alburnus alborella)
 Ecrevisses indigènes (Reptantia)
 
-10
+semaines
+
 4
 40.10
 
@@ -176,8 +176,10 @@ Captures particulières
 
 Les cantons peuvent, notamment pour la pêche avant des interventions techniques
 dans les eaux, la lutte contre les maladies, la récolte du frai, la pêche dans les ruisseaux d’élevage ou l’établissement de relevés piscicoles, exécuter ou faire exécuter
-des captures particulières. A cet effet, ils peuvent déroger aux dispositions relatives
-aux périodes de protection, aux longueurs minimales et à l’interdiction de capture.
+des captures particulières. A cet effet, ils peuvent déroger si nécessaire aux art. 1 à
+2a de la présente ordonnance, à l’art. 23, al. 1, let. a à d, et à la règle fixée à l’art.
+100, al. 2, première phrase, de l’ordonnance du 23 avril 2008 sur la protection des
+animaux (OPAn)14.15
 Art. 4
 
 Dérogations générales aux périodes de protection et aux longueurs
@@ -197,24 +199,28 @@ Mesures pour la protection des espèces et races menacées
 
 la loi) sont à exécuter compte tenu des statuts de menace et de protection à l’échelle
 suisse ou européenne selon l’annexe 1, ainsi que du type de menace au niveau local.
-Art. 5a14
+Art. 5a16
 
-Protection du saumon
+Exigences en matière de droit de capture
 
-La pêche du saumon (Salmo salar) n’est pas autorisée. Tout saumon remis à l’eau ou
-observé pendant l’exercice de la pêche doit être immédiatement signalé au service
-cantonal de la pêche.
-
+Quiconque veut acquérir un droit pour la capture de poissons ou d’écrevisses doit
+prouver qu’il dispose de connaissances suffisantes sur les poissons et les écrevisses
+ainsi que sur le respect de la protection des animaux lors de l’exercice de la pêche.
 12
 13
 14
+15
+16
 
 Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
-Introduit par le ch. I de l’O du 8 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2001 93).
+RS 455.1
+Nouvelle teneur de la phrase selon le ch. II 4 de l'annexe 6 à l'O du 23 avril 2008 sur la
+protection des animaux, en vigueur depuis le 1er janv. 2009 (RS 455.1).
+Introduit par le ch. I de l’O du 8 nov. 2000 (RO 2001 93). Nouvelle teneur selon le ch. I
+de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2009 (RO 2006 3951).
 
 3
 
@@ -222,22 +228,86 @@ Introduit par le ch. I de l’O du 8 nov. 2000, en vigueur depuis le 1er janv. 2
 
 Pêche
 
-Art. 5b15
+Art. 5b17
 
-Poissons d’appât vivants
+Protection des animaux lors de la capture
 
-1 L’utilisation de poissons d’appât vivants n’est pas autorisée.16
-2 Les cantons peuvent autoriser l’utilisation de poissons d’appât vivants indigènes
+1 En dérogation à la règle fixée à l’art. 100, al. 2, de l’OPAn18, les poissons suivants,
 
-(annexe 1) pour la pêche aux poissons carnassiers dans les eaux ou les parties des
-eaux où il n’est guère possible de capturer ces derniers autrement. Les poissons
-d’appât vivants ne peuvent être attachés que par la bouche.
-Art. 5c17
+capturés à des fins de consommation, ne doivent pas être mis à mort immédiatement:
+a.
+
+les poissons qui, pêchés par des pêcheurs professionnels ou des pêcheurs à la
+ligne titulaires d’une attestation de compétences conforme à l’art. 5a, sont
+stockés pour une courte durée; ils ne doivent pas souffrir du fait du stockage;
+
+b.
+
+les poissons capturés par des pêcheurs professionnels, lorsque la mise à mort
+immédiate n’est pas possible en raison de conditions météorologiques défavorables ou de la masse de poissons capturés; ces poissons peuvent être
+transportés sur de la glace en dérogation à l’art. 23, al. 1, let. d, de l’OPAn et
+doivent être mis à mort dès que possible mais au plus tard après le retour
+dans l’entreprise.
+
+2 Les poissons destinés à la consommation qui ne remplissent pas les dispositions de
+protection et qui sont jugés non viables par les pêcheurs à la ligne doivent être
+immédiatement mis à mort et remis à l’eau. S’ils sont jugés viables, ils ne doivent
+pas, en dérogation à l’art. 100, al. 2, 1re phrase, OPAn, être mis à mort et doivent
+également être immédiatement remis à l’eau.
+3 En dérogation à l’art. 23, al. 1, let. b, OPAn, les cantons peuvent autoriser l’utili-
+
+sation de poissons d’appât indigènes vivants (annexe 1) pour la pêche de poissons
+carnassiers par des pêcheurs à la ligne titulaires d’une attestation de compétences
+conforme à l’art. 5a dans des eaux ou des parties d’eaux où ces poissons carnassiers
+ne peuvent pas être capturés autrement. Les poissons d’appât vivants ne peuvent être
+attachés que par la bouche.
+4 En dérogation à l’art. 23, al. 1, let. c, OPAn, les cantons peuvent autoriser l’utili-
+
+sation d’hameçons avec ardillon par des pêcheurs à la ligne titulaires d’une attestation de compétences conforme à l’art. 5a pour:
+a.
+
+la pêche à la gambe;
+
+b.
+
+la pêche à la ligne traînante;
+
+c.
+
+pour la pêche à la ligne, si cette pratique entraîne globalement une contrainte
+moins importante pour les poissons ainsi pêchés.
+
+Art. 5c19
 
 Lutte contre les épizooties
 
 Les cantons veillent à ce que le repeuplement par des poissons ou des écrevisses ne
 contribue pas à la propagation d’épizooties.
+
+17
+
+18
+19
+
+4
+
+Introduit par le ch. I de l’O du 8 nov. 2000 (RO 2001 93). Nouvelle teneur selon le
+ch. II 4 de l'annexe 6 à l'O du 23 avril 2008 sur la protection des animaux, en vigueur
+depuis le 1er janv. 2009 (RS 455.1; RO 2008 6253).
+RS 455.1
+Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+
+923.01
+
+Ordonnance
+
+Art. 5d20
+
+Disposition pénale
+
+Les infractions aux dispositions de l’art. 5b sont sanctionnées conformément à
+l’art. 26 de la loi du 16 décembre 2005 sur la protection des animaux21.
 
 Section 2
 Autorisation pour l’importation et l’introduction de poissons
@@ -267,38 +337,41 @@ proches génétiquement des populations du lieu d’introduction.
 
 3 Par poissons d’aquarium, on entend des poissons et des écrevisses:
 
-a.18 qui sont introduits uniquement dans des aquariums dont l’exutoire éventuel
+a.22 qui sont introduits uniquement dans des aquariums dont l’exutoire éventuel
 est raccordé au réseau de canalisations reliées à une station d’épuration; et
 b.
 
-15
-16
-17
-18
-
-4
-
 qui ne sont utilisés ni comme appâts, ni à des fins de consommation.
-
-Introduit par le ch. I de l’O du 8 nov. 2000, en vigueur depuis le 1er janv. 2003
-(RO 2001 93).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2003
-(RO 2001 2482).
-Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-
-923.01
-
-Ordonnance
 
 4 Par étang de jardin, on entend des petits plans d’eau artificiels sans exutoire ni
 
-affluent et dans lesquels les poissons et écrevisses ne sont destinés ni à être consommés ni à servir d’appâts.19
+affluent et dans lesquels les poissons et écrevisses ne sont destinés ni à être consommés ni à servir d’appâts.23
 5 Par introduire, on entend immerger des poissons et des écrevisses dans des eaux
 
-naturelles ou artificielles, publiques ou privées, y compris les installations de pisciculture, les étangs de jardins et les aquariums.20
+naturelles ou artificielles, publiques ou privées, y compris les installations de pisciculture, les étangs de jardins et les aquariums.24
+
+20
+21
+22
+23
+24
+
+Introduit par le ch. II 4 de l'annexe 6 à l'O du 23 avril 2008 sur la protection des animaux,
+en vigueur depuis le 1er janv. 2009 (RS 455.1).
+RS 455
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+
+5
+
+923.01
+
+Pêche
+
 Art. 7
 
 Conditions pour l’octroi d’une autorisation
@@ -316,13 +389,12 @@ des variétés de poissons et d’écrevisses selon les annexes 1 et 2 sont intr
 dans des bassins de stockage et que les mesures nécessaires contre l’évasion
 sont prises;
 
-c.21 des poissons étrangers au pays qui ne figurent pas à l’annexe 3 sont introduits à des fins de consommation dans des installations de pisciculture en
+c.25 des poissons étrangers au pays qui ne figurent pas à l’annexe 3 sont introduits à des fins de consommation dans des installations de pisciculture en
 circuit fermé dont l’exutoire éventuel est raccordé au réseau de canalisations
 reliées à une station d’épuration;
-d.22 des poissons et des écrevisses étrangers au pays qui figurent à l’annexe 3
+d.26 des poissons et des écrevisses étrangers au pays qui figurent à l’annexe 3
 sont introduits dans des aquariums dont l’exutoire éventuel est raccordé au
-réseau de canalisations reliées à une station d’épuration et d’où ils ne peuvent s’échapper pour gagner une autre eau, lorsqu’ils sont destinés à des
-expositions publiques et à des zoos ainsi qu’à la recherche.
+réseau de canalisations reliées à une station d’épuration et d’où ils ne peuvent s’échapper pour gagner une autre eau, lorsqu’ils sont destinés à des expositions publiques et à des zoos ainsi qu’à la recherche.
 Art. 8
 
 Exemption d’autorisation
@@ -330,43 +402,30 @@ Exemption d’autorisation
 1 Une autorisation pour l’importation selon l’art. 6, al. 1, de la loi n’est pas néces-
 
 saire pour:
-
-19
-20
-21
-22
-
 a.
 
 des poissons et des écrevisses morts;
 
 b.
 
-les poissons et les écrevisses marins qui ne peuvent pas survivre en eau
-douce;
+les poissons et les écrevisses marins qui ne peuvent pas survivre en eau douce;
 
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-
-5
-
-923.01
 c.
 
-Pêche
-
-les poissons d’étang de jardin et d’aquarium qui ne figurent pas à l’annexe 3.23
+les poissons d’étang de jardin et d’aquarium qui ne figurent pas à l’annexe 3.27
 
 2 Une
 
 autorisation selon l’art. 6, al. 1, de la loi n’est pas nécessaire pour
-l’introduction:24
+l’introduction:28
+
+25
+26
+27
+28
+
+6
+
 a.
 
 de poissons et d’écrevisses qui figurent à l’annexe 1, dans une eau libre,
@@ -379,12 +438,25 @@ de poissons et d’écrevisses qui figurent à l’annexe 1, dans des installati
 de pisciculture et des bassins de stockage, lorsque les mesures nécessaires
 contre l’évasion sont prises;
 
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+
+923.01
+
+Ordonnance
+
 c.
 
 de poissons qui figurent à l’annexe 2, lorsque le lieu d’introduction appartient au domaine d’introduction autorisé et lorsque les mesures nécessaires
 contre l’évasion sont prises;
 
-d.25 de poissons qui ne figurent pas à l’annexe 3, dans un aquarium ou un étang
+d.29 de poissons qui ne figurent pas à l’annexe 3, dans un aquarium ou un étang
 de jardin.
 3 Dans les cas mentionnés à l’al. 2, let. a à c, les cantons peuvent édicter des pres-
 
@@ -396,10 +468,10 @@ Procédure
 1 L’autorisation pour l’importation et la première introduction d’espèces, de races et
 
 de variétés de poissons et d’écrevisses étrangers au pays ou à la région est régie par
-l’art. 12 de l’ordonnance du 18 avril 2007 sur la conservation des espèces26.27
+l’art. 12 de l’ordonnance du 18 avril 2007 sur la conservation des espèces30.31
 2 Une
 
-autorisation de l’Office fédéral de l’environnement28 (Office fédéral) est
+autorisation de l’Office fédéral de l’environnement32 (Office fédéral) est
 nécessaire pour l’introduction d’espèces, de races et de variétés de poissons et
 d’écrevisses étrangères au pays et à la région.
 
@@ -408,19 +480,20 @@ d’écrevisses étrangères au pays et à la région.
 adressées à l’autorité cantonale. Cette dernière se charge de les transmettre à l’Office
 fédéral avec son préavis.
 
-23
-24
-25
-26
-27
-28
+Section 2a33 Lutte contre les poissons et écrevisses étrangers au pays
+Art. 9a
+1 Les cantons prennent des mesures pour que les poissons et écrevisses étrangers au
 
-6
+pays énumérés à l’annexe 3 qui sont parvenus dans les eaux ne se propagent pas;
+dans la mesure du possible, ils les retirent.
+2 L’Office fédéral coordonne ces mesures si nécessaire.
 
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
+29
+30
+31
+32
+33
+
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 RS 453
@@ -428,18 +501,14 @@ Nouvelle teneur selon le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
+l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+
+7
 
 923.01
 
-Ordonnance
-
-Section 2a29 Lutte contre les poissons et écrevisses étrangers au pays
-Art. 9a
-1 Les cantons prennent des mesures pour que les poissons et écrevisses étrangers au
-
-pays énumérés à l’annexe 3 qui sont parvenus dans les eaux ne se propagent pas;
-dans la mesure du possible, ils les retirent.
-2 L’Office fédéral coordonne ces mesures si nécessaire.
+Pêche
 
 Section 3
 Collecte de données et encouragement de la pêche
@@ -469,7 +538,7 @@ pêche professionnelle et pêche sportive.
 3 En outre, ils communiquent à l’Office fédéral les résultats des relevés relatifs à la
 
 composition des cheptels de poissons et d’écrevisses ainsi que les mesures prises
-conformément à l’art. 9a.30
+conformément à l’art. 9a.34
 Art. 11
 
 Relevés des cheptels de poissons et d’écrevisses
@@ -477,10 +546,6 @@ Relevés des cheptels de poissons et d’écrevisses
 1 Avant d’effectuer des marquages de poissons ou d’écrevisses destinés à des relevés
 
 piscicoles, les cantons communiquent à l’Office fédéral les informations suivantes:
-
-29
-30
-
 a.
 
 le but du marquage;
@@ -505,26 +570,29 @@ f.
 
 le mode d’exploitation des données.
 
-Introduite par le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
-l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Nouvelle teneur selon le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-
-7
-
-923.01
-
-Pêche
-
 2 L’Office fédéral publie d’entente avec l’Office vétérinaire fédéral des directives
 
 relatives aux méthodes de marquage qui ne sont pas soumises au régime de
 l’annonce et de l’autorisation selon l’art. 13a de la loi fédérale du 9 mars 1978 sur la
-protection des animaux31.
+protection des animaux35.
 3 Les appareils électriques employés pour les relevés ne doivent être utilisés qu’avec
 
 du courant continu ou à impulsions.
-Art. 1232
+
+34
+35
+
+8
+
+Nouvelle teneur selon le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
+dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
+Voir actuellement la LF du 16 déc. 2005 (RS 455).
+
+923.01
+
+Ordonnance
+
+Art. 1236
 
 Aides financières
 
@@ -582,21 +650,7 @@ la répartition des coûts et la date de réalisation. Pour les demandes soumise
 tiers, il convient de joindre aussi l’avis du service cantonal de la pêche.
 5 Les aides financières sont octroyées par l’Office fédéral.
 
-31
-32
-
-8
-
-Voir actuellement la LF du 16 déc. 2005 (RS 455).
-Nouvelle teneur selon le ch. I 24 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-923.01
-
-Ordonnance
-
-Section 433
+Section 437
 
 Eaux internationales
 
@@ -607,42 +661,62 @@ Représentation de la Suisse dans les organes internationaux
 1 La Suisse est représentée comme suit dans les organes internationaux prévus par
 
 les accords sur la pêche dans les eaux frontière suisses, selon l’art. 25 de la loi fédérale sur la pêche (accords sur la pêche):
+
+36
+
+37
+
+Nouvelle teneur selon le ch. I 24 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
+(RO 1997 2278).
+
+9
+
+923.01
+
+Pêche
+
 a.
 
-Lac Léman34:
+Lac Léman38:
 
 b.
 
-dans la Commission consultative, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Vaud, du
-Valais et de Genève;
-Doubs35:
+dans la Commission consultative, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Vaud, du Valais et de Genève;
+Doubs39:
 
 c.
 
 dans la Commission mixte, par une personne nommée par la Confédération
-et par une personne nommée par chacun des cantons de Neuchâtel et du
-Jura;
-Lac Supérieur de Constance36:
-
-d.
-
-33
-34
-35
-
-36
-37
-38
+et par une personne nommée par chacun des cantons de Neuchâtel et du Jura;
+Lac Supérieur de Constance40:
 
 dans la Conférence plénipotentiaire internationale, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Saint-Gall et Thurgovie;
-Lac Inférieur de Constance et Rhin lacustre37:
+d. Lac Inférieur de Constance et Rhin lacustre41:
 1. par une personne nommée par la Confédération,
 2. dans la Commission de pêche, par une personne compétente en matière
 de surveillance de la pêche et nommée par le canton de Thurgovie, ainsi
-que par les autres personnes selon le paragraphe 33 de l’accord38;
+que par les autres personnes selon le paragraphe 33 de l’accord42;
+e.43 Haut Rhin44;
+1. par une personne nommée par la Confédération,
+2. dans la Commission de pêche pour le Haut-Rhin, par une personne représentant la Confédération et par une personne nommée par chacun
+des cantons de Zurich, Bâle-Ville, Bâle-Campagne, Argovie, Schaffhouse et Thurgovie,
+3. dans le Comité de contingentement de la pêche dans les retenues près
+de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zurich et Schaffhouse;
 
-Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
-(RO 1997 2278).
+38
+39
+
+40
+41
+42
+43
+44
+
+10
+
 Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement
 de la République française concernant la pêche dans le lac Léman (RS 0.923.21).
 Ac. du 29 juillet 1991 entre le Conseil fédéral suisse et le Gouvernement
@@ -654,29 +728,32 @@ Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg
 pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
 Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg
 sur la pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
-
-9
+Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Précédemment «Rhin supérieur».
+Conv. du 18 mai 1887 entre la Suisse, le Grand-Duché de Bade et l’Alsace-Lorraine
+arrêtant des dispositions uniformes sur la pêche dans le Rhin et ses affluents, y compris le
+lac de Constance (RS 0.923.412); Conv. du 1er novembre 1957 entre la Suisse et le pays
+de Bade-Wurtemberg sur la pêche dans les retenues du Rhin près de l’usine de Rheinau
+(RS 0.923.413); Conv. du 30 juin 1885 entre la Suisse, l’Allemagne et les Pays-Bas pour
+régulariser la pêche du saumon dans le bassin du Rhin (RS 0.923.414).
 
 923.01
 
-Pêche
+Ordonnance
 
-e.39 Haut Rhin40;
-1. par une personne nommée par la Confédération,
-2. dans la Commission de pêche pour le Haut-Rhin, par une personne
-représentant la Confédération et par une personne nommée par chacun
-des cantons de Zurich, Bâle-Ville, Bâle-Campagne, Argovie, Schaffhouse et Thurgovie,
-3. dans le Comité de contingentement de la pêche dans les retenues près
-de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zurich et Schaffhouse;
-f. Lac Majeur, lac de Lugano et Tresa41:
+Lac Majeur, lac de Lugano et Tresa45:
 1. dans la Commission de pêche italo-suisse, par une personne nommée
 par la Confédération et par deux personnes représentant le canton du
 Tessin,
 2. dans la sous-commission, par les personnes nommées par la personne
 représentant la Confédération.
+
+f.
+
 2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication42 (Département) nomme la personne représentant la Confédération
+communication46 (Département) nomme la personne représentant la Confédération
 et communique son nom aux parties. La personne qui représente la Confédération
 communique aux parties les noms des personnes nommées par les cantons.
 3 La personne qui représente la Confédération a pleins pouvoirs en matière de négo-
@@ -695,33 +772,6 @@ Approbation et adoption de dispositions
 
 et des dispositions internationales d’exécution, dans la mesure où elles contiennent
 des réglementations relatives à la biologie et à la technique de la pêche.
-
-39
-40
-
-41
-42
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Précédemment «Rhin supérieur».
-Conv. du 18 mai 1887 entre la Suisse, le Grand-Duché de Bade et l’Alsace-Lorraine
-arrêtant des dispositions uniformes sur la pêche dans le Rhin et ses affluents, y compris le
-lac de Constance (RS 0.923.412); Conv. du 1er novembre 1957 entre la Suisse et le pays
-de Bade-Wurtemberg sur la pêche dans les retenues du Rhin près de l’usine de Rheinau
-(RS 0.923.413); Conv. du 30 juin 1885 entre la Suisse, l’Allemagne et les Pays-Bas pour
-régulariser la pêche du saumon dans le bassin du Rhin (RS 0.923.414).
-Conv. du 19 mars 1986 entre la Confédération suisse et la République italienne
-sur la pêche dans les eaux italo-suisses (RS 0.923.51).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-923.01
-
-Ordonnance
-
 2 La Confédération publie les dispositions approuvées selon l’al. 1 dans le Recueil
 officiel des lois fédérales. Le Canton de Thurgovie publie le plan de contingentement adopté sur la pêche dans le lac Inférieur et le Rhin lacustre; le Canton du
 Tessin publie les dispositions d’exécution adoptées sur la pêche dans le lac Majeur,
@@ -742,7 +792,21 @@ Application du droit fédéral
 
 La loi et la présente ordonnance sont applicables pour autant qu’elles n’entrent pas
 en contradiction avec les accords sur la pêche et leurs dispositions d’application.
-Art. 1643
+45
+46
+
+Conv. du 19 mars 1986 entre la Confédération suisse et la République italienne
+sur la pêche dans les eaux italo-suisses (RS 0.923.51).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+11
+
+923.01
+
+Pêche
+
+Art. 1647
 Art. 17
 
 Dispositions pénales
@@ -753,7 +817,7 @@ d’exécution ainsi qu’aux prescriptions du Département et des cantons selon
 al. 3 à 5, sont régies par les art. 16 à 19 de la loi.
 2 La poursuite pénale incombe aux cantons.
 
-Section 4a44 Exécution
+Section 4a48 Exécution
 Art. 17a
 1 Les cantons exécutent la présente ordonnance et les accords sur la pêche, à moins
 
@@ -764,21 +828,6 @@ nationaux ou des décisions internationales qui touchent des objets relevant de 
 ordonnance ou les accords sur la pêche. La collaboration de l’Office fédéral et des
 cantons est régie par l’art. 21, al. 4, de la loi; les dispositions légales sur l’obligation
 de garder le secret sont réservées.
-
-43
-44
-
-Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale
-sur la coordination et la simplification des procédures de décision (RO 2000 703).
-
-11
-
-923.01
-
-Pêche
-
 3 Les autorités fédérales prennent en compte, à la demande des cantons, les prescrip-
 
 tions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchent pas
@@ -795,13 +844,32 @@ pêche.
 
 tation minimaux pour les géodonnées de base visées par la présente ordonnance,
 lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1
-de l’ordonnance du 21 mai 2008 sur la géoinformation45.46
+de l’ordonnance du 21 mai 2008 sur la géoinformation49.50
 
-Section 547
+47
+48
+49
+50
+
+12
+
+Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale
+sur la coordination et la simplification des procédures de décision (RO 2000 703).
+RS 510.620
+Introduit par le ch. 15 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RS 510.620).
+
+923.01
+
+Ordonnance
+
+Section 551
 
 Dispositions finales
 
-Art. 1848
+Art. 1852
 
 Abrogation et modification du droit en vigueur
 
@@ -809,46 +877,39 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 8 décembre 197549 relative à la loi fédérale sur la pêche;
+l’ordonnance du 8 décembre 197553 relative à la loi fédérale sur la pêche;
 
 b.
 
-l’ordonnance du 27 septembre 197650 réglant l’immersion de poissons herbivores dans les eaux suisses;
+l’ordonnance du 27 septembre 197654 réglant l’immersion de poissons herbivores dans les eaux suisses;
 
 c.
 
-l’ordonnance du DFI du 11 novembre 197651 concernant l’amélioration de la
+l’ordonnance du DFI du 11 novembre 197655 concernant l’amélioration de la
 formation des pêcheurs professionnels;
 
 d.
 
-l’ordonnance du DFI du 7 novembre 197752 sur la pêche au moyen
+l’ordonnance du DFI du 7 novembre 197756 sur la pêche au moyen
 d’appareils électriques.
 
-2 …53
+2 ... 57
 
-Art. 1954
+Art. 1958
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-45
-46
-47
-48
-49
-50
 51
 52
 53
 54
+55
+56
+57
+58
 
-12
-
-RS 510.620
-Introduit par le ch. 15 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RS 510.620).
 Anciennement Section 4.
 Anciennement art. 13.
 [RO 1975 2360, 1980 691, 1985 670 ch. I 10]
@@ -859,11 +920,13 @@ Abrogé par le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémin
 l’environnement, avec effet au 1er oct. 2008 (RS 814.911).
 Anciennement art. 14.
 
+13
+
 923.01
 
-Ordonnance
+Pêche
 
-Annexe 155
+Annexe 159
 (art. 2a, 5, 5b, 6 à 8)
 
 Espèces indigènes de poissons et d’écrevisses
@@ -1041,7 +1104,9 @@ Loche d’étang
 Cottidae:
 Chabot
 
-55
+59
+
+14
 
 2, E
 3, E
@@ -1049,11 +1114,9 @@ Chabot
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
-13
-
 923.01
 
-Pêche
+Ordonnance
 
 Nom français/local
 
@@ -1198,8 +1261,6 @@ Silure glâne
 
 Silurus glanis
 
-14
-
 Lacs au pied du Jura, lac de
 Constance, Aar, Haut-Rhin
 
@@ -1214,11 +1275,13 @@ NM
 3, E
 4, E
 
+15
+
 923.01
 
-Ordonnance
-
 Nom français/local
+
+Pêche
 
 Dénomination scientifique
 
@@ -1232,8 +1295,6 @@ blanches
 Ecrevisse des torrents Austropotamobius
 torrentium
 a
-
-b
 
 Bassins versantsa
 
@@ -1253,18 +1314,18 @@ Rhin
 Les indications «Rhin», «Rhône», «Doubs», «Tessin» et «Inn» se réfèrent aux bassins
 versants suisses des cours d’eau mentionnés. Les bassins versants de l’Adda et de l’Adige
 ne sont pas mentionnés séparément, mais sont compris sous «Tessin».
-Statut de menace de l’espèce: 0 = éteinte, 1 = menacée d’extinction, 2 = fortement
-menacée, 3 = menacée, 4 = potentiellement menacée, NM = non menacée, E = protégée à
-l’échelle européenne selon la Convention de Berne, S = strictement protégée à l’échelle
-européenne selon la Convention de Berne.
+b Statut de menace de l’espèce: 0 = éteinte, 1 = menacée d’extinction, 2 = fortement menacée,
+3 = menacée, 4 = potentiellement menacée, NM = non menacée, E = protégée à l’échelle
+européenne selon la Convention de Berne, S = strictement protégée à l’échelle européenne
+selon la Convention de Berne.
 
-15
+16
 
 923.01
 
-Pêche
+Ordonnance
 
-Annexe 256
+Annexe 260
 (art. 7 et 8)
 
 Poissons pour lesquels l’obligation de requérir une autorisation
@@ -1314,9 +1375,7 @@ Ide dorée
 Cyprinus carpio
 (formes d’élevage)
 
-56
-
-16
+60
 
 Salvelinus fontinalis
 
@@ -1344,11 +1403,13 @@ d’eau artificiels
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
+17
+
 923.01
 
-Ordonnance
+Pêche
 
-Annexe 357
+Annexe 361
 (art. 7, 8 et 9a)
 
 Espèces, races et variétés de poissons et d’écrevisses
@@ -1382,23 +1443,28 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia sauf Astacus astacus, Austropotamobius pallipes et Austropotamobius torrentium
 
-57
+61
+
+18
 
 Nouvelle teneur selon le ch. II de l’O du 30 août 2006 (RO 2006 3951). Mise à jour selon
 le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
 en vigueur depuis le 1er oct. 2008 (RS 814.911).
 
-17
+Ordonnance
 
 923.01
+Annexe 462
 
-Pêche
-
-Annexe 458
-
-58
-
-18
+62
 
 Abrogée par le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
 l’environnement, avec effet au 1er oct. 2008 (RS 814.911).
+
+19
+
+923.01
+
+20
+
+Pêche
