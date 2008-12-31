@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111"
 title: "Loi sur le fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57945/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/57946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10964"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et le perfectionnement professionnels
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -122,15 +122,15 @@ l) autres mesures incitatives.
 II. RESSOURCES
 Ressources
 
-Art. 4 1Les ressources du fonds sont constituées par une contribution
+Art. 46) 1Les ressources du fonds sont constituées par une contribution
 annuelle à la charge des employeurs assujettis et un transfert de 800.000
 francs émanant du fonds pour l'encouragement des études et de la formation
 professionnelle.
 2
 
-Les conditions d'assujettissement et d'exemption de la loi sur les allocations
-familiales et de maternité, du 24 mars 19976), et de son règlement d'exécution
-sont applicables.
+Les conditions d'assujettissement et d'exemption de la loi fédérale sur les
+allocations familiales (LAFam), du 24 mars 20067), et de ses dispositions
+d'exécution sont applicables.
 3
 
 Les collectivités publiques contribuent à titre d'employeurs assujettis.
@@ -143,32 +143,35 @@ Art. 5 L'employeur doit fournir tous les renseignements nécessaires
 notamment à l'assujettissement, à la fixation et à la perception de la
 contribution.
 
+5)
+
+6)
+
+7)
+
+2
+
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95) et L du 22 février 2005 (FO 2005 N°
+19) avec effet au 15 août 2005
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+2009
+RS 836.2
+
+414.111
 Montant de la
 contribution
 
-Art. 6 1La contribution est fixée chaque année par le Conseil d'Etat, sur
+Art. 68) 1La contribution est fixée chaque année par le Conseil d'Etat, sur
 proposition du Conseil de direction, en francs, par salarié.
 2
 
 Son montant est déterminé en fonction des besoins réels définis par la
 direction du fonds. Il se monte initialement à 20 francs par an et par salarié et
 ne pourra dépasser 40 francs par an et par salarié.
-
-5)
-
-6)
-
-2
-
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95) et L du 22 février 2005 (FO 2005 N°
-19) avec effet au 15 août 2005
-RSN 822.10
-
-414.111
 3
 
-La définition du salarié de la loi sur les caisses d'allocations familiales et de
-maternité, du 24 mars 1997, est applicable par analogie.
+La définition du salarié de la LAFam est applicable par analogie.
+
 4
 
 Les modalités nécessaires pour la détermination de l'effectif des salariés
@@ -177,9 +180,8 @@ d'Etat.
 Organes de
 perception
 
-Art. 7 1La contribution est perçue par les caisses de compensation pour
-allocations familiales et de maternité au sens de la loi sur les allocations
-familiales et de maternité, du 24 mars 1997.
+Art. 79) 1La contribution est perçue par les caisses de compensation pour
+allocations familiales au sens de la LAFam actives dans le canton.
 2
 
 Les modalités de la perception et du transfert des montants prélevés au fonds
@@ -201,7 +203,7 @@ nécessaires à son calcul.
 Voies de droit et
 force exécutoire
 
-Art. 97) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
+Art. 910) 1Les décisions des caisses peuvent faire l'objet d'un recours auprès
 du département désigné par le Conseil d'Etat, puis du Tribunal administratif.
 2
 
@@ -211,7 +213,7 @@ La loi sur la procédure et la juridiction administratives est applicable.
 
 Les décisions des caisses passées en force sont assimilées à un jugement
 exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite
-pour dettes et faillite, du 11 avril 18898).
+pour dettes et faillite, du 11 avril 188911).
 
 III. SUBVENTIONNEMENT
 Bénéficiaires
@@ -221,6 +223,22 @@ Art. 10 1Les associations, groupements d'entreprises, commissions
 paritaires, groupes d'intérêt constitués en vue d'actions spécifiques, ainsi que
 les collectivités publiques peuvent prioritairement demander l'intervention du
 fonds.
+
+8)
+
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+2009
+9)
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
+2009
+10)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+11)
+RS 281.1
+
+3
+
+414.111
 2
 
 Le subventionnement
@@ -240,15 +258,6 @@ est
 Art. 11 Les conditions de subventionnement sont fixées par le règlement du
 Conseil d'Etat.
 
-7)
-8)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-RS 281.1
-
-3
-
-414.111
 IV. ORGANISATION
 Organes
 
@@ -271,9 +280,7 @@ Le Conseil de direction est l'organe de décision et de gestion du
 Il est tripartite et se compose de représentants de l'Etat, des associations
 patronales et des syndicats.
 3
-
 Il prend ses décisions à l'unanimité.
-
 4
 
 Le règlement du Conseil d'Etat fixe la composition, les compétences et le
@@ -321,5 +328,4 @@ Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 13 octobre 1999. L'entrée en vigueur
 est immédiate.
-
 4
