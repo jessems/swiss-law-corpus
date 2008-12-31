@@ -5,22 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/670"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 24 ottobre 2006 sulla prevenzione del riciclaggio di denaro e del finanziamento del terrorismo nel settore delle assicurazioni private (Ordinanza 2 FINMA sul riciclaggio di denaro, ORD-FINMA 2)"
 short: "ORD-FINMA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/670/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-670-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza dell’UFAP
-sulla lotta contro il riciclaggio di denaro
-
 955.032
+Ordinanza
+dell’Autorità federale di vigilanza sui mercati finanziari
+sulla prevenzione del riciclaggio di denaro e del finanziamento del terrorismo nel settore delle assicurazioni private
+(Ordinanza 2 FINMA sul riciclaggio di denaro, ORD-FINMA 2)1
+del 24 ottobre 2006 (Stato 1° gennaio 2009)
 
-(ORD-UFAP)
-del 24 ottobre 2006 (Stato 14 novembre 2006)
-
-L’Ufficio federale delle assicurazioni private,
-visti gli articoli 16 capoverso 1 e 41 della legge del 10 ottobre 19971 sul riciclaggio
-di denaro (LRD),
+L’Autorità federale di vigilanza sui mercati finanziari (FINMA), 2
+visto l’articolo 17 della legge del 10 ottobre 19973 sul riciclaggio di denaro (LRD),4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -41,10 +39,35 @@ imprese di assicurazione private;
 
 c.
 
-concretare i compiti e i provvedimenti dell’autorità di sorveglianza relativi
-alla lotta contro il riciclaggio di denaro.
+concretare i compiti e i provvedimenti della FINMA5 relativi alla lotta contro il riciclaggio di denaro.
 
+RU 2006 4413
+1
+Nuovo testo giusta il n. I 5 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+2
+Nuovo testo giusta il n. I 5 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+3
+RS 955.0
+4
+Nuovo testo giusta il n. I 5 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+5
+Nuova espressione giusta il n. I 5 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in
+vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto il
+presente testo.
+
+1
+
+955.032
 Art. 2
+
+Riciclaggio di denaro
 
 Campo d’applicazione
 
@@ -52,7 +75,7 @@ Campo d’applicazione
 
 a.
 
-alle imprese di assicurazione secondo la legge del 17 dicembre 20042 sulla
+alle imprese di assicurazione secondo la legge del 17 dicembre 20046 sulla
 sorveglianza degli assicuratori (LSA) che praticano l’assicurazione diretta
 sulla vita oppure offrono o distribuiscono quote di fondi di investimento;
 
@@ -64,7 +87,7 @@ agli organismi di autodisciplina delle imprese di assicurazione private.
 
 nonché le società estere del loro gruppo attive nel settore assicurativo si conformino
 ai principi fondamentali della LRD.
-3 Esse informano l’autorità di sorveglianza quando:
+3 Esse informano la FINMA quando:
 
 4
 
@@ -78,18 +101,7 @@ a cagione di questo fatto subiscono seri svantaggi concorrenziali.
 
 Sono fatte salve le disposizioni di accordi internazionali.
 
-RU 2006 4413
-1
-RS 955.0
-2
-RS 961.01
-
-1
-
-955.032
 Art. 3
-
-Riciclaggio di denaro
 
 Definizioni
 
@@ -118,6 +130,10 @@ Importi determinanti
 
 1 L’impresa di assicurazione identifica la controparte in occasione:
 
+6
+
+2
+
 a.
 
 della conclusione di un contratto di assicurazione sulla vita con quota di
@@ -130,7 +146,13 @@ di un versamento di premi superiore a 25 000 franchi su un conto premi a
 favore di un’assicurazione sulla vita individuale, sempreché l’identità della
 controparte non sia già stata verificata;
 
+RS 961.01
+
+Ordinanza 2 FINMA sul riciclaggio di denaro
+
 c.
+
+955.032
 
 di un’offerta o distribuzione di quote di fondi d’investimento.
 
@@ -146,8 +168,6 @@ Documenti probanti per le persone fisiche
 
 1 L’identificazione di una persona fisica avviene in base:
 
-2
-
 a.
 
 a un documento di legittimazione ufficiale valido munito di foto e firma,
@@ -158,10 +178,6 @@ b.
 
 a una fotocopia autentificata del passaporto valido o della carta d’identità
 valida, se la relazione d’affari avviene senza contatto personale, segnatamente per corrispondenza, telefonicamente, per via elettronica o tramite intermediari indipendenti dall’istituto di assicurazione.
-
-Lotta contro il riciclaggio – O dell’UFAP
-
-955.032
 
 2 L’impresa di assicurazione fa confermare l’indirizzo del domicilio della contropar-
 
@@ -193,7 +209,13 @@ legato indirettamente mediante contratto di agenzia di una terza persona, nella
 misura in cui tale persona fisica sia attiva a titolo professionale principale per detta
 impresa di assicurazione. Sono parificati ai collaboratori dell’impresa di assicurazione i collaboratori delle agenzie, delle rappresentanze o delle società del gruppo
 dell’impresa di assicurazione.
+
+3
+
+955.032
 Art. 6
+
+Riciclaggio di denaro
 
 Documenti probanti per le persone giuridiche
 
@@ -218,8 +240,7 @@ gli atti di fondazione;
 
 d.
 
-l’ultimo attestato dell’ufficio di revisione, sempreché non risalga a più di
-dodici mesi;
+l’ultimo attestato della società di audit7, sempreché non risalga a più di dodici mesi;
 
 e.
 
@@ -229,13 +250,7 @@ l’autorizzazione di polizia del commercio.
 
 occorre inoltre verificare conformemente all’articolo 5 l’identità della persona fisica
 rappresentante la persona giuridica.
-
-3
-
-955.032
 Art. 7
-
-Riciclaggio di denaro
 
 Mancanza di documenti d’identificazione
 
@@ -246,6 +261,10 @@ Art. 8
 Deroghe all’obbligo di identificazione
 
 1 L’obbligo di identificare la controparte decade:
+
+7
+
+4
 
 a.
 
@@ -265,6 +284,15 @@ di assicurazione;
 d.
 
 se la proposta di assicurazione è stata accettata da un intermediario finanziario sottoposto alla LRD, sempreché esso abbia verificato l’identità della controparte e accertato l’avente economicamente diritto.
+
+Nuova espressione giusta il n. I 5 dell'O della FINMA del 20 nov. 2008 che adegua
+alcune ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in
+vigore dal 1° gen. 2009 (RU 2008 5613). Di detta modifica è tenuto conto in tutto il
+presente testo.
+
+Ordinanza 2 FINMA sul riciclaggio di denaro
+
+955.032
 
 2 Se rinuncia a verificare l’identità della controparte per uno dei motivi di cui al
 
@@ -288,9 +316,6 @@ Criteri
 di assicurazione richiede alla controparte una dichiarazione scritta
 indicante l’avente economicamente diritto, nel caso in cui la controparte non sia
 l’avente economicamente diritto o vi siano dubbi in merito, segnatamente se:
-
-4
-
 a.
 
 la controparte si fa rappresentare da un terzo munito di procura;
@@ -307,10 +332,6 @@ effettuato e capacità economica della controparte;
 d.
 
 le relazioni d’affari sono avviate senza contatto personale ai sensi dell’articolo 5 capoverso 1 lettera b.
-
-Lotta contro il riciclaggio – O dell’UFAP
-
-955.032
 
 2 Per società di sede ai sensi del capoverso 1 lettera b si intendono società, istituti,
 
@@ -338,8 +359,12 @@ b.
 
 ditta, indirizzo della sede, Stato della sede e data di fondazione, se si tratta di
 una persona giuridica.
+5
 
+955.032
 Art. 12
+
+Riciclaggio di denaro
 
 Accertamento del destinatario del pagamento
 
@@ -366,15 +391,9 @@ dell’avente economicamente diritto
 
 1 Se nel corso della relazione d’affari sorgono dubbi in merito all’identità della
 controparte o dell’avente economicamente diritto, l’impresa di assicurazione procede nuovamente all’identificazione della controparte o all’accertamento dell’avente
-
-5
-
-955.032
-
-Riciclaggio di denaro
-
 economicamente diritto giusta gli articoli 4–11. Procede in tal modo segnatamente
 se sorgono dubbi:
+
 a.
 
 sull’esattezza delle indicazioni in merito all’identità della controparte;
@@ -399,6 +418,9 @@ comportano un rischio elevato
 
 L’impresa di assicurazione effettua chiarimenti speciali se le circostanze economiche dell’affare o gli interessi dell’avente diritto non sono comprensibili o plausibili o
 qualora la conclusione del contratto appaia altrimenti insolita, segnatamente se:
+
+6
+
 a.
 
 la controparte intende pagare in contanti un importo superiore a 25 000 franchi;
@@ -406,6 +428,10 @@ la controparte intende pagare in contanti un importo superiore a 25 000 franchi;
 b.
 
 la controparte fa valere motivi di discrezione che vanno oltre la misura usuale nel ramo;
+
+Ordinanza 2 FINMA sul riciclaggio di denaro
+
+955.032
 
 c.
 
@@ -436,9 +462,6 @@ Art. 16
 Informazioni occorrenti
 
 I chiarimenti speciali di cui all’articolo 15 comprendono, a seconda delle circostanze, segnatamente informazioni su:
-
-6
-
 a.
 
 lo scopo della stipulazione del contratto;
@@ -450,10 +473,6 @@ l’origine dei valori patrimoniali depositati;
 c.
 
 l’attività professionale o economica della controparte e dell’avente economicamente diritto;
-
-Lotta contro il riciclaggio – O dell’UFAP
-
-955.032
 
 d.
 
@@ -492,7 +511,15 @@ Art. 18
 Obbligo di documentazione
 
 L’impresa di assicurazione allestisce i documenti relativi alle conclusioni di assicurazioni, alle identificazioni e ai chiarimenti giusta gli articoli 4–16, in modo da
-consentire a terzi con competenze specifiche, segnatamente l’autorità di sorveglianza, in ogni momento:
+
+7
+
+955.032
+
+Riciclaggio di denaro
+
+consentire a terzi con competenze specifiche, segnatamente la FINMA, in ogni
+momento:
 a.
 
 di formarsi un giudizio attendibile sul rispetto della LRD e della presente
@@ -538,12 +565,6 @@ g.
 i documenti relativi alle informazioni occorrenti per i chiarimenti nel caso di
 relazioni d’affari che comportano un rischio elevato di cui all’articolo 16.
 
-7
-
-955.032
-
-Riciclaggio di denaro
-
 2 I dati in relazione a una comunicazione giusta l’articolo 9 LRD sono conservati
 
 separatamente. Essi sono distrutti dieci anni dopo la loro comunicazione alle autorità
@@ -579,7 +600,13 @@ La documentazione di cui all’articolo 18 è depositata presso l’impresa di a
 
 3
 
+8
+
+Ordinanza 2 FINMA sul riciclaggio di denaro
+
 4 L’impresa
+
+955.032
 
 di assicurazione verifica la plausibilità dei risultati dei chiarimenti
 
@@ -595,9 +622,9 @@ Forma delle comunicazioni
 
 rilasciato dall’Ufficio di comunicazione in materia di riciclaggio di denaro (Ufficio
 di comunicazione) e sono trasmesse via telefax o posta A.
-2 Nel rispetto della protezione dei dati, l’impresa di assicurazione informa l’autorità
+2 Nel rispetto della protezione dei dati, l’impresa di assicurazione informa la FINMA
+delle comunicazioni fatte all’Ufficio di comunicazione.
 
-di sorveglianza delle comunicazioni fatte all’Ufficio di comunicazione.
 Art. 22
 
 Organo interno preposto alle misure di lotta contro il riciclaggio
@@ -609,13 +636,6 @@ prescrizioni della LRD e della presente ordinanza nonché sulla formazione appro
 2 L’organo interno emana un regolamento per la lotta contro il riciclaggio di denaro
 
 e lo comunica ai consulenti della clientela nonché a tutti gli altri collaboratori interessati. L’organo superiore di gestione approva il regolamento.
-
-8
-
-Lotta contro il riciclaggio – O dell’UFAP
-
-955.032
-
 3 Il regolamento stabilisce segnatamente:
 
 a.
@@ -647,7 +667,7 @@ g.
 le competenze per la comunicazione all’Ufficio di comunicazione in materia
 di riciclaggio di denaro.
 
-4 L’organo interno presenta un rapporto annuale all’autorità di vigilanza.
+4 L’organo interno presenta un rapporto annuale alla FINMA.
 
 Art. 23
 
@@ -657,29 +677,30 @@ Con un’efficace sorveglianza sistematica dei rischi, l’impresa di assicurazi
 garantisce che in occasione del raggiungimento degli importi determinanti di cui
 all’articolo 4 sia identificata la controparte e siano accertati i rischi che necessitano
 di chiarimenti speciali secondo l’articolo 15.
+
+9
+
+955.032
 Art. 24
+
+Riciclaggio di denaro
 
 Controllo esterno del rispetto degli obblighi di diligenza
 
-1 L’ufficio di revisione esterno controlla almeno ogni quattro anni, nell’ambito di un
+1 La società di audit controlla almeno ogni quattro anni, nell’ambito di un esame
 
-esame particolare giusta l’articolo 29 capoverso 3 LSA3, il rispetto degli obblighi di
-diligenza.
+particolare giusta l’articolo 29 capoverso 3 LSA8, il rispetto degli obblighi di diligenza.
 2 Le spese del controllo esterno sono a carico dell’impresa di assicurazione.
-3 L’ufficio di revisione esterno allestisce all’attenzione dell’autorità di sorveglianza
-
-un rapporto sul rispetto degli obblighi di diligenza.
+3 La società di audit allestisce all’attenzione della FINMA un rapporto sul rispetto
+degli obblighi di diligenza.
 
 Capitolo 3: Organismi di autodisciplina
 Art. 25
 
 Riconoscimento
 
-L’autorità di sorveglianza rilascia il riconoscimento agli organismi di autodisciplina,
-nella misura in cui questi ultimi:
-
-3
-
+La FINMA rilascia il riconoscimento agli organismi di autodisciplina, nella misura
+in cui questi ultimi:
 a.
 
 dispongono di un regolamento;
@@ -689,14 +710,7 @@ b.
 vigilano affinché le imprese di assicurazione affiliate rispettino gli obblighi
 di cui al capitolo 2.
 
-RS 961.01
-
-9
-
-955.032
 Art. 26
-
-Riciclaggio di denaro
 
 Regolamento
 
@@ -727,18 +741,28 @@ Registro
 affiliate. Esso indica nome, indirizzo e organo interno dell’impresa di assicurazione.
 2 Gli organismi di autodisciplina comunicano tale registro come pure ogni sua modi-
 
-fica successiva all’autorità di sorveglianza.
+fica successiva alla FINMA.
 Art. 28
 Obbligo d’informare
-Gli organismi di autodisciplina presentano all’autorità di sorveglianza, secondo le
-sue direttive, un rapporto annuale sulle loro attività.
+Gli organismi di autodisciplina presentano alla FINMA, secondo le sue direttive, un
+rapporto annuale sulle loro attività.
+
+8
+
+10
+
+RS 961.01
+
+Ordinanza 2 FINMA sul riciclaggio di denaro
+
+955.032
 
 Capitolo 4: Sorveglianza
 Art. 29
 
 Compiti e competenze
 
-1 L’autorità di sorveglianza ha i seguenti compiti:
+1 La FINMA ha i seguenti compiti:
 
 a.
 
@@ -760,21 +784,14 @@ Art. 30
 
 Misure
 
-In caso di infrazioni alla presente ordinanza, l’autorità di sorveglianza può ricorrere
-alle misure previste dall’articolo 20 LRD e a quelle che gli competono secondo la
-legislazione sulla sorveglianza.
-
-10
-
-Lotta contro il riciclaggio – O dell’UFAP
-
+In caso di infrazioni alla presente ordinanza, la FINMA può ricorrere alle misure
+previste dall’articolo 20 LRD e a quelle che gli competono secondo la legislazione
+sulla sorveglianza.
 Art. 31
-
-955.032
 
 Obbligo di denuncia
 
-L’obbligo di denuncia dell’autorità di sorveglianza è retto dall’articolo 21 LRD.
+L’obbligo di denuncia della FINMA è retto dall’articolo 21 LRD.
 
 Capitolo 5: Disposizioni transitorie e finali
 Art. 32
@@ -794,15 +811,14 @@ Art. 33
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAP del 30 agosto 19994 sulla lotta contro il riciclaggio di denaro
+L’ordinanza dell’UFAP del 30 agosto 19999 sulla lotta contro il riciclaggio di denaro
 è abrogata.
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o gennaio 2007.
-
-4
+9
 
 [RU 1999 3063]
 
