@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172776/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/172777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ direct une liste détaillée des sommes reçues.
 publiés dans la Feuille d’avis officielle.
 4 La perception des impôts par acomptes est réservée (art. 161, al. 1, et 163, al. 1, de la loi fédérale).
 Art. 5 (21) Commission cantonale de recours
-1 Il est institué une commission cantonale de recours chargée de connaître des recours en matière d’impôt fédéral direct, composée de cinq membres rééligibles et de deux membres
-suppléants rééligibles, nommés par le Conseil d’Etat pour une durée de quatre ans (art. 104, al. 3, de la loi fédérale).
+1 La commission cantonale de recours en matière administrative, régie par la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi de procédure fiscale, du 4 octobre 2001,
+est chargée de connaître des recours en matière d'impôt fédéral direct.(27)
 2 La procédure est réglée par les articles 140 à 144 de la loi fédérale. Le montant des frais de la procédure devant la commission cantonale de recours (art. 144, al. 5, de la loi
 fédérale) est fixé en application des articles de la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 6 (21) Impôt à la source, voies de droit
@@ -51,8 +51,9 @@ Art. 6 (21) Impôt à la source, voies de droit
 la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994.
 2 L’administration fiscale cantonale est responsable de l’établissement des décomptes annuels de l’impôt fédéral direct perçu à la source (art. 89 et 101 de la loi fédérale).
 Art. 7 (21) Remises d’impôt
-1 L’administration fiscale cantonale statue, à titre définitif, sur les demandes de remises d’impôt, d’intérêt ou d’amende qui n’excèdent pas, au total, le montant fixé par le Département
-fédéral des finances (art. 167 de la loi fédérale).
+1 L'administration fiscale cantonale statue sur les demandes de remises d'impôt, d'intérêt ou d'amende qui n'excèdent pas, au total, le montant fixé par le Département fédéral des
+finances (art. 167 de la loi fédérale). L'article 37, alinéa 7, de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
+2008, est applicable. (26)
 Commission fédérale de remise
 
 2 Lorsque le montant en cause excède la somme fixée par le Département fédéral des finances, la décision sur la demande de remise est du ressort de la commission fédérale de
@@ -93,15 +94,16 @@ Contestation d’une décision
 
 2 En cas de contestation d’une décision de l’office cantonal de l’impôt anticipé sur le droit au remboursement, la décision sur réclamation est du ressort du directeur général de
 l’administration fiscale cantonale.(18)
-Art. 13(4) Règlement de comptes avec la Confédération
 
+Art. 13(4) Règlement de comptes avec la Confédération
 En application de l’article 57, alinéa 1, LIA, le département des finances (20) adresse à la Confédération le relevé des montants d’impôt anticipé qui ont été remboursés par l’office
 cantonal de l’impôt anticipé.
 Art. 14(4) Paiement aux contribuables
 La caisse de l’Etat effectue les remboursements en espèces sur l’ordre de l’office cantonal de l’impôt anticipé.
 Art. 15(4) Commission de recours
-La commission cantonale de recours en matière d’impôts cantonaux et communaux instituée par les articles 353 à 357 de la loi générale sur les contributions publiques, du 9 novembre
-1887, fonctionne comme commission cantonale de recours, au sens de l’article 35, alinéa 2, LIA.
+1 La commission cantonale de recours en matière administrative, régie par la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi de procédure fiscale, du 4 octobre 2001,
+fonctionne comme commission cantonale de recours, au sens de l'article 35, alinéa 2, LIA.(27)
+2 La procédure et les voies de recours sont régies par les articles 54 à 56 LIA et, à titre complémentaire, par la loi de procédure fiscale, du 4 octobre 2001. (27)
 Art. 16(4) Imputation sur les impôts cantonaux et communaux
 1 L’imputation de l’impôt anticipé est effectuée :
 a) sur les impôts cantonaux suivants, centimes additionnels compris :
@@ -236,9 +238,13 @@ Entrée en vigueur
 
 28.02.2006
 11.11.2008
+08.12.2008
+15.12.2008
 
 28.02.2006
 11.11.2008
+01.01.2009
+01.01.2009
 
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -270,3 +276,5 @@ a. : 19-22
 n.t. : chap. IIA, 17A-17D
 24. n.t. : rectification selon 7C/1, B 2 05 (17A)
 25. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2)
+26. n.t. : 7/1
+27. n. : 15/2; n.t. : 5/1, 15/1
