@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.31"
 title: "LOI sur la protection des eaux contre la pollution"
 lang: "fr"
-version: "2005-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d187ab28-00ba-4312-89ef-569eb3f3701c/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/22b81c43-279c-40c5-918d-665ad653f4ee/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21716"
 format: "portal-html"
 ---
@@ -188,43 +188,37 @@ décrète
 
 <sup>2</sup> Elles ont également l'obligation d'organiser la réinfiltration, la rétention ou la collecte et l'évacuation des eaux claires provenant de leur territoire. Elles doivent pour ce faire se conformer aux dispositions de la loi vaudoise du 3 décembre 1957 sur la police des eaux dépendant du domaine public[^20] .
 
-###### Art. 21 Plan à long terme des canalisations[^21]
+###### Art. 21 Plan général d'évacuation des eaux[^21]
 
-<sup>1</sup> Les communes ou associations de communes établissent un plan à long terme des canalisations, au sens de l'article 16 de l'ordonnance générale[^22] soumis à l'approbation du département.
+<sup>1</sup> Les communes ou associations de communes établissent un plan général d'évacuation des eaux (ci-après : PGEE) soumis à l'approbation du département.
 
 <sup>2</sup> Le département peut refuser son approbation, notamment lorsqu'un plan proposé ne s'inscrit pas dans le cadre de la planification projetée de l'utilisation du sol, ou qu'il ne respecte pas les conditions posées à l'article 20, alinéa 2.
 
-###### Art. 22 Plan à court terme des canalisations[^23]
+###### Art. 22 …[^22]
 
-<sup>1</sup> Les communes établissent un plan à court terme des canalisations, conformément à l'article 15 de l'ordonnance générale[^22] .
-
-<sup>2</sup> Ce plan fait l'objet d'une enquête publique et il est soumis à l'approbation du Conseil d'Etat.
-
-<sup>3</sup> Les articles 56 et 57 LATC[^14] sont applicables par analogie.
-
-###### Art. 22a Plan d'ensemble des canalisations intercommunales[^24]
+###### Art. 22a Plan d'ensemble des canalisations intercommunales[^23]
 
 <sup>1</sup> Les communes ou associations de communes établissent un plan d'ensemble des canalisations intercommunales, soumis à l'approbation du département.
 
-###### Art. 23 Adaptation des plans des canalisations[^25]
+###### Art. 23 Adaptation des plans des canalisations[^24]
 
-<sup>1</sup> Les communes et les associations de communes dont les plans ne sont pas conformes aux conditions des articles 21 à 22 bis seront invitées par le département à revoir ceux-ci dans un délai convenable. Passé ce délai, le département pourra procéder d'office à cette adaptation, les alinéas 2 et 3 de l'article 22 s'appliquant par analogie.
+<sup>1</sup> Les communes et les associations de communes dont les PGEE ne sont pas conformes aux conditions des articles 21 et 22a seront invitées par le département à revoir ceux-ci dans un délai convenable. Passé ce délai, le département pourra procéder d'office à cette adaptation.
 
-<sup>2</sup> Tant que les plans des canalisations n'ont pas été remaniés, les constructions sises en dehors des zones de construction légalisées ne peuvent être autorisées qu'aux conditions de l'article 20 de la loi fédérale et des articles 81 et 104, alinéa 3, LATC[^14] .
+<sup>2</sup> Tant que les PGEE n'ont pas été remaniés, les constructions sises en dehors des zones à bâtir légalisées ne peuvent être autorisées qu'aux conditions des articles 81 et 104, alinéa 3 LATC[^14] .
 
-###### Art. 24 Canalisations publiques[^26]
+###### Art. 24 Canalisations publiques[^25]
 
-<sup>1</sup> Les communes établissent les réseaux de canalisations publiques, conformément à leur plan à court terme des canalisations, au sens de l'article 15 de l'ordonnance générale.
+<sup>1</sup> Les communes établissent les réseaux de canalisations publiques conformément à leur PGEE.
 
-###### Art. 25 Plan d'exécution[^27]
+###### Art. 25 Enquête publique[^26]
 
-<sup>1</sup> Lorsqu'une commune ou une association de communes veut créer, modifier ou compléter un réseau de canalisations, elle en fait établir les plans d'exécution qui doivent être conformes aux plans des canalisations. Sont réservées les adaptations imposées par les conditions topographiques, géologiques et techniques.
+<sup>1</sup> Lorsqu'une commune ou une association de communes veut créer, modifier ou compléter un réseau de canalisations, elle en fait établir les plans d'exécution qui doivent être conformes aux PGEE. Sont réservées les adaptations imposées par les conditions topographiques, géologiques et techniques.
 
 <sup>2</sup> Les plans et toutes pièces annexes demeurent déposés pendant trente jours au greffe municipal où le public peut en prendre connaissance.
 
-<sup>3</sup> Il est donné avis de ce dépôt par deux insertions dans la «Feuille des avis officiels» et dans un journal local au moins.
+<sup>3</sup> Il est donné avis de ce dépôt par une insertion dans la "Feuille des avis officiels" et une dans un journal local au moins et par affichage au pilier public.
 
-<sup>4</sup> L'avis d'enquête est en outre affiché au pilier public.
+<sup>4</sup> Moyennant accord préalable du service en charge des eaux, les communes peuvent dispenser d'enquête les objets de minime importance.
 
 <sup>5</sup> Les oppositions motivées et les observations auxquelles donne lieu le projet sont déposées par écrit au greffe municipal durant le délai d'enquête.
 
@@ -234,7 +228,7 @@ décrète
 
 <sup>8</sup> A l'issue de chaque étape des travaux, la commune ou association de communes tient à jour le plan des canalisations telles qu'elles ont été construites.
 
-###### Art. 26[^28]
+###### Art. 26[^27]
 
 <sup>1</sup> Le Conseil d'Etat peut obliger les communes:
 
@@ -245,7 +239,7 @@ décrète
 
 <sup>3</sup> Le département arrête, en cas de conflit, le montant de la contribution de la commune raccordée. Pour le surplus, l'article 9 ci-dessus, alinéas 3 et 5, est applicable par analogie.
 
-###### Art. 27 Entretien des installations[^29]
+###### Art. 27 Entretien des installations[^28]
 
 <sup>1</sup> La commune pourvoit à l'entretien et au fonctionnement régulier des canalisations publiques.
 
@@ -253,7 +247,7 @@ décrète
 
 <sup>3</sup> La municipalité peut obliger le ou les propriétaires d'une canalisation privée à recevoir les eaux d'autres immeubles, contre une juste indemnité qui, en cas de litige, est fixée par le juge (art. 4, ch. 32, loi d'introduction CCS ).
 
-###### Art. 28 Evacuation des déchets urbains dans les canalisations publiques[^30]
+###### Art. 28 Evacuation des déchets urbains dans les canalisations publiques[^29]
 
 <sup>1</sup> L'évacuation des déchets urbains par le réseau des canalisations est interdite.
 
@@ -261,7 +255,7 @@ décrète
 
 ## Chapitre I Dispositions générales
 
-###### Art. 29 Obligation des communes[^31]
+###### Art. 29 Obligation des communes[^30]
 
 <sup>1</sup> Les communes ont l'obligation d'organiser l'épuration des eaux usées provenant de leur territoire.
 
@@ -271,11 +265,11 @@ décrète
 
 <sup>4</sup> …
 
-###### Art. 30 Installations collectives[^32]
+###### Art. 30 Installations collectives[^31]
 
 <sup>1</sup> Sauf dérogation accordée par le département dans certains cas exceptionnels, les installations collectives comprennent une installation mécanique, biologique et chimique.
 
-###### Art. 31 Installations particulières[^33]
+###### Art. 31 Installations particulières[^32]
 
 <sup>1</sup> Les propriétaires des immeubles dont les eaux usées ne peuvent ou ne doivent pas être dirigées sur les installations collectives d'épuration (art. 18, al. 1 et 3, 19 et 20 de la loi fédérale[^3] ), sont tenus d'avoir une installation particulière construite selon les prescriptions du département.
 
@@ -283,15 +277,15 @@ décrète
 
 <sup>3</sup> Sauf disposition contraire du règlement communal sur les canalisations, les frais de construction, d'entretien et de vidange des installations sont à la charge des propriétaires.
 
-###### Art. 32 Vidange des installations particulières[^34]
+###### Art. 32 Vidange des installations particulières[^33]
 
 <sup>1</sup> Les communes contrôlent la construction, le bon fonctionnement et la vidange régulière des installations particulières d'épuration d'eaux usées ménagères.
 
-<sup>2</sup> Elles signalent au département tous les cas de construction ou de fonctionnement défectueux d'installations de ce genre. Le Conseil d'Etat peut arrêter les dispositions nécessaires à ce sujet[^35] .
+<sup>2</sup> Elles signalent au département tous les cas de construction ou de fonctionnement défectueux d'installations de ce genre. Le Conseil d'Etat peut arrêter les dispositions nécessaires à ce sujet[^34] .
 
 <sup>3</sup> Elles organisent un service de vidange obligatoire aux frais des propriétaires intéressés. Le département exerce la surveillance générale de ces vidanges.
 
-###### Art. 33 Epuration préalable[^36]
+###### Art. 33 Epuration préalable[^35]
 
 <sup>1</sup> Les matières liquides qui, par leur nature, leur température ou leur concentration, présentent un danger pour la conservation des ouvrages ou entravent le bon fonctionnement de l'installation d'épuration, sont préalablement soumises à un traitement approprié, approuvé par le département.
 
@@ -305,25 +299,25 @@ décrète
 
 ## Chapitre II Exécution des installations collectives
 
-###### Art. 35 Projet[^37]
+###### Art. 35 Projet[^36]
 
 <sup>1</sup> La municipalité fait établir le projet d'exécution et le plan financier des installations collectives d'évacuation et d'épuration. Elle les soumet pour approbation au département.
 
 <sup>2</sup> La procédure est réglée par l'article 25.
 
-###### Art. 36 …[^38]
+###### Art. 36 …[^37]
 
-###### Art. 37 …[^39]
+###### Art. 37 …[^38]
 
-###### Art. 38 …[^40]
+###### Art. 38 …[^39]
 
-###### Art. 39 …[^41]
+###### Art. 39 …[^40]
 
-###### Art. 40 Part des communes[^42]
+###### Art. 40 Part des communes[^41]
 
 <sup>1</sup> Les dépenses sont supportées par les communes, dans la mesure où elles ne sont pas couvertes par les mesures d'encouragement de la Confédération.
 
-###### Art. 41 Recherches[^43]
+###### Art. 41 Recherches[^42]
 
 <sup>1</sup> L'Etat peut participer aux études et recherches d'intérêt général entreprises dans le cadre de la protection des eaux contre la pollution.
 
@@ -335,7 +329,7 @@ décrète
 
 <sup>2</sup> Si le département constate que ces personnes ne possèdent pas une formation technique suffisante, il peut exiger leur formation ou leur remplacement dans un délai convenable.
 
-###### Art. 43 Formation du personnel[^44]
+###### Art. 43 Formation du personnel[^43]
 
 <sup>1</sup> Le département organise, en collaboration avec les associations professionnelles, les cours de formation destinés aux personnes chargées de l'exploitation et de l'entretien des installations d'épuration.
 
@@ -345,35 +339,35 @@ décrète
 
 ###### Art. 44 Ententes et associations intercommunales
 
-<sup>1</sup> Lorsque plusieurs communes sont intéressées à construire ou à utiliser en commun des installations collectives d'évacuation ou d'épuration, elles créent une entente intercommunale ou s'associent conformément aux dispositions de la loi sur les communes[^45] .
+<sup>1</sup> Lorsque plusieurs communes sont intéressées à construire ou à utiliser en commun des installations collectives d'évacuation ou d'épuration, elles créent une entente intercommunale ou s'associent conformément aux dispositions de la loi sur les communes[^44] .
 
 ###### Art. 45
 
-<sup>1</sup> Lorsque une ou des communes refusent d'adhérer à une entente ou à une association intercommunale, au sens de la loi sur les communes[^45] , le Conseil d'Etat peut les y obliger.
+<sup>1</sup> Lorsque une ou des communes refusent d'adhérer à une entente ou à une association intercommunale, au sens de la loi sur les communes[^44] , le Conseil d'Etat peut les y obliger.
 
-# Titre VII Installations d'entreposage de liquides[^46]
+# Titre VII Installations d'entreposage de liquides[^45]
 
-###### Art. 46 Autorisations d'exploiter[^47]
+###### Art. 46 Autorisations d'exploiter[^46]
 
 <sup>1</sup> Les communes procèdent au contrôle des installations d'entreposage de carburants, de combustibles et autres liquides nuisibles pour les eaux d'une capacité supérieure à 450 litres, prescrit par l'article 39, alinéas 2, 3 et 4 de l'OPEL.
 
 <sup>2</sup> Elles contrôlent l'exécution des instructions du service pour la mise en êtat ou la mise hors service des installations d'entreposage existantes, conformément à l'article 57 OPEL.
 
-###### Art. 47 Révisions[^48]
+###### Art. 47 Révisions[^47]
 
 <sup>1</sup> Les communes ont l'obligation de s'assurer que la révision des installations d'entreposage décrites à l'article 46 ci-dessus se fait dans les délais prescrits aux articles 44 et 46 de l'OPEL.
 
-###### Art. 48 Recensement des installations[^49]
+###### Art. 48 Recensement des installations[^48]
 
 <sup>1</sup> Les communes recensent les installations d'entreposage décrites à l'article 46 ci-dessus, d'une capacité supérieure à 450 litres et tiennent à jour conformément à l'article 41 OPEL un registre qui doit être accessible en tout temps aux services d'intervention en cas de pollution.
 
-# Titre VIII Centre de ramassage des liquides[^50]
+# Titre VIII Centre de ramassage des liquides[^49]
 
-###### Art. 49 …[^51]
+###### Art. 49 …[^50]
 
-###### Art. 50 …[^52]
+###### Art. 50 …[^51]
 
-###### Art. 51 …[^53]
+###### Art. 51 …[^52]
 
 ###### Art. 52 Elimination de liquides pouvant altérer les eaux
 
@@ -381,33 +375,33 @@ décrète
 
 <sup>2</sup> Le département organise et surveille le transport de ces centres et l'élimination de ces liquides.
 
-###### Art. 53 …[^54]
+###### Art. 53 …[^53]
 
-###### Art. 54 …[^55]
+###### Art. 54 …[^54]
 
-###### Art. 55 …[^56]
+###### Art. 55 …[^55]
 
-###### Art. 56 …[^57]
+###### Art. 56 …[^56]
 
-###### Art. 57 …[^58]
+###### Art. 57 …[^57]
 
-###### Art. 58 …[^59]
+###### Art. 58 …[^58]
 
-###### Art. 59 …[^60]
+###### Art. 59 …[^59]
 
-###### Art. 60 …[^61]
+###### Art. 60 …[^60]
 
 # Titre IX Expropriation
 
-###### Art. 61[^62]
+###### Art. 61[^61]
 
-<sup>1</sup> La loi cantonale sur l'expropriation pour cause d'intérêt public[^63] est seule applicable aux expropriations nécessitées par l'application de la présente loi.
+<sup>1</sup> La loi cantonale sur l'expropriation pour cause d'intérêt public[^62] est seule applicable aux expropriations nécessitées par l'application de la présente loi.
 
 <sup>2</sup> …
 
 # Titre X Secteurs, zones et périmètres de protection des eaux souterraines
 
-###### Art. 62 Carte des secteurs A, B, C et S[^64]
+###### Art. 62 Carte des secteurs A, B, C et S[^63]
 
 <sup>1</sup> Le département établit un projet de délimitation des secteurs A, B, C et S défini par des cartes à l'échelle 1 :25 000, conformément à l'article 29 de la loi fédérale et à l'ordonnance sur les cartes des zones de protection des eaux.
 
@@ -421,15 +415,15 @@ décrète
 
 <sup>6</sup> Tout intéressé peut attaquer une décision d'application à son encontre et fondée sur la carte des secteurs.
 
-###### Art. 62a Coordination[^65]
+###### Art. 62a Coordination[^64]
 
-<sup>1</sup> Les autorités communales et cantonales s'assurent de la concordance des dispositions et décisions qu'elles prennent en application de la LATC[^14] et de son règlement[^66] avec les objectifs de protection des eaux poursuivis par la loi. Elles tiennent compte des exigences de protection spécifiques à chaque secteur A, B, C et S en élaborant leurs plans directeurs et d'affectation ou lorsqu'elles statuent sur une demande d'autorisation de construire.
+<sup>1</sup> Les autorités communales et cantonales s'assurent de la concordance des dispositions et décisions qu'elles prennent en application de la LATC[^14] et de son règlement[^65] avec les objectifs de protection des eaux poursuivis par la loi. Elles tiennent compte des exigences de protection spécifiques à chaque secteur A, B, C et S en élaborant leurs plans directeurs et d'affectation ou lorsqu'elles statuent sur une demande d'autorisation de construire.
 
 <sup>2</sup> Lorsque le permis de construire est refusé dans un secteur S de protection des eaux en application de l'article 29, alinéa 3, de la loi fédérale[^3] , le propriétaire du captage entreprend sans délai les études hydrogéologiques nécessaires pour délimiter les zones de protection SI, SII et SIII, l'article 63, alinéa 3, de la loi étant applicable.
 
 <sup>3</sup> Le plan des zones de protection SI, SII et SIII est soumis à l'enquête publique dans un délai de vingt-quatre mois dès le refus du permis. Ce délai peut être prolongé par le Conseil d'Etat notamment lorsque les conditions techniques, météorologiques ou géologiques le requièrent.
 
-###### Art. 63 Zones de protection SI, SII, SIII[^67]
+###### Art. 63 Zones de protection SI, SII, SIII[^66]
 
 <sup>1</sup> Le propriétaire d'un captage doit effectuer les études hydrogéologiques nécessaires pour délimiter les zones de protection SI, SII, SIII, conformément à l'article 30 de la loi fédérale[^3] .
 
@@ -447,7 +441,7 @@ décrète
 
 <sup>6</sup> Le plan de délimitation des zones de protection SI, SII et SIII est soumis à l'enquête publique. Les articles 73 et 74 LATC[^14] sont applicables.
 
-###### Art. 64 Périmètre de protection des eaux souterraines[^68]
+###### Art. 64 Périmètre de protection des eaux souterraines[^67]
 
 <sup>1</sup> Le Service des eaux, sols et assainissement délimite le périmètre de protection des eaux souterraines (ci-après : le périmètre) conformément aux articles 20 et 21 de la loi fédérale[^3] .
 
@@ -463,13 +457,13 @@ décrète
 
 # Titre XI Taxes
 
-###### Art. 65 Taxes cantonales[^69]
+###### Art. 65 Taxes cantonales[^68]
 
 <sup>1</sup> Le bénéficiaire d'une autorisation du département ou du Département de l'intérieur et de la santé publique paie à l'Etat une taxe fixe ainsi qu'une redevance annuelle arrêtées par un règlement du Conseil d'Etat.
 
-###### Art. 66 Impôt spécial et taxes communales[^70]
+###### Art. 66 Impôt spécial et taxes communales[^69]
 
-<sup>1</sup> Les communes peuvent percevoir, conformément à la loi sur les impôts communaux[^71] , un impôt spécial et des taxes pour couvrir les frais d'aménagement et d'exploitation du réseau des canalisations publiques et des installations d'épuration.
+<sup>1</sup> Les communes peuvent percevoir, conformément à la loi sur les impôts communaux[^70] , un impôt spécial et des taxes pour couvrir les frais d'aménagement et d'exploitation du réseau des canalisations publiques et des installations d'épuration.
 
 <sup>2</sup> Elles peuvent également percevoir une taxe d'introduction et une redevance annuelle pour l'évacuation des eaux claires dans le réseau des canalisations publiques. La redevance annuelle est proportionnelle au débit théorique évacué dans les canalisations.
 
@@ -477,25 +471,23 @@ décrète
 
 <sup>1</sup> Les communes perçoivent, pour le compte du canton, auprès des personnes visées par l'article 52 ci-dessus, alinéa 2, une taxe pour couvrir les frais de transport et d'élimination des liquides qui ne peuvent être déversés dans les canalisations.
 
-<sup>2</sup> Le montant de cette taxe est fixé en fonction de la nature et du volume des liquides, ainsi que de la distance au lieu d'élimination et conformément à un tarif arrêté par le Conseil d'Etat[^72] .
+<sup>2</sup> Le montant de cette taxe est fixé en fonction de la nature et du volume des liquides, ainsi que de la distance au lieu d'élimination et conformément à un tarif arrêté par le Conseil d'Etat[^71] .
 
 # Titre XII Voies de recours
 
-###### Art. 68 …[^73]
+###### Art. 68 …[^72]
 
-###### Art. 69 Impôt spécial et taxes[^74]
+###### Art. 69 Impôt spécial et taxes[^73]
 
-<sup>1</sup> Les contestations en matière d'impôt spécial et de taxes cantonales ou communales sont réglées conformément aux dispositions des lois sur les impôts directs cantonaux[^75] et sur les impôts communaux[^71] .
+<sup>1</sup> Les contestations en matière d'impôt spécial et de taxes cantonales ou communales sont réglées conformément aux dispositions des lois sur les impôts directs cantonaux[^74] et sur les impôts communaux[^70] .
 
-###### Art. 70[^76]
+###### Art. 70 …[^75]
 
-<sup>1</sup> Hors l'hypothèse visée par l'article 14 ci-dessus, le recours est exclu dans les cas où la loi ou les règlements prévoient l'approbation du Conseil d'Etat ou d'un département.
-
-###### Art. 71 …[^77]
+###### Art. 71 …[^76]
 
 # Titre XIII Dispositions finales et transitoires
 
-###### Art. 72 Exécution d'office[^78]
+###### Art. 72 Exécution d'office[^77]
 
 <sup>1</sup> Lorsque les mesures ordonnées en application de la présente loi ou des règlements tant cantonaux que communaux ne sont pas appliquées, l'autorité compétente peut y pourvoir d'office aux frais du responsable.
 
@@ -503,15 +495,15 @@ décrète
 
 <sup>3</sup> …
 
-<sup>4</sup> Une fois définitive, cette décision vaut titre exécutoire au sens de l'article 80 de la loi sur la poursuite pour dettes et la faillite[^79] .
+<sup>4</sup> Une fois définitive, cette décision vaut titre exécutoire au sens de l'article 80 de la loi sur la poursuite pour dettes et la faillite[^78] .
 
-###### Art. 73 Pénalités[^80]
+###### Art. 73 Pénalités[^79]
 
 <sup>1</sup> Celui qui, sans qu'il y ait délit au sens des articles 37 à 39 de la loi fédérale ou infraction punissable en application du Code pénal au sens de l'article 41 de la loi fédérale, contrevient à la présente loi, aux règlements d'application cantonaux, aux règlements communaux ou aux décisions fondées sur ces lois et règlements est passible des peines prévues par l'article 40 de la loi fédérale. La poursuite a lieu conformément à la loi sur les contraventions, et, dans les cas visés par les articles 37 à 39 et 41 de la loi fédérale, conformément aux dispositions du Code de procédure pénale.
 
 <sup>2</sup> Elle est sans préjudice du droit de l'Etat ou de la commune d'exiger la réparation du dommage causé par l'auteur de l'infraction.
 
-###### Art. 74 Hypothèque légale[^81]
+###### Art. 74 Hypothèque légale[^80]
 
 <sup>1</sup> Les taxes, redevances, impôts et contributions prévus aux articles 65, 66 et 67 ci-dessus, ainsi que le remboursement des frais avancés par l'Etat ou la commune en vertu des articles 34 et 72 de la présente loi sont garantis par une hypothèque légale privilégiée, conformément aux articles 188 et 190 de la loi d'introduction du Code civil.
 
@@ -519,7 +511,7 @@ décrète
 
 <sup>3</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition du département ou de la municipalité indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis de perception certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
-###### Art. 75 …[^82]
+###### Art. 75 …[^81]
 
 ###### Art. 76 Loi d'introduction du CCS
 
@@ -570,75 +562,75 @@ décrète
 [^19]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990)
 [^20]: Loi du 03.12.1957 sur la police des eaux dépendant du domaine public (BLV 721.01)
 [^21]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Modification Al. t,1; entrée en vigueur au 01.01.2009)
-[^22]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-[^23]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Abrogation Art. 22; entrée en vigueur au 01.01.2009)
-[^24]: Historique: Modif. 4 du 18.12.1989 (Introduction Art. 22a; entrée en vigueur au 01.04.1990)
-[^25]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 23; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Modification Art. 23; entrée en vigueur au 01.01.2009)
-[^26]: Historique: Modif. 10 du 06.05.2008 (Modification Art. 24; entrée en vigueur au 01.01.2009)
-[^27]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1,7,8; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Modification Al. 1,3,4; entrée en vigueur au 01.01.2009) / Modif. 13 du 28.08.2012 (Modification Al. 4; entrée en vigueur au 01.11.2012; Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
-[^28]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1,2; entrée en vigueur au 01.04.1990)
-[^29]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 27; entrée en vigueur au 01.04.1990)
-[^30]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 28; entrée en vigueur au 01.04.1990)
-[^31]: Historique: Modif. 4 du 18.12.1989 (Abrogation Al. 4; entrée en vigueur au 01.04.1990)
-[^32]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 30; entrée en vigueur au 01.04.1990)
-[^33]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
-[^34]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 32; entrée en vigueur au 01.04.1990)
-[^35]: Voir règlement du 19.01.1994 sur la vidange et l'entretien des installations particulières d'épuration d'eaux usées ménagères et résiduaires industrielles (BLV 814.31.1.2)
-[^36]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990)
-[^37]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990)
-[^38]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1 e,2,3; entrée en vigueur au 01.04.1990) / Modif. 8 du 26.08.2003 (Abrogation Art. 36; entrée en vigueur au 01.11.2003)
-[^39]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1; entrée en vigueur au 01.04.1990) / Modif. 8 du 26.08.2003 (Abrogation Art. 37; entrée en vigueur au 01.11.2003)
-[^40]: Historique: Modif. 8 du 26.08.2003 (Abrogation Art. 38; entrée en vigueur au 01.11.2003)
-[^41]: Historique: Modif. 8 du 26.08.2003 (Abrogation Art. 39; entrée en vigueur au 01.11.2003)
-[^42]: Historique: Modif. 8 du 26.08.2003 (Modification Art. 40; entrée en vigueur au 01.11.2003) / Modif. 16 du 19.01.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016; Introduction Art. 40a; entrée en vigueur au 01.05.2016)
-[^43]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 41; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
-[^44]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 3,4; entrée en vigueur au 01.11.2012)
-[^45]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^46]: Historique: Modif. 13 du 28.08.2012 (Modification ; entrée en vigueur au 01.11.2012)
-[^47]: Historique: Modif. 1 du 19.05.1976 (Modification Art. 46; entrée en vigueur au 08.03.1977) / Modif. 4 du 18.12.1989 (Modification Art. 46; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^48]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 47; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Art. 47; entrée en vigueur au 01.11.2012)
-[^49]: Historique: Modif. 1 du 19.05.1976 (Modification Art. 48; entrée en vigueur au 08.03.1977) / Modif. 4 du 18.12.1989 (Modification Art. 48; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012)
-[^50]: Historique: Modif. 3 du 13.12.1989 (Modification ; entrée en vigueur au 01.04.1990)
-[^51]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 49; entrée en vigueur au 01.04.1990)
-[^52]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 50; entrée en vigueur au 01.04.1990)
-[^53]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 51; entrée en vigueur au 01.04.1990)
-[^54]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 53; entrée en vigueur au 01.04.1990)
-[^55]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 54; entrée en vigueur au 01.04.1990)
-[^56]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 55; entrée en vigueur au 01.04.1990)
-[^57]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 56; entrée en vigueur au 01.04.1990)
-[^58]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 57; entrée en vigueur au 01.04.1990)
-[^59]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 58; entrée en vigueur au 01.04.1990)
-[^60]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 59; entrée en vigueur au 01.04.1990)
-[^61]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 60; entrée en vigueur au 01.04.1990)
-[^62]: Historique: Modif. 6 du 20.02.1996 (Modification Al. 1; entrée en vigueur au 30.04.1996; Abrogation Al. 2; entrée en vigueur au 30.04.1996)
-[^63]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^64]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 62; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 62; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. t,1,3; entrée en vigueur au 01.11.2012)
-[^65]: Historique: Modif. 4 du 18.12.1989 (Introduction Art. 62a; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1-3; entrée en vigueur au 01.11.2012)
-[^66]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^67]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 63; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 63; entrée en vigueur au 01.04.1990) / Modif. 7 du 11.02.2003 (Modification Al. 4,5; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,3-6; entrée en vigueur au 01.11.2012)
-[^68]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 64; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 64; entrée en vigueur au 01.04.1990) / Modif. 7 du 11.02.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^69]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012)
-[^70]: Historique: Modif. 3 du 13.12.1989 (Modification Al. 1; entrée en vigueur au 01.04.1990) / Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990)
-[^71]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[^72]: Voir arrêté du 11.01.1999 en matière de perception des impôts et taxes communaux (BLV 650.11.1)
-[^73]: Historique: Modif. 5 du 18.12.1989 (Abrogation Art. 68; entrée en vigueur au 01.07.1991)
-[^74]: Historique: Modif. 5 du 18.12.1989 (Modification Art. 69; entrée en vigueur au 01.07.1991)
-[^75]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^76]: Historique: Modif. 10 du 06.05.2008 (Abrogation Art. 70; entrée en vigueur au 01.01.2009)
-[^77]: Historique: Modif. 5 du 18.12.1989 (Abrogation Art. 71; entrée en vigueur au 01.07.1991)
-[^78]: Historique: Modif. 5 du 18.12.1989 (Abrogation Al. 3; entrée en vigueur au 01.07.1991)
-[^79]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^80]: Historique: Modif. 11 du 19.05.2009 (Modification Art. 73; entrée en vigueur au 01.01.2011) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
-[^81]: Historique: Modif. 12 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.02.2014 (Modification Al. 1; entrée en vigueur au 01.05.2014)
-[^82]: Historique: Modif. 4 du 18.12.1989 (Abrogation Art. 75; entrée en vigueur au 01.04.1990)
-[^83]: Service des communes et des relations institutionnelles
-[^84]: Le service de la consommation et des affaires vétérinaires
-[^85]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^86]: Voir l'organigramme de l'Etat de Vaud
-[^87]: Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^88]: Code pénal suisse du 21.12.1937, RS 311.0
-[^89]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^90]: Règlement du 16.11.1979 d'application de la loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31.1)
+[^22]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Abrogation Art. 22; entrée en vigueur au 01.01.2009)
+[^23]: Historique: Modif. 4 du 18.12.1989 (Introduction Art. 22a; entrée en vigueur au 01.04.1990)
+[^24]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 23; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Modification Art. 23; entrée en vigueur au 01.01.2009)
+[^25]: Historique: Modif. 10 du 06.05.2008 (Modification Art. 24; entrée en vigueur au 01.01.2009)
+[^26]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1,7,8; entrée en vigueur au 01.04.1990) / Modif. 10 du 06.05.2008 (Modification Al. 1,3,4; entrée en vigueur au 01.01.2009) / Modif. 13 du 28.08.2012 (Modification Al. 4; entrée en vigueur au 01.11.2012; Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
+[^27]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1,2; entrée en vigueur au 01.04.1990)
+[^28]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 27; entrée en vigueur au 01.04.1990)
+[^29]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 28; entrée en vigueur au 01.04.1990)
+[^30]: Historique: Modif. 4 du 18.12.1989 (Abrogation Al. 4; entrée en vigueur au 01.04.1990)
+[^31]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 30; entrée en vigueur au 01.04.1990)
+[^32]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
+[^33]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 32; entrée en vigueur au 01.04.1990)
+[^34]: Voir règlement du 19.01.1994 sur la vidange et l'entretien des installations particulières d'épuration d'eaux usées ménagères et résiduaires industrielles (BLV 814.31.1.2)
+[^35]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 3; entrée en vigueur au 01.04.1990)
+[^36]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990)
+[^37]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1 e,2,3; entrée en vigueur au 01.04.1990) / Modif. 8 du 26.08.2003 (Abrogation Art. 36; entrée en vigueur au 01.11.2003)
+[^38]: Historique: Modif. 4 du 18.12.1989 (Modification Al. 1; entrée en vigueur au 01.04.1990) / Modif. 8 du 26.08.2003 (Abrogation Art. 37; entrée en vigueur au 01.11.2003)
+[^39]: Historique: Modif. 8 du 26.08.2003 (Abrogation Art. 38; entrée en vigueur au 01.11.2003)
+[^40]: Historique: Modif. 8 du 26.08.2003 (Abrogation Art. 39; entrée en vigueur au 01.11.2003)
+[^41]: Historique: Modif. 8 du 26.08.2003 (Modification Art. 40; entrée en vigueur au 01.11.2003) / Modif. 16 du 19.01.2016 (Modification Al. 1; entrée en vigueur au 01.05.2016; Introduction Art. 40a; entrée en vigueur au 01.05.2016)
+[^42]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 41; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012)
+[^43]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Modification Al. t,1; entrée en vigueur au 01.11.2012; Introduction Al. 3,4; entrée en vigueur au 01.11.2012)
+[^44]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^45]: Historique: Modif. 13 du 28.08.2012 (Modification ; entrée en vigueur au 01.11.2012)
+[^46]: Historique: Modif. 1 du 19.05.1976 (Modification Art. 46; entrée en vigueur au 08.03.1977) / Modif. 4 du 18.12.1989 (Modification Art. 46; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
+[^47]: Historique: Modif. 4 du 18.12.1989 (Modification Art. 47; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Art. 47; entrée en vigueur au 01.11.2012)
+[^48]: Historique: Modif. 1 du 19.05.1976 (Modification Art. 48; entrée en vigueur au 08.03.1977) / Modif. 4 du 18.12.1989 (Modification Art. 48; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012)
+[^49]: Historique: Modif. 3 du 13.12.1989 (Modification ; entrée en vigueur au 01.04.1990)
+[^50]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 49; entrée en vigueur au 01.04.1990)
+[^51]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 50; entrée en vigueur au 01.04.1990)
+[^52]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 51; entrée en vigueur au 01.04.1990)
+[^53]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 53; entrée en vigueur au 01.04.1990)
+[^54]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 54; entrée en vigueur au 01.04.1990)
+[^55]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 55; entrée en vigueur au 01.04.1990)
+[^56]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 56; entrée en vigueur au 01.04.1990)
+[^57]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 57; entrée en vigueur au 01.04.1990)
+[^58]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 58; entrée en vigueur au 01.04.1990)
+[^59]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 59; entrée en vigueur au 01.04.1990)
+[^60]: Historique: Modif. 3 du 13.12.1989 (Abrogation Art. 60; entrée en vigueur au 01.04.1990)
+[^61]: Historique: Modif. 6 du 20.02.1996 (Modification Al. 1; entrée en vigueur au 30.04.1996; Abrogation Al. 2; entrée en vigueur au 30.04.1996)
+[^62]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^63]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 62; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 62; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. t,1,3; entrée en vigueur au 01.11.2012)
+[^64]: Historique: Modif. 4 du 18.12.1989 (Introduction Art. 62a; entrée en vigueur au 01.04.1990) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1-3; entrée en vigueur au 01.11.2012)
+[^65]: Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^66]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 63; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 63; entrée en vigueur au 01.04.1990) / Modif. 7 du 11.02.2003 (Modification Al. 4,5; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,3-6; entrée en vigueur au 01.11.2012)
+[^67]: Historique: Modif. 2 du 05.06.1979 (Modification Art. 64; entrée en vigueur au 03.08.1979) / Modif. 4 du 18.12.1989 (Modification Art. 64; entrée en vigueur au 01.04.1990) / Modif. 7 du 11.02.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
+[^68]: Historique: Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1; entrée en vigueur au 01.11.2012)
+[^69]: Historique: Modif. 3 du 13.12.1989 (Modification Al. 1; entrée en vigueur au 01.04.1990) / Modif. 4 du 18.12.1989 (Modification Al. 2; entrée en vigueur au 01.04.1990)
+[^70]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^71]: Voir arrêté du 11.01.1999 en matière de perception des impôts et taxes communaux (BLV 650.11.1)
+[^72]: Historique: Modif. 5 du 18.12.1989 (Abrogation Art. 68; entrée en vigueur au 01.07.1991)
+[^73]: Historique: Modif. 5 du 18.12.1989 (Modification Art. 69; entrée en vigueur au 01.07.1991)
+[^74]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^75]: Historique: Modif. 10 du 06.05.2008 (Abrogation Art. 70; entrée en vigueur au 01.01.2009)
+[^76]: Historique: Modif. 5 du 18.12.1989 (Abrogation Art. 71; entrée en vigueur au 01.07.1991)
+[^77]: Historique: Modif. 5 du 18.12.1989 (Abrogation Al. 3; entrée en vigueur au 01.07.1991)
+[^78]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^79]: Historique: Modif. 11 du 19.05.2009 (Modification Art. 73; entrée en vigueur au 01.01.2011) / Modif. 13 du 28.08.2012 (Introduction Art. 41, Al. 2-4; entrée en vigueur au 01.11.2012; Introduction Art. 41a; entrée en vigueur au 01.11.2012; Introduction Art. 41b; entrée en vigueur au 01.11.2012; Introduction Art. 41c; entrée en vigueur au 01.11.2012; Introduction Art. 43, Al. 3,4; entrée en vigueur au 01.11.2012; Modification Al. 1,2; entrée en vigueur au 01.11.2012)
+[^80]: Historique: Modif. 12 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.02.2014 (Modification Al. 1; entrée en vigueur au 01.05.2014)
+[^81]: Historique: Modif. 4 du 18.12.1989 (Abrogation Art. 75; entrée en vigueur au 01.04.1990)
+[^82]: Service des communes et des relations institutionnelles
+[^83]: Le service de la consommation et des affaires vétérinaires
+[^84]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^85]: Voir l'organigramme de l'Etat de Vaud
+[^86]: Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^87]: Code pénal suisse du 21.12.1937, RS 311.0
+[^88]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^89]: Règlement du 16.11.1979 d'application de la loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31.1)
+[^90]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
 [^91]: Loi du 18.11.1969 sur les contraventions (RSV 312.11)
 [^92]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^93]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
