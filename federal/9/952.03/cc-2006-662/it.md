@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/662"
 title: "Ordinanza del 29 settembre 2006 sui fondi propri e la ripartizione dei rischi delle banche e dei commercianti di valori mobiliari (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/662/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-662-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui fondi propri e la ripartizione dei rischi delle banche
 e dei commercianti di valori mobiliari
 (Ordinanza sui fondi propri, OFoP)1
-del 29 settembre 2006 (Stato 1° gennaio 2007)
+del 29 settembre 2006 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 4 capoversi 2 e 4, gli articoli 4bis
@@ -104,8 +104,9 @@ e.
 strumento qualificato su saggi di interesse: uno strumento su saggi di interesse:
 1. con un rating delle classi di rating 1–4 di almeno due agenzie di rating
 riconosciute,
-2. con un rating delle classi di rating 1–4 di un’agenzia di rating riconosciuta, sempreché non sia disponibile alcun rating di una classe peggiore di rating di un’altra agenzia di rating riconosciuta dall’autorità di
-vigilanza,
+2. con un rating delle classi di rating 1–4 di un’agenzia di rating riconosciuta, sempreché non sia disponibile alcun rating di una classe peggiore
+di rating di un’altra agenzia di rating riconosciuta dall’Autorità federale
+di vigilanza sui mercati finanziari (FINMA)4,
 3. senza rating di un’agenzia di rating riconosciuta, ma con una rendita
 alla scadenza e una durata residua paragonabili a quelle dei titoli con un
 rating delle classi di rating 1–4, sempreché i titoli dell’emittente siano
@@ -123,9 +124,20 @@ Portafoglio di negoziazione
 
 ti finanziari e in merci, detenute nell’intento del loro commercio o a garanzia di altre
 posizioni.
-2 Esse possono assegnare al portafoglio di negoziazione unicamente posizioni:
+
+4
 
 2
+
+Nuova espr. giusta il n. 8 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
+presente testo.
+
+Ordinanza sui fondi propri
+
+952.03
+
+2 Esse possono assegnare al portafoglio di negoziazione unicamente posizioni:
 
 a.
 
@@ -134,10 +146,6 @@ la cui commerciabilità non è limitata da convezioni contrattuali; o
 b.
 
 che possono essere garantite integralmente in qualsiasi momento.
-
-O sui fondi propri
-
-952.03
 
 3 È dato intento di commercio se la banca ha l’intenzione:
 
@@ -168,7 +176,7 @@ ripartizione dei rischi devono essere adempite a livello di gruppo finanziario o
 conglomerato finanziario (obbligo di consolidamento).
 2 Il consolidamento comprende tutte le società del gruppo attive nel settore finanzia-
 
-rio ai sensi degli articoli 11 e 13 dell’ordinanza del 17 maggio 19724 sulle banche,
+rio ai sensi degli articoli 11 e 13 dell’ordinanza del 17 maggio 19725 sulle banche,
 con le seguenti eccezioni:
 a.
 
@@ -197,9 +205,8 @@ devono essere integralmente consolidate.
 2 Le partecipazioni minoritarie di almeno il 20 per cento a imprese soggette all’obbligo di consolidamento devono essere registrate su base consolidata per quote se la
 banca esercita direttamente o indirettamente un influsso dominante unitamente ad
 altri proprietari. In questo contesto si tiene conto dei fondi propri computabili e
-necessari, nonché dei grandi rischi in modo corrispondente alla quota di partecipazione.
 
-4
+5
 
 RS 952.02
 
@@ -209,6 +216,7 @@ RS 952.02
 
 Credito
 
+necessari, nonché dei grandi rischi in modo corrispondente alla quota di partecipazione.
 3 Nel caso delle partecipazioni minoritarie ai sensi del capoverso 2, la banca può
 
 anche optare a favore della deduzione dai fondi propri di base e dai fondi propri
@@ -251,13 +259,16 @@ Art. 9
 
 Disposizioni particolari
 
-1 L’autorità di vigilanza può, in casi particolari, esentare integralmente o parzial-
+1 La FINMA può, in casi particolari, esentare integralmente o parzialmente la banca
 
-mente la banca dall’adempimento delle disposizioni in materia di fondi propri e di
-ripartizione dei rischi a livello di singolo istituto, segnatamente se sono adempite le
-condizioni dell’articolo 4 capoverso 3 dell’ordinanza del 17 maggio 19725 sulle
-banche.
+dall’adempimento delle disposizioni in materia di fondi propri e di ripartizione dei
+rischi a livello di singolo istituto, segnatamente se sono adempite le condizioni
+dell’articolo 4 capoverso 3 dell’ordinanza del 17 maggio 19726 sulle banche.
 2 Essa può esigere in casi motivati:
+
+6
+
+4
 
 a.
 
@@ -267,22 +278,17 @@ b.
 
 il consolidamento integrale delle joint ventures (art. 7 cpv. 4) e delle partecipazioni maggioritarie ai sensi dell’articolo 8 capoverso 2.
 
+RS 952.02
+
+Ordinanza sui fondi propri
+
+952.03
+
 3 Essa può ordinare, nel quadro dell’adempimento delle disposizioni sui fondi propri
 
 a livello di gruppo finanziario o di conglomerato finanziario, oneri supplementari
 concernenti la capitalizzazione adeguata di un’impresa al vertice non sottoposta a
 vigilanza come singolo istituto.
-
-5
-
-4
-
-RS 952.02
-
-O sui fondi propri
-
-952.03
-
 4 In casi particolari essa può consentire a una banca di consolidare già a livello di
 
 singolo istituto (consolidamento singolo) società di gruppo attive nel settore finanziario in considerazione delle loro strette relazioni con la banca.
@@ -293,10 +299,10 @@ Gruppi finanziari subordinati
 1 L’obbligo di consolidamento si applica a ogni gruppo finanziario, anche se un
 
 gruppo finanziario o un conglomerato finanziario sovraordinati sono già sottoposti
-alla vigilanza dell’autorità di vigilanza.
-2 In casi speciali l’autorità di vigilanza può esentare i gruppi finanziari subordinati
+alla vigilanza della FINMA.
+2 In casi speciali la FINMA può esentare i gruppi finanziari subordinati dall’obbligo
 
-dall’obbligo di consolidamento, segnatamente se:
+di consolidamento, segnatamente se:
 a.
 
 le loro società di gruppo sono esclusivamente attive in Svizzera; e
@@ -304,17 +310,16 @@ le loro società di gruppo sono esclusivamente attive in Svizzera; e
 b.
 
 il gruppo finanziario o il conglomerato finanziario sovraordinati sottostanno
-dal canto loro a una vigilanza consolidata adeguata da parte di un’autorità di
+dal canto loro a una vigilanza consolidata adeguata da parte di un’ autorità di
 vigilanza sui mercati finanziari.
 
 Art. 11
 
 Captives per rischi operativi
 
-Con l’autorizzazione dell’autorità di vigilanza, le società di gruppo che perseguono
-esclusivamente l’assicurazione dei rischi operativi interna al gruppo possono essere
-integralmente consolidate a livello di gruppo finanziario e, se del caso, essere assegnate a un consolidamento singolo (art. 9 cpv. 4), come le società di gruppo attive
-nel settore finanziario.
+Con l’autorizzazione della FINMA, le società di gruppo che perseguono esclusivamente l’assicurazione dei rischi operativi interna al gruppo possono essere integralmente consolidate a livello di gruppo finanziario e, se del caso, essere assegnate a un
+consolidamento singolo (art. 9 cpv. 4), come le società di gruppo attive nel settore
+finanziario.
 Art. 12
 
 Partecipazioni estranee al settore finanziario
@@ -349,8 +354,8 @@ Attestato dei fondi propri
 
 1 Le banche forniscono ogni trimestre la prova dell’adeguatezza dei loro fondi propri
 
-tramite un attestato stabilito dall’autorità di vigilanza e lo inoltrano entro due mesi
-alla Banca nazionale svizzera.
+tramite un attestato stabilito dalla FINMA e lo inoltrano entro due mesi alla Banca
+nazionale svizzera.
 2 L’attestato dei fondi propri su base consolidata deve essere inoltrato semestral-
 
 mente.
@@ -360,18 +365,20 @@ Basi di calcolo
 
 1 Per il calcolo dei fondi propri computabili e necessari figuranti nell’attestato dei
 
-fondi propri la banca si fonda sulla chiusura allestita conformemente alle disposizioni in materia di rendiconto dell’autorità di vigilanza. L’autorità di vigilanza
-disciplina le eccezioni a questo principio.
-2 Se applica standard internazionali di rendiconto riconosciuti dall’autorità di
-vigilanza, la banca deve tenere conto delle corrispondenti direttive dell’autorità di
-vigilanza relative agli adeguamenti necessari.
+fondi propri la banca si fonda sulla chiusura allestita conformemente alle disposizioni in materia di rendiconto della FINMA. La FINMA disciplina le eccezioni a
+questo principio.
+2 Se
+
+applica standard internazionali di rendiconto riconosciuti dalla FINMA, la
+banca deve tenere conto delle corrispondenti direttive della FINMA relative agli
+adeguamenti necessari.
 
 Capitolo 4: Applicazione semplificata
 Art. 15
 1 Le banche possono applicare in forma semplificata singole disposizioni della pre-
 
-sente ordinanza e delle prescrizioni tecniche di esecuzione dell’autorità di vigilanza
-che la precisano se:
+sente ordinanza e delle prescrizioni tecniche di esecuzione della FINMA che la
+precisano se:
 a.
 
 evitano così facendo un dispendio sproporzionato;
@@ -401,7 +408,7 @@ Esigenze
 patrimoniali della banca.
 6
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
@@ -446,7 +453,7 @@ Elementi illimitatamente computabili
 
 Sono computabili illimitatamente come fondi propri di base:
 
-6
+7
 
 a.
 
@@ -466,8 +473,8 @@ d.
 
 l’utile dell’esercizio corrente dopo deduzione della quota presumibile di
 distribuzione di utili, sempreché vi sia una chiusura intermedia, riveduta
-secondo le esigenze dell’autorità di vigilanza, con un conto economico completo ai sensi dell’articolo 25a capoverso 1 dell’ordinanza del 17 maggio
-19726 sulle banche, rispettivamente conformemente agli standard internazionali di rendiconto riconosciuti.
+secondo le esigenze della FINMA, con un conto economico completo ai sensi dell’articolo 25a capoverso 1 dell’ordinanza del 17 maggio 19727 sulle
+banche, rispettivamente conformemente agli standard internazionali di rendiconto riconosciuti.
 
 RS 952.02
 
@@ -487,7 +494,7 @@ colo 16 ed essere illimitatamente a disposizione della banca.
 
 possono essere rimborsati soltanto se sono trascorsi almeno cinque anni
 dall’emissione o se il loro trattamento legale si è profondamente modificato a scapito della banca. L’iniziativa del rimborso deve emanare dalla banca. Per effettuare
-il rimborso la banca necessita del consenso dell’autorità di vigilanza.
+il rimborso la banca necessita del consenso della FINMA.
 
 3 Ai fondi propri di base per l’innovazione non può essere vincolato alcun obbligo di
 
@@ -548,7 +555,7 @@ nessuna delle due componenti del capitale sotto il limite del 120 per cento dei 
 
 8
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
@@ -581,12 +588,12 @@ il goodwill e i valori immateriali, eccettuato il software.
 
 2 Vanno parimenti dedotti dai fondi propri di base:
 
-7
+8
 
 a.
 
 le deduzioni nel contesto delle securizzazioni secondo gli standard minimi di
-Basilea7;
+Basilea8;
 
 b.
 
@@ -639,7 +646,7 @@ le riserve latenti contenute nella posizione rettifiche di valore e accantonamen
 c.
 
 le riserve latenti degli immobilizzi, fermo restando che la differenza tra il
-valore più elevato previsto dall’articolo 665 del Codice delle obbligazioni8 e
+valore più elevato previsto dall’articolo 665 del Codice delle obbligazioni9 e
 il valore contabile è limitata al 45 per cento della differenza tra il valore di
 mercato e il valore contabile;
 
@@ -666,13 +673,13 @@ Le banche che applicano l’AS-BRI possono computare nei fondi propri complement
 essere assegnati a un determinato mutuatario né a una determinata posizione (rettifiche forfetarie di valore per la copertura di rischi latenti), fino a un massimo
 dell’1,25 per cento della somma delle posizioni ponderate secondo l’AS-BRI.
 
-8
+9
 
 10
 
 RS 220
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 Art. 26
 
@@ -684,7 +691,7 @@ dell’approccio fondato sul rating interno (IRB)
 1 Le banche che applicano l’IRB possono computare come fondi propri complemen-
 
 tari superiori un’eventuale eccedenza di rettifiche di valori in tale ambito.
-2 È data eccedenza se le rettifiche di valore secondo lo standard minimo di Basilea9
+2 È data eccedenza se le rettifiche di valore secondo lo standard minimo di Basilea10
 
 superano le perdite attese calcolate secondo l’IRB.
 3 L’eccedenza può essere computata unicamente nella misura dello 0,6 per cento
@@ -719,11 +726,11 @@ non siano coperti dalla garanzia dello Stato.
 
 proprio complementare inferiore il 50 per cento della somma del versamento suppletivo pro capite, per un importo determinato, se da una dichiarazione scritta del socio
 risulta irrevocabilmente il suo obbligo ai sensi dell’articolo 840 capoverso 2 del
-Codice delle obbligazioni10.
-
-9
+Codice delle obbligazioni11.
 
 10
+
+11
 
 «International Convergence of Capital Measurement and Capital Standards – A Revised
 Framework / Comprehensive Version» del giu. 2006, del Comitato di Basilea per la
@@ -750,8 +757,8 @@ hanno una durata iniziale di almeno due anni;
 
 c.
 
-senza il consenso dell’autorità di vigilanza non sono rimborsabili prima della
-data di ammortamento convenuta; e
+senza il consenso della FINMA non sono rimborsabili prima della data di
+ammortamento convenuta; e
 
 d.
 
@@ -791,14 +798,14 @@ dedotti singolarmente per metà:
 
 12
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
 a.
 
 le deduzioni previste nell’ambito delle securizzazioni secondo lo standard
-minimo di Basilea11;
+minimo di Basilea12;
 
 b.
 
@@ -850,7 +857,7 @@ Esigenze minime («pilastro 1»)
 
 a.
 
-11
+12
 
 dall’8 per cento delle posizioni ponderate in funzione del rischio di credito
 (art. 37), nonché dai fondi propri necessari per le posizioni da transazioni
@@ -885,9 +892,9 @@ cui impegni postergati complessivi è responsabile il Cantone, la somma dei fond
 propri necessari ai sensi del capoverso 2 è diminuita al massimo del 12,5 per cento,
 sempreché non vi facciano riscontro impegni postergati presi in considerazione ai
 sensi dell’articolo 28 capoverso 1.
-4 La banca deve informare senza indugio l’autorità di vigilanza e la società di audit
-se non adempie più le esigenze minime.
+4 La banca deve informare senza indugio la FINMA e la società di audit se non
 
+adempie più le esigenze minime.
 Art. 34
 
 Fondi propri supplementari («pilastro 2»)
@@ -896,13 +903,16 @@ Fondi propri supplementari («pilastro 2»)
 
 per tenere conto dei rischi non contemplati dalle esigenze minime e per garantire
 l’osservanza delle esigenze minime anche in caso di situazioni sfavorevoli.
-2 Se la banca non dispone di fondi propri supplementari ai sensi del capoverso 1,
-l’autorità di vigilanza può ordinare speciali misure per osservare e controllare la
-situazione dei fondi propri e di rischio.
-3 In circostanze particolari l’autorità di vigilanza può esigere fondi propri supplementari da singole banche, segnatamente se i fondi propri necessari non garantiscono una sicurezza sufficiente rispetto alle attività commerciali, ai rischi incorsi, alla
-strategia commerciale, alla qualità della gestione dei rischi o allo stato di evoluzione
-delle tecniche applicate.
+2 Se la banca non dispone di fondi propri supplementari ai sensi del capoverso 1, la
 
+FINMA può ordinare speciali misure per osservare e controllare la situazione dei
+fondi propri e di rischio.
+3 In circostanze particolari la FINMA può esigere fondi propri supplementari da
+
+singole banche, segnatamente se i fondi propri necessari non garantiscono una
+sicurezza sufficiente rispetto alle attività commerciali, ai rischi incorsi, alla strategia
+commerciale, alla qualità della gestione dei rischi o allo stato di evoluzione delle
+tecniche applicate.
 Art. 35
 
 Pubblicazione («pilastro 3»)
@@ -911,10 +921,10 @@ Pubblicazione («pilastro 3»)
 
 fondi propri. Sono esclusi da tale obbligo i banchieri privati che non si rivolgono al
 pubblico per accettare depositi di capitali.
-2 L’autorità di vigilanza emana prescrizioni tecniche d’esecuzione. Essa stabilisce in
+2 La FINMA emana prescrizioni tecniche d’esecuzione. Essa stabilisce in particolare
 
-particolare quali informazioni devono essere pubblicate oltre al consuntivo annuale e
-ai bilanci intermedi.
+quali informazioni devono essere pubblicate oltre al consuntivo annuale e ai bilanci
+intermedi.
 
 Capitolo 2. Rischi di credito
 Sezione 1: In generale
@@ -927,7 +937,7 @@ credito il pericolo di una perdita risultante dal fatto che:
 
 14
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
@@ -1003,12 +1013,12 @@ l’approccio basato sul rating interno (IRB).
 2 Nell’ambito di questi approcci possono unicamente essere combinati l’IRB e l’AS-
 
 BRI.
-3 L’applicazione dell’IRB esige l’autorizzazione dell’autorità di vigilanza. Questa
+3 L’applicazione dell’IRB esige l’autorizzazione della FINMA. Questa stabilisce le
 
-stabilisce le condizioni di autorizzazione.
-4 L’autorità di vigilanza emana prescrizioni tecniche di esecuzione per i rischi di
+condizioni di autorizzazione.
+4 La FINMA emana prescrizioni tecniche di esecuzione per i rischi di credito e le
 
-credito e le securizzazioni.
+securizzazioni.
 
 15
 
@@ -1087,7 +1097,7 @@ dei rispettivi sottopartecipanti.
 
 16
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 Art. 42
 
@@ -1110,15 +1120,16 @@ c.
 
 metodo del modello expected-positive-exposure (metodo del modello EPE).
 
-2 L’applicazione del metodo del modello EPE esige l’autorizzazione dell’autorità di
+2 L’applicazione del metodo del modello EPE esige l’autorizzazione della FINMA.
 
-vigilanza. Questa stabilisce le condizioni di autorizzazione.
+Questa stabilisce le condizioni di autorizzazione.
 3 L’equivalente di credito può essere stabilito uguale a zero se per i rischi di credito
 
 di cui all’articolo 56 capoversi 2 e 3 sono adempite le condizioni della ponderazione
 del rischio dello 0 per cento.
 4 Il calcolo dell’equivalente di credito in caso di compensazione legale o contrattuale
-ai sensi dell’articolo 47, alla quale partecipano più di due parti, è precisato dall’autorità di vigilanza.
+ai sensi dell’articolo 47, alla quale partecipano più di due parti, è precisato dalla
+FINMA.
 
 Art. 43
 
@@ -1127,9 +1138,9 @@ Metodo del valore di mercato
 1 L’equivalente di credito secondo il metodo del valore di mercato corrisponde alla
 
 somma del valore attuale di sostituzione e del supplemento di garanzia (add-on).
-2 L’autorità di vigilanza stabilisce la base in funzione della quale deve essere rileva-
+2 La FINMA stabilisce la base in funzione della quale deve essere rilevato l’add-on
 
-to l’add-on dei singoli tipi di strumenti, nonché l’entità dello stesso.
+dei singoli tipi di strumenti, nonché l’entità dello stesso.
 Art. 44
 
 Metodo standard
@@ -1151,9 +1162,8 @@ Metodo del modello EPE
 1 Per il calcolo dell’equivalente di credito dei derivati secondo il metodo del modello
 
 EPE, l’EPE effettiva è moltiplicata per il fattore EPE.
-2 L’autorità di vigilanza stabilisce il fattore EPE nei singoli casi. Esso è almeno pari
+2 La FINMA stabilisce il fattore EPE nei singoli casi. Esso è almeno pari a 1,2.
 
-a 1,2.
 Art. 46
 
 Strumenti su saggi di interesse e titoli di partecipazione
@@ -1164,6 +1174,7 @@ del medesimo emittente che non figurano nel portafoglio di negoziazione e presen
 2 Nel caso delle posizioni che non figurano nel portafoglio di negoziazione l’effet-
 
 tivo fisicamente disponibile va preso in considerazione al valore contabile.
+
 17
 
 952.03
@@ -1196,11 +1207,11 @@ d.
 
 altre garanzie.
 
-2 Su richiesta, le banche devono comprovare alla società di audit o all’autorità di
+2 Su richiesta, le banche devono comprovare alla società di audit o alla FINMA che
 
-vigilanza che le misure di riduzione dei rischi sono legalmente eseguibili nel quadro
-dei pertinenti ordinamenti legali.
-3 L’autorità di vigilanza precisa le misure di riduzione dei rischi.
+le misure di riduzione dei rischi sono legalmente eseguibili nel quadro dei pertinenti
+ordinamenti legali.
+3 La FINMA precisa le misure di riduzione dei rischi.
 
 Art. 48
 
@@ -1223,7 +1234,7 @@ alla classe di posizione del garante.
 3 Nell’approccio completo la posizione viene compensata con la quota di posizione
 
 collaterizzata. La posizione netta permane nella classe di posizione iniziale.
-4 L’autorità di vigilanza precisa questi approcci.
+4 La FINMA precisa questi approcci.
 
 Sezione 3: Classi di posizione e relativa ponderazione secondo l’AS-CH
 e l’AS-BRI
@@ -1250,7 +1261,7 @@ enti di diritto pubblico,
 
 BRI, FMI e banche multilaterali di sviluppo,
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 4.
 
@@ -1307,10 +1318,10 @@ Applicazione di rating esterni
 1 Nel quadro dell’AS-CH o dell’AS-BRI le banche possono ponderare le posizioni
 
 con rating di agenzie di rating, sempreché queste agenzie siano riconosciute a tale
-scopo dall’autorità di vigilanza.
-2 L’autorità di vigilanza assegna i rating delle agenzie di rating riconosciute alle
+scopo dalla FINMA.
+2 La FINMA assegna i rating delle agenzie di rating riconosciute alle singole classi
 
-singole classi di rating e stabilisce la ponderazione dei rischi delle singole classi.
+di rating e stabilisce la ponderazione dei rischi delle singole classi.
 3 L’applicazione di rating esterni deve essere basata su un concetto concreto, specifi-
 
 co all’istituto. Tale concetto deve essere coerentemente osservato.
@@ -1332,7 +1343,7 @@ Art. 52
 
 Riconoscimento delle agenzie di rating
 
-1 L’autorità di vigilanza riconosce un’agenzia di rating se:
+1 La FINMA riconosce un’agenzia di rating se:
 
 a.
 
@@ -1364,10 +1375,10 @@ f.
 
 l’agenzia e i suoi rating sono credibili.
 
-2 L’autorità di vigilanza pubblica un elenco delle agenzie di rating riconosciute.
+2 La FINMA pubblica un elenco delle agenzie di rating riconosciute.
 3 Se constata che un’agenzia di rating riconosciuta non adempie più le condizioni di
 
-riconoscimento, l’autorità di vigilanza le ritira il riconoscimento.
+riconoscimento, la FINMA le ritira il riconoscimento.
 Art. 53
 
 Calcolo delle posizioni da ponderare
@@ -1400,21 +1411,27 @@ c.
 siano computate come fondi propri complementari inferiori o come fondi
 propri supplementari ai sensi degli articoli 27–29.
 
-Art. 54
+Art. 5413
 
 Posizioni in valuta locale nei confronti degli Stati centrali e delle
 banche centrali
 
 Se l’autorità di vigilanza di un Paese diverso dalla Svizzera prevede, per le posizioni
 in valuta locale nei confronti dello Stato centrale o della banca centrale di tale Paese,
-una ponderazione del rischio inferiore a quella dell’articolo 53 capoverso 1, le banche possono ponderare in modo analogo simili posizioni, sempreché queste siano
+una ponderazione del rischio inferiore a quella dell’articolo 53 capoverso 1, le
+banche possono ponderare in modo analogo simili posizioni, sempreché queste siano
 rifinanziate in valuta locale di detto Paese e la vigilanza sulle banche in detto Paese
 sia adeguata. La ponderazione per analogia si applica alla quota di questa posizione
 rifinanziata in valuta locale.
 
+13
+
 20
 
-O sui fondi propri
+Nuovo testo giusta il n. 8 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+
+Ordinanza sui fondi propri
 
 Art. 55
 
@@ -1489,9 +1506,9 @@ Credito
 4 Il fattore di ponderazione del rischio del 35 per cento si applica parimenti agli averi
 
 previdenziali costituti in pegno e ai diritti alle prestazioni di previdenza costituti in
-pegno ai sensi dell’articolo 30b della legge federale del 25 giugno 198212 sulla
+pegno ai sensi dell’articolo 30b della legge federale del 25 giugno 198214 sulla
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità e dell’articolo 4
-dell’ordinanza del 13 novembre 198513 sulla legittimazione alle deduzioni fiscali per
+dell’ordinanza del 13 novembre 198515 sulla legittimazione alle deduzioni fiscali per
 i contributi a forme di previdenza riconosciute, sempreché:
 a.
 
@@ -1549,8 +1566,8 @@ e operazioni analoghe su valori mobiliari
 su valori mobiliari possono essere ponderate singolarmente all’interno della pertinente classe di posizione secondo l’approccio semplificato o l’approccio completo e
 inoltre, nel quadro dell’AS-BRI, secondo il metodo del modello EPE.
 
-12
-13
+14
+15
 
 22
 
@@ -1559,7 +1576,7 @@ RS 831.461.3
 
 952.03
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 2 Nell’ambito di operazioni di mutuo, pronti contro termine o analoghe su valori
 
@@ -1675,25 +1692,25 @@ del rischio e per la determinazione dei fondi propri necessari relativamente ai 
 di credito possono optare tra:
 a.
 
-l’IRB semplificato (F-IRB14); o
+l’IRB semplificato (F-IRB16); o
 
 b.
 
-l’IRB avanzato (A-IRB15).
+l’IRB avanzato (A-IRB17).
 
-2 L’autorità di vigilanza precisa il calcolo. A tale scopo essa si fonda sullo standard
+2 La FINMA precisa il calcolo. A tale scopo essa si fonda sullo standard minimo di
 
-minimo di Basilea16.
-3 Per determinare l’entità dei fondi propri necessari l’autorità di vigilanza può stabi-
+Basilea18.
+3 Per determinare l’entità dei fondi propri necessari la FINMA può stabilire un
 
-lire un moltiplicatore specifico all’istituto.
+moltiplicatore specifico all’istituto.
 4 In assenza di regolamentazione in ambito di IRB, si applicano per analogia le
 
 disposizioni dell’AS-BRI.
 
-14
-15
 16
+17
+18
 
 24
 
@@ -1704,7 +1721,7 @@ Framework / Comprehensive Version» del giu. 2006, del Comitato di Basilea per l
 vigilanza sulle banche. Il documento può essere ottenuto presso:
 Banca dei regolamenti internazionali, Centralplatz 2, 4002 Basilea.
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
@@ -1755,9 +1772,8 @@ Principio
 
 figurano nel portafoglio di negoziazione, nonché di posizioni di divise, oro e materie
 prime nell’insieme della banca devono essere coperti con fondi propri.
-2 L’autorità di vigilanza emana disposizioni tecniche di esecuzione sui rischi di mer-
+2 La FINMA emana disposizioni tecniche di esecuzione sui rischi di mercato.
 
-cato.
 Art. 69
 
 Definizione
@@ -1773,6 +1789,7 @@ Approcci di calcolo
 1 I fondi propri necessari alla copertura dei rischi di mercato possono essere calcolati
 
 applicando i seguenti approcci:
+
 25
 
 952.03
@@ -1803,7 +1820,7 @@ memente agli articoli 53–64 i fondi propri necessari per gli strumenti su sagg
 interesse e i titoli di partecipazione che figurano nel portafoglio di negoziazione. A
 tale scopo esse applicano le disposizioni del medesimo approccio applicato alla
 copertura dei rischi di credito.
-2 L’autorità di vigilanza stabilisce i valori limite.
+2 La FINMA stabilisce i valori limite.
 
 Sezione 3: Approccio standard dei rischi di mercato
 Art. 72
@@ -1835,7 +1852,7 @@ rio l’8 per cento della somma delle posizioni nette per mercato nazionale.
 
 26
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 Art. 74
 
@@ -1866,8 +1883,7 @@ Calcolo
 
 1 L’applicazione dell’approccio modello dei rischi di mercato necessita dell’auto-
 
-rizzazione dell’autorità di vigilanza. L’autorità di vigilanza stabilisce le condizioni
-di autorizzazione.
+rizzazione della FINMA. La FINMA stabilisce le condizioni di autorizzazione.
 2 I fondi propri necessari alla copertura dei rischi di mercato quantificati secondo
 
 questo approccio corrispondono di volta in volta al più elevato dei seguenti importi:
@@ -1879,9 +1895,11 @@ b.
 
 la media del VaR quotidiano dei 60 giorni commerciali precedenti moltiplicata per un moltiplicatore specifico all’istituto.
 
-3 L’autorità di vigilanza stabilisce questo moltiplicatore nei singoli casi. A tale scopo
-essa tiene conto dell’adempimento delle esigenze minime e dell’esattezza delle
-previsioni del modello di aggregazione del rischio specifico all’istituto. Il moltiplicatore è almeno pari a 3.
+3 La FINMA stabilisce questo moltiplicatore nei singoli casi. A tale scopo essa tiene
+
+conto dell’adempimento delle esigenze minime e dell’esattezza delle previsioni del
+modello di aggregazione del rischio specifico all’istituto. Il moltiplicatore è almeno
+pari a 3.
 
 Capitolo 5: Rischi operativi
 Sezione 1: In generale
@@ -1917,16 +1935,13 @@ l’approccio standard; o
 
 c.
 
-gli approcci specifici agli istituti (AMA17).
+gli approcci specifici agli istituti (AMA19).
 
 2 L’applicazione di un approccio specifico all’istituto necessita dell’approvazione
 
-dell’autorità di vigilanza.
-3 L’autorità
+della FINMA.
+3 La FINMA emana prescrizioni tecniche di esecuzione relative agli approcci.
 
-di vigilanza emana prescrizioni tecniche di esecuzione relative agli
-
-approcci.
 Art. 79
 
 Indicatore di ricavo
@@ -1964,12 +1979,11 @@ dell’indicatore di ricavo.
 
 corrispondenti possono essere dedotte dell’indicatore di ricavo soltanto se la subfornitura è effettuata e registrata su base consolidata all’interno del medesimo gruppo
 finanziario.
-4 Sempreché l’autorità di vigilanza lo autorizzi, per la determinazione dell’indicatore
+4 Sempreché la FINMA lo autorizzi, per la determinazione dell’indicatore di ricavo
 
-di ricavo le banche possono applicare standard di rendiconto riconosciuti a livello
-internazionale al posto delle disposizioni svizzere di rendiconto.
+le banche possono applicare standard di rendiconto riconosciuti a livello internazionale al posto delle disposizioni svizzere di rendiconto.
 
-17
+19
 
 28
 
@@ -1977,7 +1991,7 @@ Advanced Measurement Approaches.
 
 952.03
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 Sezione 2: Approcci
 Art. 80
@@ -1988,9 +2002,9 @@ Approccio dell’indicatore di base
 
 di ricavo dei tre anni precedenti. Vanno presi in considerazione soltanto gli anni nei
 quali l’indicatore è positivo.
-2 L’autorità di vigilanza può fare dipendere l’applicazione dell’approccio dell’indi-
+2 La FINMA può fare dipendere l’applicazione dell’approccio dell’indicatore di base
+da esigenze qualitative supplementari relative alla gestione dei rischi.
 
-catore di base da esigenze qualitative supplementari relative alla gestione dei rischi.
 Art. 81
 
 Approccio standard
@@ -2064,9 +2078,9 @@ attività di commissione su titoli
 
 12 %
 
-3 L’autorità di vigilanza può fare dipendere l’applicazione dell’approccio standard
+3 La FINMA può fare dipendere l’applicazione dell’approccio standard da esigenze
 
-da esigenze qualitative supplementari relative alla gestione dei rischi.
+qualitative supplementari relative alla gestione dei rischi.
 Art. 82
 
 Approcci specifici agli istituti (AMA)
@@ -2081,11 +2095,11 @@ operativi applicando un approccio specifico all’istituto.
 
 Credito
 
-2 L’autorità di vigilanza accorda l’autorizzazione necessaria se la banca dispone di
+2 La FINMA accorda l’autorizzazione necessaria se la banca dispone di un modello
 
-un modello che le consente di quantificare i rischi operativi applicando dati interni e
-esterni di perdita, analisi di scenari nonché i fattori determinanti del contesto di
-attività e del sistema interno di controllo.
+che le consente di quantificare i rischi operativi applicando dati interni e esterni di
+perdita, analisi di scenari nonché i fattori determinanti del contesto di attività e del
+sistema interno di controllo.
 
 Titolo quarto: Ripartizione dei rischi
 Capitolo 1: Disposizioni generali
@@ -2111,7 +2125,7 @@ Art. 85
 
 Disposizioni di esecuzione
 
-L’autorità di vigilanza emana le disposizioni tecniche di esecuzione delle ripartizione dei rischi.
+La FINMA emana le disposizioni tecniche di esecuzione delle ripartizione dei rischi.
 
 Sezione 2: Limiti massimi dei grandi rischi
 Art. 86
@@ -2134,21 +2148,20 @@ a.
 
 in caso di applicazione dell’approccio svizzero:
 1. le posizioni nei confronti della BRI, del FMI e di determinate banche
-multilaterali di sviluppo, designate dall’autorità di vigilanza,
+multilaterali di sviluppo, designate dalla FINMA,
+2. le posizioni nei confronti di banche e nei confronti di commercianti di
+valori mobiliari sottoposti a una vigilanza equivalente a quella sulle
+banche, con una durata residua fino a tre mesi,
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
-2.
 3.
 4.
 5.
 
 952.03
 
-le posizioni nei confronti di banche e nei confronti di commercianti di
-valori mobiliari sottoposti a una vigilanza equivalente a quella sulle
-banche, con una durata residua fino a tre mesi,
-le posizioni nei confronti di istituzioni comuni delle banche, riconosciute dall’autorità di vigilanza,
+le posizioni nei confronti di istituzioni comuni delle banche, riconosciute dalla FINMA,
 le posizioni nei confronti del responsabile della garanzia dei depositi,
 le posizioni nei confronti di borse regolate, sempreché i contratti e la
 copertura siano valutati giornalmente al corso di mercato con una compensazione quotidiana del margine;
@@ -2245,8 +2258,8 @@ Comunicazione dei grandi rischi
 
 zione superiore, la vigilanza e il controllo, nonché, entro un mese, alla società di
 audit ai sensi della legislazione sulle banche, per mezzo di un formulario stabilito
-dall’autorità di vigilanza, un elenco di tutti i grandi rischi esistenti di caso in caso
-alle scadenze scelte.
+dalla FINMA, un elenco di tutti i grandi rischi esistenti di caso in caso alle scadenze
+scelte.
 2 Inoltre, una comunicazione corrispondente su base consolidata deve essere effet-
 
 tuata semestralmente, entro il termine di due mesi.
@@ -2272,11 +2285,11 @@ Comunicazione di superamenti non ammessi
 
 Se constata che un grande rischio supera il limite massimo, senza che si tratti di
 un’eccezione ai sensi dell’articolo 88 capoverso 1, la banca ne deve informare senza
-indugio la società di audit e l’autorità di vigilanza.
+indugio la società di audit e la FINMA.
 
 32
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 Art. 92
 
@@ -2330,18 +2343,18 @@ dell’emissione,
 6. 1 dal e compreso il sesto giorno feriale bancario dopo la liberazione
 dell’emissione.
 
-Art. 95
-
-Titoli di partecipazione e titoli di credito postergati
-
-Non devono essere presi in considerazione nel calcolo della posizione complessiva i
-titoli di partecipazione e i titoli di credito postergati che sono dedotti dai fondi propri
 33
 
 952.03
 
 Credito
 
+Art. 95
+
+Titoli di partecipazione e titoli di credito postergati
+
+Non devono essere presi in considerazione nel calcolo della posizione complessiva i
+titoli di partecipazione e i titoli di credito postergati che sono dedotti dai fondi propri
 di base (art. 23 cpv. 2), dai fondi propri di base rettificati e dai fondi propri complementari (art. 31) o dai fondi propri oppure che sono ponderati con l’aliquota del
 1250 per cento conformemente all’articolo 53 capoversi 3 e 5.
 Art. 96
@@ -2380,6 +2393,9 @@ dalla somma delle posizioni complessive delle singole controparti.
 2 Due o più persone fisiche o giuridiche sono considerate gruppo di controparti asso-
 
 ciate e vanno trattate come singola unità se:
+
+34
+
 a.
 
 una di esse partecipa direttamente o indirettamente all’altra con oltre la metà
@@ -2399,16 +2415,14 @@ d.
 
 formano un consorzio.
 
+Ordinanza sui fondi propri
+
+952.03
+
 3 Più consorzi non sono considerati controparti fra esse associate nemmeno in caso
 
 di identità di singoli consorziati o di tutti i consorziati; tantomeno le altre posizioni
 nei confronti di singoli consorziati non devono essere addizionate.
-34
-
-O sui fondi propri
-
-952.03
-
 4 Le imprese dell’ente pubblico giuridicamente indipendenti non sono considerate
 controparti associate, fra esse e congiuntamente all’ente di diritto pubblico che le
 domina, se:
@@ -2446,10 +2460,10 @@ ogni banca del gruppo finanziario o del conglomerato finanziario
 
 Sezione 5: Allentamenti e inasprimenti
 Art. 103
-1 In casi particolari l’autorità di vigilanza può allentare o inasprire le prescrizioni in
+1 In casi particolari la FINMA può allentare o inasprire le prescrizioni in materia di
 
-materia di ripartizione dei rischi.
-2 L’autorità di vigilanza può segnatamente:
+ripartizione dei rischi.
+2 La FINMA può segnatamente:
 
 a.
 
@@ -2464,15 +2478,15 @@ c.
 
 ammettere, previa domanda, superamenti momentanei del limite massimo;
 
-d.
-
-dichiarare non applicabile l’eccezione al limite massimo ai sensi dell’articolo 89 capoverso 1 per singole società del gruppo o per l’insieme delle stesse, o estenderla a singole società del gruppo che non adempiono le condizioni di cui all’articolo 89 capoverso 1;
-
 35
 
 952.03
 
 Credito
+
+d.
+
+dichiarare non applicabile l’eccezione al limite massimo ai sensi dell’articolo 89 capoverso 1 per singole società del gruppo o per l’insieme delle stesse, o estenderla a singole società del gruppo che non adempiono le condizioni di cui all’articolo 89 capoverso 1;
 
 e.
 
@@ -2530,6 +2544,9 @@ Inclusione nella posizione complessiva
 1 Le posizioni nei confronti di una controparte vanno incluse come segue nella
 
 posizione complessiva:
+
+36
+
 a.
 
 fino a concorrenza del limite autorizzato dall’organo competente e utilizzabile senza ulteriore decisione di erogazione del credito o, qualora sia più elevato, dell’importo effettivamente utilizzato;
@@ -2539,7 +2556,11 @@ b.
 nel caso dei limiti interni di derivati, riferiti alla controparte, fino a concorrenza del limite di rischio espresso in equivalente del credito o, in assenza di
 un simile limite, fino a concorrenza di un decimo del limite di volume stabilito;
 
+Ordinanza sui fondi propri
+
 c.
+
+952.03
 
 nel caso dei limiti interni di securities lending and borrowing (SLB) e di
 transazioni pronti contro termine, riferiti alla controparte, fino a concorrenza
@@ -2548,12 +2569,6 @@ dello scoperto massimo ammissibile della posizione.
 2 Nel caso delle posizioni interne al gruppo l’importo effettivamente utilizzato può
 
 essere preso in considerazione se:
-36
-
-O sui fondi propri
-
-952.03
-
 a.
 
 i limiti stabiliti sono irrevocabili;
@@ -2620,6 +2635,13 @@ unitamente all’approccio forfetario (art. 60), possono ponderare con l’aliqu
 2 Nel caso dei crediti lombard che non adempiono le esigenze dell’approccio forfeta-
 
 rio la banca deve:
+
+37
+
+952.03
+
+Credito
+
 a.
 
 includere la posizione nella posizione complessiva della controparte, a prescindere dalla garanzia; o
@@ -2628,12 +2650,6 @@ b.
 
 scomporre la garanzia nelle singole posizioni e aggiungere tali posizioni alle
 posizioni complessive corrispondenti.
-
-37
-
-952.03
-
-Credito
 
 3 Le banche che applicano l’approccio semplificato da solo o unitamente all’approc-
 
@@ -2685,21 +2701,20 @@ con valori mobiliari
 Le posizioni di operazioni di mutuo, di pronti contro termine e analoghe con valori
 mobiliari devono essere calcolate secondo l’articolo 61 e ponderate secondo gli
 articoli 53–60.
+
+38
+
+Ordinanza sui fondi propri
+
 Art. 112
+
+952.03
 
 Posizioni complessive specifiche all’emittente
 
 1 Le posizioni lunghe nette a bilancio e fuori portafoglio di negoziazione di titoli di
 
-credito e di titoli di partecipazione di ogni singolo emittente con la medesima ponderazione di rischio sono calcolate secondo l’articolo 39, fermo restando che gli impe-
-
-38
-
-O sui fondi propri
-
-952.03
-
-gni fissi di sottoscrizione di emissioni possono essere trattati conformemente
+credito e di titoli di partecipazione di ogni singolo emittente con la medesima ponderazione di rischio sono calcolate secondo l’articolo 39, fermo restando che gli impegni fissi di sottoscrizione di emissioni possono essere trattati conformemente
 all’articolo 94. L’importo risultante va ponderato conformemente agli articoli 53–60.
 2 La partecipazioni estranee all’ambito bancario, finanziario e assicurativo che non
 
@@ -2746,7 +2761,7 @@ a.
 le posizioni nei confronti:
 1. di banche centrali e governi centrali, ponderate con l’aliquota 0, e
 2. della BRI, del FMI e di determinate banche multilaterali di sviluppo,
-designate dall’autorità di vigilanza;
+designate dalla FINMA;
 
 b.
 
@@ -2761,6 +2776,12 @@ d.
 le posizioni in valuta locale nei confronti di banche centrali o governi centrali, sempreché queste posizioni siano rifinanziate in detta valuta e siano
 adempite le condizioni dell’articolo 54;
 
+39
+
+952.03
+
+Credito
+
 e.
 
 le posizioni coperte da depositi in contanti, costituiti in pegno presso la banca stessa, la sua società madre o una sua filiale o almeno garantite in modo
@@ -2771,11 +2792,6 @@ f.
 le posizioni coperte da titoli di credito emessi dalla banca stessa e costituite
 in pegno o depositate presso la banca stessa, la sua società madre o una sua
 filiale;
-39
-
-952.03
-
-Credito
 
 g.
 
@@ -2835,9 +2851,12 @@ Computo delle garanzie nell’ambito dell’approccio semplificato
 1 Le banche che applicano l’approccio semplificato nel quadro dell’AS-BRI possono
 
 computare le garanzie soltanto se tali garanzie:
+
+40
+
 a.
 
-sono state riconosciute ai fini di questo approccio dall’autorità di vigilanza;
+sono state riconosciute ai fini di questo approccio dalla FINMA;
 
 b.
 
@@ -2848,20 +2867,17 @@ c.
 non comportano alcuna durata o la loro durata corrisponde almeno a quella
 della posizione collaterizzata; e
 
+Ordinanza sui fondi propri
+
 d.
+
+952.03
 
 sono trasferite in garanzia o costituite in pegno per una durata almeno corrispondente a quella della posizione collaterizzata.
 
 2 I depositi in contanti, i depositi fiduciari e le obbligazioni di cassa possono essere
 
 presi in considerazione al valore nominale.
-
-40
-
-O sui fondi propri
-
-952.03
-
 3 Nel computo di una garanzia ai sensi del capoverso 1 vanno prese in considerazio-
 
 ne le seguenti riduzioni:
@@ -2999,7 +3015,7 @@ posizioni lunghe corrisponde alla posizione complessiva specifica all’emittent
 
 42
 
-O sui fondi propri
+Ordinanza sui fondi propri
 
 952.03
 
@@ -3022,13 +3038,13 @@ l’eccedenza presa in considerazione ai sensi degli articoli 25 e 26;
 
 b.
 
-nel calcolo secondo il vecchio diritto, all’8 per cento delle posizioni ponderate in funzione del rischio ai sensi dell’articolo 12 capoverso 2 dell’ordinanza del 17 maggio 197218 sulle banche devono essere aggiunti i fondi propri necessari alla copertura dei rischi di mercato secondo l’articolo 12
+nel calcolo secondo il vecchio diritto, all’8 per cento delle posizioni ponderate in funzione del rischio ai sensi dell’articolo 12 capoverso 2 dell’ordinanza del 17 maggio 197220 sulle banche devono essere aggiunti i fondi propri necessari alla copertura dei rischi di mercato secondo l’articolo 12
 capoverso 5 dell’ordinanza sulle banche del 17 maggio 1972, nonché le
 deduzioni dai fondi propri secondo l’articolo 11d dell’ordinanza sulle banche del 17 maggio 1972.
 
-2 L’autorità di vigilanza può ammettere ulteriori adeguamenti dei fondi propri ai
+2 La FINMA può ammettere ulteriori adeguamenti dei fondi propri ai sensi del
 
-sensi del capoverso 1.
+capoverso 1.
 3 Tenuto conto degli ulteriori adeguamenti ai sensi del capoverso 2, i fondi propri
 
 secondo il capoverso 1 lettera a devono almeno corrispondere alle seguenti percentuali di fondi propri secondo il capoverso 1 lettera b:
@@ -3050,9 +3066,9 @@ capoverso 1 devono essere aumentati in modo da rispettare il limite inferiore.
 5 Il calcolo parallelo deve essere basato sulle posizioni del medesimo giorno di
 
 riferimento.
-6 L’autorità di vigilanza può stabilire limiti inferiori corrispondenti per le banche che
+6 La FINMA può stabilire limiti inferiori corrispondenti per le banche che applicano
 
-applicano per la prima volta dopo il 1° gennaio 2008 l’IRB o un approccio specifico
+per la prima volta dopo il 1° gennaio 2008 l’IRB o un approccio specifico
 all’istituto.
 Art. 125
 
@@ -3063,7 +3079,7 @@ Disposizioni transitorie
 naio 2007.
 2 Le banche devono osservare tali disposizioni al più tardi dal 1° gennaio 2008.
 
-18
+20
 
 RU 1995 253, 1998 16
 
@@ -3080,16 +3096,16 @@ dei fondi propri necessari.
 4 Fintanto che le banche non si saranno conformate specificatamente alla presente
 
 ordinanza si applicano fino al 31 dicembre 2007 le prescrizioni dell’ordinanza del
-17 maggio 197219 sulle banche.
+17 maggio 197221 sulle banche.
 5 Il passaggio alle nuove prescrizioni sui fondi propri e alle nuove prescrizioni sulla
 
-ripartizione dei rischi deve essere effettuato simultaneamente. L’autorità di vigilanza
-può autorizzare eccezioni.
+ripartizione dei rischi deve essere effettuato simultaneamente. La FINMA può
+autorizzare eccezioni.
 6 Le posizioni che al momento del passaggio alle nuove prescrizioni sulla ripartizio-
 
 ne dei rischi superano il limite massimo ai sensi dell’articolo 86 non possono essere
 ulteriormente aumentate. I superamenti devono essere eliminati entro due anni.
-7 L’autorità di vigilanza può prorogare i termini transitori su richiesta motivata.
+7 La FINMA può prorogare i termini transitori su richiesta motivata.
 
 Art. 126
 
@@ -3102,7 +3118,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-19
+21
 
 44
 
@@ -3438,7 +3454,7 @@ durata residua dei crediti > 3 anni
 
 Istituzioni comuni
 Istituzioni comuni delle banche, riconosciute
-dall’autorità di vigilanza
+dalla FINMA
 Impegni di versamento nei confronti del responsabile
 della garanzia dei depositi
 
@@ -3816,7 +3832,7 @@ durata iniziale dei crediti > 3 mesi
 
 Istituzioni comuni
 Istituzioni comuni delle banche, riconosciute
-dall’autorità di vigilanza
+dalla FINMA
 Impegni di versamento nei confronti del responsabile
 della garanzia dei depositi
 
@@ -4185,11 +4201,11 @@ AS-CH
 
 53
 
+24
+
+23
+
 22
-
-21
-
-20
 
 1.1
 No
@@ -4210,8 +4226,8 @@ Sono trattati in una borsa regolata
 
 AS-CH
 
-100 %21
-150 %22
+100 %23
+150 %24
 100 %
 150 %
 
@@ -4240,7 +4256,7 @@ conto dei titoli detenuti indirettamente per il
 tramite di quote in investimenti collettivi di
 capitale) costituisce una partecipazione
 qualificata ai sensi dell’articolo 3 capoverso 2
-lettera cbis della legge dell’8 novembre 193420
+lettera cbis della legge dell’8 novembre 193422
 sulle banche
 
 Classe di posizione titoli di partecipazione nonché quote in investimenti collettivi di capitale
@@ -4265,7 +4281,7 @@ bancario, finanziario e assicurativo
 
 54
 
-24
+26
 
 Sì
 No
@@ -4326,8 +4342,8 @@ AS-CH
 
 100 %
 
-–23
-–24
+–25
+–26
 
 AS-BRI
 
@@ -4345,7 +4361,7 @@ capitale
 
 1.3
 
-23
+25
 
 Titoli di partecipazione detenuti nel
 portafoglio di negoziazione, costituenti
@@ -4362,7 +4378,7 @@ O sui fondi propri
 
 55
 
-25
+27
 
 1.6
 
@@ -4379,7 +4395,7 @@ Credito
 
 AS-CH
 
-–25
+–27
 
 AS-BRI
 
@@ -4447,44 +4463,45 @@ Allegato 7
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 17 maggio 197226 sulle banche
+1. Ordinanza del 17 maggio 197228 sulle banche
 Art. 4 cpv. 2
-...
+…
 Titolo prima dell’art. 11
-...
+…
 Art. 11 a 14a
-...
+…
 Art. 18 cpv. 3
-...
+…
 Titolo prima dell’art. 21
 Abrogato
 Art. 21–22
 Abrogati
 
-2. Ordinanza del 2 dicembre 199627 sulle borse
+2. Ordinanza del 2 dicembre 199629 sulle borse
 Art. 22 cpv. 6
-...
+…
 Art. 29
-...
+…
 
-26
-27
+28
+29
 
-RS 952.02. Le modifiche qui appresso sono state inserite nell’O menzionata.
-RS 954.11. Le modifiche qui appresso sono state inserite nell’O menzionata.
+RS 952.02. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 954.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 57
 
 952.03
 
-3. Ordinanza del 2 dicembre 199628 sugli emolumenti della CFB
-Art. 12 cpv. 1, frase introduttiva e lett. i
-...
+Credito
 
-28
+3. Ordinanza del 2 dicembre 199630 sugli emolumenti della CFB
+Art. 12 cpv. 1, frase introduttiva e lett. i
+…
+
+30
 
 58
 
-RS 611.014. La modifica qui appresso é stata inserita nell’O menzionata.
-
-Credito
+[RU 1997 38, 2003 3701, 2006 4307 allegato 7 n. 3 5343. RU 2008 5343 art. 38 cpv. 1
+lett. a].
