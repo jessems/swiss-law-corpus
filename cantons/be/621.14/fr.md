@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.14"
 title: "Verordnung über die Besondere Rechnung der Universität"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/110991/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20685"
 format: "pdf"
 ---
@@ -85,6 +85,16 @@ domaines essentiels, le bénéfice ou la perte inscrits au bilan sont corrigés.
 
 définitif du bénéfice ou de la perte à reporter et sur les écritures de correction devant éventuellement être
 passées. Celles-ci sont présentées dans l’exercice suivant dans le cadre du rapport de gestion.
+Art. 4b [Introduit le 3. 9. 2008]
+3. Limitation du report
+1 Le montant définitif du bénéfice ou de la perte à reporter ne peut dépasser chaque année plus de dix
+
+pour cent du solde du budget approuvé au titre de la comptabilité financière et de la comptabilité
+analytique d’exploitation.
+2 Les postes du bilan concernant les attributions au compte «Réserves des domaines de l’enveloppe
+
+budgétaire» ne peuvent dépasser au total 20 pour cent du solde du budget approuvé au titre de la
+comptabilité financière et de la comptabilité analytique d’exploitation.
 Art. 5
 Système d’informations financières de l’Université (FIS UNI)
 1 La direction de l’Université élabore et gère son propre système d'informations financières (FIS UNI). Elle
@@ -121,6 +131,7 @@ sont établis conformément aux dispositions du manuel intitulé «Fachhandbuch 
 Fachkonzept», version 1.5 du 19 mars 2003, ainsi qu’aux consignes en matière de processus de la
 Direction des finances.
 Art. 9
+
 Calcul des marges contributives
 1 Les marges contributives sont calculées conformément au modèle de comptabilité analytique pour les
 
@@ -130,7 +141,6 @@ Elles sont classifiées selon le schéma de calcul joint en annexe.
 
 solde du niveau de marge contributive IX du groupe de produits «Université».
 Art. 10
-
 Compétences en matière d’autorisation de dépenses
 1 La direction de l’Université autorise les dépenses nécessaires à l’exploitation de l’Université comme suit:
 
@@ -158,6 +168,8 @@ dépenses aux unités internes de l’Université par voie de règlement.
 3 Les compétences ordinaires en matière d’autorisation de dépenses au sens de la Constitution cantonale
 
 et de la législation sur le pilotage des finances et des prestations s’appliquent aux investissements.
+[Teneur du 3. 5. 2006]
+
 Art. 11
 Recouvrement, exécution des paiements, gestion du patrimoine et conditions générales
 1 La direction de l’Université règle le recouvrement, l’exécution des paiements et la gestion du patrimoine
@@ -208,4 +220,4 @@ Modifications
 ROB 06–61 (art. 12); O sur le compte spécial de la Haute école pédagogique germanophone; en vigueur
 dès le 1. 1. 2006
 3.9.2008 O
-ROB 08–99; en vigueur dès le 1. 12. 2008
+ROB 08–99; en vigueur dès le 1. 12. 2008 et le 1. 1. 2009 (art. 4b)

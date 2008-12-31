@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.14"
 title: "Verordnung über die Besondere Rechnung der Universität"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/110991/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20685"
 format: "pdf"
 ---
@@ -86,6 +86,15 @@ bilanzierten Gewinns oder Verlusts.
 
 Gewinn oder Verlust und die sich allenfalls ergebenden Korrekturbuchungen. Diese werden im
 nachfolgenden Rechnungsjahr im Rahmen des Geschäftsberichts ausgewiesen.
+Art. 4b [Eingefügt am 3. 9. 2008]
+3. Limitierung des Übertrags
+1 Der definitiv zu übertragende Gewinn oder Verlust darf jährlich zehn Prozent des Saldos des
+
+genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht übersteigen.
+2 Die Bilanzpositionen der Einlagen im Konto «Rücklagen Globalbudgetbereiche » dürfen insgesamt
+
+zwanzig Prozent des Saldos des genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht
+übersteigen.
 Art. 5
 Finanzinformationssystem der Universität (FIS UNI)
 1 Die Universitätsleitung erstellt, unterhält und koordiniert ihr Finanzinformationssystem (FIS UNI). Sie
@@ -121,6 +130,7 @@ des Fachhandbuchs KLER-BR-Uni, Fachkonzept, Version 1.5 vom 19. März 2003, sowi
 Prozessvorgaben der Finanzdirektion geführt.
 Art. 9
 Deckungsbeitragsrechnung
+
 1 Die Deckungsbeitragsrechnung erfolgt gemäss dem Kostenrechnungsmodell vom 4. Oktober 2002 der
 
 Schweizerischen Universitätskonferenz (SUK) für universitäre Institutionen. Sie ist gemäss dem Ausweis
@@ -130,7 +140,6 @@ im Anhang dieser Verordnung zu gliedern.
 gemäss Artikel 55 Absatz 1 Buchstabe b FLG relevant.
 Art. 10
 Ausgabenbefugnisse
-
 1 Die Universitätsleitung bewilligt Ausgaben für den Betrieb der Universität wie folgt: [Absatz 1 Fassung
 
 vom 3. 5. 2006]
@@ -206,4 +215,4 @@ BAG 04–37, in Kraft am 1. 1. 2005
 über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule; BAG 06–61 (Art. 12),
 in Kraft am 1. 1. 2006
 3.9.2008 V
-BAG 08–99, in Kraft am 1. 12. 2008
+BAG 08–99, in Kraft am 1. 12. 2008 bzw. 1. 1. 2009 (Art. 4b)
