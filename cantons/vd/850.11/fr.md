@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/126717/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.05.2006 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -36,7 +36,7 @@ La loi a pour but de garantir l'accès à un encadrement médico-social de quali
 
 Sont réservées les législations sur la planification et le financement des établissements sanitaires d'intérêt public et des
 réseaux de soins (ci-après : LPFES) A, sur la santé publique (ci-après : LSP) B, créant un Organisme médico-social vaudois
-(ci-après : LOMSV) C, sur les mesures d'aide et d'intégration pour personnes handicapées (ci-après : LAIH) D.
+(ci-après : LOMSV), sur les mesures d'aide et d'intégration pour personnes handicapées (ci-après : LAIH).
 Art. 2
 Objet
 1
@@ -475,21 +475,20 @@ TITRE IV
 VOIES DE DROIT
 
 Art. 34
-Opposition
+Réclamation 2
 1
-Les décisions du département fondées sur la loi peuvent faire l'objet d'une opposition.
+Les décisions du département peuvent faire l'objet d'une réclamation.
 2
 
-L'opposition doit être écrite, brièvement motivée et adressée au département dans les 30 jours dès la notification de la
-décision.
+La loi sur la procédure administrative Aest applicable.
+
 Art. 35
-Recours
+Recours 1
 1
-Les décisions rendues sur opposition peuvent faire l'objet d'un recours au Tribunal des assurances dans les 30 jours dès
-leur notification.
+Les décisions rendues sur opposition peuvent faire l'objet d'un recours au Tribunal cantonal.
 2
 
-La loi sur la juridiction et la procédure administratives Aest applicable au surplus.
+…
 
 Art. 36
 Restitution de l'indu
@@ -579,7 +578,7 @@ Tableau des modifications ( LAPRAMS )
 850.11
 
 en vigueur
-Etat au 01.05.2006
+Etat au 01.01.2009
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
 du 24.01.2006
@@ -629,10 +628,14 @@ Etat
 Modification
 Abrogation
 
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -641,13 +644,51 @@ Art.
 
 Alinéa(s)
 
+850.11-03
+
 En vigueur le
-Inconnue
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 16.10.2009)
+
+historique
+
+ev le 01.01.2010
+
+(RA/FAO 04.12.2009)
+
+bloc le 06.10.2009
+Actes liés
+Art.
+1
+2
+4a
+34
+35
+
+Alinéa(s)
+2
+2
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
 
 850.11
 
@@ -662,14 +703,19 @@ du 24.01.2006
 Art. 1 lien vers article
 Comm. A : Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public
 et des réseaux de soins ( RSV 810.01)
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt public
+( RSV 810.01)
 Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. C : Loi du 05.12.1967 créant un Organisme médico-social vaudois ( RSV 801.11)
+Comm. C : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
 Comm. D : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
 417.51)
 
 Art. 4 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
+
+Art. 4a lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 7 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
@@ -697,7 +743,6 @@ Art. 14 lien vers article
 Comm. A : Code civil suisse 10.12.1907 (RS 210)
 
 Art. 16 lien vers article
-
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
@@ -738,12 +783,13 @@ Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide 
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 31 lien vers article
+
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
-Art. 35 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Art. 34 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 40 lien vers article
 Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
