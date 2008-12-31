@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "436.1"
 title: "Vollziehungsverordnung zum Tierschutzgesetz"
 lang: "de"
-version: "2006-07-15"
-source: "https://www.lexfind.ch/tolv/108403/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20434"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 3)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2011 – 14
 
 436.1
 §3
@@ -132,7 +132,7 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2011 – 14
 
 436.1
 §8
@@ -158,10 +158,10 @@ Die Kommission erstattet dem Kantonstierarzt jährlich einen Bericht
 über ihre Tätigkeit.
 § 10
 Kontrolltierärzte
-Die Kontrolltierärzte erfüllen die ihnen vom kantonalen Veterinäramt zugewiesenen Aufgaben.
+Die Kontrolltierärzte erfüllen die ihnen vom Kantonstierarzt4) zugewiesenen Aufgaben.
 § 11
 Zusammenarbeit
-Das Amt für Fischerei und Jagd4), die landwirtschaftliche Schule und die
+Das Amt für Fischerei und Jagd5), die landwirtschaftliche Schule und die
 landwirtschaftlichen Betriebsberater arbeiten in Belangen des Tierschutzes
 mit dem Kantonstierarzt zusammen.
 § 12
@@ -171,12 +171,12 @@ Den Aufsichts- und Vollzugsorganen ist auf Verlangen:
 a) Auskunft zu erteilen,
 b) Zutritt zu Tierhaltungs-, Tiertransport- und Tierversuchseinrichtungen zu
 gewähren,
-c) Einsicht in die nach der Tierschutzgesetzgebung zu führenden Unterlagen
-zu gewähren,
 Fassung gemäss eidg. Lebensmittelgesetzgebung.
 Fassung gemäss Änderung vom 24. Aug. 1992 (GS 24, 115).
 Fassung gemäss § 12 Abs. 5 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 4)
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
+5)
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 1)
 2)
@@ -185,6 +185,8 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 4
 
 436.1
+c) Einsicht in die nach der Tierschutzgesetzgebung zu führenden Unterlagen
+zu gewähren,
 d) das Untersuchen von Tieren zu gestatten.
 2
 Die Aufsichts- und Vollzugsorgane können polizeiliche Hilfe in Anspruch nehmen.
@@ -217,10 +219,7 @@ Strafbestimmungen
 1
 Wer dieser Verordnung zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes3) bestraft.
 2
-Strafbar ist auch die fahrlässige Tatbegehung. Strafbar macht sich insbesondere auch derjenige, der die Mitwirkung gemäss § 12 verveigert.
-§ 16
-Inkrafttreten
-Diese Verordnung tritt am 1. April 1985 in Kraft.
+Strafbar ist auch die fahrlässige Tatbegehung. Strafbar macht sich insbesondere auch derjenige, der die Mitwirkung gemäss § 12 verweigert.
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 BGS 162.1
 3)
@@ -229,7 +228,14 @@ BGS 311.1
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2011 – 14
+
+436.1
+§ 16
+Inkrafttreten
+Diese Verordnung tritt am 1. April 1985 in Kraft.
+
+6
 
 436.1
 Anhang
@@ -284,7 +290,7 @@ Fr. 45.– bis Fr. 145.–
 Fassung gemäss Änderung vom 11. Juli 2006 (GS 28, 747); in Kraft am 15. Juli 2006.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2011 – 14
 
 436.1
 m) Anordnung von Dopingkontrollen bei
