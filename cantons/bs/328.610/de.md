@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "328.610"
 title: "Verordnung betreffend die soziale Jugendzahnpflege"
 lang: "de"
-version: "1998-06-26"
-source: "https://www.lexfind.ch/tolv/13263/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3234"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Volkszahnklinik und der Schulzahnklinik in «Öffentliche Zahnkliniken BaselStad
 2)
 
 1
-1. 5. 2000 55
+1. 1. 2009 81
 
 328.610
 
@@ -121,8 +121,8 @@ nach Möglichkeit unter Ausschluss des Rechtsweges beigelegt werden.
 Ist eine Verständigung nicht möglich, so entscheidet eine aus drei Personen bestehende Schiedskommission. Diese wird bei Bedarf von der
 Vorsteherin bzw. dem Vorsteher des Sanitätsdepartements eingesetzt.
 Sie besteht aus einem Vertreter bzw. einer Vertreterin der Zahnärztegesellschaft Basel, dem Direktor bzw. der Direktorin der Öffentlichen
-Zahnkliniken sowie dem Departementssekretär bzw. der Departementssekretärin des Sanitätsdepartements, der bzw. die den Vorsitz
-innehat.
+Zahnkliniken sowie dem Generalsekretär bzw. der Generalsekretärin
+des Gesundheitsdepartements11), der bzw. die den Vorsitz innehat.
 2
 Die Kommission entscheidet nach Anhörung der Parteien. Gegen
 ihren Entscheid kann gemäss den Bestimmungen des Organisationsgesetzes an den Regierungsrat rekurriert werden.
@@ -141,10 +141,14 @@ Vorsteher des Sanitätsdepartementes Einsprache erheben. Gegen diesen Entscheid 
 
 10)
 
-§ 9 in der Fassung des RRB vom 18. 3. 1997 (wirksam seit 23. 3. 1997).
+§ 9 in der Fassung des RRB vom 18. 3. 1997 (wirksam seit 23. 3. 1997); Abs. 1
+geändert durch § 3 Ziff. 35 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit
+1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+11)
+§ 9 Abs. 1: Umbenennung «Sanitätsdepartement» in «Gesundheitsdepartement» durch RRB vom 21. 6. 2005 (wirksam seit 1. 7. 2005).
 
 3
-1. 5. 2000 55
+1. 1. 2009 81
 
 328.610
 
