@@ -3,126 +3,254 @@ jurisdiction: "BE"
 number: "153.012.1"
 title: "Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/125722/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/242745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22514"
 format: "pdf"
 ---
 
+1
+
 153.012.1
-22. März 2006
 
 Verordnung
-über das Arbeitsverhältnis der Anwaltspraktikantinnen und praktikanten und der Notariatspraktikantinnen und -praktikanten
-(Praktikantenverordnung, ANPV) [Titel Fassung vom 25. 10. 2006]
+über das Arbeitsverhältnis der Praktikantinnen und Praktikanten
+(Praktikantenverordnung, PAV)
+vom 03.09.2008 (Stand 01.01.2009)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+gestützt auf Artikel 17 und Artikel 79 des Personalgesetzes vom 16. September
+2004 (PG)1),
+auf Antrag der Finanzdirektion,
 beschliesst:
 
+1 Allgemeine Bestimmungen
 Art. 1
-Grundsatz
-1 Soweit keine andere Regelung besteht, gelten für die Anwaltspraktikantinnen und -praktikanten sowie
+Geltungsbereich
+1
+Diese Verordnung regelt das Anstellungsverhältnis von Praktikantinnen und
+Praktikanten auf Tertiärstufe, die in einer der Personalgesetzgebung unterstellten Organisationseinheit beschäftigt werden.
+2
 
-für die Notariatspraktikantinnen und -praktikanten, die ihr Praktikum nach der Verordnung vom 25. Oktober
-2006 über die Anwaltsprüfung (APV [BSG 168.221.1]) oder nach der Verordnung vom 25. Oktober 2006
-über die Notariatsprüfung (NPV [BSG 169.221]) bei einer Organisationseinheit des Kantons absolvieren,
-das Personalgesetz und seine Ausführungserlasse sinngemäss (Art. 2 Abs. 1 und 2 PG). [Fassung vom 25.
-10. 2006]
-2 Sie gelten als Aushilfen nach Artikel 3 Absatz 3 PG.
-
+Soweit dieser Verordnung keine Regelung entnommen werden kann, findet
+die Personalgesetzgebung Anwendung.
 Art. 2
-Anstellungsverhältnis
-Das befristete Anstellungsverhältnis für die praktische Ausbildung wird durch öffentlich-rechtlichen Vertrag
-begründet.
+Begriff Praktikum
+1
+Als Praktikum gilt die begleitete Einführung einer Praktikantin oder eines
+Praktikanten auf Tertiärstufe in den Berufsalltag sowie allenfalls die praktische
+Prüfungsvorbereitung.
+2
+
+Die Praktikantinnen und Praktikanten können während ihres Praktikums
+selbstständig Aufgaben erfüllen, werden dabei aber begleitet, ausgebildet und
+unterstützt.
+3
+
+Für jedes Praktikum ist eine Zielvereinbarung festzulegen.
+
 Art. 3
-Entschädigung
-Die Entschädigung setzt sich zusammen aus
-a
+Dauer und Beschäftigungsgrad
+1
+Das Praktikum dauert in der Regel zwischen zwei und zwölf Monaten.
+2
 
-dem Jahresgehalt,
+1)
 
-b
+Der Beschäftigungsgrad beträgt in der Regel mindestens 50 Prozent.
 
-der Betreuungszulage,
+BSG 153.01
+* Änderungstabellen am Schluss des Erlasses
+08-97
 
-c
+153.012.1
 
-der Kinderzulage.
+2
 
 Art. 4
-Beschäftigungsgrad
-1 Die Ansätze gelten für einen Beschäftigungsgrad von 100 Prozent.
-2 Der Anspruch auf die Entschädigungen richtet sich nach dem Beschäftigungsgrad.
-3 Abweichungen vom vertraglich vereinbarten Beschäftigungsgrad sind im Voraus für eine Mindestdauer
-
-von zwei Monaten festzulegen und können nur auf den Beginn eines Monats geändert werden.
+Ausbildungstage
+1
+Wenn Schulungstage ausserhalb des Praktikumsplatzes durch die Ausbildungsinstitution als integraler Bestandteil eines Praktikums definiert sind, dann
+sind diese durch den Praktikumsbetrieb als Arbeitszeit anzurechnen.
 Art. 5
-Monatsgehalt
-Die Praktikantinnen und Praktikanten werden während der Dauer des Praktikums mit 2'593.80 Franken
-brutto pro Monat entschädigt. Dieses Gehalt erhöht sich im Umfang der vom Regierungsrat gestützt auf
-Artikel 74 PG jeweils beschlossenen Teuerungszulage.
+Jahresgehalt
+1
+Die Praktikantinnen und Praktikanten werden während der Dauer des Praktikums wie folgt entschädigt (Angaben in Prozent der Gehaltsklasse 1 Grundgehalt, zzgl. 13. Monatsgehalt):
+Stufe
+
+ohne Berufserfahrung
+
+mittlere Berufserfahrung
+
+viel Berufserfahrung
+
+Vorstudienpraktikum
+
+47%
+
+50%
+
+60%
+
+Während des Bachelorstudiums
+
+62%
+
+65%
+
+70%
+
+Während des Masterstudiums bzw. mit Bachelorabschluss
+
+75%
+
+77%
+
+80%
+
+Masterabsolventin
+oder Masterabsolvent
+
+80%
+
+90%
+
+100%
+
+Das Personalamt erlässt nähere Bestimmungen.
 Art. 6
-
-Betreuungs- und Kinderzulage
-Betreuungs- und Kinderzulagen werden nach den Artikeln 83 bis 86 PG ausgerichtet.
-Art. 7
-Ferien
-1 Der Ferienanspruch beträgt 23 Tage [Fassung vom 28. 11. 2007] pro Kalenderjahr.
-2 Bei einer Anstellung von weniger als einem Jahr erfolgt die Berechnung anteilsmässig.
-
-Art. 8
 Gehaltsausrichtung bei Krankheit, Unfall und Geburt
-1 Bei Abwesenheit infolge von Krankheit oder Unfall wird höchstens ein Monatsgehalt ausgerichtet, sofern
+1
+Bei Abwesenheit infolge von Krankheit oder Unfall wird höchstens ein Monatsgehalt ausgerichtet, sofern der Vertrag für mehr als drei Monate abgeschlossen wurde oder das Arbeitsverhältnis mehr als drei Monate gedauert hat.
+2
 
-der Vertrag für mehr als drei Monate abgeschlossen wurde oder das Arbeitsverhältnis [Fassung vom 25.
-10. 2006] mehr als drei Monate gedauert hat.
-2 Anlässlich einer Geburt erfolgt die Gehaltsausrichtung gemäss Artikel 60 der Personalverordnung vom
+Anlässlich einer Geburt erfolgt die Gehaltsausrichtung gemäss Artikel 60 der
+Personalverordnung vom 18. Mai 2005 (PV)2).
+3
 
-18. Mai 2005 (PV [BSG 153.011.1]).
-3 Bei Abwesenheit infolge von Krankheit, Unfall oder Mutterschaftsurlaub wird das Gehalt längstens bis
+Das Gehalt wird in jedem Fall längstens bis zum Ablauf der Praktikumsdauer
+ausgerichtet.
+Art. 7
 
-zum Ablauf der Praktikumsdauer ausgerichtet.
-Art. 9
 Gehaltsausrichtung während des Militär-, Zivilschutz- und Zivildienstes
-1 Dauert das Praktikum bis zu drei Monaten, besteht während der Dienstleistung kein Anspruch auf das
+1
+Dauert das Praktikum bis zu drei Monaten, besteht während der Dienstleistung kein Anspruch auf das Gehalt.
+2)
 
-Gehalt.
-2 Dauert das Praktikum länger als drei Monate, wird das Gehalt gemäss den Artikeln 61 bis 73 PV
+BSG 153.011.1
 
-ausgerichtet, jedoch längstens bis zum Ablauf der Praktikumsdauer.
-Art. 10
-Unfallversicherung
-Während der Dauer des Praktikums besteht eine obligatorische Unfallversicherung gemäss den Artikeln
-184 bis 188 PV.
-Art. 11
+3
+
+153.012.1
+
+2
+
+Dauert das Praktikum länger als drei Monate, wird das Gehalt gemäss den
+Artikeln 61 bis 73 PV ausgerichtet, jedoch längstens bis zum Ablauf der Praktikumsdauer.
+Art. 8
 Pensionskasse
-Die Praktikantinnen und Praktikanten sind nach den Vorschriften des Gesetzes vom 30. Juni 1993 über
-die Bernische Pensionskasse (BPKG [BSG 153.41]) gegen die Risiken Alter, Tod und Invalidität versichert.
+1
+Die Praktikantinnen und Praktikanten werden nach den Vorschriften des Gesetzes vom 30. Juni 1993 über die Bernische Pensionskasse (BPKG) 3) in die
+Pensionskasse aufgenommen, sofern das Praktikum länger als drei Monate
+dauert und der Mindestjahreslohn gemäss BVG4) erreicht wird.
+2
+
+Praktikantinnen und Praktikanten werden grundsätzlich ab dem vollendeten
+17. Altersjahr bis zum 31. Dezember nach vollendetem 24. Altersjahr der Risikoversicherung zugewiesen.
+3
+
+Der Übertritt in die Rentenversicherung erfolgt auf den 1. Januar nach vollendetem 24. Altersjahr.
+Art. 9
+Stellenplan
+1
+Die Anstellung von Praktikantinnen und Praktikanten erfolgt ausserhalb des
+Stellenplans.
+Art. 10
+Arbeitszeugnis
+1
+Sofern das Praktikum mindestens drei Monate dauert, besteht Anspruch auf
+die Ausstellung eines Arbeitszeugnisses.
+
+2 Übergangs- und Schlussbestimmungen
+Art. 11
+Bestehende Verträge
+1
+Diese Verordnung ist mit ihrem Inkrafttreten ohne Weiteres auf alle bestehenden Anstellungsverträge mit Praktikantinnen und Praktikanten anwendbar.
 Art. 12
-Übergangsbestimmungen
-1 Das neue Recht findet Anwendung auf alle bestehenden Verträge.
-2 Bis zum 31. Dezember 2005 beträgt der Ferienanspruch 20 Arbeitstage pro Kalenderjahr.
+Aufhebung von bisherigem Recht
+1
+Folgende Erlasse und Beschlüsse werden aufgehoben:
+1.
+2.
+
+3)
+4)
+
+Verordnung vom 22. März 2006 über das Dienstverhältnis der Anwaltspraktikantinnen und -praktikanten und der Notariatspraktikantinnen und praktikanten (Praktikantenverordnung, ANPV) (BSG 153.012.1)
+Regierungsratsbeschluss 3919 vom 2. Oktober 1985 (Psychologie-praktika)
+Aufgehoben durch G vom 18. 5. 2014 über die kantonalen Pensionskassen; BSG 153.41
+SR 831.40
+
+153.012.1
+3.
+4.
+5.
+6.
+
+4
+
+Regierungsratsbeschluss 2710 vom 14. Juni 1989 (Sozialarbeiter- und Erzieher-Praktika)
+Regierungsratsbeschluss 2711 vom 14. Juni 1989 (Vorpraktika)
+Regierungsratsbeschluss 1613 vom 24. Mai 2000 (Praktika bei den Erziehungsberatungsstellen)
+Regierungsratsbeschluss 1248 vom 30. April 2003 (angehende Forstingenieure ETH).
 
 Art. 13
-Aufhebung eines Erlasses
-Die Verordnung vom 24. Mai 1995 über das Dienstverhältnis der Fürsprecher- und Notariatskandidatinnen
-und -kandidaten (BSG 153.012.1) wird aufgehoben.
-Art. 14
 Inkrafttreten
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 rückwirkend auf den 1. Juli 2005 in Kraft.
-2 Artikel 7 Absatz 1 tritt rückwirkend auf den 1. Januar 2006 in Kraft.
+1
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-Bern, 22. März 2006
+Bern, 3. September 2008
 
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-Anhang
-22.3.2006 V
-BAG 06–38, in Kraft am 1. 7. 2005 bzw. 1. 1. 2006
-Änderungen
-25.10.2006 V
-BAG 06–122, in Kraft am 1. 1. 2007
-28.11.2007 V
-Personalverordnung, BAG 08–10 (II.), in Kraft am 1. 3. 2008
+
+5
+
+153.012.1
+
+Änderungstabelle - nach Beschluss
+Beschluss
+03.09.2008
+
+Inkrafttreten
+01.01.2009
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+08-97
+
+153.012.1
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+03.09.2008
+
+Inkrafttreten
+01.01.2009
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+08-97
