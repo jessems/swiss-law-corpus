@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-11-02"
-source: "https://www.lexfind.ch/tolv/11789/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/11794/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,29 +56,74 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+IIbis Familienrecht6)
+Schutzmassregel6)
+§ 30a.7) Für die Anordnung der erforderlichen Schutzmassregeln gemäss § 71 des Gesetzes ist das Justiz- und Sicherheitsdepartement zuständig.
+
 III. Vormundschaftswesen mit Einschluss einiger Gebühren
 aus dem übrigen Familienrecht und aus dem Personenrecht
 1. Rechtshilfe
 
-§ 31.6) Bei Erbanfällen an hier vormundschaftsbedürftige oder bevormundete Personen hat das Erbschaftsamt oder der beurkundende
+§ 31.8) Bei Erbanfällen an hier vormundschaftsbedürftige oder bevormundete Personen hat das Erbschaftsamt oder der beurkundende
 Notar der Vormundschaftsbehörde unentgeltlich eine Inventarabschrift zuzustellen.
+
+1a. Zuständigkeiten9)
+
+a. entmündigung (EG § 85)
+§ 31a.10) Bei Abweisung der Aufhebung der Vormundschaft auf eigenes Begehren ist der Vorsteher des Departements für Wirtschaft, Soziales und Umwelt die zuständige Rekursinstanz.
+
+b. vorläufige entziehung der handlungsfähigkeit (EG § 89)
+§ 31b.11) Bei Verzögerungen des Entmündigungsverfahrens unter
+vorläufiger Entziehung der Handlungsfähigkeit hat der Vorsteher der
+Vormundschaftsbehörde dem Departement für Wirtschaft, Soziales
+und Umwelt Bericht über die Gründe mitzuteilen.
+
+c. verbeiständung (EG § 94a)
+§ 31c.12) Die Entscheidung gemäss § 94a des Gesetzes trifft das Departement für Wirtschaft, Soziales und Umwelt.
+6)
+
+Abschnittstitel IIbis und § 30a eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV
+vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+7)
+§ 30a: Siehe Fussnote 6.
+8)
+§§ 31, 32 Abs. 1 und 2 sowie 33 in der Fassung des RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
+9)
+Titel 1a samt §§ 31a–31c eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom
+9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+10)
+§ 31a: Siehe Fussnote 9.
+11)
+§ 31b: Siehe Fussnote 9.
+12)
+§ 31c: Siehe Fussnote 9.
+
+2
+
+Einführungsgesetz zum ZGB: V
+
+211.110
 
 2. Vermögensverwaltung
 
 a. verwahrung von wertsachen bei der
 vormundschaftsbehörde (EG § 96)
-§ 32.7) Hinterlegungspflichtige Wertsachen sind mit einem detaillierten Lieferschein bei der Kasse der Vormundschaftsbehörde einzureichen. Der Hinterleger erhält eine mit Doppelunterschrift gemäss Unterschriftsverzeichnis versehene Empfangsbescheinigung.
+§ 32.13) Hinterlegungspflichtige Wertsachen sind mit einem detaillierten Lieferschein bei der Kasse der Vormundschaftsbehörde einzureichen. Der Hinterleger erhält eine mit Doppelunterschrift gemäss Unterschriftsverzeichnis versehene Empfangsbescheinigung.
+1bis
+Bewilligungen zur Aufbewahrung in sichere Dritthand erteilt der
+Vorsteher des Departements für Wirtschaft, Soziales und Umwelt.
 2
 Rückzüge sind schriftlich unter Angabe des Grundes und genauer
 Bezeichnung der gewünschten Wertsachen anzumelden.
+
 b. verwahrung in dritthand (EG § 97)
-§ 33.8) Falls der Vormund keine Sicherheit geleistet hat, gilt folgendes:
+§ 33.14) Falls der Vormund keine Sicherheit geleistet hat, gilt folgendes:
 2
 Offene Depots sind zulässig; bei Sammelverwahrung muss dem Mündel Miteigentum gewahrt bleiben.
 3
@@ -90,36 +135,39 @@ Rückzüge dürfen nur aufgrund einer Einzelbewilligung der Vormundschaftsbehör
 Doppelunterschrift gemäss Unterschriftsverzeichnis zu versehen.
 
 c. verwendung der eingänge (ZGB Art. 401, EG § 97)
-§ 34.8a)
+§ 34.15)
 
-6)
+d. verabfolgung der zinsscheine
+§ 35.16)
 
-§§ 31–33 in der Fassung des RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
-§ 32: Siehe Fussnote 6.
-8)
-§ 33: Siehe Fussnote 6.
-8a)
+e. kontokorrent-, checkguthaben, depositen- und sparbücher
+§ 36.17)
+13)
+
+§ 32 Abs. 1 und 2: Siehe Fussnote 8. Abs. 1bis eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
+14)
+§ 33: Siehe Fussnote 8.
+15)
 § 34 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
-7)
+16)
+§ 35 gestrichen durch V vom 12. 8. 1980.
+17)
+§ 36 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
 
-2
+3
+1. 7. 2009 82
 
 211.110
 
-Einführungsgesetz zum ZGB: V
-
-d. verabfolgung der zinsscheine
-§ 35.9)
-
-e. kontokorrent-, checkguthaben, depositen- und sparbücher
-§ 36.10)
+Ergänzungserlasse zum Bundeszivilrecht
 
 3. Buch- und Rechnungsführung (EG § 111)
 
-§ 37.11) Die Vormundschaftsbehörde führt über die Bestände sämtlicher Mündelsdepots eine Depotbuchhaltung. Sie gibt dem Vormund
+§ 37.18) Die Vormundschaftsbehörde führt über die Bestände sämtlicher Mündelsdepots eine Depotbuchhaltung. Sie gibt dem Vormund
 Depotscheine ab, welche Doppelunterschrift gemäss Unterschriftsverzeichnis tragen.
 § 38. Für behördliche Tätigkeiten in Angelegenheiten des Personenund Familienrechts werden folgende Gebühren erhoben:
-I. Gebühren der Vormundschaftsbehörde12)
+I. Gebühren der Vormundschaftsbehörde19)
 1. a) Fr. 35.– bis Fr. 850.– für:
 – Abänderung gerichtlicher Entscheide über die elterliche Sorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – Anfechtung der Anerkennung der Vaterschaft . .
@@ -136,6 +184,20 @@ des Mündels . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 welche über die gewöhnliche Vermögensverwaltung hinausgehen . . . . . . . . . . . . . . . . . . . . . . . . . . .
 – Entscheid über Rekurse gegen die Handlungen
 des Vormundes, falls Rekurs unbegründet . . . . . .
+b) Fr. 65.– bis Fr. 1700.– für:
+– Abänderung gerichtlicher Entscheidungen über
+den persönlichen Verkehr . . . . . . . . . . . . . . . . . . . .
+– Bericht betreffend Gestaltung der Elternrechte;
+Intervention im Gerichtsverfahren . . . . . . . . . . . .
+– Weisungen und Anordnungen über den persönlichen Verkehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Kindesschutzmassnahmen . . . . . . . . . . . . . . . . . . .
+
+– Anordnung und Prüfung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen sowie von anderen Schutzmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+18)
+19)
+
+4
 
 ZGB Art.
 
@@ -151,34 +213,30 @@ ZGB Art.
 412
 419
 420 Abs. 1
+ZGB Art.
 
-9)
+134 Abs. 4
+144 Abs. 2,
+145 Abs. 2
+273 Abs. 2, 275
+146, 147, 307, 308,
+310, 311 Abs. 2,
+312, 313,
+315a Abs. 3,
+324 Abs. 1
 
-§ 35 gestrichen durch V vom 12. 8. 1980.
-§ 36 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
+318 Abs. 3,
+322 Abs. 2,
+324 Abs. 2
+
 § 37 in der Fassung des RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
-12)
 § 38 Abschn. I: Ziff. 1 und 8 in der Fassung des RRB vom 12. 5. 1992 (wirksam
 seit 17. 5. 1992); Ziff. 1 zudem geändert durch RRB vom 31. 8. 1999 (wirksam
 seit 1. 1. 2000); Ziff. 4, 5 und 6 in der Fassung des RRB vom 17. 10. 1995 (wirksam seit 1. 9. 1995, publiziert am 21. 10. 1995).
-10)
-11)
-
-3
-1. 10. 2008 80
 
 211.110
 
-Ergänzungserlasse zum Bundeszivilrecht
-b) Fr. 65.– bis Fr. 1700.– für:
-– Abänderung gerichtlicher Entscheidungen über
-den persönlichen Verkehr . . . . . . . . . . . . . . . . . . . .
-– Bericht betreffend Gestaltung der Elternrechte;
-Intervention im Gerichtsverfahren . . . . . . . . . . . .
-– Weisungen und Anordnungen über den persönlichen Verkehr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-– Kindesschutzmassnahmen . . . . . . . . . . . . . . . . . . .
-
-– Anordnung und Prüfung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen sowie von anderen Schutzmassnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Einführungsgesetz zum ZGB: V
 – Anordnung einer Beistandschaft zur Verwaltung
 des Kindesvermögens . . . . . . . . . . . . . . . . . . . . . . .
 – Anordnung einer Vormundschaft, Beiratschaft
@@ -196,21 +254,6 @@ Art. 421f. angeführten Geschäfte . . . . . . . . . . . . . .
 – Aufhebung einer Vormundschaft, Beiratschaft
 oder Beistandschaft . . . . . . . . . . . . . . . . . . . . . . . . .
 
-ZGB Art.
-
-134 Abs. 4
-144 Abs. 2,
-145 Abs. 2
-273 Abs. 2, 275
-146, 147, 307, 308,
-310, 311 Abs. 2,
-312, 313,
-315a Abs. 3,
-324 Abs. 1
-
-318 Abs. 3,
-322 Abs. 2,
-324 Abs. 2
 325
 368–372,
 392–395
@@ -238,13 +281,6 @@ und den dadurch verursachten Umtrieben zu bemessen.
 4. a) 1,75‰ vom Nominalwert bzw. vom Kurswert, wenn dieser höher als der Nominalwert ist, mindestens aber Fr. 60.–, pro Jahr für die Aufbewahrung von
 Wertschriften, wichtigen Dokumenten und dergleichen bei der Vormundschaftsbehörde.
 b) Eine zusätzliche Gebühr bis zu Fr. 500.– kann erhoben werden für vermehrte Umtriebe im Zusammenhang mit offenen Depots.
-
-4
-
-211.110
-
-Einführungsgesetz zum ZGB: V
-
 5. Folgende Promilleansätze pro Jahr für die Behandlung der laufenden, ordentlichen Geschäfte einer Vormundschaft, Beiratschaft oder Beistandschaft und
 die Prüfung der periodischen Rechenschaftsberichte und Schlussrechnungen
 der Vormünder, Beiräte und Beistände:
@@ -262,6 +298,14 @@ vom Vormund, Beirat oder Beistand effektiv verwaltet werden.
 Fr. 20.– bis Fr. 50.– für Bescheinigungen.
 7. Fr. 50.– bis Fr. 1000.– für:
 Aufwendige Berichte oder Auskünfte über Fragen aus dem Recht und der Praxis der Vormundschaftsbehörde ausserhalb eines laufenden Falles. Hält der
+
+5
+1. 7. 2009 82
+
+211.110
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 Adressat Gegenrecht, so kann die Vormundschaftsbehörde auf die Erhebung
 einer Gebühr ganz oder teilweise verzichten.
 8. a) Eine zusätzliche Gebühr bis zu Fr. 3400.–
@@ -270,66 +314,17 @@ Ziff. 1–7 genannten Fällen aussergewöhnlich beansprucht wird oder die
 Sache für den Betroffenen von besonderer Bedeutung ist.
 b) Eine spezielle Gebühr bis zu Fr. 3400.–
 kann auferlegt werden, wenn sich die Vormundschaftsbehörde mit ausserordentlichen Angelegenheiten zu befassen hat, ohne dass es zu einer vormundschaftlichen Massnahme kommt.
-II. Gebühren des Justizdepartements13)13a)
+II. Gebühren des Justiz- und Sicherheitsdepartements20)21)
 Fr. 35.– bis Fr. 850.– werden erhoben für:
-1. Entscheid betreffend Namensänderung13a) . . . . . . . .
-2.
-3. Adoptionsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Entscheid betreffend Bewilligung zur berufsmässigen Vermittlung von Kindern zur späteren Adoption
-5. Genehmigung einer Abfindungsvereinbarung . . . . .
-6. Entziehung der elterlichen Sorge . . . . . . . . . . . . . . . .
-7. Entscheid über Rekurse gegen die Vormundschaftsbehörde, in gebührenpflichtigen Angelegenheiten,
-falls unbegründet . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-ZGB Art.
-30
-
-EG §
+ZGB Art. EG §
+1. Entscheid betreffend Namensänderung21) . . . . . . . . . 30
 6
-
-268
-
+2.
+3. Adoptionsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . . 268
 43
-
-269c
-288
-311/313
-
+4. Entscheid betreffend Bewilligung zur berufsmässigen Vermittlung von Kindern zur späteren Adoption 269c
 44
-51
-
-420
-
-109
-
-13)
-
-§ 38 Abschn. II in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
-1992); Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1.
-1996), dadurch wurden die bisherigen Ziff. 2, 3 und 5–12 zu Ziff. 1–10; Ziff. 2
-aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam seit 1. 2. 2004, publiziert am 7. 2. 2004); Ziff. 6 geändert durch RRB vom
-31. 8. 1999 (wirksam seit 1. 1. 2000).
-13a)
-§ 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
-
-5
-1. 10. 2008 80
-
-211.110
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-8. Zustimmung zu den in diesem Artikel genannten
-Rechtshandlungen . . . . . . . . . . . . . . . . . . . . . . . . . . .
-9. Entscheid betreffend Amtsenthebung eines Vormundes oder über andere Massregeln . . . . . . . . . . . .
-
-422
-
-109
-
-445–447,
-449–450
-
+5.–9. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10. Ermächtigung zur Aufhebung einer altrechtlichen
 Kindesannahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . alt 269
 alt 44
@@ -337,32 +332,52 @@ In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
-III. Gebühren der Justizkommission14)
-Fr. 35.– bis Fr. 850.– werden erhoben für:
-1. Zustimmung zur Adoption eines Bevormundeten
-oder seitens eines Bevormundeten . . . . . . . . . . . . . . .
-
+III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt22)
+CHF 35 bis CHF 850 werden erhoben für:
 ZGB Art.
+1. Genehmigung einer Abfindungsvereinbarung . . . . . 288
+2. Entziehung der elterlichen Sorge . . . . . . . . . . . . . . . . 311/313
+3. Anordnung einer Familienvormundschaft und Bestellung eines Familienrates, Bestimmung der Sicherheiten, Aufhebung der Familienvormundschaft 363/366
+4. Entscheid über Rekurse gegen die Vormundschaftsbehörde, in gebührenpflichtigen Angelegenheiten,
+falls unbegründet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 420
+5. Zustimmung zu den in ZGB Art. 422 genannten
+Rechtshandlungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . 422
+6. Entscheid betreffend Amtsenthebung eines Vormundes oder über andere Massregeln . . . . . . . . . . . . 445-447,
+449-450
+7. Zustimmung zur Aufhebung der Annahme eines Bevormundeten an Kindesstatt oder zur Aufhebung
+der Kindesannahme seitens eines Bevormundeten . 269 (alt)
+20)
 
 EG §
+51
 
-265,
-422 Ziff. 1
-
-43
-
-2. Zustimmung zur Aufhebung der Annahme eines Bevormundeten an Kindesstatt oder zur Aufhebung der
-Kindesannahme seitens eines Bevormundeten . . . . . 269 (alt)
-44
-3. Anordnung einer Familienvormundschaft und Bestellung eines Familienrates, Bestimmung der Sicherheiten, Aufhebung der Familienvormundschaft . . . . . . . 363, 366
-4. Zustimmung zu den in diesem Artikel genannten
-Rechtshandlungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 422
 109
+
+§ 38: Abschn. II Titel geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom
+9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110);
+Abschn. II in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992);
+Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1. 1996),
+dadurch wurden die bisherigen Ziff. 2, 3 und 5–12 zu Ziff. 1–10; Ziff. 2 aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam seit
+1. 2. 2004, publiziert am 7. 2. 2004); Ziff. 6 geändert durch RRB vom 31. 8. 1999
+(wirksam seit 1. 1. 2000); Ziff. 5–9 aufgehoben durch den vorerwähnten § 3
+Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008.
+21)
+§ 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
+22)
+§ 38 Abschn. III in der Fassung von § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+6
+
+211.110
+
+Einführungsgesetz zum ZGB: V
+
 In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
-IV. Gebühren des Regierungsrates15)
+IV. Gebühren des Regierungsrates23)
 Fr. 200.– bis Fr. 2000.– werden erhoben für:
 Entscheide betreffend Änderung des Stiftungszweckes
 oder der Stiftungsorganisation sowie Zusammenlegung
@@ -379,26 +394,12 @@ bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
 
-14)
-
-§ 38 Abschn. III in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
-1992).
-15)
-§ 38 Abschn. IV in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
-1992).
-
-6
-
-Einführungsgesetz zum ZGB: V
-
-211.110
-
 IV. Sachenrecht
 1. Heimatschutz (EG § 176)
 
 a. pflanzenschutz
 a) Blumen und Sträucher
-§ 39. 16)
+§ 39. 24)
 b) Rechtes Rheinufer zwischen Verbindungsbrücke und
 Grenzacherhorn
 § 40. An dem rechten noch unüberbauten Rheinufer zwischen Verbindungsbahn und Grenzacherhorn dürfen am Terrain keine Veränderungen oder Verwendungen vorgenommen werden, welche den dortigen Pflanzenwuchs zu schädigen geeignet sind.
@@ -409,25 +410,29 @@ c) Bäume
 § 41. Zum Schutze besonders schöner Bäume kann der Regierungsrat die geeigneten Massnahmen ergreifen; er ist befugt, ihre Beseitigung, Verstümmelung oder sonstige Beeinträchtigung zu untersagen.
 Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind.
 
-b. stadtbildpflege und denkmalschutz17)
-§§ 42–47.18)
+23)
 
-16)
-
+§ 38 Abschn. IV in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
+1992).
+24)
 § 39 aufgehoben durch § 29 der V über den Natur- und Landschaftsschutz vom
 8. 9. 1998 (wirksam seit 8. 11. 1998, SG 789.110).
-Titel in der Fassung der V vom 22. 12. 1980.
-18)
-§§ 42–47 aufgehoben durch § 108 der Bau- und PlanungsV vom 19. 12. 2000
-(wirksam seit 1. 1. 2001).
-17)
 
 7
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+b. stadtbildpflege und denkmalschutz25)
+§§ 42–47.26)
+
+1a. Überwachung (EG § 200)27)
+
+§ 47.27) Zuständig für die Überwachung und Auslobung der Tilgung
+der Anleihensobligationen mit Gültsicherung und bei Seriengülten ist
+das Justiz- und Sicherheitsdepartement.
 
 2. Grundbuchrecht
 
@@ -436,21 +441,45 @@ a. veröffentlichung von eigentumseintragungen
 2
 Die Veröffentlichung ist gebührenfrei.
 
-b. anmeldepflicht von eigentumsübergängen19)
-§ 49.19)
+b. anmeldepflicht von eigentumsübergängen28)
+§ 49.28)
 
-c. aufsicht über das grundbuch- und vermessungsamt20)
-§ 50.20) Das Grundbuch- und Vermessungsamt wird zweimal im Jahr,
-und zwar das eine Mal durch den Vorsteher des Justizdepartements, das
-andere Mal durch ein Mitglied der Justizkommission, inspiziert.
+c. aufsicht über das grundbuch- und vermessungsamt29)
+§ 50.30) Das Grundbuch- und Vermessungsamt wird zweimal im Jahr,
+und zwar das eine Mal durch die Vorsteherin oder den Vorsteher des
+Bau- und Verkehrsdepartements, das andere Mal durch ein Mitglied
+der Grundbuch- und Vermessungskommission, inspiziert.
 2
-Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem Justizdepartement schriftlich einzureichen. Sie
-werden gebührenfrei erledigt.
+Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem Bau- und Verkehrsdepartement schriftlich einzureichen. Sie werden gebührenfrei erledigt.
 3
 Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht.
 
+25)
+
+Titel in der Fassung der V vom 22. 12. 1980.
+§§ 42–46 aufgehoben durch § 108 der Bau- und PlanungsV vom 19. 12. 2000
+(wirksam seit 1. 1. 2001).
+27)
+Titel 1a und § 47 eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+28)
+Abschn. B mit § 49 aufgehoben durch RRB vom 21. 2. 1912.
+29)
+Abschn. C in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
+30)
+§ 50 Abs. 1 und 2 in der Fassung von § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110); Abs. 3 in
+der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
+26)
+
+8
+
+Einführungsgesetz zum ZGB: V
+
+211.110
+
 d. grundbuchgebühren
-§ 51.21)
+§ 51.31)
 1. Allgemeines
 a) Minimal- und Maximalgebühr bei Promilleansätzen
 Die Gebühr wird mindestens vom Steuerwert berechnet, wenn sie
@@ -461,24 +490,6 @@ Der Wert bzw. Preis eines Grundstückes oder einer Pfandsumme
 wird für die Gebührenberechnung auf volle Tausend aufgerundet.
 c) Gesamthandsverhältnisse
 Bei Gesamthandsverhältnissen ist der Wert der internen Beteiligung massgebend.
-
-19)
-
-Abschn. B mit § 49 aufgehoben durch RRB vom 21. 2. 1912.
-Abschn. C mit § 50 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
-2003).
-21)
-§ 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
-2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
-2006).
-20)
-
-8
-
-Einführungsgesetz zum ZGB: V
-
-211.110
-
 d) Zuschlag
 Wenn eine Eintragung, Änderung oder Löschung auf mehr als
 einem Grundstück vorgenommen wird, so ist für jedes weitere
@@ -503,20 +514,25 @@ Handänderungen kraft Gütergemeinschaft sind bis zu deren gesetzlichen Höhe ge
 Für Änderungen am Grundeigentum, welche keine wirtschaftliche Handänderung beinhalten und ausschliesslich natürliche Personen betreffen, wird die Minimalgebühr erhoben.
 b) Stockwerkeigentum
 Begründung von Stockwerkeigentum: ¼‰ des Grundstückwertes
-einschliesslich des Wertes des zu errichtenden oder fertigzustellenden Gebäudes. Erfolgt die Begründung anlässlich einer Erbteilung, so ist letztere ebenfalls zu berechnen.
-Änderung von Stockwerkeigentum:
-Quotenänderung: ¼‰ des gemäss vorstehendem Absatz zu ermittelnden Wertes der betroffenen Stockwerkeigentumsparzellen.
-Änderung des Stockwerkeigentums infolge Begründung oder Löschung eines selbstständigen und dauernden Rechtes: ¼‰, maximal Fr. 200.–.
-Sonderrechtsänderung: Fr. 100.–.
-Aufhebung des Stockwerkeigentums: Fr. 200.–.
+einschliesslich des Wertes des zu errichtenden oder fertigzustellen31)
+
+§ 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
+2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
 
 9
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+den Gebäudes. Erfolgt die Begründung anlässlich einer Erbteilung, so ist letztere ebenfalls zu berechnen.
+Änderung von Stockwerkeigentum:
+Quotenänderung: ¼‰ des gemäss vorstehendem Absatz zu ermittelnden Wertes der betroffenen Stockwerkeigentumsparzellen.
+Änderung des Stockwerkeigentums infolge Begründung oder Löschung eines selbstständigen und dauernden Rechtes: ¼‰, maximal Fr. 200.–.
+Sonderrechtsänderung: Fr. 100.–.
+Aufhebung des Stockwerkeigentums: Fr. 200.–.
 c) Personen im Ausland
 Für die Behandlung von Geschäften gemäss Bundesgesetz über
 den Erwerb von Grundstücken durch Personen im Ausland ist
@@ -577,21 +593,21 @@ a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
 c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-§ 51a.22)
+§ 51a.32)
 
-22)
+32)
 
 § 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
 
 11
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-e. vermessungsgebühren23)
-§ 52.23) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
+e. vermessungsgebühren33)
+§ 52.33) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
 1. Absteckung und Stein- und Bolzensetzungen
 a) Absteckung von Bau- und Strassenlinien, Baufluchten, Grenzen
 für die erste Linie, pro Auftrag . . . . . . . . . . . . . . . .
@@ -638,7 +654,7 @@ k × Fr. 26.–
 Abgabe von georeferenzierten Gebäudeadressen . . . √k × Fr. 10.–
 Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
 
-23)
+33)
 
 12
 
@@ -646,15 +662,16 @@ Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
 des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1.
 2006, publiziert am 13. 5. 2006); Ziff. 3 Titel und lit. c in der Fassung des RRB
 vom 28. 10. 2008 (wirksam seit 2. 11. 2008); Abschnittstitel E sowie Ziff. 7 in der
-Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003); Ziff. 10 samt Titel in
-der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003) und lit. a und b geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
+2009, publiziert am 18. 3. 2009, SG 153.110).; Ziff. 10 samt Titel in der Fassung
+des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 Einführungsgesetz zum ZGB: V
 
 211.110
 
 3. Aus- und Weitergabe von Plänen und Geodaten im Rasterformat
-und Abgeltung von Reproduktions- und Urheberrechten23)
+und Abgeltung von Reproduktions- und Urheberrechten33)
 Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
 Auswertungen der amtlichen Vermessung, des Leitungskatasters sowie
 weiterer Geodaten richtet sich nach unten stehenden Tarifen.
@@ -700,7 +717,7 @@ I: Faktor für Informationsdichte
 A: Auflagenhöhe
 
 13
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
@@ -796,7 +813,7 @@ Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
 infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
@@ -859,8 +876,8 @@ Einführungsgesetz zum ZGB: V
 
 211.110
 
-7. Gebührenberechnung
-a) 24) Die Gebühren, welche nicht nach der Zeit berechnet werden,
+7.34) Gebührenberechnung
+a) 35) Die Gebühren, welche nicht nach der Zeit berechnet werden,
 beziehen sich auf den Stand vom 1. Januar 2002. Sie werden erhöht
 um einen Teuerungszuschlag, der sich nach der Vereinbarung über
 die «Honorarordnungen für Arbeiten in der amtlichen Vermessung, Ausgabe 1966» zwischen der Konferenz der kantonalen Vermessungsämter (KKVA) der IGS (Ingenieur-Geometer Schweiz –
@@ -868,9 +885,10 @@ Gruppe der Freierwerbenden des Schweizerischen Vereins für
 Vermessung und Kulturtechnik) mit Stand vom 1. Januar 2002
 (Anwendungsfaktor 428) richtet. Die aktuellen Tarife werden mit
 Kreisschreiben von der Eidg. Vermessungsdirektion den Kantonen mitgeteilt.
-Bei Änderungen des Anwendungsfaktors bestimmt das Justizdepartement den Zeitpunkt seines Inkrafttretens.
-b) 25) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze berechnet.
-Bei Änderungen der Stundenansätze bestimmt das Justizdepartement den Zeitpunkt ihres Inkrafttretens.
+Bei Änderungen des Anwendungsfaktors bestimmt das Bau- und
+Verkehrsdepartement den Zeitpunkt seines Inkrafttretens.
+b) 36) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze berechnet.
+Bei Änderungen der Stundenansätze bestimmt das Bau- und Verkehrsdepartement den Zeitpunkt ihres Inkrafttretens.
 c) Die Gebührensätze berücksichtigen keine Mehrwertsteuer. Untersteht eine Leistung der Mehrwertsteuer, so wird diese zum
 massgebenden Rechnungsbetrag hinzugezählt. Ebenso werden
 die Kosten für Porti, Verpackung und andere Auslagen hinzugerechnet.
@@ -883,18 +901,21 @@ gebührenpflichtige Verrichtung durch das Verhalten eines einzelnen
 Grundeigentümers bzw. Baurechtsberechtigten, oder durch den Zustand einer Liegenschaft veranlasst, so hat der betreffende Eigentümer
 bzw. Baurechtsberechtigte die Gebühr allein zu tragen.
 
-24)
+34)
 
+§ 52 Ziff 7 lit. a und b geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
+2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+35)
 § 52 Ziff. 7 lit. a: Massgeblich ist seit 1. 1. 2006 der durch das Eidgenössische Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005 der
 Eidgenössischen Vermessungsdirektion) genehmigte Anwendungsfaktor 443.
-25)
+36)
 § 52 Ziff. 7 lit. b: Massgeblich sind seit 1. 1. 2006 die durch das Eidgenössische
 Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005
 der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils geltende Honorartabelle liegt beim Grundbuch- und Vermessungsamt
 auf und kann dort eingesehen werden.
 
 17
-1. 10. 2008 80
+1. 7. 2009 82
 
 211.110
 
@@ -921,24 +942,39 @@ Zivilprozesse über Viehwährschaft sind als dringliche im Sinne der
 Zivilprozessordnung zu behandeln. Sie sollen binnen sechs Monaten
 seit Anhebung der Klage durch Haupturteil der letzten kantonalen Instanz erledigt werden.
 Zuständige Behörde für die Bewilligung berufsmässiger Ehe- oder Partnerschaftsvermittlung gemäss Art. 406c Abs. 1 OR (EG § 215a)
-§ 53a.26) Das Wirtschafts- und Sozialdepartement ist das für die Bewilligung und Aufsicht über die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland
-zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das
-Amt für Wirtschaft und Arbeit27) zur Verfügung.
+§ 53a.37) Das Departement für Wirtschaft, Soziales und Umwelt ist
+das für die Bewilligung und Aufsicht über die berufsmässige Ehe- oder
+Partnerschaftsvermittlung von Personen oder an Personen aus dem
+Ausland zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das Amt für Wirtschaft und Arbeit38) zur Verfügung.
+Handelsregister (EG § 217)39)
+§ 53b.39) Die Aufsicht über das Handelsregister obliegt dem Justizund Sicherheitsdepartement.
 
-VI. Schlusstitel des ZGB
-Gebühren für Beglaubigungen (EG 230)
-§ 54.28) Die Gebühr für notarialische Beglaubigungen wird durch das
-Notariatsgesetz bestimmt.
+37)
 
-26)
-
-§ 53a eingefügt durch RRB vom 31. 8. 1999 (wirksam seit 1. 1. 2000).
+§ 53a eingefügt durch RRB vom 31. 8. 1999 (wirksam seit 1. 1. 2000) und geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
+2009, publiziert am 18. 3. 2009, SG 153.110).
+38)
 Umbenennung «Kantonales Amt für Industrie, Gewerbe und Arbeit
 (KIGA)» in «Amt für Wirtschaft und Arbeit (AWA)» durch RRB vom 4. 11.
 2003 (wirksam seit 1. 1. 2004).
-28)
-§ 54 teilweise gestrichen durch V betreffend die Gebühren der Staatskanzlei
-vom 13. 12. 1935.
-27)
+39)
+§ 53b eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 18
+
+Einführungsgesetz zum ZGB: V
+
+211.110
+
+VI. Schlusstitel des ZGB
+Gebühren für Beglaubigungen (EG 230)
+§ 54.40) Die Gebühr für notarialische Beglaubigungen wird durch das
+Notariatsgesetz bestimmt.
+
+40)
+
+§ 54 teilweise gestrichen durch V betreffend die Gebühren der Staatskanzlei
+vom 13. 12. 1935.
+
+19
+1. 7. 2009 82
