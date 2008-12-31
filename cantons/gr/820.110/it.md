@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "it"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41334/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41340/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -301,7 +301,7 @@ Art.
 
 Imballaggi per bevande
 
-8 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali attua gli articoli 4 - 6 dell'ordinanza sugli
+8 L'Ufficio per la sicurezza delle derrate alimentari e la salute degli animali attua gli articoli 4–6 dell'ordinanza sugli
 
 imballaggi per bevande.
 Art.
@@ -309,14 +309,15 @@ Art.
 18
 
 Veicoli fuori uso
-
 1. Concetti
+
 1 Sono considerati veicoli i veicoli a motore ai sensi della legge federale sulla circolazione stradale 9 , nonché i veicoli non
 
 motorizzati come le biciclette ed i rimorchi.
 2 Sono considerati fuori uso i veicoli che non vengono più utilizzati in conformità alla loro destinazione. Sono considerati
 
 fuori uso anche i veicoli non più utilizzabili la cui risistemazione nello stato legale provocherebbe costi che superano il
+
 valore del veicolo sistemato .
 Art.
 
@@ -351,8 +352,8 @@ Art.
 21
 
 Catasto dei siti inquinati
-
 1. Obbligo di notifica
+
 I comuni notificano al Servizio siti inquinati da rifiuti e siti probabilmente inquinati che non sono ancora stati registrati nel
 catasto.
 Art.
@@ -433,6 +434,7 @@ Sussidi per il trasporto su lunga distanza dei rifiuti urbani
 
 stati prodotti nell'area di raccolta dell'impianto o se lo smaltimento nel rispettivo impianto avviene con il consenso del
 Governo.
+
 2 Se, insieme ai rifiuti urbani combustibili, viene trasportata una considerevole quantità di altri rifiuti, come ad esempio
 
 rifiuti edili o scarti di produzione del settore artigianale e industriale, il Governo decide in merito ad una riduzione
@@ -465,9 +467,11 @@ lunga distanza è avvenuto con la ferrovia.
 
 container, le tasse di smistamento, il trasferimento dalla Ferrovia retica alle Ferrovie federali svizzere e il trasporto di
 ritorno dei container vuoti.
-3 Il Governo decide su richiesta in merito alla computabilità dei costi di trasporto ferroviario su lunga distanza da altre
+3
 
-stazioni di carico.
+11 Il Dipartimento decide su richiesta in merito alla computabilità dei costi di trasporto ferroviario su lunga distanza da
+
+altre stazioni di carico.
 4 I costi per il carico e lo scarico dei rifiuti urbani nelle stazioni di carico e negli impianti di incenerimento non sono
 
 computabili.
@@ -525,7 +529,6 @@ lunga distanza di tutti i consorzi conformemente all'articolo 27 capoverso 2.
 
 pari all'80 percento dei sussidi presumibili.
 3 Il Servizio versa i sussidi sulla base del conteggio finale entro la fine di giugno dell'anno civile successivo.
-
 4 Qualora i sussidi cantonali presumibili superino i fondi messi a disposizioni dal Gran Consiglio nell'ambito del
 
 preventivo, l'aliquota di sussidio per l'anno in corso secondo il capoverso 1 viene ridotta in modo corrispondente.
@@ -551,35 +554,25 @@ Graduazione secondo capacità finanziaria, competenza e procedura di sovvenzione
 segue secondo la capacità finanziaria:
 gruppo di capacità finanziaria 1:
 
-8
-
-percento
+8 percento
 
 gruppo di capacità finanziaria 2:
 
-16
-
-percento
+16 percento
 
 gruppo di capacità finanziaria 3:
 
-24
-
-percento
+24 percento
 
 gruppo di capacità finanziaria 4:
 
-32
-
-percento
+32 percento
 
 gruppo di capacità finanziaria 5:
 
-40
+40 percento
 
-percento
-
-2 La competenza e la procedura di sovvenzione si conformano agli articoli 16 – 20 dell'ordinanza sui sussidi.
+2 La competenza e la procedura di sovvenzione si conformano agli articoli 16–20 dell'ordinanza sui sussidi.
 
 VI.
 Art.
@@ -600,7 +593,7 @@ sulla protezione dell'ambiente e sulla protezione delle acque.
 risultato della sua valutazione al comune; se necessario chiede che vengano posti oneri e condizioni.
 Art.
 
-32 11
+32 12
 
 2. Al di fuori della zona edificabile
 
@@ -615,16 +608,16 @@ Art.
 33
 
 Approvazione della licenza edilizia
-
 1. Notifica da parte del comune
+
 1 Qualora il rilascio di una licenza edilizia comunale necessiti dell'approvazione del Servizio (art. 13 cpv. 1, art. 25 cpv. 2,
 
-art. 42 cpv. 2, art. 48 cpv. 1 e art. 52 cpv. 2 LCPAmb 12 ), il comune trasmette al Servizio la documentazione relativa alla
+art. 42 cpv. 2, art. 48 cpv. 1 e art. 52 cpv. 2 LCPAmb 13 ), il comune trasmette al Servizio la documentazione relativa alla
 domanda di costruzione, nonché gli altri documenti necessari dopo aver ricevuto la domanda. È fatto salvo l'articolo 22.
 2 Eventuali opposizioni al progetto devono anch'esse essere presentate al Servizio, qualora concernano l'applicazione
 
 della legislazione federale sulla protezione dell'ambiente o sulla protezione delle acque.
-3 13 Se è inoltre necessaria una decisione EFZ, la documentazione deve essere inoltrata per il tramite dell'Ufficio per lo
+3 14 Se è inoltre necessaria una decisione EFZ, la documentazione deve essere inoltrata per il tramite dell'Ufficio per lo
 
 sviluppo del territorio.
 Art.
@@ -637,11 +630,11 @@ Art.
 
 per la comunicazione ai richiedenti e ad eventuali opponenti. Se è inoltre necessaria una decisione EFZ, il Servizio
 trasmette la sua decisione all'autorità competente per la decisione EFZ per l'inoltro al comune.
-
 2 Il comune comunica la decisione del Servizio di regola contemporaneamente alla licenza edilizia.
 3 Se un progetto necessita, oltre dell'approvazione del Servizio, di un'autorizzazione sulla base della legislazione
 
 federale sulla protezione delle acque o sulla protezione dell'ambiente, l'approvazione può essere rilasciata con questa
+
 autorizzazione.
 Art.
 
@@ -655,7 +648,7 @@ documentazione necessaria.
 2 La procedura per il rilascio dell'autorizzazione si orienta alle prescrizioni relative al rilascio di autorizzazioni in materia di
 
 diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente
-all'ordinanza cantonale sulla protezione delle acque 14 .
+all'ordinanza cantonale sulla protezione delle acque 15 .
 Art.
 
 36
@@ -700,8 +693,7 @@ Art.
 
 39
 
-2. Compensa
-zione delle spese di trasporto
+2. Compensazione delle spese di trasporto
 
 1 Il Cantone versa pro rata sussidi per compensare oneri particolarmente elevati per il trasporto di rifiuti urbani su lunga
 
@@ -712,9 +704,9 @@ Art.
 
 Entrata in vigore
 
-1 La presente ordinanza entra in vigore 15 con la legge d'introduzione alle legge federale sulla protezione dell'ambiente
+1 La presente ordinanza entra in vigore 16 con la legge d'introduzione alle legge federale sulla protezione dell'ambiente
 
-(Legge cantonale sulla protezione dell'ambiente, LCPAmb) del 2 dicembre 2001 16 .
+(Legge cantonale sulla protezione dell'ambiente, LCPAmb) del 2 dicembre 2001 17 .
 Appendice 1: impianti artigianali e industriali (art. 4 cpv. 1 lett. f)
 L'elenco seguente non è esaustivo. Anche altri impianti dai quali ci si devono attendere emissioni simili per genere e
 quantità, necessitano dell'approvazione del Servizio e devono essere notificati a quest'ultimo.
@@ -743,12 +735,14 @@ Impianto di piallatura
 Falegnameria
 Officina di verniciatura e di lucidatura
 
-Lavorazione di materie sintetiche Impianto per rivestimento a polverizzazione
+Lavorazione di materie sintetiche
+
+Impianto per rivestimento a polverizzazione
 Impianto di stampaggio ad iniezione
-Impianto per la produzione di materie sintetiche o di
-articoli di gomma
-Estrazione e lavorazione di
-pietre e terra
+Impianto per la produzione di materie sintetiche o di articoli di gomma
+
+Estrazione e lavorazione di pietre e
+terra
 
 Cava di pietra
 Impianto per la ghiaia
@@ -775,10 +769,9 @@ Cantieri di grandi dimensioni
 
 Energia
 
-Impianti per la produzione di biogas, gas di depurazione
-e simili
-Impianti per lo sfruttamento energetico di biogas, gas di
-depurazione e simili
+Impianti per la produzione di biogas, gas di depurazione e simili
+Impianti per lo sfruttamento energetico di biogas, gas di depurazione e
+simili
 
 Smaltimento dei rifiuti
 
@@ -786,8 +779,7 @@ Impianti di incenerimento dei rifiuti
 
 Commercio
 
-Stabilimenti per il commercio di nafta, diesel, benzina o
-di gas liquido
+Stabilimenti per il commercio di nafta, diesel, benzina o di gas liquido
 Impianti per il trasbordo di merci polverose
 
 Servizi
@@ -795,25 +787,21 @@ Servizi
 Forno per la pizza
 Officine per la verniciatura a spruzzo
 Autofficina
-Officina per la riparazione di altri veicoli a motore o altre
-macchine
+Officina per la riparazione di altri veicoli a motore o altre macchine
 Lavanderia chimica
 Pulizia cisterne
 Crematorio
 Ospedale
 
 Appendice 2: impianti di allevamento (art. 4 cpv. 1 lett. g)
-
-ALL'INTERNO DELLE ZONE EDIFICABILI
+All'interno delle zone edificabili
 Sono considerati impianti di allevamento che causano un considerevole inquinamento dell'aria gli impianti di allevamento
 con una capacità per un numero di animali totale tale da causare un valore di immissione di odori superiore a 4.
-
-AL DI FUORI DELLE ZONE EDIFICABILI
+Al di fuori delle zone edificabili
 Sono considerati impianti di allevamento che causano un considerevole inquinamento dell'aria gli impianti di allevamento
 con una capacità per un numero di animali totale tale da causare un valore di immissione di odori superiore a 6.
 Secondo le vigenti raccomandazioni della Stazione federale di ricerche in economia e tecnologia agricole di Tänikon
 sulle distanze minime da aziende di allevamento, l'immissione di odori viene misurata in base al numero di animali e dei
-
 fattori di immissione di odori per le diverse specie animali.
 Note finali
 1
@@ -858,24 +846,29 @@ RS 814.680
 
 11
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
+Testo giusta art. 1 n. 19 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC
+170.340; entrato in vigore il 1° gennaio 2009
 
 12
 
-CSC 820.100
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4301; entrato in vigore il 1° gen. 2007
 
 13
 
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
+CSC 820.100
 
 14
 
-CSC 815.200
+Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4302; entrato in vigore il 1° gen. 2007
 
 15
 
-Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002.
+CSC 815.200
 
 16
+
+Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002.
+
+17
 
 CSC 820.100
