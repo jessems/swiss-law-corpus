@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.511"
 title: "Verordnung über die Apotheken"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/2542/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/840"
 format: "pdf"
 ---
@@ -720,8 +720,7 @@ d) die vorübergehende Schliessung der Apotheke,
 e) den Entzug der Bewilligung zur Betriebsführung oder zur Berufsausübung,
 f) andere Massnahmen.
 2
-Gegen derartige Entscheide des Departements Gesundheit und Soziales
-kann innert 20 Tagen beim Regierungsrat Beschwerde geführt werden. 2)
+… 2)
 § 49
 Durch diese Verordnung werden aufgehoben:
 a) die Verordnung betreffend die Einrichtung, den Betrieb und die
@@ -741,12 +740,12 @@ Das Departement Gesundheit und Soziales wird mit dem Vollzug beauftragt. 4)
 gemäss Ziff. 37 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 385).
-2) Fassung gemäss Ziff. 37 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 385).
+2) Aufgehoben durch Ziff. 16. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 458).
 3) SAR 351.111; rückgängig gemacht durch Verordnung vom 22. Juni 1959 (nicht
 in der AGS publiziert).
-4) Fassung gemäss Ziffer 8 der Verordnung 2 über die Umsetzung der
+4) Fassung gemäss Ziff. 8 der Verordnung 2 über die Umsetzung der
 Regierungsreform vom 23. November 2005, in Kraft seit 1. Januar 2006 (AGS
 2005 S. 748).
 
