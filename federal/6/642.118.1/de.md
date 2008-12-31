@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Verordnung des EFD vom 10. Februar 1993 über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ bei der direkten Bundessteuer
 642.118.1
 
 (Berufskostenverordnung)1
-vom 10. Februar 1993 (Stand am 12. Dezember 2006)
+vom 10. Februar 1993 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19902
@@ -84,9 +84,11 @@ Fahrkosten
 
 Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen
 abgezogen werden.
-2 Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen ab-
+2 Bei
 
-ziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
+Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen
+abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
+
 3 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung
 
 objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den
@@ -118,10 +120,13 @@ bei durchgehender Schicht- oder Nachtarbeit.5
 als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine,
 einem Personalrestaurant oder einer Gaststätte des Arbeitgebers eingenommen
 werden kann.6
-3 Kein Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber bei der Be-
+3 Kein
 
-wertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich der Steuerpflichtige zu Preisen verpflegen kann, die unter
-diesen Bewertungsansätzen liegen.
+Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber bei der
+Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze
+unterschreitet oder wenn sich der Steuerpflichtige zu Preisen verpflegen kann, die
+unter diesen Bewertungsansätzen liegen.
+
 4 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
 sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 5
@@ -152,7 +157,8 @@ Art. 7
 
 lagen für Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates
 Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. als Pauschale nach Artikel 3 abgezogen werden. Vorbehalten bleiben der
-Nachweis höherer Kosten (Art. 4) sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 8).
+Nachweis höherer Kosten (Art. 4) sowie der Abzug der Weiterbildungs- und
+Umschulungskosten (Art. 8).
 2 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbs-
 
 tätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
@@ -225,17 +231,18 @@ Berufskostenverordnung
 
 Anhang11
 (Art. 3)
-Die Pauschalansätze nach Artikel 3 betragen ab dem Steuerjahr 2007:
+Die Pauschalansätze nach Artikel 3 betragen ab dem Steuerjahr 2009:
 Fahrkosten privater Fahrzeuge
 (Art. 5 Abs. 3)
 – Fahrräder,
-Motorfahrräder,
+Motorfahrräder und
+Motorräder mit gelbem
 im Jahr
-Kleinmotorräder12
-– Motorräder13
-pro Fahrkilometer14
+Kontrollschild
+– Motorräder mit weissem pro Fahrkilometer12
+Kontrollschild
 – Autos
-pro Fahrkilometer7
+pro Fahrkilometer12
 Mehrkosten für Verpflegung
 a. Bei auswärtiger Verpflegung
 bzw. Schicht- oder Nachtarbeit
@@ -254,14 +261,14 @@ b. Bei auswärtigem Wochenaufenthalt
 im Tag
 im Jahr
 im Tag
-– Gekürzter Abzug15
+– Gekürzter Abzug13
 im Jahr
 
 Fr.
 
 700.—
 –.40
-–.65
+–.70
 
 15.—
 3200.—
@@ -278,8 +285,8 @@ Fr.
 mindestens im Jahr
 höchstens im Jahr
 
-1900.—
-3800.—
+2000.—
+4000.—
 
 20 % der Nettoeinkünfte,
 mindestens im Jahr
@@ -292,22 +299,16 @@ Nebenerwerb
 (Art. 10)
 
 11
-
 12
+
 13
-14
 
-15
-
-Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673).
-Fassung gemäss Ziff. I der V des EFD vom 19. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3247).
-Hubraum bis 50 cm3, Kontrollschild mit gelbem Grund.
-Hubraum über 50 cm3, Kontrollschild mit weissem Grund.
-Vorbehalten bleibt Artikel 5 Absatz 4 (Abstufung im Verhältnis zur Fahrleistung,
+Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673). Fassung
+ge-mäss Ziff. I der V des EFD vom 21. Juli 2008 (AS 2008 4077).
+Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
 Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
 Verpflegung).
-Der gekürzte Abzug ist anzuwenden, wenn gemäss Artikel 6 Absatz 2 für eine der beiden
+Der gekürzte Abzug ist anzuwenden, wenn gemäss Art. 6 Abs. 2 für eine der beiden
 täglichen Hauptmahlzeiten nur ein halber Abzug zulässig ist.
 
 5
