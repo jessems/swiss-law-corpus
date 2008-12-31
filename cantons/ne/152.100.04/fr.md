@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département de l'économie publique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54809/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/54810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ décembre
 
 Règlement
 d'organisation du Département de l'économie
+
+Etat au
+er
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -51,12 +55,10 @@ Le département est autorité cantonale inférieure de surveillance des offices
 des poursuites et des faillites.
 Organisation
 
-Art. 2 Le département est composé d'un secrétariat général et de services et
-autres entités administratives regroupés par secteurs:
+Art. 23) Le département est composé d'un secrétariat général et de services
+et autres entités administratives regroupés par secteurs:
 a) secrétariat général;
 b) secteur économie et tourisme:
-–
-–
 –
 –
 –
@@ -65,21 +67,21 @@ b) secteur économie et tourisme:
 service de l'économie;
 service des poursuites et faillites;
 Evologia;
-Développement Economique du canton de Neuchâtel (DEN) Sàrl;
 Tourisme neuchâtelois;
-Réseau urbain neuchâtelois – RUN;
 
 FO 2007 No 96
 1)
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 
 1
 
 152.100.04
+– Réseau urbain neuchâtelois – RUN;
 c) secteur emploi:
-–
 –
 –
 –
@@ -87,7 +89,6 @@ c) secteur emploi:
 –
 
 service de l'emploi;
-service de l'inspection et de la santé au travail;
 Centre neuchâtelois d'intégration professionnelle;
 Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC);
 Caisse cantonale neuchâteloise de compensation (CCNC);
@@ -98,7 +99,7 @@ d) secteur agriculture et consommation:
 – service de la consommation et des affaires vétérinaires;
 e) secteur migrations:
 – service des migrations;
-– service du délégué aux étrangers.
+– service de la cohésion multiculturelle.
 Rapports de
 service
 
@@ -135,7 +136,7 @@ Secteur économie et tourisme
 Service de
 l'économie
 
-Art. 6
+Art. 64)
 
 1
 
@@ -144,20 +145,25 @@ Le service de l'économie a pour missions de:
 a) favoriser le développement du canton en participant à l’élaboration, la mise
 en œuvre et l’évaluation de ses politiques économique, touristique et
 régionale;
-b) promouvoir le rayonnement et les intérêts économiques du canton en
-participant à l’élaboration, la mise en œuvre et l’évaluation de sa politique
-extérieure;
-c) régler les conditions d’exploitation des établissements publics et l’exercice
-du commerce dans le canton;
+b) contribuer de manière significative au rayonnement et à la valorisation des
+intérêts économiques du canton en participant à l'élaboration, la mise en
+œuvre et l'évaluation de sa politique extérieure;
+c) favoriser un développement économique durable du canton;
 d) fournir aux autorités cantonales et communales, ainsi qu’à la collectivité
-dans son ensemble, des informations statistiques pertinentes.
+dans son ensemble, des informations statistiques pertinentes;
+4)
+
+2
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+152.100.04
+e) régler les conditions d'exploitation des établissements publics et l'exercice
+du commerce dans le canton.
 2
 
 Le registre du commerce relève administrativement du service de l'économie.
 
-2
-
-152.100.04
 Service des
 poursuites et
 faillites
@@ -179,25 +185,15 @@ Le Conseil d'Etat arrête les principales tâches et compétences du service.
 
 Evologia
 
-Art. 8 Evologia est un pôle de développement du secteur primaire voué à la
-formation et à la sensibilisation à la ferme et à la nature.
+Art. 85) Evologia est un pôle de développement du secteur primaire voué à la
+formation et à la sensibilisation à la terre et à la nature.
 
 Développement
 économique du
 canton de
 Neuchâtel
 
-Art. 9 Développement Economique du canton de Neuchâtel (DEN) Sàrl est
-une société à responsabilité limitée ayant pour missions de:
-a) promouvoir et soutenir l'économie du canton de Neuchâtel;
-b) soutenir le développement des sociétés endogènes de toute nature et en
-favoriser l'expansion dans toutes les régions du canton, en collaboration
-avec les services concernés de l'Etat de Neuchâtel;
-c) attirer des entreprises étrangères dans les domaines d'activités désignés et
-en favoriser l'implantation dans les régions désignées du canton, en
-collaboration avec les services concernés de l'Etat de Neuchâtel, pour
-participer au renouvellement et à la diversification du tissu économique
-cantonal.
+Art. 96)
 
 Tourisme
 neuchâtelois
@@ -226,21 +222,29 @@ d'agglomérations et de région.
 
 CHAPITRE IV
 Secteur emploi
-Service de l'emploi Art. 12
+Service de l'emploi Art. 127)
 
 Le service de l'emploi est chargé des missions suivantes:
 
-a) appliquer les législations fédérale et cantonale en matière d'assurancechômage;
+a) appliquer la législation en matière d'assurance-chômage et de protection de
+la santé des travailleurs;
 b) appliquer la législation de lutte contre le travail au noir et le jeu illicite;
-
-3
-
-152.100.04
 c) surveiller l'application des législations en matière de fondations et
 d'institutions de prévoyance professionnelle, d'allocations familiales et
 d'agences de placement et de location de services;
 d) exécuter les prescriptions de contrôle à l'égard des bénéficiaires de
 prestations de l'assurance-chômage;
+5)
+6)
+7)
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+3
+
+152.100.04
 e) favoriser le développement du canton en participant à l'élaboration, la mise
 en œuvre et l'évaluation de sa politique de l'emploi;
 f) alimenter, avec le service de l'économie, une réflexion intégrée de
@@ -277,32 +281,12 @@ mesures cantonales d'intégration professionnelle.
 Service de
 l'inspection et de
 la santé au travail
-
-Art. 13 1Le service de l'inspection et de la santé au travail est chargé de
-l'application de la législation en matière de protection de la santé des
-travailleurs.
-2
-
-A cet effet,
-
-a) il délivre des autorisations d'occuper temporairement des travailleurs la nuit,
-le dimanche ou en équipes;
-b) il se prononce sur les plans de construction, d'agrandissement ou de
-transformation de locaux de travail;
-c) il contrôle la durée du travail et du repos des conducteurs professionnels de
-véhicules automobiles;
-d) il examine les conditions de travail dans les entreprises et contrôle les
-mesures prises pour éviter les atteintes à la santé des travailleurs.
 Centre
 neuchâtelois
 d'intégration
 professionnelle
 
-Art. 14 Le Centre neuchâtelois d'intégration professionnelle (CNIP) a pour but
-la mise en place d'un outil d'aide à la réinsertion professionnelle (bilan,
-formation professionnelle, stages en production) destiné à des adultes peu ou
-pas qualifiés. Il développe ses prestations de requalification professionnelle
-dans les secteurs de l'industrie et de l'artisanat.
+Art. 138)
 
 Caisse cantonale
 neuchâteloise
@@ -313,9 +297,12 @@ autonome de droit public sans personnalité juridique chargé de l’application
 la législation sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité.
 
-4
+Art. 14 Le Centre neuchâtelois d'intégration professionnelle (CNIP) a pour but
+la mise en place d'un outil d'aide à la réinsertion professionnelle (bilan,
+formation professionnelle, stages en production) destiné à des adultes peu ou
+pas qualifiés. Il développe ses prestations de requalification professionnelle
+dans les secteurs de l'industrie et de l'artisanat.
 
-152.100.04
 2
 
 Son organisation fait l'objet d'un règlement spécial.
@@ -339,6 +326,13 @@ pour allocations familiales.
 
 Son organisation fait l'objet d'un règlement spécial.
 
+8)
+
+4
+
+Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+
+152.100.04
 Office de
 l'assuranceinvalidité
 
@@ -354,14 +348,14 @@ Secteur agriculture et consommation
 Service de
 l'agriculture
 
-Art. 18
+Art. 189)
 
 1
 
 Le service de l'agriculture est chargé des missions suivantes:
 
-a) appliquer la législation en matière d'améliorations foncières et gérer les
-domaines et terres agricoles de l'Etat;
+a) appliquer la législation en matière d'améliorations foncières et de droit
+foncier rural et gérer les domaines et terres agricoles de l'Etat;
 b) préparer, exécuter et coordonner les mesures fédérales et cantonales en
 matière d'approvisionnement économique;
 c) octroyer des conseils et le subventionnement en matière de construction et
@@ -369,9 +363,12 @@ d'équipement de fermes et gérer le crédit agricole et l'aide aux exploitation
 paysannes;
 d) exécuter la législation fédérale sur les paiements directs et écologiques;
 e) exécuter la législation fédérale en matière de protection des végétaux;
+ebis)exécuter la législation en matière de bail à ferme agricole;
 f) gérer le cadastre viticole et les droits de production en collaboration avec le
 service de l'aménagement du territoire;
-g) assurer la promotion des vins et des produits du terroir.
+g) assurer la promotion des dénominations de qualité, notamment des
+appellations d'origine contrôlées (AOC) et les indications géographiques
+protégées (IGP).
 2
 
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
@@ -382,6 +379,10 @@ Il gère et administre la Station viticole et l'Encavage de l'Etat qui a pour t�
 l'aménagement et la reconstitution du vignoble, la vulgarisation et les essais
 dans le domaine de la viti-viniculture, la gestion des vignes de l'Etat et la vente
 des vins de l'Etat.
+4
+
+L'office des vins et produits du terroir est rattaché administrativement au
+service de l'agriculture.
 Service de la
 consommation et
 des affaires
@@ -392,10 +393,6 @@ de l'application des législations fédérale et cantonale en matière de:
 a) protection des consommateurs dans les domaines de la sécurité
 alimentaire, des eaux de baignade, du contrôle de la vendange, de la
 vérification des poids et mesures et de la lutte contre les zoonoses;
-
-5
-
-152.100.04
 b) protection des animaux dans les domaines de la santé animale et du bienêtre animal;
 c) sécurité publique dans le domaine des chiens dangereux.
 2
@@ -403,6 +400,13 @@ c) sécurité publique dans le domaine des chiens dangereux.
 Il est l'organe cantonal de coordination des inspections dans les exploitations
 agricoles.
 
+9)
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+
+5
+
+152.100.04
 CHAPITRE VI
 Secteur migrations
 Service des
@@ -418,20 +422,21 @@ assurer la prise en charge sociale des requérants d'asile, des personnes
 admises provisoirement et des réfugiés bénéficiaires d'une autorisation de
 séjour ou d'une admission.
 
-Service du
-délégué aux
-étrangers
+Service de la
+cohésion
+multiculturelle
 
-Art. 21 Le service du délégué aux étrangers est chargé de l'application des
-législations fédérale et cantonale concernant l'intégration des étrangers ainsi
-que de la lutte contre le racisme, la xénophobie et les discriminations.
+Art. 2110) Le service de la cohésion multiculturelle est chargé de l'application
+des législations fédérale et cantonale concernant l'intégration des étrangers,
+de la lutte contre le racisme, la xénophobie et les discriminations ainsi que de
+toute action favorisant la cohésion multiculturelle.
 
 CHAPITRE VII
 Dispositions finales
 Abrogation
 
 Art. 22 Le règlement d'organisation du Département de l'économie publique,
-du 13 février 20023), est abrogé.
+du 13 février 200211), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -447,8 +452,10 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+10)
+11)
 
 6
 
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 FO 2002 N° 14
