@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126406/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Adopté le 19.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2008 (en vigueur)
+Adopté le 19.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 forestière
@@ -396,13 +396,12 @@ le 15 septembre et le 1er mai.
 
 Des dérogations peuvent être accordées par le département.
 
-3
-
-Les chablis peuvent être exploités en tout temps.
-
 921.01
 
 Forêts
+3
+
+Les chablis peuvent être exploités en tout temps.
 
 Art. 31
 Interdictions d'exploitation
@@ -770,6 +769,10 @@ Art. 62
 Triages (Art. 51 LFo) 5
 1
 Les coûts des triages forestiers sont supportés par les bénéficiaires.
+
+921.01
+
+Forêts
 2
 
 …
@@ -779,10 +782,6 @@ Les coûts des triages forestiers sont supportés par les bénéficiaires.
 La part des frais des triages communaux et intercommunaux à charge de l'Etat est fixée forfaitairement; le Conseil d'Etat
 arrête les règles de fixation du forfait, notamment pour la part relative aux forêts cantonales, privées et les tâches relevant
 de l'Etat.
-
-921.01
-
-Forêts
 4
 
 Dans les triages cantonaux, la part des frais de gestion à charge des communes et autres collectivités publiques
@@ -867,29 +866,28 @@ Les dispositions pénales de la loi fédérale sur les forêts Asont réservées
 La poursuite a lieu conformément à la loi sur les contraventions du 18 novembre 1969 B.
 
 Art. 69
-Exécution forcée (Art. 50 LFo)
+Exécution forcée (Art. 50 LFo) 7
 1
 Lorsque les mesures ordonnées en application de la présente loi ou de ses dispositions d'application ne sont pas exécutées,
 l'autorité compétente pourra y pourvoir d'office aux frais du responsable.
 2
-
-Ces frais sont arrêtés par l'autorité compétente, qui les communique au responsable avec indication des motifs et des voies
-de recours.
 3
 
-Une fois définitive, la décision sur les frais vaut titre ex¿cutoire au sens de l'article 80 de la loi fédérale sur la poursuite
+Ces frais sont arrêtés par l'autorité compétente.
+
+Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite
 pour dettes et la faillite A.
+
+921.01
+
+L. forestière
+
 Art. 70
 Hypothèque légale (Art. 50 LFo)
 1
 La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la
 présente loi est garantie par une hypothèque légale conformément aux dispositions de la loi vaudoise d'introduction du
 Code civil A.
-
-921.01
-
-L. forestière
-
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition de l'autorité
@@ -903,10 +901,10 @@ L'obligation de démolir des constructions illicites situées dans l'aire forest
 de droit public privilégiée dans la mesure où elle est inscrite au Registre foncier. L'inscription se fait sur réquisition du
 département.
 Art. 72
-Voies de recours (Art. 46 LFo)
+Voies de recours (Art. 46 LFo) 7
 1
-La procédure de recours contre les décisions prises en vertu de la présente loi est régie par la loi cantonale sur la
-juridiction et la procédure administratives A.
+La loi sur la procédure administrative Aest applicable aux recours contre les décisions rendues en application de la
+présente loi.
 
 TITRE VIII
 
@@ -937,7 +935,7 @@ Tableau des modifications ( LVLFo )
 921.01
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi forestière (LVLFo)
 du 19.06.1996
@@ -1019,8 +1017,8 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.05.2005
 
@@ -1037,8 +1035,8 @@ modif. en
 
 (RA/FAO 22.11.2005)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2006
 
@@ -1069,8 +1067,8 @@ Introduction
 
 (RA/FAO 25.07.2006)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2007
 
@@ -1093,9 +1091,13 @@ En vigueur le
 Etat
 Modification
 
+historique
+
 921.01-05
 
 modif. diff. le 24.10.2006 (RA/FAO 10.11.2006)
+
+ev le 01.01.2007
 
 EMPL :
 27.09.2006 am 4185
@@ -1105,6 +1107,9 @@ EMPL :
 
 2ème débat :
 03.10.2006 am 4424
+
+3ème débat :
+24.10.2006 pm 4490
 
 Art.
 44a
@@ -1135,20 +1140,15 @@ Alinéa(s)
 
 01.08.2007
 
-historique article
-
-ev le 01.01.2007
-
 (RA/FAO 16.01.2007)
-Actes liés
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 921.01-06
 
@@ -1180,7 +1180,11 @@ modif. en
 
 (RA/FAO 11.11.2008)
 
-historique article
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1191,16 +1195,39 @@ Art.
 Alinéa(s)
 2
 
+921.01-08
+
 En vigueur le
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Modification
 Modification
 
-historique article
-historique article
+(RA/FAO 26.01.2010)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+70
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LVLFo)
 
@@ -1285,6 +1312,7 @@ lien vers article
 
 Comm. A : Non publié au RSV
 Comm. B : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
+
 Art. 38
 
 lien vers article
@@ -1347,4 +1375,4 @@ Art. 72
 
 lien vers article
 
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
