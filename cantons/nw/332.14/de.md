@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.14"
 title: "Verordnung über den Schutz des Stansstaderriedes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65788/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12751"
 format: "pdf"
 ---
@@ -62,11 +62,12 @@ Das Schutzgebiet ist als Lebensraum seltener Pflanzen und Tiere sowie als Landsc
 Pflanzen- und Tierschutz
 
 Im Schutzgebiet sind verboten:
-1.
+1. 9
 
-das Verwenden von Pflanzenbehandlungsmitteln gemäss Anhang 4.3 der eidgenössischen Verordnung vom 9. Juni
-1986 über umweltgefährdende Stoffe (Stoffverordnung) 4 sowie Dünger, Dünger- und Bodenzusätze gemäss
-Anhang 4.5 der Stoffverordnung;
+das Ausbringen von Pflanzenschutzmitteln und Düngern gemäss den Anhängen 2.5 und 2.6 der
+eidgenössischen Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung,
+ChemRRV) 10 ;
 
 2.
 
@@ -129,13 +130,13 @@ Zonenspezifische Bestimmungen
 
 Kernzonen
 
-Zusätzlich zu den Verboten gemäss § 4-6 ist in der Kernzone das Betreten untersagt. Gestattet ist das Begehen zum
+Zusätzlich zu den Verboten gemäss § 4–6 ist in der Kernzone das Betreten untersagt. Gestattet ist das Begehen zum
 Zwecke der Pflege der Flächen und zum Unterhalt der bestehenden Anlagen und Bauten.
 § 8
 
 See- und Uferzone
 
-1 Zusätzlich zu den Verboten gemäss § 4-6 sind in der See- und Uferzone untersagt:
+1 Zusätzlich zu den Verboten gemäss § 4–6 sind in der See- und Uferzone untersagt:
 
 1.
 
@@ -147,9 +148,11 @@ das Befahren, Anlegen oder Ankern mit Wasserfahrzeugen (Booten oder anderen Schw
 2 Der private Schiffsverkehr für die Zu- und Wegfahrt zu Parzelle 371 bleibt gewährleistet.
 
 III.
-§ 9
 
 VOLLZUG UND VERFAHREN
+
+§ 9
+
 Direktion
 
 1 Der Vollzug dieser Verordnung obliegt der zuständigen Direktion.
@@ -203,7 +206,6 @@ Widerhandlungen gegen diese Verordnung werden gemäss Art. 69 des Heimatschutzge
 Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-
 2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 6 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere der Regierungsratsbeschluss
 Nr. 676 vom 26. April 1948.
@@ -240,3 +242,11 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A2006, 1705, A 2007, 5; 
 8
 
 heute Art. 46 Naturschutzgesetz, NG 331.1
+
+9
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009
+
+10
+
+SR 814.81
