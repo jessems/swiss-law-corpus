@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "840.11.2.5"
 title: "RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/134656/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/134664/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24152"
 format: "pdf"
 ---
 
-Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.03.2007 (en vigueur)
+Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 sur les conditions d'occupation des logements à loyers modérés
@@ -21,7 +21,7 @@ du 17 janvier 2007
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi sur le logement du 9 septembre 1975A
+vu la loi sur le logement du 9 septembre 1975 A
 vu le préavis du Département de l'économie
 arrête
 
@@ -38,7 +38,7 @@ Champ d'application, définition et principe
 1
 Le présent règlement régit les conditions d'occupation des logements construits ou rénovés avec l'aide à la pierre linéaire
 et dans le cadre de la mixité sociale au sens du règlement d'application de la loi sur le logement du 9 septembre 1975
-(ci-après : le règlement)A.
+(ci-après : le règlement) A.
 2
 
 Les logements prévus à l'alinéa 1 sont des logements à loyers modérés.
@@ -56,11 +56,11 @@ rénovés avec le concours de prêts à la création et à l'amélioration de lo
 
 Lorsque l'immeuble bénéficie d'une aide à la pierre dégressive, les locataires demeurent soumis aux dispositions du
 règlement du 24 juillet 1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des
-pouvoirs publics (RCOL)A.
+pouvoirs publics (RCOL) A.
 Art. 3
 Autorité compétente
 1
-Le service en charge du logement (ci-après : le service)A est l'autorité compétente pour statuer sur les candidatures des
+Le service en charge du logement (ci-après : le service) Aest l'autorité compétente pour statuer sur les candidatures des
 locataires des logements à loyers modérés ou les demandes d'autorisation de sous-location. Il prend les mesures qu'impose
 la modification de la situation des locataires et sous-locataires.
 2
@@ -76,19 +76,21 @@ Art. 4
 Location
 1
 Un logement à loyer modéré peut être loué :
-a. à une personne physique majeure ou à un ménage comprenant au moins une personne physique majeure;
-b. à titre exceptionnel, à une personne morale selon les articles 52 et suivants du Code civil suisseA, à charge pour
+a.
+b.
+
+à une personne physique majeure ou à un ménage comprenant au moins une personne physique majeure ;
+à titre exceptionnel, à une personne morale selon les articles 52 et suivants du Code civil suisse A, à charge pour
 celle-ci d'attribuer le logement à une personne ou à un groupe de personnes âgées, au sens de la législation
-fédérale sur l'assurance-vieillesse et survivantsB ou à un ou plusieurs étudiants ou apprentis majeurs pour autant
+fédérale sur l'assurance-vieillesse et survivants Bou à un ou plusieurs étudiants ou apprentis majeurs pour autant
 que ces personnes ou ces groupes de personnes remplissent les conditions d'occupation fixées dans le présent
 règlement.
+
 Art. 5
 Sous-location
 1
 La sous-location, complète ou partielle, d'un logement à loyer modéré est soumise à autorisation.
 2
-
-3
 
 L'autorisation est refusée :
 a. en cas de sous-location complète, lorsque le sous-locataire ne remplit pas les conditions d'occupation fixées
@@ -98,25 +100,31 @@ excèdent les limites des articles 6 et suivants ou que l'occupation du logement
 prévues à l'article 10 du règlement; il est précisé que le montant du sous-loyer à verser par le sous-locataire est
 compris dans le revenu du locataire.
 
-L'autorité compétente contrôle le loyer net du logement ou des chambres sous-loués. Celui-ci ne peut être modifié sans le
-consentement de ladite autorité.
-
 840.11.2.5
-4
 
 R. conditions d'occupation des logements à loyers modérés
-A
 
-L'article 262 du Code des obligations est réservé.
+3
+
+L'autorité compétente contrôle le loyer net du logement ou des chambres sous-loués. Celui-ci ne peut être modifié sans le
+consentement de ladite autorité.
+4
+
+L'article 262 du Code des obligations Aest réservé.
 
 Art. 6
 Revenu déterminant
 1
 Le revenu déterminant est égal au revenu total net selon chiffre 650 de la déclaration d'impôt et correspond :
-a. au revenu déterminant de la personne seule;
-b. à la somme des revenus déterminants de chaque personne formant le m¿nage;
-c. à l'addition des revenus déterminants des personnes formant le groupe au sens de l'article, 4 lettre b) du
+a.
+b.
+c.
+
+au revenu déterminant de la personne seule ;
+à la somme des revenus déterminants de chaque personne formant le ménage ;
+à l'addition des revenus déterminants des personnes formant le groupe au sens de l'article, 4 lettre b) du
 règlement.
+
 2
 
 Le service édite une directive applicable pour les cas particuliers où le revenu déterminant ne peut pas être établi sur la
@@ -141,13 +149,13 @@ Le revenu déterminant calculé selon l'article 6 du présent règlement ne doit
 Conseil d'Etat dans le barème établi en fonction du loyer net du logement sans les frais accessoires.
 2
 
-Les limites de revenu sont relevées de Fr. 3¿000.- par enfant pour lequel une allocation est versée et par personne à
-charge, à l'exception du conjoint, du partenaire enregistré ou de l'autre personne du couple.
+Les limites de revenu sont relevées de Fr. 3'000.- par enfant pour lequel une allocation est versée et par personne à charge,
+à l'exception du conjoint, du partenaire enregistré ou de l'autre personne du couple.
 Art. 8
 Limites de fortune
 1
 La fortune totale de la personne seule, du ménage ou du groupe, selon le chiffre 700 de la déclaration d'impôt, ne doit pas,
-en principe, dépasser Fr. 100¿000.-.
+en principe, dépasser Fr. 100'000.-.
 2
 
 Dans les cas de sous-location complète ou partielle, la règle de l'alinéa 1 est applicable.
@@ -189,26 +197,27 @@ principe, interdits.
 2
 
 L'application de la loi du 4 mars 1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitationA est réservée.
+d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation Aest réservée.
 Art. 12
 Dérogations
 1
 L'autorité compétente peut accorder, en fonction de son appréciation du marché et pour une période déterminée, des
 dérogations aux règles prévues aux articles 4 à 11 du règlement.
+
+840.11.2.5
+
+Logement en général
+
 Art. 13
 Règles communales spéciales
 1
 Si la situation locale justifie des mesures différentes de celles prévues dans le règlement, la commune peut édicter des
 prescriptions spéciales applicables sur l'ensemble du territoire communal, pour autant qu'elle participe pour les immeubles
 en cause à l'abaissement des loyers.
-
-840.11.2.5
-
-Logement en général
 2
 
 Les prescriptions communales peuvent compléter les règles cantonales ou se substituer à celles-ci, après avoir été
-approuvées par le chef du département en charge du logement (ci-après : le département)A.
+approuvées par le chef du département en charge du logement (ci-après : le département) A.
 3
 
 Le service veille à l'harmonisation des mesures prises par les communes d'une même agglomération ou d'une même
@@ -298,8 +307,13 @@ dans le mois qui suit la modification.
 
 Le bailleur communique à l'autorité compétente toutes les modifications au sens de l'alinéa premier qui sont portées à sa
 connaissance.
+
+840.11.2.5
+
+R. conditions d'occupation des logements à loyers modérés
+
 Art. 21
-Non respect des limites de revenu
+Non respect des limites de revenu 1
 1
 Lorsque le revenu du locataire, déterminé selon les articles 6 et 7, y compris le 1/10 de l'excèdent de la limite de la fortune
 prévue à l'article 8, dépasse de 20% la limite de revenu fixée dans le barème cantonal, les aides sont supprimées et le bail
@@ -308,23 +322,17 @@ est résilié.
 
 L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail au sens de
 l'alinéa 1.
-
-840.11.2.5
-
-R. conditions d'occupation des logements à loyers modérés
-
 3
 
 Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la
-suppression des aides. La hausse de loyer prend effet dans les 3 mois dès la notification de la hausse de loyer et pour la fin
-d'un mois.
+suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
 4
 
 Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de
 bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les
 termes usuels cantonaux.
 Art. 22
-Non respect du degré d'occupation
+Non respect du degré d'occupation 1
 1
 Pour les logements de 3 pièces et plus, lorsque le nombre d'occupants est inférieur de 1 par rapport au nombre de pièces
 déterminant, l'autorité compétente informe le locataire qu'il bénéficie du logement en dérogation aux règles de l'article 10
@@ -340,8 +348,7 @@ l'alinéa 2.
 4
 
 Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la
-suppression des aides. La hausse de loyer prend effet dans les 3 mois dès la notification de la hausse de loyer et pour la fin
-d'un mois.
+suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
 5
 
 Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de
@@ -349,29 +356,19 @@ bail agréée par le canton. La résiliation doit parvenir au locataire avant le
 termes usuels cantonaux.
 
 SECTION II
+Art. 23
+
+1
 
 DÉROGATIONS EN COURS DE BAIL
-
-Art. 23
-Prolongation de bail
-1
-Le locataire dont le bail a été résilié en application des articles 21 et 22 peut, dans les 30 jours dès la notification de la
-résiliation et par une requête motivée, demander à l'autorité compétente de conserver temporairement son logement,
-notamment si la situation du marché du logement ne lui permet pas de trouver à temps un autre logement.
-2
-
-L'autorité compétente peut autoriser la prolongation de bail pour une année.
-
-3
-
-Les dispositions du Code des obligationsA en matière de prolongation de bail sont réservées.
+…
 
 Art. 24
-Maintien des aides
+Maintien des aides 1
 1
-Lorsque le contrat de bail a été résilié en vertu de l'article 22 et que le locataire a déposé une requête de prolongation au
-sens de l'article 23, l'autorité compétente contrôle le respect des limites de revenu et de fortune et statue sur le maintien des
-aides pour une année au plus.
+Lorsque le contrat de bail a été résilié en vertu de l'article 22, que le locataire respecte les limites de revenu et de fortune
+et qu'il a déposé une requête de prolongation de bail, l'autorité compétente peut, sur requête du locataire, maintenir les aides
+pour une année au plus.
 Art. 25
 Sous-location
 1
@@ -388,7 +385,7 @@ Les décisions des offices communaux du logement qui agissent en vertu de l'arti
 d'un recours adressé à l'autorité dont ceux-ci dépendent dans les 20 jours dès leur communication.
 2
 
-La loi sur la juridiction et la procédure administrativesA est applicable par analogie.
+La loi sur la juridiction et la procédure administratives Aest applicable par analogie.
 
 Art. 27
 Décisions du service
@@ -423,15 +420,18 @@ Disposition finale
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mars 2007.
 
-840.11.2.5
-
 Tableau des modifications ( RCOLLM )
 
+840.11.2.5
+
 en vigueur
-Etat au 01.03.2007
+Etat au 01.01.2009
 
 Règlement sur les conditions d'occupation des logements à loyers
 modérés (RCOLLM)
+
+840.11.2.5-01
+
 du 17.01.2007
 
 (RA/FAO 06.02.2007)
@@ -440,9 +440,45 @@ ev le 01.03.2007
 
 (RA/FAO 06.02.2007)
 
+modif. en
+
+(RA/FAO 06.02.2009)
+
+ev le 01.01.2009
+
+(RA/FAO 06.02.2009)
+
+bloc le 28.01.2009
+Actes liés
+Art.
+21
+22
+23
+24
+
+Alinéa(s)
+3
+4
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Abrogation
+Modification
+
+historique
+historique
+historique
+historique
+
 840.11.2.5
 
 Tableau des commentaires (RCOLLM)
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -450,61 +486,55 @@ Règlement sur les conditions d'occupation des logements à loyers
 modérés (RCOLLM)
 du 17.01.2007
 Préambule
-Comm. A :
+Comm. A : Loi du 09.09.1975 sur le logement ( RSV 840.11)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement ( RSV 840.11.1)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés
+avec l'appui financier des pouvoirs publics ( RSV 840.11.2)
 
 Art. 3
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Service de l'économie, du logement et du tourisme
 
 Art. 4
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 5
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
+d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation ( RSV 840.15)
 
 Art. 13
 
 lien vers article
 
-Comm. A :
-
-Art. 23
-
-lien vers article
-
-Comm. A :
+Comm. A : Actuellement Département de l'intérieur
 
 Art. 26
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
