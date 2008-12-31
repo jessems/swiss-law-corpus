@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.10"
 title: "Loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58025/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/58026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10979"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ et de la loi fédérale sur l'assurance-invalidité
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
@@ -55,7 +55,7 @@ Le siège de la caisse est à Neuchâtel.
 
 Direction
 
-Art. 3
+Art. 34)
 
 1
 
@@ -63,14 +63,14 @@ La caisse est gérée par un directeur.
 
 2
 
-Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
-gestion et des comptes à l'intention du département compétent.
+Le directeur établit chaque année, sur préavis de la commission de gestion de
+la caisse, un projet de budget ainsi qu'un rapport de gestion et des comptes à
+l'intention du département compétent.
 Règlement
 
 Art. 4 Dans le cadre des prescriptions fédérales, le Conseil d'Etat édicte les
 dispositions particulières se rapportant au statut, à l'organisation et aux
 fonctions de la Caisse cantonale de compensation.
-
 FO 1993 No 80
 1)
 RS 831.10
@@ -78,6 +78,8 @@ RS 831.10
 RS 831.20
 3)
 RS 831.20
+4)
+Teneur selon L du 29 janvier 2008 (FO 2008 N° 11) avec effet au 1er janvier 2009
 
 1
 
@@ -95,9 +97,12 @@ sont soumis à la Confédération pour approbation.
 Surveillance du
 canton
 
-Art. 6 Le Conseil d'Etat exerce la surveillance sur les affaires administratives
-de la caisse qui ne sont pas soumises à la surveillance de la Confédération.
+Art. 65) 1La caisse est placée sous la surveillance du Conseil d'Etat, au nom
+duquel agit le département compétent.
+2
 
+Une commission de gestion, chargée de veiller au bon fonctionnement de la
+caisse, est nommée par le Conseil d'Etat.
 Remise de
 cotisation
 
@@ -162,6 +167,13 @@ Art. 12 1Dans l'exécution des tâches confiées conformément à la loi fédér
 l'office AI est soumis à la haute surveillance de la Confédération (art. 64 LAI) à
 laquelle il remet pour approbation les documents spécifiés dans la législation
 fédérale sur l'AI.
+5)
+
+2
+
+Teneur selon L du 29 janvier 2008 (FO 2008 N° 11) avec effet au 1er janvier 2009
+
+820.10
 2
 
 L'ensemble des textes législatifs édictés par le canton et relatifs à l'office AI
@@ -170,9 +182,6 @@ sont soumis à la Confédération pour approbation.
 
 La gestion de l'office AI est contrôlée périodiquement par l'Office fédéral des
 assurances sociales, en vue d'une application uniforme de la loi.
-2
-
-820.10
 Surveillance du
 canton
 
@@ -218,13 +227,17 @@ Nomination et
 statut du
 personnel
 
-Art. 16 1Le personnel de la caisse et celui de l'office AI sont nommés par le
-Conseil d'Etat et soumis aux dispositions légales régissant le statut des
-fonctionnaires et employés de l'Etat.
+Art. 166) 1Le personnel de la caisse et celui de l'office AI sont soumis aux
+dispositions légales régissant le statut de la fonction publique.
 2
 
-Ils ne font pas partie de l'effectif du personnel de l'Etat.
+Ils ne font pas partie du personnel de l'Etat.
 
+3
+
+Le Conseil d'Etat peut déléguer aux directions de la caisse et de l'office AI les
+compétences qui lui sont conférées par la loi sur le statut de la fonction
+publique.
 Coordination
 
 Art. 17 Le Conseil d'Etat peut désigner l'un des directeurs pour assurer la
@@ -232,12 +245,22 @@ coordination des activités des deux organismes.
 
 Voies de droit
 
-Art. 184) 1Les décisions de la Caisse de compensation peuvent, dans les
-trente jours dès leur notification, faire l'objet d'une opposition auprès de celleci.
+Art. 187) 1Les décisions de la Caisse de compensation peuvent, dans les
+trente jours dès leur notification, faire l'objet d'une opposition auprès de celle-ci.
 2
 
 Les décisions sur opposition et les décisions contre lesquelles la voie de
 l'opposition n'est pas ouverte, rendues par la Caisse de compensation, ainsi
+6)
+7)
+
+Teneur selon L du 29 janvier 2008 (FO 2008 N° 11) avec effet au 1er janvier 2009
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) avec effet rétroactif au 1er janvier
+2003 et L du 7 novembre 2007 (FO 2007 N° 86)
+
+3
+
+820.10
 que les décisions rendues par l'office AI, peuvent faire l'objet d'un recours dans
 les trente jours dès leur notification auprès du Tribunal administratif; il en est
 de même pour les décisions incidentes.
@@ -245,20 +268,11 @@ de même pour les décisions incidentes.
 
 Les articles 84 et 85bis LAVS, 69 LAI, ainsi que les compétences du tribunal
 arbitral prévu à l’article 14, demeurent réservés.
-
-4)
-
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) avec effet rétroactif au 1er janvier
-2003 et L du 7 novembre 2007 (FO 2007 N° 86)
-
-3
-
-820.10
 4
 
 La loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20005), et la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19796), s'appliquent pour le surplus.
+du 6 octobre 20008), et la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19799), s'appliquent pour le surplus.
 Poursuites
 pénales
 
@@ -301,7 +315,7 @@ d'exploitation.
 Couverture des
 charges
 
-Art. 227)
+Art. 2210)
 
 1
 
@@ -314,45 +328,45 @@ sont supportées par l'Etat.
 
 Les communes peuvent être tenues de verser des acomptes sur les dépenses
 de l'exercice en cours.
-Art. 238)
-Art. 23a9)
+Art. 2311)
+Art. 23a12)
 
+8)
+
+RS 830.1
+RSN 152.130
+10)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+11)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+12)
+Abrogé par L du 20 juin 2000 ( FO 2000 N° 49)
+9)
+
+4
+
+820.10
 CHAPITRE 6
 Dispositions finales
 Droits acquis
 
 Art. 24 1Les collaboratrices et collaborateurs du secrétariat AI et de l'office
 régional AI de réadaptation professionnelle en service au moment de l'entrée
-5)
-6)
-7)
-8)
-9)
-
-4
-
-RS 830.1
-RSN 152.130
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-Abrogé par L du 20 juin 2000 ( FO 2000 N° 49)
-
-820.10
 en vigueur de la présente loi ont droit à leur engagement à l'office AI et à leur
 nomination immédiate à leurs nouvelles fonctions avec garantie du montant du
 traitement qu'ils percevaient lors de cette entrée en vigueur.
 2
 
 Les articles 5, 10, 11 ainsi que 97 à 99 de la loi concernant le statut général
-du personnel relevant du budget de l'Etat, du 4 février 198110), sont réservés.
+du personnel relevant du budget de l'Etat, du 4 février 198113), sont réservés.
 Dispositions
 abrogées
 
 Art. 25 La présente loi abroge les dispositions suivantes:
 – la loi concernant l'introduction de la loi fédérale sur l'assurance-vieillesse et
 survivants et de la loi fédérale sur l'assurance-invalidité, du 26 octobre
-196511);
-– le règlement de la commission cantonale neuchâteloise de l'assuranceinvalidité, du 6 septembre 196212).
+196514);
+– le règlement de la commission cantonale neuchâteloise de l'assuranceinvalidité, du 6 septembre 196215).
 
 Entrée en vigueur
 
@@ -370,15 +384,21 @@ présente loi. Il fixe la date de son entrée en vigueur.
 
 Celle-ci interviendra toutefois au plus tard le 1er janvier 1995.
 
-Loi promulguée par le Conseil d'Etat le 30 mars 1994. L'entrée en vigueur est
-fixée avec effet au 1er janvier 1995.
+Loi promulguée par le Conseil d'Etat le 30 mars 1994.
+L'entrée en vigueur est fixée avec effet au 1er janvier 1995.
 
-10)
+La loi modifiant la loi d'application de la loi fédérale sur l'assurance-vieillesse et
+survivants et de la loi fédérale sur l'assurance-invalidité, du 29 janvier 200816),
+a été approuvée par le Département fédéral de l'intérieur le 26 novembre 2008.
+
+13)
 
 RLN VII 984; actuellement L du 28 juin 1996 (RSN 152.510)
 RLN III 611
-12)
+15)
 RLN III 229
-11)
+16)
+FO 2008 N° 11
+14)
 
 5
