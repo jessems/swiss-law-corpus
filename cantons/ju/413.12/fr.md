@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.12"
 title: "Loi concernant le fonds pour le soutien aux formations professionnelles"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50737/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9590"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ formations
 du 25 octobre 2006
 
 Le Parlement de la République et Canton du Jura,
-vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle1),
+vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle 1),
 vu la loi du 13 décembre 1990 sur la formation professionnelle2),
 arrête :
 
@@ -68,17 +68,15 @@ concerné.
 
 b) Subsidiarité
 
-2
+2 Les prestations du fonds sont subsidiaires à toute forme de financement.
 
-Les prestations du fonds sont subsidiaires à toute forme de financement.
 Elles peuvent intervenir en complément à un autre mode de financement.
 
 1
 
 413.12
-3
+3 Le fonds ne se substitue pas aux actions financées par les organisations du
 
-Le fonds ne se substitue pas aux actions financées par les organisations du
 monde du travail ni aux subventions fédérales et cantonales.
 Prestations du
 fonds
@@ -99,87 +97,86 @@ CHAPITRE II : Ressources
 Ressources
 
 Art. 6 1 Le fonds est alimenté par une contribution annuelle à la charge des
-employeurs assujettis à la loi sur les allocations familiales3) ou à la loi
-sur les allocations familiales dans l’agriculture4). La contribution est calculée
-sur la base des salaires déterminants pour l'assurance-vieillesse et
-survivants.
-2
+employeurs assujettis à la loi fédérale sur les allocations familiales (LAFam)3)
+ou à la loi fédérale sur les allocations familiales dans l’agriculture (LFA)4). La
+contribution est calculée sur la base des salaires déterminants selon la
+législation sur l'assurance-vieillesse et survivants.7)
+2 …8)
 
-Sont applicables les conditions d'assujettissement et d'exemption de la loi
-sur les allocations familiales, de la loi sur les allocations familiales dans
-l’agriculture et de leurs dispositions d'exécution.
 Taux de la
 contribution
 
 Art. 7 1 Le Gouvernement fixe le taux de la contribution tous les trois ans, par
 voie d'arrêté, sur proposition du conseil de direction du fonds.
-2
+2 Le taux de la contribution est déterminé en fonction des objectifs poursuivis
 
-Le taux de la contribution est déterminé en fonction des objectifs poursuivis
 et des besoins évalués par le conseil de direction du fonds.
+3 Il ne peut excéder 0,1% des salaires déterminants.
+4 Le changement du taux de la contribution ne peut intervenir qu'au premier
 
-3
-
+jour de l'année civile suivante.9)
 Obligation de
 renseigner de
 l'employeur et
 taxation d'office
 
-Il ne peut excéder 0,1% des salaires déterminants.
-
 Art. 8 1 L'employeur doit fournir tous les renseignements nécessaires
 notamment à l'assujettissement, à la fixation et à la perception de la
 contribution.
-2
-
-L'employeur qui, malgré sommation, n'a pas fourni les renseignements
-nécessaires à sa taxation est taxé d'office.
 
 2
 
 413.12
 
+2
+
+L'employeur qui, malgré sommation, n'a pas fourni les renseignements
+nécessaires à sa taxation est taxé d'office.
 Demeure de
 l'employeur
 
-Art. 9 L'employeur en retard dans le paiement de sa contribution est tenu au
-paiement des frais de rappel et de recouvrement ainsi que d'un intérêt
-moratoire dont le taux correspond à celui de l'intérêt moratoire en matière
-fiscale.
+Art. 97) 1 L'employeur en retard dans le paiement de sa contribution est tenu
+au paiement des frais de rappel et de recouvrement ainsi que d'un intérêt
+moratoire selon les modalités définies dans la législation sur l'assurancevieillesse et survivants.
+2
 
+Les dispositions de la législation fédérale sur l'assurance-vieillesse et
+survivants sont applicables par analogie à la perception et à la prescription
+des créances des caisses de compensation pour allocations familiales envers
+les employeurs.
 Organe de
 perception
 
-Art. 10 1 La contribution est perçue par la caisse d'allocations familiales à
-laquelle est affilié l'employeur concerné. L'Etat verse sa contribution
-directement au fonds.
-2
+Art. 10 1 La contribution est perçue par la caisse de compensation pour
+allocations familiales à laquelle est affilié l'employeur concerné. L'Etat verse
+sa contribution directement au fonds.7)
+2 …8)
+3 Les modalités relatives à la perception et au transfert au fonds des montants
 
-Pour les entreprises dispensées de l'obligation de s'affilier à une caisse
-d'allocations familiales, conformément à l'article 5 de la loi sur les allocations
-familiales3), la contribution est perçue par une caisse de leur choix ou, à
-défaut, par la Caisse cantonale d'allocations familiales.
-3
-
-Les modalités relatives à la perception et au transfert au fonds des montants
 prélevés sont fixées dans une ordonnance du Gouvernement.
 Compétences
 
-Art. 11 Les caisses d'allocations familiales sont compétentes pour :
-a) rendre les décisions de taxation;
+Art. 117) Les caisses de compensation pour allocations familiales sont
+compétentes pour :
+a) rendre des décisions de perception de la contribution;
 b) procéder au recouvrement des contributions;
 c) adresser les sommations aux employeurs qui ne remplissent pas leurs
 obligations.
 
 Indemnisation
 
-Art. 12 1 Les caisses d'allocations familiales sont indemnisées pour leur
-activité liée à l'exécution des tâches découlant de la présente loi.
-2
+Art. 127) 1 Les caisses de compensation pour allocations familiales sont
+indemnisées pour leur activité liée à l'exécution des tâches découlant de la
+présente loi.
+2 Le Gouvernement règle, par voie d'ordonnance, la manière dont les caisses
 
-Le Gouvernement règle, par voie d'ordonnance, la manière dont les caisses
-d'allocations familiales sont indemnisées. Il tient compte des montants
-encaissés ou du nombre d'encaissements effectués.
+de compensation pour allocations familiales sont indemnisées. Il tient compte
+des montants encaissés ou du nombre d'encaissements effectués.
+
+3
+
+413.12
+
 CHAPITRE III : Subventionnement
 Bénéficiaires
 potentiels
@@ -187,16 +184,10 @@ potentiels
 Art. 13 1 Peuvent demander prioritairement l'intervention du fonds les
 entreprises formatrices, privées et publiques pour leur personnel et le
 personnel enseignant, et les organisations du monde du travail.
-2
+2 L’octroi de prestations du fonds n’est toutefois possible que dans la mesure
 
-L’octroi de prestations du fonds n’est toutefois possible que dans la mesure
 où les employeurs concernés ont versé des contributions au fonds.
-3
-
-Le subventionnement direct de particuliers est également possible.
-3
-
-413.12
+3 Le subventionnement direct de particuliers est également possible.
 
 Conditions
 d'octroi
@@ -216,36 +207,29 @@ direction
 Art. 16
 fonds.
 
-1
+1 Le conseil de direction est l'organe de décision et de gestion du
 
-Le conseil de direction est l'organe de décision et de gestion du
+2 Il se compose de représentants de l'Etat, des associations patronales et des
 
-2
-
-Il se compose de représentants de l'Etat, des associations patronales et des
 syndicats.
+3 Il édicte les directives nécessaires quant à la prise en charge des actions
 
-3
-
-Il édicte les directives nécessaires quant à la prise en charge des actions
 liées au versement et au remboursement des prestations.
+4 Il prend ses décisions à la majorité.
+5 Le Gouvernement fixe la composition, les compétences et le fonctionnement
 
-4
-
-Il prend ses décisions à la majorité.
-
-5
-
-Le Gouvernement fixe la composition, les compétences et le fonctionnement
 de cet organe.
 Administration
 
 Art. 17 1 L'administration du fonds est assurée par un administrateur,
 rémunéré par les ressources du fonds.
-2
+2 L'administrateur est nommé par le Gouvernement sur proposition du conseil
 
-L'administrateur est nommé par le Gouvernement sur proposition du conseil
 de direction. Il est subordonné à ce dernier.
+
+4
+
+413.12
 
 3
 
@@ -259,14 +243,8 @@ fédérale sur la formation professionnelle1), assurant des prestations au moins
 équivalentes à celles prévues dans la présente loi, peuvent être reconnus par
 le Gouvernement. Ce dernier peut également reconnaître des fonds sectoriels
 de branches.
+2 Les fonds reconnus ont la compétence d'encaisser la contribution auprès
 
-4
-
-413.12
-
-2
-
-Les fonds reconnus ont la compétence d'encaisser la contribution auprès
 des employeurs affiliés à l'association professionnelle.
 3
 
@@ -275,29 +253,32 @@ inférieure à celle du fonds cantonal, ce dernier prélève une contribution
 complémentaire de sorte que le total soit équivalent à la contribution du fonds
 cantonal. Dans ce cas, l'employeur peut bénéficier des prestations du fonds
 cantonal en proportion des cotisations versées.
-4
+4 Les
 
-Les fonds reconnus remettent un rapport d'activité annuel au conseil de
+fonds reconnus remettent un rapport d'activité annuel au conseil de
 direction du fonds cantonal.
 CHAPITRE VI : Voies de droit et dispositions pénales
 Voies de droit
 
 Art. 19 1 Les décisions prises en vertu de la présente loi sont sujettes à
 opposition.
-2
+2 Les décisions sur opposition des caisses de compensation pour allocations
 
-Les décisions des caisses d'allocations familiales peuvent faire l'objet d'un
-recours, dans les trente jours, auprès de la Chambre administrative du
-Tribunal cantonal.
-3
+familiales peuvent faire l'objet d'un recours, dans les trente jours, auprès de la
+Chambre administrative du Tribunal cantonal.7)
+3 Les décisions sur opposition du conseil de direction sont sujettes à recours
 
-Les décisions sur opposition du conseil de direction sont sujettes à recours
 auprès du Gouvernement.
 Force exécutoire
 
-Art. 20 Les décisions des caisses d'allocations familiales passées en force
-sont assimilées à un jugement exécutoire au sens de l'article 80, alinéa 2, de
-la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite5).
+Art. 207) Les décisions des caisses de compensation pour allocations
+familiales passées en force sont assimilées à un jugement exécutoire au sens
+de l'article 80, alinéa 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour
+dettes et la faillite5).
+
+5
+
+413.12
 
 Disposition
 pénale
@@ -306,19 +287,13 @@ Art. 21 Est passible d'une amende l'employeur qui contrevient à la présente
 loi ou à des dispositions d'exécution, notamment en se soustrayant ou en
 tentant de se soustraire au paiement des contributions, en fournissant
 sciemment des renseignements faux ou incomplets, ou en refusant d'en
-fournir,.
+fournir.
 CHAPITRE VII : Dispositions finales
 
 Exécution
 
 Art. 22 1 Le Gouvernement est chargé de l'exécution de la présente loi.
-2
-
-Il édicte les dispositions d'exécution nécessaires.
-
-5
-
-413.12
+2 Il édicte les dispositions d'exécution nécessaires.
 
 Référendum
 
@@ -341,12 +316,24 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 5)
 6)
+7)
+
+8)
+
+9)
 
 RS 412.10
 RSJU 413.11
-RSJU 836.1
-RSJU 917.14
+RS 836.2
+RS 836.1
 RS 281.1
 1er janvier 2008
+Nouvelle teneur selon l'art. 26 de la loi du 25 juin 2008 portant introduction à la loi fédérale
+sur les allocations familiales (LiLAFam), en vigueur depuis le 1er janvier 2009 (RSJU
+836.1)
+Abrogé par l'art. 26 de la loi du 25 juin 2008 portant introduction à la loi fédérale sur les
+allocations familiales (LiLAFam), en vigueur depuis le 1er janvier 2009 (RSJU 836.1)
+Introduit par l'art. 26 de la loi du 25 juin 2008 portant introduction à la loi fédérale sur les
+allocations familiales (LiLAFam), en vigueur depuis le 1er janvier 2009 (RSJU 836.1)
 
 6
