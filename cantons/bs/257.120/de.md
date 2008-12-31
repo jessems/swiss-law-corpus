@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.120"
 title: "Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/13196/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3222"
 format: "pdf"
 ---
@@ -29,8 +29,7 @@ Strafprozessordnung als Behörden der Strafrechtspflege und als untersuchende Be
 Untersuchungsbeamtinnen und Untersuchungsbeamte,
 Revisorinnen und Revisoren,
 Untersuchungsassistentinnen und Untersuchungsassistenten;
-– detachierte Beamtinnen und detachierte Beamte des Polizei- und
-Militärdepartementes.
+– detachierte Beamtinnen und detachierte Beamte des Justiz- und Sicherheitsdepartementes.2)
 Delegation von Befugnissen
 § 2. Zur Vornahme folgender Amtshandlungen sind neben den
 Staatsanwältinnen und Staatsanwälten auch die akademischen Mitarbeiterinnen und akademischen Mitarbeiter, die Kriminalkommissärinnen und Kriminalkommissäre und die Untersuchungsbeamtinnen und
@@ -47,13 +46,14 @@ StPO);
 StPO).
 
 1)
+2)
 
 SG 257.100.
+§ 1 alinea 5 geändert durch § 3 Ziff. 30 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 5. 1998
-
-49
+1. 1. 2009 81
 
 257.120
 
