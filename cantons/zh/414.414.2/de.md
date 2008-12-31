@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.414.2"
 title: "Reglement betreffend den Erwerb von Zusatzausbildungen an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/132616/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23624"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Publikation
 § 7. Eine Zusatzausbildung für ein bestimmtes Fach wird durch- Durchführung
 geführt, wenn genügend Anmeldungen vorliegen. Über die Durchführung entscheidet die zuständige Departementsleitung.
 § 8. 1 Mit der Anmeldung wird eine Bearbeitungsgebühr von Kosten
-Fr. 50 fällig.
+Fr. 100 fällig.5
 1. 4. 09 - 64
 
 1
@@ -139,6 +139,8 @@ OS 64, 71.
 Vom Schulrat genehmigt am 28. Juni 2007.
 3 LS 414.10.
 4 LS 414.11.
+5 Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar
+2009.
 2
 
 1. 4. 09 - 64
