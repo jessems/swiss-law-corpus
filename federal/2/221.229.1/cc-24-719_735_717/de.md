@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Bundesgesetz vom 2. April 1908 über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG)"
 short: "VVG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 221.229.1
 
 (Versicherungsvertragsgesetz, VVG)1
-vom 2. April 1908 (Stand am 1. Januar 2008)
+vom 2. April 1908 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Vollziehung des Artikels 64 der Bundesverfassung2,3
@@ -226,7 +226,8 @@ Ergänzungs- und Ausführungserlasse zum OR
 3 Wird
 
 der Vertrag durch Kündigung nach Absatz 1 aufgelöst, so
-erlischt auch die Leistungspflicht des Versicherers für bereits eingetretene Schäden, deren Eintritt oder Umfang durch die nicht oder unrichtig angezeigte erhebliche Gefahrstatsache beeinflusst worden ist.
+erlischt auch die Leistungspflicht des Versicherers für bereits eingetretene Schäden, deren Eintritt oder Umfang durch die nicht oder
+unrichtig angezeigte erhebliche Gefahrstatsache beeinflusst worden ist.
 Soweit die Leistungspflicht schon erfüllt wurde, hat der Versicherer
 Anspruch auf Rückerstattung.
 
@@ -351,8 +352,8 @@ Annahme
 
 1 Stimmt der Inhalt der Police oder der Nachträge zu derselben mit den
 
-getroffenen Vereinbarungen nicht überein, so hat der Versicherungsnehmer binnen vier Wochen nach Empfang der Urkunde deren Berichtigung zu verlangen, widrigenfalls ihr Inhalt als von ihm genehmigt
-gilt.
+getroffenen Vereinbarungen nicht überein, so hat der Versicherungsnehmer binnen vier Wochen nach Empfang der Urkunde deren
+Berichtigung zu verlangen, widrigenfalls ihr Inhalt als von ihm genehmigt gilt.
 
 Fassung gemäss Art. 115 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982,
 in Kraft seit 1. Jan. 1984 (SR 837.0, 837.01).
@@ -671,18 +672,19 @@ Versicherers zu wahren, vorgenommen worden ist;
 
 wenn die Gefahrserhöhung durch ein Gebot der Menschlichkeit veranlasst worden ist.
 
-Versicherungsvertrag
-
-221.229.1
-
 4.
 
 wenn der Versicherer ausdrücklich oder stillschweigend auf
 den Rücktritt verzichtet hat, insbesondere wenn er, nachdem
-ihm die Gefahrserhöhung durch schriftliche Anzeige des Versicherungsnehmers zur Kenntnis gebracht worden ist, nicht
+ihm die Gefahrserhöhung durch schriftliche Anzeige des Ver-
+
+221.229.1
+
+Versicherungsvertrag
+
+sicherungsnehmers zur Kenntnis gebracht worden ist, nicht
 binnen 14 Tagen dem Versicherungsnehmer den Rücktritt vom
 Vertrage angezeigt hat.
-
 Art. 33
 Umfang
 der Gefahr
@@ -725,6 +727,10 @@ nach Artikel 61 des Versicherungsaufsichtsgesetzes vom 17. Dezember 200418 (VAG)
 
 bezahlte Prämie für die noch nicht abgelaufene Versicherungszeit
 zurückfordern.
+3 Tritt der Versicherungsnehmer von einem Lebensversicherungsver-
+
+trage zurück, so kann er das Deckungskapital zurückfordern.
+
 15
 16
 17
@@ -747,9 +753,6 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-3 Tritt der Versicherungsnehmer von einem Lebensversicherungsver-
-
-trage zurück, so kann er das Deckungskapital zurückfordern.
 4 Dem Versicherungsnehmer bleibt überdies der Anspruch auf Scha-
 
 denersatz gewahrt.
@@ -766,8 +769,7 @@ da die Konkurseröffnung bekannt gemacht worden ist.20
 dieses Gesetzes festgestellte Forderung geltend machen.
 3 Steht
 
-ihm aus der laufenden Versicherungsperiode ein Ersatzanspruch gegen den Versicherer zu, so kann er nach seiner Wahl
-entweder diesen Ersatzanspruch oder jene Forderung geltend machen.
+ihm aus der laufenden Versicherungsperiode ein Ersatzanspruch gegen den Versicherer zu, so kann er nach seiner Wahl entweder diesen Ersatzanspruch oder jene Forderung geltend machen.
 
 4 Überdies bleiben ihm Schadenersatzansprüche vorbehalten.
 
@@ -798,25 +800,24 @@ Art. 39
 Begründung des
 Versicherungsanspruches
 
-20
-
-12
-
 1 Der Anspruchsberechtigte muss auf Begehren des Versicherers jede
 
 Auskunft über solche ihm bekannte Tatsachen erteilen, die zur Ermittlung der Umstände, unter denen das befürchtete Ereignis eingetreten
 ist, oder zur Feststellung der Folgen des Ereignisses dienlich sind.
+2 Der Vertrag kann verfügen:
+
+20
+
+12
 
 Durch die Konkurseröffnung werden die zum Sicherungsfonds bzw. zum schweizerischen
 Versicherungsbestand gehörenden Versicherungen nicht aufgelöst (Art. 22 und 39 des BG
 vom 25. Juni 1930 über die Sicherstellung von Ansprüchen aus Lebensversicherungen
 inländischer Lebensversicherungsgesellschaften [BS 10 303]).
 
-221.229.1
-
 Versicherungsvertrag
 
-2 Der Vertrag kann verfügen:
+221.229.1
 
 1.
 
@@ -932,11 +933,19 @@ kündigt.26
 weder der Versicherer noch der Versicherungsnehmer vom
 Vertrage zurück, so haftet der Versicherer für die Folgezeit, wenn
 nichts anderes vereinbart ist, mit dem Restbetrage der Versicherungssumme.
+Art. 43
+
+Mitteilungen des
+Versicherers
 
 25
 26
 
 14
+
+Die Mitteilungen, die der Versicherer nach Massgabe dieses Gesetzes
+dem Versicherungsnehmer oder dem Anspruchsberechtigten zu machen
+hat, erfolgen gültig an die dem Versicherer bekannte letzte Adresse.
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
 (AS 2005 5245 5251; BBl 2003 3789).
@@ -947,14 +956,7 @@ Versicherungsvertrag
 
 221.229.1
 
-Art. 43
-Mitteilungen des
-Versicherers
-
-Die Mitteilungen, die der Versicherer nach Massgabe dieses Gesetzes
-dem Versicherungsnehmer oder dem Anspruchsberechtigten zu machen
-hat, erfolgen gültig an die dem Versicherer bekannte letzte Adresse.
-
+Art. 44
 Mitteilungen
 des Versicherungsnehmers
 oder Anspruchsberechtigten;
@@ -962,7 +964,6 @@ Meldestellen
 
 1 Der Versicherer ist verpflichtet, für alle Mitteilungen, die ihm nach
 
-Art. 44
 Massgabe des Vertrages oder dieses Gesetzes gemacht werden müssen, mindestens eine inländische Meldestelle zu bezeichnen und dem
 Versicherungsnehmer, sowie dem Anspruchsberechtigten, der seine
 Rechte beim Versicherer schriftlich angemeldet hat, zur Kenntnis zu
@@ -996,6 +997,22 @@ Prämienzahlung gilt nicht als unverschuldet.
 
 der Versicherung an die Beobachtung einer Frist knüpft, ist der Versicherungsnehmer oder der Anspruchsberechtigte befugt, die ohne
 Verschulden versäumte Handlung sofort nach Beseitigung des Hindernisses nachzuholen.
+Art. 46
+Verjährung und
+Befristung
+
+27
+28
+
+1 Die Forderungen aus dem Versicherungsvertrage verjähren in zwei
+
+Jahren nach Eintritt der Tatsache, welche die Leistungspflicht begründet. Artikel 41 des Bundesgesetzes vom 25. Juni 198227 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bleibt vorbehalten.28
+
+SR 831.40
+Fassung gemäss Ziff. 3 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
+Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985
+(SR 831.40, 831.401 Art. 1 Abs. 1).
 
 15
 
@@ -1003,14 +1020,6 @@ Verschulden versäumte Handlung sofort nach Beseitigung des Hindernisses nachzuh
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Art. 46
-Verjährung und
-Befristung
-
-1 Die Forderungen aus dem Versicherungsvertrage verjähren in zwei
-
-Jahren nach Eintritt der Tatsache, welche die Leistungspflicht begründet. Artikel 41 des Bundesgesetzes vom 25. Juni 198227 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bleibt vorbehalten.28
 2 Vertragsabreden, die den Anspruch gegen den Versicherer einer kür-
 
 zern Verjährung oder einer zeitlich kürzern Beschränkung unterwerfen, sind ungültig. Vorbehalten bleibt die Bestimmung des Artikels 39
@@ -1035,25 +1044,34 @@ Alters- und
 Hinterlassenenversicherung
 (AHV)
 
-27
-28
-
 29
 
 30
 31
 32
 33
+34
+35
 
 16
 
-Dem Versicherungsaufsichtsgesetz vom 17. Dezember 200432 unterstehende private Versicherungsunternehmen sind nur berechtigt, die
-Versichertennummer der AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 194633 über die Alters- und Hinterlassenenversicherung für die Durchführung der privaten Zusatzversicherungen im Rahmen der Krankenversicherung oder der Unfallversicherung systematisch zu verwenden, wenn sie:
+Dem VAG32 unterstehende private Versicherungsunternehmen sind
+nur berechtigt, die Versichertennummer der AHV nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 194633 über die
+Alters- und Hinterlassenenversicherung für die Durchführung der
+privaten Zusatzversicherungen im Rahmen der Krankenversicherung
+oder der Unfallversicherung systematisch zu verwenden, wenn sie:
+a.
 
-SR 831.40
-Fassung gemäss Ziff. 3 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985
-(SR 831.40, 831.401 Art. 1 Abs. 1).
+die in Artikel 12 Absatz 2 des Bundesgesetzes vom 18. März
+199434 über die Krankenversicherung (KVG) vorgesehenen
+Zusatzversicherungen zur sozialen Krankenversicherung anbieten;
+
+b.
+
+nach Artikel 68 Absatz 2 des Bundesgesetzes vom 20. März
+198135 über die Unfallversicherung (UVG) im Register der
+UVG-Versicherer eingetragen sind und die Zusatzversicherungen zum UVG anbieten.
+
 Eingefügt durch Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom 23. Juni 1978
 [AS 1978 1836]. Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit
 1. Jan. 2006 (AS 2005 5245 5251; BBl 2003 3789).
@@ -1061,21 +1079,12 @@ SR 272
 Eingefügt durch Anhang Ziff. 2 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501).
 SR 961.01
 SR 831.10
+SR 832.10
+SR 832.20
 
 Versicherungsvertrag
 
 221.229.1
-
-a.
-
-die in Artikel 12 Absatz 2 des Bundesgesetzes vom 18. März
-199434 über die Krankenversicherung vorgesehenen Zusatzversicherungen zur sozialen Krankenversicherung anbieten;
-
-b.
-
-nach Artikel 68 Absatz 2 des Bundesgesetzes vom 20. März
-198135 über die Unfallversicherung (UVG) im Register der
-UVG-Versicherer eingetragen sind und die Zusatzversicherungen zum UVG anbieten.
 
 II. Besondere Bestimmungen über die
 Schadensversicherung
@@ -1098,47 +1107,42 @@ Wert, den das versicherte Interesse zur Zeit des Vertragsabschlusses hat, ist de
 digt oder vernichtet wird, so gilt im Zweifel dasjenige Interesse als
 versichert, das ein Eigentümer der Sache an deren Erhaltung hat.
 Art. 50
-1 Hat sich im Laufe der Versicherung der Versicherungswert wesentVerminderung
-des Versicherungswertes lich vermindert, so kann sowohl der Versicherer wie der Versiche-
+Verminderung
+des Versicherungswertes
 
-rungsnehmer die verhältnismässige Herabsetzung der Versicherungssumme verlangen.
+1 Hat sich im Laufe der Versicherung der Versicherungswert wesent-
 
+lich vermindert, so kann sowohl der Versicherer wie der Versicherungsnehmer die verhältnismässige Herabsetzung der Versicherungssumme verlangen.
 2 Die Prämie ist für die künftigen Versicherungsperioden entsprechend
 
 zu ermässigen.
 Art. 51
 Überversicherung
 
-34
-35
-
 Übersteigt die Versicherungssumme den Versicherungswert (Überversicherung), so ist der Versicherer gegenüber dem Versicherungsnehmer an den Vertrag nicht gebunden, wenn der Versicherungsnehmer
 den Vertrag in der Absicht abgeschlossen hat, sich aus der Überversicherung einen rechtswidrigen Vermögensvorteil zu verschaffen. Der
 Versicherer hat auf die ganze vereinbarte Gegenleistung Anspruch.
-
-SR 832.10
-SR 832.20
-
-17
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Art. 52
+
 Kontrollmassnahmen
 
 Ist eine Überversicherung gegen Feuersgefahr abgeschlossen worden,
 so ist die nach kantonalem Rechte zuständige Behörde befugt, die Versicherungssumme auf Grund einer amtlichen Schätzung auf den Betrag
 des Versicherungswertes herabzusetzen, wenn die Überversicherung
 nicht als gerechtfertigt erscheint.
-Art. 53
 
 Doppelversicherung
 
 1 Wird dasselbe Interesse gegen dieselbe Gefahr und für dieselbe Zeit
 
+Art. 53
 bei mehr als einem Versicherer dergestalt versichert, dass die Versicherungssummen zusammen den Versicherungswert übersteigen
+17
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 (Doppelversicherung), so ist der Versicherungsnehmer verpflichtet,
 hiervon allen Versicherern ohne Verzug schriftlich Kenntnis zu geben.
 2 Hat der Versicherungsnehmer diese Anzeige absichtlich unterlassen
@@ -1171,26 +1175,9 @@ Art. 55
 Konkurs des
 Versicherungsnehmers
 
-36
-37
-38
-
-18
-
 1 Fällt der Versicherungsnehmer in Konkurs, so endet der Vertrag mit
 
 der Konkurseröffnung.38
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-SR 741.01
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-
-Versicherungsvertrag
-
-221.229.1
-
 2 Befinden sich unter den versicherten Sachen unpfändbare Vermö-
 
 gensstücke (Art. 92 des BG vom 11. April 188939 über Schuldbetreibung und Konkurs), so verbleibt der für diese Vermögensstücke
@@ -1200,18 +1187,36 @@ Art. 56
 Pfändung und
 Arrest
 
+36
+37
+38
+39
+
+18
+
 Ist eine versicherte Sache auf dem Wege der Schuldbetreibung
 gepfändet oder mit Arrest belegt worden, so kann der Versicherer,
 wenn er hiervon rechtzeitig benachrichtigt wird, die Ersatzleistung
 gültig nur an das Betreibungsamt ausrichten.
 
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+SR 741.01
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+SR 281.1
+
+Versicherungsvertrag
+
+221.229.1
+
+Art. 57
 Pfandrecht an
 der versicherten
 Sache
 
 1 Ist eine verpfändete Sache versichert, so erstreckt sich das Pfandrecht
 
-Art. 57
 des Gläubigers sowohl auf den Versicherungsanspruch des Verpfänders als auch auf die aus der Entschädigung angeschafften Ersatzstücke.
 2 Ist das Pfandrecht beim Versicherer angemeldet worden, so darf der
 
@@ -1231,22 +1236,11 @@ Art. 59
 Haftpflichtversicherung
 a. Umfang
 
-39
-
 Hat sich der Versicherungsnehmer gegen die Folgen der mit einem
 gewerblichen Betriebe verbundenen gesetzlichen Haftpflicht versichert, so erstreckt sich die Versicherung auch auf die Haftpflicht der
 Vertreter des Versicherungsnehmers sowie auf die Haftpflicht der mit
 der Leitung oder Beaufsichtigung des Betriebes betrauten Personen.
 
-SR 281.1
-
-19
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
-Art. 60
 b. Gesetzliches
 Pfandrecht des
 geschädigten
@@ -1254,6 +1248,7 @@ Dritten
 
 1 An
 
+Art. 60
 dem Ersatzanspruche, der dem Versicherungsnehmer aus der
 Versicherung gegen die Folgen gesetzlicher Haftpflicht zusteht, besitzt
 der geschädigte Dritte im Umfange seiner Schadenersatzforderung
@@ -1275,18 +1270,25 @@ Massregeln die Weisung des Versicherers einholen und befolgen.
 
 gender Weise verletzt, so ist der Versicherer berechtigt, die Entschädigung um den Betrag zu kürzen, um den sie sich bei Erfüllung jener
 Obliegenheiten vermindert hätte.
+
+19
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 Art. 62
 Ersatzwert
 a. Grundsatz
 
 Der Ersatzwert ist auf Grundlage des Wertes zu bemessen, den das
 versicherte Interesse zur Zeit des Eintrittes des befürchteten Ereignisses gehabt hat.
+Art. 63
 
 b. Feuerversicherung
 
 1 In der Feuerversicherung ist der Ersatzwert:
 
-Art. 63
 1.
 
 bei Waren und Naturerzeugnissen der Marktpreis;
@@ -1309,13 +1311,6 @@ billige Berücksichtigung zu ziehen.
 Löschen des Feuers oder durch notwendiges Ausräumen eintritt und in
 der Vernichtung, Beschädigung oder in dem Abhandenkommen der
 Sache besteht.
-
-20
-
-Versicherungsvertrag
-
-221.229.1
-
 Art. 64
 c. Andere
 Versicherungsarten
@@ -1344,10 +1339,18 @@ d. Vereinbarung
 über den
 Ersatzwert
 
+20
+
 1 Haben die Parteien den Versicherungswert durch besondere Verein-
 
 barung festgestellt, so gilt der vereinbarte Wert auch als Ersatzwert,
-sofern der Versicherer nicht beweist, dass der Ersatzwert nach Massgabe der Vorschriften der Artikel 62–64 und 66 dieses Gesetzes geringer ist als der Versicherungswert.
+sofern der Versicherer nicht beweist, dass der Ersatzwert nach Mass-
+
+Versicherungsvertrag
+
+221.229.1
+
+gabe der Vorschriften der Artikel 62–64 und 66 dieses Gesetzes geringer ist als der Versicherungswert.
 2 Eine solche Vereinbarung ist ungültig, wenn ein künftiger Ertrag
 
 oder Gewinn gegen Feuersgefahr versichert wird.
@@ -1370,14 +1373,8 @@ aufzuschieben.
 2 Weigert sich eine Partei, bei der Feststellung des Schadens mitzuwir-
 
 ken, oder können sich die Parteien über die Grösse des entstandenen
-Schadens nicht einigen, so ist, vorbehältlich besonderer Vereinbarungen, der Schaden durch gerichtlich bestellte Sachverständige zu ermitteln.
-
-21
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
+Schadens nicht einigen, so ist, vorbehältlich besonderer Vereinbarungen, der Schaden durch gerichtlich bestellte Sachverständige zu
+ermitteln.
 3 Der Versicherer geht dadurch, dass er bei der Feststellung des Scha-
 
 dens mitwirkt, der Einreden, die ihm gegen die Entschädigungsforderung des Anspruchsberechtigten zustehen, nicht verlustig.
@@ -1401,8 +1398,14 @@ im öffentlichen Interesse als geboten erscheint.
 
 der Anspruchsberechtigte dieser Pflicht in betrügerischer
 Absicht zuwider, so ist der Versicherer an den Vertrag nicht gebunden.
-Art. 69
 
+21
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+Art. 69
 Versicherungssumme; Ersatzpflicht bei
 Unterversicherung
 
@@ -1427,13 +1430,6 @@ und der Schadenersatz zusammen den Betrag der Versicherungssumme übersteigen.
 2 Erreicht die Versicherungssumme den Ersatzwert nicht, so trägt der
 
 Versicherer die Kosten in dem Verhältnisse, in dem die Versicherungssumme zum Ersatzwerte steht.
-
-22
-
-Versicherungsvertrag
-
-221.229.1
-
 Art. 71
 Ersatzpflicht
 bei Doppelversicherung
@@ -1464,6 +1460,13 @@ hat, der Ersatzanspruch über, der dem Anspruchsberechtigten gegenüber Dritten 
 2 Der Anspruchsberechtigte ist für jede Handlung, durch die er dieses
 
 Recht des Versicherers verkürzt, verantwortlich.
+
+22
+
+221.229.1
+
+Versicherungsvertrag
+
 3 Die Bestimmung des ersten Absatzes findet keine Anwendung, wenn
 
 der Schaden durch eine Person leichtfahrlässig herbeigeführt worden
@@ -1488,13 +1491,6 @@ sowie der schriftlichen Anzeige an den Versicherer.
 
 darf, so ist der gutgläubige Versicherer befugt, jeden Inhaber als
 anspruchsberechtigt zu betrachten.
-
-23
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Art. 74
 Versicherung auf 1 Die Versicherung auf fremdes Leben ist ungültig, wenn nicht derfremdes Leben
 
@@ -1522,18 +1518,20 @@ ausserhalb der von ihm festgestellten Aufnahmegrenzen liegt.
 2 Liegt dagegen das Eintrittsalter innerhalb dieser Grenzen, so gelten
 
 folgende Bestimmungen:
-
-24
-
 1.
 
-Ist infolge unrichtiger Angabe des Alters eine niedrigere Prämie entrichtet worden, als auf Grund des richtigen Eintrittsalters hätte bezahlt werden müssen, so ist die Gegenleistung
-des Versicherers im Verhältnisse der vereinbarten Prämie zu
-der Tarifprämie des richtigen Eintrittsalters herabzusetzen. Hat
-der Versicherer bereits erfüllt, so ist er berechtigt, den Betrag,
-den er nach dieser Berechnungsweise zu viel bezahlt hat, samt
-Zins zurückzufordern.
+Ist infolge unrichtiger Angabe des Alters eine niedrigere Prämie entrichtet worden, als auf Grund des richtigen Eintrittsalters hätte bezahlt werden müssen, so ist die Gegenleistung des
+Versicherers im Verhältnisse der vereinbarten Prämie zu der
+23
 
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+Tarifprämie des richtigen Eintrittsalters herabzusetzen. Hat der
+Versicherer bereits erfüllt, so ist er berechtigt, den Betrag, den
+er nach dieser Berechnungsweise zu viel bezahlt hat, samt Zins
+zurückzufordern.
 2.
 
 Ist infolge unrichtiger Angabe des Alters eine höhere Prämie
@@ -1548,18 +1546,14 @@ Den in den Ziffern 1 und 2 dieses Artikels vorgesehenen
 Berechnungen sind die Tarife zugrunde zu legen, die zur Zeit
 des Vertragsabschlusses gegolten haben.
 
-Versicherungsvertrag
-
-221.229.1
-
 Art. 76
 Versicherung zu- 1 Der Versicherungsnehmer ist befugt, ohne Zustimmung des Vergunsten Dritter
 sicherers einen Dritten als Begünstigten zu bezeichnen.40
 a. Grundlage.
 Umfang der
-2 Die Begünstigung kann sich auf den gesamten VersicherungsBegünstigung
+2 Die Begünstigung kann sich auf den gesamten VersicherungsanBegünstigung
 
-anspruch oder nur auf einen Teil desselben beziehen.
+spruch oder nur auf einen Teil desselben beziehen.
 Art. 77
 
 b. Verfügungsbefugnis des
@@ -1579,16 +1573,30 @@ c. Natur des
 dem Begünstigten zustehenden
 Rechtes
 
+40
+41
+
+24
+
 Die Begünstigung begründet, unter Vorbehalt von Verfügungen nach
 Artikel 77 Absatz 1 dieses Gesetzes, für den Begünstigten ein eigenes
 Recht auf den ihm zugewiesenen Versicherungsanspruch.
 
+Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
+Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
+Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
+Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
+
+Versicherungsvertrag
+
+221.229.1
+
+Art. 79
 d. Gesetzliche
 Erlöschungsgründe
 
 1 Die
 
-Art. 79
 Begünstigung erlischt mit der Pfändung des Versicherungsanspruches und mit der Konkurseröffnung, über den Versicherungsnehmer. Sie lebt wieder auf, wenn die Pfändung dahinfällt oder der
 Konkurs widerrufen wird.
 
@@ -1603,28 +1611,11 @@ der betreibungsund konkursrechtlichen
 Verwertung des
 Versicherungsanspruchs
 
-40
-41
-42
-
 Sind der Ehegatte, die eingetragene Partnerin, der eingetragene Partner
 oder Nachkommen des Versicherungsnehmers Begünstigte, so unterliegt, vorbehältlich allfälliger Pfandrechte, weder der Versicherungsanspruch des Begünstigten noch derjenige des Versicherungsnehmers
 der Zwangsvollstreckung zugunsten der Gläubiger des Versicherungsnehmers.
-
-Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
-Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
-Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
-Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-25
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Art. 81
+
 f. Eintrittsrecht43
 
 1 Sind
@@ -1646,10 +1637,30 @@ Art. 82
 g. Vorbehalt der
 Anfechtungsklage
 
+42
+43
+44
+45
+
 Gegenüber den Bestimmungen dieses Gesetzes über die Versicherung
 zugunsten Dritter werden die Vorschriften der Artikel 285ff. des Bundesgesetzes vom 11. April 188945 über Schuldbetreibung und Konkurs
 vorbehalten.
 
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+SR 281.1
+
+25
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+Art. 83
 h. Auslegung
 der Begünstigungsklauseln
 aa. Hinsichtlich
@@ -1658,7 +1669,6 @@ Personen
 
 1 Sind als Begünstigte die Kinder einer bestimmten Person bezeichnet,
 
-Art. 83
 so werden darunter die erbberechtigten Nachkommen derselben verstanden.
 2 Unter dem Ehegatten ist der überlebende Ehegatte zu verstehen.
 2bis Unter der eingetragenen Partnerin oder dem eingetragenen Partner
@@ -1669,29 +1679,6 @@ erbberechtigten Nachkommen und der überlebende Ehegatte oder die
 überlebende eingetragene Partnerin beziehungsweise der überlebende
 eingetragene Partner zu verstehen; sind keine dieser Personen vorhanden, so sind darunter die anderen Personen zu verstehen, denen ein
 Erbrecht am Nachlass zusteht.47
-
-43
-44
-45
-46
-47
-
-26
-
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-SR 281.1
-Eingefügt durch Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-Versicherungsvertrag
-
-221.229.1
-
 Art. 84
 bb. Hinsichtlich
 der Anteile
@@ -1716,11 +1703,31 @@ Art. 8549
 i. Ausschlagung
 der Erbschaft
 
+46
+47
+48
+49
+
+26
+
 Sind erbberechtigte Nachkommen, ein Ehegatte, eine eingetragene
 Partnerin, ein eingetragener Partner, Eltern, Grosseltern oder
 Geschwister die Begünstigten, so fällt ihnen der Versicherungsanspruch zu, auch wenn sie die Erbschaft nicht antreten.
-Art. 8650
 
+Eingefügt durch Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+
+Versicherungsvertrag
+
+221.229.1
+
+Art. 8650
 Betreibungsund konkursrechtliche
 Verwertung des
 Versicherungsanspruchs
@@ -1737,24 +1744,6 @@ bungs- oder konkursrechtlich verwertet werden, so können der Ehegatte, die eing
 Nachkommen des Schuldners mit dessen Zustimmung verlangen, dass
 der Versicherungsanspruch ihnen gegen Bezahlung der pfandversicherten Forderung oder, wenn diese kleiner ist als der Rückkaufspreis,
 gegen Bezahlung dieses Preises übertragen wird.
-
-48
-49
-50
-
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (SR 211.231).
-
-27
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 3 Der Ehegatte, die eingetragene Partnerin, der eingetragene Partner
 
 oder die Nachkommen müssen ihr Begehren vor der Verwertung der
@@ -1769,8 +1758,7 @@ Aus der kollektiven Unfall- oder Krankenversicherung steht demjenigen, zu dessen
 mit dem Eintritt des Unfalls oder der Krankheit ein selbständiges Forderungsrecht gegen den Versicherer zu.
 Art. 88
 
-Unfallversicherung;
-Invaliditätsentschädigung
+Unfallversicherung; Invaliditätsentschädigung
 
 1 Wird infolge eines Unfalles die Erwerbsfähigkeit des Versicherten
 
@@ -1782,13 +1770,30 @@ Anwendung, wenn der Versicherungsnehmer die Entschädigung ausdrücklich in Form
 2 Der Vertrag kann bestimmen, dass Zwischenrenten gewährt und von
 
 der Entschädigung in Abzug gebracht werden.
+
+50
+51
+
+Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (SR 211.231).
+Fassung gemäss Ziff. II Art. 3 des BG vom 25. Juni 1971 über die Revision des Zehnten
+Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit
+1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
+
+27
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 Art. 89
 Rücktrittsrecht
 des Versicherungsnehmers
 
 1 Hat der Versicherungsnehmer die Prämie für ein Jahr entrichtet, so
 
-kann er vom Lebensversicherungsvertrage zurücktreten und die Bezahlung weiterer Prämien ablehnen.
+kann er vom Lebensversicherungsvertrage zurücktreten und die
+Bezahlung weiterer Prämien ablehnen.
 2 Die Rücktrittserklärung ist dem Versicherer vor Beginn einer neuen
 
 Versicherungsperiode schriftlich abzugeben.
@@ -1799,9 +1804,8 @@ Rahmen des
 grenzüberschreitenden
 Dienstleistungsverkehrs
 
-51
-
 52
+53
 
 28
 
@@ -1809,17 +1813,6 @@ Auf Einzel-Lebensversicherungsverträge, die im Rahmen des grenzüberschreitende
 Schweiz auf der Grundlage der Gegenseitigkeit ein völkerrechtliches
 Abkommen abgeschlossen hat, das die Anerkennung aufsichtsrechtlicher Anforderungen und Massnahmen vorsieht und sicherstellt, dass
 im betreffenden Staat gleichwertige Regelungen wie in der Schweiz
-
-Fassung gemäss Ziff. II Art. 3 des BG vom 25. Juni 1971 über die Revision des Zehnten
-Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag), in Kraft seit
-1. Jan. 1972 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3175 3179; BBl 1993 I 805).
-
-Versicherungsvertrag
-
-221.229.1
-
 zur Anwendung kommen (Vertragsstaat), sind folgende Bestimmungen anwendbar, solange dieses Abkommen in Kraft ist:53
 a.
 
@@ -1847,9 +1840,18 @@ den Antragsteller über Rücktrittsrecht, Frist und Form des
 Rücktrittsrechts sowie über die Adresse seiner Niederlassung,
 mit welcher der Vertrag abgeschlossen wird, unterrichten.
 Wird kein Antragschein ausgegeben, so sind diese Angaben in
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3175 3179; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+
+221.229.1
+
+Versicherungsvertrag
+
 die Police sowie in die allgemeinen Versicherungsbedingungen aufzunehmen. Wird diese Vorschrift nicht eingehalten, so
 kann der Kunde jederzeit vom Vertrag zurücktreten.
-
 Art. 90
 Umwandlung
 und Rückkauf
@@ -1866,20 +1868,6 @@ Versicherer muss überdies diejenige Lebensversicherung, bei
 welcher der Eintritt des versicherten Ereignisses gewiss ist, auf Verlangen des Anspruchsberechtigten ganz oder teilweise zurückkaufen,
 sofern die Prämien wenigstens für drei Jahre entrichtet worden sind.54
 
-53
-54
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
-Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
-
-29
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Art. 91
 b. Feststellung
 der Abfindungswerte
@@ -1890,26 +1878,40 @@ lungswertes und des Rückkaufswertes der Versicherung festzustellen.
 2 Die Bestimmungen über Umwandlung und Rückkauf sind in die all-
 
 gemeinen Versicherungsbedingungen aufzunehmen.
-3 Der Bundesrat entscheidet in seiner Eigenschaft als Aufsichtsbehörde
+3 Die Eidgenössische Finanzmarktaufsicht (FINMA) entscheidet, ob
 
-im Gebiete des privaten Versicherungswesens, ob die vorgesehenen
-Abfindungswerte angemessen sind.
+die vorgesehenen Abfindungswerte angemessen sind.55
 Art. 92
-c. Obliegenheiten des
-Versicherers;
-Nachprüfung
-durch das
-Versicherungsamt; Fälligkeit
-der Rückkaufsforderung
+1 Der Versicherer ist verpflichtet, auf Anfrage des Anspruchsberechc. Obliegenheiten des Versichetigten binnen vier Wochen den Umwandlungswert oder den Rückrers; Nachprüfung durch die
+kaufswert der Versicherung zu berechnen und dem AnspruchsberechFINMA; Fältigten mitzuteilen. Der Versicherer muss, wenn der Anspruchsberechligkeit der
+Rückkaufsforde- tigte es verlangt, überdies diejenigen Angaben machen, die zur Ermittrung56
 
-1 Der Versicherer ist verpflichtet, auf Anfrage des Anspruchsberech-
+lung des Umwandlungswertes oder des Rückkaufswertes für Sachverständige erforderlich sind.
 
-tigten binnen vier Wochen den Umwandlungswert oder den Rückkaufswert der Versicherung zu berechnen und dem Anspruchsberechtigten mitzuteilen. Der Versicherer muss, wenn der Anspruchsberechtigte es verlangt, überdies diejenigen Angaben machen, die zur Ermittlung des Umwandlungswertes oder des Rückkaufswertes für Sachverständige erforderlich sind.
-2 Das
+2 Die FINMA hat auf Ersuchen des Anspruchsberechtigten die vom
 
-Eidgenössische Versicherungsamt hat auf Ersuchen des
-Anspruchsberechtigten die vom Versicherer festgestellten Werte
-unentgeltlich auf ihre Richtigkeit zu prüfen.
+Versicherer festgestellten Werte unentgeltlich auf ihre Richtigkeit hin
+zu prüfen.57
+
+54
+55
+56
+57
+
+Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der
+Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
+Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+29
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 3 Stellt der Anspruchsberechtigte das Rückkaufsbegehren, so wird die
 
@@ -1932,19 +1934,13 @@ und Rückkauf
 von Anteilen
 am Geschäftsergebnis
 
-30
-
 Die Vorschriften dieses Gesetzes über die Umwandlung und den
 Rückkauf der Lebensversicherung gelten auch für solche Leistungen,
 die der Versicherer aus angefallenen Anteilen am Geschäftsergebnis
 dem Anspruchsberechtigten in Form der Erhöhung der Versicherungsleistungen gewährt hat.
-
-Versicherungsvertrag
-
-221.229.1
-
-Art. 94a55
+Art. 94a58
 Art. 95
+
 Pfandrecht des
 Versicherers;
 Liquidation
@@ -1955,15 +1951,31 @@ zu verrechnen, nachdem er unter Androhung der Säumnisfolgen den
 Schuldner ohne Erfolg schriftlich aufgefordert hat, binnen sechs
 Monaten, vom Empfange der Aufforderung an gerechnet, die Schuld
 zu bezahlen.
-Art. 9656
+Art. 9659
 
 Ausschluss des
 Regressrechtes
 des Versicherers
 
+58
+
+59
+
+30
+
 In der Personenversicherung gehen die Ansprüche, die dem
 Anspruchsberechtigten infolge Eintrittes des befürchteten Ereignisses
 gegenüber Dritten zustehen, nicht auf den Versicherer über.
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175 3179; BBl 1993 I 805).
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+Siehe jedoch die Art. 41 und 42 des BG vom 20. März 1981 über die Unfallversicherung
+(SR 832.20).
+
+Versicherungsvertrag
+
+221.229.1
 
 IV. Zwingende Bestimmungen
 Art. 97
@@ -1975,31 +1987,11 @@ werden dürfen
 
 nicht geändert werden: Artikel 9, 10, 13, 24, 41 Absatz 2, 46a, 47, 51,
 53, 62, 63, 65 Absatz 2, 67 Absatz 4, 71 Absatz 1, 73, sowie 74
-Absatz 1.57
+Absatz 1.60
 2 Diese Bestimmung findet, soweit die Vorschriften der Artikel 47 und
 
 71 Absatz 1 in Betracht kommen, auf die Transportversicherung keine
 Anwendung.
-
-55
-
-56
-57
-
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175 3179; BBl 1993 I 805).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-Siehe jedoch die Art. 41 und 42 des BG vom 20. März 1981 über die Unfallversicherung
-(SR 832.20).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-
-31
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 Art. 98
 Vorschriften, die
 nicht zuungunsten des Versicherungsnehmers oder
@@ -2014,7 +2006,7 @@ Anspruchsberechtigten geändert werden: Artikel 1, 2, 3 Absätze 1–3,
 3a, 6, 11, 12, 14 Absatz 4, 15, 19 Absatz 2, 20–22, 28, 29 Absatz 2,
 30, 32, 34, 39 Absatz 2 Ziffer 2 Satz 2, 42 Absätze 1–3, 44–46, 54–57,
 59, 60, 72 Absatz 3, 76 Absatz 1, 77 Absatz 1, 87, 88 Absatz 1, 89,
-89a, 90–94, 95 und 96.58
+89a, 90–94, 95 und 96.61
 2 Diese
 
 Bestimmung findet auf die Transportversicherung keine
@@ -2033,34 +2025,30 @@ Art. 100
 Verhältnis zum
 Obligationenrechte
 
-1 Soweit dieses Gesetz keine Vorschriften enthält, finden auf den Ver-
-
-sicherungsvertrag die Bestimmungen des Obligationenrechtes Anwendung.
-2 Für Versicherungsnehmer und Versicherte, die nach Artikel 10 des
-
-Arbeitslosenversicherungsgesetzes vom 25. Juni 198259 als arbeitslos
-gelten, sind überdies die Artikel 71 Absätze 1 und 2 und 73 des Bundesgesetzes vom 18. März 199460 über die Krankenversicherung sinngemäss anwendbar.61
-
-58
-59
 60
 61
 
-32
+1 Soweit dieses Gesetz keine Vorschriften enthält, finden auf den Ver-
+
+sicherungsvertrag die Bestimmungen des Obligationenrechtes Anwendung.
 
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
 (AS 2005 5245 5251; BBl 2003 3789).
-SR 837.0
-SR 832.10
-Eingefügt durch Art. 115 des Arbeitslosenversicherungsgesetzes (SR 837.0). Fassung
-gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245 5251;
-BBl 2003 3789).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+
+31
 
 221.229.1
 
-Versicherungsvertrag
+Ergänzungs- und Ausführungserlasse zum OR
 
-Art. 10162
+2 Für Versicherungsnehmer und Versicherte, die nach Artikel 10 des
+
+Arbeitslosenversicherungsgesetzes vom 25. Juni 198262 als arbeitslos
+gelten, sind überdies die Artikel 71 Absätze 1 und 2 und 73 KVG63
+sinngemäss anwendbar.64
+Art. 10165
 Nicht unter das
 Gesetz fallende
 Rechtsverhältnisse
@@ -2071,48 +2059,42 @@ Rechtsverhältnisse
 
 auf Rückversicherungsverträge;
 
-2.63 auf die privaten Rechtsverhältnisse zwischen den der Versicherungsaufsicht nicht unterstellten Versicherungsunternehmen (Art. 2 Abs. 2 VAG64) und ihren Versicherten, mit Ausnahme der Rechtsverhältnisse, für deren Durchführung diese
-Versicherungsunternehmen der Versicherungsaufsicht unterstellt sind.
-2 Für diese Rechtsverhältnisse gilt das Obligationenrecht65.
+2.66
 
-Art. 101a66
-Sonderbestimmung für
-die Rechtsanwendung mit
-Vertragsstaaten
+auf die privaten Rechtsverhältnisse zwischen den der Versicherungsaufsicht nicht unterstellten Versicherungsunternehmen
+(Art. 2 Abs. 2 VAG67) und ihren Versicherten, mit Ausnahme
+der Rechtsverhältnisse, für deren Durchführung diese Versicherungsunternehmen der Versicherungsaufsicht unterstellt
+sind.
 
-Die Artikel 101b und 101c gelten, solange ein völkerrechtliches
-Abkommen in Kraft ist, das die Anerkennung aufsichtsrechtlicher
-Anforderungen und Massnahmen vorsieht sowie sicherstellt, dass im
-betreffenden Staat gleichwertige Regelungen wie in der Schweiz zur
-Anwendung kommen.
-Art. 101b67
+2 Für diese Rechtsverhältnisse gilt das Obligationenrecht68.
 
-Rechtsanwendung im
-Bereich Direktversicherung mit
-Ausnahme der
-Lebensversicherung
-
-1 Auf Versicherungsverträge in den nach Artikel 6 VAG68 vom Bundesrat bestimmten Zweigen der Direktversicherung mit Ausnahme der
-Lebensversicherung sind, wenn sie Risiken decken, die im Sinne von
-Absatz 5 in einem Vertragsstaat gelegen sind, die folgenden Vorschriften anwendbar:69
-
-a.
+Art. 101a69
+Sonderbestimmung für die
+Rechtsanwendung mit Vertragsstaaten
 
 62
 63
 64
+
 65
 66
 67
 68
 69
 
-Hat der Versicherungsnehmer seinen gewöhnlichen Aufenthalt
-oder seine Hauptverwaltung im Vertragsstaat, in dem das
-Risiko gelegen ist, so ist das auf den Versicherungsvertrag
-anwendbare Recht das Recht dieses Vertragsstaats. Die Parteien können jedoch das Recht eines anderen Staates wählen,
-sofern dies nach dem Recht dieses Vertragsstaats zulässig ist.
+32
 
+Die Artikel 101b und 101c gelten, solange ein völkerrechtliches
+Abkommen in Kraft ist, das die Anerkennung aufsichtsrechtlicher
+Anforderungen und Massnahmen vorsieht sowie sicherstellt, dass im
+betreffenden Staat gleichwertige Regelungen wie in der Schweiz zur
+Anwendung kommen.
+
+SR 837.0
+SR 832.10
+Eingefügt durch Art. 115 des Arbeitslosenversicherungsgesetzes (SR 837.0). Fassung
+gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245 5251;
+BBl 2003 3789).
 Fassung gemäss Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom
 23. Juni 1978, in Kraft seit 1. Jan. 1979 [AS 1978 1836].
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
@@ -2121,17 +2103,26 @@ SR 961.01
 SR 220
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 (AS 1993 3175 3179; BBl 1993 I 805).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 3175 3179; BBl 1993 I 805).
-SR 961.01
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-
-33
 
 221.229.1
 
-Ergänzungs- und Ausführungserlasse zum OR
+Versicherungsvertrag
+
+Art. 101b70
+Rechtsanwendung im Bereich
+Direktversicherung mit Ausnahme der Lebensversicherung
+
+1 Auf Versicherungsverträge in den nach Artikel 6 VAG71 vom Bundesrat bestimmten Zweigen der Direktversicherung mit Ausnahme der
+Lebensversicherung sind, wenn sie Risiken decken, die im Sinne von
+Absatz 5 in einem Vertragsstaat gelegen sind, die folgenden Vorschriften anwendbar:72
+
+a.
+
+Hat der Versicherungsnehmer seinen gewöhnlichen Aufenthalt
+oder seine Hauptverwaltung im Vertragsstaat, in dem das
+Risiko gelegen ist, so ist das auf den Versicherungsvertrag
+anwendbare Recht das Recht dieses Vertragsstaats. Die Parteien können jedoch das Recht eines anderen Staates wählen,
+sofern dies nach dem Recht dieses Vertragsstaats zulässig ist.
 
 b.
 
@@ -2164,23 +2155,32 @@ Beschränken sich die durch den Vertrag gedeckten Risiken auf
 Schadenfälle, die in einem anderen Vertragsstaat eintreten
 können als demjenigen, in dem das Risiko gelegen ist, so können die Parteien das Recht des anderen Staates wählen.
 
-f.70 Bei der Versicherung von Grossrisiken gemäss Absatz 6 können die Parteien jedes beliebige Recht wählen.
-g.
+f.73 Bei der Versicherung von Grossrisiken gemäss Absatz 6 können die Parteien jedes beliebige Recht wählen.
 
 70
+71
+72
+73
 
-34
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
+(AS 1993 3175 3179; BBl 1993 I 805).
+SR 961.01
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
+
+33
+
+221.229.1
+
+Ergänzungs- und Ausführungserlasse zum OR
+
+g.
 
 Befinden sich die wesentlichen Sachverhaltselemente (Versicherungsnehmer, Ort des gelegenen Risikos) im selben Vertragsstaat, so darf die Wahl eines Rechts in den unter den
 Buchstaben a und f genannten Fällen durch die Parteien die
 zwingenden Bestimmungen dieses Vertragsstaats nicht berühren.
-
-Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-
-Versicherungsvertrag
-
-221.229.1
 
 h.
 
@@ -2200,15 +2200,14 @@ das Risiko gelegen ist.
 2 Vorbehalten bleiben die Bestimmungen des schweizerischen Rechts,
 
 die im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember
-198771 über das Internationale Privatrecht ohne Rücksicht auf das auf
-den Vertrag anzuwendende Recht den Sachverhalt zwingend regeln.
-3 Im
+198774 über das Internationale Privatrecht (IPRG) ohne Rücksicht auf
+das auf den Vertrag anzuwendende Recht den Sachverhalt zwingend
+regeln.
+3 Im Sinne von Artikel 19 IPRG bleiben ferner vorbehalten die zwin-
 
-Sinne von Artikel 19 des Bundesgesetzes vom 18. Dezember
-1987 über das Internationale Privatrecht bleiben ferner vorbehalten die
-zwingenden Vorschriften des Rechts des Vertragsstaats, in dem das
-Risiko gelegen ist, oder eines Vertragsstaats, der die Versicherungspflicht vorschreibt.
-
+genden Vorschriften des Rechts des Vertragsstaats, in dem das Risiko
+gelegen ist, oder eines Vertragsstaats, der die Versicherungspflicht
+vorschreibt.
 4 Deckt der Vertrag in mehr als einem Vertragsstaat gelegene Risiken,
 
 so wird für die Anwendung der Absätze 2 und 3 davon ausgegangen,
@@ -2216,8 +2215,11 @@ dass er mehreren Verträgen entspricht, von denen sich jeder auf
 jeweils einen Vertragsstaat bezieht.
 5 Ein Risiko gilt als in dem Staat gelegen, in dem:
 
-71
-72
+74
+
+34
+
+SR 291
 
 a.
 
@@ -2234,21 +2236,15 @@ der Versicherungsnehmer einen Vertrag von höchstens vier
 Monaten Dauer zur Versicherung von Reise- und Ferienrisiken
 abgeschlossen hat, ungeachtet des betreffenden Versicherungszweiges;
 
+Versicherungsvertrag
+
+221.229.1
+
 d.
 
 der Versicherungsnehmer seinen gewöhnlichen Aufenthalt
 oder, im Falle einer juristischen Person, eine Niederlassung
-hat, auf die sich der Vertrag bezieht.72
-
-SR 291
-Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
-
-35
-
-221.229.1
-
-Ergänzungs- und Ausführungserlasse zum OR
+hat, auf die sich der Vertrag bezieht.75
 
 6 Ein Grossrisiko liegt vor, wenn:
 
@@ -2272,36 +2268,34 @@ Verschiedene finanzielle Verluste eingestuften Risiken betroffen sind, sofern de
 der drei folgenden Kriterien die Obergrenzen überschreitet:
 1. Bilanzsumme: 6,2 Millionen Euro;
 2. Nettoumsatz: 12,8 Millionen Euro;
-3. 250 Vollzeitstellen im Jahresdurchschnitt.73
+3. 250 Vollzeitstellen im Jahresdurchschnitt.76
 
-Art. 101c74
-Rechtsanwendung im
-Bereich Lebensversicherung
+Art. 101c77
+Rechtsanwendung im Bereich
+Lebensversicherung
 
 1 Das
 
 Recht, das auf die Lebensversicherungsverträge in den nach
-Artikel 6 VAG75 vom Bundesrat bestimmten Versicherungszweigen
+Artikel 6 VAG78 vom Bundesrat bestimmten Versicherungszweigen
 anwendbar ist, ist das Recht des Vertragsstaats, in dem der Versicherungsnehmer seinen gewöhnlichen Aufenthalt oder, im Falle einer
 juristischen Person, eine Niederlassung hat, auf die sich der Vertrag
 bezieht. Die Parteien können jedoch das Recht eines andern Staates
 wählen, sofern dies nach dem Recht dieses Vertragsstaats zulässig
-ist.76
+ist.79
+
 2 Handelt es sich bei dem Versicherungsnehmer um eine natürliche
 
 Person und hat diese ihren gewöhnlichen Aufenthalt in einem anderen
 Vertragsstaat als dem, dessen Staatsangehörige sie ist, so können die
-Parteien das Recht des Vertragsstaats wählen, dessen Staatsangehörige
-sie ist.
-3 ...77
-73
-74
 75
 76
 77
+78
+79
 
-36
-
+Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
 (AS 2005 5245 5251; BBl 2003 3789).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
@@ -2309,25 +2303,24 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994
 SR 961.01
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006
 (AS 2005 5245 5251; BBl 2003 3789).
-Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006
-(AS 2005 5245 5251; BBl 2003 3789).
 
-Versicherungsvertrag
+35
 
 221.229.1
 
+Ergänzungs- und Ausführungserlasse zum OR
+
+Parteien das Recht des Vertragsstaats wählen, dessen Staatsangehörige
+sie ist.
+3 …80
 4 Vorbehalten bleiben die Bestimmungen des schweizerischen Rechts,
 
-die im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember
-198778 über das Internationale Privatrecht ohne Rücksicht auf das auf
-den Vertrag anzuwendende Recht den Sachverhalt zwingend regeln.
-5 Im
+die im Sinne von Artikel 18 IPRG81 ohne Rücksicht auf das auf den
+Vertrag anzuwendende Recht den Sachverhalt zwingend regeln.
+5 Im Sinne von Artikel 19 IPRG bleiben ferner vorbehalten die zwin-
 
-Sinne von Artikel 19 des Bundesgesetzes vom 18. Dezember
-1987 über das Internationale Privatrecht bleiben ferner vorbehalten die
-zwingenden Vorschriften des Rechts des Vertragsstaats der Verpflichtung.
+genden Vorschriften des Rechts des Vertragsstaats der Verpflichtung.
 Art. 102
-
 1 Auf die zur Zeit des Inkrafttretens dieses Gesetzes bestehenden VerVerhältnis des
 neuen Rechtes
 zum alten Rechte sicherungsverträge kommen von diesem Zeitpunkte an zur Anwen-
@@ -2348,49 +2341,59 @@ sie hätten beendigt werden können, überdies den in den Artikeln 97
 und 98 dieses Gesetzes aufgeführten Vorschriften unterworfen.
 4 Im übrigen kommen die Artikel 882 und 883 des Bundesgesetzes
 
-vom 14. Juni 188179 über das Obligationenrecht sinngemäss zur
+vom 14. Juni 188182 über das Obligationenrecht sinngemäss zur
 Anwendung.
 Art. 103
 Aufhebung
 bestehender
 Vorschriften
 
+80
+81
+82
+83
+
+36
+
 1 Mit dem Inkrafttreten dieses Gesetzes werden, vorbehältlich der Vor-
 
 schrift des Artikels 102 Absatz 4 dieses Gesetzes, die Bestimmung des
-Artikels 896 des Obligationenrechtes vom 14. Juni 188180 sowie alle
+Artikels 896 des Obligationenrechtes vom 14. Juni 188183 sowie alle
 entgegenstehenden Vorschriften der kantonalen Gesetze und Verordnungen aufgehoben.
-2 Indessen werden durch dieses Gesetz die kantonalen Vorschriften
 
-über Versicherungsverhältnisse, die bei den von den Kantonen organisierten Versicherungsanstalten entstehen, nicht berührt.
-78
-79
-80
-
+Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006
+(AS 2005 5245 5251; BBl 2003 3789).
 SR 291
 [AS 5 635, 11 490. BS 2 3 SchlT Art. 60 Abs. 2]
 [AS 5 635, 11 490. BS 2 3 SchlT Art. 60 Abs. 2]
 
-37
+Versicherungsvertrag
 
 221.229.1
 
-Ergänzungs- und Ausführungserlasse zum OR
+2 Indessen werden durch dieses Gesetz die kantonalen Vorschriften
 
+über Versicherungsverhältnisse, die bei den von den Kantonen organisierten Versicherungsanstalten entstehen, nicht berührt.
 Art. 104
 Inkrafttreten
 des Gesetzes
 
 Der Bundesrat wird beauftragt, auf Grundlage der Bestimmungen des
-Bundesgesetzes vom 17. Juni 187481 betreffend Volksabstimmung
+Bundesgesetzes vom 17. Juni 187484 betreffend Volksabstimmung
 über Bundesgesetze und Bundesbeschlüsse, dieses Gesetz bekannt zu
 machen und den Beginn seiner Wirksamkeit festzusetzen.
-Datum des Inkrafttretens: 1. Januar 191082
+Datum des Inkrafttretens: 1. Januar 191085
 
-81
-82
-
-38
+84
+85
 
 [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
 BRB vom 17. Juli 1908 (AS 24 756)
+
+37
+
+221.229.1
+
+38
+
+Ergänzungs- und Ausführungserlasse zum OR
