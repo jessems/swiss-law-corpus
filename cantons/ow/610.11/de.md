@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.11"
 title: "Verordnung über den Finanzhaushalt des Kantons"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68264/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13317"
 format: "pdf"
 ---
@@ -930,7 +930,7 @@ Betreibung erfolglos sein wird oder die diesbezüglichen Kosten in einem
 offensichtlichen Missverhältnis zur ausstehenden Summe stehen.
 3
 
-Entscheide über Erlassgesuche sind endgültig.41
+...41
 
 Art. 4642
 1
@@ -1217,18 +1217,23 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.61
 37
 38
 39
-40
-41
-42
 
 LB XX, 155; geändert durch Nachtrag von 25. März 1993, in Kraft seit 1. Juli 1993
 (LB XXII, 246), Nachtrag vom 19. Dezember 1996, in Kraft seit 15. Februar 1997
 (LB XXIV, 221), Nachtrag vom 25. November 1999, in Kraft seit 1. Januar 2000
 (LB XXV, 384), das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli
 2005 (ABl 2005, 553), Nachtrag zum Staatsverwaltungsgesetz vom 1. Dezember 2005,
-in Kraft seit 1. Januar 2006 (ABl 2005, 1520), und das Gesetz über die Bereinigung der
+in Kraft seit 1. Januar 2006 (ABl 2005, 1520), das Gesetz über die Bereinigung der
 amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit
-1. August 2007 (ABl 2007, 420)
+1. August 2007 (ABl 2007, 420), und die Ausführungsbestimmungen über die
+Umsetzung
+der
+Rechtsweggarantie
+sowie
+der
+Bundesrechtspflege
+(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1987)
 GDB 101
 Fassung gemäss Nachtrag vom 19. Dezember 1996
 GDB 641.4
@@ -1267,12 +1272,12 @@ Eingefügt durch Nachtrag vom 19. Dezember 1996
 Fassung gemäss Nachtrag vom 25. November 1999
 Fassung gemäss Nachtrag vom 25. November 1999
 Fassung gemäss Nachtrag vom 19. Dezember 1996
-Geändert durch Nachtrag vom 25. November 1999
-Eingefügt durch Allgemeines Gebührengesetz vom 21. April 2005 (Anhang, Ziff. II. 2.)
-Fassung gemäss Nachtrag vom 25. November 1999
 
 Finanzhaushaltsverordnung
 
+40
+41
+42
 43
 44
 45
@@ -1293,6 +1298,12 @@ Finanzhaushaltsverordnung
 60
 61
 
+610.11
+
+Geändert durch Nachtrag vom 25. November 1999
+Aufgehoben durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 9.)
+Fassung gemäss Nachtrag vom 25. November 1999
 Geändert durch Nachtrag vom 25. November 1999
 Geändert durch Nachtrag vom 19. Dezember 1996
 Aufgehoben durch Nachtrag vom 25. November 1999
@@ -1312,5 +1323,3 @@ LB VIII, 122
 LB II, 86
 LB XIII, 239
 Vom Regierungsrat auf den 1. Juli 1988 in Kraft gesetzt
-
-610.11
