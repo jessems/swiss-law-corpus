@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.071"
 title: "DÉCRET fixant les traitements de certains magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1a7a18f4-31ba-4b01-98b7-499b9531cc96/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/baecaa86-9024-48b9-98e0-f7aff907d55f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20581"
 format: "portal-html"
 ---
@@ -25,11 +25,11 @@ décrète
 
 ###### Art. 1[^1]
 
-<sup>1</sup> Les traitements des magistrats de l'ordre judiciaire mentionnés à l'article 29, alinéa 2, de la loi d'organisation judiciaire du 12 décembre 1979[^2] sont fixés comme il suit :
+<sup>1</sup> Les traitements des magistrats de l'ordre judiciaire mentionnés à l'article 29, alinéa 2, de la loi d'organisation judiciaire du 12 décembre 1979 sont fixés comme il suit :
 
 - a. pour le juge d'instruction cantonal, dans les limites de 140'888 francs à 170'127 francs ;
 - b. pour les présidents des tribunaux d'arrondissement et pour les présidents du Tribunal des mineurs, dans les limites de 135'980 francs à 167'139 francs ;
-- c. pour les juges des assurances, dans les limites de 129'949 francs à 160'870 francs ;
+- c. ...
 - d. pour les juges de paix licenciés ou ayant une formation jugée équivalente, dans les limites de 116'076 francs à 143'459 francs ;
 - e. pour les juges de paix non licenciés, dans les limites de 79'345 francs à 127'942 francs.
 
