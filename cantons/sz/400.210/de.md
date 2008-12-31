@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.210"
 title: "Verordnung über die Landumlegung und die Grenzbereinigung"
 lang: "de"
-version: "1990-03-01"
-source: "https://www.lexfind.ch/tolv/84899/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17207"
 format: "pdf-layout"
 ---
@@ -54,7 +54,7 @@ A. Allgemeine Bestimmungen
 
 <sup>2</sup> Die Mehrheit der Grundeigentümer des Umlegungsgebietes, denen zugleich mehr als die Hälfte der einbezogenen Landfläche gehört, kann die Durchführung einer Landumlegung durch Gründung einer Genossenschaft im Sinne von § 68 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch beschliessen.
 
-<sup>3</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Bestimmungen der Verordnung über die Flurgenossenschaften Anwendung. Im übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften der vorliegenden Verordnung.
+<sup>3</sup> Auf das Gründungsverfahren und nachträgliche Änderungen finden die Bestimmungen der Verordnung über die Flurgenossenschaften Anwendung. Im Übrigen gelten für die Landumlegungsgenossenschaft die Vorschriften der vorliegenden Verordnung.
 
 ###### § 5 Amtliche Landumlegung – a) Einleitung
 
@@ -170,7 +170,7 @@ Organe der Landumlegungsgenossenschaft sind:
 
 <sup>4</sup> Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen die Schätzung des massgebenden Wertes der einbezogenen Grundstücke zieht er die Schätzungskommission bei.
 
-###### § 17 2. Umlegungsgrundsätze Im allgemeinen
+###### § 17 2. Umlegungsgrundsätze Im Allgemeinen
 
 <sup>1</sup> Die nach Abzug der Flächen gemäss § 16 Abs. 1 Buchst. d und e verbleibende Restfläche des Umlegungsgebietes ist unter die Grundeigentümer neu aufzuteilen.
 
@@ -250,11 +250,11 @@ Organe der Landumlegungsgenossenschaft sind:
 
 <sup>4</sup> Der Vorstand entscheidet über die Einsprachen; für die Behandlung von Einsprachen gegen Geldausgleiche und Entschädigungen sowie gegen den Kostenverteilschlüssel zieht er die Schätzungskommission bei.
 
-###### § 25 Vorzeitige Besitzeseinweisung
+###### § 25[^3] Vorzeitige Besitzeseinweisung
 
 <sup>1</sup> Der Vorstand kann die Beteiligten ermächtigen, von einzelnen oder allen Grundstücken vorzeitig Besitz zu ergreifen oder andere Rechte auszuüben.
 
-<sup>2</sup> Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden; dieser entscheidet endgültig.
+<sup>2</sup> Seine Verfügung kann mit Beschwerde beim Regierungsrat angefochten werden.
 
 <sup>3</sup> Die Besitzeseinweisung darf nur erfolgen, wenn alle Einsprachen gegen die Neuzuteilung rechtskräftig entschieden sind und der Nachweis des früheren Zustandes gesichert ist.
 
@@ -314,7 +314,7 @@ Der Gemeinderat veranlasst auf Kosten der Grundeigentümer die Vermessung der au
 
 ###### § 34 Änderung von Erlassen
 
-Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979[^3] wird wie folgt geändert:
+Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979[^4] wird wie folgt geändert:
 
 § 1 Abs. 2[^2] Vorbehalten bleiben die abweichenden Bestimmungen über die Landumlegungsgenossenschaften, die land- und forstwirtschaftlichen Flurgenossenschaften sowie über die Wuhrgenossenschaften.
 
@@ -326,9 +326,10 @@ Die Verordnung über die Flurgenossenschaften vom 28. Juni 1979[^3] wird wie fol
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^4] Er ist mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^5] Er ist mit dem Vollzug beauftragt.
 
-[^1]: GS 17-861.
+[^1]: GS 17-861 mit Änderung vom 24. Oktober 2007 (VRP, GS 21-148e).
 [^2]: SRSZ 400.100.
-[^3]: SRSZ 213.110.
-[^4]: Am 1. März 1990 in Kraft getreten (Abl 1990 145).
+[^3]: Abs. 2 in der Fassung vom 24. Oktober 2007.
+[^4]: SRSZ 213.110.
+[^5]: Am 1. März 1990 in Kraft getreten (Abl 1990 145); Änderung vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
