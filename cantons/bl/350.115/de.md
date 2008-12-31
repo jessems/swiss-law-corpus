@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/9655/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/9657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -12,35 +12,45 @@ format: "pdf"
 350.115
 
 1
+Erlasstitel
+
+Reglement
+über die Versicherungsprämien
+
+SGS-Nr.
+
+350.115
+
+GS-Nr.
+
+33.0935
+
+Erlass-Datum
+
+24. November 1999
+
+In Kraft seit
+
+1. Januar 2000
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2009
 
 Reglement
 über die Versicherungsprämien
 Vom 24. November 1999
 
-350.115
-
-2
-g.
-h.
-
-Betriebsklasse 7
-Betriebsklasse 8
-
-4.50 Fr.
-6.30 Fr.
-
-§ 41
-Die Prämien der Grundstückversicherung betragen:
-a. 18 Fr. als Grundtaxe je Eigentümer,
-b. 0.90 Fr. pro ganze und angebrochene 10 Aren Grundbesitz.
-
 GS 33.0935
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar 1981 1 ,
 beschliesst:
 § 12
-Der Versicherungs-Index für das Jahr 2008 beträgt 122 Punkte.
+Der Versicherungs-Index für das Jahr 2009 beträgt 130 Punkte.
 §2
 Die Grundprämien der Feuer- und Elementarschadenversicherung betragen:
 a. 0.26 Fr. für Gebäude in der Prämienklasse 1;
@@ -69,11 +79,27 @@ f. Betriebsklasse 6
 3
 
 GS 27.690, SGS 350
-Fassung vom 17. September 2007 (GS 36.326), in Kraft seit 1. Januar 2008.
+Fassung vom 22. September 2008 (GS 36.785), in Kraft seit 1. Januar 2009.
 Fassung vom 26. November 2002 (GS 34.715), in Kraft seit 1. Januar 2003.
 
-80 - 1.1.2008
+82 - 1.1.2009
 
+350.115
+
+2
+g.
+h.
+
+Betriebsklasse 7
+Betriebsklasse 8
+
+4.50 Fr.
+6.30 Fr.
+
+§ 41
+Die Prämien der Grundstückversicherung betragen:
+a. 18 Fr. als Grundtaxe je Eigentümer,
+b. 0.90 Fr. pro ganze und angebrochene 10 Aren Grundbesitz.
 § 52
 Der Prämientarif je tausend Franken Versicherungswert für die freiwillige Wasserschadenversicherung beträgt:
 a.
