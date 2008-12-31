@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/126201/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -53,12 +53,10 @@ Définitions
 1 Les agents et agentes cantonaux sont des personnes qui se trouvent dans des rapports de travail à
 
 temps complet ou à temps partiel avec le canton.
-2 Les employés et employées sont des agents et des agentes qui ont été nommés pour une durée
+2 Les employés et employées sont des agents et des agentes qui ont été engagés, pour une durée
 
-indéterminée.
-3 Les agents et agentes auxiliaires sont des agents et des agentes qui ont été engagés par contrat de
-
-droit public à durée déterminée.
+déterminée ou indéterminée, par contrat de droit public. [Teneur du 2. 4. 2008]
+3 ... [Abrogé le 2. 4. 2008]
 4 Les membres d’autorité à titre principal et les ecclésiastiques sont des agents et des agentes qui ont été
 
 élus pour une période de fonction.
@@ -71,9 +69,9 @@ canton mais qui ne se trouvent pas dans des rapports de travail avec le canton.
 7 Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour
 
 une période de fonction.
-8 Les personnes nommées à titre accessoire sont des prestataires de services à titre accessoire qui ont
 
-été nommés pour une durée indéterminée.
+8 ... [Abrogé le 2. 4. 2008]
+
 1.2 Principes régissant la politique du personnel
 Art. 4
 Fondements et objectifs
@@ -160,10 +158,10 @@ concerne les questions de personnel.
 
 personnel édictée par le Conseil-exécutif. Elles appuient et surveillent en particulier l’emploi approprié du
 personnel ainsi que le perfectionnement de celui-ci.
-
 5 La hiérarchie a la responsabilité d’attribuer les tâches au personnel de façon appropriée, efficace et
 
 socialement admissible.
+
 Art. 7
 Instruments de pilotage
 Le Conseil-exécutif crée des instruments qui permettent de surveiller et de piloter le développement des
@@ -183,15 +181,7 @@ salariales annuelles.
 
 associations de personnel.
 Art. 9
-Commission du personnel
-1 Le Conseil-exécutif institue une commission du personnel composée paritairement.
-2 Il détermine le nombre de ses membres.
-3 Les représentants et représentantes du personnel sont désignés sur proposition des associations de
-
-personnel.
-4 La commission soumet à la Direction des finances à l’intention du Conseil-exécutif des propositions sur
-
-les questions relatives au personnel.
+... [Abrogé le 2. 4. 2008]
 Art. 10
 Commissions des divisions administratives
 Les Directions, la Chancellerie d’Etat, les établissements et les offices peuvent édicter un règlement
@@ -234,6 +224,7 @@ tenues de coopérer à l’application de telles mesures.
 
 outés.
 2. Création, modification et résiliation des rapports de travail
+
 2.1 Dispositions générales
 Art. 13
 Conditions préalables à la création des rapports de travail
@@ -248,14 +239,11 @@ Motifs généraux de résiliation
 
 duquel la personne concernée atteint l’âge de 65 ans. Le Conseil-exécutif désigne les catégories
 professionnelles pour lesquelles ils s’achèvent à un autre moment de l’année.
-2 Dans des cas exceptionnels, des agents et des agentes dont les rapports de travail se sont achevés
+2 Des agents et des agentes dont les rapports de travail se sont achevés conformément à l’alinéa 1
 
-conformément à l’alinéa 1 peuvent être réengagés d’année en année comme agents auxiliaires, au plus
-tard cependant jusqu’à ce qu’ils atteignent l’âge de 70 ans.
-3 Le mandat des représentants et représentantes du canton au sein d’autorités, de commissions ou
-
-d’organes administratifs prend fin au moment où ils quittent le service du canton. L’autorité compétente
-peut, pour de justes motifs, autoriser la poursuite du mandat.
+peuvent être réengagés d’année en année, au plus tard cependant jusqu’à ce qu’ils atteignent l’âge de 70
+ans. [Teneur du 2. 4. 2008]
+3 ... [Abrogé le 2. 4. 2008]
 4 Les rapports de travail s’achèvent à concurrence du degré d’invalidité dès que l’institution de
 
 prévoyance compétente commence à verser une rente d’invalidité.
@@ -288,55 +276,49 @@ des rapports de travail.
 
 du corps enseignant bernois (CACEB) ne sont touchées ni par la réduction ni par la suppression du
 traitement. Le canton continue de payer les cotisations de l’employeur et de l’employé correspondantes.
-2.2 Rapports de travail des employés et employées, ainsi que des agents et agentes auxiliaires
-2.2.1 Création des rapports de travail
+2.2 Rapports de travail des employés et employées [Teneur du 2. 4. 2008]
+2.2.1 Création et durée des rapports de travail [Teneur du 2. 4. 2008]
+Art. 16 [Teneur du 2. 4. 2008]
+Contrat de travail[Teneur du 2. 4. 2008]
+1 Les rapports de travail des employés et employées sont créés par contrat de droit public écrit.
+2 Le Conseil-exécutif réglemente par voie d’ordonnance les principaux éléments du contrat et les
 
-Art. 16
-Création par décision
-Les employés et employées sont nommés par voie de décision.
-Art. 17
-Création par contrat
-1 Le Conseil-exécutif ou les unités administratives habilitées par lui créent des rapports de travail d’agent
+exigences de forme auxquelles il doit satisfaire.
+Art. 16a [Introduit le 2. 4. 2008]
+Durée du contrat
+1 Les rapports de travail sont en règle générale à durée indéterminée. Dans des cas exceptionnels, le
 
-auxiliaire par contrat de droit public
-a
+contrat de travail peut stipuler une échéance.
 
-s’il s’agit d’un engagement à titre temporaire;
+2 Les rapports de travail à durée déterminée sont conclus pour cinq ans au maximum. Des rapports de
 
-b
+travail à durée déterminée se succédant sans interruption pendant plus de cinq ans sont considérés
+comme conclus pour une durée indéterminée.
+Art. 17 [Teneur du 2. 4. 2008]
+Réglementation dérogatoire pour certaines catégories de personnel [Teneur du 2. 4. 2008]
+Le Conseil-exécutif peut, dans des cas fondés, édicter une réglementation dérogatoire à la présente loi
+pour certaines catégories de personnel, notamment pour le personnel en formation et pour les stagiaires.
+Art. 18 [Teneur du 2. 4. 2008]
+Réglementation dérogatoire pour des cas particuliers [Teneur du 2. 4. 2008]
+1 Il est possible, dans des cas particuliers fondés, de conclure des contrats de travail dérogeant
 
-si le temps de travail mensuel moyen est inférieur à 50 heures;
+ponctuellement aux dispositions de la législation sur le personnel.
+2 Des dérogations sont notamment autorisées en ce qui concerne les délais et les motifs de résiliation, les
 
-c
+conséquences de la résiliation, le calcul du traitement, la réglementation des activités accessoires, les
+vacances et les congés.
+3 A moins que le Conseil-exécutif ne soit, en qualité d’autorité d’engagement, compétent pour conclure le
 
-si le traitement est financé par des contributions de tiers;
-
-d
-
-si un agent ou une agente ayant dépassé l’âge de 65 ans continue d’être employée ou
-
-e
-
-s’il s’agit de rapports de travail relevant de formes administratives expérimentales temporaires.
-
-2 Pour recruter du personnel hautement qualifié, le Conseil-exécutif ou les unités administratives par lui
-
-habilitées peuvent en outre conclure des contrats de travail de droit public.
-Art. 18
-Contenu du contrat
-Les contrats de travail de droit public peuvent exceptionnellement contenir des réglementations dérogeant
-à la présente loi et à ses dispositions d’exécution pour autant que des circonstances particulières l’exigent.
-Sont admises les dérogations quant aux délais et aux motifs de résiliation, aux conséquences de la
-résiliation, au calcul du traitement dans les limites des montants maximaux fixés par la loi, à la
-réglementation des activités annexes, des vacances, des congés, du versement du traitement en cas de
-maladie ou d’accident, ainsi que du congé payé de maternité. Les prescriptions impératives du Code
-suisse des obligations [ RS 220] sont garanties.
+contrat de travail, la compétence en incombe aux Directions ou à la Chancellerie d’Etat, d’entente avec le
+service compétent de la Direction des finances. Le contrat de travail est conclu d’entente avec la Direction
+de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est
+concernée.
 Art. 19
-Autorité de nomination
+Autorité d’engagement [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif, la Cour suprême, le Tribunal administratif et les autres autorités de justice
 
 administrative indépendantes de l’administration, ainsi que les établissements dotés de la personnalité
-juridique régis par la présente loi sont des autorités de nomination.
+juridique régis par la présente loi sont des autorités d’engagement [Teneur du 2. 4. 2008] .
 2 Le Conseil-exécutif peut déléguer sa compétence aux Directions et à la Chancellerie d’Etat. Celles-ci
 
 peuvent, par voie d’ordonnance, déléguer cette compétence aux unités administratives qui leur sont
@@ -345,18 +327,18 @@ subordonnées.
 
 Art. 20
 Autorité de surveillance
-1 L’autorité de surveillance est en règle générale l’autorité de nomination.
+1 L’autorité de surveillance est en règle générale l’autorité d’engagement [Teneur du 2. 4. 2008] .
 2 Les autorités de surveillance sont toutefois
 
 a
 
-les Directions ou la Chancellerie d’Etat lorsque l’autorité de nomination est une unité
-administrative qui leur est subordonnée;
+les Directions ou la Chancellerie d’Etat lorsque l’autorité d’engagement [Teneur du 2. 4. 2008] est
+une unité administrative qui leur est subordonnée;
 
 b
 
 les sections de la Cour suprême et du Tribunal administratif pour ce qui concerne leurs employés
-et employées et leurs agents et agentes auxiliaires.
+et employées [Teneur du 2. 4. 2008] .
 
 Art. 21
 Recrutement
@@ -365,47 +347,47 @@ Recrutement
 
 d’un autre poste.
 Art. 22
-
 Période probatoire
-1 Sous réserve d’une réglementation dérogatoire applicable de cas en cas, l’autorité de nomination
+1 Sous réserve d’une réglementation dérogatoire applicable de cas en cas, l’autorité d’engagement
 
-engage les employés et employées et les agents et agentes auxiliaires à l’essai.
+engage en règle générale les employés et employées à l’essai. [Teneur du 2. 4. 2008]
 2 Pendant la période probatoire, les parties peuvent en tout temps résilier les rapports de travail pour la fin
 
 d’un mois. Le délai de préavis est de sept jours durant le premier mois et d’un mois durant le reste de la
+
 période probatoire.
 3 La période probatoire dure six mois au plus, sous réserve de l’alinéa 4. Si la résiliation n’a pas été
 
 prononcée pendant la période probatoire, les rapports de travail sont définitifs.
 4 Si la durée de la période d’évaluation est raccourcie à cause d’une absence du poste de travail, l’autorité
 
-de nomination peut prolonger d’autant la période probatoire.
+d'engagement [Teneur du 2. 4. 2008] peut prolonger d’autant la période probatoire.
 2.2.2 Modification des rapports de travail
 Art. 23
 1 Lorsque l’accomplissement des tâches ou l’engagement approprié et efficace des ressources en
 
-personnel l’exigent, l’autorité de nomination peut attribuer provisoirement ou définitivement un autre travail
-acceptable aux employés et employées et aux agents et agentes auxiliaires en leur garantissant le même
-traitement.
-2 Dans ces mêmes conditions, elle peut muter des employés et employées ou des agents et agentes
+personnel l’exigent, l’autorité d’engagement peut attribuer provisoirement ou définitivement un autre travail
+acceptable aux employés et employées, en leur garantissant le même traitement. [Teneur du 2. 4. 2008]
+2 Dans ces mêmes conditions, elle peut muter des employés et employées à un autre lieu de travail à
 
-auxiliaires à un autre lieu de travail à condition que celui-ci soit acceptable pour la personne concernée.
+condition que celui-ci soit acceptable pour la personne concernée. [Teneur du 2. 4. 2008]
 3 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
 2.2.3 Résiliation des rapports de travail
-Art. 24
-Résiliation par les employés ou les agents auxiliaires
-Les employés et employées ainsi que les agents et agentes auxiliaires peuvent résilier par écrit leurs
-rapports de travail pour la fin d’un mois moyennant un préavis de trois mois.
+Art. 24 [Teneur du 2. 4. 2008]
+Résiliation par les employés [Teneur du 2. 4. 2008]
+Les employés et employées peuvent résilier par écrit leurs rapports de travail pour la fin d’un mois
+moyennant un préavis de trois mois.
 Art. 25
-Résiliation par l’autorité de nomination
-1 L’autorité de nomination peut résilier par écrit les rapports de travail pour la fin d’un mois moyennant un
+Résiliation par l’autorité d’engagement [Teneur du 2. 4. 2008]
+1 L’autorité d’engagement peut, par voie de décision, résilier les rapports de travail pour la fin d’un mois
 
-délai de préavis de trois mois. Le Conseil-exécutif peut, par voie d’ordonnance, fixer des délais et des
-termes de résiliation différents pour des catégories de personnel particulières.
-2 Pour résilier des rapports de travail, elle doit invoquer des motifs pertinents. Ils le sont en particulier
+moyennant un délai de préavis de trois mois. Le Conseil-exécutif peut, par voie d’ordonnance, fixer des
+délais et des termes de résiliation différents pour des catégories de personnel particulières. [Teneur du 2.
+4. 2008]
+2 Pour résilier des rapports de travail, l’autorité d’engagement doit invoquer des motifs pertinents. Ils le
 
-lorsque l’employé, l’employée, l’agent ou l’agente auxiliaire
+sont en particulier lorsque l’employé ou l’employée [Teneur du 2. 4. 2008]
 a
 
 fournit des performances insuffisantes;
@@ -424,9 +406,9 @@ d
 exerce un harcèlement sexuel à l’égard d’autres collègues ou de personnes assistées ou se
 trouvant dans une relation de dépendance.
 
-3 Elle peut libérer de ses fonctions une personne dont les rapports de travail ont été résiliés lorsque c’est
+3 L'autorité d'engagement [Teneur du 2. 4. 2008] peut libérer de ses fonctions une personne dont les
 
-dans l’intérêt public.
+rapports de travail ont été résiliés lorsque c’est dans l’intérêt public.
 Art. 26
 Résiliation avec effet immédiat
 L’une ou l’autre des parties peut résilier les rapports de travail avec effet immédiat s’il existe de justes
@@ -435,34 +417,49 @@ bonne foi, ne permettent pas d’exiger des parties la continuation des rapports
 Art. 27
 Rapports de travail à durée déterminée
 Un engagement à durée déterminée prend fin sans préavis au terme de celle-ci.
+Art. 27a [Introduit le 2. 4. 2008]
+Convention de départ
+1 D’un commun accord, il peut être mis fin aux rapports de travail par une convention de départ.
+2 Des dérogations à la présente loi sont admises quant au délai de préavis (art. 25, al. 1) et à l’indemnité
 
+de départ (art. 32), le montant de celle-ci ne devant par ailleurs pas excéder le maximum prévu par la loi.
+Des contributions peuvent en outre être octroyées au coût d’une aide extérieure à la réorientation
+professionnelle.
+3 A moins que le Conseil-exécutif ne soit, en qualité d’autorité d’engagement, compétent pour conclure la
+
+convention de départ, la compétence en incombe aux Directions ou à la Chancellerie d’Etat, d’entente
+avec le service compétent de la Direction des finances. La convention de départ est conclue d’entente
+avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction
+des finances est concernée.
 Art. 28
 Résiliation en temps inopportun
-1 Après l’échéance de la période probatoire, l’autorité de nomination ne peut résilier les rapports de travail
+1 Après l’échéance de la période probatoire, l’autorité d’engagement ne peut résilier les rapports de travail
+
+[Teneur du 2. 4. 2008]
 
 a
 
-pendant que l’employé, l’employée, l’agent ou l’agente auxiliaire accomplit un service militaire
-suisse, un service civil, un service de protection civile ou un service de la Croix-Rouge ainsi que
-pendant les quatre semaines qui précèdent et qui suivent ce service pour autant qu’il ait duré
-plus de douze jours;
+pendant que l’employé ou l’employée [Teneur du 2. 4. 2008] accomplit un service militaire suisse,
+un service civil, un service de protection civile ou un service de la Croix-Rouge ainsi que pendant
+les quatre semaines qui précèdent et qui suivent ce service pour autant qu’il ait duré plus de
+douze jours;
 
 b
 
 pendant une incapacité de travail partielle ou totale résultant d’une maladie ou d’un accident non
-imputables à la faute de l’employé, de l’employée, de l’agent ou de l’agente auxiliaire, et cela
-durant 60 jours à compter du début de l’incapacité de travail à partir de la deuxième et jusqu’à la
-cinquième année de service, durant 150 jours à partir de la sixième et jusqu’à la neuvième année
-de service et durant 180 jours à partir de la dixième année de service;
+imputables à la faute de l’employé ou de l’employée [Teneur du 2. 4. 2008] , et cela durant 60 jours
+à compter du début de l’incapacité de travail à partir de la deuxième et jusqu’à la cinquième
+année de service, durant 150 jours à partir de la sixième et jusqu’à la neuvième année de service
+et durant 180 jours à partir de la dixième année de service;
 
 c
 
-pendant que l’employé, l’employée, l’agent ou l’agente auxiliaire participe, avec l’accord de
-l’autorité, à un service d’aide à l’étranger ordonné par l’autorité fédérale compétente;
+pendant que l’employé ou l’employée [Teneur du 2. 4. 2008] participe, avec l’accord de l’autorité,
+à un service d’aide à l’étranger ordonné par l’autorité fédérale compétente;
 
 d
 
-pendant la grossesse de l’employée ou de l’agente auxiliaire et au cours des 16 semaines qui
+pendant la grossesse de l’employée [Teneur du 2. 4. 2008] et au cours des 16 semaines qui
 suivent l’accouchement;
 
 e
@@ -474,8 +471,7 @@ femmes et hommes (loi sur l’égalité, LEg) [ RS 151.1] et pendant les six moi
 f
 
 pendant la durée d’une grève ou d’un lock-out licites, pour autant que les employés ou
-employées ou les agents ou agentes auxiliaires prennent part à la grève ou soient concernés par
-le lock-out.
+employées [Teneur du 2. 4. 2008] prennent part à la grève ou soient concernés par le lock-out.
 
 2 Toute résiliation prononcée pendant l’une des périodes prévues à l’alinéa 1 est nulle. Si la résiliation a
 
@@ -492,20 +488,21 @@ Conséquences d’une résiliation non motivée
 1 Si les rapports de travail sont résiliés par voie de décision sans motifs pertinents au sens de l’article 25,
 
 alinéa 2, ou sans justes motifs au sens de l’article 26, la personne concernée continue d’être employée.
-2 Si l’autorité de nomination constate qu’il est impossible de continuer d’employer la personne concernée
+2 Si l’autorité d'engagement [Teneur du 2. 4. 2008] constate qu’il est impossible de continuer d’employer la
 
-pour des raisons dont celle-ci n’est pas responsable, celle-ci bénéficie d’un droit au sens de l’article 32 ou
-33.
+personne concernée pour des raisons dont celle-ci n’est pas responsable, celle-ci bénéficie d’un droit au
+sens de l’article 32 ou 33.
 Art. 30
 Résiliation à la suite de la suppression d’un poste
-1 L’autorité de nomination résilie les rapports de travail par voie de décision si un poste est supprimé et
+1 L’autorité d’engagement résilie les rapports de travail par voie de décision si un poste est supprimé et
 
-que l’employé, l’employée, l’agent ou l’agente auxiliaire ne peut pas être mutée au sens de l’article 23.
+que l’employé ou l’employée ne peut pas être mutée au sens de l’article 23. [Teneur du 2. 4. 2008]
 2 L’autorité s’efforce de proposer un poste acceptable aux personnes concernées.
 3 Le Conseil-exécutif prend par voie d’ordonnance des mesures visant à faciliter le placement du
 
 personnel et à éviter dans la mesure du possible des licenciements faisant suite à des suppressions de
 postes ou à les accompagner d’un volet social par le biais du financement de mesures de soutien.
+
 Art. 31
 Poste acceptable
 1 Un poste est considéré comme acceptable lorsque les conditions suivantes sont remplies de manière
@@ -554,7 +551,9 @@ faute de leur part ont droit, de la part de l’institution de prévoyance comp�
 spéciale à hauteur de la rente d’invalidité et, s’ils en remplissent les conditions, à des rentes pour enfant si,
 à la date où les rapports de travail sont résiliés, ils ont atteint l’âge de 56 ans et font état d’au moins 16
 années de cotisation auprès de l’institution de prévoyance.
-2 La rente spéciale est versée jusqu’à l’âge de 65 ans.
+2 La rente spéciale est versée jusqu’à ce que le droit réglementaire complet à la rente de vieillesse soit
+
+atteint. [Teneur du 2. 4. 2008]
 3 Quiconque a droit à une rente spéciale a également droit à une rente de raccordement de la part de
 
 l’institution de prévoyance.
@@ -573,22 +572,25 @@ Lorsque les rapports de travail sont résiliés conformément à l’article 30,
 acceptable au sens de l’article 31 n’a pu être offert à la personne concernée, le licenciement est considéré
 comme non fautif.
 Art. 35
-Détermination de la faute en matière de prévoyance
-1 Si l’autorité de nomination résilie les rapports de travail, elle détermine si le licenciement est fautif ou
 
-non au sens des conditions fixées pour bénéficier de prestations de prévoyance spéciales ou de
-l’indemnité de départ. Cette détermination lie l’institution de prévoyance, sous réserve de la décision de
-l’instance juridictionnelle compétente en vertu de la loi fédérale sur la prévoyance professionnelle
-vieillesse, survivants et invalidité (LPP).
+Détermination de la faute en matière de prévoyance
+1 Si l’autorité d'engagement [Teneur du 2. 4. 2008] résilie les rapports de travail, elle détermine si le
+
+licenciement est fautif ou non au sens des conditions fixées pour bénéficier de prestations de prévoyance
+spéciales ou de l’indemnité de départ. Cette détermination lie l’institution de prévoyance, sous réserve de
+la décision de l’instance juridictionnelle compétente en vertu de la loi fédérale sur la prévoyance
+professionnelle vieillesse, survivants et invalidité (LPP).
 2 La détermination de la faute incombe à la Direction concernée ou la Chancellerie d’Etat d’entente avec
 
-la Direction des finances lorsque l’autorité de nomination est la Direction elle-même ou l’une des unités
-administratives qui lui sont subordonnées. La détermination de la faute intervient d’entente avec la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des
-finances est concernée.
-3 La détermination de la faute incombe au Conseil-exécutif lorsqu’il est lui-même l’autorité de nomination.
+la Direction des finances lorsque l’autorité d'engagement [Teneur du 2. 4. 2008] est la Direction elle-même
+ou l’une des unités administratives qui lui sont subordonnées. La détermination de la faute intervient
+d’entente avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques lorsque la
+Direction des finances est concernée.
+3 La détermination de la faute incombe au Conseil-exécutif lorsqu’il est lui-même l’autorité d'engagement
 
-L’autorité compétente conformément à l’alinéa 2 peut déférer la détermination de la faute au Conseilexécutif si la faute prête à contestation à l’intérieur de l’administration.
+[Teneur du 2. 4. 2008] . L’autorité compétente conformément à l’alinéa 2 peut déférer la détermination de la
+faute au Conseil-exécutif si la faute prête à contestation à l’intérieur de l’administration.
+
 Art. 36
 Financement des frais
 Le canton indemnise la CPB et la CACEB pour les prestations supplémentaires et les pertes de recettes
@@ -646,6 +648,7 @@ des affaires communales et des affaires ecclésiastiques.
 Art. 39
 Résiliation par achèvement de la période de fonction
 1 Les rapports de travail s’achèvent à la fin de la période de fonction.
+
 2 Lorsque la Cour suprême envisage de ne pas reconduire la nomination d’un membre d’autorité à titre
 
 principal, elle en informe la personne concernée au moins six mois avant l’échéance de la période de
@@ -653,7 +656,6 @@ fonction en lui indiquant les motifs de son intention. Pour que la nonreconducti
 valable, elle doit avoir été annoncée à la personne concernée en respectant le délai de préavis.
 Art. 40
 Démission pendant la période de fonction
-
 Les membres d’autorité à titre principal et les ecclésiastiques qui désirent démissionner pendant la
 période de fonction font parvenir leur démission à l’autorité de surveillance moyennant un préavis d’au
 moins trois mois. Il incombe à l’autorité de surveillance de l’accepter ou de la refuser; elle doit l’accepter à
@@ -681,13 +683,14 @@ la Commission de justice du Grand Conseil pour ce qui concerne les membres de la
 suprême et du Tribunal administratif, les membres des tribunaux de première instance, le
 procureur général ou la procureure générale, les juges d’instruction, les procureurs et les
 procureures, les présidents et présidentes des tribunaux des mineurs, les procureurs et
-procureures des mineurs, les membres du Tribunal arbitral des assurances sociales, le président
-ou la présidente et les membres de la Commission des recours en matière fiscale, de la
-Commission d’estimation en matière d’expropriation, de la Commission des améliorations
-foncières et de la Commission des recours en matière de mesures à l’égard des conducteurs de
-véhicules, les juges suppléants de la Cour suprême et du Tribunal administratif, les juges
-exerçant leur fonction à titre accessoire ainsi que le président ou la présidente et les membres de
-la Commission de recours en matière de privation de liberté à des fins d’assistance;
+procureures des mineurs, les membres du Tribunal arbitral des assurances sociales, les juges à
+fonction principale et les membres de la Commission des recours en matière fiscale, le président
+ou la présidente et les membres [Teneur du 22. 11. 2007] de la Commission d’estimation en
+matière d’expropriation, de la Commission des améliorations foncières et de la Commission des
+recours en matière de mesures à l’égard des conducteurs de véhicules, les juges suppléants de
+la Cour suprême et du Tribunal administratif, les juges exerçant leur fonction à titre accessoire
+ainsi que le président ou la présidente et les membres de la Commission de recours en matière
+de privation de liberté à des fins d’assistance;
 
 b
 
@@ -720,14 +723,15 @@ fautive
 dispositions des articles 31 à 36 s’appliquent. Le tribunal de révocation détermine, sous réserve de l’alinéa
 2, si la non-réélection, la non-reconduction de la nomination ou la résiliation avant la fin de la période de
 fonction est fautive ou non.
-2 La détermination de la faute incombe au Conseil-exécutif pour ce qui concerne les ecclésiastiques.
+2 En ce qui concerne les ecclésiastiques, la détermination de la faute incombe au Conseil-exécutif après
 
+audition de l’autorité ecclésiastique supérieure et du conseil de paroisse compétent. [Teneur du 2. 4. 2008]
 Art. 44
 Répartition des charges spéciale pour les ecclésiastiques
 1 En cas de non-réélection ou de révocation non fautives d’ecclésiastiques, la paroisse rembourse au
 
-canton, en totalité ou en partie, le montant des prestations supplémentaires qu’il a restitué à la CPB en
-vertu de l’article 36.
+canton, en totalité ou en partie, l’indemnité de départ qu’il a versée en vertu de l’article 32 ou le montant
+des prestations supplémentaires qu’il a restitué à la CPB en vertu de l’article 36. [Teneur du 2. 4. 2008]
 2 Le Conseil-exécutif fixe le montant que la paroisse doit rembourser au canton.
 
 3. Droits et devoirs des agents et des agentes
@@ -738,10 +742,11 @@ Liberté d’établissement
 2 Lorsque des intérêts publics prépondérants l’exigent, le Conseil-exécutif peut, par voie d’ordonnance,
 
 instituer une obligation de résidence pour certaines catégories professionnelles.
-3 Lorsque la fonction l’exige, les agents et les agentes peuvent être contraints par l’autorité de nomination
+3 Lorsque la fonction l’exige, les agents et les agentes peuvent être contraints par l’autorité d'engagement
 
-d’élire domicile dans un lieu ou une région déterminés. Un logement de service peut en outre leur être
-attribué.
+[Teneur du 2. 4. 2008] d’élire domicile dans un lieu ou une région déterminés. Un logement de service peut
+en outre leur être attribué.
+
 Art. 46
 Données personnelles
 Les agents et les agentes ont le droit de consulter leurs données personnelles.
@@ -757,9 +762,9 @@ et chacune de leurs collaboratrices un entretien au cours duquel est dressé un 
 entretien porte essentiellement sur l’appréciation des performances et du comportement de la personne
 concernée, la détermination des objectifs à atteindre, les conditions et l’ambiance de travail ainsi que
 l’évolution et les perspectives professionnelles.
-2 Les employés, employées, agents et agentes auxiliaires peuvent à tout moment exiger un entretien
+2 Les employés et employées [Teneur du 2. 4. 2008] peuvent à tout moment exiger un entretien portant sur
 
-portant sur un ou plusieurs des points essentiels cités à l’alinéa 1.
+un ou plusieurs des points essentiels cités à l’alinéa 1.
 3 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il peut édicter des
 
 réglementations dérogatoires pour des catégories professionnelles déterminées.
@@ -827,6 +832,7 @@ Participation à la formation
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
 Art. 57
+
 Horaire de travail et formes de travail
 Le Conseil-exécutif fixe l’horaire de travail et les formes de travail par voie d’ordonnance. Il est en
 particulier habilité à différencier les diverses catégories de personnel et à adopter des réglementations
@@ -837,14 +843,21 @@ Secret de fonction, déposition en justice
 
 leurs fonctions et qui, de par leur nature même ou en vertu de prescriptions particulières, doivent être
 tenus secrets. Cette obligation demeure après la résiliation des rapports de travail.
-
 2 Les agents et les agentes ne peuvent déposer sur ces faits devant les tribunaux, devant d’autres
 
 autorités de justice indépendantes de l’administration, en première instance en procédure administrative
-ou en procédure de recours administratif qu’avec l’autorisation de l’autorité de surveillance compétente.
-Une habilitation générale s’applique aux organes de la police judiciaire.
-3 Cette autorisation ne peut être refusée que si des intérêts publics ou privés prépondérants l’exigent.
-4 Les droits et les obligations de renseigner et d’annoncer fixés par la législation spéciale sont réservés.
+ou en procédure de recours administratif qu’avec l’autorisation de l’autorité [Teneur du 2. 4. 2008]
+compétente. Une habilitation générale s’applique aux organes de la police judiciaire.
+3 L’octroi de l’autorisation de déposer incombe à l’autorité de surveillance. Si celle-ci est le Conseil-
+
+exécutif, l’octroi de l’autorisation de déposer incombe à la Direction concernée ou à la Chancellerie d’Etat.
+[Teneur du 2. 4. 2008]
+4 Cette autorisation ne peut être refusée que si des intérêts publics ou privés prépondérants l’exigent.
+
+[Anciens alinéas 3 et 4]
+5 Les droits et les obligations de renseigner et d’annoncer fixés par la législation spéciale sont réservés.
+
+[Anciens alinéas 3 et 4]
 
 Art. 59
 Récusation
@@ -882,7 +895,6 @@ des parties.
 2 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives [
 
 RSB 155.21] sont applicables.
-3
 
 Art. 60
 Propriété intellectuelle
@@ -894,9 +906,9 @@ l’employeur sans autre formalité.
 
 des obligations de service doivent être communiqués à l’employeur; celui-ci peut les acquérir moyennant
 une indemnisation équitable dans les six mois suivant cette communication.
-3 L’autorité de nomination peut, par décision ou par contrat, renoncer totalement ou partiellement aux
+3 L’autorité d'engagement [Teneur du 2. 4. 2008] peut, par décision ou par contrat, renoncer totalement ou
 
-droits de l’employeur.
+partiellement aux droits de l’employeur.
 Art. 61
 Interdiction d’accepter des dons
 1 Il est interdit aux agents et aux agentes d’accepter ou de se faire promettre, pour eux-mêmes ou pour
@@ -913,7 +925,6 @@ Droit au traitement
 1 Les agents et les agentes ont droit pendant la durée des rapports de travail à un traitement et, le cas
 
 échéant, à des allocations.
-
 2 Le montant des prestations en nature est déduit du traitement. Le Conseil-exécutif fixe ledit montant.
 
 Art. 63
@@ -963,8 +974,8 @@ Art. 65
 Traitement en cas de maladie ou d’accident
 1 Les agents et les agentes qu’une maladie ou un accident non imputables à une faute de leur part
 
-empêchent de fournir une prestation de travail touchent, compte tenu de la durée des rapports de travail,
-la totalité ou une partie de leur traitement pendant une période limitée.
+empêchent de fournir une prestation de travail touchent la totalité ou une partie de leur traitement pendant
+une période limitée. [Teneur du 2. 4. 2008]
 2 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il définit notamment le montant
 
 et la durée des paiements. Le traitement continue d’être versé pendant deux ans au maximum.
@@ -974,20 +985,21 @@ Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fix
 durée des rapports de travail.
 Art. 67
 Poursuite du versement du traitement aux membres de la famille
+
 1 En cas de décès d’un agent ou d’une agente, les membres de sa famille ou d’autres personnes qui
 
 étaient à sa charge ont le droit de percevoir son traitement depuis la date du décès jusqu’à la fin du mois
 courant ainsi que les trois mois suivants.
 2 Au cas où la poursuite du versement du traitement est répartie entre plusieurs ayants droit, la prestation
 
-totale versée ne peut pas excéder trois mois du traitement correspondant. Si les ayants droit ont perçu des
-prestations d’entretien fondées sur un contrat ou sur un jugement, lesdites prestations continuent d’être
-versées au maximum à concurrence du montant versé jusque-là et au plus pendant trois mois.
+totale versée ne peut pas excéder le montant défini à l’alinéa 1. [Teneur du 2. 4. 2008] Si les ayants droit ont
+perçu des prestations d’entretien fondées sur un contrat ou sur un jugement, lesdites prestations
+continuent d’être versées au maximum à concurrence du montant versé jusque-là et au plus pendant trois
+mois.
 4.1.2 Système salarial
 Art. 68
 Composantes du traitement
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
-
 2 Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction.
 3 La composante individuelle du traitement représente au maximum 60 pour cent du traitement de base.
 
@@ -1033,6 +1045,7 @@ une catégorie professionnelle lorsque les circonstances particulières l’exig
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
 Art. 73
+
 Exceptions à l’évaluation des performances et du comportement
 Le Conseil-exécutif désigne les fonctions dont les tâches rendent inopportune une évaluation des
 performances et du comportement influant sur le traitement. Il fixe la progression du traitement ou le
@@ -1047,7 +1060,6 @@ renchérissement et de la situation financière du canton.
 
 Art. 75
 Financement de la progression des traitements
-
 1 Le Conseil-exécutif fixe chaque année la part de la masse salariale qui peut être affectée à la
 
 progression générale et la progression individuelle des traitements.
@@ -1066,8 +1078,8 @@ Art. 77
 Conditions spéciales
 1 Le Conseil-exécutif édicte la réglementation régissant les indemnités supplémentaires pour le travail
 
-effectué dans des conditions spéciales (heures supplémentaires, service de garde, travail de nuit, de fin de
-semaine ou par équipes, etc.).
+effectué dans des conditions spéciales (service de garde, travail de nuit, de fin de semaine ou par équipes,
+etc.). [Teneur du 2. 4. 2008]
 2 Le Conseil-exécutif désigne les catégories professionnelles qui n’ont pas droit aux indemnités
 
 supplémentaires.
@@ -1075,7 +1087,7 @@ Art. 78
 Indemnité de mutation
 Le Conseil-exécutif règle les indemnités de mutation qui sont versées dans les cas de rigueur.
 Art. 79
-Personnel en cours de formation, personnel âgé de moins de 18 ans et agents et agentes auxiliaires
+Traitements dérogatoires [Teneur du 2. 4. 2008]
 1 Le Conseil-exécutif peut fixer des traitements dérogeant aux classes de traitement pour
 
 a
@@ -1092,7 +1104,7 @@ le personnel âgé de moins de 18 ans et
 
 d
 
-les agents et agentes auxiliaires.
+... [Abrogée le 2. 4. 2008]
 
 2 Il n’est pas lié au traitement de base minimal conformément à l’annexe à la présente loi.
 
@@ -1101,21 +1113,22 @@ Prestataires de services à titre accessoire
 1 Les prestataires de services à titre accessoire perçoivent pour leur activité une indemnité, dont le
 
 montant est fixé par le Conseil-exécutif ou par l’unité administrative habilitée par lui.
+
 2 Les montants des indemnités fixés par le droit fédéral sont réservés.
 
 4.1.4 Réglementations spéciales
 Art. 81
 Autorités judiciaires
-1 Les membres de la Cour suprême et du Tribunal administratif, le président ou la présidente de la
+1 Les membres de la Cour suprême et du Tribunal administratif, les juges à fonction principale [Teneur du
 
-Commission des recours en matière fiscale et le procureur général ou la procureure générale sont placés
-dans la classe de traitement la plus élevée.
+22. 11. 2007] de la Commission des recours en matière fiscale et le procureur général ou la procureure
+
+générale sont placés dans la classe de traitement la plus élevée.
 2 Le président ou la présidente respectivement de la Cour suprême et du Tribunal administratif touche un
 
 supplément annuel de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction du
 renchérissement.
 Art. 82
-
 Chancelier ou chancelière
 1 Le chancelier ou la chancelière est placée dans la classe de traitement la plus élevée.
 2 Il ou elle reçoit une indemnité personnelle de représentation de 5000 francs par an. Le Conseil-exécutif
@@ -1125,77 +1138,59 @@ peut adapter ce montant en fonction du renchérissement.
 
 analogie.
 4.2 Allocations
-4.2.1 Allocation pour enfant
-Art. 83
-Droit à l’allocation
-1 L’allocation pour enfant est versée pour chaque enfant jusqu’à ce qu’il ait atteint l’âge de 18 ans.
-
-L’allocation est en outre versée pour les enfants jusqu’à ce qu’ils aient atteint l’âge de 25 ans s’ils suivent
-une formation et qu’ils n’exercent pas d’activité lucrative complète.
-2 Sur requête, l’allocation pour enfant est versée sans limitation d’âge pour les enfants qui se trouvent
-
-durablement dans l’incapacité totale ou partielle d’exercer une activité lucrative, à condition qu’en plus de
-la rente de l’assurance-invalidité, ils ne perçoivent par ailleurs ni rente ni dotation permanente et que cette
-incapacité soit intervenue avant l’âge de 20 ans.
-3 Les enfants du conjoint et les enfants placés sont assimilés aux propres enfants.
-
-Art. 84
-Montant et versement
-1 L’allocation pour enfant s’élève à 1800 francs par an pour chaque enfant jusqu’à l’âge de douze ans et à
-
-2160 francs par an pour chaque enfant âgé de plus de douze ans.
-2 Les agents et agentes travaillant au moins à 50 pour cent ont droit à la totalité de l’allocation pour
-
-enfant. Ceux qui travaillent à moins de 50 pour cent y ont droit proportionnellement au double de leur
-degré d’occupation. Les couples travaillant à temps partiel pour le canton et ayant des enfants communs
-ont droit à la totalité de l’allocation pour enfant si leurs degrés d’occupation additionnés dépassent 50 pour
-cent.
-3 Lorsqu’ils travaillent au moins à 25 pour cent, les agents et les agentes qui élèvent seuls leur enfant et
-
-ceux dont le conjoint ou le partenaire enregistré n’exerce pas d’activité lucrative et touche une rente en
-vertu de la loi fédérale du 19 juin 1959 sur l’assuranceinvalidité (LAI) [RS 831.20], ont droit à la totalité de
-l’allocation pour enfant. [Teneur du 8. 9. 2005]
-4 Les allocations pour enfant sont adaptées au renchérissement en vertu des dispositions de la loi du 5
-
-mars 1961 sur les allocations pour enfants aux personnes salariées (LAE) [ RSB 832.71] .
-5 Les agents et les agentes étranger n’ont droit à l’allocation pour enfant que si leurs enfants vivent avec
-
-eux en Suisse. Le Conseil-exécutif est habilité à dispenser les ressortissants et ressortissantes de certains
-Etats de cette obligation et à édicter des dispositions spéciales sur le droit aux allocations pour enfant.
+4.2.1 Allocations familiales [Teneur du 2. 4. 2008]
+Art. 83 [Teneur du 2. 4. 2008]
+Allocation pour enfant et allocation de formation professionnelle [Teneur du 2. 4. 2008]
+Les agents et agentes ont droit à des allocations familiales (allocation pour enfant et allocation de
+formation professionnelle) en vertu de la loi fédérale du 24 mars 2006 sur les allocations familiales (loi sur
+les allocations familiales, LAFam) [RS 836.2] et de la loi cantonale du 11 juin 2008 sur les allocations
+familiales (LCAFam) [RSB 832.71].
+Art. 84 [Teneur du 2. 4. 2008]
+Caisse de compensation pour allocations familiales [Teneur du 2. 4. 2008]
+Le canton adhère en sa qualité d’employeur à l’une des caisses de compensation pour allocations
+familiales existantes ou participe à la création d’une nouvelle caisse.
 Art. 85
-Droits en concurrence
-1 Il ne peut être versé qu’une allocation pour enfant par enfant.
-2 Si le père et la mère se trouvent tous les deux dans des rapports de travail avec le canton, l’allocation
-
-pour enfant est versée
-a
-
-au parent désigné d’un commun accord par les parents, lorsqu’ils exercent tous les deux
-l’autorité parentale;
-
-b
-
-au parent qui a la garde de l’enfant, ou
-
-c
-
-au parent qui subvient en majeure partie à l’entretien de l’enfant.
-
+... [Abrogé le 2. 4. 2008]
 4.2.2 Allocation d’entretien
-Art. 86
-1 Les agents et les agentes qui ont droit à l’allocation pour enfant conformément à l’article 83 reçoivent
+Art. 86 [Teneur du 2. 4. 2008]
+1 Les agents et agentes qui ont droit aux allocations familiales conformément à l’article 83 reçoivent en
 
-une allocation d’entretien équivalant à 200 pour cent du montant de l’allocation pour enfant versée pour les
-enfants jusqu’à l’âge de douze ans.
-2 Si le père et la mère perçoivent tous les deux l’allocation d’entretien prévue par la présente loi ou des
+plus une allocation d’entretien, fixée par le Conseil-exécutif. Le montant de l’allocation annuelle dépend du
+nombre d’enfants remplissant les conditions et s’élève au maximum à
+a
+b
+c
+d
+e
+f
 
-allocations analogues versées par d’autres employeurs, le montant total qu’ils perçoivent à eux deux ne
-peut être supérieur au montant maximal de l’alinéa 1.
-3 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation d’entretien
+3600 francs
+3000 francs
+2400 francs
+1800 francs
+1200 francs
+600 francs
+
+pour un enfant,
+pour deux enfants,
+pour trois enfants,
+pour quatre enfants,
+pour cinq enfants,
+pour six enfants.
+
+2 Les parents de plus de six enfants remplissant les conditions ne reçoivent pas d’allocation d’entretien.
+3 Les agents et agentes qui ne perçoivent pas les allocations familiales pour cause de concours de droits
+
+ont tout de même droit à l’allocation d’entretien. Si le père et la mère perçoivent tous les deux l’allocation
+d’entretien prévue par la présente loi ou des allocations analogues versées par d’autres employeurs, le
+
+montant total qu’ils perçoivent à eux deux ne peut être supérieur au montant maximal fixé à l’alinéa 1.
+4 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation d’entretien
 
 proportionnellement à leur degré d’occupation.
-4 Les articles 83 et 85 s’appliquent par analogie.
+5 Le Conseil-exécutif adapte périodiquement l’allocation d’entretien au renchérissement conformément au
 
+taux déterminant pour les traitements de base (art. 74).
 4.2.3 Allocation de fonction
 Art. 87
 1 Pour l’attribution temporaire de tâches supplémentaires ou la suppléance de longue durée, les agents et
@@ -1246,10 +1241,10 @@ durée maximale d’un mois civil ou d’une indemnité en espèces équivalente
 des rapports de travail.
 Art. 92
 Autres systèmes d’incitation
-
 Le Conseil-exécutif peut instaurer, par voie d’ordonnance, d’autres systèmes d’incitation dans le but
 d’encourager les performances et de préserver la compétitivité du canton sur le marché de l’emploi.
 4.4 Contributions à la formation
+
 Art. 93
 1 L’employeur peut prendre en charge la totalité ou une partie des frais de formation, de perfectionnement
 
@@ -1268,7 +1263,18 @@ peuvent être assumées par l’employeur s’il est prouvé que cela présente 
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance, notamment les compétences ainsi que la
 
 forme et les modalités de l’obligation de remboursement.
-4.5 Autres prestations
+4.5 Avantages et autres prestations [Teneur du 2. 4. 2008]
+Art. 93a [Introduit le 2. 4. 2008]
+Avantages
+1 Le Conseil-exécutif peut accorder des avantages aux agents et agentes cantonaux, notamment en
+
+finançant des événements d’entreprise, en offrant des réductions sur les abonnements aux transports
+publics et en proposant des places de crèche.
+2 Les prestations financières prévues à l’alinéa 1 ne doivent pas excéder au total cinq pour mille de la
+
+masse salariale annuelle.
+3 Le Conseil-exécutif règle les détails.
+
 Art. 94
 Vacances
 1 Les agents et les agentes ont droit à des vacances annuelles d’une durée de quatre semaines au
@@ -1298,14 +1304,17 @@ l’article 32 et les indemnisations conformément aux articles 51 et 54, se pre
 de la date d’exigibilité.
 5. Protection d’assurance
 Art. 98
-Assurance-accidents
+
+Assurances [Teneur du 2. 4. 2008]
 1 Les agents et les agentes sont assurés conformément aux prescriptions de la loi fédérale du 20 mars
 
 1981 sur l’assurance-accidents (LAA) [ RS 832.20] .
 2 Le Conseil-exécutif peut souscrire des assurances supplémentaires LAA et déterminer les modalités de
 
 la participation du canton au paiement des primes en sa qualité d’employeur.
+3 Il peut en outre souscrire des assurances d’indemnités journalières en cas de maladie. Le canton
 
+participe en tant qu’employeur en payant la moitié des primes. [Introduit le 2. 4. 2008]
 Art. 99
 Prévoyance professionnelle
 1 Les agents et les agentes ont droit à une assurance convenable contre les risques de la vieillesse, de
@@ -1359,24 +1368,51 @@ négligence grave vis-à-vis du canton ou de l’organisation publique qui les e
 2 Lorsque plusieurs personnes responsables ont causé ensemble le dommage, elles répondent
 
 proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
+
 3 Le canton ou l’organisation publique concernée peut renoncer totalement ou partiellement à exercer ses
 
 droits envers les personnes responsables si cela s’avère justifié compte tenu des circonstances. Il ou elle
 prendra en particulier en considération les circonstances dans lesquelles le dommage est survenu, le
 comportement dont ont jusque-là fait preuve les personnes responsables ainsi que la situation financière
 de celles-ci si elle est difficile.
-Art. 104
+Art. 104 [Teneur du 10. 4. 2008]
 Procédure
+1. en cas de prétentions contre le canton [Teneur du 10. 4. 2008]
+1 La Direction chargée du domaine dont relèvent les faits motivant les prétentions statue par voie de
 
-1 L’action portant sur des prétentions élevées en vertu de la présente loi contre le canton ou contre des
+décision sur les prétentions contestées qui sont dirigées contre le canton et concernent des dommagesintérêts ou une indemnité à titre de réparation morale.
+2 La demande de dommages-intérêts ou d’indemnité à titre de réparation morale dûment motivée doit être
 
-personnes ou des organisations extérieures à l’administration est exercée conformément aux prescriptions
-de la LPJA.
-2 Une action contre le canton n’est recevable que si ses auteurs se sont auparavant adressés sans
+adressée par écrit et en double exemplaire à la Direction compétente.
+3 Au surplus, la procédure et les voies de droit sont régies par les dispositions de la loi sur la procédure et
 
-succès au Conseil-exécutif ou si celui-ci n’a pas donné de réponse dans les 90 jours suivant le dépôt de la
-demande.
-3 Le dépôt de cette demande auprès du Conseil-exécutif interrompt la prescription.
+la juridiction administratives (LPJA) [RSB 155.21].
+Art. 104a [Introduit le 10. 4. 2008]
+2. en cas de prétentions contre des organisations ou des personnes extérieures à l’administration
+cantonale
+1 Si les faits qui motivent les prétentions se sont produits lors de l’accomplissement de tâches par une
+
+personne ou une organisation au sens de l’article 101, les demandes de dommages-intérêts ou
+d’indemnité à titre de réparation morale doivent être adressées à l’organisation ou à la personne
+concernée, qui statue par voie de décision.
+2 La décision est susceptible de recours devant le Tribunal administratif conformément aux prescriptions
+
+de la loi sur la procédure et la juridiction administratives.
+Art. 104b [Introduit le 10. 4. 2008]
+3. en cas de prétentions contre le canton résultant de l’activité officielle de membres d’autorité à titre
+principal
+1 L’action portant sur des prétentions qui sont élevées contre le canton et concernent des dommages-
+
+intérêts ou une indemnité à titre de réparation morale, lorsqu’elles résultent de l’activité officielle de
+membres du Conseil-exécutif ou de membres d’autorité au sens de l’article 38, alinéa 1, est exercée
+devant le Tribunal administratif. L’alinéa 2 est réservé.
+2 La Cour suprême connaît des actions portant sur de telles prétentions lorsqu’elles résultent de l’activité
+
+officielle de membres du Tribunal administratif.
+3 Une action n’est recevable que si ses auteurs se sont auparavant adressés sans succès au Conseil-
+
+exécutif ou si celui-ci n’a pas donné de réponse dans les nonante jours suivant le dépôt de la demande.
+4 Le dépôt de cette demande auprès du Conseil-exécutif interrompt la prescription.
 
 Art. 105
 Prescriptions supplétives et parallèles
@@ -1394,6 +1430,7 @@ et motivée.
 3 La suite donnée à la dénonciation doit être motivée. La procédure est gratuite. Il n’est pas alloué de
 
 dépens.
+
 Art. 107
 Décision
 1 Sous réserve de prescriptions contraires de la présente loi ou de la législation spéciale, l’employeur rend
@@ -1411,10 +1448,10 @@ responsabilité en vertu de l’article 103;
 
 b
 
-l’autorité de nomination, le service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastique ou l’unité administrative qui est partie au contrat pour
-le canton dans les autres cas de litiges, y compris les litiges portant sur la progression du
-traitement conformément à l’article 72.
+l’autorité d'engagement [Teneur du 2. 4. 2005] , le service compétent de la Direction de la justice,
+des affaires communales et des affaires ecclésiastique ou l’unité administrative qui est partie au
+contrat pour le canton dans les autres cas de litiges, y compris les litiges portant sur la
+progression du traitement conformément à l’article 72.
 
 3 La procédure est gratuite.
 
@@ -1424,9 +1461,8 @@ Procédure
 2 Les recours déposés contre la résiliation de rapports de travail ou prononçant la suspension provisoire
 
 n’ont pas d’effet suspensif à moins que l’autorité d’instruction ne l’ordonne.
-3 Un recours de droit administratif peut être formé pour constatation inexacte ou incomplète des faits et
+3 ... [Abrogé le 10. 4. 2008]
 
-d’autres violations du droit, y compris celles qui sont commises dans l’exercice du pouvoir d’appréciation.
 8. Exécution
 Art. 109
 Ordonnance du Conseil-exécutif
@@ -1468,6 +1504,7 @@ traitement de base annuel brut situé au milieu de l’échelle des traitements.
 travail fixe le mode de perception et l’affectation de la contribution de solidarité.
 9. Dispositions transitoires et dispositions finales
 Art. 111
+
 Rapports de travail existants
 1 L’entrée en vigueur de la présente loi n’interrompt pas les périodes de fonction en cours.
 2 Les rapports de travail à durée indéterminée existants à la date d’entrée en vigueur de la présente loi se
@@ -1497,7 +1534,6 @@ recours obéissent au nouveau droit.
 Art. 115
 Mise en œuvre du résultat de la votation populaire du 28 novembre 2004
 1. Si le «Projet populaire pour un système de salaires équitable» déposé le 16 avril 2004 est adopté en
-
 votation populaire, l’article 72 entre en vigueur avec le libellé suivant:
 1 La progression au sein d’une classe de traitement intervient par le passage à un échelon de traitement
 
@@ -1531,6 +1567,7 @@ pris en compte pour la progression du traitement.
 3 Une progression de traitement peut exceptionnellement être accordée à un collaborateur, à une agent, à
 
 une agente ou à une catégorie professionnelle lorsque les circonstances particulières l’exigent.
+
 4 Il n’existe pas de droit à la progression du traitement.
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
@@ -1558,7 +1595,9 @@ hommes (LiLEg): [RSB 152.072]
 8. Loi du 19 février 1990 sur la navigation et l’imposition des bateaux (loi sur la navigation): [RSB
 767.1]
 
-9. Loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (LAE): [RSB 832.71]
+9. Loi du 5 mars 1961 sur les allocations pour enfants aux personnes salariées (LAE): [Abrogée par
+L cantonale du 11. 6. 2008 sur les allocations familiales (LCAFam); RSB 832.71]
+
 10. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l’assurance-vieillesse et survivants
 (LiLAVS): [RSB 841.11]
 11. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l’assurance-invalidité (LiLAI): [RSB
@@ -1580,6 +1619,7 @@ Art. 119
 Publication
 La publication conformément à l’article 54 de la loi du 5 mai 1980 sur les droits politiques (LDP) [RSB
 141.1] intervient après la validation des résultats de la votation populaire sur le «Projet populaire pour un
+
 système de salaires équitable» (art. 18 LDP).
 Art. 120
 Entrée en vigueur
@@ -1722,5 +1762,25 @@ Modifications
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+22.11.2007 L
+ROB 08–49 (II.); L sur la Commission des recours en matière fiscale (LCRF); en vigueur dès le 1. 1. 2009
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
+2.4.2008 L
+ROB 08–108; en vigueur dès le 1. 1. 2009
+Dispositions transitoires
+1. Les rapports de travail créés par voie de décision avant le 31 décembre 2008 se poursuivent
+conformément au nouveau droit. En cas de modification, la décision est toutefois remplacée par
+un contrat.
+2. Les collaborateurs et collaboratrices à qui l’entrée en vigueur de la nouvelle loi au 1er janvier
+2009 vaut une situation moins bonne en ce qui concerne les allocations pour enfants et les
+allocations d’entretien ont droit aux prestations selon l’ancien régime pour les enfants nés avant
+le 1er janvier 2009.
+3. Ils peuvent demander la totalité de la différence auprès du service compétent de la Direction des
+finances dès que l’obligation du canton de verser les prestations prend fin.
+4. Les dispositions transitoires des chiffres 2 et 3 sont applicables pendant dix ans.
+Mise au net de lois et de décrets
+Le Conseil-exécutif est habilité à apporter par voie d’ordonnance des modifications à des lois et à
+des décrets ne concernant que la terminologie de la présente modification.
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
