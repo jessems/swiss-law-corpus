@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114476/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "pdf"
 ---
 
-Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2008 (en vigueur)
+Adopté le 14.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 sur le port de la robe judiciaire
@@ -38,7 +38,7 @@ salles d'audience :
 
 Les membres des tribunaux de prud'hommes (art. 12 LJT A) ne portent pas la robe.
 
-Art. 2
+Art. 2 2
 1
 
 Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences la robe ou un vêtement noir
@@ -48,16 +48,14 @@ ou foncé :
 –
 –
 –
-–
 
-les juges des assurances ;
 les juges de paix ;
-le greffier et les greffiers-substituts du Tribunal cantonal ;
-les greffiers et les greffiers-substituts des tribunaux d'arrondissement ;
+les greffiers du Tribunal cantonal ;
+les greffiers des tribunaux d'arrondissement ;
 les vice-présidents du Tribunal des baux ;
-le greffier et les greffiers-substituts du Tribunal des baux.
+les greffiers du Tribunal des baux.
 
-Art. 3 1
+Art. 3 1, 2
 1
 
 Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences un vêtement noir ou foncé :
@@ -67,7 +65,7 @@ Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces 
 –
 
 les assesseurs de la Cour de droit administratif et public ;
-les assesseurs du Tribunal des assurances ;
+les assesseurs de la Cour des assurances sociales ;
 les assesseurs et les greffiers des justices de paix ;
 les juges assesseurs et les experts du Tribunal des baux.
 
@@ -116,7 +114,7 @@ Tableau des modifications ( RPR )
 173.01.7
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Règlement sur le port de la robe judiciaire (RPR)
 du 14.12.2004
@@ -152,7 +150,7 @@ Modification
 
 (RA/FAO 16.12.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -166,14 +164,39 @@ Art.
 
 Alinéa(s)
 
+173.01.7-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Modification
 
-historique article
-historique article
+(RA/FAO 17.12.2010)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 17.12.2010)
+
+bloc le 07.12.2010
+Actes liés
+Art.
+1
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (RPR)
 
@@ -193,4 +216,5 @@ Art. 1
 
 lien vers article
 
+Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
 Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
