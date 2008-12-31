@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109882/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Archäologie und Kulturgüterschutz
 (Denkmalschutzgesetz)
 vom 26. April 19901)
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung sowie in Vollziehung des
-Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten
-vom 6. Oktober 19662) und der Kulturgüterschutzverordnung vom 17. Oktober 19843),
+gestützt auf § 41 Bst. b der Kantonsverfassung2) sowie in Vollziehung von Art.
+25 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom
+1. Juli 19663), des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 19664), der Kulturgüterschutzverordnung vom 17. Oktober 19845),
 beschliesst:
 1. Abschnitt
 Allgemeines und Begriffe
@@ -29,33 +29,37 @@ Dieses Gesetz regelt die Erforschung, Erhaltung und Pflege der Denkmäler sowie 
 Begriff des Denkmals und des Kulturgutes
 1
 Denkmäler nach diesem Gesetz sind Siedlungsteile, Gebäudegruppen,
-gestaltete Freiräume, Verkehrsanlagen, Einzelbauten, archäologische Stätten und Funde sowie in einer engen Beziehung hiezu stehende bewegliche
-Objekte, die einen besonderen wissenschaftlichen, kulturellen oder heimatkundlichen Wert aufweisen.
-2
-Für den Begriff des Kulturgutes gilt das Bundesgesetz über den Schutz
-der Kulturgüter bei bewaffneten Konflikten2).
+gestaltete Freiräume, Verkehrsanlagen, Einzelbauten, archäologische Stätten
 GS 23, 545
-SR 520.3
+BGS 111.1
 3)
+SR 451
+4)
+SR 520.3
+5)
 SR 520.31
 1)
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 423.11
+und Funde sowie in einer engen Beziehung hiezu stehende bewegliche
+Objekte, die einen sehr hohen wissenschaftlichen, kulturellen oder heimatkundlichen Wert aufweisen.1)
+2
+Für den Begriff des Kulturgutes gilt das Bundesgesetz über den Schutz
+der Kulturgüter bei bewaffneten Konflikten2).
 3
 Je nach ihrem Wert sind Denkmäler und Kulturgüter von nationaler,
 regionaler oder lokaler Bedeutung.
-
 §3
 Schutzziele
 Denkmäler sollen von den Eigentümern und den Fachinstanzen gepflegt,
 wissenschaftlich erforscht und in ihrem Bestand gesichert werden.
-§4
+§ 41)
 Verzeichnis der geschützten Denkmäler (Denkmalverzeichnis)
-Objekte, an deren Erhaltung ein erhebliches öffentliches Interesse besteht,
+Objekte, an deren Erhaltung ein sehr hohes öffentliches Interesse besteht,
 werden unter kantonalen Schutz gestellt und in das Verzeichnis der geschützten Denkmäler eingetragen.
 §5
 Inventar der schützenswerten Denkmäler
@@ -70,6 +74,15 @@ Archäologische Funde
 Archäologische Funde sind unverzüglich dem Amt für Denkmalpflege
 und Archäologie zu melden. Sind sie von erheblichem wissenschaftlichem
 Wert, gelangen sie in das Eigentum des Kantons (Art. 724 ZGB).
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 925); in Kraft am 1. Jan. 2009.
+SR 520.3
+
+423.11
 §8
 Urgeschichtliches Museum
 1
@@ -79,9 +92,6 @@ Es dient namentlich der Sammlung, Aufbewahrung, Inventarisation und
 Ausstellung der auf Kantonsgebiet gehobenen ur- und frühgeschichtlichen
 Bodenfunde sowie der wissenschaftlichen Bearbeitung und Veröffentlichung
 der Museumsbestände.
-2
-
-423.11
 §9
 Kulturgüterschutz bei bewaffneten Konflikten
 Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei
@@ -107,13 +117,6 @@ Direktion des Innern
 1
 Die Direktion des Innern erlässt alle behördlichen Entscheide im Rahmen
 dieses Gesetzes, soweit sie nicht dem Regierungsrat zustehen, und übt die unmittelbare Aufsicht über das Amt für Denkmalpflege und Archäologie aus.
-2
-Sie vollzieht in Zusammenarbeit mit der Militärdirektion die Massnahmen für den Kulturgüterschutz bei bewaffneten Konflikten und Katastrophenfällen.
-3
-Sie beschliesst über die Unterstellung von Denkmälern, deren Änderung
-oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die
-Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der
-
 SR 520.3
 SR 520.31
 3)
@@ -124,19 +127,28 @@ Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 332); in Kraft am 1. Jan. 200
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 423.11
+2
+Sie vollzieht in Zusammenarbeit mit der Sicherheitsdirektion die
+Massnahmen für den Kulturgüterschutz bei bewaffneten Konflikten und
+Katastrophenfällen.
+3
+Sie beschliesst über die Unterstellung von Denkmälern, deren Änderung
+oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die
+Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der
 mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der
 Unterschutzstellung den Betrag von Fr. 200 000.– nicht übersteigen wird und
 die Standortgemeinde damit einverstanden ist.1)
+
 § 12
 Denkmalkommission
 1. Organisation
 1
 Die Denkmalkommission besteht aus mindestens sieben Mitgliedern.
-Die Einwohnergemeinden und kantonalen Vereinigungen, die sich statutengemäss dem Denkmalschutz oder verwandten Zielen widmen und seit mindestens fünf Jahren bestehen, haben bei der Wahl der Kommission ein Vorschlagsrecht. Kommissionspräsident ist von Amtes wegen der Direktor des
-Innern.
+Die Einwohnergemeinden und kantonalen Vereinigungen, die sich statutengemäss dem Denkmalschutz oder verwandten Zielen widmen und seit mindestens fünf Jahren bestehen, haben bei der Wahl der Kommission ein Vorschlagsrecht. Im Übrigen achtet der Regierungsrat auf eine ausgewogene
+Interessenvertretung. Kommissionspräsident ist von Amtes wegen der Direktor des Innern.2)
 2
 Der Leiter des Amtes für Denkmalpflege und Archäologie nimmt an den
 Kommissionssitzungen mit beratender Stimme teil.
@@ -152,20 +164,22 @@ Denkmalverzeichnis;
 c) Antragstellung an die Direktion des Innern für die Aufnahme von Objekten in das Inventar der schützenswerten Denkmäler;
 d) Mitwirkung bei Stellungnahmen zu wichtigen planerischen und baulichen
 Massnahmen im Bereich des Denkmal- und Kulturgüterschutzes.
-§ 14
-Amt für Denkmalpflege und Archäologie
-1
-Das Amt für Denkmalpflege und Archäologie hat namentlich folgende
-Aufgaben zu erfüllen:
-a) Vorbereitung der Geschäfte zuhanden der zuständigen Behörden;
-b) Führung des kantonalen Verzeichnisses der geschützten Denkmäler;
 1)
+2)
 
 4
 
 Fassung gemäss § 4 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 925); in Kraft am 1. Jan. 2009.
 
 423.11
+§ 14
+Amt für Denkmalpflege und Archäologie
+1
+Das Amt für Denkmalpflege und Archäologie ist die kantonale Fachstelle für Denkmalpflege (Art. 25 Abs. 2 NHG) und hat namentlich folgende
+Aufgaben zu erfüllen:1)
+a) Vorbereitung der Geschäfte zuhanden der zuständigen Behörden;
+b) Führung des kantonalen Verzeichnisses der geschützten Denkmäler;
 c) Inventarisation der schützenswerten Denkmäler und Führung des Inventars;
 d) Überwachung des Denkmälerbestandes;
 e) Überwachung der Restaurierung von Denkmälern;
@@ -173,7 +187,7 @@ f) Durchführung von archäologischen Boden- und Bauuntersuchungen sowie vorsorg
 g) Antragstellung für vorsorgliche Schutzmassnahmen;
 h) Beratung von Behörden und Privatpersonen in allen Fragen des Denkmalund Kulturgüterschutzes;
 i) Durchführung von Kulturgüterschutzmassnahmen in Zusammenarbeit
-mit dem Amt für Zivilschutz und Militär;1)
+mit dem Amt für Zivilschutz und Militär;2)
 k) Öffentlichkeitsarbeit;
 l) wissenschaftliche Erforschung der Denkmäler und Veröffentlichung der
 Ergebnisse;
@@ -191,19 +205,21 @@ Sie haben dem Amt für Denkmalpflege und Archäologie Bauermittlungs- und Bauges
 3
 Der Gemeinderat kann der Direktion des Innern die Aufnahme von Objekten von regionaler und lokaler Bedeutung in das Denkmalverzeichnis oder
 in das Inventar der schützenswerten Denkmäler beantragen.
+1)
+2)
+
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 925); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 797); in Kraft am 1. Jan. 2007.
+
+5
+2. A. – 1. 1. 2009 – 6
+
+423.11
 § 16
 Zutrittsrecht von Organen des Gemeinwesens
 Die mit dem Vollzug dieses Gesetzes befassten Organe des Kantons und
 der Gemeinden sind befugt, schützenswerte oder geschützte Denkmäler zu
 besichtigen. Eigentümer und Besitzer der Denkmäler sind vorher zu benachrichtigen.
-1)
-
-Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 797); in Kraft am 1. Jan. 2007.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-423.11
 3. Abschnitt
 Massnahmen
 § 17
@@ -228,16 +244,15 @@ Kulturgüter von nationaler und regionaler Bedeutung, welche bei bewaffneten Kon
 und wo nötig mit baulichen Massnahmen zu sichern.
 2
 Der Regierungsrat bestimmt nach Anhörung der Eigentümer und der Gemeinden die betreffenden Objekte. Er kann das Zusammenlegen von Schutzbauten vorschreiben.
+6
+
+423.11
 § 20
 Massnahmen des Ortsbildschutzes
 In den vom Zonenplan der Gemeinde bezeichneten Ortsbildschutzzonen
 sind die prägenden Bestandteile der Siedlungen und gestalteten Freiräume zu
-bewahren. Im Baubewilligungsverfahren für Bauten und Anlagen innerhalb
-der Schutzzonen wirkt das Amt für Denkmalpflege und Archäologie beratend
-mit.
-6
-
-423.11
+bewahren. Im Baubewilligungsverfahren für Bauten und Anlagen innerhalb der
+Schutzzonen wirkt das Amt für Denkmalpflege und Archäologie beratend mit.
 § 21
 Inventarisation der schützenswerten Denkmäler
 1
@@ -248,7 +263,6 @@ Aufnahme ins Inventar.
 Beabsichtigt der Eigentümer eines inventarisierten Denkmals, irgendwelche Änderungen am Objekt vorzunehmen, hat er dies dem Bauamt der
 Standortgemeinde zuhanden des Amtes für Denkmalpflege und Archäologie
 mitzuteilen. Die Behörden der Standortgemeinde haben entsprechend Mitteilung zu machen, wenn sie sich mit Bauermittlungs- oder Baugesuchen befassen, welche inventarisierte Denkmäler betreffen.
-
 § 22
 Unterschutzstellung von Denkmälern
 1. Vorsorgliche Massnahmen
@@ -269,18 +283,19 @@ oder archäologischen Schutzmassnahmen an.
 3. Einleitung des Verfahrens für die Unterschutzstellung
 1
 Die Direktion des Innern leitet das Verfahren für die Unterschutzstellung
-ein. Der Eigentümer des Denkmals, die Standortgemeinde und die Denkmalkommission besitzen das Antragsrecht und sind in diesem Verfahren Parteien.
-2
-Die nicht antragstellenden Instanzen, bzw. der Eigentümer sind zur Vernehmlassung einzuladen.
-7
-2. A. – 1. 1. 2008 – 3
+ein. Der Eigentümer des Denkmals, die Standortgemeinde und die Denk7
+2. A. – 1. 1. 2009 – 6
 
 423.11
+malkommission besitzen das Antragsrecht und sind in diesem Verfahren
+Parteien.
+2
+Die nicht antragstellenden Instanzen, bzw. der Eigentümer sind zur Vernehmlassung einzuladen.
 § 25
 4. Beschluss über die Unterschutzstellung
 1
 Der Regierungsrat entscheidet über die Unterschutzstellung. Er beschliesst sie, wenn
-a) das Denkmal von besonderem wissenschaftlichem, kulturellem oder heimatkundlichem Wert ist;
+a) das Denkmal von sehr hohem wissenschaftlichen, kulturellen oder heimatkundlichen Wert ist;1)
 b) das öffentliche Interesse an dessen Erhaltung allfällige entgegenstehende
 Privatinteressen überwiegt;
 c) die Massnahme verhältnismässig ist;
@@ -288,7 +303,7 @@ d) die dem Gemeinwesen entstehenden Kosten auch auf Dauer tragbar erscheinen.
 2
 Mit dem Beschluss wird das Denkmal als Objekt von regionaler oder lokaler Bedeutung klassiert. Es sind die notwendigen Auflagen und Bedingungen sowie allfällige finanzielle Leistungen festzulegen.
 3
-Vorbehalten bleibt die Zuständigkeit gemäss § 11 Abs. 3.1)
+Vorbehalten bleibt die Zuständigkeit gemäss § 11 Abs. 3.2)
 § 26
 5. Sorgfaltspflicht des Eigentümers
 1
@@ -301,22 +316,23 @@ Der Eigentümer eines unter Schutz gestellten Denkmals hat rechtswidrige Veränd
 6. Anmerkung im Grundbuch
 1
 Für Grundstücke, auf denen sich geschützte Denkmäler befinden, ist gemäss Art. 962 des Zivilgesetzbuches im Grundbuch die öffentlich-rechtliche
-Eigentumsbeschränkung «Denkmalschutz» anzumerken2).
-2
-Solche Anmerkungen werden von der Direktion des Innern zur Eintragung bzw. zur Löschung angemeldet.
-3
-Das Grundbuch- und Vermessungsamt3) teilt Handänderungen von
-Grundstücken mit der Anmerkung «Denkmalschutz» dem Amt für Denkmalpflege und Archäologie mit.
+Eigentumsbeschränkung «Denkmalschutz» anzumerken3).
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 925); in Kraft am 1. Jan. 2009.
 Fassung gemäss § 4 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+2)
 Vom Bundesrat genehmigt am 3. Aug. 1990.
-3)
-Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
 1)
 2)
 
 8
 
 423.11
+2
+Solche Anmerkungen werden von der Direktion des Innern zur Eintragung bzw. zur Löschung angemeldet.
+3
+Das Grundbuch- und Vermessungsamt1) teilt Handänderungen von
+Grundstücken mit der Anmerkung «Denkmalschutz» dem Amt für Denkmalpflege und Archäologie mit.
+
 § 28
 7. Kennzeichnung als Denkmal
 Das geschützte Denkmal kann im Einvernehmen mit dem Eigentümer
@@ -342,26 +358,28 @@ holt diese vorher die Zustimmung der Direktion des Innern ein.
 Der Eigentümer und die Standortgemeinde eines geschützten Denkmals
 können die Änderung oder Aufhebung des Schutzes bei der Direktion des Innern beantragen und geltend machen, der Schutz sei nicht länger begründet.
 2
-Der Regierungsrat1) kann ein Denkmal aus dem Verzeichnis streichen
+Der Regierungsrat2) kann ein Denkmal aus dem Verzeichnis streichen
 oder den Umfang des Schutzes neu umschreiben, wenn ein überwiegendes
 öffentliches Interesse dies verlangt oder wichtige Gründe der Unterschutzstellung nicht mehr gegeben sind.
+1)
+
+Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 779); in Kraft am 1. Jan. 2007.
+
+2)
+
+Vgl. Vorbehalt von § 11 Abs. 3
+
+9
+2. A. – 1. 1. 2009 – 6
+
+423.11
 § 32
 Materielle Enteignung und Heimschlagsrecht
 1
 Wenn die Unterschutzstellung oder der Umgebungsschutz gemäss § 29
 den Eigentümer wie eine Enteignung trifft, ist volle Entschädigung zu leisten.
 Im Streitfall wird die Entschädigung von der Schätzungskommission nach
-den Bestimmungen des Planungs- und Baugesetzes festgesetzt2).
-1)
-2)
-
-Vgl. Vorbehalt von § 11 Abs. 3
-BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
-
-9
-2. A. – 1. 1. 2008 – 3
-
-423.11
+den Bestimmungen des Planungs- und Baugesetzes festgesetzt1).
 2
 Der Eigentümer eines unter Schutz gestellten Denkmals kann nach Ablauf von zwei Jahren seit der rechtskräftigen Unterschutzstellung verlangen,
 dass das Denkmal, bei Gebäuden mit Einschluss eines angemessenen Umgeländes, vom Kanton erworben wird, wenn ihn die Unterschutzstellung wie
@@ -370,13 +388,11 @@ bei Enteignung zu leisten wäre.
 3
 Bei Denkmälern von lokaler Bedeutung kann im Heimschlagsfall die
 Gemeinde an die Stelle des Kantons treten.
-
 § 33
 Ersatzvornahme
 Kommt der Eigentümer eines geschützten Denkmals seinen Verpflichtungen gemäss § 26 trotz Mahnung nicht nach, kann der Regierungsrat die Ersatzvornahme nach den Bestimmungen des Planungs- und Baugesetzes für
 den Kanton Zug1) zu Lasten des Eigentümers anordnen. Der Kanton hat für
 seine Forderungen und Schadenersatzansprüche ein gesetzliches Grundpfandrecht im Sinne von § 137 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2).
-
 4. Abschnitt
 Finanzielle Leistungen
 § 34
@@ -388,9 +404,6 @@ bedeutenderen Unterhaltsarbeiten.
 2
 Die Beiträge gelten in der Regel den substanzerhaltenden Aufwendungen. Der Beitragssatz beträgt bei Objekten von lokaler und von regionaler
 Bedeutung 30 % und bei Wandgemälden, Fresken, Skulpturen und dergleichen 70 %.3)
-3
-Beiträge des Kantons und der Gemeinden können zurückgefordert werden, wenn Bedingungen, die an die Gewährung des Beitrages geknüpft wurden, nicht eingehalten werden.
-
 BGS 721.11 (Fassung gemäss § 75 Bst. b PBG)
 BGS 211.1
 3)
@@ -401,11 +414,14 @@ Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 415); in Kraft am 1. Jan. 200
 10
 
 423.11
+3
+Beiträge des Kantons und der Gemeinden können zurückgefordert werden, wenn Bedingungen, die an die Gewährung des Beitrages geknüpft wurden, nicht eingehalten werden.
+
 § 35
 Beiträge an Massnahmen des Ortsbildschutzes
 1
-Allfällige Beiträge an Mehrkosten, welche Grundeigentümern aus den
-Massnahmen des Ortsbildschutzes erwachsen, sind Sache der Gemeinden.
+Allfällige Beiträge an Mehrkosten, welche Grundeigentümern aus
+den Massnahmen des Ortsbildschutzes erwachsen, sind Sache der Gemeinden.
 2
 Der Kanton kann in besonderen Fällen mit Beiträgen die Massnahmen
 des Ortsbildschutzes fördern.
@@ -419,7 +435,6 @@ An die baulichen und nichtbaulichen Massnahmen des Kulturgüterschutzes bei bewa
 Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten
 vom 6. Oktober 19661) leisten der Kanton und die Standortgemeinde gleich
 hohe Beiträge, die zusammen dem Bundesbeitrag entsprechen.
-
 § 38
 Bewilligung der finanziellen Mittel
 1
@@ -434,7 +449,7 @@ zu bewilligen, wenn sie pro Objekt und Grabung 2 Mio. Franken übersteigen.
 SR 520.3
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 423.11
 5. Abschnitt
@@ -502,4 +517,4 @@ Die Änderungen sind im entsprechenden Erlass eingebaut (vgl. BGS 153.1).
 2)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
