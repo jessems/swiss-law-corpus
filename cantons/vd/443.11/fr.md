@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "443.11"
 title: "LOI sur le cinéma, les vidéogrammes et les logiciels de loisirs"
 lang: "fr"
-version: "2006-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/13a4b6b2-74a3-47ec-bf13-b88f1ff8d141/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/443.11?id=320a2c81-5852-4e03-843f-3645af3bd69f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21192"
 format: "portal-html"
 ---
@@ -59,7 +59,7 @@ décrète
 
 <sup>2</sup> L'OCCF agit d'office ou à la demande de tout intéressé.
 
-<sup>3</sup> Il est soumis à la surveillance du département en charge de la protection de la jeunesse (ci-après : le département) .
+<sup>3</sup> Il est soumis à la surveillance du département en charge de la protection de la jeunesse (ci-après : le département)[^2] .
 
 ###### Art. 4 Composition et fonctionnement
 
@@ -69,7 +69,7 @@ décrète
 
 <sup>3</sup> Sous réserve de l'article 8, l'OCCF statue valablement sur les demandes qui lui sont soumises en présence de quatre de ses membres au moins.
 
-<sup>4</sup> Le règlement du Conseil d'Etat[^2] précise le mode de fonctionnement et de prise de décision de l'OCCF.
+<sup>4</sup> Le règlement du Conseil d'Etat[^3] précise le mode de fonctionnement et de prise de décision de l'OCCF.
 
 ###### Art. 5 Décision
 
@@ -93,7 +93,7 @@ décrète
 
 <sup>3</sup> L'OCCF peut abaisser l'âge d'admission à une représentation cinématographique en fonction de l'impact psychologique et émotionnel que celle-ci peut avoir sur un enfant de l'âge considéré; le cas échéant, l'OCCF peut aussi autoriser l'admission à des représentations cinématographiques à tous les publics.
 
-<sup>4</sup> Le Conseil d'Etat[^2] détermine les seuils relatifs aux âges d'admission.
+<sup>4</sup> Le Conseil d'Etat[^3] détermine les seuils relatifs aux âges d'admission.
 
 ###### Art. 8 Dérogation
 
@@ -115,7 +115,7 @@ décrète
 
 <sup>2</sup> L'exploitant s'assure que les personnes assistant à une représentation cinématographique ont atteint l'âge d'admission. En cas de doute, il exige la présentation d'une pièce d'identité. Il veille à ce que l'entier du spectacle corresponde aux critères déterminants pour l'âge d'admission à la représentation cinématographique présentée en programme principal.
 
-<sup>3</sup> Lorsque la représentation cinématographique est accessible à des personnes âgées de moins de 18 ans révolus, l'exploitant peut consentir à l'admission d'un mineur dont l'âge est inférieur à l'âge d'admission, pour autant que cette différence n'excède pas deux ans. Le mineur doit alors être accompagné de son représentant légal ou d'une personne majeure désignée par ce dernier. Les dispositions du Code pénal suisse en matière de pornographie sont réservées.
+<sup>3</sup> Lorsque la représentation cinématographique est accessible à des personnes âgées de moins de 18 ans révolus, l'exploitant peut consentir à l'admission d'un mineur dont l'âge est inférieur à l'âge d'admission, pour autant que cette différence n'excède pas deux ans. Le mineur doit alors être accompagné de son représentant légal ou d'une personne majeure désignée par ce dernier. Les dispositions du Code pénal suisse[^4] en matière de pornographie sont réservées.
 
 <sup>4</sup> La municipalité contrôle que ces prescriptions sont respectées.
 
@@ -125,7 +125,7 @@ décrète
 
 <sup>2</sup> Il en va de même des films publicitaires pour le tabac ou pour des boissons alcoolisées.
 
-<sup>3</sup> Le Conseil d'Etat[^2] détermine les conditions auxquelles il peut être dérogé à ces règles.
+<sup>3</sup> Le Conseil d'Etat[^3] détermine les conditions auxquelles il peut être dérogé à ces règles.
 
 <sup>4</sup> La municipalité contrôle que ces prescriptions sont respectées.
 
@@ -169,17 +169,17 @@ décrète
 
 # Titre V Voies de droit
 
-###### Art. 19 Opposition[^3]
+###### Art. 19 Opposition[^5]
 
-<sup>1</sup> Tout intéressé peut s'opposer à une décision de l'OCCF.
+<sup>1</sup> Tout intéressé peut former réclamation à l'encontre d'une décision de l'OCCF dans un délai de 5 jours dès sa notification.
 
-<sup>2</sup> L'opposition s'exerce par écrit dans les cinq jours à compter de la notification de la décision contestée ; elle doit être motivée et exposer en quoi l'âge fixé n'apparaît pas adéquat. L'opposant prend toutes dispositions utiles pour permettre un nouveau visionnement par l'OCCF. Les frais liés à la procédure d'opposition sont à la charge de l'opposant.
+<sup>2</sup> Le réclamant prend toutes dispositions utiles pour permettre un nouveau visionnement par l'OCCF. Les frais liés à la procédure de réclamation sont à la charge du réclamant.
 
-<sup>3</sup> L'OCCF statue sur l'opposition dans un délai de 10 jours et notifie sans délai sa décision à l'opposant.
+<sup>3</sup> L'OCCF statue sur la réclamation dans un délai de 10 jours.
 
-###### Art. 20 Recours[^4]
+###### Art. 20 Procédure[^6]
 
-<sup>1</sup> Les décisions sur opposition rendues par l'OCCF peuvent faire l'objet d'un recours conformément à la loi sur la juridiction et la procédure administratives.
+<sup>1</sup> Au surplus, la loi sur la procédure administrative[^7] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 # Titre VI Dispositions penales et finales
 
@@ -199,9 +199,9 @@ vend, loue ou met à disposition de quelque autre manière un vidéogramme ou un
 
 n'indique pas de manière claire et précise l'âge de location et de vente sur le bulletin de commande et l'emballage d'un vidéogramme loué, vendu ou mis à disposition de quelque autre manière (art. 17) ;
 
-est passible d'une amende de cinq cents francs à dix mille francs. La poursuite a lieu conformément à la loi sur les contraventions[^5] .
+est passible d'une amende de cinq cents francs à dix mille francs. La poursuite a lieu conformément à la loi sur les contraventions[^8] .
 
-<sup>2</sup> En cas de récidive, l'OCCF ou la municipalité peut au surplus assortir une décision de la menace des peines d'arrêts ou d'amendes prévues à l'article 292 du Code pénal suisse .
+<sup>2</sup> En cas de récidive, l'OCCF ou la municipalité peut au surplus assortir une décision de la menace des peines d'arrêts ou d'amendes prévues à l'article 292 du Code pénal suisse[^4] .
 
 ###### Art. 22 Abrogation du droit en vigueur
 
@@ -212,10 +212,10 @@ est passible d'une amende de cinq cents francs à dix mille francs. La poursuite
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi fédérale du 14.12.2001 sur la culture et la production cinématographiques (RS 443.1)
-[^2]: Règlement du 29.11.2006 d'application de la loi du 27.06.2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs (BLV 443.11.1)
-[^3]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 19; entrée en vigueur au 01.01.2009)
-[^4]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 20; entrée en vigueur au 01.01.2009)
-[^5]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^6]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^7]: Voir l'organigramme de l'Etat de Vaud
-[^8]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Règlement du 29.11.2006 d'application de la loi du 27.06.2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs (BLV 443.11.1)
+[^4]: Code pénal suisse du 21.12.1937, RS 311.0
+[^5]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 19; entrée en vigueur au 01.01.2009)
+[^6]: Historique: Modif. 1 du 28.10.2008 (Modification Art. 20; entrée en vigueur au 01.01.2009)
+[^7]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^8]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
