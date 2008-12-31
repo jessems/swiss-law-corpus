@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "569.500"
 title: "Plakatverordnung"
 lang: "de"
-version: "2008-03-09"
-source: "https://www.lexfind.ch/tolv/12675/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/12676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3141"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ I. Recht zum Anschlag
 § 1.5) Das Recht zum Anschlag oder zum sonstigen Anbringen von
 Anzeigen und Bildern auf öffentlichem Grund und Boden steht ausschliesslich der öffentlichen Verwaltung zu.
 2
-Das Baudepartement oder der Gemeinderat der Einwohnergemeinde Bettingen oder Riehen kann dieses Recht nach den Vorschriften des Allmendgesetzes ganz oder teilweise Privaten übertragen.
+Das Bau- und Verkehrsdepartement oder der Gemeinderat der Einwohnergemeinde Bettingen oder Riehen kann dieses Recht nach den
+Vorschriften des Allmendgesetzes ganz oder teilweise Privaten übertragen.6)
 3
 Die Unternehmungen des öffentlichen Verkehrs können Plakate an
 ihren Bauten und Anlagen zulassen.
@@ -33,7 +34,7 @@ II. Anschlagstellen
 Konzessionserteilung zuständigen Behörde in dem für die fragliche Benutzung von Allmend angewandten Verfahren festgelegt. Hiebei ist auf
 die öffentlichen Interessen, insbesondere auf die Verkehrssicherheit
 und das Stadtbild, und auf die Bedürfnisse der Bevölkerung angemessen Rücksicht zu nehmen. Zur Beurteilung der Eignung eines Ortes als
-Plakatstandort sind die zuständigen kantonalen Fachstellen beizuziehen.6)
+Plakatstandort sind die zuständigen kantonalen Fachstellen beizuziehen.7)
 2
 Bestehende ständige öffentliche Anschlagstellen können beseitigt
 oder versetzt werden, sofern es das öffentliche Interesse erfordert. Bei
@@ -43,6 +44,7 @@ Beseitigungen ist womöglich eine Ersatzstelle zu schaffen.
 
 Titel, Ingress sowie § 3 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit
 6. 2. 1997).
+2)
 SG 724.100.
 3)
 SG 724.900.
@@ -52,24 +54,26 @@ Ingress: Siehe Fussnote 1.
 § 1: Abs. 2 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
 Abs. 3 und 4 beigefügt durch RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 6)
+§ 1 Abs. 2 geändert durch § 3 Ziff. 62 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+7)
 § 2 Abs. 1 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-2)
 
 1
-1. 5. 2008 79
+1. 1. 2009 81
 
 569.500
 
 Sonstige Gewerbe
 
-§ 3.7) Einwandungen von Bauplätzen können als vorübergehende öffentliche Anschlagstellen in Anspruch genommen werden, wenn die
+§ 3.8) Einwandungen von Bauplätzen können als vorübergehende öffentliche Anschlagstellen in Anspruch genommen werden, wenn die
 Verkehrssicherheit nicht beeinträchtigt wird und die Bauherrschaft zustimmt.
 2
 Für vorübergehende Anlässe und vor Wahlen und Abstimmungen
 kann die zur Konzessionserteilung zuständige Behörde im Einvernehmen mit der Kantonspolizei weitere Plakatwände und Anschlagstellen
 bewilligen.
-III. Pflichten der Konzessionärin oder des Konzessionärs8)
-§ 4.9) Der Konzessionärin oder dem Konzessionär liegt die Pflicht ob,
+III. Pflichten der Konzessionärin oder des Konzessionärs9)
+§ 4.10) Der Konzessionärin oder dem Konzessionär liegt die Pflicht ob,
 alle Plakataufträge gewissenhaft zu besorgen.
 2
 Die Konzessionärin oder der Konzessionär ist zur genauen Beobachtung aller durch das Gesetz, diese Verordnung und polizeiliche Vorschriften festgelegten Bestimmungen über das Anschlagswesen verpflichtet.
@@ -79,9 +83,8 @@ der zuständigen Behörde vorab vorzulegen. Die Konzessionärin oder
 der Konzessionär sorgt für Betriebsabläufe, die eine Vorlage insbesondere von möglicherweise rassistischen oder Geschlechter diskriminierenden Plakatinhalten sicherstellen.
 4
 Die Tarifansätze der Konzessionärin oder des Konzessionärs unterliegen der Genehmigung der zur Konzessionserteilung zuständigen Behörde.
-§ 5.10) Das Baudepartement kann die Konzession mit der Verpflichtung verbinden, die öffentliche Plakatsammlung des Kantons zu führen
-und öffentlich zugänglich zu halten oder einen Kostenbeitrag daran zu
-leisten.
+§ 5.11) Das Bau- und Verkehrsdepartement kann die Konzession mit
+der Verpflichtung verbinden, die öffentliche Plakatsammlung des Kantons zu führen und öffentlich zugänglich zu halten oder einen Kostenbeitrag daran zu leisten.
 2
 Die zur Konzessionserteilung zuständige Behörde kann die Konzession mit der Verpflichtung verbinden, für kulturelle Institutionen und
 kulturelle Veranstaltungen Plakatstellen zu einem reduzierten Tarif
@@ -93,16 +96,19 @@ Die Konzession kann weitere Bedingungen und Auflagen enthalten.
 5
 Die Bedingungen und Auflagen sind in den Ausschreibungsunterlagen bekanntzugeben.
 
-7)
+8)
 
 § 3: Siehe Fussnote 1.
 Titel III. in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 § 4 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-10)
+11)
 § 5 (bisher § 9, gemäss RRB vom 4. 3. 2008 nun § 5) in der Fassung des RRB
-vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
-8)
+vom 28. 1. 1997 (wirksam seit 6. 2. 1997); Abs. 1 geändert durch § 3 Ziff. 62 der
+ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3.
+2009, SG 153.110).
 9)
+
+10)
 
 2
 
@@ -110,11 +116,12 @@ Plakatverordnung
 
 569.500
 
-IV. Bewilligungsverfahren11)
-§ 6.12) Über die Zulässigkeit der Plakate, die im ganzen Kantonsgebiet oder nur im Stadtgebiet angeschlagen werden sollen, entscheidet
-das zuständige Amt im Baudepartement. Erfolgt der Anschlag ausschliesslich in der Einwohnergemeinde Bettingen bzw. Riehen, so ist
-zum Entscheid der Gemeinderat zuständig.
-§ 7.13) Unzulässig sind insbesondere:
+IV. Bewilligungsverfahren12)
+§ 6.13) Über die Zulässigkeit der Plakate, die im ganzen Kantonsgebiet oder nur im Stadtgebiet angeschlagen werden sollen, entscheidet
+das zuständige Amt im Bau- und Verkehrsdepartement. Erfolgt der
+Anschlag ausschliesslich in der Einwohnergemeinde Bettingen bzw.
+Riehen, so ist zum Entscheid der Gemeinderat zuständig.
+§ 7.14) Unzulässig sind insbesondere:
 a) Plakate mit rassistischem Inhalt;
 b) Plakate mit Geschlechter diskriminierendem Inhalt;
 c) Plakate, welche die öffentliche Sicherheit und Ordnung, insbesondere die Verkehrssicherheit, gefährden können;
@@ -145,22 +152,24 @@ f) eine unangemessene Darstellung von Sexualität vorliegt.
 Plakatinhalte gelten insbesondere dann als sittenwidrig, wenn sie
 Ekel erregen oder Gewalt verherrlichen.
 
-11)
-
-Titel IV. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-§§ 6, 7, 8 und 9 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-13)
-§ 7: Siehe Fussnote 12.
 12)
 
+Titel IV. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+§§ 6, 7, 8 und 9 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
+§ 6 Abs. 1 geändert durch § 3 Ziff. 62 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+14)
+§ 7: Siehe Fussnote 13.
+13)
+
 3
-1. 5. 2008 79
+1. 1. 2009 81
 
 569.500
 
 Sonstige Gewerbe
 
-§ 8.14) Die für die Kontrolle der Plakatinhalte zuständige Behörde
+§ 8.15) Die für die Kontrolle der Plakatinhalte zuständige Behörde
 nimmt Rücksprache mit anderen Fachstellen. Insbesondere nimmt sie
 Rücksprache mit
 a) der Stelle «Integration Basel» bei Plakaten mit möglicherweise
@@ -173,7 +182,7 @@ der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände
 widersprechendem Inhalt;
 e) dem Bereich Gesundheitsdienste bei Plakaten mit möglicherweise
 der Gesetzgebung über Heilmittel widersprechendem Inhalt.
-§ 9.15) Plakatinhalte, die im Sinne dieser Verordnung unzulässig sind,
+§ 9.16) Plakatinhalte, die im Sinne dieser Verordnung unzulässig sind,
 werden nicht bewilligt. Ein negativer Entscheid hat eine kurze Begründung zu enthalten und ist in Form einer anfechtbaren Verfügung zu erlassen. Das zuständige Amt kann in der Verfügung einem allfälligen
 Rekurs die aufschiebende Wirkung entziehen.
 2
@@ -188,20 +197,20 @@ unzulässig ist. Solche Plakate sind von der Konzessionärin oder dem
 Konzessionär, bzw. von der zuständigen Privatperson unverzüglich und
 auf eigene Kosten zu entfernen. Die Form der Verfügung richtet sich
 sinngemäss nach Abs. 1.
-V. Konzessionsgebühr16)
-§ 10.17) Die Konzessionsgebühr wird im Rahmen der Gesetzgebung
+V. Konzessionsgebühr17)
+§ 10.18) Die Konzessionsgebühr wird im Rahmen der Gesetzgebung
 über die Allmendgebühren in den Ausschreibungsunterlagen oder
 nach den Angeboten der interessierten Unternehmen festgesetzt.
 
-14)
+15)
 
-§ 8: Siehe Fussnote 12.
-§ 9: Siehe Fussnote 12.
+§ 8: Siehe Fussnote 13.
+§ 9: Siehe Fussnote 13.
 Titel V. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
-17)
+18)
 § 10 (bisher § 8, gemäss RRB vom 4. 3. 2008 nun § 10) in der Fassung des RRB
 vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
-15)
 16)
+17)
 
 4
