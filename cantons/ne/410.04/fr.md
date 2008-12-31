@@ -1,27 +1,27 @@
 ---
 jurisdiction: "NE"
 number: "410.04"
-title: "Arrêté fixant le prix de référence de la journée pour les structures d'accueil parascolaire"
+title: "Arrêté fixant le prix de référence de la journée pour les structures d'accueil parascolaire pour l'année 2009"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/63633/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/63635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12142"
 format: "pdf"
 ---
 
 410.04
-4
-juin
+3
+novembre
 2008
 
 Arrêté
-fixant le prix de référence de la journée
-pour les structures d'accueil parascolaire
+fixant le prix de référence de la journée pour
+les structures d'accueil parascolaire pour l'année 2009
 
-Le conseiller d'Etat, chef du Département de la santé et des affaires sociales
+Le Conseiller d'Etat, chef du Département de la santé et des affaires sociales
 de la République et Canton de Neuchâtel,
-vu l'arrêté temporaire du Conseil d'Etat sur les structures d'accueil
-parascolaire, du 28 novembre 20071)
+vu l'arrêté temporaire sur les structures d'accueil parascolaire, du 29 octobre
+20081);
 arrête:
 
 Prix de référence
@@ -36,14 +36,14 @@ Art. 2
 
 1
 
-Le présent arrêté entre en vigueur au 1er août 2008.
+Le présent arrêté entre en vigueur au 1er janvier 2009.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise
+neuchâteloise.
 
-FO 2008 No 30
+FO 2008 No 51
 1)
 RSN 410.03
 
