@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110309/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1; LRV); Verordnung �
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 §2
@@ -129,7 +129,7 @@ Art. 10 USG; Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR
 3)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 2
@@ -226,17 +226,16 @@ Art. 13 LSV
 5)
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 6. Abschnitt
 Umweltgefährdende Stoffe1)
 § 15
-Aufgaben des Amtes für Lebensmittelkontrolle und
+Aufgaben des Amtes für Verbraucherschutz und
 des Amtes für Umweltschutz 2)
 1
-Das Amt für Lebensmittelkontrolle2) überwacht den Markt und die Verwendung der umweltgefährdenden Stoffe. Es trifft die zum Vollzug der Stoffverordnung notwendigen Entscheide, soweit keine andere Behörde zuständig
-ist.
+Das Amt für Verbraucherschutz2) überwacht den Markt und die Verwendung der umweltgefährdenden Stoffe. Es trifft die zum Vollzug der Stoffverordnung notwendigen Entscheide, soweit keine andere Behörde zuständig ist.
 2
 Das Amt für Umweltschutz überwacht den Düngereinsatz, soweit keine
 andere Behörde zuständig ist.
@@ -262,7 +261,7 @@ Nach Anhörung der Betroffenen kann der Regierungsrat das Einzugsgebiet von Abfa
 Sofern es die umweltgerechte Behandlung anderer Abfälle erfordert, ist
 im Einzelfall anzuordnen, welche Abfälle einer bestimmten Anlage zuzuführen sind. Einer Abfallanlage können auch Abfälle aus einem anderen Einzugsgebiet zugeordnet werden.
 SR 814.013; StoV
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 959); in Kraft am 1. Jan. 2009.
 3)
 SR 814.015; TVA
 4)
@@ -311,7 +310,7 @@ Art. 41a USG
 2)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 2. Kapitel: Durch Abfälle belastete Standorte
@@ -389,7 +388,7 @@ verantwortlich.
 Art. 28 Abs. 2 TVA
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 § 26
@@ -473,7 +472,7 @@ b) der Störfallnachsorge ab Deponieabschluss.
 Art. 28 Abs. 2 TVA
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 2
@@ -554,7 +553,7 @@ SR 814.12; VSBo
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 811.1
 10. Abschnitt
@@ -629,4 +628,4 @@ Inkrafttreten am 1. Juli 1998 (GS 26, 61).
 2)
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
