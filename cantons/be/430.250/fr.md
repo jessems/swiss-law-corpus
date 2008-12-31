@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116943/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -192,6 +192,10 @@ Le remboursement des prestations versées par les institutions de prévoyance, l
 pour les indemnités et les charges correspondant aux mesures d’accompagnement sont soumis à la
 répartition des charges, dans la mesure où les dépenses du canton sont occasionnées par des
 enseignants et des enseignantes de l’école obligatoire ou de l’école enfantine.
+Art. 10e [Introduit le 2. 4. 2008]
+Convention de départ
+L'article 27a LPers [RSB 153.01] ne s'applique pas aux rapports de travail des membres du corps
+enseignant.
 Art. 11
 Retraite
 1 Les enseignants et enseignantes prennent leur retraite au plus tard à la fin du semestre scolaire au
@@ -201,11 +205,14 @@ cours duquel ils ou elles atteignent l'âge de 65 ans.
 
 peut exceptionnellement maintenir dans ses fonctions, de semestre en semestre, un enseignant ou une
 enseignante qui a plus de 65 ans. Cependant, son engagement ne peut être prolongé au-delà de 70 ans.
+
+Art. 11a [Introduit le 2. 4. 2008]
+Rapports de travail à durée déterminée
+L'article 16a LPers ne s'applique pas aux rapports de travail des membres du corps enseignant.
 III. Système de rémunération et assurance [Teneur du 25. 9. 2005]
 Art. 12 [Teneur du 25. 9. 2005]
 Composantes du traitement [Teneur du 25. 9. 2005]
 1 Le traitement se compose du traitement de base et d’une composante déterminée individuellement.
-
 2 Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction.
 3 La composante individuelle du traitement représente au maximum 57,75 pour cent du traitement de
 
@@ -266,7 +273,6 @@ Prévoyance professionnelle
 4 La part du montant total de la réserve mathématique à financer affectée à la répartition des charges des
 
 traitements des enseignants s'élève à 422 millions de francs. Le montant devant être inscrit dans la
-
 répartition des charges de l'année en cours correspond aux intérêts sur cette part. Le taux d'intérêt
 correspond au taux d'intérêt moyen pondéré au 31 décembre de l'année précédente, coût du financement
 inclus, sur l'argent emprunté par le canton à court, moyen et long termes sur le marché monétaire et le
@@ -325,6 +331,7 @@ l’école. [Rectifié par la Commission de rédaction le 25 novembre 2005 en ap
 les publications officielles.]
 
 Art. 22a [Teneur du 25. 9. 2005]
+
 Retrait du diplôme d'enseignement
 1 La Direction de l’instruction publique peut retirer son droit d’enseigner à toute personne qui ne remplit
 
@@ -335,7 +342,6 @@ droit d’enseigner, afin que la personne concernée figure dans la liste interc
 des enseignantes n’étant pas habilités à enseigner.
 V. Surveillance
 Art. 23
-
 1 Les enseignants et enseignantes remplissent leurs fonctions en toute indépendance dans les limites
 
 fixées par la loi.
@@ -350,12 +356,13 @@ VI. Financement
 Art. 24 [Teneur du 7. 6. 2000]
 Canton et communes
 1. Répartition des charges [Teneur du 7. 6. 2000]
-1 Les traitements, allocations et contributions de l'employeur aux assurances sociales occasionnés par
+1 Les traitements, les allocations, les avantages et les cotisations de l'employeur [Teneur du 2. 4. 2008]
 
-l'exécution de la présente loi dans les domaines des jardins d'enfants et de la scolarité obligatoire, y
-compris les frais entraînés par le paiement centralisé des traitements par le canton, sont répartis entre le
-canton et les communes dans le cadre d'un système de compensation des charges conformément à la loi
-sur la péréquation financière et la compensation des charges. [Teneur du 27. 11. 2000]
+aux assurances sociales occasionnés par l'exécution de la présente loi dans les domaines des jardins
+d'enfants et de la scolarité obligatoire, y compris les frais entraînés par le paiement centralisé des
+traitements par le canton, sont répartis entre le canton et les communes dans le cadre d'un système de
+compensation des charges conformément à la loi sur la péréquation financière et la compensation des
+charges. [Teneur du 27. 11. 2000]
 2 ... [Abrogé le 27. 11. 2000]
 3 ... [Abrogé le 27. 11. 2000]
 4 Le personnel nécessaire pour mener à bien la répartition des charges n'est pas soumis au système de
@@ -380,9 +387,9 @@ enseignant [Teneur du 25. 9. 2005] des écoles et institutions non cantonales du
 degré conformément à la législation sur la formation et l'orientation professionnelles.
 VII. Procédure
 Art. 25
-1 Un recours administratif peut être formé auprès de laDirection compétente contre les décisions relatives
+1 Un recours [Teneur du 29. 10. 2008] peut être formé auprès de laDirection compétente contre les
 
-aux engagements conformes à la présente loi. [Teneur du 25. 9. 2005]
+décisions relatives aux engagements conformes à la présente loi. [Teneur du 25. 9. 2005]
 2 Au surplus, l’article 108 LPers [RSB 153.01] est applicable. [Rectifié par la Commission de rédaction le 25
 
 novembre 2005 en application de l’article 25 de la loi sur les publications officielles.]
@@ -395,7 +402,6 @@ Après avoir entendu le service compétent de la Direction des finances [Teneur 
 compétent statue sur les prétentions de nature pécuniaire fondées sur la présente loi ou sur ses
 dispositions d'exécution.
 Art. 26a
-
 ... [Abrogé le 25. 9. 2005]
 Art. 27 [Teneur du 20. 1. 1999]
 Ordonnances du Conseil-exécutif
@@ -433,6 +439,7 @@ retraite anticipée,
 21. l’indemnisation des frais de déplacement et des autres frais,
 22. le mandat du corps enseignant,
 23. les remplacements,
+
 24. les mandats d’enseignement spéciaux,
 25. la compétence des autorités pour l’exécution de la présente loi.
 3 Il peut, en tout ou partie, déléguer les compétences de réglementation à la Direction compétente.
@@ -445,7 +452,6 @@ performance et définir les fonctions dont le traitement ne comporte pas de tell
 IX. Dispositions transitoires et dispositions finales
 Art. 28
 ... [Abrogé le 25. 9. 2005]
-
 Art. 29
 Engagements préexistants
 1 Les engagements préexistants sont régis par le nouveau droit dès l'entrée en vigueur de la présente loi.
@@ -468,10 +474,12 @@ Les textes législatifs ci-après sont modifiés:
 
 2. Loi du 23 novembre 1983 sur les jardins d'enfants [RSB 432.11]
 3. Loi du 19 mars 1992 sur l'école obligatoire [RSB 432.210]
-4. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée par L du 12. 9. 1995 sur les écoles de
-maturité; RSB 433.11]
+4. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée, actuellement L du 27. 3. 2007 sur les écoles
+moyennes (LEM); RSB 433.12]
 
-5. Loi du 17 février 1986 sur l'Ecole du degré diplôme [RSB 433.51]
+5. Loi du 17 février 1986 sur l'Ecole du degré diplôme [Abrogée par L du 27. 3. 2007 sur les écoles
+moyennes (LEM); RSB 433.12]
+
 6. Loi du 9 novembre 1981 sur la formation professionnelle [Abrogée; actuellement L du 14. 6. 2005
 sur la formation professionnelle, la formation continue et l'orientation professionnelle (LFOP), RSB
 435.11]
@@ -487,6 +495,7 @@ sur les hautes écoles spécialisées; abrogée par L du 19. 6. 2003 sur la Haut
 Art. 33
 Abrogation d'un texte législatif
 La loi du 1er juillet 1973 sur les traitements des membres du corps enseignant est abrogée.
+
 Art. 34
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi. Il précise dans l'arrêté d'entrée en
@@ -499,7 +508,6 @@ Au nom du Grand Conseil,
 le vice-président: Bieri
 le vice-chancelier: Krähenbühl
 ACE no 3050 du 25 août 1993:
-
 1. La loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) entre en vigueur comme
 suit:
 a
@@ -680,6 +688,7 @@ l'article 15, 2e alinéa LSE continuent d'être versées selon les mêmes condit
 décembre 2002.
 20.1.1999 L
 ROB 99–64; en vigueur dès le 1. 8. 1999
+
 136.2000 L
 ROB 00–118; en vigueur dès le 1. 12. 2000
 Disposition transitoire
@@ -691,7 +700,6 @@ maintien de l'équilibre financier de la Caisse.
 7.6.2000 L
 ROB 00–138; en vigueur dès le 1. 1. 2001
 Dispositions transitoires
-
 1. Après déduction des anciennes contributions communales pour les gymnases et les écoles
 d'ingénieurs, la charge supplémentaire résultant de la modification de la clé de répartition ayant
 porté, dès le 1er janvier 1998, la part communale de 66,67 pour cent aux 67,88 pour cent
@@ -734,6 +742,7 @@ en bénéficient jusqu’au 31 juillet 2015.
 acquis s’élève à 8000 francs.
 4.3 Si la réduction annuelle du traitement brut dépasse au total le montant maximal fixé au chiffre
 4.2, elle est répartie sur une ou deux années supplémentaires.
+
 4.4 Si la réduction annuelle du traitement brut dépasse au total 5000 francs par année et si
 l’enseignant ou l’enseignante concernée est âgée de plus de 60 ans le 1er août 2015, le
 traitement actuel assuré au 31 juillet 2015 est conservé pour la prévoyance professionnelle. Le
@@ -744,3 +753,8 @@ ROB 07–54; en vigueur dès le 1. 8. 2007
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 29.1.2008 L
 ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2008
+2.4.2008 L
+ROB 08–108 (II.) L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
