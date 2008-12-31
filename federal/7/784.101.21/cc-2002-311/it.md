@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2008-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20080515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20080515-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 15 maggio 2008)
+del 14 giugno 2002 (Stato 1° gennaio 2009)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -163,7 +163,7 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
 dal 1° gen. 2008 (RU 2007 7081).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
 
-Impianti di telecomunicazione - O dell’UFCOM
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
@@ -305,7 +305,7 @@ RS 784.102.1
 Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
 giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
-Impianti di telecomunicazione - O dell’UFCOM
+Impianti di telecomunicazione. O dell’UFCOM
 
 Art. 6a16
 
@@ -451,19 +451,16 @@ Aggiornato giusta il n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
+Impianti di telecomunicazione. O dell’UFCOM
+
 784.101.21
-
-Impianti di telecomunicazione - O dell’UFCOM
-
 Allegato 220
 (art. 1 cpv. 2)
 
-Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT
+Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT21
 Numero
 
 Titolo del documento
-
-Edizione
 
 RIR0000
 RIR0101
@@ -496,86 +493,80 @@ RIR1007
 RIR1008
 RIR1009
 RIR1010
-RIR1011
-RIR1012
-RIR1013
-RIR1021
 
 Prescrizioni tecniche d’interfacce: documento di base
+4
 Comunicazione aeronautica
+4
 Navigazione aeronautica
+4
 Sorveglianza aeronautica
+4
 Emittenti di radiodiffusione terrestre
+6
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
+6
 Ponti radio punto a multipunto
+5
 Ponti radio punto a punto
+9
 Telefonia digitale cellulare
+5
 Telefoni senza filo
+3
 Impianti di radiocomunicazione del servizio di emergenza
+4
 Impianti di ricerca di persona (Pager)
+3
 Impianti di radiocomunicazione PMR/PAMR
-Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare
+6
+Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 5
 Comunicazione marittima
+5
 Navigazione marittima
+4
 Sonde meteorologiche
+3
 Radar meteorologici
+4
 Wind-Profiler
+3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
+5
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
+6
 Sistemi d’allarme
+6
 Applicazioni ferroviarie
+5
 Ricerca, seguito ed acquisizione di dati
+4
 Radiodeterminazione
+7
 Applicazioni induttive
+6
 Applicazioni senza filo nel settore sanitario
+5
 Telecomandi di modelli ridotti
+3
 Applicazioni non specifiche a corta portata
+7
 Microfoni senza filo
-Sistemi di trasmissione dati a banda larga
-Identificazione per frequenze radio (RFID)
-Telematica dei trasporti e del traffico stradali
-Applicazioni audio senza filo
-Telecomando, trasmissione di dati e telemetria a potenza elevata
-
-3
-3
-3
-3
-5
-5
-4
 8
-4
-2
-3
-2
+Sistemi di trasmissione dati a banda larga
 5
-4
-4
-3
-2
-3
-2
-4
-5
-5
-4
-3
-6
-5
-4
-2
-6
-7
-4
-6
-4
-7
-4
 
 20
+21
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Edizione
+
+Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6471).
+Le prescrizioni d’interfacce sono ottenibili presso l’Ufficio federale delle comunicazioni,
+rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet www.ufcom.ch
+alla rubrica «L’UFCOM», poi «Basi legali», poi «Prassi d’esecuzione», poi «Apparecchi
+e impianti», poi «Prescrizioni tecniche delle interfacce (RIR)».
 
 7
 
@@ -589,31 +580,43 @@ Titolo del documento
 
 Edizione
 
+RIR1011
+RIR1012
+RIR1013
+RIR1021
 RIR1022
 RIR1023
 RIR1101
 RIR1102
 RIR1108
 
+Identificazione per frequenze radio (RFID)
+Telematica dei trasporti e del traffico stradali
+Applicazioni audio senza filo
+Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni di bio telemetria
 Applicazioni a banda ultra larga (UWB)
 Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-2
-2
+7
 5
-2
-2
+8
+5
+3
+3
+6
+3
+3
 
 8
 
-Impianti di telecomunicazione - O dell’UFCOM
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
-Allegato 321
+Allegato 322
 (art. 6a)
 
 Messa in servizio ed esercizio di impianti di telecomunicazione
@@ -629,7 +632,7 @@ Fatta salva una concessione corrispondente,
 l’esercizio deve cessare al più tardi il
 31 dicembre 2007.
 
-21
+22
 
 Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
@@ -639,7 +642,7 @@ Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
 Telecomunicazioni
 
-Allegato 422
+Allegato 423
 (art. 3a)
 
 Contrassegno di conformità giusta l’articolo 21 capoverso 1
@@ -658,12 +661,12 @@ Il contrassegno ha una grandezza di almeno 5 mm. In caso di riduzione o di ingra
 Contrassegno di conformità straniero
 
 Il seguente contrassegno di conformità è definito nell’allegato VII della Direttiva
-1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199923 riguardante
+1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199924 riguardante
 le apparecchiature radio e le apparecchiature terminali di telecomunicazione e il
 reciproco riconoscimento della loro conformità. L’illustrazione è puramente informativa.
 
-22
 23
+24
 
 10
 
