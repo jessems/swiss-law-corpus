@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/128810/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/128815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -236,20 +236,20 @@ eines Eintrages im Stimmregister [Fassung vom 21. 9. 1994]
 a
 
 das Stimmrecht in eidgenössischen oder kantonalen Angelegenheiten verletzt, so kann gemäss
-Artikel 86 ff. des Gesetzes über die politischen Rechte [BSG 141.1]Stimmrechtsbeschwerde
-geführt werden; [Fassung vom 21. 9. 1994]
+Artikel 86 ff. des GPR [Fassung vom 29. 10. 2008] Stimmrechtsbeschwerde geführt werden;
+[Fassung vom 21. 9. 1994]
 
 b
 
-nur das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann Gemeindebeschwerde
-geführt werden (Art. 93 ff. Gemeindegesetz [BSG 170.11]). [Fassung vom 23. 10. 2002]
+nur das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann Beschwerde gemäss Artikel
+60 ff. des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
+geführt werden; [Fassung vom 29. 10. 2008]
 
 c
 
 gleichzeitig sowohl das Stimmrecht in eidgenössischen oder kantonalen Angelegenheiten und
-das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann gemäss Artikel 86 ff. des
-Gesetzes über die politischen Rechte Stimmrechtsbeschwerde geführt werden. [Fassung vom 23.
-10. 2002]
+das Stimmrecht in Gemeindeangelegenheiten verletzt, so kann gemäss Artikel 86 ff. des GPR
+[Fassung vom 29. 10. 2008] Stimmrechtsbeschwerde geführt werden. [Fassung vom 23. 10. 2002]
 
 2 Der Entscheid soll nach Möglichkeit so rasch ergehen, dass er für die Abstimmung oder Wahl noch
 
@@ -299,3 +299,5 @@ BAG 94–94; in Kraft am 1. 1. 1995
 BAG 02–80, in Kraft am 1. 1. 2003
 12.3.2008 V
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
