@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.21.2"
 title: "RÈGLEMENT de l'ordre judiciaire sur l'information"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/22389394-c0f0-4000-87ad-e008881fb579/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/296dd271-6e92-43d0-8fcc-76420bde4d6c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18675"
 format: "portal-html"
 ---
@@ -107,9 +107,9 @@ arrête
 
 ###### Art. 13 Compétence[^10]
 
-<sup>1</sup> Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de l'article 185b CPP, sont compétents pour délivrer l'information qui se justifie au regard des articles 11 et 12, notamment pour répondre aux questions des médias :
+<sup>1</sup> Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de l'article 185b CPP , sont compétents pour délivrer l'information qui se justifie au regard des articles 11 et 12, notamment pour répondre aux questions des médias :
 
-- a. le juge cantonal, le président du tribunal d'arrondissement, le président du Tribunal des mineurs, le président du Tribunal des baux, le juge des assurances, le juge d'application des peines ou le juge de paix en charge du dossier, ainsi que le chargé de communication ;
+- a. le juge cantonal, le président du tribunal d'arrondissement, le président du Tribunal des mineurs, le président du Tribunal des baux, le juge d'application des peines ou le juge de paix en charge du dossier, ainsi que le chargé de communication ;
 - b. le secrétaire général ou le chargé de communication s'agissant des affaires traitées par l'Office cantonal du registre du commerce et les offices des poursuites et faillites. Le secrétaire général peut autoriser le chef de l'office concerné à s'exprimer directement.
 
 <sup>2</sup> Les premiers présidents et chefs d'office veillent à la cohérence de la pratique en matière d'information au sein de leur office.
@@ -142,9 +142,9 @@ arrête
 
 ###### Art. 17 Compétence[^17]
 
-<sup>1</sup> Sont compétents pour statuer sur les demandes d'information au sens de l'article 16, alinéa 1er ci-dessus :
+<sup>1</sup> Sont compétents pour statuer sur les demandes d'information au sens de l'article16, alinéa1ci-dessus :
 
-- a. concernant les autorités qu'ils dirigent, respectivement : le président du Tribunal cantonal, les premiers présidents des tribunaux d'arrondissement, le juge d'instruction cantonal, le président du Tribunal des mineurs, le président du Tribunal des baux, le président du Tribunal des assurances, le premier juge d'application des peines et les premiers juges de paix ainsi que le chargé de communication ;
+- a. concernant les autorités qu'ils dirigent, respectivement, le président du Tribunal cantonal, les premiers présidents des tribunaux d'arrondissement, le juge d'instruction cantonal, le président du Tribunal des mineurs, le président du Tribunal des baux, le premier juge d'application des peines et les premiers juges de paix ainsi que le chargé de communication ;
 - b. concernant les offices judiciaires : le secrétaire général de l'ordre judiciaire ou le chargé de communication.
 
 ###### Art. 18 Réception de la demande[^18]
