@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "721.01"
 title: "LOI sur la police des eaux dépendant du domaine public"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/101057/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19706"
 format: "pdf"
 ---
 
-Adopté le 03.12.1957, entrée en vigueur le 11.04.1958 - Etat au 01.04.2004 (en vigueur)
+Adopté le 03.12.1957, entrée en vigueur le 11.04.1958 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la police des eaux dépendant du domaine public
@@ -31,8 +31,8 @@ Dispositions générales
 Art. 1
 Objet 10
 1
-La présente loi règle la police des eaux dépendant du domaine public (en abrégé: eaux publiques) ainsi que l'application,
-dans le canton, de la loi fédérale sur la police des eaux du 22 juin 1877 Aet de son règlement d'exécution du 8 mars 1879 B.
+La présente loi règle la police des eaux dépendant du domaine public (en abrégé : eaux publiques) ainsi que l'application,
+dans le canton, de la loi fédérale sur la police des eaux du 22 juin 1877 A et de son règlement d'exécution du 8 mars 1879 B.
 2
 
 Elle prescrit notamment les mesures nécessaires pour donner ou conserver aux eaux publiques un cours naturel, pour parer
@@ -59,7 +59,7 @@ contraire de l'autorité ayant constitué l'entreprise de correction fluviale co
 Art. 3
 Autorités
 1
-Le Département de la sécurité et de l'environnement (dénommé ci-après: «le département») exerce, sous la haute
+Le Département de la sécurité et de l'environnement (dénommé ci-après : "le département") exerce, sous la haute
 surveillance du Conseil d'Etat, la police des eaux publiques, avec le concours des municipalités dont les compétences sont
 fixées par la présente loi et par son règlement d'exécution.
 Art. 4
@@ -116,12 +116,12 @@ b. l'enlèvement des arbres tombés dans les cours d'eau.
 A l'échéance du délai fixé, elle peut ordonner l'exécution du travail aux frais du propriétaire.
 
 Art. 10
-Boisement
+Boisement 11
 1
 Les terrains boisés protégeant les rives ne peuvent être soustraits à leur destination sans l'autorisation du département.
 2
 
-Le Conseil d'Etat peut ordonner tout boisement nécessaire à la protection des cours d'eau. Il est procédé par voie
+Le département peut ordonner tout boisement nécessaire à la protection des cours d'eau. Il est procédé par voie
 d'expropriation à l'égard des titulaires de droits privés lésés par cette mesure.
 3
 
@@ -705,7 +705,7 @@ Tableau des modifications ( LPDP )
 721.01
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2009
 
 Loi sur la police des eaux dépendant du domaine public (LPDP)
 du 03.12.1957
@@ -1158,9 +1158,9 @@ historique article
 Modification
 Modification
 
-(RA/FAO 20.05.2008)
-
 modif. en
+
+(RA/FAO 20.05.2008)
 
 historique article
 historique article
@@ -1174,31 +1174,89 @@ Actes liés
 Art.
 10
 
-721.01-12
-
 Alinéa(s)
 2
+
+721.01-12
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 28.11.2008)
+
+historique article
+
+ev le 01.02.2009
+
+(RA/FAO 27.01.2009)
+
+bloc le 18.11.2008
+Actes liés
+Art.
+1
+1
+2a
+2b
+2c
+2d
+2e
+2f
+2g
+2h
+3
+3
+12
+12
+51
+
+Alinéa(s)
+1
+1bis
+
+t
+2-6
+t,1
+1bis, 1ter, 5
+1
 
 En vigueur le
 
 Etat
 Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Modification
 
 historique article
-
-(RA/FAO 28.11.2008)
-
-modif. en
-bloc le 18.11.2008
-
-Actes liés
-Délai référendaire : 07.01.2009
-Art.
-Alinéa(s)
-
-En vigueur le
-
-Etat
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 Tableau des commentaires (LPDP)
 
@@ -1214,7 +1272,7 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi fédérale du 22.06.1877 sur la police des eaux (RS 721.10)
+Comm. A : Loi fédérale du 21.06.1991 sur l'aménagement des cours d'eau (RS 721.100)
 Comm. B : Remplacé par l'ordonnance du 02.11.1994 sur l'aménagement des cours d'eau (RS 721.100.1).
 Voir également la loi fédérale du 21.06.1991 sur l'aménagement des cours d'eau (RS 721.100)
 
@@ -1267,12 +1325,12 @@ Comm. A : Règlement du 29.08.1958 sur la police des eaux dépendant du domaine 
 
 Art. 43bis lien vers article
 Comm. A : Règlement du 29.08.1958 sur la police des eaux dépendant du domaine public ( RSV 721.01.1)
+
 Art. 44
 
 lien vers article
 
 Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
 Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 46
