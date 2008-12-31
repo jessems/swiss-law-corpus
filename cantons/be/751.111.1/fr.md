@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/106908/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Le Conseil-exécutif du canton de Berne,
 vu l'article 58 de la loi sur l'aménagement des eaux [RSB 751.11],
 arrête:
 I. Dispositions générales
-Article premier
+Art. 1
 Objet
-La présente ordonnance renferme les dispositions d'exécution de la loi sur l'aménagement des eaux [RSB 751.11]
-(LAE) pour autant qu'il n'existe pas d'ordonnances ou d'arrêtés du Conseil-exécutif spéciaux ou que la présente
+La présente ordonnance renferme les dispositions d'exécution de la loi sur l'aménagement des eaux (LAE)[RSB
+751.11] pour autant qu'il n'existe pas d'ordonnances ou d'arrêtés du Conseil-exécutif spéciaux ou que la présente
 ordonnance ne prévoie pas d'instructions de la Direction des travaux publics, des transports et de l'énergie [Teneur
 du 24. 3. 1993] ou de l'Office des ponts et chaussées.
 Art. 2
@@ -33,59 +33,93 @@ l'aménagement des eaux et la présente ordonnance par analogie, sauf prescripti
 4,1eral. LAE [RSB 751.11]).
 Art. 2a [Teneur du 29. 10. 1997]
 Compétences
-1 Au sein de la Direction des travaux publics, des transports et de l'énergie, l'Office de l'économie hydraulique
+1 Au sein de la Direction des travaux publics, des transports et de l'énergie, l'Office des eaux et des déchets [Teneur
 
-[Teneur du 26. 10. 2005] est compétent pour la régulation du niveau des eaux selon l'article 4, alinéa 3 LAE [RSB
-751.11] et pour les eaux de la Ire et IIe correction des eaux du Jura. [Teneur du 14. 1. 2004]
-2 L'Office des ponts et chaussées est compétent pour toutes les autres eaux placées sous la surveillance de la
+du 29. 10. 2008] est compétent pour la régulation du niveau des eaux selon l'article 4, alinéa 3 LAE [RSB 751.11] et
 
-Direction. Dans ce sens, il lui appartient notamment:
-–
+pour les eaux de la Ire et IIe correction des eaux du Jura. [Teneur du 14. 1. 2004]
+2 L’Office des ponts et chaussées est compétent pour toutes les autres eaux placées sous la surveillance de la
 
-de lever l'obligation d'édicter un plan d'aménagement des eaux, conformément à l'article 20, 2e alinéa,
-lettre b de la loi sur l'aménagement des eaux [RSB 751.11],
+Direction. Dans ce sens, il lui appartient notamment [Teneur du 29. 10. 2008]
+a
 
-–
+d’approuver les règlements des syndicats de communes (art. 11, al. 2 LAE);
 
-d'octroyer les permis d'aménagement des eaux conformément à l'article 31, 4e alinéa de la loi sur
-l'aménagement des eaux,
+b
 
-–
+d’ordonner le regroupement en un syndicat de communes, de libérer certaines communes ou corporations
+de digues de leur obligation d’affiliation à un syndicat ainsi que de dissoudre les syndicats (art. 11, al. 3
+LAE);
 
-de révoquer les permis d'aménagement des eaux (art. 32 LAE),
+c
 
-–
+d’approuver les règlements des corporations de digues (art. 12, al. 3 LAE);
 
-lde rendre les décisions relatives aux demandes d'exécution anticipée des mesures prévues au sens de
-l'article 33, 1er alinéa LAE,
+d
 
-–
+de lever l’obligation d’édicter un plan d’aménagement des eaux, conformément à l’article 20, alinéa 2, lettre
+b LAE;
 
-de prendre les mesures requises si l'assujetti néglige l'obligation d'aménager les eaux (art. 45 LAE),
+e
 
-–
+d’approuver les plans d’aménagement des eaux des communes, des syndicats de communes et des
+corporations de digues (art. 25, al. 4 LAE) ainsi que d’étudier les oppositions (art. 25, al. 6 LAE);
 
-d'ordonner la suspension des travaux et le rétablissement de l'état légal (art. 46 LAE),
+f
 
-–
+d’approuver les modifications mineures des plans d’aménagement des eaux des communes, des syndicats
+de communes et des corporations de digues (art. 28, al. 3 LAE);
 
-d'exercer la police des eaux (art. 47 LAE),
+g
 
-–
+de retirer l’approbation des plans d’aménagement des eaux des communes, des syndicats de communes
+et des corporations de digues conformément à l’article 29, alinéa 1 LAE;
 
-de statuer sur les demandes conformément à l'article 47, 2e alinéa de la loi sur l'aménagement des eaux,
+h
 
-–
+d’octroyer les permis d’aménagement des eaux conformément à l’article 31, alinéa 4 LAE;
 
-de délivrer les concessions ou les autorisations conformément à l'article 49 de la loi sur l'aménagement des
-eaux.
+i
 
-L'Office des ponts et chaussées peut déléguer partiellement les compétences en matière de police des eaux aux
-ingénieurs en chef d'arrondissement.
+de révoquer les permis d’aménagement des eaux (art. 32 LAE);
+
+k
+
+de rendre les décisions relatives aux demandes d’exécution anticipée des mesures prévues au sens de
+l’article 33, alinéa 1 LAE;
+
+l
+
+de contraindre le cas échéant une commune à verser des contributions équitables pour le coût des eaux à
+une autre commune ou à l’assujetti à l’exécution de cette commune (art. 37, al. 5 LAE);
+
+m de rendre des décisions sur les frais supplémentaires lorsque des installations d’utilisation des eaux
+augmentent le coût de l’entretien ou de l’aménagement des eaux (art. 37, al. 6 LAE);
+n
+
+de prendre les mesures requises si l’assujetti néglige l’obligation d’aménager les eaux (art. 45 LAE);
+
+o
+
+d’ordonner la suspension des travaux et le rétablissement de l’état légal (art. 46 LAE);
+
+p
+
+d’exercer la police des eaux (art. 47 LAE);
+
+q
+
+de statuer sur les demandes conformément à l’article 47, alinéa 2 LAE;
+
+r
+
+de délivrer les concessions ou les autorisations conformément à l’article 49 LAE.
+
+L’Office des ponts et chaussées peut déléguer partiellement les compétences en matière de police des eaux aux
+ingénieurs en chef d’arrondissement.
 3 L'Inspection de la pêche et l'Inspection de la protection de la nature sont les services compétents de la Direction
 
 de l'économie publique au sens de l'article 20, 2e alinéa, lettre b de la loi sur l'aménagement des eaux.
-
 II. Entretien et aménagement des eaux
 Art. 3
 1. Entretien
@@ -128,6 +162,7 @@ Art. 6
 1 Des zones inondables peuvent être délimitées à condition qu'aucun être humain ni bâtiment ou installation
 
 importants ne s'en trouvent gravement menacés et que la fréquence probable des crues ne nuise pas exagérément à
+
 l'exploitation agricole.
 2 La délimitation des zones inondables peut être assortie des restrictions d'affectation requises.
 
@@ -145,7 +180,6 @@ Art. 8
 1 Les mesures sans grandes conséquences pour les eaux sur le plan de leur aménagement au sens de l'article 20,
 
 2e alinéa, lettre a de loi sur l'aménagement des eaux [RSB 751.11] sont essentiellement
-
 a
 
 les projets qui n'influencent pas notablement les conditions d'écoulement;
@@ -165,8 +199,8 @@ Art. 9
 
 ponts et chaussées collabore avec tous les services cantonaux qu'intéresse l'aménagement des eaux, tels que
 l'Office des affaires communales et de l'organisation du territoire, l'Office de l'agriculture et de la nature, l'Office des
-forêts ainsi que l'Office de l'économie hydraulique [Teneur du 26. 10. 2005] , dans la mesure où ceux-ci sont
-concernés. [Teneur du 22. 10. 2003]
+forêts ainsi que l'Office des eaux et des déchets [Teneur du 29. 10. 2008] , dans la mesure où ceux-ci sont concernés.
+[Teneur du 22. 10. 2003]
 2 Il fait appel aux communes et aux régions concernées ainsi qu'aux autres services concernés. [Teneur du 22. 8.
 
 2001]
@@ -181,7 +215,7 @@ Art. 11
 
 transports et de l'énergie [Teneur du 24. 3. 1993] mène la procédure de corapport auprès des Directions et soumet
 une proposition au Conseil-exécutif.
-2 Le Conseil-exécutif arrête définitivement le plan directeur des eaux.
+2 Le Conseil-exécutif arrête le plan directeur des eaux en dernière instance cantonale. [Teneur du 29. 10. 2008]
 
 Art. 12
 2. Modification du plan directeur des eaux
@@ -275,6 +309,7 @@ Art. 17
 services cantonaux intéressés.
 Art. 18 [Teneur du 18. 10. 1995]
 1.5 Autorisations et permis spéciaux au sens de l'article 5 LAE
+
 La coordination avec les autorisations et permis spéciaux au sens de l'article 5 de la loi sur l'aménagement des eaux
 [RSB 751.11] est régie par la loi de coordination [RSB 724.1] .
 
@@ -304,7 +339,6 @@ e
 les profils-type.
 
 2 Les documents doivent être remis en trois exemplaires à l'Office des ponts et chaussées pour l'octroi du permis.
-
 3 Les articles 14, 4e alinéa, 15 et 16 sont applicables. Au besoin, l'Office des ponts et chaussées peut également
 
 demander les profils en long et en travers ou une documentation photographique illustrant la situation.
@@ -391,7 +425,6 @@ chaussées transmet immédiatement l'avis à la Direction compétente.
 2 Sinon, l'Office des ponts et chaussées examine dès la réception de l'avis s'il répond aux exigences formelles fixées
 
 à l'article 21. Il peut impartir un délai pour corriger l'avis et, dans le même temps, interdire provisoirement l'exécution
-
 des travaux.
 3 Une fois que l'avis se présente sous la forme requise, l'Office des ponts et chaussées en transmet un exemplaire à
 
@@ -431,6 +464,7 @@ dépôt en mentionnant le droit de former opposition.
 2 L'article 24, 2e et 3e alinéas de la loi sur l'aménagement des eaux [RSB 751.11] est applicable au droit de former
 
 opposition et aux conditions de forme.
+
 3 Le préfet mène les pourparlers de conciliation en présence d'une délégation de l'Office des ponts et chaussées. Il
 
 transmet le projet accompagné du procès-verbal des pourparlers de conciliation et de son rapport à l'Office des ponts
@@ -453,15 +487,13 @@ publics, des transports et de l'énergie [Teneur du 24. 3. 1993] édicte le plan
 L'article 4, 1er alinéa de la loi sur l'aménagement des eaux [RSB 751.11] est réservé.
 2 Lorsqu'un permis d'aménagement des eaux est suffisant conformément à l'article 20, 2e alinéa de la loi sur
 
-l'aménagement des eaux, le projet est élaboré par l'Office des ponts et chaussées ou l'Office de l'économie
-hydraulique [Teneur du 26. 10. 2005] . L'article 31 de la loi sur l'aménagement des eaux est applicable par analogie.
+l'aménagement des eaux, le projet est élaboré par l'Office des ponts et chaussées ou l'Office des eaux et des
+déchets [Teneur du 29. 10. 2008] . L'article 31 de la loi sur l'aménagement des eaux est applicable par analogie.
 L'autorité délivrant le permis est dans ce cas la Direction des travaux publics, des transports et de l'énergie. [Teneur
 du 18. 10. 1995]
-3 Les travaux d'entretien des eaux sont exécutés par l'Office des ponts et chaussées ou l'Office de l'économie
+3 Les travaux d'entretien des eaux sont exécutés par l'Office des ponts et chaussées ou l'Office des eaux et des
 
-hydraulique [Teneur du 26. 10. 2005] , d'entente avec les autres services cantonaux intéressés. [Teneur du 18. 10.
-1995]
-
+déchets [Teneur du 29. 10. 2008] , d'entente avec les autres services cantonaux intéressés. [Teneur du 18. 10. 1995]
 Art. 28a [Introduit le 18. 10. 1995]
 Obligation du canton d'aménager les eaux en rapport avec les routes cantonales (art. 9, 3e al., lit. a LAE)
 1 Lorsqu'une route passe à proximité immédiate d'un cours d'eau, le canton assume les frais de l'entretien et de
@@ -504,6 +536,7 @@ par la planification conceptuelle et les projets généraux.
 
 ou 12 pour cent du prix de l'ouvrage. Des dérogations sont possibles dans des cas particuliers qu'il convient de
 motiver, par exemple lors de mesures d'accompagnement indispensables et onéreuses.
+
 3 Les frais suivants, notamment, ne donnent pas droit à des subventions:
 
 a
@@ -589,6 +622,7 @@ il est indispensable pour
 2 L'Office des ponts et chaussées règle les modalités de détail dans des instructions ou des directives.
 
 Art. 33
+
 ... [Abrogé le 22. 8. 2001]
 Art. 33a [Indroduit le 26. 2. 1997]
 Frais d'entretien de la Ire et de la IIe correction des eaux du Jura
@@ -608,7 +642,6 @@ Ils sont pris en compte pour fixer la quote-part à partir de l'année civile qu
 5 Les quote-parts communales fixées en fonction des critères d'utilité et de longueur des tronçons concernés
 
 figurent à l'annexe V.
-
 3. Indemnités versées aux personnes lésées dans les zones inondables
 Art. 34
 Restriction d'affectation
@@ -720,9 +753,10 @@ Examen préalable
 1 Les projets de règlements et de plan du périmètre sont remis à l'Office des ponts et chaussées en trois
 
 exemplaires pour examen préalable.
-2 L'Office des ponts et chaussées procède à l'examen préalable en consultant la Direction de la justice, des affaires
+2 L'Office des ponts et chaussées procède à l'examen préalable en consultant l’Office des affaires communales et
 
-communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
+de l’organisation du territoire [Teneur du 29. 10. 2008] .
+
 Art. 44
 Procédure d'opposition
 1 Le conseil communal dépose publiquement les projets de règlements, de plan du périmètre et de registre des
@@ -741,7 +775,8 @@ communes et des corporations de digues, afin de défendre les intérêts publics
 
 b
 
-quiconque est concerné et a un intérêt digne de protection.
+toute personne particulièrement atteinte par la décision et pouvant invoquer un intérêt digne de protection.
+[Teneur du 29. 10. 2008]
 
 4 L'opposition, écrite et motivée, doit être déposée auprès de l'administration communale avant la fin du dépôt
 
@@ -758,32 +793,27 @@ Art. 46
 Approbation du règlement communal et du plan du périmètre
 1 Le conseil communal adresse le règlement communal et les projets de plan du périmètre et de registre des
 
-membres au préfet pour que la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] les
-approuve. Il y joint les oppositions et ses propositions ainsi que le projet de règlement de la corporation.
-2 Le préfet transmet ces documents, accompagnés de ses propositions, à la Direction des travaux publics, des
+membres au préfet pour que l’Office des ponts et chaussées [Teneur du 29. 10. 2008] les approuve. Il y joint les
+oppositions et ses propositions ainsi que le projet de règlement de la corporation.
+2 Le préfet transmet ces documents, accompagnés de ses propositions, à l’Office des ponts et chaussées [Teneur
 
-transports et de l'énergie [Teneur du 24. 3. 1993] .
-3 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] contrôle la licéité et
+du 29. 10. 2008].
+3 L’Office des ponts et chaussées contrôle la licéité et l’opportunité du règlement communal et du projet de plan du
 
-l'opportunité du règlement communal et du projet de plan du périmètre et elle met le registre des membres au point.
-Elle consulte pour ce faire la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur
-du 10. 11. 1993].
-4 Après avoir entendu le conseil communal et les propriétaires fonciers concernés, la Direction des travaux publics,
+périmètre et il met le registre des membres au point. Il consulte pour ce faire l’Office des affaires communales et de
+l’organisation du territoire. [Teneur du 29. 10. 2008]
+4 Après avoir entendu le conseil communal et les propriétaires fonciers concernés, l’Office des ponts et chaussées
 
-des transports et de l'énergie [Teneur du 24. 3. 1993] peut modifier les dispositions illicites ou inopportunes dans la
-décision d'approbation.
-5 Dans un premier temps, la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] ne
+[Teneur du 29. 10. 2008] peut modifier les dispositions illicites ou inopportunes dans la décision d'approbation.
+5 Dans un premier temps, l’Office des ponts et chaussées [Teneur du 29. 10. 2008] ne statue que sur les oppositions
 
-statue que sur les oppositions qui concernent le règlement communal, le plan du périmètre ou le registre des
-membres. A ce stade, les oppositions formées contre les dispositions du projet de règlement de la corporation ne
-sont pas examinées.
+qui concernent le règlement communal, le plan du périmètre ou le registre des membres. A ce stade, les oppositions
+formées contre les dispositions du projet de règlement de la corporation ne sont pas examinées.
 6 Le règlement communal, le plan du périmètre et le registre des membres sont approuvés sous réserve de la
 
 constitution de la corporation de digues.
-7 Les opposants et la commune peuvent former recours devant le Conseil-exécutif contre la décision de la Direction
+7 ... [Abrogé le 29. 10. 2008]
 
-des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] dans les 30 jours à compter de sa
-notification.
 Art. 47
 Effets du plan du périmètre et du registre des membres
 1 Le plan du périmètre approuvé et le registre des membres mis au point désignent les propriétaires d'immeubles et
@@ -818,33 +848,15 @@ par droit de passage.
 
 nombre des personnes à élire a augmenté durant l'assemblée constitutive, une nouvelle assemblée doit être
 convoquée pour l'élection.
-Art. 49
-
+Art. 49 [Teneur du 29. 10. 2008]
 Approbation du règlement de la corporation
-1 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] approuve le règlement de la
-
-corporation et statue sur les oppositions non vidées conformément à la loi [RSB 170.11] et à l'ordonnance [RSB
-170.111] sur les communes. Elle consulte la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques [Teneur du 10. 11. 1993] avant de rendre sa décision.
-2 La décision de la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] est
-
-susceptible de recours devant le Conseil-exécutif. Ont qualité pour recourir
-–
-
-la commune et les personnes lésées dans leurs intérêts légitimes, contre le refus de l'approbation;
-
-–
-
-la corporation de digues et les opposants, contre l'approbation, si leurs propositions n'ont pas été
-satisfaites.
-
-Le délai est de 30 jours à compter de la notification de la décision pour les participants à la procédure, et de 30 jours
-à compter de la publication de la décision pour les personnes lésées par cette décision.
+L’Office des ponts et chaussées approuve le règlement de la corporation et statue sur les oppositions non vidées. Il
+consulte l’Office des affaires communales et de l’organisation du territoire avant de rendre sa décision.
 Art. 50
 Effets
 1 L'approbation de son règlement confère à la corporation de digues la personnalité morale. Elle est soumise à la loi
 
-sur les communes [RSB 170.111]. Les organes ne sont toutefois pas assermentés.
+sur les communes [RSB 170.11]. Les organes ne sont toutefois pas assermentés.
 2 L'obligation d'exécuter les tâches de l'aménagement des eaux est déléguée à la corporation de digues au jour de
 
 l'approbation, à moins qu'une autre date ne soit fixée dans la décision d'approbation.
@@ -871,14 +883,11 @@ et de la corporation.
 
 périmètre. Pour être adoptée, la modification du périmètre doit être approuvée par les deux assemblées. La nouvelle
 assemblée statue ensuite sur la modification du règlement de la corporation.
-4 Les modifications sont soumises à l'approbation de la Direction des travaux publics, des transports et de l'énergie
+4 Les modifications sont soumises à l'approbation de l’Office des ponts et chaussée qui consulte l’Office des affaires
 
-[Teneur du 24. 3. 1993] qui consulte la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-[Teneur du 10. 11. 1993] .
-5 La corporation de digues, la commune et les opposants peuvent former recours devant le Conseil-exécutif contre
+communales et de l’organisation du territoire. [Teneur du 29. 10. 2008]
+5 ... [Abrogé le 29. 10. 2008]
 
-la décision de la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] dans les 30 jours
-à compter de sa notification.
 3. Dissolution de la corporation de digues
 Art. 53
 Décision de dissolution
@@ -888,7 +897,6 @@ chaussées un an au moins avant la date prévue pour l'assemblée de dissolution
 2 Si le conseil communal estime que la dissolution intervient en temps inopportun et que le conseil communal et la
 
 corporation ne parviennent pas à s'entendre sur la date de la dissolution, la commune ou la corporation peuvent,
-
 dans les 60 jours à compter de l'avis au sens du 1er alinéa, demander à l'Office des ponts et chaussées de fixer
 impérativement une date pour la dissolution.
 3 L'Office des ponts et chaussées ne peut pas obliger la corporation à exécuter contre son gré les tâches de
@@ -896,7 +904,7 @@ impérativement une date pour la dissolution.
 l'aménagement des eaux plus longtemps que ne le nécessite une réglementation transitoire adéquate. Dans la
 décision fixant la date de la dissolution, l'Office des ponts et chaussées peut aussi statuer sur la manière dont seront
 achevés les ouvrages hydrauliques dont les travaux ont été entamés. La décision de l'Office des ponts et chaussées
-peut être contestée conformément à l'article 51, 1er alinéa de la loi sur l'aménagement des eaux [RSB 751.11].
+peut être contestée conformément à l'article 51, alinéa 2 LAE [RSB 751.11]. [Teneur du 29. 10. 2008]
 4 La dissolution est décidée à la majorité des personnes présentes à l'assemblée des membres.
 
 Art. 54
@@ -932,11 +940,11 @@ Art. 57
 1.2 Respect des délais, nouveau délai
 1 Le délai d'adaptation du règlement communal, du règlement du syndicat de communes ou du règlement de la
 
-corporation est réputé respecté lorsque le dossier a été déposé auprès du préfet en vue de l'approbation par la
-Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] .
-2 Si le délai n'est pas respecté, la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993]
+corporation est réputé respecté lorsque le dossier a été déposé auprès du préfet en vue de l'approbation par l’Office
+des ponts et chaussées [Teneur du 29. 10. 2008] .
+2 Si le délai n'est pas respecté, l’Office des ponts et chaussées [Teneur du 29. 10. 2008] peut impartir un nouveau
 
-peut impartir un nouveau délai, éventuellement sous commination d'adaptation d'office.
+délai, éventuellement sous commination d'adaptation d'office.
 Art. 58
 2. Adaptation des prescriptions dans les communes avec corporations de digues (art. 61 LAE)
 2.1 Principe
@@ -945,6 +953,7 @@ l'aménagement des eaux sur les eaux dont la corporation de digues devait s'occu
 déléguée au sens de l'article 12, 2e alinéa de la loi sur l'aménagement des eaux [RSB 751.11].
 Art. 59
 2.2 Décision de la commune
+
 1 La commune décide, dans un délai d'un an à compter de l'entrée en vigueur de la loi sur l'aménagement des eaux
 
 [RSB 751.11], si elle entend déléguer également à la corporation de digues les tâches concernant les autres eaux ou
@@ -958,11 +967,10 @@ Art. 60
 
 contributions aux nouvelles prescriptions dans les trois ans qui suivent l'entrée en vigueur de la loi sur
 l'aménagement des eaux [RSB 751.11].
-2 Si le délai au sens du 1er alinéa n'est pas respecté, la Direction des travaux publics, des transports et de l'énergie
+2 Si le délai au sens du 1er alinéa n'est pas respecté, l’Office des ponts et chaussées [Teneur du 29. 10. 2008] peut
 
-[Teneur du 24. 3. 1993] peut impartir un nouveau délai au sens de l'article 57, 2e alinéa, éventuellement sous
-
-commination de dissolution de la corporation.
+impartir un nouveau délai au sens de l'article 57, 2e alinéa, éventuellement sous commination de dissolution de la
+corporation.
 Art. 61
 2.4 Procédure applicable
 Au demeurant, les prescriptions sont adaptées selon la procédure au sens de l'article 52.
@@ -1010,10 +1018,10 @@ superficie des cultures irriguées à partir des canaux (par exemple installatio
 superficie des bassins versants des canaux.
 
 Les quote-parts des communes figurent dans le tableau A ci-dessous.
+
 b) Canal de la Broye et de la Thielle, canal Nidau-Büren et Aar en aval de Büren s. A. jusqu'à la limite
 cantonale Berne/Soleure (IIe correction des eaux du Jura) ainsi que le Häftli et l'Ancienne Thielle (Ire
 correction des eaux du Jura)
-
 La longueur des tronçons concernés et l'utilité sont déterminées à l'aide des critères suivants:
 – longueur des tronçons touchant le territoire communal,
 –
@@ -1055,3 +1063,9 @@ ROB 04–5; en vigueur dès le 1. 1. 2004
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie
 (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie
+(O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009

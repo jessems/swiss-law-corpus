@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/106908/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -20,64 +20,101 @@ Art. 1
 Gegenstand
 
 Diese Verordnung enthält die Ausführungsbestimmungen zum Wasserbaugesetz [BSG 751.11] (WBG), soweit nicht besondere V
-Regierungsratsbeschlüsse bestehen oder hier Weisungen der Direktion für Bau, Verkehr und Energie oder des Tiefbauamtes vor
+Regierungsratsbeschlüsse bestehen oder hier Weisungen der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008]
+vorgesehen werden.
 Art. 2
 Anwendung
 
 Bei Gewässern, die durch das Wasserbaugesetz [BSG 751.11], den Gewässerrichtplan oder durch Beschluss des Regierungsrat
-Wasserbau und die Aufsicht einer andern als der Direktion für Bau, Verkehr und Energie unterstellt sind, wenden diese Direktione
-und diese Verordnung sinngemäss an, soweit die andern Gesetze (Art. 4 Abs. 1 WBG [BSG 751.11]) nichts anderes vorsehen.
-Art. 2a [Fassung vom 29. 10. 1997]
+Wasserbau und die Aufsicht einer andern als der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] unterstellt sind
+Direktionen das Wasserbaugesetz und diese Verordnung sinngemäss an, soweit die andern Gesetze (Art. 4 Abs. 1 WBG [BSG 7
+vorsehen.
+Art. 2a [Fassung vom 29. 10. 2008]
 Zuständigkeiten
 
-1 Innerhalb der Direktion für Bau, Verkehr und Energie ist das Wasserwirtschaftsamt [Fassung vom 26. 10. 2005] für die Wasserst
+1 Innerhalb der Bau-, Verkehrs- und Energiedirektion ist das Amt für Wasser und Abfall für die Wasserstandsregulierung gemäss
 
-Artikel 4 Absatz 3 WBG [BSG 751.11] und für die Gewässer der I. und II. Juragewässerkorrektion zuständig. [Fassung vom 14. 1. 2
+[BSG 751.11] und für die Gewässer der I. und II. Juragewässerkorrektion zuständig.
 
 2 Das Tiefbauamt ist für alle übrigen Gewässer zuständig, die unter der Aufsicht der Direktion stehen. Ihm stehen dabei namentli
 
 zu:
-–
+a
 
-es entbindet vom Erfordernis eines Wasserbauplanes nach Artikel 20 Absatz 2 Buchstabe b des Wasserbaugesetzes
+es genehmigt die Reglemente der Gemeindeverbände (Art. 11 Abs. 2 WBG),
 
-–
+b
 
-es erteilt Wasserbaubewilligungen nach Artikel 31 Absatz 4 des Wasserbaugesetzes,
+es entscheidet über die Anordnung des Zusammenschlusses zu einem Gemeindeverband, die Entlassung einzelner Gemein
+Schwellenkorporationen aus dem Gemeindeverband und die Auflösung des Gemeindeverbandes (Art. 11 Abs. 3 WBG),
 
-–
+c
+
+es genehmigt die Reglemente der Schwellenkorporationen (Art. 12 Abs. 3 WBG),
+
+d
+
+es entbindet vom Erfordernis eines Wasserbauplanes nach Artikel 20 Absatz 2 Buchstabe b WBG,
+
+e
+
+es genehmigt die Wasserbaupläne der Gemeinden, Gemeindeverbände und Schwellenkorporationen (Art. 25 Abs. 4 WBG) u
+den Einsprachen auseinander (Art. 25 Abs. 6 WBG),
+
+f
+
+es genehmigt geringfügige Änderungen der Wasserbaupläne der Gemeinden, Gemeindeverbände und Schwellenkorporation
+WBG),
+
+g
+
+es entzieht den Wasserbauplänen der Gemeinden, Gemeindeverbände und Schwellenkorporationen nach Artikel 29 Absatz
+Genehmigung,
+
+h
+
+es erteilt Wasserbaubewilligungen nach Artikel 31 Absatz 4 WBG,
+
+i
 
 es kann Wasserbaubewilligungen widerrufen (Art. 32 WBG),
 
-–
+k
 
-es entscheidet über Gesuche für die vorzeitige Ausführung geplanter Massnahmen im Sinne von Art. 33 Abs. 1 WBG,
+es entscheidet über Gesuche für die vorzeitige Ausführung geplanter Massnahmen im Sinne von Artikel 33 Absatz 1 WBG,
 
-–
+l
+
+es kann eine Gemeinde zu angemessenen Beiträgen an die Wasserbaukosten einer anderen Gemeinde oder des dortigen E
+verpflichten (Art. 37 Abs. 5 WBG),
+
+m es erlässt Verfügungen betreffend Mehrkosten von Gewässerunterhalt oder Wasserbau, wenn eine Wassernutzungsanlage s
+zieht (Art. 37 Abs. 6 WBG),
+n
 
 es veranlasst bei Vernachlässigung der Wasserbaupflicht das Nötige (Art. 45 WBG),
 
-–
+o
 
 es ordnet die Einstellung der Arbeiten und die Wiederherstellung des rechtmässigen Zustandes an (Art. 46 WBG),
 
-–
+p
 
 es übt die Wasserbaupolizei aus (Art. 47 WBG),
 
-–
+q
 
-es beurteilt Gesuche nach Artikel 47 Absatz 2 des Wasserbaugesetzes [BSG 751.11],
+es beurteilt Gesuche nach Artikel 47 Absatz 2 WBG,
 
-–
+r
 
-es erteilt Konzessionen oder Bewilligungen nach Artikel 49 des Wasserbaugesetzes.
+es erteilt Konzessionen oder Bewilligungen nach Artikel 49 WBG.
 
 Das Tiefbauamt kann die Zuständigkeit in Wasserbaupolizeiangelegenheiten teilweise an die Kreisoberingenieure delegieren.
 
 3 Das Fischereiinspektorat und das Naturschutzinspektorat sind die nach Artikel 20 Absatz 2 Buchstabe b des Wasserbaugesetz
 
-der Volkswirtschaftsdirektion.
+der Volkswirtschaftsdirektion. [Fassung vom 29. 10. 1997]
 II. Gewässerunterhalt und Wasserbau
 Art. 3
 1. Unterhalt
@@ -87,7 +124,6 @@ Art. 3
 2 Die Unterhaltsmassnahmen dürfen rechtskräftigen Wasserbauplänen oder -bewilligungen und dem Gewässerrichtplan nicht wid
 
 Art. 4
-
 1.2 Erneuerungsarbeiten geringen Ausmasses (Art. 6 Abs. 3 Bst. b WBG)
 
 1 Punktuelle Erneuerungsarbeiten an Wasserbauwerken, wie die Sanierung von Uferanrissen, das Reparieren schadhafter Stelle
@@ -135,6 +171,7 @@ Art. 8
 1 Zu den Massnahmen von geringer wasserbaulicher Bedeutung im Sinne von Artikel 20 Absatz 2 Buchstabe a des Wasserbaug
 
 gehören vor allem
+
 a
 
 Vorhaben, welche die Abflussverhältnisse nicht wesentlich beeinflussen;
@@ -153,20 +190,19 @@ Art. 9
 1 Bei der Erarbeitung der Grundlagen und Konzepte und des Entwurfs zum Gewässerrichtplan arbeitet das Tiefbauamt mit allen
 
 interessierten Stellen, wie dem Amt für Gemeinden und Raumordnung, dem Amt für Landwirtschaft und Natur, dem Amt für Wald
-Wasserwirtschaftsamt [Fassung vom 26. 10. 2005] zusammen, falls diese betroffen sind. [Fassung vom 22. 10. 2003]
+Wasser und Abfall [Fassung vom 29. 10. 2008] zusammen, falls diese betroffen sind. [Fassung vom 22. 10. 2003]
 2 Es zieht die betroffenen Gemeinden und Regionen und weitere interessierte Stellen bei. [Fassung vom 22. 8. 2001]
 
 Art. 10
 1.2 Mitwirkungsverfahren
-
 Das Tiefbauamt führt das Mitwirkungsverfahren in sinngemässer Anwendung von Artikel 58 des Baugesetzes [BSG 721.0]
 Art. 11
 1.3 Beschluss
 
-1 Nach Bereinigung des Entwurfs durch das Tiefbauamt führt die Direktion für Bau, Verkehr und Energie das Mitberichtsverfahren
+1 Nach Bereinigung des Entwurfs durch das Tiefbauamt führt die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008
 
-durch und stellt dem Regierungsrat Antrag.
-2 Der Regierungsrat beschliesst endgültig über den Gewässerrichtplan.
+unter den Direktionen durch und stellt dem Regierungsrat Antrag.
+2 Der Regierungsrat beschliesst kantonal letztinstanzlich [Fassung vom 29. 10. 2008] über den Gewässerrichtplan.
 
 Art. 12
 2. Änderung des Gewässerrichtplans
@@ -177,11 +213,11 @@ Art. 13
 
 1 Wird ein Wasserbauplan oder eine Wasserbaubewilligung, die dem Gewässerrichtplan nicht entsprechen (Art. 25 Abs. 5 und A
 
-[BSG 751.11]), rechtskräftig, passt die Direktion für Bau, Verkehr und Energie den Gewässerrichtplan an.
+[BSG 751.11]), rechtskräftig, passt die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] den Gewässerrichtplan an
 
-2 Die Direktion für Bau, Verkehr und Energie kann die durch rechtskräftige, abweichende Wasserbaupläne oder Wasserbaubewil
+2 Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] kann die durch rechtskräftige, abweichende Wasserbauplä
 
-gewordenen Anpassungen des Gewässerrichtplanes auch alle zwei Jahre als Sammelbeschluss vornehmen.
+Wasserbaubewilligungen notwendig gewordenen Anpassungen des Gewässerrichtplanes auch alle zwei Jahre als Sammelbesch
 2. Wasserbauplan- und Wasserbaubewilligungsverfahren
 Art. 14
 1. Wasserbauplanverfahren
@@ -247,7 +283,6 @@ Spezialbauwerke, eine hydrogeologische Untersuchung, ein Inventar der natürlich
 Beschreibung des späteren Gewässerunterhalts verlangen, falls diese für die Beurteilung des Projekts erforderlich sind.
 Art. 16
 1.3 Form und Inhalt
-
 Form und Inhalt der Unterlagen richten sich nach den Wegleitungen und Weisungen des Tiefbauamtes.
 Art. 17
 1.4 Verfahren
@@ -392,6 +427,7 @@ werden im Folgejahr behandelt. [Absätze 3 und 4 entsprechen den bisherigen Abs�
 4 Die Beitragsverfügung und die Auszahlung des Staatsbeitrages erfolgen am Ende des Jahres. Die definitive Höhe des Staatsbe
 
 den zur Verfügung stehenden Krediten und der Summe aller nach Absatz 1 in Aussicht gestellten Unterhaltsbeiträge. [Absätze 3 u
+
 bisherigen Absätzen 2 und 3]
 
 5. Kantonaler Wasserbauplan
@@ -414,27 +450,24 @@ Tage öffentlich auf und publiziert die Auflage mit dem Hinweis auf das Recht zu
 leitet er die Vorlage an das Tiefbauamt.
 Art. 27
 Beschluss und Wirkung
+1 Auf Antrag des Tiefbauamtes beschliesst die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] den kantonalen
 
-1 Auf Antrag des Tiefbauamtes beschliesst die Direktion für Bau, Verkehr und Energie den kantonalen Wasserbauplan, wenn er r
-
-ist und im öffentlichen Interesse liegt.
+recht- und zweckmässig ist und im öffentlichen Interesse liegt.
 2 Die Absätze 5 und 6 des Artikels 25 des Wasserbaugesetzes [BSG 751.11] sind anwendbar.
 3 Für die Wirkungen gilt Artikel 26 des Wasserbaugesetzes sinngemäss.
 
 6. Kantonaler [Fassung vom 22. 8. 2001] Wasserbau
 Art. 28
 Anwendbares Verfahren im Falle von Art. 9 Abs. 3 WBG
+1 Wo der Kanton [Fassung vom 22. 8. 2001] selbst die Wasserbaupflicht trägt, erlässt die Bau-, Verkehrs- und Energiedirektion
 
-1 Wo der Kanton [Fassung vom 22. 8. 2001] selbst die Wasserbaupflicht trägt, erlässt die Direktion für Bau, Verkehr und Energie f
-
-kantonalen Wasserbauplan. Artikel 4 Absatz 1 des Wasserbaugesetzes [BSG 751.11] bleibt vorbehalten.
+für Wasserbauprojekte den kantonalen Wasserbauplan. Artikel 4 Absatz 1 des Wasserbaugesetzes [BSG 751.11] bleibt vorbehalt
 
 2 Wenn gemäss Artikel 20 Absatz 2 des Wasserbaugesetzes eine Wasserbaubewilligung genügt, erarbeitet das Tiefbauamt oder
 
-Wasserwirtschaftsamt [Fassung vom 26. 10. 2005] das Projekt. Artikel 31 des Wasserbaugesetzes ist sinngemäss anwendbar. Bew
-diesem Falle die kantonale Bau-, Verkehrs- und Energiedirektion. [Fassung vom 18. 10. 1995]
-
-3 Der Gewässerunterhalt wird vom Tiefbauamt beziehungsweise vom Wasserwirtschaftsamt [Fassung vom 26. 10. 2005] in Abspr
+Abfall [Fassung vom 29. 10. 2008] das Projekt. Artikel 31 des Wasserbaugesetzes ist sinngemäss anwendbar. Bewilligungsbehörd
+kantonale Bau-, Verkehrs- und Energiedirektion. [Fassung vom 18. 10. 1995]
+3 Der Gewässerunterhalt wird vom Tiefbauamt beziehungsweise vom Amt für Wasser und Abfall [Fassung vom 29. 10. 2008]
 
 betroffenen kantonalen Stellen durchgeführt. [Fassung vom 18. 10. 1995]
 Art. 28a [Eingefügt am 18. 10. 1995]
@@ -541,8 +574,8 @@ Teilkosten Akontozahlungen leisten.
 Art. 31
 Periodische Prüfung
 
-Die Direktion für Bau, Verkehr und Energie überprüft alle vier Jahre, ob die durchschnittlichen Beitragssätze des Wasserbaugese
-eingehalten werden.
+Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] überprüft alle vier Jahre, ob die durchschnittlichen Beitragss
+Wasserbaugesetzes [BSG 751.11] eingehalten werden.
 2. Beiträge des Kantons [Fassung vom 22. 8. 2001] an den Unterhalt
 Art. 32
 Wesentlicher Unterhalt
@@ -561,6 +594,7 @@ notwendig ist, um
 
 1. das Durchflussvermögen des Gewässers zu gewährleisten;
 2. die Stabilität des Gewässerbettes oder die Funktionstüchtigkeit der Wasserbauwerke zu erhalten;
+
 3. das Gewässer naturnäher zu gestalten;
 4. den Uferweg zu erhalten, falls dieser ausschliesslich dem Gewässerunterhalt dient.
 2 Einzelheiten regelt das Tiefbauamt in Weisungen oder Wegleitungen.
@@ -587,7 +621,6 @@ Kostenanteils ab dem der offiziellen Bekanntgabe des Volkszählungsresultates fo
 5 Die Kostenanteile der einzelnen Gemeinden aufgrund der Kriterien der Anstosslänge und des Nutzens werden in Anhang V fes
 
 3. Entschädigung in Überflutungsgebieten
-
 Art. 34
 Nutzungsbeschränkung
 
@@ -603,7 +636,8 @@ Art. 35
 
 Kulturen, der Ernteerschwerungen, der Ersatzkultur und der Wiederherstellung des ursprünglichen Zustandes. Sie erfolgt zusamm
 der Beiträge an höhere Versicherungsprämien. [Fassung vom 22. 8. 2001]
-2 Die Schadenregulierung ist Sache der Direktion für Bau, Verkehr und Energie oder eines von ihr beauftragten Dritten.
+
+2 Die Schadenregulierung ist Sache der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] oder eines von ihr beau
 
 3 Der Geschädigte meldet eine Überflutung so rechtzeitig dem Tiefbauamt oder dem beauftragten Dritten, dass es oder der Dritte
 
@@ -628,6 +662,7 @@ Artikel 3 des Wasserbaugesetzes [BSG 751.11] vorliegt.
 2 Sein Entscheid ist nach Artikel 51 Absatz 2 des Wasserbaugesetzes [BSG 751.11] anfechtbar.
 
 Art. 39
+
 2. Wasserbaupolizei
 2.1 örtlicher Bereich gemäss Art. 48 WBG
 
@@ -701,7 +736,7 @@ Vorprüfung
 
 1 Die Entwürfe des Reglements und des Perimeterplans werden beim Tiefbauamt in dreifacher Ausfertigung zur Vorprüfung eing
 
-2 Die Vorprüfung durch das Tiefbauamt erfolgt unter Anhörung der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11.
+2 Die Vorprüfung durch das Tiefbauamt erfolgt unter Anhörung des Amtes für Gemeinden und Raumordnung [Fassung vom 29. 1
 
 Art. 44
 Einspracheverfahren
@@ -722,7 +757,7 @@ Schwellenkorporationen zur Wahrung der ihnen anvertrauten öffentlichen Interess
 
 b
 
-wer berührt ist und ein schutzwürdiges eigenes Interesse hat.
+wer besonders berührt und in schutzwürdigen Interessen betroffen ist. [Fassung vom 29. 10. 2008]
 
 4 Die Einsprache ist schriftlich und begründet während der Auflagefrist bei der Gemeindeverwaltung einzureichen.
 
@@ -739,30 +774,27 @@ Genehmigung des Gemeindereglementes und des Perimeterplans
 
 1 Der Gemeinderat reicht das Gemeindereglement und den Entwurf des Perimeterplans und des Mitgliederverzeichnisses mit de
 
-Anträgen beim Regierungsstatthalter zur Genehmigung durch die Direktion für Bau, Verkehr und Energie ein. Er legt den Entwurf
+Anträgen beim Regierungsstatthalter zur Genehmigung durch das Tiefbauamt [Fassung vom 29. 10. 2008] ein. Er legt den Entwurf
 Korporationsreglementes bei.
+2 Der Regierungsstatthalter überweist diese Unterlagen mit seinen Anträgen an das Tiefbauamt [Fassung vom 29. 10. 2008]
 
-2 Der Regierungsstatthalter überweist diese Unterlagen mit seinen Anträgen an die Direktion für Bau, Verkehr und Energie.
+3 Das Tiefbauamt [Fassung vom 29. 10. 2008] überprüft das Gemeindereglement und den Entwurf des Perimeterplans auf ihre Re
 
-3 Die Direktion für Bau, Verkehr und Energie überprüft das Gemeindereglement und den Entwurf des Perimeterplans auf ihre Re
+und bereinigt das Mitgliederverzeichnis. Es hört dabei das Amt für Gemeinden und Raumordnung [Fassung vom 29. 10. 2008]
 
-und bereinigt das Mitgliederverzeichnis. Sie hört dabei die Justiz-, Gemeinde- und Kirchendirektion an.
-
-4 Die Direktion für Bau, Verkehr und Energie kann nach Anhörung des Gemeinderates und der betroffenen Grundeigentümer ges
+4 Das Tiefbauamt [Fassung vom 29. 10. 2008] kann nach Anhörung des Gemeinderates und der betroffenen Grundeigentümer ge
 
 unzweckmässige Regelungen im Genehmigungsbeschluss ändern.
 
-5 Die Direktion für Bau, Verkehr und Energie entscheidet vorerst nur über die Einsprachen, die das Gemeindereglement, den Per
+5 Das Tiefbauamt [Fassung vom 29. 10. 2008] entscheidet vorerst nur über die Einsprachen, die das Gemeindereglement, den Per
 
 Mitgliederverzeichnis betreffen. Noch nicht geprüft werden die Einsprachen gegen Bestimmungen des Korporationsreglementsen
 
 6 Die Genehmigung des Gemeindereglementes, des Perimeterplans und des Mitgliederverzeichnisses erfolgt unter dem Vorbeha
 
 Schwellenkorporation.
+7 ... [Aufgehoben am 29. 10. 2008]
 
-7 Die Einsprecher und die Gemeinde können den Entscheid der Direktion für Bau, Verkehr und Energie innert 30 Tagen seit Eröf
-
-beim Regierungsrat anfechten.
 Art. 47
 Wirkungen des Perimeterplans und des Mitgliederverzeichnisses
 
@@ -794,24 +826,12 @@ für jedes Wegrecht.
 3 Nach Annahme des Reglements wählt die Versammlung nach den dortigen Bestimmungen die Organe. Ist während der Gründ
 
 Zahl derer, die zu wählen sind, vergrössert worden, ist für die Wahl eine neue Versammlung einzuberufen.
-Art. 49
+Art. 49 [Fassung vom 29. 10. 2008]
+
 Genehmigung des Korporationsreglementes
 
-1 Die Direktion für Bau, Verkehr und Energie genehmigt das Korporationsreglement und entscheidet über die unerledigten Einspr
-
-des Gemeindegesetzes [BSG 170.11] und der Gemeindeverordnung [BSG 170.111]. Sie hört die Justiz-, Gemeinde- und Kirchend
-Entscheid an.
-2 Der Entscheid der Direktion für Bau, Verkehr und Energie kann mit Beschwerde beim Regierungsrat angefochten werden, und
-
-–
-
-die Verweigerung der Genehmigung von der Gemeinde und den in eigenen schützenswerten Interessen Betroffenen;
-
-–
-
-die Genehmigung von der Schwellenkorporation und den Einsprechern, wenn ihren Anträgen nicht entsprochen wurde.
-
-Die Beschwerdefrist beträgt 30 Tage, und zwar für Beteiligte seit Eröffnung, für neu Betroffene seit Publikation des Entscheides.
+Das Tiefbauamt genehmigt das Korporationsreglement und entscheidet über die unerledigten Einsprachen. Es hört das Amt für G
+Raumordnung vor dem Entscheid an.
 Art. 50
 Wirkung
 
@@ -846,13 +866,11 @@ voraus. Sie kommt nur zustande, wenn ihr sowohl die Stimmberechtigten der Gemein
 Der Perimeter wird nicht geändert, wenn einer dieser Beschlüsse nicht zustande kommt. Über die Änderung des Korporationsreg
 der neuen Zusammensetzung abgestimmt.
 
-4 Die Änderungen unterliegen der Genehmigung durch die Direktion für Bau, Verkehr und Energie. Diese hört die Justiz-, Gemein
+4 Die Änderungen unterliegen der Genehmigung durch das Tiefbauamt. Diese hört das Amt für Gemeinden und Raumordnung a
 
-an.
+2008]
+5 ... [Aufgehoben am 29. 10. 2008]
 
-5 Der Entscheid der Direktion für Bau, Verkehr und Energie kann von der Schwellenkorporation, der Gemeinde und den Einsprec
-
-Eröffnung mit Beschwerde beim Regierungsrat angefochten werden.
 3. Auflösung der Schwellenkorporation
 Art. 53
 Auflösungsbeschluss
@@ -868,8 +886,8 @@ festzulegen, auf welchen Zeitpunkt die Auflösung zulässig sei.
 3 Die Korporation kann vom Tiefbauamt nicht verpflichtet werden, die Wasserbauaufgaben gegen ihren Willen länger zu erfüllen,
 
 zweckmässige Übergangsregelung erforderlich ist. Das Tiefbauamt kann im Entscheid über den Zeitpunkt der Auflösung auch üb
-Fertigstellung angefangener Wasserbauwerke entscheiden. Der Entscheid des Tiefbauamtes kann gemäss Artikel 51 Absatz 1 de
-[BSG 751.11] angefochten werden.
+Fertigstellung angefangener Wasserbauwerke entscheiden. Der Entscheid des Tiefbauamtes kann gemäss Artikel 51 Absatz 2 W
+angefochten werden [Fassung vom 29. 10. 2008] .
 4 Die Auflösung ist beschlossen, wenn ihr die Mehrheit der Anwesenden an der Mitgliederversammlung zustimmt.
 
 Art. 54
@@ -883,6 +901,7 @@ Erfüllungspflicht für die Wasserbauaufgaben unmittelbar auf die Gemeinde über
 
 Art. 55
 Liquidation
+
 1 Die Liquidation obliegt den Organen der Schwellenkorporation.
 
 2 Ergibt sich ein Liquidationsüberschuss und hat die Gemeinde der Korporation in den letzten fünf Jahren Beiträge geleistet, die n
@@ -901,15 +920,14 @@ Art. 56
 Wo das Wasserbaugesetz [BSG 751.11] einen Gegenstand abschliessend regelt, sind widersprechende Bestimmungen eines Ge
 Gemeindeverbands- oder Korporationsreglementes sofort aufgehoben. Das gilt insbesondere für Umfang und Träger der Wasser
 Handlungsgrundsätze, Verfahren, Vorteilsabgaben und Aufsicht.
-
 Art. 57
 1.2 Fristwahrung, Nachfrist
 
 1 Die Fristen zur Anpassung der Gemeinde-, Verbands- oder Korporationsreglemente gelten durch die Einreichung beim Regieru
 
-Genehmigung durch die Direktion für Bau, Verkehr und Energie als gewahrt.
+Genehmigung durch das Tiefbauamt [Fassung vom 29. 10. 2008] als gewahrt.
 
-2 Bei Nichteinhaltung der Frist kann die Direktion für Bau, Verkehr und Energie eine Nachfrist setzen. Sie kann die Nachfristanse
+2 Bei Nichteinhaltung der Frist kann das Tiefbauamt [Fassung vom 29. 10. 2008] eine Nachfrist setzen. Sie kann die Nachfristanse
 
 verbinden, nach unbenütztem Ablauf der Nachfrist die Anpassung von Amtes wegen vorzunehmen.
 Art. 58
@@ -934,7 +952,7 @@ Art. 60
 
 Korporationsreglementes über ihre Organisation und die Erhebung ihrer Beiträge den neuen Vorschriften an.
 
-2 Bei Nichteinhaltung der Frist gemäss Absatz 1 kann die Direktion für Bau, Verkehr und Energie mit der Nachfristansetzung gem
+2 Bei Nichteinhaltung der Frist gemäss Absatz 1 kann das Tiefbauamt [Fassung vom 29. 10. 2008] mit der Nachfristansetzung gem
 
 auch die Androhung verbinden, nach unbenütztem Ablauf der Nachfrist die Korporation aufzulösen.
 Art. 61
@@ -947,6 +965,7 @@ Soweit hier nicht etwas anderes bestimmt wird, erfolgt die Änderung des Verband
 VIII. Schlussbestimmungen
 Art. 63
 Das Wasserbaugesetz [Fassung vom 15. 12. 1993] und diese Verordnung treten am 1. Januar 1990 in Kraft.
+
 Bern, 15. November 1989
 Im Namen des Regierungsrates
 Der Präsident: Augsburger
@@ -956,7 +975,6 @@ Anhang IV [Aufgehoben am 22. 2. 1995]
 
 Anhang V [Anhang eingefügt am 26. 2. 1997] Kostenanteile der anstossenden und nutzniessenden Gemeinden an die Unterh
 Kanalnetzes der I. und II. Juragewässerkorrektion aufgrund von Anstosslänge und Nutzen
-
 a) Binnenkanäle (I. Juragewässerkorrektion):
 Bezüglich Anstosslänge und Nutzen werden folgende Kriterien berücksichtigt:
 –
@@ -1030,3 +1048,7 @@ BAG 03–97, in Kraft am 1. 1. 2004
 BAG 04–5, in Kraft am 1. 1. 2004
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in Kraft am 1. 1. 2006
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in Kraft am 1. 1. 2009
