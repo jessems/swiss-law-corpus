@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78561/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/78563/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz
-Vom 16. Februar 1992 (Stand 1. Januar 2007)
+Vom 16. Februar 1992 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -365,6 +365,7 @@ Stichentscheid zu.
 1
 Das Gesetz über die politischen Rechte ) findet auf Wahlen und Abstimmungen in der Gemeindeversammlung und in den Gemeindebehörden
 sinngemäss ergänzende Anwendung.
+
 Dritter Abschnitt
 
 Archiv
@@ -2233,21 +2234,24 @@ Beschwerden an den Regierungsrat und an das Departement
 
 § 199. ) I. Beschwerden gegen Beschlüsse
 1
-Wer stimmberechtigt ist, oder wer von einem Beschluss berührt wird und
-ein schutzwürdiges eigenes Interesse hat, kann beim Regierungsrat Beschwerde erheben gegen die von den Stimmberechtigten an der Gemeindeversammlung oder an der Urne gefassten Beschlüsse.
+Wer stimmberechtigt ist, oder wer von einem Beschluss besonders berührt wird und ein schutzwürdiges eigenes Interesse hat, kann beim Regierungsrat Beschwerde erheben gegen die von den Stimmberechtigten an
+4
+der Gemeindeversammlung oder an der Urne gefassten Beschlüsse. )
 2
 Gegen letztinstanzliche Beschlüsse der Gemeindebehörden kann nur
-Beschwerde erheben, wer von einem Beschluss berührt wird und ein
-schutzwürdiges eigenes Interesse hat.
-3
-Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerung.
+Beschwerde erheben, wer von einem Beschluss besonders berührt wird
+5
+und ein schutzwürdiges eigenes Interesse hat. )
 ________________
 1
 
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
@@ -2256,10 +2260,14 @@ ________________
 § 197 Fassung vom 26. Januar 2005.
 § 198 Fassung vom 26. Januar 2005.
 § 199 Fassung vom 26. Januar 2005.
+§ 199 Absatz 1 Fassung vom 29. Oktober 2008 GO.
+§ 199 Absatz 2 Fassung vom 29. Oktober 2008 GO.
 
 131.1
-4
+3
 
+Die Beschwerde ist auch zulässig wegen Rechtsverzögerung und Rechtsverweigerung.
+4
 Der Gemeinderat kann Beschlüsse der Gesamtheit der Stimmberechtigten
 anfechten. In diesem Falle vertritt ein Stimmberechtigter oder eine
 Stimmberechtigte die Gemeinde.
@@ -2274,12 +2282,17 @@ c) gegen Beschlüsse über Rechtsansprüche aus dem Bundesgesetz über
 die Gleichstellung von Frau und Mann vom 24. März 1995;
 d) gegen Beschlüsse über Einreihung und Beförderung in Besoldungsklassen und -stufen;
 2
-e) gegen Disziplinarmassnahmen. )
+e) gegen Disziplinarmassnahmen; )
+f) Beschlüsse, welche im Einzelfall gestützt auf öffentliches Recht Rechte
+oder Pflichten einer Person hoheitlich, einseitig und verbindlich festle3
+gen; )
+g) Beschlüsse, welche die politischen Rechte der Stimmberechtigten ver4
+letzen können. )
 2
 Gegen die Verfügung des Departementes ist die Verwaltungsgerichtsbeschwerde zulässig.
 3
 Der Rechtsschutz der Lehrkräfte an den Volksschulen richtet sich nach der
-3
+5
 Gesetzgebung über das Staatspersonal. )
 § 201. III. Beschwerden gegen interkommunale Organisationen
 Die Beschlüsse der Zweckverbände und der übrigen der Zusammenarbeit
@@ -2291,12 +2304,6 @@ Beschwerdeverfahren
 § 202. 1. Beschwerdefrist
 Beschwerden sind innert 10 Tagen, seit der anzufechtende Beschluss
 öffentlich bekanntgemacht oder schriftlich mitgeteilt wurde, einzureichen.
-2
-Will ein Stimmberechtigter oder eine Stimmberechtigte, der Gemeinderat
-oder der Vorstand des Zweckverbandes gegen einen Beschluss der Gesamtheit der Stimmberechtigten Beschwerde erheben, beginnt die Beschwerdefrist an dem der Gemeindeversammlung, Zweckverbandsversammlung oder Urnenabstimmung folgenden Tag.
-3
-Absatz 2 ist sinngemäss anzuwenden, wenn ein Behördemitglied gegen
-den Beschluss der eigenen Behörde Beschwerde erhebt.
 1
 
 ________________
@@ -2305,17 +2312,29 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
 2
 3
 
 Marginale Fassung vom 4. Mai 1997.
 § 200 Absatz 1 Fassung vom 26. Januar 2005.
+§ 200 Absatz 1 Buchstabe f angefügt am 29. Oktober 2008 GO.
+§ 200 Absatz 1 Buchstabe g angefügt am 29. Oktober 2008 GO.
 § 200 Absatz 3 eingefügt am 8. November 2000.
 
 43
 
 131.1
+2
+
+Will ein Stimmberechtigter oder eine Stimmberechtigte, der Gemeinderat
+oder der Vorstand des Zweckverbandes gegen einen Beschluss der Gesamtheit der Stimmberechtigten Beschwerde erheben, beginnt die Beschwerdefrist an dem der Gemeindeversammlung, Zweckverbandsversammlung oder Urnenabstimmung folgenden Tag.
+3
+Absatz 2 ist sinngemäss anzuwenden, wenn ein Behördemitglied gegen
+den Beschluss der eigenen Behörde Beschwerde erhebt.
 § 203. II. Beschwerdegründe und Verfahren
 Die Beschwerdegründe und das Verfahren richten sich nach dem Verwal1
 tungsrechtspflegegesetz ).
@@ -2345,12 +2364,7 @@ c) weitere in der Gesetzgebung vorgesehene Organe.
 § 207. II. Aufsicht und Beratung
 1. Regierungsrat
 Der Regierungsrat beaufsichtigt das Gemeindewesen und stellt den Vollzug des Gemeindegesetzes sicher.
-§ 208. 2. Departement, Gemeindeamt, Oberamt
-Der Regierungsrat setzt das Departement, das Gemeindeamt oder das
-Oberamt insbesondere ein, um
-a) die Gemeinden in rechtlichen und organisatorischen Fragen zu beraten;
-b) bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
-c) bei Missständen die Untersuchung zu führen.
+
 ________________
 1
 
@@ -2361,6 +2375,12 @@ ________________
 BGS 124.11.
 
 131.1
+§ 208. 2. Departement, Gemeindeamt, Oberamt
+Der Regierungsrat setzt das Departement, das Gemeindeamt oder das
+Oberamt insbesondere ein, um
+a) die Gemeinden in rechtlichen und organisatorischen Fragen zu beraten;
+b) bei der Ausbildung der Behörden, Beamten, Beamtinnen und Angestellten der Gemeinde mitzuwirken;
+c) bei Missständen die Untersuchung zu führen.
 bis 1
 
 § 208 . )Leistungsvereinbarungen und Controlling
@@ -2376,14 +2396,18 @@ Die von der Gesetzgebung vorgeschriebenen rechtsetzenden Gemeindereglemente sind
 sie betreffen, genehmigt worden sind.
 2
 Vorbehalten bleiben abweichende gesetzliche Regelungen.
+3
+Der Genehmigungsentscheid des Departements unterliegt der Beschwer3
+de an den Regierungsrat. )
 § 210. 2. Überprüfungsbefugnis
-1
 Rechtswidrige, willkürliche und widersprüchliche Bestimmungen werden
 nicht genehmigt.
 2
 Offensichtliche Rechtswidrigkeiten sind vom Amtes wegen zu beheben,
 falls der rechtlich erlaubte Wille des rechtsetzenden Gemeindeorgans
 dadurch nicht verändert wird.
+1
+
 § 211. IV. Aufsichtsrechtliches Verfahren
 1. Einleitung
 1
@@ -2400,13 +2424,6 @@ Die Kosten der Untersuchung können dem Beschwerdeführer, der Beschwerdeführer
 1
 Bestätigt die Untersuchung Missstände, fordert der Regierungsrat die
 Gemeinde auf, die Mängel zu beheben.
-2
-Behebt die Gemeinde die Mängel nicht, so kann der Regierungsrat selbst
-die erforderlichen Anordnungen treffen oder die entsprechenden Massnahmen durchführen.
-3
-Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf Ko3
-sten der Gemeinde durch. )
-
 ________________
 1
 
@@ -2420,15 +2437,22 @@ bis
 
 § 208 eingefügt am 3. September 2003 (WoV-Gesetz).
 § 209 Fassung vom 26. Januar 2005.
-§ 212 Absatz 3 Fassung vom 26. Januar 2005.
+§ 209 Absatz 3 angefügt am 29. Oktober 2008 GO.
 
 45
 
 131.1
+2
+
+Behebt die Gemeinde die Mängel nicht, so kann der Regierungsrat selbst
+die erforderlichen Anordnungen treffen oder die entsprechenden Massnahmen durchführen.
+3
+Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf Ko1
+sten der Gemeinde durch. )
 § 213. 3. Entzug der Selbstverwaltung
 A. Gründe
 1
-Der Regierungsrat entzieht einer Gemeinde das Recht auf Selbstverwaltung ganz oder teilweise, wenn eine gesetzmässige und geordnete Ver1
+Der Regierungsrat entzieht einer Gemeinde das Recht auf Selbstverwaltung ganz oder teilweise, wenn eine gesetzmässige und geordnete Ver2
 waltung auf längere Zeit nicht gewährleistet ist. )
 2
 Das Recht der Selbstverwaltung ist für so lange zu entziehen, als es die
@@ -2451,9 +2475,13 @@ ________________
 1
 
 )
+)
+
+2
 
 46
 
+§ 212 Absatz 3 Fassung vom 26. Januar 2005.
 § 213 Absatz 1 Fassung vom 26. Januar 2005.
 
 131.1
@@ -2488,12 +2516,13 @@ c) Das Volksschulgesetz vom 14. September 1969 ) wird wie folgt geändert:
 § 57 lautet neu:
 § 57. Die ordentliche Wahlperiode der Lehrer entspricht der verfassungsmässigen vierjährigen Amtsdauer. Wahlen innerhalb der Amtsdauer haben jeweilen nur für deren Rest Gültigkeit.
 4
-
 d) Das Gesetz über die politischen Rechte vom 2. März 1980 ) wird wie
 folgt geändert:
 1. § 2 lautet neu:
 § 2. Die Stimmfähigkeit richtet sich nach der Kantonsverfassung.
-
+2. § 5 Absatz 1 Ziffer 3 soll lauten:
+3. in der Kirchgemeinde:
+die Einwohner des Kirchgemeindegebietes, die der betreffenden Konfession angehören.
 ________________
 1
 
@@ -2513,9 +2542,6 @@ GS 88, 349 (BGS 113.111).
 47
 
 131.1
-2. § 5 Absatz 1 Ziffer 3 soll lauten:
-3. in der Kirchgemeinde:
-die Einwohner des Kirchgemeindegebietes, die der betreffenden Konfession angehören.
 e) Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 1
 vom 4. April 1954 ) wird wie folgt geändert:
