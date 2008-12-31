@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2008-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20081220/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20081220-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1156,7 +1156,7 @@ Bei Schutzmassnahmen eingegangene Verbindlichkeiten
 
 Verbindlichkeiten, welche die Bank während der Dauer der Massnahmen nach
 Artikel 26 Absatz 1 Buchstaben e–h eingehen durfte, werden im Falle einer Liquidation vor allen anderen befriedigt.
-Art. 37a103
+Art. 37a
 
 Kleinsteinlagen
 
@@ -1166,32 +1166,7 @@ Gesamtforderung von 5000 Franken oder weniger ausserhalb der Kollokation und
 unter Ausschluss jeglicher Verrechnung möglichst rasch befriedigt.
 2 Die FINMA kann diesen Betrag herabsetzen.
 
-Art. 37abis 104 Sofortige Auszahlung
-1 Einlagen
-
-gemäss Artikel 37b Absatz 1bis werden aus den verfügbaren liquiden
-Aktiven ausserhalb der Kollokation und unter Ausschluss jeglicher Verrechnung
-sofort ausbezahlt.
-
-2 Die FINMA legt im Einzelfall den Höchstbetrag der sofort auszahlbaren Einlagen
-
-fest. Sie trägt dabei der Rangordnung der übrigen Gläubiger nach Artikel 219
-SchKG105 Rechnung.
-
-103
-104
-
-Siehe die SchlB der Änd. vom 19. Dez. 2008 am Schluss dieses Textes.
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
-105 SR 281.1
-
-19
-
-952.0
 Art. 37b
-
-Kredit
 
 Privilegierte Einlagen
 
@@ -1199,25 +1174,12 @@ Privilegierte Einlagen
 
 im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag
 von 30 000 Franken je Gläubiger der zweiten Klasse nach Artikel 219 Absatz 4
-SchKG106 zugewiesen.107
-1bis Einlagen, die nicht auf den Inhaber lauten, einschliesslich Kassenobligationen,
-die im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag von 100 000 Franken je Gläubiger der zweiten Klasse nach Artikel 219
-Absatz 4 SchKG108 zugewiesen.109
+SchKG103 zugewiesen.
 2 Einlagen bei Unternehmen, welche ohne Bewilligung der FINMA als Banken tätig
 sind, sind nicht privilegiert.
 3 Steht eine Forderung mehreren Personen zu, so kann das Privileg nur einmal gel-
 
 tend gemacht werden.
-4 Forderungen von Bankstiftungen als Vorsorgeeinrichtungen nach Artikel 82 des
-
-Bundesgesetzes vom 25. Juni 1982110 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge sowie von Freizügigkeitsstiftungen als Freizügigkeitseinrichtungen nach dem Freizügigkeitsgesetz vom 17. Dezember 1993111 gelten als Einlagen der einzelnen Vorsorgenehmer und der einzelnen Versicherten. Sie sind unabhängig von den übrigen Einlagen des einzelnen Vorsorgenehmers und des einzelnen
-Versicherten bis zum Höchstbetrag nach Absatz 1bis privilegiert.112
-5 Die Banken müssen im Umfang von 125 Prozent ihrer privilegierten Einlagen
-
-ständig inländisch gedeckte Forderungen oder übrige in der Schweiz belegene
-Aktiven halten. Die FINMA kann diesen Anteil erhöhen und in begründeten Fällen
-Ausnahmen gewähren, insbesondere denjenigen Instituten, die aufgrund der Struktur
-ihrer Geschäftstätigkeit über eine gleichwertige Deckung verfügen.113
 Art. 37c
 
 Anpassung an die Geldentwertung
@@ -1225,34 +1187,16 @@ Anpassung an die Geldentwertung
 Der Bundesrat kann die Beträge nach den Artikeln 37a und 37b der Geldentwertung
 anpassen.
 
-106
-107
-108
-109
-110
-111
-112
-113
-
-20
+103
 
 SR 281.1
-Siehe die SchlB der Änd. vom 19. Dez. 2008 am Schluss dieses Textes.
-SR 281.1
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
-SR 831.40
-SR 831.42
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
 
-Banken und Sparkassen – BG
-
-Art. 37d
+19
 
 952.0
+Art. 37d
+
+Kredit
 
 Behandlung der Depotwerte
 
@@ -1304,19 +1248,19 @@ Ausland aufgenommen werden.
 4 Im
 
 Übrigen sind die Artikel 166–175 des Bundesgesetzes vom 18. Dezember
-1987114 über das Internationale Privatrecht massgebend.
+1987104 über das Internationale Privatrecht massgebend.
 
-114
+104
+
+20
 
 SR 291
 
-21
+Banken und Sparkassen – BG
 
 952.0
 
-Kredit
-
-Dreizehnter Abschnitt:115 Einlagensicherung
+Dreizehnter Abschnitt:105 Einlagensicherung
 Art. 37h
 
 Grundsatz
@@ -1324,12 +1268,7 @@ Grundsatz
 1 Die Banken sorgen für die Sicherung der nach Artikel 37b privilegierten Einlagen
 
 bei schweizerischen Geschäftsstellen. Banken, die solche Einlagen besitzen, sind
-verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken anzuschliessen.116
-1bis Die Banken sorgen für die Sicherung der nach Artikel 37b Absatz 1bis privile-
-
-gierten Einlagen bei schweizerischen Geschäftsstellen. Banken, die solche Einlagen
-besitzen, sind verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken
-anzuschliessen.117
+verpflichtet, sich zu diesem Zweck der Selbstregulierung der Banken anzuschliessen.
 2 Die Selbstregulierung unterliegt der Genehmigung durch die FINMA.
 3 Die Selbstregulierung wird genehmigt, wenn sie:
 
@@ -1338,8 +1277,10 @@ a.
 die Auszahlung der gesicherten Einlagen innert dreier Monate nach Einleitung von Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder des
 Liquidationsverfahrens nach den Artikeln 33–37g gewährleistet;
 
-b.118 einen Maximalbetrag von 4 Milliarden Franken für die gesamthaft ausstehenden Beitragsverpflichtungen vorsieht;
-bbis.119 einen Maximalbetrag von 6 Milliarden Franken für die gesamthaft ausstehenden Beitragsverpflichtungen vorsieht;
+b.
+
+einen Maximalbetrag von 4 Milliarden Franken für die gesamthaft ausstehenden Beitragsverpflichtungen vorsieht;
+
 c.
 
 sicherstellt, dass jede Bank für die Hälfte ihrer Beitragsverpflichtungen dauernd liquide Mittel hält, welche die gesetzliche Liquidität übersteigen.
@@ -1358,42 +1299,35 @@ Legalzession
 Die im Rahmen der Selbstregulierung geschaffenen Träger der Sicherung nach
 Artikel 37h treten im Umfang ihrer Zahlungen in die Rechte der Einleger ein.
 
-115
-116
-117
-118
-119
+Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
+Art. 38106
+1 Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den
 
-22
+Bestimmungen des Obligationenrechts107.
+2 Für die übrigen Banken gilt Artikel 39.
+
+105
 
 Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2767 2776; BBl 2002 8060).
-Siehe die SchlB der Änd. vom 19. Dez. 2008 am Schluss dieses Textes.
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
-Siehe die SchlB der Änd. vom 19. Dez. 2008 am Schluss dieses Textes.
-Eingefügt durch Ziff. I des BG vom 19. Dez. 2008 (Verstärkung des Einlegerschutzes),
-in Kraft vom 20. Dez. 2008 bis 31. Dez. 2010 (AS 2009 55; BBl 2008 8841).
+106 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (SR 956.1).
+107 SR 220
 
-Banken und Sparkassen – BG
+21
 
 952.0
 
-Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
-Art. 38120
-1 Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den
+Kredit
 
-Bestimmungen des Obligationenrechts121.
-2 Für die übrigen Banken gilt Artikel 39.
-
-Art. 39122
+Art. 39108
 1 Die Verantwortlichkeit der Gründer einer Bank, der Organe für die Geschäftsfüh-
 
-rung, Oberleitung, Aufsicht und Kontrolle sowie der von der Bank ernannten Liquidatoren und Prüfgesellschaften123 richtet sich nach den Bestimmungen des Aktienrechts (Art. 752–760 des Obligationenrechts124).
-2 …125
+rung, Oberleitung, Aufsicht und Kontrolle sowie der von der Bank ernannten Liquidatoren und Prüfgesellschaften109 richtet sich nach den Bestimmungen des Aktienrechts (Art. 752–760 des Obligationenrechts110).
+2 …111
 
-Art. 40–45126
-Art. 46127
+Art. 40–45112
+Art. 46113
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
 a.
@@ -1413,39 +1347,7 @@ und veröffentlicht.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.
-
-120
-121
-122
-123
-
-124
-125
-126
-127
-
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-SR 220
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1). Diese Änderung wurde im ganzen Erlass berücksichtigt.
-SR 220
-Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
-Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-
-23
-
-952.0
-
-Kredit
-
-Art. 47128
+Art. 47114
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
 a.
@@ -1458,6 +1360,36 @@ b.
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
 
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+
+108
+109
+
+110
+111
+112
+113
+114
+
+22
+
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
+(AS 2004 2767 2776; BBl 2002 8060).
+Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+SR 220
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004
+(AS 2004 2767 2776; BBl 2002 8060).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
+Kraft seit 1. Jan. 2009 (SR 956.1).
+
+Banken und Sparkassen – BG
+
+952.0
+
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.
@@ -1469,10 +1401,10 @@ oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
 
-den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches129 kommen
+den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches115 kommen
 zur Anwendung.
-Art. 48130
-Art. 49131
+Art. 48116
+Art. 49117
 1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 a.
@@ -1494,56 +1426,23 @@ die gesetzlich erforderliche Bewilligung zu verfügen.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Busse mindestens 10 000 Franken.
+Art. 50118
+Art 50bis 119
+Art. 51120
 
-128
+115
+116
+117
+118
+119
 
+120
+
+SR 311.0
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
 Kraft seit 1. Jan. 2009 (SR 956.1).
-129 SR 311.0
-130 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (SR 956.1).
-131 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in
-Kraft seit 1. Jan. 2009 (SR 956.1).
-
-24
-
-Banken und Sparkassen – BG
-
-952.0
-
-Art. 50132
-Art 50bis 133
-Art. 51134
-Art. 51bis 135
-
-Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 52136
-Art. 53
-1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-a.137 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
-Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
-b.
-
-Artikel 57 des Schlusstitels zum Zivilgesetzbuch138.
-
-2 Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten
-
-von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes
-durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
-Art. 54139
-
-132
-133
-
-134
-135
-
-136
-137
-138
-139
-
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 Eingefügt durch Ziff. 22 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
@@ -1551,6 +1450,48 @@ Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+
+23
+
+952.0
+
+Kredit
+
+Art. 51bis 121
+
+Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
+Art. 52122
+Art. 53
+1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
+
+a.123 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
+Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
+b.
+
+Artikel 57 des Schlusstitels zum Zivilgesetzbuch124.
+
+2 Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten
+
+von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes
+durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
+Art. 54125
+Art. 55126
+Art. 56
+Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt
+die zum Vollzug nötigen Vorschriften.
+Datum des Inkrafttretens: 1. März 1935127
+
+121
+
+122
+123
+124
+125
+126
+127
+
+24
+
 Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
@@ -1560,54 +1501,60 @@ Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 
 SR 210
 Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
 BBl 1991 III 1).
+Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
+BRB vom 26. Febr. 1935 (AS 51 137)
 
-25
+Banken und Sparkassen – BG
 
 952.0
 
-Kredit
-
-Art. 55140
-Art. 56
-Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt
-die zum Vollzug nötigen Vorschriften.
-Datum des Inkrafttretens: 1. März 1935141
-
-Schlussbestimmungen der Änderung vom 11. März 1971142
-1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes143 gegründet
+Schlussbestimmungen der Änderung vom 11. März 1971128
+1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes129 gegründet
 worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
 2 Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei
-Monaten seit dessen Inkrafttreten144 bei der Bankenkommission zu melden.
+Monaten seit dessen Inkrafttreten130 bei der FINMA zu melden.
 3 Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten
 
-des Gesetzes145 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
-sowie von Artikel 3bis Absatz 1 Buchstabe c146 anzupassen. Erfolgt die Anpassung
+des Gesetzes131 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
+sowie von Artikel 3bis Absatz 1 Buchstabe c132 anzupassen. Erfolgt die Anpassung
 nicht fristgemäss, kann die Bewilligung entzogen werden.
 4 Um den Besonderheiten von Finanzgesellschaften und Kreditkassen mit Wartezeit
 
 Rechnung zu tragen, wird der Bundesrat ermächtigt, Sondervorschriften zu erlassen.
 
-Schlussbestimmungen der Änderung vom 18. März 1994147
+Schlussbestimmungen der Änderung vom 18. März 1994133
 1 Natürliche
 
 und juristische Personen, die bei Inkrafttreten der Änderung vom
 18. März 1994 dieses Gesetzes unter das Verbot von Artikel 1 Absatz 2 fallende
 Publikumseinlagen halten, haben diese innert zwei Jahren nach Inkrafttreten dieser
-Änderung zurückzuzahlen. Die Bankenkommission kann die Frist im Einzelfall verlängern oder verkürzen, wenn besondere Verhältnisse vorliegen.
+Änderung zurückzuzahlen. Die FINMA kann die Frist im Einzelfall verlängern oder
+verkürzen, wenn besondere Verhältnisse vorliegen.
 
-140
-141
-142
-143
-144
-145
-146
-147
+2 Bankähnliche Finanzgesellschaften, die sich vor Inkrafttreten dieser Änderung mit
 
-26
+Bewilligung der FINMA öffentlich zur Annahme fremder Gelder empfohlen haben,
+brauchen keine neue Bewilligung zum Geschäftsbetrieb als Bank einzuholen. Sie
+haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vorschriften nach
+den Artikeln 4bis und 4ter zu erfüllen.
+3 Die Banken haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vor-
 
-Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
-BRB vom 26. Febr. 1935 (AS 51 137)
+schriften nach den Artikeln 3 Absatz 2 Buchstaben cbis und d sowie 4 Absatz 2bis zu
+erfüllen.
+4 Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Ein-
+
+haltung der Vorschriften der Artikel 3a134 Absatz 1 und 18 Absatz 1 sicherzustellen.
+Wird die Aufsicht gemäss Artikel 3a Absatz 2 vor Ablauf dieser Frist der FINMA
+übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei der Übertragung eingehalten werden.
+
+128
+129
+130
+131
+132
+133
+134
+
 AS 1971 808; BBl 1970 I 1144
 Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
 AS 1971 824 Art. 1).
@@ -1617,40 +1564,29 @@ Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 19
 AS 1971 824 Art. 1).
 Diese Bestimmung ist aufgehoben.
 AS 1995 246; BBl 1993 I 805
+Diese Bestimmung hat heute eine neue Fassung.
 
-Banken und Sparkassen – BG
+25
 
 952.0
 
-2 Bankähnliche Finanzgesellschaften, die sich vor Inkrafttreten dieser Änderung mit
+Kredit
 
-Bewilligung der Bankenkommission öffentlich zur Annahme fremder Gelder empfohlen haben, brauchen keine neue Bewilligung zum Geschäftsbetrieb als Bank einzuholen. Sie haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vorschriften nach den Artikeln 4bis und 4ter zu erfüllen.
-3 Die Banken haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vor-
-
-schriften nach den Artikeln 3 Absatz 2 Buchstaben cbis und d sowie 4 Absatz 2bis zu
-erfüllen.
-4 Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Ein-
-
-haltung der Vorschriften der Artikel 3a148 Absatz 1 und 18 Absatz 1 sicherzustellen.
-Wird die Aufsicht gemäss Artikel 3a Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei
-der Übertragung eingehalten werden.
 5 Jede natürliche oder juristische Person, welche bei Inkrafttreten dieser Änderung
 an einer Bank eine qualifizierte Beteiligung nach Artikel 3 Absatz 2 Buchstabe cbis
-hält, hat diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten dieser
-Änderung zu melden.
-6 Die Banken haben der Bankenkommission die erste jährliche Meldung nach Arti-
+hält, hat diese der FINMA spätestens ein Jahr nach Inkrafttreten dieser Änderung zu
+melden.
+6 Die Banken haben der FINMA die erste jährliche Meldung nach Artikel 3 Absatz 6
 
-kel 3 Absatz 6 spätestens ein Jahr nach Inkrafttreten dieser Änderung zu erstatten.
-7 Nach schweizerischem Recht organisierte Banken haben der Bankenkommission
+spätestens ein Jahr nach Inkrafttreten dieser Änderung zu erstatten.
+7 Nach schweizerischem Recht organisierte Banken haben der FINMA innert drei
 
-innert drei Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten
-Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
+Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
 
-Schlussbestimmungen der Änderung vom 22. April 1999149
+Schlussbestimmungen der Änderung vom 22. April 1999135
 1 Bei den Kantonalbanken, die im Zeitpunkt des Inkrafttretens dieses Gesetzes der
 
-vollständigen Aufsicht der Bankenkommission unterstellt sind, gilt die Bewilligung
-nach Artikel 3 als erteilt.
+vollständigen Aufsicht der FINMA unterstellt sind, gilt die Bewilligung nach Artikel 3 als erteilt.
 2 Für die Kantonalbank des Kantons Zug wird eine Beteiligung des Kantons von
 
 mehr als einem Drittel der Stimmen nach Artikel 3a nicht vorausgesetzt, sofern die
@@ -1660,50 +1596,46 @@ werden sowie sichergestellt bleibt, dass wichtige Beschlüsse nicht ohne die Zus
 
 den der Beteiligung des Kantons nach Artikel 3a gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
 
-148
-149
+Schlussbestimmungen der Änderung vom 3. Oktober 2003136
+1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
 
-Diese Bestimmung hat heute eine neue Fassung.
+FINMA zur Genehmigung einzureichen.
+2 Verfügt die FINMA vor Inkrafttreten dieser Änderung die Liquidation einer Bank,
+
+so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das bisherige
+Recht massgebend.
+
+Schlussbestimmungen der Änderung vom 17. Dezember 2004137
+1 Wer von der Schweiz aus tatsächlich eine Finanzgruppe oder ein Finanzkonglome-
+
+rat leitet, ohne in der Schweiz eine Bank zu führen, hat sich innert drei Monaten
+nach Inkrafttreten dieser Änderung bei der FINMA zu melden.
+
+135
+136
+137
+
+26
+
 AS 1999 2405; BBl 1998 3847
+AS 2004 2767; BBl 2002 8060
+AS 2005 5269; BBl 2003 3789
+
+Banken und Sparkassen – BG
+
+952.0
+
+2 Bestehende Finanzgruppen und Finanzkonglomerate haben sich innert zwei Jahren
+
+nach Inkrafttreten dieser Änderung den neuen Vorschriften anzupassen.
+3 Die FINMA kann diese Fristen auf rechtzeitiges und begründetes Gesuch hin
+
+verlängern.
 
 27
 
 952.0
 
-Kredit
-
-Schlussbestimmungen der Änderung vom 3. Oktober 2003150
-1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
-
-Bankenkommission zur Genehmigung einzureichen.
-2 Verfügt die Bankenkommission vor Inkrafttreten dieser Änderung die Liquidation
-
-einer Bank, so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das
-bisherige Recht massgebend.
-
-Schlussbestimmungen der Änderung vom 17. Dezember 2004151
-1 Wer von der Schweiz aus tatsächlich eine Finanzgruppe oder ein Finanzkonglome-
-
-rat leitet, ohne in der Schweiz eine Bank zu führen, hat sich innert drei Monaten
-nach Inkrafttreten dieser Änderung bei der Bankenkommission zu melden.
-2 Bestehende Finanzgruppen und Finanzkonglomerate haben sich innert zwei Jahren
-
-nach Inkrafttreten dieser Änderung den neuen Vorschriften anzupassen.
-3 Die
-
-Bankenkommission kann diese Fristen auf rechtzeitiges und begründetes
-Gesuch hin verlängern.
-
-Übergangsbestimmungen der Änderung vom 19. Dezember 2008152
-Die Artikel 37a, 37b Absatz 1 und 37h Absätze 1 und 3 Buchstabe b werden für die
-Zeit der Geltungsdauer dieser Änderung suspendiert.
-
-150
-151
-152
-
 28
 
-AS 2004 2767; BBl 2002 8060
-AS 2005 5269; BBl 2003 3789
-AS 2009 55; BBl 2008 8841. Die Änd. gilt bis zum 31. Dez. 2010.
+Kredit
