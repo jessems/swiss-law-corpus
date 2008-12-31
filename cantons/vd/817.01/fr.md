@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "817.01"
 title: "LOI relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8904f123-6b9d-4fe8-af73-d23425a48a4a/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4aeb743a-adec-4241-9d15-30f979f00add/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20047"
 format: "portal-html"
 ---
@@ -196,11 +196,11 @@ décrète
 
 <sup>2</sup> L'opposant supportera les frais de la procédure de réexamen si son résultat lui est défavorable.
 
-###### Art. 29 Recours[^18]
+###### Art. 29 Procédure[^18]
 
-<sup>1</sup> Les recours dirigés contre les décisions prises en application de la présente loi sont régis par les dispositions de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives (LJPA).
+<sup>1</sup> La loi sur la procédure administrative[^19] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-<sup>2</sup> En dérogation à l'article 31 LJPA, le délai de recours dirigé contre les décisions prises dans le cadre de l'inspection des animaux avant et après l'abattage (articles 26, 29 et 30 LDA) est de cinq jours. Un tel recours doit être motivé lors de son dépôt.
+<sup>2</sup> …
 
 ###### Art. 30 Effet suspensif
 
@@ -234,6 +234,6 @@ décrète
 [^16]: Historique: Modif. 4 du 19.05.2009 (Abrogation Art. 26; entrée en vigueur au 01.01.2011)
 [^17]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^18]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^19]: Ordonnance du 07.12.1998 concernant le contingentement de la production laitière (RS 916.350.1)
-[^20]: Voir l'organigramme de l'Etat de Vaud
-[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^20]: Ordonnance du 07.12.1998 concernant le contingentement de la production laitière (RS 916.350.1)
+[^21]: Voir l'organigramme de l'Etat de Vaud
