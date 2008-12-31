@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106796/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/106802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -607,11 +607,14 @@ expropriation formelle ou matérielle fondée sur la présente loi.
 2 S'il est l'autorité concédante, le Grand Conseil statue sur le droit d'expropriation. Le Conseil-exécutif est
 
 compétent dans les autres cas.
-Art. 46
+Art. 46 [Teneur du 10. 4. 2008]
 Voies de recours
-Les décisions rendues en vertu de la présente loi peuvent être attaquées conformément aux dispositions
+1 Les décisions rendues en vertu de la présente loi peuvent être attaquées conformément aux dispositions
+
 de la loi de coordination, de la législation sur les constructions et de la loi sur la procédure et la juridiction
 administratives.
+2 Les décisions du Grand Conseil sont susceptibles de recours de droit administratif.
+
 X. Dispositions transitoires et finales
 Art. 47
 Disposition transitoire
@@ -627,8 +630,8 @@ Les actes législatifs suivants sont modifiés:
 2. Loi du 14 mai 1981 sur l'énergie [RSB 741.1]
 Art. 49
 Abrogation,de textes législatifs
-Les textes législatifs suivants sont abrogés:
 
+Les textes législatifs suivants sont abrogés:
 a
 
 la loi du 3 décembre 1950 sur l'utilisation des eaux (LUE),
@@ -656,3 +659,5 @@ ROB 03–37; en vigueur dès le 1. 1. 2003
 L'article 36a, 2e alinéa entre en vigueur avec effet rétroactif le 1er janvier 2001.
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
