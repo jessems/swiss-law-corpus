@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.461"
 title: "Ordonnance concernant le remboursement des dépenses des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/45152/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/45154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8417"
 format: "pdf"
 ---
@@ -91,10 +91,35 @@ Art. 6 1 Le fonctionnaire peut utiliser un véhicule à moteur privé lorsque
 ce moyen de transport présente une économie de temps ou de frais.
 2
 
-Dans ce cas, il a droit à l'indemnité kilométrique suivante :
+Dans ce cas, il est versé l'indemnité kilométrique suivante :
 
-a) 65 centimes par kilomètre parcouru en voiture;2)
-b) 25 centimes par kilomètre parcouru à vélomoteur ou motocyclette.
+a)
+
+b)
+
+par kilomètre parcouru en voiture :
+de
+1 km
+à
+3 000 km
+de
+3 001 km
+à
+6 000 km
+de
+6 001 km
+à
+9 000 km
+dès
+9 001 km
+
+70 centimes
+65 centimes
+60 centimes
+55 centimes
+
+35 centimes par kilomètre parcouru à vélomoteur ou à motocyclette.2)
+
 3
 
 Le Département des Finances peut majorer l'indemnité kilométrique de
@@ -102,25 +127,24 @@ Le Département des Finances peut majorer l'indemnité kilométrique de
 de fréquents déplacements sur des routes peu carrossables; ce
 suppléant n'est dû que pour les kilomètres effectivement parcourus de la
 sorte.
-
 Frais couverts
 
 Art. 7 1 L'indemnité kilométrique est réputée couvrir tous les frais
 d'entretien et d'utilisation des véhicules motorisés privés et, sous réserve
 de l'alinéa 2, les dépenses pour les réparations de dégâts occasionnés
 au véhicule lors de déplacements de service.
-2
-
-Une commission composée du chef de l'Office des véhicules, du chef
-du Service du personnel, du chef du Contrôle des finances et du chef du
-service dont dépend le fonctionnaire lésé fixe, de cas en cas, le montant
-de la participation éventuelle de l'Etat aux frais de réparations de dégâts
-subis par les véhicules au cours de déplacements de service.
 
 2
 
 173.461
 
+2
+
+Une commission composée du chef de l'Office des véhicules, du chef du
+Service du personnel, du chef du Contrôle des finances et du chef du
+service dont dépend le fonctionnaire lésé fixe, de cas en cas, le montant
+de la participation éventuelle de l'Etat aux frais de réparations de dégâts
+subis par les véhicules au cours de déplacements de service.
 3
 
 Le montant de la participation de l'Etat aux frais de réparation tiendra
@@ -142,20 +166,17 @@ déplacement du lieu de travail habituel au lieu où s'exerce son activité.
 
 Aucune indemnité de déplacement n'est versée si le lieu d'activité
 coïncide avec le domicile du fonctionnaire.
-
 3
 
 Il en de même lorsque le lieu d'activité se trouve sur le trajet
 normalement effectué par le fonctionnaire pour aller de son domicile à
 son lieu de travail habituel ou pour en revenir; s'il s'en écarte, seul le
 trajet supplémentaire est pris en considération.
-
 4
 
 Le fonctionnaire qui doit se rendre de son domicile à un lieu d'activité
 autre que celui de son lieu de travail habituel a droit aux frais de
 déplacement entre le domicile et le lieu d'activité.
-
 Déplacement à
 plusieurs
 
@@ -179,6 +200,10 @@ trimestriel.
 
 Le décompte de frais doit être examiné et approuvé par le supérieur
 hiérarchique, puis transmis à l'autorité de paiement.
+3
+
+173.461
+
 Contrôle
 
 Art. 12 1 Les organes de contrôle refuseront les décomptes de frais ne
@@ -186,9 +211,6 @@ satisfaisant pas aux dispositions de la présente ordonnance.
 2
 
 Les indemnités touchées indûment doivent être remboursées.
-3
-
-173.461
 
 Forfait
 
@@ -207,7 +229,6 @@ employés de la République et Canton du Jura est abrogée.
 L'ordonnance du 23 décembre 1980 concernant l'utilisation de
 véhicules motorisés privés pour les besoins du service est abrogée, à
 l'exception de l'article 4 qui reste en vigueur jusqu'au 31 décembre 1991.
-
 Entrée en
 vigueur
 
@@ -225,6 +246,7 @@ Le chancelier : Joseph Boinay
 
 RSJU 173.411
 Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2003, en vigueur depuis
-le 1er janvier 2003
+le 1er janvier 2003. Nouvelle teneur selon le ch. I de l'ordonnance du 9 décembre
+2008, en vigueur depuis le 1er janvier 2009
 
 4
