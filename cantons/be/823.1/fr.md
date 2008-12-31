@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.1"
 title: "Gesetz zur Reinhaltung der Luft"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104382/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20035"
 format: "pdf"
 ---
@@ -230,13 +230,10 @@ Recours
 10. 1997] et la commune peuvent, dans les 30 jours à compter de leur notification, faire l'objet d'un recours
 
 écrit et motivé devant la Direction de l'économie publique.
-2 Les décisions rendues par la Direction de l'économie publique sont susceptibles de recours au Tribunal
+2 ... [Abrogé le 10. 4. 2008]
+3 Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
 
-administratif. Sont exceptées les décisions concernant l'approbation de règlements et de tarifs
-d'émoluments, lesquelles sont susceptibles de recours au Conseil-exécutif.
-3 La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction
-
-administratives [RSB 155.21].
+est applicable. [Teneur du 10. 4. 2008]
 Art. 22
 Peines
 1 Celui qui contrevient intentionnellement aux articles 2 à 6 de la présente loi ou aux décisions rendues en
@@ -276,11 +273,11 @@ Art. 26
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 16 novembre 1989
-
 Au nom du Grand Conseil,
 le vice-président: Rychen
 le chancelier: Nuspliger
 Approuvée par le Conseil fédéral le 23 février 1990
+
 ACE no 1759 du 23 mai 1990: entrée en vigueur le 1er septembre 1990
 Appendice
 16.11.1989 L
@@ -294,3 +291,5 @@ ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 ROB 04–14 (art. 40); L sur les déchets (LD); en vigueur dès le 1. 6. 2004
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
