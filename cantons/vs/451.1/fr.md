@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/94612/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -320,8 +320,7 @@ Il peut, dans le cadre de ses tâches, soutenir, ordonner, attribuer des mandats
 ou réaliser lui-même des études.
 
 451.1
--7Art. 231
-Indemnisation des restrictions à la propriété
+-7Art. 231,2 Indemnisation des restrictions à la propriété
 1
 Les restrictions de droit public à la propriété résultant de la présente loi et
 d'ordonnances ou décisions fondées sur cette dernière donnent droit à une
@@ -329,8 +328,7 @@ pleine indemnité:
 a) lorsque dans leurs effets elles équivalent à une expropriation ou
 b) lorsqu'une telle prétention est expressément prévue dans la loi.
 2
-La détermination du moment décisif pour le calcul des intérêts, la prescription et le remboursement sont réglés par les dispositions correspondantes de la
-loi sur les routes.
+La détermination du moment décisif pour le calcul des intérêts, la prescription et le remboursement sont réglés par la loi sur les expropriations.
 3
 Le canton prend à sa charge les frais pour les objets d'importance nationale et
 cantonale. Il peut exiger des communes une participation jusqu'à 40 pour cent
@@ -434,7 +432,7 @@ conformément à leur but respectif.
 451.1
 -9-
 
-Section 6: Obligations lors de l’accompl issement de tâches
+Section 6: Obligations lors de l’accomplissement de tâches
 publiques
 Art. 29
 Tâches publiques
@@ -606,12 +604,16 @@ RO/VS 2000, 3
 1.10.200
 0
 
-BO No 52/2007
+RO/VS 2007, 168
+BO No 23/2008
 
 1.1.2008
+1.1.2009
 
 1
 
 Modification du 13 septembre 2007: n.t.: art.
 23, 24 (valable jusqu’au 31.12.2010)
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+2
+Modification du 8 mai 2008: n.t.: art. 23
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
