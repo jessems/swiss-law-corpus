@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20081101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° novembre 2008)
+del 16 maggio 2007 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -114,11 +114,14 @@ un certificato complementare contenente le garanzie di polizia sanitaria di cui 
 capoverso 1. Il testo del certificato complementare è pubblicato in Internet7.
 Art. 5
 
-Controllo da parte del servizio veterinario di confine
+Controllo da parte del servizio veterinario di confine8
 
-Gli animali e i prodotti animali provenienti da Paesi terzi soggetti a controllo da
-parte del servizio veterinario di confine sono elencati nell’allegato 2.
-Art. 5a8
+L’obbligo di controllo da parte del servizio veterinario di confine per le partite
+provenienti da Paesi terzi e importate per via aerea è disciplinato dalla decisione
+della Commissione 2007/275/CE del 17 aprile 20079 relativa agli elenchi di animali
+e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma delle
+direttive del Consiglio 91/496/CEE e 97/78/CE.
+Art. 5a10
 
 Importazione e transito soggetti a oneri particolari
 
@@ -128,11 +131,16 @@ momento dell’importazione si applicano oneri particolari secondo l’articolo 
 6
 7
 8
+9
+10
 
 2
 
 RS 0.916.026.81
 http://www.bvet.admin.ch/ein_ausfuhr/?lang=it
+Nuovo testo giusta il n. I dell’O del DFE del 31 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5273).
+GU L 116 del 4.5.2007, pag. 9.
 Introdotto dal n. I dell’O del DFE del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4443).
 
@@ -145,67 +153,30 @@ Art. 6
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue.
-1. Ordinanza del DFE del 22 settembre 19979 sull’agricoltura biologica
+1. Ordinanza del DFE del 22 settembre 199711 sull’agricoltura biologica
 Art. 16d cpv. 1
 …
 Allegato 9 n. 17
 …
-2. Ordinanza del DFE del 23 novembre 200510 concernente l’igiene
+2. Ordinanza del DFE del 23 novembre 200512 concernente l’igiene
 nella macellazione
 Ingresso
 …
-Art. 7
-
-Disposizioni transitorie
-
-1 Il controllo a campione delle partite di cui all’articolo 52 capoverso 2 lettera d
-
-OITE deve essere effettuato per le partite di cui all’allegato 2.
-2 I pesci pescati personalmente e la carne di selvaggina cacciata personalmente con
-
-un peso fino a 50 chilogrammi possono essere importati senza controllo veterinario
-di confine fino al 31 dicembre 2007 se la persona soggetta all’obbligo di dichiarazione può esibire al momento dell’importazione una licenza di caccia o di pesca
-valida nel Paese di provenienza della merce. La presente disposizione non si applica
-alla carne di selvaggina proveniente da:
-a.
-
-Moldavia;
-
-b.
-
-Russia;
-
-c.
-
-Ucraina;
-
-d.
-
-Bielorussia;
-
-e.
-
-tutti i Paesi dell’Africa;
-
-f.
-
-tutti i Paesi dell’Asia;
-
-g.
-
-tutti i Paesi del Sudamerica a eccezione del Cile.
-
+Art. 713
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-9
-10
+11
+12
+13
 
 RS 910.181. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 817.190.1. La modifica qui appresso è inserita nell’O menzionata.
+Abrogato dal n. I dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 5273).
 
 3
 
@@ -213,7 +184,7 @@ RS 817.190.1. La modifica qui appresso è inserita nell’O menzionata.
 
 Agricoltura
 
-Allegato 111
+Allegato 114
 (art. 3 cpv. 1)
 
 Testi normativi della Comunità europea concernenti
@@ -252,7 +223,7 @@ alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE
 (GU L 172 del 30.6.2007, pag. 84)
 
-11
+14
 
 4
 
@@ -282,7 +253,7 @@ ed embrioni della specie equina e che modifica le decisioni
 modificata in ultimo dalla decisione 2008/804/CE della
 Commissione, del 17 ottobre 2008, che modifica la decisione
 2004/211/CE per quanto concerne le voci relative al Brasile, al
-Montenegro e alla Serbia figuranti nell'elenco dei paesi terzi e
+Montenegro e alla Serbia figuranti nell’elenco dei paesi terzi e
 delle parti di paesi terzi da cui gli Stati membri autorizzano le
 importazioni di equidi vivi nonché di sperma, ovuli ed
 embrioni della specie equina
@@ -338,8 +309,7 @@ Testo normativo comunitario
 
 modificato in ultimo della decisione 2008/772/CE della
 Commissione, del 1° ottobre 2008 , che modifica la decisione
-2004/432/CE relativa all'approvazione dei piani di sorveglianza
-dei residui presentati da paesi terzi conformemente alla
+2004/432/CE relativa all’approvazione dei piani di sorveglianza dei residui presentati da paesi terzi conformemente alla
 direttiva 96/23/CE del Consiglio
 (GU L 263 del 2.10.2008, pag. 20)
 4a. carni fresche di pollame,
@@ -792,12 +762,12 @@ Commissione, del 6 novembre 2006, che modifica il
 regolamento (CE) n. 2076/2005 che fissa disposizioni
 transitorie per l’attuazione dei regolamenti del Parlamento
 europeo e del Consiglio (CE) n. 853/2004, (CE) n. 854/2004 e
-(CE) n. 882/200412
+(CE) n. 882/200415
 (GU L 320 del 18.11.2006, pag. 47)
 
 4. gelatine
 
-12
+15
 
 12
 
@@ -1200,7 +1170,7 @@ Testo normativo comunitario
 
 Decisione 92/260/CEE della Commissione, del 10 aprile 1992,
 relativa alle condizioni di polizia sanitaria e alla certificazione
-veterinaria cui è subordinata l'ammissione temporanea
+veterinaria cui è subordinata l’ammissione temporanea
 di cavalli registrati
 (GU L 130 del 15.5.1992, pag. 67)
 modificata in ultimo dal regolamento (CE) n. 1792/2006 della
@@ -1214,7 +1184,7 @@ relazioni esterne, a motivo dell’adesione della Bulgaria e della
 Romania
 (GU L 362 del 20.12.2006, pag. 1)
 Decisione 2008/698/CE della Commissione,
-dell’8 agosto 2008, relativa all'ammissione temporanea e alle
+dell’8 agosto 2008, relativa all’ammissione temporanea e alle
 importazioni nella Comunità di cavalli registrati in provenienza
 dal Sudafrica
 (GU L 235 del 2.9.2008, pag. 16)
@@ -1523,7 +1493,6 @@ Decisione 96/540/CE della Commissione del 4 settembre 1996
 che stabilisce le condizioni di polizia sanitaria e di certificazione veterinaria per l’importazione nella Comunità europea di
 ovuli ed embrioni di animali della specie equina
 (GU L 230 dell’11.9.1996, pag. 28)
-modificata in ultimo dalla Decisione 2007/240/CE della
 
 23
 
@@ -1535,6 +1504,7 @@ Agricoltura
 
 Testo normativo comunitario
 
+modificata in ultimo dalla Decisione 2007/240/CE della
 Commissione, del 16 aprile 2007, che istituisce nuovi
 certificati veterinari per l’introduzione nella Comunità di
 animali vivi, sperma, embrioni, ovuli e prodotti d’origine
@@ -1589,11 +1559,6 @@ l’influenza aviaria ad alta patogenicità e ai movimenti di
 volatili al seguito dei rispettivi proprietari all’interno della
 Comunità
 (GU L 8 del 13.1.2007, pag. 29)
-modificata in ultimo dalla Decisione 2007/876/CE della
-Commissione, del 19 dicembre 2007, che modifica la decisione
-2007/25/CE per quanto riguarda la proroga del periodo di
-applicazione
-(GU L 344 del 28.12.2007, pag. 50)
 
 24
 
@@ -1603,10 +1568,15 @@ O sui controlli OITE
 
 Categoria
 
-Testo normativo comunitario
-
 20. cani, gatti e furetti
 
+Testo normativo comunitario
+
+modificata in ultimo dalla Decisione 2007/876/CE della
+Commissione, del 19 dicembre 2007, che modifica la decisione
+2007/25/CE per quanto riguarda la proroga del periodo di
+applicazione
+(GU L 344 del 28.12.2007, pag. 50)
 Decisione 2005/64/CE della Commissione, del
 26 gennaio 2005, che attua la direttiva 92/65/CEE del
 Consiglio relativamente alle condizioni di importazione di
@@ -1660,12 +1630,6 @@ l’importazione dai paesi terzi di carni di selvaggina, carni di
 selvaggina di allevamento e carni di coniglio e che abroga le
 decisioni 97/217/CE, 97/218/CE, 97/219/CE e 97/220/CE
 (GU L 251 del 06.10.2000, pag. 1)
-modificato in ultimo dal Regolamento (CE) n. 1792/2006
-della Commissione, del 23 ottobre 2006, che adegua un certo
-numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
-concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
-pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
-e occupazione, ambiente, unione doganale e relazioni esterne,
 
 25
 
@@ -1677,6 +1641,12 @@ Agricoltura
 
 Testo normativo comunitario
 
+modificato in ultimo dal Regolamento (CE) n. 1792/2006
+della Commissione, del 23 ottobre 2006, che adegua un certo
+numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
+concorrenza, agricoltura (normativa veterinaria e fitosanitaria),
+pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
+e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
 23. prodotti a base di carne
@@ -1725,13 +1695,6 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004
 (GU L 338 del 22.12.2005, pag. 27)
-modificato in ultimo dal Regolamento (CE) n. 1244/2007 della
-Commissione, del 24 ottobre 2007, che modifica il
-regolamento (CE) n. 2074/2005 recante modalità di attuazione
-relative a taluni prodotti di origine animale destinati al
-consumo umano e che stabilisce norme specifiche per
-l’organizzazione di controlli ufficiali sulle carni
-(GU L 281 del 25.10.2007, pag. 12)
 
 26
 
@@ -1743,6 +1706,13 @@ Categoria
 
 Testo normativo comunitario
 
+modificato in ultimo dal Regolamento (CE) n. 1244/2007 della
+Commissione, del 24 ottobre 2007, che modifica il
+regolamento (CE) n. 2074/2005 recante modalità di attuazione
+relative a taluni prodotti di origine animale destinati al
+consumo umano e che stabilisce norme specifiche per
+l’organizzazione di controlli ufficiali sulle carni
+(GU L 281 del 25.10.2007, pag. 12)
 25. latte
 
 Decisione 2004/438/CE della Commissione, del
@@ -1792,6 +1762,17 @@ umano
 (GU L 207 del 5.8.2008, pag. 9)
 
 28. …
+
+27
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 29. prodotti di origine
 animale
 
@@ -1804,16 +1785,6 @@ Commissione, del 30 luglio 2008, che modifica la decisione
 2002/994/CE recante misure di protezione nei confronti di
 prodotti di origine animale importati dalla Cina
 (GU L 207 del 5.8.2008, pag. 30)
-
-27
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
 
 30. prodotti della pesca
 
@@ -1853,23 +1824,6 @@ del 31 luglio 2008, che modifica la decisione 2006/236/CE
 sulle condizioni particolari in merito ai prodotti della pesca
 importati dall’Indonesia e destinati al consumo umano
 (GU L 215 del 12.8.2008, pag. 6)
-Regolamento (CE) n. 601/2008 della Commissione, del
-25 giugno 2008, relativo a misure di protezione che si
-applicano ad alcuni prodotti della pesca importati dal Gabon e
-destinati al consumo umano
-(GU L 165 del 26.6.2008, pag. 3)
-
-31. cosce di rana e lumache
-
-Regolamento (CE) n. 2074/2005 della Commissione, del
-5 dicembre 2005, recante modalità di attuazione relative a
-taluni prodotti di cui al regolamento (CE) n. 853/2004 del
-Parlamento europeo e del Consiglio e all’organizzazione di
-controlli ufficiali a norma dei regolamenti del Parlamento
-europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
-deroga al regolamento (CE) n. 852/2004 del Parlamento
-europeo e del Consiglio e modifica dei regolamenti (CE)
-n. 853/2004 e (CE) n. 854/2004
 
 28
 
@@ -1881,6 +1835,22 @@ Categoria
 
 Testo normativo comunitario
 
+Regolamento (CE) n. 601/2008 della Commissione, del
+25 giugno 2008, relativo a misure di protezione che si
+applicano ad alcuni prodotti della pesca importati dal Gabon e
+destinati al consumo umano
+(GU L 165 del 26.6.2008, pag. 3)
+31. cosce di rana e lumache
+
+Regolamento (CE) n. 2074/2005 della Commissione, del
+5 dicembre 2005, recante modalità di attuazione relative a
+taluni prodotti di cui al regolamento (CE) n. 853/2004 del
+Parlamento europeo e del Consiglio e all’organizzazione di
+controlli ufficiali a norma dei regolamenti del Parlamento
+europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
+deroga al regolamento (CE) n. 852/2004 del Parlamento
+europeo e del Consiglio e modifica dei regolamenti (CE)
+n. 853/2004 e (CE) n. 854/2004
 (GU L 338 del 22.12.2005, pag. 27)
 modificato in ultimo dal Regolamento (CE) n. 1244/2007 della
 Commissione, del 24 ottobre 2007, che modifica il
@@ -1889,6 +1859,7 @@ relative a taluni prodotti di origine animale destinati al
 consumo umano e che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sulle carni
 (GU L 281 del 25.10.2007, pag. 12)
+
 32. sperma, ovuli ed embrioni delle specie ovina e
 caprina
 
@@ -1926,6 +1897,17 @@ europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
 deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004
+
+29
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 (GU L 338 del 22.12.2005, pag. 27)
 modificato in ultimo dal Regolamento (CE) n. 1244/2007 della
 Commissione, del 24 ottobre 2007, che modifica il regolamento (CE) n. 2074/2005 recante modalità di attuazione
@@ -1934,155 +1916,17 @@ consumo umano e che stabilisce norme specifiche per
 l’organizzazione di controlli ufficiali sulle carni
 (GU L 281 del 25.10.2007, pag. 12)
 
-29
-
-916.443.106
-
-Agricoltura
-
-Allegato 213
-(art. 5)
-
-Animali e prodotti animali soggetti a controllo da
-parte del servizio veterinario di confine in caso di importazione
-o transito
-L’obbligo di controllo da parte del servizio veterinario di confine per le partite
-provenienti da Paesi terzi e importate per via aerea è disciplinato dalla decisione
-della Commissione 2007/275/CE del 17 aprile 200714 relativa agli elenchi di animali
-e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma delle
-direttive del Consiglio 91/496/CEE e 97/78/CE.
-Le seguenti partite, importate o in transito mediante altre vie di trasporto da Paesi
-terzi o mediante tutte le vie di trasporto dalla CE, devono essere sottoposte al controllo del servizio veterinario di confine fino a che non verrà concordata con l’UE la
-soppressione reciproca dei controlli veterinari di confine (art. 52 cpv. 2 lett. a
-OITE):
-Voce di tariffa
-
-a. Animali
-0101
-0102
-0103
-0104
-0105
-0106.1100
-ex 0106.1900
-0106.3100/3990
-ex 0106.9000
-0301.9100/9980
-ex 0306.2100/2900
-ex 0307.1000/2100,
-3100, 4100, 5100,
-6000, 9100
-ex 9508
-
-Designazione della merce
-
-cavalli, asini, muli e bardotti
-animali della specie bovina
-animali della specie suina
-animali della specie ovina o caprina
-volatili da cortile: galline, oche, anatre, tacchini, galline faraone
-primati
-altri mammiferi, sono esclusi: topi, ratti, porcellini d’India,
-mesocriceti
-uccelli
-rane commestibili; alveari popolati, api regine (anche con api
-operaie)
-pesci (compresi i ciclostomi)
-crostacei
-molluschi e altri invertebrati acquatici
-animali vivi per circhi e serragli
-
-b. Sperma animale, ovuli non fecondati ed embrioni
-ex 0407
-uova di uccelli, non commestibili
-0511.1010/1090
-sperma di tori
-13
-14
-
 30
-
-Aggiornato dal n. I dell’O del DFE del 18 ago. 2008, in vigore dal 1° set. 2008
-(RU 2008 3941).
-GU L 116 del 04.05.2007, pag. 9.
-
-916.443.106
 
 O sui controlli OITE
 
-Voce di tariffa
+916.443.106
+Allegato 216
 
-Designazione della merce
+16
 
-ex 0511.9190
-ex 0511.9980
-
-uova di pesci
-altro sperma animale, ovuli non fecondati ed embrioni di vertebrati
-
-c. Derrate alimentari di origine animale
-0201/0210
-carni e frattaglie commestibili
-0302/0307
-pesci, crostacei, molluschi, altri invertebrati acquatici, non vivi;
-farine, polveri e agglomerati in forma di pellets, atti al consumo
-umano
-0401/0406
-latte e latticini
-ex 0504.0031, 0090
-budella, stomaci e vesciche di animali diversi dai pesci, interi o in
-pezzi, per la preparazione di insaccati o atti al consumo umano
-0506
-ossa, comprese quelle interne delle corna, gregge, sgrassate,
-semplicemente preparate (ma non tagliate), acidulate o degelatinate;
-polveri e cascami di queste materie
-ex 0511.9190
-uova di pesci
-1501.0018/0019
-1502.0091/0099
-
-grassi di maiali (compreso lo strutto)
-grassi di animali della specie bovina, ovina o caprina, greggi
-(non fusi)
-
-d. Derrate alimentari con una parte di derrate alimentari di origine animale
-1601/1602
-salsicce e prodotti simili, di carne, di frattaglie o di sangue;
-preparazioni alimentari a base di tali prodotti; altre preparazioni e
-conserve di carne, di frattaglie o di sangue
-1604/1605
-preparazioni e conserve di pesci; caviale o succedanei del caviale
-preparati da uova di pesci; crostacei, molluschi e altri invertebrati
-acquatici, preparati o conservati
-ex 1902.2000
-paste alimentari farcite (anche cotte o altrimenti preparate) contenenti
-oltre il 20 % di carne
-ex 2103.9000
-preparati per salse e salse preparate; condimenti composti contenenti
-oltre il 20 % di carne
-ex 2104
-preparazioni per zuppe e brodi; zuppe e brodi, preparati; preparazioni
-alimentari composte omogeneizzate, contenenti oltre il 20 % di carne
-ex 3002.1000
-plasma sanguigno di animali
-ex 4206.9000
-lavori di budella, di pellicola intestinale («baudruche») di vesciche o
-tendini, per la preparazione di insaccati
-e. Sottoprodotti animali (esclusi i mangimi per animali d’acquario)
-0201/0210
-carni e frattaglie commestibili
-0302/0304,
-pesci, crostacei, molluschi e altri invertebrati acquatici
-0305.2000/
-0306.2400,
-0307.1000/6000
-0401/0406
-latte e latticini
-ex 0409
-miele naturale per l’apicoltura
-0410
-prodotti commestibili di origine animale non nominati né compresi
-altrove
+Abrogato dal n. II dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 5273).
 
 31
 
@@ -2090,147 +1934,7 @@ altrove
 
 Agricoltura
 
-Voce di tariffa
-
-Designazione della merce
-
-ex 0502
-0504.0010,
-0039/0090
-ex 0505.1010, 9011,
-9090
-
-setole gregge, non preparate
-budella, vesciche e stomaci di animali diversi dai pesci, interi o in
-pezzi, esclusi gli abomasi (caglio) per la fabbricazione del formaggio
-pelli e altre parti di uccelli rivestite delle loro piume e penne e loro
-parti (anche rifilate), calugine, gregge; polveri e cascami di piume e
-penne o delle loro parti, gregge
-ossa, comprese quelle interne delle corna, gregge, sgrassate,
-semplicemente preparate (ma non tagliate), acidulate o degelatinate;
-polveri e cascami di queste materie
-corna, palchi, zoccoli di animali ungulati, artigli e becchi di uccelli,
-greggi o semplicemente preparati, ma non tagliati
-castoro, cantaridi; bile, anche essiccata; ghiandole e altre sostanze di
-origine animale utilizzate per la preparazione di prodotti
-farmaceutici, fresche, refrigerate, congelate o altrimenti conservate in
-modo provvisorio
-prodotti di origine animale, non nominati né compresi altrove;
-animali morti dei capitoli 01 o 03, non atti al consumo umano
-grassi e oli e le loro frazioni (compresi stearina solare, olio di strutto,
-oleostearina, oleomargarina e olio di sevo); preparazioni di tali grassi,
-oli, frazioni e simili; residui della preparazione di tali grassi, oli,
-frazioni e simili
-
-ex 0506
-ex 0507.9000
-ex 0510
-
-ex 0511.9110/9980
-1501.0012/0013,
-0022/0023,
-1502.0011/0019,
-1503.0010,
-1504.1010/2099,
-1506.0011/0019,
-1516.1010,
-1518.0093/0097
-ex 1521.9010/9020
-1601/1603
-
-1604/1605
-1905.9072/9079
-ex 2103.1000/2000,
-9000
-2301
-ex 2309
-ex 2835.2500
-ex 2835.2600
-ex 3002.1000
-ex 3501
-
-32
-
-cera d’api per l’apicoltura
-salsicce e prodotti simili, di carne, di frattaglie o di sangue;
-preparazioni alimentari a base di tali prodotti; altre preparazioni e
-conserve di carne, di frattaglie o di sangue; estratti e sughi di carne,
-pesci; crostacei, molluschi e altri invertebrati acquatici
-preparazioni e conserve di pesci; caviale o succedanei del caviale
-preparati da uova di pesci; crostacei, molluschi e altri invertebrati
-acquatici, preparati o conservati
-prodotti della panetteria contenenti più del 10 % ma non oltre il 20 %
-di carne, frattaglie, sangue, salsiccia o una combinazione di questi
-prodotti
-preparazione per salse e salse preparate; condimenti composti:
-contenenti prodotti di origine animale
-farine, polveri e agglomerati in forma di pellets, di carne, frattaglie,
-pesci; crostacei, molluschi e altri invertebrati acquatici, non atti
-all’alimentazione umana; ciccioli
-preparazioni per l’alimentazione degli animali contenenti prodotti di
-origine animale
-Idrogeno ortofosfato («fosfato dicalcico») prodotto con materia prima
-di origine animale
-Tricalcio fosfato prodotto con materie prime di origine animale
-antisieri, altre frazioni del sangue e prodotti immunologici modificati
-di origine animale; sono esclusi i prodotti medicinali destinati al
-consumo diretto
-caseine, caseinati, e altri derivati delle caseine; colla di caseina
-
-916.443.106
-
-O sui controlli OITE
-
-Voce di tariffa
-
-Designazione della merce
-
-ex 3502.1110/2000
-3503/3504.0000
-
-ovalbumine, lattalbumine
-gelatine di origine animale; collagene e altre sostanze proteiche di
-origine animale
-pelli gregge e pellicce di animali ungulati e di uccelli
-
-ex 4101/4102;
-4103.3000/9000
-ex 4205.0099
-ex 4206.0090
-ex 4301.3000,
-8000/9000
-5103
-ex 9705.0000
-f. Fieno e paglia
-ex 1213
-ex 1214.9011/9090
-ex 3101
-
-giocattoli da masticare di pelli di animali ungulati, non conciate,
-senza additivi, per cani
-budella e ossa da masticare o prodotti per la fabbricazione di ossa da
-masticare
-pelli da pellicceria gregge o parti di animali ungulati
-cascami di lana o di peli fini o grossolani greggi, di animali ungulati
-trofei di uccelli o di animali ungulati, trattamento tassidermico non
-finito
-paglia
-fieno
-concime di origine animale, non trattato
-
-g. Altre sostanze che possono essere vettori di agenti epizootici
-ex 3002.9000
-germi patogeni animali, prodotti contenenti sangue animale e prodotti
-immunologici; sono esclusi i prodotti medicinali destinati al consumo
-diretto
-
-33
-
-916.443.106
-
-Agricoltura
-
-Allegato 315
+Allegato 317
 (art. 5a)
 
 Prodotti animali la cui importazione è soggetta a oneri
@@ -2239,16 +1943,16 @@ I prodotti animali la cui importazione è soggetta a oneri particolari secondo
 l’articolo 8 capoversi 2–4 OITPA sono prodotti per i quali è indispensabile uno dei
 seguenti certificati:
 
-15
-16
+17
+18
 
-34
+32
 
 1.
 
 certificato secondo il modello dell’allegato X capitolo 16 del Regolamento
 (CE) n. 1774/2002 del Parlamento europeo e del Consiglio del 3 ottobre
-200216 recante norme sanitarie relative ai sottoprodotti di origine animale
+200218 recante norme sanitarie relative ai sottoprodotti di origine animale
 non destinati al consumo umano [Regolamento (CE) n. 1774/2002] per
 l’importazione di ossa e prodotti a base di ossa (esclusa la farina d’ossa), di
 corna e prodotti a base di corna (esclusa la farina di corna) o di zoccoli e
@@ -2307,10 +2011,10 @@ certificato secondo il modello dell’allegato X capitolo 4C del Regolamento
 (CE) n. 1774/2002 per l’importazione di prodotti sanguigni destinati ad usi
 tecnici, ad eccezione del siero di equidi e dei prodotti intermedi di cui all’articolo 1 del Regolamento (CE) n. 2007/2006 della Commissione.
 
-35
+33
 
 916.443.106
 
-36
+34
 
 Agricoltura
