@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20081212-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul materiale bellico
 514.51
 
 (LMB)
-del 13 dicembre 1996 (Stato 12 dicembre 2008)
+del 13 dicembre 1996 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 41 capoversi 2 e 3 nonché 64bis della Costituzione federale1;
@@ -148,7 +148,7 @@ legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui b
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 514.51
 
@@ -294,7 +294,7 @@ legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui b
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 Art. 10
 
@@ -338,6 +338,9 @@ Sezione 1: Tipi d’autorizzazione
 Art. 12
 Per le attività sottoposte ad autorizzazione conformemente alla presente legge si
 distingue tra le seguenti autorizzazioni specifiche:
+
+13
+
 a.
 
 ...13
@@ -364,23 +367,17 @@ autorizzazione per la stipulazione di contratti relativi al trasferimento di ben
 immateriali, «know how» compreso, o il conferimento di diritti sugli stessi
 beni;
 
-g.14 autorizzazione di commercio.
-
-13
-
-14
-
 Abrogata dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971).
-Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 
 5
 
 514.51
 
 Equipaggiamento
+
+g.14 autorizzazione di commercio.
 
 Sezione 2:15 ...
 Art. 13 e 14
@@ -411,6 +408,8 @@ essere vincolato a condizioni e oneri.
 2 L’autorizzazione di mediazione può essere sospesa o revocata, qualora circostanze
 eccezionali lo esigano.
 
+14
+
 15
 
 16
@@ -418,6 +417,8 @@ eccezionali lo esigano.
 
 6
 
+Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
 2004 2611; FF 2000 2971).
 Abrogata dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
@@ -430,7 +431,7 @@ utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971). Nuovo testo g
 il n. 1 dell’all. alla LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405
 art. 2 lett. d; FF 2006 2531).
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 514.51
 
@@ -568,7 +569,7 @@ legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui b
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 514.51
 
@@ -676,25 +677,28 @@ a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è
 di infrazioni.
 2 Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comu-
 
-nali, dagli organi d’inchiesta dell’Amministrazione delle dogane, come pure dalla
-polizia federale.
+nali, dagli organi d’inchiesta dell’Amministrazione delle dogane, come pure dal
+Servizio di analisi e prevenzione.27
 3 Gli organi di controllo possono, nel quadro degli obiettivi della presente legge,
 trattare dati personali. Tra i dati personali degni di particolare protezione, possono
-essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrativi o
-
 25
 26
+27
 
 10
 
 Nuovo testo giusta l’art. 17 n. 1 della L del 22 mar. 2002 sugli embarghi, in vigore dal
 1° gen. 2003 (RS 946.231).
 RS 946.231
+Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 514.51
 
+essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrativi o
 penali. Possono essere trattati ulteriori dati personali degni di particolare protezione,
 se indispensabili per la trattazione del singolo caso.
 4 Essi sono tenuti al segreto d’ufficio e adottano nel loro ambito tutte le precauzioni
@@ -709,10 +713,10 @@ Responsabilità e procedura
 cedura. Il controllo alla frontiera è di competenza degli organi doganali.
 2 Decide in merito a domande che pongono una questione di principio o di portata
 
-politica. Per il resto valgono le disposizioni della legge del 23 dicembre 196827 sulla
+politica. Per il resto valgono le disposizioni della legge del 23 dicembre 196828 sulla
 procedura amministrativa.
 3 La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle
-disposizioni generali della procedura amministrativa federale.28
+disposizioni generali della procedura amministrativa federale.29
 
 Art. 30
 
@@ -721,10 +725,11 @@ Ufficio centrale
 1 Il Consiglio federale designa un Ufficio centrale per la repressione delle attività
 
 illegali concernenti materiale bellico.
-2 L’Ufficio centrale collabora all’esecuzione e alla prevenzione dei reati ed esegue
+2 L’Ufficio centrale collabora all’esecuzione della presente legge e alla prevenzione
 
-inchieste di polizia. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella misura e per
-il periodo richiesti dal suo mandato.
+dei reati e notifica alle autorità di perseguimento penale competenti le infrazioni alle
+disposizioni della presente legge. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella
+misura e per il periodo richiesti dal suo mandato.30
 Art. 31
 
 Emolumenti
@@ -738,14 +743,19 @@ Informazione del Parlamento
 Il Consiglio federale informa le Commissioni parlamentari della gestione circa i
 dettagli delle esportazioni di materiale bellico.
 
-27
 28
+29
+
+30
 
 RS 172.021
 Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
 utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256;
 FF 2000 2971).
+Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
 
 11
 
@@ -774,7 +784,7 @@ in una domanda fornisce indicazioni inesatte o incomplete, determinanti per
 il rilascio dell’autorizzazione, oppure fa uso di una siffatta domanda allestita
 da un terzo;
 
-c.29 omette di notificare o non notifica correttamente materiale bellico destinato
+c.31 omette di notificare o non notifica correttamente materiale bellico destinato
 all’importazione, all’esportazione o al transito;
 d.
 
@@ -809,16 +819,22 @@ Inosservanza del divieto di armi atomiche, biologiche e chimiche
 1 Chiunque, intenzionalmente e senza poter far valere una deroga giusta l’articolo 7
 
 capoverso 2:
+a.
 
-29
+31
 
 12
-
-a.
 
 sviluppa, fabbrica, procura, acquista, affida a un terzo, importa, esporta, fa
 transitare, immagazzina armi atomiche, biologiche o chimiche (armi ABC) o
 ne dispone in altro modo;
+
+Nuovo testo giusta il n.5 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.0).
+
+Materiale bellico. LF
+
+514.51
 
 b.
 
@@ -828,12 +844,6 @@ oppure
 c.
 
 favorisce una delle infrazioni definite nella lettera a,
-Nuovo testo giusta il n.5 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
-
-Materiale bellico - LF
-
-514.51
 
 è punito con la reclusione fino a dieci anni o con la detenzione.
 2 Con la pena privativa della libertà può essere pronunciata la multa fino a cinque
@@ -899,34 +909,35 @@ pena prevista dal presente articolo, senza che tale comportamento sia punibile s
 è punito con l’arresto o la multa fino a 100 000 franchi.
 2 Il tentativo e la complicità sono punibili.
 3 Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.
-4 L’azione penale si prescrive in cinque anni. In caso di interruzione, il termine ordi-
-
-nario della prescrizione non può essere superato di più della metà.
 
 13
 
 514.51
-Art. 37
 
 Equipaggiamento
+
+4 L’azione penale si prescrive in cinque anni. In caso di interruzione, il termine ordi-
+
+nario della prescrizione non può essere superato di più della metà.
+Art. 37
 
 Infrazioni commesse nell’ambito della conduzione aziendale
 
 Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile
-l’articolo 6 della legge del 22 marzo 197430 sul diritto penale amministrativo.
-Art. 3831
+l’articolo 6 della legge del 22 marzo 197432 sul diritto penale amministrativo.
+Art. 3833
 
 Confisca di materiale bellico
 
 Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca
 del materiale bellico in causa se e nella misura in cui non è data la garanzia di un
-ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200432 sulla ripartizione dei valori
+ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200434 sulla ripartizione dei valori
 patrimoniali confiscati.
-Art. 3933
+Art. 3935
 
 Confisca di valori patrimoniali
 
-I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200434 sulla
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 200436 sulla
 ripartizione dei valori patrimoniali confiscati.
 Art. 40
 
@@ -952,12 +963,11 @@ Assistenza amministrativa in Svizzera
 Le autorità federali competenti come pure gli organi di polizia cantonali e comunali
 sono autorizzati a comunicarsi e a comunicare alle autorità di vigilanza competenti i
 dati necessari all’applicazione della presente legge.
-
-30
-31
 32
 33
 34
+35
+36
 
 14
 
@@ -969,7 +979,7 @@ Nuovo testo giusta il n. 3 dell’all. alla LF del 19 mar. 2004 sulla ripartizio
 patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 RS 312.4
 
-Materiale bellico - LF
+Materiale bellico. LF
 
 Art. 42
 
@@ -1037,8 +1047,8 @@ Art. 43
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 ...35
-35
+2 ...37
+37
 
 Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
@@ -1053,12 +1063,12 @@ Equipaggiamento
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 giugno 197236 sul materiale bellico è abrogata.
+La legge federale del 30 giugno 197238 sul materiale bellico è abrogata.
 Art. 45
 
 Modifica di altri atti legislativi
 
-Legge federale del 25 marzo 197737 sugli esplosivi
+Legge federale del 25 marzo 197739 sugli esplosivi
 Art. 9 cpv. 1
 ...
 Art. 40 cpv. 2–3
@@ -1067,7 +1077,7 @@ Art. 46
 
 Disposizioni transitorie
 
-1 ...38
+1 ...40
 2 I contratti relativi al trasferimento di beni immateriali, «know how» compreso, o al
 
 conferimento di diritti sugli stessi beni conclusi prima dell’entrata in vigore della
@@ -1084,12 +1094,12 @@ singole disposizioni.
 3 Il Consiglio federale disciplina il commercio di polvere da sparo destinata ad usi
 
 civili, fintanto che saranno entrate in vigore norme legislative specifiche.
-Data dell’entrata in vigore: 1° aprile 199839
+Data dell’entrata in vigore: 1° aprile 199841
 
-36
-37
 38
 39
+40
+41
 
 16
 
