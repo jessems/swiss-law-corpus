@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Legge federale del 3 ottobre 2003 sulla Banca nazionale svizzera (Legge sulla Banca nazionale, LBN)"
 short: "LBN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Banca nazionale svizzera
 951.11
 
 (Legge sulla Banca nazionale, LBN)
-del 3 ottobre 2003 (Stato 1° gennaio 2008)
+del 3 ottobre 2003 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 99, 100 e 123 della Costituzione federale1;
@@ -249,9 +249,8 @@ Raccolta di dati statistici
 Banca nazionale raccoglie i dati statistici necessari.
 2 Nella raccolta dei dati statistici la Banca nazionale collabora con i servizi compe-
 
-tenti della Confederazione, in particolare con l’Ufficio federale di statistica e la
-Commissione federale delle banche, con le autorità competenti di altri Paesi e con le
-organizzazioni internazionali.
+tenti della Confederazione, in particolare con l’Ufficio federale di statistica e l’Autorità federale di vigilanza sui mercati finanziari, con le autorità competenti di altri
+Paesi e con le organizzazioni internazionali.4
 Art. 15
 
 Obbligo di informazione
@@ -264,14 +263,18 @@ tenuti a fornire alla Banca nazionale dati statistici sulla loro attività.
 
 una visione d’assieme del traffico dei pagamenti, per allestire la bilancia dei pagamenti o la statistica delle attività sull’estero, la Banca nazionale può raccogliere dati
 statistici sull’attività di altre persone fisiche o giuridiche, in particolare di compagnie
-di assicurazione, di istituzioni della previdenza professionale, di società di investimento e di società holding, di esercenti di sistemi di pagamento e di sistemi di
+4
 
 4
+
+Nuovo testo giusta il n. 13 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 Legge sulla Banca nazionale
 
 951.11
 
+di assicurazione, di istituzioni della previdenza professionale, di società di investimento e di società holding, di esercenti di sistemi di pagamento e di sistemi di
 gestione delle operazioni su titoli secondo l’articolo 19 capoverso 1, nonché della
 Posta.
 3 La Banca nazionale stabilisce in un’ordinanza il contenuto e la periodicità di questi
@@ -292,7 +295,7 @@ alle autorità e organizzazioni di cui all’articolo 14 capoverso 2.
 vigilanza sui mercati finanziari.
 5 Per il rimanente si applicano le disposizioni della legge federale del 19 giugno
 
-19924 sulla protezione dei dati.
+19925 sulla protezione dei dati.
 
 Sezione 2: Riserve minime
 Art. 17
@@ -319,8 +322,7 @@ monete, le banconote e gli averi in giroconto presso la Banca nazionale che le b
 
 breve scadenza in franchi svizzeri delle banche. Si considerano a breve scadenza gli
 impegni a vista o di una durata residua di tre mesi al massimo, come pure gli impegni nei confronti della clientela sotto forma di risparmio o di investimento (senza gli
-averi della previdenza vincolata). Purché lo scopo della legge lo consenta, determinate categorie di impegni possono essere esentate parzialmente o totalmente dall’obbligo delle riserve minime.
-4
+averi della previdenza vincolata). Purché lo scopo della legge lo consenta, determi5
 
 RS 235.1
 
@@ -330,6 +332,7 @@ RS 235.1
 
 Credito
 
+nate categorie di impegni possono essere esentate parzialmente o totalmente dall’obbligo delle riserve minime.
 3 La Banca nazionale applica per analogia le disposizioni sulle riserve minime ai
 
 gruppi di banche che detengono liquidità in modo collettivo. Può esigere dai conglomerati bancari il mantenimento delle riserve minime su base consolidata.
@@ -382,7 +385,6 @@ Collaborazione con le autorità di vigilanza e di sorveglianza
 la Banca nazionale collabora con la competente autorità svizzera di vigilanza sui
 mercati finanziari. Coordina la sua attività con quella di questa autorità e sente
 quest’ultima prima di emanare una raccomandazione o di pronunciare una decisione.
-
 6
 
 Legge sulla Banca nazionale
@@ -459,7 +461,7 @@ altro modo a conoscenza del pubblico, purché questa misura sia stata comminata.
 
 Art. 24
 
-Disposizione penale5
+Disposizione penale6
 
 1 È punito con l’arresto o con la multa sino a 200 000 franchi chiunque:
 
@@ -477,7 +479,7 @@ impedisce un controllo effettuato o ordinato dalla Banca nazionale.
 chi.
 3 Le infrazioni sono perseguite e giudicate dal Dipartimento secondo le prescrizioni
 
-della legge federale del 22 marzo 19746 sul diritto penale amministrativo.
+della legge federale del 22 marzo 19747 sul diritto penale amministrativo.
 4 Il perseguimento delle infrazioni si prescrive in cinque anni.
 
 Capitolo 4: Disposizioni inerenti allo statuto di società anonima
@@ -502,9 +504,9 @@ Registro delle azioni, restrizioni di trasmissibilità
 
 registro delle azioni. Il Consiglio di banca disciplina i dettagli dell’iscrizione.
 
-5
-
 6
+
+7
 
 8
 
@@ -518,7 +520,7 @@ Legge sulla Banca nazionale
 951.11
 
 2 L’iscrizione di un azionista è limitata a un massimo di 100 azioni. Tale limite non
-si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19347 sulle
+si applica agli enti e stabilimenti svizzeri di diritto pubblico, nonché alle banche cantonali ai sensi dell’articolo 3a della legge federale dell’8 novembre 19348 sulle
 banche.
 3 L’iscrizione è respinta se, nonostante richiesta della Banca nazionale, l’acquirente
 
@@ -567,7 +569,7 @@ del capitale azionario.
 
 ripartito in ragione di un terzo alla Confederazione e di due terzi ai Cantoni. Il
 Dipartimento e la Banca nazionale stipulano per un determinato periodo il volume
-7
+8
 
 RS 952.0
 
@@ -581,7 +583,7 @@ della ripartizione annuale dell’utile tra Confederazione e Cantoni per garanti
 distribuzione costante a medio termine. I Cantoni ne sono previamente informati.
 3 La quota versata ai Cantoni è ripartita in funzione della loro popolazione residente.
 
-Il Consiglio federale disciplina i dettagli dopo aver sentito i Cantoni.8
+Il Consiglio federale disciplina i dettagli dopo aver sentito i Cantoni.9
 Art. 32
 
 Liquidazione
@@ -624,12 +626,13 @@ almeno 20 giorni prima del giorno fissato.
 siglio di banca. Deve inoltre specificare quali punti, con le relative proposte, sono
 stati inseriti su richiesta degli azionisti; tale richiesta dev’essere firmata da almeno
 
-8
+9
 
 10
 
-Nuovo testo giusta il n. II 33 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Nuovo testo giusta il n. II 33 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 Legge sulla Banca nazionale
 
@@ -803,7 +806,7 @@ j.
 
 stabilisce in un regolamento le indennità ai suoi membri e la rimunerazione
 dei membri della Direzione generale; l’articolo 6a capoversi 1–6 della legge
-federale del 24 marzo 20009 sul personale federale è applicabile per analogia;
+federale del 24 marzo 200010 sul personale federale è applicabile per analogia;
 
 k.
 
@@ -855,7 +858,7 @@ Revoca e nomina sostitutiva
 
 funzioni nel corso del mandato i membri della Direzione generale e i loro supplenti
 che non adempiano più i requisiti per l’esercizio del mandato o che abbiano commesso una colpa grave.
-9
+10
 
 RS 172.220.1
 
@@ -921,7 +924,7 @@ essere composto di una o più persone fisiche o giuridiche. La durata del mandat
 revisori è di un anno. La rielezione è possibile.
 2 I revisori devono possedere le particolari qualifiche professionali di cui all’arti-
 
-colo 727b CO10 ed essere indipendenti dal Consiglio di banca, dalla Direzione
+colo 727b CO11 ed essere indipendenti dal Consiglio di banca, dalla Direzione
 generale e dagli azionisti determinanti.
 Art. 48
 
@@ -935,7 +938,7 @@ di utilizzazione dell’utile iscritto a bilancio corrispondono alle esigenze le
 tività della Banca nazionale. La Banca deve tenere a sua disposizione tutti i documenti usuali e fornirgli le informazioni necessarie all’esercizio del suo obbligo di
 verifica.
 
-10
+11
 
 14
 
@@ -976,7 +979,7 @@ Responsabilità
 
 1 La responsabilità della Banca nazionale, dei suoi organi e dei suoi impiegati è retta
 
-dalla legge del 14 marzo 195811 sulla responsabilità.
+dalla legge del 14 marzo 195812 sulla responsabilità.
 2 Per gli atti di diritto privato, la Banca nazionale, i suoi organi e i suoi impiegati
 
 rispondono secondo il diritto privato.
@@ -992,10 +995,10 @@ sotto forma di decisioni impugnabili.
 2 Le decisioni passate in giudicato che ordinano il pagamento di somme di denaro
 
 sono assimilate alle decisioni esecutive ai sensi dell’articolo 80 della legge federale
-dell’11 aprile 188912 sulla esecuzione e sul fallimento.
+dell’11 aprile 188913 sulla esecuzione e sul fallimento.
 
-11
 12
+13
 
 RS 170.32
 RS 281.1
@@ -1006,7 +1009,7 @@ RS 281.1
 
 Credito
 
-Art. 5313
+Art. 5314
 
 Giurisdizione
 
@@ -1049,7 +1052,7 @@ Art. 57
 
 Riduzione del capitale azionario, trasferimento del fondo di riserva
 
-1 Gli articoli 732–735 CO14 non sono applicabili alla riduzione del capitale azionario
+1 Gli articoli 732–735 CO15 non sono applicabili alla riduzione del capitale azionario
 
 della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franchi
 (art. 25).
@@ -1057,8 +1060,8 @@ della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franch
 
 capoverso 1.
 
-13
 14
+15
 
 16
 
@@ -1091,10 +1094,10 @@ Art. 59
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:15 1° maggio 2004
+Data dell’entrata in vigore:16 1° maggio 2004
 Allegato n. II/5 art. 4: 1° gennaio 2005
 
-15
+16
 
 DCF del 24 mar. 2004 (RU 2004 2002)
 
@@ -1112,36 +1115,36 @@ I
 I seguenti atti legislativi sono abrogati:
 1.
 
-legge federale del 21 settembre 193916 che istituisce un libro del debito della
+legge federale del 21 settembre 193917 che istituisce un libro del debito della
 Confederazione;
 
 2.
 
-legge federale del 23 dicembre 195317 sulla Banca nazionale;
+legge federale del 23 dicembre 195318 sulla Banca nazionale;
 
 3.
 
-decreto federale del 26 giugno 193018 sulla partecipazione della Banca
+decreto federale del 26 giugno 193019 sulla partecipazione della Banca
 nazionale svizzera alla Banca dei pagamenti internazionali;
 
 4.
 
-decreto federale del 28 novembre 199619 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
+decreto federale del 28 novembre 199620 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
 
 II
 Gli atti legislativi qui appresso sono modificati come segue:
 
-1. Legge federale del 16 dicembre 194320 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194321 sull’organizzazione giudiziaria
 Art. 98 lett. abis
-...
+…
 Art. 116 lett. d
-...
+…
 
-16
 17
 18
 19
 20
+21
 
 18
 
@@ -1166,41 +1169,41 @@ Legge sulla Banca nazionale
 
 951.11
 
-2. Codice delle obbligazioni21
+2. Codice delle obbligazioni22
 Art. 1028 cpv. 2
-...
+…
 Art. 1118
-...
+…
 
-3. Legge federale del 6 ottobre 198922 sulle finanze della Confederazione
+3. Legge federale del 6 ottobre 198923 sulle finanze della Confederazione
 Art. 36 cpv. 3
-...
+…
 
-4. Legge federale del 18 marzo 199423 sui fondi di investimento
+4. Legge federale del 18 marzo 199424 sui fondi di investimento
 Art. 64 e 70 cpv. 1 lett. d
 Abrogati
 
-5. Legge dell’8 novembre 193424 sulle banche
+5. Legge dell’8 novembre 193425 sulle banche
 Art. 1bis
-...
+…
 Art. 4
-...
+…
 Capo quinto (art. 7–9)
 Abrogato
 Art. 23bis cpv. 3 e 4
-...
-21
+…
 22
-
 23
-24
 
-RS 220. Le modifiche qui appresso sono state inserite nel codice menzionato.
+24
+25
+
+RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 2143. RU 2006 1275 art. 64]
 [RU 1994 2523, 2000 2355 all. n. 27, 2006 2197 all. n. 135. RU 2006 5379 all. n . I].
-RS 952.0. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 952.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 19
 
@@ -1215,21 +1218,21 @@ abrogata
 
 i.
 
-...
+…
 
 Art. 48
-...
+…
 Art. 49 cpv. 1 lett. e
-...
+…
 
-6. Legge del 24 marzo 199525 sulle borse
+6. Legge del 24 marzo 199526 sulle borse
 Art. 10bis
-...
+…
 Art. 34bis
-...
+…
 
-25
+26
 
 20
 
-RS 954.1. Le modifiche qui appresso sono state inserite nella L menzionata.
+RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
