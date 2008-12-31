@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 1er juillet 2008)
+du 11 août 1999 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi)
@@ -918,9 +918,10 @@ Droit de cité. Etablissement. Séjour
 Contribution de base aux frais d’encadrement
 
 La Confédération alloue à chaque canton une contribution de base de 80 194 francs
-par trimestre pour le maintien d’une structure d’encadrement minimale. Cette contribution se base sur l’indice suisse des prix à la consommation, qui est de 110,6 points
-(état au 31 oct. 2004). L’ODM l’adapte en fonction de cet indice à la fin de chaque
-année pour l’année civile suivante.
+par trimestre pour le maintien d’une structure d’encadrement minimale. Cette
+contribution se base sur l’indice suisse des prix à la consommation, qui est de 110,6
+points (état au 31 oct. 2004). L’ODM l’adapte en fonction de cet indice à la fin de
+chaque année pour l’année civile suivante.
 
 Section 2
 Réfugiés, réfugiés admis à titre provisoire, apatrides et personnes
@@ -1578,13 +1579,13 @@ Contrat
 Le DFJP48 conclut, dans le cadre des dispositions ci-après, un contrat écrit avec les
 cantons dans lesquels des employés préparent, sous la direction de l’ODM, des
 décisions aux termes des art. 32 à 40 de la loi.
-
 42
 43
 44
 45
 46
 47
+48
 
 22
 
@@ -1598,6 +1599,8 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5585).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5585).
+Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv.
+2008 (RO 2007 5585). Il a été tenu compte de cette modification dans tout le présenttexte.
 
 142.312
 
@@ -1668,11 +1671,9 @@ c.
 les indications sur les charges salariales prévues pour chaque poste.
 
 2 L’ODM établit un projet de contrat qu’il soumet au canton pour avis.
-48
+3 Une fois le contrat approuvé par le DFJP et le canton, l’ODM rend une décision sur
 
-Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv.
-2008 (RO 2007 5585). Il a été tenu compte de cette modification dans tout le présent
-texte.
+la garantie des frais remboursables.
 
 23
 
@@ -1680,9 +1681,6 @@ texte.
 
 Droit de cité. Etablissement. Séjour
 
-3 Une fois le contrat approuvé par le DFJP et le canton, l’ODM rend une décision sur
-
-la garantie des frais remboursables.
 4 Le contrat peut être révoqué par les deux parties, par écrit, dans un délai de six
 
 mois, au 30 juin et au 31 décembre.
@@ -1734,6 +1732,7 @@ Examen de la demande par l’ODM
 L’ODM examine la demande sous l’angle de sa nécessité, de son opportunité et de
 son utilité. S’agissant de subventions allouées pour des projets de portée internationale, il s’assure en outre qu’un financement suffisant est garanti par des tiers et
 veille à une gestion professionnelle du projet.
+
 49
 50
 
@@ -1811,6 +1810,7 @@ Compétence
 engendrés par le départ de Suisse des groupes de personnes mentionnées à l’art. 92,
 al. 2, de la loi.
 2 Seules les autorités cantonales de la police des étrangers ou d’assistance sont habilitées à requérir le remboursement, dans le cadre de la présente ordonnance.
+
 51
 52
 53
@@ -2557,10 +2557,10 @@ Indemnisation
 
 de personnel occasionnés par les missions définies à l’art. 79, al. 1. L’ODM fixe le
 montant du forfait.
-2 Les œuvres d’entraide reçoivent une indemnité forfaitaire de 232,55 francs par
+2 Les œuvres d’entraide reçoivent une indemnité forfaitaire de 305 francs par audi-
 
-audition. Ce forfait est adapté au renchérissement du coût de la vie au même taux
-que celui accordé au personnel de la Confédération.
+tion. Ce forfait est adapté au renchérissement du coût de la vie au même taux que
+celui accordé au personnel de la Confédération.84
 3 L’OSAR facture tous les trimestres à l’ODM les indemnités forfaitaires visées à
 
 l’al. 2. L’ODM vérifie le décompte et ordonne le versement du forfait.
@@ -2574,7 +2574,7 @@ Art. 81
 
 Abrogation du droit actuel
 
-L’ordonnance 2 du 22 mai 1991 sur l’asile84 est abrogée.
+L’ordonnance 2 du 22 mai 1991 sur l’asile85 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2605,18 +2605,21 @@ let. a, se monte à 12.05 francs jusqu’au 31 décembre 2000 et à 11.85 francs
 6 Pour les requérants d’asile et les personnes à protéger sans autorisation de séjour,
 
 le forfait d’hébergement énoncé à l’art. 24, al. 2, let. a, se monte à 8.80 francs jusqu’au 31 décembre 2000 et à 8.60 francs du 1er janvier 2001 au 31 décembre 2001,
-le taux hypothécaire pour ancienne hypothèque de premier rang de la Banque Cantonale Bernoise s’élevant à 3 ¾ % et l’indice suisse des prix à la consommation étant
-de 104.4 points. L’ajustement se fera selon les dispositions de l’art. 24, al. 2, let. a.
-84
+le taux hypothécaire pour ancienne hypothèque de premier rang de la Banque Can84
+85
 
 36
 
+Nouvelle teneur selon le ch. I de l'O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
+(RO 2009 1563).
 [RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
 
 142.312
 
 O 2 sur l'asile
 
+tonale Bernoise s’élevant à 3 ¾ % et l’indice suisse des prix à la consommation étant
+de 104.4 points. L’ajustement se fera selon les dispositions de l’art. 24, al. 2, let. a.
 7 Pour
 
 les requérants d’asile et les personnes à protéger ne possédant pas
@@ -2668,7 +2671,7 @@ art. 41 à 43.
 
 Droit de cité. Etablissement. Séjour
 
-Dispositions finales de la modification du 24 mars 200485
+Dispositions finales de la modification du 24 mars 200486
 Pour les personnes frappées d’une décision de non-entrée en matière en application
 des art. 32 à 34 de la loi et dont la décision de renvoi, prise en vertu de l’art. 44 de la
 loi, est passée en force avant l’entrée en vigueur de la présente modification, la
@@ -2676,19 +2679,19 @@ Confédération verse aux cantons un forfait pour les frais d’assistance confo
 à l’art. 88, al. 1, let. a, de la loi au plus tard jusqu’à l’échéance du délai de départ. Si
 elle s’est engagée à continuer à rembourser les frais d’assistance dans le cadre du
 soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars
-1931 sur le séjour et l'établissement des étrangers (LSEE)86, la Confédération verse
+1931 sur le séjour et l'établissement des étrangers (LSEE)87, la Confédération verse
 aux cantons les forfaits définis à l’art. 88, al. 1, let. a, de la loi, à condition que les
 cantons aient présenté leur demande de soutien à l’exécution du renvoi et de prise en
 charge des frais avant la fin du mois au cours duquel la présente ordonnance est
 entrée en vigueur; le versement a lieu pendant neuf mois au maximum à compter de
 l’entrée en vigueur de la présente modification.
 
-Dispositions finales de la modification du 3 décembre 200487
+Dispositions finales de la modification du 3 décembre 200488
 Le forfait selon l’art. 30, al. 3, est adapté pour l’année 2005 au renchérissement du
 coût de la vie en fonction de l’état de l’indice suisse des prix à la consommation du
 31 octobre 2004.
 
-Disposition transitoire de la modification du 24 octobre 200788
+Disposition transitoire de la modification du 24 octobre 200789
 1 La Confédération verse aux cantons une contribution unique de 15 000 francs pour
 
 chaque personne dont la décision d’asile ou de renvoi est entrée en force avant le
@@ -2704,11 +2707,11 @@ cette contribution est effectué au 1er trimestre 2008.
 
 coût de la vie.
 
-85
 86
-
 87
+
 88
+89
 
 38
 
@@ -2744,25 +2747,25 @@ depuis la première activité lucrative sujette au prélèvement de sûretés ou
 en compte dans la durée de l’obligation de s’acquitter de la taxe spéciale.
 7 Les remboursements effectués sur la base d’un décompte intermédiaire conformé-
 
-ment à l’art. 16 OA 2, dans sa version du 11 août 199989, sont intégralement pris en
+ment à l’art. 16 OA 2, dans sa version du 11 août 199990, sont intégralement pris en
 compte dans l’obligation de s’acquitter de la taxe spéciale incombant aux personnes
 concernées par ce décompte.
-8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 199890, et 14c,
+8 Les sûretés aux termes des art. 86 LAsi, dans sa version du 26 juin 199891, et 14c,
 
-al. 6, LSEE91 sont saisies par la Confédération à hauteur du montant maximum de la
+al. 6, LSEE92 sont saisies par la Confédération à hauteur du montant maximum de la
 taxe spéciale, à savoir 15 000 francs, et intégralement prises en compte dans
 l’obligation de s’acquitter de ladite taxe, les éventuels remboursements conformément à l’al. 6 étant pris en considération. Les sûretés dépassant le montant de 15 000
 francs sont versées au détenteur du compte ou prises en compte dans l’obligation de
 s’acquitter de la taxe spéciale incombant au conjoint.
 
-Disposition transitoire de la modification du 12 décembre 200892
+Disposition transitoire de la modification du 12 décembre 200893
 Les forfaits prévus aux art. 22 et 23a sont adaptés rétroactivement dès le 1er juillet
 2008 au renchérissement du coût de la vie (indice au 31 oct. 2007).
 
-89
 90
 91
 92
+93
 
 RO 1999 2318
 RO 1999 2262
