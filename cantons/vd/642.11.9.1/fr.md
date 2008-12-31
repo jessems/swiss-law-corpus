@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96589/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/96593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2008 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -73,7 +73,7 @@ tableaux annexés au présent règlement.
 
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4 1, 2, 3, 4, 5, 6
+Art. 4 1, 2, 3, 4, 5, 6, 7
 1
 
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
@@ -86,12 +86,14 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 –
 –
 –
+–
 
 5% (indice 105) pour la période fiscale 2004 ;
 6% (indice 106) pour la période fiscale 2005 ;
 7% (indice 107) pour la période fiscale 2006 ;
 9% (indice 109) pour la période fiscale 2007 ;
-11% (indice 111) pour la période fiscale 2008.
+11% (indice 111) pour la période fiscale 2008 ;
+14% (indice 114) pour la période fiscale 2009.
 
 642.11.9.1
 
@@ -2299,7 +2301,7 @@ Tableau des modifications ( RVLoc )
 642.11.9.1
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Règlement sur la détermination de la valeur locative (RVLoc)
 
@@ -2338,7 +2340,7 @@ Modification
 
 (RA/FAO 2004 82)
 
-historique article
+historique
 
 ev le 01.01.2004
 
@@ -2373,24 +2375,26 @@ Modification
 
 (RA/FAO 08.03.2005)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2005
 
 (RA/FAO 08.03.2005)
 
 bloc le 23.02.2005
-Cette modiﬁcation a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 31.03.2005 (FAO 05.04.2005), rejetée en date du 28.06.2005
-(FAO 05.07.2005).
+Cette modiﬁcation a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 31 mars 2005 (FAO 05.04.2005), rejetée
+le 28 juin 2005 (FAO 05.07.2005).
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 3
 Introduction
-historique article
+historique
 4
 
 642.11.9.1-04
@@ -2421,7 +2425,7 @@ Introduction
 
 (RA/FAO 30.11.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
@@ -2449,8 +2453,8 @@ Abrogation
 
 (RA/FAO 19.09.2008)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
@@ -2464,12 +2468,40 @@ Art.
 Alinéa(s)
 2
 
+642.11.9.1-07
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 06.03.2009)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 06.03.2009)
+
+bloc le 25.02.2009
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+4
+
+2
+
+Modification
+
+historique
 
 Tableau des commentaires (RVLoc)
 
