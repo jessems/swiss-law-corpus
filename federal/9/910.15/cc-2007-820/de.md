@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/820"
 title: "Verordnung vom 14. November 2007 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben (Inspektionskoordinationsverordnung, VKIL)"
 short: "VKIL"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Landwirtschaftsbetrieben
 910.15
 
 (Inspektionskoordinationsverordnung, VKIL)
-vom 14. November 2007 (Stand am 1. Januar 2008)
+vom 14. November 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -64,10 +64,6 @@ h.
 
 Verordnung vom 23. November 200513 über die Primärproduktion;
 
-i.
-
-Milchqualitätsverordnung vom 23. November 200514;
-
 AS 2007 6167
 1
 SR 455
@@ -80,7 +76,8 @@ SR 910.1
 5
 SR 916.40
 6
-SR 455.1
+[AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
+2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1. AS 2008 2985 Anhang 6 Ziff. I]. Siehe heute: die V vom 23. April 2008 (SR 455.1).
 7
 SR 812.212.27
 8
@@ -95,14 +92,16 @@ SR 910.17
 SR 910.18
 13
 SR 916.020
-14
-SR 916.351.0
 
 1
 
 910.15
 
 Landwirtschaft
+
+i.
+
+Milchqualitätsverordnung vom 23. November 200514;
 
 j.
 
@@ -115,14 +114,14 @@ Tierseuchenverordnung vom 27. Juni 199516;
 
 l.
 
-TVD-Verordnung vom 23. November 200517.
+TVD-Verordnung vom 23. November 200517;
 
+m.18 die Tierzuchtverordnung vom 14. November 200719.
 2 Sie gilt für Inspektionen:
 
 a.
 
-auf Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom
-23. November 2005 über die Primärproduktion registriert sind;
+auf Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November 2005 über die Primärproduktion registriert sind;
 
 b.
 
@@ -136,9 +135,9 @@ vor dem Schlachten;
 d.
 
 der Bestimmungen im Geltungsbereich der Verordnungen nach Artikel 1,
-welche die Anwesenheit des Bewirtschafters oder der Bewirtschafterin
-erfordern.
+welche die Anwesenheit des Bewirtschafters oder der Bewirtschafterin erfordern;
 
+e.20 über die Anbindehaltung bei den Freibergerpferden.
 Art. 2
 
 Inspektionsfrequenz
@@ -149,9 +148,13 @@ Betriebe in der Regel nicht mehr als einmal pro Jahr, Biobetriebe nicht mehr als
 zweimal pro Jahr inspiziert werden.
 2 Häufigere Inspektionen können insbesondere vorgenommen werden:
 
+14
 15
 16
 17
+18
+19
+20
 
 2
 
@@ -173,9 +176,15 @@ d.
 
 aufgrund ausserordentlicher Ereignisse wie Krankheiten oder Seuchen.
 
+SR 916.351.0
 SR 916.351.021.1
 SR 916.401
 SR 916.404
+Eingefügt durch Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+SR 916.310
+Eingefügt durch Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 
 Inspektionskoordinationsverordnung
 
@@ -183,21 +192,16 @@ Inspektionskoordinationsverordnung
 
 3 Der Abstand zwischen zwei Inspektionen darf höchstens betragen:
 
-a.
-
-4 Jahre bei Inspektionen nach der Tierschutzverordnung vom 27. Mai
-198118, der Gewässerschutzverordnung vom 28. Oktober 199819, der Direktzahlungsverordnung vom 7. Dezember 199820 (ökologischer Leistungsnachweis, Öko- und Ethobeiträge), der Ackerbaubeitragsverordnung vom
-7. Dezember 199821, der Verordnung vom 23. November 200522 über die
-Primärproduktion, der Verordnung des EVD vom 23. November 200523 über
-die Hygiene bei der Milchproduktion;
-
+a.21 vier Jahre bei Inspektionen nach der Tierschutzverordnung vom 23. April
+200822, der Gewässerschutzverordnung vom 28. Oktober 199823, der Direktzahlungsverordnung vom 7. Dezember 199824 (ökologischer Leistungsnachweis, Öko- und Ethobeiträge), der Ackerbaubeitragsverordnung vom
+7. Dezember 199825, der Verordnung vom 23. November 200526 über die
+Primärproduktion, der Tierzuchtverordnung vom 14. November 200727, der
+Verordnung des EVD vom 23. November 200528 über die Hygiene bei der
+Milchproduktion;
 b.
 
-12 Jahre bei Inspektionen nach der Tierarzneimittelverordnung vom
-18. August 200424, der Direktzahlungsverordnung vom 7. Dezember 1998
-(Strukturdaten), der Sömmerungsbeitragsverordnung vom 14. November
-200725, der Milchqualitätsverordnung vom 23. November 200526, der Tierseuchenverordnung vom 27. Juni 199527 und der TVD-Verordnung vom
-23. November 200528.
+12 Jahre bei Inspektionen nach der Tierarzneimittelverordnung vom 18. August 200429, der Direktzahlungsverordnung vom 7. Dezember 1998 (Strukturdaten), der Sömmerungsbeitragsverordnung vom 14. November 200730,
+der Milchqualitätsverordnung vom 23. November 200531, der Tierseuchenverordnung vom 27. Juni 199532 und der TVD-Verordnung vom 23. November 200533.
 
 4 Bis zum 31. Dezember 2009 werden jährlich mindestens 2 Prozent der Betriebe
 
@@ -209,21 +213,11 @@ Inspektionsqualität und -anerkennung
 
 1 Privatrechtliche Inspektionsstellen müssen für ihre Tätigkeit nach Artikel 1 der
 
-europäischen Norm ISO/IEC 1702029 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199630 akkreditiert sein.
-2 Die
+europäischen Norm ISO/IEC 1702034 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199635 akkreditiert sein.
+2 Die Inspektionsresultate einer Inspektionsstelle sind für alle für den Vollzug zu-
 
-Inspektionsresultate einer Inspektionsstelle sind für alle für den Vollzug
-zuständigen Behörden verbindlich. Die zuständigen Behörden überprüfen die Auftragserledigung der von ihnen beigezogenen privatrechtlichen Inspektionsstellen.
+ständigen Behörden verbindlich. Die zuständigen Behörden überprüfen die Auftragserledigung der von ihnen beigezogenen privatrechtlichen Inspektionsstellen.
 
-3 Die Vollzugsorgane melden Mängel, die unabhängig vom Inspektionsgegenstand
-
-festgestellt werden, anderen betroffenen Stellen sowie der Inspektionsstelle weiter.
-Die Vollzugsorgane und die Inspektionsstellen ziehen die Konsequenzen aus der
-Feststellung.
-
-18
-19
-20
 21
 22
 23
@@ -233,14 +227,22 @@ Feststellung.
 27
 28
 29
-
 30
+31
+32
+33
+34
 
+35
+
+Fassung gemäss Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
 SR 455.1
 SR 814.201
 SR 910.13
 SR 910.17
 SR 916.020
+SR 916.310
 SR 916.351.021.1
 SR 812.212.27
 SR 910.133
@@ -255,9 +257,15 @@ SR 946.512
 3
 
 910.15
-Art. 4
 
 Landwirtschaft
+
+3 Die Vollzugsorgane melden Mängel, die unabhängig vom Inspektionsgegenstand
+
+festgestellt werden, anderen betroffenen Stellen sowie der Inspektionsstelle weiter.
+Die Vollzugsorgane und die Inspektionsstellen ziehen die Konsequenzen aus der
+Feststellung.
+Art. 4
 
 Aufgaben der Kantone
 
@@ -319,28 +327,28 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Tierseuchenverordnung vom 27. Juni 199531
+1. Tierseuchenverordnung vom 27. Juni 199536
 Art. 292a
-...
+…
 
-2. Milchqualitätsverordnung vom 23. November 200532
+2. Milchqualitätsverordnung vom 23. November 200537
 Art. 12 Abs. 4 und 5
-...
+…
 
-3. TVD-Verordnung vom 23. November 200533
+3. TVD-Verordnung vom 23. November 200538
 Art. 16 Abs. 2–4
-...
+…
 
-4. Tierarzneimittelverordnung vom 18. August 200434
+4. Tierarzneimittelverordnung vom 18. August 200439
 Art. 30 Abs. 1 Bst. c
-...
+…
 Art. 31
-...
+…
 
-31
-32
-33
-34
+36
+37
+38
+39
 
 SR 916.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 916.351.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
