@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "220.11"
 title: "Verordnung über die Einführung des Bundesgesetzes über das Obligationenrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/68827/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13441"
 format: "pdf"
 ---
@@ -74,7 +74,8 @@ erst nach schriftlicher Ermächtigung durch das kantonale Handelsregisteramt erf
 
 Art. 3 und 45
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -140,23 +141,23 @@ Der Notar ist befugt, zur Feststellung eines Tatbestandes nötigenfalls
 Sachverständige beizuziehen.
 4
 
-Die Verfügung des Notars ist endgültig.
+Der Notar entscheidet über die Gesuche und Anträge mit Verfügung.7
 
-Art. 77
+Art. 78
 2. Betreibungs- und Gerichtsbehörden
 Art. 8
 Die Obergerichtskommission hat die Aufsicht über die Organe der
 Hinterlegung (Art. 15 dieser Verordnung). Sie lässt die Geschäftsführung
 alljährlich prüfen und erstattet über den Befund Bericht im ordentlichen
-gerichtlichen Rechenschaftsbericht.8
+gerichtlichen Rechenschaftsbericht.9
 Art. 9
 1
 
 Die Anordnung von Massnahmen und der Erlass von Verfügungen auf
 einseitigen Antrag, die im Obligationenrecht vorgesehen sind, erfolgen,
 
-Verordnung über die Einführung des BG über das Obligationenrecht
-
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 soweit diese Verordnung
 Kantonsgerichtspräsidenten.
 2
@@ -172,12 +173,12 @@ insbesondere
 
 anderes
 
+220.11
+
 bestimmt,
 
 folgende
 der
-
-220.11
 
 durch
 
@@ -310,7 +311,8 @@ für
 
 die
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -340,7 +342,7 @@ Der Kantonsgerichtspräsident ist ferner zuständig für die Anordnung von
 Massnahmen und den Erlass von Verfügungen auf einseitigen Antrag in
 nachfolgenden Fällen der Kraftloserklärung von Wertpapieren: Art. 971, 972,
 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziff. 19 OR.
-Art. 119
+Art. 1110
 
 Art. 12
 1
@@ -370,15 +372,15 @@ Grundstücken der Kommanditgesellschaft,
 
 Art. 697 Abs. 4,
 
-Verfügung über die Auskunftserteilung der Aktiengesellschaft an den Aktionär,10
+Verfügung über die Auskunftserteilung der Aktiengesellschaft an den Aktionär,11
 
 Art. 697a ff.,
 
-Einsetzung eines Sonderprüfers,11
+Einsetzung eines Sonderprüfers,12
 
 Art. 740 Abs. 3,
 
-Ernennung eines Liquidators,12
+Ernennung eines Liquidators,13
 
 Art. 741,
 
@@ -389,7 +391,7 @@ Haftung und für die Genossenschaft),
 
 Art. 743 Abs. 2,
 
-Benachrichtigung des Richters bei Überschuldung,13
+Benachrichtigung des Richters bei Überschuldung,14
 
 Art. 857 Abs. 3,
 
@@ -404,12 +406,13 @@ Liquidatoren
 
 der
 
-...14
+...15
 
 Dem Rekurs kommt keine aufschiebende Wirkung zu, sofern sie von der
 Rekursbehörde nicht ausdrücklich verfügt wird.
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -500,7 +503,8 @@ unverzüglich bei der Obwaldner Kantonalbank anzulegen bzw. ihr zur
 Aufbewahrung zu übergeben. Die aus dieser Anlage erwachsenden Zinse
 sind dem Hinterleger gutzuschreiben.
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -531,11 +535,11 @@ Ortsgebrauch
 Art. 20
 Als ortsübliche Ziele bei Kündigung von Mietverträgen (Art. 266b ff. OR)
 gelten für je ein Jahr Mitte März, für je ein halbes Jahr Mitte März und Mitte
-September.15
+September.16
 Art. 21
 Als ortsübliche Ziele bei der Kündigung von Pachtverträgen um
 landwirtschaftliche Grundstücke werden der 1. März und der 1. November
-verurkundet (Art. 16 Abs. 3 LPG16). 17
+verurkundet (Art. 16 Abs. 3 LPG17). 18
 
 III. Abschnitt
 Das Handelsregister
@@ -557,11 +561,12 @@ Art. 24
 1
 2
 
-Der Regierungsrat bestimmt den Registerführer und einen Stellvertreter.18
+Der Regierungsrat bestimmt den Registerführer und einen Stellvertreter.19
 
-Die Geschäftsführung des Handelsregisteramtes wird dem Volkswirtschaftsdepartement unterstellt.19
+Die Geschäftsführung des Handelsregisteramtes wird dem Volkswirtschaftsdepartement unterstellt.20
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -580,12 +585,12 @@ Er hat für getreue Pflichterfüllung beim Landammannamt das Handgelübde
 abzulegen.
 Art. 26
 Die Ausstandsverhältnisse der Mitglieder der Aufsichtsbehörde und des
-Registerführers regeln sich nach dem Gesetz über die Gerichtsorganisation20. 21
+Registerführers regeln sich nach dem Gesetz über die Gerichtsorganisation21. 22
 Art. 27
 Der Handelsregisterführer hat sich nach Weisung der Aufsichtsbehörde an
 bestimmten Werktagen und Stunden dem Publikum zur Verfügung zu
 stellen. Die Bürozeiten sind im Amtsblatt zu veröffentlichen.
-Art. 28 bis 3222
+Art. 28 bis 3223
 
 Art. 33
 Verletzungen der Pflicht zur geordneten Buchführung sowie zur
@@ -620,7 +625,8 @@ Wird die Führung des Registers einem kantonalen Kanzleibeamten
 zuhanden der kantonalen Finanzdirektion bzw. Bundeskasse genaue
 Rechnung zu führen.
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 220.11
 
@@ -629,18 +635,18 @@ Gebührenwesen
 Art. 37
 1
 Die gemäss vorstehender Verordnung amtierenden Gerichtsbehörden
-werden nach der Gebührenordnung für die Rechtspflege23 entschädigt.24
+werden nach der Gebührenordnung für die Rechtspflege24 entschädigt.25
 2
 
 Ebenso beziehen die Urkundspersonen die Gebühren nach der
-Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren25. 26
+Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren26. 27
 3
 
-...27
+...28
 
 4
 
-...28
+...29
 
 Art. 38
 Die Entgegennahme von Hinterlegungen wird wie folgt entschädigt:
@@ -667,18 +673,19 @@ Art. 40
 Mit dem Inkrafttreten dieser Einführungsverordnung werden alle mit ihr im
 Widerspruch stehenden Bestimmungen aufgehoben. Insbesondere werden
 aufgehoben die Vollziehungsverordnung zum Obligationenrecht vom
-20. Hornung 188329, diejenige vom 23. Januar 191230, ebenso die
-Abänderung vom 5. Juni 192631, die Verordnung über Einführung der
-Handelsregister vom 23. Wintermonat 188232.
+20. Hornung 188330, diejenige vom 23. Januar 191231, ebenso die
+Abänderung vom 5. Juni 192632, die Verordnung über Einführung der
+Handelsregister vom 23. Wintermonat 188233.
 Art. 41
-Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.33
+Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.34
 
 1
 
 LB VII, 261; geändert durch die Gebührenordnung für die Staatsverwaltung vom
 26. Januar 1979, in Kraft seit 1. April 1979 (LB XVII, 8), die Verordnung über die
 
-Verordnung über die Einführung des BG über das Obligationenrecht
+Verordnung über die Einführung des Bundesgesetzes
+über das Obligationenrecht
 
 2
 3
@@ -712,6 +719,7 @@ Verordnung über die Einführung des BG über das Obligationenrecht
 31
 32
 33
+34
 
 220.11
 
@@ -723,14 +731,18 @@ seit 1. Januar 1981 (LB XVII, 232), die Verordnung über die öffentliche Beurku
 (Zivilprozessordnung) vom 22. November 1996, in Kraft seit 15. Februar 1997
 (LB XXIV, 150), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
-Kraft seit 1. Januar 2008 (ABl 2007, 1755)
+420), das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft
+seit 1. Januar 2008 (ABl 2007, 1755), und die Ausführungsbestimmungen über die
+Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
+2009 (ABl 2008, 1987)
 SR 220
 SR 210
 SR 220
 Aufgehoben durch Art. 30 der Beurkundungsverordnung vom 19. Dezember 1980
 Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.);
 diese Änderung ist in Art. 5 und 6 berücksichtigt
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 4.)
 Aufgehoben durch Art. 14 der Versteigerungsverordnung vom 4. September 1987
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 9.)
 Aufgehoben durch Ziff. II des Nachtrags zur Zivilprozessordnung vom 22. November
