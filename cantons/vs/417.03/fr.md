@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/94304/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
@@ -40,12 +40,12 @@ intermédiaire de la HES-Valais est fixé par la loi sur le traitement des fonct
 administratif et technique de la HEP.
 4
 Toute désignation de personnes, de statut ou de fonction s’entend indifféremment au féminin et au masculin.
-Art. 21,3,4 Droit
+Art. 21,3,4,6 Droit
 Le personnel dont le traitement est régi par la présente loi (ci-après le personnel) a droit à une rémunération dont les éléments sont les suivants:
 1. Traitement de base;
 2. Parts d’expérience;
 3. Treizième salaire;
-4. Allocations familiales.
+4. Allocations sociales.
 
 417.03
 -23
@@ -101,12 +101,11 @@ Les modalités d'introduction et d'application sont fixées dans une ordonnance
 du Conseil d'Etat.
 
 417.03
--3Art. 3b1,3,4 Allocations diverses
+-3Art. 3b1,3,4,6 Allocations diverses
 1
-Le personnel perçoit, en sus du traitement de base, les allocations familiales
-et de renchérissement, et le traitement en cas de maladie et d’accident,
-conformément aux dispositions réglant le traitement des fonctionnaires et
-employés de l’Etat du Valais et du personnel engagé par contrat de droit privé.
+Le personnel perçoit, en sus du traitement de base, les allocations sociales et
+de renchérissement, et le traitement en cas de maladie et d'accident conformément aux dispositions réglant le traitement des fonctionnaires et employés
+de l'Etat du Valais et du personnel engagé par contrat de droit privé.
 2
 Le cumul des traitements est interdit. Demeure réservé le versement d'honoraires fixé par le Conseil d'Etat pour les activités supplémentaires demandées
 ou approuvées par le département et accomplies en dehors du cahier des charges et du temps normal de travail.
@@ -286,7 +285,7 @@ Minimum
 d’expérience
 
 Maximum
-(20 part s
+(20 parts
 d’expérience)
 
 151 814.–
@@ -427,7 +426,7 @@ Le président du Grand Conseil: Wilhelm Schnyder
 Les secrétaires: Antoine Burrin, Peter Amherd
 
 417.03
--8Intitulé e t modifications
+-8Intitulé et modifications
 L fixant le traitement du corps enseignant
 des écoles de formation professionnelle
 supérieure en Valais du 17 novembre 1988
@@ -448,6 +447,9 @@ modification du 27 septembre 2000: a.: art.
 4, 8, 12, 16, 17, 18, 20, 21, 22
 5
 modification du 8 novembre 2007: n.t.: art. 1
+6
+modification du 11 septembre 2008: n.t.: art.
+2, 3b
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 Publication
@@ -475,3 +477,7 @@ BO No 49/2007
 1.3.2001
 1.11.2001
 1.4.2008
+
+BO No 39/2008
+
+1.1.2009
