@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III A/2"
 title: "Gesetz über die Gerichtsorganisation des Kantons Glarus"
 lang: "de"
-version: "2007-05-06"
-source: "https://www.lexfind.ch/tolv/37436/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/37437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7407"
 format: "pdf"
 ---
@@ -288,7 +288,7 @@ Richtern. Es bestimmt einen Vizepräsidenten.
 
 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 5
 
@@ -313,22 +313,17 @@ erstinstanzlichen Gerichte in Zivil- und Strafsachen.
 die ihm vom Gesetz zugewiesenen Zivilsachen.
 
 E. Verwaltungsgerichtliche Behörden
-Art. 17
-1 Das
-
-Verwaltungsgericht besteht aus dem Präsidenten und
+Art. 17 *
+1 Das Verwaltungsgericht besteht aus dem Präsidenten und
 Bestand und
 Konstituierung
-acht
-Richtern.
-des Verwaltungsgerichtes 2 Es umfasst zwei Kammern, denen der Präsident, je ein Vizepräsident und je drei Richter angehören.
-3 Der Präsident und die Verwaltungsrichter bestimmen die
-Besetzung der beiden Kammern und wählen für jede einen
-Vizepräsidenten.
-Art. 18
-Zuständigkeit
-des Verwaltungsgerichtes
-als Gesamtgericht
+acht Richtern.
+des Verwaltungsgerichtes 2 Es bildet zwei Kammern, denen der Präsident, je ein Vize-
+
+präsident und je drei Richter zugeteilt werden.
+3 . . . . . .**
+Art. 18 *
+Gesamtgericht
 
 Das Verwaltungsgericht tagt als Gesamtgericht, um:
 a. Angelegenheiten zu erledigen, welche die Organisation oder
@@ -336,20 +331,23 @@ die Verwaltung des Gerichtes betreffen;
 b. Fragen einer einheitlichen öffentlich-rechtlichen Rechtsprechung zu beraten;
 c. dem Gesamtgericht durch Gesetz zugewiesene Fragen zu
 entscheiden.
-Art. 19
 
-Zuständigkeit 1 Die beiden Kammern des Verwaltungsgerichtes beurteilen
-der Kammern
-öffentlich-rechtliche Streitigkeiten als einzige oder letzte Instanz
-des Verwaltungsgerichtes nach Massgabe des Gesetzes über die Verwaltungsrechts-
+Kammern des
+Verwaltungsgerichts;
+Verwaltungsgerichtspräsident
 
-pflege1) und anderer öffentlich-rechtlicher Vorschriften.
-2
-Der Verwaltungsgerichtspräsident verteilt die Geschäfte auf
+1
+
+Art. 19 *
+Die beiden Kammern des Verwaltungsgerichts beurteilen als
+einzige oder letzte Instanz die Streitigkeiten, welche nicht dem
+Gesamtgericht oder dem Einzelrichter vorbehalten sind in der
+Besetzung mit drei Richtern.
+2 Der Verwaltungsgerichtspräsident verteilt die Geschäfte auf
 die beiden Kammern.
-** Aufgehoben LG 4. Mai 2003
-1)
-GS III G/1
+
+** Art. 16 Abs. 2 aufgehoben LG 4. Mai 2003 per sofort, Art. 17 Abs. 3
+LG 4. Mai 2008 per 1. Januar 2009
 
 6
 
@@ -357,61 +355,57 @@ Gerichtsorganisationsgesetz
 
 III A/2
 
-Art. 20
+3 Der
+
+Verwaltungsgerichtspräsident entscheidet als Einzelrichter in den von der Gesetzgebung ausdrücklich vorgesehenen Fällen.
+
 Verwaltungsunabhängige
 Rekurskommissionen
 
-1 Die
-
+Art. 20
 verwaltungsunabhängigen Rekurskommissionen werden
 nach Gesetz bestellt.
 2
 Sie beurteilen erstinstanzlich öffentlich-rechtliche Streitigkeiten in den vom Gesetz vorgesehenen Fällen.
-3 Ihre Geschäftsführung unterliegt der Aufsicht des Verwaltungsgerichtes.
-Art. 21
+3
+Ihre Geschäftsführung unterliegt der Aufsicht des Verwaltungsgerichtes.
+1 Die
 
+Art. 21
 Schiedsgerichte
 
 Schiedsgerichte, welche in öffentlich-rechtlichen Angelegenheiten tätig sind, werden nach Gesetz bestellt.
 
 F. Gerichtsergänzung und Stellvertretung
 Art. 22
-1
-
 Allgemeines
 
-Die nachfolgenden Bestimmungen regeln die Gerichtsergänzung und Stellvertretung in Fällen, da die Amtsinhaber in Ausstand treten müssen oder sonst an der Ausübung ihres Amtes
+1 Die nachfolgenden Bestimmungen regeln die Gerichtsergän-
+
+zung und Stellvertretung in Fällen, da die Amtsinhaber in Ausstand treten müssen oder sonst an der Ausübung ihres Amtes
 verhindert sind.
+Art. 23
+Kantonsgericht 1 Die
 
-Kantonsgericht
-
-1
-
-Die Strafkammer des Kantonsgerichtes ergänzt sich durch
+Strafkammer des Kantonsgerichtes ergänzt sich durch
 Beizug von Mitgliedern der Zivilkammern.
 2 Die Strafgerichtskommission ergänzt sich durch Beizug weiterer Mitglieder der Strafkammer und im Übrigen wie die Strafkammer.
 3 Die beiden Zivilkammern des Kantonsgerichtes ergänzen sich
 gegenseitig und nötigenfalls durch Beizug von Mitgliedern der
 Strafkammer.
+Art. 24 *
 
 Obergericht
 
-1
+1 Das
 
-Art. 23
-
-Art. 24 *
-Das Obergericht ergänzt sich durch Beizug der in erster
+Obergericht ergänzt sich durch Beizug der in erster
 Instanz unbeteiligt gewesenen Mitglieder des Kantonsgerichtes.
 2 . . . . . .**
-Art. 25
-Verwaltungsgericht
 
-Die beiden Kammern des Verwaltungsgerichtes ergänzen sich
-gegenseitig.
-** Aufgehoben LG 4. Mai 2003
+** Aufgehoben LG 4. Mai 2003 per sofort
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 7
 
@@ -419,19 +413,25 @@ III A/2
 
 Gerichtsorganisationsgesetz
 
-Art. 26
-1 Der
+Art. 25
+Verwaltungsgericht
+
+Die beiden Kammern des Verwaltungsgerichtes ergänzen sich
+gegenseitig.
 
 Gerichtspräsidenten
 
+1 Der
+
+Art. 26 *
 Obergerichtspräsident wird durch den Vizepräsidenten
 des Obergerichtes vertreten.
-2 Der Verwaltungsgerichtspräsident wird durch den Vizepräsidenten der betreffenden Kammer vertreten, als Vorsteher des
-Gesamtgerichtes durch den amtsälteren Vizepräsidenten.
+2 Der Verwaltungsgerichtspräsident wird durch den Vizepräsidenten oder das amtsälteste Mitglied der betreffenden Kammer, als Vorsteher des Gesamtgerichts oder als Einzelrichter
+durch einen der Vizepräsidenten vertreten.
 3 Die Kantonsgerichtspräsidenten vertreten sich als Kammervorsteher wie auch als Einzelrichter gegenseitig. Als Kammervorsteher können sie sich auch durch den Vizepräsidenten der
 betreffenden Kammer vertreten lassen, als Einzelrichter durch
 die Vizepräsidenten jener Kammern, denen sie vorstehen.
-
+Art. 27
 Stellvertretung
 durch den
 Gerichtsschreiber
@@ -439,10 +439,8 @@ Gerichtsschreiber
 Kann ein Kollegialgericht nicht innert nützlicher Frist vollständig
 besetzt werden, so ergänzt es sich durch Beizug des ordentlichen Gerichtsschreibers, welchem in diesem Fall alle Rechte
 und Pflichten eines Richters zukommen.
-
-Art. 27
-
 Art. 28
+
 Ausserordentliche Fälle
 
 Reicht die Ergänzung nach den gesetzlichen Bestimmungen für
@@ -462,29 +460,33 @@ Art. 30
 Besetzung der
 Gerichte
 
-1 Die Gerichte müssen stets vollständig und in derselben Sache
+1
 
+Die Gerichte müssen stets vollständig und in derselben Sache
 gleich besetzt sein.
 2 Scheidet ein Richter aus dem Amt aus oder ist seine weitere
-Mitwirkung im Hinblick auf die Behandlung eines Falles innert
-Frist unmöglich, so gelten die Bestimmungen über die Gerichtsergänzung und die Stellvertretung. Der beigezogene Richter ist
-über den bisherigen Gang des Verfahrens in allen Teilen zu
-orientieren.
+Mitwirkung im Hinblick auf die Behandlung eines Falles
+innert Frist unmöglich, so gelten die Bestimmungen über die
 8
 
 Gerichtsorganisationsgesetz
 
 III A/2
 
+Gerichtsergänzung und die Stellvertretung. Der beigezogene
+Richter ist über den bisherigen Gang des Verfahrens in allen
+Teilen zu orientieren.
 Art. 31*
 Geschäftsleitung
 
-1 Die Geschäftsleitung der Gerichte obliegt dem Präsidenten.
+1
 
+Die Geschäftsleitung der Gerichte obliegt dem Präsidenten.
 Dieser fällt die prozessleitenden Entscheidungen, trifft die
 Anordnungen zur Vorbereitung der Verhandlungen und leitet die
 Verhandlungen.
-2 Der Präsident fällt alle Vor-, Teil- und Endentscheide, in denen
+2
+Der Präsident fällt alle Vor-, Teil- und Endentscheide, in denen
 nicht in der Sache entschieden wird.
 Art. 32
 
@@ -500,7 +502,8 @@ Prozesse
 
 Art. 33
 genden Fälle beförderlich zu erledigen.
-2 Fälle, die bei der betreffenden Behörde seit mehr als einem
+2
+Fälle, die bei der betreffenden Behörde seit mehr als einem
 Jahr anhängig sind, müssen im Amtsbericht speziell erwähnt
 werden.
 Art. 34
@@ -515,26 +518,17 @@ Gerichtsschreiber
 
 1
 
+Art. 35 *
 Der Gerichtsschreiber nimmt am Verfahren teil. Er hat beratende Stimme und ist antragsberechtigt. Er führt das Protokoll
 und entwirft die Urteilsbegründung.
 2 Er sorgt nach den Weisungen des Präsidenten für die administrative Abwicklung des Verfahrens. In dringlichen Fällen kann
 er von sich aus verfahrensleitende Anordnungen treffen.
-3 Im einzelrichterlichen Verfahren kann die Protokollführung
+3
+Im einzelrichterlichen Verfahren kann die Protokollführung
 einem Kanzleiangestellten übertragen werden.
-4
-Wird ein Entscheid an das Obergericht weitergezogen, so
+4 Wird ein Entscheid an das Obergericht weitergezogen, so
 kann dort nicht der gleiche Gerichtsschreiber wie in der Vorinstanz amten.
-
-Amtssprache
-
-1 Die
-
-Art. 35 *
-
-Art. 36
-Gerichtssprache ist Deutsch. Fremdsprachige Eingaben
-können zur Übersetzung zurückgewiesen werden.
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 9
 
@@ -542,64 +536,65 @@ III A/2
 
 Gerichtsorganisationsgesetz
 
-2 Die Anwälte müssen sich stets der deutschen Sprache be-
+Art. 36
+1 Die
 
-dienen.
+Amtssprache
+
+Gerichtssprache ist Deutsch. Fremdsprachige Eingaben
+können zur Übersetzung zurückgewiesen werden.
+2 Die Anwälte müssen sich stets der deutschen Sprache bedienen.
 3 Sind Parteien oder Zeugen der deutschen Sprache nicht
 mächtig, so ist ein Übersetzer beizuziehen.
 4 In anderen Fällen erschwerter Verständigung zieht das Gericht
 geeignete Hilfspersonen bei.
-Art. 37
-1
 
 Pflichten der
 Parteien
 
-Die Parteien sind zum Empfang von Mitteilungen der Behörden verpflichtet, und Zustellungen gelten auch dann als erfolgt,
+1 Die Parteien sind zum Empfang von Mitteilungen der Behör-
+
+Art. 37
+den verpflichtet, und Zustellungen gelten auch dann als erfolgt,
 wenn sie schuldhaft verhindert wurden.
-2
-Sie haben Änderungen ihres gewöhnlichen Aufenthaltsortes
+2 Sie haben Änderungen ihres gewöhnlichen Aufenthaltsortes
 unverzüglich anzuzeigen, ansonsten rechtswirksame Zustellungen weiterhin an die letztbekannte Adresse erfolgen können.
 3 Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im
 Ausland müssen auf Verlangen der Behörde im Kanton ein
 Zustelldomizil bezeichnen, ansonsten Zustellungen unterbleiben
 oder durch öffentliche Bekanntmachung erfolgen können.
-
+Art. 38
 Öffentliche
 Bekanntmachung
 
-1
+1 Sind Zustellungen an eine Partei wegen unbekannten Aufent-
 
-Sind Zustellungen an eine Partei wegen unbekannten Aufenthaltes oder aus anderen Gründen nicht möglich, so können die
+haltes oder aus anderen Gründen nicht möglich, so können die
 Mitteilungen im Amtsblatt und bei Bedarf in Zeitungen erfolgen.
-2
-Öffentliche Bekanntmachungen können auch erfolgen, wenn
+2 Öffentliche Bekanntmachungen können auch erfolgen, wenn
 in einer Angelegenheit eine Vielzahl von Parteien vorhanden ist,
 die sich nur mit einem unverhältnismässigen Aufwand ermitteln
 lässt.
+Art. 39 *
 
 Öffentlichkeit
 der Verhandlungen
 
-1
+1 Die
 
-Art. 38
-
-Art. 39 *
-Die Verhandlungen und die mündliche Eröffnung der Entscheide sind bei allen Gerichten unter Vorbehalt der Absätze 2
+Verhandlungen und die mündliche Eröffnung der Entscheide sind bei allen Gerichten unter Vorbehalt der Absätze 2
 und 3 öffentlich. Bild- und Tonaufnahmen sind unzulässig.
-2
-Nicht öffentlich sind Prozesse in Familienrechtssachen, Verhandlungen und Prozesse in Jugendstrafsachen sowie Verhandlungen vor Verwaltungsgericht in Vormundschafts- und
+2 Nicht öffentlich sind Prozesse in Familienrechtssachen, Verhandlungen und Prozesse in Jugendstrafsachen sowie Verhandlungen vor Verwaltungsgericht in Vormundschafts- und
 Fürsorgesachen sowie in steuer- und dienstrechtlichen Angelegenheiten.
 3 Das Gericht kann die Öffentlichkeit zudem aus wichtigen
 Gründen ausschliessen, namentlich wenn dies zum Schutze
-der öffentlichen Ordnung und der Sittlichkeit oder der Persönlichkeitsrechte der Beteiligten erforderlich ist.
 10
 
 Gerichtsorganisationsgesetz
 
 III A/2
 
+der öffentlichen Ordnung und der Sittlichkeit oder der Persönlichkeitsrechte der Beteiligten erforderlich ist.
 Art. 40 *
 Verfahrensdisziplin
 
@@ -613,9 +608,9 @@ b. den Geschäftsgang stören oder das Verfahren mutwillig oder
 böswillig führen;
 c. trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer Verhandlung nicht oder verspätet erscheinen;
 d. prozessualen Mitwirkungspflichten nicht nachkommen.
-2 Personen, welche die Verhandlung stören oder sich unanständig benehmen, können auch weggewiesen werden.
-3
-Vorbehalten bleibt die Androhung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
+2
+Personen, welche die Verhandlung stören oder sich unanständig benehmen, können auch weggewiesen werden.
+3 Vorbehalten bleibt die Androhung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
 Art. 41
 
 Verbot der
@@ -625,7 +620,8 @@ Raterteilung
 
 Hinblick auf einen bevorstehenden oder anhängigen Rechtsstreit Rat zu erteilen oder sich aussergerichtlich durch Parteien
 oder Dritte darüber unterrichten zu lassen.
-2 Das in der Sache zuständige Gericht ist über Beeinflussungsversuche zu unterrichten.
+2
+Das in der Sache zuständige Gericht ist über Beeinflussungsversuche zu unterrichten.
 Art. 42
 
 Akteneinsichts- Jede Partei hat nach Massgabe der anwendbaren Verfahrensrecht der
@@ -636,29 +632,19 @@ Art. 43
 Akteneinsicht
 Dritter
 
-1 Vom Verfahren nicht betroffene Personen sind zur Einsicht-
+1
 
-nahme in die Akten grundsätzlich nicht berechtigt.
+Vom Verfahren nicht betroffene Personen sind zur Einsichtnahme in die Akten grundsätzlich nicht berechtigt.
 2 Die Vorsteher der betreffenden Behörde können im Rahmen
 der Pflicht zur Wahrung des Amtsgeheimnisses begründete
 Ausnahmen bewilligen.
 Art. 44
 
-Urteilsberatung
-
-1 Die Urteilsberatungen sind nicht öffentlich.
-2
-
-Die Richter sind verpflichtet, bei allen Abstimmungen ihre
+Urteilsberatung 1 Die Urteilsberatungen sind nicht öffentlich.
+2 Die Richter sind verpflichtet, bei allen Abstimmungen ihre
 Stimme abzugeben. Die Mehrheit der Stimmen entscheidet.
-Art. 45 *
-Gerichtsferien
 
-1
-
-Die Gerichtsferien dauern vom 15. Juli bis und mit 15. August
-und vom 18. Dezember bis und mit 2. Januar.
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 11
 
@@ -666,9 +652,13 @@ III A/2
 
 Gerichtsorganisationsgesetz
 
-2 Die Wirkungen der Gerichtsferien richten sich nach den ein-
+Art. 45 *
+Gerichtsferien
 
-zelnen Verfahrensordnungen.
+1 Die Gerichtsferien dauern vom 15. Juli bis und mit 15. August
+
+und vom 18. Dezember bis und mit 2. Januar.
+2 Die Wirkungen der Gerichtsferien richten sich nach den einzelnen Verfahrensordnungen.
 
 H. Aufsicht und Amtsbericht
 Art. 46
@@ -684,8 +674,7 @@ Amtsbericht
 
 jährlich je einen Bericht über ihre Geschäftstätigkeit und Gerichtspraxis sowie über jene der unter ihrer Aufsicht stehenden
 Behörden und Ämter.
-2
-Die Verwaltungskommission der Gerichte erstattet dem Landrat jährlich Bericht über ihre Tätigkeit.
+2 Die Verwaltungskommission der Gerichte erstattet dem Landrat jährlich Bericht über ihre Tätigkeit.
 Art. 48
 Aufsicht
 
@@ -708,55 +697,55 @@ Aufsichtsbeschwerde
 Rechtsverweigerung und Rechtsverzögerung sowie
 wegen anderen Verletzungen von Amtspflichten kann bei der
 übergeordneten Aufsichtsbehörde Beschwerde geführt werden.
-2 Die Beschwerde ist schriftlich einzureichen und hat Antrag
+2
+Die Beschwerde ist schriftlich einzureichen und hat Antrag
 sowie Begründung zu enthalten. Erweist sie sich nicht sofort
 als unbegründet, so wird sie der unterstellten Behörde oder dem
 Amt zur Vernehmlassung unterbreitet. Der Sachverhalt ist von
 Amtes wegen abzuklären.
-3 Die Anhebung einer Aufsichtsbeschwerde ersetzt die Ergreifung sonstiger Rechtsmittel nicht.
 12
 
 Gerichtsorganisationsgesetz
 
 III A/2
 
+3 Die Anhebung einer Aufsichtsbeschwerde ersetzt die Ergrei-
+
+fung sonstiger Rechtsmittel nicht.
+
 I. Verwaltungskommission der Gerichte
 Art. 50
-1
+1 Die
 
 Bestand und
 Konstituierung
 
-Die Verwaltungskommission der Gerichte besteht aus dem
+Verwaltungskommission der Gerichte besteht aus dem
 Obergerichtspräsidenten als Vorsitzendem, dem Verwaltungsgerichtspräsidenten und den beiden Kantonsgerichtspräsidenten. Im Übrigen konstituiert sie sich selbst.
 2
 Sie bezeichnet einen der Gerichtsschreiber als Aktuar, welcher die administrativen Arbeiten besorgt.
 
 Beschlussfassung
 
-1
+1 Die Verwaltungskommission der Gerichte ist beschlussfähig,
 
-Die Verwaltungskommission der Gerichte ist beschlussfähig,
+Art. 51
 wenn mindestens drei Mitglieder anwesend sind.
-2
-Beschlüsse werden mit einfacher Mehrheit gefasst. Bei Stimmengleichheit steht dem Vorsitzenden neben seiner Stimme
+2 Beschlüsse werden mit einfacher Mehrheit gefasst. Bei Stimmengleichheit steht dem Vorsitzenden neben seiner Stimme
 der Stichentscheid zu.
 3
 Beschlüsse auf dem Zirkularweg sind zulässig, wenn sämtliche Mitglieder diesen zustimmen.
-4
-Der Aktuar hat beratende Stimme, kann jedoch nicht als
+4 Der Aktuar hat beratende Stimme, kann jedoch nicht als
 Ersatzmitglied amten.
-
+Art. 52 *
 Aufgaben
 
-1
+1 Die Verwaltungskommission der Gerichte wählt und beaufsich-
 
-Art. 51
-
-Art. 52 *
-Die Verwaltungskommission der Gerichte wählt und beaufsichtigt die Angestellten der Gerichtsverwaltung und des Verhöramtes, vorbehältlich der Wahlkompetenz der Landsgemeinde
+tigt die Angestellten der Gerichtsverwaltung und des Verhöramtes, vorbehältlich der Wahlkompetenz der Landsgemeinde
 sowie der Aufgaben des Personaldienstes der kantonalen Verwaltung nach Massgabe der Personalgesetzgebung.
-2 Sie unterbreitet dem zuständigen Departement die Vorentwürfe von Budget und Rechnung der Gerichte sowie Vorschläge zu den die Gerichte speziell betreffenden Gesetzgebungen. Im Weiteren unterstützt sie den Regierungsrat oder
+2
+Sie unterbreitet dem zuständigen Departement die Vorentwürfe von Budget und Rechnung der Gerichte sowie Vorschläge zu den die Gerichte speziell betreffenden Gesetzgebungen. Im Weiteren unterstützt sie den Regierungsrat oder
 das zuständige Departement bei Vernehmlassungen zuhanden
 des Bundes.
 3
@@ -764,10 +753,7 @@ Die Vorbereitung von Gesetzesvorschlägen und von Vernehmlassungen erfolgt in de
 Erforderlichenfalls stellt die Verwaltungskommission der Gerichte den zuständigen Behörden von sich aus Anträge; will
 dies ein Gericht selbstständig tun, so hat es ihr vorgängig vom
 Inhalt der Anträge Kenntnis zu geben.
-4
-Weicht das vom Regierungsrat dem Landrat unterbreitete
-Budget oder die Rechnung vom Vorentwurf der Verwaltungskommission der Gerichte ab, so kann diese dem Landrat von
-7. 5. 2006 – 30/31
+3. 5. 2009– 33
 
 13
 
@@ -775,8 +761,12 @@ III A/2
 
 Gerichtsorganisationsgesetz
 
-sich aus eine schriftliche Stellungnahme zukommen lassen und
-an der Beratung im Landrat teilnehmen.
+4 Der Landrat und seine Kommissionen können eine Vertretung
+
+der Verwaltungskommission der Gerichte zur Beratung von Voranschlag und Rechnung oder anderer Geschäfte beiziehen.
+Weicht das vom Regierungsrat dem Landrat unterbreitete Budget oder die Rechnung vom Vorentwurf der Verwaltungskommission der Gerichte ab, so kann diese dem Landrat von sich
+aus eine schriftliche Stellungnahme zukommen lassen und an
+der Beratung im Landrat teilnehmen.
 5 Die Verwaltungskommission der Gerichte erfüllt die ihr sonst
 durch Gesetz übertragenen Aufgaben und kann weitere die
 Gerichtsverwaltung betreffende Fragen behandeln.
@@ -788,8 +778,7 @@ Bestand
 1 Die Gerichtskanzlei besteht aus den Gerichtsschreibern, dem
 
 Gerichtskassier und dem erforderlichen Kanzleipersonal.
-2
-Die Verwaltungskommission der Gerichte kann für beschränkte Zeit oder besondere Fälle ausserordentliche Gerichtsschreiber und Praktikanten einsetzen. Diese haben die gleichen
+2 Die Verwaltungskommission der Gerichte kann für beschränkte Zeit oder besondere Fälle ausserordentliche Gerichtsschreiber und Praktikanten einsetzen. Diese haben die gleichen
 Aufgaben und Befugnisse wie die Gerichtsschreiber, können
 aber nicht Ersatzrichter sein.
 Art. 54
@@ -817,48 +806,52 @@ bezeichnet.
 2
 Die Verwaltungskommission der Gerichte kann in besonderen
 Fällen oder für beschränkte Zeit ausserordentliche Verhörrichter bezeichnen, und sie kann dem Verhörschreiber für
-verhörrichterlich delegierte Fälle untersuchungsrichterliche
-Kompetenzen, ausgenommen den Erlass von Strafmandaten,
-übertragen.
 14
 
 Gerichtsorganisationsgesetz
 
 III A/2
 
+verhörrichterlich delegierte Fälle untersuchungsrichterliche
+Kompetenzen, ausgenommen den Erlass von Strafmandaten,
+übertragen.
 Art. 57*
 Aufgabe
 
-1 Dem Verhöramt obliegen namentlich:
+1
 
+Organisation
+und Aufsicht
+
+1 Die
+
+Dem Verhöramt obliegen namentlich:
 a. die Strafuntersuchungen bei Verbrechen und Vergehen;
 b. Untersuchungen bei Übertretungsfällen im Rekursverfahren
 auf Anordnung des Gerichtes;
 c. die Erledigung von Rechtshilfebegehren in Strafsachen;
 d. die Führung des Zentralstrafregisters für den Kanton Glarus.
 Art. 58
-Organisation
-und Aufsicht
-
-1 Die
 
 Organisation der Geschäftsführung des Verhöramtes,
 namentlich die Zuteilung der Fälle, die Regelung des Pikettdienstes sowie die übrige Geschäftsleitung obliegen dem Vorsteher des Verhöramtes. Nach Zuteilung eines Straffalles ist
 jeder Verhörrichter für dessen Erledigung selber verantwortlich.
-2 Die Verhörrichter vertreten einander gegenseitig. Weitere in
+2
+Die Verhörrichter vertreten einander gegenseitig. Weitere in
 Frage kommende Stellvertretungen regelt der Vorsteher des
 Verhöramtes im Rahmen der durch die Verwaltungskommission
 der Gerichte erlassenen Weisungen.
-3 Die Aufsicht über die Geschäftsführung des Verhöramtes
+3
+Die Aufsicht über die Geschäftsführung des Verhöramtes
 obliegt der Strafkammer des Kantonsgerichtes. Die personellen
 und administrativen Belange unterstehen der Aufsicht der Verwaltungskommission der Gerichte, die hierüber ein Reglement1)
 erlassen kann.
 
 M. Staatsanwalt und öffentliche Verteidiger
 Art. 59 *
-1 Der
-
 Staatsanwalt
+
+1 Der
 
 Staatsanwalt vertritt in den vom Gesetz vorgesehenen
 Fällen die Anklage vor Gericht und erfüllt die weiteren Aufgaben,
@@ -867,21 +860,13 @@ welche ihm durch die Strafprozessordnung2) übertragen sind.
 Er steht unter der Aufsicht der Strafkammer des Kantonsgerichtes, welche in Ausstands- und Verhinderungsfällen auch
 die Stellvertretung bezeichnet. In besonderen Fällen können für
 die Stellvertretung nicht stimmberechtigte Personen beigezogen werden.
-
-Öffentliche
-Verteidiger
-
-1
-
-Art. 60 *
-Die öffentlichen Verteidiger haben die Vertretung des Angeschuldigten bzw. des Angeklagten in den vom Gesetz vorgesehenen Fällen zu übernehmen.
 1)
 
 Geschäftsreglement vom 25. März 1991 für das Verhöramt, GS III F/8
 
 2) GS III F/1
 
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 15
 
@@ -889,10 +874,17 @@ III A/2
 
 Gerichtsorganisationsgesetz
 
-2 Sie werden vom Kanton nach Massgabe der üblichen Ansätze
+Art. 60 *
+Öffentliche
+Verteidiger
 
+1 Die öffentlichen Verteidiger haben die Vertretung des Ange-
+
+schuldigten bzw. des Angeklagten in den vom Gesetz vorgesehenen Fällen zu übernehmen.
+2 Sie werden vom Kanton nach Massgabe der üblichen Ansätze
 für die berufsmässige Parteivertretung entschädigt.
-3 In Ausstands- oder Verhinderungsfällen der gewählten öffentlichen Verteidiger sorgt der Präsident des in der Hauptsache
+3
+In Ausstands- oder Verhinderungsfällen der gewählten öffentlichen Verteidiger sorgt der Präsident des in der Hauptsache
 zuständigen Gerichtes für eine geeignete Stellvertretung.
 
 N. Jugendstrafrechtspflege
@@ -917,13 +909,12 @@ Strafgerichtskommission
 des Kantonsgerichtes
 
 Die Strafgerichtskommission beurteilt Appellationen gegen Entscheide der Jugendanwaltschaft.
+Art. 64 *
 
 Aufsicht
 
 Die Geschäftsführung der Jugendanwaltschaft untersteht der
 Aufsicht des Regierungsrates.
-
-Art. 64 *
 
 O. Rechtsanwälte
 Art. 65 *
@@ -934,7 +925,6 @@ kantonale Anwaltsgesetz, soweit das Gesetz keine Ausnahme
 vorsieht.
 Art. 66 –72 **
 ......
-
 ** Aufgehoben LG 5. Mai 2002 per 1. Juli 2002
 
 16
@@ -1000,7 +990,7 @@ Zeugentarif, GS III A/6
 
 2)
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 17
 
@@ -1079,13 +1069,12 @@ augenscheingerichtliche Verfahren.
 2 Die Bestimmungen des Gerichtsorganisationsgesetzes vom
 2. Mai 1965 über die Gebühren bleiben bis zur Neuordnung
 insoweit in Kraft, als sie nicht in Widerspruch zu diesem Gesetz
-stehen.1)
+stehen.
 3 Im Übrigen wird das Gerichtsorganisationsgesetz vom 2. Mai
 1965 aufgehoben.
 Art. 81
-1 Geltende Gesetzesbestimmungen werden gemäss besonde-
 
-Anpassung geltenden Rechts ren Vorlagen an dieses Gesetz angepasst.
+Anpassung gel- 1 Geltende Gesetzesbestimmungen werden gemäss besondetenden Rechts ren Vorlagen an dieses Gesetz angepasst.
 2
 
 Verordnungen und Reglemente sind von den zuständigen
@@ -1111,20 +1100,17 @@ LG 5. Mai 1996
 (SBE 6. Bd. Heft 3 S. 253)
 Art. 57 Bst. d (+), Bst. e bisher zu Bst. d, in Kraft ab
 1. Juli 1996
+LG 6. Mai 2001
+(SBE 8. Bd. Heft 1 S. 83)
+Art. 14 Abs. 1 Bst. b und c (+), 16 Abs. 1 Bst. b, (2)
+und 3 (n), 31, 40 Abs. 1 Bst. d (n), 45 Abs. 1 in Kraft ab
+1. Januar 2002 (ZPO, GS III C/1, Art. 360 Bst. a)
 
-1)
-
-Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen
-Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den
-1. März 1992
-
-1. 7. 2007– 32
+3. 5. 2009 – 33
 
 19
 
 III A/2
-LG 6. Mai 2001
-
 LG 5. Mai 2002
 
 LG 5. Mai 2002
@@ -1137,13 +1123,13 @@ LG 7. Mai 2006
 
 LG 6. Mai 2007
 
+LG 4. Mai 2008
+
+LG 3. Mai 2009
+
 20
 
 Gerichtsorganisationsgesetz
-(SBE 8. Bd. Heft 1 S. 83)
-Art. 14 Abs. 1 Bst. b und c (+), 16 Abs. 1 Bst. b, (2)
-und 3 (n), 31, 40 Abs. 1 Bst. d (n), 45 Abs. 1 in Kraft ab
-1. Januar 2002 (ZPO, GS III C/1, Art. 360 Bst. a)
 (SBE 8. Bd. Heft 4 S. 234)
 Art. 65, 66 –72 (+) in Kraft ab 1. Juli 2002 (Anwaltsgesetz, GS III I/1, Art. 27 Bst. a)
 (SBE 8. Bd. Heft 4 S. 254)
@@ -1155,11 +1141,20 @@ Art. 3 Abs. 1 und 3, 15, 16 Abs. 1 Bst. c und 2 (+),
 in Kraft ab sofort (Änderung Strafprozessordnung)
 (SBE 9. Bd. Heft 2 S. 123)
 Art. 3 Abs. 2 und 4 (+), 3a (n), 3b (n), 3c (n), 9 Abs. 3, 52
-Abs. 2, 3, 4 (n) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in
-Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
+Abs. 2, 3, (4 [n]) und 5 (n), Titel M., Art. 59 Abs. 2, 60
+in Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
 (SBE 10. Bd. Heft 1 S. 23)
 Art. 12 Abs. 2 Bst. a, 14 Abs. 2, 52 Abs. 1 in Kraft ab
 sofort (RVO)
 (SBE 10. Bd. Heft 4 S. 260)
 Art. 62 in Kraft ab sofort (Ersatz dringlicher B LR
 vom 24. Januar 2007)
+(SBE 10. Bd. Heft 7 S. 514)
+Art. 17 Abs. 2 und 3 (+), 18 Marginalie, 19 Marginalie,
+Abs. 1 und 3 (n), 26 Abs. 2 in Kraft ab 1. Januar 2009
+(Rechtsweggarantie); Übergangsbestimmung für
+laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Ziff. III
+(SBE
+)
+Art. 52 Abs. 4 in Kraft ab 1. Januar 2011 (Finanzhaushaltgesetz, GS VI A/1/2, 3. 5. 2009, Art. 86
