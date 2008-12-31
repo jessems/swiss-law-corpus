@@ -3,209 +3,145 @@ jurisdiction: "BL"
 number: "252.111"
 title: "Vertrag über die Opferberatungsstellen beider Basel"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/10387/de"
+version: "2009-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/252.111/versions/774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2815"
-format: "pdf"
+format: "lexwork"
 ---
 
 252.111
 
-1
+Vertrag über die Opferberatungsstellen beider Basel
 
-252.111
+Vom 13.04.1999 (Stand 01.01.2009)
 
-2
-2
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 3 und 52 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 sowie § 4 des Organisationsgesetzes vom 22. April 1976 und § 1 des baselstädtischen Einführungsgesetzes zum Bundesgesetz über die Hilfe an Opfer von Straftaten vom 22. April 1993; und der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 77 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 1 Absatz 2 der Verordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten vom 16. Februar 1993[^2], beide gestützt auf Artikel 9 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007[^3], vereinbaren:[^4] \*
 
-Vertrag
-über die Opferberatungsstellen beider Basel
+# 1 Gemeinsame Beratungsstellen
 
-Die Beratungsstellen sind fachlich selbständig (Artikel 3 Absatz 1 OHG). Die
-beauftragten Organisationen sind den Kantonen gegenüber verantwortlich für die
-fachgerechte, umfassende und effiziente Erfüllung der übertragenen Aufgabe.
+###### § 1 \* Grundsatz
 
-Vom 13. April 1999 1
+<sup>1</sup> Die beiden Kantone sorgen gemeinsam für Opferberatungsstellen im Sinne von Artikel 9 OHG.
 
-§3
-Effizienz
-Die Verwaltungstätigkeit der Beratungsstellen muss wirtschaftlich organisiert und
-ihr Finanzwesen durchschaubar sein.
+###### § 2 Auftrag an private Organisationen
+
+<sup>1</sup> Die Kantone beauftragen eine oder mehrere private Organisationen mit den Aufgaben der Opferberatungsstellen. Sie schliessen mit ihnen Verträge, in denen die gegenseitigen Rechte und Pflichten festgelegt werden. \*
+
+<sup>2</sup> Die Beratungsstellen sind fachlich selbständig (Artikel 3 Absatz 1 OHG). Die beauftragten Organisationen sind den Kantonen gegenüber verantwortlich für die fachgerechte, umfassende und effiziente Erfüllung der übertragenen Aufgabe.
+
+###### § 3 Effizienz
+
+<sup>1</sup> Die Verwaltungstätigkeit der Beratungsstellen muss wirtschaftlich organisiert und ihr Finanzwesen durchschaubar sein.
+
+# 2 Gemeinsame Kommission
+
+###### § 4 Auftrag, Konstituierung
+
+<sup>1</sup> Die Kantone setzen eine gemeinsame Kommission ein, welche die Umsetzung und Anwendung des Opferhilfegesetzes begleitet und überwacht. \*
+
+<sup>2</sup> In die gemeinsame Kommission bestellt jeder Kanton 3 Vertreterinnen und Vertreter spezifischer Organisationen sowie Fachleute im Bereich der Opferhilfe im besonderen und auf psychosozialem und juristischem Gebiet im allgemeinen. Mindestens die Hälfte der Mitglieder sollen weiblichen Geschlechts sein.
+
+<sup>3</sup> Den Vorsitz der Kommission hat alle zwei Jahre abwechselnd ein Vertreter oder eine Vertreterin eines der beiden Kantone. Im übrigen konstituiert sich die Kommission selbst.
+
+###### § 5 \* Aufgaben
+
+<sup>1</sup> Die Kommission hat insbesondere folgende Aufgaben:
+
+- a. Ausarbeiten von Richtlinien für die Beratungstätigkeit und für finanzielle Belange;
+- b. Erteilen von Kostengutsprachen und Erlass von Verfügungen für längerfristige Hilfe gemäss Artikel 13 Absatz 2 OHG in Verbindung mit Artikel 14 OHG im Auftrag der Kantone;
+- c. Aufsicht über die Beratungsstellen im Bereich der finanziellen Leistungen.
+
+# 3 Rechtsmittel
+
+###### § 6 Verwaltungsgericht
+
+<sup>1</sup> Gegen Entscheide der Kommission gemäss § 5 Buchstabe b dieses Vertrags kann das Opfer innert 10 Tagen ab Zustellung schriftlich und begründet wie folgt Beschwerde erheben: \*
+
+- a. bei Wohnsitz in einem der beiden Kantone beim Verwaltungsgericht dieses Kantons;
+- b. bei Wohnsitz ausserhalb, aber Tatort in einem der beiden Kantone beim Verwaltungsgericht dieses Kantons;
+- c. in allen übrigen Fällen beim Verwaltungsgericht am Sitz der ersuchenden Beratungsstelle.
+
+<sup>2</sup> Auf begründetes Gesuch hin kann die Frist zur Einreichung der Beschwerdebegründung erstreckt werden.
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über die Verwaltungsgerichtsbarkeit des befassten Kantons.
+
+# 4 Geschäftsverkehr, Aktuariat
+
+###### § 7 Vorsitzender Kanton
+
+<sup>1</sup> Den Geschäftsverkehr zwischen Kantonen, Kommission und den Beratungs- und Fachstellen besorgt der den Vorsitz innehabende Kanton.
+
+###### § 8 Geschäftsführende Stelle
+
+<sup>1</sup> Die beiden Kantone stellen der Kommission zur Wahrnehmung ihrer Aufgaben Stellenpensen von je 30% zur Verfügung.
+
+# 5 Finanzierung
+
+###### § 9 Kostenverteilung
+
+<sup>1</sup> Die Kantone tragen die aus dem Vollzug des OHG anfallenden Kosten unter Vorbehalt von Absatz 2 und 3 dieser Bestimmung je zur Hälfte.
+
+<sup>2</sup> Die Kosten der längerfristigen Hilfe gemäss Artikel 13 Absatz 2 OHG trägt unter Vorbehalt von Absatz 3 dieser Bestimmung der nach Artikel 18 Absatz 1 OHG zuständige Kanton. \*
+
+<sup>3</sup> Wurde die Tat in keinem der beiden Kantone verübt, gilt Artikel 18 Absatz 2 OHG. \*
+
+# 6 Dauer
+
+###### § 10 Geltungsdauer, Abänderung und Kündigung
+
+<sup>1</sup> Dieser Vertrag gilt unbeschränkt. Er kann unter Einhaltung einer Kündigungsfrist von einem halben Jahr auf die Mitte oder auf das Ende eines Kalenderjahres schriftlich gekündigt werden. Schriftliche Abänderungen im gegenseitigen Einvernehmen sind jederzeit möglich.
+
+# 7 Streiterledigung
+
+###### § 11 Schiedsgericht
+
+<sup>1</sup> Streitigkeiten zwischen den Kantonen aus diesem Vertrag sollen möglichst unter Ausschluss des Rechtsweges beigelegt werden.
+
+<sup>2</sup> Ist eine Verständigung nicht möglich, so entscheidet abschliessend als Schiedsgericht das Verwaltungsgericht desjenigen Kantons, der zum Zeitpunkt der Anrufung des Gerichts den Vorsitz der gemeinsamen Kommission nicht inne hat.
+
+# 8 Übergangsbestimmung
+
+###### § 12 Vertragsgenehmigung
+
+<sup>1</sup> Der Abschluss des vorliegenden Vertrages durch den Regierungsrat des Kantons Basel-Stadt erfolgt unter dem Vorbehalt der Genehmigung durch den Grossen Rat[^5].
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Dieser Vertrag wird per 1. Januar 1999 wirksam und ersetzt den bestehenden Vertrag vom 13. Februar / 23. Januar 1996[^6].
 
 GS 33.0683
-B.
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 17a und 29 der
-Verfassung des Kantons Basel-Stadt vom 2. Dezember 1889 2 sowie § 4 des
-Organisationsgesetzes vom 22. April 19763 und § 1 des baselstädtischen Einführungsgesetzes zum Bundesgesetz über die Hilfe an Opfer von Straftaten vom
-22. April 1993 4 und den Grossratsbeschluss vom
-und
-der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19845 und § 1 Absatz 2
-der Verordnung zum Bundesgesetz über die Hilfe an Opfern von Straftaten vom
-16. Februar 1993 6 ,
-beide gestützt auf Artikel 3 des Bundesgesetzes über die Hilfe an Opfer von
-Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991 7 , vereinbaren:
 
-A.
+# Änderungstabelle - Nach Beschlussdatum
 
-Gemeinsam e Beratungsstellen
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 13.04.1999 | 01.01.1999 | Erlass | Erstfassung | GS 33.0683 |
+| 18.11.2008 | 01.01.2009 | Ingress | geändert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 1 | totalrevidiert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 2 Abs. 1 | geändert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 4 Abs. 1 | geändert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 5 | totalrevidiert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 6 Abs. 1 | geändert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 9 Abs. 2 | geändert | GS 36.1167 |
+| 18.11.2008 | 01.01.2009 | § 9 Abs. 3 | geändert | GS 36.1167 |
 
-§1
-Grundsatz
-Die beiden Kantone sorgen gemeinsam für Opferberatungsstellen im Sinne von
-Artikel 3 und 4 OHG.
-§2
-Auftrag an private Organisationen
-1
-Die Kantone beauftragen private Organisationen mit den Aufgaben der Opferberatungsstellen. Sie schliessen mit ihnen Verträge, in denen die gegenseitigen
-Rechte und Pflichten festgelegt werden.
+# Änderungstabelle - Nach Paragraf
 
-1
-2
-3
-4
-5
-6
-7
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 13.04.1999 | 01.01.1999 | Erstfassung | GS 33.0683 |
+| Ingress | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
+| § 1 | 18.11.2008 | 01.01.2009 | totalrevidiert | GS 36.1167 |
+| § 2 Abs. 1 | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
+| § 4 Abs. 1 | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
+| § 5 | 18.11.2008 | 01.01.2009 | totalrevidiert | GS 36.1167 |
+| § 6 Abs. 1 | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
+| § 9 Abs. 2 | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
+| § 9 Abs. 3 | 18.11.2008 | 01.01.2009 | geändert | GS 36.1167 |
 
-Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 20. Mai 1999
-SG 111.100
-SG 153.100
-SG 257.900
-GS 29.276, SGS 100
-GS 31.186, SGS 252.11
-SR 312.5
-
-63 - 1.9.1999
-
-Gemeinsame Kommission
-
-§4
-Auftrag, Konstituierung
-1
-Die Kantone setzen eine gemeinsame Kommission ein, welche die Einführung
-und Anwendung des Opferhilfegesetzes begleitet und überwacht.
-2
-In die gemeinsame Kommission bestellt jeder Kanton 3 Vertreterinnen und
-Vertreter spezifischer Organisationen sowie Fachleute im Bereich der Opferhilfe
-im besonderen und auf psychosozialem und juristischem Gebiet im allgemeinen.
-Mindestens die Hälfte der Mitglieder sollen weiblichen Geschlechts sein.
-3
-Den Vorsitz der Kommission hat alle zwei Jahre abwechselnd ein Vertreter oder
-eine Vertreterin eines der beiden Kantone. Im übrigen konstituiert sich die Kommission selbst.
-§5
-Aufgaben
-Die Kommission hat insbesondere folgende Aufgaben:
-a. ständige Evaluation des Bereichs Opferhilfe in Verbindung mit den damit
-befassten Institutionen und jährliche Berichterstattung an die Justiz-, Polizeiund Militärdirektion Basel-Landschaft und an das Justizdepartement Basel-Stadt zuhanden der Kantonsregierungen,
-b. Planung, Koordination und Begleitung der Beratungstätigkeit sowie Aufsicht
-über die Beratungsstellen,
-c. Ausarbeitung von Richtlinien für die Beratungstätigkeit und für finanzielle
-Belange,
-d. Erteilen von Kostengutsprachen um weitere Hilfe gemäss Artikel 3 Absatz 4
-OHG im Auftrag der Kantone,
-e. Öffentlichkeitsarbeit in Zusammenarbeit mit den im Bereich der Opferhilfe
-tätigen Institutionen und Personen,
-f. finanzielle Kontrolle der Beratungsstellen und Genehmigung der Budgets und
-Jahresrechnungen.
-
-252.111
-
-3
-C.
-
-Rechtsmittel
-
-§6
-Verwaltungsgericht
-1
-Gegen Entscheide der Kommission gemäss § 5 lit. d dieses Vertrags kann das
-Opfer innert 10 Tagen ab Zustellung schriftlich und begründet wie folgt Beschwerde erheben:
-a. bei Wohnsitz in einem der beiden Kantone beim Verwaltungsgericht dieses
-Kantons;
-b. bei Wohnsitz ausserhalb, aber Tatort in einem der beiden Kantone beim
-Verwaltungsgericht dieses Kantons;
-c. in allen übrigen Fällen beim Verwaltungsgericht am Sitz der ersuchenden
-Beratungsstelle.
-2
-
-Auf begründetes Gesuch hin kann die Frist zur Einreichung der Beschwerdebegründung erstreckt werden.
-3
-Das Verfahren richtet sich nach den Bestimmungen über die Verwaltungsgerichtsbarkeit des befassten Kantons.
-
-D.
-
-F.
-
-Dauer
-
-§ 10
-Geltungsdauer, Abänderung und Kündigung
-Dieser Vertrag gilt unbeschränkt. Er kann unter Einhaltung einer Kündigungsfrist
-von einem halben Jahr auf die Mitte oder auf das Ende eines Kalenderjahres
-schriftlich gekündigt werden. Schriftliche Abänderungen im gegenseitigen Einvernehmen sind jederzeit möglich.
-
-G.
-
-Streiterledigung
-
-§ 11
-Schiedsgericht
-1
-Streitigkeiten zwischen den Kantonen aus diesem Vertrag sollen möglichst
-unter Ausschluss des Rechtsweges beigelegt werden.
-2
-Ist eine Verständigung nicht möglich, so entscheidet abschliessend als Schiedsgericht das Verwaltungsgericht desjenigen Kantons, der zum Zeitpunkt der
-Anrufung des Gerichts den Vorsitz der gemeinsamen Kommission nicht inne hat.
-
-Geschäftsverkehr, Aktuariat
-H.
-
-§7
-Vorsitzender Kanton
-Den Geschäftsverkehr zwischen Kantonen, Kommission und den Beratungs- und
-Fachstellen besorgt der den Vorsitz innehabende Kanton.
-§8
-Geschäftsführende Stelle
-Die beiden Kantone stellen der Kommission zur Wahrnehmung ihrer Aufgaben
-Stellenpensen von je 30% zur Verfügung.
-
-E.
-
-252.111
-
-4
-
-Übergangsbestimmung
-
-§ 12
-Vertragsgenehmigung
-Der Abschluss des vorliegenden Vertrages durch den Regierungsrat des Kantons
-Basel-Stadt erfolgt unter dem Vorbehalt der Genehmigung durch den Grossen
-Rat1 .
-§ 13
-Inkrafttreten
-Dieser Vertrag wird per 1. Januar 1999 wirksam und ersetzt den bestehenden
-Vertrag vom 13. Februar / 23. Januar 1996 2 .
-
-Finanzierung
-
-§9
-Kostenverteilung
-1
-Die Kantone tragen die aus dem Vollzug des OHG anfallenden Kosten unter
-Vorbehalt von Absatz 2 und 3 dieser Bestimmung je zur Hälfte.
-2
-Die Kosten der weiteren Hilfe gemäss Artikel 3 Absatz 4 Satz 2 OHG trägt unter
-Vorbehalt von Absatz 3 dieser Bestimmung der nach Artikel 11 OHG zuständige
-Kanton.
-3
-Wurde die Tat in keinem der beiden Kantone, tragen die Kantone die Kosten der
-weiteren Hilfe gemäss Artikel 3 Absatz 4 Satz 2 OHG je zur Hälfte.
-1
-2
-
-63 - 1.9.1999
-
-Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 20. Mai 1999
-GS 32.439, SGS 252.111
+[^1]: GS 29.276, SGS 100
+[^2]: GS 31.186, SGS 252.11
+[^3]: SR 312.5
+[^4]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 20. Mai 1999
+[^5]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 20. Mai 1999
+[^6]: GS 32.439, SGS 252.111
