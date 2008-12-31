@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.104"
 title: "Beschluss betreffend den Gebührentarif der kantonalen Steuerverwaltung"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/97317/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19130"
 format: "pdf"
 ---
@@ -13,135 +13,69 @@ format: "pdf"
 -1-
 
 Arrêté
-fixant les émoluments
-du Service cantonal des contributions
-du 5 juillet 1995
-_______________________________________________________________
+fixant les émoluments du Service cantonal des
+contributions
+du 22 avril 2009
 Le Conseil d'Etat du canton du Valais
-vu l'article 88 de la loi du 6 octobre 1976 sur la procédure et la juridiction
-administratives;
-vu le décret du 17 novembre 1977 fixant le tarif des frais et dépens en matière
-administrative;
-vu l'article 42 de l'ordonnance d'exécution du 25 août 1976 de la loi fiscale du
-10 mars 1976;
-sur la proposition du Département des finances,
+vu les articles 138bis et 166bis de la loi fiscale du 10 mars 1976;
+sur la proposition du Département des finances, des institutions et de la
+sécurité,
 arrête:
-
-Article premier
+Art. 1
 Les émoluments et le prix des documents perçus par le Service cantonal des
-contributions sont fixés comme il suit :
-Art. 21,2
+contributions sont fixés comme il suit:
+Art. 2
+1
 Le montant des émoluments administratifs est le suivant:
-Fr.
-a) pour le traitement d'une demande individuelle de
-prolongation de délai
-b) abrogé
-c) pour des décisions et des avis préalables
-d) pour chaque sommation chargée
-e) pour chaque introduction d'une poursuite
-f) pour chaque délai de paiement à partir d'un montant
-de 2000 francs
-g) pour les décisions de remise partielle ou défavorable à partir d'un montant de 1000 francs
-h) pour des renseignements juridiques, par heure de
-travail
-i) pour des travaux administratifs exceptionnels, par
-heure de travail
-j) pour des recherches, par heure de travail
-k) pour chaque exonération fiscale
-
-20.–
-de 200.– à 2000.–
-20.–
-30.–
-de
-
-30.– à
-
-100.–
-
-de
-
-50.– à
-
-500.–
-
-de
-
-80.– à
-
-150.–
-
-de
-
-60.– à
-
-120.–
-20.–
-de 200.– à 10 000.–
-
-642.104
--2Art. 3
+a) pour le traitement d'une demande individuelle de prolongation de délai 20
+francs;
+b) pour des décisions et des avis préalables de 200 à 2'000 francs;
+c) pour chaque sommation 20 francs;
+d) pour chaque introduction d'une poursuite 30 francs;
+e) pour chaque délai de paiement à partir d'un montant de 2'000 francs de 30
+à 100 francs;
+f) pour les décisions de remise partielle ou défavorable à partir d'un montant
+de 1'000 francs de 50 à 500 francs;
+g) pour des renseignements juridiques, par heure de travail de 80 à 150
+francs;
+h) pour des travaux administratifs exceptionnels, par heure de travail de 60 à
+120 francs;
+i) pour des recherches, par heure de travail 20 francs.
+2
+Les émoluments pour les demandes individuelles de délais et pour les
+sommations peuvent être facturés sur le bordereau d'impôt cantonal de l'année
+fiscale concernée.
+Art. 3
 Le montant des émoluments de chancellerie est le suivant:
-a) photocopie de la déclaration
-b) photocopie annexe isolée
-c) photocopie par page
-d) photocopie certifiée conforme, en sus
-e) attestation de type fiscal
-
-10 francs
-5 francs
-1 francs
-5 francs
-20 francs
-
+a) photocopie de la déclaration dix francs;
+b) photocopie annexe isolée cinq francs;
+c) photocopie par page un francs;
+d) photocopie certifiée conforme, en sus cinq francs;
+e) attestation de type fiscal 20 francs.
 Art. 4
 Le prix des documents supplémentaires est le suivant:
-a) déclaration originale complète
-b) déclaration copie complète
-c) déclaration hors canton
-d) annexes (agriculteurs, etc.)
-e) certificat de salaire, état des dettes, détails des loyers
-f) guide
-g) étiquettes pour les communes, par adresse
 
-2 francs
-2 francs
-2 francs
-2 francs
-0,20 francs
-2 francs
-0,20 francs
-
-Art. 51
-L’émolument donnant droit à une autorisation annuelle pour une demande
-collective de délai (accès par internet) pour le dépôt de la déclaration d’impôts
-des personnes physiques et des personnes morales est fixé à 250 francs.
-L’émolument annuel couvre les 50 premières demandes de délai. Pour les
-demandes supplémentaires, il est perçu par contribuable un émolument de
-cinq francs.
-Art. 6
-Le présent arrêté entre en vigueur dès sa publication au Bulletin officiel.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 5 juillet 1995.
-Le président du Conseil d'Etat: Bernard Bornet
-Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
-A fixant les émoluments du Service cantonal
-des contributions du 5 juillet 1995
+642.104
+-2a) déclaration originale complète deux francs;
+b) déclaration copie complète deux francs;
+c) déclaration hors canton deux francs;
+d) annexes (agriculteurs, etc.) deux francs;
+e) certificat de salaire, état des dettes, détails des loyers 20 centimes;
+f) guide deux francs;
+g) étiquettes pour les communes, par adresse 20 centimes.
+Art. 5
 1
-Modification du 19 novembre 2003: n.t.: art. 2,
-5
+L'émolument donnant droit à une autorisation annuelle pour une demande
+collective de délai (accès par internet) pour le dépôt de la déclaration d'impôts
+des personnes physiques et des personnes morales est fixé à 250 francs.
 2
-Modification du 7 février 2007: n.t.: art. 2
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+L'émolument annuel couvre les 50 premières demandes de délais. Pour les
+demandes supplémentaires et les demandes de prolongation de délai par
+internet, il est perçu par contribuable un émolument de cinq francs.
+Art. 6
+Le présent arrêté entre en vigueur au 1er janvier 2009.
+Ainsi arrêté en Conseil d'Etat, à Sion, le 22 avril 2009.
+Le président du Conseil d'Etat: Jean-Michel Cina
+Le chancelier d'Etat: Henri v. Roten
 
-Publication
-
-Entrée
-en vigueur
-
-RO/VS 1995, 151
-BO No 49/2003
-BO No 9/2007
-
-1.1.2004
-1.2.2007
+Powered by TCPDF (www.tcpdf.org)
