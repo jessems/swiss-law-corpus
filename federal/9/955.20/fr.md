@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/381"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 20 août 2002 sur l'activité d'intermédiaire financier exercée à titre professionnel au sens de la loi sur le blanchiment d'argent (OAIF-FINMA)"
 short: "OAIF-FINMA"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20060501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
+de l’Autorité fédérale de surveillance des marchés
+financiers sur l’activité d’intermédiaire financier
+exercée à titre professionnel au sens de la loi
+sur le blanchiment d’argent
 
 955.20
 
-de l’Autorité de contrôle en matière de lutte contre le blanchiment
-d’argent concernant l’activité d’intermédiaire financier dans le secteur
-non bancaire exercée à titre professionnel
-(OAP-LBA)
-du 20 août 2002 (Etat le 25 avril 2006)
+(OAIF-FINMA)1
+du 20 août 2002 (Etat le 1er janvier 2009)
 
-L’Autorité de contrôle en matière de lutte contre le blanchiment d’argent
-(autorité de contrôle),
-vu l’art. 41 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1,
+L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
+vu l’art. 41 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)3, 4
 arrête:
 
 Section 1
@@ -50,9 +50,31 @@ a.
 
 activités assujetties: une ou plusieurs activités au sens de l’art. 2, al. 3, LBA.
 
+RO 2002 2687
+1
+Nouvelle teneur selon le ch. I 6 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+2
+Nouvelle teneur selon le ch. I 6 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+3
+RS 955.0
+4
+Nouvelle teneur selon le ch. I 6 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+1
+
+955.20
+
+Blanchiment d'argent
+
 b.
 
-produit: l’ensemble du chiffre d’affaires résultant des ventes et des prestations de services au sens de l’art. 663, al. 2, du code des obligations2 provenant d’activités assujetties. Est déterminant le produit brut sans réductions
+produit: l’ensemble du chiffre d’affaires résultant des ventes et des prestations de services au sens de l’art. 663, al. 2, du code des obligations5 provenant d’activités assujetties. Est déterminant le produit brut sans réductions
 sur ventes et prestations de services.
 
 c.
@@ -65,22 +87,10 @@ d.
 relations d’affaires durables: relations d’affaires qui ne se limitent pas à
 l’exécution d’activités assujetties uniques.
 
-RO 2002 2687
-1
-RS 955.0
-2
-RS 220
-
-1
-
-955.20
-
-Blanchiment d'argent
-
-e.3 personnes proches: les parents et alliés en ligne directe, les parents en ligne
+e.6 personnes proches: les parents et alliés en ligne directe, les parents en ligne
 collatérale jusqu’au troisième degré, les conjoints (même divorcés), les partenaires enregistrés, les cohéritiers jusqu’à la clôture du partage successoral
-et les appelés et substituts du légataire au sens de l’art. 488 du code civil4;
-f.5
+et les appelés et substituts du légataire au sens de l’art. 488 du code civil7;
+f.8
 
 produit des opérations de crédit: toutes les entrées de fonds liées aux opérations de crédit après déduction des montants destinés au remboursement du
 crédit.
@@ -114,7 +124,26 @@ Montant des valeurs patrimoniales appartenant à des tiers
 Agit à titre professionnel quiconque, dans le cadre d’affaires durables, a un pouvoir
 de disposition sur des valeurs patrimoniales appartenant à des tiers dont le montant
 dépasse cinq millions de francs à un moment donné.
+
+5
+6
+7
+8
+
+2
+
+RS 220
+Nouvelle teneur selon le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur
+depuis le 1er mai 2006 (RO 2006 1359).
+RS 210
+Introduite par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
+le 1er mai 2006 (RO 2006 1359).
+
+Activité d'intermédiaire financier exercée à titre professionnel
+
 Art. 7
+
+955.20
 
 Transactions
 
@@ -125,13 +154,6 @@ année civile.
 2 Dans les cas de relations d’affaires durables, les transactions suivantes ne sont pas
 
 prises en compte:
-
-3
-4
-5
-
-2
-
 a.
 
 l’entrée de valeurs patrimoniales;
@@ -139,17 +161,6 @@ l’entrée de valeurs patrimoniales;
 b.
 
 les réinvestissements à l’intérieur du même dépôt.
-
-Nouvelle teneur selon le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur
-depuis le 1er mai 2006 (RO 2006 1359).
-RS 210
-Introduite par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
-le 1er mai 2006 (RO 2006 1359).
-
-Activité d'intermédiaire financier dans le secteur non bancaire exercée
-à titre professionnel
-
-955.20
 
 3 Pour les contrats bilatéraux, seule la contre-prestation fournie par le cocontractant
 
@@ -161,7 +172,7 @@ Activité de change à titre accessoire
 Quiconque exerce une activité de change à titre accessoire à côté d’une activité principale en-dehors du secteur financier agit toujours à titre professionnel lorsqu’il
 effectue ou est disposé à effectuer une ou plusieurs opérations de change liées entre
 elles pour un montant supérieur à 5000 francs.
-Art. 96
+Art. 99
 Art. 10
 
 Activités pour des personnes proches
@@ -169,12 +180,16 @@ Activités pour des personnes proches
 Les activités assujetties exercées pour des personnes proches ne sont prises en
 compte lorsqu’il s’agit de déterminer si l’activité est exercée à titre professionnel
 que si un produit répondant au critère de l’art. 4, al. 1, est réalisé de la sorte.
-Art. 10a7
+Art. 10a10
 
 Opérations de crédit
 
 Les opérations de crédit au sens de l’art. 2, al. 3, let. a, LBA ne sont effectuées à titre
 professionnel que si:
+
+9
+10
+
 a.
 
 le produit réalisé est supérieur à 250 000 francs durant une année civile;
@@ -183,6 +198,17 @@ b.
 
 le volume des crédits octroyés dépasse cinq millions de francs à un moment
 donné.
+
+Abrogé par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, avec effet au
+1er mai 2006 (RO 2006 1359).
+Introduit par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
+le 1er mai 2006 (RO 2006 1359).
+
+3
+
+955.20
+
+Blanchiment d'argent
 
 Section 3
 
@@ -202,26 +228,12 @@ respecter immédiatement les obligations de diligence selon le chap. 2 LBA;
 b.
 
 dans un délai de deux mois, avoir obtenu l’affiliation à un organisme d’autorégulation ou avoir déposé une demande d’autorisation d’exercer l’activité
-auprès de l’autorité de contrôle.
+auprès de la FINMA11.
 
 2 Tant qu’ils ne sont pas affiliés à un organisme d’autorégulation ou que l’auto-
 
-risation n’a pas été octroyée par l’autorité de contrôle, les intermédiaires financiers
-au sens de l’al. 1 ont l’interdiction:
-6
-7
-
-Abrogé par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, avec effet au
-1er mai 2006 (RO 2006 1359).
-Introduit par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
-le 1er mai 2006 (RO 2006 1359).
-
-3
-
-955.20
-
-Blanchiment d'argent
-
+risation n’a pas été octroyée par la FINMA, les intermédiaires financiers au sens de
+l’al. 1 ont l’interdiction:
 a.
 
 d’établir de nouvelles relations d’affaires assujetties;
@@ -237,4 +249,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 septembre 2002.
 
+11
+
 4
+
+Nouvelle expression selon le ch. I 6 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
