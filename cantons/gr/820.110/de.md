@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41334/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -34,9 +34,8 @@ Art.
 
 Abschluss von Verträgen
 
-1
+1 Die Regierung, das Departement und die Fachstelle sind berechtigt, in ihren Zuständigkeitsbereichen Verträge mit
 
-Die Regierung, das Departement und die Fachstelle sind berechtigt, in ihren Zuständigkeitsbereichen Verträge mit
 Privaten und öffentlich-rechtlichen Körperschaften zur Auslagerung von Vollzugsaufgaben abzuschliessen.
 2 Die Regierung, das Departement und die Fachstelle können mit Unternehmen oder Branchenverbänden
 
@@ -305,7 +304,7 @@ Art.
 
 Getränkeverpackungen
 
-Das Amt für Lebensmittelsicherheit und Tiergesundheit vollzieht die Artikel 4 - 6 der Verordnung über
+Das Amt für Lebensmittelsicherheit und Tiergesundheit vollzieht die Artikel 4–6 der Verordnung über
 Getränkeverpackungen.
 Art.
 
@@ -469,7 +468,9 @@ Verbrennungsanlage, sofern der Ferntransport per Bahn erfolgte.
 
 Rangiergebühren, Umlad von der Rhätischen Bahn auf die Schweizerischen Bundesbahnen und Rücktransport der
 leeren Container.
-3 Die Regierung entscheidet auf Gesuch hin über die Anrechenbarkeit von Bahnferntransportkosten ab weiteren
+3
+
+11 Das Departement entscheidet auf Gesuch hin über die Anrechenbarkeit von Bahnferntransportkosten ab weiteren
 
 Umschlagstationen.
 4 Die Kosten für das Auf- und das Abladen der Siedlungsabfälle bei den Umschlagstationen und bei den
@@ -532,7 +533,6 @@ Teilzahlung von 80 Prozent der mutmasslichen Beiträge.
 3 Die Fachstelle zahlt die Beiträge gemäss Schlussabrechnung bis spätestens Ende Juni des folgenden Kalenderjahres
 
 aus.
-
 4 Übersteigen die mutmasslichen Kantonsbeiträge die durch den Grossen Rat im Rahmen des Voranschlages
 
 bereitgestellten Mittel, wird der Beitragssatz gemäss Absatz 1 für das laufende Jahr entsprechend reduziert.
@@ -561,44 +561,33 @@ Abstufung nach Finanzkraft, Zuständigkeit, Beitragsverfahren
 Finanzkraft der Gemeinden wie folgt abgestuft:
 Finanzkraftgruppe 1:
 
-8
-
-Prozent
+8 Prozent
 
 Finanzkraftgruppe 2:
 
-16
-
-Prozent
+16 Prozent
 
 Finanzkraftgruppe 3:
 
-24
-
-Prozent
+24 Prozent
 
 Finanzkraftgruppe 4:
 
-32
-
-Prozent
+32 Prozent
 
 Finanzkraftgruppe 5:
 
-40
+40 Prozent
 
-Prozent
+2 Zuständigkeit und Beitragsverfahren richten sich nach den Artikeln 16–20 der Beitragsverordnung.
 
-2 Zuständigkeit und Beitragsverfahren richten sich nach den Artikeln
-
-16 - 20 der Beitragsverordnung.
 VI.
 Art.
 
 Verfahren: Anhörung, Zustimmung, Bewilligungen
 31
 
-Anhörung bei Anlagen mit nichtionisieren-den Strahlen
+Anhörung bei Anlagen mit nichtionisierenden Strahlen
 1. In der Bauzone
 
 1 Die Gemeinde stellt der Fachstelle die Baugesuchsunterlagen (einschliesslich Standortdatenblatt) für Anlagen mit
@@ -611,7 +600,7 @@ des Bundes betreffen.
 Ergebnis ihrer Beurteilung der Gemeinde mit; wenn nötig beantragt sie Auflagen und Bedingungen.
 Art.
 
-32 11
+32 12
 
 2. Ausserhalb der Bauzone
 
@@ -630,7 +619,7 @@ Zustimmung zur Baubewilligung
 
 1 Bedarf die Erteilung einer kommunalen Baubewilligung der Zustimmung der Fachstelle (Artikel 13 Absatz 1, Artikel 25
 
-Abs. 2, Artikel 42 Absatz 2, Artikel 48 Abs. 1 und Artikel 52 Absatz 2 KUSG 12 ), stellt die Gemeinde der Fachstelle die
+Abs. 2, Artikel 42 Absatz 2, Artikel 48 Abs. 1 und Artikel 52 Absatz 2 KUSG 13 ), stellt die Gemeinde der Fachstelle die
 Baugesuchsunterlagen sowie die weiteren erforderlichen Unterlagen nach Gesuchseingang zu. Vorbehalten ist
 Artikel 22.
 2 Allfällige Einsprachen gegen das Vorhaben sind der Fachstelle ebenfalls zuzustellen, sofern sie die Anwendung der
@@ -638,7 +627,7 @@ Artikel 22.
 Umweltschutz- oder der Gewässerschutzgesetzgebung des Bundes betreffen.
 3
 
-13 Ist zusätzlich eine BAB-Verfügung notwendig, sind die Unterlagen über das Amt für Raumentwicklung einzureichen.
+14 Ist zusätzlich eine BAB-Verfügung notwendig, sind die Unterlagen über das Amt für Raumentwicklung einzureichen.
 
 Art.
 
@@ -668,7 +657,7 @@ der Gemeinde einzureichen.
 2 Das Verfahren für die Erteilung der Bewilligung richtet sich nach den Vorschriften für die Erteilung von
 
 gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der
-kantonalen Gewässerschutzverordnung 14 .
+kantonalen Gewässerschutzverordnung 15 .
 Art.
 
 36
@@ -726,7 +715,7 @@ In-Kraft-Treten
 
 1 Diese Verordnung tritt mit dem Einführungsgesetz zum Bundesgesetz über den Umweltschutz (Kantonales
 
-Umweltschutzgesetz, KUSG) vom 2. Dezember 2001 15 in Kraft 16 .
+Umweltschutzgesetz, KUSG) vom 2. Dezember 2001 16 in Kraft 17 .
 Anhang 1: Gewerbe- und Industrieanlagen (Art. 4 Abs. 1 Lit. f)
 Die nachfolgende Aufzählung ist nicht abschliessend. Weitere Anlagen, von denen Emissionen in ähnlicher Art und
 ähnlichem Umfang zu erwarten sind, bedürfen ebenfalls der Zustimmung der Fachstelle und sind dieser ebenfalls zu
@@ -762,8 +751,8 @@ Pulverbeschichtungswerk
 Spritzgusswerk
 Anlage zur Herstellung von Kunststoffen oder Gummiwaren
 
-Abbau und Verarbeitung von Steinen
-und Erden
+Abbau und Verarbeitung von
+Steinen und Erden
 
 Steinbruch
 Kieswerk
@@ -791,7 +780,8 @@ Grössere Baustellen
 Energie
 
 Anlagen zur Herstellung von Biogas, Klärgas und dgl.
-Anlagen zur energetische Nutzung von Biogas, Klärgas und dgl.
+Anlagen zur energetische Nutzung von Biogas, Klärgas und
+dgl.
 
 Abfallentsorgung
 
@@ -799,7 +789,8 @@ Abfallverbrennungsanlage
 
 Handel
 
-Anlagen zum Handel mit Heizöl, Diesel, Benzin oder Flüssiggas
+Anlagen zum Handel mit Heizöl, Diesel, Benzin oder
+Flüssiggas
 Tankstelle
 Anlagen für den Umschlag staubende Güter
 
@@ -867,24 +858,29 @@ SR 814.680
 
 11
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4301; am 1. Januar 2007 in Kraft getreten
+Fassung gemäss Art. 1 Ziff. 19 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 12
 
-BR 820.100
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4301; am 1. Januar 2007 in Kraft getreten
 
 13
 
-Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
+BR 820.100
 
 14
 
-BR 815.200
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4302; am 1. Januar 2007 in Kraft getreten
 
 15
 
-BR 820.100
+BR 815.200
 
 16
+
+BR 820.100
+
+17
 
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt.
