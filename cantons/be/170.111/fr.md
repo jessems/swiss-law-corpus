@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122625/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -424,10 +424,10 @@ l'approbation cantonale, l'autorité d'approbation informe la commune sans retar
 2 Les recours contre des règlements soumis à l'approbation cantonale sont traités dans le cadre de la
 
 procédure d'approbation.
-3 Le Conseil-exécutif connaît des recours contre les décisions de l'autorité d'approbation. Les
+3 Les décisions de l’autorité d’approbation sont susceptibles de recours conformément aux dispositions de
 
-compétences particulières prévues par la loi sur la procédure et la juridiction administratives [RSB 155.21]
-sont réservées.
+la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] et de la loi sur
+les communes. [Teneur du 29. 10. 2008]
 Art. 44
 Effets juridiques des actes législatifs
 1 Les communes fixent la date de l'entrée en vigueur de leurs actes législatifs.
@@ -1701,7 +1701,9 @@ Les actes législatifs suivants sont modifiés:
 2. Ordonnance du 19 juillet 1972 concernant le séjour et l'établissement des étrangers [RSB
 122.21]
 
-3. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [RSB 432.211.1]
+3. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée par O du 28. 5. 2008 sur
+l'école obligatoire (OEO); RSB 432.211.1]
+
 Art. 151
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -1743,3 +1745,6 @@ entreprises communales (art. 95, al. 2) ainsi qu'au registre devant être tenu p
 s'appliquent pour la première fois à la reddition du compte annuel de 2006.
 26.4.2006 O
 ROB 06–51; en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009

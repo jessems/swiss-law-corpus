@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122625/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -423,9 +423,10 @@ Gemeinde davon unverzüglich Kenntnis.
 2 Beschwerden gegen genehmigungspflichtige Reglemente werden im Genehmigungsverfahren
 
 behandelt.
-3 Beschwerden gegen Verfügungen der Genehmigungbehörde behandelt der Regierungsrat. Vorbehalten
+3 Gegen Verfügungen der Genehmigungsbehörden kann nach den Bestimmungen des Gesetzes vom 23.
 
-bleiben besondere Zuständigkeiten gemäss dem Gesetz über die Verwaltungsrechtspflege [BSG 155.21].
+Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) und des Gemeindegesetzes
+Beschwerde geführt werden. [Fassung vom 29. 10. 2008] .
 Art. 44
 Rechtswirkungen von Erlassen
 1 Die Gemeinden bestimmen den Zeitpunkt des Inkrafttretens ihrer Erlasse.
@@ -457,8 +458,8 @@ Art. 46
 Änderung und Aufhebung von Vorschriften
 Gemeindevorschriften werden im gleichen Verfahren geändert oder aufgehoben wie sie erlassen werden.
 Art. 47
-Zugang zu Erlassen
 
+Zugang zu Erlassen
 Die nachgeführten Erlasse können bei der Gemeinde bezogen werden; sie kann dafür kostendeckende
 Gebühren erheben.
 Art. 48
@@ -513,8 +514,8 @@ Hauptverfahren zurückziehen. Diesfalls wird die Bussenverfügung der Gemeinde r
 
 aufzuerlegen.
 Art. 55
-5. Vollzug
 
+5. Vollzug
 1 Die rechtskräftige Busse ist innert 30 Tagen an die Gemeinde zu bezahlen.
 2 Wird die Busse nicht innert Frist bezahlt, überweist die Gemeinde die Bussenverfügung dem
 
@@ -671,9 +672,9 @@ Kleinstkörperschaften
 
 Burgergemeinden und burgerliche Korporationen, Gemeindeverbände und Schwellenkorporationen, deren
 Bestandesrechnung eine Bilanzsumme von weniger als 1 000 000 Franken oder deren Laufende
+
 Rechnung einen Umsatz von weniger als 100 000 Franken aufweisen. Massgebend ist dabei je der
 Durchschnitt der drei vorangehenden Rechnungsjahre.
-
 Art. 65
 Finanzplan bei Bilanzfehlbeträgen
 1 Budgetiert eine Gemeinde einen Bilanzfehlbetrag oder weist sie einen solchen in der Jahresrechnung
@@ -750,9 +751,9 @@ Gemeindesteuern bzw. der Kirchensteuern sind gemeinsam zu beschliessen.
 
 Regierungsstatthalter zuhanden des Amtes für Gemeinden und Raumordnung über das weitere Vorgehen.
 Art. 69
+
 Zeitliche Bindung
 1 Die im Voranschlag beschlossenen Ausgaben erfolgen im betreffenden Jahr.
-
 2 Im Finanzhaushaltsjahr nicht verwendete Voranschlagskredite verfallen.
 
 Art. 70
@@ -817,8 +818,8 @@ die Aufteilung aufgrund der Baukostenabrechnung oder nach umbautem Raum erfolgt 
 nachweisbar ist.
 
 Art. 76
-Passiven
 
+Passiven
 Die Passiven werden gebildet aus
 a
 
@@ -893,8 +894,8 @@ Wiederbeschaffungswerte und Einlagen in die Spezialfinanzierung Abwasser.
 
 2.5 Bewertungsgrundsätze und Abschreibungen
 Art. 81
-Finanzvermögen
 
+Finanzvermögen
 1 Das Finanzvermögen wird zu seinem Beschaffungs- oder Herstellungswert bilanziert.
 2 Es ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
 3 Ist der Verkehrswert höher als die Gestehungskosten, wird nicht aufgewertet. Gewinne werden erst
@@ -961,7 +962,6 @@ nicht zu verzinsen.
 3 Die Einlage in diese Spezialfinanzierung muss bei der Übertragung des Verwaltungsvermögens
 
 erfolgen, um die Aufwertung zu neutralisieren.
-
 4 Beim Verkauf oder Teilverkauf der Beteiligung kann der Gemeinderat Entnahmen aus der
 
 Spezialfinanzierung vornehmen oder diese auflösen, wenn dadurch die entsprechende öffentliche Aufgabe
@@ -1030,8 +1030,8 @@ Art. 91
 Mehrwertsteuer
 Unterliegen von den Gemeinden vereinnahmte Entgelte der Mehrwertsteuer, ist diese zusätzlich zu den
 erhobenen Gebühren, Beiträgen oder sonstigen Abgaben geschuldet, soweit die Gemeinden keine eigene
-Regelung treffen.
 
+Regelung treffen.
 2.8 Zweckbestimmte Zuwendungen Dritter (verwaltete unselbständige Stiftungen)
 Art. 92
 Grundsatz
@@ -1194,7 +1194,6 @@ Gebundene Ausgaben
 
 Modalitäten kein Entscheidungsspielraum besteht.
 2 Der Gemeinderat beschliesst gebundene Ausgaben.
-
 3 Ein Beschluss über einen gebundenen Verpflichtungskredit ist gemäss Artikel 34 zu veröffentlichen,
 
 wenn er die ordentliche Kreditzuständigkeit des Gemeinderates für neue Ausgaben übersteigt.
@@ -1680,7 +1679,9 @@ Folgende Erlasse werden geändert:
 2. Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [BSG
 122.21]
 
-3. Volksschulverordnung (VSV) vom 4. August 1993 [BSG 432.211.1]
+3. Volksschulverordnung (VSV) vom 4. August 1993 [Aufgehoben durch Volksschulverordnung
+vom 28. 5. 2008, BSG 432.211.1]
+
 Art. 151
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -1723,3 +1724,5 @@ Gemeindeunternehmen (Art. 95 Abs. 2) sowie über das zu führende Verzeichnis (A
 Anwendung für die Ablage der Jahresrechnung 2006.
 26.4.2006 V
 BAG 06–51, in Kraft am 1. 1. 2007
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
