@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108327/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 77
 2)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 153.2
 § 31)
@@ -119,9 +119,9 @@ Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 3. Ambulante Psychiatrische Dienste5)
 4. Gesundheitsamt
 5. … 5)
-6. Amt für Lebensmittelkontrolle
+6. Amt für Verbraucherschutz6)
 7. Rettungsdienst
-8. Veterinäramt
+8. … 7)
 2
 … 5)
 §8
@@ -131,7 +131,6 @@ Die Finanzdirektion gliedert sich in folgende Ämter:
 1. Direktionssekretariat
 2. Finanzverwaltung
 3. Steuerverwaltung
-
 Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
 Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
 Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
@@ -140,12 +139,16 @@ Aufgehoben durch Änderung vom 26. Sept. 2006.
 5)
 Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am
 1. Jan. 2004.
+6)
+Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
+7)
+Aufgehoben durch Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
 1)
 2)
 3)
 
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2009 – 6
 
 153.2
 4. Personalamt
