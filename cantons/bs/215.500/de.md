@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.500"
 title: "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2004-11-14"
-source: "https://www.lexfind.ch/tolv/14409/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3450"
 format: "pdf"
 ---
@@ -45,31 +45,31 @@ Kantonale Pachtzinskommission
 Beisitzern bestehende Kantonale Pachtzinskommission.
 2
 Die Kanzleiarbeiten der Kantonalen Pachtzinskommission sind vom
-Departementssekretariat des Wirtschafts- und Sozialdepartements zu
-erledigen.3)
+Generalsekretariat des Departements für Wirtschaft, Soziales und Umwelt zu erledigen.3)
 
 1)
+2)
+3)
 
 Vom BR genehmigt am 6. 2. 1987.
 SR 221.213.2.
-3)
-§ 3 Abs. 2 in der Fassung des RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
-2)
+§ 3 Abs. 2 in der Fassung des RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004) und
+geändert durch § 3 Ziff. 27 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit
+1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 1. 2005 69
+1. 1. 2009 81
 
 215.500
 
 Obligationenrecht
 
 Einspracheberechtigte Behörde
-§ 4. Die zuständige Behörde am Ort des Grundstückes ist berechtigt,
-Einsprache zu erheben
-a) gegen Zupacht (Art. 33 LPG);4)
+§ 4.4) Die zuständige Behörde am Ort des Grundstückes ist berechtigt, Einsprache zu erheben
+a) gegen Zupacht (Art. 33 LPG);
 b) gegen Pachtzinse für Einzelgrundstücke (Art. 43 und 44 LPG).
 2
-Als zuständige Behörde gilt in den Landgemeinden der Gemeinderat, in der Stadt Basel das Wirtschafts- und Sozialdepartement.
+Als zuständige Behörde gilt in den Gemeinden Bettingen und Riehen der Gemeinderat, in der Stadt Basel das Departement für Wirtschaft, Soziales und Umwelt.
 Beschwerdeverfahren
 § 5. Gegen Verfügungen der Kantonalen Pachtzinskommission kann
 innert 30 Tagen schriftlich begründete Beschwerde bei der Staatlichen
@@ -100,7 +100,8 @@ Inkrafttreten, Genehmigung
 Sie bedarf der Genehmigung durch den Bundesrat.5)
 
 § 4 Abs. 1 lit. a in der Fassung des RRB vom 21. 12. 2004 (wirksam seit 14. 11.
-2004, publiziert am 24. 12. 2004).
+2004, publiziert am 24. 12. 2004); Abs. 2 in der Fassung von § 3 Ziff. 27 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
+SG 153.110).
 5)
 Vom BR genehmigt am 6. 2. 1987. Wirksam seit 22. 3. 1987.
 
