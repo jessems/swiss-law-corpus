@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.41"
 title: "CODE rural et foncier"
 lang: "fr"
-version: "2004-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/78d95330-3f84-43c3-b22f-01d5aa18f55a/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dbd3200a-bc32-44f2-bf3f-9c8ddd665eed/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19517"
 format: "portal-html"
 ---
@@ -277,11 +277,11 @@ décrète
 
 ###### Art. 44 c) Clôtures et pistes de ski[^3]
 
-<sup>1</sup> Lorsque des clôtures s'opposent à l'établissement d'une piste de ski d'un intérêt régional, la municipalité peut en ordonner l'enlèvement temporaire si un dommage important n'est pas à craindre pour les cultures. Quinze jours au moins avant de passer à l'exécution des travaux, elle communique sa décision au propriétaire du fonds en l'informant de son droit de recours. Le recours a effet suspensif.
+<sup>1</sup> Lorsque des clôtures s'opposent à l'établissement d'une piste de ski d'un intérêt régional, la municipalité peut en ordonner l'enlèvement temporaire si un dommage important n'est pas à craindre pour les cultures. Il n'y a pas de féries.
 
 <sup>2</sup> Les travaux d'enlèvement et de remise en état sont à la charge de la commune. Une fois les clôtures rétablies, la municipalité procède ou fait procéder à une inspection locale. Le cas échéant, elle indemnise le propriétaire des dommages subis, selon la procédure prévue à l'article 106 du présent code.
 
-<sup>3</sup> La municipalité peut, pour le même motif et sous la même réserve, s'opposer à l'établissement de nouveaux murs, clôtures ou autres obstacles analogues, que ce soit ou non en bordure d'une voie publique. Elle communique sa décision au propriétaire du fonds en l'informant de son droit de recours. Le cas échéant, elle indemnise le propriétaire du préjudice que lui cause cette mesure. Celui qui estime insuffisante l'indemnité fixée peut actionner la commune devant le juge civil, selon la procédure de l'article 106 du présent code.
+<sup>3</sup> La municipalité peut, pour le même motif et sous la même réserve, s'opposer à l'établissement de nouveaux murs, clôtures ou autres obstacles analogues, que ce soit ou non en bordure d'une voie publique. Le cas échéant, elle indemnise le propriétaire du préjudice que lui cause cette mesure. Celui qui estime insuffisante l'indemnité fixée peut actionner la commune devant le juge civil, selon la procédure de l'article 106 du présent code.
 
 <sup>4</sup> La loi sur l'aménagement du territoire et les constructions[^4] est, pour le surplus, réservée.
 
@@ -311,7 +311,7 @@ décrète
 
 <sup>1</sup> Les distances imposées aux plantations par la législation sur les routes[^6] sont réservées.
 
-<sup>2</sup> Le Conseil d'Etat peut déroger aux distances du présent code pour l'implantation de rideaux-abris destinés à protéger le sol de certaines régions contre les effets du vent.
+<sup>2</sup> Le département en charge des forêts peut déroger aux distances du présent code pour l'implantation de rideaux-abris destinés à protéger le sol de certaines régions contre les effets du vent.
 
 ###### Art. 50 Etendue de la propriété – a) Plantations mitoyennes
 
@@ -589,7 +589,7 @@ décrète
 
 <sup>1</sup> La dérivation et le comblement d'une source sont soumis à l'autorisation de la municipalité.
 
-<sup>2</sup> Le Conseil d'Etat statue dans les cas prévus aux articles 91 et 93, alinéa 2.
+<sup>2</sup> Le département en charge de la gestion des eaux du domaine public statue dans les cas prévus aux articles 91 et 93, alinéa 2.
 
 <sup>3</sup> Les autorisations exigées par la législation sur la pêche[^21] demeurent réservées.
 
@@ -611,7 +611,7 @@ décrète
 
 <sup>1</sup> L'avis d'enquête est affiché au pilier public et publié dans la «Feuille des avis officiels»; il indique de façon précise le lieu d'exécution et le but des travaux projetés.
 
-<sup>2</sup> Le Département des travaux publics est informé par écrit.
+<sup>2</sup> Le département en charge de la gestion des eaux du domaine public est informé par écrit.
 
 <sup>3</sup> Les oppositions et observations auxquelles donne lieu le projet sont déposées par écrit au greffe municipal dans le délai d'enquête.
 
@@ -623,24 +623,24 @@ décrète
 
 <sup>3</sup> A l'expiration du délai d'enquête ou à l'issue de la procédure, la municipalité statue sur la demande et les oppositions et fixe, s'il y a lieu, les conditions d'octroi de l'autorisation.
 
-###### Art. 91 f) Compétence du Conseil d'Etat[^23]
+###### Art. 91 f) Compétence du département en charge de la gestion des eaux[^23]
 
-<sup>1</sup> Le Conseil d'Etat est seul compétent pour accorder l'autorisation lorsque:
+<sup>1</sup> Le département en charge de la gestion des eaux du domaine public est seul compétent pour accorder l'autorisation lorsque :
 
-- 1. la source fournit aux habitants d'une ville, d'un village ou d'un hameau l'eau qui leur est nécessaire;
-- 2. il existe un intérêt général à conserver cette source pour alimenter un cours d'eau;
-- 3. la source constitue ou alimente un milieu naturel digne de protection;
+- 1. la source fournit aux habitants d'une ville, d'un village ou d'un hameau l'eau qui leur est nécessaire ;
+- 2. il existe un intérêt général à conserver cette source pour alimenter un cours d'eau ;
+- 3. la source constitue ou alimente un milieu naturel digne de protection ;
 - 4. la source doit être dérivée hors du territoire cantonal.
 
-<sup>2</sup> Le Conseil d'Etat statue alors sur les oppositions et les conditions de l'autorisation.
+<sup>2</sup> Il statue sur les oppositions et les conditions de l'autorisation.
 
 ###### Art. 92 g) Expropriation par l'Etat[^24]
 
-<sup>1</sup> Le Département des travaux publics peut, en vue de son utilisation dans l'intérêt public, s'opposer à la dérivation ou au comblement d'une source non encore utilisée pour un service public.
+<sup>1</sup> Le département en charge de la gestion des eaux du domaine public peut, en vue de son utilisation dans l'intérêt public, s'opposer à la dérivation ou au comblement d'une source non encore utilisée pour un service public.
 
 <sup>2</sup> Dans ce cas, la municipalité refuse l'autorisation.
 
-<sup>3</sup> Le Département des travaux publics doit entreprendre la procédure d'expropriation dans le délai d'un an dès ce refus, faute de quoi son opposition est caduque et la municipalité statue à nouveau. Il en va de même si l'expropriation est refusée.
+<sup>3</sup> Le département en charge de la gestion des eaux du domaine public doit entreprendre la procédure d'expropriation dans le délai d'un an dès ce refus, faute de quoi son opposition est caduque et la municipalité statue à nouveau. Il en va de même si l'expropriation est refusée.
 
 ###### Art. 93 h) Expropriation par la commune
 
@@ -668,7 +668,7 @@ décrète
 
 ###### Art. 97 Remise en l'état antérieur[^26]
 
-<sup>1</sup> Le Département des travaux publics ou la municipalité peuvent ordonner le rétablissement en l'état antérieur aux frais de celui qui a fait procéder sans droit à des travaux soumis à autorisation, sans préjudice de l'amende prévue à l'article 116 du présent code.
+<sup>1</sup> Le département en charge de la gestion des eaux du domaine public ou la municipalité peuvent ordonner le rétablissement en l'état antérieur aux frais de celui qui a fait procéder sans droit à des travaux soumis à autorisation, sans préjudice de l'amende prévue à l'article 116 du présent code.
 
 ## Chapitre IX Des canaux et des fossés d'écoulement
 
