@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.123.44"
 title: "Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen"
 lang: "de"
-version: "1992-12-15"
-source: "https://www.lexfind.ch/tolv/107270/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20317"
 format: "pdf"
 ---
@@ -17,11 +17,11 @@ Dekret
 und an weitere öffentliche Werke und Massnahmen
 (Grundeigentümerbeitragsdekret / GBD)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 143 Absatz 1 Buchstabe c des Baugesetzes [BSG 721.0] vom 9. Juni 1985 (BauG),
-Artikel 26 Absatz 5 und Artikel 36 Absatz 6 des Strassenbaugesetzes [BSG 732.11] vom 2. Februar 1964
-(SBG), Artikel 125 Absatz 1 des Wassernutzungsgesetzes [Aufgehoben durch Wassernutzungsgesetz vom
-13. 11. 1997; BSG 752.41] vom 3. Dezember 1950 (WNG) sowie Artikel 10 Absatz 3 des Energiegesetzes
-[BSG 741.1] vom 14. Mai 1981 (EnG),
+gestützt auf Artikel 143 Absatz 1 Buchstabe c des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0]),
+Artikel 11 Buchstabe b des Wasserversorgungsgesetzes vom 11. November 1996 (WVG [BSG 752.32]),
+Artikel 24 Absatz 2 Buchstabe b des Kantonalen Gewässerschutzgesetzes vom 11. November 1996
+(KGSchG [BSG 821.0]) sowie Artikel 10 Absatz 3 des Energiegesetzes vom 14. Mai 1981 (EnG [BSG
+741.1]), [Ingress Fassung vom 4. 6. 2008]
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -50,10 +50,12 @@ Art. 3
 1 Grundeigentümerbeiträge werden erhoben
 
 a
+
+gemäss Baugesetz [BSG 721.0] an die Strassenbaukosten der Gemeinden, [Fassung vom 4. 6.
+2008]
+
 b
 
-gemäss Baugesetz [BSG 721.0] und Strassenbaugesetz [BSG 732.11] an die Strassenbaukosten
-der Gemeinden,
 gemäss allfälligen Gemeindereglementen
 aa zur Vorfinanzierung von Versorgungs- und Entsorgungsanlagen,
 bb an weitere öffentliche Werke oder Massnahmen (Art. 141 BauG).
@@ -62,24 +64,29 @@ bb an weitere öffentliche Werke oder Massnahmen (Art. 141 BauG).
 3 Ein besonderer Vorteil ist namentlich gegeben, wenn
 
 a
-b
 
 ein Grundstück mit dem Werk an das öffentliche Erschliessungsnetz angeschlossen oder seine
 noch erforderliche private Erschliessung erleichtert wird;
+
+b
+
 die Nutzungsmöglichkeiten eines Grundstücks durch den Ausbau der Erschliessung verbessert
 werden;
 
 c
 
-d
-e
-
 durch Strassenbaumassnahmen (Verbreiterung der Fahrbahn, verkehrsgerechtere
 Strassenführung, Anlage von Abstellplätzen, Gehwegen, Über- oder Unterführungen usw.) der
 Zugang zu einer Liegenschaft erleichtert oder die Verkehrslage von Grundstücken mit Geschäftsoder Publikumsverkehr (Ladengeschäfte, Gastwirtschafts- und Dienstleistungsbetriebe,
 Unterhaltungsstätten und dgl.) verbessert wird;
+
+d
+
 für Betriebe mit Güterverkehr der Zu- und Wegtransport von Gütern ermöglicht oder erleichtert
 wird;
+
+e
+
 die einem Grundstück dienende Erschliessung sonstwie wesentlich verbessert wird.
 
 4 Der Beitrag darf den besonderen Vorteil, der dem Grundstück durch das Werk erwächst, nicht
@@ -115,32 +122,41 @@ Art. 6
 
 Beiträge
 a
-b
 
 die Beitragsvoraussetzungen sich für nicht erfasste Grundstücke erfüllen;
+
+b
+
 für erfasste Grundstücke die Voraussetzungen für einen höheren Beitrag eintreten.
 
 2 Insbesondere sind die Grundeigentümer zur nachträglichen Beitragsleistung verpflichtet, wenn
 
 a
-b
-c
 
 Werke nachträglich für ihr Grundstück nutzbar werden;
+
+b
+
 die baurechtlichen Nutzungsmöglichkeiten sich für ihr Grundstück durch Änderung der bau- und
 planungsrechtlichen Ordnung verbessern;
+
+c
+
 ihnen mit Ausnahmebewilligung eine erheblich bessere Nutzung ermöglicht wird.
 
 3 Nachträgliche Beiträge dürfen nicht mehr erhoben werden,
 
 a
-b
 
 sobald die von den Grundeigentümern erbrachten Leistungen die gesetzlichen Höchstgrenzen
 erreicht haben;
+
+b
+
 in jedem Falle nach Ablauf von 15 Jahren seit Vollendung des Werks.
 
 Art. 7
+
 4. Beitragsschuldner
 1 Beitragsschuldner ist, wer im Zeitpunkt der Beitragsverfügung Eigentümer des belasteten Grundstücks
 
@@ -167,27 +183,37 @@ verhältnismässige Rückerstattung des Beitrags.
 baulichen Vorkehren seit ihrer Vollendung, schriftlich bei der Gemeinde geltend zu machen.
 3 Lehnt die Gemeinde die Forderung ganz oder teilweise ab, so kann der Grundeigentümer diese
 
-Verfügung innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde beim Regierungsstatthalter
-anfechten. Dessen Entscheid unterliegt der Beschwerde an das Verwaltungsgericht.
+Verfügung innert 30 Tagen seit Eröffnung mit Beschwerde [Fassung vom 29. 10. 2008] beim
+Regierungsstatthalter anfechten. Dessen Entscheid unterliegt der Beschwerde an das Verwaltungsgericht.
 Art. 10
 7. Gemeindevorschriften
 1 Die Gemeinden können in ihren Reglementen
 
 a
-b
-c
-d
-e
-f
 
 an Stelle des Gemeinderates ein anderes Gemeindeorgan als zuständig erklären;
+
+b
+
 den Bezug von Beiträgen zur Vorfinanzierung von Versorgungs- und Entsorgungsanlagen
 vorsehen;
+
+c
+
 im Rahmen von Artikel 26 die Beitragspflicht auf weitere öffentliche Werke und Massnahmen
 ausdehnen;
+
+d
+
 die Berechnung der anrechenbaren Nutzfläche abweichend regeln und von der Berücksichtigung
 besonderer örtlicher Verhältnisse absehen;
+
+e
+
 auf die nachträgliche Beitragspflicht verzichten;
+
+f
+
 besondere Vorschriften über Verzinsung, Stundung und Erlass von Beiträgen aufstellen.
 
 2 Sie können in Überbauungsordnungen die Pauschalierung der Erschliessungsabgaben vorsehen und
@@ -206,13 +232,13 @@ und des Betriebs. Abweichende gesetzliche Bestimmungen bleiben vorbehalten.
 
 Entschädigungen, Strassenplan- und Projektierungskosten, Bauleitung und Bauzinsen zu bemessen.
 Allfällige Subventionen und Beiträge Dritter sowie ein aussergewöhnlicher Erschliessungsaufwand (Art.
-112 Abs. 3 BauG [BSG 721.0] ) sind abzuziehen.
+112 Abs. 3 BauG [BSG 721.0]) sind abzuziehen.
 Art. 12
+
 2. Festsetzung des Grundeigentümeranteils
 1 Bei der Festsetzung des Grundeigentümeranteils ist im gesetzlichen Rahmen (Art. 112 Abs. 1 BauG
 
-[BSG 721.0] ) die Bedeutung des Strassenbaus für die Allgemeinheit einerseits, für die beteiligten
-
+[BSG 721.0]) die Bedeutung des Strassenbaus für die Allgemeinheit einerseits, für die beteiligten
 Grundeigentümer anderseits zu berücksichtigen.
 2 Der Grundeigentümeranteil ist von dem für die Bewilligung des Strassenbaus zuständigen
 
@@ -221,11 +247,11 @@ Gemeindeorgan in der Regel mit dem Kreditbeschluss zu bestimmen.
 
 Art. 13
 3. Grundsätze für die Berechnung der einzelnen Beiträge
-1 Der Grundeigentümeranteil wird im Verhältnis der anrechenbaren Nutzflächen (Art. 14-17 und 19) und
+1 Der Grundeigentümeranteil wird im Verhältnis der anrechenbaren Nutzflächen (Art. 14–17 und 19) und
 
 nach den Vorteilen, die sich aus den örtlichen Verhältnissen ergeben (Art. 18), auf die einzelnen
 Grundeigentümer verteilt.
-2 Die Bestimmungen über die Pauschalierung von Erschliessungsabgaben (Art. 21-23) bleiben
+2 Die Bestimmungen über die Pauschalierung von Erschliessungsabgaben (Art. 21–23) bleiben
 
 vorbehalten.
 Art. 14
@@ -252,10 +278,10 @@ Anlageteile sowie für Freiflächen ohne Zweckbestimmung Artikel 16 Absatz 3.
 Gemeinwesen zugeordnet.
 Art. 16
 4.3 Industrielle Grundstücke; Anlagen
-1 Die anrechenbare Nutzfläche von gewerblichen und von Industrieterrains, für die keine Ausnützungsziffer
+1 Die anrechenbare Nutzfläche von gewerblichen und von Industrieterrains, für die keine
 
-festgelegt ist, wird nach Artikel 14 Absatz 2 berechnet. Ist auch keine Geschosszahl bestimmt, so gilt die in
-der Gemeinde festgelegte höchste Geschosszahl.
+Ausnützungsziffer festgelegt ist, wird nach Artikel 14 Absatz 2 berechnet. Ist auch keine Geschosszahl
+bestimmt, so gilt die in der Gemeinde festgelegte höchste Geschosszahl.
 2 Für Ablagerungsplätze und Materialentnahmestellen ist eine Ausnützungsziffer von 0,6 einzusetzen.
 3 Für Anlagen wie Campingplätze, Sportanlagen, Parkplätze wird die Nutzfläche aufgrund einer
 
@@ -266,24 +292,25 @@ Art. 17
 1 Für die Bauernhofzone sowie für entsprechende Grundstücke (Art. 2 Abs. 2 Bst. b EG zum
 
 Bundesgesetz über die Erhaltung des bäuerlichen Grundbesitzes [Aufgehoben, jetzt G vom 21. 6. 1995 über
-das bäuerliche Boden- und Pachtrecht; BSG 215.124.1] ) gilt:
+das bäuerliche Boden- und Pachtrecht; BSG 215.124.1]) gilt:
+
 a
+
+Für die Fläche der Wohn- und Betriebsgebäude und ihren Umschwung wird die
+Ausnützungsziffer vom Gemeinderat im Rahmen einer Bandbreite von 0,1–0,3 festgelegt. Als
+Umschwung gilt die Fläche innerhalb der vorgeschriebenen Grenzabstände der Wohn- und
+Betriebsgebäude zuzüglich der zugehörigen Verkehrsfläche (fiktive Hofparzelle).
 
 b
 
-Für die Fläche der Wohn- und Betriebsgebäude und ihren Umschwung wird die
-Ausnützungsziffer vom Gemeinderat im Rahmen einer Bandbreite von 0,1-0,3 festgelegt. Als
-Umschwung gilt die Fläche innerhalb der vorgeschriebenen Grenzabstände der Wohn- und
-Betriebsgebäude zuzüglich der zugehörigen Verkehrsfläche (fiktive Hofparzelle).
 Die anrechenbare Nutzungsfläche ist angemessen zu erhöhen, wenn der Strassenbau auch für
 die Bewirtschaftung des Landes einen wesentlichen Vorteil bringt.
 
-2 Für die übrigen landwirtschaftlichen Grundstücke in der Bauzone gelten die Artikel 14-16 und 19.
+2 Für die übrigen landwirtschaftlichen Grundstücke in der Bauzone gelten die Artikel 14–16 und 19.
 3 Für landwirtschaftliche Grundstücke ausserhalb der Bauzone ist Absatz 1 sinngemäss anwendbar.
-
 4 Die anrechenbare Nutzfläche nicht landwirtschaftlich genutzter Grundstücke ausserhalb der Bauzone
 
-bestimmt sich nach Artikel 14-16 und 19.
+bestimmt sich nach Artikel 14–16 und 19.
 Art. 18
 5. Abstufung nach örtlichen Verhältnissen
 1 Die einzelnen Grundstücke sind in Beitragsklassen einzuteilen, die je nach den geringeren oder
@@ -293,11 +320,15 @@ grösseren Vorteilen abgestuft werden, welche der Strassenbau den betreffenden G
 2 Die Abstufung richtet sich nach
 
 a
-b
-c
 
 der Länge der Strassenstrecke, die dem Grundstück dient;
+
+b
+
 der Entfernung des Grundstücks von der erstellten Strasse;
+
+c
+
 dem Bestehen anderer genügender Zufahrten zum Grundstück.
 
 3 Die für die Berechnung des Beitrags massgebende Fläche (Beitragsfläche) entspricht den Prozenten der
@@ -312,16 +343,22 @@ Grundstücks angemessen herabsetzen oder erhöhen.
 2 Besondere Verhältnisse sind namentlich anzunehmen, wenn
 
 a
-b
-c
-d
 
 die zulässige Nutzung aus topographischen Gründen, aus Rücksicht auf das Ortsbild oder die
 Landschaft oder aus anderen objektiven Gründen nicht erreicht werden kann;
+
+b
+
 eine für die bestehende Überbauung genügende Erschliessung wegen des Anschlusses von
 Neubaugebieten ausgebaut werden muss;
+
+c
+
 aufgrund einer Ausnahmebewilligung oder aus anderen Gründen eine höhere als die
 vorausgesetzte Nutzung besteht oder erzielt werden kann;
+
+d
+
 nach den Umständen anzunehmen ist, dass die zulässige Mehrnutzung bereits überbauter
 Grundstücke oder Grundstückteile nicht realisiert werden wird.
 
@@ -337,32 +374,36 @@ ursprünglichen Beiträge gegolten haben. Artikel 19 ist anwendbar.
 III. Beiträge an andere Erschliessungsanlagen
 Art. 21
 1. Grundsätze
-1 Die Gemeinden können in ihren Reglementen vorsehen, dass an Versorgungs- und Entsorgungsanlagen
+1 Die Gemeinden können in ihren Reglementen vorsehen, dass an Versorgungs- und
 
-nach deren Vollendung Grundeigentümerbeiträge erhoben werden (sog. Vorfinanzierung). Die Beiträge
-sind an die einmaligen Gebühren anzurechnen, die aufgrund der besonderen Gesetzgebung geschuldet
-sind.
+Entsorgungsanlagen nach deren Vollendung Grundeigentümerbeiträge erhoben werden (sog.
+Vorfinanzierung). Die Beiträge sind an die einmaligen Gebühren anzurechnen, die aufgrund der
+besonderen Gesetzgebung geschuldet sind.
 2 Die Reglemente legen fest,
 
 a
-b
-c
 
 für welche Teile der Versorgungs- beziehungsweise Entsorgungsanlagen die Beiträge erhoben
 werden;
+
+b
+
 welcher Kostenanteil vom Erschliessungsträger und welcher von den Grundeigentümern zu
 übernehmen ist;
+
+c
+
 welches die massgebenden Kosten sind.
 
 Art. 22
-
 2. Beitragsbemessung
-Die Beiträge werden nach den für die Berechnung der Strassenbeiträge geltenden Bestimmungen (Art. 1319) ermittelt.
+Die Beiträge werden nach den für die Berechnung der Strassenbeiträge geltenden Bestimmungen (Art.
+13–19) ermittelt.
 Art. 23
 3. Anrechnung
 1 Die vorschussweise geleisteten Beiträge werden an die Gebührenforderung angerechnet. Die Beiträge
 
-werden - Absatz 3 vorbehalten - nicht verzinst.
+werden – Absatz 3 vorbehalten – nicht verzinst.
 2 Ein durch die Anrechnung nicht gedeckter Gebührenbetrag ist nachzuzahlen.
 3 Überschüssige Beiträge werden mit Zins zu 5 Prozent zurückerstattet, sofern die baurechtlichen
 
@@ -391,7 +432,7 @@ Zone für die Erschliessung zu bezahlen ist.
 2 Der Einheitsansatz der Pauschale wird nach dem veranschlagten gesamten Erschliessungsaufwand für
 
 das Beitragsgebiet bemessen.
-3 Für die Abstufung nach Zonenart sind die Bestimmungen der Artikel 14-17 und 19 sinngemäss
+3 Für die Abstufung nach Zonenart sind die Bestimmungen der Artikel 14–17 und 19 sinngemäss
 
 anzuwenden.
 V. Beiträge an weitere öffentliche Werke und Massnahmen
@@ -400,26 +441,34 @@ Grundsätze
 1 Durch Gemeindereglement kann der Bezug von Beiträgen der Grundeigentümer an öffentliche Werke
 
 und Massnahmen der nachgenannten Art vorgesehen werden:
-a
 
-b
+a
 
 an Bauten und Anlagen, die den umgebenden Liegenschaften besondere wirtschaftliche Vorteile
 bringen, wie öffentliche Parkhäuser oder Parkplätze in der Nähe von Dienstleistungsbetrieben
 ohne genügende eigene Parkierungsmöglichkeiten;
+
+b
+
 an die Kosten oder Entschädigungen bezüglich der Anordnung von Grünflächen oder anderen
 Planungsmassnahmen, die sich auf benachbarte Liegenschaften wertvermehrend auswirken.
 
 2 Im Reglement ist wenigstens festzulegen,
 
 a
-b
-c
-d
 
 für welche öffentlichen Werke oder Massnahmen die Beiträge bestimmt sind;
+
+b
+
 welcher Kostenanteil von der Gemeinde und welcher von den Grundeigentümern zu tragen ist;
+
+c
+
 welches die massgebenden Kosten sind;
+
+d
+
 wer die Beiträge schuldet;
 
 e
@@ -435,25 +484,25 @@ Art. 27
 1 Die zuständige Gemeindebehörde erstellt einen Beitragsplan, der das Beitragsgebiet und die Beiträge
 
 der einzelnen Grundeigentümer sowie allfällige Leistungen für aussergewöhnlichen
-Erschliessungsaufwand (Art. 112 Abs. 3 BauG [BSG 721.0] ) festlegt.
+Erschliessungsaufwand (Art. 112 Abs. 3 BauG [BSG 721.0]) festlegt.
 2 Aus dem Beitragsplan müssen die Berechnungsgrundlagen ersichtlich sein. Bei Abstufung der Beiträge
 
 nach örtlichen Verhältnissen sind die Beitragsklassen anzugeben, denen die einzelnen Grundstücke
 zugewiesen sind.
-3 Den erfassten Grundeigentümern ist mit eingeschriebenem Brief bekanntzugeben, dass der Beitragsplan
+3 Den erfassten Grundeigentümern ist mit eingeschriebenem Brief bekanntzugeben, dass der
 
-während 30 Tagen zur Einsichtnahme aufliegt und dass innert dieser Frist Einsprache erhoben werden
-kann.
+Beitragsplan während 30 Tagen zur Einsichtnahme aufliegt und dass innert dieser Frist Einsprache
+erhoben werden kann.
 Art. 28
 2. Bereinigung des Beitragsplans; Verfügungen und Rechtspflege
 1 Die Gemeinde führt Einspracheverhandlungen durch und bereinigt den Beitragsplan.
 2 Auf Grund des bereinigten Beitragsplans erlässt der Gemeinderat die erforderlichen Verfügungen.
 
 [Fassung vom 17. 9. 1992]
-3 Die Verfügungen können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde beim
+3 Die Verfügungen können innert 30 Tagen seit Eröffnung mit Beschwerde [Fassung vom 29. 10. 2008]
 
-Regierungsstatthalter angefochten werden. Dessen Entscheide unterliegen der Beschwerde an das
-Verwaltungsgericht nach den Bestimmungen des Verwaltungsrechtspflegegesetzes [BSG 155.21] .
+beim Regierungsstatthalter angefochten werden. Dessen Entscheide unterliegen der Beschwerde an das
+Verwaltungsgericht nach den Bestimmungen des Verwaltungsrechtspflegegesetzes [BSG 155.21].
 4 Durch Gutheissung von Beschwerden verursachte Ausfälle trägt die Gemeinde.
 
 VII. Beitragsbezug
@@ -463,9 +512,9 @@ Art. 29
 
 ergangene Verfügungen sind einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des
 Schuldbetreibungs- und Konkursgesetzes [SR 281.1] gleichgestellt.
-2 Die Beiträge werden, sofern im Gemeindereglement nicht ein späterer Zeitpunkt vorgesehen ist, mit dem
+2 Die Beiträge werden, sofern im Gemeindereglement nicht ein späterer Zeitpunkt vorgesehen ist, mit
 
-Eintritt der Rechtskraft zur Zahlung fällig. Sie sind nach Ablauf einer Zahlungsfrist von 90 Tagen zu 5
+dem Eintritt der Rechtskraft zur Zahlung fällig. Sie sind nach Ablauf einer Zahlungsfrist von 90 Tagen zu 5
 Prozent zu verzinsen.
 3 Für die Beitragsforderungen besteht zugunsten der Gemeinde ein den bereits eingetragenen
 
@@ -474,6 +523,7 @@ von zehn Jahren seit der Fälligkeit.
 4 Der Gemeinderat ist berechtigt, dieses Pfandrecht im Grundbuch anmerken zu lassen. Nach Bezahlung
 
 der Beiträge, spätestens aber zehn Jahre nach ihrer Fälligkeit, ist die Anmerkung im Grundbuch zu
+
 löschen. Der Gemeinderat setzt den Grundbuchverwalter davon in Kenntnis.
 Art. 30
 2. Verrechnung
@@ -485,7 +535,6 @@ Art. 31
 
 gleichen Jahresraten zu bezahlen. Der aufgelaufene Zins (Art. 29) ist spätestens mit der letzten Rate zu
 bezahlen.
-
 2 Wo es dem Ortsgebrauch entspricht, kann der Gemeinderat dem Pflichtigen auch gestatten, den Beitrag
 
 in gleichwertigen Naturalleistungen oder mit Arbeiten am Bau (Gemeinwerk) zu erbringen.
@@ -527,4 +576,10 @@ Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 7 Absatz 2 und 29 Absatz 4 werden genehmigt
 Anhang
 Änderungen
-17. 9. 1992 D GS 1992/332, in Kraft am 15. 12. 1992
+17.9.1992 D
+GS 1992/332, in Kraft am 15. 12. 1992
+
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
+4.6.2008 D
+über das Baubewilligungsverfahren, BAG 08–132 (II.), in Kraft am 1. 1. 2009
