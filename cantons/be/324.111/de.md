@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119518/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -193,30 +193,36 @@ unanständigen Benehmens (Art.
 des Schweizerischen
 Strafgesetzbuches [EG StGB
 [BSG 311.1]]),
-
-C
-
 a
 
 Nachtruhestörung
+
+CHF
+
+90.-
+
+[Fassung vom 5. 11. 2008]
 
 b
 
 unanständiges Benehmen
 ohne Nachtruhestörung
 
+90.-
+
+[Fassung vom 5. 11. 2008]
+
 c
 
 unanständiges Benehmen
 mit Nachtruhestörung
+[Fassung vom 5. 11. 2008]
+
+180.-
+
+C
 
 Veterinärwesen
-
-CHF
-
-30.30.-
-
-60.-
 
 5.
 
@@ -485,11 +491,10 @@ Verordnung vom 26. Februar
 2003 über den Wildtierschutz
 [WTSchV [BSG 922.63]] i.V.m.
 Art. 31 Abs. 1 Bst. c JWG) [Die
-
-100.-
-
 Ziffern 28 bis 30 entsprechen den
 bisherigen Ziffern 26 bis 28]
+
+100.-
 
 29.
 
@@ -545,3 +550,5 @@ BAG 06–64, in Kraft am 1. 8. 2006
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+5.11.2008 V
+BAG 08–126, in Kraft am 1. 1. 2009
