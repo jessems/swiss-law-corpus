@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/103895/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 26, 239
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 153.1
 4
@@ -74,19 +74,21 @@ gegliedert sein, deren Leitung dem Amtsleiter oder der Amtsleiterin unterstellt 
 5
 Der Regierungsrat bestimmt durch Verordnung die Zuweisung der Ämter zu den einzelnen Direktionen.
 6
-Die Direktionssekretariate werden jeweils von einem Direktionssekretär
-oder einer Direktionssekretärin geleitet. Diese erfüllen primär Stabs-,
-Planungs-, Koordinations- und Beratungsfunktionen.
+Die Direktionssekretariate werden jeweils von einer Generalsekretärin
+oder einem Generalsekretär geleitet. Diese erfüllen primär Stabs-, Planungs-,
+Koordinations- und Beratungsfunktionen.1)
 §4
 Staatskanzlei
 1
 Die Staatskanzlei steht unter der Leitung des Landschreibers/der Landschreiberin und unter der direkten Aufsicht des Landammanns/der Frau
 Landammann. Der Regierungsrat kann die Leitung der Staatskanzlei einer
-anderen Mitarbeiterin bzw. einem anderen Mitarbeiter übertragen.1)
+anderen Mitarbeiterin bzw. einem anderen Mitarbeiter übertragen.2)
 1)
+2)
 
 2
 
+Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 26. Aug. 2004 (GS 28, 195); in Kraft am 6. Nov. 2004.
 
 153.1
@@ -110,9 +112,7 @@ verwaltungsinternen Rechtsprechung ist ausgeschlossen.
 Die Direktionen und die Staatskanzlei sind ermächtigt, die ihnen kraft
 Gesetz oder Delegation zustehenden Kompetenzen an die ihnen direkt unterstellten Ämter, Abteilungen oder an einzelne Mitarbeiterinnen und Mitarbeiter zu delegieren, jedoch ohne Ermächtigung zur Subdelegation.1)
 3
-Durch die Kompetenzdelegation wird der Rechtsschutz nicht beeinträchtigt. Entscheide der durch Kompetenzdelegation ermächtigten Ämter,
-Abteilungen, einzelnen Mitarbeiterinnen und Mitarbeiter sowie der Staatskanzlei können gleich wie Direktionsentscheide gemäss den Bestimmungen
-des Verwaltungsrechtspflegegesetzes angefochten werden.1)
+…2)
 §7
 Steuerung der Verwaltungstätigkeit
 1
@@ -123,20 +123,24 @@ Der Regierungsrat führt zum Zwecke der Erprobung der Verwaltungsführung mit Le
 von fünf Jahren für mindestens fünf Ämter oder Abteilungen (Pilotämter oder
 -abteilungen) das Projekt «Pragma» durch. Dazu ist er ermächtigt, von folgenden Gesetzen abzuweichen:
 a) vom Organisationsgesetz betreffend die Einführung von Leistungsaufträgen und eines besonderen Berichtswesens;
-1)
-
-Fassung gemäss Änderung vom 26. Aug. 2004 (GS 28, 195); in Kraft am 6. Nov. 2004.
-
-3
-2. A. – 1. 1. 2007 – 0
-
-153.1
 b) vom Finanzhaushaltgesetz betreffend die Einführung von Globalbudgets,
 Kosten- und Leistungsrechnung sowie Controlling;
-c) von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.1)
+c) von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.3)
+Fassung gemäss Änderung vom 26. Aug. 2004 (GS 28, 195); in Kraft am 6. Nov. 2004.
+Aufgehoben durch Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
+3)
+Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
+1)
+2)
+
+3
+2. A. – 1. 1. 2009 – 6
+
+153.1
 3
 Der Kantonsrat beschliesst die Globalbudgets der Pilotämter oder der
 Pilotabteilungen für ein Jahr und nimmt deren Leistungsaufträge zur Kenntnis.1)
+
 §8
 Inkrafttreten
 Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung am 1. Januar 1999 in Kraft.
