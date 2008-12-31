@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "545.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "rm"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/44657/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/44663/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8300"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ lavur.
 martgà da lavur.
 4 Cun il consentiment da la regenza pon las vischnancas u las corporaziuns da vischnancas endrizzar posts regiunals
 
-d'intermediaziun da lavur.
+d'intermediaziun da lavur 4 .
 Art.
 
 4
@@ -129,12 +129,12 @@ Art.
 
 Cauziun
 
-1 Cauziuns tenor l'artitgel 14 da la lescha federala davart l'intermediaziun da lavur e l'emprest da persunal 4 ston vegnir
+1 Cauziuns tenor l'artitgel 14 da la lescha federala davart l'intermediaziun da lavur e l'emprest da persunal 5 ston vegnir
 
 deponidas tar l'uffizi da contabilitad dal Grischun.
 2 Las cauziuns en daner contant vegnan tschainsidas tenor l'artitgel 9 da las disposiziuns executivas tar la lescha davart
 
-las finanzas 5 .
+las finanzas 6 .
 Art.
 
 8
@@ -154,7 +154,7 @@ Meds legals e proceduras penalas
 
 Art.
 
-9 6
+9 7
 
 Recurs
 
@@ -163,16 +163,16 @@ Recurs
 
 Art.
 
-10 7
+10 8
 
 Procedura penala
 
-1 Cuntravenziuns cunter questa ordinaziun sco er cunter las disposiziuns executivas 8 che sa basan sin ella vegnan
+1 Cuntravenziuns cunter questa ordinaziun sco er cunter las disposiziuns executivas 9 che sa basan sin ella vegnan
 
 chastiadas dal departament da l'intern e da l'economia publica cun multa fin 5 000 francs.
 2 La procedura sa drizza tenor las disposiziuns davart la procedura penala davant autoritads administrativas da la lescha
 
-davart la procedura penala 9 .
+davart la procedura penala 10 .
 V.
 
 Execuziun
@@ -183,7 +183,7 @@ Art.
 
 Disposiziuns executivas
 
-La regenza po relaschar las disposiziuns executivas 10 ch'èn necessarias per l'execuziun da questa ordinaziun.
+La regenza po relaschar las disposiziuns executivas 11 ch'èn necessarias per l'execuziun da questa ordinaziun.
 VI.
 
 Disposiziun finala
@@ -195,7 +195,7 @@ Art.
 Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da schaner 1992. Cun l'entrada en vigur vegn abolida l'ordinaziun executiva
-chantunala tar la lescha federala davart l'intermediaziun da lavur dals 28 da november 1951 11 .
+chantunala tar la lescha federala davart l'intermediaziun da lavur dals 28 da november 1951 12 .
 annotaziun finala
 1
 
@@ -211,34 +211,40 @@ M dals 27 d'avust 1991, 199; PCG 1991/92, 534
 
 4
 
-CS 823.11
+tras l'art. 12 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da
+servetsch (DG 170.340) vegn la cumpetenza da vischnancas u da corporaziuns da vischnancas d'endrizzar posts
+regiunals per intermediaziun da lavur delegada al departament; entrà en vigur il 1. da schaner 2009
 
 5
 
-DG 710.110
+CS 823.11
 
 6
 
-versiun tenor la revisiun tras l'art. 1 cifra 14 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG; CUL 1995, 3419
+DG 710.110
 
 7
 
 versiun tenor la revisiun tras l'art. 1 cifra 14 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
-
 CEDU ed a l'art. 98a OG; CUL 1995, 3419
+
 8
 
-na vegnan per entant betg relaschadas
+versiun tenor la revisiun tras l'art. 1 cifra 14 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
+CEDU ed a l'art. 98a OG; CUL 1995, 3419
 
 9
 
-DG 350.000
+na vegnan per entant betg relaschadas
 
 10
 
-na vegnan per entant betg relaschadas
+DG 350.000
 
 11
+
+na vegnan per entant betg relaschadas
+
+12
 
 CUL 1959, 62

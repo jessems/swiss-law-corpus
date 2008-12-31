@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "545.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/44657/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/44663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8300"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Arbeitsvermittlung.
 in Zusammenhang stehen.
 4 Mit Zustimmung der Regierung können Gemeinden oder Gemeindeverbände regionale Arbeitsvermittlungsstellen
 
-einrichten.
+einrichten. 4
 Art.
 
 4
@@ -126,12 +126,12 @@ Art.
 
 Kaution
 
-1 Kautionen gemäss Artikel 14 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih 4 sind bei der
+1 Kautionen gemäss Artikel 14 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih 5 sind bei der
 
 Standesbuchhaltung Graubünden zu hinterlegen.
 2 Die Verzinsung der Barkautionen richtet sich nach Artikel 9 der Ausführungsbestimmungen zum
 
-Finanzhaushaltsgesetz. 5
+Finanzhaushaltsgesetz. 6
 Art.
 
 8
@@ -150,7 +150,7 @@ Rechtsmittel und Strafverfahren
 
 Art.
 
-9 6
+9 7
 
 Beschwerde
 
@@ -161,16 +161,16 @@ werden.
 
 Art.
 
-10 7
+10 8
 
 Strafverfahren
 
-1 Widerhandlungen gegen diese Verordnung sowie gestützt darauf erlassene Ausführungsbestimmungen 8 werden vom
+1 Widerhandlungen gegen diese Verordnung sowie gestützt darauf erlassene Ausführungsbestimmungen 9 werden vom
 
 Departement des Innern und der Volkswirtschaft mit Busse bis 5000 Franken geahndet.
 2 Das Verfahren richtet sich nach den Bestimmungen über das Strafverfahren vor Verwaltungsbehörden des Gesetzes
 
-über die Strafrechtspflege. 9
+über die Strafrechtspflege. 10
 V.
 
 Vollzug
@@ -181,7 +181,7 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung kann die zum Vollzug dieser Verordnung notwendigen Ausführungsbestimmungen 10 erlassen.
+Die Regierung kann die zum Vollzug dieser Verordnung notwendigen Ausführungsbestimmungen 11 erlassen.
 VI.
 
 Schlussbestimmung
@@ -193,7 +193,7 @@ Art.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1992 in Kraft. Mit der Inkraftsetzung wird die kantonale Ausführungsverordnung zum
-Bundesgesetz über die Arbeitsvermittlung vom 28. November 1951 11 aufgehoben.
+Bundesgesetz über die Arbeitsvermittlung vom 28. November 1951 12 aufgehoben.
 Endnoten
 1
 
@@ -209,34 +209,40 @@ B vom 27. August 1991, 199; GRP 1991/92, 534
 
 4
 
-SR 823.11
+Mit Art. 12 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente und
+Dienststellen, BR 170.340 wird die Befugnis der Einrichtung regionaler Arbeitsvermittlungsstellen durch Gemeinden
+oder Gemeindeverbände an das Departement delegiert; am 1. Januar 2009 in Kraft getreten.
 
 5
 
-BR 710.110
+SR 823.11
 
 6
 
-Fassung gemäss Revision durch Art. 1 Ziff. 14 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
-und Art. 98a OG; AGS 1995, 3419
+BR 710.110
 
 7
 
 Fassung gemäss Revision durch Art. 1 Ziff. 14 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
-
 und Art. 98a OG; AGS 1995, 3419
+
 8
 
-Werden vorläufig nicht erlassen
+Fassung gemäss Revision durch Art. 1 Ziff. 14 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
+und Art. 98a OG; AGS 1995, 3419
 
 9
 
-BR 350.000
+Werden vorläufig nicht erlassen
 
 10
 
-Werden vorläufig nicht erlassen
+BR 350.000
 
 11
+
+Werden vorläufig nicht erlassen
+
+12
 
 AGS 1959, 62
