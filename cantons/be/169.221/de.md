@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123075/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -302,7 +302,7 @@ ihn der Präsidentin oder dem Präsidenten der Notariatsprüfungskommission. Die
 entscheidet über den Ausschluss der Kandidatin oder des Kandidaten von den weiteren Prüfungen.
 Art. 23
 Wiederholung und Prüfungsabbruch
-Die Notariatsprüfung kann einmal wiederholt werden.
+1 Die Notariatsprüfung kann einmal wiederholt werden.
 2 Wer die Notariatsprüfung zum zweiten Mal ablegt, kann für die mündlichen Prüfungen den Beizug eines
 
 zweiten Mitglieds der Notariatsprüfungskommission verlangen.
@@ -322,12 +322,7 @@ entrichten.
 
 6. Rechtspflege
 Art. 25
-1 Gegen Verfügungen der Notariatsprüfungskommission und gegen Verfügungen ihrer Präsidentin oder
-
-ihres Präsidenten kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde geführt werden.
-2 Mit Beschwerde gegen Prüfungsergebnisse können nur Rechtsfehler gerügt werden.
-3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
-
+... [Aufgehoben am 29. 10. 2008]
 7. Übergangs- und Schlussbestimmungen
 Art. 26
 Fürsprecherpatent
@@ -344,10 +339,13 @@ Art. 29
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 Bern, 25. Oktober 2006
-
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
 25.10.2006 V
+
 BAG 06–119, in Kraft am 1. 1. 2007
+Änderungen
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
