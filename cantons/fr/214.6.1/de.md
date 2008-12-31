@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.6.1"
 title: "Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20038/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4614"
 format: "pdf"
 ---
@@ -445,8 +445,7 @@ vermeiden.
 Orts- und Flurnamen werden dem Staatsrat zur Genehmigung unterbreitet.
 6 Die Entscheide der Kommission werden der Gemeinde mitgeteilt; diese
 kann bei der Kommission Einsprache erheben. Die Kommission
-entscheidet unter Vorbehalt der Beschwerde an den Staatsrat. Der
-Entscheid des Staatsrates ist endgültig.
+entscheidet unter Vorbehalt der Beschwerde an den Staatsrat.
 7
 Vorbehalten bleiben die eidgenössischen Vorschriften über Orts-,
 Gemeinde- und Stationsnamen.
