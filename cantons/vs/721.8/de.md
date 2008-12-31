@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/94007/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Gesetz
 über die Nutzbarmachung der Wasserkräfte
 vom 28. März 1990
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30, 37 und 44 der Kantonsverfassung;
@@ -131,11 +132,11 @@ Art. 7
 Verleihung von Wasserrechten
 Die verfügungsberechtigten Gemeinwesen können das Recht zur Nutzung der
 Wasserkräfte öffentlicher Gewässer durch Erteilung einer Wasserrechtskonzession einem Dritten verleihen.
-Art. 8
+Art. 83
 Vorarbeiten
 1
 Wer zur Erlangung einer Konzession ein Wasserwerkprojekt erstellen will,
-darf mit der Bewilligung des zuständigen Departementes die nötigen Vermessungen, Absteckungen und sonstigen Nachforschungen unternehmen, und
+darf mit der Bewilligung des zuständigen Departements die nötigen Vermessungen, Absteckungen und sonstigen Nachforschungen unternehmen, und
 zwar sowohl im Bett und an den Ufern des Gewässers als auf den ins Projekt
 bezogenen Liegenschaften.
 2
@@ -144,8 +145,8 @@ Die Grundeigentümer und sonstigen Berechtigten sind verpflichtet, die Ausführu
 Derjenige, dem die Bewilligung erteilt wurde, muss jedoch den Grundeigentümer acht Tage vor Betreten seiner Liegenschaft benachrichtigen und ihn für
 den Schaden und die Störung, die er verursacht, voll entschädigen.
 4
-Können sich die Beteiligten nicht einigen, so wird die Entschädigung von
-Experten festgesetzt, und zwar nach dem durch das kantonale Enteignungsgesetz vorgesehenen Verfahren.
+Können sich die Beteiligten nicht einigen, wird die Entschädigung von der
+Schätzungskommission festgesetzt, und zwar nach dem durch das Enteignungsgesetz vorgesehenen Verfahren.
 Art. 9
 Verleihungsbehörden
 1
@@ -311,11 +312,11 @@ Insbesondere ist eine sichere Trinkwasserversorgung zu gewährleisten.
 Die Genehmigung ist zu verweigern, wenn die in Aussicht genommene Art
 der Ausübung der Konzession den öffentlichen Interessen oder der rationellen
 Nutzung des Gewässers zuwiderläuft.
-Art. 21
-Mehrere Bewerber
 
 721.8
--7Unter mehreren Bewerbern für die Nutzbarmachung derselben Gewässer und
+-7Art. 21
+Mehrere Bewerber
+Unter mehreren Bewerbern für die Nutzbarmachung derselben Gewässer und
 Gefälle ist bei der Erteilung, Erneuerung und Neuerteilung einer Wasserrechtskonzession demjenigen Unternehmen der Vorzug zu geben, welches die
 zweckmässigste Nutzung gewährleistet und die öffentlichen Interessen wahrt.
 Art. 22
@@ -470,7 +471,7 @@ Die Aufsicht der Behörden sowie die Genehmigung der Pläne nach Artikel
 Dritte durch den Bau und den Betrieb seiner Anlagen erleiden.
 Art. 35
 Änderungen
-Die genehmigten Pläne und Bauten können nur mit Bewilligung des zuständigen Departementes während der Dauer der Konzession abgeändert werden.
+Die genehmigten Pläne und Bauten können nur mit Bewilligung des zuständigen Departements während der Dauer der Konzession abgeändert werden.
 Dieses entscheidet darüber, ob die geplanten Änderungen eine erneute öffentliche Auflage erfordern. Die betroffenen Gemeinden werden durch das zuständige Departement angehört.
 Art. 36
 Verleihung des Enteignungsrechts
@@ -802,17 +803,18 @@ Desgleichen steht dem verfügungsberechtigten Gemeinwesen innert der
 nämlichen Fristen das Recht zu, vom bisherigen Konzessionär auf verbindliche Weise zu erfahren, ob er an einer Erneuerung der bisherigen Konzession
 interessiert ist. Für diesen Fall finden die Bestimmungen über die Ausübung
 des Heimfallrechts Anwendung.
-Art. 62
-Schadloshaltung im Sinne von Artikel 58 Absatz 2
 
 721.8
-- 17 und Artikel 12 WRG
+- 17 Art. 62
+
+Schadloshaltung im Sinne von Artikel 58 Absatz 2
+und Artikel 12 WRG
+1
 Die Gemeinwesen, die kraft Bundesrecht einen Erneuerungsanspruch geltend
 machen können, haben das verfügungsberechtigte Gemeinwesen für den Wegfall der Ausübung des Heimfallrechts schadlos zu halten.
 2
 Für die Beanspruchung kantonaler oder kommunaler Gewässer durch den
 Bund besteht die nämliche Pflicht zur Schadloshaltung.
-1
 
 D. Gebühren und Wasserzinse
 Art. 63
@@ -828,8 +830,7 @@ Die Anfangsgebühr beträgt, ausser bei anders lautender Vereinbarung, im
 Maximum das vierfache des bei voller Ausnützung der verliehenen Wasserkraft geforderten jährlichen Wasserzinses.
 4
 Für reine Pumpanlagen berechnet sich die Anfangsgebühr nach der installierten Pumpleistung, darf aber zwölf Franken pro Kilowatt nicht überschreiten.
-Der Staatsrat kann die Gebühr automatisch dem Teilindex der Preise für
-Elektrizität des Grosshandelspreisindexes anpassen, erstmals jedoch am
+Der Staatsrat kann die Gebühr automatisch dem Teilindex der Preise für Elektrizität des Grosshandelspreisindexes anpassen, erstmals jedoch am
 1. Januar 1993.
 5
 Allfällige andere vertraglich abgemachte Leistungen werden auf die Anfangsgebühr nicht angerechnet.
@@ -850,15 +851,14 @@ drei Megawatt
 b) oder um die Genehmigung von Projekten der Gemeinden zur Nutzbarmachung der eigenen Wasserkräfte handelt.
 3
 Der Staatsrat kann die in Absatz 1 und 2 vorgesehenen Maximalansätze automatisch dem Schweizerischen Landesindex der Konsumentenpreise anpassen, erstmals jedoch am 1. Januar 1993.
-Art. 65
-Der Wasserzins
 
 721.8
 
 - 18 -
 
+Art. 65
+Der Wasserzins
 1
-
 Der Konzessionär ist verpflichtet, dem verfügungsberechtigten Gemeinwesen für die Verleihung der Wasserkräfte vom Zeitpunkt an, da die erste Gruppe regelmässig Strom zu erzeugen beginnt, einen Wasserzins zu entrichten,
 der gestützt auf die Berechnung der Bruttoleistung ermittelt und für jedes Jahr
 auf Ende Januar des folgenden Jahres fällig wird.
@@ -951,14 +951,14 @@ Art. 702
 Fonds zum Erwerb von Wasserkraftanlagen
 1
 Zehn Prozent der vom Kanton erhobenen Wasserzinsen und der besonderen
-Wasserkraftsteuer werden nach den üblichen Bedingungen in einen verzinslichen Spezialfonds angelegt, der vom zuständigen Departement verwaltet wird.
+Wasserkraftsteuer werden nach den üblichen Bedingungen in einen verzinsli-
 
 721.8
 
 - 20 -
 
+chen Spezialfonds angelegt, der vom zuständigen Departement verwaltet wird.
 2
-
 Dieser Fonds wird in Anwendung des Heimfallrechts zum Rückkauf von
 Wasserkraftanlagen oder zum Erwerb von Beteiligungsrechten an Gesellschaften, die solche Anlagen betreiben, verwendet. Dieser Fonds kann auch in
 Form von finanziellen Beiträgen, Beiträgen à fonds perdu, zinslosen oder anderweitig günstigen Darlehen zur Erfüllung der für die Walliser Elektrizitätsgesellschaft AG in Artikel 2 des Gesetzes über die Walliser Elektrizitätsgesellschaft festgelegten Ziele verwendet werden.
@@ -1076,8 +1076,7 @@ an den öffentlichen Gewässern bestehenden Wasserrechte anordnen.
 Die im Laufe des Aufgebotsverfahrens nicht angemeldeten Rechte werden
 als untergegangen vermutet (Art. 75 Abs. 3 WRG).
 
-6. Kapitel: Transport, Verkauf und Ausfuhr von elektrischer
-Energie
+6. Kapitel: Transport, Verkauf und Ausfuhr von elektrischer Energie
 Art. 80
 Anlage von elektrischen Leitungen
 Im Rahmen der Zuständigkeit des Kantons, welche die Bundesgesetzgebung
@@ -1352,6 +1351,8 @@ Art. 2bis
 G über die Walliser Elektrizitätsgesellschaft vom
 15. Dezember 2004: a.: Art. 87 bis 93; n.W.: Art.
 70, 71, 93bis
+3
+Änderung vom 8. Mai 2008: n.W.: Art. 8
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -1366,6 +1367,8 @@ GS/VS 1996
 
 1.5.1996
 
-Abl. Nr. 2/2005
+GS/VS 2005, 52
+Abl. Nr. 23/2008
 
 1.6.2005
+1.1.2009
