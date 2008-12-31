@@ -3,256 +3,238 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/126505/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
 
 152.321
-16 mars 1995
+28 mars 2006
 
 Loi
 sur les préfets et les préfètes (LPr)
 Le Grand Conseil du canton de Berne,
-vu l'article 93, 2e et 3e alinéas de la Constitution cantonale [RSB 101.1],
-sur proposition du Conseil-exécutif,
+en application de l’article 93, alinéas 2 et 3 de la Constitution cantonale [RSB 101.1],
 arrête:
-I. Dispositions générales
+1. Dispositions générales
 Art. 1
 Organisation
-1 Les citoyens et citoyennes élisent un préfet ou une préfète dans chaque district. Une personne peut être
+1 Le préfet ou la préfète est l’autorité administrative et de justice administrative de l’arrondissement
 
-élue préfet ou préfète de plus d'un district. [Teneur du 20. 11. 2002]
-2 Dans le district de Berne, deux personnes sont élues à cette fonction. Le Conseil-exécutif règle
+administratif.
+2 Le corps électoral élit un préfet ou une préfète dans chaque arrondissement administratif.
 
-l'organisation de la préfecture par voie d'ordonnance.
-3 Lorsque la charge de travail le permet, le Conseil-exécutif réduit le degré d'occupation du préfet ou de la
-
-préfète.
 Art. 2
-Siège et domicile
-1 Le siège de la préfecture est au chef-lieu du district. Un autre lieu peut être désigné par arrêté du Grand
-
-Conseil.
-2 Le préfet ou la préfète a son domicile dans le district. Si une personne est élue dans plus d'un district,
-
-elle a son domicile dans un de ces derniers. [Teneur du 20. 11. 2002]
-Art. 3
-Conditions d'éligibilité
+Conditions d’éligibilité
 Est éligible toute personne jouissant du droit de vote en matière fédérale.
+Art. 3
+Siège et domicile
+1 Le siège de la préfecture est dans l’arrondissement administratif. Le Conseil-exécutif en désigne le lieu.
+2 Le préfet ou la préfète a son domicile dans l’arrondissement administratif.
+
 Art. 4
 Suppléance
-1 Le Conseil-exécutif règle la suppléance de chaque préfet et de chaque préfète. [Teneur du 20. 11. 2002]
-2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques est informée de toute
-
-suppléance de plus d'une semaine.
-3 En cas d'empêchement d'une personne désignée comme suppléante ordinaire, la Direction de la justice,
-
-des affaires communales et des affaires ecclésiastiques institue une suppléance extraordinaire. [Teneur du
-20. 11. 2002]
-
+Le Conseil-exécutif règle la suppléance des préfets et des préfètes par voie d’ordonnance.
 Art. 5
 Récusation
-1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques statue définitivement
-
-sur les demandes de récusation et les contestations de récusation concernant un préfet ou une préfète, ou
-son suppléant ou sa suppléante (art. 9 de la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives [RSB 155.21]).
-2 Lorsque le suppléant ou la suppléante est également récusé(e) ou doit se récuser, la Direction de la
-
-justice, des affaires communales et des affaires ecclésiastiques désigne un suppléant ou une suppléante
-extraordinaire (art. 4, 3e al.).
+Les dispositions de l’article 9, alinéa 2 de la loi du 23 mai 1989 sur la procédure et la juridiction
+administratives (LPJA) [RSB155.21]règlent les compétences en matière de récusation.
+2. Surveillance, formation, rapport
 Art. 6
+Surveillance
+1 Les préfets et les préfètes sont placés sous la surveillance du Conseil-exécutif.
+2 Le Conseil-exécutif exerce la surveillance des préfets et des préfètes par l’intermédiaire de la Direction
 
-Serment et promesse solennelle
-Avant d'entrer en fonction, le préfet ou la préfète prête serment ou fait la promesse solennelle devant le
-Conseil-exécutif.
-II. Surveillance et formation
+de la justice, des affaires communales et des affaires ecclésiastiques.
+3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques assure la conduite
+
+des préfets et des préfètes dans les domaines administratif, organisationnel et technique. Elle institue un
+organe de direction à cet effet.
+4 Elle peut édicter des instructions générales contraignantes à l’intention des préfets et des préfètes.
+
 Art. 7
-Surveillance et rapport
-1 Le préfet ou la préfète et son suppléant ou sa suppléante sont placés sous la surveillance du Conseil-
-
-exécutif.
-2 Le Conseil-exécutif exerce sa surveillance par l'intermédiaire de la Direction de la justice, des affaires
-
-communales et des affaires ecclésiastiques. Cette dernière assure la conduite et le conseil des préfets et
-des préfètes dans les domaines administratif, organisationnel et technique et peut édicter des instructions
-contraignantes à leur intention. [Teneur du 20. 11. 2002]
-3 Le préfet ou la préfète présente chaque année au Conseil-exécutif un rapport sur son activité et ses
-
-constatations.
-Art. 8
 Formation
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques veille à ce que les
-préfets et les préfètes ainsi que leurs suppléants et suppléantes reçoivent une formation et un
-perfectionnement adéquats.
-III. Tâches
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques veille à la formation et
+au perfectionnement des préfets et des préfètes.
+
+Art. 8
+Rapport
+1 Le préfet ou la préfète présente chaque année au Conseil-exécutif un rapport sur les éléments
+
+essentiels de son activité et sur les événements particuliers survenus dans son arrondissement
+administratif.
+3. Tâches
 Art. 9
 Tâches générales
-1 Le préfet ou la préfète accomplit en particulier les tâches suivantes dans son district: il ou elle
+1 Le préfet ou la préfète accomplit en particulier les tâches suivantes dans son arrondissement
 
+administratif: il ou elle
 a
 
 représente le Conseil-exécutif;
 
 b
 
-veille à la bonne marche des affaires dans l'administration de dis<->trict et exerce la surveillance
-sur les communes;
+exerce la surveillance sur les communes et les conseille;
 
 c
 
-octroie les autorisations et est autorité de surveillance, d'approbation, de justice administrative ou
-d'exécution dans les cas prévus par la législation;
+octroie les autorisations et est autorité de surveillance, d’approbation, de justice administrative ou
+d’exécution dans les cas prévus par la législation;
 
 d
 
-est autorité de police et accomplit, en cas de catastrophe et en situation d'urgence [Teneur du 24.
-6. 2004], des tâches de direction des opérations et de coordination;
+est autorité de police et assume des tâches de direction des opérations et de coordination dans
+le domaine de la protection de la population;
 
 e
 
-conseille et soutient les services de l'administration de la justice et des tribunaux situés dans son
-district pour les questions ayant trait au personnel, à l'organisation et à l'administration,
-conformément aux instructions fournies par la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques.
+assure, dans le cadre de ses tâches et de ses compétences, le rôle d’intermédiaire entre la
+population et les autorités cantonales ou communales;
 
-2 Les autres tâches du préfet ou de la préfète découlent de la législation spéciale.
+f
+
+assume des tâches dans le domaine de la lutte contre la violence domestique.
+
+2 Les autres tâches du préfet ou de la préfète sont régies par la législation spéciale.
 
 Art. 10
 Coordination et information
-1 Le préfet ou la préfète soutient et coordonne dans son district les activités qui ressortissent à la fois à
+1 Le préfet ou la préfète coordonne les activités entre l’administration cantonale et les communes dans
 
-l'administration cantonale et aux communes; il ou elle assure la transmission des affaires de part et d'autre
-et sert d'intermédiaire.
-2 L'administration cantonale et les communes mettent à sa disposition les informations et documents qui
+son arrondissement administratif; il ou elle assure la transmission des affaires de part et d’autre et sert
+d’intermédiaire.
+2 Les organes concernés mettent à temps à la disposition des préfets et des préfètes les informations et
 
-lui sont nécessaires pour remplir ses tâches au sens du 1er alinéa.
+documents qui leur sont nécessaires pour remplir ces tâches.
 Art. 11
-Conseils
-Le préfet ou la préfète se tient à la disposition de la population et des autorités pour les conseiller.
-Art. 12
-
 Sécurité et ordre public
-1 Le préfet ou la préfète veille à la sécurité et à l'ordre public dans son district et prend d'entente avec les
+1 Le préfet ou la préfète veille à la sécurité et à l’ordre public dans son arrondissement administratif et
 
-communes les mesures nécessaires afin de prévenir ou de supprimer tout fait pouvant les troubler ou les
-compromettre.
-2 Il ou elle dispose à cet effet des organes de police du canton et des communes [Teneur du 11. 3. 2007] ,
+prend, d’entente avec les communes et les services cantonaux compétents, les mesures nécessaires afin
+de prévenir ou de supprimer tout fait pouvant les troubler ou les compromettre.
+2 Il ou elle peut à cet effet faire appel au soutien des organes de police du canton et des communes, des
 
-des sapeurs-pompiers [Teneur du 25. 3. 2002] , de la protection civile ainsi que d'autres ressources en
-personnel et en matériel.
-Art. 13
-Exécution et entraide judiciaire
-Sous réserve d'une autre réglementation, le préfet ou la préfète pourvoit à l'exécution des jugements des
+sapeurs-pompiers et de la protection civile. En cas de besoin, d’autres ressources humaines ou
+matérielles peuvent être mises à sa disposition.
+Art. 12
+Exécution, entraide administrative et entraide judiciaire
+Dans le cadre de la législation spéciale, le préfet ou la préfète collabore à l’exécution des jugements des
 tribunaux ainsi que des décisions et décisions sur recours rendues par les autorités administratives et les
-autorités de justice administrative et, à la demande de ces dernières, leur accorde l'entraide judiciaire.
+autorités de justice administrative et, à la demande de ces dernières, leur accorde l’entraide administrative
+ou judiciaire.
+4. Dispositions diverses
+Art. 13
+Personnel, locaux, matériel
+Le canton met le personnel, les locaux, les installations et le matériel nécessaires à la disposition des
+préfets et des préfètes.
+
 Art. 14
-Autopsie
-1 Le préfet ou la préfète peut faire une enquête dans les cas de décès qui lui sont transmis par le ou la
+Règlement
+Le préfet ou la préfète fixe les tâches, les attributions et la responsabilité du personnel dans un règlement
+soumis à l’approbation de la Direction de la justice, des affaires communales et des affaires
+ecclésiastiques.
+5. Dispositions transitoires et dispositions finales
 
-juge d'instruction.
-2 Il ou elle ordonne l'autopsie officielle du cadavre si les proches du défunt ou de la défunte le demandent,
-
-puis remet le corps aux organes de police de la commune ou aux proches [Teneur du 11. 3. 2007] afin qu'il
-soit enseveli.
 Art. 15
-Assermentations et légalisations
-1 Le préfet ou la préfète fait prêter serment aux personnes soumises à cette obligation en vertu de la
+Dispositions transitoires
+1 La période de fonction des préfets et des préfètes qui, selon l’ancien droit, commence au 1er janvier
 
-législation spéciale ou reçoit leur promesse solennelle.
-2 Il ou elle légalise, à l'intention de l'administration fédérale ou cantonale, les signatures des agents et
+2008 prend fin à la date d’entrée en vigueur de la présente loi.
+2 Les préfets et les préfètes des arrondissements administratifs sont élus en application du nouveau droit
 
-agentes cantonaux ou communaux pour autant que la légalisation n'incombe pas à la Chancellerie d'Etat
-ou à une Direction du Conseil-exécutif, ainsi que les signatures des particuliers pour autant que la
-légalisation ne soit pas confiée à un ou une notaire inscrite au registre des notaires du canton de Berne.
-[Teneur du 22. 11. 2005]
-3 Le Conseil-exécutif désigne par voie d'ordonnance les agents et agentes cantonaux ou communaux
-
-dont la signature doit être légalisée par le préfet ou la préfète.
+pour cette date.
 Art. 16
-Enquêtes de l'autorité de surveillance
-a Ouverture
-1 En sa qualité d'autorité de surveillance, le préfet ou la préfète mène des enquêtes, sur dénonciation ou
-
-d'office.
-2 Les autorités communales et les autorités cantonales lui communiquent les irrégularités qu'elles
-
-constatent.
-3 Lorsque la surveillance ressortit de par la législation à une autre autorité, le préfet ou la préfète lui
-
-transmet la dénonciation ou lui fait part de ses propres constatations.
+Suppression de postes
+La législation sur le personnel est en principe applicable en cas de suppression de postes suite à la
+réforme de l’administration cantonale décentralisée. Le Conseil-exécutif peut édicter une réglementation
+dérogatoire.
 Art. 17
-b Procédure
-1 Le préfet ou la préfète peut procéder à la mise en sûreté de preuves ou ordonner des mesures
+Modifications d’actes législatifs
+Les actes législatifs suivants sont modifiés:
+1. Loi du 18 janvier 1993 sur les publications officielles (LPO) [RSB 103.1]
+2. Loi du 5 mai 1980 sur les droits politiques (LDP) [RSB 141.1]
+3. Loi du 8 novembre 1988 sur le Grand Conseil (LGC) [RSB 151.21]
+4. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi
+d’organisation, LOCA) [RSB 152.01]
+5. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.2]
+6. Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale (LOJ) [RSB 161.1]
+7. Loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11]
+8. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) [RSB 211.1]
+9. Loi du 22 novembre 1989 sur la privation de liberté à des fins d’assistance et sur d’autres
+mesures de l’assistance personnelle (LPLA) [RSB 213.316]
+10. Loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole (LDFB) [RSB 215.124.1]
+11. Loi du 25 septembre 1988 portant introduction à la loi fédérale du 16 décembre 1983 sur
+l’acquisition d’immeubles par des personnes à l’étranger (Li LFAIE) [RSB 215.126.1]
+12. Loi du 18 mars 1992 concernant les impôts sur les mutations et sur la constitution de gages
+(LIMG) []
+13. Loi du 15 janvier 1996 sur la mensuration officielle (LMO) [RSB 215.341]
+14. Code de procédure civile du canton de Berne du 7 juillet 1918 (CPC) [RSB 271.1]
+15. Loi du 16 mars 1995 portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite
+(LiLP) [RSB 281.1]
+16. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]
+17. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM) [RSB 341.1]
+18. Loi du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11]
+19. Loi du 8 septembre 1999 sur la protection du patrimoine (LPat) [RSB 426.41]
 
-provisionnelles au sens de la loi sur la procédure et la juridiction administratives [RSB 155.21].
-2 Lorsque le but de l'enquête l'exige, il ou elle peut également ordonner ou effectuer une perquisition
+20. Loi cantonale du 24 juin 2004 sur la protection de la population et sur la protection civile
+(LCPPCi) [RSB 521.1]
+21. Loi du 8 juin 1997 sur la police (LPol) [RSB 551.1]
+22. Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels [RSB 555.1]
+23. Loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP) [RSB 620.0]
+24. Loi du 3 octobre 1965 sur l’expropriation [RSB 711.0]
+25. Loi du 9 juin 1985 sur les constructions (LC) [RSB 721.0]
+26. Loi du 14 février 1989 sur l’entretien et sur l’aménagement des eaux (Loi sur l’aménagement des
+eaux, LAE) [RSB 751.11]
+27. Loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01]
+28. Loi du 4 novembre 1992 sur le travail, les entreprises et les installations (LTEI) [RSB 832.01]
+29. Loi du 7 février 1978 concernant les chambres cantonales de conciliation [RSB 833.21]
+30. Loi du 11 juin 2001 sur l’aide sociale (LASoc) [RSB 860.1]
+31. Loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP) [RSB
+871.11]
 
-domiciliaire. Les prescriptions du Code de procédure pénale sont applicables par analogie.
-3 Les dispositions régissant la séparation des pouvoirs sont réservées.
-
+32. Loi du 21 juin 1995 sur la pêche (LPê) [RSB 923.11]
+33. Loi du 4 novembre 1992 sur le commerce et l’industrie (LCI) [RSB 930.1]
+34. Loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR) [RSB 935.11]
+35. Loi du 4 mai 1993 sur les loteries [RSB 935.52]
 Art. 18
-Réglementation détaillée des tâches préfectorales
-
-Le Conseil-exécutif règle en détail les tâches et le degré d'occupation des préfets et des préfètes par voie
-d'ordonnance, conformément aux dispositions de la présente loi.
+Abrogation
+La loi du 16 mars 1995 sur les préfets et les préfètes (LPr) (RSB 152.321) est abrogée.
 Art. 19
-Protection juridique
-La protection juridique contre les décisions et décisions sur recours rendues par le préfet ou la préfète est
-régie par la loi sur la procédure et la juridiction administratives [RSB 155.21].
-IV. Personnel, administration et organisation
-Art. 20
-Personnel
-Le Conseil-exécutif autorise, dans les limites des contingents disponibles, les postes du personnel
-nécessaire.
-Art. 21
-Administration et organisation
-1 Le préfet ou la préfète veille à ce que sa préfecture remplisse les tâches qui lui incombent.
-2 Il ou elle définit l'organisation de la préfecture dans un règlement soumis à l'accord de la Direction de la
-
-justice, des affaires communales et des affaires ecclésiastiques et fixe les tâches, les attributions et la
-responsabilité du personnel.
-3 Le canton met l'infrastructure et les ressources nécessaires à la disposition de la préfecture.
-
-Art. 22
-Compétences en matière d'autorisation de dépenses
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques définit les compétences
-en matière d'autorisation de dépenses du préfet ou de la préfète.
-V. Dispostition finales
-Art. 23
-Abrogation d'actes législatifs
-Les actes législatifs suivants sont abrogés:
-1. loi du 3 septembre 1939 concernant les préfets, et
-2. décret du 12 novembre 1941 fixant l'organisation de la préfecture de Berne.
-Art. 24
 Entrée en vigueur
-1 Le Conseil-exécutif fixe la date d'entrée en vigueur de laprésente loi.
-2 L'entrée en vigueur peut être échelonnée.
-
-Berne, 16 mars 1995
+Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+Berne, le 28 mars 2006
 Au nom du Grand Conseil,
-le président: Marthaler
-le chancelier: Nuspliger
-ACE No 2348 du 6 septembre 1995:
-entrée en vigueur le 1er janvier 1997
-Appendice
-16.3.1995 L
-ROB 95–66; en vigueur dès le 1. 1. 1997
-Modifications
+le président: koch
+le vice-chancelier: Krähenbühl
+ACE no 2008 du 3 décembre 2008:
+Les dispositions ci-dessous de la loi du 28 mars 2006 sur les préfets et les préfètes (LPr) entrent en
+vigueur le 1er janvier 2009:
+–
 
-8.6.1997 L
-ROB 97–135 (art. 65); L sur la police; en vigueur dès le 1. 1. 1998
-25.3.2002 L
-ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP); en vigueur dès le 1.
-1. 2003
-20.11.2002 L
-ROB 03–42; en vigueur dès le 1. 8. 2003
-24.6.2004 L
-ROB 04–100 (art. 82); L cantonale sur la protection de la population et sur la protection civile (LCPPCi); en
-vigueur dès le 1. 1. 2005
-22.11.2005 L
-ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
-11.3.2007 L
-ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
+Article 1, alinéa 2
+
+–
+
+Article 15, alinéa 2
+
+–
+
+Article 17 chiffre 2, modification de l’article 43a de la loi du 5 mai 1980 sur les droits politiques
+(LDP; RSB 141.1)
+
+–
+
+Article 17, chiffre 4, article 39a de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
+de l’administration (loi d’organisation, LOCA; RSB 152.01) et annexe 2 à l’article 39a LOCA
+
+ACE no 1248 du 1er juillet 2009: (ROB 09–90)
+La loi sur les préfets et les préfètes (LPr) (ROB 08–134), arrêtée par le Grand Conseil le 28 mars 2006,
+entre en vigueur comme suit:
+le 1er janvier 2010, dans la mesure où elle n’a pas déjà été mise en vigueur par l’ACE no 2008 du 3
+décembre 2008.
+Appendice
+28.3.2006 L
+
+ROB 08–134; en vigueur dès le 1. 1. 2009 et le 1. 1. 2010 (ROB 09–90)
