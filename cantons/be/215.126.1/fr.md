@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2008-05-26"
-source: "https://www.lexfind.ch/tolv/121331/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -21,15 +21,16 @@ l'étranger (LFAIE [RS 211.412.41]),
 sur proposition du Conseil-exécutif,
 arrête:
 I. Autorités
-Article premier
+Art. 1
 Autorité de première instance
 1 Le préfet dont le district constitue le lieu de situation d'un immeuble ou de la majeure partie de plusieurs
 
 immeubles est l'autorité de première instance au sens de l'article 15, 1er alinéa, lettre a LFAIE [RS
 211.412.41].
-2 La Direction de l'économie publique tranche souverainement les conflits de compétence qui opposent
+2 La Direction de l'économie publique tranche les conflits de compétence qui opposent les préfets.
 
-les préfets.
+[Teneur du 10. 4. 2008]
+
 Art. 2
 Autorité habilitée à recourir
 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10 1997] est l'autorité habilitée
@@ -70,9 +71,10 @@ appartement dans un apparthôtel peut être autorisée dans les limites du conti
 LFAIE).
 Art. 7
 Communes à vocation touristique
-1 La Direction de l'économie publique, sur la proposition du conseil communal, détermine en dernier
+1 La Direction de l'économie publique, sur la proposition du conseil communal, détermine en qualité de
 
-ressort quelles sont les communes à vocation touristique au sens de l'article 9, 3e alinéa LFAIE.
+dernière instance cantonale [Teneur du 10. 4. 2008] quelles sont les communes à vocation touristique au
+sens de l'article 9, 3e alinéa LFAIE.
 2 Elle consulte le préfet ainsi que la Direction des travaux publics et demande l'approbation du Conseil
 
 fédéral.
@@ -203,8 +205,8 @@ Le Conseil-exécutif peut arrêter les dispositions d'exécution nécessaires.
 V. Dispositions finales
 Art. 17
 Abrogation de textes législatifs
-L'ordonnance cantonale du 13 novembre 1984 relative à la loi fédérale du 16 décembre 1983 sur
 
+L'ordonnance cantonale du 13 novembre 1984 relative à la loi fédérale du 16 décembre 1983 sur
 l'acquisition d'immeubles par des personnes à l'étranger est abrogée.
 Art. 18
 Entrée en vigueur
@@ -354,10 +356,10 @@ ROB 97–94; en vigueur dès le 1. 1. 1998
 10.11.1998 Li
 ROB 99–9; en vigueur dès le 22. 2. 1999
 15.2.1999 Li
+ROB 99–45; en vigueur dès le 26. 7. 1999
 
 Lützelflüh*
 
-ROB 99–45; en vigueur dès le 26. 7. 1999
 7.11.2000 Li
 ROB 00–132; en vigueur dès le 25. 12. 2000
 7.11.2000 Li
@@ -378,3 +380,5 @@ ROB 05–53; en vigueur dès le 25. 7. 2005
 ROB 08–31; en vigueur dès le 28. 4. 2008
 28.3.2008 Li
 ROB 08–35; en vigueur dès le 26. 5. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009

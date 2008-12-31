@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2008-05-26"
-source: "https://www.lexfind.ch/tolv/121331/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -27,9 +27,10 @@ Bewilligungsbehörde
 
 Grundstücke liegt, ist Bewilligungsbehörde im Sinn von Artikel 15 Absatz 1 Buchstabe a BewG [SR
 211.412.41].
-2 Bei Kompetenzkonflikten zwischen Regierungsstatthaltern entscheidet die Volkswirtschaftsdirektion
+2 Bei Kompetenzkonflikten zwischen Regierungsstatthaltern entscheidet die Volkswirtschaftsdirektion.
 
-endgültig.
+[Fassung vom 10. 4. 2008]
+
 Art. 2
 Beschwerdeberechtigte Behörde
 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] ist beschwerdeberechtigte
@@ -67,9 +68,9 @@ Wohneinheit in einem Apparthotel im Rahmen des kantonalen Kontingents bewilligt 
 BewG).
 Art. 7
 Fremdenverkehrsgemeinden
-1 Die Volkswirtschaftsdirektion bestimmt auf Antrag des Gemeinderats endgültig die
+1 Die Volkswirtschaftsdirektion bestimmt auf Antrag des Gemeinderats kantonal letztinstanzlich [Fassung
 
-Fremdenverkehrsgemeinden im Sinn von Artikel 9 Absatz 3 BewG. [SR 211.412.41]
+vom 10. 4. 2008] die Fremdenverkehrsgemeinden im Sinn von Artikel 9 Absatz 3 BewG. [SR 211.412.41]
 2 Sie hört den Regierungsstatthalter sowie die Baudirektion an und holt die Genehmigung des Bundesrats
 
 ein.
@@ -376,3 +377,5 @@ BAG 05–53, in Kraft am 25. 7. 2005
 BAG 08–31, in Kraft am 28. 4. 2008
 28.3.2008 EG
 BAG 08–35, in Kraft am 26. 5. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
