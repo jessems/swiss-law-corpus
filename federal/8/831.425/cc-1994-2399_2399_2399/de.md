@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2008)
+vom 3. Oktober 1994 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
@@ -54,12 +54,10 @@ SR 831.42
 2
 SR 221.229.1
 3
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 4
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 
 1
@@ -191,8 +189,7 @@ Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 20
 SR 831.40
 Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3604).
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 
 3
@@ -213,9 +210,9 @@ Art. 10
 
 Formen
 
-1 Der Vorsorgeschutz wird durch eine Freizügigkeitspolice oder durch ein Freizü-
+1 Der Vorsorgeschutz wird durch eine Freizügigkeitspolice oder durch ein Frei-
 
-gigkeitskonto erhalten.
+zügigkeitskonto erhalten.
 2 Als Freizügigkeitspolicen gelten besondere, ausschliesslich und unwiderruflich der
 
 Vorsorge dienende Kapital- oder Rentenversicherungen, einschliesslich allfälliger
@@ -257,8 +254,7 @@ SR 831.441.1
 SR 831.40
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-Eingefügt durch Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Eingefügt durch Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Aufgehoben durch Anhang Ziff. 3 der V vom 27. Okt. 2004, mit Wirkung seit
 1. Jan. 2005 (AS 2004 4643).
@@ -303,14 +299,39 @@ bei der Freizügigkeitspolice dem Deckungskapital;
 b.
 
 beim Freizügigkeitskonto der eingebrachten Austrittsleistung mit Zins; Aufwendungen für die Deckung der Risiken können abgezogen werden, ebenso
-Verwaltungskosten, wenn dies schriftlich vereinbart ist.
+Verwaltungskosten, wenn dies schriftlich vereinbart ist;
 
+b.23 beim Freizügigkeitskonto in der Form der reinen Sparlösung: der eingebrachten Austrittsleistung mit Zins;
+c.24 beim Freizügigkeitskonto in der Form der anlagegebundenen Sparlösung
+(Wertschriftensparen): dem aktuellen Wert der Anlage; Verwaltungskosten
+können abgezogen werden, wenn dies schriftlich vereinbart ist.
 Art. 14
 
 Barauszahlung
 
 Für die Barauszahlung gilt Artikel 5 FZG sinngemäss.
+
+20
+21
+22
+23
+24
+
+Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3086).
+SR 831.40
+SR 220
+Fassung gemäss Anhang Ziff. 1 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Eingefügt durch Anhang Ziff. 1 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+
+5
+
+831.425
 Art. 15
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
 Begünstigte Personen
 
@@ -318,25 +339,10 @@ Begünstigte Personen
 
 a.
 
-20
-21
-22
-
 im Erlebensfall die Versicherten;
 
-Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3086).
-SR 831.40
-SR 220
-
-5
-
-831.425
-
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
-
-b.23 im Todesfall in nachstehender Reihe:
-1.24 die Hinterlassenen nach Artikel 19, 19a und 20 BVG25,
+b.25 im Todesfall in nachstehender Reihe:
+1.26 die Hinterlassenen nach Artikel 19, 19a und 20 BVG27,
 2. natürliche Personen, die von der versicherten Person in erheblichem
 Masse unterstützt worden sind, oder die Person, die mit dieser in den
 letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft geführt hat oder die für den Unterhalt eines oder mehrerer
@@ -347,55 +353,52 @@ gemeinsamer Kinder aufkommen muss,
 
 Versicherten können im Vertrag die Ansprüche der Begünstigten näher
 bezeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit
-solchen nach Ziffer 2 erweitern.26
+solchen nach Ziffer 2 erweitern.28
 
-Art. 1627
+Art. 1629
 
 Auszahlung der Altersleistungen
 
 1 Altersleistungen von Freizügigkeitspolicen und Freizügigkeitskonten dürfen frü-
 
 hestens fünf Jahre vor und spätestens fünf Jahre nach Erreichen des Rentenalters
-nach Artikel 13 Absatz 1 BVG28 ausbezahlt werden.
+nach Artikel 13 Absatz 1 BVG30 ausbezahlt werden.
 2 Beziehen die Versicherten eine volle Invalidenrente der Eidgenössischen Invali-
 
 denversicherung und wird das Invaliditätsrisiko nach Artikel 10 Absätze 2 und 3
 zweiter Satz nicht zusätzlich versichert, so wird die Altersleistung auf Begehren der
 Versicherten vorzeitig ausbezahlt.
-Art. 1729
+Art. 1731
 
 Abtretung und Verpfändung
 
 Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
 noch abgetreten werden. Vorbehalten bleiben die Artikel 22 und 22d FZG sowie die
-Artikel 30b BVG30 und 331d OR31.
-
-23
-24
-
+Artikel 30b BVG32 und 331d OR33.
 25
 26
+
 27
 28
 29
-
 30
 31
+
+32
+33
 
 6
 
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 SR 831.40
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
 Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1996 3450).
 SR 831.40
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 SR 831.40
 SR 220
@@ -417,15 +420,21 @@ Art. 19
 
 Anlagevorschriften für Freizügigkeitsstiftungen
 
-1 Die Gelder der Freizügigkeitsstiftungen sind nach Artikel 71 Absatz 1 BVG32 und
+1 Die Gelder der Freizügigkeitsstiftung sind als Spareinlagen bei einer dem Banken-
 
-den Artikeln 49–60 der BVV 233 und nur bei oder durch Vermittlung einer dem
-Bundesgesetz vom 8. November 193434 über die Banken und Sparkassen (Bankengesetz) unterstellten Bank anzulegen.
+gesetz vom 8. November 193434 unterstellten Bank (Kontolösung) oder im Falle des
+Wertschriftensparens in einer der schweizerischen Aufsicht unterstellten kollektiven
+Anlage anzulegen.35
 2 Gelder, die eine Stiftung im eigenen Namen bei einer Bank anlegt, gelten als Spar-
 
-einlagen der einzelnen Versicherten im Sinne des Bankengesetzes.
+einlagen der einzelnen Versicherten im Sinne des Bankengesetzes vom 8. November
+1934.
+3 Für
 
-Abschnitt 2a:35 Zentralstelle 2. Säule
+die Anlage des Vermögens beim Wertschriftensparen gelten Artikel 71
+Absatz 1 BVG36 und die Artikel 49–58 BVV 237 sinngemäss.38
+
+Abschnitt 2a:39 Zentralstelle 2. Säule
 Art. 19a
 
 Register der vergessenen Guthaben
@@ -451,38 +460,43 @@ der gesamte Versichertenbestand im Sinne von Artikel 24b Absatz 3 FZG.
 wortlich. Er sorgt insbesondere für die Beachtung der Bestimmungen der Datenschutzgesetzgebung und für die Datensicherheit.
 3 In das Register werden folgende Daten aufgenommen:
 
-32
-33
-34
-35
-
 a.
 
+34
+35
+36
+37
+38
+39
+
 Name und Vorname, Geburtsdatum und AHV-Versichertennummer der Versicherten; sowie
-
-b.
-
-der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die
-betroffenen Versicherten Freizügigkeitskonten oder -policen führen.
-
+SR 952.0
+Fassung gemäss Anhang Ziff. 1 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
 SR 831.40
 SR 831.441.1
-SR 952.0
+Eingefügt durch Anhang Ziff. 1 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
 Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
 
 7
 
 831.425
-Art. 19b
+b.
 
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+
+der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die
+betroffenen Versicherten Freizügigkeitskonten oder -policen führen.
+
+Art. 19b
 
 Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
 a.
 
-das Bundesamt für Sozialversicherungen36 (BSV);
+das Bundesamt für Sozialversicherungen40 (BSV);
 
 b.
 
@@ -525,13 +539,13 @@ Finanzierung
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
 für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der Verordnung vom
-22. Juni 199837 über den Sicherheitsfonds BVG.
+22. Juni 199841 über den Sicherheitsfonds BVG.
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
-36
-37
+40
+41
 
 8
 
@@ -544,38 +558,43 @@ Freizügigkeitsverordnung
 831.425
 
 3. Abschnitt: Schlussbestimmungen
-Art. 2038
+Art. 2042
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. November 198639 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+Die Verordnung vom 12. November 198643 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
 Art. 22
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 18. April 198440 über die berufliche Alters-,
+1. Die Verordnung vom 18. April 198444 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVV 2) wird wie folgt geändert:
 Art. 11 Abs. 3 Bst. a
-...
-2. Die Verordnung vom 13. November 198541 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)
+…
+2. Die Verordnung vom 13. November 198545 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)
 wird wie folgt geändert:
 Art. 3 Abs. 2 Bst. d
-...
-Art. 2342
-Art. 23a43
+…
+Art. 2346
+Art. 23a47
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-38
-39
-40
-41
+Schlussbestimmung der Änderung vom 19. September 200848
+Die Anlage der Gelder der Freizügigkeitsstiftungen ist bis zum 1. Januar 2011 an die
+Bestimmungen dieser Änderung anzupassen.
 42
 43
+44
+45
+46
+47
+
+48
 
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -585,8 +604,9 @@ SR 831.461.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773). Aufgehoben durch
-Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit
-Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts,
+mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2008 4651
 
 9
 
