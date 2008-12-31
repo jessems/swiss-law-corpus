@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.113"
 title: "Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67818/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/67821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Entlöhnung (Entlöhnungsverordnung)
 vom 01. Dezember 1998 1
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Abs. 2 Ziff. 2-5, 7, 8 des Gesetzes
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Abs. 2 Ziff. 2–5, 7, 8 des Gesetzes
 vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 2 ,
 beschliesst:
 I.
@@ -24,7 +24,7 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt im Rahmen der Art. 1-3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
+Diese Verordnung gilt im Rahmen der Art. 1–3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
 beschäftigten Personen, soweit die Spezialgesetzgebung für einzelne Personalkategorien keine abweichenden
 Bestimmungen enthält.
 § 2
@@ -108,8 +108,12 @@ Wird kein Einvernehmen erzielt, entscheidet der Regierungsrat.
 
 Zuordnung
 
-Jede Stelle wird aufgrund des Funktionswertes einem Funktions- und Leistungslohnband gemäss Anhang 2 zugeordnet.
+1 Jede Stelle wird aufgrund des Funktionswertes einem Funktions- und Leistungslohnband gemäss Anhang 2
+zugeordnet.
 
+2 Für die Schulleitungen an Gemeindeschulen wird der Funktionswert sowie das anzuwendende Funktions- und
+
+Leistungslohnband in Anhang 7 festgelegt. 16
 III.
 § 6
 
@@ -170,7 +174,6 @@ individuelle Lohnentwicklung zur Verfügung stehenden Mittel. 12
 Lohnfestsetzung
 
 1 Die vom Personalamt berechneten Lohnvorschläge werden der für die Lohnfestsetzung zuständigen Instanz gemäss
-
 Anhang 1 der Personalverordnung 3 schriftlich mitgeteilt. Sie kann diese Lohnvorschläge verändern, ist jedoch an die
 zur Verfügung stehende Lohnsumme gebunden.
 2 Die Lohnliste wird von den zuständigen Instanzen unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
@@ -187,15 +190,12 @@ IV.
 ZULAGEN
 
 A.
-
-Sozialzulagen
-
 § 14
 
+Sozialzulagen
 Geburtszulage
 
 1 Bei der Geburt eines Kindes wird den Mitarbeiterinnen und Mitarbeitern eine Geburtszulage entrichtet. Sie beträgt Fr.
-
 500.–. 15
 2 Die Arbeitgeberin oder der Arbeitgeber entrichtet je Geburt eine Geburtszulage. Haben beide Elternteile Anspruch
 auf dieselbe Geburtszulage, wird sie anteilsmässig entrichtet. 15
@@ -204,19 +204,26 @@ nächstfolgenden Lohnzahlung.
 
 § 15
 
-Familienzulage
+Familienzulage 17
 
-1 Die Mitarbeiterinnen und Mitarbeiter, die gemäss Art. 13 oder 14 des Gesetzes über die Familienzulagen
-(Familienzulagengesetz) 4 eine Kinder- oder Ausbildungszulage erhalten, wird eine Familienzulage im Betrage von Fr.
-100.– je Monat entrichtet. 14
-2 Die Familienzulage wird entsprechend dem Beschäftigungsgrad anteilsmässig ausbezahlt.
+1 Mitarbeiterinnen und Mitarbeiter, die gestützt auf das Bundesgesetz vom 24. März 2006 über die Familienzulagen
+
+(FamZG) 18 sowie das Einführungsgesetz vom 25. Juni 2008 zum Bundesgesetz über die Familienzulagen (kFamZG)
+4 eine Kinder- oder Ausbildungszulage erhalten, haben Anspruch auf eine Familienzulage im Betrage Fr. 100.– je
+Monat.
+2 Erhält eine Mitarbeiterin oder ein Mitarbeiter aufgrund der Anspruchskonkurrenz gemäss Art. 7 FamZG 18 keine
+
+Kinder- oder Ausbildungszulage, wird die Familienzulage trotzdem ausbezahlt.
+3 Die Familienzulage wird entsprechend dem Beschäftigungsrad anteilsmässig ausbezahlt.
+4 Je Familie wird höchstens eine Zulage entrichtet. Haben mehrere Personen Anspruch auf dieselbe Familienzulage,
+wird sie anteilsmässig entrichtet.
 
 § 16
 
-Kinder- und Ausbildungszulagen 14
+Kinder- und Ausbildungszulagen 17
 
-Für die Kinder- und Ausbildungszulagen finden die einschlägigen Bestimmungen der kantonalen Gesetzgebung über die
-Familienzulagen 4 Anwendung.
+Für die Kinder- und Ausbildungszulagen finden die Bestimmungen des Bundesgesetzes über die Familienzulagen 18
+sowie des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen 4 Anwendung.
 B.
 § 17
 
@@ -354,9 +361,6 @@ Mitarbeiterinnen und Mitarbeiter beziehen für berufliche Inanspruchnahme:
 innerhalb des Kantons Fr. 22.–, wenn auswärts das Mittagessen eingenommen werden muss;
 
 ausserhalb des Kantons:
-
-§ 28
-
 a)
 
 eine Spesenentschädigung von Fr. 10.– je Halbtag;
@@ -364,9 +368,11 @@ eine Spesenentschädigung von Fr. 10.– je Halbtag;
 b)
 
 eine Spesenentschädigung von Fr. 30.– je auswärts eingenommene Hauptmahlzeit, wenn diese nicht von der
-Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen wird;
 
+Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen wird;
 c)
+
+§ 28
 
 eine Entschädigung von Fr. 100.–, sofern auswärts übernachtet werden muss und die Kosten nicht von der
 Arbeitgeberin beziehungsweise vom Arbeitgeber oder Dritten übernommen werden; kostet die Übernachtung
@@ -407,8 +413,7 @@ V.
 § 29
 
 ENTLÖHNUNG UNTER BESONDEREN UMSTÄNDEN
-Entlöhnung während des Militär- oder
-Bevölkerungsschutzdienstes
+Entlöhnung während des Militär- oder Bevölkerungsschutzdienstes
 1. Anspruch
 
 Mitarbeiterinnen und Mitarbeiter haben während eines Militär- oder Bevölkerungsschutzdienstes (obligatorische Kurse,
@@ -450,6 +455,7 @@ gemäss Abs. 1 und 2 anteilsmässig zurückzuzahlen.
 1 Wird Mitarbeiterinnen oder Mitarbeitern während eines Militär- oder Bevölkerungsschutzdienstes, J+S-Kurses und
 dergleichen die Entlöhnung durch die Arbeitgeberin oder den Arbeitgeber ganz oder teilweise ausbezahlt, fallen die
 durch die Ausgleichskasse zu entrichtenden Erwerbsausfallentschädigungen an die Arbeitgeberin oder den Arbeitgeber.
+
 2 Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die Erwerbsausfallentschädigung, wenn die Dienstleistung nur
 an einzelnen arbeitsfreien Tagen erfolgt.
 3 Die Dienstmeldekarte für die Geltendmachung der Erwerbsausfallentschädigung ist binnen zehn Tagen nach
@@ -461,7 +467,6 @@ Beendigung des Dienstes der Arbeitgeberin oder dem Arbeitgeber unterschrieben zu
 
 Freiwillige Militär- oder Bevölkerungsschutzdienste bedürfen der Bewilligung durch den Regierungsrat, sofern hiefür nicht
 Ferien oder Kompensationszeit eingesetzt werden kann. Für bewilligte freiwillige Dienstleistungen wird keine Entlöhnung
-
 entrichtet.
 § 33
 
@@ -573,3 +578,15 @@ Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2061; in 
 15
 
 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1873; in Kraft seit 1. Januar 2008
+
+16
+
+Fassung gemäss Regierungsratsbeschluss vom 11. November 2008, A 2008, 2274; in Kraft seit 1. Januar 2009
+
+17
+
+Fassung gemäss Regierungsratsbeschluss vom 18. November 2008, A 2008, 2317; in Kraft seit 1. Januar 2009
+
+18
+
+NG 836.2
