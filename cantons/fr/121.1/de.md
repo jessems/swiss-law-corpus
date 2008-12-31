@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/19514/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/19515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
@@ -49,6 +49,10 @@ Grossratsgesetz
 
 121.1
 
+Art. 2a
+Vorwiegend politischer Charakter der Entscheide
+Ohne anders lautende Bestimmung werden die Entscheide des Grossen
+Rates und seiner Organe in letzter kantonaler Instanz getroffen.
 2. TITEL
 Organisation des Grossen Rates
 1. KAPITEL
@@ -82,16 +86,15 @@ zugewiesen sind.
 3 Es hat insbesondere folgende Befugnisse:
 a) Es achtet auf den guten Betrieb des Grossen Rates, der Organe und des
 Sekretariats.
-b) Es setzt die Kommissionen ein, teilt ihnen Geschäfte zu und ernennt
-die Mitglieder, wenn diese Befugnisse nicht dem Grossen Rat
-übertragen sind.
-
 2
 
 Grossratsgesetz
 
 121.1
 
+b) Es setzt die Kommissionen ein, teilt ihnen Geschäfte zu und ernennt
+die Mitglieder, wenn diese Befugnisse nicht dem Grossen Rat
+übertragen sind.
 c) Es plant die Sitzungen des Grossen Rates, beschliesst die Liste der
 Verhandlungsgegenstände und die Art ihrer Behandlung.
 d) Es koordiniert die Beziehungen des Grossen Rates zu den anderen
