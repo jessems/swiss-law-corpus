@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordonnance du DFF du 10 février 1993 sur la déduction des frais professionnels des personnes exerçant une activité lucrative dépendante en matière d'impôt fédéral direct (Ordonnance sur les frais professionnels)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dépendante en matière d’impôt fédéral direct
 642.118.1
 
 (Ordonnance sur les frais professionnels)1
-du 10 février 1993 (Etat le 12 décembre 2006)
+du 10 février 1993 (Etat le 1er janvier 2009)
 
 Le Département fédéral des finances,
 vu l’art. 26 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
@@ -55,14 +55,14 @@ ordonnance.
 
 RO 1993 1363
 1
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
 2
 RS 642.11
 3
 RS 642.118
 4
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
 
 1
@@ -130,9 +130,9 @@ principaux ne peuvent être pris à domicile aux heures habituelles.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
 
 Ordonnance sur les frais professionnels
@@ -189,7 +189,7 @@ au lieu de séjour par le déplacement entre le logement et le lieu de travail, 
 
 7
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
 
 3
@@ -222,7 +222,7 @@ fiscale 2007, le droit actuel est applicable jusqu’au 31 décembre 2007.
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 3 nov. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFF du 3 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4887).
 [RO 1992 1166]
 RO 2006 4887
@@ -233,42 +233,44 @@ Ordonnance sur les frais professionnels
 
 Appendice11
 (art. 3)
-A partir de l’année fiscale 2007, les déductions forfaitaires selon l’art. 3 s’élèvent à:
+A partir de l’année fiscale 2009, les déductions forfaitaires selon l’art. 3 s’élèvent à:
 Frais de déplacement avec un véhicule privé
 (art. 5, al. 3)
 – vélos,
-cyclomoteurs,
+cyclomoteurs et motocycles avec plaque
 par an
-motocycles légers12
-– motocycles13
-par kilomètre parcouru14
+d’immatriculation sur
+fond jaune,
+– motocycles avec plaque par kilomètre parcouru12
+d’immatriculation sur
+fond blanc
 – autos
-par kilomètre parcouru7
+par kilomètre parcouru12
 Surplus de dépenses pour repas
 a. Pour les repas pris hors du domicile et lors de travail
 par équipes ou de nuit
 (art. 6, al. 1 et 2)
 – déduction totale
 pour repas principal,
-resp. par jour
+par jour
 par an
 – demi-déduction
 pour repas principal,
-resp. par jour
+par jour
 par an
 b. Lors du séjour hors du domicile
 (art. 9, al. 2)
 – déduction totale
 par jour
 par an
-– déduction partielle15 par jour
+– déduction partielle13 par jour
 par an
 
 Fr.
 
 700.—
 –.40
-–.65
+–.70
 
 15.—
 3200.—
@@ -281,12 +283,22 @@ Fr.
 
 Autres frais professionnels
 (art. 7, al. 1)
+
+Activité accessoire
+(art. 10)
+
+11
+
+12
+
+13
+
 3 % du salaire net,
 au minimum, par an
 au maximum, par an
 
-1900.—
-3800.—
+2000.—
+4000.—
 
 20 % des revenus nets,
 au minimum, par an
@@ -295,20 +307,9 @@ au maximum, par an
 800.—
 2400.—
 
-Activité accessoire
-(art. 10)
-
-11
-12
-13
-14
-
-15
-
 Introduit par le ch. I de l’O du 29 juin 1994 (RO 1994 1673). Nouvelle teneur selon le
-ch. I de l’O du DFF du 19 juin 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3247).
-Cylindrée jusqu’à 50 cm3, plaque d’immatriculation avec fond jaune.
-Cylindrée au-dessus de 50 cm3, plaque d’immatriculation avec fond blanc.
+ch. I de l’O du DFF du 21 juillet 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4077).
 Demeure réservé l’art. 5, al. 4 (échelonnement des déductions forfaitaires en fonction du
 nombre de km parcourus, limitation pour le déplacement aller et retour de midi à la
 déduction accordée pour les repas pris hors du domicile).
