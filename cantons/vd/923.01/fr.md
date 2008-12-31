@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "923.01"
 title: "LOI sur la pêche"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103242/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19924"
 format: "pdf"
 ---
 
-Adopté le 29.11.1978, entrée en vigueur le 09.02.1979 - Etat au 01.01.2007 (en vigueur)
+Adopté le 29.11.1978, entrée en vigueur le 09.02.1979 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la pêche
@@ -195,7 +195,7 @@ acquièrent un permis annuel ou mensuel.
 Pêche
 
 Art. 18
-Retrait du permis 2, 3
+Retrait du permis 2, 3, 4
 1
 Le permis ainsi que le droit de pêche peuvent être retirés par le service :
 a. lorsqu'un fait excluant leur octroi se produit ou parvient après coup à sa connaissance;
@@ -210,8 +210,8 @@ f. ...
 2
 
 La durée du retrait du permis et du droit de pêche est de cinq ans lorsqu'il s'agit de l'une des infractions énoncées sous
-lettres b) ou c) et de trois ans lorsqu'il s'agit d'une infraction énoncée sous lettre d). Le Conseil d'Etat fixe la durée du retrait
-du permis et du droit de pêche pour les infractions énoncées sous lettre e).
+lettres b) ou c) et de trois ans lorsqu'il s'agit d'une infraction énoncée sous lettre d). Le règlement fixe la durée du retrait du
+permis et du droit de pêche pour les infractions énoncées sous lettre e).
 3
 
 Lorsque le titulaire fait l'objet d'une poursuite pénale pour infraction intentionnelle à la législation sur la pêche ou pour
@@ -280,15 +280,16 @@ Art. 25
 Capture d'appâts 3
 1
 Le département fixe les conditions de capture des poissons et organismes aquatiques servant d'appâts.
+
+923.01
+
+L. pêche
+
 Art. 26
 Récolte d'invertébrés aquatiques 3
 1
 La récolte d'invertébrés aquatiques ne doit pas porter préjudice au milieu et à l'équilibre des populations animales.
-
-923.01
 2
-
-L. pêche
 
 Elle fait l'objet d'une autorisation du service qui fixe dans chaque cas les conditions de récolte.
 
@@ -380,16 +381,16 @@ Art. 37
 Régulation des peuplements 3
 1
 Le département peut prendre des mesures en vue d'améliorer la composition des peuplements de poissons.
-Art. 38
-Pêches de régulation 3
-1
-Le service peut autoriser ou exécuter lui-même des pêches spéciales destinées à limiter les peuplements de certaines
-espèces de poissons.
 
 923.01
 
 Pêche
 
+Art. 38
+Pêches de régulation 3
+1
+Le service peut autoriser ou exécuter lui-même des pêches spéciales destinées à limiter les peuplements de certaines
+espèces de poissons.
 Art. 39
 Reproduction du poisson 2, 3
 1
@@ -467,6 +468,11 @@ Art. 48
 Etat sanitaire de la faune aquatique
 1
 Les poissons et écrevisses malades seront immédiatement signalés ou remis au garde-pêche permanent.
+
+923.01
+
+L. pêche
+
 Art. 49
 Travaux spéciaux
 1
@@ -474,10 +480,7 @@ Dans un but scientifique ou d'aménagement piscicole, le département peut prend
 légales ou réglementaires. Ces mesures seront toutefois limitées à une opération déterminée visant exclusivement certaines
 espèces et certaines eaux.
 
-923.01
 Chapitre V
-
-L. pêche
 
 Protection des biotopes
 
@@ -518,10 +521,10 @@ Entrave à l'exercice de la pêche
 Il est interdit d'entraver l'exercice de la pêche, notamment en jetant dans les eaux des objets ou des matières qui sont de
 nature à éloigner les poissons et les écrevisses ou à détériorer les engins de pêche.
 Art. 56
-Navigation 2
+Navigation 2, 4
 1
 Dans la mesure où elle porte préjudice à la pêche ou à la faune aquatique, la navigation dans les rivières, les lacs et les
-étangs peut être restreinte ou interdite par le Conseil d'Etat.
+étangs peut être restreinte ou interdite par le département.
 2
 
 Si les circonstances l'exigent, le Conseil d'Etat peut prendre des mesures de caractère local ou régional afin de concilier
@@ -529,7 +532,7 @@ les intérêts de la pêche, de la navigation et des autres activités nautiques
 autonomes.
 3
 
-Avant de prendre sa décision, le Conseil d'Etat consulte les communes intéressées.
+Avant de prendre sa décision, l'autorité compétente consulte les communes intéressées.
 
 Chapitre VI
 
@@ -552,6 +555,10 @@ Fonds cantonal d'aménagement piscicole
 1
 Il est créé un fonds affecté au financement des mesures d'aménagement piscicole, notamment les mesures
 d'empoissonnement et celles destinées à l'amélioration et à la protection des habitats naturels du poisson.
+
+923.01
+
+Pêche
 2
 
 Ce fonds est géré par l'Etat et alimenté par:
@@ -567,9 +574,6 @@ g. la capitalisation des intérêts du fonds.
 
 Le Conseil d'Etat Bfixe la part du produit des permis qui doit être versée annuellement au fonds.
 
-923.01
-
-Pêche
 4
 
 Les avoirs de la caisse de repeuplement de la pêche créée par décision du Conseil d'Etat du 30 novembre 1949 sont
@@ -655,6 +659,11 @@ Art. 64
 Gardes-pêche auxiliaires
 1
 Le département nomme également des gardes-pêche auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
+
+923.01
+
+L. pêche
+
 2
 
 Les gardes-pêche auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches
@@ -665,18 +674,15 @@ Formation des gardes-pêche
 Le département peut organiser des cours de formation à l'intention des gardes-pêche et des agents qui collaborent à la
 surveillance de la pêche et à l'aménagement piscicole.
 
-923.01
 Chapitre VIII
-
-L. pêche
 
 Voies de droit
 
 Art. 66
-Principe
+Principe 5
 1
-Les décisions prises en vertu de la présente loi et de ses dispositions d'exécution peuvent faire l'objet d'un recours selon
-les dispositions générales sur l'organisation judiciaire Aet la procédure administrative B.
+La loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux
+recours contre dites décisions.
 Art. 67
 Voies de droit des associations
 1
@@ -747,7 +753,7 @@ Tableau des modifications ( LPêche )
 923.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur la pêche (LPêche)
 du 29.11.1978
@@ -852,7 +858,7 @@ Modification
 Introduction
 Modification
 
-historique article
+historique
 
 ev le 01.01.1994
 
@@ -871,33 +877,21 @@ Alinéa(s)
 1,2
 1g
 
+(RA/FAO 24.11.2006)
+
 923.01-03
 
 modif. en
 
-(RA/FAO 24.11.2006)
+EMPL :
+31.10.2006 pm 4729
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+1er débat :
+31.10.2006 pm 4772
 
-ev le 01.01.2007
+2ème débat :
+07.11.2006 am 4824
 
-(RA/FAO 16.01.2007)
-
-bloc le 07.11.2006
 Art.
 2a
 6
@@ -916,22 +910,6 @@ Art.
 25
 26
 28
-29
-30
-32
-
-Alinéa(s)
-
-1
-2,3
-1
-3,4
-1 e,2-3
-1f
-2
-2,3
-2
-1b
 
 En vigueur le
 
@@ -953,31 +931,62 @@ Modification
 Modification
 Modification
 Modification
-Modification
-Modification
-Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
+ev le 01.01.2007
+
+(RA/FAO 16.01.2007)
+
+bloc le 07.11.2006
+
+Alinéa(s)
+
+1
+2,3
+1
+3,4
+1 e,2-3
+1f
+2
+2,3
+2
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+29
+30
+32
 36
 37
 38
@@ -998,6 +1007,8 @@ historique article
 63
 69
 
+1b
+
 1
 1
 2
@@ -1005,6 +1016,18 @@ historique article
 
 Inconnue
 
+1
+1b
+1
+4
+
+923.01-04
+
+modif. en
+
+Modification
+Modification
+Modification
 Modification
 Modification
 Modification
@@ -1025,36 +1048,30 @@ Introduction
 Modification
 Modification
 
-modif. en
-
 (RA/FAO 20.05.2008)
 
-1
-1b
-1
-4
-
-923.01-04
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -1080,10 +1097,14 @@ Etat
 Modification
 Modification
 
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1092,13 +1113,45 @@ Art.
 
 Alinéa(s)
 
+923.01-06
+
 En vigueur le
-Inconnue
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 16.06.2009)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+68
+68
+69
+
+Alinéa(s)
+1
+2-3
+1
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Modification
+
+historique
+historique
+historique
 
 Tableau des commentaires (LPêche)
 
@@ -1125,9 +1178,9 @@ lien vers article
 
 Comm. A : Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
 Comm. B : Voir accord du 20.11.1980 entre le Conseil fédéral suisse et le Gouvernement de la République
-française concernant la pêche dans le lac Léman ( RSV 923.93) et règlement du 13.10.2005
-d'application de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République
-française concernant la pêche dans le lac Léman ( RSV 923.93.1)
+française concernant la pêche dans le lac Léman ( RSV 923.93) et règlement
+du 07.10.2010 d'application de l'Accord entre le Conseil fédéral suisse et le Gouvernement de
+la République française concernant la pêche dans le lac Léman ( RSV 923.93.1)
 Comm. C : Voir concordat du 07.10.1999 sur la pêche dans le lac Léman ( RSV 923.95), règlement du
 29.06.2000 d'exécution du concordat intercantonal du 07.10.1999 sur la pêche dans le lac
 Léman ( RSV 923.95.1) et Concordat du 19.05.2003 sur la pêche dans le lac de Morat ( RSV
@@ -1159,6 +1212,7 @@ Art. 51
 lien vers article
 
 Comm. A : Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+
 Art. 52
 
 lien vers article
@@ -1170,6 +1224,7 @@ Art. 58
 lien vers article
 
 Comm. A : Loi fédérale du 21.06.1991 sur la pêche (RS 923.0)
+
 Comm. B : Voir art. 41 du règlement du 16.02.1979 d'application de la loi du 29.11.1978 sur la pêche (
 RSV 923.01.1)
 
@@ -1184,8 +1239,7 @@ Art. 66
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 sur l'organisation judiciaire ( RSV 173.01)
-Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
 
 Art. 68
 
