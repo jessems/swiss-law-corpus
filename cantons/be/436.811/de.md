@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/113745/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -184,7 +184,7 @@ Rektorat fest. [Fassung vom 12. 3. 2008]
 Art. 13
 Zuständigkeiten
 1. Anstellung
-Ernennungsbehörden sind
+Anstellungsbehörde [Fassung vom 15. 10. 2008] sind
 a
 
 der Schulrat für die Rektorin oder den Rektor sowie die Departementsleiterinnen und
@@ -230,9 +230,9 @@ Bestimmungen der Personalgesetzgebung abgegolten.
 Arbeitszeit anrechenbar.
 Art. 17
 Auflösung des Anstellungsverhältnisses
-Die Ernennungsbehörde sowie die Dozentinnen und Dozenten können das Anstellungsverhältnis unter
-Einhaltung einer Kündigungsfrist von drei Monaten auf das Ende eines Semesters auflösen. Im
-gegenseitigen Einvernehmen kann von Termin und Frist abgewichen werden.
+Die Anstellungsbehörde [Fassung vom 15. 10. 2008] sowie die Dozentinnen und Dozenten können das
+Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auf das Ende eines
+Semesters auflösen. Im gegenseitigen Einvernehmen kann von Termin und Frist abgewichen werden.
 Art. 18
 Ferien
 Dozentinnen und Dozenten beziehen ihre Ferien in der Regel während der unterrichtsfreien Zeit.
@@ -241,9 +241,9 @@ Zeitpunkt des Rücktritts
 1 Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des Semesters zurück, in dem
 
 sie ihr 65. Altersjahr vollenden.
-2 Die Ernennungsbehörde kann in begründeten Fällen den Rücktritt auf Ende des Monats bewilligen, in
+2 Die Anstellungsbehörde [Fassung vom 15. 10. 2008] kann in begründeten Fällen den Rücktritt auf Ende
 
-dem die Dozentin oder der Dozent das 65. Altersjahr vollendet.
+des Monats bewilligen, in dem die Dozentin oder der Dozent das 65. Altersjahr vollendet.
 Art. 20
 Anforderungen
 1 Ausnahmsweise kann auch als Dozentin oder Dozent im Sinne von Artikel 11 Absatz 1 Buchstabe c
@@ -277,13 +277,16 @@ wirken bei der Verwaltung der Berner Fachhochschule mit.
 2 Die anwendungsorientierten Forschungs- und Entwicklungsprojekte orientieren sich an den Forschungs-
 
 und Ausbildungsschwerpunkten der Berner Fachhochschule.
-3 Der Auftrag wird periodisch angepasst.
+3 Der Auftrag wird periodisch angepasst. Der Schulrat regelt das Nähere durch Reglement. [Fassung vom
+
+17. 12. 2008]
 
 Art. 22
 Arbeitszeit
 1 Die Jahresarbeitszeit der Dozentinnen und Dozenten entspricht grundsätzlich derjenigen des Personals
 
 der bernischen Kantonsverwaltung.
+
 2 Dozentinnen und Dozenten sind in der Regel zu 80 Prozent in der Lehre und zu 20 Prozent in der
 
 Forschung tätig. [Fassung vom 28. 6. 2006]
@@ -429,8 +432,9 @@ Nebenbeschäftigungen innerhalb des Fachgebiets
 1. Begriff
 1 Als Nebenbeschäftigungen innerhalb des Fachgebiets gelten Tätigkeiten, die im Rahmen des Auftrages
 
-gemäss Anstellungsverfügung liegen, jedoch nicht unmittelbar mit der Erfüllung des Auftrags der Dozentin
-oder des Dozenten zusammenhängen und zu wesentlichen Teilen persönlich ausgeführt werden.
+gemäss Arbeitsvertrag [Fassung vom 15. 10. 2008] liegen, jedoch nicht unmittelbar mit der Erfüllung des
+Auftrags der Dozentin oder des Dozenten zusammenhängen und zu wesentlichen Teilen persönlich
+ausgeführt werden.
 2 Nebenbeschäftigungen innerhalb des Fachgebiets sind namentlich
 
 a
@@ -439,8 +443,8 @@ Lehraufträge in der Aus- und Weiterbildung an anderen Hochschulen und Instituti
 
 b
 
-Tätigkeiten im Dienstleistungsbereich wie Beratungen, Verwaltungsratsmandate oder
-Schiedsgerichtstätigkeit.
+Tätigkeiten im Dienstleistungsbereich wie Beratungen, Verwaltungsrats- und
+Stiftungsratsmandate oder Schiedsgerichtstätigkeit. [Fassung vom 17. 12. 2008]
 
 Art. 31
 2. Generell erlaubte Nebenbeschäftigungen
@@ -473,14 +477,19 @@ Art. 32
 3. Bewilligung
 1 Die übrigen Nebenbeschäftigungen, namentlich Dauermandate in der Beratung oder in der
 
-Weiterbildung sowie Verwaltungsratsmandate bedürfen einer Bewilligung der Rektorin oder des Rektors
-[Fassung vom 12. 3. 2008] . Entsprechende Gesuche sind auf dem Dienstweg einzureichen.
+Weiterbildung sowie Verwaltungsrats- und Stiftungsratsmandate [Fassung vom 17. 12. 2008] bedürfen einer
+Bewilligung der Rektorin oder des Rektors [Fassung vom 12. 3. 2008] . Entsprechende Gesuche sind auf
+dem Dienstweg einzureichen.
 2 Bei dauernder, erheblicher Belastung durch die Nebenbeschäftigungstätigkeit wird die Bewilligung an
 
 die Bedingung geknüpft, den Beschäftigungsgrad herabzusetzen.
 3 Teilzeitbeschäftigte unterstehen diesen Bestimmungen nicht, sofern die Tätigkeiten den Arbeitszeitanteil
 
 ausserhalb des Anstellungsverhältnisses betreffen.
+4 Nebenbeschäftigungen dürfen nicht im Namen der Berner Fachhochschule ausgeübt werden. [Eingefügt
+
+am 17. 12. 2008]
+
 Art. 33
 4. Stellvertretung
 Es ist grundsätzlich nicht gestattet, sich aufgrund einer Nebenbeschäftigung für Lehrveranstaltungen
@@ -543,7 +552,7 @@ Art. 38
 1 Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten, die vorübergehend mit einem
 
 Lehrauftrag an der Berner Fachhochschule tätig sind.
-2 Ihre Anstellung ist befristet und erfolgt durch öffentlich-rechtlichen Vertrag.
+2 Ihre Anstellung ist befristet. [Fassung vom 15. 10. 2008]
 3 Sie werden durch Einreihung in eine Gehaltsklasse oder einen Pauschalbetrag entschädigt, sofern ihr
 
 Aufenthalt nicht durch Drittmittel finanziert wird.
@@ -563,7 +572,8 @@ Anforderungen, Anstellungsverhältnis
 1 Assistentinnen und Assistenten verfügen grundsätzlich über ein abgeschlossenes Hochschulstudium.
 2 Ihre Anstellung ist auf höchstens drei Jahre befristet. Aus wichtigen Gründen kann die
 
-Ernennungsbehörde eine Verlängerung der Anstellungsdauer um höchstens zwei Jahre bewilligen.
+Anstellungsbehörde [Fassung vom 15. 10. 2008] eine Verlängerung der Anstellungsdauer um höchstens
+zwei Jahre bewilligen.
 3 Assistentinnen und Assistenten beziehen ihre Ferien in der Regel während der unterrichtsfreien Zeit.
 4 Das Anstellungsverhältnis kann beidseitig unter Einhaltung folgender Kündigungsfristen jeweils auf Ende
 
@@ -606,17 +616,11 @@ Zeit.
 
 jeweils auf Ende des Monats aufgelöst werden.
 3.2.8 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter
-Art. 43
+Art. 43 [Fassung vom 15. 10. 2008]
 Anstellung
-1 Mitarbeiterinnen und Mitarbeiter, deren Gehalt ganz oder teilweise aus Drittmitteln finanziert wird,
-
-werden für den entsprechenden Beschäftigungsgrad durch öffentlich-rechtlichen Vertrag angestellt.
-2 Artikel 13 gilt sinngemäss.
-3 Der Anstellungsvertrag ist in der Regel befristet. Er muss den Hinweis enthalten, dass das Gehalt aus
-
-Drittmitteln finanziert wird.
-4 ... [Aufgehoben am 28. 6. 2006]
-
+Der Arbeitsvertrag der Mitarbeiterinnen und Mitarbeiter, deren Gehalt ganz oder teilweise aus Drittmitteln
+finanziert wird, ist in der Regel befristet. Er muss den Hinweis enthalten, dass das Gehalt aus Drittmitteln
+finanziert wird.
 Art. 44
 Gehalt
 1 Das Gehalt der durch Drittmittel finanzierten Mitarbeiterinnen und Mitarbeiter richtet sich in der Regel
@@ -638,6 +642,18 @@ Mitarbeiterinnen und Mitarbeiter von einem Beitritt in die Bernische Pensionskas
 
 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG [SR 831.40]) geforderten
 Minimum. Sie erfolgt in einer durch das BVG anerkannten Vorsorgeeinrichtung.
+Art. 45a [Eingefügt am 17. 12. 2008]
+Krankentaggeldversicherung für durch Drittmittel finanzierte Mitarbeitende
+1 Die Berner Fachhochschule kann für durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter eine
+
+Krankentaggeldversicherung abschliessen.
+
+2 Wird eine Krankentaggeldversicherung abgeschlossen, sind die Kosten über das jeweilige
+
+Drittmittelkonto zu finanzieren.
+3 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter beteiligen sich an der Prämie zu gleichen
+
+Teilen wie durch Staatsmittel finanzierte Angestellte.
 Art. 46
 Auflösung des Dienstverhältnisses
 1 Beide Parteien können das Anstellungsverhältnis jeweils auf Ende eines Monats auflösen. Folgende
@@ -645,7 +661,6 @@ Auflösung des Dienstverhältnisses
 Fristen müssen gewahrt werden, wobei eine der Anstellung aus Drittmitteln unmittelbar vorangehende
 Anstellung aus ordentlichen Mitteln der Berner Fachhochschule für die Berechnung der Anstellungsdauer
 mitgerechnet wird:
-
 a
 
 bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
@@ -696,6 +711,7 @@ Art. 53
 Aufnahmeprüfung [Fassung vom 12. 3. 2008]
 1 ... [Aufgehoben am 12. 3. 2008]
 2 ... [Aufgehoben am 12. 3. 2008]
+
 3 Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen
 
 Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen
@@ -708,7 +724,6 @@ Art. 54
 ... [Aufgehoben am 12. 3. 2008]
 Art. 55 [Fassung vom 12. 3. 2008]
 Eignungsabklärung
-
 Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der
 Bachelorstufe notwendigen Eignungsabklärungen in einem Reglement, das von der Erziehungsdirektion
 zu genehmigen ist.
@@ -758,6 +773,7 @@ In Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Mö
 auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar
 sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu ermöglichen.
 Art. 60
+
 3. Immatrikulation bei Zulassungsbeschränkungen
 1 In Studiengängen, für welche Zulassungsbeschränkungen angeordnet worden sind, entscheidet die
 
@@ -771,7 +787,6 @@ durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulr
 von der Erziehungsdirektion genehmigt wird.
 3.3.3 ... [Aufgehoben am 28. 6. 2006]
 Art. 61
-
 ... [Aufgehoben am 28. 6. 2006]
 3.3.4 Rahmenreglement für Kompetenznachweise [Fassung vom 28. 6. 2006]
 Art. 62
@@ -831,7 +846,6 @@ legt die weitere Gliederung des Studienjahrs fest.
 5.1 Allgemeine Bestimmungen
 Art. 67
 Grundsatz
-
 1 Die Fachhochschulplanung berücksichtigt die Legislatur- und Finanzplanung des Kantons, die
 
 Bedürfnisse der angegliederten Bildungsinstitutionen, die Zielvorgaben des Bundes und soweit möglich die
@@ -875,6 +889,7 @@ Art. 71a [Eingefügt am 28. 6. 2006]
 Gebühr für Eignungsabklärung
 Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt für die Studienanwärterinnen
 und Studienanwärter
+
 a
 
 am Departement der Künste 150 Franken,
@@ -937,6 +952,7 @@ Fachhörerinnen und Fachhörer
 Fachhörerinnen und Fachhörer sind interessierte Personen, die einzelne Veranstaltungen besuchen. Sie
 entrichten 100 Franken pro Semesterwochenstunde.
 Art. 78
+
 Tarife für öffentlich-rechtliche Dienstleistungen
 Für die Genehmigung der Tarife für öffentlich-rechtliche Dienstleistungen ist die Erziehungsdirektion
 zuständig.
@@ -1049,6 +1065,7 @@ Anhang 3
 5.5.2004 V
 BAG 04–30, in Kraft am 1. 7. 2004 bzw. 1. 9. 2004 und 1. 12. 2004
 Änderungen
+
 13.4.2005 V
 über die deutschsprachige Pädagogische Hochschule, BAG 05-34 (Art. 63), in Kraft am 1. 9. 2005
 28.6.2006 V
@@ -1058,7 +1075,6 @@ Personalverordnung, BAG 06–100 (II.), in Kraft am 1. 1. 2007
 12.3.2008 V
 BAG 08–36, in Kraft am 1. 6. 2008
 Übergangsbestimmungen
-
 1. Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von
 Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht wurden, entscheidet die
 Erziehungsdirektion.
@@ -1067,3 +1083,7 @@ abgegolten werden.
 3. Der Schulrat nimmt die Befugnis gemäss Artikel 49 Absatz 2 erstmals im Hinblick auf den Beginn
 des Studienjahres 2008/2009 wahr. Bis und mit dem Studienjahr 2007/2008 gelten die bisherigen
 Bestimmungen.
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
+17.12.2008 V
+über die Universität, BAG 09–12 (II.), in Kraft am 1. 1. 2009
