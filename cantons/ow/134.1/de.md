@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66920/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13013"
 format: "pdf"
 ---
@@ -1083,41 +1083,41 @@ b. Versicherungsklagen
 Das Verwaltungsgericht beurteilt als einzige Instanz, soweit nicht aufgrund
 der Gesetzgebung zuerst eine andere Instanz anzurufen ist, Klagen
 aufgrund der Bundesgesetzgebung über das Sozialversicherungsrecht.
-Art. 64
-1
+Art. 6429
 
 c. Verwaltungsgerichtsbeschwerde
 
+1
+
 Die Verwaltungsgerichtsbeschwerde an das kantonale Verwaltungsgericht
-ist zulässig gegen Entscheide der letzten kantonalen Verwaltungsbehörden:
-a. wenn gegen den letztinstanzlichen kantonalen Verwaltungsentscheid die
-staatsrechtliche Beschwerde oder die Verwaltungsgerichtsbeschwerde
-an das Bundesgericht zulässig ist; vorbehalten bleiben die Vorschriften
-der Baugesetzgebung sowie Administrativmassnahmen im Strassenverkehr;29
-b. wenn gegen den letztinstanzlichen kantonalen Entscheid die
-Verwaltungsgerichtsbeschwerde an das Eidgenössische Versicherungsgericht zulässig ist, vorbehältlich einer interkantonalen Regelung im
-Arbeitslosenversicherungsrecht;
-c. wenn es sich um einen Entscheid handelt, der zivilrechtliche Ansprüche
-oder Verpflichtungen nach Art. 6 Ziff. 1 der Europäischen Menschenrechtskonvention (EMRK) betrifft;
-d. ferner gegen Entscheide, welche gestützt auf das Gesetz über
-Familienzulagen für Arbeitnehmer und die Vollzugserlasse über die
-Prämienverbilligung in der Krankenversicherung ergehen.
+ist zulässig gegen Entscheide der letzten kantonalen Verwaltungsbehörden.
+2
+
+Die Verwaltungsgerichtsbeschwerde ist unzulässig gegen:
+a. Entscheide, für welche die Beschwerde an das Bundesverwaltungsgericht oder ein anderes Rechtsmittel an eine Bundesbehörde
+vorgesehen ist;
+b. Entscheide, welche die Gesetzgebung als endgültig erklärt;
+c. Entscheide betreffend die Erledigung von Aufsichtsbeschwerden;
+d. Entscheide mit vorwiegend politischem Charakter, insbesondere:
+1. Entscheide betreffend den Erlass und die Genehmigung von nicht
+grundeigentümerverbindlichen Plänen,
+2. Entscheide betreffend Begnadigungsgesuche,
+3. Entscheide betreffend Beiträge, auf die kein Rechtsanspruch besteht,
+4. Entscheide betreffend die Erteilung, Verweigerung oder Übertragung
+von Konzessionen, auf die kein Rechtsanspruch besteht;
+e. Erlasse und Genehmigungen von Erlassen;
 
 Gesetz über die Gerichtsorganisation
 
 134.1
 
-2
-
-Wegen Rechtsverweigerung, Rechtsverzögerung oder Verletzung der
-Vorschriften über die Zuständigkeit, den Ausstand, das rechtliche Gehör
-oder die Akteneinsicht kann gegen letztinstanzlich zuständige
-Verwaltungsbehörden beim Verwaltungsgericht Beschwerde geführt werden,
-auch wenn dessen Zuständigkeit in der Sache selbst nicht gegeben ist.
+f. Akte der Regierung im Sinne von Art. 88 Abs. 2 Satz 2 des Bundesgerichtsgesetzes30.
 3
 
-...30
-
+Wegen Rechtsverweigerung, Rechtsverzögerung und gegen selbstständig
+eröffnete Vor- und Zwischenentscheide letztinstanzlicher Verwaltungsbehörden kann nach Massgabe des Bundesgerichtsgesetzes beim
+Verwaltungsgericht Beschwerde geführt werden, auch wenn dessen
+Zuständigkeit in der Sache selbst nicht gegeben ist.
 Art. 65
 
 Verfahren der Verwaltungsgerichtsbeschwerde
@@ -1129,7 +1129,7 @@ schutzwürdiges Interesse an deren Aufhebung oder Änderung hat,
 b. die zuständige Behörde der Gemeinde zur Wahrung öffentlicher
 Interessen in Gemeindeangelegenheiten,
 c. jede andere Person, Organisation oder Behörde, welche die kantonale
-Gesetzgebung zur Beschwerde ermächtigt.
+oder eidgenössische Gesetzgebung zur Beschwerde ermächtigt.31
 Art. 66
 
 b. Beschwerdegründe
@@ -1146,9 +1146,8 @@ bei Abgabeveranlagungen nach Ermessen;
 3. zivilrechtlicher Ansprüche gemäss Art. 6 Ziff. 1 EMRK, wenn die
 Gesetzgebung oder Staatsvertragsrecht diese Rüge vorsieht oder als
 zulässig erklärt;
-4. einer Sache, welche mit unbeschränkter Überprüfungsbefugnis an
-eine Bundesinstanz weitergezogen werden kann oder wenn es die
-Gesetzgebung vorsieht.
+4. von sozialversicherungsrechtlichen Streitigkeiten oder wenn es die
+Gesetzgebung vorsieht.32
 Art. 67
 
 c. Neue Vorbringen
@@ -1168,7 +1167,7 @@ zulässig, in den andern Verfahren, soweit der angefochtene Entscheid dazu
 Anlass gibt. Neue Beweismittel sind immer zulässig.
 
 C. Andere Instanzen
-Art. 67a31
+Art. 67a33
 
 Schiedsgericht in Versicherungsstreitigkeiten
 
@@ -1194,7 +1193,7 @@ b. Rechtsmittel
 
 Entscheide des Verhöramtes betreffend Genugtuung und Entschädigung
 können mit Beschwerde bei der Obergerichtskommission angefochten
-werden. Die Vorschriften der Strafprozessordnung32 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
+werden. Die Vorschriften der Strafprozessordnung34 über das Beschwerdeverfahren sind sinngemäss anwendbar, soweit das Opferhilfegesetz nicht
 etwas anderes vorschreibt.
 Art. 70
 
@@ -1210,7 +1209,7 @@ b. Rechtsmittel
 
 Die Obergerichtskommission beurteilt Beschwerden gegen Verfügungen der
 Abteilung Migration und des Kantonsgerichtspräsidiums im Bereich der
-Zwangsmassnahmen im Ausländerrecht.33
+Zwangsmassnahmen im Ausländerrecht.35
 Art. 72
 
 Administrativmassnahmen im Strassenverkehr
@@ -1222,7 +1221,7 @@ Strassenverkehr ist das Verhöramt zuständig.
 2
 
 Es sorgt in Zusammenarbeit mit dem Verkehrssicherheitszentrum
-Obwalden/Nidwalden (VSZ) für die Nachschulung von fehlbaren Lenkern34.35
+Obwalden/Nidwalden (VSZ) für die Nachschulung von fehlbaren Lenkern36.37
 Art. 73
 
 b. Rechtsmittel
@@ -1278,7 +1277,7 @@ b. für die Verrichtungen des Konkursgerichtes nach Art. 162, 166 bis 173a,
 c. als Arrestrichterin oder Arrestrichter nach Art. 272, 274 und 278;
 d. für streitige Fälle bei heimlich oder gewaltsam aus der Retention der
 Vermieterin oder des Vermieters oder der Verpächterin oder des
-Verpächters fortgeschafften Gegenständen nach Art. 284;36
+Verpächters fortgeschafften Gegenständen nach Art. 284;38
 e. für die Feststellung neuen Vermögens gemäss Art. 265a;
 f. als Nachlassrichterin oder Nachlassrichter nach Art. 293 ff. und 338 ff.;
 g. zur Eröffnung der konkursamtlichen Liquidation einer ausgeschlagenen
@@ -1300,7 +1299,7 @@ zuständig.
 
 Sie entscheidet im Rekursverfahren über Rechtsöffnungsentscheide sowie
 jene Entscheide des Kantonsgerichtspräsidiums, die nach Art. 174, 185,
-265a Abs. 4 und 278 SchKG ausdrücklich als weiterziehbar erklärt sind.37
+265a Abs. 4 und 278 SchKG ausdrücklich als weiterziehbar erklärt sind.39
 Art. 77
 
 Übrige Zuständigkeit
@@ -1353,8 +1352,8 @@ Zuständige Behörden
 
 1
 
-Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheitsund Justizdepartement38. Der Kantonsrat regelt das Nähere durch
-Verordnung.39
+Die Vollstreckung von Strafen und Massnahmen obliegt dem Sicherheitsund Justizdepartement40. Der Kantonsrat regelt das Nähere durch
+Verordnung.41
 2
 
 Für den Bereich des Jugendstrafrechts kann der Kantonsrat die
@@ -1389,25 +1388,37 @@ Soweit in diesem Gesetz auf das Bundesgesetz über Schuldbetreibung
 und Konkurs verwiesen wird, beziehen sich die Verweisungen auf die ab
 1. Januar 1997 geltende Fassung.
 
+Art. 84a42
+
+Übergangsbestimmungen zur Anpassung
+vom 25. November 2008
+
+1
+
+Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des
+Inkrafttretens der Anpassung vom 25. November 2008 hängig ist, besteht
+nach bisherigem Recht fort.
+2
+
+Im Übrigen ist auf hängige Verfahren das neue Recht anwendbar.
+
+Gesetz über die Gerichtsorganisation
+
 Art. 85
+
+134.1
 
 Änderung bisherigen Rechts
 
 1
 
-Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197840 wird wie
+Art. 79 Abs. 3 zweiter Satz des Schulgesetzes vom 28. Mai 197843 wird wie
 folgt geändert:
 «Zuständigkeit und Verfahren richten sich nach der Gesetzgebung über die
 Gerichtsorganisation.»
 2
-
-Das Gesetz über die Zwangsenteignung vom 9. April 187741 wird wie folgt
+Das Gesetz über die Zwangsenteignung vom 9. April 187744 wird wie folgt
 geändert:
-
-Gesetz über die Gerichtsorganisation
-
-134.1
-
 a. Art. 13 Abs. 3
 Sofern von einer Partei nicht innert 14 Tagen nach Mitteilung des
 Entscheides das schriftliche Verlangen auf Behandlung der Frage durch
@@ -1441,36 +1452,27 @@ g. Art. 22 Abs. 2
 Von oben berührtem prozessualischem Stadium an sind die weitern
 Kosten nach den Regeln des Klageverfahrens vor Verwaltungsgericht zu
 verlegen.
+
 Art. 86
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a. das Gerichtsorganisationsgesetz vom 4. März 197342,
+a. das Gerichtsorganisationsgesetz vom 4. März 197345,
 b. Art. 1 bis 4 des Gesetzes betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches vom 30. April 191143,
+Zivilgesetzbuches vom 30. April 191146,
 c. Art. 15 des Gesetzes über Familienzulagen für Arbeitnehmer vom 9. Mai
-195444.
+195447.
 Art. 87
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.45 Art. 75 bis
-79 dieses Gesetzes bedürfen der Genehmigung des Bundes.46
-
-1
-
-LB XXIV, 76; geändert durch Nachtrag vom 15. Oktober 1999, vom Eidgenössischen
-Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit
-1. Januar 2000 (LB XXV, 336), das Gesetz über die Ausübung des Anwaltsberufes
-vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 655), Nachtrag vom 24. Mai
-2002, in Kraft seit 1. Juli 2002 (ABl 2002, 668), Nachtrag vom 28. November 2002, in
-Kraft seit 1. Januar 2003 (ABl 2002, 1492), das Allgemeine Gebührengesetz vom
-21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
-vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
-Abstimmungsvorlage vom 11. Dezember 2005, S. 12), das Einführungsgesetz zur
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.48 Art. 75 bis
+79 dieses Gesetzes bedürfen der Genehmigung des Bundes.49
 
 Gesetz über die Gerichtsorganisation
+
+1
 
 2
 3
@@ -1517,15 +1519,29 @@ Gesetz über die Gerichtsorganisation
 44
 45
 46
+47
+48
+49
 
 134.1
 
+LB XXIV, 76; geändert durch Nachtrag vom 15. Oktober 1999, vom Eidgenössischen
+Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit
+1. Januar 2000 (LB XXV, 336), das Gesetz über die Ausübung des Anwaltsberufes
+vom 24. Mai 2002, in Kraft seit 1. Juli 2002 (ABl 2002, 655), Nachtrag vom 24. Mai
+2002, in Kraft seit 1. Juli 2002 (ABl 2002, 668), Nachtrag vom 28. November 2002, in
+Kraft seit 1. Januar 2003 (ABl 2002, 1492), das Allgemeine Gebührengesetz vom
+21. April 2005, in Kraft seit 1. Juli 2005 (ABl 2005, 553), Nachtrag zum Steuergesetz
+vom 14. Oktober 2005, in Kraft seit 1. Januar 2006 (ABl 2005, Anhang:
+Abstimmungsvorlage vom 11. Dezember 2005, S. 12), das Einführungsgesetz zur
 Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum
 AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249;
 ABl 2006, 1896), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
 (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
-Kraft seit 1. Januar 2008 (ABl 2007, 1755)
+420), das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in Kraft
+seit 1. Januar 2008 (ABl 2007, 1755), und die Ausführungsbestimmungen über die
+Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar
+2009 (ABl 2008, 1987)
 GDB 101
 Eingefügt durch Nachtrag vom 15. Oktober 1999
 GDB 134.12
@@ -1555,8 +1571,13 @@ Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. d.)
 Geändert durch Nachtrag vom 28. November 2002
 Fassung gemäss Nachtrag vom 28. November 2002
 Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 1. e.)
-Geändert durch Nachtrag zum Steuergesetz vom 14. Oktober 2005
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.a.)
+SR 173.110
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.b.)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.c.)
 Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Art. 134 ff., GDB 320.11
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
@@ -1568,6 +1589,8 @@ Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
 Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 3.)
+Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 3.d.)
 GDB 410.1
 GDB 760.1
 LB XIII, 61, XVIII, 164, und XX, 306
