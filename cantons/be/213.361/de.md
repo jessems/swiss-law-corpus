@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Gebühren und Entschädigungen der Vormundschaftsbehörden"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/121511/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
@@ -458,9 +458,8 @@ Art. 31
 Beschwerde
 1 Gegen die Festsetzung der Gebühr, der Entschädigung oder der Auslagen kann bei der
 
-Regierungsstatthalterin oder beim Regierungsstatthalter Verwaltungsbeschwerde gemäss dem Gesetz
-vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21] erhoben werden. Diese Behörde
-entscheidet endgültig.
+Regierungsstatthalterin oder beim Regierungsstatthalter Beschwerde gemäss dem Gesetz vom 23. Mai
+1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) erhoben werden. [Fassung vom 29. 10. 2008]
 2 Das Verfahren vor der Regierungsstatthalterin oder vor dem Regierungsstatthalter ist kostenlos.
 3 Vorbehalten bleiben die besonderen Rechtsmittel, insbesondere die Beschwerde gegen die
 
@@ -488,3 +487,5 @@ BAG 96–20, in Kraft am 1. 4. 1996
 BAG 06–122, in Kraft am 1. 1. 2007
 25.4.2007
 BAG 07–47, in Kraft am 1. 7. 2007
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
