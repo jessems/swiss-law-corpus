@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.3"
 title: "Verordnung über die Kantonale Kommission für die Integration der ausländischen Bevölkerung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130805/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23254"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ matière d’intégration.
 
 Art. 2
 Composition
-1 La Commission compte 11 membres au minimum et 17 au maximum.
+1 La Commission compte 11 membres au minimum et 21 au maximum. [Teneur du 29. 10. 2008]
 2 Elle se compose de personnes s’occupant de questions d’intégration, en particulier
 
 a
@@ -146,3 +146,6 @@ Appendice
 12.9.2007 O
 
 ROB 07–97; en vigueur dès le 1. 1. 2008
+Modification
+29.10.2008 O
+ROB 08–120; en vigueur dès le 1. 1. 2009
