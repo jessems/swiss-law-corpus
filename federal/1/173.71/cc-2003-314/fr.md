@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/314"
 title: "Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral (LTPF)"
 short: "LTPF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal pénal fédéral
 173.71
 
 (LTPF)
-du 4 octobre 2002 (Etat le 31 octobre 2006)
+du 4 octobre 2002 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 191a de la Constitution1,
@@ -139,7 +139,7 @@ les conjoints et les partenaires enregistrés de frères et sœurs ainsi que les
 personnes qui font durablement ménage commun avec un frère ou une sœur;
 
 Nouvelle teneur selon l’art. 3 de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
-(RO 2003 2131). Voir aussi l’art. 1 al. 2 de la LF du 21 juin 2002 loi sur le siège du
+(RO 2003 2131). Voir aussi l’art. 1 al. 2 de la LF du 21 juin 2002 sur le siège du
 Tribunal pénal fédéral et celui du Tribunal administratif fédéral (RS 173.72).
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -198,11 +198,10 @@ Art. 11a6
 
 Immunité
 
-1 Un juge peut, pend
+1 Un juge peut, pendant la durée de son mandat, faire l’objet d’une procédure pénale
 
-ant la durée de son mandat, faire l’objet d’une procédure pénale pour un crime ou un
-délit qui n’a pas trait à l’exercice de sa fonction ou de son activité, à la condition
-expresse qu’il y ait consenti par écrit ou que la cour plénière ait donné son autorisation.
+pour un crime ou un délit qui n’a pas trait à l’exercice de sa fonction ou de son activité, à la condition expresse qu’il y ait consenti par écrit ou que la cour plénière ait
+donné son autorisation.
 2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de fla-
 
 grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les vingtquatre heures, requérir directement l’autorisation de la cour plénière, à moins que la
@@ -481,7 +480,7 @@ Art. 22
 
 Greffiers
 
-1 ...18
+1 …18
 2 Les greffiers participent à l’instruction et au jugement des affaires. Ils ont voix
 
 consultative.
@@ -589,18 +588,16 @@ Art. 26
 
 Compétence
 
-La cour des affaires pénales statue:
+La cour des plaintes statue:25
 a.
 
 sur les affaires qui relèvent de la juridiction fédérale en vertu des art. 340 et
-340bis du code pénal25, pour autant que le procureur général de la Confédération n’en ait pas délégué l’instruction et le jugement aux autorités cantonales;
+340bis du code pénal26, pour autant que le procureur général de la Confédération n’en ait pas délégué l’instruction et le jugement aux autorités cantonales;
 
-b.
-
-sur les affaires de droit pénal administratif que le Conseil fédéral a déférées
-au Tribunal pénal fédéral en application de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif26;
-
+b.27 sur les affaires de droit pénal administratif:
+1. qui relèvent de la juridiction fédérale en vertu d’une loi fédérale,
+2. que le Conseil fédéral a déférées au Tribunal pénal fédéral en vertu de
+la loi fédérale du 22 mars 1974 sur le droit pénal administratif28;
 c.
 
 sur les demandes de réhabilitation formées à l’égard des jugements rendus
@@ -613,43 +610,47 @@ Composition
 1 Les affaires qui relèvent de la compétence de la cour des affaires pénales sont
 
 jugées:
+a.
 
 23
+
 24
 25
 26
 27
 28
 
-a.
-
 par le président ou par un juge désigné par lui lorsque la sanction prévisible
 est l’amende, les arrêts, l’emprisonnement de un an au plus ou une mesure
 non privative de liberté;
 
-b.
-
-par trois juges lorsque la sanction prévisible est l’emprisonnement ou la
-réclusion d’une durée de plus de un an, mais de dix ans au plus, ou une
-mesure privative de liberté au sens des art. 43, 44 et 100bis du code pénal27;
-
-c.
-
-par cinq juges lorsque la sanction prévisible est la réclusion de plus de dix
-ans ou une mesure privative de liberté au sens de l’art. 42 du code pénal28.
-Introduit par le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Introduit par le ch. 3 de l’annexe à la loi du 17 déc. 2004 sur la transparence (RS 152.3).
+Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 152.3
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 RS 311.0. Voir actuellement les art. 336 et 337.
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 RS 313.0
-RS 311.0. Voir actuellement les art. 59 à 61.
-RS 311.0. Voir actuellement l' art. 64.
 
 9
 
 173.71
 
 Autorités judiciaires fédérales
+
+b.
+
+par trois juges lorsque la sanction prévisible est l’emprisonnement ou la
+réclusion d’une durée de plus de un an, mais de dix ans au plus, ou une
+mesure privative de liberté au sens des art. 43, 44 et 100bis du code pénal29;
+
+c.
+
+par cinq juges lorsque la sanction prévisible est la réclusion de plus de dix
+ans ou une mesure privative de liberté au sens de l’art. 42 du code pénal30.
 
 2 Si, dans sa première composition, la cour des affaires pénales constate que la sanc-
 
@@ -681,27 +682,23 @@ pénales relevant de la juridiction fédérale (art. 26, let. a);
 b.
 
 sur les mesures de contrainte ou les actes s’y rapportant dans la mesure où la
-loi fédérale du 15 juin 1934 sur la procédure pénale29 ou une autre loi fédérale le prévoit;
+loi fédérale du 15 juin 1934 sur la procédure pénale31 ou une autre loi fédérale le prévoit;
 
 c.
 
 sur les demandes de récusation du procureur de la Confédération, des juges
 d’instruction fédéraux et de leurs greffiers qui sont contestées;
 
-cbis.30 sur la désignation d’agents infiltrés conformément à la loi fédérale du
-20 juin 2003 sur l’investigation secrète31;
+cbis.32 sur la désignation d’agents infiltrés conformément à la loi fédérale du
+20 juin 2003 sur l’investigation secrète33;
 d.
 
 sur les plaintes qui lui sont soumises en vertu de la loi fédérale du 22 mars
-1974 sur le droit pénal administratif32;
+1974 sur le droit pénal administratif34;
 
-e.33 sur les recours en matière d’entraide pénale internationale, conformément
+e.35 sur les recours en matière d’entraide pénale internationale, conformément
 aux textes législatifs suivants:
-1. loi du 20 mars 1981 sur l’entraide pénale internationale34,
-2. arrêté fédéral du 21 décembre 1995 relatif à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du
-droit international humanitaire35,
-3. loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale
-internationale36,
+
 29
 30
 31
@@ -709,10 +706,11 @@ internationale36,
 33
 34
 35
-36
 
 10
 
+RS 311.0. Voir actuellement les art. 59 à 61.
+RS 311.0. Voir actuellement l’ art. 64.
 RS 312.0
 Introduite par le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -720,31 +718,36 @@ RS 312.8
 RS 313.0
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 351.1
-RS 351.20
-RS 351.6
 
 Tribunal pénal fédéral
 
+1.
+2.
+3.
 4.
 
 173.71
 
-loi fédérale du 3 octobre 1975 relative au traité conclu avec les EtatsUnis d’Amérique sur l’entraide judiciaire en matière pénale37;
+loi du 20 mars 1981 sur l’entraide pénale internationale36,
+arrêté fédéral du 21 décembre 1995 relatif à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du
+droit international humanitaire37,
+loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale
+internationale38,
+loi fédérale du 3 octobre 1975 relative au traité conclu avec les EtatsUnis d’Amérique sur l’entraide judiciaire en matière pénale39;
 
 f.
 
-...38
+…40
 
 g.
 
 sur les contestations portant sur l’attribution de la compétence et sur
 l’entraide pénale nationale dans les cas prévus par une loi fédérale;
 
-gbis.39 sur les ordres de surveillance et les recours dans les cas prévus par la loi
+gbis.41 sur les ordres de surveillance et les recours dans les cas prévus par la loi
 fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste
-et télécommunication40;
-h.41 sur les recours contre les décisions du Tribunal administratif fédéral qui portent sur les rapports de travail de ses juges et de son personnel.
+et télécommunication42;
+h.43 sur les recours contre les décisions du Tribunal administratif fédéral qui portent sur les rapports de travail de ses juges et de son personnel.
 2 Elle
 
 exerce la surveillance sur les recherches de la police judiciaire et sur
@@ -760,13 +763,14 @@ Section 3
 
 Procédure
 
-Art. 3042
+Art. 3044
 
 Principe
 
 La procédure devant le Tribunal pénal fédéral est régie par la loi fédérale du 15 juin
-1934 sur la procédure pénale43, sauf:
+1934 sur la procédure pénale45, sauf:
 
+36
 37
 38
 39
@@ -777,17 +781,9 @@ La procédure devant le Tribunal pénal fédéral est régie par la loi fédéra
 44
 45
 
-a.
-
-dans les cas prévus aux art. 26, let. b, et 28, al. 1, let. d, où la loi fédérale du
-22 mars 1974 sur le droit pénal administratif44 est applicable;
-
-b.
-
-dans les cas prévus à l’art. 28, al. 1, let. e, où la loi du 20 décembre 1968 sur
-la procédure administrative45 et les dispositions de procédure des lois
-d’entraide pertinentes sont applicables.
-
+RS 351.1
+RS 351.20
+RS 351.6
 RS 351.93
 Abrogée par le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -799,23 +795,33 @@ administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. 14 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 312.0
-RS 313.0
-RS 172.021
 
 11
 
 173.71
-Art. 31
 
 Autorités judiciaires fédérales
+
+a.
+
+dans les cas prévus aux art. 26, let. b, et 28, al. 1, let. d, où la loi fédérale du
+22 mars 1974 sur le droit pénal administratif46 est applicable;
+
+b.
+
+dans les cas prévus à l’art. 28, al. 1, let. e, où la loi du 20 décembre 1968 sur
+la procédure administrative47 et les dispositions de procédure des lois
+d’entraide pertinentes sont applicables.
+
+Art. 31
 
 Révision, interprétation et rectification des arrêts
 de la cour des plaintes
 
-1 Les art. 121 à 129 de la loi du 17 juin 2005 sur le Tribunal fédéral46 s’appliquent
+1 Les art. 121 à 129 de la loi du 17 juin 2005 sur le Tribunal fédéral48 s’appliquent
 
 par analogie à la révision, à l’interprétation et à la rectification des arrêts de la cour
-des plaintes.47
+des plaintes.49
 2 Les motifs que le demandeur aurait pu faire valoir par un recours contre l’arrêt de
 
 la cour des plaintes ne sont pas recevables comme motifs de révision.
@@ -842,44 +848,34 @@ res pendantes devant l’ancienne cour pénale fédérale et l’ancienne chambr
 2 Le nouveau droit est applicable aux procédures qui sont pendantes au moment de
 
 l’entrée en vigueur de la présente loi.
-3 Jusqu’à l’entrée en vigueur de la révision totale de la loi fédérale d’organisation
-
-judiciaire du 16 décembre 194348, les arrêts du Tribunal pénal fédéral peuvent être
-attaqués comme suit:
 
 46
 47
 48
+49
 
 12
 
+RS 313.0
+RS 172.021
 RS 173.110
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
 en vigueur depuis le 1er janv. 2007 (RS 173.110).
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205
-art. 131 al. 1]
 
 Tribunal pénal fédéral
 
 173.71
 
+3 Jusqu’à l’entrée en vigueur de la révision totale de la loi fédérale d’organisation
+
+judiciaire du 16 décembre 194350, les arrêts du Tribunal pénal fédéral peuvent être
+attaqués comme suit:
 a.
 
 dans les 30 jours qui suivent leur notification, les arrêts de la cour des plaintes relatifs aux mesures de contrainte sont sujets à recours devant le Tribunal
 fédéral pour violation du droit fédéral; la procédure est réglée par les art. 214
 à 216, 218 et 219 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale49, qui sont applicables par analogie;
+pénale51, qui sont applicables par analogie;
 
 b.
 
@@ -896,14 +892,29 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur:50
+Date de l’entrée en vigueur:52
 Les art. 1 à 14, 15, al. 1, let. a à d, al. 2 et 3, 16 à 20,
 22 à 24, 32 et 34 ainsi que les ch. 2 à 6 de l’annexe: 1er août 2003.
 Toutes les autres dispositions: 1er avril 2004
 
-49
 50
 
+51
+52
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
+ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
+1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
+art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
+ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
+2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
+894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
+annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
+2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205
+art. 131 al. 1]
 RS 312.0
 Art. 1 de l’O du 25 juin 2003 (RO 2003 2131).
 
@@ -920,27 +931,27 @@ Modification du droit en vigueur
 Les textes législatifs mentionnés ci-après sont modifiés comme suit:
 
 1. Loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure51
+au maintien de la sûreté intérieure53
 Art. 13, al. 4
-...
+…
 
-2. Loi fédérale du 26 juin 1998 sur l’archivage52
+2. Loi fédérale du 26 juin 1998 sur l’archivage54
 Art. 1, al. 1, let. d
-...
+…
 Art. 4, al. 4
-...
+…
 
-3. Loi du 26 mars 1934 sur les garanties politiques53
+3. Loi du 26 mars 1934 sur les garanties politiques55
 Art. 4, al. 2
-...
+…
 Art. 5
-...
+…
 Art. 6, al. 2
-...
+…
 
-51
-52
 53
+54
+55
 
 14
 
@@ -954,34 +965,34 @@ Tribunal pénal fédéral
 173.71
 
 Art. 8, al. 1 et 3
-...
+…
 
-4. Loi du 14 mars 1958 sur la responsabilité54
+4. Loi du 14 mars 1958 sur la responsabilité56
 Art. 1, al. 1, let. c
-...
+…
 Art. 14, al. 5 et 6
-...
+…
 Art. 15, al. 1, 2e phrase, et al. 5bis
-...
+…
 5bis abrogé
 
-5. Loi du 24 mars 2000 sur le personnel de la Confédération55
+5. Loi du 24 mars 2000 sur le personnel de la Confédération57
 Art. 2, al. 1, let. f
-...
+…
 Art. 3, al. 3
-...
+…
 
-6. Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions56
+6. Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions58
 Art. 1, al. 1, let. e
-...
+…
 
-54
-55
 56
+57
+58
 
 RS 170.32. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 172.220.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 172.222.0. La modification mentionnée ci-dessous est insérées dans ladite loi.
+[RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821. RO 2007 2239 art. 27]
 
 15
 
@@ -989,24 +1000,24 @@ RS 172.222.0. La modification mentionnée ci-dessous est insérées dans ladite 
 
 Autorités judiciaires fédérales
 
-7. Loi fédérale d’organisation judiciaire du 16 décembre 194357
+7. Loi fédérale d’organisation judiciaire du 16 décembre 194359
 Art. 12, al. 1, let. d, f et g ainsi que al. 2
 d. et f. abrogées
-...
+…
 2 abrogé
 
 Art. 13, al. 4
 Abrogé
 Art. 22, al. 1, phrase introductive
-...
+…
 Art. 23, phrase introductive
-...
+…
 Art. 26, al. 1
-...
+…
 Art. 27
 Abrogé
 
-57
+59
 
 16
 
@@ -1027,22 +1038,21 @@ Tribunal pénal fédéral
 
 173.71
 
-8. Code pénal58
+8. Code pénal60
 Art. 340, ch. 3
-...
+…
 Art. 351
-...
-
+…
 Art. 357
-...
+…
 Art. 372, ch. 1, par. 3
-...
+…
 Art. 381, al. 2
-...
+…
 Art. 394, let. a
-...
+…
 
-9. Loi fédérale du 15 juin 1934 sur la procédure pénale59
+9. Loi fédérale du 15 juin 1934 sur la procédure pénale61
 Changement d’expressions
 1 Le terme de «Chambre d’accusation» est remplacé par celui de «cour des plaintes»
 
@@ -1057,8 +1067,8 @@ al. 2, 109, 110, al. 1, 111, 112, 119, al. 3, 124, 218 et 241, al. 2.
 pénales» aux art. 28, al. 1, 97, al. 1 et 2, 107, 140, al. 1, 141, 148, al. 3, 165, 331,
 al. 1 et 2, 332, 333, al. 1, et 341, al. 1.
 
-58
-59
+60
+61
 
 RS 311.0. Ces dispositions ont actuellement une nouvelle teneur.
 RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1067,32 +1077,32 @@ RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 
 173.71
 Art. 1, al. 1, ch. 1 et 3 à 6
-...
+…
 3. et 4. abrogés
-...
+…
 6. abrogé
 Art. 2
 Abrogé
 Art. 7 à 11
 Abrogés
 Art. 12
-...
+…
 Ch. III (art. 13)
 Abrogé
 Art. 18, al. 3, 2e phrase
 Abrogée
 Art. 18bis
-...
+…
 Art. 27, al. 6
-...
+…
 Art. 38, al. 1
-...
+…
 Titre précédant l’art. 99
-...
+…
 Art. 99
-...
+…
 Art. 102, al. 2
-...
+…
 18
 
 Autorités judiciaires fédérales
@@ -1102,29 +1112,29 @@ Tribunal pénal fédéral
 173.71
 
 Art. 106, al. 1bis
-...
+…
 Titre précédant l’art. 120
-...
+…
 Art. 120
-...
+…
 Art. 120bis
-...
+…
 Art. 121, 2e phrase
-...
+…
 Art. 122, al. 3
-...
+…
 Titre précédant l’art. 125
 Abrogé
 Art. 126
-...
+…
 Art. 127
-...
+…
 Art. 128 à 134
 Abrogés
 Art. 135
 Abrogé
 Art. 136
-...
+…
 
 19
 
@@ -1132,27 +1142,27 @@ Art. 136
 Art. 162
 Abrogé
 Art. 169, al. 2
-...
+…
 Art. 181
-...
+…
 Art. 212, al. 1
-...
+…
 Art. 213
-...
+…
 Art. 216
-...
+…
 Art. 219, al. 1 et 2
-...
+…
 Ch. II (art. 220 à 228)
 Abrogé
 Art. 229, phrase introductive et ch. 4
-...
+…
 Art. 232, al. 1 et 3
-...
+…
 Art. 233
-...
+…
 Art. 234
-...
+…
 
 20
 
@@ -1163,9 +1173,9 @@ Tribunal pénal fédéral
 173.71
 
 Art. 236
-...
+…
 Art. 239, al. 1
-...
+…
 Art. 244
 Abrogé
 Art. 264
@@ -1173,11 +1183,11 @@ Abrogé
 Ch. IIIbis (art. 265bis à 265quinquies)
 Abrogé
 Titre précédant l’art. 279
-...
+…
 Art. 279
-...
+…
 
-10. Loi fédérale du 22 mars 1974 sur le droit pénal administratif60
+10. Loi fédérale du 22 mars 1974 sur le droit pénal administratif62
 Changement d’expressions
 1 Le terme de «Tribunal fédéral» est remplacé par celui de «Tribunal pénal fédéral»
 
@@ -1192,8 +1202,8 @@ par celui de «cour des plaintes» aux art. 25, titre marginal et al. 1 à 4, 26
 
 pénales» aux art. 21, al. 3, 81, 82 et 89, al. 1.
 Art. 41, al. 2
-...
-60
+…
+62
 
 RS 313.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -1204,31 +1214,31 @@ RS 313.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 Autorités judiciaires fédérales
 
 Art. 43, al. 2
-...
+…
 Art. 83, al. 2
 Abrogé
 Art. 93, al. 2
-...
+…
 
-11. Code pénal militaire du 13 juin 192761
+11. Code pénal militaire du 13 juin 192763
 Art. 223, al. 1 et 2
-...
+…
 Art. 232b, let. b
-...
+…
 
-12. Procédure pénale militaire du 23 mars 197962
+12. Procédure pénale militaire du 23 mars 197964
 Art. 21
-...
+…
 Art. 136, al. 2
-...
+…
 
-13. Loi du 20 mars 1981 sur l’entraide pénale internationale63
+13. Loi du 20 mars 1981 sur l’entraide pénale internationale65
 Art. 48, al. 2
-...
+…
 
-61
-62
 63
+64
+65
 
 22
 
@@ -1241,36 +1251,36 @@ Tribunal pénal fédéral
 173.71
 
 14. Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale
-internationale64
+internationale66
 Art. 19, al. 4, 1re phrase
-...
+…
 Art. 20, al. 2, 4e phrase
-...
+…
 
 15. Arrêté fédéral du 21 décembre 1995 relatif à la coopération
 avec les tribunaux internationaux chargés de poursuivre les violations
-graves du droit international humanitaire65
+graves du droit international humanitaire67
 Art. 12, al. 2
-...
+…
 
 16. Loi fédérale du 7 octobre 1994 sur les Offices centraux
-de police criminelle de la Confédération66
+de police criminelle de la Confédération68
 Art. 4, al. 2
-...
+…
 
 17. Loi fédérale du 23 septembre 1953 sur la navigation maritime
-sous pavillon suisse67
+sous pavillon suisse69
 Art. 15, al. 1
 
-18. Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication68
+18. Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication70
 Art. 7, al. 1, let. a
-...
+…
 
-64
-65
 66
 67
 68
+69
+70
 
 RS 351.6. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 351.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -1284,22 +1294,22 @@ RS 780.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-19. Loi du 22 mars 1991 sur la radioprotection69
+19. Loi du 22 mars 1991 sur la radioprotection71
 Art. 46, al. 1
-...
+…
 
 20. Loi fédérale du 8 juin 1923 sur les loteries et les paris
-professionnels70
+professionnels72
 Art. 51
-...
+…
 
-21. Loi du 4 février 1919 sur les cautionnements71
+21. Loi du 4 février 1919 sur les cautionnements73
 Art. 20, al. 1
-...
+…
 
-69
-70
 71
+72
+73
 
 24
 
