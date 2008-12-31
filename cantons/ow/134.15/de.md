@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.15"
 title: "Gebührenordnung für die Rechtspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67994/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/67996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13255"
 format: "pdf"
 ---
@@ -63,9 +63,11 @@ Bei sehr geringem Aufwand kann auf die Erhebung einer Gebühr verzichtet
 werden.6
 3
 Die Gerichtsgebühr wird um einen Drittel herabgesetzt, wenn gemäss
-Art. 128 Abs. 2 der Strafprozessordnung (StPO) oder gemäss Art. 195 der
-Zivilprozessordnung (ZPO) auf die Urteilsbegründung verzichtet wird.
-Vorbehalten bleiben die Fälle, welche zwingend zu begründen sind.7
+Art. 128 Abs. 2 der Strafprozessordnung (StPO), gemäss Art. 195 der
+Zivilprozessordnung (ZPO) oder gemäss Art. 14 Abs. 4 der Verordnung über
+das Verwaltungsgerichtsverfahren (VGV) auf die Urteilsbegründung
+verzichtet wird. Vorbehalten bleiben die Fälle, welche zwingend zu
+begründen sind.7
 
 Gebührenordnung für die Rechtspflege
 
@@ -904,9 +906,6 @@ Gebührenordnung für die Rechtspflege
 48
 49
 50
-51
-52
-53
 
 134.15
 
@@ -923,15 +922,24 @@ Beurkundung (Beurkundungsgesetz) vom 24. Mai 2002, in Kraft seit 1. Juli 2002
 (ABl 2002, 663), das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (ABl 2004, 1486),
 Nachtrag vom 30. November 2006, in Kraft seit 15. Januar 2007 (ABl 2006, 1769), das
-Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und
+Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), den
 Nachtrag zur Verordnung über den Zivilprozess (Zivilprozessordnung) vom
-14. September 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1522)
+14. September 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1522), und die
+Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege
+(Übergangsrechtliche
+Anpassung
+von
+Erlassen)
+vom
+25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 GDB 101
 LB XIII, 61 (heute: GOG vom 22. September 1996, GDB 134.1)
 Fassung gemäss Nachtrag vom 30. November 2006
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
-Geändert durch Nachtrag zur Zivilprozessordnung vom 14. September 2007 (Ziff. II)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 3.)
 Eingefügt durch Nachtrag vom 25. März 1993
 Fassung gemäss Nachtrag vom 30. November 2006
 Fassung gemäss Nachtrag vom 22. November 1996
@@ -978,14 +986,12 @@ Geändert durch Art. 26 Bst. b des Gesetzes über die Ausübung des Anwaltsberuf
 vom 24. Mai 2002
 Geändert durch Art. 26 Bst. c des Gesetzes über die Ausübung des Anwaltsberufes
 vom 24. Mai 2002
-Eingefügt durch Art. 26 Bst. c des Gesetzes über die Ausübung des Anwaltsberufes
-vom 24. Mai 2002
-Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 1.)
-Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 4.)
 
 Gebührenordnung für die Rechtspflege
 
+51
+52
+53
 54
 55
 56
@@ -1013,6 +1019,13 @@ Gebührenordnung für die Rechtspflege
 78
 79
 
+134.15
+
+Eingefügt durch Art. 26 Bst. c des Gesetzes über die Ausübung des Anwaltsberufes
+vom 24. Mai 2002
+Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
+Staatshaushalt (Ziff. II. 1.)
+Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 4.)
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
 Geändert durch Nachtrag vom 25. März 1993
@@ -1039,5 +1052,3 @@ Fassung gemäss Nachtrag vom 25. März 1993
 Vom Regierungsrat auf den 1. Januar 1974 in Kraft gesetzt
 LB IX, 448
 LB XI, 417
-
-134.15
