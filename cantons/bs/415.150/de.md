@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "415.150"
 title: "Verordnung betreffend die Kommission für Jugendfragen"
 lang: "de"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/16222/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/16224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3773"
 format: "pdf"
 ---
@@ -32,16 +32,17 @@ Planung der Jugendhilfe und kann neue Vorschläge im Bereiche
 der Jugendhilfe unterbreiten;
 c) sie begutachtet Jugendhilfeprojekte.
 Sekretariat
-§ 3. Das Sekretariat der Kommission für Jugendfragen wird vom Justizdepartement geführt.
+§ 3.2) Das Sekretariat der Kommission für Jugendfragen wird vom Erziehungsdepartement geführt.
 Schlussbestimmung
 § 4. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1985
 wirksam.
 
 1)
+2)
 
 SG 415.100.
+§ 3 geändert durch § 3 Ziff. 44 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 5. 1998
-
-49
+1. 1. 2009 81
