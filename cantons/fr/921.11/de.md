@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/18463/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ Art. 3
 b) Rechtsform der Körperschaft
 1 Die Revierkörperschaft wird als öffentlich-rechtliche Körperschaft
 errichtet, die über die Rechtspersönlichkeit verfügt.
-2 Umfasst die Betriebseinheit nur zwei Gemeinden, so kann die Direktion
-den Eigentümerinnen und Eigentümern öffentlicher Wälder gestatten, eine
+2 Umfasst die Betriebseinheit nur zwei Eigentümerinnen oder Eigentümer
+öffentlicher Wälder, so kann die Direktion ihnen gestatten, eine
 Vereinbarung zu schliessen. Dies ist auch in anderen Ausnahmefällen
 möglich.
 3 Umfasst die Betriebseinheit nur eine Gemeinde, so bedarf sie nicht der
@@ -96,8 +96,7 @@ Art. 6
 b) Statuten der Körperschaft
 Die Statuten müssen regeln:
 a) Zweck und Sitz der Körperschaft;
-b) die Amtsdauer der Vorstandsmitglieder und der Rechnungsprüferinnen
-und Rechnungsprüfer;
+b) die Amtsdauer der Vorstandsmitglieder;
 c) die Unvereinbarkeiten;
 d) die Art der Vertretung der Körperschaft;
 e) die Voraussetzungen für eine Statutenrevision und die Auflösung der
@@ -108,18 +107,16 @@ g) die Einberufung der Generalversammlung und das Stimmrecht der
 Mitglieder der Körperschaft.
 Art. 7
 c) Genehmigung der Statuten
-Die Statuten und Statutenänderungen sind dem Staatsrat zur
+1 Die Statuten und Statutenänderungen sind dem Staatsrat zur
 Genehmigung vorzulegen.
 2 Mit der Genehmigung erhält die Körperschaft die öffentlich-rechtliche
 Persönlichkeit.
-1
-
 Art. 8
 d) Organe der Körperschaft
 Die Körperschaft umfasst folgende Organe:
 a) die Generalversammlung;
 b) den Vorstand;
-c) die Rechnungsprüferinnen und Rechnungsprüfer.
+c) die Revisionsstelle.
 Art. 9
 e) Generalversammlung
 1 Die Generalversammlung besteht aus den Vertreterinnen und Vertretern
@@ -127,9 +124,10 @@ aller Eigentümerinnen und Eigentümer von Wald, der zur Körperschaft
 gehört. Sie ist die oberste Gewalt der Revierkörperschaft.
 2 Sie hat folgende Aufgaben:
 a) Verabschieden von Statutenänderungen;
-b) Wiederwahl oder Ersatz der Präsidentin oder des Präsidenten und der
-übrigen Vorstandsmitglieder, der Rechnungsprüferinnen oder
-Rechnungsprüfer sowie ihrer Stellvertreterinnen oder Stellvertreter;
+b) Wahl der Präsidentin oder des Präsidenten, der übrigen
+Vorstandsmitglieder und der Revisionsstelle;
+c) Beschluss über die Auflösung der Körperschaft unter Vorbehalt der
+Genehmigung gemäss Artikel 12.
 
 3
 
@@ -137,9 +135,9 @@ Wald und Schutz vor Naturereignissen – R
 
 921.11
 
-c) Beschluss über die Auflösung der Körperschaft unter Vorbehalt der
-Genehmigung gemäss Artikel 12.
-3 Sofern das Gesetz oder die Statuten nichts anderes bestimmen,
+3
+
+Sofern das Gesetz oder die Statuten nichts anderes bestimmen,
 entscheidet und wählt die Generalversammlung mit dem absoluten Mehr
 der Mitglieder der Körperschaft. Statutenänderungen und die Auflösung
 der Körperschaft setzen jedoch die Zustimmung der Mehrheit der
@@ -151,16 +149,22 @@ drei, höchstens aber neun Mitgliedern.
 2 Er übernimmt die Aufgaben, die keinem anderen Organ zugewiesen
 werden.
 Art. 11
-g) Rechnungsprüferinnen und Rechnungsprüfer
-Die Rechnungsprüferinnen und Rechnungsprüfer dürfen der Körperschaft
-nicht angehören.
+g) Revisionsstelle
+Die Artikel 98 Abs. 2 und 3, 98a–98d, 98e Abs. 1–3 und 98f Abs. 1 des
+Gesetzes vom 25. September 1980 über die Gemeinden sowie die Artikel
+60a, 60b und 60c Abs. 1, 2 und 4 des Ausführungsreglements vom 28.
+Dezember 1981 zum Gesetz über die Gemeinden sind sinngemäss auf die
+Revisionsstelle anwendbar. Das Amt für Gemeinden übt jedoch keine der
+Befugnisse aus, die ihm durch diese Bestimmungen übertragen werden.
 Art. 12
 h) Auflösung der Körperschaft
-1 Die Körperschaft kann erst mit der Genehmigung des Staatsrates
+Die Körperschaft kann erst mit der Genehmigung des Staatsrates
 aufgelöst werden.
 2 Die Direktion beschliesst über die zu ergreifenden Massnahmen,
 namentlich über die Bezahlung der Spesen und die Verwendung möglicher
 Aktiven.
+1
+
 Art. 13
 i) Subsidiäres Recht
 Mangels einer Gesetzes- oder statutarischen Vorschrift gelten die
@@ -170,34 +174,38 @@ Vereinbarung
 Haben sich die Eigentümer für eine Vereinbarung entschieden, so bedarf
 diese der Schriftform.
 Art. 15
-
 Aufteilung der Kosten
-
 1 Zur Aufteilung der Kosten, die durch die Anstellung einer Revierförsterin
-
 oder eines Revierförsters anfallen, wird eine Vereinbarung zwischen der
 Direktion und der Revierkörperschaft geschlossen.
-2 Aufgaben, für die der Staat zuständig ist, sowie die einschlägige
-Pauschale werden in Anhang 2 geregelt.
+
 4
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
+2
+
+Aufgaben, für die der Staat zuständig ist, sowie die einschlägige
+Pauschale werden in Anhang 2 geregelt.
 Art. 16
+
 Revierförsterin oder -förster
+
 1 Zur Ernennung der Revierförsterin oder des Revierförsters gibt das Amt
+
 seine Stellungnahme ab.
 2 Bei schwer wiegendem Verschulden bei der Wahrnehmung der Aufgaben
+
 des Staates kann die Direktion die Försterin oder den Förster vom Amt der
 Revierförsterin oder des Revierförsters entheben.
 2. ABSCHNITT
 Verschiedene Bestimmungen
 Art. 17
 
-Genehmigung von Bauwerken zur forstlichen
-Bodenverbesserung (Art. 13 WSG)
+Forstliche Bodenverbesserungen und forstwirtschaftliche
+Arbeiten (Art. 13 WSG)
 Als Bauwerke zur forstlichen Bodenverbesserung gelten insbesondere:
 a) forstliche Infrastrukturanlagen;
 b) Entwässerungen und Massnahmen zur Verbesserung der Entwässerung
@@ -207,7 +215,8 @@ d) bis zu 7 Meter hohe Dämme und Schutzbauten (einschliesslich feste
 Lawinenverbauungen und Schutznetze gegen Steinschlag);
 e) Bachverbauungen im Wald;
 f) Wildbachverbauungen gegen Geröllmaterial oder Muren, wenn sie Teil
-eines integrierten Projekts sind.
+eines integrierten Projekts sind;
+g) Waldzusammenlegungen.
 Art. 18
 Übertragung von Aufgaben (Art. 14 WSG)
 Aufgaben, die im Zusammenhang mit den Zielsetzungen der
@@ -227,11 +236,17 @@ Rodung und Waldfeststellung
 Art. 19
 
 Rodung
-a) Verfahren (Art. 18 Abs. 2 WSG)
-Das Gesuch wird dreissig Tage lang öffentlich aufgelegt.
+a) Verfahren (Art. 18 Abs. 2 und 6 WSG)
+1 Das Gesuch wird dreissig Tage lang öffentlich aufgelegt.
+2 Erfolgt das Rodungsgesuch jedoch im Zusammenhang mit einem
+Baugesuch, so wird es gleichzeitig mit diesem während vierzehn Tagen
+öffentlich aufgelegt.
 Art. 20
+
 b) Ersatzabgabe (Art. 19 WSG)
+
 1 Die zuständige Behörde macht die Rodungsbewilligung gegebenenfalls
+
 von einer Ersatzabgabe abhängig. Diese Bedingung ist in der Bewilligung
 aufzuführen.
 2 Die Ersatzabgabe ist gleich dem Unterschied zwischen den effektiven
@@ -255,15 +270,16 @@ in der Bewilligung aufzuführen.
 Stellungnahme der Kommission für Grundstückerwerb eingeholt hat. Bei
 einer Rodung im Zusammenhang mit der Nutzung einer Kiesgrube beträgt
 die Mehrwertabgabe 50 Rappen pro Kubikmeter nutzbaren Materials.
-3 Die Mehrwertabgabe wird dem Reservefonds der Staatswälder
-zugewiesen. Sie darf einzig für die Erhaltung des gesamten Waldes im
-
 6
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
+3
+
+Die Mehrwertabgabe wird dem Reservefonds der Staatswälder
+zugewiesen. Sie darf einzig für die Erhaltung des gesamten Waldes im
 Kanton eingesetzt werden. Über die Mehrwertabgaben wird getrennt Buch
 geführt.
 4 Die Mehrwertabgabe ist innerhalb der von der zuständigen Behörde
@@ -291,20 +307,11 @@ Waldfeststellung kommt die Gesuchstellerin oder der Gesuchsteller auf.
 nachfolgenden Revision entsprechend angepasst wird.
 Art. 23
 b) Vermarkung (Art. 23 WSG)
-Wird eine Bauzone parzellisiert, muss der Wald als selbstständiges
+1 Wird eine Bauzone parzellisiert, muss der Wald als selbstständiges
 Grundstück abgegrenzt werden. Die Grenze ist zu versichern.
 2 Jede Waldeigentümerin und jeder Waldeigentümer kann auf eigene
 Kosten die Vermarkung des Waldes fordern. Artikel 669 ZGB bleibt
 vorbehalten.
-1
-
-2. ABSCHNITT
-Bauten und Anlagen
-Art. 24
-Waldabstand (Art. 26 WSG)
-Ausnahmen vom Verbot, im Abstand von weniger als 20 m vom
-Waldrand zu bauen, sind grundsätzlich nur zulässig, wenn ein Wegrecht
-1
 
 7
 
@@ -312,24 +319,46 @@ Wald und Schutz vor Naturereignissen – R
 
 921.11
 
+2. ABSCHNITT
+Bauten und Anlagen
+Art. 24
+Waldabstand (Art. 26 WSG)
+1 Ausnahmen vom Verbot, im Abstand von weniger als 20 m vom
+Waldrand zu bauen, sind grundsätzlich nur zulässig, wenn ein Wegrecht
 als Grunddienstbarkeit zu Gunsten der betroffenen Waldgrundstücke und
 zu Lasten des vom Verbot ausgenommenen Grundstücks errichtet wird.
 2 Der Begünstigte stellt dem Amt einen Grundbuchauszug zu, in dem die
 Eintragung dieser Dienstbarkeit bestätigt wird.
-3 Bei der Revision des Orts- oder Detailplans muss der Mindestabstand
-vom Waldrand dort eingetragen werden.
+3 Wird der Orts- oder Detailplan revidiert, so muss der Abstand einer Baute
+vom Wald und insbesondere eine Ausnahme vom Verbot, innerhalb von 20
+Metern vom Waldrand zu bauen, im Plan eingetragen werden.
 3. ABSCHNITT
 Koordination der Verfahren (Art. 18 Abs. 6 WSG)
 Art. 25
-1 Hängt eine Rodungsbewilligung oder die Ausnahme vom Verbot,
-weniger als 20 Meter vom Waldrand entfernt zu bauen, mit einem Planoder Bauverfahren zusammen, so sorgt die für das massgebliche Verfahren
+1 Hängt eine Rodungsbewilligung oder die Ausnahme vom Bauverbot
+innerhalb von 20 Metern vom Waldrand mit einem Plan- oder
+Bauverfahren zusammen, so sorgt die für das massgebliche Verfahren
 zuständige Behörde für die Koordination.
-2 Der Rodungsantrag oder das Gesuch um eine Ausnahme müssen mit dem
-Dossier eingereicht werden, die das massgebliche Verfahren einleitet. Sie
-müssen gleichzeitig öffentlich aufgelegt werden.
-3 Die koordinierende Behörde stellt sicher, dass die Entscheidungen keine
-Widersprüche enthalten, und sorgt für die gleichzeitige Mitteilung der
-Bewilligungen.
+2 Das Rodungsgesuch oder das Gesuch um eine Ausnahme muss mit dem
+Dossier eingereicht werden, das das massgebliche Verfahren einleitet. Sie
+müssen gleichzeitig öffentlich aufgelegt werden. Die Auflage wird von der
+für die Bekanntmachung im Rahmen des massgeblichen Verfahrens
+zuständigen Behörde oder Körperschaft im Amtsblatt bekannt gegeben.
+3 Einsprachen sind bei der für die Bekanntmachung zuständigen Behörde
+oder Körperschaft einzureichen, die sie dem Amt mitteilt.
+4 Die verfügende Behörde nimmt zum Rodungsgesuch oder zum Gesuch
+um eine Ausnahme Stellung und entscheidet über die Einsprachen. Sie teilt
+ihren Entscheid zu dessen Eröffnung der koordinierenden Behörde mit.
+5 Die koordinierende Behörde stellt sicher, dass die Entscheide keine
+Widersprüche enthalten, und sorgt dafür, dass die Bewilligungen
+gleichzeitig eröffnet werden.
+
+8
+
+Wald und Schutz vor Naturereignissen – R
+
+921.11
+
 4. ABSCHNITT
 Betreten und Befahren des Waldes
 Art. 26
@@ -345,36 +374,35 @@ Einzäunungen für wissenschaftliche Versuche bewilligen.
 2 Die Durchführung von grossen Anlässen unterliegt der Gesetzgebung
 über die Jagd sowie den Schutz wild lebender Säugetiere und Vögel und
 ihrer Lebensräume.
-
-8
-
-Wald und Schutz vor Naturereignissen – R
-
-921.11
-
-3
-
-Das Amt berücksichtigt den Durchführungsort, das Ausmass, die
+3 Das Amt berücksichtigt den Durchführungsort, das Ausmass, die
 Häufigkeit und den Zeitpunkt der Veranstaltung.
 Art. 28
 
 Verkehr (Art. 29 WSG)
 a) Motorfahrzeuge
 1 Der Verkehr auf Waldstrassen ist gestattet für:
-a) Landwirtinnen und Landwirte für ihren Betrieb;
-b) Zubringerinnen und Zubringer auf Fahrwegen, die zu abgelegenen
-Wohnhäusern oder Anlagen führen.
-2 Die Gemeinde oder das Amt, wenn mehrere Gemeinden betroffen sind,
-kann Sonderbewilligungen erteilen für:
+a) Eigentümerinnen und Eigentümer, deren Grundstück von der Strasse
+erschlossen wird, und Personen in Verbindung mit der Land- oder
+Forstwirtschaft;
+b) Zubringerinnen und Zubringer, unter Vorbehalt einer restriktiveren
+Regelung.
+2 Das Amt kann Fahrbewilligungen erteilen für:
 a) Personen, die auf bewilligten Baustellen arbeiten;
 b) Organisatorinnen und Organisatoren von Veranstaltungen;
 c) Dritte zur wissenschaftlichen Beobachtung.
-3 Die Sonderbewilligungen sind zeitlich befristet und gelten für eine
-bestimmte Strecke. Darauf ist der Name der begünstigten Person und die
-Autonummer ihres Fahrzeuges aufzuführen. Der Forstkreisingenieurin
-oder dem Forstkreisingenieur, der Kantonspolizei, dem Tiefbauamt sowie
-gegebenenfalls der Gemeinde wird eine Kopie jeder Bewilligung
-zugestellt.
+3 Die Gemeinden können ihrem technischen Personal eine Bewilligung
+erteilen.
+4 Die Bewilligungen sind befristet und gelten grundsätzlich für eine
+bestimmte Strecke. Sie enthalten den Namen der begünstigten Person und
+die Autonummer ihres Fahrzeuges. Dem Forstkreis, der Kantonspolizei
+und dem Tiefbauamt wird eine Kopie jeder Bewilligung zugestellt.
+
+9
+
+Wald und Schutz vor Naturereignissen – R
+
+921.11
+
 Art. 29
 b) Sperrung und Signalisation
 Für den Vollzug eines Fahrverbotes sowie die entsprechende Signalisation
@@ -385,24 +413,14 @@ c) Parkieren
 Die Gemeinden ergreifen Massnahmen, um das Parkieren von Fahrzeugen
 am Waldeingang zu ermöglichen.
 Art. 31
-
 d) Fahrräder, andere Fahrzeuge, Reiter (Art. 30 WSG)
-
 1 Das Amt ist befugt, besonders gekennzeichnete Strecken im Sinne von
-
 Artikel 30 des Gesetzes zu bestimmen.
 2 Um Konflikte zwischen den Waldbenützern und um Schäden am Wald zu
-
 vermeiden, kann das Amt den Zugang auf gewissen Strassen- und
 Fahrwegabschnitten nach dem Verfahren gemäss dem Gesetz zur
 Ausführung der Bundesgesetzgebung über den Strassenverkehr
 einschränken.
-9
-
-Wald und Schutz vor Naturereignissen – R
-
-921.11
-
 5. ABSCHNITT
 Schutz vor anderen Beeinträchtigungen
 Art. 32
@@ -416,11 +434,38 @@ ist verboten, Zäune an den Bäumen zu befestigen.
 des Amtes voraus. Dieser Vorschrift entgegenstehende Urkunden sind
 nichtig.
 Art. 33
+
 Feuer im Wald (Art. 32 WSG)
+
 1 Feuer darf nur in einem vernünftigen Abstand zu den Bäumen entfacht
+
 werden, um jegliche Schäden zu vermeiden.
 2 Das in Artikel 32 Abs. 2 des Gesetzes vorgesehene Verbot, im Wald
+
 Feuer zu entfachen, muss gut sichtbar angezeigt werden.
+
+10
+
+Wald und Schutz vor Naturereignissen – R
+
+921.11
+
+Art. 33a Abfallverbrennung im Freien
+1 Das Verbrennen von Schlagabraum ist verboten.
+2 Das Amt kann das Verbrennen von Schlagabraum ausserhalb von
+Anlagen bewilligen, sofern keine übermässigen Immissionen zu erwarten
+sind und
+a) der Schlagabraum von Parasiten oder Krankheiten befallen ist, die den
+Wald bedrohen, oder
+b) die Aufschichtung oder Entfernung des Schlagabraums mit
+übermässigen Kosten verbunden wäre, weil er sich beispielsweise in
+einer Böschung am Rand eines Wildbachs, in einem Bachbett
+(Verklausungsgefahr) oder auf einer steilen Landwirtschaftsfläche
+(Wiese, Weide) befindet, oder
+c) die Sicherheit am Arbeitsplatz keine Wahl lässt, weil es sich um ein
+steiles Gebiet handelt.
+3 Das Verbrennen wird nur bewilligt, wenn die Überwachung des Feuers
+gewährleistet ist.
 3. KAPITEL
 Schutz vor Naturereignissen
 Art. 34
@@ -437,26 +482,26 @@ Art. 35
 Grundsätze (Art. 36 WSG)
 1 In absoluten Notfällen sind zur Erteilung eines finanziellen Vorschusses
 für die ersten Sofortmassnahmen befugt:
-a) bis 50'000 Franken: das Amt;
-b) bis 100'000 Franken: die Direktion;
-10
+a) bis 100 000 Franken: das Amt;
+b) bis 200 000 Franken: die Direktion;
+c) darüber der Staatsrat.
+
+11
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
-c) darüber der Staatsrat.
 2 Der Staat zieht die Vorschüsse gegebenenfalls nach spätestens drei Jahren
+
 wieder ein.
 Art. 36
 Aufgaben der Gemeinden (Art. 38 WSG)
-Aktive Massnahmen, um Menschen und erhebliche Sachwerte in
+1 Aktive Massnahmen, um Menschen und erhebliche Sachwerte in
 bebauten Gebieten zu schützen, werden grundsätzlich von den Gemeinden,
 gegebenenfalls von Dritten, ergriffen und finanziert.
 2 Die Gemeinden können Dritte mit der Ausführung bestimmter
 Massnahmen beauftragen.
-1
-
 4. KAPITEL
 Pflege und Nutzung des Waldes
 1. ABSCHNITT
@@ -479,18 +524,22 @@ verboten. Das Amt kann Ausnahmen bewilligen.
 3 Die Bestimmungen betreffend den Durchgang auf einem Grundstück
 Dritter gelten sinngemäss für die Abfuhr des Holzes mit Hilfe von
 Seilkränen.
+Art. 40
 
-11
+Waldreservate (Art. 42 WSG)
+
+1 Die Gemeinden werden bei der Ausscheidung von Waldreservaten auf
+
+ihrem Gebiet angehört.
+
+12
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
-Art. 40
-Waldreservate (Art. 42 WSG)
-1 Die Gemeinden werden bei der Ausscheidung von Waldreservaten auf
-ihrem Gebiet angehört.
 2 Bei der Errichtung eines Waldreservats regelt der Staatsrat namentlich
+
 folgende Fragen:
 a) Lage und Ausdehnung des Reservats;
 b) Zweck des Reservats;
@@ -530,23 +579,14 @@ Art. 43
 c) Verfahren für öffentliche Wälder
 Die Bewirtschaftungseinheit, der die Befugnis zum Erteilen von
 Schlagbewilligungen übertragen worden ist, muss in Übereinstimmung mit
+der Kreisforstingenieurin oder dem Kreisforstingenieur einen
+Jahresschlagplan aufstellen.
 
-12
-
-921.11
+13
 
 Wald und Schutz vor Naturereignissen – R
 
-der Kreisforstingenieurin
-Jahresschlagplan aufstellen.
-
-oder
-
-dem
-
-Kreisforstingenieur
-
-einen
+921.11
 
 Art. 44
 
@@ -588,15 +628,15 @@ b) Erstellung (Art. 49 WSG)
 
 Betroffenen über das Ziel, den Inhalt und die Tragweite des regionalen
 Waldentwicklungsplans in Kenntnis zu setzen.
-13
+2 Es setzt eine Arbeitsgruppe ein, welche die Ausarbeitung des regionalen
+Waldentwicklungsplans betreut. Die betroffenen Kreise (Waldeigentümer,
+
+14
 
 Wald und Schutz vor Naturereignissen – R
 
 921.11
 
-2 Es setzt eine Arbeitsgruppe ein, welche die Ausarbeitung des regionalen
-
-Waldentwicklungsplans betreut. Die betroffenen Kreise (Waldeigentümer,
 Bewirtschafter, Landwirtschaftskreise, Gemeinden, Vereinigungen)
 müssen in der Arbeitsgruppe angemessen vertreten sein.
 3 Das Amt erstellt eine Liste der Vereinigungen von kantonaler
@@ -620,15 +660,14 @@ Der Betriebsplan enthält die Themen und Unterlagen, die in einer Weisung
 des Amtes bestimmt werden.
 Art. 51
 b) Übernahme der Erstellungskosten (Art. 55 WSG)
-Die Waldeigentümerinnen und Waldeigentümer kommen für die
-Erstellungskosten des Betriebsplans zu einem Drittel auf.
+1 Das Amt stellt die Bestandeskarte zur Verfügung; die übrigen
+Erstellungskosten des Betriebsplans und dessen Nachführung gehen zu
+Lasten der Waldeigentümerinnen und –eigentümer.
 2
 Ist der Wald gemäss regionalem Waldentwicklungsplan von
-überwiegendem öffentlichem Interesse, wird die finanzielle Beteiligung
-der privaten Eigentümerin oder des privaten Eigentümers um die Hälfte
-gesenkt.
-1
-
+überwiegendem öffentlichem Interesse, so kann das Amt einen finanziellen
+Beitrag an die Erstellung des Betriebsplans leisten. Dieser Beitrag kann im
+Maximum die Hälfte der anrechenbaren Ausgaben betragen.
 Art. 52
 c) Informations- und Lenkungskonzept
 Das Amt erarbeitet ein Informations- und Lenkungskonzept, um zu
@@ -641,7 +680,7 @@ Krankheits- und Schädlingsbekämpfung (Art. 58 WSG)
 Für die Schädlings- und Krankheitsbekämpfung gelten die einschlägige
 Gesetzgebung und die Weisungen des Amtes.
 
-14
+15
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -688,7 +727,7 @@ Beratung und Information (Art. 62 WSG)
 Das Amt sorgt für die Beratung und Information gemäss der
 Bundesgesetzgebung über den Wald.
 
-15
+16
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -706,16 +745,22 @@ seinem Auftrag nicht mehr gewachsen sind.
 Vorbereitungsphase zum Übergang zu einer Form der gemeinsamen
 Waldbewirtschaftung.
 Art. 59
+
 Verwendung von Holz (Art. 63 WSG)
+
 1 Bei Bauvorhaben, bei denen der Staat Bauherr oder finanziell beteiligt ist,
+
 muss jeweils eine zweckmässige Verwendung von Holz als Baustoff oder
 Energiequelle berücksichtigt werden.
 2 Der Staat sorgt für die Einführung von speziellen Holzkursen in
 Lehrgängen der entsprechenden Berufsbildung, für die er verantwortlich
 ist.
 Art. 60
+
 Holzförderung (Art. 63 Abs. 4 WSG)
+
 1 Zur Umsetzung der Massnahmen zur Förderung der Holzwirtschaft und
+
 der Verwendung von einheimischem Holz kann der Staat Dienstleistungen
 anbieten, namentlich indem er seine Zusammenarbeit anbietet, Mittel
 bereitstellt, sich finanziell an Untersuchungen oder Projekten beteiligt oder
@@ -731,7 +776,7 @@ enthält.
 Berücksichtigung des Voranschlags und legt die Bedingungen in einem
 besonderen Beschluss fest.
 
-16
+17
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -747,9 +792,8 @@ Art. 62
 
 Beiträge
 a) Entschädigte Leistungen (Art. 64 Abs. 2 Bst. a WSG)
-Die durch den Staat gemäss Artikel 64 Abs. 2 Bst. a des Gesetzes
-entschädigten Leistungen müssen im Zusammenhang mit der Wohlfahrtsoder Schutzfunktion vor Naturereignissen sowie mit der Erhaltung der
-Artenvielfalt stehen.
+
+…
 Art. 63
 b) Arbeitssicherheit (Art. 65 Abs. 1 Bst. c WSG)
 Die Arbeiten und Massnahmen müssen die Vorschriften
@@ -761,21 +805,27 @@ Art. 64
 c) Befugnis und Verfahren (Art. 66 WSG)
 1 Die Direktion ist für die Erteilung der Beiträge zuständig. Sie kann dem
 Amt die Befugnis übertragen, Beiträge bis zu 20'000 Franken zu sprechen.
-2 In Notfällen kann das Amt einen Betrag von maximal 50'000 Franken für
-den Umfang der Arbeiten pro Fall oder Massnahme vorschiessen, wenn
-der vorhersehbare Nettobetrag zu Lasten des Kantons 20'000 Franken nicht
-übersteigt.
-3 Das Beitragsgesuch ist über die Forstkreisingenieurin oder den
-Forstkreisingenieur an das Amt zu richten.
+2 In Notfällen kann das Amt einen Betrag von maximal 100 000 Franken
+für den Umfang der Arbeiten pro Fall oder Massnahme vorschiessen, wenn
+der vorhersehbare Nettobetrag zu Lasten des Kantons 20 000 Franken
+nicht übersteigt.
+3 Das Amt erlässt Weisungen zum Beitragsverfahren, zu den
+Pauschalbeträgen für die verschiedenen Massnahmen sowie zum
+Controllingverfahren. Die Weisungen sind vor ihrer Genehmigung der
+Finanzdirektion zur Stellungnahme zu unterbreiten; anschliessend werden
+sie durch die Direktion genehmigt.
 4 Die Auszahlung von Beiträgen an verschiedene Eigentümer ist wenn
 möglich zu gruppieren.
 Art. 65
+
 d) Arten und Kriterien (Art. 66 Abs. 1 WSG)
+
 1 Die Beitragsarten sowie die Berechnung und die Kriterien der Beiträge
+
 werden in einem besonderen Beschluss festgelegt.
 2 Die Investitionskredite werden in einem besonderen Beschluss geregelt.
 
-17
+18
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -816,7 +866,7 @@ Die Aktiven des ehemaligen kantonalen Aufforstungsfonds für
 Ausgleichsaufforstungen und des ehemaligen Reservefonds der
 Staatswälder werden dem Reservefonds der Staatswälder gemäss Artikel
 
-18
+19
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -862,7 +912,7 @@ Der Ausführungsbeschluss vom 28. Juni 1994 zur Bundesgesetzgebung
 geändert:
 ...
 
-19
+20
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -906,7 +956,7 @@ Der Beschluss vom 31. Dezember 1963 betreffend die Benützung von
 von Ferienhäusern (SGF 750.21) wird wie folgt geändert:
 ...
 
-20
+21
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -922,6 +972,7 @@ betreffend die Ferienhäuser auf den öffentlichen und privaten
 Grundstücken des Staates am Ufer des Neuenburgersees (SGF 753.31)
 wird wie folgt geändert:
 ...
+
 Art. 82
 k) Benützung von Motorfahrzeugen ausserhalb der Strassen
 Der Beschluss vom 16. August 1988 über die Benützung von
@@ -950,7 +1001,7 @@ Die Verordnung vom 14. Mai 1993 über die Ingenieurhonorare für
 Bodenverbesserungsarbeiten (SGF 917.116) wird wie folgt geändert:
 ...
 
-21
+22
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -994,7 +1045,7 @@ Art. 92
 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2002 in Kraft.
 
-22
+23
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -1027,7 +1078,7 @@ Charmey, Jaun und La Roche
 Die Gemeinden Bas-Intyamon, Bulle, Grandvillard, Gruyères,
 Haut-Intyamon, Morlon, Le Pâquier, Sâles, La Tour-de-Trême,
 Vaulruz und Vuadens des Geryerzbezirks sowie die
-23
+24
 
 Wald und Schutz vor Naturereignissen – R
 
@@ -1045,12 +1096,9 @@ Die Gemeinden des Glane- und des Vivisbachbezirks, ohne die
 Gemeindewälder von Bulle, Vaulruz und Vuadens auf dem
 Gemeindegebiet von Semsales.
 
-24
+25
 
 921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Anhang 2
 (Art. 15 Abs. 2 des Reglements)
 
@@ -1068,15 +1116,13 @@ Gewichtungsfaktoren
 
 0,02 h/ha
 
-Die Gemeinden je nach Einwohnerzahl pro ha
+Die Gemeinden je nach Ein
 Wald auf Gemeindegebiet:
-– ab 30 Einwohner (Wohnbevölkerung)
-– ab 17 Einwohner (Wohnbevölkerung)
-– bis 17 Einwohner (Wohnbevölkerung)
+– ab 30 Einwohner (Wohn
+– ab 17 Einwohner (Wohn
+– bis 17 Einwohner (Wohn
 
-×2
-× 1,5
-×1
+0,04 h/ha
 
 < 20% Privatwald
 20–35% Privatwald
@@ -1084,28 +1130,16 @@ Wald auf Gemeindegebiet:
 46–50% Privatwald
 > 50% Privatwald
 
-×1
-× 1,5
-×2
-× 2,5
-×3
+Basiszeitauf
+wand/Jahr
+
+Gewichtungsfaktoren
 
 Schutz
 Waldfläche im Verhältnis zu den
 Eigentumsverhältnissen. Unter
 Ausschluss der Waldreservate
 ohne Eingriff
-
-0,04 h/ha
-
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-25
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
 
 Leistung *
 Element für die Berechnung
@@ -1117,6 +1151,23 @@ Nutzungspotenzial des
 (Silven/Jahr) nach Abzug des
 Waldes, der zu einem
 Schutzwaldpflegeprojekt (B/Coder Wiederherstellungsprojekt)
+
+0,06
+h/Silven
+
+__________
+* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des
+Revierförsters beschrieben.
+* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des
+
+Revierförsters beschrieben.
+
+26
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 gehört
 Nutzungpotenzial des nutzbaren
 Privatwaldes (Silven/Jahr) nach
@@ -1128,45 +1179,26 @@ Waldfläche pro Eigentümer
 Zulage für Natur- und
 Landschaftsschutz
 
-Basiszeitauf
-wand/Jahr
-
-Gewichtungsfaktoren
-
 0,06
 h/Silven
 
-0,06
-h/Silven
-
-Durchschnitt <= 1 ha/Eigentümer
-1 ha/ Eigentümer < Durchschnitt <= 3 ha/
-Eigentümer Durchschnitt > 3 ha/ Eigentümer
+Durchschnitt <= 1 ha/Eigent
+1 ha/ Eigentümer < Durchsc
+Eigentümer Durchschnitt > 3
 
 0,1 h/ha
 
-Nur jene Waldfläche berücksichtigen, die
+Nur jene Waldfläche berück
 wichtige Natur- und
-Landschaftsschutzfunktionen hat
-
-×2
-× 1,5
-×1
-
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-26
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
+Landschaftsschutzfunktionen
 
 Leistung *
 Element für die Berechnung
 
 Basiszeitauf
 wand/Jahr
+
+Gewichtungsfaktoren
 
 Förderung von Wald und Holz
 Waldfläche
@@ -1179,8 +1211,6 @@ Waldfläche
 0,02 h/ha
 
 Zulage für die Schutzwaldfläche
-
-Gewichtungsfaktoren
 
 0,06 h/ha
 
@@ -1199,8 +1229,11 @@ Gewichtungsfaktoren
 
 Zulagen
 __________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
+* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des
+Revierförsters beschrieben.
+* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des
+
+Revierförsters beschrieben.
 
 27
 
@@ -1227,12 +1260,13 @@ Wird von
 Fall zu Fall
 bestimmt
 
-Während 2 Jahren für die vom WEP
+Während 2 Jahren für die vo
 betroffene Waldfläche.
 
 Anmerkung
-Der Stundenansatz (Fr./h) wird in einem Abkommen zwischen der Direktion des Innern und der Landwirtschaft und
-dem Arbeitgeber der Försterin oder des Försters festgelegt. Er richtet sich nach der Gehaltskala des Kantons
-Freiburg für Revierförsterinnen und -förster.
+Der Stundenansatz (Fr./h) wird in einem Abkommen zwischen der
+Direktion des Innern und der Landwirtschaft und dem Arbeitgeber der
+Försterin oder des Försters festgelegt. Er richtet sich nach der Gehaltskala
+des Kantons Freiburg für Revierförsterinnen und -förster.
 
 28
