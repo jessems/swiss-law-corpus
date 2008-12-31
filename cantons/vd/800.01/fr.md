@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/112503/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/112526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2008 (en vigueur)
+Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la santé publique
@@ -50,7 +50,7 @@ Sous réserve des compétences du Grand Conseil, le Conseil d'Etat, sur préavis
 publique A(ci-après: le département), définit les orientations de la politique sanitaire du canton. Il prend les arrêtés et
 élabore les règlements nécessaires à l'exécution de la présente loi.
 Art. 4
-Département de l'intérieur et de la santé publique A 6, 13, 22
+Département de l'intérieur et de la santé publique A6, 13, 22
 1
 Sous réserve des pouvoirs du Conseil d'Etat, le département propose et met en oeuvre la politique sanitaire du canton. Il
 assure l'exécution des lois, ordonnances, arrêtés et règlements fédéraux et cantonaux, ainsi que des conventions cantonales
@@ -196,7 +196,7 @@ désigne en outre un collaborateur comme secrétaire du Conseil de santé.
 Le Conseil de santé peut faire appel à des experts. Il peut entendre les représentants des associations professionnelles et
 des institutions issues de l'initiative privée.
 Art. 13
-Rôle 2, 7, 13
+Rôle 2, 7, 13, 24
 1
 Le Conseil de santé se prononce par préavis ou par décision. Il donne son préavis sur :
 a.
@@ -209,8 +209,8 @@ les problèmes généraux de santé publique ;
 les projets de lois, de décrets, d'arrêtés et de règlements en matière sanitaire ;
 la nomination des directeurs, des chefs de départements, des chefs de services et des chefs de divisions
 autonomes des établissements sanitaires cantonaux ainsi que des directeurs des instituts sanitaires cantonaux ;
-la transmission de données tirées de fichiers informatiques de l'administration, lorsque cette transmission est
-soumise à l'autorisation du Conseil d'Etat et que ces données relèvent du secret professionnel ;
+la transmission de données tirées de fichiers de l'administration, lorsque ces données relèvent du secret
+professionnel ;
 tout autre objet concernant la santé publique, lorsque le chef du département ou cinq membres du Conseil de
 santé le demandent.
 
@@ -320,7 +320,7 @@ indépendant.
 3
 
 Il est compétent pour traiter de toute plainte relative à une violation des droits des patients. Il peut recourir à tout moyen
-qui lui semble raisonnablement utile à résoudre le différend qui sépare les intéress¿s.
+qui lui semble raisonnablement utile à résoudre le différend qui sépare les intéressés.
 4
 
 Lorsque la plainte concerne le représentant d'une profession ou d'une institution disposant de son propre médiateur,
@@ -338,7 +338,7 @@ a. s'adresser en tout temps au médiateur
 b. déposer une plainte auprès de la Commission d'examen des plaintes compétente, le plaignant ayant qualité de
 partie sauf s'il bénéficie de l'anonymat au sens de l'article 15c, alinéa 4.
 Art. 15c
-Procédure 13, 23
+Procédure 13, 23, 25
 1
 La personne qui s'adresse au médiateur se présente personnellement et n'est pas assistée par un mandataire professionnel.
 Lorsqu'il s'agit du patient, celui-ci peut se faire accompagner par une personne de son choix.
@@ -367,9 +367,8 @@ délai de cinq jours si, lors du dépôt de la requête, la mesure contestée n'
 rend sa décision dans les trois mois qui suivent le dépôt de la requête. L'article 23e est réservé.
 6
 
-Les décisions prises par les Commissions d'examen des plaintes en application de l'article 15d alinéa 4 sont susceptibles
-d'un recours devant la Cour de droit administratif et public, conformément aux règles de la loi sur la juridiction et la
-procédure administratives A.
+Au surplus, la loi sur la procédure administrative Aest applicable aux décisions rendues par la Commission d'examen des
+plaintes, ainsi qu'aux recours contre dites décisions.
 Art. 15d
 Commissions d'examen des plaintes des patients, missions 13
 1
@@ -541,16 +540,16 @@ Accompagnement des patients en établissement 13
 Toute personne séjournant dans un établissement sanitaire soumis à la présente loi a droit à une assistance et à des
 conseils pendant toute la durée de son séjour. Elle a le droit en particulier de requérir le soutien de ses proches et de
 maintenir le contact avec son entourage.
-2
-
-Des organismes indépendants à but non lucratif reconnus par le Département offrent leur assistance et leurs conseils aux
-personnes en établissement et ce à titre gratuit. Ils peuvent à cet effet désigner des accompagnants, ainsi qu'organiser et
-coordonner leurs activités. Les établissements tiennent à disposition des patients une liste à jour de ces accompagnants.
 
 Organisation de la santé en général
 
 800.01
 
+2
+
+Des organismes indépendants à but non lucratif reconnus par le Département offrent leur assistance et leurs conseils aux
+personnes en établissement et ce à titre gratuit. Ils peuvent à cet effet désigner des accompagnants, ainsi qu'organiser et
+coordonner leurs activités. Les établissements tiennent à disposition des patients une liste à jour de ces accompagnants.
 3
 
 A la demande expresse d'un patient, un accompagnant peut l'assister dans ses démarches auprès des professionnels de la
@@ -642,16 +641,17 @@ le professionnel de la santé peut recourir à l'autorité tutélaire.
 
 En cas d'urgence ou en l'absence d'un représentant légal, le professionnel de la santé doit agir conformément aux intérêts
 objectifs du patient, en tenant compte de la volonté présumée de celui-ci.
+
+800.01
+
+L. santé publique
+
 Mesures de contrainte 13
 a) En général
 1
 Par principe, toute mesure de contrainte à l'égard des patients est interdite. Le droit pénal et civil en matière de mesures de
 sûreté et de privation de liberté à des fins d'assistance est réservé.
 Art. 23d
-
-800.01
-
-L. santé publique
 
 2
 
@@ -720,6 +720,10 @@ risques et les inconforts prévisibles, les bénéfices potentiels, leur droit �
 imputables à la recherche, leur droit de retirer leur consentement à tout moment sans préjudice pour la
 poursuite des soins.
 
+Organisation de la santé en général
+
+800.01
+
 b) Personnes mineures ou interdites et personnes incapables de discernement 13
 Art. 25a
 1
@@ -734,11 +738,6 @@ d. les représentants légaux des sujets de recherche ont donné leur consenteme
 e. les sujets de recherche mineurs ou interdits capables de discernement ont donné leur consentement libre et
 éclairé dans les conditions énoncées à l'article 25, alinéa 2, lettre e ou, pour les sujets de recherche incapables
 de discernement, n'ont pas exprimé leur refus de participer à la recherche.
-
-Organisation de la santé en général
-
-800.01
-
 2
 
 A titre exceptionnel, une recherche biomédicale dont les résultats attendus ne comportent pas de bénéfice direct pour la
@@ -804,6 +803,10 @@ proches ne s'y opposent pas. Les proches ne peuvent s'opposer au prélèvement l
 expressément consenti de son vivant.
 Art. 27
 
+800.01
+
+L. santé publique
+
 2
 
 Le prélèvement d'organes ou de tissus sur un cadavre est autorisé à d'autres fins uniquement avec le consentement exprès
@@ -823,11 +826,6 @@ Art. 27a
 Le prélèvement d'organes ou de tissus ne peut être effectué sur une personne vivante qu'avec son consentement écrit, dans
 l'intérêt thérapeutique de la personne receveuse et lorsqu'il n'y a pas d'organes ou de tissus disponibles d'origine
 cadavérique ou qu'il n'existe pas de mesures thérapeutiques alternatives d'efficacité comparable.
-
-800.01
-
-L. santé publique
-
 2
 
 Le consentement libre et éclairé, écrit ou attesté par écrit, de la personne donneuse ne peut pas être recueilli par un
@@ -849,7 +847,7 @@ Art. 27c
 Encouragement du don d'organes 13
 1
 L'Etat procède à une large diffusion dans l'ensemble de la population des règles sur le prélèvement et la transplantation
-d'organes et de tissus. Il peut mandater à cet effet un organisme public ou priv¿.
+d'organes et de tissus. Il peut mandater à cet effet un organisme public ou privé.
 2
 
 Il veille à la mise en place des structures nécessaires aux prélèvements d'organes et de tissus dans les hôpitaux reconnus
@@ -890,6 +888,11 @@ Rôle des communes
 Les communes partagent avec l'Etat la responsabilité d'encourager la prévention. Elles peuvent confier certaines tâches
 aux institutions spécialisées mentionnées à l'article 31, les subventionner ou les faire bénéficier de l'aide de services
 communaux.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 31
 Institutions spécialisées 21
 1
@@ -916,10 +919,6 @@ l'utilisation des ressources. L'Etat peut lui confier des tâches de coordinatio
 2
 
 La commission cantonale de prévention collabore avec les réseaux de soins.
-
-Organisation de la santé en général
-
-800.01
 
 Art. 33
 Composition
@@ -993,6 +992,11 @@ Eaux thermales
 1
 Le Conseil d'Etat Afixe les critères de reconnaissance des eaux thermales et réglemente leur utilisation à des fins
 médicales.
+
+800.01
+
+L. santé publique
+
 Art. 39
 Animaux, plantes, substances ou objets dangereux
 1
@@ -1018,11 +1022,6 @@ Autres vaccinations
 1
 En tout temps, notamment en cas de menace de maladie transmissible, le Conseil d'Etat peut ordonner la vaccination ou la
 revaccination d'office de la population ou des groupes particulièrement exposés.
-
-800.01
-
-L. santé publique
-
 2
 
 L'Etat supporte les frais des vaccinations ordonnées d'office. Le Conseil d'Etat peut également décider de participer aux
@@ -1032,14 +1031,14 @@ Responsabilité 8
 1
 L'Etat répond des conséquences dommageables de vaccinations ordonnées d'office.
 Art. 44
-Frais des interventions
+Frais des interventions 24
 1
 Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à des dépenses
-facultatives dans le domaine de la prévention. Le Conseil d'Etat fixe, de cas en cas, l'étendue et les conditions de cette
+facultatives dans le domaine de la prévention. Le département fixe, de cas en cas, l'étendue et les conditions de cette
 participation.
 2
 
-Le Conseil d'Etat peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de
+Le département peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de
 traitement prises en application de l'article 40, alinéa 2.
 Art. 45
 Santé scolaire 11
@@ -1085,6 +1084,11 @@ technique.
 
 Les activités de médecine dentaire scolaire comprennent des mesures préventives et d'éducation pour la santé dans le
 domaine bucco-dentaire.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 50
 Frais, locaux et équipements
 1
@@ -1114,10 +1118,6 @@ potentiellement nuisibles à la santé sur la propriété privée de l'Etat. Il 
 2
 
 Les règlements communaux peuvent prévoir les mêmes mesures pour la propriété privée des communes.
-
-Organisation de la santé en général
-
-800.01
 
 Art. 53
 Autres mesures
@@ -1187,7 +1187,10 @@ Information aux proches 15
 La personne détenue ou privée de liberté à des fins d'assistance a le droit de faire informer ses proches et les tiers qui
 doivent être avisés dans les douze heures.
 
+800.01
 SECTION I
+
+L. santé publique
 
 HOSPITALISATION OU PLACEMENT DES MALADES MENTAUX
 
@@ -1207,16 +1210,11 @@ Le malade qui demande son admission en signant à cet effet une déclaration qu'
 sans autre formalité. La direction médicale de l'établissement psychiatrique statue sur la demande.
 2
 
-Si le malade souhaite sortir de l'établissement, il l'indique ¿ la direction médicale qui s'entend avec le patient et son
+Si le malade souhaite sortir de l'établissement, il l'indique à la direction médicale qui s'entend avec le patient et son
 entourage pour en fixer la date. Au cas où la direction estime que cette sortie n'est pas possible pour des raisons médicales,
 elle fait appel à un médecin extérieur à l'établissement, qui juge s'il y a lieu de transformer l'admission volontaire en une
 admission d'office selon les dispositions de l'article 59. La procédure d'appel au juge, au sens de l'article 70, est alors
 applicable.
-
-800.01
-
-L. santé publique
-
 Art. 59
 Admission d'office
 1
@@ -1278,7 +1276,12 @@ Obligation d'informer - Droit de faire appel
 1
 En remettant la décision d'hospitalisation au malade ou à son représentant, le médecin l'informe des motifs justifiant la
 mesure prise et l'avertit, par écrit, de son droit d'en appeler à la justice de paix.
+
+Organisation de la santé en général
+
 Art. 65 13
+
+800.01
 
 …
 
@@ -1306,11 +1309,7 @@ Sortie
 Le malade peut demander en tout temps sa sortie. Celle-ci est décidée par la direction médicale de l'établissement qui
 avise le médecin ayant décidé de l'hospitalisation.
 
-Organisation de la santé en général
-
 SECTION II
-
-800.01
 
 HOSPITALISATION OU PLACEMENT DES ALCOOLIQUES ET AUTRES TOXICOMANES
 
@@ -1380,7 +1379,11 @@ Art. 73a
 Entreprises de pompes funèbres 2
 1
 L'exploitation d'une entreprise de pompes funèbres est soumise à l'autorisation du département.
+
+800.01
 2
+
+L. santé publique
 
 Le responsable de l'entreprise doit:
 a. avoir l'exercice des droits civils;
@@ -1409,10 +1412,6 @@ réprimande, l'amende de cent à vingt mille francs ou le retrait temporaire ou 
 3
 
 Les articles 191 et 192 sont applicables par analogie.
-
-800.01
-
-L. santé publique
 
 Chapitre VII
 
@@ -1484,6 +1483,10 @@ enregistrées conformément à l'article 75.
 
 L'usage de titres ou de termes susceptibles de créer une confusion dans l'esprit du public est interdit.
 
+Organisation de la santé en général
+
+800.01
+
 Art. 78
 Refus de l'autorisation de pratiquer 2
 1
@@ -1516,10 +1519,6 @@ transmettre des informations le concernant.
 4
 
 Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
-
-Organisation de la santé en général
-
-800.01
 
 b) Divulgation 13
 Art. 80a
@@ -1579,6 +1578,11 @@ suisse d'odontostomatologie (SSO) ou par la Société des vétérinaires suisses
 b. un titre reconnu équivalent ou une formation jugée suffisante par le département qui prend au préalable l'avis
 du Conseil de santé et, respectivement, de la Société vaudoise de médecine, de la Société vaudoise des
 médecins-dentistes ou de la Société vaudoise des vétérinaires.
+
+800.01
+
+L. santé publique
+
 Art. 84
 Changement de nom, de domicile, d'activité
 1
@@ -1609,10 +1613,6 @@ département une liste de ces personnes.
 L'employeur doit s'assurer en outre que le ou les professionnels de la santé qu'il engage :
 1. sont titulaires d'un diplôme reconnu par le département pour exercer leur profession;
 2. bénéficient d'un état de santé physique et psychique qui permet l'exercice de leur profession.
-
-800.01
-
-L. santé publique
 
 3
 
@@ -1671,6 +1671,11 @@ Définition 13
 1
 Les professions médicales au sens de la présente loi sont celles de médecin, médecin-dentiste, médecin-vétérinaire,
 pharmacien et chiropraticien.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 91
 Autorisation de pratiquer à titre indépendant 7
 1
@@ -1708,11 +1713,6 @@ Le médecin, le médecin-dentiste, le médecin-vétérinaire, le pharmacien ou l
 assistant doit demander l'autorisation du département si l'assistant n'est pas porteur du diplôme fédéral ou du diplôme d'une
 université suisse. Si l'assistant est porteur du diplôme fédéral ou du diplôme d'une université suisse, l'employeur informe le
 département de cet engagement.
-
-Organisation de la santé en général
-
-800.01
-
 3
 
 L'assistant doit être porteur du diplôme fédéral, d'un titre reconnu conforme à l'article 91, alinéa 1, ou d'un titre agréé par
@@ -1766,7 +1766,11 @@ d) Cabinets de plus de trois médecins
 Art. 97
 1
 Les cabinets groupant plus de trois médecins sont des établissement sanitaires au sens de l'article 144.
+
+800.01
 2
+
+L. santé publique
 
 L'article 82 est applicable.
 
@@ -1808,11 +1812,6 @@ b. pour délivrer, en matière d'odonto-stomatologie, des déclarations et des c
 
 Sont réservées les attributions que la loi confère aux médecins et aux autres professions visées par la présente loi. Les
 articles 13 et 19 à 25 sont applicables par analogie.
-
-800.01
-
-L. santé publique
-
 b) Anesthésie
 Art. 101
 1
@@ -1859,6 +1858,11 @@ Art. 108
 1
 Les médecins-vétérinaires autorisés à pratiquer à titre indépendant dans le canton exercent leur activité en cabinet
 individuel ou en cabinet de groupe.
+
+Organisation de la santé en général
+
+800.01
+
 d) Cliniques vétérinaires 4
 Art. 109
 1
@@ -1899,11 +1903,6 @@ Art. 111
 1
 Sauf les cas prévus aux articles 176 et 177, l'exercice simultané de la pharmacie et d'une autre profession médicale est
 interdit.
-
-Organisation de la santé en général
-
-800.01
-
 c) Obligations
 Art. 112
 1
@@ -1952,6 +1951,11 @@ toute l'indépendance nécessaire pour assumer la direction et la responsabilit�
 
 Un pharmacien ne peut diriger qu'une pharmacie. Avec l'accord du département, il peut toutefois remplacer
 provisoirement un pharmacien et contrôler une pharmacie d'établissement.
+
+800.01
+
+L. santé publique
+
 h) Pharmacie d'établissement
 Art. 117
 1
@@ -1997,10 +2001,6 @@ Les articles 13 et 19 à 25d sont applicables par analogie.
 6
 
 Le chiropraticien pratique à titre dépendant ou indépendant.
-
-800.01
-
-L. santé publique
 
 b) Autorisation de pratiquer à titre indépendant 13
 Art. 120
@@ -2056,6 +2056,10 @@ minimales.
 3
 
 Le département statue sur l'équivalence d'autres titres.
+
+Organisation de la santé en général
+
+800.01
 
 Logopédistes-orthophonistes 13
 a) Rôle et compétence
@@ -2115,11 +2119,7 @@ règles de l'ostéopathie.
 
 Il doit en outre avoir exercé sa profession pendant au moins une année à temps plein sous la surveillance d'un
 professionnel titulaire d'un certificat de capacité reconnu.
-
-Organisation de la santé en général
 4
-
-800.01
 
 Les exigences de formation sont fixées en coordination avec d'autres cantons.
 
@@ -2164,6 +2164,10 @@ Le thérapeute de la psychomotricité examine, évalue et traite des patients so
 moteurs, liés à des troubles émotionnels cognitifs ou de la perception pour prévenir ou atténuer les répercussions des
 troubles, tant sur le plan personnel que sur le plan social, familial, scolaire et professionnel.
 Art. 122i
+
+800.01
+
+L. santé publique
 
 2
 
@@ -2221,10 +2225,6 @@ a) Rôle et compétences
 L'hygiéniste dentaire administre les traitements d'hygiène bucco-dentaire.
 Art. 123a
 
-800.01
-
-L. santé publique
-
 2
 
 Son activité comprend en particulier les domaines suivants :
@@ -2266,6 +2266,11 @@ médecin-dentiste ou d'une hygiéniste dentaire exerçant à titre indépendant.
 
 L'hygiéniste dentaire exerçant à titre indépendant peut s'adjoindre une collègue exerçant à titre dépendant sous sa
 responsabilité. Elle en informe le département.
+
+Organisation de la santé en général
+
+800.01
+
 Infirmières 13
 a) Rôle et compétences
 1
@@ -2345,10 +2350,6 @@ Le podologue doit être porteur d'un titre admis conformément à l'accord inter
 
 Le podologue pratique à titre dépendant ou indépendant.
 
-Organisation de la santé en général
-
-800.01
-
 Physiothérapeutes 13
 a) Rôle et compétences
 1
@@ -2366,7 +2367,10 @@ médicale n'est pas requise.
 
 Le physiothérapeute exerce à titre dépendant ou indépendant.
 
+800.01
 Art. 128 2
+
+L. santé publique
 
 …
 
@@ -2449,10 +2453,6 @@ Art. 132
 
 Le technicien en salle d'opération pratique exclusivement à titre dépendant.
 
-800.01
-
-L. santé publique
-
 Art. 133
 
 Laborantines médicales
@@ -2467,6 +2467,10 @@ données nécessaires au médecin pour l'établissement du diagnostic et la surv
 3
 
 La laborantine médicale pratique exclusivement à titre dépendant.
+
+Organisation de la santé en général
+
+800.01
 
 Opticiens 13
 a) Rôle et compétences
@@ -2509,7 +2513,7 @@ opticiens diplômés ayant acquis une formation spécialisée dans ce domaine.
 c) Obligations professionnelles 13
 Art. 136
 1
-L'opticien diplômé est tenu d'adresser son client à un médecin lorsque l'examen de la vue permet de déceler un ¿lément
+L'opticien diplômé est tenu d'adresser son client à un médecin lorsque l'examen de la vue permet de déceler un élément
 pathologique ou en fait craindre l'existence.
 2
 
@@ -2560,10 +2564,6 @@ b. les titulaires du diplôme de l'Ecole suisse de droguerie ou du diplôme féd
 
 Le département se prononce sur l'équivalence d'autres titres.
 
-Organisation de la santé en général
-
-800.01
-
 3
 
 En dehors de son activité concernant les produits techniques ou relevant notamment de la législation sur les toxiques A, le
@@ -2574,6 +2574,11 @@ Art. 141
 
 Seul le droguiste titulaire du diplôme de l'Ecole suisse de droguerie, du diplôme fédéral de maîtrise ou d'un titre reconnu
 équivalent peut être autorisé à diriger une droguerie.
+
+800.01
+
+L. santé publique
+
 b) Conditions d'exploitation
 Art. 142
 1
@@ -2656,11 +2661,6 @@ b. éviter, différer ou raccourcir le séjour dans un établissement sanitaire.
 
 Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la physiothérapie,
 l'ergothérapie, ainsi que des activités de conseil et de prévention.
-
-800.01
-
-L. santé publique
-
 Art. 143g
 Conditions d'exploitation 10
 1
@@ -2674,7 +2674,11 @@ f. d'un système d'information permettant de fournir au département les renseig
 g. d'un système d'évaluation et d'amélioration de la qualité agréé par le département;
 ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose.
 
+Organisation de la santé en général
+
 SECTION III
+
+800.01
 
 ORGANISATIONS D'ERGOTHÉRAPIE
 
@@ -2746,17 +2750,13 @@ Art. 148 13
 Le titulaire de l'autorisation ou le responsable de l'exploitation doit justifier de connaissances professionnelles reconnues
 suffisantes par le département.
 2
-3
 
 Le département fixe les qualifications nécessaires après avoir pris l'avis des associations concernées.
 
+3
+
 Le titulaire de l'autorisation ou le responsable de l'exploitation doit en outre suivre la formation continue fixée par le
 département.
-
-Organisation de la santé en général
-
-800.01
-
 4
 
 Le titulaire de l'autorisation ou le responsable de l'exploitation qui répond aux exigences des articles 147 et 148 de la
@@ -2767,6 +2767,11 @@ Art. 149
 
 Le titulaire de l'autorisation ou le responsable de l'exploitation est tenu de diriger l'établissement personnellement et en
 fait. Le règlement fixe les modalités de remplacement.
+
+800.01
+
+L. santé publique
+
 Art. 149a
 Responsabilité médicale 13
 1
@@ -2853,10 +2858,6 @@ c. la personne responsable au sens de l'article 149a;
 d. l'infirmière-chef;
 e. le responsable de surveillance pharmaceutique.
 
-800.01
-
-L. santé publique
-
 Art. 151b
 Mesures provisionnelles 13
 1
@@ -2869,7 +2870,11 @@ Art. 151c 13
 
 Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
 
+Organisation de la santé en général
+
 SECTION II
+
+800.01
 
 ETABLISSEMENTS APPARENTÉS DE DROIT PRIVÉ
 
@@ -2941,11 +2946,6 @@ Conventions
 1
 Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la
 recherche, les soins ou d'autres prestations.
-
-Organisation de la santé en général
-
-800.01
-
 Art. 158 2, 4, 6 …
 Art. 159 6
 
@@ -2963,6 +2963,11 @@ Art. 161
 Conventions
 1
 Le Conseil d'Etat est autorisé à ratifier les conventions intercantonales Arégissant cette formation et son financement.
+
+800.01
+
+L. santé publique
+
 Art. 162
 Surveillance - Autorisation
 1
@@ -2986,10 +2991,10 @@ Elles sont rattachées au département.
 Le règlement en fixe l'organisation A.
 
 Art. 164
-Aide financière
+Aide financière 24
 1
 L'Etat peut accorder son aide financière pour la construction, la transformation, l'agrandissement et l'exploitation d'une
-école privée visée par l'article 162 lorsque l'activité de cette école est reconnue d'intérêt public par le Conseil d'Etat.
+école privée visée par l'article 162 lorsque l'activité de cette école est reconnue d'intérêt public par le département.
 2
 
 Il peut, dans les mêmes conditions, accorder une aide similaire à une autre institution dispensant un enseignement dans le
@@ -3038,11 +3043,6 @@ Conditions
 1
 La fabrication des médicaments ne peut avoir lieu que dans une pharmacie ou dans des locaux agréés par le département,
 sous la surveillance et la responsabilité d'un pharmacien ou d'une personne autorisée par le département.
-
-800.01
-
-L. santé publique
-
 2
 
 La fabrication et le commerce de produits sanguins d'origine humaine ne peuvent avoir lieu que dans des locaux agréés
@@ -3057,6 +3057,10 @@ Art. 171 4
 1
 
 Aucune spécialité pharmaceutique ne peut être mise en vente sans autorisation du département.
+
+Organisation de la santé en général
+
+800.01
 
 2
 
@@ -3082,12 +3086,12 @@ Réclame
 Il est interdit de faire, sans l'autorisation du département, de la réclame auprès du public pour des médicaments,
 traitements ou appareils thérapeutiques.
 Art. 175
-Mode de vente 9
+Mode de vente 9, 24
 1
 Le Conseil d'Etat arrête le mode de vente des médicaments.
 2
 
-Lorsqu'un motif de santé publique le justifie, le Conseil d'Etat peut limiter ou interdire la mise dans le commerce de
+Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le commerce de
 médicaments ou d'associations de médicaments, ainsi que leur prescription.
 Art. 176
 1
@@ -3133,12 +3137,7 @@ notamment l'engagement de moyens extraordinaires sur le plan sanitaire.
 
 L'organisation, les préparatifs ainsi que la structure des organes de conduite et leurs compétences sont fixés par voie
 réglementaire.
-
-Organisation de la santé en général
-
 Art. 181 16
-
-800.01
 
 …
 
@@ -3152,6 +3151,11 @@ militaire ou de la protection civile, à une formation minimale et à participer
 b. suspendre le libre choix du médecin et de l'établissement sanitaire;
 c. contraindre les établissements sanitaires de droit public et de droit privé à accueillir les patients qui leur sont
 confiés par des organes de conduite.
+
+800.01
+
+L. santé publique
+
 Art. 183
 Prise en charge des urgences préhospitalières 13
 1
@@ -3220,11 +3224,6 @@ Art. 189
 
 Lorsque les mesures ordonnées en application de l'article 35 ne sont pas exécutées, l'autorité compétente peut y pourvoir
 d'office, aux frais du ou des responsables.
-
-800.01
-
-L. santé publique
-
 Art. 190
 Procédure
 1
@@ -3239,6 +3238,8 @@ l'exercice de sa profession de négligence, de résistance aux ordres de l'autor
 réprimander, lui infliger une amende de Fr. 500.- à Fr. 200'000.-, restreindre le champ de son autorisation de pratiquer, la
 lui retirer à titre temporaire ou définitif. Il peut exclure de la pratique professionnelle une personne exerçant à titre
 dépendant sans droit de pratique. Ces sanctions peuvent être cumulées.
+
+Organisation de la santé en général
 2
 
 L'article 13, alinéa 2, est applicable.
@@ -3246,6 +3247,8 @@ L'article 13, alinéa 2, est applicable.
 3
 
 Le département publie la décision dès qu'elle est exécutoire.
+
+800.01
 
 Art. 192
 Prescription de l'action disciplinaire
@@ -3295,17 +3298,13 @@ Les opticiens exerçant leur profession conformément au droit applicable avant 
 peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique sans être au bénéfice de la formation
 prévue par l'article 135.
 2
-3
 
 Les restrictions concernant les examens de la vue sont maintenues.
 
+3
+
 Le Conseil d'Etat peut soumettre les opticiens à de nouvelles restrictions en vertu de l'article 135, alinéa 2, de la présente
 loi.
-
-Organisation de la santé en général
-
-800.01
-
 Art. 198
 1
 
@@ -3327,6 +3326,11 @@ Art. 199
 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en
 application des lois du 4 septembre 1928 Aet du 9 décembre 1952 sur l'organisation sanitaire Bdemeureront en vigueur
 jusqu'à leur remplacement par de nouvelles dispositions.
+
+800.01
+
+L. santé publique
+
 Art. 200
 1
 
@@ -3343,7 +3347,7 @@ Tableau des modifications ( LSP )
 800.01
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi sur la santé publique (LSP)
 du 29.05.1985
@@ -3407,11 +3411,11 @@ modif. en
 
 (RA/FAO 1987 474)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1988
 
@@ -3449,14 +3453,9 @@ Art.
 153
 158
 184
-
-Alinéa(s)
-3
+193
 
 En vigueur le
-
-2
-1a
 
 Etat
 Modification
@@ -3480,36 +3479,10 @@ Modification
 Modification
 Modification
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-193
-
-1,5
-
 Modification
 
-historique article
+Alinéa(s)
+3
 
 1 a-c
 3
@@ -3518,12 +3491,38 @@ historique article
 4
 
 1,3
+2
+1a
+1,5
 
 800.01-03
 
 modif. en
 
 (RA/FAO 1991 92)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.07.1991
 
@@ -3557,7 +3556,7 @@ bloc le 21.05.1991
 
 (RA/FAO 1991 170)
 
-historique article
+historique
 
 ev le 26.07.1991
 
@@ -3618,19 +3617,19 @@ modif. en
 
 (RA/FAO 1991 687)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1992
 
@@ -3663,7 +3662,7 @@ modif. en
 
 (RA/FAO 1993 435)
 
-historique article
+historique
 
 ev le 01.01.1995
 
@@ -3706,11 +3705,11 @@ modif. en
 
 (RA/FAO 1996 113)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 23.07.1996
 
@@ -3778,10 +3777,10 @@ Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 03.12.1996
 
@@ -3794,12 +3793,12 @@ Alinéa(s)
 4
 3
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 800.01-09
 
@@ -3840,8 +3839,8 @@ modif. en
 
 (RA/FAO 1997 747)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.1998
 
@@ -3902,20 +3901,20 @@ modif. en
 
 (RA/FAO 1999 782)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2001
 
@@ -3950,8 +3949,8 @@ modif. en
 
 (RA/FAO 2001 779)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2003
 
@@ -3980,8 +3979,8 @@ Introduction
 Alinéa(s)
 5
 
-historique article
-historique article
+historique
+historique
 
 800.01-13
 
@@ -4012,6 +4011,8 @@ Art.
 9
 13
 13
+13f
+13g
 
 En vigueur le
 01.01.2003
@@ -4028,25 +4029,8 @@ Modification
 Modification
 Abrogation
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Introduction
 Introduction
-Introduction
-
-historique article
-historique article
-historique article
-
-13f
-13g
-13e
 
 Alinéa(s)
 2 b,h
@@ -4057,6 +4041,16 @@ Alinéa(s)
 
 (RA/FAO 2002 93)
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+13e
 15b
 15c
 15d
@@ -4125,7 +4119,6 @@ Alinéa(s)
 126
 127
 129
-130a
 
 3,4
 
@@ -4201,7 +4194,10 @@ Alinéa(s)
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
+
+Introduction
+
+historique
 
 Introduction
 Introduction
@@ -4271,78 +4267,77 @@ Introduction
 Modification
 Modification
 Modification
-Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
+130a
 130b
 134
 135
@@ -4384,6 +4379,14 @@ historique article
 
 01.01.2003
 01.01.2003
+
+Abrogation
+Abrogation
+
+historique
+historique
+
+01.01.2003
 01.01.2003
 01.01.2003
 01.01.2003
@@ -4407,7 +4410,6 @@ historique article
 01.01.2003
 01.01.2003
 
-Abrogation
 Modification
 Modification
 Modification
@@ -4432,36 +4434,35 @@ Modification
 Modification
 Abrogation
 Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 modif. en
 
 (RA/FAO 2003 95)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2004
 
@@ -4511,7 +4512,7 @@ En vigueur le
 Etat
 Introduction
 
-historique article
+historique
 
 ev le 01.01.2005
 
@@ -4548,7 +4549,7 @@ Modification
 Abrogation
 Modification
 
-historique article
+historique
 
 ev le 01.02.2005
 
@@ -4566,9 +4567,9 @@ modif. en
 
 (RA/FAO 01.03.2005)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.05.2005
 
@@ -4594,24 +4595,24 @@ Etat
 Modification
 Modification
 
-800.01-18
-
 Alinéa(s)
 2
 2
 
+historique
+historique
+
+800.01-18
+
 modif. en
-bloc le 03.05.2005
 
 (RA/FAO 24.05.2005)
-
-historique article
-historique article
 
 ev le 01.07.2005
 
 (RA/FAO 08.07.2005)
 
+bloc le 03.05.2005
 EMPL :
 19.04.2005 pm 9071
 
@@ -4639,7 +4640,7 @@ modif. en
 
 (RA/FAO 21.04.2006)
 
-historique article
+historique
 
 ev le 01.07.2006
 
@@ -4681,10 +4682,10 @@ modif. en
 
 (RA/FAO 25.07.2006)
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.2007
 
@@ -4732,7 +4733,7 @@ Etat
 Modification
 Introduction
 
-historique article
+historique
 
 ev le 01.01.2007
 
@@ -4750,8 +4751,8 @@ modif. en
 
 (RA/FAO 09.02.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
@@ -4788,12 +4789,12 @@ Modification
 
 (RA/FAO 29.06.2007)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2008
 
@@ -4818,7 +4819,7 @@ Modification
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -4828,49 +4829,72 @@ bloc le 06.05.2008
 Actes liés
 Art.
 13
-44
-164
-175
 
 Alinéa(s)
 1d
-1
-2
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+44
+164
+175
+
 Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
-historique article
+1
+2
 
 800.01-25
 
+(RA/FAO 11.11.2008)
+
 modif. en
 
-(RA/FAO 11.11.2008)
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
 Art.
 15c
 
+800.01-26
+
 Alinéa(s)
 6
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
+
+(RA/FAO 03.04.2009)
+
+modif. en
+bloc le 17.03.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 800.01
 
@@ -4953,7 +4977,7 @@ Art. 15 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Art. 15c lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 16 lien vers article
 Comm. A : Voir loi du 25.05.1970 d'application de la législation fédérale sur les épizooties ( RSV 916.41) et
