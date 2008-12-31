@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/76400/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/76405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970 (Stand 1. Januar 2008)
+RRB vom 5. Mai 1970 (Stand 1. Juni 2009)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -541,13 +541,14 @@ a) Für bis zu vier aufeinander folgende Halbtage mündlich oder schriftlich dem
 b) für längere Versäumnisse schriftlich dem Schulleiter. Dieser entscheidet
 für eine Dauer bis zwei Wochen; für eine längere Dauer leitet er das
 Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde
-weiter. Die kantonale Aufsichtsbehörde entscheidet abschliessend.
-§ 29. 4. Lokale schulfreie Tage und Werktags-Gottesdienst
 4
+weiter. )
+§ 29. 4. Lokale schulfreie Tage und Werktags-Gottesdienst
+5
 ... )
 2
 Die kommunale Aufsichtsbehörde trifft für lokale schulfreie Tage gemäss
-GAV die entsprechenden Massnahmen im Einvernehmen mit der kanto5
+GAV die entsprechenden Massnahmen im Einvernehmen mit der kanto6
 nalen Aufsichtsbehörde. )
 1
 
@@ -563,6 +564,8 @@ ________________
 )
 5
 )
+6
+)
 3
 4
 
@@ -573,6 +576,8 @@ ________________
 § 26 Absatz 2 Fassung vom 4. April 2006.
 bis
 § 28 Fassung vom 4. April 2006.
+bis
+§ 28 Buchstabe b Fassung vom 31. März 2009.
 § 29 Absatz 1 aufgehoben am 4. April 2006.
 § 29 Absatz 2 Fassung vom 4. April 2006.
 
@@ -917,8 +922,8 @@ Schulgelder für bewilligte inner- oder ausserkantonale Schulbesuche
 werden subventioniert.
 3
 Die Höhe des Schulgeldes richtet sich
-a) für innerkantonale Schulbesuche: nach § 53;
-b) für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen 2000 (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt,
+d) für innerkantonale Schulbesuche: nach § 53;
+e) für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen 2000 (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt,
 2
 Bern, Freiburg, Luzern, Solothurn und Zürich vom 8. Juli 1999 ) .
 § 57.
@@ -949,18 +954,15 @@ und den Hauswirtschaftsschul-Unterricht gilt § 52 Absatz 2. )
 § 58. 2. Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden wesentliche Mehrkosten, kann der Regierungsrat eine
 besondere Regelung treffen.
-§ 59.
-
-Transport-, Unterkunfts- und Verpflegungskosten.
-1. Transport insbesondere G § 48
-1
-Der Transport hat in der Regel als Sammeltransport zu erfolgen.
-2
-Begehren um Entrichtung eines Staatsbeitrages sind dem Departement
 5
-für Bildung und Kultur ) innert 4 Wochen nach Beginn des Schuljahres
-unter Angabe der mutmasslichen Kosten anzumelden.
 
+§ 59. ) Unverhältnismässig weiter oder beschwerlicher Weg
+Bei der Beurteilung, ob ein Schulweg unverhältnismässig weit oder beschwerlich ist, sind insbesondere folgende Kriterien zu berücksichtigen:
+a) Alter des Kindes und die von ihm besuchte Schulart;
+b) geistige und körperliche Gesundheit des Kindes;
+c) Distanzen und Höhendifferenzen;
+d) Verkehrsdichte;
+e) Strassenbreite und -zustand, Kreuzungen und Einmündungen;
 ________________
 1
 
@@ -980,16 +982,65 @@ bis
 BGS 411.241.
 § 57 Absatz 1 Fassung vom 18. Oktober 1983; GS 89, 336.
 § 57 Absatz 3 Fassung vom 30. Oktober 1973; GS 86, 243.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 59 Fassung vom 18. Dezember 2007.
 
 15
 
 413.121.1
-§ 60. 2. Bestimmungen über die Subventionsgrenze
-Der Regierungsrat erlässt Bestimmungen über die Subventionsgrenze für
-Transport-, Unterkunfts- und Verpflegungskosten der Schulgemeinden.
+f)
+g)
+h)
+i)
+
+Vorhandensein von Trottoirs, Radwegen und Radstreifen;
+Zahl der Kinder, die gleichzeitig auf dem gleichen Schulweg sind;
+Zumutbarkeit, ein Fahrrad zu benützen;
+Möglichkeit, öffentliche Verkehrsmittel zu benützen.
+bis 1
+
+§ 59 . ) Pauschalbeiträge für Verpflegungs- und Unterkunftskosten
+Der Kanton subventioniert die Aufwendungen der Gemeinden für Verpflegung und Unterkunft bei auswärtigem Schulbesuch mit folgenden
+Pauschalbeiträgen:
+a) je Frühstück 2 Franken;
+b) je Mittagessen 4 Franken;
+c) je Nachtessen 4 Franken;
+d) je Übernachtung 3 Franken.
+ter 2
+
+§ 59 . ) Ausrichten von Staatsbeiträgen an Verpflegungs- und
+Unterkunftskosten
+1
+Die Gemeinden, welche Staatsbeiträge geltend machen wollen, haben
+die Abrechnung über ihre Verpflegungs- und Unterkunftskosten für das
+vergangene Schuljahr jeweils bis zum 31. August bei der kantonalen Aufsichtsbehörde einzureichen.
+2
+Die Abrechnung ist nach Schularten getrennt und unter Angabe der
+betreffenden Kinder vorzulegen.
+3
+Schulkreise haben ihre Kosten nach den Einwohnerzahlen auf die Kreisgemeinden aufzuteilen.
+4
+Der Staatsbeitrag wird im Kalenderjahr der Antragstellung ausgerichtet.
+3
+
+§ 60. ... )
+
+________________
+1
+
+)
+)
+3
+)
+2
 
 16
+
+bis
+
+§ 59 eingefügt am 18. Dezember 2007.
+ter
+§ 59 eingefügt am 18. Dezember 2007.
+§ 60 aufgehoben am 18. Dezember 2007.
 
 413.121.1
 V. Teil
@@ -1016,9 +1067,9 @@ Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
 G §§ 12, 13 und 55
 Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
 prüft die kantonale Aufsichtsbehörde, ob
-c) die frei gewordene Lehrerstelle weiterzuführen ist;
-d) die frei gewordene Lehrerstelle zu befristen ist;
-e) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
+e) die frei gewordene Lehrerstelle weiterzuführen ist;
+f) die frei gewordene Lehrerstelle zu befristen ist;
+g) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
 ist.
 5
 
@@ -1404,9 +1455,9 @@ d) der Regierungsratsbeschluss über den Schulbesuch ausserhalb der
 Wohngemeinde beziehungsweise des Schulkreises vom 26. April 1968;
 e) die Vollzugsbestimmungen für die Abtrennung der unteren Realklassen der Kantonsschule Solothurn und den vorbereitenden Unterricht
 an den Bezirksschulen vom 19. März 1968.
-§ 99. Genehmigung durch den Kantonsrat
-Die Kompetenzdelegationen in den §§ 3 Absatz 1, 43 Absatz 1, 78, 82 und
-96 bedürfen der Genehmigung durch den Kantonsrat.
+f) die Verordnung über die Subventionierung von Transport-, Verpflegungs- und Unterkunftskosten der Schulgemeinden vom 21. Juli
+6 7
+1970 ). )
 ________________
 1
 
@@ -1416,6 +1467,10 @@ ________________
 4
 )
 5
+)
+6
+)
+7
 )
 2
 3
@@ -1428,8 +1483,13 @@ neue Departementsbezeichnung ab 1. August 2000.
 bis
 § 97 aufgehoben am 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
+BGS 413.311.51.
+§ 98 Absatz 2 Buchstabe f angefügt am
 
 413.121.1
+§ 99. Genehmigung durch den Kantonsrat
+Die Kompetenzdelegationen in den §§ 3 Absatz 1, 43 Absatz 1, 78, 82 und
+96 bedürfen der Genehmigung durch den Kantonsrat.
 § 100. Inkrafttreten
 1
 Diese Verordnung tritt am 15. April 1970 in Kraft. )
@@ -1484,6 +1544,8 @@ und 97 auf den 1. Januar 1999.
 - 4. April 2006 am 1. August 2006;
 - 12. Dezember 2005 am 1. Januar 2007;
 - 6. Juni 2006 am 1. Januar 2007;
-- 18. Dezember 2007 am 1. Januar 2008.
+- 18. Dezember 2007 (§ 56) am 1. Januar 2008;
+- 18. Dezember 2007 am 1. Januar 2009;
+- 31. März 2009 am 1. Juni 2009.
 
 23
