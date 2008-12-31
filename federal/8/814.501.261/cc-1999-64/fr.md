@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/64"
 title: "Ordonnance du 15 septembre 1998 sur les formations et les activités autorisées en matière de radioprotection (Ordonnance sur la formation en radioprotection)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en matière de radioprotection
 814.501.261
 
 (Ordonnance sur la formation en radioprotection)
-du 15 septembre 1998 (Etat le 1er janvier 2008)
+du 15 septembre 1998 (Etat le 1er janvier 2009)
 
 Le Département fédéral de l’intérieur (DFI) et
 le Département fédéral de l’environnement, des transports, de l’énergie et
@@ -58,7 +58,7 @@ RS 814.501
 2
 RS 732.143.1
 3
-Introduit par le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur depuis le
+Introduit par le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 5673).
 
 1
@@ -148,36 +148,29 @@ Art. 8
 
 Compétence
 
-1 Les autorités de surveillance qui reconnaissent les formations en radioprotection
+1 Sont habilités à agréer les services de dosimétrie individuelle:5
 
-sont les suivantes:
 a.
 
 l’Office fédéral de la santé publique (OFSP) pour les formations dans les
 domaines de la médecine, de l’enseignement et de la recherche;
 
-b.
+b. 6 l’Inspection fédérale de la sécurité nucléaire (IFSN) pour les formations
+dans le domaine des installations nucléaires et à l’Institut Paul-Scherrer;
+c. 7 la Caisse nationale suisse d’assurance en cas d’accidents (CNA) pour les
+formations dans les domaines de l’industrie et de l’artisanat.
+2 Si la situation n’est pas claire en ce qui concerne la compétence, l’OFSP, l’IFSN et
 
-la Division principale de la sécurité des installations nucléaires (DSN) pour
-les formations dans le domaine des installations nucléaires et à l’Institut Paul
-Scherrer;
+la CNA se concertent. 8
+3 L’OFSP, l’IFSN et la CNA doivent faire reconnaître par une autre autorité de
 
-c.
-
-la Caisse nationale suisse d’assurance en cas d’accidents (Suva) pour les
-formations dans les domaines de l’industrie et de l’artisanat.5
-
-2 Si la situation n’est pas claire en ce qui concerne la compétence, l’OFSP, la DSN et
-la Suva se concertent.
-3 L’OFSP, la DSN et la Suva doivent faire reconnaître par une autre autorité de sur-
-
-veillance les formations en radioprotection qu’ils offrent eux-mêmes.
+surveillance les formations en radioprotection qu’ils offrent eux-mêmes.9
 4 La formation en radioprotection qu’une personne a acquise à l’étranger est recon-
 
 nue comme équivalente par l’autorité de surveillance compétente si elle satisfait aux
 exigences de l’ordonnance sur la radioprotection. L’autorité de surveillance fixe
-dans le cas d'espèce la façon d’apporter cette preuve.6
-Art. 97
+dans le cas d’espèce la façon d’apporter cette preuve.10
+Art. 911
 
 Conditions
 
@@ -186,6 +179,10 @@ Les conditions de la reconnaissance d’une formation sont fixées:
 5
 6
 7
+8
+9
+10
+11
 
 a.
 
@@ -201,12 +198,19 @@ c.
 
 à l’annexe 3: pour les domaines de l’industrie, de l’artisanat, de l’enseignement et de la recherche, pour les personnes des domaines de la physique médicale et de la technique médicale ainsi que pour les laborantins
 médicaux.
-
-Nouvelle teneur selon le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
+Nouvelle teneur selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+Nouvelle teneur selon le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5673).
-Nouvelle teneur selon le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5673).
-Nouvelle teneur selon le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
+Nouvelle teneur selon le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5673).
 
 3
@@ -247,7 +251,7 @@ c.
 
 l’activité autorisée selon l’annexe 4;
 
-d.8
+d.12
 
 les nom, prénom, date de naissance et lieu d’origine (pour les étrangers: la
 nationalité) de la personne diplômée.
@@ -257,9 +261,9 @@ nationalité) de la personne diplômée.
 visées à l’al. 1, let. a à c.
 3 Pour les professions relevant de la loi fédérale du 13 décembre 2002 sur la forma-
 
-tion professionnelle (LFPr)9, l’établissement des certificats et leur contenu sont régis
-par les prescriptions sur la formation correspondantes.10
-Art. 1211
+tion professionnelle (LFPr)13, l’établissement des certificats et leur contenu sont
+régis par les prescriptions sur la formation correspondantes.14
+Art. 1215
 
 Cas particuliers
 
@@ -268,30 +272,30 @@ Cas particuliers
 ORaP sont réputées reconnues si elles sont établies d’un commun accord par l’OFSP
 et:
 
-8
-9
-10
-11
 12
+13
+14
+15
+16
 
 4
 
 a.
 
 l’Office fédéral de la formation professionnelle et de la technologie (OFFT)
-pour les formations selon la LFPr12;
+pour les formations selon la LFPr16;
 
 b.
 
 la Croix-Rouge suisse (CRS) pour les formations selon les règles relatives à
 la formation de la CRS.
 
-Introduite par le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur depuis le
+Introduite par le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 5673).
 RS 412.10
-Nouvelle teneur selon le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
+Nouvelle teneur selon le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5673).
-Nouvelle teneur selon le ch. I de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
+Nouvelle teneur selon le ch. I de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5673).
 RS 412.10
 
@@ -323,7 +327,7 @@ b.
 
 le délai de validité fixé pour la reconnaissance arrive à son terme.
 
-Art. 1413
+Art. 1417
 
 Section 4
 
@@ -356,7 +360,7 @@ Obligation de déclaration de la part de l’établissement de formation
 
 L’établissement de formation communique à l’autorité de surveillance compétente:
 
-13
+17
 
 a.
 
@@ -432,7 +436,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 Formation en radioprotection
 
-Annexe 114
+Annexe 118
 (art. 9, let. a, et 10, al. 2 et 3)
 
 Conditions de la reconnaissance de formation dans les domaines
@@ -484,7 +488,7 @@ radioactives non scellées:
 Qualité d’expert pour les applications
 fixées à l’art. 11 ORaP:
 
-14
+18
 
 diplôme fédéral de médecin ou un
 diplôme étranger de médecin jugé
@@ -496,7 +500,7 @@ diplôme fédéral de médecin ou un
 diplôme étranger de médecin jugé
 équivalent
 
-Nouvelle teneur selon le ch. II al. 2 de l'O du DFI et du DETEC du 7 nov. 2007,
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI et du DETEC du 7 nov. 2007,
 en vigueur depuis le 1er janv. 2008 (RO 2007 5673).
 
 7
@@ -518,7 +522,7 @@ diplôme d’une institution de formation
 reconnue par le Conseil fédéral
 conformément à l’ordonnance du
 29 septembre 1995 sur les prestations
-de l’assurance des soins15 (art. 40)
+de l’assurance des soins19 (art. 40)
 
 Assistants médicaux
 Qualifications techniques pour la prise de
@@ -547,7 +551,7 @@ Qualifications techniques pour la prise de
 clichés en radiologie conventionnelle
 élargie:
 
-15
+19
 
 8
 
@@ -2432,7 +2436,7 @@ Protection de l'équilibre écologique
 
 Formation en radioprotection
 
-Annexe 2
+Annexe 220
 (art. 9, let. b, et 10, al. 2 et 3)
 
 Conditions de la reconnaissance de formations
@@ -2443,12 +2447,12 @@ Formation
 
 Exigences minimales
 
-Agent de radioprotection16:
+Agent de radioprotection21:
 
 apprentissage sanctionnée par un diplôme dans
 une profession technique;
 
-Technicien en radioprotection17:
+Technicien en radioprotection22:
 
 formation sanctionnée par un diplôme comme
 agent de radioprotection et trois années
@@ -2468,8 +2472,9 @@ suivre des formations si elles justifient d’une expérience professionnelle ap
 2. La demande de reconnaissance de la formation d’un établissement de formation
 doit apporter la preuve :
 
-16
-17
+20
+21
+22
 
 a.
 
@@ -2491,17 +2496,19 @@ que la procédure d’examen est fixée et qu’elle inclut les conditions de l�
 et pour sa répétition (une liste d’exemples de questions d’examen doit être
 présentée), et
 
-e.
-
-que les membres de la commission d’examen sont qualifiés.
+Mise à jour selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de
+la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
 Ancienne désignation: contrôleur en radioprotection
 Ancienne désignation: chef contrôleur en radioprotection
 
 23
 
 814.501.261
+e.
 
 Protection de l'équilibre écologique
+
+que les membres de la commission d’examen sont qualifiés.
 
 3. La demande de reconnaissance doit désigner une personne responsable de la formation au sein de l’établissement de formation.
 4. Les tâches de routine en radioprotection peuvent être déléguées à des préposés en
@@ -2509,14 +2516,14 @@ radioprotection. Leur formation est réglementée à l’annexe 3, tableau 3B (d
 de travail B/C)
 La formation selon l’annexe 3, tableau 3A (qualifications techniques) et tableau 3B
 (qualité d’expert) est exigée pour les transports dans le domaine de responsabilité de
-la DSN.
+l’IFSN.
 
 24
 
 Profession des domaines des installations nucléaires et de l’Institut Paul Scherrer
-Agent de radioprotection dans le domaine de la DSN (Qualification technique selon l’art. 16 de l’ORaP)
-Technicien en radioprotection dans le domaine de la DSN (Qualification techniques selon l’art. 16 de l’ORaP)
-Expert en radioprotection dans le domaine de la DSN (Expertise selon l’art. 18 de l’ORaP)
+Agent de radioprotection dans le domaine de l’IFSN (Qualification technique selon l’art. 16 de l’ORaP)
+Technicien en radioprotection dans le domaine de l’IFSN (Qualification techniques selon l’art. 16 de l’ORaP)
+Expert en radioprotection dans le domaine de l’IFSN (Expertise selon l’art. 18 de l’ORaP)
 
 25
 
@@ -3017,7 +3024,7 @@ x
 
 Formation en radioprotection
 
-Annexe 318
+Annexe 323
 (art. 9, let. c et 10, al. 2 et 3)
 
 Conditions de la reconnaissance de formations pour les
@@ -3054,9 +3061,9 @@ que les membres de la commission d’examen sont qualifiés.
 2. La demande de reconnaissance doit désigner une personne responsable de la formation au sein de l’établissement de formation.
 3. Les personnes ayant achevé une formation doivent apporter la preuve d’une formation professionnelle complète dans le domaine concerné. L’autorité de surveillance peut, à titre exceptionnel, autoriser d’autres personnes à suivre des formations si elles justifient d’une expérience professionnelle appropriée.
 
-18
+23
 
-Mise à jour selon le ch. II al. 1 de l'O du DFI et du DETEC du 7 nov. 2007, en vigueur
+Mise à jour selon le ch. II al. 1 de l’O du DFI et du DETEC du 7 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 5673).
 
 31
@@ -3066,6 +3073,8 @@ Personnel de laboratoire y compris les laborantins médicaux
 Chef de laboratoire; personnel de laboratoire avec formation universitaire, personnel de laboratoire
 Transport
 Transporteur
+
+32
 
 La comparaison des pondérations n’est possible que dans le sens vertical.
 
@@ -3088,8 +3097,6 @@ Conditions de la reconnaissance de formations pour les personnes travaillant dan
 de l’industrie et l’artisanat, de l’enseignement et de la recherche, et pour les laborantins médicaux
 
 Protection de l'équilibre écologique
-
-33
 
 Tableau 3A
 
@@ -3137,13 +3144,13 @@ Action biologique des rayonnements ionisants
 Effets déterministes et stochastiques
 Irradiation de la population
 
-34
+33
 
 10.1
 
 Professions
 
-Protection de l'équilibre écologique
+Formation en radioprotection
 
 2
 x
@@ -3239,13 +3246,13 @@ Décontamination de personnes
 Gestion des déchets radioactifs
 Rejet de substances radioactives dans l’environnement
 
-35
+34
 
 10.1
 
 Professions
 
-Formation en radioprotection
+Protection de l'équilibre écologique
 
 2
 x
@@ -3294,13 +3301,13 @@ Plan d’urgence et comportement en cas d’accident
 Emballage et transport des substances radioactives
 Travaux pratiques: Travaux en secteurs de travail B/C
 
-36
+35
 
 10.1
 
 Professions
 
-Protection de l'équilibre écologique
+Formation en radioprotection
 
 x
 x
@@ -3343,7 +3350,7 @@ Physique médicale
 Technique médicale
 Emploi sans manipulation de sources de radiations de faible activité
 
-37
+36
 
 La comparaison des pondérations n’est possible que dans le sens vertical.
 
@@ -3368,7 +3375,7 @@ Contenus des formations pour l’obtention de la qualité d’expert selon l’a
 Conditions de la reconnaissance de formations pour les personnes travaillant dans les domaines de l’industrie et l’artisanat,
 de l’enseignement et de la recherche, de la physique et de la technique médicales et pour les laborantins médicaux
 
-Formation en radioprotection
+Protection de l'équilibre écologique
 
 Bases légales
 Loi et ordonnance sur la radioprotection
@@ -3379,7 +3386,7 @@ Directives, règlements, recommandations, normes
 et mémentos
 Recommandations internationales (CIPR, AIEA)
 
-38
+37
 
 Tâches et responsabilités de l’expert
 Statut légal
@@ -3440,7 +3447,7 @@ x
 
 Professions
 
-Protection de l'équilibre écologique
+Formation en radioprotection
 
 13
 
@@ -3671,7 +3678,7 @@ x
 
 814.501.261
 
-39
+38
 
 Mesure des radiations
 Principes de mesure des radiations
@@ -3746,7 +3753,7 @@ x
 
 Professions
 
-Formation en radioprotection
+Protection de l'équilibre écologique
 
 x
 
@@ -4008,7 +4015,7 @@ Emballage et transport des substances radioactives
 Travaux pratiques: Travaux en secteurs de travail
 B/C
 
-40
+39
 
 x
 
@@ -4026,7 +4033,7 @@ x
 
 Professions
 
-Protection de l'équilibre écologique
+Formation en radioprotection
 
 x
 
@@ -4246,7 +4253,7 @@ x
 
 Protection de l'équilibre écologique
 
-Annexe 419
+Annexe 424
 (art. 11, al. 1, let. c et 15)
 
 Activités que sont autorisées à exercer les personnes possédant
@@ -4255,13 +4262,13 @@ Qualifications techniques
 
 Activité
 
-Reconnaissance par la DSN
+Reconnaissance par l'IFSN
 préposé en radioprotection dans le
-domaine de la DSN
+domaine de l’IFSN
 agent de radioprotection dans le
-domaine de la DSN
+domaine de l’IFSN
 technicien en radioprotection dans le
-domaine de la DSN
+domaine de l’IFSN
 Reconnaissance par l’OFSP
 médecins possédant les qualifications
 techniques pour procéder à des
@@ -4280,9 +4287,9 @@ physiciens médicaux
 techniciens en radiologie médicale
 (TRM)
 
-19
+24
 
-42
+40
 
 tâches de routine de radioprotection pour un
 secteur d’activité limité déterminé
@@ -4307,11 +4314,11 @@ rayons X à des fins de diagnostic médical
 sur prescription d’un médecin possédant les
 qualifications techniques. En radiologie
 diagnostique, les TRM sont considérés selon
-l'art. 18, al. 1, ORaP comme experts en
-radioprotection pour les domaines qui n’ont
 
-Nouvelle teneur selon le ch. II al. 2 de l'O du DFI et du DETEC du 7 nov. 2007,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5673).
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI et du DETEC du 7 nov. 2007,
+(RO 2007 5673). Mise à jour selon le ch. 24 de l’annexe à l’O du 12 nov. 2008 sur
+l’Inspection fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009
+(RS 732.21).
 
 814.501.261
 
@@ -4334,10 +4341,10 @@ b.
 
 médecine
 
-hygiéniste dentaire
-
 Activité
 
+l’art. 18, al. 1, ORaP comme experts en
+radioprotection pour les domaines qui n’ont
 pas d’implicationmédicale.
 Réalisation de contrôles de stabilité et
 d’assurance de qualité.
@@ -4351,14 +4358,14 @@ scellées dans le secteur de travail de type B
 sous la responsabilité d’un expert.
 utilisation d’installations à rayons X à des
 fins de diagnostic médical sous la responsabilité d’un médecin ayant qualité d’expert.
-Est exceptée l'utilisation d'installations de
+Est exceptée l’utilisation d’installations de
 radioscopie et de tomodensitométrie. Les
 radiographies du thorax et du squelette des
 extrémités sont autorisées.
 Réalisation de contrôles de stabilité.
 utilisation d’installations à rayons X à des
 fins de diagnostic médical sous la responsabilité d’un médecin ayant qualité d’expert.
-Est exceptée l'utilisation d'installations de
+Est exceptée l’utilisation d’installations de
 radioscopie et de tomodensitométrie.
 utilisation d’installations à rayons à des fins
 de diagnostic médico-vétérinaire sous la
@@ -4372,13 +4379,8 @@ fins de diagnostic médical sous la responsabilité d’un médecin ayant qualit
 Les radiographies du thorax et du squelette
 des extrémités sont autorisées. Réalisation
 de contrôles de stabilité.
-utilisation d’installations à rayons X à usage
-médico-dentaire sous la responsabilité d’un
-médecin dentaire ayant qualité d’expert.
-Seules les radiographies du massif osseux
-facial sont autorisées.
 
-43
+41
 
 814.501.261
 
@@ -4388,8 +4390,13 @@ Qualifications techniques
 
 Activité
 
-assistant dentaire
+hygiéniste dentaire
 
+utilisation d’installations à rayons X à usage
+médico-dentaire sous la responsabilité d’un
+médecin dentaire ayant qualité d’expert.
+Seules les radiographies du massif osseux
+facial sont autorisées.
 utilisation d’installations à rayons X à usage
 médico-dentaire sous la responsabilité d’un
 médecin-dentiste ayant qualité d’expert.
@@ -4400,6 +4407,8 @@ médico-dentaire sous la responsabilité d’un
 médecin-dentiste ayant qualité d’expert.
 Seules les radiographies du massif osseux
 facial sont autorisées.
+
+assistant dentaire
 
 assistant dentaire possédant la qualification technique pour la prise de
 clichés en radiologie conventionnelle
@@ -4418,7 +4427,7 @@ justifiant d’une formation
 équivalente ainsi que personnel de
 laboratoire
 
-44
+42
 
 transport de substances radioactives selon
 ADR, classe 7.
@@ -4447,7 +4456,7 @@ travail de type A;
 
 Formation en radioprotection
 
-Annexe 520
+Annexe 525
 (art. 18, al. 1, et 19, al. 3)
 
 Formations pour les membres d’organisations d’intervention
@@ -4458,12 +4467,12 @@ Les autorités responsables selon le tableau 5A veillent au contrôle périodiqu
 niveau de la formation. Celui-ci peut se faire dans le cadre d’exercices communs
 avec l’OIR ou dans le cadre de tests et exercices spéciaux.
 
-20
+25
 
-Mise à jour selon le ch. II al. 1 de l'O du DFI et du DETEC du 7 nov. 2007,
+Mise à jour selon le ch. II al. 1 de l’O du DFI et du DETEC du 7 nov. 2007,
 en vigueur depuis le 1er janv. 2008 (RO 2007 5673).
 
-45
+43
 
 814.501.261
 
@@ -4530,7 +4539,7 @@ Etat-major intervenant
 2. La formation en radioprotection pour les membres d’organisations d’intervention
 en cas d’urgence est régie par le tableau 5B.
 
-46
+44
 
 814.501.261
 
@@ -4617,14 +4626,10 @@ Poste
 
 Responsable de la sécurité DG
 
-Swisscom
-
-Responsable de la sécurité DG
-
 – Tâches et devoirs
 en radioprotection
 
-47
+45
 
 814.501.261
 
@@ -4638,6 +4643,10 @@ Secteurs
 
 Fonctions
 
+Swisscom
+
+Responsable de la sécurité DG
+
 EM CF/CENAL
 
 Cadres et Oftechniques
@@ -4649,7 +4658,7 @@ ces tâches, en général immédiatement avant l’engagement des forces d’int
 ou des personnes astreintes, et doit en premier lieu tenir compte de la situation/du
 danger radiologique.
 
-48
+46
 
 814.501.261
 
@@ -4722,8 +4731,8 @@ Personnel douanier
 
 CFF/KTU
 
-– Méthodes de travail et
 Organisation de défense
+– Méthodes de travail et
 d’entreprise (Train
 de mesure
 d’extension et de sauvetage)
@@ -4737,15 +4746,10 @@ Swisscom
 
 Personnel pour eng. ad hoc
 
-Domaine de mesure et
-prise d’échantillon
-
-Equipes civiles et militaires
-
 – Mémento pour la
 radioprotection
 
-49
+47
 
 814.501.261
 
@@ -4758,6 +4762,11 @@ Secteurs de formation
 Secteurs
 
 Fonctions
+
+Domaine de mesure et
+prise d’échantillon
+
+Equipes civiles et militaires
 
 EM CF/CENAL
 
@@ -4773,7 +4782,7 @@ d’urgence (personnes qualifiées techniquement). L’instruction se fonde sur 
 mémento pour la radioprotection (protection personnelle) qui est remis aux forces
 d’intervention et aux personnes astreintes.
 
-50
+48
 
 Formation en radioprotection
 
@@ -4783,63 +4792,63 @@ Annexe 6
 Abrogation du droit en vigueur
 Les ordonnances et décisions suivantes sont abrogées:
 
-21
-22
-23
-24
-25
 26
 27
 28
 29
+30
+31
+32
+33
+34
 
 1.
 
 Verfügung des EDI vom 25. Februar 1974 über die Anerkennung der Strahlen-schutzkurse Typ A und B für Radiochemie-Laboranten der Schule für
 Strahlen-schutz des Eidgenössischen Institutes für Reaktorforschung in
-Würenlingen21
+Würenlingen26
 
 2.
 
 Ordonnance du DFI du 15 juillet 1974 sur la reconnaissance de la formation
 des aides en médecine dentaire diplômées SSO (Société suisse
-d’odontostomatologie) en matière de protection contre les radiations22
+d’odontostomatologie) en matière de protection contre les radiations27
 
 3.
 
 Ordonnance du DFI du 18 décembre 1975 sur la reconnaissance de la formation des hygiénistes dentaires diplômées en matière de protection contre
-les radiations23
+les radiations28
 
 4.
 
 Ordonnance du DFI du 26 janvier 1976 concernant la reconnaissance de la
 formation des aides médicales diplômées DFMS en matière de protection
-contre les radiations24
+contre les radiations29
 
 5.
 
-Décision du DFI du 2 octobre 1978 concernant la reconnaissance de la formation des assistants techniques en radiologie médicale en matière de protection contre les radiations25
+Décision du DFI du 2 octobre 1978 concernant la reconnaissance de la formation des assistants techniques en radiologie médicale en matière de protection contre les radiations30
 
 6.
 
 Décision du DFI du 10 août 1979 relative à la reconnaissance du cours de
-radioprotection portant sur la manipulation des substances radioactives, destiné aux experts en radioprotection26
+radioprotection portant sur la manipulation des substances radioactives, destiné aux experts en radioprotection31
 
 7.
 
 Décision du DFI du 20 mars 1980 relative à la reconnaissance du cours de
-radioprotection destiné aux laborants27
+radioprotection destiné aux laborants32
 
 8.
 
 Décision du DFI du 22 septembre 1980 relative à la reconnaissance du cours
 de radiochimie et de radioprotection dispensé par l’Ecole polytechnique
-fédérale de Zurich (EPFZ)28
+fédérale de Zurich (EPFZ)33
 
 9.
 
 Décision de l’OFSP du 26 juin 1981 relative à la reconnaissance de la formation en radioprotection pour la manipulation des installations analytiques
-à rayons X29
+à rayons X34
 
 Non publiée au RO
 [RO 1974 1427]
@@ -4851,38 +4860,38 @@ FF 1980 I 1307
 FF 1980 III 457
 FF 1981 II 927
 
-51
+49
 
 814.501.261
 
 Protection de l'équilibre écologique
 
 10. Décision de l’OFSP du 26 juin 1981 sur la reconnaissance de la formation en
-radioprotection pour la manipulation des sondes de mesure des sols30
+radioprotection pour la manipulation des sondes de mesure des sols35
 11. Décision du DFI du 3 juillet 1981 relative à la reconnaissance du cours de
 radioprotection destiné aux experts en radioprotection et dispensé par
-l’Institut de radiophysique appliquée du canton de Vaud31
-12. Décision de l’OFSP du 14 mars 1984 relative à la reconnaissance de la formation en radioprotection du personnel effectuant des radiophotographies32
+l’Institut de radiophysique appliquée du canton de Vaud36
+12. Décision de l’OFSP du 14 mars 1984 relative à la reconnaissance de la formation en radioprotection du personnel effectuant des radiophotographies37
 13. Ordonnance du DFI du 3 février 1986 concernant la reconnaissance de la
-formation en radioprotection dispensée aux assistantes et assistants techniques en radiologie médicale (ATRM) par les écoles reconnues par la CroixRouge suisse (CRS)33
+formation en radioprotection dispensée aux assistantes et assistants techniques en radiologie médicale (ATRM) par les écoles reconnues par la CroixRouge suisse (CRS)38
 14. Décision du DFI du 12 mai 1987 relative à la reconnaissance de la formation
-en radioprotection des laborantines et laborantins médicaux de la CroixRouge suisse34
+en radioprotection des laborantines et laborantins médicaux de la CroixRouge suisse39
 15. Décision de l’OFSP du 8 juillet 1988 concernant la reconnaissance de la
 formation en radioprotection des aides de médecin-vétérinaire diplômées de
-la Société des vétérinaires suisses (SVS)35
+la Société des vétérinaires suisses (SVS)40
 16. Décision de l’OFSP du 20 août 1991 concernant la reconnaissance du cours
 de radioprotection destiné au personnel technique en radiologie et dispensé
-par l’Institut de radiophysique appliquée du canton de Vaud36.
+par l’Institut de radiophysique appliquée du canton de Vaud41.
 
-30
-31
-32
-33
-34
 35
 36
+37
+38
+39
+40
+41
 
-52
+50
 
 FF 1981 II 929
 FF 1981 II 931

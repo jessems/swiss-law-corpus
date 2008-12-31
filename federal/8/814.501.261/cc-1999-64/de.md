@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/64"
 title: "Verordnung vom 15. September 1998 über die Ausbildungen und die erlaubten Tätigkeiten im Strahlenschutz (Strahlenschutz-Ausbildungsverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ausbildungen
 und die erlaubten Tätigkeiten im Strahlenschutz
 (Strahlenschutz-Ausbildungsverordnung)
-vom 15. September 1998 (Stand am 1. Januar 2008)
+vom 15. September 1998 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement des Innern (EDI)
 und das Eidgenössische Departement für Umwelt, Verkehr,
@@ -145,31 +145,37 @@ a.
 das Bundesamt für Gesundheit (BAG) die Ausbildungen aus den Bereichen
 Medizin, Lehre und Forschung;
 
-b.
-
-die Hauptabteilung für die Sicherheit von Kernanlagen (HSK) die Ausbildungen aus den Bereichen Kernanlagen und Paul Scherrer Institut;
-
+b.5 das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) die Ausbildungen
+aus den Bereichen Kernanlagen und Paul-Scherrer-Institut;
 c.
 
 die Schweizerische Unfallversicherungsanstalt (Suva) die Ausbildungen aus
-den Bereichen Industrie und Gewerbe.5
+den Bereichen Industrie und Gewerbe.6
 
-2 Bei Unklarheit über die Zuständigkeit zur Anerkennung sprechen sich BAG, HSK
+2 Bei Unklarheit über die Zuständigkeit zur Anerkennung sprechen sich BAG, ENSI
 
-und Suva gegenseitig ab.
-3 Strahlenschutzausbildungen, die vom BAG, von der HSK oder von der Suva ange-
+und SUVA gegenseitig ab.7
+3 Strahlenschutzausbildungen, die vom BAG, vom ENSI oder von der SUVA ange-
 
 boten werden, sind jeweils durch eine der anderen Aufsichtsbehörden anerkennen zu
-lassen.
+lassen.8
 4 Die Strahlenschutzausbildung, die eine Person im Ausland erworben hat, wird von
 
 der zuständigen Aufsichtsbehörde als gleichwertig anerkannt, wenn sie den Anforderungen der StSV entspricht. Die Aufsichtsbehörde legt im Einzelfall fest, wie dieser
-Nachweis zu erbringen ist.6
-Art. 97
+Nachweis zu erbringen ist.9
+Art. 910
 
 Voraussetzungen
 
 Die Voraussetzungen für die Anerkennung von Ausbildungen sind wie folgt geregelt:
+
+5
+6
+7
+8
+9
+10
+
 a.
 
 in Anhang 1: für die Bereiche Medizin und medizinische Lehre und Forschung, mit Ausnahme der medizinischen Laborantinnen und Laboranten;
@@ -183,20 +189,14 @@ c.
 in Anhang 3: für die Bereiche Industrie, Gewerbe, Lehre und Forschung, für
 Angehörige der Medizinphysik und der Medizintechnik sowie für medizinische Laborantinnen und Laboranten.
 
-Art. 10
-
-Verfahren
-
-1 Institutionen, die eine Ausbildung in Strahlenschutz durchführen wollen, reichen
-
-ein Gesuch um Anerkennung der Ausbildung bei der zuständigen Behörde ein.
-
-5
-6
-7
-
+Fassung gemäss Anhang Ziff. 24 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Fassung gemäss Ziff. I der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5673).
+Fassung gemäss Anhang Ziff. 24 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+Fassung gemäss Anhang Ziff. 24 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Fassung gemäss Ziff. I der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5673).
 Fassung gemäss Ziff. I der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
@@ -205,9 +205,15 @@ Fassung gemäss Ziff. I der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
 3
 
 814.501.261
+Art. 10
 
 Schutz des ökologischen Gleichgewichts
 
+Verfahren
+
+1 Institutionen, die eine Ausbildung in Strahlenschutz durchführen wollen, reichen
+
+ein Gesuch um Anerkennung der Ausbildung bei der zuständigen Behörde ein.
 2 Die zuständige Behörde verfügt die Anerkennung der Ausbildung und die Gültig-
 
 keitsdauer der Anerkennung, wenn die Voraussetzungen nach den Anhängen 1–3
@@ -235,46 +241,43 @@ c.
 
 die erlaubte Tätigkeit nach Anhang 4;
 
-d.8 Name, Vorname, Geburtsdatum und Heimatort (bei Ausländerinnen und
+d.11
+
+Name, Vorname, Geburtsdatum und Heimatort (bei Ausländerinnen und
 Ausländern: Nationalität) der Absolventin oder des Absolventen.
+
 2 Die Ausbildungsinstitution ist verpflichtet, die Daten nach Absatz 1 Buchstaben a–
 
 c während 25 Jahren aufzubewahren.
 3 Bei
 
-Berufen, die dem Berufsbildungsgesetz vom 13. Dezember 20029 (BBG)
+Berufen, die dem Berufsbildungsgesetz vom 13. Dezember 200212 (BBG)
 unterstehen, richten sich das Ausstellen der Ausweise und deren Inhalte nach den
-entsprechenden Ausbildungsvorschriften.10
-Art. 1211
+entsprechenden Ausbildungsvorschriften.13
+Art. 1214
 
 Sonderfälle
 
 1 Strahlenschutzausbildungen nach den Artikeln 15 Absatz 1 Buchstaben a–d und
 
 Artikel 16 StSV gelten als anerkannt, sofern sie jeweils im gegenseitigen Einvernehmen festgelegt werden zwischen dem BAG und:
+
+11
+12
+13
+14
+15
+
+4
+
 a.
 
-dem Bundesamt für Berufsbildung und Technologie (BBT), wenn es Ausbildungen nach BBG12 betrifft;
+dem Bundesamt für Berufsbildung und Technologie (BBT), wenn es Ausbildungen nach BBG15 betrifft;
 
 b.
 
 dem Schweizerischen Roten Kreuz (SRK), wenn es Ausbildungen nach den
 Ausbildungsregeln des SRK betrifft.
-
-2 Das BAG überprüft in Absprache mit den zuständigen Instanzen die Qualität der
-
-Ausbildungen.
-3 Im Übrigen richten sich diese Ausbildungen und Prüfungen nach den Bestimmun-
-
-gen des BBG beziehungsweise nach den Ausbildungsregeln des SRK.
-
-8
-9
-10
-11
-12
-
-4
 
 Eingefügt durch Ziff. I der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5673).
@@ -287,9 +290,15 @@ SR 412.10
 
 Strahlenschutz-Ausbildungsverordnung
 
-Art. 13
-
 814.501.261
+
+2 Das BAG überprüft in Absprache mit den zuständigen Instanzen die Qualität der
+
+Ausbildungen.
+3 Im Übrigen richten sich diese Ausbildungen und Prüfungen nach den Bestimmun-
+
+gen des BBG beziehungsweise nach den Ausbildungsregeln des SRK.
+Art. 13
 
 Entzug und Erlöschen der Anerkennung
 
@@ -306,7 +315,7 @@ b.
 
 die Gültigkeitsdauer abgelaufen ist.
 
-Art. 1413
+Art. 1416
 
 4. Abschnitt: Erlaubte Tätigkeiten
 Art. 15
@@ -333,7 +342,7 @@ Meldepflicht der Ausbildungsinstitution
 
 Die Ausbildungsinstitution meldet der zuständigen Aufsichtsbehörde:
 
-13
+16
 
 a.
 
@@ -343,14 +352,6 @@ b.
 
 die Daten der Abschlussprüfung sowie den Ort der Prüfung;
 
-c.
-
-die Prüfungsergebnisse;
-
-d.
-
-Änderungen der anerkannten Ausbildungsgrundlagen.
-
 Aufgehoben durch Ziff. V 9 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
@@ -359,6 +360,14 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 814.501.261
 
 Schutz des ökologischen Gleichgewichts
+
+c.
+
+die Prüfungsergebnisse;
+
+d.
+
+Änderungen der anerkannten Ausbildungsgrundlagen.
 
 6. Abschnitt: Notfallorganisationen
 Art. 18
@@ -406,7 +415,7 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Strahlenschutz-Ausbildungsverordnung
 
-Anhang 114
+Anhang 117
 (Art. 9 Bst. a sowie 10 Abs. 2 und 3)
 
 Voraussetzungen für die Anerkennung von Ausbildungen
@@ -455,7 +464,7 @@ Quellen:
 Sachverstand für Anwendungen nach
 Art. 11 StSV:
 
-14
+17
 
 eidgenössisches Arztdiplom oder ein
 als gleichwertig anerkanntes ausländisches Arztdiplom
@@ -484,7 +493,7 @@ diagnostische Anwendungen:
 Diplom eines vom Bundesrat
 anerkannten Ausbildungsinstitutes
 gemäss der KrankenpflegeLeistungsverordnung vom
-29. September 199515 (Art. 40)
+29. September 199518 (Art. 40)
 
 Medizinische Praxisassistentinnen und Praxisassistenten
 Sachkunde für erweiterte konventionelle
@@ -512,7 +521,7 @@ Dentalassistentinnen und Dentalassistenten
 Sachkunde für erweiterte konventionelle
 Aufnahmetechniken:
 
-15
+18
 
 8
 
@@ -2407,7 +2416,7 @@ x
 
 Strahlenschutz-Ausbildungsverordnung
 
-Anhang 2
+Anhang 219
 (Art. 9 Bst. b sowie 10 Abs. 2 und 3)
 
 Voraussetzungen für die Anerkennung von Ausbildungen
@@ -2418,12 +2427,12 @@ Ausbildung
 
 Minimale Voraussetzungen
 
-Strahlenschutzfachkraft16:
+Strahlenschutzfachkraft20:
 
 abgeschlossene Lehre in einem technischen
 Beruf
 
-Strahlenschutztechniker17:
+Strahlenschutztechniker21:
 
 abgeschlossene Ausbildung als Strahlenschutzfachkraft mit drei Jahren Praxis
 
@@ -2463,10 +2472,12 @@ e.
 die Qualifikation der Mitglieder der Prüfungskommission gegeben ist.
 
 3. Im Gesuch muss eine für die Ausbildung an der Ausbildungsinstitution verantwortliche Person bezeichnet sein.
+19
+20
+21
 
-16
-17
-
+Bereinigt gemäss Anhang Ziff. 24 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Bisherige Bezeichnung: Strahlenschutz-Kontrolleur.
 Bisherige Bezeichnung: Strahlenschutz-Chefkontrolleur.
 
@@ -2476,17 +2487,17 @@ Bisherige Bezeichnung: Strahlenschutz-Chefkontrolleur.
 
 Schutz des ökologischen Gleichgewichts
 
-4. Routineaufgaben im Strahlenschutz können an Strahlenschutzbeauftragte delegiert
-werden. Deren Ausbildung ist geregelt in Anhang 3, Tabelle 3B (Arbeitsbereich B/C)
-Für Transporte im HSK-Bereich wird die Ausbildung gemäss Anhang 3, Tabelle 3A
+4. Routineaufgaben im Strahlenschutz können an Strahlenschutzbeauftragte delegiert werden. Deren Ausbildung ist geregelt in Anhang 3, Tabelle 3B (Arbeitsbereich B/C)
+Für Transporte im ENSI-Bereich wird die Ausbildung gemäss Anhang 3, Tabelle 3A
 (Sachkunde) bzw. Tabelle 3B (Sachverstand) verlangt.
 
 24
 
 Berufe aus den Bereichen Kernanlagen und Paul-Scherrer-Institut
-Strahlenschutzfachkraft im HSK-Bereich (Sachkunde nach Art. 16 StSV)
-Strahlenschutztechniker im HSK-Bereich (Sachkunde nach Art. 16 StSV)
-Strahlenschutz-Sachverständiger im HSK-Bereich (Sachverstand nach Art. 18 StSV)
+Strahlenschutzfachkraft im ENSI-Bereich (Sachkunde nach Art. 16 StSV)
+Strahlenschutztechniker/in im ENSI-Bereich (Sachkunde nach Art. 16 StSV)
+Strahlenschutz-Sachverständige/r im ENSI-Bereich (Sachverstand nach
+Art. 18 StSV)
 
 25
 
@@ -3012,7 +3023,7 @@ x
 Strahlenschutz-Ausbildungsverordnung
 
 814.501.261
-Anhang 318
+Anhang 322
 (Art. 9 Bst. c sowie 10 Abs. 2 und 3)
 
 Voraussetzungen für die Anerkennung von Ausbildungen
@@ -3049,7 +3060,7 @@ die Qualifikation der Mitglieder der Prüfungskommission gegeben ist.
 2. Im Gesuch muss eine für die Ausbildung an der Ausbildungsinstitution verantwortliche Person bezeichnet sein.
 3. Die Absolventen einer Ausbildung müssen eine der Tätigkeit entsprechende abgeschlossene Berufsausbildung nachweisen. Die Aufsichtsbehörde kann in Ausnahmefällen die Teilnahme an Ausbildungen gestatten, wenn eine entsprechende Arbeitserfahrung vorliegt.
 
-18
+22
 
 Bereinigt gemäss Ziff. II Abs. 1 der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5673).
@@ -3129,7 +3140,7 @@ Wechselwirkung Strahlung – Materie
 Dosimetrie und Dosisbegriffe
 Abschirmung und Abschwächung
 
-Strahlengefährdung / Strahlenbiologie
+Strahlengefährdung/Strahlenbiologie
 Biologische Wirkung ionisierender Strahlung
 Strahlenfrühschäden/Strahlenspätschäden
 Strahlenexposition des Menschen
@@ -4199,7 +4210,7 @@ x
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 419
+Anhang 423
 (Art. 11 Abs. 1 Bst. c und 15)
 
 Erlaubte Tätigkeit für sachkundige Personen im Strahlenschutz
@@ -4207,13 +4218,18 @@ Sachkunde
 
 erlaubte Tätigkeit
 
-Anerkennung durch HSK
-Strahlenschutzbeauftragte/r im HSKBereich
-Strahlenschutzfachkraft im HSKBereich
-Strahlenschutztechniker/in im HSKBereich
+Anerkennung durch das ENSI
+Strahlenschutzbeauftragte/r im
+ENSI-Bereich
 
 Routineaufgaben im Strahlenschutz für
 einen festgelegten, begrenzten Arbeitsbereich
+
+Strahlenschutzfachkraft im
+ENSI-Bereich
+Strahlenschutztechniker/in im
+ENSI-Bereich
+
 Operationeller Strahlenschutz vor Ort
 Planung und Leitung diverser Strahlenschutzaufgaben
 
@@ -4231,7 +4247,7 @@ Medizinphysikerinnen/Medizinphysiker
 Fachleute für medizinisch-technische
 Radiologie (MTRA)
 
-19
+23
 
 40
 
@@ -4256,8 +4272,8 @@ MTRA in den Bereichen, die nicht mit
 stehen, nach Artikel 18 Absatz 1 StSV als
 Sachverständige für den Strahlenschutz.
 
-Fassung gemäss Ziff. II Abs. 2 der V des EDI und UVEK vom 7. Nov. 2007, in Kraft seit
-1. Jan. 2008 (AS 2007 5673).
+Fassung gemäss Anhang Ziff. 24 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 
 814.501.261
 
@@ -4398,7 +4414,7 @@ Typ A entsprechen
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 520
+Anhang 524
 (Art. 18 Abs. 1 und 19 Abs. 3)
 
 Ausbildungen für die Angehörigen von Notfallorganisationen
@@ -4408,7 +4424,7 @@ periodische Überprüfung des Ausbildungsstandes. Diese kann im Rahmen von
 gemeinsamen Übungen mit der Einsatzorganisation bei erhöhter Radioaktivität
 (EOR) oder in besonderen Tests und Übungen erfolgen.
 
-20
+24
 
 44
 
@@ -4662,7 +4678,8 @@ Ad-hoc-Einsätze
 
 Mess- und Probenahmebereich
 
-Zivile und militärische Equipen
+Zivile und militärische
+Equipen
 
 47
 
@@ -4703,60 +4720,60 @@ Aufhebung bisherigen Rechts
 Die nachfolgenden Verordnungen und Verfügungen werden aufgehoben:
 1.
 
-Verfügung des EDI vom 25. Februar 197421 über die Anerkennung der
+Verfügung des EDI vom 25. Februar 197425 über die Anerkennung der
 Strahlenschutzkurse Typ A und B für Radiochemie-Laboranten der Schule
 für Strahlenschutz des Eidgenössischen Institutes für Reaktorforschung in
 Würenlingen
 
 2.
 
-Verordnung des EDI vom 15. Juli 197422 über die Anerkennung der Strahlenschutzausbildung von diplomierten Zahnarztgehilfinnen, die den Diplomkurs der Schweizerischen Zahnärzte-Gesellschaft (SSO) mit Erfolg bestanden haben
+Verordnung des EDI vom 15. Juli 197426 über die Anerkennung der Strahlenschutzausbildung von diplomierten Zahnarztgehilfinnen, die den Diplomkurs der Schweizerischen Zahnärzte-Gesellschaft (SSO) mit Erfolg bestanden haben
 
 3.
 
-Verordnung des EDI vom 18. Dezember 197523 über die Anerkennung der
+Verordnung des EDI vom 18. Dezember 197527 über die Anerkennung der
 Strahlenschutz-Ausbildung von diplomierten Dentalhygienikerinnen
 
 4.
 
-Verordnung des EDI vom 26. Januar 197624 über die Anerkennung der
+Verordnung des EDI vom 26. Januar 197628 über die Anerkennung der
 Strahlenschutz-Ausbildung von diplomierten Arztgehilfinnen DVSA
 
 5.
 
-Verfügung des EDI vom 2. Oktober 197825 über die Anerkennung der Strahlenschutzausbildung von medizinisch-technischen Radiologieassistenten
+Verfügung des EDI vom 2. Oktober 197829 über die Anerkennung der Strahlenschutzausbildung von medizinisch-technischen Radiologieassistenten
 (MTRA)
 
 6.
 
-Verfügung des EDI vom 10. August 197926 über die Anerkennung des
+Verfügung des EDI vom 10. August 197930 über die Anerkennung des
 Strahlenschutzkurses über den Umgang mit radioaktiven Stoffen für Strahlenschutzsachverständige
 
 7.
 
-Verfügung des EDI vom 20. März 198027 über die Anerkennung des Strahlenschutzkurses für Laboranten
+Verfügung des EDI vom 20. März 198031 über die Anerkennung des Strahlenschutzkurses für Laboranten
 
 8.
 
-Verfügung des EDI vom 22. September 198028 über die Anerkennung des
+Verfügung des EDI vom 22. September 198032 über die Anerkennung des
 Kurses für Radiochemie und Strahlenschutz der Eidgenössischen Technischen Hochschule Zürich (ETHZ)
 
 9.
 
-Verfügung des BAG vom 26. Juni 198129 über die Anerkennung der Strahlenschutzausbildung für die Bedienung von analytischen Röntgenanlagen
+Verfügung des BAG vom 26. Juni 198133 über die Anerkennung der Strahlenschutzausbildung für die Bedienung von analytischen Röntgenanlagen
 
-10. Verfügung des BAG vom 26. Juni 198130 über die Anerkennung der Strahlenschutzausbildung für die Bedienung von Bodenmesssonden
+10. Verfügung des BAG vom 26. Juni 198134 über die Anerkennung der Strahlenschutzausbildung für die Bedienung von Bodenmesssonden
 
-21
-22
-23
-24
 25
 26
 27
 28
 29
 30
+31
+32
+33
+34
 
 In der AS nicht veröffentlicht.
 [AS 1974 1427]
@@ -4775,23 +4792,23 @@ In der AS nicht veröffentlicht.
 
 Schutz des ökologischen Gleichgewichts
 
-11. Verfügung des EDI vom 3. Juli 198131 über die Anerkennung des Strahlenschutzkurses für Strahlenschutzsachverständige des Instituts für angewandte
+11. Verfügung des EDI vom 3. Juli 198135 über die Anerkennung des Strahlenschutzkurses für Strahlenschutzsachverständige des Instituts für angewandte
 Radiophysik des Kantons Waadt
-12. Verfügung des BAG vom 14. März 198432 über die Anerkennung der Strahlenschutzausbildung für das Bedienungspersonal von Schirmbildgeräten
-13. Verfügung des EDI vom 3. Februar 198633 über die Anerkennung der Strahlenschutzausbildung an den vom Schweizerischen Roten Kreuz (SRK) anerkannten Ausbildungsstätten für medizinisch-technische Radiologieassistentinnen und -assistenten (MTRA)
-14. Verfügung des EDI vom 12. Mai 198734 über die Anerkennung der Strahlenschutzausbildung von medizinischen Laborantinnen und Laboranten des
+12. Verfügung des BAG vom 14. März 198436 über die Anerkennung der Strahlenschutzausbildung für das Bedienungspersonal von Schirmbildgeräten
+13. Verfügung des EDI vom 3. Februar 198637 über die Anerkennung der Strahlenschutzausbildung an den vom Schweizerischen Roten Kreuz (SRK) anerkannten Ausbildungsstätten für medizinisch-technische Radiologieassistentinnen und -assistenten (MTRA)
+14. Verfügung des EDI vom 12. Mai 198738 über die Anerkennung der Strahlenschutzausbildung von medizinischen Laborantinnen und Laboranten des
 Schweizerischen Roten Kreuzes
-15. Verfügung des BAG vom 8. Juli 198835 über die Anerkennung der Strahlenschutzausbildung von diplomierten Tierarztgehilfinnen und Tierarztgehilfen
+15. Verfügung des BAG vom 8. Juli 198839 über die Anerkennung der Strahlenschutzausbildung von diplomierten Tierarztgehilfinnen und Tierarztgehilfen
 der Gesellschaft Schweizer Tierärzte (GST)
-16. Verfügung des BAG vom 20. August 199136 über die Anerkennung des
+16. Verfügung des BAG vom 20. August 199140 über die Anerkennung des
 Strahlenschutzkurses für in der Medizin tätiges technisches und Servicepersonal des Instituts für angewandte Radiophysik des Kantons Waadt (IRA)
 
-31
-32
-33
-34
 35
 36
+37
+38
+39
+40
 
 50
 

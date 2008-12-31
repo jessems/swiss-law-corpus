@@ -4,8 +4,8 @@ sr: "814.501.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/64"
 title: "Ordinanza del 15 settembre 1998 concernente le formazioni e le attività permesse in materia di radioprotezione (Ordinanza sulla formazione in radioprotezione)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/64/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-64-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente le formazioni e le attività permesse in materia
 di radioprotezione
 (Ordinanza sulla formazione in radioprotezione)
-del 15 settembre 1998 (Stato 1° gennaio 2008)
+del 15 settembre 1998 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’interno (DFI)
 e il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
@@ -125,7 +125,7 @@ le formazioni per persone appartenenti ad organizzazioni di pronto soccorso.
 
 RS 814.50
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 Art. 7
 
@@ -146,30 +146,25 @@ a.
 all’Ufficio federale della sanità pubblica (UFSP) compete il riconoscimento
 delle formazioni nei settori della medicina, dell’insegnamento e della ricerca;
 
-b.
-
-alla Divisione principale per la sicurezza degli impianti nucleari (DSN) compete il riconoscimento delle formazioni nei settori degli impianti nucleari e
-dell’Istituto Paul Scherrer;
-
+b.5 all’Ispettorato federale della sicurezza nucleare (IFSN) il riconoscimento delle formazioni nei settori degli impianti nucleari e dell’Istituto Paul Scherrer;
 c.
 
 all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI)
 compete il riconoscimento delle formazioni nei settori dell’industria e
-dell’artigianato.5
+dell’artigianato.6
 
-2 In caso di dubbio sulle competenze circa il riconoscimento, l’UFSP, la DSN e
-
-l’INSAI si accordano tra di loro.
-3 Le formazioni in radioprotezione offerte dall’UFSP, dalla DSN o dall’INSAI devo-
+2 In caso di dubbio sulle competenze circa il riconoscimento, l’UFSP, l’IFSN e
+l’INSAI si accordano tra di loro.7
+3 Le formazioni in radioprotezione offerte dall’UFSP, dall’IFSN o dall’INSAI devo-
 
 no essere sottoposte di volta in volta al riconoscimento di una delle altre autorità di
-sorveglianza.
+sorveglianza.8
 4 Le formazioni in radioprotezione acquisite all’estero sono riconosciute come equi-
 
 valenti dalla competente autorità di sorveglianza se rispondono ai requisiti
 dell’ORaP. La suddetta autorità stabilisce nel singolo caso il modo in cui deve essere
-addotta tale prova.6
-Art. 97
+addotta tale prova.9
+Art. 910
 
 Condizioni
 
@@ -178,6 +173,9 @@ Le condizioni per il riconoscimento delle formazioni sono disciplinate come segu
 5
 6
 7
+8
+9
+10
 
 a.
 
@@ -188,25 +186,31 @@ b.
 
 allegato 2: per i settori impianti nucleari e Istituto Paul Scherrer;
 
+Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 5673).
+Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 5673).
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 5673).
+
+3
+
+814.501.261
 c.
+
+Radioprotezione
 
 allegato 3: per i settori industria, artigianato, insegnamento e ricerca, per i
 fisici con specializzazione in fisica medica, i tecnici in medicina, nonché i
 laboratoristi medici.
 
-Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
-gen. 2008 (RU 2007 5673).
-Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
-gen. 2008 (RU 2007 5673).
-Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
-gen. 2008 (RU 2007 5673).
-
-3
-
-814.501.261
 Art. 10
-
-Radioprotezione
 
 Procedura di riconoscimento
 
@@ -238,7 +242,7 @@ c.
 
 l’attività autorizzata secondo l’allegato 4;
 
-d.8
+d.11
 
 il cognome, il nome, la data di nascita e il luogo di origine (per gli stranieri:
 la cittadinanza) della persona che ha concluso la formazione.
@@ -249,9 +253,9 @@ la cittadinanza) della persona che ha concluso la formazione.
 3 Il
 
 rilascio di certificati nelle professioni assoggettate alla legge federale del
-13 dicembre 20029 sulla formazione professionale (LFPr) e il loro contenuto sono
-retti dalle relative disposizioni sulla formazione.10
-Art. 1211
+13 dicembre 200212 sulla formazione professionale (LFPr) e il loro contenuto sono
+retti dalle relative disposizioni sulla formazione.13
+Art. 1214
 
 Casi particolari
 
@@ -261,37 +265,35 @@ Casi particolari
 l’UFSP e:
 a.
 
+11
+12
+13
+14
+15
+
+4
+
 l’Ufficio federale della formazione professionale e della tecnologia (UFFT),
-per quanto concerne le formazioni secondo la LFPr12;
+per quanto concerne le formazioni secondo la LFPr15;
+Introdotta dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5673).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 5673).
+Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 5673).
+RS 412.10
+
+O sulla formazione in radioprotezione
 
 b.
+
+814.501.261
 
 la Croce Rossa Svizzera (CRS), per quanto concerne le formazioni secondo
 le norme della CRS in materia.
 
 2 L’UFSP verifica la qualità delle formazioni d’intesa con le autorità competenti.
-
-8
-9
-10
-11
-12
-
-4
-
-Introdotta dal n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5673).
-RS 412.10
-Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
-gen. 2008 (RU 2007 5673).
-Nuovo testo giusta il n. I dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal 1°
-gen. 2008 (RU 2007 5673).
-RS 412.10
-
-Ordinanza sulla formazione in radioprotezione
-
-814.501.261
-
 3 Per il resto, queste formazioni e questi esami sono retti dalle disposizioni della
 
 LFPr e dalle norme della CRS in materia.
@@ -312,7 +314,7 @@ b.
 
 è scaduta la durata di validità.
 
-Art. 1413
+Art. 1416
 
 Sezione 4: Attività permesse
 Art. 15
@@ -339,7 +341,7 @@ Obbligo di notifica degli istituti di formazione
 
 L’istituto di formazione comunica all’autorità di sorveglianza competente:
 
-13
+16
 
 a.
 
@@ -349,14 +351,6 @@ b.
 
 le date e il luogo degli esami finali;
 
-c.
-
-i risultati dell’esame;
-
-d.
-
-i cambiamenti relativi alle basi riconosciute della formazione.
-
 Abrogato dal n. V 9 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
@@ -365,6 +359,14 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 814.501.261
 
 Radioprotezione
+
+c.
+
+i risultati dell’esame;
+
+d.
+
+i cambiamenti relativi alle basi riconosciute della formazione.
 
 Sezione 6: Organizzazioni di soccorso
 Art. 18
@@ -405,9 +407,9 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
-Allegato 114
+Allegato 117
 (art. 9 lett. a e 10 cpv. 2 e 3)
 
 Condizioni per il riconoscimento di formazioni nei settori
@@ -461,7 +463,7 @@ ORaP:
 diploma estero in medicina
 riconosciuto come equivalente
 
-14
+17
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
 dal 1° gen. 2008 (RU 2007 5673).
@@ -483,7 +485,7 @@ diagnostiche:
 diploma di un istituto di formazione
 riconosciuto dal Consiglio federale
 conformemente all’articolo 40
-dell’ordinanza del 29 settembre 199515
+dell’ordinanza del 29 settembre 199518
 sulle prestazioni
 
 Assistenti di studio medico
@@ -508,7 +510,7 @@ Assistenti dentali
 Competenza in tecniche radiografiche
 convenzionali estese:
 
-15
+18
 
 8
 
@@ -582,7 +584,7 @@ Valevole per le categorie professionali:
 
 Legenda della tabella
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 x
 x
@@ -918,7 +920,7 @@ x
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 1.3
 
@@ -1160,10 +1162,12 @@ Totale delle ore raccomandate senza contare le ore di formazione al posto di lav
 3
 x
 x
+x
 
 Tecnica radiografica e visite mediche
 Apparecchi radiologici: aspetti specifici alla professione
 Radiografia delle estremità: tecnica usuale
+Tecniche di radiografie al torace p.a./lat.
 
 12
 
@@ -1172,6 +1176,7 @@ x
 x
 
 3
+x
 x
 x
 
@@ -1203,6 +1208,7 @@ Radioprotezione
 3
 x
 x
+x
 
 x
 
@@ -1230,6 +1236,7 @@ x
 3
 x
 x
+x
 
 x
 
@@ -1250,6 +1257,7 @@ x
 3
 x
 x
+x
 
 x
 
@@ -1268,6 +1276,7 @@ x
 6
 
 3
+x
 x
 x
 
@@ -1295,6 +1304,7 @@ x
 3
 x
 x
+x
 
 x
 
@@ -1317,6 +1327,8 @@ x
 
 7.3
 
+x
+
 3
 x
 
@@ -1330,6 +1342,7 @@ x
 8.1
 
 3
+x
 x
 x
 
@@ -1364,7 +1377,14 @@ x
 
 814.501.261
 
-Tecniche di radiografie al torace p.a./lat.
+13
+
+1
+x
+
+Lavori alla camera oscura/trattamento dell’immagine
+Impianto della camera oscura
+
 Altre tecniche convenzionali di radiologia diagnostica
 Esami e interventi diagnostici speciali
 Impianti radiologici ad uso terapeutico
@@ -1375,8 +1395,6 @@ Sistemi di schermografia in medicina nucleare
 Tutte le tecniche usuali di radiografia diagnostica utilizzate in medicina
 veterinaria
 
-13
-
 x
 x
 x
@@ -1386,7 +1404,6 @@ x
 x
 x
 
-x
 x
 
 Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
@@ -1408,7 +1425,7 @@ Stima della dose assorbita dal paziente
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 1.2
 
@@ -1422,8 +1439,6 @@ x
 
 x
 x
-x
-
 x
 
 *
@@ -1441,12 +1456,13 @@ x
 x
 x
 
-x
-
 80
 
 1.4
 
+1
+x
+
 x
 x
 x
@@ -1456,7 +1472,6 @@ x
 x
 x
 
-x
 x
 x
 
@@ -1464,6 +1479,9 @@ x
 
 4
 
+3
+x
+
 x
 x
 x
@@ -1472,13 +1490,15 @@ x
 x
 x
 
-x
 x
 
 200
 
 6
 
+3
+x
+
 x
 x
 x
@@ -1491,7 +1511,6 @@ x
 x
 x
 
-x
 x
 x
 x
@@ -1504,18 +1523,22 @@ x
 
 7.1
 
-x
-x
-x
-x
-x
-x
-x
+3
 x
 
+x
+x
+x
+x
+x
+x
+x
 x
 
 160
+
+3
+x
 
 x
 
@@ -1532,16 +1555,20 @@ x
 
 7.3
 
-x
-x
+3
 x
 
+x
+x
 x
 
 16
 
 8.1
 
+3
+x
+
 x
 x
 x
@@ -1551,6 +1578,7 @@ x
 x
 x
 
+3
 x
 
 x
@@ -1568,6 +1596,9 @@ x
 120** 120
 
 7.4
+
+3
+x
 
 x
 x
@@ -1587,8 +1618,6 @@ x
 
 814.501.261
 
-1
-x
 x
 x
 x
@@ -1598,8 +1627,6 @@ x
 
 Totale delle ore raccomandate senza contare le ore di formazione al posto di lavoro/tirocinio
 
-Lavori alla camera oscura/trattamento dell’immagine
-Impianto della camera oscura
 Tecnica di trattamento dell’immagine
 Archiviazione e immagazzinamento delle pellicole
 Struttura delle pellicole e imballaggio/scatole portapellicole
@@ -1624,8 +1651,6 @@ Radioprotezione
 
 1.4
 
-1
-x
 x
 x
 x
@@ -1637,8 +1662,6 @@ x
 
 4
 
-3
-x
 x
 x
 x
@@ -1650,8 +1673,6 @@ x
 
 6
 
-3
-x
 x
 x
 x
@@ -1663,8 +1684,6 @@ x
 
 7.1
 
-3
-x
 x
 x
 x
@@ -1674,8 +1693,6 @@ x
 
 160
 
-3
-x
 x
 x
 x
@@ -1689,8 +1706,6 @@ x
 
 7.3
 
-3
-x
 x
 x
 x
@@ -1702,8 +1717,6 @@ x
 
 8.1
 
-3
-x
 x
 x
 x
@@ -1711,8 +1724,6 @@ x
 x
 x
 
-3
-x
 x
 x
 x
@@ -1724,8 +1735,6 @@ x
 
 7.4
 
-3
-x
 x
 x
 x
@@ -1788,7 +1797,7 @@ Valevole per le categorie professionali:
 
 Legenda della tabella
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 3
 x
@@ -1973,7 +1982,7 @@ Determinazione della dose effettiva
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 *
 
@@ -2178,7 +2187,7 @@ Controlli di qualità, esame di stabilità
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 *
 
@@ -2317,7 +2326,7 @@ Categorie professionali
 
 Programmi di formazione per tecniche radiografiche convenzionali estese (competenza)
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 3
 x
@@ -2398,9 +2407,9 @@ x
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
-Allegato 2
+Allegato 219
 (art. 9 lett. b e 10 cpv. 2 e 3)
 
 Condizioni per il riconoscimento di formazioni nei settori
@@ -2411,11 +2420,11 @@ Formazione
 
 Requisiti minimi
 
-Addetti alla radioprotezione16:
+Addetti alla radioprotezione20:
 
 tirocinio completo in una professione tecnica
 
-Tecnico in radioprotezione17:
+Tecnico in radioprotezione21:
 
 formazione completa di addetto alla radioprotezione e esperienza professionale di tre anni
 in questa funzione
@@ -2435,8 +2444,9 @@ un’esperienza professionale nella materia.
 2. Alla domanda di riconoscimento di un istituto di formazione deve essere allegata
 la prova che:
 
-16
-17
+19
+20
+21
 
 a.
 
@@ -2461,7 +2471,8 @@ questionario d’esame) e
 e.
 
 i membri della commissione d’esame dispongono delle qualifiche necessarie.
-
+Aggiornato n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
+nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 Designazione finora utilizzata: controllore in radioprotezione
 Designazione finora utilizzata: controllore capo in radioprotezione
 
@@ -2473,26 +2484,28 @@ Radioprotezione
 
 3. Nella domanda deve essere designata una persona responsabile della formazione
 all’interno dell’istituto di formazione.
-4. I compiti di routine in radioprotezione possono essere delegati a persone incaricate della radioprotezione. La loro formazione è disciplinata nell’allegato 3, tabella
-3B (area di lavoro B/C).
-Per trasporti nel settore DSN è richiesta la formazione giusta l’allegato 3, tabella 3A
-(competenza) rispettivamente tabella 3B (perizia).
+4. I compiti di routine in radioprotezione possono essere delegati a persone incaricate della radioprotezione. La loro formazione è disciplinata nell’allegato 3, tabella 3B
+(area di lavoro B/C)
+Per trasporti nel settore dell’IFSN è richiesta la formazione giusta l’allegato 3, tabella 3A (competenza) rispettivamente tabella 3B (perizia).
 
 24
 
 Professioni facenti parte dei settori centrali nucleari e Istituto Paul Scherrer
-Addetti alla radioprotezione nel settore DSN (competenza secondo l’art. 16 ORaP)
-Tecnico in radioprotezione nel settore DSN (competenza secondo l’art. 16 ORaP)
-Perito in radioprotezione nel settore DSN (perizia secondo l’art. 18 ORaP)
+Addetti alla radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
+Tecnico in radioprotezione nel settore dell’IFSN (competenza secondo l’art. 16 ORaP)
+Perito in radioprotezione nel settore dell’IFSN (perizia secondo l’art. 18 ORaP)
 
 25
 
 Il confronto ponderale è possibile solo verticalmente.
 
 Le cifre da 1 a 3 indicano l’estensione dei programmi e significano:
-1 panoramica della materia
-2 conoscenze approfondite
-3 padronanza della materia
+1
+panoramica della materia
+2
+conoscenze approfondite
+3
+padronanza della materia
 
 9
 9.1
@@ -2503,16 +2516,74 @@ Valevole per le categorie professionali:
 
 Legenda della tabella 2:
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 814.501.261
 
 26
 
+2
+x
+x
+x
+
+3
+x
+x
+x
+x
+
+3
+x
+x
+x
+
+1
+x
+x
+x
+
+2
+x
+x
+x
+x
+
+150
+
 Interazioni delle radiazioni
 Costituzione dell’atomo /carta dei nuclidi
 Decadimenti radioattivi e tipi di radiazioni
 Interazione tra radiazioni e materia
+
+1
+x
+x
+x
+x
+
+Basi legali
+Legge/ordinanza sull’energia nucleare
+Legge/ordinanza sulla radioprotezione
+Prescrizioni di trasporto (SDR/ADR)
+Direttive, regolamenti, raccomandazioni, norme e schede tecniche; raccomandazioni internazionali (CIPR/IAEA)
+
+350
+
+3
+x
+x
+x
+x
+x
+x
+x
+
+550
+
+Totale delle ore raccomandate, senza contare le ore di formazione al posto di lavoro/tirocinio
+
+9.2
 
 Compiti e doveri del perito
 Stato giuridico
@@ -2522,69 +2593,10 @@ Controllo delle persone esposte professionalmente alle radiazioni
 Condotta in caso di incidenti
 Registrazioni, contabilità, notifiche
 Manutenzione
-x
-x
-x
-
-1
-
-x
-x
-x
-x
-
-1
-
-550
-
-Totale delle ore raccomandate, senza contare le ore di formazione al posto di lavoro/tirocinio
-
-Basi legali
-Legge/ordinanza sull’energia nucleare
-Legge/ordinanza sulla radioprotezione
-Prescrizioni di trasporto (SDR/ADR)
-Direttive, regolamenti, raccomandazioni, norme e schede tecniche; raccomandazioni internazionali (CIPR/IAEA)
 
 9.1
 
 Categorie professionali
-
-2
-x
-x
-x
-
-2
-x
-x
-x
-x
-
-350
-
-9.2
-
-3
-x
-x
-x
-
-3
-x
-x
-x
-x
-x
-x
-x
-
-3
-x
-x
-x
-x
-
-150
 
 9.3
 
@@ -2597,27 +2609,11 @@ per persone attive nei settori degli impianti nucleari e dell’Istituto Paul Sc
 
 Radioprotezione
 
-27
-
-Misurazione delle radiazioni
-Principi della tecnica di misurazione della radioprotezione
-Conoscenza degli apparecchi
-Misura dell’intensità di dose e della dose ambientale
-Misura della contaminazione
-Misura della dose individuale (irradiazione esterna)
-Misura e controllo dell’incorporazione
-Determinazione della dose effettiva
-Sorveglianza dell’ambiente circostante
-
 x
 x
 x
 x
-x
-x
-x
-x
-
+1
 x
 x
 x
@@ -2625,12 +2621,14 @@ x
 x
 x
 2
-
 x
 x
 x
 x
-1
+x
+x
+x
+x
 
 Dosimetria e definizione di dose
 Grandezze, unità di misura, calcoli
@@ -2645,11 +2643,23 @@ Danni causati dalle radiazioni in un primo e in un secondo tempo
 Conseguenze e rischi dell’esposizione a radiazioni (dosi)
 Esposizione della persona alle radiazioni
 
+Misurazione delle radiazioni
+Principi della tecnica di misurazione della radioprotezione
+Conoscenza degli apparecchi
+Misura dell’intensità di dose e della dose ambientale
+Misura della contaminazione
+Misura della dose individuale (irradiazione esterna)
+Misura e controllo dell’incorporazione
+Determinazione della dose effettiva
+Sorveglianza dell’ambiente circostante
+
+27
+
 9.1
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 3
 x
@@ -2703,6 +2713,8 @@ x
 
 814.501.261
 
+28
+
 3
 x
 x
@@ -2722,7 +2734,6 @@ x
 x
 
 2
-
 x
 x
 x
@@ -2736,9 +2747,6 @@ x
 x
 x
 x
-
-28
-
 x
 x
 x
@@ -2811,21 +2819,33 @@ Categorie professionali
 
 Radioprotezione
 
-29
+x
+x
+
+x
+x
+1
+x
+x
+x
 
 Conoscenza degli impianti
 Costituenti nucleari degli impianti
 Costituenti non nucleari degli impianti
 Generatori di radiazioni e orientamento
 
+29
+
+2
+x
+x
+x
+x
 x
 x
 x
 
-x
-x
 1
-
 x
 x
 x
@@ -2833,19 +2853,6 @@ x
 x
 x
 x
-
-x
-x
-x
-x
-x
-1
-
-Decontaminazione di materiali e del posto di lavoro
-Controllo della ermeticità delle sorgenti sigillate
-Imballaggio e trasporto di sostanze radioattive
-Pianificazione dell’allarme
-Pratica: determinazione delle zone controllate, mezzi di protezione
 
 Tecnica
 Materiali
@@ -2859,12 +2866,6 @@ Pericoli delle radiazioni:
 Prodotti della corrosione, della fissione e dell’attivazione
 Irradiazione diretta, irradiazione diffusa, attivazione
 
-9.1
-
-Categorie professionali
-
-Ordinanza sulla formazione in radioprotezione
-
 2
 x
 x
@@ -2872,12 +2873,6 @@ x
 
 x
 x
-
-2
-x
-x
-x
-x
 x
 x
 x
@@ -2887,8 +2882,16 @@ x
 x
 x
 x
+
+Decontaminazione di materiali e del posto di lavoro
+Controllo della ermeticità delle sorgenti sigillate
+Imballaggio e trasporto di sostanze radioattive
+Pianificazione dell’allarme
+Pratica: determinazione delle zone controllate, mezzi di protezione
 
 9.2
+
+9.1
 
 3
 x
@@ -2917,25 +2920,13 @@ x
 
 814.501.261
 
-30
+Categorie professionali
 
-Direzione del personale e gruppi di lavoro
-
-Incidenti
-Accesso all’impianto dopo un incidente
-Comportamento da adottare in caso di eventi
-Esercizio in caso di necessità
-Misure di carattere sanitario
-Misure di sicurezza contro il sabotaggio
-Organizzazione d’allarme
+O sulla formazione in radioprotezione
 
 x
 x
-x
-x
-x
-x
-
+1
 x
 x
 x
@@ -2944,10 +2935,12 @@ x
 x
 x
 1
-
 x
 x
-1
+x
+x
+x
+x
 
 Esercizio, incidenti
 Criticità
@@ -2960,6 +2953,18 @@ Trattamento delle acque di scarico
 Trattamento delle scorie radioattive
 Impianti di decontaminazione
 Captatore di fasci
+
+Incidenti
+Accesso all’impianto dopo un incidente
+Comportamento da adottare in caso di eventi
+Esercizio in caso di necessità
+Misure di carattere sanitario
+Misure di sicurezza contro il sabotaggio
+Organizzazione d’allarme
+
+30
+
+Direzione del personale e gruppi di lavoro
 
 9.1
 
@@ -3017,10 +3022,10 @@ x
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 814.501.261
-Allegato 318
+Allegato 322
 (art. 9 lett. c e 10 cpv. 2 e 3)
 
 Condizioni per il riconoscimento di una formazione nei settori
@@ -3057,7 +3062,7 @@ all’interno dell’istituto di formazione.
 casi eccezionali permettere la partecipazione alla formazione purché si disponga di
 una idonea esperienza.
 
-18
+22
 
 Aggiornato dal n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 5673).
@@ -3145,7 +3150,7 @@ Categorie professionali
 
 Programmi di formazione per acquisire la competenza giusta l’articolo 16 ORaP
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 2
 x
@@ -3306,7 +3311,7 @@ Pratica: lavoro all’interno delle aree B/C
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 x
 x
@@ -3498,7 +3503,7 @@ x
 
 Programmi di formazione per acquisire la perizia giusta l’articolo 18 ORaP
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 16
 
@@ -4020,7 +4025,7 @@ contaminazioni ecc.
 
 Categorie professionali
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 x
 
@@ -4297,10 +4302,11 @@ x
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
-
 814.501.261
-Allegato 419
+
+O sulla formazione in radioprotezione
+
+Allegato 423
 (art. 11 cpv. 1 lett. c e 15)
 
 Attività consentite alle persone competenti in radioprotezione
@@ -4308,17 +4314,21 @@ Competenza
 
 Attività consentite
 
-Riconoscimento da parte della DSN
+Riconoscimento da parte dell’IFSN
 Incaricati della radioprotezione nel
-settore della DSN
-Addetti alla radioprotezione nel
-settore della DSN
-Tecnici in radioprotezione nel settore
-della DSN
+settore dell’IFSN
 
 Compiti di routine in radioprotezione in
 un’area di lavoro stabilita e delimitata
+
+Addetti alla radioprotezione nel
+settore dell’IFSN
+
 Radioprotezione operazionale sul posto
+
+Tecnici in radioprotezione nel settore
+dell’IFSN
+
 Pianificazione e direzione di diversi compiti
 di radioprotezione
 
@@ -4355,11 +4365,11 @@ garanzia di qualità.
 Impiego di impianti radiologici a scopo
 terapeutico, di acceleratori di particelle e
 unità di radiazione ad uso medico sotto la
-responsabilità di un medico perito o di un
-19
+23
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 5673).
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI e del DATEC del 7 nov. 2007
+(RU 2007 5673). Aggiornato n. 24 dell’all. all’O del 12 nov. 2008 sull’Ispettorato
+federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 
 41
 
@@ -4371,6 +4381,7 @@ Radioprotezione
 
 Attività consentite
 
+responsabilità di un medico perito o di un
 fisico specializzato in fisica medica.
 
 Assistenti di studio medico
@@ -4435,11 +4446,11 @@ responsabilità di un dentista perito. Sono
 ammesse solo radiografie della struttura
 ossea del viso.
 
-Ordinanza sulla formazione in radioprotezione
+814.501.261
+
+O sulla formazione in radioprotezione
 
 Competenza
-
-814.501.261
 
 Attività consentite
 
@@ -4478,7 +4489,7 @@ lavoro del tipo A,
 
 Radioprotezione
 
-Allegato 520
+Allegato 524
 (art. 18 cpv. 1 e 19 cpv. 3)
 
 Formazioni per persone appartenenti alle organizzazioni
@@ -4489,7 +4500,7 @@ del livello di formazione. Tale verifica può avvenire nell’ambito di esercita
 comuni con le organizzazioni di intervento in caso di radioattività elevata (EOR) o
 mediante speciali test e esercizi.
 
-20
+24
 
 44
 
@@ -4498,7 +4509,7 @@ Aggiornato dal n. II cpv. 1 dell’O del DFI e del DATEC del 7 nov. 2007, in vig
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 Tabella 5A
 
@@ -4657,7 +4668,7 @@ campo della radioprotezione
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 Categorie di persone
 Settori
@@ -4717,10 +4728,6 @@ Ospedali con pronto
 soccorso
 Samaritani
 
-– Radioprotezione nella
-pratica
-– Pericolo radiologico
-
 Aziende comunali
 
 Collaboratori delle aziende
@@ -4778,25 +4785,27 @@ Swisscom
 Personale dell’impresa per
 impieghi ad hoc
 
-Settore di misurazioni Squadre civili e militari
-e di prelievi di campioni
 48
+
+– Radioprotezione nella
+pratica
+– Pericolo radiologico
 
 – Scheda tecnica per la
 radioprotezione
 
 814.501.261
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 Categorie di persone
-
-Settori di formazione
-
 Settori
 
+Settori di formazione
 Funzioni
 
+Settore di misurazioni Squadre civili e militari
+e di prelievi di campioni
 Stato maggiore
 CF/CENAL
 
@@ -4827,61 +4836,61 @@ Sono abrogate le seguenti ordinanze e decisioni:
 Decisione del DFI del 25 febbraio 1974 concernente il riconoscimento dei
 corsi di radioprotezione di tipo A e B per i laboratoristi di radiochimica che
 frequentano la scuola di radioprotezione dell’Istituto federale di ricerca
-nucleare a Würenlingen21
+nucleare a Würenlingen25
 
 2.
 
 Ordinanza del DFI del 15 luglio 1974 sul riconoscimento della formazione
-delle infermiere odontoiatriche diplomate SSO in materia di radioprotezione22
+delle infermiere odontoiatriche diplomate SSO in materia di radioprotezione26
 
 3.
 
-Ordinanza del DFI del 18 dicembre 1975 sul riconoscimento della formazione delle igieniste odontoiatriche diplomate in materia di radioprotezione23
+Ordinanza del DFI del 18 dicembre 1975 sul riconoscimento della formazione delle igieniste odontoiatriche diplomate in materia di radioprotezione27
 
 4.
 
 Ordinanza del DFI del 26 gennaio 1976 sul riconoscimento della formazione
-delle aiuto-medico diplomate DFMS in materia di radioprotezione24
+delle aiuto-medico diplomate DFMS in materia di radioprotezione28
 
 5.
 
 Decisione del DFI del 2 ottobre 1978 concernente il riconoscimento della
 formazione degli assistenti tecnici in radiologia medica, per quanto attiene
-alla radioprotezione25
+alla radioprotezione29
 
 6.
 
 Decisione del DFI del 10 agosto 1979 relativa al riconoscimento del corso di
 radioprotezione per la manipolazione di sostanze radioattive, destinato ai
-periti in radioprotezione26
+periti in radioprotezione30
 
 7.
 
 Risoluzione del DFI del 20 marzo 1980 concernente il riconoscimento del
-corso di radioprotezione destinato ai laboratoristi medici27
+corso di radioprotezione destinato ai laboratoristi medici31
 
 8.
 
 Decisione del DFI del 22 settembre 1980 sul riconoscimento del corso di
-radiochimica e radioprotezione del Politecnico federale di Zurigo (PFZ)28
+radiochimica e radioprotezione del Politecnico federale di Zurigo (PFZ)32
 
 9.
 
-Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di impianti analitici a raggi X29
+Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di impianti analitici a raggi X33
 
 10. Decisione dell’UFSP del 26 giugno 1981 sul riconoscimento della formazione in radioprotezione per l’impiego di scandagli di misurazione del
-suolo30
+suolo34
 
-21
-22
-23
-24
 25
 26
 27
 28
 29
 30
+31
+32
+33
+34
 
 50
 
@@ -4896,31 +4905,31 @@ Non pubblicata nella RU
 FF 1981 II 919]
 [FF 1981 II 921]
 
-Ordinanza sulla formazione in radioprotezione
+O sulla formazione in radioprotezione
 
 814.501.261
 
 11. Decisione del DFI del 3 luglio 1981 sul riconoscimento del corso di radioprotezione dell’Istituto di radiofisica applicata del Cantone di Vaud destinato
-ai periti in radioprotezione31
-12. Decisione dell’UFSP del 14 marzo 1984 circa il riconoscimento della formazione in radioprotezione del personale che effettua radiografie32
+ai periti in radioprotezione35
+12. Decisione dell’UFSP del 14 marzo 1984 circa il riconoscimento della formazione in radioprotezione del personale che effettua radiografie36
 13. Decisione del DFI del 3 febbraio 1986 sul riconoscimento della formazione
 in radioprotezione impartita alle assistenti ed agli assistenti tecnici in radiologia medica (ATRM) dalle scuole riconosciute dalla Croce-Rossa Svizzera
-(CRS)33
+(CRS)37
 14. Decisione del DFI del 12 maggio 1987 sul riconoscimento della formazione
-in radioprotezione dei laboratoristi medici della CRS34
+in radioprotezione dei laboratoristi medici della CRS38
 15. Decisione dell’UFSP dell’8 luglio 1988 concernente il riconoscimento della
 formazione in radioprotezione degli aiuto-veterinari diplomati dalla Società
-dei veterinari svizzeri (SVS)35
+dei veterinari svizzeri (SVS)39
 16. Decisione dell’UFSP del 20 agosto 1991 sul riconoscimento del corso in
 radioprotezione per il personale tecnico e di servizio operante in medicina
-impartito dall’Istituto di radiofisica applicata del Cantone di Vaud (IRA)36
+impartito dall’Istituto di radiofisica applicata del Cantone di Vaud (IRA)40
 
-31
-32
-33
-34
 35
 36
+37
+38
+39
+40
 
 [FF 1981 II 923]
 [FF 1984 I 601]
