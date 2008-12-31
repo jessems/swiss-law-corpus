@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a611a0ee-b05d-45fe-912f-3861334be777/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/71405a1c-0a12-4368-8737-87f67b4acac3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "portal-html"
 ---
@@ -293,17 +293,17 @@ décrète
 
 # Titre IV Voies de droit
 
-###### Art. 34 Opposition[^33]
+###### Art. 34 Réclamation[^33]
 
-<sup>1</sup> Les décisions du département fondées sur la loi peuvent faire l'objet d'une opposition.
+<sup>1</sup> Les décisions du département peuvent faire l'objet d'une réclamation.
 
-<sup>2</sup> L'opposition doit être écrite, brièvement motivée et adressée au département dans les 30 jours dès la notification de la décision.
+<sup>2</sup> La loi sur la procédure administrative[^34] est applicable.
 
-###### Art. 35 Recours[^34]
+###### Art. 35 Recours[^35]
 
-<sup>1</sup> Les décisions rendues sur opposition peuvent faire l'objet d'un recours au Tribunal des assurances dans les 30 jours dès leur notification.
+<sup>1</sup> Les décisions rendues sur opposition peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-<sup>2</sup> La loi sur la juridiction et la procédure administratives est applicable au surplus.
+<sup>2</sup> …
 
 ###### Art. 36 Restitution de l'indu
 
@@ -317,7 +317,7 @@ décrète
 
 <sup>2</sup> La demande de remise doit être motivée et adressée par écrit au département dans les 30 jours dès la notification de la décision de restitution. La décision de remise est prise par le chef du département et notifiée à la personne ayant présenté la demande.
 
-###### Art. 38 Prescription[^35]
+###### Art. 38 Prescription[^36]
 
 <sup>1</sup> Le droit d'exiger la restitution d'une subvention ou d'une aide individuelle se prescrit par une année à compter du jour où l'Etat a eu connaissance du fait qu'elles ont été perçues indûment, mais au plus tard par cinq ans à compter du jour où la dernière subvention ou aide individuelle a été versée.
 
@@ -325,7 +325,7 @@ décrète
 
 # Titre V Sanctions administratives et dispositions pénales
 
-###### Art. 39 Sanction administrative[^36]
+###### Art. 39 Sanction administrative[^37]
 
 <sup>1</sup> Celui qui exerce sans autorisation d'exploiter ou qui ne remplit pas les conditions légales fixées par la présente loi est passible d'une sanction administrative.
 
@@ -343,7 +343,7 @@ décrète
 
 <sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers une aide financière individuelle ou une subvention au sens de la loi aura sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables, n'aura pas requis l'autorisation nécessaire ou aura gravement failli à ses obligations, est passible d'une amende de Fr. 500.- à Fr. 50'000.-.
 
-<sup>2</sup> La procédure est régie par la loi sur les contraventions[^37] .
+<sup>2</sup> La procédure est régie par la loi sur les contraventions[^38] .
 
 # Titre VI Dispositions transitoires et finales
 
@@ -388,16 +388,16 @@ décrète
 [^31]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
 [^32]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
 [^33]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 34; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Introduction Art. 4a; entrée en vigueur au 01.01.2010; Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^34]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Introduction Art. 4a; entrée en vigueur au 01.01.2010; Modification Art. 35; entrée en vigueur au 01.01.2010)
-[^35]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
-[^36]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
-[^37]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^38]: Voir l'organigramme de l'Etat de Vaud
-[^39]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
-[^40]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
-[^41]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^42]: Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (BLV 801.11)
-[^43]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^34]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^35]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Introduction Art. 4a; entrée en vigueur au 01.01.2010; Modification Art. 35; entrée en vigueur au 01.01.2010)
+[^36]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
+[^37]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^38]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^39]: Voir l'organigramme de l'Etat de Vaud
+[^40]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[^41]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
+[^42]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^43]: Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile (BLV 801.11)
 [^44]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
 [^45]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [^46]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
