@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116248/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -417,7 +417,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 24. 10. 2007]
+Annexe [Teneur du 15. 10. 2008]
 Commune
 
 Cercle électoral
@@ -922,10 +922,6 @@ Rüschegg
 
 Berne-Sud
 
-Rüti bei Riggisberg
-
-Berne-Sud
-
 Tägertschi
 
 Berne-Sud
@@ -1322,10 +1318,6 @@ Rohrbachgraben
 
 Haute-Argovie
 
-Röthenbach bei Herzogenbuchsee
-
-Haute-Argovie
-
 Rumendingen
 
 Haute-Argovie
@@ -1379,10 +1371,6 @@ Wangen an der Aare
 Haute-Argovie
 
 Wangenried
-
-Haute-Argovie
-
-Wanzwil
 
 Haute-Argovie
 
@@ -2005,6 +1993,7 @@ Seeland
 Appendice
 24.8.2005 O
 ROB 05–105; en vigueur dès le 1. 6. 2005
+
 Modifications
 1.11.2006 O
 ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
@@ -2012,3 +2001,6 @@ cercles pour la nomination des agents et des agentes de poursuites; en vigueur d
 24.10.2007 O
 ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
+15.10.2008 O
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009
