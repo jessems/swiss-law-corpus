@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "630.1"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/69150/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/69152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13517"
 format: "pdf"
 ---
@@ -26,40 +26,42 @@ a. Ressourcenausgleich zur Milderung stärkerer Unterschiede in der
 Steuerbelastung finanzschwacher Gemeinden;
 b. Lastenausgleich zur Entlastung überdurchschnittlicher Belastung aus der
 Führung der Volksschule.
-Art. 24
+Art. 2
 
 Finanzierung
 
 1
 
 Der Ressourcenausgleich wird finanziert:
-a. durch jährliche Beiträge des Kantons in der Höhe von 4,1 Prozent des
+a. durch jährliche Beiträge des Kantons in der Höhe von 5,4 Prozent des
 Nettoertrags der Staatssteuern des Vorjahrs samt Nebensteuern;
 b. durch Beiträge der Einwohnergemeinden, deren Steuerkraft mehr als
-130 Prozent des Mittels aller Gemeinden beträgt.
+120 Prozent des Mittels aller Gemeinden beträgt.
+Reichen die Beiträge gemäss Buchstaben a und b nicht aus, um alle
+Gemeinden auf eine Steuerkraft von 85 Prozent des Mittels aller Gemeinden
+anzuheben, so sind die Beiträge von Kanton und Gemeinden entsprechend
+prozentual anzuheben.4
 2
+
 Der Lastenausgleich wird finanziert durch die jährlichen Beiträge des
 Kantons in der Höhe von 1,8 Prozent des Nettoertrags der Staatssteuern
 des Vorjahrs samt Nebensteuern, mindestens aber mit 1,5 Millionen
-Franken.
-
+Franken.5
 Art. 3
 
-Verteilung des Ressourcenausgleichs5
+Verteilung des Ressourcenausgleichs6
 
 1
 
 Beiträge aus dem Finanzausgleich erhalten Einwohnergemeinden, deren
 Steuerkraft weniger als 95 Prozent des Mittels aller Gemeinden beträgt.
 2
-
 Für die Verteilung wird auf die Finanzkraft der Einwohnergemeinden
 abgestellt, die sich nach der Steuerkraft und der Steuerbelastung bemisst.
 Die Gewichtung der Bemessungskriterien regelt der Kantonsrat durch
 Verordnung. Einwohnergemeinden, deren Steuerbelastung unter dem
-Durchschnitt aller Gemeinden liegt, erhalten aus dem Steuerbelastungsanteil keine Finanzausgleichsbeiträge.6
+Durchschnitt aller Gemeinden liegt, erhalten aus dem Steuerbelastungsanteil keine Finanzausgleichsbeiträge.7
 3
-
 Erreicht eine einzelne Einwohnergemeinde zusammen mit dem
 Finanzausgleichsbeitrag eine Steuerkraft von über 100 Prozent des
 Durchschnitts aller Einwohnergemeinden, so wird der Finanzausgleichsbeitrag auf 100 Prozent des Durchschnitts aller Einwohnergemeinden
@@ -74,7 +76,7 @@ jene des Kantons.
 
 Finanzausgleichsgesetz
 
-Art. 3a7
+Art. 3a8
 
 630.1
 
@@ -91,7 +93,7 @@ deren
 
 Entsprechen die verfügbaren Mittel gemäss Art. 2 Abs. 2 dieses Gesetzes
 nicht dem Lastenausgleich, so wird der Normausgleich der anspruchsberechtigten Gemeinden anteilsmässig angepasst.
-Art. 48
+Art. 49
 
 Finanzaufsicht
 
@@ -128,7 +130,7 @@ Art. 7
 Aufhebung bisherigen Rechts
 
 Das Gesetz über die Finanzausgleichsbeiträge an die Einwohnergemeinden
-vom 18. Oktober 19879 wird aufgehoben.
+vom 18. Oktober 198710 wird aufgehoben.
 Art. 8
 
 Inkrafttreten und Vollzug
@@ -151,15 +153,18 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 7
 8
 9
+10
 
 LB XXII, 319; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2003
 (ABl 2001, Anhang [Abstimmungsvorlage vom 2. Dezember 2001, S. 48], und 1470),
-und das Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006,
-Anhang [Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806)
+das Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006,
+Anhang [Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806), und Nachtrag vom
+10. September 2009, in Kraft rückwirkend seit 1. Januar 2009 (ABl 2009, 1547)
 GDB 101
 Fassung gemäss Art. 130 Bst. a des Bildungsgesetzes vom 16. März 2006
-Fassung gemäss Art. 130 Bst. b des Bildungsgesetzes vom 16. März 2006
+Fassung von Abs. 1 gemäss Nachtrag vom 10. September 2009
+Abs. 2 eingefügt durch Art. 130 Bst. b des Bildungsgesetzes vom 16. März 2006
 Geändert durch Art. 130 Bst. c des Bildungsgesetzes vom 16. März 2006
 Geändert durch Art. 130 Bst. d des Bildungsgesetzes vom 16. März 2006
 Eingefügt durch Art. 130 Bst. e des Bildungsgesetzes vom 16. März 2006
