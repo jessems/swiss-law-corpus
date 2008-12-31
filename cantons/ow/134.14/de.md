@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "134.14"
 title: "Verordnung über das Verwaltungsgerichtsverfahren"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66264/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12863"
 format: "pdf"
 ---
@@ -86,7 +86,7 @@ In der Regel findet eine Parteiverhandlung statt.
 Der Präsident kann von der Vorladung der Parteien absehen, wenn die
 Parteien damit einverstanden sind und ein umfassender Rechtsschriftenwechsel stattgefunden hat.
 
-Verordnung über das Verwaltungsgerichtsverfahren
+Verordnung über das Verwaltungsverfahren
 
 Art. 6
 
@@ -124,9 +124,17 @@ Art. 8
 
 A. Zulässigkeit
 
-Die Beschwerde an das Verwaltungsgericht ist nur in den im Gesetz über
-die Gerichtsorganisation umschriebenen Fällen zulässig.
-Art. 8a10
+Die Beschwerde an das Verwaltungsgericht ist nach Massgabe des
+Gesetzes über die Gerichtsorganisation zulässig.10
+Art. 8a11
+
+Versicherungsstreitigkeiten
+
+Das Verfahren in sozialversicherungsrechtlichen Streitigkeiten richtet sich
+unter Vorbehalt von Art. 61 des Bundesgesetzes über den Allgemeinen Teil
+des Sozialversicherungsrechts12 nach den Bestimmungen über die
+Verwaltungsgerichtsbeschwerde in dieser Verordnung.
+Art. 8b13
 
 Beschwerdefrist
 
@@ -148,26 +156,25 @@ Die Beschwerde muss angeben, gegen welche Verfügung oder welchen
 Entscheid sie sich richtet, und muss ein klares Rechtsbegehren enthalten.
 Sie ist kurz zu begründen.
 2
-
 Die Beweismittel sind zu bezeichnen und soweit möglich mit der
 Beschwerde einzureichen.
 3
 
 Der Präsident kann den Beschwerdeführer zur Ergänzung oder
 Verbesserung der Beschwerdeschrift anhalten. Wird innert der gesetzten
+
+Verordnung über das Verwaltungsverfahren
+
+134.14
+
 Frist der Mangel nicht behoben, wird die Beschwerde als nicht eingereicht
 betrachtet.
-Art. 9a11
+Art. 9a14
 
 Obligatorische Vertretung
 
 Bei Kollektivbeschwerden und gleichlautenden Einzelbeschwerden ist ein
 Vertreter anzugeben. Erfolgt dies nicht innert angemessener Frist, so
-
-Verordnung über das Verwaltungsgerichtsverfahren
-
-134.14
-
 bezeichnet der Präsident einen oder mehrere Vertreter aus dem Kreis der
 beschwerdeführenden Personen.
 Art. 10
@@ -175,6 +182,7 @@ Art. 10
 C. Vernehmlassung, Aktenauflage
 
 1
+
 Die Beschwerdeschrift wird der beschwerdebeklagten Behörde sowie den
 weiteren Beteiligten zur Vernehmlassung zugestellt.
 2
@@ -189,7 +197,7 @@ der Sache ergangenen Akten dem Gericht aufzulegen.
 
 Bei Bedarf kann der Präsident weitere Akten einverlangen oder direkt von
 Dritten beiziehen.
-Art. 1112
+Art. 1115
 
 D. Augenschein, mündliche Parteiverhandlung
 
@@ -209,27 +217,18 @@ Art. 12
 E. Aufschiebende Wirkung
 
 1
+
 Die Beschwerde hat nur aufschiebende Wirkung, wenn der Präsident des
 Verwaltungsgerichtes auf Antrag einer Partei dies beschliesst.
 2
+
 Der Entscheid des Präsidenten kann innert 5 Tagen schriftlich an das
 Gesamtgericht weitergezogen werden.
-
-Art. 1313
+Art. 1316
 
 F. Feststellung des Sachverhalts
 
-1
-
-Das Verwaltungsgericht ist an die Feststellung des Sachverhaltes durch die
-Vorinstanz gebunden, es sei denn, eine Feststellung erweise sich als
-unrichtig oder unvollständig, oder sie sei unter Verletzung wesentlicher
-Verfahrensbestimmungen zustandegekommen.
-2
-
-In sozialversicherungsrechtlichen Streitigkeiten stellt das Gericht unter
-Mitwirkung der Parteien die für den Entscheid erheblichen Tatsachen fest;
-es erhebt die notwendigen Beweise und ist in der Beweiswürdigung frei.
+Das Verwaltungsgericht prüft den Sachverhalt frei.
 Art. 14
 
 G. Entscheid
@@ -240,29 +239,30 @@ Das Verwaltungsgericht darf weder zugunsten noch zuungunsten der
 Parteien über deren Begehren hinaus gehen. Es ist an die Begründung der
 Begehren nicht gebunden.
 1a
-In sozialversicherungsrechtlichen Streitigkeiten kann das Verwaltungsgericht eine Verfügung zuungunsten des Beschwerdeführers ändern oder
-diesem mehr zusprechen, als er verlangt hat, wobei jedoch den Parteien
-vorher Gelegenheit zur Stellungnahme zu geben ist.14
-2
 
+...17
+
+2
 Hebt das Verwaltungsgericht die angefochtene Verfügung auf, entscheidet
 es selbst in der Sache oder weist diese zu neuer Beurteilung an die
 Vorinstanz zurück; hat diese als Beschwerdeinstanz entschieden, kann es
 die Sache an die Behörde zurückweisen, die in erster Instanz entschieden
 hat.
+3
 
-Verordnung über das Verwaltungsgerichtsverfahren
+Die Entscheide werden, mit Begründung und Rechtsmittelbelehrung
+versehen, den Parteien und den Bundesbehörden, wo diese zur
+Beschwerde berechtigt sind oder es das Bundesrecht vorsieht, eröffnet.18
+
+Verordnung über das Verwaltungsverfahren
 
 134.14
 
-3
+4
 
-Die Entscheide betreffend sozialversicherungsrechtliche Streitigkeiten
-werden, mit Begründung und Rechtsmittelbelehrung versehen, den Parteien
-und dem Bundesamt für Sozialversicherung, in Streitigkeiten gemäss
-Arbeitslosenversicherungsgesetz der kantonalen Amtsstelle sowie dem
-Staatssekretariat für Wirtschaft (seco) innert 30 Tagen schriftlich eröffnet.15
-Art. 1516
+Die Entscheide können ohne Begründung eröffnet werden. In diesem Fall
+ist Art. 112 Abs. 2 des Bundesgerichtsgesetzes19 anwendbar.20
+Art. 1521
 
 H. Verweisung auf Zivilprozessordnung
 
@@ -277,18 +277,17 @@ Zivilprozessordnung sinngemäss, insbesondere betreffend Beweisrecht,
 Erläuterung und Revision.
 
 IV. Teil: Kosten
-Art. 1617
+Art. 1622
 
 A. In Klagesachen
 
 1
-
 Für die verwaltungsgerichtlichen Klagen gelten die Bestimmungen der
 Zivilprozessordnung über die Prozesskosten sinngemäss.
 2
-
 Art. 17 Abs. 3 und Art. 20 Abs. 2 dieser
-Versicherungsklageverfahren sinngemäss.18
+Versicherungsklageverfahren sinngemäss.23
+
 Art. 17
 
 Verordnung
@@ -302,6 +301,7 @@ B. In Beschwerdesachen
 a. im allgemeinen
 
 1
+
 Im Beschwerdeverfahren vor Verwaltungsgericht sind in der Regel dem
 Unterliegenden Kosten, bestehend aus einer Gebühr und den Barauslagen,
 aufzuerlegen. Bei teilweiser Gutheissung der Beschwerde sind die Kosten
@@ -314,10 +314,10 @@ Vom beschwerdebeklagten Gemeinwesen werden keine Kosten erhoben.
 
 In sozialversicherungsrechtlichen Streitigkeiten ist das Verfahren kostenlos.
 Bei leichtsinniger oder mutwilliger Prozessführung kann das Gericht einer
-Partei eine Spruchgebühr und die Verfahrenskosten auferlegen.19
+Partei eine Spruchgebühr und die Verfahrenskosten auferlegen.24
 4
 
-...20
+...25
 
 Art. 18
 
@@ -343,27 +343,28 @@ Für kostspielige Expertisen kann ein Vorschuss verlangt werden.
 Wird der Vorschuss nicht geleistet, sind Expertisen nur durchzuführen,
 soweit es das öffentliche Interesse erfordert.
 Art. 20
-1
 
 3. Parteientschädigung
+
+1
 
 Im Verfahren vor Verwaltungsgericht kann dem obsiegenden
 Beschwerdeführer eine angemessene Entschädigung für die Kosten der
 Vertretung, Verbeiständung oder Beratung durch Anwälte und weitere
 Sachverständige zugesprochen werden, namentlich wenn die angefochtene
 Verfügung offensichtlich unbegründet war.
-
-Verordnung über das Verwaltungsgerichtsverfahren
-
-134.14
-
 2
 
 Der obsiegende Beschwerdeführer hat gegenüber der Versicherung
 Anspruch auf Ersatz der Parteikosten. Diese werden vom Gericht ohne
 Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt und
-der Schwierigkeit des Prozesses festgesetzt.21
+der Schwierigkeit des Prozesses festgesetzt.26
+
+Verordnung über das Verwaltungsverfahren
+
 Art. 21
+
+134.14
 
 4. Hinweis auf Gebührenverordnung
 
@@ -380,7 +381,7 @@ Die Verordnung unterliegt dem fakultativen Referendum.
 
 2
 
-Der Regierungsrat setzt das Inkrafttreten fest.22
+Der Regierungsrat setzt das Inkrafttreten fest.27
 
 Art. 23
 
@@ -395,11 +396,11 @@ Verordnung eingetreten ist.
 2
 
 Die Bestimmungen dieser Verordnung finden Anwendung auf alle
-Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind.23
+Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind.28
 3
 
 Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
-Wirkung.24
+Wirkung.29
 
 1
 
@@ -415,6 +416,7 @@ Wirkung.24
 11
 12
 13
+
 14
 15
 16
@@ -426,11 +428,18 @@ Wirkung.24
 22
 23
 24
+25
+26
+27
+28
+29
 
 LB XIII, 268; geändert durch Nachtrag vom 22. November 1996, in Kraft seit
-15. Februar 1997 (LB XXIV, 146), und das Gesetz über die Bereinigung der amtlichen
+15. Februar 1997 (LB XXIV, 146), das Gesetz über die Bereinigung der amtlichen
 Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
+2007 (ABl 2007, 420), und die Ausführungsbestimmungen über die Umsetzung der
+Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung
+von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
 GDB 101
 LB XIII, 61 (heute GOG vom 22. September 1996, GDB 134.1)
 Geändert durch Nachtrag vom 22. November 1996
@@ -439,12 +448,25 @@ Eingefügt durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
 Eingefügt durch Nachtrag vom 22. November 1996
 Geändert durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.a.)
+Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.b.)
+SR 830.1
+Eingefügt als Art. 8a durch Nachtrag vom 22. November 1996; umnummeriert in
+Art. 8b durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.c.)
 Eingefügt durch Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
-Fassung gemäss Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
+Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.d.)
+Aufgehoben durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
+SR 173.110
+Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
 Fassung gemäss Nachtrag vom 22. November 1996
 Fassung gemäss Nachtrag vom 22. November 1996
 Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
