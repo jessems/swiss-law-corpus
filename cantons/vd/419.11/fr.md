@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "419.11"
 title: "LOI sur la Haute école pédagogique"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/135198/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/135208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24191"
 format: "pdf"
 ---
 
-Adopté le 12.12.2007, entrée en vigueur le 01.09.2008 - Etat au 01.09.2008 (en vigueur)
+Adopté le 12.12.2007, entrée en vigueur le 01.09.2008 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la Haute école pédagogique
@@ -54,17 +54,25 @@ les domaines de la formation d’enseignants, de la didactique et des sciences d
 Dans ce but, elle poursuit les missions suivantes, le cas échéant en collaboration avec d’autres hautes écoles :
 a.
 
+b.
+c.
+d.
+e.
+f.
+
 assurer la formation de base en pédagogie, en didactique et en sciences de l’éducation d’enseignants :
 – des degrés préscolaire et primaire
 – des degrés secondaire I et secondaire II
 – des professions de l’enseignement spécialisé
-b. organiser des formations approfondies et continues dans les domaines qui relèvent de sa compétence ;
-c. développer des savoirs dans les domaines de la didactique, de la pédagogie et des sciences de l’éducation par
+organiser des formations approfondies et continues dans les domaines qui relèvent de sa compétence ;
+développer des savoirs dans les domaines de la didactique, de la pédagogie et des sciences de l’éducation par
 l’enseignement et la recherche ;
-d. participer à la formation doctorale dans ses champs de compétences ;
-e. contribuer à l’acquisition des compétences requises par d’autres métiers de l’enseignement et de la formation ;
-f. exercer une fonction de service en faveur de la collectivité et contribuer au débat de société.
+participer à la formation doctorale dans ses champs de compétences ;
+contribuer à l’acquisition des compétences requises par d’autres métiers de l’enseignement et de la formation ;
+exercer une fonction de service en faveur de la collectivité et contribuer au débat de société.
+
 3
+
 Dans l’accomplissement de ses missions, la HEP développe le sens de la responsabilité pédagogique et sociale des
 enseignants et leur sens critique.
 Art. 4
@@ -92,17 +100,16 @@ philosophiques ou religieuses ;
 le respect des dispositions nationales et internationales en matière de protection des droits humains et de
 l'environnement.
 
+419.11
+
+L. Haute école pédagogique
+
 Art. 6
 Relève
 1
 La HEP encourage le développement des compétences de son corps enseignant ; elle participe, en collaboration avec
 d’autres hautes écoles, à l’effort de relève dans les domaines de la pédagogie, de la didactique et des sciences de
 l’éducation.
-
-419.11
-
-L. Haute école pédagogique
-
 Art. 7
 Egalité des chances
 1
@@ -117,17 +124,30 @@ Art. 8
 Règlements
 1
 Le Conseil d’Etat adopte, après consultation du Comité de direction de la HEP :
-a. le règlement d'application de la présente loi (ci-après : le RHEP) A;
-b. le règlement sur la gestion financière et les normes comptables de la HEP B;
-c. le règlement sur les assistants à la HEP C.
+a.
+b.
+c.
 2
+
+le règlement d'application de la présente loi (ci-après : le RHEP) A;
+le règlement sur la gestion financière et les normes comptables de la HEP B;
+le règlement sur les assistants à la HEP C.
+
 Le RHEP précise notamment :
-a. les modalités d'élection des membres du Conseil de la HEP ;
-b. les droits et devoirs particuliers du personnel de la HEP ;
-c. les droits et devoirs des étudiants ;
-d. le fonctionnement des organes de la HEP ;
-e. les procédures d'engagement du personnel.
+a.
+b.
+c.
+d.
+e.
+
+les modalités d'élection des membres du Conseil de la HEP ;
+les droits et devoirs particuliers du personnel de la HEP ;
+les droits et devoirs des étudiants ;
+le fonctionnement des organes de la HEP ;
+les procédures d'engagement du personnel.
+
 3
+
 Le Comité de direction adopte les règlements d’études après consultation du Conseil de la HEP. Il les soumet au
 département en charge de la formation des enseignants (ci-après : le département) Dpour approbation.
 4
@@ -170,25 +190,39 @@ Art. 13
 
 Commission interinstitutionnelle
 a) Principe
+
 1
+
 Une Commission inter-institutionnelle (ci-après : la Commission) assure la collaboration entre la HEP et les autres hautes
 écoles, dont principalement les hautes écoles universitaires sises sur le territoire cantonal.
-b) Composition et organisation
 Art. 14
+
+b) Composition et organisation
+
 1
+
 La Commission est composée de sept à douze membres, représentant les institutions définies à l'art. 13 de la présente loi.
+
 2
 
 Elle est présidée par le recteur de la HEP.
+
+419.11
+
+Haute école pédagogique
 
 3
 
 La Commission s’organise elle-même.
 
-c) Compétences
 Art. 15
+
+c) Compétences
+
 1
+
 La Commission assure la collaboration entre la HEP et les hautes écoles partenaires.
+
 2
 
 La collaboration porte notamment sur :
@@ -197,19 +231,13 @@ b.
 c.
 d.
 e.
+f.
 
 les plans d’études communs ;
 les projets de recherche et de développement communs ;
 les programmes de formation continue ;
 les engagements conjoints ;
 la mise en commun de ressources ;
-
-419.11
-
-Haute école pédagogique
-
-f.
-
 les questions communes aux institutions concernées (en particulier les conditions d'admission, de
 reconnaissance des acquis et de formation en emploi, les places de stage et les horaires).
 
@@ -272,15 +300,15 @@ Organes
 Les organes de la HEP sont :
 a.
 b.
+Art. 21
 
 Le Comité de direction ;
 le Conseil de la HEP.
-
-Art. 21
-
 Comité de direction
 a) Composition et durée du mandat
+
 1
+
 Le Comité de direction est composé du recteur, du directeur chargé de la formation et du directeur chargé de
 l’administration ; ces derniers sont subordonnés au recteur.
 2
@@ -295,17 +323,27 @@ recherche et des filières.
 
 Le règlement Afixe le fonctionnement du Comité de direction.
 
-b) Engagement
 Art. 22
 1
+
+b) Engagement
+
 Le Conseil d’Etat engage les membres du Comité de direction.
+
+419.11
+
+L. Haute école pédagogique
+
 2
 
 Pour le reste, les membres du Comité de direction sont soumis à la loi du 12 novembre 2001 sur le personnel de l’Etat de
 Vaud (ci-après : LPers) A.
-c) Compétences
 Art. 23
+
+c) Compétences
+
 1
+
 Le Comité de direction dirige la HEP sur les plans pédagogique, scientifique et administratif. A cet effet, il exerce
 notamment les compétences suivantes :
 a.
@@ -317,6 +355,9 @@ f.
 g.
 h.
 i.
+j.
+k.
+l.
 
 définir et mettre en œuvre la politique générale de la HEP ;
 élaborer un plan d'intentions en début de chaque législature, soumis au Conseil de la HEP pour préavis ;
@@ -328,54 +369,70 @@ adopter les règlements d’études, soumis à l’approbation du département ;
 adopter les plans d’études ;
 décerner les titres académiques et les diplômes ;
 assurer le contrôle et le développement de la qualité des prestations ;
-
-419.11
-j.
-k.
-l.
-
-L. Haute école pédagogique
-
 engager le personnel ;
 négocier et conclure des accords de collaboration avec d’autres hautes écoles ;
 définir les besoins en infrastructures.
 
 Art. 24
+1
 
 Conseil de la HEP
 a) Composition
-1
+
 Le Conseil de la HEP est composé de :
-a. huit professeurs HEP ou professeurs formateurs ;
-b. quatre chargés d’enseignement ou assistants ;
-c. quatre membres du personnel administratif et technique ;
-d. six étudiants ;
-e. trois praticiens formateurs ;
-f. trois directeurs d’établissements partenaires de formation.
+a.
+b.
+c.
+d.
+e.
+f.
+
+huit professeurs HEP ou professeurs formateurs ;
+quatre chargés d’enseignement ou assistants ;
+quatre membres du personnel administratif et technique ;
+six étudiants ;
+trois praticiens formateurs ;
+trois directeurs d’établissements partenaires de formation.
+
 2
+
 Les membres du Comité de direction assistent aux séances avec voix consultative.
+
 3
 
 Le Conseil de la HEP s’organise lui-même.
 
-b) Election et durée des mandats
 Art. 25
+
+b) Election et durée des mandats
+
 1
+
 Les modalités d’élection ou de désignation des membres du Conseil de la HEP sont définies par le règlement A.
+
 2
 
 La durée du mandat est de trois ans. Elle est d’un an pour les étudiants. Les mandats sont renouvelables.
 
-b) Compétences
 Art. 26
 1
+
 Le Conseil de la HEP exerce les compétences suivantes :
-a. préaviser le plan d'intentions ;
-b. adopter le rapport annuel de suivi du plan stratégique ;
-c. ratifier le budget de la HEP ;
-d. se prononcer sur l’organisation des études ;
-e. adopter des résolutions sur toute question relative à la HEP.
+a.
+b.
+c.
+d.
+e.
+
 2
+
+b) Compétences
+préaviser le plan d'intentions ;
+adopter le rapport annuel de suivi du plan stratégique ;
+ratifier le budget de la HEP ;
+se prononcer sur l’organisation des études ;
+adopter des résolutions sur toute question relative à la HEP.
+
 Chaque membre a le droit de proposition et d’interpellation sur toute question relative à la HEP.
 
 Chapitre V
@@ -387,12 +444,23 @@ Titres délivrés
 1
 La HEP délivre notamment les titres académiques de Bachelor, Master et Master of advanced studies, ainsi que les
 diplômes professionnels suivants :
-a. Diplôme d'enseignement pour les degrés préscolaire et primaire ;
-b. Diplôme d'enseignement pour le degré secondaire I ;
-c. Diplôme d'enseignement pour le degré secondaire II ;
-d. Diplôme d'enseignement spécialisé.
+a.
+b.
+c.
+d.
 2
+
+Diplôme d'enseignement pour les degrés préscolaire et primaire ;
+Diplôme d'enseignement pour le degré secondaire I ;
+Diplôme d'enseignement pour le degré secondaire II ;
+Diplôme d'enseignement spécialisé.
+
 Elle délivre en outre des certificats et diplômes de formation continue.
+
+419.11
+
+Haute école pédagogique
+
 3
 
 Les titres peuvent être délivrés en commun par la HEP et des hautes écoles partenaires.
@@ -435,15 +503,11 @@ Le département décide de la subvention en prenant en considération le budget 
 
 La HEP gère ses ressources financières et en règle la répartition.
 
-419.11
-
-Haute école pédagogique
-
 Art. 31
 Comptabilité, bilan, trésorerie
-1
-La HEP établit sa propre comptabilité, comportant les comptes de fonctionnement, le bilan et ses annexes et un tableau de
-financement. Le contenu de ces documents est précisé par un règlement A. Cette comptabilité unique englobe l’entier des
+1 A
+La HEP établit sa propre comptabilité, comportant les comptes de fonctionnement, le bilan et ses annexes et un tableau
+de financement. Le contenu de ces documents est précisé par un règlement. Cette comptabilité unique englobe l’entier des
 fonds de la HEP, y compris les recettes provenant de tiers. Les fonds hors bilan ne sont pas autorisés.
 2
 
@@ -466,7 +530,7 @@ Fonds
 1
 Le Comité de Direction crée un fonds destiné à soutenir des activités culturelles, sociales ou sportives à l'intention des
 étudiants de la HEP. Il est notamment alimenté par les taxes semestrielles versées par les étudiants directement à la HEP,
-des legs et des dons..
+des legs et des dons.
 2
 
 Ce fonds est inscrit au bilan de la HEP. Le département en contrôle annuellement l'utilisation.
@@ -487,22 +551,31 @@ La HEP exploite de manière efficiente les infrastructures immobilières, inform
 dispose.
 
 Chapitre VII
-
-Personnel
-
 SECTION I
 
+Personnel
 DÉFINITION ET DROIT APPLICABLE
 
 Art. 35
 Composition
 1
 Le personnel de la HEP comprend :
-a. le corps enseignant ;
-b. le personnel administratif et technique ;
-c. les collaborateurs engagés sur des fonds extérieurs à l’Etat.
+a.
+b.
+
+le corps enseignant ;
+le personnel administratif et technique ;
+
+419.11
+c.
 2
+
+L. Haute école pédagogique
+
+les collaborateurs engagés sur des fonds extérieurs à l’Etat.
+
 Participent en outre à l’enseignement des intervenants extérieurs, dont le règlement précise les conditions d’engagement.
+
 Art. 36
 Application de la loi sur le personnel de l'Etat de Vaud
 1
@@ -522,7 +595,7 @@ Evaluation
 Le personnel administratif et technique de la HEP est évalué régulièrement, conformément aux dispositions de la LPers A.
 2
 
-L'évaluation du corps enseignant fait l'objet d'une procédure particulière, définie par le règlement B. Le renouvellement
+L'évaluation du corps enseignant fait l'objet d'une procédure particulière, définie par le règlement A. Le renouvellement
 périodique des contrats d'engagement des membres du corps enseignant est précédé d'une évaluation de l'activité de ces
 derniers. Le RHEP en définit les modalités.
 3
@@ -536,10 +609,6 @@ Le personnel de la HEP peut constituer une commission du personnel au sens de la
 2
 
 Les membres du Comité de direction ne participent pas à son élection.
-
-419.11
-
-L. Haute école pédagogique
 
 SECTION II
 
@@ -596,6 +665,10 @@ domaine de compétences.
 
 Il participe à la réalisation de mandats et assume des responsabilités et charges nécessaires au fonctionnement de la HEP.
 
+419.11
+
+Haute école pédagogique
+
 Art. 44
 Chargé d'enseignement
 1
@@ -638,10 +711,6 @@ de l'année académique.
 
 L'évaluation avant la fin de la période probatoire fait l'objet d'une procédure fixée par le RHEP A.
 
-419.11
-
-Haute école pédagogique
-
 Art. 48
 Assistant
 1
@@ -657,46 +726,60 @@ Le Comité de direction peut, notamment en application de l'article 7 de la pré
 matière de taux d'activité et de durée des engagements.
 
 Chapitre VIII
+Art. 49
 
 Etudiants
 
-Art. 49
-
 Admission
 a) Enseignement aux degrés préscolaire et primaire
+
 1
+
 Sont admissibles à la formation menant à l’enseignement aux degrés préscolaire et primaire les personnes qui possèdent
 une maturité gymnasiale, un titre dont les exigences sont équivalentes ou un Bachelor délivré par une haute école.
 2
 
 Le règlement Afixe les conditions particulières.
 
-b) Enseignement au degré secondaire I
 Art. 50
+
+b) Enseignement au degré secondaire I
+
 1
+
 Sont admissibles à la formation menant à l’enseignement au degré secondaire I les titulaires d’un Bachelor d’une haute
 école.
 2
 
 Le règlement Afixe les conditions particulières.
 
-c) Enseignement au degré secondaire II
 Art. 51
+
+c) Enseignement au degré secondaire II
+
 1
+
 Sont admissibles à la formation menant au Diplôme d’enseignement pour le degré secondaire II les titulaires d’un Master
 d’une haute école.
 2
 
 Le règlement Afixe les conditions particulières.
 
-d) Enseignement spécialisé
 Art. 52
+
+d) Enseignement spécialisé
+
 1
+
 Sont admissibles à la formation menant à l’enseignement spécialisé les titulaires d’un diplôme pour l'enseignement délivré
 par une HEP ainsi que les titulaires d’un Bachelor délivré par une haute école, dans un domaine voisin.
 2
 
 Le règlement Afixe les conditions particulières.
+
+419.11
+
+L. Haute école pédagogique
 
 Art. 53
 Admission sur dossier
@@ -747,28 +830,24 @@ Chapitre IX
 Recours
 
 Art. 58
-Recours
+Recours 1
 1
-Les décisions du Comité de direction peuvent faire l’objet d’un recours auprès de la Commission de recours.
-
-419.11
-
-L. Haute école pédagogique
-
+Dans les 10 jours dès leur notification, les décisions du Comité de direction peuvent faire l'objet d'un recours auprès de la
+Commission de recours.
 2
 
-Le recours s’exerce par écrit, dans les dix jours qui suivent la communication de la décision.
+…
 
 3
 
-Il a un effet suspensif.
+…
 
 4
 
 Sont réservées les compétences du Tribunal de Prud’hommes de l’Administration cantonale.
 
 Art. 59
-Commission de recours
+Commission de recours 1
 1
 La Commission de recours est indépendante de la HEP.
 2
@@ -777,8 +856,7 @@ Elle est composée de quatre à six membres et d'un président, désignés par l
 
 3
 
-Les dispositions de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives Asont applicables par
-analogie à la procédure devant la Commission de recours.
+La loi sur la procédure administrative Aest applicable à la procédure devant la Commission de recours.
 
 Chapitre X
 
@@ -799,18 +877,24 @@ Abrogation
 1
 Le décret du 5 juillet 2005 instituant un régime transitoire pour la formation des enseignants à la Haute école pédagogique
 est abrogé.
+
+Haute école pédagogique
+
+419.11
+
 Art. 63
 Mise en vigueur
 1
 Le Conseil d’Etat est chargé de l’exécution de la présente loi. Il en publiera le texte conformément à l’article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d’arrêté, la date d’entrée en vigueur.
+Entrée en vigueur : 01.09.2008
+
+en vigueur
+Etat au 01.01.2009
 
 Tableau des modifications ( LHEP )
 
 419.11
-
-en vigueur
-Etat au 01.09.2008
 
 Loi sur la Haute école pédagogique (LHEP)
 
@@ -820,113 +904,140 @@ du 12.12.2007
 
 (RA/FAO 25.12.2007)
 
-modif. en
-
-(RA/FAO 11.11.2008)
-
 ev le 01.09.2008
 
 (RA/FAO 02.09.2008)
 
+modif. en
+
+(RA/FAO 11.11.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+
 bloc le 28.10.2008
+Actes liés
 Art.
 58
-58
-59
 
 Alinéa(s)
 1
-2-3
-3
+
+58
+59
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
+
+historique
+
+2-3
+
 Abrogation
+
+historique
+
+3
+
 Modification
 
-historique article
-historique article
-historique article
+historique
 
 419.11
 
 Tableau des commentaires (LHEP)
 
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur la Haute école pédagogique (LHEP)
 du 12.12.2007
+
 Art. 8 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 Comm. B : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
 Comm. C : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
-Comm. D : Actuellement Département de la formation, de la jeunesse et de la culture
+Comm. D : Actuellement Département des institutions et de la sécurité
 
 Art. 21 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 22 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 25 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 28 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 31 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
-Comm. B : Loi du 20.09.2005 sur les finances ( RSV 610.11)
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
+Comm. B : Loi du 20.09.2005 sur les finances (RSV 610.11)
 
 Art. 32 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 36 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
-Comm. B : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+Comm. B : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
+
 Comm. C : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. D : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
 
 Art. 37 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
-Comm. B : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
-
-en vigueur
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 38 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 40 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 46 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 47 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 49 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 50 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 51 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 52 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 53 lien vers article
-Comm. A : Ce règlement n'a pas encore été adopté par le Conseil d'Etat
+Comm. A : Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
+RSV 419.11.1)
 
 Art. 55 lien vers article
 Comm. A : Règlement du 23.11.2005 sur l'organisation de la Haute Ecole Pédagogique (RSV 419.11.1.2)
 
 Art. 59 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
