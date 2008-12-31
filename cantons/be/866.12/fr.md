@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101700/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -40,31 +40,29 @@ couples
 28 410 francs [Teneur du 29. 11.
 2006]
 
-Art. 2 [Teneur du 27. 10. 2004]
+Art. 2 [Teneur du 25. 2. 2009]
 Supplément pour enfants mineurs
-Le supplément pour enfants selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
+Le supplément pour enfants selon l’article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
 comme suit:
 a
-b
-c
 
 les deux premiers enfants,
 chacun
 
-9 480 francs [Teneur du 29. 11.
+9 780 francs
+
+b
 
 les troisième et quatrième
 enfants, chacun
 
-6 320 francs [Teneur du 29. 11.
+6 520 francs
+
+c
 
 les autres enfants, chacun
 
-3 160 francs [Teneur du 29. 11.
-
-2006]
-2006]
-2006]
+3 260 francs
 
 Art. 3
 Montant de fortune librement disponible
@@ -88,8 +86,8 @@ Le montant librement disponible selon l'article 7, 3e alinéa du décret sur les
 fixé à 3000 francs.
 Art. 5
 Abrogation d'un texte législatif
-
 L'arrêté du Conseil-exécutif du 30 octobre 1996 concernant les allocations spéciales en faveur des
+
 personnes de condition modeste; fixation des limites de revenu et du supplément pour enfants est abrogé
 et retiré du Recueil systématique des lois bernoises (RSB 866.12).
 Art. 6
@@ -113,3 +111,5 @@ ROB 03–10; en vigueur dès le 1. 1. 2003
 ROB 04–88; en vigueur dès le 1. 1. 2005
 29.11.2006 O
 ROB 07–16; en vigueur dès le 1. 1. 2007
+25.2.2009 O
+ROB 09–30; en vigueur dès le 1. 1. 2009
