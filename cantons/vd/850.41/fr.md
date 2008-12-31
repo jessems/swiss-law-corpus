@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.41"
 title: "LOI sur la protection des mineurs"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4ac47f27-3d3f-47ad-83ec-b30c2b4dab79/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/50a920b2-3b2d-4f13-bbce-0b9964c2dc4e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22756"
 format: "portal-html"
 ---
@@ -510,7 +510,7 @@ décrète
 
 - a. Un recours est ouvert auprès des autorités tutélaires au mineur capable de discernement ainsi qu'à tout intéressé, contre les décisions prises par le département en tant que surveillant, curateur ou gardien, en application des articles 21, 22 et 23 de la présente loi. L'article 109 LVCC est applicable par analogie. Le recours s'exerce auprès du président du Tribunal d'arrondissement lorsque le mandat de garde, de curatelle ou de surveillance émane de ce magistrat.
 - b. Un recours est ouvert au mineur capable de discernement ou à son représentant légal auprès du Tribunal des mineurs, en tant qu'autorité d'exécution, contre les décisions prises par le département dans le cadre des mandats qui lui sont confiés, conformément à la loi sur la juridiction pénale des mineurs.
-- c. Un recours est ouvert auprès de la Cour de droit administratif et public pour toutes les autres décisions prises par le département, conformément à la loi sur la juridiction et la procédure administratives.
+- c. Un recours est ouvert auprès du Tribunal cantonal pour toutes les autres décisions prises par le département, conformément à la loi sur la juridiction et la procédure administratives.
 
 ###### Art. 62 Sanctions[^55]
 
