@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/134813/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/134817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
+Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les mesures d'aide et d'intégration pour personnes handicapées
@@ -163,63 +163,6 @@ Art. 15 1
 
 …
 
-SECTION III
-
-INSERTION SOCIALE ET PROFESSIONNELLE
-
-Art. 16
-Organismes et mesures 1
-1
-Sont considérés comme organismes et mesures favorisant l'insertion sociale et professionnelle au sens de la présente loi :
-a. les ateliers protégés;
-b. les organismes en milieu ouvert;
-c. les mesures d'insertion en entreprise;
-d. les mesures d'insertion au sein des collectivités publiques ou des institutions subventionnées;
-e. les mesures favorisant la communication pour les personnes souffrant d'incapacité sensorielle.
-Art. 17
-Ateliers protégés
-1
-Les ateliers protégés et/ou d'occupation offrent des activités adaptées aux personnes majeures handicapées ou en grandes
-difficultés sociales ne pouvant pas trouver une place sur le marché libre du travail.
-2
-
-Ils sont soumis à l'autorisation du département conformément à l'article 24.
-
-Formation des handicapés
-
-850.61
-
-3
-
-L'Etat peut accorder son soutien financier pour des personnes majeures handicapées ou en grandes difficultés sociales
-ayant atteint l'âge de la retraite, selon des critères fixés dans le règlement.
-Art. 18
-Organisme en milieu ouvert
-1
-L'organisme en milieu ouvert est destiné à des personnes handicapées ou en grandes difficultés sociales et offre des
-prestations de nature à favoriser leur insertion sociale et professionnelle.
-Art. 19
-Mesures d'insertion en entreprise
-1
-Le département peut prendre des dispositions pour faciliter l'insertion dans une entreprise publique ou privée d'une
-personne handicapée qui n'a pas fait usage de son droit à la rente anticipée, conformément à la loi sur l'assurance vieillesse
-et survivants (LAVS) A, ou qui n'a pas atteint l'âge de la retraite.
-Art. 20
-Mesures dans le domaine du personnel
-1
-En sa qualité d'employeur, l'Etat utilise tous les moyens dont il dispose pour assurer des chances égales aux personnes
-handicapées. Il prend des mesures propres à mettre en oeuvre la présente loi dans les rapports de travail à tous les échelons,
-en particulier lors de l'engagement de son personnel.
-2
-
-A cet égard, il favorise en principe l'engagement de personnes handicapées lorsqu'elles présentent des qualifications
-égales à celles des autres candidats.
-Art. 21
-Subsidiarité
-1
-Ces mesures d'insertion sont subsidiaires aux mesures d'insertion professionnelle prévues par les lois fédérales ou
-cantonales.
-
 TITRE II
 
 ORGANISATION
@@ -239,6 +182,10 @@ Il assure la coordination entre les services et veille en particulier à :
 a. la cohérence de l'activité des différents services de l'administration cantonale dans le domaine des mesures
 d'aide et d'intégration pour personnes handicapées ou en grandes difficultés sociales;
 b. l'échange d'informations.
+
+Formation des handicapés
+
+850.61
 
 Art. 23
 Surveillance
@@ -273,10 +220,14 @@ ouvert qui prétendent aux subventions de l'Etat et/ou à l'octroi d'aides indiv
 2
 
 Pour être reconnus, ceux-ci doivent satisfaire aux exigences suivantes :
-a. remplir les conditions de la présente loi et avoir une activité répondant à un besoin;
-b. remplir les conditions d'octroi de subventions collectives de l'assurance-invalidité pour autant qu'ils
-ressortissent à la loi fédérale sur l'assurance-invalidité A;
-c. être titulaire d'une autorisation d'exploiter, à l'exception de l'organisme en milieu ouvert.
+a.
+b.
+c.
+
+remplir les conditions de la présente loi et avoir une activité répondant à un besoin ;
+remplir les conditions d'octroi de subventions collectives de l'assurance-invalidité pour autant qu'ils
+ressortissent à la loi fédérale sur l'assurance-invalidité ;
+être titulaire d'une autorisation d'exploiter, à l'exception de l'organisme en milieu ouvert.
 
 Art. 26
 Signalement à l'autorité tutélaire
@@ -284,10 +235,7 @@ Signalement à l'autorité tutélaire
 Le département signale à l'autorité tutélaire les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs
 pupilles bénéficiant de prestations prévues par la présente loi.
 
-850.61
 Chapitre II
-
-L. mesures personnes handicapées
 
 Surveillance
 
@@ -343,6 +291,10 @@ concernant leur mission et leur financement.
 Ils sont également tenus de communiquer au département, sans délai, tout changement de nature à modifier les
 subventions et/ou les termes d'une éventuelle convention passée avec l'Etat.
 
+850.61
+
+L. mesures personnes handicapées
+
 TITRE III
 
 MESURES FINANCIÈRES
@@ -383,11 +335,6 @@ Accords de collaboration et conventions
 1
 Le département peut passer des accords de collaboration et des conventions avec les fournisseurs de prestations pour
 personnes handicapées.
-
-Formation des handicapés
-
-850.61
-
 Art. 36
 Formes juridiques de l'institution spécialisée et de l'atelier protégé
 1
@@ -440,6 +387,11 @@ Calcul du prix journalier
 1
 Le département fixe, en concertation avec l'institution spécialisée qui prétend à une aide financière, le prix journalier de
 celle-ci.
+
+Formation des handicapés
+
+850.61
+
 2
 
 Pour calculer le prix journalier, il y a lieu de tenir compte des éléments suivants :
@@ -488,11 +440,6 @@ Montant
 Dans le calcul des subventions, le département tient notamment compte de la nature de l'institution spécialisée, de l'atelier
 protégé ou de l'organisme en milieu ouvert, de sa capacité financière, de la nature de l'investissement et du domicile des
 bénéficiaires.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 44
 Remboursement
 1
@@ -539,6 +486,10 @@ la contribution personnelle et/ou des frais annexes au placement.
 
 Le règlement Afixe les modalités.
 
+850.61
+
+L. mesures personnes handicapées
+
 Art. 49
 Héritiers
 1
@@ -560,7 +511,9 @@ L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montant
 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de la dette alimentaire.
 
 SECTION III
-Art. 51 1
+Art. 51
+
+1
 
 FINANCEMENT D'AUTRES MESURES
 …
@@ -586,11 +539,7 @@ Le règlement Aet, le cas échéant, des conventions en fixent les modalités.
 
 Le département peut prévoir le versement, par les bénéficiaires, d'une contribution personnelle.
 
-Formation des handicapés
-
 TITRE IV
-
-850.61
 
 RÉPARTITION DES CHARGES
 
@@ -616,7 +565,7 @@ La violation de l'article 39, alinéa 4, est punie d'une amende jusqu'à Fr. 5'0
 
 3
 
-La poursuite a lieu conformément à la loi sur les contraventions A.
+La poursuite a lieu conformément à la loi sur les contraventions.
 
 4
 
@@ -636,8 +585,13 @@ d. procéder à la fermeture des structures d'accueil qui n'ont pas requis l'aut
 e. ordonner, après avertissement, la fermeture des autres milieux d'accueil.
 2
 
-La décision entrée en force et prononcée en vertu de la lettre b est assimilée à un jugement exécutoire au sens de l'article
-80 de la loi fédérale sur la poursuite pour dettes et la faillite A.
+La décision entrée en force et prononcée en vertu de la lettre b est assimilée à un jugement exécutoire au sens de
+l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
+
+Formation des handicapés
+
+850.61
+
 Art. 57
 Prescription
 1
@@ -649,19 +603,21 @@ la dernière subvention ou aide individuelle a été versée.
 A l'égard des héritiers du bénéficiaire, l'obligation de remboursement se prescrit par une année à compter de la dévolution
 de la succession.
 Art. 58
-Opposition
+Réclamation 3
 1
-Toute personne requérant une aide financière ou une prestation peut faire opposition à la décision du département portant
-sur le montant de l'aide ou la nature de la prestation. L'opposition doit être écrite, brièvement motivée et adressée au
-département dans les 30 jours dès la communication de la décision attaquée.
+Toute personne requérant une aide financière ou une prestation peut former réclamation à l'encontre de la décision du
+département portant sur le montant de l'aide ou la nature de la prestation.
 2
 
-Après examen, le département notifie à l'intéressé une nouvelle décision motivée qui indique les voies de droit, en
-particulier l'autorité et le délai de recours.
+…
+
 Art. 59
-Recours 2
+Recours 2, 3
+1
+La loi sur la procédure administrative Aest applicable aux recours contre les décisions du département.
 2
-L'article 58 est réservé.
+
+…
 
 TITRE VI
 
@@ -684,10 +640,15 @@ Tableau des modifications ( LAIH )
 850.61
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 
 Loi sur les mesures d'aide et d'intégration pour personnes
 handicapées (LAIH)
+EMPL :
+03.02.2004 pm 7288
+
+du 10.02.2004
+
 (RA/FAO 2004 113)
 
 ev le 01.01.2006
@@ -695,7 +656,6 @@ ev le 01.01.2006
 1er débat :
 03.02.2004 pm 7360, 7361,
 7388
-Cote changée, anciennement 417.51
 
 2ème débat :
 10.02.2004 pm 7513, 7517
@@ -703,13 +663,17 @@ Cote changée, anciennement 417.51
 3ème débat :
 10.02.2004 pm 7517, 7518
 
-850.61-01
-
-modif. en
-
 (RA/FAO 07.02.2006)
 
 ev le 01.05.2006
+
+(RA/FAO 2004 113)
+
+Cote changée, anciennement 417.51
+
+850.61-01
+
+modif. en
 
 EMPL :
 10.01.2006 pm 6952
@@ -750,12 +714,6 @@ Introduction
 Modification
 Abrogation
 
-du 10.02.2004
-EMPL :
-03.02.2004 pm 7288
-
-(RA/FAO 2004 113)
-
 (RA/FAO 09.05.2006)
 
 bloc le 24.01.2006
@@ -776,18 +734,18 @@ modif. en
 
 (RA/FAO 29.06.2007)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2008
 
@@ -810,9 +768,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -823,15 +785,16 @@ Art.
 59
 
 Alinéa(s)
+
+En vigueur le
+
 2
 1
 2
 
-En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
+850.61-04
+
+modif. en
 
 Etat
 Modification
@@ -839,10 +802,133 @@ Abrogation
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 03.04.2009)
+
+historique
+historique
+historique
+historique
+
+ev le 01.10.2009
+
+(RA/FAO 29.05.2009)
+
+bloc le 17.03.2009
+Actes liés
+Art.
+T1, C2, S1
+T1, C2, S2
+T1, C2, S3
+T5
+6a
+6b
+6c
+6d
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+6e
+6f
+6g
+6h
+6i
+6j
+6k
+23
+24a
+24b
+24c
+24d
+24e
+24f
+25
+25
+25a
+27
+55
+55a
+55b
+55c
+56
+57
+60
+
+2b
+2 d-e
+2
+
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 850.61
 
@@ -854,51 +940,95 @@ lien vers acte en vigueur
 
 Loi sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH)
 du 10.02.2004
-Art. 3 lien vers article
+Art. 3
+
+lien vers article
+
 Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
 
-Art. 4 lien vers article
+Art. 4
+
+lien vers article
+
 Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
 
-Art. 8 lien vers article
+Art. 6j
+
+lien vers article
+
+Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+
+Art. 6k lien vers article
+Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+
+Art. 8
+
+lien vers article
+
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
+
+Art. 8
+
+lien vers article
+
+Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées ( RSV 850.61.1)
+
+Art. 19 lien vers article
+Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 19 lien vers article
 Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 24 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
-Art. 25 lien vers article
-Comm. A : Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
+Art. 24a lien vers article
+Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées ( RSV 850.61.1)
+
+Art. 24c lien vers article
+
+Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées ( RSV 850.61.1)
+
+Art. 24f lien vers article
+Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 27 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 39 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 40 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 48 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 53 lien vers article
 Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 417.51.1)
+d'intégration des personnes handicapées ( RSV 850.61.1)
 
 Art. 54 lien vers article
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
-Art. 55 lien vers article
+Art. 55a lien vers article
 Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
-Art. 56 lien vers article
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Art. 55b lien vers article
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+
+Art. 59 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+
+Art. 59 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
