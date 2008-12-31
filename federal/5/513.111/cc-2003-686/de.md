@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Verordnung des VBS vom 28. November 2003 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 513.111
 
 (VOA-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2008)
+vom 28. November 2003 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 9 Absatz 2 der Verordnung der Bundesversammlung
@@ -39,7 +39,7 @@ die Bezeichnung und Nummer der Formation;
 
 b.
 
-der Formationstyp;
+…3
 
 c.
 
@@ -67,38 +67,40 @@ Art. 3
 
 Besondere Unterstellungen
 
-Die besonderen Unterstellungen von Truppenkörpern und Formationen in den
-Bereichen Ausbildung und personelle Angelegenheiten werden im Anhang 3 festgelegt.
-Art. 4
-
-Vollzug
-
-Der Chef der Armee vollzieht diese Verordnung.
+Die besonderen Unterstellungen von Truppenkörpern und Formationen in den Bereichen Ausbildung und personelle Angelegenheiten werden im Anhang 3 festgelegt.
 
 AS 2003 4737
 1
 SR 513.1
 2
 SR 513.11
+3
+Aufgehoben durch Ziff. I der V des VBS vom 1. Dez. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6451).
 
 1
 
 513.111
-Art. 5
+Art. 4
 
 Organisation der Armee
+
+Vollzug
+
+Der Chef der Armee vollzieht diese Verordnung.
+Art. 5
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
 
-die Verordnung des VBS vom 19. Dezember 19943 über die Organisation
+die Verordnung des VBS vom 19. Dezember 19944 über die Organisation
 der Armee;
 
 b.
 
-die Verordnung des VBS vom 9. Dezember 19944 über den Armeestab.
+die Verordnung des VBS vom 9. Dezember 19945 über den Armeestab.
 
 Art. 6
 
@@ -106,8 +108,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-3
 4
+5
 
 2
 
@@ -118,16 +120,16 @@ In der AS nicht veröffentlicht.
 Verordnung des VBS
 
 513.111
-Anhänge 1 und 25
+Anhänge 1 und 26
 (Art. 1 und 2)
-Anhang 36
+Anhang 37
 (Art. 3)
 
-5
 6
+7
 
 Diese Anhänge und ihre Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5385, 2005 5445, 2007 81 5255).
+(siehe AS 2004 5385, 2005 5445, 2007 81 5255, 2008 6451).
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
 (siehe AS 2004 5385).
 
