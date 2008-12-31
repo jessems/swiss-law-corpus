@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "222.55.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2003-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c8718da4-d94e-419d-b527-c3393d6d332f/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0b3d5630-97ef-4a0e-8404-3228d282a5a9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19106"
 format: "portal-html"
 ---
@@ -59,7 +59,7 @@ arrête
 
 ###### Art. 4 Durée[^6]
 
-<sup>1</sup> Les deux premières semaines des rapports de travail sont considérées comme temps d'essai. Après l'expiration du temps d'essai, le contrat est réputé conclu pour une durée indéterminée sauf accord contraire.
+<sup>1</sup> Le premier mois des rapports de travail est considéré comme temps d'essai. Après l'expiration du temps d'essai, le contrat est réputé conclu pour une durée indéterminée sauf accord contraire.
 
 ###### Art. 5 Délai de résiliation
 
@@ -112,11 +112,11 @@ arrête
 
 <sup>3</sup> Un décompte précis et écrit des heures de travail est établi par l'employeur.
 
-###### Art. 13 Travail supplémentaire[^8]
+###### Art. 13 Heures supplémentaires[^8]
 
 <sup>1</sup> A la demande de l'employeur, le travailleur doit prêter son aide dans les cas urgents, notamment pour la rentrée des récoltes et les soins au bétail pendant la nuit.
 
-<sup>2</sup> L'employeur peut, avec l'accord du travailleur, compenser les heures de travail supplémentaires par un congé d'une durée majorée de 25 %, qui doit être accordé dans une période de trois mois. Le travail supplémentaire non compensé donne droit au salaire normal majoré d'un quart.
+<sup>2</sup> L'employeur doit compenser les heures de travail supplémentaires par le versement du salaire majoré d'un quart ou, avec l'accord du travailleur, par un congé de mêmedurée qui doit être accordé dans une période de trois mois. Le travailleur ne peut pas renoncer par avance à l'une ou l'autre formede compensation des heures supplémentaires.
 
 <sup>3</sup> L'employeur doit tenir un décompte précis et écrit des heures supplémentaires.
 
@@ -144,7 +144,7 @@ arrête
 
 <sup>2</sup> L'employeur libère le travailleur, dans toute la mesure compatible avec la bonne marche de l'entreprise, pour l'accès aux cours et conférences ayant un caractère professionnel. Si ces manifestations n'ont pas un caractère professionnel, les heures de travail perdues peuvent être remplacées en dehors de l'horaire normal de travail.
 
-<sup>3</sup> Les jours fériés légaux assimilés aux dimanches sont : le 1er janvier (Nouvel-An), le Vendredi-Saint, le lundi de Pâques, l'Ascension, le 1er août, le lundi du Jeûne fédéral et Noël.
+<sup>3</sup> Les jours fériés légaux assimilés aux dimanches sont : le 1er janvier (Nouvel-An), le 2 janvier, le Vendredi-Saint, le lundi de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûne fédéral et Noël.
 
 # Section VI Vacances
 
@@ -158,13 +158,13 @@ arrête
 
 ###### Art. 18 Salaire[^10] – a) En général
 
-<sup>1</sup> Les parties fixent le salaire avant l'entrée en service ou avant la fin du temps d'essai. Il est fixé au minimum à Fr. 3'000.- brut par mois pour le personnel au bénéfice d'un salaire mensualisé.
+<sup>1</sup> Les parties fixent le salaire avant l'entrée en service ou avant la fin du temps d'essai. Il est fixé au minimum à Fr. 3'300.– brut par mois dès le 1er janvier 2009.
 
-<sup>2</sup> Le salaire minimal indiqué ci-dessus doit être adapté en début de chaque année civile à l'indice suisse des prix à la consommation du mois d'octobre précédent (indice de référence octobre 2002 = 100). Le calcul du renchérissement interviendra pour la première fois au 1er janvier 2004.
+<sup>2</sup> Le salaire minimal indiqué ci-dessus doit être adapté en début de chaque année civile à l'indice suisse des prix à la consommation du mois d'octobre précédent (indice de référence octobre 2002 = 100). Le calcul du renchérissement interviendra pour la première fois au 1er janvier 2010.
 
 <sup>3</sup> Les jours fériés légaux sont payés pour les travailleurs rétribués à l'heure. Pour les travailleurs au bénéfice d'un salaire mensualisé, ils sont accordés ou compensés par une journée de congé dans un délai de 8 semaines. Ils peuvent également, avec l'accord du travailleur, être payés. L'article 14 demeure réservé. Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur l'assurance-vieillesse et survivants[^11] .
 
-<sup>4</sup> Le salaire mensuel est versé au plus tard le 15 du mois suivant et, en cas de résiliation du contrat de travail, à la fin des rapports de service. Dans la mesure du travail déjà exécuté, l'employeur accorde au travailleur dans le besoin les avances qu'il peut raisonnablement faire.
+<sup>4</sup> Le salaire est versé au plus tard le 15 du mois suivant et, en cas de résiliation du contrat de travail, à la fin des rapports de service. Dans la mesure du travail déjà exécuté, l'employeur accorde au travailleur dans le besoin les avances qu'il peut raisonnablement faire.
 
 <sup>5</sup> Un décompte est remis au travailleur.
 
