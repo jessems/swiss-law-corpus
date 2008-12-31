@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "328.210"
 title: "Verordnung zum Gesetz betreffend die öffentliche Zahnpflege"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/14389/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3447"
 format: "pdf"
 ---
@@ -35,34 +35,38 @@ Anspruchs gemäss § 2 des Zahnpflegegesetzes alle nicht mehr schulpflichtigen K
 Zur Benützung der Schulzahnklinik werden alle gemäss § 3 des
 Zahnpflegegesetzes berechtigten Kinder zugelassen, die oder deren Eltern beziehungsweise Erziehungsberechtigten in der Stadt Basel wohnen.
 3
-Die Schulzahnpflege der Kinder, die in den Landgemeinden wohnen,
-wird von den Gemeinden organisiert. Diese sind dabei im Rahmen des
-gesetzlichen Auftrages, insbesondere in der Tarifgestaltung, frei.
+Die Schulzahnpflege der Kinder, die in den Gemeinden Bettingen
+oder Riehen wohnen, wird von den Gemeinden organisiert. Diese sind
+dabei im Rahmen des gesetzlichen Auftrages, insbesondere in der Tarifgestaltung, frei.2)
 
 1)
+2)
 
 SG 328.200.
+§ 2 Abs. 3 geändert durch § 3 Ziff. 34 der ZuständigkeitsV vom
+9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 328.210
 
 Zahnhygiene
 
 Kommission für Zahnpflege
-§ 3. Die vom Regierungsrat auf seine Amtsdauer gewählte Kommission steht dem Gesundheitsdepartement2) für Fragen der öffentlichen
+§ 3.3) Die vom Regierungsrat auf seine Amtsdauer gewählte Kommission steht dem Gesundheitsdepartement3) für Fragen der öffentlichen
 Zahnpflege zur Verfügung. Sie ist namentlich bei der Erarbeitung von
 gesetzlichen Bestimmungen betreffend die öffentliche Zahnpflege anzuhören. Sie hat weiter zur Aufgabe, Wünsche und Anregungen zur
 Optimierung der sozialen Zahnpflege zuhanden der Klinikdirektion
-und des Gesundheitsdepartementes2) zu formulieren und entsprechend
+und des Gesundheitsdepartementes zu formulieren und entsprechend
 Antrag zu stellen.
 2
 Die Kommission setzt sich zusammen aus je zwei Vertreterinnen
 oder Vertretern der Basler Zahnärzteschaft, der Basler Schulen und
-der Landgemeinden, einer Vertreterin oder einem Vertreter der Basler
-Ärzteschaft sowie der Direktorin oder dem Direktor der Öffentlichen
-Zahnkliniken und einer vom Regierungsrat als Präsidentin oder Präsident bezeichneten Person. Das Sekretariat wird von einer Mitarbeiterin oder einem Mitarbeiter des Departementssekretariates betreut.
+der Gemeinden Bettingen und Riehen, einer Vertreterin oder einem
+Vertreter der Basler Ärzteschaft sowie der Direktorin oder dem Direktor der Öffentlichen Zahnkliniken und einer vom Regierungsrat als
+Präsidentin oder Präsident bezeichneten Person. Das Sekretariat wird
+von einer Mitarbeiterin oder einem Mitarbeiter des Generalsekretariates betreut.
 ii. behandlungstarife und reduktionen; weitere finanzielle
 bestimmungen
 Behandlungstarife
@@ -72,64 +76,78 @@ in Verträgen mit Drittzahlern nicht andere Taxen vereinbart sind.
 2
 Die Rechnungsstellung erfolgt für Kantonseinwohnerinnen und -einwohner und für Kinder, die oder deren Eltern beziehungsweise Erziehungsberechtigten in der Stadt Basel wohnen, zum jeweils geltenden
 UVG-Taxpunktwert.
+Reduktionsansprüche in der Volkszahnklinik
+§ 5.4) Auf den gemäss § 4 ermittelten Rechnungsbetrag werden je
+nach den entsprechenden Einkommens- und Vermögensverhältnissen
+der Patientin oder des Patienten Reduktionen gewährt.
+2
+Für die Höhe der Reduktion massgebend ist die gemäss dem Gesetz
+über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom
+15. November 1989 und der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008 anwendbare Anspruchsgruppe für Beiträge an die Krankenversicherungsprämien.
 
-2)
+3)
+
+§ 3 Abs. 1: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
+«Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6.
+2005 (wirksam seit 1. 7. 2005); Abs. 2 geändert durch § 3 Ziff. 34 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
+153.110).
+4)
+§ 5: Abs. 2, 3 und 4 in der Fassung von Abschn. VIII des RRB vom 25. 11. 2008
+(wirksam seit 1. 1. 2009).
 
 2
-
-§ 3: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
-(wirksam seit 1. 7. 2005).
 
 Zahnpflege: V
 
 328.210
 
-Reduktionsansprüche in der Volkszahnklinik
-§ 5. Auf den gemäss § 4 ermittelten Rechnungsbetrag werden je nach
-den entsprechenden Einkommens- und Vermögensverhältnissen der
-Patientin oder des Patienten Reduktionen gewährt.
-2
-Die Reduktionen auf zahnärztliche Leistungen (Material ist nicht reduktionsberechtigt) betragen:
-a) Gruppe (Einkommensgruppe) 1: . . . . . . . . . . . . . . . . . . . . . 10%;
-b) Gruppe (Einkommensgruppe) 2: . . . . . . . . . . . . . . . . . . . . . 25%;
-c) Gruppe (Einkommensgruppe) 3: . . . . . . . . . . . . . . . . . . . . . 45%;
-d) Gruppe (Einkommensgruppe) 4: . . . . . . . . . . . . . . . . . . . . . 65%.
 3
+
+Die Reduktionen auf zahnärztliche Leistungen (Material ist nicht reduktionsberechtigt) betragen:
+a) Anspruchsgruppen 1 und 2 . . . . . . . . . . . . . . . . . . . . . 65%
+b) Anspruchsgruppen 3, 4 und 5 . . . . . . . . . . . . . . . . . . . 45%
+c) Anspruchsgruppen 6, 7, 8 und 9 . . . . . . . . . . . . . . . . . 25%
+d) Anspruchsgruppen 10, 11 und 12 . . . . . . . . . . . . . . . . 10%
+e) Anspruchgruppe 13 und grösser . . . . . . . . . . . . . . . . keine
+Reduktion
+4
 Die Reduktionen auf zahntechnische Leistungen (Material ist nicht
 reduktionsberechtigt) betragen:
-a) Gruppe (Einkommensgruppe) 1: . . . . . . . . . . . . . . . . . . . . . 10%;
-b) Gruppe (Einkommensgruppe) 2: . . . . . . . . . . . . . . . . . . . . . 30%;
-c) Gruppe (Einkommensgruppe) 3: . . . . . . . . . . . . . . . . . . . . . 40%;
-d) Gruppe (Einkommensgruppe) 4: . . . . . . . . . . . . . . . . . . . . . 40%.
-4
-Die Zuordnung zu den Einkommensgruppen richtet sich nach den
-für die Prämienverbilligung geltenden Vorschriften gemäss den §§ 18–
-20 des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt
-(GKV) vom 15. November 1989 und den §§ 18 und 20–25 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO)
-vom 7. November 1995.
+a) Anspruchsgruppen 1 und 2 . . . . . . . . . . . . . . . . . . . . . 40%
+b) Anspruchsgruppen 3, 4 und 5 . . . . . . . . . . . . . . . . . . . 40%
+c) Anspruchsgruppen 6, 7, 8 und 9 . . . . . . . . . . . . . . . . . 30%
+d) Anspruchsgruppen 10, 11 und 12 . . . . . . . . . . . . . . . . 10%
+e) Anspruchgruppe 13 und grösser . . . . . . . . . . . . . . . . keine
+Reduktion
 Reduktionsansprüche in der Schulzahnklinik
-§ 6. Auf den gemäss § 4 ermittelten Rechnungsbetrag werden je nach
-den Einkommens- und Vermögensverhältnissen der Eltern oder der
-Erziehungsberechtigten Reduktionen gewährt.
+§ 6.5) Auf den gemäss § 4 ermittelten Rechnungsbetrag werden je
+nach den Einkommens- und Vermögensverhältnissen der Eltern oder
+der Erziehungsberechtigten Reduktionen gewährt.
 2
+Für die Höhe der Reduktion massgebend ist die gemäss dem Gesetz
+über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom
+15. November 1989 und der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008 anwendbare Anspruchsgruppe für Beiträge an die Krankenversicherungsprämien.
+3
 Die Reduktionen auf zahnärztliche und zahntechnische Leistungen
 (Material ist nicht reduktionsberechtigt) betragen:
-a) Gruppe (Einkommensgruppe) 1: . . . . . . . . . . . . . . . . . . . . . 20%;
-b) Gruppe (Einkommensgruppe) 2: . . . . . . . . . . . . . . . . . . . . . 40%;
-c) Gruppe (Einkommensgruppe) 3: . . . . . . . . . . . . . . . . . . . . . 60%;
-d) Gruppe (Einkommensgruppe) 4: . . . . . . . . . . . . . . . . . . . . . 80%.
-3
-Die Zuordnung zu den Einkommensgruppen richtet sich nach den
-für die Prämienverbilligung geltenden Vorschriften gemäss den §§ 18–
-20 des Gesetzes über die Krankenversicherung im Kanton Basel-Stadt
-(GKV) vom 15. November 1989 und den §§ 18 und 20–25 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO)
-vom 7. November 1995.
+a) Anspruchsgruppen 1 und 2 . . . . . . . . . . . . . . . . . . . . . 80%
+b) Anspruchsgruppen 3, 4 und 5 . . . . . . . . . . . . . . . . . . . 60%
+c) Anspruchsgruppen 6, 7, 8 und 9 . . . . . . . . . . . . . . . . . 40%
+d) Anspruchsgruppen 10, 11 und12 . . . . . . . . . . . . . . . . 20%
+e) Anspruchgruppe 13 und grösser . . . . . . . . . . . . . . . . keine
+Reduktion
 4
 Für die Gewährung von Reduktionen ist vor Behandlungsbeginn der
-Nachweis der entsprechenden Gruppenzugehörigkeit zu erbringen.
+Nachweis über die Einteilung in die entsprechende Anspruchsgruppe
+gemäss Abs. 2 zu erbringen.
+
+5)
+
+§ 6: Abs. 2, 3 und 4 in der Fassung von Abschn. VIII des RRB vom 25. 11. 2008
+(wirksam seit 1. 1. 2009).
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 328.210
 
@@ -184,7 +202,7 @@ stellen.
 Die Direktion ist berechtigt, Anzahlungen zu verlangen.
 3
 Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
-in § 14 b der Verordnung zum Verwaltungsgebührengesetz.3)
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz.6)
 Härtefälle
 § 11. Der Direktorin oder dem Direktor steht das Recht zu, in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlass zu gewähren.
 2
@@ -202,12 +220,12 @@ Zähne im neunten Altersjahr;
 d) Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
 e) zwei Bissflügelaufnahmen bis zur Schulentlassung.
 
-3)
+6)
 
 § 10 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 328.210
 
@@ -228,10 +246,11 @@ in einer Unfallbehandlung befinden, können die Behandlung auch
 und in deren Rahmen die Schulzahnklinik für andere Dienstleistungen
 in Anspruch nehmen.
 4
-Bei Wohnsitzwechsel in eine der Landgemeinden können bereits angefangene kieferorthopädische oder unfallbedingte Behandlungen auf
-Wunsch und im Einverständnis mit der betreffenden Gemeinde in der
-Schulzahnklinik Basel zu Ende geführt werden. Die Landgemeinden
-können allfällige Reduktionen gemäss ihren Vorschriften gewähren.
+Bei Wohnsitzwechsel in eine der Gemeinden Bettingen oder Riehen
+können bereits angefangene kieferorthopädische oder unfallbedingte
+Behandlungen auf Wunsch und im Einverständnis mit der betreffenden Gemeinde in der Schulzahnklinik Basel zu Ende geführt werden.
+Die Gemeinden Bettingen und Riehen können allfällige Reduktionen
+gemäss ihren Vorschriften gewähren.7)
 5
 Wird der Wohnsitz nach ausserhalb des Kantons verlegt, kann eine
 angefangene Behandlung ebenfalls zu Ende geführt werden. In diesen
@@ -251,7 +270,12 @@ Kontrollsitzungen
 Betreuung ihres Kindes die Schulzahnklinik wählen, sind verpflichtet,
 ihr Kind jährlich in der Klinik untersuchen zu lassen.
 
+7)
+
 6
+
+§ 13 Abs. 4 geändert durch § 3 Ziff. 34 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 Zahnpflege: V
 
@@ -270,11 +294,11 @@ Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung)
 vom 1. Februar 1994 aufgehoben
 2
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der Änderung des Zahnpflegegesetzes vom 5. Dezember 2001 am 1. Januar
-2002 wirksam.4)
+2002 wirksam.8)
 
-4)
+8)
 
 Publiziert am 26. 1. 2002.
 
 7
-1. 1. 2007 75
+1. 1. 2009 81
