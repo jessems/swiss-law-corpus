@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105306/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 842.6
 2
@@ -104,8 +104,8 @@ Die massgebenden Prämien werden verbilligt, soweit sie einen vom
 Regierungsrat festgelegten Prozentsatz des massgebenden Einkommens
 übersteigen. Das massgebende Einkommen entspricht der Summe aus dem
 Reineinkommen und 10 % des Reinvermögens, wobei allfällig abgezogene
-Beiträge an die gebundene Selbstvorsorge (Säule 3a) hinzugerechnet, der
-Kinderabzug dagegen abgezogen werden.
+Beiträge an die gebundene Selbstvorsorge (Säule 3a) hinzugerechnet, ein
+Kinderabzug von 8’500 Franken pro Kind dagegen abgezogen wird.2)
 2
 Massgebend für die Berechnung der Prämienverbilligung sind die
 Steuerfaktoren der rechtskräftigen Veranlagung der vorletzten Steuerperiode
@@ -113,28 +113,29 @@ beziehungsweise der letzten Steuerperiode für neu zugezogene Personen.
 3
 Der Regierungsrat kann die Auszahlung von minimalen Prämienbeiträgen ausschliessen und Obergrenzen für das massgebende Einkommen festlegen, ab denen nur noch ein reduzierter oder kein Anspruch mehr auf
 Prämienverbilligung besteht.
-§ 6bis 2)
+§ 6bis 3)
 Berechnung des Anspruchs von Personen im Sinne von Art. 65a KVG
 1
 Die anspruchsberechtigte Person im Kanton Zug und ihre Familienangehörigen im Ausland haben einen Gesamtanspruch auf Prämienverbilligung.
 2
 Die Berechnung des Gesamtanspruchs erfolgt grundsätzlich nach den
 allgemeinen Vorschriften dieses Gesetzes. Für die Anrechnung der Prämien
-der Familienangehörigen und für die Ermittlung der Einkommen und Vermögen von Personen im Ausland gelten sinngemäss die Bestimmungen der Prämienverbilligung des Bundes für Personen im Ausland3). Wird das effektive
+der Familienangehörigen und für die Ermittlung der Einkommen und Vermögen von Personen im Ausland gelten sinngemäss die Bestimmungen der Prämienverbilligung des Bundes für Personen im Ausland4). Wird das effektive
 Vermögen nicht nachgewiesen, kann ermessensweise ein hypothetisches Vermögen zugrunde gelegt werden.
 3
 Die Auszahlung erfolgt an die anspruchsberechtigte Person in der
 Schweiz.
-
 Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
+Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 996); in Kraft am 1. Jan. 2009.
 3)
+Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
+4)
 SR 832.112.5
 1)
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 842.6
 § 6ter 1)
@@ -167,7 +168,7 @@ Frauen, welche Mutterschaftsbeiträge gemäss dem Gesetz über die Ausrichtung k
 Kinder und junge Erwachsene in Ausbildung
 1
 Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern
-einen Gesamtanspruch auf Prämienverbilligung, sofern für sie ein Kinderabzug gewährt wird.
+einen Gesamtanspruch auf Prämienverbilligung, sofern für sie in der massgebenden Steuerveranlagung ein Kinderabzug gewährt wird.5)
 2
 Steht mehreren Personen ein Gesamtanspruch zu, so wird für Kinder und
 junge Erwachsene in Ausbildung mindestens die Hälfte der für sie massgebenden Prämie verbilligt. Beträgt der gemäss § 6 berechnete Gesamtanspruch
@@ -178,6 +179,8 @@ Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 200
 BGS 861.4
 4)
 BGS 826.25
+5)
+Fassung gemäss Änderung vom 29. Mai 2008 (GS 29, 996); in Kraft am 1. Jan. 2009.
 1)
 2)
 
@@ -220,7 +223,7 @@ Fassung gemäss Änderung vom 30. Nov. 2006 (GS 29, 55); in Kraft am 1. Jan. 200
 BGS 632.1
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 842.6
 2
@@ -228,8 +231,7 @@ Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Versi
 einzureichen.
 3
 Alle Personen, die mit dem Vollzug dieses Gesetzes betraut sind, haben
-über ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 50 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung ist sinngemäss
-anwendbar.
+über ihre Wahrnehmungen Verschwiegenheit zu bewahren.
 
 § 10
 Bescheinigung
@@ -260,7 +262,9 @@ Vorprüfung des Gesuches
 Die zuständige Gemeindestelle prüft die eingereichten Gesuche auf
 Vollständigkeit, kontrolliert die Richtigkeit der Personalien und veranlasst die
 notwendigen Ergänzungen und zusätzlichen Abklärungen.
-
+2
+Sie leitet die geprüften und allenfalls ergänzten Gesuche mit den nötigen
+Hinweisen an die Ausgleichskasse weiter.
 1)
 
 6
@@ -268,10 +272,6 @@ notwendigen Ergänzungen und zusätzlichen Abklärungen.
 Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 191); in Kraft am 1. Jan. 2005.
 
 842.6
-2
-Sie leitet die geprüften und allenfalls ergänzten Gesuche mit den nötigen
-Hinweisen an die Ausgleichskasse weiter.
-
 § 13
 Ergänzende Abklärungen durch die Ausgleichskasse
 1
@@ -281,6 +281,7 @@ Gesuchsteller nicht innert angesetzter Frist eingereicht, so ist der Anspruch
 verwirkt.
 2
 Die Ausgleichskasse hat bei Fristansetzung ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen.
+
 § 14
 Entscheid
 1
@@ -290,6 +291,7 @@ Bei Gutheissung des Gesuchs teilt sie den anspruchsberechtigten Personen die Hö
 gleichzeitig den Krankenversicherern, der zuständigen Gemeindestelle sowie
 allfälligen Dritten, welche die Rückerstattung von bevorschussten Prämien
 beansprucht haben, die bevorstehende Auszahlung an.
+
 § 15
 Auszahlung durch die Ausgleichskasse
 1
@@ -308,7 +310,7 @@ Die Versicherer bringen die Prämienbeiträge von den Prämien des laufenden Jah
 Die Versicherer weisen die Prämienverbilligung gegenüber den anspruchsberechtigten versicherten Personen im Einzelfall aus. Sie haben der
 Ausgleichskasse über die Verwendung der Prämienbeiträge Rechenschaft abzulegen. Diese kann besondere Kontrollen anordnen.
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 842.6
 § 17
@@ -358,7 +360,7 @@ Mit diesem Gesetz werden die §§ 18 und 19 des Einführungsgesetzes zum
 Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November
 19701) aufgehoben.
 § 22
-Änderung bisherigen Rechts
+Änderung bisherigen Rechts2)
 § 23
 Inkrafttreten und Vollzug
 Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
@@ -371,4 +373,4 @@ GS 20, 125
 GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
