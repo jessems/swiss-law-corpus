@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordonnance du 26 novembre 2003 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 3, 102, al. 1bis, et 150, al. 1, de la loi du 3 février 1995 sur l’armée
@@ -258,7 +258,7 @@ Appendice10
 10
 
 Cet appendice et ses modifications ne sont pas publiés dans le RO (voir RO 2004 5047,
-2005 5253, 2007 79 5253).
+2005 5253, 2007 79 5253, 2008 6449).
 
 5
 

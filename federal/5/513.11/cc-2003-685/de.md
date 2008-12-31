@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2008)
+vom 26. November 2003 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 3, 102 Absatz 1bis und 150 Absatz 1
@@ -249,4 +249,4 @@ Anhang10
 4
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5047, 2005 5253, 2007 79 5253).
+(siehe AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449).
