@@ -5,24 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/121"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 18 décembre 2002 sur la prévention du blanchiment d'argent et du financement du terrorisme dans le domaine des banques, des négociants en valeurs mobilières et des placements collectifs (Ordonnance 1 de la FINMA sur le blanchiment d'argent, OBA-FINMA 1)"
 short: "OBA-FINMA"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20080701-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/121/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-121-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-de la Commission fédérale des banques
-en matière de lutte contre le blanchiment d’argent
-et le financement du terrorisme
-
 955.022
+Ordonnance
+de l’Autorité fédérale de surveillance des marchés
+financiers sur la prévention du blanchiment d’argent
+et du financement du terrorisme dans le domaine
+des banques, des négociants en valeurs mobilières
+et des placements collectifs
+(Ordonnance 1 de la FINMA sur le blanchiment d’argent, OBAFINMA 1)1
+du 18 décembre 2002 (Etat le 1er janvier 2009)
 
-(Ordonnance de la CFB sur le blanchiment d’argent, OBA-CFB)1
-du 18 décembre 2002 (Etat le 1er juillet 2008)
-
-La Commission fédérale des banques,
-vu les art. 16, al. 1, et 41 de la loi du 10 octobre 1997 sur le blanchiment d’argent
-(LBA)2,
+L’Autorité fédérale de surveillance des marchés financiers (FINMA), 2
+vu l’art. 17 de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)3, 4
 arrête:
 
 Chapitre 1
@@ -44,6 +43,28 @@ plus hauts organes des entreprises étatiques d’importance nationale;
 2. les entreprises et les personnes qui, de manière reconnaissable, sont
 proches des personnes précitées pour des raisons familiales ou personnelles ou pour des raisons d’affaires;
 
+RO 2003 554
+1
+Nouvelle teneur selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+2
+Nouvelle teneur selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+3
+RS 955.0
+4
+Nouvelle teneur selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+1
+
+955.022
+
+Blanchiment d'argent
+
 b.
 
 négociants professionnels de billets de banque: entreprises ou personnes
@@ -53,7 +74,7 @@ revenu importants;
 c.
 
 organisations terroristes: organisations criminelles au sens de l’art. 260ter du
-code pénal3;
+code pénal5;
 
 d.
 
@@ -61,38 +82,21 @@ sociétés de groupe: les sociétés qui, aux termes des prescriptions en matiè
 de fonds propres, sont comprises dans le périmètre de consolidation d’un
 intermédiaire financier au sens de l’art. 2, al. 1.
 
-RO 2003 554
-1
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-2
-RS 955.0
-3
-RS 311.0
-
-1
-
-955.022
-Art. 24
-
-Blanchiment d'argent
+Art. 26
 
 Champ d’application
 
 1 La présente ordonnance s’applique aux intermédiaires financiers au sens de l’art. 2,
 
 al. 2, let. a, b, bbis et d, LBA.
-2 La Commission fédérale des banques (ci-après: commission des banques) tient
-
-compte, dans l’application de la présente ordonnance, notamment aux intermédiaires
-financiers au sens de l’art. 2, al. 2, let. b et bbis, LBA, des particularités liées à leurs
-activités.
-3 La commission des banques rend publique sa pratique en la matière.
+2 La FINMA7 tient compte, dans l’application de la présente ordonnance, notamment aux intermédiaires financiers au sens de l’art. 2, al. 2, let. b et bbis, LBA, des
+particularités liées à leurs activités.
+3 La FINMA rend publique sa pratique en la matière.
 4 Une société suisse appartenant au même groupe qu’un intermédiaire financier au
 
-sens de l’al. 1 peut, à sa requête, être assujettie à la surveillance de la commission
-des banques en ce qui concerne l’observation des obligations résultant de la présente
-ordonnance, dans la mesure où:
+sens de l’al. 1 peut, à sa requête, être assujettie à la surveillance de la FINMA en ce
+qui concerne l’observation des obligations résultant de la présente ordonnance, dans
+la mesure où:
 a.
 
 elle exerce une activité financière au sens de l’art. 2, al. 3, LBA;
@@ -103,8 +107,7 @@ elle satisfait aux conditions de l’art. 14, al. 2, LBA;
 
 c.
 
-elle reconnaît que la commission des banques est habilitée à prononcer à son
-égard des mesures au sens des art. 19 et 20 LBA;
+elle reconnaît que la FINMA est habilitée à prononcer à son égard des mesures au sens des art. 19 et 20 LBA;
 
 d.
 
@@ -114,13 +117,36 @@ et s’emploiera à la faire appliquer;
 e.
 
 le groupe garantit qu’il chargera ses réviseurs externes de contrôler que la
-présente ordonnance est respectée et de se déterminer à ce sujet dans le rapport de révision du groupe, pour chacune des sociétés du groupe concernées
+présente ordonnance est respectée et de se déterminer à ce sujet dans le rapport d’audit8 du groupe, pour chacune des sociétés du groupe concernées
 prise séparément.
 
-5 La commission des banques publie une liste des sociétés de groupe dont elle assure
+5 La FINMA publie une liste des sociétés de groupe dont elle assure la surveillance
 
-la surveillance en vertu de l’al. 2.
+en vertu de l’al. 2.
+
+5
+6
+7
+
+8
+
+2
+
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle expression selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle expression selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613). Il a été tenu compte de cette modification dans tout le présent texte.
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
 Art. 3
+
+955.022
 
 Succursales et sociétés de groupe à l’étranger
 
@@ -129,11 +155,6 @@ Succursales et sociétés de groupe à l’étranger
 sociétés étrangères de son groupe déployant une activité dans le secteur financier se
 conforment aux principes suivants de la loi sur le blanchiment d’argent et de la
 présente ordonnance:
-
-4
-
-2
-
 a.
 
 l’interdiction d’accepter des valeurs patrimoniales provenant de crimes ou
@@ -156,22 +177,15 @@ e.
 
 l’identification de l’ayant droit économique;
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
 f.
 
 le recours à une approche fondée sur les risques;
 
 g.
 
-les devoirs de clarification spéciaux en cas de risques accrus.5
+les devoirs de clarification spéciaux en cas de risques accrus.9
 
-955.022
-
-2 Il informe la commission des banques:
+2 Il informe la FINMA:
 
 a.
 
@@ -205,7 +219,18 @@ abus d’autorité ou d’une gestion déloyale des intérêts publics.
 3 L’acceptation par négligence de valeurs patrimoniales provenant d’un crime peut
 
 remettre en question la garantie d’une activité irréprochable exigée de l’intermédiaire financier.
-Art. 56
+
+9
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+3
+
+955.022
+Art. 510
+
+Blanchiment d'argent
 
 Interdiction du financement du terrorisme et de relations d’affaires
 avec des organisations criminelles
@@ -214,7 +239,7 @@ L’intermédiaire financier ne doit entretenir aucune relation d’affaires ave
 entreprises ou des personnes dont il sait ou doit présumer qu’elles financent le
 terrorisme ou constituent une organisation criminelle, qu’elles sont membres d’une
 telle organisation ou qu’elles la soutiennent.
-Art. 5bis7
+Art. 5bis11
 
 Interdiction de relations d’affaires avec des banques fictives
 
@@ -222,23 +247,7 @@ L’intermédiaire financier ne doit entretenir aucune relation d’affaires ave
 banques qui n’ont pas de présence physique dans l’Etat selon le droit duquel elles
 sont organisées (banques fictives), à moins qu’elles ne fassent partie d’un groupe
 financier faisant l’objet d’une surveillance consolidée adéquate.
-5
-6
-7
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-3
-
-955.022
 Art. 6
-
-Blanchiment d'argent
 
 Relations avec des banques correspondantes
 
@@ -248,7 +257,7 @@ avec des banques correspondantes.
 2 L’intermédiaire financier qui effectue des opérations de banque correspondante
 
 pour un intermédiaire financier étranger s’assure de manière appropriée qu’il lui est
-interdit d’entrer en relations d’affaires avec des banques fictives.8
+interdit d’entrer en relations d’affaires avec des banques fictives.12
 
 Chapitre 3
 
@@ -264,6 +273,13 @@ ques et de risques de réputation accrus.
 2 Entrent notamment en considération, selon le domaine d’activité de l’intermédiaire
 
 financier, les critères suivants:
+
+10
+11
+12
+
+4
+
 a.
 
 le siège ou le domicile du cocontractant et de l’ayant droit économique ou
@@ -285,6 +301,14 @@ le type de prestations ou de produits sollicités;
 e.
 
 l’importance des valeurs patrimoniales remises;
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
 
 f.
 
@@ -294,11 +318,13 @@ g.
 
 le pays d’origine ou de destination de paiements fréquents.
 
+955.022
+
 3 Les relations d’affaires avec des personnes politiquement exposées de même que
 
 les relations d’affaires avec des intermédiaires financiers étrangers pour lesquels un
 intermédiaire financier suisse effectue des opérations de banque correspondante
-doivent être considérées dans tous les cas comme comportant des risques accrus.9
+doivent être considérées dans tous les cas comme comportant des risques accrus.13
 4 L’intermédiaire financier détermine les relations d’affaires comportant des risques
 
 accrus en vertu des al. 2 et 3 et les désigne comme telles pour l’usage interne.
@@ -309,21 +335,6 @@ Transactions présentant des risques accrus
 1 L’intermédiaire financier fixe des critères de détection des transactions présentant
 
 des risques juridiques et des risques de réputation accrus.
-
-8
-9
-
-4
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
-955.022
-
 2 Entrent notamment en considération, selon le domaine d’activité de l’intermédiaire
 
 financier, les critères suivants:
@@ -368,12 +379,22 @@ blanchiment d’argent et au financement du terrorisme auxquels il est exposé.
 
 a.
 
+13
+
 les organes de contrôle internes et les réviseurs externes du groupe disposent, en cas de besoin, d’un accès aux informations concernant les relations
 d’affaires de toutes les sociétés du groupe. Ni la constitution d’une banque
 de données centralisée des cocontractants et des ayants droit économiques au
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+5
+
+955.022
+
+Blanchiment d'argent
+
 niveau du groupe, ni l’accès centralisé des organes de contrôle internes du
 groupe aux banques de données locales n’est obligatoire;
-
 b.
 
 les sociétés du groupe mettent à la disposition des organes compétents du
@@ -383,27 +404,21 @@ groupe les informations nécessaires à la gestion globale des risques juridique
 
 aux cocontractants ou aux ayants droit économiques est, dans certains pays, exclu ou
 sérieusement entravé pour des motifs d’ordre juridique ou pratique, il en informe
-sans délai la commission des banques.
+sans délai la FINMA.
 4 L’intermédiaire financier qui fait partie d’un groupe financier suisse ou internatio-
 
 nal garantit aux organes de contrôle internes ou aux réviseurs externes du groupe
 l’accès, en cas de besoin, aux informations concernant des relations d’affaires
 déterminées, dans la mesure nécessaire à la gestion globale des risques juridiques et
 des risques de réputation.
-
-5
-
-955.022
 Art. 10
-
-Blanchiment d'argent
 
 Directives internes en matière de lutte contre le blanchiment
 
 1 L’intermédiaire financier émet des directives internes en matière de lutte contre le
 
 blanchiment d’argent et le financement du terrorisme et les communique aux
-conseillers à la clientèle ainsi qu’à tous les autres collaborateurs concernés.10
+conseillers à la clientèle ainsi qu’à tous les autres collaborateurs concernés.14
 2 Il y règle en particulier:
 
 a.
@@ -451,7 +466,19 @@ les montants limites selon les art. 7, al. 2, let. e et f, et 8, al. 2, let. a.
 3 Les directives doivent être émises par le conseil d’administration ou par la direc-
 
 tion à son plus haut niveau.
-Art. 1111
+
+14
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+Art. 1115
+
+955.022
 
 Intégrité et formation du personnel
 
@@ -460,22 +487,7 @@ personnel intègre et formé de manière adéquate. L’intermédiaire financier
 que le personnel soit sélectionné avec soin et que les conseillers à la clientèle et tous
 les autres collaborateurs concernés reçoivent une formation régulière; cette formation couvre les aspects essentiels pour eux de la lutte contre le blanchiment d’argent
 et le financement du terrorisme.
-
-10
-11
-
-6
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
-Art. 11bis12
-
-955.022
+Art. 11bis16
 
 Nouvelles technologies
 
@@ -509,27 +521,15 @@ direction pour la mise en oeuvre de la présente ordonnance, sans toutefois dég
 ceux-ci de leur responsabilité en la matière.
 2 Le service interne de lutte contre le blanchiment:
 
-a.13 prépare les directives internes en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
-b.14 surveille l’exécution des directives internes en matière de lutte contre le
-blanchiment d’argent et le financement du terrorisme en accord avec
-l’organe de révision interne, les réviseurs externes et les responsables des
-lignes hiérarchiques;
-c.15 planifie et surveille la formation interne en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
-d.
+a.17 prépare les directives internes en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
 
-12
-13
-14
 15
+16
+17
 
-définit les paramètres du système de surveillance des transactions visé à
-l’art. 12;
-
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
 Introduit par le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
 1er juillet 2008 (RO 2008 2017).
 Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
 1er juillet 2008 (RO 2008 2017).
@@ -539,6 +539,16 @@ Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur d
 955.022
 
 Blanchiment d'argent
+
+b. 18 surveille l’exécution des directives internes en matière de lutte contre le
+blanchiment d’argent et le financement du terrorisme en accord avec
+l’organe de révision interne, la société d’audit et les responsables des lignes
+hiérarchiques;
+c.19 planifie et surveille la formation interne en matière de lutte contre le blanchiment d’argent et le financement du terrorisme;
+d.
+
+définit les paramètres du système de surveillance des transactions visé à
+l’art. 12;
 
 e.
 
@@ -570,7 +580,7 @@ Chapitre 4
 
 Obligations de diligence générales
 
-Art. 1416
+Art. 1420
 
 Vérification de l’identité du cocontractant et identification de l’ayant
 droit économique
@@ -578,14 +588,33 @@ droit économique
 1 Les dispositions sur la vérification de l’identité des cocontractants et l’identifica-
 
 tion des ayants droit économiques de la Convention du 7 avril 2008 relative à l’obligation de diligence des banques (CDB 2008), conclue entre les banques et l’Association suisse des banquiers, sont applicables à tous les intermédiaires financiers.
-2 La commission des banques peut autoriser des intermédiaires financiers au sens de
+2 La FINMA peut autoriser des intermédiaires financiers au sens de l’art. 2, al. 2, let.
 
-l’art. 2, al. 2, let. b, bbis et d, LBA à appliquer en lieu et place de la CDB 2008
-d’autres normes d’autorégulation reconnues équivalentes.
+b, bbis et d, LBA à appliquer en lieu et place de la CDB 2008 d’autres normes
+d’autorégulation reconnues équivalentes.
 3 La violation de la CDB 2008 ou d’une norme d’autorégulation équivalente peut
 
 remettre en question la garantie d’une activité irréprochable exigée de l’intermédiaire financier.
-Art. 1517
+18
+
+19
+20
+
+8
+
+Nouvelle teneur selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation d’O
+arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+Art. 1521
+
+955.022
 
 Indication des donneurs d’ordre lors de virements
 
@@ -596,21 +625,6 @@ indique le nom, le numéro de compte et l’adresse du cocontractant donneur d�
 indiquer un numéro d’identification unique. L’adresse peut être remplacée par le lieu
 et la date de naissance du donneur d’ordre, par son numéro de client ou par son
 numéro d’identité national.
-
-16
-17
-
-8
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
-955.022
-
 2
 
 Pour les ordres de virement nationaux, l’intermédiaire financier peut se limiter à
@@ -646,11 +660,22 @@ permanence à ce qu’elles soient respectées.
 financier qui pratique le commerce de billets de banques de
 manière professionnelle élabore des directives à cet effet. Celles-ci doivent en principe être adoptées par la direction à son plus haut niveau.
 
+21
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+9
+
+955.022
+
+Blanchiment d'argent
+
 Chapitre 5
 
 Obligations de diligence accrues
 
-Art. 1718
+Art. 1722
 
 Clarifications complémentaires en cas de risques accrus
 
@@ -659,8 +684,6 @@ Clarifications complémentaires en cas de risques accrus
 tances, les clarifications complémentaires relatives aux relations ou transactions
 présentant des risques accrus.
 2 Selon les circonstances, il y a lieu d’établir notamment:
-
-18
 
 a.
 
@@ -678,15 +701,6 @@ c.
 d.
 
 si les versements entrants importants sont plausibles;
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-9
-
-955.022
-
-Blanchiment d'argent
 
 e.
 
@@ -722,6 +736,10 @@ Moyens de clarification
 
 1 Selon les circonstances, les clarifications comprennent notamment:
 
+22
+
+10
+
 a.
 
 la prise de renseignements écrits ou oraux auprès des cocontractants ou des
@@ -741,8 +759,14 @@ d.
 
 le cas échéant, des renseignements auprès de personnes dignes de confiance.
 
-2 Les clarifications sont effectuées dans le respect de la sphère privée des personnes
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
 
+Ordonnance de la CFB sur le blanchiment d'argent
+
+955.022
+
+2 Les clarifications sont effectuées dans le respect de la sphère privée des personnes
 concernées.
 3 L’intermédiaire financier vérifie si les résultats des clarifications sont plausibles et
 
@@ -769,13 +793,6 @@ c.
 il peut contrôler que les clarifications sont effectuées avec diligence.
 
 2 La sous-délégation par le mandataire est interdite.
-
-10
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
-955.022
-
 3 La documentation relative aux clarifications doit être déposée auprès de l’inter-
 
 médiaire financier lui-même.
@@ -814,18 +831,21 @@ de la mise en oeuvre, de la surveillance et de l’évaluation des contrôles r�
 
 tante et des structures comportant de nombreux niveaux hiérarchiques peuvent déléguer cette responsabilité à la direction d’une unité d’affaires.
 
+11
+
+955.022
+
 Chapitre 6
+
+Blanchiment d'argent
 
 Devoirs de documentation
 
-Art. 2319
+Art. 2323
 L’intermédiaire financier organise sa documentation de façon à être en mesure
 d’indiquer dans un délai raisonnable, documents à l’appui, aux autorités de poursuite
 pénale ou à d’autres autorités habilitées qui est le donneur d’ordre d’un virement
 sortant et si une entreprise ou personne:
-
-19
-
 a.
 
 est un cocontractant ou un ayant droit économique;
@@ -840,19 +860,10 @@ c.
 dispose d’une procuration durable sur un compte ou un dépôt, dans la
 mesure où celle-ci ne ressort pas déjà d’un registre officiel.
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-11
-
-955.022
-
-Blanchiment d'argent
-
 Chapitre 7
 Comportement en présence d’indices de blanchiment d’argent ou de
-financement du terrorisme20
-Art. 24 et 2521
+financement du terrorisme24
+Art. 24 et 2525
 Art. 26
 
 Comportement en l’absence de décision des autorités
@@ -872,8 +883,30 @@ d’argent ou de financement du terrorisme au sujet d’une relation d’affaire
 possède des indices fondant le soupçon que des valeurs patrimoniales proviennent
 d’un crime ou que des capitaux légaux sont utilisés à des fins criminelles, il peut
 faire usage de son droit de communication au sens de l’art. 305ter, al. 2, du code
-pénal22, et communiquer ces indices aux autorités de poursuite pénale et au Bureau
-de communication en matière de blanchiment d’argent.23
+pénal26, et communiquer ces indices aux autorités de poursuite pénale et au Bureau
+de communication en matière de blanchiment d’argent.27
+23
+24
+25
+26
+27
+
+12
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Abrogés par le ch. I de l’O de la CFB du 20 déc. 2007, avec effet au 1er juillet 2008
+(RO 2008 2017).
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+
+Ordonnance de la CFB sur le blanchiment d'argent
+
+955.022
+
 2 L’intermédiaire financier examine l’exercice de son droit de communication en
 particulier dans le cas de relations d’affaires comportant d’importantes valeurs
 patrimoniales. Il documente le résultat de cet examen.
@@ -886,35 +919,12 @@ Rupture de relations d’affaires douteuses
 
 sans procéder à une communication faute de disposer de soupçons fondés de blanchiment d’argent ou de financement du terrorisme, il ne peut autoriser le retrait
 d’importantes valeurs patrimoniales que sous une forme qui permette aux autorités
-de poursuite pénale, le cas échéant, d’en suivre la trace («paper trail»).24
+de poursuite pénale, le cas échéant, d’en suivre la trace («paper trail»).28
 2 L’intermédiaire financier ne doit pas rompre une relation d’affaires douteuse ni
 
 autoriser le retrait de montants importants lorsqu’il existe des signes concrets de
 l’imminence de mesures de sûreté d’une autorité.
-
-20
-21
-22
-23
-24
-
-12
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Abrogés par le ch. I de l’O de la CFB du 20 déc. 2007, avec effet au 1er juillet 2008
-(RO 2008 2017).
-RS 311.0
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
-1er juillet 2008 (RO 2008 2017).
-
-Ordonnance de la CFB sur le blanchiment d'argent
-
 Art. 29
-
-955.022
 
 Poursuite de relations d’affaires douteuses
 
@@ -923,22 +933,37 @@ est tenu de la maintenir sous surveillance stricte et de l’examiner à la lumi
 indices de blanchiment (annexe).
 Art. 30
 
-Information de la commission des banques
+Information de la FINMA
 
-L’intermédiaire financier informe la commission des banques des communications
-adressées au Bureau de communication qui concernent des relations d’affaires comportant d’importantes valeurs patrimoniales ou lorsqu’il y a lieu de penser, au vu des
-circonstances, que l’affaire ayant entraîné la communication aura des conséquences
-sur la réputation de l’intermédiaire financier ou sur celle de la place financière.
+L’intermédiaire financier informe la FINMA des communications adressées au
+Bureau de communication qui concernent des relations d’affaires comportant
+d’importantes valeurs patrimoniales ou lorsqu’il y a lieu de penser, au vu des circonstances, que l’affaire ayant entraîné la communication aura des conséquences sur
+la réputation de l’intermédiaire financier ou sur celle de la place financière.
 
 Chapitre 8
 
-Révision
+Audit29
 
 Art. 31
 Les réviseurs externes de l’intermédiaire financier ainsi que ceux des sociétés de
-groupe soumises à la surveillance de la commission des banques selon l’art. 2, al. 2,
-contrôlent que la présente ordonnance est respectée et se déterminent à ce sujet dans
-leur rapport de révision.
+groupe soumises à la surveillance de la FINMA selon l’art. 2, al. 2, contrôlent que la
+présente ordonnance est respectée et se déterminent à ce sujet dans leur rapport
+d’audit.
+
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 20 déc. 2007, en vigueur depuis le
+1er juillet 2008 (RO 2008 2017).
+Nouvelle expression selon le ch. I 4 de l’O de la FINMA du 20 nov. 2008 sur l’adaptation
+d’O arrêtées par les autorités à la loi sur la FINMA, en vigueur depuis le 1er janv. 2009
+(RO 2008 5613).
+
+13
+
+955.022
+
+Blanchiment d'argent
 
 Chapitre 9
 
@@ -950,7 +975,8 @@ Dispositions transitoires
 
 1 Les intermédiaires financiers doivent se conformer aux exigences des art. 3, 6 à 13,
 
-15 et 17 à 22 le 30 juin 2004 au plus tard. La commission des banques peut prolonger ce délai sur requête motivée.
+15 et 17 à 22 le 30 juin 2004 au plus tard. La FINMA peut prolonger ce délai sur
+requête motivée.
 2 Les intermédiaires financiers doivent déterminer les relations d’affaires comportant
 
 des risques accrus et les désigner comme telles pour l’usage interne le 30 juin 2004
@@ -960,8 +986,8 @@ pas tenus d’analyser rétroactivement les transactions.
 sur les transactions effectuées après le 30 juin 2004.
 4 Les intermédiaires financiers font examiner les mesures et le calendrier de mise en
 œuvre de la présente ordonnance par leurs réviseurs externes et déposent un rapport
-y relatif à la commission des banques le 30 septembre 2003 au plus tard.
-5 Dans leur rapport de révision pour l’année 2004, les réviseurs externes doivent:
+y relatif à la FINMA le 30 septembre 2003 au plus tard.
+5 Dans leur rapport d’audit pour l’année 2004, les réviseurs externes doivent:
 
 a.
 
@@ -971,20 +997,15 @@ intermédiaires financiers;
 b.
 
 indiquer si ces derniers satisfont ainsi aux exigences de la présente ordonnance.
-13
-
-955.022
-
-Blanchiment d'argent
 
 6 Les sociétés d’un groupe qui, lors de l’entrée en vigueur de la présente ordonnance,
 
 exercent une activité au sens de l’art. 2, al. 3, LBA, et qui veulent être assujetties à la
-surveillance de la commission des banques en vertu de l’art. 2, al. 2, de la présente
-ordonnance ou le sont déjà en application de la circulaire 98/1 de la commission des
-banques doivent déposer une requête motivée auprès de cette dernière le 30 septembre 2003 au plus tard. Les requêtes peuvent être soumises par le groupe financier de
-manière centralisée.
-Art. 32a25
+surveillance de la FINMA en vertu de l’art. 2, al. 2, de la présente ordonnance ou le
+sont déjà en application de la circulaire 98/1 de la FINMA doivent déposer une
+requête motivée auprès de cette dernière le 30 septembre 2003 au plus tard. Les
+requêtes peuvent être soumises par le groupe financier de manière centralisée.
+Art. 32a30
 
 Disposition transitoire concernant la modification
 du 20 décembre 2007
@@ -997,7 +1018,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur au 1er juillet 2003.
 
-25
+30
 
 14
 
