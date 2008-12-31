@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/127477/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Art. 1
 1 La Direction de la santé publique et de la prévoyance sociale remplit les tâches qui lui sont attribuées dans les
 
 domaines de la santé publique, de l'aide sociale, de l'aide aux victimes d'infractions et de la protection de
-l'environnement, qui incluent la législation sur les produits thérapeutiques, les stupéfiants, les denrées alimentaires et
-les produits chimiques. [Teneur du 26. 10. 2005]
+l'environnement, qui incluent la législation sur les produits thérapeutiques, les stupéfiants, les denrées alimentaires et les
+produits chimiques. [Teneur du 26. 10. 2005]
 2 Elle a compétence pour décider dans tous les cas qui ne relèvent ni du Grand Conseil, ni du Conseil-exécutif, ni d'une
 
 autre autorité
@@ -200,8 +200,8 @@ les autres questions d'organisation au sein de la Direction.
 3 Il ou elle approuve les règlements d'organisation du Secrétariat général et des offices ainsi que le descriptif de poste
 
 du secrétaire général ou de la secrétaire générale, des secrétaires généraux adjoints ou des secrétaires générales
-adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des unités administratives assimilées. [Teneur
-du 22. 11. 2006]
+adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des unités administratives assimilées. [Teneur du
+22. 11. 2006]
 
 Art. 6
 
@@ -274,8 +274,8 @@ Art. 8
 Le Secrétariat général
 a
 
-pourvoit, par le biais de sa coordination et de son assistance, à la planification, à l'exécution, au controlling et
-à l'information dans tout ce qui touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
+pourvoit, par le biais de sa coordination et de son assistance, à la planification, à l'exécution, au controlling et à
+l'information dans tout ce qui touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
 
 b
 
@@ -305,8 +305,8 @@ est chargé des questions touchant au bilinguisme et dirige le service de traduc
 
 h
 
-gère les autres services centraux, tels que l'enregistrement, le tri et la distribution du courrier, la messagerie,
-la reprographie, les fournitures, l'intendance et les services techniques;
+gère les autres services centraux, tels que l'enregistrement, le tri et la distribution du courrier, la messagerie, la
+reprographie, les fournitures, l'intendance et les services techniques;
 
 i
 
@@ -314,52 +314,8 @@ organise le relevé des statistiques fédérales obligatoires des établissement
 des rapports en matière sociale et de santé publique et conseille les offices pour le relevé des données et la
 méthode d'évaluation. [Teneur du 22. 11. 2006]
 
-Art. 8a [Introduit le 22. 11. 2006]
-3. Tâches dans le domaine de la psychiatrie
-1 Le Secrétariat général s'occupe du domaine de la psychiatrie relevant de la Direction (Service de coordination pour la
-
-psychiatrie).
-2 Dans le cadre de l’exécution de la législation sur les soins hospitaliers en matière de psychiatrie, il est en particulier
-
-compétent pour
-a
-
-la conception et la mise en œuvre de la planification des soins,
-
-b
-
-l'élaboration des contrats conclus avec les fournisseurs de prestations,
-
-c
-
-l'examen et le suivi des projets d'investissement,
-
-d
-
-la fixation du montant des rétributions des prestations fournies et des investissements lors des décomptes
-finaux,
-
-e
-
-le contrôle de l'utilisation des rétributions accordées sur le plan de la légalité et de l'économicité,
-
-f
-
-la surveillance des fournisseurs de prestations,
-
-g
-
-l'exécution de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal),
-
-h
-
-l'octroi et le retrait d'autorisations,
-
-i
-
-les conseils et l'information aux fournisseurs de prestations, notamment en matière de finances, de
-comptabilité et de personnel.
-
+Art. 8a
+... [Abrogé le 21. 1. 2009]
 Art. 9
 4. Autres tâches [Teneur du 22. 11. 2006]
 Le Secrétariat général
@@ -584,9 +540,9 @@ Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la
 
 législation sur la santé publique, pour autant qu'elles ne relèvent pas d'un autre office.
-2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers en matière de soins somatiques, il est en
+2 Dans le cadre de l'exécution de la législation sur les soins hospitaliers en matière de soins somatiques et
 
-particulier compétent pour [Alinéa 2 selon teneur du 22. 11. 2006]
+psychiatriques, il est en particulier compétent pour [Teneur du 21. 1. 2009]
 a
 
 la conception et la mise en œuvre de la planification des soins, incluant les prestations de formation et de
@@ -738,7 +694,6 @@ la reconnaissance de la formation de logopédiste au sens de l'article 50 de l'o
 l'assurance-maladie (OAMal) [RS 832.102], [Teneur du 24. 10. 2001]
 
 m l'octroi et le retrait d'autorisations, [Teneur du 22. 11. 2006]
-
 n
 
 l'exécution des articles 119 et 120 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] (interruption
@@ -747,8 +702,8 @@ de grossesse), [Teneur du 23. 10. 2002]
 o
 
 la libération du secret professionnel au sens de l'article 8, alinéa 2 et du devoir de discrétion au sens de
-l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01], [Introduite le 24.
-10. 2001]
+l'article 27, alinéa 2 de la loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01], [Introduite le 24. 10.
+2001]
 
 p
 
@@ -756,9 +711,9 @@ la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de 
 sur les conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation) [RS 211.111.1].
 [Introduite le 3. 8. 2005]
 
-3 L'Office du médecin cantonal est compétent pour l'exécution des dispositions de la législation sur les soins
+3 L'Office du médecin cantonal est compétent pour l'exécution des dispositions de la législation sur les soins hospitaliers
 
-hospitaliers concernant la fourniture de soins préhospitaliers, en particulier pour [Alinéa 3 selon teneur du 22. 11. 2006]
+concernant la fourniture de soins préhospitaliers, en particulier pour [Alinéa 3 selon teneur du 22. 11. 2006]
 a
 
 la conception et la mise en œuvre de la planification des soins,
@@ -841,9 +796,9 @@ l'exécution de la législation sur la radioprotection, pour autant qu'elle ne r
 
 f
 
-l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages pour boissons (OEB) [RS 814.621],
-de l’ordonnance fédérale du 25 août 1999 sur l’utilisation d’organismes dans l’environnement (ordonnance sur
-la dissémination dans l’environnement, ODE) [RS 814.911], de l’ordonnance fédérale du 25 août 1999 sur
+l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages pour boissons (OEB) [RS 814.621], de
+l’ordonnance fédérale du 25 août 1999 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la
+dissémination dans l’environnement, ODE) [RS 814.911], de l’ordonnance fédérale du 25 août 1999 sur
 l’utilisation des organismes en milieu confiné (ordonnance sur l’utilisation confinée, OUC) [RS 814.912] et de
 l’ordonnance fédérale du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises
 dangereuses par route, par rail ou par voie navigable (ordonnance sur les conseillers à la sécurité, OCS) [RS
@@ -878,6 +833,7 @@ Institutions psychiatriques cantonales [Teneur du 19. 12. 2007]
 1 Les trois institutions psychiatriques [Teneur du 19. 12. 2007] cantonales désignées à l'article 3, lettres a à c remplissent
 
 le mandat de prestations qui leur a été attribué.
+
 2 Les structures d'organisation, les fonctions de direction et les domaines de compétence des institutions psychiatriques
 
 [Teneur du 19. 12. 2007] cantonales sont fixés par le directeur ou la directrice de la santé publique et de la prévoyance
@@ -952,14 +908,14 @@ Berne, le 29 novembre 2000
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
-Annexe:
-organigramme [Teneur du 26. 10. 2005]
+Annexe I: [Teneur du 21. 1. 2009]
+
+(article 2)
 
 Appendice
 29.11.2000 O
 ROB 01–1; en vigueur dès le 1. 2. 2001 et le 1. 1. 2002 (article 16, alinéa 2, lettre h)
 Modifications
-
 24.10.2001 O
 ROB 01–76; en vigueur dès le 1. 1. 2002
 3.7.2002 O
@@ -978,3 +934,5 @@ ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1
 ROB 07–11; en vigueur dès le 1. 2. 2007
 19.12.2007 O
 ROB 08–6; en vigueur dès le 1. 1. 2008
+21.1.2009 O
+ROB 09–18; en vigueur dès le 1. 1. 2009
