@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.312"
 title: "Verordnung über das Dienstverhältnis der evangelisch-reformierten Lernvikarinnen und Lernvikare"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/117999/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/118008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21447"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ der Betreuungszulage,
 
 c
 
-der Kinderzulage.
+den Familienzulagen [Fassung vom 17. 9. 2008] .
 
 Art. 4
 Beschäftigungsgrad
@@ -66,11 +66,10 @@ Einreihung und Gehalt [Fassung vom 23. 10. 1996]
 Die Kandidatinnen und Kandidaten werden während der Dauer des Lernvikariates entsprechend dem
 Grundgehalt der Gehaltsklasse 8 entschädigt, ohne Anrechnung von weiteren Gehaltsstufen.
 Art. 6 [Fassung vom 23. 10. 1996]
-Betreuungs- und Kinderzulagen [Fassung vom 23. 10. 1996]
+Betreuungs- und Familienzulagen [Fassung vom 17. 9. 2008]
 
-Betreuungs- und Kinderzulagen werden nach den Artikeln 19 bis 23 des Gehaltsdekrets [Aufgehoben
-durch Personalgesetz vom 16. 9. 2004; BSG 153.01] ausgerichtet.
-
+Betreuungs- und Familienzulagen [Fassung vom 17. 9. 2008] werden nach den Artikeln 19 bis 23 des
+Gehaltsdekrets [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] ausgerichtet.
 Art. 7
 Ferien
 Der Ferienanspruch beträgt anteilsmässig vier Wochen pro Kalenderjahr.
@@ -122,3 +121,5 @@ Anhang
 Änderungen
 23.10.1996 V
 BAG 96–107, in Kraft am 1. 1. 1997
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
