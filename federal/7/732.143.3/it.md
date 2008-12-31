@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/379"
 title: "Ordinanza del 9 giugno 2006 sui controlli di sicurezza relativi alle persone nell'ambito degli impianti nucleari (OCSPN)"
 short: "OCSPN"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20060701-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ nell’ambito degli impianti nucleari
 732.143.3
 
 (OCSPN)
-del 9 giugno 2006 (Stato 27 giugno 2006)
+del 9 giugno 2006 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
-visto l’articolo 24 capoverso 4 della legge federale del 21 marzo 20031 sull’energia
-nucleare,
+visto l’articolo 24 capoverso 4 della legge federale del 21 marzo 20031
+sull’energia nucleare,
 ordina:
 Art. 1
 
@@ -101,41 +101,40 @@ rezza di base è eseguito secondo l’articolo 10 OCSP3.
 2 Per le persone di cui all’articolo 1 capoverso 1 lettera b è eseguito il controllo di
 
 sicurezza ampliato secondo l’articolo 11 OCSP.
-Art. 4
+Art. 44
 
 Decisione concernente la sicurezza delle persone
 
-1 L’Ufficio federale dell’energia (Ufficio federale) decide in merito alla sicurezza
+1 L’Ispettorato federale della sicurezza nucleare (IFSN) decide in merito alla sicu-
 
-delle persone; nella sua decisione non è vincolato al servizio specializzato di cui
-all’articolo 21 capoverso 1 OCSP4. Esso stabilisce se la funzione può essere trasferita e, in caso affermativo, con quali oneri.
-2 L’Ufficio federale dell’energia può rinunciare a prendere una decisione qualora
+rezza delle persone; nella sua decisione non è vincolato da quella del servizio specializzato di cui all’articolo 21 capoverso 1 OCSP5. L’IFSN stabilisce se la funzione
+può essere trasferita e, in caso affermativo, con quali oneri.
+2 L’IFSN può rinunciare a prendere una decisione qualora concordi con l’esito della
 
-concordi con l’esito della decisione presa dal servizio specializzato ai sensi
-dell’articolo 21 capoverso 1 lettere a–c OCSP; esso ne informa la persona sottoposta
-al controllo e il titolare dell’autorizzazione senza una forma specifica. In tal caso, la
-funzione non può essere trasferita alla persona sottoposta al controllo se vi è una
-decisione sui rischi negativa; se vi è una decisione sui rischi vincolata, la funzione
-può essere trasferita soltanto se sono adempiuti gli oneri menzionati in siffatta
-decisione.
-3 L’Ufficio federale informa il servizio specializzato entro 30 giorni dal ricevimento
-
-della decisione se ha preso una decisione che si discosta da quella del servizio specializzato. In caso contrario il servizio specializzato indica nel sistema informatizzato per i controlli di sicurezza relativi alle persone (SIBAD), secondo l’articolo 18
-OCSP, che l’Ufficio federale non ha preso alcuna decisione in deroga alla sua.
-4 L’Ufficio federale e il titolare dell’autorizzazione possono, con il consenso scritto
-
-della persona sottoposta al controllo, consultarne il fascicolo. Possono avere un
-colloquio con lei per chiarire le questioni in sospeso e farsi assistere dal servizio
-specializzato.
+decisione presa dal servizio specializzato ai sensi dell’articolo 21 capoverso 1 lettere a–c OCSP; esso ne informa la persona sottoposta al controllo e il titolare
+dell’autorizzazione senza una forma specifica. In tal caso, la funzione non può
+essere trasferita alla persona sottoposta al controllo se vi è una decisione sui rischi
+negativa; se vi è una decisione sui rischi vincolata, la funzione può essere trasferita
+soltanto se sono adempiuti gli oneri menzionati in siffatta decisione.
+3 Se la sua decisione si discosta da quella del servizio specializzato, l’IFSN informa
+per scritto tale servizio entro 30 giorni dal ricevimento della decisione di quest’ultimo. In caso contrario il servizio specializzato indica nel sistema informatizzato per
+i controlli di sicurezza relativi alle persone (SIBAD) di cui all’articolo 18 OCSP che
+la decisione dell’IFSN è conforme alla sua.
+4 L’IFSN e il titolare dell’autorizzazione possono, con il consenso scritto della
+persona sottoposta al controllo, consultarne il fascicolo. Possono avere un colloquio
+con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
 
 2
 3
 4
+5
 
 2
 
 RS 120.4
 RS 120.4
+Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 RS 120.4
 
 Controlli di sicurezza relativi alle persone nell’ambito degli impianti nucleari
@@ -146,10 +145,9 @@ Art. 5
 
 Controllo di sicurezza relativo alle persone in casi speciali
 
-1 L’Ufficio federale decide in merito alla sicurezza delle persone di cui all’articolo 1
+1 L’IFSN decide in merito alla sicurezza delle persone di cui all’articolo 1 capo-
 
-capoverso 1 lettera d, senza che sia eseguito un controllo di sicurezza relativo alle
-persone secondo l’OCSP5.
+verso 1 lettera d, senza che sia eseguito un controllo di sicurezza relativo alle persone secondo l’OCSP6.7
 2 In luogo di ciò, esso può fondarsi segnatamente sulle informazioni concernenti la
 
 sicurezza relativa alle persone fornite da:
@@ -168,9 +166,9 @@ un’autorità estera dello Stato di origine della persona sottoposta al control
 
 3 Se i risultati scaturiti dalle informazioni di cui al capoverso 2 sono insufficienti,
 
-l’Ufficio federale può tuttavia sottoporre una persona domiciliata in Svizzera a un
-controllo di sicurezza relativo alle persone secondo gli articoli 2–4. Un diritto
-all’esecuzione di un tale controllo non è dato.
+l’IFSN può tuttavia sottoporre una persona domiciliata in Svizzera a un controllo di
+sicurezza relativo alle persone secondo gli articoli 2–4. Un diritto all’esecuzione di
+un tale controllo non è dato.8
 Art. 6
 
 Disposizione transitoria
@@ -184,9 +182,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2006.
 
-5
+6
+7
+8
 
 RS 120.4
+Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 
 3
 
