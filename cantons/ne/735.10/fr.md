@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/53565/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/53566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les routes et voies publiques (LRVP)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -118,6 +118,7 @@ charge de l'Etat, ainsi que les aides-ouvriers et le matériel pour l'ouverture 
 routes en temps de neige.
 
 3)
+
 4)
 5)
 6)
@@ -305,7 +306,7 @@ entièrement à la charge des communes et des intéressés.
 En cas de négligence dans l'entretien ou dans la police desdits chemins, le
 département pourvoira aux travaux nécessaires, à la charge des communes et
 des intéressés.
-Art. 35a19) Les 3% du produit de la taxe des véhicules automobiles, des
+Art. 35a19) Les 2% du produit de la taxe des véhicules automobiles, des
 remorques et des bateaux sont versés dans un fonds spécial dénommé "fonds
 des routes communales", géré par l'Etat.
 Art. 35b20) Dans la limite des fonds disponibles, le Conseil d'Etat fixe les
@@ -339,7 +340,7 @@ des routes cantonales et communales.
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
 19)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 2 décembre 2008 (FO 2008 N° 56)
 20)
 Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 21)
