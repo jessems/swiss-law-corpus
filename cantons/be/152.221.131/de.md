@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/127211/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ l
 
 der Sozialversicherung (ohne Unfall- und Arbeitslosenversicherung),
 
-m des Datenschutzes,
+m ... [Aufgehoben am 22. 10. 2008]
 n
 
 des Advokatur- und Notariatswesens,
@@ -174,6 +174,8 @@ b
 
 die Betreibungs- und Konkursämter.
 
+5 Die kantonale Aufsichtstelle für Datenschutz ist der Direktion administrativ zugeordnet. [Eingefügt am 22. 10. 2008]
+
 Art. 4
 Anstalten
 1 Im Aufgabengebiet der Justiz-, Gemeinde- und Kirchendirektion sind folgende Anstalten tätig:
@@ -224,11 +226,12 @@ die Kantonale Kindesschutzkommission (KSK), [Fassung vom 9. 4. 2008]
 
 h
 
-die beratende Kommission für das Kinderzulagengesetz. [Eingefügt am 9. 4. 2008]
+die Familienzulagenkommission. [Fassung vom 17. 9. 2008]
 
 2 Die Kantonale Jugendkommission hat ein Antragsrecht betreffend alle jugendpolitisch massgebenden Fragen (Art. 4 Bst.
 
 vom 19. Januar 1994 über Jugendhilfe und Koordination durch die Kantonale Jugendkommission [JKG]).
+
 3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder
 
 externe Sachverständige beiziehen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
@@ -321,6 +324,7 @@ stellt die Kanzlei-, die Übersetzungs-, die Registratur- und die Archivdienste 
 Art. 9
 2. Kirchliche Angelegenheiten
 1 Dem Generalsekretariat ist eine Beauftragte oder ein Beauftragter für kirchliche Angelegenheiten zugeordnet.
+
 2 Sie oder er
 
 a
@@ -530,7 +534,9 @@ instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktio
 
 b
 
-... [Aufgehoben am 22. 10. 2003]
+bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen der Direktion über streitige Ansprüche gegen den
+Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004, PG [BSG
+153.01]); [Fassung vom 29. 10. 2008]
 
 c
 
@@ -558,12 +564,10 @@ h
 
 ... [Aufgehoben am 18. 10. 2000]
 
-Art. 15
-2. Aufsichtsstelle für Datenschutz, Koordinationsstelle für Gesetzgebung
-1 Die kantonale Aufsichtsstelle für Datenschutz und die Koordinationsstelle für Gesetzgebung sind administrativ dem Rechtsamt
-
-angegliedert.
-2 Sie erfüllen die ihnen obliegenden Aufgaben fachlich selbständig und unabhängig.
+Art. 15 [Fassung vom 22. 10 .2008]
+2. Koordinationsstelle für Gesetzgebung
+1 Die Koordinationsstelle für Gesetzgebung ist administrativ dem Rechtsamt angegliedert.
+2 Sie erfüllt die ihr obliegenden Aufgaben fachlich selbstständig und unabhängig.
 
 Art. 16
 Amt für Sozialversicherung und Stiftungsaufsicht (ASVS)
@@ -587,9 +591,8 @@ vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 
 
 d
 
-ist Aufsichtsbehörde über die Familienausgleichskassen nach Artikel 12 des Gesetzes vom 5. März 1961 über
-Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG 832.71] (KZG) und wacht über die Anschlusspflicht der
-Arbeitgeber nach den Artikeln 4ff. KZG; [Fassung vom 17. 3. 1999]
+ist Aufsichtsbehörde über die Familienausgleichskassen nach Artikel 19 Absatz 1 des kantonalen Gesetzes vom 11. Juni
+2008 über die Familienzulagen [BSG 832.71] (KFamZG), [Fassung vom 17. 9. 2008]
 
 e
 
@@ -633,7 +636,7 @@ fünf Amtsvorsteherinnen oder Amtsvorsteher,
 
 e
 
-eine kantonale Beauftragte oder einen Beauftragten für Datenschutz,
+... [Aufgehoben am 22. 10. 2008]
 
 f
 
@@ -689,3 +692,9 @@ Pflegekinderverordnung, BAG 04–3 (II.), in Kraft am 1. 3. 2004
 BAG 05–58, in Kraft am 1. 8. 2005
 9.4.2008 V
 BAG 08–45, in Kraft am 1. 7. 2008
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+22.10.2008 V
+Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
