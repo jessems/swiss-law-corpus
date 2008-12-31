@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/105359/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -141,7 +141,7 @@ betreffend gesamtschweizerische und internationale Entwicklungen, Versorgungspla
 Investitionsplanung sowie Modellversuche.
 Art. 12
 4. Organisation und Entschädigung
-1 Das Generalsekretariat der Gesundheits- und Fürsorgedirektion führt das Sekretariat.
+1 Das Spitalamt führt das Sekretariat. [Fassung vom 21. 1. 2009]
 2 Die Artikel 7 Absätze 2 und 3 sowie Artikel 8 gelten sinngemäss.
 
 Art. 13
@@ -1255,15 +1255,8 @@ Die Spitalversorgungskommission, die Kommission Psychiatrie, die Kommission Rett
 Ombudsstelle sowie die Erbringer von Spital- oder Rettungsleistungen, die kantonale Aufgaben erfüllen,
 unterstehen den Bestimmungen des kantonalen Datenschutzgesetzes vom 19. Februar 1986 [BSG
 152.04].
-Art. 110
-Aufsichtsstelle für Datenschutz
-1 Die Erbringer von Spital- und Rettungsleistungen, die kantonale Aufgaben erfüllen und nicht Teil der
+Art. 110... [Aufgehoben am 22. 10. 2008]
 
-Kantonsverwaltung sind, bezeichnen eine gemeinsame, fachlich unabhängige Aufsichtsstelle für
-Datenschutz.
-2 Die Datenschutzaufsichtsstelle erfüllt ihre Aufgaben nach den Bestimmungen des kantonalen
-
-Datenschutzgesetzes.
 7. Übergangsbestimmungen
 Art. 111
 Spitalversorgungskommission
@@ -1291,13 +1284,13 @@ Auf Investitionsgesuche im Bereich der Spitalversorgung und des Rettungswesens i
 anwendbar, das zum Zeitpunkt der Bewilligung der Investitionsabgeltung durch das für die Bewilligung der
 Ausgabe zuständige Organ in Kraft ist.
 Art. 118
-
 Fonds für Spitalinvestitionen
 1 Der Fonds für Spitalinvestitionen nach Artikel 44 des Gesetzes vom 2. Dezember 1973 über die Spitäler
 
 und Schulen für Spitalberufe (Spitalgesetz, SpG) [Aufgehoben durch Spitalversorgungsgesetz vom 5. 6. 2005,
 BSG 812.11; BAG 05–141] wird bei Inkrafttreten des SpVG als Fonds für Spitalinvestitionen nach Artikel 34
 SpVG weitergeführt.
+
 2 Soweit bei Inkrafttreten des SpVG der Spitalsteuerzehntelfonds gemäss den Übergangsbestimmungen
 
 vom 11. Juni 2001 betreffend die Änderung von Artikel 44 SpG geäufnete Mittel enthält, werden diese dem
@@ -1347,13 +1340,12 @@ Folgende Erlasse werden geändert:
 436.111.1]):
 3. Verordnung vom 27. Oktober 2004 über den Bevölkerungsschutz (Kantonale
 Bevölkerungsschutzverordnung, BeV [BSG 521.10]):
-
 Art. 124
-
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 30. Juni 1999 über den Sanitätsdienst in ausserordentlichen Lagen
 (Sanitätsverordnung; BSG 521.15)
+
 2. Verordnung vom 18. Dezember 1996 betreffend die Aufwandsentschädigung für die
 privatärztliche Tätigkeit an öffentlichen Spitälern (SPITAZ-Verordnung, BSG 812.113)
 3. Verordnung vom 2. Oktober 1985 über die Bewilligung zur Führung eines Privatspitals oder einer
@@ -1426,3 +1418,9 @@ Weiterbildungen:
 Anhang 2
 30.11.2005 V
 BAG 06–10, in Kraft am 1. 1. 2006 bzw. 1. 1. 2007 und 1. 1. 2008
+Änderungen
+22.10.2008 V
+Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
+21.1.2009 V
+über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion, BAG 09–18 (II.), in Kraft
+am 1. 1. 2009
