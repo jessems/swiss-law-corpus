@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.4"
 title: "Gesetz über die Entlöhnung und Entschädigung von Behörden und Kommissionen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/66543/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12931"
 format: "pdf"
 ---
@@ -30,9 +30,7 @@ Dieses Gesetz regelt:
 a. die Entlöhnung des Regierungsrates und der Gerichtspräsidien,
 b. die Entschädigung der nebenamtlichen Behörden,
 c. die Entschädigung der Kommissionen.
-
 2
-
 Für nebenamtliche Organe, deren Entschädigung nicht in diesem Gesetz
 geregelt wird, sind die Vorschriften für das Staatspersonal gemäss
 Staatsverwaltungsgesetz4 sinngemäss anwendbar.
@@ -59,17 +57,15 @@ halben Tag und Fr. 320.– für den ganzen Tag, für die Mitglieder aus Lungern
 Fr. 210.– bzw. Fr. 300.– sowie für die Mitglieder der übrigen Gemeinden
 Fr. 200.– bzw. Fr. 290.–. 15 Prozent dieser Taggelder gelten als pauschale
 Entschädigung der Spesen.
-
 2
 
 Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird
 zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die
 Spesenregelung für die kantonale Verwaltung.
-
 3
-
 Für kantonsrätliche Kommissionen gelten die Ansätze gemäss Art. 11
 dieses Gesetzes (übrige Behörden und Kommissionen).
+
 Art. 4
 
 Präsidialzulagen
@@ -115,7 +111,6 @@ Einkünfte
 Honorare, wie beispielsweise für Mandate in Verwaltungsräten oder
 interkantonalen Gremien, die dem Mitglied des Regierungsrates von Amtes
 wegen durch Dritte zufallen, gehen an den Kanton.
-
 2
 
 Entschädigungen, wie Taggelder, Spesen und Funktionszulagen, fallen
@@ -129,22 +124,17 @@ Berufliche Vorsorge
 Jedes Mitglied des Regierungsrates tritt der Vorsorgeeinrichtung bei, die
 für die kantonale Verwaltung bestimmt ist, und erhält im Versicherungsfall
 deren reglementarische Leistungen.
-
 2
-
 Mitglieder des Regierungsrates, welche nach dem erfüllten 60. Altersjahr
 die reglementarischen Leistungen der Vorsorgeeinrichtung gemäss Absatz 1
 beziehen, haben bis zur Erreichung der AHV-Altersgrenze Anspruch auf
 eine Überbrückungsrente im Umfang von 90 Prozent der maximalen
 einfachen AHV-Altersrente.
-
 3
-
 Die Überbrückungsrente wird gekürzt, sofern das Gesamteinkommen auf
 Grund von Ansprüchen gegenüber Sozialversicherungen und haftpflichtigen
 Dritten oder aus einem Ersatzerwerb zusammen mit der Überbrückungsrente mehr als 90 Prozent des früheren Einkommens als Mitglied des
 Regierungsrates beträgt.
-
 4
 
 Beträgt die Amtszeit als Mitglied des Regierungsrates weniger als vier
@@ -155,12 +145,9 @@ Art. 8a7
 Sparversicherung
 
 1
-
 Zu Gunsten der Mitglieder des Regierungsrates besteht für die Dauer ihrer
 Amtszeit eine Sparversicherung.
-
 2
-
 Der Kanton und die Mitglieder des Regierungsrates leisten an die
 Sparversicherung einen Jahresbeitrag von je drei Prozent des jeweiligen
 Lohnes gemäss Art. 5 dieses Gesetzes.
@@ -213,13 +200,10 @@ Engelberg Fr. 230.– für den halben Tag und Fr. 320.– für den ganzen Tag,
 für die Mitglieder aus Lungern Fr. 210.– bzw. Fr. 300.– sowie für die
 Mitglieder der übrigen Gemeinden Fr. 200.– bzw. Fr. 290.–. 15 Prozent
 dieser Taggelder gelten als pauschale Entschädigung der Spesen.
-
 2
-
 Für Verpflichtungen ausserhalb von Obwalden und Nidwalden wird
 zusätzlich das Bahnbillett erster Klasse vergütet. Ergänzend gilt die
 Spesenregelung für die kantonale Verwaltung.
-
 3
 
 Zusätzlich werden für die nebenamtlichen Vizepräsidien der Gerichte die
@@ -245,12 +229,10 @@ Fr. 150.– für den halben Tag und Fr. 200.– für den ganzen Tag, für die
 Mitglieder aus Lungern Fr. 130.– bzw. Fr. 180.– sowie für die Mitglieder der
 übrigen Gemeinden Fr. 120.– bzw. Fr. 170.–. 25 Prozent dieser Taggelder
 gelten als pauschale Entschädigung der Spesen.
-
 2
 
 Die Präsidentin oder der Präsident einer nebenamtlichen Behörde oder
 Kommission erhält für jede Sitzung eine Zulage von Fr. 100.–.
-
 3
 
 Der Regierungsrat kann für ausserordentliche Aufwendungen von
@@ -275,7 +257,6 @@ Kantonaler Führungsstab
 Angestellte in einem öffentlich-rechtlichen Dienstverhältnis beziehen für
 ihre Mitarbeit im kantonalen Führungsstab keine Zulagen und
 Entschädigungen. Die Einsatzzeit gilt als Arbeitszeit.
-
 2
 
 Für externe Fachleute legt der Regierungsrat die Entschädigung im
@@ -296,7 +277,6 @@ Art. 14
 vom 3. September 1999 10
 
 1
-
 Zur Ergänzung der reglementarischen Vorsorgeleistungen gemäss Art. 8
 Abs. 1 dieses Gesetzes schliesst das zuständige Departement für die
 bisherigen, beim Inkrafttreten dieses Gesetzes amtierenden Mitglieder des
@@ -316,19 +296,17 @@ Besoldung.
 
 Die früheren sowie die bisherigen, beim Inkrafttreten dieses Gesetzes
 amtierenden Mitglieder des Regierungsrates erhalten keine Überbrückungsrente.
-
 4
-
 Der Regierungsrat kann in Fällen, in denen ein Anspruch auf Altersrenten
 gemäss Art. 5 und 6 der Verordnung über die Entschädigungen der
 nebenamtlichen Behörden und Beamten vom 27. Oktober 197112 besteht,
-eine Abgeltung im Sinne einer Freizügigkeitsregelung vereinbaren.
-
+eine Abgeltung im Sinne einer Freizügigkeitsregelung oder einer ganzen
+oder teilweisen Kapitalauszahlung vereinbaren.13
 5
 
-...13
+...14
 
-Art. 14a14
+Art. 14a15
 
 Übergangsbestimmungen zum Nachtrag
 vom 2. Dezember 2001
@@ -337,9 +315,7 @@ vom 2. Dezember 2001
 
 Die Sparversicherung nach Art. 8a dieses Gesetzes gilt für die Mitglieder
 des Regierungsrates ab 1. Juli 2002.
-
 2
-
 Für die Berechnung des Rentenanspruchs nach Art. 14 Abs. 2 dieses
 Gesetzes gelten ab 1. Juli 2002 72 Prozent des aktuellen Bruttolohnes als
 anrechenbare Besoldung.
@@ -354,15 +330,15 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a. die Verordnung über die Entschädigungen der nebenamtlichen Behörden
-und Beamten vom 27. Oktober 197115, mit Ausnahme der Artikel 5 und 6
+und Beamten vom 27. Oktober 197116, mit Ausnahme der Artikel 5 und 6
 (Übergangsregelung in Bezug auf die Altersrenten);
 b. Ausführungsbestimmungen über die Entschädigungen der Präsidenten
-der kantonalen Kommissionen vom 7. November 198916;
-c. Ausführungsbestimmungen über die Reise- und Verpflegungsentschädigungen an die Mitglieder des Regierungsrates vom 24. März 199217;
+der kantonalen Kommissionen vom 7. November 198917;
+c. Ausführungsbestimmungen über die Reise- und Verpflegungsentschädigungen an die Mitglieder des Regierungsrates vom 24. März 199218;
 d. Ausführungsbestimmungen über die Reise- und Verpflegungsentschädigungen an die Mitglieder des Kantonsrates, der Gerichte und der
-Kommissionen vom 24. März 199218;
+Kommissionen vom 24. März 199219;
 e. Art. 8 Abs. 2 der Verordnung über die berufliche Vorsorge vom 28. Juni
-198419.
+198420.
 Art. 16
 
 Inkrafttreten
@@ -392,12 +368,14 @@ Referendum.
 17
 18
 19
+20
 
 LB XXV, 324; geändert durch Nachtrag zur Kantonsverfassung (Staatsleitungsreform
 zur Verkleinerung des Regierungsrates auf fünf Mitglieder) vom 2. Dezember 2001, in
 Kraft seit 1. Juli 2002 (ABl 2001, Anhang [Abstimmungsvorlage vom 2. Dezember
-2001, S. 72] und 1469), und Nachtrag vom 10. April 2003, in Kraft rückwirkend seit
-1. Januar 2003 (ABl 2003, 417)
+2001, S. 72] und 1469), Nachtrag vom 10. April 2003, in Kraft rückwirkend seit
+1. Januar 2003 (ABl 2003, 417), und Nachtrag vom 23. Oktober 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1739)
 GDB 130.1
 GDB 134.1
 GDB 130.1
@@ -409,6 +387,7 @@ Fassung von Abs. 1 gemäss Nachtrag vom 10. April 2003
 Geändert durch Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
 GDB 130.41
 GDB 130.41
+Geändert durch Nachtrag vom 23. Oktober 2008
 Aufgehoben durch Nachtrag vom 10. April 2003
 Eingefügt durch Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
 LB XII, 404
