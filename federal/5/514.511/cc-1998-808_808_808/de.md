@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20081212-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 12. Dezember 2008)
+vom 25. Februar 1998 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -570,7 +570,7 @@ Verfahren
 
 1 Über Gesuche für die Erteilung einer Grundbewilligung entscheidet das SECO
 
-nach Anhörung des Bundesamtes für Polizei.
+nach Anhörung des Dienstes für Analyse und Prävention (DAP).38
 2 Bei der Bewilligung von Auslandsgeschäften (Art. 22 KMG) und des Abschlusses
 
 von Verträgen nach Artikel 20 KMG entscheidet das SECO im Einvernehmen mit
@@ -578,20 +578,20 @@ den zuständigen Stellen des Eidgenössischen Departements für auswärtige Ange
 mit:
 a.
 
-den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport38 bei Vorliegen von sicherheits- oder
+den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport39 bei Vorliegen von sicherheits- oder
 rüstungspolitischen Belangen;
 
 b.
 
 dem Bundesamt für Energie bei Vorliegen von nuklearrelevanten Belangen.
 
-2bis Das SECO konsultiert die Zentralstelle zur Bekämpfung illegaler Kriegsmate-
+2bis Das SECO konsultiert das Eidgenössische Departement für Verteidigung, Be-
 
-rialgeschäfte im Bundesamt für Polizei und das Eidgenössische Departement für
-Verteidigung, Bevölkerungsschutz und Sport bei bedeutenden Bewilligungsverfahren.39
+völkerungsschutz und Sport bei bedeutenden Bewilligungsverfahren.40
 3 Die beteiligten Stellen bestimmen, welche Gesuche nach Artikel 29 Absatz 2 KMG
 
-von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.40
+von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.41
+
 34
 35
 36
@@ -600,6 +600,7 @@ von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bund
 38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
 1. März 2002 (AS 2002 312).
@@ -610,9 +611,11 @@ vom 16. März 2001 [AS 2001 1009]. Aufgehoben durch Ziff. I der V vom 21. Nov. 2
 (AS 2001 312).
 [AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
 heute: die V vom 23. März 2005 (SR 748.111.1).
+Fassung gemäss Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008
-(AS 2008 5495).
+Eingefügt durch Ziff. I der V vom 27. Aug. 2008 (AS 2008 5495). Fassung gemäss
+Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 
@@ -630,7 +633,7 @@ vorgelegt.
 
 gen von Präzedenzentscheiden auf eine gemeinsame Behandlung verzichten und das
 SECO ermächtigen, allein zu entscheiden.
-Art. 1541
+Art. 1542
 
 Verbot der Übertragung und Gültigkeitsdauer
 
@@ -641,7 +644,7 @@ höchstens sechs Monate verlängert werden.
 3 Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre
 
 gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
-Art. 1642
+Art. 1643
 
 Zollabfertigung
 
@@ -672,8 +675,8 @@ die Daten und Gegenstände der Geschäftshandlungen.
 
 rung vorgewiesen werden können:
 
-41
 42
+43
 
 10
 
@@ -709,15 +712,15 @@ Art. 19
 Kontrolle
 
 1 Das SECO führt die Kontrollen durch.
-2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.43
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.44
 
-Art. 2044
+Art. 2045
 
-Prüfung durch das Bundesamt für Polizei
+Prüfung durch die Zentralstelle zur Bekämpfung
+illegaler Kriegsmaterialgeschäfte
 
-Die Zentralstelle zur Bekämpfung illegaler Kriegsmaterialgeschäfte im Bundesamt
-für Polizei hat insbesondere die Aufgabe zu prüfen, ob Lieferungen von Kriegsmaterial an den vorgesehenen und genehmigten Bestimmungsorten eingetroffen sind.
-Art. 2145
+Die Zentralstelle zur Bekämpfung illegaler Kriegsmaterialgeschäfte muss insbesondere prüfen, ob Lieferungen von Kriegsmaterial an den vorgesehenen und genehmigten Bestimmungsorten eingetroffen sind.
+Art. 2146
 
 Verwaltungsmassnahmen
 
@@ -740,50 +743,51 @@ Gebühren
 
 1 Die Gebühren für die Bewilligungen betragen:
 
-43
+a.
+
 44
 45
-
-a.
+46
 
 für die Erstausstellung einer Grundbewilligung 500 Franken;
 
-b.
-
-für die nachträgliche Ergänzung, Anpassung oder Neuausstellung einer
-Grundbewilligung 250 Franken;
-
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008
 (AS 2008 5495).
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008
-(AS 2008 5495).
+Fassung gemäss Anhang Ziff. 19 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 
 11
 
 514.511
-c.
 
 Ausrüstung
+
+b.
+
+für die nachträgliche Ergänzung, Anpassung oder Neuausstellung einer
+Grundbewilligung 250 Franken;
+
+c.
 
 für Ein- oder Ausfuhrbewilligungen: 0,8 Prozent des Güterwertes, jedoch
 mindestens 50 und höchstens 5000 Franken;
 
-d.46 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
+d.47 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
 KMG: 200 Franken;
 e.
 
-…47;
+…48;
 
-f.48
+f.49
 
 für Durchfuhreinzelbewilligungen: 100 Franken.
 
 2 Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausser-
 
 ordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um
-höchstens die Hälfte erhöht werden.49
+höchstens die Hälfte erhöht werden.50
 3 Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
 
 werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr
@@ -793,11 +797,22 @@ werden.
 4 Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische
 
 Armee, die schweizerische Zollverwaltung, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der
-Schweiz bestimmt ist, werden keine Gebühren erhoben.50
+Schweiz bestimmt ist, werden keine Gebühren erhoben.51
 5 Es werden keine Gebühren erhoben für Durchfuhrbewilligungen für:
 
-a.51 Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft
+a.52 Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft
 für Wett- oder Trainingsschiessen, eine Ausbildung oder für die Jagd in einem Drittstaat durchführen;
+
+47
+48
+49
+50
+51
+52
+53
+
+12
+
 b.
 
 Kriegsmaterial, das im Rahmen polizeilicher oder gerichtlicher Ermittlungsverfahren für Abklärungen in Drittstaaten durch die Schweiz durchgeführt
@@ -805,28 +820,7 @@ werden muss;
 
 c.
 
-…52
-
-6 Keine Gebühren werden erhoben für:
-
-46
-47
-48
-49
-50
-51
-52
-
-12
-
-a.
-
-die Ablehnung von Bewilligungsgesuchen, die Sistierung und den Widerruf
-von Bewilligungen;
-
-b.
-
-die Verlängerung von Bewilligungen;
+…53
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -846,17 +840,28 @@ Kriegsmaterialverordnung
 
 514.511
 
+6 Keine Gebühren werden erhoben für:
+
+a.
+
+die Ablehnung von Bewilligungsgesuchen, die Sistierung und den Widerruf
+von Bewilligungen;
+
+b.
+
+die Verlängerung von Bewilligungen;
+
 c.
 
 Kontrollen nach Artikel 19;
 
 d.
 
-Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.53
+Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.54
 
 7 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200454.55
+8. September 200455.56
 
 8. Abschnitt: Schlussbestimmungen
 Art. 23
@@ -870,13 +875,13 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Januar 197356 über das Kriegsmaterial wird aufgehoben.
+Die Verordnung vom 10. Januar 197357 über das Kriegsmaterial wird aufgehoben.
 Art. 25
 
 …
 
-1 und 2 …57
-3 …58
+1 und 2 …58
+3 …59
 
 Art. 26
 
@@ -884,12 +889,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
-53
 54
 55
 56
 57
 58
+59
 
 Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2671).
@@ -909,7 +914,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Ausrüstung
 
-Anhang 159
+Anhang 160
 (Art. 2)
 
 Liste des Kriegsmaterials
@@ -972,7 +977,7 @@ KM 20
 KM 21
 KM 22
 
-59
+60
 
 14
 
@@ -1561,7 +1566,7 @@ zur ML)
 
 Kriegsmaterialverordnung
 
-Anhang 260
+Anhang 261
 (Art. 6 und 7)
 
 Liste der Länder, für die nach den Artikeln 6 und 7 KMV
@@ -1592,7 +1597,7 @@ Tschechische Republik
 Ungarn
 USA
 
-60
+61
 
 Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2454).
@@ -1603,46 +1608,46 @@ Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Okt. 1999
 
 Ausrüstung
 
-Anhang 361
+Anhang 362
 (Art. 6a Abs. 4)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-61
 62
 63
 64
 65
 66
+67
 
 26
 
 a.
 
-Abkommen vom 26. Oktober 200462 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200463 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200463 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200464 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200464 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200465 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200565 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200566 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200866 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 200867 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 

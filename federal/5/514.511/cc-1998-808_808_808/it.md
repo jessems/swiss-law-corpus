@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20081212-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 12 dicembre 2008)
+del 25 febbraio 1998 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -278,7 +278,7 @@ all’importazione e all’esportazione.
 4
 
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta il n. II 2
-dell'all. 4 all'O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RS 514.541).
+dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RS 514.541).
 
 Materiale bellico – O
 
@@ -358,7 +358,7 @@ Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo de
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
 [RU 2001 1009]. Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal
 1° mar. 2002 (RU 2002 312).
-Nuova espressione giusta il n. II 2 dell'all. 4 all'O del 2 lug. 2008 sulle armi, in vigore dal
+Nuova espressione giusta il n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal
 12 dic. 2008 (RS 514.541). Di detta modifica è tenuto conto in tutto il presente testo.
 
 5
@@ -451,6 +451,7 @@ doganale e la destinazione finale dei beni che sono o sono stati importati, tran
 o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci
 anni dopo l’imposizione doganale.28
 4 L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la
+
 persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel
 corso dei due anni precedenti la presentazione della domanda, per violazione della
 LMB, della legge del 13 dicembre 199629 sul controllo dei beni a duplice impiego o
@@ -577,9 +578,9 @@ Art. 14
 Procedura
 (art. 29 LMB)
 
-1 La SECO decide delle domande di autorizzazione di principio, dopo aver sentito
+1 La SECO decide delle domande di autorizzazione di principio, dopo aver sentito il
 
-l’Ufficio federale di polizia.
+Servizio di analisi e prevenzione (SAP).37
 2 Per le autorizzazioni di affari con l’estero (art. 22 LMB) e la conclusione di con-
 
 tratti di cui all’articolo 20 LMB decide la SECO d’intesa con i servizi competenti del
@@ -595,21 +596,20 @@ b.
 
 l’Ufficio federale dell’energia se sono in gioco interessi in materia nucleare.
 
-2bis In caso di importanti procedure d’autorizzazione, la SECO consulta l’Ufficio
+2bis In caso di importanti procedure d’autorizzazione, la SECO consulta il Diparti-
 
-centrale per la repressione delle attività illegali concernenti materiale bellico
-dell’Ufficio federale di polizia e il Dipartimento federale della difesa, della protezione della popolazione e dello sport.37
+mento federale della difesa, della protezione della popolazione e dello sport.38
 3 I servizi interessati stabiliscono quali domande sono rilevanti ai fini della politica
 
 estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto
-essere sottoposte per decisione al Consiglio federale.38
+essere sottoposte per decisione al Consiglio federale.39
 4 Se i servizi interessati non possono accordarsi sulla trattazione di una domanda ai
 
 sensi dei capoversi 2 e 3, la domanda è sottoposta alla decisione del Consiglio federale.
 5 In casi di importanza minore o qualora vi siano dei precedenti, i servizi interessati
 
 possono rinunciare a una trattazione comune e autorizzare la SECO a decidere autonomamente.
-Art. 1539
+Art. 1540
 
 Divieto di trasferire l’autorizzazione e durata della validità
 
@@ -625,11 +625,15 @@ valide un anno e possono essere prorogate di sei mesi al massimo.
 37
 38
 39
+40
 
 [RU 1984 1195, 1997 814, 2001 509, 2003 253. RU 2005 1757 art. 17 lett. a]. Vedi ora
 l’O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
 (RS 748.111.1).
-Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008 (RU 2008 5495).
+Nuovo testo giusta il n. 19 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Introdotto dal n. I dell’O del 27 ago. 2008 (RU 2008 5495). Nuovo testo giusta il n. 19
+dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -644,7 +648,7 @@ Equipaggiamento
 3 Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito
 
 sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
-Art. 1640
+Art. 1641
 
 Imposizione doganale
 
@@ -696,8 +700,14 @@ Obbligo di diligenza
 Chi ha l’obbligo di tenere la contabilità deve accertarsi, prima di consegnare il materiale o di trasferire i beni immateriali, «know-how» compreso, dei dati personali e
 dell’indirizzo del cliente o del contraente sulla base di un documento ufficiale
 d’identità, se quest’ultimo gli è sconosciuto.
+Art. 19
 
-40
+Controllo
+
+1 La SECO esegue i controlli.
+2 Il controllo al confine incombe all’Amministrazione federale delle dogane.42
+
+41
 
 10
 
@@ -706,24 +716,17 @@ Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane
 
 Materiale bellico – O
 
-Art. 19
+Art. 2043
 
 514.511
 
-Controllo
-
-1 La SECO esegue i controlli.
-2 Il controllo al confine incombe all’Amministrazione federale delle dogane.41
-
-Art. 2042
-
-Esame da parte dell’Ufficio federale di polizia
+Esame da parte dell’Ufficio centrale per la repressione
+delle attività illegali concernenti materiale bellico
 
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale
-bellico dell’Ufficio federale di polizia ha il compito, in particolare, di verificare se le
-forniture di materiale bellico sono arrivate nel luogo di destinazione previsto e
-autorizzato.
-Art. 2143
+bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico
+sono arrivate nel luogo di destinazione previsto e autorizzato.
+Art. 2144
 
 Misure amministrative
 
@@ -747,10 +750,6 @@ Emolumenti
 
 1 Gli emolumenti per le autorizzazioni ammontano a:
 
-41
-42
-43
-
 a.
 
 500 franchi per un’autorizzazione di principio;
@@ -765,12 +764,25 @@ c.
 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a
 5000 franchi per le autorizzazioni di importazione o di esportazione;
 
+d.45 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
+necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
+e.
+42
+43
+44
+45
+46
+
+...46
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 (RU 2008 5495).
-Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
-(RU 2008 5495).
+Nuovo testo giusta il n. 19 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 
 11
 
@@ -778,20 +790,11 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Equipaggiamento
 
-d.44 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
-necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
-e.
-
-...45
-
-f.46
-
-100 franchi per le autorizzazioni specifiche di transito.
-
+f.47 100 franchi per le autorizzazioni specifiche di transito.
 2 Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti
 
 giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della
-metà.47
+metà.48
 3 Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo
 
 sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli
@@ -801,32 +804,21 @@ dal rilascio dell’autorizzazione.
 4 Non è riscosso alcun emolumento per le autorizzazioni di importazione e di espor-
 
 tazione di materiale bellico destinato all’esercito svizzero, all’amministrazione
-federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.48
+federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.49
 5 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-a.49 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
+a.50 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
 verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
 b.
 
 materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di
-procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;50
+procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;51
 
 c.
 
-...51
+...52
 
 6 Non è riscosso alcun emolumento per:
-
-44
-45
-46
-47
-48
-49
-50
-51
-
-12
 
 a.
 
@@ -841,9 +833,27 @@ c.
 
 i controlli di cui all’articolo 19;
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 312).
-Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
+d.
+
+le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
+le ispezioni in aziende e le manifestazioni informative.53
+
+7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
+
+200454 sugli emolumenti.55
+
+47
+48
+49
+50
+51
+52
+53
+54
+55
+
+12
+
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
@@ -854,19 +864,13 @@ Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 Introdotta dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogata dal n. I dell’O del 27
 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+RS 172.041.1
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 
 Materiale bellico – O
 
-d.
-
 514.511
-
-le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
-le ispezioni in aziende e le manifestazioni informative.52
-
-7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-
-200453 sugli emolumenti.54
 
 Sezione 8: Disposizioni finali
 Art. 23
@@ -881,13 +885,13 @@ Art. 24
 
 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 197355 sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 197356 sul materiale bellico è abrogata.
 Art. 25
 
 Disposizioni transitorie
 
-1 e 2 ...56
-3 ...57
+1 e 2 ...57
+3 ...58
 
 Art. 26
 
@@ -895,16 +899,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1998.
 
-52
-53
-54
-55
 56
 57
+58
 
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
-RS 172.041.1
-Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II,
 1997 17 art. 38 n. 2]
 Abrogati dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
@@ -918,7 +916,7 @@ del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con
 
 Equipaggiamento
 
-Allegato 158
+Allegato 159
 (art. 2)
 
 Elenco del materiale bellico
@@ -1009,7 +1007,7 @@ KM 18
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-58
+59
 
 14
 
@@ -1637,7 +1635,7 @@ con la numerazione della ML)
 
 Equipaggiamento
 
-Allegato 259
+Allegato 260
 (art. 6 e 7)
 
 Elenco degli Stati per i quali non è richiesta alcuna
@@ -1668,7 +1666,7 @@ Stati Uniti d’America
 Svezia
 Ungheria
 
-59
+60
 
 24
 
@@ -1677,56 +1675,56 @@ Aggiornato dal n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999 (RU 1
 Materiale bellico – O
 
 514.511
-Allegato 360
+Allegato 361
 (art. 6a cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-60
 61
 62
 63
 64
 65
+66
 
 a.
 
-l’Accordo del 26 ottobre 200461 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200462 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200462 sotto forma di scambio di lettere tra il
+l’Accordo del 26 ottobre 200463 sotto forma di scambio di lettere tra il
 Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
 comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200463 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200464 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200564 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200565 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200865 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200866 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
 Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
 dell’acquis di Schengen.
 
-Introdotto dal n. II 2 dell'all. 4 all'O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008
+Introdotto dal n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008
 (RS 514.541).
 RS 0.360.268.1
 RS 0.360.268.10
