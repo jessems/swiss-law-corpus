@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.610"
 title: "Verordnung über die Registraturen und das Archivieren"
 lang: "de"
-version: "2006-12-10"
-source: "https://www.lexfind.ch/tolv/18161/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/18164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4247"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ Ablieferungsverzeichnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 9
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -161,7 +161,7 @@ Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 18 des Archivgesetze
 i. allgemeines
 1. Organisation
 Organisation
-§ 1. Das Staatsarchiv ist eine Abteilung nach § 26 des Organisationsgesetzes. Es wird von der Staatsarchivarin oder vom Staatsarchivar geleitet und untersteht dem Wirtschafts- und Sozialdepartement.
+§ 1.2) Das Staatsarchiv wird von der Staatsarchivarin oder vom Staatsarchivar geleitet und untersteht dem Präsidialdepartement.
 
 2. Geltungsbereich
 Öffentlich-rechtliche Körperschaften und Anstalten
@@ -178,11 +178,14 @@ Personen und Institutionen keine Bestimmungen über die Archivierung im Sinn von
 die bestehenden Rechtsgrundlagen oder die Verträge mit solchen Personen und Institutionen revidiert werden.
 
 1)
+2)
 
 SG 153.600.
+§ 1 in der Fassung von § 3 Ziff. 8 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -248,7 +251,7 @@ b) Die Verlässlichkeit und Authentizität angebotener Unterlagen,
 insbesondere solcher aus elektronischen Systemen, ist mit angemessenen organisatorischen und technischen Vorkehrungen sicherzustellen.
 
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -334,7 +337,7 @@ Systemen, deren Daten auf ihre Archivwürdigkeit geprüft werden müssen, vor al
 Wird festgestellt, dass ein geplantes System archivrelevante Unterlagen erzeugt, ist das Staatsarchiv in angemessener Form am entsprechenden Projekt zu beteiligen.
 
 7
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -402,7 +405,7 @@ Staatsarchivs sie zulassen,
 b) keine schutzwürdigen öffentlichen und privaten Interessen einschliesslich der Urheberrechte beeinträchtigt werden.
 
 9
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -491,7 +494,7 @@ a) dadurch keine schützenswerten öffentlichen und privaten Interessen beeintr�
 b) die Teilung nur geringen betrieblichen Aufwand erfordert.
 
 11
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
@@ -532,9 +535,9 @@ und Ehepartner, eingetragene Partnerinnen und eingetragene Partner,
 Personen, die eine faktische Lebensgemeinschaft führen, sowie nach
 deren Tod die urteilsfähigen direkten Nachkommen und, falls keine
 direkten Nachkommen da sind, die Eltern sowie die urteilsfähigen
-Geschwister.2)
+Geschwister.3)
 
-2)
+3)
 
 § 35 Abs. 6 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
@@ -580,7 +583,7 @@ Betroffene Personen erhalten bei Einschränkung oder Verweigerung
 der Auskunft oder Einsicht auf Antrag eine Verfügung.
 
 13
-1. 1. 2007 75
+1. 1. 2009 81
 
 153.610
 
