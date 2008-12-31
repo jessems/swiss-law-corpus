@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20081205-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 25. August 2004 (Stand am 5. Dezember 2008)
+vom 25. August 2004 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Geldwäschereigesetz vom 10. Oktober 19971 (GwG)
@@ -47,10 +47,9 @@ Entwicklung der Bekämpfung der Geldwäscherei, des organisierten Verbrechens un
 
 2 Zur Erfüllung ihrer Aufgaben:
 
-a.
-
-nimmt sie Meldungen und Anzeigen der Finanzintermediäre, der Selbstregulierungsorganisationen, der Kontrollstelle für die Bekämpfung der Geldwäscherei und der spezialgesetzlichen Aufsichtsbehörden entgegen und wertet diese aus;
-
+a.3 nimmt sie Meldungen und Anzeigen der Finanzintermediäre, der Selbstregulierungsorganisationen, der Eidgenössische Finanzmarktaufsicht (FINMA)
+und der Eidgenössischen Spielbankenkommission entgegen und wertet diese
+aus;
 b.
 
 führt sie Abklärungen zu den gemeldeten Vorgängen durch;
@@ -64,6 +63,9 @@ AS 2004 4181
 SR 955.0
 2
 SR 360
+3
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
 
 1
 
@@ -89,31 +91,30 @@ Statistik.
 
 2. Kapitel: Bearbeitung von Meldungen und Anzeigen
 1. Abschnitt: Registrierung
-Art. 2
+Art. 24
 
 Herkunft der Daten
 
-Die Meldestelle bearbeitet Meldungen und Anzeigen von:
+Die Meldestelle bearbeitet Meldungen und Anzeigen nach:
 a.
 
-Finanzintermediären nach Artikel 9 GwG;
+Artikel 9 GwG von Finanzintermediären;
 
 b.
 
-Selbstregulierungsorganisationen nach Artikel 27 Absatz 4 GwG;
+Artikel 27 Absatz 4 GwG von Selbstregulierungsorganisationen;
 
 c.
 
-spezialgesetzlichen Aufsichtsbehörden nach Artikel 16 Absatz 3 GwG;
+Artikel 16 Absatz 1 GwG der FINMA;
 
 d.
 
-der Kontrollstelle für die Bekämpfung der Geldwäscherei nach Artikel 21
-GwG;
+Artikel 16 Absatz 1 GwG der Eidgenössischen Spielbankenkommission;
 
 e.
 
-Personen nach Artikel 305ter Absatz 2 des Strafgesetzbuches3 (StGB).
+Artikel 305ter Absatz 2 des Strafgesetzbuches5 (StGB).
 
 Art. 3
 
@@ -121,19 +122,19 @@ Inhalt und Form
 
 1 Meldungen und Anzeigen müssen mindestens enthalten:
 
-3
-4
-
-2
-
 a.
 
-den Namen des Finanzintermediärs, der Behörde, oder der Person nach Artikel 305ter Absatz 2 StGB4, von denen die Meldung oder Anzeige stammt,
+den Namen des Finanzintermediärs, der Behörde, oder der Person nach Artikel 305ter Absatz 2 StGB6, von denen die Meldung oder Anzeige stammt,
 jeweils unter Angabe einer Kontaktperson;
 
-b.
+b.7 die Stellen nach Artikel 12 GwG, die den Finanzintermediär beaufsichtigen;
 
-die Stellen nach Artikel 12 und 13 GwG, die den Finanzintermediär beaufsichtigen;
+4
+5
+6
+7
+
+2
 
 c.
 
@@ -147,16 +148,20 @@ Angaben nach Massgabe von Artikel 4 GwG;
 e.
 
 Angaben zu weiteren Personen, die zeichnungsberechtigt oder zur Vertretung der Vertragspartei des Finanzintermediärs befugt sind;
-
-f.
-
-involvierte Vermögenswerte zum Zeitpunkt der Meldung oder Anzeige;
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
 SR 311.0
 SR 311.0
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
 
 955.23
 
 Meldestelle
+
+f.
+
+involvierte Vermögenswerte zum Zeitpunkt der Meldung oder Anzeige;
 
 g.
 
@@ -195,7 +200,7 @@ und gibt die Frist an, während der die Vermögenssperre nach Artikel 10 Absatz 
 GwG aufrechterhalten bleibt.
 
 2. Abschnitt: Überprüfung und Abklärungen
-Art. 55
+Art. 58
 Art. 6
 
 Informationsbeschaffung
@@ -211,16 +216,11 @@ Zusammenarbeit mit Behörden und Ämtern
 ZentG und Artikel 29 Absatz 1 GwG jegliche Informationen erhalten, die sie zur
 Erfüllung ihrer gesetzlichen Aufgaben benötigt. Die Meldestelle kann insbesondere
 prüfen, ob:
-
-5
-
 a.
 
+8
+
 die betreffende Person oder Gesellschaft gerichtlich oder verwaltungsrechtlich verfolgt wird oder wurde;
-
-b.
-
-die Person oder Gesellschaft polizeilich aktenkundig ist;
 
 Aufgehoben durch Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das
 Bundesgesetz über die polizeilichen Informationssysteme des Bundes, mit Wirkung
@@ -232,16 +232,17 @@ seit 5. Dez. 2008 (AS 2008 4943).
 
 Geldwäscherei
 
+b.
+
+die Person oder Gesellschaft polizeilich aktenkundig ist;
+
 c.
 
 die angezeigte Person über einen Wohnsitz in der Schweiz verfügt, das
 Recht hat, sich in der Schweiz aufzuhalten, und befugt ist, hier einer Erwerbstätigkeit nachzugehen;
 
-d.
-
-der Meldung oder Anzeige erstattende Finanzintermediär einer spezialgesetzlichen Aufsichtsbehörde oder der Kontrollstelle für die Bekämpfung
-der Geldwäscherei untersteht.
-
+d.9 der Meldung oder Anzeige erstattende Finanzintermediär der FINMA oder
+der Eidgenössischen Spielbankenkommission untersteht.
 2 Informationen können mündlich, elektronisch oder auf Papier ausgetauscht werden.
 
 3. Abschnitt: Weiterleitung
@@ -268,21 +269,51 @@ richten, sofern keine besonderen Umstände dagegensprechen.
 
 die Angelegenheit einer Strafverfolgungsbehörde übertragen worden ist,
 dürfen dem Finanzintermediär ohne deren vorausgehende Einwilligung keine Informationen weitergeben werden.
-Art. 10
+Art. 1010
 
-Benachrichtigung der Aufsichtsbehörden
+Benachrichtigung
 
-1 Die Meldestelle kann die spezialgesetzlichen Aufsichtsbehörden und die Kontroll-
+1 Meldestelle kann unterrichten:
 
-stelle für die Bekämpfung der Geldwäscherei über die eingeleiteten Schritte unterrichten, wenn die Anzeige im Sinne von Artikel 2 Buchstaben b–d von ihnen ausging.
+9
+10
+
+4
+
+a.
+
+die Finanzintermediäre: über Schritte, die sie aufgrund von Anzeigen nach
+Artikel 2 Buchstabe a eingeleitet hat;
+
+b.
+
+die Selbstregulierungsorganisationen: über Schritte, die sie aufgrund von
+Anzeigen nach Artikel 2 Buchstabe b eingeleitet hat;
+
+c.
+
+die FINMA: über Schritte, die sie aufgrund von Anzeigen nach Artikel 2
+Buchstabe c eingeleitet hat;
+
+d.
+
+die Eidgenössische Spielbankenkommission: über Schritte, die sie aufgrund
+von Anzeigen nach Artikel 2 Buchstabe d eingeleitet hat.
+
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+
+955.23
+
+Meldestelle
+
 2 Stellt die Meldestelle fest, dass ein Finanzintermediär seine Sorgfaltspflicht oder
 
 seine Pflichten bei Geldwäschereiverdacht verletzt hat, so kann sie nach Artikel 29
 Absatz 1 GwG der zuständigen Aufsichtsbehörde unaufgefordert die folgenden
 Informationen bekannt geben:
-
-4
-
 a.
 
 Name des Finanzintermediärs, der die Meldung gemacht hat;
@@ -302,10 +333,6 @@ Art und Weise der Pflichtverletzung;
 e.
 
 befasste Strafverfolgungsbehörde.
-
-955.23
-
-Meldestelle
 
 3 Die Meldestelle kann die befasste zuständige Strafverfolgungsbehörde orientieren.
 
@@ -347,13 +374,22 @@ b.
 
 Polizeibehörden des Bundes und der Kantone;
 
-c.
+c.11 FINMA;
+d.12 Eidgenössische Spielbankenkommission.
 
-spezialgesetzliche Aufsichtsbehörden nach Artikel 12 GwG;
+11
+12
 
-d.
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
 
-Kontrollstelle für die Bekämpfung der Geldwäscherei.
+5
+
+955.23
+
+Geldwäscherei
 
 2 Hat die Meldestelle Kenntnis, dass bereits eine Strafverfolgungsbehörde gegen im
 
@@ -377,12 +413,6 @@ b.
 ausländischen Behörden, die Aufgaben der Strafverfolgung und der Polizei
 erfüllen, vorausgesetzt die Bestimmungen von Artikel 13 Absatz 2 ZentG
 sind erfüllt.
-
-5
-
-955.23
-
-Geldwäscherei
 
 2 Die Artikel 5–7 und 12 Absatz 2 gelten sinngemäss für die Bearbeitung von Gesu-
 
@@ -411,16 +441,17 @@ d.
 in der Zusammenarbeit mit entsprechenden ausländischen Behörden und
 mit ausländischen Strafverfolgungsbehörden;
 
-e.
-
-in der Zusammenarbeit mit den spezialgesetzlichen Aufsichtsbehörden und
-mit der Kontrollstelle für die Bekämpfung der Geldwäscherei.
-
+e.13 in der Zusammenarbeit mit der FINMA und der Eidgenössischen Spielbankenkommission.
 Art. 15
 
 Herkunft der Informationen
 
 Die im GEWA gespeicherten Daten stammen aus:
+
+13
+
+6
+
 a.
 
 Meldungen und Anzeigen nach Artikel 2;
@@ -431,7 +462,13 @@ Amts- und Rechtshilfeersuchen nach den Artikeln 12 und 13;
 
 c.
 
-Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung eines gerichtspolizeilischen Ermittlungsverfahrens durchgeführt werden;
+Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung eines gerichtspolizeilichen Ermittlungsverfahrens durchgeführt werden;
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+
+955.23
+
+Meldestelle
 
 d.
 
@@ -464,12 +501,6 @@ Bearbeitete Daten
 
 1 Für die Bekämpfung der Geldwäscherei werden im GEWA Daten bearbeitet über:
 
-6
-
-955.23
-
-Meldestelle
-
 a.
 
 verdächtige Finanztransaktionen;
@@ -495,7 +526,7 @@ b.
 
 Personen und Gesellschaften, gegen die der begründete Verdacht besteht,
 dass sie einer kriminellen Organisation im Sinne von Artikel 260ter angehören oder die Finanzierung des Terrorismus im Sinne von Artikel 260quinquies
-StGB6 unterstützen;
+StGB14 unterstützen;
 
 c.
 
@@ -510,6 +541,16 @@ Art. 17
 Chiffrierung
 
 Die Übertragung von Daten des GEWA muss während des gesamten Übertragungsvorganges in chiffrierter Form erfolgen.
+14
+
+SR 311.0
+
+7
+
+955.23
+
+Geldwäscherei
+
 Art. 18
 
 Aufbau
@@ -555,26 +596,17 @@ Benutzerverwaltung;
 2 Der Katalog der Daten, die im GEWA bearbeitet werden können, ist Gegenstand
 
 des Anhangs 1.
-6
-
-SR 311.0
-
-7
-
-955.23
 Art. 19
-
-Geldwäscherei
 
 Datensicherheit und Protokollierung
 
-1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 19937 zum Bundes-
+1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 199315 zum Bundes-
 
-gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 20038.
+gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 200316.
 2 Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement
 
 die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der
-Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.9
+Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.17
 Art. 20
 
 Zugriff auf das GEWA
@@ -586,35 +618,14 @@ a.
 die Polizei- und Strafverfolgungsbehörden des Bundes und der Kantone, deren gesetzliche Aufgabe der Kampf gegen die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung ist: im Rahmen von
 Voruntersuchungen und von gerichtspolizeilichen Ermittlungen;
 
-b.10 der Dienst für Analyse und Prävention von fedpol: zur Erstellung von Analysen über die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung;
-c.
+b.18 der Dienst für Analyse und Prävention (DAP): zur Erstellung von Analysen
+über die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung;
 
-die Kontrollstelle für die Bekämpfung der Geldwäscherei: zur Kontrolle, ob
-die Finanzintermediäre nach Artikel 2 Absatz 3 GwG ihre Sorgfaltspflichten
-sowie ihre Pflichten bei Geldwäschereiverdacht einhalten;
+15
+16
+17
 
-d.
-
-die Eidgenössische Bankenkommission: zur Kontrolle, ob die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a, b und d GwG ihre Sorgfaltspflichten sowie ihre Pflichten bei Geldwäschereiverdacht einhalten;
-
-e.
-
-die Eidgenössische Spielbankenkommission: zur Kontrolle, ob die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe e GwG ihre Sorgfaltspflichten sowie ihre Pflichten bei Geldwäschereiverdacht einhalten;
-
-f.
-
-das Bundesamt für Privatversicherungen: zur Kontrolle, ob die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe c GwG ihre Sorgfaltspflichten
-sowie ihre Pflichten bei Geldwäschereiverdacht einhalten;
-
-g.11 die Datenschutzberaterin, bzw. der Datenschutzberater von fedpol: zur Erfüllung seiner Kontrollfunktion;
-
-7
-8
-9
-
-10
-
-11
+18
 
 8
 
@@ -623,21 +634,31 @@ SR 172.010.58
 Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das
 Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
 5. Dez. 2008 (AS 2008 4943).
-Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das
-Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
-5. Dez. 2008 (AS 2008 4943).
-Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das
-Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit
-5. Dez. 2008 (AS 2008 4943).
+Fassung gemäss Anhang Ziff. 23 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 
 955.23
 
 Meldestelle
 
-h.
+c.
+
+die FINMA: zur Kontrolle, ob die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d und Absatz 3 GwG ihre Sorgfaltspflichten sowie ihre
+Pflichten bei Geldwäschereiverdacht einhalten;
+
+d.
+
+die Eidgenössische Spielbankenkommission: zur Kontrolle, ob die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe e GwG ihre Sorgfaltspflichten sowie ihre Pflichten bei Geldwäschereiverdacht einhalten;
+
+e.
+
+der Datenschutzberater des Bundesamtes für Polizei: zur Erfüllung seiner
+Kontrollfunktion;
+
+f.
 
 der Projektleiter und die mit der Systemverwaltung betrauten Personen zur
-Modifikation und Anpassung des Systems.
+Modifikation und Anpassung des Systems.19
 
 2 Individuelle Zugriffsrechte sind in Anhang 2 geregelt.
 
@@ -667,10 +688,12 @@ des Bundes entsprechen.
 
 5. Kapitel: Statistische Daten und Jahresbericht
 Art. 23
-1 Um Informationen über Geldwäscherei, organisiertes Verbrechen und Terroris-
+1 Um Informationen über Geldwäscherei, organisiertes Verbrechen und Terrorismus-
 
-musfinanzierung auszuwerten, erstellt die Meldestelle eine anonymisierte Statistik
-über:
+finanzierung auszuwerten, erstellt die Meldestelle eine anonymisierte Statistik über:
+
+19
+
 a.
 
 Meldungen und Anzeigen nach Artikel 2; diese Statistik enthält Angaben
@@ -685,10 +708,8 @@ c.
 
 die auf die Meldungen und Anzeigen folgenden Verfahren; diese Statistik
 enthält Angaben über die Anzahl der an die Strafverfolgungsbehörden weitergeleiteten Anzeigen und den Verfahrensausgang.
-
-2 Die Meldestelle berichtet jährlich über die Fortschritte der Schweiz in der Bekämp-
-
-fung der Geldwäscherei und der Terrorismusfinanzierung.
+Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
 
 9
 
@@ -696,13 +717,17 @@ fung der Geldwäscherei und der Terrorismusfinanzierung.
 
 Geldwäscherei
 
+2 Die Meldestelle berichtet jährlich über die Fortschritte der Schweiz in der Bekämp-
+
+fung der Geldwäscherei und der Terrorismusfinanzierung.
+
 6. Kapitel: Schutz und Archivierung der Daten
 Art. 24
 
 Kontrolle
 
 Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone
-sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten12 auf
+sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten20 auf
 Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
 Art. 25
 
@@ -725,22 +750,21 @@ Einschränkung der Weitergabe von Daten
 1 Bei der Weitergabe von Daten aus dem GEWA sind Verwendungsverbote zu
 
 beachten. Die Meldestelle darf Daten über Asylsuchende, anerkannte Flüchtlinge
-und vorläufig Aufgenommene erst nach Rücksprache mit dem Bundesamt für Migration13 an ausländische Behörden weitergeben.
+und vorläufig Aufgenommene erst nach Rücksprache mit dem Bundesamt für Migration21 an ausländische Behörden weitergeben.
 2 Die Meldestelle verweigert die Weitergabe von Daten aus dem GEWA, wenn
 
 überwiegende öffentliche oder private Interessen entgegenstehen.
-Art. 2714
+Art. 2722
 
 Auskunftsrecht der betroffenen Personen
 
 Begehren betroffener Personen um Auskunft über ihre Daten in GEWA werden nach
-Artikel 8 des Bundesgesetzes vom 13. Juni 200815 über die polizeilichen Informationssysteme des Bundes behandelt.
+Artikel 8 des Bundesgesetzes vom 13. Juni 200823 über die polizeilichen Informationssysteme des Bundes behandelt.
+20
+21
+22
 
-12
-13
-14
-
-15
+23
 
 10
 
@@ -774,26 +798,26 @@ Art. 29
 Übergabe der Daten und der Dokumente an das Bundesarchiv
 
 Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv
-richtet sich nach dem Archivierungsgesetz vom 26. Juni 199816 und nach seinen
-Ausführungsvorschriften17.
+richtet sich nach dem Archivierungsgesetz vom 26. Juni 199824 und nach seinen
+Ausführungsvorschriften25.
 
 7. Kapitel: Schlussbestimmungen
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 199818 über die Meldestelle für Geldwäscherei wird
+Die Verordnung vom 16. März 199826 über die Meldestelle für Geldwäscherei wird
 aufgehoben.
-Art. 3119
+Art. 3127
 
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
-16
-17
-18
-19
+24
+25
+26
+27
 
 SR 152.1
 SR 152.11/.21
@@ -1158,23 +1182,14 @@ Anmerkungen
 
 15
 
+FEDPOL
+BKP
+
 16
 
-Unterkategorie «Datenbanken»
-Nummer der Meldung oder Anzeige
-(fortlaufende Nummerierung)
-Datum der Meldung
-Erfassungsdatum
-Art der Meldung
-Art der Übermittlung
-Kanton
-Status
-Kategorie
-Verdachtsgrund
-Statusdatum
-–
-–
-–
+28
+29
+
 –
 –
 –
@@ -1183,9 +1198,6 @@ Statusdatum
 –
 –
 
-A
-A
-A
 A
 A
 A
@@ -1197,27 +1209,8 @@ A
 
 G
 
-Unterkategorie «Finanzintermediär»
-Referenznummer
 A
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-
-G
-G
-G
 G
 G
 G
@@ -1238,9 +1231,6 @@ DSB
 –
 –
 –
-–
-–
-–
 
 –
 
@@ -1254,9 +1244,6 @@ BA
 –
 –
 –
-–
-–
-–
 
 –
 
@@ -1264,9 +1251,6 @@ BA
 
 URA
 
-G
-–
-–
 –
 –
 –
@@ -1278,7 +1262,8 @@ G
 
 –
 
-EBK
+VBS
+DAP
 
 G
 –
@@ -1286,20 +1271,14 @@ G
 –
 –
 –
-–
-–
-–
 
 –
 
 –
 
-BPV
+FINMA29
 
 G
-–
-–
-–
 –
 –
 –
@@ -1313,9 +1292,6 @@ G
 ESBK
 
 G
-–
-–
-–
 –
 –
 –
@@ -1335,20 +1311,13 @@ G
 G
 G
 G
-G
-G
-G
 
 G
 
 G
 
-ISC
-EJPD
+ISC EJPD
 
-–
-–
-–
 –
 –
 –
@@ -1359,35 +1328,11 @@ EJPD
 –
 
 –
-
-Kantone
-FEDPOL
-DAP
 
 SA Kan
 
-FEDPOL
-BKP
+Kantone
 
-Bund
-
-FEDPOL
-MROS
-
-A. Verwaltung der Meldungen und Anzeigen
-
-Datenfeld
-
-G = Get (Daten anzeigen)
-A = Add (Daten anzeigen, eingeben, bearbeiten sowie die von der Verwaltungseinheit eingegebenen Daten löschen)
-
-GEWA ― Zugriffsberechtigung
-
-Geldwäscherei
-
-–
-–
-–
 –
 –
 –
@@ -1408,9 +1353,6 @@ Kant
 –
 –
 –
-–
-–
-–
 
 –
 
@@ -1418,304 +1360,96 @@ Kant
 
 KAPO
 
-Anhang 2
+Anhang 228
 (Art. 20 Abs. 2)
 
 955.23
 
-17
+Fassung gemäss Anhang Ziff. 23 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305).
+Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die
+Anpassung wurde im ganzen Erlass vorgenommen.
 
-–
-–
-–
-–
+Unterkategorie «Datenbanken»
+Nummer der Meldung oder Anzeige
+(fortlaufende Nummerierung)
+Datum der Meldung
+Erfassungsdatum
+Art der Meldung
+Art der Übermittlung
+Kanton
+Status
 
-–
+Unterkategorie «Finanzintermediär»
+Referenznummer
 
-A
+A. Verwaltung der Meldungen und Anzeigen
 
-A
-A
-A
-A
+FEDPOL
+MROS
 
-–
-–
-–
-–
-–
-–
+Bund
 
-A
-A
-A
-A
-A
+= Get (Daten anzeigen)
+= Add (Daten anzeigen, eingeben, bearbeiten sowie die von der Verwaltungseinheit eingegebenen Daten löschen)
+
+Datenfeld
+
+G
 A
 
-Unterkategorie «Verwaltung der
-Gesamtsumme»
+GEWA ― Zugriffsberechtigung
+
+Geldwäscherei
+
+Bund
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+Unterkategorie «Verwaltung
+der Gesamtsumme»
 Summe
 Währung
 Kontonummer
 Vermögenswert
 Anmerkung
-Gesamtsumme in Schweizer
-Franken
+Gesamtsumme in Schweizer Franken
 Beschlagnahmte Summe in
 Schweizer Franken
 
-–
-–
-–
-–
-–
-
-A
-A
-A
-A
-A
-
-Unterkategorie « Beteiligte»
+Unterkategorie «Beteiligte»
 Rolle
 Aufgaben
 Datum
 Anmerkung
 
-FEDPOL
-DSB
+17
 
-BA
-
-URA
-
-EBK
-
-BPV
-
-ESBK
-
-Kst
-GwG
-
-ISC
-EJPD
-
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-G
-G
-–
-–
-–
-G
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-G
-G
-–
-–
-–
-G
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-G
-G
-–
-–
-–
-G
-
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-
-G
-G
-–
-–
-–
-G
-
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-
-Kantone
-FEDPOL
-DAP
-
-SA Kan
-
-FEDPOL
-BKP
-
-Bund
+A
+A
+A
+A
+A
+A
+A
+A
 
 FEDPOL
 MROS
 
+Kategorie
+Verdachtsgrund
+Statusdatum
 Verfügungsdatum
 Sachverhalt
 Begründung
@@ -1732,7 +1466,6 @@ Meldestelle
 –
 
 –
-
 –
 –
 –
@@ -1740,6 +1473,253 @@ Meldestelle
 –
 –
 
+–
+–
+–
+–
+–
+–
+–
+–
+
+FEDPOL
+BKP
+
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+FEDPOL
+DSB
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+BA
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+URA
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+VBS
+DAP
+
+–
+–
+–
+–
+
+G
+G
+–
+–
+–
+G
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+G
+G
+–
+–
+–
+G
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+FINMA29 ESBK
+
+–
+–
+–
+–
+
+G
+G
+–
+–
+–
+G
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+Kst
+GwG
+
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+ISC EJPD
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+SA Kan
+
+Kantone
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
 –
 –
 –
@@ -1755,7 +1735,6 @@ Kant
 –
 
 –
-
 –
 –
 –
@@ -1763,6 +1742,9 @@ Kant
 –
 –
 
+–
+–
+–
 –
 –
 –
@@ -1772,6 +1754,8 @@ Kant
 KAPO
 
 955.23
+
+Bund
 
 18
 
@@ -1784,6 +1768,8 @@ Land
 Kanton
 Bezug
 Anmerkungen
+
+–
 –
 –
 –
@@ -1805,6 +1791,16 @@ A
 –
 
 –
+–
+–
+–
+–
+–
+
+FEDPOL
+BKP
+
+G
 
 A
 A
@@ -1816,263 +1812,14 @@ Datum
 Art des Entscheids
 Text
 
-–
-–
-–
-–
-–
-–
-
-G
-
-A
-A
-A
-A
-A
-A
-
 B. Verwaltung anderer Fälle
 
-FEDPOL
-DSB
-
-BA
-
-URA
-
-EBK
-
-BPV
-
-ESBK
-
-Kst
-GwG
-
-ISC
-EJPD
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-Kantone
-FEDPOL
-DAP
-
-SA Kan
-
-FEDPOL
-BKP
-
-Bund
+A
+A
+A
+A
+A
+A
 
 FEDPOL
 MROS
@@ -2089,6 +1836,216 @@ Korrespondenzsprache
 Datenfeld
 
 Geldwäscherei
+
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+
+FEDPOL
+DSB
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+BA
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+URA
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+VBS
+DAP
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+FINMA29 ESBK
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+Kst
+GwG
+
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+
+ISC EJPD
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+SA Kan
+
+Kantone
 
 –
 –
@@ -2166,24 +2123,7 @@ Datenfeld
 
 Meldestelle
 
-FEDPOL
-DSB
-
-BA
-
-URA
-
-EBK
-
-BPV
-
-ESBK
-
-Kst
-GwG
-
-ISC
-EJPD
+Bund
 
 –
 G
@@ -2201,8 +2141,6 @@ G
 G
 G
 –
-
-G
 
 A
 A
@@ -2219,193 +2157,196 @@ A
 A
 A
 A
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-Kantone
-FEDPOL
-DAP
-
-SA Kan
 
 FEDPOL
 BKP
 
-Bund
+G
 
 FEDPOL
 MROS
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+FEDPOL
+DSB
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+BA
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+URA
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+VBS
+DAP
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+FINMA29 ESBK
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+Kst
+GwG
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+ISC EJPD
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+SA Kan
+
+Kantone
 
 G
 G
@@ -2450,73 +2391,18 @@ KAPO
 
 955.23
 
+Bund
+
 A
 A
 
-Unterkategorie «Personenverwaltung» Verbindungen
+Unterkategorie «Personenverwaltung»
+Verbindungen
 Rolle
 Anmerkungen
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-G
-G
-G
-
-–
-
-A
-A
-A
-
-G
 
 20
 
-FEDPOL
-DSB
-
-BA
-
-URA
-
-EBK
-
-BPV
-
-ESBK
-
-Kst
-GwG
-
-ISC
-EJPD
-
-–
-–
-
 G
 G
 G
@@ -2528,44 +2414,18 @@ G
 G
 –
 
-–
-
-G
-G
-G
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 –
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
 –
 
 –
@@ -2573,146 +2433,21 @@ G
 G
 G
 G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-Kantone
-FEDPOL
-DAP
-
-SA Kan
 
 FEDPOL
 BKP
 
-Bund
+G
+
+A
+A
+A
 
 FEDPOL
 MROS
 
-Unterkategorie «Personenverwaltung» juristische Personen
+Unterkategorie «Personenverwaltung»
+juristische Personen
 Personennummer
 (fortlaufende Nummerierung)
 Name
@@ -2737,6 +2472,195 @@ Datenfeld
 
 Geldwäscherei
 
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+G
+G
+
+FEDPOL
+DSB
+
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+G
+G
+G
+
+BA
+
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+G
+G
+G
+
+URA
+
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+G
+G
+G
+
+VBS
+DAP
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+FINMA29 ESBK
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+Kst
+GwG
+
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+G
+G
+
+ISC EJPD
+
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+G
+G
+G
+
+SA Kan
+
+Kantone
+
 –
 –
 
@@ -2784,6 +2708,11 @@ KAPO
 
 955.23
 
+Bund
+
+FEDPOL
+MROS
+
 21
 
 Name
@@ -2806,25 +2735,6 @@ Faxnummer
 E-Mail-Adresse
 Anmerkungen
 
-FEDPOL
-DSB
-
-BA
-
-URA
-
-EBK
-
-BPV
-
-ESBK
-
-Kst
-GwG
-
-ISC
-EJPD
-
 –
 –
 
@@ -2858,208 +2768,200 @@ A
 A
 
 –
-
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-Kantone
-FEDPOL
-DAP
-
-SA Kan
 
 FEDPOL
 BKP
 
-Bund
-
-FEDPOL
-MROS
+G
 
 D. Verwaltung der Finanzintermediäre
 
 Datenfeld
 
 Meldestelle
+
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+FEDPOL
+DSB
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+BA
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+URA
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+VBS
+DAP
+
+–
+–
+
+G
+G
+G
+–
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+–
+–
+
+G
+G
+G
+–
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+FINMA29 ESBK
+
+–
+–
+
+G
+G
+G
+–
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+
+Kst
+GwG
+
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+ISC EJPD
+
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+SA Kan
+
+Kantone
 
 –
 –
@@ -3109,13 +3011,12 @@ KAPO
 Abkürzungen:
 FEDPOL MROS
 FEDPOL BKP
-FEDPOL DAP
 FEDPOL DSB
 BA
 URA
-EBK
+VBS DAP
 ESBK
-BPV
+FINMA
 Kst GwG
 ISC EJPD
 SA Kant
@@ -3126,13 +3027,12 @@ Geldwäscherei
 
 Bundesamt für Polizei, Meldestelle für Geldwäscherei
 Bundesamt für Polizei, Bundeskriminalpolizei
-Bundesamt für Polizei, Dienst für Analyse und Prävention
 Bundesamt für Polizei, Datenschutzberater
 Bundesanwaltschaft
 Eidgenössisches Untersuchungsrichteramt
-Eidgenössische Bankenkommission
+Dienst für Analyse und Prävention
 Eidgenössische Spielbankenkommission
-Bundesamt für Privatversicherungen
+Eidgenössische Finanzmarktaufsicht
 Kontrollstelle für die Bekämpfung der Geldwäscherei
 Informatik Service Center EJPD
 Kantonale Staatsanwaltschaft
