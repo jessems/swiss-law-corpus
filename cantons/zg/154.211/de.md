@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/101936/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ GS 24, 591
 BGS 154.21
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 2
@@ -129,7 +129,7 @@ und Mitarbeiter im Teilzeitpensum nichts entgegen, so ist bei der Stellenausschr
 Mitarbeiterinnen und Mitarbeitern, die sich eine Stelle teilen, ist wenn
 möglich ein gemeinsamer Arbeitsplatz zuzuweisen.
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 §7
@@ -138,7 +138,8 @@ Die Anstellung kann vom Ergebnis einer ärztlichen Untersuchung sowie
 von Eignungstests abhängig gemacht werden. Die Kosten trägt der Kanton.
 §8
 Probezeit
-Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertraglich vereinbart oder nach Anhörung der Betroffenen von der zuständigen Direktion spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeordnet werden. Der Entscheid ist endgültig.
+Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertraglich vereinbart oder nach Anhörung der Betroffenen von der zuständigen Direktion spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeordnet werden.1)
+
 3. TITEL
 
 Beendigung des Arbeitsverhältnisses
@@ -160,18 +161,19 @@ Kündigung seitens des Kantons
 Über eine bevorstehende Kündigung müssen die Betroffenen rechtzeitig
 informiert werden und Gelegenheit zur Stellungnahme erhalten.
 2
-Bevor eine Kündigung ausgesprochen wird, sind nach Anhörung der Betroffenen die folgenden, weniger weitreichenden Massnahmen zu erwägen
-und gegebenenfalls anzuordnen: Ermahnung, Verwarnung, Rüge, Verweis,
-Aufschub oder Verweigerung des Stufenanstiegs sowie der Treue- und Erfahrungszulage, Gehaltskürzung, Zuweisung anderer Arbeit, Versetzung an eine
-andere Stelle (Funktionsänderung), Androhung der Entlassung.
+… 2)
 3
-Das Aussprechen von Ermahnungen, Verwarnungen, Rügen und Verweisen sowie die Zuweisung anderer Arbeit fallen in die Zuständigkeit der
+… 2)
+
+1)
+2)
+
 4
 
-154.211
-Leiterinnen/Leiter der Ämter und Abteilungen; für die Androhung der Entlassung sind die Direktionen zuständig. Gegen diese Massnahmen kann kein
-förmliches Rechtsmittel ergriffen werden.
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
+Aufgehoben durch Änderung vom 3. Juni 2008 (GS 29, 947).
 
+154.211
 4. TITEL
 
 Pflichten und Rechte
@@ -203,7 +205,7 @@ Ausserhalb der Präsenzpflicht (Blockzeit) können die Mitarbeiterinnen
 und Mitarbeiter, soweit es der Arbeitsanfall gestattet, ihre Arbeitszeit in
 einem bestimmten Rahmen flexibel gestalten (Gleitzeit).
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 2
@@ -279,7 +281,7 @@ Leitern der Ämter und Abteilungen beim Vorliegen ausserordentlicher Umstände, 
 Fassung gemäss Änderung vom 26. Nov. 1996 (GS 25, 429); in Kraft am 1. Jan. 1997.
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 2
@@ -374,7 +376,7 @@ oder des Mitarbeiters verursacht wurden.
 Fassung gemäss Änderung vom 10. Mai 2005 (GS 28, 341); in Kraft am 1. Juli 2005.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 3
@@ -451,7 +453,7 @@ bewilligen.
 2
 Der Ferienbezug ist mit den Leiterinnen/Leitern der Ämter und Abteilungen rechtzeitig abzusprechen. Dabei ist auf die dienstlichen sowie auf die
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 persönlichen Interessen angemessen Rücksicht zu nehmen. Bei Uneinigkeit
@@ -531,24 +533,12 @@ Fassung gemäss § 2 Abs. 1 Bst. u DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft
 2)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 154.211
 6. Abschnitt
 Verhinderung an der Arbeitsleistung
-§ 35
-Krankheit und Unfall
-1
-Absenzen wegen Krankheit oder Unfall sind den Leiterinnen bzw. den
-Leitern der Ämter und Abteilungen sofort zu melden. Dauert die Abwesenheit
-länger als drei Tage, ist ein Arztzeugnis einzureichen, das sich über den Grad
-und die voraussichtliche Dauer der Arbeitsunfähigkeit ausspricht. Wird der
-Aufforderung zur Einreichung eines Arztzeugnisses keine Folge geleistet,
-kann die Gehaltszahlung gesperrt werden.
-2
-Bei längerdauernder Arbeitsunfähigkeit wegen Krankheit oder Unfall
-können periodisch weitere Arztzeugnisse verlangt oder Untersuchungen
-durch den Kantonsarzt oder durch Spezialärzte angeordnet werden.
+§ 35 …1)
 § 36
 Mutterschaftsurlaub
 Der Bezug eines Mutterschaftsurlaubs ist der vorgesetzten Dienststelle
@@ -558,6 +548,7 @@ Obligatorische Dienstleistung
 Eine bevorstehende obligatorische Dienstleistung muss der vorgesetzten
 Dienststelle gemeldet werden, sobald die Mitarbeiterin bzw. der Mitarbeiter
 vom Zeitpunkt des Einrückens Kenntnis hat.
+
 7. Abschnitt
 Schluss- und Übergangsbestimmungen
 § 38
@@ -566,19 +557,21 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 § 39
 Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
-Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 19671).
-1)
-
-GS 19, 293
-
-14
-
-154.211
+Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 19672).
 § 40
 Übergang zum neuen Personalrecht
 1
 Die Unterstellung der am 31. Dezember 1994 im Dienste des Kantons
 tätigen Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der nach den Vorschriften der Kantonsverfassung vom Volk oder vom Kantonsrat auf Amtsdauer gewählten, unter das am 1. Januar 1995 in Kraft tretende Gesetz über
+1)
+2)
+
+Aufgehoben durch Änderung vom 3. Juni 2008 (GS 29, 947); in Kraft am 1. Jan. 2009.
+GS 19, 293
+
+14
+
+154.211
 das Arbeitsverhältnis des Staatspersonals vom 1. September 1994 (Personalgesetz) erfolgt nach Massgabe der folgenden Bestimmungen:
 a) Die Arbeitsverträge des bereits unter dem bisherigen Recht vertraglich angestellten Personals der allgemeinen Staatsverwaltung, der Lehrkräfte der
 kantonalen Schulen sowie des Justizpersonals bleiben über den 31. Dezember 1994 hinaus gültig. Soweit die bisherigen Arbeitsverträge mit dem
@@ -593,23 +586,22 @@ Recht durch entsprechende Beschlüsse im Einzelfall.
 d) Die im Bereiche der Justizverwaltung vom Obergericht bzw. vom Verwaltungsgericht für die am 31. Dezember 1996 ablaufende Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter sind ab 1. Januar 1997 durch öffentlich-rechtlichen Arbeitsvertrag gemäss den Bestimmungen des neuen
 Personalgesetzes und dieser Verordnung angestellt. Vorbehalten bleibt die
 Beendigung des Arbeitsverhältnisses nach bisherigem Recht durch entsprechende Beschlüsse im Einzelfall.
+2
 Der Übergang vom bisherigen zum neuen Personalrecht durch Weiterführung bestehender Arbeitsverträge bzw. durch Wechsel von der Wahl auf
 Amtsdauer zur vertraglichen Anstellung erfolgt formlos; einer förmlichen Erneuerung bestehender bzw. des förmlichen Abschlusses neuer Arbeitsverträge bedarf es zur gültigen Fortsetzung der bisherigen Arbeitsverhältnisse
 nicht.
-2
-
+3
 Bisherige Arbeitsverhältnisse, die ausdrücklich bis zum jeweiligen Zeitpunkt des Übergangs zum neuen Personalrecht, d.h. bis zum 31. Dezember
 1994 bzw. 31. Juli 1995 bzw. 31. Dezember 1996 befristet sind, enden ohne
 weiteres durch Fristablauf. Für die vor dem jeweiligen Übergang zum neuen
-3
-
-15
-2. A. – 1. 1. 2008 – 3
-
-154.211
 Personalrecht, d.h. vor dem 1. Januar 1995 bzw. 1. August 1995 bzw. 1. Januar 1997 gekündigten, aber noch nicht aufgelösten Arbeitsverhältnisse gelten die Kündigungsfristen und -termine gemäss bisherigem Recht.
 4
 Anstelle persönlicher Mitteilungen im Einzelfall erfolgt die Orientierung der bisherigen Mitarbeiterinnen und Mitarbeiter des Kantons durch Publikation dieser Übergangsbestimmung im Amtsblatt.
+
+15
+2. A. – 1. 1. 2009 – 6
+
+154.211
 § 41
 Besitzstandswahrung bei der Treue- und Erfahrungszulage
 Sofern die Berechnung der Treue- und Erfahrungszulage nach § 53 Abs.2
