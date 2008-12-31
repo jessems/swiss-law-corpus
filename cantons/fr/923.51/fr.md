@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.51"
 title: "Ausführungsreglement zum Konkordat über die Fischerei im Neuenburgersee"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/27442/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5905"
 format: "pdf"
 ---
@@ -51,7 +51,6 @@ Pêche dans le lac de Neuchâtel – R intercantonal
 
 d’une décision prise par une autorité administrative ou judiciaire suisse, ne
 sont pas autorisées à pratiquer la pêche sans permis.
-
 Art. 2
 Catégories de permis de pêche
 Les permis sont les suivants :
@@ -66,14 +65,53 @@ les engins mentionnés à l’article 12 al. 1 let. e, f et h à o ;
 e) le permis additionnel « hôte », donnant au titulaire d’un permis de
 pêche de loisir le droit de se faire accompagner par un seul hôte à la
 fois.
+Art. 2a
+
+Durée et validité des permis
+
+1 Les permis annuels sont valables pour l’année civile en cours.
+2 Le permis journalier C ou D est limité à un jour. Il ne peut pas être
+
+délivré les quinze premiers jours suivant l’ouverture de la pêche à la truite
+et de la pêche à la gambe, en juillet (perche).
+Art. 2b
+Attestation de compétence (SaNa)
+Tout preneur d’un permis de pêche de loisir doit disposer des
+connaissances suffisantes sur les poissons et les écrevisses ainsi que sur le
+respect de la protection des animaux lors de l’exercice de la pêche,
+conformément aux dispositions de l’article 5a de l’ordonnance du 24
+novembre 1993 relative à la loi fédérale sur la pêche (OLFP).
+2 La preuve de ces connaissances sera apportée au moyen d’une attestation
+de compétence (SaNa, Sachkundenachweis) délivrée au terme d’un cours
+de formation.
+3 Les détenteurs d’un permis journalier de pêche de loisir ainsi que les
+personnes pratiquant la pêche libre sont exemptés de cette attestation de
+compétence. Un dépliant relatif à l’exercice d’une pêche respectueuse des
+animaux sera remis à tous les détenteurs d’un permis journalier lors de
+l’achat du permis. La fréquentation d’un cours de formation est néanmoins
+encouragée.
+1
+
+2
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+923.51
+
 Art. 3
 Conditions du permis additionnel « hôte »
 1 Le titulaire du permis additionnel « hôte » doit être majeur.
+1bis Le titulaire du permis additionnel « hôte » doit être titulaire d’un
+permis annuel de pêche de loisir (permis C et D).
 2 L’hôte ne peut exercer la pêche que sous le contrôle et la responsabilité
 du titulaire de permis. Il doit pêcher depuis la même embarcation que le
 titulaire du permis.
+2bis L’hôte est exempté de l’attestation de compétence. Toutefois, un
+dépliant relatif à l’exercice d’une pêche respectueuse des animaux sera
+remis au titulaire de permis additionnel « hôte ».
 3 L’hôte a le droit :
-a) de pêcher avec les engins mentionnés à l’article 12 al. 1 let. f et h à o ;
+a) de pêcher avec le même nombre d’engins mentionnés à l’article 12 al.
+1 let. f et h à o, comme le titulaire du permis « hôte » ;
 b) de manier les lignes traînantes du titulaire du permis C qu’il
 accompagne.
 4 Les titulaires d’un permis de pêche de loisir (permis C et D) n’ont droit
@@ -86,29 +124,34 @@ a) Prix
 Fr.
 
 a) permis de pêche professionnelle (permis A)
-b) permis spécial de pêche professionnelle (permis B)
-c) permis de pêche de loisir avec traîne (permis C)
-
 850.–
+b) permis spécial de pêche professionnelle (permis B)
 450.–
+c) permis de pêche de loisir avec traîne (permis C)
 140.–
-2
+d) permis de pêche de loisir (permis D)
+80.–
+e) permis additionnel « hôte »
+50.–
+f) permis journalier (C)
+20.–
+g) permis journalier (D)
+15.–
+2 Les prix des permis annuels et du permis annuel « hôte » sont doublés
+pour les personnes qui n’ont pas leur domicile civil dans l’un des trois
+cantons concordataires au moment où la demande de permis est présentée.
+3 Pour le permis D annuel, il est accordé une réduction de 50 % aux jeunes
+de moins de 18 ans révolus à la date du 31 décembre de l’année qui
+précède celle du permis.
+
+3
 
 Pêche dans le lac de Neuchâtel – R intercantonal
 
 923.51
 
-d) permis de pêche de loisir (permis D)
-80.–
-e) permis additionnel « hôte »
-50.–
-2 Ces prix sont doublés pour les personnes qui n’ont pas leur domicile civil
-dans l’un des trois cantons concordataires au moment où la demande de
-permis est présentée.
-3 Pour le permis D, il est accordé une réduction de 50 % aux jeunes de
-moins de 18 ans révolus à la date du 31 décembre de l’année qui précède
-celle du permis.
 4 Il est perçu une taxe supplémentaire de 100 francs par permis A et de
+
 50 francs par permis B. Cette taxe est affectée en totalité aux mesures
 prises en faveur de l’écoulement du poisson indigène.
 Art. 5
@@ -118,13 +161,13 @@ b) Documents
 1 Les permis de pêche émis par les cantons de Vaud et Neuchâtel sont
 
 signés par leur titulaire.
-A l’exception du permis additionnel « hôte », ils doivent être munis
-d’une photographie récente du titulaire.
+2 A l’exception du permis additionnel « hôte » et des permis journaliers, ils
+
+doivent être munis d’une photographie récente du titulaire.
 3 Le titulaire d’un permis de pêche émis par le canton de Fribourg doit en
+
 outre pouvoir justifier son identité en produisant un document officiel,
 muni d’une photographie.
-2
-
 Art. 6
 c) Permis collectifs
 1 Les permis collectifs sont délivrés par l’un des services de la pêche des
@@ -132,23 +175,22 @@ cantons concordataires.
 2 Ils ne peuvent pas être délivrés pour des manifestations à but lucratif.
 3 Les modalités sont fixées de cas en cas par la commission technique.
 Art. 7
+
 d) Nombre de permis professionnels
+
 1 Le nombre maximal de titulaires de permis professionnels est limité à 45
+
 pour l’ensemble du lac.
-2 Pour la détermination de ce nombre, deux permis spéciaux de pêche
+Pour la détermination de ce nombre, deux permis spéciaux de pêche
 professionnelle équivalent à un permis de pêche professionnelle.
 
-3
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-923.51
+2
 
 CHAPITRE 2
 Examen de pêche professionnelle
 Art. 8
 Organisation
-1 L’examen auquel est subordonnée la délivrance d’un permis A est
+L’examen auquel est subordonnée la délivrance d’un permis A est
 organisé par le canton directeur.
 2 Il a lieu devant une commission composée d’un représentant du service
 de la pêche du canton directeur, qui fonctionne comme président, d’un
@@ -156,7 +198,17 @@ représentant du service de la pêche de chacun des deux autres cantons
 concordataires, de deux pêcheurs professionnels désignés par le canton
 directeur et d’un pêcheur professionnel désigné par chacun des deux autres
 cantons concordataires.
-3 La participation à l’examen est subordonnée au versement d’un
+1
+
+4
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+923.51
+
+3
+
+La participation à l’examen est subordonnée au versement d’un
 émolument, qui est fixé par le canton directeur en vue de couvrir les frais
 et qui reste acquis à ce canton, quel que soit le résultat de l’examen.
 Art. 9
@@ -165,10 +217,12 @@ L’examen porte sur les branches suivantes :
 a) connaissance de la faune aquatique du lac ;
 b) engins et modes de pêche ;
 c) pratique de la pêche ;
-d) législations fédérale et cantonale sur la pêche.
+d) législations fédérale et cantonale sur la pêche ;
+e) connaissances en matière de protection des animaux.
+
 Art. 10
 Appréciation
-1 Chaque membre de la commission apprécie les connaissances des
+Chaque membre de la commission apprécie les connaissances des
 candidats et leur attribue une note pour chaque branche selon le barème
 suivant :
 5 points = très bien
@@ -179,27 +233,25 @@ suivant :
 2 Pour le calcul de la moyenne générale, la note obtenue pour la branche
 « pratique de la pêche » est comptée deux fois, celle de toutes les autres
 branches une seule fois.
-
-4
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-923.51
-
 3 L’examen est réussi lorsque le candidat obtient une moyenne générale de
-
 3 points et un minimum de 2 points par branche.
-La décision de la commission d’examen est souveraine ; elle est
+4 La décision de la commission d’examen est souveraine ; elle est
 communiquée à la Commission intercantonale de la pêche dans le lac de
 Neuchâtel (ci-après : la Commission intercantonale).
-
-4
+1
 
 Art. 11
 Echec
 En cas d’échec, le candidat peut se présenter à nouveau devant la
 commission d’examen, mais au maximum deux fois et au plus tôt à
 l’expiration d’un délai d’une année.
+
+5
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+923.51
+
 CHAPITRE 3
 Engins et moyens de pêche autorisés
 Art. 12
@@ -223,17 +275,8 @@ n) la filoche ou épuisette ;
 o) la balance à écrevisses.
 2 Le nombre d’engins et leurs normes d’utilisation sont fixés dans le
 règlement sur l’exercice de la pêche dans le lac de Neuchâtel.
-
-5
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-923.51
-
 3 En cas de besoin, la Commission intercantonale peut autoriser l’usage
-
 d’autres engins de pêche.
-
 Art. 13
 
 Définitions
@@ -243,6 +286,20 @@ a) engin flottant :
 
 b) engin de fond :
 c) engin traînant :
+
+engin suspendu dans l’eau au moyen de
+flotteurs et qui ne repose pas sur le fond ; il
+peut être ancré ou dérivant ;
+engin qui repose sur le fond ;
+engin
+tiré
+d’une
+embarcation
+mue
+6
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
 d) pêche passive :
 
 e) pêche active :
@@ -259,16 +316,16 @@ e) goujonnière :
 
 f) filoche ou épuisette :
 g) couble :
+h) pêche en battue :
+i) longueur d’un filet :
+j) hauteur d’un filet :
+Art. 15
+c) Pièges
+On entend par :
+a) nasse :
 
-engin suspendu dans l’eau au moyen de
-flotteurs et qui ne repose pas sur le fond ; il
-peut être ancré ou dérivant ;
-engin qui repose sur le fond ;
-engin
-tiré
-d’une
-embarcation
-mue
+923.51
+
 volontairement ;
 celle où le pêcheur n’intervient que pour tendre
 ou relever l’engin mais ne manipule pas ce
@@ -293,24 +350,6 @@ celle-ci étant fermée aux deux extrémités ;
 filet en forme de poche, monté sur un cadre
 rigide muni d’un manche ;
 ensemble de filets attachés les uns aux autres ;
-6
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-h) pêche en battue :
-i) longueur d’un filet :
-j) hauteur d’un filet :
-Art. 15
-c) Pièges
-On entend par :
-a) nasse :
-
-b) balance à écrevisses :
-
-c) bouteille à vairons :
-
-923.51
-
 le fait de chasser volontairement le poisson en
 direction d’un filet ;
 elle est donnée par la longueur du chalame ;
@@ -320,6 +359,16 @@ chevalets, les mailles étant ouvertes.
 tout piège à poissons ou à écrevisses, constitué
 d’un réseau de mailles en fibres naturelles ou
 synthétiques ou de fil métallique, le tout tendu
+7
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+b) balance à écrevisses :
+
+c) bouteille à vairons :
+
+923.51
+
 de façon rigide sur une armature ;
 piège posé sur le fond et relié à la surface par
 un fil ; elle est constituée d’un ou plusieurs
@@ -339,11 +388,9 @@ e) Fil
 1 Au sens du présent règlement, le fil est ancré ; il peut être de fond ou
 
 flottant.
-
 2 Le torchon est un fil flottant dérivant, enroulé et suspendu à un corps
 
 flottant.
-
 Art. 18
 f) Lignes
 On entend par :
@@ -351,6 +398,10 @@ a) ligne flottante :
 b) ligne plongeante :
 
 c) gambe :
+d) ligne dormante :
+e) ligne au lancer :
+
+f) ligne traînante :
 
 ligne lestée munie d’un flotteur fixe ou non
 lestée et sans flotteur ;
@@ -359,17 +410,6 @@ flotteur coulissant et qui ne repose pas sur le
 fond ;
 ligne plongeante animée d’un mouvement
 vertical, à la main ou au moyen d’une canne ;
-7
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-d) ligne dormante :
-e) ligne au lancer :
-
-f) ligne traînante :
-
-923.51
-
 ligne lestée, dont le ou les lests reposent sur le
 fond ;
 ligne lestée, sans flotteur ou munie d’un
@@ -377,6 +417,12 @@ flotteur coulissant, dont l’appât est lancé au
 loin, puis ramené activement vers le pêcheur ;
 ligne tirée par une embarcation mue
 volontairement.
+
+8
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+923.51
 
 Art. 19
 Dimensions des mailles des filets
@@ -409,18 +455,19 @@ Moyens interdits
 Il est interdit :
 a) de capturer, d’étourdir ou de tuer des organismes aquatiques au moyen
 du courant électrique ou d’explosifs ;
-8
-
-Pêche dans le lac de Neuchâtel – R intercantonal
-
-923.51
-
 b) d’utiliser des moyens acoustiques ou optiques pour attirer des
 organismes aquatiques ;
 c) d’attirer des organismes aquatiques au moyen de substances dispersées
 dans l’eau ;
 d) de faire usage de la plongée subaquatique en scaphandre ou en apnée
 dans l’exercice de la pêche ;
+
+9
+
+Pêche dans le lac de Neuchâtel – R intercantonal
+
+923.51
+
 e) de pêcher à la main, au moyen de lacets ou d’engins servant à
 harponner ou blesser les poissons.
 CHAPITRE 4
@@ -434,20 +481,31 @@ fixées par la commission technique.
 2 Outre les poissons et les écrevisses capturés, ils sont tenus d’y faire
 figurer les oiseaux capturés accidentellement.
 Art. 23
+
 Carnet de contrôle
-1 Les titulaires du permis de pêche de loisir doivent être munis de leur
-carnet de contrôle, dans lequel ils mentionnent à l’encre indélébile le
+
+1 Les titulaires d’un permis annuel de pêche de loisir doivent être munis de
+
+leur carnet de contrôle, dans lequel ils mentionnent à l’encre indélébile le
 nombre et le poids de leurs captures, y compris celles de leur hôte.
-2 Ce carnet doit être présenté, sur demande, aux organes chargés de la
-surveillance de la pêche et restitué au service qui l’a délivré, dans les
-quinze jours suivant la fin de l’année civile.
-3 Lorsque le titulaire ne respecte pas les exigences fixées à l’alinéa 1,
-l’agent chargé de la surveillance de la pêche séquestre le carnet et le
+1bis Les titulaires d’un permis journalier de pêche de loisir doivent être
+munis de leur feuille de statistique sur laquelle ils mentionnent à l’encre
+indélébile le nombre et le poids de leurs captures.
+2 Le carnet de contrôle doit être présenté, sur demande, aux organes
+chargés de la surveillance de la pêche et restitué au service qui l’a délivré,
+dans les quinze jours suivant la fin de l’année civile.
+2bis La feuille de statistique doit être présentée, sur demande, aux organes
+chargés de la surveillance de la pêche et restituée au service qui l’a
+délivrée. Les prescriptions édictées en vertu de l’article 12 al. 1 let. f du
+concordat sur la pêche dans le lac de Neuchâtel ne sont pas applicables.
+3 Lorsque le titulaire ne respecte pas les exigences fixées à l’alinéa 1 ou à
+l’alinéa 1bis, l’agent chargé de la surveillance de la pêche séquestre
+respectivement le carnet de contrôle ou la feuille de statistique ainsi que le
 permis de pêche, puis les remet au service qui les a délivrés ; ce dernier les
 retient jusqu’à droit connu sur les plans administratif et pénal.
-4 Un titulaire de permis ne peut détenir plus d’un carnet de contrôle.
+4 Un titulaire de permis annuel ne peut détenir plus d’un carnet de contrôle.
 
-9
+10
 
 Pêche dans le lac de Neuchâtel – R intercantonal
 
@@ -485,13 +543,17 @@ sont retirés débute une année après la date de l’infraction ; cette pério
 reportée d’une année si la décision pénale est devenue exécutoire plus
 d’une année après l’infraction.
 Art. 25
+
 Durée
+
 1 La durée de retrait de permis et de privation du droit de pêcher est en
+
 principe d’une année pour les titulaires d’un permis de pêche de loisir et de
 quinze jours consécutifs en cas de première infraction commise par le
 titulaire d’un permis de pêche professionnelle ou d’un permis spécial de
 pêche professionnelle.
-10
+
+11
 
 Pêche dans le lac de Neuchâtel – R intercantonal
 
@@ -518,7 +580,7 @@ CHAPITRE 6
 Commission consultative
 Art. 26
 Organisation
-1 Les membres de la commission consultative sont désignés par la
+Les membres de la commission consultative sont désignés par la
 Commission intercantonale lors du changement de canton directeur.
 2 Ils sont choisis parmi les différentes organisations de pêcheurs, après
 consultation de ces dernières.
@@ -527,6 +589,8 @@ de la pêche du canton directeur.
 4 La commission consultative est convoquée au moins une fois par an ; elle
 est convoquée en outre toutes les fois que trois de ses membres en font la
 demande.
+1
+
 CHAPITRE 7
 Dispositions finales
 Art. 27
@@ -534,7 +598,7 @@ Faits antérieurs au règlement
 Sont pris en considération lors de l’application des articles 24 et 25 du
 présent règlement :
 
-11
+12
 
 Pêche dans le lac de Neuchâtel – R intercantonal
 
@@ -544,10 +608,22 @@ a) les privations administratives du droit de pêche prononcées avant son
 entrée en vigueur en raison d’infractions similaires ;
 b) les faits qui se sont produits avant cette date et qui sont constitutifs
 d’une infraction selon les prescriptions en vigueur après cette date.
+Art. 27a Dispositions transitoires
+1 Les personnes qui ont acquis de 2004 à 2008 un permis annuel sont, en
+vertu d’une solution transitoire, reconnues comme pêcheurs ayant acquis
+les connaissances suffisantes en vertu de l’article 5a OLFP.
+2 Toute autre personne qui souhaite acquérir un permis et qui, pour des
+motifs pertinents, n’a pas pu suivre la formation nécessaire au jour où elle
+désire en faire l’acquisition doit s’engager, par écrit, à obtenir cette
+attestation de compétence dans le courant de l’année en cours. A défaut de
+cet engagement, elle ne pourra pas obtenir un permis les années suivantes.
 Art. 28
+
 Entrée en vigueur, abrogation et publication
+
 1 Le présent règlement entre en vigueur le 1er janvier 2004.
 2 Il abroge :
+
 a) le règlement du 18 novembre 1997 d’exécution du concordat sur la
 pêche dans le lac de Neuchâtel ;
 b) les arrêtés pris en vertu du règlement d’exécution précité.
@@ -557,5 +633,8 @@ Approbation
 Les articles 1, 2, 8, 11 à 20 et 26 al. 1 de ce règlement ont été approuvés
 par le Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication le 6.10.2003.
+Les articles 2b, 3 al. 2bis et 9 let. e modifiés par le règlement du 2.12.2008
+ont été approuvés par le Département fédéral de l’environnement, des
+transports, de l’énergie et de la communication le 16.3.2009.
 
-12
+13
