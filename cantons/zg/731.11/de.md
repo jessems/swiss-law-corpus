@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.11"
 title: "Verordnung zum Gesetz über die Gewässer"
 lang: "de"
-version: "2000-05-01"
-source: "https://www.lexfind.ch/tolv/111196/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20706"
 format: "pdf"
 ---
@@ -21,30 +21,40 @@ die Gewässer vom 25. November 19993),
 beschliesst:
 1. Abschnitt
 Allgemeine Bestimmungen
-§1
+§ 14)
 Zuständigkeiten
 1
-Die Entscheide für wasserbauliche Massnahmen, für Bauten und Anlagen im Zusammenhang mit dem Unterhalt sowie für die Renaturierung fällen
-a) bei privaten Gewässern im Wald das Kantonsforstamt;
-b) bei öffentlichen Gewässern das Tiefbauamt. Es bewilligt zusätzlich die
-Einleitung von unverschmutztem Abwasser in ein oberirdisches Gewässer.
+Das Tiefbauamt entscheidet über
+a) wasserbauliche Massnahmen an öffentlichen Gewässern, an privaten
+Gewässern ausserhalb der Bauzonen sowie bei Kanälen, die Wasser aus
+öffentlichen Gewässern führen oder überwiegend von ausserhalb der
+Bauzonen gelegenen privaten Gewässern gespiesen werden;
+b) die Einleitung von unverschmutztem Abwasser in ein oberirdisches
+Gewässer.
 2
-Das Amt für Raumplanung bewilligt Werkleitungsquerungen und andere, unerhebliche Inanspruchnahmen.
-3
-Das Amt für Umweltschutz entscheidet über:
-a) bewilligungspflichtige, regelmässige Wasserentnahmen sowie befristete
-Nutzungen öffentlicher Gewässer;
+Das Amt für Raumplanung entscheidet über
+a) die Konzessionierung von erheblichen Inanspruchnahmen öffentlicher
+Gewässer;
 GS 26, 635
 BGS 111.1
 3)
 BGS 731.1
+4)
+Fassung gemäss Änderung vom 13. Jan. 2009 (GS 30, 53); in Kraft am 1. Jan. 2009.
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 731.11
+b) die Bewilligung einer geringfügigen Inanspruchnahme von Gewässern,
+namentlich durch Werkleitungsquerungen;
+c) die Bewilligung von Unterschreitungen des Gewässerabstandes.
+3
+Das Amt für Umweltschutz entscheidet über:
+a) bewilligungspflichtige, regelmässige Wasserentnahmen sowie befristete
+Nutzungen öffentlicher Gewässer;
 b) jede Nutzung privater Gewässer;
 c) die Einleitung von verschmutztem Abwasser in einen Vorfluter sowie die
 Versickerung von verschmutztem und unverschmutztem Abwasser;
@@ -67,20 +77,21 @@ dem Planungs- und Baugesetz2).
 §3
 Grundwasserschutzzonen und -areale
 1
-Zusammen mit den Schutzzonenplänen und -reglementen kann ein Ausweis über die dingliche Sicherung der Schutzzonen und -areale verlangt werden.
-2
-Die Behörde prüft die Pläne und Reglemente gestützt auf die gesetzlichen Grundlagen und die Richtlinien des Bundes3) auf ihre Zweckmässigkeit
-und Angemessenheit.
+Zusammen mit den Schutzzonenplänen und -reglementen kann ein
+Ausweis über die dingliche Sicherung der Schutzzonen und -areale verlangt
+werden.
 § 45 Planungs- und Baugesetz vom 26. Nov. 1998 (PBG; BGS 721.11); §§ 18 ff. Verordnung zum Planungsund Baugesetz vom 16. Nov. 1999 (V PBG; BGS 721.111).
 2)
 § 38 PBG
-3)
-Wegleitung zur Ausscheidung von Gewässerschutzbereichen, Grundwasserschutzzonen und Grundwasserschutzarealen, Bundesamt für Umweltschutz; Bern 1977/1982 (Wegleitung).
 1)
 
 2
 
 731.11
+2
+Die Behörde prüft die Pläne und Reglemente gestützt auf die gesetzlichen Grundlagen und die Richtlinien des Bundes1) auf ihre Zweckmässigkeit
+und Angemessenheit.
+
 3. Abschnitt
 Nutzungsbeschränkungen
 §4
@@ -112,42 +123,41 @@ b) Kleintierhaltung.
 Nutzungen innerhalb des Gewässerraums
 1
 Innerhalb einer Breite von 3 m ab Oberkante der Böschung ist ausserhalb der Bauzonen entlang von Gewässern ein extensiv genutzter Grün- oder
+1)
+
+Wegleitung zur Ausscheidung von Gewässerschutzbereichen, Grundwasserschutzzonen und Grundwasserschutzarealen, Bundesamt für Umweltschutz; Bern 1977/1982 (Wegleitung).
+
+3
+2. A. – 1. 4. 2009 – 7
+
+731.11
 Streuestreifen anzulegen. Wo eine Uferbestockung fehlt, ist sie innerhalb dieses Streifens mindestens abschnittweise aufkommen zu lassen. Eine standortgemässe Beweidung ist erlaubt.
 2
 Es sind namentlich folgender Mitteleinsatz und folgende Nutzung untersagt:
 a) Dünge- und Pflanzenbehandlungsmittel;
 b) Ackerbau.
-3
-2. A. – 1. 1. 2007 – 0
 
-731.11
 4. Abschnitt
 Finanzielle Beteiligung der Gemeinwesen
-§6
-Beiträge an die freiwillige Öffnung von eingedolten Gewässern
-Kanton und Gemeinden stufen ihre Beiträge nach folgenden Kriterien ab:
-a) Vorteile für das Ökosystem;
-b) Vorteile für das Landschaftsbild;
-c) Zugänglichkeit zum Gewässer;
-d) wasserbauliche und ökologische Qualität der Sohlen-, Ufer- und Böschungsgestaltung;
-e) Hochwasserschutz;
-f) Nachteile für die Grundeigentümerinnen und Grundeigentümer.
+§ 6 …1)
 
 5. Abschnitt
 Schlussbestimmungen
 §7
 Änderung und Aufhebung bisherigen Rechts
 a) Die Verordnung über den Schutz der Trinkwasservorkommen vom 17. Juli
-19791) wird aufgehoben.
-b) …2)
+19792) wird aufgehoben.
+b) …3)
 §8
 Inkrafttreten
-Diese Verordnung tritt zusammen mit dem Gesetz über die Gewässer3) am
+Diese Verordnung tritt zusammen mit dem Gesetz über die Gewässer4) am
 1. Mai 2000 in Kraft.
 
+Aufgehoben durch Änderung vom 13. Jan. 2009 (GS 30, 53); in Kraft am 1. Jan. 2009.
 GS 21, 321
-Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht aufgeführt.
 3)
+Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht aufgeführt.
+4)
 GS 26, 591
 1)
 2)
