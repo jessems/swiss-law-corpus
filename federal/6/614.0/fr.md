@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547"
 title: "Loi fédérale du 28 juin 1967 sur le Contrôle fédéral des finances (Loi sur le Contrôle des finances, LCF)"
 short: "LCF"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Contrôle fédéral des finances
 614.0
 
 (Loi sur le Contrôle des finances, LCF)1
-du 28 juin 1967 (Etat le 1er août 2008)
+du 28 juin 1967 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 85, ch. 10 et 11, et 102, ch. 14 et 15, de la constitution2,3
@@ -226,7 +226,8 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Contrôle
 
 j.16 d’examiner le calcul de la péréquation des ressources et de la compensation
-des charges au sens de la loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges17 et les données fournies à cet effet
+des charges au sens de la loi fédérale du 3 octobre 2003 sur la péréquation
+financière et la compensation des charges17 et les données fournies à cet effet
 par les cantons et les services fédéraux concernés.
 Art. 7
 
@@ -275,17 +276,17 @@ les entreprises dont la Confédération détient plus de 50 % du capital social.
 de l’al. 1, let. e, en accord avec leur conseil d’administration. Il peut faire appel aux
 réviseurs internes et externes. Il remet son rapport au conseil d’administration, qui le
 transmet à l’assemblée générale, et informe sans délai le Conseil fédéral et la Délégation des finances des Chambres fédérales.19
-2 Les tribunaux fédéraux et l’autorité fédérale de surveillance en matière de révision
+2 Les tribunaux fédéraux, l’Autorité fédérale de surveillance des marchés financiers
 
-sont soumis à la surveillance du Contrôle fédéral des finances en tant que cela
-concerne la haute surveillance par l’Assemblée fédérale.20
-
+et l’Autorité fédérale de surveillance en matière de révision20 sont soumis à la surveillance financière du Contrôle fédéral des finances en tant que cela relève de la
+haute surveillance par l’Assemblée fédérale.21
 16
 
 17
 18
 19
 20
+21
 
 4
 
@@ -297,8 +298,9 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 1999, en vigueur depuis le
 1er sept. 1999 (RO 1999 1806 1809; FF 1998 4101).
 Introduit par le ch. I de la LF du 19 mars 1999, en vigueur depuis le 1er sept. 1999
 (RO 1999 1806 1809; FF 1998 4101).
-Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 16 déc. 2005 sur la surveillance de la
-révision, en vigueur depuis le 1er sept. 2007 (RS 221.302)
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+Nouvelle teneur selon le ch. 9 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 614.0
 
@@ -327,7 +329,7 @@ de la Confédération.
 Art. 10
 
 Obligation de renseigner, de collaborer et de donner accès
-aux données21
+aux données22
 
 1 Le Contrôle fédéral des finances est en droit, sans tenir compte d’une éventuelle
 
@@ -344,9 +346,9 @@ personnelles nécessaires à l’exercice de la surveillance financière. Cet ac
 besoin être étendu aux données sensibles. Le Contrôle fédéral des finances ne peut
 enregistrer les données personnelles dont il a ainsi eu connaissance que jusqu’à
 l’achèvement de la procédure de révision. Les accès aux différents systèmes et leurs
-finalités doivent être consignés dans un journal.22
+finalités doivent être consignés dans un journal.23
 
-Art. 1123
+Art. 1124
 
 Relations avec les inspections des finances
 (services de révision interne)
@@ -354,9 +356,9 @@ Relations avec les inspections des finances
 1 Les inspections des finances de l’administration fédérale, des tribunaux fédéraux et
 
 des entreprises et des établissements de la Confédération sont responsables du contrôle de la gestion financière dans leur champ d’activité. Elles dépendent directement
-21
 22
 23
+24
 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994, en vigueur depuis le 1er mars 1995
 (RO 1995 836 840; FF 1994 II 709).
@@ -377,15 +379,15 @@ par le Contrôle fédéral des finances. Celui-ci peut proposer au Conseil féd�
 créer des inspections des finances.
 2 Le Contrôle fédéral des finances s’assure de l’efficacité des contrôles effectués par
 
-les inspections des finances et pourvoit à la coordination. Il peut édicter des directives techniques, en particulier sur les méthodes de travail et les procédures.24 Les inspections des finances lui communiquent leurs programmes de révision annuels et
-tous leurs rapports; ils lui annoncent immédiatement toute irrégularité de portée fondamentale ou d’importance financière considérable.25
+les inspections des finances et pourvoit à la coordination. Il peut édicter des directives techniques, en particulier sur les méthodes de travail et les procédures.25 Les inspections des finances lui communiquent leurs programmes de révision annuels et
+tous leurs rapports; ils lui annoncent immédiatement toute irrégularité de portée fondamentale ou d’importance financière considérable.26
 3 Le Contrôle fédéral des finances assure la formation et la formation continue des
 
 collaborateurs travaillant dans les inspections des finances au sein de l’administration générale de la Confédération.
 
 III. Procédure en cas de contestations, établissement
 de rapports et relations de service
-Art. 1226
+Art. 1227
 
 Constat de la révision et contestations
 
@@ -399,16 +401,16 @@ contester la gestion des fonds et proposer des mesures visant à corriger la sit
 3 Si l’unité contrôlée rejette une contestation se rapportant à la rentabilité, le Contrôle
 
 fédéral des finances soumet ses propositions au département auquel l’unité est rattachée. L’unité administrative ou le Contrôle fédéral des finances peuvent soumettre la
-décision du département au Conseil fédéral.27
+décision du département au Conseil fédéral.28
 4 Si l’unité contrôlée rejette une contestation se rapportant à la régularité ou à la
 
 légalité, le Contrôle fédéral des finances peut établir formellement l’irrégularité ou
 l’illégalité et émettre une directive.
 
-24
 25
 26
 27
+28
 
 6
 
@@ -427,28 +429,28 @@ Loi fédérale
 
 5 L’unité contrôlée peut soumettre la décision du Contrôle fédéral des finances au
 
-Conseil fédéral.28
-6 ...29
+Conseil fédéral.29
+6 …30
 
-Art. 1330
+Art. 1331
 
 Coopération avec d’autres services de contrôle
 
 1 Le Contrôle fédéral des finances échange ses programmes de révision et d’inspec-
 
-tion ...31 avec l’Organe parlementaire de contrôle de l’administration; il coordonne
+tion ...32 avec l’Organe parlementaire de contrôle de l’administration; il coordonne
 ses activités en contact direct avec ces organes.
 2 Lorsque, dans l’exercice de ses fonctions de surveillance, le Contrôle fédéral des
 
 finances constate des problèmes majeurs dans la gestion financière ou des défauts
 dans l’organisation, dans la gestion administrative ou dans l’exécution des tâches, il
 fait part de ses constatations, selon la nature du problème, à l’Administration fédérale des finances, à l’Office fédéral du personnel, à l’Office fédéral de l’informatique
-et de la télécommunication32, à l’Unité de stratégie informatique de la Confédération
-(USIC)33 ou au Préposé fédéral à la protection des données et à la transparence34.
+et de la télécommunication33, à l’Unité de stratégie informatique de la Confédération
+(USIC)34 ou au Préposé fédéral à la protection des données et à la transparence35.
 S’il constate des lacunes ou des défauts dans la législation, il en informe l’Office
 fédéral de la justice. Les unités administratives concernées informent le Contrôle
 fédéral des finances des mesures qu’elles ont prises.
-Art. 1435
+Art. 1436
 
 Rapports et mise en œuvre
 
@@ -463,7 +465,6 @@ résultats du contrôle. Lorsque la révision se prolonge, il établit un rappor
 ral des finances, celui-ci peut publier ce rapport ainsi que l’avis du service contrôlé et
 une éventuelle appréciation de la Délégation des finances.
 
-28
 29
 30
 31
@@ -471,6 +472,7 @@ une éventuelle appréciation de la Délégation des finances.
 33
 34
 35
+36
 
 Nouvelle teneur selon le ch. I de la LF du 19 mars 1999, en vigueur depuis le
 1er sept. 1999 (RO 1999 1806 1809; FF 1998 4101).
@@ -510,16 +512,16 @@ Relations de service
 1 Le Contrôle fédéral des finances correspond directement avec les Commissions des
 
 finances et la Délégation des finances des Chambres fédérales, le Conseil fédéral, les
-unités administratives de la Confédération, les tribunaux fédéraux et les organisations ou les personnes ne faisant pas partie de l’administration fédérale mais soumises à sa surveillance financière.36
+unités administratives de la Confédération, les tribunaux fédéraux et les organisations ou les personnes ne faisant pas partie de l’administration fédérale mais soumises à sa surveillance financière.37
 2 Le Contrôle fédéral des finances fait part au chef du Département fédéral des finan-
 
-ces37 de toutes les affaires qu’il traite directement avec les chefs des autres départements, le chancelier de la Confédération ou avec le Conseil fédéral.
+ces38 de toutes les affaires qu’il traite directement avec les chefs des autres départements, le chancelier de la Confédération ou avec le Conseil fédéral.
 3 Lorsque le Contrôle fédéral des finances constate des anomalies ou des manque-
 
 ments ayant une portée fondamentale ou une importance financière particulière, il en
 informe, outre les services administratifs intéressés, le chef de département responsable et le chef du Département fédéral des finances. Si les manquements constatés
-sont le fait d’une unité du Département fédéral des finances, le président de la Confédération ou, le cas échéant, le vice-président du Conseil fédéral doit en être informé. Le Contrôle fédéral des finances en informe également la Délégation des finances.38 S’il le juge opportun, il en informe le Conseil fédéral en lieu et place du chef
-du département concerné.39 40
+sont le fait d’une unité du Département fédéral des finances, le président de la Confédération ou, le cas échéant, le vice-président du Conseil fédéral doit en être informé. Le Contrôle fédéral des finances en informe également la Délégation des finances.39 S’il le juge opportun, il en informe le Conseil fédéral en lieu et place du chef
+du département concerné.40 41
 
 IV. Rapports avec les cantons
 Art. 16
@@ -530,11 +532,11 @@ Limites de la surveillance de la Confédération
 
 des prestations financières fédérales (subventions, prêts, avances) auprès des cantons
 qui en reçoivent, en tant qu’une loi ou un arrêté fédéral prévoit ce contrôle.
-36
 37
 38
 39
 40
+41
 
 8
 
@@ -580,23 +582,23 @@ V. Secrétariat des commissions des finances
 et de la Délégation des finances des Chambres fédérales
 Art. 18
 
-...41
+…42
 
 1 Le secrétaire des commissions des finances et de la Délégation des finances des
 
 Chambres fédérales dirige le secrétariat commun selon les dispositions des art. 48 à
-50 de la loi du 23 mars 1962 sur les rapports entre les conseils42. Il dispose, à cet
+50 de la loi du 23 mars 1962 sur les rapports entre les conseils43. Il dispose, à cet
 effet, des mêmes droits que le Contrôle fédéral des finances pour obtenir la documentation, demander des renseignements, consulter des dossiers et requérir des
 appuis. Il assure la liaison entre les commissions des finances et la Délégation des
 finances d’une part, le Contrôle fédéral des finances et les autorités et services soumis à la surveillance financière d’autre part.
 2 La nomination du secrétaire par la Délégation administrative de l’Assemblée fédé-
 
-rale est soumise à l’approbation de la Délégation des finances. Sur le plan administratif, le secrétariat est rattaché aux services du Parlement, qui mettent à sa disposition le personnel nécessaire.43
+rale est soumise à l’approbation de la Délégation des finances. Sur le plan administratif, le secrétariat est rattaché aux services du Parlement, qui mettent à sa disposition le personnel nécessaire.44
 
-41
 42
-
 43
+
+44
 
 Tit. médian abrogé par le ch. I de la LF du 7 oct. 1994 (RO 1995 836; FF 1994 II 709).
 [RO 1962 811, 1984 768, 1985 452, 1987 600 art. 16 ch. 3, 1989 257, 1990 1642,
@@ -613,7 +615,7 @@ Contrôle
 
 2bis Les relations particulières qui lient la Délégation des finances, les Commissions
 des finances et leur secrétariat au Contrôle fédéral des finances sont fixées dans le
-règlement des Commissions des finances et de la Délégation des finances des Chambres fédérales du 8 novembre 198544.45
+règlement des Commissions des finances et de la Délégation des finances des Chambres fédérales du 8 novembre 198545.46
 3 Les commissions des finances et la Délégation des finances ordonnent, au surplus,
 
 la gestion du secrétariat dans leur règlement.
@@ -631,12 +633,12 @@ la Banque nationale suisse;
 
 b.
 
-la Caisse nationale suisse d’assurance en cas d’accidents (CNA), à l’exception de l’assurance militaire si sa gestion est transférée à la CNA.46
+la Caisse nationale suisse d’assurance en cas d’accidents (CNA), à l’exception de l’assurance militaire si sa gestion est transférée à la CNA.47
 
 2 D’autres réglementations particulières doivent être expressément prévues dans une
 
 loi.
-Art. 2047
+Art. 2048
 Art. 21
 
 Prescriptions d’exécution
@@ -650,16 +652,16 @@ Entrée en vigueur et clause abrogatoire
 1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 2 Est abrogé à la même date le règlement pour le contrôle des finances (approuvé par
 
-l’Assemblée fédérale le 2 avril 192748).
-Date de l’entrée en vigueur: 1er janvier 196849
+l’Assemblée fédérale le 2 avril 192749).
+Date de l’entrée en vigueur: 1er janvier 196850
 
-44
 45
 46
-
 47
+
 48
 49
+50
 
 10
 

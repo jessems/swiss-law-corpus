@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547"
 title: "Legge federale del 28 giugno 1967 sul controllo federale delle finanze (Legge sul Controllo delle finanze, LCF)"
 short: "LCF"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Controllo federale delle finanze
 614.0
 
 (Legge sul Controllo delle finanze, LCF)1
-del 28 giugno 1967 (Stato 1° agosto 2008)
+del 28 giugno 1967 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 85 numeri 10 e 11, e 102 numeri 14 e 15 della Costituzione
@@ -132,8 +132,8 @@ FF 1998 3691).
 Nuovo testo giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
 (RU 1999 1806 1809; FF 1998 3691).
 Nuovo testo del per. giusta il n. II 25 della LF del 20 mar. 2008 concernente
-l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437
-3453; FF 2007 5575).
+l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008
+(RU 2008 3437 3453; FF 2007 5575).
 Nuovo testo del per. 2 giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 (RU 1995 836 840; FF 1994 II 645).
 
@@ -298,10 +298,9 @@ Introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
 
 Legge federale
 
-2 I tribunali della Confederazione e l’Autorità federale di sorveglianza dei revisori
-
-sono sottoposti alla vigilanza finanziaria del Controllo federale delle finanze, in
-quanto serva all’esercizio dell’alta vigilanza dell’Assemblea federale.20
+2 I tribunali della Confederazione, l’Autorità federale di vigilanza sui mercati finanziari e l’Autorità federale di sorveglianza dei revisori20 sono sottoposti alla vigilanza
+finanziaria del Controllo federale delle finanze, in quanto serva all’esercizio dell’alta
+vigilanza dell’Assemblea federale.21
 3 Il Controllo federale delle finanze esercita la vigilanza finanziaria anche dove la
 
 legge o lo statuto preveda un controllo interno.
@@ -312,7 +311,7 @@ Documentazione
 1 La Cancelleria federale comunica al Controllo federale delle finanze tutte le riso-
 
 luzioni dell’Assemblea federale e del Consiglio federale attenenti alla gestione finanziaria della Confederazione.
-2 I Dipartimenti, i loro uffici e i tribunali della Confederazione21 comunicano al Con-
+2 I Dipartimenti, i loro uffici e i tribunali della Confederazione22 comunicano al Con-
 
 trollo federale delle finanze le istruzioni e le ordinanze date in virtù di quelle risoluzioni.
 3 A domanda del Controllo federale delle finanze, i Dipartimenti e gli uffici devono
@@ -320,7 +319,7 @@ trollo federale delle finanze le istruzioni e le ordinanze date in virtù di que
 consegnargli tutti i documenti relativi a negozi giuridici e a dichiarazioni impegnative, in quanto possano concernere la gestione finanziaria della Confederazione.
 Art. 10
 
-Informazione, assistenza e accesso ai dati22
+Informazione, assistenza e accesso ai dati23
 
 1 Il Controllo federale delle finanze è autorizzato, indipendentemente da eventuali
 
@@ -335,37 +334,37 @@ finanze il diritto di richiamare dalle relative raccolte i dati, compresi i dati
 necessari per lo svolgimento della vigilanza finanziaria. All’occorrenza il diritto
 d’accesso comprende pure dati personali degni di particolare protezione. Il Controllo
 federale delle finanze può memorizzare i dati personali richiamati solo fino al termine della procedura di revisione. Le richieste d’accesso alle diverse raccolte di dati
-come pure i relativi scopi devono essere iscritti in un registro.23
-Art. 1124
+come pure i relativi scopi devono essere iscritti in un registro.24
 
-Rapporto con gli ispettorati delle finanze (revisione interna)
-
-1 Gli ispettorati delle finanze dell’Amministrazione federale, compresi quelli dei
-
-tribunali della Confederazione, delle aziende e degli stabilimenti della Confederazio20
+20
 21
 22
 23
 24
 
-Nuovo testo il n. 1 dell’all. alla LF del 16 dic. 2005 sui revisori, in vigore dal 1° set. 2007
-(RS 221.302).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Nuovo testo giusta il n. 9 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 Nuova espressione giusta il n. 1 dell’all. alla LF del 16 dic. 2005 sui revisori, in vigore dal
 1° set. 2007 (RS 221.302). Di detta modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 (RU 1995 836 840; FF 1994 II 645).
 Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 (RU 1995 836 840; FF 1994 II 645).
-Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 836 840; FF 1994 II 645).
 
 5
 
 614.0
+Art. 1125
 
 Controllo
 
-ne sono responsabili del controllo finanziario nel loro ambito. Essi sono direttamente
+Rapporto con gli ispettorati delle finanze (revisione interna)
+
+1 Gli ispettorati delle finanze dell’Amministrazione federale, compresi quelli dei
+
+tribunali della Confederazione, delle aziende e degli stabilimenti della Confederazione sono responsabili del controllo finanziario nel loro ambito. Essi sono direttamente
 subordinati alla direzione dell’ufficio o dell’azienda, ma nell’adempimento dei loro
 compiti di controllo sono autonomi ed indipendenti. I loro regolamenti sottostanno
 all’approvazione del Controllo federale delle finanze. Il Controllo federale delle
@@ -373,16 +372,16 @@ finanze può proporre al Consiglio federale la creazione di ispettorati delle fi
 2 Il Controllo federale delle finanze sorveglia l’efficacia dei controlli degli ispettorati
 delle finanze e ne cura la coordinazione. Esso può emanare istruzioni tecniche,
 segnatamente sotto forma di indicazioni relative al metodo di lavoro e al modo di
-procedere.25 Gli ispettorati delle finanze gli trasmettono per conoscenza i programmi
+procedere.26 Gli ispettorati delle finanze gli trasmettono per conoscenza i programmi
 annuali di revisione nonché tutti i rapporti e gli comunicano senza indugio i difetti
-constatati che hanno un’importanza fondamentale o una notevole rilevanza finanziaria.26
+constatati che hanno un’importanza fondamentale o una notevole rilevanza finanziaria.27
 3 Il Controllo federale delle finanze cura la formazione ed il perfezionamento dei
 
 collaboratori degli ispettorati delle finanze nell’Amministrazione generale della Confederazione.
 
 III. Procedura in caso di contestazione, presentazione
 di rapporti e relazioni di servizio
-Art. 1227
+Art. 1228
 
 Risultati della verifica e contestazioni
 
@@ -396,13 +395,8 @@ misure.
 3 Se l’unità amministrativa oggetto della verifica respinge una contestazione del
 
 Controllo federale delle finanze riguardante la redditività, questo sottopone le sue
-proposte al dipartimento interessato. La decisione del dipartimento può essere impugnata dall’unità amministrativa e dal Controllo federale delle finanze presso il
-Consiglio federale.28
-4 Se l’unità amministrativa oggetto della verifica respinge una contestazione del
+proposte al dipartimento interessato. La decisione del dipartimento può essere impu-
 
-Controllo federale delle finanze riguardante la regolarità o la legalità, questo può
-constatare formalmente la violazione della regolarità o della legalità ed emanare una
-direttiva.
 25
 26
 27
@@ -410,44 +404,85 @@ direttiva.
 
 6
 
+Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
+(RU 1995 836 840; FF 1994 II 645).
 Nuovo testo del per. giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
 (RU 1999 1806 1809; FF 1998 3691).
 Per. introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
 (RU 1999 1806 1809; FF 1998 3691).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
 (RU 1995 836 840; FF 1994 II 645).
-Per. introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
-(RU 1999 1806 1809; FF 1998 3691).
 
 614.0
 
 Legge federale
 
-5 L’unità amministrativa oggetto della verifica può impugnare la decisione del Controllo federale delle finanze presso il Consiglio federale.29
-6 ...30
+gnata dall’unità amministrativa e dal Controllo federale delle finanze presso il
+Consiglio federale.29
+4 Se l’unità amministrativa oggetto della verifica respinge una contestazione del
 
-Art. 1331
+Controllo federale delle finanze riguardante la regolarità o la legalità, questo può
+constatare formalmente la violazione della regolarità o della legalità ed emanare una
+direttiva.
+5 L’unità amministrativa oggetto della verifica può impugnare la decisione del Controllo federale delle finanze presso il Consiglio federale.30
+6 …31
+
+Art. 1332
 
 Collaborazione con altri uffici di controllo
 
 1 Il
 
-Controllo federale delle finanze ...32 e l’Organo parlamentare di controllo
+Controllo federale delle finanze …33 e l’Organo parlamentare di controllo
 dell’Amministrazione si scambiano i programmi di revisione e di verifica e coordinano in stretto contatto le loro attività.
 2 Se, nello svolgimento della sua attività di vigilanza, il Controllo federale delle
 
 finanze rileva problemi fondamentali nella gestione finanziaria o difetti nell’organizzazione, nella gestione dell’amministrazione o nell’adempimento dei compiti, comunica queste constatazioni all’Amministrazione federale delle finanze, all’Ufficio
-federale del personale, all’Ufficio federale dell’informatica e della telecomunicazione33, all’Organo strategia informatica della Confederazione (OSIC) 34 o all’Incaricato federale della protezione dei dati e della trasparenza35. Se constata lacune o
+federale del personale, all’Ufficio federale dell’informatica e della telecomunicazione34, all’Organo strategia informatica della Confederazione (OSIC) 35 o all’Incaricato federale della protezione dei dati e della trasparenza36. Se constata lacune o
 difetti nella legislazione, ne informa l’Ufficio federale di giustizia. Le unità amministrative interessate redigono per il Controllo federale delle finanze un rapporto sulle
 misure da esse adottate.
-Art. 1436
+Art. 1437
 
 Presentazione del rapporto e attuazione
 
 1 A conclusione di ogni verifica, il Controllo federale delle finanze redige un rap-
 
 porto. Lo trasmette, assieme a tutti i relativi atti, alla Delegazione delle finanze delle
-Camere federali unitamente al parere dell’organo oggetto della verifica e a un riassunto. Esso sottopone il riassunto dell’operazione anche al capo del dipartimento
+Camere federali unitamente al parere dell’organo oggetto della verifica e a un rias29
+30
+31
+32
+33
+34
+35
+36
+37
+
+Per. introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
+(RU 1999 1806 1809; FF 1998 3691).
+Nuovo testo giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
+(RU 1999 1806 1809; FF 1998 3691).
+Abrogato dal n. I della LF del 19 mar. 1999 (RU 1999 1806; FF 1998 3691).
+Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
+(RU 1995 836 840; FF 1994 II 645).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
+(RU 1999 1806 1809; FF 1998 3691).
+
+7
+
+614.0
+
+Controllo
+
+sunto. Esso sottopone il riassunto dell’operazione anche al capo del dipartimento
 interessato dai risultati della verifica. Nel caso di lunghe revisioni, redige rapporti
 intermedi.
 2 Dopo aver trattato un rapporto di verifica del Controllo federale delle finanze, la
@@ -458,39 +493,8 @@ dell’organo oggetto della verifica, come pure eventuali proprie valutazioni.
 
 Controllo federale delle finanze riferisce ogni anno alla Delegazione delle
 finanze e al Consiglio federale sulla portata e sugli aspetti più importanti della sua
-
-29
-30
-31
-32
-33
-34
-35
-36
-
-Nuovo testo giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
-(RU 1999 1806 1809; FF 1998 3691).
-Abrogato dal n. I della LF del 19 mar. 1999 (RU 1999 1806; FF 1998 3691).
-Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 836 840; FF 1994 II 645).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Nuovo testo giusta il n. I della LF del 19 mar. 1999, in vigore dal 1° set. 1999
-(RU 1999 1806 1809; FF 1998 3691).
-
-7
-
-614.0
-
-Controllo
-
 attività di revisione, su accertamenti e valutazioni rilevanti, come pure sulle pendenze e sui motivi degli eventuali ritardi. Il rapporto è pubblicato.
+
 4 Sulla base delle pendenze indicate nei rapporti annuali del Controllo federale delle
 
 finanze, il Consiglio federale si assicura che sia dato seguito alle contestazioni
@@ -504,10 +508,10 @@ Relazioni di servizio
 
 finanze e la Delegazione delle finanze delle Camere federali, il Consiglio federale, le
 unità amministrative della Confederazione, i tribunali della Confederazione nonché
-le organizzazioni sottoposte alla vigilanza finanziaria e le persone fuori dell’Amministrazione federale.37
+le organizzazioni sottoposte alla vigilanza finanziaria e le persone fuori dell’Amministrazione federale.38
 2 Il Controllo federale delle finanze comunica al capo del Dipartimento federale delle
 
-finanze38 tutte le faccende che tratta direttamente con i capi degli altri Dipartimenti,
+finanze39 tutte le faccende che tratta direttamente con i capi degli altri Dipartimenti,
 il Cancelliere della Confederazione o il Consiglio federale.
 3 Se il Controllo federale delle finanze constata particolari anomalie o lacune sostan-
 
@@ -515,27 +519,14 @@ ziali o di rilevante importanza finanziaria, ne informa, oltre i servizi interes
 capo del Dipartimento competente e il capo del Dipartimento federale delle finanze.
 Se le lacune constatate concernono la gestione finanziaria di servizi del Dipartimento
 federale delle finanze, ne devono essere informati il presidente della Confederazione
-o il vicepresidente del Consiglio federale. Contemporaneamente, il Controllo federale delle finanze informa la Delegazione delle finanze.39 Se lo ritiene opportuno,
-può informare il Consiglio federale anziché il capo del dipartimento competente.40 41
+o il vicepresidente del Consiglio federale. Contemporaneamente, il Controllo federale delle finanze informa la Delegazione delle finanze.40 Se lo ritiene opportuno,
+può informare il Consiglio federale anziché il capo del dipartimento competente.41 42
 
-IV. Rapporti con i Cantoni
-Art. 16
-
-Ampiezza della vigilanza
-
-1 Il
-
-Controllo federale delle finanze, nell’ambito delle sue competenze, esamina
-presso i Cantoni l’impiego delle prestazioni finanziarie federali (sussidi, mutui, anticipazioni), sempreché tale controllo sia previsto da una legge o un decreto federale.
-
-2 Negli altri casi, esso può esaminare l’impiego delle prestazioni federali solo con il
-consenso del Governo cantonale.
-
-37
 38
 39
 40
 41
+42
 
 8
 
@@ -553,6 +544,18 @@ Introdotto dal n. I della LF del 18 dic. 1992, in vigore dal 1° gen. 1994
 
 Legge federale
 
+IV. Rapporti con i Cantoni
+Art. 16
+
+Ampiezza della vigilanza
+
+1 Il
+
+Controllo federale delle finanze, nell’ambito delle sue competenze, esamina
+presso i Cantoni l’impiego delle prestazioni finanziarie federali (sussidi, mutui, anticipazioni), sempreché tale controllo sia previsto da una legge o un decreto federale.
+
+2 Negli altri casi, esso può esaminare l’impiego delle prestazioni federali solo con il
+consenso del Governo cantonale.
 3 Esso collabora, in generale, con i controlli cantonali delle finanze e può affidare
 
 loro determinati compiti di revisione.
@@ -577,35 +580,24 @@ V. Segreteria delle Commissioni delle finanze
 e della Delegazione delle finanze delle Camere federali
 Art. 18
 
-...42
+...43
 
 1 Il segretario delle Commissioni delle finanze e della Delegazione delle finanze
 
 delle Camere federali dirige la segreteria comune conformemente alle disposizioni
-degli articoli 48 a 50 della legge federale del 23 marzo 196243 sui rapporti fra i
+degli articoli 48 a 50 della legge federale del 23 marzo 196244 sui rapporti fra i
 Consigli. A tale scopo egli ha, come il Controllo federale delle finanze, la facoltà di
 procurare la documentazione, chiedere informazioni, esaminare inserti ed esigere
 l’assistenza delle autorità. Provvede al collegamento tra le Commissioni delle finanze e la Delegazione delle finanze, da una parte, il Controllo federale delle finanze e
 le autorità e uffici sottoposti alla vigilanza finanziaria, dall’altra.
-2 La nomina del segretario da parte della Delegazione amministrativa dell’Assemblea
 
-federale dev’essere validata dalla Delegazione delle finanze. La segreteria è aggregata amministrativamente ai servizi del Parlamento che le mettono a disposizione il
-personale necessario.44
-2bis Le
-
-particolari relazioni esistenti tra la Delegazione e le Commissioni delle
-finanze e la loro segreteria, da una parte, e il Controllo federale delle finanze,
-
-42
 43
-
 44
 
 Tit. abrogato dal n. I della LF del 7 ott. 1994 (RU 1995 836; FF 1994 II 645).
-[RU 1962 811, 1984 768, 1985 452, 1987 600 art. 16 n. 3, 1989 257, 1990 1642, 1992
-2344, 2000 273. RU 2003 3543 allegato n. I 3 ]. Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
-Nuovo testo giusta il n. 8 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273 277; FF 1999 4178 4961).
+[RU 1962 811, 1984 768, 1985 452, 1987 600 art. 16 n. 3, 1989 257, 1990 1642,
+1992 2344, 2000 273. RU 2003 3543 allegato n. I 3 ]. Vedi ora la L del 13 dic. 2002 sul
+Parlamento (RS 171.10).
 
 9
 
@@ -613,7 +605,15 @@ Nuovo testo giusta il n. 8 dell’all. della LF dell’8 ott. 1999, in vigore da
 
 Controllo
 
-dall’altra, sono disciplinate nel regolamento dell’8 novembre 198545 delle Commissioni delle finanze e della Delegazione delle finanze delle Camere federali.46
+2 La nomina del segretario da parte della Delegazione amministrativa dell’Assemblea
+
+federale dev’essere validata dalla Delegazione delle finanze. La segreteria è aggregata amministrativamente ai servizi del Parlamento che le mettono a disposizione il
+personale necessario.45
+2bis Le
+
+particolari relazioni esistenti tra la Delegazione e le Commissioni delle
+finanze e la loro segreteria, da una parte, e il Controllo federale delle finanze,
+dall’altra, sono disciplinate nel regolamento dell’8 novembre 198546 delle Commissioni delle finanze e della Delegazione delle finanze delle Camere federali.47
 3 Del rimanente, le Commissioni delle finanze e la Delegazione delle finanze disciplinano nel loro regolamento la gestione della segreteria.
 
 VI. Disposizioni finali
@@ -630,37 +630,29 @@ la Banca nazionale svizzera;
 b.
 
 l’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI),
-fatta eccezione per l’assicurazione militare se la sua gestione gli è trasferita.47
+fatta eccezione per l’assicurazione militare se la sua gestione gli è trasferita.48
 
 2 Altri ordinamenti particolari devono essere espressamente previsti dalla legge.
 
-Art. 2048
+Art. 2049
 Art. 21
 
 Prescrizioni d’esecuzione
 
 Le prescrizioni d’esecuzione della presente legge saranno date mediante decreto
 federale d’obbligatorietà generale, non soggetto a referendum.
-Art. 22
-
-Entrata in vigore e clausola abrogativa
-
-1 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge.
-2 A quella data è abrogato il regolamento per il controllo federale delle finanze,
-approvato dall’Assemblea federale il 2 aprile 192749.
-
-Data dell’entrata in vigore: 1° gennaio 196850
 
 45
 46
 47
-
 48
+
 49
-50
 
 10
 
+Nuovo testo giusta il n. 8 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 273 277; FF 1999 4178 4961).
 RS 171.126
 Introdotto dal n. 8 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
 (RU 2000 273 277; FF 1999 4178 4961).
@@ -668,5 +660,31 @@ Nuovo testo giusta in n. I 3 della LF del 18 mar. 2005 sul trasferimento della g
 dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005 (RU 2005 2881 2883;
 FF 2004 2493).
 Abrogato dal n. II della LF del 22 giu. 1990 (RU 1990 1642; FF 1986 II 1149 III 178).
+
+614.0
+
+Legge federale
+
+Art. 22
+
+Entrata in vigore e clausola abrogativa
+
+1 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge.
+2 A quella data è abrogato il regolamento per il controllo federale delle finanze,
+approvato dall’Assemblea federale il 2 aprile 192750.
+
+Data dell’entrata in vigore: 1° gennaio 196851
+
+50
+51
+
 [CS 6 21]
 DCF del 23 ott. 1967 (RU 1967 1553).
+
+11
+
+614.0
+
+12
+
+Controllo
