@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Verordnung vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV)"
 short: "GUMV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20070401-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.122.1
 
 (GUMV)
-vom 14. Februar 2007 (Stand am 1. April 2007)
+vom 14. Februar 2007 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absätze 2 und 3 Buchstabe b, 12 Absatz 4 und 35 Absatz 1
@@ -187,13 +187,10 @@ d.
 
 ein abgeschlossenes Studium einer schweizerischen universitären Hochschule in Chemie, Biochemie, Mikrobiologie oder Biologie; oder
 
-e.
+e.3 ein abgeschlossenes Studium einer universitären Hochschule in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie nach dem Medizinalberufegesetz vom 23. Juni 20064.
+2 Anstelle einer Ausbildung nach Absatz 1 kann eine gleichwertige Ausbildung an-
 
-ein abgeschlossenes Studium einer universitären Hochschule in Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie nach dem Bundesgesetz vom 19. Dezember 18773 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft.
-
-2 Anstelle einer Ausbildung nach Absatz 1 kann eine gleichwertige Ausbildung
-
-anerkannt werden. Das Departement entscheidet über die Gleichwertigkeit.
+erkannt werden. Das Departement entscheidet über die Gleichwertigkeit.
 Art. 8
 
 Betriebliche Voraussetzungen
@@ -213,8 +210,11 @@ Untersuchungen ist dem Bundesamt einzureichen.
 
 2
 3
+4
 
 SR 412.10
+Fassung gemäss Anhang 2 Ziff. 1 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
+in Kraft seit 1. Jan. 2009 (SR 811.113.3).
 SR 811.11
 
 3
@@ -295,7 +295,7 @@ Akkreditierte Laboratorien
 1 Verfügt ein nach Artikel 8 Absatz 1 GUMG bewilligtes Laboratorium über eine
 
 Akkreditierung nach der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 19964, so ersetzen die Nachkontrollen der Schweizerischen Akkreditierungsstelle im akkreditierten Bereich die periodischen Inspektionen nach Artikel 12
+17. Juni 19965, so ersetzen die Nachkontrollen der Schweizerischen Akkreditierungsstelle im akkreditierten Bereich die periodischen Inspektionen nach Artikel 12
 Absatz 1.
 2 Die Schweizerische Akkreditierungsstelle informiert das Bundesamt laufend über
 
@@ -342,7 +342,7 @@ zu stellen.
 berichte sicher aufzubewahren oder, falls dies nicht möglich ist, dem Bundesamt zu
 übergeben.
 
-4
+5
 
 SR 946.512
 
@@ -436,7 +436,7 @@ dem Stand von Wissenschaft und Technik gewährleistet ist.
 Ärztin oder dem veranlassenden Arzt melden, an welches ausländische Laboratorium es den Auftrag weiterleitet.
 3 Für die Weiterleitung von Patientendaten an ein ausländisches Laboratorium gelten
 
-die Anforderungen nach Artikel 6 des Bundesgesetzes vom 19. Juni 19925 über den
+die Anforderungen nach Artikel 6 des Bundesgesetzes vom 19. Juni 19926 über den
 Datenschutz.
 
 3. Kapitel: Durchführung von Reihenuntersuchungen
@@ -483,7 +483,7 @@ der Meldung sind die Gründe für den Abbruch anzugeben.
 
 von sechs Monaten nach Abschluss oder Abbruch der Reihenuntersuchung einen
 Schlussbericht einreichen. Dieser enthält insbesondere:
-5
+6
 
 SR 235.1
 
@@ -592,7 +592,7 @@ Inspektion (pro Halbtag und Inspektorin/Inspektor)
 
 2 Für Verfügungen und Dienstleistungen nach Artikel 5 Absatz 3 der Allgemeinen
 
-Gebührenverordnung vom 8. September 20046 (AllgGebV) kann ein Zuschlag von
+Gebührenverordnung vom 8. September 20047 (AllgGebV) kann ein Zuschlag von
 bis zu 50 Prozent des ordentlichen Gebührenansatzes erhoben werden.
 3 Im Übrigen gelten die Bestimmungen der AllgGebV.
 
@@ -644,7 +644,7 @@ kann sie für öffentlich erklären.
 2 Die Mitglieder der Expertenkommission und alle anderen Personen, die sie zur
 
 Erfüllung ihrer Aufgaben beizieht, sind zur Wahrung des Amtsgeheimnisses verpflichtet, soweit das Departement sie im Einzelfall nicht ausdrücklich davon entbindet.
-6
+7
 
 SR 172.041.1
 
@@ -679,13 +679,13 @@ Finanzierung
 2 Die
 
 Mitglieder der Expertenkommission werden nach der Verordnung vom
-12. Dezember 19967 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
+12. Dezember 19968 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
 Art. 35
 
 Anwendbares Recht
 
 Im Übrigen gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni
-19968.
+19969.
 
 7. Kapitel: Schlussbestimmungen
 Art. 36
@@ -699,13 +699,13 @@ Art. 37
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 4. Dezember 20009 über die nationale Ethikkommission
+1. Verordnung vom 4. Dezember 200010 über die nationale Ethikkommission
 im Bereich der Humanmedizin
 Art. 2 Abs. 2 Bst. d
 ...
-7
 8
 9
+10
 
 10
 
@@ -717,7 +717,7 @@ Genetische Untersuchungen beim Menschen – V
 
 810.122.1
 
-2. Verordnung vom 27. Juni 199510 über die Krankenversicherung
+2. Verordnung vom 27. Juni 199511 über die Krankenversicherung
 Art. 53 Bst. ebis
 ...
 Art. 134 Abs. 3
@@ -735,7 +735,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-10
+11
 
 SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
@@ -751,9 +751,9 @@ Anhang 1
 Qualitätsmanagementsystem
 Europäische Norm EN ISO/IEC 17025 (2005) (Allgemeine Anforderungen an die
 Kompetenz von Prüf- und Kalibrierlaboratorien) oder EN ISO/IEC 15189 (2003)
-(Medizinische Laboratorien – Besondere Anforderungen an die Qualität und Kompetenz).11
+(Medizinische Laboratorien – Besondere Anforderungen an die Qualität und Kompetenz).12
 
-11
+12
 
 12
 
@@ -768,9 +768,9 @@ Anhang 2
 
 Externe Qualitätskontrolle
 Konzept QUALAB für Qualitätssicherung im medizinischen Labor (Version 1.1,
-1999).12
+1999).13
 
-12
+13
 
 Der Text des Konzepts kann beim Sekretariat der Schweizerischen Kommission für
 Qualitätssicherung im medizinischen Labor (QUALAB), Case postale 44,

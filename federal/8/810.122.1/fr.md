@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordonnance du 14 février 2007 sur l'analyse génétique humaine (OAGH)"
 short: "OAGH"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20070401-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’analyse génétique humaine
 810.122.1
 
 (OAGH)
-du 14 février 2007 (Etat le 1er avril 2007)
+du 14 février 2007 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 2 et 3, let. b, 12, al. 4, et 35, al. 1, de la loi fédérale du
@@ -186,12 +186,9 @@ d.
 d’une formation complète d’une haute école universitaire suisse en chimie,
 en biochimie, en microbiologie ou en biologie; ou
 
-e.
-
-d’une formation complète d’une haute école universitaire suisse en médecine
+e.3 d’une formation complète d’une haute école universitaire en médecine
 humaine, en médecine dentaire, en médecine vétérinaire ou en pharmacie au
-sens de la loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération
-suisse3.
+sens de la loi fédérale du 23 juin 2006 sur les professions médicales universitaires4.
 2 Une formation équivalente peut être reconnue en lieu et place d’une formation
 mentionnée à l’al. 1. Le département décide de l’équivalence.
 Art. 8
@@ -243,8 +240,10 @@ l’art. 9, al. 2.
 
 2
 3
+4
 
 RS 412.10
+Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 nov. 2008 concernant les examens LPMéd, en vigueur depuis le 1er janv. 2009 (RS 811.113.3).
 RS 811.11
 
 3
@@ -285,7 +284,7 @@ Laboratoires accrédités
 1 Lorsqu’un
 
 laboratoire autorisé au sens de l’art. 8, al. 1, LAGH est accrédité
-conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation4,
+conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation5,
 les contrôles du Service d’accréditation suisse se substituent dans le domaine accrédité à l’inspection périodique au sens de l’art. 12, al. 1.
 
 2 Le Service d’accréditation suisse informe au fur et à mesure l’office de l’octroi, du
@@ -298,7 +297,7 @@ Retrait, suspension ou modification de l’autorisation
 
 1 L’office peut retirer, suspendre ou modifier l’autorisation lorsque:
 
-4
+5
 
 4
 
@@ -435,7 +434,7 @@ le nom du laboratoire étranger mandaté.
 3 La transmission de données concernant un patient à un laboratoire étranger est
 
 soumise aux exigences stipulées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la
-protection des données5.
+protection des données6.
 
 Chapitre 3
 
@@ -448,7 +447,7 @@ Demande d’autorisation
 1 L’autorisation d’effectuer un dépistage doit être demandée à l’office.
 2 La demande doit comprendre:
 
-5
+6
 
 6
 
@@ -591,7 +590,7 @@ inspection (par demi-journée et par inspecteur)
 
 2 Pour les décisions et prestations au sens de l’art. 5, al. 3, de l’ordonnance générale
 
-du 8 septembre 2004 sur les émoluments (OGEmol)6, un supplément de 50 % au
+du 8 septembre 2004 sur les émoluments (OGEmol)7, un supplément de 50 % au
 plus peut être perçu en sus du tarif ordinaire des émoluments.
 3 Au surplus, les dispositions de l’OGEmol sont applicables.
 
@@ -608,7 +607,7 @@ Composition et nomination
 
 listes des domaines suivants:
 
-6
+7
 
 8
 
@@ -679,16 +678,16 @@ Financement
 
 membres de la commission d’experts sont indemnisés conformément à
 l’ordonnance du 12 décembre 1996 sur les indemnités journalières et les autres
-indemnités versées aux membres des commissions extraparlementaires7.
+indemnités versées aux membres des commissions extraparlementaires8.
 Art. 35
 
 Droit applicable
 
-Au surplus, les dispositions de l’ordonnance du 3 juin 1996 sur les commissions8
+Au surplus, les dispositions de l’ordonnance du 3 juin 1996 sur les commissions9
 sont applicables.
 
-7
 8
+9
 
 RS 172.311
 RS 172.31
@@ -716,10 +715,10 @@ Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 1. Ordonnance du 4 décembre 2000 sur la Commission nationale d’éthique
-dans le domaine de la médecine humaine9
+dans le domaine de la médecine humaine10
 Art. 2, al. 2, let. d
 ...
-2. Ordonnance du 27 juin 1995 sur l’assurance-maladie10
+2. Ordonnance du 27 juin 1995 sur l’assurance-maladie11
 Art. 53, let. ebis
 ...
 Art. 134, al. 3
@@ -736,8 +735,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-9
 10
+11
 
 10
 
@@ -755,9 +754,9 @@ Système de gestion de la qualité
 Norme européenne EN ISO/CEI 17025 (2005) (Exigences générales concernant la
 compétence des laboratoires d’étalonnages et d’essais) ou EN ISO/CEI 15189
 (2003) (Laboratoires d’analyses de biologie médicale – Exigences particulières
-concernant la qualité et la compétence).11
+concernant la qualité et la compétence).12
 
-11
+12
 
 Les normes européennes EN ISO/CEI peuvent être commandées à l’Association suisse de
 normalisation, Bürglistrasse 29, 8400 Winterthur ou sur le site Internet www.snv.ch.
@@ -773,9 +772,9 @@ Annexe 2
 
 Contrôle de qualité externe
 Concept d’assurance qualité dans le laboratoire médical (QUALAB, Version 1.1,
-1999).12
+1999).13
 
-12
+13
 
 12
 
