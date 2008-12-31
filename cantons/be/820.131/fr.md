@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104790/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ l'Office des ponts et chaussées,
 
 b
 
-l'Office de la protection des eaux et de la gestion des déchets,
+l'Office des eaux et des déchets, [Teneur du 29. 10. 2008]
 
 c
 
@@ -185,7 +185,7 @@ entreprises qui utilisent principalement des micro-organismes pathogènes pour l
 
 c
 
-l'Office de la protection des eaux et de la gestion des déchets, [Ancienne lettre b]
+l'Office des eaux et des déchets, [Teneur du 29. 10. 2008]
 
 d
 
@@ -260,7 +260,7 @@ le Laboratoire cantonal,
 
 b
 
-l'Office de la protection des eaux et de la gestion des déchets,
+l'Office des eaux et des déchets, [Teneur du 29. 10. 2008]
 
 c
 
@@ -320,8 +320,8 @@ protection civile prêts pour leur utilisation en cas d'accident majeur.
 
 immobilière est compétente.
 Art. 9
-Office de la protection des eaux et de la gestion des déchets
-1 L'Office de la protection des eaux et de la gestion des déchets
+l'Office des eaux et des déchets, [Teneur du 29. 10. 2008]
+1 L'Office des eaux et des déchets, [Teneur du 29. 10. 2008]
 
 a
 
@@ -470,3 +470,6 @@ publiques dans les domaines de compétence de la Direction de l'économie publiq
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+29.10.2008 O
+ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
+de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
