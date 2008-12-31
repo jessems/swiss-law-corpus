@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/53471/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/53476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10060"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Verweigerung und Entzug der Niederlassung
 
 1 Für die Verweigerung und den Entzug der Niederlassung gelten die Vorschriften des Artikels 45 der
 
-Bundesverfassung 6 . Verträge mit andern Kantonen bleiben vorbehalten.
+Bundesverfassung 5 . Verträge mit andern Kantonen bleiben vorbehalten.
 
 2 Für die Ausländer gelten die besonderen Vorschriften des Bundesrechtes.
 
@@ -60,7 +60,7 @@ b. Besondere Vorschriften
 
 Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die
 Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich
-zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. 7
+zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. 6
 
 2 Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften
 
@@ -68,12 +68,12 @@ abgeben.
 
 3 Dagegen müssen die in ihre Heimatgemeinde zurückkehrenden Bürger die Ausweisschriften bei der
 
-Gemeinde hinterlegen. 8
+Gemeinde hinterlegen. 7
 
 4 Bürger, die sich während der Dauer ihrer Niederlassung in der Heimatgemeinde Ausweisschriften
 
-ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen. 8
-§59
+ausstellen liessen, haben diese bei der Gemeinde zu hinterlegen, sobald sie diese nicht mehr benötigen. 7
+§58
 
 Aufenthalt
 
@@ -81,7 +81,7 @@ Wer in einer Gemeinde vorübergehend verweilen will, ohne Niedergelassener gemä
 Aufenthalter. Als solcher bedarf er einer Aufenthaltsbewilligung der Gemeinde, falls er nicht Bürger dieser
 Gemeinde ist. Aufenthalter müssen sich innert zehn Tagen bei der Gemeinde anmelden und den Ausweis
 hinterlegen, dass sie ihre Niederlassung gesetzlich geregelt haben.
-§ 6 10
+§69
 
 Zuständigkeit
 
@@ -107,7 +107,7 @@ Hotelbulletins die nötigen Angaben zu machen.
 
 3 Ausländer, die sich bei Privaten oder in Ferienhäusern aufhalten, sind verpflichtet, sich innert zehn Tagen
 
-unter Vorweisung gültiger Ausweispapiere bei der Gemeinde zu melden. 11
+unter Vorweisung gültiger Ausweispapiere bei der Gemeinde zu melden. 10
 §8
 
 Erwerbstätige Aufenthalter
@@ -117,12 +117,12 @@ Erwerbstätige Aufenthalter
 gesetzliche Ruhezeit jedoch regelmässig an ihrem Wohnsitz im gemeinsamen Haushalt ihrer Eltern oder
 ihrer Familien verbringen, können anstelle des Heimatscheines den Ausweis hinterlegen, dass sie in einer
 andern Gemeinde niedergelassen sind. Dieser Ausweis ist innert Monatsfrist bei der Gemeinde des
-Arbeitsortes einzulegen. 12
+Arbeitsortes einzulegen. 11
 
 2 Wer in einer Gemeinde, in welcher er nicht Bürger ist und auch nicht wohnt, einen selbständigen Beruf
 
 oder ein Gewerbe (mit Ausnahme des Reisendengewerbes) betreibt, hat innert Monatsfrist bei der Gemeinde
-den Nachweis zu erbringen, dass er in einer andern Gemeinde niedergelassen ist. 12
+den Nachweis zu erbringen, dass er in einer andern Gemeinde niedergelassen ist. 11
 
 3 Arbeitnehmer, die sich nur während der Arbeitszeit in einer Gemeinde aufhalten und regelmässig an ihren
 
@@ -143,9 +143,9 @@ Empfangsschein
 sofern ihn die Gemeinde nicht binnen Monatsfrist widerruft, als Ausweis über die erfolgte gesetzliche
 Regelung der Niederlassung und soll folgende Angaben enthalten: Tag der Ausstellung, Name und Vorname,
 Geburtsdatum, Familienstand, Heimatort, genaue Wohnortsangabe, Bezeichnung und eventuelle
-Gültigkeitsdauer der Ausweispapiere und Höhe der erhobenen Gebühr. 13
+Gültigkeitsdauer der Ausweispapiere und Höhe der erhobenen Gebühr. 12
 
-2 Die Ausländer erhalten vom Amt für Migration 14 anstelle des Empfangsscheines den vorgeschriebenen
+2 Die Ausländer erhalten vom Amt für Migration 13 anstelle des Empfangsscheines den vorgeschriebenen
 
 Ausländerausweis.
 § 11
@@ -157,19 +157,20 @@ militärische Kontrollwesen von jeder Einlage oder Abhebung der Ausweisschriften
 Sektionschef sofort Anzeige gemacht werden.
 § 12
 
-Aufbewahrung der Schriften; Auskunfts- und Einsichtsrecht 15
+Aufbewahrung der Schriften; Auskunfts- und Einsichtsrecht 14
 
 1 Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die
 
 ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach
-einheitlichen, vom Regierungsrat festgelegten Formularen. 16
+einheitlichen, vom Regierungsrat festgelegten Formularen. 15
 
 2 Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu
 
-nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 17 . 15
+nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990 16 . 14
 
-Absatz 3 18
-§ 13 19
+3 … 17
+
+§ 13 18
 
 Einwohnerkontrolle
 
@@ -179,7 +180,7 @@ das Datum des Wegzuges und die Angabe des neuen Wohnortes enthalten.
 
 § 14
 
-Rückgabe der Ausweisschriften
+Rückgabe der Ausweisschriften und Pass- oder Schriftensperre 19
 
 1 Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des
 
@@ -187,7 +188,6 @@ Empfangsscheines sofort kostenlos auszuhändigen.
 
 2 Für die Ausländer gelten die fremdenpolizeilichen Vorschriften.
 
-Sperre
 3 Das Justiz- und Sicherheitsdepartement 20 und die zuständigen Strafbehörden können gegenüber
 
 strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
@@ -235,6 +235,7 @@ eingehalten werden.
 Sonderregelung für grössere Gemeinden
 
 Der Regierungsrat ist ermächtigt, für Gemeinden mit grösserer Bevölkerungsdichte besondere Verordnungen
+
 über das Schriftenkontrollwesen zu erlassen oder zu genehmigen, in denen die Anzeige des
 Wohnungswechsels innerhalb der Gemeinde vorgeschrieben und in denen die Logis- und Arbeitgeber sowie
 die Vermieter von Gewerbelokalen zur Anmeldung der Logis- und Arbeitnehmer und der Lokalmieter
@@ -256,18 +257,9 @@ Busse fällt in die Polizeikasse der Gemeinde. 23
 
 Rechtsmittel
 
-1 Auf dem Gebiet der Fremdenpolizei ist die Verwaltungsgerichtsbeschwerde gegen erstinstanzliche
-
-Entscheide folgenden Inhalts zulässig:
-a.
-
-Verweigerung von Bewilligungen, auf die das Bundesrecht einen Anspruch einräumt,
-
-b. Widerruf von Bewilligungen.
-
-2 In den übrigen Fällen ist die Verwaltungsbeschwerde an das zuständige Departement zulässig. Die
-
-Verwaltungsgerichtsbeschwerde gegen Beschwerdeentscheide ist ausgeschlossen.
+Gegen die in Anwendung dieses Gesetzes erlassenen Entscheide kann beim Justiz- und
+Sicherheitsdepartement Verwaltungsbeschwerde geführt werden. Gegen den Beschwerdeentscheid ist die
+Verwaltungsgerichtsbeschwerde zulässig.
 § 20 25
 
 Aufsicht
@@ -532,32 +524,34 @@ Die Sekretäre: J. Niffeler, A. Ackermann
 Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
 4 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Staatsverfassung» durch
 «Kantonsverfassung» ersetzt.
-6 SR 101
-7 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+5 SR 101
+6 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+7 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 8 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 9 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 10 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 11 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 12 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-13 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-14 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 10, 15a,
+13 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 10, 15a,
 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
-15 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G
+14 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G
 1990 513).
-16 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-17 SRL Nr. 38
-18 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991
+15 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+16 SRL Nr. 38
+17 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991
 (G 1990 513).
-19 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+18 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+19 Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit
+der Sachüberschrift des Paragrafen zusammengeführt.
 20 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20
 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 21 Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
 22 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 23 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-24 Fassung gemäss VRG, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+24 Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+
 25 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
 26 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die
-
 Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 27 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 28 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
@@ -585,9 +579,9 @@ Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «
 50 SRL Nr. 305
 51 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 52 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
 53 SRL Nr. 40
 54 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
-
 55 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
 56 Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der frühere § 21 durch Änderung der
 Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
@@ -723,7 +717,9 @@ Gewerbepolizeigesetz, Änderung
 Änderung
 
 12.
+13.
 
+Änderung
 Änderung
 
 9.
@@ -766,16 +762,21 @@ geändert
 geändert
 
 28. 4. 08
+16. 6. 08
 
 K 2008 1145
+K 2008 1660
 
 G 2008 256
+G 2008 333
 
 §4
 §§ 4–8, 10, 12, 13, 16,
 18, 20
 Ingress
+§ 19
 
 1
 
+geändert
 geändert
