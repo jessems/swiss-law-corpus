@@ -3,119 +3,120 @@ jurisdiction: "AG"
 number: "950.100"
 title: "Gesetz über die Feier der Sonn- und Festtage"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/204/de"
+version: "2009-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/950.100/versions/509/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/40"
-format: "pdf"
+format: "lexwork"
 ---
 
 950.100
 
-Gesetz
-über die Feier der Sonn- und Festtage
-Vom 7. November 1861
+Gesetz<br>über die Feier der Sonn- und Festtage
+
+Vom 07.11.1861 (Stand 01.01.2009)
 
 Der Grosse Rat des Kantons Aargau,
+
 zur Handhabung einer würdigen Feier der Sonn- und Festtage,
+
 beschliesst:
-§ 1
-Es liegt in der Pflicht der Gemeindebehörden, eine würdige Feier der
-Sonn- und Festtage im Allgemeinen zu handhaben und für Ruhe, Ordnung
-und Anstand in der Kirche sowie in der Nähe derselben durch
-zweckentsprechende Verordnungen im Besondern zu sorgen.
-§ 2 1)
-§ 3 2)
-§ 4
-1
-Märkte, Nachmärkte und Steigerungen sind an Sonn- und Festtagen
-verboten.
-2
-und 3 ... 3)
 
-1) Aufgehoben durch § 16 lit. b des Gesetzes über das Gastgewerbe und den
+###### § 1
 
-Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25.
-November 1997, in Kraft seit 1. Mai 1998 (AGS 1998 S. 109).
-2) Aufgehoben durch § 3 Ziff. 12 des Gesetzes I zur Aufgabenteilung zwischen
-Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 390), bzw. § 16a des Gesetzes über den Ladenschluss vom
-14. Februar 1940 (AGS 2002 S. 392).
-3) Aufgehoben durch § 16 lit. b des Gesetzes über das Gastgewerbe und den
-Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25.
-November 1997, in Kraft seit 1. Mai 1998 (AGS 1998 S. 109).
+<sup>1</sup> Es liegt in der Pflicht der Gemeindebehörden, eine würdige Feier der Sonn- und Festtage im Allgemeinen zu handhaben und für Ruhe, Ordnung und Anstand in der Kirche sowie in der Nähe derselben durch zweckentsprechende Verordnungen im Besondern zu sorgen.
 
-1
+###### § 2 \* …
 
-950.100
+###### § 3 \* …
 
-Sonn- und Festtage
+###### § 4
 
-§ 5
-1
-Gewöhnliche Militär- und Schiessübungen dürfen an hohen Festtagen
-gar nicht, an gewöhnlichen Sonntagen aber erst nach dem vormittäglichen
-Pfarrgottesdienst stattfinden.
-2
-Bei Truppenmärschen durch Ortschaften an Sonn- und Festtagen während der Zeit des Gottesdienstes soll alles Geräusch durch Trommeln,
-Musik und dergleichen vermieden werden.
-§ 6
-Während der ganzen Dauer der Sonn- und Festtage ist alles Arbeiten im
-Freien, in Werkstätten, Fabriken und andern industriellen Arbeitslokalen
-untersagt.
-2
-Notarbeiten, welche keinen Aufschub erleiden, sind hievon ausgenommen.
-1
+<sup>1</sup> Märkte, Nachmärkte und Steigerungen sind an Sonn- und Festtagen verboten.
 
-§ 7
-An Sonn- und Festtagen dürfen Arbeiter jeder Art nur zu einer Zeit ausbezahlt werden, in welcher sie am Besuch des vor- und nachmittäglichen
-Pfarrgottesdienstes nicht verhindert werden.
-§ 8
-Widerhandlungen gegen die Vorschriften dieses Gesetzes, die nicht einer
-öffentlichen Behörde oder Beamtung als solcher zur Last fallen, sind mit
-einer Busse von Fr. 2.– bis 15.– und, soweit das Wirtschaftsgesetz
-anwendbar ist, nach Mitgabe desselben zu bestrafen.
-2
-Wiederholungsfälle sind mit der doppelten Busse zu belegen. 1)
-3
-Diejenigen Widerhandlungen, auf welche eine die gemeinderätliche
-Kompetenz nicht übersteigende Busse gesetzt ist, werden vom Gemeinderat, die übrigen vom Bezirksgericht beurteilt.
-1
+<sup>2</sup> … \*
 
-§ 9
-Fällt die Übertretung einer öffentlichen Behörde oder Beamtung als solcher zur Last, so sind die Fehlbaren von ihrer gesetzlichen Aufsichtsbehörde mit Ordnungsbussen zu belegen.
+<sup>3</sup> … \*
 
-1) Fassung gemäss Ziffer I./21. der Übergangsverordnung über die Umsetzung der
+###### § 5
 
-neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
+<sup>1</sup> Gewöhnliche Militär- und Schiessübungen dürfen an hohen Festtagen gar nicht, an gewöhnlichen Sonntagen aber erst nach dem vormittäglichen Pfarrgottesdienst stattfinden.
 
-2
+<sup>2</sup> Bei Truppenmärschen durch Ortschaften an Sonn- und Festtagen während der Zeit des Gottesdienstes soll alles Geräusch durch Trommeln, Musik und dergleichen vermieden werden.
 
-Sonn- und Festtage
+###### § 6
 
-950.100
+<sup>1</sup> Während der ganzen Dauer der Sonn- und Festtage ist alles Arbeiten im Freien, in Werkstätten, Fabriken und andern industriellen Arbeitslokalen untersagt.
 
-§ 10
-1
-Von den Geldbussen fällt ein Drittel dem Verleider zu.
-2
-… 1)
-§ 11
-Bezüglich der Festtage findet dieses Gesetz, mit Ausnahme der §§ 2 und
-4, nur auf die Glieder derjenigen Konfession und der Gemeinde Anwendung, welche das Fest feiert.
-§ 12
-Durch gegenwärtiges Gesetz wird die Regierungsverordnung vom
-19. April 1819 und der § 71 des Wirtschaftsgesetzes vom 14. Christmonat
-1853 aufgehoben.
-2
-Der Regierungsrat ist mit der Bekanntmachung und Vollziehung beauftragt.
-1
+<sup>2</sup> Notarbeiten, welche keinen Aufschub erleiden, sind hievon ausgenommen.
 
-Inkrafttreten: 1. Dezember 1861
+###### § 7
 
-1) Aufgehoben durch Ziffer I./21. der Übergangsverordnung über die Umsetzung
+<sup>1</sup> An Sonn- und Festtagen dürfen Arbeiter jeder Art nur zu einer Zeit ausbezahlt werden, in welcher sie am Besuch des vor- und nachmittäglichen Pfarrgottesdienstes nicht verhindert werden.
 
-der neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
-November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 333).
+###### § 8
 
-3
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes, die nicht einer öffentlichen Behörde oder Beamtung als solcher zur Last fallen, sind mit einer Busse von Fr. 2.– bis 15.– und, soweit das Wirtschaftsgesetz anwendbar ist, nach Mitgabe desselben zu bestrafen.
+
+<sup>2</sup> Wiederholungsfälle sind mit der doppelten Busse zu belegen. \*
+
+<sup>3</sup> Diejenigen Widerhandlungen, auf welche eine die gemeinderätliche Kompetenz nicht übersteigende Busse gesetzt ist, werden vom Gemeinderat, die übrigen vom Bezirksgericht beurteilt.
+
+###### § 9
+
+<sup>1</sup> Fällt die Übertretung einer öffentlichen Behörde oder Beamtung als solcher zur Last, so sind die Fehlbaren von ihrer gesetzlichen Aufsichtsbehörde mit Ordnungsbussen zu belegen.
+
+###### § 10
+
+<sup>1</sup> Von den Geldbussen fällt ein Drittel dem Verleider zu.
+
+<sup>2</sup> … \*
+
+###### § 11
+
+<sup>1</sup> Bezüglich der Festtage findet dieses Gesetz, mit Ausnahme der §§ 2 und 4, nur auf die Glieder derjenigen Konfession und der Gemeinde Anwendung, welche das Fest feiert.
+
+###### § 12
+
+<sup>1</sup> Durch gegenwärtiges Gesetz wird die Regierungsverordnung vom 19. April 1819 und der § 71 des Wirtschaftsgesetzes vom 14. Christmonat 1853 aufgehoben.
+
+<sup>2</sup> Der Regierungsrat ist mit der Bekanntmachung und Vollziehung beauftragt.
+
+Aarau, den 7. November 1861
+
+Der Präsident des Grossen Rates
+
+Haberstich
+
+Die Sekretäre
+
+Künzli
+
+Schmidlin-Lutz
+
+*Inkrafttreten: 1. Dezember 1861*
+
+Bd. 1 S. 223
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 07.11.1861 | 01.12.1861 | Erlass | Erstfassung | Bd. 1 S. 223 |
+| 25.11.1997 | 01.05.1998 | § 2 | aufgehoben | 1998 S. 109 |
+| 02.07.2002 | 01.01.2003 | § 3 | aufgehoben | 2002 S. 390 |
+| 02.07.2002 | 01.01.2003 | § 4 Abs. 2 | aufgehoben | 2002 S. 390 |
+| 02.07.2002 | 01.01.2003 | § 4 Abs. 3 | aufgehoben | 2002 S. 390 |
+| 18.03.2008 | 01.01.2009 | § 8 Abs. 2 | geändert | 2008 S. 421 |
+| 18.03.2008 | 01.01.2009 | § 10 Abs. 2 | aufgehoben | 2008 S. 421 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.11.1861 | 01.12.1861 | Erstfassung | Bd. 1 S. 223 |
+| § 2 | 25.11.1997 | 01.05.1998 | aufgehoben | 1998 S. 109 |
+| § 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 390 |
+| § 4 Abs. 2 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 390 |
+| § 4 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 390 |
+| § 8 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 421 |
+| § 10 Abs. 2 | 18.03.2008 | 01.01.2009 | aufgehoben | 2008 S. 421 |
