@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.10"
 title: "Règlement d'exécution de la loi cantonale sur les forêts"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56592/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/56593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10680"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi cantonale sur les forêts (RELCFo)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -54,8 +54,8 @@ Il peut conclure des conventions avec les autorités communales.
 Service
 a) organisation
 
-Art. 2 1Le service des forêts (ci-après: le service) est l'organe d'exécution du
-département en matière forestière.
+Art. 24) 1Le service de la faune, des forêts et de la nature (ci-après: le service)
+est l'organe d'exécution du département en matière forestière.
 2
 
 Il exerce les compétences que lui confient la loi et ses dispositions
@@ -75,8 +75,6 @@ Le service a notamment pour tâches:
 
 a) de réaliser les buts de la législation forestière fédérale et cantonale en
 suscitant la collaboration des autorités locales, des propriétaires forestiers,
-des exploitants, des associations d'économie forestière, des milieux
-intéressés et du public;
 FO 1996 No 91
 1)
 RS 921.0
@@ -84,10 +82,14 @@ RS 921.0
 RS 921.01
 3)
 RSN 921.1
+4)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
 921.10
+des exploitants, des associations d'économie forestière, des milieux
+intéressés et du public;
 b) d'aménager, de gérer et de surveiller les forêts selon la conception
 directrice et les principes découlant de la politique forestière définie par le
 Conseil d'Etat;
@@ -98,20 +100,20 @@ d) de représenter l'Etat dans les institutions forestières publiques et privé
 
 Il appuie les ingénieurs forestiers d'arrondissement dans l'exécution de leurs
 tâches.
+
 Section 2: Division territoriale
 Arrondissements
 forestiers
 
-Art. 4 Le canton est divisé en six arrondissements forestiers:
-1er arrondissement (Neuchâtel)
-territoires communaux de Neuchâtel, Hauterive, Saint-Blaise, Marin-Epagnier,
-Thielle-Wavre, Cornaux, Cressier, Enges, Le Landeron, Lignières;
-2e arrondissement (Mont-Racine)
-territoires communaux de Colombier, Auvernier, Peseux, CorcellesCormondrèche, Bôle, Rochefort, Brot-Dessous, Valangin, Coffrane, Les
-Geneveys-sur-Coffrane, Montmollin;
-3e arrondissement (Montagne de Boudry)
-territoires communaux de Boudry, Cortaillod, Bevaix, Gorgier, Saint-AubinSauges, Montalchez, Fresens, Vaumarcus;
-4e arrondissement (Val-de-Ruz)
+Art. 45) Le canton est divisé en cinq arrondissements forestiers:
+Arrondissement de Neuchâtel
+territoires communaux de Neuchâtel, Hauterive, Saint-Blaise, La Tène,
+Cornaux, Cressier, Enges, Le Landeron, Lignières;
+Arrondissement de Boudry
+territoires communaux de Boudry, Cortaillod, Colombier, Auvernier, Peseux,
+Corcelles-Cormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier,
+Saint-Aubin-Sauges, Fresens, Montalchez, Vaumarcus;
+Arrondissement du Val-de-Ruz
 territoires communaux de Cernier, Chézard-Saint-Martin, Dombresson, Villiers,
 Le
 Pâquier,
@@ -119,14 +121,14 @@ Savagnier,
 Fenin-Vilars-Saules,
 Fontaines,
 Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers;
-5e arrondissement (Montagnes neuchâteloises)
+Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane, Les
+Geneveys-sur-Coffrane, Montmollin;
+Arrondissement des Montagnes neuchâteloises
 territoires communaux de La Chaux-de-Fonds, Les Planchettes, La Sagne, Le
 Locle, Les Brenets, Le Cerneux-Péquignot, La Brévine, La Chaux-du-Milieu,
 Les Ponts-de-Martel, Brot-Plamboz;
-6e arrondissement (Val-de-Travers)
-territoires communaux de Môtiers, Couvet, Travers, Noiraigue, Boveresse,
-Fleurier, Buttes, La Côte-aux-Fées, Saint-Sulpice, Les Verrières, Les Bayards.
+Arrondissement du Val-de-Travers
+territoires communaux de Val-de-Travers, La Côte-aux-Fées, Les Verrières.
 
 Règles
 particulières
@@ -147,9 +149,13 @@ composent.
 
 2
 
+Il en est de même pour les forêts privées.
+
+5)
+
 2
 
-Il en est de même pour les forêts privées.
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26) avec effet au 1er janvier 2009
 
 921.10
 Section 3: Organisation forestière
@@ -158,17 +164,21 @@ forestières
 d'arrondissement
 a) composition
 
-Art. 7 1Les commissions forestières d'arrondissement comprennent un
+Art. 76) 1Les commissions forestières d'arrondissement comprennent un
 représentant de l'Etat, un représentant de chaque commune et de chaque
 corporation de droit public propriétaire de forêts dans l'arrondissement, ainsi
 qu'un à trois représentants des propriétaires des forêts privées de
 l'arrondissement.
 2
 
+La commune de Val-de-Travers est représentée par trois délégués.
+
+3
+
 Le représentant de l'Etat est désigné par le département. Les représentants
 des communes et des corporations de droit public sont désignés par les
 autorités exécutives concernées.
-3
+4
 
 Les représentants des propriétaires des forêts privées sont désignés par le
 département, sur proposition du service, à raison:
@@ -228,13 +238,17 @@ sécurité au travail.
 
 De manière générale, l'ingénieur forestier:
 
+6)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+3
+
+921.10
 a) pourvoit à l'application de la législation forestière et des décisions qui en
 découlent;
 b) apporte son concours à l'élaboration, l'adaptation et la révision du plan
 d'aménagement forestier;
-3
-
-921.10
 c) veille à la réalisation des objectifs visés par le plan d'aménagement;
 d) dirige la surveillance des forêts et prend les mesures commandées par les
 circonstances;
@@ -300,13 +314,13 @@ a) veille au respect de la législation forestière et des autres législations
 touchant à l'aire boisée;
 b) veille au bon état des massifs, notamment du point de vue phytosanitaire et
 sylvo-cynégétique;
-c) participe aux martelages et exécute ceux qui lui sont confiés;
-d) prend toutes mesures utiles contribuant au maintien de la biodiversité et à
-l'accueil du public en forêt;
 
 4
 
 921.10
+c) participe aux martelages et exécute ceux qui lui sont confiés;
+d) prend toutes mesures utiles contribuant au maintien de la biodiversité et à
+l'accueil du public en forêt;
 e) collabore au recueil des données.
 c) en forêts
 publiques
@@ -426,8 +440,11 @@ ponctuels ou linéaires relevant de l'une ou l'autre des fonctions considérées
 Il examine l'adéquation de ces intérêts avec la vocation de l'unité
 d'aménagement, et énonce au besoin les recommandations visant à réaliser
 l'harmonie souhaitée.
+
 Section 2: Plan d'aménagement forestier
 Contenu
+
+6
 
 Art. 23
 
@@ -435,10 +452,8 @@ Art. 23
 
 Le plan d'aménagement forestier comprend les chapitres suivants:
 
-1. état de l'aire et de la propriété forestières;
-6
-
 921.10
+1. état de l'aire et de la propriété forestières;
 2. vocation des sites forestiers;
 3. documentation scientifique de base;
 4. contraintes résultant d'autres législations (protection de l'environnement,
@@ -494,8 +509,8 @@ Art. 25 Avant son adoption par le Conseil d'Etat, le plan d'aménagement
 forestier élaboré par le département est mis en consultation auprès des
 communes, des propriétaires, des associations d'économie forestière et autres
 milieux intéressés.
-Section 3: Plan de gestion
 
+Section 3: Plan de gestion
 En forêts
 publiques
 
@@ -511,14 +526,14 @@ surface couverte est déterminante.
 
 Le plan est toutefois nécessaire, au moins sous forme simplifiée, lorsqu'une
 subvention est demandée.
-3
-
-Le plan de gestion doit être établi par un ingénieur forestier EPF ou un
-forestier diplômé ESF.
 
 7
 
 921.10
+3
+
+Le plan de gestion doit être établi par un ingénieur forestier EPF ou un
+forestier diplômé ESF.
 Contenu
 
 Art. 28 Le contenu du plan de gestion est défini dans un règlement technique
@@ -533,7 +548,8 @@ Art. 29 1Lorsque l'implantation ou la transformation d'une construction ou
 d'une installation nécessite une autorisation de défrichement ou une
 dérogation à l'interdiction de construire à moins de 30 mètres de la lisière de la
 forêt, la coordination est assurée par le service désigné à cet effet par le
-règlement d'exécution de la loi sur les constructions, du 16 octobre 19964).
+règlement d'exécution de la loi sur les constructions (RELConstr), du 16
+octobre 19967).
 2
 
 Les demandes de défrichement et de dérogation sont adressées au Conseil
@@ -549,13 +565,13 @@ c) de procéder à la notification simultanée des autorisations spéciales.
 En matière de
 plans d'affectation
 
-Art. 30 Lorsqu'une demande de défrichement est liée à une procédure de
+Art. 308) Lorsqu'une demande de défrichement est liée à une procédure de
 plan d'affectation, le service désigné par le règlement d'exécution de la loi sur
 les constructions assure une coordination suffisante et pourvoit, d'entente avec
-le service des forêts, à une mise à l'enquête publique simultanée.
-Section 2: Constatation de la nature forestière
+le service, à une mise à l'enquête publique simultanée.
 
-Etablissement d'un Art. 31
+Section 2: Constatation de la nature forestière
+Etablissement d'un Art. 319)
 plan
 
 1
@@ -568,8 +584,8 @@ dimensions de la forêt, ainsi que la situation des immeubles touchés.
 
 2
 
-La collaboration du service des mensurations cadastrales peut être requise.
-
+La collaboration du service de la géomatique et du registre foncier peut être
+requise.
 Mise à l'enquête
 
 Art. 32 1Le plan est mis à l'enquête publique pendant vingt jours au service et
@@ -578,6 +594,18 @@ dans les communes touchées.
 
 L'avis de mise à l'enquête est publié dans la Feuille officielle. Il est en outre
 envoyé personnellement aux propriétaires touchés dont l'adresse est connue.
+
+7)
+8)
+9)
+
+8
+
+RSN 720.1
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+921.10
 Opposition
 
 Art. 33 1Pendant le délai d'enquête, les communes et les propriétaires
@@ -590,14 +618,6 @@ motivées.
 
 Le département statue sur les oppositions. Le service lui transmet le dossier
 avec ses propositions.
-
-4)
-
-8
-
-RSN 720.1
-
-921.10
 4
 
 Si des modifications significatives sont apportées au plan à la suite des
@@ -611,6 +631,7 @@ constatant la nature forestière est adopté par le département.
 
 Il devient obligatoire dès la publication de son adoption dans la Feuille
 officielle.
+
 Section 3: Distance des constructions
 Octroi des
 dérogations
@@ -649,8 +670,8 @@ conservation, le traitement et l'exploitation de la forêt, et qu'aucun autre in
 prépondérant ne s'y oppose, les plans d'aménagement et les plans spéciaux
 peuvent fixer des limites de construction à moins de 30 mètres de la lisière de
 la forêt.
-Section 4: Accès et circulation en forêt
 
+Section 4: Accès et circulation en forêt
 Principes
 
 Art. 38 1Sous réserve des exceptions prévues par la loi, la circulation de tout
@@ -661,6 +682,10 @@ interdite en forêt et sur les chemins forestiers.
 Tout conducteur de véhicule à moteur circulant en forêt ou sur un chemin
 forestier doit être en mesure d'en justifier la raison. S'il est au bénéfice d'une
 autorisation particulière, il doit en être porteur.
+
+9
+
+921.10
 3
 
 Chaque accès à la forêt doit être visiblement signalé comme chemin forestier
@@ -674,10 +699,6 @@ communaux sont de durée limitée et concernent des itinéraires bien définis.
 
 Elles indiquent le nom du bénéficiaire et le numéro d'immatriculation du
 véhicule utilisé.
-
-9
-
-921.10
 3
 
 Une copie de chaque autorisation est adressée à l'ingénieur forestier
@@ -712,9 +733,9 @@ CHAPITRE 4
 Formation professionnelle
 Principe
 
-Art. 425) 1Le service des forêts, d'entente avec le service de la formation
-professionnelle, applique les dispositions fédérales et cantonales relatives à la
-formation professionnelle forestière.
+Art. 4210) 1Le service, d'entente avec le service de la formation
+professionnelle et des lycées, applique les dispositions fédérales et cantonales
+relatives à la formation professionnelle forestière.
 2
 
 Il émet les directives, instructions et recommandations nécessaires.
@@ -733,7 +754,7 @@ La commission est présidée par l'ingénieur forestier cantonal. Son secrétari
 est assuré par le service.
 b) compétences
 
-Art. 44
+Art. 4411)
 
 1
 
@@ -741,11 +762,20 @@ La commission a les compétences suivantes:
 
 a) elle se prononce sur les problèmes relatifs à la formation professionnelle
 forestière;
-b) elle assiste le service dans le domaine des cours d'introduction et des cours
-supplémentaires;
-c) elle participe à la surveillance de l'apprentissage;
-d) elle collabore à la préparation et au déroulement des examens de fin
-d'apprentissage;
+b) elle assiste le service dans le domaine des cours interentreprises;
+c) elle participe à la surveillance de la formation professionnelle initiale;
+d) elle collabore à la préparation et au déroulement de la procédure de
+qualification;
+
+10)
+11)
+
+10
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+921.10
 e) elle peut organiser le recyclage professionnel et favoriser l'intégration
 professionnelle des apprentis ayant obtenu le certificat de capacité.
 2
@@ -763,13 +793,6 @@ supérieure forestière de Lyss.
 
 Il participe aux frais d'exploitation de cette école.
 
-5)
-
-10
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-921.10
 3
 
 Le service représente l'Etat au conseil de fondation de l'école.
@@ -777,20 +800,9 @@ Le service représente l'Etat au conseil de fondation de l'école.
 Apprentissage de
 forestier-bûcheron
 
-Art. 46 1Le service décide de la capacité d'une entreprise à former des
-apprentis.
-2
-
-Le nombre maximum d'apprentis d'une entreprise est fixé comme suit:
-
-– deux apprentis, si l'entreprise occupe à plein temps une autre personne
-qualifiée en plus du maître d'apprentissage;
-– un apprenti supplémentaire pour chaque personne qualifiée supplémentaire
-occupée à plein temps.
-3
-
-Pour le surplus, l'apprentissage et l'examen de fin d'apprentissage de
-forestier-bûcheron font l'objet d'un arrêté spécial du Conseil d'Etat.
+Art. 4612) Les conditions relatives à la formation professionnelle initiale et à la
+procédure de qualification de forestier-bûcheron font l'objet d'un arrêté du
+Conseil d'Etat.
 
 CHAPITRE 5
 Promotion du bois indigène comme matériau de construction
@@ -847,15 +859,19 @@ c) les critères de répartition entre les propriétaires concernés.
 
 Il fixe également le tarif des prestations fournies par les ingénieurs forestiers
 d'arrondissement en exécution de mandats particuliers.
+12)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+11
+
+921.10
 c) règle
 particulière
 
 Art. 51 La répartition des frais entre l'Etat et la commune de Neuchâtel fait
 l'objet d'une convention.
 
-11
-
-921.10
 Rémunération des
 forestiers de
 cantonnement
@@ -930,7 +946,7 @@ propriétaires
 a) autorité
 compétente
 
-Art. 576) 1Le département est l'autorité compétente pour l'octroi des
+Art. 5713) 1Le département est l'autorité compétente pour l'octroi des
 subventions cantonales (aides financières et indemnités).
 2
 
@@ -940,8 +956,7 @@ Il signe les accords de prestations passés avec les propriétaires.
 
 Il établit un règlement contenant le catalogue des
 subventionnables et les forfaits admis pour chacune d'elles.
-
-6)
+13)
 
 12
 
@@ -953,7 +968,7 @@ prestations
 b) tâches du
 service
 
-Art. 587) 1Le service informe les intéressés sur les possibilités d'appuis
+Art. 5814) 1Le service informe les intéressés sur les possibilités d'appuis
 financiers du canton.
 2
 
@@ -970,7 +985,7 @@ prestations subventionnées.
 c) accords de
 prestations
 
-Art. 598) 1Les accords de prestations portent sur un programme pluriannuel
+Art. 5915) 1Les accords de prestations portent sur un programme pluriannuel
 relatif à l'entretien des forêts.
 2
 
@@ -990,7 +1005,7 @@ f) les mesures de contrôle et de surveillance.
 d) projets
 particuliers
 
-Art. 59a9) 1Les projets particuliers peuvent porter sur les diverses prestations
+Art. 59a16) 1Les projets particuliers peuvent porter sur les diverses prestations
 énumérées aux articles 74 et 78 de la loi cantonale sur les forêts.
 2
 
@@ -999,7 +1014,7 @@ catalogue de prestations établi par le département, puis remises au service.
 e) constitution des
 dossiers
 
-Art. 6010) 1En forêts publiques, les dossiers visant à l'octroi de subventions
+Art. 6017) 1En forêts publiques, les dossiers visant à l'octroi de subventions
 sont constitués par les ingénieurs forestiers d'arrondissement.
 2
 
@@ -1009,7 +1024,7 @@ f) participation à
 des mesures
 d'entraide
 
-Art. 60a11) A l'exception des prestations destinées à maîtriser les dangers
+Art. 60a18) A l'exception des prestations destinées à maîtriser les dangers
 naturels, le versement des subventions est subordonné à la participation des
 propriétaires à des mesures d'entraide de l'économie forestière et de l'industrie
 du bois.
@@ -1020,17 +1035,17 @@ complémentaires
 Art. 61 Le service émet pour le surplus les directives administratives et
 techniques nécessaires.
 
-7)
+14)
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-9)
+16)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-10)
+17)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-11)
+18)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-8)
+15)
 
 13
 
@@ -1054,19 +1069,19 @@ vingt ans prévu à l'article 2b, alinéa 3, de la loi forestière, du 21 mai 19
 Abrogation
 
 Art. 64 Sont abrogés:
-a) le règlement d'exécution de la loi forestière, du 28 juin 192112);
+a) le règlement d'exécution de la loi forestière, du 28 juin 192119);
 b) l'arrêté concernant la constitution de servitudes pour diverses installations
-traversant une forêt ou un pâturage boisé, du 22 octobre 197413);
-c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195914);
+traversant une forêt ou un pâturage boisé, du 22 octobre 197420);
+c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195921);
 d) l'arrêté concernant l'affectation des réserves forestières des communes et
-des corporations, du 30 mars 197315);
+des corporations, du 30 mars 197322);
 e) l'arrêté concernant la constitution de servitudes en vue de la construction,
 de l'entretien et de l'utilisation d'ouvrages militaires de toute nature, du 17
 avril 1973;
 f) l'arrêté concernant les subventions versées aux propriétaires de forêts pour
 encourager ou indemniser les mesures prises en vue de promouvoir le rôle
 protecteur des forêts, de prévenir et de réparer les dégâts aux forêts et
-d'assurer la gestion des forêts, du 31 mars 199316).
+d'assurer la gestion des forêts, du 31 mars 199323).
 
 Entrée en vigueur
 
@@ -1081,17 +1096,17 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+19)
 
 RLN I 414
 RLN V 796
-14)
+21)
 RLN II 807
-15)
+22)
 RLN V 352
-16)
+23)
 FO 1993 N° 27
-13)
+20)
 
 14
 
@@ -1184,7 +1199,7 @@ annuellement par le département aux bénéficiaires.
 Fonction
 protectrice
 
-Article 2017) La forêt exerce une fonction protectrice lorsque, directement ou
+Article 2024) La forêt exerce une fonction protectrice lorsque, directement ou
 indirectement, elle favorise la sécurité et la santé, notamment en protégeant la
 population ou des biens de valeur notable, en contribuant à régulariser le
 climat et le régime des eaux, en purifiant et régénérant l'air et l'eau et en
@@ -1235,7 +1250,7 @@ accès tel que prévu par le code civil suisse.
 La fonction sociale est réputée restreinte dans les sites forestiers sensibles où
 la présence humaine serait source de perturbations.
 
-17)
+24)
 
 16
 
@@ -1525,8 +1540,8 @@ Règlement d'exécution de la loi cantonale sur les forêts
 (RELCFo)
 Tâches de gestion ...........................................................................
 Fonction protectrice .........................................................................
-Fonction sociale ..............................................................................
 Fonction économique ......................................................................
+Fonction sociale ..............................................................................
 Fonction du maintien de la biodiversité ...........................................
 Aide financière .................................................................................
 Indemnité .........................................................................................
