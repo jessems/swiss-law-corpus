@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2008-08-27"
-source: "https://www.lexfind.ch/tolv/54680/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/54681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-27 août 2008
+1er janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -49,20 +49,19 @@ Communes:
 
 Groupe E SA
 
-Bevaix, Boudevilliers, Boveresse,
-Brot-Plamboz, Buttes, Cernier,
-Chézard-Saint-Martin, Coffrane,
+Bevaix, Boudevilliers, Brot-Plamboz,
+Cernier, Chézard-Saint-Martin, Coffrane,
 Colombier, Corcelles-Cormondrèche,
-Cressier, Dombresson, Enges,
-Engollon, Fenin-Vilars-Saules,
-Fontainemelon, Fontaines, Fresens,
-Gorgier, La Brévine, La Chaux-duMilieu, La Côte-aux-Fées, La Sagne,
-Le Cerneux-Péquignot, Le Pâquier,
-Les Bayards, Les Geneveys-surCoffrane, Les Hauts-Geneveys, Les
-Ponts-de-Martel, Les Verrières, MarinEpagnier, Montalchez, Montmollin,
-Môtiers, Rochefort, Saint-AubinSauges, Saint-Sulpice, Savagnier,
-Thielle-Wavre, Valangin, Vaumarcus,
-Villiers
+Cressier, Dombresson, Enges, Engollon,
+Fenin-Vilars-Saules, Fontainemelon,
+Fontaines, Fresens, Gorgier, La Brévine,
+La Chaux-du-Milieu, La Côte-aux-Fées,
+La Sagne, La Tène, Le CerneuxPéquignot, Le Pâquier, Les Geneveyssur-Coffrane, Les Hauts-Geneveys, Les
+Ponts-de-Martel, Les Verrières,
+Montalchez, Montmollin, Rochefort,
+Savagnier, Saint-Aubin-Sauges, Val-deTravers (localités de Boveresse, Buttes,
+Les Bayards, Môtiers et Saint-Sulpice),
+Valangin, Vaumarcus, Villiers
 
 La Goule St-Imier
 
@@ -72,8 +71,8 @@ FO 2004 No 85
 1)
 RSN 731.270
 2)
-Teneur selon A du 29 mai 2007 (FO 2007 N° 39), A du 18 juin 2008 (FO 2008 N° 31) et A du
-27 août 2008 (FO 2008 N° 42)
+Teneur selon A du 18 juin 2008 (FO 2008 N° 31), A du 27 août 2008 (FO 2008 N° 42) et A
+du 22 décembre 2008 (FO 2008 N° 58)
 
 1
 
@@ -81,8 +80,8 @@ Teneur selon A du 29 mai 2007 (FO 2007 N° 39), A du 18 juin 2008 (FO 2008 N° 3
 Service Electrique
 du Val-de-Travers SA
 
-Brot-Dessous, Couvet, Fleurier,
-Noiraigue, Travers
+Brot-Dessous, Val-de-Travers (localités
+de Couvet, Fleurier, Noiraigue, Travers)
 
 Service de l'Electricité Auvernier
 
@@ -126,9 +125,9 @@ Saint-Blaise
 
 Viteos SA
 
-Hauterive, La Chaux-de-Fonds, Le
-Locle, Les Planchettes, Neuchâtel,
-une partie du Cerneux-Péquignot
+Hauterive, La Chaux-de-Fonds, Le Locle,
+Les Planchettes, Neuchâtel, une partie du
+Cerneux-Péquignot
 
 b) Répertoire
 
