@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/923.721-060.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/923.721-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -99,9 +99,9 @@ Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandes
 
 # C. Angelfischerei
 
-###### § 10 Freiangelfischerei
+###### § 10[^3] Freiangelfischerei
 
-Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
+Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken ohne Widerhaken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
 ###### § 11 Patente
 
@@ -119,7 +119,7 @@ Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel er
 
 - a. ein Köder pro Schnur/Zügel (Ausnahme: Hegene),
 - b. höchstens drei Einzel- oder Mehrfachhaken pro Köder,
-- c. Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken,
+- c. [^3] Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken, Einfachhaken mit Widerhaken dürfen nur durch Personen mit Sachkundenachweis verwendet werden,
 - d. die Hegene mit höchstens fünf Ködern mit Einfachhaken,
 - e. Feumer (Kescher),
 - f. Fischortungsgeräte,
@@ -235,7 +235,7 @@ Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflicht
 
 ###### § 29 Inkraftsetzung
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^3] auf den 1. Januar 2008 in Kraft.
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^4] auf den 1. Januar 2008 in Kraft.
 
 ###### § 30 Aufhebung
 
@@ -253,12 +253,29 @@ Gebiete im Zürichsee und Obersee
 
 # Anhang I
 
-| 1. 1.–30. 4. 1. 5.–30. 9. 1. 10.–19. 11. 20. 11.–31. 12. | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Tiefer Seeteil\*, ausserhalb der 300-m-Uferzone: | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – erlaubt – erlaubt Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – erlaubt erlaubt erlaubt Übriges Seegebiet, Samstag und Sonntag: | -\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasserpump werk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg. |
-|---|---|---|---|---|---|
+-
+
+| 20. 11.–31. 12. | erlaubt | erlaubt | erlaubt | erlaubt |
+|---|---|---|---|---|
+| 1. 10.–19. 11. | erlaubt | erlaubt | – | erlaubt |
+| 1. 5.–30. 9. | erlaubt | erlaubt | erlaubt | erlaubt |
+| 1. 1.–30. 4. | , ausserhalb der 300-m-Uferzone: Sonnenaufgang bis Sonnenuntergang erlaubt \* Tiefer Seeteil | Sonnenaufgang bis Sonnenuntergang erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – Übriges Seegebiet, Samstag und Sonntag: |
+
+\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasserpump
 
 Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und Schlüchli
 
+werk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg.
+
 # Anhang III
+
+Mindestens 5-l Schwimmkörper,
+
+rot-weiss horizontal/vertikal
+
+Mindestens 5-l Schwimmkörper,
+
+rotweiss horizontal/vertikal
 
 Die Grundnetz-Sätze sind an den Enden mit einem leichten, rot-weissen Kunststoff-
 
@@ -270,21 +287,13 @@ Schwimmkörper ist horizontal oder vertikal anzubringen. Die Schwimmkörper sind
 
 Initialen des Berufsfischers zu versehen.
 
-*50 m*
-
-Ufer
-
-Mindestens 5-l Schwimmkörper,
-
-rot-weiss horizontal/vertikal
-
-Mindestens 5-l Schwimmkörper,
-
-rotweiss horizontal/vertikal
-
 # A ) Grundnetz-Markierungen
 
 # Anhang IV
+
+*50 m*
+
+Ufer
 
 Mittelmarkierung
 
@@ -318,4 +327,6 @@ Schwimmkörper sind mit den Initialen des Berufsfischers zu versehen.
 
 [^1]: OS 63, 31.
 [^2]: LS 923.72.
-[^3]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
+[^3]: Fassung gemäss B vom 13. November 2008 (OS 64, 302). In Kraft seit 1. Januar 2009.
+[^4]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden.
+[^5]: Redaktionell berichtigt. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
