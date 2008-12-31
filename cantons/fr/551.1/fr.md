@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29346/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/29348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ du 15 novembre 1990
 sur la Police cantonale
 
 Le Grand Conseil du canton de Fribourg
+Vu l’article 76 de la Constitution du canton de Fribourg du 16 mai 2004 ;
 Vu le message du Conseil d’Etat du 24 avril 1990 ;
 Sur la proposition de cette autorité,
 
@@ -43,7 +44,6 @@ décisions administratives et judiciaires ;
 d) de prêter assistance en cas de danger grave ou d’accident ;
 e) de déclencher l’alarme et de prendre les premières mesures en cas de
 catastrophe.
-
 1
 
 Police cantonale – L
@@ -53,7 +53,6 @@ Police cantonale – L
 2 Elle accomplit en outre les tâches qui lui sont attribuées par la législation
 
 spéciale.
-
 Art. 3
 Subordination
 La Police cantonale relève de la Direction en charge de la sécurité et de
@@ -88,6 +87,11 @@ cantonal.
 2 Ses agents sont seuls habilités à opérer des actes de police et à recourir à
 la force, sous réserve des pouvoirs expressément attribués par la loi à
 d’autres agents.
+3 L’utilisation du terme « police », en particulier son inscription sur les
+uniformes et les véhicules, est réservée à la Police cantonale.
+4
+L'utilisation du terme « police » suivi d'une indication communale est
+réservée.
 
 2
 
@@ -99,18 +103,18 @@ CHAPITRE 2
 Organisation
 Art. 6
 Organisation générale
-1 La Police cantonale, organisée selon des principes militaires, est formée
-de la gendarmerie et de la police de sûreté.
-2 Elle comprend en outre des services généraux, qui assument des tâches
-pour l’ensemble de la Police cantonale.
+La Police cantonale est formée de la gendarmerie, de la police de sûreté et
+des services de support.
 Art. 7
 Commandement
 1 La Police cantonale est dirigée par un commandant, assisté d’un étatmajor.
-2 L’état-major comprend le chef de la gendarmerie, le chef de la police de
-sûreté et le chef des services généraux.
+2 La composition de l’état-major est fixée par le Conseil d’Etat.
 Art. 8
+
 Personnel
+
 1 La Police cantonale est formée :
+
 a) d’agents de police, à savoir de gendarmes et d’inspecteurs ;
 b) d’agents auxiliaires ;
 c) de collaborateurs civils.
@@ -130,6 +134,13 @@ circulation et de la police de la navigation.
 l’intervention de la police de sûreté.
 3 Elle accomplit les tâches de police administrative qui sont attribuées à la
 Police cantonale par la législation spéciale.
+Art. 10
+
+b) Organisation territoriale
+
+1 La gendarmerie est organisée, sur le plan territorial, en trois régions :
+
+a) une région formée des districts de la Sarine et de la Singine ;
 
 3
 
@@ -137,16 +148,13 @@ Police cantonale – L
 
 551.1
 
-Art. 10
-b) Organisation territoriale
-1 La gendarmerie est organisée, sur le plan territorial, en trois régions :
-a) une région formée des districts de la Sarine et de la Singine ;
 b) une région formée des districts de la Gruyère, de la Glâne et de la
 Veveyse ;
 c) une région formée des districts du Lac et de la Broye.
 2 Chaque région comprend :
-a) un centre de région, qui assure la permanence du service ;
-b) des postes décentralisés.
+a) un centre de région, qui assure la permanence du service avec une
+section de police mobile ;
+b) une section de police de proximité, organisée en secteurs ou quartiers.
 Les emplacements des centres de région et ceux des postes décentralisés
 sont fixés par le Conseil d’Etat.
 Art. 11
@@ -162,8 +170,7 @@ a) Tâches
 1 La police de sûreté est chargée de la police criminelle.
 2 Elle exerce la police judiciaire dans les affaires dont l’importance, la
 complexité ou la nature particulière exigent son intervention.
-3 Elle assure le service d’identification judiciaire et la gestion des dossiers
-de police.
+3 Elle assure le service d’identification judiciaire.
 Art. 13
 b) Stationnement
 La police de sûreté est stationnée à Fribourg.
@@ -175,20 +182,60 @@ Art. 15
 Droit complémentaire
 Le Conseil d’Etat :
 a) règle l’organisation de la gendarmerie et de la police de sûreté ;
+b) fixe les tâches et l’organisation des services généraux ainsi que le statut
+des agents qui y sont affectés ;
+c) précise les attributions du commandant et règle son remplacement ;
+
 4
 
 Police cantonale – L
 
 551.1
 
-b) fixe les tâches et l’organisation des services généraux ainsi que le statut
-des agents qui y sont affectés ;
-c) précise les attributions du commandant et règle son remplacement ;
 d) détermine les fonctions qui sont exercées par des officiers de police et
 les grades qui s’y rattachent ;
 e) définit les tâches dont l’accomplissement est confié, entièrement ou
 partiellement, à des agents auxiliaires ;
 f) règle l’habillement, l’équipement et l’armement des agents.
+CHAPITRE 2a
+Police de proximité
+Art. 15a But
+1 La police de proximité a pour but d’améliorer la sécurité de la
+population.
+2 Elle exerce son action par une présence accrue dans les lieux à risques,
+par des contacts réguliers avec la population et par une démarche
+partenariale de résolution des problèmes, en particulier avec les autorités
+communales et scolaires.
+3 Elle informe, dans les limites de la loi, les autorités concernées en cas
+d'événements particuliers et entretient avec elles des contacts réguliers.
+Art. 15b
+
+Organisation
+
+1 La police de proximité est assurée par la gendarmerie, qui comprend,
+
+dans chacune de ses régions, une section constituée à cet effet.
+2 La section de police de proximité est organisée en secteurs ou quartiers,
+
+basés sur les postes décentralisés. Elle comprend également un groupe
+d’investigations de proximité.
+Art. 15c
+
+Conseil cantonal de prévention et de sécurité
+
+1 Il est créé un conseil cantonal de prévention et de sécurité. Ce conseil a
+
+pour mission générale de proposer les objectifs et d'évaluer l’action de la
+police de proximité sur le plan cantonal.
+2 Sa composition et le détail de son mandat sont fixés dans une ordonnance
+du Conseil d’Etat.
+
+5
+
+Police cantonale – L
+
+551.1
+
 CHAPITRE 3
 Statut du personnel
 Art. 16
@@ -211,40 +258,40 @@ Engagement
 1 Le commandant et les officiers de la Police cantonale sont engagés par le
 
 Conseil d’Etat, les autres agents par la Direction.
-
 2 Dès leur entrée en fonction, les agents font l’objet d’une reconnaissance
 
 officielle.
-
 Art. 19
 Prestation de serment
 Les agents de police prêtent serment ou font la promesse solennelle devant
 le conseiller d’Etat-Directeur.
+Art. 20
 
-5
+Affectation
+
+1 Les agents de police sont librement affectés aux fonctions à pourvoir au
+
+sein du corps de police.
+2 Ils reçoivent périodiquement une nouvelle affectation.
+3 L’affectation initiale et les mutations sont ordonnées par le commandant,
+
+lequel entend au préalable les agents concernés.
+4 Pour les mutations entraînant un changement de lieu de stationnement, le
+commandant tient compte, dans la mesure du possible, de la situation
+familiale des agents.
+
+6
 
 Police cantonale – L
 
 551.1
 
-Art. 20
-Affectation
-1 Les agents de police sont librement affectés aux fonctions à pourvoir au
-sein du corps de police.
-2 Ils reçoivent périodiquement une nouvelle affectation.
-3 L’affectation initiale et les mutations sont ordonnées par le commandant,
-lequel entend au préalable les agents concernés.
-4 Pour les mutations entraînant un changement de lieu de stationnement, le
-commandant tient compte, dans la mesure du possible, de la situation
-familiale des agents.
 Art. 21
 Domicile
-Les agents de police doivent prendre domicile à leur lieu de
+1 Les agents de police doivent prendre domicile à leur lieu de
 stationnement ou dans un rayon fixé selon les besoins du service.
 2 Ils sont tenus, le cas échéant, d’occuper le logement de service qui leur
 est attribué.
-1
-
 Art. 22
 Devoirs de service
 L’agent de police accomplit ses tâches avec conscience, courage et
@@ -260,11 +307,9 @@ Disponibilité hors service
 1 L’agent de police est tenu d’intervenir en cas de nécessité, même s’il
 
 n’est pas en service.
-
 2 Il peut être rappelé pendant un congé ou, exceptionnellement, pendant ses
 
 vacances.
-
 Art. 24
 Secret de fonction
 L’agent de police doit garder le secret sur les affaires de service.
@@ -275,24 +320,26 @@ a) Compétence
 Le commandant est compétent pour prononcer, à l’encontre des officiers et
 des autres agents de police, les sanctions du blâme et de l’amende.
 
-6
-
-Police cantonale – L
-
-551.1
-
 Art. 26
 b) Procédure
-1 Dans les cas visés à l’article 25, la procédure est orale. Il n’y a ni
+Dans les cas visés à l’article 25, la procédure est orale. Il n’y a ni
 mémoire justificatif ni complément d’enquête.
 2 Le prononcé disciplinaire est confirmé par écrit, avec indication des
 motifs.
 3 La décision du commandant peut, dans les trente jours, faire l’objet d’un
 recours auprès de la Direction.
+1
+
 Art. 27
 ...
 
 Assistance juridique
+
+7
+
+Police cantonale – L
+
+551.1
 
 Art. 28
 Droit complémentaire
@@ -312,34 +359,33 @@ Art. 30
 devant le conseiller d’Etat-Directeur.
 2 Ils sont soumis, en ce qui concerne le secret de fonction, aux mêmes
 obligations que les agents de police.
+CHAPITRE 4
+Pouvoirs de la police
+Art. 31
 
-7
+Principes
+
+1 Les dispositions du présent chapitre déterminent les cas dans lesquels la
+
+police est habilitée à recourir, de son chef, à des mesures de contrainte.
+2 Dans les autres cas, la police ne peut recourir à de telles mesures que sur
+
+ordre du magistrat compétent ; sont réservées les dispositions de la
+législation spéciale.
+3 Dans tous les cas, les mesures doivent obéir au principe de la
+proportionnalité et être appliquées sans rigueur inutile.
+
+8
 
 Police cantonale – L
 
 551.1
 
-CHAPITRE 4
-Pouvoirs de la police
-Art. 31
-Principes
-1 Les dispositions du présent chapitre déterminent les cas dans lesquels la
-police est habilitée à recourir, de son chef, à des mesures de contrainte.
-2 Dans les autres cas, la police ne peut recourir à de telles mesures que sur
-ordre du magistrat compétent ; sont réservées les dispositions de la
-législation spéciale.
-3 Dans tous les cas, les mesures doivent obéir au principe de la
-proportionnalité et être appliquées sans rigueur inutile.
 Art. 32
-
 Contrôle d’identité
-
 1 La police peut, lorsque l’accomplissement de ses tâches l’exige, inviter
-
 une personne à justifier de son identité.
-
 2 Toutefois, un contrôle d’identité ne peut être effectué qu’en présence de
-
 circonstances objectives minimales, en particulier :
 a) pour prévenir, en un lieu déterminé, un risque concret d’atteinte à la
 sécurité de personnes ou de biens ;
@@ -359,13 +405,6 @@ immédiatement le poste de police.
 un proche du fait qu’elle est momentanément retenue au poste. Cette
 information peut être différée s’il existe un risque que des complices soient
 avertis.
-
-8
-
-Police cantonale – L
-
-551.1
-
 Art. 33
 Mesures d’identification
 1 La police peut, lorsque l’accomplissement de ses tâches l’exige,
@@ -379,7 +418,15 @@ de police.
 3 Lorsqu’une personne ayant fait l’objet de mesures est mise hors de cause,
 la police détruit le matériel recueilli, dresse un procès-verbal de cette
 opération et en communique une copie à l’intéressé.
+
+9
+
+Police cantonale – L
+
+551.1
+
 4 Lors de la prise de mesures d’identification, la police informe la personne
+
 de son droit de demander, dans le cas visé à l’alinéa 3, la destruction du
 matériel recueilli.
 5 L’identification au moyen de profils d’ADN est régie par la législation
@@ -402,13 +449,6 @@ possible. Sauf si la sécurité immédiate l’exige, la personne ne peut être
 fouillée que par un agent du même sexe.
 3 La fouille à laquelle la police peut procéder ne comprend pas
 l’exploration des parties intimes de la personne.
-
-9
-
-Police cantonale – L
-
-551.1
-
 Art. 35
 Fouille de véhicules
 La police peut procéder à la fouille d’un véhicule lorsque des indices font
@@ -422,6 +462,13 @@ b) en cas de danger grave et imminent pour des personnes se trouvant
 dans le domicile ou à proximité de celui-là ;
 c) lorsque des indices sérieux font présumer de la violence, des menaces
 ou du harcèlement.
+
+10
+
+Police cantonale – L
+
+551.1
+
 Art. 37
 Contrainte physique et usage des armes
 1 Lorsqu’il n’existe pas d’autre moyen d’agir, la police peut recourir à la
@@ -447,15 +494,12 @@ possible, de mettre la vie en danger. Elle porte secours à celui qu’elle a
 blessé.
 5 L’agent qui a fait usage de son arme en avise dès que possible ses
 supérieurs.
-10
-
-Police cantonale – L
-
-551.1
-
 Art. 38
+
 Plainte
+
 1 Toute personne qui a sujet de se plaindre d’une mesure prise par la police
+
 ou d’un acte qui s’y rapporte peut, dans un délai de dix jours, s’adresser au
 conseiller d’Etat-Directeur.
 2 Celui-ci se prononce sur le bien-fondé de la plainte.
@@ -463,6 +507,13 @@ conseiller d’Etat-Directeur.
 4 Demeure réservée la réclamation prévue par le code de procédure pénale
 lorsque les mesures prises par la police ou les actes qui s’y rapportent
 affectent la procédure pénale.
+
+11
+
+Police cantonale – L
+
+551.1
+
 CHAPITRE 4a
 Traitement des données de police
 Art. 38a Principes
@@ -487,29 +538,33 @@ ne peuvent être prises que dans les cas prévus par la loi.
 Art. 38c b) Données sensibles
 La Police cantonale ne peut recueillir des données sensibles que dans la
 mesure où les besoins d’une enquête en cours l’exigent.
-
-11
-
-Police cantonale – L
-
-551.1
-
 Art. 38d Conservation des données
-1 La Police cantonale peut, aux conditions posées par la loi sur la
+La Police cantonale peut, aux conditions posées par la loi sur la
 protection des données, conserver les données qu’elle a recueillies dans
 l’accomplissement de ses tâches, en vue de les réutiliser à des fins de
 police.
 2 La Direction règle par des directives la durée de conservation des
 diverses catégories de données de police.
+1
+
 Art. 38e
 
 Fichiers de police
 a) En général
 1 La Police cantonale organise la conservation et l’exploitation des données
 de police et constitue les fichiers nécessaires à cet effet.
+
+12
+
+Police cantonale – L
+
+551.1
+
 2 Elle sépare les fichiers tenus à des fins de recherche criminelle des autres
+
 fichiers de police.
 3 Elle distingue, dans les fichiers tenus à des fins de recherche criminelle,
+
 les personnes avec antécédents des autres personnes.
 Art. 38f
 
@@ -531,15 +586,8 @@ l’étendue de ces accès;
 e) les mesures organisationnelles et techniques;
 f) la configuration des moyens informatiques;
 g) la personne responsable de la protection des données.
-
-12
-
-Police cantonale – L
-
-551.1
-
 Art. 38g Communication de données
-1 La Police cantonale peut, aux conditions posées par la loi sur la
+La Police cantonale peut, aux conditions posées par la loi sur la
 protection des données, communiquer des données de police lorsque
 l’accomplissement de ses tâches l’exige ou qu’une disposition légale le
 prévoit.
@@ -550,22 +598,25 @@ b) un autre organe public en a exceptionnellement besoin à des fins de
 police;
 c) la communication est nécessaire pour éviter un danger grave et
 imminent;
+1
+
+13
+
+Police cantonale – L
+
+551.1
+
 d) la personne concernée a consenti à la communication, ou les
 circonstances permettent de présumer sans équivoque un tel
 consentement.
 CHAPITRE 5
 Dispositions diverses
 Art. 39
-
 Légitimation
-
 1 Les agents de la Police cantonale se légitiment lors de leurs interventions.
 2 Ils sont munis à cet effet d’une carte de légitimation qu’ils présentent
-
 d’office s’ils sont en tenue civile et sur demande s’ils sont en uniforme.
-
 3 La personne qui a fait l’objet d’une intervention peut demander à l’agent
-
 qu’il lui indique son nom.
 Art. 40
 
@@ -580,19 +631,15 @@ publique s’il existe un risque concret que des crimes ou des délits soient
 commis lors de cette réunion ou en relation avec celle-ci.
 2 Elle détruit les images ainsi enregistrées dès qu’il est établi qu’elles ne
 seront pas utilisées pour la poursuite d’infractions commises à l’occasion
-
-13
-
-Police cantonale – L
-
-551.1
-
 de la réunion, mais au plus tard, si aucune enquête n’a été ouverte, trois
 mois après la réunion.
 Art. 42
+
 Frais
+
 1 Les interventions de la Police cantonale sont effectuées sans contrepartie.
 2 Donnent cependant lieu à la perception d’un émolument, selon un tarif
+
 arrêté par le Conseil d’Etat :
 a) les services fournis principalement dans l’intérêt des particuliers ;
 b) certains frais liés à des opérations de police judiciaire.
@@ -603,6 +650,13 @@ Assistance prêtée par des tiers
 1 L’Etat indemnise le tiers qui subit un dommage en prêtant assistance,
 
 spontanément ou sur demande, à un agent de la Police cantonale agissant
+
+14
+
+Police cantonale – L
+
+551.1
+
 dans l’exercice de ses fonctions. La procédure est réglée par la loi sur la
 responsabilité civile des collectivités publiques et de leurs agents,
 applicable par analogie.
@@ -629,12 +683,6 @@ b) l’arrêté du 1er décembre 1894 concernant les attributions de la
 gendarmerie dans la ville de Fribourg ;
 c) le règlement du 28 décembre 1894 pour le service de police dans la
 ville de Fribourg ;
-14
-
-Police cantonale – L
-
-551.1
-
 d) le règlement de service provisoire du 15 octobre 1920 du corps
 d’agents de la sûreté ;
 e) l’arrêté du 22 septembre 1945 sur le Service d’identification
@@ -647,6 +695,13 @@ Modifications
 a) Loi sur les préfets
 La loi du 20 octobre 1975 sur les préfets est modifiée comme suit :
 ...
+
+15
+
+Police cantonale – L
+
+551.1
+
 Art. 46
 b) Loi d’application du code pénal
 La loi du 9 mai 1974 d’application du code pénal est modifiée comme
@@ -672,14 +727,7 @@ Art. 50
 f) Loi sur la pêche
 La loi du 15 mai 1979 sur la pêche est modifiée comme suit :
 ...
-
-15
-
-Police cantonale – L
-
 Art. 51
-
-551.1
 
 Disposition transitoire concernant le personnel de la Prison
 centrale
@@ -694,12 +742,17 @@ continuent de bénéficier de prestations de l’Etat en cas de maladie, selon
 les nouvelles modalités fixées par le Conseil d’Etat.
 2 Il en est de même pour les aspirants de police dont le contrat
 d’engagement a été établi avant cette date.
+
+16
+
+Police cantonale – L
+
+551.1
+
 Art. 52
-
 Entrée en vigueur
-
 1 Le Conseil d’Etat est chargé de l’exécution de cette loi.
 2 Il fixe la date de son entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er janvier 1992 (ACE 26.3.1991).
 
-16
+17
