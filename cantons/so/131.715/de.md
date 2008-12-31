@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.715"
 title: "Steuerungsgrössen im direkten Finanzausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/79376/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/79378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15990"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.715
 Steuerungsgrössen im direkten
 Finanzausgleich
-KRB vom 28. September 1987 (Stand 1. Januar 2008)
+KRB vom 28. September 1987 (Stand 1. Januar 2009)
 
 Der Kantonsrat von Solothurn
 gestützt auf die §§ 5, 12, 14, 16, 17, 35, 60 und 77 des Finanzausgleichsge1
@@ -29,14 +29,16 @@ I.
 1.1. Das Gewicht (g1E) des Steuerbedarfsindexes beträgt für alle Gemeinden mit Ausnahme der Städte 0.5 und jenes (g 2E) des Steuerkraftindexes 0.5. Das Gewicht (g1S) des Steuerbedarfsindexes für
 die Städte beträgt 0.55 und jenes (g2S) des Steuerkraftindexes 0.45.
 1.2. Der Grenzindex (GI), errechnet aus dem Steuerbedarfsindex von
-137 und dem Steuerkraftindex von 100, liegt bei 119 Indexpunk4
+145 und dem Steuerkraftindex von 100, liegt bei 123 Indexpunk4
 ten. )
-1.3. Die maximale Entlastung erfolgt von 345 (FImax) auf 207,65 (FIO5
-max) Indexpunkte. )
-1.4. Die maximale Belastung erfolgt von 106 (FImin) auf 106,95 (FIU6
-min) Indexpunkte. )
+1.3. Die maximale Entlastung erfolgt von 345 (FImax) auf 189,108 (FIOmax)
+5
+Indexpunkte. )
+1.4. Die maximale Belastung erfolgt von 106 (FImin) auf 106,931 (FIUmin)
+6
+Indexpunkte. )
 1.5. Der Verstärkungsfaktor (v) beträgt 1.30.
-1.6. Der Grenzindex für Investitionsbeiträge (GIIB) liegt bei 119 Index7
+1.6. Der Grenzindex für Investitionsbeiträge (GIIB) liegt bei 123 Index7
 punkten. )
 ________________
 1
@@ -58,10 +60,10 @@ ________________
 BGS 131.71.
 KRV 1987 S. 934.
 Ziffer 1 Fassung vom 10. September 2003.
-Ziffer 1.2. Fassung vom 28. August 2007.
-Ziffer 1.3. Fassung vom 28. August 2007.
-Ziffer 1.4. Fassung vom 28. August 2007.
-Ziffer 1.6. Fassung vom 28. August 2007.
+Ziffer 1.2. Fassung vom 3. September 2008.
+Ziffer 1.3. Fassung vom 3. September 2008.
+Ziffer 1.4. Fassung vom 3. September 2008.
+Ziffer 1.6. Fassung vom 3. September 2008.
 
 1
 
@@ -117,5 +119,6 @@ Inkrafttreten der Änderungen vom:
 - 1. September 2004 am 1. Januar 2005;
 - 24. August 2005 am 1. Januar 2006;
 - 29. August 2006 am 1. Januar 2007;
-- 28. August 2007 am 1. Januar 2008.
+- 28. August 2007 am 1. Januar 2008;
+- 3. September 2008 am 1. Januar 2009.
 GS 90, 550.
