@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "163.400"
 title: "Verordnung betreffend Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/14914/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3544"
 format: "pdf"
 ---
@@ -13,25 +13,27 @@ Verpflegung. V
 
 163.400
 
-Verordnung betreffend Verpflegung von Mitarbeiterinnen
-und Mitarbeitern des Kantons Basel-Stadt
-Vom 23. Oktober 2007
+Verordnung betreffend Verpflegung von Mitarbeiterinnen und
+Mitarbeitern des Kantons Basel-Stadt
+Vom 13. Januar 2009
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 19 Abs. 1
 des Gesetzes über die Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 19951), beschliesst:
 I. Verpflegung
 § 1. Mitarbeiterinnen und Mitarbeiter, die aufgrund ihrer Aufgaben
 von ihrem Arbeitgeber verpflegt werden, haben dafür einen Pauschalbeitrag zu leisten, der mit dem Lohn verrechnet wird.
 2
-Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag
-CHF 20 (je CHF 7.70 für Mittagessen und Nachtessen, CHF 4.60 für
-Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge stützt. Der zuständige dezentrale Personaldienst kann eine
-entsprechende Weisung erlassen.
+Der Pauschalbeitrag pro Person beträgt grundsätzlich pro Tag CHF
+20.70 (je CHF 8.00 für Mittagessen und Nachtessen, CHF 4.70 für Morgenessen). Anstelle einer Einzelerfassung der individuell bezogenen
+Verpflegung kann eine pauschalisierende Berechnungsbasis eingeführt
+werden, die sich auf mehrmonatige Erfahrungswerte der betroffenen
+Mitarbeiterinnen und Mitarbeiter und die geltenden Pauschalbeiträge
+stützt. Der zuständige dezentrale Personaldienst kann eine entsprechende Weisung erlassen.
 3
 Für Angehörige von Mitarbeiterinnen und Mitarbeitern, die verpflegt werden und das 20. Altersjahr noch nicht vollendet haben, betragen die Pauschalbeiträge pro Tag:
-Kinder bis zum 7. Altersjahr 30% . . . . . . . . . . . . . . . . . . . . . . CHF 6
-Kinder zwischen 7 und 13 Jahren 50% . . . . . . . . . . . . . . . . . . . CHF 10
-Kinder zwischen 14 und 16 Jahren 70% . . . . . . . . . . . . . . . . . . CHF 14
-Kinder zwischen 17 und 20 Jahren 90% . . . . . . . . . . . . . . . . . . CHF 18
+Kinder bis zum 7. Altersjahr 30% . . . . . . . . . . . . . . . . . . . . CHF 6.20
+Kinder zwischen 7 und 13 Jahren 50% . . . . . . . . . . . . . . . . . CHF 10.35
+Kinder zwischen 14 und 16 Jahren 70% . . . . . . . . . . . . . . . . CHF 14.50
+Kinder zwischen 17 und 20 Jahren 90% . . . . . . . . . . . . . . . . CHF 18.65
 4
 Für Familien mit mehr als einem minderjährigen oder sich in Ausbildung befindenden Kind wird auf den Gesamtbetrag der Kostabzüge
 folgende Reduktion gewährt:
@@ -52,7 +54,7 @@ mindestens einen Tag im Voraus meldet.
 SG 164.100.
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 163.400
 
@@ -61,9 +63,14 @@ Staatspersonal: Verpflegung
 II. Schlussbestimmungen
 § 4. Die Anpassung der in dieser Verordnung genannten Ansätze erfolgt nach den Bestimmungen von § 22 des Lohngesetzes. Sämtliche
 Ansätze basieren auf dem Basler Index der Konsumentenpreise vom
-November 2005 mit 105,6 Punkten und verstehen sich inklusive Mehrwertsteuer von 7,6%.
-§ 5. Mit Wirksamkeit dieser Verordnung wird die Verordnung betreffend Verpflegung in Heimen vom 13. Dezember 1983 aufgehoben.
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2008
-wirksam.
+November 2008 mit 103,9 Punkten und verstehen sich inklusive Mehrwertsteuer von 7,6%.
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2009
+wirksam.2) Auf den gleichen Zeitpunkt wird die Verordnung betreffend
+Verpflegung von Mitarbeiterinnen und Mitarbeitern des Kantons
+Basel-Stadt vom 23. Oktober 2007 aufgehoben.
+
+2)
 
 2
+
+Publiziert am 17. 1. 2009.
