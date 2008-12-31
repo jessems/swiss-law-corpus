@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "914.110"
 title: "Verordnung zum Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2003-01-28"
-source: "https://www.lexfind.ch/tolv/12660/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/12661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3139"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Im Einladungsverfahren und im freihändigen Verfahren ist die Bestätigung auf V
 SG 914.100.
 
 1
-1. 5. 2003 64
+1. 1. 2009 81
 
 914.110
 
@@ -135,7 +135,7 @@ der Regel nicht als Anbieterin oder Anbieter am Verfahren teilnehmen.
 Ausnahmen müssen in der Ausschreibung bekannt gegeben werden.
 
 3
-1. 5. 2003 64
+1. 1. 2009 81
 
 914.110
 
@@ -209,14 +209,15 @@ b) bei Verträgen mit unbestimmter Laufzeit die monatliche Rate
 multipliziert mit 48.
 
 5
-1. 5. 2003 64
+1. 1. 2009 81
 
 914.110
 
 Submission
 
 iv. statistik
-§ 16. Die Beschaffungsstellen übergeben dem Baudepartement jährlich eine Statistik über ihre nach Staatsvertragsrecht vergebenen Aufträge. Das Baudepartement übergibt dem Bund Kopien.
+§ 16.1b) Die Beschaffungsstellen übergeben dem Bau- und Verkehrsdepartement jährlich eine Statistik über ihre nach Staatsvertragsrecht
+vergebenen Aufträge. Das Baudepartement übergibt dem Bund Kopien.
 2
 Die Statistiken enthalten folgende Angaben:
 a) den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten des Staatsvertragsrechts gesamthaft und nach Auftraggeber-Kategorien;
@@ -245,18 +246,24 @@ b) Publikation der Zusammenfassung
 § 19. Die vom GATT/WTO-Übereinkommen über das öffentliche
 Beschaffungswesen vorgeschriebene Zusammenfassung der Ausschreibung in einer der Amtssprachen der WTO ist im Schweizerischen
 Handelsamtsblatt (SHAB) zu veröffentlichen.
+
+1b)
+
+6
+
+§ 16 Abs. 1 geändert durch § 3 Ziff. 124 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+Beschaffungsverordnung
 2
+
+914.110
+
 Die Zusammenfassung gibt an:
 a) den Gegenstand des Auftrages;
 b) die Fristen für die Einreichung der Angebote oder der Anträge auf
 Einladung zur Angebotsabgabe;
 c) wo die Ausschreibungsunterlagen bezogen werden können.
-
-6
-
-Beschaffungsverordnung
-
-914.110
 
 2. Ausschreibungsunterlagen
 a) Inhalt
@@ -296,7 +303,7 @@ In der Ausschreibung ist festzuhalten, ob die Gebühr bei Einreichung
 eines vollständigen Angebots zurückerstattet wird.
 
 7
-1. 5. 2003 64
+1. 1. 2009 81
 
 914.110
 
@@ -374,7 +381,7 @@ zu berichtigen.
 unzulässig.
 
 9
-1. 5. 2003 64
+1. 1. 2009 81
 
 914.110
 
@@ -426,4 +433,4 @@ vom 19. April 1994 ist aufgehoben.
 Wirksam seit 16. 4. 2000.
 
 11
-1. 5. 2003 64
+1. 1. 2009 81
