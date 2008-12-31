@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.3"
 title: "Verordnung über die Kantonale Kommission für die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130805/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23254"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ ist ein beratendes Organ und dient der Entwicklung und Umsetzung der Integration
 
 Art. 2
 Zusammensetzung
-1 Die Kommission besteht aus mindestens 11 und maximal 17 Mitgliedern.
+1 Die Kommission besteht aus mindestens 11 und maximal 21 Mitgliedern. [Fassung vom 29. 10. 2008]
 2 Sie setzt sich zusammen aus Personen, die sich mit Integrationsfragen beschäftigen, namentlich aus
 
 a
@@ -143,3 +143,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 12.9.2007 V
 BAG 07–97, in Kraft am 1. 1. 2008
+Änderungen
+
+29.10.2008 V
+BAG 08–120, in Kraft am 1. 1. 2009
