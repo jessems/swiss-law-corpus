@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11"
 title: "LOI sur l'emploi"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/107113/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20296"
 format: "pdf"
 ---
 
-Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.11.2008 (en vigueur)
+Adopté le 05.07.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'emploi
@@ -95,14 +95,14 @@ au service de l'emploi et à la location de services ;
 à l'examen de l'admission à une activité lucrative des personnes étrangères en provenance d'Etats qui ne
 sont pas partie à un accord bilatéral de libre circulation des personnes ;
 aux conditions minimales de travail et de salaire applicables aux travailleurs et travailleuses détachés en
-Suisse et aux mesures d'accompagnement à la libre circulation des personnes ;
 
 822.11
-2
 
 L.emploi
 
+Suisse et aux mesures d'accompagnement à la libre circulation des personnes ;
 g. à la lutte contre le travail au noir.
+2
 Elle institue des mesures cantonales relatives :
 –
 –
@@ -295,24 +295,22 @@ gérer, dans le canton, les inscriptions, mutations et radiations des demandeurs
 dans le système électronique d'information de la Confédération ;
 assurer la prise en charge des demandeurs d'emploi au bénéfice du RI et, dans ce cadre, rendre les décisions
 sanctionnant les bénéficiaires qui ne respectent pas leurs devoirs octroyer les mesures cantonales d'insertion
-professionnelle au sens du chapitre III du présent titre ;
 
 822.11
+c.
+d.
+e.
+f.
 
 L.emploi
 
-c.
-
+professionnelle au sens du chapitre III du présent titre ;
 collaborer, dans le cadre de l'application du revenu d'insertion, avec les organes compétents définis à
 l'article 5 de la LASV B;
 entretenir des contacts réguliers avec les entreprises de la région ;
 enregistrer et s'efforcer de pourvoir les places vacantes qui leur sont annoncées ;
 travailler en étroite collaboration avec les instances régionales poursuivant des buts parallèles, notamment avec
 les entreprises pratiquant le placement privé liées par convention avec le Service.
-
-d.
-e.
-f.
 
 Art. 14
 Organisation des ORP
@@ -590,8 +588,12 @@ d'une formation adéquate ;
 ... ;
 d'un suivi par l'ORP.
 
+Protection des travailleurs
+
 Sous-section V
 Art. 33 6
+
+822.11
 
 ... 6
 
@@ -606,23 +608,25 @@ Emplois d'insertion
 1
 Un emploi d'insertion peut être octroyé aux demandeurs d'emploi difficiles à placer afin de favoriser leur insertion
 professionnelle.
-
-Protection des travailleurs
-
-822.11
-
 2
 
 L'emploi d'insertion remplit les caractéristiques suivantes :
-a. il est mis en place par des institutions publiques ou privées à but non lucratif;
-b. il ne doit pas faire concurrence à l'économie privée;
-c. il fait l'objet d'un contrat de travail de durée déterminée;
-d. il consiste en un emploi r¿munéré à plein temps; le règlement Apeut prévoir des exceptions;
-e. il peut inclure de la formation;
-f. il ne peut pas être suivi en parallèle à une autre mesure cantonale d'insertion professionnelle prévue par la
-présente loi.
+a.
+b.
+c.
+d.
+e.
+f.
 
 3
+
+il est mis en place par des institutions publiques ou privées à but non lucratif ;
+il ne doit pas faire concurrence à l'économie privée ;
+il fait l'objet d'un contrat de travail de durée déterminée ;
+il consiste en un emploi rémunéré à plein temps ; le règlement Apeut prévoir des exceptions ;
+il peut inclure de la formation ;
+il ne peut pas être suivi en parallèle à une autre mesure cantonale d'insertion professionnelle prévue par la
+présente loi.
 
 Le règlement détermine le salaire et la durée de l'emploi d'insertion.
 
@@ -677,7 +681,7 @@ SECTION IV
 EVALUATION
 
 Art. 39
-Evaluation des effets de l'exécution des dispositions du pr¿sent chapitre
+Evaluation des effets de l'exécution des dispositions du présent chapitre
 1
 Les effets de l'exécution des mesures d'insertion professionnelle du présent chapitre sont évalués périodiquement.
 2
@@ -686,7 +690,10 @@ Le service cantonal en charge de la recherche et de l'information statistiques e
 de définir, traiter et analyser les données collectées par les organismes responsables de l'application du présent chapitre
 auprès des personnes concernées.
 
+822.11
 Chapitre IV
+
+L.emploi
 
 Financement et contrôles
 
@@ -702,10 +709,7 @@ Contrôles
 Le Service peut effectuer les contrôles nécessaires pour vérifier la qualité des mesures organisées et le respect des
 prescriptions légales et contractuelles.
 
-822.11
 Chapitre V
-
-L.emploi
 
 Procédure en cas de licenciements
 
@@ -787,6 +791,11 @@ allaitent, ainsi qu'aux travailleurs ayant des responsabilités familiales;
 
 Il peut prescrire toutes les mesures de protection de la santé dont l'expérience a démontré la nécessité, que l'état de la
 technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de l'entreprise.
+
+Protection des travailleurs
+
+822.11
+
 Art. 47
 Jours fériés 4
 1
@@ -796,12 +805,7 @@ de Pâques, l'Ascension, le lundi de Pentecôte, le 1er août, le lundi du Jeûn
 
 Les conventions collectives de travail et les contrats-types de travail peuvent introduire des jours de congé
 supplémentaires aux jours fériés susmentionnés."
-
-Protection des travailleurs
-
 Art. 48 6
-
-822.11
 
 …
 
@@ -891,6 +895,10 @@ Sécurité au Travail (CFST), le seco et la Caisse nationale suisse d'assurance 
 coopération de toute autre institution reconnue dans le domaine de la protection de la santé, de la sécurité des travailleurs et
 de la médecine du travail.
 
+822.11
+
+L.emploi
+
 SECTION VII
 
 LOGEMENTS
@@ -903,10 +911,6 @@ légales et réglementaires notamment en matière d'hygiène, de salubrité, de 
 2
 
 Le règlement Aprécise différentes normes à respecter en la matière.
-
-822.11
-
-L.emploi
 
 Art. 56
 Autorisation
@@ -996,11 +1000,12 @@ publier la décision dans la feuille officielle du canton.
 
 Pour le surplus, le Service est l'autorité compétente afin d'appliquer la procédure fixée par les articles 359 et ss CO A.
 
+Protection des travailleurs
 3
 
-Le Service veille aussi à effectuer des contrôles visant au respect des conditions des contrats-types de travail.
+822.11
 
-Protection des travailleurs
+Le Service veille aussi à effectuer des contrôles visant au respect des conditions des contrats-types de travail.
 
 TITRE IV
 
@@ -1009,8 +1014,6 @@ MAIN-D'OEUVRE ÉTRANGÈRE
 Chapitre I
 
 Exécution de la LEtr et de l'OLCP 6
-
-822.11
 
 Art. 64
 Compétences du Service en matière de LEtr 6
@@ -1082,6 +1085,10 @@ Le Service est l'autorité compétente au sens de l'article 7, alinéa 1, lettre
 Il est compétent pour recevoir les annonces de travail détaché et transmet les documents et renseignements y relatifs aux
 commissions paritaires instituées ou aux partenaires sociaux parties à une convention collective de travail étendue.
 
+822.11
+
+L.emploi
+
 TITRE V
 
 LUTTE CONTRE LE TRAVAIL AU NOIR 6
@@ -1098,10 +1105,6 @@ Art. 72
 Organe de contrôle 6
 
 Le Service est l'organe de contrôle cantonal compétent au sens de la LTN A.
-
-822.11
-
-L.emploi
 
 3
 
@@ -1170,9 +1173,9 @@ Obligation des autorités administratives et judiciaires 6
 Les autorités administratives ou judiciaires, qui prononcent les sanctions ou mesures administratives selon les dispositions
 applicables au domaine concerné, informent le Service de leurs décisions et jugements entrés en force.
 
-TITRE VBIS
-
 COLLABORATION AVEC DES TIERS 6
+
+TITRE VBIS
 
 Art. 81
 Collaboration 6
@@ -1189,57 +1192,50 @@ attribuées.
 …
 
 TITRE VI
+Art. 82 7
 
 DÉCISIONS, OPPOSITIONS ET RECOURS
+…
 
-Art. 82
-Forme des décisions
-1
-Les décisions des autorités chargées de l'application de la présente loi sont communiquées par écrit aux personnes et
-entreprises concernées. Elles sont motivées et indiquent les voies de droit.
 Art. 83
-Procédure en matière d'assurances sociales 2, 5
+Procédure en matière d'assurances sociales 2, 5, 7
 1
-Les décisions rendues par les ORP en application de la LACI Apeuvent faire l'objet d'une opposition auprès du Service
-dans les 30 jours dès notification.
+Les décisions rendues par les ORP en application de la LACI Apeuvent faire l'objet d'une opposition auprès du Service.
 2
 
-Les décisions rendues par le Service en application de la LAA Bpeuvent faire l'objet d'une opposition auprès du Service
-dans les 30 jours dès notification.
-3
-
-Les décisions sur opposition peuvent faire l'objet d'un recours au Tribunal des assurances.
-
-Art. 84
-Recours internes
-1
-Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du
-Service dans les 30 jours dès notification.
+Les décisions rendues par le Service en application de la LAA Bpeuvent faire l'objet d'une opposition.
 
 Protection des travailleurs
 
 822.11
 
+3
+
+…
+
+Art. 84
+Recours administratifs 7
+1
+Les décisions rendues en application du titre II, chapitre 3, de la présente loi peuvent faire l'objet d'un recours auprès du
+Service.
 2
 
 Les décisions rendues en application du titre III, chapitre 1, article 46 de la loi peuvent faire l'objet d'un recours auprès du
-Département dans les 30 jours dès notification.
+Département.
 3
 
-La loi vaudoise sur la juridiction et la procédure administratives (LJPA) Aest applicable pour le surplus.
+La loi sur la procédure administrative Aest applicable.
 
 Art. 85
-Recours externes 3, 6
+Recours externes 3, 6, 7
 1
-Les décisions rendues en application de la LSE A, de la LTr B, de la LTrD C, de la LTN D, de la LEtr Eet des dispositions
-fédérales applicables en matière de mesures d'accompagnement (art. 67), ainsi que les décisions rendues sur recours par le
-Service en application du titre II, chapitre 3, de la présente loi, peuvent faire l'objet d'un recours auprès de la Cour de droit
-administratif et public du canton dans les 30 jours dès notification.
+La loi sur la procédure administrative Aest applicable aux décisions rendues en application de la LSE B, de la LTr C, de la
+LTrD D, de la LTN E, de la LEtr Fet des dispositions fédérales applicables en matière de mesures d'accompagnement
+(art. 67), à la procédure de recours auprès du Service en application du titre II, chapitre 3, ainsi qu'aux recours contre
+lesdites décisions.
 2
 
-La loi vaudoise sur la juridiction et la procédure administratives (LJPA) F est applicable pour le surplus. Sont en outre
-réservées les législations spéciales applicables au domaine considéré, lorsqu'elles contiennent des dispositions spécifiques
-de procédure de recours devant l'autorité judiciaire.
+…
 
 TITRE VII
 
@@ -1277,7 +1273,7 @@ Tableau des modifications ( LEmp )
 822.11
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.01.2009
 
 Loi sur l'emploi (LEmp)
 du 05.07.2005
@@ -1337,8 +1333,8 @@ modif. en
 
 (RA/FAO 29.06.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
@@ -1366,8 +1362,8 @@ Introduction
 
 (RA/FAO 29.06.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2008
 
@@ -1392,7 +1388,7 @@ Modification
 
 (RA/FAO 09.03.2007)
 
-historique article
+historique
 
 ev le 01.09.2007
 
@@ -1414,7 +1410,7 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -1439,19 +1435,19 @@ Abrogation
 
 (RA/FAO 15.07.2008)
 
-historique article
+historique
 
 ev le 01.11.2008
 
 (RA/FAO 31.10.2008)
 
 bloc le 01.07.2008
+Actes liés
 Art.
 T1, C3
 T2, C3
 T2, C3, S2,
 Ss5
-T3, C1, S10
 
 Alinéa(s)
 
@@ -1462,14 +1458,11 @@ Introduction
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
-Abrogation
-
-historique article
-
+T3, C1, S10
 T4, C1
 T5
 T5, C1
@@ -1508,6 +1501,7 @@ T5bis
 85
 86
 
+Abrogation
 Modification
 Modification
 Abrogation
@@ -1574,45 +1568,50 @@ t,2
 
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1629,11 +1628,6 @@ Alinéa(s)
 2
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Abrogation
@@ -1642,11 +1636,11 @@ Modification
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LEmp)
 
@@ -1697,7 +1691,7 @@ Art. 7a
 
 lien vers article
 
-Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles ( RSV 172.65)
 Comm. B : Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi ( RSV 822.11.1)
 
 Art. 8
@@ -2048,19 +2042,19 @@ Art. 84
 
 lien vers article
 
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 85
 
 lien vers article
 
-Comm. A : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
-Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-Comm. C : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
-Comm. D : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. B : Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
+Comm. C : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+Comm. D : Loi fédérale du 20.03.1981 sur le travail à domicile (RS 822.31)
+Comm. E : Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au
 noir (RS 822.41)
-Comm. E : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. F : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
+Comm. F : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
 
 Art. 86
 
