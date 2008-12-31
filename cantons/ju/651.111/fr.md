@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2008"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2009"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/50658/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/50660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2008
-du 11 mars 2008
+financière pour l'année 2009
+du 24 février 2009
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,17 +48,20 @@ d) Indice des ressources
 
 :
 
-2'261.50 CHF/habitant
+2'344.67 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
 
 e) Indice des ressources de début de
 zone neutre (xn1 ou yn1, si xn1=yn1)
+:
 f) Indice des ressources donnant
 accès à la dotation minimale (xd1)
+:
 g) Indice des ressources après
 dotation minimale (yd1)
+:
 h) Coefficient progressif d'alimentation
 ya1
 ya2
@@ -72,25 +75,17 @@ yr1
 yr2
 Q générale moyenne
 
-:
-
 90
-
-:
-
 64
-
-:
-
-81
+80
 
 :
 :
 :
 :
 
-0.07
-0.85
+0.075
+0.53
 400
 100
 
@@ -100,11 +95,11 @@ Q générale moyenne
 :
 :
 
-1.29 (arrondi)
-2.29 (arrondi)
+1.28 (arrondi)
+2.28 (arrondi)
 1
 0.75
-2.29 (arrondi)
+2.28 (arrondi)
 1
 
 651.111
@@ -115,8 +110,8 @@ a
 b
 :
 
-0.3461 (arrondi)
-58.85 (arrondi)
+0.3846 (arrondi)
+55.38 (arrondi)
 
 Coefficient de
 transfert de la
@@ -164,7 +159,7 @@ habitant S com hab
 Surface moyenne par habitant S com hab :
 
 Selon tableau en annexe3)
-1,21 ha/hab
+1,02 ha/hab
 
 Coefficient de compensation ks
 
@@ -232,8 +227,8 @@ Porrentruy, montant à compenser
 b) Utilisation par
 la population
 
-CHF 619'187
-CHF 120'191
+CHF 675'063
+CHF 144'990
 Communes
 de la couronne
 
@@ -329,10 +324,9 @@ Isochrone 10 minutes
 Alle, Bressaucourt, Bure, Coeuve,
 Courchavon, Courgenay,
 Courtedoux et Fontenais.
-Asuel, Charmoille, Chevenez,
-Cornol, Courtemaîche, Damphreux,
-Fregiécourt, Lugnez, Miécourt,
-Pleujouse et Vendlincourt.
+La Baroche, Cornol, Damphreux,
+Haute-Ajoie, Lugnez et
+Vendlincourt.
 
 3
 
@@ -341,21 +335,22 @@ Isochrone 15 minutes
 
 :
 
-Beurnevésin, Boncourt, Bonfol, Buix,
-Damvant, Fahy, Grandfontaine,
-Montignez, Réclère, Roche d'Or et
-Rocourt.
-Montenol, Montmelon, Ocourt, StUrsanne et Seleute.
-
 Isochrone 20 minutes
 
 :
+
+Basse-Allaine, Beurnevésin,
+Boncourt, Bonfol, Fahy,
+Grandfontaine et Rocourt.
+Clos du Doubs.
 
 f) Compensations
 
 Montants des compensations
 
 :
+
+Selon tableau en annexe3)
 
 Prestations du
 fonds de soutien
@@ -375,22 +370,19 @@ transition pour la période 2005-2009 sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 8 L'arrêté du Gouvernement du 12 décembre 2006 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2007 est
+Art. 8 L'arrêté du Gouvernement du 11 mars 2008 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2008 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 9 Le présent arrêté prend effet le 1er janvier 2008.
-
-Selon tableau en annexe3)
-
-Delémont, le 11 mars 2008
+Art. 9 Le présent arrêté prend effet le 1er janvier 2009.
+Delémont, le 24 février 2009
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
+Le président : Michel Probst
 Le chancelier : Sigismond Jacquod
 
 1)
@@ -400,6 +392,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2008, n° 12, p. 191
+se trouve dans le Journal officiel 2009, n° 11, p. 171-172
 
 4
