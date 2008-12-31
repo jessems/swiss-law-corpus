@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "428.4"
-title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft"
+title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft --> 432.12.5"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26539/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/26542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5789"
 format: "pdf"
 ---
@@ -41,20 +41,25 @@ Ziele des Gesetzes
 Wirtschaft (FHF-TW) wird eine Ausbildungsstätte der Hochschulstufe in
 den Bereichen der Industrie, des Gewerbes und der Dienstleistungen im
 Sinne der Bundesgesetzgebung über die Fachhochschulen errichtet.
+2 Das Gesetz regelt die Stellung und den Auftrag der FHF-TW, deren
+Organisation, die Aufgaben der zuständigen Behörden, die Stellung der
 
 1
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
-428.4
-
-2 Das
-
-Gesetz regelt die Stellung und den Auftrag der FHF-TW, deren
-Organisation, die Aufgaben der zuständigen Behörden, die Stellung der
-Mitarbeiterinnen und Mitarbeiter und Studierenden sowie die
+Mitarbeiterinnen und Mitarbeiter
 verschiedenen Verfahren.
 Art. 2
+
+und
+
+Studierenden
+
+428.4
+sowie
+
+die
 
 Stellung
 
@@ -67,23 +72,24 @@ Westschweiz).
 3 Sie hat keine eigene Rechtspersönlichkeit und ist der zuständigen
 Direktion 1) (die Direktion) administrativ zugewiesen.
 4 Sie untersteht der entsprechenden Bundesgesetzgebung, den von der FH
-Westschweiz erlassenen Regeln sowie den Bestimmungen des
-vorliegenden Gesetzes und den darauf basierenden Reglementen.
+Westschweiz erlassenen Regeln sowie den Bestimmungen des vorliegenden
+Gesetzes und den darauf basierenden Reglementen.
 1) Heute: Volkswirtschaftsdirektion.
 
 Art. 3
+
 Auftrag
-1
-Gemäss Bundesgesetzgebung bereitet die FHF-TW durch
-praxisorientierte Ausbildungen mit Diplomabschluss auf berufliche
-Tätigkeiten vor, die die Anwendung wissenschaftlicher Erkenntnisse und
-Methoden erfordern.
+
+1 Gemäss Bundesgesetzgebung bereitet die FHF-TW durch praxisorientierte
+
+Ausbildungen mit Diplomabschluss auf berufliche Tätigkeiten vor, die die
+Anwendung wissenschaftlicher Erkenntnisse und Methoden erfordern.
 2 Sie
 ergänzt die Diplomstudiengänge durch ein Angebot an
 Nachdiplomausbildungen.
-3 In ihren Tätigkeitsbereichen betreibt sie anwendungsorientierte
-Forschung und Entwicklung und erbringt Dienstleistungen für Dritte. Sie
-bezieht die Ergebnisse dieser verschiedenen Aktivitäten in die Lehre ein.
+3 In ihren Tätigkeitsbereichen betreibt sie anwendungsorientierte Forschung
+und Entwicklung und erbringt Dienstleistungen für Dritte. Sie bezieht die
+Ergebnisse dieser verschiedenen Aktivitäten in die Lehre ein.
 4 Sie arbeitet mit der Wirtschaft und Praxis sowie öffentlichen
 Körperschaften und deren Verwaltungen zusammen.
 5 Sie arbeitet mit den Universitäten, insbesondere mit der Universität
@@ -93,6 +99,13 @@ Art. 4
 Gleichstellung der Geschlechter
 Die FHF-TW ergreift Massnahmen zur Förderung der Gleichstellung der
 Geschlechter und zur Erhöhung des Frauenanteils.
+Art. 5
+
+Qualitätsmanagement und Information
+
+1 Die FHF-TW wendet gemäss den Anforderungen des Bundesrechts und
+
+den Richtlinien der FH Westschweiz ein Qualitätsmanagementsystem an.
 
 2
 
@@ -100,17 +113,16 @@ Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-Art. 5
-Qualitätsmanagement und Information
-1 Die FHF-TW wendet gemäss den Anforderungen des Bundesrechts und
-den Richtlinien der FH Westschweiz ein Qualitätsmanagementsystem an.
 Dieses System wird in jeder Schule unter der Leitung der Direktorin oder
 des Direktors umgesetzt.
 2 Die FHF-TW verfolgt bei Information und Öffentlichkeitsarbeit eine
 Strategie.
 Art. 6
+
 Sprachen
+
 1
+
 Unterrichtssprachen sind Französisch und Deutsch. Um die
 Zweisprachigkeit zu fördern, wird der Unterricht möglichst ausgewogen
 auf Französisch und Deutsch erteilt.
@@ -135,22 +147,27 @@ denen sich die FHF-TW zusammensetzt, auf Stellungnahme des
 Schulrats;
 c) die Ernennung der Mitglieder des Schulrats;
 d) die Genehmigung des Beitrags des Kantons an das Budget der FH
-Westschweiz sowie der Beiträge, die die FH Westschweiz der FHFTW ausrichtet, damit diese in den kantonalen Voranschlag
-aufgenommen werden können;
+Westschweiz sowie der Beiträge, die die FH Westschweiz der FHF-TW
+ausrichtet, damit diese in den kantonalen Voranschlag aufgenommen
+werden können;
+e) die Genehmigung der Finanzplanung, des Voranschlags, der
+Jahresrechnung und der Entwicklungspläne der FHF-TW vor deren
+Weiterleitung an den Führungsausschuss der FH Westschweiz;
+
 3
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-e) die Genehmigung der Finanzplanung, des Voranschlags, der
-Jahresrechnung und der Entwicklungspläne der FHF-TW vor deren
-Weiterleitung an den Führungsausschuss der FH Westschweiz;
 f) der Jahresbericht an den Grossen Rat über die FHF-TW und über die
 Ergebnisse der Beteiligung an der FH Westschweiz.
 Art. 8
 
 Direktion
+
+1 Die
+
 Direktion, der die FHF-TW administrativ zugewiesen ist, fördert
 deren Entwicklung.
 2 Sie sorgt dafür, dass die FHF-TW die Aufgaben erfüllt, die ihr,
@@ -163,12 +180,12 @@ Einstellung der Mitarbeiterinnen und Mitarbeiter der FHF-TW zuständig.
 4 Sie genehmigt die internen Schulreglemente.
 5 Sie übt im Weiteren alle Befugnisse aus, die das Gesetz oder die
 Reglemente nicht ausdrücklich einer anderen Behörde zuweisen.
-1 Die
-
 3. KAPITEL
 Organisation der FHF-TW
 Art. 9
+
 Organe der FHF-TW
+
 Die Organe der FHF-TW sind:
 a) der Schulrat;
 b) der Direktionsrat;
@@ -183,24 +200,27 @@ kantonalen Behörden wird ein Schulrat eingesetzt.
 ernannt werden und in erster Linie aus Wirtschaft und Wissenschaft
 stammen. Zwei Mitglieder stammen jedoch aus der Dozentenschaft; sie
 werden von den Personalversammlungen vorgeschlagen.
+3 Die Vorsteherin oder der Vorsteher der Direktion hat den Vorsitz. Die
+Verwaltung der FHF-TW führt das Sekretariat des Schulrats.
+4 Der Schulrat tritt mindestens zweimal jährlich zusammen.
+
 4
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-3 Die Vorsteherin oder der Vorsteher der Direktion hat den Vorsitz. Die
-
-Verwaltung der FHF-TW führt das Sekretariat des Schulrats.
-
-4 Der Schulrat tritt mindestens zweimal jährlich zusammen.
 5 Die Mitglieder des Direktionsrats nehmen mit beratender Stimme an den
 
 Sitzungen teil. Das Gleiche gilt für die Vertreterin oder den Vertreter der
 Studierenden.
 Art. 11
+
 b) Befugnisse
-1 Der Schulrat übt in erster Linie die ihm vom Konkordat über die
+
+1
+
+Der Schulrat übt in erster Linie die ihm vom Konkordat über die
 Errichtung der FH Westschweiz übertragenen Befugnisse aus. In diesem
 Zusammenhang nimmt er Stellung:
 a) zu den Entwicklungsplänen der FHF-TW;
@@ -212,8 +232,8 @@ d) zur Anstellung der Schuldirektorinnen und Schuldirektoren, der
 Vorsteherinnen und Vorsteher der Abteilungen sowie der Leiterinnen
 und Leiter der anderen Einheiten;
 e) zum Abschluss lokaler, regionaler oder bilateraler Vereinbarungen.
-2 Der Schulrat sorgt zudem für einen reibungslosen Schulbetrieb und
-fördert die Kontakte der FHF-TW zur Wirtschaft.
+2 Der Schulrat sorgt zudem für einen reibungslosen Schulbetrieb und fördert
+die Kontakte der FHF-TW zur Wirtschaft.
 3 Er nimmt Stellung zu den Reglementen der FHF-TW.
 4 Er entsendet vier seiner Mitglieder in den Verwaltungsausschuss des
 Fonds für anwendungsorientierte Forschung und Entwicklung.
@@ -228,30 +248,35 @@ präsidiert, sowie den Schuldirektorinnen und Schuldirektoren.
 Stimme an den Sitzungen teil.
 3 Bei Bedarf und je nach Traktanden können Dritte zu den Sitzungen
 geladen werden.
+Art. 13
+
+b) Arbeitsweise
+
+1 Der Direktionsrat tritt regelmässig zusammen.
+2 Er informiert die Direktion.
 
 5
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
+Art. 14
+
 428.4
 
-Art. 13
-b) Arbeitsweise
-1 Der Direktionsrat tritt regelmässig zusammen.
-2 Er informiert die Direktion.
-Art. 14
 c) Befugnisse
+
 1 Der Direktionsrat legt die strategischen Leitlinien der FHF-TW fest und
-vergewissert sich, dass die vereinbarten Ziele erreicht und die Aufgaben
-der Fachhochschule erfüllt werden.
+
+vergewissert sich, dass die vereinbarten Ziele erreicht und die Aufgaben der
+Fachhochschule erfüllt werden.
 2 Ausserdem übt er folgende Befugnisse aus:
 a) Er erstellt nach Anhören des Staatsrats und des Schulrats den
 Entwicklungsplan der FHF-TW und unterbreitet ihn dem
 Führungsausschuss der FH Westschweiz.
-b) Er bereitet den Voranschlag, die Finanzplanung und die
-Jahresrechnung der FHF-TW vor und unterbreitet sie nach Anhören
-des Schulrats und der Genehmigung durch den Staatsrat dem
-Führungsausschuss der FH Westschweiz.
+b) Er bereitet den Voranschlag, die Finanzplanung und die Jahresrechnung
+der FHF-TW vor und unterbreitet sie nach Anhören des Schulrats und
+der Genehmigung durch den Staatsrat dem Führungsausschuss der FH
+Westschweiz.
 c) Er achtet darauf, dass die FHF-TW den Entscheiden und Vorschriften
 der FH Westschweiz und der zuständigen Behörden Folge leistet.
 d) Im Hinblick auf die Förderung der interdisziplinären Zusammenarbeit
@@ -268,21 +293,9 @@ legt er die Strukturen der Schulen der FHF-TW fest und unterbreitet sie
 dem Staatsrat zur Genehmigung.
 i) Aufgrund seines Evokationsrechts diskutiert und entscheidet er
 gegebenenfalls über Grundsatzfragen der allgemeinen Politik der
-Fachhochschule,
-insbesondere
-was
-die
-Personalund
-Finanzverwaltung, die Studiengänge, die anwendungsorientierte
-Forschung und Entwicklung sowie die Zusammenarbeit mit Dritten
-betrifft.
-
-6
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
+Fachhochschule, insbesondere was die Personal- und Finanzverwaltung,
+die Studiengänge, die anwendungsorientierte Forschung und
+Entwicklung sowie die Zusammenarbeit mit Dritten betrifft.
 Art. 15
 
 Generaldirektion
@@ -290,18 +303,27 @@ a) Zuständige Person
 Die FHF-TW wird von einer Generaldirektorin oder einem Generaldirektor
 geleitet. Diese Person wird vom Staatsrat ernannt. Sie ist der
 Personalgesetzgebung des Staates unterstellt.
+
+6
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
 Art. 16
+
+428.4
+
 b) Befugnisse
-Die Generaldirektorin oder der Generaldirektor übt unter anderem
-folgende Befugnisse aus:
+
+Die Generaldirektorin oder der Generaldirektor übt unter anderem folgende
+Befugnisse aus:
 a) Mit der Unterstützung des Direktionsrats gewährleistet sie oder er die
 strategische Führung der FHF-TW und ist dem Staatsrat und der
 Direktion gegenüber dafür verantwortlich.
 b) Sie oder er sorgt für einen reibungslosen Schulbetrieb, garantiert die
 Erfüllung des Auftrags der Fachhochschule und ergreift alle dazu
 notwendigen Massnahmen und Schritte.
-c) Sie oder er präsidiert den Direktionsrat, setzt dessen Entscheide um
-und behandelt die laufenden Geschäfte.
+c) Sie oder er präsidiert den Direktionsrat, setzt dessen Entscheide um und
+behandelt die laufenden Geschäfte.
 d) Sie oder er leitet die zentralen Dienste.
 e) Sie oder er legt Rechenschaft ab über Verwaltung und Finanzen der
 FHF-TW.
@@ -321,6 +343,13 @@ Person gegen aussen und gewährleistet dabei insbesondere die
 Verbindung zur FH Westschweiz, zu eidgenössischen und kantonalen
 Behörden sowie zu allen interessierten Kreisen in Wissenschaft,
 Wirtschaft und Praxis.
+Art. 17
+Zentrale Dienste
+FHF-TW verfügt über zentrale Dienste, die insbesondere für die
+Bereiche Finanzen und Personal zuständig sind.
+2 Die zentralen Dienste unterstehen der Generaldirektion und werden von
+der Verwalterin oder vom Verwalter der FHF-TW geführt.
+1 Die
 
 7
 
@@ -328,12 +357,6 @@ Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-Art. 17
-Zentrale Dienste
-1 Die FHF-TW verfügt über zentrale Dienste, die insbesondere für die
-Bereiche Finanzen und Personal zuständig sind.
-2 Die zentralen Dienste unterstehen der Generaldirektion und werden von
-der Verwalterin oder vom Verwalter der FHF-TW geführt.
 4. KAPITEL
 Die Schulen
 Art. 18
@@ -346,8 +369,8 @@ Personalwesen zuständig sind.
 Direktorin oder einem stellvertretenden Direktor unterstützt werden. Sie
 unterstehen der Personalgesetzgebung des Staates.
 3 Die Direktorinnen und Direktoren übernehmen unter Vorbehalt der an die
-zentralen Dienste der FHF-TW übertragenen Befugnisse die
-Verantwortung für Finanzen und Verwaltung ihrer Schulen.
+zentralen Dienste der FHF-TW übertragenen Befugnisse die Verantwortung
+für Finanzen und Verwaltung ihrer Schulen.
 4 Sie genehmigen die Studienpläne und Unterrichtsprogramme, die von den
 einzelnen Einheiten im Rahmen der vom Direktionsrat definierten
 allgemeinen Koordinationsrichtlinien erstellt werden.
@@ -361,31 +384,35 @@ ihnen diese Aufgaben.
 7 Sie nehmen an den durch das Konkordat über die Errichtung der FH
 Westschweiz oder andere Erlasse eingesetzten Direktorenkonferenzen teil.
 Art. 19
+
 Gliederung der Schulen
+
+1
+
 Die Schulen sind in Abteilungen, Institute und Forschungszentren
 unterteilt.
 2 Die Gliederung der Schulen wird dem Staatsrat zur Genehmigung
 vorgelegt.
-1
+3 Der Staatsrat kann einer Schule Einheiten unterstellen, die administrativ
+einer Abteilung gleichgestellt sind, aber keine Fachhochschuldiplome
+ausstellen.
+Art. 20
+1 Jede
 
+einer
+
+Organisation und Aufgaben der einzelnen Einheiten
+Abteilung, jedes Institut und jedes Forschungszentrum wird von
+Abteilungsvorsteherin
+oder
+einem
+Abteilungsvorsteher
 8
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-3 Der Staatsrat kann einer Schule Einheiten unterstellen, die administrativ
-
-einer Abteilung gleichgestellt sind, aber keine Fachhochschuldiplome
-ausstellen.
-Art. 20
-Organisation und Aufgaben der einzelnen Einheiten
-1 Jede Abteilung, jedes Institut und jedes Forschungszentrum wird von
-einer
-Abteilungsvorsteherin
-oder
-einem
-Abteilungsvorsteher
 beziehungsweise einer Leiterin oder einem Leiter geführt, die der
 Schulleitung unterstellt sind.
 2 Die Vorsteherinnen und Vorsteher der Abteilungen sind für den
@@ -404,15 +431,19 @@ sowie
 Technologietransfer und Dienstleistungen für Dritte.
 Art. 21
 
-Stellung der Vorsteherinnen und Vorsteher der Abteilungen
-und der Leiterinnen und Leiter der andern Einheiten
+Stellung der Vorsteherinnen und Vorsteher der Abteilungen und
+der Leiterinnen und Leiter der andern Einheiten
 1 Die Vorsteherinnen und Vorsteher der Abteilungen und die Leiterinnen
 und Leiter der andern Einheiten unterrichten ein Teilpensum.
 2 Sie sind der Gesetzgebung über das Staatspersonal und allenfalls den von
 der FH Westschweiz festgesetzten Rahmenrichtlinien unterstellt.
 Art. 22
+
 Wissenschaftliche Kommission
-1 Im Einvernehmen mit dem Direktionsrat kann jede Abteilung eine
+
+1
+
+Im Einvernehmen mit dem Direktionsrat kann jede Abteilung eine
 wissenschaftliche Kommission bilden, die von der Vorsteherin oder vom
 Vorsteher der Abteilung präsidiert wird und sich aus Vertreterinnen und
 Vertretern aus Wissenschaft und Praxis sowie der Dozentenschaft
@@ -420,13 +451,6 @@ zusammensetzt.
 2
 Die wissenschaftliche Kommission ist ein beschliessendes,
 unterstützendes und beratendes Organ.
-
-9
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 5. KAPITEL
 Personal
 Art. 23
@@ -436,6 +460,13 @@ a) Dozentinnen und Dozenten;
 b) Lehrbeauftragten;
 c) wissenschaftlichen Mitarbeiterinnen und Mitarbeitern;
 d) Assistentinnen und Assistenten;
+
+9
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
+428.4
+
 e) Mitarbeiterinnen und Mitarbeitern des technischen Diensts;
 f) Mitarbeiterinnen und Mitarbeitern der Verwaltung;
 g) Mitarbeiterinnen und Mitarbeitern des Hausdiensts.
@@ -452,8 +483,8 @@ Staatspersonals, es sei denn, das vorliegende Gesetz oder seine
 Ausführungsbestimmungen legten besondere Vorschriften fest.
 2 Das Lehr- und Forschungspersonal kann ausserdem den von der FH
 Westschweiz erlassenen Rahmenrichtlinien unterstellt werden.
-3 Es kann dazu verpflichtet werden, seine Tätigkeit in anderen Schulen
-oder Einrichtungen auf Fachhochschulebene auszuüben.
+3 Es kann dazu verpflichtet werden, seine Tätigkeit in anderen Schulen oder
+Einrichtungen auf Fachhochschulebene auszuüben.
 4 Das Personal ist der Generaldirektion der FHF-TW oder der Leitung der
 jeweiligen Schule unterstellt.
 Art. 25
@@ -468,16 +499,27 @@ der
 Dozentenschaft
 gehören
 Lehre,
-anwendungsorientierte
-Forschung
-und
-Entwicklung
-sowie
-Dienstleistungen für Dritte, wobei die Dozentenschaft grundsätzlich für
-den Vollzug dieser Aufgaben zuständig ist.
+anwendungsorientierte Forschung und Entwicklung sowie Dienstleistungen
+für Dritte, wobei die Dozentenschaft grundsätzlich für den Vollzug dieser
+Aufgaben zuständig ist.
 2 Sie beteiligt sich aktiv an der Umsetzung anderer Ziele oder von der
-Schulleitung festgelegter Aufgaben im Rahmen der Öffentlichkeitsarbeit
-im Interesse der Schulen.
+Schulleitung festgelegter Aufgaben im Rahmen der Öffentlichkeitsarbeit im
+Interesse der Schulen.
+3 Sie beteiligt sich an der Ausarbeitung der Studienpläne und
+Unterrichtsprogramme sowie an der Beschreibung der Unterrichtsziele.
+4 Die Mitglieder der Dozentenschaft tragen dazu bei, dass die
+verschiedenen Fächer eines Lehrplans in enger Zusammenarbeit mit
+Kolleginnen und Kollegen optimal aufeinander abgestimmt werden.
+Art. 26
+
+b) Anforderungen
+
+1 Die Dozentinnen und Dozenten und die Lehrbeauftragten müssen sich
+
+über eine abgeschlossene Hochschulausbildung sowie über die
+erforderlichen didaktischen Qualifikationen ausweisen. Der Unterricht in
+den richtungsspezifischen Fächern gemäss Bundesgesetzgebung setzt
+zudem eine mehrjährige Berufserfahrung voraus.
 
 10
 
@@ -485,35 +527,25 @@ Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-3
-
-Sie beteiligt sich an der Ausarbeitung der Studienpläne und
-Unterrichtsprogramme sowie an der Beschreibung der Unterrichtsziele.
-4 Die Mitglieder der Dozentenschaft tragen dazu bei, dass die
-verschiedenen Fächer eines Lehrplans in enger Zusammenarbeit mit
-Kolleginnen und Kollegen optimal aufeinander abgestimmt werden.
-Art. 26
-b) Anforderungen
-1 Die Dozentinnen und Dozenten und die Lehrbeauftragten müssen sich
-über eine abgeschlossene Hochschulausbildung sowie über die
-erforderlichen didaktischen Qualifikationen ausweisen. Der Unterricht in
-den richtungsspezifischen Fächern gemäss Bundesgesetzgebung setzt
-zudem eine mehrjährige Berufserfahrung voraus.
 2 Sie haben das Recht und die Pflicht, sich beruflich weiterzubilden.
 3 Sie passen den Lehrstoff laufend der fachspezifischen und didaktischen
 Entwicklung an.
+
 Art. 27
+
 c) Rücktritt
+
 1 Die Dozentinnen und Dozenten sowie die Lehrbeauftragten können von
+
 ihrem Amt auf Ende eines Schuljahres mit einer Kündigungsfrist von sechs
 beziehungsweise drei Monaten zurücktreten.
-2 Ein Rücktritt auf einen anderen Zeitpunkt wird nur aus wichtigen
-Gründen oder nach Absprache zwischen den Parteien angenommen.
+2 Ein Rücktritt auf einen anderen Zeitpunkt wird nur aus wichtigen Gründen
+oder nach Absprache zwischen den Parteien angenommen.
 Art. 28
 Versammlung der Dozentenschaft
 Die Dozentenschaft versammelt sich regelmässig unter dem Vorsitz der
-Schuldirektorin oder des Schuldirektors, um Fragen im Zusammenhang
-mit den Aktivitäten und dem Betrieb ihrer Schule zu besprechen.
+Schuldirektorin oder des Schuldirektors, um Fragen im Zusammenhang mit
+den Aktivitäten und dem Betrieb ihrer Schule zu besprechen.
 Art. 29
 
 Mittelbau
@@ -524,77 +556,105 @@ Laborübungen, Forschungs- und Entwicklungsprojekte sowie Projekte im
 Zusammenhang mit dem Technologie- und Wissenstransfer.
 2 Sie verfügen über einen Hochschulabschluss. Die Dauer der Anstellung
 kann befristet werden.
+Art. 30
 
+b) Assistentinnen und Assistenten
+
+1
+
+Die Assistentinnen und Assistenten sind in den Bereichen Lehre,
+anwendungsorientierte Forschung und Entwicklung sowie Technologieund Wissenstransfer tätig.
+2 Sie verfügen über einen Hochschulabschluss. Die Dauer der Anstellung ist
+befristet.
+Art. 31
+Technischer Dienst
+1 Die Mitarbeiterinnen und Mitarbeiter des technischen Diensts sind für Bau
+und Unterhalt von Geräten und Apparaten verantwortlich.
+2 Sie können dazu verpflichtet werden, an Projekten oder Praktika sowie
+anderen Aktivitäten der FHF-TW teilzunehmen.
+Art. 32
+
+Verwaltungspersonal
+
+Die Mitarbeiterinnen und Mitarbeiter der Verwaltung sind in ihren
+Bereichen im Rahmen der ihnen anvertrauten Aufgaben für eine
+reibungslose Verwaltung der Schulen verantwortlich.
 11
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
+Art. 33
+
 428.4
 
-Art. 30
-b) Assistentinnen und Assistenten
-1 Die Assistentinnen und Assistenten sind in den Bereichen Lehre,
-anwendungsorientierte Forschung und Entwicklung sowie Technologieund Wissenstransfer tätig.
-2 Sie verfügen über einen Hochschulabschluss. Die Dauer der Anstellung
-ist befristet.
-Art. 31
-Technischer Dienst
-1 Die Mitarbeiterinnen und Mitarbeiter des technischen Diensts sind für
-Bau und Unterhalt von Geräten und Apparaten verantwortlich.
-2 Sie können dazu verpflichtet werden, an Projekten oder Praktika sowie
-anderen Aktivitäten der FHF-TW teilzunehmen.
-Art. 32
-Verwaltungspersonal
-Die Mitarbeiterinnen und Mitarbeiter der Verwaltung sind in ihren
-Bereichen im Rahmen der ihnen anvertrauten Aufgaben für eine
-reibungslose Verwaltung der Schulen verantwortlich.
-Art. 33
 Hausdienst
+
 Der Hausdienst ist für den Unterhalt, die Reinigung und den Betrieb der
 Schulräumlichkeiten verantwortlich.
 Art. 34
+
 Anhörung der Mitarbeiterinnen und Mitarbeiter
+
 Bei Entscheidungen, die die Mitarbeiterinnen und Mitarbeiter der Schulen
 betreffen, werden diese angehört.
 6. KAPITEL
 Studierende
 Art. 35
+
 Definition
+
 Als Studierende im Sinne dieses Gesetzes gelten Personen, die eine
 Grundausbildung zur Erlangung eines Fachhochschuldiploms absolvieren.
 Art. 36
+
 Zulassung
+
 Zum Studium an der FHF-TW wird zugelassen, wer die Kriterien der
 Bundesgesetzgebung sowie jene der FH Westschweiz erfüllt.
+Art. 37
+
+Studium
+
+1 Die Arbeit der Studierenden wird regelmässig bewertet; die Ergebnisse
+
+der Bewertung werden den Betroffenen mitgeteilt.
+2 Der Aufbau der Studiengänge, die Prüfungen, Promotionen und
+Bewertungen und die Bedingungen zur Erlangung eines Diploms werden in
+den internen Reglementen und den Weisungen der FH Westschweiz
+geregelt.
+Art. 38
+
+Mobilität der Studierenden
+
+1 Die FHF-TW fördert die Mobilität der Studierenden innerhalb der FH
+
+Westschweiz und im Austausch mit anderen Fachhochschulen.
+2 Sie kann zu diesem Zweck Vereinbarungen abschliessen.
+
+Art. 39
+
+Studentenvereinigung
+
+1
+
+Die Studierenden können eine von der Schulleitung anerkannte
+Vereinigung gründen.
+2 Eine von den Studierenden gewählte Vertreterin oder ein Vertreter wird
+zu den Sitzungen des Schulrats eingeladen.
 
 12
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
+Art. 40
+
 428.4
 
-Art. 37
-Studium
-1 Die Arbeit der Studierenden wird regelmässig bewertet; die Ergebnisse
-der Bewertung werden den Betroffenen mitgeteilt.
-2 Der Aufbau der Studiengänge, die Prüfungen, Promotionen und
-Bewertungen und die Bedingungen zur Erlangung eines Diploms werden
-in den internen Reglementen und den Weisungen der FH Westschweiz
-geregelt.
-Art. 38
-Mobilität der Studierenden
-1 Die FHF-TW fördert die Mobilität der Studierenden innerhalb der FH
-Westschweiz und im Austausch mit anderen Fachhochschulen.
-2 Sie kann zu diesem Zweck Vereinbarungen abschliessen.
-Art. 39
-Studentenvereinigung
-1 Die Studierenden können eine von der Schulleitung anerkannte
-Vereinigung gründen.
-2 Eine von den Studierenden gewählte Vertreterin oder ein Vertreter wird
-zu den Sitzungen des Schulrats eingeladen.
-Art. 40
 Anhörung der Studierenden
-1 Die Studierenden werden in allen sie betreffenden Angelegenheiten
+
+1
+
+Die Studierenden werden in allen sie betreffenden Angelegenheiten
 angehört. Dies gilt insbesondere für die Ausbildung, die Bewertung sowie
 die internen Schulreglemente.
 2 Sie können der Schulleitung Vorschläge und Anregungen zum
@@ -612,12 +672,6 @@ widersetzen oder den Unterricht stören, erlässt die Schuldirektorin oder der
 Schuldirektor Disziplinarmassnahmen.
 2 Die Disziplinarmassnahmen sind:
 a) der Verweis;
-13
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 b) der vorläufige Ausschluss vom Unterricht;
 c) der Ausschluss von einer Bewertung, einer Prüfung oder einem
 Examen;
@@ -630,10 +684,19 @@ Schulgelder fest.
 2 Im Einvernehmen mit der FH Westschweiz kann die FHF-TW für
 besondere Angebote Beiträge an die Studienkosten verlangen.
 Art. 44
+
 Diplome
+
 Die Diplome werden von der FH Westschweiz ausgestellt und tragen die
 Unterschrift eines Mitglieds des strategischen Ausschusses und der
 Schuldirektorin oder des Schuldirektors.
+
+13
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
+428.4
+
 7. KAPITEL
 Grundausbildung
 Art. 45
@@ -657,12 +720,6 @@ Form und Dauer
 
 1 Die FHF-TW kann die Ausbildung anbieten als:
 
-14
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 a) Vollzeitstudium;
 b) berufsbegleitendes Studium;
 c) Studium nach dem Baukastenprinzip, das sich in anrechenbare Module
@@ -673,6 +730,13 @@ inbegriffen.
 3 Die reine Studienzeit des Studiums nach dem Baukastenprinzip entspricht
 der Studiendauer des Vollzeit- beziehungsweise des berufsbegleitenden
 Studiums.
+
+14
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
+428.4
+
 8. KAPITEL
 Nachdiplomausbildungen
 Art. 47
@@ -701,40 +765,45 @@ ausgestellt.
 die in der Regel über den Abschluss einer Hochschule oder einer Höheren
 Fachschule verfügen, sich mit der Entwicklung in thematisch begrenzten
 Gebieten vertraut zu machen. Die Kursteilnahme wird bestätigt.
+9. KAPITEL
+Anwendungsorientierte Forschung und Entwicklung, Dienstleistungen
+und Unterstützung der Wirtschaft
+Art. 49
 
+Grundsätze
+
+1 In ihren Abteilungen, Instituten und Forschungszentren betreibt die FHF-
+
+TW anwendungsorientierte Forschung und Entwicklung und leistet damit
+einen Beitrag an die Zusammenarbeit zwischen Wissenschaft und
+Wirtschaft.
+2 Die Tätigkeiten im Bereich der anwendungsorientierten Forschung und
+Entwicklung bestehen aus Dienstleistungen für Dritte und internen
+Projekten.
 15
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
-9. KAPITEL
-Anwendungsorientierte Forschung und Entwicklung, Dienstleistungen
-und Unterstützung der Wirtschaft
-Art. 49
-Grundsätze
-1 In ihren Abteilungen, Instituten und Forschungszentren betreibt die FHFTW anwendungsorientierte Forschung und Entwicklung und leistet damit
-einen Beitrag an die Zusammenarbeit zwischen Wissenschaft und
-Wirtschaft.
-2 Die Tätigkeiten im Bereich der anwendungsorientierten Forschung und
-Entwicklung bestehen aus Dienstleistungen für Dritte und internen
-Projekten.
 3 Diese Tätigkeiten sollen die Qualität der Lehre und das wirtschaftliche
+
 Wachstum des Kantons fördern.
-4
-Sie werden gegebenenfalls in Zusammenarbeit mit den
-Kompetenzzentren anderer Fachhochschulen oder Institute durchgeführt.
+4 Sie werden gegebenenfalls in Zusammenarbeit mit den Kompetenzzentren
+anderer Fachhochschulen oder Institute durchgeführt.
 5 Bei allen Dienstleistungen, die gleichwertig durch die Privatwirtschaft
 erbracht werden können, darf der Wettbewerb nicht verfälscht werden.
 Art. 50
+
 Erfindungen
+
 1 Erfindungen, die im Rahmen der Berufsausübung von Mitgliedern der
+
 Dozentenschaft oder des Mittelbaus gemacht werden, sind unabhängig von
-ihrer Patentierbarkeit Eigentum des Staates Freiburg; dieser überträgt
-deren Nutzung der FHF-TW.
+ihrer Patentierbarkeit Eigentum des Staates Freiburg; dieser überträgt deren
+Nutzung der FHF-TW.
 2 Vorbehalten bleiben die Rechtsansprüche Dritter, wenn die FHF-TW mit
-anderen Schulen, Institutionen oder Unternehmen gemeinsame
-Forschungs- und Entwicklungsprogramme durchführt.
+anderen Schulen, Institutionen oder Unternehmen gemeinsame Forschungsund Entwicklungsprogramme durchführt.
 3 Einnahmen aus diesen Erfindungen gehen an die FHF-TW.
 4 Die Erfinderin oder der Erfinder hat Anspruch auf eine besondere,
 angemessene Vergütung.
@@ -743,13 +812,6 @@ dem Gesuch der Erfinderin oder des Erfinders geeignete Massnahmen zur
 Verwertung von Forschungsergebnissen zu ergreifen, kann die Erfinderin
 oder der Erfinder verlangen, dass das geistige Eigentum oder die Rechte an
 sie oder ihn zurückfallen.
-
-16
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 Art. 51
 
 Fonds für anwendungsorientierte Forschung und Entwicklung
@@ -759,27 +821,42 @@ Forschung und Entwicklung (Fonds), dessen Kapital und Ertrag für die
 Finanzierung von Projekten der anwendungsorientierten Forschung und
 Entwicklung bestimmt sind.
 2 Der Fonds wird gespeist durch:
-a) einen Teil des Ertrags aus den Aktivitäten der Schulen in den
-Bereichen anwendungsorientierte Forschung und Entwicklung,
+a) einen Teil des Ertrags aus den Aktivitäten der Schulen in den Bereichen
+anwendungsorientierte
+Forschung
+und
+Entwicklung,
 Technologietransfer und Dienstleistungen;
 b) Schenkungen, Legate und ähnliche Beiträge.
 3 Der Fonds deckt insbesondere die Kosten für die Lancierung von
 Projekten im Bereich der anwendungsorientierten Forschung und
 Entwicklung.
+
+16
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
 Art. 52
+
+428.4
+
 b) Verwaltung und Kontrolle
+
+1
+
 Der Fonds wird von einem Verwaltungsausschuss verwaltet; dieser
 besteht aus der Generaldirektorin oder dem Generaldirektor der FHF-TW,
 die oder der den Fonds präsidiert, und vier Vertreterinnen und Vertretern,
 die vom Schulrat aus seinen Mitgliedern bestimmt werden.
-2 Die Schuldirektorinnen und -direktoren nehmen mit beratender Stimme
-an den Sitzungen teil.
+2 Die Schuldirektorinnen und -direktoren nehmen mit beratender Stimme an
+den Sitzungen teil.
 3 Die Verwaltung des Fonds wird vom Finanzinspektorat überwacht.
+Art. 53
+
+Modalitäten
+
 1
 
-Art. 53
-Modalitäten
-1
 Das Ausführungsreglement bestimmt die Modalitäten der
 Zusammenarbeit der FH-TW mit Dritten, das Dienstverhältnis der in
 diesem Rahmen tätigen Mitarbeiterinnen und Mitarbeiter und die
@@ -787,15 +864,7 @@ Bedingungen für die Verwendung des Fonds.
 2 Die FHF-TW führt ein ständig aktualisiertes Inventar der Projekte, des
 Personals und der Verträge für den Bereich der anwendungsorientierten
 Forschung und Entwicklung, der Dienstleistungen und der Unterstützung
-der Wirtschaft. Dieses Inventar kann von der Direktion kontrolliert
-werden.
-
-17
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
+der Wirtschaft. Dieses Inventar kann von der Direktion kontrolliert werden.
 10. KAPITEL
 Finanzierung und Finanzhaushalt
 Art. 54
@@ -814,12 +883,30 @@ Westschweiz sind;
 – Einnahmen aus Leistungen im Auftrag der FH Westschweiz oder
 anderer Mitgliedsschulen oder -einrichtungen;
 b) Beiträge der FH Westschweiz:
-– Pauschalbeitrag pro studierende Person, differenziert nach
+
+17
+
+428.4
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
+–
+–
+
+Pauschalbeitrag pro studierende Person,
 Studiengängen;
-– Impulsbeiträge aus der strategischen Reserve.
+Impulsbeiträge aus der strategischen Reserve.
+
 Art. 55
+
 Ungedeckter Saldo und Ausgleichsfonds
+
+differenziert
+
+nach
+
 1 Bei Bedarf übernimmt der Staat den Saldo der Ausgaben, die durch die
+
 Einnahmen nach Artikel 54 dieses Gesetzes nicht gedeckt werden.
 2 Zu diesem Zweck wird ein Ausgleichsfonds mit einer Höchstgrenze von
 einer Million Franken geschaffen. Ein allfälliger Überschuss geht an den
@@ -831,21 +918,19 @@ a) Richtlinien des Bundes und der FH Westschweiz
 1 Die FHF-TW gewährleistet die Finanzbeziehungen zur FH Westschweiz.
 2 Die Buchhaltung erfolgt gemäss den Weisungen des Bundesamts für
 Berufsbildung und Technologie und der FH Westschweiz.
-
-18
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 Art. 57
+
 b) Richtlinien des Staates
+
 Der Voranschlag und die Buchhaltung der Schulen werden gemäss
 Kontenplan des Staates geführt.
 Art. 58
+
 Räumlichkeiten
-1 Der Kanton stellt der FHF-TW die nötigen Räumlichkeiten zur
-Verfügung und übernimmt deren Unterhalt.
+
+1 Der Kanton stellt der FHF-TW die nötigen Räumlichkeiten zur Verfügung
+
+und übernimmt deren Unterhalt.
 2 Auf Beschluss der Generaldirektion können die Räumlichkeiten mit ihren
 Einrichtungen und Apparaten Dritten zur Verfügung gestellt werden;
 grundsätzlich wird dafür ein Entgelt verlangt.
@@ -855,33 +940,40 @@ Art. 59
 
 Entscheide über die Stellung der Studierenden
 a) Einsprache
-1 Gegen Entscheide, die die Stellung von Studierenden beeinträchtigen
-oder beeinträchtigen können, kann innerhalb von zehn Tagen bei der
+1 Gegen Entscheide, die die Stellung von Studierenden beeinträchtigen oder
+beeinträchtigen können, kann innerhalb von zehn Tagen bei der
 Schuldirektorin oder beim Schuldirektor schriftlich Einsprache erhoben
 werden.
 2 Gegen Entscheide über die Erlangung eines Diploms können Studierende
 innerhalb von fünf Tagen bei der Prüfungskommission, die aus allen
-Examinatorinnen und Examinatoren und Prüfungsexpertinnen und
-Prüfungsexperten besteht, schriftlich Einsprache erheben.
-3 Die Bewertung der Leistungen, des Betragens oder der Fähigkeiten von
-Studierenden kann nur auf Willkür überprüft werden.
-4 Die Einsprachebehörde entscheidet unverzüglich.
-5 Das Einspracheverfahren wird im Reglement geregelt.
-Art. 60
-b) Beschwerde
-1 Gegen Einspracheentscheide kann innerhalb von zehn Tagen bei der
-Direktion Beschwerde erhoben werden.
-2 Gegen Entscheide der Direktion kann innerhalb von dreissig Tagen beim
-Kantonsgericht Beschwerde erhoben werden.
 
-19
+18
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
 
 428.4
 
+Examinatorinnen und Examinatoren und Prüfungsexpertinnen
+Prüfungsexperten besteht, schriftlich Einsprache erheben.
+3…
+4 Die Einsprachebehörde entscheidet unverzüglich.
+5 Das Einspracheverfahren wird im Reglement geregelt.
+Art. 60
+
+und
+
+b) Beschwerde
+
+1 Gegen
+
+Einspracheentscheide kann innerhalb von zehn Tagen bei der
+Direktion Beschwerde erhoben werden.
+2 Gegen Entscheide der Direktion kann innerhalb von dreissig Tagen beim
+Kantonsgericht Beschwerde erhoben werden.
 Art. 61
+
 Andere Entscheide
+
 Andere Entscheide, die in Anwendung dieses Gesetzes getroffen werden,
 unterstehen dem Beschwerdeverfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
@@ -892,24 +984,25 @@ Studierende gegen Handlungen oder Unterlassungen eines Mitglieds der
 Dozentenschaft oder einer anderen zuständigen Person der FHF-TW, die
 sie persönlich und schwer wiegend treffen und die Bestimmungen dieses
 Gesetzes oder der Reglemente verletzen, Aufsichtsbeschwerde einreichen.
-2 Die Beschwerdeinstanz entscheidet, ob die Beschwerde begründet ist,
-und informiert die Beschwerdeführerin oder den Beschwerdeführer über
-das weitere Vorgehen.
+2 Die Beschwerdeinstanz entscheidet, ob die Beschwerde begründet ist, und
+informiert die Beschwerdeführerin oder den Beschwerdeführer über das
+weitere Vorgehen.
 3 Wird eine Beschwerde leichtfertig oder missbräuchlich erhoben, so
 können die Verfahrenskosten der Beschwerdeführerin oder dem
 Beschwerdeführer auferlegt werden.
-4 Die Beschwerdeführerin oder der Beschwerdeführer kann einen
-Entscheid
-über
-die
-Unzulässigkeit
-oder
-Abweisung
-einer
-Aufsichtsbeschwerde oder über die Auferlegung der Verfahrenskosten
-innerhalb von zehn Tagen anfechten.
+4 Die Beschwerdeführerin oder der Beschwerdeführer kann einen Entscheid
+über die Unzulässigkeit oder Abweisung einer Aufsichtsbeschwerde oder
+über die Auferlegung der Verfahrenskosten innerhalb von zehn Tagen
+anfechten.
 5 Das Reglement bezeichnet die Beschwerdebehörden und regelt das
 Verfahren.
+
+19
+
+Fachhochschule Freiburg für Technik und Wirtschaft – G
+
+428.4
+
 Art. 63
 
 Gesuche, Beschwerden oder Aufsichtsbeschwerden in
@@ -921,34 +1014,34 @@ Dienstverhältnis des Staatspersonals geregelt.
 Übergangs- und Schlussbestimmungen
 Art. 64
 Übergangsrecht
-Für Studierende, die ihr Studium vor dem ersten FachhochschulStudienzyklus begonnen haben, gelten weiterhin die alten Bestimmungen.
+1 Für Studierende, die ihr Studium vor dem ersten FachhochschulStudienzyklus begonnen haben, gelten weiterhin die alten Bestimmungen.
 2 Die bei Inkrafttreten dieses Gesetzes laufenden Verfahren werden nach
 dem alten Recht weitergeführt.
-1
-
-20
-
-Fachhochschule Freiburg für Technik und Wirtschaft – G
-
-428.4
-
 Art. 65
+
 Änderung
+
 Das Einführungsgesetz vom 19. September 1985 zum Bundesgesetz über
 die Berufsbildung (SGF 420.1) wird wie folgt geändert:
 ...
 Art. 66
+
 Aufhebung bisherigen Rechts
+
 Das Gesetz vom 13. November 1991 über die Ingenieurschule (SGF 426.1)
 wird aufgehoben.
 Art. 67
+
 Reglemente der FHF-TW
+
 Die Organe der FHF-TW erlassen innerhalb von 12 Monaten nach
 Inkrafttreten die notwendigen Reglemente zur Umsetzung dieses Gesetzes.
 Art. 68
+
 Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
-das Datum des Inkrafttretens fest. 1)
+
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
+Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2002 (StRB 27.11.2001).
 
-21
+20
