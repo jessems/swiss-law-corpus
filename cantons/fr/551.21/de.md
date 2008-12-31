@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.21"
 title: "Dekret über den Bestand der Kantonspolizei"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/21378/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4879"
 format: "pdf"
 ---
@@ -23,8 +23,9 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 Art. 1
-Der Bestand der Beamten der Kantonspolizei wird auf 472 Beamte
-festgesetzt, nämlich 355 Gendarmen, 96 Inspektoren und 21
+Der Bestand der Beamtinnen und Beamten der Kantonspolizei wird auf 510
+Beamtinnen und Beamte festgesetzt, nämlich 393 Gendarmen, 96
+Inspektorinnen und Inspektoren sowie 21 Hilfspolizistinnen und
 Hilfspolizisten.
 Art. 2
 Es werden aufgehoben:

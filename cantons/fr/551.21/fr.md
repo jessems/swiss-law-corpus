@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.21"
 title: "Dekret über den Bestand der Kantonspolizei"
 lang: "fr"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/21378/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4879"
 format: "pdf"
 ---
@@ -22,8 +22,9 @@ Sur la proposition de cette autorité,
 
 Décrète :
 Art. 1
-L’effectif des agents de la Police cantonale est fixé à 472 agents, soit 355
-gendarmes, 96 inspecteurs et 21 agents auxiliaires.
+L’effectif des agents et agentes de la Police cantonale est fixé à 510 agents
+et agentes, soit 393 gendarmes, 96 inspecteurs et inspectrices et 21 agents
+et agentes auxiliaires.
 Art. 2
 Sont abrogés :
 a) le décret du 29 novembre 1973 relatif à l’augmentation de l’effectif du
