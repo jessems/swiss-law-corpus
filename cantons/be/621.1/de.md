@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/111049/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -507,7 +507,7 @@ Liegenschaften
 3 Das Tiefbauamt führt das Inventar der sich im Eigentum des Kantons befindlichen Strassen, Nationalstrassen und der
 
 dazugehörenden Werkhöfe sowie dasjenige für die Bauten an kantonseigenen Gewässern.
-4 Das Wasserwirtschaftsamt [Fassung vom 26. 10. 2005] führt das Inventar der sich im Eigentum des Kantons befindlichen
+4 Das Amt für Wasser und Abfall [Fassung vom 29. 10. 2008] führt das Inventar der sich im Eigentum des Kantons befindlichen
 
 Liegenschaften aus der Juragewässerkorrektur.
 Art. 63
@@ -2086,14 +2086,13 @@ für Massnahmen zur effizienteren und wirksameren Leistungserstellung,
 
 c
 
-zu Zwecken der Personalentwicklung, namentlich für die Aus-, Fort- und Weiterbildung im Sinne von Artikel 64 und 65 der
-Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV) [Aufgehoben durch Personalgesetz
-vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1],
+zu Zwecken der Personalentwicklung, namentlich für die Aus-, Fort- und Weiterbildung im Sinne von Artikel 170 der
+Personalverordnung (PV) vom 18. Mai 2005, [Fassung vom 15. 10. 2008]
 
 d
 
-für die gezielte ausserbetriebliche Aus-, Fort- und Weiterbildung von Mitarbeiterinnen und Mitarbeitern (Art. 67 PV), soweit
-diese überwiegend im Interesse des Betriebs erfolgt,
+für die gezielte ausserbetriebliche Aus-, Fort- und Weiterbildung von Mitarbeiterinnen und Mitarbeitern (Art. 172 PV [Fassung
+vom 15. 10. 2008]), soweit diese überwiegend im Interesse des Betriebs erfolgt,
 
 e
 
@@ -2196,3 +2195,8 @@ BAG 04–86, in Kraft am 1. 1. 2005
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in Kraft am 1. 1. 2006
 21.12.2005 V
 BAG 06–15, in Kraft am 1. 1. 2006
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
+
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), im Kraft am 1. 1. 2009
