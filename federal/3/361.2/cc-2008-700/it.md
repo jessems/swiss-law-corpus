@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20081205-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’Ufficio federale di polizia
 361.2
 
 (Ordinanza IPAS)
-del 15 ottobre 2008 (Stato 5 dicembre 2008)
+del 15 ottobre 2008 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 della legge federale del 13 giugno 20081 sui sistemi
@@ -769,273 +769,189 @@ Oggetti (numero, tipo, osservazioni)
 
 12
 
-Centrale operativa
-Centrale operativa – Commissariato
-con compiti segnaletici
+19
 
-Polizia giudiziaria federale
+G
+A
+A
 
-Sezione Ricerche/RIPOL
-Sezione AFIS-DNA
-Sezione Documenti d’identità
-Ufficio di comunicazione in materia
-di riciclaggio di denaro
+G
+
+A
+
+G
+
+G
+A
+
+G
+
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+A
+
+G
+G
+A
+
+A
+
+G
+
+G
+
+G
+A
+A
+
+G
+G
+A
+
+G
+G
+A
+
+A
+
+PR CO
+
+DOC. D’IDENTITÀ
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+
+PR CO D-B FA
+
+NSIS
+
+PR CO D-B FA
+
+EUROPOL
+
+PR CO D-B FA
+
+INTERPOL
+
+PR CO D-B FA
+
+G
+
+G
+A
+G
+
+D-B FA
+
+AFIS-DNA
+
+Nuovo testo giusta il n. 16 dell'all. all'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+
+Divisione Sistemi nazionali di polizia
+Divisione AFIS-DNA
+Sezione Documenti d’identità e ricerca di
+persone scomparse
+Ufficio centrale Armi
+Ufficio centrale Esplosivi e pirotecnica
+Settore Tifoseria violenta
 
 Servizi
 
-G
-A
+–
 
-G
-A
+–
 
-G
-A
-
-G
-A
-A
-G
-
-G
-A
-
-G
-A
-
-A
-A
-
-G
-G
-G
-
-A
-A
-
-G
-G
-
-G
-A
-A
-G
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-G
-G
-
-A
-A
-
-G
-G
-
-G
-A
-A
-G
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-G
-G
-
-A
-A
-
-G
-G
-
-G
-A
-A
-G
-
-A
-A
-
-A
-A
-
-A
-A
-
-G
-G
-A
-
-G
-G
-
-A
-
-G
-G
-A
-
-G
-G
-
-G
-G
-A
-
-A
-
-PR CO
-
-A
-A
-
-G
-G
-
-G
-G
-
-PR CO
-
-DOC. D’IDENTITÀ
-
-G
-A
-A
-G
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-G
-G
-A
-
-PR CO D-B FA
-
-NSIS
-
-G
-G
-G
-
-PR CO D-B FA
-
-EUROPOL
-
-G
-G
-G
-
-PR CO D-B FA
-
-INTERPOL
-
-G
-G
-G
-
-PR CO D-B FA
-
-A
-
-361.2
-
-A
-A
-
-GPA
-
-A
 A
 A
 A
 
 GPA
 
-Allegato 2
+Allegato 219
 (art. 6 cpv. 2)
 
-DOC. D’IDENTITÀ
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-PR CO D-B FA
-
-NSIS
-
-PR CO D-B FA
-
-EUROPOL
-
-PR CO D-B FA
-
-INTERPOL
-
-PR CO D-B FA
-
-AFIS-DNA
-
-A
-
-D-B FA
-
-G
-A
-G
-G
-
-D-B FA
-
-AFIS-DNA
+Coordinamento e prestazioni di servizio della polizia
 
 G = Get (visualizzare)
 A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrati dall’unità amministrativa)
 
 Diritti d’accesso a IPAS
 
-Coordinamento e prestazioni di servizio della polizia
+361.2
 
-13
+Divisione Interventi e ricerche
+Divisione Cooperazione operativa di polizia
 
-Settore Analisi dei rischi
-Commissariato Sicurezza dei magistrati
-e delle rappresentanze estere
-Commissariato Sicurezza dei visitatori
-stranieri
+Cooperazione internazionale di polizia
 
-Servizio federale di sicurezza
-
-Consulente per la protezione dei dati
-
-Stato maggiore
-
-Commissariato Controllo JANUS&IPAS
+Centrale operativa – Commissariato con
+compiti segnaletici
+Commissariato Controllo JANUS & IPAS
 Controllo IPAS
 Divisione Coordinazione
 Divisioni Indagini, Osservazione e Comando
 
-Ordinanza IPAS
+Polizia giudiziaria federale
 
 G
 A
@@ -1044,226 +960,172 @@ G
 
 G
 A
-A
 G
-
-G
-
-G
-
-G
-G
-G
-
-G
-G
-G
-
-G
-A
-A
-G
-
-G
-A
-A
-G
-
-G
-
-G
-
-G
-
-G
-G
-
-G
-A
-G
-G
-
-G
-A
-A
-G
-
-G
-
-G
-
-G
-
-G
-G
-
-G
-A
-G
-G
-
-G
-A
-A
-G
-
-G
-
-G
-
-G
-
-G
-G
-
-A
-
-G
-A
-G
-G
-
-G
-
-A
-
-G
-
-G
-
-G
-
-PR CO
-
-G
-
-G
 G
 
-PR CO
-
-DOC. D’IDENTITÀ
-
-G
-
-PR CO D-B FA
-
-G
-
-G
-A
-G
-G
-
-DOC. D’IDENTITÀ
-
-G
-A
-A
-G
-
-PR CO D-B FA
-
-RICERCA
-SCOMPARSI
-
-G
-
-PR CO D-B FA
-
-G
-
-G
-A
-G
-G
-
-RICERCA
-SCOMPARSI
-
-G
-A
-G
-G
-
-PR CO D-B FA
-
-NSIS
-
-G
-
-PR CO D-B FA
-
-G
-
-G
-A
 G
-G
-
-NSIS
-
-G
-A
-G
-G
-
-PR CO D-B FA
-
-EUROPOL
-
-G
-
-PR CO D-B FA
-
-G
-
-G
-A
-G
-G
-
-EUROPOL
-
-G
-A
-G
-G
-
-PR CO D-B FA
-
-INTERPOL
-
-G
-
-PR CO D-B FA
-
-G
-
-G
-A
-A
-G
-
-INTERPOL
-
-G
-A
-A
-G
-
-PR CO D-B FA
-
-AFIS-DNA
-
 G
 
 D-B FA
 
 G
+G
 
 G
 A
+G
+G
+
+G
+G
+A
+A
+G
+
+A
+
+G
+G
+
+G
+G
+
+A
+A
+
+G
+A
+A
+G
+
+A
+
+A
+A
+
+G
+A
+A
+G
+
+A
+G
+A
+A
+G
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+A
+G
+G
+
+A
+
+A
+A
+
+G
+A
+G
+G
+
+A
+G
+A
+A
+G
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+A
+G
+G
+
+A
+
+A
+A
+
+G
+A
+G
+G
+
+A
+G
+A
+A
+G
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+A
+G
+G
+
+G
+
+G
+G
+
+A
+
+G
+A
+G
+G
+
+G
+
+G
+G
+
+G
+A
+G
+G
+
+G
+
+A
+
+A
+A
+
+G
+G
+
 G
 G
 
@@ -1271,6 +1133,71 @@ PR CO
 
 DOC. D’IDENTITÀ
 
+G
+A
+A
+G
+
+A
+
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+
+G
+A
+G
+G
+
+G
+
+PR CO D-B FA
+
+NSIS
+
+G
+A
+G
+G
+
+A
+
+PR CO D-B FA
+
+EUROPOL
+
+G
+A
+G
+G
+
+A
+
+PR CO D-B FA
+
+INTERPOL
+
+G
+A
+A
+G
+
+A
+
+PR CO D-B FA
+
+G
+A
+G
+G
+
+G
+
+PR CO
+
+DOC. D’IDENTITÀ
+
 PR CO D-B FA
 
 RICERCA
@@ -1293,35 +1220,25 @@ PR CO D-B FA
 AFIS-DNA
 
 G
-A
-G
-G
 
-D-B FA
-
-G
-A
-G
 G
 
 D-B FA
 
 AFIS-DNA
 
-–
+13
 
-–
-–
+A
+A
 
 GPA
 
-G
+A
+A
+A
+A
 
-GPA
-
-A
-A
-A
 A
 
 GPA
@@ -1329,6 +1246,204 @@ GPA
 361.2
 
 14
+
+Settore Analisi dei rischi
+Commissariato Sicurezza dei magistrati e
+delle rappresentanze estere
+Commissariato Sicurezza dei visitatori
+stranieri
+
+Servizio federale di sicurezza
+
+Consulente per la protezione dei dati
+Servizio giuridico
+Ufficio di comunicazione in materia di
+riciclaggio di denaro
+
+Stato maggiore
+
+361.2
+
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+G
+
+PR CO
+
+DOC. D’IDENTITÀ
+
+G
+G
+G
+
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+
+G
+
+PR CO D-B FA
+
+NSIS
+
+G
+
+PR CO D-B FA
+
+EUROPOL
+
+G
+
+PR CO D-B FA
+
+INTERPOL
+
+G
+
+PR CO D-B FA
+
+G
+
+PR CO
+
+DOC. D’IDENTITÀ
+
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+
+PR CO D-B FA
+
+NSIS
+
+PR CO D-B FA
+
+EUROPOL
+
+PR CO D-B FA
+
+INTERPOL
+
+PR CO D-B FA
+
+AFIS-DNA
+
+G
+
+D-B FA
+
+G
+G
+G
+
+D-B FA
+
+AFIS-DNA
+
+–
+
+–
+–
+
+GPA
+
+G
+–
+A
+
+GPA
+
+Coordinamento e prestazioni di servizio della polizia
+
+G
+
+G
+
+D-B FA
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
 
 Stato maggiore
 Lotta contro il terrorismo
@@ -1339,15 +1454,10 @@ Divisione Operazioni
 Commissariato EST
 Commissariato CENTRO
 Commissariato OVEST
-Divisione Trattamento d’informazioni
-e Criminalità informatica
+Divisione Trattamento d’informazioni e
+Criminalità informatica
 Sezione Analisi preliminari
 Sezione Open Source Intelligence (OSINT)
-Commissariato Signal Intelligence (SIGINT)
-Sezione Uffici centrali
-Divisione Analisi
-Servizio degli stranieri
-Centro federale di situazione
 
 Servizio di analisi e prevenzione
 
@@ -1363,61 +1473,10 @@ G
 G
 G
 G
-G
-G
-G
-G
-G
 
 G
 G
-G
-G
-G
-G
-G
 
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
 G
 G
 
@@ -1433,10 +1492,51 @@ G
 G
 
 G
+
+G
+G
+
 G
 G
 G
 G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+
+G
+
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
 G
 G
 
@@ -1455,14 +1555,20 @@ PR CO
 
 DOC. D’IDENTITÀ
 
+G
+
 PR CO D-B FA
 
 RICERCA
 SCOMPARSI
 
+G
+
 PR CO D-B FA
 
 NSIS
+
+G
 
 PR CO D-B FA
 
@@ -1489,13 +1595,42 @@ D-B FA
 
 AFIS-DNA
 
-Coordinamento e prestazioni di servizio della polizia
+G
 
-–
-–
-–
-–
-–
+PR CO
+
+DOC. D’IDENTITÀ
+
+PR CO D-B FA
+
+RICERCA
+SCOMPARSI
+
+PR CO D-B FA
+
+NSIS
+
+PR CO D-B FA
+
+EUROPOL
+
+PR CO D-B FA
+
+INTERPOL
+
+PR CO D-B FA
+
+AFIS-DNA
+
+Dipartimento federale della difesa, della protezione della popolazione e dello sport
+
+Responsabile di progetto e amministratori
+del sistema
+
+Fornitore di servizi informatici
+
+15
+
 –
 –
 
@@ -1512,9 +1647,13 @@ Coordinamento e prestazioni di servizio della polizia
 
 GPA
 
+G
+
+GPA
+
 361.2
 
-15
+16
 
 Legenda
 AFIS-DNA
@@ -1530,53 +1669,43 @@ CO
 GPA
 
 G
-
+G
+G
+G
 G
 
 D-B FA
 
 G
-
+G
+G
+G
 G
 
 G
-
+G
+G
+G
 G
 
 G
-
+G
+G
+G
 G
 
 G
-
+G
+G
+G
 G
 
-G
+PR CO D-B FA
 
 G
-
 G
-
 G
-
 G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
-G
-
 G
 
 PR CO
@@ -1588,7 +1717,15 @@ PR CO D-B FA
 RICERCA
 SCOMPARSI
 
-PR CO D-B FA
+–
+–
+–
+–
+–
+
+GPA
+
+Coordinamento e prestazioni di servizio della polizia
 
 NSIS
 
@@ -1616,21 +1753,10 @@ Pratiche
 Contenuto
 Sistema di gestione delle pratiche e degli atti di fedpol
 
-Responsabile di progetto e amministratori
-del sistema
-
-Fornitore di servizi informatici
-
-Ordinanza IPAS
-
-G
-
-GPA
+Commissariato Signal Intelligence (SIGINT)
+Sezione Uffici centrali
+Divisione Analisi
+Servizio degli stranieri
+Centro federale di situazione
 
 361.2
-
-361.2
-
-16
-
-Coordinamento e prestazioni di servizio della polizia

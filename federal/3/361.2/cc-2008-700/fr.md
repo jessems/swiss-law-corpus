@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20081205-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système informatisé de gestion et d’indexation
 de dossiers et de personnes de l’Office fédéral de la police
 (Ordonnance IPAS)
-du 15 octobre 2008 (Etat le 5 décembre 2008)
+du 15 octobre 2008 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
@@ -53,8 +53,7 @@ la protection et la sécurité des données;
 
 a.
 
-le système de traitement des données relatives à la coopération policière
-internationale et intercantonale au sens de l’art. 12 LSIP;
+le système de traitement des données relatives à la coopération policière internationale et intercantonale au sens de l’art. 12 LSIP;
 
 b.
 
@@ -165,8 +164,7 @@ a.
 2
 
 catégorie Interpol: données et documents relatifs aux personnes annoncées
-comme auteurs présumés de délits, comme lésés ou comme témoins à la
-Police judiciaire fédérale (PJF), dans le cadre d’enquêtes de police judiciaire
+comme auteurs présumés de délits, comme lésés ou comme témoins à la Police judiciaire fédérale (PJF), dans le cadre d’enquêtes de police judiciaire
 qui ne sont pas soumises à la juridiction fédérale, ou d’activités policières
 visant la prévention des infractions et menées par des autorités de poursuite
 pénale ou des organes de police suisses ou étrangers;
@@ -284,9 +282,8 @@ les bureaux centraux nationaux Interpol et le Secrétariat général d’Interpo
 
 c.
 
-les services de l’Office fédéral des migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 16 décembre 2005 sur le
-séjour et l’établissement des étrangers2 et la loi fédérale du 29 septembre
-1952 sur l’acquisition et la perte de la nationalité3;
+les services de l’Office fédéral des migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 16 décembre 2005 sur le séjour et l’établissement des étrangers2 et la loi fédérale du 29 septembre 1952
+sur l’acquisition et la perte de la nationalité3;
 
 d.
 
@@ -768,8 +765,7 @@ traitement, notes concernant les travaux effectués)
 
 5.
 
-Documents (numéro, titre et genre de documents, emplacement, service
-emprunteur, date de l’emprunt)
+Documents (numéro, titre et genre de documents, emplacement, service emprunteur, date de l’emprunt)
 
 Les champs de données mentionnés selon numéros 1 à 6 ne sont utilisés que pour la
 catégorie «AFIS-ADN».
@@ -791,8 +787,7 @@ Personnes morales (nom, forme juridique, vérification de l’identité, adresse
 
 8.
 
-Véhicules (type, genre, marque, pays, numéros d’immatriculation, description du véhicule, données concernant la personne au nom de laquelle le
-véhicule est immatriculé)
+Véhicules (type, genre, marque, pays, numéros d’immatriculation, description du véhicule, données concernant la personne au nom de laquelle le véhicule est immatriculé)
 
 9.
 
@@ -802,19 +797,8 @@ Objets (numéro, type, remarques)
 
 12
 
-Centrale d’engagement
-Centrale d’engagement – Com avec tâches
-signalétiques
+19
 
-Police judiciaire fédérale
-
-Section Recherches/RIPOL
-Section AFIS-ADN
-Section Documents d’identité
-Bureau de communication en matière de
-blanchiment d’argent
-
-Services
 INTERPOL
 
 EUROPOL
@@ -824,37 +808,26 @@ NSIS
 RECHERCHE
 DISPARUS
 
-DOC. D’IDENTITE
-
 G
 A
-
-AFIS-ADN
-
 A
+
+G
 
 A
 
 G
-A
-A
-G
-
-G
-G
-G
-
-INTERPOL
-
-G
-G
-G
-
-G
-G
 
 G
 A
+
+G
+
+A
+
+G
+
+G
 A
 G
 
@@ -862,8 +835,6 @@ G
 G
 G
 
-EUROPOL
-
 G
 G
 G
@@ -872,39 +843,49 @@ G
 G
 
 G
-A
-A
-G
 
-G
-G
-G
-
-NSIS
-
-G
-G
-G
-
-G
 G
 
 G
 A
 A
+
+G
+G
 G
 
 G
+G
+G
+
+G
+G
+
+G
+
+G
+
 G
 A
-
-RECHERCHE
-DISPARUS
-
-G
-G
 A
 
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+
+G
+
+G
+
+G
+A
 A
 
 G
@@ -913,110 +894,60 @@ A
 
 G
 G
-A
-
 A
 
 DOC. D’IDENTITE
 
-G
-A
-A
-G
-
-G
 A
 
 G
-A
 
 G
-A
 
 G
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
 A
 A
 
 G
 G
-
-G
-G
-
 A
-A
-
-G
-G
-
-G
-G
-
-D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
-
-G
-A
-G
-G
 
 361.2
 
+G
+G
+A
+
+A
+
+–
+
+–
+
+A
 A
 A
 
 GAD
 
-A
-A
-A
-A
-
-GAD
-
-Annexe 2
+Annexe 219
 (art. 6, al. 2)
 
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
 AFIS-ADN
+
+Nouvelle teneur selon le ch. I de l'annexe de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+
+Division nationale Systèmes de police
+Division AFIS-ADN
+Section Documents d’identité et recherches
+de personnes disparues
+Offices centraux Armes/Explosifs et
+Pyrotechnie
+Domaine Hooliganisme
+
+Services
 
 G = Get (visualiser)
 A = Add (visualiser, introduire des données, modifier et effacer les données saisies par l’unité administrative)
@@ -1045,8 +976,6 @@ A
 G
 G
 
-AFIS-ADN
-
 G
 A
 G
@@ -1057,15 +986,25 @@ A
 G
 G
 
+A
+G
+A
+G
+G
+
+A
 G
 A
 A
 G
 
+A
 G
 A
 A
 G
+
+A
 
 INTERPOL
 
@@ -1074,20 +1013,25 @@ A
 A
 G
 
+A
 G
 A
 A
 G
 
+A
 G
 A
 A
 G
 
+A
 G
 A
 G
 G
+
+A
 
 EUROPOL
 
@@ -1096,20 +1040,25 @@ A
 G
 G
 
+A
 G
 A
 G
 G
 
+A
 G
 A
 A
 G
 
+A
 G
 A
 G
 G
+
+A
 
 NSIS
 
@@ -1118,19 +1067,25 @@ A
 G
 G
 
+A
 G
 A
 G
 G
 
+A
 G
 A
 A
 G
 
+A
+
 G
 A
 G
+G
+
 G
 
 RECHERCHE
@@ -1140,6 +1095,9 @@ G
 A
 G
 G
+
+G
+
 A
 
 G
@@ -1148,8 +1106,12 @@ G
 G
 
 G
+
+G
 A
 G
+G
+
 G
 
 A
@@ -1161,6 +1123,131 @@ A
 A
 G
 
+A
+
+G
+G
+
+G
+G
+
+G
+G
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+G
+G
+
+G
+G
+
+A
+A
+
+G
+G
+
+G
+G
+
+D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
+
+AFIS-ADN
+
+A
+
+A
+
+D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
+
+Division Engagement et recherches
+G
+Division Coopération policière opérationnelle G
+
+Coopération policière internationale
+
+Centrale d’engagement – Com avec tâches
+signalétiques
+Commissariat Contrôle JANUS&IPAS
+Contrôle IPAS
+Division Coordination
+Divisions Enquêtes, Observation et
+Commandement
+
+Police judiciaire fédérale
+
+Système informatisé de gestion et d’indexation
+de dossiers et de personnes de l’Office fédéral de la police
+
+A
+A
+
+GAD
+
+A
+A
+A
+A
+
+A
+
+GAD
+
+361.2
+
+14
+
+AFIS-ADN
+
+INTERPOL
+
+EUROPOL
+
+NSIS
+
+RECHERCHE
+DISPARUS
+
+DOC. D’IDENTITE
+
 G
 
 AFIS-ADN
@@ -1169,6 +1256,8 @@ G
 
 G
 
+G
+G
 G
 
 G
@@ -1180,6 +1269,8 @@ G
 G
 
 G
+G
+G
 
 G
 
@@ -1190,6 +1281,8 @@ G
 G
 
 G
+G
+G
 
 G
 
@@ -1197,6 +1290,10 @@ NSIS
 
 G
 
+G
+
+G
+G
 G
 
 G
@@ -1214,10 +1311,10 @@ G
 
 G
 
-G
-
 DOC. D’IDENTITE
 
+G
+G
 G
 
 G
@@ -1246,11 +1343,6 @@ G
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
 G
-
-D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
-
-G
-A
 G
 G
 
@@ -1265,29 +1357,22 @@ Commissariat Sécurité des visiteurs étrangers G
 Service fédéral de sécurité
 
 Conseiller/ère à la protection des données
+Service juridique
+Bureau de communication en matière de
+blanchiment d’argent
 
 Etat-major
 
-Commissariat Contrôle JANUS&IPAS
-Contrôle IPAS
-Division Coordination
-Divisions Enquêtes, Observation et
-Commandement
+Coordination et prestation de service de la police
 
-Ordonnance IPAS
+–
 
--
-
--
+–
+–
 
 GAD
 
 G
-
-GAD
-
-A
-A
 A
 A
 
@@ -1295,7 +1380,33 @@ GAD
 
 361.2
 
-14
+INTERPOL
+
+EUROPOL
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+15
 
 Etat-major
 Lutte contre le terrorisme
@@ -1308,19 +1419,8 @@ Commissariat CENTRE
 Commissariat OUED-B
 Division Gestion des informations et cybercriminalité
 Section Analyse préliminaire
-Section Open Source Intelligence (OSINT)
-Commissariat Signal Intelligence (SIGINT)
-Section Offices centraux
-Division Analyse
-Service des étrangers
-Centre fédéral de situation
 
 Service d’analyse et de prévention
-AFIS-ADN
-
-INTERPOL
-
-EUROPOL
 
 NSIS
 
@@ -1329,12 +1429,43 @@ DISPARUS
 
 DOC. D’IDENTITE
 
+INTERPOL
+
+EUROPOL
+
 G
+
 G
+
 G
+
+NSIS
+
 G
+
 G
+
 G
+
+G
+
+RECHERCHE
+DISPARUS
+
+G
+
+G
+
+G
+
+G
+
+G
+
+DOC. D’IDENTITE
+
+G
+
 G
 G
 G
@@ -1358,55 +1489,7 @@ G
 G
 G
 G
-G
-G
-G
-G
-G
-G
 
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
 G
 
 G
@@ -1421,11 +1504,31 @@ G
 G
 
 G
+
 G
 G
 G
 G
 G
+G
+G
+G
+G
+G
+
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
 G
 
 G
@@ -1441,13 +1544,21 @@ G
 
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
-Coordination et prestation de service de la police
+AFIS-ADN
 
-–
-–
-–
-–
-–
+Département fédéral de la défense, de la protection de la population et des sports
+
+Chef de projet et administrateurs système
+
+AFIS-ADN
+
+D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
+
+Fournisseur de prestations informatiques
+
+Système informatisé de gestion et d’indexation
+de dossiers et de personnes de l’Office fédéral de la police
+
 –
 
 –
@@ -1463,9 +1574,13 @@ Coordination et prestation de service de la police
 
 GAD
 
+G
+
+GAD
+
 361.2
 
-15
+16
 
 Légende
 AFIS-ADN
@@ -1480,39 +1595,29 @@ AF
 CO
 GAD
 
-Chef de projet et administrateurs système
-
-AFIS-ADN
-
 INTERPOL
 
 EUROPOL
 
-NSIS
-
-RECHERCHE
-DISPARUS
-
-DOC. D’IDENTITE
-
+G
+G
+G
+G
+G
 G
 
 G
-
+G
+G
+G
+G
 G
 
 G
-
 G
-
 G
-
 G
-
 G
-
-G
-
 G
 
 Catégorie «AFIS-ADN»
@@ -1527,48 +1632,53 @@ Affaires
 Contenu
 Système de gestion des affaires et des dossiers de fedpol
 
+Section Open Source Intelligence (OSINT)
+Commissariat Signal Intelligence (SIGINT)
+Section Offices centraux
+Division Analyse
+Service des étrangers
+Centre fédéral de situation
+
+AFIS-ADN
+
+NSIS
+
+RECHERCHE
+DISPARUS
+
+DOC. D’IDENTITE
+
+G
+G
+G
+G
+G
 G
 
 G
-
+G
+G
+G
+G
 G
 
 G
-
 G
-
 G
-
 G
-
 G
-
-G
-
-G
-
-G
-
-G
-
-G
-
 G
 
 D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO D-B DO AF CO
 
-Fournisseur de prestations informatiques
+Coordination et prestation de service de la police
 
-Ordonnance IPAS
-
-G
+–
+–
+–
+–
+–
 
 GAD
 
 361.2
-
-361.2
-
-16
-
-Coordination et prestation de service de la police
