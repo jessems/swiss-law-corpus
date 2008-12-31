@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.520.1"
 title: "Règlement d'exécution du concordat sur la pêche dans le lac de Neuchâtel"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/57362/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/57363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10856"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du concordat sur la pêche dans le lac de Neuchâtel
 
 Etat au
 er
-1 juillet 2004
+1 janvier 2009
 
 La commission intercantonale de la pêche dans le lac de Neuchâtel,
 vu la loi fédérale sur la pêche (LFSP), du 21 juin 19911);
@@ -86,47 +86,97 @@ RSN 923.520.10
 923.520.1
 e) le permis additionnel "hôte" donnant au titulaire d’un permis de pêche de
 loisir le droit de se faire accompagner par un seul hôte à la fois.
+Durée et validité
+des permis
+
+Art. 2a4)
+
+1
+
+Les permis annuels sont valables pour l’année civile en cours.
+
+2
+
+Le permis journalier C ou D est limité à un jour. Il ne peut pas être délivré les
+quinze premiers jours suivant l’ouverture de la pêche à la truite et de la pêche
+à la gambe, en juillet (perche).
+Attestation de
+compétence
+(SaNa)
+
+Art. 2b5) 1Tout preneur d’un permis de pêche de loisir doit disposer des
+connaissances suffisantes sur les poissons et les écrevisses ainsi que sur le
+respect de la protection des animaux lors de l’exercice de la pêche,
+conformément aux dispositions de l’article 5a de l’ordonnance relative à la loi
+fédérale sur la pêche (OLFP), du 24 novembre 19936).
+2
+
+La preuve de ces connaissances sera apportée au moyen d’une attestation de
+compétence (SaNa, Sachkundenachweis) délivrée au terme d’un cours de
+formation.
+3
+
+Les détenteurs d’un permis journalier de pêche de loisir ainsi que les
+personnes pratiquant la pêche libre sont exemptés de cette attestation de
+compétence. Un dépliant relatif à l’exercice d’une pêche respectueuse des
+animaux sera remis à tous les détenteurs d’un permis journalier lors de l’achat
+du permis. La fréquentation d’un cours de formation est néanmoins
+encouragée.
 Conditions du
 permis additionnel
 "hôte"
 
-Art. 34)
+Art. 37)
 
 1
 
 Le titulaire du permis additionnel "hôte" doit être majeur.
 
+1bis
+
+Le titulaire du permis additionnel «hôte» doit être titulaire d’un permis annuel
+de pêche de loisir (permis C et D).
+2
+
 L’hôte ne peut exercer la pêche que sous le contrôle et la responsabilité du
 titulaire de permis. Il doit pêcher depuis la même embarcation que le titulaire
 du permis.
-2
+2bis
+
+L’hôte est exempté de l’attestation de compétence. Toutefois, un dépliant
+relatif à l’exercice d’une pêche respectueuse des animaux sera remis au
+titulaire de permis additionnel «hôte».
+3
 
 L’hôte a le droit:
 
-a) de pêcher avec les engins mentionnés à l'article 12, lettres f ainsi que h à
-o;
+a) de pêcher avec le même nombre d’engins mentionnés à l’article 12, alinéa
+1, lettres f et h à o, comme le titulaire du permis hôte:
 b) de manier les lignes traînantes du titulaire du permis C qu'il accompagne.
-3
+4
 
 Les titulaires d'un permis de pêche de loisir (permis C et D) n'ont droit qu'à un
 seul permis additionnel "hôte" par année.
 Permis de pêche
 a) Prix
 
-Art. 4
+Art. 48)
 
 1
 
 Le prix des permis est le suivant:
 
-Permis de pêche professionnelle (permis A) ..........................
-Permis spécial de pêche professionnelle (permis B) ..............
-Permis de pêche de loisir avec traîne (permis C) ...................
-Permis de pêche de loisir (permis D) .....................................
-Permis additionnel "hôte" .......................................................
+a) Permis de pêche professionnelle (permis A) .........................
+b) Permis spécial de pêche professionnelle (permis B) .............
+c) Permis de pêche de loisir avec traîne (permis C) ..................
+4)
+5)
+6)
+7)
+8)
 
-Fr.
-Fr.
+2
+
 Fr.
 Fr.
 Fr.
@@ -134,19 +184,39 @@ Fr.
 850.–
 450.–
 140.–
+
+Introduit par R du 2 décembre 2008 (FO 2008 N° 56)
+Introduit par R du 2 décembre 2008 (FO 2008 N° 56)
+RS 923.01
+Teneur selon R du 6 mai 2004 (FO 2004 N°40) et R du 2 décembre 2008 (FO 2008 N° 56)
+Teneur selon R du 2 décembre 2008 (FO 2008 N° 56)
+
+923.520.1
+d) Permis de pêche de loisir (permis D) .....................................
+e) Permis additionnel "hôte" .......................................................
+f) Permis journalier (C) ..............................................................
+g) Permis journalier (D) ..............................................................
+
+Fr.
+Fr.
+Fr.
+Fr.
+
 80.–
 50.–
+20.–
+15.–
 
 2
 
-Ces prix sont doublés pour les personnes qui n'ont pas leur domicile civil dans
-l'un des trois cantons concordataires au moment où la demande de permis est
-présentée.
+Les prix des permis annuels et du permis annuel «hôte» sont doublés pour les
+personnes qui n’ont pas leur domicile civil dans l’un des trois cantons
+concordataires au moment où la demande de permis est présentée.
 3
 
-Pour le permis D, il est accordé une réduction de 50% aux jeunes de moins
-de 18 ans révolus à la date du 31 décembre de l'année qui précède celle du
-permis.
+Pour le permis D annuel, il est accordé une réduction de 50% aux jeunes de
+moins de 18 ans révolus à la date du 31 décembre de l’année qui précède
+celle du permis.
 4
 
 Il est perçu une taxe supplémentaire de 100 francs par permis A et de 50
@@ -154,12 +224,12 @@ francs par permis B, dont le montant est affecté en totalité aux mesures prise
 en faveur de l'écoulement du poisson indigène.
 b) Documents
 
-Art. 5 1Les permis de pêche émis par les cantons de Vaud et Neuchâtel sont
-signés par leur titulaire.
+Art. 59) 1Les permis de pêche émis par les cantons de Vaud et Neuchâtel
+sont signés par leur titulaire.
 2
 
-A l'exception du permis additionnel "hôte", ils doivent être munis d'une
-photographie récente du titulaire.
+A l’exception du permis additionnel «hôte» et des permis journaliers, ils
+doivent être munis d’une photographie récente du titulaire.
 3
 
 Le titulaire d'un permis de pêche émis par le canton de Fribourg doit en outre
@@ -178,13 +248,6 @@ Ils ne peuvent pas être délivrés pour des manifestations à but lucratif.
 
 Les modalités sont fixées de cas en cas par la commission technique.
 
-4)
-
-2
-
-Teneur selon R du 6 mai 2004 (FO 2004 N°40)
-
-923.520.1
 d) Nombre de
 permis
 professionnels
@@ -214,13 +277,22 @@ professionnel désigné par chacun des deux autres cantons concordataires.
 La participation à l'examen est subordonnée au versement d'un émolument,
 qui est fixé par le canton directeur en vue de couvrir les frais et qui reste
 acquis à ce canton, quel que soit le résultat de l'examen.
+
+9)
+
+Teneur selon R du 2 décembre 2008 (FO 2008 N° 56)
+
+3
+
+923.520.1
 Branches
 
-Art. 9 L'examen porte sur les branches suivantes:
+Art. 910) L'examen porte sur les branches suivantes:
 a) connaissance de la faune aquatique du lac;
 b) engins et modes de pêche;
 c) pratique de la pêche;
-d) législation fédérale et cantonale sur la pêche.
+d) législation fédérale et cantonale sur la pêche;
+e) connaissances en matière de protection des animaux.
 
 Appréciation
 
@@ -265,9 +337,6 @@ Art. 11 En cas d'échec, le candidat peut se présenter à nouveau devant la
 commission d'examen, mais au maximum deux fois et au plus tôt à l'expiration
 d'un délai d'une année.
 
-3
-
-923.520.1
 CHAPITRE 3
 Engins et moyens de pêche autorisés
 Engins de pêche
@@ -289,6 +358,13 @@ l) la gambe;
 m) la bouteille à vairons;
 n) la filoche ou épuisette;
 o) la balance à écrevisses.
+10)
+
+4
+
+Teneur selon R du 2 décembre 2008 (FO 2008 N° 56)
+
+923.520.1
 2
 
 Le nombre d’engins et leurs normes d'utilisation sont fixés dans le règlement
@@ -302,7 +378,7 @@ a) Généralités
 
 b) Filets
 
-4
+c) Pièges
 
 Art. 13 On entend par:
 a) engin flottant:
@@ -356,10 +432,6 @@ filet utilisé en pêche active et composé de deux
 parties de forme allongée, appelées bras, reliées
 par une partie en forme de sac;
 
-923.520.1
-
-c) Pièges
-
 e) goujonnière:
 
 filet utilisé en pêche active et formé d'une toile
@@ -396,6 +468,9 @@ d'un réseau de mailles en fibres naturelles ou
 synthétiques ou de fil métallique, le tout tendu de
 façon rigide sur une armature;
 
+5
+
+923.520.1
 b) balance à écrevisses:
 
 piège posé sur le fond et relié à la surface par un
@@ -432,6 +507,9 @@ e) ligne au lancer:
 
 f) ligne traînante:
 
+Dimension des
+mailles des filets
+
 ligne lestée munie d'un flotteur fixe ou non lestée
 et sans flotteur;
 ligne lestée, sans flotteur ou munie d'un flotteur
@@ -445,12 +523,6 @@ coulissant, dont l'appât est lancé au loin, puis
 ramené activement vers le pêcheur;
 ligne tirée par une embarcation mue
 volontairement.
-
-5
-
-923.520.1
-Dimension des
-mailles des filets
 
 Art. 19 1Les dimensions des mailles des filets autres que les sennes sont
 déterminées sur la moyenne de 10 mailles mesurées à l'état humide, au
@@ -481,15 +553,15 @@ Les dimensions des mailles des sennes sont déterminées sur la moyenne de
 10 mailles consécutives mesurées à l'état humide au moyen d'un mètre (ou
 règle graduée), selon la distance la plus courte entre deux nœuds, l'épaisseur
 des fils non comprise.
-Dimension des
-Art. 20
-mailles des nasses
+6
 
-Les dimensions des mailles des nasses sont déterminées sur la
-moyenne de 10 mailles consécutives et mesurées au moyen d'un mètre selon
+923.520.1
+Dimension des
+Art. 20 Les dimensions des mailles des nasses sont déterminées sur la
+mailles des nasses moyenne de 10 mailles consécutives et mesurées au moyen d'un mètre selon
+
 la distance la plus courte entre deux côtés opposés, l'épaisseur des fils non
 comprise.
-
 Moyens interdits
 
 Art. 21 Il est interdit:
@@ -517,29 +589,45 @@ fixées par la commission technique.
 
 Outre les poissons et les écrevisses capturés, ils sont tenus d'y faire figurer
 les oiseaux capturés accidentellement.
-
-6
-
-923.520.1
 Carnet de contrôle
 
-Art. 23 1Les titulaires du permis de pêche de loisir doivent être munis de leur
-carnet de contrôle, dans lequel ils mentionnent à l'encre indélébile le nombre et
-le poids de leurs captures, y compris celles de leur hôte.
+Art. 2311) 1Les titulaires d’un permis annuel de pêche de loisir doivent être
+munis de leur carnet de contrôle, dans lequel ils mentionnent à l’encre
+indélébile le nombre et le poids de leurs captures, y compris celles de leur
+hôte.
+1bis
+
+Les titulaires d’un permis journalier de pêche de loisir doivent être munis de
+leur feuille de statistique sur laquelle ils mentionnent à l’encre indélébile le
+nombre et le poids de leurs captures.
 2
 
-Ce carnet doit être présenté, sur demande, aux organes chargés de la
-surveillance de la pêche et restitué au service qui l'a délivré dans les 15 jours
-suivant la fin de l'année civile.
+Le carnet de contrôle doit être présenté, sur demande, aux organes chargés
+de la surveillance de la pêche et restitué au service qui l’a délivré, dans les
+quinze jours suivant la fin de l’année civile.
+2bis
+
+La feuille de statistique doit être présentée, sur demande, aux organes
+chargés de la surveillance de la pêche et restituée au service qui l’a délivrée.
+Les prescriptions édictées en vertu de l’article 12, alinéa 1, lettre f, du
+concordat sur la pêche dans le lac de Neuchâtel ne sont pas applicables.
 3
 
-Lorsque le titulaire ne respecte pas les exigences fixées à l'alinéa 1, l'agent
-chargé de la surveillance de la pêche séquestre le carnet et le permis de
-pêche, puis les remet au service qui les a délivrés; ce dernier les retient
-jusqu'à droit connu sur le plan administratif et pénal.
+Lorsque le titulaire ne respecte pas les exigences fixées à l’alinéa 1 ou à
+l’alinéa 1bis, l’agent chargé de la surveillance de la pêche séquestre le carnet,
+respectivement la feuille de statistique, et le permis de pêche, puis les remet
+au service qui les a délivrés; ce dernier les retient jusqu’à droit connu sur les
+plans administratif et pénal.
+11)
+
+Teneur selon R du 2 décembre 2008 (FO 2008 N° 56)
+
+7
+
+923.520.1
 4
 
-Un titulaire de permis ne peut détenir plus d'un carnet de contrôle.
+Un titulaire de permis annuel ne peut détenir plus d’un carnet de contrôle.
 
 CHAPITRE 5
 Privation du droit de pêche et retrait du permis
@@ -589,9 +677,6 @@ professionnelle.
 
 La durée du retrait du permis de pêche professionnelle et du permis spécial
 de pêche professionnelle est de 30 jours consécutifs en cas de première
-7
-
-923.520.1
 récidive et de 60 jours consécutifs en cas de seconde récidive à une infraction
 prévue à l'article 24, alinéa 2, lettres a à d.
 3
@@ -605,6 +690,10 @@ récidive si plus de trois ans se sont écoulés depuis la date de la dernière
 infraction à l’une des règles déterminantes; il n’est pas considéré comme se
 trouvant en état de seconde récidive si plus de cinq ans se sont écoulés
 depuis la date de la dernière infraction à l’une des règles déterminantes.
+
+8
+
+923.520.1
 5
 
 Les durées du retrait de permis et de privation du droit de pêcher peuvent être
@@ -643,6 +732,19 @@ entrée en vigueur en raison d'infractions similaires;
 b) les faits qui se sont produits avant cette date et qui sont constitutifs d'une
 infraction selon les prescriptions en vigueur après cette date.
 
+Dispositions
+transitoires
+
+Art. 27a12) 1Les personnes qui ont acquis de 2004 à 2008 un permis annuel
+sont, en vertu d’une solution transitoire, reconnues comme pêcheurs ayant
+acquis les connaissances suffisantes en vertu de l’article 5a OLFP.
+2
+
+Toute autre personne qui souhaite acquérir un permis et qui, pour des motifs
+pertinents, n’a pas pu suivre la formation nécessaire au jour où elle désire en
+faire l’acquisition doit s’engager, par écrit, à obtenir cette attestation de
+compétence dans le courant de l’année en cours. A défaut de cet engagement,
+elle ne pourra pas obtenir un permis les années suivantes.
 Entrée en vigueur,
 abrogation et
 publication
@@ -658,22 +760,27 @@ Le présent règlement entre en vigueur le 1er janvier 2004.
 Il abroge:
 
 a) le règlement d'exécution du concordat sur la pêche dans le lac de
-Neuchâtel, du 18 novembre 19975);
+Neuchâtel, du 18 novembre 199713);
 b) les arrêtés pris en vertu du règlement d'exécution précité.
 3
 
 Il est publié dans le organes officiels des cantons concordataires.
 
-5)
+12)
+13)
 
-8
-
+Introduit par R du 2 décembre 2008 (FO 2008 N° 56)
 FO 1997 N° 92
+
+9
 
 923.520.1
 Ainsi arrêté à Neuchâtel, le 18 septembre 2003.
 Au nom de la commission intercantonale
 de la pêche dans le lac de Neuchâtel
+
+10
+
 Le président:
 
 Le secrétaire:
@@ -681,5 +788,3 @@ Le secrétaire:
 Pierre Hirschy
 
 Arthur Fiechter
-
-9
