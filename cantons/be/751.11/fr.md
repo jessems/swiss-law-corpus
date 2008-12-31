@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107023/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -212,20 +212,22 @@ pour aménager les eaux.
 2 Sauf dispositions contraire de la présente loi, la constitution, la modification, la dissolution et
 
 l'organisation du syndicat de communes sont régies par les dispositions de la loi sur les communes [RSB
-170.11]. La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] approuve le
-règlement du syndicat de communes, après avoir requis le corapport de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
-3 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] peut ordonner le
+170.11]. Le service compétent de la Direction des travaux publics, des transports et de l’énergie [Teneur du
+10. 4. 2008] approuve le règlement du syndicat de communes, après avoir requis le corapport du service
+compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du
+10. 4. 2008].
+3 Le service compétent de la Direction des travaux publics, des transports et de l’énergie [Teneur du 10. 4.
 
-regroupement en un syndicat de communes sur proposition d'une commune, d'une corporation de digues
-ou d'office, si cela est indispensable à l'exécution rationnelle des tâches liées à l'entretien et à
+2008] peut ordonner le regroupement en un syndicat de communes sur proposition d'une commune, d'une
 
-l'aménagement des eaux et que les personnes concernées ne puissent pas s'entendre. La Direction des
-travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] réglemente les tâches, l'organisation
-et le financement du syndicat. Elle libère certaines communes ou corporations de digues si le syndicat
-peut malgré tout accomplir ses tâches. Elle dissout le syndicat dès qu'il a accompli ses tâches ou dès
-qu'elles peuvent être accomplies d'une autre manière. A cet égard, elle requiert toujours le corapport de la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
+corporation de digues ou d'office, si cela est indispensable à l'exécution rationnelle des tâches liées à
+l'entretien et à l'aménagement des eaux et que les personnes concernées ne puissent pas s'entendre. Le
+service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 10. 4. 2008]
+réglemente les tâches, l'organisation et le financement du syndicat. Elle libère certaines communes ou
+corporations de digues si le syndicat peut malgré tout accomplir ses tâches. Elle dissout le syndicat dès
+qu'il a accompli ses tâches ou dès qu'elles peuvent être accomplies d'une autre manière. A cet égard, elle
+requiert toujours le corapport du service compétent de la Direction de la justice, des affaires communales
+et des affaires ecclésiastiques [Teneur du 10. 4. 2008] .
 Art. 12
 Corporation de digues
 1 La commune peut, par voie de règlement, déléguer à la corporation de digues, avec l'accord de cette
@@ -256,9 +258,10 @@ communales et des affaires ecclésiastiques [Teneur du 24. 3. 1993] surveille no
 gestion financière de la corporation de digues.
 3 Le Conseil-exécutif réglemente la procédure de création de nouvelles corporations de digues et de
 
-modification de corporations existantes. La Direction des travaux publics, des transports et de l'énergie
-[Teneur du 24. 3. 1993] approuve les règlements après avoir consulté la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993] .
+modification de corporations existantes. Le service compétent de la Direction des travaux publics, des
+transports et de l’énergie [Teneur du 10. 4. 2008] approuve les règlements après avoir consulté le service
+compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du
+10. 4. 2008].
 Art. 13
 Obligation de tolérer
 1 Les riverains des eaux doivent tolérer que des tiers pénètrent sur leur fonds, y circulent ou l'utilisent de
@@ -286,10 +289,10 @@ Art. 15
 protection contre les crues. En cas d'impossibilité et lorsqu'il faut écarter de graves dangers menaçant des
 personnes ou des biens d'une grande valeur matérielle ou immatérielle, on procédera à la mesure active
 de protection contre les crues qui est proportionnée et propre à écarter le danger.
+
 2 En ce qui concerne les eaux et leur proximité, les principes suivants doivent en outre si possible être
 
 respectés:
-
 a
 
 les eaux doivent être maintenues dans un état naturel ou aménagées d'une manière proche du
@@ -425,7 +428,9 @@ du territoire. Il collabore à cet effet avec les autres services cantonaux conc
 2 Une fois la procédure de participation achevée, la Direction des travaux publics, des transports et de
 
 l'énergie [Teneur du 24. 3. 1993] adresse une proposition au Conseil-exécutif.
-3 Le Conseil-exécutif arrête définitivement le plan directeur des eaux.
+3 Le Conseil-exécutif arrête le plan directeur des eaux en dernière instance cantonale. [Teneur du 10. 4.
+
+2008]
 
 Art. 19
 3.2 Avec force obligatoire pour la Confédération et les cantons
@@ -538,8 +543,8 @@ mentionné.
 
 a
 
-les personnes physiques et les personnes morales qui se trouvent lésées dans leurs intérêts
-légitimes par le projet;
+les personnes particulièrement atteintes par le projet et qui peuvent faire valoir un intérêt digne
+de protection; [Teneur du 10. 4. 2008]
 
 b
 
@@ -569,23 +574,23 @@ peut attribuer cette compétence au conseil général ou au conseil de ville.
 2 Dans le syndicat de communes et dans la corporation de digues, la compétence appartient à l'organe
 
 désigné par le règlement.
-3 Une fois arrêté, le plan d'aménagement des eaux est adressé au préfet qui le transmet, accompagné de
+3 Une fois arrêté, le plan d’aménagement des eaux est adressé au préfet qui le transmet, accompagné de
 
-son rapport et de sa proposition, à la Direction des travaux publics, des transports et de l'énergie [Teneur
-du 24. 3. 1993].
-4 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] approuve le plan
+son rapport et de sa proposition, au service compétent de la Direction des travaux publics, des transports
+et de l’énergie. [Teneur du 10. 4. 2008]
+4 Le service compétent de la Direction des travaux publics, des transports et de l’énergie approuve le plan
 
-d'aménagement des eaux s'il est opportun, conforme à la loi et à l'intérêt public. Elle peut modifier un plan
-contraire à la loi ou inopportun, après avoir entendu les intéressés.
+d’aménagement des eaux s’il est opportun, conforme à la loi et à l’intérêt public. Il peut modifier un plan
+contraire à la loi ou inopportun, après avoir entendu les intéressés. [Teneur du 10. 4. 2008]
 5 Si le plan d'aménagement des eaux est en contradiction avec le plan directeur des eaux mais qu'il
 
 permette de mieux concrétiser les objectifs de la présente loi, il est néanmoins réputé opportun.
-6 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] étudie
+6 Le service compétent de la Direction des travaux publics, des transports et de l’énergie étudie
 
-simultanément les oppositions. Elle notifie en général la décision d'approbation en même temps que la
+simultanément les oppositions. Il notifie en général la décision d’approbation en même temps que la
 décision sur les autorisations et permis spéciaux. Dans la mesure où ces derniers relèvent également de
-la compétence de la Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] ou
-d'un de ses offices, ils sont réputés accordés dès que le plan est approuvé. [Teneur du 17. 9. 1992]
+la compétence de la Direction des travaux publics, des transports et de l’énergie ou d’un de ses offices, ils
+sont réputés accordés dès que le plan est approuvé. [Teneur du 10. 4. 2008]
 Art. 26
 4. Effets
 1 Le plan d'aménagement des eaux qui a pour objet un projet détaillé donne le droit d'exécuter les
@@ -621,14 +626,14 @@ Art. 28
 1 Le conseil communal peut arrêter des modifications mineures du plan d'aménagement des eaux sans
 
 information et sans participation de la population au sens de l'article 23, 2e alinéa, sans examen préalable
+
 et sans dépôt public.
 2 Avant la décision, les personnes concernées doivent être informées par lettre recommandée; le droit de
 
 former opposition dans les 30 jours doit leur être signalé.
+3 L'article 25, 3e à 6e alinéas est applicable à l'approbation par le service compétent de la Direction des
 
-3 L'article 25, 3e à 6e alinéas est applicable à l'approbation par la Direction des travaux publics, des
-
-transports et de l'énergie [Teneur du 24. 3. 1993] .
+travaux publics, des transports et de l’énergie [Teneur du 10. 4. 2008] .
 4 En ce qui concerne le syndicat de communes et la corporation de digues, la compétence d'arrêter les
 
 modifications mineures est régie par le règlement.
@@ -637,12 +642,13 @@ Art. 29
 1 Si le plan d'aménagement des eaux doit être adapté par suite de modifications considérables des
 
 caractéristiques des eaux ou que, par suite de découvertes nouvelles, une autre solution semble plus
-propre à régler les problèmes de l'aménagement des eaux, la Direction des travaux publics, des transports
-et de l'énergie [Teneur du 24. 3. 1993] peut retirer l'approbation du plan d'aménagement des eaux, pour
-autant que les mesures prévues n'aient pas encore été réalisées.
-2 Elle peut alors enjoindre la commune ou l'assujetti à l'exécution d'édicter un nouveau plan dans un délai
+propre à régler les problèmes de l'aménagement des eaux, le service compétent de la Direction des
+travaux publics, des transports et de l’énergie [Teneur du 10. 4. 2008] peut retirer l'approbation du plan
+d'aménagement des eaux, pour autant que les mesures prévues n'aient pas encore été réalisées.
+2 Il peut alors enjoindre la commune ou l’assujetti à l’exécution d’édicter un nouveau plan dans un délai
 
-raisonnable. Elle peut au besoin édicter un plan cantonal d'aménagement des eaux.
+raisonnable. La Direction des travaux publics, des transports et de l’énergie peut au besoin édicter un plan
+cantonal d’aménagement des eaux. [Teneur du 10. 4. 2008]
 3.3 Permis d'aménagement des eaux
 Art. 30
 Conditions d'octroi
@@ -692,11 +698,11 @@ la Direction des travaux publics, des transports et de l'énergie [Teneur du 29.
 demande, accompagnée d'un rapport et d'une proposition, au service compétent de la Direction des
 travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] . Ce dernier statue sur la demande et
 étudie les oppositions. [Teneur du 17. 9. 1992]
+
 Art. 32
 Révocation
 Le service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10.
 1997] peut révoquer le permis d'aménagement des eaux si les conditions prévues à l'article 29, 1er alinéa
-
 sont remplies.
 3.4 Exécution anticipée
 Art. 33
@@ -777,7 +783,6 @@ g
 les indemnités au sens de l'article 13, 3e alinéa.
 
 Art. 37
-
 2. Répartition des charges
 1 Le canton supporte les frais d'élaboration du plan directeur et de l'aménagement des eaux auquel il doit
 
@@ -799,11 +804,12 @@ mis pour moitié à la charge des communes riveraines et bénéficiaires. Le Con
 répartition qui tient compte de l'utilité et de la longueur du tronçon du canal concerné ainsi que du nombre
 d'habitants des communes. Les frais des renouvellements globaux des systèmes de canaux font l'objet
 d'une réglementation spéciale. [Teneur du 2. 5. 1995]
-5 La Direction cantonale des travaux publics, des transports et de l'énergie peut contraindre une
+5 Le service compétent de la Direction des travaux publics, des transports et de l’énergie [Teneur du 10. 4.
 
-commune à verser des contributions équitables pour le coût des eaux à une autre commune ou à
-l'assujetti à l'exécution de cette commune, si un aménagement hydraulique lui est particulièrement
-profitable, par exemple
+2008] peut contraindre une commune à verser des contributions équitables pour le coût des eaux à une
+
+autre commune ou à l'assujetti à l'exécution de cette commune, si un aménagement hydraulique lui est
+particulièrement profitable, par exemple
 –
 
 si grâce à l'aménagement du cours supérieur ou du cours inférieur, elle peut s'abstenir, en tout
@@ -815,8 +821,8 @@ si elle peut modifier considérablement le débit d'un émissaire. [Teneur du 2.
 
 6 Si une installation d'utilisation des eaux augmente le coût de l'entretien ou de l'aménagement des eaux,
 
-les frais supplémentaires sont mis à la charge du concessionnaire sur décision de la Direction des travaux
-publics, des transports et de l'énergie [Teneur du 24. 3. 1993] . [Ancien alinéa 5]
+les frais supplémentaires sont mis à la charge du concessionnaire sur décision du service compétent de la
+Direction des travaux publics, des transports et de l’énergie [Teneur du 10. 4. 2008] . [Ancien alinéa 5]
 Art. 38
 3. Prestations du canton
 3.1 Subventions pour l'entretien
@@ -843,12 +849,12 @@ le montant des indemnités et des contributions.
 3 Le Conseil-exécutif a la compétence financière de verser les indemnités. La délégation de compétences
 
 en matière de dépenses au sens de la loi sur les finances de l'Etat est réservée.
+
 4 Le Conseil-exécutif peut confier la réparation des dommages à la Direction des travaux publics, des
 
 transports et de l'énergie [Teneur du 2. 5. 1995] ou à des tiers.
 Art. 40
 3.3 Subventions pour les autres postes du coût des eaux
-
 1 Dans la limite de ses crédits budgétaires, le canton peut verser, à la commune et à l'assujetti à
 
 l'exécution, des subventions pour les autres postes du coût des eaux, les intérêts passifs exclus, et pour le
@@ -910,6 +916,7 @@ généraux.
 V. Surveillance
 1. Surveillance en général
 Art. 43
+
 Compétence
 1 Le Conseil-exécutif exerce la haute surveillance des eaux et de leur aménagement; la Direction des
 
@@ -981,6 +988,7 @@ du droit de la surveillance.
 lui incombe et que la commune ne lui retire pas elle-même cette obligation, la Direction des travaux
 publics, des transports et de l'énergie [Teneur du 24. 3. 1993] peut ordonner la dissolution de la corporation
 de digues.
+
 Art. 46
 Mesures illicites
 1 Le service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29.
@@ -988,7 +996,6 @@ Mesures illicites
 10. 1997] ordonne la suspension des travaux et le rétablissement de l'état légal, sous commination
 
 d'exécution par substitution et en fixant un délai raisonnable, si des tiers procèdent à des interventions
-
 interdites, ou que des assujettis à l'obligation d'aménager les eaux ou des assujettis à l'exécution
 effectuent des travaux formellement illicites.
 2 Les dispositions suivantes sont applicables à la suite de la procédure:
@@ -1122,21 +1129,19 @@ personnes concernées.
 eaux.
 VI. Voies de droit et peines
 1. Voies de droit
-Art. 51
+Art. 51 [Teneur du 10. 4. 2008]
 Contestation de décisions
-1 Les décisions rendues par le service compétent de la Direction des travaux publics, des transports et de
+1 Les décisions de la Direction des travaux publics, des transports et de l’énergie concernant le plan
 
-l'énergie [Teneur du 29. 10. 1997] et par la Direction des travaux publics, des transports et de l'énergie
-[Teneur du 24. 3. 1993] sont susceptibles de recours administratif au Conseil-exécutif. Le 2e alinéa est
-réservé. [Teneur du 17. 9. 1992]
-2 Les décisions rendues par un office ou par une section [Teneur du 29. 10. 1997] en matière de police des
+cantonal d’aménagement des eaux sont susceptibles de recours devant le Conseil-exécutif.
+2 Les décisions au sens de l’article 11, alinéa 3 ainsi que les décisions sur la dissolution de corporations
 
-eaux peuvent être portées devant la Direction; la décision de cette dernière est susceptible de recours au
-Tribunal administratif. [Teneur du 17. 9. 1992]
-3 Les décisions portant octroi d'une concession ou d'une autorisation d'extraction de gravier peuvent être
+de digues sont susceptibles de recours devant la Direction; les décisions sur recours rendues par cette
+dernière peuvent faire l’objet d’un recours devant le Conseil-exécutif, qui statue en qualité de dernière
+instance cantonale.
+3 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-contestées conformément au 1er alinéa, celles concernant leur restriction ou leur révocation conformément
-au 2e alinéa.
+(LPJA) [RSB 155.21] sont applicables.
 Art. 52
 Contestation de décisions sur des prestations financières
 1 Les décisions concernant les contributions des propriétaires fonciers et les contributions réglementaires
@@ -1146,12 +1151,11 @@ est susceptible de recours au Tribunal administratif.
 2 Les décisions rendues par le Conseil-exécutif et par la Direction des travaux publics, des transports et
 
 de l'énergie [Teneur du 24. 3. 1993] au sujet de prestations financières peuvent être portées directement
-devant le Tribunal administratif. Le 3e alinéa est réservé.
-3 Les décisions rendues par la Direction des travaux publics, des transports et de l'énergie concernant les
+devant le Tribunal administratif. [Teneur du 10. 4. 2008]
+3 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
 
-contributions au coût des eaux d'une autre commune au sens de l'article 37, 5e alinéa, aux frais d'entretien
-au sens de l'article 38 ou aux autres postes du coût des eaux au sens de l'article 40 sont susceptibles de
-recours administratif au Conseil-exécutif. [Teneur du 2. 5. 1995]
+[Teneur du 10. 4. 2008]
+
 Art. 53
 Procédure
 1 Les dispositions de la loi sur la procédure et la justice administratives [RSB 155.21] sont applicables à la
@@ -1196,6 +1200,7 @@ Règlements communaux
 
 l'exécution de l'obligation d'aménager les eaux.
 2 Les règlements communaux ne requièrent pas l'approbation du canton.
+
 3 Le service [Teneur du 29. 10. 1997] compétent de la Direction des travaux publics, des transports et de
 
 l'énergie élabore des règlements-types, conseille les communes lorsqu'elles édictent des règlements et
@@ -1244,6 +1249,7 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi [1. 1
 Art. 66
 Abrogation de textes législatifs
 L'entrée en vigueur de la présente loi abroge les textes législatifs suivants:
+
 a
 
 la loi du 3 avril 1857 concernant l'entretien et la correction des eaux, ainsi que le dessèchement
@@ -1296,3 +1302,5 @@ ROB 97–100; en vigueur dès le 1. 1. 1998
 ROB 01–87; en vigueur dès le 1. 1. 2002
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
