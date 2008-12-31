@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE)"
 short: "OSoE"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20080401-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ presenti negli alimenti1
 817.021.23
 
 (Ordinanza sulle sostanze estranee e sui componenti, OSoE)
-del 26 giugno 1995 (Stato 1° aprile 2008)
+del 26 giugno 1995 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 14, 16 capoverso 2 e 48 capoverso 1 lettera e dell’ordinanza del
@@ -36,11 +36,13 @@ Concentrazione massima, valori di tolleranza e valori limite
 1 È considerata concentrazione massima la concentrazione di una sostanza, come
 
 pure dei suoi prodotti derivati aventi un’importanza tossicologica, che può essere
-presente in o su un alimento al momento della consegna ai consumatori.
+presente in o su un alimento.4
 2 La concentrazione massima di una sostanza viene indicata come valore di tolleran-
 
 za o come valore limite.
-3 Il valore di tolleranza è la concentrazione massima che, se superata, rende contaminato l’alimento o ne diminuisce il valore.
+3 Il valore di tolleranza è la concentrazione massima che, se superata, rende conta-
+
+minato l’alimento o ne diminuisce il valore.
 4 Il valore limite è la concentrazione massima che, se superata, rende l’alimento
 
 inadatto all’alimentazione umana.
@@ -48,6 +50,7 @@ inadatto all’alimentazione umana.
 
 valore limite.
 6 I valori di tolleranza e i valori limite sono stabiliti nelle liste allegate alla presente
+
 ordinanza.
 
 RU 1995 2893
@@ -59,6 +62,9 @@ RS 817.02
 3
 Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5749).
+4
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6027).
 
 1
 
@@ -105,7 +111,7 @@ per la loro valutazione.
 2 Chi produce, trasforma o importa sostanze che sono state valutate deve comunicare
 
 spontaneamente all’Ufficio federale ogni nuova conoscenza relativa a queste sostanze.
-Art. 54
+Art. 55
 
 Adattamento delle liste; direttive alle autorità esecutive cantonali
 
@@ -126,12 +132,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-4
 5
+6
 
 2
 
-l’ordinanza del 27 febbraio 19865 sulle sostanze estranee e sui componenti;
+l’ordinanza del 27 febbraio 19866 sulle sostanze estranee e sui componenti;
 
 Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5749).
@@ -146,13 +152,13 @@ Art. 7
 
 817.021.23
 
-la lista del 1° luglio 19816 dei solventi autorizzati per la decaffeinizzazione
+la lista del 1° luglio 19817 dei solventi autorizzati per la decaffeinizzazione
 del caffè.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni transitorie della modifica del 7 marzo 20087
+Disposizioni transitorie della modifica del 7 marzo 20088
 1 Le derrate alimentari che non corrispondono alle disposizioni della lista 4 nella
 
 versione del 7 marzo 2008 possono essere prodotte o importate secondo il diritto
@@ -161,11 +167,19 @@ previgente fino al 31 marzo 2009.
 
 esaurimento delle scorte.
 
-6
+Disposizione transitoria della modifica del 26 novembre 20089
+Le derrate alimentari non conformi alle disposizioni della modifica del 26 novembre
+2008 della presente ordinanza possono essere importate, fabbricate e caratterizzate
+secondo il diritto anteriore fino al 31 dicembre 2009. Possono essere consegnate ai
+consumatori secondo il diritto anteriore fino a esaurimento delle scorte.
+
 7
+8
+9
 
 [RU 1981 969]
 RU 2008 793 4475
+RU 2008 6027
 
 3
 
@@ -173,7 +187,7 @@ RU 2008 793 4475
 
 Derrate alimentari e oggetti d'uso
 
-Allegato8
+Allegato10
 (art. 2 cpv. 6)
 
 1
@@ -186,7 +200,7 @@ dei regolatori di crescita delle piante
 Precisazioni concernenti la lista
 1.1
 
-8
+10
 
 4
 
@@ -250,7 +264,8 @@ funghi commestibili
 prodotto intero, previa rimozione dei
 detriti terrosi e del biotopo
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 7 mar. 2008 (RU 2008 793).
+Nuovo testo giusta il n. II dell’O dell’UFSP del 7 mar. 2008 (RU 2008 793). Aggiornato
+dal n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6027).
 
 Sostanze estranee e componenti presenti negli alimenti
 
@@ -280,7 +295,7 @@ commestibili selvatici secchi, in mancanza di un valore particolare, la concentr
 1.5
 
 La designazione generale «frutta» indica i diversi prodotti vegetali non
-elaborati definiti nell’articolo 2 dell’ordinanza del DFI del 23 novembre 20059 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture.
+elaborati definiti nell’articolo 2 dell’ordinanza del DFI del 23 novembre 200511 sulla frutta, la verdura, le confetture e i prodotti simili alle confetture.
 
 1.6
 
@@ -316,7 +331,7 @@ H = Erbicida
 I = Insetticida
 N = Nematicida
 
-9
+11
 
 RS 817.022.107
 
@@ -11209,16 +11224,10 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
-
-5
 
 Fludioxonil
 "
@@ -11237,20 +11246,6 @@ Flumioxazin
 Fluopicolide
 Fluoroglicofen
 Fluoruro di solforile
-"
-Fluoxastrobin
-"
-"
-"
-"
-Flupirsulfuron-metile
-"
-Fluquinconazol
-"
-"
-"
-"
-"
 
 F
 F/B
@@ -11269,20 +11264,6 @@ H
 F
 H
 V
-V
-F/B
-F/B
-F
-F/B
-F/B
-H
-H
-F
-F
-F
-F
-F
-F
 
 piselli
 cereali
@@ -11300,20 +11281,6 @@ leguminose secche
 verdura
 patate
 cereali
-cereali
-prodotti cereali
-orzo
-frumento
-verdura a bulbo
-segale
-triticale
-semi oleaginosi
-cereali
-frutta a granelli
-frumento
-orzo
-segale
-triticale
 cereali
 
 0.05
@@ -11333,7 +11300,55 @@ cereali
 0.02
 0.005
 0.01
+
+V
+
+prodotti cereali
+
 0.01
+
+Fluoxastrobin
+"
+"
+"
+"
+Flupirsulfuron-metile
+"
+Fluquinconazol
+"
+"
+"
+"
+"
+
+F/B
+F/B
+F
+F/B
+F/B
+H
+H
+F
+F
+F
+F
+F
+F
+
+orzo
+frumento
+verdura a bulbo
+segale
+triticale
+semi oleaginosi
+cereali
+frutta a granelli
+frumento
+orzo
+segale
+triticale
+cereali
+
 0.5
 0.05
 0.05
@@ -11364,10 +11379,25 @@ semi di girasole
 0.05
 0.05
 
+"
+
+3
+
+4
+
+5
+
 6
 Osservazioni
 
 eccetto patate
+
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
 
 eccetto frumento,
 orzo, segale,
@@ -11999,6 +12029,8 @@ tolleranza limite
 mg/kg
 mg/kg
 
+5
+
 Fosetil-alluminio
 determinato come
 acido O-etil-fosfonico
@@ -12013,16 +12045,6 @@ Fosfamidone
 "
 "
 Fosfina
-"
-"
-"
-"
-"
-"
-"
-"
-Fosfito
-Fosmet
 
 F
 
@@ -12041,16 +12063,6 @@ I
 I
 I
 V
-V
-V
-V
-V
-V
-V
-V
-V
-F
-I
 
 cavoli
 lamponi
@@ -12063,14 +12075,6 @@ leguminose secche
 verdura
 semi oleaginosi
 cereali
-chicchi di caffè
-frutta con guscio
-frutta essiccata
-funghi commestibili
-verdura essiccata
-prodotti cereali
-semi di cacao
-spezie
 
 1
 0.2
@@ -12083,99 +12087,122 @@ spezie
 0.01
 0.01
 0.1
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
+
+"
+
+V
+
+chicchi di caffè
+
 0.01
 
 "
-"
-"
-"
-Fostiazato
-"
-"
-"
-"
-"
-"
-Fuberidazolo
-Furatiocarb
-"
+
+V
+
+frutta con guscio
+
+0.01
+
 "
 
-I
-I
-I
-I
-N
-N
-N
-N
-N
-N
-N
+V
+
+frutta essiccata
+
+0.01
+
+"
+
+V
+
+funghi commestibili
+
+0.01
+
+"
+
+V
+
+verdura essiccata
+
+0.01
+
+"
+
+V
+
+prodotti cereali
+
+0.01
+
+"
+
+V
+
+semi di cacao
+
+0.01
+
+"
+
+V
+
+spezie
+
+0.01
+
+Fosfito
+Fosmet
+
 F
 I
-I
-I
-
-frutta a granelli
-patate
-piselli
-tè
-banane
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
-verdura
-cereali
-broccoli
-cavolfiori
-tè
 
 agrumi
 
-5
+"
 
-Osservazioni
+I
 
-secchi
+frutta a granelli
 
 3
 1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.05
-0.1
-0.1
-0.1
 
 6
+Osservazioni
 
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
+secchi; riferito al
+momento della
+consegna al consumatore
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
+riferito al momento
+della consegna al
+consumatore
 v. acido fosfonico
 O-analogo
 compreso
 "
-"
-"
-"
-
-eccetto banane
 
 65
 
@@ -12192,24 +12219,58 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
-
+Fosmet
+"
+"
+Fostiazato
+"
+"
+"
+"
+"
+"
+Fuberidazolo
+Furatiocarb
+"
+"
 Furatiocarb
 
 I
+I
+I
+N
+N
+N
+N
+N
+N
+N
+F
+I
+I
+I
+I
 
+0.1
+0.1
+0.1
 0.05
-
-altre
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+0.05
+0.1
+0.1
+0.1
+0.05
 
 Glifosate
 
@@ -12237,8 +12298,6 @@ H
 "
 "
 "
-"
-"
 
 H
 H
@@ -12262,9 +12321,25 @@ H
 H
 H
 H
-H
-H
 
+66
+
+3
+
+patate
+piselli
+tè
+banane
+semi oleaginosi
+tè
+cereali
+frutta
+leguminose secche
+verdura
+cereali
+broccoli
+cavolfiori
+tè
 derrate alimentari
 vegetali
 funghi commestibili
@@ -12291,99 +12366,49 @@ arance
 mandarini
 patate
 uva
-cereali
-frutta
 
-20
-20
-20
-20
-20
-10
-10
-10
-10
-10
-10
-10
-10
-10
-2
-2
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.1
-0.1
-
-"
-
-H
-
-leguminose secche
-
-0.1
-
-"
-
-H
-
-verdura
-
-0.1
-
-H
-H
-H
-
-semi oleaginosi
-patate
-barbabietole da
-zucchero
-frutta
-mais
-
-0.1
-0.5
-0.05
-
-"
-Glufosinate
-"
-"
-"
-
-66
-
-H
-H
+4
 
 5
 
 6
+Osservazioni
+
+"
+"
+"
+
+eccetto banane
+
+altre
 
 50
-
-0.05
-0.05
+20
+20
+20
+20
+20
+10
+10
+10
+10
+10
+10
+10
+10
+10
+2
+2
+1
+1
+0.5
+0.5
+0.5
+0.5
 
 secchi
 
 secchi
-
-altri
-eccetto arance,
-mandarini, olive,
-uva
-eccetto fagioli,
-lupins, piselli
-eccetto funghi
-commestibili
-selvatici, patate
-altri
 
 817.021.23
 
@@ -12405,6 +12430,48 @@ mg/kg
 
 Osservazioni
 
+Glifosate
+"
+
+H
+H
+
+cereali
+frutta
+
+0.1
+0.1
+
+"
+
+H
+
+leguminose secche
+
+0.1
+
+"
+
+H
+
+verdura
+
+0.1
+
+"
+Glufosinate
+"
+
+H
+H
+H
+
+0.1
+0.5
+0.05
+
+"
+"
 Glufosinate
 "
 Guazatina
@@ -12412,9 +12479,17 @@ Haloxyfop
 
 H
 H
+H
+H
 F
 H
 
+semi oleaginosi
+patate
+barbabietole da
+zucchero
+frutta
+mais
 verdura
 vino
 cereali
@@ -12434,21 +12509,16 @@ alimenti per lattanti e
 alimenti di proseguimento
 carne di volatili
 
-0.05
-0.05
-0.05
-0.2
-
-eccetto patate
-
-0.25
-0.25
-0.1
-0.1
-0.1
-0.05
-0.025
-0.02
+altri
+eccetto arance,
+mandarini, olive,
+uva
+eccetto fagioli,
+lupins, piselli
+eccetto funghi
+commestibili
+selvatici, patate
+altri
 
 "
 "
@@ -12478,12 +12548,41 @@ I
 I
 "
 I
+"
+"
+"
+"
+
+I
+I
+I
+I
 
 3
 
+burro di cacao
+massa di cacao
+olio di germi di
+frumento
+tè di erbe
+uova
+tè
+latte e latticini
+
 4
 
+5
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.2
+
 6
+
+eccetto patate
 
 0.2
 0.1
@@ -12495,33 +12594,89 @@ I
 
 0.003
 0.7
+0.25
+0.25
+0.1
+0.1
+0.1
+0.05
+0.025
+
+riferito alla preparazione pronta al
+consumo
+"
+riferito al grasso
+"
+"
+
+riferito al grasso
+
+67
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
 
 "
+HCH (somma degli
+isomeri senza isomero
+gamma)
+"
+"
+HCH (somma degli
+isomeri senza isomero
+gamma)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+HCH (somma di tutti
+gli isomeri)
+"
+"
 "
 "
 "
 "
 
-I
-I
-I
-I
-I
+68
 
-burro di cacao
-massa di cacao
-olio di germi di
-frumento
-tè di erbe
-uova
-tè
-latte e latticini
+4
+
+5
+
+6
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
 carni
 
-"
-"
-"
-"
+0.02
+
+eccetto carne di
+volatili; riferito al
+grasso
 
 I
 I
@@ -12548,82 +12703,15 @@ spugnole
 
 I
 I
+I
 
 spezie
 carni
-
-"
-HCH (somma degli
-isomeri senza isomero
-gamma)
-"
-"
-
-5
-
-riferito alla preparazione pronta al
-consumo
-"
-riferito al grasso
-"
-"
-
-riferito al grasso
-eccetto carne di
-volatili; riferito al
-grasso
-
-eccetto funghi
-commestibili
-selvatici
-1
-0.5
-0.3
-
-riferito alla sostanza
-secca
-
-riferito al grasso
-
-67
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-HCH (somma degli
-isomeri senza isomero
-gamma)
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-HCH (somma di tutti
-gli isomeri)
-"
-"
-
-I
-
 funghi commestibili
 selvatici
 
+0.5
+0.3
 0.2
 
 I
@@ -12668,23 +12756,9 @@ crostacei
 0.5
 0.1
 
-"
-"
-"
-"
-
 I
 I
 I
-I
-
-0.1
-0.1
-0.1
-0.01
-
-"
-
 I
 
 echinodermi
@@ -12694,66 +12768,30 @@ alimenti a base di
 cereali e altri alimenti
 destinati ai lattanti e ai
 bambini
-alimenti per lattanti e
-alimenti di proseguimento
-frutta a granelli
-patate
-patate
-carote
-pastinaca
-aglio
-cipolle
-scalogni
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
 
-Hexaflumuron
-"
-Idrazide maleica
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0.1
+0.1
+0.1
+0.01
 
-68
-
-I
-I
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
+HCH (isomero gamma, I
+lindano)
+"
+"
+"
+"
 
 3
 
-4
+eccetto funghi
+commestibili
+selvatici
+1
 
-5
+riferito alla sostanza
+secca
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
+riferito al grasso
 eccetto spugnole;
 riferito alla sostanza
 secca
@@ -12768,21 +12806,6 @@ riferito al grasso
 0.01
 0.5
 
-0.005
-0.5
-0.02
-50
-30
-30
-15
-15
-15
-0.5
-0.5
-0.2
-0.2
-0.2
-
 riferito alla parte
 commestibile
 "
@@ -12790,7 +12813,6 @@ commestibile
 "
 riferito alla preparazione pronta al
 consumo
-"
 
 817.021.23
 
@@ -12805,13 +12827,26 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+3
 
-Osservazioni
+HCH (somma di tutti
+gli isomeri)
 
+I
+
+Hexaflumuron
+"
+Idrazide maleica
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Idrazide maleica
 Imazalil
 "
@@ -12836,12 +12871,20 @@ Imazosulfuron
 "
 "
 "
-"
-Imidacloprid
-"
-"
-"
 
+I
+I
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
 R
 F
 F
@@ -12866,66 +12909,22 @@ H
 H
 H
 H
-H
-I
-I
-I
-I/B
 
-0.2
-5
-5
-0.02
-2
-2
-0.5
-0.2
-0.1
-0.02
-0.02
-0.02
-0.02
-0.02
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.01
-0.01
-0.01
-0.01
-0.01
-0.05
-0.05
-0.05
-0.01
-
-altra
-
-"
-"
-Indoxacarb
-
-I/B
-I/B
-I
-
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-
-3
-
+alimenti per lattanti e
+alimenti di proseguimento
+frutta a granelli
+patate
+patate
+carote
+pastinaca
+aglio
+cipolle
+scalogni
+semi oleaginosi
+tè
+cereali
+frutta
+leguminose secche
 verdura
 agrumi
 frutta a granelli
@@ -12950,35 +12949,62 @@ cereali
 frutta
 leguminose secche
 verdura
-semi oleaginosi
-cipolle
-frutta a granelli
-porri
-barbabietole da
-zucchero
-mais
-semi di colza
-cavoli cappucci
 
 4
 
-0.01
-0.01
-3
-
-erbe aromatiche fresche 2
-indivia
-2
-lattuga
-2
-uva
-2
-ribes a grappoli (rosso, 1
-nero e bianco)
-
 5
 
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+0.005
+
 6
+Osservazioni
+
+"
+
+0.5
+0.02
+50
+30
+30
+15
+15
+15
+0.5
+0.5
+0.2
+0.2
+0.2
+0.2
+5
+5
+0.02
+2
+2
+0.5
+0.2
+0.1
+0.02
+0.02
+0.02
+0.02
+0.02
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.01
+0.01
+0.01
+0.01
+
+altra
 
 5
 
@@ -12986,14 +13012,6 @@ eccetto meloni
 
 altra
 altra
-
-somma degli
-isomeri S e R
-"
-"
-"
-"
-"
 
 69
 
@@ -13010,23 +13028,71 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+Imazosulfuron
+Imidacloprid
+"
+"
+"
 
+H
+I
+I
+I
+I/B
+
+0.01
+0.05
+0.05
+0.05
+0.01
+
+"
+"
 Indoxacarb
+
+I/B
+I/B
+I
+
+"
+"
+"
+"
+"
+
+semi oleaginosi
+cipolle
+frutta a granelli
+porri
+barbabietole da
+zucchero
+mais
+semi di colza
+cavoli cappucci
+
+4
+
+0.01
+0.01
+3
 
 I
 
+erbe aromatiche fresche 2
+indivia
+2
+lattuga
+2
+uva
+2
+ribes a grappoli (rosso, 1
+nero e bianco)
 uva spina
-
 1
 
 "
@@ -13087,6 +13153,51 @@ nettarine e ibridi simili)
 cavoli
 0.2
 
+"
+
+I
+
+"
+"
+
+I
+I
+
+Indoxacarb
+
+70
+
+I
+I
+I
+I
+I
+
+3
+
+cucurbitacee con
+buccia commestibile
+carciofi
+cucurbitacee con
+buccia non
+commestibile
+
+0.2
+0.1
+0.1
+
+5
+
+6
+Osservazioni
+
+somma degli
+isomeri S e R
+"
+"
+"
+"
+"
 somma degli
 isomeri S e R
 "
@@ -13102,29 +13213,42 @@ isomeri S e R
 somma degli
 isomeri S e R
 "
-
-"
-
-I
-
-"
-"
-
-I
-I
-
+eccetto broccoli,
+cavolfiori, cavoli
+cappucci, cavoli
+rapa; somma degli
+isomeri S e R
+somma degli
+isomeri S e R
 "
 "
 
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Indoxacarb
+"
+
 I
 I
 
-cucurbitacee con
-buccia commestibile
-carciofi
-cucurbitacee con
-buccia non
-commestibile
 frutta con guscio
 semi oleaginosi
 
@@ -13171,40 +13295,35 @@ verdura
 0.02
 0.02
 
+Iodfenfos
+
 I/V
 
 derrate non precisate
 
 0.05
 
+"
+Iodosulfuron-metilesodio
+"
+"
+"
+"
+"
+Ioxinil
+"
+"
+"
+
 I
+H
 
 latte
+tè
 
 0.05
+0.05
 
-Iodfenfos
-"
-
-70
-
-0.2
-0.1
-0.1
-
-5
-
-6
-
-eccetto broccoli,
-cavolfiori, cavoli
-cappucci, cavoli
-rapa; somma degli
-isomeri S e R
-somma degli
-isomeri S e R
-"
-"
 "
 eccetto semi di soia;
 somma degli
@@ -13222,47 +13341,6 @@ isomeri S e R
 O-analogo
 compreso
 "
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-
-Iodosulfuron-metilesodio
-"
-"
-"
-"
-"
-Ioxinil
-"
-"
-"
-
-H
-
-tè
-
-0.05
 
 H
 H
@@ -13336,13 +13414,51 @@ bacche
 0.05
 0.05
 
-"
-"
-
-F
 F
 
 erbe aromatiche fresche
+
+"
+
+3
+
+4
+
+5
+
+6
+
+eccetto cipolline
+verdi
+
+altra
+15
+10
+
+eccetto bacche
+selvatiche, fragole
+
+10
+
+71
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Iprodione
+
+F
+
 insalata
 
 "
@@ -13375,6 +13491,54 @@ F
 F
 F
 
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
 cavoli a testa
 cavolo cinese
 fagioli freschi, con
@@ -13390,119 +13554,6 @@ frutta a nocciolo
 riso
 cucurbitacee con
 buccia commestibile
-
-6
-Osservazioni
-
-eccetto cipolline
-verdi
-
-altra
-15
-10
-10
-10
-
-eccetto bacche
-selvatiche, fragole
-eccetto indivia
-Witloof
-
-5
-5
-5
-5
-5
-5
-5
-5
-5
-3
-3
-3
-2
-
-71
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Iprodione
-"
-
-F
-F
-
-2
-2
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
 indivia Witloof
 piselli freschi, con
 baccello
@@ -13527,9 +13578,93 @@ piselli freschi, senza
 baccello
 ramolaccio
 ravanelli
+
+72
+
+3
+
+4
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+10
+5
+5
+5
+5
+5
+5
+5
+5
+5
+3
+3
+3
+2
+2
+2
+2
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+
+6
+Osservazioni
+
+eccetto indivia
+Witloof
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Iprodione
+"
+"
+
+F
+F
+F
+
 sedani rapa
 aglio
 cipolle
+
+0.3
+0.2
+0.2
 
 "
 "
@@ -13573,93 +13708,19 @@ cereali
 
 "
 "
+"
 
+F
 F
 F
 
 frutta
 verdura
-
-0.02
-0.02
-
-72
-
-5
-
-6
-Osservazioni
-
-2
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-
-eccetto cipolline
-verdi
-
-eccetto avena,
-frumento, orzo, riso
-altra
-altra
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Iprodione
-
-F
-
 semi oleaginosi
 
 0.02
-
-eccetto semi di
-colza, semi di
-girasole, semi di
-lino
-
-Iprovalicarb
-"
-"
-"
-"
-"
-"
-"
+0.02
+0.02
 
 F
 F
@@ -13709,77 +13770,36 @@ verdura
 0.05
 0.05
 
+H
+H
+H
+H
+
+semi oleaginosi
+tè
+cereali
+frutta
+
+0.1
+0.1
+0.05
+0.05
+
+Iprovalicarb
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Isoproturon
-"
-"
-"
-"
-"
-Isoxaflutole
-
-H
-H
-H
-H
-H
-H
-H
-
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
-verdura
-semi oleaginosi
-
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.1
-
-"
-"
-"
-"
-"
-Kresoxim-metil
-"
-"
-
-H
-H
-H
-H
-H
-F
-F
-F
-
-tè
-cereali
-frutta
-leguminose secche
-verdura
-porri
-bacche
-peperoni
-
-0.1
-0.05
-0.05
-0.05
-0.05
-5
-1
-1
-
-"
-"
-"
 "
 "
 "
@@ -13791,6 +13811,19 @@ peperoni
 5
 
 6
+Osservazioni
+
+eccetto cipolline
+verdi
+
+eccetto avena,
+frumento, orzo, riso
+altra
+altra
+eccetto semi di
+colza, semi di
+girasole, semi di
+lino
 
 eccetto angurie,
 meloni
@@ -13799,17 +13832,6 @@ eccetto uva
 eccetto cipolle,
 cucurbitacee,
 insalata, pomodori
-
-somma di
-isoxaflutole, RPA
-202248 e RPA
-203328, espressa
-come isoxaflutole
-"
-"
-"
-"
-"
 
 73
 
@@ -13831,19 +13853,61 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+Isoproturon
+"
+Isoxaflutole
 
+H
+H
+H
+
+leguminose secche
+verdura
+semi oleaginosi
+
+0.05
+0.05
+0.1
+
+"
+"
+"
+"
+"
+Kresoxim-metil
+"
+"
 Kresoxim-metil
 
+H
+H
+H
+H
+H
+F
+F
+F
 F
 
+tè
+cereali
+frutta
+leguminose secche
+verdura
+porri
+bacche
+peperoni
 cucurbitacee
 
+0.1
+0.05
+0.05
+0.05
+0.05
+5
+1
+1
 0.5
-
-eccetto cucurbitacee
-con buccia non
-commestibile
 
 "
 "
@@ -13867,8 +13931,8 @@ melanzane
 0.5
 pomodori
 0.5
-0.2
 cucurbitacee con
+0.2
 buccia non
 commestibile
 frutta a granelli
@@ -13906,14 +13970,6 @@ olive
 0.5
 spinaci
 0.5
-finocchi
-0.3
-porri
-0.3
-sedani a gambo
-0.3
-agrumi
-0.2
 
 "
 "
@@ -13924,89 +13980,52 @@ Lambda-Cialotrina
 "
 "
 "
-
-F
-F
-I
-I
-I
-I
-I
-I
-I
-
 "
 "
 "
 "
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-
-"
-"
-"
-"
-
-I
-I
-I
-I
-
-"
-"
-
-I
-I
-
-"
-"
-
-I
-I
 
 74
+
+F
+F
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
 
 3
 
 4
 
-albicocche
-0.2
-bacche e frutti selvatici 0.2
-cavoli cappucci
-0.2
-fagioli freschi, con
-0.2
-baccello
-lamponi
-0.2
-pesche (comprese le
-0.2
-nettarine e ibridi simili)
-piselli
-0.2
-uva
-0.2
-
 5
 
 6
+Osservazioni
+
+somma di
+isoxaflutole, RPA
+202248 e RPA
+203328, espressa
+come isoxaflutole
+"
+"
+"
+"
+"
+
+eccetto cucurbitacee
+con buccia non
+commestibile
 
 eccetto lattuga
-
-eccetto arance,
-pomeli, pompelmi
 
 817.021.23
 
@@ -14034,14 +14053,70 @@ mg/kg
 
 Lambda-Cialotrina
 "
+"
+"
+
+I
+I
+I
+I
+
+finocchi
+porri
+sedani a gambo
+agrumi
+
+0.3
+0.3
+0.3
+0.2
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+"
+"
 
 I
 I
 
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+albicocche
+0.2
+bacche e frutti selvatici 0.2
+cavoli cappucci
+0.2
+fagioli freschi, con
+0.2
+baccello
+lamponi
+0.2
+pesche (comprese le
+0.2
+nettarine e ibridi simili)
+piselli
+0.2
+uva
+0.2
 arance
-bacche
-
 0.1
+bacche
 0.1
 
 "
@@ -14098,45 +14173,11 @@ verdura a stelo
 "
 "
 "
-"
 
 I
 I
 I
 I
-I
-I
-I
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-
-"
-"
-
-I
-I
-
-"
-"
-
 I
 I
 
@@ -14146,23 +14187,19 @@ ramolaccio
 ravanelli
 sedani rapa
 cipolline verdi
-cucurbitacee con
-buccia non
-commestibile
-frutta con guscio
-mais dolce
-orzo
-semi oleaginosi
-barbabietole da
-zucchero
-cereali
-fagioli freschi, senza
-baccello
-funghi coltivati
-leguminose secche
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
 
 6
 Osservazioni
+
+eccetto arance,
+pomeli, pompelmi
 
 eccetto bacche e
 frutti selvatici,
@@ -14185,19 +14222,6 @@ eccetto finocchi,
 porri, sedani a
 gambo
 
-0.05
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-
-eccetto orzo
-
-0.02
-0.02
-
 75
 
 817.021.23
@@ -14213,28 +14237,68 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
+3
+
+4
+
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
-
 Lambda-Cialotrina
 
 I
 
-verdura a bulbo
+0.05
 
-0.02
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
+"
+"
+
+I
+I
+
+"
+"
+"
+
+I
+I
+I
+
+cucurbitacee con
+buccia non
+commestibile
+frutta con guscio
+mais dolce
+orzo
+semi oleaginosi
+barbabietole da
+zucchero
+cereali
+fagioli freschi, senza
+baccello
+funghi coltivati
+leguminose secche
+verdura a bulbo
 
 "
 
 I
 
 verdura a radice
-
-0.02
 
 "
 Lenacil
@@ -14270,7 +14334,6 @@ H
 "
 Lufenuron
 Malation
-"
 
 H
 H
@@ -14284,7 +14347,6 @@ H
 H
 I
 I/V
-I
 
 verdura a tubero
 0.02
@@ -14328,8 +14390,27 @@ verdura
 frutta a granelli
 0.05
 cereali
-verdura
-3
+
+76
+
+5
+
+6
+Osservazioni
+
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+
+eccetto orzo
 
 eccetto cipolline
 verdi
@@ -14337,75 +14418,10 @@ eccetto ramolaccio,
 ravanelli
 eccetto sedani rapa
 
-"
-"
-
-I
-I/V
-
-"
-"
-"
-
-I/V
-I/V
-I
-
-"
-"
-"
-Mancozeb
-
-76
-
-I
-I
-I
-F
-
-3
-
-4
-
-agrumi
-2
-olio di germi di
-2
-frumento
-semola greggia di mais 2
-derrate non precisate
-0.5
-frutta
-0.5
-verdura a radice
-tè
-tè di erbe
-
-0.5
-0.5
-0.5
-
-5
-
-6
-
 altra
 8
 
 malaoxon compreso
-eccetto verdura a
-radice, patate;
-malaoxon compreso
-malaoxon compreso
-"
-"
-"
-eccetto agrumi;
-malaoxon compreso
-malaoxon compreso
-"
-"
-v. ditiocarbammati
 
 817.021.23
 
@@ -14420,15 +14436,56 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+Malation
+
+I
+
+verdura
+
+3
+
+"
+"
+
+I
+I/V
+
+"
+"
+"
+
+I/V
+I/V
+I
+
+agrumi
+2
+olio di germi di
+2
+frumento
+semola greggia di mais 2
+derrate non precisate
+0.5
+frutta
+0.5
+
+eccetto verdura a
+radice, patate;
+malaoxon compreso
+malaoxon compreso
+"
+
+"
+"
+"
+Mancozeb
 Mandipropamide
 "
 "
@@ -14436,12 +14493,28 @@ Mandipropamide
 Maneb
 MCPA
 
+3
+
+4
+
+I
+I
+I
+F
 F
 F
 F
 F
 F
 H
+
+verdura a radice
+tè
+tè di erbe
+
+0.5
+0.5
+0.5
 
 insalata
 uva
@@ -14458,14 +14531,14 @@ baccello
 
 0.1
 
-0.1
-0.1
-
 "
 "
 
 H
 H
+
+0.1
+0.1
 
 "
 
@@ -14497,55 +14570,6 @@ cereali
 frutta
 leguminose secche
 
-"
-
-H
-
-verdura
-
-0.05
-
-tè
-derrate alimentari
-vegetali
-tè
-cereali
-frutta
-leguminose secche
-verdura
-semi oleaginosi
-uva
-fragole
-
-0.1
-0.05
-
-MCPB
-Mecarbam
-"
-
-H
-I
-I
-
-Mecoprop
-"
-"
-"
-"
-"
-Mepanipyrim
-"
-
-H
-H
-H
-H
-H
-H
-F
-F
-
 0.1
 0.1
 0.1
@@ -14557,7 +14581,15 @@ F
 5
 
 6
-Osservazioni
+
+"
+"
+eccetto agrumi;
+malaoxon compreso
+malaoxon compreso
+"
+"
+v. ditiocarbammati
 
 v. ditiocarbammati
 MCPA e MCPB
@@ -14577,24 +14609,6 @@ piselli; MCPA e
 MCPB inclusi i loro
 sali, esteri e coniugati espressi in
 MCPA
-eccetto fagioli
-freschi senza
-baccello, piselli;
-MCPA e MCPB
-inclusi i loro sali,
-esteri e coniugati
-espressi in MCPA
-v. MCPA
-eccetto tè
-
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-3
-2
 
 77
 
@@ -14616,6 +14630,44 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+MCPA
+
+H
+
+verdura
+
+0.05
+
+MCPB
+Mecarbam
+"
+
+H
+I
+I
+
+eccetto fagioli
+freschi senza
+baccello, piselli;
+MCPA e MCPB
+inclusi i loro sali,
+esteri e coniugati
+espressi in MCPA
+v. MCPA
+
+0.1
+0.05
+
+Mecoprop
+"
+"
+"
+"
+"
+Mepanipyrim
+"
 Mepanipyrim
 "
 "
@@ -14634,6 +14686,14 @@ Mepiquat cloruro
 Mepronil
 Mesosulfuron-metile
 
+H
+H
+H
+H
+H
+H
+F
+F
 F
 F
 F
@@ -14652,6 +14712,17 @@ R
 B
 H
 
+tè
+derrate alimentari
+vegetali
+tè
+cereali
+frutta
+leguminose secche
+verdura
+semi oleaginosi
+uva
+fragole
 pomodori
 frutta a granelli
 insalata
@@ -14670,6 +14741,14 @@ cereali
 patate
 semi oleaginosi
 
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+3
+2
 1
 0.5
 0.5
@@ -14688,15 +14767,6 @@ semi oleaginosi
 0.05
 0.02
 
-"
-"
-"
-"
-"
-Mesotrione
-
-H
-H
 H
 H
 H
@@ -14706,13 +14776,68 @@ tè
 cereali
 frutta
 leguminose secche
-verdura
-tè
 
 0.02
 0.01
 0.01
 0.01
+
+"
+"
+"
+"
+
+78
+
+3
+
+4
+
+5
+
+6
+
+eccetto tè
+
+altra
+altra
+eccetto mais
+espresso in
+mesosulfurone
+"
+"
+"
+"
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Mesosulfuron-metile
+Mesotrione
+
+H
+H
+
+verdura
+tè
+
 0.01
 0.1
 
@@ -14764,26 +14889,6 @@ piselli
 0.05
 0.05
 
-78
-
-3
-
-4
-
-5
-
-6
-Osservazioni
-
-altra
-altra
-eccetto mais
-espresso in
-mesosulfurone
-"
-"
-"
-"
 "
 somma di
 mesotrione e
@@ -14795,28 +14900,11 @@ come mesotrione
 "
 "
 
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
 Metacrifos
 "
 
 A/I
 A/I
-
-4
 
 F
 
@@ -14891,6 +14979,64 @@ verdura a bulbo
 0.5
 
 "
+Metalaxil
+
+A/I
+
+3
+
+4
+
+5
+
+6
+
+eccetto tè
+
+somma di tutti gli
+isomeri
+eccetto indivia,
+indivia Witloof;
+somma di tutti gli
+isomeri
+somma di tutti gli
+isomeri
+"
+"
+"
+"
+"
+eccetto uva; somma
+di tutti gli isomeri
+somma di tutti gli
+isomeri
+eccetto cipolline
+verdi; somma di
+tutti gli isomeri
+
+79
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Metalaxil
 
 F
 
@@ -14913,7 +15059,9 @@ peperoni
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -14945,106 +15093,23 @@ carote
 pastinaca
 rafano
 ramolaccio
-
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-
-"
-Metalaxil
-
-A/I
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-eccetto tè
-
-somma di tutti gli
-isomeri
-eccetto indivia,
-indivia Witloof;
-somma di tutti gli
-isomeri
-somma di tutti gli
-isomeri
-"
-"
-"
-"
-"
-eccetto uva; somma
-di tutti gli isomeri
-somma di tutti gli
-isomeri
-eccetto cipolline
-verdi; somma di
-tutti gli isomeri
-somma di tutti gli
-isomeri
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-79
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Metalaxil
-
-F
-
 ravanelli
 
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
 0.1
 
 "
@@ -15088,6 +15153,23 @@ isomeri
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+somma di tutti gli
+isomeri
+"
+"
+"
 eccetto agrumi,
 bacche, frutta a
 granelli, uva;
@@ -15110,34 +15192,64 @@ albicocche
 verdura
 
 Metamidofos
+"
+
+I
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+80
 
 3
 
 4
 
+5
+
 6
 
 0.5
+0.5
+0.2
+0.2
+0.1
+0.1
 
+eccetto fagioli, funghi commestibili,
+verdura a radice,
+verdura a tubero,
+piselli
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+Metamidofos
 "
 
 I
-
-"
-"
-"
-"
-
-I
-I
-I
 I
 
-"
-"
-
-I
-I
+4
 
 "
 "s
@@ -15189,63 +15301,6 @@ H
 "
 Metazaclor
 "
-
-H
-H
-H
-H
-
-barbabietole da
-zucchero
-barbabietole rosse
-fragole
-cavoli
-fagioli
-
-80
-
-5
-
-0.5
-0.2
-0.2
-0.1
-0.1
-
-0.05
-0.05
-0.05
-0.05
-
-eccetto fagioli, funghi commestibili,
-verdura a radice,
-verdura a tubero,
-piselli
-
-eccetto albicocche,
-pesche, uva
-
-eccetto semi di
-cotone, semi di soia
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
 Metazaclor
 "
 "
@@ -15261,6 +15316,10 @@ Metidation
 H
 H
 H
+H
+H
+H
+H
 F
 F
 F
@@ -15270,54 +15329,12 @@ I
 I
 I
 
-0.05
-0.05
-0.05
-0.1
-0.02
-0.02
-
-"
-
-I
-
-"
-"
-
-I
-I
-
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-
-Metiocarb
-
-M
-
-Metiram
-Metobromuron
-Metolaclor
-"
-"
-"
-"
-"
-
-3
-
+barbabietole da
+zucchero
+barbabietole rosse
+fragole
+cavoli
+fagioli
 fragole
 patate
 semi di colza
@@ -15331,6 +15348,29 @@ tè di erbe
 prugne (prugnole
 comprese)
 frutta
+
+"
+
+I
+
+"
+"
+
+I
+I
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
 tè
 barbabietole da
 zucchero
@@ -15339,16 +15379,33 @@ verdura
 semi di colza
 cereali
 leguminose secche
-patate
-semi oleaginosi
-
-4
 
 5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
 
 6
 Osservazioni
 
+eccetto albicocche,
+pesche, uva
+
+eccetto semi di
+cotone, semi di soia
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.1
+0.02
+0.02
 2
 1
 0.5
@@ -15367,57 +15424,8 @@ olive, prugne
 0.05
 0.02
 0.02
-0.02
-0.02
-
-derrate alimentari
-vegetali
-
-0.05
-
-F
-H
-H
-
-verdura
-semi oleaginosi
-
-0.1
-0.1
-
-H
-H
-H
-H
-H
-
-tè
-cereali
-frutta
-leguminose secche
-verdura
-
-0.1
-0.05
-0.05
-0.05
-0.05
 
 eccetto patate
-
-eccetto semi di
-colza
-solfossido e solfone
-compresi, calcolato
-come metiocarb
-v. ditiocarbammati
-S-Metolaclor
-compreso
-"
-"
-"
-"
-"
 
 81
 
@@ -15434,13 +15442,72 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-Metomil
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Metidation
+"
 
 I
+I
 
+patate
+semi oleaginosi
+
+0.02
+0.02
+
+Metiocarb
+
+M
+
+derrate alimentari
+vegetali
+
+0.05
+
+Metiram
+Metobromuron
+Metolaclor
+
+F
+H
+H
+
+verdura
+semi oleaginosi
+
+0.1
+0.1
+
+"
+"
+"
+"
+"
+Metomil
+
+H
+H
+H
+H
+H
+I
+
+tè
+cereali
+frutta
+leguminose secche
+verdura
 agrumi
 
-1
+0.1
+0.05
+0.05
+0.05
+0.05
 
 "
 
@@ -15486,7 +15553,85 @@ lattuga
 frutta
 0.2
 
+82
+
+3
+
+4
+
+5
+
+6
+Osservazioni
+
+eccetto semi di
+colza
+solfossido e solfone
+compresi, calcolato
+come metiocarb
+v. ditiocarbammati
+
+1
+
+0.5
+0.5
+
+S-Metolaclor
+compreso
 "
+"
+"
+"
+"
+eccetto arance,
+pompelmi; somma
+di metomil e tiodicarb, calcolato
+come metomil
+somma di metomil
+e tiodicarb, calcolato come metomil
+"
+"
+"
+"
+"
+"
+"
+eccetto agrumi,
+ciliege, frutta con
+guscio, prugne, uve
+da vino; somma di
+metomil e tiodicarb,
+calcolato come
+metomil
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+4
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+5
+
+6
+Osservazioni
+
+Metomil
 
 I
 
@@ -15522,7 +15667,9 @@ semi di soia
 "
 "
 "
+"
 
+I
 I
 I
 I
@@ -15532,51 +15679,30 @@ tè
 cereali
 frutta con guscio
 leguminose secche
+verdura a radice
 
 0.1
 0.05
 0.05
 0.05
+0.05
 
-82
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-0.5
-0.5
-
-6
-Osservazioni
-
-eccetto arance,
-pompelmi; somma
-di metomil e tiodicarb, calcolato
-come metomil
-somma di metomil
-e tiodicarb, calcolato come metomil
 "
+
+I
+
+verdura a tubero
+
+0.05
+
 "
-"
-"
-"
-"
-"
-eccetto agrumi,
-ciliege, frutta con
-guscio, prugne, uve
-da vino; somma di
-metomil e tiodicarb,
-calcolato come
-metomil
+
+I
+
+semi oleaginosi
+
+0.05
+
 eccetto erbe
 aromatiche fresche,
 lattuga, verdura a
@@ -15600,58 +15726,6 @@ metomil
 "
 "
 "
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-
-6
-Osservazioni
-
-Metomil
-
-I
-
-verdura a radice
-
-0.05
-
-"
-
-I
-
-verdura a tubero
-
-0.05
-
-"
-
-I
-
-semi oleaginosi
-
-0.05
-
 eccetto ramolaccio,
 ravanelli; somma di
 metomil e tiodicarb,
@@ -15677,8 +15751,52 @@ I
 I
 I
 
+0.1
+0.01
+0.01
+
 "
 "
+Metossifenozide
+"
+
+I
+I
+I
+I
+
+tè
+carni
+derrate alimentari
+vegetali
+latte
+uova
+frutta a granelli
+pomodori
+
+riferito al grasso
+eccetto tè
+
+0.01
+0.01
+2
+2
+
+83
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
 Metossifenozide
 "
 "
@@ -15689,13 +15807,7 @@ Metossifenozide
 "
 "
 "
-"
-"
 
-I
-I
-I
-I
 I
 I
 I
@@ -15715,6 +15827,26 @@ Metoxuron
 "
 "
 Metrafenone
+Metribuzin
+"
+"
+"
+"
+"
+"
+Metsulfuron-metile
+"
+"
+"
+"
+"
+Mevinfos
+"
+"
+"
+"
+"
+"
 
 I
 I
@@ -15724,22 +15856,40 @@ H
 H
 H
 F
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+I
+I
+I
+I
+I
+I
+I
 
-tè
-0.1
-carni
-0.01
-derrate alimentari
-0.01
-vegetali
-latte
-0.01
-uova
-0.01
-frutta a granelli
-2
-pomodori
-2
+84
+
+3
+
+4
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 semi di cotone
 2
 semi di soia
@@ -15777,15 +15927,59 @@ vino
 0.05
 uva
 0.5
+carote
+0.1
+patate
+0.1
+pomodori
+0.1
+cereali
+0.05
+fagioli di foraggio
+0.02
+piselli
+0.02
+semi di soia
+0.02
+semi oleaginosi
+0.1
+tè
+0.1
+cereali
+0.05
+frutta
+0.05
+leguminose secche
+0.05
+verdura
+0.05
+bacche
+0.1
+frutta a granelli
+0.1
+frutta a nocciolo
+0.1
+verdura
+0.1
+tè
+0.02
+cereali
+0.01
+frutta
+0.01
 
-riferito al grasso
-eccetto tè
+6
+Osservazioni
 
-83
+eccetto mais
+
+eccetto patate
+
+altra
 
 817.021.23
 
-Derrate alimentari e oggetti d'uso
+Sostanze estranee e componenti presenti negli alimenti
 
 1
 
@@ -15801,27 +15995,7 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Metribuzin
-"
-"
-"
-"
-"
-"
-Metsulfuron-metile
-"
-"
-"
-"
-"
 Mevinfos
-"
-"
-"
-"
-"
-"
-"
 "
 "
 Miclobutanil
@@ -15829,26 +16003,6 @@ Miclobutanil
 "
 "
 
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-I
-I
-I
-I
-I
-I
-I
 I
 I
 I
@@ -15857,26 +16011,6 @@ F
 F
 F
 
-carote
-patate
-pomodori
-cereali
-fagioli di foraggio
-piselli
-semi di soia
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
-verdura
-bacche
-frutta a granelli
-frutta a nocciolo
-verdura
-tè
-cereali
-frutta
 leguminose secche
 patate
 semi oleaginosi
@@ -15885,26 +16019,6 @@ agrumi
 banane
 bacche
 
-0.1
-0.1
-0.1
-0.05
-0.02
-0.02
-0.02
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-0.1
-0.1
-0.02
-0.01
-0.01
 0.01
 0.01
 0.01
@@ -15933,10 +16047,6 @@ F
 "
 
 F
-F
-
-"
-
 F
 
 ciliege
@@ -15960,8 +16070,81 @@ fagioli freschi, con
 baccello
 melanzane
 0.3
+pomodori
+0.3
+carote
+0.2
+cucurbitacee con
+0.2
+buccia non
+commestibile
+pastinaca
+0.2
+prezzemolo a grossa
+0.2
+radice
+rafano
+0.2
+cetrioli
+0.1
+cetriolini
+0.1
+zucchine e zucchetti
+0.1
+frutta con guscio
+0.05
+semi oleaginosi
+0.05
+tè
+0.05
+cereali
+0.02
+frutta
+0.02
+leguminose secche
+0.02
+verdura
+0.02
+frutta con guscio
+0.1
 
-84
+"
+Miclobutanil
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Milbemectin
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+I/A
 
 3
 
@@ -15972,18 +16155,18 @@ melanzane
 6
 Osservazioni
 
-eccetto mais
-
-eccetto patate
-
-altra
-
 eccetto bacche
 selvatiche
 
+altra
+altra
+somma di Milbemycin-A4 e 8,9ZMilbemycin-A4
+
+85
+
 817.021.23
 
-Sostanze estranee e componenti presenti negli alimenti
+Derrate alimentari e oggetti d'uso
 
 1
 
@@ -15994,75 +16177,14 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
-Miclobutanil
-"
-"
+Osservazioni
 
-F
-F
-F
-
-0.3
-0.2
-0.2
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-I/A
-
-pomodori
-carote
-cucurbitacee con
-buccia non
-commestibile
-pastinaca
-prezzemolo a grossa
-radice
-rafano
-cetrioli
-cetriolini
-zucchine e zucchetti
-frutta con guscio
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
-verdura
-frutta con guscio
-
-0.2
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.1
-
-"
+Milbemectin
 "
 "
 "
@@ -16081,8 +16203,6 @@ frutta
 0.1
 0.05
 0.05
-
-"
 
 I/A
 
@@ -16109,53 +16229,6 @@ ciliege
 0.05
 0.05
 
-0.1
-
-frutta a granelli
-
-0.1
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Milbemectin
-
-"
-Molinate
-Monocrotofos
-"
-Monolinuron
-"
-
-F
-F
-
-Naftilacetammide, alfa- R
-"
-
-R
-
-5
-
-6
-Osservazioni
-
-0.2
-0.2
-
-altra
-altra
-somma di Milbemycin-A4 e 8,9ZMilbemycin-A4
 "
 "
 "
@@ -16164,38 +16237,17 @@ Milbemycin-A4 e
 8,9Z-MilbemycinA4
 somma di Milbemycin-A4 e 8,9ZMilbemycin-A4
 "
-0.2
 
-0.1
-0.1
-0.05
-
-eccetto tè
-singolarmente o
-insieme a acido
-alfa-naftilacetico
+"
+"
+Molinate
+Monocrotofos
+"
+Monolinuron
 "
 
-85
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
+Naftilacetammide, alfa- R
+"
 Napropamide
 "
 "
@@ -16211,6 +16263,7 @@ Nitrofene
 "
 "
 
+R
 H
 H
 H
@@ -16226,18 +16279,6 @@ H
 H
 H
 
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.01
-0.5
-0.5
-0.5
-0.5
-
 "
 
 H
@@ -16245,43 +16286,12 @@ H
 "
 
 H
-
-Nitrotal-isopropile
-Novaluron
-"
-"
-"
-"
-o-Fenilfenolo
-Ofurace
-"
-"
-Ometoato
-"
-"
-"
-"
 
 86
 
-F
-I
-I
-I
-I
-I
-F/V
-F
-F
-F
-I
-I
-I
-I
-I
-
 3
 
+frutta a granelli
 cavoli
 fagioli
 fragole
@@ -16303,6 +16313,101 @@ destinati ai lattanti e ai
 bambini
 alimenti per lattanti e
 alimenti di proseguimento
+
+4
+
+5
+
+6
+
+0.2
+0.1
+0.1
+0.05
+
+eccetto tè
+
+0.1
+
+singolarmente o
+insieme a acido
+alfa-naftilacetico
+"
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.01
+0.5
+0.5
+0.5
+0.5
+0.02
+0.02
+0.01
+0.003
+
+0.003
+
+altre
+riferito alla preparazione pronta al
+consumo
+"
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Nitrotal-isopropile
+Novaluron
+"
+"
+"
+"
+o-Fenilfenolo
+Ofurace
+"
+"
+Ometoato
+"
+"
+"
+"
+
+F
+I
+I
+I
+I
+I
+F/V
+F
+F
+F
+I
+I
+I
+I
+I
+
 frutta a granelli
 broccoli
 cavolfiori
@@ -16319,25 +16424,6 @@ indivia Witloof
 spinaci
 frutta
 
-4
-
-5
-
-0.02
-0.02
-0.01
-0.003
-
-0.003
-
-6
-Osservazioni
-
-altre
-riferito alla preparazione pronta al
-consumo
-"
-
 0.3
 0.5
 0.5
@@ -16348,27 +16434,6 @@ consumo
 0.3
 0.3
 0.05
-0.4
-0.4
-0.4
-0.4
-0.2
-
-eccetto bacche,
-ciliege
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
 
 Ometoato
 
@@ -16420,22 +16485,6 @@ fagioli di foraggio
 patate
 piselli
 semi di soia
-asparagi verdi
-bacche
-frutta a granelli
-frutta a nocciolo
-zucchine e zucchetti
-cetrioli
-cetriolini
-mandarini
-melanzane
-peperoni
-pomodori
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
 
 Orbencarb
 "
@@ -16443,22 +16492,6 @@ Orbencarb
 "
 "
 "
-Orizalin
-"
-"
-"
-Ossamil
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 H
 H
@@ -16466,22 +16499,6 @@ H
 H
 H
 H
-H
-H
-H
-H
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
-I/A/N
 
 3
 
@@ -16489,62 +16506,45 @@ I/A/N
 
 5
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+0.4
+0.4
+0.4
+0.4
+0.2
+0.2
 
 6
 Osservazioni
 
-0.2
-
+eccetto bacche,
+ciliege
 eccetto carciofi,
 cipolle, indivia
 Witloof, verdura a
 radice, patate, porri,
 spinaci
 
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.003
+
 0.003
 
 riferito alla preparazione pronta al
 consumo
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-
-0.003
-0.05
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.03
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.01
-0.01
-0.01
-
 "
 
-eccetto mandarini
+0.05
+0.01
+0.01
+0.01
+0.01
+0.01
 
 87
 
@@ -16561,60 +16561,85 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
-
-4
-
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
-
+Orizalin
+"
+"
+"
+Ossamil
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Ossamil
 Ossidemeton-metile
 
-I/A/N verdura
+H
+H
+H
+H
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
 I
+
+asparagi verdi
+bacche
+frutta a granelli
+frutta a nocciolo
+zucchine e zucchetti
+cetrioli
+cetriolini
+mandarini
+melanzane
+peperoni
+pomodori
+semi oleaginosi
+tè
+cereali
+frutta
+leguminose secche
+verdura
 avena
 
 0.01
-
-altra
-somma di ossidemeton-metile e
-demeton-S-metilesolfone, calcolato
-come ossidemetonmetile
-"
-"
-"
-"
-"
-"
-"
-eccetto avena, orzo;
-somma di ossidemeton-metile e
-demeton-S-metilesolfone, calcolato
-come ossidemetonmetile
-somma di ossidemeton-metile e
-demeton-S-metilesolfone, calcolato
-come ossidemetonmetile
-"
-eccetto cavoli a
-testa, cavoli di
-Bruxelles, cavoli
-rapa, insalata;
-somma di ossidemeton-metile e
-demeton-S-metilesolfone, calcolato
-come ossidemetonmetile
-riferito alla preparazione pronta al
-consumo; somma di
-ossidemeton-metile,
-demeton-S-metile e
-demeton-S-metilesolfone; calcolato
-come demeton-Smetile
-
-0.1
+0.01
+0.01
+0.01
+0.03
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.01
+0.01
+0.01
+0.01
 
 "
 "
@@ -16659,7 +16684,70 @@ frutta
 
 0.02
 
+88
+
+3
+
+4
+
+5
+
+6
+Osservazioni
+
+eccetto mandarini
+
+0.1
+
+0.1
+
+altra
+somma di ossidemeton-metile e
+demeton-S-metilesolfone, calcolato
+come ossidemetonmetile
 "
+"
+"
+"
+"
+"
+"
+eccetto avena, orzo;
+somma di ossidemeton-metile e
+demeton-S-metilesolfone, calcolato
+come ossidemetonmetile
+somma di ossidemeton-metile e
+demeton-S-metilesolfone, calcolato
+come ossidemetonmetile
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+4
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+5
+
+6
+Osservazioni
+
+Ossidemeton-metile
 "
 
 I
@@ -16680,36 +16768,9 @@ cereali e altri alimenti
 destinati ai lattanti e ai
 bambini
 
-88
-
-5
-
-0.1
-
 0.006
 
-6
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-5
-
-Ossidemeton-metile
+"
 
 I
 
@@ -16739,21 +16800,6 @@ Oxadixil
 "
 "
 "
-Oxasulfuron
-Oxifluorfen
-"
-Paclobutrazolo
-Paraquat
-"
-"
-"
-"
-Paration
-"
-"
-"
-"
-"
 
 I
 I
@@ -16768,21 +16814,6 @@ F
 F
 F
 F
-H
-H
-H
-R
-H
-H
-H
-H
-H
-I
-I
-I
-I
-I
-I
 
 tè
 frutta
@@ -16797,21 +16828,6 @@ pomodori
 spinaci
 lamponi
 patate
-semi di soia
-cipolle
-frutta
-mele
-tè
-frutta
-leguminose secche
-verdura
-semi oleaginosi
-tè
-cereali
-frutta
-leguminose secche
-verdura
-semi oleaginosi
 
 0.2
 0.1
@@ -16819,38 +16835,20 @@ semi oleaginosi
 0.1
 0.02
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-1
-0.75
-0.5
-0.1
-0.1
-0.1
-0.05
-0.05
-0.02
-0.01
-0.01
-0.3
-0.05
-0.02
-0.02
-0.02
-0.02
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-
-6
-Osservazioni
-
+"
+eccetto cavoli a
+testa, cavoli di
+Bruxelles, cavoli
+rapa, insalata;
+somma di ossidemeton-metile e
+demeton-S-metilesolfone, calcolato
+come ossidemetonmetile
+riferito alla preparazione pronta al
+consumo; somma di
+ossidemeton-metile,
+demeton-S-metile e
+demeton-S-metilesolfone; calcolato
+come demeton-Smetile
 riferito alla preparazione pronta al
 consumo; somma di
 ossidemeton-metile,
@@ -16867,12 +16865,14 @@ etilene
 "
 "
 
-paraoxon compreso
-"
-"
-"
-"
-"
+1
+0.75
+0.5
+0.1
+0.1
+0.1
+0.05
+0.05
 
 89
 
@@ -16894,14 +16894,72 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
-
+Oxasulfuron
+Oxifluorfen
+"
+Paclobutrazolo
+Paraquat
+"
+"
+"
+"
+Paration
+"
+"
+"
+"
+"
 Paration-metile
 
+H
+H
+H
+R
+H
+H
+H
+H
+H
+I
+I
+I
+I
+I
+I
 I
 
+semi di soia
+cipolle
+frutta
+mele
+tè
+frutta
+leguminose secche
+verdura
+semi oleaginosi
+tè
+cereali
+frutta
+leguminose secche
+verdura
+semi oleaginosi
 piselli secchi
 
+0.02
+0.01
+0.01
+0.3
+0.05
+0.02
+0.02
+0.02
+0.02
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
 0.2
 
 "
@@ -16940,20 +16998,6 @@ verdura
 
 0.02
 
-paraoxon-metil
-compreso
-"
-"
-"
-eccetto uva;
-paraoxon-metil
-compreso
-eccetto piselli;
-paraoxon-metil
-compreso
-paraoxon-metil
-compreso
-
 B
 F
 F
@@ -16961,6 +17005,26 @@ F
 0.01
 0.5
 0.5
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+
+Pencicuron
+Penconazolo
+"
+
+3
+
+"
+"
+"
+"
+"
 
 F
 F
@@ -16978,9 +17042,106 @@ peperoni
 uva
 bacche
 
+"
+"
+"
+
 F
 F
 F
+
+cucurbitacee
+frutta a nocciolo
+melanzane
+
+90
+
+4
+
+5
+
+6
+Osservazioni
+
+paraoxon compreso
+"
+"
+"
+"
+"
+paraoxon-metil
+compreso
+"
+"
+"
+eccetto uva;
+paraoxon-metil
+compreso
+eccetto piselli;
+paraoxon-metil
+compreso
+paraoxon-metil
+compreso
+
+eccetto fragole,
+ribes a grappoli,
+uva
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+Penconazolo
+"
+"
+Pendimetalin
+"
+"
+"
+"
+"
+"
+"
+"
+Permetrina
+"
+"
+Permetrina
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Petoxamide
+
 F
 F
 F
@@ -16996,13 +17157,40 @@ H
 I/V
 I
 I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I/V
+I
+I
+I
+I
+I
+I
+I
+I
+I
+H
 
-cucurbitacee
-0.1
-frutta a nocciolo
-0.1
-melanzane
-0.1
+4
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 pomodori
 0.1
 cereali
@@ -17032,165 +17220,6 @@ cereali
 erbe aromatiche fresche 2
 insalata
 2
-
-Pencicuron
-Penconazolo
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Pendimetalin
-"
-"
-"
-"
-"
-"
-"
-"
-Permetrina
-"
-"
-
-90
-
-3
-
-4
-
-0.2
-0.2
-0.2
-0.2
-0.1
-
-5
-
-6
-
-eccetto fragole,
-ribes a grappoli,
-uva
-
-altra
-
-eccetto patate
-
-altra
-eccetto mais
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-Permetrina
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Petoxamide
-"
-"
-"
-"
-"
-Picoxistrobina
-"
-"
-Pimetrozine
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I/V
-I
-I
-I
-I
-I
-I
-I
-I
-I
-H
-H
-H
-H
-H
-H
-F
-F
-F
-I
-I
-I
-I
-I
-I
-I
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
 rabarbari
 2
 sedani a gambo
@@ -17239,40 +17268,16 @@ uova
 0.05
 tè
 0.02
-cereali
-0.01
-frutta
-0.01
-leguminose secche
-0.01
-verdura
-0.01
-semi oleaginosi
-0.01
-avena
-0.2
-orzo
-0.2
-cereali
-0.05
-lamponi
-3
-more
-3
-insalata
-2
-erbe aromatiche fresche 1
-fagioli
-1
-peperoni
-1
-piselli
-1
 
 6
 Osservazioni
 
-eccetto avena, orzo
+altra
+
+eccetto patate
+
+altra
+eccetto mais
 
 91
 
@@ -17291,8 +17296,38 @@ d’applicazione
 
 3
 
+Petoxamide
+"
+"
+"
+"
+Picoxistrobina
+"
+"
+Pimetrozine
+"
+"
+"
+"
+"
+"
 Pimetrozine
 
+H
+H
+H
+H
+H
+F
+F
+F
+I
+I
+I
+I
+I
+I
+I
 I
 
 4
@@ -17339,6 +17374,35 @@ I
 I
 I
 
+cereali
+0.01
+frutta
+0.01
+leguminose secche
+0.01
+verdura
+0.01
+semi oleaginosi
+0.01
+avena
+0.2
+orzo
+0.2
+cereali
+0.05
+lamponi
+3
+more
+3
+insalata
+2
+erbe aromatiche fresche 1
+fagioli
+1
+peperoni
+1
+piselli
+1
 cucurbitacee con
 0.5
 buccia commestibile
@@ -17380,13 +17444,58 @@ verdura
 semi oleaginosi
 0.02
 
-Pinoxaden
-
 H
 
 cereali
 
+Pinoxaden
+
+92
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 0.05
+
+6
+Osservazioni
+
+eccetto avena, orzo
+
+altra
+altra
+eccetto semi di
+cotone
+determinato come
+metabolite M2
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+4
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+5
 
 Piperonilbutossido
 "
@@ -17447,49 +17556,6 @@ latte
 0.5
 0.5
 0.02
-
-92
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-altra
-altra
-eccetto semi di
-cotone
-determinato come
-metabolite M2
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
 
 Piraflufen-etile
 "
@@ -17570,21 +17636,6 @@ verdura
 "
 "
 Piridate
-"
-"
-"
-"
-"
-"
-"
-"
-Pirifenox
-"
-"
-"
-Pirimetanil
-"
-"
 
 I/V
 I/V
@@ -17593,21 +17644,6 @@ I/V
 I
 I
 H
-H
-H
-H
-H
-H
-H
-H
-H
-F
-F
-F
-F
-F
-F
-F
 
 verdura essiccata
 semi oleaginosi
@@ -17616,21 +17652,6 @@ prodotti cereali
 funghi commestibili
 latte
 porri
-cavoli ricci
-cavoli
-tè
-cereali
-frutta
-leguminose secche
-verdura
-semi oleaginosi
-bacche
-frutta a granelli
-frutta a nocciolo
-uva
-agrumi
-insalata
-lamponi
 
 1
 1
@@ -17639,21 +17660,6 @@ lamponi
 0.1
 0.02
 1
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.2
-0.2
-0.2
-0.05
-10
-10
-10
 
 6
 Osservazioni
@@ -17663,11 +17669,6 @@ guscio
 
 eccetto funghi
 commestibili
-
-eccetto cavoli ricci
-
-eccetto cavoli, porri
-eccetto uva
 
 93
 
@@ -17684,48 +17685,36 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
+Piridate
+"
+"
+"
+"
+"
+"
+"
+Pirifenox
+"
+"
+"
+Pirimetanil
+"
+"
 Pirimetanil
 "
 
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-
+H
+H
+H
+H
+H
+H
+H
+H
 F
 F
 F
 F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-
 F
 F
 F
@@ -17736,9 +17725,7 @@ F
 "
 "
 "
-"
 
-F
 F
 F
 F
@@ -17750,25 +17737,37 @@ F
 "
 "
 "
+
+F
+F
+F
+F
+F
+F
+
 "
 "
-Pirimicarb
+
+F
+F
+
 "
 "
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
 
 94
-
-F
-F
-F
-F
-F
-F/B
-F
-F
-I
-I
-I
 
 3
 
@@ -17781,6 +17780,36 @@ tolleranza limite
 mg/kg
 mg/kg
 
+cavoli ricci
+0.2
+cavoli
+0.1
+tè
+0.1
+cereali
+0.05
+frutta
+0.05
+leguminose secche
+0.05
+verdura
+0.05
+semi oleaginosi
+0.05
+bacche
+0.2
+frutta a granelli
+0.2
+frutta a nocciolo
+0.2
+uva
+0.05
+agrumi
+10
+insalata
+10
+lamponi
+10
 more
 10
 pesche (comprese le
@@ -17824,47 +17853,18 @@ cucurbitacee con
 buccia commestibile
 porri
 1
-vino
-1
-leguminose secche
-0.5
-mandorle
-0.2
-piselli freschi, senza
-0.2
-baccello
-pistacchi
-0.2
-banane
-0.1
-cipolle
-0.1
-semi oleaginosi
-0.1
-tè
-0.1
-cereali
-0.05
-frutta
-0.05
-verdura
-0.05
-bacche
-1
-frutta a granelli
-1
-frutta a nocciolo
-1
 
 6
 Osservazioni
 
+eccetto cavoli ricci
+
+eccetto cavoli, porri
+eccetto uva
+
 altre
 
 eccetto cocomeri
-
-altra
-altra
 
 817.021.23
 
@@ -17884,19 +17884,46 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Osservazioni
+Pirimetanil
+"
+"
+"
 
-Pirimicarb
-
-I
-
-verdura
+F
+F
+F
+F
 
 1
+0.5
+0.2
+0.2
 
-eccetto funghi
-commestibili,
-piselli
+"
+"
+"
+"
+"
+"
+"
+"
+Pirimicarb
+"
+"
+Pirimicarb
+
+F
+F
+F
+F
+F
+F/B
+F
+F
+I
+I
+I
+I
 
 "
 "
@@ -17912,13 +17939,6 @@ I
 I/V
 I/V
 
-0.01
-0.01
-0.01
-0.01
-5
-4
-
 "
 "
 "
@@ -17931,16 +17951,6 @@ I/V
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Procimidon
 "
 "
 
@@ -17958,17 +17968,26 @@ I
 I
 I/V
 I
-I/V
-I
-I/V
-I/V
-I
-I
-I/V
-F
-F
-F
 
+3
+
+vino
+leguminose secche
+mandorle
+piselli freschi, senza
+baccello
+pistacchi
+banane
+cipolle
+semi oleaginosi
+tè
+cereali
+frutta
+verdura
+bacche
+frutta a granelli
+frutta a nocciolo
+verdura
 cereali
 fagioli di foraggio
 funghi commestibili
@@ -17990,41 +18009,40 @@ peperoni
 pomodori
 prodotti cereali
 cetrioli
-carni
-frutta
-latte
-leguminose secche
-verdura
-semi oleaginosi
-tè
-lamponi
-fragole
-insalata
-
-"
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-3
-
-kiwi
-uva
-fagioli freschi, con
-baccello
-frutta a nocciolo
 
 4
 
+0.2
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+1
+1
+1
+1
+
 5
 
+6
+Osservazioni
+
+altra
+altra
+
+eccetto funghi
+commestibili,
+piselli
+
+0.01
+0.01
+0.01
+0.01
+5
+4
 2
 2
 2
@@ -18039,35 +18057,8 @@ frutta a nocciolo
 1
 0.5
 0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-
-6
 
 eccetto mandarini
-
-altra
-
-altra
-
-10
-5
-5
-
-eccetto indivia
-Witloof
-
-5
-5
-2
-2
-
-eccetto ciliege
 
 95
 
@@ -18084,11 +18075,85 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-3
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
 
+Pirimifos-metile
+"
+"
+"
+"
+"
+"
 Procimidon
 "
 "
+
+I/V
+I
+I/V
+I/V
+I
+I
+I/V
+F
+F
+F
+
+carni
+frutta
+latte
+leguminose secche
+verdura
+semi oleaginosi
+tè
+lamponi
+fragole
+insalata
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+
+F
+F
+F
+
+0.2
+0.2
+0.2
+0.1
+0.05
+0.05
+
+0.02
+0.02
+0.02
+
+"
+"
+"
+
+3
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
 "
 "
 "
@@ -18100,34 +18165,12 @@ F
 F
 F
 F
-F
 
-4
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
+kiwi
+uva
+fagioli freschi, con
+baccello
+frutta a nocciolo
 indivia Witloof
 melanzane
 peperoni
@@ -18148,70 +18191,20 @@ tè
 frutta con guscio
 semi oleaginosi
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+"
+"
+"
+
 F
 F
 F
 
 cereali
-0.02
 frutta
-0.02
 leguminose secche
-0.02
-verdura
-0.02
-agrumi
-ananas
-5
-avocadi
-5
-erbe aromatiche fresche
-insalata
-manghi
-5
-papaie
-5
-scalogni
-funghi coltivati
-2
-avena
-1
-orzo
-1
-riso
-1
-aglio
-0.5
-frumento
-0.5
 
 "
-"
-"
-"
-Procloraz
-"
-"
-"
-"
-"
-"
-"
+Procimidon
 "
 "
 "
@@ -18221,20 +18214,44 @@ Procloraz
 
 96
 
-5
+F
+F
+F
+F
+F
+F
+F
+F
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+4
+
+5
 
 6
 Osservazioni
 
+altra
+
+altra
+
+10
+5
+5
+
+eccetto indivia
+Witloof
+
+5
+5
 2
 2
 2
 2
+2
+2
+
+eccetto ciliege
+
 1
 1
 1
@@ -18245,26 +18262,12 @@ Osservazioni
 
 con guscio
 
-0.2
-0.2
-0.2
-0.1
-0.05
-0.05
-
 eccetto semi di
 colza, semi di
 girasole, semi di
 soia
 altra
 eccetto piselli
-altra
-10
-
-5
-5
-
-5
 
 817.021.23
 
@@ -18279,11 +18282,25 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+3
 
+4
+
+Procimidon
+Procloraz
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Procloraz
 "
 "
@@ -18310,34 +18327,74 @@ F
 F
 F
 F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 R
 
-segale
-semi di colza
-semi di girasole
-semi di lino
-triticale
-piselli
-frutta a granelli
-frutta a nocciolo
-frutta con guscio
-cereali
-frutta
 verdura
-frutta a granelli
-
+0.02
+agrumi
+ananas
+5
+avocadi
+5
+erbe aromatiche fresche
+insalata
+manghi
+5
+papaie
+5
+scalogni
+funghi coltivati
+2
+avena
+1
+orzo
+1
+riso
+1
+aglio
 0.5
+frumento
 0.5
+segale
 0.5
+semi di colza
 0.5
+semi di girasole
 0.5
+semi di lino
+0.5
+triticale
+0.5
+piselli
 0.3
+frutta a granelli
 0.2
+frutta a nocciolo
 0.2
+frutta con guscio
 0.1
+cereali
 0.05
+frutta
 0.05
+verdura
 0.05
+frutta a granelli
 0.05
 
 Proesadione-calcio
@@ -18354,9 +18411,6 @@ Propamocarb
 "
 "
 "
-"
-"
-"
 
 H
 F
@@ -18364,29 +18418,159 @@ F
 F
 F
 F
+
+cereali
+tè
+derrate alimentari
+vegetali
+verdura
+spinaci
+insalata
+cipolline verdi
+porri
+broccoli
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+0.2
+0.1
+0.05
+
+6
+Osservazioni
+
+altra
+10
+
+5
+5
+
+5
+
+altri
+altra
+altra
+proesadione e
+relativi sali espressi
+come proesadione
+
+eccetto tè
+
+0.05
+30
+15
+5
+5
+2
+
+97
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Propamocarb
+"
+"
+
 F
 F
 F
 
-cereali
-0.2
-tè
-0.1
-derrate alimentari
-0.05
-vegetali
-verdura
-0.05
-spinaci
-30
-insalata
-15
-cipolline verdi
-5
-porri
-5
-broccoli
-2
+"
+"
+
+F
+F
+
+"
+"
+Propaquizafop
+"
+"
+
+F
+F
+H
+H
+H
+
+"
+"
+"
+Propaquizafop
+"
+Propargite
+"
+"
+"
+"
+"
+Propetamfos
+"
+Propiconazolo
+"
+"
+"
+"
+
+H
+H
+H
+H
+H
+A
+A
+A
+A
+A
+A
+I/V
+I
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+98
+
+3
+
+4
+
 cavolfiori
 2
 cavoli cappucci
@@ -18415,119 +18599,6 @@ frutta a nocciolo
 0.05
 verdura
 0.05
-
-"
-"
-"
-"
-Propaquizafop
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-H
-H
-H
-H
-H
-H
-
-3
-
-4
-
-5
-
-6
-Osservazioni
-
-altri
-altra
-altra
-proesadione e
-relativi sali espressi
-come proesadione
-
-eccetto tè
-
-altra
-
-eccetto spinaci
-
-97
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Propaquizafop
-"
-Propargite
-"
-"
-"
-"
-"
-Propetamfos
-"
-Propiconazolo
-"
-"
-"
-"
-
-H
-H
-A
-A
-A
-A
-A
-A
-I/V
-I
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-3
-
-4
-
 semi di colza
 0.05
 semi di girasole
@@ -18564,18 +18635,68 @@ porri
 0.1
 semi oleaginosi
 0.1
-
-F
-F
-
 tè
 barbabietole da
 zucchero
 cereali
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+6
+Osservazioni
+
+altra
+
+eccetto spinaci
+
+eccetto uva
+
+0.1
+
+eccetto semi di
+arachide
+
+0.1
+0.05
+0.05
+
+eccetto avena, orzo
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Propiconazolo
+
+F
+
 frutta
 
 0.05
-0.05
+
+eccetto albicocche,
+banane, pesche
 
 "
 "
@@ -18603,7 +18724,9 @@ cetrioli
 "
 "
 "
+"
 
+F
 F
 F
 F
@@ -18625,6 +18748,7 @@ frutta a granelli
 olive
 sedani rapa
 patate
+semi oleaginosi
 
 2
 1
@@ -18636,74 +18760,6 @@ patate
 0.3
 0.3
 0.2
-
-98
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-eccetto uva
-
-0.1
-
-eccetto semi di
-arachide
-
-0.1
-0.05
-eccetto avena, orzo
-eccetto albicocche,
-banane, pesche
-eccetto porri
-espresso in propilenediammina
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Propineb
-
-F
-
-semi oleaginosi
-
 0.1
 
 "
@@ -18758,23 +18814,8 @@ alimenti di proseguimento
 
 0.006
 
-espresso in propilenediammina
-"
-"
-altra; espresso in
-propilenediammina
-espresso in propilenediammina
-altra; espresso in
-propilenediammina
-riferito alla preparazione pronta al
-consumo; somma di
-propineb e
-propilentiourea
-"
-
 "
 Propizamide
-"
 "
 "
 "
@@ -18790,7 +18831,41 @@ H
 H
 H
 H
-H
+
+3
+
+4
+
+5
+
+6
+
+eccetto porri
+espresso in propilenediammina
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+espresso in propilenediammina
+"
+"
+altra; espresso in
+propilenediammina
+espresso in propilenediammina
+altra; espresso in
+propilenediammina
+riferito alla preparazione pronta al
+consumo; somma di
+propineb e
+propilentiourea
+"
+v. ditiocarbammati
 
 erbe aromatiche fresche 1
 insalata
@@ -18805,77 +18880,6 @@ frutta
 0.02
 leguminose secche
 0.02
-verdura
-0.02
-
-Propoxicarbazonasodio
-"
-"
-"
-"
-"
-Propoxur
-"
-"
-"
-"
-"
-"
-
-H
-
-tè
-
-0.05
-
-H
-H
-H
-H
-H
-I
-I
-I
-I
-I
-I
-I
-
-cereali
-frutta
-leguminose secche
-verdura
-semi oleaginosi
-porri
-broccoli
-cavolfiori
-cavoli a testa
-limette
-limoni
-mandarini
-
-0.02
-0.02
-0.02
-0.02
-0.02
-1
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-
-5
-
-6
-
-v. ditiocarbammati
-
-eccetto erbe
-aromatiche fresche,
-insalata
 
 99
 
@@ -18892,15 +18896,76 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
+3
+
+4
+
 Valore di Valore
 tolleranza limite
 mg/kg
 mg/kg
 
+Osservazioni
+
+Propizamide
+
+H
+
+verdura
+
+0.02
+
+eccetto erbe
+aromatiche fresche,
+insalata
+
+Propoxicarbazonasodio
+"
+"
+"
+"
+"
+Propoxur
+"
+"
+"
+"
+"
+"
 Propoxur
 
+H
+
+tè
+
+0.05
+
+H
+H
+H
+H
+H
+I
+I
+I
+I
+I
+I
+I
 I
 
+0.02
+0.02
+0.02
+0.02
+0.02
+1
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
 0.2
 
 "
@@ -18913,6 +18978,18 @@ I
 I/V
 I
 
+cereali
+frutta
+leguminose secche
+verdura
+semi oleaginosi
+porri
+broccoli
+cavolfiori
+cavoli a testa
+limette
+limoni
+mandarini
 ribes a grappoli (rosso,
 nero e bianco)
 uva spina
@@ -18939,7 +19016,6 @@ H
 H
 H
 H
-F/B
 
 latte
 uva
@@ -18952,7 +19028,6 @@ leguminose secche
 cereali
 frutta
 verdura
-orzo
 
 0.005
 0.3
@@ -18965,6 +19040,66 @@ orzo
 0.02
 0.02
 0.02
+
+"
+Proquinazid
+"
+Prosulfocarb
+"
+Prosulfuron
+"
+"
+"
+"
+"
+
+100
+
+0.2
+0.1
+0.05
+0.05
+
+5
+
+6
+
+eccetto limette,
+limoni, mandarini,
+ribes a grappoli,
+uva spina
+eccetto broccoli,
+cavolfiori, cavoli a
+testa, porri
+
+eccetto mais
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Protioconazolo
+
+F/B
+
+orzo
+
 0.02
 
 F/B
@@ -18977,6 +19112,19 @@ F/B
 F/B
 F/B
 F/B
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 F
 F
 F
@@ -19009,181 +19157,6 @@ porri
 0.5
 avena
 0.3
-
-"
-Proquinazid
-"
-Prosulfocarb
-"
-Prosulfuron
-"
-"
-"
-"
-"
-Protioconazolo
-"
-"
-"
-"
-"
-Pyraclostrobine
-"
-"
-"
-"
-"
-"
-"
-"
-
-100
-
-3
-
-4
-
-5
-
-0.2
-0.1
-0.05
-0.05
-
-6
-Osservazioni
-
-eccetto limette,
-limoni, mandarini,
-ribes a grappoli,
-uva spina
-eccetto broccoli,
-cavolfiori, cavoli a
-testa, porri
-
-eccetto mais
-
-determinato come
-Protioconazolodesthio
-determinato come
-Protioconazolodesthio
-"
-"
-"
-"
-2
-2
-2
-1
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Pyraclostrobine
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-Quassina
-"
-"
-
-F
-F
-F
-F
-I
-I
-I
-
-Quinalfos
-"
-
-I/A
-I/A
-
-Quinoxifen
-"
-"
-
-F
-F
-F
-
-"
-
-F
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
 frutta a granelli
 0.3
 leguminose secche
@@ -19226,6 +19199,178 @@ prugne (prugnole
 comprese)
 segale
 0.1
+
+determinato come
+Protioconazolodesthio
+determinato come
+Protioconazolodesthio
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+Pyraclostrobine
+"
+"
+"
+"
+"
+"
+"
+"
+Pyraclostrobine
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+3
+
+4
+
+5
+
+6
+
+2
+2
+2
+1
+
+101
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Pyraclostrobine
+"
+
+F
+F
+
+"
+"
+"
+"
+Quassina
+"
+"
+
+F
+F
+F
+F
+I
+I
+I
+
+Quinalfos
+"
+
+I/A
+I/A
+
+Quinoxifen
+"
+"
+
+F
+F
+F
+
+"
+Quinoxifen
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+102
+
+3
+
+4
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 triticale
 0.1
 barbabietole da
@@ -19259,73 +19404,6 @@ ribes a grappoli (rosso, 2
 nero e bianco)
 uva spina
 2
-
-6
-Osservazioni
-
-altri
-altra
-altra
-
-eccetto tè
-
-101
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-Quinoxifen
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-4
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-
 uva
 1
 carciofi
@@ -19361,6 +19439,43 @@ leguminose secche
 0.02
 verdura
 0.02
+
+6
+Osservazioni
+
+altri
+altra
+altra
+
+eccetto tè
+
+eccetto avena, orzo
+altra
+eccetto cucurbitacee
+con buccia non
+commestibile
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Quintozene
 
 F
 
@@ -19404,25 +19519,6 @@ semi oleaginosi
 
 0.02
 
-Quintozene
-
-102
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-eccetto avena, orzo
-altra
-eccetto cucurbitacee
-con buccia non
-commestibile
 somma di
 quintozene e di
 pentacloroanilina,
@@ -19447,28 +19543,6 @@ quintozene e di
 pentacloroanilina,
 espressa come
 quintozene
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
 
 Quizalofop-etile
 
@@ -19524,23 +19598,79 @@ frutta con guscio
 
 0.2
 
-"
-"
-"
-
-I
 I
 I
 
 semi oleaginosi
 tè
-frutta
 
 0.2
 0.2
-0.1
 
 "
+"
+
+3
+
+4
+
+0.05
+0.05
+0.05
+0.05
+0.05
+15
+15
+15
+15
+15
+140
+
+5
+
+6
+
+come Cu
+"
+"
+"
+"
+trattamento in
+superficie
+somma di tutti gli
+isomeri
+"
+"
+
+103
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Resmethrin
+
+I
+
+frutta
+
+0.1
 
 I
 
@@ -19580,6 +19710,13 @@ semi oleaginosi
 0.05
 0.05
 
+eccetto frutta con
+guscio; somma di
+tutti gli isomeri
+somma di tutti gli
+isomeri
+"
+
 Rotenone
 "
 "
@@ -19596,15 +19733,6 @@ H
 H
 H
 
-bacche
-frutta a granelli
-frutta a nocciolo
-verdura
-fragole
-verdura
-barbabietole da
-zucchero
-
 0.04
 0.04
 0.04
@@ -19612,63 +19740,6 @@ zucchero
 0.2
 0.2
 0.05
-
-0.05
-0.05
-0.05
-0.05
-0.05
-15
-15
-15
-15
-15
-140
-
-5
-
-6
-Osservazioni
-
-come Cu
-"
-"
-"
-"
-trattamento in
-superficie
-somma di tutti gli
-isomeri
-"
-"
-eccetto frutta con
-guscio; somma di
-tutti gli isomeri
-somma di tutti gli
-isomeri
-"
-
-eccetto patate
-
-103
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
 
 Setossidim
 Siltiofam
@@ -19688,24 +19759,6 @@ Spinosad
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-Spirodiclofen
-"
-"
-Spiroxamina
-"
-"
-"
-"
-Sulcotrione
-Sulfosate (Glifosatetrimesio)
 
 H
 F/B
@@ -19725,25 +19778,15 @@ I
 I
 I
 I
-I
-I
-I
-I
-I
-I
-I
-I
-A
-A
-A
-F
-F
-F
-F
-F
-H
-H
 
+bacche
+frutta a granelli
+frutta a nocciolo
+verdura
+fragole
+verdura
+barbabietole da
+zucchero
 patate
 cereali
 asparagi
@@ -19762,40 +19805,8 @@ erba cipollina
 porri
 aglio
 cipolle
-frutta a granelli
-uva
-frumento
-lamponi
-patate
-segale
-semi di colza
-triticale
-fragole
-frutta a granelli
-uva
-uva
-vino
-avena
-orzo
-cereali
-mais
 
-0.05
-0.05
-0.1
-0.1
-0.05
-0.05
-0.05
-
-Sulfosulfuron
 "
-
-H
-H
-
-semi oleaginosi
-tè
 
 104
 
@@ -19805,9 +19816,15 @@ tè
 
 5
 
-6
-Osservazioni
+eccetto patate
 
+0.05
+0.05
+0.1
+0.1
+0.05
+0.05
+0.05
 10
 1
 1
@@ -19819,31 +19836,8 @@ Osservazioni
 0.2
 0.1
 0.1
-0.1
-0.1
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.3
-0.1
-0.1
-1
-1
-0.3
-0.3
-0.05
-0.05
 
-eccetto avena, orzo
-v.
-Triméthylsulfonium
--cation e Glifosate
-
-0.1
-0.1
+6
 
 817.021.23
 
@@ -19863,7 +19857,65 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Spinosad
+"
+"
+"
+"
+"
+"
+"
+Spirodiclofen
+"
+"
+Spiroxamina
+"
+"
+"
+"
+Streptomicina
+Sulcotrione
+Sulfosate (Glifosatetrimesio)
+
+I
+I
+I
+I
+I
+I
+I
+I
+A
+A
+A
+F
+F
+F
+F
+F
+
+0.1
+0.1
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+0.3
+0.1
+0.1
+1
+1
+0.3
+0.3
+0.05
+0.01
+0.05
+
 Sulfosulfuron
+"
+"
 "
 "
 "
@@ -19877,12 +19929,16 @@ H
 H
 H
 H
+H
+H
 I
 F
 F
 F
 F
 
+semi oleaginosi
+tè
 cereali
 frutta
 leguminose secche
@@ -19893,15 +19949,33 @@ uva
 carote
 cavoli
 
+0.1
+0.1
 0.05
 0.05
 0.05
 0.05
 
+"
+"
+"
+"
+"
+
 F
 F
 F
 F
+F
+
+0.5
+0.3
+0.3
+0.2
+0.1
+
+"
+
 F
 
 ciliege
@@ -19911,87 +19985,30 @@ orzo
 fagioli freschi, con
 baccello
 cereali
-lamponi
-more
-semi di colza
-semi di lino
-insalata
-spinaci
-cavoli
-frutta a granelli
-uva
-vino
-fragole
-frutta a granelli
-frutta a nocciolo
-uva
-bacche
-tè
-derrate alimentari
-vegetali
 
-0.5
-0.3
-0.3
-0.2
-0.1
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Tebufenozide
-"
-"
-"
-"
-"
-Tebufenpirad
-"
-"
-"
-"
-Tecnazene
-"
-
-F
-F
-F
-F
-F
-I
-I
-I
-I
-I
-I
-A
-A
-A
-A
-A
-F/R
-F/R
-
-Tecorame
-Teflubenzuron
-"
-"
-"
-
-F
-I
-I
-I
-I
+H
+H
 
 3
+
+frutta a granelli
+uva
+frumento
+lamponi
+patate
+segale
+semi di colza
+triticale
+fragole
+frutta a granelli
+uva
+uva
+vino
+avena
+orzo
+cereali
+miele
+mais
 
 4
 
@@ -20000,49 +20017,24 @@ I
 6
 Osservazioni
 
+eccetto avena, orzo
+
+v.
+Triméthylsulfonium
+-cation e Glifosate
+
 0.2
 1
 1
 0.5
 0.5
 
-0.05
-0.05
-0.05
-0.05
-0.05
-1
-1
-0.5
-0.3
-0.3
-0.1
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
 0.05
 
 eccetto cavoli a
 foglia
 
 eccetto orzo
-
-eccetto fragole, uva
-eccetto tè
-v. ditiocarbammati
-
-melanzane
-pomodori
-cetrioli
-frutta a granelli
-
-1
-1
-0.3
-0.3
 
 105
 
@@ -20064,7 +20056,85 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Tebuconazolo
+"
+"
+"
+Tebufenozide
+"
+"
+"
+"
+"
+Tebufenpirad
+"
+"
+"
+"
+Tecnazene
+"
+
+F
+F
+F
+F
+I
+I
+I
+I
+I
+I
+A
+A
+A
+A
+A
+F/R
+F/R
+
+lamponi
+more
+semi di colza
+semi di lino
+insalata
+spinaci
+cavoli
+frutta a granelli
+uva
+vino
+fragole
+frutta a granelli
+frutta a nocciolo
+uva
+bacche
+tè
+derrate alimentari
+vegetali
+
+0.05
+0.05
+0.05
+0.05
+1
+1
+0.5
+0.3
+0.3
+0.1
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+0.05
+
+Tecorame
 Teflubenzuron
+"
+"
+Teflubenzuron
+"
 "
 "
 "
@@ -20075,6 +20145,11 @@ Tepraloxidim
 "
 "
 
+F
+I
+I
+I
+I
 I
 I
 I
@@ -20086,6 +20161,10 @@ H
 H
 H
 
+melanzane
+pomodori
+cetrioli
+frutta a granelli
 frutta a nocciolo
 uva
 cavoli
@@ -20097,6 +20176,10 @@ semi di colza
 carote
 cavoli
 
+1
+1
+0.3
+0.3
 0.3
 0.3
 0.05
@@ -20108,61 +20191,96 @@ cavoli
 0.5
 0.5
 
-"
-"
-"
-"
-
-H
-H
-H
-H
-
-0.5
-0.5
-0.5
-0.5
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-H
-H
-
-"
-
-H
-
-Terbacil
-"
-"
-"
-Terbufos
-
-H
-H
-H
-H
-I
-
 fagioli
 pastinaca
 patate
 piselli freschi, con
 baccello
 scorzonere
+
+0.5
+0.5
+0.5
+0.5
+
+"
+"
+"
+"
+
+H
+H
+H
+H
+
+"
+
+H
+
+106
+
+3
+
+4
+
+5
+
+6
+Osservazioni
+
+eccetto fragole, uva
+eccetto tè
+v. ditiocarbammati
+
+0.5
+
+eccetto cavoli a
+foglia
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+3
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Tepraloxidim
+"
+"
+"
+"
+"
+"
+
+H
+H
+H
+H
+H
+H
+H
+
+0.5
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+
 topinambur
 verdura a bulbo
 porri
@@ -20180,40 +20298,29 @@ frutta a nocciolo
 barbabietole da
 zucchero
 
-"
-"
-
-I
-I
-
-106
-
-3
-
 4
 
-5
+"
 
-6
-Osservazioni
+H
 
-eccetto cavoli a
-foglia
+Terbacil
+"
+"
+"
+Terbufos
 
-0.5
-0.5
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.02
-0.02
-0.02
-0.02
-0.05
+H
+H
+H
+H
+I
+
+"
+Terbufos
+
+I
+I
 
 mais
 0.05
@@ -20222,38 +20329,36 @@ cereali e altri alimenti
 destinati ai lattanti e ai
 bambini
 
-0.003
-
-O-analogo,
-solfossido e solfone
-compresi, calcolato
-come terbufos
 "
-riferito alla preparazione pronta al
-consumo; O-analogo, solfossido e
-solfone compresi,
-calcolato come
-terbufos
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Terbufos
 
 I
 
 alimenti per lattanti e
 alimenti di proseguimento
+
+H
+H
+H
+H
+H
+H
+H
+H
+H
+I
+I
+
+cereali
+fagioli di foraggio
+frutta a granelli
+patate
+uva
+mais
+cereali
+fagioli di foraggio
+patate
+bacche
+frutta a granelli
 
 Terbutilazina
 "
@@ -20266,7 +20371,75 @@ Terbutrina
 "
 Tetraclorvinfos
 "
+
+5
+
+6
+Osservazioni
+
+0.1
+0.02
+0.02
+0.02
+0.02
+0.05
+
+0.003
+
+0.003
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+1
+1
+
+O-analogo,
+solfossido e solfone
+compresi, calcolato
+come terbufos
 "
+riferito alla preparazione pronta al
+consumo; O-analogo, solfossido e
+solfone compresi,
+calcolato come
+terbufos
+riferito alla preparazione pronta al
+consumo; O-analogo, solfossido e
+solfone compresi,
+calcolato come
+terbufos
+eccetto mais
+
+eccetto uva
+
+107
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Tetraclorvinfos
 "
 "
 "
@@ -20281,17 +20454,6 @@ Thiamethoxam
 "
 "
 
-H
-H
-H
-H
-H
-H
-H
-H
-H
-I
-I
 I
 I
 I
@@ -20307,17 +20469,6 @@ I
 I
 I
 
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-1
-1
 1
 0.5
 0.05
@@ -20336,7 +20487,7 @@ I
 "
 "
 Tiabendazolo
-"
+Tiabendazolo
 "
 "
 
@@ -20347,17 +20498,6 @@ F/V
 F/V
 F/V
 
-cereali
-fagioli di foraggio
-frutta a granelli
-patate
-uva
-mais
-cereali
-fagioli di foraggio
-patate
-bacche
-frutta a granelli
 frutta a nocciolo
 uva
 cavoli
@@ -20381,102 +20521,23 @@ manioca
 patate
 
 F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
+F/V
 
 patate dolci
-
-15
-
-"
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-0.003
-
-6
-Osservazioni
-
-riferito alla preparazione pronta al
-consumo; O-analogo, solfossido e
-solfone compresi,
-calcolato come
-terbufos
-eccetto mais
-
-eccetto uva
-
-0.02
-0.02
-15
-15
-15
-15
-
-eccetto patate
-precoci
-
-107
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Tiabendazolo
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-F/V
-
 funghi coltivati
 papaie
 agrumi
@@ -20492,8 +20553,42 @@ bacche
 cereali
 frutta a nocciolo
 leguminose secche
-verdura
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+108
+
+3
+
+4
+
+5
+
+6
+Osservazioni
+
+0.02
+0.02
+15
+15
+15
+15
+15
 10
 10
 5
@@ -20509,7 +20604,43 @@ verdura
 0.05
 0.05
 0.05
+
+eccetto patate
+precoci
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Tiabendazolo
+
+F/V
+
+verdura
+
 0.05
+
+eccetto broccoli,
+funghi coltivati,
+igname, indivia
+Witloof, manioca,
+patate
 
 "
 Tiacloprid
@@ -20575,79 +20706,7 @@ prugne (prugnole
 comprese)
 semi oleaginosi
 
-108
-
-3
-
-4
-
-5
-
-6
-Osservazioni
-
-eccetto broccoli,
-funghi coltivati,
-igname, indivia
-Witloof, manioca,
-patate
-3
-2
-1
-
-eccetto bacche
-selvatiche, fragole,
-uva
-
-1
-1
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.1
 0.05
-
-eccetto prugne
-
-eccetto semi di
-colza
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Tiacloprid
-"
-"
-"
-"
-Tifensulfuron-metile
-"
-"
-"
-"
-"
-Tiociclamidrogenoossalato
 
 I
 I
@@ -20688,8 +20747,88 @@ cavoli
 0.05
 0.3
 
+I
+
+cetrioli
+
+0.3
+
 "
 "
+"
+"
+"
+Tifensulfuron-metile
+"
+"
+"
+"
+"
+Tiociclamidrogenoossalato
+"
+
+3
+
+4
+
+5
+
+3
+2
+1
+
+6
+
+eccetto bacche
+selvatiche, fragole,
+uva
+
+1
+1
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.3
+0.2
+0.2
+0.1
+
+eccetto prugne
+
+eccetto semi di
+colza
+
+altra
+altra
+
+somma di tiociclamidrogenoossala
+to e nereistossina
+"
+
+109
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Tiociclamidrogenoossalato
 "
 "
 "
@@ -20705,7 +20844,11 @@ Tiofanato-metile
 "
 
 I
-I
+
+verdura a foglia
+
+0.3
+
 I
 I
 I
@@ -20720,8 +20863,6 @@ F
 F
 F
 
-cetrioli
-verdura a foglia
 pomodori
 porri
 bacche
@@ -20733,8 +20874,6 @@ semi di colza
 
 0.3
 0.3
-0.3
-0.3
 0.02
 0.02
 0.02
@@ -20759,32 +20898,42 @@ F
 F
 F
 F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Tiram
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+110
 
 3
 
 4
-
-5
-
-6
-Osservazioni
-
-altra
-altra
-
-somma di tiociclamidrogenoossala
-to e nereistossina
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-v. Metomil
 
 uve da vino
 3
@@ -20813,12 +20962,57 @@ cucurbitacee con
 0.3
 buccia non
 commestibile
+orzo
+0.3
+prugne (prugnole
+0.3
+comprese)
+semi di soia
+0.3
+frutta con guscio
+0.2
+frutta
+0.1
+leguminose secche
+0.1
+verdura
+0.1
+semi oleaginosi
+0.1
+frumento
+0.05
+segale
+0.05
+triticale
+0.05
+fragole
+10
+mele
+5
 
-109
+5
+
+6
+Osservazioni
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+v. Metomil
+
+altra
+altra
+eccetto semi di soia
 
 817.021.23
 
-Derrate alimentari e oggetti d'uso
+Sostanze estranee e componenti presenti negli alimenti
 
 1
 
@@ -20829,39 +21023,11 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
-Tiofanato-metile
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
 Tiram
 "
 "
 "
-"
-"
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 F
 F
 F
@@ -20891,55 +21057,40 @@ Tolilfluanide
 "
 "
 "
+"
 
-110
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+Topramezon
+Tralcossidim
+Triadimefon
+Triadimenol
 
 3
 
 4
 
-orzo
-0.3
-prugne (prugnole
-0.3
-comprese)
-semi di soia
-0.3
-frutta con guscio
-0.2
-frutta
-0.1
-leguminose secche
-0.1
-verdura
-0.1
-semi oleaginosi
-0.1
-frumento
-0.05
-segale
-0.05
-triticale
-0.05
-fragole
-10
-mele
 5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 pere
 5
 albicocche
@@ -20977,76 +21128,16 @@ ciliege
 frutta a granelli
 pomodori
 insalata
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-3
-2
-2
-2
-2
-1
-
-6
-Osservazioni
-
-altra
-altra
-eccetto semi di soia
-
-altra
-altra
-v. ditiocarbammati
-eccetto fragole
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-
-6
-Osservazioni
-
-Tolilfluanide
-
-F
-
 vino
 
+5
+3
+2
+2
+2
+2
 1
-
-N,N-dimetil-N’-ptolylsulfamid
-(DMST) compreso
-
-Topramezon
-Tralcossidim
-Triadimefon
-Triadimenol
+1
 
 H
 H
@@ -21085,9 +21176,7 @@ F
 1
 
 "
-"
 
-F
 F
 
 uva
@@ -21098,9 +21187,60 @@ mirtilli rossi
 ribes a grappoli (rosso,
 nero e bianco)
 uva spina
-cipolle
 
 1
+
+6
+Osservazioni
+
+altra
+altra
+v. ditiocarbammati
+eccetto fragole
+
+N,N-dimetil-N’-ptolylsulfamid
+(DMST) compreso
+
+v. triadimenolo
+somma di
+triadimefon e
+triadimenol
+"
+"
+"
+"
+"
+"
+"
+
+111
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Triadimenol
+
+F
+
+cipolle
+
 0.5
 
 "
@@ -21179,17 +21319,22 @@ frutta
 
 0.1
 
-v. triadimenolo
-somma di
-triadimefon e
-triadimenol
 "
+
+F
+
+leguminose secche
+
+0.1
+
 "
-"
-"
-"
-"
-"
+
+F
+
+verdura
+
+0.1
+
 eccetto cipolline
 verdi; somma di
 triadimefon e
@@ -21216,43 +21361,6 @@ triadimenol
 altra; somma di
 triadimefon e
 triadimenol
-
-111
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Triadimenol
-
-F
-
-leguminose secche
-
-0.1
-
-F
-
-verdura
-
-0.1
-
 somma di
 triadimefon e
 triadimenol
@@ -21290,6 +21398,131 @@ I
 piselli
 barbabietole da
 zucchero
+
+0.1
+0.05
+
+Triasulfuron
+"
+"
+"
+"
+"
+Triazamate
+"
+"
+
+112
+
+3
+
+4
+
+5
+
+6
+
+acido libero
+compreso
+"
+"
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Triazamate
+"
+Triazofos
+"
+"
+"
+"
+"
+Triazoxide
+Tribenuron-metile
+"
+"
+"
+"
+"
+Triclorfon
+"
+"
+Triclorfon
+
+I
+I
+I
+I
+I
+I
+I
+I
+F/B
+H
+H
+H
+H
+H
+H
+I
+I
+I
+I
+
+0.05
+0.05
+0.02
+0.02
+0.01
+0.01
+0.01
+0.01
+0.02
+0.02
+0.01
+0.01
+0.01
+0.01
+0.01
+0.5
+0.5
+0.1
+0.05
+
+"
+Tridemorfo
+"
+"
+"
+"
+"
+"
+
+I
+F
+F
+F
+F
+F
+F
+F
+
 frutta a granelli
 semi di girasole
 cereali
@@ -21314,160 +21547,10 @@ latte
 tè
 avena
 orzo
-
-0.1
-0.05
-
-"
-Triasulfuron
-"
-"
-"
-"
-"
-Triazamate
-"
-"
-"
-"
-Triazofos
-"
-"
-"
-"
-"
-Triazoxide
-Tribenuron-metile
-"
-"
-"
-"
-"
-Triclorfon
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-F/B
-H
-H
-H
-H
-H
-H
-I
-I
-I
-I
-
-"
-Tridemorfo
-"
-"
-
-I
-F
-F
-F
-
-112
-
-3
-
-4
-
-5
-
-acido libero
-compreso
-"
-"
-
-0.05
-0.05
-0.02
-0.02
-0.01
-0.01
-0.01
-0.01
-0.02
-0.02
-0.01
-0.01
-0.01
-0.01
-0.01
-0.5
-0.5
-0.1
-0.05
-
-"
-"
-
-eccetto mais
-
-eccetto patate
-
-0.05
-20
-0.2
-0.2
-
-6
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-
-Tridemorfo
-"
-Tridemorfo
-"
-
-F
-F
-F
-F
-
 frutta con guscio
 semi oleaginosi
 cereali
 frutta
-
-0.1
-0.1
-0.05
-0.05
 
 "
 "
@@ -21489,76 +21572,169 @@ bacche
 5
 2
 
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
 F
 F
 F
 F
 
 insalata
-2
 albicocche
-1
 ciliege
-1
 papaie
+
+2
 1
+1
+1
+
+"
+"
+"
+"
+
+3
+
+4
+
+5
+
+6
+Osservazioni
+
+"
+"
+
+eccetto mais
+
+eccetto patate
+
+0.05
+20
+0.2
+0.2
+0.1
+0.1
+0.05
+0.05
+
+altri
+eccetto frutta con
+guscio
+
+eccetto fragole,
+ribes a grappoli,
+uva, uva spina
+
+113
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Trifloxystrobin
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+Triflumizolo
+"
+"
+Triflumuron
+"
+"
+
+114
+
+F
+F
+F
+F
+F
+I
+I
+I
+
+3
+
+4
+
+5
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
 pesche (comprese le
 1
 nettarine e ibridi simili)
@@ -21606,27 +21782,44 @@ banane
 0.05
 frumento
 0.05
+segale
+0.05
+semi oleaginosi
+0.05
+tè
+0.05
+triticale
+0.05
+barbabietole da
+0.02
+zucchero
+barbabietole rosse
+0.02
+cipolle
+0.02
+uva
+0.1
+frutta a granelli
+0.05
+frutta a nocciolo
+0.05
+carni
+0.01
+latte
+0.01
+uova
+0.01
 
 6
 Osservazioni
-
-altri
-eccetto frutta con
-guscio
-
-eccetto fragole,
-ribes a grappoli,
-uva, uva spina
 
 altra
 
 eccetto meloni
 
-113
-
 817.021.23
 
-Derrate alimentari e oggetti d'uso
+Sostanze estranee e componenti presenti negli alimenti
 
 1
 
@@ -21642,32 +21835,6 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Trifloxystrobin
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0.05
-0.05
-0.05
-0.05
-0.02
-
-"
-"
-Triflumizolo
-"
-"
-Triflumuron
-"
-"
 Trifluralina
 "
 "
@@ -21676,14 +21843,6 @@ Trifluralina
 Triflusulfuron
 "
 
-F
-F
-F
-F
-F
-I
-I
-I
 H
 H
 H
@@ -21691,6 +21850,14 @@ H
 H
 H
 H
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.01
 
 Triforine
 "
@@ -21710,13 +21877,15 @@ F
 "
 "
 "
+Triforine
 "
 "
 "
 "
 "
 "
-"
+Trimethyl-sulfonium,
+catione
 
 F
 F
@@ -21729,25 +21898,10 @@ F
 F
 F
 F
-
-114
+H
 
 3
 
-segale
-semi oleaginosi
-tè
-triticale
-barbabietole da
-zucchero
-barbabietole rosse
-cipolle
-uva
-frutta a granelli
-frutta a nocciolo
-carni
-latte
-uova
 cavoli
 cereali
 piselli
@@ -21774,32 +21928,19 @@ frutta
 leguminose secche
 verdura
 semi oleaginosi
+funghi commestibili
+selvatici
 
 4
+
+2
+2
+2
 
 5
 
 6
 Osservazioni
-
-0.02
-0.02
-0.1
-0.05
-0.05
-0.01
-0.01
-0.01
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.01
-2
-2
-2
 
 eccetto prugne
 
@@ -21816,38 +21957,6 @@ eccetto prugne
 0.05
 0.05
 0.05
-
-altra
-altra
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Trimethyl-sulfonium,
-catione
-
-H
-
-funghi commestibili
-selvatici
-
 20
 
 "
@@ -21894,7 +22003,49 @@ cereali
 0.5
 0.05
 
+altra
+altra
+risultante
+dall’impiego di
+glifosato
 "
+"
+risultante
+dall’impiego di
+glifosato
+"
+"
+"
+"
+"
+altri; risultante
+dall’impiego di
+glifosato
+
+115
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
+Trimethyl-sulfonium,
+catione
 
 H
 
@@ -21926,22 +22077,6 @@ semi oleaginosi
 
 0.05
 
-risultante
-dall’impiego di
-glifosato
-"
-"
-risultante
-dall’impiego di
-glifosato
-"
-"
-"
-"
-"
-altri; risultante
-dall’impiego di
-glifosato
 eccetto arance,
 mandarini; risultante dall’impiego di
 glifosato
@@ -21996,6 +22131,11 @@ verdura
 
 0.05
 
+F
+F
+
+5
+
 Trinexapac-etile
 Triticonazolo
 "
@@ -22005,13 +22145,14 @@ Triticonazolo
 "
 Vamidotion
 
+Vinclozolin
+"
+
 3
 
 4
 
 5
-
-6
 
 solfossido
 compreso
@@ -22021,11 +22162,65 @@ compreso
 solfossido
 compreso
 
-115
+"
+
+F
+
+kiwi
+ribes a grappoli (rosso,
+nero e bianco)
+bacche
+
+"
+
+F
+
+insalata
+
+5
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+melanzane
+peperoni
+albicocche
+cavolo cinese
+fagioli freschi, con
+baccello
+
+3
+3
+2
+2
+2
+
+116
+
+6
+
+10
+10
+eccetto bacche
+selvatiche, mirtilli
+neri, mirtilli rossi,
+ribes a grappoli,
+uva spina
+eccetto indivia
+Witloof
 
 817.021.23
 
-Derrate alimentari e oggetti d'uso
+Sostanze estranee e componenti presenti negli alimenti
 
 1
 
@@ -22057,47 +22252,6 @@ mg/kg
 
 F
 
-kiwi
-ribes a grappoli (rosso,
-nero e bianco)
-bacche
-
-"
-
-F
-
-insalata
-
-5
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-3
-3
-2
-2
-2
-
-"
-"
-
-F
-F
-
-"
-
-F
-
 "
 "
 "
@@ -22136,12 +22290,6 @@ F
 F
 F
 
-melanzane
-peperoni
-albicocche
-cavolo cinese
-fagioli freschi, con
-baccello
 indivia Witloof
 piselli freschi, con
 baccello
@@ -22175,75 +22323,8 @@ F
 verdura
 semi oleaginosi
 
-116
-
-6
-Osservazioni
-
-10
-10
-5
-
-eccetto bacche
-selvatiche, mirtilli
-neri, mirtilli rossi,
-ribes a grappoli,
-uva spina
-eccetto indivia
-Witloof
-
-2
-2
-2
-1
-1
-1
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.1
 0.05
 0.05
-0.05
-0.05
-0.05
-
-altra
-eccetto fagioli,
-piselli
-altra
-eccetto semi di
-colza
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
 
 Zineb
 Ziram
@@ -22266,16 +22347,7 @@ F
 "
 Zolfo
 "
-"
-"
 
-6
-Osservazioni
-
-v. ditiocarbammati
-
-F
-F
 F
 F
 F
@@ -22308,11 +22380,74 @@ semi oleaginosi
 
 bacche
 frutta a granelli
-frutta a nocciolo
-verdura
 
 50
 50
+
+6
+Osservazioni
+
+2
+2
+2
+1
+1
+1
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.1
+0.05
+0.05
+0.05
+
+altra
+eccetto fagioli,
+piselli
+altra
+eccetto semi di
+colza
+v. ditiocarbammati
+
+altra
+altra
+v. ditiocarbammati
+
+117
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+Sostanza attiva
+
+Campo Derrate alimentari
+d’applicazione
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Zolfo
+"
+
+F
+F
+
+frutta a nocciolo
+verdura
+
 50
 50
 
@@ -22360,9 +22495,16 @@ verdura
 0.02
 0.02
 
-altra
-altra
-v. ditiocarbammati
+2
+
+3
+
+4
+
+5
+
+6
+Osservazioni
 
 eccetto verdura a
 radice
@@ -22372,14 +22514,6 @@ compreso
 
 eccetto uva
 eccetto pomodori
-
-117
-
-817.021.23
-
-2
-
-Derrate alimentari e oggetti d'uso
 
 Lista delle concentrazioni massime ammesse
 (valori di tolleranza, valori limite)
@@ -22408,6 +22542,12 @@ elaborati definiti nell’articolo 2 dell’ordinanza del DFI del 23 novembre 20
 La designazione «verdura» indica le piante e le parti di piante definite
 nell’articolo 5 dell’ordinanza del DFI sulla frutta, la verdura, le confetture e i
 prodotti simili alle confetture.
+
+118
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
 
 1
 
@@ -22452,6 +22592,16 @@ di frutta e sciroppi di
 frutta
 vermut e bitter
 senz’alcool
+vino
+bevande senz’alcool
+grassi e oli
+commestibili
+margarine
+minarine
+acqua potabile
+vino
+80
+funghi coltivati
 
 "
 "
@@ -22466,28 +22616,85 @@ Arsenico
 "
 
 "
-
-118
+Arsenico
+"
+"
+"
+"
+"
+Boro
+Cadmio
+"
 
 4
 
 35
-1
-1
-1
-0.2
-0.2
-
-0.2
 
 5
 Osservazioni
 
 riferito alla sostanza secca
 
+1
+1
+1
+0.2
+0.2
+
+0.2
+0.2
+0.1
+0.1
+
+altre
+
+0.1
+0.1
+0.05
+5
+3
+
+"
+
+macroalghe
+commestibili
+semi oleaginosi
+
+"
+"
+"
+"
+"
+"
+
+molluschi
+rognone di bovini
+rognone di maiale
+rognone di pecora
+rognone di volatili
+collagene
+
+1
+1
+1
+1
+1
+0.5
+
+1.5
+
+calcolato come acido borico
+altri; riferito alla sostanza
+secca
+riferito alla sostanza secca
+altri, eccetto i semi
+oleaginosi per la produzione di oli commestibili
+
+119
+
 817.021.23
 
-Sostanze estranee e componenti presenti negli alimenti
+Derrate alimentari e oggetti d'uso
 
 1
 
@@ -22504,72 +22711,10 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Arsenico
-"
-"
-
-vino
-bevande senz’alcool
-grassi e oli
-commestibili
-margarine
-minarine
-acqua potabile
-vino
-funghi coltivati
-
-"
-"
-"
-Boro
 Cadmio
-"
 
-4
-
-0.2
-0.1
-0.1
-
-Osservazioni
-
-altre
-
-0.1
-0.1
-0.05
-80
-5
-3
-
-"
-
-macroalghe
-commestibili
-semi oleaginosi
-
-"
-"
-"
-"
-"
-"
-"
-
-molluschi
-rognone di bovini
-rognone di maiale
-rognone di pecora
-rognone di volatili
-collagene
 crostacei
 
-1
-1
-1
-1
-1
-0.5
 0.5
 
 "
@@ -22616,69 +22761,6 @@ arachidi
 carne muscolare di
 cavallo
 crusca
-
-0.2
-
-"
-
-5
-
-1.5
-
-0.2
-
-calcolato come acido borico
-altri; riferito alla sostanza
-secca
-riferito alla sostanza secca
-altri, eccetto i semi
-oleaginosi per la produzione di oli commestibili
-
-eccetto Nephropidae,
-Palinuridae e le carni scure
-del granchio
-
-riferito alla sostanza secca
-"
-
-eccetto le arachidi per la
-produzione di oli
-commestibili; senza i
-tegumenti bruni
-
-altra
-
-119
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-3
-
-Sostanza
-
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Cadmio
-"
-"
-"
-"
-"
-"
-"
-"
-
 erbe aromatiche fresche
 frumento
 germi di cereali
@@ -22700,32 +22782,9 @@ pesci: Diplodus
 vulgaris
 pesci: Engraulis spp.
 pesci: Euthynnus spp.
-pesci: Katsuwonus
-pelamis
-pesci: Luvarus
-imperialis
-pesci: Sarda sarda
-pesci: Sardina
-pilchardus
-pesci: Sardinops spp.
-pesci: Thunnus spp.
-pesci: Trachurus spp.
-carne muscolare di
-maiale
-carne muscolare di
-manzo
-carne muscolare di
-ovini
-carne muscolare di
-volatili
-frutta
-verdura
-pesci
 
-"
-"
-"
-"
+0.2
+
 "
 "
 "
@@ -22756,6 +22815,11 @@ pesci
 0.2
 0.2
 0.2
+0.2
+0.1
+0.1
+0.1
+0.1
 0.1
 0.1
 0.1
@@ -22766,6 +22830,19 @@ pesci
 5
 Osservazioni
 
+eccetto Nephropidae,
+Palinuridae e le carni scure
+del granchio
+
+riferito alla sostanza secca
+"
+
+eccetto le arachidi per la
+produzione di oli
+commestibili; senza i
+tegumenti bruni
+
+altra
 in grani
 altri
 in grani
@@ -22774,29 +22851,6 @@ altri; in grani
 altri
 
 sbucciate
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-
-eccetto pinoli
-altra
-"
 
 817.021.23
 
@@ -22818,18 +22872,28 @@ mg/kg
 mg/kg
 
 Cadmio
-"
 
-"
-"
-"
-Cobalto
-"
-Cromo
-"
-Cromo (VI)
-Ferro
-
+pesci: Katsuwonus
+pelamis
+pesci: Luvarus
+imperialis
+pesci: Sarda sarda
+pesci: Sardina
+pilchardus
+pesci: Sardinops spp.
+pesci: Thunnus spp.
+pesci: Trachurus spp.
+carne muscolare di
+maiale
+carne muscolare di
+manzo
+carne muscolare di
+ovini
+carne muscolare di
+volatili
+frutta
+verdura
+pesci
 sidro senz’alcool
 succhi di frutta, succhi
 di frutta diluiti, nettari
@@ -22852,10 +22916,113 @@ bevande spiritose
 25
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+Cobalto
+"
+Cromo
+"
+Cromo (VI)
+Ferro
+"
+
+acqua potabile
+
+0.3
+
+4
+
+5
+Osservazioni
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.03
+0.03
+
+eccetto pinoli
+altra
+"
+
+0.03
+
+0.01
+0.01
+0.005
+0.2
+0.2
+10
+10
+0.02
+
+altre
+
+riferito all’alcool puro;
+somma di ferro, rame, zinco
+in mg/l
+totale
+
+121
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+3
+
+Sostanza
+
+Derrate alimentari
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Osservazioni
+
 Manganese
 
 acqua potabile
-acqua potabile
+
+0.05
+
+non applicabile a acqua
+minerale
 
 Mercurio
 "
@@ -22881,85 +23048,6 @@ pesci: Hoplostethus
 spp.
 pesci: Istiophorus
 platypterus
-
-"
-"
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-4
-
-5
-Osservazioni
-
-0.03
-0.03
-
-0.03
-
-0.01
-0.01
-0.005
-0.2
-0.2
-10
-10
-0.02
-
-altre
-
-riferito all’alcool puro;
-somma di ferro, rame, zinco
-in mg/l
-totale
-non applicabile a acqua
-minerale
-
-0.3
-0.05
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-121
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-3
-
-Sostanza
-
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Mercurio
-
 pesci: Katsuwonus
 pelamis
 pesci: Lepidocybium
@@ -22981,6 +23069,84 @@ pesci: Sarda sarda
 pesci: Sebastes marinus
 pesci: Sebastes
 mentella
+
+"
+"
+"
+"
+"
+"
+"
+"
+Mercurio
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+122
+
+4
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+5
+
+817.021.23
+
+Sostanze estranee e componenti presenti negli alimenti
+
+1
+
+2
+
+3
+
+Sostanza
+
+Derrate alimentari
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Mercurio
+
 pesci: Sebastes
 viviparus
 pesci: squali (tutte le
@@ -23004,13 +23170,16 @@ crostacei
 "
 "
 "
+
+"
+"
+"
+Nichelio
 "
 "
 "
 "
-"
-"
-"
+Piombo
 "
 "
 "
@@ -23019,7 +23188,15 @@ crostacei
 "
 "
 
-122
+5
+Osservazioni
+
+1
+1
+1
+1
+1
+0.5
 
 funghi coltivati
 0.5
@@ -23033,32 +23210,16 @@ succhi di frutta, succhi
 di frutta diluiti, nettari
 di frutta e sciroppi di
 frutta
+vermut e bitter
+senz’alcool
+bevande senz’alcool
+acqua potabile
+grasso commestibile
+0.2
+margarine
+minarine
 
 4
-
-5
-Osservazioni
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-0.5
 
 0.5
 0.5
@@ -23068,15 +23229,60 @@ Osservazioni
 0.01
 0.01
 
+altri
+
+0.01
+0.005
+0.001
+
+altre
+catalizzatore di
+idrogenazione
+"
+catalizzatore di
+idrogenazione
+
+0.2
+0.2
+
+birra
+0.1
+birra senz’alcool
+0.1
+orecchio di Giuda, MuErr
+collagene
+gelatina
+sale commestibile
+molluschi bivalvi
+molluschi
+trealosio
+carne di maiale
+
 eccetto Nephropidae,
 Palinuridae e le carni scure
 del granchio
 riferito alla sostanza secca
+
+10
+5
+5
+2
+1.5
+1
+1
+0.5
+
+funghi coltivati fuori;
+riferito alla sostanza secca
+
 altri
+altre
+
+123
 
 817.021.23
 
-Sostanze estranee e componenti presenti negli alimenti
+Derrate alimentari e oggetti d'uso
 
 1
 
@@ -23093,86 +23299,27 @@ tolleranza limite
 mg/kg
 mg/kg
 
-Mercurio
-
-vermut e bitter
-senz’alcool
-bevande senz’alcool
-acqua potabile
-grasso commestibile
-
-0.2
-
-margarine
-minarine
-
-0.2
-0.2
-
-"
-"
-Nichelio
-"
-"
-"
-"
 Piombo
-
-4
-
-Osservazioni
-
-0.01
-0.005
-0.001
-
-altre
-catalizzatore di
-idrogenazione
-"
-catalizzatore di
-idrogenazione
-
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
 
-birra
-0.1
-birra senz’alcool
-0.1
-orecchio di Giuda, MuErr
-collagene
-gelatina
-sale commestibile
-molluschi bivalvi
-molluschi
-trealosio
-carne di maiale
 carne di manzo
 carne di pecora
 carne di volatili
 crostacei
 
-5
-5
-2
-1.5
-1
-1
 0.5
 0.5
 0.5
 0.5
-0.5
+
+"
+"
+"
+eccetto Nephropidae,
+Palinuridae e le carni scure
+del granchio
 
 "
 "
@@ -23202,113 +23349,24 @@ commestibile
 bacche
 cereali
 leguminose
-
-"
-"
-"
-
-5
-
-10
-
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-
-funghi coltivati fuori;
-riferito alla sostanza secca
-
-altri
-altre
-"
-"
-"
-eccetto Nephropidae,
-Palinuridae e le carni scure
-del granchio
-conserve in scatole che
-cedono piombo; riferito alla
-merce sgocciolata
-"
-"
-altri
-altra
-
-in grani
-
-123
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-3
-
-Sostanza
-
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Piombo
-"
-
 sidro senz’alcool
 vermut e bitter
 senz’alcool
 vino
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Rame
-"
-"
-"
-"
-"
-
-"
-"
-"
-"
-
-124
-
-4
-
-5
-Osservazioni
-
+0.5
+0.5
+0.3
+0.3
+0.3
+0.3
 0.2
-0.2
-0.2
+
+conserve in scatole che
+cedono piombo; riferito alla
+merce sgocciolata
+"
+"
 
 carne muscolare di
 maiale
@@ -23326,11 +23384,45 @@ minarine
 verdura
 patate
 bevande senz’alcool
-alimenti per lattanti e
-alimenti di
-proseguimento
-latte
-acqua potabile
+
+0.1
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+124
+
+4
+
+0.2
+0.2
+0.2
+0.2
+0.2
+0.2
+
+5
+Osservazioni
+
+altri
+altra
+
+in grani
 
 0.3 mg/kg (valore limite)
 per i raccolti fino al 1997
@@ -23344,57 +23436,12 @@ per i raccolti fino al 1997
 0.1
 0.1
 0.1
-0.1
 0.05
-0.02
-0.02
-0.01
-
-collagene
-gelatina
-bevande spiritose
-
-30
-30
-25
-
-sauser
-sidro senz’alcool
-succhi di frutta, succhi
-di frutta diluiti, nettari
-di frutta e sciroppi di
-frutta
-vermut e bitter
-senz’alcool
-bevande senz’alcool
-sale commestibile
-acqua potabile
-
-5
-5
-5
 
 altra
 
 altra
 sbucciate
-altre
-riferito alla preparazione
-pronta al consumo
-
-al rubinetto, dopo aver
-lasciato scorrere l’acqua per
-5 minuti
-
-riferito all’alcool puro;
-somma di ferro, rame, zinco
-in mg/l
-
-5
-2
-2
-1.5
-
 altre
 
 817.021.23
@@ -23416,21 +23463,53 @@ tolleranza limite
 mg/kg
 mg/kg
 
+Piombo
+
+alimenti per lattanti e
+alimenti di
+proseguimento
+latte
+acqua potabile
+
+"
+"
 Rame
 "
 "
-"
 
-1
-0.2
-0.2
-0.1
+4
+
+0.02
+0.02
+0.01
+
+collagene
+gelatina
+bevande spiritose
+
+30
+30
+25
+5
+5
+5
 
 "
 "
 Selenio
 Sodio
 
+sauser
+sidro senz’alcool
+succhi di frutta, succhi
+di frutta diluiti, nettari
+di frutta e sciroppi di
+frutta
+vermut e bitter
+senz’alcool
+bevande senz’alcool
+sale commestibile
+acqua potabile
 vino
 birra
 birra senz’alcool
@@ -23469,9 +23548,90 @@ birra senz’alcool
 100
 
 "
-"
 
 sidro senz’alcool
+
+100
+
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+5
+Osservazioni
+
+riferito alla preparazione
+pronta al consumo
+
+al rubinetto, dopo aver
+lasciato scorrere l’acqua per
+5 minuti
+
+riferito all’alcool puro;
+somma di ferro, rame, zinco
+in mg/l
+
+5
+2
+2
+1.5
+1
+0.2
+0.2
+0.1
+
+altre
+
+0.1
+0.1
+0.01
+60
+
+sodio in eccesso, non legato
+al cloruro
+conserve in scatole che
+cedono stagno
+"
+"
+"
+altre; conserve in scatole
+che cedono stagno
+conserve in scatole che
+cedono stagno
+"
+
+125
+
+817.021.23
+
+Derrate alimentari e oggetti d'uso
+
+1
+
+2
+
+3
+
+Sostanza
+
+Derrate alimentari
+
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Stagno
+
 succhi di frutta, succhi
 di frutta diluiti, nettari
 di frutta e sciroppi di
@@ -23496,9 +23656,6 @@ senz’alcool
 birra
 birra senz’alcool
 
-100
-100
-
 "
 "
 
@@ -23510,37 +23667,40 @@ birra senz’alcool
 "
 "
 "
+Tallio
+"
+"
+"
+Zinco
+"
+"
+"
+"
+"
+
+"
+"
+"
+
+126
 
 4
 
 5
 Osservazioni
 
-0.1
-0.1
-0.01
-60
+100
+
+"
 
 100
-50
+
+"
 
 50
 
-sodio in eccesso, non legato
-al cloruro
-conserve in scatole che
-cedono stagno
-"
-"
-"
-altre; conserve in scatole
-che cedono stagno
-conserve in scatole che
-cedono stagno
-"
-"
+50
 
-"
 conserve in scatole che
 cedono stagno; riferito alla
 preparazione pronta al
@@ -23562,35 +23722,6 @@ altre
 0.1
 0.1
 
-"
-"
-
-125
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-3
-
-Sostanza
-
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Tallio
-"
-"
-"
-Zinco
 "
 "
 
@@ -23625,21 +23756,6 @@ bevande senz’alcool
 5
 5
 
-"
-"
-"
-
-"
-"
-"
-
-126
-
-4
-
-5
-Osservazioni
-
 riferito all’alcool puro;
 somma di ferro, rame, zinco
 in mg/l
@@ -23650,2517 +23766,153 @@ in mg/l
 
 altre
 
-817.021.23
-
 Sostanze estranee e componenti presenti negli alimenti
 
-3
+3a
 
-Lista delle concentrazioni massime (valori di tolleranza,
-valori limiti) delle sostanze farmacologicamente attive
-d’applicazione nutritiva o terapeutica nonché
-dei disinfettanti per capezzoli
+817.021.23
 
-Precisazioni concernenti la lista
-3.1
+Lista delle concentrazioni massime di residui
+(valori limite) di sostanze farmacologicamente attive
 
-Le concentrazioni massime sono fissate per la derrata allo stato fresco o non
-lavorato. Per le derrate secche, eccetto quelle che vengono consumate come
-tali, le concentrazioni massime sono riferite alla derrata ricostituita.
-
-3.2
-
-Se nella lista viene menzionata la sola carne, le concentrazioni massime
-sono valide per tutte le parti del corpo degli animali.
-
-Campo d’applicazione:
-Aa = Antiallergici
-An = Analettici
-Bb = Beta bloccanti
-Ex = Espettoranti/Antiasmatici
-K = Coccidiostatici
-Z
-= Disinfettanti per capezzoli
-D = Medicamenti diversi
-
-Am =
-Ap =
-C =
-Ho =
-Tr =
-
+Le concentrazioni massime di residui di sostanze farmacologicamente attive si
+riferiscono all’allegato I del regolamento (CEE) n. 2377/90 del Consiglio, del
+26 giugno 199012, che definisce una procedura comunitaria per la determinazione
+dei limiti massimi di residui di medicinali veterinari negli alimenti di origine animale.
+Precisazioni concernenti la lista nell’allegato al regolamento (CEE) n. 2377/90
 1
+
+Il limite massimo di residui è la concentrazione massima di residui risultante
+dall’uso di un medicinale veterinario, espressa in mg/kg o µg/kg sulla base
+del peso vivo.
+Esso è stabilito sulla base del tipo e del quantitativo del residuo considerato
+esente da rischi tossicologici per la salute umana secondo il criterio della
+dose giornaliera accettabile (DGA), o sulla base di una DGA temporanea
+che utilizzi un fattore di sicurezza supplementare. Tiene anche conto di altri
+rischi pertinenti per la pubblica sanità e di aspetti di tecnologia alimentare.
 
 2
 
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Acido ossolinico
-"
-"
-Acido tolfenamico
-"
-"
-"
-Albendazolo
-
-C
-C
-C
-Tr
-Tr
-Tr
-Tr
-Ap
-
-carni
-latte
-uova
-fegato
-rognone
-carne muscolare
-latte
-fegato
-
-0.01
-0.01
-0.01
-0.4
-0.1
-0.05
-0.05
-1
-
-Ap
-Ap
-Ap
-Ap
-Ap
-
-rognone
-uova
-carne muscolare
-latte
-tessuto adiposo animale
-
-0.5
-0.5
-0.1
-0.1
-0.1
-
-"
-"
-"
-"
-"
+Per residui di sostanze farmacologicamente attive s’intendono i principi
+attivi di medicinali veterinari e i loro metaboliti che rimangono negli alimenti ottenuti da animali cui sia stato somministrato il medicinale veterinario in
+questione.
 
 3
 
-Antimicotici
-Antiparassitici/Antelmintici
-Chemioterapeutici
-Ormoni/Cicloregolatori
-Tranquillanti/Analgetici/
-Narcotici/Antipiretici
+Campi di applicazione:
+1. Agenti antinfettivi
+1.1 Prodotti chemioterapici
+1.2 Antibiotici
+2. Agenti antiparassitari
+2.1 Agenti attivi contro gli endoparassiti
+2.2 Agenti attivi contro gli ectoparassiti
+2.3 Agenti attivi contro gli endo- ed ectoparassiti
+2.4 Agenti attivi contro i protozoi
+3. Agenti attivi sul sistema nervoso
+3.1 Agenti attivi sul sistema nervoso centrale
+3.2 Agenti attivi sul sistema nervoso autonomo
+4. Agenti antinfiammatori
+4.1 Agenti antinfiammatori non steroidei
+5. Corticoidi
+5.1 Glucocorticoidi
+6. Agenti attivi sull’apparato riproduttivo
 
-4
+12
 
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-somma di solfossido di albedazolo,
-solfone di albendazolo e albendazolo
-2-amino solfone,
-indicata come
-albendazolo
-"
-"
-"
-"
-"
+GU L 224 del 18 ago. 1990, pag.1; modificato da ultimo dal regolamento (CE)
+n. 542/2008 del 16 giu. 2008, GU L 157 del 17 giu. 2008, pag. 43.
 
 127
 
 817.021.23
 
+3b
+
 Derrate alimentari e oggetti d'uso
+
+Lista delle concentrazioni massime di residui
+(valori limite) degli additivi per l’alimentazione animale
+nelle derrate alimentari di origine animale
+
+Precisazioni concernenti la lista
+1
+
+I limiti massimi di residui corrispondono alla concentrazione massima di
+residui derivati dall’impiego di additivi per l’alimentazione animale secondo
+l’articolo 2 capoverso 1 lettera d numero 7 dell’ordinanza del 26 maggio
+199913 sugli alimenti per animali, espressa in mg/kg o µg/kg sulla base del
+peso vivo, in una derrata alimentare di origine animale.
+
+2
+
+Campo di applicazione:
+K = coccidiostatici, secondo l’articolo 2 capoverso 1 lettera m dell’ordinanza
+del 26 maggio 1999 sugli alimenti per animali in combinato disposto con
+l’allegato 2 numero 4.d.1. dell’ordinanza del 10 giugno 199914 sul libro dei
+prodotti destinati all’alimentazione degli animali.
 
 1
 
 2
 
+3
+
+4
+
 Sostanza attiva
 
-Campo Derrate alimentari
+Campo
 d’applicazione
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+Derrate alimentari
 
-Osservazioni
+Concentrazioni massime
+di residui
 
-Altrenogest
+Lasalocid
+Monensin sodico
 
-Ho
+K
+K
 
-grassi di suini
+vedi lista 3a
+25 µg/kg
 
-0.001
+Monensin sodico
 
-"
-"
-"
-"
-Amitraz
+K
 
-Ho
-Ho
-Ho
-Ho
-Ap
+Narasin
 
-grasso di cavallo
-pelle di maiale
-fegato di cavallo
-fegato di maiale
-fegato
+K
 
-0.001
-0.001
-0.0009
-0.0004
-0.2
+Salinomicina sodica
 
-"
-"
-"
-"
-Amossicilina
-"
-"
-Ampicillina
-"
-Apramicina
-"
-"
-Avermectina B1a
-"
-Azaperone
+K
 
-Ap
-Ap
-Ap
-Ap
-C
-C
-C
-C
-C
-C
-C
-C
-Ap
-Ap
-Tr
+Pollame
+Tessuti cutanei e adiposi
+pesati umidi
+Fegato, reni e tessuti muscolari
+pesati umidi
+in tutti i tessuti pesati umidi
+dei polli da ingrasso
+in tutti i tessuti pesati umidi
+dei polli da ingrasso
 
-miele
-0.2
-rognone
-0.2
-carne muscolare
-0.05
-latte
-0.01
-carni
-uova
-latte
-carni
-latte
-rognone
-fegato
-carne muscolare
-1
-fegato
-0.02
-tessuto adiposo animale 0.01
-carni
-0.1
-
-residuo marcatore:
-Altrenogest
-"
-"
-"
-"
-somma di amitraz e
-i suoi metaboliti;
-misurati come 2,4dimetilanilina
-"
-"
-"
-"
-
-Baquiloprima
-
-C
-
-fegato
-
-0.2
-
-"
-"
-Benzilpenicillina
-"
-Bromopropilato
-Bromuro di
-butilscopolamina
-"
-Carazololo
-"
-"
-"
-
-C
-C
-C
-C
-Ap
-Tr
-
-rognone
-carne muscolare
-carni
-latte
-miele
-carni
-
-0.2
-0.02
-
-Tr
-Bb
-Bb
-Bb
-Bb
-
-latte
-fegato
-rognone
-carne muscolare
-latte
+13
+14
 
 128
 
-3
-
-4
-
-5
-
-6
-
-0.05
-0.01
-0.004
-0.05
-0.004
-20
-10
-
-somma di azaperone e azaperol
-incl. tutti i
-metaboliti
-"
-"
-0.05
-0.004
-
-0.1
-0.1
-0.1
-0.01
-0.01
-0.005
-0.001
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-5
-
-6
-Osservazioni
-
-Carprofene
-
-Tr
-
-fegato
-
-1
-
-"
-"
-Carprofene
-
-Tr
-Tr
-Tr
-
-rognone
-1
-tessuto adiposo animale 1
-carne muscolare
-0.5
-
-non per le mucche
-da latte
-"
-"
-non per le mucche
-da latte
-
-Cefacetrile
-Cefapirina
-
-C
-C
-
-latte
-rognone
-
-0.125
-0.1
-
-"
-"
-"
-"
-Cefoperazone
-
-C
-C
-C
-C
-C
-
-carne muscolare
-fegato
-tessuto adiposo animale
-latte
-latte
-
-0.05
-0.05
-0.05
-0.01
-0.05
-
-Cefquinome
-"
-"
-"
-"
-"
-Ceftiofur
-
-C
-C
-C
-C
-C
-C
-C
-
-rognone
-fegato
-carne muscolare
-pelle di maiale
-tessuto adiposo animale
-latte
-rognone
-
-0.2
-0.1
-0.05
-0.05
-0.05
-0.02
-6
-
-"
-"
-"
-"
-Cimiazol
-Cipermetrina
-"
-"
-"
-"
-"
-"
-
-C
-C
-C
-C
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-
-fegato
-tessuto adiposo animale
-carne muscolare
-latte
-miele
-0.5
-pelle
-0.2
-tessuto adiposo animale 0.2
-uova
-0.05
-carne muscolare
-0.02
-fegato
-0.02
-latte
-0.02
-rognone
-0.02
-
-2
-2
-1
-0.1
-
-somma di
-cefapirina e
-disacetilcefapirina
-"
-"
-"
-"
-vedi appendice 2,
-lista b OMV per
-tessuti; residuo
-marcatore:
-cefoperazone
-
-somma di tutti i
-residui che conservano la struttura
-betalattamica
-espressi come
-desfuroilceftiofur
-"
-"
-"
-"
-somma di isomeri
-"
-"
-"
-"
-"
-"
-
-129
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Clenbuterol
-"
-"
-Clenbuterol
-Clopidol
-Cloramfenicolo
-"
-"
-Clorsulone
-"
-"
-Closantel
-"
-"
-"
-Clossacillina
-"
-Colistin
-"
-"
-"
-"
-Cumafos
-Danoflossacina
-"
-"
-"
-"
-"
-Decoquinat
-Detomidina
-"
-"
-Dexamethason
-"
-"
-"
-Diazinone
-"
-
-Ex
-Ex
-Ex
-Ex
-K
-C
-C
-C
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-C
-C
-C
-C
-C
-C
-C
-Ap
-C
-C
-C
-C
-C
-C
-C
-Tr
-Tr
-Tr
-Tr
-Tr
-Tr
-Tr
-Ap
-Ap
-
-130
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-fegato
-rognone
-carne muscolare
-latte
-carni
-5
-carni
-latte
-uova
-rognone
-0.2
-fegato
-0.1
-carne muscolare
-0.035
-rognone
-3
-tessuto adiposo animale 3
-carne muscolare
-1
-fegato
-1
-carni
-latte
-uova
-rognone
-carne muscolare
-fegato
-latte
-miele
-0.05
-fegato
-rognone
-carne muscolare
-pelle
-tessuto adiposo animale
-latte
-carni
-fegato
-0.005
-carne muscolare
-0.001
-latte
-0.0005
-fegato
-carne muscolare
-rognone
-latte
-carni
-0.2
-latte
-0.01
-
-0.0005
-0.0005
-0.0001
-0.00005
-0.001
-0.001
-0.001
-
-0.3
-0.03
-0.3
-0.2
-0.15
-0.15
-0.05
-0.4
-0.4
-0.2
-0.1
-0.1
-0.03
-0.5
-
-0.002
-0.00075
-0.00075
-0.0003
-
-6
-Osservazioni
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-Dibromobenzofenone
-Dibromohessaminol
-"
-
-Ap
-Ex
-Ex
-
-Diclazuril
-"
-Diclossacillina
-"
-Difloxacina
-"
-"
-"
-
-K
-K
-C
-C
-C
-C
-C
-C
-
-4
-
-Dimetridazolo
-Doramectine
-"
-"
-"
-Enroflossacina
-
-C
-Ap
-Ap
-Ap
-Ap
-C
-
-miele
-0.1
-fegato di cavallo
-2
-carne muscolare di
-0.5
-cavallo
-fegato
-0.5
-carni
-0.1
-carni
-latte
-fegato di volatili
-rognone di volatili
-pelle di volatili
-tessuto adiposo di
-volatili
-carne muscolare di
-volatili
-carni
-tessuto adiposo animale 0.1
-fegato
-0.05
-rognone
-0.03
-carne muscolare
-0.02
-rognone
-
-"
-"
-"
-"
-"
-"
-Eprinomectina B1a
-
-C
-C
-C
-C
-C
-C
-Ap
-
-fegato
-carne muscolare
-latte
-pelle
-tessuto adiposo animale
-uova
-fegato
-1.5
-
-"
-"
-"
-"
-Eritromicina
-"
-"
-
-Ap
-Ap
-Ap
-Ap
-C
-C
-C
-
-rognone
-0.3
-tessuto adiposo animale 0.25
-carne muscolare
-0.05
-latte
-0.02
-carni
-uova
-latte
-
-"
-
-C
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-0.3
-0.03
-1.9
-0.6
-0.4
-0.4
-0.3
-0.01
-
-0.3
-0.2
-0.1
-0.1
-0.1
-0.1
-0.03
-
-somma di
-enroflossacina e
-ciproflossacina
-"
-"
-"
-"
-"
-"
-residuo marcatore
-per Eprinomectina
-"
-"
-"
-"
-
-0.4
-0.2
-0.04
-
-131
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Febantel
-
-Ap
-
-fegato
-
-0.5
-
-"
-"
-"
-"
-"
-Fenbendazolo
-
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-
-uova
-carne muscolare
-rognone
-tessuto adiposo animale
-latte
-fegato
-
-0.5
-0.05
-0.05
-0.05
-0.01
-0.5
-
-"
-"
-"
-"
-"
-Florfenicolo
-
-Ap
-Ap
-Ap
-Ap
-Ap
-C
-
-uova
-carne muscolare
-rognone
-tessuto adiposo animale
-latte
-fegato
-
-0.5
-0.05
-0.05
-0.05
-0.01
-3
-
-"
-"
-Flubendazolo
-
-C
-C
-Ap
-
-rognone
-carne muscolare
-uova
-
-0.3
-0.2
-
-"
-"
-Flumequina
-"
-"
-"
-"
-"
-"
-
-Ap
-Ap
-C
-C
-C
-C
-C
-C
-C
-
-carni
-latte
-rognone di bovini
-rognone di capra
-rognone di maiale
-rognone di pecora
-rognone di volatili
-fegato di volatili
-carne muscolare di
-salmonidi (con pelle)
-
-C
-C
-
-fegato di bovini
-fegato di capra
-
-"
-"
-
-132
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-0.5
-0.1
-0.01
-1.5
-1.5
-1.5
-1.5
-1
-0.8
-0.6
-0.5
-0.5
-
-6
-Osservazioni
-
-somma di tutti i
-residui estraibili che
-possono essere ossidati a osfendazolosulfon
-"
-"
-"
-"
-"
-somma di tutti i
-residui estraibili che
-possono essere ossidati a osfendazolosulfon
-"
-"
-"
-"
-"
-somma di
-florfenicol e dei
-suoi metaboliti,
-determinata come
-florfenicolamin
-"
-"
-benzimidazolo; solo
-o somma delle
-sostanze madri
-"
-"
-
-pelle e carne
-muscolare in
-proporzioni naturali
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-Flumequina
-"
-"
-
-C
-C
-C
-
-4
-
-"
-"
-"
-Flumetrina
-
-C
-C
-C
-Ap
-
-fegato di maiale
-fegato ovino
-carne muscolare di
-volatili
-carne muscolare di
-capra
-carne muscolare di
-maiale
-carne muscolare di
-manzo
-carne muscolare di
-ovini
-latte
-latte di capra
-latte di pecora
-tessuto adiposo animale 0.15
-
-"
-"
-"
-"
-"
-Fluvalinate
-Fossime
-"
-Furaltadone
-
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-C
-
-latte
-fegato
-carne muscolare
-rognone
-miele
-miele
-carni
-latte
-carni
-
-Furazolidone
-
-C
-
-carni
-
-"
-
-C
-
-"
-
-C
-
-"
-
-C
-
-"
-
-C
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-0.5
-0.5
-0.4
-0.2
-0.2
-0.2
-0.2
-0.05
-0.05
-0.05
-somma di isomeri
-trans-Z
-"
-"
-"
-"
-"
-
-0.03
-0.02
-0.01
-0.01
-0.005
-0.05
-0.2
-0.2
-0.001
-
-0.001
-
-riferito al grasso
-"
-somma del
-Furaltadone, dei
-metaboliti con
-struttura 5-nitrofuranica intatta e
-del 3-amminomorfolinometil-2oxazolidinone
-(AMOZ), calcolata
-come Furaltadone
-somma del
-Furazolidon, dei
-metaboliti con
-struttura 5-nitrofuranica intatta e
-del 3-ammino-2oxazolidinone
-(AOZ), calcolata
-come Furazolidon
-
-133
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Gentamicina
-"
-"
-"
-Halofuginone
-"
-"
-"
-Iodio
-Ivermectina
-"
-Kanamicina
-
-C
-C
-C
-C
-K
-K
-K
-K
-Z
-Ap
-Ap
-C
-
-rognone
-fegato
-carne muscolare
-latte
-fegato
-rognone
-tessuto adiposo animale
-carne muscolare
-latte
-0.5
-fegato
-0.1
-carne muscolare
-0.02
-rognone
-
-1.0
-0.2
-0.1
-0.1
-0.03
-0.03
-0.025
-0.01
-
-"
-
-C
-
-fegato
-
-0.6
-
-"
-"
-"
-
-C
-C
-C
-
-latte
-carne muscolare
-tessuto adiposo animale
-
-0.15
-0.1
-0.1
-
-Ketamin
-
-Tr
-
-carni
-
-0.01
-
-"
-Lambda-Cialotrina
-"
-Lasalocid
-
-Tr
-Ap
-Ap
-K
-
-latte
-carni
-latte
-fegato di volatili
-
-0.01
-0.5
-0.05
-0.1
-
-"
-"
-
-K
-K
-
-"
-"
-
-K
-K
-
-pelle di volatili
-0.1
-tessuto adiposo di
-0.1
-volatili
-rognone di volatili
-0.05
-carne muscolare di
-0.02
-volatili
-uova
-1
-fegato
-0.1
-carne muscolare
-0.01
-latte
-0.01
-rognone
-0.01
-tessuto adiposo animale 0.01
-
-Levamisole
-"
-"
-"
-"
-"
-
-134
-
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-2.5
-
-6
-Osservazioni
-
-H2B1a-metabolito
-"
-residuo marcatore:
-Kanamicina
-residuo marcatore:
-Kanamicina
-"
-"
-Pelle e grasso in
-proporzioni naturali
-per maiale e volatili; residuo marcatore: Kanamicina
-incl. tutti i
-metaboliti
-"
-
-residuo marcatore:
-lasalocid A
-"
-"
-"
-"
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-5
-
-Lincomicina
-"
-"
-"
-"
-"
-"
-Maduramicinaammonio
-Marboflossacina
-"
-"
-"
-"
-"
-Mebendazolo
-
-C
-C
-C
-C
-C
-C
-C
-K
-
-rognone
-fegato
-latte
-carne muscolare
-pelle
-tessuto adiposo animale
-uova
-carne di volatili
-
-1.5
-0.5
-0.15
-0.1
-0.05
-0.05
-0.05
-0.025
-
-C
-C
-C
-C
-C
-C
-Ap
-
-carne muscolare
-fegato
-rognone
-latte
-pelle di maiale
-tessuto adiposo animale
-fegato
-1
-
-0.15
-0.15
-0.15
-0.075
-0.05
-0.05
-
-Ap
-Ap
-Ap
-Ho
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-"
-"
-"
-Melengestrol,
-acetato di
-Meloxicam
-"
-"
-"
-Metamizol
-
-Tr
-Tr
-Tr
-Tr
-Tr
-
-uova
-carne muscolare
-latte
-carne muscolare di
-manzo
-fegato
-rognone
-carne muscolare
-latte
-carni
-
-"
-Morantel
-"
-"
-"
-"
-"
-Moxidectin
-"
-"
-"
-
-Tr
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-
-latte
-0.05
-fegato
-rognone
-carne muscolare
-latte
-pelle di maiale
-tessuto adiposo animale
-tessuto adiposo animale 0.5
-fegato
-0.1
-carne muscolare
-0.05
-rognone
-0.05
-
-6
-Osservazioni
-
-benzimidazolo; solo
-o somma delle
-sostanze madri
-"
-"
-"
-
-0.5
-0.1
-0.01
-0.002
-0.065
-0.065
-0.02
-0.015
-0.1
-
-residuo marcatore:
-4-Methylamminoantipirina
-"
-0.8
-0.2
-0.1
-0.1
-0.1
-0.1
-
-135
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Moxidectin
-Nafcillin
-"
-Narasin
-Neomicina
-"
-"
-"
-"
-"
-Netobimina
-
-Ap
-C
-C
-K
-C
-C
-C
-C
-C
-C
-Ap
-
-latte
-0.04
-carni
-latte
-carne di volatili
-0.05
-rognone
-latte
-carne muscolare
-fegato
-tessuto adiposo animale
-uova
-uova
-
-5.0
-1.5
-0.5
-0.5
-0.5
-0.5
-0.5
-
-"
-"
-Nitrofurantoina
-
-Ap
-Ap
-C
-
-carni
-latte
-carni
-
-0.1
-0.01
-0.001
-
-Nitrofurazone
-
-C
-
-carni
-
-0.001
-
-Nonoxynol-15
-Osfendazolo
-
-Z
-Ap
-
-latte
-fegato
-
-"
-"
-"
-"
-"
-Ossacillina
-"
-
-Ap
-Ap
-Ap
-Ap
-Ap
-C
-C
-
-uova
-carne muscolare
-rognone
-tessuto adiposo animale
-latte
-carni
-latte
-
-136
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-0.3
-0.03
-pollame da ingrasso
-
-incl. metaboliti
-sulfossidati
-"
-"
-somma della nitrofurantoina, dei
-metaboliti con
-struttura 5-nitrofuranica intatta e
-dell’1-amminoidantoina (AID),
-calcolata come
-nitrofurantoina
-somma del nitrofurazone, dei
-metaboliti con
-struttura 5-nitrofuranica intatta e
-del semicarbazide
-(SEM), calcolata
-come nitrofurazone
-
-2
-0.5
-
-0.5
-0.05
-0.05
-0.05
-0.01
-0.3
-0.03
-
-somma di tutti i
-residui estraibili che
-possono essere
-ossidati a
-osfendazolo-sulfon
-"
-"
-"
-"
-"
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Ossibendazolo
-
-Ap
-
-uova
-
-0.5
-
-"
-"
-Permetrina
-"
-"
-"
-"
-"
-"
-Piperazina
-"
-"
-"
-Propetamfos
-"
-"
-Saraflossacina
-"
-
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-Ap
-C
-C
-
-carni
-0.1
-latte
-0.01
-pelle
-0.5
-tessuto adiposo animale 0.5
-carne muscolare
-0.1
-fegato
-0.05
-latte
-0.05
-rognone
-0.05
-uova
-0.05
-fegato
-2
-uova
-2
-rognone
-1
-carne muscolare
-0.4
-carni
-0.05
-uova
-0.05
-latte
-0.005
-fegato di volatili
-carne muscolare di
-salmonidi (con pelle)
-
-benzimidazolo; solo
-o somma delle
-sostanze madri
-"
-"
-somma di isomeri
-"
-"
-"
-"
-"
-"
-
-"
-
-C
-
-"
-"
-
-C
-C
-C
-
-carne muscolare di
-volatili
-pelle di volatili
-tessuto adiposo di
-volatili
-carni
-
-0.1
-
-C
-C
-C
-
-latte
-uova
-miele
-
-0.1
-0.1
-0.05
-
-C
-C
-C
-
-rognone
-fegato
-pelle
-
-Solfonamidi
-"
-"
-"
-
-Spectinomicina
-"
-"
-
-3
-
-4
-
-5
-
-0.1
-0.03
-
-6
-
-pelle e carne
-muscolare in
-proporzioni naturali
-
-0.01
-0.01
-0.01
-somma delle
-sostanze madri
-"
-"
-il livello complessivo dei residui di
-tutte le sostanze
-appartenenti al
-gruppo dei sulfonamidi non deve
-essere superiore a
-0.05 mg/kg
-5
-2
-0.5
-
-137
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Spectinomicina
-"
-"
-Spiramicina
-
-C
-C
-C
-C
-
-tessuto adiposo animale
-carne muscolare
-latte
-fegato
-
-0.5
-0.3
-0.2
-0.6
-
-"
-"
-"
-"
-Streptomicina
-"
-"
-"
-"
-Tetracicline
-"
-"
-"
-"
-"
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-rognone
-tessuto adiposo animale
-carne muscolare
-latte
-rognone
-carne muscolare
-fegato
-latte
-miele
-0.02
-rognone
-fegato
-uova
-carne muscolare
-latte
-miele
-
-0.3
-0.3
-0.2
-0.2
-1.0
-0.5
-0.5
-0.2
-
-Tiabendazolo
-
-Ap
-
-uova
-
-0.5
-
-"
-"
-Tiamfenicolo
-"
-Tiamulina
-
-Ap
-Ap
-C
-C
-C
-
-carni
-latte
-carni
-latte
-fegato
-
-0.1
-0.1
-
-C
-
-uova
-
-"
-
-138
-
-3
-
-4
-
-5
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-0.6
-0.3
-0.2
-0.1
-0.1
-0.02
-
-0.05
-0.05
-1
-
-1
-
-6
-Osservazioni
-
-somma di
-spiramicina e
-neospiramicina
-"
-"
-"
-"
-
-il livello complessivo dei residui di
-tutte le sostanze
-appartenenti al
-gruppo dei tetraciclini non deve
-essere superiore a
-0.02 mg/kg
-somma di
-tiabendazolo e di 5idrossitiabendazolo
-"
-"
-
-somma dei metaboliti che possono
-essere idrolizzati in
-8-alpha-idrossimutilina
-residuo marcatore:
-tiamulina
-
-817.021.23
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-3
-
-4
-
-5
-
-Tiamulina
-
-C
-
-carne muscolare
-
-0.1
-
-Tilmicosina
-"
-"
-"
-Tilosina
-
-C
-C
-C
-C
-C
-
-fegato
-rognone
-carne muscolare
-tessuto adiposo animale
-uova
-
-1
-1
-0.05
-0.05
-0.2
-
-"
-"
-Timolo
-Toltrazuril
-
-C
-C
-Ap
-K
-
-carni
-latte
-miele
-fegato
-
-0.1
-0.05
-
-"
-"
-"
-"
-Trenbolone, beta-
-
-K
-K
-K
-K
-Ho
-
-Triclabendazolo
-
-Ap
-
-rognone
-pelle
-tessuto adiposo animale
-carne muscolare
-carne muscolare di
-0.002
-manzo
-uova
-0.5
-
-"
-"
-Triclorfon
-"
-Trimetoprima
-"
-Tulatromicina
-
-Ap
-Ap
-Ap
-Ap
-C
-C
-C
-
-carni
-latte
-carni
-latte
-carni
-latte
-fegato
-
-"
-"
-Valnemulina
-"
-"
-Vedaprofen
-"
-"
-
-C
-C
-C
-C
-C
-Tr
-Tr
-Tr
-
-rognone
-carne muscolare
-fegato
-rognone
-carne muscolare
-rognone di cavallo
-fegato di cavallo
-carne muscolare di
-cavallo
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-6
-Osservazioni
-
-somma dei metaboliti che possono
-essere idrolizzati in
-8-alpha-idrossimutilina
-
-residuo marcatore:
-tilosina A
-"
-"
-
-0.8
-0.6
-0.4
-0.2
-0.2
-0.1
-
-determinato come
-toltrazurilsolfone
-"
-"
-"
-"
-
-benzimidazolo; solo
-o somma delle
-sostanze madri
-"
-"
-
-0.1
-0.01
-0.1
-0.05
-0.05
-0.05
-3
-3
-0.1
-
-non per le mucche
-da latte
-"
-"
-
-0.5
-0.1
-0.05
-1
-0.1
-0.05
-
-139
-
-817.021.23
-
-Derrate alimentari e oggetti d'uso
-
-1
-
-2
-
-Sostanza attiva
-
-Campo Derrate alimentari
-d’applicazione
-
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
-
-Osservazioni
-
-Verde di malachite
-
-C
-
-pesci
-
-0.01
-
-residuo marcatore,
-leucobase di verde
-di malachite
-
-Xilazina
-"
-Zeranol
-
-Tr
-Tr
-Ho
-
-carni
-latte
-carne muscolare di
-manzo
-
-0.01
-0.01
-0.002
-
-140
-
-3
-
-4
-
-5
-
-6
+8 µg/kg
+50 µg/kg
+5 µg/kg
+
+RS 916.307
+RS 916.307.1. Il testo di questo allegato non è pubblicato nella RU. Può essere consultato
+al seguente indirizzo Internet:
+www.alp.admin.ch/themen/00587/00626/index.html?lang=it.
 
 Sostanze estranee e componenti presenti negli alimenti
 
@@ -26206,7 +23958,7 @@ aromatizzanti;
 – non può essere aggiunto in quanto tale ai prodotti alimentari o agli aromi;
 – può essere presente nei prodotti alimentari naturalmente, oppure in seguito all’aggiunta di aromi preparati a partire da materie di base naturali.
 
-141
+129
 
 817.021.23
 
@@ -26259,7 +24011,7 @@ dactylopterus
 
 "
 
-142
+130
 
 4
 
@@ -26459,7 +24211,7 @@ totale
 somma senza propanolo in
 mg/l, riferito all’alcool puro
 
-143
+131
 
 817.021.23
 
@@ -26577,7 +24329,7 @@ bacche
 "
 "
 
-144
+132
 
 4
 
@@ -26795,7 +24547,7 @@ partire da vettori naturali di
 aromi
 "
 
-145
+133
 
 817.021.23
 
@@ -26896,7 +24648,7 @@ Dicloretilene, 1,2acqua potabile
 Dicloro-2-propanolo, condimenti liquidi
 1,3-
 
-146
+134
 
 4
 
@@ -27105,7 +24857,7 @@ dall’estrazione della
 caffeina, delle sostanze
 irritanti o amare
 
-147
+135
 
 817.021.23
 
@@ -27252,7 +25004,7 @@ bevande alcoliche
 0.001
 0.02
 
-148
+136
 
 4
 
@@ -27385,7 +25137,7 @@ derrate alimentari (RS
 quale l’intera partita va
 considerata non sicura.
 
-149
+137
 
 817.021.23
 
@@ -27549,7 +25301,7 @@ Nitrati
 "
 "
 
-150
+138
 
 2000
 1500
@@ -27745,7 +25497,7 @@ altre; provenienti da aromi
 secondo le precisazioni
 sotto cifra 4.5
 
-151
+139
 
 817.021.23
 
@@ -27860,7 +25612,7 @@ Solfuro
 
 acqua potabile
 
-152
+140
 
 4
 
@@ -28069,7 +25821,7 @@ provenienti da aromi
 secondo le precisazioni
 sotto cifra 4.5
 
-153
+141
 
 817.021.23
 
@@ -28107,7 +25859,7 @@ generale
 
 "
 
-154
+142
 
 4
 
@@ -28184,7 +25936,7 @@ MY: micotossine
 SK: sclerosi
 nd: non reperibile
 
-155
+143
 
 817.021.23
 
@@ -28316,7 +26068,7 @@ B1+B2+G1+G2)
 "
 "
 
-156
+144
 
 MY
 
@@ -28498,7 +26250,7 @@ riferito alla sostanza
 secca
 vedi acido okadaico
 
-157
+145
 
 817.021.23
 
@@ -28560,7 +26312,7 @@ temperatura più elevata
 
 nd
 
-158
+146
 
 5
 
@@ -28701,7 +26453,7 @@ riferimento del
 MSDA.
 "
 
-159
+147
 
 817.021.23
 
@@ -28844,7 +26596,7 @@ MY
 
 Ocratossina A
 
-160
+148
 
 0.8
 0.2
@@ -29053,7 +26805,7 @@ ad eccezione del
 mais non trasformato destinato unicamente alla molitura
 ad umido (produzione di amido)
 
-161
+149
 
 817.021.23
 
@@ -29120,7 +26872,7 @@ bambini
 
 "
 
-162
+150
 
 5
 
@@ -29259,7 +27011,7 @@ altre
 
 altre
 
-163
+151
 
 817.021.23
 
@@ -29412,7 +27164,7 @@ U-234, U-235,
 U-238
 "
 
-164
+152
 
 derrate alimentari in generale
 
@@ -29585,7 +27337,7 @@ altre
 
 altre
 
-165
+153
 
 817.021.23
 
@@ -29593,188 +27345,43 @@ altre
 
 Derrate alimentari e oggetti d'uso
 
-Lista delle concentrazioni massime (valori di tolleranza,
-valori limite) per diossine e composti simili alle diossine
+Lista delle concentrazioni massime (valori di tolleranza)
+per diossine e PCB diossina-simili
 
+Sono considerati valori di tolleranza i tenori massimi delle diossine e dei PCB diossina-simili riportati nelle colonne «Somma di diossine OMS-PCDD/F-TEQ)» e
+«Somma di diossine e PCB diossina-simili (OMS-PCDD/F-PCBTEQ)» dell’allegato
+al regolamento (CE) n. 1881/2006 della Commissione, del 19 dicembre 200615, che
+definisce i tenori massimi di alcuni contaminanti nei prodotti alimentari.
+Le analisi delle derrate alimentari nell’ambito dei controlli ufficiali del tenore di
+diossine (policlorodibenzo-p-diossine [PCDD] e policlorodibenzofurani [PCDF]) e
+di PCB diossina-simili sono eseguite conformemente alle prescrizioni definite
+nell’allegato II del regolamento (CE) n. 1883/2006 della Commissione, del
+19 dicembre 2006, che stabilisce i metodi di campionamento e d’analisi per il controllo ufficiale dei livelli di diossine e di PCB diossina-simili in alcuni prodotti
+alimentari.
 Precisazioni concernenti la lista
-7.1
+1
 
-«Diossine» designa il gruppo di policlorodibenzodiossine (PCDD) e di
-policlorodibenzofurani (PCDF)
+«Diossine» designa il gruppo di policlorodibenzo-p-diossine (PCDD) e di
+policlorodibenzofurani (PCDF).
 
-7.2
+2
 
 Le concentrazioni massime si riferiscono, salvo indicazione contraria nella
 lista, alla parte consumabile della derrata alimentare.
 
-7.3
+3
 
 Per le derrate trasformate (miscele, estratti, concentrati ecc.) sono da considerare proporzionalmente, salvo indicazione contraria nella lista, le concentrazioni massime delle materie prime.
 
-7.4
-
-La concentrazione massima viene calcolata come somma di PCDD e di
-PCDF, espressa in equivalenti di tossicità (TEQ), utilizzando i fattori di tossicità equivalente (TEF) dell’OMS del 1998.
-La concentrazione massima deve essere calcolata come limite superiore di
-concentrazione, ipotizzando che tutti i valori dei vari congeneri, inferiori al
-limite di determinazione, siano pari al limite di determinazione.
-Se il valore TEQ calcolato in questa maniera supera la concentrazione massima, la percentuale dei congeneri inferiori al limite di determinazione non
-deve sorpassare il 20 per cento del contenuto totale.
-
-7.5
+4
 
 Le derrate alimentari che superano la concentrazione massima non possono
 essere mescolate con altre derrate alimentari o usate per la fabbricazione di
 altre derrate alimentari.
 
-Concentrazioni massime per le policlorodibenzo-p-diossine (PCDD) e i
-policlorodibenzofurani (PDCF)
-1
+15
 
-2
+154
 
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-pg/g
-pg/g
-OMS98- OMS98TEQ
-TEQ
-
-Carne di manzo
-Carne di pecora
-Carne di volatili
-Carne di selvaggina d’allevamento
-Carne di maiale
-Fegato di bovini
-Fegato ovino
-
-166
-
-3
-
-3
-3
-2
-2
-1
-6
-6
-
-4
-Osservazioni
-
-eccetto prodotti della macellazione; non si
-applica alle derrate alimentari che contengono meno dell’1 % di grasso; riferito al grasso
-"
-"
-"
-"
-non si applica alle derrate alimentari che
-contengono meno dell’1 % di grasso; riferito
-al grasso
-"
-
-Sostanze estranee e componenti presenti negli alimenti
-
-1
-
-2
-
-Derrate alimentari
-
-Valore di Valore
-tolleranza limite
-pg/g
-pg/g
-OMS98- OMS98TEQ
-TEQ
-
-3
-
-Fegato di volatili
-6
-Fegato di selvaggina d’alleva- 6
-mento
-Fegato di maiale
-6
-Carne muscolare di pesce
-Crostacei
-
-4
-4
-
-Molluschi
-Invertebrati acquatici
-
-4
-4
-
-Prodotti della pesca
-Latte
-
-4
-3
-
-Latte di pecora
-Latte di bufala
-Latte di capra
-Uova di gallina
-Grassi di ruminanti
-Grassi di pollame
-Grassi di selvaggina
-d’allevamento
-Grassi di suini
-Grassi animali
-Oli e grassi vegetali
-Olio di pesce destinato al
-consumo umano
-
-3
-3
-3
-
-817.021.23
-
-4
-Osservazioni
-
-"
-"
-
-3
-
-"
-riferito al peso fresco
-eccetto le carni scure del granchio; riferito al
-peso fresco
-riferito al peso fresco
-altri che crostacei e molluschi; riferito al peso
-fresco
-riferito al peso fresco
-non si applica alle derrate alimentari che
-contengono meno dell’1 % di grasso; riferito
-al grasso
-"
-"
-"
-"
-
-3
-2
-2
-1
-1
-0.75
-2
-
-miscela
-
-167
-
-817.021.23
-
-168
-
-Derrate alimentari e oggetti d'uso
+GU L 364 del 20 dic. 2006, pag. 5; modificato da ultimo dal regolamento (CE)
+n. 565/2008, GU L 160 del 18 giu. 2008, pag. 20.
