@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74901/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/74902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "pdf"
 ---
@@ -71,10 +71,23 @@ soweit es aus ihren Mitteln möglich ist.
 2 Die Bestimmungen dieses Gesetzes über die Aufgabenerfüllung durch die
 politischen Gemeinden werden sachgemäss angewendet.
 
+Amtshilfe
+Art. 6bis.4
+1 Die Verwaltungs- und Rechtspflegebehörden von Kanton und Gemeinden
+geben den mit dem Vollzug dieses Gesetzes betrauten Organen auf
+schriftliche und begründete Anfrage im Einzelfall kostenlos Daten bekannt,
+die erforderlich sind für:
+a) Festsetzung, Änderung oder Rückforderung von Sozialhilfeleistungen;
+b) Verhinderung ungerechtfertigter Bezüge von Sozialhilfeleistungen.
+2
+Sie teilen den Organen der Sozialhilfe Wahrnehmungen mit, die auf einen
+unberechtigten Bezug von Sozialhilfeleistungen schliessen lassen.
+
 2. Betreuende Sozialhilfe
 Grundsatz
 Art. 7.
-1 Wer in einer persönlichen Notlage, deren Behebung weder durch eigene
+1
+Wer in einer persönlichen Notlage, deren Behebung weder durch eigene
 Bemühungen noch durch den Beizug Dritter möglich ist, der Hilfe bedarf,
 erhält betreuende Sozialhilfe.
 Leistungen
@@ -127,8 +140,11 @@ Wer über Grundeigentum oder andere Vermögenswerte verfügt, deren
 Realisierung nicht möglich oder nicht zumutbar ist, verpflichtet sich
 schriftlich zur Rückerstattung der finanziellen Sozialhilfe bei späterer
 Realisierung der Vermögenswerte.
+
 2 Die politische Gemeinde kann zur Sicherstellung die Eintragung eines
+
 Pfandrechtes im Grundbuch verlangen.
+
 Schutz der Persönlichkeit
 Art. 15.
 1 Wer um finanzielle Sozialhilfe ersucht oder solche bezieht, wird in der
@@ -138,16 +154,14 @@ Auskunfts- und Meldepflicht
 Art. 16.
 1
 Wer um finanzielle Sozialhilfe ersucht:
-
 a) erteilt wahrheitsgetreu und vollständig Auskunft;
 b) ermächtigt Amtsstellen und Dritte, Auskünfte zu erteilen.
-2 Wer finanzielle Sozialhilfe bezieht, meldet umgehend Tatsachen, die
+2
+Wer finanzielle Sozialhilfe bezieht, meldet umgehend Tatsachen, die
 Anspruch oder Berechnung verändern.
-
 Folgen ungenügender Mitwirkung
 Art. 17.
-1
-Finanzielle Sozialhilfe wird verweigert, gekürzt oder eingestellt, wenn die
+1 Finanzielle Sozialhilfe wird verweigert, gekürzt oder eingestellt, wenn die
 hilfesuchende Person insbesondere:
 a) keine oder unrichtige Auskünfte erteilt;
 b) verlangte Unterlagen nicht einreicht;
@@ -156,9 +170,10 @@ d) ihren Fähigkeiten entsprechende Arbeit ablehnt.
 Rückerstattung
 a) durch die unterstützte Person
 1. bei rechtmässigem Bezug
-Art. 18.4
-1 Wer für sich, für Familienangehörige, für eine Person, die mit ihm in
-eingetragener Partnerschaft5 lebt, oder für ein Kind, das in der Gemeinschaft
+Art. 18.5
+1
+Wer für sich, für Familienangehörige, für eine Person, die mit ihm in
+eingetragener Partnerschaft6 lebt, oder für ein Kind, das in der Gemeinschaft
 der eingetragenen Partnerschaft lebt, finanzielle Sozialhilfe bezogen hat,
 erstattet diese zurück, wenn sich seine finanzielle Lage gebessert hat und die
 Rückerstattung zumutbar ist.
@@ -167,7 +182,8 @@ Die Rückerstattung erstreckt sich auf finanzielle Sozialhilfe, welche die
 unterstützte Person für sich, für die mit ihr verheiratete oder mit ihr in
 eingetragener Partnerschaft lebende Person und ihre unmündigen Kinder
 erhalten hat.
-3 Wer für sich während der Unmündigkeit oder bis zum Abschluss einer in
+3
+Wer für sich während der Unmündigkeit oder bis zum Abschluss einer in
 dieser Zeit begonnen Ausbildung, längstens jedoch bis zur Vollendung des
 25. Altersjahres, finanzielle Sozialhilfe bezogen hat, erstattet diese zurück,
 soweit er aus Erbschaft bereichert ist.
@@ -183,8 +199,7 @@ Erben erstatten die vom Erblasser bezogene finanzielle Sozialhilfe zurück,
 soweit sie aus dem Nachlass bereichert sind.
 c) Verfahren
 Art. 21.
-1
-Die politische Gemeinde, die finanzielle Sozialhilfe geleistet hat, verfügt die
+1 Die politische Gemeinde, die finanzielle Sozialhilfe geleistet hat, verfügt die
 Rückerstattung.
 2
 Finanzielle Sozialhilfe, die vor mehr als 15 Jahren geleistet wurde, wird
@@ -200,7 +215,9 @@ Bedeutet die Rückerstattung eine grosse Härte, kann die politische
 Gemeinde den geschuldeten Betrag stunden oder erlassen.
 Beizug von Verwandten
 Art. 23.
+
 1
+
 Die zuständige politische Gemeinde fordert unterstützungspflichtige
 Verwandte zur Unterstützungsleistung auf. Sie strebt eine Vereinbarung über
 angemessene Beiträge der Verwandten an.
@@ -208,18 +225,17 @@ angemessene Beiträge der Verwandten an.
 Bestreiten die Verwandten die Unterstützungspflicht oder kommt keine
 Vereinbarung zustande, kann die politische Gemeinde beim Gericht Klage auf
 Vergütung der geleisteten finanziellen Sozialhilfe einreichen.
+
 Kostenpflicht
 a) Kostentragung und Kostenersatzpflicht
 Art. 24.
-1 Kostentragung und Kostenersatzpflicht richten sich sachgemäss nach dem
-Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger6.
-
+1
+Kostentragung und Kostenersatzpflicht richten sich sachgemäss nach dem
+Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger7.
 2
-
 Die Heimatgemeinde trägt die Kosten, wenn der Kanton St.Gallen nach den
 Bestimmungen der Bundesgesetzgebung über die Zuständigkeit für die
 Unterstützung Bedürftiger Heimatkanton ist.
-
 b) Verbot der Abschiebung
 Art. 25.
 1
@@ -234,22 +250,20 @@ betroffene Person ihn ohne behördlichen Einfluss voraussichtlich nicht
 verlassen hätte, längstens aber während fünf Jahren.
 Rechtshilfe
 Art. 26.
-1
-Die politische Gemeinde leistet Rechtshilfe insbesondere bei:
+1 Die politische Gemeinde leistet Rechtshilfe insbesondere bei:
 a) Abklärungen über Art und Ausmass der persönlichen Sozialhilfe;
 b) Rückerstattungsverfahren;
 c) Geltendmachung von Verwandtenunterstützung.
 Uneinigkeit der Gemeinden
 Art. 27.
 1
-Das zuständige Departement7 entscheidet bei Uneinigkeit der Gemeinden.
+Das zuständige Departement8 entscheidet bei Uneinigkeit der Gemeinden.
 
 III. Stationäre Sozialhilfe
 1. Stationäre Einrichtungen für Betagte
 Grundsatz
 Art. 28.
-1
-Die politische Gemeinde sorgt für ein bedarfsgerechtes Angebot an Plätzen
+1 Die politische Gemeinde sorgt für ein bedarfsgerechtes Angebot an Plätzen
 in stationären Einrichtungen zur Betreuung und Pflege von Betagten.
 2
 Sie kann die Aufgabe:
@@ -265,12 +279,13 @@ periodisch an.
 2
 In der Bedarfsplanung werden Art, Grösse, Leistungsumfang und
 Einzugsgebiet der stationären Einrichtungen festgelegt.
-3 Das zuständige Departement8 legt Bedarfsrichtwerte fest.
-Art. 30.9
+3
+Das zuständige Departement9 legt Bedarfsrichtwerte fest.
+Art. 30.10
 Qualitätsprüfung
 Art. 31.
 1
-Das zuständige Departement10 überprüft die stationären Einrichtungen
+Das zuständige Departement11 überprüft die stationären Einrichtungen
 periodisch auf ihre Qualität.
 2
 Es teilt den politischen Gemeinden im Einzugsgebiet das Resultat der
@@ -278,11 +293,13 @@ Prüfung mit.
 Private Betagten- und Pflegeheime
 a) Betriebsbewilligung
 Art. 32.
-1
-Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen
-betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes11,
+
+1 Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen
+
+betreibt, bedarf einer Betriebsbewilligung des zuständigen Departementes12,
 soweit keine Leistungsvereinbarung nach Art. 28 Abs. 2 lit. c dieses Gesetzes
 vorliegt.
+
 b) Aufsicht
 Art. 33.
 1
@@ -290,7 +307,6 @@ Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine
 Leistungsvereinbarung nach Art. 28 Abs. 2 lit. c dieses Gesetzes vorliegt. Die
 zuständige Stelle des Staates beaufsichtigt die übrigen Heime.
 c) Verordnung
-
 Art. 34.
 1
 Die Regierung erlässt durch Verordnung nähere Vorschriften über:
@@ -299,8 +315,7 @@ Betriebsbewilligung;
 b) die Heimaufsicht.
 Fachkommission für Altersfragen
 Art. 35.
-1
-Das zuständige Departement12 kann eine Fachkommission für Altersfragen
+1 Das zuständige Departement13 kann eine Fachkommission für Altersfragen
 einsetzen. Die politischen Gemeinden sind vertreten.
 2
 Die Fachkommission für Altersfragen berät die zuständigen Dienststellen
@@ -312,7 +327,8 @@ Bereich einer ganzheitlichen Alterspolitik.
 2. Stationäre Einrichtungen für schutzbedürftige Personen
 Grundsatz
 Art. 36.
-1 Der Staat richtet Beiträge an den anrechenbaren Betriebsaufwand von
+1
+Der Staat richtet Beiträge an den anrechenbaren Betriebsaufwand von
 anerkannten stationären Einrichtungen aus, die schutzbedürftigen Personen
 mit Unterstützungswohnsitz im Kanton St.Gallen Unterkunft und Betreuung
 anbieten.
@@ -328,8 +344,7 @@ Art. 37.
 1
 Die Regierung anerkennt beitragsberechtigte Institutionen. Die politischen
 Gemeinden werden angehört.
-2
-Das zuständige Departement13:
+2 Das zuständige Departement14:
 a) genehmigt Voranschlag und Betriebsrechnung;
 b) bestimmt das anrechenbare Kostgeld;
 c) legt das Verhältnis von Beitragsleistung zu anrechenbarem
@@ -350,13 +365,12 @@ Finanzielle Sozialhilfe kann nicht verrechnet werden.
 3. Andere stationäre Einrichtungen
 Grundsatz
 Art. 39.
-1
-Die politische Gemeinde sorgt für die Unterbringung von Kindern,
+1 Die politische Gemeinde sorgt für die Unterbringung von Kindern,
 Jugendlichen und Erwachsenen, die der betreuenden Sozialhilfe in einer
 stationären Einrichtung bedürfen.
 2
 Vorbehalten bleiben die Bestimmungen der Gesetzgebung über
-Staatsbeiträge an die Invalidenhilfe14 und die Sonderschulen 15.
+Staatsbeiträge an die Invalidenhilfe15 und die Sonderschulen 16.
 
 IV. Staatsbeiträge
 Grundsatz
@@ -368,20 +382,18 @@ a) Beratung und Betreuung anbieten;
 b) Kosten für die Unterbringung in besonderen Sozialhilfeeinrichtungen
 übernehmen;
 c) in der Sozialhilfe tätige Personen aus- und weiterbilden;
-
 d) Tätigkeiten ausüben, die geeignet sind, der Hilfebedürftigkeit
 vorzubeugen.
-2
-Der Staat kann Beiträge zur Förderung von Projekten der privaten
+2 Der Staat kann Beiträge zur Förderung von Projekten der privaten
 Sozialhilfe ausrichten.
 3
 Die Beiträge werden im Rahmen der durch den Staatsvoranschlag zur
 Verfügung gestellten Mittel ausgerichtet.
-
 Interkantonale Vereinbarung für soziale Einrichtungen IVSE
 a) Beiträge
-Art. 41.16
-1 Beiträge nach der Interkantonalen Vereinbarung für soziale Einrichtungen
+Art. 41.17
+1
+Beiträge nach der Interkantonalen Vereinbarung für soziale Einrichtungen
 IVSE erhalten:
 a) Heime und Einrichtungen ausserhalb des Kantons für st.gallische
 Betreuungsbedürftige;
@@ -392,32 +404,30 @@ anderer Kantone;
 Bestimmungen der Interkantonalen Vereinbarung für soziale
 Einrichtungen IVSE.
 b) Kostenübernahmegarantie
-Art. 42.17
+Art. 42.18
 1 Die zuständige Stelle des Staates leistet Kostenübernahmegarantie bei
 zivilrechtlicher Unterbringung und bei einer Unterbringung durch die Eltern
 in einem Kinder- oder Jugendheim bis zum vollendeten 20. Altersjahr.
-2
-Die Regierung kann durch Verordnung eine Verlängerung über das
+2 Die Regierung kann durch Verordnung eine Verlängerung über das
 20. Altersjahr hinaus festlegen, wenn ein Ausbildungsabschluss bevorsteht.
 c) Kostenträger
 1. bei Kinder- und Jugendheimen
-Art. 43.18
+Art. 43.19
 1 Soweit keine anderen gesetzlichen Kostenträger herangezogen werden
 können, übernimmt die zuständige politische Gemeinde bei zivilrechtlicher
 Unterbringung in ein Kinder- oder Jugendheim:
 a) die Beiträge der Unterhaltspflichtigen;
 b) einen Drittel der Leistungsabgeltung.
-2 Der Staat trägt die verbleibenden Kosten.
-3
-Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach dem
-Strafprozessgesetz 19.
+2
+Der Staat trägt die verbleibenden Kosten.
+3 Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach dem
+Strafprozessgesetz 20.
 2. bei Behinderteneinrichtungen
-Art. 44.20
+Art. 44.21
 1 Der Staat übernimmt die Leistungsabgeltung bei Behinderteneinrichtungen.
 d) Verordnungsvorschriften
-Art. 45.21
-1
-Die Regierung regelt durch Verordnung insbesondere:
+Art. 45.22
+1 Die Regierung regelt durch Verordnung insbesondere:
 a) Anerkennung st.gallischer Heime und Einrichtungen nach der
 Interkantonalen Vereinbarung für soziale Einrichtungen IVSE und nach
 diesem Gesetz;
@@ -430,19 +440,19 @@ d) Berechnung von Beiträgen der Unterhaltspflichtigen und
 Leistungsabgeltungen.
 
 V. Schlussbestimmungen
+
 Änderung bisherigen Rechts
 a) EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und
 Invalidenversicherung
 Art. 46.
 Das Einführungsgesetz zur Bundesgesetzgebung über die Alters-,
-Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 22 wird wie
+Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 23 wird wie
 folgt geändert:
 
 Art. 15 wird aufgehoben.
-
 b) Ergänzungsleistungsgesetz
 Art. 47.
-Das Ergänzungsleistungsgesetz vom 22. September 1991 23 wird wie folgt
+Das Ergänzungsleistungsgesetz vom 22. September 1991 24 wird wie folgt
 geändert:
 
 Art. 16 Abs. 1.
@@ -457,7 +467,7 @@ zu 60 Prozent.
 
 c) G über die Staatsbeiträge an die Invalidenhilfe
 Art. 48
-Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971 24
+Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971 25
 wird wie folgt geändert:
 
 Art. 1 Abs. 1.
@@ -473,13 +483,13 @@ nicht erwerbsfähiger Invalider.
 Art. 1 Abs. 2 sowie Art. 6 bis 8 und 13 werden aufgehoben.
 d) GRB über die Arbeitslosenhilfe
 Art. 49.
-Der Grossratsbeschluss über die Arbeitslosenhilfe vom 13. Januar 1994 25
+Der Grossratsbeschluss über die Arbeitslosenhilfe vom 13. Januar 1994 26
 wird wie folgt geändert:
 
 Art. 1 Abs. 1 zweiter Satz und Art. 16 werden aufgehoben.
 e) Wandergewerbegesetz
 Art. 50.
-Das Wandergewerbegesetz vom 20. Juni 1985 26 wird wie folgt geändert:
+Das Wandergewerbegesetz vom 20. Juni 1985 27 wird wie folgt geändert:
 
 Art. 1 Abs. 1.
 1
@@ -498,6 +508,7 @@ Bewilligungspflicht festlegen.
 a)die Wohltätigkeit durch die öffentliche Sammlung nicht
 missbraucht wird;
 b)Gewähr besteht für eine zweckmässige Verwendung der
+
 gesammelten Mittel;
 c)der Zeitpunkt der Sammlung mit anderen öffentlichen
 Sammlungen in Einklang steht.
@@ -508,18 +519,16 @@ Art. 23ter (neu).
 a)die zuständige Stelle des Staates für öffentliche Sammlungen
 im Kantonsgebiet oder in grösseren Teilen davon. Sie
 orientiert die betroffenen politischen Gemeinden;
-
 b)die von den Konfessionsteilen und den öffentlich-rechtlich
 anerkannten Religionsgemeinschaften bezeichneten Stellen
 für öffentliche Sammlungen, die sich auf
 Konfessionsangehörige beschränken;
 c)der Gemeinderat oder die von ihm bezeichnete Dienststelle
 für alle übrigen öffentlichen Sammlungen.
-
 f) EG zum Schweizerischen Zivilgesetzbuch
 Art. 51.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 194227 wird wie folgt geändert:
+1911/22. Juni 194228 wird wie folgt geändert:
 
 In Art. 7 wird im Abschnitt «im Familienrecht» «EG 49, 51
 (Massnahmen beim Jugendschutz)» gestrichen.
@@ -542,14 +551,12 @@ Art. 58bis (neu).
 Die politische Gemeinde sorgt für eine ganzheitliche
 Jugendhilfe. Diese umfasst Jugendarbeit, Jugendschutz und
 Jugendberatung.
-2
-Sie stellt die Zusammenarbeit in der Jugendhilfe nach den
-Bestimmungen des Schweizerischen Zivilgesetzbuches28 sicher.
+2 Sie stellt die Zusammenarbeit in der Jugendhilfe nach den
+Bestimmungen des Schweizerischen Zivilgesetzbuches29 sicher.
 2. Kontaktstelle
 
 Art. 58ter (neu).
-1
-Das zuständige Departement führt eine Kontaktstelle, die
+1 Das zuständige Departement führt eine Kontaktstelle, die
 insbesondere die Zusammenarbeit zwischen öffentlichen und
 privaten Organisationen der Jugendhilfe sowie den zuständigen
 Stellen von Staat und Gemeinden koordiniert.
@@ -566,30 +573,29 @@ Er kann Mittel aus dem Lotteriefond beiziehen.
 g) G über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge
 Art. 52.
 Das Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge vom 28.
-Juni 197929 wird wie folgt geändert:
+Juni 197930 wird wie folgt geändert:
 
 Art. 2 Abs. 1 lit. a.
-1
-Das Kind hat für die Dauer der Unterhaltspflicht der Eltern,
+1 Das Kind hat für die Dauer der Unterhaltspflicht der Eltern,
 längstens bis zum vollendeten 25. Altersjahr, Anspruch auf
 Vorschüsse für elterliche Unterhaltsbeiträge, wenn diese:
 a)in einem vollstreckbaren Urteil oder in einem
 Unterhaltsvertrag nach Art. 287 des Schweizerischen
-Zivilgesetzbuches30 festgesetzt sind;
+Zivilgesetzbuches31 festgesetzt sind;
 h) Übertretungsstrafgesetz
-
 Art. 53.
-Das Übertretungsstrafgesetz vom 13. Dezember 1984 31 wird wie folgt
+Das Übertretungsstrafgesetz vom 13. Dezember 1984 32 wird wie folgt
 geändert:
 Sammeln ohne Bewilligung
 
 Art. 9bis (neu)
-1 Wer ohne Bewilligung öffentlich sammelt oder am Ergebnis
+1
+Wer ohne Bewilligung öffentlich sammelt oder am Ergebnis
 einer nicht bewilligten Sammlung beteiligt ist, wird mit Haft
 oder Busse bestraft.
 i) G über die Verwaltungsrechtspflege
 Art. 54.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 32 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 33 wird wie
 folgt geändert:
 
 Art. 41 lit. a Ziff. 3.
@@ -599,101 +605,104 @@ a)Sozialhilfe:
 3.Verfügungen auf Rückerstattung finanzieller Sozialhilfe;
 Aufhebung bisherigen Rechts
 Art. 55.
-1 Aufgehoben werden:
+1
+Aufgehoben werden:
 a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in
-der Landwirtschaft vom 8. Juni 1953 33;
-b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 34;
+der Landwirtschaft vom 8. Juni 1953 34;
+b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964 35;
 c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14.
-Januar 199335;
+Januar 199336;
 d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung
-vom 8. Januar 198736.
+vom 8. Januar 198737.
 Übergangsbestimmungen
 a) laufende Unterstützung
 Art. 56.
 1 Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem
-Gesetz über die öffentliche Fürsorge vom 18. Mai 196437 ausgerichtet.
-2 Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21
+Gesetz über die öffentliche Fürsorge vom 18. Mai 196438 ausgerichtet.
+2
+Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21
 Abs. 2 dieses Gesetzes beginnt mit dessen Vollzugsbeginn zu laufen.
 b) Gemeindebeitrag an die Invalidenversicherung
 Art. 57.
-1 Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des
+1
+Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des
 Einführungsgesetzes zur Bundesgesetzgebung über die Alters-,
-Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 38 in der
+Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994 39 in der
 Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit
 Vollzugsbeginn des Sozialhilfegesetzes.
-2
-Sie bestimmt Zahl und Höhe der Raten.
-3 Ein Verzugszins wird nicht erhoben.
-Art. 58.39
+2 Sie bestimmt Zahl und Höhe der Raten.
+3
+Ein Verzugszins wird nicht erhoben.
+Art. 58.40
 Vollzugsvorschriften
-Art. 59.40
-1
-Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen
+Art. 59.41
+1 Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Vorschriften.
 Vollzugsbeginn
 Art. 60.
 1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+
 Finanzreferendum
 Art. 61.
-1
-Dieses Gesetz untersteht dem obligatorischen Finanzreferendum 41.
+1 Dieses Gesetz untersteht dem obligatorischen Finanzreferendum 42.
 
-Schlussbestimmung des Nachtrags vom 24. Januar 200642
+Schlussbestimmung des Nachtrags vom 24. Januar 200643
 II.
-
 Dieser Erlass wird mit Rechtsgültigkeit des Kantonsratsbeschlusses über die
 Genehmigung des Regierungsbeschlusses über den Beitritt zur
-Interkantonalen Vereinbarung für soziale Einrichtungen IVSE 43 rechtsgültig.
+Interkantonalen Vereinbarung für soziale Einrichtungen IVSE 44 rechtsgültig.
 
 1 Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung
 angenommen worden und rechtsgültig geworden am 27. September 1998; in
 Vollzug ab 1. Januar 1999. Geändert durch Nachtrag vom 24. Januar 2006,
 nGS 41-27; Abschnitt II Ziff. 13 des V. Nachtrags zur VRP vom 23. Januar
 2007, nGS 42-55 (sGS 951.1); Art. 57 FAG vom 23. September 2007, nGS
-43-38 (sGS 813.1).
+43-38 (sGS 813.1); Art. 43 des Datenschutzgesetzes vom 20. Januar 2009,
+nGS 44-37 (sGS 142.1).
 2 ABl 1997, 1769.
 3 BG über die Zuständigkeit für die Unterstützung Bedürftiger
 (Zuständigkeitsgesetz) vom 24. Juni 1977, SR 851.1.
-4 Geändert durch V. Nachtrag zur VRP.
-5 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
+4 Eingefügt durch Datenschutzgesetz.
+5 Geändert durch V. Nachtrag zur VRP.
+6 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
 Paare vom 18. Juni 2004, SR 211.231.
-6 BG über die Zuständigkeit für die Unterstützung Bedürftiger
+7 BG über die Zuständigkeit für die Unterstützung Bedürftiger
 (Zuständigkeitsgesetz) vom 24. Juni 1977, SR 851.1.
-7 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
 8 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-9 Aufgehoben durch FAG.
-10 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+9 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+10 Aufgehoben durch FAG.
 11 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
 12 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
 13 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-14 sGS 353.7.
-15 sGS 213.95.
-16 Fassung gemäss Nachtrag.
+14 Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+15 sGS 353.7.
+16 sGS 213.95.
 17 Fassung gemäss Nachtrag.
 18 Fassung gemäss Nachtrag.
-19 sGS 962.1.
-20 Fassung gemäss Nachtrag.
+19 Fassung gemäss Nachtrag.
+20 sGS 962.1.
 21 Fassung gemäss Nachtrag.
-22 sGS 350.1.
-23 sGS 351.5.
-24 sGS 353.7.
-25 sGS 361.12.
-26 sGS 552.4.
-27 sGS 911.1.
-28 Art. 317 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+22 Fassung gemäss Nachtrag.
+23 sGS 350.1.
+24 sGS 351.5.
+25 sGS 353.7.
+26 sGS 361.12.
+27 sGS 552.4.
+28 sGS 911.1.
+29 Art. 317 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-29 sGS 911.51.
-30 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-31 sGS 921.1.
-32 sGS 951.1.
-33 nGS 19-81 (sGS 373.1).
-34 nGS 28-48 (sGS 381.1).
-35 nGS 28-17 (sGS 382.1).
-36 nGS 27-24 (sGS 387.2).
-37 nGS 28-48 (sGS 381.1).
-38 sGS 350.1.
-39 Aufgehoben durch Nachtrag.
-40 Fassung gemäss Nachtrag.
-41 Art.6 RIG, sGS 125.1.
-42 nGS 41-27.
-43 sGS 381.3.
+30 sGS 911.51.
+31 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+32 sGS 921.1.
+33 sGS 951.1.
+34 nGS 19-81 (sGS 373.1).
+35 nGS 28-48 (sGS 381.1).
+36 nGS 28-17 (sGS 382.1).
+37 nGS 27-24 (sGS 387.2).
+38 nGS 28-48 (sGS 381.1).
+39 sGS 350.1.
+40 Aufgehoben durch Nachtrag.
+41 Fassung gemäss Nachtrag.
+42 Art.6 RIG, sGS 125.1.
+43 nGS 41-27.
+44 sGS 381.3.
