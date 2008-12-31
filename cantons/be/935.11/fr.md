@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/99853/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -825,9 +825,9 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 Art. 48
 Voies de droit
-1 Les recours administratifs formés contre les décisions rendues en vertu de la présente loi sont jugés par
+1 Les recours [Teneur du 29. 10. 2008] formés contre les décisions rendues en vertu de la présente loi sont
 
-la Direction de l'économie publique. [Teneur du 10. 4. 2000]
+jugés par la Direction de l'économie publique. [Teneur du 10. 4. 2000]
 2 Les décisions rendues par les associations professionnelles bernoises d'hôtellerie et de restauration
 
 concernant l'admission aux cours et aux examens ou le refus de délivrer un certificat de capacité selon
@@ -987,3 +987,6 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
 21.11.2007 L
 ROB 08–51; en vigueur dès le 1. 7. 2008
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
