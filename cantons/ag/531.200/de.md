@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4482/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -363,7 +363,7 @@ Polizeigesetz (PolG)
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über
 die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 9. Juli 1968 1).
+vom 4. Dezember 2007 1). 2)
 3
 Bis zum Entscheid gilt die Anweisung der Kantonspolizei.
 2
@@ -402,7 +402,11 @@ b) die anderen Personen ohne deren erhebliche Gefährdung in Anspruch
 genommen werden können.
 1
 
-1) SAR 271.100
+1) SAR 271.200
+2) Fassung gemäss Ziff. II./19. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 367).
 
 8
 
@@ -797,9 +801,7 @@ Betroffene Personen können gegen die Anordnung und Durchführung
 von polizeilichen Massnahmen und von polizeilichem Zwang Beschwerde
 erheben.
 2
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über
-die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 9. Juli 1968.
+Das Verfahren richtet sich nach den Bestimmungen des VRPG. 1)
 
 C. Bearbeitung von Personendaten
 
@@ -809,8 +811,6 @@ Datenbearbeitungssysteme
 
 Bekanntgabe
 von Daten
-
-16
 
 § 49
 1
@@ -841,13 +841,20 @@ Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit
 dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine
 Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten
 Interesse der betroffenen Personen ist.
-4
-Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt
-verlangt werden.
+1) Fassung gemäss Ziff. II./19. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 367).
+
+16
 
 Polizeigesetz (PolG)
 
 531.200
+
+4
+Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt
+verlangt werden.
 
 § 52
 1
@@ -890,9 +897,6 @@ des Aufwands. Der Regierungsrat legt die Ansätze für die kantonalen
 Gebühren durch Verordnung fest.
 3
 Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
-§ 56
-1
-Für die Haftung bei Schäden, die bei polizeilichen Tätigkeiten entstehen, Verantwortgelten die Bestimmungen der Kantonsverfassung, des Verantwortlich- lichkeit
 
 17
 
@@ -900,7 +904,13 @@ Für die Haftung bei Schäden, die bei polizeilichen Tätigkeiten entstehen, Ver
 
 Polizeigesetz (PolG)
 
-keitsgesetzes vom 21. Dezember 1939 1) und des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000.
+Verantwortlichkeit
+
+1
+
+§ 56
+Für die Haftung bei Schäden, die bei polizeilichen Tätigkeiten entstehen,
+gelten die Bestimmungen der Kantonsverfassung, des Verantwortlichkeitsgesetzes vom 21. Dezember 1939 1) und des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000.
 2
 Der Kanton haftet bei gemeinsamen Einsätzen von Kanton und Gemeinden für den verursachten Schaden. Der Ausgleich erfolgt nach Massgabe
 des Verschuldens.
@@ -934,10 +944,7 @@ oder von Gemeinden.
 Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften und juristische Personen. Die Anstellung von Arbeitnehmerinnen und Arbeitnehmern mit Sicherheitsaufgaben unterliegt der Meldepflicht an die Aufsichtsstelle.
 3
 Voraussetzungen für die Erteilung der Bewilligung sind die Handlungsfähigkeit und der gute Leumund der geschäftsführenden Person.
-4
-Die Bewilligung wird durch das zuständige Departement für die Dauer
-von maximal vier Jahren mit der Auflage erteilt, dass die vom Kanton
-anerkannten Qualitätsstandards, insbesondere der Branchen-GAV, eingehalten werden.
+
 1) SAR 150.100; Gesetz über die Verantwortlichkeit der öffentlichen Beamten und
 
 Angestellten und über die Haftung des Staates und der Gemeinden für ihre
@@ -949,9 +956,13 @@ Polizeigesetz (PolG)
 
 531.200
 
+Die Bewilligung wird durch das zuständige Departement für die Dauer
+von maximal vier Jahren mit der Auflage erteilt, dass die vom Kanton
+anerkannten Qualitätsstandards, insbesondere der Branchen-GAV, eingehalten werden.
 5
 Gleichwertige nicht aargauische Bewilligungen werden anerkannt. Über
 die Anerkennung entscheidet das zuständige Departement.
+4
 
 § 58
 1
