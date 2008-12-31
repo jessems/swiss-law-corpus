@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Beschluss über die Planung und die Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen und in den kantonalen Anstalten"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/22775/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/22779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -62,8 +62,11 @@ a) Status
 spezialisierte Dienst des Staates im Bereich der Informatik.
 2 Es untersteht der Finanzdirektion.
 Art. 3
+
 b) Befugnisse
+
 1 Das Amt hat insbesondere folgende Aufgaben:
+
 a) es gewährleistet die Ausarbeitung der Informatikpolitik und des
 Informatikplans und achtet auf deren Anwendung;
 b) es leistet Dienste im Bereich der Informatik (Studium, Entwicklung,
@@ -126,8 +129,11 @@ wird durch die Gesetzgebung, welche für Mitglieder von
 Staatskommissionen angewendet wird, geregelt.
 4 Das Sekretariat der Kommission wird vom Amt geführt.
 Art. 5
+
 b) Befugnisse
+
 1 Die Informatikkommission liefert ihre Vorschläge:
+
 a) zur Informatikpolitik und Informatikplanung;
 b) zu den wichtigen Informatikprojekten;
 c) zu allen anderen wichtigen Fragen im Bereich der Informatik.
@@ -142,18 +148,17 @@ Kantonale Kommission für Informatik im Unterrichtswesen
 beratende Organ des Staatsrates für Fragen der Informatik im
 Unterrichtswesen.
 2 Sie besteht aus sieben bis zehn Mitgliedern, die vom Staatsrat ernannt
-werden. Der Direktor des Amtes und der Leiter der Fachstelle FR-IKT sind
+werden. Der Direktor des Amtes und der Leiter der Fachstelle fri-tic sind
 aufgrund ihrer Funktion Mitglied, der Leiter der Fachstelle allerdings mit
-
+beratender Stimme. Das Sekretariat wird von der Fachstelle fri-tic besorgt.
 3
 
 Staatsverwaltung, Planung und Anwendung der Informatik – B
 
 122.96.11
 
-beratender Stimme. Das Sekretariat wird von der Fachstelle FR-IKT
-besorgt.
 3 Die Kommission hat folgende Aufgaben:
+
 a) zum
 Gesamtkonzept
 über
@@ -162,30 +167,42 @@ Informationsund
 Kommunikationstechnologien im Unterrichtswesen Stellung nehmen,
 Inkompatibilitäten beseitigen und alle möglichen Synergien bei seiner
 Umsetzung nutzen;
-b) die Aufsicht über die Fachstelle FR-IKT führen, zu deren Voranschlag
-Stellung nehmen und allgemein das Projekt FR-IKT begleiten;
+b) die
+Fachstelle
+fri-tic
+in
+ihren
+direktionsübergreifenden
+Koordinationsaufgaben unterstützen;
 c) Stellung nehmen zu den Berichten der Schulen der Sekundarstufe 2,
-der Berufsschulen und Lehrwerkstätten, der Bildungszentren des
-Landwirtschaftlichen Instituts des Kantons Freiburg und der
-Pädagogischen Hochschule über Bedürfnisse und künftige Projekte;
+der Berufsschulen, der Lehrwerkstätten und der Praktikumsschulen,
+der Bildungszentren des Landwirtschaftlichen Instituts des Kantons
+Freiburg, der Pädagogischen Hochschule und des Konservatoriums
+über Bedürfnisse und künftige Projekte;
 d) die Voranschläge für die Informatik an den Schulen prüfen und dazu
 Stellung nehmen.
 Art. 5b
+
 Steuerungsgruppe Informatik im Unterrichtswesen
+
 1 Die Steuerungsgruppe Informatik im Unterrichtswesen ist ein dem Amt
+
 zugewiesenes ständiges Organ, das die organisatorische und technische
-Informatikstrategie der Schulen definiert. Die Steuerungsgruppe wird vom
-Direktor des Amts präsidiert; das Amt und die Kommission für Informatik
-im Unterrichtswesen legen in gegenseitigem Einvernehmen ihre
-Zusammensetzung fest. Die Steuerungsgruppe vertritt die unter Absatz 2
-Bst. a aufgeführten Institutionen.
+Informatikstrategie der Schulen definiert.
+1bis Das Amt und die Kommission für Informatik im Unterrichtswesen
+legen in gegenseitigem Einvernehmen die Zusammensetzung der
+Steuerungsgruppe fest. Die Steuerungsgruppe vertritt die Institutionen
+nach Absatz 2 Bst. a. Sie wird vom Direktor des Amts präsidiert. Der
+Leiter der Fachstelle fri-tic ist aufgrund seiner Funktion stimmberechtigtes
+Mitglied.
 2 Die Befugnisse der Steuerungsgruppe erstrecken sich auf:
-a) die Schulen der Sekundarstufe 2, die Berufsschulen und
-Lehrwerkstätten, die Bildungszentren des Landwirtschaftlichen
-Instituts des Kantons Freiburg, die Pädagogische Hochschule, die
-Fachstelle FR-IKT sowie auf die übrigen Schulen und Dienststellen,
-die das für die Schulen bestimmte kantonale Netzwerk in Anspruch
-nehmen (die Schulen);
+a) die Schulen der Sekundarstufe 2, die Berufsschulen, die
+Lehrwerkstätten und die Praktikumsschulen, die Bildungszentren des
+Landwirtschaftlichen Instituts des Kantons Freiburg, die Pädagogische
+Hochschule einschliesslich der Fachstelle fri-tic, das Konservatorium
+sowie auf die übrigen Schulen und Dienststellen, die das für die
+Schulen bestimmte kantonale Netzwerk in Anspruch nehmen (die
+Schulen);
 b) die Lehrpersonen, die Schüler und Studierenden sowie die Mitglieder
 des
 technischen
@@ -196,8 +213,6 @@ die
 Informationssysteme der Schulen benutzen.
 3 Die Steuerungsgruppe hat folgende Aufgaben:
 a) technische und organisatorische Weisungen erlassen;
-b) die Nachkontrolle der technischen Realisierungen und Wartung
-sicherstellen;
 
 4
 
@@ -205,6 +220,8 @@ Staatsverwaltung, Planung und Anwendung der Informatik – B
 
 122.96.11
 
+b) die Nachkontrolle der technischen Realisierungen und Wartung
+sicherstellen;
 c) die Budgetplanung und die technische Planung erstellen und die
 diesbezügliche qualitative und finanzielle Nachkontrolle sicherstellen;
 d) die für das reibungslose Funktionieren der Informationssysteme der
@@ -229,8 +246,11 @@ Informatiksicherheit.
 3 Sie wird, gestützt auf das Gutachten der Informatikkommission, vom
 Staatsrat definiert.
 Art. 6a
+
 b) Informatiksicherheitskonzept
+
 1 Das Informatiksicherheitskonzept legt die Standardanforderungen für die
+
 Informatiksicherheit fest. Es enthält insbesondere:
 a) eine Umschreibung der Verantwortlichkeiten für die Sicherheit der
 Informatiksysteme, -anwendungen und -netze;
@@ -245,9 +265,6 @@ die
 Identifikationsverfahren, die Verwaltung von Passwörtern, die
 Datenverschlüsselung, die Verwaltung von Protokolldateien und die
 Vernichtung der Daten.
-2 Es berücksichtigt die Sicherheitsanforderungen für den Schutz der
-Personendaten und wird der kantonalen Datenschutzkommission zur
-Stellungnahme vorgelegt.
 
 5
 
@@ -255,8 +272,12 @@ Staatsverwaltung, Planung und Anwendung der Informatik – B
 
 122.96.11
 
-3 Es wird regelmässig nachgeführt und den Benutzern in geeigneter Form
+2
 
+Es berücksichtigt die Sicherheitsanforderungen für den Schutz der
+Personendaten und wird der kantonalen Datenschutzkommission zur
+Stellungnahme vorgelegt.
+3 Es wird regelmässig nachgeführt und den Benutzern in geeigneter Form
 zur Kenntnis gebracht.
 Art. 7
 Informatikplan
@@ -267,9 +288,12 @@ Kantons koordiniert.
 3 Er wird, gestützt auf das Gutachten der Informatikkommission, vom
 Staatsrat genehmigt.
 Art. 8
+
 Schlussbestimmungen
+
 1 Dieser Beschluss tritt am 1. Januar 1988 in Kraft.
 2 Der Beschluss vom 13. Juli 1982 über den Status, die Organisation, die
+
 Verantwortlichkeiten und Kompetenzen des Rechenzentrums von Freiburg
 wird aufgehoben.
 3
