@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.5"
 title: "Wildschadenverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/125621/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/125624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22501"
 format: "pdf"
 ---
@@ -29,15 +29,17 @@ b. nicht standortgerechte Bestände überführt oder umgewandelt werden sollen.
 § 2. 1 Ist der Jungwald nicht mehr gefährdet oder mangels Unter- Beseitigung
 halt der Schutzeinrichtungen nicht mehr geschützt, müssen diese der Schutzbeseitigt werden. Die Jagdgesellschaft oder der Forstdienst können die einrichtungen
 Beseitigung verlangen.
-2 An die Kosten der Beseitigung können Beiträge ausgerichtet werden, wenn die Schutzeinrichtungen ordnungsgemäss unterhalten und
-diese nicht länger als nötig stehen gelassen worden sind.
+2 . . .6
 § 3. An die Kosten für die Biotophege wie die Pflanzung von Ver- Biotophege
 biss- und Fegegehölzen, die Offenhaltung von einwachsenden Waldwiesen oder die Bepflanzung von Strassenböschungen können Beiträge aus dem Wildschadenfonds ausgerichtet werden.
 § 4. Der Beitragsanteil für Massnahmen, die im Januar, Februar Beitragsanteil
 oder März vor Beginn einer neuen Pachtperiode bewilligt werden, ist der Jagdgesellschaft
 von der neuen Jagdgesellschaft zu tragen.
+§ 4 a.4 Werden die vom Amt für Landschaft und Natur verfügten Nichteinhalten
+Rehwildabschüsse in einem Jagdjahr nicht erreicht, können Beiträge, des Abschussdie gestützt auf § 45bis des Jagdgesetzes2 ausgerichtet worden sind, ganz planes
+oder teilweise von der Jagdgesellschaft zurückgefordert werden.
 
-1. 10. 06 - 54
+1. 4. 09 - 64
 
 1
 
@@ -53,10 +55,9 @@ Schutzeinrichtungen entscheidet der Gemeinderat.
 2. Wildschadenverhütung in der offenen Flur
 Schutzmassnahmen
 
-§ 6. 1 Die Bewirtschafterin oder der Bewirtschafter erstellt im
+§ 6.5 1 Die Bewirtschafterin oder der Bewirtschafter erstellt im
 Einvernehmen mit der Jagdgesellschaft und der Fischerei- und Jagdverwaltung die notwendigen Wildschadenverhütungsmassnahmen.
-2 Beiträge für Schutzmassnahmen werden ab einer Fläche von
-mindestens zehn Aren ausgerichtet für
+2 Beiträge für Schutzmassnahmen werden ab einer Fläche von mindestens zehn Aren ausgerichtet für
 a. Obst- und Beerenkulturen,
 b. Gemüse ohne Konservengemüse, Kartoffeln und andere Kulturen
 mit hohem Deckungsbeitrag, wenn erste Wildschäden aufgetreten
@@ -69,14 +70,15 @@ d. Reben an besonders wildschadengefährdeten Stellen,
 e. Mais, Konservengemüse, Getreide und andere Kulturen mit tiefem
 Deckungsbeitrag, sofern durch die Abwehrmassnahmen grosse
 Schäden verhindert und diese nicht in andere Gebiete verlagert
-werden. Bei diesen Kulturen besteht keine Pflicht zur Verhütung
-von Wildschaden.
+werden.
+3 Zusätzlich zu den Beiträgen gemäss Abs. 2 können weitere Vergütungen ausbezahlt werden, insbesondere für
+a. Nachsaaten und die Instandstellung von Feldkulturen,
+b. das Ergreifen weiterer Kulturmassnahmen zur Vermeidung wildschadenbedingter Ertragsausfälle in Folgekulturen.
 
 Wildaustritt
 
-§ 7. Beiträge an Schutzmassnahmen, die länger als zwei Jahre
-bestehen bleiben, werden nur ausgerichtet, wenn vom Waldrand ein
-Abstand von mindestens fünf Metern eingehalten wird.
+§ 7.5 Beiträge an Schutzmassnahmen werden nur ausgerichtet,
+wenn vom Waldrand ein Abstand von mindestens fünf Metern eingehalten wird.
 
 Beseitigung
 der Anlagen
@@ -88,24 +90,19 @@ Zweckentfremdung
 
 § 9. Wird eine Schutzmassnahme vor Ablauf von acht Jahren seit
 der Erstellung für andere Zwecke verwendet, muss der Beitrag anteilmässig zurückerstattet werden.
-
-Zuständigkeit
-
-§ 10. Streitigkeiten über die Erstellung und Beseitigung von
-Schutzmassnahmen entscheidet das Amt für Landschaft und Natur.
-
 2
 
 Wildschadenverordnung
 
 922.5
 
+§ 10. Streitigkeiten über die Erstellung und Beseitigung von Zuständigkeit
+Schutzmassnahmen entscheidet das Amt für Landschaft und Natur.
+
 3. Gemeinsame Bestimmungen
-§ 11. 1 Beiträge werden nur ausgerichtet für Massnahmen, die Beitragsvoraussetzung,
+§ 11. 1 Beiträge werden nur ausgerichtet für Massnahmen, die Beitragsvoraussetzungen
 den Richtlinien der Baudirektion3 entsprechen.
-Verfahren
-2 Massnahmen, die vor der Beitragszusicherung ausgeführt werden, sind nicht beitragsberechtigt.
-3 Beitragsgesuche sind auf dem Formular der Fischerei- und Jagdverwaltung einzureichen.
+2 und 3 . . .6
 § 12. 1 Die Jagdgesellschaft kann Massnahmen für die Verhütung Eigenleistung
 und Behebung von Wildschaden selber ausführen, sofern dies fach- der Jagdgesellschaft,
 und zeitgerecht erfolgt.
@@ -117,26 +114,27 @@ Planung von Schutzmassnahmen teilzunehmen, und kann selbst solche Massnahmen
 verlangen.
 
 II. Ermittlung und Entschädigung von Wildschaden
-§ 14. Geschädigte haben einen Wildschaden sofort nach der Fest- Meldung
+§ 14.5 1 Geschädigte melden einen Wildschaden sofort nach der Meldung
 des Schadens
-stellung einem Mitglied der Jagdgesellschaft zu melden.
-§ 15. Die Höhe des Wildschadens wird von den Geschädigten Ermittlung
-des Schadens
-und der Jagdgesellschaft gemeinsam ermittelt.
-§ 16. 1 Bei Schäden an Waldbäumen wird festgestellt, ob die Schätzung
-Bäume den Schaden ohne bleibenden Nachteil auszuheilen vermögen. des Schadens
-Ist dies der Fall, wird der Schaden nach Massgabe der erforderlichen a. An WaldErholungszeit und des Zuwachsverlustes berechnet. Kann der Scha- bäumen
-den nicht mehr ausgeheilt werden, gilt der Minderwert als Schaden.
+Feststellung der von der Jagdgesellschaft bezeichneten Stelle.
+2 Das für Wildschäden zuständige Mitglied der Jagdgesellschaft
+vereinbart mit der oder dem Geschädigten umgehend die zu ergreifenden Sofortmassnahmen, um weitere Schäden möglichst zu verhindern.
+§ 15.5 1 Die Baudirektion legt das Verfahren zur Ermittlung und Ermittlung
+des Schadens,
+die Ansätze zur Entschädigung von Wildschäden fest.
+Entschädigungs2 Sie bestimmt eine Fachperson, die mit den Parteien die Höhe des
+ansätze
+Wildschadens ermittelt. Im Übrigen richtet sich das Verfahren nach
+§§ 21 ff.
+§ 16. 1 Bei Schäden an Waldbäumen wird festgestellt, ob die Bäu- Schätzung
+me den Schaden ohne bleibenden Nachteil auszuheilen vermögen. Ist des Schadens
+dies der Fall, wird der Schaden nach Massgabe der erforderlichen Er- a. An Waldholungszeit und des Zuwachsverlustes berechnet. Kann der Schaden bäumen
+nicht mehr ausgeheilt werden, gilt der Minderwert als Schaden.
 2 Falls beschädigte Bäume ersetzt werden müssen, ist ihr Wert
 unter Abzug des Holzwertes sowie der Wertverminderung des neuen
 Bestandes infolge der veränderten Mischungsverhältnisse als Schaden
 anzunehmen.
-§ 17. 1 Bei Schäden an Feldern und Wiesen wird der Wert fest- b. An Feldern
-gestellt, den die geschädigte Kultur zur Zeit der Ernte erfahrungs- und Wiesen
-gemäss ohne den Wildschaden hätte. Massgebend dafür ist die Wegleitung des Schweizerischen Bauernverbandes für die Schätzung von
-Kulturschäden. Von diesem Betrag werden abgezogen
-
-1. 10. 06 - 54
+1. 4. 09 - 64
 
 3
 
@@ -144,12 +142,17 @@ Kulturschäden. Von diesem Betrag werden abgezogen
 
 Wildschadenverordnung
 
+b. An Feldern
+und Wiesen
+
+§ 17. 1 Bei Schäden an Feldern und Wiesen wird der Wert festgestellt, den die geschädigte Kultur zur Zeit der Ernte erfahrungsgemäss ohne den Wildschaden hätte. Massgebend dafür ist die Wegleitung des Schweizerischen Bauernverbandes für die Schätzung von
+Kulturschäden. Von diesem Betrag werden abgezogen
 a. die eingesparten Besorgungs- und Erntekosten,
 b. der geschätzte Ertrag, der trotz Beschädigung noch zu erwarten ist,
 c. der geschätzte Ertrag, der durch Wiederanbau im selben Jahr noch
 erzielt werden kann, abzüglich Wiederanbaukosten.
-2 Lässt sich die Schadenhöhe nicht mit genügender Sicherheit feststellen, kann jede Partei verlangen, dass der Schaden zur Zeit der
-Reife auf Grund der dann gültigen Preise festgesetzt wird.
+2 . . .6
+
 c. An Obstbäumen
 und Reben
 
@@ -184,17 +187,14 @@ c. beitragsberechtigte Wildschadenverhütungsmassnahmen gemäss
 § 1 Abs. 2 und § 6 Abs. 2 lit. a–d trotz einer vorhersehbaren Gefährdung der geschädigten Fläche nicht durchgeführt haben,
 d. nicht standortgerechte Baumarten angepflanzt und nicht geschützt
 haben,
-e. Nutztiere, die üblicherweise innerhalb eines raubwilddichten Zaunes oder Stalles gehalten werden, nicht so geschützt haben,
-
 4
 
 Wildschadenverordnung
 
 922.5
 
-f.
-
-Weisungen des Schiedsrichters oder des Schiedsgerichtes nicht
+e. Nutztiere, die üblicherweise innerhalb eines raubwilddichten Zaunes oder Stalles gehalten werden, nicht so geschützt haben,
+f. Weisungen des Schiedsrichters oder des Schiedsgerichtes nicht
 befolgt haben.
 3 Der Schadenersatz entfällt in den Fällen gemäss § 45 Abs. 5 des
 Jagdgesetzes2 sowie bei Schäden an Ziergeflügel und Heimtieren.
@@ -223,16 +223,18 @@ vertreten lassen, wenn sie aus wichtigen Gründen verhindert sind.
 § 26. Der Schiedsrichter und das Schiedsgericht können von sich Sachverständige
 aus oder, bei Leistung eines angemessenen Kostenvorschusses, auf
 Begehren einer Partei einen Sachverständigen beiziehen.
-§ 27. Im Schiedsverfahren besteht ein Anspruch auf Partei- Parteientschädigung nur, wenn eine Partei das Verfahren auf mutwillige oder entschädigung
-grobfahrlässige Weise veranlasst oder erschwert hat.
 
-1. 10. 06 - 54
+1. 4. 09 - 64
 
 5
 
 922.5
+Parteientschädigung
 
 Wildschadenverordnung
+
+§ 27. Im Schiedsverfahren besteht ein Anspruch auf Parteientschädigung nur, wenn eine Partei das Verfahren auf mutwillige oder
+grobfahrlässige Weise veranlasst oder erschwert hat.
 
 IV. Schlussbestimmungen
 Wildschongebiete
@@ -260,6 +262,12 @@ OS 55, 534.
 LS 922.1.
 3 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+4 Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In
+Kraft seit 1. Januar 2009.
+5 Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In
+Kraft seit 1. Januar 2009.
+6 Aufgehoben durch RRB vom 17. Dezember 2008 (OS 64, 4; ABl 2009, 39). In
+Kraft seit 1. Januar 2009.
 2
 
 6
