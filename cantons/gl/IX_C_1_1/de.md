@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/33463/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/33464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6820"
 format: "pdf"
 ---
@@ -138,8 +138,7 @@ erforderlich machen.
 3. Tourismusfonds
 Art. 10
 1 Die Beiträge werden aus dem Tourismusfonds erbracht.
-2
-Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung
+2 Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung
 über den Finanzhaushalt1) geführt und von der Staatskasse verwaltet.
 1)
 
@@ -236,7 +235,7 @@ Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und
 Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen.
 2 Die Gemeinden können die Erhebung und Verwendung dieser Abgaben
 Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 5
 
@@ -245,7 +244,7 @@ IX C/1/1
 Tourismusentwicklungsgesetz
 
 6. Vollzug und Rechtspflege
-Art. 17
+Art. 17 *
 Rechtspflege und Vollstreckung
 1
 
@@ -253,7 +252,9 @@ Gegen Verfügungen der Gemeinden kann binnen 30 Tagen beim zuständigen Departem
 Beschwerde geführt werden.
 2 Rechtskräftige Entscheide über die Entrichtung von Kurtaxen und Tourismusförderungsabgaben sowie über die Rückforderung von Beiträgen sind
 vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
-3
+3 Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben Entscheide betreffend
+die Rückforderung gewährter Finanzhilfen.
+4
 Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem
 Gesetz über die Verwaltungsrechtspflege1).
 Art. 18
@@ -271,7 +272,11 @@ Das Gesetz vom 5. Mai 1991 zur Förderung des Tourismus wird aufgehoben.
 Art. 20
 Inkrafttreten
 Dieses Gesetz tritt auf den 1. Januar 2008 in Kraft.
-
+Änderung des Gesetzes:
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 520)
+Art. 17 Abs. 3 (n), Abs. 3 bisher zu Abs. 4 in Kraft ab 1. Januar 2009
+(Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
 1) GS III G/1
 
 6
