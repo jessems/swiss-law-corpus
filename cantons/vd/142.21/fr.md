@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d33faba0-593b-4e6f-b860-72b756dfbbd9/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cbdf4040-45e3-40d5-8515-e6a802f43313/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "portal-html"
 ---
@@ -569,11 +569,11 @@ décrète
 
 <sup>1</sup> Les décisions sur opposition rendues par le directeur de l'établissement peuvent faire l'objet d'un recours au département.
 
-<sup>2</sup> Le recours doit être formé par écrit dans les vingt jours dès notification de la décision sur opposition. Il doit être motivé.
+<sup>2</sup> …
 
-###### Art. 74 Recours de droit administratif[^33]
+###### Art. 74 Procédure[^33]
 
-<sup>1</sup> Les décisions rendues par le département en application de la présente loi, en première instance ou sur recours, peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
+<sup>1</sup> Au surplus, la loi sur la procédure administrative[^34] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 # Titre XI Dispositions transitoires et finales
 
@@ -628,8 +628,8 @@ décrète
 [^31]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^32]: Historique: Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
 [^33]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009)
-[^34]: Code des obligations du 30 mars 1911, RS 220
-[^35]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^34]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^35]: Code des obligations du 30 mars 1911, RS 220
 [^36]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
 [^37]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 [^38]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
