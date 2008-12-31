@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.255.1"
 title: "Verordnung über die Anstellung und Gehälter an den Musikschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/116373/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/116413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21242"
 format: "pdf"
 ---
@@ -19,7 +19,9 @@ Fassung vom 4. 6. 2008]
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 3 des Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG
 [BSG 430.250]) sowie Artikel 10 Absatz 3 des Dekretes vom 24. November 1983 über Musikschulen und
-Konservatorien (MSD [BSG 423.413]), [Ingress Fassung vom 4. 6. 2008]
+Konservatorien (MSD) [Aufgehoben durch Musikschulgesetz vom 8. 6. 2011, BSG 432.31] , [Ingress Fassung
+vom 4. 6. 2008]
+
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 I. Allgemeines
@@ -27,7 +29,7 @@ Art. 1 [Fassung vom 4. 6. 2008]
 Geltungsbereich
 Diese Verordnung gilt für die Lehrkräfte sowie die Trägerinnen und Träger von Schulleitungsfunktionen an
 den anerkannten allgemeinen Musikschulen sowie an der Swiss Jazz School Bern (nachstehend
-Musikschulen
+Musikschulen).
 Art. 2 [Fassung vom 4. 6. 2008]
 Anwendbares Recht
 Wo in den nachstehenden Bestimmungen nichts anderes geregelt ist, unterstehen Lehrkräfte sowie
@@ -69,8 +71,8 @@ Schweizerischen Musikpädagogischen Verbandes oder über ein vom Verband Bernisc
 Musikschulen anerkanntes Diplom verfügt.
 
 Art. 5
-Vollpensum der Lehrkräfte an den Musikschulen
 
+Vollpensum der Lehrkräfte an den Musikschulen
 1 Als Vollpensum für die Lehrkräfte an den Musikschulen gelten 912 Stunden Unterricht pro Jahr, in der
 
 Regel organisiert in 36 Unterrichtswochen mit 38 Lektionen zu 40 Minuten.
@@ -139,8 +141,8 @@ die Altersentlastung im Rahmen von Artikel 48 Absatz 1 LAV. [Fassung vom 4. 6. 2
 Art. 11a [Eingefügt am 4. 6. 2008]
 Die Regelung der Nebenbeschäftigung von Lehrpersonen an Musikschulen erfolgt nach Artikel 85 Absatz
 1 und 2 LAV.
-Art. 12
 
+Art. 12 [Fassung vom 15. 10. 2008]
 Anwendbarkeit des Personalrechts
 Das allgemeine Personalrecht des Kantons gilt für
 a
@@ -149,19 +151,22 @@ den Anspruch auf Teuerungszulagen,
 
 b
 
-den Anspruch auf Betreuungszulagen,
+den Anspruch auf Familienzulagen,
 
 c
 
-den Anspruch auf Treueprämien,
+den Anspruch auf Betreuungszulagen,
 
 d
 
-den Besoldungsnachgenuss Angehöriger.
+den Anspruch auf Treueprämien,
+
+e
+
+die Gehaltsfortzahlung Angehöriger.
 
 Art. 13
-Kinderzulagen
-Die Kinderzulagen richten sich nach dem kantonalen Kinderzulagengesetz.
+... [Aufgehoben am 15. 10. 2008]
 Art. 14
 Einstufung der Lehrkräfte an den Musikschulen
 Das Gehalt der Lehrkräfte an den Musikschulen entspricht der Gehaltsklasse 6.
@@ -193,8 +198,8 @@ Vorrang des Dekretes
 Bis zur Änderung des Dekretes vom 24. November 1983 über Musikschulen und Konservatorien sind die
 Musikschulen und die Konservatorien berechtigt, den Gehaltsanstieg ab Erfahrungsstufe 17
 leistungsabhängig zu gestalten.
-Art. 23
 
+Art. 23
 Grundsatz zur Überführung
 Die Überführung vom bisherigen in das neue Gehaltssystem erfolgt nach den Bestimmungen der
 Lehreranstellungsgesetzgebung.
@@ -630,3 +635,7 @@ BAG 97–48, in Kraft am 1. 8. 1997
 Änderungen
 4.6.2008 V
 BAG 08–69, in Kraft am 1. 8. 2008
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
