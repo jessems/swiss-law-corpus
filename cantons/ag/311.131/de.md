@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.131"
 title: "Verordnung über das Krankenpflegepersonal"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1181/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/406"
 format: "pdf"
 ---
@@ -122,13 +122,12 @@ Im Falle der Übertretung trifft sie die nötigen Anordnungen.
 3
 Sie ist befugt, Übertretungen von geringfügiger Bedeutung mit einer
 Verwarnung oder einer Ordnungsbusse bis Fr. 100.– zu ahnden.
-§ 8
+§ 8 3)
 1
-Gegen die Verfügung des Departements Gesundheit und Soziales kann
-innert 20 Tagen beim Regierungsrat Beschwerde geführt werden. 3)
+Gegen den Entscheid des Departements Gesundheit und Soziales kann
+innert 30 Tagen beim Regierungsrat Beschwerde geführt werden.
 2
-Die rechtskräftigen Verfügungen und Entscheide sind gerichtlichen
-Urteilen gleichgestellt.
+Die rechtskräftigen Entscheide sind gerichtlichen Urteilen gleichgestellt.
 § 9
 1
 Widerhandlungen gegen diese Verordnung werden gemäss § 40 des
@@ -137,15 +136,16 @@ bestraft 4).
 2
 Wenn in leichten Fällen die Ahndung durch Verwaltungszwang gemäss
 § 7 hievor erfolgt ist, kann von einer Strafverfolgung abgesehen werden.
+
 1) Obsolet; heute gilt § 37 lit. e des Gesundheitsgesetzes.
 2) Fassung
 
 gemäss Ziff. 30 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 375).
-3) Fassung gemäss Ziff. 30 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 375).
+3) Fassung gemäss Ziff. 12. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 457).
 4) Heute: § 66 des Gesundheitsgesetzes
 
 3
