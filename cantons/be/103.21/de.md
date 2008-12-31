@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/129940/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -198,16 +198,14 @@ Ausgaben des Amtsanzeigers jeweils für das laufende und das vorangegangene Jahr
 Art. 16
 1 Gegen Verfügungen über die Abweisung unzulässiger Veröffentlichungen (Art. 11) kann bei der Justiz-,
 
-Gemeinde- und Kirchendirektion Verwaltungsbeschwerde geführt werden.
-2 Gegen Entscheide der Justiz-, Gemeinde- und Kirchendirektion betreffend die Abweisung unzulässiger
+Gemeinde- und Kirchendirektion Beschwerde [Fassung vom 29. 10. 2008] geführt werden.
+2 ... [Aufgehoben am 29. 10. 2008]
+3 Im übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-Veröffentlichungen kann beim Regierungsrat Verwaltungsbeschwerde geführt werden. Dieser entscheidet
-endgültig.
-3 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
-
+(VRPG [BSG 155.21]). [Fassung vom 29. 10. 2008]
 7. Übergangs- und Schlussbestimmungen
-
 Art. 17
+
 Übergangsbestimmungen
 1 Die zum Zeitpunkt des Inkrafttretens staatlich anerkannten Amtsanzeiger behalten ihre Anerkennung.
 2 Sie haben ihre Satzungen oder Verlagsverträge innert fünf Jahren seit dem Inkrafttreten den
@@ -1027,6 +1025,8 @@ Umbauten
 Bekanntmachung betreffend die
 Verrechnungssteuer
 
+1
+
 7.3
 
 Mitteilungen betreffend den
@@ -1056,8 +1056,6 @@ für die direkte Bundessteuer
 8.
 
 Erziehungsdirektion [Fassung
-
-1
 
 1
 
@@ -1461,3 +1459,5 @@ BAG 04–86, in Kraft am 1. 1. 2005
 BAG 06–103, in Kraft am 1. 11. 2006
 5.3.2008 V
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 08–32 (II.), in Kraft am 1. 5. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009

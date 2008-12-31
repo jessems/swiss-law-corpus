@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "103.21"
 title: "Verordnung über die Amtsanzeiger"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/129940/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/129946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23110"
 format: "pdf"
 ---
@@ -195,17 +195,16 @@ officielle d'avis de l'année en cours et de l'année précédente.
 Art. 16
 1 Les décisions concernant le refus de publications illicites (art. 11) peuvent être attaquées par un recours
 
-administratif auprès de la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-2 Les décisions sur recours de la Direction de la justice, des affaires communales et des affaires
+[Teneur du 29. 10. 2008] auprès de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques concernant le refus de publications illicites peuvent être attaquées par un recours
-administratif auprès du Conseil-exécutif. Celui-ci statue en dernier ressort.
-3 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives [RSB 155.21] sont
+ecclésiastiques.
+2 ... [Abrogé le 29. 10. 2008]
+3 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-applicables.
+(LPJA) [RSB 155.21] sont applicables. [Teneur du 29. 10. 2008]
 7. Dispositions transitoires et finales
-
 Art. 17
+
 Dispositions transitoires
 1 Les feuilles officielles d'avis conservent la reconnaissance de l'Etat dont elles jouissent au moment de
 
@@ -421,12 +420,12 @@ séquestre pour maladies des
 abeilles; uniquement dans la
 feuille d'avis du district concerné)
 
-1*
-
 3.12
 
 Procédure en cas de dommages 1*
 dus aux intempéries
+
+1*
 
 3.13
 
@@ -531,21 +530,21 @@ techniques,
 empoisonnements de
 poissons, etc.)
 
-1*
-
-1
-
 b
 
 exploitation de la régale de
 la pêche
 
+1*
+
+1
+
+1
+
 c
 
 organes de contrôle de la
 surveillance de la pêche
-
-1
 
 1
 
@@ -654,6 +653,8 @@ a
 vaccinations, maladies
 transmissibles
 
+4
+
 b
 
 conseils en diététique
@@ -670,8 +671,6 @@ d
 services régionaux
 d’urgences médicales et
 dentaires
-
-4
 
 2
 2
@@ -764,6 +763,8 @@ Publication concernant
 l’inscription au registre foncier
 d’immeubles lacustres
 
+1*
+
 5.7
 
 Mesures extraordinaires
@@ -855,8 +856,11 @@ surveillance des fondations
 Communications et appels
 concernant les assurances
 sociales
+a
 
-1*
+de la Caisse de
+compensation du canton
+de Berne (CCB)
 
 1*
 
@@ -871,12 +875,6 @@ sociales
 12
 
 6.
-
-a
-
-de la Caisse de
-compensation du canton
-de Berne (CCB)
 
 b
 
@@ -969,16 +967,18 @@ b
 attributions de secteurs à
 la police régionale
 
-2
-
-5
-
 c
 
 mesures spéciales de
 police dans les domaines
 de la circulation, de la
 sûreté et de la criminalité
+
+2
+
+5
+
+4
 
 d
 
@@ -992,8 +992,6 @@ e
 appel aux parents et aux
 détenteurs de véhicules au
 début de l'année scolaire
-
-4
 
 4
 
@@ -1158,8 +1156,7 @@ continue
 
 Communications de l'Office de
 1*
-e
-l’enseignement secondaire du 2
+l’enseignement secondaire du 2e
 degré et de la formation
 professionnelle, des écoles
 professionnelles, des écoles
@@ -1251,7 +1248,8 @@ bernoise
 
 Communications de l’Office de
 1*
-l’enseignement secondaire du 2e
+e
+l’enseignement secondaire du 2
 degré et de la formation
 professionnelle, concernant en
 particulier les manifestations, les
@@ -1330,10 +1328,6 @@ l'environnement
 
 2*
 
-1
-
-2
-
 9.11
 
 Appels de nature générale à la
@@ -1348,12 +1342,14 @@ d'obstacles au vol
 
 1
 
+1
+
+2
+
 9.13
 
 Procédure de consultation
 relative aux horaires
-
-1
 
 9.14
 
@@ -1457,15 +1453,18 @@ Prise et levée de mesures de
 circulation dans le domaine des
 routes cantonales et nationales
 
+Appendice
+11.8.1993 O
+BL 1993/554; en vigueur dès le 1. 1. 1994
+
+1
+
 2
 
 1*
 
 1*
 
-Appendice
-11.8.1993 O
-BL 1993/554; en vigueur dès le 1. 1. 1994
 Modifications
 27.8.1997 O
 ROB 97–69; en vigueur dès le 1. 11. 1997
@@ -1488,3 +1487,6 @@ ROB 06–103; en vigueur dès le 1. 11. 2006
 5.3.2008 O
 ROB 08–32 (II.); O sur l’organisation et les tâches de la Direction de l’instruction publique (Ordonnance
 d’organisation INS, OO INS); en vigueur dès le 1. 5. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
