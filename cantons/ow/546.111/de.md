@@ -1,449 +1,514 @@
 ---
 jurisdiction: "OW"
 number: "546.111"
-title: "Ausführungsbestimmungen über die Feuerwehrorgane des Kantons und die Feuerwehrkasse"
+title: "Ausführungsbestimmungen zum Feuerwehrgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/68753/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13425"
 format: "pdf"
 ---
 
 546.111
 Ausführungsbestimmungen
-über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-vom 1. Februar 19831
+zum Feuerwehrgesetz
+vom 2. Dezember 20081
 
-Der Regierungsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19682,
-in Ausführung von Artikel 1 Absatz 2 der Verordnung über die Feuerwehr
-vom 19. Dezember 19803, Artikel 3 Absatz 2, Artikel 30 Absatz 2 und
-Artikel 35 der Feuerpolizei-Verordnung vom 30. Oktober 19704 sowie
-Artikel 3 der Verordnung betreffend die Beitragspflicht der Feuerversicherungsgesellschaften vom 25. Februar 19155,
-als Ausführungsbestimmungen:
+Der Regierungsrat des Kantons Obwalden,
+gestützt auf Artikel 37 des Feuerwehrgesetzes (FWG) vom 23. Oktober
+20082,
+beschliesst:
 
-I. Feuerwehrorgane des Kantons
+I. Vorbeugender Brandschutz
 Art. 1
 
-Amtsdauer der Feuerwehrkommission
-
-Die Amtsdauer der Feuerwehrkommission beträgt vier Jahre.
-Art. 2
-
-Aufgaben der Feuerwehrkommission
+Brandschutzvorschriften (Art. 3 FWG)
 
 1
 
-Die Feuerwehrkommission ist für die Durchführung der Feuerpolizei
-zuständig, soweit das Feuerschutzgesetz und die gestützt darauf erlassenen
-Verordnungen sowie diese Ausführungsbestimmungen nicht ausdrücklich
-ein anderes Organ als zuständig erklären.
-
+Die Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen
+(VKF)
+bestehen
+aus
+der
+Brandschutznorm,
+den
+Brandschutzrichtlinien und den Prüfbestimmungen.
 2
 
-Ihr kommen insbesondere folgende Aufgaben zu:
-a. Genehmigung der Kostenvoranschläge der Gemeinden für beitragsberechtigte Materialanschaffungen;
-b. Prüfung der Rechnungen von Materialanschaffungen für die Genehmigung durch den Regierungsrat;
-c. Prüfung von Beitragsgesuchen, Projekten und Kostenberechnungen und
-Bewilligung von Beiträgen;
-d. Festlegung der Kurse für die Kader und Spezialisten der Feuerwehren
-und die Organe der Brandschutzkontrolle;
-e. Prüfung der Kursberichte zuhanden des Regierungsrates;
-f. Bewilligung der Anschaffung von Instruktionsmaterial für die Kurse sowie
-der persönlichen Ausrüstung des Feuerwehrinspektors und der
-Feuerwehrinstruktoren;
-g. Erlass von Weisungen und Richtlinien über die Bekleidung und
-Ausrüstung der Feuerwehren;
-h. Aufstellung des Voranschlages für die Feuerwehrkasse zuhanden des
-Regierungsrates.
-Art. 3
-
-Ausgabenbefugnis der Feuerwehrkommission
-
-Die Feuerwehrkommission ist berechtigt, einmalige für den gleichen Zweck
-bestimmte Ausgaben im Rahmen dieser Ausführungsbestimmungen bis zu
-einem Betrag von Fr. 25 000.– zu beschliessen. Für höhere Ausgaben stellt
-sie dem Regierungsrat Antrag.6
-
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-
-Art. 4
-
-546.111
-
-Allgemeine Aufgaben des Feuerwehrinspektors
-
-1
-
-Der Feuerwehrinspektor ist zuständig zur Erteilung der feuerpolizeilichen
-Bewilligung für Um- und Neubauten gemäss den Richtlinien für den
-Feuerschutz und den Richtlinien des Brandverhütungsdienstes (BVD).
-
-2
-
-Er steht den kantonalen und kommunalen Behörden als Fachberater zur
-Verfügung.
-
+Die Brandschutzvorschriften können im Internet3 eingesehen oder bei der
+Fachstelle für vorbeugenden Brandschutz bezogen werden.
 3
 
-Er organisiert die Kurse für die Kader und Spezialisten der Feuerwehren
-und die Organe der Brandschutzkontrolle. Er prüft die Kursabrechnungen
-zuhanden des Regierungsrates.
+Die Brandschutznorm und die Brandschutzrichtlinien VKF werden zulasten
+der Feuerwehrkasse abgegeben:
+a. den kantonalen Feuerpolizeiorganen,
+b. in je einem Exemplar den Einwohnergemeinden.
+Art. 2
 
-4
+Baulicher Brandschutz
+a. kantonaler/kommunaler Zuständigkeitsbereich (Art. 5 FWG)
 
-Er führt das Protokoll der Feuerwehrkommission.
+1
+Bauten mit normalem Brandrisiko und/oder geringer Personengefährdung
+im Zuständigkeitsbereich der Gemeinde sind:
+a. Wohnbauten bis und mit vier Wohngeschossen und bis höchstens acht
+Wohnungen;
+b. landwirtschaftliche Bauten;
+c. Einstellräume für Motorfahrzeuge in Bauten nach Bst. a und b, sofern
+deren Grundfläche weniger als 600 m² beträgt;
+d. Bauten, in denen Feuerungsanlagen unter 70 Kilowatt vorhanden sind
+und/oder keine feuergefährlichen Stoffe oder Waren gelagert werden.
+2
+Alle anderen Bauten sind Bauten mit erhöhtem Brandrisiko und/oder
+grosser Personengefährdung im Zuständigkeitsbereich des Kantons.
+
+Art. 3
+
+b. Kontrollrhythmus und Kontrollgebühr
+
+1
+Der Kanton kontrolliert die Bauten in seinem Zuständigkeitsbereich je nach
+dem Grad der Gefährdung, in der Regel alle fünf bis zehn Jahre (Art. 6
+Abs. 2 FWG).
+2
+
+Bei Nachkontrollen werden Gebühren von Fr. 50.– bis Fr. 500.– erhoben;
+bei einem ausserordentlichen Aufwand kann die Gebühr bis Fr. 1 000.–
+betragen (Art. 31 Abs. 2 und 3 FWG).
+Art. 4
+
+Kaminfegerdienst
+a. Kontroll- und Reinigungspflicht (Art. 8 Abs. 1 FWG)
+
+Die Kontrolle der Feuerungsanlage sowie nötigenfalls deren Reinigung hat
+jährlich zu erfolgen.
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
 
 Art. 5
 
-Überwachung der Feuerwehren
-
-1
-
-Der Feuerwehrinspektor überwacht die Organisation, die Alarmierung, die
-Ausbildung und die Ausrüstung der Feuerwehren.
-
-2
-
-Es obliegen ihm dabei folgende Aufgaben:
-a. er inspiziert regelmässig die Gemeindefeuerwehren; soweit notwendig,
-kann er Feuerwehrinstruktoren beiziehen;
-b. er inspiziert wenigstens alle drei Jahre die Feuerwehrlokale, die
-Fahrzeuge und das Feuerwehrmaterial der Gemeinden sowie das
-Feuerwehrmaterial der öffentlichen und privaten Betriebe, an das durch
-die kantonale Feuerwehrkasse Beiträge geleistet wurden oder solchen
-Betrieben gehört, die gemäss Artikel 20 des Feuerschutzgesetzes eine
-Betriebsfeuerwehr unterhalten;
-c. über die Inspektionen erstattet er der kantonalen Feuerwehrkommission
-Bericht; sind besondere Massnahmen notwendig, so entscheidet er
-darüber im Einvernehmen mit dem Sicherheits- und Gesundheitsdepartement;7
-d. er erlässt Weisungen und Richtlinien für den Unterhalt des Materials und
-die Ausbildung;
-e. er kann Kommandanten, Vizekommandanten und kantonale Feuerwehrinstruktoren zu Rapporten aufbieten;8
-f. er organisiert und beaufsichtigt die Abnahme von Feuerwehr-Fahrzeugen, Gerätschaften und Bauten sowie der technischen Einrichtungen;
-soweit notwendig, kann er dafür Spezialisten beiziehen.
-
-II. Feuerwehrkasse
-Art. 6
-1
-
-Kassenführung
-
-Der Kanton führt eine Feuerwehrkasse.
-
-2
-
-Die Feuerwehrkommission stellt den jährlichen Voranschlagsentwurf auf
-und nimmt von der Jahresrechnung Kenntnis. Der Voranschlag und die auf
-das Jahresende abzuschliessende Rechnung sind durch den Regierungsrat
-zu genehmigen.
-
-3
-4
-
-Das Zahlungs- und Rechnungswesen obliegt der Staatskasse.
-
-Die Feuerwehrkasse wird geäufnet:
-a. aus den Beiträgen der Feuerversicherungsgesellschaften;
-b. aus den Beiträgen der Gemeinden für ihre Kostenanteile an den
-Feuerwehrkursen, Rapporten, Materialanschaffungen usw.;
-c. aus den Zinsen;
-d. aus den übrigen allfälligen Einnahmen, die im direkten Zusammenhang
-mit der Feuerpolizei stehen.
-
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-
 546.111
 
-5
+b. Zulassungsverfahren (Art. 9 Abs. 3 FWG)
 
-Die verfügbaren Mittel sind für Zwecke der Feuerpolizei nach den
-besonderen Vorschriften dieser Ausführungsbestimmungen einzusetzen.
-Die Auszahlungen dürfen nur nach Massgabe der verfügbaren Mittel
-erfolgen. Die Beitragszusicherungen werden angemessen befristet.
+1
 
-6
+Gesuche zur selbstständigen Berufsausübung als Kaminfegerin oder
+Kaminfeger sind an die kantonale Fachstelle zu richten.
+2
 
-Die einzelnen Rechnungen und die Auszahlungsaufträge sind durch den
-Vorsitzenden der Feuerwehrkommission zu visieren.
+Die kantonale Fachstelle veröffentlicht regelmässig im Internet und im
+Amtsblatt die zugelassenen Kaminfegerinnen und Kaminfeger.
+Art. 6
+
+c. Pflichten der Kaminfegerin oder des Kaminfegers
+(Art. 9 Abs. 3 FWG)
+
+1
+
+Die Kaminfegerin oder der Kaminfeger hat:
+a. die Kontroll- und Reinigungspflicht im ganzen Kantonsgebiet auszuüben;
+b. Mängel an den Feuerungsanlagen zu melden:
+– der Gebäudeeigentümerin oder dem Gebäudeeigentümer,
+– der kantonalen Fachstelle; diese ist bei Feuerungsanlagen über
+70 Kilowatt für die Nachkontrolle verantwortlich.
+2
+Die Kontrolle sowie die Reinigung ist der Gebäudeeigentümerin oder dem
+Gebäudeeigentümer schriftlich zu bescheinigen.
+
 Art. 7
 
-Volle Kostentragung
+Organe des Kantons
+a. Volkswirtschaftsdepartement
 
-Aus der Feuerwehrkasse werden bezahlt:
-a. die Kosten des Besuchs von auswärtigen Kursen und Rapporten;
-b. die Kosten des Instruktionsmaterials für Feuerwehr- und Brandschutzkontrollkurse;
-c. die Uniform des Feuerwehrinspektors und der kantonalen Feuerwehrinstruktoren;
-d. die Prämien für die Haftpflichtversicherung der kantonalen Feuerwehrinstruktoren;
-e. die Beiträge an Organisationen, die im Dienste der Brandverhütung tätig
-sind und mit denen der Regierungsrat ein Abkommen getroffen hat;
-f. die Beiträge an den Feuerwehrverband Obwalden und an die
-schweizerische Feuerwehr-Instruktorenvereinigung für die kantonalen
-Instruktoren;
-g. die Entschädigungen an die Mitglieder der kantonalen Feuerwehrkommission sowie die Aufwendungen für den Feuerwehrinspektor,
-seinen Stellvertreter und die Rechnungsführung;9
-h. die Kosten der Anschaffung von Mobiliar, Büromaterial und Drucksachen
-für die Feuerwehrkommission und das Feuerwehrinspektorat;
-i. die Kosten der feuerpolizeilichen Veröffentlichungen;
-k. weitere Kosten, die dem Kanton bei der Förderung der Massnahmen zur
-Brandverhütung oder Brandbekämpfung entstehen.
+Das Volkswirtschaftsdepartement:
+a. ordnet im Zuständigkeitsbereich des Kantons die Ersatzvornahme an
+oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FWG);
+b. ordnet Massnahmen bei gewerblichen und industriellen Betrieben an,
+wenn es die Gefährdung erfordert (Art. 10 Abs. 2 FWG).
 Art. 8
 
-Entschädigungen bei Kursen und Rapporten
+b. Fachstelle für vorbeugenden Brandschutz
+
+Die Fachstelle für vorbeugenden Brandschutz hat als ausführendes Organ
+des Departements im kantonalen Zuständigkeitsbereich insbesondere
+folgende Aufgaben:
+a. erteilt feuerpolizeiliche Bewilligungen (Art. 4, Art. 5 Abs. 2 FWG);
+b. erteilt Zulassungsbewilligungen für die selbstständige Kaminfegertätigkeit
+(Art. 9 Abs. 1 FWG);
+c. kontrolliert die Bauten nach Art. 6 Abs. 2 FWG und die Betriebe nach
+Art. 10 Abs. 1 FWG;
+d. ordnet im Unterlassungsfall Kontrolle und Reinigung der Feuerungsanlagen an (Art. 8 Abs. 3 FWG);
+e. ordnet die Behebung von Mängeln an (Art. 12 Abs. 1 FWG);
+f. ordnet Sofortmassnahmen bei unmittelbarer Brand- oder Explosionsgefahr an (Art. 12 Abs. 3 FWG);
+g. organisiert die Aus- und Weiterbildung der Brandschutzsachverständigen;
+h. bewilligt einen abweichenden Kontrollrhythmus für Feuerungsanlagen.
+Art. 9
+
+c. Feuerwehrinspektorat
+
+Das Feuerwehrinspektorat ordnet die Massnahmen bei
+Brandgefahr in mehreren Gemeinden an (Art. 13 Abs. 2 FWG).
+
+erhöhter
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
+
+Art. 10
+
+546.111
+
+Organ der Einwohnergemeinde:
+Einwohnergemeinderat
+
+Der Einwohnergemeinderat:
+a. regelt im kommunalen Zuständigkeitsbereich die Zuständigkeit für die
+feuerpolizeiliche Beurteilung und Bewilligung (Art. 5 Abs. 1 FWG), die
+Kontrollen (Art. 6 Abs. 1 FWG), die Anordnung zur Mängelbehebung
+(Art. 12 Abs. 1 FWG), und von Sofortmassnahmen bei unmittelbarer
+Brand- oder Explosionsgefahr (Art. 12 Abs. 3 FWG);
+b. ordnet im Zuständigkeitsbereich der Gemeinde die Ersatzvornahme an
+oder erlässt ein Benutzungsverbot (Art. 12 Abs. 2 FWG);
+c. ordnet Massnahmen bei erhöhter Brandgefahr an (Art. 13 Abs. 1 FWG).
+
+II. Feuerwehr
+Art. 11
+
+Gemeindefeuerwehr (Art. 15 Bst. a FWG)
 
 1
 
-Die Teilnehmer eines Feuerwehr- oder Brandschutzkontrollkurses oder
--rapportes erhalten ein Taggeld von Fr. 160.–, das zu drei Vierteln den
-Gemeinden belastet wird.10
+Die
+Gemeindefeuerwehr
+ist
+nach
+den
+Empfehlungen
+der
+Feuerwehrkoordination
+Schweiz
+auszubilden
+und
+den
+örtlichen
+Gegebenheiten entsprechend auszurüsten. Material und Fahrzeuge sind
+nach Übungen und Ernstfalleinsätzen unverzüglich wieder instand zu
+stellen.
 2
-
-Die Instruktoren erhalten ein Taggeld von Fr. 250.–, der Rechnungsführer
-ein Taggeld von Fr. 200.–.11
+Der Einsatz der Feuerwehr auf dem Schadenplatz richtet sich nach den
+geltenden Ausbildungsvorschriften der Feuerwehrkoordination Schweiz.
 3
 
-Es wird ihnen ein Mittagessen und allenfalls ein Nachtessen abgegeben.
-Nicht eingenommene Mahlzeiten werden nicht vergütet.
+Die Feuerwehrkommandantin oder der Feuerwehrkommandant hat nach
+einem Einsatz der Feuerwehrinspektorin oder dem Feuerwehrinspektor
+schriftlich Bericht zu erstatten.
+Art. 12
 
+Organe des Kantons
+a. Regierungsrat
+
+Neben den im Feuerwehrgesetz (Art. 16 Abs. 2) genannten Aufgaben ist der
+Regierungsrat zuständig:
+a. für die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr (Art. 19
+Abs. 1 Bst. b FWG);
+b. zur Beschaffung der zentralen Alarmanlage (Art. 22 Abs. 1 FWG);
+c. für das Festlegen der von der Feuerwehr zu bezahlenden Beiträge an die
+Kosten der Alarmierungsanlage (Art. 22 Abs. 2 FWG).
+Art. 13
+
+b. Sicherheits- und Justizdepartement
+
+Das Sicherheits- und Justizdepartement:
+a. ist Aufsichtsbehörde über die Feuerwehr;
+b. bezeichnet die Feuerwehrinspektorin oder den Feuerwehrinspektor und
+die Stellvertretung;
+c. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FWG) und
+Rückgriff im Zuständigkeitsbereich des Kantons (Art. 33 FWG).
+Art. 14
+
+c. Feuerwehrinspektorat (Art. 15 Bst. a FWG)
+
+Die Feuerwehrinspektorin oder der Feuerwehrinspektor:
+a. ist die fachlich vorgesetzte Stelle der Gemeindefeuerwehr;
+b. beantragt die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr und
+regelt deren Zusammenarbeit mit der Gemeindefeuerwehr (Art. 19 Abs. 1
+Bst. b und Abs. 3 FWG);
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
+
+546.111
+
+c. koordiniert und überwacht die Organisation, die Alarmierung, den
+Einsatz, die Ausbildung und Ausrüstung der Gemeinde- und
+Betriebsfeuerwehr sowie der Stützpunkte insbesondere mit Inspektionen,
+Rapporten, dem Erlass von Weisungen und Richtlinien sowie durch
+Abnahmen von Fahrzeugen, Gerätschaften, Bauten und technischen
+Einrichtungen;
+d. ernennt die kantonalen Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren und stellt ihre Ausbildung sicher (Art. 21 Bst. b FWG);
+e. organisiert die Kurse für die Kader und Spezialistinnen oder Spezialisten
+der Feuerwehr in Zusammenarbeit mit den kantonalen Feuerwehrinstruktorinnen und Feuerwehrinstruktoren (Art. 21 Bst. a FWG).
+Art. 15
+
+Organ der Einwohnergemeinde:
+Einwohnergemeinderat
+
+Der Einwohnergemeinderat:
+a. sorgt dafür, dass genügend Hydrantenanlagen und Wasserbezugsorte
+vorhanden sind (Art. 20 Abs. 1 FWG);
+b. kann von der Eigentümerin oder vom Eigentümer angemessene Beiträge
+erheben (Art. 20 Abs. 2 FWG);
+c. entscheidet, welche Betriebe eine Löschgruppe zu bilden haben (Art. 19
+Bst. a FWG);
+d. bestimmt eine Kommission für Dienstpflichtentscheide (Art. 24 Abs. 3
+und Art. 25 Abs. 1 und 2 FWG); dieser haben mindestens die
+Feuerwehrkommandantin oder der Feuerwehrkommandant und die
+Stellvertretung anzugehören;
+e. regelt die Organisation und den Einsatz der Gemeindefeuerwehr im
+Einzelnen (Art. 18 und 34 FWG);
+f. ernennt die Feuerwehrkommandantin oder den Feuerwehrkommandanten und die Vizekommandantin oder den Vizekommandanten sowie
+die Feuerwehroffizierinnen und Feuerwehroffiziere;
+g. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FWG) und
+Rückgriff (Art. 33 FWG).
+
+III. Finanzielles
+Art. 16
+
+Beiträge der privaten Versicherungsgesellschaften
+(Art. 27 Abs. 3 FWG)
+
+1
+Für die Risiken Feuer- und Elementarschäden haben die privaten
+Versicherungsgesellschaften einen jährlichen Beitrag von 5 Rappen je
+Fr. 1 000.– Versicherungssumme zu entrichten. Als Grundlage zur
+Berechnung des jeweiligen Betrags gelten die auf Ende des
+vorhergehenden Jahres abgeschlossenen Versicherungsverträge.
+2
+
+Die Beiträge sind der Finanzverwaltung zu melden (Art. 27 Abs. 2 FWG).
+
+Art. 17
+
+Feuerwehrkasse (Art. 27 Abs. 4 FWG)
+a. Grundsatz
+
+1
+
+Die Feuerwehrkasse wird durch das Feuerwehrinspektorat geführt. Das
+Zahlungs- und Rechnungswesen erfolgt durch die Finanzverwaltung.
+2
+
+Die Feuerwehrkasse wird geäufnet aus:
+a. den Beiträgen der Versicherungsgesellschaften,
+b. den Zinsen.
+3
+
+Auszahlungen dürfen nur nach Massgabe der verfügbaren Mittel erfolgen.
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
+
+Art. 18
+
+546.111
+
+b. Entschädigungen bei Kursen und Rapporten
+(Art. 21 Bst. c FWG)
+
+1
+Die Teilnehmenden eines durch den Kanton organisierten Feuerwehr- oder
+Brandschutzkontrollkurses erhalten ein Taggeld von Fr. 200.–.
+2
+Die kantonalen Feuerwehrinstruktorinnen oder Feuerwehrinstruktoren
+sowie die Stellvertreterin oder der Stellvertreter der kantonalen
+Feuerwehrinspektorin oder des kantonalen Feuerwehrinspektors erhalten
+ein Taggeld von Fr. 250.–.
+3
+
+Die Rechnungsführerin oder der Rechnungsführer erhält ein Taggeld von
+Fr. 200.–.
 4
 
-Kann die tägliche Anreise nicht zugemutet werden, so wird eine Unterkunft
-zur Verfügung gestellt.
+Ergänzend gilt die Spesenregelung für die kantonale Verwaltung4.
 
 5
 
-Als Reisespesen werden die Kosten eines Billetts zweiter Klasse vergütet.
-
-6
-
-Dem Kursstab werden zusätzlich die ausgewiesenen und von der
-Feuerwehrkommission genehmigten Unkosten vergütet.
-
-7
-
-Die Entschädigung für den Materialverwalter des Kurses und für anderes
-Hilfspersonal wird gemäss den Ansätzen der betreffenden Gemeinden
-ausgerichtet.
-
-8
-
-Die Entschädigung für Fachspezialisten wird von der Feuerwehrkommission festgelegt.
-
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-Art. 9
-
-546.111
-
-Ordentliche Beiträge
-
+Der
+Stellvertreterin
+oder
+dem
+Stellvertreter
+der
+kantonalen
+Feuerwehrinspektorin oder des kantonalen Feuerwehrinspektors wird zudem
+eine Pauschalentschädigung von Fr. 3 000.– ausbezahlt.
+Art. 19
 1
 
-Dem Kanton und seinen unselbständigen Anstalten, den Gemeinden und
-den Wasserversorgungsgenossenschaften werden folgende ordentliche
-Beiträge ausgerichtet:
-1. 40 bis 50 Prozent an:
-a. die Anschaffung von persönlichen Ausrüstungen, Schutzbekleidungen
-und des Dienstreglements;
-b. die Anschaffung von allgemeinem Feuerwehrmaterial;
-c. die Anschaffung von Atemschutzgeräten;
-d. die Stundenentschädigung der Brandschutzkontrolleure im Rahmen
-von Fr. 30.–;12
-e. die Ersatzfüllung von feuerwehreigenen Feuerlöschgeräten und
-Feuerlöschapparaten;
-f. die Kosten des Abfüllens der Pressluftflaschen für die Atemschutzgeräte der Gemeindefeuerwehren;
-g. die Beiträge der Gemeinden für die Unfall- und Krankenversicherung
-an die Hilfskasse des schweizerischen Feuerwehrverbandes;
-2. 30 bis 40 Prozent an:
-a. den Unterhalt der Hydranten und Wasserbezugsstellen für Motorspritzen, einschliesslich des Hydrantenersatzes;
-b. die Kosten von Föhnwachen;
-c. das Wasserwehrmaterial;
-d. die Amortisationskosten und Abonnementsgebühren für FeuerwehrAlarmeinrichtungen;
-e. die Einrichtungen für den Unterhalt und die Pflege von Feuerwehrmaterial und Geräten;
-3. 20 bis 30 Prozent an:
-a. die von der Feuerwehrkommission bewilligte Überholung von Feuerwehrgeräten, Motorspritzen und Motorfahrzeugen;
-b. das Honorar der Gemeinde-Feuerwehrkommandanten.
-2
+c. jährlicher Pauschalbeitrag (Art. 28 FWG)
 
-Unter Überholung von Feuerwehrgeräten, Motorspritzen und Feuerwehrfahrzeugen fallen nur solche Arbeiten, welche durch die Lieferfirma oder
-durch ausgewiesene Fachspezialisten ausgeführt werden. Die entsprechenden Kostenberechnungen sind dem Kostenvoranschlag beizulegen.
-Art. 10
-
-1
-
-Ausserordentliche Beiträge
-
-Dem Kanton und seinen unselbständigen Anstalten, den Gemeinden und
-den Wasserversorgungsgenossenschaften werden folgende ausserordentliche Beiträge ausgerichtet:
-1. 60 bis 70 Prozent an:
-die Neuerstellung von Hydranten ohne Schieber und Zuleitungen;
-2. 40 bis 50 Prozent an:
-a. die Anschaffung von Geräten mit chemischen Löschmitteln;
-b. die Anschaffung von Übermittlungsgeräten;
-c. die Erstellung oder Erweiterung von Alarmeinrichtungen;
-d. die Erstellung von Löschwasser-Reservoiren und Wasserbezugsstellen für Motorspritzen;
-3. 20 bis 40 Prozent an:
-a. die Anschaffung von Feuerwehr-Motorfahrzeugen, Motorspritzen und
-mechanischen Anhängeleitern;
-b. die Anschaffung von Schlauchwasch- und Trocknungsanlagen;
-c. die Neubauten, Umbauten und Renovationen von Feuerwehrgerätelokalen;
-
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-
-546.111
-
-d. die Erstellung von Pumpenanlagen.
-2
-
-Beitragsgesuche sind mit Kostenberechnungen und den notwendigen
-Beilagen der Feuerwehrkommission einzureichen. Werden Anschaffungen
-und Ausgaben ohne Genehmigung und Beitragszusicherung der zuständigen kantonalen Instanz veranlasst, so entfällt der Beitragsanspruch.
-Art. 11
-
-Feiwillige Beiträge
-
-1
-
-Den Gemeinden und Wasserversorgungsgenossenschaften können an die
-Erstellungskosten der Wasserleitungen oder an die Gesamtkosten der
-Wasserversorgungen entsprechend deren Wert für den Feuerschutz
-Beiträge bewilligt werden.
+Der jährliche Gesamtbetrag beträgt Fr. 200 000.–.
 
 2
 
-An Hausinstallationen und private Anschlussleitungen werden keine
-Beiträge ausgerichtet mit Ausnahme von Feuerhahnen, wenn zugleich
-Löschgeräte angeschafft und stationiert werden.
-
+Die für den Verteilschlüssel massgebenden statistischen Zahlen beruhen
+auf dem Stand 31. Dezember 2007; sie werden alle fünf Jahre neu erhoben.
 3
 
-Ein Rechtsanspruch auf solche Beiträge besteht nicht.
+Die Auszahlung der Pauschalbeiträge an die Gemeinden erfolgt jeweils
+Mitte Jahr.
+Art. 20
 
-Art. 12
-
-Beiträge an Betriebe und Gebäudeeigentümer
-
-1
-
-Öffentlichen und privaten Betrieben sowie Gebäudeeigentümern können
-für folgende Anschaffungen Beiträge ausgerichtet werden:
-1. 40 bis 60 Prozent an:
-die Neuerstellung von Hydranten ohne Schieber und Zuleitungen;
-2. 20 bis 40 Prozent an:
-a. die Anschaffung von persönlichen Ausrüstungen für Betriebsfeuerwehren;
-b. die Anschaffung von Feuerwehrgeräten, Feuerwehrmaterial und
-Feuerlöschposten;
-3. 10 bis 30 Prozent an:
-a. die Erstellung von Löschwasser-Reservoiren und Wasserbezugsstellen für Motorspritzen;
-b. die Erstellung von automatischen Feuermelde- und Alarmanlagen;
-beitragsberechtigt sind jedoch nur die Apparate und die Grundausrüstung;
-c. die Erstellung von ständigen Löscheinrichtungen, wie Sprinkler- und
-Berieselungsanlagen; beitragsberechtigt sind jedoch nur die Apparate
-ohne Hauptleitungen des Wassers.
-
-2
-
-Für Beitragsleistungen müssen in jedem Fall vor Aufgabe der Bestellung
-oder Inangriffnahme der Arbeiten Beitragsgesuche mit Kostenberechnungen
-und den notwendigen Beilagen der Feuerwehrkommission zur Genehmigung und Beitragszusicherung eingereicht werden. Wenn Anschaffungen
-erfolgen oder Arbeiten in Angriff genommen werden, bevor eine
-Genehmigung oder Beitragszusicherung vorliegt, hat das den Verlust der
-Beiträge zur Folge.
-Art. 13
-
-Beiträge an Feuerlöschapparate
+d. ausserordentliche Beiträge (Art. 29 Abs. 5 FWG)
 
 1
 
-Soweit es die finanziellen Mittel der Feuerwehrkasse erlauben, können an
-die Anschaffungskosten von im Brandschutzregister eingetragenen und
-durch die Vereinigung kantonaler Feuerversicherungen geprüften Handfeuerlöscher Beiträge bis zu 20 Prozent ausgerichtet werden.
-
+Es werden folgende ausserordentliche Beiträge ausgerichtet:
+a. 20 Prozent für Neubauten, Erweiterungsbauten und Renovationen von
+Feuerwehrlokalen,
+b. 20 Prozent
+für
+Anschaffungen
+von
+Schlauchwaschund
+Trocknungsanlagen,
+c. 40 Prozent für Anschaffungen von Feuerwehrmotorfahrzeugen, von
+Lösch- und Rettungsgerätschaften,
+d. 40 Prozent für Löschwasserreservoirs und Wasserbezugsstellen für
+Motorspritzen.
 2
 
-Die Feuerwehrkommission setzt die Beiträge und die Bedingungen fest,
-unter denen Beiträge ausgerichtet werden können.
+Es können folgende ausserordentliche Beiträge ausgerichtet werden:
+a. bis 60 Prozent an die Neuerstellung und den Ersatz von Hydranten ohne
+Schieber und Zuleitungen,
+b. bis 20 Prozent für die Erstellung von Brandmelde- und automatischen
+Löschanlagen,
+c. bis 20 Prozent für besondere Kühl- und Löschanlagen gemäss den
+Brandschutzvorschriften,
+d. bis 40 Prozent an die persönlichen Feuerwehrausrüstungen der
+Angehörigen von Betriebsfeuerwehren und Löschgruppen.
+Die Höhe des Beitrags richtet sich nach der Bedeutung der Anlage für die
+Öffentlichkeit und den zur Verfügung stehenden Mitteln.
+3
 
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-Art. 14
+Bei der Festsetzung von ausserordentlichen Beiträgen werden nur die nach
+Abzug allfälliger Beiträge Dritter verbleibenden Kosten angerechnet. In den
+Beitragsgesuchen sind die Beiträge Dritter einzeln anzugeben.
+Art. 21
+1
+
+e. Verfahren (Art. 29 Abs. 5 FWG)
+
+Gesuche für ausserordentliche Beiträge sind dem Feuerwehrinspektorat
+einzureichen. Für die einzelnen Gesuchsarten gilt:
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
 
 546.111
 
-Beitrag nach Elementarereignis
+a. Beitragsgesuche für mobile Anschaffungen sind mit Offerten und den
+notwendigen Beilagen einzureichen. Werden Anschaffungen und Ausgaben ohne Genehmigung und Beitragszusicherung veranlasst, so
+entfällt der Beitragsanspruch;
+b. Beitragsgesuche für länger andauernde Einsätze der Feuerwehr bei
+Elementarereignissen sind von der Einwohnergemeinde spätestens zwei
+Monate nach dem Ereignis einzureichen;
+c. alle anderen Beitragsgesuche müssen in jedem Fall vor Aufgabe der
+Bestellung oder Inangriffnahme der Arbeiten mit Kostenberechnungen
+und
+den
+notwendigen
+Beilagen
+zur
+Genehmigung
+und
+Beitragszusicherung eingereicht werden. Ansonsten kann dies den
+Verlust der Beiträge zur Folge haben.
+2
+
+Die Feuerwehrinspektorin oder der Feuerwehrinspektor
+Beitragsgesuche und stellt der zuständigen Behörde Antrag.
+Art. 22
+
+prüft
+
+die
+
+Bewilligungsinstanzen (Art. 29 Abs. 5 FWG)
 
 1
 
-Wenn einer Gemeinde bei einem Elementarereignis ausserordentlich hohe
-Kosten aus dem Einsatz der Feuerwehr erwachsen, kann ein Beitrag aus
-der Feuerwehrkasse gewährt werden.
-
+Das Feuerwehrinspektorat bewilligt Beiträge bis Fr. 10 000.–, das
+Sicherheits- und Justizdepartement Beiträge bis Fr. 100 000.– bei
+Bauwerken und Fr. 50 000.– bei Lieferungen und Dienstleistungen.
 2
 
-Beitragsgesuche sind innert Monatsfrist mit den Ausgabenbelegen der
-Feuerwehrkommission einzureichen. Diese unterbreitet das Gesuch mit
-ihrem Antrag dem Regierungsrat.
-Art. 15
+Höhere Beiträge werden durch den Regierungsrat bewilligt.
 
-Anrechenbare Kosten
+Art. 23
+
+Kostenersatz nach Feuerwehreinsätzen (Art. 30 Abs. 5 FWG)
+a. Zuständigkeit
+
+Der Kostenersatz wird verfügt:
+a. vom Einwohnergemeinderat bei Einsätzen der Gemeindefeuerwehr,
+b. vom Sicherheits- und Justizdepartement bei Stützpunkteinsätzen.
+Art. 24
+
+b. Rechnungsstellung
 
 1
 
-Bei der Festsetzung der Beiträge werden nur die nach Abzug allfälliger
-Beiträge Dritter dem Gesuchsteller verbliebenen Kosten angerechnet.
-
+Die Kosten für Feuerwehreinsätze werden von der Einwohnergemeinde
+direkt in Rechnung gestellt.
 2
 
-In den Beitragsgesuchen sind die Beiträge Dritter (Bund, Kanton,
-Gemeinde usw.) einzeln anzugeben.
-Art. 16
+Die Kosten für Stützpunkteinsätze werden vom Feuerwehrinspektorat in
+Rechnung gestellt.
+Art. 25
 
-Abrechnung und Kostenvoranschlag der Gemeinden
+c. Schadenersatz, Entschädigung an Dritte
+(Art. 23 Abs. 5 FWG)
 
 1
 
-Die Gemeinden haben jeweils auf den 31. Oktober die Jahresabrechnungen über die beitragsberechtigten Ausgaben abzuschliessen und bis
-spätestens 15. November mit den Originalbelegen dem Feuerwehrinspektorat einzureichen.
-
+Ansprüche auf Schadenersatz oder auf Entschädigung sind beim
+Feuerwehrkommando zuhanden des Einwohnergemeinderates geltend zu
+machen.
 2
 
-Abrechnungen der Gemeinden, die verspätet oder unvollständig
-eingereicht werden, bleiben für das betreffende Jahr unberücksichtigt.
+Der Einwohnergemeinderat leitet Ansprüche, die Stützpunkteinsätze
+betreffen, an das Feuerwehrinspektorat weiter.
 
-3
+IV. Übergangs- und Schlussbestimmungen
+Art. 26
 
-Es sind nur die für ordentliche Beiträge massgeblichen Ausgaben in die
-Abrechnung aufzunehmen. Die Abrechnungen für ausserordentliche
-Beiträge sind mit Beilage der bezahlten Rechnungen laufend dem
-Feuerwehrinspektorat einzusenden.
+Änderung bisherigen Rechts
 
-4
-
-Die Einwohnergemeinden haben jedes Jahr als Beilage zur Jahresrechnung einen Kostenvoranschlag einzureichen.
-
-III. Schlussbestimmungen
-Art. 17
+Die Änderungen bisherigen Rechts werden im Anhang5 geregelt.
+Art. 27
 
 Aufhebung bisherigen Rechts
 
-Die mit diesen Ausführungsbestimmungen in Widerspruch stehenden
-Vorschriften werden aufgehoben, insbesondere die Ausführungsvorschriften
-über das Feuerwehrwesen und die Feuerlöschkasse vom 2. September
-196913.
-Art. 18
+Es werden aufgehoben:
+a. die Ausführungsbestimmungen über die Feuerwehrorgane des Kantons
+und die Feuerwehrkasse vom 1. Februar 19836,
+
+Ausführungsbestimmungen zum Feuerwehrgesetz
+
+546.111
+
+b. die Technischen Weisungen für die Feuerpolizei vom 30. November
+20047,
+c. die Ausführungsbestimmungen über den Kaminfegerdienst vom
+10. Februar 19758,
+d. der Regierungsratsbeschluss betreffend das Auffüllen und den Verkauf
+von Kleinballonen vom 10. September 19739.
+Art. 28
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten rückwirkend ab 1. Januar 1983 in
-Kraft.
+Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
 
 1
-
 2
 3
 4
@@ -453,31 +518,12 @@ Kraft.
 8
 9
 
-LB XVIII, 175; geändert durch Nachtrag vom 29. Juni 1993, in Kraft seit 1. Januar 1993
-(LB XXII, 292), Nachtrag vom 16. August 1994, in Kraft seit 1. September 1994
-(LB XXIII, 134), Nachtrag vom 27. April 2004, in Kraft rückwirkend seit 1. Januar 2004
-(ABl 2004, 595), und Nachtrag vom 12. Oktober 2004, in Kraft seit 1. Januar 2005
-(ABl 2004, 1252)
-GDB 101
-GDB 546.11
-GDB 546.21
-GDB 546.51
-Geändert durch Nachtrag vom 16. August 1994
-Geändert durch Nachtrag vom 27. April 2004
-Geändert durch Nachtrag vom 27. April 2004
-Geändert durch Nachtrag vom 27. April 2004
-
-AB über die Feuerwehrorgane des Kantons und die
-Feuerwehrkasse
-
-10
-11
-12
-13
-
-Geändert durch Nachtrag vom 12. Oktober 2004
-Geändert durch Nachtrag vom 27. April 2004
-Geändert durch Nachtrag vom 29. Juni 1993
-LB XII, 157 und 357, XV, 132 und 365
-
-546.111
+ABl 2008, 2004
+GDB 546.1
+www.vkf.ch
+GDB 141.114
+ABl 2008, 2013
+LB XVIII, 175, XXII, 292, XXIII, 134, ABl 2004, 595 und 1252
+ABl 2004, 1504
+LB XV, 141, LB XXV, 5
+LB XIV, 279
