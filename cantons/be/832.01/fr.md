@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.01"
 title: "Gesetz über die Arbeit, Betriebe und Anlagen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104201/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20018"
 format: "pdf"
 ---
@@ -361,11 +361,11 @@ Art. 31
 Recours
 1 Les décisions et décisions sur recours des communes et du service compétent de la Direction de
 
-l'économie publique [Teneur du 29. 10. 1997] peuvent être attaquées par voie de recours administratif
-auprès de la Direction de l'économie publique.
-2 La procédure de recours est régie par les prescriptions de la loi sur la procédure et la juridiction
+l'économie publique [Teneur du 29. 10. 1997] peuvent être attaquées par voie de recours [Teneur du 29. 10.
+2008] auprès de la Direction de l'économie publique.
+2 La procédure de recours est régie par les prescriptions de la loi du 23 mai 1989 sur la procédure et la
 
-administratives [RSB 155.21].
+juridiction administratives (LPJA) [RSB 155.21]. [Teneur du 29. 10. 2008]
 Art. 32
 Peines
 1 Sera puni d'une amende d'au moins 100 francs quiconque emploie sans autorisation un jeune en âge de
@@ -424,3 +424,6 @@ BL 1993/494; en vigueur dès le 1. 7. 1993
 ROB 97–94; en vigueur dès le 1. 1. 1998
 12.6.2006 L
 ROB 06–131 (II.); L sur le commerce et l'industrie (LCI); en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
