@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Loi du 25 juin 1930 sur l'émission de lettres de gage (LLG)"
 short: "LLG"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20070101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’émission de lettres de gage
 211.423.4
 
 (LLG)1
-du 25 juin 1930 (Etat le 1er janvier 2007)
+du 25 juin 1930 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 2, de la constitution2,
@@ -66,24 +66,23 @@ FF 1925 III 547
 
 211.423.4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Art. 34
 III. Centrale
 des banques
 cantonales
 
-Toute banque cantonale, au sens de l’art. 3, al. 4, de la loi fédérale du 8
-novembre 1934 sur les banques et caisses d’épargne5, a le droit d’être
-membre de la centrale d’émission des lettres de gage des banques
-cantonales.
+Toute banque cantonale, au sens de l’art. 3, al. 4, de la loi fédérale du
+8 novembre 1934 sur les banques et caisses d’épargne5, a le droit
+d’être membre de la centrale d’émission des lettres de gage des banques cantonales.
+Art. 4
 
 IV. Centrale des
 autres établissements de crédit
 
 1 A le droit d’être membre de la centrale des autres banques tout éta-
 
-Art. 4
 blissement de crédit qui a son siège principal en Suisse et dont l’actif,
 suivant le dernier bilan établi et publié en conformité des prescriptions
 du Conseil fédéral, se compose pour plus de 60 pour cent de créances
@@ -104,12 +103,6 @@ Art. 56
 V. Sphère
 d’activité
 
-4
-5
-6
-
-2
-
 La sphère d’activité des centrales comprend:
 1.
 
@@ -122,26 +115,31 @@ a. en prêts accordés conformément aux art. 11 et 12,
 b. en lettres de rente, jusqu’à concurrence d’un dixième au
 maximum de ce produit;
 
-3.
+3.7 Le placement de leur capital propre et de fonds de tiers en
+créances garanties par gage jusqu’à concurrence des deux tiers
+de la valeur vénale et pour les lettres de rente des deux tiers du
+revenu du gage foncier sis en Suisse, en effets admis en pen4
+5
+6
+7
 
-le placement de leur capital propre en créances garanties par
-gage jusqu’à concurrence des deux tiers de leur valeur vénale
-et pour les lettres de rente des deux tiers du revenu du gage
-foncier sis en Suisse, en effets de change et en titres que la
-Banque nationale suisse accepte d’escompter ou de prendre en
+2
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
 (RO 1968 225 227; FF 1967 I 649).
 RS 952.0
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
 (RO 1968 225 227; FF 1967 I 649).
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 211.423.4
 
-Emission de lettres de gage - Loi
+Emission de lettres de gage – Loi
 
-nantissement, en lettres de gage propres, en comptes courants
-ou en comptes à terme, soit auprès de leurs membres, soit auprès d’autres banques suisses, ainsi qu’en biens-fonds en vue
+sion par la Banque nationale et en titres de créances de débiteurs domestiques négociés sur un marché représentatif, en
+dépôts à vue ou à terme soit auprès de leurs membres soit
+auprès d’autres banques suisses, ainsi qu’en biens-fonds en vue
 de l’installation de locaux commerciaux en propre;
 4.
 
@@ -182,28 +180,28 @@ dénonciation
 1 Chaque lettre de gage indiquera l’échéance. La lettre de gage qui fait
 
 partie d’un emprunt amortissable par tirage au sort indiquera en outre
-le plan d’amortissement.7
+le plan d’amortissement.8
 2 Les centrales peuvent, lors de l’émission, prévoir le remboursement
 
 anticipé. En pareil cas, le délai de dénonciation est de trois mois au
-moins.8
+moins.9
 3 Le créancier de la lettre de gage ne peut pas en exiger le rembour-
 
 sement anticipé.
 
-7
 8
+9
 
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
+1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
+1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
 
 3
 
 211.423.4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Art. 9
 c. Conditions
@@ -211,7 +209,7 @@ requises pour
 l’émission
 
 Avant leur émission, les lettres de gage doivent être munies par les organes responsables de la mention que la couverture légale existe.
-Art. 109
+Art. 1010
 
 d. Montant de
 l’émission
@@ -219,13 +217,13 @@ l’émission
 Les centrales sont tenues de limiter l’émission des lettres de gage de
 façon que le total de leurs engagements, lettres de gage comprises, ne
 soit pas supérieur à 50 fois leur capital propre.
+Art. 11
 
 II. Prêts
 a. Conditions
 
 1 Les centrales accordent à leurs membres, sur le produit de l’émission,
 
-Art. 11
 des prêts dont la couverture est fixée conformément à l’art. 19.
 2 Elles peuvent également accorder à d’autres établissements de crédit
 
@@ -246,9 +244,11 @@ produit avait servi à faire lesdits prêts et qu’il acquitte en même temps
 les frais d’émission non encore couverts de ces lettres de gage.
 Art. 13
 III. Obligation
-envers les débiteurs d’hypothèques
+envers les
+débiteurs
+d’hypothèques
 
-9
+10
 
 4
 
@@ -260,13 +260,13 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 
 
 211.423.4
 
-Emission de lettres de gage - Loi
+Emission de lettres de gage – Loi
 
 Chapitre 3
 
 Couverture des lettres de gage et des prêts
 
-Art. 1410
+Art. 1411
 I. Couverture des
 lettres de gage
 auprès des
@@ -312,8 +312,9 @@ des lettres de
 gage
 
 Les lettres de gage jouissent, tant pour le capital que pour les intérêts
-non encore versés, d’un droit de gage sur la couverture inscrite au registre des gages des centrales sans qu’il y ait lieu de conclure un contrat spécial de nantissement et de remettre la couverture aux créanciers
-des lettres de gage ou à leurs représentants.
+non encore versés, d’un droit de gage sur la couverture inscrite au
+registre des gages des centrales sans qu’il y ait lieu de conclure un
+contrat spécial de nantissement et de remettre la couverture aux créanciers des lettres de gage ou à leurs représentants.
 Art. 19
 
 1 Les prêts faits par les centrales à leurs membres et les intérêts non
@@ -327,7 +328,7 @@ a. En général
 par gage immobilier ou par nantissement et sont conservées et gérées
 par les membres.
 
-10
+11
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
 (RO 1968 225 227; FF 1967 I 649).
@@ -336,7 +337,7 @@ Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 
 
 211.423.4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 2 Les gages immobiliers de ces créances doivent être situés en Suisse
 
@@ -346,7 +347,8 @@ Art. 20
 b. Augmentation
 de la couverture
 
-Lorsque les intérêts de la couverture fournie par un membre sont inférieurs à ceux du prêt accordé par la centrale, la couverture doit être
+Lorsque les intérêts de la couverture fournie par un membre sont
+inférieurs à ceux du prêt accordé par la centrale, la couverture doit être
 augmentée en proportion.
 
 c. Registre des
@@ -365,7 +367,8 @@ couverture
 
 1 Les membres sont tenus de conserver séparément de leurs autres
 
-avoirs la couverture des prêts reçus inscrite dans leur registre des gages.
+avoirs la couverture des prêts reçus inscrite dans leur registre des
+gages.
 2 Ils ont l’obligation, dans l’intérêt de la centrale, de faire valoir en leur
 
 propre nom tous les droits dérivant de cette couverture.
@@ -375,7 +378,8 @@ des prêts
 
 Les prêts faits par les centrales et les intérêts non encore versés jouissent d’un droit de gage sur la couverture inscrite au registre des gages
 des membres sans qu’il y ait lieu de conclure un contrat spécial de
-nantissement ou de remettre la couverture aux centrales ou à leurs représentants.
+nantissement ou de remettre la couverture aux centrales ou à leurs
+représentants.
 
 f. Reddition des
 comptes
@@ -401,7 +405,7 @@ Confédération, des cantons ou des communes. Dans ce cas, les obligations doive
 
 211.423.4
 
-Emission de lettres de gage - Loi
+Emission de lettres de gage – Loi
 
 2 Les
 
@@ -414,7 +418,7 @@ non affiliés
 
 1 Les établissements de crédit qui, sans être membres d’une centrale,
 
-désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse11, des créances
+désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse12, des créances
 hypothécaires ou des valeurs de complément susceptibles de former la
 couverture de lettres de gage et représentant au moins 105 pour cent
 des prêts accordés.
@@ -435,11 +439,11 @@ constitués en sociétés anonymes ou en sociétés coopératives pour
 créances résultant de prêts faits par les centrales ne peuvent avoir lieu
 que par voie de faillite. Est réservée la protection des créanciers des
 lettres de gage et des prêts conformément à l’art. 42.
-Art. 2812
+Art. 2813
 
-II. ...
+II. …
 
-Art. 2913
+Art. 2914
 III. Rang des
 créances
 
@@ -450,9 +454,9 @@ Art. 30
 IV. Communauté
 des créanciers
 
-11
 12
 13
+14
 
 Les prescriptions relatives à la communauté des créanciers dans les
 emprunts par obligations s’appliquent aux créanciers de lettres de
@@ -469,7 +473,7 @@ Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 16 déc. 1994, en vigue
 
 211.423.4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Art. 31
 V. Réalisation
@@ -497,10 +501,11 @@ et en tenant compte des estimations officielles des cantons, des prescriptions s
 valeur des immeubles grevés d’une hypothèque destinée à servir de
 couverture. Ces prescriptions sont soumises à l’approbation du Conseil
 fédéral.
-2 La Commission fédérale des banques peut exiger une nouvelle esti-
+2 L’Autorité fédérale de surveillance des marchés financiers (FINMA)
 
-mation des biens-fonds, lorsque la valeur de l’argent ou les conditions
-économiques se sont profondément modifiées.14
+peut exiger une nouvelle estimation des biens-fonds lorsque la valeur
+de l’argent ou les conditions économiques se sont profondément
+modifiées.15
 Art. 33
 II. Base de
 l’estimation
@@ -517,36 +522,38 @@ III. Limites des
 prêts
 a. Maxima
 
-14
-
-8
-
 Sont admises comme couverture des lettres de gage ou des prêts, sous
 réserve des hypothèques en rang préférable garantissant un capital et
 des intérêts:
 1.
 
+15
+
+8
+
 les créances hypothécaires grevant des immeubles qui servent
-principalement à une exploitation agricole ou forestière, jusqu’à concurrence de cinq sixièmes au plus de la valeur de rendement, en tant que celle-ci a été établie, mais sans jamais dépasser deux tiers de la valeur vénale;
+principalement à une exploitation agricole ou forestière, jusqu’à concurrence de cinq sixièmes au plus de la valeur de rendement, en tant que celle-ci a été établie, mais sans jamais
+dépasser deux tiers de la valeur vénale;
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+
+211.423.4
+
+Emission de lettres de gage – Loi
 
 2.
 
 les créances hypothécaires grevant d’autres immeubles jusqu’à
 concurrence de deux tiers au plus de la valeur vénale.
 
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-
-211.423.4
-
-Emission de lettres de gage - Loi
-
 Art. 35
 b. Réductions
 
-Pour les terrains à bâtir, les établissements industriels et autres immeubles dont le rendement a un caractère analogue, les prescriptions à
-édicter conformément à l’art. 32 fixeront des limites de prêt proportionnellement inférieures et contiendront des dispositions en vue de
-prévenir une dépréciation du gage.
+Pour les terrains à bâtir, les établissements industriels et autres
+immeubles dont le rendement a un caractère analogue, les prescriptions à édicter conformément à l’art. 32 fixeront des limites de prêt
+proportionnellement inférieures et contiendront des dispositions en vue
+de prévenir une dépréciation du gage.
 Art. 36
 
 c. Créances
@@ -554,7 +561,8 @@ impropres à
 servir de
 couverture
 
-Les créances grevant des immeubles dont la valeur diminue par l’exploitation normale, tels que les mines et les carrières, ne sont pas admises comme couverture de lettres de gage ou de prêts.
+Les créances grevant des immeubles dont la valeur diminue par l’exploitation normale, tels que les mines et les carrières, ne sont pas
+admises comme couverture de lettres de gage ou de prêts.
 
 Chapitre 6
 
@@ -562,7 +570,8 @@ Surveillance et retrait d’autorisation
 
 Art. 37
 I. Représentant
-des débiteurs hypothécaires
+des débiteurs
+hypothécaires
 
 Le Conseil fédéral a le droit de nommer un représentant des débiteurs
 hypothécaires comme membre du conseil d’administration ou du
@@ -577,106 +586,104 @@ les comptes de profits et pertes, ainsi que les bilans intermédiaires des
 centrales doivent être établis et publiés, les indications spéciales qu’ils
 doivent contenir et les particularités des opérations sur lesquelles le
 rapport de gestion doit s’expliquer.
-Art. 3915
+Art. 38a16
 
-III. Commission
-fédérale des
-banques
+III. Contrôle
+des centrales
+d’émission de
+lettres de gage
 
-1 La Commission fédérale des banques veille au respect des disposi-
-
-tions de la présente loi.
-2 Les art. 23bis, 23ter, al. 1 à 3, et 24 de la loi fédérale du 8 novembre
-
-1934 sur les banques et les caisses d’épargne16 sont applicables par
-analogie.
-3 Lorsqu’elle a connaissance d’infractions au sens des art. 45 et 46 de
-
-la présente loi, la Commission des banques en informe le Département
-fédéral des finances sans délais.
-
-15
 16
 
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-RS 952.0
+1 Les centrales soumettent leurs comptes annuels à une société d’audit
+
+agréée, qui vérifie:
+1.
+
+s’ils sont établis selon les dispositions en vigueur (vérification
+des comptes); et
+
+2.
+
+s’ils sont conformes aux dispositions statutaires et réglementaires ainsi qu’aux chapitres II, III et V de la présente loi.
+
+Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 9
 
 211.423.4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
-Art. 4017
-IV. Remise des
+2 Les centrales qui possèdent un organe de révision interne en soumet-
+
+tent les rapports à la société d’audit. Les doubles contrôles doivent être
+évités dans le cadre de l’audit.
+3 Le Conseil fédéral édicte des dispositions d’exécution concernant le
+
+contenu et la réalisation de l’audit, la forme des rapports et les exigences auxquelles doit répondre la société d’audit. Il peut autoriser la
+FINMA à édicter des dispositions d’ordre technique.
+Art. 38b17
+IV. Contrôle
+des membres
+
+1 Les sociétés d’audit des membres des centrales examinent, dans le
+
+cadre de leur audit annuel, le registre des gages et la couverture des
+prêts.
+2 Elles
+
+consignent les résultats de leur audit dans un rapport à
+l’intention des centrales et des sociétés d’audit mandatées par ces
+dernières.
+Art. 3918
+
+V. Surveillance
+
+Les art. 33 à 35 et 37 de la loi du 22 juin 2007 sur la surveillance des
+marchés financiers19 ne sont pas applicables.
+Art. 4020
+
+VI. Remise des
 valeurs de
 couverture
 
-1 La Commission des banques peut ordonner la remise des valeurs de
+1 La FINMA peut ordonner la remise des valeurs de couverture lors-
 
-couverture lorsqu’une centrale ou un établissement de crédit qui a obtenu un prêt d’une centrale viole les prescriptions de façon grave et
-répétée ou compromet sérieusement la confiance qui lui est faite.
-2 La Commission assure, à titre fiduciaire et aux frais de la centrale ou
+qu’une centrale ou un membre qui en a obtenu un prêt viole les prescriptions de façon grave et répétée ou compromet sérieusement la
+confiance qui lui est faite.
+2 La FINMA peut confier la gestion des valeurs de couverture à un
 
-de l’établissement de crédit, la gestion des valeurs de couverture jusqu’à ce que la situation normale ait été rétablie ou la confiance restaurée.
-Art. 4118
-V. Retrait de
-l’autorisation
+chargé d’enquête, aux frais de la centrale ou du membre concernés,
+jusqu’à ce que la situation soit rétablie.
 
-Si une centrale s’oppose de façon répétée aux mesures ordonnées par
-l’autorité de surveillance, la Commission des banques peut proposer au
-Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de
-gage.
-Art. 4219
-
-VI. Contrôle
-a. Des centrales
-de lettres de gage
-
-Le secrétariat de la Commission des banques s’assure chaque année
-que les comptes annuels des centrales sont bien conformes, quant à la
-forme et au fond, aux prescriptions légales, statutaires et réglementaires et que les dispositions de la présente loi ont bien été respectées.
-Art. 4320
-
-b. Des membres
-
-1 Lorsqu’ils contrôlent les membres des centrales, les organes de révi-
-
-sion prévus par la loi fédérale du 8 novembre 1934 sur les banques et
-les caisses d’épargne21 examinent le registre des gages tout comme la
-couverture des prêts. Ils consignent le résultat de leurs investigations
-dans le rapport de révision.
-2 Les banques cantonales qui, en vertu de l’art. 18, al. 2, de la loi
-
-fédérale sur les banques et les caisses d’épargne, ne sont pas tenues de
-se soumettre au contrôle de réviseurs indépendants de l’établissement,
-seront contrôlées par leur propre service de révision.
-3 Les organes de révision et les organes de contrôle des banques can-
-
-tonales communiquent les résultats de leurs investigations à la centrale
-concernée.
 17
 18
 19
 20
-21
 
 10
 
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
-RS 952.0
+Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+RS 956.1
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
 
 211.423.4
 
-Emission de lettres de gage - Loi
+Emission de lettres de gage – Loi
+
+Art. 4121
+VII. Retrait de
+l’autorisation22
+
+Si une centrale s’oppose de façon répétée aux mesures ordonnées par
+l’autorité de surveillance, la FINMA23 peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
+Art. 42 et 4324
 
 Chapitre 7
 
@@ -689,7 +696,7 @@ civile
 Celui qui contrevient à la présente loi ou à l’ordonnance d’exécution
 est responsable envers les créanciers des lettres de gage ou des prêts du
 dommage causé.
-Art. 4522
+Art. 4525
 
 II. Infractions
 a. Contraventions
@@ -697,14 +704,23 @@ a. Contraventions
 1. Celui qui, sans y être dûment autorisé, émet des obligations désignées sous le nom de lettres de gage,
 celui qui émet des lettres de gage ou reçoit des prêts dont il sait que la
 couverture est insuffisante ou fait défaut,
-est, si le code pénal23 ne prévoit pas une peine plus sévère, puni de
-l'amende jusqu'à concurrence de 50 000 francs.24
+est, si le code pénal26 ne prévoit pas une peine plus sévère, puni de
+l’amende jusqu’à concurrence de 50 000 francs.27
 2. Lorsque l’auteur aura agi par négligence, la peine sera l’amende jusqu’à concurrence de 30 000 francs.
-Art. 4625
+Art. 4628
 
 b. Inobservation
 de prescriptions
 d’ordre
+
+21
+22
+23
+24
+25
+26
+27
+28
 
 1 Celui qui, intentionnellement ou par négligence,
 
@@ -712,6 +728,27 @@ a.
 
 émet des lettres de gage d’un montant excédant celui qui est
 autorisé en vertu de l’art. 10,
+
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
+1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
+Anciennement ch. V.
+Nouvelle expression selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+Abrogés par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
+Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 311.0
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+11
+
+211.423.4
+
+Dispositions complémentaires et d’exécution du CC
 
 b.
 
@@ -727,46 +764,16 @@ comptable ou de tout autre contrôle officiel,
 sera puni d’une amende d’ordre de 5000 francs au plus.
 2 En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale con-
 
-formément à l’art. 285 du code pénal suisse26 est réservée.
-
-22
-23
-24
-25
-26
-
-Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 311.0
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 311.0
-
-11
-
-211.423.4
-
-Dispositions complémentaires et d'exécution du CC
-
-Art. 4727
-III. Droit pénal
-administratif;
-compétence
-
-1 La loi fédérale sur le droit pénal administratif28 est applicable.
-2 L’autorité administrative compétente pour poursuivre et juger est le
-
-Département fédéral des finances.29
-Art. 48 et 4930
+formément à l’art. 285 du code pénal suisse29 est réservée.
+Art. 4730
+Art. 48 et 4931
 
 Chapitre 8
 
 Dispositions transitoires et finales
 
-Art. 5031
-I. ...
+Art. 5032
+I. …
 
 Art. 51
 II. Lettres de
@@ -785,25 +792,22 @@ vigueur
 loi.
 2 Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du
 
-code civil suisse.32...33
-Date de l’entrée en vigueur: 1er février 193134
+code civil suisse.33…34
+Date de l’entrée en vigueur: 1er février 193135
 
-27
-28
 29
 30
 31
 32
 33
 34
+35
 
 12
 
-Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le 1er janv.
-1983 (RO 1982 1876 1878; FF 1981 III 181).
+RS 311.0
+Abrogé par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.1).
 Abrogés par le ch. 3 de l’annexe du DPA (RS 313.0).
 Abrogé par le ch. 5 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 RS 210
