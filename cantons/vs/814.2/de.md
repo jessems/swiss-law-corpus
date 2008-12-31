@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.2"
 title: "Gesetz betreffend die Vollziehung des Bundesgesetzes über den Schutz der Gewässer gegen die Verunreinigung"
 lang: "de"
-version: "2001-08-17"
-source: "https://www.lexfind.ch/tolv/97003/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19092"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ betreffend die Vollziehung des Bundesgesetzes
 über den Schutz der Gewässer gegen die
 Verunreinigung
 vom 16. November 1978
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer gegen die Verunreinigung und seine Anwendungsbestimmungen;
 eingesehen das Bundesgesetz vom 4. Oktober 1963 über die Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe und
@@ -53,7 +53,8 @@ c) der Abschluss interkantonaler Vereinbarungen (Art. 11, Abs. 2 B.G.) und
 allfälliger Verträge mit dem Ausland (Art. 12, Abs. 2 B.G.);
 d) die Genehmigung der Gemeindereglemente über Abwasserkanalisationen,
 Reinigung der Abwässer sowie Sammlung und Behandlung des Kehrichts;
-e) die Genehmigung der Gemeindereglemente betreffend die Taxen und Gebühren für die Finanzierung und den Betrieb von Abwasserreinigungsanlagen und Kehrichtverbrennungsanlagen;
+e) die Genehmigung der Gemeindereglemente betreffend die Taxen und
+Gebühren für die Finanzierung und den Betrieb von Abwasserreinigungsanlagen und Kehrichtverbrennungsanlagen;
 f) die Einteilung des kantonalen Gebietes in Gewässerschutzbereiche (Art.
 29, Abs. 2 B.G.);
 g) die Genehmigung der Statuten von Körperschaften des öffentlichen Rechtes, welche für den Bau und den Betrieb von gemeinschaftlichen Sanierungsanlagen gebildet werden;
@@ -64,9 +65,14 @@ oder der Gemeindebehörden;
 j) die Ansetzung von Fristen für die Gemeinden betreffend die Unterbreitung
 von generellen Entwässerungsplänen, Richtplänen und Reglementen über
 die Abwasserreinigung, und die Sammlung und Behandlung von Kehricht.
-Bei Fehlen eines rechtsgültigen Zonenplanes oder eines generellen Kanalisationsprojektes (G.K.P.) bestimmt der Staatsrat nach Anhörung der betroffenen Gemeinden das engere Baugebiet gemäss Artikel 28 der Allgemeinen Gewässerverordnung vom 19. Juni 1972;
-k) die Ansetzung von Fristen für die Erstellung von öffentlichen Abwasserreinigungs- und Kehrichtbehandlungsanlagen sowie jeglicher anderer Anlagen für die Behandlung flüssiger, fester oder gasförmiger Abfälle (Art.
-15 und 16 B.G.);
+Bei Fehlen eines rechtsgültigen Zonenplanes oder eines generellen
+Kanalisationsprojektes (G.K.P.) bestimmt der Staatsrat nach Anhörung der
+betroffenen Gemeinden das engere Baugebiet gemäss Artikel 28 der
+Allgemeinen Gewässerverordnung vom 19. Juni 1972;
+k) die Ansetzung von Fristen für die Erstellung von öffentlichen
+Abwasserreinigungs- und Kehrichtbehandlungsanlagen sowie jeglicher
+anderer Anlagen für die Behandlung flüssiger, fester oder gasförmiger
+Abfälle (Art. 15 und 16 B.G.);
 l) die Anordnung von Massnahmen für die Beseitigung und Behandlung von
 Abfällen, Kehricht und Rückständen (Fleischabfälle, auf dem Wasser
 schwimmende Abfälle, Altwagen, Industrieabfälle usw.), die nicht von einer Gemeinde oder einem Gemeindeverband ausgeführt werden können.
@@ -84,14 +90,15 @@ Wenn es die Umstände erfordern, kann der Staatsrat eine Gruppe von Gemeinden ve
 814.2
 -3lagen gemeinsam zu studieren, zu bauen und zu betreiben. Im Falle der Nichteinigung bestimmt er die Verteilung der Rechte und Lasten zwischen den
 beteiligten Gemeinden.
-Art. 6
+Art. 64
 Expropriation
 Der Staatsrat kann Gemeinden, Körperschaften des öffentlichen Rechts und
-privaten Unternehmungen das Enteignungsrecht gewähren, um für die Erstellung und den Betrieb von Anlagen, die im Interesse des Gewässerschutzes
-notwendig sind, die erforderlichen dinglichen Rechte zu erwerben. Unter
-Vorbehalt von Artikel 9 des Bundesgesetzes ist dabei die einschlägige kantonale Gesetzgebung über die Exp ropriationen anwendbar. Der Entscheid der
-Revisionskommission kann beim kantonalen Verwaltungsgericht angefochten
-werden (Art. 72 V.E.P.G.).
+privaten Unternehmungen das Enteignungsrecht gewähren, um für die
+Erstellung und den Betrieb von Anlagen, die im Interesse des
+Gewässerschutzes notwendig sind, die erforderlichen dinglichen Rechte zu
+erwerben. Unter Vorbehalt von Artikel 68 des Bundesgesetzes über den
+Schutz der Gewässer (GSchG) ist die kantonale Gesetzgebung über die
+Enteignungen anwendbar.
 
 3. Kapitel: Zuständiges Departement
 Art. 7
@@ -117,17 +124,20 @@ Treibstoffe und andere gefährliche Flüssigkeiten (Art. 5, Abs. 3 B.G.);
 i) es erteilt die Bewilligungen und setzt die Bedingungen fest für das Einleiten von Abwässern und anderen flüssigen Abgängen im Oberflächen- oder
 Grundwasser (Art. 15 und 16 B.G.);
 j) es genehmigt die vom Gemeinderat erlassenen Sanierungsvorschriften;
-k) es erteilt die Bewilligung für die Erstellung von öffentlichen Kehrichtablageplätzen und die Eröffnung und Ausbeutung von Kiesgruben. Die Bestimmungen von Artikel 32 des Bundesgesetzes bleiben vorbehalten;
+k) es erteilt die Bewilligung für die Erstellung von öffentlichen
+Kehrichtablageplätzen und die Eröffnung und Ausbeutung von
+Kiesgruben. Die Bestimmungen von Artikel 32 des Bundesgesetzes
+bleiben vorbehalten;
 l) es setzt Fristen an, innert welcher die zur Behebung bestehenden Missstände erforderlichen Massnahmen durch Private durchzuführen sind (Art.
-15 und 16 B.G.);
 
 814.2
--4m) es erteilt Bewilligungen zum Bau der Einrichtungen für die Lagerung von
+-415 und 16 B.G.);
+m) es erteilt Bewilligungen zum Bau der Einrichtungen für die Lagerung von
 wassergefährlichen Flüssigkeiten (Art. 25 B.G.)
 n) es setzt die Gewässerschutzmassnahmen fest beim Bau von Strassen.
 2
 Die Kompetenzen der kantonalen Baukommission bleiben vorbehalten.
-Art. 8
+Art. 84
 Benutzung der Anlage durch Dritte
 Das zuständige Departement kann die Eigentümer von den zur Beseitigung,
 zum Transport, zur Reinigung oder Behandlung flüssiger oder fester Abgänge
@@ -135,8 +145,7 @@ bestimmten Anlagen dazu verpflichten, Dritten die Benützung dieser Anlagen
 gegen Bezahlung einer angemessenen Entschädigung zu gestatten, insofern
 für den Eigentümer keine schwerwiegenden Nachteile entstehen. Im Falle der
 Nichteinigung wird die Entschädigung von Experten festgesetzt, gemäss den
-im Enteignungsgesetz vorgesehenen Verfahren. Der Entscheid der Revisionskommission kann beim kantonalen Verwaltungsgericht angefochten werden
-(Art. 72 V.R.P.G.).
+im Enteignungsgesetz vorgesehenen Verfahren.
 
 4. Kapitel: Gemeinderat
 Art. 9
@@ -147,8 +156,10 @@ zur Beseitigung des Abwassers und der anderen flüssigen Abgänge und des
 Kehrichts.
 Art. 103
 Generelle Kanalisationsprojekte und Entwässerungspläne
-Der Gemeinderat ist verpflichtet, einen Sanierungsplan (Art. 16 BG), der unter anderem ein generelles Kanalisationsprojekt und den Entwurf von Abwasserreinigungsanlagen sowie einen generellen Entwässerungsplan umfasst,
-erstellen zu lassen.
+Der Gemeinderat ist verpflichtet, einen Sanierungsplan (Art. 16 BG), der
+unter anderem ein generelles Kanalisationsprojekt und den Entwurf von
+Abwasserreinigungsanlagen sowie einen generellen Entwässerungsplan
+umfasst, erstellen zu lassen.
 Art. 11
 Erstellung, Betrieb, Unterhaltung
 Die Erstellung, der Betrieb und der Unterhalt des Hauptkanalisationsnetzes,
@@ -187,8 +198,9 @@ Die Gemeinde kann zu diesem Zwecke erheben:
 a) einen einmaligen Beitrag, der von allen Bodeneigentümern gefordert werden kann, deren Grundstücke innerhalb eines Zonenplanes gelegen sind,
 der vom Staatsrat genehmigt ist, oder des Perimeters des Abwasserkanalisationsnetzes im Sinne von Artikel 18 der allgemeinen Verordnung vom
 19. Juni 1972 über den Gewässerschutz;
-b) eine einmalige Anschlussgebühr, die im Zeitpunkt der Errichtung des privaten Anschlusses an das öffentliche Kanalisationsnetzes verlangt werden
-kann;
+b) eine einmalige Anschlussgebühr, die im Zeitpunkt der Errichtung des
+privaten Anschlusses an das öffentliche Kanalisationsnetzes verlangt
+werden kann;
 c) eine jährliche Kanalisationsnutzungsgebühr, die von allen Grundeigentümern verlangt werden kann, die am öffentlichen Kanalisationsnetz angeschlossen sind;
 d) eine jährliche Reinigungsgebühr, die von allen Grundeigentümer erfordert
 werden kann, die am öffentlichen Kanalisationsnetz angeschlossen sind,
@@ -238,7 +250,8 @@ von Vorschlägen, betreffend die zu ergreifenden Massnahmen;
 c) die Überwachung der Bauarbeiten der öffentlichen Kanalisationen, der
 Abwasserreinigungsanlagen und der Kehrichtverbrennungsanlagen (Art.
 17, Abs. 2 B.G.);
-d) die Abwassereinigungsanlagen sowie die dazugehörigen Anlagen zu kontrollieren und sie betreffend ihre Funktionstüchtigkeit und den Grad der
+d) die Abwassereinigungsanlagen sowie die dazugehörigen Anlagen zu
+kontrollieren und sie betreffend ihre Funktionstüchtigkeit und den Grad der
 Wasserreinigung zu prüfen;
 e) die Aufsicht über die Einhaltung der Verpflichtungen, die den Gemeinden
 und den natürlichen und juristischen Personen, insbesondere jenen, welche
@@ -261,16 +274,26 @@ das Ausführungsprojekt und den Bau
 Der Kanton beteiligt sich an den Kosten, die den Gemeinden entstehen:
 a) mit einem Beitrag von 50 Prozent an den Studienkosten:
 1. des generellen Kanalisationsprojektes, sofern dieses aufgrund eines vom
-Staatsrat homologierten oder in der Genehmigungsphase stehenden Zonenplans erstellt wurde;
+Staatsrat homologierten oder in der Genehmigungsphase stehenden
+Zonenplans erstellt wurde;
 2. des Vorprojektes für das langfristige generelle Kanalisationsprojekt,
-3. des allgemeinen Projektes der Anlagen für die Behandlung der Abwässer und des Kehrichts.
+3. des allgemeinen Projektes der Anlagen für die Behandlung der
+Abwässer und des Kehrichts.
 b) mit einem abgestuften Beitrag von 25 bis 45 Prozent an den Studienkosten
-des entsprechend der Wohnbevölkerung der Gemeinde pauschal berechneten kommunalen generellen Entwässerungsplans. Gemeindezweckverbänden wird für Studien, die mit gemeinsam genutzten Anlagen verbunden
-sind, ein pauschaler Zuschuss gewährt. Die Elemente für die pauschale Berechnung stehen in den einschlägigen eidgenössischen Richtlinien.
+des entsprechend der Wohnbevölkerung der Gemeinde pauschal
+berechneten
+kommunalen
+generellen
+Entwässerungsplans.
+Gemeindezweckver-bänden wird für Studien, die mit gemeinsam genutzten
+Anlagen verbunden sind, ein pauschaler Zuschuss gewährt. Die Elemente
+für die pauschale Berechnung stehen in den einschlägigen eidgenössischen
+Richtlinien.
 c) mit einem abgestuften Beitrag von 25 bis 45 Prozent an den Baukosten und
 an den Kosten der Ausführungsprojekte:
-1. der im generellen Kanalisationsprojekt vorgesehenen Hauptsammelkanäle. Die für die Subventionierung in Rechnung genommenen Hauptsammelkanäle werden durch die sich auf Art. 33 der Allgemeinen Gewässerschutzverordnung vom 19. Juni 1972 beziehende Formulierung
-festgelegt;
+1. der im generellen Kanalisationsprojekt vorgesehenen Hauptsammelkanäle. Die für die Subventionierung in Rechnung genommenen Hauptsammelkanäle werden durch die sich auf Art. 33 der Allgemeinen
+Gewässerschutzverordnung vom 19. Juni 1972 beziehende
+Formulierung festgelegt;
 2. der Sammelkanäle zwischen bereits ständig bewohnten Gebieten sowie
 der Zuleitung zur Abwasserreinigungsanlage und Rückleitung in den
 Vorfluter;
@@ -312,8 +335,10 @@ vom zuständigem Departement genehmigt worden sind. Diese Beiträge werden über
 Art. 26
 Beteiligung an den Kosten der Sanierung der Abwässer
 1
-Direkte oder indirekte Mehrkosten, die durch die Nutzung öffentlicher Gewässer für wirtschaftliche Zwecke für den Bau oder den Betrieb von öffentlichen Installationen der Abwasserreinigung entstehen, müssen vom Verursacher getragen werden. Diese Beteiligung wird auf maximal 15% der totalen
-Erstellungs- und jährlichen Betriebskosten festgesetzt.
+Direkte oder indirekte Mehrkosten, die durch die Nutzung öffentlicher Gewässer für wirtschaftliche Zwecke für den Bau oder den Betrieb von
+öffentlichen Installationen der Abwasserreinigung entstehen, müssen vom
+Verursacher getragen werden. Diese Beteiligung wird auf maximal 15% der
+totalen Erstellungs- und jährlichen Betriebskosten festgesetzt.
 2
 Jede Nutzung von öffentlichen gereinigten Gewässern für wirtschaftliche
 Zwecke, welche dem Benützer die Einsparung von Betriebskosten erlaubt,
@@ -342,7 +367,8 @@ a) in Artikel 23, Buchstabe a der Staatsrat,
 -9b) in Artikel 23, Buchstabe b der Staatsrat, insofern der kantonale Beitrag
 Fr. 500 000.- für das gesamte Projekt nicht überschreitet.
 2
-Alle weiteren Beitragsgesuche bilden Gegenstand eines Dekretes des Grossen Rates.
+Alle weiteren Beitragsgesuche bilden Gegenstand eines Dekretes des
+Grossen Rates.
 3
 Sofern Subventionen unberechtigterweise bezogen wurden oder subventionierte Anlagen ihrem Zweck entfremdet werden, ist Artikel 35 des Bundesgesetzes anwendbar.
 Art. 28bis2 Vorbehalt des Subventionsgesetzes
@@ -418,7 +444,10 @@ weitergezogen werden. Das Beschwerderecht an das kantonale Verwaltungsgericht bl
 Art. 39
 Vergehen und Übertretungen
 Vergehen und Übertretungen der eidgenössischen Gesetzgebung und seiner
-Ausführungsbestimmungen werden gemäss den Artikeln 37 bis 42 des Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung bestraft. Übertretungen von Bestimmungen dieses Dekretes werden mit Bussen bis zu Fr. 10 000.– bestraft.
+Ausführungsbestimmungen werden gemäss den Artikeln 37 bis 42 des
+Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer gegen
+Verunreinigung bestraft. Übertretungen von Bestimmungen dieses Dekretes
+werden mit Bussen bis zu Fr. 10 000.– bestraft.
 
 814.2
 - 11 Art. 401
@@ -454,7 +483,8 @@ Art. 43
 Rückwirkung
 1
 Artikel 26 des vorliegenden Gesetzes ist anwendbar für die Beteiligung an
-den Baukosten der Anlagen, die sich im Zeitpunkte des Inkrafttretens des Gesetzes im Bau befinden.
+den Baukosten der Anlagen, die sich im Zeitpunkte des Inkrafttretens des
+Gesetzes im Bau befinden.
 2
 Die Beteiligung an den Betriebskosten der Anlage, die durch den Artikel 26
 des vorliegenden Gesetzes vorgesehen sind, wird rückwirkend für das Jahr
@@ -481,7 +511,7 @@ Der Präsident des Grossen Rates: W. Ferrez
 Die Schriftführer: M.-J. de Torrenté, B. Bumann
 Titel und Änderungen
 G betreffend den Vollzug des BG über den
-Schutz der Gewässer gegen die Verunre inigung
+Schutz der Gewässer gegen die Verunreinigung
 vom 16. November 1978
 1
 Änderung vom 13. Mai 1992 (StPO und GGB): a.:
@@ -489,8 +519,10 @@ Art. 40
 2
 Änderung vom 13. November 1995: n.: Art. 28bis
 3
-Änderung vom 27. Mai 2001: n.W.: Art. 2, 10, 23
+Änderung vom 27. Mai 2001: n.W.: Art. 3, 10, 23
 (gültig während fünf Jahren)
+4
+Änderung vom 8. Mai 2008: n.W.: Art. 6, 8
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -507,6 +539,6 @@ GS/VS 1996, 55
 1.1.1993
 1.5.1996
 
-GS/VS 2001, 72
-
-17.8.2001
+GS/VS 2001, 72 17.8.2001
+Abl. Nr. 23/2008
+1.1.2009
