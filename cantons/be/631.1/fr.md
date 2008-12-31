@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/110758/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/110774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -172,9 +172,9 @@ fonctions de centre urbain au sens de la présente loi.
 
 des fonctions de centre urbain. Il tient compte à cet égard des profits de centre urbain, des avantages liés
 au statut de commune-siège et des possibilités d'autofinancement.
-3 Le Conseil-exécutif fixe de manière définitive la part des charges de centre urbain enregistrées qui est
+3 Le Conseil-exécutif fixe en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] la part des
 
-déterminante pour l'exécution de la présente loi.
+charges de centre urbain enregistrées qui est déterminante pour l'exécution de la présente loi.
 Art. 14
 Prise en compte des charges de centre urbain dans le calcul de la péréquation financière
 Dans le calcul du rendement fiscal ordinaire harmonisé conformément à l'article 8, 2e alinéa, les charges
@@ -187,13 +187,14 @@ Indemnité forfaitaire
 d'indemnisation partielle des charges de centre urbain supérieures à la moyenne qu'elles supportent dans
 les domaines des transports privés, de la sécurité publique, des infrastructures d'accueil, des sports et de
 la sécurité sociale.
-2 Dans les domaines stipulés au 1er alinéa, les communes de Berne, Bienne et Thoune planifient l'impact,
+2 Dans les domaines stipulés au 1 er alinéa, les communes de Berne, Bienne et Thoune planifient l'impact,
 
 les prestations, les dépenses et les revenus et comparent les résultats obtenus avec les chiffres du plan.
 Elle soumettent chaque année un rapport au Conseil-exécutif à ce sujet.
-3 Le Conseil-exécutif fixe de manière définitive le montant de la prestation complémentaire. Il peut à cet
+3 Le Conseil-exécutif fixe en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] le montant de
 
-égard pondérer différemment les charges de centre urbain de chaque commune.
+la prestation complémentaire. Il peut à cet égard pondérer différemment les charges de centre urbain de
+chaque commune.
 Art. 16
 Financement de l'indemnité forfaitaire
 1 L'indemnité forfaitaire versée aux communes de Berne, Bienne et Thoune est financée
@@ -264,8 +265,8 @@ Champ d'application
 Dans les domaines des traitements du corps enseignant [Teneur du 25. 9. 2005] , de l'aide sociale, des
 assurances sociales AVS, AI et PC, ainsi que des transports publics, le financement est assuré
 conjointement par le canton et les communes selon un système de compensation des charges. Celle-ci
-est exécutée chaque année.
 
+est exécutée chaque année.
 Art. 23
 Bases
 1 L'année précédant l'année d'exécution sert de base de calcul pour la compensation des charges.
@@ -330,8 +331,8 @@ Transports publics
 
 aux mesures tarifaires et aux transports touristiques conformément aux articles 4, 5, 6, 8 et 9 de la loi du
 16 septembre 1993 sur les transports publics [RSB 762.4] sont financées pour un tiers par l'ensemble des
-communes.
 
+communes.
 2 La part de chaque commune est déterminée pour deux tiers en fonction de l'offre de transports publics
 
 et pour un tiers en fonction de la population résidante.
@@ -408,18 +409,18 @@ permanence l'impact des instruments de la présente loi.
 2 Les communes mettent à la disposition du service compétent de la Direction des finances les données
 
 et les documents nécessaires à la statistique financière.
-Art. 34
 
+Art. 34
 Compensation en cas de fusion de communes
-1 Le Conseil-exécutif accorde aux communes qui, du fait d'une fusion, subissent des pertes financières
+1 Le Conseil-exécutif accorde aux communes qui, du fait d’une fusion, subissent des pertes financières
 
 sur la dotation minimale ou sur la prestation complémentaire pour les communes dont la quotité générale
-d'impôt est élevée, la compensation totale ou partielle de la différence pendant une période transitoire de
-cinq ans au plus.
+d’impôt est élevée, la compensation totale ou partielle de la différence pendant une période transitoire de
+cinq ans au plus. Il statue en qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
 2 Le Conseil-exécutif peut verser aux communes désireuses de fusionner des prestations
 
-complémentaires d'un montant allant jusqu'à 50 000 francs pour la préparation et la mise en œuvre des
-projets. [Teneur du 25. 11. 2004]
+complémentaires d’un montant allant jusqu’à 50 000 francs pour la préparation et la mise en oeuvre des
+projets. Il statue en qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
 3 En cas de fusion de plus de deux communes, la prestation complémentaire est majorée de 10 000
 
 francs au plus par commune supplémentaire, mais de 100 000 francs au maximum. [Introduit le 25. 11.
@@ -428,8 +429,8 @@ francs au plus par commune supplémentaire, mais de 100 000 francs au maximum. [
 Art. 35
 Refus d'octroyer des prestations complémentaires
 Si une commune n'accomplit pas ses tâches de manière économe et rentable, le Conseil-exécutif refuse
-de lui octroyer la totalité ou une partie de ses prestations complémentaires relevant de la présente loi. Sa
-décision est définitive.
+de lui octroyer la totalité ou une partie de ses prestations complémentaires relevant de la présente loi. Il
+statue en qualité de dernière instance cantonale [Teneur du 10. 4. 2008] .
 Art. 36
 Remboursements de prestations complémentaires
 1 Les prestations complémentaires ayant été indûment versées en violation de dispositions légales ou en
@@ -444,11 +445,10 @@ Procédure
 
 prestations complémentaires et les parts des communes à la compensation des charges pour autant que
 la présente loi ne déclare le Conseil-exécutif compétent.
-2 Les décisions du Conseil-exécutif concernant le remboursement ou la péremption de prestations
+2 ... [Abrogé le 10. 4. 2008]
+3 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
-complémentaires accordées peuvent faire l'objet d'un recours de droit administratif.
-3 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
-
+(LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2008]
 Art. 38
 Prescription
 1 Les créances fondées sur la présente loi se prescrivent par cinq ans à compter de leur naissance.
@@ -470,8 +470,8 @@ ladite somme pour la période écoulée depuis le paiement de la prestation.
 
 sur des impôts.
 VII. Dispositions transitoires et finales
-1. Transfert de la charge fiscale
 
+1. Transfert de la charge fiscale
 Art. 40
 But
 Les présentes dispositions transitoires ont pour but d'effectuer un transfert de la charge fiscale des
@@ -530,6 +530,7 @@ hausse communale d'impôts et soumise au vote des citoyens et citoyennes de la c
 2. Réglementation des cas spéciaux
 Art. 45
 Supplément de charges maximal
+
 1 La charge supplémentaire supportée par rapport à la situation de référence en raison des répercussions
 
 de la présente loi représente au maximum
@@ -731,7 +732,8 @@ Les textes législatifs suivants sont modifiés:
 service [RSB 525.2]:
 6. Loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11]:
 7. Loi du 6 juin 1982 sur les rives des lacs et des rivières [RSB 704.1]:
-8. Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER) [RSB 732.11]:
+8. Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER) Abrogée par L du 4. 6.
+2008 sur les routes (LR); [RSB 732.11]:
 9. Loi du 16 septembre 1993 sur les transports publics [RSB 762.4]:
 10. Loi du 2 décembre 1984 sur la santé publique [RSB 811.01]:
 11. Loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières
@@ -889,8 +891,30 @@ SCos
 
 PRCos = Population résidante de l'ensemble des communes
 PRCo = Population résidante de la commune
-H Compensation des charges «assurance sociale AVS» (art. 26) [Abrogée le 28. 11. 2006]
-I Compensation des charges «assurance sociale AI» (art. 27) [Abrogée le 28. 11. 2006]
+H Compensation des charges «assurance sociale AVS» (art. 26) [Teneur du 25. 6. 2003]
+
+PCo
+
+= Part de la commune en francs
+
+SCos
+
+= Somme de l'ensemble des communes selon l'art. 26
+
+PRCos = Population résidante de l'ensemble des communes
+PRCo = Population résidante de la commune
+I Compensation des charges «assurance sociale AI» (art. 27) [Teneur du 25. 6. 2003]
+
+PCo
+
+= Part de la commune en francs
+
+SCos
+
+= Somme de l'ensemble des communes selon l'art. 27
+
+PRCos = Population résidante de l'ensemble des communes
+PRCo = Population résidante de la commune
 K Compensation des charges «assurance sociale PC» (art. 28) [Teneur du 25. 6. 2003]
 
 PCo
@@ -916,7 +940,6 @@ SCos
 OTPCos Offre de transports publics de l'ensemble des communes
 OTPCo Offre de transports publics de la commune
 PRCos = Population résidante de l'ensemble des communes
-
 PRCo
 
 = Population résidante de la commune
@@ -940,3 +963,5 @@ ROB 07–85 (II.); L portant introduction de la loi fédérale sur l'assurance-i
 1. 1. 2008
 29.1.2008 L
 ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
