@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29824/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/29827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 Gesetz
 vom 6. Oktober 2006
 
-über den Justizrat (JRG) 1)
-1) Für das Inkrafttreten der Artikel dieses Gesetzes: siehe Art. 23.
+über den Justizrat (JRG)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -36,6 +35,8 @@ Staatsanwaltschaft aus.
 2 Er ist gegenüber der gesetzgebenden, der vollziehenden und der
 richterlichen Gewalt unabhängig.
 3 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
+4 Ohne anders lautende Bestimmung werden die Entscheide des Justizrats
+in letzter kantonaler Instanz getroffen.
 
 1
 
@@ -83,9 +84,9 @@ Mitglieder der richterlichen Gewalt und der Staatsanwaltschaft werden in
 einem Spezialgesetz geregelt.
 2
 
-Justizrat – G
-
 130.1
+
+Justizrat – G
 
 Art. 7
 Ausübung der Aufsicht
@@ -105,30 +106,41 @@ Erfüllung seiner Aufgaben benötigt. Das Amtsgeheimnis kann dem
 Justizrat nicht entgegen gehalten werden.
 Art. 8
 Instrumentarium
-1 Der Justizrat kann gegenüber den Gerichtsbehörden und der
+Der Justizrat kann gegenüber den Gerichtsbehörden und der
 Staatsanwaltschaft Weisungen erlassen, Instruktionen erteilen und jede
 andere notwendige Massnahme treffen.
 2 Er sorgt namentlich für die Weiterbildung der Mitglieder der
 Gerichtsbehörden und der Staatsanwaltschaft.
 3 Der Justizrat kann dem Grossen Rat Anträge zur Verbesserung der
 Arbeitsweise der Gerichtsbehörden unterbreiten.
+1
+
 3. KAPITEL
 Organisation und Geschäftsführung
 Art. 9
+
 Im Allgemeinen
+
 1 Unter Vorbehalt der nachfolgenden Bestimmungen regelt der Justizrat
+
 seine Organisation und Geschäftsführung selbst.
-2 Die Bestimmungen des Reglements über die Organisation und die
+Die Bestimmungen des Reglements über die Organisation und die
 Arbeitsweise der Kommissionen des Staates sind subsidiär anwendbar.
+
+2
+
 Art. 10
 Mitglieder
-1 Die Mitglieder des Justizrates werden vom Grossen Rat für eine
+Die Mitglieder des Justizrates werden vom Grossen Rat für eine
 individuelle Dauer von fünf Jahren einzeln gewählt. Ihre Mitgliedschaft
+
+1
+
 3
 
-Justizrat – G
-
 130.1
+
+Justizrat – G
 
 endet ausserdem von Rechts wegen, wenn sie aus der Behörde oder der
 Personengruppe, die sie vertreten, ausscheiden.
@@ -140,23 +152,36 @@ Der Justizrat bezeichnet für die Dauer von drei Jahren seine Präsidentin
 oder seinen Präsidenten und seine Vizepräsidentin oder seinen
 Vizepräsidenten. Wiederwahl ist möglich.
 Art. 12
+
 Sekretariat
+
 1 Der Justizrat verfügt über ein Sekretariat mit einer juristischen Sekretärin
+
 oder einem juristischen Sekretär und dem nötigen administrativen
 Personal.
 2 Er stellt die Mitglieder des Sekretariates an.
 3 Das Dienstverhältnis der Mitglieder des Sekretariates richtet sich nach
 der Gesetzgebung über das Staatspersonal.
 Art. 13
+
 Übertragung von Aufgaben
+
 1 Der Justizrat kann einem oder mehreren seiner Mitglieder die Instruktion
+
 von Verfahren und die Vorbereitung von Entscheiden übertragen.
-2 Für die Inspektionen kann er eine Delegation, die mindestens 3
+Für die Inspektionen kann er eine Delegation, die mindestens 3
 Mitglieder umfassen muss, entsenden.
+
+2
+
 Art. 14
+
 Sitzungen
+
 1 Der Justizrat tagt so oft wie notwendig.
-2 In dringlichen Fällen oder wenn es sich um eine Angelegenheit von
+2
+
+In dringlichen Fällen oder wenn es sich um eine Angelegenheit von
 geringer Bedeutung handelt, kann er auf dem Zirkulationsweg entscheiden,
 es sei denn, ein Mitglied sei dagegen.
 Art. 15
@@ -170,9 +195,9 @@ Situation es verlangt.
 
 4
 
-Justizrat – G
-
 130.1
+
+Justizrat – G
 
 Art. 17
 Entschädigung
@@ -190,8 +215,11 @@ spätestens in der Junisession 2007 statt.
 3 Die Mitglieder werden in Einzelwahl auf Vorschlag der jeweiligen
 Behörden oder Gruppen gewählt (vgl. Art. 126 Abs. 2 KV).
 Art. 19
+
 b) Provisorischer Vorsitz
+
 1 Die gemäss Artikel 18 Abs. 1 gewählten Mitglieder des Justizrates treten
+
 unter dem Vorsitz des ältesten Mitglieds zusammen, um dem Grossen Rat
 die Kandidatinnen und Kandidaten nach Artikel 18 Abs. 2 zur Wahl
 vorzuschlagen.
@@ -213,6 +241,7 @@ Art. 22
 c) Gesetz über die Staatsanwaltschaft
 Das Gesetz vom 11. Februar 1873 über die Staatsanwaltschaft (SGF
 122.4.1) wird wie folgt geändert:
+
 5
 
 Justizrat – G
