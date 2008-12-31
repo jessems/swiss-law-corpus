@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.11"
 title: "LOI sur la prévention des incendies et des dangers résultant des éléments naturels"
 lang: "fr"
-version: "2000-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/56218b6f-c15b-4ee7-96bd-329a17c97a97/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.11?id=124e16cd-8b41-4961-aae8-75a9f0d1c32a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32157"
 format: "portal-html"
 ---
@@ -80,12 +80,12 @@ décrète
 
 <sup>1</sup> La présente loi réserve entièrement les dispositions de droit fédéral, notamment celles sur :
 
-- a. les rapports de voisinage (art. 684 CC ) ;
-- b. la responsabilité des propriétaires d'immeubles et d'ouvrages (art. 58 CO[^11] ) ;
-- c. le contrôle des installations électriques et la responsabilité de leurs propriétaires (loi fédérale du 24 juin 1902[^12] ) ;
-- d. les obligations des employeurs (lois fédérales du 13 juin 1911 sur l'assurance maladie et accidents (LAMA[^13] ) et du 13 mars 1964 sur le travail dans l'artisanat, l'industrie et le commerce[^14] ) ;
-- e. la protection de l'environnement (loi fédérale sur la protection de l'environnement du 7 octobre 1983[^15] ) ;
-- f. les explosifs (loi fédérale du 25 mars 1977[^16] et ordonnance du 26 mars 1980[^17] ).
+- a. les rapports de voisinage (art. 684 CC[^11] ) ;
+- b. la responsabilité des propriétaires d'immeubles et d'ouvrages (art. 58 CO[^12] ) ;
+- c. le contrôle des installations électriques et la responsabilité de leurs propriétaires (loi fédérale du 24 juin 1902[^13] ) ;
+- d. les obligations des employeurs (lois fédérales du 13 juin 1911 sur l'assurance maladie et accidents (LAMA[^14] ) et du 13 mars 1964 sur le travail dans l'artisanat, l'industrie et le commerce[^15] ) ;
+- e. la protection de l'environnement (loi fédérale sur la protection de l'environnement du 7 octobre 1983[^16] ) ;
+- f. les explosifs (loi fédérale du 25 mars 1977[^17] et ordonnance du 26 mars 1980[^18] ).
 
 # Titre III Autorisations
 
@@ -109,7 +109,7 @@ décrète
 
 <sup>1</sup> L'octroi d'une autorisation laisse subsister entièrement la responsabilité du propriétaire et de l'exploitant.
 
-###### Art. 16[^18]
+###### Art. 16[^19]
 
 <sup>1</sup> Aucun nouveau canal de fumée ne peut être mis en service sans avoir été préalablement contrôlé par l'autorité communale compétente.
 
@@ -119,7 +119,7 @@ décrète
 
 # Titre IV Mesures générales de prévention
 
-###### Art. 17a[^19]
+###### Art. 17a[^20]
 
 <sup>1</sup> Chacun est tenu de faire preuve de la plus grande prudence lorsqu'il recourt à l'utilisation de l'électricité, de la chaleur ou d'autres sortes d'énergies telles que le feu ou les flammes nues.
 
@@ -129,29 +129,29 @@ décrète
 
 # Titre V Ramonage
 
-###### Art. 17b[^20]
+###### Art. 17b[^21]
 
 <sup>1</sup> Les canaux de fumée rattachés de manière durable à des installations productrices de chaleur doivent obligatoirement être ramonés, afin de prévenir, par l'enlèvement régulier des suies et des combustibles imbrûlés, les dangers d'incendie et d'asphyxie.
 
-###### Art. 17c[^21]
+###### Art. 17c[^22]
 
-<sup>1</sup> Chaque commune est tenue d'assurer, sur son territoire, le service du ramonage obligatoire. Elle concède, par convention, ce service à un ou plusieurs maîtres ramoneurs au bénéfice d'une autorisation de pratiquer délivrée par le Conseil d'Etat.
+<sup>1</sup> Chaque commune est tenue d'assurer, sur son territoire, le service du ramonage obligatoire. Elle concède, par convention, ce service à un ou plusieurs maîtres ramoneurs au bénéfice d'une autorisation de pratiquer délivrée par l'Etablissement.
 
-###### Art. 17d[^22]
+###### Art. 17d[^23]
 
 <sup>1</sup> Seul le maître ramoneur concessionnaire est autorisé à effectuer les travaux de ramonage obligatoires sur le territoire ou la portion de territoire qui lui a été désigné par l'autorité communale.
 
 <sup>2</sup> Toutefois, dans des circonstances particulières, notamment lorsque les rapports de confiance auront été altérés par des litiges antérieurs ou pour d'autres motifs importants, l'autorité communale pourra autoriser un usager à recourir aux services d'un autre maître ramoneur.
 
-###### Art. 17e[^23]
+###### Art. 17e[^24]
 
 <sup>1</sup> Le maître ramoneur concessionnaire a l'obligation de procéder au contrôle et au ramonage des installations soumises au ramonage obligatoire. Il est tenu notamment de signaler, au propriétaire et à l'autorité compétente, les défectuosités qu'il constate dans le cadre de ses interventions.
 
 <sup>2</sup> Il est responsable de la bonne exécution de son travail et de celui de son personnel et de ses autres auxiliaires. En outre, il répond des dommages causés à des tiers, par lui-même ou par les personnes à son service, dans le cadre de ses activités.
 
-###### Art. 17f[^24]
+###### Art. 17f[^25]
 
-<sup>1</sup> Le Conseil d'Etat prend les mesures nécessaires concernant l'organisation, les fréquences et les modalités du ramonage[^25] .
+<sup>1</sup> Le Conseil d'Etat prend les mesures nécessaires concernant l'organisation, les fréquences et les modalités du ramonage[^26] .
 
 <sup>2</sup> Il fixe les conditions auxquelles est subordonné l'exercice de la profession de maître ramoneur et arrête le tarif cadre des frais de ramonage.
 
@@ -159,7 +159,7 @@ décrète
 
 # Titre VI Installations de protection contre la foudre, de détection d'incendie et d'extinction automatique
 
-###### Art. 17g[^26]
+###### Art. 17g[^27]
 
 <sup>1</sup> La construction, l'entretien et le contrôle des installations de protection contre la foudre, des installations de détection et d'extinction automatique ne peuvent être confiés qu'à un installateur autorisé.
 
@@ -173,13 +173,13 @@ décrète
 
 <sup>2</sup> Il peut contrôler en tout temps le respect des mesures prescrites.
 
-###### Art. 19[^27]
+###### Art. 19[^28]
 
 <sup>1</sup> S'il y a lieu, l'Etablissement fixe au propriétaire ou à l'exploitant fautif un délai péremptoire pour remédier aux défauts constatés, sous menace de dénonciation et, au besoin, sous peine de suspension de l'exploitation ou d'exécution à ses frais.
 
 <sup>2</sup> En cas de danger particulièrement grave et imminent, il peut ordonner ou prendre d'urgence les mesures qui ne souffrent aucun retard.
 
-###### Art. 20[^28]
+###### Art. 20[^29]
 
 <sup>1</sup> L'Etablissement peut suspendre immédiatement toute exploitation ouverte sans l'autorisation qui devait lui être demandée préalablement. Il peut subordonner la reprise de l'exploitation à l'obtention de cette autorisation.
 
@@ -195,7 +195,7 @@ décrète
 
 ###### Art. 22
 
-<sup>1</sup> Le Conseil d'Etat fixe le tarif des émoluments dus pour les autorisations, inspections, vacations ou opérations prévues par la présente loi[^29] .
+<sup>1</sup> Le Conseil d'Etat fixe le tarif des émoluments dus pour les autorisations, inspections, vacations ou opérations prévues par la présente loi[^30] .
 
 ###### Art. 23
 
@@ -203,7 +203,7 @@ décrète
 
 # Titre IX Recours
 
-###### Art. 24 …[^30]
+###### Art. 24 …[^31]
 
 # Titre X Contraventions
 
@@ -211,9 +211,9 @@ décrète
 
 <sup>1</sup> Celui qui contrevient à la présente loi, aux règlements d'application, arrêtés ou décisions fondés sur ces dispositions, est passible d'une amende de cent à dix mille francs.
 
-<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^31] . Elle est sans préjudice de toutes autres mesures prises en application de la présente loi.
+<sup>2</sup> La poursuite a lieu conformément à la loi sur les contraventions[^32] . Elle est sans préjudice de toutes autres mesures prises en application de la présente loi.
 
-<sup>3</sup> La poursuite des infractions réprimées par le Code pénal est réservée.
+<sup>3</sup> La poursuite des infractions réprimées par le Code pénal[^33] est réservée.
 
 # Titre XI Dispositions finales et transitoires
 
@@ -243,26 +243,26 @@ décrète
 [^8]: Règlement du 28.09.1990 d'application de la loi du 27.05.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11.1)
 [^9]: Historique: Modif. 3 du 16.06.1999 (Abrogation Art. 9; entrée en vigueur au 01.01.2000)
 [^10]: Historique: Modif. 1 du 06.12.1989 (Introduction Al. 1 e,f; entrée en vigueur au 01.05.1990)
-[^11]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^12]: Loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0)
-[^13]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^14]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[^15]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
-[^16]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
-[^17]: Ordonnance du 27.06.1984 sur l'emploi de matières explosives par la police (RS 941.413)
-[^18]: Historique: Modif. 1 du 06.12.1989 (Modification Art. 16; entrée en vigueur au 01.05.1990)
-[^19]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17a; entrée en vigueur au 01.05.1990)
-[^20]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17b; entrée en vigueur au 01.05.1990)
-[^21]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17c; entrée en vigueur au 01.05.1990) / Modif. 4 du 06.05.2008 (Modification Art. 17c; entrée en vigueur au 01.01.2009)
-[^22]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17d; entrée en vigueur au 01.05.1990)
-[^23]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17e; entrée en vigueur au 01.05.1990)
-[^24]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17f; entrée en vigueur au 01.05.1990)
-[^25]: Arrêté du 28.09.1990 concernant les fréquences et le tarif des frais du ramonage obligatoire ( BLV 963.11.3)
-[^26]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17g; entrée en vigueur au 01.05.1990)
-[^27]: Historique: Modif. 3 du 16.06.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000)
-[^28]: Historique: Modif. 3 du 16.06.1999 (Modification Art. 20; entrée en vigueur au 01.01.2000)
-[^29]: Voir règlement du du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
-[^30]: Historique: Modif. 2 du 18.12.1989 (Abrogation Al. 2,3; entrée en vigueur au 01.07.1991) / Modif. 3 du 16.06.1999 (Abrogation Art. 24; entrée en vigueur au 01.01.2000)
-[^31]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^32]: Code civil suisse du 10 décembre 1907, RS 210
+[^11]: Code civil suisse du 10 décembre 1907, RS 210
+[^12]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^13]: Loi fédérale du 24.06.1902 concernant les installations électriques à faible et à fort courant (RS 734.0)
+[^14]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^15]: Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+[^16]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
+[^17]: Loi fédérale du 25.03.1977 sur les substances explosibles (RS 941.41)
+[^18]: Ordonnance du 27.06.1984 sur l'emploi de matières explosives par la police (RS 941.413)
+[^19]: Historique: Modif. 1 du 06.12.1989 (Modification Art. 16; entrée en vigueur au 01.05.1990)
+[^20]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17a; entrée en vigueur au 01.05.1990)
+[^21]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17b; entrée en vigueur au 01.05.1990)
+[^22]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17c; entrée en vigueur au 01.05.1990) / Modif. 4 du 06.05.2008 (Modification Art. 17c; entrée en vigueur au 01.01.2009)
+[^23]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17d; entrée en vigueur au 01.05.1990)
+[^24]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17e; entrée en vigueur au 01.05.1990)
+[^25]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17f; entrée en vigueur au 01.05.1990)
+[^26]: Arrêté du 28.09.1990 concernant les fréquences et le tarif des frais du ramonage obligatoire ( BLV 963.11.3)
+[^27]: Historique: Modif. 1 du 06.12.1989 (Introduction Art. 17g; entrée en vigueur au 01.05.1990)
+[^28]: Historique: Modif. 3 du 16.06.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000)
+[^29]: Historique: Modif. 3 du 16.06.1999 (Modification Art. 20; entrée en vigueur au 01.01.2000)
+[^30]: Voir règlement du du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^31]: Historique: Modif. 2 du 18.12.1989 (Abrogation Al. 2,3; entrée en vigueur au 01.07.1991) / Modif. 3 du 16.06.1999 (Abrogation Art. 24; entrée en vigueur au 01.01.2000)
+[^32]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^33]: Code pénal suisse du 21.12.1937, RS 311.0
