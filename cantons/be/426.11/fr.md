@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/117413/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/117422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ Organes
 
 a
 
-au Conseil-exécutif,
+... [Abrogée le 10. 4. 2008]
 
 b
 
@@ -246,34 +246,20 @@ aux organisations pour la protection de la nature mandatées, dans les limites d
 2 Est réservée la compétence d'autres Directions et offices dans les cas prévus par la loi ou en vertu
 
 d'une réglementation particulière du Conseil-exécutif.
-
 Art. 13
-Tâches
-1.Conseil-exécutif
-1 Le Conseil-exécutif exerce la haute surveillance sur l'exécution de la législation sur la protection de la
 
-nature.
-2 Le Conseil-exécutif
-
-a
-
-met sous protection les zones et les objets dignes de l'être qui sont d'importance nationale ou
-régionale et édicte les prescriptions de protection nécessaires;
-
-b
-
-statue sur l'octroi du droit d'expropriation à la Direction de l'économie publique ou à la commune
-lorsque, pour atteindre le but visé par la protection, il est nécessaire d'acquérir des immeubles ou
-des droits réels, contractuels ou de voisinage.
-
+... [Abrogé le 10. 4. 2008]
 Art. 14
 2. Direction de l'économie publique
 1 La Direction de l'économie publique est l'autorité de surveillance en matière de protection de la nature.
-2 Son service compétent nomme les surveillants cantonaux et les surveillants volontaires de la protection
+2 Elle met sous protection les zones et les objets dignes de l’être qui sont d’importance nationale ou
 
-de la nature et fixe les conditions d'engagement, en accord avec la Direction des finances. [Teneur du 21.
-6.1995]
-3 Elle représente le canton dans les litiges.
+régionale et édicte les prescriptions de protection nécessaires. [Teneur du 10. 4. 2008]
+3 Son service compétent nomme les surveillants cantonaux et les surveillants volontaires de la protection
+
+de la nature et fixe les conditions d'engagement, en accord avec la Direction des finances. [Anciens alinéas
+2 et 3]
+4 Elle représente le canton dans les litiges. [Anciens alinéas 2 et 3]
 
 Art. 15
 3. Service cantonal spécialisé dont relève la protection de la nature [Teneur du 29. 10. 1997]
@@ -288,7 +274,8 @@ réglementation particulière.
 
 a
 
-prépare les décisions de mise sous protection par le Conseil-exécutif;
+prépare les décisions de mise sous protection par la Direction de l’économie publique [Teneur du
+10. 4. 2008];
 
 b
 
@@ -434,16 +421,17 @@ Compétence
 3 Le canton et les communes recourent à la collaboration du Service des forêts pour réglementer la
 
 protection et l'entretien de biotopes dans les forêts.
+4 Après avoir entendu les services spécialisés compétents, la Direction de l’économie publique fixe les
 
-4 Le Conseil-exécutif désigne les réserves naturelles dans lesquelles l'exercice de la chasse ou de la
-
-pêche est interdit.
+restrictions en matière de chasse et de pêche à l’intérieur des réserves naturelles dans la décision de mise
+sous protection. [Teneur du 10. 4. 2008]
 Art. 20
 Définition
 1 Sont réputés biotopes les espaces vitaux dignes de protection importants, naturels ou proches de l'état
 
 naturel, d'espèces animales et végétales indigènes tels que d'importantes zones d'habitat pour les
 animaux, des associations forestières rares, des prairies et des orées riches en espèces végétales, des
+
 vergers à hautes tiges ayant une valeur écologique, des tourbières et marais, des roselières et cariçaies,
 des rives, des ruisseaux, des mares et des étangs.
 2 Le canton et les communes s'efforcent d'assurer des possibilités d'interaction entre les biotopes.
@@ -519,7 +507,9 @@ renchérissement dès que celui-ci a atteint dix pour cent. Il est habilité à 
 3 Les sommes nécessaires au versement de contributions à l'exploitation figurent chaque année au
 
 budget du service compétent de la Direction de l'économie publique dont relève la protection de la nature
+
 [Teneur du 29.10.1997].
+
 Art. 25
 3.2 Contributions uniques
 1 Le canton peut verser des contributions uniques pour des mesures visant à réduire un
@@ -577,6 +567,7 @@ raison de leur beauté particulière.
 groupes d'arbres et des allées significatifs ou de valeur.
 2.3 Protection de la faune et de la flore
 Art. 31
+
 Protection d'espèces
 1. Plantes et animaux protégés
 1 Le canton prend des mesures pour conserver des espèces de plantes et d'animaux rares ou menacées.
@@ -634,7 +625,6 @@ demandes aux autorités fédérales avec son corapport.
 la législation sur la chasse ou la pêche, les services spécialisés de la chasse ou de la pêche interviennent
 en lieu et place du service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] .
 2.4 Mise sous protection
-
 Art. 36
 Décision cantonale de mise sous protection
 1. Teneur
@@ -644,6 +634,7 @@ en vertu d'une décision cantonale.
 2 La décision de mise sous protection comprend un plan de protection et les prescriptions afférentes.
 
 Celles-ci précisent le but et les mesures de protection.
+
 3 Les prescriptions régissant la mise sous protection s'appliquent par analogie à la modification des
 
 décisions de mise sous protection en vigueur.
@@ -671,8 +662,8 @@ Art. 38
 
 a
 
-les personnes touchées par la décision de mise sous protection dans leurs intérêts propres et
-dignes de protection;
+les personnes particulièrement atteintes et touchées dans leurs intérêts dignes de protection par
+la décision de mise sous protection; [Teneur du 10. 4. 2008]
 
 b
 
@@ -685,29 +676,25 @@ c
 les autorités des communes et les organes d'associations de communes, du canton et de la
 Confédération s'il s'agit de sauvegarder les intérêts publics dont ils ont la charge.
 
-3 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
+3 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
-[RSB 155.21].
-
+administratives (LPJA) [RSB 155.21]. [Teneur du 10. 4. 2008]
 Art. 39
-2.3. Règlement de l'opposition
-1 La commune remet l'opposition au service compétent de la Direction de l'économie publique [Teneur du
+2.3 Pourparlers de conciliation [Teneur du 10. 4. 2008]
+1 La commune remet l’opposition au service compétent de la Direction de l’économie publique. Celui-ci
 
-29. 10. 1997] qui la transmet avec son préavis à la Direction de l'économie publique. Il peut mener au
+peut mener des pourparlers de conciliation. [Teneur du 10. 4. 2008]
+2 Il transmet les documents relatifs à la décision de mise sous protection accompagnés de son préavis à
 
-préalable des pourparlers de conciliation.
-2 Il appartient à la Direction de l'économie publique de statuer sur les oppositions. Les opposants peuvent,
-
-conformément aux dispositions de la loi sur la procédure et la juridiction administratives, faire recours
-auprès du Conseil-exécutif contre la décision sur opposition.
+la Direction de l’économie publique. [Teneur du 10. 4. 2008]
 3 Lorsque des plans ou des prescriptions mis à l'enquête publique sont modifiés avant la mise sous
 
 protection, connaissance doit en être donnée aux personnes directement touchées pour leur permettre de
 former opposition ou de recourir.
-Art. 40
+Art. 40 [Teneur du 10. 4. 2008]
 3. Prise de décision
-Le Conseil-exécutif statue sur la mise sous protection.
-
+La Direction de l’économie publique statue sur les oppositions encore pendantes et sur la mise sous
+protection.
 Art. 41
 Décisions communales de mise sous protection
 1 La mise sous protection de zones et d'objets dignes de protection d'importance locale est régie par les
@@ -717,6 +704,7 @@ fondamentale en matière de construction.
 2 La procédure relative à une modification minime de plans d'affectation s'applique par analogie à de
 
 minimes modifications de la décision de mise sous protection.
+
 3 Le préfet ou la préfète statue sur les dérogations aux décisions de mise sous protection. Les
 
 prescriptions sur la procédure d'octroi du permis de construire s'appliquent par analogie à cette procédure.
@@ -734,7 +722,7 @@ Police de la protection de la nature
 1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] et les communes
 
 assurent la police de la protection de la nature sous la surveillance de la Direction de l'économie publique.
-Le Conseil-exécutif exerce la haute surveillance.
+[Teneur du 10. 4. 2008]
 2 Les organes de la police de la protection de la nature prennent, dans les limites de leur compétence,
 
 toutes les mesures nécessaires à l'exécution de la présente loi et des prescriptions et décisions adoptées
@@ -769,7 +757,6 @@ substitution.
 3 Lorsque le rétablissement de l'état conforme à la loi est impossible, l'autorité compétente contraint
 
 l'auteur à fournir un dédommagement équitable en nature. Dans des cas exceptionnels, elle peut fixer une
-
 réparation en argent.
 4 La collectivité publique fait exécuter aux frais de l'auteur les mesures ordonnées par décision entrée en
 
@@ -794,11 +781,14 @@ Rapports avec la loi sur l'expropriation
 présente loi n'établit pas de dispositions complémentaires ou contraires.
 2 La législation fédérale régissant l'expropriation est réservée.
 
-Art. 48
+Art. 48 [Teneur du 10. 4. 2008]
 Expropriation formelle
-Le Conseil-exécutif peut accorder à la Direction de l'économie publique ou aux communes le droit
-d'expropriation pour autant que l'achat d'immeubles ou de droits réels, contractuels ou de voisinage soit
-nécessaire pour atteindre le but visé de protection des réserves naturelles ou des objets naturels protégés.
+1 Le droit d’expropriation est accordé au canton ou aux communes avec la décision de mise sous
+
+protection au sens de l’article 40 pour la réalisation des buts de protection qu’énonce cette dernière.
+2 Le droit d’expropriation s’étend aux droits réels, contractuels ou de voisinage qui sont nécessaires à la
+
+réalisation du but de protection, ou alors qui s’y opposent.
 Art. 49
 Expropriation matérielle
 1 Les restrictions de la propriété telles que les restrictions apportées à l'usage d'immeubles confèrent au
@@ -840,6 +830,7 @@ biotopes et pour les mesures de compensation écologique d'importance locale.
 
 Art. 53
 Dédommagements et indemnités
+
 1 Un dédommagement équitable est convenu en compensation des charges imposées à l'exploitation
 
 ainsi que des mesures prises en matière d'entretien, d'aménagement et de plantation. Il n'excédera pas le
@@ -910,6 +901,7 @@ Prescription
 2 La prescription absolue survient après six ans.
 
 Art. 59
+
 Dispositions diverses
 1 Lorsque l'acte punissable a été commis dans l'entreprise commerciale d'une personne morale ou d'une
 
@@ -918,43 +910,25 @@ des émoluments et des frais.
 2 Elle jouit des droits de partie dans la procédure pénale.
 
 5. Voies de droit
-Art. 60
-Compétence de la Direction de l'économie publique
-1 La voie de recours auprès de la Direction de l'économie publique est ouverte contre les décisions de
+Art. 60 [Teneur du 10. 4. 2008]
+Compétence et procédure [Teneur du 10. 4. 2008]
+1 Les décisions rendues en application de la législation sur la protection de la nature sont susceptibles de
 
-l'Inspection de la protection de la nature touchant
-a
+recours devant la Direction de l’économie publique.
+2 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
 
-des mesures provisoires, des autorisations, des dérogations, la saisie, le rétablissement de l'état
-conforme à la loi et la réparation du dommage;
+Art. 61 [Teneur du 10. 4. 2008]
+Qualité pour recourir des communes et des organisations [Teneur du 10. 4. 2008]
+1 Les autorités communales compétentes de même que les organisations privées dotées de la
 
-b
+personnalité juridique, à la condition qu’elles existent depuis cinq ans au moins et que la sauvegarde
+d’impératifs relevant de la protection de la nature compte au nombre de leurs tâches statutaires principales
+et permanentes, ont qualité pour recourir contre les décisions touchant des mesures provisoires, des
+autorisations, des dérogations, la saisie, le rétablissement de l’état conforme à la loi et la réparation du
+dommage.
+2 Le service compétent de la Direction de l’économie publique tient une liste des organisations ayant
 
-la conclusion ou la reconduction de contrats d'exploitation de terrains secs, de zones humides et
-de prairies grasses riches en espèces d'importance nationale ou régionale ainsi que la
-détermination de contributions, les charges imposées à l'exploitation et les restrictions de
-l'utilisation en rapport avec de tels contrats;
-
-c
-
-les dédommagements et indemnités;
-
-d
-
-la restitution de contributions.
-
-2 Ont également qualité pour recourir dans les cas prévus sous lettre a, les autorités communales
-
-compétentes de même que les organisations privées dotées de la personnalité morale, à la condition
-qu'elles existent depuis trois ans au moins et que la sauvegarde d'impératifs relevant de la protection de la
-nature compte au nombre de leurs tâches statutaires principales.
-3 Une liste des organisations ayant qualité pour recourir est tenue par le service compétent de la Direction
-
-de l'économie publique [Teneur du 29. 10. 1997] qui la communique aux communes et aux préfectures.
-Art. 61
-Procédure de recours
-La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction
-administratives [RSB 155.21].
+qualité pour recourir qu’il communique aux communes et aux préfectures.
 6. Exécution
 Art. 62
 Le Conseil-exécutif édicte les prescriptions d'exécution nécessaires.
@@ -968,7 +942,6 @@ droit par l'autorité compétente selon l'ancien droit.
 
 Art. 64
 Entrée en vigueur
-
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Art. 65
 Modification d'un texte législatif
@@ -983,6 +956,7 @@ dispositions de la présente loi lors de la prochaine révision complète du pla
 2 L'article 146 de la loi sur les constructions [RSB 721.0] s'applique par analogie à la procédure.
 
 Berne, 15 septembre 1992
+
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
@@ -1006,3 +980,5 @@ ROB 02–68 (art. 36); L sur la chasse et la protection de la faune sauvage (LCh
 2003 [ACE n o 547 du 26. 2. 2003 (ROB 03–33)]
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
