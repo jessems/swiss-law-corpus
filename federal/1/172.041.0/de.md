@@ -4,8 +4,8 @@ sr: "172.041.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/760_780_777"
 title: "Verordnung vom 10. September 1969 über Kosten und Entschädigungen im Verwaltungsverfahren"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20070501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/760_780_777/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1969-760_780_777-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Verwaltungsverfahren
 
 172.041.0
 
-vom 10. September 1969 (Stand am 1. Mai 2007)
+vom 10. September 1969 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -202,7 +202,7 @@ sie die Kostennote nicht rechtzeitig ein, so setzt die Beschwerdeinstanz die Par
 8
 
 Eingefügt durch Anhang 3 Ziff. 2 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen, (SR 173.31). Fassung
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen [AS 1993 879]. Fassung
 gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007 (AS 2007 1075).
 
 3
@@ -213,7 +213,7 @@ Von der Bundesverwaltung erhobene Gebühren und Kosten
 
 2 Die Artikel 8–13 des Reglements vom 11. Dezember 20069 über die Kosten und
 Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die Parteientschädigung anwendbar.10
-3–4 ...11
+3–4 …11
 5 Unnötige Kosten, Kosten von Bundesbehörden und, in der Regel, Kosten von
 
 anderen Behörden, die als Parteien auftreten, begründen keinen Anspruch auf Parteientschädigung.
@@ -263,7 +263,7 @@ Revision und hat die Partei die ihr im Beschwerdeentscheid auferlegten Verfahren
 
 4
 
-SR 173.320.2
+[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008 (SR 173.320.2).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
@@ -272,7 +272,7 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
-SR 173.320.2
+[AS 2006 5305. AS 2008 2209 Art. 22]. Heute: des R vom 21. Febr. 2008 (SR 173.320.2).
 Fassung gemäss Ziff. I der V vom 11 Dez. 1978 (AS 1978 2053).
 
 Verwaltungsverfahren – Kosten und Entschädigungen
@@ -374,7 +374,7 @@ Art. 1824
 
 Beglaubigungen und Bescheinigungen
 
-Die Gebühr für eine Beglaubigung oder Bescheinigung beträgt 40 Franken. Handelt
+Die Gebühr für eine Beglaubigung oder Bescheinigung beträgt 20 Franken. Handelt
 es sich bei der Bescheinigung um eine Verfügung, so ist Artikel 13 anwendbar.
 
 20
@@ -393,8 +393,8 @@ Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
 (AS 2007 1075).
 Aufgehoben durch Ziff. I der V vom 21. Febr. 2007, mit Wirkung seit 1. Mai 2007
 (AS 2007 1075).
-Fassung gemäss Ziff. I der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
-(AS 2007 1075).
+Fassung gemäss Anhang Ziff. 2 der Organisationsverordnung vom 29. Okt. 2008 für die
+Bundeskanzlei, in Kraft seit 1. Jan. 2009 (SR 172.210.10).
 
 Verwaltungsverfahren – Kosten und Entschädigungen
 
@@ -418,7 +418,7 @@ Beschwerdekosten und Kanzleigebühren in der Bundesverwaltung und alle abweichen
 3 Die Bestimmung von Artikel 14 Absatz 1 der Verordnung vom 10. Juli 196831 über
 
 die Gebühren und Entschädigungen im Enteignungsverfahren wird wie folgt geändert:
-...32
+…32
 
 25
 26
