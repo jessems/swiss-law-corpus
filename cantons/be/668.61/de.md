@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/109039/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Verordnung
 betreffend den Vollzug des Bundesgesetzes über die
-Wehrpflichtersatzabgabe
+Wehrpflichtersatzabgabe (BWPEV) [Titel Fassung vom 4. 6. 2008]
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 22 Absatz 4 und 33 Absatz 2 des Bundesgesetzes vom 12. Juni 1959 über die
 Wehrpflichtersatzabgabe (WPEG [SR 661]),
@@ -51,8 +51,8 @@ Registerführung
 Die Behörde für die Wehrpflichtersatzabgabe führt die Register der Ersatzpflichtigen.
 Art. 5
 Kantonale Steuerverwaltung
-Die kantonale Steuerverwaltung meldet der Behörde für die Wehrpflichtersatzabgabe von jedem im Kanton
-wohnhaften Ersatzpflichtigen
+Die kantonale Steuerverwaltung meldet der Behörde für die Wehrpflichtersatzabgabe von jedem im
+Kanton wohnhaften Ersatzpflichtigen
 a
 
 die für die Veranlagung der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der
@@ -75,10 +75,14 @@ auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforder
 
 Zugriff erfolgt im Abrufverfahren, und monatlich werden die erforderlichen Daten auf Datenträgern
 geliefert.
-Art. 7
+Art. 7 [Fassung vom 4. 6. 2008]
 Stundung und Erlass
-Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist die kantonale Behörde für
-die Wehrpflichtersatzabgabe. Sie entscheidet endgültig.
+1 Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist die kantonale Behörde für
+
+die Wehrpflichtersatzabgabe.
+2 Gegen Erlassentscheide kann Beschwerde an die Steuerrekurskommission des Kantons Bern erhoben
+
+werden.
 Art. 8
 Gebühr für die zweite Mahnung
 Für die zweite Mahnung im Sinne von Artikel 32 Absatz 2 WPEG [SR 661] und Artikel 47 Absatz 2 der
@@ -111,3 +115,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 28.1.2004 V
 BAG 04–13, in Kraft am 1. 4. 2003
+Änderungen
+4.6.2008 V
+BAG 08–76, in Kraft am 1. 1. 2009
