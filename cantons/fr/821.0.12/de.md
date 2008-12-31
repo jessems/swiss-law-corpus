@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.12"
 title: "Reglement über die Pflegeleistungserbringer und die Aufsichtskommission"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21772/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4967"
 format: "pdf"
 ---
@@ -100,14 +100,13 @@ Pflegefachfrau/Pflegefachmann,
 Physiotherapeutin/Physiotherapeut
 und Zahnärztin/Zahnarzt eine Bescheinigung, wonach die
 Gesuchstellerin oder der Gesuchsteller über eine Berufserfahrung von
+mindestens zwei Jahren verfügt.
 2
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-mindestens zwei Jahren verfügt. Die spezifischen Anforderungen für
-die Ausübung des Berufs als Osteopathin/Osteopath sind vorbehalten.
 c) eine Bescheinigung, wonach die Gesuchstellerin oder der Gesuchsteller
 über eine berufliche Haftpflichtversicherung verfügt;
 d) ein Auszug aus dem schweizerischen Zentralstrafregister oder aus dem
@@ -129,7 +128,6 @@ anderen Kanton haben, müssen eine aktuelle beglaubigte Kopie dieser
 Bewilligung vorlegen.
 2 Die Gesuchstellerin oder der Gesuchsteller muss zudem eine berufliche
 Haftpflichtversicherung nachweisen.
-
 Art. 6
 c) Untersuchung
 1 Das Amt kann von der Gesuchstellerin oder dem Gesuchsteller alle
@@ -150,16 +148,14 @@ a) Berufliche Qualifikation
 1 Die Gleichwertigkeit von Diplomen oder Ausbildungsabschlüssen wird
 von der Direktion je nach Programm und Dauer der absolvierten
 Ausbildung beurteilt.
+2 Die Gleichwertigkeit wird jedoch nicht anerkannt, wenn das geltend
+gemachte Diplom oder der geltend gemachte Ausbildungsabschluss die
 3
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-2 Die
-
-Gleichwertigkeit wird jedoch nicht anerkannt, wenn das geltend
-gemachte Diplom oder der geltend gemachte Ausbildungsabschluss die
 Inhaberin oder den Inhaber in dem Kanton oder Land, wo die Ausstellung
 erfolgte, nicht zur Berufsausübung berechtigt.
 3 War die absolvierte Ausbildung im Wesentlichen theoretisch, so kann die
@@ -203,14 +199,14 @@ niederlässt.
 2 Sie muss dem Amt ausserdem ihre Namens- oder Adressänderungen
 sowie jede weitere wichtige Änderung ihrer persönlichen oder beruflichen
 Situation im Zusammenhang mit ihrem Recht auf Berufsausübung melden.
+Das Amt kann von sich aus alle sachdienlichen Auskünfte und Nachweise,
+die mit der Berufsausübung zu tun haben, verlangen.
 4
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-Das Amt kann von sich aus alle sachdienlichen Auskünfte und Nachweise,
-die mit der Berufsausübung zu tun haben, verlangen.
 Art. 12
 Vertretung
 1 Als vorübergehend im Sinn von Artikel 94 des Gesetzes gelten
@@ -251,15 +247,18 @@ Art. 16
 Werbung
 1 Als Werbung gelten Anzeigen oder Reklamen in den Medien (Presse,
 Radio, Fernsehen, Kino und andere elektronische Medien) sowie durch
+Aushängeschilder, Plakate, Prospekte, Rundschreiben, Mitteilungen,
+Artikel, Vorträge oder weitere derartige Mittel.
+
 5
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-Aushängeschilder, Plakate, Prospekte, Rundschreiben, Mitteilungen,
-Artikel, Vorträge oder weitere derartige Mittel.
-2 Jede rein kommerzielle Werbung, die über objektive und öffentlich
+2
+
+Jede rein kommerzielle Werbung, die über objektive und öffentlich
 nützliche Informationen hinausgeht, ist verboten. Den Personen, die
 unselbständig einen Beruf des Gesundheitswesens ausüben, ist jede Form
 von Werbung untersagt.
@@ -303,18 +302,16 @@ c) in jedem dieser Gebiete eine Person zu bezeichnen, die für den
 Präsenz- und Bereitschaftsdienst verantwortlich ist.
 2 Sie melden dem Amt die Fälle von Verweigerung oder Nachlässigkeit in
 der Ausübung des Präsenz- und Bereitschaftsdienstes.
+3 Wenn die von den betroffenen Berufsverbänden bestimmten Modalitäten
+des Präsenz- und Bereitschaftsdienstes dem Pflegebedarf der Bevölkerung
 6
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-3 Wenn die von den betroffenen Berufsverbänden bestimmten Modalitäten
-
-des Präsenz- und Bereitschaftsdienstes dem Pflegebedarf der Bevölkerung
 nicht entsprechen, kann die Direktion diese Dienste organisieren und die
 Gesundheitsfachleute zur Teilnahme daran verpflichten.
-
 Art. 19
 c) Dispens
 1 Die Berufsverbände können bestimmte Kategorien von Fachpersonen
@@ -346,13 +343,6 @@ hinterlegt.
 Patientinnen oder Patienten sich nicht innert drei Jahren gemeldet haben,
 nachdem sie durch öffentliche Anzeige aufgefordert wurden, ihr Dossier
 an sich zu nehmen oder hierfür eine Gesundheitsfachperson zu bezeichnen.
-
-7
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 3. Alternative Verfahren und Tätigkeiten im Dienste des Wohlbefindens
 und der Entspannung
 Art. 22
@@ -361,6 +351,12 @@ Alternative Verfahren
 a) Grundsätze
 1 Personen, die keinen Beruf des Gesundheitswesens ausüben, dürfen
 anderen Personen, die ihre freie, ausdrückliche und aufgeklärte
+7
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Zustimmung geäussert haben, Pflege auf dem Gebiet alternativer
 Verfahren (alternative Pflegeleistungen) nur in den Grenzen des Gesetzes
 erteilen.
@@ -398,6 +394,11 @@ untersagen:
 a) wenn die erteilte Pflege die Gesundheit gefährdet;
 b) bei schwerwiegender oder trotz Verwarnung wiederholter finanzieller
 Ausbeutung der Patientinnen und Patienten oder ihrer Kostenträger;
+c) bei schweren oder trotz Verwarnung wiederholten Verstössen gegen
+die Gesundheitsgesetzgebung.
+2 Die Einschränkung des Rechts auf die Erteilung alternativer
+Pflegeleistungen oder das Verbot einer Fortsetzung dieser Tätigkeit wird
+veröffentlicht. Strafrechtliche Sanktionen bleiben vorbehalten.
 
 8
 
@@ -405,11 +406,6 @@ Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-c) bei schweren oder trotz Verwarnung wiederholten Verstössen gegen
-die Gesundheitsgesetzgebung.
-2 Die Einschränkung des Rechts auf die Erteilung alternativer
-Pflegeleistungen oder das Verbot einer Fortsetzung dieser Tätigkeit wird
-veröffentlicht. Strafrechtliche Sanktionen bleiben vorbehalten.
 Art. 25
 
 Tätigkeiten im Dienste des Wohlbefindens oder der
@@ -442,18 +438,18 @@ der zu transportierenden Personen zu beurteilen;
 c) innerhalb ihrer Kompetenzen die Massnahmen zu ergreifen, die zur
 Erhaltung oder Wiederherstellung der Vitalfunktionen vor dem
 ärztlichen Einsatz geeignet sind.
-9
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Art. 27
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Rettungssanitäterin oder Rettungssanitäter zu
 betätigen, wird Personen erteilt, die das vom Schweizerischen Roten Kreuz
 anerkannte Berufsdiplom oder einen als gleichwertig anerkannten
 Ausbildungsabschluss haben.
+9
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 2. Hörgeräte-Akustikerin, Hörgeräte-Akustiker
 Art. 28
 Bewilligte Tätigkeit
@@ -485,19 +481,21 @@ Art. 31
 Bewilligte Tätigkeit
 1 Die Bewilligung, sich im Kanton als Bandagistin-Orthopädistin oder
 Bandagist-Orthopädist zu betätigen, berechtigt die Fachperson zur
-10
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Anfertigung, Anprobe und Anwendung aller Mittel, die dazu dienen,
 Deformationen oder angeborene Missbildungen des Körpers zu beheben
 oder zu korrigieren sowie alle Organe, die eine Fehlstellung aufweisen, in
 Normalstellung zu halten.
 2 Bei diesen Mitteln handelt es sich namentlich um Prothesen, Korsetts,
 Gürtel (Leibbinden und andere), Bruchbänder und Fussstützen.
+
+10
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 3 Ausserdem gelten die Spezialbestimmungen über Medizinprodukte.
+
 Art. 32
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Bandagistin-Orthopädistin oder BandagistOrthopädist zu betätigen, wird Personen erteilt, die das eidgenössische
@@ -526,13 +524,6 @@ wird
 Personen erteilt, die das von der Schweizerischen
 Sanitätsdirektorenkonferenz erteilte Berufsdiplom oder einen als
 gleichwertig anerkannten Ausbildungsabschluss haben.
-
-11
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 5. Ernährungsberaterin, Ernährungsberater
 Art. 35
 
@@ -541,6 +532,13 @@ a) Allgemeines
 1 Die Bewilligung, sich im Kanton als Ernährungsberaterin oder
 Ernährungsberater zu betätigen, berechtigt die Fachperson:
 a) ernährungsbezogene ärztliche Verordnungen auszuführen;
+
+11
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 b) die Ernährung kranker Personen aufgrund ärztlicher Angaben
 zusammenzustellen und anzupassen.
 2 Die Ernährungsberaterin oder der Ernährungsberater kann ausserdem
@@ -571,20 +569,19 @@ Heilmittelinstituts (Swissmedic) entsprechen;
 c) in Gesundheitsbelangen zu beraten und sich an Aktionen zur
 Gesundheitsförderung und Krankheits- und Unfallverhütung zu
 beteiligen.
+2 Die Bestimmungen für den Betrieb von Drogerien werden in einem
+besonderen Reglement festgesetzt.
+Art. 39
+Verlangter Ausbildungsabschluss
+Die Bewilligung, sich als Drogistin oder Drogist zu betätigen, wird
+Personen erteilt, die nach Ablegung der höheren Fachprüfung im Besitz
+
 12
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-2 Die
-
-Bestimmungen für den Betrieb von Drogerien werden in einem
-besonderen Reglement festgesetzt.
-Art. 39
-Verlangter Ausbildungsabschluss
-Die Bewilligung, sich als Drogistin oder Drogist zu betätigen, wird
-Personen erteilt, die nach Ablegung der höheren Fachprüfung im Besitz
 des höheren Berufsdiploms sind oder einen als gleichwertig anerkannten
 Ausbildungsabschluss haben.
 7. Ergotherapeutin, Ergotherapeut
@@ -604,7 +601,6 @@ wird Personen erteilt, die das Berufsdiplom einer von der Direktion
 anerkannten Ergotherapie-Schule oder einen als gleichwertig anerkannten
 Ausbildungsabschluss haben.
 8. Dentalhygienikerin, Dentalhygieniker
-
 Art. 42
 Bewilligte Tätigkeit
 Die Bewilligung, sich im Kanton als Dentalhygienikerin oder
@@ -616,12 +612,6 @@ supragingivalen Zahnsteinentfernung.
 Anordnung weitere Leistungen erteilen.
 1
 
-13
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Art. 43
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Dentalhygienikerin oder Dentalhygieniker zu
@@ -630,6 +620,13 @@ a) das vom Schweizerischen Roten Kreuz anerkannte Berufsdiplom oder
 einen als gleichwertig anerkannten Ausbildungsabschluss haben, oder
 b) eine von der Schweizerischen Zahnärztegesellschaft anerkannte
 zweijährige Ausbildung mit anschliessender Zusatzausbildung und
+
+13
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Fortbildung, die 120 Stunden umfasst und vom Schweizerischen Roten
 Kreuz anerkannt wird, nachweisen.
 9. Krankenschwester, Krankenpfleger
@@ -659,20 +656,20 @@ Artikulationsstörungen zu befassen, die infolge organischer oder
 funktioneller Probleme bei Erwachsenen und/oder Kindern auftreten.
 2 Die Logopädie und Orthophonie werden in Zusammenarbeit mit
 Ärztinnen und Ärzten ausgeübt, wenn es sich um schwere Fälle gemäss
+den Weisungen des Bundesamtes für Sozialversicherung für die
+Behandlung von Sprachgebrechen zulasten der Invalidenversicherung
+handelt.
 1 Die
 
+Art. 47
+Verlangter Ausbildungsabschluss
+Die Bewilligung, sich als Logopädin-Orthophonistin oder LogopädeOrthophonist zu betätigen, wird Personen erteilt, die einen schweizerischen
 14
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-den Weisungen des Bundesamtes für Sozialversicherung für die
-Behandlung von Sprachgebrechen zulasten der Invalidenversicherung
-handelt.
-Art. 47
-Verlangter Ausbildungsabschluss
-Die Bewilligung, sich als Logopädin-Orthophonistin oder LogopädeOrthophonist zu betätigen, wird Personen erteilt, die einen schweizerischen
 Universitätsabschluss in Logopädie oder Orthophonie oder einen als
 gleichwertig anerkannten Abschluss haben. Die Direktion kann je nach der
 Tätigkeit der betroffenen Fachperson weitere Bedingungen festsetzen.
@@ -704,6 +701,10 @@ Bewilligte Tätigkeit
 Bewilligung, sich im Kanton als Ärztin oder Arzt zu betätigen,
 berechtigt die Fachperson, Gesundheitsschäden des Menschen zu verhüten,
 nachzuweisen, zu diagnostizieren und zu behandeln, Entbindungen
+vorzunehmen, Heilmittel zu verschreiben und besondere Behandlungen zu
+verordnen.
+2 Nur Ärztinnen und Ärzte sind für die Ausfertigung von Totenscheinen
+zuständig.
 1 Die
 
 15
@@ -712,10 +713,6 @@ Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-vorzunehmen, Heilmittel zu verschreiben und besondere Behandlungen zu
-verordnen.
-2 Nur Ärztinnen und Ärzte sind für die Ausfertigung von Totenscheinen
-zuständig.
 13. Zahnärztin, Zahnarzt
 Art. 51
 Bewilligte Tätigkeit
@@ -748,12 +745,6 @@ b) Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Augenoptikerin oder Augenoptiker zu betätigen,
 wird Personen erteilt, die das eidgenössische Fähigkeitszeugnis oder einen
 als gleichwertig anerkannten Ausbildungsabschluss haben.
-16
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Art. 55
 
 Diplomierte Optikerin/diplomierter Optiker
@@ -761,6 +752,12 @@ a) Bewilligte Tätigkeit
 1 Die Bewilligung, sich im Kanton als diplomierte Augenoptikerin oder
 diplomierter Augenoptiker zu betätigen, berechtigt die Fachperson über die
 Kompetenzen einer Augenoptikerin oder eines Augenoptikers hinaus zu
+16
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 subjektiven und objektiven Refraktionsbestimmungen ohne Zyklopegie
 und zur Anpassung von Kontaktlinsen.
 2 Kindern unter 12 Jahren dürfen diplomierte Augenoptikerinnen und
@@ -796,65 +793,23 @@ osteopathischer Techniken und Manipulationen zu behandeln.
 2 Die Osteopathin oder der Osteopath legt Patientinnen und Patienten nahe,
 sich an eine Ärztin oder einen Arzt, eine Zahnärztin oder einen Zahnarzt
 oder an eine Chiropraktorin oder einen Chiropraktor zu wenden, wenn ihr
+Zustand eine ärztliche Untersuchung oder Behandlung erfordert; diese
+Indikation wird in das Patientendossier eingetragen.
+3 Sie oder er ist nicht befugt, andere Interventionen vorzunehmen,
+Arzneimittel zu verschreiben, abzugeben oder zu verabreichen oder
+radiologische Verfahren anzuwenden.
 17
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
-Zustand eine ärztliche Untersuchung oder Behandlung erfordert; diese
-Indikation wird in das Patientendossier eingetragen.
-3 Sie oder er ist nicht befugt, andere Interventionen vorzunehmen,
-Arzneimittel zu verschreiben, abzugeben oder zu verabreichen oder
-radiologische Verfahren anzuwenden.
 Art. 59
-
 Verlangter Ausbildungsabschluss
-
-1 Die Bewilligung, sich als Osteopathin oder Osteopath zu betätigen, wird
-
-Personen erteilt, die ein von der Direktion anerkanntes Berufsdiplom
-haben; dieses muss den Erwerb der für die Berufsausübung nötigen
-Kenntnisse auf den folgenden Gebieten bescheinigen:
-a) Anatomie, Physiologie, bildgebende Verfahren, Innere Medizin,
-Rheumatologie, Pädiatrie, Chirurgie, Orthopädie und Traumatologie
-des
-Bewegungsapparats,
-Neurologie,
-Otorhinolaryngologie,
-Gynäkologie
-und
-Geburtshilfe,
-Psychiatrie,
-Notfallmedizin,
-Deontologie und Gesetzgebung;
-b) Anamnese, Untersuchung, Diagnostik und Manipulation nach den
-Regeln der Osteopathie.
-2 Die Grundausbildung in Osteopathie erstreckt sich auf mindestens vier
-Jahre und umfasst mindestens 4500 Stunden theoretischen und praktischen
-Unterricht.
-3 Personen mit einem anerkannten Arztdiplom können das Diplom in
-Osteopathie im Rahmen einer Zusatzausbildung von mindestens 1000
-Stunden theoretischen und praktischen Unterrichts erwerben.
-4 Personen mit einem anerkannten Physiotherapeutendiplom können das
-Diplom in Osteopathie im Rahmen einer Zusatzausbildung von mindestens
-2000 Stunden theoretischen und praktischen Unterrichts erwerben, sofern
-sie mindestens zwei Jahre Berufspraxis in Physiotherapie nachweisen
-können.
-5 Die Berufserfahrung in Osteopathie nach Artikel 4 wird in einer
-osteopathischen Klinik, in einer Privatpraxis bei einer Osteopathin oder
-einem Osteopathen mit mindestens fünfjähriger Berufserfahrung in
-Osteopathie und – zwecks Vertiefung der Kenntnisse in
-Differentialdiagnose – im Spitalmilieu erworben. Diese Berufserfahrung
-muss nach Erhalt des Diploms in Osteopathie mindestens 18 Monate
-dauern.
-
-18
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
+Die Bewilligung, sich als Osteopathin oder Osteopath zu betätigen, wird
+Personen erteilt, die das von der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und –direktoren (GDK) erteilte
+interkantonale Diplom haben.
 17. Apothekerin, Apotheker
 Art. 60
 Bewilligte Tätigkeit
@@ -888,21 +843,21 @@ Extensionen,
 die
 Hydro-Balneotherapie,
 die
-Warmlichtbestrahlung, Kälteanwendungen, die Lichttherapie mit UltraViolett-Anteil, die Elektrotherapie, die Schwangerschafts- und
+Warmlichtbestrahlung, Kälteanwendungen, die Lichttherapie mit Ultra1
+
+18
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
+Violett-Anteil, die Elektrotherapie, die Schwangerschafts- und
 Rückbildungsgymnastik und die Hippotherapie.
 3 Physiotherapeutinnen und Physiotherapeuten arbeiten grundsätzlich nach
 ärztlicher Verordnung.
 4 Sie können jedoch selbständig und innerhalb ihrer Kompetenzen
 Leistungen erteilen, die der Erhaltung des gesundheitlichen Zustands, der
 Hygiene, dem Wohlbefinden und der Prävention dienen.
-1
-
-19
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Art. 62
 Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Physiotherapeutin oder Physiotherapeut zu
@@ -931,6 +886,13 @@ Verlangter Ausbildungsabschluss
 Die Bewilligung, sich als Podologin oder Podologe zu betätigen, wird
 Personen erteilt, die das eidgenössische Fähigkeitszeugnis oder einen als
 gleichwertig anerkannten Ausbildungsabschluss haben.
+
+19
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 20. Psychologin-Psychotherapeutin, Psychologe-Psychotherapeut
 Art. 65
 Bewilligte Tätigkeit
@@ -938,15 +900,7 @@ Bewilligte Tätigkeit
 Psychologe-Psychotherapeut zu betätigen, berechtigt die Fachperson zur
 Anwendung der Psychotherapie in Situationen, in denen diese Methode
 wissenschaftlich angezeigt ist.
-
-20
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 2
-
 Psychologinnen-Psychotherapeutinnen
 und
 PsychologenPsychotherapeuten sind nicht berechtigt, Arzneimittel zu verschreiben,
@@ -984,6 +938,13 @@ b) Einstweilige Bewilligung
 1 Eine einstweilige Berufsausübungsbewilligung für höchstens fünf Jahre
 kann Personen erteilt werden, die noch in Psychotherapie-Ausbildung sind,
 sofern sie das von einer schweizerischen Universität erteilte Lizentiat in
+
+20
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Psychologie oder einen als gleichwertig anerkannten Titel haben und die
 von der Direktion gestellten Mindestanforderungen erfüllen.
 2 Diese Anforderungen umfassen zumindest die klinische Praxis nach
@@ -991,13 +952,6 @@ Artikel 66 Abs. 2 Bst. a.
 3 Die Tätigkeit von Personen, die noch in Psychotherapie-Ausbildung sind,
 untersteht der Kontrolle einer Psychologin-Psychotherapeutin oder eines
 Psychologen-Psychotherapeuten FSP oder einer Spezialärztin oder eines
-
-21
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Spezialarztes FMH für Psychiatrie mit Bewilligung zur selbstständigen
 Berufsausübung im Kanton.
 21. Hebamme
@@ -1032,17 +986,17 @@ erfolgt ist.
 2 Bei einer Totgeburt, die zur errechneten Zeit oder vorzeitig, jedoch nach
 dem sechsten Schwangerschaftsmonat erfolgt ist, müssen Hebammen für
 die Feststellung des Todes eine Ärztin oder einen Arzt beiziehen.
-Art. 71
-Hausgeburtenregister
-Jede Hebamme führt auf einem eigens dafür bestimmten Formular ein
-Sonderregister der von ihr durchgeführten Hausgeburten.
 
-22
+21
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
+Art. 71
+Hausgeburtenregister
+Jede Hebamme führt auf einem eigens dafür bestimmten Formular ein
+Sonderregister der von ihr durchgeführten Hausgeburten.
 22. Zahntechnikerin, Zahntechniker
 Art. 72
 Bewilligte Tätigkeit
@@ -1073,27 +1027,24 @@ behalten ihre Gültigkeit auch nach Inkrafttreten dieses Reglements.
 2 Ihre Inhaberinnen und Inhaber dürfen jedoch nur auf zahnärztliche
 Verordnung und in den Grenzen von Artikel 72 Abs. 2 im Mund der
 Patientinnen und Patienten arbeiten.
-3. KAPITEL
-Bestimmungen über die Institutionen des Gesundheitswesens
-1. Allgemeine Bestimmungen
-Art. 75
-Zweck und Geltungsbereich
-Dieses Kapitel gilt der detaillierten Ausführung der gesetzlichen
-Bestimmungen über die Voraussetzungen für die Bewilligung des Betriebs
-einer Institution des Gesundheitswesens (die Institution).
-1
 
-23
+22
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
+3. KAPITEL
+Bestimmungen über die Institutionen des Gesundheitswesens
+1. Allgemeine Bestimmungen
+Art. 75
+Zweck und Geltungsbereich
+1 Dieses Kapitel gilt der detaillierten Ausführung der gesetzlichen
+Bestimmungen über die Voraussetzungen für die Bewilligung des Betriebs
+einer Institution des Gesundheitswesens (die Institution).
 2 Für jede Institutionskategorie kann die Direktion in Berücksichtigung der
-
 bestehenden Normen und nach Anhören der betroffenen Kreise spezifische
 Voraussetzungen für die Erteilung der Betriebsbewilligung bestimmen.
-
 Art. 76
 Kategorien
 1 Die Institutionen unterteilen sich in die folgenden Kategorien:
@@ -1121,6 +1072,13 @@ oder dazwischen anzusiedeln sind.
 Sachverständigen kann die Direktion Kategorien von Institutionen
 bezeichnen, die keine Bewilligung beantragen müssen, sofern sie die
 folgenden Voraussetzungen erfüllen:
+
+23
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 a) Sie sind schon Gegenstand einer angemessenen Kontrolle durch den
 Staat, und
 b) der Gesundheitsschutz der Patientinnen und Patienten und der
@@ -1130,15 +1088,6 @@ Art. 77
 Regelung
 Eine Bewilligung der Direktion ist nötig für die Errichtung, die
 Erweiterung, den Umbau und den Betrieb jeder öffentlichen oder privaten
-
-1
-
-24
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Institution, die der Förderung, Verbesserung, Erhaltung oder
 Wiederherstellung der Gesundheit dient und deren auf freiburgischem
 Gebiet erteilte Leistungen namentlich die Bereiche Prävention, Diagnose,
@@ -1148,6 +1097,8 @@ bedürfen, umfassen.
 2 Bei Vergrösserung oder Umbau einer schon bewilligten Institution muss
 die Direktion im Voraus so informiert werden, dass sie sich vergewissern
 kann, ob die Voraussetzungen für die Bewilligung erfüllt sind.
+1
+
 Art. 78
 Voraussetzungen
 1 Die Bewilligung wird erteilt, wenn die Institution entsprechend ihrem
@@ -1167,6 +1118,13 @@ a) Benennung der Institution;
 b) Statuten der Institution;
 c) Beschreibung des Auftrags und Konzept der Institution sowie genaue
 Daten über die Aufnahmekapazität;
+
+24
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 d) Verzeichnis und Funktionen der für den Betrieb verantwortlichen
 Personen;
 e) für den Betrieb vorgesehener Personalbestand (Gesundheitsfachleute,
@@ -1177,13 +1135,6 @@ g) Reglement über die Aufenthaltsbedingungen und das Verfahren bei
 allfälligen Klagen von Patientinnen und Patienten;
 h) Gebäudepläne mit einer Beschreibung der Räumlichkeiten;
 i) Beschreibung der Anlagen und Apparate;
-
-25
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 j) alle weiteren Unterlagen oder Auskünfte, die von der Direktion
 verlangt werden.
 Art. 80
@@ -1213,7 +1164,15 @@ Aufsicht, Inspektion
 1 Die Direktion und ihre Dienststellen sind befugt, die Institutionen ohne
 Vorankündigung zu inspizieren. Wenn nötig können sie Sachverständige
 oder spezialisierte Organismen zuziehen.
+
+25
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 2 Diese Behörden und die sie vertretenden Personen haben freien Zugang
+
 zu den Räumlichkeiten und Unterlagen und können das Personal und die
 Patientinnen und Patienten anhören. Die Institutionsleitung muss auf
 Verlangen den Inspektionen beiwohnen oder sich dabei vertreten lassen.
@@ -1221,13 +1180,6 @@ Art. 84
 Verzeichnis der bewilligungspflichtigen Institutionen
 Die Direktion führt das Verzeichnis der Institutionen, die eine
 Betriebsbewilligung haben, laufend nach.
-
-26
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 4. KAPITEL
 Aufsicht
 1. Kommission für die Aufsicht über die Berufe des Gesundheitswesens
@@ -1258,6 +1210,12 @@ Psychiatrie;
 c) drei nichtärztliche Gesundheitsfachpersonen;
 d) eine Person, die für die Verwaltung einer Institution des
 Gesundheitswesens verantwortlich ist;
+26
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 sowie:
 e) zwei Juristinnen oder Juristen, von denen eine Person den Vorsitz
 führt, und
@@ -1265,15 +1223,7 @@ f) zwei Personen, die wegen ihrer Kompetenzen auf dem Gebiet der Ethik
 oder des Sozialwesens anerkannt sind.
 1bis Je nach Tätigkeitsumfang der Kommission können Stellvertreterinnen
 oder Stellvertreter ernannt werden.
-
-27
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 2 Die ständigen Mitglieder nach Absatz 1 Bst. c werden für eine Dauer von
-
 vier Jahren bezeichnet; jeder Beruf nach Artikel 1 ist abwechslungsweise
 vertreten. Jeder Beruf, der nicht schon in der Kommission vertreten ist,
 verfügt zudem über ein nicht ständiges Mitglied, das vom Staatsrat
@@ -1305,18 +1255,17 @@ zusammen, um einen Tätigkeitsbericht zuhanden des Staatsrats zu erstellen
 und alle Fragen zu prüfen, die die Aufsicht über die Berufe des
 Gesundheitswesens, die Wahrung der Patientenrechte oder die
 Arbeitsweise der Kommission betreffen.
-Art. 90
-Entschädigungen
-Die Kommissionsmitglieder werden nach den Bestimmungen des
-Beschlusses vom 28. November 1983 betreffend die Entschädigungen der
-Mitglieder der Kommissionen der Staatsverwaltung entschädigt.
-
-28
+27
 
 Pflegeleistungserbringer und Aufsichtskommission – R
 
 821.0.12
 
+Art. 90
+Entschädigungen
+Die Kommissionsmitglieder werden nach den Bestimmungen des
+Beschlusses vom 28. November 1983 betreffend die Entschädigungen der
+Mitglieder der Kommissionen der Staatsverwaltung entschädigt.
 2. Verfahren
 Art. 91
 Anrufung der Kommission
@@ -1349,6 +1298,13 @@ oder dem Mediator hin. Entscheidet sich die Klägerin oder der Kläger für
 diese Möglichkeit, so wird die Klage an die Mediatorin oder den Mediator
 weitergeleitet. Andernfalls nimmt sich die Kommission der Angelegenheit
 an und führt die Untersuchung durch.
+
+28
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Art. 95
 Untersuchung
 1 Erweist sich eine Untersuchung als nötig, so führt eine Delegation der
@@ -1364,14 +1320,7 @@ sie
 kann
 weitere
 Untersuchungshandlungen verlangen.
-29
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 3 Bei Beschwerden gegen eine Zwangsmassnahme kann die Kommission
-
 mit drei Mitgliedern tagen, unter denen sich grundsätzlich eine Juristin
 oder ein Jurist, eine Gesundheitsfachperson und eine Vertreterin oder ein
 Vertreter der Patientenvereinigungen befinden müssen.
@@ -1401,6 +1350,13 @@ Meinung der Kommission zu dieser Frage.
 4 Muss die Kommission über die Anerkennung eines Diploms oder über
 die Gleichwertigkeit eines Spezialarzttitels befinden, so gibt sie dazu ihre
 Stellungnahme ab.
+
+29
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Art. 98
 Verbot oder Aufhebung einer Zwangsmassnahme
 1 Gesuche um Verbot oder Aufhebung einer Zwangsmassnahme haben
@@ -1409,25 +1365,8 @@ Kommission jedoch in jedem Fall, ob ihm die aufschiebende Wirkung zu
 erteilen ist. Sofern es nicht gegenstandslos geworden ist, muss der
 Entscheid über das Verbot oder die Aufhebung einer Zwangsmassnahme
 innert fünf Tagen nach Einreichung des Gesuchs gefällt werden.
-
-30
-
-821.0.12
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-2
-
-Der Entscheid der Kommission
+2 Der Entscheid der Kommission kann mit Beschwerde beim
 Kantonsgericht angefochten werden.
-
-kann
-
-mit
-
-Beschwerde
-
-beim
-
 Art. 99
 Weitere Verfahrensregeln
 Im Übrigen verfährt die Kommission nach den Bestimmungen des
@@ -1463,22 +1402,20 @@ Art. 102 Ausstand
 Die Mediatorin oder der Mediator muss in den Ausstand treten, wenn
 begründete Zweifel an ihrer oder seiner Unparteilichkeit bestehen. Sie oder
 er wird durch die Stellvertreterin oder den Stellvertreter ersetzt.
+30
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Art. 103 Anrufung der Mediatorin oder des Mediators
 1 Das Gesuch muss schriftlich an die Mediatorin oder den Mediator
 gerichtet werden.
 2 Es kann von Angehörigen im Namen der Patientin oder des Patienten
 abgefasst werden; in einer Institution untergebrachte Personen können
 verlangen, dass ihnen das Institutionspersonal bei diesem Schritt hilft.
-31
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 3 Stirbt die Patientin oder der Patient, so geht das Recht auf die Anrufung
-
 der Mediatorin oder des Mediators an die Angehörigen über.
-
 Art. 104 Verfahren
 1 Hat die Mediatorin oder der Mediator ein Gesuch erhalten, so beruft sie
 oder er die Parteien ein; die Einberufung der Gesundheitsfachperson
@@ -1508,6 +1445,13 @@ Reglements werden gegen eine Gebühr ausgestellt, die nach dem Tarif der
 Verwaltungsgebühren vom 9. Januar 1968 festgesetzt wird.
 2 Die Untersuchungen der Kommission über allfällige Verletzungen der
 Patientenrechte sind grundsätzlich unentgeltlich.
+
+31
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
+821.0.12
+
 Art. 107
 
 Übergangsbestimmungen
@@ -1517,12 +1461,6 @@ die Freizügigkeit des Medizinalpersonals in der Schweizerischen
 Eidgenossenschaft ist die Direktion ermächtigt, Personen, die
 unselbständig einen Medizinalberuf ausüben, ohne ein eidgenössisches
 Diplom oder ein Diplom der Europäischen Union zu haben, eine vorläufige
-32
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
-821.0.12
-
 Bewilligung zu erteilen. Solche Bewilligungen gelten bis zum Abschluss
 des Verfahrens für die Anerkennung der Diplome durch die
 Bundesbehörde, zumindest bis zum Erhalt eines rechtskräftigen
@@ -1551,6 +1489,13 @@ a) die Ausführungsverordnung vom 16. März 1948 zum Sanitätsgesetz
 vom 6. Mai 1943 (SGF 821.0.11);
 b) der Beschluss vom 20. September 1976 betreffend Ausübung des
 Hebammenberufes (SGF 821.15.11);
+
+32
+
+821.0.12
+
+Pflegeleistungserbringer und Aufsichtskommission – R
+
 c) das Reglement vom 5. Oktober 1962 betreffend die Ausbildung der
 Hebammen (SGF 821.15.41);
 d) der Beschluss vom 26. Dezember 1973 betreffend Ausübung des
@@ -1558,12 +1503,6 @@ Optikerberufes (SGF 821.16.11).
 Art. 109 Änderungen
 Der Tarif über die Verwaltungsgebühren vom 9. Januar 1968 (SGF
 126.21) wird wie folgt geändert:
-33
-
-821.0.12
-
-Pflegeleistungserbringer und Aufsichtskommission – R
-
 Art. 110 Inkrafttreten und Veröffentlichung
 1 Dieses Reglement tritt am 1. Januar 2001 in Kraft.
 2 Es
@@ -1576,4 +1515,4 @@ die
 
 Amtliche
 
-34
+33
