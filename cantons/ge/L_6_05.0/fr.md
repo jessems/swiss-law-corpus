@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/173476/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/173477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31241"
 format: "pdf"
 ---
@@ -40,8 +40,9 @@ professionnelle. Dans ce cas, le prononcé de la sanction doit être préavisé 
 Art. 3 Recours contre les décisions de l'adjudicateur (1)
 1 Le Tribunal administratif est l’autorité judiciaire compétente au sens de l’article 15 de l’accord intercantonal pour statuer sur recours contre les décisions de l’adjudicateur.
 2 (1)
-3 Si le caractère illicite de la décision est constaté, le recourant peut demander devant l’autorité compétente la réparation de son dommage, limité aux dépenses qu’il a subies en
-relation avec les procédures de soumission et de recours.
+3 Une fois le caractère illicite de la décision constaté, le recourant peut demander devant l'autorité compétente la réparation de son dommage, limité aux dépenses qu'il a subies en
+relation avec les procédures de soumission et de recours. Le cas échéant, le Tribunal administratif donne un délai au recourant permettant à celui-ci de quantifier et de motiver sa
+prétention.(2)
 4 Sauf disposition contraire contenue dans l’accord intercantonal, la procédure est réglée par la loi sur la procédure administrative.
 Art. 3A (1) Recours contre les sanctions
 Les recours au Tribunal administratif contre les sanctions prévues à l'article 2, alinéa 1, lettres c et d, sont régis par la loi sur la procédure administrative, du 12 septembre 1985,
@@ -57,7 +58,7 @@ Genève. Ils sont tenus de mettre à sa disposition tous les documents nécessai
 Art. 6 Clause abrogatoire
 La loi sur les soumissions et adjudications publiques des travaux de l’Etat, du 2 novembre 1892, est abrogée.
 Art. 7 (1) Entrées en vigueur des accords intercantonaux
-1 L'accord intercantonal sur les marchés publics du 25 novembre 1994 est entré en vigueur à Genève le 9 décembre 1997.
+1 L'accord intercantonal sur les marchés publics, du 25 novembre 1994, est entré en vigueur à Genève le 9 décembre 1997.
 2 L'accord du 15 mars 2001, visé à l'article 1, alinéa 2, est applicable dès la publication de la déclaration d'adhésion de la République et canton de Genève dans le Recueil officiel des
 lois fédérales.
 
@@ -78,8 +79,11 @@ Entrée en vigueur
 09.08.1997
 
 30.11.2006
+18.09.2008
 
 01.01.2008
+01.01.2009
 
 Modifications :
 1. n. : 1/2, 3A; n.t. : 2, 3 (note), 4, 7; a. : 3/2
+2. n.t. : 3/3
