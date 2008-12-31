@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "520.11"
 title: "LOI d'exécution de la législation fédérale sur la protection civile"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/93964/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/93975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18666"
 format: "pdf"
 ---
 
-Adopté le 11.09.1995, entrée en vigueur le 01.12.1995 - Etat au 01.07.2005 (en vigueur)
+Adopté le 11.09.1995, entrée en vigueur le 01.12.1995 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'exécution de la législation fédérale sur la protection civile
@@ -326,10 +326,12 @@ L'utilisation des constructions publiques de protection et du matériel à des f
 l'autorisation du département.
 
 Chapitre IV
+Art. 26
 
 Instruction
 
-Art. 26 2
+2
+
 1
 
 Les tâches d'instructions incombant aux organisations régionales peuvent être assumées par le département lorsque
@@ -347,11 +349,10 @@ Chapitre V
 Voies de droit
 
 Art. 27
-Obligation de servir 2
+Obligation de servir 2, 5
 1
 Les décisions en matière d'incorporation, de services d'instruction ou de toute autre activité liée à l'obligation de servir la
-protection civile peuvent être contestées par déclaration écrite dans les trente jours qui suivent leur notification auprès du
-département qui statue définitivement.
+protection civile peuvent faire l'objet d'un recours au département. La loi sur la procédure administrative Aest applicable.
 Art. 28 2
 
 …
@@ -362,18 +363,33 @@ Poursuites pénales 2
 En matière de protection civile, les infractions prévues par les législations fédérale et cantonale sont poursuivies
 conformément à la loi sur les contraventions Aet au code de procédure pénale B.
 
-Chapitre VI 2
+Chapitre VI
+Art. 30 2
 
 …
 
-Entrée en vigueur: 01.12.1995.
+Art. 31 2
+
+…
+
+Art. 32 2
+
+…
+
+... 2
+
+Protection civile en général
+
+Entrée en vigueur : 01.12.1995.
+
+520.11
 
 Tableau des modifications ( LVLPCi )
 
 520.11
 
 en vigueur
-Etat au 01.07.2005
+Etat au 01.01.2009
 
 Loi d'exécution de la législation fédérale sur la protection
 civile (LVLPCi)
@@ -427,7 +443,7 @@ bloc le 24.09.1996
 Alinéa(s)
 4
 
-historique article
+historique
 
 (RA/FAO 2004 865)
 
@@ -469,29 +485,6 @@ Modification
 Abrogation
 Modification
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
 Abrogation
 Abrogation
 Abrogation
@@ -502,17 +495,9 @@ Introduction
 Modification
 Abrogation
 Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+Abrogation
+Abrogation
+Abrogation
 
 520.11-02
 
@@ -545,11 +530,6 @@ C3
 17
 18
 19
-
-(RA/FAO 2004 865)
-
-bloc le 23.11.2004
-
 20
 21
 22
@@ -560,8 +540,13 @@ bloc le 23.11.2004
 27
 28
 29
+30
+31
+32
 
-520.11-03
+(RA/FAO 2004 865)
+
+bloc le 23.11.2004
 
 Alinéa(s)
 
@@ -588,8 +573,47 @@ Alinéa(s)
 1
 1
 
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+520.11-03
+
 modif. en
-bloc le 18.01.2005
 
 (RA/FAO 01.03.2005)
 
@@ -597,6 +621,7 @@ ev le 01.05.2005
 
 (RA/FAO 26.04.2005)
 
+bloc le 18.01.2005
 EMPL :
 08.12.2004 pm 5995
 
@@ -620,12 +645,20 @@ Alinéa(s)
 t,2 b
 1 h-i
 
-(RA/FAO 24.05.2005)
-
 520.11-04
 
 modif. en
 
+(RA/FAO 24.05.2005)
+
+historique
+historique
+
+ev le 01.07.2005
+
+(RA/FAO 08.07.2005)
+
+bloc le 03.05.2005
 EMPL :
 19.04.2005 pm 9071
 
@@ -644,15 +677,6 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-
-ev le 01.07.2005
-
-(RA/FAO 08.07.2005)
-
-bloc le 03.05.2005
-
 Alinéa(s)
 4
 
@@ -660,9 +684,13 @@ Alinéa(s)
 
 modif. en
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -671,13 +699,36 @@ Art.
 
 Alinéa(s)
 
+520.11-06
+
 En vigueur le
-Inconnue
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 16.06.2009)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+29
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
 
 Tableau des commentaires (LVLPCi)
 
@@ -747,10 +798,15 @@ lien vers article
 Comm. A : Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents ( RSV
 170.11)
 
+Art. 27
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+
 Art. 29
 
 lien vers article
 
 Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-
 Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
