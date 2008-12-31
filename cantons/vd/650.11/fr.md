@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "650.11"
 title: "LOI sur les impôts communaux"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109370/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/109413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20541"
 format: "pdf"
 ---
 
-Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2008 (en vigueur)
+Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les impôts communaux
@@ -87,15 +87,16 @@ leur vocation économique et commerciale.
 2
 Ces taxes font l’objet d’un règlement adopté par le conseil général ou communal et soumis à l’approbation du chef de
 département concerné.
+
+650.11
+
+L. impôts communaux
+
 3
 
 Ces règlements doivent notamment contenir des dispositions fixant les conditions d’assujettissement à la taxe concernée,
 le mode de calcul et le montant de celle-ci, la procédure de perception, ainsi que l’affectation des montants perçus.
-
-650.11
 4
-
-L. impôts communaux
 
 Le produit de ces taxes doit être distinct des recettes générales de la commune.
 
@@ -169,7 +170,7 @@ Art. 7 8
 …
 
 Art. 8
-Maximum d'imposition 5, 7, 8, 17
+Maximum d'imposition 5, 7, 8, 17, 28
 1
 L'impôt cantonal et l'impôt communal ne peuvent excéder ensemble, y compris les impôts spéciaux prévus à l'article 6,
 alinéa 3:
@@ -181,11 +182,22 @@ alinéa 3:
 – le 2°/oo pour l'impôt minimum calculé sur les recettes brutes.
 2
 
-S'il y a lieu à réduction, l'Etat et la commune la supportent proportionnellement à leurs droits.
+L'impôt foncier sans défalcation des dettes n'intervient pas dans le calcul des maxima fixés au premier alinéa.
 
 3
 
-L'impôt foncier sans défalcation des dettes n'intervient pas dans le calcul des maxima fixés au premier alinéa.
+L'impôt cantonal et communal sur le revenu et sur la fortune ne peut dépasser au total le 60% du revenu net au sens de
+l'article 29 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI A), augmenté des déductions prévues à l'article 37,
+lettres h, hbis et i LI. Toutefois, pour ce calcul, le revenu net de la fortune ne peut être inférieur au taux fixé dans la loi
+annuelle d'impôt.
+4
+
+Si l'application des alinéas 1 et 3 donne lieu à une réduction d'impôt, l'Etat et les communes la supportent
+proportionnellement à leurs droits.
+
+Impôts communaux
+
+650.11
 
 For d'imposition 20
 a) en général
@@ -199,10 +211,6 @@ Art. 10
 1
 Lorsque le contribuable possède des immeubles dans une autre commune que celle où il paie l'impôt cantonal, ces
 immeubles, leurs accessoires et leurs revenus ne sont imposables que dans la commune où ils se trouvent.
-
-650.11
-
-Impôts communaux
 2
 
 Les gains immobiliers réalisés dans le cadre de l'activité professionnelle du contribuable ou sur des immeubles affectés à
@@ -279,6 +287,11 @@ Dirigeants de sociétés 1
 Lorsqu'un contribuable de condition dépendante exerce une activité dirigeante dans une autre commune que celle où il
 paie l'impôt cantonal, cette dernière ristourne à la commune du lieu de travail le 50 % de l'impôt afférent au produit de cette
 activité.
+
+650.11
+
+L. impôts communaux
+
 2
 
 Est considéré comme dirigeant celui qui, par l'étendue de ses pouvoirs de décision et de ses responsabilités, joue à la tête
@@ -288,12 +301,10 @@ d'une société un rôle semblable à celui du contribuable qui exploite sa prop
 L'article 17 s'applique par analogie.
 
 Chapitre II
-Art. 19
 
 Impôt foncier sans défalcation des dettes
 
-4, 17, 11, 21, 25
-
+Art. 19 4, 17, 11, 21, 25, 29
 1
 
 L'impôt foncier sans défalcation des dettes a pour objet les immeubles sis dans la commune.
@@ -301,10 +312,6 @@ L'impôt foncier sans défalcation des dettes a pour objet les immeubles sis dan
 2
 
 Il est proportionnel et ne peut excéder 1,5°/oo de l'estimation fiscale.
-
-650.11
-
-L. impôts communaux
 
 3
 
@@ -328,8 +335,8 @@ tâches, et des communautés religieuses reconnues d'intérêt public (art. 171C
 
 6
 
-Les communes peuvent étendre l'exonération aux immeubles des institutions privées de bienfaisance ou d'utilité publique ;
-la municipalité statue définitivement en cas de contestation à ce sujet.
+Les communes peuvent étendre l'exonération aux immeubles des institutions privées de bienfaisance ou d'utilité publique.
+
 7
 
 L'impôt n'est pas perçu lorsque le total de l'estimation fiscale des biens-fonds d'un même propriétaire ou usufruitier
@@ -347,12 +354,10 @@ Les accessoires sur terrain d'autrui des installations techniques et industriell
 cependant pas pris en considération pour le calcul de l'impôt foncier sans défalcation des dettes.
 
 Chapitre III
-Art. 21
 
 Impôt personnel
 
-24
-
+Art. 21 24
 1
 
 Les communes peuvent soumettre à un impôt personnel fixe de dix francs par an au maximum toute personne majeure qui
@@ -370,10 +375,12 @@ indépendants pour l'impôt sur le revenu et la fortune.
 L'arrêté communal d'imposition peut décréter d'autres exonérations totales ou partielles.
 
 Chapitre IV
+Art. 22
 
 Impôt spécial dû par les étrangers
 
-Art. 22 17
+17
+
 1
 
 Les personnes qui paient à l'Etat l'impôt spécial dû par les étrangers demeurant dans le canton sans y exercer d'activité
@@ -395,6 +402,10 @@ Les communes peuvent percevoir des droits de mutation par centimes additionnels 
 
 L'article 5 s'applique par analogie.
 
+650.11
+
+Impôts communaux
+
 Art. 24
 
 Taux:
@@ -410,10 +421,6 @@ L'impôt communal sur les successions et donations ne peut dépasser un franc pa
 
 Dans cette limite, le nombre de centimes additionnels peut être d'autant plus élevé que le degré de parenté est plus
 éloigné.
-
-650.11
-
-Impôts communaux
 3
 
 L'arrêté communal d'imposition peut exonérer complètement ou partiellement certaines catégories de successions et de
@@ -497,17 +504,19 @@ Art. 30
 Les communes peuvent percevoir un impôt de 3 % au maximum sur tous les loyers afférents à des immeubles situés sur
 leur territoire.
 2
-3
 
 L'impôt est dû par le locataire, ou par le propriétaire qui occupe lui-même son immeuble.
+
+650.11
+
+L. impôts communaux
+
+3
 
 S'agissant de loyers non commerciaux, l'arrêté communal d'imposition doit prévoir des défalcations pour charges de
 famille.
 
-650.11
 Chapitre VIII
-
-L. impôts communaux
 
 Impôt sur les divertissements
 
@@ -602,16 +611,15 @@ fournissent aux communes les indications nécessaires à l'établissement de leu
 
 Pour ce travail, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le montant par arrêté.
 
+Impôts communaux
+
+650.11
+
 Art. 36a
 Valeur ECA 13
 1
 L'Etablissement cantonal d'assurance contre l'incendie fournit aux communes qui en font la demande, contre émoluments,
 la valeur d'assurance incendie des bâtiments situés sur leur territoire A.
-
-650.11
-
-Impôts communaux
-
 Art. 37
 Intervention des municipalités dans la taxation 23
 1
@@ -699,7 +707,10 @@ Ces amendes sont au maximum de huit fois le montant de l'impôt soustrait, indé
 
 Elles sont prononcées par les municipalités, sous réserve du recours prévu à l'article 45.
 
+650.11
 Chapitre III
+
+L. impôts communaux
 
 Voies de recours
 
@@ -709,11 +720,6 @@ En cas de répartition intercommunale 12
 Les décisions prises par l'autorité cantonale de taxation en application des articles 17 et 28 de la présente loi peuvent faire
 l'objet d'une réclamation auprès de l'Administration cantonale des impôts. Les dispositions de la loi sur les impôts directs
 cantonaux Arelatives aux procédures de réclamation et de recours s'appliquent par analogie.
-
-650.11
-
-L. impôts communaux
-
 2
 
 …
@@ -732,34 +738,34 @@ prise en matière d’impôts ou taxes communaux et de taxes spéciales.
 …
 
 Art. 46
-Formes et délais de recours 4, 12
+Formes et délais de recours 4, 12, 29
 1
-Le recours prévu par la présente loi s'exerce par acte écrit et motivé.
+Le recours prévu par la présente loi s'exerce conformément à la loi sur la procédure administrative A.
 2
 
-Il doit être adressé à l'autorité qui a pris la décision attaquée dans les trente jours dès la notification de cette décision.
+…
 
 3
 
-Les dispositions de la loi sur les impôts directs cantonaux Arelatives à la computation des délais sont applicables par
-analogie.
+…
+
 Art. 47
-Liquidation des recours
+Audition du recourant 29
 1
-La commission de recours prend connaissance du dossier, convoque le recourant et ordonne toutes mesures d'instruction
-qu'elle juge nécessaires.
+La commission de recours convoque le recourant et ordonne toutes mesures d'instruction qu'elle juge nécessaires.
 2
 
-Elle communique sa décision par écrit au recourant et à l'autorité qui a pris la décision attaquée.
+…
 
 Art. 47a
-Recours à la Cour de droit administratif et public 12, 27
+Recours au Tribunal cantonal 12, 27, 29
 1
-La décision de la commission communale de recours peut faire l'objet d'un recours à la Cour de droit administratif et
-public, dans les trente jours dès sa notification.
+Les dispositions de la loi sur les impôts directs cantonaux Arelatives au droit de recours s'appliquent par analogie au
+recours contre les décisions de la commission communale de recours. Pour le surplus, la loi sur la procédure administrative
+Best applicable.
 2
 
-Les dispositions de la loi sur les impôts directs cantonaux Arelatives au droit de recours s'appliquent par analogie.
+…
 
 TITRE IV
 
@@ -781,7 +787,7 @@ La procédure de l'article 34 demeure réservée.
 Art. 49
 1
 
-Dans le cas où une commune ne parviendrait pas à présenter son arrêté d'imposition dans le délai fixé ¿ l'article 48, le
+Dans le cas où une commune ne parviendrait pas à présenter son arrêté d'imposition dans le délai fixé à l'article 48, le
 Conseil d'Etat pourra soit lui accorder un nouveau délai, soit adapter lui-même l'ancien arrêté d'imposition à la nouvelle
 législation.
 2
@@ -803,15 +809,17 @@ Art. 52
 
 Les règlements instituant des taxes ou des contributions spéciales cesseront de porter effet à partir du 1er janvier 1958 si
 le Conseil d'Etat n'a pas confirmé son approbation avant cette date.
+
+Impôts communaux
+
+650.11
+
 Art. 53
 1
 
 Jusqu'à l'entrée en vigueur de la nouvelle loi sur les droits de mutation A, l'impôt communal sur les successions et
 donations en ligne directe descendante ou ascendante ne peut, en aucun cas, dépasser cinquante centimes par franc d'impôt
 ordinaire perçu par l'Etat.
-
-Impôts communaux
-
 Art. 54 11
 
 …
@@ -831,8 +839,6 @@ Art. 57 11
 Art. 58 11
 
 …
-
-650.11
 
 Art. 59
 1
@@ -855,7 +861,7 @@ Tableau des modifications ( LICom )
 650.11
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2009
 Actes liés
 
 Loi sur les impôts communaux (LICom)
@@ -924,11 +930,11 @@ Modification
 
 (RA/FAO 1962 293)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.1963
 
@@ -965,7 +971,7 @@ EMPL :
 Etat
 Modification
 
-historique article
+historique
 
 (RA/FAO 1963 128)
 
@@ -988,7 +994,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 39
 
 (RA/FAO 1968 60)
@@ -1053,9 +1059,9 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.1972
 
@@ -1066,7 +1072,7 @@ bloc le 15.12.1971
 Alinéa(s)
 1
 
-historique article
+historique
 
 650.11-06
 
@@ -1110,9 +1116,9 @@ modif. en
 
 (RA/FAO 1974 164)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.1975
 
@@ -1143,7 +1149,7 @@ Alinéa(s)
 
 modif. en
 
-historique article
+historique
 
 (RA/FAO 1979 525)
 
@@ -1168,11 +1174,11 @@ Alinéa(s)
 En vigueur le
 Etat
 Abrogation
-historique article
+historique
 7
 1
 Modification
-historique article
+historique
 8
 
 (RA/FAO 1984 263)
@@ -1212,7 +1218,7 @@ modif. en
 
 (RA/FAO 1984 264)
 
-historique article
+historique
 
 ev le 01.01.1985
 
@@ -1236,7 +1242,7 @@ Modification
 
 (RA/FAO 1986 151)
 
-historique article
+historique
 
 ev le 01.01.1987
 
@@ -1271,12 +1277,23 @@ Abrogation
 Alinéa(s)
 5b
 
-(RA/FAO 1989 707)
-
 650.11-12
 
 modif. en
 
+(RA/FAO 1989 707)
+
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.07.1991
+
+(RA/FAO 1989 707)
+
+bloc le 18.12.1989
 EMPL :
 21.11.1989 am 514, 671
 
@@ -1295,22 +1312,10 @@ En vigueur le
 Etat
 Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.07.1991
-
-(RA/FAO 1989 707)
-
-bloc le 18.12.1989
-
 Alinéa(s)
 1
 
-historique article
+historique
 
 44
 45
@@ -1350,10 +1355,10 @@ Etat
 Introduction
 Introduction
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.07.1992
 
@@ -1367,8 +1372,8 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
+historique
+historique
 
 (RA/FAO 1993 445)
 
@@ -1405,7 +1410,7 @@ modif. en
 
 (RA/FAO 1994 234)
 
-historique article
+historique
 
 ev le 01.01.1995
 
@@ -1463,10 +1468,10 @@ En vigueur le
 Etat
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
 
 ev le 01.01.1998
 
@@ -1518,7 +1523,7 @@ Modification
 Modification
 Modification
 
-historique article
+historique
 
 ev le 01.01.2001
 
@@ -1552,16 +1557,16 @@ bloc le 04.12.2001
 2ème débat :
 04.12.2001 am 5782
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2003
 
@@ -1592,9 +1597,9 @@ modif. en
 
 (RA/FAO 2001 813)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2003
 
@@ -1627,7 +1632,7 @@ modif. en
 
 (RA/FAO 2003 886)
 
-historique article
+historique
 
 ev le 01.01.2004
 
@@ -1668,11 +1673,11 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 24.05.2005)
 
@@ -1714,9 +1719,9 @@ Alinéa(s)
 
 modif. en
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 (RA/FAO 21.10.2005)
 
@@ -1751,71 +1756,104 @@ Alinéa(s)
 
 modif. en
 
+historique
+
 (RA/FAO 26.12.2006)
 
-historique article
-
 ev le 01.01.2007
+3ème débat :
+19.12.2006 am 7058
 
 (RA/FAO 20.02.2007)
 
 bloc le 19.12.2006
+EMPL :
+05.12.2006 pm 5934
+
+1er débat :
+05.12.2006 pm 6182, 6358,
+06.12.2006 am 6399,
+pm 6442,
+12.12.2006 am 6508,
+pm 6568
+
+2ème débat :
+12.12.2006 pm 6568,
+13.12.2006 am 6605
+
 Art.
 5
 37
+
+En vigueur le
+
+Etat
+Abrogation
+Modification
 
 Alinéa(s)
 3
 
 650.11-24
 
-En vigueur le
-
 modif. en
 
-Etat
-Abrogation
-Modification
+historique
+historique
 
 (RA/FAO 12.01.2007)
-
-historique article
-historique article
 
 ev le 01.01.2007
 
 (RA/FAO 09.03.2007)
 
-bloc le 09.01.2007
-Actes liés
-Art.
-21
-21
+2ème débat :
+09.01.2007, pm 7403
 
-650.11-25
+3ème débat :
+09.01.2007, pm 7403
+
+Actes liés
+
+bloc le 09.01.2007
+EMPL :
+13.12.2006 pm 6839
+
+1er débat :
+13.12.2006 pm 6934,
+19.12.2006 pm 7131,
+20.12.2006 am 7179
+
+Art.
 
 Alinéa(s)
+
+21
+21
+
 2
 2bis
 
-En vigueur le
+650.11-25
 
-modif. en
-bloc le 09.01.2007
+En vigueur le
 
 Etat
 Modification
 Introduction
 
+modif. en
+
 (RA/FAO 23.01.2007)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 16.03.2007)
 
+bloc le 09.01.2007
 Actes liés
 Art.
 19
@@ -1834,7 +1872,7 @@ Introduction
 
 (RA/FAO 29.06.2007)
 
-historique article
+historique
 
 ev le 01.01.2008
 
@@ -1865,9 +1903,9 @@ Modification
 
 (RA/FAO 29.06.2007)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2008
 
@@ -1889,34 +1927,40 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 12.09.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 27.02.2009)
 
 bloc le 02.09.2008
 Actes liés
-Cette loi fait l'objet d'une demande de référendum (FAO 16.09.2008), qui a abouti (FAO 18.11.2008).
+Cette modiﬁcation a fait l'objet d'une demande de référendum qui a abouti (FAO 18.11.2008). Elle a été acceptée en votation populaire
+le 8 février 2009 (FAO 20.02.2009).
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 2-3
-Inconnue
 Modification
+historique
 8
 4
-Inconnue
 Introduction
+historique
 8
 
 650.11-29
 
 modif. en
 
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -1939,13 +1983,6 @@ Alinéa(s)
 2
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
@@ -1956,13 +1993,13 @@ Abrogation
 Modification
 Abrogation
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LICom)
 
@@ -1993,6 +2030,12 @@ Comm. A : L'arrêté du Conseil d'Etat autorisant des communes à percevoir des 
 Receuil annuel, mais ne figure pas au RSV
 
 Art. 5
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+
+Art. 8
 
 lien vers article
 
@@ -2081,13 +2124,14 @@ Art. 46
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 47a
 
 lien vers article
 
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 53
 
