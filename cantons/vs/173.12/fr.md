@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.12"
 title: "Gesetz betreffend das Gehalt der Gerichtsbehörden"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/95696/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18916"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 fixant le traitement des autorités judiciaires
 du 28 mai 1980
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 41 chiffre 4 et 42 de la Constitution cantonale;
 vu les articles 14, 18 et 26 de la loi d'organisation judiciaire;
@@ -36,26 +36,37 @@ Ces traitements sont payés par la caisse d'Etat.
 La rémunération des juges de commune, des membres des tribunaux de
 police, des greffiers de ces deux autorités et des huissiers est réglée par les
 décrets fixant le tarif des frais de justice.
-Art. 21
-Juges cantonaux
-Le traitement annuel des juges cantonaux est de 137 365 francs.
-Celui des présidents de tribunaux est de 139 725 francs.
-Les présidents de tribunaux reçoivent, à titre de frais de représentation une
-indemnité annuelle de 2000 francs. Les autres membres, une indemnité
-annuelle de 1200 francs.
-Art. 31
-Juges de districts, juges des mineurs et juges d'instruction pénale
-Le traitement annuel des juges instructeurs, des juges des mineurs et des juges
-d'instruction pénale est de 123 211 francs.
+Art. 21,5
+Juges cantonaux et juge d’instruction cantonal
+1
+Le traitement annuel des juges cantonaux est de 162 263 francs.
+2
+Le traitement annuel du président du Tribunal cantonal est de 165 049
+francs.
+3
+Le président du tribunal cantonal reçoit, à titre de frais de représentation une
+indemnité annuelle de 2’000 francs. Les autres membres, une indemnité
+annuelle de 1’200 francs.
+4
+Le juge d’instruction cantonal perçoit te traitement et l’indemnité annuelle
+alloués à un juge cantonal.
+Art. 31,5
+Juges de districts, juges des mineurs et juges d'instruction
+1
+Le traitement annuel des juges de districts, des juges des mineurs et des juges
+d'instruction est de 145 543 francs.
+2
 Ces juges reçoivent, à titre de frais de représentation, une indemnité annuelle
-de 1000 francs.
-Art. 42,4
+de 1’000 francs.
+
+173.12
+-22,4
+
+Art. 4
 Greffiers du Tribunal cantonal
 1
 Les greffiers du Tribunal cantonal reçoivent le traitement annuel suivant:
-
-173.12
--2minimum
+minimum
 maximum
 Greffiers I
 87 192.–
@@ -95,12 +106,15 @@ Greffiers II
 2
 Sont applicables en ce qui concerne les parts d'expérience les mêmes règles
 que celles posées par l'article 4.
-Art. 61
+Art. 61,5
 Ministère public
-Le traitement annuel du procureur général est de 127930 francs.
-Celui des procureurs ordinaires de 123211 francs.
+1
+Le traitement annuel du procureur général est de 151 116 francs.
+2
+Le traitement annuel des procureurs est de 145 543 francs.
+3
 Le procureur général reçoit, à titre de frais de représentation, une indemnité
-annuelle de 1200 francs et les procureurs de 1000 francs.
+annuelle de 1’200 francs, les procureurs une indemnité de 1000 francs.
 Art. 72
 Suppléances et remplacements
 1
@@ -121,12 +135,11 @@ Art. 82
 Les juges instructeurs suppléants, les juges des mineurs suppléants ou
 assesseurs, les greffiers remplaçants, reçoivent les émoluments suivants:
 a) 350 francs par jour, outre l'itinéraire;
-b) 200 francs par vacation de demi-journée;
-c) 50 francs par heure, jusqu'à trois heures au maximum.
 
 173.12
--32
-
+-3b) 200 francs par vacation de demi-journée;
+c) 50 francs par heure, jusqu'à trois heures au maximum.
+2
 Il est alloué, en sus, une indemnité de 150 à 1000 francs pour la rédaction de
 rapports ou de jugements.
 3
@@ -177,15 +190,15 @@ Les juges, les greffiers et les procureurs reçoivent, en outre, une indemnité
 journalière de 20 francs.
 Art. 12
 Les frais de déplacements et de remplacements sont payés par la caisse d'Etat
-sur la base d'un état mensuel.
 
 173.12
--4Les états de frais sont adressés en double exemplaire pour chaque tribunal
+-4sur la base d'un état mensuel.
+Les états de frais sont adressés en double exemplaire pour chaque tribunal
 ordinaire au Tribunal cantonal et pour chaque siège du ministère public au
 Département de justice et police.
 Les états de frais du tribunal administratif cantonal, visés par le président, sont
 dressés directement à la caisse d'Etat.
-Art. 132,4 Dispositions diverses
+Art. 132,4,6 Dispositions diverses
 1
 En sus du traitement annuel fixé aux articles 2, 3, 4, 5 et 6 de la présente loi,
 il est versé un treizième salaire.
@@ -206,7 +219,7 @@ correspondent à 118,4 points de l'indice suisse des prix à la consommation au
 1er janvier 1990.
 7
 Les membres des autorités judiciaires perçoivent en sus du traitement de
-base les allocations familiales, de renchérissement et le traitement en cas de
+base les allocations sociales, de renchérissement et le traitement en cas de
 maladie, conformément aux dispositions valant pour les fonctionnaires et
 employés d'Etat.
 8
@@ -221,9 +234,6 @@ d'une manière adéquate le traitement des greffiers et du personnel de
 chancellerie jusqu'à un maximum de 5%.
 Art. 13bis3
 Abrogé.
-
-Situation acquise
-
 Art. 144
 1
 Les dispositions contraires à la présente loi sont abrogées, notamment les
@@ -253,10 +263,14 @@ modification du 18 novembre 1988: n.t.: art. 2,
 modification du 20 juin 1990: n.t.: art. 4, 5, 7 à
 10, 13
 3
-modification du 12 novembre 1993: a.: art. 13bis
+modificat ion du 12 novembre 1993: a.: art. 13bis
 4
 modification du 20 juin 1995: n.t.: titre, art. 4, 5,
 13, 14
+5
+modification du 27 juin 2000: n.t.: Art. 2, 3, 6
+6
+modification du 11 septembre 2008: n.t.: Art. 13
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -279,5 +293,9 @@ RO/VS 1993, 33
 1.1.1994
 
 RO/VS 1995, 45
+RO/VS 2000, 44
+BO No 39/2008
 
 1.1.1996
+1.1.2001
+1.1.2009

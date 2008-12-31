@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.12"
 title: "Gesetz betreffend das Gehalt der Gerichtsbehörden"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/95696/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18916"
 format: "pdf"
 ---
@@ -15,15 +15,14 @@ format: "pdf"
 Gesetz
 betreffend das Gehalt der Gerichtsbehörden
 vom 28. Mai 1980
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 Eingesehen die Artikel 41, Ziffer 4 und 42 der Kantonsverfassung;
 Eingesehen die Artikel 14, 18 und 26 des Gesetzes über die Gerichtsbehörden;
 Auf Antrag des Staatsrates,
 verordnet:
-
-Allgemeine Bestimmungen
 Art. 1
+Allgemeine Bestimmungen
 1
 Das vorliegende Gesetz setzt die Gehälter der Richter, Ersatzrichter, Gerichtsschreiber sowie der ordentlichen und ausserordentlichen Staatsanwälte
 fest.
@@ -35,37 +34,41 @@ Diese Gehälter werden durch die Staatskasse bezahlt.
 Gemeinderichter, Mitglieder der Polizeigerichte, Gerichtsschreiber dieser
 Behörden und Gerichtsweibel werden gemäss den Dekreten betreffend den
 Tarif der Gerichtskosten bezahlt.
-
-Kantonsrichter
-Art. 21
-Das Jahresgehalt der Kantonsrichter beträgt Fr. 137 365.—.
-Die Präsidenten des Kantons- und Verwaltungsgerichtes beziehen
-Fr. 139 725.—.
-Die Präsidenten des Kantons- und Verwaltungsgerichtes beziehen als Repräsentationsentschädigung Fr. 2000.—, die übrigen Mitglieder dieser Gerichte
-Fr. 1200.— im Jahr.
-
-Instruktionsrichter, Jugendrichter und Untersuchungsrichter
-Art. 31
-Das Jahresgehalt der Instruktions-, Jugend- und Untersuchungsrichter beträgt
-Fr. 123 211.—.
-Diese Richter erhalten als Repräsentationsentschädigung Fr. 1000.— im Jahr.
-
-173.12
--2-
-
-Kantonsgerichtsschreiber
+Art. 21,5
+Kantonsrichter und kantonaler Untersuchungsrichter
+1
+Das Jahresgehalt der Kantonsrichter beträgt Fr. 162'263.—.
+2
+Der Präsident des Kantonsgerichtes bezieht Fr. 165'049.—.
+3
+Der Präsident des Kantonsgerichtes bezieht als Repräsentationsentschädigung Fr. 2'000.—, die übrigen Mitglieder Fr. 1'200.— im Jahr.
+4
+Der kantonale Untersuchungsrichter erhält das Gehalt und die Entschädigung eines Kantonsrichters.
+Art. 31,5
+Bezirksrichter, Jugendrichter und Untersuchungsrichter
+1
+Das Jahresgehalt der Bezirks-, Jugend- und Untersuchungsrichter beträgt
+Fr. 145'543.—.
+2
+Diese Richter erhalten als Repräsentationsentschädigung Fr. 1'000.— im
+Jahr.
 Art. 42,4
+Kantonsgerichtsschreiber
 1
 Die Kantonsgerichtsschreiber beziehen folgendes Jahresgehalt:
-Minimum
-Maximum
 Gerichtsschreiber I
-87 192.—
-122 069.—
 Gerichtsschreiber II
+
+Minimum
+87 192.—
 84 324.—
+
+Maximum
+122 069.—
 118 054.—
-Gerichtsschreiber III
+
+173.12
+-2Gerichtsschreiber III
 81 551.—
 114 171.—
 2
@@ -79,9 +82,8 @@ und der Dauer der früheren Tätigkeit fest.
 5
 Bei ungenügenden Leistungen kann die Ernennungsbehörde die jährliche
 Erhöhung der Erfahrungsanteile kürzen oder streichen.
-
-Bezirksgerichts- und Jugendgerichtsschreiber
 Art. 52,4
+Bezirksgerichts- und Jugendgerichtsschreiber
 1
 Die Bezirksgerichts- und Jugendgerichtsschreiber beziehen folgendes Jahresgehalt:
 Minimum
@@ -94,25 +96,23 @@ Gerichtsschreiber II
 106 788.—
 2
 Die Grundsätze betreffend die Erfahrungsanteile gemäss Artikel 4 vorstehend sind anwendbar.
-
+Art. 61,5
 Staatsanwaltschaft
-Art. 61
-Das Jahresgehalt des Generalstaatsanwaltes beträgt Fr. 127 930.—
-Die ordentlichen Staatsanwälte beziehen Fr. 123 211.—
+1
+Das Jahresgehalt des Generalstaatsanwaltes beträgt Fr. 151'116.—.
+2
+Das Jahresgehalt der Staatsanwälte beträgt Fr. 145'543.—.
+3
 Der Generalstaatsanwalt bezieht als Repräsentationsentschädigung
-Fr. 1200.—, die Staatsanwälte Fr. 1000.— im Jahr.
-
-Ersatzrichter und Stellvertreter
+Fr. 1'200.—, die Staatsanwälte Fr. 1'000.— im Jahr.
 Art. 72
+Ersatzrichter und Stellvertreter
 1
 Die Ersatzrichter des Kantonsgerichtes, sowie die Ersatz- und nebenamtlichen Richter des Verwaltungsgerichtes beziehen für die Sitzungen folgende
 Entschädigungen:
 a) 500 Franken pro Tag, nebst Reiseentschädigung;
 b) 250 Franken pro Halbtag.
-
-173.12
--32
-
+2
 Zusätzlich wird dem Richter, der den Rapport erstellt, eine Entschädigung
 von 500 bis 2000 Franken zugesprochen.
 3
@@ -128,7 +128,9 @@ b) 200 Franken pro Halbtag;
 c) 50 Franken pro Stunde bis drei Stunden je eintretenden Fall.
 2
 Zusätzlich wird dem Richter, der den Rapport oder das Urteil erstellt, eine
-Entschädigung von 150 bis 1000 Franken zugesprochen.
+
+173.12
+-3Entschädigung von 150 bis 1000 Franken zugesprochen.
 3
 Amtet ein Gerichtsschreiber als Ersatzrichter oder Beisitzer, so bezieht er
 einen Pauschalbetrag von 2000 Franken pro Jahr.
@@ -163,15 +165,11 @@ e) Schlussverhandlungen vor dem Instruktionsrichter 120 Franken pro Stunde;
 f) Schlussverhandlungen vor dem Kreisgericht oder dem Kantonsgericht
 120 Franken pro Stunde;
 g) Revisionsgesuch 200 bis 500 Franken.
-
-173.12
--42
-
+2
 Rechtfertigen es die Umstände mit Rücksicht auf Bedeutung oder Schwierigkeit des Handels, so können diese Ansätze nach billigem Ermessen des
 Instruktionsrichters oder des Gerichtes erhöht werden.
-
-Reiseentschädigung
 Art. 11
+Reiseentschädigung
 Richter, Staatsanwälte, Gerichtsschreiber und Weibel beziehen für Reisen die
 durch die Gerichtsorganisation bedingt sind, eine Kilometer- Entschädigung
 von Fr. 1.20 für den einfachen Weg.
@@ -179,14 +177,14 @@ Richter, Staatsanwälte und Gerichtsschreiber erhalten überdies Fr. 20.— pro
 Tag.
 Art. 12
 Reise- und Stellvertretungskosten werden durch die Staatskasse aufgrund einer Monatsrechnung bezahlt.
-Die Kostenrechnung in zweifacher Ausfertigung sind für die ordentlichen
+
+173.12
+-4Die Kostenrechnung in zweifacher Ausfertigung sind für die ordentlichen
 Gerichte ans Kantonsgericht und für jeden Sitz der Staatsanwaltschaft ans
-Justiz- und Polizeidepartement zu richten.
+Justiz - und Polizeidepartement zu richten.
 Die Kostenrechnungen des kantonalen Verwaltungsgerichtes gehen mit dem
 Visum von dessen Präsidenten direkt an die Staatskasse.
-
-Verschiedene Bestimmungen
-Art. 132,4
+Art. 132,4,6 Verschiedene Bestimmungen
 1
 Zusätzlich zu der in den Artikeln 2, 3, 4, 5 und 6 des vorliegenden Gesetzes
 festgesetzten Jahresbesoldung wird ein dreizehnter Monatslohn ausgerichtet.
@@ -208,20 +206,16 @@ Die in den Artikeln 2, 3, 4, 5 und 6 des vorliegenden Gesetzes festgesetzten
 Gehälter entsprechen 118,4 Punkten des Schweizerischen Lebenskostenindexes vom 1. Januar 1990.
 7
 Die Mitglieder der Gerichtsbehörden erhalten zusätzlich zum Grundgehalt
-die Familien- und Teuerungszulagen sowie die Gehaltsansprüche im Krankheitsfall entsprechend den für die Beamten und Angestellten des Staates geltenden Bestimmungen.
+die Sozial- und Teuerungszulagen sowie die Gehaltsansprüche im Krankheitsfall entsprechend den für die Beamten und Angestellten des Staates geltenden
+Bestimmungen.
 8
 Für die Gerichtsschreiber sind überdies die Bestimmungen betreffend die
 Beamten und Angestellten des Staates für die Anlaufstufen, die Herabsetzung
 des Beschäftigungsgrades, die Kapitalabfindung und die Gewährung von zusätzlichen arbeitsfreien Tagen sinngemäss anwendbar.
-
-173.12
--59
-
+9
 Sofern der Arbeitsmarkt es erfordert und die finanzielle und wirtschaftliche
 Situation des Kantons es erlaubt, kann der Staatsrat auf der Verordnungswege
 die Besoldung der Schreiber und des Kanzleipersonals angemessen bis höchstens 5% erhöhen
-
-Besitzstand
 Art. 13bis3
 Aufgehoben.
 Art. 144
@@ -235,7 +229,9 @@ geändert:
 Art. 18 Abs. 1
 Der Grosse Rat setzt den Tarif der Gerichtskosten fest. Das Gesetz bestimmt
 das Gehalt der Gerichtsbehörden und der Staatsanwälte.
-Art. 15
+
+173.12
+-5Art. 15
 Das vorliegende Gesetz tritt mit seiner Veröffentlichung im Amtsblatt mit
 Wirkung ab 1. Januar 1980 in Kraft.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. Mai
@@ -243,14 +239,16 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. Mai
 Der Präsident des Grossen Rates: H. Dirren
 Die Schriftführer: B. Bumann, A. Burrin
 Titel und Änderungen
+
 Publikation
-G betreffend da s Gehalt der Gerichtsbehörden vom
-GS/VS 1980, 88
+
+G betreffend das Gehalt der Gerichtsbehörden vom
 28. Mai 1980
+GS/VS 1980, 88
 1
 Änderung vom 18. November 1988: n.W.: Art. 2 bis
-GS/VS 1988, 103
 6, 13
+GS/VS 1988, 103
 2
 Änderung vom 20. Juni 1990: n.: Art. 13bis; n.W.:
 Art. 4, 5, 7 bis 10, 13
@@ -260,8 +258,14 @@ GS/VS 1990, 58
 GS/VS 1993, 38
 4
 Änderung vom 20. Juni 1995: n.W.: Titel; Art. 4, 5,
-GS/VS 1995, 39
 13, 14
+GS/VS 1995, 39
+5
+Änderung vom 27. Juni 2000: n.W.: Art. 2, 3, 6
+GS/VS 2000, 43
+6
+Änderung vom 11. September 2008: n.W.: Art. 13
+Abl. Nr. 39/2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -270,3 +274,5 @@ In Kraft
 1.9.1990
 1.1.1994
 1.1.1996
+1.1.2001
+1.1.2009
