@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "853.1"
 title: "Gesetz über die Erhaltung von Wohnraum"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103117/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
 format: "pdf"
 ---
@@ -110,16 +110,15 @@ a Erteilung der Bewilligung
 Art. 8
 b Beschwerde
 Gegen den Entscheid der Gemeindebehörde können der Eigentümer, die Mieter und die
-Volkswirtschaftsdirektion nach den Vorschriften des Gemeindegesetzes [BSG 170.11] Beschwerde beim
+Volkswirtschaftsdirektion nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] Beschwerde beim
 Regierungsstatthalter erheben.
 Art. 9
 c Weiterziehung
-1 Der Entscheid des Regierungsstatthalters ist den Beteiligten und der kantonalen
+1 Der Entscheid des Regierungsstatthalters ist den Beteiligten zur eröffnen, er unterliegt der Beschwerde
 
-Volkswirtschaftsdirektion zu eröffnen, er unterliegt der Weiterziehung an das Verwaltungsgericht nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege (Art. 70 VRPG [Aufgehoben durch G vom 23.
-5. 1989 über die Verwaltungsrechtspflege; BSG 155.21]).
-2 Zur Weiterziehung ist auch die Volkswirtschaftsdirektion befugt.
+an das Verwaltungsgericht nach den Vorschriften des VRPG [BSG 155.21]. [Fassung vom 29. 10. 2008]
+2 Zur Beschwerde [Fassung vom 29. 10. 2008] ist auch die Volkswirtschaftsdirektion befugt.
 
 Art. 10
 Widerhandlungen
@@ -140,7 +139,6 @@ sich nach den Vorschriften des Baugesetzes [Aufgehoben durch Baugesetz vom 9. 6.
 61, 62 Abs. 1 und 3, und Art. 63 BauG).
 Art. 12
 Befristung für den Abbruch
-
 1 Die Abbruch- oder Umwandlungsbewilligung erlischt, wenn nicht innerhalb eines Jahres mit dem
 
 Abbruch oder Umbau begonnen wird.
@@ -168,3 +166,5 @@ GS 1975/155, in Kraft am 1. 1. 1976
 Gemeindegesetz, BAG 98–57 (Art. 140), in Kraft am 1. 1. 1999
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009

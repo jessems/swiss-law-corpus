@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "853.1"
 title: "Gesetz über die Erhaltung von Wohnraum"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103117/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
 format: "pdf"
 ---
@@ -108,18 +108,17 @@ a Délivrance du permis
 1 Le permis est délivré par l'autorité qui sera désignée dans la décision communale.
 2 La décision sera notifiée au propriétaire, aux locataires et à la Direction de l'économie publique.
 
-Art. 8
+Art. 8 [Teneur du 29. 10. 2008]
 b Plainte
 Le propriétaire, les locataires et la Direction de l'économie publique peuvent porter plainte devant le préfet
-contre la décision rendue par l'autorité communale, conformément aux prescriptions de la loi sur les
-communes [RSB 170.11].
+contre la décision rendue par l'autorité communale, conformément aux prescriptions de la loi du 23 mai
+1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
 Art. 9
 c Recours
-1 La décision du préfet sera notifiée aux intéressés et à la Direction cantonale de l'économie publique. Elle
+1 La décision du préfet sera notifiée aux intéressés. Elle peut faire l’objet d’un recours devant le Tribunal
 
-peut faire l'objet d'un recours devant le Tribunal administratif, conformément aux prescriptions de la loi sur
-la justice administrative [Abrogée par L du 23. 5. 1989 sur la procédure et la juridiction administratives; RSB
-155.21] (art. 70 LJA).
+administratif, conformément aux prescriptions de la loi sur la procédure et la juridiction administratives.
+[Teneur du 29. 10. 2008]
 2 Le droit de recours appartient également à la Direction de l'économie publique.
 
 Art. 10
@@ -169,3 +168,6 @@ Modifications
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
