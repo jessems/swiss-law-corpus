@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "830.611"
 title: "Taxordnung des Kantonsspitals"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/65177/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/65178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12611"
 format: "pdf"
 ---
@@ -17,7 +17,17 @@ Taxordnung des Kantonsspitals
 vom 6. November 19902
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 8 Buchstabe g des Gesundheitsgesetzes vom 20. Oktober 19913,
+gestützt auf Artikel 8
+20. Oktober 19913,
+
+Buchstabe g
+
+des
+
+Gesundheitsgesetzes
+
+vom
+
 genehmigt folgende Taxordnung: 4
 
 I. Allgemeine Bestimmungen
@@ -69,7 +79,7 @@ Als stationärer Patient gilt, wer sich länger als 24 Stunden im Spital aufhäl
 Patienten, die sich weniger als 24 Stunden im Spital aufhalten, gelten als
 ambulante Patienten.
 
-Taxordnung der Kantonsspitals
+Taxordnung des Kantonsspitals
 
 Art. 6
 
@@ -155,7 +165,7 @@ Für stationäre Patienten erhebt das Spital:
 a. Tagestaxen oder Fallpreispauschalen,
 b. Taxen für besondere Leistungen.
 
-Taxordnung der Kantonsspitals
+Taxordnung des Kantonsspitals
 
 830.611
 
@@ -203,15 +213,16 @@ den Honoraren für die ärztlichen Leistungen (Einzelleistungstarifierung).
 Die Leistungen für persönliche Bedürfnisse, Verrichtungen bei Sterbefällen
 sowie bei besondern administrativen Umtrieben werden zusätzlich in
 Rechnung gestellt.
+
 3
 Mit den Krankenversicherern können Fallpreispauschalen vereinbart
 werden.
 4
+
 Die zusätzlichen Leistungen werden nach vereinbarten Tarifen verrechnet;
 für die ärztlichen Leistungen gelten die vertraglichen Zuschlagssätze. Sind
 keine Tarife vorhanden, so kommen die spitalintern festgesetzten Ansätze
 zur Anwendung.
-
 Art. 16
 
 c. Übertritte
@@ -240,7 +251,7 @@ Selbstkosten
 Für Leistungen, die nicht tarifiert sind, werden die Selbstkosten in Rechnung
 gestellt. Diese können nach pauschalierten Ansätzen erhoben werden.
 
-Taxordnung der Kantonsspitals
+Taxordnung des Kantonsspitals
 
 830.611
 
@@ -249,7 +260,8 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die dieser Taxordnung widersprechenden Bestimmungen werden aufgehoben, insbesondere:
+Die dieser Taxordnung widersprechenden Bestimmungen werden
+aufgehoben, insbesondere:
 a. der Regierungsratsbeschluss über die Verpflegungskosten und Nebenleistungen im Kantonsspital vom 20. Dezember 196518,
 b. der Regierungsratsbeschluss über die Festsetzung der Kostgelder für die
 Insassen des kantonalen Bürgerheimes (Pflege- und Altersheim) vom
@@ -263,131 +275,87 @@ Inkrafttreten
 Diese Taxordnung tritt ab 1. Januar 1991 in Kraft.
 
 Anhang A21
-Taxordnung 2005 des Kantonsspitals
+Taxordnung 2009 des Kantonsspitals
 Die Taxen im Kantonsspital und der Psychiatrie betragen je nach Abteilung
 und Tarifgruppe:
-0
-
-Ambulante Leistungen*
-
-Fr.
-
-00
-
-Krankenkassen
-– Wohnsitz Kanton Obwalden und übrige Schweiz
-
-0.89
-
-* Einzelleistungsverrechnung
-Taxpunktwert nach TARMED
 1
 
 Akutsomatische Klinik
 
 11
 
-Allgemeine Abteilung
+Allgemeine Abteilung 1
 
 111
 
 Krankenkassen
-– Wohnsitz Kanton Obwalden 1
-– Wohnsitz übrige Schweiz 2
+– Wohnsitz Kanton Obwalden
+– Wohnsitz übrige Schweiz
+
+3 947.–
+10 042.–
 
 112
+
+UV/IV/MV
+
+7 002.–
+
 113
+
+Selbstzahler
+
+10 042.–
+
 1
 
 Fr.
-3 220.–
-1 300.–
 
-UV/IV/MV 3
-Selbstzahlerinnen/Selbstzahler
-
-5 200.–
-2
-
-1 350.–
-
-Fallpauschale
-Zusätzlich werden verrechnet: Medikamente und Verbandstoffe und übrige
-Materialien, die nach Hause mitgegeben werden; Primärkrankentransporte.
-2
-Teilpauschale
-Zusätzlich werden verrechnet: Implantate, Medikamente, Verbandstoffe
-und übrige Materialien, die nach Hause mitgegeben werden; Primärkrankentransporte; Tagestaxen IPS.
-3
-Fallpauschale AP-DRG
-Basispreis bei Fallgewicht 1,0. Zusätzliche Verrechnungen gemäss Vertrag
-MTK.
-
-Taxordnung der Kantonsspitals
-
-830.611
+Fallpauschale AP-DRG:
+Basispreis bei Fallgewicht 1,0.
+Zusätzliche Verrechnungen gemäss gültigen Verträgen:
+– Medikamente und Verbandstoffe, ausgehändigt bei Patientenaustritt,
+– Primär-Krankentransporte,
+– vom Versicherer verlangte Gutachten und Autopsien,
+– nicht kassenpflichtige Eingriffe / Untersuchungen (verrechenbar an
+Patient).
 
 12
 
-Halbprivate Abteilung*
+Halbprivate Abteilung 2
+(Kantons- und Nichtkantonseinwohner)
 
 Fr.
+* 12 772.–
 
-121
-
-Krankenkassen
-– Wohnsitz Kanton Obwalden
-– Wohnsitz übrige Schweiz
-
-392.–
-447.–
-
-122
-
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Schweiz
-
-550.–
-
-123
-
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland
-
-600.–
-
-* Teilpauschale
-Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
-Arzthonorare verrechnet.
-Der Kantonsanteil (Sockelbeitrag) beträgt maximal Fr. 3 220.–.
 13
 
-Private Abteilung*
-
-131
-
-Krankenkassen
-– Wohnsitz Kanton Obwalden
-– Wohnsitz übrige Schweiz
+Private Abteilung 2
+(Kantons- und Nichtkantonseinwohner)
 
 Fr.
-507.–
-562.–
+* 17 487.–
 
-132
+2
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Schweiz
+Fallpauschale AP-DRG:
+Basispreis bei Fallgewicht 1,0.
+Zusätzliche Verrechnungen gemäss gültigen Verträgen (Halbprivat und
+Privat):
+– Medikamente und Verbandstoffe, ausgehändigt bei Patientenaustritt,
+– Primär-Krankentransporte,
+– vom Versicherer verlangte Gutachten und Autopsien,
+– nicht kassenpflichtige Eingriffe / Untersuchungen (verrechenbar an
+Patient).
 
-600.–
+Taxordnung des Kantonsspitals
 
-133
+830.611
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland
+Der Kantonsanteil (Sockelbeitrag) beträgt maximal Fr. 3 947.– x das
+Kostengewicht (siehe Kantonseinwohner allgemein).
+* Bruttopreis (diverse Rabatte gemäss Verträgen).
 
-650.–
-
-* Teilpauschale
-Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
-Arzthonorare verrechnet.
-Der Kantonsanteil (Sockelbeitrag) beträgt maximal Fr. 3 220.–.
 2
 
 Psychiatrische Klinik Obwalden und Nidwalden (PONS)
@@ -400,29 +368,34 @@ Allgemeine Abteilung
 
 Krankenkassen
 – Wohnsitz Kanton Obwalden und Nidwalden 1
-– Wohnsitz übrige Schweiz 1
+– Wohnsitz übrige Schweiz (exkl. CSS) 5
+– Wohnsitz übrige Schweiz CSS 1,
+bis 60. Tag = Fr. 470.–, ab 61. Tag =
 
 212
+213
+214
+
+UV/IV/MV
 
 Fr.
 227.–
 600.–
+400.–
 
-UV/IV/MV 2
+2
 
-765.–
+403.–
 
-213
-
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Schweiz
+Selbstzahler mit Wohnsitz Schweiz
 
 3
 
 500.–
 
-214
+Selbstzahler mit Wohnsitz Ausland
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland 4
+4
 
 550.–
 
@@ -430,27 +403,44 @@ Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland 4
 
 Teilpauschale
 Zusätzlich werden verrechnet: Medikamente, Verbandstoffe und übrige
-Materialien, die nach Hause mitgegeben werden; Primärkrankentransporte.
+Materialien, die nach Hause mitgegeben werden; Primär-Krankentransporte.
+
 2
+
 Teilpauschale
-Zusätzlich werden verrechnet: Primärkrankentransporte.
+Zusätzlich werden verrechnet: Primär-Krankentransporte.
+
 3
+
 Teilpauschale
 Zusätzlich werden verrechnet: Sämtliche Behandlungskosten, Nebenleistungen und Arzthonorare. Als Selbstzahler gelten Patienten, deren
 Behandlung nicht einer Pflichtleistung gemäss KVG entspricht.
+
 4
+
 Teilpauschale
 Zusätzlich werden verrechnet: Sämtliche Behandlungskosten, Nebenleistungen und Arzthonorare.
+
+5
+
+Teilpauschale
+Zusätzlich werden verrechnet:
+ärztliche Leistungen.
+
+Spezialuntersuchungen
+
+und
+
+externe
+
 22
 
-Halbprivate Abteilung*
-
-Fr.
+Halbprivate Abteilung *
 
 221
 
-Krankenkassen
-– Wohnsitz Kanton Obwalden
+Krankenkassen (exkl. Concordia und CSS)
+– Wohnsitz Kanton Obwalden und Nidwalden
 – Wohnsitz übrige Schweiz
 
 392.–
@@ -458,54 +448,102 @@ Krankenkassen
 
 222
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Schweiz
+Selbstzahler mit Wohnsitz Schweiz
 
 550.–
 
 223
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland
+Selbstzahler mit Wohnsitz Ausland
 
 600.–
 
-Taxordnung der Kantonsspitals
+224
+225
 
-830.611
+Fr.
+
+1
+
+Concordia: bis 60. Tag = Fr. 550.–, ab 61. Tag =
+CSS:
+
+1
+
+470.–
+
+bis 60. Tag = Fr. 545.–, ab 61. Tag =
+
+465.–
 
 * Teilpauschale
 Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
 Arzthonorare verrechnet.
 Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 227.– (100 % von Fr. 227.–).
+1
+
+Teilpauschale
+Zusätzlich werden verrechnet:
+ärztliche Leistungen.
+
+Spezialuntersuchungen
+
+und
+
+externe
+
+Taxordnung des Kantonsspitals
+
+830.611
+
 23
 
-Private Abteilung*
+Private Abteilung *
 
 231
 
-Krankenkassen
-– Wohnsitz Kanton Obwalden
+Krankenkassen (exkl. Concordia und CSS)
+– Wohnsitz Kanton Obwalden und Nidwalden
 – Wohnsitz übrige Schweiz
 
-Fr.
 507.–
 562.–
 
 232
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Schweiz
+Selbstzahler mit Wohnsitz Schweiz
 
 600.–
 
 233
 
-Selbstzahlerinnen/Selbstzahler mit Wohnsitz Ausland
+Selbstzahler mit Wohnsitz Ausland
 
 650.–
+
+224
+225
+
+Fr.
+
+1
+
+Concordia: bis 60. Tag = Fr. 590.–, ab 61. Tag =
+CSS:
+
+1
+
+510.–
+
+bis 60. Tag = Fr. 585.–, ab 61. Tag =
+
+505.–
 
 * Teilpauschale
 Zusätzlich werden sämtliche Behandlungskosten, Nebenleistungen und
 Arzthonorare verrechnet.
 Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 227.– (100 % von Fr. 227.–).
+1
 
 1
 2
@@ -530,6 +568,16 @@ Der Kantonsanteil (Sockelbeitrag) beträgt Fr. 227.– (100 % von Fr. 227.–).
 20
 21
 
+Teilpauschale
+Zusätzlich werden verrechnet:
+ärztliche Leistungen.
+
+Spezialuntersuchungen
+
+und
+
+externe
+
 Geändert durch Nachtrag vom 18. Dezember 1995
 LB XXI, 131; geändert durch Nachtrag vom 12. November 1991, in Kraft seit 1. Januar
 1992 (LB XXI, 329), Nachtrag vom 22. Dezember 1992, in Kraft seit 1. Januar 1993
@@ -543,8 +591,9 @@ Nachtrag vom 25. Juni 1996, in Kraft seit 1. Januar 1997 (LB XXIV, 49), Nachtrag
 Kraft seit 1. Januar 2000 (LB XXV, 360), Nachtrag vom 11. November 2003, in Kraft
 rückwirkend seit 1. Januar 2003 (ABl 2003, 1340), Nachtrag vom 6. Januar 2004, in
 Kraft rückwirkend seit 1. Januar 2004 (ABl 2004, 43), Nachtrag vom 17. Februar 2004,
-in Kraft rückwirkend seit 1. Januar 2004 (ABl 2004, 199), und Nachtrag vom 28. Juni
-2005, in Kraft seit 1. Juli 2005 (ABl 2005, 877)
+in Kraft rückwirkend seit 1. Januar 2004 (ABl 2004, 199), Nachtrag vom 28. Juni 2005,
+in Kraft seit 1. Juli 2005 (ABl 2005, 877), und Nachtrag vom 12. Mai 2009, in Kraft
+rückwirkend seit 1. Januar 2009 (ABl 2009, 817)
 GDB 810.1
 Ingress geändert durch Nachtrag vom 11. November 2003
 Geändert durch Nachtrag vom 18. Dezember 1995
@@ -563,4 +612,4 @@ Aufgehoben durch Nachtrag vom 28. Juni 2005
 LB XI, 284, XIV, 7, sowie XIX, 274 und 388
 LB XII, 255, XIV, 10, sowie XIX, 274 und 388
 LB XX, 383
-Fassung gemäss Nachtrag vom 28. Juni 2005
+Fassung gemäss Nachtrag vom 12. Mai 2009
