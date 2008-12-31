@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/122841/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -121,6 +121,25 @@ Obtention de subventions subordonnée à la coopération
 Le canton peut faire dépendre ses subventions à l'accomplissement de certaines tâches communales ou
 régionales d'une coopération entre les communes si cette dernière permet une efficacité accrue ou des
 économies et qu'elle est dans l'intérêt public.
+Art. 7
+Formes
+La coopération intercommunale peut revêtir les formes suivantes:
+a
+
+syndicat de communes,
+
+b
+
+rapport contractuel,
+
+c
+
+entreprise de droit public (établissement) ou
+
+d
+
+personne morale de droit privé.
+
 Art. 8
 Obligation de coopérer
 1 Si l'accomplissement efficace et économique des tâches l'exige, le Conseil-exécutif peut fixer aux
@@ -150,6 +169,7 @@ les grandes lignes de l'organisation ainsi que la nature et l'étendue des resso
 3.1 Notion et compétences
 Art. 9
 Souveraineté organisationnelle
+
 Les communes fixent souverainement leur organisation dans les limites du droit supérieur.
 Art. 10
 Organes
@@ -231,7 +251,6 @@ Art. 16
 2 Elle ne peut se rapporter à plus d'un objet.
 
 Art. 17
-
 3. Initiatives non admissibles
 Le conseil communal invalide toute initiative contraire à la loi ou irréalisable.
 Art. 18
@@ -303,7 +322,6 @@ comptes, sauf prescription contraire du règlement d'organisation.
 facultative les affaires énoncées au 1er alinéa, lettres d à f.
 3.3 Parlement communal
 Art. 24
-
 1 Les communes peuvent instituer un parlement.
 2 Le règlement d'organisation fixe les compétences, le nombre des membres et la durée du mandat du
 
@@ -346,6 +364,7 @@ pas de prescriptions supérieures en la matière.
 2 L'arrêté instituant une commission non permanente en fixe les tâches, les compétences, l'organisation
 
 et la composition.
+
 Art. 30
 Délégation de compétences décisionnelles
 Le règlement d'organisation fixe les conditions auxquelles la commune peut accorder à des membres
@@ -434,7 +453,6 @@ peuvent pas simultanément siéger au parlement.
 4 Les communes peuvent prévoir d'autres incompatibilités dans leur règlement d'organisation.
 
 Art. 37
-
 Incompatibilités en raison de la parenté
 1 Ne peuvent faire partie ensemble du conseil communal
 
@@ -498,6 +516,7 @@ Sont réputés minorités politiques les groupes d'électeurs et d'électrices c
 sens de l'article 60 du Code civil suisse [RS 210] qui ont pour but une activité politique et font valoir leur
 droit à la représentation.
 Art. 41
+
 Droit de proposition
 1 Les minorités peuvent proposer elles-mêmes leurs représentants et représentantes. La majorité peut
 
@@ -519,7 +538,6 @@ remplacement.
 l'exclusivité du droit de proposition. Si elle n'en fait pas usage, tous les groupes d'électeurs et d'électrices
 ont libre droit de proposition.
 Art. 42
-
 Droit des minorités 1. Principe
 La force de la minorité est calculée en fonction des suffrages de parti pour les élections au scrutin secret
 et en fonction des suffrages nominatifs pour les élections au scrutin ouvert.
@@ -590,6 +608,7 @@ et ainsi de suite.
 Art. 44
 3. Election par un organe
 Si un organe est élu par un autre organe, le droit de la minorité à la représentation au sein de l'organe à
+
 élire se détermine en fonction du nombre de suffrages de parti qu'elle a recueillis lors de la dernière
 constitution de l'organe électoral, et à défaut de suffrages de parti, selon la proportion du nombre de
 sièges de la minorité au sein de l'organe électoral par rapport au nombre total de sièges de ce dernier.
@@ -616,7 +635,7 @@ d
 
 les détails de la procédure électorale.
 
-3.9 Récusation, procès-verbal
+3.9 Récusation, procès-verbal, obligation de contester [Teneur du 10. 4. 2008]
 Art. 47
 Obligation de se récuser
 1 Quiconque possède un intérêt personnel direct dans une affaire a l'obligation de se récuser lorsqu'elle
@@ -656,6 +675,18 @@ Art. 49
 Procès-verbal
 Les délibérations du corps électoral, du parlement, du conseil communal et des commissions sont
 consignées dans un procès-verbal.
+Art. 49a [Introduit le 10. 4. 2008]
+Obligation de contester
+1 Toute violation de prescriptions fixant une compétence ou une procédure lors d’une assemblée
+
+communale ou d’une séance d’un autre organe communal doit être contestée sans délai.
+2 L’obligation de contester sans délai disparaît lorsque, au vu des circonstances, il ne saurait être exigé
+
+de la personne concernée qu’elle invoque le vice à temps.
+3 Quiconque contrevient à l’obligation de contester sans délai perd le droit de recourir ultérieurement
+
+contre les élections et arrêtés concernés.
+
 4. Compétences législatives
 Art. 50
 Principe de l'activité législative propre à la commune
@@ -713,9 +744,12 @@ Art. 56
 Approbation du règlement d'organisation
 1 Le règlement d'organisation requiert l'approbation du service cantonal compétent.
 2 Le règlement d'organisation est approuvé s'il est conforme au droit et exempt de contradictions.
-3 L'autorité d'approbation connaît en lieu et place du préfet ou de la préfète des recours en matière
 
-communale contre le règlement d'organisation.
+3 L’autorité d’approbation connaît en lieu et place du préfet ou de la préfète des recours contre le
+
+règlement d’organisation. Sa décision est susceptible de recours de droit administratif. [Teneur du 10. 4.
+2008]
+
 Art. 57
 Approbation d'autres règlements
 Les autres règlements ne sont soumis à l'approbation du service cantonal compétent que si des
@@ -735,7 +769,6 @@ Art. 59
 2 Si la personne frappée de l'amende forme opposition dans les dix jours à compter de la notification de la
 
 décision, le service communal compétent transmet le dossier au ou à la juge d'instruction.
-
 Art. 60
 3. Procédure pénale
 1 L'autorité de jugement informe la commune de l'issue de la procédure pénale.
@@ -807,7 +840,6 @@ les principes relatifs au financement.
 
 gestion financière des communes.
 Art. 67
-
 Participation à des institutions de droit privé
 Les communes peuvent faire partie d'institutions de droit privé.
 Art. 68
@@ -875,7 +907,6 @@ résulte peut vraisemblablement être compensé conformément à l'article 74.
 
 Art. 74
 Découvert du bilan
-
 1 Le découvert doit être amorti dans un délai de huit ans à compter de sa première inscription au bilan.
 2 Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impôts.
 3 Si la commune budgète un excédent de charges qui ne peut pas être couvert par ses fonds propres, le
@@ -895,8 +926,9 @@ prévu à l'article 74, 1er alinéa. Il doit être porté à la connaissance du 
 la justice, des affaires communales et des affaires ecclésiastiques.
 Art. 76
 Mesures du Conseil-exécutif
-1 Le Conseil-exécutif arrête le budget et fixe la quotité d'impôt de la commune lorsque
+1 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt de la commune en dernière instance
 
+cantonale lorsque [Teneur du 10. 4. 2008]
 a
 
 le découvert budgété excède la proportion prévue à l'article 74, 2e alinéa,
@@ -916,10 +948,12 @@ mesures d'assainissement mis à jour.
 découvert amorti conformément à l'article 74, 1er alinéa. Il peut accroître les recettes de la commune ou
 réduire ses dépenses pour autant que cette dernière ne se soit pas engagée vis-à-vis de tiers.
 Art. 77
-Communes sans budget
-1 Le Conseil-exécutif arrête le budget et fixe la quotité d'impôt en tenant compte de l'article 74 lorsque
 
-l'organe communal compétent n'a pas arrêté le budget le 30 juin de l'exercice comptable.
+Communes sans budget
+1 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt en tenant compte de l’article 74 lorsque
+
+l’organe communal compétent n’a pas arrêté le budget le 30 juin de l’exercice comptable. Il statue en
+qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
 2 Si l'organe communal compétent n'a pas arrêté le budget avant le début de l'exercice comptable, le
 
 conseil communal en fait part au préfet ou à la préfète ainsi qu'au service cantonal compétent et les
@@ -950,7 +984,6 @@ sont motivées par de nouvelles formes de gestion administrative.
 Art. 79
 Apurement du compte annuel
 L'approbation (apurement) du compte annuel des communes ressortit au préfet ou à la préfète en tant
-
 qu'autorité de surveillance.
 7. Responsabilités
 Art. 80
@@ -995,6 +1028,7 @@ révocation sur proposition de l’autorité disciplinaire si, pour cause d’in
 durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un
 autre juste motif, il paraît inacceptable que la personne concernée continue d’exercer ses fonctions. La
 décision peut faire l’objet d’un recours auprès du Tribunal administratif. Ce recours n’a pas d’effet
+
 suspensif, à moins que l’autorité chargée de l’instruction ne l’ordonne. [Teneur du 16. 9. 2004]
 5 Les prescriptions cantonales spéciales en matière disciplinaire sont réservées.
 
@@ -1017,12 +1051,15 @@ sur la procédure et la juridiction administratives est applicable.
 fonctions.
 3 L'organe communal auquel la personne concernée est subordonnée peut, à titre provisoire, requérir la
 
-suspension entière ou partielle du versement du traitement. Le montant retenu est restitué si la demande
-de révocation est rejetée.
-Art. 84
+suspension entière ou partielle du versement du traitement. Le montant retenu est restitué une fois que la
+décision concernant la révocation est entrée en force [Teneur du 10. 4. 2008] .
+Art. 84 [Teneur du 10. 4. 2008]
 Responsabilité civile
-Les prescriptions relatives à la responsabilité du canton s'appliquent par analogie aux communes.
+1 Les prescriptions relatives à la responsabilité du canton s’appliquent par analogie aux communes.
+2 Le conseil communal statue par voie de décision sur les prétentions contestées qui sont dirigées contre
 
+la commune et concernent des dommages-intérêts ou une indemnité à titre de réparation morale, pour
+autant que le droit communal n’en dispose pas autrement.
 8. Surveillance
 Art. 85
 Principe
@@ -1100,7 +1137,6 @@ prendre toute autre mesure nécessaire.
 
 Art. 91
 5. Frais
-
 1 Lorsqu'une enquête de l'autorité de surveillance révèle une situation illicite, les frais de l'enquête et, le
 
 cas échéant, des autres mesures sont en règle générale mis à la charge de la commune.
@@ -1108,137 +1144,14 @@ cas échéant, des autres mesures sont en règle générale mis à la charge de 
 
 intentionnellement ou fait preuve de négligence grave, la commune peut mettre tout ou partie des frais à
 leur charge.
-9. Voies de droit
-Art. 92
-Recours administratif
-Les décisions des organes communaux sont susceptibles de recours administratif conformément aux
-dispositions de la loi sur la procédure et la juridiction administratives.
-Art. 93
-Recours en matière communale
-1. Objet du recours
-1 Le recours en matière communale peut être formé contre
-
-a
-
-les actes législatifs des communes;
-
-b
-
-les élections et votations auxquelles procède un organe communal ainsi que les arrêtés et
-décisions qu'il rend en matière d'élections et de votations;
-
-c
-
-les autres arrêtés des organes communaux, lorsqu'aucun autre moyen de droit n'est recevable
-contre ceux-ci.
-
-2 Le recours en matière communale n'est pas recevable avant que l'organe communal compétent sur le
-
-fond ait définitivement statué.
-Art. 94
-2. Compétence
-Le préfet ou la préfète connaît en première instance des recours en matière communale. L'article 56, 3e
-alinéa est réservé.
-Art. 95
-3. Qualité pour recourir
-1 Quiconque peut invoquer un intérêt digne de protection a qualité pour former un recours en matière
-
-communale.
-2 Toute personne jouissant du droit de vote dans la commune a qualité pour former un recours en matière
-
-communale contre des arrêtés ou décisions qui touchent aux intérêts généraux de la commune, de même
-qu'en matière d'élections et de votations.
-3 Toute autre personne, organisation ou autorité qui y est habilitée par la loi peut également former un
-
-recours en matière communale.
-Art. 96
-4. Motifs du recours
-Sous réserve de dispositions spéciales, le recours en matière communale peut invoquer
-a
-
-la constatation inexacte ou incomplète des faits, ou
-
-b
-
-d'autres violations du droit.
-
-Art. 97
-5. Délai de recours
-1 En matière électorale, le recours doit être formé dans les dix jours.
-2 Dans tous les autres cas, le recours doit être formé dans les 30 jours.
-3 Dans le cas d'arrêtés ou d'élections relevant de la compétence du corps électoral, le délai commence à
-
-courir le jour qui suit l'assemblée communale ou le vote aux urnes, et pour tous les autres arrêtés,
-
-décisions et élections, le jour de leur notification ou de leur publication.
-Art. 98
-6. Obligation de contester
-1 Toute violation de prescriptions fixant une compétence ou une procédure lors d'une assemblée
-
-communale ou d'une séance d'un autre organe communal doit être contestée sans délai.
-2 L'obligation de contester sans délai disparaît lorsque, au vu des circonstances, il ne saurait être exigé de
-
-la personne concernée qu'elle invoque le vice à temps.
-3 Quiconque contrevient à l'obligation de contester sans délai perd le droit de recourir ultérieurement
-
-contre les élections et arrêtés concernés.
-Art. 99
-7. Recours à l'autorité supérieure
-a Compétence
-Le Conseil-exécutif connaît en deuxième instance des recours en matière communale, à moins que le
-Tribunal administratif ne soit compétent conformément aux dispositions de la loi sur la procédure et la
-juridiction administratives.
-Art. 100
-b Qualité pour recourir
-1 Ont qualité pour recourir
-
-a
-
-la commune;
-
-b
-
-quiconque a un intérêt digne de protection à ce que la décision sur recours soit annulée ou
-modifiée;
-
-c
-
-toute autre personne, organisation ou autorité que la loi habilite à recourir.
-
-2 Si le préfet ou la préfète a annulé ou modifié une élection ou un arrêté émanant du corps électoral, toute
-
-personne ayant le droit de vote dans la commune est en outre légitimée à recourir, même si elle n'a pas
-participé à la procédure de première instance.
-Art. 101
-c Délai
-Le délai de recours est de dix jours en matière électorale et, dans les autres cas, de 30 jours à compter
-de la notification de la décision sur recours rendue par le préfet ou la préfète.
-Art. 102
-Recours contre les décisions de l'autorité de surveillance
-Les décisions rendues par le service cantonal compétent en sa qualité d'autorité de surveillance sont
-susceptibles de recours au Conseil-exécutif.
-Art. 103
-Représentation de la commune
-Lorsque le recours vise un arrêté ou une élection émanant du corps électoral ou du parlement communal,
-le conseil communal représente la commune dans la procédure, à moins que le parlement ne fixe
-différemment sa représentation dans le cas de recours contre les arrêtés ou élections lui incombant.
-Art. 104
-Voies de droit internes à la commune
-Sauf disposition contraire du règlement d'organisation, l'organe communal compétent statue
-définitivement au niveau communal.
-Art. 105
-Dépens
-En procédure de recours en matière communale, la commune n'a en règle générale pas droit au
-remboursement de ses dépens.
-
-Art. 106
-Dispositions complémentaires
-Pour le surplus, les prescriptions de la loi sur la procédure et la juridiction administratives [RSB 155.21]
-sont applicables.
-Art. 107
-Tribunaux arbitraux
-Les communes peuvent instituer des tribunaux arbitraux pour connaître des litiges qui les opposent entre
-elles en tant que collectivités exerçant les mêmes droits.
+Art. 91a [Introduit le 10. 4. 2008]
+6. Voies de droit
+Les décisions rendues par le service cantonal compétent en sa qualité d’autorité de surveillance sont
+susceptibles de recours au Conseil-exécutif. La procédure est régie par les dispositions de la loi sur la
+procédure et la juridiction administratives.
+9. ... [Abrogé le 10. 4. 2008]
+Art. 92 à 107
+... [Abrogés le 10. 4. 2008]
 II. Dispositions spéciales
 1. Communes municipales
 Art. 108
@@ -1246,6 +1159,7 @@ Notion
 La commune municipale comprend le territoire qui lui appartient par la tradition ou qui lui a été attribué par
 arrêté du Grand Conseil, ainsi que la population qui y réside.
 Art. 109
+
 Nom et armoiries
 1 Les communes conservent leurs noms et armoiries.
 2 Les noms et armoiries peuvent être modifiés avec l'approbation du Conseil-exécutif.
@@ -1312,15 +1226,15 @@ commune municipale, avec l'accord de cette dernière.
 
 Art. 116
 5. Représentation de bourgeoisies non organisées
+
 1 Le conseil de la commune municipale représente la bourgeoisie là où il n'existe pas de commune
 
 bourgeoise.
 2 Il administre les biens de bourgeoisie qui n'appartiennent à aucune corporation bourgeoise.
-3 Les arrêtés du conseil communal au sujet de l'utilisation des biens de bourgeoisie requièrent
+3 Les arrêtés du conseil communal au sujet de l’utilisation des biens de bourgeoisie requièrent
 
-l'approbation du service cantonal compétent. Les décisions de ce dernier sont susceptibles de recours
-administratif à la Direction de la justice, des affaires communales et des affaires ecclésiastiques qui statue
-en dernier ressort.
+l’approbation du service cantonal compétent. Les décisions de ce dernier sont susceptibles de recours à la
+Direction de la justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 10. 4. 2008]
 Art. 117
 Corporations bourgeoises
 Les sociétés bourgeoises ou abbayes de la commune bourgeoise de Berne ainsi que les corporations de
@@ -1395,19 +1309,20 @@ commune générale.
 
 commune. Cette dernière peut se charger d'autres tâches pour autant que la commune générale ne les
 assume pas elle-même.
-Art. 124
+Art. 124 [Teneur du 10. 4. 2008]
 Formation de sections
-La formation de sections de commune requiert l'approbation du Conseil-exécutif.
+La formation de sections de commune requiert l’approbation du Conseil-exécutif qui statue en qualité de
+dernière instance cantonale.
 Art. 125
 Suppression
 1 Une section de commune peut être supprimée en tout temps par décisions concordantes de cette
 
 dernière et de la commune générale.
-2 Sur proposition du conseil communal ou de l'autorité administrative d'une section, le Conseil-exécutif
+2 Sur proposition du conseil communal ou de l’autorité administrative d’une section, le Conseil-exécutif
 
-prononce la suppression de cette dernière lorsqu'il n'y a plus de raisons suffisantes à son maintien ou
-qu'elle n'exerce pas correctement ses attributions. Les communes concernées seront préalablement
-entendues.
+prononce la suppression de cette dernière lorsqu’il n’y a plus de raisons suffisantes à son maintien ou
+qu’elle n’exerce pas correctement ses attributions. Il statue en qualité de dernière instance cantonale. Les
+collectivités concernées seront préalablement entendues. [Teneur du 10. 4. 2008]
 5. Paroisses et paroisses générales
 Art. 126
 Principe
@@ -1483,7 +1398,6 @@ sur la création d'un syndicat de communes ou l'affiliation à un tel syndicat.
 
 composent.
 Art. 133
-
 Organisation
 1 Les organes indispensables du syndicat de communes sont un exécutif [Teneur du 23. 6. 2004] et les
 
@@ -1555,11 +1469,11 @@ Création et dissolution [Teneur du 17. 6. 2007]
 1 Une conférence régionale est créée par un arrêté des communes et du corps électoral.
 2 Le Conseil-exécutif ordonne une votation populaire régionale sur la création d'une conférence régionale
 
-lorsque plusieurs communes le demandent. Il statue définitivement sur l'organisation de la votation.
+lorsque plusieurs communes le demandent. Il statue en dernière instance cantonale [Teneur du 10. 4. 2008]
+sur l'organisation de la votation.
 3 La conférence régionale décide sa dissolution lors d'une votation populaire régionale qu'elle a
 
 préalablement ordonnée.
-
 4 La création et la dissolution d'une conférence régionale requièrent la majorité des votants et celle des
 
 communes concernées.
@@ -1729,7 +1643,6 @@ l'édiction ou la modification du règlement d'organisation (art. 144, al. 4).
 3 L'assemblée régionale arrête les décisions pour autant que cette compétence ne soit pas attribuée à un
 
 autre organe par des prescriptions de la Confédération, du canton ou de la conférence régionale.
-
 Art. 147 [Introduit le 17. 6. 2007]
 Commissions
 1 L'assemblée régionale peut instituer des commissions.
@@ -1852,6 +1765,7 @@ des autorités.
 
 elle ne peut se rapporter à plus d'un objet et doit contenir une clause de retrait exempte de réserve ainsi
 que le nom des personnes habilitées à la retirer.
+
 4 Les initiatives doivent être déposées au secrétariat six mois au plus tard après le début de la collecte de
 
 signatures.
@@ -1895,7 +1809,6 @@ Finances
 
 communes.
 2 Le directoire est responsable de la gestion financière.
-
 3 Les comptes sont vérifiés par un organe de contrôle indépendant.
 
 Art. 155 [Introduit le 17. 6. 2007]
@@ -1917,32 +1830,11 @@ cantonales en faveur de projets sont régis par la législation spéciale.
 5 Dans le domaine des autres tâches déléguées par les communes, le financement et la répartition des
 
 coûts sont régis par voie réglementaire.
-Art. 156 [Introduit le 17. 6. 2007]
-1 Les décisions des organes d'une conférence régionale sont susceptibles de recours administratif
+Art. 156 [Teneur du 10. 4. 2008]
 
-conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA) [RSB 155.21].
-2 Le recours en matière communale peut être formé contre
-
-a
-
-les actes législatifs d'une conférence régionale;
-
-b
-
-les élections et votations auxquelles procède un organe d'une conférence régionale ainsi que les
-arrêtés et décisions qu'il rend en matière d'élections et de votations;
-
-c
-
-les autres arrêtés des organes d'une conférence régionale, lorsqu'aucun autre moyen de droit
-n'est recevable contre ceux-ci.
-
-3 Le préfet ou la préfète de l'arrondissement administratif dans lequel la conférence régionale compte le
-
-plus d'habitants connaît des recours en matière communale.
-4 Pour le surplus, les articles 92 ss s'appliquent par analogie.
-
+Les décisions et les actes législatifs des organes d’une conférence régionale, les élections et votations
+auxquelles ils procèdent ainsi que leurs autres arrêtés sont susceptibles de recours conformément aux
+dispositions de la loi sur la procédure et la juridiction administratives.
 Art. 157 [Introduit le 17. 6. 2007]
 Responsabilité
 1 La conférence régionale répond de ses engagements sur sa fortune. La responsabilité civile est régie
@@ -1958,15 +1850,15 @@ qu'elles ont versées (art. 155, al. 1) au cours des deux dernières années.
 Art. 158 [Introduit le 17. 6. 2007]
 Surveillance
 1 Les conférences régionales sont placées sous la surveillance du canton.
-2 La surveillance cantonale incombe au préfet ou à la préfète compétente en vertu de l'article 156, alinéa
+2 Cette surveillance incombe au préfet ou à la préfète de l’arrondissement administratif dans lequel la
 
-3, à moins que des dispositions spéciales ne l'attribuent à d'autres services.
+conférence régionale compte le plus d’habitants, à moins que des dispositions spéciales ne l’attribuent à
+d’autres services cantonaux. [Teneur du 10. 4. 2008]
 3 Les articles 85 ss sont applicables par analogie.
 
 9. Dispositions transitoires et dispositions finales [Introduit le 17. 6. 2007]
 Art. 159 [Anciens articles 137 à 142]
 Equilibre des finances
-
 1 Le délai d'amortissement du découvert au sens de l'article 74 commence à courir dès l'entrée en vigueur
 
 de la présente loi.
@@ -2040,7 +1932,6 @@ survivants et invalidité (LPCC) [RSB 841.31]
 Art. 163 [Anciens articles 137 à 142]
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-
 a
 
 loi du 20 mai 1973 sur les communes,
@@ -2079,6 +1970,7 @@ Appendice
 ROB 98–57; en vigueur dès le 1. 1. 1999
 Modifications
 23.6.2004 L
+
 ROB 05–14; en vigueur dès le 1. 5. 2005
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
@@ -2098,3 +1990,5 @@ date ultérieure, sur la base d’un arrêté du Conseil-exécutif distinct.
 5a LCIM applicables de manière anticipée à une conférence régionale précise.
 ACE no 1214 du 2 juillet 2008:
 Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/122841/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/122856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -550,7 +550,7 @@ Art. 43
 2. Berechnung
 1 Der Anspruch der Minderheit berechnet sich für jedes zu besetzende Organ gemäss der Formel
 
-(M x S) : W.
+(M x S) : W
 2 Diese Formel wird wie folgt angewendet:
 
 a
@@ -633,7 +633,7 @@ d
 
 die Einzelheiten des Wahlverfahrens.
 
-3.9 Ausstand, Protokoll
+3.9 Ausstand, Protokoll, Rügepflicht [ [Titel Fassung vom 10. 4. 2008]]
 Art. 47
 Ausstand
 1 Wer an einem Geschäft unmittelbar persönliche Interessen hat, ist bei dessen Behandlung
@@ -673,7 +673,19 @@ Art. 49
 Protokoll
 Über die Verhandlungen der Stimmberechtigten, des Parlamentes, des Gemeinderates und der
 Kommissionen ist Protokoll zu führen.
+Art. 49a [Eingefügt am 10. 4. 2008]
+Rügepflicht
+1 Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der Gemeindeversammlung oder an
+
+Sitzungen anderer Gemeindeorgane ist sofort zu beanstanden.
+2 Die Pflicht zur sofortigen Beanstandung entfällt, wenn der betroffenen Person nach den Umständen
+
+nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
+3 Wer rechtzeitige Rügen pflichtwidrig unterlassen hat, kann gegen Wahlen und Beschlüsse nachträglich
+
+nicht mehr Beschwerde führen.
 4. Rechtsetzung
+
 Art. 50
 Grundsatz der Selbstgesetzgebung
 1 Die Gemeinden erlassen im Rahmen des übergeordneten Rechts die für ihre Organisation und zur
@@ -683,7 +695,6 @@ Erfüllung ihrer Aufgaben notwendigen Vorschriften.
 3 Die Erlasse des Gemeinderates und der ihm untergeordneten Organe heissen Verordnungen.
 
 Art. 51
-
 Organisationsreglement
 Das Organisationsreglement (Gemeindeordnung) enthält die Grundsätze der Organisation, der
 Zuständigkeiten und der Mitwirkung der Stimmberechtigten.
@@ -734,16 +745,16 @@ Genehmigung des Organisationsreglements
 
 kantonale Stelle.
 2 Das Organisationsreglement wird genehmigt, wenn es rechtmässig und widerspruchsfrei ist.
-3 Die Genehmigungsbehörde beurteilt an Stelle der Regierungsstatthalterin oder des
+3 Die Genehmigungsbehörde beurteilt anstelle der Regierungsstatthalterin oder des
 
-Regierungsstatthalters Gemeindebeschwerden gegen das Organisationsreglement.
+Regierungsstatthalters Beschwerden gegen das Organisationsreglement. Ihr Entscheid unterliegt der
+Verwaltungsgerichtsbeschwerde. [Fassung vom 10. 4. 2008]
 Art. 57
 Genehmigung anderer Reglemente
 Andere Reglemente unterliegen der Genehmigung durch die zuständige kantonale Stelle, soweit
 besondere Bestimmungen dies vorsehen.
 Art. 58
 Strafbestimmungen
-
 1. Strafandrohung
 1 Die Gemeinden können in ihren Erlassen zu deren Durchsetzung Bussen androhen, soweit nicht
 
@@ -795,6 +806,7 @@ an Dritte ausserhalb der Verwaltung übertragen.
 2 Die Aufgaben können durch Erlass, Verfügung oder Vertrag zugewiesen oder übertragen werden.
 
 Art. 65
+
 Gemeindeunternehmen
 1. Ausgestaltung
 1 Die Gemeinden können geeignete Verwaltungszweige als Gemeindeunternehmen (Anstalten)
@@ -804,7 +816,6 @@ organisatorisch verselbständigen und sie mit eigener Rechtspersönlichkeit auss
 
 Art. 66
 2. Rechtliche Grundlagen
-
 1 Gemeindeunternehmen bedürfen einer Grundlage in einem Reglement.
 2 Das Reglement legt fest
 
@@ -875,6 +886,7 @@ ein aussagekräftiges und vergleichbares Rechnungswesen.
 
 Art. 71
 Verantwortlichkeit
+
 Der Gemeinderat ist für den Finanzhaushalt verantwortlich.
 Art. 72
 Rechnungsprüfung
@@ -913,8 +925,9 @@ Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der Justi
 Kirchendirektion zur Kenntnis zu bringen.
 Art. 76
 Massnahmen des Regierungsrates
-1 Der Regierungsrat legt den Voranschlag und die Steueranlage der Gemeinde fest, wenn
+1 Der Regierungsrat legt kantonal letztinstanzlich den Voranschlag und die Steueranlage der Gemeinde
 
+fest, wenn [Einleitungssatz Fassung vom 10. 4. 2008]
 a
 
 der Bilanzfehlbetrag gemäss Voranschlag das Mass von Artikel 74 Absatz 2 übersteigt,
@@ -939,7 +952,9 @@ Gemeinden ohne Voranschlag
 1 Der Regierungsrat beschliesst den Voranschlag und legt unter Berücksichtigung von Artikel 74 die
 
 Steueranlage fest, wenn das zuständige Gemeindeorgan den Voranschlag bis zum 30. Juni des
-Rechnungsjahres nicht beschlossen hat.
+
+Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4.
+2008]
 2 Der Gemeinderat informiert die Regierungsstatthalterin oder den Regierungsstatthalter sowie die
 
 zuständige kantonale Stelle über das weitere Vorgehen, wenn das zuständige Organ den Voranschlag bis
@@ -949,7 +964,6 @@ Besondere Befugnisse der kantonalen Fachstelle
 1 Die zuständige kantonale Stelle berät und beaufsichtigt die Gemeinden im Bereich des
 
 Finanzhaushaltes.
-
 2 Sie erlässt ein Handbuch, das die Grundlagen des kommunalen Finanzhaushaltes darstellt und dessen
 
 Handhabung detailliert beschreibt. [Fassung vom 23. 6. 2004]
@@ -1018,6 +1032,7 @@ aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an. [Fassung 
 5 Besondere kantonale Disziplinarvorschriften bleiben vorbehalten.
 
 Art. 82
+
 2. Massnahmen des Kantons
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter leitet ein Disziplinarverfahren ein, wenn die
 
@@ -1028,7 +1043,6 @@ gefährdet erscheint und das übergeordnete Gemeindeorgan nicht wirksam einschre
 Absatz 3 und 4 zu.
 Art. 83
 3. Verfahren
-
 1 Vor dem Verhängen einer Disziplinarstrafe ist der betroffenen Person Gelegenheit zu geben, die Akten
 
 einzusehen, Beweisanträge zu stellen und sich zur Sache zu äussern. Im übrigen ist das Gesetz über die
@@ -1036,11 +1050,14 @@ Verwaltungsrechtspflege anwendbar.
 2 Während eines Abberufungsverfahrens ist die betroffene Person in ihrem Amt eingestellt.
 3 Das der betroffenen Person übergeordnete Gemeindeorgan kann die Auszahlung der Besoldung
 
-vorläufig ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn die
-Klage auf Abberufung abgewiesen wird.
-Art. 84
+vorläufig ganz oder teilweise einstellen lassen. Der zurückbehaltene Betrag wird nachbezahlt, wenn über
+die Abberufung rechtskräftig entschieden ist. [Fassung vom 10. 4. 2008]
+Art. 84 [Fassung vom 10. 4. 2008]
 Vermögensrechtliche Verantwortlichkeit
-Die Gemeinden haften sinngemäss nach den für den Kanton geltenden Bestimmungen.
+1 Die Gemeinden haften sinngemäss nach den für den Kanton geltenden Bestimmungen.
+2 Der Gemeinderat erlässt die Verfügung über streitige Ansprüche gegen die Gemeinde auf
+
+Schadenersatz oder Genugtuung, wenn das kommunale Recht keine andere Regelung vorsieht.
 8. Aufsicht
 Art. 85
 Grundsatz
@@ -1079,6 +1096,7 @@ die Gemeinde die Angelegenheit nicht gemäss Artikel 86 selber ordnet.
 2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
 Art. 89
+
 3. Massnahmen
 1 Die zuständige kantonale Stelle kann
 
@@ -1101,7 +1119,6 @@ anstelle säumiger Gemeindeorgane unerlässliche Anordnungen treffen.
 2 Sie kann dem Regierungsrat die Aufhebung widerrechtlicher Erlasse, weitergehende Massnahmen oder
 
 die Einsetzung einer besonderen Verwaltung beantragen.
-
 Art. 90
 4. Massnahmen des Regierungsrates
 Der Regierungsrat kann auf Antrag der zuständigen kantonalen Stelle oder von Amtes wegen
@@ -1127,133 +1144,14 @@ Regel die Gemeinde die Kosten der Untersuchung und allfälliger Massnahmen zu tr
 
 Gemeindepersonal begangen worden, kann die Gemeinde ihnen die Kosten ganz oder teilweise
 auferlegen.
-9. Rechtspflege
-Art. 92
-Verwaltungsbeschwerde
-Gegen Verfügungen der Gemeindeorgane kann nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege Verwaltungsbeschwerde geführt werden.
-Art. 93
-Gemeindebeschwerde
-1. Anfechtungsobjekt
-1 Gemeindebeschwerde kann geführt werden gegen
-
-a
-
-Erlasse der Gemeinden,
-
-b
-
-Wahlen, Abstimmungen, Beschlüsse und Verfügungen der Gemeindeorgane in Wahl- und
-Abstimmungssachen und
-
-c
-
-weitere Beschlüsse der Gemeindeorgane, wenn dagegen kein anderes Rechtsmittel möglich ist.
-
-2 Die Gemeindebeschwerde ist erst zulässig, wenn das in der Sache endgültig zuständige
-
-Gemeindeorgan beschlossen hat.
-Art. 94
-2. Zuständigkeit
-Über Gemeindebeschwerden urteilt in erster Instanz die Regierungsstatthalterin oder der
-Regierungsstatthalter. Vorbehalten bleibt Artikel 56 Absatz 3.
-Art. 95
-3. Beschwerdebefugnis
-1 Zur Gemeindebeschwerde ist befugt, wer ein schutzwürdiges Interesse an der Anfechtung hat.
-2 Gegen Beschlüsse und Verfügungen, die allgemeine Interessen der Gemeinde berühren, sowie in Wahl-
-
-und Abstimmungssachen kann jede in der Gemeinde stimmberechtigte Person Gemeindebeschwerde
-führen.
-3 Gemeindebeschwerde führen kann ausserdem jede andere Person, Organisation oder Behörde, die
-
-durch Gesetz dazu ermächtigt ist.
-Art. 96
-4. Beschwerdegründe
-Mit Gemeindebeschwerde können unter Vorbehalt besonderer Vorschriften gerügt werden
-
-a
-
-unrichtige oder unvollständige Feststellung des Sachverhaltes und
-
-b
-
-andere Rechtsverletzungen.
-
-Art. 97
-5. Beschwerdefrist
-1 Beschwerde in Wahlangelegenheiten ist innert zehn Tagen zu erheben.
-2 Beschwerde in übrigen Angelegenheiten ist innert 30 Tagen zu erheben.
-3 Die Frist beginnt für Beschlüsse und Wahlen der Stimmberechtigten am Tag nach der
-
-Gemeindeversammlung oder des Urnenganges zu laufen, für alle übrigen Beschlüsse, Verfügungen und
-Wahlen mit ihrer Eröffnung oder Veröffentlichung.
-Art. 98
-6. Rügepflicht
-1 Die Verletzung von Zuständigkeits- und Verfahrensvorschriften an der Gemeindeversammlung oder an
-
-Sitzungen anderer Gemeindeorgane ist sofort zu beanstanden.
-2 Die Pflicht zur sofortigen Beanstandung entfällt, wenn der betroffenen Person nach den Umständen
-
-nicht hat zugemutet werden können, den Mangel rechtzeitig zu rügen.
-3 Wer rechtzeitige Rügen pflichtwidrig unterlassen hat, kann gegen Wahlen und Beschlüsse nachträglich
-
-nicht mehr Beschwerde führen.
-Art. 99
-7. Oberinstanzlicher Entscheid
-a Zuständigkeit
-Zweite Instanz im Gemeindebeschwerdeverfahren ist der Regierungsrat, soweit nicht nach den
-Bestimmungen des Gesetzes über die Verwaltungsrechtspflege das Verwaltungsgericht zuständig ist.
-Art. 100
-b Beschwerdebefugnis
-1 Zur Beschwerde befugt ist
-
-a
-
-die Gemeinde,
-
-b
-
-wer ein schutzwürdiges Interesse an der Aufhebung oder Änderung des Entscheides hat und
-
-c
-
-jede andere Person, Organisation oder Behörde, die durch Gesetz dazu ermächtigt ist.
-
-2 Hat die Regierungsstatthalterin oder der Regierungsstatthalter eine Wahl oder einen Beschluss der
-
-Stimmberechtigten aufgehoben oder abgeändert, so ist ausserdem jede in der Gemeinde
-stimmberechtigte Person zur Anfechtung befugt, auch wenn sie am erstinstanzlichen Verfahren nicht
-teilgenommen hat.
-Art. 101
-c Frist
-In Wahlsachen beträgt die Beschwerdefrist zehn Tage, in anderen Angelegenheiten 30 Tage seit der
-Eröffnung des Entscheides der Regierungsstatthalterin oder des Regierungsstatthalters.
-Art. 102
-Beschwerde gegen aufsichtsrechtliche Anordnungen
+Art. 91a [Eingefügt am 10. 4. 2008]
+6. Rechtspflege
 Gegen Verfügungen der zuständigen kantonalen Stelle in Aufsichtsverfahren kann beim Regierungsrat
-Beschwerde geführt werden.
-Art. 103
-Vertretung der Gemeinde
-Richtet sich die Beschwerde gegen einen Beschluss oder eine Wahl der Stimmberechtigten oder des
-Gemeindeparlamentes, obliegt die Vertretung der Gemeinde im Beschwerdeverfahren dem Gemeinderat,
-sofern das Parlament seine Vertretung für Beschwerden gegen seine Beschlüsse oder Wahlen nicht
-
-anders beschliesst.
-Art. 104
-Gemeindeinterne Rechtsmittel
-Soweit das Organisationsreglement nichts anderes bestimmt, beschliesst das zuständige Gemeindeorgan
-gemeindeintern endgültig.
-Art. 105
-Parteikosten
-Im Gemeindebeschwerdeverfahren hat die Gemeinde in der Regel keinen Anspruch auf
-Parteikostenersatz.
-Art. 106
-Ergänzende Vorschriften
-Im übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
-Art. 107
-Schiedsgerichte
-Die Gemeinden können unter sich Schiedsgerichte einsetzen für Streitigkeiten über Angelegenheiten, in
-denen sie als gleichberechtigte Körperschaften auftreten.
+Beschwerde geführt werden. Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege [BSG 155.21].
+9. Rechtspflege [Aufgehoben am 10. 4. 2008]
+Art. 92–107
+... [Aufgehoben am 10. 4. 2008]
 II. Besondere Bestimmungen
 1. Einwohnergemeinden
 Art. 108
@@ -1267,6 +1165,7 @@ Namen und Wappen
 
 Art. 110
 Aufgaben
+
 Den Einwohnergemeinden obliegen alle Gemeindeaufgaben, die nicht aufgrund besonderer Vorschriften
 von einer anderen gemeinderechtlichen Körperschaft erfüllt werden.
 Art. 111
@@ -1331,9 +1230,10 @@ Art. 116
 2 Er besorgt die Verwaltung allfälligen Burgervermögens, das keiner burgerlichen Körperschaft gehört.
 3 Seine Beschlüsse über die Verwendung des Burgervermögens bedürfen zu ihrer Gültigkeit der
 
-Genehmigung der zuständigen kantonalen Stelle. Deren Verfügung unterliegt der Verwaltungsbeschwerde
-an die Justiz-, Gemeinde- und Kirchendirektion, welche letztinstanzlich entscheidet.
+Genehmigung der zuständigen kantonalen Stelle. Deren Verfügung unterliegt der Beschwerde an die
+Justiz-, Gemeinde- und Kirchendirektion. [Fassung vom 10. 4. 2008]
 Art. 117
+
 Burgerliche Korporationen
 Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder Zünfte der Burgergemeinde
 Bern und die burgerlichen Nutzungskörperschaften anerkannt.
@@ -1351,7 +1251,6 @@ Rechtliche Stellung
 2 Sie unterstehen denselben Vorschriften wie die Einwohnergemeinden, erfüllen die gleichen Aufgaben
 
 und besorgen zusätzlich die bestimmungsgemässe Verwaltung des burgerlichen Vermögens.
-
 Art. 120
 Vermögen
 1 In gemischten Gemeinden, die nach dem 1. Januar 1918 entstanden sind, ist das gesamte Vermögen
@@ -1408,7 +1307,8 @@ zur Erfüllung. Sie können weitere Aufgaben übernehmen, soweit die Gesamtgemei
 erfüllen.
 Art. 124
 Bildung
-Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates.
+Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist
+kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
 Art. 125
 Aufhebung
 1 Unterabteilungen können jederzeit durch übereinstimmende Beschlüsse der Gesamtgemeinde und der
@@ -1417,8 +1317,8 @@ Unterabteilungen aufgehoben werden.
 2 Auf Antrag des Gemeinderates oder der Verwaltungsbehörde der Unterabteilung hebt der Regierungsrat
 
 sie auf, wenn für ihre Beibehaltung keine genügenden Gründe mehr bestehen oder sie ihre Aufgabe nicht
-richtig erfüllen. Die beteiligten Körperschaften sind vorher anzuhören.
-
+richtig erfüllen. Sein Beschluss ist kantonal letztinstanzlich. Die beteiligten Körperschaften sind vorher
+anzuhören. [Fassung vom 10. 4. 2008]
 5. Kirchgemeinden und Gesamtkirchgemeinden
 Art. 126
 Grundsatz
@@ -1466,6 +1366,7 @@ Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde n
 bestimmt.
 Art. 129
 Mittelbeschaffung, Haftung
+
 1 Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelten die
 
 Bestimmungen der Kirchengesetzgebung.
@@ -1541,6 +1442,7 @@ die Information der Verbandsgemeinden.
 Art. 135
 Haftung bei Liquidation
 Bei der Liquidation eines Gemeindeverbandes haften die Verbandsgemeinden für die zur Zeit der
+
 Auflösung bestehenden Verbandsschulden solidarisch.
 7. Schwellenkorporationen
 Art. 136
@@ -1559,12 +1461,11 @@ Zweck, Aufgaben, Beschlüsse
 
 Art. 138 [Fassung vom 17. 6. 2007]
 Bildung und Auflösung
-
 1 Eine Regionalkonferenz entsteht durch Beschluss der Gemeinden und der Stimmberechtigten.
 2 Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung einer Regionalkonferenz
 
-an, wenn mehrere Gemeinden es verlangen. Er entscheidet endgültig über die Durchführung der
-Abstimmung.
+an, wenn mehrere Gemeinden es verlangen. Er entscheidet kantonal letztinstanzlich [Fassung vom 10. 4.
+2008] über die Durchführung der Abstimmung.
 3 Über ihre Auflösung befindet die Regionalkonferenz in einer von ihr angeordneten regionalen
 
 Volksabstimmung.
@@ -1632,7 +1533,6 @@ entsprechenden Reglement. Sie verpflichtet ausschliesslich die zustimmenden Geme
 4 Das Reglement bezeichnet die Gegenstände, die der fakultativen Volksabstimmung unterliegen.
 
 Art. 143 [Eingefügt am 17. 6. 2007]
-
 Teilkonferenzen
 1 Innerhalb einer Regionalkonferenz können Teilkonferenzen gebildet werden.
 2 Die besondere Gesetzgebung kann bestimmen, dass einer Teilkonferenz Gemeinden aus dem
@@ -1690,6 +1590,7 @@ Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
 davon abweichende Regelungen erlassen, soweit die Verordnung dafür Raum lässt. Die Regelungen der
 Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale Stelle.
 Art. 145 [Eingefügt am 17. 6. 2007]
+
 Regionalversammlung
 1. Zusammensetzung, Weisungsrecht
 1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
@@ -1774,6 +1675,7 @@ oder einen Bruchteil davon zusätzlich
 4 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
 
 Jura bernois gilt Folgendes:
+
 a
 
 Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten, die den Berner Jura
@@ -1811,7 +1713,6 @@ Initiativen.
 beteiligten Gemeinden.
 Art. 150 [Eingefügt am 17. 6. 2007]
 Volksreferendum und Behördenreferendum
-
 1 Zwei Prozent der Stimmberechtigten oder zehn Prozent der Gemeinden im betreffenden Gebiet können
 
 innert 90 Tagen seit der Bekanntmachung eine regionale Abstimmung verlangen zu einem Beschluss der
@@ -1870,6 +1771,7 @@ Initiativkomitees ungültig.
 6 Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die Auflösung einer
 
 Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
+
 Art. 152 [Eingefügt am 17. 6. 2007]
 Gemeinsame Bestimmung
 1 Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie
@@ -1897,7 +1799,6 @@ frühzeitig und umfassend über geplante Vorhaben von regionaler Bedeutung.
 
 und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien
 und bei Bedarf die weiteren interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese
-
 ebenfalls konsultiert.
 Art. 154 [Eingefügt am 17. 6. 2007]
 Finanzhaushalt
@@ -1925,33 +1826,11 @@ Vorhaben im Bereich der obligatorischen Aufgaben.
 5 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der von den Gemeinden
 
 übertragenen weiteren Aufgaben fest.
-Art. 156 [Eingefügt am 17. 6. 2007]
+Art. 156
 Rechtspflege
-1 Gegen Verfügungen von Organen einer Regionalkonferenz kann nach den Bestimmungen des
-
-Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
-Verwaltungsbeschwerde geführt werden.
-2 Gemeindebeschwerde kann geführt werden gegen
-
-a
-
-Erlasse einer Regionalkonferenz,
-
-b
-
-Wahlen, Abstimmungen, Beschlüsse und Verfügungen der Organe einer Regionalkonferenz in
-Wahl- und Abstimmungssachen und
-
-c
-
-weitere Beschlüsse von Organen einer Regionalkonferenz, wenn dagegen kein anderes
-Rechtsmittel möglich ist.
-
-3 Über Gemeindebeschwerden entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter
-
-desjenigen Verwaltungskreises, in dem das Einwohnerschwergewicht liegt.
-4 Im Übrigen gelten die Artikel 92 ff. sinngemäss.
-
+Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer
+Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG
+155.21] Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
 Art. 157 [Eingefügt am 17. 6. 2007]
 Haftung
 1 Für Verbindlichkeiten der Regionalkonferenz haftet deren Vermögen. Die vermögensrechtliche
@@ -1967,11 +1846,11 @@ Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
 Art. 158 [Eingefügt am 17. 6. 2007]
 Aufsicht
 1 Die Regionalkonferenzen unterstehen der kantonalen Aufsicht.
+2 Die kantonale Aufsicht über die Regionalkonferenzen nimmt die Regierungsstatthalterin oder der
 
-2 Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter nach Artikel 156
-
-Absatz 3 nimmt die kantonale Aufsicht über die Regionalkonferenzen wahr, soweit besondere Vorschriften
-nicht andere kantonale Stellen damit beauftragen.
+Regierungstatthalter desjenigen Verwaltungskreises wahr, in dem das Einwohnerschwergewicht liegt.
+Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit beauftragen. [Fassung
+vom 10. 4. 2008]
 3 Die Artikel 85 ff. gelten sinngemäss.
 
 9. Übergangs- und Schlussbestimmungen [Titel Fassung vom 17. 6. 2007]
@@ -2034,6 +1913,7 @@ die Aufbewahrung wichtiger Akten.
 
 Gemeinde- und Kirchendirektion übertragen. [Eingefügt am 23. 6. 2004]
 Art. 162 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1]
@@ -2044,7 +1924,6 @@ Folgende Erlasse werden geändert:
 Hinterlassenenversicherung [BSG 841.11]
 6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELGK) [BSG 841.31]
-
 7. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
 8. Gesetz vom 17. April 1966 über die Vorführung von Filmen [Aufgehoben durch BAG 03–121]
 9. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)
@@ -2098,6 +1977,7 @@ Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
 17.6.2007 G
+
 BAG 07–103, in Kraft am 1. 1. 2008 bzw. am 1. 7. 2008
 RRB Nr. 1764 vom 24. Oktober 2007:
 2. Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a des kantonalen Gesetzes vom 16. Juni 1997
@@ -2108,3 +1988,5 @@ bestimmte Regionalkonferenz schon zu einem früheren Zeitpunkt mit separatem
 Regierungsratsbeschluss für anwendbar erklären.
 RRB Nr. 1214 vom 2. Juli 2008:
 Artikel 141 Absatz 1 Buchstabe c tritt am 1. Juli 2008 in Kraft.
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
