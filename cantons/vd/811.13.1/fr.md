@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "811.13.1"
 title: "RÈGLEMENT sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/114141/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21031"
 format: "pdf"
 ---
 
-Adopté le 09.01.2008, entrée en vigueur le 01.02.2008 - Etat au 01.02.2008 (en vigueur)
+Adopté le 09.01.2008, entrée en vigueur le 01.02.2008 - Etat au 01.01.2009 (en vigueur)
 
 RÈGLEMENT
 811.13.1
@@ -20,12 +20,12 @@ du 9 janvier 2008
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 16 novembre 1993 sur les Hospices cantonaux (ci-après : la LHC)
-vu la loi du 6 juillet 2004 sur l'Université de Lausanne (ci-après : la LUL)
-vu la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : la LPers-VD)
+vu la loi du 16 novembre 1993 sur les Hospices cantonaux (ci-après : la LHC) A
+vu la loi du 6 juillet 2004 sur l'Université de Lausanne (ci-après : la LUL) B
+vu la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (ci-après : la LPers-VD) C
 vu le règlement du 16 novembre 2005 sur la gestion du domaine de l'enseignement et de la recherche en biologie et en
 médecine de l'Université de Lausanne, les Hospices cantonaux et le Centre hospitalier universitaire vaudois (ci-après : le
-RGDER)
+RGDER) D
 vu le préavis du Département de la santé et de l'action sociale
 vu le préavis du Département de la formation, de la jeunesse et de la culture
 arrête
@@ -93,15 +93,20 @@ du département) sur proposition de la direction du CHUV.
 Son mandat est de trois ans, renouvelable.
 
 811.13.1
+
+R. médecins
+
 Art. 5
 Médecin chef de service
 1
 Le médecin chef de service a en principe un rang professoral. Il est responsable des activités diagnostiques,
 thérapeutiques, académiques et de gestion. Sa responsabilité s’exerce dans le cadre d’un département.
 Art. 6
-Médecin cadre
+Médecin cadre 1
 1
-Le médecin cadre occupe l’une des trois fonctions suivantes à un taux minimum de 50 % :
+Le médecin cadre occupe l'une des trois fonctions mentionnées ci-dessous à un taux minimum de 50%. Si le CHUV a
+signé une convention de collaboration avec l'hôpital employeur du médecin concerné, dans son domaine de compétence,
+celui-ci peut exercer au CHUV une activité de médecin cadre à un taux inférieur à 50%.
 a. médecin chef ;
 b. médecin adjoint ;
 c. médecin associé.
@@ -157,7 +162,7 @@ Les dispositions relatives au complément de revenu lié à la clientèle person
 Art. 11
 Temps de travail
 1
-L’horaire hebdomadaire ne peut être inférieur à celui prévu par la LPers-VD. Aucune compensation n’est accordée pour
+L’horaire hebdomadaire ne peut être inférieur à celui prévu par la LPers-VD A. Aucune compensation n’est accordée pour
 les heures supplémentaires.
 Art. 12
 Activités accessoires
@@ -175,13 +180,13 @@ Participation à la vie institutionnelle
 Les médecins chefs de département, médecins chefs de service et médecins cadres participent au fonctionnement des
 départements, services, commissions et organes du CHUV, de la FBM et de l’Université de Lausanne (ci-après :
 l’Université ou l’UNIL).
-2
-
-Il en est tenu compte dans leur cahier des charges et leur temps de travail.
 
 811.13.1
 
 Médecins
+2
+
+Il en est tenu compte dans leur cahier des charges et leur temps de travail.
 
 Art. 14
 Piquets
@@ -213,7 +218,7 @@ Congés scientifiques
 1
 Les médecins chefs de département, médecins chefs de service et médecins cadres en charge également d’activités
 académiques peuvent bénéficier d’un congé scientifique pour l’ensemble de leurs activités conformément à
-l’article 69 LUL.
+l’article 69 LUL A.
 2
 
 Ce congé est accordé par le Conseil de direction UNIL-CHUV (ci-après : Conseil de direction).
@@ -264,13 +269,16 @@ Art. 22
 Commissions et procédures
 1
 Le Conseil de direction constitue des commissions de planification académique, de présentation, d’appel et de promotion
-au sens du règlement d’application de la loi sur l’Université de Lausanne.
+au sens du règlement d’application de la loi sur l’Université de Lausanne A.
 2
 
 Il adopte également des directives relatives au fonctionnement de ces dernières, à leur composition et aux procédures
 qu’elles appliquent, après consultation de la Commission d’application du règlement.
 
 811.13.1
+
+R. médecins
+
 Art. 23
 Devoir de discrétion
 1
@@ -414,12 +422,12 @@ des prestations ne répondant pas aux objectifs fixés, ainsi qu’en cas de sup
 Art. 35
 Suppression de poste
 1
-En cas de suppression de poste au sens de l’article 62 LPers-VD, il est mis fin à l’engagement pour l’échéance de la
+En cas de suppression de poste au sens de l’article 62 LPers-VD A, il est mis fin à l’engagement pour l’échéance de la
 période d’engagement.
 Art. 36
 Fin des rapports de travail en temps inopportun
 1
-Les périodes de protection prévues à l’article 336c, alinéa 1 CO s’appliquent à titre de droit cantonal supplétif.
+Les périodes de protection prévues à l’article 336c, alinéa 1 CO As’appliquent à titre de droit cantonal supplétif.
 2
 
 En cas de survenance d’une période de protection au sens de l’article 336c, alinéa 1 CO au moment de faire application de
@@ -463,6 +471,9 @@ demande du patient ;
 l’activité ambulatoire de ces médecins selon la nomenclature TARMED.
 
 811.13.1
+
+R. médecins
+
 Art. 39
 Principe
 1
@@ -647,18 +658,22 @@ service et des médecins cadres, y compris les charges patronales.
 COMPLÉMENTS DE REVENUS ET FONDS DE DÉPARTEMENT ET DE SERVICE
 
 Art. 49
-Compléments de revenus
+Compléments de revenus 1
 1
 Sur la base des directives émises par la direction du CHUV, le médecin chef de département, respectivement le médecin
 chef de service, élabore un règlement sur le mode de répartition du Fonds des honoraires au sein de son unité. Il sollicite le
 préavis de ses médecins cadres et le cas échéant celui de la direction de son département, puis le soumet pour approbation à
 la direction du CHUV.
-2
-
-Le montant du complément de revenu ne peut dépasser le montant du salaire de base au sens de l’article 10. Le cas
-échéant, l’indemnité de direction au sens de l’article 53, lettre b) s’ajoute à ce montant.
 
 811.13.1
+
+R. médecins
+
+2
+
+Le montant du complément de revenu ne peut dépasser le montant du salaire de base au sens de l'article10. Le cas
+échéant, l'indemnité de direction au sens de l'article53, lettre b) et la compensation financière prévue à l'article14, alinéa2,
+s'ajoutent à ce montant.
 Art. 50
 Fonds de département, fonds de service
 1
@@ -734,7 +749,7 @@ c. alimenter les fonds des honoraires des départements, respectivement des serv
 des piquets et des suppléments prévus à l’article 47, alinéa 1, lettre c) ;
 d. contribuer à des projets de l'établissement en alimentant le fonds de développement et de restructuration
 figurant au bilan du CHUV ;
-e. contribuer au fonds de recherche de la section sciences cliniques tel que défini par le RGDER et figurant au
+e. contribuer au fonds de recherche de la section sciences cliniques tel que défini par le RGDER Aet figurant au
 bilan du CHUV ;
 f. contribuer à des projets de formation continue du personnel en alimentant le fonds de perfectionnement de
 l’établissement, figurant au bilan du CHUV.
@@ -807,7 +822,7 @@ Le médecin hospitalier est rémunéré au minimum conformément à l’article 
 même base.
 2
 
-Conformément à l’article 26 LPers-VD, son salaire progresse chaque année d’une augmentation annuelle égale
+Conformément à l’article 26 LPers-VD A, son salaire progresse chaque année d’une augmentation annuelle égale
 à 0,0125 point, jusqu’à concurrence du maximum fixé à l’alinéa 1.
 3
 
@@ -833,7 +848,7 @@ et 50 heures par semaine.
 3
 
 En cas de situation extraordinaire, la durée du travail peut dépasser le maximum des 50 heures par semaine. Ces heures de
-travail supplémentaire sont gérées conformément à la LPers-VD.
+travail supplémentaire sont gérées conformément à la LPers-VD A.
 
 Chapitre IX
 
@@ -850,14 +865,17 @@ CHUV.
 Elle est en outre chargée d’examiner, sur demande, tous les problèmes résultant de l’application du présent règlement et
 de formuler des propositions à l’intention de la direction du CHUV.
 3
-4
 
 Elle tente de régler à l’amiable les litiges résultant de l’application du présent règlement.
 
+811.13.1
+
+R. médecins
+
+4
+
 Elle préavise sur les contestations d’évaluation au sens de l’article 30, et adresse son rapport y relatif au Conseil de
 direction pour décision.
-
-811.13.1
 Art. 62
 Composition
 1
@@ -887,7 +905,7 @@ Art. 65
 Action
 1
 Les décisions affectant le statut des médecins peuvent être contestées au moyen d’une action auprès du Tribunal de
-prud’hommes de l’Administration cantonale. L’article 16 LPers-VD est au surplus applicable.
+prud’hommes de l’Administration cantonale. L’article 16 LPers-VD Aest au surplus applicable.
 
 Chapitre XI
 
@@ -944,11 +962,14 @@ Tableau des modifications ( R.Med )
 811.13.1
 
 en vigueur
-Etat au 01.02.2008
+Etat au 01.01.2009
 
 Règlement sur les médecins chefs de département, les médecins
 chefs de service, les médecins cadres, les médecins agréés et
 médecins hospitaliers du CHUV (R.Med)
+
+811.13.1-01
+
 du 09.01.2008
 
 (RA/FAO 01.02.2008)
@@ -956,6 +977,33 @@ du 09.01.2008
 ev le 01.02.2008
 
 (RA/FAO 01.02.2008)
+
+modif. en
+
+(RA/FAO 23.12.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 23.12.2008)
+
+bloc le 17.12.2008
+Actes liés
+Art.
+6
+49
+
+Alinéa(s)
+1
+2
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique
+historique
 
 811.13.1
 
@@ -969,3 +1017,66 @@ Règlement sur les médecins chefs de département, les médecins chefs de
 service, les médecins cadres, les médecins agréés et médecins hospitaliers du
 CHUV (R.Med)
 du 09.01.2008
+Préambule
+Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux (RSV 810.11)
+Comm. B : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. C : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+Comm. D : Règlement du 16.11.2005 sur la gestion du domaine de l'enseignement et de la recherche en
+biologie et en médecine par l'Université de Lausanne, les Hospices cantonaux et le Centre
+hospitalier universitaire vaudois ( RSV 420.25.1)
+
+Art. 11
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+
+Art. 16
+
+lien vers article
+
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+
+Art. 22
+
+lien vers article
+
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+
+Art. 35
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+
+Art. 36
+
+lien vers article
+
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+
+Art. 53
+
+lien vers article
+
+Comm. A : Règlement du 16.11.2005 sur la gestion du domaine de l'enseignement et de la recherche en
+biologie et en médecine par l'Université de Lausanne, les Hospices cantonaux et le Centre
+hospitalier universitaire vaudois ( RSV 420.25.1)
+
+Art. 59
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+
+Art. 60
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+
+Art. 65
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
