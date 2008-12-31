@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.400"
 title: "Gesetz über die Vormundschaftsbehörde und den behördlichen Jugendschutz"
 lang: "de"
-version: "2001-03-11"
-source: "https://www.lexfind.ch/tolv/16723/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/16727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3866"
 format: "pdf"
 ---
@@ -34,32 +34,32 @@ Im einzelnen hat sie folgende Obliegenheiten:2)
 4. Sie führt die Oberleitung der ihr unterstellten öffentlichen Erziehungsanstalten für Unmündige und die Aufsicht über Privatanstalten, die zum Vollzug von behördlichen Massnahmen gegenüber
 Unmündigen dienen, sofern ihr die Aufsicht übertragen wird.
 5. Sie wirkt als Jugendamt bei der Jugendstrafrechtspflege mit.
-6. Sie kann zur Besorgung von Geschäften des Justizdepartements
-beigezogen werden.
-2. Personal
-§ 2. Die Vormundschaftsbehörde besteht aus dem Vorsteher, den
-Leitern der Abteilungen und ihren Stellvertretern sowie dem übrigen
-erforderlichen Personal.3) Der Vorsteher kann nebenamtliche Hilfskräfte beiziehen, insbesondere für die Überwachung von Anstalten
-und für die Schutzaufsicht.
+6. Sie kann zur Besorgung von Geschäften des zuständigen Departements beigezogen werden.
+
 1)
 
-§ 1 Abs. 1: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt die Jugendstrafprozessordnung vom 15. 11. 2006 (SG 257.500).
 2)
-§§ 1 Abs. 1 Ziff. 3, 19 Abs. 2, 24 Abs. 1, 26, 27 Abs. 2, 28, 29 Abs. 3, 31, 32 Abs. 2,
-33 Abs. 1 Ziff. 2 und Abs. 2, 34 Abs. 1 und 3, 36 Abs. 1, 37 Abs. 1, 38 Abs. 2 und
-3, 39 Abs. 1 und 3, Überschrift Abschn. B, §§ 42 sowie 49 Abs. 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt»
-geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch
-Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
-3)
-§ 2 Satz 1 in der Fassung von § 37 Ziff. 14 des Lohngesetzes vom 12. 11. 1970.
+
+§ 1 Abs. 1: Dieses Gesetz ist aufgehoben. Massgebend sind jetzt die JStPO vom
+20. 3. 2009 (SR 311.1) und das EG JStPO vom 13. 10. 2010 (SG 257.500).
+§ 1 Abs. 2 Ziff. 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und
+«Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber
+der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000); § 1 Abs. 2 Ziff. 6 in der Fassung von Abschn. II. 4. des GRB vom
+10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 1
-1. 1. 2007 75
+1. 1. 2011 86
 
 212.400
 
 Personen- und Familienrecht
 
+2. Personal
+§ 2. Die Vormundschaftsbehörde besteht aus dem Vorsteher, den
+Leitern der Abteilungen und ihren Stellvertretern sowie dem übrigen
+erforderlichen Personal.3) Der Vorsteher kann nebenamtliche Hilfskräfte beiziehen, insbesondere für die Überwachung von Anstalten
+und für die Schutzaufsicht.
 3. Abteilungen
 § 3. Für die Geschäftsbesorgung bestehen bei der Vormundschaftsbehörde vier Abteilungen, nämlich:
 1. Eine vormundschaftliche Abteilung.
@@ -87,16 +87,14 @@ kantonalen Versorgungsgesetze.5)
 5. Die übrigen in diesem Gesetz bezeichneten Geschäfte.
 2
 Entscheidungen über Erwachsene trifft der Rat als Vormundschaftsrat, Entscheidungen über Unmündige als Jugendrat (Jugendschutzkammer). Seine Zuständigkeit als Jugendstrafkammer bleibt vorbehalten.
-3
-Der Vorsteher der Vormundschaftsbehörde kann dem Rate ferner
-Fragen der Jugendfürsorge und des Jugendschutzes sowie Fragen aus
-dem weiteren Tätigkeitsgebiet der Vormundschaftsbehörde zur Begutachtung oder zur Entscheidung vorlegen.
 
+3)
 4)
 5)
 
 2
 
+§ 2 Satz 1 in der Fassung von § 37 Ziff. 14 des Lohngesetzes vom 12. 11. 1970.
 § 4 gestrichen durch § 53 Ziff. 16 des Organisationsgesetzes vom 22. 4. 1976.
 § 5 Abs. 1: Ziff. 2 in der Fassung des G vom 15. 9. 1977, Ziff. 3 und 4 als nicht
 mehr anwendbar erklärt durch § 6 der V betreffend Einführung des BG über
@@ -106,6 +104,11 @@ Vormundschaftsbehörde und Jugendschutz: G
 
 212.400
 
+3
+
+Der Vorsteher der Vormundschaftsbehörde kann dem Rate ferner
+Fragen der Jugendfürsorge und des Jugendschutzes sowie Fragen aus
+dem weiteren Tätigkeitsgebiet der Vormundschaftsbehörde zur Begutachtung oder zur Entscheidung vorlegen.
 2. Zusammensetzung
 § 6.6) Der Vormundschafts- und Jugendrat (hiernach Jugendrat genannt) besteht aus fünf Mitgliedern.
 2
@@ -132,8 +135,6 @@ Vorschriften, die der Regierungsrat für sie als anwendbar erklärt.
 2
 § 81 des Gesetzes betreffend Wahl und Organisation der Gerichte
 sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft ist auf die Mitglieder des Jugendrates anwendbar.
-4. Entschädigung
-§ 8.8) Die Entschädigung der nebenamtlichen Mitglieder des Jugendrates wird durch den Regierungsrat auf dem Verordnungswege festgesetzt.
 
 6)
 
@@ -146,16 +147,16 @@ SG 162.100); Abs. 5 in der Fassung des GRB vom 21. 10. 1998 (wirksam seit 1. 4.
 (wirksam seit 1. 7. 2000, SG 162.100); Satz 2 in der Fassung desselben GRB;
 Abs. 2 beigefügt durch Ziff. II des GRB vom 24. 1. 2001 (wirksam seit 11. 3.
 2001).
-8)
-§ 8 in der Fassung des G vom 14. 12. 1972.
 
 3
-1. 1. 2007 75
+1. 1. 2011 86
 
 212.400
 
 Personen- und Familienrecht
 
+4. Entschädigung
+§ 8.8) Die Entschädigung der nebenamtlichen Mitglieder des Jugendrates wird durch den Regierungsrat auf dem Verordnungswege festgesetzt.
 5. Beschlussfähigkeit; Protokoll
 § 9.9) Der Jugendrat wird für die in diesem Gesetz bestimmten Geschäfte von seinem Präsidenten einberufen.
 2
@@ -169,18 +170,11 @@ bzw. welcher vom Vorsteher der Vormundschaftsbehörde im Einvernehmen mit dem Pr
 § 10.10) Der Präsident kann von sich aus oder auf Antrag des Vorstehers der Vormundschaftsbehörde einzelne Mitglieder oder Suppleanten des Rates gegen angemessene Vergütung mit der Besorgung besonderer Aufgaben sowie mit der Erstattung von Gutachten beauftragen.
 
 iii. aufsichtsbehörden
-1. Justizdepartement
+1. Erste Instanz11)
 § 11.11) Vormundschaftliche Aufsichtsbehörde erster Instanz im
-Sinne des Zivilgesetzbuches ist das Justizdepartement.
+Sinne des Zivilgesetzbuches ist das zuständige Departement.
 2
-Das Departement hat folgende Geschäfte der Justizkommission vorzulegen:
-a) Gesuche um Anordnung und Bestellung der Familienvormundschaft (ZGB Art. 363, 364), die Bestimmung der in diesen Fällen
-zu leistenden Sicherheit (ZGB Art. 365) und die Aufhebung der
-Familienvormundschaft (ZGB Art. 366).
-b) Die Annahme eines Bevormundeten an Kindes Statt und die Kindesannahme durch einen Bevormundeten (EG zum ZGB § 43).
-c)
 3
-In den übrigen Fällen steht es dem Departement frei, die Entscheidung der Justizkommission einzuholen.
 4
 Das Departement entscheidet in erster Instanz über Einsprachen
 und Beschwerden in Vormundschaftssachen gemäss Art. 388 und 420
@@ -188,17 +182,19 @@ des Zivilgesetzbuches. Die Beschwerdefrist beträgt 10 Tage. Über Beschwerden g
 persönlichen Verkehr gemäss Art. 275 ZGB entscheidet unmittelbar
 die vormundschaftliche Aufsichtsbehörde zweiter Instanz.
 
-9)
+8)
 
+§ 8 in der Fassung des G vom 14. 12. 1972.
 § 9: Abs. 1 und 2 in der Fassung des G vom 15. 6. 1967; Abs. 3 in der Fassung
 von § 44 lit. j des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG
 162.100).
 10)
 § 10 in der Fassung des G vom 15. 6. 1967.
 11)
-§ 11 Abs. 2 lit. c gestrichen durch § 53 Ziff. 16 des Organisationsgesetzes vom
-22. 4. 1976; Abs 4 in der Fassung von Abschn. II, 3., des GRB vom 8. 12. 1999
-(wirksam seit 1. 1. 2000).
+§ 11: Titel und Abs.1 in der Fassung von Abschn. II. 4. des GRB vom 10. 12.
+2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01); Abs. 2 und 3 aufgehoben durch denselben GRB; Abs 4 in der Fassung von Abschn. II, 3., des GRB
+vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+9)
 
 4
 
@@ -206,7 +202,7 @@ Vormundschaftsbehörde und Jugendschutz: G
 
 212.400
 
-2. Verwaltungsgericht
+2. Zweite Instanz12)
 § 12.12) Vormundschaftliche Aufsichtsbehörde zweiter Instanz im
 Sinne des Zivilgesetzbuches ist der Ausschuss des Verwaltungsgerichts.
 2
@@ -239,14 +235,15 @@ ob diese die Fürsorge übernimmt oder ob die Fürsorge in ihrer Vertretung hier
 
 12)
 
-§ 12 samt Titel in der Fassung von § 53 Ziff. 16 des Organisationsgesetzes vom
-22. 4. 1976.
+§ 12 in der Fassung von § 53 Ziff. 16 des Organisationsgesetzes vom 22. 4. 1976;
+Titel in der Fassung von Abschn. II. 4. des GRB vom 10. 12. 2008 (wirksam seit
+1. 1. 2009; Ratschlag Nr. 08.1209.01).
 13)
 § 13 gestrichen durch § 53 Ziff. 16 des Organisationsgesetzes vom 22. 4. 1976,
 § 14 durch G vom 15. 9. 1977.
 
 5
-1. 1. 2007 75
+1. 1. 2011 86
 
 212.400
 
@@ -283,8 +280,11 @@ Kommt vor dem Präsidenten des Jugendrates keine Einigung zustande, so hat die V
 
 14)
 
-§ 18: Siehe Fussnote 1.
-§ 19 samt Titel in der Fassung des G vom 15. 9. 1977. Abs. 2: Siehe auch Fussnote 2.
+§ 18: Dieses Gesetz ist aufgehoben. Massgebend sind jetzt die JStPO vom 20. 3.
+2009 (SR 311.1) und das EG JStPO vom 13. 10. 2010 (SG 257.500).
+§ 19 samt Titel in der Fassung des G vom 15. 9. 1977. Abs. 2: Begriffe «elterliche
+und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn.
+II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
 16)
 § 19 Abs. 3: Zuständigkeit jetzt beim Erziehungsdepartement.
 15)
@@ -338,7 +338,7 @@ Jetzt: StGB 93ter Abs. 2.
 19)
 
 7
-1. 1. 2007 75
+1. 1. 2011 86
 
 212.400
 
@@ -371,19 +371,15 @@ iii. vorbereitung von verfügungen
 § 26.23) Erhält das Jugendamt durch Anzeige oder durch eigene
 Wahrnehmung Kenntnis von der Schutzbedürftigkeit eines Unmündigen oder von pflichtwidrigem Verhalten eines Inhabers der elterlichen
 Sorge, so untersucht es den Sachverhalt.
-2. Wahrung des Verfahrenszwecks
-§ 27. Bei allen Anordnungen ist darauf zu achten, dass durch die Art
-ihrer Vorbereitung und Durchführung die angestrebte erzieherische
-Einwirkung auf den beteiligten Unmündigen nicht unnötig beeinträchtigt wird.
-2
-Schriftstücke für Kinder sind in der Regel an den Inhaber der elterlichen Sorge oder Pfleger zu richten.24)
+
 22)
 
-§ 24 in der Fassung des G vom 15. 9. 1977. Abs. 1: Siehe auch Fussnote 2.
-§ 26: Siehe Fussnote 2.
-24)
-§ 27 Abs. 2: Siehe Fussnote 2.
+§ 24 in der Fassung des G vom 15. 9. 1977. Abs. 1: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des
+GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
 23)
+§ 26: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der
+elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
 
 8
 
@@ -391,6 +387,12 @@ Vormundschaftsbehörde und Jugendschutz: G
 
 212.400
 
+2. Wahrung des Verfahrenszwecks
+§ 27. Bei allen Anordnungen ist darauf zu achten, dass durch die Art
+ihrer Vorbereitung und Durchführung die angestrebte erzieherische
+Einwirkung auf den beteiligten Unmündigen nicht unnötig beeinträchtigt wird.
+2
+Schriftstücke für Kinder sind in der Regel an den Inhaber der elterlichen Sorge oder Pfleger zu richten.24)
 3. Umfang der Untersuchung
 § 28.25) Besteht Grund zu der Annahme, es könnte eine Versorgung
 nötig sein, so haben die Erhebungen ausser dem Verhalten des Inhabers der elterlichen Sorge und des Unmündigen auch dessen Lebensverhältnisse und den körperlichen und geistigen Zustand des Unmündigen festzustellen.
@@ -411,6 +413,28 @@ Vorladungen, durch die eine Person zum Erscheinen verpflichtet
 werden soll, haben den Vorschriften der Strafprozessordnung zu entsprechen; wenn die an den Inhaber der elterlichen Sorge gerichtete
 Vorladung ihn ausdrücklich verpflichtet hat, für das Erscheinen des
 Unmündigen zu sorgen, so ist er für dessen Ausbleiben verantwortlich.26)
+24)
+
+§ 27 Abs. 2: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in
+«elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber
+der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
+25)
+§ 28: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen
+Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+26)
+§ 29 Abs. 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in
+«elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber
+der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
+
+9
+1. 1. 2011 86
+
+212.400
+
+Personen- und Familienrecht
+
 5. Rechtshilfe der Polizei
 a) Zulässigkeit
 § 30. Das Jugendamt kann die Rechtshilfe der Polizei in Anspruch
@@ -423,20 +447,6 @@ ist.
 4. Für die Vorführung vorgeladener Erwachsener.
 5. Für die Durchführung vorsorglicher Verfügungen unter der in
 Ziff. 2 bezeichneten Voraussetzung.
-
-25)
-26)
-
-§ 28: Siehe Fussnote 2.
-§ 29 Abs. 3: Siehe Fussnote 2.
-
-9
-1. 1. 2007 75
-
-212.400
-
-Personen- und Familienrecht
-
 b) Durchführung
 § 31.27) Kinder und Jugendliche, welche die Polizei im Interesse des
 Jugendschutzverfahrens angehalten hat, sind unverzüglich dem Jugendamt, ausserhalb der Dienstzeit einer der für ihre Aufnahme bestimmten Anstalten zuzuführen, wenn nicht Zuführung an den Inhaber
@@ -452,6 +462,23 @@ Es hat darüber den Inhaber der elterlichen Sorge anzuhören, wenn
 dieser im Kanton anwesend ist und wenn nicht Gefahr im Verzug ist.
 Die Verfügung ist dem Inhaber der elterlichen Sorge schriftlich mitzuteilen, ebenso dem betroffenen Unmündigen, wenn er kein Kind mehr
 ist.28)
+
+27)
+
+§ 31: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen
+Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+28)
+§ 32 Abs. 2: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in
+«elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber
+der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
+
+10
+
+Vormundschaftsbehörde und Jugendschutz: G
+
+212.400
+
 b) Vorsorgliche Wegnahme
 § 33.29) Ein Unmündiger ist zu seinem Schutz vorsorglich in einer Anstalt oder Familie unterzubringen:
 1. wenn er obdachlos oder bei seinen Eltern oder Pflegern in seinem
@@ -463,21 +490,6 @@ in der Regel im Kanton untergebracht werden.
 2
 Der Ort der Unterbringung ist dem Inhaber der elterlichen Sorge
 mitzuteilen, wenn dies nicht mit dem Zweck der Verfügung unvereinbar ist.
-
-27)
-
-§ 31: Siehe Fussnote 2.
-§ 32 Abs. 2: Siehe Fussnote 2.
-29)
-§ 33: Siehe Fussnote 2.
-28)
-
-10
-
-Vormundschaftsbehörde und Jugendschutz: G
-
-212.400
-
 iv. abschluss des verfahrens
 1. Einstellung
 § 34.30) Hält das Jugendamt ein Einschreiten aufgrund des Zivilgesetzbuches oder der Versorgungsgesetze nicht für gerechtfertigt, so
@@ -490,6 +502,24 @@ Die Amtsordnung bezeichnet die Fälle, in denen die Einstellungsverfügung einer
 Von der Einstellung ist dem Inhaber der elterlichen Sorge und einem
 jugendlichen Unmündigen Kenntnis zu geben, wenn sie einvernommen worden sind; den Personen, die ein Einschreiten veranlasst haben,
 ist davon Mitteilung zu machen, wenn nicht besondere Gründe dagegen sprechen.
+
+29)
+
+§ 33: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen
+Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+30)
+§ 34 Abs. 1 und 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und
+«Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber
+der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
+
+11
+1. 1. 2011 86
+
+212.400
+
+Personen- und Familienrecht
+
 2. Schutzverfügung des Jugendamtes
 § 35. Erweist sich eine Verfügung als geboten, die nicht dem Jugendrat vorbehalten ist, so trifft sie das Jugendamt.
 2
@@ -510,28 +540,27 @@ b) Notwendigkeit einer Hauptverhandlung
 § 37.33) Der Jugendrat hält eine mündliche Hauptverhandlung ab,
 wenn es der Inhaber der elterlichen Sorge oder der zu versorgende Jugendliche verlangen, oder wenn das Jugendamt es beantragt, oder er
 selbst es beschliesst.
-30)
-
-§ 34 Abs. 1 und 3: Siehe Fussnote 2.
-§ 35 Abs. 2: Art. 307 ZGB gemäss G vom 15. 9. 1977.
-32)
-§ 36 in der Fassung des G vom 15. 6. 1967. Abs. 1: Siehe Fussnote 2.
-33)
-§ 37 in der Fassung des G vom 15. 6. 1967. Abs. 1: Siehe Fussnote 2.
-31)
-
-11
-1. 1. 2007 75
-
-212.400
-
-Personen- und Familienrecht
-
 2
-
 In diesen Fällen hat der Jugendratspräsident von der Einreichung des
 Antrages bis zur Rechtskraft des Entscheides die in den §§ 29–33 dieses
 Gesetzes vorgesehenen Befugnisse.
+
+31)
+
+§ 35 Abs. 2: Art. 307 ZGB gemäss G vom 15. 9. 1977.
+§ 36 in der Fassung des G vom 15. 6. 1967. Abs. 1: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des
+GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+33)
+§ 37 in der Fassung des G vom 15. 6. 1967. Abs. 1: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des
+GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+32)
+
+12
+
+Vormundschaftsbehörde und Jugendschutz: G
+
+212.400
+
 c) Vorbereitung der Hauptverhandlung
 § 38.34) Der Präsident bereitet die Hauptverhandlung vor. Er bestimmt die Beweiserhebungen, die in der Hauptverhandlung vorzunehmen sind, und kann die antragstellenden Behörden mit ergänzenden
 Erhebungen beauftragen oder sie selbst vornehmen.
@@ -557,30 +586,33 @@ Versorgung beschlossen wird.
 Werden in der Verhandlung Beweise über das Verhalten des Inhabers der elterlichen Sorge oder des Unmündigen erhoben, so ist den
 Beteiligten Gelegenheit zur Äusserung über das Beweisergebnis zu
 geben.
+
+34)
+
+§ 38 in der Fassung des G vom 15. 6. 1967. Abs. 2 und 3: Begriffe «elterliche und
+vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche
+Sorge», «elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in
+«elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3.,
+des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+35)
+§ 39 Abs. 1 und 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und
+«Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber
+der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam
+seit 1. 1. 2000).
+
+13
+1. 1. 2011 86
+
+212.400
+
+Personen- und Familienrecht
+
 e) Öffentlichkeit
 § 40. Die Verhandlungen des Jugendrates sind nicht öffentlich, doch
 findet § 27 Abs. 1 des Gesetzes über die Jugendstrafrechtspflege36) Anwendung.
 2
 Der Jugendanwalt kann zur Verhandlung und zur Beratung beigezogen werden; in der Beratung sind ferner die an der Verhandlung beteiligten Fürsorger anzuhören, deren Beiziehung der Vorsteher des
 Amtes oder der Präsident als geboten erachtet.37)
-34)
-
-§ 38 in der Fassung des G vom 15. 6. 1967. Abs. 2 und 3: Siehe Fussnote 2.
-§ 39 Abs. 1 und 3: Siehe Fussnote 2.
-§ 40 Abs. 1: Das hier zitierte Jugendstrafrechtspflegegesetz vom 30. 10. 1941 ist
-aufgehoben. Massgebend ist jetzt die Jugendstrafprozessordnung vom 15. 11.
-2006 (SG 257.500).
-37)
-§ 40 Abs. 2 in der Fassung des G vom 15. 6. 1967.
-35)
-36)
-
-12
-
-Vormundschaftsbehörde und Jugendschutz: G
-
-212.400
-
 f) Entscheidung
 § 41. Hält der Jugendrat eine Versorgung nicht für geboten, so kann
 er eine Verfügung nach § 35 treffen. Er kann eine Versorgung auch bedingt verhängen und den Vollzug davon abhängig machen, dass sich der
@@ -596,6 +628,30 @@ B. Unterstützung des Inhabers der elterlichen Sorge38)
 Unmündigen für erforderlich hält, kann das Jugendamt um Anordnung
 der geeigneten Massnahmen ersuchen. Das Jugendamt prüft den Sachverhalt und hört den Unmündigen an. Es kann gegen Jugendliche Einschliessung bis auf 7 Tage, gegen Kinder Arrest verhängen; Arrest ist in
 der Schule oder in einer Erziehungsanstalt zu vollziehen.
+
+36)
+
+§ 40 Abs. 1: Das hier zitierte Jugendstrafrechtspflegegesetz vom 30. 10. 1941 ist
+aufgehoben. Massgebend sind jetzt die JStPO vom 20. 3. 2009 (SR 311.1) und
+das EG JStPO vom 13. 10. 2010 (SG 257.500).
+37)
+§ 40 Abs. 2 in der Fassung des G vom 15. 6. 1967.
+38)
+Überschrift Abschn. B.: Begriffe «elterliche und vormundschaftliche Gewalt»
+geändert in «elterliche und vormundschaftliche Sorge», «elterliche Gewalt»
+und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999
+(wirksam seit 1. 1. 2000).
+39)
+§ 42 in der Fassung des G vom 15. 9. 1977. Begriffe «elterliche und vormundschaftliche Gewalt» geändert in «elterliche und vormundschaftliche Sorge»,
+«elterliche Gewalt» und «Inhaber der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB
+vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+
+14
+
+Vormundschaftsbehörde und Jugendschutz: G
+
+212.400
+
 2. Beihilfe zur elterlichen Versorgung
 § 43. Eltern, die ihr Kind für versorgungsbedürftig erachten, können
 das Jugendamt um dessen Unterbringung in einer Familie oder Anstalt
@@ -610,20 +666,6 @@ zu vermitteln und kann nach § 19 Staatsbeiträge gewähren.
 3
 Erweist sich das Verhalten der Eltern bei der Untersuchung oder später als pflichtwidrig, so schliesst ihr Antrag auf Beihilfe zur Versorgung
 ein amtliches Einschreiten nicht aus.
-
-38)
-39)
-
-Überschrift Abschn. B.: Siehe Fussnote 2.
-§ 42 in der Fassung des G vom 15. 9. 1977. Siehe auch Fussnote 2.
-
-13
-1. 1. 2007 75
-
-212.400
-
-Personen- und Familienrecht
-
 3. Versorgung durch den Vormund
 § 44. Über Anträge eines Vormundes, ein unmündiges Mündel in
 einer Anstalt unterzubringen, entscheidet das Jugendamt.
@@ -649,6 +691,19 @@ Gegen andere vorsorgliche Verfügungen kann ein Rekurs beim zuständigen Departe
 zuständigen Departementes kann ein Rekurs beim Verwaltungsgericht
 erhoben werden.
 §§ 46, 47.41)
+40)
+
+§ 45: Titel und Text in der Fassung von Abschn. II des GRB vom 20. 11. 1996
+(Änderung des Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
+41)
+§§ 46, 47 (samt Überschriften vor § 46) gestrichen durch § 53 Ziff. 16 des Organisationsgesetzes vom 22. 4. 1976.
+
+15
+1. 1. 2011 86
+
+212.400
+
+Personen- und Familienrecht
 
 D. Vollzug der Entscheidungen
 
@@ -658,20 +713,6 @@ und seine eigenen Verfügungen. Bei Versorgungen bestimmt der Jugendrat die Fris
 Zeit der Entscheidung noch keine Unterkunft bereit ist. Kann die Frist
 nicht eingehalten werden, so ist dem Jugendrate zu berichten. Für die
 Inanspruchnahme polizeilicher Hilfe gilt § 30.
-
-40)
-
-§ 45: Titel und Text in der Fassung von Abschn. II des GRB vom 20. 11. 1996
-(Änderung des Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
-41)
-§§ 46, 47 (samt Überschriften vor § 46) gestrichen durch § 53 Ziff. 16 des Organisationsgesetzes vom 22. 4. 1976.
-
-14
-
-Vormundschaftsbehörde und Jugendschutz: G
-
-212.400
-
 2. Vollzugs-Entscheidungen des Jugendrates
 § 49. Dem Jugendrat ist die Entscheidung darüber vorbehalten:
 a) ob eine von ihm getroffene Verfügung durch eine andere zu ersetzen oder eine von ihm bedingt verhängte Massnahme zu vollziehen sei;
@@ -690,13 +731,15 @@ Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 tritt sofort in Wirksamkeit.
 
 42)
-43)
 
-§ 49 Abs. 3: Siehe Fussnote 2.
+§ 49 Abs. 3: Begriffe «elterliche und vormundschaftliche Gewalt» geändert in
+«elterliche und vormundschaftliche Sorge», «elterliche Gewalt» und «Inhaber
+der elterlichen Gewalt» geändert in «elterliche Sorge» und «Inhaber der elterlichen Sorge» durch Abschn. II, 3., des GRB vom 8. 12. 1999 (wirksam seit 1. 1.
+2000).
+43)
 §§ 50–52: Der ursprüngliche § 50 (= Abschn. 3) aufgehoben durch G vom 15. 9.
 1977; dadurch wurde der frühere vierte Abschn. (§§ 51–53) zum dritten
 (§§ 50–52). Die §§ 50–52 enthalten hier nicht abgedruckte, sondern an Ort und
 Stelle eingefügte Änderungen anderer Erlasse.
 
-15
-1. 1. 2007 75
+16
