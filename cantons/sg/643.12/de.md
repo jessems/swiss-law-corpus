@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.12"
 title: "Verordnung über die Tiergesundheit"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78314/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/78316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15712"
 format: "pdf"
 ---
@@ -347,11 +347,13 @@ Tierhalter
 Art. 33.48
 1
 Der Tierhalter trägt:
-a) die Kosten für Impfstoffe und Medikamente sowie für deren
-Verabreichung, wenn die Impfung oder Behandlung nicht durch das Amt
-für Gesundheits- und Verbraucherschutz angeordnet wurde;
+a) die Kosten der Vorbeugungs- oder Bekämpfungsmassnahmen bei
+Tierseuchen, die weder die öffentliche Gesundheit gefährden noch das
+öffentliche Leben beeinträchtigen. Das Gesundheitsdepartement kann in
+besonderen Fällen die Übernahme solcher Kosten aus der Tierseuchenund Fleischhygienekasse beschliessen; es regelt die Kostenverteilung und
+den Einzug der Tierhalterbeiträge;
 b) Erwerbseinbussen einschliesslich des Nutzausfalls, unter Vorbehalt von
-Beiträgen nach Art. 17 lit. c des Veterinärgesetzes vom 15. Juni 197149;
+Beiträgen nach Art. 17 Bst. c des Veterinärgesetzes vom 15. Juni 197149;
 c) Material- und Futterverluste infolge von Reinigungen und Desinfektionen;
 d) die Entschädigung für Verrichtungen des Amtstierarztes im
 Zusammenhang mit Import und Export von Tieren.
@@ -365,6 +367,7 @@ b) die Entschädigung der Begleiter und der Gehilfen des Amts-, des
 Kontrolltierarztes und des Bieneninspektors;
 c) die Kosten der Veröffentlichung seuchenpolizeilicher Massnahmen im
 amtlichen Publikationsorgan der politischen Gemeinde;
+
 d) die Kosten für das Hilfspersonal bei allen Bekämpfungsmassnahmen
 einschliesslich Reinigung und Desinfektion, soweit diese nicht dem
 Tierhalter obliegen.
@@ -384,16 +387,14 @@ Die politische Gemeinde zählt jährlich die Nutztiere, für die jährliche
 Beiträge zu entrichten sind.
 Bemessung der jährlichen Beiträge der politischen Gemeinde
 Art. 37.
-1
-Die Zahl der Einwohner einer politischen Gemeinde wird nach der
+1 Die Zahl der Einwohner einer politischen Gemeinde wird nach der
 ständigen Bevölkerung bemessen. Grundlage ist die eidgenössische Statistik
 des jährlichen Bevölkerungsstandes50.
 2 Die Zahl der Grossvieheinheiten wird anhand der jährlichen Nutztierzählung
 ermittelt.
 Einzug der jährlichen Beiträge
 Art. 38.51
-1
-Das Amt für Gesundheits- und Verbraucherschutz erhebt beim
+1 Das Amt für Gesundheits- und Verbraucherschutz erhebt beim
 Nutztierhalter und bei der politischen Gemeinde die jährlichen Beiträge an
 die Tierseuchen- und Fleischhygienekasse. Im Einverständnis mit dem
 Nutztierhalter werden die jährlichen Beiträge von den landwirtschaftlichen
@@ -408,11 +409,13 @@ Art. 39.
 1 Die Tierseuchenverordnung vom 21. Dezember 1971 52 wird aufgehoben.
 Vollzugsbeginn
 Art. 40.
-1 Diese Verordnung wird ab 1. Mai 2001 angewendet.
+1
+Diese Verordnung wird ab 1. Mai 2001 angewendet.
 
 1 nGS 36-42. In Vollzug ab 1. Mai 2001.Geändert durch Nachtrag vom
 20. Dezember 2005, nGS 41-14; Abschnitt II Ziff. 29 des VI. Nachtrags zum
-GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); II. Nachtrag vom
+16. Dezember 2008, nGS 44-19.
 2 SR 916.4.
 3 sGS 643.1.
 4 sGS 951.1.
@@ -432,12 +435,12 @@ GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 18 Geändert durch VI. Nachtrag zum GeschR.
 19 Geändert durch VI. Nachtrag zum GeschR.
 20 SR 916.4.
+
 21 Eingefügt durch Nachtrag.
 22 Art. 16 der eidg Tierseuchenverordnung vom 27. Juni 1995, SR 916.401.
 23 Geändert durch VI. Nachtrag zum GeschR.
 24 Eingefügt durch Nachtrag.
 25 sGS 456.1.
-
 26 Geändert durch VI. Nachtrag zum GeschR.
 27 Geändert durch VI. Nachtrag zum GeschR.
 28 SR 916.4.
@@ -460,7 +463,7 @@ GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 45 sGS 643.1.
 46 SR 916.4.
 47 Geändert durch VI. Nachtrag zum GeschR.
-48 Geändert durch VI. Nachtrag zum GeschR.
+48 Geändert durch II. Nachtrag.
 49 sGS 643.1.
 50 Bundesstatistikgesetz vom 9. Oktober 1992, SR 431.01, und Anhang 1
 der eidgV über die Durchführung von statistischen Erhebungen des Bundes
