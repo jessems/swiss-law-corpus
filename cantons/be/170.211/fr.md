@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130823/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130832/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -158,7 +158,7 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Annexe 1
-ad articles 4 et 5
+aux articles 4 et 5
 Périmètres des conférences régionales
 1. Conférence régionale de Biel/Bienne-Seeland-Jura bernois
 Périmètre
@@ -431,7 +431,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 8. Bollodingen
 
-35. Röthenbach bei Herzogenbuchsee
+35. ... [Abrogé le 15. 10. 2008]
 
 9. Busswil bei Melchnau
 
@@ -487,7 +487,7 @@ Communes de la conférence régionale de la Haute-Argovie
 
 22. Lotzwil
 
-49. Wanzwil
+49. ... [Abrogé le 15. 10. 2008]
 
 23. Madiswil
 
@@ -506,13 +506,12 @@ Communes de la conférence régionale de la Haute-Argovie
 53. Wyssachen
 
 27. Oberbipp
-
 3. Conférence régionale de l’Emmental
 Périmètre
 La conférence régionale de l’Emmental englobe le territoire de l’arrondissement administratif de
 l’Emmental (faisant partie de la région administrative de l’Emmental-Haute-Argovie) qui comprend les
-
 communes énumérées ci-dessous.
+
 Communes de la conférence régionale de l’Emmental
 1. Aefligen
 
@@ -717,7 +716,7 @@ Communes de la conférence régionale de Berne-Mittelland
 
 29. Grosshöchstetten
 
-80. Rüti bei Riggisberg
+80. ... [Abrogé le 15. 10. 2008]
 
 30. Guggisberg
 
@@ -805,8 +804,8 @@ Communes de la conférence régionale de Berne-Mittelland
 
 51. Lohnstorf
 5. Conférence régionale de Thoune-Oberland occidental
-
 Périmètre
+
 La conférence régionale de Thoune-Oberland occidental englobe le territoire des arrondissements
 administratifs de Thoune, de Frutigen- Bas-Simmental et du Haut-Simmental-Gessenay (faisant partie de
 la région administrative de l’Oberland) qui comprennent les communes énumérées ci-dessous.
@@ -1374,3 +1373,7 @@ sur un règlement
 Appendice
 24.10.2007 O
 ROB 07–119; en vigueur dès le 1. 1. 2008
+Modification
+15.10.2008 O
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009
