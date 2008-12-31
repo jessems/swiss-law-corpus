@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.65"
 title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "2008-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb9591d4-4d52-410f-9573-e4847fa78b6c/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/850d4a2b-8eee-46b4-99ec-e186e3ed375e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
 format: "portal-html"
 ---
@@ -356,9 +356,11 @@ publier ou communiquer à des tiers la décision ou la rectification.
 
 ###### Art. 31 Recours[^9] – a) En général
 
-<sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal administratif, dans un délai de vingt jours dès la notification de la décision. Passé ce délai, la décision devient définitive.
+<sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
 
-###### Art. 32 b) Recours au Préposé et conciliation[^10]
+<sup>2</sup> Au surplus, la loi sur la procédure administrative[^10] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+
+###### Art. 32 b) Recours au Préposé et conciliation[^11]
 
 <sup>1</sup> Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
 
@@ -368,15 +370,15 @@ publier ou communiquer à des tiers la décision ou la rectification.
 
 <sup>4</sup> En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie au responsable du traitement et à l'intéressé.
 
-<sup>5</sup> L'intéressé peut recourir au Tribunal administratif dans un délai de 20 jours dès la notification.
+<sup>5</sup> L'intéressé peut recourir au Tribunal cantonal dans un délai de 20 jours dès la notification.
 
-###### Art. 33 Gratuité[^11]
+###### Art. 33 Gratuité[^12]
 
 <sup>1</sup> La procédure est gratuite.
 
 <sup>2</sup> Un émolument peut être perçu en cas de demande abusive.
 
-<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments.
+<sup>3</sup> …
 
 # Chapitre VIII Préposé cantonal à la protection des données et à l'information
 
@@ -386,7 +388,7 @@ publier ou communiquer à des tiers la décision ou la rectification.
 
 <sup>2</sup> Son mandat est renouvelable.
 
-###### Art. 35 Statut et rattachement[^12]
+###### Art. 35 Statut et rattachement[^13]
 
 <sup>1</sup> Le Préposé exerce son activité de manière indépendante.
 
@@ -394,7 +396,7 @@ publier ou communiquer à des tiers la décision ou la rectification.
 
 <sup>3</sup> Le Préposé est tenu au secret de fonction.
 
-###### Art. 36 Tâches[^13] – 1. Surveillance
+###### Art. 36 Tâches[^14] – 1. Surveillance
 
 <sup>1</sup> Le Préposé surveille l'application des prescriptions relatives à la protection des données.
 
@@ -406,7 +408,7 @@ publier ou communiquer à des tiers la décision ou la rectification.
 
 <sup>5</sup> Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que contre la décision rendue par l'autorité compétente (article 30). La loi sur la juridiction et la procédure administratives est applicable.
 
-###### Art. 37 2. Autres tâches[^14]
+###### Art. 37 2. Autres tâches[^15]
 
 <sup>1</sup> Outre la surveillance mentionnée ci-dessus, le Préposé :
 
@@ -446,7 +448,7 @@ demander au responsable du traitement de restreindre ou cesser immédiatement, d
 
 <sup>3</sup> Les tiers sont également tenus de fournir les renseignements requis par le Préposé.
 
-###### Art. 40 Rapport[^15]
+###### Art. 40 Rapport[^16]
 
 <sup>1</sup> Le Préposé établit chaque année un rapport d'activité.
 
@@ -454,9 +456,9 @@ demander au responsable du traitement de restreindre ou cesser immédiatement, d
 
 <sup>3</sup> Le Préposé peut établir, en tout temps, un rapport spécial, d'office ou sur demande du Grand Conseil ou du Conseil d'Etat.
 
-# Chapitre IX Dispositions pénales[^16]
+# Chapitre IX Dispositions pénales[^17]
 
-###### Art. 41 Violation du devoir de discrétion[^17]
+###### Art. 41 Violation du devoir de discrétion[^18]
 
 <sup>1</sup> Toute personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles qui ont été portées à sa connaissance dans l'exercice de sa fonction, sera punie d'une amende.
 
@@ -468,13 +470,13 @@ demander au responsable du traitement de restreindre ou cesser immédiatement, d
 
 # Chapitre X Dispositions transitoires et finales
 
-###### Art. 42 Adaptation à la loi[^18]
+###### Art. 42 Adaptation à la loi[^19]
 
 <sup>1</sup> Tout traitement des données doit se conformer à la présente loi, notamment en matière de légalité, dans les cinq ans suivant son entrée en vigueur.
 
 <sup>2</sup> Tout système de vidéosurveillance existant doit se conformer aux articles 22 et 23 de la présente loi dans un délai de trois ans suivant son entrée en vigueur.
 
-###### Art. 43 Registre des fichiers[^19]
+###### Art. 43 Registre des fichiers[^20]
 
 <sup>1</sup> Dans l'année qui suit l'entrée en vigueur de la présente loi, les responsables du traitement annoncent les fichiers au Préposé.
 
@@ -497,17 +499,17 @@ demander au responsable du traitement de restreindre ou cesser immédiatement, d
 [^7]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Modification Al. t; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
 [^8]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^9]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
-[^10]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 5; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^11]: Historique: Modif. 3 du 28.10.2008 (Introduction Art. 31, Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 3; entrée en vigueur au 01.01.2009)
-[^12]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 1 f; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^16]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
-[^17]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
-[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
-[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018; Abrogation Art. 43; entrée en vigueur au 01.10.2018)
-[^20]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
-[^21]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^10]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^11]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 5; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^12]: Historique: Modif. 3 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
+[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 1 f; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^16]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Modification Al. 2; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^17]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
+[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018)
+[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
+[^20]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 3, Al. 2cbis, 3c; entrée en vigueur au 01.10.2018; Introduction Art. 21a; entrée en vigueur au 01.10.2018; Introduction Art. 22, Al. 1bis; entrée en vigueur au 01.10.2018; Introduction Art. 22a; entrée en vigueur au 01.10.2018; Introduction Art. 22b; entrée en vigueur au 01.10.2018; Introduction Art. 22c; entrée en vigueur au 01.10.2018; Introduction Art. 23a; entrée en vigueur au 01.10.2018; Introduction Art. 23b; entrée en vigueur au 01.10.2018; Introduction Art. 23c; entrée en vigueur au 01.10.2018; Introduction Art. 23d; entrée en vigueur au 01.10.2018; Introduction Art. 23e; entrée en vigueur au 01.10.2018; Introduction Art. 23f; entrée en vigueur au 01.10.2018; Introduction Art. 23g; entrée en vigueur au 01.10.2018; Introduction Art. 23h; entrée en vigueur au 01.10.2018; Introduction Art. 26a; entrée en vigueur au 01.10.2018; Introduction Art. 36, Al. 6; entrée en vigueur au 01.10.2018; Introduction Art. 41, Al. 3bis; entrée en vigueur au 01.10.2018; Introduction Art. 42, Al. 3,4; entrée en vigueur au 01.10.2018; Abrogation Art. 43; entrée en vigueur au 01.10.2018)
+[^21]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
 [^22]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^23]: Correspond à l'article 2 de la loi modifiante du 05.06.2018
