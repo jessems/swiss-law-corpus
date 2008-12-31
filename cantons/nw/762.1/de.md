@@ -1,18 +1,20 @@
 ---
 jurisdiction: "NW"
 number: "762.1"
-title: "Gesetz über die Familienzulagen"
+title: "Einführungsgesetz zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63972/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/63974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12227"
 format: "pdf"
 ---
 
-762.1 Gesetz über die Familienzulagen (Familienzulagengesetz)
-vom 13. März 2002 1
+762.1 Einführungsgesetz zum Gesetz über die Familienzulagen (Kantonales
+Familienzulagengesetz, kFamZG)
+vom 25. Juni 2008 1
 Der Landrat von Nidwalden,
-gestützt auf Art. 26, 29 und 60 der Kantonsverfassung,
+gestützt auf Art. 26, 29 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 24. März 2006 über die
+Familienzulagen (Familienzulagengesetz, FamZG) 2 ,
 beschliesst:
 I.
 
@@ -20,246 +22,162 @@ ALLGEMEINE BESTIMMUNGEN
 
 Art. 1
 
-Zweck
+Gegenstand
 
-Dieses Gesetz bezweckt, die finanzielle Belastung der Familie durch Kinder mit Zulagen teilweise auszugleichen.
-Art. 2
-
-Zulagearten
-
-Die Familienzulagen nach diesem Gesetz umfassen:
-1.
-
-die Kinderzulagen;
-
-2.
-
-die Ausbildungszulagen.
-
-Art. 3
-
-Kinderzulagen
-
-Die Kinderzulagen werden vom Beginn des Geburtsmonats des Kindes an bis zum Ende des Monats ausgerichtet, in
-dem das Kind das 16. Altersjahr vollendet.
-Art. 4
-
-Ausbildungszulagen
-
-1 Die Ausbildungszulagen werden an Kinder von dem Monat an ausgerichtet, welcher der Vollendung des 16.
-Altersjahr folgt, bis zum Ende des Monats, in dem die Ausbildung abgeschlossen wird, längstens jedoch bis zum Ende
-des Monats, in dem das 25. Altersjahr vollendet wird.
-2 Es besteht kein Anspruch, wenn das Erwerbseinkommen der in der Ausbildung stehenden Kinder einen bestimmten
-Betrag übersteigt.
-3 Der Regierungsrat legt die Einkommensgrenze während der Ausbildung fest und bestimmt, was als Ausbildung gilt.
-Er legt die Altersgrenze für die Auszahlung von Ausbildungszulagen fest, für Kinder, die wegen Krankheit oder Invalidität
-erwerbsunfähig sind.
-
-Art. 5
-
-Zulagenberechtigung
-
-1 Die nach diesem Gesetz anspruchsberechtigten Personen erhalten Zulagen für:
+1 Die Gewährung von Familienzulagen richtet sich nach der Bundesgesetzgebung und den Bestimmungen dieses
+Gesetzes.
+2 Dieses Gesetz regelt:
 
 1.
 
-ihre Kinder;
+die Arten und die Höhe der Familienzulagen;
 
 2.
 
-Stief- und Pflegekinder;
+die freiwillige Unterstellung der Selbständigerwerbenden;
 
 3.
 
-Geschwister und Enkelkinder, für deren Unterhalt sie überwiegend aufkommen.
+die Zuständigkeiten und die Organisation;
 
-2 Für Kinder, die keinen Wohnsitz oder keinen gewöhnlichen Aufenthalt in der Schweiz, dem Fürstentum Liechtenstein
-oder in einem Mitgliedstaat der europäischen Union haben, wird die Hälfte der Zulagen ausgerichtet.
+4.
 
-Art. 6
+die Finanzierung und den Lastenausgleich.
 
-Höhe der Familienzulagen 19
+Art. 2
 
-1 Die Kinderzulage beträgt monatlich Fr. 220.–.
-2 Die Ausbildungszulage beträgt monatlich Fr. 250.–.
+Mitwirkung und Amtshilfe
 
-Art. 7
+1 Die diesem Gesetz unterstellten Personen, die Anspruchsberechtigten, die Verwaltungs- und Rechtspflegeorgane,
+insbesondere die zuständigen Steuerbehörden und AHV-Zweigstellen, sind verpflichtet, den zuständigen Organen
+kostenlos die für den Vollzug dieses Gesetzes erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen
+einzureichen. Daten können den zuständigen Organen elektronisch zur Verfügung gestellt werden oder von diesen bei
+der Inhaberin oder dem Inhaber der Datensammlung abgerufen werden.
+2 Die Ausbildungs- und Lehrstätten sowie die Schulen haben den Familienausgleichskassen auf Anfrage hin
+unentgeltlich Auskünfte zu erteilen über die Art und Dauer der Ausbildung von zulagenberechtigenden Personen.
 
-Zusammentreffen mehrerer Ansprüche
+Art. 3
 
-1 Für das gleiche Kind darf nur eine Zulage bezogen werden.
-2 Der Regierungsrat regelt die Anspruchskonkurrenz:
+Schweigepflicht
 
-1.
-
-bei Ansprüchen auf Leistungen verschiedener Zulagenordnungen;
-
-2.
-
-wenn zwei oder mehrere Personen Anspruch auf gleichartige Familienzulagen haben.
-
-Art. 8
-
-Teilzulagen
-
-Bestehen Ansprüche auf Teilzulagen auf Grund einer eidgenössischen oder einer anderen kantonalen
-Familienzulagenordnung, einer gleichartigen ausländischen Regelung oder aufgrund des Bundesgesetzes über die
-obligatorische Arbeitslosenversicherung und Insolvenzentschädigung 2 , bestimmt der Regierungsrat durch Verordnung,
-ob und wie die Differenz zwischen diesen Teilzulagen und den Zulagen nach diesem Gesetz ausgerichtet wird.
-Art. 9
-
-Anmeldung und Auszahlung
-
-1 Die anspruchsberechtigte Person hat den Anspruch auf Familienzulagen bei der zuständigen
-Familienausgleichskasse geltend zu machen.
-2 Die Familienausgleichskassen zahlen die Zulagen aus. Zulagen an Arbeitnehmerinnen und Arbeitnehmer werden
-nach den Weisungen der zuständigen Familienausgleichskasse durch die Arbeitgeberinnen und Arbeitgeber ausbezahlt.
-3 Der Regierungsrat kann die Art und Weise der Anmeldung und der Auszahlung festlegen.
-4 Bietet die anspruchsberechtigte Person keine Gewähr für eine zweckmässige Verwendung der Familienzulagen,
-kann die Ausrichtung an jene Person, Amtsstelle oder Anstalt erfolgen, die für das Kind sorgt.
-
-Art. 10
-
-Verrechnung und Verwirkung
-
-1 Nach diesem Gesetz oder nach Bundesrecht geschuldete Sozialversicherungsbeiträge können mit Leistungen aus
-diesem Gesetz verrechnet werden.
-2 Nicht bezogene Zulagen können für die letzten 24 Monate vor der Geltendmachung des Anspruchs nachgefordert
-werden.
+1 Die mit dem Vollzug dieses Gesetzes beauftragten Personen sind zur Verschwiegenheit verpflichtet.
+2 Die Familienausgleichskassen sind befugt, den Steuerbehörden im Einzelfall Auskunft über Beiträge und Leistungen
+zu erteilen.
 
 II.
 
-FAMILIENZULAGEN FÜR ARBEITNEHMERINNEN UND ARBEITNEHMER
+UNTERSTELLUNG UND KASSENZUGEHÖRIGKEIT
 
-Art. 11
+Art. 4
 
 Unterstellung
 
-1 Natürliche und juristische Personen, die als Arbeitgeberin oder Arbeitgeber ihren Sitz, eine Zweigniederlassung oder
-eine Betriebsstätte im Kanton haben, unterstehen diesem Gesetz für alle von ihnen dort beschäftigten
-Arbeitnehmerinnen und Arbeitnehmer.
-2 Die Begriffe Arbeitgeberin oder Arbeitgeber beziehungsweise Arbeitnehmerin oder Arbeitnehmer richten sich nach
-dem Bundesgesetz über die Alters- und Hinterlassenenversicherung 3 .
+1 Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
+2 Die Familienausgleichskasse Nidwalden kann mit anderen Kantonen oder ausserkantonalen
+Familienausgleichskassen für die Unterstellung von Zweigniederlassungen abweichende Regelungen vereinbaren.
 
-Art. 12
+Art. 5
 
-Ausnahmen von der Unterstellung
+Selbständigerwerbende
 
-Dem Gesetz nicht unterstellt sind:
+1 Personen, die nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) 3 als
+hauptberuflich Selbständigerwerbende gelten und deren Wohn- und Geschäftssitz sich im Kanton Nidwalden befindet,
+können sich freiwillig diesem Gesetz unterstellen lassen.
+2 Die Unterstellung ist nur möglich, sofern das AHV-pflichtige Einkommen den oberen Grenzwert gemäss Art. 8 Abs. 1
+AHVG 3 nicht übersteigt.
+3 Die Einkommensgrenze wird für jedes zulagenberechtigende Kind um 10 Prozent des Grenzwertes gemäss Abs. 2
+erhöht.
+4 Die unterstellten Selbständigerwerbenden haben Anspruch auf die Familienzulagen nach diesem Gesetz.
+
+5 Die Bestimmungen des Bundesgesetzes über die Familienzulagen 2 sowie des Bundesgesetzes über den
+
+Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 4 gelten auch für die Familienzulagen der
+Selbständigerwerbenden.
+Art. 6
+
+Kassenzugehörigkeit
+
+1 Diesem Gesetz unterstellte natürliche und juristische Personen haben einer Familienausgleichskasse beizutreten.
+2 Der Familienausgleichskasse Nidwalden werden angeschlossen:
+
 1.
 
-die eidgenössischen Verwaltungen und Anstalten;
+alle Arbeitgeberinnen und Arbeitgeber, die nicht einer anderen Familienausgleichskasse angehören;
 
 2.
 
-landwirtschaftliche Arbeitgeberinnen und Arbeitgeber, soweit die Bestimmungen des Bundesgesetzes über die
-Familienzulagen in der Landwirtschaft 4 für sie gelten.
+Selbständigerwerbende;
 
-Art. 13
+3.
 
-Anspruch
+Nichterwerbstätige;
 
-1 Arbeitnehmerinnen und Arbeitnehmer, die bei Arbeitgeberinnen oder Arbeitgebern beschäftigt sind, die diesem
-Gesetz unterstellt sind, haben Anspruch auf Familienzulagen.
-2 Der Anspruch entsteht und erlischt mit dem Anspruch auf den massgebenden Lohn gemäss dem Bundesgesetz über
+4.
 
-die Alters- und Hinterlassenenversicherung 5 .
-Art. 14
+Kanton, Gemeinden, öffentlich-rechtliche Betriebe und Anstalten sowie übrige Körperschaften des öffentlichen
+Rechts.
+3 Der Anschluss der Arbeitgeberinnen und Arbeitgeber an eine andere Familienausgleichskasse ist nur dann möglich,
 
-Anspruch bei Teilzeitanstellung
-
-1 In Teilzeit angestellte Erwerbstätige haben Anspruch auf Teilzulagen nach Massgabe der geleisteten Arbeitszeit.
-2 In Teilzeit angestellte Erwerbstätige, welche die unter ihrer Obhut stehenden Kinder allein erziehen, haben Anspruch
-auf die Ausrichtung der vollen Familienzulagen, wenn sie einer regelmässigen Erwerbstätigkeit nachgehen, die
-mindestens 20 Prozent der betriebsüblichen Arbeitszeit erreicht, und sofern anderweitig keine Familienzulagen erhältlich
-gemacht werden können.
-3 Kann die aufgewendete Arbeitszeit nicht festgestellt werden, wird sie ermittelt, indem die jährlichen Lohnbezüge
-durch einen von der Aufsichtskommission festgesetzten Stundenlohn geteilt wird.
+wenn gleichzeitig eine Kassenzugehörigkeit gemäss Art. 64 AHVG 3 gegeben ist.
+4 Die Familienausgleichskasse Nidwalden kontrolliert die Kassenzugehörigkeit.
 
 III.
 
-FINANZIERUNG
+FAMILIENZULAGEN
 
-Art. 15
+Art. 7
 
-Grundsatz
+Arten der Familienzulagen
 
-Die Familienzulagen und die Verwaltungskosten der Familienausgleichskassen werden durch Beiträge der
-Arbeitgeberinnen und Arbeitgeber finanziert.
-Art. 16
+Es werden folgende Familienzulagen ausbezahlt:
+1.
 
-Beiträge
+Kinderzulage;
 
-1 Die Familienausgleichskasse Nidwalden erhebt von den Beitragspflichtigen einen einheitlichen Beitrag in Prozenten
+2.
 
-des AHV-pflichtigen Einkommens 8 .
-2 Der Regierungsrat hat den Beitragssatz derart festzulegen, dass der Familienausgleichskasse Nidwalden mittelfristig
-eine ausgeglichene Rechnung möglich ist. Er kann den Beitragssatz auf höchstens 2.1 Prozente des AHV-pflichtigen
-Einkommens festsetzen.
-3 Private Familienausgleichskassen erheben mindestens den gleich hohen Beitrag wie die Familienausgleichskasse
-Nidwalden.
+Ausbildungszulage.
 
-Art. 17
+Art. 8
 
-Reservefonds
+Höhe der Familienzulagen
 
-1 Die Reserven der Familienausgleichskasse Nidwalden sollen einen durchschnittlichen Jahresaufwand nicht
-übersteigen.
-2 Die Reserven der privaten Familienausgleichskassen dürfen das Doppelte des durchschnittlichen Jahresaufwandes
-für die gesetzlichen Familienzulagen und die Verwaltungskosten nicht übersteigen. Der Mehrbetrag ist jährlich zu
-Gunsten des Reservefonds der Familienausgleichskasse Nidwalden abzuliefern.
-3 Bei Auflösung oder Entzug der Anerkennung einer privaten Familienausgleichskasse fällt das Vermögen nach
-Massgabe der Beitragsleistungen nach diesem Gesetz anteilsmässig an die Familienausgleichskassen, welche die
-Mitglieder übernehmen.
-4 Die Familienausgleichskassen haben den Reserveanteil für die Mitglieder im Kanton jährlich auszuweisen.
-5 Der Regierungsrat bestimmt das Verfahren.
+1 Die Kinderzulage beträgt monatlich Fr. 240.–.
+2 Die Ausbildungszulage beträgt monatlich Fr. 270.–.
+3 Bei einer Anpassung der Mindestansätze gemäss Art. 5 Abs. 3 FamZG 2 erhöht der Regierungsrat die kantonalen
 
-Art. 18
+Ansätze im gleichen Verhältnis auf denselben Zeitpunkt.
+4 Die kantonalen Ansätze können auch unabhängig von einer Anpassung der Mindestansätze gemäss Art. 5 Abs. 3
+FamZG 2 erhöht werden.
 
-Lastenausgleich
+Art. 9
 
-1 Die im Kanton tätigen Familienausgleichskassen tragen die Defizite der anerkannten Abrechnungsstellen.
-2 Der Anteil an den Defiziten wird entsprechend den Beiträgen der angeschlossenen Mitglieder aller
-Familienausgleichskassen aufgeteilt.
-3 Der Regierungsrat bestimmt das Verfahren.
+Anspruchskonkurrenz
+
+1 Haben mehrere Personen für das gleiche Kind Anspruch auf Familienzulagen nach eidgenössischem oder
+kantonalem Recht, richtet sich der Anspruch nach Art. 7 FamZG 2 .
+2 Können für das gleiche Kind Leistungen durch eine selbständigerwerbende Person und durch eine Arbeitnehmerin
+oder einen Arbeitnehmer bezogen werden, gehen die Ansprüche der Arbeitnehmerin oder des Arbeitnehmers vor.
+
+Art. 10
+
+Auszahlung
+
+1 Die Kinder- und Ausbildungszulagen an Arbeitnehmerinnen und Arbeitnehmer werden nach den Weisungen der
+zuständigen Familienausgleichskasse durch die Arbeitgeberinnen und Arbeitgeber ausbezahlt.
+2 An Selbständigerwerbende und an Nichterwerbstätige werden alle Familienzulagen durch die
+Familienausgleichskasse Nidwalden ausbezahlt.
 
 IV.
 
 ORGANISATION
 
-Art. 19
-
-Durchführungsstellen
-
-Durchführungsstellen sind:
-1.
-
-die Arbeitgeberinnen und Arbeitgeber;
-
-2.
-
-die Familienausgleichskasse Nidwalden;
-
-3.
-
-die anerkannten Abrechnungsstellen;
-
-4.
-
-die anerkannten privaten Familienausgleichs- und Betriebskassen.
-
-Art. 20
-
-Arbeitgeberinnen und Arbeitgeber
-
-Die Arbeitgeberinnen und Arbeitgeber haben periodisch mit der Familienausgleichskasse über Beiträge und Leistungen
-abzurechnen.
-Art. 21
+Art. 11
 
 Familienausgleichskasse Nidwalden
 
-1 Der Kanton Nidwalden führt unter dem Namen "Familienausgleichskasse Nidwalden" eine Familienausgleichskasse
-als selbstständige Anstalt des kantonalen öffentlichen Rechts mit Sitz in Stans.
+1 Unter dem Namen "Familienausgleichskasse Nidwalden" besteht die kantonale Familienausgleichskasse als
+öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Stans.
 2 Die Organe der Familienausgleichskasse Nidwalden sind:
 
 1.
@@ -273,92 +191,76 @@ die Direktion;
 3.
 
 die Revisionsstelle.
-3 Die Direktion der Ausgleichskasse Nidwalden ist von Amtes wegen Direktion der Familienausgleichskasse
 
-Nidwalden. Die Geschäftsführung der Familienausgleichskasse Nidwalden wird der Ausgleichskasse Nidwalden 9
-übertragen. Die Familienausgleichskasse Nidwalden vergütet der Ausgleichskasse Nidwalden die ihr durch die
-Durchführung dieses Gesetzes entstehenden Kosten.
-4 Die Revisionsstelle der Ausgleichskasse Nidwalden ist zugleich die Revisionsstelle der Familienausgleichskasse
-Nidwalden.
-5 Betreffend Zusammensetzung, Aufgaben und Befugnisse der Organe gelten die Bestimmungen der
+3 Die Geschäftsführung der Familienausgleichskasse Nidwalden ist der Ausgleichskasse Nidwalden übertragen. Die
+Organe der Ausgleichskasse Nidwalden sind zugleich die Organe der Familienausgleichskasse Nidwalden.
+4 Die Bestimmungen der Einführungsgesetzgebung zum Bundesgesetz über die Alters- und
 
-Einführungsgesetzgebung 10 zum Bundesgesetz über die Alters- und Hinterlassenenversicherung sinngemäss.
-Art. 22
+Hinterlassenenversicherung 5 sind sinngemäss anwendbar, soweit dieses Gesetz keine besonderen Bestimmungen
+enthält.
+Art. 12
 
-Abrechnungsstellen
+Andere Familienausgleichskassen
 
-Die Familienausgleichskasse Nidwalden kann Abrechnungsstellen anerkennen und mit ihnen
-Verwaltungsvereinbarungen abschliessen.
-Art. 23
+1 Andere Familienausgleichskassen sind Familienausgleichskassen im Sinne von Art. 14 lit. c FamZG 2 .
+2 Familienausgleichskassen gemäss Art. 14 lit. a FamZG 2 werden nicht anerkannt.
+3 Abrechnungsstellen können anerkannt werden.
 
-Private Familienausgleichs- und Betriebskassen
-
-1 Private Familienausgleichskassen und Betriebskassen bleiben ohne neues Verfahren als bisherige
-Familienausgleichskassen anerkannt, wenn sie Gewähr für eine geordnete und gesetzmässige Tätigkeit bieten.
-2 Neue private Familienausgleichs- und Betriebskassen werden nicht anerkannt.
-3 Der Regierungsrat regelt das Verfahren in Bezug auf den Widerruf der Anerkennung und die Auflösung privater
-Familienausgleichs- und Betriebskassen.
-4 Der Regierungsrat regelt die Berichterstattung, die Rechnungsablage, den Vermögensausweis und die Revision der
-privaten Familienausgleichskassen.
-
-Art. 24
-
-Anschlusspflicht
-
-1 Diesem Gesetz unterstellte natürliche und juristische Personen haben einer Familienausgleichskasse beizutreten.
-2 Den anerkannten privaten Familienausgleichskassen, die gemeinsam mit einer AHV-Ausgleichskasse geführt
-werden, gehören alle Mitglieder an, die sie gemäss den Bundesvorschriften 3 für die AHV erfassen; alle andern sind der
-Familienausgleichskasse Nidwalden angeschlossen.
-3 Die Familienausgleichskasse Nidwalden kontrolliert die Kassenzugehörigkeit.
-
-Art. 25
-
-Ausnahmen von der Anschlusspflicht
-
-1 Die Familienausgleichskasse Nidwalden kann Ausnahmen von der Anschlusspflicht für im Kanton gelegene
-Zweigniederlassungen und Betriebsstätten ausserkantonaler Arbeitgeberinnen oder Arbeitgeber vorsehen, wenn der
-Hauptbetrieb einer anderen kantonalen Familienausgleichskasse angeschlossen und Gegenrecht gewährleistet ist.
-2 Sie bestimmt die Voraussetzungen und das Verfahren.
-
-Art. 26
+Art. 13
 
 Aufgaben der Familienausgleichskassen
 
-1 Die Familienausgleichskassen haben insbesondere folgende Aufgaben:
+1 Den Familienausgleichskassen obliegt die Durchführung dieses Gesetzes. Sie haben insbesondere folgende
+Aufgaben:
 
 1.
 
-Information der ihnen angeschlossenen Mitglieder;
+Bezug der Beiträge;
 
 2.
 
-Bezug der Beiträge;
+Festsetzung und Auszahlung der Familienzulagen;
 
 3.
 
-Berechnung und Auszahlung der Familienzulagen;
+Abrechnung über die bezogenen Beiträge und die ausbezahlten Familienzulagen;
 
 4.
 
-Abrechnung über die bezogenen Beiträge und die ausbezahlten Familienzulagen;
+Führung einer gesonderten Rechnung über die gesetzlichen Leistungen der Familienzulagenordnung für
+Arbeitnehmerinnen und Arbeitnehmer;
 
 5.
 
-Führung einer gesonderten Rechnung über die gesetzlichen Leistungen für die Familienzulagenordnung für
-Arbeitnehmerinnen und Arbeitnehmer;
+Entscheid über die Anerkennung von Abrechnungsstellen;
 
 6.
 
-Führung einer gesonderten Rechnung für die anerkannten Abrechnungsstellen;
+Führung einer gesonderten Rechnung für die anerkannten Abrechnungsstellen.
+2 Die Familienausgleichskasse Nidwalden hat zudem folgende Aufgaben:
 
-7.
+1.
 
-Erlass von Verfügungen.
+regelmässige Information der Bevölkerung über die Leistungen nach diesem Gesetz;
 
-2 Die Familienausgleichskasse Nidwalden ist zudem zuständig für die regelmässige Information der Bevölkerung über
-die Leistungen nach diesem Gesetz.
+2.
 
-Art. 27
+Führung einer gesonderten Rechnung über die gesetzlichen Leistungen der Familienzulagenordnungen für die
+Selbständigerwerbenden und die Nichterwerbstätigen;
+
+3.
+
+Verbindungsstelle bei internationalen Verhältnissen.
+
+Art. 14
+
+Aufgaben der Arbeitgeberinnen und Arbeitgeber
+
+1 Die Arbeitgeberinnen und Arbeitgeber melden die AHV-pflichtigen Löhne und entrichten die Beiträge.
+2 Sie eröffnen der Arbeitnehmerin oder dem Arbeitnehmer den Entscheid über die Familienzulagen und zahlen die
+Leistungen gemäss Art. 10 an die Berechtigten aus.
+
+Art. 15
 
 Aufsicht
 
@@ -368,206 +270,185 @@ Familienausgleichskasse Nidwalden.
 
 1.
 
-Entgegennahme der Jahresrechnungen, der Geschäfts- und Revisionsberichte der Familienausgleichskassen;
+die Entgegennahme der Jahresrechnungen sowie der Geschäfts- und Revisionsberichte der
+Familienausgleichskassen;
 
 2.
 
-Überwachung und Prüfung der Geschäftsführung der Familienausgleichskassen;
+die Überwachung und jährliche Kontrolle der Familienausgleichskassen.
 
-3.
+3 Der Regierungsrat erlässt Bestimmungen betreffend die Anlage des Vermögens, die Berichterstattung, die
+Rechnungsablage und die Revision der Familienausgleichskassen.
 
-Erlass von Anlagevorschriften für die Familienausgleichskassen;
+Art. 16
 
-4.
+Berichterstattung
 
-Entzug der Anerkennung einer privaten Familienausgleichskasse, wenn die ordnungsgemässe und gesetzmässige
-Führung trotz Mahnfrist nicht gewährleistet ist;
+Die Familienausgleichskassen stellen der Familienausgleichskasse Nidwalden unentgeltlich die geprüfte
+Jahresrechnung und die notwendigen statistischen Angaben zu.
+Art. 17
 
-5.
+Steuerbefreiung
 
-Festsetzung der Vergütung an die AHV-Zweigstellen für die Arbeiten zugunsten der Familienausgleichskasse
-Nidwalden;
-
-6.
-
-Entscheid über die Anerkennung von Abrechnungsstellen der Familienausgleichskasse Nidwalden;
-
-7.
-
-Verabschiedung des Geschäftsberichtes und der Jahresrechnung der Familienausgleichskasse Nidwalden an den
-Landrat.
-
-Art. 28
-
-Oberaufsicht
-
-1 Der Landrat hat die Oberaufsicht über die Familienausgleichskassen.
-2 Er ist zuständig für:
-
-1.
-
-die Wahl der Aufsichtskommission der Familienausgleichskasse Nidwalden mit fünf Mitgliedern;
-
-2.
-
-die Genehmigung des Geschäftsberichts und der Jahresrechnung.
-
+Die Familienausgleichskassen sind von den kantonalen und kommunalen Steuern befreit.
 V.
 
-VERFAHREN, RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
+FINANZIERUNG UND LASTENAUSGLEICH
 
-Art. 29
+Art. 18
 
-Mitwirkungspflichten
+Finanzierung der Familienzulagen
+1. für Arbeitnehmerinnen und Arbeitnehmer
 
-1 Personen, die diesem Gesetz unterstellt sind, haben der zuständigen Familienausgleichskasse die notwendigen
-Auskünfte zu erteilen.
-2 Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden haben den zuständigen Organen die
-für die Durchführung dieses Gesetzes erforderlichen Auskünfte unentgeltlich zu erteilen.
+1 Die Familienzulagen für die Arbeitnehmerinnen und Arbeitnehmer werden durch die Arbeitgeberinnen und
+Arbeitgeber finanziert. Der Beitragssatz beträgt höchstens 3.0 Prozent des AHV-pflichtigen Einkommens.
+2 Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber gemäss Art. 12 Abs. 3 FamZG 2 leisten
+Beiträge auf ihrem AHV-pflichtigen Einkommen mit dem Beitragssatz gemäss Abs. 4.
+3 Die Familienausgleichskassen legen die Höhe des Beitragssatzes fest. Sie berücksichtigen dabei ihren Bedarf für die
+Familienzulagen, für die Äufnung der Schwankungsreserven, für die Deckung der Verwaltungskosten sowie für allfällige
+Zahlungen an den Lastenausgleich.
+4 Für die Familienausgleichskasse Nidwalden legt der Regierungsrat den Beitragssatz fest. Er kann diesen auf
+höchstens 2.0 Prozent des AHV-pflichtigen Einkommens festlegen.
 
-Art. 30
+Art. 19
+
+2. für Selbständigerwerbende
+
+1 Die angeschlossenen Selbständigerwerbenden entrichten einen jährlichen Beitrag in der Höhe einer halben
+jährlichen Kinderzulage. Die Beitragspflicht besteht, solange Familienzulagen an sie ausgerichtet werden.
+2 Der Beitrag wird mit den Familienzulagen verrechnet.
+3 Der Kanton trägt den Fehlbetrag und die Durchführungskosten.
+
+Art. 20
+
+3. für Nichterwerbstätige
+
+Der Kanton finanziert die Familienzulagen für Nichterwerbstätige und trägt die Durchführungskosten.
+Art. 21
+
+Verwendung der Beiträge
+
+1 Die Beiträge sowie die Erträge aus Anlagen dürfen nur zur Finanzierung der Familienzulagen und zur Deckung der
+Verwaltungskosten verwendet werden.
+2 Die Revisionsstelle der jeweiligen Familienausgleichskasse hat zu überprüfen, ob für die Durchführung des Gesetzes
+nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
+
+Art. 22
+
+Reserven der Familienausgleichskasse Nidwalden
+
+Übersteigen die Reserven der Familienausgleichskasse Nidwalden 60 Prozent eines durchschnittlichen
+Jahresaufwandes oder sinken die Reserven auf unter 20 Prozent eines durchschnittlichen Jahresaufwandes, schlägt die
+Familienausgleichskasse Nidwalden dem Regierungsrat eine Anpassung des Beitragssatzes vor.
+Art. 23
+
+Lastenausgleich
+1. Grundsatz
+
+Alle im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausgleich. Dieser berücksichtigt die
+beitragspflichtige jährliche Lohnsumme und die jährlich geleisteten Familienzulagen für Arbeitnehmerinnen und
+Arbeitnehmer.
+Art. 24
+
+2. Berechnungsgrundlagen
+
+1 Für den Lastenausgleich ist das Verhältnis zwischen dem durchschnittlichen Risikosatz aller am Lastenausgleich
+beteiligten Familienausgleichskassen und dem individuellen Risikosatz der einzelnen Familienausgleichskasse
+massgebend.
+2 Der in Prozenten ausgedrückte, durchschnittliche Risikoausgleichssatz bestimmt sich nach dem Quotienten aus dem
+Total der gemäss dem gesetzlichen Umfang geleisteten Familienzulagen aller Familienausgleichskassen über dem Total
+aller beitragspflichtigen Lohnsummen.
+3 Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aus dem Quotienten aus den von ihr ausbezahlten
+Familienzulagen über der beitragspflichtigen Lohnsumme.
+
+Art. 25
+
+3. Verfahren
+
+1 Weicht der individuelle Risikosatz einer Familienausgleichskasse vom durchschnittlichen Risikosatz aller
+Familienausgleichskassen ab, erhält oder zahlt sie einen Ausgleich im Betrag der Differenz dieser beiden Sätze auf ihre
+Lohnsumme.
+2 Der Ausgleich ist über die Familienausgleichskasse Nidwalden abzurechnen. Die Familienausgleichskassen haben
+dieser bis spätestens 31. März des folgenden Jahres die Lohnsummen sowie die ausbezahlten Familienzulagen
+auszuweisen.
+3 Die Zahlungen in den Lastenausgleich sind 30 Tage nach der Rechnungsstellung fällig. Mit der Fälligkeit ist ein
+
+Verzugszins gemäss Art. 26 ATSG 4 beziehungsweise Art. 41bis ff. der Verordnung über die Alters- und
+Hinterlassenenversicherung (AHVV) 6 geschuldet.
+Art. 26
+
+Auflösung einer Familienausgleichskasse
+
+Bei Auflösung einer Familienausgleichskasse fällt das Vermögen nach Massgabe der Beitragsleistungen nach diesem
+Gesetz anteilsmässig an die Familienausgleichskassen, welche die Mitglieder übernehmen.
+VI.
+
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+Art. 27
 
 Anwendbarkeit der AHV-Gesetzgebung
 
-1 Soweit dieses Gesetz nichts anderes bestimmt, gelten sinngemäss die Bestimmungen des Bundesgesetzes über die
+Soweit dieses Gesetz nichts anderes bestimmt, gelten sinngemäss die Bestimmungen des Bundesgesetzes über die
 Alters- und Hinterlassenenversicherung 3 , insbesondere für:
-
 1.
 
 Beiträge;
 
 2.
 
-Rückerstattungen;
+Nachzahlungen;
 
 3.
 
-Nachzahlungen;
+Meldungen der Steuerbehörden;
 
 4.
 
-Verzugszinsen;
+Kassenzugehörigkeit;
 
 5.
 
-Verrechnungen von Beitragsforderungen mit Zulagenzahlungen;
+Kassenwechsel;
 
 6.
 
-Verjährungen;
+Kassenhaftung.
 
-7.
-
-Meldungen der Steuerbehörden;
-
-8.
-
-Auskünfte und Mitwirkungspflichten;
-
-9.
-
-Arbeitgeberhaftung und Schadenersatz;
-
-10.
-
-Kassenzugehörigkeit;
-
-11.
-
-Kassenwechsel;
-
-12.
-
-Kassenhaftung;
-
-13.
-
-Schweigepflicht.
-
-2 Rechtskräftige Verfügungen über die Erhebung von Beiträgen sind nach den Bestimmungen der
-Bundesgesetzgebung über Schuldbetreibung und Konkurs 11 vollstreckbaren gerichtlichen Urteilen gleichgestellt.
-
-Art. 31
-
-Rechtsmittel im Leistungsbereich
-
-1 Gegen Verfügungen der Familienausgleichskassen im Bereich der Leistungen kann binnen 30 Tagen nach erfolgter
-Zustellung bei der verfügenden Stelle schriftlich und begründet Einsprache erhoben werden.
-2 Einspracheentscheide der Familienausgleichskassen können binnen 30 Tagen nach erfolgter Zustellung mit
-Beschwerde beim kantonalen Versicherungsgericht angefochten werden.
-
-Art. 32
-
-Rechtsmittel im Beitragsbereich
-
-Verfügungen der Familienausgleichskassen im Bereich der Beiträge und der Anschlusspflicht können binnen 30 Tagen
-mit Beschwerde beim Versicherungsgericht angefochten werden.
-Art. 33
-
-Strafbestimmungen
-
-Die Art. 87-91 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung 3 gelten für Personen, die in einer
-in diesen Bestimmungen beschriebenen Weise die Vorschriften dieses Gesetzes verletzten.
-Art. 34
-
-Steuerbefreiung
-
-Die Familienausgleichskassen sind von sämtlichen kantonalen und kommunalen Steuern befreit.
-VI.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 35
+Art. 28
 
 Vollzug
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 36
+Art. 29
 
-Änderung des Personalgesetzes
+Übergangsbestimmungen
 
-Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 12 lautet neu: ...
-Art. 37
+1 Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt
+oder zurückgefordert.
+2 Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden nach bisherigem Recht
+eingefordert.
 
-Änderung des Landratsgesetzes
-
-Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 13
-wird wie folgt geändert: ...
-Art. 38
-
-Änderung der Ausgleichskassenverordnung
-
-Die Vollziehungsverordnung vom 24. April 1996 zum Einführungsgesetz zum Bundesgesetz über die Alters- und
-Hinterlassenenversicherung (Ausgleichskassenverordnung) 14 wird wie folgt geändert: ...
-Art. 39
+Art. 30
 
 Aufhebung bisherigen Rechts
 
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1.
-
-das Gesetz vom 23. Oktober 1994 über die Kinderzulagen 15 ;
-
-2.
-
-die Vollziehungsverordnung vom 21. Dezember 1994 zum Gesetz über die Kinderzulagen
-(Kinderzulagenverordnung) 16 .
-
-Art. 40
+Das Gesetz vom 13. März 2002 über die Familienzulagen (Familienzulagengesetz) 7 wird aufgehoben.
+Art. 31
 
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest. 17
+2 Es tritt auf den 1. Januar 2009 in Kraft.
 
 Endnoten
 1
 
-A 2002, 391, 1178
+A 2008, 1411, 1845
 
 2
 
-SR 837
+SR 836.2
 
 3
 
@@ -575,65 +456,16 @@ SR 831.10
 
 4
 
-SR 836.1; FLG
+SR 830.1
 
 5
 
-Art. 5 Abs. 1 AHVG; SR 831.10
+NG 741.1, NG 741.11
 
 6
 
-Art. 6 AHVG; SR 831.10
+SR 831.101
 
 7
 
-Art. 7 Abs. 1 der Verordnung über die Familienzulagen in der Landwirtschaft (FLV; SR 836.11)
-
-8
-
-Art. 4 AHVG; SR 831.10
-
-9
-
-Art. 1 des Einführungsgesetzes zum Bundesgesetz über die Alters- und Hinterlassenenversicherung; NG 741.1
-
-10
-
-NG 741.1 und NG 741.11
-
-11
-
-SR 281.1
-
-12
-
-NG 165.1
-
-13
-
-NG 151.1
-
-14
-
-NG 741.11
-
-15
-
-A 1994, 1767; A 1999, 765, 1162
-
-16
-
-A 1994 2615, A 1995, 511; A 1999, 765, 1162
-
-17
-
-In Kraft seit 1. Januar 2003
-
-18
-
-Fassung gemäss Landratsbeschluss vom 20. Oktober 2004, A 2004, 1716, A 2005, 117; in Kraft seit 1. Januar 2005
-
-19
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1772, A 2007, 1012, 1207; in Kraft seit 1. Januar
-2007
+A 2002, 391, 1178
