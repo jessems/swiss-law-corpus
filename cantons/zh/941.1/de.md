@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "941.1"
 title: "Verordnung über das Messwesen"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/941.1-053.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/941.1-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21859"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 2 Eichkreise
 
-<sup>1</sup> Der Kanton wird in folgende Eichkreise eingeteilt: Eichkreis ZH+1: Bezirk Zürich: Stadtkreise 1, 2, 6, 7, 8, 10, 11 und 12 sowie die Bezirke Bülach und Dielsdorf. Eichkreis ZH+2: Bezirk Zürich: Stadtkreise 3, 4, 5 und 9 sowie die Bezirke Affoltern, Dietikon und Horgen. Eichkreis ZH+3: die Bezirke Hinwil, Meilen und Uster. Eichkreis ZH+4: die Bezirke Andelfingen, Pfäffikon und Winterthur. Eichkreis ZH+5: ganzes Kantonsgebiet zum Vollzug der Deklarationsverordnung.
+<sup>1</sup> Der Kanton wird in folgende Eichkreise eingeteilt:[^3] Eichkreis ZH+1: ganzes Kantonsgebiet zum Vollzug der Deklarationsverordnung vom 8. Juni 1998. Eichkreis ZH+2: Bezirk Zürich: Stadtkreise 2, 3, 4, 5, 9 und 10 sowie die Bezirke Affoltern, Dietikon und Horgen. Eichkreis ZH+3: Bezirk Zürich: Stadtkreise 1, 6, 7, 8, 11 und 12, die Bezirke Hinwil, Meilen und Uster sowie die Gemeinden Wallisellen, Dietlikon, Bassersdorf und Nürensdorf. Eichkreis ZH+4: Bezirke Andelfingen, Bülach (ohne Wallisellen, Dietlikon, Bassersdorf und Nürensdorf), Dielsdorf, Pfäffikon und Winterthur.
 
 <sup>2</sup> Für den Vollzug besonderer Aufgaben im Bereich des Messwesens kann die Sicherheitsdirektion[^2] weitere Eichkreise festlegen.
 
@@ -80,7 +80,7 @@ Die Eichämter erstatten der Sicherheitsdirektion[^2] und den Gemeinden über da
 
 <sup>2</sup> Diese Entschädigungen werden auch ausgerichtet, wenn die zur Einbehaltung der Gebühren und Spesen ermächtigten Eichmeisterinnen und Eichmeister für die in Abs. 1 lit. a–c genannten Tätigkeiten die von ihnen angestellten Eichassistentinnen und Eichassistenten abordnen müssen.
 
-<sup>3</sup> Für die Spesen gelten die Bestimmungen des kantonalen Personalrechts[^3].
+<sup>3</sup> Für die Spesen gelten die Bestimmungen des kantonalen Personalrechts[^4].
 
 ###### § 12 Buchführungs- und Abrechnungspflicht
 
@@ -114,4 +114,5 @@ Die Gemeinden setzen die Personen ein, welche nach den Bundesvorschriften Güter
 
 [^1]: OS 54, 112.
 [^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: LS 177.111.
+[^3]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 113; ABl 2009, 421). In Kraft seit 1. Januar 2009.
+[^4]: LS 177.111.
