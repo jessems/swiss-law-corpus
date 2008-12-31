@@ -3,148 +3,139 @@ jurisdiction: "BS"
 number: "835.510"
 title: "Verordnung betreffend kantonale Arbeitslosenhilfe"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/10384/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.510/versions/4164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2814"
-format: "pdf"
+format: "lexwork"
 ---
 
-Arbeitslosenhilfe: V
-
 835.510
 
-Verordnung betreffend kantonale Arbeitslosenhilfe (ALHV)
-Vom 21. Dezember 2004
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 15 des
-Gesetzes betreffend kantonale Arbeitslosenhilfe (ALHG) vom
-24. Juni 20041), beschliesst:
+Verordnung betreffend kantonale Arbeitslosenhilfe
 
-i. voraussetzungen
-Allgemeine Voraussetzungen
-§ 1. Sofern die individuellen Voraussetzungen (gemäss § 4 ALHG)
-gegeben sind, können bedürftige Personen ohne offene Rahmenfrist
-für den Leistungsbezug in folgenden Fällen Antrag auf Leistungen der
-Arbeitslosenhilfe stellen:
-a) innerhalb von 2 Jahren nach der Aufgabe einer ehemaligen selbständigen und der Aufnahme der Suche einer unselbständigen Tätigkeit, oder
-b) wenn innerhalb der letzten 2 Jahre keine Leistungen der Arbeitslosenversicherung bezogen worden sind und mindestens 6 Monate
-gearbeitet worden ist.
-Bedürftigkeit
-§ 2. Die Beurteilung der Bedürftigkeit richtet sich sinngemäss nach
-den vom zuständigen Departement für die Sozialhilfe erlassenen Richtlinien.
-2
-Von der Voraussetzung der Bedürftigkeit kann in den Fällen abgesehen werden, in denen die Fortsetzung der nach dem Arbeitslosenversicherungsgesetz (AVIG) begonnenen arbeitsmarktlichen Massnahme
-auf Kosten der Arbeitslosenhilfe erfolgversprechend und sinnvoll ist.
-Vermittlungsfähigkeit
-§ 3. Vermittlungsfähig ist, wer bereit, in der Lage und berechtigt ist,
-eine zumutbare Arbeit anzunehmen und an Eingliederungsmassnahmen teilzunehmen. Bestehen Zweifel an der Vermittlungsfähigkeit, so
-wird diese durch die gemäss AVIG zuständige Vollzugsstelle auf Antrag geprüft.
-Aus- und Weiterbildungsfähigkeit
-§ 4. Aus- und Weiterbildungsfähig ist, wer bereit und in der Lage ist,
-an Eingliederungsmassnahmen gemäss AVIG teilzunehmen. Den Entscheid über die Aus- und Weiterbildungsfähigkeit fällt die gemäss
-AVIG zuständige Vollzugsstelle.
+(ALHV)
 
-1)
+Vom 21. Dezember 2004 (Stand 1. Januar 2009)
 
-SG 835.500.
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 1. 2005 69
+gestützt auf § 15 des Gesetzes betreffend kantonale Arbeitslosenhilfe (ALHG) vom 24. Juni 2004[^1],
 
-835.510
+beschliesst:
 
-Arbeitslosenversicherung und ergänzende Massnahmen
+# I. Voraussetzungen
 
-ii. leistungen
-Beschäftigungsmassnahme
-§ 5. Bei einer vorübergehenden Beschäftigung in Betrieben der kantonalen Verwaltung, in einer gemeinnützigen Institution oder ausnahmsweise in der privaten Wirtschaft wird ein privatrechtlicher Arbeitsvertrag abgeschlossen.
-2
-Der Arbeitsvertrag enthält neben den vereinbarten Einzelheiten alle
-Angaben über Beginn, Dauer, Kündigungstermine und -fristen sowie
-Inhalt der Massnahme, den Brutto-Monats-Lohn (gemäss § 6 Abs. 3
-ALHG), allfällige Kinderzulagen, die Abzüge für die Sozialabgaben
-für die Versicherungsleistungen und die Altersvorsorge sowie den Verweis auf die Bestimmungen des Schweizerischen Obligationenrechts.
-Bildungsmassnahme
-§ 6. Eine Bildungsmassnahme wird gestützt auf eine Bildungsvereinbarung verfügt, wenn dadurch eine für die in Aussicht stehende Arbeit
-verlangte Fähigkeit erfolgreich erworben oder vertieft werden kann.
-2
-Die Bildungsvereinbarung enthält neben den vereinbarten Einzelheiten alle Angaben über Beginn, Dauer und Inhalt der Massnahme
-sowie die Höhe der monatlichen Pauschale (gemäss § 6 Abs. 3 ALHG).
-Überbrückungsleistungen
-§ 7. Wer wegen Krankheit, Unfall oder Mutterschaft länger als im
-Arbeitsvertrag oder in der Bildungsvereinbarung vorgesehen den vereinbarten Pflichten nicht nachkommen kann, erhält auf Antrag die im
-Arbeitsvertrag oder in der Bildungsvereinbarung vereinbarte Geldleistung zur Überbrückung sofern feststeht, dass die verfügte Massnahme nach dem Unterbruch wieder aufgenommen wird.
-2
-Die Überbrückungsleistung wird nur gewährt, wenn während des
-Unterbruchs kein anderer Leistungsträger verpflichtet ist.
-3
-Ausserdem kann ein Antrag auf Geldleistung gestellt werden, wenn
-eine anspruchsberechtigte Person nachweist, dass ihr aktueller AHV/
-IV-Jahresbeitrag nicht die geltende Mindesthöhe erreicht.
-Höhe der Leistungen
-§ 8. Die Bemessung der angemessene Entlöhnung bzw. der Pauschale im Rahmen von § 6 Abs. 3 ALHG erfolgt unter Berücksichtigung des Alters der anspruchsberechtigten Person und des jeweiligen
-Massnahmeplatzes.
+###### § 1 Allgemeine Voraussetzungen
 
-2
+<sup>1</sup> Sofern die individuellen Voraussetzungen (gemäss § 4 ALHG) gegeben sind, können bedürftige Personen ohne offene Rahmenfrist für den Leistungsbezug in folgenden Fällen Antrag auf Leistungen der Arbeitslosenhilfe stellen:
 
-Arbeitslosenhilfe: V
+- a) innerhalb von 2 Jahren nach der Aufgabe einer ehemaligen selbständigen und der Aufnahme der Suche einer unselbständigen Tätigkeit, oder
+- b) wenn innerhalb der letzten 2 Jahre keine Leistungen der Arbeitslosenversicherung bezogen worden sind und mindestens 6 Monate gearbeitet worden ist.
 
-835.510
+###### § 2 Bedürftigkeit
 
-Dauer der Leistungen
-§ 9. Die Beschäftigungsdauer wird vor Antritt des Massnahmeplatzes vereinbart und endet ohne Kündigung mit dem Ablauf der festgesetzten Dauer. Eine vorzeitige Auflösung des Vertragsverhältnisses ist
-jedoch von beiden Parteien durch Kündigung möglich.
-Verlängerung
-§ 10. Eine Verlängerung der Leistungsdauer ist möglich für anspruchsberechtigte Personen, die höchstens drei Jahre vor Erreichen
-des ordentlichen AHV-Rentenalters die Arbeitslosenhilfe-Massnahme antreten. Die Verlängerung kann maximal bis zum Erreichen
-des ordentlichen AHV-Alters gehen.
+<sup>1</sup> Die Beurteilung der Bedürftigkeit richtet sich sinngemäss nach den vom zuständigen Departement für die Sozialhilfe erlassenen Richtlinien.
 
-iii. organisation und verfahren
-Zuständige Behörde
-§ 11. Der Vollzug des Gesetzes betreffend kantonale Arbeitslosenhilfe obliegt dem Wirtschafts- und Sozialdepartement.
-Antragstellung
-§ 12. Wer Anspruch auf Arbeitslosenhilfe erhebt, bezieht die entsprechenden Anmeldeformulare bei der zuständigen Behörde und
-meldet sich möglichst frühzeitig an.
-2
-Gesuche, bei welchen die Voraussetzungen nach den §§ 3 und 4
-ALHG offensichtlich nicht erfüllt sind, werden ohne Gewährung des
-rechtlichen Gehörs aufgrund der Aktenlage abgewiesen.
-Weiterführende arbeitsmarktliche Massnahmen
-§ 13. Wer auf Kosten der Arbeitslosenhilfe die nach AVIG verfügte
-arbeitsmarktliche Massnahme weiterführen kann, fällt ab dem ersten
-Tag nach Ausschöpfung des Anspruchs bei der Arbeitslosenversicherung unter die Regeln des ALHG und der vorliegenden Verordnung.
+<sup>2</sup> Von der Voraussetzung der Bedürftigkeit kann in den Fällen abgesehen werden, in denen die Fortsetzung der nach dem Arbeitslosenversicherungsgesetz (AVIG) begonnenen arbeitsmarktlichen Massnahme auf Kosten der Arbeitslosenhilfe erfolgversprechend und sinnvoll ist.
 
-iv. rechtspflege
-Einsprache
-§ 14. Die Einsprache ist unter Beilage der angefochtenen Verfügung
-schriftlich zu erheben und muss ein Rechtsbegehren sowie eine Begründung enthalten.
-2
-Die Beweismittel sind genau zu benennen und, soweit möglich, beizulegen.
-3
-Die Einsprache hat keine aufschiebende Wirkung.
-4
-Das Einspracheverfahren ist kostenlos.
+###### § 3 Vermittlungsfähigkeit
 
-3
-1. 1. 2005 69
+<sup>1</sup> Vermittlungsfähig ist, wer bereit, in der Lage und berechtigt ist, eine zumutbare Arbeit anzunehmen und an Eingliederungsmassnahmen teilzunehmen. Bestehen Zweifel an der Vermittlungsfähigkeit, so wird diese durch die gemäss AVIG zuständige Vollzugsstelle auf Antrag geprüft.
 
-835.510
+###### § 4 Aus- und Weiterbildungsfähigkeit
 
-Arbeitslosenversicherung und ergänzende Massnahmen
+<sup>1</sup> Aus- und Weiterbildungsfähig ist, wer bereit und in der Lage ist, an Eingliederungsmassnahmen gemäss AVIG teilzunehmen. Den Entscheid über die Aus- und Weiterbildungsfähigkeit fällt die gemäss AVIG zuständige Vollzugsstelle.
 
-v. übergangs- und schlussbestimmungen
-Aufhebung bisherigen Rechts
-§ 15. Mit Wirksamkeit dieser Verordnung werden die Verordnung
-zum Gesetz betreffend Arbeitslosenhilfe vom 20. August 1985 und die
-Verordnung über vorübergehende Einsätze von Arbeitslosen vom
-26. Juni 1984 aufgehoben. Vorbehalten bleibt § 16 dieser Verordnung.
-Übergangsbestimmung
-§ 16. Für befristete Verträge, welche vor dem 1. Januar 2005 nach der
-Verordnung über vorübergehende Einsätze von Arbeitslosen vom
-26. Juni 1984 abgeschlossen worden sind und über den 1. Januar 2005
-Gültigkeit haben, gilt die Verordnung über vorübergehende Einsätze
-von Arbeitslosen vom 26. Juni 1984 weiterhin.
-Zeitpunkt der Wirksamkeit
-§ 17. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2005
-wirksam.
+# II. Leistungen
 
-4
+###### § 5 Beschäftigungsmassnahme
+
+<sup>1</sup> Bei einer vorübergehenden Beschäftigung in Betrieben der kantonalen Verwaltung, in einer gemeinnützigen Institution oder ausnahmsweise in der privaten Wirtschaft wird ein privatrechtlicher Arbeitsvertrag abgeschlossen.
+
+<sup>2</sup> Der Arbeitsvertrag enthält neben den vereinbarten Einzelheiten alle Angaben über Beginn, Dauer, Kündigungstermine und -fristen sowie Inhalt der Massnahme, den Brutto-Monats-Lohn (gemäss § 6 Abs. 3 ALHG), allfällige Kinderzulagen, die Abzüge für die Sozialabgaben für die Versicherungsleistungen und die Altersvorsorge sowie den Verweis auf die Bestimmungen des Schweizerischen Obligationenrechts.
+
+###### § 6 Bildungsmassnahme
+
+<sup>1</sup> Eine Bildungsmassnahme wird gestützt auf eine Bildungsvereinbarung verfügt, wenn dadurch eine für die in Aussicht stehende Arbeit verlangte Fähigkeit erfolgreich erworben oder vertieft werden kann.
+
+<sup>2</sup> Die Bildungsvereinbarung enthält neben den vereinbarten Einzelheiten alle Angaben über Beginn, Dauer und Inhalt der Massnahme sowie die Höhe der monatlichen Pauschale (gemäss § 6 Abs. 3 ALHG).
+
+###### § 7 Überbrückungsleistungen
+
+<sup>1</sup> Wer wegen Krankheit, Unfall oder Mutterschaft länger als im Arbeitsvertrag oder in der Bildungsvereinbarung vorgesehen den vereinbarten Pflichten nicht nachkommen kann, erhält auf Antrag die im Arbeitsvertrag oder in der Bildungsvereinbarung vereinbarte Geldleistung zur Überbrückung sofern feststeht, dass die verfügte Massnahme nach dem Unterbruch wieder aufgenommen wird.
+
+<sup>2</sup> Die Überbrückungsleistung wird nur gewährt, wenn während des Unterbruchs kein anderer Leistungsträger verpflichtet ist.
+
+<sup>3</sup> Ausserdem kann ein Antrag auf Geldleistung gestellt werden, wenn eine anspruchsberechtigte Person nachweist, dass ihr aktueller AHV/IV-Jahresbeitrag nicht die geltende Mindesthöhe erreicht.
+
+###### § 8 Höhe der Leistungen
+
+<sup>1</sup> Die Bemessung der angemessenen Entlöhnung bzw. der Pauschale im Rahmen von § 6 Abs. 3 ALHG erfolgt unter Berücksichtigung des Alters der anspruchsberechtigten Person und des jeweiligen Massnahmeplatzes.
+
+###### § 9 Dauer der Leistungen
+
+<sup>1</sup> Die Beschäftigungsdauer wird vor Antritt des Massnahmeplatzes vereinbart und endet ohne Kündigung mit dem Ablauf der festgesetzten Dauer. Eine vorzeitige Auflösung des Vertragsverhältnisses ist jedoch von beiden Parteien durch Kündigung möglich.
+
+###### § 10 Verlängerung
+
+<sup>1</sup> Eine Verlängerung der Leistungsdauer ist möglich für anspruchsberechtigte Personen, die höchstens drei Jahre vor Erreichen des ordentlichen AHV-Rentenalters die Arbeitslosenhilfe-Massnahme antreten. Die Verlängerung kann maximal bis zum Erreichen des ordentlichen AHV-Alters gehen.
+
+# III. Organisation und Verfahren
+
+###### § 11 \* Zuständige Behörde
+
+<sup>1</sup> Der Vollzug des Gesetzes betreffend kantonale Arbeitslosenhilfe obliegt dem Departement für Wirtschaft, Soziales und Umwelt.
+
+###### § 12 Antragstellung
+
+<sup>1</sup> Wer Anspruch auf Arbeitslosenhilfe erhebt, bezieht die entsprechenden Anmeldeformulare bei der zuständigen Behörde und meldet sich möglichst frühzeitig an.
+
+<sup>2</sup> Gesuche, bei welchen die Voraussetzungen nach den §§ 3 und 4 ALHG offensichtlich nicht erfüllt sind, werden ohne Gewährung des rechtlichen Gehörs aufgrund der Aktenlage abgewiesen.
+
+###### § 13 Weiterführende arbeitsmarktliche Massnahmen
+
+<sup>1</sup> Wer auf Kosten der Arbeitslosenhilfe die nach AVIG verfügte arbeitsmarktliche Massnahme weiterführen kann, fällt ab dem ersten Tag nach Ausschöpfung des Anspruchs bei der Arbeitslosenversicherung unter die Regeln des ALHG und der vorliegenden Verordnung.
+
+# IV. Rechtspflege
+
+###### § 14 Einsprache
+
+<sup>1</sup> Die Einsprache ist unter Beilage der angefochtenen Verfügung schriftlich zu erheben und muss ein Rechtsbegehren sowie eine Begründung enthalten.
+
+<sup>2</sup> Die Beweismittel sind genau zu benennen und, soweit möglich, beizulegen.
+
+<sup>3</sup> Die Einsprache hat keine aufschiebende Wirkung.
+
+<sup>4</sup> Das Einspracheverfahren ist kostenlos.
+
+# V. Übergangs- und Schlussbestimmungen
+
+###### § 15 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit Wirksamkeit dieser Verordnung werden die Verordnung zum Gesetz betreffend Arbeitslosenhilfe vom 20. August 1985 und die Verordnung über vorübergehende Einsätze von Arbeitslosen vom 26. Juni 1984 aufgehoben. Vorbehalten bleibt § 16 dieser Verordnung.
+
+###### § 16 Übergangsbestimmung
+
+<sup>1</sup> Für befristete Verträge, welche vor dem 1. Januar 2005 nach der Verordnung über vorübergehende Einsätze von Arbeitslosen vom 26. Juni 1984 abgeschlossen worden sind und über den 1. Januar 2005 Gültigkeit haben, gilt die Verordnung über vorübergehende Einsätze von Arbeitslosen vom 26. Juni 1984 weiterhin.
+
+###### § 17 Zeitpunkt der Wirksamkeit
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2005 wirksam.
+
+KB 24.12.2004
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.12.2004 | 01.01.2005 | Erlass | Erstfassung | KB 24.12.2004 |
+| 09.12.2008 | 01.01.2009 | § 11 | totalrevidiert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.2004 | 01.01.2005 | Erstfassung | KB 24.12.2004 |
+| § 11 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+
+[^1]: SG 835.500.
