@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "413.01"
 title: "LOI sur la formation professionnelle"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/121734/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21987"
 format: "pdf"
 ---
 
-Adopté le 19.09.1990, entrée en vigueur le 01.01.1992 - Etat au 01.07.2006 (en vigueur)
+Adopté le 19.09.1990, entrée en vigueur le 01.01.1992 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la formation professionnelle
@@ -21,8 +21,8 @@ du 19 septembre 1990
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur la formation professionnelle (LFPr), du 19 avril 1978 Aet son ordonnance d'exécution (OFPr), du 7
-novembre 1979 B
+vu la loi fédérale sur la formation professionnelle (LFPr), du 19 avril 1978 Aet son ordonnance d'exécution (OFPr),
+du 7 novembre 1979 B
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -599,15 +599,15 @@ d'apprentissage d'une profession en appliquant, par analogie, les normes et cond
 
 Les règlements cantonaux d'apprentissage sont publiés dans la Feuille des avis officiels du Canton de Vaud.
 
+Formation professionnelle
+
+413.01
+
 Art. 48
 Contrat
 1
 L'apprentissage fait l'objet d'un contrat soumis à l'approbation du département.
-
-Formation professionnelle
 2
-
-413.01
 
 Les dispositions fédérales et cantonales relatives au contrat d'apprentissage sont applicables par analogie.
 
@@ -679,15 +679,17 @@ Examen final
 L'examen final porte principalement sur l'entier des travaux pratiques prévus par le règlement d'examen de fin
 d'apprentissage de la profession et se déroule dans les mêmes conditions.
 2
+3
 
 Les candidats qui réussissent l'examen final reçoivent une attestation cantonale signée par le chef du département.
-
-3
 
 Les acquis de la formation pratique sont pris en compte lorsqu'un candidat se présente ultérieurement à un examen
 complet de fin d'apprentissage.
 
+413.01
 Chapitre VI
+
+L. formation professionnelle
 
 Formation élémentaire
 
@@ -697,11 +699,6 @@ Principe (49 LFPr 40-42 OFPr)
 La formation élémentaire s'adresse aux jeunes gens, qui, lors de leur libération scolaire, sont capables d'exercer une
 activité dans un milieu économique mais qui, en raison de difficultés personnelles diverses, ne sont pas en mesure
 d'entreprendre un apprentissage.
-
-413.01
-
-L. formation professionnelle
-
 2
 
 Elle est réservée à ceux pour qui le soutien ou l'appui pédagogique, psychologique et social dispensé durant la scolarité ou
@@ -773,7 +770,11 @@ Accords intercantonaux
 Le Conseil d'Etat peut signer des accords ou des conventions sur l'organisation et le financement de l'enseignement
 professionnel supérieur.
 
+Formation professionnelle
+
 Chapitre IX
+
+413.01
 
 Perfectionnement, réinsertion et recyclage professionnels
 
@@ -794,10 +795,6 @@ conformément à l'article 41, alinéa 1, LFPr A.
 4
 
 Les cours de perfectionnement sont ouverts aux apprentis et aux étudiants à des conditions financières particulières.
-
-Formation professionnelle
-
-413.01
 
 Art. 73
 Mesures proposées par le conseil pour la formation continue
@@ -873,7 +870,11 @@ Statut et but
 1
 Le Fonds cantonal de formation et de perfectionnement professionnels est un fonds spécial, distinct des biens de l'Etat,
 géré par le Département des finances.
+
+413.01
 2
+
+L. formation professionnelle
 
 Il a pour but:
 a. d'encourager les initiatives prises par les associations économiques, les associations professionnelles et les
@@ -896,10 +897,7 @@ laquelle les associations économiques sont représentées.
 
 La commission définit préalablement les actions qui méritent d'être soutenues par le fonds.
 
-413.01
 SECTION III
-
-L. formation professionnelle
 
 SUBVENTIONS
 
@@ -955,6 +953,11 @@ b. les arrêts scolaires jusqu'à 16 périodes, à subir en principe durant les 
 c. la suspension de la fréquentation de l'enseignement professionnel jusqu'à six jours de cours ou trois semaines
 dans les écoles à plein temps, avec travail imposé;
 d. l'exclusion.
+
+Formation professionnelle
+
+413.01
+
 Art. 89
 Compétence
 1
@@ -979,43 +982,35 @@ décide s'il y a lieu de l'acheminer au département.
 Les plaintes dirigées contre le directeur doivent être formulées par écrit et adressées au conseil de l'établissement. Si
 l'objet de la plainte est grave, le conseil transmet le dossier, avec son préavis, au département.
 
-Formation professionnelle
-
 Chapitre XIII
-
-413.01
 
 Recours
 
 Art. 91
-Recours au département
+Recours au département 6
 1
 Les décisions prises en application de la présente loi par un organe subordonné au département ou placé sous sa
-surveillance peuvent faire l'objet d'un recours auprès de lui.
+surveillance peuvent faire l'objet d'un recours auprès de lui dans les 10 jours dès leur notification.
 Art. 92
-Forme et délai
 1
-Le recours s'exerce par écrit, avec indication des motifs, dans les dix jours qui suivent la notification de la décision
-attaquée.
+…
 2
 
-Il peut être signé par l'apprenti ou l'étudiant seul, même si celui-ci est mineur.
+Forme et délai 6
+
+Le recours peut être signé par l'apprenti ou l'étudiant seul, même si celui-ci est mineur.
 
 3
 
-Si le recours n'est pas suffisamment motivé, le département fixe au recourant un bref délai pour le compléter.
+…
 
-Art. 93
-Instruction
-1
-Le département établit d'office les faits.
-2
+4
 
-En cas de recours contre une décision de la direction, le préavis du conseil de l'établissement est requis.
+Sauf décision contraire de l'autorité de recours, le recours n'a pas d'effet suspensif.
 
-3
+Art. 93 6
 
-Le département peut exiger le versement d'une avance des frais d'instruction.
+…
 
 Art. 94
 Pouvoir d'examen
@@ -1023,22 +1018,37 @@ Pouvoir d'examen
 Le recours contre les décisions constatant le résultat des examens ne peut être formé que pour illégalité; le département ne
 revoit pas l'appréciation des travaux et des interrogations.
 Art. 95
-Décision sur recours
 1
-Le département statue en dernière instance cantonale sur les décisions qui lui sont déférées.
+…
+
+Décision sur recours 5, 6
+
 2
 
-Un émolument peut être mis à la charge du recourant débouté. Il n'est pas alloué de dépens.
+…
 
 Art. 96
-Recours à l'autorité supérieure
 1
-A l'exception de celles qu'il prend sur recours, les décisions du département peuvent faire l'objet d'un recours cantonal,
-conformément aux règles sur la juridiction et la procédure administratives A.
-Art. 97
-Recours à l'autorité fédérale
+…
+
+Recours à l'autorité supérieure 5, 6
+
+2
+
+Il n'y a pas de féries pour les recours au Tribunal cantonal.
+
+3
+
+Sauf décision contraire du Tribunal cantonal, le recours n'a pas d'effet suspensif.
+
+Art. 96a
+Procédure 6
 1
-Les décisions cantonales de dernière instance sont susceptibles de recours, conformément à l'article 68 LFPr A.
+La loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux
+recours contre dites décisions.
+Art. 97 5
+
+…
 
 Chapitre XIV
 
@@ -1056,6 +1066,10 @@ La propriété du mobilier et de l'équipement suit le sort des bâtiments.
 3
 
 Le transfert a lieu par la voie d'une convention instituant un droit de superficie gratuit en faveur de l'Etat.
+
+413.01
+
+L. formation professionnelle
 
 4
 
@@ -1075,7 +1089,7 @@ La commune propriétaire du sol est autorisée à exercer son droit de retour lo
 bâtiment à des tâches de formation professionnelle.
 4
 
-Sauf disposition contraire de la présente loi, les r¿gles de droit civil sont au surplus applicables.
+Sauf disposition contraire de la présente loi, les règles de droit civil sont au surplus applicables.
 
 Art. 100
 Installations sportives
@@ -1090,11 +1104,6 @@ Art. 101
 Indemnité
 1
 L'Etat verse une indemnité aux communes à l'exclusion de toute rente du droit de superficie.
-
-413.01
-
-L. formation professionnelle
-
 2
 
 L'indemnité est destinée à couvrir les investissements immobiliers et mobiliers consentis par la commune-siège, après
@@ -1160,6 +1169,11 @@ Art. 106
 Abrogation
 1
 La loi du 1er juin 1983 sur la formation professionnelle est abrogée.
+
+Formation professionnelle
+
+413.01
+
 Art. 107
 Entrée en vigueur
 1
@@ -1169,14 +1183,14 @@ Exécution
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article ci-dessus.
-Entrée en vigueur: 01.01.1992
+Entrée en vigueur : 01.01.1992
 
 Tableau des modifications ( LVLFPr )
 
 413.01
 
 en vigueur
-Etat au 01.07.2006
+Etat au 01.01.2009
 
 Loi sur la formation professionnelle (LVLFPr)
 du 19.09.1990
@@ -1237,9 +1251,9 @@ Alinéa(s)
 1
 2
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 (RA/FAO 2003 472)
 
@@ -1288,11 +1302,11 @@ modif. en
 
 (RA/FAO 21.04.2006)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.07.2006
 
@@ -1323,7 +1337,7 @@ Alinéa(s)
 
 modif. en
 
-historique article
+historique
 
 (RA/FAO 25.07.2006)
 
@@ -1346,7 +1360,7 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -1367,21 +1381,24 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 28.10.2008
 
 Etat
 Abrogation
 Abrogation
 Abrogation
 
-historique article
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
 
-bloc le 28.10.2008
-Actes liés
+historique
+historique
+historique
 
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+
+Actes liés
 Art.
 91
 92
@@ -1402,16 +1419,6 @@ Alinéa(s)
 En vigueur le
 
 Etat
-
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-
 Modification
 Abrogation
 Modification
@@ -1421,14 +1428,14 @@ Abrogation
 Introduction
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 Tableau des commentaires (LVLFPr)
 
@@ -1566,17 +1573,11 @@ lien vers article
 
 Comm. A : Loi du 11.09.1973 sur l'aide aux études et à la formation professionnelle ( RSV 416.11)
 
-Art. 96
+Art. 96a
 
 lien vers article
 
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
-
-Art. 97
-
-lien vers article
-
-Comm. A : Loi fédérale du 13.12.2002 sur la formation profesionnelle (RS 412.10)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 105
 
