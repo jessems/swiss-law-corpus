@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/126771/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/126804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -209,7 +209,7 @@ publique;
 
 g
 
-apporte soutien et conseils pour la mise en uvre des objectifs d'égalité;
+apporte soutien et conseils pour la mise en œuvre des objectifs d'égalité;
 
 h
 
@@ -218,9 +218,13 @@ service juridique;
 
 i
 
-instruit les procédures de recours à l'intention du Conseil-exécutif et de la Direction, et représente
-ceux-ci dans les affaires relevant de la Direction de l'instruction publique devant les tribunaux et
-devant les autorités de justice administrative cantonales et fédérales;
+instruit les procédures de recours à l’intention du Conseil-exécutif et de la Direction, représente
+ceux-ci dans les affaires relevant de la Direction de l’instruction publique devant les tribunaux et
+devant les autorités de justice administrative cantonales et fédérales, et prépare en collaboration
+avec les services concernés les décisions de la Direction sur les prétentions contestées qui sont
+dirigées contre le canton et concernent des dommages-intérêts ou une indemnité à titre de
+réparation morale (art. 104 de la loi du 16 septembre 2004 sur le personnel, LPers [RSB 153.01]);
+[Teneur du 29. 10. 2008]
 
 k
 
@@ -473,7 +477,6 @@ déléguée à un autre office ou à une autre unité administrative.
 
 5. Personnel
 Art. 16
-
 1 La Direction comprend les postes de cadre supérieur suivants:
 
 a
@@ -515,8 +518,10 @@ sur les émoluments; OEmo) [RSB 154.21]
 4. Ordonnance du 6 juillet 1988 concernant l'encouragement des bibliothèques scolaires et des
 bibliothèques communales [RSB 421.224]
 5. Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole cantonale de langue française
-de Berne [RSB 430.102.111]
-6. Ordonnance du 23 mai 2001 sur les écolages [RSB 430.171.1]
+de Berne [Abrogée par O du 28. 5. 2008 sur l'école obligatoire (OEO); RSB 432.211.1]
+6. Ordonnance du 23 mai 2001 sur les écolages [Abrogée par O du 25. 6. 2008 sur les écolages (OE);
+RSB 430.171.1]
+
 7. Ordonnance du 16 septembre 1992 concernant la formation, les examens et le diplôme des
 maîtres et maîtresses de branches économiques (magister rerum politicarum) [Abrogée par O du
 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP); RSB 436.911]
@@ -535,11 +540,17 @@ publique; RSB 152.221.181; ROB 04–55]
 corps enseignant et les centres de perfectionnement [Abrogée par O du 13. 4. 2005 sur la Haute
 école pédagogique germanophone (OHEP), RSB 436.911]
 
-12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants [RSB 432.111]
-13. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [RSB 432.211.1]
-14. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [RSB 433.111]
-15. Ordonnance du 19 septembre 1990 sur l'Ecole du degré diplôme [Abrogée par O du 5. 4. 2005 sur
-les écoles cantonales de maturité spécialisée (OEMSp), RSB 433.515]
+12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants [Titre modifié le 22. 10. 2008, ROB 08–
+117; RSB 432.111]
+
+13. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée par O du 28. 5. 2008 sur l'école
+obligatoire (OEO); RSB 432.211.1]
+
+14. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [Abrogée par O du 7. 11.
+2007 sur les écoles moyennes (OEM); RSB 433.121]
+
+15. Ordonnance du 19 septembre 1990 sur l'Ecole du degré diplôme [Abrogée, actuellement O du 7.
+11. 2007 sur les écoles moyennes (OEM); RSB 433.121]
 
 16. Ordonnance du 19 août 1992 sur l'aide à la formation des adultes [Abrogée par O du 9. 11. 2005
 sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP), RSB
@@ -761,3 +772,7 @@ ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8.
 ROB 08–32; en vigueur dès le 1. 5. 2008
 28.5.2008 O
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
+29.10.2008 O
+
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
