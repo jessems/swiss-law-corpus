@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/79f04b09-cdc3-4fff-b5b0-abca8e93dec1/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/63ea80b5-825c-49fc-8a38-80e0a7745c4e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "portal-html"
 ---
@@ -40,19 +40,18 @@ arrête
 
 <sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences la robe ou un vêtement noir ou foncé :
 
-- les juges des assurances ;
 - les juges de paix ;
-- le greffier et les greffiers-substituts du Tribunal cantonal ;
-- les greffiers et les greffiers-substituts des tribunaux d'arrondissement ;
+- les greffiers du Tribunal cantonal ;
+- les greffiers des tribunaux d'arrondissement ;
 - les vice-présidents du Tribunal des baux ;
-- le greffier et les greffiers-substituts du Tribunal des baux.
+- les greffiers du Tribunal des baux.
 
 ###### Art. 3[^5]
 
 <sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences un vêtement noir ou foncé :
 
 - les assesseurs de la Cour de droit administratif et public ;
-- les assesseurs du Tribunal des assurances ;
+- les assesseurs de la Cour des assurances sociales ;
 - les assesseurs et les greffiers des justices de paix ;
 - les juges assesseurs et les experts du Tribunal des baux.
 
