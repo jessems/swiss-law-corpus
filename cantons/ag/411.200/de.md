@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.200"
 title: "Gesetz über die Anstellung von Lehrpersonen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/4675/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1298"
 format: "pdf"
 ---
@@ -225,6 +225,7 @@ Als Grund für die fristlose Auflösung gilt für beide Parteien jeder c) Fristl
 Auflösung
 Umstand, der nach Schweizerischem Obligationenrecht als wichtig gilt.
 § 13
+1
 Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Folgen bei
 der
 Lehrperson Anspruch auf Entschädigung. Diese bemisst sich nach den Verletzung
@@ -232,6 +233,9 @@ Bestimmungen
 Bestimmungen über die missbräuchliche Kündigung des Schweizerischen über die
 Auflösung
 Obligationenrechts.
+1)
+2
+Ein Anspruch auf Wiedereinstellung besteht nicht.
 § 14
 1
 Das Dekret kann festlegen, dass Lehrpersonen vor Erreichen der Alters- Vorzeitiger
@@ -245,6 +249,11 @@ werden.
 3
 Der Grosse Rat regelt die Voraussetzungen, die Höhe und die nähere
 Ausgestaltung der Leistungen.
+
+1) Eingefügt durch Ziff. II./16. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 364).
 
 5
 
@@ -509,9 +518,9 @@ einzelne Personen oder für eine Personengruppe festgelegt werden.
 Es müssen mehrere Ärztinnen und Ärzte wahlweise zur Verfügung stehen.
 1
 
-411.200
-
 GAL
+
+411.200
 
 § 33
 1
@@ -543,18 +552,16 @@ die strafrechtlichen Verjährungsfristen, sofern sie länger sind.
 V. Rechtsschutz
 § 35 2)
 1
-Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gericht- Schlichtungslichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, verfahren
+Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gericht- Schlichtungsverfahren
+lichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten,
 einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von
 Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 3), der
-Schlichtungskommission gemäss § 37 des Gesetzes über die Grundzüge
 1) SR 231.1
-2) Rückwirkende
+2) Fassung gemäss Ziff. II./16. des Gesetzes über die Verwaltungsrechtspflege
 
-Inkraftsetzung auf den 1. Oktober 2004
-Regierungsratsbeschluss vom 13. Oktober 2004 (AGS 2004 S. 161).
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 364).
 3) SR 151.1
-
-durch
 
 11
 
@@ -562,12 +569,13 @@ durch
 
 GAL
 
-des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von 20
+Schlichtungskommission gemäss § 37 des Gesetzes über die Grundzüge
+des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von 30
 Tagen nach Zustellung einzuhalten.
 2
-Die Schlichtungskommission gibt eine Empfehlung ab. Innert 20 Tagen
+Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen
 nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen
-Entscheid zu. Die betroffene Person kann innert 20 Tagen Verwaltungsgerichtsbeschwerde nach § 37 führen beziehungsweise eine gerichtliche
+Entscheid zu. Die betroffene Person kann innert 30 Tagen Verwaltungsgerichtsbeschwerde nach § 37 führen beziehungsweise eine gerichtliche
 Klage nach § 36 einreichen. Der Klageanspruch verwirkt nach 6 Monaten.
 
 Gerichtliche
@@ -587,31 +595,26 @@ Arbeitgebers gegen die Lehrperson und umgekehrt;
 c) Rückgriffsansprüche nach dem Verantwortlichkeitsgesetz vom
 21. Dezember 1939 3).
 § 37 4)
-Gegen Verfügungen in Personal- und Lohnfragen kann innert 20 Tagen
-beim Personalrekursgericht Beschwerde geführt werden.
+Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem Schlichtungsverfahren beim Personalrekursgericht Beschwerde
+erhoben werden. Die Frist beträgt 30 Tage ab Zustellung des neuen Entscheids.
 § 38 5)
-Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 6).
+Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 6).
 
 1) SAR 165.100
 2) Rückwirkende
 
-Inkraftsetzung auf den 1. Oktober 2004
+Inkraftsetzung auf den 1. Oktober 2004 durch
 Regierungsratsbeschluss vom 13. Oktober 2004 (AGS 2004 S. 161).
 3) SAR 150.100
-4) Rückwirkende
-Inkraftsetzung auf den 1. Oktober 2004
-Regierungsratsbeschluss vom 13. Oktober 2004 (AGS 2004 S. 161).
-5) Rückwirkende
-Inkraftsetzung auf den 1. Oktober 2004
-Regierungsratsbeschluss vom 13. Oktober 2004 (AGS 2004 S. 161).
-6) SAR 271.100
+4) Fassung gemäss Ziff. II./16. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 364).
+5) Fassung gemäss Ziff. II./16. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 364).
+6) SAR 271.200
 
 12
-
-durch
-
-durch
-durch
 
 GAL
 
