@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/84857/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf-layout"
 ---
@@ -102,7 +102,7 @@ Vermögensrechtliche Ansprüche werden geltend gemacht:
 
 <sup>1</sup> Klagen, die sich auf Ansprüche aus diesem Gesetz beziehen, beurteilt das Verwaltungsgericht.
 
-<sup>2</sup> Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Kantons- oder des Verwaltungsgerichts beziehen, beurteilt das Bundesgericht (Art. 114bis Abs. 4 der Bundesverfassung).
+<sup>2</sup> Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
 
 ###### § 15 c) örtliche Zuständigkeit
 
@@ -198,15 +198,15 @@ Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der 
 
 <sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.[^12]
 
-[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538) vom 22. März 2000 (Abl 2000 482).
+[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567) und vom 24. Oktober 2007 (VRP, GS 21-148a).
 [^2]: Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486).
 [^3]: Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 22. März 2000.
 [^4]: Buchstabe a in der Fassung vom 6. Juni 1974.
-[^5]: Fassung vom 6. Juni 1974.
+[^5]: Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
 [^6]: Abs. 1 in der Fassung vom 22. März 2000.
 [^7]: GS 7-16.
 [^8]: GS 13-422.
 [^9]: GS 12-204.
 [^10]: GS 15-737.
 [^11]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
-[^12]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538) und vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819).
+[^12]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
