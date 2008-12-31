@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173841/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/173843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ arrête :
 
 Titre I Dispositions préliminaires
 Art. 1 (8) Portée du règlement
-Le présent règlement a pour objet l’application des dispositions fédérales en matière de déchets et des dispositions de la loi sur la gestion des déchets du 20 mai 1999 (ci-après loi).
+Le présent règlement a pour objet l’application des dispositions fédérales en matière de déchets et des dispositions de la loi sur la gestion des déchets du 20 mai 1999 (ci-après : loi).
 Art. 2 Autorité compétente
-1 Le département du territoire (14) (ci-après le département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
+1 Le département du territoire (14) (ci-après : département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
 2 Il peut, si nécessaire, émettre des directives, notamment sur la définition de certains types de déchets ou sur la gestion de déchets particuliers. Il peut également prescrire
 l’application de certaines normes professionnelles.
 3 Il peut confier certaines tâches d'exécution à des tiers, notamment à des organisations professionnelles reconnues. (18)
@@ -215,40 +215,45 @@ l'environnement.(10)
 2 Les agriculteurs doivent également respecter les normes de fumure et d’épandage.
 
 Chapitre V Déchets de chantier
-Art. 31 Tri des déchets
-1 Dans la mesure du possible, quiconque effectue des travaux de construction, de démolition ou de rénovation doit mettre en place un système de tri des déchets de chantier comme
-suit :
-a) déchets spéciaux;
-b) matériaux d’excavation et déblais non pollués;
-c) déchets stockables définitivement en décharge contrôlée pour matériaux inertes sans traitement préalable;
-d) déchets incinérables;
-e) déchets recyclables.
-2 Il surveille le système de tri et peut déléguer cette tâche à un mandataire.
-3 Une fois triés, les déchets de chantier doivent être acheminés pour élimination auprès des installations autorisées. (17)
-4 Lors du transport des déchets de chantier incinérables et des déchets de chantier recyclables, les véhicules doivent être équipés de filets ou de bâches, de telle sorte que les déchets
-ne se répartissent pas sur la voie publique. (6)
-5 Lorsqu’un tri conforme aux exigences énoncées au premier alinéa n’est pas possible, les déchets de chantier doivent être remis pour tri et élimination dans une installation dûment
-autorisée par le département.(6)
+Art. 31(20) Tri des déchets
+1 Lors de travaux de construction, de démolition ou de rénovation, les déchets de chantier doivent être triés.
+2 Sont notamment séparés :
+a) les déchets spéciaux;
+b) les matériaux d'excavation et déblais non pollués;
+c) les déchets non recyclables stockables définitivement en décharge contrôlée pour matériaux inertes sans traitement préalable;
+d) les déchets non recyclables incinérables;
+e) les déchets recyclables (métaux, béton, bois, papier-carton, plâtre, plastiques, etc.).
+3 Le tri s'effectue à l'endroit des travaux. Lorsque cela est impossible, notamment en raison du manque de place, ou que le volume des déchets à trier (matériaux d'excavation non
+compris) est inférieur à 40 m3 les déchets de chantier doivent être acheminés pour tri et élimination ou valorisation auprès d'une installation dûment autorisée par le département.
+4 Le maître de l'ouvrage est responsable de la planification et de la surveillance du système de tri. Il peut déléguer cette tâche.
+5 Le maître de l’ouvrage ou son mandataire ont l'obligation d'effectuer toutes les expertises et analyses nécessaires pour connaître l'exacte composition des déchets du chantier et leur
+teneur en polluants afin de déterminer la filière d'élimination ou de valorisation adéquate. Il convient notamment d'examiner s'ils contiennent de l'amiante, des polychlorobiphényles
+(PCB) ou des hydrocarbures aromatiques polycycliques (HAP).
+6 Les résultats desdites expertises ou analyses doivent être conservés pendant 3 ans à compter de la réception de l'ouvrage.
+7 Une fois triés, les déchets de chantier doivent être acheminés pour valorisation ou élimination auprès d'installations dûment autorisées par le département.
+8 Lors du transport de déchets de chantier incinérables ou recyclables, le transporteur doit faire en sorte que les déchets ne se répandent pas sur la voie publique, notamment en
+équipant les véhicules de filets ou de bâches.
 Art. 32(17) Remplissage de fouilles
 Il est interdit de remplir des fouilles avec des déchets, à l'exception des matériaux d'excavation non pollués.
-Art. 33 Déclarations
-1 Le maître de l’ouvrage ou son mandataire est tenu de remettre au département deux déclarations sur la gestion des déchets de chantier : (7)
-a) avant l’ouverture d’un chantier, une déclaration indiquant le volume et le type de déchets produits estimés, la qualité du tri des déchets et les filières d’élimination ou de
-valorisation prévues;
-b) après la clôture du chantier, une déclaration indiquant le volume ou le tonnage effectif des types des déchets produits et les filières d’élimination utilisées.
-2 Les formulaires de déclaration sont élaborés par le département en collaboration avec les milieux professionnels intéressés.
+Art. 33(20) Formulaire et justificatifs d'évacuation
+1 Le maître de l’ouvrage ou son mandataire sont tenus de remettre au département, avant l’ouverture d’un chantier, un formulaire relatif à la gestion des déchets de chantier.
+2 Ce formulaire est élaboré par le département en collaboration avec les milieux professionnels intéressés.
+3 Il indique les analyses et expertises à effectuer avant l'ouverture du chantier ainsi que les documents de planification et de suivi que le maître de l’ouvrage ou son mandataire sont
+tenus d'élaborer. Ces documents doivent être conservés pendant une période de 3 ans à compter de la réception de l'ouvrage.
+4 Le maître de l'ouvrage ou son mandataire doivent conserver les justificatifs d'évacuation des déchets de chantier pendant une période de 3 ans à compter de la réception de
+l'ouvrage.
 Art. 34 Choix des matériaux de construction
 Dans la mesure du possible, le maître de l’ouvrage, son mandataire et les entrepreneurs choisissent et utilisent des produits et des matériaux de construction respectueux de
 l’environnement, présentant une aptitude maximale au recyclage.
 
 Chapitre VI Déchets spéciaux et autres déchets soumis à contrôle(17)
 Art. 35 Caractéristiques
+
 1 Sont considérés comme déchets spéciaux les déchets qui, pour être éliminés de manière respectueuse de l'environnement, requièrent, en raison de leur composition ou de leurs
 propriétés physico-chimiques ou biologiques, un ensemble de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du DETEC
 concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 2 Sont considérés comme autres déchets soumis à contrôle les déchets qui, pour être éliminés de manière respectueuse de l'environnement, requièrent, en raison de leur composition
 ou de leurs propriétés physico-chimiques ou biologiques, un nombre restreint de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du
-
 DETEC concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 3 Quiconque détient des déchets est tenu de vérifier s'il s'agit de déchets spéciaux ou d'autres déchets soumis à contrôle. (17)
 4 Le département peut demander aux détenteurs de déchets spéciaux et autres déchets soumis à contrôle la récupération sélective de ceux-ci en vue de valorisation. (17)
@@ -265,7 +270,7 @@ placé à un endroit bien visible et accessible.
 Titre IV Installations d’élimination des déchets
 Art. 38 Principe
 1 Sont soumis à une autorisation d’exploiter :
-a) les installations de traitement des déchets;
+a) les installations de traitement de déchets, y compris les installations mobiles; (20)
 b) les installations de stockage provisoire, de tri, de conditionnement ou de recyclage des déchets, à l’exception des points de récupération communaux;
 les installations de compostage traitant plus de 100 tonnes de déchets organiques par an.
 d) les composts de jardiniers, paysagistes et pépiniéristes dont le volume d’activité par entreprise excède un ou plusieurs andains d’une surface totale de 30 m 2 au sol. (12)
@@ -328,21 +333,19 @@ Art. 45 Consultation
 1 Pendant le délai de 30 jours à compter de la publication dans la Feuille d’avis officielle, le public peut consulter les demandes d’autorisation et les documents au département et lui
 adresser, par écrit, ses observations.
 2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des tiers.
+
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 Art. 46(17) Projets pilotes
 1 Les projets pilotes dans le domaine de la valorisation des déchets sont soumis à autorisation.
 2 La requête doit notamment contenir une description du projet et des résultats escomptés, la nature et la quantité des déchets concernés ainsi que sa durée.
-
 3 L'autorisation est délivrée pour une durée déterminée. Elle peut être assortie de charges et conditions.
 4 A l'issue du projet, un rapport détaillé doit être remis au département.
 
 Titre V Mouvements transfrontières
-Art. 47 Principe
-Tout mouvement transfrontière de déchets est soumis à une autorisation de l’autorité compétente du pays preneur et à celle de l’autorité compétente du pays exportateur.
-Art. 48(7) Exportation de déchets de chantier
-Les déchets de chantier, y compris les matériaux d’excavation non pollués, peuvent être exportés en France sur un site autorisé au titre de la réglementation des installations classées,
-moyennant l’autorisation prévue par le règlement CEE n° 259/93 du 1er février 1993 concernant la surveillance et le contrôle des transferts de déchets à l’entrée et à la sortie de la
-Communauté européenne et sa communication au département par le requérant.
+Art. 47(20) Principe
+Tout mouvement transfrontière de déchets (matériaux d'excavation non pollués compris) est soumis à une autorisation de l'autorité compétente du pays preneur et à celle de l'autorité
+compétente du pays exportateur.
+Art. 48(20)
 Art. 49 Accords internationaux
 Demeurent réservées l’application de la Convention de Bâle sur les mouvements transfrontières de déchets dangereux et leur élimination et celle de la décision de l’OCDE sur le
 contrôle des mouvements transfrontières de déchets destinés à des opérations de valorisation.
@@ -377,10 +380,10 @@ contre remise d'une quittance. Les autres usagers reçoivent une facture établi
 Art. 53(8) Redevance sur l’incinération ou la mise en décharge
 1 La redevance sur l'incinération ou la mise en décharge de déchets au sens de l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels
 ordinaires et les déchets spéciaux et autres déchets soumis à contrôle incinérés en four à grille.(17)
-2 Elle est fixée à 5 F par tonne pour les déchets de bois usagé bénéficiant du code 30 figurant en annexe et à 13 F par tonne pour tous les autres déchets. (18)
-3 Les détenteurs d’installations d’incinération de déchets sont tenus de restituer trimestriellement au département les redevances qu’ils ont perçues au nom et pour le compte de l’Etat
-auprès des clients.
-4 Ils remettent tous les trois mois les relevés des tonnages de déchets incinérés et sont responsables à l’égard du département de l’exactitude des relevés.
+2 Elle est fixée à 8 F par tonne pour les déchets de bois usagé bénéficiant du code 30 figurant en annexe et à 21 F par tonne pour tous les autres déchets. (20)
+3 Les détenteurs d'installations d'incinération de déchets sont tenus de restituer chaque semestre au département les redevances qu'ils ont facturées au nom et pour le compte de
+l'Etat auprès des clients.(20)
+4 Ils remettent une fois par année au département les relevés des tonnages de déchets facturés et sont responsables à l'égard de ce dernier de l'exactitude des relevés. (20)
 5 D’entente entre le département et les détenteurs, la redevance peut être versée par acomptes.
 6 La redevance est mentionnée sur les factures et quittances remises aux particuliers.
 Art. 54(8) Taxe pour l'assainissement des sites contaminés
@@ -416,25 +419,20 @@ e) intervention d'un secrétaire
 
 Art. 56(17) Autorisations d'exploiter une installation d'élimination des déchets
 1 Le montant des émoluments relatifs aux autorisations d'exploiter une installation d'élimination des déchets est le suivant :
-a)
+
+a) pour l'enregistrement d'une demande préalable
 
 200 F
-pour l'enregistrement d'une demande préalable
 
-b)
+b) pour l'enregistrement d'une demande définitive
 
 300 F
-pour l'enregistrement d'une demande définitive
 
-c)
+c) pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
+d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
 de 1 000 à 12 000 F
-pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
-
-d)
-
 de 500 à 12 000 F
-pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
 2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
 3 Le montant des émoluments peut être réduit à titre exceptionnel jusqu'à 50% pour les projets d'intérêt général.
@@ -470,7 +468,7 @@ Le premier mandat des membres de la commission de gestion globale des déchets p
 Art. 64(17) Clause abrogatoire
 Le règlement d’application de la loi sur l’élimination des résidus, du 5 mars 1979, est abrogé.
 
-ANNEXE(18)
+ANNEXE(20)
 Classification, codification, tarif de traitement et limites de gratuité des installations publiques cantonales
 d’élimination des déchets
 La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
@@ -493,7 +491,7 @@ Déchets urbains communaux
 Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-253
+261
 
 0
 
@@ -502,7 +500,7 @@ directement dans les fosses de stockage »
 Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
 particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-303
+311
 
 0
 
@@ -511,7 +509,7 @@ particularités nécessite un broyage préalable avant leur déversement dans le
 Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
 grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-253
+261
 
 0
 
@@ -521,7 +519,7 @@ Déchets de voirie encombrants, soit les balayures, les déchets de marchés et 
 dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses
 de stockage »
 
-303
+311
 
 0
 
@@ -531,7 +529,7 @@ Déchets agricoles
 Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-253
+261
 
 0
 
@@ -540,7 +538,7 @@ directement dans les fosses de stockage »
 Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
 particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-398
+406
 
 0
 
@@ -550,7 +548,17 @@ Déchets urbains industriels
 Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage »
 
-253
+261
+
+0
+
+10A
+
+Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sousproduits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international
+(restes d'aliments étrangers) « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
+fosses de stockage »
+
+318
 
 0
 
@@ -559,7 +567,7 @@ fosses de stockage »
 Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage »
 
-398
+406
 
 0
 
@@ -569,7 +577,7 @@ Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soi
 introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés dans les fosses de stockage ou
 dans les barges »
 
-408
+416
 
 0
 
@@ -578,7 +586,7 @@ Autres déchets industriels
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
-420
+428
 
 0
 
@@ -586,7 +594,7 @@ Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures 
 
 Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
-398
+406
 
 0
 
@@ -597,7 +605,7 @@ etc.) et les solutions huileuses à l'exception des cosmétiques contenant des s
 douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des
 Cheneviers et dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
 
-253
+261
 
 0
 
@@ -609,7 +617,7 @@ douanes ou des assurances à l'exception des déchets nécessitant des traitemen
 opérations préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés
 dans les fosses de stockage
 
-398
+406
 
 0
 
@@ -618,7 +626,7 @@ dans les fosses de stockage
 Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des
 centres de traitement des déchets organiques
 
-253
+261
 
 0
 
@@ -627,15 +635,11 @@ centres de traitement des déchets organiques
 Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
 traitements grossiers à l'entrée d'installations)
 
-178
+186
 
 0
 
-253
-
-0
-
-120
+261
 
 0
 
@@ -651,53 +655,57 @@ d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la 
 Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
 jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
 
+123
+
+0
+
 40
 
 Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
 papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-178
-
-0
-
-Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
-cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
-préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
-
-333
-
-0
-
-Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers
-souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
-stockage »
-
-253
-
-0
-
-Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
-papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable
-avant leur déversement dans les fosses de stockage »
-
-398
+186
 
 0
 
 41
 
+Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
+cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
+préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
+
+341
+
+0
+
 Déchets de chantier
 42
 
+Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers
+souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
+stockage »
+
+261
+
+0
+
 43
+
+Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
+papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable
+avant leur déversement dans les fosses de stockage »
+
+406
+
+0
 
 Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
 50
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
 
-283
+291
 
 0
 
@@ -715,7 +723,7 @@ Déchets urbains industriels
 
 Mâchefers pour stabilisation de la décharge
 
-103
+98
 
 0
 
@@ -723,7 +731,7 @@ Mâchefers pour stabilisation de la décharge
 
 Refus de mâchefers
 
-103
+98
 
 0
 0
@@ -815,22 +823,14 @@ Taxe additive pour livraison non conforme
 Taxes de traitement
 1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
 2 Une taxe d'un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
-3 La taxe de traitement des déchets liquides de bonne qualité, à haut pouvoir calorifique, peut être diminuée, voire exemptée, s'ils sont utiles au traitement d'autres déchets, réduisant
-ainsi l'achat de combustible d'appoint. Toutefois, ces dispositions ne sont applicables que lorsque les livraisons correspondent aux besoins de l'exploitation. Dès lors, le département
-fixe les conditions de livraison.
-4 La taxe de traitement des déchets industriels spéciaux est fixée dans chaque cas par le département, compte tenu des moyens mis en œuvre. Elle peut être modifiée par l'usine des
-Cheneviers en fonction de critères de qualité et/ou de quantité de déchets spéciaux livrés. L'usine des Cheneviers informe préalablement le département des modifications apportées.
-5 Les déchets spéciaux particuliers, dont le préconditionnement est réalisé à la demande et selon les directives expresses de l'usine des Cheneviers, peuvent bénéficier d'une
-diminution de 20% au maximum de la taxe de traitement. L'usine des Cheneviers informe préalablement le département des rabais accordés.
-6 Les taxes de traitement facturées pour les déchets industriels spéciaux en provenance d'autres cantons doivent en général couvrir les frais effectifs de traitement, y compris les frais
-financiers. Toutefois, en cas de besoin en déchets pour le bon fonctionnement des installations, ceux-ci peuvent bénéficier des mêmes taxes de traitement qu'appliquées aux
-entreprises du canton.
-7 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
+3 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
 diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
-déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
-8 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
+déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.(20)
+4 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
 Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
-accordés.
+accordés.(20)
+5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sous-produits
+animaux, du 23 juin 2004 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.(20)
 
 RSG
 
@@ -902,9 +902,11 @@ vigueur
 
 17.12.2007
 11.11.2008
+01.12.2008
 
 01.01.2008
 11.11.2008
+01.01.2009
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -945,3 +947,8 @@ a. : 6/3 (d. : 6/4 >> 6/3), 23, 23A, 24/3
 1850d, annexe lettre d
 18. n. : 2/3; n.t. : 50/1, 52, 53/2, annexe
 19. n.t. : rectification selon 7C/1, B 2 05 (15B/3, 40/b)
+20. n. : taxes de traitement/5;
+n.t. : 31, 33, 38/1a, 47, 53/2, 53/3, 53/4, annexe;
+a. : 48, taxes de traitement/3-6
+(d. : taxes de traitement/7-8 >>
+taxes de traitement/3-4)
