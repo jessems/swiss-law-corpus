@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/131495/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "pdf"
 ---
 
-Adopté le 25.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2007 (en vigueur)
+Adopté le 25.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'application vaudoise de la loi fédérale sur l'assurance-maladie
@@ -96,16 +96,15 @@ famille ainsi que de la hauteur de la prime. L'affiliation d'office est annulée
 
 Il ne peut y avoir de double affiliation, ni interruption de l'affiliation.
 
+832.01
+
+L. d'applic. LAMal
+
 Art. 7
 Dissolution d'un assureur
 1
 En cas de dissolution d'un assureur sans reprise par un autre assureur, si les assurés ne se réaffilient pas dans un délai fixé
 par le règlement A, le département procédera à leur attribution aux autres assureurs.
-
-832.01
-
-L. d'applic. LAMal
-
 Art. 8
 Données statistiques
 1
@@ -168,7 +167,7 @@ et vise la déclaration du requérant.
 
 Les apprentis et étudiants, dès le début de leur 19ème année, lorsque leurs parents n'ont pas droit au subside, bénéficient
 par analogie de la même procédure, qui prend en compte leur situation financière ainsi que celle de leurs parents (art. 277,
-al. 2 CC) A.
+al. 2 CC A).
 3
 
 Les étudiants étrangers qui vivent seuls en Suisse, devant disposer des moyens financiers nécessaires au sens de
@@ -187,6 +186,11 @@ pénibles et dignes d'intérêt.
 
 La requête doit être motivée et adressée par écrit à l'OCC, qui communique sa décision à l'assuré ou à son représentant
 légal ainsi qu'à l'assureur.
+
+832.01
+
+Assurance-maladie
+
 Art. 14
 Exclusion du subside par d'autres régimes sociaux 1
 1
@@ -197,10 +201,6 @@ régime d'assurances ou de prestations sociales.
 
 Demeure réservée la prise en charge de la participation aux coûts par les régimes des prestations complémentaires à
 l'AVS/AI, de l'aide sociale ainsi que de celui issu du revenu minimum de réinsertion.
-
-832.01
-
-Assurance-maladie
 
 Chapitre II
 
@@ -272,29 +272,37 @@ Le subside est payé par l'Etat à l'assureur de l'ayant droit.
 Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au sens de la présente loi et de son règlement A.
 
 Art. 21
-Décision et opposition 1
+Décision et opposition 1, 7
 1
 L'OCC calcule le revenu déterminant, se prononce sur le principe du droit à un subside et en fixe le montant.
 2
 
-L'OCC en avise par écrit l'assureur, l'agence communale et l'assuré en informant ce dernier que, faute d'opposition écrite
-adressée dans les 30 jours à l'OCC, son prononcé vaudra décision définitive.
+L'OCC notifie sa décision à l'assureur, à l'agence communale et à l'assuré.
+
+2bis
+
+L'assuré peut former opposition contre la décision auprès de l'OCC.
+
 3
 
-Si l'assuré a fait opposition en temps utile, l'OCC lui notifie une décision motivée avec indication du droit, du délai et de
-l'autorité de recours (art. 28) ; il en informe l'assureur et l'agence communale.
+…
+
 4
 
 L'opposition n'a pas d'effet suspensif.
+
+5
+
+La loi sur la procédure administrative Aest applicable.
+
+832.01
+
+L. d'applic. LAMal
 
 Art. 22
 Renouvellement périodique
 1
 La décision d'octroi du subside est renouvelée périodiquement selon les modalités fixées par le règlement A.
-
-832.01
-
-L. d'applic. LAMal
 
 Chapitre III
 
@@ -368,38 +376,36 @@ TITRE IV
 VOIES DE DROIT ET RESTITUTION
 
 Art. 28
-Recours 1
+Recours 1, 6
 1
-Le recours contre les décisions de l'OCC est formé par écrit, en deux exemplaires déposés auprès du greffe du Tribunal
-des assurances, dans les trente jours suivant la communication de la décision contestée. L'enveloppe contenant la décision
-doit y être jointe.
+Les décisions de l'OCC peuvent faire l’objet d’un recours au Tribunal cantonal.
 2
 
 Le recours n'a pas d'effet suspensif.
 
 Art. 29
-Tribunal cantonal des assurances
+Tribunal cantonal 6
 1
-Conformément à l'article 86 LAMal A, les décisions rendues sur opposition par les assureurs peuvent faire l'objet d'un
-recours au Tribunal des assurances prévu aux chapitres I à III de la loi du 2 décembre 1959 sur le Tribunal des assurances B.
+Le Tribunal cantonal statue sur les recours contre les décisions rendues sur opposition par les assureurs en application de
+l'article 86 LAMal A.
 Art. 30
-Tribunal arbitral cantonal
+Tribunal arbitral des assurances 6
 1
-Conformément à l'article 89 LAMal A, les litiges entre assureurs et fournisseurs de prestations sont jugés par le Tribunal
-arbitral des assurances prévu au chapitre IV de la loi du 2 décembre 1959 sur le Tribunal des assurances B.
+Le Tribunal arbitral des assurances statue sur les litiges entre assureurs et fournisseurs de prestations en application de
+l'article 89 LAMal A.
 Art. 31
 Restitution des subsides indûment perçus
 1
 Les subsides indûment perçus, sur la base d'indications inexactes de l'assuré ou de l'assureur, doivent être restitués à l'Etat.
-2
-
-Le droit de demander la restitution se prescrit par cinq ans après le paiement. Si le droit de demander restitution naît d'un
-acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
 
 Assurance-maladie
 
 832.01
 
+2
+
+Le droit de demander la restitution se prescrit par cinq ans après le paiement. Si le droit de demander restitution naît d'un
+acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est déterminant.
 3
 
 Les subsides indûment perçus et versés à un assureur par l'OCC lui seront restitués par l'assuré fautif ou par l'assureur
@@ -434,7 +440,7 @@ Tableau des modifications ( LVLAMal )
 832.01
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi d'application vaudoise de la loi fédérale sur l'assurancemaladie (LVLAMal)
 du 25.06.1996
@@ -544,24 +550,24 @@ EMPL :
 1er débat :
 27.11.2001 pm 5690
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 (RA/FAO 2001 789)
 
@@ -587,7 +593,7 @@ Alinéa(s)
 En vigueur le
 Etat
 Modification
-historique article
+historique
 25
 
 (RA/FAO 2003 776)
@@ -625,26 +631,26 @@ ev le 01.01.2005
 
 bloc le 24.11.2003
 
-832.01-04
-
 Alinéa(s)
 1
 2-4
 
+historique
+historique
+historique
+historique
+
+832.01-04
+
 modif. en
-bloc le 30.08.2005
 
 (RA/FAO 16.09.2005)
-
-historique article
-historique article
-historique article
-historique article
 
 ev le 01.01.2006
 
 (RA/FAO 11.11.2005)
 
+bloc le 30.08.2005
 EMPL :
 23.08.2005 pm 2370
 
@@ -671,7 +677,7 @@ modif. en
 
 (RA/FAO 10.11.2006)
 
-historique article
+historique
 
 ev le 01.01.2007
 
@@ -709,9 +715,9 @@ modif. en
 
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -738,11 +744,15 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -756,19 +766,41 @@ Alinéa(s)
 2bis,5
 3
 
+832.01-08
+
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
+
+modif. en
 
 Etat
 Modification
 Introduction
 Abrogation
 
-historique article
-historique article
-historique article
+(RA/FAO 22.06.2010)
+
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 17.08.2010)
+
+bloc le 15.06.2010
+Actes liés
+Art.
+25
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (LVLAMal)
 
@@ -847,7 +879,7 @@ Art. 12
 
 lien vers article
 
-Comm. A : Code civil suisse 10.12.1907 (RS 210)
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 Comm. B : Ordonnance du 06.10.1986 limitant le nombre des étrangers (RS 823.21)
 Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
@@ -866,6 +898,12 @@ lien vers article
 
 Comm. A : Règlement du 18.09.1996 concernant la loi du 25.06.1996 d'application vaudoise de la loi
 fédérale sur l'assurance-maladie ( RSV 832.01.1)
+
+Art. 21
+
+lien vers article
+
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 22
 
@@ -900,11 +938,9 @@ Art. 29
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-Comm. B : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
 
 Art. 30
 
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-Comm. B : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
