@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.121.2"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66093/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12815"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ A
 
 Hervorragend:
 
-ausgezeichnete Leistungen, nur wenig unbe-deutende
+ausgezeichnete Leistungen, nur wenig unbedeutende
 Fehler
 
 B
@@ -105,8 +105,8 @@ FX
 
 Nicht bestanden:
 
-das heisst es sind Verbesserungen erforderlich, bevor die
-Leistungen anerkannt werden
+das heisst es sind Verbesserungen erforderlich, bevor
+die Leistungen anerkannt werden
 
 F
 
@@ -118,7 +118,7 @@ ECTS-Punkte
 
 es sind erhebliche Verbesserungen erforderlich
 
-Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Ba-chelor- und Masterprüfungselement sowie für die
+Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelor- und Masterprüfungselement sowie für die
 Bachelor- und die Masterarbeit ist im jeweiligen Studienplan festgelegt.
 II.
 
@@ -202,7 +202,7 @@ Prüfungskommission
 
 1 Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier bis sechs Mitgliedern besteht und sich
 aus der Rektorin oder dem Rektor der Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche
-sowie einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
+sowie mindestens einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt. 9
 2 Sie entscheidet:
 
 a.
@@ -224,15 +224,16 @@ Art. 10
 Examinierende
 
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
-2 Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den
-Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
+2 Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen und -experten die von den Studierenden
 
+erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und –experten. 9
 Art. 11
 
 Fachexpertinnen und -experten
 
-1 Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und –experten ein, die bei der Bachelor- und der
-Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.
+1 Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten ein, die bei der Bachelor- und der
+
+Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen. 9
 2 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
 
 III.
@@ -285,8 +286,10 @@ Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
 3 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
-Sekundarstufe I
+2.
+
+Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
+
 Art. 16
 
 Grundsatz
@@ -338,9 +341,8 @@ Masterprüfung.
 2 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden Dozierenden unter Beizug einer weiteren
 
 Fachexpertin oder einem weiteren Fachexperten bewertet. 8
-3 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal
-überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht
-bestanden.
+3 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht
+fristgerecht eingereichte Bachelor- oder Masterarbeit gilt als nicht bestanden.
 
 Art. 20
 
@@ -458,7 +460,7 @@ Rechtsmittel
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die
 Verwaltungsrechtspflege vom 3. Juli 1972 6 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und
 begründet Verwaltungsbeschwerde geführt werden.
-2 Die Beschwerdefrist beträgt 20 Tage.
+2 Die Beschwerdefrist beträgt 30 Tage. 9
 
 Art. 27b is
 
@@ -472,8 +474,8 @@ Inkrafttreten
 
 1 Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 2 Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz
-vom 6. Februar 2004 7 aufgehoben.
 
+vom 6. Februar 2004 7 aufgehoben.
 Endnoten
 1
 
@@ -510,3 +512,7 @@ A 2004, 371; A 2005, 1948
 8
 
 Fassung gemäss Konkordatsratsbeschluss vom 4. Juli 2007, A 2007, 1412; in Kraft seit 1. August 2007
+
+9
+
+Fassung gemäss Konkordatsratsbeschluss vom 18. Dezember 2008, A 2009, 311; in Kraft seit 1. Januar 2009
