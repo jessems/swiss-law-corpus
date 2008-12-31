@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/180600/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/180601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Richtpositionen.
 §§ 1 Abs. 3, 6 Abs. 2 und 3, 24 Abs. 1 sowie 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
 
 1
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
@@ -128,7 +128,7 @@ und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad person
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 
 3
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
@@ -195,44 +195,37 @@ angepasst.
 2
 Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
 Kinderzulagen
-§ 16. Mitarbeiterinnen und Mitarbeiter haben einen Anspruch auf
-Kinderzulagen für ihre in der Schweiz oder im Ausland lebenden Kinder. Sind mehrere Personen anspruchsberechtigt, wird höchstens der
-Betrag einer vollen Zulage ausgerichtet.
-2
-Bei der Festlegung der Höhe der Kinderzulage wird berücksichtigt:
-a) das Alter des Kindes;
-b) das Vorliegen einer Ausbildungssituation beim Kind;
-c) ein allfälliger Anspruch des Kindes auf Invalidenrente;
-d) ein allfälliges Einkommen bzw. Ersatzeinkommen des Kindes.
-3
-Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer
-Verordnung. Insbesondere regelt er die Anspruchskonkurrenz, den
-Anspruch bei Teilzeitbeschäftigten, die Nachforderung sowie die
-Rückerstattung von Kinderzulagen.
+§ 16.9) Der Anspruch auf Familienzulagen richtet sich nach dem kantonalen Einführungsgesetz zum Bundesgesetz über die Familienzulagen.
 
 7)
 
 § 15 eingefügt durch GRB vom 10. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am
 13. 1. 2001). Dadurch wurde der bisherige § 15 zu § 15a.
-8)
 § 15a: Siehe Fussnote 7.
+9)
+§ 16 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes vom 4. 6. 2008
+(wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1).
+8)
 
 5
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
 Staatspersonal: Lohn und Entschädigungen
 
 Unterhaltszulage
-§ 17. Mitarbeiterinnen und Mitarbeiter, die gemäss § 16 dieses Gesetzes eine Kinderzulage erhalten oder eine Kinderzulage über den Alimentenweg beziehen, haben Anspruch auf eine Unterhaltszulage. Der
-Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kinderzulage gemäss § 16 dieses Gesetzes.
+§ 17.10) Mit dem Entstehen eines Anspruchs auf Familienzulagen
+nach den massgebenden Bestimmungen gemäss § 16 dieses Gesetzes
+haben die Mitarbeiterinnen und Mitarbeiter auch Anspruch auf Unterhaltszulagen. Der Anspruch auf die Unterhaltszulage erlischt in der
+Regel mit dem Verlust des Anspruchs auf Familienzulagen.
 2
 Ebenfalls Anspruch auf eine Unterhaltszulage haben Mitarbeiterinnen und Mitarbeiter, wenn sie im Sinne von Art. 328 ZGB für den Unterhalt von im gleichen Haushalt lebenden Verwandten aufkommen.
 Davon ausgenommen ist die Unterhaltspflicht des Ehegatten bzw. der
-Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partnerin.9)
+Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partnerin.
 3
-In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
+In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen. Insbesondere regelt er den Wegfall des Anspruchs sowie
+die Höhe der Unterhaltszulagen. Er kann weitere Anspruchsvoraussetzungen und Anspruchsgrundlagen festlegen.
 Dienstwohnung
 § 18. Mitarbeiterinnen und Mitarbeiter, die eine Dienstwohnung bewohnen, haben hiefür eine angemessene Miete zu entrichten.
 2
@@ -243,11 +236,14 @@ und allfällige Familienangehörige sowie Mitbewohnerinnen und Mitbewohner zu en
 2
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 
-9)
+10)
 
 6
 
-§ 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+§ 17: Abs. 1 und 3 in der Fassung von § 36 Ziff. 1 des Familienzulagengesetzes
+vom 4. 6. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.0324.1); Abs. 2 in der
+Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007;
+Ratschlag Nr. 05.1156.01).
 
 Lohngesetz
 
@@ -285,7 +281,7 @@ umgewandelt werden. Der Urlaub kann auf 5 Jahre verteilt bezogen
 werden.
 
 7
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
@@ -294,14 +290,14 @@ Staatspersonal: Lohn und Entschädigungen
 Weiterzahlung des Lohnes im Todesfall
 § 24. Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich
 beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss
-Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt10) diese Frist um höchstens 3
+Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt11) diese Frist um höchstens 3
 Monate verlängern.
 2
 Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der
 Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene
 an deren Lebensunterhalt nicht beigetragen hat.
 Ruhegehalt für Magistratspersonen
-§ 24a.11) Scheidet eine Magistratsperson gemäss § 45 des Gesetzes betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz) aus
+§ 24a.12) Scheidet eine Magistratsperson gemäss § 45 des Gesetzes betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz) aus
 dem Amt, ohne dass Vorsorgeleistungen der Pensionskasse fällig werden, so besteht Anspruch auf ein Ruhegehalt.
 2
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem
@@ -325,8 +321,8 @@ den Mehrbetrag gekürzt.
 6
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-10)
 11)
+12)
 
 8
 
@@ -342,16 +338,16 @@ Lohngesetz
 Ausführungsbestimmungen
 § 25. Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt12) zum Erlass von Richtlinien für die
+Er ist befugt, das Personalamt13) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
 
 fünfter abschnitt
 Übergangsordnung, Abänderung anderer Gesetze,
 Schlussbestimmungen
 Beamtenstellung
-§ 26.13)
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung14)
-§ 27.15) Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter
+§ 26.14)
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung15)
+§ 27.16) Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter
 wird wie folgt geändert:
 In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Umfang
 von einem Prozentpunkt nicht gewährt.
@@ -359,39 +355,39 @@ von einem Prozentpunkt nicht gewährt.
 Die Massnahme gemäss Abs. 1 erfolgt ab 1. Januar nach Wirksamwerden der Totalrevision des Pensionskassengesetzes und entfällt nach
 spätestens 30 Jahren.
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den Stufenaufstieg
-§ 27a.16)
-§ 27b.17)
+§ 27a.17)
+§ 27b.18)
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
-§ 27c.18)
+§ 27c.19)
 
-12)
+13)
 
 § 25 Abs. 2: Siehe Fussnote 2.
 § 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-14)
-§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
 15)
+§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+16)
 § 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-16)
+17)
 §§ 27a, 27b und 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.
 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-17)
-§ 27b: Siehe Fussnote 16.
 18)
-§ 27c: Siehe Fussnote 16.
-13)
+§ 27b: Siehe Fussnote 17.
+19)
+§ 27c: Siehe Fussnote 17.
+14)
 
 9
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
 Staatspersonal: Lohn und Entschädigungen
 
 Versicherung der Lohnerhöhung
-§ 28.19)
-§ 29.20)
+§ 28.20)
+§ 29.21)
 Zulagen
 § 30. Auf den 1. Juli 1995 fallen sämtliche bisher gemäss den §§ 15 und
 18 des Lohngesetzes vom 12. November 1970 bewilligten Zulagen weg.
@@ -405,7 +401,7 @@ Dienstaltersgeschenk
 In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvorsteherin, ob von der Forderung der Freizeitabgeltung
 für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
 Änderung anderer Gesetze
-§ 32.21)
+§ 32.22)
 Aufhebung bisherigen Rechts
 § 33. Durch dieses Gesetz werden folgende Gesetze aufgehoben:
 1. Gesetz betreffend die Einreihung und Entlöhnung der Mitarbeiter
@@ -418,13 +414,13 @@ Rechtskraft und Wirksamkeit
 und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 1. Juli 1995 in Wirksamkeit gesetzt.
 
-19)
+20)
 
 § 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-20)
-§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
 21)
+§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
+22)
 § 32: Diese Änderungen werden hier nicht abgedruckt.
 
 10
@@ -433,7 +429,7 @@ und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 
 Lohngesetz
 
-Anhang 122)
+Anhang 123)
 Lohntabelle 2008
 (Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25;
 Basis: Index der Basler Konsumentenpreise; Stand: 102,3 Punkte)
@@ -567,16 +563,44 @@ CHF
 301'236.00
 322'838.75
 
-22)
+23)
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
 (wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 8. 1. 2008.
 
 11
-1. 1. 2008 78
+1. 1. 2009 81
 
 164.100
 
 12
 
 Staatspersonal: Lohn und Entschädigungen
+
+164.100
+
+Lohngesetz
+
+neuer Stufenverlauf
+Stufe
+
+Intervall
+
+A– 1
+1– 3
+3– 5
+5–12
+12–19/20
+19/20–31
+
+4%
+4%
+3%
+2%
+1%
+1,5%*
+
+* alle 2 Jahre
+
+13
+1. 1. 2009 81
