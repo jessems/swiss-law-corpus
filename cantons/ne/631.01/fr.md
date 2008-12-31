@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54391/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/54393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les contributions directes (RELCdir)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -50,21 +50,23 @@ précédente.
 
 CHAPITRE 4
 Autorité parentale conjointe
-Art. 4 Lorsque les père et mère sont taxés séparément, qu'ils exercent
+Art. 42) Lorsque les père et mère sont taxés séparément, qu'ils exercent
 l'autorité parentale conjointement, que les enfants séjournent alternativement
 de manière équivalente chez l'un et l'autre, et qu'aucune contribution
-d'entretien n'est versée en faveur des enfants, la déduction pour famille
-monoparentale ainsi que la déduction pour enfants sont réparties
+d'entretien n'est versée en faveur des enfants, la déduction pour enfants est
 FO 2000 No 85
 1)
 RSN 631.0
+2)
+Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
 
 1
 
 631.01
-conformément aux dispositions contenues dans la convention ratifiée par le
-juge (art. 133, al. 3, et 298a, al. 1, CC)2) ou, à défaut, par moitié entre les père
-et mère.
+répartie conformément aux dispositions contenues dans la convention ratifiée
+par le juge (art. 133, al. 3, et 298a, al. 1, CC)3) ou, à défaut, par moitié entre les
+père et mère. Le barème prévu aux articles 40, alinéa 3, et 50, alinéa 3, LCdir
+est appliqué au parent ayant le revenu net le plus élevé.
 
 CHAPITRE 5
 Imposition d'après la dépense
@@ -134,8 +136,7 @@ sont déductibles que les frais visés à l'article 6, alinéa 1.
 
 Le taux d'impôt applicable pour ces revenus est fixé selon le principe de la
 progression intégrale conformément à l'article 8, alinéa 1, LCdir.
-
-2)
+3)
 
 2
 
@@ -198,7 +199,7 @@ supérieure
 1,80
 0,80
 
-Frais d'entretien et Art. 133) 1Sont déductibles en particulier les frais suivants:
+Frais d'entretien et Art. 134) 1Sont déductibles en particulier les frais suivants:
 d'exploitation
 a) frais effectifs
 a) les frais d'entretien:
@@ -211,28 +212,26 @@ couvrir que les frais d'entretien d'installations communes;
 b) les frais d'exploitation:
 les contributions périodiques pour l'enlèvement des ordures ménagères,
 l'épuration des eaux, les redevances en matière de droits d'eau, l'éclairage
-et le nettoyage des rues; les taxes foncières prélevées, cas échéant, par
-les communes; les rétributions au concierge; les frais d'entretien et
-d'éclairage des pièces utilisées en commun, de l'ascenseur, etc., en tant
-que ces frais d'exploitation concernent des immeubles ou des parts
-d'immeubles loués à des tiers et dans la mesure où le propriétaire les
-assume;
+et le nettoyage des rues; les taxes foncières prélevées, cas échéant, par les
+communes; les rétributions au concierge; les frais d'entretien et d'éclairage
+des pièces utilisées en commun, de l'ascenseur, etc., en tant que ces frais
+d'exploitation concernent des immeubles ou des parts d'immeubles loués à
+des tiers et dans la mesure où le propriétaire les assume;
 c) les primes d'assurances:
 les primes d'assurances de choses (assurance-incendie, assurances contre
 les dégâts des eaux et le bris de glaces et assurance-responsabilité civile);
 d) les frais d'administration:
 les frais de port, de téléphone, d'annonces, d'imprimés, de poursuite et les
 rétributions au gérant, etc. (seulement les dépenses effectives; les
-
-3)
+indemnités pour le travail effectué par le propriétaire ne sont pas
+déductibles).
+4)
 
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 3
 
 631.01
-indemnités pour le travail effectué par le propriétaire ne sont pas
-déductibles).
 2
 
 Ne sont notamment pas déductibles les frais suivants:
@@ -258,7 +257,7 @@ Constituent également des immeubles les parts de copropriété d'un immeuble
 b) déduction
 forfaitaire
 
-Art. 144) 1Au lieu du montant effectif des frais et primes ainsi que des
+Art. 145) 1Au lieu du montant effectif des frais et primes ainsi que des
 investissements destinés à économiser l'énergie, qui sont assimilés aux frais
 d'entretien, le contribuable peut faire valoir une déduction forfaitaire.
 2
@@ -279,7 +278,7 @@ c) liberté de
 choisir du
 contribuable
 
-Art. 155) Le contribuable peut choisir, lors de chaque période fiscale et pour
+Art. 156) Le contribuable peut choisir, lors de chaque période fiscale et pour
 chaque immeuble, entre la déduction des frais effectifs et la déduction
 forfaitaire.
 
@@ -299,8 +298,9 @@ b) exception
 Art. 17 Si les mesures mentionnées à l'article 16 sont subventionnées par la
 collectivité publique, le contribuable ne peut faire valoir la déduction que sur
 les frais qu'il doit lui-même supporter.
-4)
+
 5)
+6)
 
 4
 
@@ -314,30 +314,45 @@ des investissements
 Art. 18 La détermination des investissements considérés comme mesures en
 faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies
 renouvelables s'effectue conformément à l'ordonnance du Département fédéral
-des finances, du 24 août 19926).
+des finances, du 24 août 19927).
 
 d) taux de
 déduction
 
-Art. 197) Le taux de déduction pour les mesures en faveur de l'utilisation
-rationnelle de l'énergie et du recours aux énergies renouvelables se monte à
-50% au cours des cinq premières années après l'acquisition de l'immeuble et,
-passé ce délai, à 100%.
+Art. 198) Le taux de déduction pour les mesures en faveur de l'utilisation
+rationnelle de l'énergie se monte à 50% au cours des cinq premières années
+après l'acquisition de l'immeuble et, passé ce délai, à 100%.
+2
 
+Les dépenses d’investissement liées aux installations utilisant des énergies
+renouvelables (énergie solaire, géothermie, chaleur ambiante captée avec ou
+sans pompe à chaleur, énergie éolienne et biomasse (y compris le bois et le
+biogaz)) sont intégralement déductibles dès l’acquisition de l’immeuble.
 e) nouvelle
 estimation
 cadastrale
 
-Art. 20 Les dépenses d'investissement augmentent la valeur de l'immeuble et
+Art. 209) 1Les dépenses d’investissement liées aux mesures en faveur de
+l’utilisation rationnelle de l’énergie augmentent la valeur de l’immeuble et
 entrent dans le calcul de la nouvelle estimation cadastrale à raison des 2/3
-dans le cas de la transformation d'un ancien bâtiment; elles sont intégralement
-comprises dans le coût d'une nouvelle construction.
+dans le cas de la transformation d’un ancien bâtiment.
+2
 
+Les dépenses d’investissement liées aux installations utilisant des énergies
+renouvelables n’augmentent pas la valeur de l’immeuble dans le cas de la
+transformation d’un ancien bâtiment.
+3
+
+En cas de nouvelle construction, les dépenses d’investissement prévues aux
+alinéas 1 et 2 sont prises en considération lors de la détermination de
+l’estimation cadastrale conformément au règlement concernant la
+détermination de l’estimation cadastrale des immeubles (bâtiments et terrains
+non agricoles) ((REI), du 1er novembre 200010).
 Révision
 intermédiaire
 
-Art. 218) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans le
-cadre de l'article 209, alinéa 4, LCdir est soumise, quelle qu'en soit l'issue, à
+Art. 2111) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans
+le cadre de l'article 209, alinéa 4, LCdir est soumise, quelle qu'en soit l'issue, à
 un émolument de base de 200 francs auquel s’ajoute un émolument calculé
 selon le temps consacré et d’après le tarif horaire prévu à l’article 41.
 2
@@ -360,8 +375,28 @@ après une modification survenue dans les plans cadastraux.
 b) consultation du
 fichier; frais
 
-Art. 239) 1La délivrance d'un extrait de l'état immobilier est soumise à un
+Art. 2312) 1La délivrance d'un extrait de l'état immobilier est soumise à un
 émolument de 20 francs.
+
+7)
+
+RS 642.116.1
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1er janvier 2004 et A du 20
+août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+9)
+Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+10)
+RSN 631.022
+11)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+12)
+Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
+98)
+8)
+
+5
+
+631.01
 2
 
 Un renseignement communiqué oralement est soumis à un émolument de 10
@@ -380,20 +415,6 @@ avec lui.
 
 Les frais que l'employeur ou qu'un tiers a pris à sa charge, les dépenses
 privées résultant de la situation professionnelle du contribuable (dépenses
-6)
-7)
-8)
-9)
-
-RS 642.116.1
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1er janvier 2004
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
-98)
-
-5
-
-631.01
 privées dites de représentation) et les frais d'entretien du contribuable et de sa
 famille ne sont pas déductibles.
 Epoux
@@ -418,9 +439,9 @@ leur nécessité sur le plan professionnel.
 Frais de
 déplacement
 
-Art. 27 1Au titre des frais nécessaires de déplacement entre le domicile et le
-lieu de travail, le contribuable qui utilise les transports publics peut déduire ses
-dépenses effectives.
+Art. 2713) 1Au titre des frais nécessaires de déplacement entre le domicile et
+le lieu de travail, le contribuable qui utilise les transports publics peut déduire
+ses dépenses effectives.
 2
 
 En cas d'utilisation d'un véhicule privé, le contribuable peut déduire, au titre
@@ -445,11 +466,18 @@ Fr. 700.– par an
 
 Fr. 0,40 par kilomètre parcouru
 
+13)
+
+6
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+631.01
 – Autos ...............................
 
-Fr. 0,65 pour les 10000 premiers km parcourus
-Fr. 0,45 pour les 5000 km suivants
-Fr. 0,30 pour le surplus
+Fr. 0,70 pour les 10.000 premiers km parcourus
+Fr. 0,50 pour les 5000 km suivants
+Fr. 0,35 pour le surplus
 
 5
 
@@ -460,7 +488,7 @@ Surplus de
 dépenses pour
 repas
 
-Art. 2810) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
+Art. 2814) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
 justification de frais plus élevés étant exclue) lorsque:
 a) le contribuable ne peut prendre un repas principal à la maison parce son
 domicile et son lieu de travail sont très éloignés l'un de l'autre ou parce que
@@ -472,13 +500,6 @@ Seule la demi-déduction est autorisée lorsque l'employeur contribue à
 l'abaissement du prix des repas (contribution en espèces, remise de bons,
 etc.) ou lorsque les repas peuvent être pris dans une cantine, dans un
 restaurant pour le personnel ou un restaurant de l'employeur.
-10)
-
-6
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
-631.01
 3
 
 Aucune déduction n'est admise lorsque l'estimation des prestations en nature
@@ -502,16 +523,16 @@ revendiquées en même temps que celles qui figurent à l'article 31, alinéa 2.
 Forfaits
 
 Déduction totale pour repas principal
-Par jour ..................................................................................
-Par an ....................................................................................
+Par jour .......................................................................................
+Par an .........................................................................................
 
 Fr.
 15.—
 Fr. 3.200.—
 
 Demi-déduction pour repas principal
-Par jour ..................................................................................
-Par an ....................................................................................
+Par jour .......................................................................................
+Par an .........................................................................................
 Autres frais
 personnels
 
@@ -519,7 +540,7 @@ Fr.
 7,50
 Fr. 1.600.—
 
-Art. 29 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
+Art. 2915) 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
 déduction forfaitaire, les dépenses indispensables à l'exercice de la profession,
 soit l'outillage professionnel (y compris le matériel informatique et les logiciels),
 les ouvrages professionnels, l'utilisation d'une chambre de travail privée, les
@@ -529,16 +550,26 @@ vêtements, l'exécution de travaux pénibles, etc.
 
 La déduction forfaitaire doit être réduite de manière appropriée si l'activité
 n'est exercée que pendant une partie de l'année ou à temps partiel.
+
+14)
+15)
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+7
+
+631.01
 3
 
 Forfaits
 
 3% du salaire net
-au minimum, par an ...............................................................
-au maximum, par an ..............................................................
+au minimum, par an ....................................................................
+au maximum, par an ...................................................................
 
-Fr. 1.900.–
-Fr. 3.800.–
+Fr. 2.000.–
+Fr. 4.000.–
 
 Frais de
 perfectionnement
@@ -551,7 +582,7 @@ contribuable. Ne sont pas déductibles les frais de formation proprement dits.
 Séjour hors du
 domicile
 
-Art. 3111) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
+Art. 3116) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
 autre canton où il travaille et qui doit par conséquent y passer la nuit, mais qui,
 les jours fériés, regagne régulièrement son domicile fiscal, peut déduire
 forfaitairement le surplus de dépenses résultant de son séjour hors du lieu de
@@ -561,34 +592,18 @@ domicile. La justification de frais plus élevés est exclue.
 Les déductions forfaitaires pour le surplus de dépenses résultant des repas
 pris hors du domicile s'élèvent à:
 Déduction totale
-Par jour ..................................................................................
-
-11)
-
-Fr.
+Par jour ....................................................................................... Fr.
+Par an ......................................................................................... Fr.
 
 30.—
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
-7
-
-631.01
-Par an ....................................................................................
-
-Fr.
-
 6.400.—
 
-Fr.
-Fr.
+Déduction partielle
+Par jour ....................................................................................... Fr.
+Par an ......................................................................................... Fr.
 
 22,50
 4.800.—
-
-Déduction partielle
-Par jour ..................................................................................
-Par an ....................................................................................
 
 La déduction partielle doit être appliquée lorsque, conformément à l'article 28,
 alinéa 2, seule une demi-déduction est admise pour l'un des repas principaux.
@@ -603,21 +618,21 @@ Au titre de frais nécessaires de déplacement, le contribuable peut déduire le
 dépenses résultant du retour régulier au domicile fiscal ainsi que les frais
 nécessités au lieu de séjour par le déplacement entre le logement et le lieu de
 travail, conformément à l'article 27.
-Activité accessoire Art. 3212) 1Une déduction forfaitaire est autorisée pour les frais du contribuable
+Activité accessoire Art. 3217)
 occasionnelle
 
-qui exerce occasionnellement une activité lucrative accessoire.
+1
+
+Une déduction forfaitaire est autorisée pour les frais du
+contribuable qui exerce occasionnellement une activité lucrative accessoire.
 
 2
 
 Forfait
 
 20% du revenu net
-au minimum, par an ...............................................................
-au maximum, par an ..............................................................
-
-Fr.
-Fr.
+au minimum, par an .................................................................... Fr.
+au maximum, par an ................................................................... Fr.
 
 800.–
 2.400.–
@@ -626,6 +641,15 @@ CHAPITRE 8
 Remploi
 Art. 33 1Le remplacement en franchise d'impôt d'un actif immobilisé
 nécessaire à l'exploitation, de l'habitation principale du contribuable ou d'un
+16)
+17)
+
+8
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+631.01
 immeuble agricole ou sylvicole doit intervenir au plus tard dans un délai de
 deux ans à compter de la réalisation de l'ancien actif.
 2
@@ -651,14 +675,6 @@ toutefois dépasser 30.000 francs.
 
 Si le contribuable séjourne au moins trois mois consécutifs dans une
 commune neuchâteloise autre que celle de son domicile, la fortune et le
-
-12)
-
-8
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
-631.01
 revenu mobiliers sont répartis entre les deux communes au prorata du temps
 passé sur leurs territoires.
 Entreprise sise
@@ -773,13 +789,22 @@ domicile alternant ou possède, à côté de son domicile et dans une autre
 commune neuchâteloise, un lieu de séjour au sens de l'article 34, seuls le
 revenu et la fortune imposables attribués à la commune de domicile en
 vertu du présent article font l'objet d'une répartition entre les deux
+
+9
+
+631.01
 communes de domicile ou entre la commune du domicile et celle du lieu de
 séjour.
 
 CHAPITRE 10
-Consultation des registres d'impôt
-Art. 36 1Les bases de taxation (revenu, fortune, bénéfice, capital) contenues
-dans les registres d'impôt peuvent être consultées gratuitement:
+Consultation des registres d'impôt et du Système intégré des
+personnes physiques (SIPP)18)
+1. Consultation
+des registres
+d’impôt
+
+Art. 3619) 1Les bases de taxation (revenu, fortune, bénéfice, capital)
+contenues dans les registres d'impôt peuvent être consultées gratuitement:
 a) dans les offices de perception de l'Etat pendant les jours et les heures
 d'ouverture, entre 10 et 12 heures;
 b) dans les bureaux des communes, aux heures fixées par chacune d'elles.
@@ -793,15 +818,163 @@ l'alinéa précédant et concernant la taxation annuelle d'un contribuable, un
 La communication d'un renseignement donné par écrit est soumise à un
 émolument de 12 francs et par téléphone à un émolument de 10 francs pour
 chaque taxation annuelle d'un contribuable.
+2. Consultation de
+la base de
+données SIPP
+a) compétences
 
-9
+Art. 36a20) 1Le Département de la justice, de la sécurité et des finances est
+compétent pour établir à quelles conditions la consultation par informatique de
+données fiscales peut être autorisée, au sens de l’article 176, alinéa 5, LCdir.
+2
+
+Le service des contributions exploite, pour l’accomplissement des tâches qui
+lui incombent en vertu de la loi, un système d’information SIPP (Système
+intégré des personnes physiques).
+3
+
+Il est l’autorité d’exécution du département pour octroyer, modifier ou
+supprimer les droits de consultation par informatique du SIPP, selon les
+principes de la LCdir et de la loi sur la protection des données, du 30
+septembre 200821) (ci-après: la LCPD).
+4
+
+Le service informatique de l'entité neuchâteloise est le gestionnaire du SIPP; il
+assume notamment la gestion technique des droits de consultation par
+informatique.
+b) conditions
+
+Art. 36b22) La consultation par informatique du SIPP est accordée aux
+autorités cantonales et communales définies à l’article 2, alinéa 2, LCPD, si:
+a) il existe une base légale autorisant cet accès ou si cet accès est nécessaire
+à l'accomplissement des tâches qui incombent à ces autorités en vertu de la
+loi et
+b) la fréquence de l’utilisation des données fiscales le justifie.
+
+c) niveaux de
+consultation
+
+Art. 36c23) 1L’étendue de la consultation par informatique est déterminée en
+fonction des besoins de l’autorité requérante.
+18)
+
+Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
+Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
+20)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+21)
+RSN 150.30
+22)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+23)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+19)
+
+10
 
 631.01
+2
+
+Le service des contributions met à disposition des autorités les niveaux de
+consultation suivants:
+a) accès restreint (dit «S»): montants de la fortune et du revenu imposables;
+b) accès moyen (dit «M»): accès restreint assorti des montants totaux des
+rubriques de la déclaration d’impôt;
+c) accès étendu (dit «L»): accès moyen complété par les montants figurant
+dans les rubriques et sous-rubriques.
+d) demande de
+consultation
+
+Art. 36d24) 1L’autorité requérante, par son responsable, adresse au service
+des contributions une demande de consultation par informatique.
+2
+
+Cette demande doit mentionner:
+
+a) les buts et les bases légales de la consultation;
+b) les niveaux de consultation requis;
+c) l’identité et la fonction des collaborateurs de l’autorité devant bénéficier de
+la consultation par informatique.
+e) contrat
+d’utilisateurs
+
+Art. 36e25) Si la consultation du SIPP par informatique est accordée, l’autorité
+utilisatrice signe un contrat d'utilisation avec le service des contributions,
+rappelant leurs obligations respectives.
+
+f) obligations des
+utilisateurs
+
+Art. 36f26) 1L’autorité utilisatrice du SIPP, par son responsable, est soumise
+aux obligations suivantes:
+a) traiter les données du SIPP dans le respect du secret fiscal;
+b) ne les utiliser que dans le but pour lequel leur consultation a été accordée;
+c) contacter sans délai le service des contributions si les conditions qui ont
+permis l’octroi de la consultation du SIPP par informatique se sont
+modifiées, en particulier si la consultation n’est plus nécessaire à
+l’accomplissement de sa tâche légale ou si le niveau de consultation doit
+être restreint;
+d) n’accorder un droit de consultation par informatique du SIPP qu’aux
+collaborateurs dont la fonction nécessite un tel accès;
+e) communiquer sans délai au service du traitement de l’information toutes les
+mutations des collaborateurs qui ont une incidence sur les droits de
+consultation, tels le changement de poste ou le départ des intéressés;
+f) instruire de manière suffisante ses collaborateurs de leurs obligations en
+matière de secret et veiller au respect de ses instructions;
+g) faire respecter les règles et chartes édictées par le service du traitement de
+l’information, notamment en matière d’utilisation des ressources
+informatiques et de sécurité;
+h) prendre toutes les mesures nécessaires pour exclure un emploi abusif des
+données du SIPP.
+
+24)
+
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+26)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+25)
+
+11
+
+631.01
+2
+
+Demeurent réservées les autres obligations et la responsabilité des
+utilisateurs découlant de la législation cantonale en matière de protection des
+données.
+g) suppression
+des droits de
+consultation
+
+Art. 36g27) Lorsque l'autorité utilisatrice ne respecte pas les obligations qui lui
+incombent, ou que les conditions de consultation au sens de l’article 36b ne
+sont plus remplies, le service des contributions peut supprimer ses droits de
+consultation par informatique jusqu’à rétablissement d’une situation conforme
+à la loi.
+
+h) historique des
+transactions
+
+Art. 36h28) 1Le service informatique de l'entité neuchâteloise tient, à l’attention
+du service des contributions, un historique des transactions des utilisateurs du
+SIPP (procès-verbaux de journalisation).
+2
+
+Cet historique enregistre en particulier:
+
+a) l’identité des utilisateurs;
+b) les données consultées;
+c) le moment et la fréquence des consultations.
+3
+
+Cet historique est conservé durant au moins deux ans.
+
 CHAPITRE 11
 Frais divers de chancellerie
 Rappel
 
-Art. 3713) Le rappel adressé au contribuable pour qu'il remplisse ses
+Art. 3729) Le rappel adressé au contribuable pour qu'il remplisse ses
 obligations de procédure est soumis à un émolument de 40 francs.
 
 Prolongation de
@@ -811,14 +984,10 @@ d'impôt
 a) demande
 individuelle
 
-Art. 3814) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
+Art. 3830) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
 d'impôt est soumis aux émoluments suivants:
-a) pour une prolongation de délai entre le 30 avril et le 30 juin ..
-b) pour une prolongation de délai au-delà du 30 juin .................
-
-20 francs
-30 francs
-
+a) pour une prolongation de délai entre le 30 avril et le 30 juin ...... 20 francs
+b) pour une prolongation de délai au-delà du 30 juin ..................... 30 francs
 2
 
 La date du dépôt de la déclaration d'impôt est déterminante pour fixer
@@ -826,30 +995,44 @@ l'émolument.
 b) demande
 collective
 
-Art. 38a15) 1L'octroi de prolongations de délai pour le dépôt de déclarations
+Art. 38a31) 1L'octroi de prolongations de délai pour le dépôt de déclarations
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
 a) pour une première prolongation
-de délai au 30 juin .......................................
-
 20 francs par déclaration
+de délai au 30 juin ..............................................
 maximum 300 francs
-
 b) pour une deuxième prolongation de délai
 au 30 septembre, selon le tarif suivant:
-de 1 à 50 contribuables ...............................
-de 51 à 200 contribuables ...........................
-201 contribuables et plus .............................
+de 1 à 50 contribuables ......................................
+de 51 à 200 contribuables ..................................
+27)
 
 5 francs par déclaration
 4 francs par déclaration
+
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+29)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+30)
+Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
+avec effet rétroactif au 1er janvier 2003
+31)
+Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
+2003 N° 20) avec effet rétroactif au 1er janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
+100)
+28)
+
+12
+
+631.01
+201 contribuables et plus ....................................
+
 3 francs par déclaration
 
 c) pour une troisième prolongation de
-délai au 31 octobre .....................................
-
-10 francs par déclaration
-
+délai au 31 octobre ............................................ 10 francs par déclaration
 2
 
 Si les quotas de dépôt de déclarations d'impôt selon les lettres a, b et c ciaprès ne sont pas respectés, un rappel est adressé au mandataire et est
@@ -870,20 +1053,6 @@ c) pour les personnes morales:
 30 juin ................... 25% des déclarations d'impôt des contribuables représentés
 31 août .................. 50% des déclarations d'impôt des contribuables représentés
 30 septembre ....... 75% des déclarations d'impôt des contribuables représentés
-13)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
-avec effet rétroactif au 1er janvier 2003
-15)
-Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
-2003 N° 20) avec effet rétroactif au 1er janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
-100)
-14)
-
-10
-
-631.01
 3
 
 La date du dépôt de la déclaration d'impôt est déterminante pour fixer
@@ -896,7 +1065,7 @@ physiques, font en outre l'objet d'un rappel adressé au contribuable,
 conformément à l'article 37 du présent règlement.
 Documents
 
-Art. 3916) La délivrance d’une attestation, d’un extrait, d’une photocopie,
+Art. 3932) La délivrance d’une attestation, d’un extrait, d’une photocopie,
 effectuée à la demande du contribuable ou d’un tiers, est soumise aux
 émoluments suivants:
 a) par attestation ou extrait: 20 francs;
@@ -910,7 +1079,7 @@ contribuable ou à un tiers autorisé est soumise à un émolument de 10 francs.
 
 Recherches
 
-Art. 4117) Les études, analyses de problèmes fiscaux et recherches hors
+Art. 4133) Les études, analyses de problèmes fiscaux et recherches hors
 procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
 de travail sont soumises à un émolument calculé d’après le temps nécessaire
 au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
@@ -918,7 +1087,16 @@ a) Classes de traitement 1 à 5 ............................................. 80
 b) Classes de traitement 6 à 9 ............................................. 120 francs/heure
 c) Classes de traitement 10 à 16 ......................................... 180 francs/heure
 
-Hypothèque légale Art. 41a18)
+32)
+33)
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+13
+
+631.01
+Hypothèque légale Art. 41a34)
 et consignation
 
 La consignation selon l’article 247, al. 2, LCdir nécessitant
@@ -928,7 +1106,7 @@ CHAPITRE 12
 Autorités compétentes
 Département
 
-Art. 4219) 1Le Département de la justice, de la sécurité et des finances est
+Art. 4235) 1Le Département de la justice, de la sécurité et des finances est
 chargé de l'application de la loi sur les contributions directes.
 2
 
@@ -939,28 +1117,11 @@ b) pour autoriser la consultation de données fiscales par informatique.
 Autorités
 subordonnées
 
-Art. 43 1Le service des contributions est chargé de la procédure de taxation;
-il comprend les offices mentionnés dans le règlement d'organisation du
-Département des finances et des affaires sociales, du 5 juillet 1993.
-2
+Art. 4336) Le service des contributions est chargé des procédures de taxation
+et de perception des impôts; il comprend les offices mentionnés dans le
+règlement d'organisation du Département des finances et des affaires sociales,
+du 5 juillet 199337).
 
-Le service financier est chargé de la perception des impôts; il comprend les
-offices mentionnés dans le règlement du service financier, du 22 décembre
-1993.
-
-16)
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-18)
-Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
-19)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-17)
-
-11
-
-631.01
 Communes
 
 Art. 44 L'attribution aux communes de la tâche de percevoir les impôts
@@ -997,7 +1158,6 @@ extraordinaires complémentaire, le taux minimum frappant les revenus extraordin
 
 de l'article 281, alinéa 3, LCdir est le taux déterminant retenu lors de la
 taxation ordinaire complémentaire 2000.
-
 2
 
 S'agissant des contribuables assujettis à l'impôt à la source qui n'ont pas été
@@ -1005,6 +1165,21 @@ soumis pour la période fiscale 2000 à une taxation ordinaire complémentaire,
 le taux minimum frappant les revenus extraordinaires au sens de l'article 281,
 alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
 l'impôt à la source 2000.
+
+34)
+
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+36)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+37)
+FO 1993 N° 97; actuellement règlement d'organisation du Département de la justice, de la
+sécurité et des finances, du 20 février 2006 (RSN 152.100.01)
+35)
+
+14
+
+631.01
 3
 
 La prise en considération des charges extraordinaires au sens de l'article 281,
@@ -1014,14 +1189,14 @@ Abrogations
 
 Art. 48 Sont abrogés:
 a) le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196520);
+novembre 196538);
 b) l'arrêté concernant le réinvestissement en matière d'impôt sur les gains
-immobiliers, du 4 février 196421).
+immobiliers, du 4 février 196439).
 
 Entrée en vigueur
 et exécution
 
-Art. 4922)
+Art. 4940)
 
 1
 
@@ -1033,15 +1208,15 @@ Le Département de la justice, de la sécurité et des finances est chargé de
 veiller à l'exécution du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-20)
+38)
 
 RLN III 612
 RLN III 398
-22)
+40)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-21)
+39)
 
-12
+15
 
 631.01
 TABLE DES MATIERES
@@ -1115,6 +1290,9 @@ b) consultation du fichier, frais ..............................................
 
 CHAPITRE 7 – Dépenses professionnelles des personnes
 exerçant une activité lucrative dépendante
+
+16
+
 Principe ................................................................................................
 Epoux ...................................................................................................
 Justification des frais excédant les déductions forfaitaires ...................
@@ -1139,8 +1317,6 @@ CHAPITRE 8 – Remploi .........................................................
 
 33
 
-13
-
 631.01
 CHAPITRE 9 – Relations intercommunales
 Lieu de séjour .......................................................................................
@@ -1148,16 +1324,34 @@ Entreprise sise dans une autre commune que celle du domicile du
 contribuable ..........................................................................................
 
 34
+35
 
-CHAPITRE 10 – Consultation des registres d'impôt .......................
+CHAPITRE 10 – Consultation des registres d'impôt et du
+Système intégré des personnes physiques (SIPP)
+1. Consultation des registres d’impôt ...................................................
+2. Consultation de la base de données SIPP
+a) compétences ...................................................................................
+b) conditions .........................................................................................
+c) niveaux de consultation ...................................................................
+d) demande de consultation .................................................................
+e) contrat d’utilisateurs .........................................................................
+f) obligations des utilisateurs ...............................................................
+g) suppression des droits de consultation ............................................
+h) historique des transactions ..............................................................
 
 36
-
-35
+36a
+36b
+36c
+36d
+36e
+36f
+36g
+36h
 
 CHAPITRE 11 – Frais divers de chancellerie
 Rappel ..................................................................................................
-Prolongation de délai pour le dépôt de la déclaration d'impôts
+Prolongation de délai pour le dépôt de la déclaration d'im pôts
 a) demande individuelle .......................................................................
 b) demande collective ..........................................................................
 Documents ...........................................................................................
@@ -1190,10 +1384,10 @@ c) impôt à la source; revenus et charges extraordinaires ....................
 Abrogations ..........................................................................................
 Entrée en vigueur et exécution .............................................................
 
-14
-
 45
 46
 47
 48
 49
+
+17
