@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° agosto 2008)
+del 21 marzo 1997 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;2
@@ -888,7 +888,7 @@ dei capi di dipartimento.
 loro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché
 con privati.
 
-Capitolo 2: Pianificazione, coordinamento e consulenza
+Capitolo 2: Pianificazione e coordinamento18
 Art. 51
 
 Pianificazione
@@ -917,33 +917,35 @@ affari del Consiglio federale.
 rarli per il Consiglio stesso.
 4 Il segretario generale dell’Assemblea federale può partecipare con voto consultivo
 
-alla Conferenza dei segretari generali.18
+alla Conferenza dei segretari generali.19
+
+18
+
+19
+
+14
+
+Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
+commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944;
+FF 2007 6027).
+Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 273 277; FF 1999 4178 4961).
+
+Organizzazione del Governo e dell'Amministrazione
+
 Art. 54
+
+172.010
 
 Conferenza dei responsabili dell’informazione
 
 1 La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consi-
 
-glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.19
-
-18
-19
-
-14
-
-Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273 277; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095 2096; FF 1997 III 1291 1999 2180).
-
-Organizzazione del Governo e dell'Amministrazione
-
-172.010
-
+glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.20
 2 La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale
 
-in materia d’informazione; coordina e pianifica l’informazione.20
-3 È presieduta dal portavoce del Consiglio federale.21
+in materia d’informazione; coordina e pianifica l’informazione.21
+3 È presieduta dal portavoce del Consiglio federale.22
 
 Art. 55
 
@@ -958,20 +960,144 @@ Gruppi di lavoro interdipartimentali
 
 Il Consiglio federale può istituire gruppi di lavoro incaricati di importanti compiti
 interdipartimentali di durata limitata.
+
+Capitolo 3: Consulenza esterna e commissioni extraparlamentari23
+Sezione 1: Consulenza esterna24
 Art. 57
 
-Consulenza esterna
+…25
 
 1 Il Consiglio federale e i dipartimenti possono far capo alla consulenza di organiz-
 
 zazioni e persone esterne all’Amministrazione federale.
-2 Il Consiglio federale emana disposizioni sulla composizione, la nomina, i compiti e
+2 …26
 
-la procedura delle commissioni extraparlamentari.
+20
+21
+22
+23
 
-Capitolo 3:22 Trattamento dei dati
+24
+25
+26
+
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
+(RU 2000 2095 2096; FF 1997 III 1291 1999 2180).
+Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 273 277; FF 1999 4178 4961).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
+(RU 2000 2095 2096; FF 1997 III 1291 1999 2180).
+Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
+commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944;
+FF 2007 6027).
+Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+
+15
+
+172.010
+
+Organizzazione dell'Amministrazione federale
+
+Sezione 2:27 Commissioni extraparlamentari
 Art. 57a
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199223 sulla
+
+Scopo
+
+1 Le commissioni extraparlamentari prestano costantemente consulenza al Consiglio
+
+federale e all’Amministrazione federale nell’adempimento dei loro compiti.
+2 Esse prendono decisioni in quanto ne siano autorizzate da una legge federale.
+
+Art. 57b
+
+Condizioni
+
+Può essere istituita una commissione extraparlamentare qualora l’adempimento dei
+compiti:
+a.
+
+richieda conoscenze specialistiche particolari di cui l’Amministrazione federale non dispone;
+
+b.
+
+richieda il coinvolgimento precoce dei Cantoni o di altre cerchie interessate;
+o
+
+c.
+
+debba avvenire mediante un’unità dell’Amministrazione federale decentralizzata non vincolata a istruzioni.
+
+Art. 57c
+
+Istituzione
+
+1 Si rinuncia a istituire una commissione extraparlamentare qualora il compito possa
+
+essere adempiuto più adeguatamente da un’unità dell’Amministrazione federale
+centrale oppure da un’organizzazione o persona esterna all’Amministrazione federale.
+2 Il Consiglio federale istituisce commissioni extraparlamentari e ne nomina i mem-
+
+bri.
+3 I membri rimangono in funzione quattro anni.
+4 Se un seggio è vacante si procede a una nomina complementare.
+
+Art. 57d
+
+Verifica
+
+La ragion d’essere, i compiti e la composizione delle commissioni extraparlamentari
+sono verificati globalmente ogni quattro anni, in occasione del loro rinnovo integrale.
+Art. 57e
+
+Composizione
+
+1 Le commissioni extraparlamentari constano di regola di 15 membri al massimo.
+2 Considerati i loro compiti, nelle commissioni devono essere rappresentati in modo
+
+equilibrato i due sessi, le lingue, le regioni, i gruppi d’età e i gruppi d’interesse.
+
+27
+
+16
+
+Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+
+Organizzazione del Governo e dell'Amministrazione
+
+172.010
+
+3 I dipendenti dell’Amministrazione federale possono essere nominati membri di una
+
+commissione soltanto in singoli casi motivati.
+Art. 57f
+
+Indicazione delle relazioni d’interesse
+
+1 Prima della loro nomina, i membri delle commissioni rendono pubbliche le loro
+
+relazioni d’interesse. Il Consiglio federale emana le corrispondenti disposizioni
+d’esecuzione.
+2 Chi rifiuta di rendere pubbliche le sue relazioni d’interesse non può essere nomina-
+
+to membro di una commissione.
+Art. 57g28
+
+Indennizzo
+
+1 Il Consiglio federale stabilisce criteri uniformi per l’indennizzo dei membri delle
+
+commissioni.
+2 L’importo degli indennizzi è di pubblico dominio.
+
+Capitolo 4:29 Trattamento dei dati
+Art. 57h30
+1 Ogni organo federale conformemente alla legge federale del 19 giugno 199231 sulla
 
 protezione dei dati può gestire un sistema d’informazione e di documentazione per la
 registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli
@@ -979,13 +1105,6 @@ affari. Questo sistema può contenere dati personali degni di particolare protez
 profili della personalità, in quanto essi siano desumibili dalla corrispondenza o
 risultino dalla natura dell’affare. L’organo federale interessato può memorizzare dati
 personali soltanto allo scopo di:
-
-20
-21
-22
-
-23
-
 a.
 
 trattare i suoi affari;
@@ -993,21 +1112,6 @@ trattare i suoi affari;
 b.
 
 organizzare lo svolgimento del lavoro;
-
-Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273 277; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095 2096; FF 1997 III 1291 1999 2180).
-Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di
-basi legali per il trattamento di dati personali, in vigore dal 1° sett. 2000
-(RU 2000 1891 1913; FF 1999 7979).
-RS 235.1
-
-15
-
-172.010
-
-Organizzazione dell'Amministrazione federale
 
 c.
 
@@ -1024,6 +1128,25 @@ sonali e soltanto in quanto tali dati siano necessari per adempiere i loro compi
 
 Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la
 gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
+
+28
+29
+
+30
+31
+
+Entra in vigore ulteriormente.
+Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° sett. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+Originario art. 57a.
+RS 235.1
+
+17
+
+172.010
+
+Organizzazione dell'Amministrazione federale
 
 Titolo quinto: Disposizioni diverse e finali
 Capitolo 1: Statuto giuridico
@@ -1054,8 +1177,8 @@ dell’organo di vigilanza o dell’organo di controllo di un’organizzazione c
 un’attività economica.
 3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
 esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne
-cavalleresche da autorità estere.24
-Art. 6125
+cavalleresche da autorità estere.32
+Art. 6133
 
 Incompatibilità personale
 
@@ -1063,20 +1186,7 @@ Incompatibilità personale
 
 a.
 
-24
-25
-
-16
-
 due persone che sono unite in matrimonio, vivono in unione domestica registrata o convivono di fatto;
-Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
-di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784).
-Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-
-Organizzazione del Governo e dell'Amministrazione
-
-172.010
 
 b.
 
@@ -1089,7 +1199,22 @@ due persone i cui coniugi o partner registrati sono fratelli o sorelle.
 2 Questa regola, applicata per analogia, vale anche tra il cancelliere della Confedera-
 
 zione e i membri del Consiglio federale.
-Art. 61a26
+
+32
+33
+
+18
+
+Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
+di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114 117; FF 1999 6784).
+Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+
+Organizzazione del Governo e dell'Amministrazione
+
+Art. 61a34
+
+172.010
 
 Immunità
 
@@ -1115,8 +1240,8 @@ dell’entrata in funzione.
 cancelliere della Confederazione è negato, l’autorità incaricata del procedimento
 penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
 
-Capitolo 2: Approvazione di atti normativi cantonali27
-Art. 61b28
+Capitolo 2: Approvazione di atti normativi cantonali35
+Art. 61b36
 1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
 
 loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
@@ -1125,9 +1250,9 @@ loro leggi ed ordinanze per approvazione; l’approvazione è condizione di vali
 
 riserva.
 
-26
-27
-28
+34
+35
+36
 
 Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
 1° dic. 2003 (RS 171.10).
@@ -1136,7 +1261,7 @@ Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 20
 Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
 dal 1° giu. 2006 (RU 2006 1265 1268; FF 2004 6299).
 
-17
+19
 
 172.010
 
@@ -1144,8 +1269,8 @@ Organizzazione dell'Amministrazione federale
 
 Capitolo 3:
 Informazione sui trattati intercantonali e sui trattati dei Cantoni
-con l’estero29
-Art. 61c30
+con l’estero37
+Art. 61c38
 
 Obbligo di informare
 
@@ -1164,7 +1289,7 @@ b.
 
 sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
 
-Art. 6231
+Art. 6239
 
 Procedura
 
@@ -1185,11 +1310,11 @@ soluzione definita di comune accordo con i Cantoni contraenti.
 sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
 cui al capoverso 1.
 
-29
-30
-31
+37
+38
+39
 
-18
+20
 
 Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006
 (RU 2006 1265 1268; FF 2004 6299).
@@ -1203,7 +1328,7 @@ Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-Capitolo 4:32 Accentramento delle procedure decisionali
+Capitolo 4:40 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -1252,19 +1377,19 @@ vazione dei piani di costruzione e degli impianti.
 
 richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-32
+40
 
 Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071 3124; FF 1998 2029).
 
-19
+21
 
 172.010
 
 Organizzazione dell'Amministrazione federale
 
-Capitolo 5:33
+Capitolo 5:41
 Esenzione fiscale e protezione della proprietà della Confederazione
 Art. 62d
 
@@ -1284,23 +1409,26 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
-Capitolo 6:34 Diritto di polizia
+Capitolo 6:42 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-Capitolo 7:35 Disposizioni finali
+Capitolo 7:43 Disposizioni finali
 Art. 63
 
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197836 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
+La legge federale del 19 settembre 197844 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione) è abrogata.
+Art. 6445
 
-33
-34
-35
-36
+41
+42
+43
+44
 
-20
+45
+
+22
 
 Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
 in vigore dal 1° dic. 2003 (RS 171.10).
@@ -1311,13 +1439,14 @@ Originario Cap. 3.
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
 1498 all. n. 1, 1997 2187 all. n. 2]
+Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
+organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 
 Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-Art. 6437
-Art. 6538
+Art. 6546
 Art. 66
 
 Referendum ed entrata in vigore
@@ -1325,19 +1454,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199739
+Data dell’entrata in vigore: 1° ottobre 199747
 
-37
-38
-39
+46
+47
 
-Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
-organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione,
 con effetto dal 1° mag. 2006 (RS 611.0).
 DCF del 3 set. 1997 (RU 1997 2035).
 
-21
+23
 
 172.010
 
@@ -1346,12 +1472,12 @@ Organizzazione dell'Amministrazione federale
 Allegato
 
 Modifica di altre leggi federali
-1. La legge federale del 20 dicembre 196840 sulla procedura
+1. La legge federale del 20 dicembre 196848 sulla procedura
 amministrativa è modificata come segue:
 Art. 47
 …
 
-2. La legge federale del 6 ottobre 198941 sulle finanze della
+2. La legge federale del 6 ottobre 198949 sulle finanze della
 Confederazione è modificata come segue:
 Titolo prima dell’art. 37
 …
@@ -1360,17 +1486,17 @@ Art. 37, titolo
 Art. 38
 …
 
-3. La legge federale del 4 ottobre 197442 a sostegno di provvedimenti per
+3. La legge federale del 4 ottobre 197450 a sostegno di provvedimenti per
 migliorare le finanze federali è modificata come segue:
 Art. 2a, titolo e cpv. 2
 …
 
-40
-41
+48
+49
 
-42
+50
 
-22
+24
 
 RS 172.021. La modifica qui appresso è inserita nella LF menzionata.
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
@@ -1382,12 +1508,12 @@ Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-4. La legge del 23 marzo 196243 sui rapporti fra i Consigli
+4. La legge del 23 marzo 196251 sui rapporti fra i Consigli
 è modificata come segue:
 Art. 22quater
 …
 
-43
+51
 
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -1396,10 +1522,10 @@ Art. 22quater
 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
 2002 3371 all. n. 1,2003 2119. RU 2003 3543 all. n. I 3].
 
-23
+25
 
 172.010
 
-24
+26
 
 Organizzazione dell'Amministrazione federale
