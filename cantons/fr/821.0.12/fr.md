@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.12"
 title: "Reglement über die Pflegeleistungserbringer und die Aufsichtskommission"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21772/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/21775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4967"
 format: "pdf"
 ---
@@ -90,8 +90,8 @@ b) d’une attestation selon laquelle le requérant ou la requérante bénéfici
 d’une expérience professionnelle d’au moins deux ans, pour les
 professions de chiropraticien-ne, diététicien-ne, ergothérapeute,
 infirmier-ière, logopédiste orthophoniste, médecin, médecin dentiste,
-pharmacien-ne, physiothérapeute et sage-femme ou homme sagefemme. Les exigences spécifiques concernant l’exercice de la
-profession d’ostéopathe sont réservées ;
+pharmacien-ne, physiothérapeute et sage-femme ou homme sagefemme;
+
 2
 
 Fournisseurs de soins et Commission de surveillance – R
@@ -156,7 +156,6 @@ appartient à la Confédération, à la Conférence des Directeurs cantonaux
 des affaires sanitaires, à la Croix-Rouge ou à une autre organisation
 reconnue par la Direction, les diplômes et les titres reconnus par elles sont
 admis dans le canton.
-
 Art. 9
 b) Formation continue
 1 La formation continue doit permettre la mise à jour des connaissances et
@@ -394,7 +393,6 @@ au présent règlement.
 CHAPITRE 2
 Dispositions spécifiques concernant les professions de la santé
 1. Ambulancier et ambulancière
-
 Art. 26
 Activité autorisée
 L’autorisation de pratiquer dans le canton en qualité d’ambulancier ou
@@ -548,6 +546,7 @@ Activité autorisée
 L’autorisation de pratiquer dans le canton en qualité d’ergothérapeute
 confère à son ou sa titulaire le droit de participer à l’ensemble des mesures
 médico-thérapeutiques visant à permettre au patient ou à la patiente de
+
 12
 
 Fournisseurs de soins et Commission de surveillance – R
@@ -749,50 +748,13 @@ prescrire, à remettre ou à administrer des médicaments ni à pratiquer des
 actes de radiologie.
 Art. 59
 Titre requis
-1 L’autorisation de pratiquer en qualité d’ostéopathe est accordée aux
-personnes titulaires d’un diplôme reconnu par la Direction qui atteste
-l’acquisition des connaissances nécessaires pour la pratique de la
-profession dans les domaines suivants :
-a) anatomie, physiologie, imagerie médicale, médecine interne,
-rhumatologie, pédiatrie, chirurgie, orthopédie et traumatologie de
-l’appareil
-locomoteur,
-neurologie,
-oto-rhino-laryngologie,
-gynécologie-obstétrique, psychiatrie, médecine d’urgence, déontologie
-et législation ;
-b) anamnèse, examen, diagnostic et manipulation selon les règles de
-l’ostéopathie.
-2 La formation de base en ostéopathie est d’une durée minimale de quatre
-ans, comprenant au moins 4500 heures de cours théoriques et pratiques.
-3 Pour les personnes titulaires d’un diplôme reconnu de médecine,
-l’acquisition du diplôme en ostéopathie se fait dans le cadre d’une
-formation complémentaire d’au moins 1000 heures de cours théoriques et
-pratiques.
-4 Pour les personnes titulaires d’un diplôme reconnu de physiothérapie,
-l’acquisition du diplôme en ostéopathie se fait dans le cadre d’une
-formation complémentaire d’au moins 2000 heures de cours théoriques et
-17
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
-pratiques précédée par une pratique professionnelle d’au moins deux ans
-en physiothérapie.
-5 L’expérience professionnelle en ostéopathie au sens de l’article 4 est
-acquise en clinique ostéopathique, en cabinet privé chez un ostéopathe
-ayant une expérience professionnelle en ostéopathie de cinq ans au
-minimum et, pour approfondir le diagnostic différentiel, en milieu
-hospitalier. Cette expérience doit être acquise à raison d’au moins dix-huit
-mois après l’obtention du diplôme en ostéopathie.
+L’autorisation de pratiquer en qualité d’ostéopathe est accordée aux
+personnes titulaires du diplôme intercantonal octroyé par la Conférence
+suisse des directrices et directeurs cantonaux de la santé (CDS).
 17. Pharmacien et pharmacienne
 Art. 60
-
 Activité autorisée
-
 1 L’autorisation de pratiquer dans le canton en qualité de pharmacien ou
-
 pharmacienne confère à son ou sa titulaire le droit :
 a) de valider et d’exécuter les ordonnances médicales ;
 b) de fournir des soins pharmaceutiques ;
@@ -803,13 +765,16 @@ actions de promotion de la santé et de prévention des maladies et des
 accidents.
 2 Les dispositions concernant l’exploitation de pharmacies font l’objet d’un
 règlement spécial.
+17
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 18. Physiothérapeute
 Art. 61
-
 Activité autorisée
-
 1 L’autorisation de pratiquer dans le canton en qualité de physiothérapeute
-
 confère à son ou sa titulaire le droit d’administrer des traitements mettant
 en œuvre des agents physiques, tels le mouvement, la chaleur, l’eau,
 l’électricité ou les ondes électromagnétiques, destinés à améliorer,
@@ -819,13 +784,6 @@ corps humain et de pratiquer des massages à but thérapeutique.
 massothérapie médicale et de tissus réflexogènes, la thérapie manuelle, la
 kinésithérapie appliquée à l’appareil locomoteur, respiratoire et
 cardiovasculaire, les extensions, l’hydro-balnéothérapie, la thermothérapie,
-
-18
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 la cryothérapie, l’actinothérapie, l’électrothérapie, la gymnastique
 prénatale et post-natale et l’hippothérapie.
 3 Le ou la physiothérapeute travaille en principe sur prescription médicale.
@@ -849,26 +807,25 @@ a) à traiter les ongles incarnés, hypertrophiés ou déformés ;
 b) à exciser et abraser les cors, œils-de-perdrix, durillons et autres
 hyperkératoses ;
 c) à traiter les verrues plantaires ;
+1
+
+18
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 d) à confectionner et à appliquer des orthèses, notamment des
 onychoplasties, orthonyxies, orthoplasties externes, semelles
 orthopédiques et autres appareillages podologiques.
 3 Il ou elle peut accomplir d’autres travaux sur prescription médicale.
 4 Les dispositions spéciales concernant les dispositifs médicaux sont en
 outre applicables.
-1
-
 Art. 64
 Titre requis
 L’autorisation de pratiquer en qualité de podologue est accordée aux
 personnes titulaires du certificat fédéral de capacité ou d’un autre titre jugé
 équivalent.
-
-19
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 20. Psychologue-psychothérapeute
 Art. 65
 Activité autorisée
@@ -894,6 +851,13 @@ c) une formation théorique et pratique concernant l’orientation
 psychothérapeutique choisie ;
 d) la supervision de l’expérience thérapeutique sous contrôle d’un ou
 d’une superviseur-e reconnu-e pour l’orientation choisie ou d’un ou
+
+19
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 d’une psychologue-psychothérapeute au bénéfice d’une expérience
 professionnelle de cinq ans au minimum ;
 e) une activité thérapeutique sous contrôle d’un ou d’une superviseur-e
@@ -907,14 +871,7 @@ en psychologie d’une université suisse ou d’un autre titre jugé équivalen
 et qui satisfont aux exigences minimales fixées par la Direction.
 2 Ces exigences comprennent au moins l’expérience clinique prévue à
 l’article 66 al. 2 let. a.
-20
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 3 L’activité des psychologues-psychothérapeutes en formation est soumise
-
 au contrôle d’un ou d’une psychologue-psychothérapeute FSP ou d’un ou
 d’une médecin psychiatre FMH autorisé-e à pratiquer à titre indépendant
 dans le canton.
@@ -934,12 +891,16 @@ Art. 69
 Titre requis
 L’autorisation de pratiquer en qualité de sage-femme ou homme sagefemme est accordée aux personnes titulaires du diplôme reconnu par la
 Croix-Rouge ou d’un autre titre jugé équivalent.
+
+20
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 70
-
 Avis obligatoires
-
 1 Les sages-femmes ou hommes sages-femmes sont tenus de déclarer, dans
-
 les trois jours, à l’officier ou l’officière de l’état civil de l’arrondissement
 où elle a eu lieu, toute naissance, à terme ou prématurée, d’un enfant
 vivant, lorsque cette déclaration n’a pas été faite par les personnes qui y
@@ -952,17 +913,13 @@ Art. 71
 Registre des accouchements à domicile
 Chaque sage-femme ou homme sage-femme tient un registre spécial, sur
 formule ad hoc, des accouchements auxquels elle ou il procède à domicile.
-
-21
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 22. Technicien et technicienne pour dentiste
 Art. 72
+
 Activité autorisée
+
 1 L’autorisation de pratiquer dans le canton en qualité de technicien ou
+
 technicienne pour dentiste confère à son ou sa titulaire le droit de
 confectionner, selon les instructions du ou de la médecin dentiste, les
 appareils d’orthodontie et de prothèse dentaire.
@@ -979,6 +936,13 @@ Titre requis
 L’autorisation de pratiquer en qualité de technicien ou technicienne pour
 dentiste est accordée aux personnes titulaires du diplôme fédéral de maître
 technicien pour dentiste ou d’un autre titre jugé équivalent.
+
+21
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 74
 Disposition transitoire
 1 Les autorisations de pratique délivrées aux techniciens et techniciennes
@@ -998,14 +962,7 @@ But et champ d’application
 
 fixent les conditions auxquelles l’exploitation d’une institution de santé
 peut être autorisée.
-22
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 2 Pour chaque catégorie d’institutions de santé, la Direction peut définir les
-
 conditions spécifiques d’octroi de l’autorisation d’exploitation, compte
 tenu des normes existantes et après consultation des milieux concernés.
 Art. 76
@@ -1023,6 +980,13 @@ f) centres de recherche avec des personnes ;
 g) institutions de lutte contre les toxicomanies, de promotion de la santé
 et de prévention ;
 h) institutions spécialisées pour personnes handicapées et inadaptées ;
+
+22
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 i) services sociaux spécialisés offrant des prestations à caractère
 résidentiel ;
 j) établissements de cures balnéaires ;
@@ -1043,12 +1007,6 @@ Régime d’autorisation
 
 privée, ayant pour but la promotion, l’amélioration, la conservation ou le
 rétablissement de la santé, dont les prestations fournies sur le territoire
-23
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 fribourgeois relèvent notamment du domaine de la prévention, du
 diagnostic, de l’aide et des soins, du traitement, de la réadaptation, du
 transport, de l’hébergement et de l’encadrement des personnes ayant
@@ -1070,7 +1028,14 @@ Procédure
 a) Demande
 1 Les demandes d’autorisation doivent être adressées par écrit à la
 Direction.
+23
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 2 Elles doivent inclure les informations et documents suivants :
+
 a) dénomination de l’institution ;
 b) statuts de l’institution ;
 c) description de la mission et concept de l’institution ainsi que des
@@ -1085,13 +1050,6 @@ plaintes des patients et patientes ;
 h) plans de l’immeuble, accompagnés d’un descriptif des locaux ;
 i) descriptif des installations et des appareils ;
 j) tout autre document ou renseignement requis par la Direction.
-
-24
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 Art. 80
 b) Octroi
 1 L’autorisation est octroyée par la Direction, sur le préavis des services
@@ -1111,6 +1069,13 @@ Limitation ou retrait
 1 L’autorisation peut être limitée ou retirée aux conditions prévues par la
 loi.
 2 Le retrait de l’autorisation est rendu public.
+
+24
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 83
 Surveillance, inspection
 1 La Direction et ses services sont habilités à procéder sans préavis à
@@ -1124,13 +1089,6 @@ Art. 84
 Liste des institutions autorisées
 La Direction tient à jour la liste des institutions au bénéfice d’une
 autorisation d’exploitation.
-
-25
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 CHAPITRE 4
 Surveillance
 1. Commission de surveillance des professions de la santé et des droits des
@@ -1156,6 +1114,13 @@ personnes représentant les milieux concernés, à savoir :
 a) deux personnes représentant les associations de patients et patientes ;
 b) trois médecins, dont un ou une médecin psychiatre ;
 c) trois professionnels de la santé autres que des médecins ;
+
+25
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 d) un responsable administratif ou une responsable administrative d’une
 institution de santé ;
 ainsi que :
@@ -1168,13 +1133,6 @@ suppléantes peuvent être nommés.
 période de quatre ans, chaque profession mentionnée à l’article 1 étant
 représentée de manière alternative. Les professions qui ne sont pas
 représentées dans la Commission disposent d’un membre non permanent
-
-26
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 désigné par le Conseil d’Etat, les associations professionnelles reconnues
 par le Conseil d’Etat pouvant proposer des candidats ou candidates.
 3 Quand elle le juge nécessaire ou si elle est saisie d’un objet concernant
@@ -1201,6 +1159,12 @@ Séance plénière
 Les membres permanents et les membres non permanents se réunissent une
 fois par année pour rendre un rapport d’activité au Conseil d’Etat et
 examiner toute question relative à la surveillance des professions de la
+26
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 santé et des droits des patients et patientes ou au fonctionnement de la
 Commission.
 Art. 90
@@ -1213,12 +1177,6 @@ Art. 91
 Saisine
 La Commission peut agir à la demande de la Direction, d’office, sur
 plainte ou sur dénonciation écrites.
-27
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 Art. 92
 Délai
 1 Il n’y a pas de délai pour saisir la Commission.
@@ -1234,7 +1192,6 @@ Plainte manifestement abusive
 1 En cas de plainte manifestement abusive, la Commission en informe la
 
 Direction et la ou les parties concernées.
-
 2 Elle peut exiger le versement d’un émolument.
 
 Art. 94
@@ -1247,6 +1204,13 @@ conciliation devant le médiateur ou la médiatrice. Si le plaignant ou la
 plaignante accepte cette voie, la plainte est transmise au médiateur ou à la
 médiatrice ; si le plaignant ou la plaignante s’y refuse, la Commission se
 saisit de l’affaire et l’instruit.
+
+27
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 95
 Instruction
 1 L’instruction, si elle est nécessaire, est menée par une délégation de la
@@ -1260,16 +1224,12 @@ complémentaires.
 siéger à trois membres, dont en principe un ou une juriste, un ou une
 professionnel-le de la santé et une personne représentant les associations
 de patients et patientes.
-
-28
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 Art. 96
+
 Qualité de partie
+
 1 Dans les causes concernant la violation d’un droit reconnu aux patients
+
 ou patientes, le plaignant ou la plaignante et le ou la professionnel-le mis
 en cause ont qualité de partie.
 2 Dans les autres procédures, seul-e le ou la professionnel-le concerné-e a
@@ -1297,12 +1257,15 @@ sur cette question.
 4 De même, lorsque la Commission est appelée à se pencher sur la
 reconnaissance d’un diplôme ou l’équivalence d’un titre de spécialiste, le
 préavis contient son appréciation à ce propos.
+28
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 98
-
 Interdiction ou levée d’une mesure de contrainte
-
 1 La demande d’interdire ou de lever une mesure de contrainte n’a pas
-
 d’effet suspensif. Dès réception, la Commission examine toutefois dans
 tous les cas s’il y a lieu de l’accorder. Sous réserve des cas où elle serait
 devenue sans objet, la décision d’interdire ou de lever une mesure de
@@ -1310,13 +1273,6 @@ contrainte doit être rendue dans les cinq jours suivant le dépôt de la
 demande.
 2 La décision de la Commission est sujette à recours auprès du Tribunal
 cantonal.
-
-29
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 Art. 99
 Autres règles de procédure
 Pour le surplus, la Commission procède conformément aux dispositions du
@@ -1341,6 +1297,13 @@ Art. 102 Récusation
 Le médiateur ou la médiatrice doit se récuser s’il existe des raisons de
 douter de son impartialité. Il ou elle est remplacé-e par le suppléant ou la
 suppléante.
+
+29
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 103 Saisine
 1 La demande doit être adressée par écrit au médiateur ou à la médiatrice.
 2 La demande peut être rédigée en son nom par ses proches ; les personnes
@@ -1348,13 +1311,6 @@ en institution peuvent demander l’aide du personnel de l’institution dans
 cette démarche.
 3 En cas de décès du patient ou de la patiente, le droit de saisir le médiateur
 ou la médiatrice passe aux proches.
-
-30
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 Art. 104 Procédure
 1 Le médiateur ou la médiatrice qui a reçu une demande convoque les
 parties ; la convocation adressée au ou à la professionnel-le de la santé
@@ -1382,6 +1338,13 @@ règlement sont délivrées contre un émolument fixé conformément au tarif
 du 9 janvier 1968 des émoluments administratifs.
 2 Les causes instruites par la Commission concernant d’éventuelles
 violations des droits des patients et patientes sont en principe gratuites.
+
+30
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 Art. 107
 
 Dispositions transitoires
@@ -1395,15 +1358,7 @@ diplôme de l’Union européenne. Ces autorisations sont valables jusqu’au
 terme de la procédure de reconnaissance des diplômes par l’autorité
 fédérale, à tout le moins jusqu’à l'obtention d’une décision définitive et
 exécutoire.
-
-31
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 2 Les institutions de santé qui emploient des professionnels de la santé
-
 pratiquant à titre dépendant une profession médicale sans être titulaires
 d’un diplôme fédéral ou d’un diplôme de l’Union européenne en informent
 sans délai la Direction.
@@ -1426,20 +1381,24 @@ a) le règlement du 16 mars 1948 d’exécution de la loi du 6 mai 1943 sur
 la police de santé (RSF 821.0.11) ;
 b) l’arrêté du 20 septembre 1976 sur l’exercice de la profession de sagefemme (RSF 821.15.11) ;
 c) le règlement du 5 octobre 1962 concernant la formation des sagesfemmes (RSF 821.15.41) ;
+
+31
+
+Fournisseurs de soins et Commission de surveillance – R
+
+821.0.12
+
 d) l’arrêté du 26 décembre 1973 concernant l’exercice de la profession
 d’opticien (RSF 821.16.11).
 Art. 109 Modifications
 Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est
 modifié comme il suit :
 ...
-Art. 110 Entrée en vigueur et publication
+Art. 110
+
+Entrée en vigueur et publication
+
 1 Le présent règlement entre en vigueur le 1er janvier 2001.
-32
-
-Fournisseurs de soins et Commission de surveillance – R
-
-821.0.12
-
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
-33
+32
