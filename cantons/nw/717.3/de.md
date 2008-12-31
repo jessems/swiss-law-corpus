@@ -3,442 +3,404 @@ jurisdiction: "NW"
 number: "717.3"
 title: "Konkordat betreffend das Laboratorium der Urkantone"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/64481/de"
+version: "2009-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/717.3/versions/748/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12359"
-format: "pdf"
+format: "lexwork"
 ---
 
-717.3 Konkordat betreffend das Laboratorium der Urkantone
-vom 14. September 1999 1
+717.3
+
+Konkordat<br>betreffend das Laboratorium der Urkantone
+
+vom 14.09.1999 (Stand 01.01.2009)
+
 Die Kantone Uri, Schwyz, Obwalden und Nidwalden
+
 vereinbaren:
-I.
 
-ORGANISATIONSFORM UND AUFGABEN
+# 1 Organisationsform und Aufgaben
 
-Art. 1
+###### Art. 1 Name, Rechtsnatur, Sitz
 
-Name, Rechtsnatur, Sitz
+<sup>1</sup> Das Laboratorium der Urkantone (Laboratorium) ist eine öffentlich-rechtliche Anstalt der Konkordatskantone mit eigener Rechtspersönlichkeit.
 
-1 Das Laboratorium der Urkantone (Laboratorium) ist eine öffentlich-rechtliche Anstalt der Konkordatskantone mit
-eigener Rechtspersönlichkeit.
-2 Das Laboratorium ist in seiner Organisation und Betriebsführung selbständig; es führt eine eigene Rechnung.
-3 Sitz des Laboratoriums ist Brunnen. Die Anstalt ist Eigentümerin des Laboratoriums und des beweglichen
-Betriebsvermögens.
+<sup>2</sup> Das Laboratorium ist in seiner Organisation und Betriebsführung selbständig; es führt eine eigene Rechnung.
 
-Art. 2
+<sup>3</sup> Sitz des Laboratoriums ist Brunnen. Die Anstalt ist Eigentümerin des Laboratoriums und des beweglichen Betriebsvermögens.
 
-Aufgaben
+###### Art. 2 Aufgaben
 
-1 Soweit die anwendbare Gesetzgebung der Kantonschemikerin bzw. dem Kantonschemiker oder der
-Kantonstierärztin bzw. dem Kantonstierarzt Aufgaben zuweist, vollzieht das Laboratorium für die Konkordatskantone:
+<sup>1</sup> Das Laboratorium vollzieht für die Konkordatskantone: \*
 
-a)
+- a) die eidgenössische und kantonale Lebensmittel- und Chemikaliengesetzgebung[^1], soweit die anwendbare Gesetzgebung der Kantonschemikerin beziehungsweise dem Kantonschemiker Aufgaben zuweist, sowie
+- b) die Gesetzgebung im Veterinärbereich gemäss Art. 8b.
 
-die eidgenössische und kantonale Lebensmittel- und Giftgesetzgebung 2 , sowie
+Es kann mit weiteren verwandten Aufgaben betraut werden.
 
-b)
+<sup>2</sup> Die Dienstleistungen werden in einem Leistungsauftrag festgelegt.
 
-die eidgenössische und kantonale Tierseuchen-, Tierschutz- und Heilmittelgesetzgebung 3 .
+<sup>3</sup> Soweit die Hauptaufgaben des Laboratoriums nicht beeinträchtigt werden, können in den Leistungsauftrag auch privatwirtschaftliche Dienstleistungen aufgenommen werden, die mit dem öffentlichen Tätigkeitsbereich verwandt sind.
 
-Es kann mit weiteren verwandten Aufgaben betraut werden. 7
-2 Die Dienstleistungen werden in einem Leistungsauftrag festgelegt.
-3 Soweit die Hauptaufgaben des Laboratoriums nicht beeinträchtigt werden, können in den Leistungsauftrag auch
-privatwirtschaftliche Dienstleistungen aufgenommen werden, die mit dem öffentlichen Tätigkeitsbereich verwandt sind.
+<sup>4</sup> Das Laboratorium koordiniert seine Vollzugstätigkeit mit anderen Behörden und Ämtern. \*
 
-II.
+# 2 Organe und Zuständigkeiten
 
-ORGANE UND ZUSTÄNDIGKEITEN
+###### Art. 3 \* Organe und Vollzugsinstanzen
 
-Art. 3
+<sup>1</sup> Die Organe und Vollzugsinstanzen des Laboratoriums sind:
 
-Organe und Vollzugsinstanzen 7
+- a) die Aufsichtskommission;
+- b) die Betriebsleiterin oder der Betriebsleiter;
+- c) die Kantonschemikerin oder der Kantonschemiker;
+- d) die Kantonstierärztin oder der Kantonstierarzt;
+- e) die Revisionsstelle;
+- f) die interparlamentarische Geschäftsprüfungskommission.
 
-Die Organe und Vollzugsinstanzen des Laboratoriums sind:
-a)
+###### Art. 4 Aufsichtskommission 1. Zusammensetzung
 
-die Aufsichtskommission;
+<sup>1</sup> Die Aufsichtskommission besteht aus vier Mitgliedern. Die Regierungen der Konkordatskantone wählen je ein Mitglied auf vier Jahre.
 
-b)
+<sup>2</sup> Die Aufsichtskommission konstituiert sich selbst. Sie versammelt sich jährlich mindestens zweimal.
 
-die Betriebsleiterin oder der Betriebsleiter;
+Jeder Konkordatskanton entschädigt die von ihm bestimmten Mitglieder.
 
-c)
+###### Art. 5 2. Aufgaben
 
-die Kantonschemikerin oder der Kantonschemiker;
+<sup>1</sup> Die Aufsichtskommission
 
-d)
+- a) führt die direkte Aufsicht über das Laboratorium;
+- b) \* erteilt unter Vorbehalt von Art. 11 Abs. 2 dem Laboratorium den Leistungsauftrag;
+- c) \* genehmigt jährlich Jahresbericht und Rechnung sowie das Globalbudget und Nachkredite;
+- d) \* informiert die Regierungen der Konkordatskantone jährlich über die Ausführung des Leistungsauftrages und die Einhaltung des Globalbudgets;
+- e) \* wählt die Betriebsleiterin oder den Betriebsleiter, die Kantonschemikerin oder den Kantonschemiker sowie die Kantonstierärztin oder den Kantonstierarzt und legt deren Anstellungsbedingungen fest;
+- f) \* erlässt die Ausführungsvorschriften zur Personal- und Besoldungsverordnung;
+- g) \* legt die Gebührenordnung des Laboratoriums fest und veröffentlicht sie;
+- h) \* setzt die Tierversuchskommission ein. Sie kann hierzu einen Vertrag mit einer bestehenden Tierversuchskommission abschliessen[^2];
+- i) \* entscheidet auf Antrag der Kantonstierärztin oder des Kantonstierarztes über den Beizug von Organisationen und Firmen für den Vollzug des Tierschutzgesetzes[^3] sowie über den Beizug von Organisationen für den Vollzug des Tierseuchengesetzes[^4] und legt deren Aufgaben und Befugnisse in einem Leistungsauftrag fest;
+- j) \* entscheidet auf Antrag der Kantonstierärztin oder des Kantonstierarztes über den Beizug von Stellen zur Inspektion[^5] und legt deren Aufgaben und Befugnisse in einem Leistungsauftrag fest;
+- k) \* entscheidet bei Unklarheiten nach Anhörung der Kantonstierärztin oder des Kantonstierarztes sowie betroffener Behörden und Ämter, ob der Vollzug einer Aufgabe vom Begriff der Veterinärgesetzgebung gemäss Art. 8b Abs. 1 erfasst wird. Der Entscheid wird in Abweichung von Art. 6 von der Aufsichtskommission mit einfacher Mehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit entscheidet der Präsident;
+- l) \* kann zugunsten einzelner oder aller Kantone Ausnahmen von der generellen Zuständigkeitsregelung der Kantonstierärztin oder des Kantonstierarztes nach Art. 8b Abs. 1 vorsehen. Hierzu erlässt sie Ausführungsbestimmungen und regelt das Verfahren. Die Beschlussfassung richtet sich nach Art. 6. Die Ausführungsbestimmungen bedürfen der Genehmigung aller Regierungen der Konkordatskantone.
 
-die Kantonstierärztin oder der Kantonstierarzt;
+###### Art. 6 3. Beschlussfassung
 
-e)
+<sup>1</sup> Die Beschlüsse der Aufsichtskommission bedürfen zu ihrer Gültigkeit der Einstimmigkeit.
 
-die Revisionsstelle;
+<sup>3</sup> Die Mitglieder können sich an den Sitzungen ausnahmsweise vertreten lassen.
 
-f)
+Die Betriebsleiterin oder der Betriebsleiter hat beratende Stimme und Antragsrecht. \*
 
-die interparlamentarische Geschäftsprüfungskommission.
+###### Art. 7 \* Betriebsleitung 1. Stellung
 
-Art. 4
+<sup>1</sup> Die Betriebsleiterin oder der Betriebsleiter führt den Betrieb in administrativer Hinsicht und vertritt die Anstalt nach aussen.
 
-Aufsichtskommission
-1. Zusammensetzung
+###### Art. 8 2. Aufgaben
 
-1 Die Aufsichtskommission besteht aus vier Mitgliedern. Die Regierungen der Konkordatskantone wählen je ein
-Mitglied auf vier Jahre.
-2 Die Aufsichtskommission konstituiert sich selbst. Sie versammelt sich jährlich mindestens zweimal.
-3 Jeder Konkordatskanton entschädigt die von ihm bestimmten Mitglieder.
+<sup>1</sup> Der Betriebsleitung obliegt die Geschäftsführung im Rahmen der Gesetzgebung und des Leistungsauftrages. \*
 
-Art. 5
+<sup>2</sup> Sie hat insbesondere \*
 
-2. Aufgaben
+- a) die Einhaltung des Leistungsauftrages sowie des Globalkredits und des Globalbudgets zu verantworten;
+- b) für das Controlling und das Berichtswesen zu sorgen;
+- c) die Anstellungsverträge mit den Mitarbeiterinnen und Mitarbeitern abzuschliessen;
+- d) der Aufsichtskommission Rechenschaft abzulegen;
+- e) das Sekretariat der Aufsichtskommission zu führen und deren Geschäfte vorzubereiten.
 
-Die Aufsichtskommission
-a)
+<sup>3</sup> Der Betriebsleitung stehen im übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen sind. Ihr zustehende Befugnisse kann sie weiter delegieren.
 
-führt die direkte Aufsicht über das Laboratorium;
+###### Art. 8a \* Kantonschemikerin oder Kantonschemiker
 
-b)
+<sup>1</sup> Die Kantonschemikerin oder der Kantonschemiker vollzieht für die Konkordatskantone jene Aufgaben, die die eidgenössische und die kantonale Gesetzgebung ihr oder ihm überträgt und die das Laboratorium gemäss Leistungsauftrag zu erfüllen hat.
 
-erteilt unter Vorbehalt von Art. 11 Abs. 2 dem Laboratorium den Leistungsauftrag samt Globalkredit;
+<sup>2</sup> In diesem Bereich übt sie beziehungsweise er die fachliche Aufsicht aus über die mit dem Vollzug beauftragten Personen in den Konkordatskantonen.
 
-c)
+<sup>3</sup> Die Kantonschemikerin oder der Kantonschemiker ist administrativ der Betriebsleiterin oder dem Betriebsleiter unterstellt.
 
-genehmigt jährlich Jahresbericht und Rechnung sowie das Globalbudget;
+###### Art. 8b \* Kantonstierärztin oder Kantonstierarzt
 
-d)
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt vollzieht unter Vorbehalt von Art. 5 Bst. l die eidgenössische und kantonale Veterinärgesetzgebung, namentlich die \*
 
-informiert die Regierungen der Konkordatskantone jährlich über die Ausführung des Leistungsauftrages und die
-Einhaltung des Globalkredits und Globalbudgets;
+- a) Tierseuchengesetzgebung[^6];
+- b) Tierschutzgesetzgebung[^7];
+- c) Lebensmittelgesetzgebung[^8] im Bereich der Primärproduktion von Lebensmitteln tierischer Herkunft und der Schlachtung;
+- d) Heilmittelgesetzgebung[^9] in tierärztlichen Privatapotheken, anderen Detailhandelsbetrieben, deren Arzneimittelsortiment zum überwiegenden Teil aus Tierarzneimitteln besteht und in Betrieben, die nach der Verordnung über die Primärproduktion registriert sind[^10];
+- e) Gesetzgebung über die Ein-, Aus- und Durchfuhr von Tieren und tierischen Produkten in seinem Bereich[^11];
+- f) Gesetzgebung zur Ausübung von Berufen im Bereich der Tierheilkunde, der Zootechnik, der Gesundheitsvorsorge und Pflege sowie der Ausbildung von Tieren;
+- g) Gesetzgebung im Bereich gefährliche Hunde; namentlich ist die Kantonstierärztin oder der Kantonstierarzt zuständig für Kontrollen und Massnahmen zum Schutz von Menschen und Tieren vor einer Gefährdung durch Hunde[^12]
 
-e) 7
+sowie die weiteren Aufgaben gemäss Leistungsauftrag.
 
-wählt die Betriebsleiterin oder den Betriebsleiter, die Kantonschemikerin oder den Kantonschemiker sowie die
-Kantonstierärztin oder den Kantonstierarzt und legt deren Anstellungsbedingungen fest;
+<sup>2</sup> Die Kantonstierärztin bzw. der Kantonstierarzt organisiert und beaufsichtigt den Vollzug nach Abs. 1. Gestützt darauf stellt die Betriebsleitung die erforderlichen Organe wie amtliche Tierärzte, amtliche Fachassistenten und Bieneninspektoren an. Diese können auf dem ganzen Konkordatsgebiet eingesetzt werden. \*
 
-f) 7
+<sup>3</sup> Die Kantonstierärztin oder der Kantonstierarzt ist administrativ der Betriebsleiterin oder dem Betriebsleiter unterstellt.
 
-erlässt die Ausführungsvorschriften zur Personal- und Besoldungsverordnung;
+###### Art. 8c \* Allgemeine Verfahrensbestimmungen 1. Anwendungsbereich
 
-g) 7
+<sup>1</sup> Der Anwendungsbereich der nachfolgenden Bestimmungen Art. 8d–8f beschränkt sich auf kantonstierärztliche Verfügungen gemäss Art. 8b Abs. 1 sowie auf das Einsprache- und Beschwerdeverfahren.
 
-legt die Gebührenordnung des Laboratoriums fest und veröffentlicht sie.
+###### Art. 8d \* 2. Anwendbares Recht
 
-Art. 6
+<sup>1</sup> Soweit die nachfolgenden Regelungen nicht anderes bestimmen, finden die Verfahrensbestimmungen des jeweiligen Konkordatskantons Anwendung.
 
-3. Beschlussfassung
+<sup>2</sup> Der Erlass einer Verfügung sowie das Einspracheverfahren bestimmen sich nach der Verordnung über die Verwaltungsrechtspflege[^13] und der Gerichtsordnung[^14] des Kantons Schwyz.
 
-1 Die Beschlüsse der Aufsichtskommission bedürfen zu ihrer Gültigkeit der Einstimmigkeit.
-2 Die Mitglieder können sich an den Sitzungen ausnahmsweise vertreten lassen.
-3 3 Die Betriebsleiterin oder der Betriebsleiter hat beratende Stimme und Antragsrecht. 7
+###### Art. 8e \* Einsprache
 
-Art. 7
+<sup>1</sup> Soweit das Bundesrecht nichts anderes vorsieht, kann innert 20 Tagen ab Zustellung der Verfügung bei der Kantonstierärztin oder beim Kantonstierarzt Einsprache erhoben werden.
 
-Betriebsleitung 7
-1. Stellung
+<sup>2</sup> Die Einsprache ist mit Anträgen zu versehen und zu begründen.
 
-Die Betriebsleiterin oder der Betriebsleiter führt den Betrieb in administrativer Hinsicht und vertritt die Anstalt nach
-aussen.
-Art. 8
+<sup>3</sup> Die Kantonstierärztin oder der Kantonstierarzt fällt einen Einspracheentscheid.
 
-2. Aufgaben
+###### Art. 8f \* Beschwerde
 
-1 Der Betriebsleitung obliegt die Geschäftsführung im Rahmen der Gesetzgebung und des Leistungsauftrages. 7
-2 Sie hat insbesondere
+<sup>1</sup> Gegen den Einspracheentscheid der Kantonstierärztin oder des Kantonstierarztes kann innert 20 Tagen ab Zustellung beim Regierungsrat des jeweiligen Konkordatskantons Beschwerde erhoben werden.
 
-a)
+<sup>2</sup> Die am Einspracheverfahren beteiligten Personen sind beschwerdelegitimiert, sofern die weiteren Voraussetzungen nach dem jeweils anwendbaren Recht des Konkordatskantons erfüllt sind.
 
-die Einhaltung des Leistungsauftrages sowie des Globalkredits und des Globalbudgets zu verantworten;
+###### Art. 8g \* Legitimation von Behörden und Ämtern
 
-b)
+<sup>1</sup> Entscheide gemäss Art. 5 Bst. k sind den betroffenen Regierungen der Konkordatskantone schriftlich zu eröffnen. Der Regierungsrat ist berechtigt gegen Entscheide der Aufsichtskommission innert 20 Tagen ab Zustellung beim Verwaltungsgericht des jeweiligen Konkordatskantons Beschwerde zu erheben. Im Übrigen sind die Verfahrensbestimmungen des jeweiligen Konkordatskantons anwendbar
 
-für das Controlling und das Berichtswesen zu sorgen;
+###### Art. 9 Revisionsstelle
 
-c)
+<sup>1</sup> Die Aufsichtskommission wählt eine Revisionsstelle.
 
-die Anstellungsverträge mit den Mitarbeiterinnen und Mitarbeitern abzuschliessen;
+<sup>2</sup> Die Revisionsstelle prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und anerkannten Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsdaten.
 
-d)
+<sup>3</sup> Sie erstattet der Aufsichtskommission Bericht und Antrag.
 
-der Aufsichtskommission Rechenschaft abzulegen;
+###### Art. 10 Interparlamentarische Geschäftsprüfungskommission
 
-e)
+<sup>1</sup> Jeder Konkordatskanton ordnet in die interparlamentarische Geschäftsprüfungskommission zwei Mitglieder aus seiner Volksvertretung ab. Die Kommission konstituiert sich selbst. \*
 
-das Sekretariat der Aufsichtskommission zu führen und deren Geschäfte vorzubereiten. 7
+<sup>2</sup> Ihr steht die Oberaufsicht über das Laboratorium zu. Sie übt diese aus, indem sie
 
-3 Der Betriebsleitung stehen im übrigen alle Befugnisse zu, die nicht einem anderen Organ zugewiesen sind. Ihr
-zustehende Befugnisse kann sie weiter delegieren.
+- a) vor der Genehmigung durch die Regierungen der Konkordatskantone Stellung zum Leistungsauftrag nimmt;
+- b) die Volksvertretungen der Konkordatskantone im Rahmen der Geschäftsprüfung über die Ausführung des Leistungsauftrages informiert;
+- c) von der Aufsichtskommission über die Tätigkeit des Laboratoriums informiert wird.
 
-Art. 8a
+# 3 Betrieb und Personal
 
-Kantonschemikerin oder Kantonschemiker 7
+###### Art. 11 Leistungsauftrag
 
-1 Die Kantonschemikerin oder der Kantonschemiker vollzieht für die Konkordatskantone jene Aufgaben, die die
-eidgenössische und die kantonale Gesetzgebung ihr oder ihm überträgt und die das Laboratorium gemäss
-Leistungsauftrag zu erfüllen hat.
-2 In diesem Bereich übt sie beziehungsweise er die fachliche Aufsicht aus über die mit dem Vollzug beauftragten
-Personen in den Konkordatskantonen.
-3 Die Kantonschemikerin oder der Kantonschemiker ist administrativ der Betriebsleiterin oder dem Betriebsleiter
-unterstellt.
+<sup>1</sup> Die übergeordneten Sachziele des Laboratoriums, die Produktegruppen mit den wesentlichen Leistungsmerkmalen und die Indikatoren zur Leistungsmessung werden in einem Leistungsauftrag festgelegt. \*
 
-Art. 8b
+<sup>2</sup> Der Leistungsauftrag wird in der Regel für eine Leistungsperiode von vier Jahren erteilt. Er bedarf der Genehmigung aller Regierungen der Konkordatskantone.
 
-Kantonstierärztin oder Kantonstierarzt 7
+<sup>3</sup> Er kann während der Leistungsperiode geändert werden, wenn es eine neue Aufgabenstellung erfordert oder wenn vorgesehene Leistungen nicht erbracht werden können. Reicht das Globalbudget wegen einer Änderung des Leistungsauftrages nicht aus, ist bei der Aufsichtskommission ein Nachkredit zu beantragen. \*
 
-1 Die Kantonstierärztin oder der Kantonstierarzt vollzieht für die Konkordatskantone jene Aufgaben, die die
-eidgenössische und die kantonale Gesetzgebung ihr oder ihm überträgt und die das Laboratorium gemäss
-Leistungsauftrag zu erfüllen hat.
-2 In diesem Bereich übt sie beziehungsweise er die fachliche Aufsicht aus über die mit dem Vollzug beauftragten
-Personen in den Konkordatskantonen.
-3 Die Kantonstierärztin oder der Kantonstierarzt ist administrativ der Betriebsleiterin oder dem Betriebsleiter unterstellt.
+###### Art. 12 Personal
 
-Art. 9
+<sup>1</sup> Das Laboratorium stellt sein Personal nach der Personal- und Besoldungsverordnung des Kantons Schwyz an. \*
 
-Revisionsstelle
+<sup>2</sup> Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons Schwyz.
 
-1 Die Aufsichtskommission wählt eine Revisionsstelle.
-2 Die Revisionsstelle prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und anerkannten
-Revisionsgrundsätzen sowie die Ordnungsmässigkeit der Leistungs- und Wirkungsdaten.
-3 Sie erstattet der Aufsichtskommission Bericht und Antrag.
+###### Art. 13 Haftung und Verantwortlichkeit
 
-Art. 10
+<sup>1</sup> Die Haftung des Laboratoriums sowie die Verantwortlichkeit seiner Organe und des Personals für die hoheitliche Tätigkeit richten sich nach den Vorschriften der Gesetzgebung des Kantons Schwyz. Zuständig zum Entscheid ist das Verwaltungsgericht des Kantons Schwyz.
 
-Interparlamentarische Geschäftsprüfungskommission
+<sup>2</sup> In den übrigen Fällen findet das Bundeszivilrecht Anwendung.
 
-1 Jeder Konkordatskanton ordnet in die interparlamentarische Geschäftsprüfungskommission zwei Mitglieder aus
-seiner Volksvertretung ab. Die Kommission konstituiert sich selbst. 7
-2 Ihr steht die Oberaufsicht über das Laboratorium zu. Sie übt diese aus, indem sie
+# 4 Finanzhaushalt
 
-a)
+###### Art. 14 Kostenrechnung
 
-vor der Genehmigung durch die Regierungen der Konkordatskantone Stellung zum Leistungsauftrag nimmt;
+<sup>1</sup> Das Laboratorium führt eine Kostenrechnung.
 
-b)
+<sup>2</sup> Erzielt das Laboratorium einen Gewinn, so bildet es daraus angemessene Reserven. Sie dienen der Deckung allfälliger späterer Verluste und der Finanzierung künftiger Investitionen. \*
 
-die Volksvertretungen der Konkordatskantone im Rahmen der Geschäftsprüfung über die Ausführung des
-Leistungsauftrages informiert;
+<sup>3</sup> Ein Verlust wird auf das Folgejahr bzw. die folgende Leistungsperiode übertragen. \*
 
-c)
+<sup>4</sup> Sind Gewinne und Verluste nachweisbar auf Umstände zurückzuführen, die das Laboratorium nicht beeinflussen konnte (exogene Einflüsse), so werden sie auf die Konkordatskantone im Verhältnis zu den von ihnen bezogenen Leistungen verteilt. \*
 
-von der Aufsichtskommission über die Tätigkeit des Laboratoriums informiert wird.
+###### Art. 15 \* Gebühren für hoheitliche Tätigkeiten
 
-III.
+<sup>1</sup> Das Laboratorium erhebt für seine Vollzugstätigkeit sowie für die weiteren ihm übertragenen Aufgaben Gebühren, soweit diese Tätigkeiten von Gesetzes wegen nicht gebührenfrei sind.
 
-BETRIEB UND PERSONAL
+<sup>2</sup> Soweit die kantonale Gesetzgebung nichts anderes vorsieht, schuldet die Verursacherin oder der Verursacher die Gebühr.
 
-Art. 11
+###### Art. 16 Entgelte für Dienstleistungen
 
-Leistungsauftrag
+<sup>1</sup> Für privatwirtschaftliche Dienstleistungen werden Marktpreise verlangt.
 
-1 Die übergeordneten Sachziele des Laboratoriums, die Produktegruppen mit den wesentlichen Leistungsmerkmalen,
-der erforderliche Globalkredit und die Indikatoren zur Leistungsmessung werden in einem Leistungsauftrag festgelegt.
-2 Der Leistungsauftrag wird in der Regel für eine Leistungsperiode von vier Jahren erteilt. Er bedarf der Genehmigung
-aller Regierungen der Konkordatskantone.
-3 Er kann während der Leistungsperiode geändert werden, wenn es eine neue Aufgabenstellung erfordert oder wenn
-vorgesehene Leistungen nicht erbracht werden können.
+###### Art. 17 Steuerfreiheit
 
-Art. 12
+<sup>1</sup> Das Laboratorium ist für seine hoheitlichen Verrichtungen von allen Kantons-, Bezirks- und Gemeindesteuern der Konkordatskantone befreit.
 
-Personal
+# 5 Erweiterungsprojekt 2004 \*
 
-1 Das Laboratorium stellt sein Personal nach der Personal- und Besoldungsverordnung des Kantons Schwyz an. 7
-2 Über Streitigkeiten entscheidet das Verwaltungsgericht des Kantons Schwyz.
+###### Art. 18 Bau und Finanzierung \*
 
-Art. 13
+<sup>1</sup> Damit das Laboratorium die erweiterten Aufgaben erfüllen kann, wird ein Erweiterungsbau erstellt. Die Bau- und Einrichtungskosten von Fr. 1'500'000.– werden nach Abzug von Fr. 150'000.–[^15] als Standortbeitrag des Kantons Schwyz wie folgt auf die Konkordatskantone verteilt:[^16] \*
 
-Haftung und Verantwortlichkeit
+- a) Schwyz, 61%:
+- b) Uri, 12%:
+- c) Obwalden, 14%:
+- d) Nidwalden, 13%:
 
-1 Die Haftung des Laboratoriums sowie die Verantwortlichkeit seiner Organe und des Personals für die hoheitliche
-Tätigkeit richten sich nach den Vorschriften der Gesetzgebung des Kantons Schwyz. Zuständig zum Entscheid ist das
-Verwaltungsgericht des Kantons Schwyz.
-2 In den übrigen Fällen findet das Bundeszivilrecht Anwendung.
+<sup>2</sup> Über die Bewilligung allfälliger Zusatzkredite beschliessen die Volksvertretungen der Konkordatskantone nach dem gleichen Verteilschlüssel endgültig. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
 
-IV.
+<sup>3</sup> Die Vergabe von Aufträgen durch die Aufsichtskommission richtet sich nach den Vorschriften der Gesetzgebung des Kantons Schwyz. \*
 
-FINANZHAUSHALT
+# 6 Übergangs- und Schlussbestimmungen
 
-Art. 14
+###### Art. 19 Rechtsgültigkeit
 
-Kostenrechnung
+<sup>1</sup> Das Konkordat bedarf der Zustimmung der verfassungsmässig zuständigen Organe der Konkordatskantone.
 
-1 Das Laboratorium führt eine Kostenrechnung.
-2 Erzielt das Laboratorium einen Gewinn, so bildet es daraus angemessene Reserven. Sie dienen der Deckung
+###### Art. 20 Dauer und Kündigung
 
-allfälliger späterer Verluste und der Finanzierung künftiger Investitionen. 7
-3 Ein Verlust wird auf das Folgejahr bzw. die folgende Leistungsperiode übertragen. 7
-4 Sind Gewinne und Verluste nachweisbar auf Umstände zurückzuführen, die das Laboratorium nicht beeinflussen
-konnte (exogene Einflüsse), so werden sie auf die Konkordatskantone im Verhältnis zu den von ihnen bezogenen
-Leistungen verteilt. 7
+<sup>1</sup> Das Konkordat gilt auf unbeschränkte Dauer.
 
-Art. 15
+<sup>2</sup> Jeder Konkordatskanton kann unter Einhaltung einer zweijährigen Kündigungsfrist auf Ende einer Leistungsperiode kündigen, erstmals auf das Ende der ersten Leistungsperiode.
 
-Gebühren für hoheitliche Tätigkeiten 7
+<sup>3</sup> Das Konkordat gilt zwischen den verbleibenden Konkordatskantonen weiter.
 
-1 Das Laboratorium erhebt für seine Vollzugstätigkeit sowie für die weiteren ihm übertragenen Aufgaben Gebühren,
-soweit diese Tätigkeiten von Gesetzes wegen nicht gebührenfrei sind.
-2 Soweit die kantonale Gesetzgebung nichts anderes vorsieht, schuldet die Verursacherin oder der Verursacher die
-Gebühr.
+###### Art. 21 Austritt und Auflösung
 
-Art. 16
+<sup>1</sup> Tritt ein Kanton aus dem Konkordat aus, haftet er für die während seiner Mitgliedschaft eingegangenen Verpflichtungen des Laboratoriums.
 
-Entgelte für Dienstleistungen
+<sup>2</sup> Der austretende Kanton hat Anspruch auf eine Entschädigung. Bei deren Festsetzung sind die Interessen des austretenden Kantons sowie die Interessen der verbleibenden Konkordatskantone an der Fortführung des Laboratoriums angemessen zu berücksichtigen.
 
-Für privatwirtschaftliche Dienstleistungen werden Marktpreise verlangt.
-Art. 17
+<sup>3</sup> Bei Auflösung des Konkordats hat jeder Konkordatskanton Anspruch auf jenen Anteil an den realisierten Werten, der seinem Anteil am effektiven Leistungsbezug des Laboratoriums in den letzten vier Jahren entsprach.
 
-Steuerfreiheit
+###### Art. 22 Streitigkeiten
 
-Das Laboratorium ist für seine hoheitlichen Verrichtungen von allen Kantons-, Bezirks- und Gemeindesteuern der
-Konkordatskantone befreit.
-V.
+<sup>1</sup> Das Bundesgericht entscheidet Streitigkeiten zwischen den Konkordatskantonen, die sich aus diesem Konkordat ergeben.
 
-ERWEITERUNGSPROJEKT 2004 7
+###### Art. 23 Übergangsbestimmungen
 
-Art. 18
+<sup>1</sup> Dem Laboratorium wird erstmals ab 1. Januar 2006 ein Leistungsauftrag erteilt. \*
 
-Bau und Finanzierung 7
+<sup>2</sup> Die Aufsichtskommission erlässt die erforderlichen Weisungen für die Vorbereitung des Leistungsauftrages, insbesondere Anordnungen für die Einführung der Kostenrechnung.
 
-1 Damit das Laboratorium die erweiterten Aufgaben erfüllen kann, wird ein Erweiterungsbau erstellt. Die Bau- und
-Einrichtungskosten von Fr. 1 500 000.– werden nach Abzug von Fr. 150 000.– 4 als Standortbeitrag des Kantons
-Schwyz wie folgt auf die Konkordatskantone verteilt: 5
+<sup>3</sup> Die ungedeckten Betriebskosten des Laboratoriums werden in den Rechnungsjahren 2004 und 2005 von den Konkordatskantonen nach folgenden Verteilschlüsseln getragen: \*
 
-Schwyz
+- a) für den Bereich Kantonschemiker: Uri 16%, Schwyz 54%, Obwalden 14%, Nidwalden 16%;
+- b) für den Bereich Kantonstierarzt: Uri 12%; Schwyz 61%; Obwalden 14%; Nidwalden 13%.
 
-61%
+<sup>4</sup> Die Konkordatskantone übertragen der interkantonalen Anstalt alle Rechte und Pflichten der einfachen Gesellschaft gemäss Konkordat vom 19. Februar 1970. Die Aufsichtskommission kann die für den Übergang notwendigen Erklärungen abgeben.
 
-Fr.
+###### Art. 24 Inkrafttreten
 
-824 000.–
+<sup>1</sup> Nach der Zustimmung der verfassungsmässig zuständigen Organe der Konkordatskantone treten die Art. 5 Bst. f, Art. 8 Abs. 2 Bst. c, Art. 12, 18 und 23 sofort,[^17] die übrigen Bestimmungen auf den 1. Januar 2004 in Kraft.
 
-Uri
+<sup>2</sup> Die Aufsichtskommission bringt das Konkordat dem Bund zur Kenntnis.
 
-12%
+<sup>3</sup> Mit dem vollständigen Inkrafttreten werden das Konkordat vom 4. Dezember 1968 betreffend den Betrieb des Laboratoriums der Urkantone in Brunnen[^18] sowie die Interkantonale Vereinbarung über die Durchführung der Giftkontrolle vom 25. Mai 1972 aufgehoben.
 
-Fr.
+A 1999, 1755, 1757; A 2000, 178
 
-162 000.–
+# Änderungstabelle - Nach Beschluss
 
-Obwalden
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.09.1999 | 02.02.2000 | Erlass | Erstfassung | A 1999, 1755, 1757; A 2000, 178 |
+| 27.05.2003 | 01.01.2004 | Art. 3 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 5 Abs. 1, e) | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 5 Abs. 1, f) | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 5 Abs. 1, g) | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 6 Abs. 3 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 7 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 8 Abs. 1 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 8 Abs. 2 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 8a | eingefügt | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 8b | eingefügt | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 10 Abs. 1 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 12 Abs. 1 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 14 Abs. 2 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 14 Abs. 3 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 14 Abs. 4 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 15 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Titel 5 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 18 | Titel geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 18 Abs. 1 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 18 Abs. 3 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 23 Abs. 1 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 27.05.2003 | 01.01.2004 | Art. 23 Abs. 3 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| 16.06.2008 | 01.01.2009 | Art. 2 Abs. 1 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 2 Abs. 4 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, b) | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, c) | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, d) | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, h) | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, i) | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, j) | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, k) | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 5 Abs. 1, l) | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8b Abs. 1 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8b Abs. 2 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8c | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8d | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8e | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8f | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 8g | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 11 Abs. 1 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| 16.06.2008 | 01.01.2009 | Art. 11 Abs. 3 | geändert | A 2008, 2113, 2115; A 2009, 2 |
 
-14%
+# Änderungstabelle - Nach Artikel
 
-Fr.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.09.1999 | 02.02.2000 | Erstfassung | A 1999, 1755, 1757; A 2000, 178 |
+| Art. 2 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 2 Abs. 4 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 3 | 27.05.2003 | 01.01.2004 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 5 Abs. 1, b) | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, c) | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, d) | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, e) | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 5 Abs. 1, f) | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 5 Abs. 1, g) | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 5 Abs. 1, h) | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, i) | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, j) | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, k) | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 5 Abs. 1, l) | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 6 Abs. 3 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 7 | 27.05.2003 | 01.01.2004 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 8 Abs. 1 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 8 Abs. 2 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 8a | 27.05.2003 | 01.01.2004 | eingefügt | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 8b | 27.05.2003 | 01.01.2004 | eingefügt | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 8b Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8b Abs. 2 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8c | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8d | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8e | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8f | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 8g | 16.06.2008 | 01.01.2009 | eingefügt | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 10 Abs. 1 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 11 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 11 Abs. 3 | 16.06.2008 | 01.01.2009 | geändert | A 2008, 2113, 2115; A 2009, 2 |
+| Art. 12 Abs. 1 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 14 Abs. 2 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 14 Abs. 3 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 14 Abs. 4 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 15 | 27.05.2003 | 01.01.2004 | totalrevidiert | A 2003, 1448, 1449; A 2004, 56 |
+| Titel 5 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 18 | 27.05.2003 | 01.01.2004 | Titel geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 18 Abs. 1 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 18 Abs. 3 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 23 Abs. 1 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
+| Art. 23 Abs. 3 | 27.05.2003 | 01.01.2004 | geändert | A 2003, 1448, 1449; A 2004, 56 |
 
-189 000.–
-
-Nidwalden
-
-13%
-
-Fr.
-
-175 000.–
-7
-
-2 Über die Bewilligung allfälliger Zusatzkredite beschliessen die Volksvertretungen der Konkordatskantone nach dem
-gleichen Verteilschlüssel endgültig. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
-3 Die Vergabe von Aufträgen durch die Aufsichtskommission richtet sich nach den Vorschriften der Gesetzgebung des
-Kantons Schwyz. 7
-
-VI.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 19
-
-Rechtsgültigkeit
-
-Das Konkordat bedarf der Zustimmung der verfassungsmässig zuständigen Organe der Konkordatskantone.
-Art. 20
-
-Dauer und Kündigung
-
-1 Das Konkordat gilt auf unbeschränkte Dauer.
-2 Jeder Konkordatskanton kann unter Einhaltung einer zweijährigen Kündigungsfrist auf Ende einer Leistungsperiode
-kündigen, erstmals auf das Ende der ersten Leistungsperiode.
-3 Das Konkordat gilt zwischen den verbleibenden Konkordatskantonen weiter.
-
-Art. 21
-
-Austritt und Auflösung
-
-1 Tritt ein Kanton aus dem Konkordat aus, haftet er für die während seiner Mitgliedschaft eingegangenen
-Verpflichtungen des Laboratoriums.
-2 Der austretende Kanton hat Anspruch auf eine Entschädigung. Bei deren Festsetzung sind die Interessen des
-austretenden Kantons sowie die Interessen der verbleibenden Konkordatskantone an der Fortführung des Laboratoriums
-angemessen zu berücksichtigen.
-3 Bei Auflösung des Konkordats hat jeder Konkordatskanton Anspruch auf jenen Anteil an den realisierten Werten, der
-seinem Anteil am effektiven Leistungsbezug des Laboratoriums in den letzten vier Jahren entsprach.
-
-Art. 22
-
-Streitigkeiten
-
-Das Bundesgericht entscheidet Streitigkeiten zwischen den Konkordatskantonen, die sich aus diesem Konkordat
-ergeben.
-Art. 23
-
-Übergangsbestimmungen
-
-1 Dem Laboratorium wird erstmals ab 1. Januar 2006 ein Leistungsauftrag erteilt. 7
-2 Die Aufsichtskommission erlässt die erforderlichen Weisungen für die Vorbereitung des Leistungsauftrages,
-insbesondere Anordnungen für die Einführung der Kostenrechnung.
-
-3 Die ungedeckten Betriebskosten des Laboratoriums werden in den Rechnungsjahren 2004 und 2005 von den
-Konkordatskantonen nach folgenden Verteilschlüsseln getragen:
-
-a)
-
-für den Bereich Kantonschemiker: Uri 16 %, Schwyz 54 %, Obwalden 14 %, Nidwalden 16 %;
-
-b)
-
-für den Bereich Kantonstierarzt: Uri 12 %; Schwyz 61 %; Obwalden 14 %; Nidwalden 13 %. 7
-
-4 Die Konkordatskantone übertragen der interkantonalen Anstalt alle Rechte und Pflichten der einfachen Gesellschaft
-gemäss Konkordat vom 19. Februar 1970. Die Aufsichtskommission kann die für den Übergang notwendigen
-Erklärungen abgeben.
-
-Art. 24
-
-Inkrafttreten
-
-1 Nach der Zustimmung der verfassungsmässig zuständigen Organe der Konkordatskantone treten die Art. 5 Bst. f,
-Art. 8 Abs. 2 Bst. c, Art. 12, 18 und 23 sofort, 5 die übrigen Bestimmungen auf den 1. Januar 2004 in Kraft.
-2 Die Aufsichtskommission bringt das Konkordat dem Bund zur Kenntnis.
-3 Mit dem vollständigen Inkrafttreten werden das Konkordat vom 4. Dezember 1968 betreffend den Betrieb des
-Laboratoriums der Urkantone in Brunnen 6 sowie die Interkantonale Vereinbarung über die Durchführung der
-Giftkontrolle vom 25. Mai 1972 aufgehoben.
-
-Endnoten
-1
-
-A 1999, 1757; vom Landrat genehmigt am 24. November 1999, A 1999, 1755, A 2000, 178
-
-2
-
-Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (SR 817.0), Bundesgesetz über
-den Verkehr mit Giften von 21. März 1969 (SR 814.80), Kantonale Ausführungserlasse
-
-3
-
-Tierseuchengesetz vom 1. Juli 1966 (SR 916.40), Tierseuchengesetz vom 9. März 1978 (SR 455), Bundesgesetz über
-Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (SR 812.21), Kantonale Ausführungserlasse
-
-4
-
-Stand Zürcher Baukostenindex April 2003
-
-5
-
-Datum des Inkrafttreten: 2. Februar 2000
-
-6
-
-A 1969, 948, 1127
-
-7
-
-Fassung gemäss Änderung vom 27. Mai 2003, A 2003, 1449; vom Landrat genehmigt am 22. Oktober 2003, A 2003,
-1448, A 2004, 56; in Kraft seit 1. Januar 2004
+[^1]: Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (SR 817.0), Bundesgesetzes vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) (SR 813.1), Kantonale Ausführungserlasse
+[^2]: Art. 34 Tierschutzgesetz vom 16. Dezember 2005 (SR 455).
+[^3]: Art. 38 Tierschutzgesetz vom 16. Dezember 2005 (SR 455).
+[^4]: Tierseuchengesetz vom 1. Juli 1966 (SR 916.40), Tierseuchengesetz vom 9. März 1978 (SR 455), Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (SR 812.21), Kantonale Ausführungserlasse
+[^5]: Art. 7 Abs. 3 Verordnung über die Primärproduktion vom 23. November 2005 (SR 916.020), Art. 292a Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401), Art. 12 Abs. 5 Milchqualitätsverordnung vom 23. November 2005 (SR 916.351.0), Art. 16 Abs. 4 Verordnung über die Tierverkehr-Datenbank vom 23. November 2005 (SR 916.404), Art. 31 Abs. 4 Verordnung über die Tierarzneimittel vom 18. August 2004 (SR 812.212.27), Art. 3 Verordnung über die Koordination der Inspektionen auf Landwirtschaftsbetrieben vom 14. November 2007 (SR 910.15).
+[^6]: Tierseuchengesetz vom 1. Juli 1966 (SR 916.40).
+[^7]: Tierschutzgesetz vom 16. Dezember 2005 (SR 455).
+[^8]: Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (SR 817.0).
+[^9]: Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (SR 812.21).
+[^10]: Art. 3 Abs. 3 Verordnung über die Primärproduktion vom 23. November 2005 (SR 916.020).
+[^11]: Verordnung über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten vom 18. April 2007 (SR 916.443.10).
+[^12]: Art. 79 Tierschutzverordnung vom 23. April 2008 (SR 455.1); in den kantonalen Hundegesetzgebungen vorgesehene Massnahmen zur Sicherstellung der öffentlichen Sicherheit.
+[^13]: Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 (SRSZ 234.110).
+[^14]: Gerichtsordnung vom 10. Mai 1974 (SRSZ 231.11).
+[^15]: Stand Zürcher Baukostenindex April 2003
+[^16]: Datum des Inkrafttreten: 2. Februar 2000
+[^17]: Datum des Inkrafttreten: 2. Februar 2000
+[^18]: A 1969, 948, 1127
