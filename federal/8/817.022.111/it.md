@@ -4,8 +4,8 @@ sr: "817.022.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/804"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle bevande analcoliche (in particolare tè, tè di erbe, caffè, succhi, sciroppi, gazose)"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20080401-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/804/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-804-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ tè di erbe, caffè, succhi, sciroppi, gazose)
 
 817.022.111
 
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoversi 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza del
@@ -1475,9 +1475,9 @@ prodotta con numerose sorte di cereali, le sorte di cereali utilizzate possono e
 indicate in successione discendente a seconda della quantità presente (p. es. «bevanda di riso e avena» o «bevanda di cereali a base di riso e avena»).
 
 Capitolo 14: Adeguamento dell’allegato
-Art. 84
-L’Ufficio federale della sanità pubblica adegua regolarmente l’allegato della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei più
-importanti partner commerciali della Svizzera.
+Art. 8442
+L’Ufficio federale della sanità pubblica adegua regolarmente gli allegati della presente ordinanza allo stato attuale della scienza e della tecnica nonché al diritto dei
+più importanti partner commerciali della Svizzera.
 
 Capitolo 15: Entrata in vigore
 Art. 85
@@ -1486,11 +1486,14 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 39
 40
 41
+42
 
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4975).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6043).
 
 23
 
@@ -1498,19 +1501,19 @@ Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 
 Derrate alimentari e oggetti d'uso
 
-Disposizione finale della modifica del 15 novembre 200642
+Disposizione finale della modifica del 15 novembre 200643
 Le derrate alimentari interessate dalle modifiche di cui alla cifra I possono essere
 importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 31 dicembre
 2007. Esse possono essere consegnate ai consumatori sino a esaurimento delle
 scorte.
-Disposizione transitoria della modifica del 7 marzo 200843
+Disposizione transitoria della modifica del 7 marzo 200844
 Le derrate alimentari interessate dalle modifiche del 7 marzo 2008 della presente
 ordinanza possono essere importate, fabbricate e caratterizzate sino al 31 marzo
 2009 secondo il diritto anteriore. Possono essere consegnate ai consumatori fino a
 esaurimento delle scorte.
 
-42
 43
+44
 
 24
 
@@ -1520,7 +1523,7 @@ RU 2008 1021
 Bevande analcoliche
 
 817.022.111
-Allegato 144
+Allegato 145
 (art. 3a)
 
 Trattamenti e sostanze ammessi
@@ -1581,7 +1584,7 @@ carboni,
 coadiuvanti di filtrazione e agenti precipitanti chimicamente inerti (perlite,
 diatomite lavata, cellulosa, poliammide insolubile, polivinilpolipirolidone,
 polistirene), conformi al regolamento (CE) n. 1935/2004, del 27 ottobre
-20042, riguardante i materiali e gli oggetti destinati a venire a contatto con i
+200446, riguardante i materiali e gli oggetti destinati a venire a contatto con i
 prodotti alimentari,
 
 10. coadiuvanti di assorbimento chimicamente inerti conformi al regolamento
@@ -1590,12 +1593,12 @@ destinati a venire a contatto con i prodotti alimentari, utilizzati per ridurre 
 tenore di limonoidi e naringina del succo di agrumi senza incidere in modo
 rilevante sul tenore di glucosidi dei limonoidi, acido, zuccheri (compresi gli
 oligosaccaridi) o minerali.
-44
-2
+45
+46
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1021).
 GU L 338/4 del 13.11.2004, pag. 4; il testo di questo regolamento può essere consultato o
-ordinato contro fattura presso l'Ufficio federale della sanità pubblica, 3003 Berna.
+ordinato contro fattura presso l’Ufficio federale della sanità pubblica, 3003 Berna.
 
 25
 
@@ -1603,78 +1606,81 @@ ordinato contro fattura presso l'Ufficio federale della sanità pubblica, 3003 B
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 245
+Allegato 247
 (art. 8 cpv. 1 e 3)
 
-Contenuti minimi di succo di frutta o polpa di frutta nel
-nettare di frutta
+Contenuti minimi di succo di frutta o polpa di frutta
+nel nettare di frutta
 1
 
 Frutti con succo acido non idoneo al consumo immediato:
 Per cento in massa (rif. al prodotto finito)
 
 Frutto della passione (Passiflora edulis)
-25
 Arance di Quito (Solanum quitoense)
-25
 Ribes nero (Ribes nigrum)
-25
 Ribes bianco (Ribes rubrum)
-25
 Ribes rosso (Ribes rubrum)
-25
 Uvaspina (Ribes uva-crispa)
-30
-Olivello (Hippophae elaeguacae,
-25
+Olivello (Hippophaé elaeguacae,
 Hippophae ramnoides)
 Prugnolo (Prunus spinosa)
-30
 Susine (Prunus domestica)
-30
 Prugne (Prunus domestica)
-30
 Sorbolo (Sorbus aucuparia)
-30
-Rosa Canina (frutti della Rosa sp.)
-40
+Rosa canina (frutti della Rosa sp.)
 Amarasche (Prunus cerasus)
-35
 Altre ciliegie
-40
-Mirtilli (Vaccinium myrtillus,
-40
-Vaccinium corymbosum,
-Vaccinium angustifolium)
-Sambuco (Sambucus nigra,
-50
-Sambucus canadensis)
-Lamponi (Rubus idaeus, Rubus strigosus)
-40
-Albicocche (Prunus armeniaca)
-40
-Fragole (Fragaria x ananassa,
-40
-Fragaria chiloensis x Fragaria virginiana)
-More (Rubus sect. Rubus)
-40
+Mirtilli (Vaccinium myrtillus, Vaccinium
+corymbosum, Vaccinium angustifolium)
 Mirtilli rossi (Vaccinium macrocarpon,
-30
 Vaccinium oxycoccos)
+Mirtilli rossi (Vaccinium vitis-idaea.)
+Sambuco (Sambucus nigra, Sambucus
+canadensis)
+Lamponi (Rubus idaeus, Rubus strigosus)
+Albicocche (Prunus armeniaca)
+Fragole (Fragaria x ananassa, Fragaria
+chiloensis x Fragaria virginia)
+More (Rubus sect. Rubus)
 Cotogne (Cydonnia oblonga)
-50
 Limoni (Citrus limon, Citrus limonum) e
-25
 limette (Citrus aurantiifolia)
 Altri frutti di questa categoria
-25
 
-45
+47
 
 26
 
-Originario All. Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 7 mar. 2008
-(RU 2008 1021).
+25
+25
+25
+25
+25
+30
+25
+30
+30
+30
+30
+40
+35
+40
+40
+30
+25
+50
+40
+40
+40
+40
+50
+25
+25
+
+Originario All. Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 7 mar. 2008 (RU 2008
+1021). Aggiornato dal n. II dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6043).
 
 817.022.111
 
@@ -1726,8 +1732,6 @@ Agrumi, eccetto limoni e limette
 Ananas (Ananas comosus, Ananas sativis)
 Altri frutti di questa categoria
 
-2
-
 50
 50
 50
@@ -1735,65 +1739,10 @@ Altri frutti di questa categoria
 50
 50
 
-Frutti con bassa acidità o molta polpa oppure frutti molto aromatici con
-succo non idoneo al consumo immediato:
-Per cento in massa (rif. al prodotto finito)
-
-Mango
-Banane
-Guaiava
-Papaia
-Litschi
-Azzeruolo
-Annona aculeata (Annona muricata)
-
-35
-25
-25
-25
-25
-25
-25
 27
 
 817.022.111
 
-Derrate alimentari e oggetti d'uso
-
-Per cento in massa (rif. al prodotto finito)
-
-Annona reticolata (Annona reticulata)
-Cherimoya
-Melagrana
-Mela di acagiù
-Susine mombin rosse (Spondias purpurea)
-Umbu (Spondias tuberosa Aroda)
-Altri frutti di questa categoria
-3
-
-25
-25
-25
-25
-25
-30
-25
-
-Frutti con succo idoneo al consumo immediato:
-Per cento in massa (rif. al prodotto finito)
-
-Mele
-Pere
-Pesche
-Agrumi, ad eccezione di limoni e limette
-Ananas
-Altri frutti di questa categoria
-
 28
 
-50
-50
-45
-50
-50
-50
+Derrate alimentari e oggetti d'uso
