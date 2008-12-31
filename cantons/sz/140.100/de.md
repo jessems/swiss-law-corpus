@@ -3,32 +3,25 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/84857/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf"
 ---
 
 140.100
 Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner
-1
-Funktionäre
-(Vom 20. Februar 1970)
-
-2
+Funktionäre 1
+(Vom 20. Februar 1970) 2
 
 Der Kantonsrat des Kantons Schwyz,
 auf Antrag des Regierungsrates,
 
 beschliesst:
 I. Allgemeines
-§1
-
-3
+§13
 
 Geltungsbereich
-
-1
 
 Als Gemeinwesen im Sinne dieses Gesetzes gelten der Kanton, die Bezirke, die
 Gemeinden und die übrigen juristischen Personen des kantonalen öffentlichen
@@ -46,15 +39,15 @@ einer öffentlichen Aufgabe betraut sind.
 3
 Die Inhaber des schwyzerischen Anwaltspatents und des schwyzerischen Wahlfähigkeitszeugnisses für Notare sind in bezug auf ihre freiberufliche Beurkundungstätigkeit keine Funktionäre im Sinne von § 1 Abs. 2. Sie haften nach den
 Regeln von Art. 41 ff. OR.
+1
+
 §2
 
 Vorbehalte eidgenössischen und kantonalen Rechts
 
-1
-
 Die zwingenden Vorschriften des Bundesrechts bleiben vorbehalten.
 Die Vorschriften dieses Gesetzes gelten nur, soweit nicht durch kantonale Erlasse eine abweichende Regelung getroffen wird.
-
+1
 2
 
 Il. Vermögensrechtliche Haftung
@@ -65,7 +58,7 @@ a) Schadenersatz
 
 Das Gemeinwesen haftet für den Schaden, den ein Funktionär in Ausübung
 hoheitlicher Verrichtungen einem Dritten widerrechtlich zufügt.
-SRSZ 31.1.2001
+SRSZ 1.2.2009
 
 1
 
@@ -81,12 +74,12 @@ Voraussetzungen der Art. 47 und 49 OR gegeben sind.
 c) Beschränkung der Haftung
 
 1
-
 Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren abgeändert,
 so haftet das Gemeinwesen nur, wenn ein Funktionär der Vorinstanz vorsätzlich
 oder grobfahrlässig gehandelt hat.
 2
 Für Schaden aus unrichtiger Auskunft eines Funktionärs haftet das Gemeinwesen nur bei Vorsatz oder grober Fahrlässigkeit des Funktionärs.
+
 §6
 
 d) Ausschluss der Haftung des Funktionärs
@@ -113,14 +106,15 @@ Hat das Gemeinwesen dem Dritten den Schaden ersetzt oder ihm Genugtuung
 geleistet, so kann es auf den Funktionär Rückgriff nehmen, wenn dieser den
 Schaden vorsätzlich oder grobfahrlässig in Verletzung seiner Dienst- oder Amtspflicht verursacht hat.
 § 10
-1
 
 Haftung Mehrerer
 
+1
 Haben mehrere Funktionäre den Schaden verursacht, so haften sie gegenüber
 dem Gemeinwesen (§§ 8 und 9) anteilsmässig nach der Grösse ihres Verschuldens.
 2
 Haben mehrere Funktionäre den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch.
+
 2
 
 140.100
@@ -129,11 +123,11 @@ Haben mehrere Funktionäre den Schaden gemeinsam und vorsätzlich verursacht, so
 Verjährung
 
 1
-
-Der Schadenersatzanspruch des Gemeinwesens gegenüber dem Funktionär und
-der Anspruch des Geschädigten auf Schadenersatz oder Genugtuung gegenüber
-dem Gemeinwesen verjährt in einem Jahr von dem Tage an, da der Anspruchsberechtigte Kenntnis vom Schaden erlangt hat, jedenfalls aber mit Ablauf von
-zehn Jahren vom Tage des schädigenden Verhaltens des Funktionärs an.
+Der Schadenersatzanspruch des Gemeinwesens gegenüber dem Funktionär
+und der Anspruch des Geschädigten auf Schadenersatz oder Genugtuung gegenüber dem Gemeinwesen verjährt in einem Jahr von dem Tage an, da der
+Anspruchsberechtigte Kenntnis vom Schaden erlangt hat, jedenfalls aber mit
+Ablauf von zehn Jahren vom Tage des schädigenden Verhaltens des Funktionärs
+an.
 2
 Wird der Anspruch auf Schadenersatz oder Genugtuung aus einem strafbaren
 Verhalten hergeleitet, für welches das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für ihn.
@@ -141,6 +135,7 @@ Verhalten hergeleitet, für welches das Strafrecht eine längere Verjährung vor
 Der Rückgriffsanspruch des Gemeinwesens gegenüber dem Funktionär verjährt
 mit Ablauf eines Jahres seit der Anerkennung oder gerichtlichen Feststellung
 des Schadenersatz- oder Genugtuungsanspruches.
+
 § 12
 
 Subsidiäres Recht
@@ -148,71 +143,61 @@ Subsidiäres Recht
 Für die Haftung des Gemeinwesens sind die Vorschriften der Art. 42, 44 Abs. 1,
 45, 46, 52 Abs. 1 und 2 und 53 OR, für die Haftung des Funktionärs gegenüber dem Gemeinwesen zudem auch die Bestimmungen der Art. 43, 44 Abs. 2
 und 54 Abs. 2 OR subsidiär als öffentliches Recht anwendbar.
-§ 13
 
-4
+§ 13 4
 
 Verfahren
 a) Geltendmachung
 
 Vermögensrechtliche Ansprüche werden geltend gemacht:
 a) gegen Mitglieder des Kantonsrates und der von ihm gewählten Kommissionen, des Regierungsrates, des Kantons-, des Verwaltungs- und des kantonalen Strafgerichts durch den Kantonsrat;
-b) gegen die übrigen kantonalen Funktionäre, die Mitglieder des Bezirksrates
-und des Gemeinderates sowie die Verwaltungsorgane der übrigen juristischen Personen des kantonalen öffentlichen Rechts durch den Regierungsrat;
+b) gegen die übrigen kantonalen Funktionäre, die Mitglieder des Bezirksrates und des Gemeinderates sowie die Verwaltungsorgane der übrigen juristischen Personen des kantonalen öffentlichen Rechts durch den Regierungsrat;
 c) gegen andere Funktionäre des Bezirks durch den Bezirksrat, der Gemeinde
 durch den Gemeinderat, der übrigen juristischen Personen des kantonalen
 öffentlichen Rechts durch das Verwaltungsorgan der Körperschaft oder Anstalt.
-§ 14
 
-5
+§ 14 5
 
 b) Sachliche Zuständigkeit
 
 1
-
 Klagen, die sich auf Ansprüche aus diesem Gesetz beziehen, beurteilt das
 Verwaltungsgericht.
 2
-Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Kantons- oder des Verwaltungsgerichts beziehen, beurteilt das Bundesgericht (Art.
-114bis Abs. 4 der Bundesverfassung).
+Ansprüche, die sich auf ein rechtswidriges Verhalten von Mitgliedern des Verwaltungsgerichts beziehen, beurteilt das Kantonsgericht.
+
+SRSZ 1.2.2009
+
+3
+
+140.100
 § 15
 
 c) örtliche Zuständigkeit
 
 Klagen gegen einen Funktionär sind an dessen Wohnsitz oder, sofern er seinen
 Wohnsitz nicht im Kanton hat oder wenn sich die Klage gegen mehrere Funktionäre richtet, am Sitz des klagenden Gemeinwesens einzureichen.
-SRSZ 31.1.2001
-
-3
-
-140.100
 § 16
 
 d) Prüfungsbefugnis
 
 Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf in
 einem Verantwortlichkeitsverfahren nicht überprüft werden.
-
 III. Strafrechtliche Verantwortlichkeit
 § 17
 
 Verweis auf andere Erlasse
 
-1
-
 Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung
 ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsgesetzes bestraft.
 2
 Vorbehalten bleibt § 4 der Strafprozessordnung.
+1
 
 IV. Disziplinarische Verantwortlichkeit
-§ 18
-
-6
+§ 18 6
 
 Grundsatz
-
-1
 
 Funktionäre können disziplinarisch zur Verantwortung gezogen werden, wenn
 sie ihre Amts- oder Dienstpflicht verletzen. Ausgenommen sind die Angestellten
@@ -221,13 +206,14 @@ nach § 1 Abs. 2 Buchstabe c.
 Das Disziplinarverfahren wird unabhängig von der vermögensrechtlichen und
 strafrechtlichen Verantwortlichkeit durchgeführt. Ist gegen den Funktionär eine
 Strafuntersuchung eingeleitet, so kann das Disziplinarverfahren sistiert werden.
+1
+
 § 19
 
 Disziplinarmassnahmen
 a) gegen Behörden und Kommissionen
 
 1
-
 Die Behörden sind befugt, ein ordnungswidriges Verhalten ihrer Mitglieder oder
 der ihnen untergeordneten Behörden oder Kommissionen und ihrer Mitglieder
 mit einem Verweis oder einer Busse bis Fr. 200.- zu ahnden.
@@ -238,18 +224,21 @@ von Behörden und Kommissionen auf die Dauer von 6 Monaten oder bis zum
 Abschluss des Strafverfahrens im Amt eingestellt werden.
 3
 Die Amtsentsetzung kann nur durch den Strafrichter angeordnet werden.
+
 § 20
-1
 
 b) gegen andere Funktionäre
 
 Gegen Funktionäre im Sinne des § 1 Abs. 2 Buchstabe b und d kann die Aufsichtsbehörde folgende Disziplinarmassnahmen anordnen:
-a) Verweis;
-b) Busse bis Fr. 200.-;
-c) Versetzung in eine andere Gehaltsklasse oder Zuweisung einer andern Tätigkeit;
+
+1
+
 4
 
 140.100
+a) Verweis;
+b) Busse bis Fr. 200.-;
+c) Versetzung in eine andere Gehaltsklasse oder Zuweisung einer andern Tätigkeit;
 d) Einstellung oder Kürzung der Besoldungserhöhung;
 e) vorübergehende Einstellung im Amt mit Entzug der Besoldung.
 2
@@ -258,12 +247,11 @@ Hat sich der Funktionär schwerwiegender oder wiederholter Amts- oder Dienstpfli
 
 Verfahren
 
-1
-
 Vor der Anordnung einer Disziplinarmassnahme ist der Beschuldigte anzuhören.
+2
 Die Disziplinarverfügung ist dem Fehlbaren schriftlich zu eröffnen. Er kann
 dagegen Beschwerde nach Massgabe des Gesetzes über die Verwaltungsrechtspflege führen.
-2
+1
 
 V. Schlussbestimmungen
 § 22
@@ -271,9 +259,7 @@ V. Schlussbestimmungen
 Abänderungen des früheren Rechts
 
 Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
-1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch:
-
-7
+1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch: 7
 
 § 37 Abs. 2
 Für Schaden, der durch den Zivilstandsbeamten rechtswidrig verursacht wird,
@@ -288,55 +274,46 @@ Gemeinde und erst nach dieser der Kanton.
 Für Schaden, der von Mitgliedern des Regierungsrates rechtswidrig verursacht
 wird, haftet der Kanton.
 Die §§ 234-239 werden aufgehoben.
-2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz:
-
-8
+2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz: 8
 
 Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 1
-Die zuständige Behörde kann Parteien und ihren Vertretern einen Verweis erteilen oder ihnen gegenüber eine Ordnungsbusse von Fr. 20.- bis Fr. 200.ausfällen, wenn sie sich im Verfahren unanständig benehmen oder mutwillig das
+Die zuständige Behörde kann Parteien und ihren Vertretern einen Verweis
+erteilen oder ihnen gegenüber eine Ordnungsbusse von Fr. 20.- bis Fr. 200.ausfällen, wenn sie sich im Verfahren unanständig benehmen oder mutwillig das
 Verfahren einleiten.
 2
 Ordnungsstrafen können durch Beschwerde angefochten werden.
-3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch:
-
-9
-
-§ 49
-Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB
-vorliegt, mit Haft oder Busse bestraft.
-SRSZ 31.1.2001
+SRSZ 1.2.2009
 
 5
 
 140.100
+3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch: 9
+
+§ 49
+Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB vorliegt, mit Haft oder Busse bestraft.
 § 23
 
 Aufhebung früheren Rechts
 
 Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung
-10
-der Behörden und das Dienstverhältnis des Staatspersonals werden aufgehoben.
+der Behörden und das Dienstverhältnis des Staatspersonals 10 werden aufgehoben.
 § 24
 
 Genehmigung
 
-§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.
+§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.11
 § 25
 1
 2
 
-11
-
 Inkraftsetzung
 
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
-12
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Der Regierungsrat wird mit dem Vollzug beauftragt.12
 
 1
-
-GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18538) vom 22. März 2000 (Abl 2000 482).
+GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18538), vom 22. März 2000 (PBV, GS 19-567) und vom 24. Oktober 2007 (VRP, GS 21-148a).
 2
 Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI
 1970 486).
@@ -346,7 +323,7 @@ Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 2
 4
 Buchstabe a in der Fassung vom 6. Juni 1974.
 5
-Fassung vom 6. Juni 1974.
+Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
 6
 Abs. 1 in der Fassung vom 22. März 2000.
 7
@@ -361,6 +338,7 @@ GS 15-737.
 Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
 12
 Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am
-am 1. Januar 1996 (GS 18-538) und vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819).
+am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819) und vom
+24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
 
 6
