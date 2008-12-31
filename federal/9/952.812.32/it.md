@@ -5,23 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/508"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 giugno 2005 sul fallimento di banche e di commercianti di valori mobiliari (Ordinanza FINMA sul fallimento bancario, OFB-FINMA)"
 short: "OFB-FINMA"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20050801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-della Commissione federale delle banche
-relativa al fallimento di banche
-e di commercianti di valori mobiliari
-
 952.812.32
+Ordinanza
+dell’Autorità federale di vigilanza sui mercati
+finanziari sul fallimento di banche e di commercianti
+di valori mobiliari
+(Ordinanza FINMA sul fallimento bancario, OFB-FINMA)1
+del 30 giugno 2005 (Stato 1° gennaio 2009)
 
-(Ordinanza sul fallimento bancario, OFB)
-del 30 giugno 2005 (Stato 26 luglio 2005)
-
-La Commissione federale delle banche,
-visto l’articolo 34 capoverso 3 della legge dell’8 novembre 19341 sulle banche
+L’Autorità federale di vigilanza sui mercati finanziari (FINMA), 2
+visto l’articolo 34 capoverso 3 della legge dell’8 novembre 19343 sulle banche
 (LBCR),
 ordina:
 
@@ -43,7 +41,7 @@ le banche secondo la LBCR;
 
 b.
 
-i commercianti di valori mobiliari secondo la legge del 24 marzo 19952 sulle
+i commercianti di valori mobiliari secondo la legge del 24 marzo 19954 sulle
 borse (LBVM); nonché
 
 c.
@@ -59,30 +57,40 @@ Universalità
 
 banca al momento della dichiarazione di fallimento, sia che si trovino in Svizzera o
 all’estero.
+
+RU 2005 3539
+1
+Nuovo testo giusta il n. I 3 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613).
+2
+Nuovo testo giusta il n. I 3 dell'O della FINMA del 20 nov. 2008 che adegua alcune
+ordinanze alle disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore
+dal 1° gen. 2009 (RU 2008 5613)
+3
+RS 952.0
+4
+RS 954.1
+
+1
+
+952.812.32
+
+Banche e casse di risparmio
+
 2 Tutti i creditori della banca e delle sue succursali estere sono autorizzati a parteci-
 
 pare, nella stessa misura e con gli stessi privilegi, alla procedura di fallimento bancario aperta in Svizzera.
 3 Sono considerati beni patrimoniali della succursale svizzera di una banca estera tutti
 
 gli attivi costituiti da persone che hanno agito per questa succursale.
-RU 2005 3539
-1
-RS 952.0
-2
-RS 954.1
-
-1
-
-952.812.32
 Art. 4
-
-Credito
 
 Pubblicazioni
 
 1 Le pubblicazioni sono effettuate nel Foglio ufficiale svizzero di commercio e di
 
-regola nel sito Internet della Commissione delle banche.
+regola nel sito Internet della FINMA5.
 2 Le comunicazioni vengono notificate ai creditori, i cui nome e indirizzo sono noti.
 
 Inoltre se conseguenze giuridiche sono legate alla loro conoscenza, ne verrà fatto
@@ -98,7 +106,7 @@ Consultazione degli atti
 
 persona che rende verosimile la diretta compromissione dei suoi interessi
 patrimoniali a causa del fallimento bancario, può prendere visione dei documenti
-relativi al fallimento. Il segreto bancario di cui agli articoli 47 LBCR e 43 LBVM3
+relativi al fallimento. Il segreto bancario di cui agli articoli 47 LBCR e 43 LBVM6
 deve essere tutelato nella misura del possibile.
 
 2 La consultazione degli atti può essere limitata a determinate fasi della procedura
@@ -110,23 +118,48 @@ patrimoniali.
 4 Il liquidatore del fallimento può subordinare la consultazione degli atti a una
 
 dichiarazione ai sensi del capoverso 3 e previa comminatoria delle pene di cui agli
-articoli 50 LBCR e 292 del Codice penale4 per i casi di violazioni.
+articoli 48 della legge del 22 giugno 20077 sulla vigilanza dei mercati finanziari e 292
+del codice penale8.9
 5 Il liquidatore del fallimento e, dopo la conclusione della procedura di fallimento
 
-bancario, la Commissione delle banche decidono in merito alla consultazione degli
-atti.
+bancario, la FINMA decidono in merito alla consultazione degli atti.
+
+5
+
+6
+7
+8
+9
+
+2
+
+Nuova espressione giusta il n. I 3 dell'O del 20 nov. 2008 che adegua alcune ordinanze alle
+disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009
+(RU 2008 5613). Di detta modifica è tenuto conto in tutto il presente testo.
+RS 954.1
+RS 956.1
+RS 311.0
+Nuovo testo giusta il n. I 3 dell'O del 20 nov. 2008 che adegua alcune ordinanze alle
+disposizioni della legge sulla vigilanza dei mercati finanziari, in vigore dal 1° gen. 2009
+(RU 2008 5613).
+
+Ordinanza FINMA sul fallimento bancario
+
 Art. 6
 
-Denuncia alla Commissione delle banche
+952.812.32
+
+Denuncia alla FINMA
 
 1 Gli atti e le decisioni del liquidatore del fallimento, della delegazione dei creditori e
 
 dell’assemblea dei creditori o di una persona da essi incaricata, non sono decisioni ai
-sensi della legge federale del 20 dicembre 19685 sulla procedura amministrativa (PA).
+sensi della legge federale del 20 dicembre 196810 sulla procedura amministrativa
+(PA).
 2 Chiunque
 
 venga toccato nei propri interessi da suddetti atti, decisioni oppure
-omissioni, può denunciare la fattispecie alla Commissione delle banche.
+omissioni, può denunciare la fattispecie alla FINMA.
 
 3 I denunzianti non sono parti ai sensi della PA.
 
@@ -137,27 +170,13 @@ Impugnazione di atti di realizzazione
 1 Il liquidatore del fallimento allestisce periodicamente un piano di realizzazione che
 
 informa sui rimanenti attivi del fallimento da realizzare e sul modo della loro realizzazione.
-3
-4
-5
-
-2
-
-RS 954.1
-RS 311.0
-RS 172.021
-
-Fallimento bancario
-
-952.812.32
-
 2 Gli atti di realizzazione che possono essere effettuati senza differimento ai sensi
 
 dell’articolo 29 non devono essere inclusi nel piano di realizzazione.
 3 Il liquidatore del fallimento comunica il piano di realizzazione ai creditori e fissa
 
-loro un termine entro il quale possono chiedere alla Commissione delle banche di
-rendere una decisione impugnabile per ogni atto di realizzazione previsto.
+loro un termine entro il quale possono chiedere alla FINMA di rendere una decisione
+impugnabile per ogni atto di realizzazione previsto.
 Art. 8
 
 Foro del fallimento
@@ -165,9 +184,9 @@ Foro del fallimento
 1 Il foro del fallimento si trova alla sede della banca o della succursale di una banca
 
 estera.
-2 Se vi sono più sedi o succursali di una banca estera in Svizzera, la Commissione
+2 Se vi sono più sedi o succursali di una banca estera in Svizzera, la FINMA stabilisce
 
-delle banche stabilisce il foro unico del fallimento.
+il foro unico del fallimento.
 3 Il foro del fallimento delle persone fisiche si trova nel luogo del domicilio com-
 
 merciale al momento della dichiarazione del fallimento bancario.
@@ -176,6 +195,9 @@ Art. 9
 Compiti del liquidatore del fallimento
 
 Il liquidatore del fallimento conduce la procedura in modo celere. Egli
+
+10
+
 a.
 
 tutela e realizza gli attivi del fallimento;
@@ -193,14 +215,21 @@ d.
 si occupa, in collaborazione con i responsabili della garanzia dei depositi,
 dell’accertamento e del pagamento dei depositi garantiti ai sensi dell’articolo 37h LBCR.
 
+RS 172.021
+
+3
+
+952.812.32
 Art. 10
+
+Banche e casse di risparmio
 
 Riconoscimento di decreti di fallimento e di misure esteri
 
-1 Se la Commissione delle banche riconosce un decreto di fallimento estero secondo
+1 Se la FINMA riconosce un decreto di fallimento estero secondo l’articolo 37g
 
-l’articolo 37g LBCR, le disposizioni della presente ordinanza vengono applicate ai
-beni depositati in Svizzera.
+LBCR, le disposizioni della presente ordinanza vengono applicate ai beni depositati in
+Svizzera.
 2 Essa stabilisce il foro unico del fallimento in Svizzera e la cerchia dei creditori
 privilegiati secondo l’articolo 37g capoverso 3 LBCR.
 3 Essa pubblica il riconoscimento di un decreto di fallimento estero e la cerchia dei
@@ -215,15 +244,9 @@ Art. 11
 
 Pubblicazione e grida ai creditori
 
-1 La Commissione delle banche notifica la decisione di fallimento e la pubblica
+1 La FINMA notifica la decisione di fallimento e la pubblica unitamente alla grida ai
 
-unitamente alla grida ai creditori.
-3
-
-952.812.32
-
-Credito
-
+creditori.
 2 La pubblicazione contiene segnatamente le seguenti informazioni:
 
 a.
@@ -263,16 +286,23 @@ Art. 12
 
 Assemblea dei creditori
 
-1 Su richiesta del liquidatore del fallimento, la Commissione delle banche decide sulle
+1 Su richiesta del liquidatore del fallimento, la FINMA decide sulle competenze di
 
-competenze di un’eventuale assemblea dei creditori come pure sui quorum delle
-presenze e dei voti necessari per le deliberazioni.
+un’eventuale assemblea dei creditori come pure sui quorum delle presenze e dei voti
+necessari per le deliberazioni.
 2 Tutti i creditori possono partecipare all’assemblea dei creditori o farsi rappresentare
 
 alla stessa. In caso di dubbio, il liquidatore del fallimento decide in merito
 all’ammissione.
 3 Il liquidatore del fallimento conduce le trattative e fa rapporto sulle condizioni
 patrimoniali della banca e sullo stato della procedura.
+
+4
+
+Ordinanza FINMA sul fallimento bancario
+
+952.812.32
+
 4 I creditori possono deliberare anche per mezzo di circolare. Una richiesta del
 
 liquidatore del fallimento è considerata accettata se non viene respinta espressamente
@@ -281,23 +311,16 @@ Art. 13
 
 Delegazione dei creditori
 
-1 La Commissione delle banche decide, su proposta del liquidatore del fallimento, in
+1 La FINMA decide, su proposta del liquidatore del fallimento, in merito a designa-
 
-merito a designazione, composizione, compiti e competenze della delegazione dei
-creditori.
+zione, composizione, compiti e competenze della delegazione dei creditori.
 2 Se i responsabili della garanzia dei depositi hanno rimborsato in misura conside-
 
 revole i depositi privilegiati ai sensi dell’articolo 37h LBCR, un loro rappresentante
 deve essere nominato in seno alla delegazione dei creditori.
-3 La Commissione delle banche ne nomina il presidente e stabilisce la procedura per
+3 La FINMA ne nomina il presidente e stabilisce la procedura per le deliberazioni
 
-le deliberazioni nonché le indennità dei singoli membri.
-
-4
-
-Fallimento bancario
-
-952.812.32
+nonché le indennità dei singoli membri.
 
 Capo terzo: Attivi del fallimento
 Art. 14
@@ -309,16 +332,16 @@ Formazione dell’inventario
 del fallimento.
 2 Fatte salve le disposizioni che seguono, la formazione dell’inventario si basa sugli
 
-articoli 221–229 della legge federale dell’11 aprile 1889 6 sulla esecuzione e sul
+articoli 221–229 della legge federale dell’11 aprile 1889 11 sulla esecuzione e sul
 fallimento (LEF).
 3 I valori depositati e defalcati dalla massa ai sensi dell’articolo 37d LBCR sono
 
 registrati nell’inventario per il loro controvalore al momento della dichiarazione di
 fallimento. L’inventario indica gli eventuali diritti della banca nei confronti del
 deponente che sono di ostacolo alla distrazione dei beni dalla massa.
-4 Il liquidatore del fallimento propone alla Commissione delle banche le misure
+4 Il liquidatore del fallimento propone alla FINMA le misure necessarie alla salva-
 
-necessarie alla salvaguardia dei beni della massa del fallimento.
+guardia dei beni della massa del fallimento.
 5 Il liquidatore del fallimento sottopone l’inventario al banchiere o all’organo scelto
 
 dai proprietari della banca. Questi si pronunciano sulla completezza ed esattezza
@@ -334,7 +357,16 @@ o ad altro titolo devono annunciarsi al liquidatore del fallimento e mettergli a
 3 Un diritto di prelazione esistente si estingue se la notifica o la messa a disposizione è
 
 omessa subdolamente.
+11
+
+RS 281.1
+
+5
+
+952.812.32
 Art. 16
+
+Banche e casse di risparmio
 
 Eccezioni all’obbligo di messa a disposizione
 
@@ -349,23 +381,13 @@ nell’inventario.
 
 utili realizzati da tali beni patrimoniali. Un’eventuale eccedenza affluisce nella massa
 del fallimento.
-
-6
-
-RS 281.1
-
-5
-
-952.812.32
 Art. 17
-
-Credito
 
 Eccezioni all’obbligo di notifica
 
-1 La Commissione delle banche può decidere che i crediti della banca iscritti nei libri
+1 La FINMA può decidere che i crediti della banca iscritti nei libri non vengano
 
-non vengano notificati dai loro debitori.
+notificati dai loro debitori.
 2 Sono crediti iscritti nei libri quelli su cui il debitore è stato regolarmente informato
 
 dalla banca sullo stato e sull’entità mediante attestazione.
@@ -378,7 +400,7 @@ Rivendicazione di terzi
 devono essere messi a disposizione.
 2 Se ritiene fondata una pretesa di messa a disposizione, egli concede al creditore la
 
-possibilità di richiedere la cessione del diritto di contestazione ai sensi dell’articolo 260 capoversi 1 e 2 LEF7. Egli impartisce a tale scopo un congruo termine.
+possibilità di richiedere la cessione del diritto di contestazione ai sensi dell’articolo 260 capoversi 1 e 2 LEF12. Egli impartisce a tale scopo un congruo termine.
 3 Se ritiene infondata la pretesa di messa a disposizione oppure se dei creditori hanno
 richiesto la cessione del diritto di contestazione, egli impartisce loro un termine per
 promuovere l’azione dinanzi al giudice del luogo del fallimento. La mancata utilizzazione di questo termine è parificata alla rinuncia alla messa a disposizione
@@ -397,13 +419,25 @@ di esecuzione.
 
 mobili in possesso o possesso congiunto di terzi oppure su fondi iscritti nel registro
 fondiario a nome di terzi.
-3 Egli esamina la possibilità di revocazione di atti secondo gli articoli 286–288 LEF8.
-I termini di cui agli articoli 286–288 LEF non comprendono la durata di una procedura di risanamento, né l’emanazione di misure di protezione secondo l’articolo 26
+3 Egli esamina la possibilità di revocazione di atti secondo gli articoli 286–288 LEF13.
+I termini di cui agli articoli 286–288 LEF non comprendono la durata di una proce12
+13
+
+6
+
+RS 281.1
+RS 281.1
+
+Ordinanza FINMA sul fallimento bancario
+
+952.812.32
+
+dura di risanamento, né l’emanazione di misure di protezione secondo l’articolo 26
 capoverso 1 lettere e–h LBCR.
 4 Se intende far valere mediante azione crediti contestati o pretesi secondo i capoversi
 
-2 o 3, il liquidatore del fallimento deve chiedere alla Commissione delle banche
-l’autorizzazione nonché eventuali istruzioni al riguardo.
+2 o 3, il liquidatore del fallimento deve chiedere alla FINMA l’autorizzazione nonché
+eventuali istruzioni al riguardo.
 5 Se non fa valere giuridicamente il diritto, il liquidatore del fallimento concede ai
 
 creditori la possibilità di richiedere la cessione ai sensi dell’articolo 260 capoversi 1 e
@@ -412,18 +446,6 @@ creditori la possibilità di richiedere la cessione ai sensi dell’articolo 260
 
 secondo l’articolo 29 i crediti e le rimanenti pretese della massa che non ha fatto
 valere giuridicamente.
-7
-8
-
-6
-
-RS 281.1
-RS 281.1
-
-Fallimento bancario
-
-952.812.32
-
 7
 
 La realizzazione secondo il capoverso 6 è esclusa in caso di revocazioni secondo il
@@ -436,41 +458,49 @@ Continuazione di procedure pendenti
 1 Il liquidatore del fallimento esamina le pretese della massa del fallimento che, al
 
 momento della dichiarazione di fallimento, erano oggetto di procedure (procedure
-civili o amministrative), e formula proposte alla Commissione delle banche in vista
-della loro continuazione
-2 Se la Commissione delle banche nega la continuazione, il liquidatore del fallimento
-concede ai creditori la possibilità di richiedere la cessione del diritto di intentare una
-procedura ai sensi dell’articolo 260 capoversi 1 e 2 LEF9. Egli impartisce a tale scopo
-un congruo termine.
+civili o amministrative), e formula proposte alla FINMA in vista della loro continuazione
+2 Se la FINMA nega la continuazione, il liquidatore del fallimento concede ai credi-
 
+tori la possibilità di richiedere la cessione del diritto di intentare una procedura ai sensi
+dell’articolo 260 capoversi 1 e 2 LEF14. Egli impartisce a tale scopo un congruo
+termine.
 Art. 21
 
 Sospensione per mancanza di attivi
 
 1 Se gli attivi del fallimento non sono sufficienti per eseguire la procedura di falli-
 
-mento bancario, il liquidatore del fallimento chiede alla Commissione delle banche di
-sospendere la procedura per mancanza di attivi.
-2 La Commissione delle banche annuncia pubblicamente la sospensione della pro-
+mento bancario, il liquidatore del fallimento chiede alla FINMA di sospendere la
+procedura per mancanza di attivi.
+2 La FINMA annuncia pubblicamente la sospensione della procedura. Nella pubbli-
 
-cedura. Nella pubblicazione notifica che la procedura sarà ripresa se, entro il termine
-da essa impartito, un creditore fornisce le garanzie stabilite per le spese non coperte
-dagli attivi.
+cazione notifica che la procedura sarà ripresa se, entro il termine da essa impartito, un
+creditore fornisce le garanzie stabilite per le spese non coperte dagli attivi.
 3 Se
 
 le garanzie stabilite non vengono versate tempestivamente, ogni creditore
 pignoratizio può, entro il termine impartito, richiedere la realizzazione del suo pegno
-alla Commissione delle banche. La Commissione delle banche incarica un liquidatore
-del fallimento di effettuare la realizzazione.
+alla FINMA. La FINMA incarica un liquidatore del fallimento di effettuare la realizzazione.
 
-4 La Commissione delle banche ordina la realizzazione degli attivi di una persona
+4 La FINMA ordina la realizzazione degli attivi di una persona giuridica dei quali
 
-giuridica dei quali nessun creditore pignoratizio ha richiesto tempestivamente la
-realizzazione. Un eventuale ricavo residuo dopo la copertura delle spese di realizzazione e degli oneri gravanti il singolo attivo è versato alla Confederazione a titolo di
-copertura delle spese della Commissione delle banche.
+nessun creditore pignoratizio ha richiesto tempestivamente la realizzazione. Un
+eventuale ricavo residuo dopo la copertura delle spese di realizzazione e degli oneri
+gravanti il singolo attivo è versato alla Confederazione a titolo di copertura delle spese
+della FINMA.
+14
+
+RS 281.1
+
+7
+
+952.812.32
+
+Banche e casse di risparmio
+
 5 Se la procedura di fallimento bancario contro una persona fisica è stata sospesa, alla
 
-procedura di pignoramento si applica l’articolo 230 capoversi 3 e 4 LEF10.
+procedura di pignoramento si applica l’articolo 230 capoversi 3 e 4 LEF15.
 
 Capo quarto: Passivi del fallimento
 Art. 22
@@ -480,18 +510,6 @@ Maggioranza dei creditori
 1 Se esistono crediti comuni nei confronti della banca, il possesso comune deve essere
 
 trattato come un creditore distinto dagli aventi diritto.
-9
-10
-
-RS 281.1
-RS 281.1
-
-7
-
-952.812.32
-
-Credito
-
 2 I crediti solidali devono essere accreditati in parti uguali a tutti i creditori solidali,
 
 purché la banca non goda di un diritto di compensazione. I singoli riparti sono
@@ -503,7 +521,7 @@ Depositi privilegiati
 1 Sono depositi privilegiati secondo l’articolo 37b LBCR tutti i crediti dei clienti
 
 derivanti da un’attività bancaria o di negoziazione di titoli, che sono contabilizzati o
-dovrebbero essere contabilizzati nelle poste di bilancio secondo l’articolo 25 capoverso 1 numeri da 2.3–2.5 dell’ordinanza del 17 maggio 197211 sulle banche (OBCR).
+dovrebbero essere contabilizzati nelle poste di bilancio secondo l’articolo 25 capoverso 1 numeri da 2.3–2.5 dell’ordinanza del 17 maggio 197216 sulle banche (OBCR).
 2 I crediti a titolo del portatore, ad eccezione delle obbligazioni di cassa depositate
 presso la banca a nome del deponente, non sono depositi ai sensi dell’articolo 37b
 LBCR. Le obbligazioni di cassa che non sono depositate presso la banca nonché le
@@ -511,8 +529,8 @@ domande di risarcimento del danno contrattuali ed extracontrattuali come, in par
 3 Sono depositi dei singoli intestatari della previdenza e degli assicurati i crediti di
 
 fondazioni bancarie secondo l’articolo 5 capoverso 2 dell’ordinanza del 13 novembre
-198512 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute e di fondazioni di libero passaggio secondo l’articolo 19 capoverso
-2 dell’ordinanza del 3 ottobre 199413 sul libero passaggio. I crediti sono tuttavia
+198517 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute e di fondazioni di libero passaggio secondo l’articolo 19 capoverso
+2 dell’ordinanza del 3 ottobre 199418 sul libero passaggio. I crediti sono tuttavia
 versati alla relativa fondazione bancaria o di libero passaggio.
 4 I crediti ai sensi del capoverso 3 sono privilegiati secondo l’articolo 37b LBCR nella
 
@@ -526,6 +544,23 @@ Esame dei crediti
 
 legge. Al riguardo può fare tutti gli accertamenti e invitare i creditori a produrre
 ulteriori prove.
+
+15
+16
+17
+18
+
+8
+
+RS 281.1
+RS 952.02
+RS 831.461.3
+RS 831.425
+
+Ordinanza FINMA sul fallimento bancario
+
+952.812.32
+
 2 I crediti da considerare per legge sono quelli risultanti dal registro fondiario, com-
 
 presi gli interessi correnti, nonché i crediti iscritti nei libri.
@@ -536,25 +571,8 @@ regolarmente informati dalla banca mediante estratti o conferme dei saldi.
 
 organo scelto dai proprietari della banca relativa ai crediti non iscritti nei libri. I crediti
 iscritti nei libri sono considerati come riconosciuti dalla banca secondo l’articolo 265
-LEF14.
-
-11
-12
-13
-14
-
-8
-
-RS 952.02
-RS 831.461.3
-RS 831.425
-RS 281.1
-
-Fallimento bancario
-
+LEF19.
 Art. 25
-
-952.812.32
 
 Graduatoria
 
@@ -578,7 +596,7 @@ dure civili o amministrative) al momento della dichiarazione del fallimento in S
 2 Se rinuncia a continuare la procedura, il liquidatore del fallimento concede ai
 
 creditori la possibilità di richiedere la cessione del diritto ai sensi dell’articolo 260
-capoverso 1 LEF15.
+capoverso 1 LEF20.
 3 Se la procedura non viene continuata né dalla massa del fallimento, né da singoli
 
 creditori cessionari, il credito è considerato riconosciuto e i creditori non hanno più
@@ -598,6 +616,19 @@ almeno 20 giorni.
 2 Il liquidatore del fallimento pubblica da quale momento e in che forma può essere
 
 effettuata la consultazione.
+
+19
+20
+
+RS 281.1
+RS 281.1
+
+9
+
+952.812.32
+
+Banche e casse di risparmio
+
 3 Egli può prevedere che la consultazione avvenga presso l’ufficio del fallimento del
 
 foro del fallimento.
@@ -605,21 +636,11 @@ foro del fallimento.
 
 come notificati o come iscritti nei libri o nel registro fondiario, i motivi per i quali i
 suoi crediti sono stati rigettati in tutto o in parte.
-
-15
-
-RS 281.1
-
-9
-
-952.812.32
 Art. 28
-
-Credito
 
 Contestazione della graduatoria
 
-1 Le azioni di contestazione della graduatoria si fondano sull’articolo 250 LEF16.
+1 Le azioni di contestazione della graduatoria si fondano sull’articolo 250 LEF21.
 2 Il termine decorre dal momento in cui è data la possibilità di consultare la gradua-
 
 toria.
@@ -657,7 +678,7 @@ Art. 30
 
 Incanto pubblico
 
-1 Gli incanti pubblici avvengono secondo gli articoli 257–259 LEF17, fatte salve le
+1 Gli incanti pubblici avvengono secondo gli articoli 257–259 LEF22, fatte salve le
 
 seguenti disposizioni.
 2 Il liquidatore del fallimento effettua l’incanto. Nelle condizioni d’incanto può fissare
@@ -667,39 +688,37 @@ un’offerta minima per il primo incanto.
 
 dere che la consultazione avvenga presso l’ufficio del fallimento del luogo in cui si
 trova la cosa.
-Art. 31
 
-Cessione dei diritti
-
-1 Il liquidatore del fallimento determina nella dichiarazione di cessione di un diritto
-
-sulla massa del fallimento ai sensi dell’articolo 260 LEF18 il termine entro il quale il
-creditore cessionario deve far valere il diritto. Allo spirare infruttuoso del termine la
-cessione si estingue.
-2 I creditori cessionari informano senza indugio il liquidatore del fallimento e, dopo la
-
-conclusione della procedura di fallimento bancario, la Commissione delle banche sul
-risultato dell’azione proposta.
-
-16
-17
-18
+21
+22
 
 10
 
 RS 281.1
 RS 281.1
-RS 281.1
 
-Fallimento bancario
+Ordinanza FINMA sul fallimento bancario
+
+Art. 31
 
 952.812.32
 
+Cessione dei diritti
+
+1 Il liquidatore del fallimento determina nella dichiarazione di cessione di un diritto
+
+sulla massa del fallimento ai sensi dell’articolo 260 LEF23 il termine entro il quale il
+creditore cessionario deve far valere il diritto. Allo spirare infruttuoso del termine la
+cessione si estingue.
+2 I creditori cessionari informano senza indugio il liquidatore del fallimento e, dopo la
+
+conclusione della procedura di fallimento bancario, la FINMA sul risultato
+dell’azione proposta.
 3 Se nessun creditore esige una cessione o se il termine per far valere i diritti trascorre
 
 infruttuoso, il liquidatore del fallimento e, dopo la conclusione della procedura di
-fallimento bancario, la Commissione delle banche, decide sull’eventuale ulteriore
-realizzazione di questi diritti.
+fallimento bancario, la FINMA, decide sull’eventuale ulteriore realizzazione di questi
+diritti.
 
 Capo sesto: Ripartizione e conclusione
 Art. 32
@@ -731,23 +750,31 @@ Ripartizione
 1 Il liquidatore del fallimento può prevedere ripartizioni provvisorie. Al riguardo
 
 allestisce uno stato di ripartizione provvisorio e lo sottopone per approvazione alla
-Commissione delle banche.
+FINMA.
 2 Allorquando tutti gli attivi sono stati realizzati e tutti i processi inerenti alla deter-
 
 minazione dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del
 fallimento compila lo stato di ripartizione definitivo e il conto finale e li sottopone per
-approvazione alla Commissione delle banche. Non è necessario tener conto dell’esito
-dei processi intentati da singoli creditori ai sensi dell’articolo 260 LEF19.
+approvazione alla FINMA. Non è necessario tener conto dell’esito dei processi
+intentati da singoli creditori ai sensi dell’articolo 260 LEF24.
 3 Dopo l’approvazione dello stato di ripartizione il liquidatore del fallimento effettua i
 
 pagamenti ai creditori.
 4 Non vengono effettuati pagamenti per crediti:
 
-19
-
 a.
+23
+24
 
 il cui stato o entità non è stato definitivamente determinato;
+RS 281.1
+RS 281.1
+
+11
+
+952.812.32
+
+Banche e casse di risparmio
 
 b.
 
@@ -762,20 +789,15 @@ d.
 che verranno probabilmente parzialmente tacitati nel quadro di una procedura
 di esecuzione forzata in corso all’estero, in relazione con il fallimento bancario.
 
-RS 281.1
-
-11
-
-952.812.32
 Art. 34
-
-Credito
 
 Relazione finale e deposito
 
-1 Il liquidatore del fallimento presenta una relazione finale alla Commissione delle
+1 Il
 
-banche sull’andamento della procedura di fallimento bancario.
+liquidatore del fallimento presenta una relazione finale alla FINMA
+sull’andamento della procedura di fallimento bancario.
+
 2 La relazione finale contiene inoltre:
 
 a.
@@ -785,7 +807,7 @@ considerazioni sulla liquidazione di tutti i processi inerenti alla determinazio
 b.
 
 indicazioni sullo stato dei diritti ceduti ai creditori secondo l’articolo 260
-LEF20; nonché
+LEF25; nonché
 
 c.
 
@@ -793,21 +815,21 @@ un elenco dei riparti non ancora versati nonché dei valori in deposito distratt
 non ancora messi a disposizione con l’indicazione dei motivi per i quali il
 versamento o la messa a disposizione non hanno ancora potuto essere effettuati.
 
-3 La Commissione delle banche adotta le disposizioni necessarie per il deposito dei
-riparti non ancora versati come pure dei valori in deposito distratti e non ancora messi
-a disposizione.
+3 La FINMA adotta le disposizioni necessarie per il deposito dei riparti non ancora
+versati come pure dei valori in deposito distratti e non ancora messi a disposizione.
 4
 
-La Commissione delle banche annuncia pubblicamente la chiusura del fallimento
-bancario.
+La FINMA annuncia pubblicamente la chiusura del fallimento bancario.
+
 Art. 35
 
 Attestato di carenza di beni
 
 1 I creditori possono richiedere al liquidatore del fallimento e, dopo la conclusione
 
-della procedura di fallimento bancario, alla Commissione delle banche, dietro pagamento di un importo forfetario, un attestato di carenza di beni per l’ammontare
-rimasto scoperto del suo credito, conformemente all’articolo 265 LEF21.
+della procedura di fallimento bancario, alla FINMA, dietro pagamento di un importo
+forfetario, un attestato di carenza di beni per l’ammontare rimasto scoperto del suo
+credito, conformemente all’articolo 265 LEF26.
 2 Il liquidatore del fallimento rende edotti i creditori su questa possibilità nel quadro
 
 del pagamento del loro riparti.
@@ -817,26 +839,25 @@ Conservazione degli atti
 
 1 Dopo la conclusione o la sospensione della procedura di fallimento bancario la
 
-Commissione delle banche disciplina la conservazione dei documenti relativi al
-fallimento e alla banca.
+FINMA disciplina la conservazione dei documenti relativi al fallimento e alla banca.
 2 I documenti relativi al fallimento e alla banca ancora disponibili devono essere
 
-distrutti su ordine della Commissione delle banche dopo dieci anni dalla chiusura o
-dalla sospensione della procedura di fallimento bancario.
+distrutti su ordine della FINMA dopo dieci anni dalla chiusura o dalla sospensione
+della procedura di fallimento bancario.
 3
 
 Sono fatte salve le disposizioni di diverso tenore in materia di conservazione di
 singoli atti previste da leggi specifiche.
 
-20
-21
+25
+26
 
 12
 
 RS 281.1
 RS 281.1
 
-Fallimento bancario
+Ordinanza FINMA sul fallimento bancario
 
 Art. 37
 
@@ -847,8 +868,8 @@ Beni scoperti e depositati successivamente
 1 Se entro dieci anni dalla conclusione della procedura di fallimento bancario vengono
 
 scoperti beni o altre pretese che fino a tal momento non facevano parte della massa del
-fallimento, la Commissione delle banche designa un liquidatore del fallimento che
-riprende la procedura di fallimento bancario senza ulteriori formalità.
+fallimento, la FINMA designa un liquidatore del fallimento che riprende la procedura
+di fallimento bancario senza ulteriori formalità.
 2 La ripartizione avviene a favore dei creditori che hanno subito perdite e dei quali il
 
 liquidatore del fallimento conosce i dati necessari per il versamento. Il liquidatore del
@@ -868,4 +889,4 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 
 14
 
-Credito
+Banche e casse di risparmio

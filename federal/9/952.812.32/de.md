@@ -5,22 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/508"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. Juni 2005 über den Konkurs von Banken und Effektenhändlern (Bankenkonkursverordnung-FINMA, BKV-FINMA)"
 short: "BKV-FINMA"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20050801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/508/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-508-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-der Eidgenössischen Bankenkommission
-zum Konkurs von Banken und Effektenhändlern
-
 952.812.32
+Verordnung
+der Eidgenössischen Finanzmarktaufsicht
+über den Konkurs von Banken und Effektenhändlern
+(Bankenkonkursverordnung-FINMA, BKV-FINMA)1
+vom 30. Juni 2005 (Stand am 1. Januar 2009)
 
-(Bankenkonkursverordnung, BKV)
-vom 30. Juni 2005 (Stand am 26. Juli 2005)
-
-Die Eidgenössische Bankenkommission,
-gestützt auf Artikel 34 Absatz 3 des Bankengesetzes vom 8. November 19341
+Die Eidgenössische Finanzmarktaufsicht (FINMA),2
+gestützt auf Artikel 34 Absatz 3 des Bankengesetzes vom 8. November 19343
 (BankG),
 verordnet:
 
@@ -41,7 +39,7 @@ Banken nach BankG;
 
 b.
 
-Effektenhändler nach dem Börsengesetz vom 24. März 19952 (BEHG);
+Effektenhändler nach dem Börsengesetz vom 24. März 19954 (BEHG);
 sowie
 
 c.
@@ -56,8 +54,27 @@ Universalität
 1 Der
 
 Bankenkonkurs umfasst sämtliche verwertbaren Vermögenswerte, die der
-Bank im Zeitpunkt der Konkurseröffnung gehören, gleichviel, ob sie sich im
-In- oder im Ausland befinden.
+Bank im Zeitpunkt der Konkurseröffnung gehören, gleichviel, ob sie sich im Inoder im Ausland befinden.
+
+AS 2005 3539
+1
+Fassung gemäss Ziff. I 3 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+2
+Fassung gemäss Ziff. I 3 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+3
+SR 952.0
+4
+SR 954.1
+
+1
+
+952.812.32
+
+Banken und Sparkassen
 
 2 Alle Gläubiger der Bank und ihrer ausländischen Zweigniederlassungen sind in
 
@@ -66,24 +83,13 @@ gleicher Weise und mit gleichen Privilegien berechtigt, am in der Schweiz eröff
 
 ländischen Bank gelten alle Aktiven, die durch Personen begründet wurden, welche
 für diese Zweigniederlassung gehandelt haben.
-AS 2005 3539
-1
-SR 952.0
-2
-SR 954.1
-
-1
-
-952.812.32
 Art. 4
-
-Kredit
 
 Öffentliche Bekanntmachungen
 
 1 Öffentliche Bekanntmachungen werden im Schweizerischen Handelsamtsblatt und
 
-in der Regel auf der Internetseite der Bankenkommission publiziert.
+in der Regel auf der Internetseite der FINMA5 publiziert.
 2 Mitteilungen werden denjenigen Gläubigern zugestellt, deren Name und Adresse
 
 bekannt sind. Zudem wird durch öffentliche Bekanntmachung auf Mitteilungen
@@ -98,7 +104,7 @@ Akteneinsicht
 1 Wer glaubhaft macht, dass er durch den Bankenkonkurs unmittelbar in seinen
 
 Vermögensinteressen betroffen ist, kann die Konkursakten einsehen; dabei ist das
-Berufsgeheimnis nach den Artikeln 47 BankG und 43 BEHG3 so weit als möglich
+Berufsgeheimnis nach den Artikeln 47 BankG und 43 BEHG6 so weit als möglich
 zu wahren.
 2 Die Akteneinsicht kann auf bestimmte Verfahrensstadien beschränkt oder aufgrund
 
@@ -109,43 +115,53 @@ Informationen dürfen lediglich verwendet werden, um die eigenen Vermögensinter
 4 Der Konkursliquidator kann die Akteneinsicht von einer Erklärung im Sinne von
 
 Absatz 3 abhängig machen und für den Fall der Zuwiderhandlung vorgängig auf die
-Strafdrohung nach Artikel 50 BankG und Artikel 292 des Strafgesetzbuches4 hinweisen.
+Strafdrohung nach Artikel 48 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20077
+und Artikel 292 des Strafgesetzbuches8 hinweisen.9
 5 Der
 
 Konkursliquidator und nach Abschluss des Bankenkonkursverfahrens die
-Bankenkommission entscheiden über die Einsicht in die Konkursakten.
+FINMA entscheiden über die Einsicht in die Konkursakten.
+
+5
+
+6
+7
+8
+9
+
+2
+
+Ausdruck gemäss Ziff. I 3 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 954.1
+SR 956.1
+SR 311.0
+Fassung gemäss Ziff. I 3 der V der FINMA vom 20. Nov. 2008 über die Anpassung
+von Behördenverordnungen an das Finanzmarktaufsichtsgesetz, in Kraft seit 1. Jan. 2009
+(AS 2008 5613).
+
+Bankenkonkursverordnung-FINMA
+
 Art. 6
 
-Anzeige an die Bankenkommission
+952.812.32
+
+Anzeige an die FINMA
 
 1 Handlungen
 
 und Entscheide des Konkursliquidators, des Gläubigerausschusses
 und der Gläubigerversammlung oder einer durch diese beauftragten Person sind
-keine Verfügungen im Sinne des Bundesgesetzes vom 20. Dezember 19685 über das
-Verwaltungsverfahren (VwVG).
+keine Verfügungen im Sinne des Bundesgesetzes vom 20. Dezember 196810 über
+das Verwaltungsverfahren (VwVG).
 
 2 Wer durch eine Handlung, einen Entscheid oder eine Unterlassung derselben in
 
-seinen Interessen verletzt wird, kann diesen Sachverhalt der Bankenkommission
-anzeigen.
+seinen Interessen verletzt wird, kann diesen Sachverhalt der FINMA anzeigen.
 3 Die Anzeiger sind keine Parteien im Sinne des VwVG.
 
-3
-4
-5
-
-2
-
-SR 954.1
-SR 311.0
-SR 172.021
-
-Bankenkonkursverordnung
-
 Art. 7
-
-952.812.32
 
 Anfechtung von Verwertungshandlungen
 
@@ -158,7 +174,7 @@ gibt.
 müssen nicht in den Verwertungsplan aufgenommen werden.
 3 Der Konkursliquidator teilt den Verwertungsplan den Gläubigern mit und setzt
 
-ihnen eine Frist, innert der sie über einzelne darin aufgeführte Verwertungshandlungen von der Bankenkommission eine anfechtbare Verfügung verlangen können.
+ihnen eine Frist, innert der sie über einzelne darin aufgeführte Verwertungshandlungen von der FINMA eine anfechtbare Verfügung verlangen können.
 Art. 8
 
 Konkursort
@@ -168,7 +184,7 @@ Konkursort
 ausländischen Bank.
 2 Bestehen mehrere Sitze oder mehrere Zweigniederlassungen einer ausländischen
 
-Bank in der Schweiz, so bestimmt die Bankenkommission den einheitlichen Konkursort.
+Bank in der Schweiz, so bestimmt die FINMA den einheitlichen Konkursort.
 3 Bei natürlichen Personen befindet sich der Konkursort am Ort des Geschäftsdomi-
 
 zils im Zeitpunkt der Konkurseröffnung.
@@ -177,6 +193,9 @@ Art. 9
 Aufgaben des Konkursliquidators
 
 Der Konkursliquidator treibt das Verfahren rasch voran und:
+
+10
+
 a.
 
 sichert und verwertet die Konkursaktiven;
@@ -194,13 +213,21 @@ d.
 
 besorgt in Zusammenarbeit mit dem Träger der Einlagensicherung die Erhebung und Auszahlung der nach Artikel 37h BankG gesicherten Einlagen.
 
+SR 172.021
+
+3
+
+952.812.32
 Art. 10
+
+Banken und Sparkassen
 
 Anerkennung ausländischer Konkursdekrete und Massnahmen
 
-1 Anerkennt die Bankenkommission ein ausländisches Konkursdekret nach Arti-
+1 Anerkennt die FINMA ein ausländisches Konkursdekret nach Artikel 37g BankG,
 
-kel 37g BankG, so sind für das in der Schweiz befindliche Vermögen die Bestimmungen dieser Verordnung anwendbar.
+so sind für das in der Schweiz befindliche Vermögen die Bestimmungen dieser
+Verordnung anwendbar.
 2 Sie bestimmt den einheitlichen Konkursort in der Schweiz und den Kreis der nach
 Artikel 37g Absatz 3 BankG privilegierten Gläubiger.
 3 Sie macht die Anerkennung sowie den Kreis der privilegierten Gläubiger öffentlich
@@ -210,22 +237,14 @@ bekannt.
 
 so regelt sie das anwendbare Verfahren.
 
-3
-
-952.812.32
-
-Kredit
-
 2. Abschnitt: Verfahren
 Art. 11
 
 Publikation und Schuldenruf
 
-1 Die
+1 Die FINMA eröffnet die Konkursverfügung allen Beteiligten und macht sie unter
 
-Bankenkommission eröffnet die Konkursverfügung allen Beteiligten und
-macht sie unter gleichzeitigem Schuldenruf öffentlich bekannt.
-
+gleichzeitigem Schuldenruf öffentlich bekannt.
 2 Die Publikation enthält insbesondere folgende Angaben:
 
 a.
@@ -266,15 +285,21 @@ Art. 12
 
 Gläubigerversammlung
 
-1 Die Bankenkommission entscheidet auf Antrag des Konkursliquidators über die
+1 Die FINMA entscheidet auf Antrag des Konkursliquidators über die Kompetenzen
 
-Kompetenzen einer beabsichtigten Gläubigerversammlung sowie über die für die
-Beschlussfassung notwendigen Präsenz- und Stimmenquoren.
+einer beabsichtigten Gläubigerversammlung sowie über die für die Beschlussfassung
+notwendigen Präsenz- und Stimmenquoren.
 2 Alle Gläubiger dürfen an der Gläubigerversammlung teilnehmen oder sich vertreten lassen. In Zweifelsfällen entscheidet der Konkursliquidator über die Zulassung.
 3 Der
 
 Konkursliquidator leitet die Verhandlungen und erstattet Bericht über die
 Vermögenslage der Bank und den Stand des Verfahrens.
+
+4
+
+Bankenkonkursverordnung-FINMA
+
+952.812.32
 
 4 Die Gläubiger können Beschlüsse auch auf dem Zirkularweg fassen. Lehnt ein
 
@@ -283,24 +308,18 @@ Art. 13
 
 Gläubigerausschuss
 
-1 Die Bankenkommission entscheidet auf Antrag des Konkursliquidators über Ein-
+1 Die
 
-setzung, Zusammensetzung, Aufgaben und Kompetenzen eines Gläubigerausschusses.
+FINMA entscheidet auf Antrag des Konkursliquidators über Einsetzung,
+Zusammensetzung, Aufgaben und Kompetenzen eines Gläubigerausschusses.
+
 2 Hat der Träger der Einlagensicherung in wesentlichem Umfang nach Artikel 37h
 
 BankG privilegierte Einlagen ausbezahlt, so ist einer seiner Vertreter als Mitglied
 des Gläubigerausschusses zu ernennen.
+3 Die FINMA bestimmt den Vorsitzenden, das Verfahren für die Beschlussfassung
 
-4
-
-Bankenkonkursverordnung
-
-952.812.32
-
-3 Die
-
-Bankenkommission bestimmt den Vorsitzenden, das Verfahren für die
-Beschlussfassung sowie die Entschädigung der einzelnen Mitglieder.
+sowie die Entschädigung der einzelnen Mitglieder.
 
 3. Abschnitt: Konkursaktiven
 Art. 14
@@ -312,14 +331,14 @@ Inventaraufnahme
 Vermögen.
 2 Die Inventaraufnahme richtet sich unter Vorbehalt nachfolgender Bestimmungen
 
-nach den Artikeln 221–229 des Bundesgesetzes vom 11. April 18896 über Schuldbetreibung und Konkurs (SchKG).
+nach den Artikeln 221–229 des Bundesgesetzes vom 11. April 188911 über Schuldbetreibung und Konkurs (SchKG).
 3 Die nach Artikel 37d BankG abzusondernden Depotwerte sind zum Gegenwert im
 
 Zeitpunkt der Konkurseröffnung im Inventar vorzumerken. Das Inventar weist auf
 Ansprüche der Bank gegenüber dem Deponenten hin, die einer Absonderung entgegenstehen.
-4 Der Konkursliquidator beantragt der Bankenkommission die zur Sicherung des zur
+4 Der Konkursliquidator beantragt der FINMA die zur Sicherung des zur Konkurs-
 
-Konkursmasse gehörenden Vermögens erforderlichen Massnahmen.
+masse gehörenden Vermögens erforderlichen Massnahmen.
 5 Der Konkursliquidator legt das Inventar dem Bankier oder einer von den Eignern
 
 der Bank als Organ gewählten Person vor. Diese haben sich über die Vollständigkeit
@@ -338,6 +357,16 @@ Verfügung zu stellen.
 sind Forderungen auch dann, wenn eine Verrechnung geltend
 
 gemacht wird.
+11
+
+SR 281.1
+
+5
+
+952.812.32
+
+Banken und Sparkassen
+
 3 Ein bestehendes Vorzugsrecht erlöscht, wenn die Meldung oder die Herausgabe
 
 arglistig unterbleibt.
@@ -353,27 +382,16 @@ herausgegeben werden, soweit die gesetzlichen Voraussetzungen für eine Verwertu
 2 Diese Vermögenswerte sind jedoch dem Konkursliquidator unter Nachweis des
 
 Verwertungsrechts zu melden und von diesem im Inventar vorzumerken.
+3 Der Sicherungsnehmer muss mit dem Konkursliquidator über den aus der Ver-
 
-6
-
-SR 281.1
-
-5
-
-952.812.32
-
-Kredit
-
-3 Der Sicherungsnehmer muss mit dem Konkursliquidator über den aus der Verwer-
-
-tung dieser Vermögenswerte erzielten Erlös abrechnen. Ein allfälliger Verwertungsüberschuss fällt an die Konkursmasse.
+wertung dieser Vermögenswerte erzielten Erlös abrechnen. Ein allfälliger Verwertungsüberschuss fällt an die Konkursmasse.
 Art. 17
 
 Ausnahmen von der Meldepflicht
 
-1 Die Bankenkommission kann bestimmen, dass für aus den Büchern ersichtliche
+1 Die FINMA kann bestimmen, dass für aus den Büchern ersichtliche Forderungen
 
-Forderungen der Bank die Meldung der Schuldner unterbleiben kann.
+der Bank die Meldung der Schuldner unterbleiben kann.
 2 Als aus den Büchern ersichtlich gelten Forderungen, über deren Bestand und Höhe
 
 die Schuldner von der Bank regelmässig mit einem Ausweis über ihre Schuldpflicht
@@ -388,7 +406,7 @@ Dritten beansprucht werden.
 2 Hält er einen Herausgabeanspruch für begründet, so gibt er den Gläubigern die
 
 Möglichkeit, die Abtretung des Bestreitungsrechts nach Artikel 260 Absatz 1 und 2
-SchKG7 zu verlangen. Er setzt ihnen dazu eine angemessene Frist.
+SchKG12 zu verlangen. Er setzt ihnen dazu eine angemessene Frist.
 3 Hält
 
 er einen Herausgabeanspruch für unbegründet oder haben Gläubiger die
@@ -406,33 +424,32 @@ Guthaben, Admassierung und Anfechtung
 1 Fällige Forderungen der Konkursmasse werden vom Konkursliquidator, nötigen-
 
 falls auf dem Betreibungswege, eingezogen.
+
+12
+
+6
+
+SR 281.1
+
+Bankenkonkursverordnung-FINMA
+
+952.812.32
+
 2 Der Konkursliquidator prüft Ansprüche der Konkursmasse auf bewegliche Sachen,
 
 die sich im Gewahrsam oder Mitgewahrsam eines Dritten befinden, oder auf
 Grundstücke, die im Grundbuch auf den Namen eines Dritten eingetragen sind.
 3 Er prüft die mögliche Anfechtung von Rechtsgeschäften nach den Artikeln 285–
 
-292 SchKG8. Bei den Fristen der Artikel 286–288 SchKG werden die Dauer eines
+292 SchKG13. Bei den Fristen der Artikel 286–288 SchKG werden die Dauer eines
 vorausgegangenen Sanierungsverfahrens sowie einer vorgängig erlassenen Anordnung einer Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h BankG
 nicht mitberechnet.
 4 Beabsichtigt
 
 der Konkursliquidator, eine bestrittene Forderung oder einen
 Anspruch nach Absatz 2 oder 3 auf dem Klageweg weiter zu verfolgen, so holt er
+von der FINMA die Zustimmung sowie allenfalls zweckdienliche Weisungen ein.
 
-7
-8
-
-6
-
-SR 281.1
-SR 281.1
-
-Bankenkonkursverordnung
-
-952.812.32
-
-von der Bankenkommission die Zustimmung sowie allenfalls zweckdienliche Weisungen ein.
 5 Erfolgt keine gerichtliche Geltendmachung durch den Konkursliquidator, so gibt er
 
 den Gläubigern die Möglichkeit, die Abtretung im Sinne von Artikel 260 Absatz 1
@@ -450,43 +467,31 @@ Fortführung von hängigen Prozessen
 
 1 Der Konkursliquidator beurteilt Ansprüche der Konkursmasse, die im Zeitpunkt
 
-der Konkurseröffnung bereits Gegenstand von Prozessen (Zivilprozess oder Verwaltungsverfahren) bilden, und stellt der Bankenkommission Antrag über die Fortführung dieser Prozesse.
-2 Lehnt die Bankenkommission die Fortführung ab, so gibt der Konkursliquidator
+der Konkurseröffnung bereits Gegenstand von Prozessen (Zivilprozess oder Verwaltungsverfahren) bilden, und stellt der FINMA Antrag über die Fortführung dieser
+Prozesse.
+2 Lehnt die FINMA die Fortführung ab, so gibt der Konkursliquidator den Gläubi-
 
-den Gläubigern die Möglichkeit, die Abtretung des Prozessführungsrechts im Sinne
-von Artikel 260 Absätze 1 und 2 SchKG9 zu verlangen. Er setzt ihnen dazu eine
-angemessene Frist.
+gern die Möglichkeit, die Abtretung des Prozessführungsrechts im Sinne von Artikel
+260 Absätze 1 und 2 SchKG14 zu verlangen. Er setzt ihnen dazu eine angemessene
+Frist.
 Art. 21
 
 Einstellung mangels Aktiven
 
 1 Reichen die Konkursaktiven nicht aus, das Bankenkonkursverfahren durchzufüh-
 
-ren, so beantragt der Konkursliquidator der Bankenkommission, das Verfahren
-mangels Aktiven einzustellen.
-2 Stellt
+ren, so beantragt der Konkursliquidator der FINMA, das Verfahren mangels Aktiven
+einzustellen.
+2 Stellt die FINMA das Verfahren ein, so macht sie dies öffentlich bekannt. In der
 
-die Bankenkommission das Verfahren ein, so macht sie dies öffentlich
-bekannt. In der Bekanntmachung weist sie darauf hin, dass sie das Verfahren fortführt, wenn innert einer von ihr angesetzten Frist ein Gläubiger die festgelegte
-Sicherheit für den durch die Konkursaktiven nicht gedeckten Teil der Kosten leistet.
-
+Bekanntmachung weist sie darauf hin, dass sie das Verfahren fortführt, wenn innert
+einer von ihr angesetzten Frist ein Gläubiger die festgelegte Sicherheit für den durch
+die Konkursaktiven nicht gedeckten Teil der Kosten leistet.
 3 Wird die festgelegte Sicherheit nicht fristgerecht geleistet, so kann jeder Pfand-
 
-gläubiger bei der Bankenkommission innerhalb einer von ihr angesetzten Frist die
-Verwertung seines Pfandes verlangen. Die Bankenkommission beauftragt einen
-Konkursliquidator mit der Durchführung der Verwertung.
-4 Die
-
-Bankenkommission ordnet bei juristischen Personen die Verwertung der
-Aktiven an, für die kein Pfandgläubiger fristgemäss die Verwertung verlangt hat.
-Ein nach Deckung der Verwertungskosten und der auf dem einzelnen Aktivum
-haftenden Lasten verbleibender Erlös verfällt zur Deckung der Kosten der Bankenkommission an den Bund.
-
-5 Wurde das Bankenkonkursverfahren gegen natürliche Personen eingestellt, so ist
-
-für das Betreibungsverfahren Artikel 230 Absätze 3 und 4 SchKG10 anwendbar.
-9
-10
+gläubiger bei der FINMA innerhalb einer von ihr angesetzten Frist die Verwertung
+13
+14
 
 SR 281.1
 SR 281.1
@@ -495,7 +500,18 @@ SR 281.1
 
 952.812.32
 
-Kredit
+Banken und Sparkassen
+
+seines Pfandes verlangen. Die FINMA beauftragt einen Konkursliquidator mit der
+Durchführung der Verwertung.
+4 Die FINMA ordnet bei juristischen Personen die Verwertung der Aktiven an, für
+
+die kein Pfandgläubiger fristgemäss die Verwertung verlangt hat. Ein nach Deckung
+der Verwertungskosten und der auf dem einzelnen Aktivum haftenden Lasten
+verbleibender Erlös verfällt zur Deckung der Kosten der FINMA an den Bund.
+5 Wurde das Bankenkonkursverfahren gegen natürliche Personen eingestellt, so ist
+
+für das Betreibungsverfahren Artikel 230 Absätze 3 und 4 SchKG15 anwendbar.
 
 4. Abschnitt: Konkurspassiven
 Art. 22
@@ -516,7 +532,7 @@ Privilegierte Einlagen
 1 Als nach Artikel 37b BankG privilegierte Einlagen gelten alle Kundenforderungen
 
 aus einer Bank- oder Effektenhandelstätigkeit, welche in den Bilanzpositionen nach
-Artikel 25 Absatz 1 Ziffern 2.3–2.5 der Bankenverordnung vom 17. Mai 197211
+Artikel 25 Absatz 1 Ziffern 2.3–2.5 der Bankenverordnung vom 17. Mai 197216
 (BankV) verbucht sind oder verbucht sein müssten.
 2 Keine Einlagen im Sinne von Artikel 37b BankG sind auf den Inhaber lautende
 
@@ -525,16 +541,31 @@ BankG sind nicht bei der Bank verwahrte Kassenobligationen sowie vertragliche
 und ausservertragliche Schadenersatzforderungen wie insbesondere Ersatzforderungen für nicht vorhandene Depotwerte nach Artikel 37d BankG.
 3 Forderungen von Bankstiftungen nach Artikel 5 Absatz 2 der Verordnung vom
 
-13. November 198512 über die steuerliche Abzugsberechtigung für Beiträge an
+13. November 198517 über die steuerliche Abzugsberechtigung für Beiträge an
 anerkannte Vorsorgeformen und Freizügigkeitsstiftungen nach Artikel 19 Absatz 2
-Freizügigkeitsverordnung vom 3. Oktober 199413 gelten als Einlagen der einzelnen
+Freizügigkeitsverordnung vom 3. Oktober 199418 gelten als Einlagen der einzelnen
 Vorsorgenehmer und Versicherten. Auszahlungen für diese Forderungen erfolgen
 hingegen an die jeweilige Bank- oder Freizügigkeitsstiftung.
 4 Forderungen nach Absatz 3 sind nach Artikel 37b BankG privilegiert, soweit die
 übrigen sofort auszahlbaren Forderungen des einzelnen Vorsorgenehmers oder
 Versicherten nicht bereits den privilegierten Höchstbetrag erreichen.
+15
+16
+17
+18
+
+8
+
+SR 281.1
+SR 952.02
+SR 831.461.3
+SR 831.425
+
+Bankenkonkursverordnung-FINMA
 
 Art. 24
+
+952.812.32
 
 Prüfung der Forderungen
 
@@ -546,21 +577,6 @@ Gläubiger auffordern, zusätzliche Beweismittel einzureichen.
 
 Forderungen samt dem laufenden Zins sowie die Forderungen, die aus den Büchern
 ersichtlich sind.
-
-11
-12
-13
-
-8
-
-SR 952.02
-SR 831.461.3
-SR 831.425
-
-Bankenkonkursverordnung
-
-952.812.32
-
 3 Als aus den Büchern ersichtlich gelten Forderungen, über deren Bestand und Höhe
 
 die Gläubiger von der Bank regelmässig mit Auszügen oder Saldobestätigungen
@@ -569,7 +585,7 @@ bedient wurden.
 
 dator die Erklärung des Bankiers oder einer von den Eignern der Bank als Organ
 gewählten Person ein. Aus den Büchern ersichtliche Forderungen gelten als von der
-Bank anerkannt im Sinne von Artikel 265 SchKG14.
+Bank anerkannt im Sinne von Artikel 265 SchKG19.
 Art. 25
 
 Kollokation
@@ -595,14 +611,28 @@ im Kollokationsplan zunächst pro memoria vorzumerken.
 2 Verzichtet der Konkursliquidator auf die Fortführung des Prozesses, so gibt er den
 
 Gläubigern die Möglichkeit, die Abtretung im Sinne von Artikel 260 Absatz 1
-SchKG15 zu verlangen.
+SchKG20 zu verlangen.
 3 Wird der Prozess weder von der Konkursmasse noch von einzelnen Abtretungs-
 
 gläubigern fortgeführt, so gilt die Forderung als anerkannt und die Gläubiger haben
 kein Recht mehr, diese mittels Kollokationsklage anzufechten.
 4 Wird der Prozess von einzelnen Abtretungsgläubigern fortgeführt, so dient der
 
-Betrag, um den im Rahmen ihres Obsiegens der Anteil des unterliegenden Gläubigers an der Konkursmasse herabgesetzt wird, zur Befriedigung der Abtretungsgläubiger bis zur vollen Deckung ihrer kollozierten Forderungen sowie der Prozesskosten. Ein Überschuss fällt an die Konkursmasse.
+Betrag, um den im Rahmen ihres Obsiegens der Anteil des unterliegenden Gläubigers an der Konkursmasse herabgesetzt wird, zur Befriedigung der Abtretungsgläu-
+
+19
+20
+
+SR 281.1
+SR 281.1
+
+9
+
+952.812.32
+
+Banken und Sparkassen
+
+biger bis zur vollen Deckung ihrer kollozierten Forderungen sowie der Prozesskosten. Ein Überschuss fällt an die Konkursmasse.
 Art. 27
 
 Einsicht in den Kollokationsplan
@@ -613,18 +643,6 @@ mindestens 20 Tagen einsehen.
 2 Der Konkursliquidator macht öffentlich bekannt, ab welchem Zeitpunkt und in
 
 welcher Form die Einsichtnahme erfolgen kann.
-14
-15
-
-SR 281.1
-SR 281.1
-
-9
-
-952.812.32
-
-Kredit
-
 3 Er kann vorsehen, dass die Einsichtnahme beim Konkursamt am Konkursort erfol-
 
 gen kann.
@@ -636,7 +654,7 @@ Art. 28
 
 Kollokationsklage
 
-1 Kollokationsklagen richten sich nach Artikel 250 SchKG16.
+1 Kollokationsklagen richten sich nach Artikel 250 SchKG21.
 2 Die Klagefrist beginnt in dem Zeitpunkt zu laufen, ab welchem die Möglichkeit
 
 besteht, in den Kollokationsplan Einsicht zu nehmen.
@@ -676,7 +694,20 @@ Art. 30
 
 1 Öffentliche Versteigerungen erfolgen unter Vorbehalt folgender Bestimmungen
 
-nach den Artikeln 257–259 SchKG17.
+nach den Artikeln 257–259 SchKG22.
+
+21
+22
+
+10
+
+SR 281.1
+SR 281.1
+
+Bankenkonkursverordnung-FINMA
+
+952.812.32
+
 2 Der Konkursliquidator führt die Versteigerung durch. Er kann in den Steigerungs-
 
 bedingungen ein Mindestangebot für die erste Versteigerung vorsehen.
@@ -685,36 +716,23 @@ bedingungen ein Mindestangebot für die erste Versteigerung vorsehen.
 macht die Möglichkeit der Einsichtnahme in die Steigerungsbedingungen
 öffentlich bekannt. Er kann die Einsichtnahme beim Konkurs- oder Betreibungsamt
 am Ort der gelegenen Sache vorsehen.
-
-16
-17
-
-10
-
-SR 281.1
-SR 281.1
-
-Bankenkonkursverordnung
-
 Art. 31
-
-952.812.32
 
 Abtretung von Rechtsansprüchen
 
 1 Der Konkursliquidator bestimmt in der Bescheinigung über die Abtretung eines
 
-Rechtsanspruchs der Konkursmasse im Sinne von Artikel 260 SchKG18 die Frist,
+Rechtsanspruchs der Konkursmasse im Sinne von Artikel 260 SchKG23 die Frist,
 innert der der Abtretungsgläubiger den Rechtsanspruch gerichtlich geltend machen
 muss. Bei unbenutztem Ablauf der Frist fällt die Abtretung dahin.
 2 Die Abtretungsgläubiger berichten dem Konkursliquidator und nach Abschluss des
 
-Bankenkonkursverfahrens der Bankenkommission ohne Verzug über das Resultat
-der Geltendmachung.
+Bankenkonkursverfahrens der FINMA ohne Verzug über das Resultat der Geltendmachung.
 3 Verlangt kein Gläubiger die Abtretung oder ist die Frist zur Geltendmachung
 
 unbenutzt abgelaufen, so entscheidet der Konkursliquidator und nach Abschluss des
-Bankenkonkursverfahrens die Bankenkommission über die allfällige weitere Verwertung dieser Rechtsansprüche.
+Bankenkonkursverfahrens die FINMA über die allfällige weitere Verwertung dieser
+Rechtsansprüche.
 
 6. Abschnitt: Verteilung und Abschluss
 Art. 32
@@ -744,31 +762,28 @@ Verteilung
 
 1 Der Konkursliquidator kann Abschlagsverteilungen vorsehen. Er erstellt hierfür
 
-eine provisorische Verteilungsliste und unterbreitet diese der Bankenkommission
-zur Genehmigung.
+eine provisorische Verteilungsliste und unterbreitet diese der FINMA zur Genehmigung.
 2 Wenn sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Pas-
 
 sivmasse betreffenden Prozesse erledigt sind, erstellt der Konkursliquidator die
 abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreitet diese
-der Bankenkommission zur Genehmigung. Auf die von einzelnen Gläubigern im
-Sinne von Artikel 260 SchKG19 geführten Prozesse braucht keine Rücksicht
-genommen zu werden.
-3 Nach
+der FINMA zur Genehmigung. Auf die von einzelnen Gläubigern im Sinne von
+23
 
-der Genehmigung der Verteilungsliste nimmt der Konkursliquidator die
-Auszahlungen an die Gläubiger vor.
-
-18
-19
-
-SR 281.1
 SR 281.1
 
 11
 
 952.812.32
 
-Kredit
+Banken und Sparkassen
+
+Artikel 260 SchKG24 geführten Prozesse braucht keine Rücksicht genommen zu
+werden.
+3 Nach
+
+der Genehmigung der Verteilungsliste nimmt der Konkursliquidator die
+Auszahlungen an die Gläubiger vor.
 
 4 Keine Auszahlung erfolgt für Forderungen:
 
@@ -794,11 +809,9 @@ Art. 34
 
 Schlussbericht und Hinterlegung
 
-1 Der
+1 Der Konkursliquidator berichtet der FINMA summarisch über den Verlauf des
 
-Konkursliquidator berichtet der Bankenkommission summarisch über den
-Verlauf des Bankenkonkursverfahrens.
-
+Bankenkonkursverfahrens.
 2 Der Schlussbericht enthält zudem:
 
 a.
@@ -808,7 +821,7 @@ Ausführungen über die Erledigung sämtlicher die Feststellung der Aktivund Pas
 b.
 
 Angaben über den Stand der an Gläubiger abgetretenen Rechtsansprüche
-nach Artikel 260 SchKG20; sowie
+nach Artikel 260 SchKG25; sowie
 
 c.
 
@@ -816,34 +829,37 @@ eine Auflistung der noch nicht ausbezahlten Anteile sowie der noch nicht
 herausgegebenen abgesonderten Depotwerte mit der jeweiligen Angabe,
 weshalb eine Auszahlung oder Herausgabe bisher nicht erfolgen konnte.
 
-3 Die Bankenkommission trifft die notwendigen Anordnungen über die Hinterlegung
+3 Die FINMA trifft die notwendigen Anordnungen über die Hinterlegung der noch
 
-der noch nicht ausbezahlten Anteile sowie der noch nicht herausgegebenen abgesonderten Depotwerte.
-4 Die Bankenkommission macht den Schluss des Bankenkonkursverfahrens öffent-
+nicht ausbezahlten Anteile sowie der noch nicht herausgegebenen abgesonderten
+Depotwerte.
+4 Die FINMA macht den Schluss des Bankenkonkursverfahrens öffentlich bekannt.
 
-lich bekannt.
 Art. 35
 
 Verlustschein
 
 1 Die Gläubiger können beim Konkursliquidator und nach Abschluss des Banken-
 
-konkursverfahrens bei der Bankenkommission gegen Bezahlung einer Kostenpauschale für den ungedeckt bleibenden Betrag ihrer Forderung einen Verlustschein
-gemäss Artikel 265 SchKG21 verlangen.
+konkursverfahrens bei der FINMA gegen Bezahlung einer Kostenpauschale für den
+ungedeckt bleibenden Betrag ihrer Forderung einen Verlustschein gemäss Artikel
+265 SchKG26 verlangen.
 2 Der
 
 Konkursliquidator macht die Gläubiger im Rahmen der Auszahlung ihrer
 Anteile auf diese Möglichkeit aufmerksam.
 
-20
-21
+24
+25
+26
 
 12
 
 SR 281.1
 SR 281.1
+SR 281.1
 
-Bankenkonkursverordnung
+Bankenkonkursverordnung-FINMA
 
 Art. 36
 
@@ -851,13 +867,13 @@ Art. 36
 
 Aktenaufbewahrung
 
-1 Nach Abschluss oder Einstellung des Bankenkonkursverfahrens regelt die Ban-
+1 Nach Abschluss oder Einstellung des Bankenkonkursverfahrens regelt die FINMA
 
-kenkommission die Aufbewahrung der Konkurs- und Geschäftsakten.
+die Aufbewahrung der Konkurs- und Geschäftsakten.
 2 Die Konkursakten sowie die noch vorhandenen Geschäftsakten sind nach Ablauf
 
 von zehn Jahren seit Abschluss oder Einstellung des Bankenkonkursverfahrens auf
-Anordnung der Bankenkommission zu vernichten.
+Anordnung der FINMA zu vernichten.
 3 Vorbehalten bleiben abweichende spezialgesetzliche Aufbewahrungsvorschriften
 
 für einzelne Aktenstücke.
@@ -868,8 +884,8 @@ Nachträglich anfallende und hinterlegte Vermögenswerte
 1 Werden
 
 innerhalb von 10 Jahren nach Schluss des Bankenkonkursverfahrens
-Vermögenswerte oder andere Rechtsansprüche entdeckt, die bisher nicht zur Konkursmasse gezogen wurden, so bestimmt die Bankenkommission einen Konkursliquidator, der ohne weitere Förmlichkeiten das Bankenkonkursverfahren wieder
-aufnimmt.
+Vermögenswerte oder andere Rechtsansprüche entdeckt, die bisher nicht zur Konkursmasse gezogen wurden, so bestimmt die FINMA einen Konkursliquidator, der
+ohne weitere Förmlichkeiten das Bankenkonkursverfahren wieder aufnimmt.
 
 2 Die Verteilung erfolgt an jene zu Verlust gekommenen Gläubiger, von denen dem
 
@@ -892,4 +908,4 @@ Diese Verordnung tritt am 1. August 2005 in Kraft
 
 14
 
-Kredit
+Banken und Sparkassen
