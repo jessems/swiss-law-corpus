@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107925/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -362,11 +362,12 @@ Art. 12
 2 Für die gegenüber Nachbargrundstücken und gegenüber anderen Bauten und Anlagen einzuhaltenden
 
 Grenz- und Gebäudeabstände sind die Vorschriften der Gemeinden massgebend.
-3 Die Abstände gegenüber Strassen richten sich nach dem Strassenbaugesetz [BSG 732.11] und den
+3 Die Abstände gegenüber Strassen richten sich nach dem Strassengesetz vom 4. Juni 2008 [BSG
 
-gestützt darauf erlassenen Gemeindevorschriften, jene gegenüber Gewässern nach dem
-Wasserbaugesetz [BSG 751.11; Fassung vom 14. 2. 1989] und jene gegenüber Wald nach der
-Forstgesetzgebung.
+732.11] [Fassung vom 4. 6. 2008] und den gestützt darauf erlassenen Gemeindevorschriften, jene
+gegenüber Gewässern nach dem Wasserbaugesetz [BSG 751.11] [ Fassung vom 14. 2. 1989] und jene
+
+gegenüber Wald nach der Forstgesetzgebung.
 4 Vorbehalten bleiben besondere Abstandsvorschriften eidgenössischer und anderer kantonaler Gesetze
 
 sowie die Baulinien (Art. 90 und 91).
@@ -661,7 +662,8 @@ weder öffentliche noch nachbarliche Interessen beeinträchtigt werden;
 
 c
 
-bei Bauten an Strassen, Gewässern oder Wald die dafür zuständige Behörde zugestimmt hat.
+bei Bauten an Gewässern oder Wald die dafür zuständige Behörde zugestimmt hat. [Fassung
+vom 4. 6. 2008]
 
 2 Die Bewilligung kann jederzeit entschädigungslos widerrufen werden.
 3 Für die ausnahmsweise Bewilligung von Kleinbauten ausserhalb der Bauzone gelten die Artikel 81–84.
@@ -778,13 +780,11 @@ Gemeinden).
 
 Beurteilung der im Baubewilligungsdekret umschriebenen Bauvorhaben mit geringem
 Koordinationsaufwand.
-3 Auf Gesuch hin überträgt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung
+3 Auf Gesuch hin überträgt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion Gemeinden
 
-vom 29. 10. 1997] Gemeinden mit weniger als 10 000 Einwohnern die volle Bewilligungskompetenz, wenn
-
-sie über eine geeignete Bauverwaltung verfügen. Ihre Verfügung unterliegt der Verwaltungsbeschwerde an
-den Regierungsrat. Für die Gemeinden mit übertragener voller Bewilligungskompetenz gelten die
-Vorschriften für die grossen Gemeinden.
+mit weniger als 10 000 Einwohnern die volle Bewilligungskompetenz, wenn sie über eine geeignete
+Bauverwaltung verfügen. Für die Gemeinden mit übertragener voller Bewilligungskompetenz gelten die
+Vorschriften für die grossen Gemeinden. [Fassung vom 10. 4. 2008]
 4 In der Gemeinde entscheidet der Gemeinderat oder ein anderes im Gemeindereglement bezeichnetes
 
 Organ über die Baugesuche.
@@ -837,7 +837,6 @@ vom 22. 3. 1994]
 die Einsprechergruppe rechtsverbindlich zu vertreten befugt ist.
 Art. 35a [Eingefügt am 22. 3. 1994]
 5.2 Einsprachegründe
-
 1 Die Personen im Sinne von Artikel 35 Absatz 2 Buchstabe a müssen an jeder Rüge ein eigenes
 
 schutzwürdiges Interesse haben.
@@ -934,8 +933,8 @@ Art. 40
 9. Baubeschwerde [Fassung vom 22. 3. 1994]
 1 Bauentscheide können innert 30 Tagen seit Eröffnung mit Baubeschwerde angefochten werden. Diese
 
-ist schriftlich bei der kantonalen Direktion für Bau, Verkehr und Energie einzureichen. Sie hat das
-Rechtsbegehren und die Begründung zu enthalten.
+ist schriftlich bei der kantonalen Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008]
+einzureichen. Sie hat das Rechtsbegehren und die Begründung zu enthalten.
 2 Zur Beschwerde befugt sind der Baugesuchsteller, die Einsprecher im Rahmen ihrer Einsprachegründe
 
 und die zuständige Gemeindebehörde.
@@ -943,14 +942,13 @@ und die zuständige Gemeindebehörde.
 
 prüft das Bauvorhaben frei und kann den angefochtenen Entscheid nach Anhörung der Parteien von
 Amtes wegen abändern, wenn er erhebliche Mängel aufweist. [Fassung vom 22. 3. 1994]
-4 Über Baubeschwerden gegen kleine Baubewilligungen entscheidet die Bau-, Verkehrs- und
+4 ... [Aufgehoben am 10. 4. 2008]
+5 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-Energiedirektion letztinstanzlich. Andere Baubeschwerdeentscheide unterliegen der Beschwerde an das
-Verwaltungsgericht. Für die Beschwerdebefugnis gilt Absatz 2 sinngemäss. [Fassung vom 22. 3. 1994]
-5 Im übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21],
+(VRPG [BSG 155.21]). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die
+Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. [Fassung vom
+10. 4. 2008]
 
-insbesondere dessen Vorschriften über Form und Gründe der Beschwerde, doch ist die
-Beschwerdeantwort innert 30 Tagen einzureichen. [Eingefügt am 22. 3. 1994]
 Art. 41
 ... [Aufgehoben am 22. 3. 1994]
 Art. 42
@@ -990,20 +988,20 @@ wenn der Gesuchsteller die Bewilligung durch Irreführung erwirkt hat.
 
 Art. 44
 12. Genehmigung für Haustechnik [Fassung vom 22. 3. 1994]
-
-1 Die Baubewilligungsbehöde kann auf Antrag des Baugesuchstellers in begründeten Fällen, wie bei
+1 Die Baubewilligungsbehörde kann auf Antrag des Baugesuchstellers in begründeten Fällen, wie bei
 
 Bauvorhaben mit gemischter oder noch nicht bestimmter Nutzung, im Bauentscheid verfügen, dass die
 Unterlagen über Einzelheiten der Gebäudeinstallation oder die innere technische Gestaltung
+
 (Haustechnik), soweit sie für den Bauentscheid nicht massgebend sind, erst vor Baubeginn zur
 Genehmigung vorgelegt werden müssen.
 2 Das Gesuch um Genehmigung für Haustechnik ist mit den erforderlichen Angaben und
 
 Installationsplänen bei der zuständigen Gemeindebehörde zuhanden der Baubewilligungsbehörde
 einzureichen. Diese entscheidet ohne weiteres Verfahren. Artikel 38 Absätze 1 und 3 gelten sinngemäss.
-3 Der Entscheid kann vom Gesuchsteller innert 30 Tagen seit Eröffnung mit Beschwerde bei der
+3 Gegen den Entscheid der Baubewilligungsbehörde kann vom Gesuchsteller innert 30 Tagen seit
 
-zuständigen kantonalen Fachdirektion angefochten werden; diese entscheidet endgültig.
+Eröffnung Beschwerde bei der zuständigen Fachdirektion geführt werden. [Fassung vom 10. 4. 2008]
 4 Abweichende Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten.
 
 7. Baupolizei
@@ -1098,11 +1096,11 @@ Art. 49
 5. Rechtspflege
 1 Verfügungen gemäss Artikel 45–48 und damit zusammenhängende Kostenverfügungen können innert
 
-30 Tagen seit Eröffnung mit Beschwerde bei der kantonalen Direktion für Bau, Verkehr und Energie
-angefochten werden.
-2 Die Beschwerdeentscheide der Direktion für Bau, Verkehr und Energie unterliegen der Beschwerde an
+30 Tagen seit Eröffnung mit Beschwerde bei der kantonalen Bau-, Verkehrs- und Energiedirektion
+[Fassung vom 10. 4. 2008] angefochten werden.
+2 Die Beschwerdeentscheide der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008]
 
-das Verwaltungsgericht.
+unterliegen der Beschwerde an das Verwaltungsgericht.
 3 Rechtskräftige Kostenverfügungen sind einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel
 
 80 des Schuldbetreibungs- und Konkursgesetzes [SR 281.1] gleichgestellt.
@@ -1133,11 +1131,11 @@ Art. 52
 
 Kommanditgesellschaft begangen worden, so haftet diese solidarisch für Busse, einzuziehende Gewinne,
 Gebühren und Kosten.
-
 2 Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 3 Kanton [Fassung vom 25. 11. 2004] und Gemeinden können im Strafverfahren Parteirechte ausüben. Sie
 
 sind befugt, auch hinsichtlich des Strafmasses zu appellieren.
+
 II. Planungsrecht
 1. Allgemeines
 1.1 Aufgaben und Organisation der Raumplanung
@@ -1226,6 +1224,7 @@ ungenügender Planung gefährdet sind.
 4 Der Regierungsrat übt durch die Justiz-, Gemeinde- und Kirchendirektion die Oberaufsicht über die
 
 Raumplanung aus.
+
 Art. 56
 4. Informations- und Auskunftspflicht
 1 Die Planungsorgane unterrichten die Bevölkerung über Ziele und Ablauf der Planungen nach diesem
@@ -1293,12 +1292,12 @@ Art. 59
 1 Die Entwürfe für Richt- und Nutzungspläne (Art. 57) sind der zuständigen Stelle der Justiz-, Gemeinde-
 
 und Kirchendirektion [Fassung vom 29. 10. 1997] zur Vorprüfung einzureichen. [Fassung vom 18. 6. 1997]
-
 2 Der Regierungsrat regelt die Zusammenarbeit zwischen den kantonalen Stellen einerseits und den
 
 Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und den Gemeinden andererseits
 und stellt ein rasches Vorprüfungsverfahren sicher. [Fassung vom 18. 6. 1997]
 3 ... [Aufgehoben am 18. 6. 1997]
+
 4 Dauert die Vorprüfung länger als 3 Monate, so ist die Gemeinde davon unter Angabe der Gründe zu
 
 benachrichtigen.
@@ -1352,7 +1351,7 @@ Art. 61a [Eingefügt am 23. 6. 1993]
 6. Rechtsmittel [Fassung vom 22. 3. 1994]
 1 Gegen den Genehmigungsbeschluss kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde
 
-geführt werden. Diese entscheidet endgültig unter Vorbehalt der Beschwerde an das Verwaltungsgericht.
+geführt werden. [Fassung vom 10. 4. 2008]
 2 Beschwerdebefugt sind [Absatz 2 Fassung vom 25. 11. 2004]
 
 a
@@ -1368,23 +1367,9 @@ c
 
 Gemeinden bezüglich sie betreffende regionale Vorschriften und Pläne.
 
-3 Die Verwaltungsgerichtsbeschwerde gegen Entscheide der Justiz-, Gemeinde- und Kirchendirektion
+3 Die Justiz-, Gemeinde- und Kirchendirektion entscheidet kantonal letztinstanzlich über die Genehmigung
 
-steht offen, soweit
-a
-
-die europäische Konvention zum Schutze der Menschenrechte und Grundfreiheiten die
-Beurteilung durch ein unabhängiges Gericht verlangt, namentlich zur Bestreitung des
-Enteignungsrechts;
-
-b
-
-gegen den kantonal letztinstanzlichen Entscheid die Verwaltungsgerichtsbeschwerde an das
-Bundesgericht möglich ist;
-
-c
-
-die Überbauungsordnung als Baubewilligung gilt. [Eingefügt am 22. 3. 1994]
+von Richtplänen. [Fassung vom 10. 4. 2008]
 
 4 ... [Aufgehoben am 22. 3. 1994]
 
@@ -1442,7 +1427,6 @@ eingestellt, wenn nicht die Zustimmung nach Absatz 1 vorliegt. Treten die neuen 
 Kraft, werden die Bauvorhaben nach neuem Recht beurteilt. Nach altem Recht werden sie beurteilt, wenn
 die neuen Vorschriften oder Pläne nicht in Kraft treten oder wenn die vom Regierungsstatthalter nach
 Absatz 2 gesetzte Frist nicht gewahrt wird.
-
 Art. 63
 3. Verfahren [Fassung vom 22. 3. 1994]
 1 Verfügte Planungszonen und ihre allfällige Verlängerung sind wie Vorschriften und Pläne öffentlich
@@ -1454,9 +1438,9 @@ Planungszone verbundene Planungsabsicht.
 verfügte Planungszone oder ihre Dauer seien nicht notwendig oder die bekanntgegebene Planungsabsicht
 sei nicht zweckmässig. Die Einsprache ist zu begründen. Für die Einsprachebefugnis gilt Artikel 35 Absatz
 2.
-3 Die Festlegung kantonaler Planungszonen unterliegt der Verwaltungsbeschwerde an den
+3 Gegen die Festlegung kantonaler Planungszonen kann Beschwerde bei der Direktion geführt werden,
 
-Regierungsrat. [Fassung vom 23. 6. 1993]
+die der zuständigen Stelle vorsteht, die die Planungszone erlassen hat. [Fassung vom 10. 4. 2008]
 4 Für die Anfechtung kommunaler Planungszonen sowie für den weiteren Rechtsmittelweg findet Artikel
 
 61a sinngemäss Anwendung. [Eingefügt am 23. 6. 1993]
@@ -1524,7 +1508,6 @@ Planung frei. [Fassung vom 18. 6. 1997]
 2 Müssen die von der Gemeinde erlassenen Vorschriften oder Pläne angepasst werden, so kann der
 
 Regierungsrat
-
 a
 
 den Vorschriften oder Plänen der Gemeinde die Genehmigung entziehen;
@@ -1547,6 +1530,7 @@ Art. 66
 1 Planungsbehörde ist der Gemeinderat. Er nimmt alle Befugnisse wahr, die nicht nach Gesetz oder
 
 Gemeindereglement einem anderen Gemeindeorgan zustehen.
+
 2 Die Stimmberechtigten sind zuständig für den Erlass und die Änderung der baurechtlichen
 
 Grundordnung sowie für den Erlass, die Änderung und die Aufhebung von Überbauungsordnungen.
@@ -1732,7 +1716,6 @@ die subsidiäre Geltung privatrechtlicher Bauvorschriften als öffentliches Baur
 3 Soweit bestehende Gemeindebauvorschriften einen baurechtlich wesentlichen Sachverhalt nicht oder
 
 nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den
-
 Verhältnissen der Gemeinde angemessene Regelung enthält.
 Art. 71
 3. Zonenplan
@@ -1752,6 +1735,7 @@ b
 der Wald und die kantonalen Naturschutzgebiete.
 
 Art. 72
+
 4. Bauzone
 4.1 Festlegung und Einteilung
 1 Die Bauzone umfasst Land, das weitgehend überbaut ist oder voraussichtlich innert 15 Jahren für die
@@ -1830,6 +1814,7 @@ sollen nur in Gebieten ausgeschieden werden, die der touristischen Entwicklung b
 entsprechendes Entwicklungskonzept verfügen und im Richtplan nach Raumplanungsgesetz [SR 700]
 (Art. 103 ff.) vorgesehen sind. Sie dürfen den land- und forstwirtschaftlichen Interessen nicht
 zuwiderlaufen.
+
 2 Für jede Ferienhauszone ist eine Überbauungsordnung zu erlassen. Artikel 93 ist sinngemäss
 
 anwendbar.
@@ -1907,6 +1892,7 @@ Art. 80 [Fassung vom 4. 4. 2001]
 
 produzierenden Gartenbau eignet und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft
 benötigt wird oder im Gesamtinteressse landwirtschaftlich bewirtschaftet werden soll.
+
 2 In der Landwirtschaftszone sind sämtliche zonenkonformen Bauten, Anlagen und Vorkehren gestattet,
 
 die das Bundesrecht und das kantonale Recht zulassen.
@@ -1988,6 +1974,7 @@ einen wesentlichen öffentlichen Erschliessungsaufwand verursacht.
 Art. 82 [Fassung vom 4. 4. 2001]
 10a Bestehende zonenwidrige Bauten und Anlagen [Fassung vom 4. 4. 2001]
 Die Erneuerung, die teilweise Änderung, die massvolle Erweiterung oder der Wiederaufbau von
+
 bestimmungsgemäss nutzbaren Bauten und Anlagen ausserhalb der Bauzone, die nicht mehr
 zonenkonform sind, richtet sich nach Artikel 24c RPG [SR 700].
 Art. 83
@@ -2031,7 +2018,6 @@ und an öffentliche Werke, die mit Rücksicht auf die landwirtschaftliche Nutzun
 Der Betrag der Nachzahlung wird aufgrund der neuen Nutzungsmöglichkeiten berechnet; es wird nicht
 rückwirkend Zins erhoben.
 Art. 86
-
 14. Schutzgebiete
 1 Als Schutzgebiete bezeichnen die Gemeinden Landschaften oder Landschaftsteile und Siedlungen oder
 
@@ -2051,6 +2037,7 @@ Lärm, Erschütterungen und dergleichen ausgesetzt sind. In diesen Gebieten gilt
 
 Wohngebieten und immissionsempfindlichen Bauten sowie von Erholungsgebieten und Lebensräumen für
 Tiere und Pflanzen gegenüber Einwirkungen aus Zonen anderer Nutzungsart festlegen.
+
 3 Weitergehende Vorschriften der Umweltschutzgesetzgebung bleiben vorbehalten.
 
 2.4 Überbauungsordnungen
@@ -2117,7 +2104,6 @@ der Gemeinde für die Ausgaben. [Fassung vom 22. 3. 1994]
 Sicherstellung der Beiträge verlangen. [Eingefügt am 22. 3. 1994]
 Art. 89
 2. Form; Verhältnis zur Grundordnung
-
 1 Die Überbauungsordnung wird in Form eines Überbauungsplans mit zugehörigen Vorschriften
 
 (Überbauungsvorschriften) festgelegt.
@@ -2143,9 +2129,9 @@ Abstandsvorschriften vor.
 2 Die Gemeinden bestimmen, ob und wie weit einzelne Bauteile, an Gebäuden befestigte bewegliche
 
 Einrichtungen und unterirdische Anlagen über die Baulinie vorspringen dürfen. Fehlen solche
-Bestimmungen, so gelten gegenüber öffentlichen Strassen die Vorschriften des Strassenbaugesetzes
-[BSG 732.11] über die Benützung der Bauverbotszone und gegenüber nachbarlichem Grund jene des
-Einführungsgesetzes [BSG 211.1] zum schweizerischen Zivilgesetzbuch [SR 210].
+Bestimmungen, so gelten gegenüber öffentlichen Strassen die Vorschriften des Strassengesetzes
+[Fassung vom 4. 6. 2008] über die Benützung der Bauverbotszone und gegenüber nachbarlichem Grund
+jene des Einführungsgesetzes [BSG 211.1] zum schweizerischen Zivilgesetzbuch [SR 210].
 3 Erweist es sich bei der Neuanlage oder beim Ausbau einer Verkehrsanlage als notwendig, den
 
 öffentlichen Verkehrsraum zu verschieben oder zu erweitern, so kann dies innerhalb der beidseitigen
@@ -2181,7 +2167,6 @@ Aussenräume festzulegen.
 
 vorsehen.
 Art. 93 [Fassung vom 22. 3. 1994]
-
 2. Grundsatz des Bauens nach Überbauungsordnung
 1 Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88)
 
@@ -2208,6 +2193,7 @@ das Planungsziel in der ganzen Zone mit Planungspflicht erfüllt.
 
 nur noch gestattet, wenn sie den Festlegungen der Grundordnung und allfälligen Richtlinien entsprechen
 und sich in die bestehenden Bauten einordnen; andernfalls lebt die Planungspflicht wieder auf.
+
 3 Die Grundeigentümer haben Anspruch, dass ihnen das Bauen nach einer Überbauungsordnung innert
 
 angemessener Frist ermöglicht wird.
@@ -2256,7 +2242,6 @@ Art. 95a [Eingefügt am 22. 3. 1994]
 1 Sofern die nach Artikel 60a Absatz 2 festgelegte Kostengrenze für das Planverfahren nicht überschritten
 
 wird, bewilligt der Gemeinderat den Kredit für die Kosten des Verfahrens auf Erlass der
-
 Überbauungsordnung.
 2 Gilt die Überbauungsordnung auch als Baubewilligung, erhebt die Gemeinde die
 
@@ -2272,6 +2257,7 @@ Art. 97
 1 Die Gemeinden schliessen sich zur Erfüllung gemeinsamer Aufgaben der Raumplanung zu öffentlich-
 
 rechtlichen oder privatrechtlichen Vereinigungen, den Planungsregionen [Fassung vom 25. 11. 2004] ,
+
 zusammen.
 2 Für die Organisation eines öffentlich-rechtlichen Gemeindeverbandes sind die Bestimmungen des
 
@@ -2328,7 +2314,6 @@ regionale Konzepte, Sachpläne und dgl.) in den Bereichen regionale Entwicklung,
 Siedlung, Verkehr sowie Versorgung und Entsorgung. Regionale Richtpläne haben für die
 Mitgliedsgemeinden und für zugewiesene Gemeinden (Art. 97 Abs. 3) verbindliche Wirkung (Art. 57 Abs.
 1). Die Genehmigungsbehörde kann auf Antrag der Planungsregion bzw. Regionalkonferenz [Fassung vom
-
 17. 6. 2007] die Pläne für kantonale Behörden verbindlich erklären, soweit diese zugestimmt haben.
 [Fassung vom 25. 11. 2004]
 4 Die Mitgliedergemeinden können den Planungsregionen [Fassung vom 25. 11. 2004] im Rahmen des
@@ -2347,6 +2332,7 @@ Abstimmung von Gesamtverkehr und Siedlung.
 
 die Erarbeitung der RGSK fest. Er stützt sich dabei insbesondere auf die kantonale Richtplanung. Die
 Vorgaben umfassen namentlich die Grundsätze und Schwerpunkte für die Bevölkerungs-, Siedlungs- und
+
 Verkehrsentwicklung, die verkehrsintensiven Vorhaben und die Erschliessungsqualität mit dem
 öffentlichen Verkehr.
 4 Der Regierungsrat stimmt die von den Regionen eingereichten RGSK mit den kantonalen Planungen
@@ -2479,8 +2465,7 @@ Entwicklungsschwerpunkten (ESP). [Eingefügt am 25. 11. 2004]
 Überbauungsordnungen. [Fassung vom 25. 11. 2004]
 3 Gegen die Verfügung der Justiz-, Gemeinde- und Kirchendirektion kann beim Regierungsrat
 
-Beschwerde geführt werden. Dieser entscheidet endgültig. Vorbehalten bleibt die Beschwerde an das
-Verwaltungsgericht in den Fällen von Artikel 61a Absatz 3 Buchstaben a bis c. [Fassung vom 25. 11. 2004]
+Beschwerde geführt werden. [Fassung vom 10. 4. 2008]
 4 Beschwerdebefugt sind die Einsprecher im Rahmen ihrer Einspracherügen sowie die betroffenen
 
 Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] (Art. 97 Abs. 1).
@@ -2592,9 +2577,9 @@ Erschliessungsanspruch haben, vom Programm absetzen. [Eingefügt am 22. 3. 1994]
 5 Ist ein besonderer Erschliessungsträger mit dem Bau einer Erschliessungsanlage im Verzug, so kann
 
 die Gemeinde nach erfolgloser Mahnung die Anlage auf Kosten des Erschliessungsträgers selbst bauen.
-Gegen Verfügungen über die Ersatzvornahme kann Verwaltungsbeschwerde bei der zuständigen
-Fachdirektion erhoben werden. Deren Beschwerdeentscheide können beim Verwaltungsgericht
-angefochten werden. [Entspricht dem bisherigen Absatz 3]
+Gegen Verfügungen über die Ersatzvornahme kann Beschwerde [Fassung vom 29. 10. 2008] bei der
+zuständigen Fachdirektion erhoben werden. Deren Beschwerdeentscheide können beim
+Verwaltungsgericht angefochten werden. [Entspricht dem bisherigen Absatz 3]
 Art. 108a [Eingefügt am 22. 3. 1994]
 4. Erschliessungsanspruch
 1 Liegt eine Überbauungsordnung vor oder ist keine nötig, so gilt:
@@ -2664,6 +2649,7 @@ Art. 110
 
 Gemeinde und der übrigen Grundeigentümer zinslos vorzuschiessen. Für die endgültige Kostenverteilung
 gelten die Artikel 112–114.
+
 2 Die Fälligkeit des Gemeindeanteils tritt ein
 
 a
@@ -2736,25 +2722,26 @@ Art. 113
 1 Das zuständige Gemeindeorgan legt mit seinem Kreditbeschluss den Kostenanteil der Grundeigentümer
 
 fest (Art. 112 Abs. 1). [Fassung vom 22. 3. 1994]
-2 Der Beschluss über den Kostenanteil wird veröffentlicht. Er kann mit Gemeindebeschwerde beim
+2 Der Beschluss über den Kostenanteil wird veröffentlicht. Er kann beim Regierungsstatthalter
 
-Regierungsstatthalter angefochten werden. Die dem Beschluss zugrundeliegende Qualifikation der
+angefochten werden. [Fassung vom 10. 4. 2008] Die dem Beschluss zugrundeliegende Qualifikation der
 Strasse als Basiserschliessung beziehungsweise Detailerschliessung kann Gegenstand der Beschwerde
 sein, wenn sie nicht bereits rechtskräftig entschieden ist.
-3 Der Beschwerdeentscheid kann mit Beschwerde beim Regierungsrat angefochten werden; dieser
+3 Gegen den Entscheid des Regierungsstatthalters kann Beschwerde beim Verwaltungsgericht geführt
 
-entscheidet endgültig.
+werden. [Fassung vom 10. 4. 2008]
 4 Der rechtskräftige Beschluss über den Kostenanteil der Grundeigentümer kann im Verfahren nach
 
 Artikel 114 nicht mehr angefochten werden. [Fassung vom 22. 3. 1994]
 Art. 114
+
 7.2.2 Festsetzung der Beiträge [Fassung vom 22. 3. 1994]
 1 Die einzelnen Grundeigentümerbeiträge (Art. 112 Abs. 2) werden von der Gemeinde in einem
 
 Beitragsplan festgelegt und den Grundeigentümern unter Ansetzung einer Einsprachefrist von 30 Tagen
 eröffnet. Der Gemeinderat entscheidet über die Einsprachen. Seine Entscheide unterliegen der
-Verwaltungsbeschwerde an den Regierungsstatthalter. Dessen Entscheide können mit Beschwerde beim
-Verwaltungsgericht angefochten werden.
+Beschwerde [Fassung vom 29. 10. 2008] an den Regierungsstatthalter. Dessen Entscheide können mit
+Beschwerde beim Verwaltungsgericht angefochten werden.
 2 Die Kosten einer aussergewöhnlichen Erschliessung (Art. 112 Abs. 3) werden den pflichtigen
 
 Grundeigentümern durch Kostenverfügung des Gemeinderates auferlegt. Für Einsprache und Beschwerde
@@ -2818,8 +2805,10 @@ Art. 118
 3. Ausführung und Unterhalt
 1 Die Gemeinden sorgen für die plangemässe Ausführung der vorgesehenen Anlagen und Massnahmen
 
-einschliesslich der Markierung. Sie arbeiten dabei mit den in Artikel 117 Absatz 2 genannten
-Organisationen und bei Anlagen im Wald mit den Forstorganen zusammen.
+einschliesslich der Markierung, soweit diese nicht Aufgabe des Kantons ist. Sie arbeiten dabei mit den in
+
+Artikel 117 Absatz 2 genannten Organisationen und bei Anlagen im Wald mit den Forstorganen
+zusammen. [Fassung vom 4. 6. 2008]
 2 Sie unterhalten die Wege und Anlagen, soweit diese Aufgabe nicht gemäss besonderer Vorschrift oder
 
 Vereinbarung den Eigentümern oder Dritten obliegt.
@@ -2827,7 +2816,9 @@ Vereinbarung den Eigentümern oder Dritten obliegt.
 
 werden dadurch öffentliche Interessen erheblich beeinträchtigt, so kann die Justiz-, Gemeinde- und
 Kirchendirektion nach fruchtloser Mahnung der Pflichtigen auf deren Kosten die Ersatzvornahme
-anordnen.
+anordnen. Bei Rad-, Fuss- und Wanderwegen ist die Bau-, Verkehrs- und Energiedirektion zuständig.
+[Fassung vom 4. 6. 2008]
+
 3. Baulandumlegung, Grenzregulierung, Ablösung von Dienstbarkeiten
 Art. 119
 1. Baulandumlegung
@@ -2835,7 +2826,7 @@ Art. 119
 1 Die Baulandumlegung kann durchgeführt werden, wenn es die Nutzungspläne (Art. 57 Abs. 2) erfordern
 
 sowie bei ungünstigen Grundstückverhältnissen, zur Altstadt- oder Quartiersanierung (Art. 128 Abs. 1 Bst.
-d ) und für den Landerwerb im Strassenbau (Art. 20 des Strassenbaugesetzes [BSG 732.11]).
+d ) und für den Landerwerb im Strassenbau (Art. 19 bis 21 SG [BSG 732.11]) [Fassung vom 4. 6. 2008] .
 2 Sie besteht in der Umgestaltung von Grundstücken der Bauzone und der Neuordnung der
 
 Eigentumsverhältnisse und der anderweitigen dinglichen Rechte.
@@ -2870,7 +2861,6 @@ Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind rechtlic
 3 Durchgeführt wird die Baulandumlegung im Verfahren durch Vereinbarung, durch Gründung einer
 
 Umlegungsgenossenschaft oder von Amtes wegen.
-
 Art. 121
 1.3 Umlegung nach Vereinbarung
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie ohne Gründung einer
@@ -2888,8 +2878,9 @@ haben.
 Energiedirektion [Fassung vom 29. 10. 1997] .
 3 Gegen die Beschlüsse der Gründungsversammlung und anderer Genossenschaftsversammlungen kann
 
-Verwaltungsbeschwerde bei der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung
-vom 29. 10. 1997] erhoben werden. [Fassung vom 17. 9. 1992]
+Beschwerde [Fassung vom 29. 10. 2008] bei der zuständigen Stelle der Bau-, Verkehrs- und
+
+Energiedirektion [Fassung vom 29. 10. 1997] erhoben werden. [Fassung vom 17. 9. 1992]
 4 Die Beschwerde- und Genehmigungsentscheide der zuständigen Stelle der Bau-, Verkehrs- und
 
 Energiedirektion [Fassung vom 29. 10. 1997] können nach den Bestimmungen des Gesetz über die
@@ -2899,9 +2890,9 @@ Verwaltungsrechtspflege [BSG 155.21] angefochten werden. [Fassung vom 17. 9. 199
 die Neuzuteilung und allfällige Ausgleichsentschädigungen sowie bezüglich des Kostenverteilers über die
 Umlegungskosten. Der von der Umlegungsgenossenschaft bestellte Umlegungsausschuss prüft die
 Einsprachen, versucht, eine Verständigung herbeizuführen und entscheidet über unerledigte Einsprachen.
-Gegen seinen Einspracheentscheid kann Verwaltungsbeschwerde beim Regierungsstatthalter geführt
-werden. Der Beschwerdeentscheid des Regierungsstatthalters kann beim Verwaltungsgericht angefochten
-werden. [Eingefügt am 17. 9. 1992]
+Gegen seinen Einspracheentscheid kann Beschwerde [Fassung vom 29. 10. 2008] beim
+Regierungsstatthalter geführt werden. Der Beschwerdeentscheid des Regierungsstatthalters kann beim
+Verwaltungsgericht angefochten werden. [Eingefügt am 17. 9. 1992]
 Art. 123
 1.5 Durchführung von Amtes wegen
 1 Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Gründung
@@ -2921,24 +2912,24 @@ alle gegebenenfalls zur Durchführung des Unternehmens erforderlichen weiteren A
 
 Art. 124
 1.6 Genehmigung der Neuordnung
-Die Neuordnung bedarf der Genehmigung der kantonalen Direktion für Bau, Verkehr und Energie. Mit der
-Genehmigung treten die Rechtsänderungen von Gesetzes wegen ein. Sie sind im Grundbuch
-nachzutragen.
+Die Neuordnung bedarf der Genehmigung der kantonalen Bau-, Verkehrs- und Energiedirektion [Fassung
+vom 10. 4. 2008]. Mit der Genehmigung treten die Rechtsänderungen von Gesetzes wegen ein. Sie sind im
+Grundbuch nachzutragen.
 Art. 125
 2. Grenzregulierung
 1 Mit der Grenzregulierung wird der Grenzverlauf zwischen Grundstücken im Interesse ihrer
 
 Überbaubarkeit neu festgelegt.
-2 Sie wird auf Begehren eines interessierten Grundeigentümers oder von Amtes wegen durch Anordnung
+2 Auf Antrag der Gemeinde oder eines interessierten Grundeigentümers leitet der Regierungsstatthalter
 
-des Gemeinderates eingeleitet.
-3 Die Grenzregulierung wird vom zuständigen Regierungsstatthalter durchgeführt. Sein Entscheid kann
+die Grenzregulierung ein und führt sie durch. [Fassung vom 10. 4. 2008]
+3 Gegen die Verfügung des Regierungsstatthalters kann Beschwerde bei der Bau-, Verkehrs- und
 
-mit Beschwerde bei der kantonalen Direktion für Bau, Verkehr und Energie angefochten werden; diese
-entscheidet endgültig.
-4 Mit der Rechtskraft des Entscheides tritt die Rechtsänderung von Gesetzes wegen ein. Sie ist im
+Energiedirektion geführt werden. [Fassung vom 10. 4. 2008]
+4 Mit der Rechtskraft des Grenzregulierungsplans tritt die Neuordnung von Gesetzes wegen ein. [Fassung
 
-Grundbuch nachzutragen.
+vom 10. 4. 2008] Sie ist im Grundbuch nachzutragen.
+
 Art. 126
 3. Ablösung von Dienstbarkeiten
 1 In sinngemässer Anwendung des Enteignungsgesetzes [BSG 711.0] können abgelöst oder verlegt
@@ -2956,9 +2947,10 @@ Folge rechtfertigen würde.
 
 2 Das Verfahren wird vom Gemeinderat nach Anhörung der beteiligten Grundeigentümer durch eine
 
-Ablösungs- oder Verlegungsverfügung eingeleitet. Gegen die Verfügung kann Verwaltungsbeschwerde
-beim Regierungsstatthalter erhoben werden. Dessen Beschwerdeentscheid kann beim Verwaltungsgericht
-angefochten werden. [Fassung vom 17. 9. 1992]
+Ablösungs- oder Verlegungsverfügung eingeleitet. Gegen die Verfügung kann Beschwerde [Fassung vom
+29. 10. 2008] beim Regierungsstatthalter erhoben werden. Dessen Beschwerdeentscheid kann beim
+
+Verwaltungsgericht angefochten werden. [Fassung vom 17. 9. 1992]
 3 Der Dienstbarkeitsberechtigte ist nach enteignungsrechtlichen Grundsätzen zu entschädigen. Der
 
 Eigentümer des dienenden Grundstücks hat einen seinem Vorteil entsprechenden Beitrag an die
@@ -3010,7 +3002,6 @@ Enteignungsrecht besteht.
 
 Gesetz zur Ausführung des Vorhabens befugt sind.
 Art. 130
-
 3. Materielle Enteignung
 3.1 Im allgemeinen
 1 Eigentumsbeschränkungen, wie der dauernde Einbezug eines Grundstücks in eine Zone für öffentliche
@@ -3038,6 +3029,7 @@ in den übrigen Fällen an die Gemeinde.
 der Eingriff vorgenommen worden ist. Wer in Anspruch genommen werden soll, ist zum Verfahren vor dem
 Enteignungsrichter beizuladen.
 Art. 131
+
 3.2 Erschliessungsanlagen
 1 Die Festlegung einer Erschliessungsanlage in einem Überbauungsplan begründet in der Regel keinen
 
@@ -3092,7 +3084,6 @@ ersuchen kann.
 
 Vorschriften oder Pläne nicht fristgemäss aufgehoben oder geändert, so gilt die vom Enteignungsrichter
 festgelegte Entschädigung als gebundene Ausgabe des pflichtigen Gemeinwesens. Dasselbe gilt für eine
-
 vom Enteignungsrichter auf Ersuchen des Berechtigten neu bestimmte Enteignungsentschädigung (Abs. 2
 Bst. d).
 Art. 134
@@ -3159,7 +3150,8 @@ Art. 137
 7.2 Streitigkeiten
 1 Streitigkeiten über den Bestand, den Umfang oder die Art der Ausübung des Rechts auf
 
-Inanspruchnahme von Privateigentum gemäss Artikel 136 entscheidet der Regierungsstatthalter endgültig.
+Inanspruchnahme von Privateigentum gemäss Artikel 136 entscheidet der Regierungsstatthalter mit
+Verfügung [Fassung vom 10. 4. 2008] .
 2 Entschädigungsstreitigkeiten werden vom Präsidenten der Enteignungsschätzungskommission unter
 
 Vorbehalt der Appellation an den Präsidenten der zuständigen Abteilung des Verwaltungsgerichtes
@@ -3167,7 +3159,6 @@ beurteilt. [Fassung vom 17. 9. 1992]
 5. Finanzierung
 Art. 138
 1. Kostentragung; Grundsatz
-
 1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
 2 Die Kosten der Regionalplanung werden von den Planungsregionen bzw. Regionalkonferenzen
 
@@ -3248,7 +3239,6 @@ Die Planungsvorteile werden durch die Steuergesetzgebung erfasst. Ausserdem kön
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile verschafft werden,
 insbesondere bei der Bewilligung besonderer Bauten und Anlagen oder von grösseren Überbauungen,
 vertraglich verpflichten, einen angemessenen Anteil des Planungsmehrwertes für bestimmte öffentliche
-
 Zwecke zur Verfügung zu stellen.
 IV. Schluss- und Übergangsbestimmungen
 1. Vollzug
@@ -3417,7 +3407,6 @@ Art. 149
 Gestaltungspläne, Sonderbauvorschriften, Detailerschliessungspläne) und der Planungsregionen bzw.
 Regionalkonferenzen [Fassung vom 17. 6. 2007] bleiben in Kraft, soweit sie nicht zwingenden Vorschriften
 des übergeordneten Rechts widersprechen. Es gelten jedoch die nachgenannten Einschränkungen:
-
 a
 
 Bisherige Vorschriften und Pläne erhalten durch das neue Recht keine weitergehenden
@@ -3440,6 +3429,7 @@ Art. 150
 voraussetzt, legt die Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung eine
 Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für
 Ferienhauszonen nach Artikel 25 des Baugesetzes vom 7. Juni 1970. [Fassung vom 18. 6. 1997]
+
 2 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
 
 a
@@ -3506,6 +3496,7 @@ Der Staatsschreiber: i. V. Wissmann
 Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 29 Absatz 3, 47 Absatz 2, 115 Absatz 2 und 120 Absatz 2 werden genehmigt
 Anhang
+
 9.6.1985 G
 GS 1985/186, in Kraft am 1. 1. 1986
 Änderungen
@@ -3540,7 +3531,6 @@ BAG 01–65, in Kraft am 1. 11. 2001
 25.3.2002 G
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 25.11.2004 G
-
 BAG 05–49, in Kraft am 1. 8. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
@@ -3550,3 +3540,9 @@ Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 BAG 07–87, in Kraft am 1. 1. 2008
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+4.6.2008 G
+Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
+29.10.2008 V
+BAG 08–123, in Kraft am 1. 1. 2009
