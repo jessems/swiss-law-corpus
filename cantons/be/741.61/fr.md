@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.61"
 title: "Dekret über Staatsleistungen an die Energieversorgung"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/107118/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20301"
 format: "pdf"
 ---
@@ -16,26 +16,27 @@ Décret
 sur les prestations financières consenties par l'Etat pour
 l'approvisionnement en énergie (DPAE)
 Le Grand Conseil du canton de Berne,
-vu l'article 26, 5 e alinéa de la loi du 14 mai 1981 sur l'énergie [RSB 741.1] ,
+vu l'article 26, 5e alinéa de la loi du 14 mai 1981 sur l'énergie [RSB 741.1],
 sur proposition du Conseil-exécutif,
 décrète:
 I. Dispositions générales
-Article premier
+Art. 1
 Principe, fonds
 1 Des prestations de l'Etat (sous forme de subventions et d'autres aides financières) peuvent être
 
 accordées, dans les limites du présent décret, pour des installations et des mesures qui vont dans le sens
 des objectifs de la loi.
-2 Six millions de francs par an au maximum sont disponibles pour des prestations de l'Etat. L'octroi des
+2 Le Grand Conseil définit annuellement avec le budget le montant des prestations financières de l’Etat.
 
-prestations s'effectue au cas par cas conformément aux compétences financières ordinaires.
+Les prestations financières sont approuvées au cas par cas, conformément aux compétences ordinaires
+en matière d’autorisation de dépenses. [Teneur du 31. 3. 2009]
 3 Nul ne peut se prévaloir du droit de bénéficier de prestations cantonales, à l'exception des subventions
 
 octroyées en vertu de l'article 9.
 Art. 2
 Demandes
-Les dossiers des demandes doivent comporter tous les documents et informations nécessaires à l'examen
-des conditions légales et techniques ainsi que des conditions d'exploitation.
+Les dossiers des demandes doivent comporter tous les documents et informations nécessaires à
+l'examen des conditions légales et techniques ainsi que des conditions d'exploitation.
 Art. 3
 Examen et procédure
 1 Les demandes sont examinées par le service compétent de la Direction des travaux publics, des
@@ -56,18 +57,17 @@ Exécution
 1 Aucune prestation n'est accordée pour les installations et mesures dont la réalisation a commencé avant
 
 l'établissement de la garantie de prestation.
-2 En cas de circonstances particulières, l'autorité compétente pour accorder la subvention peut autoriser le
+2 En cas de circonstances particulières, l'autorité compétente pour accorder la subvention peut autoriser
 
-commencement des travaux avant l'établissement de la garantie de prestation.
+le commencement des travaux avant l'établissement de la garantie de prestation.
 3 Toute modification importante d'un projet est soumise à l'approbation préalable du service compétent de
 
 la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] .
+
 4 Une fois commencés, les travaux de planification doivent être menés à terme, dans toute la mesure du
 
 possible sans interruption. La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3.
-
 1993] doit être informée régulièrement de l'état des travaux.
-
 Art. 6
 Versement
 1 Les prestations sont versées dans la mesure des crédits disponibles, après l'achèvement des travaux et
@@ -82,25 +82,27 @@ Validité
 1 Les garanties de prestation perdent leur validité
 
 a
-b
 
 si les travaux n'ont pas commencé avant un an et s'ils ne sont pas terminés dans les deux ans;
+
+b
+
 si le décompte n'a pas été présenté dans l'année qui suit la mise en service de l'installation ou la
 fin des travaux de planification.
 
 2 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] peut, dans les cas
 
-motivés, prolonger raisonnablement les délais prévus au 1 er alinéa, lettre a.
+motivés, prolonger raisonnablement les délais prévus au 1er alinéa, lettre a.
 Art. 8
 Restitution
 1 Les prestations indûment perçues doivent être restituées. Cette restitution est également exigible si, au
 
 cours d'une période de dix ans, une installation ou une mesure est abandonnée ou détournée de son but
 initial, ou si certaines conditions et charges ne sont pas respectées.
-2 Les prétentions à la restitution se prescrivent un an après que les organes compétents du canton ont pris
+2 Les prétentions à la restitution se prescrivent un an après que les organes compétents du canton ont
 
-connaissance des faits, et en tout cas dix ans après la naissance de la prétention. L'interruption de la
-prescription est régie par les dispositions du Code suisse des obligations [RS 220] .
+pris connaissance des faits, et en tout cas dix ans après la naissance de la prétention. L'interruption de la
+prescription est régie par les dispositions du Code suisse des obligations [RS 220].
 3 Pour ce qui est des installations d'essai qui ne produisent pas les résultats escomptés, il est possible de
 
 renoncer à la restitution en totalité ou en partie. C'est la Direction des travaux publics, des transports et de
@@ -111,10 +113,10 @@ Droit aux subventions
 1 Des subventions cantonales sont accordées aux frais d'élaboration des conceptions directrices en
 
 matière d'énergie au sens de l'article 7 de la loi. [Teneur du 7. 6. 2001] .
-2 Les plans directeurs en matière d'énergie au sens de la loi du 9 juin 1985 sur les constructions (LC) [RSB
+2 Les plans directeurs en matière d'énergie au sens de la loi du 9 juin 1985 sur les constructions (LC)
 
-721.0] sont également considérés comme des conceptions directrices subventionnables au sens de l'alinéa
-1. [Introduit le 7. 6.2001]
+[RSB 721.0] sont également considérés comme des conceptions directrices subventionnables au sens de
+l'alinéa 1. [Introduit le 7. 6.2001]
 
 Art. 10 [Teneur du 7. 6. 2001]
 Montant des subventions
@@ -125,9 +127,9 @@ indigènes. Le taux de subvention ne doit toutefois pas dépasser 50 pour cent.
 III. Services de renseignement pour les questions portant sur l'énergie
 Art. 11
 Droit aux subventions
-1 L'Etat peut accorder des subventions pour le fonctionnement de services neutres de renseignement pour
+1 L'Etat peut accorder des subventions pour le fonctionnement de services neutres de renseignement
 
-les questions portant sur l'énergie, au sens de l'article 25, 2 e alinéa de la loi.
+pour les questions portant sur l'énergie, au sens de l'article 25, 2e alinéa de la loi.
 2 A cet égard, n'entrent en considération que les services de renseignement qui bénéficient d'un soutien
 
 financier de la part des communes. Pour les services spécialisés intercantonaux, il peut être renoncé aux
@@ -136,14 +138,14 @@ Art. 12
 Versement
 Les subventions seront versées après la clôture de l'exercice, sur la base du rapport de gestion et du
 compte annuel dans son intégralité. Selon les budgets, la Direction des travaux publics, des transports et
-de l'énergie [Teneur du 24. 3. 1993] peut effectuer des versements anticipés jusqu'à concurrence de 80 pour
-cent des subventions garanties.
+de l'énergie [Teneur du 24. 3. 1993] peut effectuer des versements anticipés jusqu'à concurrence de 80
+pour cent des subventions garanties.
 IV. Energies renouvelables et utilisation rationnelle de l'énergie
 Art. 13
 Droit aux prestations
 1. Principe
-L'Etat peut fournir des prestations pour les installations ou mesures prévues à l'article 24, 1 er alinéa et à
-l'article 26, 2 e alinéa de la loi [RSB 741.1] .
+L'Etat peut fournir des prestations pour les installations ou mesures prévues à l'article 24, 1er alinéa et à
+l'article 26, 2e alinéa de la loi [RSB 741.1].
 Art. 14
 2. Installations et mesures
 1 Le canton peut octroyer des prestations pour les installations et les mesures suivantes, destinées à
@@ -153,22 +155,31 @@ l'environnement et de la terre, des ordures et d'autres sources d'énergie renou
 énergies indigènes, ainsi que dans l'optique d'un emploi de combustibles fossiles qui soit rationnel et
 respectueux de l'environnement: [Teneur du 7. 6. 2001]
 a
-b
-c
-d
-
-e
-f
 
 développement de nouveaux procédés, dont l'efficacité est assurée et qui respectent
 l'environnement, pour l'exploitation, la distribution et l'utilisation de l'énergie;
+
+b
+
 exploration de sources d'énergie renouvelable telles que les eaux souterraines profondes et
 recherches sur la géothermie;
+
+c
+
 installations-pilotes servant à l'application pratique des résultats des recherches;
+
+d
+
 construction d'installations de captage et d'utilisation d'énergie telles celles qui récupèrent les gaz
 de décharge ou la chaleur de la terre, qui utilisent l'énergie solaire ou qui préparent le bois de
 chauffage;
+
+e
+
 installations de couplage chaleur-force;
+
+f
+
 investissements préalables pour chauffages collectifs et réseaux de chaleur à distance s'ils
 fonctionnent essentiellement au moyen d'énergies renouvelables et indigènes; [Teneur du 7. 6.
 2001]
@@ -195,19 +206,19 @@ provenant de l'exploitation doit être garantie pour cinq ans au moins.
 4 Si des constructions et installations bénéficiant déjà de subventions cantonales en vertu d'autres
 
 dispositions légales, reçoivent des prestations fournies en vertu du présent décret, le total des subventions
+
 ne doit pas excéder les montants au sens de l'article 18.
 Art. 15
 3. Cas particuliers
-
 1 Le Conseil-exécutif peut fixer une participation pour la promotion permanente d'installations de petites
 
 dimensions, ainsi que pour des programmes de durée limitée destinés à la formation et au
 perfectionnement et pour l'information sur les énergies renouvelables, dans les limites des crédits et
-conformément à l'article premier, 2 e alinéa. Il fixe les modalités de détail.
+conformément à l'article premier, 2e alinéa. Il fixe les modalités de détail.
 2 Une réduction des intérêts des crédits d'investissement versés par des tiers peut être accordée au
 
 concessionnaire pour la construction ou la réfection de petites usines hydro-électriques conformément aux
-articles 17 et 18, 2 e alinéa.
+articles 17 et 18, 2e alinéa.
 Art. 16
 Bénéficiaires
 Les bénéficiaires peuvent être des personnes physiques ou morales. Leur siège ou une de leurs
@@ -217,13 +228,19 @@ Art. 17
 Formes
 Les prestations se présentent sous la forme de:
 a
-b
-c
-d
 
 subventions à fonds perdu;
+
+b
+
 subventions remboursables sous condition;
+
+c
+
 prêts remboursables avec ou sans intérêts;
+
+d
+
 subsides pour le service des intérêts de crédits versés par des tiers.
 
 Art. 18
@@ -246,24 +263,24 @@ V. Approvisionnement en gaz naturel et approvisionnement en chaleur à distance
 Art. 20
 1. Gaz naturel
 1.1 Droit au subventionnement
-L'Etat peut subventionner l'extension adéquate du réseau de gaz naturel au sens de l'article 26, 3 e alinéa
-de la loi [RSB 741.1] .
+L'Etat peut subventionner l'extension adéquate du réseau de gaz naturel au sens de l'article 26, 3e alinéa
+de la loi [RSB 741.1].
 Art. 21
 1.2 Installations
 1 Des prêts remboursables, sans intérêts, se montant jusqu'à 40 pour cent du total des frais de
 
 construction et des frais secondaires donnant droit à subvention peuvent être accordés pour la
 construction de nouvelles conduites de transport régionales et de stations de réduction de pression.
+
 2 Les prestations fournies en faveur des grands projets ne doivent pas être prélevées du crédit disponible
 
-au sens de l'article premier, 2 e alinéa, si elles dépassent 2 millions de francs.
+au sens de l'article premier, 2e alinéa, si elles dépassent 2 millions de francs.
 Art. 22
 2. Chaleur à distance
-
 2.1 Droit au subventionnement
 1 L'Etat peut subventionner la construction de nouvelles installations d'approvisionnement en chaleur à
 
-distance au sens de l'article 26, 3 e alinéa de la loi [RSB 741.1] .
+distance au sens de l'article 26, 3e alinéa de la loi [RSB 741.1].
 2 L'approvisionnement en chaleur à distance doit présenter un intérêt public. Dans la région concernée, il
 
 doit ouvrir des perspectives pour un approvisionnement en énergie économique, diversifié et respectueux
@@ -287,8 +304,8 @@ L'autorité compétente fixe la date du premier remboursement, le délai d'amort
 les autres conditions éventuelles.
 Art. 26 [Teneur du 7. 6. 2001]
 3.3 Compatibilité avec la planification
-Lors de l'octroi de prestations cantonales, il y a lieu de veiller à ce que d'autres formes d'énergie de réseau
-ne soient pas concurrencées et à ce que l'ouvrage n'aille pas à l'encontre des conceptions ou des
+Lors de l'octroi de prestations cantonales, il y a lieu de veiller à ce que d'autres formes d'énergie de
+réseau ne soient pas concurrencées et à ce que l'ouvrage n'aille pas à l'encontre des conceptions ou des
 planifications directrices régionales ou communales en matière d'énergie.
 Art. 27
 3.4 Bénéficiaires
@@ -306,36 +323,43 @@ Surveillance
 La Direction des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] exerce la
 surveillance des travaux de planification et de recherches subventionnés, des services de renseignement
 pour les questions portant sur l'énergie et des ouvrages.
+
 Art. 30
 Infractions
 Les infractions aux dispositions du présent décret ou aux décisions particulières reposant sur le présent
 décret, en particulier l'obtention frauduleuse d'une prestation cantonale par des données fausses ou
-
 propres à induire en erreur, ainsi que l'utilisation contraire au but assigné des moyens financiers mis à
 disposition, seront passibles d'une amende pouvant aller jusqu'à 10 000 francs.
 VII. Dispositions finales et transitoires
 Art. 31
 Disposition transitoire
 Les prestations cantonales qui ont été garanties en vertu des dispositions de l'ancienne section IV sont
-versées conformément aux articles 6 et 7, aussi après le 1 er janvier 1987.
+versées conformément aux articles 6 et 7, aussi après le 1er janvier 1987.
 Art. 32
 Abrogation de textes législatifs
 Le décret du 4 février 1982 sur les prestations financières consenties par l'Etat pour l'approvisionnement
 en énergie est abrogé.
 Art. 33
 Entrée en vigueur
-Le présent décret entre en vigueur le 1 er mars 1987, à l'exception des articles 22 et 23, dont l'entrée en
-vigueur [ACE n o 2408 du 27 mai 1987; entrée en vigueur des articles 22 et 23 le 1 er juillet 1987] est fixée par le
+Le présent décret entre en vigueur le 1er mars 1987, à l'exception des articles 22 et 23, dont l'entrée en
+vigueur [ACE no 2408 du 27 mai 1987; entrée en vigueur des articles 22 et 23 le 1 er juillet 1987] est fixée par le
 Conseil-exécutif.
 Berne, 4 février 1987
 Au nom du Grand Conseil,
 la présidente: Schläppi
 le vice-chancelier: Lundsgaard-Hansen
 Appendice
-4. 2. 1987 D BL 1987/67; en vigueur dès le 1. 3. 1987
+4.2.1987 D
+BL 1987/67; en vigueur dès le 1. 3. 1987
 Modifications
-24. 3. 1993 O BL 1993; en vigueur dès le 1. 1. 1993
-22. 3. 1994 D ROB 94–77; D concernant la procédure d'octroi du permis de construire (art. 57); en vigueur
-dès le 1. 1. 1995
-29. 10. 1997 O ROB 97–100; en vigueur dès le 1. 1. 1998
-7. 6. 2001 D ROB 01–93; en vigueur dès le 1. 1. 2002
+24.3.1993 O
+BL 1993; en vigueur dès le 1. 1. 1993
+22.3.1994 D
+ROB 94–77; D concernant la procédure d'octroi du permis de construire (art. 57); en vigueur dès le 1. 1.
+1995
+29.10.1997 O
+ROB 97–100; en vigueur dès le 1. 1. 1998
+7.6.2001 D
+ROB 01–93; en vigueur dès le 1. 1. 2002
+31.3.2009 D
+ROB 09–42; en vigueur dès le 1. 1. 2009
