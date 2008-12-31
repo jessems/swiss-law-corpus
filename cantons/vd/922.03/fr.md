@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119700/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "pdf"
 ---
 
-Adopté le 28.02.1989, entrée en vigueur le 19.05.1989 - Etat au 01.01.2007 (en vigueur)
+Adopté le 28.02.1989, entrée en vigueur le 19.05.1989 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur la faune
@@ -203,7 +203,7 @@ réservées.
 Art. 18
 Causes de mortalité diverses
 1
-Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un oiseau prot¿gé ou qui
+Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un oiseau protégé ou qui
 ramasse un tel animal mort ou une partie de celui-ci est tenu de l'annoncer ou de l'apporter au poste de gendarmerie ou de
 police le plus proche ou à un surveillant permanent de la faune et de se conformer aux prescriptions du département.
 Art. 19
@@ -357,9 +357,9 @@ Il fixe les émoluments à percevoir.
 Les accords avec d'autres cantons concernant la réciprocité en matière d'examen de chasse et les cas exceptionnels sont
 réservés.
 Art. 33
-Recours
+Recours 4
 1
-Le département statue en dernier ressort sur les recours contre les décisions en matière d'examen de chasse.
+Les décisions en matière d'examen de chasse peuvent faire l’objet d’un recours au département.
 Art. 34
 Refus ou retrait du permis
 1
@@ -589,9 +589,9 @@ concernant leur usage A.
 Le département peut imposer ou limiter l'usage de certains chiens pour des périodes ou des chasses déterminées.
 
 Art. 55
-Vente de gibier
+Vente de gibier 4
 1
-Le Conseil d'Etat peut restreindre ou interdire la vente du gibier.
+Le département peut restreindre ou interdire la vente du gibier.
 
 Chapitre VI
 
@@ -611,9 +611,9 @@ Chapitre VII
 Dommages causés par la faune
 
 Art. 57
-Limitation de certaines espèces
+Limitation de certaines espèces 4
 1
-En tout temps, le Conseil d'Etat peut ordonner ou autoriser le tir ou la capture d'animaux d'une espèce déterminée
+En tout temps, le département peut ordonner ou autoriser le tir ou la capture d'animaux d'une espèce déterminée
 lorsqu'ils :
 a.
 b.
@@ -661,13 +661,12 @@ mesures de prévention des dommages causés par le gibier.
 
 Les dispositions de l'article 61 s'appliquent par analogie.
 
+922.03
 3
 
-Le Conseil d'Etat détermine les mesures pouvant faire l'objet d'une subvention et les conditions d'octroi A.
-
-922.03
-
 L. faune
+
+Le Conseil d'Etat détermine les mesures pouvant faire l'objet d'une subvention et les conditions d'octroi A.
 
 Art. 61
 Indemnisation des dégâts: principe
@@ -918,7 +917,7 @@ Tableau des modifications ( LFaune )
 922.03
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2009
 
 Loi sur la faune (LFaune)
 du 28.02.1989
@@ -968,19 +967,12 @@ Etat
 Abrogation
 66
 
+(RA/FAO 2001 797)
+
 922.03-02
 
 modif. en
 
-(RA/FAO 2001 797)
-
-ev le 01.01.2003
-
-historique article
-
-(RA/FAO 2001 797)
-
-bloc le 05.12.2001
 EMPL :
 04.12.2001 pm 5840
 
@@ -998,21 +990,38 @@ En vigueur le
 Etat
 Modification
 
+ev le 01.01.2003
+
+historique
+
+(RA/FAO 2001 797)
+
+bloc le 05.12.2001
+
 Alinéa(s)
 
 922.03-03
 
-modif. en
-
 (RA/FAO 24.11.2006)
 
-historique article
+modif. en
+
+historique
 
 ev le 01.01.2007
 
 (RA/FAO 16.01.2007)
 
 bloc le 07.11.2006
+EMPL :
+31.10.2006 pm 4729
+
+1er débat :
+31.10.2006 pm 4775
+
+2ème débat :
+07.11.2006 am 4824
+
 Art.
 6
 8
@@ -1024,21 +1033,7 @@ Art.
 74
 74
 
-Alinéa(s)
-3
-2
-
 En vigueur le
-
-1,3
-1a
-1b
-3
-4
-
-922.03-04
-
-modif. en
 
 Etat
 Introduction
@@ -1051,17 +1046,30 @@ Abrogation
 Modification
 Introduction
 
+Alinéa(s)
+3
+2
+1,3
+1a
+1b
+3
+4
+
+922.03-04
+
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+modif. en
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -1074,9 +1082,9 @@ Art.
 55
 57
 
-Alinéa(s)
+922.03-05
 
-1
+Alinéa(s)
 
 En vigueur le
 
@@ -1085,9 +1093,25 @@ Modification
 Modification
 Modification
 
-historique article
-historique article
-historique article
+1
+
+historique
+historique
+historique
+
+(RA/FAO 16.06.2009)
+
+modif. en
+bloc le 19.05.2009
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 Tableau des commentaires (LFaune)
 
