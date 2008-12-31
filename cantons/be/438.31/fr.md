@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.31"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/113131/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20928"
 format: "pdf"
 ---
@@ -349,23 +349,15 @@ Compétences
 d’exécution.
 2 Il est seul compétent pour octroyer des subsides de formation indépendamment du montant.
 
-Art. 21
+Art. 21 [Teneur du 10. 4. 2008]
 Voies de recours
-1 Les décisions rendues par le service compétent de la Direction de l’instruction publique sont
-
-susceptibles de recours auprès de cette dernière. Celle-ci décide en dernier ressort lorsque le recours
-porte sur des subsides pour un cas de rigueur.
-2 Pour autant que la Direction de l’instruction publique ne décide pas en dernier ressort, ses décisions
-
-sont susceptibles de recours auprès du Tribunal administratif.
-Art. 22
+Les décisions rendues par le service compétent de la Direction de l’instruction publique sont susceptibles
+de recours auprès de cette dernière.
+Art. 22 [Teneur du 10. 4. 2008]
 Procédure
-1 Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
+Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
+155.21] sont applicables à la procédure.
 
-155.21] sont applicables à la procédure. L’alinéa 2 est réservé.
-2 Le grief d’inopportunité n’est pas recevable dans les recours de droit administratif formés contre des
-
-décisions et des décisions sur recours.
 Art. 23
 Administration des prêts
 1 Le canton peut confier l’administration des prêts à une banque ou à des tiers.
@@ -375,7 +367,6 @@ Administration des prêts
 budget, les crédits nécessaires.
 Art. 24
 Ordonnance du Conseil-exécutif
-
 1 Le Conseil-exécutif édicte par voie d’ordonnance les dispositions nécessaires à l’application de la
 
 présente loi et règle en particulier les points suivants:
@@ -393,7 +384,7 @@ les modalités d’octroi des subsides,
 
 d
 
-les conditions de remboursement des prêts et de paiement des in
+les conditions de remboursement des prêts et de paiement des intérêts,
 
 e
 
@@ -451,12 +442,15 @@ Art. 28
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 Berne, le 18 novembre 2004
-
 Au nom du Grand Conseil,
 le président: Dätwyler
 le chancelier: Nuspliger
 ACE n o 773 du 5 avril 2006:
 entrée en vigueur le 1er août 2006
 Appendice
+
 18.11.2004 L
 ROB 06–41; en vigueur dès le 1. 8. 2006
+Modification
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
