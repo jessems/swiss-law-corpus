@@ -1,137 +1,136 @@
 ---
 jurisdiction: "BS"
 number: "955.100"
-title: "Vollziehungsverordnung zum Bundesgesetz über die Binnenschiffahrt vom 3. Oktober 1975"
+title: "Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "1998-07-12"
-source: "https://www.lexfind.ch/tolv/17206/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/955.100/versions/4404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3962"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kleinschiffahrtsverordnung
-
 955.100
 
-Vollziehungsverordnung zum Bundesgesetz
-über die Binnenschiffahrt vom 3. Oktober 1975
-(Kleinschiffahrtsverordnung)
-Vom 4. September 1979
-Der Regierungsrat des Kantons Basel-Stadt erlässt in Ausführung
-von Art. 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober 19751) und Art. 165 der Verordnung über die Schiffahrt auf schweizerischen Gewässern vom 8. November 19782) folgende Verordnung:
-Zuständigkeit
-§ 1. Für die Kleinschiffahrt und die Fähren ist das Polizei- und Militärdepartement zuständig.
-2
-Als Kleinschiffe gelten Schiffe, deren Schiffskörper, ohne Ruder und
-Bugspriet, eine Höchstlänge von weniger als 20 m aufweisen oder die
-eine Wasserverdrängung von weniger als 100 m3 haben, ausgenommen
-– Schiffe, die gebaut und ausgerüstet sind, um andere Schiffe als Kleinschiffe zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen,
-– Schiffe, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind, sowie
-– Schubleichter.
-Langschiffe gelten als Kleinschiffe, auch wenn sie für mehr als zwölf
-Passagiere zugelassen sind.3)
-3
-Für die Grossschiffahrt ist die Rheinschiffahrtsdirektion zuständig.
-Einstellung der Kleinschiffahrt bei Hochwasser
-§ 2. Bei einem Pegelstand von über 4,3 m beim Pegel Rheinfelden
-sind die Kleinschiffahrt und der Fährbetrieb verboten.
-Wasserskifahren
-§ 3. Bei Tag und klarer Sicht ist das Wasserskifahren auf der baselstädtischen Rheinstrecke zwischen der Birsmündung und der schweizerischen Landesgrenze zu folgenden Zeiten gestattet:4)
-vom 1. September bis 31. Mai
-Montag und Donnerstag
-von 16.00 bis 20.00 Uhr,
-Samstag, Sonntag und Feiertage von 14.00 bis 18.00 Uhr;
-vom 1. Juni bis 31. August
-Montag und Donnerstag
-von 16.00 bis 21.00 Uhr,
-Samstag, Sonntag und Feiertage von 14.00 bis 18.00 Uhr.
+Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt
 
-1)
+(Kleinschifffahrtsverordnung)
 
-SR 747.201.
-SR 747.201.1.
-§ 1 Abs. 2 in der Fassung des RRB vom 7. 7. 1998 (wirksam seit 12. 7. 1998).
-4)
-§ 3 ganzer Abs. 1 in der Fassung des RRB vom 24. 11. 1992 (wirksam seit 1. 1.
-1993).
-2)
-3)
+Vom 26. August 2008 (Stand 1. Januar 2009)
 
-1
-1. 10. 1998
+Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 
-50
+I.
 
-955.100
+Der Regierungsrat des Kantons Basel-Stadt erlässt in Ausführung von Art. 58 des Bundesgesetzes über die Binnenschifffahrt (BSG) vom 3. Oktober 1975[^1] und Art. 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978[^2] folgende Verordnung:
 
-Schiffahrt / Rheinhäfen
+###### § 1 Zuständigkeit
 
-2
+<sup>1</sup> Für die Kleinschifffahrt und die Fähren ist die Kantonspolizei des Kantons Basel-Stadt zuständig.
 
-Ist auf der vorgenannten Rheinstrecke in berg- oder talwärtiger
-Richtung gleichzeitig eine Grossschiffahrt unterwegs, so muss der Abstand zwischen Wasserskifahrer und der jeweils von der Grossschifffahrt angesteuerten Brückenöffnung mindestens 100 m betragen. Die
-eigentliche Schiffahrtsrinne muss dabei frei gehalten werden. Beim
-Fahren ist ein Mindestabstand von 20 m zum Ufer, zu Fahrwasserzeichen, zu fahrenden und stilliegenden Fahrzeugen, zu schwimmenden
-Geräten sowie zu Strombauwerken einzuhalten. Gestattet ist lediglich
-der Start vom Ufer aus. Auf Badende ist Rücksicht zu nehmen.
-3
-Während des Schleppvorganges muss ausser dem Schiffsführer noch
-eine weitere Person anwesend sein, die geeignet und in der Lage ist, die
-geschleppten Wasserskifahrer und die Fahrstrecke zu beobachten.
-Praktische Schiffsführerprüfung
-§ 4. Für die Absolvierung der praktischen Schiffsführerprüfung sind
-nur Boote zugelassen, die mit einem Motor ausgerüstet sind, der mehr
-als 15 kW leistet.
-Gebühren
-§ 5. Gestützt auf Art. 62 des Bundesgesetzes über die Binnenschifffahrt werden folgende Gebühren erhoben:5)
-1. Expertengebühr für Schiffsabnahmen und periodische Nachprüfungen
-Schiffe mit Maschinenantrieb über 100 kW . . . . . . . . . Fr. 400.–
-Schiffe mit Maschinenantrieb von 51–100 kW . . . . . . . Fr. 350.–
-Schiffe mit Maschinenantrieb von 11–50 kW . . . . . . . . Fr. 250.–
-Schiffe mit Maschinenantrieb bis 10 kW . . . . . . . . . . . . Fr. 150.–
-Segelschiffe über 15 m2, ohne Maschinenantrieb . . . . . Fr. 150.–
-Segelschiffe bis 15 m2, ohne Maschinenantrieb . . . . . . Fr. 100.–
-Schwimmende Geräte . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.–
-Ruderboote . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.–
-Kollektivschiffsausweise . . . . . . . . . . . . . . . . . . . . . . . . Fr. 500.–
-2. Expertengebühr für Schiffsführerprüfungen
-Praktische Prüfung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 90.–
-Wiederholung der praktischen Prüfung . . . . . . . . . . . . Fr. 90.–
-Theoretische Prüfung . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-Wiederholung der theoretischen Prüfung . . . . . . . . . . Fr. 30.–
-3. Ausstellung von Ausweisen
-Schiffsausweise, Schiffsführerausweise, Internationale
-Fähigkeitszeugnisse für Führer von Vergnügungsfahrzeugen inklusive Duplikate . . . . . . . . . . . . . . . . . . . je Fr. 45.–
-4. Eintrag einer weiteren Kategorie . . . . . . . . . . . . . . . . . Fr. 20.–
-5. Behördlicher Einzug von Ausweisen . . . . . . . . . . . . . . Fr. 100.–
-2
-Für die Abnahme von Weidlingen (ohne Motor) der Wasserfahrvereine werden keine Gebühren erhoben.
+<sup>2</sup> Als Kleinschiffe gelten Schiffe, deren Schiffskörper, ohne Ruder und Bugspriet, eine Höchstlänge von weniger als 20 m aufweisen oder die eine Wasserverdrängung von weniger als 100 m³ haben, ausgenommen
 
-5)
+- a) Schiffe, die gebaut und ausgerüstet sind, um andere Schiffe als Kleinschiffe zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen;[^3]
+- b) Schiffe, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind, sowie
+- c) Schubleichter.
 
-2
+Langschiffe gelten als Kleinschiffe, auch wenn sie für mehr als zwölf Passagiere zugelassen sind.
 
-§ 5 ganzer Abs. 1 in der Fassung des RRB vom 24. 11. 1992 (wirksam seit 1. 1.
-1993).
+<sup>3</sup> Für die Grossschifffahrt ist die öffentlichrechtliche Anstalt Schweizerische Rheinhäfen SRH zuständig.
 
-Kleinschiffahrtsverordnung
+###### § 2 Einstellung der Kleinschifffahrt bei Hochwasser
 
-955.100
+<sup>1</sup> Bei einem Pegelstand ab 7,90 m beim Pegel Basel-Rheinhalle sind auf der baselstädtischen Rheinstrecke die Kleinschifffahrt, der Fährbetrieb sowie die Benützung von Sportgeräten (wie Weidlinge, Kanus, Kajaks und dergleichen) verboten.
 
-Strafbestimmung
-§ 6. Wer gegen die Vorschriften dieser Verordnung verstösst, wird gemäss § 44 des kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978
-bestraft.
-2
-Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches sowie
-des Bundesgesetzes über die Binnenschiffahrt.
-Aufgehobene Bestimmungen
-§ 7. Durch diese Verordnung wird die Interkantonale Verordnung
-betreffend die Kleinschiffahrt für die Rheinstrecke Basel–Rheinfelden
-vom 8. Dezember 1969 aufgehoben.
-Diese Verordnung ist zu publizieren und tritt am 1. Januar 1980 in
-Wirksamkeit.
+###### § 3 Wasserskifahren
 
-3
-1. 10. 1998
+<sup>1</sup> Das Wasserskifahren ist zwischen der Schwarzwaldbrücke und der schweizerischen Landesgrenze nur mit Bewilligung und Auflagen der zuständigen Behörde zu folgenden Zeiten gestattet:
 
-50
+vom 1. Januar bis 31. Dezember in der Hauptschifffahrtsrinne
+
+- a) Montag, Dienstag und Donnerstag
+- b) Mittwoch
+- c) Samstag
+- d) Sonn- und Feiertage
+
+Die zuständige Behörde kann Ausnahmebewilligungen erteilen.
+
+<sup>2</sup> Das Wasserskifahren im Hafengebiet ist verboten.
+
+###### § 4 Verbot von besonderen Wassersportarten
+
+<sup>1</sup> Das Fahren mit Wassermotorrädern (Kleinfahrzeuge, die als Personal Water Craft wie «Wasserbob», «Wasserscooter», «Jetbike» oder «Jetski» bezeichnet werden) oder sonstigen gleichartigen Fahrzeugen ist auf der baselstädtischen Rheinstrecke verboten. Ebenso verboten sind das Schleppen von Schleppgeräten wie z.B. Bananaboats, Flugdrachen, Drachenfallschirmen und ähnlichen Geräten sowie das Verwenden unbemannter Schleppgeräte.
+
+###### § 5 Praktische Schiffsführerprüfung
+
+<sup>1</sup> Für das Absolvieren der praktischen Prüfung für Schiffsführerinnen und Schiffsführer sind nur Boote zugelassen, die über einen Steuerstand verfügen und mit einem Motor ausgerüstet sind, dessen Antriebsleistung mindestens 30 kW beträgt.
+
+###### § 6 Gebühren
+
+<sup>1</sup> Gestützt auf Art. 62 des Bundesgesetzes über die Binnenschifffahrt werden folgende Gebühren erhoben:
+
+- 1. Gebühr für Expertinnen und Experten für Schiffsabnahmen und periodische Nachprüfungen
+  -  Schiffe mit Maschinenantrieb ab 150 kW
+  -  Schiffe mit Maschinenantrieb von 100–149,9kW
+  -  Schiffe mit Maschinenantrieb von 50–99,9kW
+  -  Schiffe mit Maschinenantrieb von 10–49,9kW
+  -  Schiffe mit Maschinenantrieb bis 9,9 kW
+  -  Segelschiffe über 15 m², ohne Maschinenantrieb
+  -  Segelschiffe bis 15m², ohne Maschinenantrieb
+  -  Schwimmende Geräte
+  -  Schiffe besonderer Bauart
+  -  Kollektivschiffsausweis
+  -  Rheinfähren (Gierfähren)
+  -  Nachprüfung
+  -  Unentschuldigtes Fernbleiben von der Abnahme/Prüfung
+  -  Technische Abnahme ohne Immatrikulation
+- 2. Gebühr für Expertinnen und Experten für Prüfungen als Schiffsführerinnen und Schiffsführer
+  -  Praktische Prüfung
+  -  Wiederholung der praktischen Prüfung
+  -  Theoretische Prüfung
+  -  Wiederholung der theoretischen Prüfung
+  -  Verlängerung Theorieprüfung um 6 Monate
+- 3. Ausstellung von Ausweisen
+  -  Schiffsausweis
+  -  Ausweis für Schiffsführerinnen und Schiffsführer, Internationaler Fähigkeitsausweis
+  -  Adressänderung (neuer Ausweis)
+  -  Eintrag einer weiteren Kategorie (neuerAusweis)
+  -  Duplikat, Triplikat
+- 4. Bewilligung zum Absolvieren von Prüfungen in einem anderen Kanton
+  -  Theorieprüfung
+  -  Praktische Motorboot- oder Segelschiffprüfung
+- 5. Behördlicher Einzug vonAusweisen
+- 6. Erteilen einer Sonderbewilligung
+
+<sup>2</sup> Für die Abnahme von Ruderbooten, inkl.Weidlingen, werden keine Gebühren erhoben.
+
+###### § 7 Strafbestimmung
+
+<sup>1</sup> Wer gegen dieVorschriften dieser Verordnung verstösst, wird gemäss § 44 des kantonalen Übertretungsstrafgesetzes vom 16. Juni 1978 bestraft.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches sowie des Bundesgesetzes über die Binnenschifffahrt.
+
+###### § 8 Aufgehobene Bestimmungen
+
+<sup>1</sup> Durch diese Verordnung wird die Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt vom 3. Oktober 1975 (Kleinschiffahrtsverordnung) vom 4. September 1979 aufgehoben.
+
+II.
+
+Diese Verordnung ist zu publizieren und wird am 1. Januar 2009 wirksam.
+
+KB 30.08.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.08.2008 | 01.01.2009 | Erlass | Erstfassung | KB 30.08.2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.08.2008 | 01.01.2009 | Erstfassung | KB 30.08.2008 |
+
+[^1]: SR 747.201.
+[^2]: SR 747.201.1.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
