@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.153"
 title: "Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen"
 lang: "de"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/93/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20"
 format: "pdf"
 ---
@@ -219,9 +219,9 @@ V Gebühren und Benutzung kantonale Gebäude und Anlagen
 
 661.153
 
-§ 11
+§ 11 1)
 Gegen Entscheide über die Benutzung von kantonalen Gebäuden und Rechtsmittel
-Anlagen kann innert 20 Tagen seit Zustellung beim zuständigen Departement Einsprache erhoben werden.
+Anlagen kann innert 30 Tagen seit Zustellung beim zuständigen Departement Einsprache erhoben werden.
 § 12
 1
 Der Regierungsrat passt die Gebühren- und Entschädigungsansätze Gebührenanpassungen
@@ -231,11 +231,11 @@ Die Erhöhung erfolgt in der Regel sobald der Landesindex der Konsumentenpreise 
 § 13
 Die Gebühren- und Benutzungsordnung für die kantonalen Schulanlagen Aufhebung
 bisherigen Rechts
-vom 23. Juni 1986 1) ist aufgehoben.
+vom 23. Juni 1986 2) ist aufgehoben.
 § 14
 Die Verordnung über die Schweizerische Bauschule Aarau (SBA) vom Änderung
 bisherigen Rechts
-12. Juli 2000 2) wird wie folgt geändert:
+12. Juli 2000 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 15
 Bestehende Vereinbarungen und Verträge mit nutzungsberechtigten Drit- Übergangsten sind innert sechs Monaten nach Inkrafttreten dieser Verordnung oder bestimmung
@@ -246,10 +246,20 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikati
 Inkrafttreten
 am 1. Juli 2001 in Kraft.
 
-1) AGS Bd. 12 S. 55 (SAR 403.153)
-2) AGS 2000 S. 123 (SAR 422.711)
+1) Fassung gemäss Ziff. 34. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 467).
+2) AGS Bd. 12 S. 55 (SAR 403.153)
+3) AGS 2000 S. 123 (SAR 422.711)
 
 5
+
+661.153
+
+6
+
+V Gebühren und Benutzung kantonale Gebäude und Anlagen
 
 661.153
 
@@ -331,9 +341,6 @@ Bis 15 Plätze
 
 Ziff. 3
 Säle
-
-6
-
 3.1
 
 Saal / Aula 50 bis 199 Plätze (inkl. Bühne)
@@ -375,6 +382,8 @@ Foyer
 Bühne separat
 
 100.–
+
+7
 
 661.153
 
@@ -457,6 +466,8 @@ pro Halbtag* oder
 Abend*
 Fr.
 
+8
+
 5.1
 
 Klavier
@@ -474,8 +485,6 @@ Konzertflügel
 Orgel
 
 50.–
-
-7
 
 661.153
 
@@ -561,8 +570,6 @@ Ziff. 8
 Stundenansätze für Arbeitsleistungen
 (an Werktagen von 7.00 bis 20.00 Uhr)
 
-8
-
 Ansatz pro Std.
 Fr.
 
@@ -583,3 +590,5 @@ Mikrofonbedienung (Grossratssaal)
 Hilfsdienste
 
 20.– bis 30.–
+
+9
