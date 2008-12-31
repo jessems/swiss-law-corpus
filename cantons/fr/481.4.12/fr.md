@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22047/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/22048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -92,7 +92,6 @@ Fraude
 1 La personne candidate qui a recours à des moyens frauduleux est exclue
 
 de la session par le président ou la présidente du jury.
-
 2 Cette exclusion est considérée comme un échec.
 
 2
@@ -131,7 +130,6 @@ Examinateur ou examinatrice
 1 Le directeur ou la directrice ou un doyen ou une doyenne examine les
 
 aptitudes des personnes candidates.
-
 2 Le directeur ou la directrice peut charger un expert ou une experte de son
 
 choix d’examiner à sa place les personnes candidates.
@@ -142,7 +140,6 @@ Déroulement de l’examen
 1 Les examens ont lieu à huis clos, en présence du ou de la professeur-e de
 
 la personne candidate.
-
 2 L’examen porte sur le programme d’études fixé pour chaque degré et
 
 dure quinze minutes pour l’accès au degré moyen, vingt minutes pour
@@ -178,7 +175,6 @@ c) Echec
 1 La personne candidate qui a échoué à l’examen de passage peut être
 
 admise à un second examen au plus tard l’année suivante.
-
 2 Un nouvel échec est définitif.
 
 CHAPITRE III
@@ -394,7 +390,6 @@ Examen éliminatoire
 1 L’examen éliminatoire consiste en une audition devant le jury qui a lieu
 
 en principe huit semaines avant l’examen final.
-
 2 La durée de l’examen éliminatoire est de trente à quarante-cinq minutes.
 
 Art. 40
@@ -451,7 +446,6 @@ Conditions d’octroi
 1 Le diplôme est décerné aux personnes candidates qui ont réussi l’examen
 
 final.
-
 2 Le diplôme est délivré par la DICS.
 
 Art. 45
@@ -535,9 +529,7 @@ b) Recours
 aa) à la DICS
 1 La nouvelle décision de l’examinateur ou de l’examinatrice peut faire
 l’objet d’un recours à la DICS, dans les trente jours dès sa communication.
-2 La DICS se prononce sur la décision de l’examinateur ou de
-l’examinatrice sous l’angle du respect des règles d’organisation ou de
-procédure et de l’interdiction de l’arbitraire.
+2…
 Art. 54 bb) au Tribunal cantonal
 La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
 cantonal. Les dispositions du code de procédure et de juridiction
@@ -562,6 +554,7 @@ bb) au Tribunal cantonal
 La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
 cantonal. Les dispositions du code de procédure et de juridiction
 administrative sont applicables.
+
 12
 
 Conservatoire, examens – O

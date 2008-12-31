@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22047/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/22048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -146,7 +146,6 @@ Konservatorium, Prüfungen – V
 
 ihrer oder seiner Wahl mit der Prüfung der Kandidatin oder des
 Kandidaten beauftragen.
-
 Art. 12
 Prüfungsverlauf
 Die Prüfungen finden unter Ausschluss der Öffentlichkeit statt. Die
@@ -182,7 +181,6 @@ c) Misserfolg
 1 Wer die Übertrittsprüfung nicht bestanden hat, kann im darauf folgenden
 
 Jahr ein zweites Mal zur Prüfung zugelassen werden.
-
 2 Ein zweiter Misserfolg ist endgültig.
 
 4
@@ -260,7 +258,6 @@ Gegenstand der Prüfung
 1 Der Vortrag umfasst Werke aller Epochen und Stile, soweit ein solches
 
 Repertoire vorhanden ist.
-
 2 Die von den Kandidatinnen oder Kandidaten und ihren Dozentinnen oder
 
 Dozenten ausgewählten Stücke werden der Direktion etwa vier Monate vor
@@ -449,7 +446,6 @@ Allgemeiner Gegenstand der Prüfung
 1 Die Prüfung dauert 30–45 Minuten und besteht im Vortrag von Werken
 
 aus allen Epochen und Stilen, sofern ein solches Repertoire vorhanden ist.
-
 2 Die von den Kandidatinnen und Kandidaten und ihren Dozentinnen und
 
 Dozenten ausgewählten Werke werden der Direktion etwa vier Monate vor
@@ -562,8 +558,7 @@ aa) bei der EKSD
 1 Gegen den neuen Entscheid der Examinatorin oder des Examinators kann
 innert dreissig Tagen ab Mitteilung bei der EKSD Beschwerde erhoben
 werden.
-2 Die EKSD prüft den Entscheid der Examinatorin oder des Examinators
-auf Einhaltung der Organisations- und Verfahrensregeln und auf Willkür.
+2…
 Art. 54 bb) beim Kantonsgericht
 Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde
 erhoben werden. Die Bestimmungen des Gesetzes über die
@@ -584,18 +579,17 @@ aa) bei der EKSD
 Tagen ab Mitteilung bei der EKSD Beschwerde erhoben werden.
 2 Die EKSD prüft den Entscheid der Prüfungskommission auf Einhaltung
 der Organisations- und Verfahrensregeln und auf Willkür.
-
+Art. 57
+bb) beim Kantonsgericht
+Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde
+erhoben werden. Die Bestimmungen des Gesetzes über die
+Verwaltungsrechtspflege sind anwendbar.
 13
 
 Konservatorium, Prüfungen – V
 
 481.4.12
 
-Art. 57
-bb) beim Kantonsgericht
-Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde
-erhoben werden. Die Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege sind anwendbar.
 Art. 58
 Aufhebung bisherigen Rechts
 Das Reglement vom 23. Dezember 1991 über die Prüfungen für die
