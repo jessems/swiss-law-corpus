@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.1.46"
 title: "Beschluss über den Kaminfegertarif"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/22847/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/22851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5200"
 format: "pdf"
 ---
@@ -44,30 +44,40 @@ Brandschutzvorschriften auf Landesebene für die Einführung ins kantonale
 Recht.
 Auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
+beschliesst:
 1
 
 Kaminfegertarif – B
 
+Art. 1
+
 731.1.46
 
-beschliesst:
-Art. 1
 Geltungsbereich
+
 1 Dieser Tarif regelt die Entschädigung für alle vom Kaminfegermeister
+
 vorschriftsgemäss durchgeführten Reinigungsarbeiten und Kontrollen.
 2 Er regelt ausserdem die Entschädigung aller anderen Leistungen im
 Zusammenhang mit den Reinigungs- und Kontrollarbeiten.
 Art. 2
+
 Reinigungsmethode
-1 Der Kaminfeger wendet die Reinigungsmethode an, die unter den
+
+1
+
+Der Kaminfeger wendet die Reinigungsmethode an, die unter den
 gegebenen Umständen eine ordnungsgemässe und rationelle Reinigung
 gewährleistet.
 2 Die alkalische Heizkesselreinigung, die aus Umweltschutz- und
 Energiespargründen empfohlen wird, darf nur mit der Zustimmung des
 Eigentümers der Anlage durchgeführt werden.
 Art. 3
+
 Bemessung der Entschädigung
+
 1 Die Entschädigung für die Kaminfegerarbeiten bemisst sich hauptsächlich
+
 nach dem Objekt (Objekttaxe) und in zweiter Linie nach dem tatsächlichen
 Zeitaufwand. Hinzu kommen die Grundtaxe nach Artikel 4, gewisse
 besondere Kosten und die Kosten für das Überprüfen der Kamine nach den
@@ -83,8 +93,11 @@ für das Objekt liegt, aber eine Mindestdifferenz von 10 Minuten ergibt.
 Kaminfegermeisters, der Gesellen und der Lehrlinge sind im Anhang zu
 diesem Beschluss festgesetzt.
 Art. 4
+
 Grundtaxe
+
 1 Die Grundtaxe dient dazu, jenen Teil der Kosten abzugelten, die nicht
+
 dem einzelnen Objekt direkt zugerechnet werden können (Arbeitsweg,
 Reinigungsanzeige,
 Arbeitsvorbereitung
@@ -92,41 +105,52 @@ und
 Anweisungen,
 Mängelberichte, Bereitstellen und Versorgen der Geräte, Entsorgung des
 Russes und der Rückstände, Fahrzeuge, Werkzeuge und Maschinen,
+Abrechnungen, Arbeitspausen und persönliche Reinigung gemäss
+Gesamtarbeitsvertrag).
+
 2
 
 Kaminfegertarif – B
 
 731.1.46
 
-Abrechnungen, Arbeitspausen und persönliche Reinigung gemäss
-Gesamtarbeitsvertrag).
-2 Die Grundtaxe darf nur einmal je selbständigen Haushalt verrechnet
+2
+
+Die Grundtaxe darf nur einmal je selbständigen Haushalt verrechnet
 werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen
 Arbeitsgang gereinigt werden, reduziert sich die Grundtaxe.
 3 Die Grundtaxe berechnet sich nach einer pauschal festgesetzten
 Arbeitszeit. Für die Berechnung dieser Taxe ist einzig der Stundenlohn des
 Kaminfegermeisters massgebend.
 Art. 5
+
 Objekttaxe
+
+1
+
 Mit der Objekttaxe werden die objektbezogenen Reinigungskosten
 einschliesslich der Kosten für den Ankauf, den Unterhalt und den Ersatz
-von Geräten, Werkzeugen und Maschinen abgegolten. Technische
-Beratung und Inkasso sind darin eingeschlossen.
+von Geräten, Werkzeugen und Maschinen abgegolten. Technische Beratung
+und Inkasso sind darin eingeschlossen.
 2 Für die Berechnung der Objekttaxe ist einzig der Stundenansatz des
 Kaminfegermeisters und des Gesellen massgebend, auch wenn die Arbeit
 von einem Lehrling ausgeführt wurde.
+Art. 6
+
+Tarif nach Zeitaufwand
+
 1
 
-Art. 6
-Tarif nach Zeitaufwand
-1 Mit dem Tarif nach dem tatsächlichen Zeitaufwand werden die
+Mit dem Tarif nach dem tatsächlichen Zeitaufwand werden die
 Reinigungskosten nach Zeitaufwand für die Reinigung und Kontrolle der
 Feuerungsanlage, einschliesslich technische Beratung und Inkasso
 abgegolten.
 2 Er ist gemäss dem Stundenansatz für Kaminfegermeister, Gesellen und
 Lehrlinge festgesetzt.
 Art. 7
+
 Gemeinschaftliche Anlagen
+
 Die Reinigungsentschädigung für gemeinschaftliche Anlagen wird
 anteilmässig auf die Eigentümer oder Mieter aufgeteilt, die diese Anlagen
 benützen können.
@@ -144,6 +168,7 @@ Unmöglichkeit der Reinigung
 Kann die ordentlich angekündigte Reinigung aus Verschulden des
 Eigentümers oder des Mieters nicht durchgeführt werden, so kann die
 Grundtaxe verrechnet werden.
+
 3
 
 731.1.46
@@ -151,7 +176,9 @@ Grundtaxe verrechnet werden.
 Kaminfegertarif – B
 
 Art. 10
+
 Überzeit
+
 Für Arbeiten, die auf Verlangen des Kunden ausserhalb der ordentlichen
 Arbeitszeit ausgeführt werden müssen, sind über die tarifmässig
 berechneten Taxen hinaus folgende Zuschläge zu entrichten:
@@ -162,8 +189,11 @@ b) Samstags- und Nachtarbeiten (20–6 Uhr)
 c) An Sonn- und Feiertagen verrichtete Arbeit
 100 %
 Art. 11
+
 Besondere Kosten
+
 1
+
 Die Kosten des für die Reinigung benötigten üblichen
 Verbrauchsmaterials sind in der Objekttaxe und im Tarif nach Zeitaufwand
 inbegriffen.
@@ -171,7 +201,9 @@ inbegriffen.
 Verbrauchsmaterial für die Reinigung mit chemischen Hilfsmitteln werden
 zusätzlich verrechnet.
 Art. 12
+
 Überprüfen der Kamine
+
 Jeder Kamin muss vor Inbetriebnahme vom Kaminfeger des Kreises
 kontrolliert werden. Diese Kontrollen werden separat verrechnet gemäss
 folgenden Vorgabezeiten:
@@ -185,7 +217,9 @@ Art. 13
 Rechtsmittel
 
 Art. 14
+
 Aufhebung bisherigen Rechts
+
 Der Beschluss vom 15. Januar 1991 über den Kaminfegertarif (SGF
 731.1.46) wird aufgehoben.
 Art. 15
@@ -218,12 +252,12 @@ Kaminfegermeister, Gesellen
 Lehrlinge (nur für die Arbeit nach tatsächlichem
 Zeitaufwand)
 
-67.85
-25.25
+70.55
+26.25
 
 B. Grundtaxe
-Als Grundtaxe werden 15 Arbeitsminuten gemäss dem Stundenansatz des
-Kaminfegermeisters in Rechnung gestellt.
+Die Grundtaxe entspricht sechzehn Arbeitsminuten gemäss dem
+Stundenansatz des Kaminfegermeisters.
 Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen
 Arbeitsgang gereinigt werden, entspricht die Grundtaxe 5 Minuten pro
 Wohnung, mindestens aber 15 Minuten pro Gebäude.
@@ -232,29 +266,38 @@ Zeitaufwand
 1. Zentralheizungen
 (mit Kamin und Verbindungswegen bis zu 3 m Länge)
 1.1
+kcal/Std
+(1 kW = 860 kcal/Std)
+
 Leistung
 kW
 bis
 30,1
 40,1
 50,1
+60,1
+70,1
 
-kcal/Std
-(1 kW = 860 kcal/Std)
 30
 40
 50
 60
+70
+80
 
 bis
 25 801
 34 401
 43 001
+51 601
+60 201
 
 25 800
 34 400
 43 000
 51 600
+60 200
+68 800
 
 Vorgabezeit
 in Minuten
@@ -262,7 +305,8 @@ in Minuten
 60
 65
 70
-
+75
+80
 5
 
 731.1.46
@@ -271,8 +315,6 @@ Kaminfegertarif – B
 
 Leistung
 kW
-60,1
-70,1
 80,1
 90,1
 100,1
@@ -289,8 +331,6 @@ kW
 800,1
 900,1
 
-70
-80
 90
 100
 150
@@ -309,8 +349,6 @@ kW
 
 kcal/Std
 (1 kW = 860 kcal/Std)
-51 601
-60 201
 68 801
 77 401
 86 001
@@ -327,8 +365,6 @@ kcal/Std
 688 001
 774 001
 
-60 200
-68 800
 77 400
 86 000
 129 000
@@ -347,8 +383,6 @@ kcal/Std
 
 Vorgabezeit
 in Minuten
-75
-80
 85
 90
 110
@@ -378,22 +412,17 @@ nach Zeitaufwand
 40 Minuten
 – Ab 20,1 kW (17 201 kcal/Std)
 50 Minuten
+– Zuschlag für jeden weiteren Zug
+(2 Züge unter je 50 cm gelten als ein Zug)
+4 Minuten
+– Zuschlag für Bratöfen
+4 Minuten
 
 6
 
 Kaminfegertarif – B
 
-–
-–
-
-Zuschlag für jeden weiteren Zug
-(2 Züge unter je 50 cm gelten als ein Zug)
-Zuschlag für Bratöfen
-
 731.1.46
-
-4 Minuten
-4 Minuten
 
 3. Heiz-, Sitz-, Trag-, Bade-, Backöfen und ähnliche Anlagen
 – Grundansatz inkl. ein Zug
@@ -440,24 +469,20 @@ und eingebaute Schiffe und Kochplatten)
 7. Offene Kamine, Rauchkammern, Rauchküchen und ähnliche
 Anlagen
 nach Zeitaufwand
-
+8. Kamine und Verbindungswege
+Bei Zentralheizungen (Ziff. 1 hiervor) sind Kontrolle und Reinigung
+der Kamine und von bis 3 m langen Verbindungswegen in der
+entsprechenden Vorgabezeit eingeschlossen. Längere Verbindungswege
+werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen
+(Ziff. 2 hiervor) und Einzelfeuerstellen (Ziff. 3–7 hiervor) werden
 7
 
 Kaminfegertarif – B
 
 731.1.46
 
-8. Kamine und Verbindungswege
-Bei Zentralheizungen (Ziff. 1 hiervor) sind Kontrolle und Reinigung
-der Kamine und von bis 3 m langen Verbindungswegen in der
-entsprechenden
-Vorgabezeit
-eingeschlossen.
-Längere
-Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen
-speziellen Zentralheizungen (Ziff. 2 hiervor) und Einzelfeuerstellen
-(Ziff. 3–7 hiervor) werden Kontrolle und Reinigung des Kamins und
-von über 3 m langen Verbindungswegen separat berechnet.
+Kontrolle und Reinigung des Kamins und von über 3 m langen
+Verbindungswegen separat berechnet.
 8.1 Kamine
 bis 9,00 m Länge
 9,01–15,00 m Länge
@@ -474,8 +499,8 @@ nach Zeitaufwand
 8.3 Ausbrennen
 nach Zeitaufwand
 8.4 Verbindungswege
-3,00–5,00 m Länge
 6 Minuten
+3,00–5,00 m Länge
 5,01–8,00 m Länge
 10 Minuten
 8,01 m Länge und mehr
@@ -490,6 +515,11 @@ nach Zeitaufwand
 – Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und ähnlichen Betrieben
 nach Zeitaufwand
+11. Kontrollarbeiten
+nach Zeitaufwand
+12. Reinigung mit alkalischen Hilfsmitteln
+Die Mehrkosten dürfen ungefähr 50 % der Kosten der mechanischen
+Reinigung ohne Grundtaxe nicht überschreiten. In den Kosten sind der
 
 8
 
@@ -497,11 +527,6 @@ Kaminfegertarif – B
 
 731.1.46
 
-11. Kontrollarbeiten
-nach Zeitaufwand
-12. Reinigung mit alkalischen Hilfsmitteln
-Die Mehrkosten dürfen ungefähr 50 % der Kosten der mechanischen
-Reinigung ohne Grundtaxe nicht überschreiten. In den Kosten sind der
 zeitliche Mehraufwand, das Material und die Entsorgungskosten
 eingeschlossen.
 
