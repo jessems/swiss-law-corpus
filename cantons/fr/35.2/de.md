@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "35.2"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über internationale Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/24556/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5501"
 format: "pdf"
 ---
@@ -97,16 +97,16 @@ vorbehalten.
 Art. 7
 Zuständigkeit der Polizei (Art. 81 IRSG, 35 IRSV)
 Das Amt für Straf- und Massnahmenvollzug und Gefängnisse, der
-Kommandant der Kantonspolizei, der Chef der Sicherheitspolizei und
+Kommandant der Kantonspolizei, der Chef der Kriminalpolizei und deren
 2
 
 Internationale Rechtshilfe in Strafsachen – G
 
 35.2
 
-deren Stellverteter sind befugt, im Rahmen der Bundesgesetzgebung in
-eigenem Namen Rechtshilfegesuche zu stellen und solche Gesuche
-ausländischer Behörden zu behandeln.
+Stellverteter sind befugt, im Rahmen der Bundesgesetzgebung in eigenem
+Namen Rechtshilfegesuche zu stellen und solche Gesuche ausländischer
+Behörden zu behandeln.
 IV. Stellvertretende Strafverfolgung (Art. 85-93 IRSG)
 Art. 8
 
@@ -149,7 +149,7 @@ Internationale Rechtshilfe in Strafsachen – G
 VI. Rechtsschutz (Art. 21-26 IRSG)
 Art. 12
 Beschwerde an die Strafkammer
-Jede betroffene Person kann bei der Strafkammer Beschwerde gegen
+1 Jede betroffene Person kann bei der Strafkammer Beschwerde gegen
 Massnahmen oder Entscheide des Untersuchungsrichters oder des
 Ermittlungsrichters für Jugendliche erheben. Gegenstand der Beschwerde
 können auch Unterlassungen oder Verzögerungen seitens dieser Behörden
@@ -162,9 +162,6 @@ Unterlassung oder Verzögerung unterliegen keiner Frist.
 Auskünften aus dem Geheimbereich bewilligt, hat die Beschwerde nur
 aufschiebende Wirkung, wenn der Präsident der Strafkammerdiese
 gewährt.
-
-1
-
 Art. 13
 Berufung
 Die Exequaturentscheide können innert 30 Tagen nach dem Erlass an den
