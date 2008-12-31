@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "E 6 20.01"
-title: "Règlement sur l'exercice de la profession d'agent d'affaires"
+title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/176597/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/176598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
 
-Règlement sur l'exercice de la profession d'agent
-d'affaires
+Règlement sur l’exercice de la profession d’agent
+d’affaires
 (RPAA)
 
 E 6 20.01
@@ -19,115 +19,126 @@ Tableau historique
 du 4 septembre 1928
 (Entrée en vigueur : 6 septembre 1928)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 27 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite;
-vu l'article 8 de la loi du 2 novembre 1927 réglementant la profession d'agent d'affaires,
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 27 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite;
+vu l'article 8 de la loi réglementant la profession d'agent d'affaires, du 2 novembre 1927 (ci-après : la loi), (13)
 arrête :
 
 Chapitre I Représentation des parties en matière de poursuite pour dettes et faillites par les agents
-d'affaires
+d’affaires
 Art. 1
-1 L'agent d'affaires suit, en vertu des titres dont il est porteur, à toutes les opérations de la poursuite sans procuration littérale de son mandant.
-2 Toutefois, il peut, à la réquisition du débiteur ou exceptionnellement des offices, être tenu de justifier de son mandat; cette justification peut résulter d'une simple lettre.
+1 L’agent d’affaires suit, en vertu des titres dont il est porteur, à toutes les opérations de la poursuite sans procuration littérale de son mandant.
+2 Toutefois, il peut, à la réquisition du débiteur ou exceptionnellement des offices, être tenu de justifier de son mandat; cette justification peut résulter d’une simple lettre.
 Art. 2
-Un règlement du Conseil d'Etat fixe les émoluments que les agents d'affaires peuvent réclamer à leurs commettants pour toute représentation devant les offices. Les agents d'affaires
+Un règlement du Conseil d’Etat fixe les émoluments que les agents d’affaires peuvent réclamer à leurs commettants pour toute représentation devant les offices. Les agents d’affaires
 sont tenus de fournir à leurs clients la note détaillée et signée des émoluments et déboursés dont ils réclament le paiement, avec indication des articles du tarif.
 Art. 3 (3)
-1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d'une commission composée du président du Tribunal de première instance, qui la préside, du
-préposé à l'office des poursuites(4) et d'un agent d'affaires. Ce dernier est nommé tous les quatre (8) ans par le Conseil d'Etat; il lui est nommé un suppléant.
-2 En cas d'empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l'office des poursuites par le substitut de l'office
-des poursuites, (4) et l'agent d'affaires par son suppléant.
+1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal de première instance, qui la préside, du
+préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier est nommé tous les quatre (8) ans par le Conseil d’Etat; il lui est nommé un suppléant.
+2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
+des poursuites, (4) et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d'audience est soumis régulièrement au département des institutions. (12)
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département des institutions. (12)
 
-Chapitre II Exercice de la profession d'agent d'affaires Conditions d'admission
-Art. 4
-Toute requête en autorisation d'exercer la profession d'agent d'affaires doit être adressée au Conseil d'Etat, par lettre écrite de la main du postulant et accompagnée d'un acte de
-naissance, d'un certificat de bonne vie et moeurs et d'un curriculum vitae.
-Art. 5
+Chapitre II Exercice de la profession d’agent d’affaires Conditions d’admission
+Art. 4 (13) Délégation de compétences
+Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département des institutions (ci-après : département) est compétent pour :
+a) autoriser la représentation professionnelle en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (art. 1, lettre d, de la
+loi);
+b) recevoir et instruire les requêtes et délivrer les autorisations (art. 4 de la loi).
+Art. 5 (13) Requête
+1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
+a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
+b) un acte de naissance;
+c) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait de leur casier judiciaire étranger;
+d) un certificat de bonne vie et mœurs délivré par l'autorité compétente de son dernier domicile;
+e) une attestation délivrée par le Tribunal tutélaire certifiant qu'il a le plein exercice des droits civils;
+f) une attestation des offices compétents constatant qu'il ne tombe pas sous le coup de l'article 4, lettre g, de la loi.
+2 Si le département juge la requête recevable, le requérant doit subir avec succès un examen portant sur ses connaissances théoriques et pratiques.
+Art. 6 (13) Dispense
 Sont dispensés de l'obligation de solliciter cette autorisation :
 a) ceux qui, sans en faire profession, agissent exceptionnellement en qualité de mandataire des parties auprès des offices;
 b) ceux qui, étant domiciliés dans un autre canton, y exercent la profession d'agent d'affaires.
-Art. 6
-Si le Conseil d'Etat juge la requête recevable, le requérant doit subir avec succès un examen portant sur ses connaissances théoriques et pratiques.
-Art. 7
-1 Le cautionnement des agents d'affaires est fixé à 10 000 F. Il doit être fourni dès que l'examen prévu à l'article 6 a été subi avec succès, ainsi que dans le cas de dispense d'examen.
-2 Sur le vu de l'acte de cautionnement, le conseil décide si la garantie fournie est admissible.
-Art. 8
-1 Le cautionnement consiste soit en argent ou en valeurs acceptées par le Conseil d'Etat, soit en une hypothèque sur biens suffisants, soit en une assurance individuelle ou collective
-contractée auprès d'une compagnie reconnue en Suisse.
-2 S'il est constitué en espèces, il est productif d'un intérêt de 3%.
-Art. 9
+Art. 7 (13) Cautionnement
+1 Le cautionnement des agents d'affaires est fixé à 10 000 F. Il doit être fourni dès que l'examen prévu à l'article 5, alinéa 2, a été subi avec succès, ainsi que dans le cas de dispense
+d'examen.
+2 Le cautionnement consiste soit en argent ou en valeurs acceptées par le département, soit en une hypothèque sur biens suffisants, soit en une assurance individuelle ou collective
+contractée auprès d'une compagnie reconnue en Suisse. S'il est constitué en espèces, il est productif d'un intérêt de 3%.
+3 Sur le vu de l'acte de cautionnement, le département décide si la garantie fournie est admissible.
+Art. 8 (13) But du cautionnement
 Le cautionnement garantit la gestion de l'agent d'affaires. Si celui-ci cesse d'exercer sa profession ou en cas de décès, le cautionnement ne peut être restitué qu'après un an. Si le
 cautionnement consiste en une assurance, l'agent d'affaires doit justifier périodiquement du paiement des primes.
+Art. 9 (13) Emolument
+1 Le département perçoit un émolument de 500 F pout toute autorisation délivrée.
+2 L'émolument est réduit à 20 F s'il s'agit d'un changement d'adresse ou de qualités.
 
 Chapitre III Examen
 Art. 10
-L'examen prévu à l'article 6 est oral et écrit.
+L’examen prévu à l’article 6 est oral et écrit.
 a) Les épreuves orales portent sur :
 1° le droit civil et le droit des obligations;
 2° la procédure civile;
 3° la législation sur la poursuite pour dettes et la faillite;
 4° les éléments du droit public fédéral et cantonal.
 b) Les épreuves écrites comprennent :
-1° une composition sur un sujet en rapport avec les connaissances que doit posséder un agent d'affaires;
-2° la rédaction d'actes de poursuites.
+1° une composition sur un sujet en rapport avec les connaissances que doit posséder un agent d’affaires;
+2° la rédaction d’actes de poursuites.
 Art. 10A(11)
-1 Le maximum sur chaque branche d'épreuve est 6. L'examen est admis sans autre indication si la moyenne des chiffres atteint 4 et si le chiffre zéro n'a été donné pour aucune
+1 Le maximum sur chaque branche d’épreuve est 6. L’examen est admis sans autre indication si la moyenne des chiffres atteint 4 et si le chiffre zéro n’a été donné pour aucune
 branche.
-2 N'est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l'alinéa précédent.
+2 N’est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l’alinéa précédent.
 3 Après le troisième échec, le candidat est définitivement éliminé.
 Art. 10B(11)
-En cas d'échec, le candidat peut recourir contre le résultat de l'examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l'établissement
-arbitraire d'un fait étant assimilé à une violation du droit.
-Art. 11
-1 Une commission d'examen est nommée tous les quatre (8) ans par le Conseil d'Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de
-l'ordre judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d'affaires au moins. (2) Les préposés aux offices des
+En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
+arbitraire d’un fait étant assimilé à une violation du droit.
+
+Art. 11 Commission d’examen (13)
+1 Une commission d’examen est nommée tous les quatre (8) ans par le Conseil d’Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de
+l’ordre judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d’affaires au moins.(2) Les préposés aux offices des
 poursuites et des faillites en font partie de droit.(4)
-2 La commission est présidée par le conseiller d'Etat chargé du département des institutions (12) ou par un des membres de la commission désigné par lui. Elle siège selon les
-besoins.(7)
-Art. 12
-1 Le département des institutions (12) convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins huit jours d'avance, du jour de l'examen. (7)
-2 Un émolument de 250 F doit être versé au département des institutions (12) préalablement à tout examen. (9)
+2 La commission est présidée par le conseiller d'Etat chargé du département ou par un des membres de la commission désigné par lui. Elle siège selon les besoins. (13)
+Art. 12(13) Convocation
+1 Le département convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins 8 jours d'avance du jour de l'examen.
+2 Un émolument de 250 F doit être versé au département préalablement à tout examen.
 Art. 13
 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
+le dispenser de tout ou partie de l’examen.
 
-le dispenser de tout ou partie de l'examen.
-
-Chapitre IV Devoirs des agents d'affaires
+Chapitre IV Devoirs des agents d’affaires
 Art. 14
-Les agents d'affaires qui ne sont pas inscrits au registre du commerce doivent avoir un livre uniquement destiné à inscrire, par ordre de date, tous les titres et pièces qui leur sont remis
-pour la direction d'une poursuite, les valeurs encaissées pour le compte de leurs commettants, ainsi que leurs déboursés et émoluments.
+Les agents d’affaires qui ne sont pas inscrits au registre du commerce doivent avoir un livre uniquement destiné à inscrire, par ordre de date, tous les titres et pièces qui leur sont remis
+pour la direction d’une poursuite, les valeurs encaissées pour le compte de leurs commettants, ainsi que leurs déboursés et émoluments.
 Art. 15
-Les agents d'affaires doivent remettre à leurs commettants, si ceux-ci le demandent, un récépissé des pièces et titres qu'ils ont reçus d'eux.
+Les agents d’affaires doivent remettre à leurs commettants, si ceux-ci le demandent, un récépissé des pièces et titres qu’ils ont reçus d’eux.
 Art. 16
-Les agents d'affaires sont tenus, pendant le cours des affaires dont ils sont chargés, de rendre compte à leurs commettants et de leur représenter les titres qui leur sont confiés, chaque
-fois qu'ils en sont requis.
+Les agents d’affaires sont tenus, pendant le cours des affaires dont ils sont chargés, de rendre compte à leurs commettants et de leur représenter les titres qui leur sont confiés, chaque
+fois qu’ils en sont requis.
 Art. 17
-L'agent d'affaires auquel l'autorisation d'exercer a été retirée (art. 7 de la loi réglementant la profession d'agent d'affaires, du 2 novembre 1927) est tenu, sous peine de tous dommagesintérêts, de remettre immédiatement à ses commettants leurs titres, ainsi que les actes de poursuite.
+L’agent d’affaires auquel l’autorisation d’exercer a été retirée (art. 7 de la loi réglementant la profession d’agent d’affaires, du 2 novembre 1927) est tenu, sous peine de tous
+dommages-intérêts, de remettre immédiatement à ses commettants leurs titres, ainsi que les actes de poursuite.
 
 Chapitre V Commission de surveillance
 Art. 18
-Les agents d'affaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d'une commission de sept membres, comprenant :
+Les agents d’affaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d’une commission de sept membres, comprenant :
 a) le procureur général;
 b) le président de la Cour de justice;
 c) le président du Tribunal de première instance;
-d) deux membres nommés par les agents d'affaires;
-e) deux membres nommés par le Conseil d'Etat.
+d) deux membres nommés par les agents d’affaires;
+e) deux membres nommés par le Conseil d’Etat.
 Art. 19
-Les membres désignés sous lettres d et e de l'article précédent sont réélus tous les quatre (8) ans; il leur est nommé à chacun un suppléant.
+Les membres désignés sous lettres d et e de l’article précédent sont réélus tous les quatre (8) ans; il leur est nommé à chacun un suppléant.
 Art. 20
-Les cas de récusation des membres de la commission de surveillance sont les mêmes que ceux prévus dans la loi sur l'organisation judiciaire pour la récusation des juges.
+Les cas de récusation des membres de la commission de surveillance sont les mêmes que ceux prévus dans la loi sur l’organisation judiciaire pour la récusation des juges.
 Art. 21
-La commission siège au moins au nombre de cinq. En cas d'empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
+La commission siège au moins au nombre de cinq. En cas d’empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
 Cour de justice et du Tribunal de première instance par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
-Art. 22
-La commission de surveillance peut être convoquée par le département des institutions (12) toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de
-la commission ou par une autorité judiciaire. Ces demandes doivent être motivées.
+Art. 22(13) Convocation
+La commission de surveillance peut être convoquée par le département toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de la commission ou
+par une autorité judiciaire. Ces demandes doivent être motivées.
 Art. 23
-1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour six mois au plus (retrait temporaire de l'autorisation) ou la destitution
-(retrait définitif de l'autorisation). Aucune de ces peines ne peut être prononcée contre l'agent d'affaires qu'après l'avoir entendu ou dûment appelé et par une décision motivée.
-2 Ces peines doivent être ratifiées par le Conseil d'Etat. Celui-ci n'est pas lié par le préavis de la commission de surveillance.
+1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour six mois au plus (retrait temporaire de l’autorisation) ou la destitution
+(retrait définitif de l’autorisation). Aucune de ces peines ne peut être prononcée contre l’agent d’affaires qu’après l’avoir entendu ou dûment appelé et par une décision motivée.
+2 Ces peines doivent être ratifiées par le Conseil d’Etat. Celui-ci n’est pas lié par le préavis de la commission de surveillance.
 
 RSG
 
@@ -156,6 +167,8 @@ Entrée en vigueur
 13.03.1970
 22.12.1993
 15.03.2000
+28.02.2006
+18.12.2008
 
 25.11.1928
 03.09.1931
@@ -168,10 +181,8 @@ Entrée en vigueur
 21.03.1970
 01.01.1994
 23.03.2000
-
 28.02.2006
-
-28.02.2006
+01.01.2009
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -184,6 +195,7 @@ Modifications :
 8. n.t. : 3/1 phr. 2, 11/1 phr. 1, 19/1 phr. 1
 9. n.t. : 12/2
 10. n.t. : dénomination du département (3/4, 11/2, 12/1-2, 22)
-11. n. : 10B; n.t. : 10bis
-10A
+11. n. : 10B; n.t. : 10bis >> 10A
 12. n.t. : rectification selon 7C/1, B 2 05 (3, 11, 12, 22)
+13. n. : 11 (note);
+n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
