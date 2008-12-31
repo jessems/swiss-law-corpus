@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee"
 lang: "fr"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/101842/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/101847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -245,7 +245,8 @@ Art. 14
 Recours, procédure
 1 Les décisions prises par la direction des foyers scolaires et de l'Ecole de logopédie peuvent donner lieu
 
-à un recours administratif auprès de la Direction de la santé publique et de la prévoyance sociale.
+à un recours [Teneur du 29. 10. 2008] auprès de la Direction de la santé publique et de la prévoyance
+sociale.
 2 La procédure est définie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 
 administratives [RSB 155.21].
@@ -267,3 +268,7 @@ le chancelier: Nuspliger
 Appendice
 8.2.2006 O
 ROB 06–32; en vigueur dès le 1. 4. 2006
+Modification
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
