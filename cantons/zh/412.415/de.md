@@ -1,0 +1,127 @@
+---
+jurisdiction: "ZH"
+number: "412.415"
+title: "Übergangsordnung zum Gesetz über das Zentrum für Gehör und Sprache"
+lang: "de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/132569/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23616"
+format: "pdf"
+---
+
+Übergangsordnung – G über das Zentrum für Gehör und Sprache 412.415
+
+Übergangsordnung
+zum Gesetz über das Zentrum für Gehör und Sprache
+(vom 17. Dezember 2008)1
+Der Regierungsrat beschliesst:
+
+A. Personal
+§ 1. 1 Das Lehrpersonal im Sinne von § 11 Abs. 2 des Gesetzes Lehrpersonal
+über das Zentrum für Gehör und Sprache3 umfasst:
+a. die Lehrpersonen der Schule für Gehör und Sprache, der Teilintegrationsklassen und der integrierten Sonderschulung,
+b. die Fachlehrpersonen,
+c. die Angestellten des audiopädagogischen Dienstes Förderung und
+Frühförderung,
+d. die pädagogischen Therapeutinnen und Therapeuten.
+2 Die Beendigung des Arbeitsverhältnisses richtet sich nach den für
+das Staatspersonal geltenden Bestimmungen.
+§ 2. 1 Die Angestellten des Zentrums für Gehör und Sprache Arbeitszeit
+(Zentrum) erbringen ihre Arbeitsleistung in Form von Jahresarbeits- a. Grundsatz
+zeit gemäss §§ 116–131 der Vollzugsverordnung zum Personalgesetz
+vom 19. Mai 19992.
+2 Die Geschäftsleitung kann bei Bedarf vorübergehend Arbeitszeitleistungen anordnen, die zusätzlich zum vereinbarten Pensum zu
+erbringen sind.
+3 Die Ankündigung der zusätzlichen Arbeitszeitleistung erfolgt so
+früh als möglich, mindestens jedoch eine Woche im Voraus. Ohne die
+Einwilligung der oder des Angestellten darf die angeordnete zusätzliche Arbeitsleistung 20% des vereinbarten Pensums nicht überschreiten.
+§ 3. 1 Die Geschäftsleitung kann Bestimmungen zum Tages- b. Tagesrahmen,
+rahmen, zur Soll- und Regelarbeitszeit sowie zur Arbeit während der Soll- und Regelarbeitszeit
+unterrichtsfreien Zeit erlassen.
+2 Die persönlichen Verhältnisse der oder des Angestellten sind
+angemessen zu berücksichtigen.
+
+1. 4. 09 - 64
+
+1
+
+412.415 Übergangsordnung – G über das Zentrum für Gehör und Sprache
+Ferien
+
+§ 4. Die Ferien sind während der unterrichtsfreien Zeit zu beziehen. Die Geschäftsleitung kann Ausnahmen bewilligen.
+
+Arbeitszeitsaldo
+
+§ 5. 1 Ein positiver Arbeitszeitsaldo ist während der unterrichtsfreien Zeit auszugleichen. Die Geschäftsleitung kann Ausnahmen
+bewilligen.
+2 Ein positiver Arbeitszeitsaldo wird ohne Zuschlag vergütet, wenn
+die Kompensation nicht möglich ist.
+
+Pikettdienste
+
+§ 6. Pikettdienste werden als Arbeitszeit angerechnet. Die Anrechnung erfolgt bis längstens 0.30 Uhr. Es werden keine zusätzlichen
+Entschädigungen ausgerichtet.
+
+Zeitbuchhaltung
+
+§ 7. 1 Die Angestellten führen eine persönliche Zeitbuchhaltung
+über Art und Umfang der geleisteten Arbeit.
+2 Die Geschäftsleitung kann für bestimmte Tätigkeiten eine pauschale Anrechnung festlegen.
+
+B. Finanzen
+Finanzierung
+
+§ 8. 1 Das Zentrum wird durch Schülerpauschalen finanziert, die
+auf der Grundlage einer Plankostenrechnung (Datenblatt) ermittelt
+werden.
+2 Das Volksschulamt legt das Datenblatt fest.
+
+Zahlungsverkehr
+
+§ 9. Der Zahlungsverkehr des Zentrums wird über die Bank- und
+Postkonten der Finanzverwaltung abgewickelt. Die Staatsbuchhaltung
+richtet zu diesem Zweck ein Kontokorrentkonto ein. Das Kontokorrent wird nicht verzinst.
+
+Buchhaltung
+
+§ 10. 1 Das Zentrum führt die Rechnung und die Lohnbuchhaltung.
+2 Die Buchhaltung umfasst eine Kosten-Leistungs-Rechnung und
+eine Investitionsrechnung für die Mobilien.
+
+Fonds der
+Gehörlosenschule Zürich
+
+§ 11. 1 Das Zentrum verwaltet den Fonds der Gehörlosenschule
+Zürich.
+2 Der Zentrumsrat entscheidet über die Ausrichtung von Einzelbeiträgen über Fr. 10 000.
+3 Die Geschäftsleitung entscheidet über die Ausrichtung von Einzelbeiträgen bis Fr. 10 000.
+
+2
+
+Übergangsordnung – G über das Zentrum für Gehör und Sprache 412.415
+
+§ 12. 1 Der Zentrumsrat entscheidet über die Annahme von Zuwendungen
+Schenkungen, Erbschaften und Vermächtnissen, die mit wesentlichen
+Bedingungen oder Auflagen verbunden sind oder Fr. 100 000 übersteigen.
+2 Die Geschäftsleitung entscheidet über die Annahme der übrigen
+Zuwendungen.
+
+C. Schlussbestimmungen
+§ 13. Für die Eröffnungsbilanz 2009 werden die Bilanzposten des EröffnungsZentrums zum Wert per 31. Dezember 2008 auf das Kontokorrent- bilanz
+konto gemäss § 9 übertragen.
+§ 14. Diese Übergangsordnung tritt am 1. Januar 2009 in Kraft. Inkrafttreten
+und
+Sie gilt bis 31. Dezember 2009.
+
+Geltungsdauer
+
+1
+
+OS 64, 11; Begründung siehe ABl 2009, 43.
+LS 177.111.
+3 LS 412.41.
+2
+
+1. 4. 09 - 64
+
+3
