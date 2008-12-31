@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.153.21"
 title: "Normalarbeitsvertrag für die Landwirtschaft"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120518/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21814"
 format: "pdf"
 ---
@@ -363,7 +363,7 @@ oder er zur Entrichtung des Lohns verpflichtet, ohne dass die Arbeitnehmenden zu
 verpflichtet sind. Dies gilt insbesondere für die vereinbarte Arbeitszeit.
 Art. 27
 Zulagen
-1 Familien- und Kinderzulagen sind zusätzlich zum vereinbarten Lohn auszurichten.
+1 Familienzulagen [Fassung vom 17. 9. 2008] sind zusätzlich zum vereinbarten Lohn auszurichten.
 2 Sie dürfen weder bei der Festsetzung des Lohnes berücksichtigt noch von diesem abgezogen werden.
 
 Art. 28
@@ -648,3 +648,6 @@ ausgeübte Funktion.
 Anhang II
 24.10.2007 V
 BAG 07–130, in Kraft am 1. 1. 2008
+Änderungen
+17.9.2008 V
+über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009

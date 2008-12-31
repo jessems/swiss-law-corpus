@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.153.21"
 title: "Normalarbeitsvertrag für die Landwirtschaft"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120518/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/120526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21814"
 format: "pdf"
 ---
@@ -351,7 +351,7 @@ ultérieure. Ce principe est en particulier valable pour le temps de travail con
 Art. 27
 Allocations
 
-1 Les allocations familiales et les allocations pour enfants doivent être versées en sus du salaire convenu.
+1 Les allocations familiales [Teneur du 17. 9. 2008] doivent être versées en sus du salaire convenu.
 2 Elles ne doivent ni être prises en considération lors de la fixation du salaire, ni être déduites de celui-ci.
 
 Art. 28
@@ -632,3 +632,6 @@ exercée dans l’entreprise.
 Appendice
 24.10.2007 CT
 ROB 07–130; en vigueur dès le 1. 1. 2008
+Modification
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
