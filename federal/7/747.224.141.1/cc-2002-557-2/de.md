@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557-2"
 title: "Verordnung des UVEK vom 26. September 2002 über die Inkraftsetzung der Verordnung über die Beförderung gefährlicher Güter auf dem Rhein (ADNR)"
 short: "ADNR"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die Inkraftsetzung der Verordnung
 über die Beförderung gefährlicher Güter auf dem Rhein
 (ADNR)
-vom 26. September 2002 (Stand am 1. Januar 2008)
+vom 26. September 2002 (Stand am 1. Januar 2009)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -84,8 +84,7 @@ das Eidgenössische Starkstrominspektorat für die Nummer:
 
 –
 
-die Hauptabteilung für die Sicherheit der Kernanlagen des Bundesamtes für
-Energie für die Nummern:
+das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) für die Nummern:5
 1.2.1
 1.7.4.1
 2.2.7.4.8
@@ -135,22 +134,25 @@ Art. 3
 
 1 Für die Tätigkeit der Schweizerischen Rheinhäfen ist die jeweils geltende Gebüh-
 
-renordnung anwendbar.5
+renordnung anwendbar.6
 2 Für die Prüfungen durch die übrigen zuständigen Behörden gelten die ihre Tätig-
 
 keit betreffenden Gebührenordnungen sinngemäss.
 Art. 4
-Die Verordnung vom 15. Februar 19946 über die Beförderung gefährlicher Güter auf
+Die Verordnung vom 15. Februar 19947 über die Beförderung gefährlicher Güter auf
 dem Rhein (ADNR) wird aufgehoben, ebenfalls die sie ergänzende Anordnung
-vorübergehender Art7.
+vorübergehender Art8.
 
 5
-
 6
+
 7
+8
 
 2
 
+Fassung gemäss Anhang Ziff. 20 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Fassung gemäss Ziff. I 8 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
 Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
 2008 (AS 2007 7069).
@@ -174,7 +176,7 @@ wird, wenn auch landseitig die zu ihrer Anwendung erforderlichen Massnahmen getr
 9.3.2.25.2 g
 9.3.3.25.2 g
 
-8
+9
 
 7.2.4.15
 8.1.10
@@ -184,7 +186,7 @@ wird, wenn auch landseitig die zu ihrer Anwendung erforderlichen Massnahmen getr
 8.1.2.3 a
 8.6.4
 9.3.2.26
-9.3.3.26 .8
+9.3.3.26 .9
 
 8.1.2.3. j
 9.3.2.25.2 f letzter Satz
