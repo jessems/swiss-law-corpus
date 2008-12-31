@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.131"
 title: "Einführungsverordnung zur eidgenössischen Störfallverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104790/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20078"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ das Tiefbauamt,
 
 b
 
-das Amt für Gewässerschutz und Abfallwirtschaft,
+das Amt für Wasser und Abfall, [Fassung vom 29. 10. 2008]
 
 c
 
@@ -181,13 +181,11 @@ tierpathogene Mikroorganismen verwendet werden, [Fassung vom 22. 10. 2003]
 
 c
 
-das Amt für Gewässerschutz und Abfallwirtschaft, [Die Buchstaben c und d entsprechen den
-bisherigen Buchstaben b und c]
+das Amt für Wasser und Abfall, [Fassung vom 29. 10. 2008]
 
 d
 
-die Gebäudeversicherung des Kantons Bern, [Die Buchstaben c und d entsprechen den bisherigen
-Buchstaben b und c]
+die Gebäudeversicherung des Kantons Bern, [Entspricht dem bisherigen Buchstaben c]
 
 e
 
@@ -255,7 +253,7 @@ das Kantonale Laboratorium,
 
 b
 
-das Amt für Gewässerschutz und Abfallwirtschaft,
+das Amt für Wasser und Abfall, [Fassung vom 29. 10. 2008]
 
 c
 
@@ -304,10 +302,10 @@ sie die Meldestelle für Störfälle.
 2 Sie ist zuständig für Kontrollen von Gefahrguttransporten auf Verkehrswegen, sofern nicht der Bund
 
 zuständig ist.
-
 3 Sie kann zur Durchführung von Kontrollen auf den Strassen das Kantonale Laboratorium beiziehen.
 
 Art. 8
+
 Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003]
 1 Das Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003] sorgt für die Bereitstellung
 
@@ -316,8 +314,8 @@ der Mittel des Zivilschutzes im Hinblick auf deren Einsatz bei Störfällen.
 
 Gebäudeversicherung zuständig ist.
 Art. 9
-Amt für Gewässerschutz und Abfallwirtschaft
-1 Das Amt für Gewässerschutz und Abfallwirtschaft
+Amt für Wasser und Abfall [Fassung vom 29. 10. 2008]
+1 Das Amt für Wasser und Abfall [Fassung vom 29. 10. 2008]
 
 a
 
@@ -436,10 +434,10 @@ GS 1993/575, in Kraft am 1. 1. 1994
 über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
 29.10.1997 V
 BAG 97–95, in Kraft am 1. 1. 1998
-
 20.12.2000 V
 BAG 01–9, in Kraft am 1. 1. 2001
 28.11.2001 V
+
 BAG 02–1, in Kraft am 1. 2. 2002
 18.9.2002 V
 Feuerschutz- und Feuerwehrverordnung, BAG 02–64 (II.), in Kraft am 1. 1. 2003
@@ -453,3 +451,6 @@ BAG 03–97, in Kraft am 1. 1. 2004
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
 Kraft am 1. 1. 2006
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009
