@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 1. Januar 2008)
+vom 24. März 1995 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis, 31quater, 64 und 64bis der Bundesverfassung1,
@@ -61,8 +61,8 @@ BBl 1993 I 1369
 Alle Personenbezeichnungen des vorliegenden Gesetzes beziehen sich auf Personen
 beider Geschlechter.
 4
-Fassung gemäss Anhang Ziff. 4 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (SR 734.7).
+Fassung gemäss Anhang Ziff. 4 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2008 (SR 734.7).
 
 1
 
@@ -84,17 +84,17 @@ Handel von Elektrizität an einer Börse
 1 Der Bundesrat erlässt Bestimmungen über den Handel von Elektrizität an einer
 
 Börse.
-2 Er kann die Aufsichtsbehörde ermächtigen, im Einvernehmen mit der Elektrizitäts-
+2 Er kann die Eidgenössische Finanzmarktaufsicht (FINMA)6 ermächtigen, im Ein-
 
-kommission in Belangen von beschränkter Tragweite, namentlich in vorwiegend
-technischen Angelegenheiten, Bestimmungen zu erlassen.
+vernehmen mit der Elektrizitätskommission in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Bestimmungen zu
+erlassen.
 
 2. Abschnitt: Börsen
 Art. 3
 
 Bewilligung
 
-1 Wer eine Börse betreiben will, bedarf einer Bewilligung der Aufsichtsbehörde.
+1 Wer eine Börse betreiben will, bedarf einer Bewilligung der FINMA.7
 2 Die Bewilligung wird erteilt, wenn:
 
 a.
@@ -120,14 +120,20 @@ oder auf die Unterstellung bestimmter Börsen oder börsenähnlicher Einrichtung
 verzichten, wenn der Gesetzeszweck es rechtfertigt.
 5 Verändern sich die Bewilligungsvoraussetzungen nachträglich, so ist für die Wei-
 
-terführung der Geschäftstätigkeit die Genehmigung der Aufsichtsbehörde einzuholen.
-
+terführung der Geschäftstätigkeit die Genehmigung der FINMA einzuholen.
 5
+6
+
+7
 
 2
 
-Eingefügt durch Anhang Ziff. 4 des Stromversorgungsgesetzes vom 23. März 2007, in
-Kraft seit 1. Jan. 2008 (SR 734.7).
+Eingefügt durch Anhang Ziff. 4 des Stromversorgungsgesetzes vom 23. März 2007,
+in Kraft seit 1. Jan. 2008 (SR 734.7).
+Ausdruck gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 
 954.1
 
@@ -140,9 +146,9 @@ Selbstregulierung
 1 Die Börse gewährleistet eine eigene, ihrer Tätigkeit angemessene Betriebs-, Ver-
 
 waltungs- und Überwachungsorganisation.
-2 Sie unterbreitet ihre Reglemente und deren Änderungen der Aufsichtsbehörde zur
+2 Sie unterbreitet ihre Reglemente und deren Änderungen der FINMA zur Genehmi-
 
-Genehmigung.
+gung.
 Art. 5
 
 Organisation des Handels
@@ -169,7 +175,7 @@ Art. 6
 getätigten Transaktionen in der Weise, dass die Ausnützung der Kenntnis einer vertraulichen Tatsache, Kursmanipulationen und andere Gesetzesverletzungen aufgedeckt werden können.
 2 Bei Verdacht auf Gesetzesverletzungen oder sonstige Missstände benachrichtigt
 
-die Börse die Aufsichtsbehörde. Diese ordnet die notwendigen Untersuchungen an.
+die Börse die FINMA. Diese ordnet die notwendigen Untersuchungen an.
 Art. 7
 
 Zulassung von Effektenhändlern
@@ -195,7 +201,7 @@ Kredit
 
 3bis Es macht die Zulassung von Beteiligungspapieren und Anleihensobligationen
 davon abhängig, dass die Artikel 7 und 8 des Revisionsaufsichtsgesetzes vom
-16. Dezember 20056 eingehalten werden.7
+16. Dezember 20058 eingehalten werden.9
 4 Die Börse erteilt die Zulassung, wenn die Bedingungen des Reglements erfüllt
 
 sind.
@@ -208,7 +214,7 @@ Beschwerdeinstanz
 der Zulassung eines Effektenhändlers oder der Effektenzulassung sowie bei Ausschluss eines Effektenhändlers oder Widerruf der Effektenzulassung angerufen werden kann. Sie regelt deren Organisation und Verfahren.
 2 Die Organisationsstruktur, die Verfahrensvorschriften und die Ernennung der Mit-
 
-glieder bedürfen der Genehmigung durch die Aufsichtsbehörde.
+glieder bedürfen der Genehmigung durch die FINMA.
 3 Vorbehalten bleibt, nach Durchführung des Beschwerdeverfahrens, die Klage beim
 
 Zivilrichter.
@@ -218,9 +224,7 @@ Art. 10
 
 Bewilligung
 
-1 Wer als Effektenhändler tätig werden will, bedarf einer Bewilligung der Aufsichts-
-
-behörde.
+1 Wer als Effektenhändler tätig werden will, bedarf einer Bewilligung der FINMA.
 2 Die Bewilligung wird erteilt, wenn:
 
 a.
@@ -249,8 +253,8 @@ Höhe der Sicherheit für natürliche Personen und Personengesellschaften fest.
 legt die Bewilligungsvoraussetzungen für Effektenhändler fest, die in der
 Schweiz tätig werden wollen, hier aber weder einen Sitz noch eine Zweigniederlassung haben.
 
-6
-7
+8
+9
 
 4
 
@@ -265,22 +269,23 @@ Börsengesetz
 5 Ist ein Effektenhändler Teil einer Finanzgruppe oder eines Finanzkonglomerates,
 
 so gelten die Bewilligungsvoraussetzungen des Bankengesetzes vom 8. November
-19348 über Finanzgruppen und Finanzkonglomerate sinngemäss.9
+193410 über Finanzgruppen und Finanzkonglomerate sinngemäss.11
 6 Verändern sich die Bewilligungsvoraussetzungen nachträglich, so ist für die Wei-
 
-terführung der Geschäftstätigkeit die Genehmigung der Aufsichtsbehörde einzuholen.
-7 Der Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des Ge-
+terführung der Geschäftstätigkeit die Genehmigung der FINMA einzuholen.
+7 Der
 
-schäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
+Ausdruck Effektenhändler darf in der Firma, in der Bezeichnung des
+Geschäftszwecks oder in der Geschäftsreklame nur von natürlichen und juristischen
 Personen und Personengesellschaften verwendet werden, die eine Bewilligung der
-Aufsichtsbehörde als Effektenhändler erhalten haben.
-Art. 10bis 10
+FINMA als Effektenhändler erhalten haben.
+Art. 10bis 12
 
 Zahlungs- und Effektenabwicklungssysteme
 
-1 Die Aufsichtsbehörde kann den Betreiber eines Systems nach Artikel 19 des Natio-
+1 Die FINMA kann den Betreiber eines Systems nach Artikel 19 des National-
 
-nalbankgesetzes vom 3. Oktober 200311 dem Börsengesetz unterstellen und ihm eine
+bankgesetzes vom 3. Oktober 200313 dem Börsengesetz unterstellen und ihm eine
 Effektenhandelsbewilligung erteilen.
 2 Sie erteilt die Effektenhandelsbewilligung nur unter der Bedingung, dass sowohl
 
@@ -289,7 +294,8 @@ festgelegten erweiterten Auskunftspflichten und Mindestanforderungen dauernd
 eingehalten werden.
 3 Sie kann einen Systembetreiber von bestimmten Vorschriften des Gesetzes befrei-
 
-en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen Geschäftstätigkeit und Risikolage Rechnung zu tragen.
+en und Erleichterungen oder Verschärfungen anordnen, um seiner besonderen
+Geschäftstätigkeit und Risikolage Rechnung zu tragen.
 Art. 11
 
 Verhaltensregeln
@@ -298,12 +304,14 @@ Verhaltensregeln
 
 a.
 
-eine Informationspflicht; er weist sie insbesondere auf die mit einer bestimmten Geschäftsart verbundenen Risiken hin;
+eine Informationspflicht; er weist sie insbesondere auf die mit einer
+bestimmten Geschäftsart verbundenen Risiken hin;
 
 b.
 
 eine Sorgfaltspflicht; er stellt insbesondere sicher, dass die Aufträge seiner
-Kunden bestmöglich erfüllt werden und diese die Abwicklung seiner Geschäfte nachvollziehen können;
+Kunden bestmöglich erfüllt werden und diese die Abwicklung seiner
+Geschäfte nachvollziehen können;
 
 c.
 
@@ -313,10 +321,10 @@ eine Treuepflicht; er stellt insbesondere sicher, dass allfällige Interessenkon
 
 lichen Kenntnisse der Kunden zu berücksichtigen.
 
-8
-9
 10
 11
+12
+13
 
 SR 952.0
 Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
@@ -328,9 +336,14 @@ SR 951.11
 5
 
 954.1
-Art. 12
+Art. 11a14
 
 Kredit
+
+Verpfändungsverträge
+
+Artikel 17 des Bankengesetzes vom 8. November 193415 gilt sinngemäss.
+Art. 12
 
 Eigenmittel
 
@@ -350,8 +363,8 @@ Art. 14
 
 Konsolidierung
 
-Die Vorschriften des Bankengesetzes vom 8. November 193412 über Finanzgruppen
-und Finanzkonglomerate gelten sinngemäss.13
+Die Vorschriften des Bankengesetzes vom 8. November 193416 über Finanzgruppen
+und Finanzkonglomerate gelten sinngemäss.17
 Art. 15
 
 Journalführungs- und Meldepflichten
@@ -363,14 +376,37 @@ für die Beaufsichtigung seiner Tätigkeit erforderlich sind.
 2 Er muss die für die Transparenz des Effektenhandels erforderlichen Meldungen
 
 erstatten.
-3 Die Aufsichtsbehörde legt fest, welche Informationen wem und in welcher Form
+3 Die FINMA legt fest, welche Informationen wem und in welcher Form weiterzu-
 
-weiterzuleiten sind.
+leiten sind.
 4 Der Bundesrat kann die Meldepflicht nach Absatz 2 auch Personen und Gesell-
 
 schaften auferlegen, welche Effekten gewerbsmässig, aber ohne Beizug eines Effektenhändlers kaufen und verkaufen, wenn die Erreichung des Gesetzeszweckes dies
 verlangt. Die Gesellschaften haben die Einhaltung dieser Meldepflicht durch eine
-anerkannte Revisionsstelle prüfen zu lassen und sind der Aufsichtsbehörde zur Auskunft verpflichtet.
+zugelassene Prüfgesellschaft18 prüfen zu lassen und sind der Aufsichtsbehörde zur
+Auskunft verpflichtet.
+14
+15
+16
+17
+18
+
+6
+
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 952.0
+SR 952.0
+Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
+17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
+Ausdruck gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1). Diese Änderung wurde im ganzen Erlass
+berücksichtigt.
+
+954.1
+
+Börsengesetz
+
 Art. 16
 
 Rechnungslegung
@@ -383,101 +419,20 @@ sie der Öffentlichkeit zugänglich.
 Jahresrechnung ist nach den Vorschriften des Aktienrechtes zu erstellen,
 soweit der Bundesrat keine Abweichungen vorsieht.
 
-12
-13
+3 Der Bundesrat kann detailliertere Gliederungsvorschriften, zusätzliche Angaben im
 
-6
-
-SR 952.0
-Fassung gemäss Anhang Ziff. II 7 des Versicherungsaufsichtsgesetzes vom
-17. Dez. 2004, in Kraft seit 1. Jan. 2006 (SR 961.01).
-
-954.1
-
-Börsengesetz
-
-3 Der Bundesrat kann detailliertere Gliederungsvorschriften, zusätzliche Angaben
-
-im Anhang, die Erstellung und Veröffentlichung von Zwischenergebnissen und
--bilanzen und eine Pflicht zur Erstellung einer Konzernrechnung vorsehen.
+Anhang, die Erstellung und Veröffentlichung von Zwischenergebnissen und -bilanzen und eine Pflicht zur Erstellung einer Konzernrechnung vorsehen.
 4 Für
 
 Banken gelten die Bestimmungen des Bankengesetzes vom 8. November
-193414.
+193419.
 
-Art. 17
+Art. 1720
 
-Revision
+Prüfung
 
-1 Der Effektenhändler ist verpflichtet, seine Tätigkeit einmal jährlich durch eine
-
-anerkannte Revisionsstelle prüfen zu lassen. Diese führt auch unangemeldete
-Zwischenrevisionen durch.
-2 Er muss der Revisionsstelle Einsicht in alle Unterlagen gewähren und alle Auf-
-
-schlüsse erteilen, die sie zur Erfüllung der Prüfungspflicht benötigt.
-3 Der Effektenhändler trägt die Kosten der Revision.
-
-Art. 18
-
-Revisionsstelle
-
-1 Mit der Revision können die anerkannten Revisionsstellen für Banken sowie Treu-
-
-handgesellschaften, die von der Aufsichtsbehörde als Revisionsstellen für Effektenhändler anerkannt sind, beauftragt werden. Die Verordnung15 bestimmt die Voraussetzungen der Anerkennung.
-2 Die anerkannten Revisionsstellen dürfen nicht selber Effektenhändler sein.
-3 Die Revisionsstelle muss von der Geschäftsleitung und der Verwaltung des zu prü-
-
-fenden Effektenhändlers unabhängig sein.
-Art. 19
-
-Pflichten der Revisionsstelle
-
-1 Die
-
-Revisionsstelle prüft, ob der Effektenhändler seine gesetzlichen Pflichten
-erfüllt und die Bewilligungsvoraussetzungen sowie die internen Vorschriften einhält.
-
-2 Sie verfasst einen Bericht über das Prüfungsergebnis und stellt ihn dem geprüften
-
-Effektenhändler und der Aufsichtsbehörde zu.
-3 Die Aufsichtsbehörde erlässt Vorschriften über den Prüfungsgegenstand und den
-
-Inhalt des Revisionsberichts.
-4 Stellt die Revisionsstelle bei der jährlichen Revision oder bei Zwischenrevisionen
-
-Verletzungen gesetzlicher Vorschriften oder sonstige Missstände fest, so setzt sie
-dem Effektenhändler eine angemessene Frist zur Herstellung des ordnungsgemässen
-Zustandes mit entsprechendem Vermerk im Revisionsbericht.
-5 Sie benachrichtigt die Aufsichtsbehörde sofort, wenn:
-
-a.
-
-14
-15
-
-die Frist nach Absatz 4 nicht eingehalten wird;
-
-SR 952.0
-SR 954.11
-
-7
-
-954.1
-
-Kredit
-
-b.
-
-eine Fristansetzung als zwecklos erscheint; oder
-
-c.
-
-strafbare Handlungen oder schwere Missstände festgestellt werden.
-
-6 Die Revisionsstelle hat, ausser gegenüber der Aufsichtsbehörde, über alle bei der
-
-Prüfung bekannt gewordenen Sachverhalte das Geheimnis zu wahren.
+Die Artikel 18 und 23 des Bankengesetzes vom 8. November 193421 gelten sinngemäss.
+Art. 18 und 1922
 
 4. Abschnitt: Offenlegung von Beteiligungen
 Art. 20
@@ -492,16 +447,40 @@ der Schweiz, deren Beteiligungspapiere mindestens teilweise in der Schweiz kotie
 sind, für eigene Rechnung erwirbt oder veräussert und dadurch den Grenzwert von
 3, 5, 10, 15, 20, 25, 33⅓, 50 oder 66⅔ Prozent der Stimmrechte, ob ausübbar oder
 nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und den Börsen,
-an denen die Beteiligungspapiere kotiert sind, melden.16
+an denen die Beteiligungspapiere kotiert sind, melden.23
 
 2 Die
 
 Umwandlung von Partizipations- oder Genussscheinen in Aktien und die
 Ausübung von Wandel- oder Erwerbsrechten sind einem Erwerb gleichgestellt. Die
-Ausübung von Veräusserungsrechten ist einer Veräusserung gleichgestellt.17
+Ausübung von Veräusserungsrechten ist einer Veräusserung gleichgestellt.24
+
+19
+20
+21
+22
+23
+24
+
+SR 952.0
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 952.0
+Aufgehoben durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+
+7
+
+954.1
+
+Kredit
 
 2bis Als indirekter Erwerb gelten namentlich auch Geschäfte mit Finanzinstrumenten,
-die es wirtschaftlich ermöglichen, Beteiligungspapiere im Hinblick auf ein öffentliches Kaufangebot zu erwerben.18
+die es wirtschaftlich ermöglichen, Beteiligungspapiere im Hinblick auf ein öffentliches Kaufangebot zu erwerben.25
 3 Eine vertraglich oder auf eine andere Weise organisierte Gruppe muss die Melde-
 
 pflicht nach Absatz 1 als Gruppe erfüllen und Meldung erstatten über:
@@ -523,47 +502,49 @@ die Vertretung.
 
 4 Haben die Gesellschaft oder die Börsen Grund zur Annahme, dass ein Aktionär
 
-seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies der Aufsichtsbehörde
-mit.
-4bis Auf Verlangen der Aufsichtsbehörde, der Gesellschaft oder eines ihrer Aktionäre
-kann der Richter die Ausübung des Stimmrechts der Person, die eine Beteiligung
-unter Verletzung der Meldepflicht erwirbt oder veräussert, für die Dauer von bis zu
-fünf Jahren suspendieren. Hat die Person eine Beteiligung im Hinblick auf ein
-öffentliches Übernahmeangebot (5. Abschnitt) unter Verletzung der Meldepflicht er16
-17
-18
+seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies der FINMA mit.
+4bis Auf Verlangen der FINMA, der Gesellschaft oder eines ihrer Aktionäre kann der
 
-8
+Richter die Ausübung des Stimmrechts der Person, die eine Beteiligung unter Verletzung der Meldepflicht erwirbt oder veräussert, für die Dauer von bis zu fünf
+Jahren suspendieren. Hat die Person eine Beteiligung im Hinblick auf ein öffentliches Übernahmeangebot (5. Abschnitt) unter Verletzung der Meldepflicht erworben,
+so können die Übernahmekommission (Art. 23), die Zielgesellschaft oder einer ihrer
+Aktionäre vom Richter die Suspendierung des Stimmrechts verlangen.26
+5 Die
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
-
-954.1
-
-Börsengesetz
-
-worben, so können die Übernahmekommission (Art. 23), die Zielgesellschaft oder
-einer ihrer Aktionäre vom Richter die Suspendierung des Stimmrechts verlangen.19
-5 Die Aufsichtsbehörde erlässt Bestimmungen über den Umfang der Meldepflicht,
-
-die Behandlung von Erwerbs- und Veräusserungsrechten, die Berechnung der
-Stimmrechte sowie über die Fristen, innert welchen der Meldepflicht nachgekommen werden muss und eine Gesellschaft Veränderungen der Besitzverhältnisse nach
+FINMA erlässt Bestimmungen über den Umfang der Meldepflicht, die
+Behandlung von Erwerbs- und Veräusserungsrechten, die Berechnung der Stimmrechte sowie über die Fristen, innert welchen der Meldepflicht nachgekommen
+werden muss und eine Gesellschaft Veränderungen der Besitzverhältnisse nach
 Absatz 1 zu veröffentlichen hat. Die Übernahmekommission hat ein Antragsrecht.
-Die Aufsichtsbehörde kann für die Banken und Effektenhändler in Anlehnung an
-international anerkannte Standards Ausnahmen von der Melde- oder Veröffentlichungspflicht vorsehen.20
+Die FINMA kann für die Banken und Effektenhändler in Anlehnung an international
+anerkannte Standards Ausnahmen von der Melde- oder Veröffentlichungspflicht
+vorsehen.27
+
 6 Wer Effekten erwerben will, kann über Bestand oder Nichtbestand einer Offen-
 
-legungspflicht einen Entscheid der Aufsichtsbehörde einholen.
+legungspflicht einen Entscheid der FINMA einholen.
 Art. 21
 
 Informationspflicht der Gesellschaft
 
 Die Gesellschaft muss die ihr mitgeteilten Informationen über die Veränderungen
 bei den Stimmrechten veröffentlichen.
+
+25
+26
+27
+
+8
+
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+
+954.1
+
+Börsengesetz
 
 5. Abschnitt: Öffentliche Kaufangebote
 Art. 22
@@ -580,42 +561,25 @@ Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffen
 3 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 2 in ihre Statu-
 
 ten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionäre im Sinne von
-Artikel 706 des Obligationenrechts21 bewirkt.
+Artikel 706 des Obligationenrechts28 bewirkt.
 Art. 23
 
 Übernahmekommission
 
-1 Die Aufsichtsbehörde bestellt nach Anhörung der Börsen eine Kommission für
+1 Die FINMA bestellt nach Anhörung der Börsen eine Kommission für öffentliche
 
-öffentliche Kaufangebote (Übernahmekommission). Diese Kommission setzt sich
-aus sachverständigen Vertretern der Effektenhändler, der kotierten Gesellschaften
-und der Anleger zusammen. Organisation und Verfahren der Übernahmekommission sind der Aufsichtsbehörde zur Genehmigung zu unterbreiten.
-19
-20
-21
-
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
-SR 220
-
-9
-
-954.1
-
-Kredit
-
+Kaufangebote (Übernahmekommission). Diese Kommission setzt sich aus sachverständigen Vertretern der Effektenhändler, der kotierten Gesellschaften und der
+Anleger zusammen. Organisation und Verfahren der Übernahmekommission sind
+der FINMA zur Genehmigung zu unterbreiten.
 2 Die Bestimmungen, die nach diesem Gesetz von der Übernahmekommission erlas-
 
-sen werden, bedürfen der Genehmigung durch die Aufsichtsbehörde.
+sen werden, bedürfen der Genehmigung durch die FINMA.
 3 Die
 
 Übernahmekommission überprüft die Einhaltung der Bestimmungen über
-öffentliche Kaufangebote im Einzelfall. Sie kann von Anbietern und Zielgesellschaften alle Auskünfte und Unterlagen einfordern. Sie erlässt gegenüber den Beteiligten
-Empfehlungen und kann diese veröffentlichen.
+öffentliche Kaufangebote (Übernahmesachen) im Einzelfall.29
 
-4 Werden ihre Empfehlungen abgelehnt oder missachtet, so meldet sie dies der Aufsichtsbehörde. Diese kann eine Verfügung erlassen.
+4 Sie berichtet der FINMA einmal jährlich über ihre Tätigkeit.30
 5 Die Börsen tragen die Kosten der Übernahmekommission. Diese kann von den
 
 Anbietern und Zielgesellschaften Gebühren erheben.
@@ -630,13 +594,29 @@ Prospekt veröffentlichen.
 3 Die Pflichten des Anbieters gelten für alle, die mit ihm in gemeinsamer Absprache
 handeln.
 
+28
+29
+30
+
+SR 220
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+9
+
+954.1
+
+Kredit
+
 Art. 25
 
 Prüfung des Angebots
 
-1 Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Aufsichts-
+1 Der Anbieter muss das Angebot vor der Veröffentlichung einer von der FINMA
 
-behörde anerkannten Revisionsstelle oder einem Effektenhändler zur Prüfung unterbreiten.
+zugelassenen Prüfgesellschaft oder einem Effektenhändler zur Prüfung unterbreiten.
 2 Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmun-
 
 gen entspricht.
@@ -658,13 +638,6 @@ Angebotsfrist veröffentlichen.
 2 Werden die Bedingungen des Angebots erfüllt, so muss der Anbieter die Ange-
 
 botsfrist für diejenigen Inhaber von Aktien und anderen Beteiligungspapieren verlängern, die bisher das Angebot nicht angenommen haben.
-
-10
-
-954.1
-
-Börsengesetz
-
 Art. 28
 
 Zusätzliche Bestimmungen
@@ -685,7 +658,7 @@ die Regeln der Lauterkeit für öffentliche Kaufangebote;
 
 d.
 
-die Prüfung des Angebots durch eine Revisionsstelle oder einen Effektenhändler;
+die Prüfung des Angebots durch eine Prüfgesellschaft oder einen Effektenhändler;
 
 e.
 
@@ -694,7 +667,20 @@ und der Abänderungen des Angebots sowie die Rücktrittsfrist für den Verkäufe
 
 f.
 
-das Handeln in gemeinsamer Absprache mit Dritten.
+das Handeln in gemeinsamer Absprache mit Dritten;
+
+g.31 ihr Verfahren.
+
+31
+
+10
+
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+954.1
+
+Börsengesetz
 
 Art. 29
 
@@ -705,12 +691,14 @@ Pflichten der Zielgesellschaften
 Beteiligungspapieren einen Bericht vor, in dem er zum Angebot Stellung nimmt. Die
 von der Zielgesellschaft abgegebenen Informationen müssen wahr und vollständig
 sein. Der Verwaltungsrat der Zielgesellschaft veröffentlicht den Bericht.
-2 Er darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des Er-
+2 Er
 
-gebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der
+darf von der Veröffentlichung des Angebots bis zur Veröffentlichung des
+Ergebnisses keine Rechtsgeschäfte beschliessen, mit denen der Aktiv- oder Passivbestand der Gesellschaft in bedeutender Weise verändert würde. Beschlüsse der
 Generalversammlung unterliegen dieser Beschränkung nicht und dürfen ausgeführt
 werden unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebots
 gefasst wurden.
+
 3 Die Übernahmekommission erlässt Bestimmungen über den Bericht des Verwal-
 
 tungsrates der Zielgesellschaft und über die Massnahmen, die unzulässigerweise
@@ -734,16 +722,7 @@ Meldepflicht
 
 über eine Beteiligung von mindestens 3 Prozent der Stimmrechte, ob ausübbar oder
 nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren
-Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommis-
-
-11
-
-954.1
-
-Kredit
-
-sion und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf
-von Beteiligungspapieren dieser Gesellschaft melden.22
+Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft melden.32
 2 Eine vertraglich oder auf eine andere Weise organisierte Gruppe untersteht der
 
 Meldepflicht gemäss Absatz 1 nur als Gruppe.
@@ -757,6 +736,18 @@ Tausch angeboten werden, kauft oder verkauft, derselben Pflicht unterstellen.
 
 Beteiligungspapieren seiner Meldepflicht nicht nachgekommen ist, so teilen sie dies
 der Übernahmekommission mit.
+
+32
+
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
+(AS 2007 5291 5292; BBl 2006 2829).
+
+11
+
+954.1
+
+Kredit
+
 5 Die Übernahmekommission erlässt Bestimmungen über Form und Frist der Mel-
 
 dung und den für die Anwendung von Absatz 3 relevanten Prozentsatz.
@@ -770,9 +761,10 @@ papiere erwirbt und damit zusammen mit den Papieren, die er bereits besitzt, den
 Grenzwert von 331/3 Prozent der Stimmrechte einer Zielgesellschaft, ob ausübbar
 oder nicht, überschreitet, muss ein Angebot unterbreiten für alle kotierten Beteiligungspapiere der Gesellschaft. Die Zielgesellschaften können in ihren Statuten den
 Grenzwert bis auf 49 Prozent der Stimmrechte anheben.
-2 Die Aufsichtsbehörde kann in berechtigten Fällen Ausnahmen von der Angebots-
+2 Die
 
-pflicht gewähren, namentlich:
+Übernahmekommission kann in berechtigten Fällen Ausnahmen von der
+Angebotspflicht gewähren, namentlich:33
 a.
 
 bei der Übertragung von Stimmrechten innerhalb einer vertraglich oder auf
@@ -803,27 +795,31 @@ Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erworben werden.
 
 höchstens 25 Prozent unter dem höchsten Preis liegen, den der Anbieter in den zwölf
 letzten Monaten für Beteiligungspapiere der Zielgesellschaft bezahlt hat.
+5 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
 
-22
+sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
+6 Die FINMA erlässt Bestimmungen über die Angebotspflicht. Die Übernahme-
+
+kommission hat ein Antragsrecht.
+7 Auf Verlangen der Übernahmekommission, der Zielgesellschaft oder eines ihrer
+
+Aktionäre kann der Richter die Ausübung des Stimmrechts der Person, die die
+Angebotspflicht nicht beachtet, suspendieren.34
+
+33
+34
 
 12
 
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Dez. 2007
-(AS 2007 5291 5292; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 
 954.1
 
 Börsengesetz
 
-5 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
-
-sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
-6 Die Aufsichtsbehörde erlässt Bestimmungen über die Angebotspflicht. Die Über-
-
-nahmekommission hat ein Antragsrecht.
-7 Auf Verlangen der Aufsichtsbehörde, der Zielgesellschaft oder eines ihrer Aktio-
-
-näre kann der Richter die Ausübung des Stimmrechtes desjenigen, der die Angebotspflicht nicht beachtet, durch einstweilige Verfügung suspendieren.
 Art. 33
 
 Kraftloserklärung der restlichen Beteiligungspapiere
@@ -837,130 +833,201 @@ restlichen Aktionäre können dem Verfahren beitreten.
 2 Die Gesellschaft gibt diese Beteiligungspapiere erneut aus und übergibt sie dem
 
 Anbieter gegen Entrichtung des Angebotspreises oder Erfüllung des Austauschangebotes zugunsten der Eigentümer der für kraftlos erklärten Beteiligungspapiere.
+Art. 33a35
 
-6. Abschnitt: Aufsichtsbehörde
-Art. 34
+Aufgaben der Übernahmekommission
 
-Organisation
+Die Übernahmekommission trifft die zum Vollzug der Bestimmungen dieses
+Abschnitts und seiner Ausführungsbestimmungen notwendigen Verfügungen und
+überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften. Sie
+kann die Verfügungen veröffentlichen.
 
-Aufsichtsbehörde ist die Eidgenössische Bankenkommission (Aufsichtsbehörde).
-Ihre Organisation richtet sich nach Artikel 23 des Bankengesetzes vom 8. November
-193423.
-Art 34bis 24
+1
 
-Zusammenarbeit mit anderen Aufsichtsbehörden
-und der Schweizerischen Nationalbank
+2 Personen und Gesellschaften, die einer Meldepflicht nach Artikel 31 unterstehen,
 
-1 Die Aufsichtsbehörde ist befugt, den anderen schweizerischen Finanzmarktauf-
+sowie Personen und Gesellschaften, die nach Artikel 33b Absätze 2 und 3 Parteistellung haben können, müssen der Übernahmekommission alle Auskünfte erteilen und
+Unterlagen herausgeben, die diese zur Erfüllung ihrer Aufgabe benötigt.
+3 Erhält die Übernahmekommission Kenntnis von Verletzungen der Bestimmungen
 
-sichtsbehörden sowie der Nationalbank nicht öffentlich zugängliche Auskünfte und
-Unterlagen zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.
-2 Die Aufsichtbehörde arbeitet bei der Aufsicht über Betreiber von Zahlungs- und
+dieses Abschnitts oder von sonstigen Missständen, so sorgt sie für die Wiederherstellung des ordnungsgemässen Zustandes und für die Beseitigung der Missstände.
+4 Erhält
 
-Effektenabwicklungssystemen, die diesem Gesetz unterstehen, mit der Nationalbank
-zusammen. Sie stimmt ihre Tätigkeit mit der Nationalbank ab und hört diese an,
-bevor sie eine Verfügung erlässt.
+die Übernahmekommission Kenntnis von gemeinrechtlichen Verbrechen
+und Vergehen sowie Widerhandlungen gegen dieses Gesetz, so benachrichtigt sie
+die zuständigen Strafverfolgungsbehörden.
+Art. 33b36
 
-23
-24
+Verfahren vor der Übernahmekommission
 
-SR 952.0
-Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
-seit 1. Mai 2004 (SR 951.11).
+Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nachfolgenden Ausnahmen die Bestimmungen des Bundesgesetzes vom 20. Dezember
+196837 über das Verwaltungsverfahren.
+
+1
+
+2 Im Verfahren in Übernahmesachen haben Parteistellung:
+
+a.
+
+der Anbieter;
+
+b.
+
+Personen, die mit dem Anbieter in gemeinsamer Absprache handeln; und
+
+c.
+
+die Zielgesellschaft.
+
+3 Aktionäre mit mindestens zwei Prozent der Stimmrechte an der Zielgesellschaft,
+
+ob ausübbar oder nicht, haben ebenfalls Parteistellung, wenn sie diese bei der Übernahmekommission beanspruchen.
+35
+36
+37
+
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 172.021
 
 13
 
 954.1
-Art. 35
 
 Kredit
 
-Aufgaben
+4 Auf
 
-1 Die Aufsichtsbehörde trifft die zum Vollzug des Gesetzes und seiner Ausführungs-
+Verfahren in Übernahmesachen bei der Übernahmekommission sind die
+gesetzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
 
-bestimmungen notwendigen Verfügungen und überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften.
-2 Personen und Gesellschaften, die der Aufsicht unterstehen, müssen der Aufsichts-
+5 Die Einreichung von Rechtsschriften durch Telefax oder auf elektronische Weise
 
-behörde alle Auskünfte und Unterlagen geben, die sie zur Erfüllung ihrer Aufgabe
-verlangt. Dieser Pflicht unterstehen ausserdem:
-a.
+ist im Schriftverkehr mit der Übernahmekommission zulässig und wird für die
+Einhaltung von Fristen anerkannt.
+Art. 33c38
 
-Personen, die massgebend an einer Börse oder an einem Effektenhändler beteiligt sind;
+Beschwerdeverfahren vor der FINMA
 
-b.
+Verfügungen der Übernahmekommission können innert einer Frist von fünf Börsentagen bei der FINMA angefochten werden.
 
-Revisionsstellen;
+1
 
-c.
+2 Die Anfechtung hat schriftlich bei der FINMA zu erfolgen und ist zu begründen.
 
-Personen und Gesellschaften, die einer Meldepflicht unterstehen;
+Die Übernahmekommission leitet in diesem Fall ihre Akten der FINMA weiter.
+3 Artikel 33b ist auf das Beschwerdeverfahren bei der FINMA anwendbar.
 
-d.
+Art. 33d39
 
-Anbieter von öffentlichen Kaufangeboten;
+Beschwerdeverfahren vor dem Bundesverwaltungsgericht
 
-e.
+Gegen Entscheide der FINMA in Übernahmesachen kann nach Massgabe des
+Verwaltungsgerichtsgesetzes vom 17. Juni 200540 beim Bundesverwaltungsgericht
+Beschwerde geführt werden.
+1
 
-Zielgesellschaften.
+2 Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids
 
-3 Erhält die Aufsichtsbehörde Kenntnis von Verletzungen des Gesetzes oder von
+einzureichen. Sie hat keine aufschiebende Wirkung.
 
-sonstigen Missständen, so sorgt sie für die Wiederherstellung des ordnungsgemässen
-Zustandes und für die Beseitigung der Missstände. Sie trifft die dazu notwendigen
-Verfügungen. Sie kann:
-a.
+6. Abschnitt: Aufsicht41
+Art. 3442
+Art 34bis 43
 
-einem Effektenhändler für kurze Zeit alle Rechtsgeschäfte und Zahlungen
-sowie Zahlungen an ihn untersagen, sofern eine Gefahr für seine Gläubiger
-droht;
+Zusammenarbeit mit anderen Aufsichtsbehörden
+und der Schweizerischen Nationalbank
 
-b.
+1 Die FINMA ist befugt, den anderen schweizerischen Finanzmarktaufsichtsbehör-
 
-Personen, die als verantwortliche Mitarbeiter eines Effektenhändlers den Effektenhandel betreiben und dieses Gesetz, die Ausführungsvorschriften oder
-die betriebsinternen Vorschriften grob verletzen, die Tätigkeit im Effektenhandel dauernd oder vorübergehend verbieten.
+den sowie der Nationalbank nicht öffentlich zugängliche Auskünfte und Unterlagen
+zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.
 
-4 Wird eine vollstreckbare Verfügung der Aufsichtsbehörde nach vorausgegangener
-
-Mahnung innert der festgesetzten Frist nicht befolgt, so kann die Aufsichtsbehörde
-auf Kosten der säumigen Person oder Gesellschaft gemäss Absatz 2 die angeordnete
-Handlung selber vornehmen.
-5 Bei
-
-Widersetzlichkeit gegen vollstreckbare Verfügungen kann die Aufsichtsbehörde diese auch im Schweizerischen Handelsamtsblatt veröffentlichen oder in
-anderer Form bekanntmachen. Eine solche Massnahme ist zunächst anzudrohen.
-
-6 Erhält die Aufsichtsbehörde Kenntnis von strafbaren Handlungen, so benachrich-
-
-tigt sie unverzüglich die zuständigen Strafverfolgungsbehörden. Diese Behörden
-sind zu gegenseitiger Rechtshilfe verpflichtet.
-Art. 36
-
-Entzug der Bewilligung
-
-1 Die Aufsichtsbehörde entzieht einer Börse und einem Effektenhändler die Bewilli-
-
-gung, wenn sie die Voraussetzungen hiefür nicht mehr erfüllen oder ihre gesetzlichen Pflichten oder ihre betriebsinternen Vorschriften grob verletzen.
+38
+39
+40
+41
+42
+43
 
 14
+
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 173.32
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Aufgehoben durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. II 6 des Nationalbankgesetzes vom 3. Okt. 2003, in Kraft
+seit 1. Mai 2004 (SR 951.11).
 
 954.1
 
 Börsengesetz
 
-2 Der Entzug der Bewilligung bewirkt bei juristischen Personen sowie bei Kollektiv-
+2 Die Aufsichtbehörde arbeitet bei der Aufsicht über Betreiber von Zahlungs- und
 
-und Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im
-Handelsregister. Die Aufsichtsbehörde bezeichnet den Liquidator und überwacht
-seine Tätigkeit. Bei Effektenhändlern, welche auch dem Bankengesetz vom
-8. November 193425 unterstehen, kann die Aufsichtsbehörde auf die Auflösung
-verzichten, sofern die Bewilligung zur Geschäftstätigkeit als Bank nicht ebenfalls
-entzogen werden muss.
-Art. 36a26
+Effektenabwicklungssystemen, die diesem Gesetz unterstehen, mit der Nationalbank
+zusammen. Sie stimmt ihre Tätigkeit mit der Nationalbank ab und hört diese an,
+bevor sie eine Verfügung erlässt.
+Art. 3544
+
+Auskunftspflichten
+
+Personen, die nach Artikel 31 einer Meldepflicht unterliegen oder nach Artikel 33b
+Absätze 2 und 3 Parteistellung haben können, müssen der FINMA alle Auskünfte
+erteilen und Unterlagen herausgeben, die sie zur Erfüllung ihrer Aufgabe benötigt.
+Art. 35a45
+
+Tätigkeitsverbot
+
+Die FINMA kann Personen, die als verantwortliche Mitarbeiter eines Effektenhändlers den Effektenhandel betreiben und dieses Gesetz, die Ausführungsbestimmungen
+oder die betriebsinternen Vorschriften grob verletzen, die Tätigkeit im Effektenhandel dauernd oder vorübergehend verbieten.
+Art. 3646
+
+Folgen des Bewilligungsentzugs
+
+Entzieht die FINMA einem Effektenhändler die Bewilligung zur Geschäftstätigkeit,
+so bewirkt dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im Handelsregister. Die
+FINMA bezeichnet den Liquidator und überwacht seine Tätigkeit. Bei Effektenhändlern, welche auch dem Bankengesetz vom 8. November 193447 unterstehen,
+kann die FINMA auf die Auflösung verzichten, sofern die Bewilligung zur
+Geschäftstätigkeit als Bank nicht ebenfalls entzogen werden muss.
+Art. 36a48
 
 Anwendung der Bestimmungen über die Bankinsolvenz
 
-Die Artikel 23quater und 25–39 des Bankengesetzes vom 8. November 193427 kommen auch auf die Effektenhändler zur Anwendung.
+Die Artikel 25–39 des Bankengesetzes vom 8. November 193449 gelten sinngemäss.
+
+44
+45
+46
+47
+48
+
+49
+
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 952.0
+Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003 (AS 2004 2767; BBl 2002 8060).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 952.0
+
+15
+
+954.1
+
+Kredit
 
 7. Abschnitt: Verhältnis zum Ausland
 Art. 37
@@ -970,22 +1037,17 @@ Zulassung ausländischer Börsen und Effektenhändler
 Einer ausländischen oder von ausländischen Personen beherrschten Börse kann die
 Erteilung der Bewilligung verweigert werden, wenn die Staaten, in denen die ausländische Börse ihren Sitz hat oder die beherrschenden Personen domiziliert sind,
 den schweizerischen Börsen keinen tatsächlichen Zugang zu ihren Märkten gewähren und nicht die gleichen Wettbewerbsmöglichkeiten bieten wie inländischen Börsen. Die gleiche Regelung gilt für die Erteilung von Bewilligungen an Effektenhändler.
-Art. 3828
+Art. 3850
 
 Amtshilfe
 
-1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes ausländische Finanz-
+1 Die
 
-marktaufsichtsbehörden um Auskünfte und Unterlagen ersuchen.
+FINMA kann zur Durchsetzung dieses Gesetzes ausländische Finanzmarktaufsichtsbehörden um Auskünfte und Unterlagen ersuchen.
+
 2 Sie darf ausländischen Finanzmarktaufsichtsbehörden nicht öffentlich zugängliche
 
 Auskünfte und sachbezogene Unterlagen nur übermitteln, sofern:
-
-25
-26
-27
-28
-
 a.
 
 diese Informationen ausschliesslich zur Durchsetzung von Regulierungen
@@ -997,177 +1059,79 @@ b.
 die ersuchenden Behörden an ein Amts- oder Berufsgeheimnis gebunden
 sind, wobei Vorschriften über die Öffentlichkeit von Verfahren und die Orientierung der Öffentlichkeit über solche Verfahren vorbehalten bleiben.
 
-SR 952.0
-Eingefügt durch Ziff. II 2 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004
-(AS 2004 2767 2776; BBl 2002 8060).
-SR 952.0
-Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 197 198, BBl 2004 6747).
+3 Betreffen die von der FINMA zu übermittelnden Informationen einzelne Kundin-
 
-15
-
-954.1
-
-Kredit
-
-3 Betreffen die von der Aufsichtsbehörde zu übermittelnden Informationen einzelne
-
-Kundinnen oder Kunden von Effektenhändlern, so ist das Bundesgesetz vom 20. Dezember 196829 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4 und 5
+nen oder Kunden von Effektenhändlern, so ist das Bundesgesetz vom 20. Dezember
+196851 über das Verwaltungsverfahren unter Vorbehalt der Absätze 4 und 5
 anwendbar.
-4 Das Amtshilfeverfahren wird zügig durchgeführt. Die Aufsichtsbehörde berück-
+4 Das Amtshilfeverfahren wird zügig durchgeführt. Die FINMA berücksichtigt den
 
-sichtigt den Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informationen über Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit
-verwickelt sind, ist unzulässig.
-5 Der Entscheid der Aufsichtsbehörde über die Übermittlung der Informationen an
+Grundsatz der Verhältnismässigkeit. Die Übermittlung von Informationen über
+Personen, die offensichtlich nicht in die zu untersuchende Angelegenheit verwickelt
+sind, ist unzulässig.
+5 Der Entscheid der FINMA über die Übermittlung der Informationen an die auslän-
 
-die ausländische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem
-Kunden innert zehn Tagen beim Bundesverwaltungsgericht angefochten werden.
-Artikel 22a des Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren findet keine Anwendung.30
-6 Die Aufsichtsbehörde kann im Einvernehmen mit dem Bundesamt für Justiz zu-
+dische Finanzmarktaufsichtsbehörde kann von der Kundin oder dem Kunden innert
+zehn Tagen beim Bundesverwaltungsgericht angefochten werden. Artikel 22a des
+Bundesgesetzes vom 20. Dezember 1968 über das Verwaltungsverfahren findet
+keine Anwendung.52
 
-stimmen, dass übermittelte Informationen zu einem anderen als dem in Absatz 2
-Buchstabe a genannten Zweck an Strafbehörden weitergeleitet werden, sofern die
-Rechtshilfe in Strafsachen nicht ausgeschlossen ist. Das Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren ist anwendbar.
-Art. 38a31
-
-Grenzüberschreitende Prüfungen
-
-1 Die Aufsichtsbehörde kann zur Durchsetzung dieses Gesetzes direkte Prüfungen
-
-bei ausländischen Niederlassungen von Börsen und Effektenhändlern, für deren
-konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
-selber vornehmen oder durch Revisionsstellen vornehmen lassen.
-2 Die
-
-Aufsichtsbehörde darf ausländischen Aufsichtsbehörden über Börsen und
-Effektenhändler direkte Prüfungen bei schweizerischen Niederlassungen von ausländischen Börsen und Effektenhändlern erlauben, sofern diese Behörden:
-
-29
-30
-
-31
+50
+51
+52
 
 16
 
-a.
-
-für die konsolidierte Aufsicht der geprüften Börsen und Effektenhändler im
-Rahmen der Herkunftslandkontrolle verantwortlich sind;
-
-b.
-
-die erhaltenen Informationen ausschliesslich für die konsolidierte Aufsicht
-der Börsen und der Effektenhändler verwenden;
-
-c.
-
-an das Amts- oder Berufsgeheimnis gebunden sind; und
-
-d.
-
-die erhaltenen Informationen nicht ohne Zustimmung der schweizerischen
-Aufsichtsbehörde an zuständige Behörden und an Organe, die mit im öffentlichen Interesse liegenden Aufsichtsaufgaben betraut sind, weiterleiten. Die
-Weiterleitung von Informationen an Strafbehörden ist unzulässig, wenn die
-
+Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 197 198, BBl 2004 6747).
 SR 172.021
 Fassung gemäss Ziff. I 17 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-Eingefügt durch Anhang des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2405 2408; BBl 1998 3847).
+
+954.1
 
 Börsengesetz
 
-954.1
+6 Die FINMA kann im Einvernehmen mit dem Bundesamt für Justiz zustimmen,
+dass übermittelte Informationen zu einem anderen als dem in Absatz 2 Buchstabe a
+genannten Zweck an Strafbehörden weitergeleitet werden, sofern die Rechtshilfe in
+Strafsachen nicht ausgeschlossen ist. Das Bundesgesetz vom 20. Dezember 1968
+über das Verwaltungsverfahren ist anwendbar.
 
-Rechtshilfe in Strafsachen ausgeschlossen wäre. Die Aufsichtsbehörde entscheidet im Einvernehmen mit der zuständigen Behörde.
-3 Durch grenzüberschreitende direkte Prüfungen dürfen nur Angaben erhoben wer-
+Art. 38a53
 
-den, welche für eine konsolidierte Aufsicht über Börsen oder Effektenhändler notwendig sind. Dazu gehören in Bezug auf Effektenhändler insbesondere Angaben
-darüber, ob ein Effektenhändler konzernweit:
-a.
+Grenzüberschreitende Prüfungen
 
-angemessen organisiert ist;
-
-b.
-
-die in seiner Geschäftstätigkeit enthaltenen Risiken angemessen erfasst, begrenzt und überwacht;
-
-c.
-
-durch Personen geleitet wird und verantwortliche Mitarbeiter beschäftigt,
-welche Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
-
-d.
-
-Eigenmittel- und Risikoverteilungsvorschriften auf konsolidierter Basis erfüllt; und
-
-e.
-
-seinen Berichterstattungspflichten gegenüber den Aufsichtsbehörden korrekt
-nachkommt.
-
-4 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
+1 Soweit die ausländischen Aufsichtsbehörden über Börsen und Effektenhändler bei
 
 direkten Prüfungen in der Schweiz Informationen einsehen wollen, welche einzelne
-Kunden von Effektenhändlern betreffen, erhebt die Bankenkommission die Informationen selbst und übermittelt sie den ersuchenden Behörden. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196832. Die
-Übermittlung von Informationen über Personen, welche offensichtlich nicht in die
-zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
-5 Die Aufsichtsbehörde kann die ausländischen Aufsichtsbehörden über Börsen und
+Kunden von Effektenhändlern betreffen, erhebt die FINMA die Informationen selbst
+und übermittelt sie den ersuchenden Behörden.
+2 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 196854 über
 
-Effektenhändler bei ihren direkten Prüfungen in der Schweiz begleiten oder durch
-eine börsengesetzliche Revisionsstelle begleiten lassen. Die betroffenen Börsen und
-Effektenhändler können eine Begleitung verlangen.
-6 Als Niederlassungen im Sinne dieses Artikels gelten:
+das Verwaltungsverfahren.
+3 Die Übermittlung von Informationen über Personen, welche offensichtlich nicht in
 
-a.
+die zu untersuchende Angelegenheit verwickelt sind, ist unzulässig.
 
-Tochtergesellschaften, Zweigniederlassungen und Vertretungen von Börsen
-und Effektenhändlern;
-
-b.
-
-andere Unternehmungen, soweit ihre Tätigkeit von einer Aufsichtsbehörde
-über Börsen und Effektenhändler in die konsolidierte Aufsicht einbezogen
-wird.
-
-7 Die nach schweizerischem Recht organisierten Niederlassungen haben den auslän-
-
-dischen Aufsichtsbehörden über Börsen und Effektenhändler und der Bankenkommission die zur Durchführung der direkten Prüfungen oder der Amtshilfe durch die
-Bankenkommission notwendigen Auskünfte zu erteilen und Einsicht in ihre Bücher
-zu gewähren.
-
-32
-
-SR 172.021
-
-17
-
-954.1
-
-Kredit
-
-8. Abschnitt:33 ...
+8. Abschnitt:55 …
 Art. 39
 
-9. Abschnitt: Strafbestimmungen34
-Art. 40
-
-Geschäftsführung ohne Bewilligung
-
-Mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:
-a.
-
-ohne Bewilligung eine Börse betreibt;
-
-b.
-
-ohne Bewilligung als Effektenhändler tätig ist.
-
+9. Abschnitt: Strafbestimmungen56
+Art. 4057
 Art. 41
 
 Verletzung von Meldepflichten
 
 1 Mit Busse wird bestraft, wer vorsätzlich:
+
+53
+
+54
+55
+56
+
+57
 
 a.
 
@@ -1176,24 +1140,40 @@ seine qualifizierte Beteiligung an einer kotierten Gesellschaft nicht meldet
 
 b.
 
-als Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht meldet (Art. 31).
+als Inhaber einer qualifizierten Beteiligung an einer Zielgesellschaft den
+Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft nicht
+meldet (Art. 31).
+
+Eingefügt durch Anhang des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 172.021
+Aufgehoben durch Anhang Ziff. 146 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+Aufgehoben durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+
+17
+
+954.1
+
+Kredit
 
 2 Die Busse beträgt höchstens das Doppelte des Kauf- oder Verkaufspreises. Sie
 
 wird berechnet aufgrund der Differenz zwischen dem Anteil, über den der Meldepflichtige neu verfügt, und dem letzten von ihm gemeldeten Grenzwert.
-3 Wer vorsätzlich oder fahrlässig die ihm in Artikel 15 auferlegten Meldepflichten
+3 Wer fahrlässig handelt, wird mit Busse bis zu 1 000 000 Franken bestraft.58
+4 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
-verletzt, wird mit Busse bis zu 50 000 Franken bestraft.
-Art. 42
+lung beträgt die Busse mindestens 10 000 Franken.59
+Art. 4260
 
-Pflichtverletzung durch die Zielgesellschaft
+Pflichtverletzungen durch die Zielgesellschaft
 
-Mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:
-
-33
-34
-
-18
+1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 a.
 
@@ -1206,52 +1186,81 @@ b.
 in dieser Stellungnahme unwahre oder unvollständige Angaben macht
 (Art. 29 Abs. 1).
 
-Aufgehoben durch Anhang Ziff. 146 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
+
+lung beträgt die Busse mindestens 10 000 Franken.
+Art. 42a61
+
+Pflichtverletzungen des Effektenhändlers
+
+1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
+
+a.
+
+das Journal nach Artikel 15 nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt;
+
+b.
+
+die in Artikel 15 auferlegten Meldepflichten verletzt.
+
+2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
+
+lung beträgt die Busse mindestens 10 000 Franken.
+Art. 4362
+
+Verletzung des Berufsgeheimnisses
+
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+
+a.
+
+58
+59
+60
+61
+62
+
+18
+
+ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Börse oder eines Effektenhändlers, als
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 
 954.1
 
 Börsengesetz
 
-Art. 43
-
-Verletzung des Berufsgeheimnisses
-
-1 Mit Gefängnis oder Busse wird bestraft, wer:
-
-a.
-
-ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Börse oder eines Effektenhändlers, als Organ oder Mitarbeiter einer anerkannten Revisionsstelle anvertraut
-worden ist oder das er in seiner dienstlichen Stellung wahrgenommen hat,
-
+Organ oder Angestellter einer Prüfgesellschaft anvertraut worden ist oder
+das er in seiner dienstlichen Stellung wahrgenommen hat;
 b.
 
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
 
-2 Strafbar ist auch, wer das Berufsgeheimnis nach Beendigung des dienstlichen Ver-
+2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
+3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
-hältnisses verletzt.
-3 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
+lung beträgt die Geldstrafe mindestens 45 Tagessätze.
+4 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
 
-Zeugnispflicht und die Auskunftspflicht gegenüber einer Behörde.
-Art. 44
+oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
+5 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
 
-Strafverfolgung
+Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
+6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
 
-1 Für Widerhandlungen im Sinne der Artikel 40, 41 und 42 sind die Bestimmungen
-
-des zweiten Titels des Verwaltungsstrafrechtsgesetzes vom 22. März 197435 anwendbar.
-2 Verfolgung
-
-und Beurteilung obliegen dem Eidgenössischen Finanzdepartement
-nach den Vorschriften des Verwaltungsstrafrechts.
-
-3 Widerhandlungen gegen Artikel 43 werden von den Kantonen verfolgt und beur-
-
-teilt.
+den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches63 kommen zur
+Anwendung.
+Art. 4464
 
 10. Abschnitt: Schlussbestimmungen
 Art. 45
@@ -1263,22 +1272,26 @@ Art. 46
 
 Änderung des Strafgesetzbuches
 
-Das Strafgesetzbuch36 wird wie folgt geändert:
+Das Strafgesetzbuch65 wird wie folgt geändert:
 Art. 161bis
 
-...
+…
 Art. 47
 
 Änderung des Bankengesetzes
 
-Das Bankengesetz vom 8. November 193437 wird wie folgt geändert:
+Das Bankengesetz vom 8. November 193466 wird wie folgt geändert:
 Art. 23 Abs. 1, 2, 4, und 5
-...
-35
-36
-37
+…
 
-SR 313.0
+63
+64
+65
+66
+
+SR 311.0
+Aufgehoben durch Anhang Ziff. 16 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Gesetz.
 SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Gesetz.
 
@@ -1307,21 +1320,22 @@ Art. 49
 
 1 Bestehende Börsen haben sich innert dreier Monate nach Inkrafttreten des Gesetzes
 
-bei der Aufsichtsbehörde zu melden und ihre Reglemente einzureichen.
-2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert eines
+bei der FINMA zu melden und ihre Reglemente einzureichen.
+2 Die FINMA entscheidet über die Bewilligung grundsätzlich innert eines Jahres
 
-Jahres nach Inkrafttreten des Gesetzes.
+nach Inkrafttreten des Gesetzes.
 Art. 50
 
 Übergangsbestimmungen für Effektenhändler
 
 1 Bestehende Effektenhändler haben sich innert dreier Monate nach Inkrafttreten des
 
-Gesetzes bei der Aufsichtsbehörde zu melden und innert zweier Jahre nach Inkrafttreten den Anforderungen des Gesetzes zu genügen. Die Aufsichtsbehörde kann
-diese Frist im Einzelfall verlängern oder verkürzen, wenn besondere Verhältnisse
-vorliegen.
-2 Die Aufsichtsbehörde entscheidet über die Bewilligung grundsätzlich innert dreier
-Jahre nach Inkrafttreten des Gesetzes.
+Gesetzes bei der FINMA zu melden und innert zweier Jahre nach Inkrafttreten den
+Anforderungen des Gesetzes zu genügen. Die FINMA kann diese Frist im Einzelfall
+verlängern oder verkürzen, wenn besondere Verhältnisse vorliegen.
+2 Die FINMA entscheidet über die Bewilligung grundsätzlich innert dreier Jahre
+
+nach Inkrafttreten des Gesetzes.
 3 Wer am 31. Dezember 1992 als Ausländer oder als ausländisch beherrschte Gesell-
 
 schaft an einer Schweizer Börse zugelassen war, braucht das Erfordernis des Gegenrechts nach Artikel 37 nicht nachzuweisen.
@@ -1341,6 +1355,7 @@ als 331/3 Prozent, aber weniger als 50 Prozent der Stimmrechte einer Zielgesells
 verleihen, muss ein Angebot für alle kotierten Beteiligungspapiere der Gesellschaft
 unterbreiten, wenn er Beteiligungspapiere erwirbt und damit den Grenzwert von
 50 Prozent der Stimmrechte überschreitet.
+
 20
 
 954.1
@@ -1365,7 +1380,7 @@ binnen einer Frist von sechs Monaten ab Inkrafttreten eine Kraftloserklärung de
 restlichen Beteiligungspapiere nach Artikel 33 verlangen.
 2 Der Eigentümer der kraftlos erklärten Beteiligungspapiere hat Anspruch auf einen
 
-angemessenen Preis, der sich aufgrund eines Berichts der Revisionsstelle errechnet.
+angemessenen Preis, der sich aufgrund eines Berichts der Prüfgesellschaft errechnet.
 Art. 55
 
 Referendum und Inkrafttreten
@@ -1373,13 +1388,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199738
+Datum des Inkrafttretens: 1. Februar 199767
 Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23 Abs. 3–5, 24–27,
 29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5 und 7, 33, 35 Abs. 2 Bst. d und e,
-41 Abs. 1 Bst. a und b sowie Abs. 2, 42 und 51–54: 1. Januar 199839
+41 Abs. 1 Bst. a und b sowie Abs. 2, 42 und 51–54: 1. Januar 199868
 
-38
-39
+67
+68
 
 BRB vom 2. Dez. 1996 (AS 1997 84).
 Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044).
