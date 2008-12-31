@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordinanza del 15 ottobre 2003 concernente la guerra elettronica (OGEL)"
 short: "OGEL"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20080801-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la guerra elettronica
 510.292
 
 (OGEL)1
-del 15 ottobre 2003 (Stato 1° agosto 2008)
+del 15 ottobre 2003 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19952 (LM);
@@ -86,13 +86,13 @@ a.
 
 il Servizio informazioni strategico;
 
-b.
+b.6
 
-il Servizio di analisi e prevenzione;
+il Servizio di analisi e prevenzione (SAP);
 
 c.
 
-il Servizio informazioni militare.6
+il Servizio informazioni militare.7
 
 Art. 3
 
@@ -120,6 +120,7 @@ Compiti
 L’esplorazione radio permanente:
 
 6
+7
 
 2
 
@@ -144,13 +145,14 @@ ai mandati di esplorazione radio esistenti;
 e.
 
 può eseguire studi di fattibilità per nuovi mandati di esplorazione radio.
-
+Nuovo testo giusta il n. 18 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
 Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3217).
 
 Guerra elettronica
 
-Art. 57
+Art. 58
 
 510.292
 
@@ -165,6 +167,11 @@ oggetto di mandati di esplorazione radio.
 GE cancella le informazioni rilevate involontariamente su persone che si
 trovano in Svizzera, risultanti da comunicazioni con tali persone. Può però trasmettere al mandante tali sottoprodotti, sempre che le informazioni siano importanti per
 l’esecuzione del mandato. Essa rende anonime le informazioni prima della trasmissione, se l’esecuzione del mandato non ne è pregiudicata.
+
+3 La trasmissione di sottoprodotti conformemente al capoverso 2 è disciplinata nelle
+
+convenzioni quadro. La GE trasmette i sottoprodotti giusta l’articolo 99 capoverso 2bis LM per il tramite del SAP alle autorità di perseguimento penale della
+Confederazione. Essa disciplina tale trasmissione d’intesa con i destinatari autorizzati.9
 Art. 6
 
 Elaborazione dei dati
@@ -179,7 +186,7 @@ tificazione degli oggetti dell’esplorazione radio possono, se necessario, rima
 memorizzati presso la GE.
 3 La GE informa, in forma generale, l’Incaricato federale della protezione dei dati e
 
-della trasparenza8 sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati tecnici, inclusi i dati di collegamento, sono messi a disposizione
+della trasparenza10 sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati tecnici, inclusi i dati di collegamento, sono messi a disposizione
 dell’Archivio federale.
 4 La notifica delle collezioni di dati concernenti i risultati dell’esplorazione radio, il
 
@@ -193,6 +200,24 @@ Compiti
 1 Nell’ambito della guerra elettronica dell’esercito, l’esplorazione radio acquisisce
 
 informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento
+
+8
+9
+10
+
+Nuovo testo giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3719).
+Introdotto dal n. 18 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+3
+
+510.292
+
+Organizzazione e amministrazione
+
 di emissioni elettromagnetiche di sistemi di telecomunicazione in Svizzera e
 all’estero e le trasmette ai mandanti.
 2 Essa acquisisce le basi tecniche necessarie ed effettua le misurazioni e le prove
@@ -201,21 +226,7 @@ necessarie.
 3 Il capo dell’esercito disciplina le competenze per l’istruzione in materia di guerra
 
 elettronica.
-
-7
-8
-
-Nuovo testo giusta il n. I dell’O dell’11 ago. 2006, in vigore dal 1° ott. 2006
-(RU 2006 3719).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-3
-
-510.292
 Art. 8
-
-Organizzazione e amministrazione
 
 Esplorazione radio in occasione di impieghi per il promovimento
 della pace
@@ -261,14 +272,8 @@ Art. 11
 1 Ai fini della pianificazione e nell’ambito della vigilanza sull’utilizzazione delle
 
 frequenze, l’Ufficio federale delle comunicazioni può chiedere al DDPS l’impiego
-di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 19979 sulle telecomunicazioni.
-2 Nell’ambito delle sue possibilità tecniche e della sua disponibilità di personale, la
-
-GE può accettare mandati per l’assistenza tecnica ad altre autorità della Confederazione e dei Cantoni. La sorveglianza delle frequenze civili è svolta d’intesa con
-l’Ufficio federale delle comunicazioni. Gli impieghi e l’utilizzazione dei risultati
-dell’esplorazione radio si fondano sulle basi legali del mandante.
-
-9
+di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 199711 sulle telecomunicazioni.
+11
 
 4
 
@@ -277,6 +282,12 @@ RS 784.10
 Guerra elettronica
 
 510.292
+
+2 Nell’ambito delle sue possibilità tecniche e della sua disponibilità di personale, la
+
+GE può accettare mandati per l’assistenza tecnica ad altre autorità della Confederazione e dei Cantoni. La sorveglianza delle frequenze civili è svolta d’intesa con
+l’Ufficio federale delle comunicazioni. Gli impieghi e l’utilizzazione dei risultati
+dell’esplorazione radio si fondano sulle basi legali del mandante.
 
 Sezione 5: Sicurezza
 Art. 12
@@ -334,20 +345,19 @@ a.
 
 trasmettere raccomandazioni scritte al mandante e alla GE;
 
+5
+
+510.292
 b.
+
+Organizzazione e amministrazione
 
 chiedere al dipartimento del mandante la sospensione di mandati di esplorazione radio che non soddisfano o non soddisfano più i principi della legalità
 e della proporzionalità e presentare raccomandazioni sull’elaborazione ulteriore o sulla cancellazione dei risultati già acquisiti.
 
-5
-
-510.292
-
-Organizzazione e amministrazione
-
 4 L’ICI presenta annualmente un rapporto al capo del DDPS e al capo del DFGP. Il
 
-capo del DDPS informa il Consiglio federale.10
+capo del DDPS informa il Consiglio federale.12
 5 L’ICI
 
 garantisce la protezione delle informazioni ricevute conformemente alle
@@ -387,29 +397,27 @@ maggioranza dei membri e non ne assume la presidenza.
 2 I membri dell’ICI eseguono il loro compito personalmente e non sono vincolati da
 
 istruzioni. Prima dell’entrata in carica, sono sottoposti a un controllo di sicurezza
-ampliato con audizione, conformemente all’ordinanza del 19 dicembre 200111 sui
+ampliato con audizione, conformemente all’ordinanza del 19 dicembre 200113 sui
 controlli di sicurezza relativi alle persone.
 3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone al
 
 Consiglio federale i nominativi dei dipendenti dell’Amministrazione federale di cui
-propone la nomina nell’ICI. Il Consiglio federale nomina i membri dell’ICI per un
-periodo di quattro anni.12
 
-10
-11
 12
+13
 
 6
 
 Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
 (RU 2007 4309).
 RS 120.4
-Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
-(RU 2007 4309).
 
 Guerra elettronica
 
 510.292
+
+propone la nomina nell’ICI. Il Consiglio federale nomina i membri dell’ICI per un
+periodo di quattro anni.14
 
 Sezione 7: Costi
 Art. 19
@@ -421,7 +429,7 @@ Art. 20
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 200113 sulle misure per la salvaguardia della sicurezza
+L’ordinanza del 27 giugno 200115 sulle misure per la salvaguardia della sicurezza
 interna è modificata come segue:
 Art. 9a
 …
@@ -431,8 +439,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2003.
 
-13
+14
+15
 
+Nuovo testo giusta il n. I dell’O del 29 ago. 2007, in vigore dal 1° ott. 2007
+(RU 2007 4309).
 RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
 
 7
