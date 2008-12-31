@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les déclarations de médecin et de laboratoire1
 
 818.141.11
 
-du 13 janvier 1999 (Etat le 1er janvier 2008)
+du 13 janvier 1999 (Etat le 1er janvier 2009)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 3, al. 3, de l’ordonnance du 13 janvier 1999 sur la déclaration2,
@@ -78,7 +78,7 @@ Annexe 14
 (art. 1)
 
 Déclarations permettant d’identifier les personnes
-(état janvier 2008)
+(état janvier 2009)
 Liste des déclarations pour lesquelles les médecins et les laboratoires sont tenus de
 toujours fournir des données permettant d’identifier la personne en cause (nom et
 prénom de la personne).
@@ -103,19 +103,16 @@ botulinum-Toxin
 
 – Haemophilus influenzae
 
-– Fièvres hémorragiques virales/
-fièvre jaune
+– Fièvres hémorragiques virales/fièvre
+jaune
 
-– Virus des fièvres hémorragiques
-
-– Gonorrhée
-
-– Neisseria gonorrheae
+– Virus des fièvres hémorragiques/
+virus de la fièvre jaune
 
 – Influenza A HxNy (nouveau soustype)
 
-– Influenza A-Virus (nouveau sous-type,
-HxNy)
+– Influenza A-Virus HxNy
+(nouveau sous-type)
 
 – Maladie à méningocoques invasive
 
@@ -146,10 +143,6 @@ Sévère)
 
 – SRAS-Coronavirus
 
-– Syphilis
-
-– Treponema pallidum
-
 – Tuberculose
 
 – Complexe de Mycobacterium
@@ -159,16 +152,12 @@ tuberculosis
 
 – Francisella tularensis
 
-– Variole (Variola/Vaccinia)
-
-– Virus de la variole (Variola/Vaccinia)
-
 4
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6025).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5807).
 
 818.141.11
 
@@ -178,8 +167,12 @@ Déclaration initiale de médecin
 
 Déclaration de laboratoire
 
+– Variole (Variola/Vaccinia)
+
+– Virus de la variole (Variola/Vaccinia)
 – Legionella
 – Salmonella
+– Trichinella spiralis
 – Virus de l’hépatite A
 – Virus de l’hépatite B
 – Virus de l’hépatite C
@@ -196,8 +189,8 @@ Annexe 25
 (art. 2)
 
 Déclaration initiale du médecin
-(état janvier 2008)
-Liste des observations que les médecins travaillant dans les hôpitaux doivent déclarer de leur propre initiative aux médecins cantonaux.
+(état janvier 2009)
+Liste des observations que les médecins travaillant dans les hôpitaux doivent déclarer spontanément aux médecins cantonaux.
 Observation
 
 Critères de déclaration et compléments nécessaires
@@ -216,7 +209,8 @@ de laboratoire spécifique au microorganisme
 
 Fièvres hémorragiques
 virales: Ebola, Marburg,
-Crimée-Congo, Lassaet autres virus d’Arena
+Crimée-Congo, Lassa
+et autres virus d’Arena
 
 suspicion clinique après avis*, menant à un diagnostic
 de laboratoire spécifique au microorganisme
@@ -253,8 +247,8 @@ médecine de voyages)
 
 5
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6025).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5807).
 
 4
 
@@ -279,16 +273,20 @@ triade: 1. fièvre, 2. maux de gorge, 3. stridor inspiratoire
 (ne pas déclarer les cas de pseudo-croup)
 
 Fièvre jaune ou autres
-suspicion clinique. Indiquer le diagnostic et le pays où
-virus des fièvres hémorra- la personne a séjourné
-giques non mentionnées
-ci-dessus
-Flambées de cas
+virus des fièvres
+hémorragiques non
+mentionnées ci-dessus
 
-≥ 2 cas inattendus (pour la saison, les personnes en
-cause, etc.) ou menaçants au même endroit, même s’ils
-sont dus à des agents pathogènes non soumis à la
-déclaration
+suspicion clinique. Indiquer le diagnostic et le pays où
+la personne a séjourné
+
+Flambées de cas ou
+événement inhabituel
+
+cas de maladie ou de décès au-dessus du niveau attendu
+pour le moment et le lieu concerné et qui ne doivent pas
+être déclarées dans un délai de 24 heures ou qui ne sont
+pas soumises à la déclaration obligatoire
 
 Poliomyélite
 
@@ -334,8 +332,8 @@ diagnostic clinique
 Tuberculose
 
 début du traitement avec ≥ 3 antituberculeux différents
-ou mise en évidence par culture des mycobactéries du
-complexe M. tuberculosis (ne pas déclarer chimiothérapie préventive ou test de Mantoux positif)
+ou mise en évidence par culture des mycobactéries
+du complexe M. tuberculosis (ne pas déclarer chimiothérapie préventive ou test de Mantoux positif)
 
 5
 
@@ -347,7 +345,7 @@ Annexe 36
 (art. 3)
 
 Déclaration de laboratoire
-(état janvier 2008)
+(état janvier 2009)
 Liste des observations que les laboratoires doivent déclarer spontanément aux médecins cantonaux et à l’OFSP.
 Méthodea
 
@@ -360,13 +358,11 @@ C G A
 
 S
 
-date du prélèvement, matériel, PCR
+date du prélèvement, matériel
 
 C. botulinum
 
 C
-
-A
 
 S
 
@@ -375,11 +371,32 @@ sérologique, mise en évidence de la toxine
 (ne pas déclarer le botulisme par blessure
 ou le botulisme infantile)
 
+Influenza A HxNy
+(nouveau sous-type
+avec potentiel
+pandémique)
+
+C G A
+
+A
+
+SRAS-Corona-virus C G
+
+date du prélèvement, matériel, type;
+envoyer les échantillons à un des centres
+de référence indiqués par l’OFSP
+S
+
+date du prélèvement, matériel; aussi bien les
+résultats positifs que négatifs doivent être
+déclarés; envoyer les échantillons à un des
+centres de référence indiqués par l’OFSP
+
 Virus des fièvres
 hémorragiques:
 Ebola, Marburg,
 Crimée-Congo,
-Lassa- et autres
+Lassa et autres
 virus d’Arena
 
 C G A
@@ -388,25 +405,6 @@ S
 
 IgM ou séroconversion, mise en évidence
 du virus, date du prélèvement
-
-Influenza A HxNy
-(nouveau sous-type
-avec potentiel
-pandémique)
-
-C G A
-
-SRAS-Corona-virus C G
-
-date du prélèvement, matériel, type;
-envoyer les échantillons à un des centres de
-référence indiqués par l’OFSP
-S
-
-date du prélèvement, matériel; aussi bien les
-résultats positifs que négatifs doivent être
-déclarés; envoyer les échantillons à un des
-centres de référence indiqués par l’OFSP
 
 Virus de la variole
 (Variola/Vaccinia)
@@ -434,8 +432,8 @@ date du prélèvement, matériel
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6025).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5807).
 
 818.141.11
 
@@ -450,32 +448,34 @@ C. diphtheriae
 
 C
 
-C G
-Virus de la fièvre
-jaune ou autres virus
-des fièvres hémorragiques non mentionnées ci-dessus
-
 date du prélèvement, matériel, méthode,
 type, mise en évidence de la toxine
-S
 
-IgM ou séroconversion, mise en évidence
-du germe, date du prélèvement
+EHEC, vérotoxine
+pos.
 
-S
+C G
 
-date du prélèvement, matériel, méthode
-sérologique, résultat
+date du prélèvement, méthode, sérotype,
+type de toxine
+observations au-dessus du niveau attendu
+pour le moment et le lieu concerné et qui ne
+doivent pas être déclarées dans un délai de
+24 heures ou qui ne sont pas soumises à la
+déclaration obligatoire
 
-Flambées de casb
-
-détails: quoi, qui, combien, depuis quand?
+Flambées de cas ou
+événement inhabituel
 
 F. tularensis
 
 C G
 
 H. influenzae
+
+C
+
+L. monocytogenes
 
 C
 
@@ -487,16 +487,14 @@ V. cholerae
 
 C
 
-Virus de la poliomyélite
+S
 
-C G
-
-Virus de la rage
-
-C
-
+date du prélèvement, matériel, méthode
+sérologique, résultat
 seulement d’un site stérile; date
 du prélèvement, matériel, type
+date du prélèvement, matériel
+
 M
 
 seulement du matériel normalement stérile,
@@ -504,10 +502,28 @@ diplocoques à Gram négatif dans le liquor;
 date du prélèvement, matériel, groupe
 sérologique
 
+C G
+Virus de la fièvre
+jaune ou autres virus
+des fièvres hémorragiques non mentionnées ci-dessus
+
+S
+
+IgM ou séroconversion, mise en évidence
+du germe, date du prélèvement
+
+Virus de la poliomyélite
+
+C G
+
 S
 
 augmentation du titre > 4×, séroconversion,
 date du prélèvement
+
+Virus de la rage
+
+C
 
 Virus de la rougeole C G A S
 
@@ -527,27 +543,6 @@ C G
 
 S
 
-A déclarer dans le délai d’une semaine
-Brucella
-
-C
-
-date du prélèvement, espèce, matériel,
-résultat
-
-Campylobacter
-
-C
-
-date du prélèvement, espèce
-
-C. trachomatis
-
-C G A
-
-Uniquement des voies génitales; date
-du prélèvement, matériel, méthode
-
 7
 
 818.141.11
@@ -558,23 +553,30 @@ Méthodea
 
 Commentaire et compléments nécessaires
 
-EHEC, vérotoxine
-pos.
+A déclarer dans le délai d’une semaine
+Brucella
 
-C G
+C
 
-date du prélèvement, méthode, sérotype,
-type de toxine
+date du prélèvement, espèce, matériel,
+résultat
+
+C. trachomatis
+
+C G A
+
+Uniquement des voies génitales; date
+du prélèvement, matériel, méthode
+
+Campylobacter
+
+C
+
+date du prélèvement, espèce
 
 Legionella
 
 C
-
-L. monocytogenes
-
-C
-
-date du prélèvement, matériel
 
 M. tuberculosiscomplexe
 
@@ -590,7 +592,9 @@ C G
 
 date du prélèvement
 
-A S
+A
+
+S
 
 date du prélèvement, matériel, méthode
 sérologique, titre d’anticorps, espèce, PCR.
@@ -600,44 +604,49 @@ dépistage de l’année en cours (séparé en
 fonction de la méthode diagnostique et du
 matériel), dont le nombre de tests positifs
 
+Plasmodium
+
+date du prélèvement, espèce, méthode
+(microscopie, test rapide)
+
 Prions
 
 date du prélèvement, matériel, histologie,
 mise en évidence de PrPSc, 14-3-3 protéine
 dans le LCR en cas de suspicion de MCJ
 
-Plasmodium
+S. pneumoniae
 
-date du prélèvement, espèce, méthode
-(microscopie, test rapide)
+C
 
 Salmonella
 
 C
 
+date du prélèvement, matériel, espèce, type
+
 Shigella
 
 C
 
-S. pneumoniae
-
-C
+date du prélèvement, espèce
 
 T. pallidum
 
+Trichinella spiralis
+
 8
 
-date du prélèvement, matériel, espèce, type
-date du prélèvement, espèce
+M
 
 G
-
-M
 
 seulement du matériel normalement stérile;
 date du prélèvement, matériel, type
 
 S
+
+MS
 
 date du prélèvement, matériel, titre
 d’anticorps, méthode sérologique
@@ -645,7 +654,8 @@ d’anticorps, méthode sérologique
 test VDRL/RPR non spécifique positif seul
 ou accompagné d’un test spécifique négatif
 [TPHA/TPPA, FTA-Abs] ne doit pas être
-déclaré.
+déclaré
+date du prélèvement, matériel
 
 818.141.11
 
@@ -659,19 +669,21 @@ Commentaire et compléments nécessaires
 
 C G A S
 
-laboratoires de confirmation: selon le
+Laboratoires de confirmation: selon le
 concept de test VIH (Bull. OFSP 2006;
-no 51: 1022–1035), groupe, type. Rattraper
-des informations supplémentaires chez les
-médecins traitants avec des déclarations
-complémentaires VIH/Sida (Annexe 4).
-Laboratoires de screening: à déclarer à
-l’OFSP jusqu’au 31 janvier de l’année
-suivante: nombre total de tests de dépistage
-de l’année en cours, incluant le nombre de
-tests réactifs, dont le nombre de tests
-confirmés positifs. Statistiques séparées
-pour les tests diagnostiques (exclure les
+no 51: 1022–1035), groupe, type. Envoi des
+formulaires supplémentaires à la déclaration
+complémentaire HIV/sida aux médecins
+traitants
+Laboratoires de screening: pour chaque test
+HIV réactif: transmettre l’adresse et le
+numéro de téléphone du prescripteur au
+laboratoire de confirmation
+A déclarer à l’OFSP jusqu’au 31 janvier de
+l’année suivante: nombre total de tests de
+dépistage de l’année en cours, incluant le
+nombre de tests réactifs, dont le nombre de
+tests confirmés positifs. Statistiques séparées pour les tests diagnostiques (exclure les
 tests effectués dans le cadre du don de sang)
 et les tests effectués dans le cadre du don de
 sang
@@ -715,13 +727,11 @@ pandémiques)
 
 C G A S
 
-Virus du Nil
-occidental (VNO)
+Virus du Nil occidental (VNO)
 
 G
 
 a
-b
 
 S
 
@@ -735,9 +745,7 @@ VNO/Kunjin, informations sur le lineage
 (I ou II) si VNO
 
 C=culture/isolat, G=génome (ADN/ARN), A=antigène, E=microscopie électronique,
-M=microscopie, S=sérologie.
-≥ 2 cas inattendus (pour la saison, les personnes en cause, etc.) ou menaçants au même
-endroit, même si dus à des agents pathogènes non soumis à la déclaration.
+M=microscopie, S=méthodes sérologiques pour anticorps;.
 
 9
 
@@ -749,7 +757,7 @@ Annexe 47
 (art. 4)
 
 Déclarations complémentaires des médecins
-(état janvier 2008)
+(état janvier 2009)
 Liste des déclarations complémentaires que les médecins cantonaux demandenta.
 Après déclaration initiale
 
@@ -776,18 +784,16 @@ botulinum-Toxin
 – Fièvres hémorragiques virales/fièvre
 jaune
 
-– Virus des fièvres hémorragiques
+– Virus des fièvres hémorragiques/virus
+de la fièvre jaune
 
-– Flambées de cas (si besoin
-d’éclaircissement)
-
-– Flambées de cas (si besoin
-d’éclaircissement)
-
+– Flambées de cas ou événement
+– Flambées de cas ou événement
+inhabituel (si besoin d’éclaircissement) inhabituel (si besoin d’éclaircissement)
 – Influenza A HxNy (nouveau soustype)
 
-– Influenza A-Virus (nouveau sous-type,
-HxNy)
+– Influenza A-Virus HxNy (nouveau
+sous-type)
 
 – Maladie à méningocoques invasive
 
@@ -821,6 +827,7 @@ Sévère)
 – Variole (Variola/Vaccinia)
 
 – Virus de la variole (Variola/Vaccinia)
+– EHEC, vérotoxine pos.
 – Vibrio cholerae
 – Virus de la rubéole
 
@@ -828,8 +835,8 @@ Sévère)
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6025).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 5807).
 
 818.141.11
 
@@ -847,9 +854,9 @@ Dans le délai d’une semaine
 – Plasmodium
 – VIH/Sida (après test VIH positif et/ou
 première maladie définissant le sida
-d’après les critères européens, décès
-chez des personnes avec une infection
-au VIH ou sida)
+d’après les critères européens)
+– Décès chez des personnes avec une
+infection au VIH ou sida
 
 – Syndrome neurologique avec
 suspicion de tétanos
@@ -857,8 +864,6 @@ suspicion de tétanos
 
 – Complexe de Mycobacterium
 tuberculosis
-– Escherichia coli
-entérohémorragiques
 – Legionella
 – Neisseria gonorrheae
 – Salmonella (para)typhi
