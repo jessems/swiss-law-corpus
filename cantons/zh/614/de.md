@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "614"
 title: "Finanzkontrollgesetz"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/614-062.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/614-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22023"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,9 +44,13 @@ Finanzkontrollgesetz
 
 <sup>4</sup> Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen. Die Revisionstätigkeit bei Organisationen und Personen, die kantonale Leistungen gestützt auf das Staatsbeitragsgesetz[^3] empfangen, erfolgt in Absprache mit den für die Überwachung dieser Leistungen zuständigen Direktionen.
 
-###### § 3 Ausnahmen
+###### § 3[^5] Ausnahmen
 
-Die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die Sozialversicherungsanstalt des Kantons Zürich unterliegen nicht der Finanzaufsicht der Finanzkontrolle, die Gebäudeversicherung nur soweit, als sie im Rahmen des Staatsbeitragsgesetzes[^3] finanzielle Leistungen ausrichtet.
+<sup>1</sup> Die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich unterstehen nicht der Finanzaufsicht der Finanzkontrolle.
+
+<sup>2</sup> Die Sozialversicherungsanstalt des Kantons Zürich untersteht ihr, wo sie für den Kanton tätig ist.
+
+<sup>3</sup> Die Gebäudeversicherung untersteht ihr, wenn sie im Rahmen des Staatsbeitragsgesetzes[^3] finanzielle Leistungen ausrichtet.
 
 ###### § 4 Begleitender Ausschuss
 
@@ -58,39 +62,39 @@ Die Zürcher Kantonalbank, die Elektrizitätswerke des Kantons Zürich und die S
 - d. einer Vertretung der obersten kantonalen Gerichte,
 - e. zwei von den übrigen Mitgliedern gewählten Fachpersonen.
 
-<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 212 GVG[^5] gewählt.
+<sup>2</sup> Die Geschäftsleitung, die Finanzkommission und der Regierungsrat bezeichnen ihre Vertreterin oder ihren Vertreter, die Vertretung der obersten kantonalen Gerichte wird durch den Plenarausschuss der obersten kantonalen Gerichte gemäss § 212 GVG[^6] gewählt.
 
 <sup>3</sup> Der Ausschuss konstituiert sich selbst; er überträgt einer der beiden Fachpersonen den Vorsitz. Bei Abstimmungen stimmt die oder der Vorsitzende mit. Bei gleichgeteilten Stimmen gilt derjenige Antrag als angenommen, für den die oder der Vorsitzende gestimmt hat.
 
 <sup>4</sup> Die Geschäftsleitung des Kantonsrates regelt die Entschädigung der Mitglieder des Ausschusses und bezeichnet dessen Sekretariat.
 
-###### § 5 Leitung
+###### § 5[^5] Leitung
 
-<sup>1</sup> Die Finanzkontrolle wird von einer in Revisionsfragen ausgewiesenen Fachperson geleitet. Sie wird in der höchsten Lohnklasse für kantonale Angestellte eingereiht.
+<sup>1</sup> Als Leiterin oder Leiter der Finanzkontrolle wird eine in Revisionsfragen ausgewiesene Fachperson gewählt.
 
-<sup>2</sup> Der Regierungsrat wählt die Leiterin oder den Leiter der Finanzkontrolle nach Anhörung des Begleitenden Ausschusses auf eine Amtsdauer von sechs Jahren. Wiederwahl ist zulässig. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
+<sup>2</sup> Der Kantonsrat wählt die Leiterin oder den Leiter auf Antrag des Regierungsrates auf eine Amtsdauer von vier Jahren. Wiederwahl ist möglich.
 
-<sup>3</sup> Die Leistungen der Leiterin oder des Leiters der Finanzkontrolle werden alle zwei Jahre durch den Begleitenden Ausschuss beurteilt. Der Ausschuss entscheidet über Beförderungen. Der Entscheid ist endgültig.
+<sup>3</sup> Der Kantonsrat kann die Leiterin oder den Leiter bei schwerwiegenden Amtspflichtverletzungen oder bei fachlichem Ungenügen auf Antrag des Begleitenden Ausschusses vor Ablauf der Amtsdauer abwählen. Für diesen Beschluss ist die Mehrheit der Mitglieder des Kantonsrates erforderlich.
 
-<sup>4</sup> Der Begleitende Ausschuss kann dem Regierungsrat bei erheblicher Amtspflichtverletzung oder fachlichem Ungenügen die Abberufung der Leiterin oder des Leiters vor Ablauf der Amtsdauer beantragen. Die Abberufung bedarf der Genehmigung durch den Kantonsrat.
+<sup>4</sup> Der Lohn der Leiterin oder des Leiters entspricht dem Höchstbetrag der obersten Lohnklasse der kantonalen Angestellten.
 
 ###### § 6 Personal
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Leiterin oder den Leiter sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes und vom Kantonsrat erlassene abweichende Regelungen auf Grund der besonderen Stellung der Finanzkontrolle.
 
-<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^6]
+<sup>2</sup> Die Leiterin oder der Leiter der Finanzkontrolle ist für die Einstellungen und Beförderungen des Personals der Finanzkontrolle im Rahmen des vom Kantonsrat genehmigten Budgets zuständig. Sie oder er hat im Übrigen die personalrechtliche Stellung einer Direktionsvorsteherin oder eines Direktionsvorstehers.[^7]
 
 ###### § 7 Beizug von Sachverständigen
 
 Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
 
-###### § 8[^6] Haushaltführung
+###### § 8[^7] Haushaltführung
 
-<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^7] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Finanzkontrolle ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^8] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
-<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^7] gelten sinngemäss.
+<sup>2</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^8] gelten sinngemäss.
 
-###### § 9[^6] Controlling und Rechnungslegung
+###### § 9[^7] Controlling und Rechnungslegung
 
 Die Finanzkontrolle führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie die Rechnung.
 
@@ -98,9 +102,11 @@ Die Finanzkontrolle führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat
 
 Die Finanzkontrolle stellt den öffentlichrechtlichen Anstalten des Kantons sowie Organisationen im Sinn von § 15 Abs. 1 lit. f für ihre Aufwendungen zu marktüblichen Ansätzen Rechnung.
 
-###### § 11 Revisionsstelle
+###### § 11[^5] Revisionsstelle
 
-Der Begleitende Ausschuss beauftragt eine externe Revisionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
+<sup>1</sup> Der Begleitende Ausschuss beauftragt eine externe Revisionsstelle mit der Prüfung der Rechnung der Finanzkontrolle.
+
+<sup>2</sup> Er beauftragt die Revisionsstelle oder eine andere, fachlich geeignete Institution mit der periodischen Qualitäts- und Leistungsbeurteilung der Finanzkontrolle.
 
 ###### § 12 Geschäftsverkehr
 
@@ -118,7 +124,7 @@ Die Prüfung durch die Finanzkontrolle erfolgt nach allgemein anerkannten Revisi
 
 # III. Aufgaben
 
-###### § 15[^6] Allgemeine Aufgaben
+###### § 15[^7] Allgemeine Aufgaben
 
 <sup>1</sup> Die Finanzkontrolle ist insbesondere zuständig für:
 
@@ -155,15 +161,15 @@ Die Prüfung durch die Finanzkontrolle erfolgt nach allgemein anerkannten Revisi
 
 Die Finanzkontrolle orientiert die Finanzkommission und den Begleitenden Ausschuss sowie, soweit sie davon betroffen sind, den Regierungsrat, die obersten kantonalen Gerichte und die obersten Organe der selbstständigen öffentlichrechtlichen Anstalten semesterweise über ihre Prüftätigkeit. Die Orientierung erfolgt erst, wenn die Stellungnahmen im Sinn von § 19 Abs. 2 vorliegen oder die Frist zu ihrer Einreichung unbenutzt abgelaufen ist.
 
-###### § 19 Beanstandungen
+###### § 19[^5] Beanstandungen
 
-<sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art, festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf, innert dreier Monate einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
+<sup>1</sup> Werden unwesentliche Mängel, insbesondere Fehler formeller Art festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf, innert 60 Tagen einen schriftlichen Bericht über die Behebung der Mängel zu erstatten.
 
-<sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von drei Monaten, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
+<sup>2</sup> Werden wesentliche Mängel festgestellt, setzt die Finanzkontrolle der geprüften Stelle eine Frist von 60 Tagen, um auf dem Dienstweg schriftlich dazu Stellung zu nehmen und Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
 
 ###### § 20 Unerledigte Beanstandungen
 
-Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder erstattet sie bei wesentlichen Mängeln innert der dreimonatigen Frist keinen Bericht,
+Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden keine Massnahmen zu seiner Behebung eingeleitet oder erstattet sie bei wesentlichen Mängeln innert der 60-tägigen Frist keinen Bericht,[^5]
 
 - a. entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren, auf Antrag der Finanzkontrolle der Regierungsrat, das betroffene oberste kantonale Gericht oder das oberste Organ der betroffenen selbstständigen öffentlichrechtlichen Anstalt über die notwendigen Massnahmen,
 - b. kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungsmässigkeit oder die Rechtmässigkeit berühren, diese formell feststellen und eine Weisung erlassen.
@@ -174,7 +180,7 @@ Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden k
 
 <sup>2</sup> Für geprüfte Stellen der Verwaltung erhebt die betroffene Direktion Beschwerde beim Regierungsrat. Der Rechtsdienst der Staatskanzlei ist für die Behandlung der Beschwerden zuständig. Betrifft der Entscheid die Staatskanzlei, so wird die Beschwerde durch die Direktion der Justiz und des Innern behandelt.
 
-<sup>3</sup> Für geprüfte Stellen der Rechtspflege erhebt das betroffene oberste kantonale Gericht Beschwerde beim Plenarausschuss der Gerichte gemäss § 212 GVG[^5]. Die Beschwerde wird durch die Präsidentin oder den Präsidenten behandelt. Betrifft die Beschwerde deren oder dessen Gericht, durch die Vizepräsidentin oder den Vizepräsidenten.
+<sup>3</sup> Für geprüfte Stellen der Rechtspflege erhebt das betroffene oberste kantonale Gericht Beschwerde beim Plenarausschuss der Gerichte gemäss § 212 GVG[^6]. Die Beschwerde wird durch die Präsidentin oder den Präsidenten behandelt. Betrifft die Beschwerde deren oder dessen Gericht, durch die Vizepräsidentin oder den Vizepräsidenten.
 
 <sup>4</sup> Für geprüfte Stellen selbstständiger öffentlichrechtlicher Anstalten erhebt deren operative Gesamtleitung Beschwerde beim obersten Organ der Anstalt.
 
@@ -182,9 +188,13 @@ Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben, werden k
 
 <sup>6</sup> Beschwerdeentscheide werden den am Verfahren Beteiligten und der Finanzkommission schriftlich und begründet mitgeteilt.
 
-###### § 22 Tätigkeitsbericht
+###### § 22[^5] Tätigkeitsbericht
 
-Die Finanzkontrolle erstattet jährlich einen Tätigkeitsbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
+<sup>1</sup> Die Finanzkontrolle erstattet dem Kantonsrat und dem Regierungsrat jährlich einen Bericht über ihre Tätigkeit, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
+
+<sup>2</sup> Der Begleitende Ausschuss nimmt zuhanden der Finanzkommission des Kantonsrates und des Regierungsrates zum Bericht Stellung.
+
+<sup>3</sup> Der Bericht wird veröffentlicht.
 
 # V. Verfahren
 
@@ -202,7 +212,7 @@ Bis zur endgültigen Erledigung einer Beanstandung und solange eine Untersuchung
 
 <sup>1</sup> Beschlüsse und Verfügungen des Kantonsrates, des Regierungsrates, der Rechtspflege, der Direktionen, der Staatskanzlei und der Amtsstellen sowie der selbstständigen öffentlichrechtlichen Anstalten, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
 
-<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^8]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>2</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Direktionen und Amtsstellen, der Gerichte sowie der selbstständigen öffentlichrechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besondere Personendaten[^9]. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 
 ###### § 26 Mitwirkungspflicht
 
@@ -218,20 +228,21 @@ Mängel von wesentlicher finanzieller Bedeutung sind auf dem Dienstweg unverzüg
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^9]
-- b. Das Wahlgesetz vom 4. September 1983: . . .[^9]
-- c. Das Haftungsgesetz vom 14. September 1969: . . .[^9]
-- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^9]
-- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^9]
-- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^9]
-- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^9]
+- a. Das Staatsbeitragsgesetz vom 1. April 1990: . . .[^10]
+- b. Das Wahlgesetz vom 4. September 1983: . . .[^10]
+- c. Das Haftungsgesetz vom 14. September 1969: . . .[^10]
+- d. Das Kantonsratsgesetz vom 5. April 1981: . . .[^10]
+- e. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^10]
+- f. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^10]
+- g. Das Finanzhaushaltsgesetz vom 2. September 1979: . . .[^10]
 
 [^1]: OS 56, 465.
 [^2]: In Kraft seit 1. Juli 2001 (OS 56, 500).
 [^3]: LS 132.2.
 [^4]: LS 131.1.
-[^5]: LS 211.1.
-[^6]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^7]: LS 611.
-[^8]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^9]: Text siehe OS 56, 472 ff.
+[^5]: Fassung gemäss G vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
+[^6]: LS 211.1.
+[^7]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^8]: LS 611.
+[^9]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^10]: Text siehe OS 56, 472 ff.
