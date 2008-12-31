@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/175995/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/175997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -373,10 +373,10 @@ i) les comptes annuels des institutions dont l’administration ou la surveillan
 j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
 k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels;
 toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant :
-1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines;
-2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement;
-3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci; (21)
-4° les changements d’assiettes de voies publiques communales;
+1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines,
+2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement,
+3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21)
+4° les changements d’assiettes de voies publiques communales,
 à condition que les opérations visées sous chiffres 1°, 2°, 3° et 4° résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de
 la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
@@ -412,7 +412,8 @@ d) le projet de règlement spécial élaboré par la commune en vertu de l’art
 e) le projet de plan de site élaboré par la commune en vertu de l’article 39A, alinéas 2 et 3, de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 f) les projets de plans directeurs des chemins pour piétons et de randonnée pédestre en vertu des articles 8, alinéa 2, et 9, alinéa 1, de la loi d’application de la loi fédérale sur les
 chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998.(13)
-2 Le conseil municipal statue, sous forme de résolution, sur les plans directeurs localisés. (25)
+2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs
+localisés.(30)
 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
 a) les nominations et mutations d’officiers, de sapeurs-pompiers volontaires;
 b) la nomination des inspecteurs de bétail. (25)
@@ -560,8 +561,8 @@ h) de préaviser sur tous les objets qui ne sont pas expressément de la compét
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
-l) de conclure des baux dont la durée n’excède pas 12 ans;
 
+l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
@@ -643,8 +644,8 @@ Art. 63 Information aux communes
 2 A leur demande, les autorités communales doivent être entendues.
 Art. 64 Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
-avec motifs à l’appui.
 
+avec motifs à l’appui.
 Art. 65(17) Registres
 Le Conseil d’Etat statue par voie de règlement sur la tenue des registres communaux.
 Art. 65A(17) Archives
@@ -714,8 +715,8 @@ au plus tard.(9)
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière. (11)
 Art. 75 Approbation des comptes
-1 Le compte de fonctionnement, le compte d’investissements, le financement des investissement, le compte de variation de la fortune, le bilan et le compte rendu financier doivent être
-approuvés par le conseil municipal le 15 mai au plus tard.(9)
+1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent
+être approuvés par le conseil municipal le 15 mai au plus tard.(9)
 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
 Art. 76(9) Inscription d’office
 1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
@@ -778,17 +779,11 @@ Art. 86(15) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours au Tribunal administratif, ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause.
 2 Le Tribunal administratif peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
 Art. 86A(15) Personnel communal
-1 Sous réserve de l’alinéa 4 du présent article, le recours au Tribunal administratif est ouvert contre les décisions d’une autorité communale en matière de mesures disciplinaires prises
-envers un membre du personnel communal, de certificat de travail, de résiliation des rapports de service, de mise à la retraite anticipée et d’application de l’article 5, alinéa 1, de la loi
-fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes.
-2 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
-personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.
-3 Le statut du personnel peut étendre la possibilité de recourir à d’autres cas que ceux visés à l’alinéa 1.
-4 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges visés aux alinéas 1 et 3. Il peut déclarer définitives les décisions de cette
-instance, pour autant que cette dernière présente les caractéristiques d’un tribunal indépendant et impartial; à défaut, ses décisions sont susceptibles de recours au Tribunal
-administratif.
+1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
+personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997.(29)
+2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
-Titre VII Dispositions transitoires et finales
+Titre VII Dispositions finales et transitoires
 Art. 87 Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
 Art. 88 Entrée en vigueur
@@ -820,14 +815,6 @@ Entrée en vigueur
 13.03.1992
 01.04.1993
 01.04.1993
-
-01.01.1986
-22.04.1989
-11.08.1990
-21.07.1992
-22.05.1993
-22.05.1993
-
 29.04.1993
 28.04.1994
 14.05.1998
@@ -841,6 +828,12 @@ Entrée en vigueur
 01.12.2000
 22.03.2001
 
+01.01.1986
+22.04.1989
+11.08.1990
+21.07.1992
+22.05.1993
+22.05.1993
 26.06.1993
 25.06.1994
 11.07.1998
@@ -868,17 +861,17 @@ Entrée en vigueur
 
 26.04.2002
 29.11.2002
-
-01.03.2002
-25.01.2003
-
 02.05.2003
 28.02.2006
 24.01.2008
+18.09.2008
 
+01.03.2002
+25.01.2003
 20.09.2003
 28.02.2006
 01.07.2008
+01.01.2009
 
 Modifications :
 1. n.t. : 86/2
@@ -886,8 +879,7 @@ Modifications :
 3. n.t. : 30/1p, 30/1r
 4. n.t. : 71
 5. n. : 30/1y, 36A-36G; n.t. : 29/2
-6. n. : (d. : 77/2
-77/4) 77/2-3; n.t. : 73/1
+6. n. : (d. : 77/2 >> 77/4) 77/2-3; n.t. : 73/1
 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2
 8. n.t. : dénomination du département (48/d, 49/1)
 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4
@@ -899,23 +891,19 @@ Modifications :
 15. n. : 86A; n.t. : 85-86
 16. n.t. : 30/1r, 48/w
 17. n. : 65A; n.t. : 65
-18. n. : 30/2, (d. : 48/w
+18. n. : 30/2, (d. : 48/w >> 48/x) 48/w;
 n.t. : 48/v
 19. n.t. : 47/1
 20. n.t. : 10/2
 21. n.t. : 30/1k 3°
 22. n. : 30/3, chap. VA, 37A
-23. n. : 10/4, 25/5, (d. : 30/3
+23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y;
 n.t. : 8/2, 18, 29/2;
 a. : 27
 24. n. : 10/5; n.t. : 25 (note), 25/5
-
-48/x) 48/w;
-
-30/4) 30/3, 48/y;
-
-25. n. : (d. : 30A/2
-30A/3) 30A/2
+25. n. : (d. : 30A/2 >> 30A/3) 30A/2
 26. a. : 30/4, chap. VA du titre II, 37A
 27. n.t. : rectification selon 7C/1, B 2 05 (49)
 28. n.t. : 23
+29. n. : (d. : 86A/2 >> 86A/1) 86A/2;
+a. : 86A/1, 86A/3, 86A/4
