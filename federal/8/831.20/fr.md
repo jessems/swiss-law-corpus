@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/827_857_845"
 title: "Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)"
 short: "LAI"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/827_857_845/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-827_857_845-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-invalidité
 831.20
 
 (LAI)1
-du 19 juin 1959 (Etat le 1er août 2008)
+du 19 juin 1959 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution2,3
@@ -203,8 +203,8 @@ e.
 l’assureur d’indemnités journalières en cas de maladie au sens de l’art. 12 de
 la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)24;
 
-Actuellement 62 fr. (art. 6 de l’O 07 du 22 sept. 2006 – RS 831.108).
-Actuellement 124 fr. (art. 6 de l’O 07 du 22 sept. 2006 – RS 831.108).
+Actuellement 64 fr. (art. 6 de l’O 09 du 26 sept. 2008 – RS 831.108).
+Actuellement 128 fr. (art. 6 de l’O 09 du 26 sept. 2008 – RS 831.108).
 Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2677 2681; FF 1999 4601).
 RS 830.1
@@ -627,7 +627,7 @@ b.61 des mesures d’ordre professionnel (orientation professionnelle, formation
 professionnelle initiale, reclassement, placement, aide en capital);
 c.
 
-...62
+…62
 
 d.
 
@@ -635,9 +635,9 @@ l’octroi de moyens auxiliaires;
 
 e.
 
-...63
+…63
 
-4 ...64
+4 …64
 
 57
 58
@@ -1108,7 +1108,7 @@ Introduit par le ch. I de la LF du 6 oct. 2006 (5e révision AI), en vigueur dep
 
 Assurance-invalidité
 
-IV. ...96
+IV. …96
 Art. 1997
 Art. 2098
 
@@ -1328,7 +1328,7 @@ gain assuré journalier fixé dans la loi du 20 mars 1981 sur l’assurance-acci
 journalière est réduite lorsqu’elle dépasse le revenu déterminant,
 allocation pour enfant et allocation de formation légales comprises.123
 
-3 ...124
+3 …124
 4 Si l’assuré avait droit jusqu’à sa réadaptation à une indemnité journalière en vertu
 
 de la loi du 20 mars 1981 sur l’assurance-accidents, l’indemnité journalière y est au
@@ -1510,7 +1510,7 @@ depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
 
 Assurance-invalidité
 
-2 ...136
+2 …136
 3 En l’absence de convention, le Conseil fédéral peut fixer par arrêté les montants
 
 maximums des frais des mesures de réadaptation qui sont remboursés à l’assuré.
@@ -1682,7 +1682,7 @@ Rente pour enfant
 
 une rente pour chacun des enfants qui, au décès de ces personnes, auraient droit à la
 rente d’orphelin de l’assurance-vieillesse et survivants.
-2 ...152
+2 …152
 3 Les enfants recueillis après la survenance de l’invalidité n’ont pas droit à la rente,
 
 sauf s’il s’agit des enfants de l’autre conjoint.153
@@ -1737,7 +1737,7 @@ Bénéficiaires et mode de calcul
 compte trois années au moins de cotisations.156
 2 Les dispositions de la LAVS157 sont applicables par analogie au calcul des rentes
 ordinaires. Le Conseil fédéral peut édicter des dispositions complémentaires.158
-3 ...159
+3 …159
 4 Les
 
 cotisations payées à l’assurance-vieillesse et survivants avant l’entrée en
@@ -1830,7 +1830,7 @@ Bénéficiaires
 1 Le droit des ressortissants suisses aux rentes extraordinaires est déterminé par les
 
 dispositions de la LAVS174.175
-2 ...176
+2 …176
 
 164
 165
@@ -1893,7 +1893,7 @@ versées par l’AVS.180
 révolus, s’élèvent à 1331/3 % du montant minimum de la rente ordinaire complète
 qui leur correspond.181
 
-IV. ...
+IV. …
 Art. 41182
 
 E. Allocation pour impotent183
@@ -2606,7 +2606,6 @@ c.
 médicaux régionaux. Il définit notamment les critères visant à garantir l’efficacité, la
 qualité et l’uniformité de l’exécution des tâches énumérées aux art. 57 et 59, al. 2bis,
 et en contrôle le respect.
-
 Art. 65257
 
 Commission fédérale de l’AVS/AI
@@ -2956,8 +2955,12 @@ Dispositions pénales
 Les art. 87 à 91 de la LAVS287 sont applicables aux personnes qui violent les dispositions de la présente loi d’une manière qualifiée dans les articles précités.
 
 Deuxième partie. L’encouragement de l’aide aux invalides
-I. ...
+I. …
 Art. 71288
+
+II. Les subventions aux institutions
+Art. 72289
+Art. 73290
 
 283
 284
@@ -2966,6 +2969,8 @@ Art. 71288
 
 287
 288
+289
+290
 
 42
 
@@ -2981,14 +2986,16 @@ FF 2007 5789).
 RS 831.10
 Abrogé par le ch. I de la LF du 22 mars 1991 (3e révision de l’AI) (RO 1991 2377;
 FF 1988 II 1293).
+Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
+Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641). Voir aussi les disp. trans. mod.
+6 oct. 2006, à la fin du présent texte.
 
 831.20
 
 LAI
 
-II. Les subventions aux institutions
-Art. 72289
-Art. 73290
 Art. 74
 
 Organisations d’aide aux invalides291
@@ -3011,7 +3018,7 @@ favoriser et développer l’habileté des invalides en organisant des cours sp�
 
 d.
 
-...293
+…293
 
 2 Les
 
@@ -3028,8 +3035,8 @@ obligations. L’office règle le calcul des subventions et les conditions d’o
 2 Les subventions de l’assurance ne sont allouées que dans la mesure où les dépenses
 prévues à l’art. 74 ne sont pas l’objet de subventions accordées en vertu d’autres lois
 fédérales.297
-289
-290
+
+Art. 75bis 298
 
 291
 
@@ -3041,12 +3048,10 @@ fédérales.297
 295
 
 296
+297
 
-Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
-Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
-1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641). Voir aussi les disp. trans. mod. 6 oct.
-2006, à la fin du présent texte.
+298
+
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
@@ -3062,6 +3067,12 @@ financière et de la répartition des tâches entre la Confédération et les ca
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003 (4e révision AI), en vigueur
 depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
+Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
+en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1). Abrogé par le ch. 108 de l’annexe à la loi du 17 juin 2005
+sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 43
 
@@ -3069,9 +3080,7 @@ depuis le 1er janv. 2004 (RO 2003 3837 3852; FF 2001 3045).
 
 Assurance-invalidité
 
-Art. 75bis 298
-
-III. ...
+III. …
 Art. 76299
 
 Troisième partie. Le financement
@@ -3092,9 +3101,15 @@ c.302 les intérêts du fonds de compensation;
 d.303 les recettes provenant des actions récursoires contre le tiers responsable.
 2 L’allocation pour impotent est financée exclusivement par la Confédération.304
 
-297
+Art. 78
 
-298
+Contribution de la Confédération305
+
+1 La contribution de la Confédération s’élève à 37,7 % des dépenses annuelles de
+
+l’assurance; la contribution à l’allocation pour impotent visée à l’art. 77, al. 2, en est
+déduite.306
+2 L’art. 104 LAVS307 est applicable par analogie.
 
 299
 300
@@ -3104,14 +3119,14 @@ d.303 les recettes provenant des actions récursoires contre le tiers responsabl
 303
 304
 
+305
+
+306
+
+307
+
 44
 
-Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
-en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1). Abrogé par le ch. 108 de l’annexe à la loi du 17 juin 2005
-sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. 1 de l’annexe à la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
@@ -3126,20 +3141,19 @@ Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 Nouvelle teneur selon le ch. II 25 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT),
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
+disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
+Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
+disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
+RS 831.10
 
 831.20
 
 LAI
-
-Art. 78
-
-Contribution de la Confédération305
-
-1 La contribution de la Confédération s’élève à 37,7 % des dépenses annuelles de
-
-l’assurance; la contribution à l’allocation pour impotent visée à l’art. 77, al. 2, en est
-déduite.306
-2 L’art. 104 LAVS307 est applicable par analogie.
 
 Art. 78bis308
 Art. 79
@@ -3161,11 +3175,14 @@ Surveillance de l’équilibre financier
 Les dispositions de la LAVS314 relatives à la surveillance de l’équilibre financier
 sont applicables par analogie.
 
-305
+Quatrième partie.315 Relation avec le droit européen
+Art. 80a316
+1 Sont
 
-306
+également applicables aux personnes visées à l’art. 2 du règlement
+no 1408/71317 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
 
-307
 308
 
 309
@@ -3175,16 +3192,12 @@ sont applicables par analogie.
 312
 313
 314
+315
 
-Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
-disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
-Nouvelle teneur selon le ch. I 5 de la LF du 22 juin 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5953 5955; FF 2007 597). Voir aussi les
-disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
-RS 831.10
+316
+
+317
+
 Introduit par le ch. I 2 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986
 (RO 1985 2002; FF 1981 III 705). Abrogé par le ch. II 25 de la LF du 6 oct. 2006 sur la
 réforme de la péréquation financière et de la répartition des tâches entre la Confédération
@@ -3198,21 +3211,27 @@ Voir aussi les disp. trans. mod. 6 oct. 2006, à la fin du présent texte.
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1986, en vigueur depuis le 1er janv. 1988
 (RO 1987 447 455; FF 1985 I 21).
 RS 831.10
+Introduite par le ch. I 5 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
+la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon l’art. 2 ch. 7 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
+nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
 
 45
 
 831.20
+a.
 
 Assurance-invalidité
-
-Quatrième partie.315 Relation avec le droit européen
-Art. 80a316
-1 Sont
-
-également applicables aux personnes visées à l’art. 2 du règlement
-no 1408/71317 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
-tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
@@ -3231,11 +3250,12 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-315
-
-316
-
-317
+Cinquième partie.323 Dispositions finales et transitoires
+Art. 81324
+Art. 82325
+Art. 83
+1 …326
+2 …327
 
 318
 319
@@ -3243,23 +3263,14 @@ Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
 321
 322
+323
+324
+325
+326
+327
 
 46
 
-Introduite par le ch. I 5 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
-la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon l’art. 2 ch. 7 de l’AF du 17 déc. 2004 portant approbation et mise
-en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
-la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux
-nouveaux Etats membres de la CE et portant approbation de la révision des mesures
-d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
-1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
-Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
-membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
-version en vigueur selon l’accord sur la libre circulation des personnes
-(RS 0.831.109.268.1) et la Convention AELE révisée.
 RS 0.142.112.681
 RO 2006 995
 Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
@@ -3270,17 +3281,17 @@ vigueur selon l’accord sur la libre circulation des personnes
 (RS 0.831.109.268.11) et la Convention AELE révisée.
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 0.632.31
+Anciennement Quatrième partie.
+Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
+assurances sociales (RS 830.1).
+Abrogé par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. 14 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 
 831.20
 
 LAI
-
-Cinquième partie.323 Dispositions finales et transitoires
-Art. 81324
-Art. 82325
-Art. 83
-1 ...326
-2 ...327
 
 Art. 84328
 Art. 85
@@ -3291,7 +3302,7 @@ Disposition transitoire
 
 eux aussi, aux prestations. L’invalidité sera réputée survenue au moment de l’entrée
 en vigueur de la loi.
-2 et 3 ...329
+2 et 3 …329
 
 Art. 86
 
@@ -3306,24 +3317,12 @@ d’édicter de telles dispositions.330
 Date de l’entrée en vigueur: 1er janvier 1960331
 Art. 27, al. 1 et 2, 53 à 59, 60, al. 2, 64, 66, 67, al. 1, 81, 84: 15 octobre 1959332
 
-323
-324
-325
-326
-327
 328
 329
 330
 331
 332
 
-Anciennement Quatrième partie.
-Abrogé par le ch. 8 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
-Abrogé par le ch. II 40 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-Abrogé par le ch. 14 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
 Abrogé par le ch. II 410 de la LF du 15 déc. 1989 relative à l’approbation d’actes
 législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
 Abrogé par le ch. I de la LF du 9 oct. 1986 (RO 1987 447; FF 1985 I 21).
@@ -3340,16 +3339,16 @@ Assurance-invalidité
 
 Dispositions finales de la modification du 24 juin 1977333
 (9e révision de l’AVS)
-a. ...
-b. ... 334
-c. ...
-d. ... 335
+a. …
+b. …334
+c. …
+d. …335
 e.336 Responsabilité de l’assurance et exercice du recours contre le tiers
 responsable
 L’art. 11 LAI et les art. 72 à 75 LPGA337 s’appliquent aux cas dans lesquels
 l’événement donnant lieu à réparation s’est produit après l’entrée en vigueur de la
 présente modification.
-f. ... 338
+f. …338
 
 Dispositions finales de la modification du 9 oct. 1986339
 (2e révision de l’AI)
@@ -3362,7 +3361,7 @@ l’objet d’une révision (art. 41 LAI) dans l’année qui suit l’entrée e
 présente loi. Si la révision entraîne une évaluation du degré de l’invalidité à 331/3 %
 au moins, la rente continue à être versée à son ancien montant aussi longtemps que
 les conditions permettant d’admettre un cas pénible sont remplies.
-3 ... 340
+3 …340
 
 333
 334
@@ -3408,7 +3407,7 @@ Dispositions finales de la modification du 7 octobre 1994342
 1 Les let. c, al. 1 à 9, f, al. 2, et g, al. 1, des dispositions transitoires relatives à
 
 LAVS343 sont applicables par analogie.
-2 ...
+2…
 3 L’art. 9, al. 3, s’applique également aux cas d’assurance survenus avant l’entrée en
 vigueur de la présente disposition. Cependant, le droit à des mesures de réadaptation
 ne prend naissance qu’à son entrée en vigueur.
@@ -3602,7 +3601,7 @@ droit est remplie.
 
 pour l’examen du cas pénible et le versement des rentes au sens de l’al. 2 et 3. Le
 Conseil fédéral règle les autres modalités de la procédure.
-e. ...351
+e. …351
 f. Garantie des droits acquis pour les rentes entières en cours
 Les rentes entières en cours perçues au titre d’un taux d’invalidité égal ou supérieur
 à 662/3 % continuent d’être versées après l’entrée en vigueur de la présente modification à tous les rentiers qui, à ce moment là, auront atteint l’âge de 50 ans. Toutes
