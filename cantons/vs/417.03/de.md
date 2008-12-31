@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.03"
 title: "Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/94304/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/94305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18715"
 format: "pdf"
 ---
@@ -40,12 +40,12 @@ für das administrative und technische Personal der PH.
 4
 Jede Bezeichnung der Person oder der Funktion gilt unterschiedslos für Frau
 und Mann.
-Art. 21,3,4 Anspruch
+Art. 21,3,4,6 Anspruch
 Das Personal, dessen Besoldung im vorliegenden Gesetz geregelt ist (nachfolgend Personal), hat Anspruch auf eine Besoldung, die sich aus folgenden Elementen zusammensetzt:
 1. Grundbesoldung;
 2. Erfahrungsanteile;
 3. Dreizehnter Monatslohn;
-4. Familienzulagen.
+4. Sozialzulagen.
 
 417.03
 -23
@@ -104,9 +104,9 @@ Aufgehoben.
 -34
 
 Die Einführungs- und Anwendungsmodalitäten des dreizehnten Monatslohnes werden in einer Verordnung des Staatsrates festgelegt.
-Art. 3b1,3,4 Verschiedene Zulagen
+Art. 3b1,3,4,6 Verschiedene Zulagen
 1
-Das Personal erhält zusätzlich zu seiner Grundbesoldung die Familien- und
+Das Personal erhält zusätzlich zu seiner Grundbesoldung die Sozial- und
 Teuerungszulagen, sowie das Gehalt bei Krankheit und Unfall entsprechend
 den Bestimmungen über die Besoldung der Beamten und Angestellten des
 Staates Wallis sowie des Personals mit privatrechtlichem Anstellungsverhältnis.
@@ -168,7 +168,7 @@ Maximum
 122 568.–
 Wird von Fall zu Fall durch das
 Departement für Erziehung, Kultur
-und Sp ort (nachfolgend Departement) bestimmt
+und Sport (nachfolgend Departement) bestimmt
 36 000.–
 60 728.–
 
@@ -328,7 +328,7 @@ einen weiteren, die angewandte Forschung und Entwicklung zu einem wesentlichen T
 Forschungsauftrag muss ein anerkanntes wissenschaftliches Niveau erfordern
 und für die Grundausbildung und/oder Nachdiplomstudien/-kurse von Interesse sein. Der Staatsrat erlässt die Ausführungsmodalitäten in einer Verordnung.
 3
-FH-Dozenten, die gemäss Artikel 4, Absatz 2 des Geset zes über das Dienstverhältnis des Personals der FH-Wallis andere Aufgaben übernehmen, können
+FH-Dozenten, die gemäss Artikel 4, Absatz 2 des Gesetzes über das Dienstverhältnis des Personals der FH-Wallis andere Aufgaben übernehmen, können
 zusätzlich zu dem in der Besoldungstabelle vorgesehenen Gehalt vom Staatsrat eine Entschädigung erhalten, die bis zu fünf Prozent des Höchstgehalts
 eines FH-Dozenten ausmachen kann. Diese Entschädigung ist keine Gehaltskomponente und daher nicht beitragspflichtig an die Ruhegehaltskasse.
 Art. 174
@@ -459,4 +459,8 @@ GS/VS 2001, 27 1.11.2001
 5
 Änderung vom 8. November 2007: n.W.: Art. 1
 Abl. Nr. 49/2007 1.4.2008
+6
+Änderung vom 11. September 2008: n.W.: Art. 2,
+3b
+Abl. Nr. 39/2008 1.1.2009
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
