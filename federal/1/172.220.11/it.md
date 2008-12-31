@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20070501-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° maggio 2007)
+del 20 dicembre 2000 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -52,16 +52,16 @@ RU 2001 912
 1
 RS 172.220.1
 2
-Nuovo testo giusta il n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico
+Nuovo testo giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
 della cassa di previdenza della Confederazione (RS 172.220.141).
 3
 Data dell’entrata in vigore per le FFS: 1° gen. 2001 (art. 1 cpv. 1 dell’O del 20 dic. 2000 –
-RS 172.220.112), l’Amministrazione federale, le unità amministrative decentralizzate,
+RU 2001 917), l’Amministrazione federale, le unità amministrative decentralizzate,
 le commissioni federali di ricorso e d’arbitraggio, il Tribunale federale, i Servizi del
-Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RS 172.220.111.2
-e del 21 nov. 2001 – RS 172.220.116).
+Parlamento e la Posta: 1° gen. 2002 (art. 1 cpv. 1 dell’O del 3 lug. 2001 – RU 2001 2197 e
+del 21 nov. 2001 – RS 172.220.116).
 4
-Nuovo testo giusta il n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico
+Nuovo testo giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
 della cassa di previdenza della Confederazione (RS 172.220.141).
 
 1
@@ -109,6 +109,15 @@ Rendiconto
 personale importanti dal punto di vista politico, finanziario o economico e rendono
 conto della loro attuazione (reporting) affinché Consiglio federale e Assemblea
 federale possano verificare:
+
+5
+
+6
+7
+8
+
+2
+
 a.
 
 se gli obiettivi fissati nella LPers possono essere conseguiti;
@@ -121,35 +130,27 @@ c.
 
 se i mezzi impiegati sono appropriati.
 
+Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RS 412.106.1). Nuovo testo
+giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di
+previdenza della Confederazione (RS 172.220.141).
+Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
+cassa di previdenza della Confederazione (RS 172.220.141).
+
+Ordinanza quadro
+
+172.220.11
+
 2 I datori di lavoro rendono conto in particolare:
 
 a.
 
-5
-
-6
-7
-8
-
-2
-
 degli aspetti quantitativi e qualitativi della gestione del personale;
 
-Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RS 412.106.1). Nuovo testo
-giusta il n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della cassa di
-previdenza della Confederazione (RS 172.220.141).
-Introdotto dal n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della cassa
-di previdenza della Confederazione (RS 172.220.141).
-Introdotto dal n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della cassa
-di previdenza della Confederazione (RS 172.220.141).
-Introdotto dal n. 3 dell'all. all'O del 2 mag. 2007 concernente l’organo paritetico della cassa
-di previdenza della Confederazione (RS 172.220.141).
-
-Ordinanza quadro
-
 b.
-
-172.220.11
 
 dei cambiamenti pianificati e dei cambiamenti effettivamente subentrati nel
 campo del personale.
@@ -208,10 +209,8 @@ in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne
 esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue
 disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto
 è disciplinato nell’articolo 4.
-3bis La Posta e le FFS possono assumere secondo l’articolo 6 capoversi 5 e 6 LPers
-quadri fino al secondo livello gerarchico o persone chiamate a soddisfare requisiti
-speciali. La Posta e le FFS stabiliscono in un regolamento le condizioni di assunzione
-di tali impiegati tenendo conto della situazione sul mercato del lavoro e nell’Am9
+
+9
 10
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
@@ -224,7 +223,10 @@ RS 220
 
 Personale federale
 
-ministrazione federale. Le associazioni del personale devono essere consultate prima
+3bis La Posta e le FFS possono assumere secondo l’articolo 6 capoversi 5 e 6 LPers
+quadri fino al secondo livello gerarchico o persone chiamate a soddisfare requisiti
+speciali. La Posta e le FFS stabiliscono in un regolamento le condizioni di assunzione
+di tali impiegati tenendo conto della situazione sul mercato del lavoro e nell’Amministrazione federale. Le associazioni del personale devono essere consultate prima
 di emanare il regolamento.11
 4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
 sue imprese secondo il CO è trasmesso per il tramite del DFF/DATEC al Consiglio
@@ -318,30 +320,20 @@ almeno 4 mesi se ha al suo attivo più di un anno di servizio.
 2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195217 sulle
 
 indennità di perdita di guadagno o delle leggi cantonali.
-Art. 10
+Art. 1018
 
-Assegni di custodia
-(art. 31 cpv. 1 LPers)
+Assegni familiari e prestazioni integrative
 
-1 Il datore di lavoro versa all’impiegato un assegno di custodia:
+1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-a.
+24 marzo 200619 sugli assegni familiari (LAFam).
+2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
-per ogni figlio del sangue o adottivo di cui ha la custodia;
-
-b.
-
-per ogni figlio del coniuge o affiliato che dipende finanziariamente da lui;
-
-c.
-
-per ogni figlio a cui l’impiegato provvede in gran parte, se la persona che ha la
-custodia del figlio non ha diritto a un assegno di custodia.
-
-2 Il datore di lavoro versa l’assegno almeno fino al compimento del 16° anno d’età del
-
-figlio e fino al compimento del 25° anno d’età per i figli in formazione.
-3 Per un impiegato che lavora a tempo pieno, l’assegno ammonta almeno a:
+lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
+esecutive relative alla LPers. La LAFam è applicabile per analogia alle prestazioni
+integrative.
+3 L’importo annuo dell’assegno familiare, sommato alle prestazioni integrative,
+ammonta ad almeno:
 
 a.
 
@@ -349,8 +341,16 @@ a.
 
 b.
 
-2400 franchi per ogni altro figlio che ha diritto all’assegno.
+2400 franchi per ogni ulteriore figlio che ha diritto all’assegno;
 
+c.
+
+3000 franchi per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il
+sedicesimo anno d’età e segue una formazione.
+
+4 Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno
+
+familiare.
 Art. 11
 
 Entrata in vigore
@@ -360,10 +360,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2001.
 
 16
 17
+18
+19
 
 Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
 dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
 RS 834.1
+Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore dal
+1° gen. 2009 (RS 836.21).
+RS 836.2
 
 5
 

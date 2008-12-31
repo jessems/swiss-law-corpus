@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20070501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance-cadre
 relative à la loi sur le personnel de la Confédération
 (Ordonnance-cadre LPers)
-du 20 décembre 2000 (Etat le 1er mai 2007)
+du 20 décembre 2000 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 32e, al. 3, et 37 de la loi du 24 mars 2000 sur le personnel de la
@@ -58,10 +58,10 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’orga
 caisse de prévoyance de la Confédération (RS 172.220.141).
 3
 Date de l’entrée en vigueur:
-pour les CFF: 1er janv. 2001 (art. 1, al. 1 de l’O du 20 déc. 2000 – RS 172.220.112);
+pour les CFF: 1er janv. 2001 (art. 1, al. 1 de l’O du 20 déc. 2000 – RO 2001 917);
 pour l’administration fédérale, les unités administratives décentralisées, les commissions
 fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
-1er janv. 2002 (art. 1, al. 1 de l’O du 3 juillet 2001 – RS 172.220.111.2).
+1er janv. 2002 (art. 1, al. 1 de l’O du 3 juillet 2001 – RO 2001 2197).
 pour la Poste: 1er janv. 2002 (art. 1, al. 1 de l’O du 21 nov. 2001 – RS 172.220.116).
 4
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 2 mai 2007 sur l’organe paritaire de la
@@ -205,6 +205,9 @@ de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas 
 du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences
 minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting
 est régi par l’art. 4.
+3bis La Poste et les CFF peuvent engager des cadres jusqu’au deuxième échelon
+hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
+conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les con-
 
 9
 
@@ -221,9 +224,7 @@ RS 220
 
 Personnel fédéral
 
-3bis La Poste et les CFF peuvent engager des cadres jusqu’au deuxième échelon
-hiérarchique ou des personnes appelées à satisfaire à des exigences spéciales,
-conformément à l’art. 6, al. 5 et 6, LPers. Ils définissent dans un règlement les conditions d’engagement de ces employés en tenant compte de la situation sur le marché
+ditions d’engagement de ces employés en tenant compte de la situation sur le marché
 de l’emploi et dans l’administration fédérale. Les associations du personnel doivent
 être consultées avant l’adoption du règlement.11
 4 Le reporting concernant les cadres du plus haut niveau hiérarchique engagés par la
@@ -280,6 +281,7 @@ art. 22 ss de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail1
 2 La durée de vacances minimale est régie par les art. 329 ss du code des obliga-
 
 tions15.
+
 11
 12
 13
@@ -318,40 +320,38 @@ quatre mois au minimum si elle justifie de plus d’une année de service.
 2 Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour
 
 perte de gain17 ou des lois cantonales sont réservées.
-Art. 10
+Art. 1018
 
-Allocations pour charges d’assistance
+Allocations familiales et allocations complémentaires
 (art. 31, al. 1, LPers)
 
-1 L’employeur verse à l’employé une allocation pour charge d’assistance:
+1 L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars
 
+2006 sur les allocations familiales (LAFam)19.
+2 Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3,
+
+l’employeur verse à l’employé des allocations complémentaires conformément aux
+dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux
+allocations complémentaires.
+3 L’allocation familiale et les allocations complémentaires correspondent ensemble à
+
+un montant annuel minimal de:
 a.
 
-pour chaque enfant de sang ou adopté dont il a la garde;
+3800 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-pour chaque enfant du conjoint ou chaque enfant recueilli qui dépend financièrement de lui;
+2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 c.
 
-pour chaque enfant principalement à la charge de l’employé si la personne
-qui a la garde de l’enfant ne peut pas prétendre à une allocation.
+3000 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation.
 
-2 L’employeur verse l’allocation jusqu’à ce que l’enfant ait 16 ans révolus au moins,
+4 Le droit aux allocations complémentaires s’éteint en même temps que le droit à
 
-et jusqu’à ce qu’il ait 25 ans révolus au moins s’il est en formation.
-3 L’allocation versée aux employés à plein temps s’élève à:
-
-a.
-
-3800 francs par an au moins pour le premier un enfant ayant droit à
-l’allocation;
-
-b.
-
-2400 francs par an au moins pour tout enfant supplémentaire.
-
+l’allocation familiale.
 Art. 11
 
 Entrée en vigueur
@@ -361,10 +361,15 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 
 16
 17
+18
+19
 
 Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation
 de maternité dans la législation sur le personnel de la Confédération (RO 2005 2479).
 RS 834.1
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RS 836.21).
+RS 836.2; RO 2008 131
 
 5
 

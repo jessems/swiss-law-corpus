@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20070501-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ zum Bundespersonalgesetz
 172.220.11
 
 (Rahmenverordnung BPG)
-vom 20. Dezember 2000 (Stand am 1. Mai 2007)
+vom 20. Dezember 2000 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 32e Absatz 3 und 37 des Bundespersonalgesetzes vom
@@ -55,16 +55,16 @@ AS 2001 912
 SR 172.220.1
 2
 Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund ( SR 172.220.141).
+Vorsorgewerks Bund (SR 172.220.141).
 3
 Datum des Inkrafttretens für die SBB: 1. Jan. 2001 (Art. 1 Abs. 1 der V vom
-20. Dez. 2000 – SR 172.220.112), für die Bundesverwaltung, die dezentralisierten
+20. Dez. 2000 – AS 2001 917), für die Bundesverwaltung, die dezentralisierten
 Verwaltungseinheiten, die eidgenössischen Rekurs- und Schiedskommissionen,
 das Bundesgericht und die Parlamentsdienste sowie die Post: 1. Jan. 2002 (Art. 1 Abs. 1
-der V vom 3. Juli 2001 – SR 172.220.111.2 - und vom 21. Nov. 2001 – SR 172.220.116).
+der V vom 3. Juli 2001 – AS 2001 2197 – und vom 21. Nov. 2001 – SR 172.220.116).
 4
 Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund ( SR 172.220.141).
+Vorsorgewerks Bund (SR 172.220.141).
 
 1
 
@@ -142,11 +142,11 @@ Eingefügt durch Anhang Ziff. 2 der EHB-Verordnung vom 14. Sept. 2005
 (SR 412.106.1). Fassung gemäss Anhang Ziff. 3 der V vom 2. Mai 2007 über das
 paritätische Organ des Vorsorgewerks Bund (SR 172.220.141).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund ( SR 172.220.141).
+Vorsorgewerks Bund (SR 172.220.141).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund ( SR 172.220.141).
+Vorsorgewerks Bund (SR 172.220.141).
 Eingefügt durch Anhang Ziff. 3 der V vom 2. Mai 2007 über das paritätische Organ des
-Vorsorgewerks Bund ( SR 172.220.141).
+Vorsorgewerks Bund (SR 172.220.141).
 
 Rahmenverordnung
 
@@ -302,10 +302,9 @@ Art. 916
 Mutterschaftsurlaub
 (Art. 17 Abs. 2 BPG)
 
-1 Bei
+1 Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil-
 
-der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder
-teilweise bezahlten Urlaub von:
+weise bezahlten Urlaub von:
 a.
 
 mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch
@@ -318,39 +317,38 @@ mindestens 4 Monaten bei mehr als einem Dienstjahr.
 2 Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. Sep-
 
 tember 195217 oder kantonaler Gesetze.
-Art. 10
+Art. 1018
 
-Betreuungszulage
-(Art. 31 Abs. 1 BPG)
+Familienzulagen und ergänzende Leistungen
 
-1 Der Arbeitgeber richtet der angestellten Person eine Betreuungszulage aus:
+1 Der
 
+Arbeitgeber richtet der angestellten Person die Familienzulage nach dem
+Familienzulagengesetz vom 24. März 200619 (FamZG) aus.
+
+2 Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet
+
+der Arbeitgeber der angestellten Person ergänzende Leistungen gemäss Ausführungsbestimmungen zum BPG aus. Das FamZG ist auf die ergänzenden Leistungen
+sinngemäss anwendbar.
+3 Die Familienzulage und die ergänzenden Leistungen betragen zusammen pro Jahr
+
+mindestens:
 a.
 
-für jedes leibliche oder adoptierte Kind, das sie in Obhut hat;
+3800 Franken für das erste zulagenberechtigte Kind;
 
 b.
 
-für jedes von ihr finanziell abhängige Stief- oder Pflegekind;
+2400 Franken für jedes weitere zulagenberechtigte Kind;
 
 c.
 
-für jedes Kind, für das die angestellte Person in überwiegendem Mass aufkommt, wenn die Person, bei der das Kind in Obhut ist, keinen Anspruch auf
-eine Betreuungszulage hat.
+3000 Franken für jedes weitere zulagenberechtigte Kind, welches das
+16. Altersjahr vollendet hat und in Ausbildung steht.
 
-2 Der Arbeitgeber richtet die Zulage mindestens bis zum vollendeten 16. Altersjahr
+4 Der Anspruch auf ergänzende Leistungen erlischt mit dem Anspruch auf die Fami-
 
-des Kindes und für in Ausbildung stehende Kinder bis zum vollendeten 25. Altersjahr aus.
-3 Die Zulage beträgt bei Vollzeitbeschäftigung jährlich mindestens:
-
-a.
-
-3800 für das erste zulagenberechtigte Kind;
-
-b.
-
-2400 Franken für jedes weitere zulagenberechtigte Kind.
-
+lienzulage.
 Art. 11
 
 Inkrafttreten
@@ -361,11 +359,16 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 15
 16
 17
+18
+19
 
 SR 220
 Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der
 Mutterschaftsentschädigung im Bundespersonalrecht (AS 2005 2479).
 SR 834.1
+Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007,
+in Kraft seit 1. Jan. 2009 (SR 836.21).
+SR 836.2
 
 5
 
