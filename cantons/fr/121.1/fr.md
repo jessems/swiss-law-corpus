@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/19514/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/19515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
@@ -49,6 +49,10 @@ Grand Conseil – L
 
 121.1
 
+Art. 2a
+Caractère politique prépondérant des décisions
+Sauf disposition contraire, les décisions du Grand Conseil et de ses organes
+sont prises en dernière instance cantonale.
 TITRE II
 Organisation du Grand Conseil
 CHAPITRE PREMIER
@@ -56,12 +60,20 @@ Organes
 SECTION 1
 Bureau
 Art. 3
+
 Composition
+
 1 Le Bureau se compose :
-a) du président ou de la présidente du Grand Conseil ;
-b) des deux vice-présidents ou vice-présidentes du Grand Conseil ;
-c) des scrutateurs et scrutatrices ;
-d) des présidents ou présidentes des groupes parlementaires.
+
+a)
+b)
+c)
+d)
+
+du président ou de la présidente du Grand Conseil ;
+des deux vice-présidents ou vice-présidentes du Grand Conseil ;
+des scrutateurs et scrutatrices ;
+des présidents ou présidentes des groupes parlementaires.
 2 En cas d’empêchement, le président ou la présidente d’un groupe
 parlementaire peut se faire remplacer par le vice-président ou la viceprésidente, ou, à défaut, par un autre membre de son groupe qu’il ou elle
 désigne et convoque à cet effet ; il ou elle en informe la présidence.
@@ -77,8 +89,6 @@ a) il veille au bon fonctionnement du Grand Conseil, de ses organes et de
 son secrétariat ;
 b) il constitue les commissions, leur attribue les affaires et nomme leurs
 membres, lorsque ces compétences ne relèvent pas du Grand Conseil ;
-c) il planifie les séances du Grand Conseil, arrête la liste des objets à
-traiter et leur mode de traitement ;
 1
 
 2
@@ -87,6 +97,8 @@ Grand Conseil – L
 
 121.1
 
+c) il planifie les séances du Grand Conseil, arrête la liste des objets à
+traiter et leur mode de traitement ;
 d) il coordonne les rapports du Grand Conseil avec les autres pouvoirs, et
 veille notamment au traitement régulier des affaires dont le Grand
 Conseil a chargé le pouvoir exécutif ;
@@ -121,22 +133,18 @@ participer. Ces objets sont groupés, autant que possible.
 SECTION 2
 Présidence
 Art. 6*
-
 Exercice
-
 1 Le président et les deux vice-présidents sont élus pour la durée d’une
-
 année et ne sont pas immédiatement rééligibles à leur fonction. Toutefois,
-une présidence d’une durée inférieure à six mois n’empêche pas la
-réélection.
 3
 
 Grand Conseil – L
 
 121.1
 
+une présidence d’une durée inférieure à six mois n’empêche pas la
+réélection.
 2 En cas d’empêchement ou de récusation du président ou pendant que
-
 celui-ci émet son opinion comme membre du Grand Conseil, la présidence
 est exercée par le premier vice-président, et, à défaut, par le deuxième.
 3 Si les trois membres sont empêchés ou récusés, la présidence du Grand
