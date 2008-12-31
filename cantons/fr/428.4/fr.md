@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "428.4"
-title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft"
+title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft --> 432.12.5"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26539/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/26542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5789"
 format: "pdf"
 ---
@@ -39,9 +39,10 @@ Art. 1
 Buts de la loi
 1 La présente loi institue, sous la dénomination Haute Ecole fribourgeoise
 de technique et de gestion (ci-après : HEF-TG), un établissement de
-formation de niveau universitaire, relevant de l’industrie, des arts et
-métiers et des services, au sens de la législation fédérale sur les hautes
-écoles spécialisées.
+formation de niveau universitaire, relevant de l’industrie, des arts et métiers
+et des services, au sens de la législation fédérale sur les hautes écoles
+spécialisées.
+
 1
 
 Haute Ecole fribourgeoise de technique et de gestion – L
@@ -88,7 +89,9 @@ ainsi qu’avec les collectivités publiques et leurs administrations.
 Fribourg, et avec d’autres institutions de formation et de recherche en
 Suisse et à l’étranger.
 Art. 4
+
 Egalité des sexes
+
 La HEF-TG prend des mesures visant à promouvoir l’égalité de traitement
 des deux sexes et à augmenter la proportion de femmes.
 
@@ -96,11 +99,14 @@ des deux sexes et à augmenter la proportion de femmes.
 
 Haute Ecole fribourgeoise de technique et de gestion – L
 
+Art. 5
+
 428.4
 
-Art. 5
 Gestion de la qualité et information
+
 1 La HEF-TG applique un système de gestion de la qualité, conformément
+
 aux exigences du droit fédéral et aux directives de la HES-SO. Ce système
 est mis en œuvre dans chaque école, sous la responsabilité du directeur ou
 de la directrice.
@@ -115,8 +121,12 @@ français et en allemand.
 CHAPITRE 2
 Autorités d’exécution
 Art. 7
+
 Conseil d’Etat
-1 Le Conseil d’Etat exerce la haute surveillance sur l’activité de la HEFTG, par l’intermédiaire de la Direction.
+
+1 Le Conseil d’Etat exerce la haute surveillance sur l’activité de la HEF-TG,
+
+par l’intermédiaire de la Direction.
 2 Il arrête les dispositions d’exécution de la présente loi.
 3 Il exerce les compétences réservées au canton par le concordat HES-SO,
 dans la mesure où le droit cantonal ne désigne pas une autre autorité.
@@ -133,6 +143,7 @@ vue de leur inscription au budget de l’Etat ;
 e) approuver les plans financiers, les budgets, les comptes et le plan de
 développement de la HEF-TG, avant leur transmission au comité
 directeur de la HES-SO ;
+
 3
 
 Haute Ecole fribourgeoise de technique et de gestion – L
@@ -141,14 +152,18 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 f) adresser chaque année au Grand Conseil un rapport portant sur la HEFTG et sur les résultats de la participation à la HES-SO.
 Art. 8
+
 Direction
+
 1 La Direction à laquelle la HEF-TG est rattachée administrativement en
+
 favorise le développement.
 2 Elle veille à l’accomplissement des tâches qui incombent à
 l’établissement, en particulier sous l’angle du soutien au développement
 économique du canton et de la collaboration avec les milieux de
 l’économie.
-3 Elle exerce les compétences d’engagement du personnel de
+3 Elle
+exerce les compétences d’engagement du personnel de
 l’établissement, selon les attributions que lui confère la législation sur le
 statut du personnel de l’Etat et sur le préavis du conseil d’école et/ou du
 directeur ou de la directrice général-e.
@@ -171,8 +186,11 @@ a) Statut
 d’appui au service de la HEF-TG et des autorités cantonales.
 2 Il se compose de onze membres au plus, nommés par le Conseil d’Etat et
 issus principalement des milieux économiques et scientifiques. Deux
-d’entre eux, toutefois, sont choisis parmi les membres du corps
-professoral, sur la proposition des assemblées du personnel.
+d’entre eux, toutefois, sont choisis parmi les membres du corps professoral,
+sur la proposition des assemblées du personnel.
+3 Le conseil d’école est présidé par le conseiller d’Etat-Directeur ou la
+conseillère d’Etat-Directrice. Son secrétariat est assuré par l’administration
+de la HEF-TG.
 
 4
 
@@ -180,22 +198,19 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-3 Le conseil d’école est présidé par le conseiller d’Etat-Directeur ou la
-
-conseillère d’Etat-Directrice. Son secrétariat est assuré par l’administration
-de la HEF-TG.
 4 Il se réunit au moins deux fois par année.
-5 Les membres du conseil de direction assistent aux séances avec voix
+5 Les
+
+membres du conseil de direction assistent aux séances avec voix
 consultative. Il en est de même de la personne représentant les étudiants et
 étudiantes.
 Art. 11
 
 b) Compétences
 
-1 Le conseil d’école exerce en premier lieu les compétences attribuées par
+1 Le conseil d’école exerce en premier lieu les compétences attribuées par le
 
-le concordat HES-SO. A ce titre, il donne son préavis sur les objets
-suivants :
+concordat HES-SO. A ce titre, il donne son préavis sur les objets suivants :
 a) les plans de développement de l’établissement ;
 b) les budgets, les plans financiers et les comptes ;
 c) l’engagement du directeur ou de la directrice général-e de la HEF-TG,
@@ -216,38 +231,43 @@ a) Composition
 1 Le conseil de direction est formé du directeur ou de la directrice général-e
 de la HEF-TG, qui en assume la présidence, et des directeurs ou directrices
 d’école.
-2 L’administrateur ou l’administratrice de la HEF-TG participe aux
-séances, avec voix consultative.
+2 L’administrateur ou l’administratrice de la HEF-TG participe aux séances,
+avec voix consultative.
 3 Au besoin, selon les objets traités, des tiers peuvent être conviés aux
 séances.
+Art. 13
+
+b) Fonctionnement
+
+1 Le conseil de direction se réunit régulièrement.
+2 Il informe la Direction.
 
 5
 
 Haute Ecole fribourgeoise de technique et de gestion – L
 
+Art. 14
+
 428.4
 
-Art. 13
-b) Fonctionnement
-1 Le conseil de direction se réunit régulièrement.
-2 Il informe la Direction.
-Art. 14
 c) Compétences
+
 1 Le conseil de direction définit la gestion stratégique de la HEF-TG et
+
 s’assure de la réalisation des objectifs arrêtés sous cet angle ainsi que de la
 concrétisation des missions de l’établissement.
 2 Il exerce en outre les compétences suivantes :
-a) il établit le plan de développement de la HEF-TG, après consultation
-du Conseil d’Etat et du conseil d’école, et le propose au comité
-directeur de la HES-SO ;
+a) il établit le plan de développement de la HEF-TG, après consultation du
+Conseil d’Etat et du conseil d’école, et le propose au comité directeur
+de la HES-SO ;
 b) il établit les budgets, les plans financiers et les comptes de la HEF-TG
 et les propose, après consultation du conseil d’école et approbation du
 Conseil d’Etat, au comité directeur de la HES-SO ;
 c) il s’assure de l’application, par l’établissement, des décisions et
 prescriptions de la HES-SO et des autorités compétentes ;
-d) il veille à la coordination entre les domaines et les filières d’études
-dans une perspective interdisciplinaire et dégage et exploite les
-synergies issues de l’ensemble des missions de l’établissement ;
+d) il veille à la coordination entre les domaines et les filières d’études dans
+une perspective interdisciplinaire et dégage et exploite les synergies
+issues de l’ensemble des missions de l’établissement ;
 e) il contrôle le bon fonctionnement du système de gestion de la qualité ;
 f) il assure la coordination des projets et mandats de recherche ;
 g) il élabore ou discute les projets d’accords locaux, régionaux ou
@@ -267,16 +287,17 @@ a) Responsable
 La direction de la HEF-TG est assumée par un directeur ou une directrice
 général-e, engagé-e par le Conseil d’Etat. Il ou elle est soumis-e à la
 législation sur le personnel de l’Etat.
+Art. 16
+b) Compétences
+Le directeur ou la directrice général-e exerce notamment les compétences
+suivantes :
+
 6
 
 Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-Art. 16
-b) Compétences
-Le directeur ou la directrice général-e exerce notamment les compétences
-suivantes :
 a) il ou elle assure la gestion stratégique de la HEF-TG, avec l’appui du
 conseil de direction, et en est responsable envers le Conseil d’Etat et la
 Direction ;
@@ -289,8 +310,8 @@ d) il ou elle dirige l’administration centralisée des services ;
 e) il ou elle rend compte des gestions administrative et financière de la
 HEF-TG ;
 f) il ou elle propose, à l’autorité compétente, l’engagement du personnel
-et la nomination des doyens ou doyennes et des responsables d’unité,
-en accord avec le directeur ou la directrice de l’école concernée ;
+et la nomination des doyens ou doyennes et des responsables d’unité, en
+accord avec le directeur ou la directrice de l’école concernée ;
 g) il ou elle procède à l’engagement du personnel sous contrat de droit
 privé, en accord avec le directeur ou la directrice de l’école concernée
 et avec le Service du personnel et d’organisation ;
@@ -300,11 +321,25 @@ i) il ou elle représente, personnellement ou par délégation, la HEF-TG à
 l’extérieur et, dans ce cadre, assure notamment la liaison avec la HESSO, les autorités fédérales et cantonales ainsi qu’avec tous les milieux
 intéressés des secteurs scientifiques, économiques et professionnels.
 Art. 17
+
 Administration centralisée
+
 1 La HEF-TG dispose d’une administration centralisée des services, qui
+
 gère notamment les domaines financier et des ressources humaines.
 2 L’administration centralisée dépend de la direction générale ; elle est
 gérée par l’administrateur ou l’administratrice de la HEF-TG.
+CHAPITRE 4
+Les écoles
+Art. 18
+
+Direction d’école
+
+1 Chaque école de la HEF-TG est dirigée par un directeur ou une directrice,
+
+responsable de la bonne marche de l’établissement dans les domaines de la
+formation de base et postgrade, de la recherche et du développement, des
+mandats et des ressources humaines.
 
 7
 
@@ -312,15 +347,8 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-CHAPITRE 4
-Les écoles
-Art. 18
-Direction d’école
-1 Chaque école de la HEF-TG est dirigée par un directeur ou une directrice,
-responsable de la bonne marche de l’établissement dans les domaines de la
-formation de base et postgrade, de la recherche et du développement, des
-mandats et des ressources humaines.
 2 Le directeur ou la directrice peut être assisté-e par un directeur ou une
+
 directrice adjoint-e. Ils sont soumis à la législation sur le personnel de
 l’Etat.
 3 Le directeur ou la directrice assume la responsabilité financière et
@@ -333,8 +361,8 @@ générale définie par le conseil de direction.
 6 Il ou elle assure, en collaboration avec les doyens ou doyennes et les
 responsables d’unité ou par leur intermédiaire, les contacts avec les
 secteurs économiques, les milieux professionnels et les collectivités
-publiques ainsi que la coopération avec d’autres institutions de formation
-et de recherche en Suisse et à l’étranger.
+publiques ainsi que la coopération avec d’autres institutions de formation et
+de recherche en Suisse et à l’étranger.
 7 Il ou elle participe aux conférences des directeurs instituées par le
 concordat HES-SO ou par d’autres actes.
 Art. 19
@@ -352,34 +380,37 @@ Organisation et missions des unités
 1 Chaque département, institut ou centre de recherche est placé sous la
 responsabilité d’un doyen ou d’une doyenne, ou d’un ou d’une responsable
 d’unité, subordonnés à la direction d’école.
-
-8
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
-2
-
-Le doyen ou la doyenne assure le bon fonctionnement de son
-département. Il ou elle veille en particulier à ce que la formation dispensée
-corresponde à l’état des connaissances les plus modernes et aux exigences
-de la profession.
+2 Le doyen ou la doyenne assure le bon fonctionnement de son département.
+Il ou elle veille en particulier à ce que la formation dispensée corresponde à
+l’état des connaissances les plus modernes et aux exigences de la
+profession.
 3 Il ou elle est prioritairement responsable du maintien de contacts étroits
 avec les milieux professionnels et économiques.
 4 Chaque département, institut et centre de recherche met en œuvre, dans
 son domaine, les missions spécifiques de l’enseignement, de la recherche
 appliquée et du développement ainsi que du transfert de technologie et de
 prestations à des tiers.
+8
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
 Art. 21
+
+428.4
+
 Statut des doyen-ne-s et des responsables d’unité
+
 1 Les doyens ou doyennes et les responsables d’unité consacrent une partie
+
 de leur temps à l’enseignement.
 2 Ils sont soumis à la législation sur le personnel de l’Etat et, le cas échéant,
 aux conditions cadre édictées par la HES-SO.
 Art. 22
+
 Commission scientifique
+
 1 Chaque département, avec l’accord du conseil de direction, peut se doter
+
 d’une commission scientifique, présidée par le doyen ou la doyenne et
 composée de représentants ou représentantes des milieux professionnels et
 scientifiques ainsi que des représentants ou représentantes du corps
@@ -394,37 +425,36 @@ Généralités
 
 1 Le personnel de la HEF-TG comprend :
 
-a)
-b)
-c)
-d)
-e)
-f)
+a) les professeur-e-s ;
+b) les chargé-e-s de cours ;
+c) les adjoints et adjointes scientifiques ;
+d) les assistants et assistantes ;
+e) les collaborateurs et collaboratrices techniques ;
+f) les collaborateurs et collaboratrices de l’administration ;
+g) les collaborateurs et collaboratrices du personnel de service.
+2 Les professeur-e-s et les chargé-e-s de cours forment le corps professoral ;
+les adjoints et adjointes scientifiques et les assistants et assistantes forment
+le corps intermédiaire.
+Art. 24
 
-les professeur-e-s ;
-les chargé-e-s de cours ;
-les adjoints et adjointes scientifiques ;
-les assistants et assistantes ;
-les collaborateurs et collaboratrices techniques ;
-les collaborateurs et collaboratrices de l’administration ;
+Statut
+
+1 Le personnel est régi par la législation sur le statut du personnel de l’Etat,
+
+dans la mesure où la présente loi ou ses dispositions d’exécution ne fixent
+pas de prescriptions particulières.
+2 Le personnel d’enseignement et de recherche peut être soumis en outre
+aux conditions cadre édictées par la HES-SO.
+
 9
 
 Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-g) les collaborateurs et collaboratrices du personnel de service.
-2 Les professeur-e-s et les chargé-e-s de cours forment le corps
-professoral ; les adjoints et adjointes scientifiques et les assistants et
-assistantes forment le corps intermédiaire.
-Art. 24
-Statut
-1 Le personnel est régi par la législation sur le statut du personnel de l’Etat,
-dans la mesure où la présente loi ou ses dispositions d’exécution ne fixent
-pas de prescriptions particulières.
-2 Le personnel d’enseignement et de recherche peut être soumis en outre
-aux conditions cadre édictées par la HES-SO.
-3 Il peut être tenu d’exercer son activité dans d’autres écoles ou
+3
+
+Il peut être tenu d’exercer son activité dans d’autres écoles ou
 établissements de niveau HES.
 4 Le personnel est subordonné à la direction générale de la HEF-TG ou à la
 direction de chaque école.
@@ -443,14 +473,34 @@ description des objectifs de l’enseignement.
 plan d’études, chacun veillant à travailler en étroite collaboration avec ses
 collègues.
 Art. 26
+
 b) Qualifications
+
 1 Les professeur-e-s et les chargé-e-s de cours doivent être titulaires d’un
+
 diplôme d’une haute école et justifier des qualifications didactiques
 requises. L’enseignement spécialisé, au sens de la législation fédérale,
 requiert en outre une expérience professionnelle de plusieurs années.
 2 Ils ont le droit et le devoir d’assurer leur perfectionnement professionnel.
-3 Ils adaptent régulièrement leurs programmes d’enseignement à
-l’évolution technique et didactique.
+3 Ils adaptent régulièrement leurs programmes d’enseignement à l’évolution
+technique et didactique.
+Art. 27
+
+c) Démission
+
+1 Les professeur-e-s et les chargé-e-s de cours peuvent se démettre de leurs
+
+fonctions pour la fin d’une année scolaire, moyennant un préavis de
+respectivement six et trois mois.
+2 Une démission ne peut être acceptée pour un autre terme qu’en cas de
+justes motifs ou si les parties en conviennent.
+Art. 28
+
+Assemblée du corps professoral
+
+L’assemblée du corps professoral se réunit régulièrement, sous la
+présidence du directeur ou de la directrice d’école, pour débattre les
+questions liées aux activités et au fonctionnement de l’établissement.
 
 10
 
@@ -458,18 +508,6 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-Art. 27
-c) Démission
-1 Les professeur-e-s et les chargé-e-s de cours peuvent se démettre de leurs
-fonctions pour la fin d’une année scolaire, moyennant un préavis de
-respectivement six et trois mois.
-2 Une démission ne peut être acceptée pour un autre terme qu’en cas de
-justes motifs ou si les parties en conviennent.
-Art. 28
-Assemblée du corps professoral
-L’assemblée du corps professoral se réunit régulièrement, sous la
-présidence du directeur ou de la directrice d’école, pour débattre les
-questions liées aux activités et au fonctionnement de l’établissement.
 Art. 29
 
 Corps intermédiaire
@@ -484,9 +522,9 @@ Art. 30
 
 b) Assistant-e-s
 
-1 Les assistants et assistantes apportent leur contribution à l’enseignement,
+1 Les assistants et assistantes apportent leur contribution à l’enseignement, à
 
-à la recherche appliquée et au développement ainsi qu’au transfert de
+la recherche appliquée et au développement ainsi qu’au transfert de
 technologie et de connaissances.
 2 Ils sont titulaires d’un diplôme d’une haute école. La durée de leur
 engagement est limitée.
@@ -500,10 +538,22 @@ construction et de l’entretien des appareils et équipements.
 2 Ils peuvent être requis de participer à des projets ou des travaux pratiques
 ainsi qu’à d’autres activités de la HEF-TG.
 Art. 32
+
 Collaborateurs/trices de l’administration
+
 Les collaborateurs et collaboratrices de l’administration assurent, dans leur
 domaine, une bonne gestion des établissements, dans le cadre des missions
 qui leur sont confiées.
+Art. 33
+Collaborateurs/trices du personnel de service
+Les collaborateurs et collaboratrices du personnel de service sont
+responsables de l’entretien, du nettoyage et de l’exploitation des locaux des
+écoles.
+Art. 34
+
+Consultation du personnel
+
+Le personnel des écoles est consulté sur les décisions qui le concernent.
 
 11
 
@@ -511,21 +561,13 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-Art. 33
-Collaborateurs/trices du personnel de service
-Les collaborateurs et collaboratrices du personnel de service sont
-responsables de l’entretien, du nettoyage et de l’exploitation des locaux
-des écoles.
-Art. 34
-Consultation du personnel
-Le personnel des écoles est consulté sur les décisions qui le concernent.
 CHAPITRE 6
 Etudiants et étudiantes
 Art. 35
 Définition
 Sont considérées comme étudiants et étudiantes, au sens de la présente loi,
-les personnes qui suivent les études de base aboutissant à la délivrance
-d’un diplôme HES.
+les personnes qui suivent les études de base aboutissant à la délivrance d’un
+diplôme HES.
 Art. 36
 Admission
 Sont admises à la HEF-TG les personnes qui répondent aux critères fixés
@@ -538,23 +580,22 @@ périodique qui lui est communiquée.
 les conditions d’obtention des diplômes sont fixées par les règlements
 internes et les directives de la HES-SO.
 Art. 38
+
 Mobilité
-1 La HEF-TG favorise la mobilité des étudiants et étudiantes à l’intérieur
-de la HES-SO ou d’autres hautes écoles.
+
+1 La HEF-TG favorise la mobilité des étudiants et étudiantes à l’intérieur de
+
+la HES-SO ou d’autres hautes écoles.
 2 Elle peut conclure des accords à cet effet.
 Art. 39
+
 Association
+
 1 Les étudiants et étudiantes peuvent créer une association reconnue par la
+
 direction de leur école.
 2 Un représentant ou une représentante élu-e des étudiants et étudiantes est
 convié-e aux séances du conseil d’école.
-
-12
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
 Art. 40
 Consultation
 1 Les étudiants et étudiantes sont consultés sur toutes les matières les
@@ -563,14 +604,27 @@ règlements internes des écoles.
 2 Ils ont le droit d’adresser à la direction de leur école des propositions et
 suggestions concernant le fonctionnement de l’établissement.
 Art. 41
+
 Obligations
+
 1 Les étudiants et étudiantes sont tenus de fréquenter les cours et autres
+
 activités obligatoires.
+12
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
+428.4
+
 2 Ils ont l’obligation de se conformer à la réglementation et aux directives
+
 de leur école.
 Art. 42
+
 Sanctions disciplinaires
+
 1 L’étudiant ou l’étudiante qui, de manière fautive, viole des dispositions
+
 légales ou réglementaires, notamment ne se conforme pas aux ordres ou
 perturbe l’enseignement, est passible de sanctions disciplinaires,
 prononcées par le directeur ou la directrice d’école.
@@ -587,17 +641,12 @@ HES-SO.
 2 Avec l’accord de la HES-SO, la HEF-TG peut prélever des contributions
 aux frais d’études pour certaines prestations particulières.
 Art. 44
+
 Diplômes
+
 Signés par un membre du comité stratégique et par le directeur ou la
 directrice d’école, les diplômes obtenus par les étudiants et étudiantes sont
 délivrés par la HES-SO.
-
-13
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
 CHAPITRE 7
 Formation de base
 Art. 45
@@ -607,13 +656,18 @@ des connaissances fondamentales qui les rendent notamment aptes à :
 a) développer et appliquer dans le cadre professionnel, de manière
 autonome ou en équipe, des méthodes à même de résoudre les
 problèmes relevant de l’activité professionnelle ;
-b) exercer leur activité professionnelle en tenant compte des
-connaissances scientifiques, techniques et économiques les plus
-récentes ;
+b) exercer leur activité professionnelle en tenant compte des connaissances
+scientifiques, techniques et économiques les plus récentes ;
+
+13
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
+428.4
+
 c) assumer des fonctions dirigeantes, faire preuve de responsabilité sur le
 plan social et à communiquer ;
-d) raisonner et agir globalement et dans une perspective
-pluridisciplinaire ;
+d) raisonner et agir globalement et dans une perspective pluridisciplinaire ;
 e) faire preuve de responsabilité en matière de respect de l’environnement
 et de gestion des ressources naturelles.
 Art. 46
@@ -632,6 +686,24 @@ stages pratiques ne sont pas compris dans la durée des études.
 3 Les formations organisées en unités capitalisables doivent représenter une
 durée nette équivalant à la durée de la formation à plein temps ou de la
 formation en cours d’emploi.
+CHAPITRE 8
+Formations postgrades
+Art. 47
+Principes
+1 La HEF-TG organise des formations postgrades qui permettent aux
+participants et participantes d’approfondir leurs connaissances dans un
+domaine d’études particulier ou d’acquérir de nouvelles connaissances dans
+d’autres domaines.
+2 Les participants et participantes à ces formations contribuent
+équitablement aux frais.
+Art. 48
+Types de formations postgrades
+1 Sont notamment considérés comme des formations postgrades :
+a) les études postgrades ;
+b) les cours postgrades ;
+c) les cours de perfectionnement professionnel.
+2 Les études postgrades s’inscrivent, en règle générale, dans le
+prolongement d’un diplôme d’une haute école ou d’une école supérieure.
 
 14
 
@@ -639,27 +711,6 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-CHAPITRE 8
-Formations postgrades
-Art. 47
-Principes
-1 La HEF-TG organise des formations postgrades qui permettent aux
-participants et participantes d’approfondir leurs connaissances dans un
-domaine d’études particulier ou d’acquérir de nouvelles connaissances
-dans d’autres domaines.
-2 Les participants et participantes à ces formations contribuent
-équitablement aux frais.
-Art. 48
-
-Types de formations postgrades
-
-1 Sont notamment considérés comme des formations postgrades :
-
-a) les études postgrades ;
-b) les cours postgrades ;
-c) les cours de perfectionnement professionnel.
-2 Les études postgrades s’inscrivent, en règle générale, dans le
-prolongement d’un diplôme d’une haute école ou d’une école supérieure.
 Elles permettent aux participants et participantes d’approfondir leurs
 connaissances dans un domaine particulier ou d’acquérir des connaissances
 spécifiques dans un domaine nouveau. Un diplôme reconnu par la
@@ -681,18 +732,9 @@ Principes
 de recherche, exerce des activités dans le domaine de la recherche
 appliquée et du développement, assurant ainsi une coopération avec les
 milieux scientifiques et économiques.
-15
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
 2 Les activités de recherche appliquée et de développement prennent la
-
 forme de prestations à des tiers et de projets internes.
-
 3 Ces activités doivent contribuer à la qualité de l’enseignement et à l’essor
-
 économique du canton.
 4 Elles sont fournies, le cas échéant, en collaboration avec les centres de
 compétences des HES ou d’autres instituts.
@@ -712,10 +754,18 @@ avec d’autres écoles et institutions ou avec des entreprises.
 3 Les recettes perçues en relation avec ces inventions entrent dans les
 ressources de la HEF-TG.
 4 L’inventeur a droit à une rétribution spéciale équitable.
-5 Si la HEF-TG renonce, dans les six mois suivant la requête de
-l’inventeur, à entreprendre des mesures adéquates de mise en valeur des
-résultats de la recherche, l’inventeur peut exiger d’être réinvesti de la
-propriété intellectuelle ou de la titularité des droits.
+
+15
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
+428.4
+
+5 Si la HEF-TG renonce, dans les six mois suivant la requête de l’inventeur,
+
+à entreprendre des mesures adéquates de mise en valeur des résultats de la
+recherche, l’inventeur peut exiger d’être réinvesti de la propriété
+intellectuelle ou de la titularité des droits.
 Art. 51
 
 Fonds de recherche appliquée et de développement
@@ -728,8 +778,31 @@ a) une partie du produit de l’activité des écoles menée dans les domaines
 de la recherche appliquée et du développement, du transfert de
 technologie et des services ;
 b) des dons, legs et autres contributions semblables.
-3 Il sert à couvrir notamment les frais de lancement des projets de
-recherche appliquée et de développement.
+3 Il sert à couvrir notamment les frais de lancement des projets de recherche
+appliquée et de développement.
+Art. 52
+
+b) Gestion et contrôle
+
+1 Le Fonds est géré par un comité de gestion formé du directeur ou de la
+
+directrice général-e, qui le préside, et des quatre représentants ou
+représentantes désignés en son sein par le conseil d’école.
+2 Les directeurs ou directrices des écoles participent aux séances avec voix
+consultative.
+3 La gestion du Fonds fait l’objet d’un contrôle de l’Inspection des finances.
+Art. 53
+
+Modalités
+
+1 Le règlement d’exécution fixe les modalités de la collaboration de la HEF-
+
+TG avec des tiers, le statut du personnel agissant dans ce cadre ainsi que les
+conditions d’utilisation du Fonds.
+2 La HEF-TG tient à jour un inventaire permanent des projets, du personnel
+et des contrats se rapportant aux activités de recherche appliquée et de
+développement, de prestations de service et de soutien à l’économie. Cet
+inventaire peut faire l’objet de contrôles par la Direction.
 
 16
 
@@ -737,27 +810,6 @@ Haute Ecole fribourgeoise de technique et de gestion – L
 
 428.4
 
-Art. 52
-b) Gestion et contrôle
-1 Le Fonds est géré par un comité de gestion formé du directeur ou de la
-directrice général-e, qui le préside, et des quatre représentants ou
-représentantes désignés en son sein par le conseil d’école.
-2 Les directeurs ou directrices des écoles participent aux séances avec voix
-consultative.
-3 La gestion du Fonds fait l’objet d’un contrôle de l’Inspection des
-finances.
-Art. 53
-
-Modalités
-
-1 Le règlement d’exécution fixe les modalités de la collaboration de la
-
-HEF-TG avec des tiers, le statut du personnel agissant dans ce cadre ainsi
-que les conditions d’utilisation du Fonds.
-2 La HEF-TG tient à jour un inventaire permanent des projets, du personnel
-et des contrats se rapportant aux activités de recherche appliquée et de
-développement, de prestations de service et de soutien à l’économie. Cet
-inventaire peut faire l’objet de contrôles par la Direction.
 CHAPITRE 10
 Financement et gestion financière
 Art. 54
@@ -775,48 +827,44 @@ des tiers ;
 – revenus provenant de prestations données à la HES-SO ou à
 d’autres écoles ou établissements membres de celle-ci ;
 b) sommes provenant de la HES-SO :
-
-17
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-–
-–
-
-428.4
-
-montant forfaitaire par étudiant ou étudiante, différencié selon les
+– montant forfaitaire par étudiant ou étudiante, différencié selon les
 filières d’études ;
-montant d’impulsion provenant de la réserve stratégique.
-
+– montant d’impulsion provenant de la réserve stratégique.
 Art. 55
 Solde non couvert et fonds de régularisation des résultats
 1 Au besoin, l’Etat prend en charge le solde des dépenses non couvert par
 les ressources énumérées à l’article 54 de la présente loi.
-2 Il constitue à cet effet un fonds de régularisation des résultats, de 1
-million de francs au maximum. L’excédent éventuel est versé à l’Etat.
+2 Il constitue à cet effet un fonds de régularisation des résultats, de 1 million
+de francs au maximum. L’excédent éventuel est versé à l’Etat.
 Art. 56
 
 Comptabilité
 a) Directives fédérales et de la HES-SO
 1 La HEF-TG assure les liens financiers avec la HES-SO.
 2 La comptabilité est établie conformément aux directives de l’Office
-fédéral de la formation professionnelle et de la technologie ainsi qu’à
-celles de la HES-SO.
+fédéral de la formation professionnelle et de la technologie ainsi qu’à celles
+de la HES-SO.
 Art. 57
 b) Directives de l’Etat
 Le budget et les comptes des écoles sont également établis conformément
 au plan comptable de l’Etat.
+
+17
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
 Art. 58
+
+428.4
 
 Bâtiments
 
 1 L’Etat met à la disposition de la HEF-TG les bâtiments dont elle a besoin
 
 et en assure l’entretien.
-2 Sur décision de la direction générale, les locaux, avec leurs installations
-et appareils, peuvent être mis à la disposition de tiers, moyennant, en
-principe, une rétribution.
+2 Sur décision de la direction générale, les locaux, avec leurs installations et
+appareils, peuvent être mis à la disposition de tiers, moyennant, en principe,
+une rétribution.
 CHAPITRE 11
 Voies de droit
 Art. 59
@@ -826,30 +874,25 @@ a) Réclamation
 1 Toute décision affectant ou pouvant affecter le statut d’un étudiant ou
 d’une étudiante peut, dans les dix jours, faire l’objet d’une réclamation
 écrite au directeur ou à la directrice d’école.
-
-18
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
-2 Toute
-
-décision relative à l’attribution du diplôme peut, dans les cinq
-jours, faire l’objet d’une réclamation écrite au jury, constitué de
-l’ensemble des examinateurs ou examinatrices et des experts ou expertes.
-3 L’évaluation du travail, du comportement ou des aptitudes d’un étudiant
-ou d’une étudiante ne peut être revue que sous l’angle de l’arbitraire.
+2 Toute décision relative à l’attribution du diplôme peut, dans les cinq jours,
+faire l’objet d’une réclamation écrite au jury, constitué de l’ensemble des
+examinateurs ou examinatrices et des experts ou expertes.
+3…
 4 L’autorité de réclamation statue à bref délai.
 5 Le règlement arrête la procédure de réclamation.
 Art. 60
+
 b) Recours
+
 1 Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
+
 d’un recours à la Direction.
 2 La décision de la Direction peut, dans les trente jours, faire l’objet d’un
 recours au Tribunal cantonal.
 Art. 61
+
 Autres décisions
+
 Les autres décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
@@ -858,9 +901,16 @@ Plainte
 1 Lorsque la voie de la réclamation ou du recours n’est pas ouverte,
 l’étudiant ou l’étudiante peut déposer une plainte contre les actes ou les
 omissions d’un membre du corps professoral ou de quelque autre personne
-responsable de la HEF-TG qui l’atteignent personnellement et gravement
-et qui violent des dispositions de la présente loi ou des règlements.
+responsable de la HEF-TG qui l’atteignent personnellement et gravement et
+qui violent des dispositions de la présente loi ou des règlements.
+18
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
+428.4
+
 2 L’autorité de plainte statue sur le bien-fondé de la plainte et informe le
+
 plaignant ou la plaignante de la suite qu’elle lui a donnée.
 3 Les frais de procédure peuvent être mis à la charge de l’auteur-e d’une
 plainte téméraire ou abusive.
@@ -870,21 +920,19 @@ frais de procédure à sa charge.
 5 Le règlement désigne les autorités de plainte et fixe la procédure.
 Art. 63
 
-Requêtes, plaintes et recours relatifs aux questions de
-personnel
+Requêtes, plaintes et recours relatifs aux questions de personnel
+
 Les requêtes, plaintes et recours relatifs aux questions de personnel de la
 HEF-TG sont régis par la législation sur le statut du personnel de l’Etat.
-19
-
-Haute Ecole fribourgeoise de technique et de gestion – L
-
-428.4
-
 CHAPITRE 12
 Dispositions transitoires et finales
 Art. 64
+
 Droit transitoire
-1 Les étudiants et étudiantes qui ont commencé leur formation
+
+1
+
+Les étudiants et étudiantes qui ont commencé leur formation
 antérieurement au premier cycle d’études HES restent régis par les
 anciennes dispositions.
 2 Les procédures en cours lors de l’entrée en vigueur de la présente loi
@@ -904,9 +952,17 @@ Les organes de la HEF-TG arrêtent les règlements nécessaires à la mise en
 œuvre de la présente loi dans les douze mois qui suivent son entrée en
 vigueur.
 Art. 68
+
 Exécution et entrée en vigueur
+
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
+19
+
+Haute Ecole fribourgeoise de technique et de gestion – L
+
+428.4
+
 1) Date d’entrée en vigueur : 1er janvier 2002 (ACE 27.11.2001).
 
 20
