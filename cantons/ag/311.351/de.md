@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.351"
 title: "Verordnung über die Stellvertreter und Assistenten von Medizinalpersonen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/512/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/114"
 format: "pdf"
 ---
@@ -89,17 +89,17 @@ für Zahnarztpraxen gemäss § 6 Abs. 3 der Verordnung über die Zahnärzte
 vom 3. November 1961 1) ein zweiter Assistent bewilligt werden.
 2
 Die Bewilligung kann an Bedingungen geknüpft, befristet und nach
-Massgabe der Bestimmungen von § 19 des Gesetzes über das öffentliche
-Gesundheitswesen vom 28. November 1919 2) jederzeit entzogen werden.
-Im Übrigen gilt für den Widerruf § 26 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli 1968 3).
+Massgabe der Bestimmungen von § 21 des Gesundheitsgesetzes (GesG)
+vom 10. November 1987 2) jederzeit entzogen werden. Im Übrigen gilt für
+den Widerruf § 37 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 3). 4)
 
 1) SAR 311.335
-2) AGS
+2) SAR 301.100
+3) SAR 271.200
+4) Fassung gemäss Ziff. 14. der Verordnung über die Anpassung der kantonalen
 
-Bd. 2 S. 203; der genannten Bestimmung entspricht heute § 21 des
-Gesundheitsgesetzes (GesG) vom 10. November 1987, in Kraft seit 1. Mai 1988
-(SAR 301.100).
-3) SAR 271.100
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 458).
 
 2
 
@@ -129,23 +129,25 @@ Der Stellvertreter einer Medizinalperson darf keinen Assistenten
 beschäftigen.
 
 IV. Schlussbestimmungen
-§ 8
-Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Rechtsschutz
-Gesetzes über das öffentliche Gesundheitswesen vom 28. November
-1919 2) und des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
-1968 3).
+§ 8 2)
 § 9
 Übertretungen der Vorschriften dieser Verordnung werden nach Mass- Strafgabe von § 40 des Gesetzes über das öffentliche Gesundheitswesen vom bestimmungen
-28. November 1919 4) bestraft.
+28. November 1919 3) bestraft.
+§ 10
+1
+Inkrafttreten,
+Diese Verordnung tritt am 1. März 1971 in Kraft.
+Aufhebung
+2
+Das Regulativ über die Stellvertreter und Assistenten von Medizinal- bisherigen Rechts
+personen vom 21. Juni 1922 ist aufgehoben.
 
 1) SAR 311.335
-2) AGS
+2) Aufgehoben durch Ziff. 14. der Verordnung über die Anpassung der kantonalen
 
-Bd. 2 S. 203; der genannten Bestimmung entspricht heute § 64 des
-Gesundheitsgesetzes (GesG) vom 10. November 1987, in Kraft seit 1. Mai 1988
-(SAR 301.100).
-3) SAR 271.100
-4) AGS Bd. 2 S. 203; der genannten Bestimmung entspricht heute § 66 des
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 458).
+3) AGS Bd. 2 S. 203; der genannten Bestimmung entspricht heute § 66 des
 Gesundheitsgesetzes (GesG) vom 10. November 1987, in Kraft seit 1. Mai 1988
 (SAR 301.100).
 
@@ -153,16 +155,6 @@ Gesundheitsgesetzes (GesG) vom 10. November 1987, in Kraft seit 1. Mai 1988
 
 311.351
 
-V Stellvertreter und Assistenten von Medizinalpersonen
-
-Inkrafttreten,
-Aufhebung
-bisherigen Rechts
-
-§ 10
-1
-Diese Verordnung tritt am 1. März 1971 in Kraft.
-2
-Das Regulativ über die Stellvertreter und Assistenten von Medizinalpersonen vom 21. Juni 1922 ist aufgehoben.
-
 4
+
+V Stellvertreter und Assistenten von Medizinalpersonen
