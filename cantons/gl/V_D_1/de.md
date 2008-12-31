@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1"
 title: "Sachversicherungsgesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36351/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/36353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7252"
 format: "pdf"
 ---
@@ -554,7 +554,6 @@ vom Geschädigten selber mit eigenen Mitteln auszuführen.
 Art. 55
 Ausschlüsse
 1 Nicht berücksichtigt werden Schäden:
-
 a. an Kulturland, welches im Eigentum oder in der Unterhaltspflicht des
 Bundes oder des Kantons steht. Berücksichtigt werden dagegen Schäden an landwirtschaftlichen Kulturen, sofern das Land an Dritte verpachtet ist;
 b. auf Alpen und an Waldungen;
@@ -566,12 +565,13 @@ künstliche Stauungen oder auf sonstige fehlerhafte Werkanlagen zurückzuführen
 e. die einen in der Verordnung festgelegten Mindestbetrag nicht übersteigen.
 2 Nicht vergütet werden ausserdem Aufwendungen für schadenverhütende
 Massnahmen.
+
 Art. 56
 Ansatz der Entschädigung
 1
 Der Kulturschadenfonds richtet in Ergänzung der Leistungen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden Entschädigungen von höchstens 80 Prozent des Schadens aus. Zusammen mit
 
-1. 7. 2002 – 27
+1. 7. 2008 – 33
 
 13
 
@@ -599,19 +599,20 @@ auf bestimmte Zeit angemessen erhöhen.
 3 Für die Verbindlichkeit des Kulturschadenfonds haftet nur sein Vermögen.
 
 V. Rechtsschutz
-Art. 58
+Art. 58 *
 Verwaltungsrechtspflege
 1 Gegen Verfügungen der Geschäftsleitung kann binnen 30 Tagen bei der
 
 Verwaltungskommission Beschwerde erhoben werden.
 2 Das Verfahren vor der Verwaltungskommission ist kostenlos.
 3 Entscheide der Verwaltungskommission unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
-4 Über die Höhe der Entschädigungen des Kulturschadenfonds entscheidet
-die Verwaltungskommission endgültig.
+4 . . . . . .**
 Art. 59
 Zivilrechtspflege
 Ansprüche aus privaten Versicherungsverträgen mit der Sachversicherung
 und Ersatzansprüche sind beim Zivilrichter geltend zu machen.
+
+** Aufgehoben LG 2008 per 1. Januar 2009
 
 14
 
@@ -639,14 +640,25 @@ LG 1. Mai 2005
 (SBE 9. Bd. Heft 4 S. 214)
 Art. 11a (n) in Kraft ab 1. Januar 2005 (rückwirkend)
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 46)
+9.
+Bd.
+Heft
+6
+S.
+000
 Art. 2 Bst. d und e (n), 5 Abs. 2, 6 Abs. 1 und 2, 7 Abs. 1, 9 Abs. 2, 11,
 13 in Kraft ab sofort (RVO)
+LG 4. Mai 2008
+(SBE 10. Bd. Heft 7 S. 516)
+Art. 58 Abs. 4 (+) in Kraft ab 1. Januar 2009 (Rechtsweggarantie);
+Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7
+S. 521 Ziff. III
 
 1)
 
 B RR 18. April 1994
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 15
