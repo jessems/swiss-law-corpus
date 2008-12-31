@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130720/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/130735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "pdf"
 ---
 
-Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2006 (en vigueur)
+Adopté le 26.09.1989, entrée en vigueur le 01.01.1990 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur les Retraites Populaires
@@ -90,16 +90,18 @@ Art. 9
 Gérance d'autres institutions
 1
 Les RP peuvent assumer la gérance d'institutions de pensions ou d'assurances.
+
+831.41
+
+L. Retraites populaires
+
 Art. 10
 Contrats de collaboration
 1
 Les RP peuvent conclure avec d'autres institutions d'assurances des contrats de collaboration ou de réassurance pour
 l'assurance des risques vieillesse, invalidité et décès.
 
-831.41
 Chapitre III
-
-L. Retraites populaires
 
 Gestion et contrôle
 
@@ -179,18 +181,18 @@ Art. 16
 Restitution des prestations
 1
 Les prestations indûment touchées doivent être restituées dans les limites des articles 62 et suivants CO A.
-2
-3
-
-Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
-
-Le conseil d'administration peut libérer l'intéressé de tout ou partie de la restitution due en vertu de l'alinéa 1er, lorsqu'il
-était de bonne foi et serait mis dans une situation difficile.
 
 Prévoyance professionnelle
+2
 
 831.41
 
+Des intérêts sont dus lorsque des prestations ont été obtenues de manière abusive.
+
+3
+
+Le conseil d'administration peut libérer l'intéressé de tout ou partie de la restitution due en vertu de l'alinéa 1er, lorsqu'il
+était de bonne foi et serait mis dans une situation difficile.
 Art. 17
 Subrogation
 1
@@ -213,28 +215,26 @@ Chapitre V
 Voies de droit
 
 Art. 20
-Réclamation
+Réclamation 2
 1
-Tout assuré ou ayant droit peut déposer une réclamation contre une décision des RP portant sur ses droits ou ses
-obligations. La réclamation doit être écrite, brièvement motivée et adressée aux RP dans les trente jours dès la notification
-de la décision.
+Tout assuré ou ayant droit peut déposer auprès des RP une réclamation contre une décision portant sur ses droits ou ses
+obligations.
 2
 
-Après examen, le conseil d'administration notifie à l'intéressé une nouvelle décision motivée et indiquant les voie et délai
-de recours (art. 21).
+La loi sur la procédure administrative A est applicable.
+
 3
 
 A défaut de recours, la décision du conseil d'administration est exécutoire au sens de l'article 80 de la loi fédérale sur la
-poursuite pour dettes et la faillite A.
+poursuite pour dettes et la faillite B.
 Art. 21
-Recours
+Recours 2
 1
-L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal des assurances contre les décisions du conseil
+L'assuré ou ses ayants droit peuvent interjeter recours au Tribunal cantonal contre les décisions du conseil
 d'administration portant sur leurs droits ou leurs obligations.
 2
 
-Le recours s'exerce par acte écrit adressé au Tribunal des assurances dans les trente jours dès la notification de la décision
-attaquée.
+La loi sur la procédure administrative A est applicable.
 
 Chapitre VI
 
@@ -260,7 +260,7 @@ Tableau des modifications ( LRP )
 831.41
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.01.2009
 
 Loi sur les Retraites Populaires (LRP)
 du 26.09.1989
@@ -306,7 +306,7 @@ En vigueur le
 Etat
 4
 Introduction
-historique article
+historique
 11
 
 831.41-02
@@ -314,6 +314,10 @@ historique article
 modif. en
 
 (RA/FAO 11.11.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -325,15 +329,13 @@ Alinéa(s)
 1-2
 
 En vigueur le
-Inconnue
-Inconnue
 
 Etat
 Modification
 Modification
 
-historique article
-historique article
+historique
+historique
 
 831.41
 
@@ -375,4 +377,8 @@ Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 Comm. C : Règlement du 05.01.1990 d'organisation des Retraites Populaires ( RSV 831.41.2)
 
 Art. 20 lien vers article
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+
+Art. 21 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
