@@ -3,14 +3,14 @@ jurisdiction: "GE"
 number: "B 4 10.03"
 title: "Règlement sur les émoluments de l'administration cantonale"
 lang: "fr"
-version: "2007-06-07"
-source: "https://www.lexfind.ch/tolv/176348/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/176349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31503"
 format: "pdf"
 ---
 
 Règlement sur les émoluments de
-l'administration cantonale
+l’administration cantonale
 (REmAC)
 
 B 4 10.03
@@ -19,89 +19,39 @@ Tableau historique
 du 15 septembre 1975
 (Entrée en vigueur : 1 er janvier 1976)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Principes
 Art. 1 Disposition générale
-1 La chancellerie d'Etat et les départements perçoivent, pour le compte de l'Etat, les émoluments conformément aux dispositions du présent règlement.
+1 La chancellerie d’Etat et les départements perçoivent, pour le compte de l’Etat, les émoluments conformément aux dispositions du présent règlement.
 2 Sont réservés les émoluments fixés par des dispositions réglementaires particulières.
 Art. 2 (4) Principe
-Les prestations particulières fournies par l'Etat de Genève et les établissements publics qui en dépendent impliquent en général la perception d'une taxe ou d'un émolument auprès des
+Les prestations particulières fournies par l’Etat de Genève et les établissements publics qui en dépendent impliquent en général la perception d’une taxe ou d’un émolument auprès des
 intéressés.
 Art. 3 (4) Couverture des frais
-La taxe ou l'émolument peut couvrir l'ensemble des frais internes engagés par l'Etat en vue de fournir des prestations particulières, demandées ou causées par les intéressés.
+La taxe ou l’émolument peut couvrir l’ensemble des frais internes engagés par l’Etat en vue de fournir des prestations particulières, demandées ou causées par les intéressés.
 Art. 4 (4) Proportionnalité
-Une certaine proportionnalité doit exister entre le montant de la taxe ou de l'émolument et l'utilité ou l'avantage procuré à l'intéressé.
+Une certaine proportionnalité doit exister entre le montant de la taxe ou de l’émolument et l’utilité ou l’avantage procuré à l’intéressé.
 Art. 5 (4) Domicile fiscal
-Lors de la fixation des taxes et des émoluments, le Conseil d'Etat peut prévoir des sommes différentes selon que les intéressés sont assujettis ou non au paiement des contributions
+Lors de la fixation des taxes et des émoluments, le Conseil d’Etat peut prévoir des sommes différentes selon que les intéressés sont assujettis ou non au paiement des contributions
 publiques de base (impôts sur le revenu et la fortune, impôts sur le capital et le bénéfice) dans le canton.
 Art. 6 (4) Adaptation
-Lors de l'élaboration du budget annuel, les départements sont tenus d'examiner si les taxes et les émoluments qu'ils perçoivent sont toujours adaptés aux principes énoncés aux articles
-2, 3 et 4.
+Lors de l’élaboration du budget annuel, les départements sont tenus d’examiner si les taxes et les émoluments qu’ils perçoivent sont toujours adaptés aux principes énoncés aux
+articles 2, 3 et 4.
 
-Chapitre II Chancellerie d'Etat
-Art. 7 (5) Arrêtés du Conseil d'Etat
-a) Autorisation de pratiquer en qualité de :
-1° agent d'affaires
+Chapitre II Chancellerie d’Etat
+Art. 7 (5) Arrêtés du Conseil d’Etat
+a) Naturalisation
 
-500 F (19)
+350 F (21)
 
-2° agent en fonds de commerce
-
-500 F (19)
-
-3° agent de renseignements commerciaux
-
-500 F (19)
-
-4° détective privé
-
-500 F (19)
-
-b) Brevet de notaire
-
-2 000 F(19)
-
-c) Brevet d'avocat
-
-400 F
-
-d) Inscription au tableau des avocats-stagiaires
-
-150 F (18)
-
-e) Brevet d'huissier judiciaire
-
-350 F
-
-f) Autorisation de plaider (art. 133 loi sur l'organisation judiciaire)
-
-150 F
-
-g) Naturalisation
-
-350 F (19)
-
-h) Arrêtés divers
-
-20 à 1 000 F (19)
+b) Arrêtés divers 20 à 1 000 F (21)
 
 [Art. 7A, 7B] (17)
 Art. 8 (4) Divers
-a) Extrait de registre
-
-5 F (19)
-
-b) Carte de légitimation des agents de renseignements et de leurs employés (art. 16 du règlement d'exécution de la loi sur les agents intermédiaires) :
-1° délivrance
-
-100 F
-
-2° duplicata
-
-60 F(19)
-
+a) Extrait de registre 5 F(19)
+b) (21)
 Art. 9 (4) Nationalité et identité
 a) Certificat de nationalité
 
@@ -109,20 +59,20 @@ a) Certificat de nationalité
 
 b) Certificat de vie
 
-5 F (20)
+5 F(20)
 
 c) Carte de renseignements
 
-8 F (19)
+8 F(19)
 
-d) Contrôle d'identité pour demande de casier judiciaire 10 F(19)
+d) Contrôle d’identité pour demande de casier judiciaire 10 F(19)
 e) Acte de signalement
 
 10 F(19)
 
 Chapitre III Administration cantonale
 Art. 10(4) Travaux et recherches
-Pour les recherches diverses, la chancellerie et les départements perçoivent un émoluments de 20 F à 200 F de l'heure.
+Pour les recherches diverses, la chancellerie et les départements perçoivent un émolument de 20 F à 200 F de l’heure.
 Art. 10A(6) Reproduction de documents
 Par photocopie de page ou fraction de page, la chancellerie et les départements perçoivent un émolument de 2 F, et de 1 F à partir de la 11 e page.
 
@@ -134,8 +84,8 @@ Le présent règlement entre en vigueur le 1 er janvier 1976.
 Art. 13(15) Dispositions transitoires
 Modification du 25 juillet 2001
 
-Ne donne pas lieu à émolument le remplacement - consécutif à l'entrée en vigueur de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses
-entreprises du domaine médical, du 11 mai 2001 - de lettres d'autorisation du Conseil d'Etat concernant certains professionnels de la santé par des arrêtés d'autorisation de pratique.
+Ne donne pas lieu à émolument le remplacement – consécutif à l’entrée en vigueur de la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses
+entreprises du domaine médical, du 11 mai 2001 – de lettres d’autorisation du Conseil d’Etat concernant certains professionnels de la santé par des arrêtés d’autorisation de pratique.
 
 RSG
 
@@ -157,12 +107,6 @@ Entrée en vigueur
 12.12.1977
 02.04.1980
 23.12.1980
-
-04.03.1976
-22.12.1977
-15.04.1980
-01.01.1981
-
 01.12.1982
 05.02.1986
 28.05.1986
@@ -175,6 +119,10 @@ Entrée en vigueur
 28.07.1999
 25.07.2001
 
+04.03.1976
+22.12.1977
+15.04.1980
+01.01.1981
 01.01.1983
 13.02.1986
 05.06.1986
@@ -198,15 +146,16 @@ Entrée en vigueur
 18.01.2007
 
 30.05.2007
+18.12.2008
 
 07.06.2007
+01.01.2009
 
 Modifications :
 1. n. : 2/f
 2. n. : 4/i; a. : 3/a
 3. n.t. : 2/a 14°, 2/a 15°, 2/a 17°
-4. n. : (d. : 2-7
-7-12) 2-6
+4. n. : (d. : 2-7 >> 7-12) 2-6
 5. n.t. : 7, 8/b, 9/b-d
 6. n. : 10A
 7. n.t. : 9/i
@@ -225,9 +174,6 @@ a. : 7A/a 19°, 7A/b 15°, 7B/a 5°, 7B/b 3°, 7B/b 6°
 18. n.t. : 7/d, 9/d, 9/f, 9/g, 9/h
 19. n. : 7/g, 7/h;
 n.t. : 7/a, 7/b;
-a. : 7 (sous-note), 8/b ( d. : 8/c-d
+a. : 7 (sous-note), 8/b ( d. : 8/c-d >> 8/a-b), 9/a-c ( d. : 9/d-h >> 9/a-e)
 20. n.t. : 9/b
-
-8/a-b), 9/a-c (d. : 9/d-h
-
-9/a-e)
+21. a. : 7/a-f (d. : 7/g-h >> 7/a-b), 8/b
