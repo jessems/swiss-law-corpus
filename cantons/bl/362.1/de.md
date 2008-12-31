@@ -3,53 +3,63 @@ jurisdiction: "BL"
 number: "362.1"
 title: "Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/9594/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/9595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2678"
 format: "pdf"
 ---
 
+1
+
 362.1
 
-1
-Erlasstitel
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
 
 Dekret
 über die Einkommensobergrenzen und den Prozentanteil
 in der Prämienverbilligung
+
+Erlasstitel
+
+Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung
+
+Vom 21. September 2006
 
 SGS-Nr.
 
 362.1
 
+GS 35.1060
+
 GS-Nr.
 
 35.1060
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 8a Absatz 1 des
+Einführungsgesetzes vom 25. März 1996 1 zum Bundesgesetz über die Krankenversicherung (EG KVG), beschliesst:
 
-Erlass-Datum
-
-21. September 2006
-
+Erlassdatum 21. September 2006
 In Kraft seit
 
 1. Januar 2007
 
-Inkrafttreten der
-letzten Änderung
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
 
-1. Januar 2009
+GS-Nr.
 
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+In Kraft seit
 
-Dekret
-über die Einkommensobergrenzen und den Prozentanteil
-in der Prämienverbilligung
-Vom 21. September 2006
+25.09.2008
 
-GS 35.1060
+36.783
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 8a Absatz 1 des
-Einführungsgesetzes vom 25. März 1996 1 zum Bundesgesetz über die Krankenversicherung (EG KVG), beschliesst:
+01.01.2009
+
+Bemerkungen
+
 §1
 
 Einkommensobergrenzen
@@ -92,9 +102,9 @@ Fassung vom 25. September 2008 (GS 36.783), in Kraft seit 1. Januar 2009.
 
 82 - 1.1.2009
 
-362.1
-
 2
+
+362.1
 
 §3
 Aufhebung bisherigen Rechts
