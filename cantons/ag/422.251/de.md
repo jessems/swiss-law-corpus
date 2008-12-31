@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/4856/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/4861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -17,27 +17,34 @@ Verordnung
 Vom 7. November 2007
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 35 Abs. 1 des Gesetzes über die Berufs- und Weiterbildung
-(GBW) vom 6. März 2007 1) sowie Art. 12 Abs. 2, 23 Abs. 2, 24 Abs. 2,
-25 Abs. 1, 35 und 37 Abs. 2 der Verordnung über die Berufsmaturität
-(Berufsmaturitätsverordnung) vom 30. November 1998 2),
+gestützt auf die §§ 18 Abs. 2 und 35 Abs. 1 des Gesetzes über die Berufsund Weiterbildung (GBW) vom 6. März 2007 1) sowie Art. 12 Abs. 2, 23
+Abs. 2, 24 Abs. 2, 25 Abs. 1, 35 und 37 Abs. 2 der Verordnung über die
+Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November
+1998 2), 3)
 beschliesst:
-
-I.
 
 1. Aufnahme
 1.1. Allgemeine Bestimmungen
 § 1
 1
 In das erste Semester einer lehrbegleitenden Berufsmittelschule wird Lehrbegleitende
-definitiv aufgenommen, wer an der Abschlussprüfung der aargauischen Berufsmittelschulen
-Bezirksschule die Übertrittberechtigung erlangt hat oder über einen
-gleichwertigen Schulabschluss verfügt. Mit einer Probezeit von einem
-Semester wird aufgenommen, wer im Zeugnis für das erste Semester der
-4. Klasse der Bezirksschule in denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden, einen Notendurchschnitt von
+Berufsmitteldefinitiv aufgenommen, wer 4)
+schulen
+a) an der Abschlussprüfung der aargauischen Bezirksschule die
+Übertrittsberechtigung erlangt hat oder über einen gleichwertigen
+Schulabschluss verfügt,
+b) im Zeugnis für das erste Semester der 4. Klasse der Bezirksschule in
+denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil
+bilden, einen Notendurchschnitt von mindestens 4,4 erzielt hat. Die
 
 1) SAR 422.200
 2) SR 412.103.1
+3) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 549).
+4) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 549).
 
 1
 
@@ -45,8 +52,8 @@ Semester wird aufgenommen, wer im Zeugnis für das erste Semester der
 
 V Berufsmaturität BMS
 
-mindestens 4,4 erzielt hat. Die Zeugnisnoten in den Fächern Musik und
-Zeichnen werden dabei zu einer Note zusammengefasst. 1)
+Zeugnisnoten in den Fächern Musik und Zeichnen werden dabei zu
+einer Note zusammengefasst.
 2
 Wer die Voraussetzungen von Absatz 1 nicht erfüllt, hat eine Aufnahmeprüfung gemäss §§ 5 ff. zu bestehen.
 
@@ -59,6 +66,8 @@ Laufende
 Lehrgänge
 
 Aufnahmeentscheid
+
+2
 
 § 2
 1
@@ -87,14 +96,6 @@ Besonderheiten des Einzelfalls.
 
 § 4
 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
-
-1) Fassung
-
-gemäss Ziff. II./2. der Verordnung über die Mittelschulen
-(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
-(AGS 2008 S. 100).
-
-2
 
 422.251
 
@@ -186,19 +187,20 @@ Bestehensnormen
 
 Gültigkeit
 
-§ 10
+§ 10 2)
 Eine bestandene Aufnahmeprüfung berechtigt zum Eintritt auf Beginn
-eines der beiden auf die Aufnahmeprüfung folgenden Schuljahrs.
+eines der beiden auf die Prüfung folgenden Schuljahre.
 
-§ 9
-Die Aufnahmeprüfung ist bestanden, wenn in den geprüften Fächern ein
-Notendurchschnitt von mindestens 4 erreicht wird und nicht mehr als eine
-Prüfungsnote unter 4 liegt. Die Prüfungsnoten von Französisch und Englisch werden zu einer Note verrechnet. 1)
+§ 9 1)
+Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt
+die Fremdsprachennote.
 2
-Die Noten werden auf halbe Noten gerundet.
+Die Aufnahmeprüfung ist bestanden, wenn
+a) die Fachnote Fremdsprachen und die Fachnoten in den beiden anderen Prüfungsfächern einen Notendurchschnitt von wenigstens 4 ergeben und
+b) von den drei Fachnoten nicht mehr als eine Note unter 4 erzielt
+wurde.
 3
-Die Fächer Französisch und Englisch werden einfach, die übrigen
-Fächer doppelt gewichtet.
+Die Noten in sämtlichen Prüfungsfächern und die Fachnote Fremdsprachen werden auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezimalstelle gerundet.
 
 2. Unterricht und Promotion
 
@@ -219,17 +221,15 @@ Bunds verfügt, wird in lehrbegleitenden Berufsmittelschulen auf Gesuch
 hin von der Schulleitung vom Unterricht in diesem Fach dispensiert.
 2
 Wer in den Grundlagenfächern Französisch und Englisch über ein externes Sprachdiplom gemäss der jeweils aktuellen Evaluationstabelle der
-Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission 2)
-verfügt, wird in den Lehrgängen für gelernte Berufsleute auf Gesuch hin
-von der Schulleitung vom Unterricht, von den Prüfungen und vom
-Berufsmaturitätsabschluss dispensiert. Im Notenausweis wird der Vermerk «dispensiert» eingetragen.
+Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission 3)
+1) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
 
-1) Fassung
+2009 (AGS 2008 S. 549).
+2) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
 
-gemäss Ziff. II./2. der Verordnung über die Mittelschulen
-(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
-(AGS 2008 S. 100).
-2) Die Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission kann
+2009 (AGS 2008 S. 549).
+3) Die Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission kann
+
 bei der Abteilung Berufsbildung und Mittelschule des Departements Bildung,
 Kultur und Sport bezogen werden.
 
@@ -239,6 +239,9 @@ Kultur und Sport bezogen werden.
 
 V Berufsmaturität BMS
 
+verfügt, wird in den Lehrgängen für gelernte Berufsleute auf Gesuch hin
+von der Schulleitung vom Unterricht, von den Prüfungen und vom
+Berufsmaturitätsabschluss dispensiert. Im Notenausweis wird der Vermerk «dispensiert» eingetragen.
 § 13
 Die Schulleitung entscheidet über die Promotion.
 
@@ -277,24 +280,23 @@ Erfahrungsnoten beteiligten Lehrpersonen zusammen.
 2
 Die Expertinnen beziehungsweise Experten sowie die Koexaminatorinnen beziehungsweise Koexaminatoren können mit beratender Stimme
 teilnehmen.
-3
-Der Notenkonvent stellt der Abteilung Berufsbildung und Mittelschule
-Antrag auf Erteilung oder Verweigerung des Berufsmaturitätsausweises.
-Er entscheidet mit einfachem Mehr.
 
 5
 
 422.251
+
+V Berufsmaturität BMS
+
+Der Notenkonvent stellt der Abteilung Berufsbildung und Mittelschule
+Antrag auf Erteilung oder Verweigerung des Berufsmaturitätsausweises.
+Er entscheidet mit einfachem Mehr.
+3
 
 Qualifikationsentscheid
 
 Prüfungswiederholung
 
 Aktenaufbewahrung
-
-Subsidiäres Recht
-
-V Berufsmaturität BMS
 
 § 18
 Die Abteilung Berufsbildung und Mittelschule entscheidet über Erteilung
@@ -308,8 +310,9 @@ darauf folgenden Prüfungstermin ablegen.
 Die Schulen haben die schriftlichen Prüfungsarbeiten sowie die Prüfungsprotokolle während der Schulzeit und mindestens eines weiteren Jahrs
 oder bis zur rechtskräftigen Erledigung eines Rechtsmittelverfahrens
 aufzubewahren.
+
 § 21
-Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die
+Subsidiäres Recht Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die
 Verordnung über die Berufs- und Weiterbildung (VBW) vom
 7. November 2007 1) anwendbar.
 
@@ -324,17 +327,25 @@ Für den Berufsmaturitätsabschluss massgebend sind die Grundlagenfächer, Schwe
 § 23
 Bei Fremdsprachen können anstelle der Schulprüfungen die Ergebnisse
 von internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt werden.
-
 1) SAR 422.211
 
 6
+
+V Berufsmaturität BMS
+
+422.251
+
+7
 
 422.251
 
 V Berufsmaturität BMS
 
-§ 24
+Form und Dauer
+
 1
+
+§ 24
 Bei der kaufmännischen Richtung wird folgendermassen geprüft:
 Grundlagenfächer
 Deutsch
@@ -360,6 +371,11 @@ Mündlich (mit Hörverständnis)
 Mündlich
 Schriftlich
 
+120 Minuten
+15 Minuten
+90 Minuten
+40 Minuten
+
 20 Minuten
 120 Minuten
 
@@ -371,17 +387,12 @@ Schriftlich
 
 180 Minuten
 
-Form und Dauer
-
-120 Minuten
-15 Minuten
-90 Minuten
-40 Minuten
 90 Minuten
 40 Minuten
 
 Bei der gestalterischen, naturwissenschaftlichen, gesundheitlichen und
-sozialen Richtung wird folgendermassen geprüft:
+sozialen Richtung wird folgendermassen geprüft: 1)
+
 2
 
 Grundlagenfächer
@@ -391,6 +402,7 @@ Französisch
 Englisch
 Englisch
 Geschichte und Staatslehre
+oder
 Volkswirtschaft/
 Betriebswirtschaft/
 Recht (VBR)
@@ -398,11 +410,11 @@ Mathematik
 
 Schriftlich
 Mündlich
-Mündlich (mit Hörverständnis)
+Mündlich (mit
+Hörverständnis)
 Schriftlich
 Mündlich
 Schriftlich
-Schriftlich
 
 120 Minuten
 15 Minuten
@@ -410,39 +422,55 @@ Schriftlich
 
 Schriftlich
 
+90 Minuten
+
+Schriftlich
+
 120 Minuten
 
-60 Minuten
+90 Minuten
 15 Minuten
 90 Minuten
-90 Minuten
 
-7
+1) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 549).
+
+8
 
 422.251
 
 V Berufsmaturität BMS
 
 Schwerpunktfach bei gesundheitlicher und sozialer Richtung
-Natur- und SozialwissenSchriftlich
-schaften
+Naturwissenschaften
+Schriftlich
+oder
+Sozialwissenschaften
+Schriftlich
 Schwerpunktfach bei gestalterischer Richtung
 Gestaltung/Kultur/Kunst
 Schriftlich
 Gestaltung/Kultur/Kunst
 Mündlich
 Schwerpunktfach bei naturwissenschaftlicher Richtung
-Biologie/Ökologie/
+Biologie/Ökologie
 Schriftlich
+oder
 Physik/Chemie
+Schriftlich
 3
+
+120 Minuten
+120 Minuten
 
 120 Minuten
 20 Minuten
 
 120 Minuten
+120 Minuten
 
-Bei der technischen Richtung wird folgendermassen geprüft:
+Bei der technischen Richtung wird folgendermassen geprüft: 1)
 Grundlagenfächer
 Deutsch
 Deutsch
@@ -452,6 +480,7 @@ Englisch
 Englisch
 Geschichte und Staatslehre
 
+oder
 Volkswirtschaft/
 Betriebswirtschaft/
 Recht (VBR)
@@ -460,9 +489,6 @@ Schwerpunktfach
 Physik
 oder
 Chemie
-4
-
-120 Minuten
 
 Schriftlich
 Mündlich
@@ -473,57 +499,70 @@ Mündlich
 Schriftlich
 oder
 Mündlich
+
+120 Minuten
+15 Minuten
+90 Minuten
+15 Minuten
+90 Minuten
+15 Minuten
+90 Minuten
+
 Schriftlich
 oder
 Mündlich
 Schriftlich
 
-120 Minuten
-15 Minuten
-90 Minuten
-15 Minuten
-90 Minuten
-15 Minuten
-90 Minuten
-
-Schriftlich
-
-120 Minuten
-
-Schriftlich
-
-90 Minuten
-
-15 Minuten
 90 Minuten
 15 Minuten
 240 Minuten
 
-… 1)
+Schriftlich
 
-1) Aufgehoben
+120 Minuten
 
-durch Ziff. II./2. der Verordnung über die Mittelschulen
-(Mittelschulverordnung) vom 13. Februar 2008, in Kraft seit 1. August 2008
-(AGS 2008 S. 101).
+Schriftlich
 
-8
+90 Minuten
 
-V Berufsmaturität BMS
+15 Minuten
+
+1) Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 549).
+
+9
 
 422.251
 
-§ 25
-Mündliche Prüfungen können in Gruppen durchgeführt werden. Die Mündliche
+V Berufsmaturität BMS
+
+Die Abteilung Berufsbildung und Mittelschule setzt auf Antrag der
+jeweiligen Schulleitung die in Absatz 2 und 3 nicht abschliessend
+bestimmten Prüfungsfächer und Prüfungsformen für jede Schule individuell fest. 1)
+4
+
+Mündliche
 Prüfungen
+
+Vorzeitige
+Prüfung
+
+Nachprüfung
+
+Ersatzprüfung
+für Kaufleute
+
+§ 25
+Mündliche Prüfungen können in Gruppen durchgeführt werden. Die
 Prüfungszeit ist angemessen zu verlängern.
 § 26
-Eine allfällige vorzeitige Abschlussprüfung in einzelnen Fächern findet Vorzeitige
-jeweils im letzten Semester statt, in welchem das entsprechende Fach Prüfung
+Eine allfällige vorzeitige Abschlussprüfung in einzelnen Fächern findet
+jeweils im letzten Semester statt, in welchem das entsprechende Fach
 unterrichtet worden ist.
 § 27
 1
-Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise Nachprüfung
+Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise
 Berufsmaturanden, die aus entschuldbaren Gründen an Fachprüfungen
 nicht teilnehmen konnten, eine Nachprüfung an, sobald der Hinderungsgrund weggefallen ist.
 2
@@ -531,8 +570,8 @@ Dauert die Hinderung länger als drei Monate, ist die Nachprüfung im
 Rahmen der nächsten ordentlichen Prüfungsperiode abzulegen.
 § 28
 1
-Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat, Ersatzprüfung
-erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann für Kaufleute
+Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat,
+erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann
 erweiterte Grundbildung (E-Profil), sofern die Bedingungen für dessen
 Erwerb erfüllt sind.
 2
@@ -546,6 +585,17 @@ E-Profils absolvieren.
 4
 Die Ersatzprüfung kann unmittelbar im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt
 werden.
+
+1) Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar
+
+2009 (AGS 2008 S. 549).
+
+10
+
+V Berufsmaturität BMS
+
+422.251
+
 § 29
 1
 Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung Bewertung der
@@ -557,25 +607,14 @@ Im Falle einer Ersatzprüfung nach § 29 Abs. 3 wird die interdisziplinäre
 Projektarbeit nach den Anforderungen des E-Profils neu beurteilt. Die
 Noten der Ausbildungseinheiten werden unverändert übernommen.
 
-9
-
-422.251
-
-V Berufsmaturität BMS
-
 4. Übergangs- und Schlussbestimmungen
-
-Aufnahmeprüfungsfach
-Englisch
-
-Publikation und
-Inkrafttreten
-
-10
-
 § 30
-An der Aufnahmeprüfung im Jahr 2008 wird das Fach Englisch nicht
+An der Aufnahmeprüfung im Jahr 2008 wird das Fach Englisch nicht Aufnahmeprüfungsfach
 geprüft.
+Englisch
 § 31
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
+Inkrafttreten
 am 1. Januar 2008 in Kraft.
+
+11
