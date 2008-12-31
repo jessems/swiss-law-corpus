@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.13"
 title: "Verordnung über die Besondere Rechnung der Berner Fachhochschule"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/111027/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20689"
 format: "pdf"
 ---
@@ -87,6 +87,15 @@ bilanzierten Gewinns oder Verlusts.
 
 Gewinn oder Verlust und die sich allenfalls ergebenden Korrekturbuchungen. Diese werden im
 nachfolgenden Rechnungsjahr im Rahmen des Geschäftsberichts ausgewiesen.
+Art. 4b [Eingefügt am 3. 9. 2008]
+3. Limitierung des Übertrags
+1 Der definitiv zu übertragende Gewinn oder Verlust darf jährlich zehn Prozent des Saldos des
+
+genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht übersteigen.
+2 Die Bilanzpositionen der Einlagen im Konto «Rücklagen Globalbudgetbereiche » dürfen insgesamt
+
+zwanzig Prozent des Saldos des genehmigten Voranschlags der Finanz- und Betriebsbuchhaltung nicht
+übersteigen.
 Art. 5
 Finanzinformationssystem (FIS) der Berner Fachhochschule (BFH)
 1 Die Berner Fachhochschule erstellt, unterhält und koordiniert ihr Finanzinformationssystem (FIS BFH).
@@ -214,4 +223,4 @@ BAG 04–36, in Kraft am 1. 1. 2005
 über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule; BAG 06–61 (Art. 12),
 in Kraft am 1. 1. 2006
 3.9.2008 V
-BAG 08–100, in Kraft am 1. 12. 2008
+BAG 08–100, in Kraft am 1. 12. 2008 bzw. 1. 1. 2009 (Art. 4b)
