@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.150"
 title: "Kantonale Fischereiverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/42438/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/42443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8001"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 Gestützt auf Art. 30 Abs. 1 des kantonalen Fischereigesetzes vom 26. November 2000 1
 von der Regierung erlassen am 6. November 2001
 I.
-Art.
 
 Abgabe der Fischereipatente
+
+Art.
+
 1
 
 Aufsicht, Organisation
@@ -38,42 +40,45 @@ b)
 
 bei den vom Amt bezeichneten Ausgabestellen.
 
-2 Die Patentausgabe erfolgt ab 1. Januar.
+2
+
+3 Die Patentausgabe erfolgt ab 15. Januar.
 
 Art.
 
 3
 
-Ausweise
+4 Bezug des Fischereipatentes
 
-1 Beim Bezug des Fischereipatentes sind den Ausgabestellen ein gültiger Personalausweis mit Angabe des Wohnsitzes
+1. Allgemeine Voraussetzungen
+1
 
-sowie das Fischereibüchlein vorzuweisen.
-2 Fischerinnen und Fischer, welche erstmals das Jahrespatent oder ein Monatspatent lösen, haben den
+5 Beim Bezug des Fischereipatentes sind den Ausgabestellen ein gültiger Personalausweis sowie ein
 
-Patentabgabestellen überdies einen Ausweis gemäss Artikel 9 dieser Verordnung vorzuzeigen.
-3 Massgebend für die Überprüfung, ob ein Jahrespatent oder ein Monatspatent erstmals bezogen wird, sind
+Sachkundeausweis nach Massgabe von Artikel 9 dieser Verordnung vorzuweisen.
+2 … 6
+3 … 7
 
-ausschliesslich die Angaben in den vor In-Kraft-Treten dieser Verordnung ausgestellten Fischereibüchlein.
+4 8
+
 Art.
 
-4
+2. Wohnsitzbestätigung
 
-Fischereibüchlein
-
-Das Fischereibüchlein ist persönlich und nicht übertragbar. Es enthält die genauen Personalien und den aktuellen
-Wohnsitz der Inhaberin oder des Inhabers sowie deren oder dessen Passfoto.
+Fischerinnen und Fischer mit Wohnsitz im Kanton Graubünden haben dies beim Lösen des entsprechenden
+Fischereipatentes auf dem dafür vorgesehenen Formular persönlich und schriftlich zu bestätigen.
 Art.
+1
 
 5
 
-Gültigkeit der Patente
+Ausweise 9
 
-1 Jahres-, Monats-, Halbmonats- und Wochenpatente sind nur in Verbindung mit dem Fischereibüchlein gültig.
-2 Tagespatente können ohne Fischereibüchlein abgegeben werden. Sofern Inhaberinnen oder Inhaber eines
+10 Die Fischerinnen und Fischer haben bei der Fischereiausübung das Fischereipatent und einen gültigen
 
-Tagespatentes kein Fischereibüchlein haben, müssen sie bei der Ausübung der Fischerei einen gültigen
-Personalausweis vorweisen können.
+Personalausweis mitzuführen und auf Verlangen den Fischereiaufsichtsorganen vorzuweisen.
+2 … 11
+
 Art.
 
 6
@@ -89,9 +94,11 @@ die Beibringung weiterer Unterlagen zur Überprüfung der Angaben verlangen.
 Sachverhaltes zu verweigern. In diesen Fällen steht den betroffenen Personen das Recht zu, beim Amt eine
 entsprechende Feststellungsverfügung zu erwirken.
 II.
-Art.
 
 Ausbildung
+
+Art.
+
 7
 
 Aufsicht
@@ -105,32 +112,34 @@ Art.
 Jung- und Neufischerkurse
 
 1 Das Amt organisiert alljährlich in Zusammenarbeit mit dem kantonalen Fischereiverband Jung- und Neufischerkurse.
-2 Der Kursbesuch wird den Teilnehmerinnen und Teilnehmern vom Amt durch Abgabe eines Ausweises schriftlich
+2
 
-bestätigt.
+12 Teilnehmerinnen und Teilnehmer, welche den Kurs erfolgreich bestehen, erhalten einen Sachkundeausweis im
+
+Sinne von Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei.
 
 Art.
 
-9
+9 13
 
-Fischereiliche Kenntnisse
+Sachkundeausweis
 
-Fischerinnen und Fischer, welche erstmals ein Jahrespatent oder ein Monatspatent lösen, haben sich über die
-notwendigen fischereilichen Kenntnisse auszuweisen. Dieser Nachweis kann erbracht werden mit:
-a)
+1 Das Jahrespatent und das Monatspatent dürfen nur von Inhaberinnen und Inhabern eines Sachkundeausweises gelöst
 
-dem Ausweis über den Besuch eines Jung- und Neufischerkurses gemäss Artikel 8 dieser Verordnung,
+werden.
+2 Der Sachkundeausweis kann im Rahmen eines kantonalen Jung- und Neufischerkurses sowie bei den vom Bund
 
-b)
+zertifizierten Kursanbieterinnen und Kursanbietern erworben werden.
+3 Eidgenössisch anerkannte Sachkundeausweise oder vom Bund als gleichwertig anerkannte Ausweise berechtigen die
 
-dem Schweizer Sportfischereibrevet oder einem anderen vom Amt als gleichwertig anerkannten Ausweis.
+Inhaberinnen und Inhaber auch zum Bezug von Fischereipatenten im Kanton Graubünden.
+4 Bezügerinnen und Bezüger von Patenten mit einer Gültigkeitsdauer von weniger als einem Monat erhalten von den
 
+Patentausgabestellen eine schriftliche Information über die tierschutzgerechte Ausübung der Fischerei.
 III.
+Art.
 
 Zuständigkeit für die Erteilung fischereirechtlicher Bewilligungen
-
-Art.
-
 10
 
 Generalklausel
@@ -156,18 +165,18 @@ Gewässerschutzrechtliche Bewilligungen
 Besteht zwischen dem Gesuch um eine fischereirechtliche Bewilligung mit einem Vorhaben, welches einer
 gewässerschutzrechtlichen Bewilligung gemäss Artikel 7 Absatz 1 und 2, Artikel 37 Absatz 3, Artikel 38 Absatz 2, Artikel
 39 Absatz 2, Artikel 40 Absatz 2, Artikel 41 Absatz 1 oder Artikel 44 Absatz 1 des Bundesgesetzes über den Schutz der
-Gewässer 3 bedarf ein Zusammenhang, ist die für die Erteilung der gewässerschutzrechtlichen Bewilligung zuständige
+Gewässer 14 bedarf ein Zusammenhang, ist die für die Erteilung der gewässerschutzrechtlichen Bewilligung zuständige
 kantonale Behörde auch für die Erteilung der fischereirechtlichen Bewilligung zuständig, sofern das Vorhaben nicht
 einem Verfahren gemäss Artikel 11 dieser Verordnung unterliegt.
 Art.
 
-13
+13 15
 
 Bauten und Anlagen ausserhalb der Bauzonen
 
 Steht das Gesuch um eine fischereirechtliche Bewilligung im Zusammenhang mit einem Vorhaben, das dem kantonalen
-Prüfungsverfahren für Bauten und Anlagen ausserhalb der Bauzonen unterliegt, ist das Departement des Innern und der
-Volkswirtschaft auch für die Erteilung der fischereirechtlichen Bewilligung zuständig, sofern das Vorhaben nicht
+Prüfungsverfahren für Bauten und Anlagen ausserhalb der Bauzonen unterliegt, ist das kantonale Amt für
+Raumentwicklung auch für die Erteilung der fischereirechtlichen Bewilligung zuständig, sofern das Vorhaben nicht
 gleichzeitig einer Bewilligung gemäss Artikel 12 dieser Verordnung bedarf.
 IV.
 Art.
@@ -179,7 +188,7 @@ Sonderfischereirechte
 Besatz der Gewässer
 1. Bewilligungsverfahren
 
-4 Inhaberinnen oder Inhaber von Sonderfischereirechten haben für den Besatz der entsprechenden Gewässer die
+16 Inhaberinnen oder Inhaber von Sonderfischereirechten haben für den Besatz der entsprechenden Gewässer die
 
 Bewilligung des Amtes für Jagd und Fischerei (Amt) einzuholen.
 2 Ist ein Besatz vorgesehen, sind die Gesuche der Bewilligungsbehörde jeweils bis Ende Dezember des Vorjahres
@@ -206,15 +215,18 @@ entsprechenden Gewässern, haben sie den Berechtigten einen Fischereiausweis aus
 
 Art.
 
-17
+17 17
 
 Weitere Bestimmungen
 
-Die Artikel 10 bis 13 sowie 18 und 19 dieser Verordnung gelten auch für Gewässer mit Sonderfischereirechten.
+Die Artikel 3 und 5, 9 bis 13 sowie 18 und 19 dieser Verordnung gelten auch für Gewässer mit Sonderfischereirechten.
+
 V.
-Art.
 
 Fischereiaufsicht
+
+Art.
+
 18
 
 Stellung der amtlichen Fischereiaufsichtsorgane
@@ -248,33 +260,14 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen zum kantonalen Fischereigesetz vom 28. Februar 1994 5 werden aufgehoben.
+Die Ausführungsbestimmungen zum kantonalen Fischereigesetz vom 28. Februar 1994 18 werden aufgehoben.
 Art.
 
-21
+21 19
 
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-Verordnung über die schriftliche Mitteilung von Strafentscheiden vom 24. Februar 1975 6
-
-a)
-
-Art. 1 Abs. 1 7 lit. h:
-Dem kantonalen Amt für Jagd und Fischerei alle Entscheide bezüglich Jagd- und Fischereikontraventionen.
-Art. 1 Abs. 1 8 lit. m:
-Dem Bau-, Verkehrs- und Forstdepartement alle Entscheide bezüglich Verurteilungen wegen vorsätzlicher Tierquälerei.
-Art. 1 Abs. 2 lit. d 9 :
-Aufgehoben
-Dienst- und Organisationsreglement für die kantonalen Jagd- und Fischereiaufsichtsorgane 10
-
-b)
-
-Art. 16:
-Aufgehoben
 Art.
 
-22 11
+22 20
 
 In-Kraft-Treten
 
@@ -292,38 +285,75 @@ Januar 2005 in Kraft
 
 3
 
-SR 814.20
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
 
 4
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+5
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+6
+
+Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+7
+
+Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+8
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+9
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+10
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+11
+
+Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+12
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+13
+
+Fassung von Absatz 1 und Marginalie sowie Einfügung der Absätze 2–4 gemäss RB vom 24. Juni 2008; am 1. Januar
+2009 in Kraft getreten.
+
+14
+
+SR 814.20
+
+15
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+16
 
 Am 28. Dezember 2001 vom eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 genehmigt.
 
-5
+17
+
+Fassung gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
+
+18
 
 AGS 1994, 2919; AGS 1996, 3773; AGS 1998,4293 und AGS 1999, 4482
 
-6
+19
 
-BR 350.250
+Aufgehoben gemäss RB vom 24. Juni 2008; am 1. Januar 2009 in Kraft getreten.
 
-7
-
-richtig Abs 2
-
-8
-
-richtig Abs 3
-
-9
-
-lit d ist bereits am 27. Oktober 1998 aufgehoben worden
-
-10
-
-BR 740.400
-
-11
+20
 
 Am 28. Dezember 2001 vom eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
 genehmigt.

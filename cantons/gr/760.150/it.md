@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.150"
 title: "Kantonale Fischereiverordnung"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/42438/it"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/42443/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8001"
 format: "pdf"
 ---
@@ -13,9 +13,11 @@ format: "pdf"
 emanata dal Governo il 6 novembre 2001
 ai sensi dell'art. 30 cpv. 1 della legge cantonale sulla pesca del 26 novembre 2000 1
 I.
-Art.
 
 Rilascio della licenza di pesca
+
+Art.
+
 1
 
 Vigilanza, organizzazione
@@ -38,42 +40,45 @@ b)
 
 servizi emittenti designati dall'Ufficio.
 
-2 Il rilascio della licenza avviene a partire dal 1° gennaio.
+2
+
+3 Il rilascio della licenza avviene a partire dal 15 gennaio.
 
 Art.
 
 3
 
-Documenti da esibire
+4 Ritiro della licenza di pesca
 
-1 Al momento del ritiro della licenza di pesca va esibito ai servizi emittenti un documento d'identità valido da cui risulti il
+1. Presupposti generali
+1
 
-domicilio del richiedente e il libretto di pesca.
-2 Le pescatrici e i pescatori che acquistano la licenza annuale o una licenza mensile per la prima volta devono inoltre
+5 Al momento del ritiro della licenza di pesca vanno esibiti ai servizi emittenti un documento d'identità valido e un
 
-esibire ai servizi emittenti un documento ai sensi dell'articolo 9 della presente ordinanza.
-3 Per verificare se una licenza annuale o mensile viene ritirata per la prima volta, fanno stato esclusivamente i dati
+attestato specialistico a norma dell'articolo 9 della presente ordinanza.
+2 … 6
+3 … 7
 
-contenuti nel libretto di pesca emesso prima dell'entrata in vigore della presente ordinanza.
+4 8)
+
 Art.
 
-4
+2. Certificato di domicilio
 
-Libretto di pesca
-
-Il libretto di pesca è personale e non trasferibile. Esso contiene i dati personali esatti della titolare o del titolare e la sua
-fotografia formato passaporto.
+Al momento dell'acquisto della relativa licenza i pescatori domiciliati nel Cantone dei Grigioni devono confermarlo
+personalmente e per iscritto sull'apposito modulo.
 Art.
+1
 
 5
 
-Validità della licenza
+Documenti d'identità 9
 
-1 Le licenze annuali, mensili, quindicinali o settimanali sono valide solo insieme al libretto di pesca.
-2 Le licenze giornaliere possono essere ritirate senza il libretto di pesca. Coloro che detengono una licenza giornaliera
+10 Durante l'esercizio della pesca i pescatori devono recare con sé la licenza di pesca e un documento d'identità valido
 
-senza essere in possesso del libretto di pesca, devono avere con sé un documento d'identità valido durante l'esercizio
-della pesca.
+e presentarli su richiesta agli organi di vigilanza sulla pesca.
+2 ... 11
+
 Art.
 
 6
@@ -107,32 +112,30 @@ Corsi per giovani e principianti
 1 In collaborazione con l'Associazione cantonale per la pesca, ogni anno l'Ufficio organizza corsi per giovani e
 
 principianti.
-2 L'Ufficio conferma per iscritto la frequenza del corso alle partecipanti e ai partecipanti tramite la consegna di un
-
-certificato.
+12 I partecipanti che superano il corso ricevono un attestato specialistico ai sensi dell'articolo 5a dell'ordinanza
+concernente la legge federale sulla pesca.
+2
 
 Art.
 
-9
+9 13)
 
-Nozioni in materia di pesca
+Attestato specialistico
 
-Le pescatrici e i pescatori che acquistano per la prima volta una licenza annuale o mensile, devono dimostrare di avere
-le sufficienti nozioni in materia di pesca. La comprova può essere fornita esibendo:
-a)
+1 Le licenze annuale e mensile possono essere acquistate unicamente da titolari di un attestato specialistico.
+2 L'attestato specialistico può essere acquisito nel quadro di un corso cantonale per giovani e principianti, nonché presso
 
-l'attestato di frequenza di un corso per giovani e principianti ai sensi dell'articolo 8 della presente ordinanza;
+gli offerenti certificati dalla Confederazione.
+3 Gli attestati specialistici riconosciuti a livello federale o gli attestati riconosciuti dalla Confederazione quali attestati
 
-b)
+equivalenti danno anche il diritto ai titolari di acquistare una licenza di pesca nel Cantone dei Grigioni.
+4 Chi acquista una licenza di validità inferiore a un mese riceve dai servizi emittenti un'informazione scritta sul rispetto
 
-il brevetto svizzero di pesca sportiva o un altro documento che l'Ufficio riconosce come equivalente.
-
+della protezione degli animali nell'ambito dell'esercizio della pesca.
 III.
+Art.
 
 Competenza per il rilascio di autorizzazioni basate sul diritto di pesca
-
-Art.
-
 10
 
 Clausola generale
@@ -158,20 +161,20 @@ Autorizzazioni connesse alla legislazione sulla protezione delle acque
 Se vi è una connessione tra una domanda di autorizzazione fondata sulla legislazione sulla pesca e un progetto
 soggetto ad autorizzazione in materia di protezione delle acque ai sensi dell'articolo 7 capoversi 1 e 2, articolo 37
 capoverso 3, articolo 38 capoverso 2, articolo 39 capoverso 2, articolo 40 capoverso 2, articolo 41 capoverso 1 o articolo
-44 capoverso 1 della legge federale sulla protezione delle acque 3 , l'autorità cantonale competente per il rilascio
+44 capoverso 1 della legge federale sulla protezione delle acque 14 , l'autorità cantonale competente per il rilascio
 dell'autorizzazione fondata sulla legislazione concernente la protezione delle acque è competente anche per il rilascio
 dell'autorizzazione fondata sulla legislazione sulla pesca, purché il progetto non sia soggetto a una procedura ai sensi
 dell'articolo 11 della presente ordinanza.
 Art.
 
-13
+13 15)
 
-Costruzioni e impianti al di fuori delle zone edificabili
+Edifici e impianti al di fuori delle zone edificabili
 
 Se una domanda di autorizzazione fondata sulla legislazione sulla pesca è in relazione con un progetto soggetto alla
-procedura cantonale di controllo per costruzioni e impianti al di fuori delle zone edificabili, il Dipartimento dell'interno e
-dell'economia pubblica è competente anche per il rilascio dell'autorizzazione fondata sulla legislazione sulla pesca,
-purché il progetto non richieda contemporaneamente un'autorizzazione ai sensi dell'articolo 12 della presente ordinanza.
+procedura cantonale di controllo per costruzioni e impianti al di fuori delle zone edificabili, l'Ufficio cantonale per lo
+sviluppo del territorio è competente anche per il rilascio dell'autorizzazione fondata sulla legislazione sulla pesca, purché
+il progetto non necessiti contemporaneamente un'autorizzazione ai sensi dell'articolo 12 della presente ordinanza.
 IV.
 Art.
 1
@@ -182,7 +185,7 @@ Diritti speciali di pesca
 Ripopolamento delle acque
 1. Procedura di autorizzazione
 
-4 Coloro che detengono diritti speciali di pesca devono ritirare l'autorizzazione dell'Ufficio per la caccia e la pesca
+16 Coloro che detengono diritti speciali di pesca devono ritirare l'autorizzazione dell'Ufficio per la caccia e la pesca
 
 (Ufficio) per il ripopolamento delle relative acque.
 2 Se è previsto un ripopolamento, le domande devono essere inoltrate all'autorità competente per il rilascio
@@ -206,16 +209,16 @@ Tessera speciale
 1 Se i titolari di diritti speciali di pesca concedono a terzi l'esercizio della pesca nelle loro acque, devono dotare le
 
 persone autorizzate di una tessera speciale.
-2 L’Ufficio emana le necessarie istruzioni sulla compilazione dei documenti.
+2 L'Ufficio emana le necessarie istruzioni sulla compilazione dei documenti.
 
 Art.
 
-17
+17 17)
 
 Ulteriori disposizioni
 
-Gli articoli dal 10 al 13 nonché gli articoli 18 e 19 della presente ordinanza valgono anche per le acque con diritti speciali
-di pesca.
+Gli articoli 3 e 5, da 9 a 13 nonché gli articoli 18 e 19 della presente ordinanza valgono anche per le acque con diritti
+speciali di pesca.
 V.
 
 Vigilanza sulla pesca
@@ -253,34 +256,14 @@ Art.
 
 Abrogazione del diritto previgente
 
-Le disposizioni di attuazione della legge cantonale sulla pesca del 28 febbraio 1994 5 sono abrogate.
+Le disposizioni di attuazione della legge cantonale sulla pesca del 28 febbraio 1994 18 sono abrogate.
 Art.
 
-21
+21 19)
 
-Modifica del diritto previgente
-
-Le ordinanze qui sotto elencate sono modificate come segue:
-Ordinanza sulla comunicazione scritta delle decisioni penali del 24 febbraio 1975 6
-
-a)
-
-Art. 1 cpv. 1 7 lett. h:
-all'Ufficio cantonale per la caccia e la pesca tutte le decisioni riguardanti le contravvenzioni sulla caccia e la pesca.
-Art. 1 cpv. 1 8 lett. m:
-al Dipartimento costruzioni, trasporti e foreste tutte le decisioni concernenti condanne per maltrattamento intenzionale di
-animali.
-Art. 1 cpv. 2 lett. d 9 :
-Abrogato
-Regolamento di servizio e d'organizzazione per gli organi di vigilanza della caccia e della pesca 10
-
-b)
-
-Art. 16:
-Abrogato
 Art.
 
-22 11
+22 20)
 
 Entrata in vigore
 
@@ -288,45 +271,82 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 Note finali
 1
 
-RS 760.100
+CSC 760.100
 
 2
 
 Testo giusta ordinanza sull'adeguamento di atti normativi emanati dal Governo in relazione alla riorganizzazione e alla
-nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005.
+nuova subordinazione dell'Ufficio di diritto civile del 1° feb. 2005; entra in vigore retroattivamente al 1° gen. 2005
 
 3
 
-RS 814.20
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 4
 
-Approvato il 28 dic. 2001 dal Dipartimento federale per l’ambiente, i trasporti, l’energia e le comunicazioni.
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 5
 
-AGS 1994, 2919; AGS 1996, 3773; AGS 1998, 4293 e AGS 1999, 4482
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 6
 
-RS 350.250
+Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio 2009
 
 7
 
-Corretto cpv. 2
+Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio 2009
 
 8
 
-Corretto cpv. 3
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 9
 
-Lett. d è già stata abrogata il 27 ott. 1998
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 10
 
-RS 740.400
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
 
 11
 
-Approvato il 28 dic. 2001 dal Dipartimento federale per l’ambiente, i trasporti, l’energia e le comunicazioni.
+Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio 2009
+
+12
+
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
+
+13
+
+Testo del capoverso 1 e nota marginale, nonché introduzione dei capoversi 2 - 4 giusta DG del 24 giugno 2008; entrati
+in vigore il 1° gennaio 2009
+
+14
+
+RS 814.20
+
+15
+
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
+
+16
+
+Approvato il 28 dic. 2001 dal Dipartimento federale per l'ambiente, i trasporti, l'energia e le comunicazioni
+
+17
+
+Testo giusta DG del 24 giugno 2008; entrato in vigore il 1° gennaio 2009
+
+18
+
+AGS 1994, 2919; AGS 1996, 3773; AGS 1998, 4293 e AGS 1999, 4482
+
+19
+
+Abrogazione giusta DG del 24 giugno 2008; entrata in vigore il 1° gennaio 2009
+
+20
+
+Approvato il 28 dic. 2001 dal Dipartimento federale per l'ambiente, i trasporti, l'energia e le comunicazioni
