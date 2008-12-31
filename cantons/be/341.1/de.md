@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119302/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/119310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -1095,6 +1095,10 @@ die Polizei- und Militärdirektion weiter.
 2 Das Einigungsverfahren findet nicht statt, wenn sich Beschwerden gegen den Entzug oder die
 
 Verweigerung der aufschiebenden Wirkung richten.
+Art. 81a [Eingefügt am 10. 4. 2008]
+Beschwerde an das Obergericht
+Gegen Verfügungen und Beschwerdeentscheide der Polizei- und Militärdirektion kann bei den
+Strafkammern des Obergerichts Beschwerde geführt werden.
 Art. 82
 Ergänzende Bestimmungen
 Das Verfahren richtet sich nach dem VRPG [BSG 155.21].
@@ -1206,7 +1210,6 @@ Behandlungskosten vollumfänglich bevorschusst werden.
 bevorschussten Behandlungskosten direkt ausbezahlt werden.
 13.4 Kosten während der Dauer der Untersuchungshaft
 Art. 88
-
 Ordentliche Vollzugskosten während der Dauer der Untersuchungshaft
 Der Kanton trägt die ordentlichen Vollzugskosten während der Dauer der durch die bernischen
 Justizorgane angeordneten Untersuchungshaft.
@@ -1247,11 +1250,13 @@ Buchstabe d, Artikel 14 sowie Artikel 23.
 Anhang
 25.6.2003 G
 BAG 04–25, in Kraft am 1. 7. 2004
+
 RRB Nr. 2062 vom 22. November 2006:
 Artikel 14 und Artikel 23 treten am 1. Januar 2007 in Kraft
 Änderungen
-
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 11.3.2007 G
 Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
