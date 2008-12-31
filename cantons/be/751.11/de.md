@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107023/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/107041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -203,20 +203,21 @@ Gemeindeverbände
 Gemeindeverband zusammenschliessen.
 2 Soweit dieses Gesetz nichts anderes bestimmt, richten sich Bildung, Änderung, Auflösung und
 
-Organisation des Gemeindeverbandes nach den Bestimmungen des Gemeindegesetzes [BSG 170.11] Die
-Direktion für Bau, Verkehr und Energie genehmigt das Reglement des Verbandes, nachdem sie den
-Mitbericht der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] eingeholt hat.
-3 Auf Antrag einer Gemeinde, einer Schwellenkorporation oder von Amtes wegen kann die Direktion für
+Organisation des Gemeindeverbandes nach den Bestimmungen des Gemeindegesetzes [BSG 170.11].
+Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] genehmigt das
+Reglement des Verbandes, nachdem sie den Mitbericht der zuständigen Stelle der Justiz-, Gemeinde- und
+Kirchendirektion [Fassung vom 10. 4. 2008] eingeholt hat.
+3 Auf Antrag einer Gemeinde, einer Schwellenkorporation oder von Amtes wegen kann die zuständige
 
-Bau, Verkehr und Energie den Zusammenschluss zu einem Gemeindeverband anordnen, wenn dies für
-eine zweckmässige Lösung der Gewässerunterhalts- und Wasserbauaufgaben nötig ist und die
-Betroffenen sich nicht einigen können. Die Direktion für Bau, Verkehr und Energie regelt die Aufgabe, die
-Organisation und die Finanzierung des Verbandes. Sie entlässt einzelne Gemeinden oder
-Schwellenkorporationen, wenn der Verband seine Aufgabe trotzdem noch erfüllen kann. Sie löst den
-Verband auf, sobald seine Aufgabe erfüllt ist oder auf anderem Weg erfüllt werden kann. Sie holt dabei
-stets den Mitbericht der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] ein.
+Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] den Zusammenschluss zu
+einem Gemeindeverband anordnen, wenn dies für eine zweckmässige Lösung der Gewässerunterhaltsund Wasserbauaufgaben nötig ist und die Betroffenen sich nicht einigen können. Die zuständige Stelle der
+Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] regelt die Aufgabe, die Organisation und
+die Finanzierung des Verbandes. Sie entlässt einzelne Gemeinden oder Schwellenkorporationen, wenn
+der Verband seine Aufgabe trotzdem noch erfüllen kann. Sie löst den Verband auf, sobald seine Aufgabe
+erfüllt ist oder auf anderem Weg erfüllt werden kann. Sie holt dabei stets den Mitbericht der zuständigen
+Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 4. 2008] ein.
+
 Art. 12
-
 Schwellenkorporation
 1 Mit Reglement kann die Gemeinde der Schwellenkorporation mit deren Einverständnis für alle oder
 
@@ -245,8 +246,9 @@ Justiz-, Gemeinde- und Kirchendirektion führt namentlich die Aufsicht über die
 Finanzverwaltung der Schwellenkorporation.
 3 Der Regierungsrat regelt das Verfahren zur Gründung neuer und zur Änderung bestehender
 
-Schwellenkorporationen. Die Direktion für Bau, Verkehr und Energie genehmigt die Reglemente nach
-Anhörung der Justiz-, Gemeinde- und Kirchendirektion.
+Schwellenkorporationen. Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10.
+4. 2008] genehmigt die Reglemente nach Anhörung der zuständigen Stelle der Justiz-, Gemeinde- und
+Kirchendirektion [Fassung vom 10. 4. 2008] .
 Art. 13
 Duldungspflichten der Anstösser
 1 Der Anstösser eines Gewässers muss dulden, dass Dritte sein Grundstück betreten, befahren oder
@@ -323,7 +325,7 @@ den Grundsätzen der Wirtschaftlichkeit nachgelebt wird.
 2. Grundlagen, Konzepte und Gewässerrichtplan
 Art. 16
 1. Zuständigkeit, Wirkung
-1 Die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997>] erarbeitet
+1 Die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] erarbeitet
 
 die Grundlagen und entwirft die Konzepte, nach denen die Ziele dieses Gesetzes erreicht werden sollen.
 2 Wo es zur Beurteilung der Zweckmässigkeit der wasserbaulichen Tätigkeiten, zu deren Koordination in
@@ -401,12 +403,12 @@ Art. 18
 aufgrund der erarbeiteten Grundlagen und Konzepte den Gewässerrichtplan und stimmt ihn auf die
 weiteren raumwirksamen Tätigkeiten ab. Sie arbeitet dabei mit den anderen interessierten Stellen im
 Kanton zusammen.
-
 2 Nach Abwicklung des Mitwirkungsverfahrens stellt die Direktion für Bau, Verkehr und Energie dem
 
 Regierungsrat Antrag.
-3 Der Regierungsrat beschliesst endgültig über den Gewässerrichtplan.
+3 Der Regierungsrat beschliesst kantonal letztinstanzlich [Fassung vom 10. 4. 2008] über den
 
+Gewässerrichtplan.
 Art. 19
 3.2 Mit verbindlicher Wirkung für Bund und Kantone
 1 Die Direktion für Bau, Verkehr und Energie leitet das Verfahren zur Anpassung des kantonalen
@@ -469,6 +471,7 @@ Erfüllungspflichtigen. Der Regierungsrat regelt das Verfahren.
 Art. 22
 2. Gegenstand
 Der Wasserbauplan kann namentlich regeln
+
 a
 
 die Überflutungsgebiete und die nötigen Baubeschränkungen;
@@ -512,8 +515,8 @@ Hinweis auf das Recht der Einsprache publiziert und 30 Tage öffentlich aufgeleg
 
 a
 
-natürliche und juristische Personen, die vom Vorhaben in eigenen, schützenswerten Interessen
-betroffen sind;
+Personen, die durch das Vorhaben besonders berührt und in schutzwürdigen Interessen
+betroffen sind; [Fassung vom 10. 4. 2008]
 
 b
 
@@ -543,20 +546,21 @@ Gemeindereglement kann die Zuständigkeit des Grossen Gemeinderates oder Stadtra
 Reglement.
 3 Der beschlossene Wasserbauplan geht an den Regierungsstatthalter, der ihn mit seinem Bericht und
 
-Antrag an die kantonale Direktion für Bau, Verkehr und Energie weiterleitet.
-4 Die Direktion für Bau, Verkehr und Energie genehmigt den Wasserbauplan, wenn er recht- und
+Antrag an die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] e
+weiterleitet.
+4 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] genehmigt den
 
-zweckmässig ist und im öffentlichen Interesse liegt. Sie kann einen rechtswidrigen oder unzweckmässigen
-Plan nach Anhörung der Beteiligten mit der Genehmigung ändern.
+Wasserbauplan, wenn er recht- und zweckmässig ist und im öffentlichen Interesse liegt. Sie kann einen
+rechtswidrigen oder unzweckmässigen Plan nach Anhörung der Beteiligten mit der Genehmigung ändern.
 5 Widerspricht der Wasserbauplan dem Gewässerrichtplan, so gilt er dennoch als zweckmässig, wenn er
 
 die Ziele dieses Gesetzes besser verwirklicht.
-6 Die Direktion für Bau, Verkehr und Energie setzt sich gleichzeitig mit den Einsprachen auseinander. Sie
+6 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] setzt sich
 
-eröffnet den Genehmigungsbeschluss in der Regel zusammen mit dem Entscheid über die besonderen
-Bewilligungen. Soweit diese ebenfalls in die Zuständigkeit der Baudirektion oder eines ihrer Ämter fallen,
-gelten sie mit der Plangenehmigung als erteilt. [Fassung vom 17. 9. 1992]
-
+gleichzeitig mit den Einsprachen auseinander. Sie eröffnet den Genehmigungsbeschluss in der Regel
+zusammen mit dem Entscheid über die besonderen Bewilligungen. Soweit diese ebenfalls in die
+Zuständigkeit der Bau-, Verkehrs- und Energiedirektion oder eines ihrer Ämter fallen, gelten sie mit der
+Plangenehmigung als erteilt. [Fassung vom 17. 9. 1992]
 Art. 26
 4. Wirkungen
 1 Der Wasserbauplan, der ein detailliertes Projekt zum Gegenstand hat, berechtigt zur Ausführung der
@@ -596,7 +600,9 @@ beschlossen werden.
 2 Vor dem Beschluss sind die Betroffenen mit eingeschriebenem Brief zu benachrichtigen und auf das
 
 Recht der Einsprache innert 30 Tagen hinzuweisen.
-3 Für die Genehmigung durch die Direktion für Bau, Verkehr und Energie gilt Artikel 25 Absätze 3–6.
+3 Für die Genehmigung durch die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung
+
+vom 10. 4. 2008] gilt Artikel 25 Absätze 3–6.
 4 Beim Gemeindeverband und der Schwellenkorporation richtet sich die Zuständigkeit zum Beschluss
 
 über die geringfügige Änderung nach dem Reglement.
@@ -605,14 +611,17 @@ Art. 29
 1 Muss ein Wasserbauplan den wesentlich veränderten Verhältnissen am Gewässer angepasst werden
 
 oder erscheint eine andere Lösung der wasserbaulichen Probleme aufgrund neuer Erkenntnisse als
-zweckmässiger, so kann die Direktion für Bau, Verkehr und Energie, soweit die vorgesehenen
-Massnahmen noch nicht ausgeführt sind, dem Wasserbauplan die Genehmigung entziehen.
+zweckmässiger, so kann die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10.
+4. 2008], soweit die vorgesehenen Massnahmen noch nicht ausgeführt sind, dem Wasserbauplan die
+Genehmigung entziehen.
 2 Sie kann sodann die Gemeinde oder den Erfüllungspflichtigen dazu verhalten, innert angemessener
 
-Frist einen neuen Plan zu erlassen. Nötigenfalls kann sie einen kantonalen Wasserbauplan erlassen.
+Frist einen neuen Plan zu erlassen. Nötigenfalls kann die Bau-, Verkehrs- und Energiedirektion einen
+kantonalen Wasserbauplan erlassen. [Fassung vom 10. 4. 2008]
 3.3 Wasserbaubewilligung
 Art. 30
 Voraussetzungen
+
 1 Auf das Gesuch des Wasserbaupflichtigen oder des Erfüllungspflichtigen wird die Wasserbaubewilligung
 
 erteilt,
@@ -681,6 +690,7 @@ Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] di
 interessierten kantonalen Amtsstellen ein, koordiniert die Beschaffung der besonderen Bewilligungen und
 verkehrt mit den Bundesbehörden.
 4. Gewässerunterhalt
+
 Art. 35
 1 Die Gewässerunterhaltsarbeiten können ohne Wasserbaubewilligung und ohne Baubewilligung
 
@@ -689,7 +699,6 @@ ausgeführt werden. Die erforderlichen besonderen Bewilligungen bleiben jedoch v
 
 Unterhaltsarbeiten der zuständigen Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10.
 1997] mindestens 30 Tage zum voraus anzuzeigen.
-
 3 Die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] informiert
 
 die übrigen betroffenen kantonalen Amtsstellen.
@@ -761,10 +770,12 @@ Energiedirektion zur Hälfte durch die anstossenden und nutzniessenden Gemeinden
 Regierungsrat erlässt einen Kostenteiler, der Nutzen, Anstosslänge und Einwohnerzahl der Gemeinden
 berücksichtigt. Die Kosten für Gesamterneuerungen von Kanalsystemen werden besonders geregelt.
 [Fassung vom 2. 5. 1995]
-5 Die kantonale Direktion für Bau, Verkehr und Energie kann eine Gemeinde zu angemessenen Beiträgen
+5 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008] kann eine
 
-an die Wasserbaukosten einer anderen Gemeinde oder des dortigen Erfüllungspflichtigen verpflichten,
-wenn ihr eine Wasserbaumassnahme in ganz besonderem Masse dient, beispielsweise
+Gemeinde zu angemessenen Beiträgen an die Wasserbaukosten einer anderen Gemeinde oder des
+dortigen Erfüllungspflichtigen verpflichten, wenn ihr eine Wasserbaumassnahme in ganz besonderem
+Masse dient, beispielsweise
+
 –
 
 wenn sie dank dem Wasserbau des Ober- oder Unterliegers ganz oder zu einem wesentlichen
@@ -777,11 +788,9 @@ entsprechen den bisherigen Absätzen 4 und 5]
 
 6 Zieht eine Wassernutzungsanlage Mehrkosten von Gewässerunterhalt oder Wasserbau nach sich,
 
-kommt auf Verfügung der Direktion für Bau, Verkehr und Energie der Konzessionär dafür auf. [Absätze 5
-und 6 entsprechen den bisherigen Absätzen 4 und 5]
-
+kommt auf Verfügung der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4.
+2008] der Konzessionär dafür auf. [Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
 Art. 38
-
 3. Leistungen des Kantons [Fassung vom 7. 6. 2001]
 3.1 Beiträge an den Unterhalt
 1 Im Rahmen seiner Voranschlagskredite kann der Kanton der Gemeinde und dem Erfüllungspflichtigen
@@ -843,6 +852,7 @@ Beitragszusicherung.
 
 Finanzkompetenz und kann im Härtefall den Beitrag angemessen erhöhen.
 Art. 41
+
 4. Grundeigentümerbeiträge
 1 Die Gemeinde und der Gemeindeverband können mit Reglement vorsehen, vom Grundeigentümer oder
 
@@ -854,7 +864,6 @@ Erschliessungsanlagen vor der Gefahr des Wassers.
 3 Der Beitrag kann nach der Nähe zum Gewässer, der Anstosslänge, den topographischen Verhältnissen,
 
 der Fläche oder dem Wert des Grundstücks oder sonst einem sachlichen Kriterium bemessen werden.
-
 4 Im übrigen ist das Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an
 
 weitere öffentliche Werke und Massnahmen sinngemäss anwendbar.
@@ -908,6 +917,7 @@ Gewässer.
 ihre Beurteilung der Gewässer, besonders über die drohenden Gefahren. [Fassung vom 24. 3. 1993]
 Art. 45
 Vernachlässigung der Wasserbaupflicht
+
 1 Vernachlässigt der Wasserbaupflichtige oder der Erfüllungspflichtige den Gewässerunterhalt oder den
 
 Wasserbau, veranlasst die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29.
@@ -919,7 +929,6 @@ Energie wo nötig einen kantonalen Wasserbauplan. Genügt für die nötigen Arbe
 Wasserbaubewilligung, so erarbeitet die zuständige Stelle der Direktion für Bau, Verkehr und Energie
 [Fassung vom 29. 10. 1997] das Projekt, legt es in der Gemeinde während 30 Tagen mit dem Hinweis auf
 das Recht der Einsprache auf, führt die Einspracheverhandlung durch und beschliesst das Projekt; dabei
-
 setzt sie sich mit den unerledigten Einsprachen auseinander. Für die Einsprachebefugnis gilt Artikel 24
 Absatz 2. [Fassung vom 17. 9. 1992]
 3 Die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] setzt dann
@@ -994,7 +1003,6 @@ Art. 48
 
 erstellt werden sollen, sowie andere Vorkehren im Gewässerbereich, die auf die Wasserführung, den
 Abfluss, die Sicherheit und Gestaltung des Gewässerbettes und Ufers oder den Zugang zum Gewässer
-
 Einfluss haben, bedürfen einer Wasserbaupolizeibewilligung, im Fall der Kiesentnahme einer Konzession
 oder einer Bewilligung. Absatz 2 bleibt vorbehalten.
 2 Für Arbeiten des Gewässerunterhaltes oder des Wasserbaus brauchen die Berechtigten keine
@@ -1067,40 +1075,35 @@ Betroffenen.
 
 die Einholung der übrigen besonderen Bewilligungen, die im Zusammenhang mit dem Gewässer nötig
 sind.
+
 VI. Rechtspflege und Strafen
 1. Rechtspflege
-Art. 51 [Fassung vom 17. 9. 1992]
+Art. 51 [Fassung vom 10. 4. 2008]
 Anfechtung von Sachverfügungen
-1 Verfügungen der zuständigen Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10.
+1 Gegen die Verfügung der Bau-, Verkehrs- und Energiedirektion über den kantonalen Wasserbauplan
 
-1997] sowie Verfügungen und Beschlüsse der Direktion für Bau, Verkehr und Energie unterliegen der
+kann Beschwerde beim Regierungsrat geführt werden.
+2 Gegen Verfügungen gemäss Artikel 11 Absatz 3 sowie gegen Verfügungen über die Auflösung von
 
-Verwaltungsbeschwerde an den Regierungsrat. Vorbehalten bleibt Absatz 2.
+Schwellenkorporationen kann bei der Direktion und gegen deren Entscheid beim Regierungsrat
+Beschwerde geführt werden. Dieser entscheidet kantonal letztinstanzlich.
+3 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
-2 Verfügungen eines Amtes oder einer Abteilung auf dem Gebiet der Wasserbaupolizei können bei der
-
-vorgesetzten Direktion angefochten werden; deren Entscheid unterliegt der Beschwerde an das
-Verwaltungsgericht. [Fassung vom 29. 10. 1997]
-3 ... [Aufgehoben am 17. 9. 1992]
-
+(VRPG [BSG 155.21]).
 Art. 52
 Anfechtung von Verfügungen auf Geldleistung
 1 Verfügungen betreffend Grundeigentümerbeiträge und reglementarische Beiträge an
 
 Schwellenkorporationen unterliegen der Verwaltungsbeschwerde an den Regierungsstatthalter; dessen
 Entscheid kann beim Verwaltungsgericht angefochten werden.
-2 Verfügungen des Regierungsrates und der Direktion für Bau, Verkehr und Energie auf Geldleistungen
+2 Verfügungen des Regierungsrates und der Bau-, Verkehrs- und Energiedirektion auf Geldleistungen
 
-werden direkt beim Verwaltungsgericht angefochten. Absatz 3 bleibt vorbehalten.
-3 Verfügungen der Bau-, Verkehrs- und Energiedirektion über den Beitrag an die Wasserbaukosten einer
-
-andern Gemeinde nach Artikel 37 Absatz 5, an die Kosten des Unterhalts nach Artikel 38 und an die
-übrigen Wasserbaukosten nach Artikel 40 unterliegen der Verwaltungsbeschwerde an den Regierungsrat.
-[Fassung vom 2. 5. 1995]
+werden direkt beim Verwaltungsgericht angefochten. [Fassung vom 10. 4. 2008]
+3 Im Übrigen gelten die Bestimmungen des VRPG [Fassung vom 10. 4. 2008] .
 
 Art. 53
 Verfahren
-1 Für das Verfahren gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21].
+1 Für das Verfahren gelten die Vorschriften des VRPG [Fassung vom 10. 4. 2008] .
 2 Bei Notarbeiten sind die Verfügungen der zuständigen Behörden sofort vollstreckbar.
 
 Art. 54
@@ -1128,11 +1131,11 @@ Art. 57
 Ergänzendes Recht
 Im übrigen bleibt ergänzendes eidgenössisches und kantonales Strafrecht vorbehalten.
 VII. Vollzugs-, Übergangs- und Schlussbestimmungen
+
 1. Vollzug
 Art. 58
 Wasserbauverordnung
 Der Regierungsrat erlässt die zum Vollzug des Gesetzes erforderlichen Vorschriften.
-
 Art. 58a [Eingefügt am 2. 5. 1995]
 Gemeindereglemente
 1 Die Gemeinden ohne Schwellenkorporation erlassen die für die Organisation und Erfüllung der
@@ -1179,11 +1182,11 @@ Artikel 37 Absatz 5 ist anwendbar auf Baugebiete, die beim Inkrafttreten dieses 
 zu einem wesentlichen Teil unüberbaut sind und deren Überbauung Wasserbaumassnahmen am Vorfluter
 nötig macht.
 3. Schlussbestimmungen
+
 Art. 65
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. [1. 1. 1990]
 Art. 66
-
 Aufhebung von Vorschriften
 Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 a
@@ -1239,5 +1242,8 @@ BAG 95-75, in Kraft am 1. 1. 1996
 BAG 97–100, in Kraft am 1. 1. 1998
 7.6.2001 G
 BAG 01–87, in Kraft am 1. 1. 2002
+
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
