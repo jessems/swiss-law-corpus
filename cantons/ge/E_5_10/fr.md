@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/174035/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/174036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -45,6 +45,14 @@ c) de rejeter ou de déclarer irrecevables des demandes tendant à créer, modif
 2 Sont également considérées comme décisions les décisions incidentes, les décisions sur réclamation ou recours, les décisions prises en matière de révision et d’interprétation.
 3 Lorsqu’une autorité rejette ou invoque des prétentions à faire valoir par voie d’action judiciaire, sa déclaration n’est pas considérée comme une décision.
 4 Lorsqu’une autorité mise en demeure refuse sans droit de statuer ou tarde à se prononcer, son silence est assimilé à une décision.
+Art. 4A (15) Droit à un acte attaquable
+1 Toute personne qui a un intérêt digne de protection peut exiger que l'autorité compétente pour des actes fondés sur le droit fédéral, cantonal ou communal et touchant à des droits ou
+des obligations :
+a) s'abstienne d'actes illicites, cesse de les accomplir, ou les révoque;
+b) élimine les conséquences d'actes illicites;
+c) constate le caractère illicite de tels actes.
+2 L'autorité statue par décision.
+3 Lorsqu'elle n'est pas désignée, l'autorité compétente est celle dont relève directement l'intervention étatique en question.
 Art. 5 Autorités administratives
 Sont réputées autorités administratives au sens de l’article 1 :
 a) le Conseil d’Etat;
@@ -61,14 +69,9 @@ b) le Tribunal cantonal des assurances sociales; (9)
 c) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (9)
 d) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (9)
 2 Les tribunaux civils et pénaux chargés de trancher des contestations de droit administratif ne sont pas réputés juridictions administratives.
-Art. 7 Parties
-Procédure non contentieuse
-
-1 Ont qualité de parties les personnes dont les droits et obligations peuvent être directement touchés par la décision à prendre par l’autorité administrative.
-Procédure contentieuse
-
-2 En procédure devant les juridictions administratives, ont également qualité de parties les autres personnes, organisations, autorités qui disposent d’un moyen de droit contre la
-décision attaquée.
+Art. 7 (15) Parties
+Ont qualité de partie les personnes dont les droits ou les obligations pourraient être touchés par la décision à prendre, ainsi que les autres personnes, organisations ou autorités qui
+disposent d'un moyen de droit contre cette décision.
 Art. 8 Capacité d’ester
 1 A capacité d’ester toute partie qui à teneur du droit public ou du droit privé peut agir personnellement ou par un mandataire de son choix.
 2 La partie qui ne possède pas la capacité d’ester agit par son représentant légal.
@@ -94,7 +97,6 @@ Art. 11 Compétence
 1 La compétence des autorités est déterminée par la loi et ne peut être créée par accord entre les parties.
 2 L’autorité examine d’office sa compétence.
 3 Si elle décline sa compétence, elle transmet d’office l’affaire à l’autorité compétente et en avise les parties.
-
 Art. 12 Pouvoir de décision
 1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant
 qu’organes au nom et pour le compte du département auquel ils sont rattachés.
@@ -120,8 +122,8 @@ Art. 15 Récusation
 juridictions administratives.
 2 Les membres des autorités administratives appelés à rendre ou à préparer une décision doivent se récuser :
 a) s’ils ont un intérêt personnel dans l’affaire;
-b) s’ils sont parents ou alliés d’une partie en ligne directe ou jusqu’au quatrième degré inclusivement, en ligne collatérale ou s’ils sont unis par mariage, par partenariat enregistré,
-fiançailles, adoption ou par des liens nourriciers;(14)
+b) s'ils sont parents ou alliés d'une partie en ligne directe ou jusqu'au quatrième degré inclusivement, en ligne collatérale ou s'ils sont unis par mariage, fiançailles, partenariat
+enregistré, ou mènent de fait une vie de couple avec elle;(15)
 c) s’ils représentent une partie ou ont agi pour une partie dans la même affaire;
 d) s’il existe des circonstances de nature à faire suspecter leur partialité.
 3 La demande de récusation doit être présentée sans délai à l’autorité. La récusation des membres des juridictions administratives a lieu selon les règles des articles 96 à 101 de la loi
@@ -171,13 +173,13 @@ Section 2 Coopération des parties
 Art. 22 Coopération des parties
 Les parties sont tenues de collaborer à la constatation des faits dans les procédures qu’elles introduisent elles-mêmes, dans celles où elles y prennent des conclusions indépendantes
 ainsi que dans les autres cas prévus par la loi.
+
 Art. 23 Interrogatoire des parties
 Les parties dont l’interrogatoire a été ordonné comparaissent personnellement; les personnes morales désignent pour être interrogées une personne physique ayant la qualité d’organe
 et qui a personnellement connaissance des faits de la cause.
 Art. 24 Production de documents
 1 L’autorité peut inviter les parties à la renseigner, notamment en produisant les pièces en leur possession ou à se prononcer sur les faits constatés ou allégués et leur fixer un délai à
 cet effet.
-
 2 L’autorité apprécie librement l’attitude d’une partie qui refuse de produire une pièce ou d’indiquer où celle-ci se trouve. Elle peut ainsi le cas échéant déclarer irrecevables les
 conclusions des parties qui refusent de produire les pièces et autres renseignements indispensables pour que l’autorité puisse prendre sa décision.
 
@@ -256,13 +258,13 @@ Art. 35 Audition
 3 Après chaque déposition, le témoin est invité à signer le procès-verbal.
 Art. 36 Indemnités
 Le témoin peut obtenir le remboursement de ses frais de déplacement ainsi qu’une indemnité équitable qui tient compte de l’état ou profession du témoin, de l’éloignement de son
+
 domicile et du temps qu’a duré l’enquête.
 
 Section 6 Examen par l’autorité
 Art. 37 Examen par l’autorité
 Afin de constater un fait par elle-même, l’autorité peut ordonner :
 a) la comparution d’une personne;
-
 b) l’apport d’une chose;
 c) le transport sur place.
 
@@ -343,7 +345,6 @@ Chapitre III(9) Procédure de réclamation et d'opposition
 Art. 50 Définition
 1 La réclamation a pour effet d'obliger l'autorité qui a rendu la décision administrative attaquée à se prononcer à nouveau sur l'affaire. L'opposition est assimilée à la réclamation. (9)
 2 L’autorité statue avec libre pouvoir d’examen sur la réclamation. Elle peut confirmer ou au contraire modifier la première décision.
-
 3 La loi définit les cas où une réclamation doit être présentée avant que les juridictions administratives ne puissent être saisies par la voie d’un recours.
 Art. 51 Procédure
 1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels.
@@ -386,9 +387,9 @@ Art. 57 Objet du recours
 Sont susceptibles d’un recours :
 a) les décisions finales;
 b) les décisions par lesquelles l’autorité admet ou décline sa compétence;
-c) les décisions incidentes qui, si elles étaient exécutées, causeraient un préjudice irréparable à l’une des parties.
-Art. 58(5) Décisions du Grand Conseil
-Hormis les cas prévus par la loi, les décisions du Grand Conseil ne peuvent faire l’objet d’un recours auprès d’une instance cantonale.
+c) les décisions incidentes, si elles peuvent causer un préjudice irréparable ou si l'admission du recours peut conduire immédiatement à une décision finale qui permet d'éviter une
+procédure probatoire longue et coûteuse.(15)
+Art. 58(15)
 Art. 59 Autres exceptions(5)
 Le recours n’est en outre pas recevable contre :
 a) les décisions incidentes, si le recours n’est pas ouvert contre la décision finale;
@@ -416,16 +417,15 @@ a) 30 jours s’il s’agit d’une décision finale ou d’une décision en mat
 b) 10 jours s’il s’agit d’une autre décision;
 c) 6 jours en matière de votations et d’élections.
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué.
-3 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision.
-4 A l’égard des parties à la procédure qui a abouti à la décision attaquée, le délai court dès la notification de la décision; à l’égard des autres personnes il court du jour de la publication
-ou, à défaut de publication, du jour où elles ont eu connaissance de la décision.
-5 Une décision ne peut être attaquée que par les parties à la procédure lorsqu’il s’est écoulé plus de 6 mois depuis la date à laquelle elle a été rendue ou, si elle a été publiée, depuis la
-date de sa publication.
+3 Le délai court dès le lendemain de la notification de la décision. (15)
+4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de
+distribution.(15)
+
+5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa
 4.(10)
 Art. 64 Acte de recours
 1 Le recours est formé par écrit et adressé à la juridiction administrative appelée à en connaître.
-
 2 Le recours adressé à une autorité incompétente est transmis d’office à la juridiction administrative compétente et le recourant en est averti. L’acte est réputé déposé à la date à
 laquelle il a été adressé à la première autorité.
 Art. 65 Contenu
@@ -502,12 +502,12 @@ b) que des faits ou des moyens de preuve nouveaux et importants existent, que le
 c) que, par inadvertance, la décision ne tient pas compte de faits invoqués et établis par pièce;
 d) que la juridiction n’a pas statué sur certaines conclusions des parties de manière à commettre un déni de justice formel;
 e) que la juridiction qui a statué n’était pas composée comme la loi l’ordonne ou que les dispositions sur la récusation ont été violées.
+
 Art. 81 Demande
 1 La demande de révision doit être adressée par écrit à la juridiction qui a rendu la décision dans les 3 mois dès la découverte du motif de révision.
 2 La demande de révision doit être toutefois présentée au plus tard dans les 10 ans à compter de la notification de la décision. Le cas de révision de l’article 80, lettre a, est réservé.
 Dans ce cas, la révision peut avoir lieu d’office, notamment sur communication du procureur général.
 3 Les articles 64 et 65 sont applicables par analogie. La demande doit, en particulier, indiquer le motif de révision et contenir les conclusions du requérant pour le cas où la révision
-
 serait admise et une nouvelle décision prise.
 Art. 82 Mesures provisionnelles
 Dès le dépôt de la demande de révision, la juridiction saisie peut suspendre l’exécution de la décision attaquée et ordonner d’autres mesures provisionnelles, en exigeant au besoin des
@@ -525,9 +525,10 @@ Art. 85 Rectification
 La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédaction et les erreurs de calcul.
 
 Chapitre V Dispositions diverses
-Art. 86 Avances et sûretés
-Si les circonstances l’exigent, la juridiction peut obliger le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments
-présumables, et en faire dépendre l’examen du recours.
+Art. 86(15) Avances et sûretés
+1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables, et en fait dépendre l'examen du
+recours. Elle fixe à cet effet un délai suffisant.
+2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 Art. 87 Frais et émoluments
 1 La juridiction administrative qui rend la décision statue sur les frais de procédure et émoluments.
 2 La juridiction administrative peut, sur requête, allouer à la partie ayant entièrement ou partiellement gain de cause, une indemnité pour les frais indispensables causés par le recours.
@@ -561,7 +562,7 @@ Art. 89C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 1 er janvier inclusivement.
+c) du 18 décembre au 2 janvier inclusivement. (15)
 Art. 89D(9) Huis clos
 Le Tribunal cantonal des assurances sociales peut ordonner le huis clos dans tous les cas où il l'estime opportun.
 Art. 89E (9) Pouvoir de décision
@@ -579,13 +580,13 @@ d'Etat à l'économie.
 Art. 89H(9) Frais et indemnité de procédure
 1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être mis à la charge de la partie qui agit de manière téméraire ou témoigne
 de légèreté. Le Tribunal cantonal des assurances sociales statue dans les limites établies par règlement du Conseil d'Etat.
+
 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part de l'assureur lorsque l'état de son dossier rend une telle mesure
 indispensable.
 3 Une indemnité est allouée au recourant qui obtient gain de cause.
 4 En dérogation à l'alinéa 1, les procédures portant sur l'octroi ou le refus de prestations fondées sur la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, sont soumises à des frais
 de justice. Ces frais sont fixés par règlement du Conseil d'Etat.(12)
 Art. 89I(9) Révision
-
 1 Les demandes en révision sont formées conformément à l'article 89B.
 2 Est applicable l'article 61, lettre i, de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, pour les causes visées à l'article 56V, alinéa 1, de la loi
 sur l'organisation judiciaire du 22 novembre 1941.
@@ -641,17 +642,19 @@ Entrée en vigueur
 
 21.01.2005
 26.01.2006
-
-31.03.2005
-04.04.2006
-
 23.02.2007
 13.12.2007
 24.01.2008
 
+31.03.2005
+04.04.2006
 01.06.2007
 01.01.2008
 01.07.2008
+
+18.09.2008
+
+01.01.2009
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -662,15 +665,14 @@ Modifications :
 6. n.t. : 28/2
 7. n. : 12A
 8. n.t. : 32, 44/3
-9. n. : (d. : 6/1b-c
-6/1c-d) 6/1b, 89I;
+9. n. : (d. : 6/1b-c >> 6/1c-d) 6/1b, 89I;
 n.t. : chap. III du titre III, 50/1, titre IVA, 89A-89H
 10. n. : 63/6, 69/4, 77/3
-11. n. : (d. : chap. I
-chap. IA) chap. I, 10A
+11. n. : (d. : chap. I >> chap. IA) chap. I, 10A
 12. n. : 89H/4, 92/2; n.t. : 89H/1 phr. 1
 13. n.t. : 89G/1
-14. n. : (d. : 31/g-h
+14. n. : (d. : 31/g-h >> 31/h-i) 31/g;
 n.t. : 9/1, 15/2b
-
-31/h-i) 31/g;
+15. n. : 4A;
+n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c;
+a. : 58
