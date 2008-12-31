@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -52,10 +52,8 @@ d.
 
 au transport de produits primaires jusque chez le premier acquéreur.
 
-3 La production primaire dans les domaines de la chasse et de la pêche est réglée par
+3 …3
 
-l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et le contrôle
-des viandes3.
 Art. 2
 
 Définitions
@@ -77,7 +75,7 @@ RS 817.0
 2
 RS 910.1
 3
-RS 817.190
+Abrogé par le ch. II de l'O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
 
 1
 
