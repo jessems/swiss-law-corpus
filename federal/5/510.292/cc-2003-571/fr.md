@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordonnance du 15 octobre 2003 sur la guerre électronique (OGE)"
 short: "OCGE"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la guerre électronique1
 510.292
 
 (OGE)2
-du 15 octobre 2003 (Etat le 1er août 2008)
+du 15 octobre 2003 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 99, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -99,13 +99,13 @@ a.
 
 le Service de renseignement stratégique;
 
-b.
+b.6
 
-le Service d’analyse et de prévention;
+le Service d’analyse et de prévention (SAP);
 
 c.
 
-le Service de renseignements militaire.6
+le Service de renseignements militaire.7
 
 Art. 3
 
@@ -127,6 +127,7 @@ Tâches
 L’exploration radio permanente permet:
 
 6
+7
 
 2
 
@@ -152,12 +153,14 @@ e.
 
 des études de faisabilité de nouveaux mandats d’exploration radio.
 
+Nouvelle teneur selon le ch. 18 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I de l’O du 2 juillet 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3217).
 
 Guerre électronique
 
-Art. 57
+Art. 58
 
 510.292
 
@@ -173,8 +176,8 @@ toutefois transmettre de tels produits dérivés pour autant que les information
 anonymes si cela ne nuit pas à l’accomplissement de la mission.
 3 La transmission de produits dérivés selon l’al. 2 est réglée dans les accords cadres.
 
-La GE transmet les produits dérivés, selon l’art. 99, al. 2bis, LAAM, à l’Office
-fédéral de la police. Elle s’accorde sur la transmission avec les récipiendaires autorisés.
+La GE transmet les produits dérivés, selon l’art. 99, al. 2bis, LAAM, par l’intermédiaire du SAP aux autorités de poursuite pénale de la Confédération. Elle convient
+de la transmission avec les récipiendaires autorisés.9
 Art. 6
 
 Traitement des données
@@ -186,7 +189,7 @@ que pendant la durée de validité du mandat.
 2 Les données de liaison issues de l’activité d’exploration radio et servant à identifier
 
 des objets d’exploration radio peuvent au besoin être conservées auprès de la GE.
-3 La GE informe le Préposé fédéral à la protection des données et à la transparence8
+3 La GE informe le Préposé fédéral à la protection des données et à la transparence10
 
 de l’existence de fichiers. Les bases techniques qui ne sont plus nécessaires en
 permanence et les données techniques, y compris les données de liaison, sont mises
@@ -209,11 +212,14 @@ Tâches
 transmission au mandant, d’informations par la saisie, le compactage, le tri et le
 traitement de rayonnements électromagnétiques émanant de systèmes de télécommunication en Suisse et à l’étranger.
 
-7
 8
+9
+10
 
 Nouvelle teneur selon le ch. I de l’O du 11 août 2006, en vigueur depuis le
 1er oct. 2006 (RO 2006 3719).
+Introduit par le ch. 18 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 6305).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
@@ -274,13 +280,13 @@ Art. 11
 fédéral de la communication peut, à des fins de planification et de
 contrôle du spectre des fréquences (dans le cadre de la surveillance de l’utilisation
 des fréquences), proposer au DDPS d’engager des moyens d’exploration radio en
-vertu de l’art. 26 de la loi du 30 avril 1997 sur les télécommunications9.
+vertu de l’art. 26 de la loi du 30 avril 1997 sur les télécommunications11.
 
 2 La GE peut, dans la limite de ses possibilités techniques et de ses ressources en
 
 personnel, donner suite à des demandes de soutien technique déposées par d’autres
 autorités de la Confédération et des cantons. La surveillance des fréquences s’opère
-9
+11
 
 4
 
@@ -371,7 +377,7 @@ complémentaire ou l’effacement des résultats obtenus.
 
 4 Elle soumet un rapport annuel aux chefs du DDPS et du DFJP. Le chef du DDPS
 
-informe le Conseil fédéral.10
+informe le Conseil fédéral.12
 5 Elle garantit la protection des informations reçues conformément aux règles en
 
 vigueur pour les mandants et la GE.
@@ -413,9 +419,9 @@ représenté majoritairement et n’occupe pas la présidence.
 
 des instructions. Avant d’entrer en fonction, ils doivent se soumettre à un contrôle de
 sécurité élargi avec audition, conformément à l’ordonnance du 19 décembre 2001
-sur les contrôles de sécurité relatifs aux personnes (OCSP)11.
-10
-11
+sur les contrôles de sécurité relatifs aux personnes (OCSP)13.
+12
+13
 
 6
 
@@ -430,7 +436,7 @@ Guerre électronique
 3 Après consultation des départements compétents, le chef du DDPS propose au
 
 Conseil fédéral de nommer des membres de l’administration fédérale à l’ACI. Le
-Conseil fédéral les nomme pour quatre ans.12
+Conseil fédéral les nomme pour quatre ans.14
 
 Section 7
 
@@ -449,7 +455,7 @@ Art. 20
 Modification du droit en vigueur
 
 L’ordonnance du 27 juin 2001 sur les mesures visant au maintien
-de la sûreté intérieure (OMSI)13 est modifiée comme suit:
+de la sûreté intérieure (OMSI)15 est modifiée comme suit:
 Art. 9a
 …
 Art. 21
@@ -458,8 +464,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2003.
 
-12
-13
+14
+15
 
 Nouvelle teneur selon le ch. I de l’O du 29 août 2007, en vigueur depuis le 1er oct. 2007
 (RO 2007 4309).

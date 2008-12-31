@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Verordnung vom 15. Oktober 2003 über die elektronische Kriegführung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20080801-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.292
 
 (VEKF)
-vom 15. Oktober 2003 (Stand am 1. August 2008)
+vom 15. Oktober 2003 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 Absatz 3 des Militärgesetzes vom 3. Februar 19951 (MG)
@@ -79,13 +79,10 @@ a.
 
 der Strategische Nachrichtendienst;
 
-b.
-
-der Dienst für Analyse und Prävention;
-
+b.3 der Dienst für Analyse und Prävention (DAP);
 c.
 
-der Militärische Nachrichtendienst.3
+der Militärische Nachrichtendienst.4
 
 Art. 3
 
@@ -130,24 +127,22 @@ e.
 können Machbarkeitsstudien für neue Funkaufklärungsaufträge durchführt
 werden.
 
-Art. 54
+Art. 55
 
 Einschränkungen und Nebenprodukte
 
 1 Die Funkaufklärungsaufträge beziehen sich ausschliesslich auf Funkaufklärungs-
 
 objekte im Ausland. Personen in der Schweiz dürfen nicht Gegenstand von Funkaufklärungsaufträgen sein.
-2 Die
-
-EKF löscht unabsichtlich erfasste Informationen über Personen in der
-Schweiz, die sich aus Kommunikationen mit solchen Personen ergeben. Sie kann
-solche Nebenprodukte aber an die Auftraggeber weiterleiten, soweit die Informatio-
 
 3
 4
+5
 
 2
 
+Fassung gemäss Anhang Ziff. 18 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3217).
 Fassung gemäss Ziff. I der V vom 11. Aug. 2006, in Kraft seit 1. Okt. 2006
@@ -157,12 +152,18 @@ Elektronische Kriegführung
 
 510.292
 
-nen der Erfüllung des Auftrags dienen. Vor der Weiterleitung anonymisiert sie die
+2 Die
+
+EKF löscht unabsichtlich erfasste Informationen über Personen in der
+Schweiz, die sich aus Kommunikationen mit solchen Personen ergeben. Sie kann
+solche Nebenprodukte aber an die Auftraggeber weiterleiten, soweit die Informationen der Erfüllung des Auftrags dienen. Vor der Weiterleitung anonymisiert sie die
 Informationen, wenn die Erfüllung des Auftrags dadurch nicht beeinträchtigt wird.
+
 3 Die Weiterleitung von Nebenprodukten nach Absatz 2 wird in den Rahmenverein-
 
-barungen geregelt. Nebenprodukte nach Artikel 99 Absatz 2bis MG leitet die EKF an
-das Bundesamt für Polizei weiter. Sie vereinbart die Weiterleitung mit den berechtigten Empfängern.
+barungen geregelt. Nebenprodukte nach Artikel 99 Absatz 2bis MG leitet die EKF
+über den DAP an die Strafverfolgungsbehörden des Bundes weiter. Sie vereinbart
+die Weiterleitung mit den berechtigten Empfängern.6
 Art. 6
 
 Datenbearbeitung
@@ -179,7 +180,7 @@ bleiben.
 
 3 Die EKF informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
-tragten5 in allgemeiner Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten,
+tragten7 in allgemeiner Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten,
 werden dem Schweizerischen Bundesarchiv angeboten.
 4 Die
 
@@ -199,15 +200,17 @@ elektromagnetischer Ausstrahlungen von Telekommunikationssystemen im In- und
 Ausland erfasst und an die Auftraggeber weitergeleitet.
 2 Für
 
-die Funkaufklärung werden die notwendigen technischen Grundlagen
-beschafft und die notwendigen Messungen und Versuche durchgeführt.
+die Funkaufklärung werden die notwendigen technischen Grundlagen beschafft und die notwendigen Messungen und Versuche durchgeführt.
 
 3 Der Chef der Armee bestimmt die Zuständigkeiten bei der Ausbildung für die
 
 elektronische Kriegführung.
 
-5
+6
+7
 
+Eingefügt durch Anhang Ziff. 18 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6305).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
@@ -255,7 +258,7 @@ Nutzung der Einrichtungen der EKF zu technischen Zwecken
 Art. 11
 1 Das Bundesamt für Kommunikation kann beim VBS zu Planungszwecken und im
 
-Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19976 den Einsatz von
+Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19978 den Einsatz von
 Funkaufklärungsmitteln beantragen.
 2 Die EKF kann im Rahmen ihrer technischen und personellen Möglichkeiten Auf-
 
@@ -263,7 +266,7 @@ träge zur technischen Unterstützung anderer Behörden des Bundes und der Kanto
 entgegennehmen. Soweit zivile Frequenzen betroffen sind, erfolgt die Frequenzüberwachung in Absprache mit dem Bundesamt für Kommunikation. Die Einsätze
 und die Verwendung der Funkaufklärungsresultate richten sich nach den Rechtsgrundlagen der Auftraggeber.
 
-6
+8
 
 4
 
@@ -347,7 +350,7 @@ Organisation und Verwaltung
 
 4 Sie erstattet dem Chef VBS und dem Chef EJPD jährlich Bericht. Der Chef VBS
 
-informiert den Bundesrat.7
+informiert den Bundesrat.9
 5 Sie stellt den Schutz aller erhaltenen Informationen gemäss den für die Auftrag-
 
 geber und die EKF geltenden Regeln sicher.
@@ -385,16 +388,15 @@ gen Fachkompetenzen im Grundrechtsschutz, in der Funkaufklärung oder der Teleko
 2 Die Mitglieder der UKI nehmen ihre Aufgabe weisungsungebunden und persönlich
 
 wahr. Sie müssen vor Amtsantritt eine erweiterte Sicherheitsprüfung mit Befragung
-nach der Verordnung vom 19. Dezember 20018 über die Personensicherheitsprüfung
-ablegen.
+nach der Verordnung vom 19. Dezember 200110 über die Personensicherheitsprüfung ablegen.
 3 Der Chef VBS beantragt dem Bundesrat nach Anhörung der zuständigen Departe-
 
 mente Angehörige der Bundesverwaltung zur Wahl in die UKI. Der Bundesrat wählt
-die Mitglieder für vier Jahre.9
+die Mitglieder für vier Jahre.11
 
-7
-8
 9
+10
+11
 
 6
 
@@ -418,7 +420,7 @@ Art. 20
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 200110 über Massnahmen zur Wahrung der inneren
+Die Verordnung vom 27. Juni 200112 über Massnahmen zur Wahrung der inneren
 Sicherheit wird wie folgt geändert:
 Art. 9a
 …
@@ -428,7 +430,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2003 in Kraft.
 
-10
+12
 
 SR 120.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
