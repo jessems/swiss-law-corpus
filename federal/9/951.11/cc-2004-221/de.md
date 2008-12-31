@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.11
 
 (Nationalbankgesetz, NBG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2008)
+vom 3. Oktober 2003 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 100 und 123 der Bundesverfassung1,
@@ -159,9 +159,10 @@ Art. 9
 
 Geschäfte mit Finanzmarktteilnehmern
 
-1 Zur Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5 Ab-
+1 Zur
 
-sätze 1 und 2 kann die Nationalbank:
+Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5
+Absätze 1 und 2 kann die Nationalbank:
 a.
 
 für Banken und andere Finanzmarktteilnehmer verzinsliche und unverzinsliche Konten führen und Vermögenswerte in Verwahrung nehmen;
@@ -188,9 +189,10 @@ f.
 
 die in diesem Artikel bezeichneten Vermögenswerte halten und verwalten.
 
-2 Die Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die Ge-
+2 Die
 
-schäfte nach Absatz 1 abschliesst.
+Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die
+Geschäfte nach Absatz 1 abschliesst.
 Art. 10
 
 Geschäfte mit anderen Zentralbanken und mit internationalen
@@ -242,7 +244,7 @@ lungen auf den Finanzmärkten erhebt die Nationalbank die erforderlichen statist
 2 Sie arbeitet bei der Erhebung statistischer Daten mit den zuständigen Stellen des
 
 Bundes, insbesondere mit dem Bundesamt für Statistik und der Eidgenössischen
-Bankenkommission, den zuständigen Behörden anderer Länder und mit internationalen Organisationen zusammen.
+Finanzmarktaufsicht, den zuständigen Behörden anderer Länder und mit internationalen Organisationen zusammen.4
 Art. 15
 
 Auskunftspflicht
@@ -250,18 +252,24 @@ Auskunftspflicht
 1 Banken, Börsen, Effektenhändler sowie Fondsleitungen schweizerischer Anlage-
 
 fonds und Vertretungen ausländischer Anlagefonds sind verpflichtet, der Nationalbank statistische Angaben über ihre Tätigkeit zu liefern.
-2 Soweit dies für die Analyse der Entwicklungen auf den Finanzmärkten, den Über-
 
-blick über den Zahlungsverkehr, die Erstellung der Zahlungsbilanz oder für die
-Statistik über die Auslandvermögen erforderlich ist, kann die Nationalbank bei
-weiteren natürlichen oder juristischen Personen, namentlich bei Versicherungen,
-Einrichtungen der beruflichen Vorsorge, Anlage- und Holdinggesellschaften, Betrei4
+4
+
+4
+
+Fassung gemäss Anhang Ziff. 13 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 
 Nationalbankgesetz
 
 951.11
 
-bern von Zahlungs- und Effektenabwicklungssystemen gemäss Artikel 19 Absatz 1
+2 Soweit dies für die Analyse der Entwicklungen auf den Finanzmärkten, den Über-
+
+blick über den Zahlungsverkehr, die Erstellung der Zahlungsbilanz oder für die
+Statistik über die Auslandvermögen erforderlich ist, kann die Nationalbank bei
+weiteren natürlichen oder juristischen Personen, namentlich bei Versicherungen,
+Einrichtungen der beruflichen Vorsorge, Anlage- und Holdinggesellschaften, Betreibern von Zahlungs- und Effektenabwicklungssystemen gemäss Artikel 19 Absatz 1
 sowie der Post, statistische Daten über deren Geschäftstätigkeit erheben.
 3 Die Nationalbank legt in einer Verordnung fest, welche Angaben in welchem
 
@@ -281,7 +289,7 @@ Artikel 14 Absatz 2 genannten Behörden und Organisationen weiterzuleiten.
 4 Die Nationalbank ist befugt, die erhobenen Daten mit den zuständigen schweizeri-
 
 schen Finanzmarktaufsichtsbehörden auszutauschen.
-5 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19924 über
+5 Im Übrigen gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 19925 über
 
 den Datenschutz.
 
@@ -304,13 +312,8 @@ Ausgestaltung
 
 Durchschnitt eines bestimmten Zeitraums halten müssen. Als Mindestreserven gelten auf Schweizerfranken lautende, von den Banken gehaltene Münzen, Banknoten
 und Giroguthaben bei der Nationalbank.
-2 Der Mindestreservesatz darf 4 Prozent der kurzfristigen, auf Schweizerfranken
 
-lautenden Verbindlichkeiten der Banken nicht überschreiten. Als kurzfristige Verbindlichkeiten gelten Verbindlichkeiten auf Sicht oder mit einer Restlaufzeit von
-höchstens drei Monaten sowie Verbindlichkeiten gegenüber Kunden in Spar- oder
-Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von der
-Reservepflicht befreit werden.
-4
+5
 
 SR 235.1
 
@@ -320,6 +323,13 @@ SR 235.1
 
 Kredit
 
+2 Der Mindestreservesatz darf 4 Prozent der kurzfristigen, auf Schweizerfranken
+
+lautenden Verbindlichkeiten der Banken nicht überschreiten. Als kurzfristige Verbindlichkeiten gelten Verbindlichkeiten auf Sicht oder mit einer Restlaufzeit von
+höchstens drei Monaten sowie Verbindlichkeiten gegenüber Kunden in Spar- oder
+Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es
+zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von
+der Reservepflicht befreit werden.
 3 Die Nationalbank wendet die Vorschriften über die Mindestreserven sinngemäss
 
 auf Bankengruppen mit kollektiver Liquiditätshaltung an. Von Bankkonzernen kann
@@ -361,19 +371,20 @@ die Zulassung von Teilnehmern zum System, die Folgen von Erfüllungsschwierigkei
 3 Die Nationalbank regelt die Einzelheiten in einer Verordnung. Sie hört vorgängig
 die zuständige schweizerische Finanzmarktaufsichtsbehörde an.
 
-Art. 21
-1 Die
-
-Zusammenarbeit mit Aufsichts- und Überwachungsbehörden
-
-Nationalbank arbeitet bei der Überwachung von Zahlungs- und Effektenabwicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor
-sie eine Empfehlung abgibt oder eine Verfügung erlässt.
-
 6
 
 Nationalbankgesetz
 
+Art. 21
+
 951.11
+
+Zusammenarbeit mit Aufsichts- und Überwachungsbehörden
+
+1 Die
+
+Nationalbank arbeitet bei der Überwachung von Zahlungs- und Effektenabwicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor
+sie eine Empfehlung abgibt oder eine Verfügung erlässt.
 
 2 Die Nationalbank kann zum Zweck der Überwachung von Zahlungs- oder Effek-
 
@@ -385,7 +396,9 @@ mit ausländischen Aufsichts- und Überwachungsbehörden zusammenarbeiten und di
 
 b.
 
-ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln, sofern diese Behörden:
+ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich
+zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln,
+sofern diese Behörden:
 1. solche Informationen ausschliesslich zur direkten Beaufsichtigung oder
 Überwachung von solchen Systemen oder deren Teilnehmern verwenden, und
 2. an das Amts- oder Berufsgeheimnis gebunden sind.
@@ -417,16 +430,15 @@ Verwaltungsrechtliche Sanktionen
 
 nalbank den Fehlbetrag für die Dauer zu verzinsen, während der der vorgeschriebene Mindestreservesatz unterschritten wurde. Die Nationalbank legt den massgeblichen Zinssatz fest; dieser kann bis zu 5 Prozentpunkte über dem Geldmarktsatz für
 Interbankkredite für die gleiche Periode liegen.
-2 Erfüllt ein Betreiber eines Zahlungs- oder Effektenabwicklungssystems, von dem
-
-Risiken für die Stabilität des Finanzsystems ausgehen, die festgelegten Mindestanforderungen nicht, so bringt die Nationalbank ihren Befund den zuständigen inund ausländischen Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei
-
 7
 
 951.11
 
 Kredit
 
+2 Erfüllt ein Betreiber eines Zahlungs- oder Effektenabwicklungssystems, von dem
+
+Risiken für die Stabilität des Finanzsystems ausgehen, die festgelegten Mindestanforderungen nicht, so bringt die Nationalbank ihren Befund den zuständigen inund ausländischen Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei
 beachtet sie die Voraussetzungen von Artikel 21 Absatz 2 Buchstabe b. Ferner kann
 sie:
 a.
@@ -440,7 +452,7 @@ machen, sofern sie die Massnahme vorher angedroht hat.
 
 Art. 24
 
-Strafbestimmung5
+Strafbestimmung6
 
 1 Mit Haft oder Busse bis zu 200 000 Franken wird bestraft, wer:
 
@@ -458,7 +470,7 @@ verhindert.
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 100 000 Franken.
 3 Die Widerhandlungen werden nach den Vorschriften des Bundesgesetzes vom
 
-22. März 19746 über das Verwaltungsstrafrecht vom Departement verfolgt und
+22. März 19747 über das Verwaltungsstrafrecht vom Departement verfolgt und
 beurteilt.
 4 Die Verfolgung von Widerhandlungen verjährt nach fünf Jahren.
 
@@ -475,17 +487,10 @@ vollständig liberiert.
 2 Anstelle einzelner Aktien kann die Nationalbank Aktienzertifikate über mehrere
 
 Aktien ausstellen. Zudem kann sie auf den Druck und die Auslieferung von Aktienurkunden verzichten. Der Bankrat regelt die Einzelheiten.
-Art. 26
-
-Aktienbuch, Übertragungsbeschränkungen
-
-1 Die Nationalbank anerkennt als Aktionärinnen und Aktionäre nur, wer im Aktien-
-
-buch eingetragen ist. Der Bankrat regelt die Einzelheiten der Eintragung.
-
-5
 
 6
+
+7
 
 8
 
@@ -496,16 +501,24 @@ SR 313.0
 
 Nationalbankgesetz
 
+Art. 26
+
 951.11
 
+Aktienbuch, Übertragungsbeschränkungen
+
+1 Die Nationalbank anerkennt als Aktionärinnen und Aktionäre nur, wer im Aktien-
+
+buch eingetragen ist. Der Bankrat regelt die Einzelheiten der Eintragung.
 2 Die Eintragung einer Aktionärin oder eines Aktionärs ist auf höchstens 100 Aktien
 
 beschränkt. Diese Beschränkung gilt nicht für schweizerische Körperschaften und
 Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artikel 3a
-des Bankengesetzes vom 8. November 19347.
+des Bankengesetzes vom 8. November 19348.
 3 Die Eintragung wird verweigert, wenn die Erwerberin oder der Erwerber trotz
 
-Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen Namen und auf eigene Rechnung erworben zu haben und zu halten.
+Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen
+Namen und auf eigene Rechnung erworben zu haben und zu halten.
 Art. 27
 
 Kotierungsbestimmungen
@@ -545,10 +558,7 @@ Gewinnverteilung
 1 Vom Bilanzgewinn wird eine Dividende von höchstens 6 Prozent des Aktienkapi-
 
 tals ausgerichtet.
-2 Der Betrag des Bilanzgewinns, der die Dividendenausschüttung übersteigt, fällt zu
-
-einem Drittel an den Bund und zu zwei Dritteln an die Kantone. Das Departement
-und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der jähr7
+8
 
 SR 952.0
 
@@ -558,11 +568,14 @@ SR 952.0
 
 Kredit
 
-lichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig
+2 Der Betrag des Bilanzgewinns, der die Dividendenausschüttung übersteigt, fällt zu
+
+einem Drittel an den Bund und zu zwei Dritteln an die Kantone. Das Departement
+und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig
 zu verstetigen. Die Kantone werden vorgängig informiert.
 3 Der den Kantonen zufallende Anteil wird unter Berücksichtigung ihrer Wohn-
 
-bevölkerung verteilt. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.8
+bevölkerung verteilt. Der Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.9
 Art. 32
 
 Liquidation
@@ -597,14 +610,8 @@ oder auf Verlangen der Revisionsstelle durchgeführt oder wenn Aktionärinnen un
 Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, die
 Einberufung schriftlich und mit Angabe der Verhandlungsgegenstände und der
 Anträge verlangen.
-Art. 35
 
-Einberufung, Verhandlungsgegenstände
-
-1 Die Generalversammlung wird wenigstens 20 Tage vor dem Versammlungstag von
-
-der Präsidentin oder vom Präsidenten des Bankrats schriftlich einberufen.
-8
+9
 
 10
 
@@ -613,8 +620,15 @@ Fassung gemäss Ziff. II 33 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanz
 
 Nationalbankgesetz
 
+Art. 35
+
 951.11
 
+Einberufung, Verhandlungsgegenstände
+
+1 Die Generalversammlung wird wenigstens 20 Tage vor dem Versammlungstag von
+
+der Präsidentin oder vom Präsidenten des Bankrats schriftlich einberufen.
 2 In
 
 der Einberufung sind die Verhandlungsgegenstände sowie die Anträge des
@@ -679,6 +693,12 @@ absoluten Mehrheit der vertretenen Aktienstimmen. Bei Stimmengleichheit entschei
 sitzenden oder auf Verlangen von 20 anwesenden Aktionärinnen und Aktionären
 finden sie geheim statt.
 
+11
+
+951.11
+
+Kredit
+
 3. Abschnitt: Der Bankrat
 Art. 39
 
@@ -687,13 +707,6 @@ Wahl und Amtsdauer
 1 Der Bankrat besteht aus elf Mitgliedern. Der Bundesrat wählt sechs Mitglieder, die
 
 Generalversammlung fünf.
-
-11
-
-951.11
-
-Kredit
-
 2 Der Bundesrat bezeichnet die Präsidentin oder den Präsidenten sowie die Vizeprä-
 
 sidentin oder den Vizepräsidenten.
@@ -750,6 +763,10 @@ b.
 
 Er beschliesst über die Errichtung oder die Aufhebung von Zweigniederlassungen, Agenturen und Vertretungen.
 
+Nationalbankgesetz
+
+951.11
+
 c.
 
 Er kann bei den Bankstellen Beiräte errichten, die für die Beobachtung der
@@ -763,10 +780,6 @@ e.
 
 Er überwacht die Anlage der Aktiven und das Risikomanagement.
 
-Nationalbankgesetz
-
-951.11
-
 f.
 
 Er verabschiedet den Jahresbericht und die Jahresrechnung zuhanden von
@@ -779,7 +792,8 @@ Er bereitet die Generalversammlung vor und führt ihre Beschlüsse aus.
 h.
 
 Er stellt die Wahlvorschläge für die Mitglieder des Direktoriums und deren
-Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge zuhanden des Bundesrats stellen.
+Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge
+zuhanden des Bundesrats stellen.
 
 i.
 
@@ -790,7 +804,7 @@ j.
 
 Er legt in einem Reglement die Entschädigungen für seine Mitglieder sowie
 die Entlöhnung der Mitglieder des Direktoriums fest. Artikel 6a Absätze 1–6
-des Bundespersonalgesetzes vom 24. März 20009 gilt sinngemäss.
+des Bundespersonalgesetzes vom 24. März 200010 gilt sinngemäss.
 
 k.
 
@@ -828,11 +842,7 @@ Voraussetzungen
 
 und mit ausgewiesenen Kenntnissen in Währungs-, Bank- und Finanzfragen. Sie
 müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.
-2 Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenös-
-
-sisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen,
-wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.
-9
+10
 
 SR 172.220.1
 
@@ -842,10 +852,13 @@ SR 172.220.1
 
 Kredit
 
+2 Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenös-
+
+sisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen,
+wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.
 3 Die Voraussetzungen dieses Artikels gelten auch für die Stellvertreterinnen und
 
 Stellvertreter der Direktoriumsmitglieder.
-
 Art. 45
 
 Abberufung und Ersatzwahl
@@ -902,6 +915,12 @@ Es erteilt Angestellten die Prokura oder die Handlungsvollmacht.
 
 3 Die Zuteilung der Aufgaben wird im Organisationsreglement bestimmt.
 
+14
+
+Nationalbankgesetz
+
+951.11
+
 5. Abschnitt: Die Revisionsstelle
 Art. 47
 
@@ -910,16 +929,9 @@ Wahl und Voraussetzungen
 1 Die Generalversammlung wählt die Revisionsstelle. Sie kann aus einer oder meh-
 
 reren natürlichen oder juristischen Personen bestehen. Die Revisorinnen und Revisoren werden für eine Amtsdauer von einem Jahr gewählt. Wiederwahl ist möglich.
-
-14
-
-Nationalbankgesetz
-
-951.11
-
 2 Die Revisorinnen und Revisoren müssen besondere fachliche Voraussetzungen im
 
-Sinne von Artikel 727b OR10 erfüllen und vom Bankrat, vom Direktorium und den
+Sinne von Artikel 727b OR11 erfüllen und vom Bankrat, vom Direktorium und den
 massgeblichen Aktionärinnen und Aktionären unabhängig sein.
 Art. 48
 
@@ -957,29 +969,28 @@ Art. 50
 Informationsaustausch
 
 Die Nationalbank ist befugt, den zuständigen schweizerischen Finanzmarktaufsichtsbehörden nicht öffentlich zugängliche Auskünfte und Unterlagen zu übermitteln, welche diese zur Erfüllung ihrer Aufgaben benötigen.
-Art. 51
 
-Verantwortlichkeit
-
-1 Die Haftung der Nationalbank, ihrer Organe und Angestellten richtet sich nach
-
-dem Bundesgesetz vom 14. März 195811 über die Verantwortlichkeit des Bundes
-sowie seiner Behördenmitglieder und Beamten.
-2 Soweit die Nationalbank, ihre Organe oder ihre Angestellten privatrechtlich auftre-
-
-ten, haften sie nach Privatrecht.
-
-10
 11
 
 SR 220
-SR 170.32
 
 15
 
 951.11
 
 Kredit
+
+Art. 51
+
+Verantwortlichkeit
+
+1 Die Haftung der Nationalbank, ihrer Organe und Angestellten richtet sich nach
+
+dem Bundesgesetz vom 14. März 195812 über die Verantwortlichkeit des Bundes
+sowie seiner Behördenmitglieder und Beamten.
+2 Soweit die Nationalbank, ihre Organe oder ihre Angestellten privatrechtlich auftre-
+
+ten, haften sie nach Privatrecht.
 
 6. Kapitel: Verfahren und Rechtsschutz
 Art. 52
@@ -992,9 +1003,9 @@ in Form einer Verfügung.
 2 Auf
 
 Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188912 über
+Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188913 über
 Schuldbetreibung und Konkurs gleichgestellt.
-Art. 5313
+Art. 5314
 
 Rechtspflege
 
@@ -1023,6 +1034,20 @@ der Zivilgerichtsbarkeit.
 1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 55
 Die Aufhebung und die Änderung bisherigen Rechts finden sich im Anhang.
+12
+13
+14
+
+16
+
+SR 170.32
+SR 281.1
+Fassung gemäss Anhang Ziff. 142 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+Nationalbankgesetz
+
+951.11
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 56
@@ -1031,24 +1056,11 @@ Zahlungs- und Effektenabwicklungssysteme
 
 Betreiber von Zahlungssystemen mit hohem Betragsvolumen oder von Effektenabwicklungssystemen haben sich innerhalb von drei Monaten nach Inkrafttreten
 dieses Gesetzes bei der Nationalbank zu melden.
-12
-13
-
-16
-
-SR 281.1
-Fassung gemäss Anhang Ziff. 142 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-Nationalbankgesetz
-
 Art. 57
-
-951.11
 
 Herabsetzung des Aktienkapitals, Übertragung des Reservefonds
 
-1 Die Artikel 732–735 OR14 sind auf die Herabsetzung des Aktienkapitals der Natio-
+1 Die Artikel 732–735 OR15 sind auf die Herabsetzung des Aktienkapitals der Natio-
 
 nalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
 nicht anwendbar.
@@ -1075,12 +1087,12 @@ Art. 59
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:15
+Datum des Inkrafttretens:16
 Anhang Ziff. II 5 Art. 4: 1. Januar 2005
 alle übrigen Bestimmungen: 1. Mai 2004
 
-14
 15
+16
 
 SR 220
 BRB vom 24. März 2004 (AS 2004 2002)
@@ -1099,34 +1111,34 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 21. September 193916 über das eidgenössische Schuldbuch
+Bundesgesetz vom 21. September 193917 über das eidgenössische Schuldbuch
 
 2.
 
-Nationalbankgesetz vom 23. Dezember 195317
+Nationalbankgesetz vom 23. Dezember 195318
 
 3.
 
-Bundesbeschluss vom 26. Juni 193018 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
+Bundesbeschluss vom 26. Juni 193019 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
 
 4.
 
-Bundesbeschluss vom 28. November 199619 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
+Bundesbeschluss vom 28. November 199620 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
 Banknoten
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194320
+1. Bundesrechtspflegegesetz vom 16. Dezember 194321
 Art. 98 Bst. abis
-...
+…
 Art. 116 Bst. d
-...
-16
+…
 17
 18
 19
 20
+21
 
 18
 
@@ -1153,33 +1165,33 @@ Nationalbankgesetz
 
 951.11
 
-2. Obligationenrecht21
+2. Obligationenrecht22
 Art. 1028 Abs. 2
-...
+…
 Art. 1118
-...
+…
 
-3. Finanzhaushaltgesetz vom 6. Oktober 198922
+3. Finanzhaushaltgesetz vom 6. Oktober 198923
 Art. 36 Abs. 3
-...
+…
 
-4. Anlagefondsgesetz vom 18. März 199423
+4. Anlagefondsgesetz vom 18. März 199424
 Art. 64
 Aufgehoben
 Art. 70 Abs. 1 Bst. d
 Aufgehoben
 
-5. Bankengesetz vom 8. November 193424
+5. Bankengesetz vom 8. November 193425
 Art. 1bis
-...
+…
 Art. 4
-...
+…
 
-21
 22
-
 23
+
 24
+25
 
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
@@ -1199,7 +1211,7 @@ Kredit
 5. Abschnitt (Art. 7–9)
 Aufgehoben
 Art. 23bis Abs. 3 und 4
-...
+…
 Art. 46 Abs. 1
 h.
 
@@ -1207,20 +1219,20 @@ Aufgehoben
 
 i.
 
-...
+…
 
 Art. 48
-...
+…
 Art. 49 Abs. 1 Bst. e
-...
+…
 
-6. Börsengesetz vom 24. März 199525
+6. Börsengesetz vom 24. März 199526
 Art. 10bis
-...
+…
 Art. 34bis
-...
+…
 
-25
+26
 
 20
 
