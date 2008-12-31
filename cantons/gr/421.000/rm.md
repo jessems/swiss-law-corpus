@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/47754/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/47761/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -152,7 +152,7 @@ Cumenzament da scola, frequentaziun da la scola
 
 1 La vegliadetgna per ir a scola vegn fixada dal cussegl grond.
 2 Il cussegl da scola po permetter ad uffants d'ir anticipadamain a scola u suspender l'obligaziun d'ir a scola.
-3 5)Las persunas cun la pussanza dals geniturs èn obligadas da trametter ils uffants regularmain a scola. Davart motivs
+3 5 Las persunas cun la pussanza dals geniturs èn obligadas da trametter ils uffants regularmain a scola. Davart motivs
 
 da stgisa decida il cussegl da scola.
 4 Las vischnancas pon decider che las persunas cun la pussanza dals geniturs dastgan fixar libramain 3 dis da scola sco
@@ -299,7 +299,7 @@ Art.
 Meds d'instrucziun
 
 Il chantun po edir agens meds d'instrucziun e surpigliar auters meds d'instrucziun. Suenter avair consultà la cumissiun
-per meds d'instrucziun inditgescha la regenza ils meds d'instrucziun obligatorics e permess per las scolas publicas.
+per meds d'instrucziun inditgescha la regenza ils meds d'instrucziun obligatorics e permess per las scolas publicas 10 .
 Art.
 
 23
@@ -311,14 +311,16 @@ Attestat, promoziun
 cumportament d'emprender, da lavurar e social da las scolaras e dals scolars almain a la fin da l'onn da scola tras in
 attestat ed – en cas ch'ina promoziun è periclitada u en cas ch'èn avant maun motivs spezials – a temp durant l'onn da
 scola tras in rapport en scrit.
-2 10)Scolaras e scolars che han cuntanschì la finamira d'instrucziun d'ina classa avanzan en la proxima classa
+2
+
+11 Scolaras e scolars che han cuntanschì la finamira d'instrucziun d'ina classa avanzan en la proxima classa
 
 (promoziun). Davart la promoziun u davart la nunpromoziun decidan las persunas d'instrucziun cumpetentas a basa da
 la cumpetenza sco er a basa dal cumportament d'emprender e da lavurar e dal cumportament social da la scolara u dal
 scolar. Recurs cunter talas disposiziuns che vegnan inoltradas entaifer 10 dis dapi la communicaziun en scrit tar
 l'inspecturat da scola cumpetent giuditgescha quel suenter avair tadlà il cussegl da scola. Cunter sia decisiun poi vegnir
 fatg recurs tar il departament entaifer 10 dis.
-3 La regenza relascha in'ordinaziun da promoziun 11 .
+3 La regenza relascha in'ordinaziun da promoziun 12 .
 
 Art.
 
@@ -456,7 +458,7 @@ Art.
 
 La regenza po conceder ina permissiun excepziunala limitada, premess ch'il dumber minimal na vegn betg cuntanschì
 temporarmain e premess ch'i na sa betg vegnir pretendì da las scolaras e dals scolars da frequentar in'autra scola. La
-permissiun per surpassar temporarmain il dumber maximal vegn concedida dal departament.
+permissiun per surpassar temporarmain il dumber maximal vegn concedida dal departament 13 .
 Art.
 
 30
@@ -464,13 +466,16 @@ Art.
 Admissiun en la scola secundara e reala
 
 Admissiun e midada en la scola secundara u en la scola reala (stgalim superiur da la scola populara) vegnan fatgas
-resguardond l'adattaziun da las scolaras e dals scolars. La regenza regla en in'ordinaziun la procedura d'admissiun 12 .
-13 Giudicaments negativs d'admissiun sin basa d'ina protesta da la cumissiun d'assegnaziun sco er decisiuns
-d'assegnaziun da las persunas d'instrucziun da la scola secundara pon vegnir contestads entaifer 10 dis tar l'inspecturat
-da scola cumpetent.
+resguardond l'adattaziun da las scolaras e dals scolars. La regenza regla en in'ordinaziun la procedura d'admissiun 14 .
 2
 
-3 14)Cunter decisiuns da l'inspecturat da scola che concernan la procedura d'admissiun poi vegnir fatg recurs entaifer 10
+15 Giudicaments negativs d'admissiun sin basa d'ina protesta da la cumissiun d'assegnaziun sco er decisiuns
+
+d'assegnaziun da las persunas d'instrucziun da la scola secundara pon vegnir contestads entaifer 10 dis tar l'inspecturat
+da scola cumpetent.
+3
+
+16 Cunter decisiuns da l'inspecturat da scola che concernan la procedura d'admissiun poi vegnir fatg recurs entaifer 10
 
 dis tar il departament.
 Art.
@@ -496,7 +501,7 @@ V.
 Art.
 
 Las persunas d'instrucziun da las scolas publicas
-32 15
+32 17
 
 Cundiziuns d'engaschament
 
@@ -508,7 +513,7 @@ da magister, in diplom renconuschì en Svizra u ina permissiun da dar scola conc
 spezialisada po vegnir engaschà tgi che posseda in diplom renconuschì en Svizra u da la regenza ubain ina permissiun
 da dar scola concedida da l'uffizi.
 
-3 ... 16
+3 ... 18
 
 Art.
 
@@ -516,18 +521,18 @@ Art.
 
 Retratga da la permissiun d'instruir
 
-17 Il departament po retrair la permissiun d'instruir e remartgar la retratga en il diplom d'instrucziun, sche la
+19 Il departament po retrair la permissiun d'instruir e remartgar la retratga en il diplom d'instrucziun, sche la
 qualificaziun per instruir manca. Sche las relaziuns sa midan essenzialmain, po il departament revocar la retratga ed
 emetter per la persuna pertutgada in diplom d'instrucziun senza remartga.
 1
 
 2
 
-18 Il departament po communitgar la retratga e la reconcessiun da la permissiun d'instruir a las autoritads
+20 Il departament po communitgar la retratga e la reconcessiun da la permissiun d'instruir a las autoritads
 
 ch'engaschan persunas d'instrucziun entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina glista
 naziunala davart persunas d'instrucziun senza permissiun d'instruir.
-3 … 19
+3 … 21
 
 Art.
 
@@ -549,7 +554,7 @@ Art.
 
 Salarisaziun, cassa da pensiun
 
-20 Il cussegl grond fixescha en l'ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola populara e
+22 Il cussegl grond fixescha en l'ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola populara e
 da las persunas d'instrucziun da la scolina en il chantun Grischun (OSP) la salarisaziun minimala per las persunas
 d'instrucziun da la scola populara. La salarisaziun minimala per onn senza il 13avel salari mensil sto vegnir fixada per las
 singulas categorias da persunas d'instrucziun en il rom da 58 000 francs fin 109 000 francs. Questas tariffas
@@ -572,7 +577,7 @@ substituziun professiunala ch'è adattada.
 prestar contribuziuns en l'autezza da 20 fin 55 pertschient dals custs imputabels per substituziuns en connex cun il
 perfecziunament e cun la scolaziun supplementara professiunala a las persunas d'instrucziun substituidas ed a las
 substituziuns per ina durada maximala fixada d'el.
-3 Ils detagls regla il cussegl grond en l'ordinaziun davart la salarisaziun da las persunas d'instrucziun21 .
+3 Ils detagls regla il cussegl grond en l'ordinaziun davart la salarisaziun da las persunas d'instrucziun 23 .
 
 Art.
 
@@ -610,7 +615,7 @@ e)
 
 da cooperar per occurrenzas da scola.
 
-38 22
+38 24
 
 Art.
 
@@ -639,7 +644,7 @@ dals inspecturats;
 
 3.
 
-… 23
+… 25
 
 4.
 
@@ -682,7 +687,7 @@ Inspecturats
 
 1 Las inspecturas ed ils inspecturs da scola surveglian e promovan tut las spartas da la scola populara.
 2 Las inspecturas ed ils inspecturs da scola èn emploiads chantunals.
-3 La regenza fixescha il dumber dals districts d'inspecturat e regla ils detagls en in'ordinaziun 24 .
+3 La regenza fixescha il dumber dals districts d'inspecturat e regla ils detagls en in'ordinaziun 26 .
 
 Art.
 
@@ -694,7 +699,7 @@ Il departament dispona e decida en il rom da sias cumpetenzas tenor questa lesch
 lescha.
 Art.
 
-44 25
+44 27
 
 Art.
 
@@ -704,10 +709,10 @@ Art.
 
 Via giudiziala
 
-26 Cunter disposiziuns e decisiuns dal cussegl da scola en fatgs da scola pon las persunas directamain pertutgadas
+28 Cunter disposiziuns e decisiuns dal cussegl da scola en fatgs da scola pon las persunas directamain pertutgadas
 
 recurrer entaifer 30 dis dapi la communicaziun tar il departament, premess che la lescha na fixescha betg insatge auter.
-2 ... 27
+2 ... 29
 
 Art.
 
@@ -722,7 +727,7 @@ Art.
 
 Cumissiun da cussegliaziun
 
-La regenza po numnar cumissiuns che cusseglian professiunalmain il departament. Ils detagls po reglar la regenza.
+La regenza po numnar cumissiuns che cusseglian professiunalmain il departament. Ils detagls po reglar la regenza 30 .
 VII.
 
 Obligaziuns da las vischnancas e finanziaziun
@@ -746,7 +751,7 @@ e che las persunas d'instrucziun ch'èn avant maun permettan quai. La vischnanca
 ed ils custs da transport, premess che l'instituziun ch'è responsabla per la scola na fixescha nagin'autra regulaziun senza
 participaziun als custs da las scolaras e dals scolars. En cas da dispita decida il departament davart l'assegnaziun e
 davart la taxa da scola. Resalvada resta la pussaivladad d'ina disposiziun da participaziun a basa da la lescha da
-vischnancas 28 .
+vischnancas 31 .
 Art.
 
 49
@@ -803,29 +808,29 @@ a) contribuziuns da construcziun
 
 chasas da scola, per stabiliments da gimnastica sco er per la cumpra da mobigliar da scola e da meds d'instrucziun
 generals che vegnan cumprads en connex cun edifizis e quai en l'autezza da 10 fin 40 pertschient dals custs imputabels.
-29 En cas motivads po er vegnir pajada ina contribuziun chantunala als custs da locaziun per localitads da scola e per
-implants da sport, sche la locaziun chaschuna bler pli paucs custs ch'ina construcziun nova u in engrondiment
-respectivamain ina midada da construcziun. Decisiva è la tariffa da subvenziun per edifizis.
 2
 
+32 En cas motivads po er vegnir pajada ina contribuziun chantunala als custs da locaziun per localitads da scola e per
+
+implants da sport, sche la locaziun chaschuna bler pli paucs custs ch'ina construcziun nova u in engrondiment
+respectivamain ina midada da construcziun. Decisiva è la tariffa da subvenziun per edifizis.
 3
 
-30 Las contribuziuns vegnan mo concedidas per edifizis exequids en urden. Custs exagerads, custs per projects da
+33 Las contribuziuns vegnan mo concedidas per edifizis exequids en urden. Custs exagerads, custs per projects da
 
 construcziun che surpassan ils basegns necessaris da la scola sco er custs per localitads che na tutgan betg tar la scola
 na vegnan betg resguardads per la subvenziun.
+34 Il cussegl grond po interrumper – entaifer in spazi da temp da 10 onns e per maximalmain 5 onns en successiun – il
+pajament da novas contribuziuns chantunalas a projects d'edifizis da scola e d'implants da sport.
 4
 
-31 Il cussegl grond po interrumper – entaifer in spazi da temp da 10 onns e per maximalmain 5 onns en successiun – il
-
-pajament da novas contribuziuns chantunalas a projects d'edifizis da scola e d'implants da sport.
 5
 
-32 La regenza fixescha la contribuziun en il cas singul, tegnend quint da la forza finanziala da la vischnanca.
+35 La regenza fixescha la contribuziun en il cas singul, tegnend quint da la forza finanziala da la vischnanca.
 
 6
 
-33 Ils detagls regla la regenza en in'ordinaziun speziala 34 .
+36 Ils detagls regla la regenza en in'ordinaziun speziala 37 .
 
 Art.
 
@@ -846,7 +851,7 @@ la cussegliaziun psicologica da scola;
 
 3.
 
-35 per scolas primaras, realas e secundaras sco er per classas pitschnas da 20 fin 55 pertschient da las summas
+38 per scolas primaras, realas e secundaras sco er per classas pitschnas da 20 fin 55 pertschient da las summas
 
 pauschalas fixadas dal cussegl grond en la OSP. Las summas pauschalas ston vegnir fixadas en il rom da 75 000
 francs fin 115 000 francs. Questas tariffas correspundan al stadi da l'index naziunal dals pretschs da consum da
@@ -866,7 +871,7 @@ persunas d'instrucziun da lavurs a maun e d'economia da chasa;
 
 7.
 
-… 36
+… 39
 
 8.
 
@@ -879,7 +884,7 @@ ils custs da transport imputabels per scolaras e per scolars.
 2 Il chantun po pajar contribuziuns a la salarisaziun da persunas d'instrucziun da vischnancas cun dretg da gulivaziun da
 
 finanzas ed a l'indemnisaziun per las direcziuns da scola.
-3 L'autezza da las contribuziuns tenor ils alineas 1 e 2 fixescha il cussegl grond en l'ordinaziun executiva 37 u en
+3 L'autezza da las contribuziuns tenor ils alineas 1 e 2 fixescha il cussegl grond en l'ordinaziun executiva 40 u en
 
 ordinaziuns spezialas.
 4 Las contribuziuns tenor l'alinea 1 cifras 1 e 2 vegnan pajadas er a scolas privatas che han ina basa d'utilitad publica.
@@ -939,7 +944,7 @@ Art.
 
 Execuziun
 
-Il cussegl grond relascha in'ordinaziun executiva 38 e regla spezialmain:
+Il cussegl grond relascha in'ordinaziun executiva 41 e regla spezialmain:
 1.
 
 la vegliadetgna per cumenzar la scola;
@@ -983,10 +988,10 @@ Art.
 
 Aboliziun dal dretg vertent
 
-La lescha da scola dals 19 da november 1961 39 vegn abolida.
+La lescha da scola dals 19 da november 1961 42 vegn abolida.
 Art.
 
-59a 40
+59a 43
 
 Midada dal dretg vertent
 
@@ -1005,7 +1010,7 @@ Art.
 
 Entrada en vigur
 
-La lescha vegn messa en vigur 41 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
+La lescha vegn messa en vigur 44 da la regenza suenter ch'ella è vegnida acceptada dal pievel.
 annotaziun finala
 1
 
@@ -1045,75 +1050,78 @@ DG 421.080
 
 10
 
-versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG 425.000; entrà en vigur il 1. da settember
-2008
+tras l'art. 7 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da
+servetsch (DG 170.340) vegn la cumpetenza da designar ils meds d'instrucziun delegada al departament; entrà en
+vigur il 1. da schaner 2009
 
 11
 
-DG 421.180
+versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG 425.000; entrà en vigur il 1. da settember
+2008
 
 12
 
-DG 421.200
+DG 421.180
 
 13
+
+tras l'art. 8 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da
+servetsch (DG 170.340) vegn la cumpetenza da conceder ina permissiun excepziunala limitada delegada a l'uffizi;
+entrà en vigur il 1. da schaner 2009
+
+14
+
+DG 421.200
+
+15
 
 integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en
 vigur il 1. da schaner 2007
 
-14
+16
 
 versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG 425.000; entrà en vigur il 1. da settember
 2008
 
-15
+17
 
 versiun tenor l'art. 26 da la lescha davart la scola auta da pedagogia; DG 427.200; entra en vigur il 1. da schaner 2006
 
-16
+18
 
 abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur cun CR
 dal 1. da mars 2005 per il cumenzament da l'onn da scola 2005/2006
 
-17
+19
 
 versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
 renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
 schaner 2007
 
-18
+20
 
 integraziun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la
 renconuschientscha da certificats da scolaziun dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
 schaner 2007
 
-19
+21
 
 abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il 1.
 da schaner 2007
 
-20
+22
 
 versiun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur cun
 CR dal 1. da mars 2005 per il cumenzament da l'onn da scola 2005/2006
 
-21
+23
 
 ussa ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola populara e da las persunas
 d'instrucziun da la scolina en il chantun Grischun, DG 421.080
 
-22
-
-versiun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
-
-23
-
-abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur cun CR
-dal 1. da mars 2005 per il 1. da mars 2005
-
 24
 
-OR davart la surveglianza da scola en il chantun Grischun, DG 421.400
+versiun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
 
 25
 
@@ -1122,33 +1130,36 @@ dal 1. da mars 2005 per il 1. da mars 2005
 
 26
 
+OR davart la surveglianza da scola en il chantun Grischun, DG 421.400
+
+27
+
+abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur cun CR
+dal 1. da mars 2005 per il 1. da mars 2005
+
+28
+
 versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il
 1. da schaner 2007
 
-27
+29
 
 abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3315; entrà en vigur il
 1. da schaner 2007
 
-28
-
-DG 175.050
-
-29
-
-integraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
-
 30
 
-nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
+tras l'art. 9 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als posts da
+servetsch (DG 170.340) vegn la cumpetenza da numnar cumissiuns da cussegliaziun delegada al departament; entrà
+en vigur il 1. da schaner 2009
 
 31
 
-integraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
+DG 175.050
 
 32
 
-nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
+integraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
 
 33
 
@@ -1156,35 +1167,47 @@ nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entra en v
 
 34
 
-DG 421.300
+integraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
 
 35
+
+nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
+
+36
+
+nova numeraziun tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
+
+37
+
+DG 421.300
+
+38
 
 versiun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur cun
 CR dal 1. da mars 2005 per il cumenzament da l'onn da scola 2005/2006
 
-36
+39
 
 abolì tenor il conclus dal pievel dals 30 da november 2003; entra en vigur il 1. da schaner 2004
 
-37
+40
 
 DG 421.010
 
-38
+41
 
 DG 421.010
 
-39
+42
 
 vDG 1962, 17 e midadas vDG 1966, 137, 1967, 353, 1970, 182 e 278, 1973, 342 e 370 sco er midadas tenor la survista
 alfabetica tar la CUL 1976 – 2000
 
-40
+43
 
 integraziun tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935; PCG 2004/2005, 643; mess en vigur
 cun CR dal 1. da mars 2005 per il 1. da mars 2005
 
-41
+44
 
 messa en vigur cun CR dals 20 da favrer 2001 per il 1. d'avust 2001
