@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411"
 title: "Décret concernant le traitement des magistrats, fonctionnaires et employés de la République et Canton du Jura"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/49185/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/49186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9283"
 format: "pdf"
 ---
@@ -90,9 +90,34 @@ Classe 23
 Classe 24
 Classe 25
 
-27 682.-28 962.-30 302.-31 704.-33 171.-34 705.-36 311.-37 991.-39 748.-41 587.-43 511.-45 524.-47 630.-49 834.-52 139.-54 551.-57 075.-59 716.-62 478.-65 369.-68 393.-71 557.-74 867.-78 331.-81 955.--
+43 877.55
+45 860.30
+47 937.00
+50 109.95
+52 383.60
+54 760.20
+57 249.75
+59 853.50
+62 575.85
+62 425.70
+68 407.65
+71 527.20
+74 791.10
+78 206.10
+81 778.70
+85 515.95
+89 427.70
+93 520.70
+97 800.55
+102 280.70
+106 966.75
+111 869.85
+117 000.10
+122 367.60
+127 984.50
 
 Maximum
+Francs
 à
 à
 à
@@ -119,10 +144,37 @@ Maximum
 à
 à
 
-35 987.-37 651.-39 393.-41 215.-43 122.-45 117.-47 204.-49 388.-51 672.-54 063.-56 584.-59 181.-61 919.-64 784.-67 781.-70 916.-74 198.-77 631.-81 221.-84 980.-88 911.-93 024.-97 327.-101 830.-106 452.--
+56 747.40
+59 326.50
+62 025.35
+64 849.50
+67 804.55
+70 896.10
+74 130.90
+77 514.50
+81 054.80
+84 759.55
+88 666.80
+92 691.60
+96 934.50
+101 374.40
+106 019.05
+110 877.35
+115 962.85
+121 283.30
+126 846.60
+132 671.70
+138 764.20
+145 137.55
+151 806.35
+158 785.05
+165 947.25
 
-Ces traitements annuels de base s'entendent à l'indice OFIAMT de 100
-points du 1er janvier 1983.
+Ces traitements annuels de base s'entendent à l'indice 102.6 des prix à la
+consommation (base de référence de 100 points de décembre 2005).
+A compter du 1er janvier 2009, les montants de l'échelle des traitements 2009
+sont réduits d'un quarante-deuxième afin de compenser la réduction de
+l'horaire de travail.29)
 2
 
 Le Gouvernement détermine la classification des emplois dans l'échelle des
@@ -133,13 +185,12 @@ s'en écarter dans des cas particuliers.
 
 Il publie les cotations et les classes de traitement attribuées.
 
-Art. 3a10) 1 L'évaluation des emplois est confiée à une commission dans
-laquelle le personnel est équitablement représenté.
-
 2
 
 173.411
 
+Art. 3a10) 1 L'évaluation des emplois est confiée à une commission dans
+laquelle le personnel est équitablement représenté.
 2
 
 Le Gouvernement détermine, par voie de règlement, la constitution et les
@@ -494,6 +545,18 @@ transitoire
 Art. 17a28) L'article 5a s'applique aux cas de réévaluation de fonction
 pendants ou clos lors de son entrée en vigueur.
 
+Disposition
+transitoire
+relative au
+traitement
+
+Art. 17b30) Sous réserve de modification du taux d'occupation, le salaire
+nominal acquis à l'entrée en vigueur de la présente modification de l'article 3
+est garanti. La réduction de salaire engendrée par la diminution de l'horaire
+de travail est opérée jusqu'à concurrence d'un quarante-deuxième par
+compensation sur le renchérissement. Au besoin, cette réduction est opérée
+sur plusieurs années.
+
 Entrée en
 vigueur
 
@@ -506,12 +569,12 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-Annexe : classement des fonctions dans les diverses classes de traitement
-…15)
-
 8
 
 173.411
+
+Annexe : classement des fonctions dans les diverses classes de traitement
+…15)
 
 Dispositions transitoires concernant l'article 3 : Passage du statut antérieur au statut
 nouveau (ch. II du décret du 6 décembre 1984)
@@ -573,7 +636,6 @@ mars 1985
 9
 
 173.411
-
 6)
 
 Suspendu(e) par la section 2 du décret du 21 octobre 1992 instaurant des mesures
@@ -583,7 +645,7 @@ Parlement du 22 septembre 1993 prorogeant les mesures d'économies appliquées e
 1993 et par l'arrêté du Parlement du 8 juin 1994 prorogeant les mesures d'économies en
 matière de frais du personnel; abrogée par la section 2 du décret du 22 décembre 1995
 instaurant des mesures d'économies définitives en matière de frais de personnel, en
-vigueur depuis le 1er janvier 1996.
+vigueur depuis le 1er janvier 1996
 7)
 Nouvelle teneur selon l'art. 43, al. 1, de la loi du 20 avril 1989 sur les allocations
 familiales, en vigueur depuis le 1er juillet 1989 (RSJU 836.1)
@@ -653,3 +715,14 @@ application de la loi fédérale sur le partenariat enregistré entre personnes 
 Introduit par le ch. I du décret du 19 mars 2008, en vigueur depuis le 1er mai 2008
 
 10
+
+173.411
+
+29)
+
+Nouvelle teneur selon le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er
+janvier 2009
+30)
+Introduit par le ch. I du décret du 19 décembre 2008, en vigueur depuis le 1er janvier 2009
+
+11
