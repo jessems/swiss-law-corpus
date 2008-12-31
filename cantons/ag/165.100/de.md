@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.100"
 title: "Gesetz über die Grundzüge des Personalrechts"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/830/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/234"
 format: "pdf"
 ---
@@ -211,13 +211,17 @@ Personalgesetz
 165.100
 
 § 12
-Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Mit- Folgen bei
+1
+Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Folgen bei
 der
-arbeiterin oder der Mitarbeiter Anspruch auf Entschädigung. Diese Verletzung
+Mitarbeiterin oder der Mitarbeiter Anspruch auf Entschädigung. Diese Verletzung
 Bestimmungen
 bemisst sich nach den Bestimmungen über die missbräuchliche Kündi- über die
 Auflösung
 gung des Schweizerischen Obligationenrechts.
+1)
+2
+Ein Anspruch auf Wiedereinstellung besteht nicht.
 § 13
 1
 Das Dekret kann festlegen, dass Mitarbeiterinnen und Mitarbeiter vor Vorzeitiger
@@ -250,13 +254,14 @@ andere Behörden herausgegeben werden.
 4
 Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes
 über die Information der Öffentlichkeit, den Datenschutz und das
-Archivwesen (IDAG) vom 24. Oktober 2006 1). 2)
+Archivwesen (IDAG) vom 24. Oktober 2006 2). 1)
 
-1) SAR 150.700
-2) Fassung gemäss Ziff. II./5. des Gesetzes über die Information der Öffentlichkeit,
+1) Eingefügt
 
-den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
-seit 1. Juli 2008 (AGS 2008 S. 67).
+durch Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
+2) SAR 150.700
 
 5
 
@@ -289,11 +294,6 @@ Mitarbeiterinnenund Mitarbeitergespräch
 Betriebliche
 Bildung
 
-Einschränkung
-von verfassungsmässigen Rechten
-
-6
-
 § 17
 Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis verlangen, das sich über Art und Dauer des Arbeitsverhältnisses sowie über
 Leistung und Verhalten ausspricht.
@@ -315,15 +315,22 @@ Der Regierungsrat schafft die Voraussetzungen für eine nachhaltige Personalentw
 Die betriebliche Bildung fördert nebst den funktionsbezogenen Fähigkeiten und der langfristig flexiblen Einsatzbereitschaft auch die allgemeine Fach-, Selbst- und Sozialkompetenz.
 1
 
-§ 20
-1
-Wenn es deren Tätigkeit erfordert, kann der Regierungsrat für bestimmte
-Mitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abwei-
+1) Fassung gemäss Ziff. II./5. des Gesetzes über die Information der Öffentlichkeit,
+
+den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft
+seit 1. Juli 2008 (AGS 2008 S. 67).
+
+6
 
 Personalgesetz
 
 165.100
 
+§ 20
+1
+Wenn es deren Tätigkeit erfordert, kann der Regierungsrat für bestimmte Einschränkung
+verfassungsMitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abwei- von
+mässigen Rechten
 chung vom Recht auf freien Wohnsitz ausnahmsweise eine Wohnsitzpflicht festlegen.
 2
 Soweit es zur Aufrechterhaltung der öffentlichen Ordnung oder lebenswichtiger Dienstleistungen geboten ist, kann der Regierungsrat das Streikrecht beschränken oder aufheben.
@@ -357,20 +364,13 @@ bestehen.
 Der Regierungsrat regelt die Entbindung vom Amtsgeheimnis.
 4
 Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem Präsidenten des Grossen Rates gemeldet werden.
-§ 24
-1
-Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder Annahme von
-andere Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhält- Geschenken
 
 7
 
 165.100
 
-Personalgesetz
-
-nis stehen oder stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
-2
-Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
+Annahme von
+Geschenken
 
 Arbeitsund Freizeit;
 Betriebszeit
@@ -382,6 +382,14 @@ Nebenbeschäftigungen
 
 8
 
+Personalgesetz
+
+§ 24
+1
+Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder
+andere Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhältnis stehen oder stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
+2
+Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 § 25
 Der Regierungsrat regelt die Arbeitszeit, Ferien, Ruhe- und Freizeit der
 Mitarbeiterinnen und Mitarbeiter sowie die Betriebszeit.
@@ -541,36 +549,33 @@ angeordnet werden.
 VI. Rechtsschutz
 § 37 1)
 1
-Vor Einreichung einer gerichtlichen Klage nach § 39 oder einer Schlichtungs2)
-Beschwerde nach § 38 sind alle Streitigkeiten, einschliesslich derjenigen verfahren
-nach Bundesgesetz über die Gleichstellung von Frau und Mann
-(Gleichstellungsgesetz,
-GlG)
-vom
-24.
-März
-1995 3),
-der
-Schlichtungskommission vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von 20 Tagen nach Zustellung einzuhalten. 4)
+Vor Einreichung einer gerichtlichen Klage nach § 39 oder einer Be- Schlichtungs2)
+schwerde nach § 40 sind alle Streitigkeiten, einschliesslich derjenigen verfahren
+nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 3), der Schlichtungskommission
+vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von
+30 Tagen nach Zustellung einzuhalten. 4)
 2
-Die Schlichtungskommission gibt eine Empfehlung ab. Innert 20 Tagen
+Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen
 nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen
-Entscheid zu. Die betroffene Person kann innert 20 Tagen Verwaltungsbeschwerde nach § 38 führen beziehungsweise eine gerichtliche Klage
-nach § 39 einreichen. Der Klageanspruch verwirkt nach 6 Monaten.
+Entscheid zu. Die betroffene Person kann innert 30 Tagen eine gerichtliche Klage nach § 39 einreichen beziehungsweise gerichtliche Beschwerde
+nach § 40 führen. Der Klageanspruch verwirkt 6 Monate ab Zustellung
+des neuen Entscheids. 5)
 3
 Die Schlichtungskommission besteht aus mindestens einer unabhängigen, nicht beim Kanton in einem Arbeitsverhältnis stehenden Person
 und zwei weiteren Mitgliedern sowie zwei bis sechs Ersatzpersonen. Sie
-wird im Einvernehmen mit dem Obergericht und nach Anhörung der
-Personalverbände und der Arbeitgeber gewählt. Beide Geschlechter
-
 1) Inkrafttreten: 1. November 2000
 2) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
 3) SR 151.1
-4) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+4) Fassung
 
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
+gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
+5) Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
 
 11
 
@@ -578,23 +583,20 @@ Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
 
 Personalgesetz
 
+wird im Einvernehmen mit dem Obergericht und nach Anhörung der
+Personalverbände und der Arbeitgeber gewählt. Beide Geschlechter
 müssen genügend vertreten sein. Der Regierungsrat regelt das
 Verfahren. 1)
-
-Verwaltungsinternes
-Beschwerdeverfahren
+§ 38 2)
 
 Gerichtliche
 Klage
 
-§ 38 2)
-1
-Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem Schlichtungsverfahren beim Regierungsrat beziehungsweise
-bei der Verwaltungskommission des Obergerichtes Beschwerde geführt
-werden. Der Regierungsrat kann die Entscheidungskompetenz durch Verordnung an die Departemente delegieren.
-2
-Gegen den Entscheid der Behörde nach Absatz 1 stehen die Mittel des
-gerichtlichen Rechtsschutzes zur Verfügung.
+Gerichtliche
+Beschwerde
+
+Verfahrenskosten
+
 § 39 3)
 Das Rekursgericht in Personal- und Lohnfragen (Personalrekursgericht)
 beurteilt im Klageverfahren
@@ -603,28 +605,26 @@ b) Schadenersatzforderungen des Kantons gegen seine Mitarbeiterinnen
 und Mitarbeiter und dieser gegen den Kanton,
 c) Rückgriffsansprüche nach dem Verantwortlichkeitsgesetz vom
 21. Dezember 1939 4).
-
-Gerichtliche
-Beschwerde
-
 § 40 5)
-Gegen Entscheide über Verwaltungsbeschwerden nach § 38 kann innert
-20 Tagen nach Zustellung beim Personalrekursgericht Beschwerde erhoben werden.
-
-Verfahrenskosten
-
+Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem Schlichtungsverfahren beim Personalrekursgericht Beschwerde
+erhoben werden. Die Frist beträgt 30 Tage ab Zustellung des neuen Entscheids.
 § 41 6)
 Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 7).
 
 1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
 Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
-2) Inkrafttreten: 1. November 2000
+2) Aufgehoben durch Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
 3) Inkrafttreten: 1. November 2000
 4) SAR 150.100
-5) Inkrafttreten: 1. November 2000
+5) Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
 6) Inkrafttreten: 1. November 2000
-7) SAR 271.100
+7) Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2008, SAR 271.200
 
 12
 
@@ -638,7 +638,7 @@ Der Grosse Rat wählt das Personalrekursgericht. Es besteht aus einer PersonalPr
 personen.
 2
 Für die Organisation und das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine abweichenden
-Vorschriften bestehen.
+Vorschriften bestehen. Die Rüge der Unangemessenheit ist zulässig. 2)
 3
 In allen Streitsachen müssen beide Geschlechter mit mindestens einer
 Person vertreten sein.
@@ -664,14 +664,16 @@ Das Personal kann eine Personalkommission bilden, in der das Personal Personalde
 der selbstständigen Anstalten gleichmässig vertreten sein soll. Für die
 Zusammenarbeit zwischen Personalkommission und Kanton gelten die
 entsprechenden Bestimmungen des Bundesgesetzes über die Information
-und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 2) sinngemäss.
+und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 3) sinngemäss.
 2
 Die Personalkommission nimmt gegenüber dem Kanton die gemeinsamen Interessen der Mitarbeiterinnen und Mitarbeiter wahr. Besondere
-Mitwirkungsrechte stehen ihr in Fragen der Arbeitssicherheit und des
-Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art.
-
 1) Inkrafttreten: 1. November 2000
-2) SR 822.14
+2) Fassung
+
+gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
+3) SR 822.14
 
 13
 
@@ -679,6 +681,8 @@ Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art.
 
 Personalgesetz
 
+Mitwirkungsrechte stehen ihr in Fragen der Arbeitssicherheit und des
+Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art.
 335d–335g des Schweizerischen Obligationenrechts (Stand 1. Januar
 1998; vgl. Anhang) zu.
 3
@@ -704,11 +708,6 @@ Selbstständige
 kantonale
 Anstalten
 
-Weitere
-diesem Gesetz
-unterstehende
-Personen
-
 § 46
 1
 Das oberste Organ einer selbstständigen Anstalt kann in einem Reglement, das der Genehmigung durch den Regierungsrat unterliegt, vom Personalgesetz abweichende Bestimmungen festlegen oder das Privatrecht
@@ -718,17 +717,13 @@ Ungunsten der Mitarbeiterinnen und Mitarbeiter unterschritten werden.
 2
 Soweit öffentliches Recht anwendbar erklärt wird, gelten die Bestimmungen über das gerichtliche Klage- und Beschwerdeverfahren gemäss
 §§ 39 und 40. Die Frist für die Beschwerde an das Personalrekursgericht
-beträgt 20 Tage nach Zustellung des Entscheids des letztinstanzlich
-zuständigen Anstaltsorgans.
-§ 47
-Andere Mitarbeiterinnen und Mitarbeiter von Gemeinden oder anderen
-öffentlich-rechtlichen Körperschaften, soweit sie vom Kanton direkt
-entlöhnt werden, unterstehen diesem Gesetz insoweit, als es zur
-Anwendung des Lohnrechts notwendig ist und nicht Spezialgesetze
-besondere Vorschriften enthalten. 1)
-1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
+beträgt 30 Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen Anstaltsorgans. 1)
 
-Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
+1) Fassung
+
+gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
 
 14
 
@@ -736,22 +731,30 @@ Personalgesetz
 
 165.100
 
-§ 48
+§ 47
+Andere Mitarbeiterinnen und Mitarbeiter von Gemeinden oder anderen Weitere
+Gesetz
+öffentlich-rechtlichen Körperschaften, soweit sie vom Kanton direkt diesem
+unterstehende
+entlöhnt werden, unterstehen diesem Gesetz insoweit, als es zur Personen
+Anwendung des Lohnrechts notwendig ist und nicht Spezialgesetze
+besondere Vorschriften enthalten. 1)
+§ 48 2)
 1
-Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis Rechtsschutz
+Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von Rechtsschutz
 Personal von
-zwischen Gemeinden, Gemeindeverbänden oder anderen öffentlich-recht- für
+Gemeinden, Gemeindeverbänden oder anderen öffentlich-rechtlichen für
 Gemeinden und
-lichen Körperschaften und ihren Mitarbeiterinnen und Mitarbeitern gelten anderen öffentdie Bestimmungen über das gerichtliche Klage- und Beschwerdeverfahren lich-rechtlichen
+Körperschaften mit Ausnahme der Landeskirchen gelten die Bestimmun- anderen öffentgen über das gerichtliche Klage- und Beschwerdeverfahren gemäss §§ 39 lich-rechtlichen
 Körperschaften
-gemäss §§ 39 und 40. Das Schlichtungsverfahren nach § 37 entfällt.
+und 40. Das Schlichtungsverfahren nach § 37 entfällt.
 2
-Die Frist für die Beschwerde an das Personalrekursgericht beträgt 20
-Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen
+Die Frist für die Beschwerde an das Personalrekursgericht beträgt
+30 Tage nach Zustellung des Entscheids des letztinstanzlich zuständigen
 Organs der Gemeinde beziehungsweise der Körperschaft.
 3
-Handelt es sich um Rechtsmittel gegen letztinstanzliche Entscheide von
-landeskirchlichen Behörden, gilt die Einschränkung der Überprüfungsbefugnis gemäss § 114 der Kantonsverfassung.
+Bei Beschwerden wegen ungerechtfertigter Entlassung ist subsidiär § 12
+analog anwendbar.
 
 IX. Schluss- und Übergangsbestimmungen
 § 49
@@ -765,22 +768,18 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 Anpassung
 a) die §§ 1–17 und § 34 des Dekrets über das Dienstverhältnis und die geltenden Rechts
 Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
-1971 1), unter Vorbehalt von § 51 Abs. 5;
-b) das Gesetz über Teuerungszulagen an Rentenbezüger der Beamtenpensionskasse vom 10. Juli 1961 2);
-c) § 40 des Schulgesetzes vom 17. März 1981 3);
-d) § 3 des Gesetzes über die Organisation der Kantonspolizei vom
-8. März 1955 4).
-Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
-2
+1971 3), unter Vorbehalt von § 51 Abs. 5;
+b) das Gesetz über Teuerungszulagen an Rentenbezüger der Beamtenpensionskasse vom 10. Juli 1961 1);
+1) Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17.
 
-1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
-
+Dezember 2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
+gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 357).
+3) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
 161.110)
-2) AGS Bd. 5 S. 216 (SAR 163.500)
-3) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142;
-1997 S. 283; 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
-4) AGS Bd. 4 S. 260; Bd. 8 S. 196 (SAR 531.100)
+2) Fassung
 
 15
 
@@ -788,19 +787,30 @@ Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
 
 Personalgesetz
 
+c)
+d)
+
+§ 40 des Schulgesetzes vom 17. März 1981 2);
+§ 3 des Gesetzes über die Organisation der Kantonspolizei vom
+8. März 1955 3).
+
+Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
+
+2
+
 Text im betreffenden Erlass eingefügt.
 Das Gerichtsorganisationsgesetz (Gesetz über die Organisation der
-ordentlichen richterlichen Behörden, GOG) vom 11. Dezember 1984 2)
+ordentlichen richterlichen Behörden, GOG) vom 11. Dezember 1984 5)
 wird wie folgt geändert:
 3
 
 Text im betreffenden Erlass eingefügt.
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom
-19. Dezember 1978 3) wird wie folgt geändert:
+19. Dezember 1978 6) wird wie folgt geändert:
 4
 
 Text im betreffenden Erlass eingefügt.
-Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934 4) wird wie folgt geändert:
+Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 15. Januar 1934 7) wird wie folgt geändert:
 5
 
 Text im betreffenden Erlass eingefügt.
@@ -815,27 +825,23 @@ Rahmen des Vollzugs haben innerhalb von 6 Monaten zu erfolgen.
 Im Zeitpunkt des Inkrafttretens bestehende und nach diesem Gesetz
 nicht mehr vorgesehene Beamtenverhältnisse laufen am 31. März 2001
 aus. Sie werden auf den 1. April 2001 durch Anstellungsverhältnisse nach
-diesem Gesetz abgelöst. 5)
+diesem Gesetz abgelöst. 8)
 2
 Soweit die bestehenden durch neue Beamtenverhältnisse abgelöst werden, gilt zunächst für die bisherigen Amtsinhaberinnen und -inhaber eine
-Verlängerung der Amtsperiode bis 30. September 2001. Anschliessend
-beginnt die erste ordentliche Amtsperiode nach neuem Recht.
-3
-Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse werden vom neuen Recht nicht betroffen. 6)
-4
-Im Zeitpunkt des Inkrafttretens bestehende Anstellungsverhältnisse
-sowie andere besondere Arbeitsverhältnisse nach altem Recht sind spä-
+1) AGS Bd. 5 S. 216 (SAR 163.500)
+2) AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142;
 
+1997 S. 283; 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
+3) AGS Bd. 4 S. 260; Bd. 8 S. 196 (SAR 531.100)
 5) AGS Bd. 7 S. 199; Bd. 9 S. 543; Bd. 10 S. 498; Bd. 11 S. 190, 216, 574; Bd. 12
 
 S. 396; Bd. 14 S. 366, 509; 1996 S. 171, 348; 1997 S. 356; 1999 S. 120 (SAR
 271.100)
-2) AGS Bd. 12 S. 273; 1997 S. 352 (SAR 155.100)
-3) AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508;
+5) AGS Bd. 12 S. 273; 1997 S. 352 (SAR 155.100)
+6) AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508;
 1997 S. 349 (SAR 171.100)
-4) AGS Bd. 2 S. 509; Bd. 13 S. 251; 1996 S. 327; 1998 S. 202 (SAR 673.100)
-5) Inkrafttreten: 1. November 2000
-6) Inkrafttreten: 1. November 2000
+7) AGS Bd. 2 S. 509; Bd. 13 S. 251; 1996 S. 327; 1998 S. 202 (SAR 673.100)
+8) Inkrafttreten: 1. November 2000
 
 16
 
@@ -843,12 +849,18 @@ Personalgesetz
 
 165.100
 
-testens bis 1. April 2001 durch Anstellungsverträge nach neuem Recht zu
-ersetzen. 1)
+Verlängerung der Amtsperiode bis 30. September 2001. Anschliessend
+beginnt die erste ordentliche Amtsperiode nach neuem Recht.
+3
+Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse werden vom neuen Recht nicht betroffen. 1)
+4
+Im Zeitpunkt des Inkrafttretens bestehende Anstellungsverhältnisse
+sowie andere besondere Arbeitsverhältnisse nach altem Recht sind spätestens bis 1. April 2001 durch Anstellungsverträge nach neuem Recht zu
+ersetzen. 2)
 5
 Für die Übergangszeit bis 30. September 2001 gelten für altrechtliche
 Beamtenverhältnisse die bisherigen §§ 1–17 und § 34 des Dekrets über
-das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2).
+das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 3).
 
 Angenommen in der Volksabstimmung vom 24. September 2000.
 Inkrafttreten: 1. April 2001
@@ -857,7 +869,8 @@ Inkrafttreten: 1. April 2001
 62 GOG) sowie 51 Abs. 1, 3 und 4: 1. November 2000
 
 1) Inkrafttreten: 1. November 2000
-2) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+2) Inkrafttreten: 1. November 2000
+3) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297; 1999 S. 407, 408 (SAR
 161.110)
