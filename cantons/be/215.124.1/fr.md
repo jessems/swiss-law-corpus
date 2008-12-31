@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121414/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -270,10 +270,7 @@ décisions rendues en vertu de la présente loi.
 
 service compétent de la Direction des finances au sens de l'article 8. La Commission statue en dernière
 instance cantonale.
-3 Recours peut être formé devant le Tribunal administratif contre les décisions sur recours de la Direction
-
-de l'économie publique, à moins que le recours à la Commission de recours du Département fédéral de
-l'économie publique ne soit ouvert.
+3 ... [Abrogé le 10. 4. 2008]
 4 Au surplus les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
 
 Art. 20
@@ -281,9 +278,9 @@ Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 IV. Dispositions finales
 Art. 21
-
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
+
 1. Loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) [RSB 211.1];
 2. Loi du 13 novembre 1978 sur les améliorations foncières et les bâtiments ruraux (Loi sur les
 améliorations foncières) [Abrogée par L du 16. 6. 1997 sur la procédure des améliorations foncières;
@@ -314,3 +311,5 @@ ROB 97–128 (art. 35); L sur la procédure des améliorations foncières et for
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
