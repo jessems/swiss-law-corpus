@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 35.01"
 title: "Règlement d’application de la loi sur l’organisation de la direction générale de la nature et du paysage"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174805/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/174807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31361"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 25 juin 2003
 (Entrée en vigueur : 3 juillet 2003)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur l'organisation de la direction générale de la nature et du paysage (3), du 22 avril 1977 (ci-après : loi),
+vu la loi sur l'organisation de la direction générale de la nature et du paysage (3), du 22 avril 1977 (ci-après : la loi),
 arrête :
 
 Chapitre I Compétences
@@ -66,7 +66,24 @@ f) l'utilisation des prises électriques, des prises d'eau et des autres install
 g) le respect des règles de navigation dans l'enceinte des ports, sous réserve des compétences spéciales de la police.
 3 Ils sont compétents pour prendre les dispositions nécessaires, afin de prévenir ou faire cesser les actes illicites, à savoir en particulier déplacer un bateau qui occupe sans droit une
 place d'amarrage, et pour dresser des procès-verbaux de contravention; au besoin, ils signalent les infractions à l'autorité compétente.
-4 Les amendes et les retraits de permis sont infligés par l'autorité compétente.
+4 Ils sont habilités à infliger des amendes d'ordre dans les ports et sur les quais pour les infractions suivantes :
+a) s’arrêter à un endroit resserré – art. 18, al. 2, let. b, OCR (RS 741.031);
+b) gêner la circulation en s’arrêtant en double file à côté de véhicules stationnés le long de la route, pour charger ou décharger des marchandises – art. 18, al. 4, OCR (RS
+741.031);
+c) stationner hors des cases ou en dehors d’un revêtement clairement indiqué – art. 79, al. 1 et 1bis, OSR (RS 741.031);
+d) stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, par ses dimensions, n’est pas destinée à cette
+catégorie de véhicule – art. 79, al. 1bis et 1ter, OSR (RS 741.031);
+e) stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, compte tenu de la signalisation, n’est pas
+destinée à cette catégorie de véhicule – art. 79, al. 1bis et 1ter, OSR (RS 741.031);
+f) stationner sur une case interdite au parcage – art. 79, al. 4, OSR (RS 741.031);
+g) ne pas observer le signal de prescription :
+1° interdiction générale de circuler dans les deux sens – 2.01; art. 27, al. 1, LCR et art. 18, al. 1, OSR (RS 741.031),
+2° accès interdit – 2.02; art. 27, al. 1, LCR et art. 18, al. 3, OSR (RS 741.031),
+3° circulation interdite aux voitures automobiles – 2.03; art. 27, al. 1, LCR et art. 19, al. 1, let. a, OSR (RS 741.031),
+4° circulation interdite aux motocycles – 2.04; art. 27, al. 1, LCR et art. 19, al. 1, let. b, OSR (RS 741.031),
+5° circulation interdite aux cycles et aux cyclomoteurs – 2.05; art. 27, al. 1, LCR et art. 19, al. 1, let. c, OSR (RS 741.031),
+6° circulation interdite aux cyclomoteurs – 2.06; art. 27, al. 1, LCR et art. 19, al. 1, let. c, OSR (RS 741.031). (4)
+5 Les amendes et les retraits de permis sont infligés par l'autorité compétente. (4)
 Art. 6 Equipes forestières et d'entretien
 1 La direction générale (3) comprend une équipe forestière, composée de forestiers-bûcherons, et des équipes d'entretien de la nature et des cours d'eau.
 2 Les équipes qui forment des apprentis doivent comporter au minimum une personne possédant la qualité de maître d'apprentissage, ainsi qu'un nombre suffisant de personnes, afin
@@ -80,6 +97,7 @@ Art. 9 Apprentis
 La direction générale (3) forme des apprentis, notamment des forestiers-bûcherons.
 
 Chapitre III Organisation
+
 Art. 10 Service de piquet
 Un service de piquet assure les interventions d'urgence sur le terrain.
 Art. 11 Assermentation
@@ -93,7 +111,6 @@ Art. 13 Ordres de service et d'engagement
 1 Des ordres de service fixent la répartition des tâches et la marche de la direction générale (3), en particulier en ce qui concerne l'usage des armes, les véhicules, les transmissions, la
 tenue et le service de piquet.
 2 L'engagement opérationnel régulier du personnel de la direction générale (3) en faveur d'autres services est réglé dans des directives.
-
 Art. 14 Transmissions
 La direction générale (3) dispose des moyens de communication et de transmission nécessaires à l'accomplissement de ses tâches.
 Art. 15 Aptitudes particulières
@@ -157,12 +174,15 @@ R d’application de la loi sur l’organisation de la direction générale de l
 28.02.2006
 30.05.2006
 11.11.2008
+08.12.2008
 
 28.02.2006
 30.05.2006
 11.11.2008
+01.01.2009
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 20)
 2. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1/1 )
 3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1/1, 1/2, 2/1, 2/2, 3/1, 3/2, 6/1, 9, 13/1, 13/2, 14, 15/1a, 15/1b, 20/2, 20/3, 20/5, 21)
+4. n. : (d. : 5/4 >> 5/5) 5/4
