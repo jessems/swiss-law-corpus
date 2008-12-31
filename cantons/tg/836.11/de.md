@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "836.11"
-title: "Verordnung des Regierungsrates zum Gesetz über die Kinder- und Ausbildungszulagen"
+title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/88757/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/88758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
@@ -12,227 +12,105 @@ format: "pdf"
 836.11
 
 Verordnung des Regierungsrates zum Gesetz über
-die Kinder- und Ausbildungszulagen 1)
-vom 16. Dezember 1986
+die Familienzulagen
+vom 11. November 2008
 
-I. Allgemeines
 § 1
-Ein Geschäftssitz, eine Zweigniederlassung oder eine Betriebsstätte im
-Sinne von § 2 Absatz 2 des Gesetzes 1) wird begründet durch ein Handels,
-Fabrikations- oder ein anderes nach kaufmännischer Art geführtes
-Gewerbe, einen Handwerksbetrieb oder einen Betrieb, dessen Zweck in
-der Ausübung freier Berufe besteht.
+Der Arbeitgeber hat seinen Arbeitnehmerinnen und Arbeitnehmern über
+die zuständige Familienausgleichskasse und das Bezugsverfahren Auskunft zu erteilen und der Familienausgleichskasse die notwendigen
+Bescheinigungen über das Arbeitsverhältnis der anspruchsberechtigten
+Arbeitnehmerinnen und Arbeitnehmer auszustellen.
 § 2
-Der Anschluss an eine ausserkantonale Kasse wird bewilligt, wenn die
-Zweigniederlassung oder Betriebsstätte im Kanton Thurgau der gleichen
-Familienausgleichskasse angeschlossen wird wie der in einem anderen
-Kanton gelegene Hauptbetrieb, sofern der betreffende Kanton Gegenrecht
-hält und die Leistungen der Kasse den Mindestansätzen des thurgauischen
-Gesetzes entsprechen.
+1
+Arbeitnehmerinnen und Arbeitnehmer beitragspflichtiger Arbeitgeber,
+die einen Anspruch auf Ausrichtung von Familienzulagen geltend
+machen, haben sich beim Arbeitgeber zuhanden der Familienausgleichskasse mit dem dafür vorgesehenen Formular anzumelden.
+2
+Die übrigen Personen haben die Anmeldung direkt der zuständigen
+Familienausgleichskasse einzureichen.
+3
+Macht eine berechtigte Person ihren Anspruch auf Familienzulagen nicht
+geltend, kann die Anmeldung durch diejenige Person oder Institution
+erfolgen, die für das Kind sorgt.
 § 3
-1 Der Arbeitgeber ist verpflichtet, seinen Arbeitnehmern über die Familienausgleichskasse, der er angehört, sowie über deren Zulagenregelung
-und das Bezugsverfahren Auskunft zu erteilen.
-2 Er hat der Familienausgleichskasse und der Aufsichtskommission alle für
-die ordnungsgemässe Durchführung der Zulagenordnung erforderlichen
-Angaben zu machen und die notwendigen Bescheinigungen über das
-Dienstverhältnis des Arbeitnehmers, welcher Kinder- oder Ausbildungszulagen beansprucht, auszustellen.
-
-Begriffe
-
-Anschluss an eine
-ausserkantonale
-Kasse
-
-Auskunftspflicht
-des Arbeitgebers
-
-1) 836.1
-
-1/2004
-
-1
-
-836.11
-
-Meldepflicht
-des Anspruchsberechtigten
-
-Kinder- und Ausbildungszulagen - RRV
-
-§ 4
-Der Arbeitnehmer, welcher einen Anspruch auf Kinder- oder Ausbildungszulagen geltend macht, hat dies dem Arbeitgeber zuhanden der
-Ausgleichskasse schriftlich zu melden und ihn von jeder Änderung der
-Verhältnisse, die einen Einfluss auf die Bezugsberechtigung haben, unverzüglich zu benachrichtigen.
-2 Macht der Arbeitnehmer den Anspruch auf Kinderzulagen nicht geltend,
-kann die Anmeldung durch den anderen Elternteil oder diejenige Person
-oder Institution erfolgen, welche für das Kind sorgt. Absatz 1 findet
-sinngemäss Anwendung.
-1
-
-II. Leistungen
-
-Auszahlung
-der Zulagen
-
-Teilanspruch
-auf Zulagen
-
-Zulagenanspruch
-bei Ersatzleistungen
-
-Im Ausland
-lebende Kinder
-
-§ 5
-1 Die Zulagen sind mit dem Lohn, ziffernmässig ausgeschieden und als
-solche bezeichnet, durch den Arbeitgeber auszuzahlen.
-2 Besteht der Anspruch auf Zulagen länger als das Arbeitsverhältnis, erfolgt die Auszahlung auf Begehren des Arbeitgebers oder Arbeitnehmers
-direkt durch die Familienausgleichskasse, welche bisher für die Auszahlung zuständig war.
-§ 6
-Ein Anspruch auf einen der Arbeitszeit entsprechenden Teil der Zulagen
-gemäss § 4 Absatz 2 des Gesetzes 1) besteht, sofern die Arbeitszeit mindestens ein Fünftel eines vollen Pensums umfasst.
-§ 7
-Decken die Ersatzleistungen im Sinne von § 4 Absatz 6 des Gesetzes 1) die
-Höhe der Zulagen, auf welche der Berechtigte Anspruch hat, nicht ab,
-zahlt die Familienausgleichskasse den Differenz-Betrag vom 31. Tage an.
-§ 8 2)
-Bestehen für im Ausland lebende Kinder im betreffenden Staat
-Ansprüche auf Kinderzulagen oder ähnliche Leistungen, wird nur die
-Differenz zu tieferen ausländischen Ansätzen ausgerichtet.
-1
-
-1) 836.1
-2) Fassung gemäss RRV vom 13. Februar 1996.
-
+Gesuche um Anerkennung sind mit dem kantonalen Formular und den
+darin aufgeführten Unterlagen beim Departement für Inneres und Volkswirtschaft einzureichen.
 2
-
-1/2004
-
-Kinder- und Ausbildungszulagen - RRV
-
-836.11
-
-2
-
-Durch amtliche Bescheinigungen sind die Existenz im Ausland lebender
-Kinder sowie die fehlenden Ansprüche oder die Höhe allfälliger Ansprüche im Ausland nachzuweisen.
-§ 9
-Die Höhe der von der kantonalen Familienausgleichskasse auszurichtenden Kinder- und Ausbildungszulagen entspricht den minimalen Ansätzen
-gemäss § 8 des Gesetzes 1).
-
-Leistungen der
-kantonalen Kasse
-
-III. Organisation und Finanzierung
-§ 10
-Die Organisation der kantonalen Familienausgleichskasse wird in einem
-Reglement 2) festgelegt.
-§ 11
-1 Private Familienausgleichskassen können auf Beginn eines Kalenderjahres errichtet werden. Sie bedürfen der Anerkennung durch den Regierungsrat.
-2 Das Gesuch um Anerkennung muss bis spätestens Ende September
-eingereicht werden.
-3 Dem Gesuch sind beizulegen:
-1. Kassenreglement;
-2. Verzeichnis betreffend die der Kasse beitretenden Arbeitgeber und
-deren Geschäftssitz;
-3. Angaben über die Anzahl der bei diesen Arbeitgebern tätigen Arbeitnehmern und deren Kinder, welche einen Anspruch auf Zulagen
-begründen.
-§ 12
 Mit der Anerkennung einer Familienausgleichskasse übernimmt der
 Kanton keine Garantie für die Erfüllung ihrer Verpflichtungen.
-
-Kantonale
-Familienausgleichskasse
-
-Errichtung
-privater
-Familienausgleichskassen
-
-Ausschluss
-der Garantie
-
-1) 836.1
-2) 836.21
-
-1/2004
-
-3
-
-836.11
-
-Inhalt des
-Reglementes
-
-Reglementsänderung
-
-Berichterstattung
-
-Verzugszinse
-
-4
-
-Kinder- und Ausbildungszulagen - RRV
-
-§ 13
-Das Kassenreglement muss Bestimmungen enthalten über:
-1. Name, Sitz und Organisation der Kasse;
-2. Höhe der Zulagen;
-3. Höhe der Arbeitgeberbeiträge sowie die Art der Erhebung.
-§ 14
-Ändert eine private Familienausgleichskasse ihr Reglement oder setzt sie
-die Höhe der Zulagen oder die Voraussetzungen für deren Bezug neu fest,
-so hat sie dies dem Departement des Innern und der Volkswirtschaft
-unverzüglich mitzuteilen.
-§ 15
-Die privaten Familienausgleichskassen haben der kantonalen Aufsichtskommission jeweils spätestens sechs Monate nach Abschluss des
-Geschäftsjahres folgende Unterlagen einzureichen:
-1. Geschäftsbericht mit folgenden Angaben:
-a. Anzahl der Kassenmitglieder,
-b. Anzahl der von diesen während des Jahres beschäftigten Arbeitnehmer,
-c. Höhe der Zulagen,
-d. Anzahl der Kinder und Jugendlichen, für welche Zulagen
-ausgerichtet wurden,
-e. Beitragssatz in Prozenten;
-2. Auszug aus der Jahresrechnung,
-3. Revisionsbericht.
-2 Als Berichtsjahr gilt das Rechnungsjahr der eidgenössischen Alters- und
-Hinterlassenenversicherung.
-3 Der Regierungsrat kann die Anerkennung widerrufen, wenn eine Kasse
-ihrer Berichterstattungspflicht nicht nachkommt.
 1
 
-§ 16
-Die Familienausgleichskassen können für verfallene Prämien unter den
-gleichen Bedingungen und im gleichen Umfange Verzugszinsen erheben
-wie dies die Bundesgesetzgebung für verfallene AHV-Beiträge vorsieht.
+§ 4
+1
+Bei Auflösungen und Zusammenschlüssen von Familienausgleichskassen sind Liquidationsüberschüsse zur Deckung von nachträglich geltend gemachten Familienzulagen zu verwenden.
+2
+Nach Ablauf der Verjährungsfrist befinden die Trägerverbände im
+bundesrechtlichen Rahmen über die Verwendung der verbliebenen
+Überschüsse.
 
-1/2004
+1/2009
 
-Kinder- und Ausbildungszulagen - RRV
+Pflichten des
+Arbeitgebers
 
-§ 17
-1)1 Der Arbeitgeber-Beitrag an die kantonale Familienausgleichskasse
-beträgt 1,6 % der AHV-pflichtigen Lohnsumme.
-2 Es wird kein separater Verwaltungskosten-Beitrag erhoben.
+Geltendmachung
+von Familienzulagen
+
+Anerkennung von
+Familienausgleichskassen
+
+Verwendung von
+Liquidationsüberschüssen
+
+1
 
 836.11
 
-Beiträge an die
-kantonale Kasse
+Familienzulagen - RRV
 
-IV. Schlussbestimmungen
-§ 18 2)
-§ 19
-Diese Verordnung tritt am 1. Januar 1987 in Kraft.
+Die Verjährungsfrist muss nicht abgewartet werden, wenn eine ausreichende Sicherheit besteht, insbesondere wenn eine andere Familienausgleichskasse die Deckung von nachträglich geltend gemachten Familienzulagen garantiert.
+3
+
+Revisionsbericht
+
+Statistik
+
+Beiträge an die
+kantonale
+Familienausgleichskasse
+
+Vergütung
+
+Aufhebung bisherigen Rechtes
 
 Inkrafttreten
 
-1) Fassung
+2
 
-gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
-1. Januar 2004.
-2) Änderung und Aufhebung bisherigen Rechtes, ABl. 1986, Seite 1245.
+§ 5
+Die zugelassenen Familienausgleichskassen haben der vom Departement
+bezeichneten Stelle spätestens sechs Monate nach Abschluss des Geschäftsjahres den Revisionsbericht zusammen mit dem Geschäftsbericht,
+der Jahresrechnung und allfälligen Änderungen des Kassenreglements
+einzureichen.
+§ 6
+Die kantonale Familienausgleichskasse ist für die Erhebung der statistischen Daten bei den zugelassenen Familienausgleichskassen sowie deren
+Prüfung und Weiterleitung an das Bundesamt für Sozialversicherungen
+zuständig.
+§ 7
+1
+Die Beiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1,6 % des AHV-pflichtigen Einkommens.
+2
+Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
+§ 8
+Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich
+die an Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie
+nicht durch deren Beiträge abgedeckt sind.
+§ 9
+Die Verordnung des Regierungsrates zum Gesetz über die Kinder- und
+Ausbildungszulagen vom 16. Dezember 1986 wird aufgehoben.
+§ 10
+Diese Verordnung sowie das Gesetz über die Familienzulagen vom
+10. September 2008 treten unter Vorbehalt des unbenützten Ablaufs der
+Referendumsfrist auf den 1. Januar 2009 in Kraft.
 
-1/2004
-
-5
+1/2009
