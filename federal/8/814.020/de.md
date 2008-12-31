@@ -5,134 +5,94 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/599"
 title: "Verordnung vom 15. Oktober 2003 über die Lenkungsabgabe auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (BDSV)"
 short: "BDSV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-599-20040101-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/599/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2003-599-20090101-de-xml-1.xml"
+format: "akn"
 ---
 
 814.020
-Verordnung
-über die Lenkungsabgabe auf Benzin und Dieselöl
-mit einem Schwefelgehalt von mehr als 0,001 Prozent
+
+Verordnung<br>über die Lenkungsabgabe auf Benzin und Dieselöl <br>mit einem Schwefelgehalt von mehr als 0,001 Prozent
+
 (BDSV)
-vom 15. Oktober 2003 (Stand am 25. November 2003)
+
+vom 15. Oktober 2003
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 35bbis Absätze 4–6 des Umweltschutzgesetzes vom
-7. Oktober 19831,
+
+gestützt auf Artikel 35*b*<sup>bis</sup> Absätze 4–6 des Umweltschutzgesetzes vom <br>7. Oktober 1983[^1],
+
 verordnet:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1 Wer Benzin oder Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent
+<sup>1</sup> Wer Benzin oder Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (% Masse) einführt oder im Inland herstellt oder gewinnt, entrichtet dem Bund eine Lenkungsabgabe. Als Benzin im Sinne dieser Verordnung gilt Motorenbenzin.
 
-(% Masse) einführt oder im Inland herstellt oder gewinnt, entrichtet dem Bund eine
-Lenkungsabgabe. Als Benzin im Sinne dieser Verordnung gilt Motorenbenzin.
-2 Die Bestimmungen des Mineralölsteuergesetzes vom 21. Juni 19962 (MinöStG)
-und des dazugehörigen Ausführungsrechts über die Erhebung und Rückerstattung
-der Steuer sowie über das Verfahren gelten sinngemäss auch für die Lenkungsabgabe auf Benzin und Dieselöl.
-3 Benzin
+<sup>2</sup> Die Bestimmungen des Mineralölsteuergesetzes vom 21. Juni 1996[^2] (MinöStG) und des dazugehörigen Ausführungsrechts über die Erhebung und Rückerstattung der Steuer sowie über das Verfahren gelten sinngemäss auch für die Lenkungsabgabe auf Benzin und Dieselöl.
 
-oder Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent
-(% Masse) darf erst mit Treibstoffen anderer Qualitäten gemischt werden, nachdem
-die Abgabeforderung entstanden (Art. 4 Abs. 1 MinöStG) oder die Lenkungsabgabe
-bezahlt worden ist.
-Art. 2
+<sup>3</sup> Benzin oder Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (% Masse) darf erst mit Treibstoffen anderer Qualitäten gemischt werden, nachdem die Abgabeforderung entstanden (Art. 4 Abs. 1 MinöStG) oder die Lenkungsabgabe bezahlt worden ist.
 
-Vollzug
+###### Art. 2 Vollzug
 
-1 Die Eidgenössische Zollverwaltung vollzieht diese Verordnung mit Ausnahme der
+<sup>1</sup> Die Eidgenössische Zollverwaltung vollzieht diese Verordnung mit Ausnahme der Bestimmungen über die Verteilung des Abgabeertrages. Die Zollverwaltung erhält 2,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
 
-Bestimmungen über die Verteilung des Abgabeertrages. Die Zollverwaltung erhält
-2,5 Prozent der Gesamteinnahmen (Bruttoertrag) als Entschädigung für ihren Aufwand.
-2 Das
+<sup>2</sup> Das Bundesamt für Umwelt[^3] (Bundesamt) vollzieht die Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung der Abgabe auf die Umweltqualität und veröffentlicht die Ergebnisse regelmässig.
 
-Bundesamt für Umwelt, Wald und Landschaft (Bundesamt) vollzieht die
-Bestimmungen über die Verteilung des Abgabeertrages. Es untersucht die Wirkung
-der Abgabe auf die Umweltqualität und veröffentlicht die Ergebnisse regelmässig.
-Art. 3
+###### Art. 3 Abgabesatz
 
-Abgabesatz
+Der Abgabesatz für Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (% Masse) beträgt 3 Rappen je Liter bei 15 ºC.
 
-Der Abgabesatz für Benzin und Dieselöl mit einem Schwefelgehalt von mehr als
-0,001 Prozent (% Masse) beträgt 3 Rappen je Liter bei 15 ºC.
+###### Art. 4 Messverfahren
 
-AS 2003 4065
-1
-SR 814.01
-2
-SR 641.61
+- [tab] <sup>1</sup> Die Probenerhebung erfolgt nach den Bestimmungen der Zollgesetzgebung.
 
-1
+<sup>2</sup>
 
-814.020
+Der Schwefelgehalt wird nach einer der folgenden Analysemethoden ermittelt:
 
-Schutz des ökologischen Gleichgewichts
+- a. PrEN ISO/DIS 20846:2002[^4];
+- b. PrEN ISO/DIS 20884:2002[^5].
 
-Art. 4
-Messverfahren
-1 Die Probenerhebung erfolgt nach den Bestimmungen der Zollgesetzgebung.
-2 Der Schwefelgehalt wird nach einer der folgenden Analysemethoden ermittelt:
+<sup>3</sup> Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der Kriterien ausgewertet, die in der Norm ISO 4259:1992[^6] Artikel 9 beschrieben sind.
 
-a.
+###### Art. 5[^7] Verteilung des Abgabeertrages
 
-PrEN ISO/DIS 20846:20023;
+<sup>1</sup> Die Versicherer verteilen im Auftrag und unter Aufsicht des Bundesamts den Abgabeertrag an die Bevölkerung. Der Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr).
 
-b.
+<sup>2</sup>
 
-PrEN ISO/DIS 20884:20024.
+Als Versicherer gelten:
 
-3 Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der Kriterien
+- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^8] über die Krankenversicherung (KVG);
+- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^9] über die Militärversicherung (MVG).
 
-ausgewertet, die in der Norm ISO 4259:19925 Artikel 9 beschrieben sind.
-Art. 5
+<sup>3</sup> Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den im Verteilungsjahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie informieren die Versicherten darüber anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr.
 
-Verteilung des Abgabeertrages
+<sup>4</sup>
 
-1 Die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz
+Sie verteilen den Jahresertrag gleichmässig auf alle Personen, die am 1. Januar des Verteilungsjahres:
 
-vom 18. März 19946 über die Krankenversicherung (KVG) verteilen im Auftrag und
-unter Aufsicht des Bundesamtes den Abgabeertrag an die Bevölkerung. Der Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per 31. Dezember
-einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr
-(Verteilungsjahr).
-2 Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den Prämien für die
+- a. der Versicherungspflicht nach KVG oder nach Artikel 2 Absatz 1 oder 2 MVG unterstehen; und
+- b. ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
-Versicherten verrechnen. Sie informieren die Versicherten darüber anlässlich der
-Mitteilung der neuen Prämie für das Verteilungsjahr. Sie verteilen den Jahresertrag
-gleichmässig auf alle Personen, die am 1. Januar des Verteilungsjahres:
-a.
+<sup>5</sup> Die Versicherer melden die Anzahl Personen, welche die Voraussetzungen nach Absatz 4 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für Gesundheit.
 
-der Versicherungspflicht nach dem KVG unterstehen; und
+<sup>6</sup> Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Verteilungsjahres anteilsmässig ausgerichtet.
 
-b.
+<sup>7</sup> Die Versicherer werden für ihren Aufwand mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres Anteils am Abgabeertrag zugutekommt.
 
-ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
+###### Art. 6 Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
 
-3 Die Versicherer melden die Anzahl der Personen, welche die Voraussetzungen
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-nach Absatz 2 erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für
-Sozialversicherung.
-4 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Vertei-
+<sup>2</sup> Die Lenkungsabgabe wird erstmals am 1. Januar 2004 erhoben.
 
-lungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren Aufwand
-mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres
-Anteils am Abgabeertrag zugute kommt.
-Art. 6
-
-Inkrafttreten und erstmalige Erhebung der Lenkungsabgabe
-
-1 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-2 Die Lenkungsabgabe wird erstmals am 1. Januar 2004 erhoben.
-
-3
-4
-5
-6
-
-2
-
-Bezugsquelle: Schweizerische Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur.
-Bezugsquelle: Schweizerische Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur.
-Bezugsquelle: Schweizerische Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur.
-SR 832.10
+[^1]: SR 814.01
+[^2]: SR 641.61
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^4]: Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^5]: Bezugsquelle: Schweizerische Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^6]: Bezugsquelle: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^7]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 2. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 1765).
+[^8]: SR 832.10
+[^9]: SR 833.1
