@@ -3,225 +3,148 @@ jurisdiction: "LU"
 number: "542d"
 title: "Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern"
 lang: "de"
-version: "2003-04-09"
-source: "https://www.lexfind.ch/tolv/52446/de"
+version: "2009-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542d/versions/2165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9868"
-format: "pdf"
+format: "lexwork"
 ---
 
-Reglement
-über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern
-vom 9. April 2003 *
+542d
+
+Reglement<br>über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern
+
+vom 09.04.2003 (Stand 01.01.2009)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Grundsatz
+###### § 1 Grundsatz
 
-Das Weiterbildungsprogramm Interkulturelle Kommunikation befähigt zur beruflichen Tätigkeit in
-interkulturellen Arbeitsfeldern.
-1
+<sup>1</sup> Das Weiterbildungsprogramm Interkulturelle Kommunikation befähigt zur beruflichen Tätigkeit in interkulturellen Arbeitsfeldern.
 
-Die erfolgreichen Absolventinnen und Absolventen des Weiterbildungsprogramms Interkulturelle
-Kommunikation erhalten den Grad eines Master of Advanced Studies.
-2
+<sup>2</sup> Die erfolgreichen Absolventinnen und Absolventen des Weiterbildungsprogramms Interkulturelle Kommunikation erhalten den Grad eines Master of Advanced Studies.
 
-§2
+###### § 2 Organisation und Durchführung
 
-Organisation und Durchführung
+<sup>1</sup> Das Weiterbildungsprogramm Interkulturelle Kommunikation wird von der Fakultät II für Geisteswissenschaften der Universität Luzern (nachfolgend Fakultät) in Zusammenarbeit mit Partnerinstitutionen organisiert und durchgeführt.
 
-Das Weiterbildungsprogramm Interkulturelle Kommunikation wird von der Fakultät II für
-Geisteswissenschaften der Universität Luzern (nachfolgend Fakultät) in Zusammenarbeit mit
-Partnerinstitutionen organisiert und durchgeführt.
-§3
+###### § 3 Dauer und Struktur des Studiums
 
-Dauer und Struktur des Studiums
+<sup>1</sup> Das Weiterbildungsprogramm Interkulturelle Kommunikation wird berufsbegleitend durchgeführt und dauert mindestens vier Semester.
 
-Das Weiterbildungsprogramm Interkulturelle Kommunikation wird berufsbegleitend durchgeführt und
-dauert mindestens vier Semester.
-1
+<sup>2</sup> Es umfasst ein von der Fakultät durchgeführtes Grundlagenmodul (2 Semester) sowie zwei praxisorientierte Module (je 1 Semester), die an einer Fachhochschule oder einer gleichwertigen privaten Bildungsinstitution zu besuchen sind, im Umfang von insgesamt mindestens 80 ECTS-Punkten.
 
-Es umfasst ein von der Fakultät durchgeführtes Grundlagenmodul (2 Semester) sowie zwei praxisorientierte
-Module (je 1 Semester), die an einer Fachhochschule oder einer gleichwertigen privaten Bildungsinstitution
-zu besuchen sind, im Umfang von insgesamt mindestens 80 ECTS-Punkten.
-2
+<sup>3</sup> Die Ausbildung folgt einem vom Universitätsrat genehmigten Ausbildungskonzept. Dieses orientiert sich an den Anforderungsprofilen der verschiedenen Berufsfelder sowie, betreffend die praxisorientierten Module, an den Anforderungsprofilen der anbietenden Institutionen.
 
-Die Ausbildung folgt einem vom Universitätsrat genehmigten Ausbildungskonzept. Dieses orientiert sich an
-den Anforderungsprofilen der verschiedenen Berufsfelder sowie, betreffend die praxisorientierten Module,
-an den Anforderungsprofilen der anbietenden Institutionen.
-3
+###### § 4 Aufnahme
 
-§4
+<sup>1</sup> Voraussetzung für die Zulassung zum Weiterbildungsprogramm Interkulturelle Kommunikation ist ein universitärer Masterabschluss oder eine vergleichbare Ausbildung.
 
-Aufnahme
+<sup>2</sup> Die Studienprogrammleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines allfälligen persönlichen Gesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Aufnahme.
 
-Voraussetzung für die Zulassung zum Weiterbildungsprogramm Interkulturelle Kommunikation ist ein
-universitärer Masterabschluss oder eine vergleichbare Ausbildung.
-1
+# 2 Abschluss
 
-Die Studienprogrammleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines allfälligen
-persönlichen Gesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Aufnahme.
-2
+###### § 5 Voraussetzungen
 
-II. Abschluss
-§5
+<sup>1</sup> Voraussetzungen für die Erlangung des Master of Advanced Studies sind
 
-Voraussetzungen
+- a. der regelmässige Studienbesuch gemäss § 6,
+- b. die angenommene Projektarbeit gemäss § 7,
+- c. die bestandene Abschlussprüfung gemäss § 8.
 
-Voraussetzungen für die Erlangung des Master of Advanced Studies sind
-a.
+###### § 6 Studienbesuch
 
-der regelmässige Studienbesuch gemäss § 6,
+<sup>1</sup> Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 90 Prozent der Lehrveranstaltungen besucht werden.
 
-b. die angenommene Projektarbeit gemäss § 7,
-c.
-§6
+<sup>2</sup> Die Studienprogrammleitung ist grundsätzlich im Voraus schriftlich über Abwesenheiten zu orientieren.
 
-die bestandene Abschlussprüfung gemäss § 8.
-Studienbesuch
+###### § 7 Projektarbeit
 
-Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 90 Prozent der Lehrveranstaltungen besucht
-werden.
-1
+<sup>1</sup> Gegenstand der Projektarbeit ist eine Fragestellung aus der Unterrichtsthematik.
 
-2
+<sup>2</sup> Die Projektarbeit wird in Gruppen von drei bis fünf Personen durchgeführt. Die Leistung der einzelnen Gruppenmitglieder muss erkennbar sein.
 
-Die Studienprogrammleitung ist grundsätzlich im Voraus schriftlich über Abwesenheiten zu orientieren.
+<sup>3</sup> Die Projektarbeit wird durch zwei Expertinnen oder Experten beurteilt, die nicht dem Lehrkörper angehören müssen.
 
-§7
-1
+<sup>4</sup> Die Expertinnen und Experten entscheiden über die Annahme oder Nichtannahme der Projektarbeit.
 
-Projektarbeit
+###### § 8 Abschlussprüfung
 
-Gegenstand der Projektarbeit ist eine Fragestellung aus der Unterrichtsthematik.
+<sup>1</sup> Die Abschlussprüfung besteht aus einem Prüfungsgespräch und einer schriftlichen Prüfung. Darin muss sich die Kandidatin oder der Kandidat über vertiefte Kenntnisse in der Thematik interkulturelle Kommunikation und über die Fähigkeit, diese Kenntnisse auf ein interkulturelles Praxisfeld anzuwenden, ausweisen.
 
-Die Projektarbeit wird in Gruppen von drei bis fünf Personen durchgeführt. Die Leistung der einzelnen
-Gruppenmitglieder muss erkennbar sein.
-2
+<sup>2</sup> Die Leistungen werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-Die Projektarbeit wird durch zwei Expertinnen oder Experten beurteilt, die nicht dem Lehrkörper angehören
-müssen.
-3
+<sup>3</sup> Die Bewertung der Leistungen erfolgt durch die prüfenden Dozentinnen und Dozenten nach Anhören eines Experten oder einer Expertin.
 
-4
+<sup>4</sup> Für die Organisation der Abschlussprüfung ist die Studienprogrammleitung zuständig.
 
-Die Expertinnen und Experten entscheiden über die Annahme oder Nichtannahme der Projektarbeit.
+###### § 9 Abschlusskonferenz
 
-§8
+<sup>1</sup> Die Abschlusskonferenz besteht aus den prüfenden Dozentinnen und Dozenten und den Expertinnen und Experten.
 
-Abschlussprüfung
+<sup>2</sup> Sie entscheidet über die Erteilung des Grades Master of Advanced Studies.
 
-Die Abschlussprüfung besteht aus einem Prüfungsgespräch und einer schriftlichen Prüfung. Darin muss sich
-die Kandidatin oder der Kandidat über vertiefte Kenntnisse in der Thematik interkulturelle Kommunikation
-und über die Fähigkeit, diese Kenntnisse auf ein interkulturelles Praxisfeld anzuwenden, ausweisen.
-1
+###### § 10 Abschluss
 
-2
+<sup>1</sup> Die Urkunde über die Erteilung des Master of Advanced Studies wird von der Fakultät ausgestellt und zusätzlich von der Studienprogrammleitung unterzeichnet.
 
-Die Leistungen werden mit «bestanden» oder «nicht bestanden» bewertet.
+<sup>2</sup> Sie enthält die Bezeichnung «Master of Advanced Studies Interkulturelle Kommunikation Universität Luzern/Master of Advanced Studies Intercultural Communication University of Lucerne».
 
-Die Bewertung der Leistungen erfolgt durch die prüfenden Dozentinnen und Dozenten nach Anhören eines
-Experten oder einer Expertin.
-3
+<sup>3</sup> Mit dem Abschluss erhält die Absolventin oder der Absolvent ein Zusatzdokument ausgestellt. Dieses enthält detaillierte Angaben zu den Inhalten des Weiterbildungsprogramms, zur Zuteilung der ECTS-Punkte und zu den in den Prüfungen und Arbeiten erzielten Einzelergebnissen.
 
-4
+<sup>4</sup> Wer das Grundlagenmodul und ein praxisorientiertes Modul erfolgreich absolviert hat, erhält ein von der Studienprogrammleitung ausgestelltes Zertifikat über vertiefte Weiterbildung in interkultureller Kommunikation.
 
-Für die Organisation der Abschlussprüfung ist die Studienprogrammleitung zuständig.
+###### § 11 Wiederholung
 
-§9
+<sup>1</sup> Die Projektarbeit und die Abschlussprüfung können je einmal wiederholt werden.
 
-Abschlusskonferenz
+<sup>2</sup> Die aus der Wiederholung entstehenden Kosten gehen zulasten der Kandidatin oder des Kandidaten.
 
-Die Abschlusskonferenz besteht aus den prüfenden Dozentinnen und Dozenten und den Expertinnen und
-Experten.
-1
+# 3 Schlussbestimmungen
 
-2
+###### § 12 Kosten
 
-Sie entscheidet über die Erteilung des Grades Master of Advanced Studies.
+<sup>1</sup> Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schulgelder und Gebühren an kantonalen Schulen und Berufsschulen[^2].
 
-§ 10
+###### § 13 Rechtsmittel
 
-Abschluss
+<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Universitätsgesetzes[^3] und des Gesetzes über die Verwaltungsrechtspflege[^4] schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-Die Urkunde über die Erteilung des Master of Advanced Studies wird von der Fakultät ausgestellt und
-zusätzlich von der Studienprogrammleitung unterzeichnet.
-1
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-Sie enthält die Bezeichnung «Master of Advanced Studies Interkulturelle Kommunikation Universität
-Luzern/Master of Advanced Studies Intercultural Communication University of Lucerne».
-2
+###### § 14 Aufhebung bisherigen Rechts
 
-Mit dem Abschluss erhält die Absolventin oder der Absolvent ein Zusatzdokument ausgestellt. Dieses
-enthält detaillierte Angaben zu den Inhalten des Weiterbildungsprogramms, zur Zuteilung der ECTS-Punkte
-und zu den in den Prüfungen und Arbeiten erzielten Einzelergebnissen.
-3
+<sup>1</sup> Das Reglement über das Nachdiplomstudium Interkulturelle Kommunikation an der Fakultät II für Geisteswissenschaften an der Hochschule Luzern vom 27. Mai 1999[^5] wird aufgehoben.
 
-Wer das Grundlagenmodul und ein praxisorientiertes Modul erfolgreich absolviert hat, erhält ein von der
-Studienprogrammleitung ausgestelltes Zertifikat über vertiefte Weiterbildung in interkultureller
-Kommunikation.
-4
+###### § 15 Inkrafttreten
 
-§ 11
+<sup>1</sup> Das Reglement tritt am 9. April 2003 in Kraft. Es ist zu veröffentlichen.
 
-Wiederholung
+G 2003 115
 
-1
+# Änderungstabelle - nach Paragraf
 
-Die Projektarbeit und die Abschlussprüfung können je einmal wiederholt werden.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.04.2003 | 09.04.2003 | Erstfassung | G 2003 115 |
+| § 13 Abs. 2 | 29.04.2009 | 01.01.2009 | geändert | G 2009 154 |
 
-2
+# Änderungstabelle - nach Beschlussdatum
 
-Die aus der Wiederholung entstehenden Kosten gehen zulasten der Kandidatin oder des Kandidaten.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.04.2003 | 09.04.2003 | Erlass | Erstfassung | G 2003 115 |
+| 29.04.2009 | 01.01.2009 | § 13 Abs. 2 | geändert | G 2009 154 |
 
-III. Schlussbestimmungen
-§ 12
-
-Kosten
-
-Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schulgelder und
-Gebühren an kantonalen Schulen und Berufsschulen 2 .
-§ 13
-1
-
-Rechtsmittel
-
-Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den
-
-Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 schriftlich
-und begründet Verwaltungsbeschwerde geführt werden.
-
-2
-
-Die Beschwerdefrist beträgt 20 Tage.
-
-§ 14
-
-Aufhebung bisherigen Rechts
-
-Das Reglement über das Nachdiplomstudium Interkulturelle Kommunikation an der Fakultät II für
-Geisteswissenschaften an der Hochschule Luzern vom 27. Mai 1999 5 wird aufgehoben.
-§ 15
-
-Inkrafttreten
-
-Das Reglement tritt am 9. April 2003 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 9. April 2003
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Ulrich Fässler
-Der Rektor: Prof. Dr. Markus Ries
-
-* G 2003 115
-1 SRL Nr. 539
-2 SRL Nr. 544
-3 SRL Nr. 539
-4 SRL Nr. 40
-5 G 1999 176 (SRL Nr. 542d)
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 544
+[^3]: SRL Nr. 539
+[^4]: SRL Nr. 40
+[^5]: G 1999 176 (SRL Nr. 542d)
