@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/175707/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/175709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 
 Titre I Généralités
 Art. 1 But
-1 Les Services industriels de Genève (ci-après : les Services industriels), établissement de droit public genevois fondé sur les articles 158 à 160 de la constitution de la République et
+1 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public genevois fondé sur les articles 158 à 160 de la constitution de la République et
 canton de Genève, du 24 mai 1847, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, ainsi que de traiter des déchets. Les Services
 industriels ont également pour tâche d’évacuer et de traiter les eaux polluées dans le cadre fixé par la loi; cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre
 développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de
@@ -43,14 +43,24 @@ peut être supprimée sans l’accord du Grand Conseil.(9)
 de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d’eau, de gaz, d’électricité, d’énergie thermique, de télécommunications, et passer toute
 convention destinée à faciliter et garantir l’approvisionnement en eau et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux polluées
 provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.(9)
-7 Ils sont tenus de reprendre l’énergie de réseau produite par les autoproducteurs, lorsque les conditions techniques ou de gestion du réseau le permettent. Les conditions de rachat
-sont fixées par contrat, conformément à l’article 21A, alinéas 2 et 3, de la loi sur l’énergie.(9)
+Zone de desserte
+
+7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève. (16)
 Siège
 
 8 Les Services industriels ont leur siège à Genève. (9)
 Surveillance
 
 9 Ils sont placés sous la surveillance du Conseil d’Etat. (9)
+Art. 1A (16) Rétribution de l'électricité provenant d'énergies renouvelables
+1 Les installations nouvelles et existantes, au sens de la législation fédérale sur l'énergie, situées dans la zone de desserte des Services industriels et utilisant l'énergie solaire, l'énergie
+géothermique, l'énergie éolienne, l'énergie hydraulique jusqu'à une puissance de 10 MW ainsi que l'énergie issue de la biomasse et des déchets provenant de la biomasse, doivent être
+annoncées auprès de la société nationale du réseau de transport pour être rétribuées selon les conditions définies à l'article 7a de la loi fédérale sur l'énergie, du 26 juin 1998.
+2 Lorsque les quotas par technologie permettant d'obtenir la rétribution prévue par la législation fédérale sur l'énergie sont atteints pour l'année en cours, les Services industriels
+rétribuent l'électricité des installations visées à l'alinéa 1. La rétribution est calculée d'après les coûts de production prévalant pour les installations de référence qui correspondent à la
+technique la plus efficace. Les modalités telles que la durée minimum, les coûts de référence et les conditions d'octroi sont fixées par voie réglementaire; elles peuvent tenir compte des
+modalités de rétribution prévues par la législation fédérale.
+3 L'électricité rachetée par les Services industriels en vertu de l'alinéa 2 peut être vendue avec une plus-value écologique sur le marché du courant certifié.
 Art. 2 Personnalité
 1 Les Services industriels sont doués de la personnalité juridique et sont autonomes dans les limites fixées par la constitution et par la présente loi.
 Patrimoine – Responsabilité
@@ -106,12 +116,12 @@ Chapitre I Organes administratifs
 Art. 5A Conseils
 Les organes administratifs des Services industriels sont :
 a) le conseil d’administration;
+
 b) le conseil de direction.
 
 Chapitre II Conseil d’administration
 Art. 6 (3) Composition et mode de nomination
 L’administration des Services industriels est confiée à un conseil d’administration dont les membres sont nommés à raison de :
-
 a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
 b) 4 membres, dont un conseiller d’Etat, par le Conseil d’Etat;
 c) 4 membres par le Conseil municipal de la Ville de Genève;
@@ -197,9 +207,8 @@ délibérer valablement, quel que soit le nombre des administrateurs présents.
 
 Chapitre III(3) Bureau du conseil d’administration
 Art. 18(3) Composition et mode de nomination
-1 Le bureau du conseil d’administration (ci-après : le bureau) se compose de 7 membres, soit du président et du vice-président du conseil d’administration qui en font partie de droit et
-
-de 5 autres membres. Ces derniers sont désignés pour une période de 4 ans par ce conseil. Ils sont rééligibles deux fois de suite.(10)
+1 Le bureau du conseil d’administration (ci-après : bureau) se compose de 7 membres, soit du président et du vice-président du conseil d’administration qui en font partie de droit et de
+5 autres membres. Ces derniers sont désignés pour une période de 4 ans par ce conseil. Ils sont rééligibles deux fois de suite.(10)
 2 Le bureau est présidé par le président ou, à défaut, par le vice-président du conseil d’administration.
 3 Le directeur général assiste aux séances du bureau.
 4 Le secrétariat du bureau est assumé par le secrétaire du conseil d’administration.
@@ -275,12 +284,12 @@ d) les charges financières;
 e) les redevances dues à l’Etat, à la Ville de Genève et autres communes genevoises pour l’utilisation du domaine public;
 f) les amortissements effectués en conformité de l’article 25, alinéas 1 et 2;
 g) les intérêts sur les participations au capital de dotation, prévus par l’article 3, alinéa 6.
+
 2 Le solde éventuel est attribué :
 a) aux dépenses d’aménagements, constructions et installations, à concurrence de 30% des investissements nouveaux de l’exercice considéré;
 b) au fonds d’assurance à concurrence de 15% du solde restant jusqu’à ce qu’il atteigne 10% de la valeur comptable des immobilisations portées au bilan;
 c) le solde restant à un fonds général de réserve.
 Art. 29 Crédit
-
 1 Les Services industriels contractent eux-mêmes, et à leur propre nom, les opérations de crédit destinées à leur gestion et à leur financement.
 2 Les emprunts sont soumis à l’approbation du Conseil d’Etat lorsque leur montant dépasse 5 000 000 F ou que leur durée excède 3 ans.
 Art. 30 Etudes et travaux pour l’Etat, la Ville de Genève et les autres communes genevoises
@@ -304,10 +313,10 @@ loi instituant deux fonds pour le développement des énergies renouvelables et 
 gaz et de l’électricité. Ils versent le 10% du produit au financement spécial mentionné à l’alinéa précédent.
 Art. 32 Utilisation du domaine public – Redevances annuelles
 1 Les Services industriels peuvent utiliser le domaine public genevois pour l’installation de leurs réseaux de transport et de distribution, contre redevance annuelle.
-2 Le montant de ladite redevance annuelle due à l’Etat est de 1% des recettes brutes de fourniture de l’énergie électrique, encaissées pendant l’exercice annuel considéré, à l’exception
-de celles du Centre européen de recherches nucléaires.
-3 Le montant de ladite redevance annuelle due à chaque commune s’élève, pour chacune d’elles, à 7% des recettes brutes de fourniture de l’énergie électrique sur son territoire,
-encaissées pendant l’exercice considéré, à l’exception des consommations du Centre européen de recherches nucléaires.
+2 Le montant de ladite redevance annuelle due à l’Etat est de 5% des recettes brutes pour l’utilisation du réseau électrique, encaissées pendant l’exercice annuel considéré, à
+l’exception de celles relatives au Centre européen de recherches nucléaires (CERN). (16)
+3 Le montant de ladite redevance annuelle due aux communes s’élève, pour chacune d’elles, à 15% des recettes brutes pour l’utilisation du réseau électrique sur leur territoire,
+encaissées pendant l’exercice considéré, à l’exception de celles relatives au CERN.(16)
 4 Les Services industriels tiennent à disposition de l’Etat et de chaque commune les documents de comptabilité permettant de vérifier l’encaissement des recettes servant de base au
 calcul des redevances.
 Autorisation
@@ -362,11 +371,11 @@ Art. 39 Justification de la gestion
 1 Le conseil d'administration remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
 a) les comptes de clôture;
 b) le rapport de gestion;
+
 c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 Art. 40 Clause abrogatoire
 La loi du 1 er avril 1931 sur l’organisation des Services industriels de la Ville de Genève est abrogée.
-
 Art. 41 Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
 Art. 42 Dispositions transitoires
@@ -403,45 +412,45 @@ Entrée en vigueur
 
 01.01.1974
 
-24.06.1976
-09.04.1992
-
-01.01.1976
-01.01.1993
-
-20.03.1998
-
-16.05.1998
-
-22.10.1998
-01.01.1999
-26.06.1999
-
-Modifications :
 1. n.t. : 16/2m
-2. n. : (d. : 1/3-4
-1/4-5) 1/3
+2. n. : (d. : 1/3-4 >> 1/4-5) 1/3
 3. n. : 17/7, chap. III A du titre II (20A-20B), 21/7;
 n.t. : 10/1, 15/1-2, 16/2b, 16/2n,
 chap. III du titre II, 18, 19/1, 19/3, 19/6, 20, 22/1
 n.t. : 6
 
+24.06.1976
+09.04.1992
+20.03.1998
+
+01.01.1976
+01.01.1993
+16.05.1998
+
 4. n.t. : 31
-5. n. :(d. : 1/3-5
+5. n. :(d. : 1/3-5 >> 1/4-6) 1/3;
 n.t. : 1/1-2, 21/3, 24/1, 25;
 a. : 38/b
 6. n. : chap. VII du titre II, 36A
-
-1/4-6) 1/3;
+7. n. : (d. : 1/3-6 >> 1/4-7) 1/3, 25/2;
+n.t. : 1/1, 1/4, 16/2i, 16/2q, 38/a
+8. n.t. : 30/1
+9. n. : (d. : 1/4-7 >> 1/5-8) 1/4;
+n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
+10. n.t. : 16/2n, 18/1
+11. n. : 42/8
+12. n. : (d. : 1/2-8 >> 1/3-9) 1/2
+13. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+14. n.t. : 38/a
+15. n.t. : 24/1, 39/1
+16. n. : 1A; n.t. : 1/7, 32/2, 32/3
 
 20.11.1998
 17.12.1998
 
-7. n. : (d. : 1/3-6
-n.t. : 1/1, 1/4, 16/2i, 16/2q, 38/a
-8. n.t. : 30/1
-
-1/4-7) 1/3, 25/2;
+22.10.1998
+01.01.1999
+26.06.1999
 
 11.06.1999
 31.08.2000
@@ -458,26 +467,17 @@ n.t. : 1/1, 1/4, 16/2i, 16/2q, 38/a
 24.10.2003
 17.12.2004
 16.03.2006
+22.05.2007
+25.01.2007
+14.03.2008
+10.10.2008
 
 30.12.2003
 22.02.2005
 16.05.2006
-
-22.05.2007
-25.01.2007
-14.03.2008
-
 22.05.2007
 01.01.2008
 15.05.2008
+01.01.2009
 
-9. n. : (d. : 1/4-7
-1/5-8) 1/4;
-n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
-10. n.t. : 16/2n, 18/1
-11. n. : 42/8
-12. n. : (d. : 1/2-8
-1/3-9) 1/2
-13. n.t. : rectification selon 7C/1, B 2 05 (1/3)
-14. n.t. : 38/a
-15. n.t. : 24/1, 39/1
+Modifications :
