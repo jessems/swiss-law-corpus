@@ -3,109 +3,111 @@ jurisdiction: "BS"
 number: "781.500"
 title: "Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen infolge austauscharmer Wetterlagen"
 lang: "de"
-version: "2007-03-11"
-source: "https://www.lexfind.ch/tolv/20066/de"
+version: "2009-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/781.500/versions/3976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4618"
-format: "pdf"
+format: "lexwork"
 ---
 
-Smog-Verordnung
-
 781.500
 
-Verordnung zur kurzfristigen Bekämpfung
-übermässiger Luftschadstoff-Immissionen infolge
-austauscharmer Wetterlagen (Smog-Verordnung)
-Vom 13. Februar 2007
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 65
-Abs. 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 19831) und § 33 Abs. 1 der Verfassung des
-Kantons Basel-Stadt vom 23. März 20052), beschliesst:
+Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen infolge austauscharmer Wetterlagen[^1]
 
-i. allgemeine bestimmungen
-Grundsatz
-§ 1. Bei vorübergehender, übermässiger Belastung der Luft mit Feinstaub (PM 10) werden vom Kanton Massnahmen zum Schutz der Gesundheit der Bevölkerung angeordnet.
-Beurteilungsgrundlage
-§ 2. Zur Beurteilung der übermässigen Luftbelastung dienen die vom
-interkantonalen Immissionsmessnetz der Region Nordwestschweiz
-und des Bundes erfassten Feinstaubimmissionen.
-2
-Nicht in die Beurteilung einbezogen werden die Daten der Messstandorte in der Nähe von Hochleistungsstrassen.
+(Smog-Verordnung)
 
-ii. anordnung von massnahmen
-Koordination und Anordnung von Massnahmen
-§ 3. Die Anordnung von Massnahmen hat in Abstimmung mit den
-Kantonen der Nordwestschweiz zu erfolgen.
-2
-Massnahmen werden angeordnet, wenn die massgebenden Schwellenwerte der Feinstaubimmissionen
-a) an mindestens drei Messstationen in der Region Juranordfuss erreicht oder überschritten sind und
-b) für die nächsten drei Tage eine austauscharme Wetterlage prognostiziert wird.
+Vom 13. Februar 2007 (Stand 1. Januar 2009)
 
-1)
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-SR 814.01.
-SG 111.100.
+gestützt auf Art. 65 Abs. 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^2] und § 33 Abs. 1 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^3],
 
-1
-1. 5. 2007 76
+beschliesst:
 
-781.500
+# I. Allgemeine Bestimmungen
 
-Lufthygiene
+###### § 1 Grundsatz
 
-Massnahmen
-§ 4. Wird das PM10-Tagesmittel von 75 μg/m3 erreicht oder überschritten,
-a) informiert das Baudepartement die Bevölkerung über die aktuelle
-Belastungssituation und -entwicklung und
-b) veröffentlicht in Zusammenarbeit mit dem Gesundheitsdepartement Verhaltensempfehlungen insbesondere für gesundheitlich
-besonders gefährdete Menschen.
-2
-Wird das PM10-Tagesmittel von 100 μg/m3 erreicht oder überschritten,
-a) dürfen Feststoff-Feuerungen wie Cheminées und Schwedenöfen
-nicht betrieben werden, wenn eine Heizung mit geringeren, lokalen Schadstoffemissionen zur Verfügung steht;
-b) ist jede Art von Feuern im Freien verboten;
-c) dürfen keine Feuerwerkskörper gezündet werden;
-3
-Wird das PM10-Tagesmittel von 150 μg/m3 erreicht oder überschritten, dürfen Diesel-betriebene Maschinen, Traktoren und Geräte mit
-einer Leistung über 37 kW ohne Partikelfilter auf Baustellen und in der
-Land- und Forstwirtschaft nicht eingesetzt werden.
+<sup>1</sup> Bei vorübergehender, übermässiger Belastung der Luft mit Feinstaub (PM 10) werden vom Kanton Massnahmen zum Schutz der Gesundheit der Bevölkerung angeordnet.
 
-iii. aufhebung von massnahmen
-Aufhebung der Massnahmen
-§ 5. Angeordnete Massnahmen sind spätestens aufzuheben, wenn
-a) der PM10-Tagesimmissionsgrenzwert von 50 μg/m3 bei allen massgeblichen Messstationen unterschritten wird und
-b) gemäss den meteorologischen Voraussagen eine Verbesserung der
-Wettersituation prognostiziert wird.
+###### § 2 Beurteilungsgrundlage
 
-iv. umsetzung
-Zuständigkeiten und Verfahren
-§ 6. Das Lufthygieneamt beider Basel
-a) stellt fest, ob die Voraussetzungen für das Inkrafttreten und die
-Anordnung oder die Aufhebung der Massnahmen erfüllt sind;
-b) stellt die diesbezügliche Koordination mit den Lufthygienefachstellen der Nachbarkantone sicher;
-c) beantragt und begründet dem Baudepartement das Inkrafttreten
-und die Anordnung der Massnahmen oder ihre Aufhebung.
-2
-Das Baudepartement
-a) ordnet Massnahmen gemäss § 4 Abs. 2 und Abs. 3 oder ihr Inkrafttreten sowie ihre Aufhebung an und
-b) informiert die Bevölkerung in geeigneter Weise darüber.
+<sup>1</sup> Zur Beurteilung der übermässigen Luftbelastung dienen die vom interkantonalen Immissionsmessnetz der Region Nordwestschweiz und des Bundes erfassten Feinstaubimmissionen.
 
-2
+<sup>2</sup> Nicht in die Beurteilung einbezogen werden die Daten der Messstandorte in der Nähe von Hochleistungsstrassen.
 
-Smog-Verordnung
+# II. Anordnung von Massnahmen
 
-781.500
+###### § 3 Koordination und Anordnung von Massnahmen
 
-Vorbereitungen
-§ 7. Das Baudepartement trifft die nötigen Vorbereitungen, damit
-die Massnahmen im Bedarfsfall rasch und wirksam umgesetzt werden
-können.
-Schlussbestimmung
-§ 8. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+<sup>1</sup> Die Anordnung von Massnahmen hat in Abstimmung mit den Kantonen der Nordwestschweiz zu erfolgen.
 
-3)
+<sup>2</sup> Massnahmen werden angeordnet, wenn die massgebenden Schwellenwerte der Feinstaubimmissionen
 
-Wirksam seit 11. 3. 2007.
+- a) an mindestens drei Messstationen in der Region Juranordfuss erreicht oder überschritten sind und
+- b) für die nächsten drei Tage eine austauscharme Wetterlage prognostiziert wird.
 
-3
-1. 5. 2007 76
+###### § 4 Massnahmen
+
+<sup>1</sup> Wird das PM10-Tagesmittel von 75 μg/m³ erreicht oder überschritten,
+
+- a) informiert das Departement für Wirtschaft, Soziales und Umwelt die Bevölkerung über die aktuelle Belastungssituation und -entwicklung und
+- b) veröffentlicht in Zusammenarbeit mit dem Gesundheitsdepartement Verhaltensempfehlungen insbesondere für gesundheitlich besonders gefährdete Menschen.
+
+<sup>2</sup> Wird das PM10-Tagesmittel von 100 μg/m³ erreicht oder überschritten
+
+- a) dürfen Feststoff-Feuerungen wie Cheminées und Schwedenöfen nicht betrieben werden, wenn eine Heizung mit geringeren, lokalen Schadstoffemissionen zur Verfügung steht;
+- b) ist jede Art von Feuern im Freien verboten;
+- c) dürfen keine Feuerwerkskörper gezündet werden.
+
+<sup>3</sup> Wird das PM10-Tagesmittel von 150 μg/m³ erreicht oder überschritten, dürfen Diesel-betriebene Maschinen, Traktoren und Geräte mit einer Leistung über 37 kW ohne Partikelfilter auf Baustellen und in der Land- und Forstwirtschaft nicht eingesetzt werden.
+
+# III. Aufhebung von Massnahmen
+
+###### § 5 Aufhebung der Massnahmen
+
+<sup>1</sup> Angeordnete Massnahmen sind spätestens aufzuheben, wenn
+
+- a) der PM10-Tagesimmissionsgrenzwert von 50 μg/m³ bei allen massgeblichen Messstationen unterschritten wird und
+- b) gemäss den meteorologischen Voraussagen eine Verbesserung der Wettersituation prognostiziert wird.
+
+# IV. Umsetzung
+
+###### § 6 Zuständigkeiten und Verfahren
+
+<sup>1</sup> Das Lufthygieneamt beider Basel
+
+- a) stellt fest, ob die Voraussetzungen für das Inkrafttreten und die Anordnung oder die Aufhebung der Massnahmen erfüllt sind;
+- b) stellt die diesbezügliche Koordination mit den Lufthygienefachstellen der Nachbarkantone sicher;
+- c) beantragt und begründet dem Departement für Wirtschaft, Soziales und Umwelt das Inkrafttreten und die Anordnung der Massnahmen oder ihre Aufhebung.
+
+<sup>2</sup> Das Departement für Wirtschaft, Soziales und Umwelt
+
+- a) ordnet Massnahmen gemäss § 4 Abs. 2 und Abs. 3 oder ihr Inkrafttreten sowie ihre Aufhebung an und
+- b) informiert die Bevölkerung in geeigneter Weise darüber.
+
+###### § 7 Vorbereitungen
+
+<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt trifft die nötigen Vorbereitungen, damit die Massnahmen im Bedarfsfall rasch und wirksam umgesetzt werden können.
+
+###### § 8 Schlussbestimmung
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
+
+KB 10.03.2007
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.02.2007 | 11.03.2007 | Erlass | Erstfassung | KB 10.03.2007 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.02.2007 | 11.03.2007 | Erstfassung | KB 10.03.2007 |
+
+[^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 90 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 4 Abs. 1 lit. a; 6 Abs. 1 lit. c und 2; 7).
+[^2]: SR 814.01.
+[^3]: SG 111.100.
+[^4]: Wirksam seit 11. 3. 2007.
