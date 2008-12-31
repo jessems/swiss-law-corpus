@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.321"
 title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/121546/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
 format: "pdf"
 ---
@@ -108,11 +108,11 @@ ZGB).
 
 h
 Art. 7
-Regierungsrat
+Regierungsrat und Obergericht [Fassung vom 29. 10. 2008]
 1 Die Oberwaisenkammer steht unter der Aufsicht des Regierungsrates.
 2 Ist streitig, ob die Regierungsstatthalterin bzw. der Regierungsstatthalter oder die Oberwaisenkammer
 
-zuständig ist, entscheidet der Regierungsrat endgültig über die Zuständigkeit.
+zuständig ist, entscheidet das Obergericht über die Zuständigkeit. [Fassung vom 29. 10. 2008]
 Art. 8
 Aufhebung eines Erlasses
 Die Verordnung des Regierungsrates vom 10. November 1911 betreffend die burgerliche
@@ -128,3 +128,6 @@ Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 26. April 2005
 Anhang
 16.3.2005 V
 BAG 05–24, in Kraft am 1. 6. 2005
+Änderungen
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009

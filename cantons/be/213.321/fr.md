@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.321"
 title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/121546/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/121553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
 format: "pdf"
 ---
@@ -105,11 +105,11 @@ h
 il ou elle ordonne l’arrestation du tuteur négligent et le séquestre de ses biens (art. 47 LiCCS).
 
 Art. 7
-Conseil-exécutif
+Conseil-exécutif et Cour suprême [Teneur du 29. 10. 2008]
 1 La Chambre des orphelins est soumise à la surveillance du Conseil-exécutif.
-2 Celui-ci statue définitivement lorsque des conflits de compétence surviennent entre la préfecture et la
+2 La Cour suprême statue lorsque des conflits de compétence surviennent entre la préfecture et la
 
-Chambre des orphelins.
+Chambre des orphelins. [Teneur du 29. 10. 2008]
 Art. 8
 Abrogation d’un acte législatif
 L’ordonnance du 10 novembre 1911 réglant le service bourgeois de la tutelle dans la ville de Berne (RSB
@@ -125,3 +125,7 @@ Approuvée par le Département fédéral de justice et police le 26 avril 2005.
 Appendice
 16.3.2005 O
 ROB 05–24; en vigueur dès le 1. 6. 2005
+Modification
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
