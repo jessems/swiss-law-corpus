@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/2331/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/2335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -618,29 +618,20 @@ Vorlage Widersprüche, Unklarheiten oder offensichtliche Lücken fest, die
 materielle Änderungen nötig machen, unterbreitet er nach Rücksprache
 mit der vorberatenden Kommission dem Rat schriftlich entsprechende
 Anträge.
-
-Vorlagen
-zur Volksabstimmung
+§ 36 1)
 
 Vorzeitige
 Inkraftsetzung
 
-§ 36
-1
-Vorlagen, die zur Volksabstimmung gelangen, sind vom Regierungsrat
-mit einem erläuternden Bericht den Stimmberechtigten zu unterbreiten.
-2
-Der Bericht enthält das Ergebnis der Schlussabstimmung im Grossen Rat
-und eine ausgewogene Information über die Vorlage.
 § 37
-1
 Die Mehrheit aller Mitglieder des Grossen Rates kann beschliessen, dass
 Gesetze, deren Inkraftsetzung keinen Aufschub erträgt, sofort in Kraft
 gesetzt werden.
 2
 Diese Gesetze werden nach den Voraussetzungen der Kantonsverfassung
 der nachträglichen Volksabstimmung unterbreitet; die Volksabstimmung
-ist unverzüglich anzusetzen. 1)
+ist unverzüglich anzusetzen. 2)
+1
 
 E. Verhandlungsgegenstände
 I. Sachgeschäfte und Wahlen
@@ -662,7 +653,10 @@ können vom Grossen Rat oder von dessen Kommissionen nicht aufgehoben oder geän
 Erlasse des Grossen Rates sind Verfassungsänderungen, Gesetze, Dekrete
 und Beschlüsse.
 
-1) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
+1) Aufgehoben durch Ziff. II. des Gesetzes über die politischen Rechte (GPR) vom
+
+1. Juli 2008, in Kraft seit 1. Januar 2009 (AGS 2008 S. 484).
+2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
 
