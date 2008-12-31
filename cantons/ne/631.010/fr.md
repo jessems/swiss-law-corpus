@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.010"
 title: "Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2008-06-10"
-source: "https://www.lexfind.ch/tolv/57022/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/57023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10794"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'impôt cantonal direct, de l'impôt communal direct
 et de leurs contributions annexes
 
 Etat au
-10 juin 2008
+1er janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -31,17 +31,22 @@ arrête:
 Intérêts
 compensatoires
 
-Article premier 1Le taux de l’intérêt compensatoire en faveur du contribuable
-prévu à l’article 234, lettre a, LCdir est de 1,5% l’an.
+Article premier2) 1Le taux de l’intérêt compensatoire en
+contribuable prévu à l’article 234, lettre a, LCdir est de 1,5% l’an.
+
+faveur
+
+du
+
 2
 
 Le taux de l’intérêt compensatoire à charge du contribuable prévu à l’article
-234, lettre b, LCdir est de 4,5% l’an.
+234, lettre b, LCdir est de 3,5% l’an.
 Intérêt moratoire
 
-Art. 22) 1Le taux de l’intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
-238, alinéa 2, LCdir est de 5% l’an pour les montants d'impôt dus en dehors de
-facilités de paiement accordées par l'office de perception compétent.
+Art. 23) 1Le taux de l’intérêt moratoire prévu aux articles 229, alinéa 2, 235 et
+238, alinéa 2, LCdir est de 10% l’an pour les montants d'impôt dus en dehors
+de facilités de paiement accordées par l'office de perception compétent.
 2
 
 Il est de 4,5% l'an pour les montants d'impôt dus dans le cadre de facilités de
@@ -76,7 +81,10 @@ FO 2005 No 100
 1)
 RSN 631.0
 2)
-Teneur selon A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 10 juin 2008
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+3)
+Teneur selon A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 10 juin 2008 et A du
+22 décembre 2008 (FO 2008 N° 58)
 
 1
 
@@ -108,7 +116,7 @@ Abrogation
 
 Art. 8 L’arrêté fixant les taux d’intérêts pour la perception de l’impôt cantonal
 direct, de l’impôt communal direct et de leurs contributions annexes, du 12
-février 20033), est abrogé.
+février 20034), est abrogé.
 
 Dispositions
 transitoires
@@ -139,12 +147,12 @@ Le présent arrêté entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 août 20084)
+Disposition transitoire à la modification du 20 août 20085)
 La présente modification est applicable aux créances fiscales qui deviennent
 définitives et exécutoires après son entrée en vigueur.
 
-3)
 4)
+5)
 
 2
 
