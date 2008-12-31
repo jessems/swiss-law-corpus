@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Ordinanza del 13 novembre 1985 sulla legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute (OPP 3)"
 short: "OPP 3"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+831.461.3
 Ordinanza
 sulla legittimazione alle deduzioni fiscali
 per i contributi a forme di previdenza riconosciute
-
-831.461.3
-
 (OPP 3)
-del 13 novembre 1985 (Stato 1° gennaio 2008)
+del 13 novembre 1985 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 82 capoverso 2 della legge federale del 25 giugno 19821
@@ -66,12 +64,13 @@ verifica se la forma e il contenuto sono conformi alle disposizioni legali e com
 risultato.
 
 RU 1985 1778
-1
 RS 831.40
-2
 RS 221.229.1
-3
 RU 1986 326
+
+1
+2
+3
 
 1
 
@@ -233,8 +232,8 @@ Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 2 Per la costituzione in pegno del capitale o delle prestazioni di previdenza per la
 
-proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP18 o
-l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’ordinanza del
+proprietà d’abitazione dell’assicurato è applicabile per analogia l’articolo 30b LPP18
+o l’articolo 331d del Codice delle obbligazioni19 e gli articoli 8–10 dell’ordinanza del
 3 ottobre 199420 sulla promozione della proprietà d’abitazioni mediante i fondi della
 previdenza professionale.21
 3 In caso di scioglimento del regime matrimoniale per cause diverse dal decesso, tutti
@@ -248,24 +247,24 @@ dell’articolo 1 capoverso 1.22
 domestica registrata qualora i partner abbiano concordato che i beni siano divisi
 secondo le norme del regime della partecipazione agli acquisti (art. 25 cpv. 1 secondo
 periodo della L del 18 giu. 200423 sull’unione domestica registrata).24
-Art. 5
+Art. 525
 
 Investimenti
 
-1 I fondi della convenzione di previdenza vincolata possono essere investiti solo
+1 I fondi della convenzione di previdenza vincolata possono essere investiti sotto
 
-presso o tramite una banca assoggettata alla legge federale dell’8 novembre 193425
-sulle banche e le casse di risparmio.
-2 Gli investimenti effettuati in nome proprio da una fondazione bancaria presso una
+forma di depositi a risparmio (conti) presso una banca sottoposta alla legge
+dell’8 novembre 193426 sulle banche o, nel caso del risparmio vincolato a investimenti (risparmio in titoli), con l’intermediazione di una siffatta banca.
+2 I fondi investiti a proprio nome da una fondazione bancaria presso una banca sono
+considerati depositi a risparmio di ogni singolo intestatario della previdenza ai sensi
+della legge dell’8 novembre 1934 sulle banche.
+3 Gli articoli 49–58 dell’ordinanza del 18 aprile 198427 sulla previdenza professionale
 
-banca sono considerati depositi a risparmio di ogni singolo intestatario ai sensi della
-legge sulle banche e le casse di risparmio.
-3 L’articolo 71 capoverso 1 LPP e gli articoli 49 a 60 dell’ordinanza del 18 aprile
-
-1984 26 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-(OPP 2) si applicano agli investimenti. I limiti previsti all’articolo 54 lettera b OPP 2
-non si applicano tuttavia alla concessione o alla ripresa di prestiti ipotecari destinati a
-finanziare la proprietà d’una abitazione che serve al fabbisogno dell’intestatario.
+per la vecchiaia, i superstiti e l’invalidità (OPP 2) si applicano per analogia
+all’investimento dei fondi della convenzione di previdenza vincolata sotto forma di
+risparmio in titoli. In deroga alla presente disposizione, tutti i fondi possono essere
+investiti in prodotti con garanzia del capitale o in obbligazioni con debitori che
+presentano un’elevata solvibilità.
 
 18
 19
@@ -277,6 +276,7 @@ finanziare la proprietà d’una abitazione che serve al fabbisogno dell’intes
 
 25
 26
+27
 
 4
 
@@ -290,6 +290,8 @@ RS 211.231
 Introdotto dal n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
 la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+Nuovo testo giusta il n. 2 dell’all. all’O del 19 set. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4651).
 RS 952.0
 RS 831.441.1
 
@@ -328,12 +330,12 @@ previdenza ai sensi dell’articolo 80 LPP.
 
 2 I coniugi o i partner registrati possono pretendere queste deduzioni, ciascuno per
 conto proprio, se ambedue esercitano un’attività lucrativa e pagano i contributi a una
-forma riconosciuta di previdenza.27
+forma riconosciuta di previdenza.28
 3 I contributi a forme riconosciute di previdenza possono essere versati al più tardi
 
 fino a cinque anni dopo il raggiungimento dell’età ordinaria della rendita AVS (art. 21
-cpv. 1 LAVS28).29
-4 Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.30
+cpv. 1 LAVS29).30
+4 Nell’anno in cui termina l’attività lucrativa può essere versato l’intero contributo.31
 
 Art. 8
 
@@ -342,11 +344,11 @@ Obbligo d’attestazione
 Gli istituti d’assicurazione e le fondazioni bancarie devono rilasciare agli intestatari
 attestazioni riguardanti i contributi e le prestazioni versati.
 
-27
-
 28
+
 29
 30
+31
 
 Nuovo testo giusta il n. I 4 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
@@ -368,14 +370,20 @@ Art. 9
 1 La presente ordinanza, eccettuato l’articolo 6, entra in vigore il 1° gennaio 1987.
 2 L’articolo 6 entra retroattivamente in vigore il 1° gennaio 1985.
 
-Disposizione finale della modificazione del 21 febbraio 200131
+Disposizione finale della modifica del 21 febbraio 200132
 Alle beneficiarie delle classi d’età 1944, 1945 e 1946 possono essere versate prestazioni di vecchiaia al più presto sei anni prima del raggiungimento dell’età ordinaria
-della rendita AVS (art. 21 cpv. 1 LAVS32).
+della rendita AVS (art. 21 cpv. 1 LAVS33).
 
-31
+Disposizione finale della modifica del 19 settembre 200834
+L’investimento dei fondi della convenzione di previdenza vincolata dev’essere
+adeguato alla presente modifica entro il 1° gennaio 2011.
+
 32
+33
+34
 
 6
 
 RU 2001 1068
 RS 831.10
+RU 2008 4651
