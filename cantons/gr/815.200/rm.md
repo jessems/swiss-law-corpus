@@ -3,407 +3,422 @@ jurisdiction: "GR"
 number: "815.200"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41521/rm"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/41532/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7922"
 format: "pdf"
 ---
 
-815.200 Ordinaziun tar la lescha introductiva tar la lescha federala davart la protecziun da las auas (ordinaziun
-chantunala davart la protecziun da las auas, OCPA)
-sa basond sin l'artitgel 40 da la lescha introductiva tar la lescha federala davart la protecziun da las auas, (lescha
-chantunala davart la protecziun da las auas, LCPA) dals 8 da zercladur 1997
-relaschada dal cussegl grond ils 27 da schaner 1997 1
-I.
-Art.
+815.200
 
-Cumpetenza dal chantun
-1
+Ordinaziun tar la lescha introductiva tar la lescha federala
+davart la protecziun da las auas (ordinaziun chantunala
+davart la protecziun da las auas, OCPA)
+dals 27-01-1997 (versiun dals 01-01-2009)
+
+sa basond sin l'artitgel 40 da la lescha introductiva tar la lescha federala davart la
+protecziun da las auas, (lescha chantunala davart la protecziun da las auas, LCPA) 1)
+dals 8 da zercladur 1997
+relaschada dal cussegl grond ils 27 da schaner 19972)
+
+1. Cumpetenza dal chantun
+Art. 1
 
 Organs executivs
 1. departament, post spezialisà
-
-1 Il departament cumpetent è il departament d'educaziun, cultura e protecziun da l'ambient (departament).
-2 Il post spezialisà per la protecziun da las auas è l'uffizi per la protecziun da l'ambient (post spezialisà). El execuescha
-
-las prescripziuns davart la protecziun da las auas, uschenavant che ni il dretg federal ni relaschs chantunals na decleran
-betg in auter organ per cumpetent.
-3 Il post spezialisà po relaschar directivas, spezialmain per:
-
+1
+Il departament cumpetent è il departament d'educaziun, cultura e protecziun da
+l'ambient (departament).
+2
+Il post spezialisà per la protecziun da las auas è l'uffizi per la protecziun da
+l'ambient (post spezialisà). El execuescha las prescripziuns davart la protecziun da
+las auas, uschenavant che ni il dretg federal ni relaschs chantunals na decleran betg
+in auter organ per cumpetent.
+3
+Il post spezialisà po relaschar directivas, spezialmain per:
 a)
-
 laschar sfundrar auas persas betg smerdadas;
-
 b)
-
 elavurar il plan general d'allontanament d'aua;
+c)
+la controlla da sereneras.
+Art. 2
+2. regenza
+1
+La regenza:
+a)
+procura ch'i vegnian prendidas mesiras supplementaras vi da l'aua sezza, per
+cas che la qualitad da l'aua n'è betg suffizienta;
+1)
+2)
 
+DG 815.100
+M dals 27 d'avust 1996, pagina 399; PCG 1996/97, 652
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+815.200
+b)
 c)
 
-la controlla da sereneras.
+exequescha las prescripziuns davart il mantegniment da l'aua sutterrana
+existenta;
+exequescha las prescripziuns davart la sanaziun d'auas currentas ch'èn
+influenzadas essenzialmain tras prender davent aua, tenor ils artitgels 80 ss. da
+la lescha federala davart la protecziun da las auas (LPA) 1)
 
-Art.
+2. Transferiment da cumpetenzas a las vischnancas
+Art. 3
+Pretensiuns
+1
+Il servetsch tecnic che vegn pretendì d'ina vischnanca è determinà, sche quella
+dispona per sasezza u ensemen cun autras vischnancas d'in post professiunal equipà
+adequatamain u sche las incumbensas vegnan surdadas a persunas privatas
+adattadas.
+2
+Il contract concernent il transferiment d'incumbensas per la protecziun da las auas a
+persunas privatas adattadas sto vegnir approvà dal departament.
+Art. 4
+Midada da las relaziuns
+1
+Vischnancas, a las qualas èn vegnidas transferidas cumpetenzas dal post spezialisà,
+ston communitgar a quel las midadas en l'organisaziun da lur servetsch tecnic u tar
+ils contracts cun persunas privatas.
+
+1)
 
 2
 
-2. regenza
+CS 814.20
 
-La regenza:
+815.200
+3. Permissiuns dal dretg da la protecziun da las auas
+3.1. CUMPETENZA
+Art. 5
+Regenza
+1
+La regenza dat las suandantas permissiuns:
 a)
-
-procura ch'i vegnian prendidas mesiras supplementaras vi da l'aua sezza, per cas che la qualitad da l'aua n'è betg
-suffizienta;
-
+per prender aua (art. 29 LPA1)), sch'i vegn fatga per quai ina procedura da
+concessiun en il senn da la lescha chantunala davart il dretg da las auas u ina
+procedura da permissiun en il senn da l'artitgel 113 da la lescha introductiva
+tar il cudesch civil svizzer 2);
 b)
-
-execuescha las prescripziuns davart il mantegniment da l'aua sutterrana existenta;
-
+per excepziuns dal princip da construir en zonas surbajegiadas dustanzas e
+correcziuns d'auas currentas en moda natirala (art. 37 al. 3 LPA);3)
 c)
+per purificaziuns e per svidadas da lais da fermada (art. 40 al. 2 LPA).
+Art. 6
+Departament
+1
+Il departament dat las suandantas permissiuns:
+a)
+per far las revisiuns d'implants che cuntegnan liquids privlus per las auas
+(art. 23 LPA4));
+b)
+per prender aua (art. 29 LPA), cun resalva da l'artitgel 5 litera a da questa
+ordinaziun;
+c)
+per excepziuns dal scumond da cuvrir u da metter en bischens auas currentas
+(art. 38 al. 2 LPA);
+d)
+per mantunadas e per emplenidas en lais (art. 39 al. 2 LPA);
+e)
+per pregiudicaziuns essenzialas da las auas sutterranas e da la vegetaziun
+dependenta dal nivel da l'aua sutterrana tar implants da fermada cun pitschna
+autezza da fermada (art. 43 al. 5 LPA);
+f)
+per l'explotaziun da gera, sablun ed auter material u per stgavaments
+preparatorics (art. 44 al. 1 LPA).
+Art. 7
+Post spezialisà
+1
+Il post spezialisà dat las suandantas permissiuns:
+a)
+per inducir auas persas tractadas en in'aua u per sfundradas (art. 7 al. 1 LPA5));
+b)
+per introducir auas persas betg malnettas ch'ins na po betg laschar sfundrar en
+in'aua sur terra (art.7 al. 2 LPA);
+1)
+2)
+3)
 
-execuescha las prescripziuns davart la sanaziun d'auas currentas ch'èn influenzadas essenzialmain tras prender
-davent aua, tenor l'artitgel 80 ss. da la lescha federala davart la protecziun da las auas 2 (LPA).
+4)
+5)
 
-II.
-
-Transferiment da cumpetenzas a las vischnancas
-
-Art.
+CS 814.20
+DG 210.100
+Tras l'art. 15 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza als
+departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da permetter
+excepziuns dal princip da construir en zonas surbajegiadas dustanzas e correcziuns d'auas
+currentas en moda natirala delegada al departament; entrà en vigur il 1. da schaner 2009.
+CS 814.20
+CS 814.20
 
 3
 
-Pretensiuns
-
-1 Il servetsch tecnic che vegn pretendì d'ina vischnanca è determinà, sche quella dispona per sasezza u ensemen cun
-
-autras vischnancas d'in post professiunal equipà adequatamain u sche las incumbensas vegnan surdadas a persunas
-privatas adattadas.
-2 Il contract concernent il transferiment d'incumbensas per la protecziun da las auas a persunas privatas adattadas sto
-
-vegnir approvà dal departament.
-Art.
-
-4
-
-Midada da las relaziuns
-
-Vischnancas, a las qualas èn vegnidas transferidas cumpetenzas dal post spezialisà, ston communitgar a quel las
-midadas en l'organisaziun da lur servetsch tecnic u tar ils contracts cun persunas privatas.
-III.
-
-Permissiuns dal dretg da la protecziun da las auas
-
-1.
-
-CUMPETENZA
-
-Art.
-
-5
-
-Regenza
-
-La regenza dat las suandantas permissiuns:
-a)
-
-per prender aua (art. 29 LPA 3 ), sch'i vegn fatga per quai ina procedura da concessiun en il senn da la lescha
-chantunala davart il dretg da las auas u ina procedura da permissiun en il senn da l'artitgel 113 da la lescha
-introductiva tar il cudesch civil svizzer 4 ;
-
-b)
-
-per excepziuns dal princip da construir en zonas surbajegiadas dustanzas e correcziuns d'auas currentas en moda
-
-natirala (art. 37 al. 3 LPA);
+815.200
 c)
-Art.
-
-per purificaziuns e per svidadas da lais da fermada (art. 40 al. 2 LPA).
-6
-
-Departament
-
-Il departament dat las suandantas permissiuns:
-a)
-
-per far las revisiuns d'implants che cuntegnan liquids privlus per las auas (art. 23 LPA1));
-
-b)
-
-per per aua (art. 29 LPA), cun resalva da l'artitgel 5 litera da questa ordinaziun;
-
-c)
-
-per excepziuns dal scumond da cuvrir u metter en bischens auas currentas (art. 38 al. 2 LPA 5 );
-
 d)
-
-per mantunadas ed emplenidas en lais (art. 39 al. 2 LPA);
-
 e)
-
-per pregiudicaziuns essenzialas da las auas sutterranas e da la vegetaziun dependenta dal nivel da l'aua
-sutterrana tar implants da fermada cun pitschna autezza da fermada art. 43 al. 5 LPA);
-
 f)
-
-per l’explotaziun da gera, sablun ed auter material u per stgavaments preparatorics (art. 44 al. 1 LPA).
-
-Art.
-
-7
-
-Post spezialisà
-
-Il post spezialisà dat las suandantas permissiuns:
-a)
-
-per inducir auas persas tractadas en in'aua u per sfundradas (art. 7 al. 1 LPA 1));
-
-b)
-
-per introducir auas persas na malnettas e ch'ins na po betg laschar sfundrar en in'aua sur terra (art.7 al. 2 LPA);
-
-c)
-
-per excepziuns dal scumond da manar ni directamain ni indirectamain auas persas na malnettas che curran
-permanentamain en ina serenera centrala (art. 12 al. 3 LPA);
-
-d)
-
-per eriger e midar edifizis e stabiliments sco er stgavaments, moviments da terren e sumegliantas lavurs en secturs
-particularmain periclitads (art. 19 al. 2 LPA);
-
-e)
-
-per eriger, midar ed engrondir implants che cuntegnan liquids prilus per las auas (art. 22 al.2 LPA);
-
-f)
-
-per remplazzar implants existents tras auters implants che quels numnads en l'artitgel 23 alineas 1 e 2 da
-l'ordinaziun davart la protecziun da las auas 6 (art. 23 al. 5 OPA);
-
 g)
-
-per excepziuns dal volumen d'utilisaziun permess per tancs, fixà per il sectur da protecziun da las auas zona A (art.
-27 al. 2 OPA);
-
 h)
-
-per indrizs da manaschi e circulaziuns cun liquids privlus per las auas che retiran u portan chalur a l'aua u al terren
-(art. 37 al. 2 OPA, art. 28 LCPA 7 );
-
 i)
 
-für Ausnahmen vom Verbot, Treibgut ins Gewässer zurückzugeben (Art. 41 Abs. 1 GSchG).
+per excepziuns dal scumond da manar directamain u indirectamain auas persas
+betg malnettas, che curran permanentamain, en ina serenera centrala
+(art. 12 al. 3 LPA);
+per eriger e per midar edifizis e stabiliments sco er stgavaments, moviments
+da terren e lavurs sumegliantas en secturs particularmain periclitads
+(art. 19 al. 2 LPA);
+per eriger, per midar e per engrondir implants che cuntegnan liquids privlus
+per las auas (art. 22 al. 2 LPA);
+per remplazzar implants existents tras auters implants che quels numnads en
+l'artitgel 23 alineas 1 e 2 da l'ordinaziun davart la protecziun da las auas cunter
+liquids nuschaivels1) (art. 23 al. 5 OPALN);
+per excepziuns dal volumen d'utilisaziun permess per tancs, fixà per il sectur
+da protecziun da las auas da la zona A (art. 27 al. 2 OPALN);
+per indrizs da manaschi e circulaziuns cun liquids privlus per las auas che
+retiran u che portan chalur a l'aua u al terren (art. 37 al. 2 OPALN,
+art. 28 LCPA2));
+per excepziuns dal scumond da remetter material d'alluviuns en las auas
+(art. 41 al. 1 LPA).
 
-Art.
-
-8
-
+Art. 8
 Autoritad d'approvaziun tenor la legislaziun speziala
+1
+Sch'in project è suttamess ad ina procedura d'approvaziun da la concessiun u dal
+project tenor la legislaziun speziala, è l'autoritad d'approvaziun respectiva
+cumpetenta per dar eventualas permissiuns necessarias tenor il dretg davart la
+protecziun da las auas.
+2
+Las permissiuns tenor il dretg davart la protecziun da las auas dastgan vegnir
+concedidas mo, sche l'approvaziun da quella autoritad da permissiun, ch'è
+normalmain cumpetenta, è avant maun.
 
-1 Sch'in project è suttamess ad ina procedura d'approvaziun da la concessiun u dal project tenor la legislaziun
-
-speziala, è l'autoritad d'approvaziun respectiva cumpetenta per dar eventualas permissiuns necessarias tenor il dretg
-davart la protecziun da las auas.
-2 Las permissiuns tenor il dretg davart la protecziun da las auas dastgan vegnir concedidas mo sche l'approvaziun da
-
-quella autoritad da permissiun, ch'è normalmain cumpetenta, è avant maun.
-
-2.
-Art.
-
-PROCEDURA
-9
+3.2. PROCEDURA
+Art. 9
 
 Dumondas en connex cun permissiuns da construcziun
 1. inoltraziun, publicaziun, exposiziun
-
-1 Dumondas per permissiuns dal dretg da la protecziun da las auas che stattan en connex cun ina dumonda da
-
-construcziun ston vegnir inoltradas – cun ils documents necessaris – a la vischnanca.
-2 La vischnanca communitgescha la dumonda ensemen cun la dumonda da construcziun en la moda usitada al lieu ed
-
-expona ils documents da dumonda per l'invista publica durant il termin d'exposiziun. Dumondas per permissiuns dal
-dretg da la protecziun da las auas, cunter il conceder talas i exista il dretg da recurs tenor l'art. 12 al. 1 da la lescha
-
-federala davart la protecziun da la natira e da la patria, publitgescha la vischnanca ultra da quai er en il fegl uffizial dal
-chantun.
-Art.
-
-10
-
-2. protesta, transmissiun, communicaziun da la decisiun
-
-1 Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas tar la vischnanca.
-2
-
-8 Suenter la scadenza dal termin da protesta transmetta la vischnanca ils documents da dumonda inclusiv eventualas
-
-protestas al post spezialisà per mauns da l'autoritad da permissiun cumpetenta. Sche la dumonda per ina permissiun dal
-dretg davart la protecziun da las auas stat en connex cun in project da construcziun, per il qual igl è necessari ina
-permissiun da l'autoritad chantunala cumpetenta per edifizis e stabiliments ordaifer la zona da construcziun, transmetta
-la vischnanca ils documents da dumonda vinavant a quella.
-3 L'autoritad da permissiun cumpetenta trametta la permissiun dal dretg da la protecziun da las auas a la vischnanca per
-
-communitgar quella a la petenta u al petent ed ad eventualas persunas che fan protesta.
-4 La vischnanca communitgescha la permissiun dal dretg da la protecziun da las auas ensemen cun la permissiun da
-
-construcziun.
-5 … 9
-
-Art.
-
-11
-
-Dumondas en connex cun in'approvaziun da la concessiun u dal project
-
-1 Dumondas per permissiuns dal dretg da la protecziun da las auas che stattan en connex cun ina dumonda
-
-d'approvaziun speziala da la concessiun u dal project ston vegnir inoltradas – cun ils documents necessaris – a
-l'autoritad d'approvaziun respectiva.
-2 L'autoritad d'approvaziun communitgescha la dumonda ensemen cun la dumonda d'approvaziun da la concessiun u dal
-
-project en il fegl uffizial dal chantun ed expona ils documents da la dumonda per l'invista publica.
-3 Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas tar l'autoritad d'approvaziun.
-4 La permissiun dal dretg da protecziun da las auas vegn integrada en l'approvaziun da la concessiun u dal project.
-
-Art.
-
-12
-
-Ulteriuras dumondas
-
-1 Dumondas per permissiuns dal dretg da la protecziun da las auas che na stattan betg en connex cun ina dumonda da
-
-permissiun da construcziun u cun ina dumonda d'approvaziun speziala da la concessiun u dal project, ston vegnir
-inoltradas directamain al post spezialisà.
-2 10 Il post spezialisà publitgescha la dumonda en il fegl uffizial dal chantun ed expona ils documents da la dumonda
-
-durant 30 dis tar l'uffizi per l'invista publica. Exceptadas da l'obligaziun da publicaziun e d'exposiziun èn las permissiuns,
-cunter il conceder da las qualas i n'exista betg il dretg da recurs tenor l'artitgel 12 alinea 1 da la lescha davart la
-protecziun da la natira e da la patria.
-3 Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas tar il post spezialisà.
-4 La communicaziun da la permissiun dal dretg da la protecziun da las auas a la petenta u al petent ed ad eventualas
-
-persunas che fan protesta succeda directamain tras l'autoritads da permissiun.
-IV.
-Art.
-
-Annunzias
-13
-
-Eveniments extraordinaris
-
-Tgi che maina in implant commerzial u industrial u ina serenera, communitgescha immediatamain al post spezialisà
-eveniments extraordinaris en il manaschi, ils quals pudessan chaschunar ch'il manaschi ordinari da la serenera vegnia
-periclità u che l'introducziun prescritta da l'aua persa en in'aua u l'allontanament prescrit da la glitta da serenera na
-fissan betg pli pussaivels.
-Art.
-
-14
-
-Cas da donns
-
-Tgi che chaschuna ina contaminaziun da las auas u stgaffescha in stadi che pudess chaschunar ina contaminaziun da
-las auas, sto communitgar quai immediatamain a la centrala d'alarm e d'acziuns da la polizia.
-Art.
-
-15
-
-Provas da marcaziun
-
-Tgi che vul far provas da marcaziun en in'aua sto communitgar quai ordavant al post spezialisà.
-V.
-
-Disposiziuns finalas
-
-Art.
-
-16
-
-Disposiziuns executivas
-
-La regenza relascha las disposiziuns executivas necessarias tar la legislaziun chantunala davart la protecziun da las
-auas.
-Art.
-
-17
-
-Aboliziun da relaschs
-
-Cun l'entrada en vigur da questa ordinaziun èn abolidas tut las prescripziuns che stattan en cuntradicziun cun ella, en
-spezial:
-a)
-
-l'ordinaziun davart la protecziun da las auas dal cussegl grond dals 3 d'october 1973 11 ;
-
-b)
-
-ils artitgels 19 fin 24 da l'ordinaziun davart l'economisaziun dals ruments dal 1. da zercladur 1989 12 .
-
-Art.
-
-18
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur cun la lescha introductiva tar la lescha federala davart la protecziun da las auas 13
-(LCPA).
-annotaziun finala
 1
+Dumondas per permissiuns dal dretg da la protecziun da las auas che stattan en
+connex cun ina dumonda da construcziun ston vegnir inoltradas – cun ils documents
+necessaris – a la vischnanca.
 
-M dals 27 d'avust 1996, pagina 399; PCG 1996/97, 652
-
-2
-
-CS 814.20
-
-3
-
-CS 814.20
+1)
+2)
 
 4
 
-DG 210.100
+CS 814.226.21
+DG 815.100
+
+815.200
+2
+
+La vischnanca communitgescha la dumonda ensemen cun la dumonda da
+construcziun en la moda usitada al lieu ed expona ils documents da dumonda per
+l'invista publica durant il termin d'exposiziun. Dumondas per permissiuns dal dretg
+da la protecziun da las auas, cunter la concessiun da las qualas igl exista il dretg da
+recurs tenor l'artitgel 12 alinea 1 da la lescha federala davart la protecziun da la
+natira e da la patria3), publitgescha la vischnanca ultra da quai er en il fegl uffizial
+dal chantun.
+Art. 10
+2. protesta, transmissiun, communicaziun da la decisiun
+1
+Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas
+tar la vischnanca.
+2
+Suenter la scadenza dal termin da protesta transmetta la vischnanca ils documents
+da dumonda inclusiv eventualas protestas al post spezialisà per mauns da l'autoritad
+da permissiun cumpetenta. Sche la dumonda per ina permissiun dal dretg davart la
+protecziun da las auas stat en connex cun in project da construcziun, per il qual igl è
+necessari ina permissiun da l'autoritad chantunala cumpetenta per edifizis e
+stabiliments ordaifer la zona da construcziun, transmetta la vischnanca ils documents
+da dumonda vinavant a quella. *
+3
+L'autoritad da permissiun cumpetenta trametta la permissiun dal dretg da la
+protecziun da las auas a la vischnanca per communitgar quella a la petenta u al
+petent ed ad eventualas persunas che fan protesta.
+4
+La vischnanca communitgescha la permissiun dal dretg da la protecziun da las auas
+ensemen cun la permissiun da construcziun.
+5
+…*
+Art. 11
+
+Dumondas en connex cun in'approvaziun da la concessiun u dal
+project
+1
+Dumondas per permissiuns dal dretg da la protecziun da las auas che stattan en
+connex cun ina dumonda d'approvaziun speziala da la concessiun u dal project ston
+vegnir inoltradas – cun ils documents necessaris – a l'autoritad d'approvaziun
+respectiva.
+2
+L'autoritad d'approvaziun communitgescha la dumonda ensemen cun la dumonda
+d'approvaziun da la concessiun u dal project en il fegl uffizial dal chantun ed expona
+ils documents da la dumonda per l'invista publica.
+3
+Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas
+tar l'autoritad d'approvaziun.
+4
+La permissiun dal dretg da protecziun da las auas vegn integrada en l'approvaziun
+da la concessiun u dal project.
+
+3)
+
+CS 451
 
 5
 
-CS 814.20
+815.200
+Art. 12
+Ulteriuras dumondas
+1
+Dumondas per permissiuns dal dretg da la protecziun da las auas che na stattan
+betg en connex cun ina dumonda da permissiun da construcziun u cun ina dumonda
+d'approvaziun speziala da la concessiun u dal project, ston vegnir inoltradas
+directamain al post spezialisà.
+2
+Il post spezialisà publitgescha la dumonda en il fegl uffizial dal chantun ed expona
+ils documents da la dumonda durant 30 dis tar l'uffizi per l'invista publica.
+Exceptadas da l'obligaziun da publicaziun e d'exposiziun èn las permissiuns cunter
+la concessiun, da las qualas i n'exista betg il dretg da recurs tenor
+l'artitgel 12 alinea 1 da la lescha davart la protecziun da la natira e da la patria. *
+3
+Durant il temp d'exposiziun pon persunas cun dretg da far recurs inoltrar protestas
+tar il post spezialisà.
+4
+La communicaziun da la permissiun dal dretg da la protecziun da las auas a la
+petenta u al petent ed ad eventualas persunas che fan protesta succeda directamain
+tras l'autoritad da permissiun.
+
+4. Annunzias
+Art. 13
+Eveniments extraordinaris
+1
+Tgi che maina in implant commerzial u industrial u ina serenera, communitgescha
+immediatamain al post spezialisà eveniments extraordinaris en il manaschi, ils quals
+pudessan chaschunar ch'il manaschi ordinari da la serenera vegnia periclità u che
+l'introducziun prescritta da l'aua persa en in'aua u l'allontanament prescrit da la glitta
+da serenera na fissan betg pli pussaivels.
+Art. 14
+Cas da donns
+1
+Tgi che chaschuna ina contaminaziun da las auas u stgaffescha in stadi che pudess
+chaschunar ina contaminaziun da las auas, sto communitgar quai immediatamain a
+la centrala d'alarm e d'acziuns da la polizia.
+Art. 15
+Provas da marcaziun
+1
+Tgi che vul far provas da marcaziun en in'aua sto communitgar quai ordavant al
+post spezialisà.
+
+5. Disposiziuns finalas
+Art. 16
+Disposiziuns executivas
+1
+La regenza relascha las disposiziuns executivas necessarias tar la legislaziun
+chantunala davart la protecziun da las auas.
 
 6
 
-CS 814.226.21
+815.200
+Art. 17
+Aboliziun da relaschs
+1
+Cun l'entrada en vigur da questa ordinaziun èn abolidas tut las prescripziuns che
+stattan en cuntradicziun cun ella, en spezial:
+a)
+l'ordinaziun davart la protecziun da las auas dal cussegl grond dals 3 d'october
+19731);
+b)
+ils artitgels 19 fin 24 da l'ordinaziun davart l'economisaziun dals ruments dal
+1. da zercladur 19892).
+Art. 18
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur 3) cun la lescha introductiva tar la lescha federala
+davart la protecziun da las auas (LCPA).
+
+1)
+2)
+3)
+
+CUL 1974, 424, CUL 1989, 2217 e CUL 1995, 3422
+CUL 1989, 2213
+il 1. d'october 1997
 
 7
 
-DG 815.100
+815.200
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+27-01-1997
+06-12-2004
+06-12-2004
+31-08-2006
 
 8
 
-versiun tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la revisiun da la
-lescha davart la planisaziun dal territori dal chantun Grischun (LPTGR); CUL 2005, FUC_1629; entra en vigur ensemen
-cun la revisiun da la lescha davart la planisaziun dal territori (LPTGR) il 1. da november 2005
+Entrada en vigur
+01-10-1997
+01-11-2005
+01-11-2005
+01-01-2007
+
+Element
+relasch
+Art. 10 al. 2
+Art. 10 al. 5
+Art. 12 al. 2
+
+Modificaziun
+emprima versiun
+midada
+aboliziun
+midada
+
+Publicaziun en la CUL
+2005, 1629
+2005, 1629
+2006, 2006
+
+815.200
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+Art. 10 al. 2
+Art. 10 al. 5
+Art. 12 al. 2
+
+Conclus
+27-01-1997
+06-12-2004
+06-12-2004
+31-08-2006
+
+Entrada en vigur
+01-10-1997
+01-11-2005
+01-11-2005
+01-01-2007
+
+Modificaziun
+emprima versiun
+midada
+aboliziun
+midada
+
+Publicaziun en la CUL
+2005, 1629
+2005, 1629
+2006, 2006
 
 9
-
-abolì tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la revisiun da la
-lescha davart la planisaziun dal territori dal chantun Grischun (LPTGR); CUL 2005, FUC_1629; entra en vigur ensemen
-cun la revisiun da la lescha davart la planisaziun dal territori (LPTGR) il 1. da november 2005
-
-10
-
-versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
-lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5022; entrà en vigur il 1. da schaner 2007
-
-11
-
-CUL 1974, 424, CUL 1989, 2217 e CUL 1995, 3422
-
-12
-
-CUL 1989, 2213
-
-13
-
-il 1. d'october 1997
