@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordinanza del 10 giugno 1985 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20081101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della legge sulla ricerca
 420.11
 
 (Ordinanza sulla ricerca)
-del 10 giugno 1985 (Stato 1° novembre 2008)
+del 10 giugno 1985 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 della legge sulla ricerca (LR) del 7 ottobre 19831 (legge),
@@ -610,7 +610,7 @@ il rimborso dei contributi in casi motivati quali l’abbandono di un progetto.
 
 Le presenti direttive non sono pubblicate nella RU; sono disponibili presso la Segreteria di
 Stato (RU 2004 4263).
-Introdotta dal n. I dell'O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
+Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° nov. 2008 (RU 2008 4617).
 
 Ordinanza sulla ricerca
 
@@ -789,13 +789,39 @@ di alti funzionari della COST.
 Art. 10c33
 
 Accordo d’esecuzione per i programmi di cooperazione nell’ambito
-dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia
-per l’energia nucleare (NEA)
+dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia per
+l’energia nucleare (NEA)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è autorizzato a decidere la conclusioni di accordi d’esecuzione nonché la partecipazione ai loro nuovi progetti di cooperazione in materia di ricerca energetica
-nell’ambito dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia per
-l’energia nucleare (NEA) dell’Organizzazione per la cooperazione e lo sviluppo
-economico (OCSE). Può delegare tale competenza all’Ufficio federale dell’energia.
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è autorizzato a decidere la conclusione di accordi d’esecuzione nonché la
+partecipazione ai nuovi progetti di cooperazione ivi previsti in materia di ricerca
+energetica nell’ambito dell’Agenzia internazionale dell’energia (AIE) e dell’Agenzia
+per l’energia nucleare (NEA) dell’Organizzazione per la cooperazione e lo sviluppo
+economico (OCSE). Può delegare tale competenza all’Ufficio federale dell’energia e
+all’Ispettorato federale della sicurezza nucleare.
+
+28
+29
+30
+31
+32
+33
+
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
+Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
+Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotto dal n. I dell’O del 28 giu. 2000 (RU 2000 1861). Nuovo testo giusta il n. 8
+dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare,
+in vigore dal 1° gen. 2009 (RS 732.21).
+
+11
+
+420.11
+
+Scienza e ricerca
+
 Art. 10d34
 
 Accordi di esecuzione nell’ambito della Comunità europea
@@ -807,32 +833,6 @@ dell’Accordo di cooperazione del 14 settembre 197835 tra la Confederazione Svi
 2 La Segreteria di Stato è competente per le proroghe nell’ambito degli accordi di
 
 esecuzione in vigore.
-
-28
-29
-30
-31
-32
-33
-34
-35
-
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
-Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
-Introdotto dal n. I dell’O del 10 giu. 1996 (RU 1996 1807).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. I dell’O del 28 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1861).
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
-RS 0.424.11
-
-11
-
-420.11
-
-Scienza e ricerca
-
 3 Il DFI e la Segreteria di Stato consultano in ogni caso l’Ufficio dell’integrazione
 
 DFAE/DFE, l’Ufficio federale dell’energia e l’Amministrazione federale delle
@@ -880,6 +880,24 @@ Principi
 prioritari della politica scientifica estera della Confederazione. I contributi in favore
 della cooperazione scientifica bilaterale previsti in leggi o ordinanze specifiche non
 rientrano tra questi contributi.
+34
+35
+36
+37
+
+12
+
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004 (RU 2004 4263).
+RS 0.424.11
+Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
+(RU 2004 4263).
+Introdotta dal n. I dell’O del 27 feb. 2008, in vigore dal 1° apr. 2008
+(RU 2008 683).
+
+Ordinanza sulla ricerca
+
+420.11
+
 2 La cooperazione tra le scuole universitarie svizzere e quelle dei Paesi partner è
 
 attuata mediante programmi di ricerca comuni, l’utilizzazione comune di laboratori,
@@ -890,21 +908,7 @@ il conferimento di titoli universitari congiunti, il finanziamento di borse per 
 l’interesse per la politica scientifica nazionale e l’eccellenza scientifica del progetto,
 a condizione che i promotori dei progetti o le istituzioni di promovimento della
 ricerca mettano a disposizione mezzi appropriati.
-36
-37
-
-12
-
-Introdotto dal n. I dell’O del 15 set. 2004, in vigore dal 1° mar. 2004
-(RU 2004 4263).
-Introdotta dal n. I dell’O del 27 feb. 2008, in vigore dal 1° apr. 2008
-(RU 2008 683).
-
-Ordinanza sulla ricerca
-
 Art. 10g
-
-420.11
 
 Leading house
 
@@ -959,6 +963,12 @@ un rappresentante della leading house.
 3 Possono essere invitati a partecipare alle sedute con voto consultivo i rappresentanti
 
 di altre istituzioni.
+13
+
+420.11
+
+Scienza e ricerca
+
 Art. 10j
 
 Gruppi di lavoro bilaterali
@@ -976,12 +986,6 @@ lavoro;
 b.
 
 un rappresentante dell’UFFT;
-
-13
-
-420.11
-
-Scienza e ricerca
 
 c.
 

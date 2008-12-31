@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Ordonnance du 10 juin 1985 relative à la loi sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI)"
 short: "O-LERI"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20081101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur la recherche
 420.11
 
 (Ordonnance sur la recherche)
-du 10 juin 1985 (Etat le 1er novembre 2008)
+du 10 juin 1985 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 32 de la loi fédérale du 7 octobre 19831 sur la recherche (loi, LR),
@@ -835,7 +835,7 @@ communication est autorisé à décider de la conclusion d’accords d’exécut
 participation aux projets que ceux-ci prévoient en matière de coopération en recherche énergétique dans le cadre de l’Agence internationale de l’énergie (AIE) et de
 l’Agence pour l’énergie nucléaire (AEN) de l’Organisation de coopération et de
 développement économiques (OCDE). Il peut déléguer cette compétence à l’Office
-fédéral de l’énergie.
+fédéral de l’énergie ou à Inspection fédérale de la sécurité nucléaire.
 Art. 10d34
 
 Accords d’exécution dans le cadre de la Communauté européenne
@@ -864,6 +864,7 @@ suisses dans les comités d’organisations internationales, de programmes inter
 auprès:
 
 33
+
 34
 35
 36
@@ -886,8 +887,9 @@ d.
 
 de la Communauté européenne de l’énergie atomique (EURATOM).
 
-Introduit par le ch. I de l’O du 28 juin 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1861).
+Introduit par le ch. I de l’O du 28 juin 2000 (RO 2000 1861). Nouvelle teneur selon le
+ch. 8 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale de la sécurité nucléaire,
+en vigueur depuis le 1er janv. 2009 (RS 732.21).
 Introduit par le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er mars 2004
 (RO 2004 4263).
 RS 0.424.11

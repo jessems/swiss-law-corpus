@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/775_775_775"
 title: "Verordnung vom 10. Juni 1985 zum Forschungs- und Innovationsförderungsgesetz (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20081101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/775_775_775/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-775_775_775-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Forschungsgesetz
 420.11
 
 (Forschungsverordnung)
-vom 10. Juni 1985 (Stand am 1. November 2008)
+vom 10. Juni 1985 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 des Forschungsgesetzes vom 7. Oktober 19831 (FG)
@@ -413,8 +413,7 @@ genden Institutionen errichtet werden:
 
 a.
 
-an Organen der Hochschulforschung nach Artikel 5 Buchstabe b des
-Gesetzes;
+an Organen der Hochschulforschung nach Artikel 5 Buchstabe b des Gesetzes;
 
 b.
 
@@ -632,7 +631,7 @@ die Rückzahlung von Overheadbeiträgen in begründeten Fällen wie beispielswei
 
 24
 
-Eingefügt durch Ziff.I der V vom 26. Sept. 2008, in Kraft seit 1. Nov. 2008
+Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Nov. 2008
 (AS 2008 4617).
 
 9
@@ -704,8 +703,7 @@ Angaben über Aufgaben und Organisation des Gesuchsstellers;
 
 b.
 
-eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der
-Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
+eine Darstellung der gegenwärtigen und geplanten Tätigkeiten und der Gründe, warum dafür ein Bundesbeitrag geleistet werden soll;
 
 c.
 
@@ -773,10 +771,7 @@ d.
 Das zuständige Departement schliesst mit der begünstigten Institution eine
 Leistungsvereinbarung ab. Das EDI kann diese Kompetenz an das Staatssekretariat delegieren, das EVD an das Bundesamt für Berufsbildung und Technologie (Art. 31a FG).
 
-e.
-
-Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
-Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander abgeEingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
+Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1861).
 Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1861). Fassung gemäss Ziff. I
 der V vom 15. Sept. 2004, in Kraft seit 1. März 2004 (AS 2004 4263).
@@ -787,11 +782,15 @@ Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
 
 420.11
 
+e.
+
 Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
-stimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem Zweck
+Die Bundesstellen koordinieren ihre Fördermassnahmen; sie stellen namentlich sicher, dass die Leistungsvereinbarungen hinsichtlich Höhe der Beiträge,
+Aufgabenzuweisung und Kontrollverfahren ausreichend aufeinander abgestimmt sind. Im Rahmen der Gesuchsprüfung können sie zu diesem Zweck
 gemeinsam beauftragte Fachleute beiziehen.29
+
 Art. 10a30
 
 Gemeinsame Absichtserklärungen auf dem Gebiete von COST
@@ -811,8 +810,8 @@ im Rahmen der Internationalen Energie-Agentur (IEA) und
 der Nuklearenergie-Agentur (NEA)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation ist befugt, den Abschluss von Vollzugsübereinkommen sowie die Beteiligung an
-deren zugeordneten neuen Projekten zur Zusammenarbeit in der Energieforschung
-im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie übertragen.
+darin vorgesehenen neuen Projekten zur Zusammenarbeit in der Energieforschung
+im Rahmen der Internationalen Energie-Agentur (IEA) und der NuklearenergieAgentur (NEA) der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (OECD) zu beschliessen. Es kann diese Kompetenz dem Bundesamt für Energie und dem Eidgenössischen Nuklearsicherheitsinspektorat übertragen.
 Art. 10d34
 
 Vollzugsübereinkommen im Rahmen der Europäischen
@@ -821,16 +820,12 @@ Atomgemeinschaft (EURATOM)
 1 Das EDI ist befugt, die Erneuerung von Vollzugsübereinkommen im Rahmen des
 
 Abkommens vom 14. September 197835 über die Zusammenarbeit zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
-dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
-2 Für Verlängerungen im Rahmen geltender Vollzugsübereinkommen ist das Staats-
-
-sekretariat zuständig.
 29
 30
 31
 32
 33
+
 34
 35
 
@@ -842,8 +837,8 @@ Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 Eingefügt durch Ziff. I der V vom 10. Juni 1996 (AS 1996 1807).
 Ausdruck gemäss Art. 21 Ziff. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187).
-Eingefügt durch Ziff. I der V vom 28. Juni 2000, in Kraft seit 1. Aug. 2000
-(AS 2000 1861).
+Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1861). Fassung gemäss
+Anhang Ziff. 8 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
 Eingefügt durch Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. März 2004
 (AS 2004 4263).
 SR 0.424.11
@@ -852,6 +847,11 @@ Forschungsverordnung
 
 420.11
 
+Schweizerischen Eidgenossenschaft und der Europäischen Atomgemeinschaft auf
+dem Gebiet der kontrollierten Kernfusion und der Plasmaphysik zu beschliessen.
+2 Für Verlängerungen im Rahmen geltender Vollzugsübereinkommen ist das Staats-
+
+sekretariat zuständig.
 3 Das EDI und das Staatssekretariat konsultieren in jedem Fall das Integrationsbüro
 
 EDA/EVD, das Bundesamt für Energie und die Eidgenössische Finanzverwaltung
@@ -905,9 +905,6 @@ Beiträge.
 
 wird umgesetzt über gemeinsame Forschungsprogramme, die gemeinsame Nutzung
 von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die
-Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden
-sowie durch punktuelle Projekte.
-3 Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
 
 36
 37
@@ -924,6 +921,9 @@ Eingefügt durch Ziff. I der V vom 27. Febr. 2008 , in Kraft seit 1. April 2008
 Förderung im Allgemeinen und Forschung im Rahmen der Europäischen
 Zusammenarbeit (COST)
 
+Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden
+sowie durch punktuelle Projekte.
+3 Projekte werden unterstützt, wenn die Partnerländer die Reziprozität gewährleisten.
 4 Wenn das wissenschaftspolitische Interesse für die Schweiz und die wissenschaft-
 
 liche Exzellenz eines Projekts dies rechtfertigen, kann das Staatssekretariat vom
@@ -986,7 +986,6 @@ des Leading House.
 3 Vertreterinnen und Vertreter weiterer Institutionen können mit beratender Stimme
 
 zu den Sitzungen eingeladen werden.
-
 14
 
 Forschungsverordnung
@@ -1242,8 +1241,8 @@ die Rückübertragung der Immaterialgüterrechte verlangen;
 
 f.
 
-Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate
-erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
+Werden in Ausübung einer mit Bundesmitteln sowie Mitteln Dritter finanzierten Tätigkeit immaterialgüterrechtlich relevante Forschungsresultate erzeugt, so ist die vom Bund unterstützte Institution mindestens im Verhältnis
+der Bundesmittel zu den Gesamtkosten des betreffenden Forschungsprojektes an den Immaterialgüterrechten beteiligt. Die Bestimmungen der Buchstaben b–e kommen sinngemäss zur Anwendung.
 
 2 Kommt eine arbeitgebende Institution ihrer an die Gewährung von Bundesmitteln
 
