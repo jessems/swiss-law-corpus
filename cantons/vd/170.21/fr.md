@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/110987/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/111002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.11.2008 (en vigueur)
+Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 sur l'information
@@ -143,7 +143,7 @@ Cette règle vaut aussi pour les documents officiels versés aux archives canton
 Art. 9
 Document officiel
 1
-On entend par document officiel tout document achevé, quel que soit son support, qui est élabor¿ ou détenu par les
+On entend par document officiel tout document achevé, quel que soit son support, qui est élaboré ou détenu par les
 autorités, qui concerne l'accomplissement d'une tâche publique et qui n'est pas destiné à un usage personnel.
 2
 
@@ -207,7 +207,7 @@ La consultation des documents officiels s'exerce sur place ou par l'obtention d'
 La réglementation en matière d'archives cantonales est réservée.
 
 Art. 14
-Compétence
+Compétence 4
 1
 Chaque autorité désigne les personnes autorisées à traiter les demandes d'information et met en place des procédures à cet
 effet.
@@ -217,23 +217,21 @@ Les mesures à prendre à cette fin sont du ressort :
 a.
 b.
 c.
-d.
 
 du Bureau du Grand Conseil pour le pouvoir législatif cantonal ;
 du Conseil d'Etat pour le pouvoir exécutif cantonal, l'administration cantonale et les personnes morales et
 autres organismes de droit privé ou public prévus à l'article 2, alinéa 2 de la présente loi ;
-du Tribunal cantonal pour l'ordre judiciaire et son administration, sous réserve de la lettre d ci-dessous ;
-du Tribunal administratif pour ce qui le concerne et pour son administration ;
+du Tribunal cantonal pour l'ordre judiciaire et son administration ;
 
 170.21
 
 Information du public
 
+d. ...
 e. des autorités communales pour ce qui les concerne et pour leurs administrations.
+3
 Les requêtes envoyées à une autorité qui n'est pas concernée sont transmises d'office et sans délai par celle-ci à l'autorité
 compétente.
-3
-
 4
 
 Lorsque des documents officiels sont transmis aux archives cantonales, la compétence de statuer sur une demande de
@@ -351,10 +349,9 @@ conduite à ne pas donner son autorisation, à la donner partiellement ou à dif
 L'entité compétente adresse une copie de sa décision au Préposé à la protection des données et à l’information (ci-après, le
 Préposé).
 Art. 21
-Recours et conciliation 1, 2
+Recours et conciliation 1, 2, 4
 1
-L'intéressé peut recourir au Préposé, ou directement au Tribunal administratif, dans un délai de vingt jours dès la
-notification de la décision. Passé ce délai, la décision devient définitive.
+L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
 2
 
 Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
@@ -372,7 +369,7 @@ Si la conciliation aboutit, l'affaire est classée.
 En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie à l'entité compétente et à l'intéressé.
 
 Art. 21a
-Gratuité 2
+Gratuité 2, 4
 1
 La procédure est gratuite.
 2
@@ -381,7 +378,7 @@ Un émolument peut être perçu en cas de demande abusive.
 
 3
 
-Le Conseil d'Etat fixe le tarif des émoluments.
+…
 
 SECTION II
 
@@ -400,10 +397,10 @@ Les autorités et offices judiciaires statuent sur les demandes concernant leurs
 
 Elles rendent une décision susceptible de recours au Tribunal cantonal dans les vingt jours dès notification de la décision
 attaquée.
-Art. 24
+Art. 24 3
 1
 
-Le Tribunal cantonal et le Tribunal administratif statuent définitivement sur les demandes concernant leurs activités.
+Le Tribunal cantonal statue définitivement sur les demandes concernant son activité.
 
 Art. 25
 Grand Conseil
@@ -411,17 +408,25 @@ Grand Conseil
 Sous réserve des dispositions de la loi sur le Grand Conseil A, le bureau du Grand Conseil statue définitivement sur les
 demandes concernant l'activité du Grand Conseil.
 Art. 26
-Autorités communales 1
+Autorités communales 1, 4
 1
 Les autorités communales statuent sur les demandes concernant leurs activités.
 2
 
-Elles rendent une décision susceptible de recours à la Cour de droit administratif et public dans les vingt jours à compter
-de sa notification.
+…
+
 Art. 27
-Procédure 1
+Procédure 1, 4
+1
+La procédure de recours devant le Tribunal cantonal est rapide, simple et gratuite.
 2
-Les frais de la cause peuvent être mis cependant à la charge du plaideur téméraire.
+
+…
+
+3
+
+Au surplus, la loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi
+qu'aux recours contre dites décisions.
 
 Chapitre VIbis
 
@@ -432,15 +437,17 @@ Surveillance 2
 1
 Le Préposé est chargé :
 a.
-b.
 
 de la procédure de recours prévue à l'article 21 de la présente loi ;
-d'informer, d'office ou à la demande de particuliers ou d'entités, des modalités d'accès à des documents
-officiels.
 
 170.21
 
 Information du public
+
+b.
+
+d'informer, d'office ou à la demande de particuliers ou d'entités, des modalités d'accès à des documents
+officiels.
 
 Art. 27b
 Moyens 2
@@ -475,7 +482,7 @@ Tableau des modifications ( LInfo )
 170.21
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.01.2009
 
 Loi sur l'information (LInfo)
 du 24.09.2002
@@ -534,9 +541,9 @@ Modification
 
 (RA/FAO 28.09.2007)
 
-historique article
-historique article
-historique article
+historique
+historique
+historique
 
 ev le 01.11.2008
 
@@ -591,18 +598,18 @@ Introduction
 
 (RA/FAO 20.05.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.01.2009
 
@@ -624,9 +631,13 @@ modif. en
 Etat
 Modification
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -651,14 +662,6 @@ Alinéa(s)
 3
 
 En vigueur le
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
-Inconnue
 
 Etat
 Modification
@@ -670,14 +673,14 @@ Modification
 Abrogation
 Introduction
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 170.21
 
@@ -700,6 +703,9 @@ Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172
 
 Art. 25 lien vers article
 Comm. A : Loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
+
+Art. 27 lien vers article
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 28 lien vers article
 Comm. A : Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1)
