@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83094/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/83095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -621,9 +621,7 @@ Sie können mit der Ausführung der Rechtshilfeersuchen die Untersuchungsrichter
 
 ###### § 76 Unterstützung privater Rechtsverfolgung
 
-<sup>1</sup> Der Einzelrichter nimmt einem Gesuchsteller den Eid oder eine eidesstattliche Erklärung ab, die zur Rechtsverfolgung ausserhalb des Kantons notwendig ist.
-
-Verlangt das auswärtige Recht die Abnahme vor einem höheren Richter, so ist der Kantonsgerichtspräsident zuständig.
+<sup>1</sup> Der Einzelrichter nimmt einem Gesuchsteller den Eid oder eine eidesstattliche Erklärung ab, die zur Rechtsverfolgung ausserhalb des Kantons notwendig ist. Verlangt das auswärtige Recht die Abnahme vor einem höheren Richter, so ist der Kantonsgerichtspräsident zuständig.
 
 <sup>2</sup> Wenn es für die Rechtsverfolgung ausserhalb des Kantons erforderlich ist, lässt der Einzelrichter richterliche Entscheide und andere Urkunden auf Antrag eines Beteiligten in eine fremde Sprache übertragen.
 
@@ -962,9 +960,9 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 <sup>2</sup> Ist der letzte Tag einer Frist ein Samstag oder ein öffentlicher Ruhetag, oder kann die Post an diesem Tage nicht wie gewöhnlich benützt werden, so endigt die Frist am nächsten Werktag. Samstage und öffentliche Ruhetage während laufender Fristen werden mitgezählt.
 
-###### § 124 Fristwahrung
+###### § 124[^77] Fristwahrung
 
-<sup>1</sup> Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen wird. Schriftliche Eingaben und Zahlungen müssen spätestens am letzten Tag der Frist an die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein.
+<sup>1</sup> Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen wird. Schriftliche Eingaben müssen spätestens am letzten Tag der Frist an die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein. Zahlungen müssen spätestens am letzten Tag der Frist zugunsten der Bestimmungsstelle der Schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden sein.
 
 <sup>2</sup> Aus einer falschen Fristangabe darf einer Partei kein Nachteil erwachsen.
 
@@ -1008,7 +1006,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 ## F. Form und Inhalt der Entscheide
 
-###### § 130[^77] Benennung
+###### § 130[^78] Benennung
 
 <sup>1</sup> Über die Sache selbst wird ein Urteil erlassen.
 
@@ -1020,7 +1018,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere Zustellungen
 
 <sup>2</sup> Andere gerichtliche Entscheide unterschreibt der Vorsitzende oder der Gerichtsschreiber.
 
-###### § 132[^78] Zivilentscheide
+###### § 132[^79] Zivilentscheide
 
 Die Endentscheide in Zivilsachen enthalten:
 
@@ -1045,7 +1043,7 @@ Die Endentscheide in Zivilsachen enthalten:
 
 Prozessleitende Entscheide in Zivilsachen bedürfen der Begründung nur, wenn sie durch Rekurs anfechtbar sind.
 
-###### § 134[^79] Strafentscheide
+###### § 134[^80] Strafentscheide
 
 Die Strafurteile enthalten:
 
@@ -1059,7 +1057,7 @@ Die Strafurteile enthalten:
 - h) den Entscheid über die Schuldfrage und die daraus sich ergebenden Folgen sowie den Entscheid über Schadenersatz, Kosten und Entschädigungen;
 - i) die Rechtsmittelbelehrung gemäss § 132 Buchstabe c Ziff. 3 dieser Verordnung sowie gegebenenfalls die Nichtigkeitsbeschwerde.
 
-###### § 135[^80]
+###### § 135[^81]
 
 <sup>1</sup> Die Gerichte können auf die Begründung des Endentscheides verzichten und ihn nur im Dispositiv mitteilen. Statt einer Rechtsmittelbelehrung wird den Parteien angezeigt, dass sie innert 20 Tagen seit dieser Mitteilung schriftlich eine Begründung verlangen können, ansonsten der Entscheid in Rechtskraft erwachse. Strafentscheide erster Instanz sind zu begründen, sofern der Angeklagte nicht ausdrücklich verzichtet.
 
@@ -1087,7 +1085,7 @@ In Rechtsmittelentscheiden kann das Gericht auf die Darstellung und die Entschei
 
 <sup>2</sup> Der Entscheid in der Sache ist den Parteien auf Verlangen im Dispositiv sofort nach der Urteilsfällung zuzustellen.
 
-###### § 139[^81] Strafentscheide
+###### § 139[^82] Strafentscheide
 
 <sup>1</sup> Dem Angeklagten oder zu seinen Handen dem Verteidiger, dem Straf- oder Zivilkläger, der Anklagebehörde, dem Staatsanwalt, soweit nötig der Vollzugsbehörde und bei Anordnung einer Massnahme auch der zuständigen Vormundschaftsbehörde wird der Urteilsspruch in Strafsachen unverzüglich schriftlich mitgeteilt.
 
@@ -1121,7 +1119,7 @@ Offenkundige Versehen, wie Schreibfehler, Rechnungsirrtümer und irrige Bezeichn
 
 # VI. Kosten
 
-###### § 143[^82] Bestandteile
+###### § 143[^83] Bestandteile
 
 Die Parteien haben nach den Bestimmungen über die Kostenauflage zu bezahlen:
 
@@ -1153,7 +1151,7 @@ Gebühr und Auslagen dürfen nicht auferlegt werden:
 
 <sup>3</sup> Der Regierungsrat kann auf Antrag des Kantons- oder des Verwaltungsgerichtes das Rechnungs- und Kassawesen von Gerichts- und Verwaltungsstellen zusammenlegen.
 
-###### § 147[^83] Verjährung
+###### § 147[^84] Verjährung
 
 Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts sind sinngemäss anwendbar.
 
@@ -1169,7 +1167,7 @@ Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschrifte
 
 <sup>2</sup> Die von den Parteien bezahlten Gebühren fallen in die Gemeindekasse.
 
-###### § 150[^84] Besoldungen und Gebühren
+###### § 150[^85] Besoldungen und Gebühren
 
 <sup>1</sup> Die Gehälter der in der Rechtspflege der Bezirke stehenden Personen legt der jeweilige Bezirk fest. Der Regierungsrat ist berechtigt, Minimalentschädigungen festzulegen.
 
@@ -1181,19 +1179,19 @@ Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschrifte
 
 # VII. Übergangsbestimmungen
 
-###### § 151[^85] Übergangsbestimmung zur Änderung vom 16. Oktober 2002
+###### § 151[^86] Übergangsbestimmung zur Änderung vom 16. Oktober 2002
 
 Für die beim Inkrafttreten dieser Verordnung hängigen Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Hingegen bestimmt sich für Verfügungen, Beschlüsse und Urteile, welche nach Inkrafttreten der revidierten Verordnung entschieden werden, die Weiterziehbarkeit nach neuem Recht.
 
-###### § 152[^86] Aufhebung bisherigen Rechts
+###### § 152[^87] Aufhebung bisherigen Rechts
 
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen[^87] aufgehoben.
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung wird der Kantonsratsbeschluss vom 29. Januar 1935 über die Wahl der eidgenössischen Geschworenen[^88] aufgehoben.
 
-###### § 153[^88] Übergangsbestimmung zur Änderung vom 27. November 2003
+###### § 153[^89] Übergangsbestimmung zur Änderung vom 27. November 2003
 
 Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richtet sich die Zuständigkeit nach der bisherigen Gerichtsordnung. Im Übrigen findet nach Inkrafttreten der revidierten Verordnung neues Recht Anwendung.
 
-###### § 154[^89] Übergangsbestimmung zur Änderung vom 15. Februar 2006
+###### § 154[^90] Übergangsbestimmung zur Änderung vom 15. Februar 2006
 
 <sup>1</sup> Die laufenden Amtsperioden der Untersuchungsbeamten für Kinderstrafsachen enden mit dem Inkrafttreten dieses Beschlusses.
 
@@ -1201,13 +1199,13 @@ Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richt
 
 <sup>3</sup> Im Übrigen gilt neues Recht.
 
-###### § 155[^90] Übergangsbestimmung zur Änderung vom 24. Oktober 2007
+###### § 155[^91] Übergangsbestimmung zur Änderung vom 24. Oktober 2007
 
 <sup>1</sup> Die Bestimmungen über den Bestand, die Besetzung und die Beschlussfähigkeit der kantonalen Gerichte gelten ab dem Beginn der nächsten Amtsperiode nach Inkrafttreten dieser Änderung.
 
 <sup>2</sup> Für die erstmalige Bestellung der kantonalen Gerichte nach Inkrafttreten dieses Beschlusses werden die Richterzahlen zusätzlich zu den Präsidenten für das kantonale Strafgericht auf neun, für das Kantonsgericht auf zwölf und für das Verwaltungsgericht auf acht Mitglieder festgelegt.
 
-###### §§ 156 – 157[^91]
+###### §§ 156 – 157[^92]
 
 # VIII. Schlussbestimmungen
 
@@ -1217,13 +1215,13 @@ Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richt
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^92]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^93]
 
 ## Übergangsbestimmung zur Änderung vom 14. Dezember 1995
 
 Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnungen eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98c), vom 19. September 2007 (PBG, GS 21-146a) und vom 24. Oktober 2007 (GS 21-147).
+[^1]: GS 16-427 mit Änderungen vom 3. Februar 1982 (GS 17-353), vom 30. November 1983 (GS 17-457), vom 1. Dezember 1988 (GS 17-808), vom 27. Oktober 1993 (GS 18-360) vom 23. März 1994 (GS 18-392), vom 14. Dezember 1995 (GS 19-79), vom 9. Februar 2000 (Steuergesetz; GS 19-556), vom 16. Oktober 2002 (GS 20-278), vom 27. November 2003 (GS 20-439), vom 16. August 2004 (Berichtigung; GS 20-580), vom 16. März 2005 (GBZ; GS 21-18) vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61a), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98c), vom 19. September 2007 (PBG, GS 21-146a) und vom 24. Oktober 2007 (GS 21-147 und VRP, GS 21-148d).
 [^2]: SRSZ 100.000.
 [^3]: Fassung vom 24. Oktober 2007; bisherige Abs. 4 und 5 aufgehoben.
 [^4]: Neu eingefügt am 24. Oktober 2007.
@@ -1299,19 +1297,20 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^74]: Fassung vom 1. Dezember 1988.
 [^75]: Fassung vom 1. Dezember 1988.
 [^76]: Abs. 1 in der Fassung vom 1. Dezember 1988.
-[^77]: Abs. 2 in der Fassung vom 1. Dezember 1988.
-[^78]: Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
-[^79]: Bst. i in der Fassung vom 1. Dezember 1988.
-[^80]: Fassung vom 27. November 2003.
-[^81]: Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
-[^82]: Bst. d neu eingefügt am 16. Oktober 2002.
-[^83]: Fassung vom 1. Dezember 1988.
-[^84]: Abs. 3 neu eingefügt mit § 240 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601); Abs. 4 neu eingefügt am 1. Dezember 1988.
-[^85]: Fassung vom 16. Oktober 2002.
-[^86]: Fassung vom 1. Dezember 1988.
-[^87]: GS 11-280.
-[^88]: Neu eingefügt am 27. November 2003.
-[^89]: Neu eingefügt am 15. Februar 2006.
-[^90]: Neu eingefügt am 24. Oktober 2007.
-[^91]: Aufgehoben am 1. Dezember 1988.
-[^92]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2 am 1. Mai 2008 und § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659).
+[^77]: Abs. 1 in der Fassung vom 24. Oktober 2007.
+[^78]: Abs. 2 in der Fassung vom 1. Dezember 1988.
+[^79]: Bst. c Ziffer 3 in der Fassung vom 27. November 2003.
+[^80]: Bst. i in der Fassung vom 1. Dezember 1988.
+[^81]: Fassung vom 27. November 2003.
+[^82]: Abs. 1, 3 und 4 (neu) in der Fassung vom 1. Dezember 1988.
+[^83]: Bst. d neu eingefügt am 16. Oktober 2002.
+[^84]: Fassung vom 1. Dezember 1988.
+[^85]: Abs. 3 neu eingefügt mit § 240 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-601); Abs. 4 neu eingefügt am 1. Dezember 1988.
+[^86]: Fassung vom 16. Oktober 2002.
+[^87]: Fassung vom 1. Dezember 1988.
+[^88]: GS 11-280.
+[^89]: Neu eingefügt am 27. November 2003.
+[^90]: Neu eingefügt am 15. Februar 2006.
+[^91]: Neu eingefügt am 24. Oktober 2007.
+[^92]: Aufgehoben am 1. Dezember 1988.
+[^93]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 3. Februar 1982 am 1. Januar 1983 (GS 17-354), vom 30. November 1983 am 25. Januar 1984 (Abl 1984 91)a, vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-808), vom 23. März 1994 am 7. Juni 1994 (GS 18-393), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 9. Februar 2000 am 1. Januar 2001 (Abl 2000 1529), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42), vom 16. März 2005 am 1. Januar 2006 (Abl 2005 2011), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24. November 2007 am 1. April 2008 ausgenommen § 2 am 1. Mai 2008, § 35 Abs. 4 am 1. Juli 2008 (Abl 2008 659) und § 124 Abs. 1 am 1. Januar 2009 (Abl 2008 2697).
