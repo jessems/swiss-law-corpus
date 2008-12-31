@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/3011/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -235,60 +235,51 @@ periodischen Revisionen in Anhang I aufzunehmen.
 
 IV. Lohnzulagen
 § 12
-1
-Den Mitarbeiterinnen und Mitarbeitern werden Kinderzulagen von jähr- Kinderzulagen
-lich Fr. 2'040.– pro Kind ausgerichtet.
-2
-Im Übrigen gelten sinngemäss die Bestimmungen des Gesetzes über
-Kinderzulagen für Arbeitnehmer vom 23. Dezember 1963 1) und die
-Vollziehungsverordnung zum Gesetz über Kinderzulagen für
-Arbeitnehmer vom 23. Juli 1964 2). 3)
-3
-... 4)
+Den Mitarbeiterinnen und Mitarbeitern werden Kinder- und Ausbildungs- Kinder- und
+zulagen nach Massgabe der kantonalen Ausführungsvorschriften zum Ausbildungszulagen 1)
+Bundesgesetz über die Familienzulagen ausgerichtet. 2)
 § 13
 Mitarbeiterinnen und Mitarbeiter erhalten bei genügenden Leistungen Dienstaltersnach 15 und 30 Dienstjahren ein Dienstaltersgeschenk, welches wahl- geschenke
 weise in Form von 4 Wochen bezahltem Urlaub oder in Form eines
 Monatslohnes (ohne Kinderzulage) gewährt wird.
 § 14
+1
 Lassen sich Anstellungsverträge bei Angehörigen bestimmter Berufs- Arbeitsmarktgruppen auf Grund der Arbeitsmarktlage nur durch entsprechende Erhö- zulage
 hung des Lohnes neu abschliessen oder weiterführen, so kann für diese
 Berufsgruppen oder für einzelne Mitarbeiterinnen und Mitarbeiter eine
-1
+zeitlich befristete Zulage zum Positionsanteil ermöglicht werden. Es ist
+eine periodische Neubeurteilung vorzunehmen. 3)
+2
+Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt
+die Ausführungsbestimmungen.
 
-1) SAR 815.100
-2) SAR 815.111
+1) Fassung gemäss Dekret vom 23. September 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 494).
+2) Fassung gemäss Dekret vom 23. September 2008, in Kraft seit 1. Januar 2009
+
+(AGS 2008 S. 494).
+gemäss Dekret vom 20. März 2001, in Kraft seit 1. April 2001
+(AGS 2001 S. 77).
+
 3) Fassung
-
-gemäss Dekret über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 209).
-4) Aufgehoben durch Dekret über die Löhne der Lehrpersonen (Lohndekret
-Lehrpersonen, LDLP) vom 24. August 2004, in Kraft seit 1. Januar 2005
-(AGS 2004 S. 209).
 
 5
 
 165.130
-
-Lohndekret
-
-zeitlich befristete Zulage zum Positionsanteil ermöglicht werden. Es ist
-eine periodische Neubeurteilung vorzunehmen. 1)
-2
-Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt
-die Ausführungsbestimmungen.
 
 Funktionszulagen
 
 Einmalige
 Prämien
 
+Lohndekret
+
 § 15
 Für eine vorübergehende zusätzliche Funktionsbelastung, die mehrere
 Monate dauert, kann eine Zulage gewährt werden. Dauert sie mehr als ein
 Jahr, ist eine Neubeurteilung der Funktion vorzunehmen.
 § 16
-1
 Für ausserordentliche Leistungen oder spezielle Arbeiten können an einzelne Mitarbeiterinnen und Mitarbeiter sowie an Arbeitsteams einmalige
 Anerkennungsprämien ausgerichtet werden.
 2
@@ -296,6 +287,7 @@ Die Prämien können in Form von Geldzahlungen, Freizeit, Naturalien
 oder besonderen Personalentwicklungsmassnahmen gewährt werden.
 3
 Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung der einmaligen Prämien fest.
+1
 
 V. Lohnzahlung unter besonderen Umständen
 
@@ -304,7 +296,11 @@ bei Krankheit,
 Betriebs- und
 Nichtbetriebsunfall
 
-§ 17
+Lohnzahlung bei
+Krankheit und
+Unfall 1)
+
+§ 17 (Fassung gültig bis 30. Juni 2009)
 1
 Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit, Betriebsoder Nichtbetriebsunfall wird der Lohn wie folgt ausgerichtet:
 a) ab dem 1. Dienstjahr während 6 Monaten im vollen Umfang;
@@ -316,11 +312,23 @@ Taggeldversicherungen, sind dem Kanton abzutreten.
 3
 Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet,
 kann der Anspruch gekürzt werden.
+§ 17 (Fassung gültig ab 1. Juli 2009)
+Bei nachgewiesener Arbeitsunfähigkeit zufolge Krankheit und Unfall
+wird der Lohn während 6 Monaten in vollem Umfang ausgerichtet. 2)
+2
+Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten
+Taggeldversicherungen, sind dem Kanton abzutreten.
+3
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet,
+kann der Anspruch gekürzt werden.
+1
 
-1) Fassung
+1) Fassung gemäss Dekret vom 23. September 2008, in Kraft seit 1. Juli 2009
 
-gemäss Dekret vom 20. März 2001, in Kraft seit 1. April 2001
-(AGS 2001 S. 77).
+(AGS 2008 S. 494).
+2) Fassung gemäss Dekret vom 23. September 2008, in Kraft seit 1. Juli 2009
+
+(AGS 2008 S. 494).
 
 6
 
@@ -328,6 +336,15 @@ Lohndekret
 
 165.130
 
+§ 17a 1)
+1
+Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung Kranken- und
+für weitere 18 Monate im Umfang des durchschnittlichen Nettolohns der Unfalltaggeld
+letzten 12 Monate bei voller Arbeitsleistung sicher.
+2
+Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung ausgerichtet.
+3
+Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
 § 18
 1
 Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatz- Lohnzahlung
@@ -363,25 +380,33 @@ wurde, fallen an den Kanton.
 Der Regierungsrat regelt die Gewährung von bezahltem und unbezahl- Urlaub
 tem Urlaub, insbesondere im Zusammenhang mit Personalentwicklungsmassnahmen, externer Aus- und Weiterbildung, Elternschaft, ausserschulischer Jugendarbeit oder freiwilligen Leistungen im öffentlichen
 Dienst.
-2
-Er regelt Kurzurlaube wegen Sorge für Kinder, Familienfesten, Todesfällen, Wohnungswechseln, Betreuung kranker Familienangehöriger oder
-aus anderen wichtigen persönlichen Gründen.
-3
-Urlaub kann an Auflagen und Bedingungen geknüpft werden.
-§ 21
-1
-Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinter- Leistungen im
-bliebene, welche die verstorbene Person regelmässig unterstützte, der Todesfall
-Lohn bis zum Ende des 6. Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
-2
-Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner, in zweiter
-Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig
+
+1) Eingefügt durch Dekret vom 23. September 2008, in Kraft seit 1. Juli 2009
+
+(AGS 2008 S. 494).
+
 7
 
 165.130
 
 Lohndekret
 
+Er regelt Kurzurlaube wegen Sorge für Kinder, Familienfesten, Todesfällen, Wohnungswechseln, Betreuung kranker Familienangehöriger oder
+aus anderen wichtigen persönlichen Gründen.
+3
+Urlaub kann an Auflagen und Bedingungen geknüpft werden.
+2
+
+Leistungen im
+Todesfall
+
+§ 21
+1
+Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der
+Lohn bis zum Ende des 6. Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
+2
+Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner, in zweiter
+Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig
 unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen
 der Personalvorsorgeeinrichtung, bei der die verstorbene Person vor ihrem
 Ableben versichert war. 1)
@@ -391,8 +416,6 @@ VI. Besondere Personalgruppen
 Personalgruppen
 mit festem
 Grundlohn
-
-Spezialfälle
 
 § 22
 1
@@ -410,21 +433,6 @@ Der Grundlohn wird durch den Grossen Rat in Anhang II festgelegt. Bei
 positiver Gesamtbeurteilung kommt ein vom Regierungsrat bzw. vom
 Obergericht festgelegter Erfahrungsanteil dazu, welcher höchstens 20 %
 des Grundlohnes betragen kann.
-3
-Parallel zu den periodischen Überprüfungen des Gesamtgefüges nach § 5
-Abs. 6 ist auch das Gefüge der Grundlöhne der besonderen Personalgruppen zu überprüfen.
-§ 23
-1
-Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig
-sind, kann der Regierungsrat ausnahmsweise durch öffentlich-rechtlichen
-Vertrag die Höhe des Lohnes in Abweichung vom vorliegenden Dekret
-festlegen.
-2
-Diese Abweichungen sind der zuständigen Kommission des Grossen
-Rates zur Kenntnis zu bringen. Beträgt die Abweichung mehr als 10 %
-des nach dem Dekret möglichen Maximallohnes, so ist vorgängig ihre
-Stellungnahme einzuholen.
-
 1) Fassung gemäss Ziffer 3 des Dekrets über die Anpassungen der kantonalen
 
 Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit
@@ -437,6 +445,22 @@ Dekrete an das Partnerschaftsgesetz vom 14. November 2006, in Kraft seit
 Lohndekret
 
 165.130
+
+3
+Parallel zu den periodischen Überprüfungen des Gesamtgefüges nach § 5
+Abs. 6 ist auch das Gefüge der Grundlöhne der besonderen Personalgruppen zu überprüfen.
+
+§ 23
+1
+Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig Spezialfälle
+sind, kann der Regierungsrat ausnahmsweise durch öffentlich-rechtlichen
+Vertrag die Höhe des Lohnes in Abweichung vom vorliegenden Dekret
+festlegen.
+2
+Diese Abweichungen sind der zuständigen Kommission des Grossen
+Rates zur Kenntnis zu bringen. Beträgt die Abweichung mehr als 10 %
+des nach dem Dekret möglichen Maximallohnes, so ist vorgängig ihre
+Stellungnahme einzuholen.
 
 VII. Verweisungen aus anderen Erlassen
 § 24
@@ -462,25 +486,8 @@ des Lohnes
 2
 Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem
 Urlaub erfolgt die Auszahlung anteilmässig.
-§ 26
-1
-Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozial- Abzüge;
-Lohnrückbehalt
-und Vorsorgeeinrichtungen werden vom Lohn abgezogen.
-2
-Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für
-eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein Zehntel, insgesamt jedoch nicht mehr als der Lohn für
-eine Arbeitswoche zurückbehalten werden.
-§ 27
-1
-Die Mitarbeiterinnen und Mitarbeiter haben sich bei der Kantonalen Versicherungen
-Pensionskasse gegen die ökonomischen Folgen des Todes oder der Invalidität zu versichern.
-2
-Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die
-Unfallfolgen.
-3
-Die Prämien für die Nichtbetriebsunfallversicherung werden von den
-Mitarbeiterinnen und Mitarbeitern getragen. Soweit die Versicherungs1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+
+1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
 
@@ -490,7 +497,41 @@ Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
 
 Lohndekret
 
-prämien die Prämienansätze beim Aargauischen Versicherungsamt übersteigen, trägt der Kanton die Differenz.
+Abzüge;
+Lohnrückbehalt
+
+1
+
+Abzüge;
+Lohnrückbehalt
+
+1
+
+Versicherungen
+
+1
+
+§ 26 (Fassung gültig bis 30. Juni 2009)
+Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozialund Vorsorgeeinrichtungen werden vom Lohn abgezogen.
+2
+Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für
+eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein Zehntel, insgesamt jedoch nicht mehr als der Lohn für
+eine Arbeitswoche zurückbehalten werden.
+§ 26 (Fassung gültig ab 1. Juli 2009)
+Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozialund Vorsorgeeinrichtungen sowie diejenigen an die obligatorische Kranken- und Unfalltaggeldversicherung werden vom Lohn abgezogen. 1)
+2
+Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für
+eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein Zehntel, insgesamt jedoch nicht mehr als der Lohn für
+eine Arbeitswoche zurückbehalten werden.
+§ 27
+Die Mitarbeiterinnen und Mitarbeiter haben sich bei der Kantonalen
+Pensionskasse gegen die ökonomischen Folgen des Todes oder der Invalidität zu versichern.
+2
+Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die
+Unfallfolgen.
+3
+Die Prämien für die Nichtbetriebsunfallversicherung werden von den
+Mitarbeiterinnen und Mitarbeitern getragen. Soweit die Versicherungsprämien die Prämienansätze beim Aargauischen Versicherungsamt übersteigen, trägt der Kanton die Differenz.
 4
 Er versichert Pensionierte auf eigenen Antrag gegen Unfallfolgen, sofern
 sie die ganze Prämie bezahlen.
@@ -500,36 +541,14 @@ IX. Rechtsschutz
 Verwaltungsinterner
 Rechtsschutz
 
-Verwaltungsinternes
-Schlichtungsverfahren
-
-Verfahrenskosten
-
-Übergangsrecht
-
 § 28
 1
 Gegen Verfügungen in Personal- und Lohnfragen kann beim Regierungsrat bzw. bei der Verwaltungskommission des Obergerichts
 Beschwerde geführt werden. Der Regierungsrat kann die Entscheidungskompetenz durch Verordnung an die Departemente delegieren.
-2
-Gegen den Entscheid der Behörde nach Absatz 1 stehen die Mittel des
-gerichtlichen Rechtsschutzes gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1)
-zur Verfügung.
-§ 29
-1
-Vor Einreichung einer Verwaltungsbeschwerde oder einer gerichtlichen
-Klage ist die Angelegenheit zunächst der verwaltungsinternen Schlichtungskommission vorzulegen. Diese gibt eine Empfehlung ab. Innert 20
-Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle eine
-neue Verfügung zu oder teilt mit, dass sie am Entscheid festhält. In beiden
-Fällen kann die betroffene Person innert 20 Tagen Verwaltungsbeschwerde nach § 28 Abs. 1 führen oder gerichtliche Klage einreichen.
-2
-Die Schlichtungskommission besteht aus 3 Personen und 2 Ersatzpersonen. Sie wird vom Regierungsrat im Einvernehmen mit dem Obergericht und nach Anhörung der Personalverbände gewählt. Der Regierungsrat regelt das Verfahren.
-§ 30
-Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes.
-§ 31
-Die Bestimmungen der §§ 28, 29 und 30 gelten als Übergangsrecht. Sie
-fallen mit dem Inkrafttreten des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz) dahin.
-1) SAR 271.100
+
+1) Fassung gemäss Dekret vom 23. September 2008, in Kraft seit 1. Juli 2009
+
+(AGS 2008 S. 494).
 
 10
 
@@ -537,12 +556,46 @@ Lohndekret
 
 165.130
 
+2
+Gegen den Entscheid der Behörde nach Absatz 1 stehen die Mittel des
+gerichtlichen Rechtsschutzes gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 1)
+zur Verfügung.
+
+§ 29
+1
+Vor Einreichung einer Verwaltungsbeschwerde oder einer gerichtlichen VerwaltungsKlage ist die Angelegenheit zunächst der verwaltungsinternen Schlich- internes
+Schlichtungstungskommission vorzulegen. Diese gibt eine Empfehlung ab. Innert 20 verfahren
+Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle eine
+neue Verfügung zu oder teilt mit, dass sie am Entscheid festhält. In beiden
+Fällen kann die betroffene Person innert 20 Tagen Verwaltungsbeschwerde nach § 28 Abs. 1 führen oder gerichtliche Klage einreichen.
+2
+Die Schlichtungskommission besteht aus 3 Personen und 2 Ersatzpersonen. Sie wird vom Regierungsrat im Einvernehmen mit dem Obergericht und nach Anhörung der Personalverbände gewählt. Der Regierungsrat regelt das Verfahren.
+§ 30
+Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestim- Verfahrenskosten
+mungen des Verwaltungsrechtspflegegesetzes.
+§ 31
+Die Bestimmungen der §§ 28, 29 und 30 gelten als Übergangsrecht. Sie Übergangsrecht
+fallen mit dem Inkrafttreten des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz) dahin.
+
 X. Änderung von Erlassen
 § 32
 Das Dekret über das Dienstverhältnis und die Besoldung der Lehrer an Änderung
 Lehreröffentlichen Schulen (Lehrerbesoldungsdekret I) vom 24. November des
 besoldungsdekrets I
-1971 1) wird wie folgt geändert:
+1971 2) wird wie folgt geändert:
+
+1) SAR 271.100
+2) AGS Bd. 7 S. 743; Bd. 8 S. 567; Bd. 9 S. 647; Bd. 11 S. 147, 181; Bd. 12 S.
+
+129; Bd. 13 S. 93, 273, 371, 637; Bd. 14 S. 14, 58, 155, 289, 459; 1995 S. 215;
+1996 S. 398; 1997 S. 76, 179, 295; 1998 S. 121, 262 (SAR 411.110)
+
+11
+
+165.130
+
+Lohndekret
+
 § 21bis Höhe der Dienstalterszulage (neu)
 1
 Die für die Lehrkräfte zur Verfügung stehende Besoldungssumme
@@ -559,75 +612,33 @@ insoweit sistiert, als darin Aussagen über die Höhe der Dienstalterszulagen (A
 Sistiert.
 
 XI. Schluss- und Übergangsbestimmungen
-§ 33
-Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am Publikation und
+
+Publikation und
 Inkrafttreten
+
+Aufhebung und
+Weitergeltung
+bisherigen Rechts
+
+§ 33
+Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am
 1. Januar 2000 in Kraft.
 § 34
 1
-Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Aufhebung und
-Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungs- Weitergeltung
-bisherigen Rechts
-dekret) vom 24. November 1971 2) aufgehoben.
-
-1) AGS Bd. 7 S. 743; Bd. 8 S. 567; Bd. 9 S. 647; Bd. 11 S. 147, 181; Bd. 12 S.
-
-129; Bd. 13 S. 93, 273, 371, 637; Bd. 14 S. 14, 58, 155, 289, 459; 1995 S. 215;
-1996 S. 398; 1997 S. 76, 179, 295; 1998 S. 121, 262 (SAR 411.110)
-2) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
-Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
-
-11
-
-165.130
-
-Lohndekret
-
+Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das
+Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
+2
 Auf den 1. Mai 2000 werden § 30 des Dekrets über das Dienstverhältnis
-und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) sowie sämtliche Bestimmungen in kantonalen Besoldungserlassen, welche die Ausrichtung einer ordentlichen Dienstalterszulage vorsehen, unter Vorbehalt von § 32 aufgehoben.
+und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) sowie sämtliche Bestimmungen in kantonalen Besoldungserlassen, welche die Ausrichtung einer ordentlichen Dienstalterszulage vorsehen, unter Vorbehalt von § 32 aufgehoben.
 3
 Auf den 1. April 2001 werden aufgehoben:
 a) die §§ 18, 19, 21–26, 28, 29, 31–33, 35–39, 41 und 42 sowie die
-Anhänge 1–3 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
-1971 2);
-b) das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft vom 17. Januar 1989 3);
-c) das Dekret über die Besoldung des Polizeikorps vom 24. November
-1971 4).
-4
-Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis
-und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 5) aufgehoben.
-5
-Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das
-Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 6) aufgehoben.
-2
-
-Übergangsrecht
-
-§ 35
-1
-Die Löhne, Lohnfortzahlungen und Lohnzulagen werden bis zum 31.
-März 2001 nach Massgabe des bisherigen, am 31. Dezember 1999
-geltenden Rechts, unter Vorbehalt von § 34 Abs. 2 (ordentliche Dienstalterszulagen), bemessen.
-2
-Sämtliche Besoldungserhöhungen der Mitarbeiterinnen und Mitarbeiter
-des Kantons sowie der Lehrpersonen, welche am 1. Januar 2000 auf
-Grund einer ordentlichen Dienstalterszulage erfolgen, entfallen auf den
-1. Mai 2000.
+Anhänge 1–3 des Dekrets über das Dienstverhältnis und die Besol-
 
 1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
 2) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
-
-Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
-3) AGS Bd. 13 S. 7; Bd. 14 S. 13, 719; 1997 S. 74 (SAR 162.520)
-4) AGS Bd. 7 S. 759; Bd. 9 S. 651; Bd. 11 S. 179; Bd. 12 S. 133; Bd. 13 S. 365;
-
-Bd. 14 S. 14, 459; 1995 S. 215 (SAR 531.150)
-5) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
-
-Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
-6) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
 
 Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
 
@@ -637,6 +648,27 @@ Lohndekret
 
 165.130
 
+dung der Staatsbeamten (Besoldungsdekret) vom 24. November
+1971 1);
+b) das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft vom 17. Januar 1989 2);
+c) das Dekret über die Besoldung des Polizeikorps vom 24. November
+1971 3).
+4
+Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis
+und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 4) aufgehoben.
+5
+Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das
+Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 5) aufgehoben.
+§ 35
+1
+Die Löhne, Lohnfortzahlungen und Lohnzulagen werden bis zum 31. Übergangsrecht
+März 2001 nach Massgabe des bisherigen, am 31. Dezember 1999
+geltenden Rechts, unter Vorbehalt von § 34 Abs. 2 (ordentliche Dienstalterszulagen), bemessen.
+2
+Sämtliche Besoldungserhöhungen der Mitarbeiterinnen und Mitarbeiter
+des Kantons sowie der Lehrpersonen, welche am 1. Januar 2000 auf
+Grund einer ordentlichen Dienstalterszulage erfolgen, entfallen auf den
+1. Mai 2000.
 3
 Den Mitarbeiterinnen und Mitarbeitern ist ihr ab 1. April 2001 geltender
 Lohn bis spätestens Dezember 2000 mitzuteilen.
@@ -644,11 +676,24 @@ Lohn bis spätestens Dezember 2000 mitzuteilen.
 Der Grosse Rat regelt mit den Überführungsbestimmungen in Anhang
 III die Staffelung der Einführung des neuen Lohnsystems sowie die Höhe
 und maximale Dauer von allfälligen Übergangszahlungen (Differenzzahlungen).
-
 § 36
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
 Vollzug
+
+1) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+
+Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
+2) AGS Bd. 13 S. 7; Bd. 14 S. 13, 719; 1997 S. 74 (SAR 162.520)
+3) AGS Bd. 7 S. 759; Bd. 9 S. 651; Bd. 11 S. 179; Bd. 12 S. 133; Bd. 13 S. 365;
+
+Bd. 14 S. 14, 459; 1995 S. 215 (SAR 531.150)
+4) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+
+Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
+5) AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353;
+
+Bd. 14 S. 14, 153, 459; 1995 S. 215; 1997 S. 71, 297 (SAR 161.110)
 
 13
 
