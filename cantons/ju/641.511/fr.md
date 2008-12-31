@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.511"
 title: "Décret concernant la taxation en matière d'impôts directs de l'Etat et des communes"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/45959/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/45960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8587"
 format: "pdf"
 ---
@@ -102,9 +102,8 @@ Délégation des
 compétences
 
 Art. 7 1 Le règlement communal peut déléguer :
-a) l'établissement des préavis relatifs aux déclarations d'impôt, aux remises
-d'impôt et aux privilèges fiscaux, à une commission locale d'au moins
-cinq membres;
+a)6) l'établissement des préavis relatifs aux déclarations d'impôt et aux
+remises d'impôt, à une commission locale d'au moins cinq membres;
 b) les autres travaux tels que la tenue des registres, la perception des
 impôts ou la revendication de la part d'impôt communal auprès de la
 commune de taxation à d'autres organes communaux (bureaux des
@@ -113,8 +112,8 @@ impôts, teneurs des registres d'impôts, etc.).4)
 
 Avec l'accord du Département des Finances, les communes d'une certaine
 importance peuvent déléguer au bureau communal des impôts
-l'établissement de préavis portant sur la déclaration d'impôt, sur une
-demande de remise d'impôt et sur une demande de privilège fiscal.4)
+l'établissement des préavis portant sur la déclaration d'impôt et sur une
+demande de remise d'impôt.4)6)
 
 2
 
@@ -420,6 +419,8 @@ Le secrétaire : Jean-Claude Montavon
 
 5)
 
+6)
+
 RSJU 641.11
 Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
@@ -429,5 +430,7 @@ Nouvelle teneur selon le ch. I du décret du 6 décembre 2000, en vigueur depuis
 janvier 2001
 Nouvelle teneur selon le ch. I du décret du 25 janvier 2006, en vigueur depuis le 1er
 janvier 2006
+Nouvelle teneur selon le ch. I du décret du 25 mars 2009, en vigueur depuis le 1er
+janvier 2009
 
 8
