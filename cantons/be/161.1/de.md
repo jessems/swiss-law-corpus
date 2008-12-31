@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123950/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -195,7 +195,7 @@ Handelsgericht und der Rekurskommission für fürsorgerische Freiheitsentziehung
 
 2. strafrechtliche Abteilung, bestehend aus der nötigen Zahl von Strafkammern, dem Kassationshof,
 der Anklagekammer und dem Wirtschaftsstrafgericht,
-3. Aufsichtskammer (Art. 18).
+3. Aufsichtskammer (Art. 18 und 18a). [Fassung vom 10. 4. 2008]
 Art. 12
 Plena der Abteilungen
 1 Die Mitglieder des Obergerichts in den beiden Abteilungen (Art. 11 Abs. 1 Ziff. 1 und 2) bilden das
@@ -269,6 +269,14 @@ Wegen widerrechtlicher Amtshandlungen oder Unterlassungen einzelner Mitglieder d
 anderer Gerichtspersonen kann bei der Aufsichtskammer des Obergerichts Beschwerde geführt werden.
 Die Artikel 327 bis 333 des Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1](StrV) gelten
 sinngemäss.
+Art. 18a [Eingefügt am 10. 4. 2008]
+Beschwerde in Angelegenheiten der Justizverwaltung
+1 Die Aufsichtskammer beurteilt Beschwerden gegen Verfügungen des Verwaltungsgerichts in
+
+Angelegenheiten der Justizverwaltung.
+2 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+
+Verwaltungsrechtspflege (VRPG) [BSG 155.21].
 Art. 19
 Aufsicht, Berichterstattung
 1 Die Geschäftsführung des Obergerichts steht unter der Aufsicht des Grossen Rates.
@@ -303,6 +311,7 @@ X:
 Thun (Gerichtssitz Thun)
 
 XI: Interlaken, Oberhasli (Gerichtssitz Interlaken)
+
 XII: Frutigen, Niedersimmental (Gerichtssitz Wimmis)
 XIII: Obersimmental, Saanen (Gerichtssitz Saanen).
 Art. 21
@@ -310,7 +319,6 @@ Bestand
 1 In jedem Gerichtskreis besteht ein Kreisgericht, das sich aus je mindestens vier Mitgliedern und vier
 
 Ersatzmitgliedern zusammensetzt. Die genaue Anzahl bestimmt ein Dekret des Grossen Rates.
-
 2 Den Vorsitz führt eine Gerichtspräsidentin oder ein Gerichtspräsident. Aus seiner Mitte bestimmt das
 
 Gericht die Vizepräsidentin oder den Vizepräsidenten.
@@ -360,6 +368,7 @@ Kirchendirektion ernannt. Der Regierungsrat regelt deren Zuteilung in einer Vero
 Ausbildung verfügen. Diese soll in der Regel zur Eintragung in ein kantonales Anwaltsregister oder in das
 Notariatsregister des Kantons Bern berechtigen. [Fassung vom 28. 3. 2006]
 Art. 28
+
 c Stellvertretung
 1 Ist die Gerichtsschreiberin oder der Gerichtsschreiber verhindert, bezeichnet die Gerichtspräsidentin
 
@@ -369,7 +378,6 @@ oder der Gerichtspräsident zur Stellvertretung eine Person, die die Ernennungsv
 
 eine Stellvertreterin oder einen Stellvertreter aus der Zahl der übrigen Gerichtsschreiberinnen und
 Gerichtsschreiber oder der als solche wählbaren Personen.
-
 3 Die Verfahrensleitung kann Kanzleipersonal mit der Protokollführung beauftragen.
 
 Art. 29
@@ -420,13 +428,13 @@ wählbare Person ganz oder für bestimmte Amtshandlungen mit der Stellvertretung
 
 Obergericht einen Teil der Amtsgeschäfte einer Präsidentin oder einem Präsidenten eines andern
 Gerichtskreises oder einer in dieses Amt wählbaren Person übertragen.
+
 Art. 33
 Gerichtstage
 1 Die Gerichtspräsidentinnen und die Gerichtspräsidenten sind verpflichtet, so oft Sitzung zu halten, als es
 
 die rasche Erledigung der Geschäfte erfordert. Die Gerichtstermine dürfen auch ausserhalb des
 Gerichtssitzes durchgeführt werden.
-
 2 Die Gerichtspräsidentinnen und die Gerichtspräsidenten haben in dringenden Fällen die Amtspflichten
 
 auch ausserhalb der ordentlichen Arbeitszeit zu erfüllen.
@@ -481,13 +489,13 @@ Untersuchungsregion wird durch ein Dekret des Grossen Rates bestimmt. [Fassung v
 2 Die Obliegenheiten und Verrichtungen werden für jede Region durch Reglement des Obergerichts
 
 aufgeteilt und den einzelnen Untersuchungsrichterinnen oder Untersuchungsrichtern nach Anhörung
+
 zugewiesen.
 Art. 39
 Kantonales Untersuchungsrichteramt
 1 Für das ganze Kantonsgebiet besteht mit Sitz in Bern ein Untersuchungsrichteramt für die Wirtschafts-
 
 und Drogenkriminalität und für das organisierte Verbrechen. Es bearbeitet die bedeutenden Fälle aus
-
 diesem Bereich. Dem Amt ist ein Revisorat beigegeben.
 2 Die Anzahl der Stellen für die Untersuchungsrichterinnen und Untersuchungsrichter sowie für die
 
@@ -537,12 +545,12 @@ Gerichtsschreiberinnen oder Gerichtsschreiber. Näheres ordnet ein Reglement des
 Art. 43
 Berichterstattung
 Die Geschäftsleitungen der regionalen Untersuchungsrichterämter sowie des kantonalen
+
 Untersuchungsrichteramtes haben auf Ende jedes Jahres dem Obergericht über die Amtsführung Bericht
 zu erstatten.
 6. Jugendgerichte
 Art. 44
 Jugendgerichtskreise
-
 Zur Verwaltung der Jugendrechtspflege durch die Jugendgerichte wird der Kanton durch Dekret des
 Grossen Rates in Jugendgerichtskreise eingeteilt.
 Art. 45
@@ -589,6 +597,7 @@ Spruchbehörden
 1 Die Jugendgerichte üben die Rechtspflege in den Jugendgerichtskreisen aus durch
 
 1. die Jugendgerichtspräsidentinnen und -präsidenten,
+
 2. das Kollegialgericht als
 a
 
@@ -602,7 +611,6 @@ Mitglied des örtlich zuständigen Kreisgerichts (Art. 372 StGB [SR 311.0]) erg�
 Dreierkammer.
 
 2 Für die Beschlussfassung in den Kammern ist die Anwesenheit sämtlicher Mitglieder notwendig.
-
 3 Das Jugendrechtspflegegesetz bestimmt, welche Befugnisse der Jugendgerichtsschreiberin oder dem
 
 Jugendgerichtsschreiber [Fassung vom 27. 1. 1998] übertragen werden können.
@@ -658,7 +666,6 @@ Ausserordentliche Stellvertretung
 1 Kann ein kaufmännisches Gerichtsmitglied nicht sofort durch ein anderes ersetzt werden, ist das
 
 Präsidium berechtigt, für die betreffende Sitzung ein Ersatzmitglied aus den übrigen Stimmberechtigten
-
 des Kantons beizuziehen.
 2 Mehr als ein Ersatzmitglied darf nicht beigezogen werden.
 
@@ -708,6 +715,7 @@ Art. 59
 Ausführungsbestimmungen
 Der Grosse Rat regelt durch Dekret das Nähere über die Organisation und das Verfahren.
 8. Arbeitsgerichte
+
 Art. 60
 Grundsatz, Streitwert
 1 Zur Erledigung von Streitigkeiten zwischen Arbeitgeberinnen oder Arbeitgebern und Arbeitnehmerinnen
@@ -716,7 +724,6 @@ oder Arbeitnehmern aus dem Arbeitsverhältnis können Arbeitsgerichte eingesetzt
 2 Die Arbeitsgerichte entscheiden endgültig über arbeitsrechtliche Streitigkeiten bis zu einem in der
 
 Zivilprozessordnung festzusetzenden Streitwert.
-
 Art. 61
 Zuständigkeit
 Zuständig ist das Arbeitsgericht der Gemeinde oder des Arbeitsgerichtsbezirks (Art. 63 Abs. 2), wo die
@@ -766,6 +773,7 @@ welche zur Ablehnung einer Gemeindebeamtung berechtigen.
 
 Arbeitsgerichtskreis vereinigt sind, eine Delegation der betreffenden Gemeinderäte. Gegen diesen
 Beschluss kann nach den Bestimmungen der Gemeindegesetzgebung Beschwerde geführt werden.
+
 Art. 67
 Spruchbehörde
 1 Zur Verhandlung und Beurteilung von Streitigkeiten besteht das Arbeitsgericht aus der Präsidentin oder
@@ -826,6 +834,7 @@ Bestand
 
 1. einer Präsidentin oder einem Präsidenten,
 2. zwei Beisitzerinnen oder Beisitzern,
+
 3. einer Sekretärin oder einem Sekretär.
 2 Für die Präsidentin oder den Präsidenten sowie die Sekretärin oder den Sekretär werden je eine
 
@@ -834,7 +843,6 @@ Stellvertreterin oder ein Stellvertreter und für die Beisitzerinnen oder Beisit
 
 Art. 73
 Wahl
-
 1 Die Mitglieder des Mietamtes werden durch den Gemeinderat gewählt. Bei einer Vereinigung mehrerer
 
 Gemeinden ist Wahlbehörde eine Delegation der Gemeinderäte, die sich im Verhältnis der Einwohnerzahl
@@ -887,6 +895,7 @@ Kostenteilung beschliessen.
 
 Kurse, die zur Aus- und Weiterbildung der Mietamtsmitglieder von den Vermieter- und Mieterverbänden
 oder den entsprechenden Dachorganisationen organisiert werden.
+
 Art. 79
 Ausführungsbestimmungen, Aufsicht
 1 Der Grosse Rat regelt durch Dekret das Nähere über die Organisation, das Verfahren und die Aufsicht
@@ -895,7 +904,6 @@ hinsichtlich der rechtspflegenden sowie der übrigen Tätigkeit der Mietämter.
 2 Die Gemeinden, welche Mietämter schaffen, haben ein Organisationsreglement zu erlassen.
 
 II. Staatsanwaltschaft
-
 Art. 80
 Allgemeine Aufgabe
 1 In der Rechtspflege nimmt die Staatsanwaltschaft die ihr gemäss Gesetz zustehenden Aufgaben wahr.
@@ -945,6 +953,7 @@ Veränderung des Beschäftigungsgrades
 während der Amtsdauer mit dem Einverständnis der Stelleninhaberin oder des Stelleninhabers möglich
 und bedürfen der Zustimmung des Obergerichts. Die Justiz-, Gemeinde- und Kirchendirektion ist
 vorgängig anzuhören.
+
 2 Veränderungen des Beschäftigungsgrades der übrigen der Staatsanwaltschaft zugehörigen Personen
 
 sind während der Amtsdauer mit dem Einverständnis der Stelleninhaberinnen und Stelleninhaber im
@@ -954,7 +963,6 @@ Jugendstaatsanwälten ist die Zustimmung des Obergerichts erforderlich. Die Just
 Kirchendirektion ist vorgängig anzuhören.
 Art. 82
 Wahl
-
 1 Der Grosse Rat wählt die Generalprokuratorin oder den Generalprokurator. Das Obergericht kann eine
 
 oder mehrere Personen zur Wahl vorschlagen. Der Regierungsrat kann diesen Vorschlag ergänzen.
@@ -1004,6 +1012,7 @@ Stellvertretung a ordentliche
 vertreten sich gegenseitig. Sind alle verhindert, bezeichnet die Generalprokuratorin oder der
 Generalprokurator eine Stellvertretung aus dem Kreis der Prokuratorinnen oder Prokuratoren für die
 Region oder für das ganze Kantonsgebiet.
+
 2 Die Prokuratorinnen oder Prokuratoren für die Region und für das ganze Kantonsgebiet vertreten sich
 
 gegenseitig. Die Stellvertretung wird im einzelnen Fall durch die Generalprokuratur geordnet.
@@ -1013,7 +1022,6 @@ Bei dauernder Überlastung oder aus anderen wichtigen Gründen kann das Obergeri
 Generalprokuratur eine in dieses Amt wählbare Person als ausserordentliche Prokuratorin oder
 ausserordentlichen Prokurator einsetzen.
 Art. 89
-
 Andere Aufgaben
 1 Die Prokuratorinnen oder Prokuratoren für die Region überwachen die in Artikel 26 Ziffern 1 bis 3 des
 
@@ -1061,6 +1069,7 @@ Jugendrechtspflegegesetz bestimmt.
 Art. 95
 b Stellvertretung
 Im Verhinderungsfall regelt die zuständige Strafkammer die Stellvertretung. Sie ist befugt, eine in dieses
+
 Amt wählbare Person als ausserordentliche Jugendstaatsanwältin oder ausserordentlichen
 Jugendstaatsanwalt einzusetzen.
 Art. 96
@@ -1069,7 +1078,6 @@ Die Jugendstaatsanwältinnen und -anwälte erstatten auf Ende jedes Jahres dem O
 Justiz-, Gemeinde- und Kirchendirektion Bericht über den Stand der Jugendrechtspflege.
 III. Gerichtsberichterstattung
 Art. 97
-
 Grundsatz
 Berichterstattungen über Gerichtsverhandlungen durch die Medien müssen wahrheitsgemäss und
 sachlich sein und dürfen niemanden unnötig blossstellen.
@@ -1109,6 +1117,7 @@ b Staatsanwaltschaft
 Stellvertreter im Kanton,
 2. die Prokuratorinnen und Prokuratoren für die Region in ihrer Region,
 3. die Prokuratorinnen und Prokuratoren für das ganze Kantonsgebiet im Kanton,
+
 4. die Jugendstaatsanwältinnen und -anwälte in ihrer Sprachregion.
 2 Die Anklagekammer im Fall von Absatz 1 Ziffer 2 beziehungsweise die zuständige Strafkammer im Fall
 
@@ -1118,7 +1127,6 @@ Art. 103
 Verbot des Berichtens
 Sämtlichen Gerichtsbehörden ist die Besprechung der Streitfragen mit den Parteien ausserhalb des
 Verfahrens untersagt.
-
 Art. 104
 Nebenbeschäftigungen und öffentliche Ämter
 1 Die vollzeitlich und teilzeitlich tätigen Richterinnen und Richter des Obergerichts dürfen
@@ -1167,6 +1175,7 @@ Personal, Lokalitäten, Hilfsmittel
 Der Kanton stellt den Gerichtsbehörden und der Staatsanwaltschaft das erforderliche Personal sowie die
 nötigen Lokalitäten, Einrichtungen und Hilfsmittel zur Verfügung. Der Grosse Rat regelt das Nähere durch
 ein Dekret.
+
 Art. 109
 Entschädigung der nebenberuflichen Gerichtspersonen
 Nebenberuflich tätige Gerichtspersonen haben für ihre richterliche Arbeit Anspruch auf eine
@@ -1174,7 +1183,6 @@ Entschädigung durch den Kanton. Der Regierungsrat regelt das Nähere durch eine
 V. Übergangs- und Schlussbestimmungen
 Art. 110
 Übergangsbestimmung
-
 1 Anlässlich der Inkraftsetzung der neuen Bestimmungen über die Wahl der Regierungsstatthalterinnen
 
 und Regierungsstatthalter, der Gerichtspräsidentinnen und Gerichtspräsidenten, der Kreisrichterinnen und
@@ -1218,6 +1226,7 @@ Betreibungs- und Konkursamtes im Amtsbezirk Fraubrunnen (BSG 152.372.111),
 Richteramtes im Amtsbezirk Laufen (BSG 152.372.51),
 10. Dekret vom 22. Februar 1956 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Nidau (BSG 152.372.91),
+
 11. Dekret vom 15. Februar 1966 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Niedersimmental (BSG 152.373.01),
 12. Dekret vom 17. Mai 1960 betreffend die Organisation des Regierungsstatthalter- und
@@ -1226,7 +1235,6 @@ Richteramtes im Amtsbezirk Seftigen (BSG 152.373.61),
 Richteramtes im Amtsbezirk Signau (BSG 152.373.71),
 14. Dekret vom 5. März 1951 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Trachselwald (BSG 152.373.91),
-
 15. Dekret vom 16. November 1949 betreffend die Organisation des Regierungsstatthalter- und
 Richteramtes im Amtsbezirk Wangen (BSG 152.374.01),
 16. Dekret vom 3. Mai 1983 betreffend die Organisation der Gerichtsschreiberei und des
@@ -1268,6 +1276,7 @@ Fraubrunnen (BSG 165.221),
 Amtsbezirk Fraubrunnen (BSG 165.221.1),
 36. Dekret vom 15. Mai 1951 über die Organisation der Gerichtsbehörden im Amtsbezirk Interlaken
 (BSG 165.231),
+
 37. Reglement vom 29. August 1951 über die Verrichtungen der Gerichtspräsidenten im Amtsbezirk
 Interlaken (BSG 165.231.1),
 38. Dekret vom 10. Februar 1958 über die Organisation der Gerichtsbehörden im Amtsbezirk
@@ -1276,7 +1285,6 @@ Konolfingen (BSG 165.241),
 Konolfingen (BSG 165.241.1),
 40. Dekret vom 4. September 1956 über die Organisation der Gerichtsbehörden im Amtsbezirk
 Münster (BSG 165.271),
-
 41. Règlement du 1erjuin 1961 sur les attributions des présidents du tribunal du district de Moutier
 (BSG 165.271.1),
 42. Dekret vom 9. November 1971 über die Organisation der Gerichtsbehörden im Amtsbezirk Nidau
@@ -1319,6 +1327,7 @@ Schweizerischen Obligationenrechtes vom 4. Oktober 1991 (Änderung des Aktienrec
 an die EMRK (BSG 271.14),
 60. Beschluss des Regierungsrates vom 28. Januar 1947 betreffend Ermächtigung der
 Gerichtsschreiber zum Inkasso von Gerichtskosten (BSG 278.32),
+
 61. Dekret vom 20. November 1969 betreffend die Organisation der Gerichtsschreiberei und des
 Betreibungs- und Konkursamtes im Amtsbezirk Nidau (BSG 282.222.9),
 62. Dekret vom 8. September 1936 betreffend die Betreibungsgehilfen (BSG 282.31),
@@ -1328,7 +1337,6 @@ Betreibungs- und Konkursamtes im Amtsbezirk Nidau (BSG 282.222.9),
 Konkursamtes des Amtsbezirkes Bern (BSG 282.813.1),
 65. Beschluss der Justizdirektion vom 8. August 1974 über die Organisation der Betreibungs- und
 Konkursämter der Amtsbezirke Bern, Biel, Burgdorf und Thun (BSG 282.813.2).
-
 Art. 113
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1369,6 +1377,9 @@ Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
 22.11.2005 G
+
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
