@@ -5,151 +5,90 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur l'huile de chauffage extra-légère d'une teneur en soufre supérieure à 0,1 pour cent (OHEL)"
 short: "OHEL"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2993_2993_2993-20040101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2993_2993_2993/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2993_2993_2993-20090101-fr-xml-1.xml"
+format: "akn"
 ---
 
 814.019
-Ordonnance
-sur la taxe d’incitation sur l’huile de chauffage
-«extra-légère» d’une teneur en soufre supérieure à 0,1 %
+
+Ordonnance<br>sur la taxe d’incitation sur l’huile de chauffage «extra‑légère» d’une teneur en soufre supérieure à 0,1 %
+
 (OHEL)
-du 12 novembre 1997 (Etat le 25 novembre 2003)
+
+du 12 novembre 1997 (Etat le 1<sup>er</sup> janvier 2009)
 
 Le Conseil fédéral suisse,
-vu les art. 35b et 35c de la loi fédérale du 7 octobre 1983 sur la protection de
-l’environnement (LPE)1,
+
+vu les art. 35*b* et 35*c* de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE)[^1],
+
 arrête:
-Art. 1
 
-Principe
+###### Art. 1 Principe
 
-1 Quiconque importe, fabrique ou extrait sur le territoire suisse de l’huile de chauf-
+<sup>1</sup> Quiconque importe, fabrique ou extrait sur le territoire suisse de l’huile de chauffage «extra-légère» (HEL) d’une teneur en soufre supérieure à 0,1 % (% masse) acquitte à la Confédération une taxe d’incitation.
 
-fage «extra-légère» (HEL) d’une teneur en soufre supérieure à 0,1 % (% masse) acquitte à la Confédération une taxe d’incitation.
-2 Les dispositions de la loi du 21 juin 1996 sur l’imposition des huiles minérales
+<sup>2</sup> Les dispositions de la loi du 21 juin 1996 sur l’imposition des huiles minérales (Limpmin)[^2] et les dispositions d’exécution qui concernent la perception et le remboursement de l’impôt ainsi que le déroulement de la procédure s’appliquent par analogie à la taxe d’incitation sur l’HEL.
 
-(Limpmin)2 et les dispositions d’exécution qui concernent la perception et le remboursement de l’impôt ainsi que le déroulement de la procédure s’appliquent par
-analogie à la taxe d’incitation sur l’HEL.
-3 L’HEL d’une teneur en soufre supérieure à 0,1 % (% masse) ne peut être mélangée
+<sup>3</sup> L’HEL d’une teneur en soufre supérieure à 0,1 % (% masse) ne peut être mélangée à des huiles de chauffage d’autres qualités qu’après la naissance de la créance fiscale (art. 4, al. 1, Limpmin) ou lorsque la taxe d’incitation a été payée.
 
-à des huiles de chauffage d’autres qualités qu’après la naissance de la créance fiscale
-(art. 4, al. 1, Limpmin) ou lorsque la taxe d’incitation a été payée.
-Art. 2
+###### Art. 2 Exécution
 
-Exécution
+<sup>1</sup> L’Administration fédérale des douanes exécute la présente ordonnance, à l’exception des dispositions concernant la répartition du produit de la taxe. L’Administration des douanes prélève 2,5 % des recettes totales (produit brut) à titre de dédommagement pour son travail.[^3]
 
-1 L’Administration
+<sup>2</sup> L’Office fédéral de l’environnement[^4] (office) exécute les dispositions concernant la répartition du produit de la taxe. Il examine l’effet de la taxe sur la qualité de l’air et publie régulièrement les résultats obtenus.
 
-fédérale des douanes exécute la présente ordonnance, à
-l’exception des dispositions concernant la répartition du produit de la taxe.
-L’Administration des douanes prélève 2,5 % des recettes totales (produit brut) à titre
-de dédommagement pour son travail.3
+###### Art. 3 Taux de la taxe
 
-2 L’Office fédéral de l’environnement, des forêts et du paysage (office) exécute les
+Le taux de la taxe est fixé à 12 francs par 1000 kg d’HEL d’une teneur en soufre supérieure à 0,1 % (% masse). Ce tarif correspond à 10,14 francs pour 1000 litres à 15° C.
 
-dispositions concernant la répartition du produit de la taxe. Il examine l’effet de la
-taxe sur la qualité de l’air et publie régulièrement les résultats obtenus.
+###### Art. 3a[^5] Méthode de mesure
 
-RO 1997 2993
-1
-RS 814.01
-2
-RS 641.61
-3
-Phrase introduite par le ch. I de l'O du 15 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4063).
+<sup>1</sup> Le prélèvement d’échantillons est régi par les dispositions de la législation douanière.
 
-1
+<sup>2</sup> La teneur en soufre est déterminée selon la méthode d’analyse ASTM D 5453:2000[^6].
 
-814.019
-Art. 3
+<sup>3</sup> Les résultats de mesure sont évalués selon les critères définis à l’art. 9 de la norme ISO 4259:1992[^7].
 
-Protection de l’équilibre écologique
+###### Art. 4[^8] Répartition du produit de la taxe
 
-Taux de la taxe
+<sup>1</sup> Les assureurs redistribuent le produit de la taxe à la population sur mandat et sous surveillance de l’office. Le produit de la taxe est redistribué chaque année comme produit annuel correspondant aux recettes au 31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de redistribution).
 
-Le taux de la taxe est fixé à 12 francs par 1000 kg d’HEL d’une teneur en soufre
-supérieure à 0,1 % (% masse). Ce tarif correspond à 10,14 francs pour 1000 litres à
-15° C.
-Art. 3a4
+<sup>2</sup>
 
-Méthode de mesure
+On entend par assureurs:
 
-1 Le prélèvement d’échantillons est régi par les dispositions de la législation doua-
+- a. les assureurs qui pratiquent l’assurance-maladie obligatoire au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^9];
+- b. l’assurance militaire au sens de la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^10].
 
-nière.
-2 La
+<sup>3</sup> Les assureurs redistribuent le produit annuel en le déduisant de la prime des assurés exigible durant l’année de redistribution. Ils en informent les assurés en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution.
 
-teneur en soufre est déterminée selon la méthode d’analyse ASTM D
-5453:20005.
+<sup>4</sup>
 
-3 Les résultats de mesure sont évalués selon les critères définis à l’art. 9 de la norme
-ISO 4259:19926.
+Ils redistribuent le produit annuel de manière égale entre toutes les personnes qui, le 1<sup>er</sup> janvier de l’année de redistribution:
 
-Art. 47
+- a. sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2, LAM, et
+- b. sont domiciliées ou résident habituellement en Suisse.
 
-Répartition du produit de la taxe
+<sup>5</sup> Ils informent l’Office fédéral de la santé publique, avant le 20 mars de l’année de redistribution, du nombre de personnes remplissant les conditions fixées à l’al. 4.
 
-1 Les assureurs pratiquant l’assurance-maladie obligatoire selon la loi fédérale du
+<sup>6</sup> Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le 30 avril de l’année de redistribution.
 
-18 mars 1994 sur l’assurance-maladie (LAMal)8 redistribuent le produit de la taxe à
-la population sur mandat et sous surveillance de l’office. Le produit de la taxe est
-redistribué chaque année comme produit annuel correspondant aux recettes au
-31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de redistribution). Pour les années 1998 à 2001, elle a lieu en 2003.
-2 Les assureurs redistribuent le produit annuel en le déduisant de la prime des assu-
+<sup>7</sup> Les assureurs sont indemnisés de leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part du produit de la taxe.
 
-rés. Ils en informent les assurés en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution. Ils redistribuent le produit
-annuel de manière égale entre toutes les personnes qui, le 1er janvier de l’année de
-redistribution:
-a.
+###### Art. 5 Entrée en vigueur et première perception de la taxe d’incitation
 
-sont tenues de s’assurer conformément à la LAMal, et
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-b.
+<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> juillet 1998.
 
-sont domiciliées ou résident habituellement en Suisse.
-
-3 Les assureurs informent l’Office fédéral des assurances sociales du nombre de per-
-
-sonnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de redistribution.
-4 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
-
-30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part
-du produit de la taxe.
-
-4
-5
-6
-7
-8
-
-2
-
-Introduit par le ch. I de l'O du 15 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4063).
-Commande: Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour.
-Commande: Association Suisse de Normalisation, Bürglistrasse 29, 8400 Winterthour.
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3119).
-RS 832.10
-
-Taxe d'incitation sur l'huile de chauffage «extra-légère»
-
-Art. 5
-
-814.019
-
-Entrée en vigueur et première perception de la taxe d’incitation
-
-1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er juillet 1998.
-
-3
-
-814.019
-
-4
-
-Protection de l’équilibre écologique
+[^1]: RS 814.01
+[^2]: RS 641.61
+[^3]: Phrase introduite par le ch. I de l’O du 15 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4063).
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^5]: Introduit par le ch. I de l’O du 15 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4063).
+[^6]: Commande : Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^7]: Commande : Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^8]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
+[^9]: RS 832.10
+[^10]: RS 833.1
