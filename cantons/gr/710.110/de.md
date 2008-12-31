@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/43564/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/43571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -253,9 +253,7 @@ e)
 10–50 Prozent auf den übrigen aktivierten Aufwändungen.
 
 2 Fällt der Restbuchwert einer Position unter 200 000 Franken pro Einheit, wird sie vollständig abgeschrieben.
-3
-
-... 16
+3 … 16
 
 Art.
 
@@ -457,7 +455,7 @@ Zweckbindung der Kredite
 
 der Produktgruppe verwendet werden.
 
-2 ... 29
+2 … 29
 
 Art.
 
@@ -568,7 +566,7 @@ Im Sinne von Artikel 23 Absatz 2 Litera i des Finanzhaushalts- und Finanzaufsich
 
 innerhalb der Investitionskredite für den Ausbau der National-, Kantons- und Verbindungsstrassen (Kontengruppen 501)
 – ohne Nachweis einer besonderen Notwendigkeit und Dringlichkeit – bis 100 000 Franken pro Fall durch das
-Tiefbauamt, bis 400 000 Franken pro Fall durch das Departement und über 400 000 Franken durch die Regierung
+Tiefbauamt, bis 600 000 Franken pro Fall durch das Departement und über 600 000 Franken durch die Regierung
 bewilligt werden.
 Art.
 
@@ -673,9 +671,12 @@ Rückstellung zulasten des Verpflichtungskredites gebildet werden. Allfällige D
 Ausgaben und der Rückstellung sind über die Verwaltungsrechnung auszugleichen. Rückstellungen verfallen spätestens
 fünf Jahre nach ihrer Bildung.
 3 Für die korrekte Erstellung der Abrechnung ist die Dienststelle verantwortlich, die das Vorhaben abgewickelt hat.
-4 Die Regierung genehmigt die Abrechnungen. Davon ausgenommen sind Abrechnungen, die durch den Bund
 
-genehmigt wurden. Diese sind vom Departement zu genehmigen.
+50 Das zuständige Departement genehmigt im Einvernehmen mit dem Departement für Finanzen und Gemeinden die
+Abrechnungen. Davon ausgenommen sind Abrechnungen, die durch den Bund genehmigt wurden. Diese sind vom
+Departement für Finanzen und Gemeinden zu genehmigen.
+4
+
 Art.
 
 37
@@ -683,20 +684,20 @@ Art.
 Staatsrechnung
 
 1 Der Bericht zur Staatsrechnung besteht aus der Verwaltungs-, Bestandes, Finanzierungs- und Mittelflussrechnung.
-2
 
-50 Er ist mit einem Anhang zu ergänzen, der über die Vermögens-, Finanz- und Ertragslage des Kantons näher
-
+51 Er ist mit einem Anhang zu ergänzen, der über die Vermögens-, Finanz- und Ertragslage des Kantons näher
 Aufschluss gibt. Inhaltlich orientiert er sich an den allgemein anerkannten Normen der Rechnungslegung der öffentlichen
 Haushalte. Aufzunehmen sind insbesondere folgende Angaben:
+2
+
 a)
 
-51 ein erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
+52 ein erläuternder Bericht mit den Beschlussanträgen der Regierung beziehungsweise des Kantons- und des
 
 Verwaltungsgerichts an den Grossen Rat;
 b)
 
-52 der Vergleich mit dem Budget und der Vorjahresrechnung sowie die Begründung wesentlicher Abweichungen
+53 der Vergleich mit dem Budget und der Vorjahresrechnung sowie die Begründung wesentlicher Abweichungen
 
 zum Budget;
 c)
@@ -721,7 +722,7 @@ der Stand der Beanspruchung der Verpflichtungskredite;
 
 h)
 
-53 eine Zusammenstellung der offenen Beitragsverpflichtungen gemäss Artikel 43;
+54 eine Zusammenstellung der offenen Beitragsverpflichtungen gemäss Artikel 43;
 
 i)
 
@@ -748,7 +749,7 @@ Grundsätze der Gebührenbemessung
 
 a)
 
-54 den gesamten Kosten;
+55 den gesamten Kosten;
 
 b)
 
@@ -762,12 +763,11 @@ verrechnet werden.
 Kostenentwicklung anzupassen.
 Art.
 
-39 55
+39 56
 
 Gebührenfreiheit
 
 Für Verrichtungen von geringem Aufwand werden keine Gebühren erhoben.
-
 V.
 
 Beiträge
@@ -793,21 +793,21 @@ Die zuständige Instanz kontrolliert bei der Beitragsgewährung, ob die Empfäng
 gestellten Auflagen und Bedingungen erfüllen.
 Art.
 
-42 56
+42 57
 
 Periodische Überprüfung
 
 Die Departemente überprüfen die Kantonsbeiträge periodisch aufgrund einer von der Regierung vorgegebenen
-Prioritätenordnung nach den Grundsätzen des Finanzhaushalts- und Finanzaufsichtsgesetzes 57 .
+Prioritätenordnung nach den Grundsätzen des Finanzhaushalts- und Finanzaufsichtsgesetzes 58 .
 Art.
 
-43 58
+43 59
 
 Offene Beitragsverpflichtungen
 
 Die Dienststellen melden der Finanzverwaltung jeweils nach Ablauf eines Kalenderjahres den Stand der zugesicherten,
-abgelösten und noch offenen Beiträge. Dabei sind insbesondere jene Beträge auszuweisen, welche mangels
-kantonalen Budgetkrediten nicht ausbezahlt werden konnten.
+abgelösten und noch offenen Beiträge. Dabei sind insbesondere jene Beträge auszuweisen, welche mangels kantonalen
+Budgetkrediten nicht ausbezahlt werden konnten.
 Art.
 
 44
@@ -826,12 +826,14 @@ Art.
 
 Zusicherungskompetenzen
 
-59 Grundsätzlich richtet sich die Zuständigkeit für die Gewährung von Beiträgen nach der Spezialgesetzgebung.
+60 Grundsätzlich richtet sich die Zuständigkeit für die Gewährung von Beiträgen nach der Spezialgesetzgebung.
 
-2 Liegen keine gesetzlichen Bestimmungen über die Zusicherungskompetenzen vor oder ist aufgrund der
+61 Liegen keine gesetzlichen Bestimmungen über die Kompetenzen zur Beitragsgewährung vor oder ist aufgrund der
+Spezialgesetzgebung der Kanton zuständig, richten sich die Kompetenzen nach Artikel 51 (Delegation von
+Ausgabenkompetenzen). Ist aufgrund der Spezialgesetzgebung ausdrücklich die Regierung für die Beitragsgewährung
+zuständig, wird diese Kompetenz wie folgt an die Departemente und Dienststellen übertragen:
+2
 
-Spezialgesetzgebung der Kanton beziehungsweise die Regierung für die Beitragsgewährung zuständig, wird diese
-Kompetenz wie folgt an die Departemente und Dienststellen übertragen:
 a)
 
 für einmalige Beiträge bis 5 000 Franken pro Einzelfall die Dienststellen und bis 50 000 Franken pro Einzelfall die
@@ -839,7 +841,7 @@ Departemente;
 
 b)
 
-für jährlich wiederkehrende Beiträge bis 20 000 Franken pro Einzelfall die Departemente.
+für jährlich wiederkehrende Beiträge bis 20 000 Franken pro Einzelfall die Departemente..
 
 Art.
 1
@@ -848,7 +850,7 @@ Art.
 
 Auszahlungskompetenzen
 
-60 Für die Auszahlung von zugesicherten, durchlaufenden sowie bezüglich Zweck, Höhe, Auszahlungsjahr und
+62 Für die Auszahlung von zugesicherten, durchlaufenden sowie bezüglich Zweck, Höhe, Auszahlungsjahr und
 
 Empfänger feststehenden Beiträgen sind die Dienststellen zuständig.
 2 In allen anderen Fällen richten sich die Kompetenzen für die Auszahlung von Beiträgen nach Artikel 51 (Delegation von
@@ -861,9 +863,9 @@ Art.
 Zuständigkeiten
 47
 
-Departement für Finanzen und Gemeinden 61
+Departement für Finanzen und Gemeinden 63
 
-62 Das Departement für Finanzen und Gemeinden hat insbesondere:
+64 Das Departement für Finanzen und Gemeinden hat insbesondere:
 
 a)
 
@@ -880,17 +882,21 @@ zu Fragen des Finanzrechtes Stellung zu nehmen.
 2 Es ist für den Abschluss und die Änderung aller Versicherungsverträge sowie für die Behandlung sämtlicher
 
 Schadensfälle der kantonalen Verwaltung und der unselbständigen kantonalen Anstalten zuständig. Davon
+
 ausgenommen sind Schadenfälle, die von der Gebäudeversicherungsanstalt zu behandeln sind sowie jene aufgrund der
 Haftung des Kantons als Strasseneigentümer. Diese werden vom Bau-, Verkehrs- und Forstdepartement behandelt.
-
 3
 
-63 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und Vergütungszinsen, die Mahn-
+65 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und Vergütungszinsen, die Mahn-
 
 und Inkassogebühren sowie die massgebenden Beträge für Rückerstattungen fest. Die Verzugszinsen betragen
 höchstens 6 Prozent, die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren höchstens 50
 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken.
-Art. 48 64
+66 Es ist zuständig für die Erteilung von Vollmachten an Rechtsanwälte für die Vertretung des Kantons in
+Forderungssachen.
+4
+
+Art. 48 67
 
 Mitberichtsverfahren
 
@@ -903,7 +909,7 @@ Davon ausgenommen sind Geschäfte im Rahmen des ordentlichen Budgetvollzugs.
 Zusammenhang mit Botschaften vier Wochen einzuräumen.
 Art.
 
-48a 65
+48a 68
 
 Kantonale Gerichte
 
@@ -914,7 +920,7 @@ Kantonale Gerichte
 
 Art.
 
-49 66
+49 69
 
 Departemente, Standeskanzlei
 
@@ -923,16 +929,14 @@ Departemente, Standeskanzlei
 Departement für Finanzen und Gemeinden, der Finanzverwaltung und der Finanzkontrolle mitzuteilen.
 2
 
-67 Die Standeskanzlei und die Finanzkontrolle sind kreditmässig den Departementen gleichgestellt.
+70 Die Standeskanzlei und die Finanzkontrolle sind kreditmässig den Departementen gleichgestellt.
 
 3
 
-68 Die Aufsichtskommission über Rechtsanwälte und die Notariatskommission fallen kreditmässig in den
+71 Die Aufsichtskommission über Rechtsanwälte und die Notariatskommission fallen kreditmässig in den
 
 Zuständigkeitsbereich des Departementes für Justiz, Sicherheit und Gesundheit.
-4
-
-...
+4 …
 
 Art.
 
@@ -969,7 +973,7 @@ machen die finanziellen Ansprüche gegenüber Dritten geltend;
 
 g)
 
-... 69
+… 72
 
 VII.
 
@@ -986,15 +990,15 @@ Delegation von Ausgabenkompetenzen
 soweit sie nicht delegiert ist.
 2
 
-70 Die Departemente beschliessen einmalige Ausgaben (Verpflichtungen oder Auszahlungen) bis 200 000 Franken pro
+73 Die Departemente beschliessen einmalige Ausgaben (Verpflichtungen oder Auszahlungen) bis 300 000 Franken pro
 
-Einheit. Sie können wiederkehrende Verpflichtungen bis zu 50 000 Franken pro Einheit und Jahr eingehen. Ausgaben
+Einheit. Sie können wiederkehrende Verpflichtungen bis zu 100 000 Franken pro Einheit und Jahr eingehen. Ausgaben
 zur Schadenabwehr können die Departemente ohne betragliche Limiten beschliessen.
+
 3 Die Dienststellen beschliessen einmalige Ausgaben bis 50 000 Franken pro Einheit und wiederkehrende Ausgaben bis
 
 25 000 Franken pro Einheit und Jahr.
 4 Für den Bau und Unterhalt der Strassen verdoppeln sich diese Ausgabenkompetenzen.
-
 5 Wird die ursprünglich bewilligte Ausgabe um maximal 10 Prozent überschritten, bestimmt sich die Zuständigkeit zur
 
 Bewilligung der Zusatzausgaben nach den Absätzen 2 bis 4. Ansonsten sind die Gesamtaufwendungen (inkl.
@@ -1009,7 +1013,7 @@ Geltungsbereich der Ausgabenkompetenzen
 
 a)
 
-71 die Vergabe von Arbeiten;
+74 die Vergabe von Arbeiten;
 
 b)
 
@@ -1017,7 +1021,7 @@ den Einkauf von Gütern und Waren sowie die Beanspruchung von Leistungen Dritter
 
 c)
 
-72 den Abschluss von Pacht-, Miet-, Leasing- und Versicherungsverträgen;
+75 den Abschluss von Pacht-, Miet-, Leasing- und für den Kanton kostenwirksame Versicherungsverträge;
 
 d)
 
@@ -1025,11 +1029,13 @@ die Führung von Prozessen und den Abschluss von Vergleichen;
 
 e)
 
-die Gewährung und Kündigung von Darlehen des Verwaltungsvermögens.
+die Gewährung und Kündigung von Darlehen des Verwaltungsvermögens;
 
-2 Der Erwerb und die Veräusserung von Beteiligungen im Verwaltungsvermögen sowie das Eingehen von
+f)
 
-Eventualverbindlichkeiten liegen in der alleinigen Zuständigkeit der Regierung.
+76 den Erwerb von Beteiligungen im Verwaltungsvermögen sowie das Eingehen von Eventualverbindlichkeiten.
+
+2 … 77
 3 In allen andern Fällen verfügen die Dienststellen unbeschränkt über die bewilligten Budgetkredite.
 
 Art.
@@ -1051,9 +1057,9 @@ Art.
 
 Einnahmenverzichte
 
-73 Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne von Artikel 9 Absatz 1 des Finanzhaushalts-
+78 Der Verzicht auf Einnahmen gilt grundsätzlich als Ausgabe im Sinne von Artikel 9 Absatz 1 des Finanzhaushalts-
 
-und Finanzaufsichtsgesetzes 74 .
+und Finanzaufsichtsgesetzes 79 .
 2 Auf die Einforderung von Guthaben darf nur ganz oder teilweise verzichtet werden, wenn:
 
 a)
@@ -1077,7 +1083,7 @@ Art.
 
 Abschreibung von Forderungen
 
-75 Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen im Voraus aussichtslos erscheint, kann der
+80 Wenn die Eintreibung einer Schuld aufgrund vorliegender Unterlagen im Voraus aussichtslos erscheint, kann der
 
 Ausstand administrativ abgeschrieben werden.
 2 Nach Möglichkeit ist ein Verlustschein zu erwirken.
@@ -1090,7 +1096,7 @@ bis 5 000 Franken die mit dem Inkasso betraute Dienststelle;
 
 b)
 
-76 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
+81 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 
 Art.
 1
@@ -1099,7 +1105,7 @@ Art.
 
 Ausgabenberechtigte Personen
 
-77 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
+82 Die Departemente können in erster Linie die jeweiligen Dienststellenleitenden und Stellvertretungen für ihren
 
 Fachbereich als ausgabenberechtigt bezeichnen. In grösseren Dienststellen kann diese Kompetenz mit Zustimmung des
 Departementes für Finanzen und Gemeinden auch anderen Mitarbeitenden gewährt werden.
@@ -1107,10 +1113,9 @@ Departementes für Finanzen und Gemeinden auch anderen Mitarbeitenden gewährt w
 
 Departementsverfügung) delegiert wurde, können die ausgabenberechtigten Personen der zuständigen Dienststelle
 sämtliche entsprechenden Zahlungen auslösen.
-
 3
 
-78 Die Departementsvorstehenden sowie die Departementssekretärinnen und Departementssekretäre, die
+83 Die Departementsvorstehenden sowie die Departementssekretärinnen und Departementssekretäre, die
 
 Gerichtspräsidien und deren Stellvertretungen sowie die Kanzleidirektion sind auch für alle ihnen unterstellten
 Dienststellen und Fachbereiche ausgabenberechtigt.
@@ -1139,7 +1144,7 @@ ausgabenberechtigten Instanzen bewilligt worden sind.
 ausgabenberechtigten Person tragen.
 3
 
-79 Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der
+84 Einnahmenbelege bedürfen der Unterschrift einer ausgabenberechtigten Person. In besonderen Fällen kann der
 
 Dienststellenleitende diese Unterschriftenberechtigung schriftlich delegieren. Entsprechende Unterschriftenmuster sind
 der Finanzkontrolle zuzustellen.
@@ -1172,10 +1177,10 @@ Art.
 Aufhebung von Erlassen
 
 Mit In-Kraft-Treten dieser Verordnung werden die Ausführungsbestimmungen zum Finanzhaushaltsgesetz vom 8.
-Dezember 1998 80 aufgehoben.
+Dezember 1998 85 aufgehoben.
 Art.
 
-60a 81
+60a 86
 
 Übergangsbestimmungen
 
@@ -1367,7 +1372,8 @@ Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 44
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 45
 
@@ -1393,41 +1399,42 @@ Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007
 
 50
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 51
+
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+52
 
 Fassung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
 Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
 
-52
-
-Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
-
 53
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
 
 54
 
-Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 55
+
+Fassung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
+
+56
 
 Fassung gemäss Art. 18, Ziff. 5 der Verordnung über die Kosten in Verwaltungsverfahren vom 12. Dezember 2006; am
 1. Januar 2007 in Kraft getreten.
 
-56
-
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
-
 57
 
-BR 710.100
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 58
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+BR 710.100
 
 59
 
@@ -1439,15 +1446,16 @@ Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in K
 
 61
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 62
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 63
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 64
 
@@ -1455,26 +1463,27 @@ Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 65
 
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+66
+
+Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
+
+67
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+68
+
 Einfügung gemäss RV über die Anpassung und Aufhebung von Regierungsverordnungen an das
 Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS 2007, KA 1054; am 1. April 2007 in Kraft getreten.
 
-66
+69
 
 Fassung und neue Nummerierung der Absätze 2 und 3 sowie Aufhebung von Absatz 4 gemäss RV über die
 Anpassung und Aufhebung von Regierungsverordnungen an das Gerichtsorganisationsgesetz Art. 1, Ziff. 9, AGS
 2007, KA 1054; am 1. April 2007 in Kraft getreten.
-
-67
-
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
-
-68
-
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
-
-69
-
-Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 70
 
@@ -1482,31 +1491,35 @@ Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in K
 
 71
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
 
 72
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Aufgehoben gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 73
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 74
 
-BR 710.100
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 75
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+Fassung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 76
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Einfügung gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 77
 
-Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+Aufgehoben gemäss Art. 1 Ziff. 14 der Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die
+Departemente und Dienststellen, BR 170.340; am 1. Januar 2009 in Kraft getreten.
 
 78
 
@@ -1514,12 +1527,32 @@ Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in K
 
 79
 
-Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+BR 710.100
 
 80
 
-AGS 1998, 4409 und Änderungen gemäss Register AGS
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
 81
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+82
+
+Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten.
+
+83
+
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+84
+
+Fassung gemäss RB vom 22. Januar 2008; rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+85
+
+AGS 1998, 4409 und Änderungen gemäss Register AGS
+
+86
 
 Einfügung gemäss RB vom 16. April 2007; am 1. Mai 2007 in Kraft getreten.
