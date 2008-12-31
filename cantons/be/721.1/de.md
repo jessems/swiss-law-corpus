@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/108219/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,21 +15,16 @@ format: "pdf"
 Bauverordnung (BauV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 [BSG 721.0] (BauG), Artikel 54 des
-Baubewilligungsdekretes vom 22. März 1994 [BSG 725.1] (BewD), Artikel 24d des Strassenbaugesetzes
-vom 2. Februar 1964 [BSG 732.11] (SBG), Artikel 5 des Einführungsgesetzes zum schweizerischen
-Strafgesetzbuch vom 6. Oktober 1940 [BSG 311.0], Artikel 33 des Energiegesetzes vom 14. Mai 1981
-[BSG 741.1] und Artikel 30 des Gesetzes vom 8. September 1999 über die Denkmalpflege [BSG 426.41]
-(Denkmalpflegegesetz, DPG) [Ingress Fassung vom 25. 10. 2000]
+Baubewilligungsdekretes vom 22. März 1994 [BSG 725.1] (BewD), Artikel 5 des Einführungsgesetzes zum
+schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311.0], Artikel 33 des Energiegesetzes vom
+14. Mai 1981 [BSG 741.1] und Artikel 30 des Gesetzes vom 8. September 1999 über die Denkmalpflege
+[BSG 426.41] (Denkmalpflegegesetz, DPG) [Ingress Fassung vom 29. 10. 2008]
 beschliesst:
 I. Allgemeines
-Art. 1
+Art. 1 [Fassung vom 29. 10. 2008]
 1. Gegenstände
-1 Diese Verordnung enthält die Ausführungsbestimmungen zum Baugesetz [BSG 721.0] , soweit dafür
-
-nicht Dekrete oder besondere Verordnungen bestehen.
-2 Sie führt die Vorschriften des Strassenbaugesetzes [BSG 732.11] über Vorkehren zugunsten der
-
-Behinderten näher aus.
+Diese Verordnung enthält die Ausführungsbestimmungen zum Baugesetz, soweit dafür nicht Dekrete oder
+besondere Verordnungen bestehen.
 Art. 2
 2. Gemeindeautonomie
 1 Die Gemeinden können im Rahmen des übergeordneten Rechts die Verordnung ergänzende
@@ -45,12 +40,12 @@ Art. 3
 1 Die Erschliessungsanlagen müssen den Anforderungen des Gesetzes (Art. 7 BauG [BSG 721.0] )
 
 genügen und rechtlich sichergestellt sein.
-2 Im einzelnen richten sich die Anforderungen nach den Bestimmungen dieses Abschnitts. Vorbehalten
+2 Im Einzelnen richten sich die Anforderungen nach den Bestimmungen dieses Abschnitts. Vorbehalten
 
 bleiben aber die nachgenannten Gesetze mit ihren Ausführungserlassen:
 a
 
-für die Zufahrt das Strassenbaugesetz (insbesondere Art. 24–24e und 71 SBG [BSG 732.11]);
+für die Zufahrt das Strassengesetz, [Fassung vom 29. 10. 2008]
 
 b
 
@@ -112,12 +107,11 @@ Anlagen für die Feuerwehr [Fassung vom 25. 5. 2005] und die Sanität gut erreic
 soll in der Regel nicht länger als 100 m sein.
 3 Bei der Strassengestaltung, insbesondere bei der Bemessung der Fahrbahnbreite, ist auf die
 
-Verkehrssicherheit sowie auf Landschaft und Ortsbild Rücksicht zu nehmen (Art. 24e des
-Strassenbaugesetzes [BSG 732.11]). Besonderen Verhältnissen, wie ungünstigen topographischen
-Gegebenheiten, vorhandenen baulichen Hindernissen, gebotener Verlangsamung des Verkehrs, zu
-erwartender geringer Verkehrsbelastung (Zufahrt für nicht mehr als 20 Wohnungen oder verkehrsmässig
-gleichbedeutende Nutzung), sowie besonderen Verkehrsbedürfnissen ist im Rahmen der Artikel 7–10
-Rechnung zu tragen.
+Verkehrssicherheit sowie auf Landschaft und Ortsbild Rücksicht zu nehmen. [Fassung vom 29. 10. 2008]
+Besonderen Verhältnissen, wie ungünstigen topographischen Gegebenheiten, vorhandenen baulichen
+Hindernissen, gebotener Verlangsamung des Verkehrs, zu erwartender geringer Verkehrsbelastung
+(Zufahrt für nicht mehr als 20 Wohnungen oder verkehrsmässig gleichbedeutende Nutzung), sowie
+besonderen Verkehrsbedürfnissen ist im Rahmen der Artikel 7 bis 10 Rechnung zu tragen.
 4 In Ortschaften und Ortsteilen, die nicht für den Motorfahrzeugverkehr erschlossen sind, sowie in
 
 Ortsteilen mit annähernd geschlossener Bauweise sind die Zufahrten nach den örtlichen Gegebenheiten
@@ -151,6 +145,7 @@ Absatz 2 bleibt vorbehalten.
 
 zuzulassen. In diesen Fällen kann die zuständige Gemeindebehörde vom Bauherrn die Anlage eines
 Winterabstellplatzes verlangen.
+
 Art. 10
 2.5 Wohnstrassen; verkehrsberuhigte Zufahrt
 1 In Wohngebieten kann die Zufahrt als Wohnstrasse oder als verkehrsberuhigte Strasse ausgestaltet
@@ -222,6 +217,7 @@ die Objekte des archäologischen Inventars.
 4 Für Inventare gemäss Naturschutzgesetz vom 15. September 1992 [BSG 426.11]) gelten die
 
 Vorschriften dieses Gesetzes.
+
 Art. 13a [Fassung vom 25. 10. 2000]
 2.2 Erlass
 1 Die Entwürfe der Inventare werden durch die kantonale Fachstelle bzw. durch die Gemeinde
@@ -236,7 +232,7 @@ Inkraftsetzung des neuen Inventars aufgehoben sind.
 4 Die Gemeinden und Personen, die eine Ergänzung des Inventars verlangt haben, können bei der
 
 sachlich zuständigen Direktion Beschwerde führen. Mit der Beschwerde kann nur gerügt werden, das
-Inventar sei unvollständig. Die Fachdirektion entscheidet endgültig.
+Inventar sei unvollständig. [Fassung vom 29. 10. 2008]
 Art. 13b [Eingefügt am 26. 10. 1994]
 2.3 Inkrafttreten; Offenlegung
 1 Die Inventare treten frühestens mit der Veröffentlichnung nach Artikel 13a Absatz 3 in Kraft. [Fassung
@@ -351,7 +347,6 @@ nicht mehr als eine Aussenantennenanlage aufweisen.
 3 Artikel 9 Absatz 2 und Artikel 10 des Baugesetzes [BSG 721.0] sowie Artikel 5 Absatz 2 des
 
 Baubewilligungsdekretes [BSG 725.1] bleiben vorbehalten. [Fassung vom 26. 10. 1994]
-
 Art. 18
 7.2 Gemeinschaftsantennen für Radio- und Fernsehempfang [Fassung vom 25. 10. 2000]
 1 Die Gemeinden können in ihren Bauvorschriften oder in besonderen Reglementen vorsehen und
@@ -517,7 +512,6 @@ das Mass der Nutzung.
 
 Art. 24
 6. Einkaufszentren
-
 6.1 Begriffe
 1 Einkaufszentren sind Verkaufseinheiten des Detailhandels, die aus einem oder aus mehreren
 
@@ -528,6 +522,7 @@ anbieten.
 angerechnet werden die Räume von Dienstleistungsbetrieben, die nicht hauptsächlich dem Verkauf
 dienen, sowie Gastgewerbebetriebe und Tankstellen. Nur zur Hälfte angerechnet werden Verkaufsräume
 mit einem im Verhältnis zur Fläche geringen Kundenstrom, wie Ausstellungs- und Verkaufsräume von
+
 Möbelgeschäften, Lager- und Verkaufsflächen für Pflanzen und Gartenbedarf.
 Art. 25
 6.2 Grundsätze
@@ -607,6 +602,7 @@ Grundeigentümerbeiträgen, Gebühren und Ersatzabgaben nach den hiefür geltend
 
 Art. 29
 7. Weitere besondere Bauten und Anlagen
+
 Als besondere Bauten und Anlagen im Sinne von Artikel 19 Absatz 1 des Baugesetzes [BSG 721.0] gelten
 ferner:
 a
@@ -665,7 +661,6 @@ Priorität:
 Dritte
 Bezug aus neuen Grundwasserfassungen und leistungsfähigen Fliess- und stehenden
 Priorität: Gewässern;
-
 Letzte Bezug aus ungefassten Quellen.
 Priorität:
 Art. 29d [Eingefügt am 20. 9. 2000]
@@ -673,6 +668,7 @@ Art. 29d [Eingefügt am 20. 9. 2000]
 Die Beschneiung ist vom 1. November bis und mit 31. März zulässig.
 V. Ablagerung und Materialentnahme
 Art. 30
+
 1. Im allgemeinen
 1 Ablagerungs- und Materialabbaustellen dürfen in der Bauzone nicht errichtet oder erweitert werden.
 2 Ausserhalb besonderer Ablagerungs- beziehungsweise Abbauzonen bedürfen sie einer
@@ -739,10 +735,10 @@ Ablagerung, der natürlichen Umgebung anzugleichen.
 3 Der Gesuchsteller hat für die Erfüllung der Wiederherstellungspflicht vor Beginn der Ablagerung oder
 
 Materialentnahme Sicherheit zu leisten. Art und Höhe der Sicherheit werden vom Amt für Gemeinden und
-Raumordnung und vom kantonalen Amt für Gewässerschutz und Abfallwirtschaft einvernehmlich in der
-Ausnahmebewilligung nach Artikel 24 des Raumplanungsgesetzes [SR 700] wo keine solche erforderlich
-ist, in der Gewässerschutzbewilligung bestimmt.
-4 Die Sicherheitsleistung ist dem kantonalen Amt für Gewässerschutz und Abfallwirtschaft vor
+Raumordnung und vom kantonalen Amt für Wasser und Abfall [Fassung vom 29. 10. 2008] einvernehmlich
+in der Ausnahmebewilligung nach Artikel 24 des Raumplanungsgesetzes [SR 700] wo keine solche
+erforderlich ist, in der Gewässerschutzbewilligung bestimmt.
+4 Die Sicherheitsleistung ist dem kantonalen Amt für Wasser und Abfall [Fassung vom 29. 10. 2008] vor
 
 Inangriffnahme der Arbeiten nachzuweisen.
 Art. 34
@@ -754,11 +750,11 @@ Wiederherstellungspflicht.
 2 Sie sorgt für die rasche Beseitigung von Missständen, nötigenfalls unter Androhung der
 
 Ersatzvornahme.
-3 Die Direktion für Bau, Verkehr und Energie übt namens des Regierungsrates die Oberaufsicht über den
+3 Die Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 2008] übt namens des Regierungsrates
 
-Betrieb der Ablagerungs- und Materialentnahmestellen aus. Die Aufsichtsbefugnisse anderer Behörden,
-insbesondere der Bau-, Gewerbe-, Forst-, Strassenbau- und Wasserbaupolizeiorgane, bleiben
-vorbehalten.
+die Oberaufsicht über den Betrieb der Ablagerungs- und Materialentnahmestellen aus. Die
+Aufsichtsbefugnisse anderer Behörden, insbesondere der Bau-, Gewerbe-, Forst-, Strassenbau- und
+Wasserbaupolizeiorgane, bleiben vorbehalten.
 Art. 35
 6. Widerrechtliche Ablagerungen
 1 Die zuständige Gemeindebehörde überprüft das Gemeindegebiet periodisch auf vorhandene
@@ -803,7 +799,6 @@ Art. 38
 1 Für die Sammelplätze des Autoabbruchgewerbes gelten die nachstehenden Bestimmungen sowie die
 
 Artikel 31, 32 und 34.
-
 2 Die Erstellung, die Erweiterung und die Änderung eines Sammelplatzes bedürfen einer Baubewilligung.
 
 Diese hat insbesondere die Einordnung und die Gestaltung des Sammelplatzes zum Gegenstand.
@@ -831,7 +826,8 @@ Art. 40
 1 Die Sammelplätze sind mit einer nicht störenden Einfriedigung zu umschliessen, die das Eindringen
 
 Unbefugter verhindert und die gelagerten Altwaren gegen Einsicht von aussen abdeckt. Für die
-Einfriedigungen längs öffentlicher Strassen bleibt das Strassenbaugesetz [BSG 732.11] vorbehalten.
+Einfriedigungen längs öffentlicher Strassen bleibt das Strassengesetz [Fassung vom 29. 10. 2008]
+vorbehalten.
 2 Die Arbeitsplätze für gewässergefährdende Verrichtungen (Entleeren von Benzin und Öl, Ausbau von
 
 Fahrzeugteilen, Zusammenpressen von Karrosserien und dgl.) sind auf undurchlässigem, mit Benzin- und
@@ -870,7 +866,6 @@ Art. 43
 
 Teile eines Gebäudegrundstücks.
 2 Kinderspielplätze sind für Kleinkinder und schulpflichtige Kinder eingerichtete Spielflächen.
-
 3 Unter Mehrfamilienhäusern sind Wohnhäuser mit mehr als zwei Familienwohnungen verstanden, nicht
 
 aber zusammengebaute Reiheneinfamilienhäuser. Als Familienwohnung gelten Wohnungen mit
@@ -881,6 +876,7 @@ wenigstens drei Zimmern.
 Art. 44
 3. Aufenthaltsbereiche, Kinderspielplätze
 3.1 Lage, Zugang, Gestaltung
+
 1 Aufenthaltsbereiche und Kinderspielplätze sollen an möglichst sonnigen, dem Verkehr abgewandten
 
 Arealstellen angelegt werden. Es sind genügend Schattenplätze vorzusehen.
@@ -935,7 +931,6 @@ Art. 48
 1 Aufenthaltsbereiche, Kinderspielplätze, Spielflächen und Abstellräume dürfen ihrem Zweck nicht
 
 entfremdet werden.
-
 2 Die Baupolizeibehörde oder die Baubewilligungsbehörde können zur Verhinderung einer
 
 Zweckentfremdung verlangen, dass der Bauherr die dauernde Erhaltung der für Zwecke gemäss Absatz 1
@@ -946,6 +941,7 @@ kein Bedarf für den vorgesehenen Zweck besteht.
 VIII. Abstellplätze für Fahrzeuge
 Art. 49 [Fassung vom 22. 12. 1999]
 1. Allgemeines
+
 1 Die Anzahl der Abstellplätze für Motorfahrzeuge und Fahrräder nach den Artikeln 16 und 17 des
 
 Baugesetzes [BSG 721.0] sind auf Grund der nachstehenden Bestimmungen zu ermitteln.
@@ -1244,6 +1240,7 @@ sich nach der Feuerschutz- und Feuerwehrgesetzgebung. [Fassung vom 25. 5. 2005]
 
 vorbehalten.
 Art. 58
+
 2. Schutzvorrichtungen
 1 Treppen, Galerien, Balkone, Brüstungen und andere begehbare Flächen sind, soweit eine
 
@@ -1297,7 +1294,6 @@ nicht beeinträchtigen.
 
 Erhaltung eines schutzwürdigen baulichen Charakters von Bauten, Altstadtquartieren, Dorfkernen und
 anderen Siedlungsteilen Abweichungen gestatten.
-
 3 Die Gemeinden können in ihren Vorschriften strengere Anforderungen aufstellen.
 4 Die gesundheitspolizeilichen Vorschriften der Spezialgesetzgebung und die Befugnisse der damit
 
@@ -1363,7 +1359,6 @@ Art. 67
 m2 betragen; Raumteile mit einer lichten Höhe unter 1,5 m werden nicht angerechnet.
 Art. 68
 4. Küchen
-
 1 Wohnungen mit zwei und mehr Zimmern sind mit eigenen Küchen auszurüsten. Vorbehalten bleiben
 
 einer Gemeinschaftsküche angeschlossene Wohnungen.
@@ -1375,6 +1370,7 @@ Absatz 3 hienach.
 den vorgelagerten Raum genügend Tageslicht erhalten und sind künstlich gut zu entlüften; ihre
 Bodenfläche ist für die Berechnung der erforderlichen Fenstergrösse zur Fläche des vorgelagerten
 Raumes hinzuzurechnen.
+
 Art. 69
 5. Sanitäre Einrichtungen
 1 Jedes Gebäude mit Wohn- und Arbeitsräumen muss mit einwandfreiem Trinkwasser versehen sein.
@@ -1429,7 +1425,6 @@ Bestimmungen über die Arbeitnehmerunterkünfte auf Baustellen gestatten.
 von Baumaterialien, Werkzeugen und dergleichen verwendet werden. Die darin aufbewahrten
 Gegenstände der Belegschaft sind gegen Feuer zu versichern.
 Art. 72
-
 2.2 Aufenthaltsräume
 1 Bei Hoch- und Tiefbauarbeiten, die länger als 15 Arbeitstage dauern, sind den Arbeitnehmern bei der
 
@@ -1437,6 +1432,7 @@ Baustelle Aufenthaltsbaracken oder -räume zur Verfügung zu halten.
 2 Die Aufenthaltsbaracken und -räume müssen den allgemeinen Anforderungen (Art. 71) und den
 
 nachstehenden Vorschriften genügen:
+
 a
 
 die mittlere Höhe des Aufenthaltsraums soll mindestens 2,2 m und die Bodenfläche je
@@ -1521,12 +1517,12 @@ Wegen, Plätzen, Höfen oder an anderen allgemein zugänglichen Orten liegen, si
 Bauplatz auf Verlangen der Baupolizeibehörde auf eine Höhe von 2 m geschlossen abzuschranken. Die
 Abschrankung ist, wenn nötig, zum Schutze des Verkehrsraums vor herabfallenden Gegenständen in einer
 Höhe von mindestens 4,2 m durch ein wenigstens 1,2 m ausladendes, gegen den Bauplatz geneigtes
-
 Dach zu ergänzen.
 3 Das unbefugte Betreten von Baustellen ist untersagt. Dieses Verbot ist durch die nach den Umständen
 
 notwendige Anzahl von Tafeln anzuzeigen.
 Art. 76
+
 4.2 Inanspruchnahme des öffentlichen Verkehrsraums
 1 Die Inanspruchnahme des öffentlichen Verkehrsraums und des darüber befindlichen Luftraums durch
 
@@ -1602,7 +1598,6 @@ Kranen und dgl.), dürfen vor und während diesen Arbeiten keine alkoholhaltigen
 nehmen.
 Art. 79
 5.2 Verwendung von Baumaschinen
-
 1 Bei der Verwendung von Kranen, Hebezeugen und Baumaschinen ist dafür zu sorgen, dass sich
 
 möglichst keine Personen unter schwebenden Lasten aufhalten. Der Durchgang oder Aufenthalt von
@@ -1610,6 +1605,7 @@ Personen im Schwenkbereich der Löffel von Baggern und ähnlichen Aushubmaschine
 2 Wo Arbeiten, wie Reinigung oder Reparaturen, unter gehobenen Löffeln, Schaufeln, Behältern und
 
 dergleichen ausgeführt werden müssen, sind diese gegen ein Herunterfallen zu sichern.
+
 3 Das Auf- und Abspringen auf fahrende oder drehende Maschinen ist verboten.
 
 Art. 80
@@ -1677,6 +1673,7 @@ Bei Abbrucharbeiten sind die Abbruchstellen und der Bauschutt hinreichend zu bef
 XII. Vorkehren für Behinderte
 Art. 85
 1. Im allgemeinen
+
 1 Bauten und Anlagen sind möglichst so zu gestalten, dass sie für ältere und für behinderte Personen gut
 
 erreichbar und benützbar sind und keine vermeidbaren Verletzungsgefahren schaffen.
@@ -1695,8 +1692,8 @@ die Lifteinbaupflicht in Gebäuden mit vier oder mehr Stockwerken (Art. 22 Abs. 
 c
 
 die Rücksichtnahme auf die Bedürfnisse der Behinderten bei der Gestaltung von Bauten und
-Anlagen mit Publikumsverkehr (Art. 23 BauG) sowie von Strassenanlagen (Art. 24 d SBG [BSG
-732.11]).
+Anlagen mit Publikumsverkehr (Art. 23 BauG) sowie von Strassenanlagen (Art. 24 d SBG
+[Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11] ).
 
 3 Diese Vorschriften sind, soweit nötig, in den nachstehenden Bestimmungen näher ausgeführt. Im
 
@@ -1823,11 +1820,11 @@ Art. 92
 [Berichtigung vom 29. 4. 1986] fehlen, durch die für das Baugrundstück geltenden baupolizeilichen Masse
 (Bauabstände, Gebäudedimensionen) festgelegt. Vorbehalten bleiben dieser Nutzung allenfalls
 entgegenstehende Bestimmungen, insbesondere Artikel 9 Absatz 2 des Baugesetzes [BSG 721.0] und
-
 Artikel 12 hievor.
 2 Die Gemeinden können das Mass der zulässigen baulichen Nutzung mit besonderen Vorschriften
 
 bestimmen, namentlich mit
+
 a
 
 der Ausnützungsziffer (Verhältnis der Bruttogeschossfläche zur Grundstückfläche gemäss Art.
@@ -1924,12 +1921,12 @@ einer anderen Nutzungsart zugewiesene Grundstückteile.
 
 Nutzungen, soweit diese der Freihaltung dienen, anzurechnen sind.
 Art. 94
-
 1.2.2 Nutzungsübertragung
 1 Die beteiligten Grundeigentümer können mit Dienstbarkeitsvertrag vereinbaren, dass die noch nicht
 
 beanspruchte Nutzung eines Grundstücks auf die Bauparzelle übertragen wird. Die Übertragung ist jedoch
 nur zulässig unter unmittelbar aneinander angrenzenden Grundstücken derselben Zone.
+
 2 Der Dienstbarkeitsvertrag ist vor Baubeginn zur Eintragung im Grundbuch anzumelden.
 3 Die Gemeinde hat die Nutzungsübertragung im Ausnützungskataster (Art. 95) oder, wenn ein solcher
 
@@ -1995,10 +1992,10 @@ Aussenisolationen bis zur Aussenfläche des Isoliermaterials.
 Rohmauerwerk massgebend.
 Art. 99
 4. Zusätzlicher Wohnraum nach Artikel 81 Absatz 2 BauG
-
 ... [Aufgehoben am 26. 10. 1994]
 Art. 100
 5. Standortgebundene Bauvorhaben nach Artikel 86 Absatz 3 BauG; Begriff und Bedeutung
+
 1 Unter standortgebundenen Bauvorhaben im Sinne von Artikel 86 des Baugesetzes [BSG 721.0] sind
 
 Bauten und Anlagen verstanden, die notwendig und auf einen Standort im Schutzgebiet angewiesen sind.
@@ -2067,7 +2064,6 @@ Regierungsstatthalter gemäss Artikel 49 des Dekretes über das Baubewilligungsv
 [Fassung vom 25. 5. 2005]
 
 Art. 103 [Fassung vom 29. 10. 1997]
-
 4. Zuständigkeit des Amtes für Geoinformation [Fassung vom 26. 1. 2005]
 Das Amt für Geoinformation [Fassung vom 26. 1. 2005] :
 a
@@ -2082,10 +2078,10 @@ BauG) sowie deren Auflösungsbeschluss (Art. 36 Abs. 2 BUD [BSG 728.1]);
 
 c
 
-entscheidet über Verwaltungsbeschwerden gegen Beschlüsse der Gründungsversammlung und
-anderer Versammlungen der Umlegungsgenossenschaft (Art. 122 Abs. 3 BauG) sowie gegen
-Änderungen an Grundstücken des Umlegungsgebietes (Art. 16 Abs. 2 BUD); es kann
-Änderungen des Umlegungsgebietes beschliessen (Art. 16 Abs. 4 BUD);
+entscheidet über Beschwerden [Fassung vom 29. 10. 2008] gegen Beschlüsse der
+Gründungsversammlung und anderer Versammlungen der Umlegungsgenossenschaft (Art. 122
+Abs. 3 BauG) sowie gegen Änderungen an Grundstücken des Umlegungsgebietes (Art. 16 Abs.
+2 BUD); es kann Änderungen des Umlegungsgebietes beschliessen (Art. 16 Abs. 4 BUD);
 
 d
 
@@ -2118,9 +2114,9 @@ Gesuchstellers begründet ist; [Fassung vom 26. 10. 1994]
 
 c
 
-das Bauen aufgrund einer anderen Ausnahmebewilligung (Art. 26 BauG, Art. 66 SBG [BSG
-732.11]), wenn persönliche oder betriebliche Verhältnisse des Gesuchstellers den massgebenden
-wichtigen Grund bilden.
+das Bauen aufgrund einer anderen Ausnahmebewilligung (Art. 26 BauG, Art. 66 SBG
+[Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11] ), wenn persönliche oder
+betriebliche Verhältnisse des Gesuchstellers den massgebenden wichtigen Grund bilden.
 
 2 Rechtsnachfolger des Gesuchstellers können diese Bewilligung nur ausnützen, wenn sie ebenfalls die
 
@@ -2147,9 +2143,9 @@ benötigen, um die Einhaltung der Vorschriften dieser Verordnung zu prüfen.
 
 Bestimmungen dieser Verordnung zu überwachen und nötigenfalls durchzusetzen (Massnahmen gemäss
 Art. 45 ff. des Baugesetzes [BSG 721.0]).
-
 Art. 108
 9. Widerhandlungen, Strafen
+
 1 Widerhandlungen gegen die Bestimmungen dieser Verordnung werden mit Busse bis zu 10 000
 
 Franken bestraft. In schweren Fällen kann die Busse bis auf 40 000 Franken erhöht werden. In leichten
@@ -2301,7 +2297,6 @@ vom 24. 10. 2007] kann abgewichen werden, wenn es veränderte Verhältnisse oder
 
 Einsprachen gegen die aufgrund der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonale
 oder regionale Überbauungsordnungen [Fassung vom 24. 10. 2007] erfordern.
-
 2 Die Richtpläne sind beschlossenen Abweichungen im Verfahren nach Artikel 112 beziehungsweise 113
 
 anzupassen.
@@ -2374,10 +2369,10 @@ Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
 3 Die Baupolizeibehörde, bei Strassen die Strassenaufsichtsbehörde, kann für die Profilierung oder
 
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
-
 Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss aber gewährleistet sein.
 Art. 120
 4.1.3 Pflichten der Gemeinde und des Regierungsstatthalters
+
 1 Nach ihrer Annahme durch die Gemeinde sind Vorschriften und Pläne ohne Verzug dem
 
 Regierungsstatthalter in der im Vorprüfungsbericht verlangten Anzahl zuhanden des Amtes für Gemeinden
@@ -2406,8 +2401,8 @@ Stellungnahme.
 
 Gemeinden und Raumordnung auf Vollständigkeit und formelle Richtigkeit. Fehlende Unterlagen fordert er
 ein, fehlerhafte weist er zur Verbesserung an die Gemeinde zurück. Er gibt dem Amt für Gemeinden und
-Raumordnung von Gemeindebeschwerden Kenntnis, die gegen die zu genehmigenden Vorschriften
-erhoben worden sind.
+Raumordnung von Beschwerden [Fassung vom 29. 10. 2008] Kenntnis, die gegen die zu genehmigenden
+Vorschriften erhoben worden sind.
 Art. 121
 4.2 Kantonale Überbauungsordnungen
 1 Das Amt für Gemeinden und Raumordnung führt das Mitwirkungsverfahren nach Artikel 58 des
@@ -2447,13 +2442,13 @@ Stellung.
 entscheidet über unerledigte Einsprachen. Die Artikel 61 f. BauG gelten sinngemäss.
 Art. 122
 4.4 Geringfügige Änderung von Nutzungsplänen [Fassung vom 24. 10. 2007]
-
 1 Der Gemeinderat kann die geringfügige Änderung von Vorschriften und Plänen ohne Vorprüfung und
 
 ohne öffentliche Auflage beschliessen.
 2 Vor dem Beschluss ist den davon betroffenen Grundeigentümern, soweit sie der Änderung nicht
 
 unterschriftlich zugestimmt haben, mit eingeschriebenem Brief eine Frist von wenigstens zehn Tagen zur
+
 Einreichung einer Einsprache anzusetzen.
 3 Die abgeänderten Vorschriften und Pläne sind dem Amt für Gemeinden und Raumordnung in der mit
 
@@ -2551,15 +2546,16 @@ werden von der Baubewilligungsbehörde im Verfahren nach Artikel 43 des
 Baubewilligungsdekretes beurteilt.
 
 Art. 122c [Eingefügt am 26. 10. 1994]
-7. Erschliessungsprogramm (Art. 108 Abs. 3 BauG): Verfahren, Rechtsmittel
+7. Erschliessungsprogramm (Art. 108 Abs. 3 BauG):
+Verfahren [Fassung vom 29. 10. 2008]
 1 Das Erschliessungsprogramm der Gemeinde nach Artikel 108 Absatz 3 des Baugesetzes [BSG 721.0]
 
 unterliegt weder der Vorprüfung noch der Genehmigung durch das Amt für Gemeinden und Raumordnung.
 Die Gemeinde stellt jedoch dem Regierungsstatthalter und dem Amt für Gemeinden und Raumordnung zur
 Orientierung ein Exemplar des Erschliessungsprogramms zu.
-2 Der Gemeinderat veröffentlicht den Beschluss über das Erschliessungsprogramm. Der Beschluss kann
+2 Der Gemeinderat veröffentlicht den Beschluss über das Erschliessungsprogramm. [Fassung vom 29. 10.
 
-mit Gemeindebeschwerde angefochten werden.
+2008]
 3 Das Erschliessungsprogramm ist bei der zuständigen Gemeindestelle jedermann zur Einsichtnahme
 
 offen zu halten.
@@ -2610,6 +2606,7 @@ die Artikel 83, 87 und 103 bis zum Erlass der eidgenössischen Ausführungsveror
 Umweltschutzgesetz betreffend den Lärm.
 
 Bern, 6. März 1985
+
 Im Namen des Regierungsrats
 Der Präsident: Krähenbühl
 Der Staatsschreiber: Josi
@@ -2658,11 +2655,11 @@ Schlussbestimmungen
 Die Parkplatzverordnung für lufthygienische Massnahmengebiete vom 29. Juni 1994 wird
 aufgehoben
 20.9.2000 V
-
 BAG 00–82, in Kraft am 1. 12. 2000
 Übergangsbestimmung
 Gültige Beschneiungskonzepte, - sachpläne und -richtpläne gelten als solche im Sinne von Artikel 29a
 Absatz 2.
+
 25.10.2000 V
 über die Denkmalpflege, BAG 00–113 (Art. 43), in Kraft am 1. 1. 2001
 Übergangsbestimmungen
@@ -2700,3 +2697,10 @@ Gastgewerbeverordnung, BAG 08–42 (II.), in Kraft am 1. 7. 2008
 Übergangsbestimmung
 Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
 Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
+29.10.2008 V
+Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
+29.10.2008 V
+über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
+Kraft am 1. 1. 2009
