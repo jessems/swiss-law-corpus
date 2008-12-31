@@ -1,0 +1,70 @@
+---
+jurisdiction: "GL"
+number: "IV G/1/4"
+title: "Reglement über den Fonds für Natur- und Landschaftsschutz"
+lang: "de"
+version: "2009-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/1/4/versions/852/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7546"
+format: "lexwork"
+---
+
+IV G/1/4
+
+Reglement über den Fonds für Natur- und Landschaftsschutz
+
+Vom 05.05.2009 (Stand 01.01.2009)
+
+Der Regierungsrat,
+
+gestützt auf Artikel 16 Absatz 2 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz,[^1]
+
+beschliesst:
+
+###### Art. 1 Grundlage und Zweck
+
+<sup>1</sup> Der Fonds basiert auf Artikel 16 des Gesetzes über den Natur- und Heimatschutz. Er dient in erster Linie dem Ausgleich von unregelmässig anfallenden Einnahmen und für die Rückstellung unspezifischer Ersatzzahlungen und Bussen.
+
+###### Art. 2 Einnahmen und Entnahmen
+
+<sup>1</sup> Fällt der Nettoaufwand im Bereich des Naturschutzes (übrige Beiträge und Massnahmen Natur- und Landschaftsschutz minus Bundesbeiträge an den Naturschutz) in der Rechnung höher aus als budgetiert, ist diese Differenz dem Fonds für Natur- und Landschaftsschutz zugunsten der Laufenden Rechnung zu entnehmen. Im umgekehrten Fall (budgetierter Nettoaufwand ist höher als der effektive Nettoaufwand in der Rechnung) ist die Differenz zulasten der Laufenden Rechnung in den Fonds einzulegen.
+
+<sup>2</sup> Projektbezogene Entnahmen können von den zuständigen Stellen vorgenommen werden.
+
+<sup>3</sup> Die Ausgaben im Konto «Aufträge an Dritte Naturschutz» fallen nicht unter die Regelung gemäss Absatz 1.
+
+###### Art. 3 Ersatzzahlungen oder Bussen
+
+<sup>1</sup> Unspezifische Ersatzzahlungen und Bussen werden in den Fonds für Natur- und Landschaftsschutz eingelegt.
+
+###### Art. 4 Höchstbestand
+
+<sup>1</sup> Der Fonds darf den Bestand von 600 000 Franken nicht überschreiten. Ein über diesem Maximum liegender Saldo ist am Jahresende der Laufenden Rechnung des Kantons gutzuschreiben. Mittel gemäss Artikel 3 fallen bei der Berechnung des Höchstbestandes nicht in Betracht.
+
+###### Art. 5 Verwaltung
+
+<sup>1</sup> Die Verwaltung obliegt der Staatskasse.
+
+###### Art. 6 Übergangsbestimmung
+
+<sup>1</sup> Die bisherige Rückstellung für Natur- und Landschaft wird in den Fonds überführt.
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2009 in Kraft.
+
+SBE XI/3 240
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 05.05.2009 | 01.01.2009 | Erlass | Erstfassung | SBE XI/3 240 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.05.2009 | 01.01.2009 | Erstfassung | SBE XI/3 240 |
+
+[^1]: GS IV G/1/1
