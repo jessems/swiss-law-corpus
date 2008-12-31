@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)"
 short: "OMédv"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20080901-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
