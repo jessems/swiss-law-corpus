@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "923.01"
 title: "LOI sur la pêche"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c2740d23-ff3b-4dcd-a125-03a903cef5fb/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c8c09358-c21c-4ab5-bf49-855da0f0de1d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19924"
 format: "portal-html"
 ---
@@ -151,7 +151,7 @@ décrète
 - e. lorsque le titulaire a été condamné pour l'une des infractions à la législation sur la pêche[^3] ou sur la faune[^17] prévues par le Conseil d'Etat.
 - f. ...
 
-<sup>2</sup> La durée du retrait du permis et du droit de pêche est de cinq ans lorsqu'il s'agit de l'une des infractions énoncées sous lettres b) ou c) et de trois ans lorsqu'il s'agit d'une infraction énoncée sous lettre d). Le Conseil d'Etat fixe la durée du retrait du permis et du droit de pêche pour les infractions énoncées sous lettre e).
+<sup>2</sup> La durée du retrait du permis et du droit de pêche est de cinq ans lorsqu'il s'agit de l'une des infractions énoncées sous lettres b) ou c) et de trois ans lorsqu'il s'agit d'une infraction énoncée sous lettre d). Le règlement fixe la durée du retrait du permis et du droit de pêche pour les infractions énoncées sous lettre e).
 
 <sup>3</sup> Lorsque le titulaire fait l'objet d'une poursuite pénale pour infraction intentionnelle à la législation sur la pêche ou pour l'une des infractions mentionnées sous lettres b) à e) de l'alinéa 1, le permis peut être retiré par le service à titre de mesures provisionnelles jusqu'au prononcé définitif de l'autorité administrative ou judiciaire compétente.
 
@@ -365,11 +365,11 @@ décrète
 
 ###### Art. 56 Navigation[^47]
 
-<sup>1</sup> Dans la mesure où elle porte préjudice à la pêche ou à la faune aquatique, la navigation dans les rivières, les lacs et les étangs peut être restreinte ou interdite par le Conseil d'Etat.
+<sup>1</sup> Dans la mesure où elle porte préjudice à la pêche ou à la faune aquatique, la navigation dans les rivières, les lacs et les étangs peut être restreinte ou interdite par le département.
 
 <sup>2</sup> Si les circonstances l'exigent, le Conseil d'Etat peut prendre des mesures de caractère local ou régional afin de concilier les intérêts de la pêche, de la navigation et des autres activités nautiques, telle que la plongée au moyen de scaphandres autonomes.
 
-<sup>3</sup> Avant de prendre sa décision, le Conseil d'Etat consulte les communes intéressées.
+<sup>3</sup> Avant de prendre sa décision, l'autorité compétente consulte les communes intéressées.
 
 # Chapitre VI Mesures d'encouragement[^48]
 
@@ -472,7 +472,7 @@ décrète
 
 ###### Art. 66 Principe[^58]
 
-<sup>1</sup> Les décisions prises en vertu de la présente loi et de ses dispositions d'exécution peuvent faire l'objet d'un recours selon les dispositions générales sur l'organisation judiciaire et la procédure administrative.
+<sup>1</sup> La loi sur la procédure administrative[^59] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 67 Voies de droit des associations
 
@@ -482,17 +482,17 @@ décrète
 
 # Chapitre IX Dispositions pénales
 
-###### Art. 68 Pénalités[^59]
+###### Art. 68 Pénalités[^60]
 
 <sup>1</sup> Toute infraction à la présente loi ou à ses dispositions d'application est passible des pénalités prévues par le droit fédéral.
 
-###### Art. 69 Communication des décisions judiciaires[^60]
+###### Art. 69 Communication des décisions judiciaires[^61]
 
 <sup>1</sup> Toute ordonnance de non-lieu et tout jugement prononcés par une autorité judiciaire en matière de pêche doivent être communiqués in extenso au service au moment de leur notification aux parties, lorsque cette notification est prescrite par la loi, ou au moment du dépôt de la minute au greffe.
 
 <sup>2</sup> Si le service en fait la demande, le dossier doit lui être soumis.
 
-###### Art. 70 Répartition des amendes[^61]
+###### Art. 70 Répartition des amendes[^62]
 
 <sup>1</sup> Le produit des amendes de pêche est versé au fonds cantonal d'aménagement piscicole.
 
@@ -581,9 +581,9 @@ décrète
 [^56]: Historique: Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
 [^57]: Historique: Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
 [^58]: Historique: Modif. 5 du 28.10.2008 (Modification Art. 66; entrée en vigueur au 01.01.2009)
-[^59]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2-3; entrée en vigueur au 01.01.2011) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
-[^60]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 69; entrée en vigueur au 01.01.2007) / Modif. 6 du 19.05.2009 (Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^61]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 57, Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 57a; entrée en vigueur au 01.01.2017; Introduction Art. 57b; entrée en vigueur au 01.01.2017; Introduction Art. 57c; entrée en vigueur au 01.01.2017; Introduction Art. 57d; entrée en vigueur au 01.01.2017; Introduction Art. 57e; entrée en vigueur au 01.01.2017; Introduction Art. 57f; entrée en vigueur au 01.01.2017; Introduction Art. 57g; entrée en vigueur au 01.01.2017; Abrogation Art. 70; entrée en vigueur au 01.01.2017)
-[^62]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^59]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^60]: Historique: Modif. 6 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2-3; entrée en vigueur au 01.01.2011) / Modif. 8 du 13.09.2022 (Introduction Art. 59, Al. 3-4; entrée en vigueur au 01.01.2023; Introduction Art. 60, Al. 4-5; entrée en vigueur au 01.01.2023; Modification Al. 3; entrée en vigueur au 01.01.2023; Introduction Art. 68a; entrée en vigueur au 01.01.2023; Introduction Art. 68b; entrée en vigueur au 01.01.2023)
+[^61]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 69; entrée en vigueur au 01.01.2007) / Modif. 6 du 19.05.2009 (Introduction Art. 68, Al. 2-3; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^62]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 57, Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 57a; entrée en vigueur au 01.01.2017; Introduction Art. 57b; entrée en vigueur au 01.01.2017; Introduction Art. 57c; entrée en vigueur au 01.01.2017; Introduction Art. 57d; entrée en vigueur au 01.01.2017; Introduction Art. 57e; entrée en vigueur au 01.01.2017; Introduction Art. 57f; entrée en vigueur au 01.01.2017; Introduction Art. 57g; entrée en vigueur au 01.01.2017; Abrogation Art. 70; entrée en vigueur au 01.01.2017)
 [^63]: Règlement du 25.11.1998 sur la pêche dans les lacs de Joux, Brenet et Ter (BLV 923.01.2)
 [^64]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
