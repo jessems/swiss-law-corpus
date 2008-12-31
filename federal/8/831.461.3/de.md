@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778"
 title: "Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)"
 short: "BVV 3"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20080101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1778_1778_1778/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1778_1778_1778-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Beiträge an anerkannte Vorsorgeformen
 831.461.3
 
 (BVV 3)
-vom 13. November 1985 (Stand am 1. Januar 2008)
+vom 13. November 1985 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 82 Absatz 2 des Bundesgesetzes vom 25. Juni 19821
@@ -61,6 +61,11 @@ Vorsorge dienen. Sie können durch eine Risiko-Vorsorgeversicherung ergänzt wer
 
 der Eidgenössischen Steuerverwaltung einzureichen. Diese prüft, ob Form und
 Inhalt den gesetzlichen Vorschriften entsprechen und teilt das Ergebnis mit.
+Art. 2
+
+Begünstigte Personen
+
+1 Als Begünstigte sind folgende Personen zugelassen:
 
 AS 1985 1778
 1
@@ -73,15 +78,9 @@ AS 1986 326
 1
 
 831.461.3
-Art. 2
+a.
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-Begünstigte Personen
-
-1 Als Begünstigte sind folgende Personen zugelassen:
-
-a.
 
 im Erlebensfall der Vorsorgenehmer;
 
@@ -118,6 +117,7 @@ Erreichen des ordentlichen Rentenalters der AHV aufgeschoben werden.9
 2 Eine vorzeitige Ausrichtung der Altersleistungen ist zulässig bei Auflösung des
 
 Vorsorgeverhältnisses aus einem der folgenden Gründe:
+a.
 
 4
 5
@@ -129,10 +129,12 @@ Vorsorgeverhältnisses aus einem der folgenden Gründe:
 
 2
 
+wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen
+Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
+
 Fassung gemäss Anhang Ziff. 4 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Fassung gemäss Anhang Ziff. 2 der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 4279).
@@ -145,11 +147,6 @@ Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
 831.461.3
 
 BVV 3
-
-a.
-
-wenn der Vorsorgenehmer eine ganze Invalidenrente der eidgenössischen
-Invalidenversicherung bezieht und das Invaliditätsrisiko nicht versichert ist;
 
 b.
 
@@ -182,10 +179,9 @@ Rückzahlung von Hypothekardarlehen.12
 Artikeln 2–4 der Verordnung vom 3. Oktober 199414 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge.15
 6 Ist die versicherte Person verheiratet oder lebt sie in eingetragener Partnerschaft, so
 
-ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin
-oder der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht
-eingeholt werden oder wird sie verweigert, so kann die versicherte Person das
-Gericht anrufen.16
+ist die vorzeitige Ausrichtung der Altersleistungen nach den Absätzen 2 Buchstaben c und d sowie 3 nur zulässig, wenn der Ehegatte, die eingetragene Partnerin oder
+der eingetragene Partner schriftlich zustimmt. Kann die Zustimmung nicht eingeholt
+werden oder wird sie verweigert, so kann die versicherte Person das Gericht anrufen.16
 Art. 4
 
 Abtretung, Verpfändung und Verrechnung
@@ -193,7 +189,10 @@ Abtretung, Verpfändung und Verrechnung
 1 Für die Abtretung, Verpfändung und Verrechnung von Leistungsansprüchen gilt
 
 Artikel 39 BVG sinngemäss.17
+2 Für die Verpfändung des Vorsorgekapitals oder des Anspruchs auf Vorsorgeleis-
 
+tungen für das Wohneigentum der versicherten Person gilt Artikel 30b BVG oder
+Artikel 331d des Obligationenrechts18 und die Artikel 8–10 der Verordnung vom
 10
 11
 12
@@ -204,6 +203,7 @@ Artikel 39 BVG sinngemäss.17
 16
 
 17
+18
 
 Fassung gemäss Art. 22 Ziff. 2 der Freizügigkeitsverordnung vom 3. Okt. 1994, in Kraft
 seit 1. Jan. 1995 (SR 831.425).
@@ -216,11 +216,11 @@ Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (SR 831.411).
 SR 831.411
 Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit
 Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (SR 831.411).
-Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Fassung gemäss Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit
 Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (SR 831.411).
+SR 220
 
 3
 
@@ -228,10 +228,6 @@ Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (SR 831.411).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-2 Für die Verpfändung des Vorsorgekapitals oder des Anspruchs auf Vorsorgeleis-
-
-tungen für das Wohneigentum der versicherten Person gilt Artikel 30b BVG oder
-Artikel 331d des Obligationenrechts18 und die Artikel 8–10 der Verordnung vom
 3. Oktober 199419 über die Wohneigentumsförderung mit Mitteln der beruflichen
 Vorsorge sinngemäss.20
 3 Ansprüche auf Altersleistungen können dem Ehegatten ganz oder teilweise vom
@@ -246,23 +242,25 @@ Partnerschaft, wenn die beiden Partnerinnen oder Partner vereinbart haben, dass 
 Vermögen gemäss den Bestimmungen über die Errungenschaftsbeteiligung geteilt
 wird (Art. 25 Abs. 1 zweiter Satz des Partnerschaftsgesetzes vom 18. Juni 200422).23
 
-Art. 5
+Art. 524
 
 Anlagevorschriften
 
-1 Die Gelder der gebundenen Vorsorgevereinbarung dürfen nur bei oder durch Ver-
+1 Die Gelder der gebundenen Vorsorgevereinbarung sind als Spareinlagen (Konto-
 
-mittlung einer dem Bankengesetz vom 8. November 193424 unterstellten Bank angelegt werden.
-2 Anlagen, welche die Bankstiftung in eigenem Namen bei einer Bank macht, gelten
+lösung) bei einer dem Bankengesetz vom 8. November 193425 unterstellten Bank
+anzulegen, bei Anlagen in der Form der anlagegebundenen Sparlösung (Wertschriftensparen) durch Vermittlung einer solchen Bank.
+2 Gelder, welche die Bankstiftung im eigenen Namen bei einer Bank anlegt, gelten
 
-als Spareinlagen jedes einzelnen Vorsorgenehmers im Sinne des Bankengesetzes.
-3 Für die Anlage des Vermögens gelten die Artikel 71 Absatz 1 BVG und die Artikel
+als Spareinlagen jedes einzelnen Vorsorgenehmers im Sinne des Bankengesetzes
+vom 8. November 1934.
+3 Für die Anlage der Gelder der gebundenen Vorsorgevereinbarung gelten beim
 
-49–60 der Verordnung vom 18. April 198425 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2). Die in Artikel 54 Buchstabe b BVV 2
-vorgesehenen Begrenzungen gelten jedoch nicht für die Gewährung oder Ablösung
-von Hypothekardarlehen auf Wohneigentum, das dem Eigenbedarf des Vorsorgenehmers dient.
+Wertschriftensparen die Artikel 49–58 der Verordnung vom 18. April 198426 über
+die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) sinngemäss.
+Abweichend davon kann vollständig in ein kapitalerhaltendes Produkt oder eine
+Obligation guter Bonität investiert werden.
 
-18
 19
 20
 21
@@ -271,10 +269,10 @@ von Hypothekardarlehen auf Wohneigentum, das dem Eigenbedarf des Vorsorgenehmers
 
 24
 25
+26
 
 4
 
-SR 220
 SR 831.411
 Eingefügt durch Art. 20 der V vom 3. Okt. 1994 über die Wohneigentumsförderung mit
 Mitteln der beruflichen Vorsorge, in Kraft seit 1. Januar 1995 (SR 831.411).
@@ -283,6 +281,8 @@ SR 211.231
 Eingefügt durch Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
 Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
 SR 952.0
 SR 831.441.1
 
@@ -318,16 +318,16 @@ sie keiner Vorsorgeeinrichtung nach Artikel 80 BVG angehören.
 2 Sind beide Ehegatten oder beide eingetragenen Partnerinnen oder Partner erwerbs-
 
 tätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide
-diese Abzüge für sich beanspruchen.26
+diese Abzüge für sich beanspruchen.27
 3 Beiträge
 
 an anerkannte Vorsorgeformen können längstens bis fünf Jahre nach
-Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG27) geleistet
-werden.28
+Erreichen des ordentlichen Rentenalters der AHV (Art. 21 Abs. 1 AHVG28) geleistet
+werden.29
 
 4 Im Jahr, in dem die Erwerbstätigkeit beendet wird, kann der volle Beitrag geleistet
 
-werden.29
+werden.30
 Art. 8
 
 Bescheinigungspflichten
@@ -335,11 +335,15 @@ Bescheinigungspflichten
 Versicherungseinrichtungen und Bankstiftungen müssen den Vorsorgenehmern die
 erbrachten Beiträge und Leistungen bescheinigen.
 
-26
+3. Abschnitt: Inkrafttreten
+Art. 9
+1 Diese Verordnung tritt mit Ausnahme von Artikel 6 am 1. Januar 1987 in Kraft.
 
 27
+
 28
 29
+30
 
 Fassung gemäss Ziff. I 4 der V vom 29. Sept. 2006 über die Umsetzung des
 Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
@@ -356,19 +360,22 @@ der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5177).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-3. Abschnitt: Inkrafttreten
-Art. 9
-1 Diese Verordnung tritt mit Ausnahme von Artikel 6 am 1. Januar 1987 in Kraft.
 2 Artikel 6 tritt rückwirkend auf den 1. Januar 1985 in Kraft.
 
-Schlussbestimmung der Änd. vom 21. Febr. 200130
+Schlussbestimmung der Änd. vom 21. Februar 200131
 Den Vorsorgenehmerinnen der Jahrgänge 1944, 1945 und 1946 dürfen Altersleistungen frühestens sechs Jahre vor Erreichen des ordentlichen Rentenalters der AHV
-(Art. 21 Abs. 1 AHVG31) ausgerichtet werden.
+(Art. 21 Abs. 1 AHVG32) ausgerichtet werden.
 
-30
+Schlussbestimmung der Änderung vom 19. September 200833
+Die Anlage der Gelder der gebundenen Vorsorgevereinbarung ist bis zum 1. Januar
+2011 an die Bestimmungen dieser Änderung anzupassen.
+
 31
+32
+33
 
 6
 
 AS 2001 1068
 SR 831.10
+AS 2008 4651
