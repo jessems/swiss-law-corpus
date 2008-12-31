@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "912.510"
 title: "Verordnung zum Gesetz über die Fischerei im Kanton Basel-Stadt"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/10302/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/10304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2798"
 format: "pdf"
 ---
@@ -14,17 +14,17 @@ Fischereiverordnung
 912.510
 
 Verordnung zum Gesetz über die Fischerei
-im Kanton Basel-Stadt (Fischereiverordnung)
-Vom 18. März 20031)
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei2) und die dazugehörige
-Verordnung vom 24. November 19933) sowie gestützt auf § 3 des Gesetzes über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 19784),
+im Kanton Basel-Stadt (Fischereiverordnung)1)
+Vom 18. März 20032)
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei3) und die dazugehörige
+Verordnung vom 24. November 19934) sowie gestützt auf § 3 des Gesetzes über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 19785),
 beschliesst:
 Die Verordnung zum Gesetz über die Fischerei im Kanton BaselStadt (Fischereiverordnung) vom 1. März 1994 wird total revidiert:
 
 i. aufsichtsorgane
-Sicherheitsdepartement5)
+Departement für Wirtschaft, Soziales und Umwelt
 § 1. Die Aufsicht über die Fischerei im Kanton Basel-Stadt obliegt
-dem Sicherheitsdepartement5), das diese Aufgabe im Sinn von § 2 delegiert.
+dem Departement für Wirtschaft, Soziales und Umwelt, das diese Aufgabe im Sinn von § 2 delegiert.
 Fischereiaufsicht
 § 2. Die unmittelbare Aufsicht über die Fischerei übt die Fischereiaufsicht aus.
 2
@@ -37,20 +37,20 @@ Beizug der Fischereiberechtigten
 
 1)
 
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 9. 5. 2003.
-SR 923.0.
-3)
-SR 923.01.
-4)
-SG 912.500.
-5)
-§ 1 und Titel: Umbenennung «Polizei- und Militärdepartement des Kantons
-Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
-RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der ZuständigkeitsV vom 9. 12. 2008, § 3 Ziff. 123 (wirksam seit 1. 1. 2009, publiziert am
+18. 3. 2009, SG 153.110) ist die vorliegende V an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 samt Titel; 5 Abs. 2; 9; 28 Abs. 1;
+32 Abs. 3; 33).
 2)
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 9. 5. 2003.
+3)
+SR 923.0.
+4)
+SR 923.01.
+5)
+SG 912.500.
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 912.510
 
@@ -68,7 +68,8 @@ bestanden hat. Die Fischereiaufsicht kann Ausnahmebewilligungen erteilen. Person
 haben, sind von der Fischerprüfung befreit.
 2
 Die Fischerprüfung im Kanton Basel-Stadt wird von der Fischereiaufsicht abgenommen, die in Absprache mit den Fischereiberechtigten
-die Prüfungsmodalitäten in einem Reglement festlegt. Die Prüfungsgebühren werden durch das Sicherheitsdepartement6) festgelegt.
+die Prüfungsmodalitäten in einem Reglement festlegt. Die Prüfungsgebühren werden durch das Departement für Wirtschaft, Soziales und
+Umwelt festgelegt.
 3
 Für die Anerkennung ausserkantonaler und ausländischer Fischerprüfungen ist die Fischereiaufsicht zuständig.
 4
@@ -93,11 +94,7 @@ Die Karte berechtigt ebenfalls zur Angelfischerei im Rhein, Stadtbann, vom Ufer 
 können Besitzerinnen und Besitzern von Fischerkarten IV bis VI
 den Fischfang im Umkreis ihres Galgens erlauben.
 
-6)
-
 2
-
-§ 5 Abs. 2: Siehe Fussnote 5.
 
 Fischereiverordnung
 
@@ -116,8 +113,9 @@ h) Fischerkarte VII (Tageskarte), berechtigt zum Fischen in Wiese
 oder Birs (zuständig für die Ausgabe dieser Fischerkarte ist der/die
 jeweilige Pächter/in).
 Fischen im Rheinhafengebiet
-§ 7. Das Fischen im Gebiet des Rheinhafens ist verboten. Die Rheinschifffahrtsdirektion kann Ausnahmen bewilligen.
 2
+
+§ 7.6) Das Fischen im Gebiet des Rheinhafens ist verboten.
 Das Hafengebiet umfasst:
 a) Den Rheinhafen St. Johann, welcher sich linksrheinisch von oberhalb der Dreirosenbrücke (Rhein-km 167,8) bis zur Landesgrenze
 mit Frankreich (Rhein-km 168,4) erstreckt, und
@@ -136,16 +134,18 @@ durch den jeweiligen Pachtvertrag geregelt.
 Für die Wiese und die Birs im Stadtbann Basel dürfen höchstens je
 45 Fischerkarten ausgegeben werden.
 Verfahren
-§ 9. Das Sicherheitsdepartement7) bietet die Pacht vorerst zu einer
-vom Regierungsrat festgelegten Pauschale dem Kantonalen FischereiVerband Basel-Stadt oder allfälligen Rechtsnachfolgenden an. Schlägt
-der Verband die Pacht aus, kommen die Pachtgewässer zum öffentlichen Angebot.
+§ 9. Das Departement für Wirtschaft, Soziales und Umwelt bietet die
+Pacht vorerst zu einer vom Regierungsrat festgelegten Pauschale dem
+Kantonalen Fischerei-Verband Basel-Stadt oder allfälligen Rechtsnachfolgenden an. Schlägt der Verband die Pacht aus, kommen die
+Pachtgewässer zum öffentlichen Angebot.
 
-7)
+6)
 
-§ 9: Siehe Fussnote 5.
+§ 7 Abs. 1 in der Fassung von § 3 Ziff. 123 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 912.510
 
@@ -261,7 +261,7 @@ Nachtfischverbot
 Die Fischereiaufsicht kann Ausnahmen bewilligen.
 
 5
-1. 1. 2007 75
+1. 1. 2009 81
 
 912.510
 
@@ -345,7 +345,7 @@ Beitrag an die Bewirtschaftung
 die Verwendung dieses Betrages entscheidet die Fischereiaufsicht.
 
 7
-1. 1. 2007 75
+1. 1. 2009 81
 
 912.510
 
@@ -358,14 +358,15 @@ Gefischt werden darf nur mit der Setzangel oder mit der fliegenden
 Angel.
 3
 Die Fischereiaufsicht erhebt eine Gebühr von Fr. 10.– pro Tag und Fischerin bzw. Fischer.
-Verzugszins und Mahngebühren 8)
-§ 27a.8) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
+Verzugszins und Mahngebühren 7)
+§ 27a.7) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
 vi. besondere bestimmungen
 Galgen und Wehre
-§ 28. Das Baudepartement bestimmt im Einvernehmen mit den Fischereiberechtigten über Gesuche für den Neubau oder die Versetzung
-von Galgen, Bootsankerplätzen, die Errichtung von Wehren und dergleichen. Einrichtungen oder Veränderungen im Flussbett oder an den
-Ufern, die eine Änderung des Flusslaufes bezwecken, sind untersagt.
+§ 28. Das Bau- und Verkehrsdepartement bestimmt im Einvernehmen mit den Fischereiberechtigten über Gesuche für den Neubau oder
+die Versetzung von Galgen, Bootsankerplätzen, die Errichtung von
+Wehren und dergleichen. Einrichtungen oder Veränderungen im Flussbett oder an den Ufern, die eine Änderung des Flusslaufes bezwecken,
+sind untersagt.
 2
 Die Pächterinnen und Pächter sowie die Fischerinnen und Fischer
 sind für Beschädigungen, die sie fremdem Eigentum oder Flussbauten
@@ -375,17 +376,8 @@ Verwendung von Schadenersatzleistungen
 ausgerichteten Schadenersatzbeträge sind nach den Weisungen der Fischereiaufsicht innerhalb einer von dieser festgesetzten Frist für den
 zusätzlichen Einsatz von Fischen zum Wiederaufbau eines gesunden
 Fischbestandes zu verwenden.
-Bewilligungsverfahren bei technischen Eingriffen
-§ 30. Technische Eingriffe im Sinn von Art. 8 Abs. 1 des Bundesgesetzes über die Fischerei bedürfen, soweit sie die Interessen der Fischerei
-berühren können, der Zustimmung der Fischereiaufsicht.
-2
-Gesuche für technische Eingriffe sind beim Tiefbauamt Basel-Stadt
-(Allmendverwaltung) einzureichen, das die erforderliche Vernehmlassung mit Einbezug der Fischereiaufsicht durchführt.
-3
-Die Fischereiaufsicht teilt ihren Entscheid samt Begründung der Bewilligungsinstanz schriftlich mit.
-4
-Das Bewilligungsverfahren bei technischen Eingriffen am Weilmühleteich in Riehen richtet sich nach Gemeinderecht.
-8)
+
+7)
 
 8
 
@@ -396,6 +388,16 @@ Fischereiverordnung
 
 912.510
 
+Bewilligungsverfahren bei technischen Eingriffen
+§ 30. Technische Eingriffe im Sinn von Art. 8 Abs. 1 des Bundesgesetzes über die Fischerei bedürfen, soweit sie die Interessen der Fischerei
+berühren können, der Zustimmung der Fischereiaufsicht.
+2
+Gesuche für technische Eingriffe sind beim Tiefbauamt Basel-Stadt
+(Allmendverwaltung) einzureichen, das die erforderliche Vernehmlassung mit Einbezug der Fischereiaufsicht durchführt.
+3
+Die Fischereiaufsicht teilt ihren Entscheid samt Begründung der Bewilligungsinstanz schriftlich mit.
+4
+Das Bewilligungsverfahren bei technischen Eingriffen am Weilmühleteich in Riehen richtet sich nach Gemeinderecht.
 Ausführung der technischen Eingriffe
 § 31. Jeder bewilligte technische Eingriff in ein Gewässer im Sinn von
 Art. 8 Abs. 1 des Bundesgesetzes über die Fischerei, welcher voraussehbare Auswirkungen auf den Fischbestand hat, ist mindestens fünf Arbeitstage vor Beginn der Arbeiten der Fischereiaufsicht zur Kenntnis
@@ -412,24 +414,30 @@ vii. strafbestimmungen
 2
 Die Strafbestimmungen des Bundesgesetzes über die Fischerei bleiben vorbehalten.
 3
-Bei Zuwiderhandlungen im Sinn von Abs. 1 kann das Sicherheitsdepartement9) die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
+Bei Zuwiderhandlungen im Sinn von Abs. 1 kann das Departement
+für Wirtschaft, Soziales und Umwelt die Ausübung der Fischerei für
+eine Dauer bis zu fünf Jahren verbieten.
 Rechtsmittel
-§ 33. Gegen Verfügungen der Fischereiaufsicht kann an das Polizeiund Militärdepartement rekurriert werden. Im übrigen gelten die Bestimmungen von §§ 41ff. des Gesetzes betreffend die Organisation des
-Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
-22. April 1976.
+§ 33. Gegen Verfügungen der Fischereiaufsicht kann an das Departement für Wirtschaft, Soziales und Umwelt rekurriert werden. Im übrigen gelten die Bestimmungen von §§ 41ff. des Gesetzes betreffend die
+Organisation des Regierungsrates und der Verwaltung des Kantons
+Basel-Stadt vom 22. April 1976.
+
+9
+1. 1. 2009 81
+
+912.510
+
+Jagd und Fischerei
 
 viii. schlussbestimmungen
 Diese Verordnung ist zu publizieren; sie wird unter Vorbehalt der
 Genehmigung durch das Eidgenössische Departement für Umwelt,
-Verkehr, Energie und Kommunikation per 1. Januar 2003 wirksam.10)
+Verkehr, Energie und Kommunikation per 1. Januar 2003 wirksam.8)
 Auf den gleichen Zeitpunkt hin wird die Verordnung zum Gesetz über
 die Fischerei im Kanton Basel-Stadt vom 1. März 1994 aufgehoben.
 
-9)
-10)
+8)
 
-§ 32 Abs. 3: Siehe Fussnote 5.
 Publiziert am 26. 3. 2003.
 
-9
-1. 1. 2007 75
+10
