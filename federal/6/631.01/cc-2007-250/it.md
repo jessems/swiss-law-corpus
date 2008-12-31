@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sulle dogane
 631.01
 
 (OD)
-del 1° novembre 2006 (Stato 1° gennaio 2008)
+del 1° novembre 2006 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 8 capoverso 2, 9, 11 capoverso 4, 12 capoverso 4,
@@ -231,7 +231,7 @@ sono destinati a essere utilizzati in proprio nel territorio doganale.
 RS 192.12
 RS 631.144.0
 RS 631.145.0
-Nuovo testo giusta il n. 7 dell'all. dell'O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Nuovo testo giusta il n. 7 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
 
 3
 
@@ -1504,9 +1504,9 @@ presso la Direzione generale delle dogane, sono ritenute accettate ai sensi dell
 20
 
 RS 916.121.10
-Abrogato dal n. II dell'O del 14 nov. 2007, con efetto dal 1° gen. 2008 (RU 2007 6265).
+Abrogato dal n. II dell’O del 14 nov. 2007, con efetto dal 1° gen. 2008 (RU 2007 6265).
 RS 916.121.10
-Nuovo testo giusta il n. II dell' O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6265).
 RS 916.121.10; RU 2007 6265
 
@@ -1569,7 +1569,7 @@ Provviste da viaggio
 La quantità di derrate alimentari e di bevande analcoliche pronte per l’uso che corrisponde al consumo giornaliero di una persona è esente da dazio.
 18
 
-Nuovo testo giusta il n. II dell' O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6265).
 
 21
@@ -4149,8 +4149,7 @@ Garanzia generale e garanzia singola
 
 a.
 
-una banca con sede in Svizzera, sottoposta alla vigilanza della Commissione
-federale delle banche; o
+una banca con sede in Svizzera, sottoposta alla vigilanza dell'Autorità di vigilanza dei mercati finanziari29; o
 
 b.
 
@@ -4170,6 +4169,18 @@ Determinazione dell’importo della fideiussione
 
 L’Amministrazione delle dogane fissa l’importo massimo garantito (somma della
 fideiussione).
+
+29
+
+56
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+631.01
+
+O sulle dogane
+
 Art. 199
 
 Costituzione della fideiussione
@@ -4178,12 +4189,6 @@ Costituzione della fideiussione
 1 La fideiussione si considera giuridicamente costituita, solo se il fideiussore ha
 
 firmato il modulo ufficiale previsto per la fideiussione.
-56
-
-631.01
-
-O sulle dogane
-
 2 Per le persone giuridiche, la facoltà di costituire la fideiussione è data dopo l’auto-
 
 rizzazione alla firma.
@@ -4255,16 +4260,14 @@ crediti doganali, se:
 a.
 
 è avviata una procedura di fallimento nei confronti del debitore doganale; o
-
-b.
-
-è avviata una procedura di fallimento nei confronti del fideiussore ed esistono crediti doganali nei confronti di questa persona.
-
 57
 
 631.01
+b.
 
 Ordinamento generale
+
+è avviata una procedura di fallimento nei confronti del fideiussore ed esistono crediti doganali nei confronti di questa persona.
 
 2 Se l’Amministrazione delle dogane rinuncia alla dichiarazione di cui al capoverso
 
@@ -4342,13 +4345,13 @@ c.
 il fideiussore non è in grado di adempiere gli obblighi finanziari o è stata
 avviata una procedura di fallimento nei suoi confronti; o
 
-d.
-
-gli eredi del fideiussore non sono in grado di adempiere gli obblighi finanziari.
-
 631.01
 
 O sulle dogane
+
+d.
+
+gli eredi del fideiussore non sono in grado di adempiere gli obblighi finanziari.
 
 2 Essa invita il debitore a prestare una nuova garanzia entro un determinato termine.
 3 Se, entro il termine dato, non è prestata alcuna garanzia, l’Amministrazione delle
@@ -4382,7 +4385,7 @@ Contenuto
 
 L’ordine di prestare garanzia deve contenere quanto segue:
 
-29
+30
 
 a.
 
@@ -4421,12 +4424,11 @@ ufficio competente di ricezione della garanzia;
 i.
 
 indicazione che le condizioni dell’obbligo di risarcimento dell’Amministrazione delle dogane sono rette dalle disposizioni della legge del 14 marzo
-195829 sulla responsabilità;
+195830 sulla responsabilità;
 
 j.
 
 rimedi giuridici.
-
 RS 170.32
 
 59
@@ -4457,7 +4459,7 @@ nel luogo di sequestro.
 documento di sequestro una domanda di esecuzione all’ufficio d’esecuzione competente nel luogo di sequestro.
 4 Sono applicabili le corrispondenti disposizioni della legge federale dell’11 aprile
 
-188930 sull’esecuzione e sul fallimento.
+188931 sull’esecuzione e sul fallimento.
 5 In casi particolari si può rinunciare al sequestro di valori patrimoniali. I capoversi 1
 
 lettera b, 3 e 4 nonché l’articolo 209 lettere f e i non sono applicabili in questi casi.
@@ -4492,7 +4494,7 @@ Crediti doganali non ancora esigibili
 Sono equiparati a un credito doganale non ancora esigibile:
 a.
 
-30
+31
 
 60
 
@@ -4765,21 +4767,21 @@ i compiti attribuiti all’Amministrazione delle dogane lo richiedono.
 
 rilievo di dati biometrici:
 
-31
 32
+33
 
 64
 
 a.
 
 nei casi previsti dall’articolo 103 capoverso 1 lettere a e b LD, mediante le
-impronte digitali e del palmo della mano: il trattamento dei dati è disciplinato dall’ordinanza del 21 novembre 200131 sul trattamento dei dati segnaletici;
+impronte digitali e del palmo della mano: il trattamento dei dati è disciplinato dall’ordinanza del 21 novembre 200132 sul trattamento dei dati segnaletici;
 
 b.
 
 nei casi previsti dall’articolo 103 capoverso 1 lettera a LD mediante:
 1. un profilo del DNA: il trattamento dei dati è disciplinato dalla legge del
-20 giugno 200332 sui profili del DNA,
+20 giugno 200333 sui profili del DNA,
 
 RS 361.3
 RS 363
@@ -4788,8 +4790,8 @@ RS 363
 
 O sulle dogane
 
-2.33 le immagini del viso: il trattamento è disciplinato dall’ordinanza del
-4 aprile 200734 sul trattamento dei dati AFD.
+2.34 le immagini del viso: il trattamento è disciplinato dall’ordinanza del
+4 aprile 200735 sul trattamento dei dati AFD.
 4 Essa deve cancellare i dati rilevati non appena:
 
 a.
@@ -4824,8 +4826,9 @@ sostanze irritanti;
 
 c.
 
-armi da fuoco.
+armi da fuoco;
 
+d.36 dispositivi inabilitanti non letali.
 2 Quali mezzi di autodifesa e coattivi possono essere impiegati segnatamente:
 
 a.
@@ -4849,6 +4852,31 @@ e.
 cani di servizio.
 
 3 Il DFF disciplina l’impiego di altri mezzi di autodifesa e coattivi equivalenti.
+2bis Le guardie di sicurezza adottano i provvedimenti necessari quando è minacciata
+la sicurezza dei passeggeri, dell’equipaggio o dell’aeromobile. Possono ricorrere alla
+coercizione e a misure di polizia conformemente alla legge federale del 20 marzo
+200837 sulla coercizione e alle sue disposizioni esecutive.38
+
+34
+35
+36
+37
+38
+
+Nuovo testo giusta l’art. 14 dell’O del 4 apr. 2007 sul trattamento dei dati AFD
+(RS 631.061).
+RS 631.061
+Introdotta dal n. 2 dell'all. all'O del 12 nov. 2008 concernente i poteri di polizia
+dell’esercito, in vigore dal 1° gen. 2009 (RS 364.3).
+RS 364
+Introdotto dal n. 2 dell'all. all'O del 12 nov. 2008 concernente i poteri di polizia
+dell’esercito, in vigore dal 1° gen. 2009 (RS 364.3).
+
+65
+
+631.01
+
+Ordinamento generale
 
 Art. 228
 
@@ -4858,10 +4886,6 @@ del Corpo delle guardie di confine
 
 Il seguente personale dell’Amministrazione delle dogane al di fuori del Corpo delle
 guardie di confine può impiegare armi e altri mezzi di autodifesa e coattivi:
-
-33
-34
-
 a.
 
 il personale della sezione Servizio inquirente delle direzioni di circondario;
@@ -4874,16 +4898,6 @@ c.
 
 il personale delle squadre mobili per controlli nel territorio doganale o a
 domicilio.
-
-Nuovo testo giusta l’art. 14 dell’O del 4 apr. 2007 sul trattamento dei dati AFD
-(RS 631.061).
-RS 631.64
-
-65
-
-631.01
-
-Ordinamento generale
 
 Art. 229
 
@@ -4920,6 +4934,9 @@ Condizioni per l’impiego della coercizione
 Il Corpo delle guardie di confine e il personale di cui all’articolo 228 possono
 impiegare la coercizione per adempiere i loro compiti e mantenere o ripristinare una
 situazione di legalità, segnatamente:
+
+66
+
 a.
 
 per controllare le persone;
@@ -4950,6 +4967,10 @@ g.
 
 per mantenere l’ordine e la sicurezza pubblici;
 
+631.01
+
+O sulle dogane
+
 h.
 
 per proteggere le autorità, gli edifici e le installazioni della Confederazione;
@@ -4968,15 +4989,9 @@ Condizioni per l’uso di armi da fuoco
 sensi dell’articolo 106 capoverso 1 lettera c LD, segnatamente:
 a.
 
-66
-
 quando persone che hanno commesso una grave infrazione o che sono
 sospettati di averla commessa, tentano di sottrarsi con la fuga al fermo o a un
 arresto già eseguito;
-
-631.01
-
-O sulle dogane
 
 b.
 
@@ -5033,7 +5048,13 @@ Se una persona, alla quale si riferisce la richiesta di assistenza amministrativ
 un’autorità estera, si rifiuta di collaborare, l’Amministrazione delle dogane emana
 una decisione sull’obbligo di collaborare e di edizione conformemente all’articolo
 115 capoverso 4 LD.
+
+67
+
+631.01
 Art. 235
+
+Ordinamento generale
 
 Formazione professionale superiore
 (art. 130 LD e art. 37 cpv. 3 LPers)
@@ -5042,21 +5063,12 @@ Formazione professionale superiore
 
 superiore del personale dell’Amministrazione delle dogane quale organizzazione del
 mondo del lavoro ai sensi dell’articolo 28 capoverso 2 della legge del 13 dicembre
-200235 sulla formazione professionale.
+200239 sulla formazione professionale.
 2 Essa è competente per l’emanazione di corrispondenti disposizioni e disciplina,
 
 segnatamente per quanto riguarda gli esami federali di professione e gli esami professionali federali superiori per il personale dell’Amministrazione delle dogane, le
 condizioni d’ammissione, i contenuti, le procedure di qualifica, gli attestati e i titoli.
-35
-
-RS 412.10
-
-67
-
-631.01
 Art. 236
-
-Ordinamento generale
 
 Divieto di fotografare e di filmare
 (art. 127 cpv. 2 e 130 LD)
@@ -5082,7 +5094,7 @@ Decisione circa l’obbligo di pagamento
 
 (art. 90 LD) e oggetto di un’infrazione non sono già stati determinati in occasione di
 un’imposizione doganale, è deciso l’obbligo di pagamento secondo gli articoli 12
-capoversi 1 e 2 e 63 della legge federale del 22 marzo 197436 sul diritto penale
+capoversi 1 e 2 e 63 della legge federale del 22 marzo 197440 sul diritto penale
 amministrativo (DPA).
 2 La decisione circa l’obbligo di pagamento è intimata di regola all’imputato con-
 
@@ -5094,20 +5106,14 @@ Decisione di constatazione
 
 1 Se l’imputato non è stato dichiarato soggetto all’obbligo di pagamento conforme-
 
-mente all’articolo 12 capoversi 1 e 2 DPA37 o, in caso di semplice infrazione dei
-divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può
-chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una
-decisione di constatazione.
-2 Se entra in considerazione un obbligo di pagamento solidale dell’imputato confor-
-
-memente all’articolo 12 capoverso 3 DPA, è emessa d’ufficio una decisione di
-constatazione.
-
-36
-37
+mente all’articolo 12 capoversi 1 e 2 DPA41 o, in caso di semplice infrazione dei
+39
+40
+41
 
 68
 
+RS 412.10
 RS 313.0
 RS 313.0
 
@@ -5115,6 +5121,13 @@ RS 313.0
 
 O sulle dogane
 
+divieti o di semplice inosservanza di prescrizioni d’ordine, non riconosce la classificazione tariffale, la quantità o il valore indicati nel processo verbale finale, egli può
+chiedere entro il termine determinante ai sensi dell’articolo 61 capoverso 3 DPA una
+decisione di constatazione.
+2 Se entra in considerazione un obbligo di pagamento solidale dell’imputato confor-
+
+memente all’articolo 12 capoverso 3 DPA, è emessa d’ufficio una decisione di
+constatazione.
 Art. 240
 
 Scoperta dell’infrazione dei divieti dopo l’imposizione doganale
@@ -5127,63 +5140,51 @@ Titolo 6: Disposizioni finali
 Art. 241
 
 Modifica di allegati e appendici di trattati internazionali
-(art. 48a cpv. 1 LOGA38)
+(art. 48a cpv. 1 LOGA42)
 
 Il DFF è autorizzato ad approvare le modifiche di allegati e appendici dei seguenti
 trattati internazionali:
 
-38
-39
-40
-41
 42
 43
 44
 45
 46
 47
+48
+49
 
 1.
 
-Convenzione internazionale del 21 ottobre 198239 sull’armonizzazione dei
+Convenzione internazionale del 21 ottobre 198243 sull’armonizzazione dei
 controlli delle merci alle frontiere;
 
 2.
 
-Convenzione internazionale del 18 maggio 197340 per la semplificazione e
+Convenzione internazionale del 18 maggio 197344 per la semplificazione e
 l’armonizzazione dei sistemi doganali;
 
 3.
 
-Convenzione del 26 giugno 199041 relativa all’ammissione temporanea;
+Convenzione del 26 giugno 199045 relativa all’ammissione temporanea;
 
 4.
 
-Convenzione doganale del 6 dicembre 196142 concernente libretti A.T.A.
+Convenzione doganale del 6 dicembre 196146 concernente libretti A.T.A.
 per l’ammissione temporanea delle merci;
 
 5.
 
-Convenzione doganale del 2 dicembre 197243 concernente i contenitori;
+Convenzione doganale del 2 dicembre 197247 concernente i contenitori;
 
 6.
 
-Convenzione doganale del 4 giugno 195444 concernente l’importazione temporanea dei veicoli stradali privati;
+Convenzione doganale del 4 giugno 195448 concernente l’importazione temporanea dei veicoli stradali privati;
 
 7.
 
-Convenzione doganale del 18 maggio 195645 concernente l’importazione
+Convenzione doganale del 18 maggio 195649 concernente l’importazione
 temporanea, per uso privato, di imbarcazioni da diporto e di aeromobili;
-
-8.
-
-Convenzione doganale del 14 novembre 197546 concernente il trasporto
-internazionale di merci con libretti TIR;
-
-9.
-
-Convenzione doganale del 18 maggio 195647 concernente l’importazione
-temporanea di veicoli stradali commerciali;
 
 L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione
 (RS 172.010).
@@ -5194,8 +5195,6 @@ RS 0.631.244.57
 RS 0.631.250.112
 RS 0.631.251.4
 RS 0.631.251.7
-RS 0.631.252.512
-RS 0.631.252.52
 
 69
 
@@ -5203,35 +5202,45 @@ RS 0.631.252.52
 
 Ordinamento generale
 
-10. Protocollo d’emendamento del 26 giugno 199948 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei sistemi doganali.
+8.
+
+Convenzione doganale del 14 novembre 197550 concernente il trasporto
+internazionale di merci con libretti TIR;
+
+9.
+
+Convenzione doganale del 18 maggio 195651 concernente l’importazione
+temporanea di veicoli stradali commerciali;
+
+10. Protocollo d’emendamento del 26 giugno 199952 della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l’armonizzazione dei sistemi doganali.
 Art. 242
 
 Approvazione di convenzioni su uffici a controlli nazionali abbinati
-(art. 48a cpv. 1 LOGA49)
+(art. 48a cpv. 1 LOGA53)
 
 Il DFF è autorizzato ad approvare convenzioni riguardanti uffici a controlli nazionali
 abbinati conformemente ai seguenti accordi internazionali:
 1.
 
-Convenzione del 1° giugno 196150 tra la Confederazione Svizzera e la
+Convenzione del 1° giugno 196154 tra la Confederazione Svizzera e la
 Repubblica federale di Germania relativa agli uffici a controlli nazionali
 abbinati e al controllo in corso di viaggio;
 
 2.
 
-Convenzione del 2 settembre 196351 tra la Confederazione Svizzera e la
+Convenzione del 2 settembre 196355 tra la Confederazione Svizzera e la
 Repubblica d’Austria relativa agli uffici a controlli nazionali abbinati e al
 controllo in corso di viaggio;
 
 3.
 
-Convenzione del 28 settembre 196052 tra la Confederazione Svizzera e la
+Convenzione del 28 settembre 196056 tra la Confederazione Svizzera e la
 Francia concernente gli uffici a controlli nazionali abbinati e i controlli in
 corso di viaggio;
 
 4.
 
-Convenzione dell’11 marzo 196153 tra la Confederazione Svizzera e la
+Convenzione dell’11 marzo 196157 tra la Confederazione Svizzera e la
 Repubblica Italiana relativa agli uffici a controlli nazionali abbinati e al controllo in corso di viaggio.
 
 Art. 243
@@ -5243,22 +5252,20 @@ In caso di importazioni di prodotti agricoli, per i quali sono fissate aliquote 
 doganale o a un’aliquota ridotta, l’Ufficio federale dell’agricoltura può fatturare la
 differenza di dazio per conto dell’Amministrazione delle dogane. L’Ufficio federale
 dell’agricoltura ne informa l’Amministrazione delle dogane.
-Art. 244
 
-Diritto previgente: abrogazione e modifica
-
-1 L’abrogazione del diritto previgente è disciplinata nell’allegato 3.
-2 La modifica del diritto vigente è disciplinata nell’allegato 4.
-
-48
-49
 50
 51
 52
 53
+54
+55
+56
+57
 
 70
 
+RS 0.631.252.512
+RS 0.631.252.52
 RS 0.631.20. Non ancora pubblicato nella RU.
 RS 172.010
 RS 0.631.252.913.690
@@ -5270,6 +5277,13 @@ RS 0.631.252.945.460
 
 O sulle dogane
 
+Art. 244
+
+Diritto previgente: abrogazione e modifica
+
+1 L’abrogazione del diritto previgente è disciplinata nell’allegato 3.
+2 La modifica del diritto vigente è disciplinata nell’allegato 4.
+
 Art. 245
 
 Disposizioni transitorie relative al perfezionamento passivo
@@ -5280,7 +5294,7 @@ di prodotti agricoli e prodotti di base
 
 s’intendono prodotti valorizzabili della produzione vegetale e della detenzione di
 animali da reddito nel territorio doganale ai sensi dell’articolo 3 capoverso 1 lettera a
-della legge del 29 aprile 199854 sull’agricoltura.
+della legge del 29 aprile 199858 sull’agricoltura.
 2 La Direzione generale delle dogane presenta, per parere, una domanda per il rila-
 
 scio di un’autorizzazione alle organizzazioni e agli uffici federali interessati, se ciò è
@@ -5291,19 +5305,19 @@ Art. 246
 Disposizione transitoria per la Posta svizzera
 
 In deroga agli articoli 145–150, per gli invii postali riservati e non riservati di cui
-agli articoli 3 e 4 LPO55, che sono trasportati dalla Posta Svizzera nell’ambito del
-servizio universale, gli articoli 2–19 dell’ordinanza del 2 febbraio 197256 concernente lo sdoganamento degli invii postali sono applicabili al massimo fino al 31 dicembre 2008.
+agli articoli 3 e 4 LPO59, che sono trasportati dalla Posta Svizzera nell’ambito del
+servizio universale, gli articoli 2–19 dell’ordinanza del 2 febbraio 197260 concernente lo sdoganamento degli invii postali sono applicabili al massimo fino al 31 dicembre 2008.
 Art. 247
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo
-200557 sulle dogane.
+200561 sulle dogane.
 
-54
-55
-56
-57
+58
+59
+60
+61
 
 RS 910.1
 RS 783.0
@@ -5399,39 +5413,40 @@ Allegato 2
 Merci sensibili
 Per merci sensibili s’intendono:
 
-58
-59
-60
-61
 62
 63
+
 64
+65
+66
+67
+68
 
 74
 
 1.
 
 merci, indipendentemente dalla quantità, che presentano ingenti rischi di
-frode conformemente all’allegato I della Convenzione del 20 maggio 198758
+frode conformemente all’allegato I della Convenzione del 20 maggio 198762
 relativa ad un regime comune di transito;
 
 2.
 
-animali, piante e merci conformemente all’articolo 1 capoversi 1 e 2 dell’ordinanza del 19 agosto 198159 sulla conservazione delle specie;
+animali, piante e merci conformemente all’articolo 1 capoversi 1 e 2 dell’ordinanza del 19 agosto 198163 sulla conservazione delle specie;
 
 3.
 
 materiale bellico conformemente all’articolo 5 della legge federale del
-13 dicembre 199660 sul materiale bellico;
+13 dicembre 199664 sul materiale bellico;
 
 4.
 
 armi, accessori di armi e munizione conformemente all’articolo 4 della legge
-del 20 giugno 199761 sulle armi;
+del 20 giugno 199765 sulle armi;
 
 5.
 
-le seguenti merci conformemente alla legge del 9 ottobre 198662 sulla tariffa
+le seguenti merci conformemente alla legge del 9 ottobre 198666 sulla tariffa
 delle dogane:
 – biglietti di banca e titoli della voce di tariffa 4907,
 – monete della voce di tariffa 7118,
@@ -5453,15 +5468,17 @@ LD;
 7.
 
 materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h
-e i della legge federale del 21 marzo 200363 sull’energia nucleare;
+e i della legge federale del 21 marzo 200367 sull’energia nucleare;
 
 8.
 
-stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 195164
+stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 195168
 sugli stupefacenti;
 
 RS 0.631.242.04
-RS 453
+[RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635,
+1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33.
+RU 2007 2661 art. 42]. Vedi ora l'O del 18 apr. 2007 (RS 453).
 RS 514.51
 RS 514.54
 RS 632.10
@@ -5475,26 +5492,26 @@ O sulle dogane
 631.01
 
 precursori e altre sostanze chimiche conformemente agli articoli 1 e 2
-dell’ordinanza Swissmedic dell’8 novembre 199665 sui precursori;
+dell’ordinanza Swissmedic dell’8 novembre 199669 sui precursori;
 
 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge
-del 15 dicembre 200066 sugli agenti terapeutici;
+del 15 dicembre 200070 sugli agenti terapeutici;
 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7a della legge federale del 25 marzo
-197767 sugli esplosivi;
-12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 199768 sul
+197771 sugli esplosivi;
+12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 199772 sul
 controllo dei beni a duplice impiego;
-13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale69 e
-all’articolo 2 della legge del 22 marzo 200270 sugli embarghi;
+13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale73 e
+all’articolo 2 della legge del 22 marzo 200274 sugli embarghi;
 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del
-20 giugno 200371 sul trasferimento dei beni culturali.
+20 giugno 200375 sul trasferimento dei beni culturali.
 
-65
-66
-67
-68
 69
 70
 71
+72
+73
+74
+75
 
 RS 812.121.31
 RS 812.21
@@ -5517,55 +5534,51 @@ Diritto previgente: abrogazione
 I seguenti atti sono abrogati:
 1.
 
-Ordinanza del 10 luglio 192672 della legge sulle dogane
+Ordinanza del 10 luglio 192676 della legge sulle dogane
 
 2.
 
-Ordinanza del 3 febbraio 199973 concernente lo sdoganamento con trasmissione elettronica di dati
+Ordinanza del 3 febbraio 199977 concernente lo sdoganamento con trasmissione elettronica di dati
 
 3.
 
-Decreti del Consiglio federale del 29 aprile 189274, del 15 giugno 189275 e
-del 3 marzo 191176 concernenti l’esclusione di Samnaun e di Sampuoir dalla
+Decreti del Consiglio federale del 29 aprile 189278, del 15 giugno 189279 e
+del 3 marzo 191180 concernenti l’esclusione di Samnaun e di Sampuoir dalla
 linea doganale
 
 4.
 
-Decreto del Consiglio federale del 21 luglio 194277 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
+Decreto del Consiglio federale del 21 luglio 194281 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
 merci dei dazi differenziali
 
 5.
 
-Ordinanza del 13 gennaio 199378 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
+Ordinanza del 13 gennaio 199382 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
 
 6.
 
-Ordinanza del 17 maggio 199579 concernente la procedura doganale applicabile ai depositi doganali aperti
+Ordinanza del 17 maggio 199583 concernente la procedura doganale applicabile ai depositi doganali aperti
 
 7.
 
-Ordinanza del 30 gennaio 200280 concernente le agevolazioni tributarie nel
+Ordinanza del 30 gennaio 200284 concernente le agevolazioni tributarie nel
 traffico viaggiatori
 
 8.
 
-Ordinanza del 19 luglio 196081 concernente lo sdoganamento intermedio di
+Ordinanza del 19 luglio 196085 concernente lo sdoganamento intermedio di
 veicoli stradali
 
 9.
 
-Ordinanza del 6 dicembre 192682 sullo sdoganamento degli invii per ferrovia
+Ordinanza del 6 dicembre 192686 sullo sdoganamento degli invii per ferrovia
 
-10. Ordinanza del 1° novembre 194083 sul trattamento doganale degli invii per
+10. Ordinanza del 1° novembre 194087 sul trattamento doganale degli invii per
 via d’acqua
-11. Ordinanza doganale del 7 luglio 195084 sulla navigazione aerea
+11. Ordinanza doganale del 7 luglio 195088 sulla navigazione aerea
 
-72
-
-73
-74
-75
 76
+
 77
 78
 79
@@ -5574,6 +5587,10 @@ via d’acqua
 82
 83
 84
+85
+86
+87
+88
 
 76
 
@@ -5597,26 +5614,26 @@ O sulle dogane
 
 631.01
 
-12. Ordinanza del 2 febbraio 197285 concernente lo sdoganamento degli invii
+12. Ordinanza del 2 febbraio 197289 concernente lo sdoganamento degli invii
 postali
-13. Decreto del Consiglio federale del 28 settembre 196286 che istituisce delle
+13. Decreto del Consiglio federale del 28 settembre 196290 che istituisce delle
 agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
-14. Decreto del Consiglio federale del 26 agosto 195887 concernente l’importazione di gas illuminante nella zona economica svizzera
-15. Decreto del Consiglio federale del 21 febbraio 196888 concernente il deposito in transito di merci, esente da interesse, nei porti renani
-16. Ordinanza del 9 maggio 199089 sulle semplificazioni nelle operazioni doganali
-17. Ordinanza del 18 maggio 200590 concernente la competenza della Direzione
+14. Decreto del Consiglio federale del 26 agosto 195891 concernente l’importazione di gas illuminante nella zona economica svizzera
+15. Decreto del Consiglio federale del 21 febbraio 196892 concernente il deposito in transito di merci, esente da interesse, nei porti renani
+16. Ordinanza del 9 maggio 199093 sulle semplificazioni nelle operazioni doganali
+17. Ordinanza del 18 maggio 200594 concernente la competenza della Direzione
 generale delle dogane nel campo della formazione professionale superiore
 per il personale dell’amministrazione delle dogane
-18. Decreto del Consiglio federale del 31 maggio 196691 concernente
+18. Decreto del Consiglio federale del 31 maggio 196695 concernente
 l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
 
-85
-86
-87
-88
 89
 90
 91
+92
+93
+94
+95
 
 [RU 1972 342, 1981 621, 1997 2779 n. II 36, 2002 1366]
 [RU 1962 1156]
@@ -5638,7 +5655,7 @@ Allegato 4
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 26 aprile 199392 sul diritto d’autore
+1. Ordinanza del 26 aprile 199396 sul diritto d’autore
 Art. 18
 ...
 Art. 19 cpv. 1
@@ -5646,11 +5663,11 @@ Concerne soltanto il testo tedesco.
 Art. 20 cpv. 1
 Concerne soltanto il testo tedesco.
 
-2. Ordinanza del 26 aprile 199393 sulle topografie
+2. Ordinanza del 26 aprile 199397 sulle topografie
 Art. 16
 ...
 
-3. Ordinanza del 23 dicembre 199294 sulla protezione dei marchi
+3. Ordinanza del 23 dicembre 199298 sulla protezione dei marchi
 Art. 54
 ...
 Art. 55 cpv. 1
@@ -5658,9 +5675,9 @@ Concerne soltanto il testo tedesco.
 Art. 56 cpv. 1
 Concerne soltanto il testo tedesco.
 
-92
-93
-94
+96
+97
+98
 
 78
 
@@ -5672,7 +5689,7 @@ O sulle dogane
 
 631.01
 
-4. Ordinanza dell’8 marzo 200295 sul design
+4. Ordinanza dell’8 marzo 200299 sul design
 Art. 37 lett. b
 ...
 Art. 38 cpv. 1
@@ -5680,7 +5697,7 @@ Concerne soltanto il testo tedesco.
 Art. 39 cpv. 1
 Concerne soltanto il testo tedesco.
 
-5. Ordinanza del 6 marzo 200096 sul sistema informatico
+5. Ordinanza del 6 marzo 2000100 sul sistema informatico
 dell’Amministrazione federale delle dogane in materia penale
 Ingresso
 ...
@@ -5691,13 +5708,13 @@ Art. 3 cpv. 1 lett. f
 Art. 5 rubrica e frase introduttiva
 ...
 
-6. Ordinanza del 17 ottobre 200197 sui controlli antidoping
+6. Ordinanza del 17 ottobre 2001101 sui controlli antidoping
 Art. 8 cpv. 3
 ...
 
-95
-96
-97
+99
+100
+101
 
 RS 232.121. La modifica qui appresso é inserita nell’O menzionata.
 RS 313.041. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -5709,7 +5726,7 @@ RS 415.052.2. La modifica qui appresso é inserita nell’O menzionata.
 
 Ordinamento generale
 
-7. Ordinanza del 13 aprile 200598 sul trasferimento dei beni culturali
+7. Ordinanza del 13 aprile 2005102 sul trasferimento dei beni culturali
 Titolo prima dell’art. 23
 ...
 Art. 23
@@ -5719,7 +5736,7 @@ Art. 25 rubrica, cpv. 1 frase introduttiva e cpv. 2
 Art. 26 rubrica e cpv. 1
 ...
 
-8. Ordinanza del 19 agosto 198199 sulla conservazione delle specie
+8. Ordinanza del 19 agosto 1981103 sulla conservazione delle specie
 Art. 1 cpv. 1 frase introduttiva
 ...
 Art. 3 cpv. 3
@@ -5733,13 +5750,15 @@ Titolo prima dell’art. 9
 Art. 9
 Concerne soltanto il testo tedesco.
 
-98
-99
+102
+103
 
 80
 
 RS 444.11. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 453. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635,
+1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33.
+RU 2007 2661 art. 42]
 
 O sulle dogane
 
@@ -5762,17 +5781,17 @@ Art. 21 cpv. 1
 Art. 23 cpv. 1
 ...
 
-9. Ordinanza del 26 marzo 2003100 concernente l’esenzione delle truppe
+9. Ordinanza del 26 marzo 2003104 concernente l’esenzione delle truppe
 dai dazi e dalle imposte nell’ambito dello Statuto delle truppe del PPP
 Ingresso
 ...
 
-10. Ordinanza del 25 febbraio 1998101 sul materiale bellico
+10. Ordinanza del 25 febbraio 1998105 sul materiale bellico
 Art. 1 cpv. 2
 ...
 
-100
-101
+104
+105
 
 RS 510.81. La modifica qui appresso é inserita nell’O menzionata.
 RS 514.511. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -5790,7 +5809,7 @@ Art. 11 cpv. 2
 Art. 16
 ...
 
-11. Ordinanza del 21 settembre 1998102 sulle armi
+11. Ordinanza del 21 settembre 1998106 sulle armi
 Art. 21
 ...
 Art. 27 rubrica e frase introduttiva
@@ -5798,26 +5817,26 @@ Art. 27 rubrica e frase introduttiva
 Art. 46 cpv. 1
 ...
 
-12. Ordinanza del 25 aprile 2001103 concernente la costituzione di scorte
+12. Ordinanza del 25 aprile 2001107 concernente la costituzione di scorte
 obbligatorie di cereali
 Art. 2 cpv. 3 lett. b
 ...
 Art. 5 cpv. 4
 ...
 
-102
-103
+106
+
+[RU 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 n. II 4, 2007 1469
+allegato 4 n. 11. RU 2008 5525 allegato 4 n. I 1]
+107 RS 531.215.17. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 82
-
-RS 514.541. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 531.215.17. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 O sulle dogane
 
 631.01
 
-13. Ordinanza del 23 agosto 1989104 concernente i privilegi doganali
+13. Ordinanza del 23 agosto 1989108 concernente i privilegi doganali
 delle missioni diplomatiche a Berna e dei posti consolari in Svizzera
 Ingresso
 ...
@@ -5845,7 +5864,7 @@ Art. 10 cpv. 1 e 3
 
 ...
 
-104
+108
 
 RS 631.144.0. Le modifiche qui appresso sono inserite nell’O menzionata.
 
@@ -5894,7 +5913,7 @@ Art. 34
 Art. 45
 ...
 
-14. Ordinanza del 13 novembre 1985105 concernente i privilegi doganali
+14. Ordinanza del 13 novembre 1985109 concernente i privilegi doganali
 delle organizzazioni internazionali, degli Stati nelle loro relazioni
 con tali organizzazioni e delle missioni speciali di Stati esteri
 Ingresso
@@ -5910,7 +5929,7 @@ Art. 5
 Art. 7
 ...
 
-105
+109
 
 RS 631.145.0. Le modifiche qui appresso sono inserite nell’O menzionata.
 
@@ -5972,21 +5991,21 @@ concerne soltanto i testi tedesco e francese;
 Art. 45
 ...
 
-15. Ordinanza del 4 novembre 1987106 concernente l’entrata in vigore
+15. Ordinanza del 4 novembre 1987110 concernente l’entrata in vigore
 della legge sulla tariffa delle dogane
 Art. 2
 ...
 
-16. Ordinanza del 22 dicembre 2004107 sui contributi all’esportazione
+16. Ordinanza del 22 dicembre 2004111 sui contributi all’esportazione
 Art. 10 cpv. 2
 ...
 Art. 12
 ...
 
-106
-107
+110
+111
 
-RS 632.101. La modifica qui appresso é inserita nell’O menzionata.
+[RU 1987 2309. RU 2007 4477 n. I 51]
 RS 632.111.723. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 87
@@ -5995,12 +6014,12 @@ RS 632.111.723. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
-17. Ordinanza del 17 febbraio 1982108 sull’importazione in franchigia
+17. Ordinanza del 17 febbraio 1982112 sull’importazione in franchigia
 doganale di tessuti prodotti su telai a mano
 Art. 2 cpv. 1 frase introduttiva e lett. a
 ...
 
-18. Ordinanza del 4 novembre 1987109 sulla tara
+18. Ordinanza del 4 novembre 1987113 sulla tara
 Art. 2 rubrica e cpv. 1
 ...
 Art. 3 cpv. 2 frase introduttiva
@@ -6012,7 +6031,7 @@ Art. 5
 Allegato, nota a pié di pagina 11
 ...
 
-19. Ordinanza del 5 dicembre 1988110 sulla statistica del commercio
+19. Ordinanza del 5 dicembre 1988114 sulla statistica del commercio
 esterno
 Ingresso
 ...
@@ -6020,9 +6039,9 @@ Art. 1 cpv. 2
 ...
 Art. 3
 Concerne soltanto il testo tedesco.
-108
-109
-110
+112
+113
+114
 
 88
 
@@ -6065,7 +6084,7 @@ Art. 15 cpv. 2 lett. a, b ed ebis
 
 Ordinamento generale
 
-20. Ordinanza del 27 giugno 1995111 sulle aliquote di dazio per le merci
+20. Ordinanza del 27 giugno 1995115 sulle aliquote di dazio per le merci
 nel traffico con gli Stati con cui esistono accordi di libero scambio
 (escluse l’AELS e la CE)
 Art. 1a cpv. 2 e 3
@@ -6073,14 +6092,14 @@ Art. 1a cpv. 2 e 3
 Art. 4a
 ...
 
-21. Ordinanza del 28 maggio 1997112 sull’approntamento delle prove
+21. Ordinanza del 28 maggio 1997116 sull’approntamento delle prove
 d’origine
 Ingresso
 ...
 Art. 5 cpv. 1
 ...
 
-22. Ordinanza dell’8 marzo 2002113 sul libero scambio
+22. Ordinanza dell’8 marzo 2002117 sul libero scambio
 Art. 3 cpv. 2 e 3
 ...
 Art. 4 cpv. 1
@@ -6090,25 +6109,26 @@ Art. 5 rubrica e cpv. 4
 Art. 5a
 ...
 
-111
-112
-113
+115
+116
+117
 
 90
 
 RS 632.319. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 632.411.3. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 632.421.0. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 2002 1158, 2004 4599 4971, 2005 569, 2006 867 allegato n. 3 2901 2995 allegato 4
+n. II 8 4659, 2007 2273 3417. RU 2008 3519 art. 7]
 
 O sulle dogane
 
 631.01
 
-23. Ordinanza del 29 gennaio 1997114 sulle preferenze tariffali
+23. Ordinanza del 29 gennaio 1997118 sulle preferenze tariffali
 Art. 5
 ...
 
-24. Ordinanza del 29 marzo 2000115 relativa alla legge federale
+24. Ordinanza del 29 marzo 2000119 relativa alla legge federale
 concernente l’imposta sul valore aggiunto
 Titolo prima dell’art. 19a
 ...
@@ -6125,15 +6145,15 @@ Art. 19e
 Art. 19f
 ...
 
-25. Ordinanza del 15 dicembre 1969116 sull’imposizione del tabacco
+25. Ordinanza del 15 dicembre 1969120 sull’imposizione del tabacco
 Art. 9 cpv. 2
 ...
-114
+118
 
 [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. n. II 9 5751]
-115 RS 641.201. Le modifiche qui appresso sono inserite nell’O menzionata.
-116 RS 641.311. Le modifiche qui appresso sono inserite nell’O menzionata.
+119 RS 641.201. Le modifiche qui appresso sono inserite nell’O menzionata.
+120 RS 641.311. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 91
 
@@ -6156,7 +6176,7 @@ Art. 15 cpv. 1 lett. a, 3 e 4
 Art. 24 cpv. 2
 Concerne soltanto i testi tedesco e francese.
 
-26. Decreto del Consiglio federale del 4 agosto 1934117 concernente
+26. Decreto del Consiglio federale del 4 agosto 1934121 concernente
 un’imposta federale sulle bevande
 Art. 4 cpv. 2
 ...
@@ -6165,17 +6185,17 @@ Art. 7 cpv. 2
 Art. 9 cpv. 4
 ...
 
-117
+121
 
 92
 
-RS 641.411. Le modifiche qui appresso sono inserite nell’O menzionata.
+[CS 6 283. RU 2007 2893 n. I 1]
 
 631.01
 
 O sulle dogane
 
-27. Decreto del Consiglio federale del 27 novembre 1934118 esecutivo
+27. Decreto del Consiglio federale del 27 novembre 1934122 esecutivo
 del decreto del Consiglio federale del 4 agosto 1934 concernente
 un’imposta federale sulle bevande
 Art. 9 cpv. 1
@@ -6205,11 +6225,11 @@ Art. 62
 
 ...
 
-118
+122
 
 ...
 
-RS 641.411.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+[CS 6 289; RU 1974 1955. RU 2007 2909 art. 23 n. 1]
 
 93
 
@@ -6230,22 +6250,22 @@ Art. 79 cpv. 2
 Art. 83 cpv. 3
 Concerne soltanto il testo tedesco.
 
-28. Ordinanza del 20 novembre 1996119 sull’imposizione
+28. Ordinanza del 20 novembre 1996123 sull’imposizione
 degli autoveicoli
 Art. 1 cpv. 2
 ...
 Art. 6 cpv. 1 e 2
 ...
 
-29. Ordinanza del 20 novembre 1996120 sull’imposizione degli oli
+29. Ordinanza del 20 novembre 1996124 sull’imposizione degli oli
 minerali
 Art. 33 cpv. 1 frase introduttiva
 ...
 Art. 38 cpv. 1
 Concerne soltanto il testo tedesco.
 
-119
-120
+123
+124
 
 94
 
@@ -6267,23 +6287,23 @@ Concerne soltanto il testo tedesco.
 Art. 104
 ...
 
-30. Ordinanza del 12 maggio 1999121 sull’alcool
+30. Ordinanza del 12 maggio 1999125 sull’alcool
 Art. 18 lett. d
 ...
 Art. 31 cpv. 3 e 4
 ...
 4 Abrogato
 
-31. Ordinanza del 10 dicembre 2004122 sull’energia nucleare
+31. Ordinanza del 10 dicembre 2004126 sull’energia nucleare
 Art. 17
 ...
 
-32. Ordinanza del 18 agosto 2004123 sull’applicazione delle garanzie
+32. Ordinanza del 18 agosto 2004127 sull’applicazione delle garanzie
 Art. 3 cpv. 2
 ...
-121
-122
-123
+125
+126
+127
 
 RS 680.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 732.11. La modifica qui appresso é inserita nell’O menzionata.
@@ -6298,7 +6318,7 @@ Ordinamento generale
 Art. 19
 ...
 
-33. Ordinanza del 13 novembre 1962124 sulle norme della circolazione
+33. Ordinanza del 13 novembre 1962128 sulle norme della circolazione
 stradale
 Art. 16 cpv. 1
 ...
@@ -6307,22 +6327,22 @@ Art. 45 cpv. 2
 Art. 56 cpv. 3
 ...
 
-34. Ordinanza del 19 giugno 1995125 concernente le esigenze tecniche
+34. Ordinanza del 19 giugno 1995129 concernente le esigenze tecniche
 per i veicoli stradali
 Art. 110 cpv. 3 lett. a
 ...
 Art. 141 cpv. 2 lett. a
 ...
 
-35. Ordinanza del 27 ottobre 1976126 sull’ammissione alla circolazione
+35. Ordinanza del 27 ottobre 1976130 sull’ammissione alla circolazione
 Art. 71 cpv. 1 lett. d
 ...
 Art. 74 cpv. 1 lett. b n. 2
 ...
 
-124
-125
-126
+128
+129
+130
 
 96
 
@@ -6345,13 +6365,13 @@ Art. 93 cpv. 1 e 2
 Art. 122
 ...
 
-36. Ordinanza del 14 novembre 1973127 sulla navigazione aerea
+36. Ordinanza del 14 novembre 1973131 sulla navigazione aerea
 Art. 11 cpv. 1 lett. b, secondo comma
 ...
 Art. 18 cpv. 1 lett. d
 ...
 
-37. Ordinanza dell’8 novembre 1978128 sulla navigazione interna
+37. Ordinanza dell’8 novembre 1978132 sulla navigazione interna
 Art. 93 cpv. 1 lett. b e 2 frase introduttiva
 ...
 Art. 95 cpv. 3
@@ -6359,8 +6379,8 @@ Art. 95 cpv. 3
 Art. 96 cpv. 1 lett. c e 4
 ...
 
-127
-128
+131
+132
 
 RS 748.01. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 747.201.1. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -6384,7 +6404,7 @@ N. 2.3
 Modello 1, titolo
 ...
 
-38. Ordinanza del 29 maggio 1996129 sugli stupefacenti
+38. Ordinanza del 29 maggio 1996133 sugli stupefacenti
 Art. 29
 Concerne soltanto il testo tedesco.
 Art. 30 rubrica e cpv. 1 e 2
@@ -6398,15 +6418,15 @@ Art. 34 rubrica
 Concerne soltanto i testi tedesco e francese.
 Art. 36 cpv. 1
 Concerne soltanto il testo tedesco.
-129
+133
 
 98
 
 RS 812.121.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-631.01
-
 O sulle dogane
+
+631.01
 
 Art. 39
 ...
@@ -6415,13 +6435,9 @@ Art. 54 rubrica e cpv. 1
 Art. 68 cpv. 7
 ...
 
-39. Ordinanza del 29 maggio 1996130 sui precursori
+39. Ordinanza del 29 maggio 1996134 sui precursori
 Art. 3 sostituzione di definizioni
 …
-Transito
-
-Concerne soltanto il testo tedesco.
-
 Titolo prima dell’art. 13
 ...
 Art. 19
@@ -6433,7 +6449,7 @@ Concerne soltanto il testo tedesco.
 Art. 27 cpv. 8
 ...
 
-130
+134
 
 RS 812.121.3. Le modifiche qui appresso sono inserite nell’O menzionata.
 
@@ -6443,7 +6459,7 @@ RS 812.121.3. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
-40. Ordinanza del 17 ottobre 2001131 sull’autorizzazione dei
+40. Ordinanza del 17 ottobre 2001135 sull’autorizzazione dei
 medicamenti
 Art. 34 cpv. 3 e 4
 3 Concerne soltanto il testo tedesco.
@@ -6454,23 +6470,23 @@ Concerne soltanto il testo tedesco.
 Art. 46 cpv. 1
 ...
 
-41. Ordinanza del 18 maggio 2005132 sui prodotti chimici
+41. Ordinanza del 18 maggio 2005136 sui prodotti chimici
 Art. 97 cpv. 1 e 3
 Concerne soltanto il testo tedesco.
 
-42. Ordinanza del 18 maggio 2005133 sui biocidi
+42. Ordinanza del 18 maggio 2005137 sui biocidi
 Art. 56 cpv. 1
 Concerne soltanto il testo tedesco.
 
-43. Ordinanza del 12 novembre 1997134 relativa alla tassa
+43. Ordinanza del 12 novembre 1997138 relativa alla tassa
 d’incentivazione sui composti organici volatili
 Art. 22a
 ...
 
-131
-132
-133
-134
+135
+136
+137
+138
 
 100
 
@@ -6483,7 +6499,7 @@ O sulle dogane
 
 631.01
 
-44. Ordinanza del 22 giugno 1994135 sulla radioprotezione
+44. Ordinanza del 22 giugno 1994139 sulla radioprotezione
 Art. 78
 ...
 Art. 138 cpv. 2 e 3
@@ -6495,7 +6511,7 @@ Concerne soltanto il testo tedesco.
 Appendice 1
 Definizioni
 
-45. Ordinanza del 18 maggio 2005136 sulla riduzione dei rischi
+45. Ordinanza del 18 maggio 2005140 sulla riduzione dei rischi
 inerenti ai prodotti chimici
 Art. 1 cpv. 3 lett. b
 ...
@@ -6509,8 +6525,8 @@ N. 3.1.3.1 cpv. 4–6
 N. 4.3.1 cpv. 5 e 6
 ...
 
-135
-136
+139
+140
 
 RS 814.501. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 814.81. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -6524,13 +6540,13 @@ Ordinamento generale
 N. 5 cpv. 3
 ...
 
-46. Ordinanza PIC del 10 novembre 2004137
+46. Ordinanza PIC del 10 novembre 2004141
 Art. 9 cpv. 3
 Concerne soltanto i testi tedesco e francese.
 Art. 17
 Concerne soltanto i testi tedesco e francese.
 
-47. Ordinanza del 23 novembre 2005138 sulle derrate alimentari
+47. Ordinanza del 23 novembre 2005142 sulle derrate alimentari
 e gli oggetti d’uso
 Art. 67 rubrica e cpv. 2-4
 ...
@@ -6542,16 +6558,16 @@ Art. 68 cpv. 2 - 4
 Art. 70
 ...
 
-48. Ordinanza del 17 giugno 1974139 concernente il trasporto e la
+48. Ordinanza del 17 giugno 1974143 concernente il trasporto e la
 sepoltura di cadaveri presentanti pericolo di contagio, come anche il
 trasporto di cadaveri in provenienza dall’estero e a destinazione di
 quest’ultimo
 Art. 15 cpv. 4
 Concerne soltanto i testi tedesco e francese.
 
-137
-138
-139
+141
+142
+143
 
 102
 
@@ -6563,7 +6579,7 @@ O sulle dogane
 
 631.01
 
-49. Ordinanza del 7 dicembre 1998140 sulle importazioni agricole
+49. Ordinanza del 7 dicembre 1998144 sulle importazioni agricole
 Ingresso
 ...
 Art. 1 cpv. 4
@@ -6588,7 +6604,7 @@ nell’intero testo i termini «sdoganato» e «sdoganamento» sono sostituiti r
 Occorre provvedere alle modifiche grammaticali connesse alla sostituzione dei
 termini summenzionati.
 
-140
+144
 
 RS 916.01. Le modifiche qui appresso sono inserite nell’O menzionata.
 
@@ -6598,11 +6614,11 @@ RS 916.01. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
-50. Ordinanza del 7 dicembre 1998141 sulla terminologia agricola
+50. Ordinanza del 7 dicembre 1998145 sulla terminologia agricola
 Art. 17
 ...
 
-51. Ordinanza del 7 dicembre 1998142 concernente l’importazione
+51. Ordinanza del 7 dicembre 1998146 concernente l’importazione
 e l’esportazione di verdura, frutta e prodotti della floricoltura
 Ingresso
 ...
@@ -6615,61 +6631,59 @@ Art. 19
 Art. 23
 ...
 
-52. Ordinanza del 7 dicembre 1998143 sull’importazione di cereali
+52. Ordinanza del 7 dicembre 1998147 sull’importazione di cereali
 e di alimenti per animali
 Ingresso
 ...
 Art. 1 cpv. 1 lett. a e 2
 ...
-Art. 3
-Abrogato
-141
-142
-143
+
+145
+146
+147
 
 104
 
 RS 910.91. La modifica qui appresso é inserita nell’O menzionata.
 RS 916.121.10. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 916.112.211. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1998 3211, 1999 1724, 2001 326 2091 allegato n. 15, 2002 4060, 2003 2167 allegato
+n. 11, 2004 3531, 2005 503 allegato n. 6, 2006 867 allegato n. 6 2521 2995 allegato 4 n.
+II 12, 2007 4975. RU 2007 6225 n. II 2]
 
 O sulle dogane
 
 631.01
 
+Art. 3
+Abrogato
 Art. 4 cpv. 1
 ...
 Art. 5
 ...
 
-53. Ordinanza del 7 dicembre 1998144 sul vino
+53. Ordinanza del 7 dicembre 1998148 sul vino
 Art. 21 cpv. 1
 ...
 
-54. Ordinanza del 18 maggio 2005145 sui prodotti fitosanitari
+54. Ordinanza del 18 maggio 2005149 sui prodotti fitosanitari
 Art. 61 cpv. 4
 ...
 Art. 62
 Concerne soltanto i testi tedesco e francese.
 
-55. Ordinanza del 28 febbraio 2001146 sulla protezione dei vegetali
+55. Ordinanza del 28 febbraio 2001150 sulla protezione dei vegetali
 Art. 5 cpv. 6 lett. a
 ...
 Art. 8 cpv. 3
 ...
 Art. 9
 ...
-4 Concerne soltanto i testi tedesco e francese.
+148
 
-Art. 10 cpv. 1
-Concerne soltanto i testi tedesco e francese.
-144
-145
-146
-
-RS 916.140. La modifica qui appresso é inserita nell’O menzionata.
-RS 916.161. La modifica qui appresso é inserita nell’O menzionata.
-RS 916.20. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 allegato 4 n. 53.
+RU 2007 6267 art. 49].
+149 RS 916.161. La modifica qui appresso é inserita nell’O menzionata.
+150 [RU 1999 107, 2001 313 2511, 2006 2535, 2007 1469. RU 2007 6225 n. II 1]
 
 105
 
@@ -6677,6 +6691,10 @@ RS 916.20. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
+4 Concerne soltanto i testi tedesco e francese.
+
+Art. 10 cpv. 1
+Concerne soltanto i testi tedesco e francese.
 Art. 12 cpv. 2 e 3 lett. b
 Concerne soltanto i testi tedesco e francese.
 Art. 14 cpv. 1
@@ -6684,43 +6702,44 @@ Concerne soltanto il testo tedesco.
 Art. 48 cpv. 4
 Concerne soltanto il testo tedesco.
 
-56. Ordinanza del 7 dicembre 1998147 sull’importazione di equini
+56. Ordinanza del 7 dicembre 1998151 sull’importazione di equini
 Art. 3 cpv. 2 lett. a
 ...
 
-57. Ordinanza del 7 dicembre 1998148 sul sostegno del prezzo del latte
+57. Ordinanza del 7 dicembre 1998152 sul sostegno del prezzo del latte
 Art. 15 cpv. 4
 ...
 
-58. Ordinanza del 26 novembre 2003149 sulle uova
+58. Ordinanza del 26 novembre 2003153 sulle uova
 Art. 2 cpv. 1
 ...
 Art. 4 rubrica e cpv. 1
 ...
-Art. 5
-...
-Art. 6 cpv. 3
-...
 
-147
-148
-149
-
-106
+151
+152
 
 RS 916.322.1. La modifica qui appresso é inserita nell’O menzionata.
-RS 916.350.2. La modifica qui appresso é inserita nell’O menzionata.
-RS 916.371. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
+2007 1469 allegato 4 n. 57. RU 2008 3839 art. 15 n. 1].
+153 RS 916.371. Le modifiche qui appresso sono inserite nell’O menzionata.
+
+106
 
 O sulle dogane
 
 631.01
 
-59. Ordinanza del 27 giugno 1995150 sulle epizoozie
+Art. 5
+...
+Art. 6 cpv. 3
+...
+
+59. Ordinanza del 27 giugno 1995154 sulle epizoozie
 Art. 24 cpv. 1
 Concerne soltanto il testo tedesco.
 
-60. Ordinanza del 20 aprile 1988151 concernente l’importazione,
+60. Ordinanza del 20 aprile 1988155 concernente l’importazione,
 il transito e l’esportazione di animali e prodotti animali
 Art. 6 rubrica e cpv. 1–3
 ...
@@ -6736,21 +6755,25 @@ Art. 18
 ...
 2 Concerne soltanto il testo tedesco.
 
+154
+155
+
+RS 916.401. Modifica priva d’oggetto, questo art. è ora abrogato.
+[RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 allegato 4 n. 6, 1995 2050 n. III
+3716 art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 allegato n. 3, 1999 303 n. I 19,
+2001 1337 allegato n. 5 3294 n. II 16, 2002 1411 4065 n. III 2, 2003 1598, 2004 3113,
+2005 5493 n. II 4, 2006 3951 n. III 4705 n. II 104, 2007 1469 allegato 4 n. 60.
+RU 2007 1847 art. 50]
+
+107
+
+631.01
 Art. 19 cpv. 3
 ...
 Art. 20 cpv. 2
 ...
 Art. 21 cpv. 2 e 3
 ...
-150
-151
-
-RS 916.401. Modifica priva d’oggetto, questo art. è ora abrogato.
-RS 916.443.11. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-107
-
-631.01
 Art. 22 cpv. 2 e 3
 ...
 Art. 23 cpv. 2
@@ -6769,12 +6792,6 @@ Art. 41
 ...
 Art. 48a cpv. 1
 ...
-Art. 60 cpv. 1
-Concerne soltanto il testo tedesco.
-Art. 61 cpv. 1bis
-Concerne soltanto il testo tedesco.
-Art. 63 rubrica e cpv. 1, 3, 4 e 6
-...
 
 108
 
@@ -6784,6 +6801,12 @@ Ordinamento generale
 
 O sulle dogane
 
+Art. 60 cpv. 1
+Concerne soltanto il testo tedesco.
+Art. 61 cpv. 1bis
+Concerne soltanto il testo tedesco.
+Art. 63 rubrica e cpv. 1, 3, 4 e 6
+...
 Art. 67 cpv. 1
 Concerne soltanto il testo tedesco.
 Art. 84 cpv. 1
@@ -6791,7 +6814,7 @@ Art. 84 cpv. 1
 Rubrica dell’Allegato:
 ...
 
-61. Ordinanza del 30 ottobre 1985152 sulle tasse dell’Ufficio federale
+61. Ordinanza del 30 ottobre 1985156 sulle tasse dell’Ufficio federale
 di veterinaria
 Art. 9 cpv. 2
 Concerne soltanto il testo tedesco.
@@ -6800,20 +6823,12 @@ Art. 10 cpv. 2
 Art. 13 cpv. 2
 Concerne soltanto il testo tedesco.
 
-62. Ordinanza dell’8 maggio 1934153 sul controllo dei metalli preziosi
+62. Ordinanza dell’8 maggio 1934157 sul controllo dei metalli preziosi
 Art. 82 cpv. 4
 Concerne soltanto il testo tedesco
-Art. 128 lett. e
-...
-Art. 136
-...
 
-...
-Art. 140 cpv. 2
-....
-
-152
-153
+156
+157
 
 RS 916.472. Modifica priva d’oggetto, questi art. sono ora abrogati.
 RS 941.311. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -6824,6 +6839,14 @@ RS 941.311. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
+Art. 128 lett. e
+...
+Art. 136
+...
+
+...
+Art. 140 cpv. 2
+....
 Art. 141 cpv. 1
 ...
 Art. 155 cpv. 4
@@ -6831,7 +6854,7 @@ Concerne soltanto il testo tedesco.
 Art. 180 marginale e cpv. 3
 Concerne soltanto i testi tedesco e francese.
 
-63. Ordinanza del 25 giugno 1997154 sul controllo dei beni a duplice
+63. Ordinanza del 25 giugno 1997158 sul controllo dei beni a duplice
 impiego
 Art. 1 cpv. 4
 ...
@@ -6841,14 +6864,8 @@ Art. 15
 ...
 Art. 19
 ...
-Art. 20
-...
-Art. 21
-...
-Art. 23 cpv. 2
-...
 
-154
+158
 
 110
 
@@ -6858,16 +6875,22 @@ O sulle dogane
 
 631.01
 
+Art. 20
+...
+Art. 21
+...
+Art. 23 cpv. 2
+...
 Art. 25 cpv. 5
 ...
 
-64. Ordinanza del 3 settembre 1997155 sul controllo dei composti chimici
+64. Ordinanza del 3 settembre 1997159 sul controllo dei composti chimici
 Art. 16
 ...
 Art. 17 cpv. 5
 ...
 
-65. Ordinanza del 22 dicembre 1993156 sull’esportazione e il transito
+65. Ordinanza del 22 dicembre 1993160 sull’esportazione e il transito
 di prodotti
 Art. 2c cpv. 2 e 3
 ...
@@ -6876,20 +6899,11 @@ Art. 3 cpv. 3
 Art. 6
 ...
 
-66. Ordinanza del 29 novembre 2002157 sui diamanti
-Art. 1
-...
-Art. 6
-...
-Art. 7
-...
-155
-156
-157
+159
+160
 
-RS 946.202.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 946.221. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 946.231.11. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 1997 2090, 2000 187 art. 21 n. 12, 2001 316. RU 2007 5057 art. 44 n. 1]
+[RU 1994 426 2806, 1995 5651, 1997 1704, 2000 187. RU 2007 4477 n. I 107].
 
 111
 
@@ -6897,18 +6911,27 @@ RS 946.231.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Ordinamento generale
 
+66. Ordinanza del 29 novembre 2002161 sui diamanti
+Art. 1
+...
+Art. 6
+...
+Art. 7
+...
 Art. 8
 ...
 Art. 9
 ...
 
-67. Ordinanza del 19 gennaio 2005158 che istituisce provvedimenti
+67. Ordinanza del 19 gennaio 2005162 che istituisce provvedimenti
 nei confronti della Liberia
 Art. 4
 ...
 
-158
+161
+162
 
 112
 
+RS 946.231.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 946.231.16. La modifica qui appresso é inserita nell’O menzionata.
