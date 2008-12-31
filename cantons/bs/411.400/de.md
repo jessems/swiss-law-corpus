@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.400"
 title: "Ordnung für die Lehrer"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/14088/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3396"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Ingress geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
 2)
 
 1
-1. 10. 2007 77
+1. 1. 2009 81
 
 411.400
 
@@ -131,20 +131,24 @@ Lohngesetzes und des Personalgesetzes.
 § 16 in der Fassung des ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
 
 3
-1. 10. 2007 77
+1. 1. 2009 81
 
 411.400
 
 Schulen: Behörden / Personal
 
-§ 17.12) Die Lehrpersonen beziehen ihre Ferien sowie die obligatorische Fortbildung gemäss § 4 Abs. 1 und die allenfalls geleistete Mehrarbeit gemäss § 3 Abs. 1 der Ordnung über Auftrag und Arbeitszeit der
-Lehrkräfte vom 14. März 1994 in den für die Schülerinnen und Schüler
-festgesetzten Ferien. Zusätzlich bleibt es den Erziehungsbehörden vorbehalten, die Durchführung von Veranstaltungen, die der Weiterbildung der Lehrerschaft oder den Interessen der Schule dienen, während
-unterrichtsfreier Stunden oder während der Schulferien anzuordnen.
+§ 17.12) Die Lehrpersonen der vom Kanton geführten Schulen beziehen ihre Ferien sowie die obligatorische Fortbildung gemäss § 4 Abs. 1
+und die allenfalls geleistete Mehrarbeit gemäss § 3 Abs. 1 der Ordnung
+über Auftrag und Arbeitszeit der Lehrkräfte vom 14. März 1994 in den
+für die Schülerinnen und Schüler festgesetzten Ferien. Der Regierungsrat kann Ferienansprüche bezeichnen, die von dieser Bestimmung ausgenommen sind. Das Erziehungsdepartement regelt in einer Weisung
+die Modalitäten für den Bezug von Ferien während den Unterrichtsquartalen.
 2
-Sind mit dem Besuch einer solchen Veranstaltung erhebliche Mehrleistungen verbunden, so kann die Rektorin oder der Rektor den Lehrkräften zu Lasten des Budgets der Schule eine angemessene Gegenleistung gewähren.
-3
-Die Lehrer an Primar-, Sekundar- und Realschulen können verpflichtet werden, bis zu ihrem 40. Lebensjahre gegen die übliche Entschädigung Horte, Spielabende und Ferienkolonien zu leiten (Lehrerbesoldungsgesetz § 18).
+Es bleibt den Erziehungsbehörden vorbehalten, die Durchführung
+von Veranstaltungen, die der Weiterbildung der Lehrerschaft oder den
+Interessen der Schule dienen, während unterrichtsfreier Stunden oder
+während der Schulferien anzuordnen. Sind mit dem Besuch einer solchen Veranstaltung erhebliche Mehrleistungen verbunden, so kann die
+Schulleitung den Lehrpersonen zu Lasten des Budgets der Schule eine
+angemessene Gegenleistung gewähren.
 § 18. Den Lehrern werden die ihnen bei der Ausführung von Schulausflügen und Exkursionen und sportlichen Veranstaltungen erwachsenden Kosten aus dem Kredit für Schulspaziergänge oder aus dem
 Schulkredit vergütet und zwar bei halb- oder eintägigen Veranstaltungen die Kosten der Fahrt, bei mehrtägigen die Auslagen für Fahrt, Verpflegung und Unterkunft sowie allfällige weitere besondere Auslagen.
 Dem Rektor ist hierüber Rechnung zu stellen.
@@ -156,7 +160,8 @@ Diese Ordnung ist zu publizieren; sie tritt am 1. Januar 1931 in Wirksamkeit.
 
 12)
 
-§ 17: Abs. 1 geändert durch ERB vom 13. 12. 2004 (wirksam seit 1. 1. 2005, publiziert am 29. 1. 2005); Abs. 2 in der Fassung des ERB vom 18. 12. 2000 (wirksam seit 1. 8. 2001).
+§ 17 in der Fassung des ERB vom 25. 5. 2009 (wirksam seit 1. 1. 2009, publiziert
+am 27. 6. 2009).
 13)
 § 19 geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
 
