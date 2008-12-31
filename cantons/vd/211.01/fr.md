@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.01"
 title: "LOI d'introduction dans le Canton de Vaud du Code civil suisse"
 lang: "fr"
-version: "2008-11-25"
-source: "https://www.lexfind.ch/tolv/95455/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/95464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18874"
 format: "pdf"
 ---
 
-Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 25.11.2008 (en vigueur)
+Adopté le 30.11.1910, entrée en vigueur le 01.01.1912 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 d'introduction dans le Canton de Vaud du Code civil suisse
@@ -21,30 +21,38 @@ du 30 novembre 1910
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 52 du titre final du Code civil suisse A
+vu l'article 52 du titre final du Code civil suisse
+
+A
+
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 TITRE I
 
-DÉSIGNATION DES AUTORITÉS COMPÉTENTES A
+DÉSIGNATION DES AUTORITÉS COMPÉTENTES
 
 Chapitre I
 
 Autorités judiciaires
 
+A
+
 Art. 1
 1
 
-La compétence judiciaire est déterminée par les règles générales de la loi d'organisation judiciaire Aou les dispositions
+A
+
+La compétence judiciaire est déterminée par les règles générales de la loi d'organisation judiciaire ou les dispositions
 spéciales contenues dans d'autres lois et, en outre, par les articles ci-après.
 
 211.01
+Art. 2
+1
 
 L. d'intr. du Code civil
 
-Art. 2 26, 32, 33, 44
-1
+26, 32, 33, 44
 
 Sont dans la compétence du juge de paix les mesures et décisions prévues par les articles ci-après du Code civil suisse :
 (166 169 170 172 à 179 203 218 230 235 250 ; CCS)
@@ -103,6 +111,9 @@ art. 555, al. 1 ;
 (556, 557 ; CCS)
 f. recherche, réception et ouverture des testaments et envoi en possession
 provisoire des héritiers légaux, art. 556 et 557 ;
+
+Dispositions complémentaires du Code civil en général
+
 (558 ; CCS)
 g. communication des dispositions testamentaires aux intéressés,
 art. 558 ;
@@ -114,11 +125,6 @@ art. 559 ;
 succession non soumise au bénéfice d'inventaire, et donner avis de la
 répudiation à qui de droit, art. 570, al. 1, 574, 575, al. 2 ;
 (576 ; CCS)
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 17. proroger le délai ou fixer un nouveau délai de répudiation, art. 576 ;
 (580 ; CCS)
 18. recevoir la demande de bénéfice d'inventaire et prendre les mesures qu'elle
@@ -147,7 +153,8 @@ sauvegarde de leurs droits, art. 594, al. 2 ;
 civile, sur le bornage, lorsqu'il est demandé en application de l'article 669 ;
 (Art. 686, 688, 695, 697 et 709 ; CCS)
 21a. statuer sur les contestations de voisinage visées aux articles 107 et 108 du
-code rural et foncier A ;
+A
+code rural et foncier ;
 (699 ; CCS)
 22. prononcer la mise à ban d'une forêt ou d'un pâturage, art. 699 ;
 (720, 721 ; CCS)
@@ -164,7 +171,16 @@ d'un représentant désigné dans un titre de gage, art. 860, al. 3 ;
 27. constater le dépôt des fonds et accomplir les formalités relatives à la
 consignation dans le cas de l'article 861, al. 2 (voir art. 18 de la présente
 loi).
-Art. 3 6, 20, 25, 26, 27, 32, 43, 44
+
+211.01
+
+211.01
+Art. 3
+
+L. d'intr. du Code civil
+
+6, 20, 25, 26, 27, 32, 43, 44
+
 1
 
 La justice de paix est l'autorité tutélaire (voir, outre les dispositions des titres X, XI et XII sur la tutelle, les articles 134, al.
@@ -173,20 +189,22 @@ ch. 1; 318, al. 2 et 3; 320, al. 2; 324 et 325; 385, al. 3; 823 CC).
 2
 
 La justice de paix fonctionne en outre comme autorité compétente, sous réserve de recours au Tribunal cantonal:
-1. pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2,
+ pour prononcer l'interdiction ou pour désigner un tuteur ou un conseil légal, en vertu des articles 311, alinéa 2,
 369, 370, 395 et 397 et pour ordonner la mainlevée de ces mesures, art. 433 et 439, al. 3;
-2. pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté (art. 371) et
+ pour désigner un tuteur à tout majeur condamné pour un an ou plus à une peine privative de liberté (art. 371) et
 pour lever cette tutelle;
-3. pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un
+ pour statuer sur les demandes d'interdiction volontaire, de curatelle volontaire ou de désignation volontaire d'un
 conseil légal (art. 372, 394 et 395), ainsi que sur les demandes de mainlevée de ces mesures (art. 438 et 439);
-4. pour prononcer les privations de liberté à des fins d'assistance et en ordonner la mainlevée (art. 397b).
+ pour prononcer les privations de liberté à des fins d'assistance et en ordonner la mainlevée (art. 397b).
+
+Dispositions complémentaires du Code civil en général
+
+Art. 4
+1
 
 211.01
 
-L. d'intr. du Code civil
-
-Art. 4 1, 2, 12, 19, 20, 22, 26, 30, 32, 33, 39, 43, 44, 50
-1
+1, 2, 12, 19, 20, 22, 26, 30, 32, 33, 39, 43, 44, 50
 
 Sont de la compétence du président du tribunal les décisions et mesures prévues par les articles ci-après du Code civil
 suisse :
@@ -196,9 +214,8 @@ suisse :
 1 a. les décisions relatives au droit de réponse ;
 (42 ; CCS)
 1 b. Les mesures à prendre en cas de violence, de menace ou de harcèlement
-2. la modification des actes de l'état civil, art. 42 (voir la loi sur l'état civil
 A
-);
+2. la modification des actes de l'état civil, art. 42 (voir la loi sur l'état civil ) ;
 3. ...
 (132 ; CCS)
 4. les décisions relatives à l'avis aux débiteurs et à la fourniture de sûretés
@@ -208,7 +225,8 @@ A
 corps, art. 137, al. 2 ;
 (111 à 118 ; CCS)
 5a. les actions en divorce et en séparation de corps sur requête commune avec
-accord complet, article 111, dans le cas des articles 371f à 371k CPC B ;
+B
+accord complet, article 111, dans le cas des articles 371f à 371k CPC ;
 (166 ; CCS)
 6. l'autorisation de représenter l'union conjugale au-delà des besoins courants
 de la famille, art. 166, al. 2 ;
@@ -241,14 +259,18 @@ défendeur (art. 281 à 284) ;
 15. la fixation des contributions fondées sur l'obligation d'entretien
 (art. 279 et 285 al. 2 et 3), si la demande d'aliments n'est pas cumulée avec
 l'action en constatation de filiation, et sur l'obligation alimentaire
-(art. 328 et 329) C ;
+C
+(art. 328 et 329) ;
 (286, 291, 292 ; CCS)
 16. les décisions relatives à l'augmentation, à la diminution, à la suppression
 de la contribution d'entretien ou à la contribution spéciale (art. 286) ; les
 décisions prescrivant aux débiteurs des père et mère d'opérer leurs
 paiements entre les mains du représentant légal de l'enfant (art. 291) ; les
+
+211.01
 décisions astreignant les père et mère à fournir des sûretés pour les
-contributions d'entretien futures (art. 292) D ;
+D
+contributions d'entretien futures (art. 292) ;
 (297 al.2 ; CCS)
 16a la décision de confier l'autorité parentale à l'un des époux en cas de
 suspension de la vie commune (art. 297, al. 2) ;
@@ -257,9 +279,6 @@ suspension de la vie commune (art. 297, al. 2) ;
 et 348, al. 1, l'autorisation de participer à l'exploitation, art. 348, al. 2, et le
 partage de l'indivision, art. 346 et 348, al. 3 ;
 (398 ; CCS)
-
-Dispositions complémentaires du Code civil en général
-
 18. ...
 (410 ; CCS)
 19. la fixation d'un délai pour la ratification des actes du pupille, art. 410,
@@ -309,6 +328,11 @@ k. ...
 l. les rapports, art. 626 à 632, ainsi que les indemnités prévues par
 l'article 633 ;
 (647, al. 2, ch. 1 ; CCS)
+
+L. d'intr. du Code civil
+
+Dispositions complémentaires du Code civil en général
+
 28a. l'ordonnance touchant les actes d'administration indispensables dans la
 copropriété foncière ;
 (650, 651, 654 ; CCS)
@@ -317,11 +341,11 @@ propriété commune, et les opérations y relatives, art. 650, 651 et 654,
 al. 2 ;
 (660b ; CCS)
 29a. fixer, alternativement à la juridiction ordinaire, les nouvelles limites de
-parcelles touchées par un glissement de terrain, ainsi que les prétentions
-en plus-value ou en moins-value en résultant ;
+parcelles touchées par un glissement de terrain, ainsi que les prétentions en
+plus-value ou en moins-value en résultant ;
 (662 ; CCS)
-30. l'ordonnance d'inscription d'un immeuble au chapitre du possesseur dans
-le cas de l'article 662, sous réserve de la compétence du tribunal s'il y a
+30. l'ordonnance d'inscription d'un immeuble au chapitre du possesseur dans le
+cas de l'article 662, sous réserve de la compétence du tribunal s'il y a
 opposition ;
 (Art. 684, 686 et 695 ; CCS)
 30a. les contestations du droit de voisinage prévues dans sa compétence à
@@ -330,13 +354,6 @@ l'article 106 du code rural et foncier ;
 31. les décisions relatives aux réclamations formées en application des
 articles 689 (écoulement naturel des eaux) et 690 (drainage) ;
 (691 à 693 ; CCS)
-
-211.01
-
-211.01
-
-L. d'intr. du Code civil
-
 32. les décisions relatives à l'établissement et au déplacement d'aqueducs et
 autres conduites empruntant le terrain d'autrui, art. 691, 692 et 693 ;
 (694 ; CCS)
@@ -375,6 +392,13 @@ grevé ou de l'un des immeubles grevés, art. 833, al. 1, 846 et 852, al. 2 ;
 42. ...
 (870, 871 ; CCS)
 43. l'annulation des titres de cédules hypothécaires et de lettres de rente,
+
+211.01
+
+211.01
+
+L. d'intr. du Code civil
+
 art. 870 et 871 ;
 (927, 928 ; CCS)
 44. les actions possessoires, art. 927 et 928 ;
@@ -385,12 +409,10 @@ du fonds par le titulaire de ces droits.
 
 Les décisions prises sous paragraphes 29a, 30a, 31, 32, 33 et 34 du présent article peuvent être rendues avec le concours
 d'experts fonctionnant en qualité d'arbitres suivant les règles de la procédure civile.
+Art. 5
 
-Dispositions complémentaires du Code civil en général
+6, 20, 22, 25, 26, 32, 43, 44
 
-211.01
-
-Art. 5 6, 20, 22, 25, 26, 32, 43, 44
 1
 
 Sont dans les compétences du tribunal les actions prévues par les articles ci-après du Code civil suisse:(30; CCS)
@@ -422,7 +444,10 @@ président selon l'article 4, chiffres 5bis et 16, de la présente loi;
 15. ...
 (712 m, al. 2; CCS)
 16. la contestation d'une décision de l'assemblée des copropriétaires, art. 712m, al. 2.
-Art. 6 26, 43
+Art. 6
+
+26, 43
+
 1
 
 Le Tribunal cantonal est l'autorité de surveillance en matière de tutelle. (Voir, outre les dispositions des titres X, XI et XII
@@ -431,8 +456,13 @@ Art. 7
 1
 
 La compétence du Tribunal cantonal comme autorité de recours est fixée, sous réserve des dispositions spéciales de la
-présente loi, par la loi d'organisation judiciaire Aet par la procédure civile B.
-Art. 8 9, 37
+A
+B
+présente loi, par la loi d'organisation judiciaire et par la procédure civile .
+Art. 8
+
+9, 37
+
 1
 
 Le Tribunal cantonal exerce la surveillance des registres tenus par les préposés aux poursuites, en vertu de l'article 17 de
@@ -441,13 +471,19 @@ la présente loi.
 
 …
 
-Art. 8bis 3
+Art. 8bis
 1
+
+3
 
 La cour civile du Tribunal cantonal est compétente pour connaître des actions en dissolution d'associations dont le but est
 illicite ou contraire aux moeurs (art. 78 CCS).
 
+Dispositions complémentaires du Code civil en général
+
 Chapitre II
+
+211.01
 
 Autorités administratives
 
@@ -462,26 +498,31 @@ naissance à l'état civil, art. 46, al. 2 ;
 2. prendre, à la requête du chef de famille et sous le contrôle du préfet, les
 mesures nécessaires à l'égard des personnes atteintes de maladies mentales
 ou faibles d'esprit, art. 333, al. 2 et 3.
-Art. 10 26, 31, 43
+Art. 10
 1
 
+26, 31, 43
+
 Sont dans la compétence de l'autorité communale, les actes mentionnés aux articles ci-après du Code civil suisse, savoir :
-
-211.01
-
-L. d'intr. du Code civil
-
-a.
+
+
 
 de la municipalité agissant de son chef :
-1. ...
-2. ...
-b. de la municipalité agissant sous réserve d'autorisation du conseil communal ou général :
+ ...
+ ...
+de la municipalité agissant sous réserve d'autorisation du conseil communal ou général :
+
 (259 al. 2ch.3 260a al. 1 ; CCS)
-1. l'exercice de l'action en contestation de reconnaissance (art. 259, al. 2 ch. 3, et art. 260a, al. 1) ;
-2. ...
-3. ...
+
+
+
+
+l'exercice de l'action en contestation de reconnaissance (art. 259, al. 2 ch. 3, et art. 260a, al. 1) ;
+...
+...
+
 2
+
 L'autorisation du conseil communal ou général devra être produite à la première audience, ou, au plus tard, dans un délai
 fixé par le président du tribunal.
 (261 al. 2; CCS)
@@ -489,7 +530,10 @@ fixé par le président du tribunal.
 
 L'action prévue à l'article 261 al. 2 in fine CC est dirigée contre la municipalité de la commune où le père présumé avait
 son dernier domicile.
-Art. 11 2, 8, 13, 21, 26, 31
+Art. 11
+
+2, 8, 13, 21, 26, 31
+
 1
 
 Sont dans la compétence du préfet les actes mentionnés aux articles ci-après du Code civil suisse :
@@ -499,15 +543,19 @@ entraînant l'ouverture d'une tutelle, art. 371, al. 2 ;
 (882 ; CCS)
 2. contrôler le tirage au sort des titres fonciers émis en séries, art. 882, al. 2.
 Le préfet coopère, en outre, au contrôle :
-a. des offices de l'état civil A, dans la mesure fixée par la loi sur
-l'organisation de l'état civil et les règlements y relatifs B ;
+A
+a. des offices de l'état civil , dans la mesure fixée par la loi sur
+B
+l'organisation de l'état civil et les règlements y relatifs ;
 b. ...
 c. ...
 d. des mesures à prendre, à la requête du chef de famille, à l'égard de
 personnes atteintes de maladie mentale ou faibles d'esprit.
 3. ...
-Art. 12 10, 22, 32, 36, 40, 43, 45, 49
+Art. 12
 1
+
+10, 22, 32, 36, 40, 43, 45, 49
 
 Sont dans la compétence du Département de l'intérieur :
 
@@ -519,6 +567,11 @@ femme comme nom de famille, art. 30 ;
 de surveillance" par les articles 42 et suivants, notamment :
 a. la rectification des actes de l'état civil en cas d'inadvertance ou d'erreur
 manifestes, art. 43 ;
+
+211.01
+
+L. d'intr. du Code civil
+
 b. les mesures disciplinaires, art. 47 ;
 c. ...
 (96 ; CCS)
@@ -538,13 +591,15 @@ A
 8. la surveillance des fondations ;
 (88, 89 CCS)
 9. la dissolution et la radiation des fondations.
+Art. 12bis
+Art. 12ter
 
-Dispositions complémentaires du Code civil en général
+10, 31, 45
 
-211.01
+…
 
-Art. 12bis 10, 31,…45
-Art. 12ter 10, 43, 45, 49
+10, 43, 45, 49
+
 1
 
 Sont dans la compétence du Département des finances et des relations extérieures :
@@ -557,20 +612,34 @@ l'autorité de surveillance par l'article 956, ainsi que les mesures disciplinai
 art. 957 ;
 (83,84,85,86)
 3. ...
-Art. 12quater 22, 32, 49
+Art. 12quater
 1
 
+22, 32, 49
+
 Sont dans la compétence du Département de la formation, de la jeunesse et de la culture :
-1.
-2.
-3.
+
+
+
 
 l'autorisation de pratiquer à titre professionnel des placements en vue d'adoption ;
 la surveillance des organismes de placements en vue d'adoption ;
-l'organisation et la surveillance des offices de consultation conjugale ou familiale A.
+A
+l'organisation et la surveillance des offices de consultation conjugale ou familiale .
 
-Art. 13 10, 35, 43…
-Art. 14 43, 49
+Dispositions complémentaires du Code civil en général
+
+Art. 13
+Art. 14
+
+10, 35, 43
+
+211.01
+
+…
+
+43, 49
+
 1
 
 Le ministère public est compétent :
@@ -586,17 +655,24 @@ aux moeurs, art. 78 ;
 absolue, art. 106 ;
 (59, 273h Titre final 482 ; CCS)
 5. pour poursuivre par voie d'action, après la mort du donateur, l'exécution
-d'une charge imposée dans l'intérêt public, art. 59, 273h) du titre final A,
+A
+d'une charge imposée dans l'intérêt public, art. 59, 273h) du titre final ,
 ainsi que l'exécution d'une charge imposée dans l'intérêt public par une
 disposition à cause de mort, art. 482.
-Art. 15 39
+Art. 15
 
-…
+39
 
 Art. 16
-(Titre final 10e; CCS) 32, 42
 1
+
+…
+(Titre final 10e; CCS)
+
+32, 42
+
 Le préposé au registre du commerce est chargé de la conservation des registres matrimoniaux.
+
 Art. 17
 1
 
@@ -608,19 +684,21 @@ Les préposés aux poursuites sont chargés ;
 2. de la vente des objets mis en gage dans les établissements de prêt sur gages,
 art. 910, al. 1.
 Art. 18
+
 (861; CCS)
+
 1
+
 Dans les cas de consignation prévus par l'article 861, al. 2, les fonds doivent être déposés dans un établissement soumis à
-la loi fédérale sur les banques et les caisses d'épargne Aayant son siège ou l'une de ses agences dans le canton.
-Art. 18a 44
+A
+la loi fédérale sur les banques et les caisses d'épargne ayant son siège ou l'une de ses agences dans le canton.
+Art. 18a
 1
+
+44
 
 Les notaires sont compétents :(504, 505; CCS)
-– pour recevoir le dépôt d'un testament public et d'un testament olographe, art. 504, 505, al. 2.
-
-211.01
-
-L. d'intr. du Code civil
+pour recevoir le dépôt d'un testament public et d'un testament olographe, art. 504, 505, al. 2.
 
 TITRE II
 
@@ -643,32 +721,45 @@ A). Cette procédure n'est pas applicable à la simple réception d'une déclara
 
 L'article 361 du Code de procédure civile est applicable par analogie aux tentatives de conciliation placées par l'article 2,
 chiffre 1, ci-dessus dans la compétence du juge de paix.
-Art. 20 1, 2, 8, 12, 13, 19, 20, 26, 30, 32, 43, 44
+Art. 20
 1
 
-Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé :
-1.
-2.
-3.
-4.
-5.
+1, 2, 8, 12, 13, 19, 20, 26, 30, 32, 43, 44
 
-6.
-7.
+Dans les matières que l'article 4 ci-dessus place dans la compétence du président du tribunal, il est procédé :
+
+211.01
+
+L. d'intr. du Code civil
+
+
+
+
 
 par une requête, dans les cas prévus sous chiffres 5bis, 19, 43 ;
 en la forme des mesures provisionnelles dans les cas prévus sous chiffre 5, 14, 26 ;
-en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis,
-34ter, 34quinquies et 453/10 ;
+en la forme sommaire dans les cas prévus sous chiffres 4, 6, 7, 8, 10, 11, 12, 13, 15, 16, 16a, 28bis, 34bis, 34ter,
+34quinquies et 453/10 ;
 en la forme accélérée dans les cas prévus sous chiffre 34 sexies, 35 à 40 et 44 ;
 selon les dispositions spéciales sur la matière ;
-a. de la loi sur l'état civil Adans les cas prévus sous chiffre 2 ;
-b. de la procédure civile, dans les cas prévus sous chiffres 1, 9, 27, 28, 31 à 34 ;
-c. de la présente loi, dans les cas prévus sous chiffres 30, 41 ;
+A
+ de la loi sur l'état civil dans les cas prévus sous chiffre 2 ;
+ de la procédure civile, dans les cas prévus sous chiffres 1, 9, 27, 28, 31 à 34 ;
+ de la présente loi, dans les cas prévus sous chiffres 30, 41 ;
 selon les règles de la procédure civile qui régissent l'action en partage, dans les cas prévus sous chiffres 17, 29 ;
-selon les dispositions de la loi sur la presse du 14 décembre 1937 Bdans le cas du chiffre 1a.
+B
+selon les dispositions de la loi sur la presse du 14 décembre 1937 dans le cas du chiffre 1a.
 
-Art. 21 43
+
+
+
+
+
+
+Art. 21
+
+43
+
 1
 
 Les actions prévues à l'article 5 ci-dessus comme étant de la compétence du tribunal sont intentées selon les dispositions
@@ -678,7 +769,9 @@ des chiffres 5 et 6.
 
 Les actions prévues aux chiffres 5 et 6 de l'article 5 ci-dessus sont intentées selon les dispositions spéciales qui les
 régissent ou, à ce défaut, selon les règles de la procédure accélérée telles qu'elles sont définies par le titre onzième du Code
-de procédure civile Aet par la loi du 17 mai 1999 modifiant le code de procédure civile du 14 décembre 1966 B.
+A
+B
+de procédure civile et par la loi du 17 mai 1999 modifiant le code de procédure civile du 14 décembre 1966 .
 Art. 22
 1
 
@@ -687,18 +780,23 @@ président du tribunal.
 2
 
 L'estimation officielle prévue aux articles 848 et 849 dudit code est opérée par les soins de commissions nommées par le
-Conseil d'Etat, qui fixe la procédure à suivre A.
+A
+Conseil d'Etat, qui fixe la procédure à suivre .
 Art. 23
 1
 
 Les publications prescrites par le Code civil suisse ont lieu par insertion dans la Feuille des avis officiels, à moins qu'une
 disposition légale ou réglementation ne prescrive un autre mode de publication et sans préjudice des mesures de publicité
 plus étendues exigées par la législation fédérale ou ordonnées par le magistrat compétent.
-Art. 24 26
+Art. 24
+
+26
+
 1
 
 Les actes pour lesquels le code civil suisse exige la forme authentique doivent être stipulés par le ministère d'un notaire
-dans les formes prévues par la loi sur le notariat A.
+A
+dans les formes prévues par la loi sur le notariat .
 2
 
 Sont réservées les dispositions qui confèrent aux officiers de l'état civil la capacité de dresser les actes de reconnaissance
@@ -720,8 +818,6 @@ obligatoire.
 
 Un témoin peut remplir les fonctions d'interprète.
 
-Dispositions complémentaires du Code civil en général
-
 Chapitre II
 
 Droit des personnes (CCS Livre I)
@@ -730,18 +826,24 @@ SECTION I
 
 DES PERSONNES PHYSIQUES (CCS TITRE I)
 
-211.01
-
 Art. 26
 1
 
 L'exercice et la perte des droits civiques demeurent réglés par les dispositions du droit public.
 
+211.01
+
+Dispositions complémentaires du Code civil en général
 2
 
-(Voir article premier, 3e alinéa nouveau, de la loi du 2 mars 1908 sur l'exercice des droits politiques Asoit art. 214, 5 de la
+A
+
+(Voir article premier, 3e alinéa nouveau, de la loi du 2 mars 1908 sur l'exercice des droits politiques soit art. 214, 5 de la
 présente loi).
-Art. 26a 50
+Art. 26a
+
+50
+
 1
 
 La police judiciaire peut ordonner l'expulsion immédiate du logement commun en cas de crise, notamment si l'auteur met
@@ -767,16 +869,23 @@ La police judiciaire remet à la personne expulsée et à la victime un exemplai
 rapport de son intervention qu'elle transmet dans les 24 heures, avec le formulaire d'expulsion, au président du tribunal.
 6
 
-Les frais d’intervention de la police judiciaire font l’objet d’un tarif fixé par le Conseil d’Etat A. Ils sont en principe mis à
+A
+
+Les frais d’intervention de la police judiciaire font l’objet d’un tarif fixé par le Conseil d’Etat . Ils sont en principe mis à
 la charge de la personne expulsée.
-Art. 26b 50
+Art. 26b
+
+50
+
 1
 
-Le premier jour utile dès réception du rapport d’intervention, le président du tribunal rend une ordonnance, dans laquelle
-il confirme, réforme ou annule la mesure policière, en principe sans entendre les parties à ce stade.
+Le premier jour utile dès réception du rapport d’intervention, le président du tribunal rend une ordonnance, dans laquelle il
+confirme, réforme ou annule la mesure policière, en principe sans entendre les parties à ce stade.
 2
 
-Il peut assortir sa décision de la menace de la peine d’amende prévue à l’article 292 du Code pénal Aen cas d’insoumission
+A
+
+Il peut assortir sa décision de la menace de la peine d’amende prévue à l’article 292 du Code pénal en cas d’insoumission
 à une décision de l’autorité.
 3
 
@@ -791,7 +900,10 @@ jusqu'à l'audience. Le président du tribunal en informe les parties.
 
 Le président du tribunal rend la victime attentive au fait que la mesure d'expulsion, le cas échéant, prend fin à la date fixée
 par l'ordonnance et que la victime doit déposer une requête pour en obtenir une éventuelle prolongation.
-Art. 26c 50
+Art. 26c
+
+50
+
 1
 
 A l’audience fixée par l’ordonnance de validation, le président du tribunal entend les parties ensemble, puis séparément. A
@@ -800,19 +912,28 @@ l’issue de l’audience, il constate, le cas échéant, la caducité des mesur
 
 Le président du tribunal renseigne les parties sur les offres de soutien existantes.
 
-Art. 27 40
+Art. 27
 
-…
+40
 
 Art. 28
-(35 à 38; CCS)
 1
+
+…
+(35 à 38; CCS)
+
 Les formalités relatives à la déclaration d'absence sont réglées par les dispositions de la procédure civile.
-Art. 29 43
+
+Art. 29
+
+43
+
 (40; CCS)
 1
 
-Une loi spéciale édicte les dispositions nécessaires en vue de l'organisation de l'état civil A.
+A
+
+Une loi spéciale édicte les dispositions nécessaires en vue de l'organisation de l'état civil .
 
 (30 à 45; CCS)
 2
@@ -832,29 +953,82 @@ Département des institutions et des relations extérieures, aux officiers de l'
 ou radiations qui en sont la conséquence.
 4
 
-Le Conseil d'Etat édictera à ce sujet les prescriptions réglementaires nécessaires B.
+B
+
+Le Conseil d'Etat édictera à ce sujet les prescriptions réglementaires nécessaires .
 
 Art. 30
-(30, 119, 268; CCS) 43
+
+(30, 119, 268; CCS)
+
+43
+
 1
+
 Les autorités communales doivent être avisées, par l'intermédiaire du Département de l'intérieur, de tout changement de
 nom intéressant un de leur ressortissants, soit que ce changement de nom ait lieu par autorisation gouvernementale, soit
 qu'il fasse suite à un prononcé de divorce ou qu'il résulte d'un acte d'adoption.
 
 SECTION II
+Art. 31
+Art. 32
 
 DES PERSONNES MORALES (CCS TITRE II)
 
-Art. 31 5, 10, 28, 45
-…
-Art. 32 36
+5, 10, 28, 45
 
 …
+
+36
 
 Art. 33
-(84; CCS) 31, 45
+
+…
+(84 ; CCS)
+
+31, 45, 51
+
 1
-Le Conseil d'Etat édicte les prescriptions nécessaires Apour organiser la surveillance des fondations.
+
+A
+
+Le Conseil d'Etat édicte les prescrptions nécessaires pour organiser la surveillance des fondations, y compris des
+institutions de prévoyance.
+Art. 33a
+
+Emolument
+a) Principe
+
+51
+
+1
+
+L'autorité de surveillance des fondations perçoit des émoluments, de CHF 50.– à CHF 5'500.– pour toute opération ou
+décision prise dans le cadre de ses attributions légales en relation avec les fondations ou institutions de prévoyance.
+2
+
+L'émolument est calculé en fonction de l'importance du travail accompli et de la fortune des fondations ou institutions de
+prévoyance.
+3
+4
+
+Le Conseil d'Etat fixe le tarif des émoluments dus à l'autorité de surveillance des fondations.
+Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête ou de publication, est perçu en sus.
+
+Art. 33b
+1
+
+b) Débiteur
+
+51
+
+En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance.
+
+2
+
+L'autorité de surveillance des fondations peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment
+lorsque celui-ci a rendu nécessaire l'intervention de l'autorité de surveillance ou a adopté un comportement téméraire ou
+abusif.
 
 Chapitre III
 
@@ -864,279 +1038,378 @@ SECTION I
 
 DU MARIAGE (CCS TITRE III)
 
+Art. 34
+Art. 35
+
+43
+
+43
+
+Art. 36
+
+…
+…
+(103; CCS)
+
+43
+
+1
+
+Le Conseil d'Etat édicte, sur la base des prescriptions fédérales et de la loi sur l'état civil, les dispositions d'exécution
+nécessaires concernant la procédure préparatoire et la célébration du mariage.
+Art. 37
+Art. 38
+1
+
 43
 
 …
+(121; CCS)
 
-Art. 35 43
+43
 
-…
-
-Art. 34
-
-Art. 36
-(103; CCS) 43
-1
-Le Conseil d'Etat édicte, sur la base des prescriptions fédérales et de la loi sur l'état civil, les dispositions d'exécution
-nécessaires concernant la procédure préparatoire et la célébration du mariage.
-Art. 37 43
-
-…
-
-Art. 38
-(121; CCS) 43
-1
 Le ministère public est tenu d'intenter d'office l'action en annulation du mariage, fondée sur les causes absolues prévues
 par l'article 105 du Code civil suisse, sans préjudice du droit d'action de tout intéressé.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 2
 
 Les municipalités, l'autorité de surveillance en matière d'état civil et les fonctionnaires publics en général, sont tenus de
 signaler au ministère public les causes absolues d'annulation du mariage qui parviennent à leur connaissance.
 
 SECTION II
+Art. 39
 
 DU DIVORCE (CCS TITRE IV)
+(104 à 149; CCS)
 
-Art. 39
-(104 à 149; CCS) 43
+43
+
 1
+
 L'instruction et le jugement des actions en divorce, en séparation de corps ou en annulation de mariage, suivent les
 dispositions de la procédure civile dans la mesure où le droit fédéral n'y déroge pas.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 2
 
 …
 
-... 32
-
 SECTION III
-Art. 40 32
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+
+32
+
+32
+
+20
+
+11
+
+11
+
+11
+
+11
+
+11
+
+11
+
+11
+
+...
+
+32
 
 …
-
-Art. 41 32
-
 …
-
-Art. 42 20
-
 …
-
-Art. 43 11
-
 …
-
-Art. 44 11
-
 …
-
-Art. 45 11
-
 …
-
-Art. 46 11
-
 …
-
-Art. 47 11
-
 …
-
-Art. 48 11
-
 …
-
-Art. 49 11
-
 …
 
 SECTION IV
-Sous-section I
 
 DU RÉGIME MATRIMONIAL (CCS TITRE VI)
+
+Sous-section I
+
 Dispositions diverses
 
 Art. 50
-(181; CCS) 32
+
+(181; CCS)
+
+32
+
 1
-Le contrat de mariage n'est valable que s'il est reçu par mains de notaire, dans les formes prescrites par la loi sur le
-notariat A. Il en est de même de tout acte emportant modification ou révocation d'un contrat de mariage.
-Art. 51 20
 
-…
-
-Art. 52 20
-
-…
-
+Le contrat de mariage n'est valable que s'il est reçu par mains de notaire, dans les formes prescrites par la loi sur le notariat
+A. Il en est de même de tout acte emportant modification ou révocation d'un contrat de mariage.
+Art. 51
+Art. 52
 Art. 53
-(195a; CCS) 32
 1
+
+20
+
+20
+
+…
+…
+(195a; CCS)
+
+32
+
 En cas de désaccord entre les époux, l'inventaire prévu par l'article 195a du Code civil suisse a lieu sous l'autorité du
 président du tribunal.
-Art. 54 32
+
+211.01
+Art. 54
+Art. 55
+
+32
+
+20
+
+L. d'intr. du Code civil
 
 …
-
-Art. 55 20
-
 …
 
 Sous-section II
-Art. 56 32
+Art. 56
+Art. 57
+Art. 58
+Art. 59
 
-…
+32
 
-Art. 57 32
+32
 
-…
+32
 
-Art. 58 32
-
-…
-
-Art. 59 32
-
-…
-
-SECTION V
-Sous-section I
+32
 
 Du registre des régimes matrimoniaux
 
-DE LA FILIATION (CCS TITRES VII ET VIII) 26
-... 26
+…
+…
+…
+…
 
-Art. 60 20, 26 …
+SECTION V
+
+DE LA FILIATION (CCS TITRES VII ET VIII)
+
+Sous-section I
+
+...
+
+Art. 60
+
+20, 26
+
+26
+
+…
 
 Sous-section II
+Art. 61
+
+26
 
 Adoption
 
-Art. 61
-(264 à 269 ; CCS) 10, 22, 49
+(264 à 269 ; CCS)
+
+10, 22, 49
+
 1
-Dans le cadre de l'article 268a du Code civil suisse A, le Département de l'intérieur procède à l'enquête ou désigne de cas
+
+A
+
+Dans le cadre de l'article 268a du Code civil suisse , le Département de l'intérieur procède à l'enquête ou désigne de cas
 en cas l'organisme chargé d'y procéder.
 2
 
 Il communique sa décision à l'état civil. Les municipalités des communes d'origine et de domicile de l'adoptant et de
 l'adopté en sont avisées.
-
-211.01
-
-L. d'intr. du Code civil
-
 3
 
 Lorsque l'adopté est majeur, son adoption par un Vaudois, quel que soit son domicile, ne lui confère pas le droit de
 bourgeoisie de celui-ci.
 
 Sous-section III
+Art. 62
 
 De l'autorité parentale et des biens de l'enfant
 
-Art. 62
-(385 al. 3; CCS) 26
+(385 al. 3; CCS)
+
+26
+
 1
+
 Dans le cas prévu à l'article 385, al. 3 du Code civil suisse, la justice de paix examine d'office s'il y a lieu de nommer un
 tuteur à l'interdit, plutôt que de le placer sous autorité parentale.
 Art. 63
-(310 ; CCS) 2, 8, 13, 26, 49
+
+(310 ; CCS)
+
+2, 8, 13, 26, 49
+
 1
-Lorsqu'il y a lieu de faire application de l'article 310 du Code civil suisse Aet de retirer aux parents ou à des tiers la garde
+
+A
+
+Lorsqu'il y a lieu de faire application de l'article 310 du Code civil suisse et de retirer aux parents ou à des tiers la garde
 de l'enfant, la justice de paix place celui-ci dans une famille ou dans un établissement, soit directement, soit par
 l'intermédiaire du Département de la formation, de la jeunesse et de la culture.
 2
 
 Ces mesures sont prises, à la requête des père et mère ou de l'enfant, de la manière prescrite par l'article 64 ci-après ou
-d'office. Dans ce dernier cas, si les père et mère ou l'un d'eux s'y opposent, elles ne peuvent être ordonnées qu'en
-conformité des dispositions de la procédure civile (art. 399 et suivants du Code de procédure civile B).
+d'office. Dans ce dernier cas, si les père et mère ou l'un d'eux s'y opposent, elles ne peuvent être ordonnées qu'en conformité
+B
+des dispositions de la procédure civile (art. 399 et suivants du Code de procédure civile ).
 Art. 64
-(310 ; CCS) 13, 26, 49
+
+(310 ; CCS)
+
+13, 26, 49
+
 1
+
 Dans le cadre de l'article 310, alinéa 2 du Code civil suisse, les requérants s'adressent par écrit à la justice de paix. Les
 motifs peuvent être indiqués verbalement au juge de paix.
 2
+3
 
 Celui-ci, après une enquête orale, soumet le cas à la justice de paix.
-
-3
 
 Si l'enfant doit être placé dans une famille de confiance ou dans un établissement d'éducation, la justice de paix rend une
 décision qui est immédiatement communiquée pour exécution au Département de la formation, de la jeunesse et de la
 culture. La justice de paix peut, toutefois, faire exécuter elle-même la mesure ordonnée.
-Art. 65 26
 
-…
+211.01
 
-Art. 66 13
+Dispositions complémentaires du Code civil en général
 
-…
+Art. 65
+Art. 66
+
+26
+
+13
 
 Art. 67
-(311; CCS) 13, 26
+
+…
+…
+(311; CCS)
+
+13, 26
+
 1
+
 Dans les cas où il y a lieu à retrait de l'autorité parentale, en application de l'article 311 du Code civil suisse, il est procédé
-en conformité des dispositions de la procédure civile (articles 399 et suivants du Code de procédure civile A).
+A
+en conformité des dispositions de la procédure civile (articles 399 et suivants du Code de procédure civile ).
 Art. 68
-(307, 308, 310, 311, 315 al. 2, 324 ; CCS) 26, 49
+
+(307, 308, 310, 311, 315 al. 2, 324 ; CCS)
+
+26, 49
+
 1
+
 La justice de paix intervient d'office ou sur dénonciation d'un membre de la famille, du Département de la formation, de la
 jeunesse et de la culture, du préfet du district, du syndic ou d'un municipal du lieu de domicile ou du lieu de séjour de
-l'enfant, lorsqu'il s'agit de l'application des articles 307, 308, 310, 311, 315, al. 2 et 324 du Code civil suisse A.
+A
+l'enfant, lorsqu'il s'agit de l'application des articles 307, 308, 310, 311, 315, al. 2 et 324 du Code civil suisse .
 Art. 69
-(313; CCS) 13, 26
+
+(313; CCS)
+
+13, 26
+
 1
+
 Le rétablissement de l'autorité parentale ou du droit de garde est décidé par l'autorité compétente pour en prononcer le
 retrait.
 Art. 70
-(318 al. 2 et 3, 322 al. 2; CCS) 26
+
+(318 al. 2 et 3, 322 al. 2; CCS)
+
+26
+
 1
+
 Si l'inventaire requis par l'article 318, alinéa 2 du Code civil suisse n'est pas fourni à l'autorité tutélaire dans les vingt jours
 dès l'entrée en possession des biens par le détenteur de l'autorité parentale, il est dressé d'office par le juge de paix suivant
-les formes de la procédure civile (art. 591 à 594 du Code de procédure civile A). Il en est de même si l'autorité tutélaire
+A
+les formes de la procédure civile (art. 591 à 594 du Code de procédure civile ). Il en est de même si l'autorité tutélaire
 estime que l'inventaire privé qui lui est produit est insuffisant.
 2
 
 Pour le surplus, les mesures prévues aux articles 318, alinéa 3 et 322, alinéa 2 sont de la compétence de la justice de paix.
 
 Sous-section IV
-
-Reconnaissance de paternité 26
-
 Art. 71
-(260; CCS) 15, 26
 1
+
+(260; CCS)
+
+26
+
+15, 26
+
 La reconnaissance d'un enfant a lieu:
-a. par déclaration devant l'officier d'état civil du lieu d'origine ou du domicile de l'auteur de la reconnaissance ou
+ par déclaration devant l'officier d'état civil du lieu d'origine ou du domicile de l'auteur de la reconnaissance ou
 de la mère, ou celui du lieu de naissance de l'enfant, au choix des intéressés;
-b. ...
-c. par déclaration auprès du juge devant lequel l'action est pendante (juge de paix, président du tribunal, tribunal
-d'arrondissement) A;
-d. par testament.
-Art. 72 26
+ ...
+ par déclaration auprès du juge devant lequel l'action est pendante (juge de paix, président du tribunal, tribunal
+A
+d'arrondissement) ;
+ par testament.
+
+Art. 72
 1
+
+Reconnaissance de paternité
+
+26
 
 Celui qui veut faire une déclaration de paternité doit se présenter en personne devant l'officier de l'état civil ou le juge.
 
-Dispositions complémentaires du Code civil en général
+Art. 73
+Art. 74
+Art. 75
 
-Art. 73 26
+26
+
+26
 
 …
-
-Art. 74 26
-
 …
 
-211.01
+26
 
-Art. 75 26
 1
 
 Le juge devant lequel une reconnaissance est déclarée en avise les officiers de l'état civil des lieux d'origine et de domicile
@@ -1149,106 +1422,149 @@ communes d'origine et de domicile de l'auteur de la reconnaissance.
 
 Ces avis doivent être donnés dans un délai de huit jours.
 
-Art. 76 26
+Art. 76
 1
+
+26
 
 En cas de reconnaissance par testament, les avis mentionnés à l'article précédent sont donnés par le juge de paix au
 moment de l'homologation de l'acte.
-
-Sous-section V
-
-Collaboration dans la protection de la jeunesse 26
-
-Art. 77
-(317; CCS) 26
-1
-La collaboration des autorités et services chargés des mesures de droit civil pour la protection de l'enfance, du droit pénal
-des mineurs et d'autres formes d'aide à la jeunesse est régie notamment par la loi sur la protection de la jeunesse A.
-
-... 26
-
-SECTION VI
-Art. 78 26
-
-…
-
-Art. 79 26
-
-…
-
-Art. 80 26
-
-…
-
-Art. 81 26
-
-…
-
-Art. 82 26
-
-…
-
-Art. 83 26
-
-…
-
-Art. 84 26
-
-…
-
-SECTION VII
-Sous-section I
-
-DE LA FAMILLE (CSS TITRE IX)
-Indivision
-
-Art. 85
-(337; CCS)
-1
-L'acte authentique, exigé par l'article 337 du Code civil suisse pour la constitution d'une indivision, doit être passé devant
-notaire.
-Art. 86
-(338 al. 3; CCS)
-1
-Le 1er mai et le 1er novembre sont réputés termes usuels de dénonciation pour les indivisions qui comprennent une
-exploitation agricole.
-Art. 87 20
-
-…
-
-SECTION VIII
-Sous-section I
-
-DE LA TUTELLE (CCS TITRES, X, XI ET XII)
-Organisation
-
-Art. 88
-(361; CCS)
-1
-Les autorités de tutelle sont: la justice de paix comme autorité tutélaire, et le Tribunal cantonal comme autorité de
-surveillance.
-Art. 89
-(373, 395 434, 439, al. 3; CCS)
-1
-Sous réserve des articles 90 et 91 ci-après, la procédure à suivre en matière d'interdiction (CCS art. 373), de dation d'un
-conseil légal (CCS art. 395), et de mainlevée de l'interdiction (CCS art. 434), ou de la curatelle du conseil légal (CCS art.
-434 et 439, al. 3), est réglée par les dispositions de la procédure civile A.
 
 211.01
 
 L. d'intr. du Code civil
 
-Art. 90
-(371; CCS)
+Sous-section V
+Art. 77
+
+Collaboration dans la protection de la jeunesse
+
+(317; CCS)
+
+26
+
+26
+
 1
+
+La collaboration des autorités et services chargés des mesures de droit civil pour la protection de l'enfance, du droit pénal
+A
+des mineurs et d'autres formes d'aide à la jeunesse est régie notamment par la loi sur la protection de la jeunesse .
+
+SECTION VI
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+
+26
+
+26
+
+26
+
+26
+
+26
+
+26
+
+26
+
+...
+
+26
+
+…
+…
+…
+…
+…
+…
+…
+
+SECTION VII
+
+DE LA FAMILLE (CSS TITRE IX)
+
+Sous-section I
+
+Indivision
+
+Art. 85
+
+(337; CCS)
+
+1
+
+L'acte authentique, exigé par l'article 337 du Code civil suisse pour la constitution d'une indivision, doit être passé devant
+notaire.
+Art. 86
+
+(338 al. 3; CCS)
+
+1
+
+Le 1er mai et le 1er novembre sont réputés termes usuels de dénonciation pour les indivisions qui comprennent une
+exploitation agricole.
+Art. 87
+
+20
+
+…
+
+SECTION VIII
+
+DE LA TUTELLE (CCS TITRES, X, XI ET XII)
+
+Sous-section I
+
+Organisation
+
+Art. 88
+
+(361; CCS)
+
+1
+
+Les autorités de tutelle sont: la justice de paix comme autorité tutélaire, et le Tribunal cantonal comme autorité de
+surveillance.
+Art. 89
+
+(373, 395 434, 439, al. 3; CCS)
+
+1
+
+Sous réserve des articles 90 et 91 ci-après, la procédure à suivre en matière d'interdiction (CCS art. 373), de dation d'un
+conseil légal (CCS art. 395), et de mainlevée de l'interdiction (CCS art. 434), ou de la curatelle du conseil légal (CCS art.
+A
+434 et 439, al. 3), est réglée par les dispositions de la procédure civile .
+Art. 90
+
+(371; CCS)
+
+1
+
 En cas de condamnation d'un majeur à une peine privative de la liberté pour un an ou plus, le préfet chargé de l'exécution
 de la peine donne, sans délai, au juge de paix du domicile du condamné l'avis prévu par l'article 371 du Code civil suisse, à
 l'effet de provoquer la nomination du tuteur.
 Art. 91
-(372, 394, 395; CCS) 6, 20, 25, 44
 1
+
+(372, 394, 395; CCS)
+
+6, 20, 25, 44
+
 Les demandes d'interdiction volontaire, de curatelle volontaire et de dation volontaire d'un conseil légal en vertu des
 articles 372, 394 et 395 du Code civil suisse sont adressées à la justice de paix du domicile du requérant.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
+
 2
 
 La justice de paix statue sur la demande, après avoir entendu le requérant et, dans la mesure nécessaire, avoir vérifié les
@@ -1263,19 +1579,28 @@ Les mêmes règles sont applicables aux demandes de mainlevée des mesures indiq
 Le Ministère public pourra recourir contre la décision de la justice de paix.
 
 Art. 92
+
 (368 al. 2; CCS)
+
 1
+
 Les officiers de l'état civil, les assesseurs de paix, les syndics et les membres des municipalités sont spécialement chargés,
 en application de l'article 368, al. 2 du Code civil suisse, d'aviser immédiatement le juge de paix, lorsqu'un mineur est
 dépourvu de tuteur.
 2
 
 Les officiers de l'état civil sont, en particulier, tenus de communiquer au juge de paix du domicile de la mère toute
-naissance illégitime A.
+A
+naissance illégitime .
 Art. 93
-(379 et suiv.; CCS) 44, 47
 1
+
+(379 et suiv.; CCS)
+
+44, 47
+
 lorsque le juge de paix est avisé d'un cas de tutelle, il fait procéder aussitôt à la nomination du tuteur par la justice de paix.
+
 2
 
 …
@@ -1286,8 +1611,13 @@ L'incapable, s'il est âgé de 16 ans ou plus et non privé de discernement, ses
 conjoint ou son partenaire enregistré sont cités pour être entendus sur le genre de tutelle à instituer et le choix du ou des
 tuteurs.
 Art. 94
-(362 et suiv.; CCS) 47
+
+(362 et suiv.; CCS)
+
+47
+
 1
+
 Si deux proches parents ou alliés majeurs, ou l'un d'eux et le conjoint ou le partenaire enregistré du pupille, font la
 demande d'une tutelle privée, la justice de paix entend les requérants. Ceux-ci sont tenus de lui remettre l'acceptation
 éventuelle des parents ou alliés proposés pour faire partie du conseil de famille, avec l'indication des sûretés offertes. La
@@ -1308,15 +1638,21 @@ Art. 96
 Si la tutelle privée n'est pas requise ou si elle n'est pas admise, la justice de paix nomme le tuteur en se conformant aux
 articles 379 à 391 du Code civil suisse.
 Art. 97
+1
+
 (383, § 6; CCS)
-1
+
 Sont dispensés de la tutelle, outre les personnes mentionnées à l'article 383 du Code civil suisse:
-1. les membres du Conseil d'Etat et le chancelier;
-2. le procureur général et ses substituts;
-3. les préfets.
+ les membres du Conseil d'Etat et le chancelier;
+ le procureur général et ses substituts;
+ les préfets.
+
 Art. 98
+
 (392 à 394; CCS)
+
 1
+
 Lorsqu'il y a lieu de nommer un curateur en application des articles 392 à 394 du Code civil suisse, la justice de paix y
 procède à bref délai et après audition des intéressés, sur simple requête même verbale, ou d'office sur un rapport du juge de
 paix.
@@ -1328,9 +1664,9 @@ Le juge de paix s'assure des circonstances qui rendent la nomination nécessaire
 Dans les cas d'urgence, il désigne un curateur ad interim jusqu'à décision de la justice de paix, ou prend telle autre mesure
 commandée par les circonstances.
 
-Dispositions complémentaires du Code civil en général
-
 211.01
+
+L. d'intr. du Code civil
 
 Art. 99
 1
@@ -1339,22 +1675,33 @@ Les syndics, les membres des municipalités et les assesseurs de paix sont spéc
 lorsque des faits de nature à provoquer l'institution d'une curatelle parviennent à leur connaissance.
 
 Sous-section II
+Art. 100
 
 Administration
 
-Art. 100
 (398; CCS)
+
 1
+
 L'inventaire des biens du pupille est dressé, en présence du tuteur, dans les formes prescrites par les dispositions de la
-procédure civile A.
+A
+procédure civile .
 Art. 101
-(398 al. 3; CCS) 44
+
+(398 al. 3; CCS)
+
+44
+
 1
+
 Lorsque le Tribunal cantonal ordonne, en conformité de l'article 398, alinéa 3 du Code civil suisse, un inventaire public, le
 juge de paix procède comme en matière de bénéfice d'inventaire.
 Art. 102
+
 (400, 404; CCS)
+
 1
+
 La vente aux enchères publiques, prévue par l'article 400 du Code civil suisse pour le mobilier, et par l'article 404 pour les
 immeubles appartenant au pupille, a lieu sous l'autorité du juge de paix, qui préside aux opérations ou les fait présider par
 un membre de la justice de paix.
@@ -1371,8 +1718,11 @@ En matière immobilière, le procès-verbal des enchères doit être tenu par un
 En matière mobilière, le procès-verbal est tenu par le tuteur, sous le contrôle du juge, ou par telle autre personne que le
 juge de paix désigne.
 Art. 103
+
 (413; CCS)
+
 1
+
 Le tuteur est tenu de rendre compte annuellement à la justice de paix qui l'a nommé, à moins que celle-ci ne lui permette,
 à raison de la modicité de la tutelle, de rendre compte tous les deux ans seulement (CCS art. 413).
 2
@@ -1385,13 +1735,19 @@ La justice de paix peut d'ailleurs, en tout temps, exiger un compte du tuteur et
 que des explications écrites ou verbales au sujet de l'entretien, de l'éducation et de la conduite du pupille, ou de telle autre
 circonstance intéressant ce dernier.
 Art. 104
+
 (362 et suiv.; CCS)
+
 1
-En cas de tutelle privée, le conseil de famille adresse, chaque année, au Tribunal cantonal un rapport indiquant d'une
-façon précise la situation de fortune du pupille.
+
+En cas de tutelle privée, le conseil de famille adresse, chaque année, au Tribunal cantonal un rapport indiquant d'une façon
+précise la situation de fortune du pupille.
 Art. 105
+
 (398 al. 2, 409, 413; CCS)
+
 1
+
 Le pupille âgé de 16 ans au moins et capable de discernement sera, autant que possible, appelé à l'inventaire de ses biens
 (CCS art. 398, al. 2) et à la reddition des comptes (CCS art. 413, al. 3), et consulté pour tous les actes importants
 d'administration (CCS art. 409).
@@ -1400,17 +1756,29 @@ d'administration (CCS art. 409).
 Mention de la présence du pupille ou des raisons de son absence sera faite dans les procès-verbaux relatifs aux opérations
 de la tutelle et dans les décisions de la justice de paix.
 Art. 106
+
 (416; CCS)
+
 1
+
 La rémunération du tuteur est fixée par la justice de paix au moment de la reddition des comptes pour la période
 comptable écoulée, eu égard au travail accompli et aux revenus du pupille.
 Art. 107
-(420 A; CCS) 2, 7, 18
 1
-Lorsque le pupille est indigent, la tutelle est exonérée des émoluments de justice et de toute rémunération au tuteur.
 2
 
+A
+
+(420 ; CCS)
+
+2, 7, 18
+
+Lorsque le pupille est indigent, la tutelle est exonérée des émoluments de justice et de toute rémunération au tuteur.
 L'Etat rembourse au tuteur ses débours et lui alloue une indemnité équitable.
+
+Dispositions complémentaires du Code civil en général
+
+211.01
 
 Art. 108
 1
@@ -1418,30 +1786,33 @@ Art. 108
 Les requêtes, recours, mémoires adressés aux autorités de tutelle et toutes autres pièces produites devant ces autorités ne
 sont pas soumis au timbre.
 Art. 109
-(420; CCS) 44
 1
-Le recours à l'autorité tutélaire contre les actes du tuteur s'exerce par acte écrit adressé à la justice de paix.
 2
 
+(420; CCS)
+
+44
+
+Le recours à l'autorité tutélaire contre les actes du tuteur s'exerce par acte écrit adressé à la justice de paix.
 Ce recours peut être exercé pendant toute la durée de la tutelle.
-
-211.01
-
-L. d'intr. du Code civil
 
 3
 
 Le recours à l'autorité de surveillance contre les décisions de l'autorité tutélaire s'exerce par acte écrit, adressé, dans les dix
 jours dès leur communication, à la justice de paix ou au Tribunal cantonal (art. 420, al. 2 du Code civil). Il s'instruit
-conformément aux dispositions du code de procédure civile en matière non contentieuse A. L'autorité de surveillance peut
+A
+conformément aux dispositions du code de procédure civile en matière non contentieuse . L'autorité de surveillance peut
 procéder à toute audition qu'elle juge utile.
-Art. 110 40
+Art. 110
+Art. 111
+
+40
 
 …
-
-Art. 111
 (423; CCS)
+
 1
+
 Il n'y a lieu à révision des comptes de tutelle et à leur approbation par l'autorité de surveillance que dans les cas de recours
 contre la décision de la justice de paix acceptant, rectifiant ou refusant le compte présenté, ou lorsque l'autorité de
 surveillance l'ordonne d'office.
@@ -1451,8 +1822,11 @@ Art. 112
 L'autorité de surveillance peut, en tout temps, donner à la justice de paix les directions qu'elle estime utiles à la bonne
 administration d'une tutelle.
 Art. 113
+
 (426 et suiv.; CCS)
+
 1
+
 L'action en responsabilité dirigée contre le tuteur ou les membres des autorités de tutelle est soumise aux règles ordinaires
 de compétence et de procédure.
 2
@@ -1464,15 +1838,15 @@ est portée devant un tribunal neutre, constitué conformément à la procédure
 Le président du tribunal neutre pourvoit à l'instruction préliminaire.
 
 Sous-section III
+Art. 114
+1
+2
 
 Destitution du tuteur
 
-Art. 114
 (445 et suiv.; CCS)
-1
-Toute destitution doit être motivée.
-2
 
+Toute destitution doit être motivée.
 La justice de paix est tenue de statuer dans le plus bref délai possible sur toute requête à fin de destitution.
 
 3
@@ -1496,35 +1870,45 @@ Art. 117
 Tout citoyen qui aura été destitué d'une tutelle comme coupable de négligence grave, de refus d'administrer, d'abus dans
 l'exercice de ses fonctions ou d'actes qui le rendent indigne, pourra, si la gravité des circonstances l'exige, être privé de ses
 droits civiques pour une durée de trois ans, au maximum, par prononcé de l'autorité de surveillance.
+
+211.01
+
+L. d'intr. du Code civil
+
 2
 
 Cette disposition ne s'applique pas au tuteur relevé de ses fonctions en application de l'article 445, alinéa 2 du Code civil
 suisse.
 
 Sous-section IV
+Art. 118
 
 Pouvoir réglementaire du Conseil d'Etat
 
-Art. 118
 (425; CCS)
+
 1
+
 Le Conseil d'Etat règle par arrêté tout ce qui concerne le placement et la garde des fonds pupillaires, ainsi que la
-comptabilité, la forme des rapports, la reddition des comptes de tutelle et les tarifs A.
+A
+comptabilité, la forme des rapports, la reddition des comptes de tutelle et les tarifs .
 2
 
 Il édicte également, en complément des dispositions qui précèdent et dans la limite de l'article 425 du Code civil suisse,
 les prescriptions réglementaires propres à assurer la coopération des autorités tutélaires en vue de la bonne administration
 des tutelles et curatelles.
-Art. 118bis 7, 45, 48
+Art. 118bis
 1
-2
 
-Le Conseil d'Etat peut instituer un tuteur général et arrêter les dispositions relatives à l'organisation de son bureau A.
+7, 45, 48
+A
+
+Le Conseil d'Etat peut instituer un tuteur général et arrêter les dispositions relatives à l'organisation de son bureau .
+
+2
 
 Le tuteur général est nommé par le Conseil d'Etat. Le tribunal cantonal fixe, par décisions générales, les cas dans lesquels
 les autorités tutélaires lui confient des tutelles, des curatelles et des surveillances d'enfants sous autorité parentale.
-
-Dispositions complémentaires du Code civil en général
 
 Chapitre IV
 
@@ -1538,13 +1922,15 @@ Art. 119
 
 32
 
-211.01
+Art. 120
 
 …
+(466 et 555; CCS)
 
-Art. 120
-(466 et 555; CCS) 14, 32, 46
+14, 32, 46
+
 1
+
 La succession est dévolue, à défaut d'autres héritiers, par moitié au canton et à la commune du dernier domicile du défunt
 (art. 466 et 555, al. 2, CCS).
 2
@@ -1553,28 +1939,40 @@ Lorsque l'Etat procède seul à la liquidation de la succession, sur procuration
 l'actif net de la part de la succession revenant à la commune co-héritière, mais au minimum 500 francs.
 
 SECTION II
-Art. 121 32
+Art. 121
+Art. 122
+
+32
 
 DISPOSITIONS POUR CAUSE DE MORT (CCS TITRE XIV)
 …
-
-Art. 122
 (490; CCS)
+
 1
+
 L'inventaire d'une succession grevée de substitution est dressé par le juge de paix qui ordonne, s'il y a lieu, selon les
 prescriptions de l'article 490 du Code civil suisse, l'administration d'office de la succession ou de la part successorale échue
 au grevé, et tranche les contestations relatives aux sûretés à fournir.
 Art. 123
-(499 et suiv.; CCS)
 1
+
+(499 et suiv.; CCS)
+
 Le testament public doit être instrumenté par le ministère d'un notaire.
+
 2
 
 Il est reçu dans les formes déterminées par les articles 499 à 503 du Code civil suisse et par les dispositions de la loi sur
-l'organisation du notariat A, pour autant que ces dispositions sont compatibles avec celles du dit code.
+A
+l'organisation du notariat , pour autant que ces dispositions sont compatibles avec celles du dit code.
 Art. 124
-(504; CCS) 44
+
+(504; CCS)
+
+44
+
 1
+
 Le notaire qui a reçu un testament le conserve en original dans l'onglet de ses minutes. Il en délivre une expédition au
 testateur qui peut, s'il le veut, la laisser en dépôt chez le notaire. Un récépissé lui est donné de ce dépôt qui est inscrit, par le
 notaire, dans un registre ad hoc.
@@ -1587,11 +1985,20 @@ remettre immédiatement au juge de paix compétent.
 Lorsque les dispositions à cause de mort d'une personne décédée sont réclamées par avis public, le directeur des Archives
 cantonales, ou l'un de ses collaborateurs à qui cette tâche a été déléguée, recherche si elles ont été reçues par les notaires
 dont les minutes sont déposées aux Archives cantonales, et en fait l'expédition au juge de paix du domicile du défunt.
-Art. 125
-1
-…
 
-(505; CCS) 44
+Dispositions complémentaires du Code civil en général
+
+Art. 125
+
+(505; CCS)
+
+211.01
+
+44
+
+1
+
+…
 
 2
 
@@ -1602,38 +2009,50 @@ Art. 125
 Tout dépositaire ou détenteur d'un testament olographe est tenu de le remettre immédiatement au juge de paix du domicile
 du défunt, lorsqu'il a connaissance du décès du testateur.
 Art. 126
+1
+
 (512; CCS)
-1
+
 Le pacte successoral doit être passé par acte notarié, en la forme du testament public.
+
 Art. 127
+
 (534; CCS)
+
 1
+
 L'inventaire avec sommation publique, prévu par l'article 534 du Code civil suisse en cas de pacte successoral avec
 transfert entre vifs des biens du disposant, a lieu à la requête de l'héritier dans les formes prescrites pour le bénéfice
 d'inventaire.
 Art. 128
+
 (517; CCS)
+
 1
+
 Aussitôt après l'ouverture du testament, le juge de paix avise d'office les exécuteurs testamentaires du mandat qui leur est
 confié, en leur donnant connaissance de la teneur de l'alinéa 2 de l'article 517 du Code civil suisse.
 Art. 129
-(493, 539 ; CCS) 49
+
+(493, 539 ; CCS)
+
+49
+
 1
+
 Toutes libéralités par disposition à cause de mort emportant la création d'une fondation (art. 493 CCS), ou faites dans un
 but déterminé à un groupe de personnes qui n'a pas la personnalité civile (CCS art. 539, al. 2), doivent être portées, par avis
 du juge de paix qui a procédé à l'ouverture de l'acte, à la connaissance du Département de l'intérieur à l'effet de provoquer,
 s'il y a lieu, l'intervention des autorités de surveillance en matière de fondations.
 
-211.01
 SECTION III
-
-L. d'intr. du Code civil
+Art. 130
 
 DÉVOLUTION DES SUCCESSIONS (CCS TITRES XV, XVI ET XVII)
-
-Art. 130
 (551 à 640; CCS)
+
 1
+
 Les formalités concernant la dévolution des successions, savoir celles relatives aux mesures de sûretés, à l'acceptation et à
 la répudiation, au bénéfice d'inventaire et à la liquidation officielle, sont, pour autant que la réglementation en est
 abandonnée à la législation cantonale par le Code civil suisse, déterminées par les dispositions de la procédure civile.
@@ -1655,15 +2074,20 @@ Art. 131
 Les biens qui n'appartiennent pas à des particuliers sont administrés et ne peuvent être aliénés que dans les formes et selon
 les règles qui leur sont propres.
 Art. 132
+
 (650; CCS)
+
 1
+
 Les formalités du partage, en cas de copropriété ou de propriété commune, sont réglées par les dispositions de la
 procédure civile.
 
 SECTION II
-Sous-section I
 
 PROPRIÉTÉ FONCIÈRE (CCS TITRE XIX)
+
+Sous-section I
+
 Forme des actes translatifs de propriété
 
 Art. 133
@@ -1671,7 +2095,13 @@ Art. 133
 1
 
 Les contrats ayant pour objet le transfert de la propriété foncière ne sont valables que s'ils sont reçus par main de notaire,
-dans les formes prescrites par la loi sur le notariat A.
+A
+dans les formes prescrites par la loi sur le notariat .
+
+211.01
+
+L. d'intr. du Code civil
+
 (58 Titre final; CCS)
 2
 
@@ -1684,22 +2114,28 @@ Sont réservées les dispositions des lois spéciales, notamment de celles conce
 morcellement des fonds, les réunions parcellaires de fonds ruraux ou de terrains à bâtir.
 
 Sous-section II
+Art. 134
 
 Occupation
 
-Art. 134
 (658, 664 al. 3; CCS)
+
 1
+
 L'occupation ne peut être invoquée comme titre d'acquisition d'un immeuble dépendant du domaine public ou réputé sans
 maître au sens de l'article 664 du Code civil suisse.
 
 Sous-section III
+Art. 135
 
 Nouvelles terres
 
-Art. 135
-(659; CCS) 16
+(659; CCS)
+
+16
+
 1
+
 Les atterrissements et accroissements qui se forment naturellement, par alluvion, aux fonds riverains d'une eau courante,
 profitent aux propriétaires des dits fonds, à charge de laisser le terrain nécessaire à la construction des berges ou des digues.
 Art. 136
@@ -1708,7 +2144,10 @@ Art. 136
 Il en est de même des relais que forme l'eau courante qui se retire insensiblement de l'une des rives en se portant sur
 l'autre; le propriétaire de la rive découverte profite de l'alluvion, sans que le riverain du côté opposé y puisse venir réclamer
 le terrain qu'il a perdu.
-Art. 136bis 16
+Art. 136bis
+
+16
+
 1
 
 Dans la mesure où ils ne constituent pas des rivages ou des grèves, les atterrissements et accroissements qui se forment
@@ -1718,12 +2157,10 @@ deviennent partie intégrante des dits fonds.
 
 Sur les terres nouvelles ainsi acquises ou sur un espace de deux mètres à compter du domaine public là où ces terres ont
 une largeur supérieure, chaque propriétaire est tenu, dès son acquisition, de laisser passer librement le public.
+Art. 136ter
 
-Dispositions complémentaires du Code civil en général
+16
 
-211.01
-
-Art. 136ter 16
 1
 
 Les atterrissements et accroissements qui se forment au bord d'un lac et à l'embouchure d'un cours d'eau dans un lac, à
@@ -1732,12 +2169,14 @@ artificiels (dépôts, remblais, etc.) ne peuvent être revendiqués par les pro
 intégrante du domaine public.
 
 Sous-section IV
+Art. 137
 
 Prescription acquisitive extraordinaire
 
-Art. 137
 (662; CCS)
+
 1
+
 Le possesseur qui réclame l'inscription d'un immeuble à son chapitre, en se fondant sur la prescription acquisitive instituée
 par l'article 662 du Code civil suisse, doit en faire la requête écrite au président du Tribunal du district où est situé
 l'immeuble ou la plus grande partie de l'immeuble.
@@ -1746,26 +2185,32 @@ l'immeuble ou la plus grande partie de l'immeuble.
 Le président avise les tiers intéressés, par sommation affichée au pilier public et insérée dans la Feuille des avis officiels,
 qu'ils peuvent former opposition dans un délai fixé.
 3
-
-Si aucune opposition n'intervient dans le délai fixé, le président ordonne l'inscription.
-
 4
 
+Si aucune opposition n'intervient dans le délai fixé, le président ordonne l'inscription.
 En cas d'opposition, les parties sont renvoyées à se pourvoir devant la juridiction et suivant la procédure ordinaires.
 
+Dispositions complémentaires du Code civil en général
+
 Sous-section V
+Art. 138
+
+211.01
 
 Immeubles sans maître et biens du domaine public
 
-Art. 138
-(664; CCS) 33, 39
+(664; CCS)
+
+33, 39
+
 1
+
 Sont considérés comme dépendant du domaine public, sous réserve de droits privés valablement constitués avant ou après
 l'entrée en vigueur de la présente loi:
-1. les routes nationales, cantonales et communales, ainsi que les places publiques;
-2. les eaux et leurs lits, tels que définis à l'article 138a;
-3. les régions impropres à la culture, rochers, éboulis, névés, glaciers et les sources en jaillissant;
-4. l'espace aérien et le sous-sol au-delà de la propriété privée.
+ les routes nationales, cantonales et communales, ainsi que les places publiques;
+ les eaux et leurs lits, tels que définis à l'article 138a;
+ les régions impropres à la culture, rochers, éboulis, névés, glaciers et les sources en jaillissant;
+ l'espace aérien et le sous-sol au-delà de la propriété privée.
 2
 
 L'exploitation et le commun usage des biens du domaine public font l'objet de dispositions spéciales.
@@ -1773,162 +2218,196 @@ L'exploitation et le commun usage des biens du domaine public font l'objet de di
 3
 
 Le domaine public est insaisissable et imprescriptible; il n'est aliénable que dans les formes instituées par des dispositions
-spéciales A. Les contestations relatives à l'étendue du domaine public sont portées devant le juge civil.
+A
+spéciales . Les contestations relatives à l'étendue du domaine public sont portées devant le juge civil.
 4
 
 Les articles 660 à 660b, 668 et 973 du Code civil suisse sont notamment inapplicables à la fixation des limites du domaine
 public
-Art. 138a 33
+Art. 138a
 1
 
-Sont en particulier dépendants du domaine public:
-1. les lacs, les cours d'eau et leurs lits;
-2. les ports, les enrochements, les grèves, ainsi que les rivages, jusqu'à la limite des hautes eaux normales, telles
-que définies par la loi sur le registre foncier A ;
-3. les eaux de source, dès qu'elles ont abandonné le fonds sur lequel elles jaillissent;
-4. les eaux de source débordant ou traversant le territoire du canton;
-5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines.
+33
+
+Sont en particulier dépendants du domaine public :
+
+
+
+
+
+
+les lacs, les cours d'eau et leurs lits ;
+les ports, les enrochements, les grèves, ainsi que les rivages, jusqu'à la limite des hautes eaux normales, telles
+A
+que définies par la loi sur le registre foncier ;
+les eaux de source, dès qu'elles ont abandonné le fonds sur lequel elles jaillissent ;
+les eaux de source débordant ou traversant le territoire du canton ;
+les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines.
 
 2
 
 Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une
 source captées sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit,
-conformément au Code rural et foncier B, n'entrent dans le domaine public que lorsqu'elles ont abandonné le lieu où les
+B
+conformément au Code rural et foncier , n'entrent dans le domaine public que lorsqu'elles ont abandonné le lieu où les
 ayants droit ont cessé de les utiliser.
 
 Sous-section VI
+Art. 139
 
 Formalités de l'inscription au registre foncier
 
-Art. 139
 (665; CCS)
+
 1
+
 Les formalités de l'inscription au registre foncier sont réglées, en exécution des prescriptions du Code civil suisse et des
-ordonnances du Conseil fédéral, par les dispositions de la loi sur le registre foncier A, en outre, dans les cas:
-1. de prescription acquisitive, par l'article 137 de la présente loi;
-2. d'héritage, par les dispositions de la procédure civile B;
-3. d'expropriation, par l'arrêté du 25 mars 1905 ordonnant la vérification technique des plans d'abornement levés
-en cas d'expropriation pour cause d'utilité publique.
+A
+ordonnances du Conseil fédéral, par les dispositions de la loi sur le registre foncier , en outre, dans les cas :
+
+
+
 2
+
+de prescription acquisitive, par l'article 137 de la présente loi ;
+B
+d'héritage, par les dispositions de la procédure civile ;
+d'expropriation, par l'arrêté du 25 mars 1905 ordonnant la vérification technique des plans d'abornement levés
+en cas d'expropriation pour cause d'utilité publique.
 
 La procédure prescrite par l'article 137 de la présente loi s'applique aussi dans les cas d'occupation prévus par l'article 658,
 al. 1 du Code civil suisse.
 
 211.01
+Art. 140
+Art. 141
+Art. 142
+Art. 143
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
+Art. 150
+Art. 151
+Art. 152
+Art. 153
+Art. 154
+Art. 155
+Art. 156
+Art. 157
+Art. 158
+Art. 159
+Art. 160
+Art. 161
+Art. 162
+Art. 163
 
 L. d'intr. du Code civil
 
-Art. 140 33
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
+
+33
 
 …
-
-Art. 141 33
-
 …
-
-Art. 142 33
-
 …
-
-Art. 143 33
-
 …
-
-Art. 144 33
-
 …
-
-Art. 145 33
-
 …
-
-Art. 146 33
-
 …
-
-Art. 147 33
-
 …
-
-Art. 148 33
-
 …
-
-Art. 149 33
-
 …
-
-Art. 150 33
-
 …
-
-Art. 151 33
-
 …
-
-Art. 152 33
-
 …
-
-Art. 153 33
-
 …
-
-Art. 154 33
-
 …
-
-Art. 155 33
-
 …
-
-Art. 156 33
-
 …
-
-Art. 157 33
-
 …
-
-Art. 158 33
-
 …
-
-Art. 159 33
-
 …
-
-Art. 160 33
-
 …
-
-Art. 161 33
-
 …
-
-Art. 162 33
-
 …
-
-Art. 163 33
-
 …
 
 Sous-section VII
-
-Dispositions diverses 33
-
 Art. 164
-(660a, 660b, 668 al. 3, 703 al. 3, 973 al. 2.; CCS) 33, 39
+
+Dispositions diverses
+
+33
+
+(660a, 660b, 668 al. 3, 703 al. 3, 973 al. 2.; CCS)
+
+33, 39
+
 1
+
 Tout propriétaire qui rend vraisemblable que son terrain est en mouvement permanent peut demander au Département des
 finances que soit défini, à ses frais, le périmètre des fonds concernés par ce mouvement.
 2
 
 Le Département des finances ne prend la décision de procéder à cette définition que si cette procédure est justifiée, en
-particulier au vu de la nature des immeubles concernés; le Conseil d'Etat règle la procédure à l'égard des autres
-propriétaires inclus dans ce périmètre.
-Art. 165 33, 39
+particulier au vu de la nature des immeubles concernés; le Conseil d'Etat règle la procédure à l'égard des autres propriétaires
+inclus dans ce périmètre.
+
+211.01
+
+Dispositions complémentaires du Code civil en général
+
+Art. 165
+
+33, 39
+
 1
 
 Sur proposition du Département des finances, le Conseil d'Etat fixe d'office les périmètres des territoires en mouvement
@@ -1941,41 +2420,58 @@ Conseil d'Etat.
 
 Les frais provoqués par cette procédure seront répartis comme les frais de nouvelles mensurations.
 
-Dispositions complémentaires du Code civil en général
+Art. 166
 
-211.01
+33, 39
 
-Art. 166 33, 39
 1
 
 Lorsqu'à l'intérieur d'un périmètre de terrains en mouvement permanent définis conformément aux dispositions qui
 précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il
-y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières A. Les
+A
+y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières . Les
 procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus, dans la mesure où
 ils conservent leur objet.
 Art. 167
-(Art. 686, 688, 695 et 697; CCS) 33
+
+(Art. 686, 688, 695 et 697; CCS)
+
+33
+
 1
+
 Le droit civil réservé aux cantons en matière de constructions, fouilles, plantations, clôtures, passages et accès légaux est
-contenu dans le Code rural et foncier A.
+A
+contenu dans le Code rural et foncier .
 Art. 168
+
 (699; CCS)
+
 1
+
 Les défenses prévues par l'article 699 du Code civil suisse sont édictées par le juge de paix, à la demande du propriétaire
 de la forêt ou du pâturage.
 2
-
-Il ne fait droit à la demande que si elle est accompagnée de l'autorisation du Département de l'économie A.
-
 3
 
-Cette autorisation n'est délivrée que si la demande est justifiée dans l'intérêt des cultures.
+A
 
-Art. 168bis 33 …
+Il ne fait droit à la demande que si elle est accompagnée de l'autorisation du Département de l'économie .
+Cette autorisation n'est délivrée que si la demande est justifiée dans l'intérêt des cultures.
+33
+
+Art. 168bis …
 Art. 169
-(705, 709; CCS) 24
+
+(705, 709; CCS)
+
+24
+
 1
-Les dispositions du Code rural Afont règle en ce qui concerne les restrictions du droit de dériver les sources, et l'utilisation
+
+A
+
+Les dispositions du Code rural font règle en ce qui concerne les restrictions du droit de dériver les sources, et l'utilisation
 par les voisins ou d'autres personnes de sources, fontaines et ruisseaux qui sont propriété privée.
 2
 
@@ -1983,74 +2479,100 @@ La loi sur l'expropriation est applicable aux cas prévus par l'article 712 CC.
 
 Sous-section VIII
 
-Copropriété et propriété par étages 33
+Copropriété et propriété par étages
 
-Art. 169bis (647 et ss.; CCS) A 19
+Art. 169bis (647 et ss.; CCS)
+
+33
+
+A 19
+
 1
+
 Les articles 647 à 650 CCS s'appliquent à titre de droit cantonal supplétif aux communautés ou indivisions foncières
 créées en vertu de l'ancien droit cantonal.
-Art. 169ter (649 b, 649 c, 712 e, al. 2, 712 f, al. 3, 712 i; CCS) A 19
+Art. 169ter (649 b, 649 c, 712 e, al. 2, 712 f, al. 3, 712 i; CCS)
+
+A 19
+
 1
+
 Les actions en exclusion d'un propriétaire, ou d'un titulaire d'un autre droit, en rectification de part, en dissolution après
 destruction partielle et en inscription définitive d'une hypothèque légale, s'exercent auprès de l'autorité judiciaire que
-désigne la loi d'organisation judiciaire B, dans les formes de la procédure ordinaire.
+B
+désigne la loi d'organisation judiciaire , dans les formes de la procédure ordinaire.
 
 SECTION III
+Art. 170
+1
 
 PROPRIÉTÉ MOBILIÈRE (CCS TITRE XX)
-
-Art. 170
 (720 à 722, 725; CCS)
-1
+
 Les formalités prévues par les dispositions sur les choses trouvées et les épaves (CCS art. 720 à 722 et 725) sont réglées
-par les dispositions de la procédure civile A.
-
-SECTION IV
-Sous-section I
-
-SERVITUDES ET CHARGES FONCIÈRES (CCS TITRE XXI)
-Servitudes foncières
-
-Art. 171
-(740; CCS)
-1
-La simple stipulation d'un droit de passage ne s'entend que du passage de l'homme, à moins qu'il ne résulte de la
-destination du passage la nécessité qu'il soit exercé par les animaux et les voitures.
-Art. 172
-(740; CCS)
-1
-Lorsque la largeur du passage n'est pas déterminée par le titre constitutif du droit, elle est fixée comme suit:
-a. pour le passage de l'homme, à un mètre;
-b. pour celui des chevaux et du bétail, à un mètre cinquante centimètres;
-c. pour celui des chars, charrettes, traîneaux et autres véhicules, à trois mètres.
-Art. 173
-1
-
-Le Code rural Arègle ce qui concerne l'étendue des droits d'irrigation.
+A
+par les dispositions de la procédure civile .
 
 211.01
 
 L. d'intr. du Code civil
 
-Art. 174
-(743, 744; CCS)
+SECTION IV
+
+SERVITUDES ET CHARGES FONCIÈRES (CCS TITRE XXI)
+
+Sous-section I
+
+Servitudes foncières
+
+Art. 171
+
+(740; CCS)
+
 1
+
+La simple stipulation d'un droit de passage ne s'entend que du passage de l'homme, à moins qu'il ne résulte de la
+destination du passage la nécessité qu'il soit exercé par les animaux et les voitures.
+Art. 172
+1
+
+(740; CCS)
+
+Lorsque la largeur du passage n'est pas déterminée par le titre constitutif du droit, elle est fixée comme suit:
+ pour le passage de l'homme, à un mètre;
+ pour celui des chevaux et du bétail, à un mètre cinquante centimètres;
+ pour celui des chars, charrettes, traîneaux et autres véhicules, à trois mètres.
+
+Art. 173
+1
+
+A
+
+Le Code rural règle ce qui concerne l'étendue des droits d'irrigation.
+
+Art. 174
+
+(743, 744; CCS)
+
+1
+
 Dans les cas prévus aux articles 743, al. 3 et 744, al.3 du Code civil suisse, si le bénéficiaire de la servitude s'oppose à la
 radiation dans le délai qui lui est fixé par le conservateur du registre foncier, la radiation ne peut avoir lieu qu'en vertu d'un
 jugement l'ordonnant ou d'un acte en tenant lieu.
 
 Sous-section II
 Art. 175
+Art. 176
 
 20
 
 Usufruit
 
 …
-
-Art. 176
 (760, 762; CCS)
+
 1
+
 Lorsque la réclamation du propriétaire tend à obtenir des sûretés (CCS art. 760), et qu'elle est reconnue fondée, le
 président du tribunal détermine la nature et le montant des sûretés à fournir, et fixe à l'usufruitier un délai pour les
 constituer, sans préjudice des mesures conservatoires qui pourront être ordonnées, s'il y a lieu.
@@ -2070,23 +2592,37 @@ Lorsque la réclamation du propriétaire est formée en vertu des articles 759 e
 reconnue fondée, le président du tribunal ordonne, jusqu'à nouvel ordre, la remise des biens à un curateur, ou le dépôt des
 titres comme il est dit au deuxième alinéa de l'article précédent.
 Art. 178
+
 (763; CCS)
+
 1
+
 L'inventaire des biens soumis à usufruit a lieu sous l'autorité du juge de paix, dans les formes prévues par la procédure
 civile, sur requête écrite du propriétaire ou de l'usufruitier, à moins que les parties ne tombent d'accord pour le faire dresser
 par un notaire.
 Art. 179
+
 (766; CCS)
+
 1
+
 Dans le cas de l'article 766 du Code civil suisse, l'usufruitier peut citer le propriétaire devant le président du tribunal, aux
 fins d'être dispensé de payer les intérêts des dettes qui grèvent le patrimoine soumis à usufruit.
 2
 
 S'il admet la demande, le président détermine de quelle façon les dettes seront acquittées et nomme, s'il y a lieu, un
 curateur à cet effet, avec mission d'opérer, au besoin, une liquidation totale ou partielle.
+
+Dispositions complémentaires du Code civil en général
+
 Art. 180
+
+211.01
+
 (775; CCS)
+
 1
+
 Si l'usufruitier exige, en vertu de l'article 775 du Code civil suisse, la cession des créances et papiers-valeurs sujets à son
 droit et ne l'obtient pas amiablement, il s'adresse par voie de requête au juge de paix qui, après audition des parties, fait
 constituer des sûretés dont il détermine la nature et l'étendue, et opère ensuite le transfert des titres et créances.
@@ -2100,50 +2636,57 @@ Il est dressé un état des créances et papiers-valeurs cédés à l'usufruitie
 propriétaire.
 
 SECTION V
-Sous-section I
 
 GAGE IMMOBILIER (CCS TITRE XXII)
+
+Sous-section I
+
 Forme du contrat hypothécaire
 
 Art. 181
+
 (799; CCS)
+
 1
+
 La forme authentique, exigée pour la validité du contrat de gage immobilier par l'article 799 du Code civil suisse, est celle
-de l'acte notarié instrumenté conformément aux exigences de la loi sur le notariat A.
+A
+de l'acte notarié instrumenté conformément aux exigences de la loi sur le notariat .
 2
 
 L'inscription des cédules hypothécaires ou des lettres de rente au porteur, ou créées au nom du propriétaire lui-même, ne
 peut être requise que par l'intermédiaire d'un notaire.
 
 Sous-section II
-Art. 182 20
+Art. 182
+Art. 183
+Art. 184
 
-…
+20
 
-Art. 183 20
-
-…
+20
 
 Mesures diverses
 
-Art. 184
+…
+…
 (823; CCS)
+
 1
+
 La nomination du curateur prévue à l'article 823 du Code civil suisse est faite par la justice de paix, sur requête adressée
 au juge de paix, qui s'assure des circonstances rendant la nomination nécessaire.
 
-Dispositions complémentaires du Code civil en général
-
 Sous-section III
-
-211.01
+Art. 185
+1
 
 Purge hypothécaire
 
-Art. 185
 (828 à 830; CCS)
-1
+
 Les dispositions des articles 828 à 830 du Code civil suisse sur la purge hypothécaire sont applicables dans le canton.
+
 2
 
 L'offre de purge est communiquée aux créanciers par l'intermédiaire du conservateur du registre foncier, dont l'avis
@@ -2180,64 +2723,102 @@ La radiation a lieu par le conservateur du registre foncier, moyennant le consen
 consentement écrit, elle a lieu sur le vu d'une décision du juge de paix constatant que la répartition a été effectuée ou que le
 prix a été consigné à la Banque cantonale vaudoise.
 
+211.01
+
+L. d'intr. du Code civil
+
 Sous-section IV
+Art. 186
 
 Aliénation et parcellement des immeubles grevés
 
-Art. 186
 (832 à 834; CCS)
+
 1
+
 Les déclarations que le créancier hypothécaire est appelé à faire en vertu des articles 832, al. 2, 833, al. 2 et 834, al. 2 du
 Code civil suisse peuvent être adressées au débiteur par l'intermédiaire du conservateur du registre foncier.
 Art. 187
+
 (833, 852; CCS)
+
 1
+
 En cas d'aliénation d'une portion de l'immeuble grevé ou de l'un des immeubles grevés appartenant au même propriétaire,
 la garantie, à défaut d'entente entre les intéressés, est répartie par le conservateur du registre foncier qui doit en aviser,
 immédiatement, les parties.
 2
 
-Le créancier hypothécaire peut, dans les dix jours dès cette communication, faire opposition à la répartition. Dans ce cas
-le vendeur et l'acquéreur peuvent requérir du président du tribunal une ordonnance réglant l'assignation de la dette en
+Le créancier hypothécaire peut, dans les dix jours dès cette communication, faire opposition à la répartition. Dans ce cas le
+vendeur et l'acquéreur peuvent requérir du président du tribunal une ordonnance réglant l'assignation de la dette en
 conformité des articles 833, al. 1 et 852, al. 2 du Code civil suisse.
 3
 
 Le président, après avoir fait faire les estimations nécessaires et ensuite d'audition des parties et citation des créanciers
 hypothécaires, répartit la garantie et ordonne l'inscription.
-
-211.01
-
-L. d'intr. du Code civil
-
 Art. 188
-(836; CCS) 17, 23, 34, 38, 41
+
+(836; CCS)
+
+17, 23, 34, 38, 41
+
 1
+
 Les créances de droit public cantonal de l'Etat, des communes, des corporations et établissements de droit public, relatives
-à un immeuble, sont garanties par une hypothèque légale de droit public lorsqu'une loi spéciale le prévoit; cette disposition
-s'applique notamment:
-1. aux impôts directs cantonaux et communaux, savoir à l'impôt sur le revenu et la fortune, sur le bénéfice et le
+à un immeuble, sont garanties par une hypothèque légale de droit public lorsqu'une loi spéciale le prévoit ; cette disposition
+s'applique notamment :
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Art. 189
+
+aux impôts directs cantonaux et communaux, savoir à l'impôt sur le revenu et la fortune, sur le bénéfice et le
 capital, pour la part qui se rapporte à un immeuble, à l'impôt complémentaire sur les immeubles et à l'impôt
-foncier;
-2. au droit de mutation sur les transferts immobiliers et à l'impôt sur les successions et les donations, pour la part
-qui se rapporte à un immeuble;
-3. aux primes d'assurance contre l'incendie des bâtiments;
-4. la contribution citée à l'article 74 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution A;
-5. aux contributions citées à l'article 44 de la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine
-public B;
-6. aux contributions citées à l'article 30 de la loi du 4 septembre 1944 sur l'utilisation des lacs et cours d'eau
-dépendant du domaine public C;
-7. aux frais prévus par l'article 11 de la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans
-riverains D;
-8. aux contributions citées à l'article 115 de la loi du 29 novembre 1961 sur les améliorations foncières E;
-9. aux contributions de plus-value prévues par la loi du 22 novembre 1917 sur l'expropriation pour cause d'intérêt
-public F;
-10. aux prestations fournies par l'Etat ou la commune en vertu de la loi sur les mesures de coordination générale en
-matière de logement et d'encouragement à la construction de logements à loyers modérés G;
-11. aux frais prévus par l'article 122 de la loi du 5 février 1941 sur la police des constructions H;
-12. aux frais prévus par l'article 59 de la loi sur les routes I;
-13. au remboursement des subventions allouées en vertu de la loi sur la gestion des déchets J;
-14. aux contributions citées à l'article 19a de la loi du 30 novembre 1964 sur la distribution de l'eau K.
-Art. 189 17
+foncier ;
+au droit de mutation sur les transferts immobiliers et à l'impôt sur les successions et les donations, pour la part
+qui se rapporte à un immeuble ;
+aux primes d'assurance contre l'incendie des bâtiments ;
+A
+la contribution citée à l'article 74 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution ;
+aux contributions citées à l'article 44 de la loi du 3 décembre 1957 sur la police des eaux dépendant du domaine
+B
+public ;
+aux contributions citées à l'article 30 de la loi du 4 septembre 1944 sur l'utilisation des lacs et cours d'eau
+C
+dépendant du domaine public ;
+aux frais prévus par l'article 11 de la loi du 10 mai 1926 sur le marchepied le long des lacs et sur les plans
+D
+riverains ;
+E
+aux contributions citées à l'article 115 de la loi du 29 novembre 1961 sur les améliorations foncières ;
+aux contributions de plus-value prévues par la loi du 22 novembre 1917 sur l'expropriation pour cause d'intérêt
+F
+public ;
+aux prestations fournies par l'Etat ou la commune en vertu de la loi sur les mesures de coordination générale en
+G
+matière de logement et d'encouragement à la construction de logements à loyers modérés ;
+H
+aux frais prévus par l'article 122 de la loi du 5 février 1941 sur la police des constructions ;
+I
+aux frais prévus par l'article 59 de la loi sur les routes ;
+J
+au remboursement des subventions allouées en vertu de la loi sur la gestion des déchets ;
+K
+aux contributions citées à l'article 19a de la loi du 30 novembre 1964 sur la distribution de l'eau .
+
+17
+
 1
 
 L'hypothèque légale prend naissance avec la créance qu'elle garantit. Elle grève l'immeuble à raison duquel la créance
@@ -2249,14 +2830,19 @@ contraires, la réquisition d'inscription doit être déposée dans un délai d'
 la créance ou dès l'échéance si celle-ci est postérieure, faute de quoi l'hypothèque s'éteint. L'article 969 du Code civil est
 applicable.
 3
-
-En cas de recours, l'hypothèque est inscrite provisoirement sur la base de la décision attaquée.
-
 4
 
+En cas de recours, l'hypothèque est inscrite provisoirement sur la base de la décision attaquée.
 Pour les créances d'un montant en capital inférieur ou égal à 1'000 francs, l'hypothèque est dispensée de l'inscription.
 
-Art. 190 17
+211.01
+
+Dispositions complémentaires du Code civil en général
+
+Art. 190
+
+17
+
 1
 
 Sauf disposition légale contraire, l'hypothèque légale s'éteint cinq ans après la première décision fixant le montant de la
@@ -2275,38 +2861,40 @@ soumise aux dispositions du Code civil.
 4
 
 Lorsque le débiteur n'est plus le propriétaire des immeubles grevés, il ne peut invoquer l'article 41, alinéa 1, de la loi
-fédérale sur la poursuite pour dettes et la faillite A.
+A
+fédérale sur la poursuite pour dettes et la faillite .
 
 Sous-section VI
 Art. 191
 
 6
 
+Art. 192
+
 Cédules hypothécaires et lettres de rente
 
 …
-
-Art. 192
 (860; CCS)
+
 1
+
 Dans les cas de l'article 860, al. 3 du Code civil suisse, le juge de paix prend, sur requête du débiteur ou d'un créancier, ou
 sur avis du conservateur du registre foncier, les mesures nécessaires pour provoquer une entente entre tous les intéressés au
 sujet de la nomination d'un nouveau fondé de pouvoirs.
 2
-3
 
 Au besoin, il fait lui-même la désignation à titre provisoire ou définitif.
 
+3
+
 Dans tous les cas, le juge de paix pourvoit à ce que le nom du nouveau fondé de pouvoirs soit inscrit au registre foncier et
 sur les titres.
-
-Dispositions complémentaires du Code civil en général
-
-211.01
-
 Art. 193
+
 (861; CCS)
+
 1
+
 La consignation prévue par l'article 861, al. 2 du Code civil suisse s'opère par le dépôt de la somme à la Banque cantonale
 vaudoise ou à l'une de ses agences, contre un reçu mentionnant le but du dépôt, et par la remise de ce reçu en mains du juge
 de paix du domicile ou du domicile antérieur du créancier, selon le cas.
@@ -2316,22 +2904,33 @@ Le juge de paix dresse procès-verbal de la consignation ainsi faite et en infor
 recommandée, sinon par avis inséré dans la Feuille des avis officiels.
 
 SECTION VI
-Sous-section I
 
 GAGE IMMOBILIER (CCS, TITRE XXIII)
+
+Sous-section I
+
 Engagement du bétail
 
 Art. 194
-(885; CCS) 39
+
+(885; CCS)
+
+39
+
 1
+
 Les dispositions relatives à l'engagement du bétail, en ce qui concerne la tenue des registres par les préposés aux
-poursuites, seront édictées par un arrêté du Conseil d'Etat Aen conformité des prescriptions fédérales sur la matière B.
+A
+B
+poursuites, seront édictées par un arrêté du Conseil d'Etat en conformité des prescriptions fédérales sur la matière .
 2
 
 Le Conseil d'Etat arrête également le tarif des émoluments relatifs à la tenue de ces registres.
 
 Sous-section II
-Art. 195 29
+Art. 195
+
+29
 
 SECTION VII
 
@@ -2344,7 +2943,13 @@ POSSESSION ET REGISTRE FONCIER (CCS, TITRES XXIV ET XXV)
 Art. 196
 1
 
-Les dispositions relatives au registre foncier font l'objet d'une loi spéciale A.
+A
+
+Les dispositions relatives au registre foncier font l'objet d'une loi spéciale .
+
+211.01
+
+L. d'intr. du Code civil
 
 TITRE III
 
@@ -2359,21 +2964,25 @@ SECTION I
 PERSONNES MORALES
 
 Art. 197
+
 (7 Titre final; CCS)
+
 1
+
 Les associations, institutions et fondations auxquelles la personnalité morale a été accordée par décret du Grand Conseil
 ou par arrêté du Conseil d'Etat la conservent sous l'empire du Code civil suisse.
 2
 
 Toutefois, les associations et fondations visées à l'article premier du décret du 17 novembre 1900 et énumérées dans le
 tableau annexé à ce décret, et celles énumérées dans l'arrêté du 1er décembre 1900, ne conserveront la personnalité morale
-que jusqu'à l'expiration du temps fixé par ces actes (31 décembre 1950) A, si elles ne l'acquièrent pas en vertu des
+A
+que jusqu'à l'expiration du temps fixé par ces actes (31 décembre 1950) , si elles ne l'acquièrent pas en vertu des
 dispositions du Code civil suisse.
 3
 
 Les associations, institutions et fondations qui ont acquis la personnalité morale comme il est dit au premier alinéa du
-présent article sont d'ailleurs tenues, pour la conserver, de se faire inscrire au registre du commerce dans le délai de cinq
-ans fixé par l'article 7 du titre final du Code civil suisse, si elles ne sont pas dispensées de cette formalité en application de
+présent article sont d'ailleurs tenues, pour la conserver, de se faire inscrire au registre du commerce dans le délai de cinq ans
+fixé par l'article 7 du titre final du Code civil suisse, si elles ne sont pas dispensées de cette formalité en application de
 l'article 52, al. 2 du dit code.
 
 SECTION II
@@ -2387,12 +2996,19 @@ EFFETS GÉNÉRAUX DU MARIAGE ET RÉGIME MATRIMONIAL
 
 Le président du tribunal est compétent pour statuer sur les demandes de sûretés formées en vertu de l'article 205 du Code
 civil suisse dans sa teneur au 31 décembre 1987, par la femme demeurant soumise au régime de l'union des biens. Ce
-magistrat procède en la forme sommaire (titre douzième du Code de procédure civile A).
+A
+magistrat procède en la forme sommaire (titre douzième du Code de procédure civile ).
 Art. 198a
-(Titre final 8 b; CCS) 32
+
+(Titre final 8 b; CCS)
+
+32
+
 1
+
 La femme mariée sous l'ancien droit qui désire reprendre le droit de cité vaudois qu'elle possédait alors qu'elle était
-célibataire doit adresser sa demande au Département des institutions et des relations extérieures A. Le département vérifie
+A
+célibataire doit adresser sa demande au Département des institutions et des relations extérieures . Le département vérifie
 l'exactitude des éléments fournis, fait le cas échéant compléter la déclaration, puis l'adresse à l'officier d'état civil du ou des
 lieux d'origine.
 2
@@ -2400,22 +3016,23 @@ lieux d'origine.
 Le département perçoit un émolument de 75 francs pour procéder à ces opérations. Il peut exiger de la requérante une
 avance destinée à garantir le paiement de l'émolument.
 Art. 199
-(9e 10b; CCS) 32, 42
+
+(9e 10b; CCS)
+
+32, 42
+
 1
+
 Le registre des régimes matrimoniaux ainsi que la liste des déclarations faites en application des articles 9e et 10b de la loi
-fédérale du 5 octobre 1984 Apourront être consultés auprès du préposé au registre du commerce.
-
-211.01
-
-L. d'intr. du Code civil
-
-Art. 200 32
+A
+fédérale du 5 octobre 1984 pourront être consultés auprès du préposé au registre du commerce.
+Art. 200
 1
-
-Toute personne a le droit de consulter le registre des régimes matrimoniaux.
-
 2
 
+32
+
+Toute personne a le droit de consulter le registre des régimes matrimoniaux.
 Sur demande, le préposé délivre des extraits du registre principal ou des inventaires de biens réservés.
 
 3
@@ -2423,8 +3040,13 @@ Sur demande, le préposé délivre des extraits du registre principal ou des inv
 Les pièces annexes, telles que réquisitions, décisions judiciaires, etc., à l'exception des inventaires de biens réservés, ne
 peuvent être consultées que par les époux et leurs héritiers.
 Art. 201
-(9e; CCS) 32
+
+(9e; CCS)
+
+32
+
 1
+
 La liste des déclarations de maintien du régime de l'union des biens peut être consultée par toute personne qui en fait la
 demande.
 2
@@ -2432,31 +3054,51 @@ demande.
 Les déclarations de maintien elles-mêmes ne peuvent être consultées que par les époux et leurs héritiers.
 
 Art. 201a
-(10 b; CCS) 32
 1
+
+(10 b; CCS)
+
+32
+
 La liste des déclarations d'assujettissement au nouveau régime de la participation aux acquêts peut être consultée par les
 époux et leurs héritiers.
+
+211.01
+
+Dispositions complémentaires du Code civil en général
+
 Art. 202
-(11; CCS) 32
+
+(11; CCS)
+
+32
+
 1
+
 L'époux qui désire obtenir, selon l'article 11 du titre final du Code civil suisse, des délais de paiement à l'occasion d'une
 liquidation matrimoniale devra adresser sa demande au président du tribunal d'arrondissment qui procédera en la forme de
 la procédure sommaire.
 
 SECTION III
-
-PUISSANCE PATERNELLE AET TUTELLE
-
 Art. 203
+
+A
+
+PUISSANCE PATERNELLE ET TUTELLE
 (12, al. 2 et 14; CCS)
+
 1
+
 Les justices de paix procéderont, aussitôt après l'entrée en vigueur du Code civil suisse, et conformément aux directions
 du Tribunal cantonal, à la levée des tutelles en ce qui concerne les mineurs qui, par suite du décès ou de l'incapacité légale
 de leur père, sont pourvus d'un tuteur ou placés sous la tutelle de leur mère, les articles 273 et suivants du Code civil suisse
 soumettant ces mineurs à la puissance paternelle de la mère.
 Art. 204
+
 (14; CCS)
+
 1
+
 Les majeurs en état de détention au 1er janvier 1912, ensuite d'une condamnation antérieure à cette date, seront, à la
 requête des préfets, pourvus d'un tuteur, en conformité de l'article 371 du Code civil suisse, si la durée de la peine restant à
 subir est d'une année au moins à compter du 1er janvier 1912.
@@ -2490,21 +3132,27 @@ entrée en vigueur.
 La propriété par étages créée en vertu du Code civil ou adaptée à ce code avant l'entrée en vigueur des dispositions
 rappelées à l'alinéa précédent est soumise à ces dispositions. Cette mesure aura effet dès que les inscriptions au registre
 foncier auront été modifiées en conséquence.
-Art. 206bis (20 quater; CCS) 19
+Art. 206bis (20 quater; CCS)
+
+19
+
 1
+
 Le registre foncier est épuré d'office afin d'adapter aux articles 712 a à 712 t CC les propriétés par étages visées à l'article
-précédent A.
+A
+précédent .
 2
 
-Les articles 48 à 63 de la loi du 28 mai 1941 sur le registre foncier B, concernant la réinscription des droits réels en vue de
+B
+
+Les articles 48 à 63 de la loi du 28 mai 1941 sur le registre foncier , concernant la réinscription des droits réels en vue de
 l'introduction du registre foncier fédéral, s'appliquent par analogie à cette épuration.
+Art. 206ter (20; CCS)
 
-Dispositions complémentaires du Code civil en général
+19
 
-211.01
-
-Art. 206ter (20; CCS) 19
 1
+
 Les droits de propriété existant sur des arbres plantés dans le fonds d'autrui et constitués avant le 1er janvier 1912 font
 l'objet d'une mention au registre foncier.
 2
@@ -2519,16 +3167,27 @@ Art. 207
 1
 
 Les constructions existant au 1er janvier 1912 demeurent au bénéfice des distances prévues aux articles 462 et 463, 467 et
-468 du Code civil vaudois A. Il en est de même des reconstructions de bâtiments existant à cette date.
+A
+468 du Code civil vaudois . Il en est de même des reconstructions de bâtiments existant à cette date.
 2
 
-La largeur des passages existant au 1er janvier 1912 reste fixée par l'article 67 du code rural B.
+B
+
+La largeur des passages existant au 1er janvier 1912 reste fixée par l'article 67 du code rural .
+
+211.01
+
+L. d'intr. du Code civil
 
 Art. 208
+
 (26, al. 2; CCS)
+
 1
+
 Toute inscription d'hypothèque, encore valable à la date du 31 décembre 1911, rend la créance garantie imprescriptible,
-conformément à l'article 807 du Code civil suisse A.
+A
+conformément à l'article 807 du Code civil suisse .
 Art. 209
 (28; CCS)
 1
@@ -2548,8 +3207,11 @@ atteste les conditions de la conversion au pied des titres à convertir, et dél
 Les titres anciens, munis de la déclaration de conversion signée par les parties et attestée par le conservateur du registre
 foncier, valent comme contrat hypothécaire et sont conservés à l'onglet des gages immobiliers.
 Art. 210
+
 (30; CCS)
+
 1
+
 Les créanciers garantis par une hypothèque constituée avant le 1er janvier 1912 conservent le droit de profiter de
 l'extinction ou de la réduction des hypothèques qui les priment, pourvu que ce droit soit inscrit avant l'introduction du
 registre foncier fédéral, et au plus tard dans les cinq ans à compter de l'entrée en vigueur du Code civil suisse.
@@ -2567,27 +3229,36 @@ pour les conventions d'avancement de rang.
 
 Les prescriptions du présent article seront rendues publiques à l'entrée en vigueur du Code civil suisse et avant l'expiration
 du délai de cinq ans rappelé au premier alinéa ci-dessus.
-Art. 210bis 4
+Art. 210bis
+
+4
+
 1
 
 Les créances garanties par un privilège spécial, dûment inscrites avant le 1er janvier 1912 en vertu de l'article 1582 du
-Code civil vaudois A, sont colloquées comme créances dérivant du droit public, concurremment avec celles mentionnées
-aux articles 188 à 190 de la présente loi B.
+A
+Code civil vaudois , sont colloquées comme créances dérivant du droit public, concurremment avec celles mentionnées
+B
+aux articles 188 à 190 de la présente loi .
 2
 
 Les créances garanties par un privilège spécial, dûment inscrites avant le 1er janvier 1912 en vertu des articles 1579 à
 1581 du dit code, sont colloquées concurremment avec celles mentionnées aux articles 808, al. 3 et 810, al. 2 du Code civil
 suisse.
 Art. 211
-(47 et 48; CCS)
 1
+
+(47 et 48; CCS)
+
 Les autres dispositions transitoires rendues nécessaires par l'introduction du régime des droits réels, tel qu'il est organisé
-par le Code civil suisse, sont édictées par la loi sur le registre foncier Aet par l'arrêté d'exécution de cette loi.
+A
+par le Code civil suisse, sont édictées par la loi sur le registre foncier et par l'arrêté d'exécution de cette loi.
 
 211.01
-Chapitre II
 
-L. d'intr. du Code civil
+Dispositions complémentaires du Code civil en général
+
+Chapitre II
 
 Mesures d'exécution
 
@@ -2597,58 +3268,66 @@ Art. 212
 Sont et demeurent rapportés, en vertu de la clause abrogatoire de l'article 51 du titre final du Code civil suisse, et dès
 l'entrée en vigueur de ce code, notamment les actes ci-après, sous réserve de l'application qu'ils pourront recevoir encore à
 teneur des dispositions transitoires du Code civil suisse et de la présente loi:
-1. le Code civil du 11 juin 1819;
-2. la loi du 28 mai 1824 sur les actes hypothécaires;
-3. l'article premier de la loi du 6 décembre 1843 coordonnant diverses parties de la législation avec le Code pénal
+ le Code civil du 11 juin 1819;
+ la loi du 28 mai 1824 sur les actes hypothécaires;
+ l'article premier de la loi du 6 décembre 1843 coordonnant diverses parties de la législation avec le Code pénal
 du 18 février 1843;
-4. la loi du 1er juillet 1848 supplémentaire à la loi du 28 mai 1824 sur les contrats hypothécaires;
-5. les articles 24, 26 et 37 de la loi du 14 décembre 1852 sur les sociétés commerciales;
-6. la loi du 1er décembre 1855 sur les enfants naturels;
-7. la loi du 26 novembre 1858 modifiant l'article 1669 du code civil et quelques dispositions de la loi sur le
+ la loi du 1er juillet 1848 supplémentaire à la loi du 28 mai 1824 sur les contrats hypothécaires;
+ les articles 24, 26 et 37 de la loi du 14 décembre 1852 sur les sociétés commerciales;
+ la loi du 1er décembre 1855 sur les enfants naturels;
+ la loi du 26 novembre 1858 modifiant l'article 1669 du code civil et quelques dispositions de la loi sur le
 contrôle des charges immobilières, en ce qui concerne le système hypothécaire;
-8. la loi du 6 juin 1873 sur le nantissement ou gage;
-9. la loi du 3 décembre 1873 sur la constitution des infirmeries en personnes morales;
-10. la loi du 4 décembre 1873 supprimant l'institution du conseil judiciaire des femmes;
-11. la loi du 18 février 1874 concernant l'obligation hypothécaire à terme et complétant celle du 28 mai 1824 sur
+ la loi du 6 juin 1873 sur le nantissement ou gage;
+ la loi du 3 décembre 1873 sur la constitution des infirmeries en personnes morales;
+ la loi du 4 décembre 1873 supprimant l'institution du conseil judiciaire des femmes;
+ la loi du 18 février 1874 concernant l'obligation hypothécaire à terme et complétant celle du 28 mai 1824 sur
 les actes hypothécaires;
-12. la loi du 31 août 1875 apportant quelques modifications au Code civil en ce qui concerne l'état civil, le mariage
+ la loi du 31 août 1875 apportant quelques modifications au Code civil en ce qui concerne l'état civil, le mariage
 et le divorce;
-13. la loi du 8 novembre 1875 sur l'état civil;
-14. la loi du 3 décembre 1881 coordonnant diverses dispositions des lois cantonales avec la loi fédérale sur la
+ la loi du 8 novembre 1875 sur l'état civil;
+ la loi du 3 décembre 1881 coordonnant diverses dispositions des lois cantonales avec la loi fédérale sur la
 capacité civile;
-15. la loi du 31 août 1882 coordonnant le Code civil et diverses lois civiles avec le Code fédéral des obligations;
-16. la loi du 16 mai 1883 concernant le cautionnement;
-17. la loi du 9 mars 1899 modifiant quelques dispositions du Code civil du 11 juin 1819;
-18. la loi du 5 décembre 1899 améliorant la situation civile de la femme mariée et lui permettant d'être tutrice de
+  la loi du 31 août 1882 coordonnant le Code civil et diverses lois civiles avec le Code fédéral des obligations;
+ la loi du 16 mai 1883 concernant le cautionnement;
+ la loi du 9 mars 1899 modifiant quelques dispositions du Code civil du 11 juin 1819;
+ la loi du 5 décembre 1899 améliorant la situation civile de la femme mariée et lui permettant d'être tutrice de
 ses enfants;
-19. la loi du 10 mai 1900 modifiant quelques dispositions du Code civil ensuite de l'adoption de la loi du 5
+ la loi du 10 mai 1900 modifiant quelques dispositions du Code civil ensuite de l'adoption de la loi du 5
 décembre 1899 améliorant la situation civile de la femme mariée;
-20. toutes dispositions contraires au Code civil suisse et à la présente loi.
+ toutes dispositions contraires au Code civil suisse et à la présente loi.
 Art. 213
 1
 
 Le Code rural du 15 décembre 1848 et le Code de procédure civile du 25 novembre 1869 seront révisés pour le 1er janvier
-1912 A.
+A
+1912 .
 2
 
 Le Code de procédure civile édictera, sur la matière des preuves, les règles nécessaires pour remplacer les dispositions
 abrogées du chapitre VI du titre I, Livre III, articles 972 et suivants, du Code civil vaudois.
-Art. 214 2, 3
+Art. 214
 1
 
-Jusqu'à plus ample révision, les actes législatifs ci-après sont modifiés comme suit A:
-1. loi du 29 décembre 1836 sur l'organisation du notariat...;
-2. les décrets du 11 janvier 1851 et du 28 novembre 1857 sur les consignations à la Banque cantonale vaudoise...;
-3. loi du 24 août 1888 sur l'assistance des pauvres et l'éducation des enfants malheureux et abandonnés...;
-4. loi du 16 mai 1891 concernant la mise en vigueur dans le canton de Vaud de la loi fédérale sur la poursuite
-pour dettes et la faillite...;
-5. loi du 2 mars 1908 sur l'exercice des droits politiques...;
-6. loi du 21 mai 1907 sur les améliorations foncières...
+2, 3
+A
+
+Jusqu'à plus ample révision, les actes législatifs ci-après sont modifiés comme suit :
+ loi du 29 décembre 1836 sur l'organisation du notariat...;
+ les décrets du 11 janvier 1851 et du 28 novembre 1857 sur les consignations à la Banque cantonale vaudoise...;
+ loi du 24 août 1888 sur l'assistance des pauvres et l'éducation des enfants malheureux et abandonnés...;
+ loi du 16 mai 1891 concernant la mise en vigueur dans le canton de Vaud de la loi fédérale sur la poursuite pour
+dettes et la faillite...;
+ loi du 2 mars 1908 sur l'exercice des droits politiques...;
+ loi du 21 mai 1907 sur les améliorations foncières...
 
 Art. 215
 1
 
 La présente loi sera soumise à la sanction du Conseil fédéral.
+
+211.01
+
+L. d'intr. du Code civil
 
 Art. 216
 1
@@ -2661,7 +3340,7 @@ Tableau des modifications ( LVCC )
 211.01
 
 en vigueur
-Etat au 25.11.2008
+Etat au 01.01.2009
 
 Loi d'introduction dans le Canton de Vaud du Code civil
 suisse (LVCC)
@@ -5207,10 +5886,14 @@ Art.
 26b
 26c
 
+211.01-51
+
 Alinéa(s)
 1 ch.1b
 
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
@@ -5218,7 +5901,37 @@ Introduction
 Introduction
 Introduction
 
+(RA/FAO 15.05.2009)
+
 historique
+historique
+historique
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 07.07.2009)
+
+bloc le 05.05.2009
+Actes liés
+
+Art.
+
+Alinéa(s)
+
+33
+33a
+33b
+
+1
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+Introduction
+
 historique
 historique
 historique
@@ -5487,16 +6200,16 @@ Art. 138a
 
 lien vers article
 
-Comm. A : Voir actuellement loi du 23.05.1972 sur le registre foncier, le cadastre et le système de
-l'information sur le territoire ( RSV 211.61)
+Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le
+territoire ( RSV 211.61)
 Comm. B : Code rural et foncier du 08.12.1987 ( RSV 211.41)
 
 Art. 139
 
 lien vers article
 
-Comm. A : Voir actuellement loi du 23.05.1972 sur le registre foncier, le cadastre et le système de
-l'information sur le territoire ( RSV 211.61)
+Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le
+territoire ( RSV 211.61)
 Comm. B : Art. 519 ss du Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 166
@@ -5572,7 +6285,7 @@ Comm. G : Abr. par loi du 09.09.1975 sur le logement ( RSV 840.11)
 Comm. H : Actuellement art. 132, al. 1er, loi du 04.12.1985 sur l'aménagement du territoire et les
 constructions ( RSV 700.11)
 Comm. I : Loi du 10.12.1991 sur les routes ( RSV 725.01)
-Comm. J : Loi du 13.12.1989 sur la gestion des déchets ( RSV 814.11)
+Comm. J : Loi du 05.09.2006 sur la gestion des déchets ( RSV 814.11)
 Comm. K : Loi du 30.11.1964 sur la distribution de l'eau ( RSV 721.31)
 
 Art. 190
@@ -5627,8 +6340,7 @@ Art. 206bis
 lien vers article
 
 Comm. A : Voir arrêté du 18.06.1965 relatif à la propriété par étages ( RSV 211.43.1)
-Comm. B : Abr. par loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information
-sur le territoire ( RSV 211.61); voir art. 26 à 30 de cette loi
+Comm. B :
 
 Art. 207
 
@@ -5660,8 +6372,8 @@ Art. 211
 
 lien vers article
 
-Comm. A : Actuellement loi du 23.05.1972 sur le registre foncier, le cadastre et le système de
-l'information sur le territoire ( RSV 211.61)
+Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le
+territoire ( RSV 211.61)
 
 Art. 213
 
