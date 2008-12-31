@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "814.2"
 title: "Gesetz betreffend die Vollziehung des Bundesgesetzes über den Schutz der Gewässer gegen die Verunreinigung"
 lang: "fr"
-version: "2001-08-17"
-source: "https://www.lexfind.ch/tolv/97003/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/97004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19092"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 -1-
 
 Loi
-concernant l'application de la loi fédérale
-sur la protection des eaux contre la pollution
+concernant l'application de la loi fédérale sur la
+protection des eaux contre la pollution
 du 16 novembre 1978
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu la loi fédérale du 8 octobre 1971 sur la protection des eaux contre la pollution et ses dispositions d'application;
 vu la loi fédérale du 4 octobre 1963 sur les installations de transport par
@@ -84,14 +84,12 @@ Si les circonstances l'exigent, le Conseil d'Etat peut obliger un groupe de
 communes à étudier, à construire et à exploiter en commun les installations
 d'épuration d'eaux usées ou de traitement des ordures. A défaut d'entente, il
 détermine la répartition des droits et des charges entre les communes intéressées.
-Art. 6
+Art. 64
 Expropriation
-Le Conseil d'Etat peut accorder aux communes, aux associations de droit public et aux entreprises privées le droit d'expropriation en vue de l'acquisition
+Le Conseil d’Etat peut accorder aux communes, aux associations de droit public et aux entreprises privées le droit d’expropriation en vue de l’acquisition
 des droits réels nécessaires pour construire et exploiter les installations
-qu'exige la protection des eaux. Sous réserve de l'article 9 de la loi fédérale, la
-législation cantonale sur les expropriations est applicable. La décision de la
-commission de révision est susceptible de recours au Tribunal administratif
-cantonal (art. 72, L.P.J.A.).
+qu’exige la protection des eaux. Sous réserve de l’article 68 de la loi fédérale
+sur la protection des eaux (LEaux), la législation cantonale sur les expropriations est applicable.
 
 814.2
 -3-
@@ -131,15 +129,14 @@ n) il fixe les mesures de protection des eaux contre la pollution lors de la
 construction des routes.
 2
 Les compétences de la Commission cantonale des constructions sont réservées.
-Art. 8
+Art. 84
 Utilisation des installations par des tiers
-Le département compétent peut obliger les propriétaires d'installations servant
-à l'élimination, au transport, à l'épuration et au traitement des déchets liquides
-ou solides à en permettre l'utilisation par des tiers, moyennant le paiement
-d'une indemnité convenable et pour autant qu'il n'en résulte pas d'inconvénients majeurs pour le propriétaire. A défaut d'entente, l'indemnité est fixée
-par des experts selon la procédure instituée par la loi sur les expropriations. La
-décision de la commission de révision est susceptible de recours au Tribunal
-administratif cantonal (art. 72, L.P.J.A.).
+Le département compétent peut obliger les propriétaires d’installations servant
+à l’élimination, au transport, à l’épuration et au traitement des déchets liquides
+ou solides à en permettre l’utilisation par des tiers, moyennant le paiement
+d’une indemnité convenable et pour autant qu’il n’en résulte pas
+d’inconvénients majeurs pour le propriétaire. A défaut d’entente, l’indemnité
+est fixée par des experts selon la procédure instituée par la loi sur les expropriations.
 
 814.2
 -4-
@@ -499,7 +496,9 @@ modification du 13 novembre 1995 (LSubv): n: art.
 3
 modification du 27 juin 2001: n.t.: art. 3, 10, 23
 (valable pour cinq ans)
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+4
+modification du 8 mai 2008: n.t.: art. 6, 8
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 
@@ -518,4 +517,8 @@ RO/VS 1996, 54
 
 1.5.1996
 
-RO/VS 2001, 70 17.8.2001
+RO/VS 2001, 70
+BO No 23/2008
+
+17.8.2001
+1.1.2008
