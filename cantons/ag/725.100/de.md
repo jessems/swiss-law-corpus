@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.100"
 title: "Gesetz über die Grundbuchabgaben"
 lang: "de"
-version: "1999-08-01"
-source: "https://www.lexfind.ch/tolv/1267/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/452"
 format: "pdf"
 ---
@@ -361,17 +361,15 @@ gegen Abgaberechnungen
 Vollstreckbarkeit
 der Abgabenrechnungen
 
-§ 30
+§ 30 1)
 1
-Gegen Abgaberechnungen kann innert 20 Tagen seit Zustellung beim
-Regierungsrat Beschwerde geführt werden. Hiezu sind sowohl die
-Parteien als auch die Urkundsperson, die das Geschäft angemeldet hat,
-legitimiert.
+Gegen Abgaberechnungen kann innert 30 Tagen seit Zustellung beim
+Regierungsrat Beschwerde geführt werden. Hiezu sind sowohl die Parteien als auch die Urkundsperson, die das Geschäft angemeldet hat, legitimiert.
 2
-Der Entscheid des Regierungsrates kann innert 20 Tagen seit Zustellung
+Der Entscheid des Regierungsrates kann innert 30 Tagen seit Zustellung
 an das Verwaltungsgericht weitergezogen werden.
 § 31
-Rechtskräftige Verfügungen betreffend Grundbuchabgaben bilden definitive Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 1).
+Rechtskräftige Verfügungen betreffend Grundbuchabgaben bilden definitive Rechtsöffnungstitel im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs 2).
 § 32
 
 Aufhebung
@@ -380,21 +378,17 @@ Rechts
 
 Inkrafttreten
 
-Übergangsbestimmung
-
-Das Dekret über den Grundbuchtarif vom 15. Dezember 1970 2) ist aufgehoben.
+Das Dekret über den Grundbuchtarif vom 15. Dezember 1970 3) ist aufgehoben.
 § 33
 Dieses Gesetz wird nach der Annahme durch das Volk, zusammen mit
 einem vom Grossen Rat zu erlassenden Dekret über die Grundbuchgebühren, vom Regierungsrat in Kraft gesetzt und ist in der Gesetzessammlung zu publizieren.
-§ 34 3)
-Die mit dem Gesetz über Massnahmen des Finanzpakets 1998 geänderten
-Bestimmungen sind anwendbar auf alle im Zeitpunkt ihres Inkrafttretens
 
-1) SR 281.1
-2) AGS Bd. 7 S. 533; Bd. 10 S. 61
-3) Fassung gemäss Ziff. 3 des Gesetzes über Massnahmen des Finanzpakets 1998
+1) Fassung gemäss Ziff. II./24. des Gesetzes über die Verwaltungsrechtspflege
 
-vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 117).
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 369).
+2) SR 281.1
+3) AGS Bd. 7 S. 533; Bd. 10 S. 61
 
 8
 
@@ -402,12 +396,17 @@ G Grundbuchabgaben
 
 725.100
 
+§ 34 1)
+Die mit dem Gesetz über Massnahmen des Finanzpakets 1998 geänderten ÜbergangsBestimmungen sind anwendbar auf alle im Zeitpunkt ihres Inkrafttretens bestimmung
 hängigen Rechtsgeschäfte, sofern sie für den Abgabenpflichtigen zu
 einem günstigeren Resultat führen.
 
 Angenommen in der Volksabstimmung vom 28. September 1980.
-Inkrafttreten: 1. Januar 1981 1)
+Inkrafttreten: 1. Januar 1981 2)
 
-1) RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
+1) Fassung gemäss Ziff. 3 des Gesetzes über Massnahmen des Finanzpakets 1998
+
+vom 9. März 1999, in Kraft seit 1. August 1999 (AGS 1999 S. 117).
+2) RRB vom 20. Oktober 1980 (AGS Bd. 10 S. 257).
 
 9
