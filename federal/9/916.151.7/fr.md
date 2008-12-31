@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordonnance de l'OFAG du 17 janvier 2007 concernant la liste des cépages admis à la certification et à la production de matériel standard et l'assortiment des cépages (Ordonnance sur les cépages)"
 lang: "fr"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20070301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20070301-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ concernant la liste des cépages admis à la certification
 et à la production de matériel standard
 et l’assortiment des cépages
 (Ordonnance sur les cépages)
-du 17 janvier 2007 (Etat le 20 février 2007)
+du 17 janvier 2007 (Etat le 1er janvier 2009)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 9, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences1,
-vu l’art. 7, al. 3, de l’ordonnance du 7 décembre 1998 sur le vin2,
+vu l’art. 7, al. 3, de l’ordonnance du 14 novembre 2007 sur le vin2,3
 arrête:
 
 Section 1
@@ -61,6 +61,9 @@ RO 2007 395
 RS 916.151
 2
 RS 916.140
+3
+Nouvelle teneur de la phrase selon le ch. I de l'O de l'OFAG du 3 déc. 2008, en vigueur
+depuis le 1er janv. 2009 (RO 2008 6151).
 
 1
 
@@ -102,14 +105,14 @@ Art. 8
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur l’assortiment des cépages et l’examen des
-variétés3 est abrogée.
+variétés4 est abrogée.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2007.
 
-3
+4
 
 2
 
@@ -122,7 +125,7 @@ Ordonnance sur les cépages
 Annexe 1
 (art. 1)
 
-Liste des variétés admises à la certification4
+Liste des variétés admises à la certification5
 1. Porte-greffes
 Variété
 
@@ -149,7 +152,7 @@ RAC 1
 Fercal
 Gravesac
 
-4
+5
 
 Synonyme
 
@@ -312,7 +315,7 @@ ENTAV 470
 
 Agriculture
 
-Annexe 2
+Annexe 26
 (art. 2)
 
 Liste des variétés admises à la production de matériel standard
@@ -365,9 +368,7 @@ Gamey Fréaux N
 Gf Ga 48-12 N
 Gouais B
 Himbertscha B
-Humagne blanc B
-Humagne rouge N
-Isabella N
+6
 
 6
 
@@ -386,12 +387,18 @@ Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
 Gwäss
 
+Nouvelle teneur selon le ch. II de l'O de l'OFAG du 3 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6151).
+
 916.151.7
 
 Ordonnance sur les cépages
 
 Variété
 
+Humagne blanc B
+Humagne rouge N
+Isabella N
 Kerner B
 Königliche Magdalenen B
 Lafnetscha B
@@ -455,12 +462,12 @@ VB 91-26-19
 
 Petit Rhin
 
-Heida/Païen/Weisser Traminer
+Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner
-Sylvaner/Johannisberg/Rhin/Silvaner
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -471,7 +478,7 @@ Zweigeltrebe
 
 Agriculture
 
-Annexe 3
+Annexe 37
 (art. 3)
 
 Assortiment des cépages
@@ -492,13 +499,11 @@ Assortiment des cépages
 14.
 15.
 16.
-17.
 
 Aligoté
 Amigne
 Arvine (petite)
 Auxerrois
-Bacchus
 Chardonnay
 Charmont
 Chasselas/Gutedel
@@ -512,6 +517,7 @@ Gouais/Gwäss
 Humagne blanc
 Kerner
 
+17.
 18.
 19.
 20.
@@ -526,13 +532,10 @@ Kerner
 29.
 30.
 31.
-32.
-33.
 
 Lafnetscha
 Marsanne blanche/Ermitage/Hermitage
 Müller-Thurgau
-Muscat blanc
 Pinot gris/Malvoisie/Ruländer
 Pinot blanc
 Räuschling
@@ -540,7 +543,7 @@ Rèze
 Riesling
 Roussanne
 Sauvignon blanc
-Savagnin blanc/Païen/Heida
+Savagnin blanc
 Sémillon
 Seyval blanc
 Sylvaner
@@ -580,8 +583,6 @@ Syrah
 9.
 10.
 
-8
-
 Ancelotta
 Bondola
 Cabernet franc
@@ -592,3 +593,10 @@ Diolinoir
 Freisa
 Gamaret
 Gamay
+
+7
+
+Nouvelle teneur selon le ch. II de l'O de l'OFAG du 3 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6151).
+
+8

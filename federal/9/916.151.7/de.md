@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Verordnung des BLW vom 17. Januar 2007 über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung)"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20070301-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ und das Rebsortenverzeichnis
 916.151.7
 
 (Rebsortenverordnung)
-vom 17. Januar 2007 (Stand am 20. Februar 2007)
+vom 17. Januar 2007 (Stand am 1. Januar 2009)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 9 Absatz 3 der Saatgutverordnung vom 7. Dezember 19981,
-sowie auf Artikel 7 Absatz 3 der Weinverordnung vom 7. Dezember 19982,
+sowie auf Artikel 7 Absatz 3 der Weinverordnung vom 14. November 20072,3
 verordnet:
 
 1. Abschnitt: Rebsortenliste
@@ -55,6 +55,9 @@ AS 2007 395
 SR 916.151
 2
 SR 916.140
+3
+Fassung des zweiten Satzes gemäss Ziff. I der V des BLW vom 3. Dez. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 6151).
 
 1
 
@@ -93,7 +96,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19983 über das Rebsortenverzeichnis und über
+Die Verordnung vom 7. Dezember 19984 über das Rebsortenverzeichnis und über
 die Prüfung der Rebsorten wird aufgehoben.
 Art. 9
 
@@ -101,7 +104,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2007 in Kraft.
 
-3
+4
 
 2
 
@@ -114,7 +117,7 @@ Rebsortenverordnung
 Anhang 1
 (Art. 1)
 
-Liste der zur Anerkennung zugelassenen Sorten4
+Liste der zur Anerkennung zugelassenen Sorten5
 1. Unterlagen
 Sorte
 
@@ -142,7 +145,7 @@ RAC 1
 Fercal
 Gravesac
 
-4
+5
 
 3
 
@@ -302,12 +305,14 @@ ENTAV 470
 
 Landwirtschaft
 
-Anhang 2
+Anhang 26
 (Art. 2)
 
 Liste der zur Produktion von Standardmaterial
 zugelassenen Sorten
 Sorte
+
+Synonym
 
 Aligoté B
 Altesse B
@@ -354,14 +359,9 @@ Gamay de Bouze N
 Gamay Chaudenay N
 Gamey Fréaux N
 Gf Ga 48-12 N
-Gouais B
-Himbertscha B
-Humagne blanc B
-Humagne rouge N
-
 6
 
-Synonym
+6
 
 VB 91-26-01
 
@@ -374,7 +374,9 @@ Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Gwäss
+
+Fassung gemäss Ziff. II der V des BLW vom 3. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6151).
 
 916.151.7
 
@@ -382,6 +384,12 @@ Rebsortenverordnung
 
 Sorte
 
+Synonym
+
+Gouais B
+Himbertscha B
+Humagne blanc B
+Humagne rouge N
 Isabella N
 Kerner B
 Königliche Magdalenen B
@@ -426,14 +434,15 @@ Seidentraube N
 Sémillon B
 Seyval blanc B
 Sylvaner B
+
+Gwäss
+
 Triumph vom Elsass N
 Trollinger N
 Verdelet 91-10 B
 Viognier B
 Zalagyöngye B
 Zweigelt N
-
-Synonym
 
 Blauer Lemberger/Blaufränkisch/Lemberger
 
@@ -446,11 +455,12 @@ VB 91-26-19
 
 Petit Rhin
 
-Heida/Païen/Weisser Traminer
+Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner Sylvaner/Johannisberg/Rhin/Silvaner
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -461,7 +471,7 @@ Zweigeltrebe
 
 Landwirtschaft
 
-Anhang 3
+Anhang 37
 (Art. 3)
 
 Rebsortenverzeichnis
@@ -482,13 +492,11 @@ Rebsortenverzeichnis
 14.
 15.
 16.
-17.
 
 Aligoté
 Amigne
 Arvine (petite)
 Auxerrois
-Bacchus
 Chardonnay
 Charmont
 Chasselas/Gutedel
@@ -502,6 +510,7 @@ Gouais/Gwäss
 Humagne blanc
 Kerner
 
+17.
 18.
 19.
 20.
@@ -516,13 +525,10 @@ Kerner
 29.
 30.
 31.
-32.
-33.
 
 Lafnetscha
 Marsanne blanche/Ermitage/Hermitage
 Müller-Thurgau
-Muscat blanc
 Pinot gris/Malvoisie/Ruländer
 Pinot blanc
 Räuschling
@@ -530,7 +536,7 @@ Rèze
 Riesling
 Roussanne
 Sauvignon blanc
-Savagnin blanc/Païen/Heida
+Savagnin blanc
 Sémillon
 Seyval blanc
 Sylvaner
@@ -570,8 +576,6 @@ Syrah
 9.
 10.
 
-8
-
 Ancelotta
 Bondola
 Cabernet franc
@@ -582,3 +586,10 @@ Diolinoir
 Freisa
 Gamaret
 Gamay
+
+7
+
+Fassung gemäss Ziff. II der V des BLW vom 3. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6151).
+
+8

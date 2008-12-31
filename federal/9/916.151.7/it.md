@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordinanza dell'UFAG del 17 gennaio 2007 concernente il catalogo delle varietà di viti per la certificazione e la produzione di materiale standard nonché l'elenco dei vitigni (Ordinanza sulle varietà di viti)"
 lang: "it"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20070301-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ concernente il catalogo delle varietà di viti per
 la certificazione e la produzione di materiale standard
 nonché l’elenco dei vitigni
 (Ordinanza sulle varietà di viti)
-del 17 gennaio 2007 (Stato 20 febbraio 2007)
+del 17 gennaio 2007 (Stato 1° gennaio 2009)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 9 capoverso 3 dell’ordinanza del 7 dicembre 19981 sulle sementi;
-visto l’articolo 7 capoverso 3 dell’ordinanza del 7 dicembre 19982 sul vino,
+visto l’articolo 7 capoverso 3 dell’ordinanza del 14 novembre 20072 sul vino;3
 ordina:
 
 Sezione 1: Catalogo delle varietà di viti
@@ -50,12 +50,14 @@ Ammissione di nuovi vitigni
 
 Le varietà che s’intende ammettere nell’elenco dei vitigni devono essere esaminate,
 quanto alla loro idoneità, dalla Stazione federale di ricerca Agroscope ChanginsWädenswil ACW di Changins (Stazione di ricerca).
-
 RU 2007 395
 1
 RS 916.151
 2
 RS 916.140
+3
+Nuovo testo del comma giusta il n. I dell'O dell'UFAG del 3 dic. 2008, in vigore dal
+1° gen. 2009 (RU 2008 6151).
 
 1
 
@@ -91,7 +93,7 @@ Art. 8
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 7 dicembre 19983 concernente l’elenco dei vitigni e l’esame delle
+L’ordinanza del 7 dicembre 19984 concernente l’elenco dei vitigni e l’esame delle
 varietà è abrogata.
 Art. 9
 
@@ -99,7 +101,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2007.
 
-3
+4
 
 2
 
@@ -112,7 +114,7 @@ O sulle varietà di viti
 Allegato 1
 (art. 1)
 
-Catalogo delle varietà ammesse alla certificazione4
+Catalogo delle varietà ammesse alla certificazione5
 1. Portainnesti
 Varietà
 
@@ -139,7 +141,7 @@ RAC 1
 Fercal
 Gravesac
 
-4
+5
 
 Sinonimo
 
@@ -300,7 +302,7 @@ ENTAV 470
 
 Agricoltura
 
-Allegato 2
+Allegato 26
 (art. 2)
 
 Catalogo delle varietà ammesse alla produzione
@@ -352,10 +354,7 @@ Gamay de Bouze N
 Gamay Chaudenay N
 Gamey Fréaux N
 Gf Ga 48-12 N
-Gouais B
-Himbertscha B
-Humagne blanc B
-Humagne rouge N
+6
 
 6
 
@@ -372,7 +371,9 @@ Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Gwäss
+
+Nuovo testo giusta il n. II dell'O dell'UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6151).
 
 916.151.7
 
@@ -380,6 +381,12 @@ O sulle varietà di viti
 
 Varietà
 
+Sinonimo
+
+Gouais B
+Himbertscha B
+Humagne blanc B
+Humagne rouge N
 Isabella N
 Kerner B
 Königliche Magdalenen B
@@ -424,6 +431,9 @@ Seidentraube N
 Sémillon B
 Seyval blanc B
 Sylvaner B
+
+Gwäss
+
 Triumph vom Elsass N
 Trollinger N
 Verdelet 91-10 B
@@ -431,24 +441,23 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
-Sinonimo
-
 Blauer Lemberger/Blaufränkisch/Lemberger
 
 Ermitage/Hermitage
 Gamay x Reichensteiner C41
-Muscat blanc/Muscat en Valais
+Muscat blanc/Muscat en Valais/Moscato bianco
 Moscato giallo/Muscat en Valais
 
 VB 91-26-19
 
 Petit Rhin
 
-Heida/Païen/Weisser Traminer
+Weisser Traminer
 Klevner de Heiligenstein
 Plantet
 
-Gros Rhin/Grüner Sylvaner/Johannisberg/Rhin/Silvaner
+Gros Rhin/Grüner Sylvaner/
+Johannisberg/Rhin/Silvaner
 Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
@@ -459,7 +468,7 @@ Zweigeltrebe
 
 Agricoltura
 
-Allegato 3
+Allegato 37
 (art. 3)
 
 Elenco dei vitigni
@@ -480,26 +489,25 @@ Elenco dei vitigni
 14.
 15.
 16.
-17.
 
 Aligoté
 Amigne
 Arvine (petite)
 Auxerrois
-Bacchus
 Chardonnay
 Charmont
 Chasselas/Gutedel
-Chenin blanc
+Chenin bianco
 Completer
 Doral
 Elbling
 Freisamer/Freiburger
 Gewürztraminer
 Gouais/Gwäss
-Humagne blanc
+Humagne bianco
 Kerner
 
+17.
 18.
 19.
 20.
@@ -514,23 +522,20 @@ Kerner
 29.
 30.
 31.
-32.
-33.
 
 Lafnetscha
 Marsanne blanche/Ermitage/Hermitage
 Müller-Thurgau
-Muscat blanc
-Pinot gris/Malvoisie/Ruländer
-Pinot blanc
+Pinot grigio/Malvoisie/Ruländer
+Pinot bianco
 Räuschling
 Rèze
 Riesling
 Roussanne
-Sauvignon blanc
-Savagnin blanc/Païen/Heida
+Sauvignon bianco
+Savagnin bianco
 Sémillon
-Seyval blanc
+Seyval bianco
 Sylvaner
 Viognier
 
@@ -546,12 +551,12 @@ Viognier
 20.
 
 Garanoir
-Humagne rouge
+Humagne rosso
 Léon Millot
 Malbec
 Maréchal Foch
 Merlot
-Pinot noir/Blauburgunder/Clevner
+Pinot nero/Blauburgunder/Clevner
 Regent
 Seibel 5455/Plantet
 Syrah
@@ -568,8 +573,6 @@ Syrah
 9.
 10.
 
-8
-
 Ancelotta
 Bondola
 Cabernet franc
@@ -580,3 +583,10 @@ Diolinoir
 Freisa
 Gamaret
 Gamay
+
+7
+
+Nuovo testo giusta il n. II dell'O dell'UFAG del 3 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6151).
+
+8
