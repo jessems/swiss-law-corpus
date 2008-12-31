@@ -3,368 +3,349 @@ jurisdiction: "SH"
 number: "836.101"
 title: "Verordnung zum Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/72267/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/72271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14303"
 format: "pdf"
 ---
 
+836.101
+
 Verordnung
 zum Gesetz über Familien- und Sozialzulagen
-vom 9. November 1999
+(FSV)
+vom 9. Dezember 2008
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 39 des Gesetzes über Familien- und Sozialzulagen (FSG) vom 21. Juni 1999,
+gestützt auf Art. 37 des Gesetzes über Familien- und Sozialzulagen
+1)
+(FSG) vom 22. September 2008 ,
 verordnet:
 
-I. Familienzulagen: Allgemeine Bestimmungen
-§ 1
-Kinderzulagen: Erwerbsunfähigkeit
-1 Als erwerbsunfähig gelten Kinder, die behinderungsbedingt nicht erwerbsfähig oder nicht in der Lage sind, eine Ausbildung zu absolvieren.
-2 Die Erwerbsunfähigkeit wird durch ärztliches Zeugnis nachgewiesen.
+I.
 
-§ 2
-Ausbildungszulagen:
-1. Ausbildung
+Allgemeine Bestimmungen
 
-1 Als Ausbildung gilt jede Tätigkeit, die der Vorbereitung auf eine zukünftige Erwerbstätigkeit dient und die mindestens einen Monat dauert.
+§1
+1
+Gesuche für die Anerkennung einer beruflichen oder zwischenbe- Anerkennung
+Auflösung
+ruflichen Familienausgleichskasse sind beim Departement des In- und
+von Familiennern einzureichen. Dem Gesuch sind die Kassen- und Verbands- ausgleichsstatuten, das Geschäftsreglement, das Verzeichnis der Mitglieder kassen
+des Gründerverbandes, das Verzeichnis der Kassenmitglieder mit
+Angabe der Zahl der von diesen beschäftigten Arbeitnehmenden
+sowie die schriftliche Erklärung, für einen ordnungsgemässen Vollzug der gesetzlichen Bestimmungen zu sorgen, beizulegen.
+2
+Die anerkannten beruflichen oder zwischenberuflichen Familienausgleichskassen melden dem Departement des Innern unverzüglich alle für die Anerkennung massgeblichen Änderungen.
+3
+Eine anerkannte berufliche oder zwischenberufliche Familienausgleichskasse kann auf das Ende eines Kalenderjahres aufgelöst
+werden. Sie muss dabei sicherstellen, dass alle Verpflichtungen erfüllt werden können.
+4
+Mit der Anerkennung übernimmt der Kanton keine Gewähr für die
+Erfüllung ihrer Verpflichtungen.
 
-Der Anspruch auf Ausbildungszulagen entfällt, wenn während der Ausbildung mehr als die Hälfte einer vollen Erwerbstätigkeit ausgeübt
-werden kann.
-2 Als Ausbildung gelten insbesondere:
+Amtsblatt 2008, S. 1869
+Schaffhauser Rechtsbuch 1997
 
-a)
-b)
-c)
-d)
+1/2009
 
-die Absolvierung einer Berufslehre oder Anlehre;
-der Besuch von Schulen und Kursen im In- und Ausland;
-das Volontariat oder Praktikum, das im Hinblick auf eine zukünftige Ausbildung oder Erwerbstätigkeit erfolgt;
-berufliche Abklärungsmassnahmen.
+1
 
-3 Wartezeiten zwischen zwei Ausbildungen bis zu sechs Monaten sowie die Absolvierung von schweizerischem Militärdienst unterbrechen den
+836.101
 
-Anspruch auf Ausbildungszulagen nicht.
-§ 3
-2. Anrechnung des Erwerbseinkommens
+Wechsel der
+Familienausgleichskasse
 
-1 Für die Berechnung des Erwerbseinkommens gelten die Bestimmungen der AHV-Gesetzgebung sinngemäss. Die einzelnen Bestandteile einer
+Zweigniederlassungen
 
-Ausbildung sowie die Wartezeit zwischen zwei Ausbildungen werden als einzelne Bezugsperioden behandelt.
-2 Bei einer Lehre oder Anlehre sowie bei einem Volontariat oder Praktikum wird der Anspruch aufgrund der Verträge für die ganze Dauer der
+Aufgaben der
+Familienausgleichskassen
 
-Ausbildung festgelegt, wobei jedes Lehr- oder Praktikumsjahr als einzelne Bezugsperiode berechnet wird.
-§ 4
-Zulagenbegründende Kinder
-1 Als Pflegekinder gelten Kinder, für die eine Pflegekinderbewilligung nach Art. 316 ZGB und Art. 4 der eidgenössischen Verordnung über die
+2
 
-Aufnahme von Pflegekindern (PAV) vorliegt.
-2 Gleichgestellt sind Kinder, für die aufgrund der PAV keine Bewilligung mehr ausgestellt werden muss, weil sie das 15. Altersjahr erreicht
+V zum Gesetz über Familien- und Sozialzulagen
 
-haben.
-§ 5
-Kinder im Ausland
-1 Die Zulagensätze für Kinder mit Wohnsitz im Ausland werden nach dem Unterschied zwischen dem gesetzlichen Mindestansatz und dem
+§2
+1
+Ein Wechsel der Familienausgleichskasse kann jeweils nur auf
+das Jahresende erfolgen.
+2
+Wer zu einer anderen Familienausgleichskasse wechselt, meldet
+der bisherigen Familienausgleichskasse den Austritt bis zum 31.
+August des Vorjahres.
+3
+Die Kassen können auf Gesuch der Arbeitgebenden einem
+Wechsel zwischen den Familienausgleichskassen gemäss Art. 2
+Abs. 1 Bst. a und c des Gesetzes zustimmen.
+§3
+1
+Im Kanton Schaffhausen gelegene Zweigniederlassungen und
+Betriebsstätten ausserkantonaler Arbeitgebender, die weniger als
+10 Personen beschäftigen, können der in einem anderen Kanton
+anerkannten Familienausgleichskasse angeschlossen werden, der
+auch der Hauptbetrieb angehört.
+2
+Diese Familienausgleichskasse muss sich verpflichten, den im
+Kanton Schaffhausen beschäftigten Arbeitnehmenden mindestens
+die Leistungen gemäss dem FSG auszurichten.
+§4
+1
+Die im Kanton Schaffhausen tätigen Familienausgleichskassen
+führen ein Verzeichnis der angeschlossenen Arbeitgebenden. Sie
+haben der kantonalen Familienausgleichskasse alle Mutationen zu
+melden. Die kantonale Familienausgleichskasse führt ein Zentralregister über die Zugehörigkeit sämtlicher Arbeitgebenden zu einer
+Familienausgleichskasse.
+2
+Die Familienausgleichskassen führen eine eigene Rechnung. Die
+Jahresrechnung, die Geschäfts- und Revisionsberichte sind der
+kantonalen Familienausgleichskasse innert 6 Monaten nach Rechnungsabschluss einzureichen. Als Geschäftsjahr gilt das Kalenderjahr.
+3
+Der Geschäftsbericht hat in Bezug auf die erfassten Betriebe im
+Kanton zu enthalten:
+a) die Anzahl der Betriebe;
+b) die Anzahl der Selbständigerwerbenden;
+c) das Total der abgerechneten Lohnsumme;
+d) den Beitragssatz für die Arbeitgebenden;
+e) den Beitragssatz für die Selbständigerwerbenden;
+f) die abgerechneten Beiträge der Arbeitgebenden;
+g) die abgerechneten Beiträge der Selbständigerwerbenden;
 
-kaufkraftbereinigten Ansatz berechnet.
-2 Die Ansätze entsprechen:
+Schaffhauser Rechtsbuch 1997
 
-a) dem gesetzlichen Mindestansatz, wenn der Unterschied weniger als 25 Prozent beträgt;
-b) 75 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied zwischen 25 und 50 Prozent beträgt;
-c) 50 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied mehr als 50 und höchstens 75 Prozent beträgt;
-d) 25 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied mehr als 75 Prozent beträgt.
-3 Das Departement des Innern veröffentlicht jährlich eine Zusammenstellung der Ansätze.
-4 Bestehen für Kinder mit Wohnsitz im Ausland im betreffenden Staat Ansprüche auf Kinder- und Ausbildungszulagen oder ähnliche
+836.101
 
-Leistungen, wird nur die Differenz zwischen den Zulagen nach diesem Gesetz und den tieferen ausländischen Leistungen ausgerichtet.
+V zum Gesetz über Familien- und Sozialzulagen
 
-§ 6
-Anspruchskonkurrenz:
-1. Grundsatz
+h) die Anzahl und den Betrag der gesamthaft ausbezahlten gesetzlichen Familienzulagen an die Arbeitnehmenden;
+i) die Anzahl und den Betrag der gesamthaft ausbezahlten gesetzlichen Familienzulagen an die Selbständigerwerbenden;
+j) die Höhe der Verwaltungskosten;
+k) die Höhe der Schwankungsreserve gemäss Art. 13 der Familienzulagenverordnung (FamZV) 2).
+§5
+Die Familienausgleichskassen können bei den ihnen angeschlos- Arbeitgeberkontrollen
+senen Mitgliedern Arbeitgeberkontrollen durchführen.
+2
+Die kantonale Familienausgleichskasse kann bei den ihr angeschlossenen Mitgliedern, die für die Alters- und Hinterlassenenversicherung nicht der kantonalen AHV-Ausgleichskasse angeschlossen sind, Arbeitgeberkontrollen durchführen, indem sie eine Bescheinigung der zuständigen AHV-Ausgleichskasse über die abgerechneten Lohnsummen verlangt.
+1
 
-1 Haben zwei oder mehrere Personen einen Anspruch auf Familienzulagen für das gleiche Kind und betreffen diese Ansprüche verschiedene
+§6
+1
+Für die Führung der kantonalen Familienausgleichskasse verant- Kantonale
+Familienwortlich ist die Leitung der kantonalen AHV-Ausgleichskasse.
+ausgleichs2
+kasse
+Die Leitung kann Vollzugsaufgaben delegieren.
+3
+Als Geschäftsjahr der kantonalen Familienausgleichskassen gilt
+das Kalenderjahr.
+§7
+Kantonale Aufsichtsbehörde der kantonalen Familienausgleichs- Aufsicht
+kassen ist das Departement des Innern; vorbehalten bleiben die kantonale
+FamilienBefugnisse des Regierungsrates gemäss Art. 5 des Gesetzes.
+ausgleichskasse
 
-Zulagenordnungen, so steht dieser der Reihe nach zu:
-a)
+II. Familienzulagen für Arbeitnehmende
+§8
+1
+Die Auszahlung der Familienzulagen an die Arbeitnehmenden er- Auszahlung
+folgt in der Regel durch die Arbeitgebenden.
+2
+Die Familienausgleichskasse kann die Familienzulagen auch direkt den anspruchsberechtigten Personen ausrichten.
 
-der Person, die einen Anspruch als Arbeitnehmerin oder Arbeitnehmer oder aufgrund des Bundesgesetzes über die obligatorische
-Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) hat;
-b) der anspruchsberechtigten Person, die selbständigerwerbend ist;
-c) der anspruchsberechtigten Person, die nichterwerbstätig ist.
-2 Haben selbständigerwerbende Personen in landwirtschaftlichen und nichtlandwirtschaftlichen Berufen keinen Anspruch, weil ihr Einkommen
-oder Vermögen über den Grenzwerten gemäss Art. 14 Abs. 1 und Abs. 2 des Gesetzes liegt, können andere anspruchsberechtigte Personen für
-das gleiche Kind keinen Anspruch als Nichterwerbstätige gemäss Art. 14 Abs. 4 des Gesetzes geltend machen.
-3 Ein Anspruch auf Zulagen nach diesem Gesetz ist mit Ausnahme von Art. 14 Abs. 3 des Gesetzes ausgeschlossen, soweit Zulagen gemäss dem
+Schaffhauser Rechtsbuch 1997
 
-Bundesgesetz über die Familienzulagen in der Landwirtschaft (FLG) ausgerichtet werden.
-§ 7
-2. Bei gleichartigen Zulagenordnungen
+1/2009
 
-1 Haben zwei oder mehrere Personen einen Anspruch auf Familienzulagen für das gleiche Kind und betreffen diese Ansprüche gleichartige
+3
 
-Zulagenordnungen, so steht dieser der Reihe nach zu:
-a) der Person, unter deren Obhut das Kind steht;
-b) der Person, welche die Anspruchsberechtigten gemeinsam bestimmen, wenn das Kind unter ihrer gemeinsamen Obhut steht;
-c) der Person, die überwiegend für den Unterhalt des Kindes aufkommt.
-2 Sind anspruchsberechtigte Arbeitnehmerinnen oder Arbeitnehmer bei mehreren Arbeitgebern beschäftigt, sind die Zulagen bei dem
-Arbeitgeber mit dem grössten Arbeitspensum geltend zu machen.
-§ 8
-3. Bei Teilzulagen
+836.101
 
-1 Hat die gemäss § 6 Abs. 1 und § 7 Abs. 1 in erster Linie anspruchsberechtigte Person sowohl einen Anspruch auf eine Teilzulage aufgrund
+Lastenausgleichsfonds
 
-einer anderen schweizerischen Familienzulagenordnung oder aufgrund des Bundesgesetzes über die obligatorische Arbeitslosenversicherung
-und die Insolvenzentschädigung (AVIG), als auch auf eine Zulage nach diesem Gesetz, hat sie
-a) Anspruch auf ganze Zulagen nach diesem Gesetz, sofern die Teilzulagen weniger als ein Drittel der Zulagen nach diesem Gesetz betragen;
-b) Anspruch auf die Differenz zwischen den Zulagen nach diesem Gesetz und den tieferen Teilzulagen, sofern diese Teilzulagen mehr als ein
-Drittel der Zulagen nach diesem Gesetz betragen. Diese Differenzzahlungen entfallen, wenn der monatliche Gesamtanspruch der
-anspruchsberechtigten Person auf Familienzulagen weniger als 50 Franken beträgt.
-2 Hat die gemäss § 6 Abs. 1 und § 7 Abs. 1 in erster Linie anspruchsberechtigte Person Anspruch auf eine Teilzulage aufgrund einer anderen
-schweizerischen Familienzulagenordnung oder aufgrund des Bundesgesetzes über die Arbeitslosenversicherung und Insolvenzentschädigung
-(AVIG), nicht aber auf eine Zulage nach diesem Gesetz, so können die nachfolgenden Anspruchsberechtigten den Anspruch auf
-Familienzulagen nach diesem Gesetz gemäss Abs. 1 geltend machen.
-3 Für Selbständigerwerbende in der Landwirtschaft gelten die Bestimmungen von Abs. 1 und Abs. 2 sinngemäss. Die Zulagen, die aufgrund des
+Lastenausgleichsverfahren
 
-Bundesgesetzes über die Familienzulagen in der Landwirtschaft ausgerichtet werden, sind in Abweichung von Abs. 1 lit. a immer anzurechnen.
-§ 9
-Auszahlung
-1 Die Auszahlung der Familienzulagen an Arbeitnehmerinnen und Arbeitnehmer erfolgt in der Regel durch den Arbeitgeber. Zahlt dieser die
+Kosten des
+Verfahrens
 
-Zulagen mit dem Lohn aus, sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
-2 Der Arbeitgeber tritt in die Rechte und Pflichten der Arbeitnehmerinnen und Arbeitnehmer ein. Er hat der Familienausgleichskasse alle
+V zum Gesetz über Familien- und Sozialzulagen
 
-Aenderungen zu melden und allenfalls zu Unrecht bezogene Zulagen zurückzuerstatten.
-3 Die Familienausgleichskasse kann die Familienzulagen auch direkt den anspruchsberechtigten Personen ausrichten.
-4 Die Auszahlung der Familienzulagen an Selbständigerwerbende und Nichterwerbstätige erfolgt quartalsweise.
-5 Die Beiträge der Selbständigerwerbenden werden nicht erhoben, sondern direkt von den Familienzulagen abgezogen.
-
-II. Familienzulagen für Arbeitnehmerinnen und Arbeitnehmer
+§9
+1
+Die Einzahlung des Grundbetrages in den Lastenausgleichsfonds
+gemäss Art. 18 Abs. 3 des Gesetzes erfolgt bei der erstmaligen
+Durchführung des Lastenausgleichsverfahrens.
+2
+Familienausgleichskassen, die ihre Tätigkeit im Kanton Schaffhausen neu aufnehmen, entrichten den Grundbetrag anlässlich der
+erstmaligen Teilnahme am Lastenausgleichsverfahren.
+3
+Bei Auflösung einer Familienausgleichskasse wird der von ihr geleistete Grundbetrag nach Abzug allfällig entstandener Verbindlichkeiten zinslos zurückerstattet.
 § 10
-Anspruchsverlängerung
-
-Bei Unfall, Krankheit, Schwangerschaft oder Todesfall sind die Familienzulagen während des laufenden Monats und der folgenden vier Monate
-auszurichten, auch wenn während dieser Zeit kein AHV-pflichtiger Lohn bezahlt wird.
+1
+Das Lastenausgleichsverfahren wird bis 30. Juni des Folgejahres
+durchgeführt.
+2
+Die Familienausgleichskassen melden der kantonalen Familienausgleichskasse bis zum 31. März das Total der beitragspflichtigen
+Lohnsumme und das Total der geleisteten gesetzlichen Familienzulagen des Vorjahres.
 § 11
-Teilzeitbeschäftigung
+1
+Die Kosten, die der kantonalen Familienausgleichskasse für die
+Durchführung des Lastenausgleichsverfahrens entstehen, werden
+separat ausgewiesen.
+2
+Diese Kosten werden ihr aus dem Zinsertrag des Lastenausgleichsfonds jährlich entschädigt.
 
-1 Teilzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer erfüllen die Voraussetzungen gemäss Art. 13 Abs. 1 des Gesetzes, sofern ihre
+III. Familienzulagen für Nichterwerbstätige
+Provisorischer
+Anspruch
 
-wöchentliche Arbeitszeit durchschnittlich mindestens 12 Stunden beträgt.
-2 Bei schwankenden Arbeitspensen erfolgt die Berechnung in der Regel aufgrund des durchschnittlichen Arbeitspensums während eines Monats.
+Auszahlung
 
-Ferien, Krankheit, Unfall, Militärdienst oder andere unverschuldete Absenzen werden wie geleistete Arbeitszeit angerechnet. Bei stark
-schwankenden Arbeitspensen kann die Berechnung aufgrund des durchschnittlichen Arbeitspensums während einer längeren Zeitperiode
-erfolgen.
-3 Ist eine Person bei verschiedenen Arbeitgebern im Kanton Schaffhausen oder in einem anderen Kanton angestellt, werden die Arbeitszeiten
+4
 
-zusammengezählt.
-
-III. Familienzulagen für Selbständigerwerbende und Nichterwerbstätige
 § 12
-Dauer des Anspruchs
-1 Selbständigerwerbende können Familienzulagen für die Zeit beziehen, während der das steuerpflichtige Einkommen die Einkommensgrenze
-
-gemäss Art. 14 Abs. 1 und das steuerpflichtige Vermögen die Vermögensgrenze gemäss Art. 14 Abs. 2 des Gesetzes nicht übersteigen.
-2 Nichterwerbstätige können Familienzulagen für die Zeit beziehen, während der das steuerpflichtige Vermögen die Vermögensgrenze gemäss
-
-Art. 14 Abs. 4 des Gesetzes nicht übersteigt.
-3 Massgebend sind die Steuerfaktoren der definitiven Steuerveranlagung gemäss dem Gesetz über die direkten Steuern.
-4 Liegen die Steuerfaktoren der definitiven Steuerveranlagung noch nicht vor, können auf Antrag die Familienzulagen provisorisch ausbezahlt
-
-werden, sofern der Anspruch glaubhaft gemacht wird. Die Bezügerinnen und Bezüger werden auf eine allfällige Rückerstattungspflicht
-hingewiesen.
-
-IV. Familienzulagen: Organisation
+Liegen die definitiven Steuerdaten gemäss Art. 17 FamZV noch
+nicht vor, können die Familienzulagen provisorisch ausbezahlt oder
+abgelehnt werden. Die Anspruchsberechtigten sind auf eine allfällige Rückerstattungspflicht hinzuweisen.
 § 13
-Anschluss
-1 Beim Beitritt eines Arbeitgebers zu einer Familienausgleichskasse hat diejenige Kasse den Vorrang, die von der AHV-Ausgleichskasse geführt
+Wo keine Verrechnung der Zulagen mit Beiträgen gemäss Art. 12
+des Gesetzes vorgenommen wird, erfolgt die Auszahlung der Zulagen quartalsweise.
 
-wird, welcher der Arbeitgeber angehört. Der Uebertritt kann nur mit Zustimmung der von der AHV-Ausgleichskasse geführten
-Familienausgleichskasse erfolgen.
-2 Der Beitritt zur kantonalen Familienausgleichskasse steht den Arbeitgebern jederzeit offen.
+Schaffhauser Rechtsbuch 1997
+
+836.101
+
+V zum Gesetz über Familien- und Sozialzulagen
 
 § 14
-Wechsel
-1 Ein Wechsel der Familienausgleichskasse kann jeweils nur auf das Jahresende erfolgen.
-2 Wer zu einer anderen Familienausgleichskasse wechselt, meldet der bisherigen Familienausgleichskasse den Austritt bis zum 31. August des
+1
+Die kantonale Familienausgleichskasse erstellt die Abrechnung Finanzierung
+für die Beiträge des Kantons für die Finanzierung der Zulagen und
+der Verwaltungskosten aufgrund der effektiv ausbezahlten Leistungen und der effektiv entstandenen Kosten.
+2
+Während des laufenden Jahres kann die kantonale Familienausgleichskasse dem Kanton Akontozahlungen im Rahmen des Budgets in Rechnung stellen.
 
-Vorjahres.
-3 Die bisherige Familienausgleichskasse meldet den Austritt der neuen Familienausgleichskasse und der kantonalen Familienausgleichskasse.
-
+IV. Familienzulagen für Selbständigerwerbende
 § 15
-Unterstellung
-1 Im Kanton Schaffhausen gelegene Zweigniederlassungen und Betriebsstätten eines ausserkantonalen Arbeitgebers, die weniger als 10
+Wo keine Verrechnung der Zulagen mit Beiträgen gemäss Art. 12 Auszahlung
+des Gesetzes vorgenommen wird, erfolgt die Auszahlung der Zulagen quartalsweise.
+§16
+1
+Die Familienausgleichskassen melden der kantonalen Familien- Finanzierung
+ausgleichskasse bis zum 31. März das Total der geleisteten gesetzlichen Familienzulagen des Vorjahres.
+2
+Die Rückerstattung aus dem kantonalen Sozialfonds gemäss Art.
+26 Abs. 3 des Gesetzes erfolgt bis 30. Juni des Folgejahres.
+§17
+1
+Die kantonale Familienausgleichskasse kann Verbandsaus- Abrechnungsgleichskassen, denen im Kanton Schaffhausen niedergelassene stellen
+Selbständigerwerbende angeschlossen sind, die Erhebung der Beiträge und die Auszahlung der Familienzulagen übertragen. Die
+Verbandsausgleichskassen haben in diesem Fall periodisch abzurechnen.
+2
+Die Verwaltungskosten sind von den Abrechnungsstellen zu tragen.
 
-Personen beschäftigen, können der in einem anderen Kanton anerkannten Familienausgleichskasse angeschlossen werden, der auch der
-Hauptbetrieb angehört.
-2 Diese muss sich verpflichten, den im Kanton Schaffhausen beschäftigten Arbeitnehmerinnen und Arbeitnehmer mindestens die Leistungen
-
-gemäss diesem Gesetz auszurichten.
-§ 16
-Anerkennung und Auflösung der Familienausgleichskassen
-1 Gesuche für die Anerkennung einer Familienausgleichskasse sind beim Departement des Innern einzureichen. Dem Gesuch sind die Kassen-
-
-und Verbandsstatuten, das Geschäftsreglement, das Verzeichnis der Mitglieder des Gründerverbandes, das Verzeichnis der Kassenmitglieder mit
-Angabe der Zahl der von diesen beschäftigten Arbeitnehmerinnen und Arbeitnehmern sowie die schriftliche Erklärung, für einen
-ordnungsgemässen Vollzug der Familienzulagenordnung zu sorgen, beizulegen.
-2 Die anerkannten Familienausgleichskassen melden dem Departement des Innern unverzüglich alle für die Anerkennung massgeblichen
-
-Aenderungen.
-3 Eine anerkannte Familienausgleichskasse kann auf das Ende eines Geschäftsjahres aufgelöst werden. Sie muss dabei sicherstellen, dass alle
-
-Verpflichtungen erfüllt werden können.
-4 Mit der Anerkennung übernimmt der Kanton keine Gewähr für die Erfüllung ihrer Verpflichtungen.
-
-§ 17
-Aufgaben der anerkannten Familienausgleichskassen
-
-1 Die anerkannten Familienausgleichskassen führen ein Verzeichnis der angeschlossenen Arbeitgeber. Sie haben der kantonalen
-
-Familienausgleichskasse alle Mutationen zu melden. Die kantonale Familienausgleichskasse führt ein Zentralregister über sämtliche
-Arbeitgeber, die einer anerkannten oder der kantonalen Familienausgleichskasse angeschlossen sind.
-2 Sie führen eine eigene Rechnung. Jahresrechnung, Geschäfts- und Revisionsberichte sind der kantonalen Familienausgleichskasse innert 6
-
-Monaten nach Rechnungsabschluss einzureichen. Als Geschäftsjahr gilt das Kalenderjahr.
-3 Der Geschäftsbericht hat in Bezug auf die erfassten Betriebe im Kanton zu enthalten:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-die Anzahl der Betriebe;
-das Total der abgerechneten Lohnsumme;
-den Beitragssatz;
-die abgerechneten Beiträge;
-die Art und den Ansatz der Familienzulagen;
-die Anzahl und den Betrag der gesamthaft ausbezahlten Familienzulagen;
-die Höhe der Verwaltungskosten;
-die Höhe des Reservefonds gemäss Art. 25 des Gesetzes.
-
+V. Sozialzulagen
 § 18
-Arbeitgeberkontrollen
-1 Die anerkannten Familienausgleichskassen können bei den ihnen angeschlossenen Mitgliedern Arbeitgeberkontrollen durchführen.
-2 Die kantonale Familienausgleichskasse kann bei ihr angeschlossenen Mitgliedern, die für die Alters- und Hinterlassenenversicherung nicht der
+1
+Als alleinerziehend gilt, wer nicht mit dem anderen Elternteil zu- Anspruchsvoraussammenwohnt. Massgebend ist der Wohnsitz.
+setzungen
+Schaffhauser Rechtsbuch 1997
 
-kantonalen AHV-Ausgleichskasse angeschlossen sind, Arbeitgeberkontrollen durchführen, indem sie eine Bescheinigung der zuständigen AHVAusgleichskasse über die abgerechneten Lohnsummen verlangt.
-§ 19
-Kantonale Familienausgleichskassen
-1 Für die Führung der kantonalen Familienausgleichskassen verantwortlich ist die Leitung der kantonalen AHV-Ausgleichskasse.
-2 Die Leitung kann Vollzugsaufgaben delegieren.
-3 Als Geschäftsjahr der kantonalen Familienausgleichskassen gilt das Kalenderjahr.
+1/2009
 
-§ 20
-Aufsicht kantonale Familienausgleichskassen
-1 Kantonale Aufsichtsbehörde der kantonalen Familienausgleichskassen ist das Departement des Innern; vorbehalten bleiben die Befugnisse des
+5
 
-Regierungsrates nach Abs. 3.
-2 Dem Departement des Innern obliegt insbesondere:
+836.101
 
-a) die Anerkennung der beruflichen oder zwischenberuflichen Familienausgleichskassen;
-b) die Genehmigung von Jahresrechnung und Jahresbericht der kantonalen Familienausgleichskassen;
-c) die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungskosten;
-d) die Festlegung und Veröffentlichung der Zulagensätze für Kinder im Ausland gemäss Art. 5 Abs. 1 des Gesetzes;
-e) der Erlass der notwendigen Ausführungsbestimmungen.
-3 Dem Regierungsrat obliegt:
-a) die Festlegung des Arbeitgeberbeitrags der kantonalen Familienausgleichskasse gemäss Art. 25 des Gesetzes;
-b)
-die Festlegung des Beitrags der beruflichen oder zwischenberuflichen Familienausgleichskassen sowie der kantonalen
-Familienausgleichskasse an die Familienausgleichskasse für Selbständigerwerbende und Nichterwerbstätige gemäss Art. 26 Abs. 1 lit. c und
-Abs. 2 lit. c;
-c) die Behandlung von Aufsichtsbeschwerden.
+V zum Gesetz über Familien- und Sozialzulagen
 
-V. Finanzierung der Familienzulagen
-§ 21
-Bezug Arbeitgeberbeitrag
-1 Der Beitragsbezug bei den Arbeitgebern erfolgt gemäss den Bestimmungen des Gesetzes über die Alters- und Hinterlassenenversicherung
+2
+Als vorwiegend nicht erwerbstätig gilt, wer weniger als die Hälfte
+eines vollen Arbeitspensums leistet. Der Anspruch erlischt, wenn
+die anspruchsberechtigte Person das Kind länger als halbtägig in
+andere Obhut gibt.
+3
+Der Anspruch für das erste und zweite Kind kann geltend gemacht werden, solange die Voraussetzungen gemäss Art. 28 Abs.
+1 des Gesetzes erfüllt sind, auch wenn die anspruchsberechtigte
+Person noch weitere Kinder hat.
 
-(AHVG).
+Höhe der
+Erwerbsersatzleistungen
 
-2 Die vom Arbeitgeber ausgerichteten Familienzulagen können mit den Beiträgen verrechnet werden.
-3 Der Arbeitgeber hat der Familienausgleichskasse mindestens jährlich Angaben über die Art und Höhe der ausbezahlten Familienzulagen, die
-
-Anzahl der Erwerbstätigen, das Total der abgerechneten Lohnsumme sowie über die Bezügerinnen und Bezüger und die Zeit von deren
-Beschäftigung einzureichen.
-§ 22
-Abrechnung mit den anerkannten Familienausgleichskassen
-1 Die anerkannten Familienausgleichskassen entrichten die Beiträge an die Familienausgleichskasse für Selbständigerwerbende und
-
-Nichterwerbstätige gemäss Art. 26 Abs. 1 lit. c und Abs. 2 lit. c des Gesetzes für das laufende Jahr jeweils im 1. Quartal.
-2 Berechnungsgrundlage bildet die AHV-Lohnsumme, welche die Mitglieder im Kanton Schaffhausen im Vorjahr abgerechnet haben.
-
-§ 23
-Abrechnung über Familienzulagen an Selbständigerwerbende
-
-Die Familienausgleichskassen und die Abrechnungsstellen gemäss Art. 20 Abs. 1 des Gesetzes, die Familienzulagen an Selbständigerwerbende
-ausrichten, haben jährlich mit der Familienausgleichskasse für Selbständigerwerbende und Nichterwerbstätige abzurechnen. Die Abrechnung hat
-folgende Angaben zu enthalten:
-a) die Anzahl und den Betrag der gesamthaft ausbezahlten Familienzulagen;
-b) den Betrag der einbehaltenen Beiträge der Bezügerinnen und Bezüger gemäss Art. 26 Abs. 1 lit. a des Gesetzes;
-c) allfällige weitere von der Familienausgleichskasse für Selbständigerwerbende und Nichterwerbstätige benötigte Angaben.
-§ 24 2)
-Beitragsbezug bei Kanton und Gemeinden
-1 Die AHV-Ausgleichskasse erstellt die Abrechnung für die Beiträge des Kantons und der Gemeinden an die Familienausgleichskasse für
-
-Selbständigerwerbende und Nichterwerbstätige gemäss Art. 26 Abs. 2 lit. a des Gesetzes aufgrund der effektiv ausbezahlten Leistungen.
-2 Während des laufenden Jahres kann die AHV-Ausgleichskasse dem Kanton und den Gemeinden Akontozahlungen im Rahmen des Budgets in
-
-Rechnung stellen.
-
-VI. Sozialzulagen
-§ 25
-Anspruchsvoraussetzungen
-1 Als alleinerziehend gilt, wer nicht mit dem anderen Elternteil zusammenwohnt. Massgebend ist der Wohnsitz.
-2 Als vorwiegend nicht erwerbstätig gilt, wer weniger als die Hälfte eines vollen Arbeitspensums leistet. Der Anspruch erlischt, wenn die
-
-anspruchsberechtigte Person das Kind länger als halbtägig in andere Obhut gibt.
-3 Der Anspruch für das erste und zweite Kind kann geltend gemacht werden, solange die Voraussetzungen gemäss Art. 29 Abs. 1 des Gesetzes
-
-erfüllt sind, auch wenn die anspruchsberechtigte Person noch weitere Kinder hat.
-§ 26
-Höhe der Erwerbsersatzleistungen
-1 Die Festlegung der anerkannten Ausgaben, der anrechenbaren Einnahmen und des anrechenbaren Vermögens sowie die Berechnung der
-
-Erwerbsersatzleistungen erfolgen nach den Bestimmungen des Bundesgesetzes sowie des kantonalen Gesetzes über Ergänzungsleistungen zur
-AHV und IV.
-2 In Abweichung von den Bestimmungen des Bundesgesetzes über Ergänzungsleistungen zur AHV und IV werden
-
-a) die Kinder, die im gleichen Haushalt wohnen, bei der Berechnung immer mitberücksichtigt;
-b) die Kinder, die nicht im gleichen Haushalt wohnen, nie berücksichtigt;
-c) der jährliche Pauschalbetrag für die obligatorische Krankenversicherung nicht als Ausgabe anerkannt;
-d) allfällige Beiträge zur Verbilligung der Krankenkassenprämien nicht als Einnahmen angerechnet;
-e) Stipendien als Einnahmen angerechnet;
-f) Krankheits- und Behinderungskosten nicht berücksichtigt.
-3 Die Erwerbsersatzleistungen betragen höchstens 2‘000 Franken pro Monat.
-§ 27
 Auszahlung
 
-Die Auszahlung der Erwerbsersatzleistungen erfolgt monatlich.
+§ 19
+1
+Die Festlegung der anerkannten Ausgaben, der anrechenbaren
+Einnahmen und des anrechenbaren Vermögens sowie die Berechnung der Erwerbsersatzleistungen erfolgen nach den Bestimmungen des Bundesgesetzes sowie des kantonalen Gesetzes über Ergänzungsleistungen zur AHV und IV 3).
+2
+In Abweichung von den Bestimmungen des Bundesgesetzes über
+Ergänzungsleistungen zur AHV und IV werden
+a) die Kinder, die im gleichen Haushalt wohnen, bei der Berechnung mitberücksichtigt;
+b) die Kinder, die nicht im gleichen Haushalt wohnen, nicht berücksichtigt;
+c) der jährliche Pauschalbetrag für die obligatorische Krankenversicherung nicht als Ausgabe anerkannt;
+d) allfällige Beiträge zur Verbilligung der Krankenkassenprämien
+nicht als Einnahmen angerechnet;
+e) Stipendien als Einnahmen angerechnet;
+f) Krankheits- und Behinderungskosten nicht berücksichtigt.
+3
+Die Erwerbsersatzleistungen betragen höchstens 2‘000 Franken
+pro Monat (Art. 30 Abs. 1 FSG).
+§ 20
+Die Auszahlung der Erwerbsersatzleistungen erfolgt monatlich bargeldlos.
 
-§ 28
-Information und Durchführung
+VI. Schlussbestimmungen
+Anerkannte
+Familienausgleichskassen
 
-Die kantonale Familienausgleichskasse sorgt für eine angemessene Information der Bezugsberechtigten und der Bevölkerung.
+6
 
-VII. Schlussbestimmungen
-§ 29
-Anerkannte Familienausgleichskassen
+§ 21
+Die bestehenden beruflichen und zwischenberuflichen Familienausgleichskassen müssen kein neues Gesuch um Anerkennung
+einreichen. Sie gelten weiterhin als anerkannt.
 
-Die bestehenden Familienausgleichskassen müssen kein neues Gesuch um Anerkennung einreichen. Sie gelten weiterhin als anerkannt.
+Schaffhauser Rechtsbuch 1997
 
-§ 30
+836.101
+
+V zum Gesetz über Familien- und Sozialzulagen
+
+§ 22
+1
+Die bisherige Zugehörigkeit von Arbeitgebenden zu einer berufli- Unterstellung
+altem
+chen oder zwischenberuflichen Familienausgleichskasse oder zu nach
+Recht
+einer durch eine AHV-Ausgleichskasse geführten Familienausgleichskasse bleibt bestehen.
+2
+Die Arbeitgebenden können einen Wechsel der Familienausgleichskasse gemäss Art. 10 des Gesetzes vornehmen.
+§ 23
+Die Verordnung zum Gesetz über Familien- und Sozialzulagen vom Aufhebung
+bisherigen
+9. November 1999 wird aufgehoben.
+Rechts
+§ 24
+1
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-3 Sie ersetzt die gleichnamige Verordnung vom 22. August 1989.
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft.
+4)
+2
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 1989, S. 807; Rechtsbuch 1964, Nr. 169b
-1) Amtsblatt 1999, S. 1599.
-2) Fassung gemäss RRB vom 6. März 2001, in Kraft getreten am 1.
+1) SHR 836.100.
+2) SR 836.21.
+3) SR 831.30 und SHR 831.300.
+4) Amtsblatt 2008, S. 1869.
 
-Januar 2001 (Amtsblatt 2001, S. 391).
+Schaffhauser Rechtsbuch 1997
+
+1/2009
+
+7
+
+836.101
+
+8
+
+V zum Gesetz über Familien- und Sozialzulagen
+
+Schaffhauser Rechtsbuch 1997
