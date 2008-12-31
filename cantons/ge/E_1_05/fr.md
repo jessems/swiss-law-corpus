@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil et du code des obligations"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175896/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/175898/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -218,7 +218,8 @@ autres opérations relatives aux fondations ou institutions de prévoyance, tell
 3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l’institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d’un organe, de
 l’un d’entre eux ou d’une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l’intervention de l’autorité de surveillance par leur faute ou leur négligence ou qu’ils ont
 déposé une plainte ou formé un recours manifestement téméraires ou abusifs.
-4 Le recouvrement des bordereaux d’émoluments et de frais a lieu conformément aux dispositions de l’article 365 de la loi générale sur les contributions publiques.
+4 Le recouvrement des bordereaux d'émoluments et de frais a lieu conformément aux dispositions de l'article 36 de la loi relative à la perception et aux garanties des impôts des
+personnes physiques et des personnes morales, du 26 juin 2008.(45)
 Art. 12 Office de la jeunesse
 Les services compétents pour prendre les mesures de protection des mineurs sont désignés par la loi sur l’office de la jeunesse, du 28 juin 1958.
 Art. 12A(33) Service cantonal d’avance et de recouvrement des pensions alimentaires
@@ -262,7 +263,7 @@ Art. 18(9) Préposé
 Art. 19 Autorité de surveillance
 1 L’autorité de surveillance des registres est la Cour de justice.
 2 La décision du préposé est notifiée par lettre recommandée. Elle rappelle le délai de recours et l’autorité compétente.
-3 Le recours est formé par écrit et déposé au greffe dans le délai de 14 jours dès la réception de la décision. Il a un effet suspensif.
+3 Le recours est formé par écrit et déposé au greffe dans le délai de 30 jours dès la réception de la décision. Il a un effet suspensif. (47)
 Art. 20 Amende d’ordre
 1 Le préposé du registre du commerce est compétent pour infliger l’amende d’ordre dans les cas prévus à l’article 943 du code des obligations.
 2 La décision est notifiée par lettre recommandée. Elle rappelle le délai de recours et l’autorité compétente.
@@ -273,7 +274,6 @@ b) la déclaration commune des époux qui veulent, conformément à l’article 
 acquêts;
 
 Titre II Autres dispositions du droit civil
-
 Chapitre I Dispositions générales
 Art. 22(26) Actes authentiques
 1 Les actes revêtant la forme authentique sont dressés par un notaire sous réserve des alinéas 2 et 3 du présent article.
@@ -429,8 +429,8 @@ refus, fait régler par experts les moyens nécessaires pour que le nouvel ouvra
 [Art. 55, 56, 57, 58, 59, 60, 61, 62] (30)
 Art. 63 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s’écoulent sur son terrain ou sur la voie publique; il ne peut les faire verser sur le fonds de son voisin.
-Art. 63A(30) Droit public cantonal
 
+Art. 63A(30) Droit public cantonal
 Restrictions
 
 Demeurent réservées les restrictions de droit public, notamment celles résultant de la législation sur l’aménagement du territoire et la police des constructions, telles :
@@ -518,6 +518,7 @@ Le propriétaire d’une haie vive a le droit d’emprunter le fonds voisin pour
 dommage causé.
 
 Section 4(30)
+
 Art. 69(30)
 
 Section 5 Dérivation et utilisation des sources
@@ -562,7 +563,7 @@ Art. 77 Inscription au registre foncier
 Limites naturelles fluctuantes
 
 2 Lorsque les limites d’un immeuble par rapport au domaine public font l’objet de modifications en raison des effets naturels du lac ou d’un cours d’eau, le service de la mensuration
-officielle(45) peut requérir l’inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre
+officielle(46) peut requérir l’inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre
 recommandée. (26)
 Art. 78 Droit public cantonal
 Demeurent réservées les dispositions de droit public résultant notamment de la législation sur le domaine public, les eaux, les routes, la faune et la pêche.
@@ -585,7 +586,7 @@ au greffe.
 § 2 Hypothèques légales
 Art. 80 Enumération
 1 Sont au bénéfice d’une hypothèque légale au sens de l’article 836 du code civil :
-a) les impôts désignés à l’article 371 de la loi générale sur les contributions publiques, du 9 novembre 1887; (20)
+a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008; (45)
 b) les droits de timbre et d’enregistrement;
 c) les droits de succession;
 d) les créances résultant, au profit de l’Etat, des communes et des particuliers :
@@ -601,20 +602,20 @@ d) les créances résultant, au profit de l’Etat, des communes et des particul
 10° de la loi sur les frais d’abornement, en cas de révision cadastrale officielle,
 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25); (29)
 12° (44)
+
 13° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6), (42)
 14° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25), (28)
-
 15° de la loi sur la gestion des déchets, du 20 mai 1999, (31)
 16° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, (34)
 17° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24); (35)
-e) les émoluments et débours du registre foncier et du service de la mensuration officielle (45);(26)
+e) les émoluments et débours du registre foncier et du service de la mensuration officielle (46);(26)
 f) les frais résultant des travaux d’office ordonnés par le géomètre cantonal. (26)
 2 Les hypothèques prévues à l’alinéa 1, lettres a à d du présent article, prennent naissance en même temps que la créance qu’elles garantissent. Elles sont privilégiées, en concours
 avec les autres hypothèques légales de droit public et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au
 même rang que le capital.(26)
 3 Les hypothèques prévues à l’alinéa 1, lettres e et f du présent article, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, un an après la date
-d’émission de la facture définitive par le registre foncier ou le service de la mensuration officielle(45). Le chef du département chargé de la surveillance administrative du registre foncier
-et du service de la mensuration officielle(45) en requiert l’inscription au registre foncier. L’officier public, respectivement l’ingénieur géomètre officiel ayant fait l’avance des montants
+d’émission de la facture définitive par le registre foncier ou le service de la mensuration officielle(46). Le chef du département chargé de la surveillance administrative du registre foncier
+et du service de la mensuration officielle(46) en requiert l’inscription au registre foncier. L’officier public, respectivement l’ingénieur géomètre officiel ayant fait l’avance des montants
 susvisés, est subrogé aux droits et obligations de l’Etat.(26)
 4 Les hypothèques légales grèvent l’immeuble à raison duquel la créance existe. En cas de pluralité d’immeubles à raison desquels la créance existe, le gage peut être collectif, pour
 autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.(26)
@@ -645,7 +646,7 @@ Art. 85 Engagement du bétail
 1 Pour l’engagement du bétail, le canton forme un seul arrondissement (art. 885 du code civil).
 2 Le registre est tenu par l’office des poursuites.
 
-Chapitre V(26) Registre foncier et service de la mensuration officielle(45)
+Chapitre V(26) Registre foncier et service de la mensuration officielle(46)
 Section 1(8) Registre foncier
 Sous-section 1(8) Dispositions générales
 Art. 86(8) Arrondissement
@@ -680,7 +681,6 @@ foncier.(26)
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
 
 Sous-section 2(8) Introduction du feuillet fédéral
-
 Art. 92(8) Epuration des droits
 1 L’opération d’introduction du feuillet fédéral est précédée d’une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d’office :
@@ -755,10 +755,10 @@ mensuration.
 2 Il en va de même si le feuillet est surchargé de droits impossibles à exercer ou ayant perdu tout intérêt. La décision est prise sur préavis du conservateur.
 3 L’opération est effectuée conformément aux articles 92 à 93D de la présente loi.
 Art. 100 (26) Réunion parcellaire volontaire
+
 1 Les mutations consécutives à une réunion parcellaire volontaire, au sens de la loi fédérale sur l’agriculture, du 3 octobre 1951, et aux améliorations de limites, au sens de l’article 57
 de la loi fédérale sur le droit foncier rural, du 4 octobre 1991, sont inscrites au registre foncier sans suite de frais, sur la base d’un acte authentique, dressé par un ingénieur géomètre
 officiel, accompagné d’un dossier de mutation et d’une réquisition d’inscription.
-
 2 Le dossier de mutation comprend :
 a) le plan de l’état parcellaire avant l’opération;
 b) le plan du nouvel état avec description des immeubles;
@@ -782,7 +782,7 @@ Art. 103 (26) Avis aux propriétaires
 2 Toutefois, lorsqu’une réquisition d’inscription d’une mention affecte une pluralité d’immeubles appartenant à des propriétaires différents, le conservateur peut informer ces derniers par
 publication dans la Feuille d’avis officielle et par affichage au pilier public de la commune de situation des immeubles.
 
-Section 2(26) Service de la mensuration officielle (45)
+Section 2(26) Service de la mensuration officielle (46)
 Sous-section 1(26) Dispositions générales
 Art. 104 (26) Eléments de la mensuration officielle
 1 Outre les éléments énoncés à l’article 5 de l’ordonnance fédérale sur la mensuration officielle du 18 novembre 1992, la mensuration officielle genevoise comprend :
@@ -793,11 +793,11 @@ d) d’autres données de base nécessaires à la gestion du territoire.
 2 Le plan d’ensemble est un plan topographique d’échelle moyenne établi uniformément pour tout le territoire.
 3 Le plan de ville est un plan qui présente les voies de communication, les dénominations, les bâtiments publics et privés, les parcs et les places.
 4 Le plan des adresses est un plan de référence pour la nomenclature des artères et la numérotation municipale.
-Art. 105 (26) Organisation du service de la mensuration officielle(45)
-1 Le Conseil d’Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle (45).
+Art. 105 (26) Organisation du service de la mensuration officielle(46)
+1 Le Conseil d’Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle (46).
 2 Il arrête son organisation et les dispositions d’exécution relatives à ses attributions. Il en nomme le directeur ainsi que le géomètre cantonal.
-Art. 106 (26) Service de la mensuration officielle (45)
-1 Le service de la mensuration officielle (45) (ci-après : service de la mensuration (45)) est responsable de :
+Art. 106 (26) Service de la mensuration officielle (46)
+1 Le service de la mensuration officielle (46) (ci-après : service de la mensuration (46)) est responsable de :
 a) l’établissement et la mise à jour des points fixes de la mensuration officielle;
 b) l’établissement et la mise à jour de l’abornement et de la mensuration officielle, dans le cadre de la législation fédérale ou cantonale;
 c) l’établissement et la mise à jour de la banque informatique des données de base relative à la gestion du territoire;
@@ -806,9 +806,9 @@ e) l’établissement et la mise à jour du plan de ville;
 f) l’établissement et la mise à jour du plan des adresses;
 g) l’élaboration des directives techniques d’exécution;
 h) l’exécution d’autres tâches qui lui incombent en vertu de la législation fédérale ou cantonale.
-2 Le service de la mensuration (45) peut mandater des spécialistes en mensuration pour l’exécution de tout ou partie des tâches qui lui incombent.
+2 Le service de la mensuration (46) peut mandater des spécialistes en mensuration pour l’exécution de tout ou partie des tâches qui lui incombent.
 Art. 107 (26) Géomètre cantonal
-1 Le géomètre cantonal assure la direction technique du service de la mensuration (45).
+1 Le géomètre cantonal assure la direction technique du service de la mensuration (46).
 Réclamations
 
 2 Il statue sur les réclamations formulées lors des enquêtes publiques portant sur les premiers relevés et sur les renouvellements de mensuration, de même qu’en cas d’opérations
@@ -838,9 +838,9 @@ c) obligatoirement lors d’une mutation aux limites;
 d) ensuite d’une mutation de projet, au sens de l’article 129 de la présente loi.
 2 L’action civile est réservée.
 Art. 113 (26) Respect des limites cantonales et communales
+
 Les limites des biens-fonds doivent coïncider avec celles du canton et celles des communes.
 Art. 114 (26) Amélioration de limites
-
 1 Dans le cadre de l’abornement précédant un premier relevé ou un renouvellement, l’ingénieur géomètre officiel peut procéder à des améliorations de limites qui sont :
 a) les modifications de limites prévues par la législation sur les améliorations foncières et sur l’aménagement du territoire, ainsi que celles consécutives à des réunions parcellaires
 volontaires, au sens de la présente loi;
@@ -873,12 +873,12 @@ a) la révision générale des points fixes;
 b) la détermination des limites et des éléments devant figurer sur le plan du registre foncier, par une méthode simplifiée, le cas échéant sans opérations sur le terrain;
 c) la révision de l’état descriptif.
 Art. 119 (26) Mise en service technique (caractère provisoire)
-1 Dès qu’il a procédé au contrôle technique du nouveau plan du registre foncier, le service de la mensuration (45) met en service, à titre provisoire, les documents de la nouvelle
+1 Dès qu’il a procédé au contrôle technique du nouveau plan du registre foncier, le service de la mensuration (46) met en service, à titre provisoire, les documents de la nouvelle
 mensuration, lesquels font foi jusqu’à l’aboutissement de la procédure de mise en vigueur prévue aux articles 120 et suivants de la présente loi.
 2 Cette mise en service technique fait l’objet, à titre d’information, d’une publication dans la Feuille d’avis officielle, laquelle n’ouvre pas de voie de recours.
 3 La mise en service est mentionnée sur les plans, les extraits de plans et dans l’état descriptif; les anciens documents sont archivés.
 Art. 120 (26) Enquête publique
-1 Le premier relevé est soumis, par le service de la mensuration (45), à une enquête publique de 30 jours.
+1 Le premier relevé est soumis, par le service de la mensuration (46), à une enquête publique de 30 jours.
 2 Un renouvellement de la couche d’information « biens-fonds » doit également être soumis à une enquête publique de 30 jours.
 Art. 121 (26) Avis aux propriétaires
 1 L’ouverture de l’enquête publique est annoncée par publication dans la Feuille d’avis officielle. En outre, les propriétaires de biens-fonds et les titulaires de droits distincts et
@@ -910,7 +910,7 @@ Art. 125 (26) Mise en vigueur
 
 Sous-section 5(26) Foi publique
 Art. 126 (26) Mensuration informatisée
-1 Les effets de l’inscription définis aux articles 971 à 974 du code civil, s’appliquent également aux plans et extraits de plans, établis par le service de la mensuration (45) ou un ingénieur
+1 Les effets de l’inscription définis aux articles 971 à 974 du code civil, s’appliquent également aux plans et extraits de plans, établis par le service de la mensuration (46) ou un ingénieur
 géomètre officiel conformément aux articles 950, 970 du code civil et 37 de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la
 mensuration enregistrée en base de données cadastrales informatique.
 2 Le plan du registre foncier au sens de l’article 950 du code civil est établi à partir de la base de données informatique existante.
@@ -919,19 +919,19 @@ Sous-section 6(26) Mise à jour
 Art. 127 (26) Tableau de mutation
 1 Les modifications de limites de biens-fonds ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d’un dossier de
 mutation établi par un ingénieur géomètre officiel.
-2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l’enregistrement de la mutation au service de
-la mensuration(45).
 
+2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l’enregistrement de la mutation au service de
+la mensuration(46).
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu’à son dépôt au registre foncier sont arrêtés dans le règlement d’exécution de la loi et dans les directives
-techniques du service de la mensuration (45).
-4 Lorsque la matérialisation ne peut avoir lieu avant l’enregistrement de la mutation au service de la mensuration (45), l’ingénieur géomètre officiel signale le fait et procède d’office à
+techniques du service de la mensuration (46).
+4 Lorsque la matérialisation ne peut avoir lieu avant l’enregistrement de la mutation au service de la mensuration (46), l’ingénieur géomètre officiel signale le fait et procède d’office à
 cette matérialisation dès que possible.
 Art. 128 (26) Cas particuliers
 1 L’ingénieur géomètre officiel peut établir un dossier de mutation sans matérialisation préalable de l’abornement, le cas échéant sans levé préalable :
 a) si les lieux sont inaccessibles pour effectuer ces opérations et s’il n’est pas possible d’enlever ces obstacles sans causer des dégâts importants;
 b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements dont la réalisation est imminente.
 2 Lorsque les obstacles ont disparu ou que les constructions ou les équipements ont été réalisés, l’ingénieur géomètre officiel procède d’office à l’abornement et au levé.
-3 Le règlement d’exécution de la présente loi et les directives du service de la mensuration (45) précisent les conditions techniques et financières d’exécution et d’inscription au registre
+3 Le règlement d’exécution de la présente loi et les directives du service de la mensuration (46) précisent les conditions techniques et financières d’exécution et d’inscription au registre
 foncier de telles mutations.
 Art. 129 (26) Construction débordant une limite
 1 Au cas où une construction, prévue en limite de parcelles, déborde la limite de parcelles, l’ingénieur géomètre officiel peut, lorsque ce débordement est de peu d’importance, procéder
@@ -946,55 +946,55 @@ l’état des lieux de sa parcelle.
 2 En cas de refus ou si le propriétaire n’obtempère pas après une sommation du géomètre cantonal, ce dernier fait procéder d’office à la mise à jour. Les frais sont garantis par une
 hypothèque légale au sens de l’article 80 de la présente loi.
 Art. 131 (26) Rectifications
-Quiconque constate une erreur dans les documents de la mensuration officielle en informe d’office le service de la mensuration (45).
+Quiconque constate une erreur dans les documents de la mensuration officielle en informe d’office le service de la mensuration (46).
 Art. 132 (26) Limites
 1 Lorsque la rectification porte sur la limite d’un bien-fonds ou d’un droit distinct et permanent immatriculé, le géomètre cantonal ne peut y procéder sans le consentement des
 intéressés.
 2 A défaut de consentement, l’Etat est autorisé à ouvrir une action en rectification auprès du Tribunal de première instance.
 Art. 133 (26) Responsabilité
 La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l’article 130 de la présente loi se prescrit par 10 ans dès
-l’enregistrement du dossier de mutation au service de la mensuration(45).
+l’enregistrement du dossier de mutation au service de la mensuration(46).
 
 Sous-section 7(26) Extraits du catalogue des données
 Art. 134 (26) Etat descriptif et plan du registre foncier
-1 Le fichier de l’état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration (45) comme partie intégrante du registre foncier (titre final du code
+1 Le fichier de l’état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration (46) comme partie intégrante du registre foncier (titre final du code
 civil, art. 38).
 2 Les surfaces mentionnées sur l’état descriptif ont une valeur indicative liée à la précision des mesures et peuvent être modifiées d’office lors de toute nouvelle mensuration de
 l’immeuble ou lors de l’application d’une transformation mathématique.
 3 Les éléments du plan du registre foncier et du fichier des états descriptifs laissés par le droit fédéral à la compétence des cantons sont déterminés par le règlement d’exécution de la
-loi et les directives techniques du service de la mensuration(45).
+loi et les directives techniques du service de la mensuration(46).
 Art. 135 (26) Publicité
 a) consultation
 
-1 Toute personne a le droit de consulter les données et documents de la mensuration officielle au service de la mensuration (45), auprès d’un ingénieur géomètre officiel ou auprès de
+1 Toute personne a le droit de consulter les données et documents de la mensuration officielle au service de la mensuration (46), auprès d’un ingénieur géomètre officiel ou auprès de
 toute administration autorisée par le Conseil d’Etat et peut en demander des extraits.
 b) accès direct aux données par connexion informatique
 
-2 Le directeur du service de la mensuration (45) peut autoriser des personnes et établissements de droit privé, justifiant d’un intérêt, au sens de l’article 970 du code civil, à accéder
+2 Le directeur du service de la mensuration (46) peut autoriser des personnes et établissements de droit privé, justifiant d’un intérêt, au sens de l’article 970 du code civil, à accéder
 directement aux données informatisées du cadastre, dans la stricte mesure nécessaire à la satisfaction de cet intérêt.
-3 Le directeur du service de la mensuration (45) peut autoriser, en fixant des normes y relatives, l’accès direct du public aux informations de la base de données cadastrales.
+3 Le directeur du service de la mensuration (46) peut autoriser, en fixant des normes y relatives, l’accès direct du public aux informations de la base de données cadastrales.
 4 Demeurent réservées les dispositions applicables à la protection des données et au secret militaire.
 Art. 136 (26) Extraits
 1 Sont des extraits de la mensuration officielle :
 a) les copies brutes identifiées et datées de documents établis sur support papier ou équivalent;
-b) les copies du plan du registre foncier authentifiées par leur numéro d’enregistrement dans le journal du service de la mensuration (45) ou certifiées conformes par un ingénieur
+b) les copies du plan du registre foncier authentifiées par leur numéro d’enregistrement dans le journal du service de la mensuration (46) ou certifiées conformes par un ingénieur
 géomètre officiel;
 c) les copies de la base de données de la mensuration informatisée sur support informatique.
 Foi publique
 
 2 Seuls bénéficient des effets du registre foncier, au sens de l’article 973 du code civil, les extraits établis conformément aux dispositions énoncées sous alinéa 1, lettre b, ci-dessus.
 Art. 137 (26) Délégation de compétences en matière d’extraits
-1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du service de la mensuration (45) concernant la contenance et les limites des
+1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du service de la mensuration (46) concernant la contenance et les limites des
 immeubles.
 2 Les informations fournies par les communes sont dépourvues de la foi publique; cette indication doit figurer explicitement sur les documents.
-3 Le directeur du service de la mensuration (45) est l’autorité de surveillance des administrations municipales pour l’exercice de cette activité.
+3 Le directeur du service de la mensuration (46) est l’autorité de surveillance des administrations municipales pour l’exercice de cette activité.
 Art. 138 (26) Autorisation d’utilisation
-1 L’utilisation directe ou indirecte de données provenant du service de la mensuration (45) pour tous genres de publication est soumise à autorisation du directeur du service de la
-mensuration(45).
+1 L’utilisation directe ou indirecte de données provenant du service de la mensuration (46) pour tous genres de publication est soumise à autorisation du directeur du service de la
+mensuration(46).
 Rediffusion des données informatisées
 
 2 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données cadastrales, doit faire l’objet
-d’une autorisation délivrée par le directeur du service de la mensuration(45).
+d’une autorisation délivrée par le directeur du service de la mensuration(46).
 3 Le Conseil d’Etat arrête les conditions et la procédure d’obtention de l’autorisation prévue aux alinéas 1 et 2 du présent article.
 
 Sous-section 8(26) Dispositions spéciales
@@ -1003,8 +1003,8 @@ Art. 139 (26) Accès aux immeubles
 autres objets, dans la mesure nécessaire à l’exécution de leur activité.
 2 Le propriétaire, le locataire ou l’occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d’une manière notable, notamment lorsqu’il est nécessaire de
 pénétrer dans des bâtiments ou d’enlever des choses.
-3 Au besoin, à la demande du service de la mensuration (45), le procureur général requiert l’intervention de la force publique.
 
+3 Au besoin, à la demande du service de la mensuration (46), le procureur général requiert l’intervention de la force publique.
 Art. 140 (26) Respect des signes de démarcation
 1 Il est interdit d’enlever, de déplacer ou d’endommager sans droit :
 a) les piquets, marques ou signes de délimitation;
@@ -1018,9 +1018,9 @@ Titre III(26) Dispositions finales
 Chapitre I(26) Sanctions et voies de recours
 Section 1(26) Mesures administratives
 Art. 141 (26) Mesures
-Dans les limites de l’article 142 de la présente loi, le chef du département chargé de la gestion administrative du registre foncier et du service de la mensuration (45) peut ordonner les
+Dans les limites de l’article 142 de la présente loi, le chef du département chargé de la gestion administrative du registre foncier et du service de la mensuration (46) peut ordonner les
 mesures suivantes :
-a) le retrait du droit d’accès par connexion directe aux bases de données du registre foncier et du service de la mensuration (45), tel que prévu aux articles 96 et 135 de la
+a) le retrait du droit d’accès par connexion directe aux bases de données du registre foncier et du service de la mensuration (46), tel que prévu aux articles 96 et 135 de la
 présente loi;
 b) l’interdiction de faire usage de données obtenues sans autorisation.
 Art. 142 (26) Cas d’application
@@ -1028,7 +1028,7 @@ Art. 142 (26) Cas d’application
 délivrées en application de ces dispositions légales.
 2 Le chef du département concerné peut déclarer sa décision exécutoire nonobstant recours.
 Art. 143 (26) Responsabilité civile et pénale
-Le retrait du droit d’accès par connexion directe aux bases de données du registre foncier et du service de la mensuration (45), ainsi que le non-respect de l’interdiction d’usage, ne
+Le retrait du droit d’accès par connexion directe aux bases de données du registre foncier et du service de la mensuration (46), ainsi que le non-respect de l’interdiction d’usage, ne
 dégagent en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions
 commises.
 
@@ -1081,8 +1081,8 @@ du 9 octobre 1969, ne sont pas publiées.
 Chapitre III(26) Dispositions d’exécution
 Art. 154 (26) Dispositions d’exécution
 Le Conseil d’Etat édicte les dispositions d’exécution de la présente loi. Il fixe également les émoluments et taxes pour l’activité, la délivrance d’extraits ou l’utilisation de données
-informatiques des services mentionnés dans la présente loi.
 
+informatiques des services mentionnés dans la présente loi.
 Art. 155 (26) Clause abrogatoire
 La loi d’application du code civil, du 3 mai 1911, est abrogée.
 
@@ -1101,7 +1101,7 @@ L d’application du code civil et du code des obligations
 07.05.1981 01.01.1982
 
 Modifications :
-1. n. : 2/3
+1. n. : 2/3 (autre date d'entrée en vigueur)
 2. n.t. : 3/1k, 6/1d-e; a. : 16/f
 3. n. : 11A-11B; a. : 15/a, 16/b
 4. n. : 5A; n.t. : 5/3
@@ -1168,8 +1168,10 @@ a. : 6/1b, 16/1c-d
 42. n.t. : 80/1d 13°
 43. n.t. : rectification selon 216A/3a, B 1 01 (65B/2)
 44. a. : 80/1d 12°
-45. n.t. : rectification selon 7C/1, B 2 05 (77/2, 80/1e, 80/3, chap. V du titre II, section 2 du chap. V du titre II, 105 (note), 105/1, 106 (note), 106/1, 106/2, 107/1, 119/1, 120/1,
+45. n.t. : 11B/4, 80/1a
+46. n.t. : rectification selon 7C/1, B 2 05 (77/2, 80/1e, 80/3, chap. V du titre II, section 2 du chap. V du titre II, 105 (note), 105/1, 106 (note), 106/1, 106/2, 107/1, 119/1, 120/1,
 126/1, 127/2, 127/3, 127/4, 128/3, 131, 133, 134/1, 134/3, 135/1, 135/2, 135/3, 136/1b, 137/1, 137/3, 138/1, 138/2, 139/3, 141 phr. 1, 141/a, 143)
+47. n.t. : 19/3
 
 07.05.1981 01.09.1981
 17.12.1981 30.01.1982
@@ -1222,4 +1224,6 @@ a. : 6/1b, 16/1c-d
 22.03.2007 19.06.2007
 12.10.2007 12.10.2007
 13.12.2007 01.01.2008
+26.06.2008 01.01.2009
 11.11.2008 11.11.2008
+05.12.2008 01.01.2008
