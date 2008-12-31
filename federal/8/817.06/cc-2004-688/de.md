@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/688"
 title: "Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV)"
 short: "TabV"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20080401-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/688/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-688-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Tabakersatzstoffen
 817.06
 
 (Tabakverordnung, TabV)
-vom 27. Oktober 2004 (Stand am 1. April 2008)
+vom 27. Oktober 2004 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2 und 37 des Lebensmittelgesetzes
@@ -99,87 +99,73 @@ e.
 
 Tabakersatzstoff: zum Rauchen bestimmter Stoff mit Ausnahme von Tabak.
 
-2. Abschnitt: Bewilligungspflichtige und verbotene Erzeugnisse
-Art. 3
+2. Abschnitt: Tabakersatzstoffe und verbotene Erzeugnisse6
+Art. 37
 
-Bewilligungspflichtige Erzeugnisse
+Tabakersatzstoffe
 
-1 Raucherwaren mit Tabakersatzstoffen dürfen nur mit einer Bewilligung des Bun-
-
-desamts für Gesundheit (BAG) abgegeben werden.
-2 Die Bewilligung wird erteilt, wenn das Erzeugnis:
+1 Raucherwaren mit Tabakersatzstoffen:
 
 a.
 
-den Anforderungen für Tabakerzeugnisse, die zum Rauchen bestimmt sind,
-sinngemäss entspricht;
+müssen den Anforderungen für Tabakerzeugnisse, die zum Rauchen bestimmt sind, sinngemäss entsprechen;
 
 b.
 
-nicht unmittelbar oder in unerwarteter Weise die Gesundheit gefährdet; und
+dürfen nicht unmittelbar oder in unerwarteter Weise die Gesundheit gefährden; und
 
 c.
 
-keine psychotropen Wirkungen hat.
+dürfen keine psychotropen Wirkungen haben.
 
-Art. 4
+2 Dem Bundesamt für Gesundheit (BAG) muss vor dem Inverkehrbringen des Er-
 
-Bewilligungsverfahren
-
-1 Das Gesuch um Bewilligung muss beim BAG eingereicht werden.
-2 Es muss Folgendes enthalten:
-
+zeugnisses Folgendes zugestellt werden:
 a.
 
-Zusammensetzung und Verwendungszweck des Erzeugnisses;
+Angaben über Zusammensetzung und Verwendungszweck des Erzeugnisses;
 
 b.
 
-Teer-, Nikotin- und Kohlenmonoxidgehalt des Erzeugnisses;
+Angaben über Teer- und Kohlenmonoxidgehalt des Erzeugnisses;
 
 c.
+
+Nachweis, dass das Erzeugnis kein Nikotin enthält;
+
+d.
 
 Nachweis, dass das Erzeugnis nicht unmittelbar oder in unerwarteter Weise
 die Gesundheit gefährdet und keine psychotropen Wirkungen hat;
 
-d.
+e.
 
 Entwurf der Packung;
 
-e.
+f.
 
 Warenmuster.
 
-3 Das BAG kann zur genaueren Abklärung der Gefährdungen nach Absatz 2 Buch-
+Art. 48
 
-stabe c nach Absprache mit der gesuchstellenden Person und auf ihre Kosten externe
-Sachverständige beiziehen und weitere Beurteilungsgrundlagen (z. B. einen Analysebericht) verlangen.
-4 Die Bewilligung wird nur Personen mit Wohnsitz oder Geschäftsniederlassung in
-
-der Schweiz erteilt. Andere Personen müssen in der Schweiz eine Vertretung bestel-
+6
+7
+8
 
 2
 
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 6141).
+
 Tabakverordnung
 
-817.06
-
-len, die um die Bewilligung nachsuchen und die Verantwortung für die Einhaltung
-der Vorschriften übernehmen muss.
-5 Das BAG setzt mit der Bewilligung die Sachbezeichnung und die für das Erzeug-
-
-nis geeigneten Warnhinweise fest.
-6 Die Bewilligung ist auf höchstens 10 Jahre zu befristen. Sie erlischt, wenn nicht
-
-vor Ablauf der Bewilligungsfrist ein Gesuch um Erneuerung eingereicht wird.
-7 Das BAG kann die Bewilligung widerrufen, namentlich wenn auf Grund neuer
-
-wissenschaftlicher Erkenntnisse die Voraussetzungen nach Artikel 3 Absatz 2 nicht
-mehr erfüllt sind.
-8 Es veröffentlicht im Schweizerischen Handelsamtsblatt die bewilligten Erzeug-
-
-nisse.
 Art. 5
+
+817.06
 
 Verbotene Erzeugnisse
 
@@ -191,7 +177,7 @@ werden.
 Pulvers oder eines feinkörnigen Granulats oder einer Kombination dieser Formen,
 insbesondere in Portionenbeuteln oder porösen Beuteln oder in anderer Form. Ausgenommen sind Erzeugnisse, die zum Rauchen oder Kauen bestimmt sind.
 
-3. Abschnitt: Herstellung von Tabakerzeugnissen
+3. Abschnitt: Herstellung9
 Art. 6
 
 Stoffe zur Herstellung von Tabakerzeugnissen
@@ -201,21 +187,36 @@ Stoffe zur Herstellung von Tabakerzeugnissen
 Rohtabak nur die folgenden Stoffe enthalten, und zwar bis zu den angegebenen
 Massenanteilen (bezogen auf die Trockensubstanz des Endproduktes, ohne allfällige
 Umhüllungen aus tabakfremden Materialien):
-a.6 Geschmackgebende Zutaten: gesamthaft bis zu 15 Massenprozent, in
+a.10 Geschmackgebende Zutaten: gesamthaft bis zu 15 Massenprozent, in
 Schnitt- und Rollentabak bis zu 20 Massenprozent, in Wasserpfeifentabak
 bis zu 70 Massenprozent; als geschmackgebende Zutaten gelten:
 1. Aromen nach Anhang 3 Ziffer 24 der Verordnung des EDI vom
-23. November 20057 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV),
+23. November 200511 über die Kennzeichnung und Anpreisung von
+Lebensmitteln (LKV),
 2. Folia liatris; der Gesamtgehalt an Cumarin darf 0,1 Massenprozent
 nicht übersteigen,
 3. Zuckerarten, Honig und Gewürze sowie andere unschädliche Pflanzenbestandteile und deren Extrakte,
+4. Süssungsmittel nach Anhang 1 Abschnitt c Ziffer 1 der Zusatzstoffverordnung vom 23. November 200512 (ZuV) mit Ausnahme von E955
+Sucralose und E962 Aspartam-Acesulfamsalz;
+b.13 Feuchthaltemittel: gesamthaft bis zu 10 Massenprozent beziehungsweise in
+Wasserpfeifentabak bis zu 60 Massenprozent; zulässig sind Glycerin, Sorbit,
+1,2-Propylenglycol, 1,3-Butylenglycol, Triethylenglycol, Ortho-Phosphorsäure und alpha-Glycerinphosphorsäure sowie deren Natrium-, Kalium-,
+Kalzium- und Magnesiumsalze;
 
-6
-7
+9
+10
+11
+12
+13
 
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
 Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5161).
 SR 817.022.21
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
+(SR 817.022.31).
+Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
 
 3
 
@@ -223,15 +224,6 @@ SR 817.022.21
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-4.
-
-Süssungsmittel nach Anhang 1 Abschnitt c Ziffer 1 der Zusatzstoffverordnung vom 23. November 20058 (ZuV) mit Ausnahme von E955
-Sucralose und E962 Aspartam-Acesulfamsalz;
-
-b.9 Feuchthaltemittel: gesamthaft bis zu 10 Massenprozent beziehungsweise in
-Wasserpfeifentabak bis zu 60 Massenprozent; zulässig sind Glycerin, Sorbit,
-1,2-Propylenglycol, 1,3-Butylenglycol, Triethylenglycol, Ortho-Phosphorsäure und alpha-Glycerinphosphorsäure sowie deren Natrium-, Kalium-,
-Kalzium- und Magnesiumsalze;
 c.
 
 Weissbrand- und Flottbrandmittel: zulässig sind Aluminiumhydroxid, Aluminiumoxid, Aluminiumsilikate, Aluminiumsulfat, Alaun, Kieselsäure, Talkum, Magnesiumoxid, Titandioxid, Kohlen-, Essig-, Apfel-, Zitronen-,
@@ -253,7 +245,7 @@ pro Kilogramm
 bis zu 5 g pro Kilogramm
 – 2(Thiazolyl-4-)-2-benzimidazol und Ameisensäure, je bis zu 1,5 g
 pro Kilogramm,
-3.10 für Wasserpfeifentabak:
+3.14 für Wasserpfeifentabak:
 – Propionsäure bis zu 5 g pro Kilogramm;
 
 e.
@@ -263,27 +255,27 @@ Anhang 3 ZuV sowie Gelatine, Shellak, Kollodium, Ethylcellulose, Acetylcellulose
 
 2 Der Anteil der Stoffe nach Absatz 1 Buchstaben a–e darf gesamthaft in Zigaretten,
 
-Zigarren und ähnlichen Raucherwaren höchstens 25 Massenprozent, in Wasserpfei8
-9
-10
+Zigarren und ähnlichen Raucherwaren höchstens 25 Massenprozent, in Wasserpfeifentabak höchstens 80 Massenprozent und in den übrigen Tabakerzeugnissen höchstens 30 Massenprozent betragen, bezogen auf die Trockensubstanz des Enderzeugnisses; allfällige Umhüllungen aus tabakfremden Materialien werden nicht
+mitgerechnet.15
+3 Das BAG kann auf begründetes Gesuch hin weitere Stoffe zulassen. Die Bewilli-
+
+gung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
+
+14
+15
 
 4
 
-[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
-(SR 817.022.31).
-Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
 Eingefügt durch Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5161).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5161).
 
 Tabakverordnung
 
-817.06
-
-fentabak höchstens 80 Massenprozent und in den übrigen Tabakerzeugnissen höchstens 30 Massenprozent betragen, bezogen auf die Trockensubstanz des Enderzeugnisses; allfällige Umhüllungen aus tabakfremden Materialien werden nicht mitgerechnet.11
-3 Das BAG kann auf begründetes Gesuch hin weitere Stoffe zulassen. Die Bewilli-
-
-gung ist zu befristen und im Schweizerischen Handelsamtsblatt zu publizieren.
 Art. 7
+
+817.06
 
 Mattierung von Zigarren
 
@@ -293,7 +285,7 @@ zur Egalisierung und Betonung der Farbrichtung sind gestattet mit Tabakstaub und
 mit geringen Mengen Blauholzextrakt, Gelbholzextrakt, Kreuzbeerenextrakt, Lakritzensaft, Natriumhumat und Nussschalenextrakt.
 2 Zur Mattierung können zudem die nach Anhang 1 Abschnitt a der Zusatzstoffver-
 
-ordnung vom 27. März 200212 (ZuV) für Lebensmittel zugelassenen Farbstoffe
+ordnung vom 27. März 200216 (ZuV) für Lebensmittel zugelassenen Farbstoffe
 verwendet werden.
 Art. 8
 
@@ -323,7 +315,7 @@ Teer-, Nikotin- und Kohlenmonoxidgehalt der Zigaretten muss von einer
 Prüfstelle gemessen werden, welche für den Fachbereich:
 a.
 
-in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert ist;
+in der Schweiz nach den Bestimmungen der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199617 akkreditiert ist;
 
 b.
 
@@ -339,23 +331,6 @@ ist.
 
 die nicht nach Absatz 1 anerkannt ist, gilt als Nachweis, wenn glaubhaft dargelegt
 werden kann, dass:
-
-11
-12
-13
-
-Fassung gemäss Ziff. I der V vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5161).
-[AS 2002 1201, 2004 1843 3039, 2005 1065. AS 2005 6191 Art. 7]. Siehe heute die
-Zusatzstoffverordnung vom 23 Nov. 2005 (SR 817.022.31).
-SR 946.512
-
-5
-
-817.06
-
-Lebensmittelpolizei und Gebrauchsgegenstände
-
 a.
 
 die angewandten Prüf- oder Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
@@ -371,6 +346,19 @@ durchgeführt werden.
 4 Das BAG veröffentlicht im Bundesblatt und im Lebensmittelbuch ein Verzeichnis
 
 der technischen Normen, welche geeignet sind, die Anforderungen an das Messverfahren zu konkretisieren, mit Titel sowie Fundstelle oder Bezugsquelle.
+16
+17
+
+[AS 2002 1201, 2004 1843 3039, 2005 1065. AS 2005 6191 Art. 7]. Siehe heute die
+Zusatzstoffverordnung vom 23 Nov. 2005 (SR 817.022.31).
+SR 946.512
+
+5
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
 Art. 10
 
 Meldepflicht
@@ -414,23 +402,36 @@ sind.
 öffentlichung geeigneten elektronischen Form jährlich spätestens bis zum 30. September zu übermitteln.
 4 Das BAG macht die Angaben der Öffentlichkeit zugänglich.
 
+4. Abschnitt: Kennzeichnung18
+Art. 11
+
+Kennzeichnungspflicht
+
+Packungen von Tabakerzeugnissen und von Raucherwaren mit Tabakersatzstoffen
+müssen bei der Abgabe an Konsumentinnen und Konsumenten folgende Angaben
+aufweisen:19
+a.20 die Sachbezeichnung nach Artikel 2 Absatz 1 Buchstabe a der LKV21;
+18
+19
+20
+21
+
 6
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
+SR 817.022.21
 
 Tabakverordnung
 
 817.06
 
-4. Abschnitt: Kennzeichnung von Tabakerzeugnissen
-Art. 11
-
-Kennzeichnungspflicht
-
-Packungen von Tabakerzeugnissen müssen bei der Abgabe an Konsumentinnen und
-Konsumenten folgende Angaben aufweisen:
-a.14 die Sachbezeichnung nach Artikel 2 Absatz 1 Buchstabe a der LKV15;
 b.
 
-die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 196916 über die Tabakbesteuerung oder die von der
+die Firmenbezeichnung nach Artikel 16 Absatz 1 Buchstabe b des Bundesgesetzes vom 21. März 196922 über die Tabakbesteuerung oder die von der
 Oberzolldirektion zugeteilte Reversnummer;
 
 c.
@@ -449,6 +450,23 @@ bei Zigaretten: den Teer-, den Nikotin- und den Kohlenmonoxidgehalt;
 f.
 
 die allgemeinen und die ergänzenden Warnhinweise.
+
+Art. 11a23
+
+Sachbezeichnung für Raucherwaren mit Tabakersatzstoffen
+
+Packungen von Raucherwaren mit Tabakersatzstoffen müssen folgende Sachbezeichnung aufweisen:
+a.
+
+auf Deutsch: «Produkte auf pflanzlicher Basis, ohne Tabak»;
+
+b.
+
+auf Französisch: «Produits à base de plantes, sans tabac»;
+
+c.
+
+auf Italienisch: «Prodotti a base di erbe, senza tabacco».
 
 Art. 12
 
@@ -472,9 +490,8 @@ Schaden zu.».
 
 3 Die ergänzenden Warnhinweise lauten:
 
-14
-15
-16
+22
+23
 
 a.
 
@@ -509,18 +526,19 @@ h.
 
 «Wer das Rauchen aufgibt, verringert das Risiko tödlicher Herz- und Lungenerkrankungen.»;
 
-i.
-
-«Rauchen führt zu Krebs der Mundhöhle.»;
-Fassung gemäss Anhang 2 Ziff. II 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (SR 817.02).
-SR 817.022.21
 SR 641.31
+Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
 
 7
 
 817.06
 
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+i.
+
+«Rauchen führt zu Krebs der Mundhöhle.»;
 
 j.
 
@@ -555,19 +573,20 @@ müssen.
 
 folgenden Warnhinweis tragen: «Dieses Tabakerzeugnis kann Ihre Gesundheit
 schädigen und macht abhängig.».
-Art. 13
+7 Jede Packung von Raucherwaren mit Tabakersatzstoffen muss die Warnhinweise
+
+nach den Absätzen 2 und 3, ausgenommen den Warnhinweis nach Absatz 3 Buchstabe g «Rauchen macht sehr schnell abhängig.», tragen.24
+Art. 1325
 
 Ort, Form und Sprache der Angaben
 
-1 Die Angaben nach Artikel 11 müssen an gut sichtbarer Stelle und in leicht lesbarer
+1 Die Angaben nach den Artikeln 11 und 11a müssen an gut sichtbarer Stelle und in
 
-und unverwischbarer Schrift auf die Packungen aufgedruckt werden. Bei anderen
-Erzeugnissen als Zigaretten dürfen sie mit nicht entfernbaren Aufklebern angebracht
-werden.
-2 Die Angaben nach Artikel 11 Buchstaben a–d müssen in mindestens einer Amts-
+leicht lesbarer und unverwischbarer Schrift auf die Packungen aufgedruckt werden.
+Bei anderen Erzeugnissen als Zigaretten dürfen sie mit nicht entfernbaren Aufklebern angebracht werden.
+2 Die Angaben nach Artikel 11 Buchstaben a–d und 11a müssen in mindestens einer
+Amtssprache, die Angaben nach Artikel 11 Buchstaben e und f in allen Amtssprachen, in der Reihenfolge Deutsch, Französisch, Italienisch, angebracht werden.
 
-sprache, die Angaben nach Artikel 11 Buchstaben e und f in allen Amtssprachen, in
-der Reihenfolge Deutsch, Französisch, Italienisch, angebracht werden.
 Art. 14
 
 Ort und Grösse der Schadstoffangaben
@@ -576,8 +595,21 @@ Ort und Grösse der Schadstoffangaben
 
 einer Schmalseite der Zigarettenpackung aufgedruckt werden.
 2 Diese Angaben müssen mindestens 15 Prozent dieser Fläche einnehmen.
+24
+25
+
+8
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6141).
+
+Tabakverordnung
 
 Art. 15
+
+817.06
 
 Ort und Grösse der Warnhinweise
 
@@ -585,9 +617,6 @@ Ort und Grösse der Warnhinweise
 
 allgemeine Warnhinweis und der Warnhinweis nach Artikel 12 Absatz 6
 müssen angebracht werden:
-
-8
-
 a.
 
 auf der am ehesten ins Auge fallenden Breitseite der Packung; und
@@ -595,10 +624,6 @@ auf der am ehesten ins Auge fallenden Breitseite der Packung; und
 b.
 
 auf jeder im Einzelhandelsverkauf verwendeten Mehrfachverpackung, ausser auf einer durchsichtigen Hülle.
-
-Tabakverordnung
-
-817.06
 
 2 Der ergänzende Warnhinweis muss auf der anderen Breitseite angebracht werden.
 3 Der allgemeine Warnhinweis muss mindestens 35 Prozent, der ergänzende Warn-
@@ -631,13 +656,23 @@ c.
 
 optisch getrennt von den anderen Amtssprachen;
 
-d.17 umrandet mit einem schwarzen Rahmen von mindestens 3 mm und höchstens 4 mm Breite, der in keiner Weise die Lesbarkeit des Warnhinweises
+d.26 umrandet mit einem schwarzen Rahmen von mindestens 3 mm und höchstens 4 mm Breite, der in keiner Weise die Lesbarkeit des Warnhinweises
 oder sonstiger Angaben beeinträchtigt; auf Tabakerzeugnissen nach Artikel 12 Absatz 6 muss kein Rahmen angebracht werden.
 2 Das EDI kann für die Kombinationen der ergänzenden Warnhinweise mit Abbil-
 
 dungen von den Gestaltungsanforderungen bei der Schriftfarbe und der Ausrichtung
 des Wortlautes abweichen, wenn damit eine optimale Darstellung von Wortlaut und
 Abbildung erreicht werden kann.
+
+26
+
+Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
+
+9
+
+817.06
+
+Lebensmittelpolizei und Gebrauchsgegenstände
 
 5. Abschnitt: Täuschungsschutz, Werbung, Abgabe
 Art. 17
@@ -656,16 +691,7 @@ Gesundheit beziehen, sind verboten.
 
 erwecken, dass ein bestimmtes Tabakerzeugnis weniger schädlich als andere sei
 (z.B. «leicht», «ultraleicht» oder «mild»), dürfen auf der Verpackung von Tabakerzeugnissen nicht verwendet werden.
-17
-
-Fassung gemäss Ziff. I der V vom 7. März 2008 (AS 2008 1187).
-
-9
-
-817.06
 Art. 18
-
-Lebensmittelpolizei und Gebrauchsgegenstände
 
 An Jugendliche gerichtete Werbung
 
@@ -709,13 +735,19 @@ Abgabe von Zigaretten
 Zigaretten müssen vorverpackt sein und dürfen nur in Packungen von mindestens
 20 Stück an Konsumentinnen und Konsumenten abgegeben werden.
 
+10
+
+Tabakverordnung
+
+817.06
+
 6. Abschnitt: Schlussbestimmungen
 Art. 20
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Tabakverordnung vom 1. März 199518 wird aufgehoben.
-2 Die Verordnung vom 1. März 199519 über die Gebühren für die Lebensmittel-
+1 Die Tabakverordnung vom 1. März 199527 wird aufgehoben.
+2 Die Verordnung vom 1. März 199528 über die Gebühren für die Lebensmittel-
 
 kontrolle wird wie folgt geändert:
 Anhang Bst. B Ziff. 4
@@ -730,19 +762,6 @@ innen und Konsumenten abgegeben werden.
 2 Andere Tabakerzeugnisse als Zigaretten dürfen bis zum 30. April 2007 nach bis-
 
 herigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
-
-18
-19
-
-10
-
-[AS 1995 1659, 1998 148]
-[AS 1995 1759, 2002 679 Ziff. I und II, 2004 1115. AS 2005 5451 Anhang 2 Ziff. I 8]
-
-Tabakverordnung
-
-817.06
-
 3 Die ergänzenden Warnhinweise müssen mit Farbfotografien oder anderen Abbil-
 
 dungen nach Artikel 12 Absatz 5 erst ab dem Zeitpunkt kombiniert werden, der in
@@ -761,6 +780,12 @@ Art. 22
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2004 in Kraft.
+
+27
+28
+
+[AS 1995 1659, 1998 148]
+[AS 1995 1759, 2002 679 Ziff. I und II, 2004 1115. AS 2005 5451 Anhang 2 Ziff. I 8]
 
 11
 
