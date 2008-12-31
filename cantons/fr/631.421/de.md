@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.421"
 title: "Verordnung über den Abzug der Kosten bei Privatliegenschaften und der Investitionen, die dem Energiesparen und dem Umweltschutz dienen, sowie der Kosten für die Restaurationsarbeiten an unbeweglichen Kulturgütern"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/20455/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/20456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4691"
 format: "pdf"
 ---
@@ -104,11 +104,7 @@ des Hauseigentümers).
 Art. 6
 Nicht abziehbare Kosten
 Nicht abziehbar sind insbesondere die folgenden Unterhaltskosten:
-a) ein Teil der als Unterhaltskosten anerkannten Auslagen, die eine
-steuerpflichtige Person zur Instandstellung einer neuerworbenen, vom
-bisherigen Eigentümer vernachlässigten Liegenschaft kurz nach
-Anschaffung, in der Regel während der ersten fünf Jahre, aufwenden
-muss (Praxis des Bundesgerichts zum anschaffungsnahen Aufwand);
+a) …
 b) einmalige Beiträge des Grundeigentümers, wie Strassen-, Trottoir-,
 Schwellen-,
 Werkleitungsbeiträge,
@@ -132,6 +128,10 @@ Abziehbare Investitionen
 gelten Aufwendungen für Massnahmen, die zur rationellen
 Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen. In
 Frage kommen Investitionen für den Ersatz von veralteten und das
+erstmalige Anbringen von neuen Bauteilen oder Installationen in
+bestehenden Gebäuden.
+2 Massnahmen zur rationellen Energieverwendung und zur Nutzung
+erneuerbarer Energien sind insbesondere:
 
 3
 
@@ -139,10 +139,6 @@ Abzug der Kosten bei Privatliegenschaften – V
 
 631.421
 
-erstmalige Anbringen von neuen Bauteilen oder Installationen in
-bestehenden Gebäuden.
-2 Massnahmen zur rationellen Energieverwendung und zur Nutzung
-erneuerbarer Energien sind insbesondere:
 a) Massnahmen zur Verminderung der Energieverluste der Gebäudehülle,
 wie:
 1. Wärmedämmung von Böden, Wänden, Dächern und Decken gegen
@@ -161,8 +157,8 @@ Durchlauferhitzern durch zentrale Wassererwärmer;
 4. Einbau von Wärmepumpen, Wärme-Kraft-Kopplungsanlagen und
 Anlagen zur Nutzung erneuerbarer Energien. Als zu fördernde
 erneuerbare Energien gelten: Sonnenenergie, Geothermie, mit oder
-ohne Wärmepumpen nutzbare Umgebungswärme, Windenergie und
-Biomasse inkl. Holz oder Biogas; die Nutzung der Wasserkraft
+ohne Wärmepumpen nutzbare Umgebungswärme, Windenergie
+und Biomasse inkl. Holz oder Biogas; die Nutzung der Wasserkraft
 wird im Rahmen des DStG nicht gefördert;
 5. Einbau und Ersatz von Installationen, die in erster Linie der
 rationellen Energienutzung dienen, wie:
@@ -174,8 +170,17 @@ Umwälzpumpen, Ventilatoren,
 Heizkessels,
 – Messeinrichtungen zur Verbrauchserfassung und zur
 Betriebsoptimierung,
-– Installationen im Zusammenhang mit der verbrauchsabhängigen
-Heiz- und Warmwasserkostenabrechnung;
+– Installationen
+im
+Zusammenhang
+mit
+der
+verbrauchsabhängigen
+Heizund
+Warmwasserkostenabrechnung;
+6. Kaminsanierung im Zusammenhang mit dem Ersatz eines
+Wärmeerzeugers;
+7. Massnahmen zur Rückgewinnung von Wärme, z. B. bei Lüftungsund Klimaanlagen;
 
 4
 
@@ -183,9 +188,6 @@ Abzug der Kosten bei Privatliegenschaften – V
 
 631.421
 
-6. Kaminsanierung im Zusammenhang mit dem Ersatz eines
-Wärmeerzeugers;
-7. Massnahmen zur Rückgewinnung von Wärme, z. B. bei Lüftungsund Klimaanlagen;
 c) Kosten für energietechnische Analysen und Energiekonzepte;
 d) Kosten für den Ersatz von Haushaltgeräten mit grossem
 Stromverbrauch, wie Kochherden, Backöfen, Kühlschränken,
@@ -219,17 +221,15 @@ Ein Pauschalabzug kommt nicht in Betracht für folgende Liegenschaften:
 a) Liegenschaften, die Bestandteil des Geschäftsvermögens sind;
 b) Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt
 werden;
+c) nicht überbaute Liegenschaften (Lager-, Parkplätze usw.);
+d) Liegenschaften, für welche die steuerpflichtige Person einen
+Baurechtszins erhält.
+
 5
 
 631.421
 
 Abzug der Kosten bei Privatliegenschaften – V
-
-c) nicht überbaute Liegenschaften (Lager-, Parkplätze usw.);
-d) Liegenschaften, für welche die steuerpflichtige Person
-Baurechtszins erhält.
-
-einen
 
 5. ABSCHNITT
 Schlussbestimmung
