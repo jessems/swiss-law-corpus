@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.151"
 title: "Verordnung für die Gebäudewasserversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/3980/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/3984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1161"
 format: "pdf"
 ---
@@ -383,25 +383,25 @@ V Gebäudewasserversicherung
 
 § 16 1)
 1
-Gegen Entscheidungen der Gebäudeversicherung kann innert 20 Tagen
+Gegen Entscheidungen der Gebäudeversicherung kann innert 30 Tagen
 nach Zustellung Einsprache erhoben werden. Diese muss schriftlich erfolgen und einen Antrag mit kurzer Begründung enthalten. Allfällige
-Beweismittel sind beizulegen oder zu bezeichnen.
+Beweismittel sind beizulegen oder zu bezeichnen. 2)
 2
 Die Gebäudeversicherung überprüft ihren Entscheid und die Vorbringen
 in der Einsprache und erlässt einen schriftlich begründeten Entscheid.
-§ 16a 2)
+§ 16a 3)
 1
-Gegen Einspracheentscheide kann innert 20 Tagen nach Zustellung eine
+Gegen Einspracheentscheide kann innert 30 Tagen nach Zustellung eine
 Beschwerde bei der Schätzungskommission nach Baugesetz eingereicht
-werden.
+werden. 4)
 2
 Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar.
 3
 Die Schätzungskommission entscheidet als letzte kantonale Instanz.
 § 17
 Ergänzend zu den Bestimmungen dieser Verordnung gelten diejenigen
-des Bundesgesetzes über den Versicherungsvertrag 3).
-§ 17a 4)
+des Bundesgesetzes über den Versicherungsvertrag 5).
+§ 17a 6)
 
 Inkrafttreten,
 Aufhebung
@@ -412,19 +412,30 @@ Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Januar 1997 in Kraft.
 2
 Das Regulativ betreffend die Gebäudewasserversicherung vom 18.
-August 1982 5) ist aufgehoben.
+August 1982 7) ist aufgehoben.
 1
 
 1) Fassung gemäss Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
 
 (AGS 2007 S. 185).
-2) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
+2) Fassung gemäss Ziff. 36. der Verordnung über die Anpassung der kantonalen
 
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 467).
+3) Eingefügt durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
 (AGS 2007 S. 185).
-3) SR 221.229.1
-4) Aufgehoben durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
-
+4) Fassung gemäss Ziff. 36. der Verordnung über die Anpassung der kantonalen
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 467).
+5) SR 221.229.1
+6) Aufgehoben durch Verordnung vom 2. Mai 2007, in Kraft seit 1. Januar 2008
 (AGS 2007 S. 185).
-5) Nicht in der AGS publiziert.
+7) Nicht in der AGS publiziert.
 
 8
+
+V Gebäudewasserversicherung
+
+673.151
+
+9
