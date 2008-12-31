@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Loi fédérale du 6 octobre 1995 sur le service civil (LSC)"
 short: "LSC"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20080801-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.0
 
 (LSC)
-du 6 octobre 1995 (Etat le 1er août 2008)
+du 6 octobre 1995 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 18, al. 1, de la constitution1,2
@@ -1176,10 +1176,7 @@ ses qualifiés ou, au besoin, à d’autres institutions spécialisées.
 2 La procédure est gratuite. Au surplus, la loi fédérale du 20 décembre 1968 sur la
 
 procédure administrative55 est applicable.
-3 Le département nomme une commission consultative. L’organe d’exécution la
-
-consulte sur les questions importantes liées à la reconnaissance. Le Conseil fédéral
-règle la composition et l’organisation de la commission.
+3 ...56
 
 Chapitre 6
 Section 1
@@ -1201,6 +1198,7 @@ L’établissement d’affectation communique à l’organe d’exécution tous 
 53
 54
 55
+56
 
 16
 
@@ -1209,6 +1207,8 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 RS 172.021
+Abrogé par le ch. II 4 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944;
+FF 2007 6273).
 
 Service civil – LF
 
@@ -1288,7 +1288,7 @@ aux personnes:
 
 a.
 
-qui informent les personnes astreintes de leur future activité56;
+qui informent les personnes astreintes de leur future activité57;
 
 b.
 
@@ -1331,7 +1331,7 @@ Art. 52
 Dommage causé à l’établissement d’affectation
 
 La Confédération répond du dommage que la personne en service cause à l’établissement d’affectation dans l’accomplissement de ses obligations, pour autant que
-l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations57.
+l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations58.
 Art. 53
 
 Dommage causé à des tiers et droit de recours de l’établissement
@@ -1348,8 +1348,8 @@ du comportement de son personnel.
 Confédération répare le dommage selon les règles de responsabilité civile
 applicables au personnel de l’établissement d’affectation:
 
-56
 57
+58
 
 18
 
@@ -1368,11 +1368,11 @@ contre elle;
 
 b.
 
-...58
+...59
 
 3 Si l’établissement d’affectation a versé des dommages-intérêts, il peut exercer une
 
-action récursoire contre la Confédération lorsque l’art. 321e du code des obligations59, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
+action récursoire contre la Confédération lorsque l’art. 321e du code des obligations60, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
 Art. 54
 
 Dommage causé à la personne en service
@@ -1385,7 +1385,7 @@ même manière qu’il répond du dommage qu’il cause à son personnel.
 part de l’assurance militaire, elle ne peut faire valoir aucun droit envers l’établissement d’affectation ou son personnel.
 3 L’assurance militaire ne peut recourir contre l’établissement d’affectation ou son
 
-personnel en vertu de la LAM60 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
+personnel en vertu de la LAM61 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
 Art. 55
 
 Responsabilité civile de la personne en service
@@ -1411,9 +1411,9 @@ ration de ses objets personnels.
 
 notamment:
 
-58
 59
 60
+61
 
 a.
 
@@ -1449,7 +1449,7 @@ Principes régissant la responsabilité civile
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, et 51 à 53 du code des obliga-
 
-tions61 sont applicables par analogie.
+tions62 sont applicables par analogie.
 2 Si la personne en service est reconnue civilement responsable, il sera tenu compte
 
 équitablement de sa situation personnelle, de ses antécédents dans le cadre du service civil et des circonstances particulières de l’affectation.
@@ -1462,9 +1462,9 @@ Procédure
 intérêts, sur les demandes en réparation du tort moral et sur les recours.
 2 Ont la compétence de rendre des décisions au sens de l’al. 1 les directions géné-
 
-rales et les directions d’arrondissement de l’entreprise des PTT62 et des CFF ainsi
+rales et les directions d’arrondissement de l’entreprise des PTT63 et des CFF ainsi
 que le Conseil des EPF, lorsque ces instances ont qualité d’établissement d’affectation; le Département fédéral des finances est compétent dans les autres cas.
-3 ...63
+3 ...64
 
 Art. 59
 
@@ -1472,7 +1472,7 @@ Prescription, généralités
 
 1 Le droit de demander à la Confédération la réparation du dommage ou du tort
 
-moral et le droit de la Confédération de demander la64 réparation du dommage se
+moral et le droit de la Confédération de demander la65 réparation du dommage se
 prescrivent par un an à compter du jour où la personne lésée a eu connaissance du
 dommage et de l’identité de la personne responsable, et en tout cas par cinq ans à
 compter de l’acte dommageable.
@@ -1488,10 +1488,10 @@ prescrit conformément aux dispositions de responsabilité civile auxquelles l�
 2 Le droit de recours de la Confédération contre la personne en service se prescrit
 
 par un an à compter de la reconnaissance ou de la constatation judiciaire de l’obligation de réparer de la Confédération.
-61
 62
 63
 64
+65
 
 20
 
@@ -1509,13 +1509,13 @@ Art. 61
 
 Interruption et invocation de la prescription
 
-1 Les art. 135 à 138 et 142 du code des obligations65 s’appliquent par analogie à
+1 Les art. 135 à 138 et 142 du code des obligations66 s’appliquent par analogie à
 
 l’interruption et à l’invocation de la prescription.
 2 Est assimilée à une action la demande écrite en réparation d’un dommage adressée
 
 aux directions générales et aux directions d’arrondissement de l’entreprise des
-PTT66 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
+PTT67 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
 d’établissement d’affectation, et au Département fédéral des finances.
 
 Chapitre 8
@@ -1533,9 +1533,9 @@ tort, elle peut exiger de celui-ci une entrevue en présence d’un représentan
 2 Si les parties ne peuvent se mettre d’accord, la personne en service peut dénoncer
 
 l’établissement d’affectation à l’organe d’exécution. Celui-ci entend les parties sans
-délai et prend les mesures nécessaires.67
+délai et prend les mesures nécessaires.68
 Recours au Tribunal administratif fédéral
-Art. 6368
+Art. 6369
 Les décisions de première instance peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 Art. 64
 
@@ -1546,18 +1546,18 @@ Droit de recours
 protection à ce qu’elle soit annulée ou modifiée.
 1bis Le département peut aussi faire recours contre les décisions d’admission visées à
 
-l’art. 18c.69
+l’art. 18c.70
 2 Les offices cantonaux de l’emploi compétents à raison du lieu peuvent également
 
 faire recours contre les décisions de reconnaissance prises en vertu de l’art. 42 et
 contre les modifications de ces décisions, pour autant qu’ils puissent invoquer une
 violation de l’art. 6.
 
-65
 66
 67
 68
 69
+70
 
 RS 220
 Actuellement "La Poste suisse".
@@ -1574,7 +1574,7 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 
 Travail d’intérêt général
 
-Art. 6570
+Art. 6571
 
 Procédure devant le Tribunal administratif fédéral
 
@@ -1596,8 +1596,8 @@ Art. 66
 
 Délais de recours
 
-Le délai de recours devant le Tribunal administratif fédéral est de:71
-a.72 dix jours pour les recours contre les mesures disciplinaires, les convocations,
+Le délai de recours devant le Tribunal administratif fédéral est de:72
+a.73 dix jours pour les recours contre les mesures disciplinaires, les convocations,
 et les décisions d’interruption ou de prolongation des affectations;
 b.
 
@@ -1626,10 +1626,10 @@ Mesures disciplinaires
 
 L’organe d’exécution peut prononcer les mesures disciplinaires suivantes:
 
-70
-
 71
+
 72
+73
 
 22
 
@@ -1673,17 +1673,17 @@ Art. 71
 
 Procédure
 
-1 L’organe d’exécution ouvre une procédure disciplinaire d’office ou73 lorsque l’éta-
+1 L’organe d’exécution ouvre une procédure disciplinaire d’office ou74 lorsque l’éta-
 
 blissement d’affectation dénonce une violation des obligations de la personne astreinte. Il lui notifie par écrit l’ouverture de la procédure. Il peut ordonner l’interruption immédiate de l’affectation si les intérêts de l’établissement d’affectation ou les
 besoins de l’enquête l’exigent.
 2 L’organe d’exécution instruit la procédure dans les 30 jours et la clôt par une déci-
 
-sion.74
+sion.75
 
 Section 2
 
-Dispositions pénales75
+Dispositions pénales76
 
 Art. 72
 
@@ -1694,16 +1694,16 @@ Refus de servir
 accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence justifiée,
 sera puni d’une peine privative de liberté de 18 mois au plus ou d’une peine pécuniaire. Lorsque la condamnation est assortie d’une exclusion du service civil en
 vertu de l’al. 3, une peine pécuniaire ou un travail d’intérêt général n’entrent pas en
-considération.76
+considération.77
 2 Celui qui refuse d’accomplir une période de service civil extraordinaire sera puni
 
-d’une peine privative de liberté ou d’une peine pécuniaire.77
-73
+d’une peine privative de liberté ou d’une peine pécuniaire.78
 74
 75
-
 76
+
 77
+78
 
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
@@ -1733,14 +1733,14 @@ Insoumission
 1 Celui qui, sans avoir le dessein de refuser le service civil, omet de se présenter
 
 pour accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence
-justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.78
+justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.79
 2 Celui qui omet de se présenter à une période de service civil extraordinaire sera
 
-puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.79
+puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.80
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 4 Si, par la suite, la personne fautive se présente spontanément pour accomplir son
 
-service civil, le juge pourra atténuer la peine.80
+service civil, le juge pourra atténuer la peine.81
 5 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
 d’incapacité de travail, elle est libérée du service civil avant terme, et si cette incapacité de travail existait déjà au moment de l’insoumission.
@@ -1752,21 +1752,21 @@ Insoumission par négligence
 
 service à laquelle il a été convoqué, quitte son établissement d’affectation sans
 autorisation ou n’y retourne pas, ou pas à temps, après une absence justifiée, sera
-puni d’une amende.81
+puni d’une amende.82
 2 Si la personne omet par négligence de se présenter à une période de service civil
 
 extraordinaire, le juge pourra prononcer une peine pécuniaire de 90 jours-amende au
-plus.82
+plus.83
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 4 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
 d’incapacité de travail, elle a été libérée avant terme du service civil, et si cette incapacité de travail existait déjà au moment de l’insoumission par négligence.
 
-78
 79
 80
 81
 82
+83
 
 24
 
@@ -1792,10 +1792,10 @@ Inobservation d’une convocation au service civil
 1 Celui qui, sans s’être rendu coupable d’un refus de servir, d’une insoumission
 
 simple ou d’une insoumission par négligence, ne donne pas suite à une convocation
-au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.83
+au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.84
 2 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 
-Art. 7684
+Art. 7685
 
 Manquement grave aux devoirs
 
@@ -1810,7 +1810,7 @@ Art. 77
 
 Applicabilité du code pénal
 
-1 Le code pénal85 est applicable à moins que la présente loi n’en dispose autrement.
+1 Le code pénal86 est applicable à moins que la présente loi n’en dispose autrement.
 2 Est également punissable celui qui commet à l’étranger les délits énoncés aux
 
 art. 72 à 76.
@@ -1820,7 +1820,7 @@ Dispositions pénales complémentaires
 
 1 Le Conseil fédéral peut déclarer punissables de l’amende les infractions à des
 
-dispositions exécutoires de la présente loi. 86
+dispositions exécutoires de la présente loi. 87
 2 La poursuite pénale a lieu sur dénonciation de l’organe d’exécution; elle incombe
 
 aux cantons.
@@ -1839,10 +1839,10 @@ instructions générales de service pour l’exécution du service civil.
 2 L’organe d’exécution peut déléguer certaines compétences d’exécution à des tiers.
 
 Ceux-ci peuvent être dédommagés pour leur collaboration.
-83
 84
 85
 86
+87
 
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
@@ -1892,20 +1892,20 @@ l’état de santé de la personne astreinte;
 e.
 
 les procédures disciplinaires ou pénales ouvertes en vertu de la présente
-loi.87
+loi.88
 
-2 Peuvent être raccordés en ligne au système d’information:88
+2 Peuvent être raccordés en ligne au système d’information:89
 
-a.89 les services compétents du DDPS, pour la transmission de données dans le
+a.90 les services compétents du DDPS, pour la transmission de données dans le
 cadre du traitement des demandes d’admission et de l’extinction de
 l’obligation de servir dans l’armée;
 b.
 
-...90
+...91
 
 c.
 
-l’assurance militaire91, pour le traitement des événements assurés;
+l’assurance militaire92, pour le traitement des événements assurés;
 
 d.
 
@@ -1925,12 +1925,12 @@ l’organe d’exécution, pour l’accomplissement de ces tâches.
 
 muniquer que les données personnelles dont le bénéficiaire a un besoin impérieux
 pour accomplir une tâche découlant de la présente loi.
-87
-
 88
+
 89
 90
 91
+92
 
 26
 
@@ -1979,9 +1979,9 @@ la sécurité des données;
 
 g.
 
-la durée de conservation des données.92
+la durée de conservation des données.93
 
-Art. 80a93
+Art. 80a94
 
 Gestion des dossiers
 
@@ -2014,21 +2014,21 @@ f.
 des personnes qui ont été désignées pour siéger dans la commission
 d’admission.
 
-1bis Dans l’accomplissement de ses tâches, la commission d’admission traite les dossiers des personnes visées à l’al. 1, let. a, e et f. L’organe d’exécution traite les dossiers de la procédure d’admission.94
+1bis Dans l’accomplissement de ses tâches, la commission d’admission traite les dossiers des personnes visées à l’al. 1, let. a, e et f. L’organe d’exécution traite les dossiers de la procédure d’admission.95
 2 Dans ces dossiers, il peut traiter les données sensibles définies à l’art. 80, al. 1bis.
 Pour les personnes visées à l’al. 1, let. e et f, les pièces comprennent notamment le
 dossier de candidature et l’appréciation du niveau des connaissances.
 2bis La commission d’admission peut traiter les données sensibles visées à l’art. 80,
-al. 1bis, let. a et b.95
+al. 1bis, let. a et b.96
 3 Les pièces relatives à la procédure d’admission sont conservées séparément jus-
 
 qu’à l’archivage des dossiers.
-92
-
 93
 
 94
+
 95
+96
 
 Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -2054,43 +2054,42 @@ des tâches présentant un lien avec le service civil.
 5 L’organe d’exécution transmet aux Archives fédérales les pièces de la procédure
 
 d’admission concernant:
-a.96 les personnes astreintes au service civil, lorsqu’elles sont libérées de leur astreinte au service civil ou exclues du service civil;
+a.97 les personnes astreintes au service civil, lorsqu’elles sont libérées de leur astreinte au service civil ou exclues du service civil;
 b.
 
 les personnes dont la demande d’admission au service civil a été rejetée,
 lorsqu’elles sont libérées de leur obligation de servir.
 
-Section 297
+Section 298
 Dispositions transitoires relatives à la modification du 21 mars 2003
-Art. 81 et 8298
+Art. 81 et 8299
 Art. 83
 
 Personnes ayant été astreintes au travail
 
-1 ... 99
+1 ... 100
 2 Les astreintes au travail d’intérêt public prononcées avant l’entrée en vigueur de la
 
-modification du 21 mars 2003100 pour cause d’objection de conscience seront accomplies au titre du service civil selon la présente loi.
+modification du 21 mars 2003101 pour cause d’objection de conscience seront accomplies au titre du service civil selon la présente loi.
 3 Le Conseil fédéral règle la manière de procéder si la personne concernée a dépassé
 
 la limite d’âge prescrite à l’art. 11, al. 2, ou n’a pas été exclue de l’armée.
-Art. 83a101
+Art. 83a102
 
-96
-
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 97
+
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
 98
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+99
 Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-99
-Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+100 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-100 RO 2003 4843
-101 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+101 RO 2003 4843
+102 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 28
@@ -2107,13 +2106,13 @@ Art. 84
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1996102
-Art. 18, 42, 43, 79 et 80: 1er juin 1996103
-Annexe, ch. 9: 1er janvier 1997104
+Date de l’entrée en vigueur: 1er octobre 1996103
+Art. 18, 42, 43, 79 et 80: 1er juin 1996104
+Annexe, ch. 9: 1er janvier 1997105
 
-102
 103
 104
+105
 
 ACF du 8 mai 1996 (RO 1996 1465)
 ACF du 8 mai 1996 (RO 1996 1465)
@@ -2128,25 +2127,25 @@ Travail d’intérêt général
 Annexe
 
 Modification du droit en vigueur
-1. Statut des fonctionnaires du 30 juin 1927105
+1. Statut des fonctionnaires du 30 juin 1927106
 Art. 50, al. 2, let. b
 ...
 
-2. Loi fédérale d’organisation judiciaire du 16 décembre 1943106
+2. Loi fédérale d’organisation judiciaire du 16 décembre 1943107
 Art. 100, al. 1, let. d, phrase introductive et ch. 4
 ...
 
-3. Code des obligations107
+3. Code des obligations108
 Art. 336, al. 1, let. e
 ...
 Art. 336c, al. 1, let. a
 ...
 
-105
+106
 
 [RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
 2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]
-106 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+107 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
@@ -2159,7 +2158,7 @@ ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 
 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
 ch. III. RO 2006 1205 art. 131 al. 1].
-107 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+108 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
 
 30
 
@@ -2168,14 +2167,14 @@ Service civil – LF
 824.0
 
 4. Loi fédérale du 11 avril 1881 sur la poursuite pour dettes et
-la faillite108
+la faillite109
 Aux art. 57, titre marginal et al. 1, 57a, al. 1, 57b, al. 1, 57c, al. 1, 57e, titre marginal
 et al. 1, l’expression «service militaire ou de protection civile» est remplacée par
 «service militaire, service civil ou protection civile».
 Art. 92, al. 1, ch. 6
 ...
 
-5. Code pénal militaire109 du 13 juin 1927
+5. Code pénal militaire110 du 13 juin 1927
 Art. 81
 ...
 Art. 81a
@@ -2190,12 +2189,12 @@ Art. 226
 ...
 
 6. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire110
+militaire111
 Art. 16, al. 1
 ...
-108
 109
 110
+111
 
 RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 321.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
@@ -2207,7 +2206,7 @@ RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Travail d’intérêt général
 
-7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct111
+7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct112
 Art. 24, let. f
 ...
 Art. 124, al. 4
@@ -2216,12 +2215,12 @@ Art. 133, al. 3
 ...
 
 8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes112
+directs des cantons et des communes113
 Art. 7, al. 4, let. h
 ...
 
 9. Loi fédérale du 12 juin 1959 sur la taxe d’exemption du service
-militaire113
+militaire114
 Titre:
 ...
 Art. 1
@@ -2231,9 +2230,9 @@ Art. 2, al. 1, let. a et c
 Art. 4, al. 1, let. b et c, et al. 2bis
 ...
 
-111
 112
 113
+114
 
 32
 
@@ -2289,11 +2288,11 @@ Art. 47, al. 2
 ...
 
 10. Loi fédérale du 8 octobre 1971 sur le travail dans les entreprises
-de transports publics114
+de transports publics115
 Art. 14, al. 4
 ...
 
-11. Loi fédérale du 19 juin 1992 sur l’assurance militaire115
+11. Loi fédérale du 19 juin 1992 sur l’assurance militaire116
 Art. 1, al. 1, phrase introductive, ainsi que let. n, o et p
 ...
 Art. 4, al. 2
@@ -2302,8 +2301,8 @@ Art. 8, let. v
 ...
 Art. 9, al. 3
 ...
-114
 115
+116
 
 34
 
@@ -2321,7 +2320,7 @@ Art. 67, al. 2
 
 12. Loi fédérale du 25 septembre 1952 sur le régime des allocations
 pour perte de gain en faveur des personnes servant dans l’armée ou
-dans la protection civile116
+dans la protection civile117
 Titre:
 ...
 Art. 1, al. 1bis et 4
@@ -2329,22 +2328,22 @@ Art. 1, al. 1bis et 4
 Art. 9, al. 2bis
 ...
 
-13. Loi du 25 juin 1982 sur l’assurance-chômage117
+13. Loi du 25 juin 1982 sur l’assurance-chômage118
 Art. 13, al. 2, let. b
 ...
 Art. 26
 ...
 
-14. Loi fédérale du 17 juin 1994 sur la protection civile118
+14. Loi fédérale du 17 juin 1994 sur la protection civile119
 Art. 20, al. 2
 ...
 
-116
+117
 
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
 maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-117 RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-118 [RO 1994 2626, 1995 1227 annexe ch. 9. RO 2003 4187 art. 76 ch. 1]
+118 RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+119 [RO 1994 2626, 1995 1227 annexe ch. 9. RO 2003 4187 art. 76 ch. 1]
 
 35
 
