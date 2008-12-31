@@ -1,72 +1,77 @@
 ---
 jurisdiction: "NE"
 number: "822.312"
-title: "Arrêté fixant le taux des contributions des membres de la Caisse cantonale de compensation pour allocations familiales"
+title: "Arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/57784/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/57786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10937"
 format: "pdf"
 ---
 
 822.312
-2
-octobre
-1979
+28
+septembre
+2009
 
 Arrêté
-fixant le taux des contributions des membres
-de la Caisse cantonale de compensation
-pour allocations familiales
-
-Etat en
-juillet 2001
+fixant le taux de cotisation de la Caisse cantonale de
+compensation pour allocations familiales
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi cantonale sur les allocations familiales du 18 avril 19451) et ses
-modifications ultérieures;
-vu le règlement d'exécution de ladite loi du 3 septembre 19632) et ses
-modifications ultérieures;
-vu le règlement de la Caisse cantonale de compensation pour allocations
-familiales du 11 juin 19713), modifié le 21 décembre 1973;
-vu l'arrêté fixant le taux des contributions des membres de la Caisse cantonale
-de compensation pour allocations familiales, du 17 octobre 19784);
-vu les déficits enregistrés par la Caisse cantonale de compensation pour
-allocations familiales depuis 1976;
-vu l'augmentation des montants des allocations familiales et de formation
-professionnelle dès le 1er janvier 1980;
-vu le préavis du 15 juin 1979 de la commission de surveillance de la Caisse
-cantonale de compensation pour allocations familiales;
-sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
+vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre
+20072);
+vu la loi d’introduction de la loi fédérale sur les allocations familiales
+(LILAFam), du 3 septembre 20083);
+vu le règlement d’exécution de la loi d’introduction de la loi fédérale sur les
+allocations familiales (RELILAFam), du 15 décembre 20084);
+sur la proposition du conseiller d'Etat, chef du Département de l’économie,
 arrête:
 
-Article premier5) 1Le taux des contributions des membres de la Caisse
-cantonale de compensation pour allocations familiales à calculer sur les
-salaires entrant en considération est de 2%.
+Financement
+
+Article premier Le taux de cotisation au sens de l'article 23 LILAFam pour la
+Caisse cantonale de compensation pour allocations familiales est de 2.2%
+pour l'année 2009 et de 2.1% dès le 1er janvier 2010.
+
+Abrogation
+
+Art. 2 L’arrêté fixant le taux des contributions des membres de la Caisse
+cantonale de compensation pour allocations familiales, du 2 octobre 19795), est
+abrogé.
+
+Exécution
+
+Art. 3 La Caisse cantonale de compensation pour allocations familiales est
+chargée de l’application du présent arrêté.
+
+Entrée en vigueur
+et publication
+
+Art. 4
+
+1
+
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2009.
+
 2
 
-Les employeurs du secteur "agricole-viticole" déjà soumis au paiement de la
-contribution due en application de la loi fédérale du 20 juin 19526), fixant le
-régime des allocations familiales aux travailleurs agricoles et aux petits
-paysans, en sont exonérés.
-Art. 2 Le présent arrêté qui entre en vigueur le 1er janvier 1980 annule et
-remplace celui du 17 octobre 19787) sur le même objet.
-Art. 3 La Caisse cantonale de compensation pour allocations familiales est
-chargée de l'application du présent arrêté.
-RLN VII 45
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+o
+
+FO 2009 N 39
 1)
-Actuellement L du 24 mars 1997 (RSN 822.10)
+RS 836.2
 2)
-Actuellement R du 10 décembre 1997 (RSN 822.101)
+RS 836.21
 3)
-Actuellement R du 21 décembre 1988 (RSN 822.31)
+RSN 822.10
 4)
-RLN VII 143
+RSN 822.101
 5)
-Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-6)
-RS 836.1
-7)
-RLN VII 143
+RLN VII 451
 
 1
