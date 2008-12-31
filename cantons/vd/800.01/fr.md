@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/49052271-2ac3-4b6c-a795-0e97c99221d4/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/89de1a78-1bd0-4bcc-b600-b782ee31994b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "portal-html"
 ---
@@ -144,7 +144,7 @@ décrète
 - a. les problèmes généraux de santé publique ;
 - b. les projets de lois, de décrets, d'arrêtés et de règlements en matière sanitaire ;
 - c. la nomination des directeurs, des chefs de départements, des chefs de services et des chefs de divisions autonomes des établissements sanitaires cantonaux ainsi que des directeurs des instituts sanitaires cantonaux ;
-- d. la transmission de données tirées de fichiers informatiques de l'administration, lorsque cette transmission est soumise à l'autorisation du Conseil d'Etat et que ces données relèvent du secret professionnel ;
+- d. la transmission de données tirées de fichiers de l'administration, lorsque ces données relèvent du secret professionnel ;
 - e. tout autre objet concernant la santé publique, lorsque le chef du département ou cinq membres du Conseil de santé le demandent.
 
 <sup>2</sup> Après enquête, le Conseil de santé donne au chef du département son préavis relatif aux mesures disciplinaires à envisager en application de l'article 191. Le Conseil d'Etat arrête la procédure.
@@ -165,21 +165,7 @@ décrète
 
 ###### Art. 13b …[^17]
 
-###### Art. 13c Composition[^18]
-
-<sup>1</sup> Les commissions sanitaires de zone comprennent :
-
-- deux représentants de chacun des hôpitaux en soins généraux d'intérêt public de la zone, dont un médecin ;
-- un à trois représentants des établissements médico-sociaux de la zone ;
-- un médecin collaborant avec des établissements médico-sociaux de la zone et un praticien indépendant ;
-- un représentant du secteur psychiatrique ;
-- un à trois représentants, travaillant dans la zone, de l'Organisme médico-social vaudois, de la Fédération des ligues de la santé ou d'une institution ayant passé convention avec eux ;
-- un à trois préfets ;
-- quatre à six représentants des communes, soit deux par district ;
-- un représentant des caisses-maladie habitant la zone ;
-- un représentant du département et un représentant du Département de la prévoyance sociale et des assurances.
-
-<sup>2</sup> Les commissions sanitaires de zone nomment leur président et leur secrétaire.
+###### Art. 13c …[^18]
 
 ###### Art. 13d …[^19]
 
@@ -254,7 +240,7 @@ décrète
 
 <sup>5</sup> Dans le cas de l'article 15d, alinéa 4, lettre d, la Commission d'examen des plaintes compétente rend sa décision dans un délai de cinq jours si, lors du dépôt de la requête, la mesure contestée n'a pas cessé. Dans les autres cas, la Commission rend sa décision dans les trois mois qui suivent le dépôt de la requête. L'article 23e est réservé.
 
-<sup>6</sup> Les décisions prises par les Commissions d'examen des plaintes en application de l'article 15d alinéa 4 sont susceptibles d'un recours devant la Cour de droit administratif et public, conformément aux règles de la loi sur la juridiction et la procédure administratives.
+<sup>6</sup> Au surplus, la loi sur la procédure administrative est applicable aux décisions rendues par la Commission d'examen des plaintes, ainsi qu'aux recours contre dites décisions.
 
 ###### Art. 15d Commissions d'examen des plaintes des patients, missions[^29]
 
@@ -632,9 +618,9 @@ décrète
 
 ###### Art. 44 Frais des interventions[^78]
 
-<sup>1</sup> Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à des dépenses facultatives dans le domaine de la prévention. Le Conseil d'Etat fixe, de cas en cas, l'étendue et les conditions de cette participation.
+<sup>1</sup> Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à des dépenses facultatives dans le domaine de la prévention. Le département fixe, de cas en cas, l'étendue et les conditions de cette participation.
 
-<sup>2</sup> Le Conseil d'Etat peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de traitement prises en application de l'article 40, alinéa 2.
+<sup>2</sup> Le département peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de traitement prises en application de l'article 40, alinéa 2.
 
 ###### Art. 45 Santé scolaire[^79]
 
@@ -1843,7 +1829,7 @@ La lettre e fait l'objet d'un contrôle biennal.
 
 ###### Art. 164 Aide financière[^230]
 
-<sup>1</sup> L'Etat peut accorder son aide financière pour la construction, la transformation, l'agrandissement et l'exploitation d'une école privée visée par l'article 162 lorsque l'activité de cette école est reconnue d'intérêt public par le Conseil d'Etat.
+<sup>1</sup> L'Etat peut accorder son aide financière pour la construction, la transformation, l'agrandissement et l'exploitation d'une école privée visée par l'article 162 lorsque l'activité de cette école est reconnue d'intérêt public par le département.
 
 <sup>2</sup> Il peut, dans les mêmes conditions, accorder une aide similaire à une autre institution dispensant un enseignement dans le domaine de la santé.
 
