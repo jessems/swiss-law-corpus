@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20"
 title: "Loi concernant le traitement et la retraite des conseillers d’Etat et du chancelier d’Etat"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/170095/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/170096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30910"
 format: "pdf"
 ---
@@ -76,8 +76,10 @@ calculée à raison de 10% du dernier traitement annuel.
 3 L’enfant légitimé, reconnu ou adopté avant la cessation des fonctions du conseiller d’Etat, a droit à la pension d’orphelin.
 4 L’enfant orphelin de père et de mère a droit au double de la pension d’orphelin visée à l’alinéa 1.
 5 Les pensions de veuve et d’orphelin ne peuvent, au total, excéder 64% du dernier traitement annuel du conseiller d’Etat décédé.
-Art. 11 Retenue sur le traitement
-Le traitement des conseillers d’Etat et du chancelier d’Etat subit une retenue de 4,5% à titre de contribution à la constitution des pensions.
+Art. 10A(5) Traitement déterminant pour le calcul des prestations
+Le traitement déterminant pour le calcul des prestations prévues par le présent chapitre s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi.
+Art. 11(5) Retenue sur le traitement
+Le traitement des conseillers d'Etat et du chancelier d'Etat subit une retenue de 6,5% à titre de contribution à la constitution des pensions.
 Art. 12 Paiement des pensions
 Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l’ouverture du droit à la rente.
 Art. 13 Calcul des années de magistrature
@@ -87,18 +89,27 @@ pour une année entière.
 Art. 14 Chancelier d’Etat
 1 La présente loi est applicable par analogie au chancelier d’Etat et à ses survivants.
 2 Si, au moment de sa nomination, le chancelier d’Etat est membre d’une caisse de prévoyance publique de l’Etat de Genève ou des institutions qui en dépendent, le Conseil d’Etat
+
 peut, à la demande de l’intéressé, décider que ses pensions de retraite ou d’invalidité et celles de ses survivants doivent être assurées par cette caisse publique conformément à ses
 statuts, et qu’il continue à en faire partie. Dans ce cas, la présente loi ne s’applique pas.
 Art. 15 Clause abrogatoire
-
 Sont abrogées :
 a) la loi fixant le traitement des conseillers d’Etat et du chancelier d’Etat, du 17 décembre 1971;
 b) la loi accordant des pensions de retraite et d’invalidité aux conseillers d’Etat et au chancelier d’Etat ainsi que des pensions à leurs veuves et à leurs orphelins, du 27 juin 1953.
 Art. 16 Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1977.
 Art. 17 Dispositions transitoires
-Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu des
-dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963.
+1 Lorsque le droit à la pension est né avant le 1 er janvier 1977, les prestations sont fixées conformément aux dispositions en vigueur lors de la naissance de ce droit et compte tenu
+des dispositions de la loi accordant des allocations de vie chère aux retraités et pensionnés, du 30 mars 1963.
+Modification du 13 novembre 2008
+
+2 Le traitement des conseillers d'Etat et du chancelier d'Etat, en fonction au 31 décembre 2008, est fixé selon l'échelle prévue par la loi concernant le traitement et les diverses
+prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.(5)
+3 Toutefois, s'agissant du chancelier d'Etat, dans l'hypothèse où le montant de son traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant
+du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime de fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. (5)
+4 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. (5)
+5 Pour le chancelier d'Etat en fonction au 31 décembre 2008, le traitement déterminant pour le calcul des prestations et la contribution prévus au chapitre II de la présente loi restent
+fixés selon la législation en vigueur à cette date.(5)
 
 RSG
 
@@ -120,14 +131,17 @@ Entrée en vigueur
 22.04.1983
 14.09.1989
 24.01.2008
+13.11.2008
 
 01.01.1977
 01.04.1983
 11.11.1989
 01.07.2008
+01.01.2009
 
 Modifications :
 1. n.t. : 1/1-2
 2. n.t. : 5
 3. n.t. : 5
 4. n.t. : 9
+5. n. : 10A, 17/2, 17/3, 17/4, 17/5; n.t. : 11
