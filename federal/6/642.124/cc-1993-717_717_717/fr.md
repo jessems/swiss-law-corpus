@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20080101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 1er janvier 2008)
+du 10 décembre 1992 (Etat le 1er janvier 2009)
 
 Le Département fédéral des finances,
 vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990
@@ -141,8 +141,9 @@ Impôt fédéral direct. Echéance et intérêts
 
 Appendice4
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2008, les pourcentages applicables à l’intérêt moratoire (art. 3, al. 2), l’intérêt rémunératoire (art. 4, al. 3) et
-l’intérêt sur les montants à rembourser (art. 5, al. 2).
+Le tableau5 ci-dessous indique, pour l’année civile 2009, les taux applicables à
+l’intérêt moratoire (art. 3, al. 2), à l’intérêt rémunératoire (art. 4, al. 3) et à l’intérêt
+sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
 
 Intérêt moratoire et sur montants à rembourser
@@ -152,47 +153,47 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2008
-20076
-20067
-20058
-20049
-200310
-200211
-200112
-200013
-199914
-199815
-199716
-199617
+2009
+20086
+20077
+20068
+20059
+200410
+200311
+200212
+200113
+200014
+199915
+199816
+199717
 
+4,0
 4,0
 3,5
 3,5
 3,5
-3.5
-4.0
+3,5
+4,0
 4,0
 4,5
 4,0
 4,0
 5,0
 5,0
-5,0
 
 1,5
-1,0
-1.0
-1,0
-1,0
-1.5
 1,5
-2,0
+1,0
+1,0
+1,0
+1,0
 1,5
 1,5
 2,0
+1,5
+1,5
 2,0
-2,5
+2,0
 
 4
 
@@ -211,22 +212,22 @@ sur paiements préalables
 17
 
 Introduit par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 17 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4701).
+selon le ch. I de l’O du DFF du 18 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5735).
 Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement
 et auxquels on a encore souvent recours.
-Mod. du 9 nov. 2006 (RO 2006 4661).
-Mod. du 21 oct. 2005 (RO 2005 5027)
-Mod. du 2 nov. 2004 (RO 2004 4621)
-Mod. du 19 nov. 2003 (RO 2003 4287
-Mod. du 19 nov. 2002 (RO 2002 4055)
-Mod. du 28 nov. 2001 (RO 2001 3088)
-Mod. du 27 nov. 2000 (RO 2000 2862)
-Mod. du 26 nov. 1999 (RO 1999 3136)
-Mod. du 3 nov. 1998 (RO 1998 2724)
-Mod. du 8 déc. 1997 (RO 1997 3015)
-Mod. du 4 déc. 1996 (RO 1996 3430)
-Mod. du 7 déc. 1995 (RO 1995 5460)
+Modification du 17 sept. 2007 (RO 2007 4701)
+Modification du 9 nov. 2006 (RO 2006 4661)
+Modification du 21 oct. 2005 (RO 2005 5027)
+Modification du 2 nov. 2004 (RO 2004 4621)
+Modification du 19 nov. 2003 (RO 2003 4287)
+Modification du 19 nov. 2002 (RO 2002 4055)
+Modification du 28 nov. 2001 (RO 2001 3088)
+Modification du 27 nov. 2000 (RO 2000 2862)
+Modification du 26 nov. 1999 (RO 1999 3136)
+Modification du 3 nov. 1998 (RO 1998 2724)
+Modification du 8 déc. 1997 (RO 1997 3015)
+Modification du 4 déc. 1996 (RO 1996 3430)
 
 3
 
