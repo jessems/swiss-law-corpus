@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,20 +15,24 @@ sulla retribuzione e su altre condizioni contrattuali
 stipulate con i quadri superiori e gli organi direttivi
 di imprese e istituti della Confederazione
 (Ordinanza sulla retribuzione dei quadri)
-del 19 dicembre 2003 (Stato 14 novembre 2006)
+del 19 dicembre 2003 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 15 capoverso 6 della legge del 24 marzo 20001 sul personale
-federale (LPers);
+della Confederazione (LPers);
 visti gli articoli 4 capoverso 5 e 8 capoverso 3 della legge federale del
 24 marzo 19952 sullo statuto e sui compiti dell’Istituto federale della proprietà
-intellettuale;
-visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge federale del
-15 dicembre 20003 sugli agenti terapeutici;
-visti gli articoli 63 capoversi 2 e 3 della legge federale del 20 marzo 19814
-sull’assicurazione contro gli infortuni;
-visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 20055
-sull’Assicurazione svizzera contro i rischi delle esportazioni,6
+intellettuale (LIPI);
+visti gli articoli 6 capoverso 4 e 9 capoverso 2 della legge federale del
+22 giugno 20073 sull’Ispettorato federale della sicurezza nucleare (LIFSN);
+visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge del 15 dicembre 20004
+sugli agenti terapeutici (LATer);
+visto l’articolo 63 capoversi 2 e 3 della legge federale del 20 marzo 19815
+sull’assicurazione contro gli infortuni (LAINF);
+visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 20056
+sull’assicurazione contro i rischi delle esportazioni;
+visti gli articoli 9 capoverso 3 e 13 capoverso 3 della legge del 22 giugno 20077
+sulla vigilanza dei mercati finanziari,8
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -42,30 +46,34 @@ a.
 alla Posta Svizzera, alle Ferrovie federali svizzere nonché alle imprese e agli
 istituti della Confederazione soggetti alla LPers in qualità di unità amministrative decentralizzate;
 
-b.
-
-all’Istituto federale della proprietà intellettuale;
-
 RU 2004 439
 1
 RS 172.220.1
 2
 RS 172.010.31
 3
-RS 812.21
+RS 732.2
 4
-RS 832.20
+RS 812.21
 5
-RS 946.10
+RS 832.20
 6
-Frase introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione
-svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
+RS 946.10
+7
+RS 956.1
+8
+Nuovo testo giusta il n. 3 dell'all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
 
 1
 
 172.220.12
 
 Personale federale
+
+b.
+
+all’Istituto federale della proprietà intellettuale;
 
 c.
 
@@ -75,7 +83,9 @@ d.
 
 all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI);
 
-e.7 all’Assicurazione svizzera contro i rischi delle esportazioni.
+e.9 all’Assicurazione svizzera contro i rischi delle esportazioni;
+f.10 all’Ispettorato federale della sicurezza nucleare;
+g.11 all’Autorità federale di vigilanza sui mercati finanziari
 Art. 2
 
 Campo d’applicazione personale
@@ -119,7 +129,24 @@ Onorario
 direttivi superiori per lo svolgimento dei loro compiti.
 2 L’onorario può essere completato con prestazioni accessorie ai sensi dell’articolo 5.
 
+9
+10
+11
+
+2
+
+Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
+contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
+Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+
+Retribuzione dei quadri
+
 Art. 5
+
+172.220.12
 
 Prestazioni accessorie
 
@@ -128,19 +155,7 @@ aggiunta allo stipendio o all’onorario, come le indennità speciali, i contrib
 nonché le prestazioni in natura importanti e i vantaggi materiali come il diritto di
 utilizzare veicoli di servizio a scopo privato e l’assunzione o l’indennizzo indiretto
 di determinate spese.
-
-7
-
-2
-
-Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
-contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RS 946.101).
-
-Retribuzione dei quadri
-
 Art. 6
-
-172.220.12
 
 Altre condizioni contrattuali
 
@@ -189,34 +204,28 @@ Provvigioni
 
 Le provvigioni sono calcolate di regola in funzione del risultato medio conseguito
 sull’arco di almeno due anni e aumentano o diminuiscono in maniera corrispondente. Per valutarle si applicano criteri finanziari e qualitativi.
+
+3
+
+172.220.12
 Art. 9
+
+Personale federale
 
 Prestazioni alla previdenza professionale
 
 1 Per quanto concerne la previdenza professionale, viene assicurato secondo il pri-
 
 mato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
-della legge federale del 25 giugno 19828 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+della legge federale del 25 giugno 198212 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
 2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni sup-
 
 plementari di riscatto per la previdenza professionale. Se in singoli casi l’assunzione
 di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
-3 L’articolo 7 della legge federale del 17 dicembre 19939 sul libero passaggio è in
+3 L’articolo 7 della legge federale del 17 dicembre 199313 sul libero passaggio è in
 
 ogni caso applicabile.
-
-8
-9
-
-RS 831.40
-RS 831.42
-
-3
-
-172.220.12
 Art. 10
-
-Personale federale
 
 Termine di disdetta e prestazioni d’uscita
 
@@ -258,6 +267,19 @@ valuta se è necessaria l’approvazione da parte del Consiglio federale.
 
 dedicato all’attività principale e a quella accessoria supera di almeno il 10 per cento
 il tempo pieno. L’organo direttivo superiore può emanare disposizioni restrittive.
+
+12
+13
+
+4
+
+RS 831.40
+RS 831.42
+
+Retribuzione dei quadri
+
+172.220.12
+
 4 L’ammissibilità di occupazioni accessorie esercitate nello stesso ramo o in uno
 
 affine oppure che possono condurre a una relazione d’affari o a una partecipazione
@@ -271,14 +293,8 @@ Art. 12
 
 Consultazione del Consiglio federale
 
-In casi motivati, il DFF può incaricare i Dipartimenti di sottoporre per consultazione
-al Consiglio federale determinate condizioni contrattuali.
-
-4
-
-Retribuzione dei quadri
-
-172.220.12
+In casi motivati, il Dipartimento federale delle finanze (DFF) può incaricare i Dipartimenti di sottoporre per consultazione al Consiglio federale determinate condizioni
+contrattuali.
 
 Sezione 4: Rapporto e pubblicazione
 Art. 13
@@ -310,8 +326,17 @@ colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipe
 superiori dei quadri:
 a.
 
-indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200110 sul
+14
+
+indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200114 sul
 personale federale (OPers);
+RS 172.220.111.3
+
+5
+
+172.220.12
+
+Personale federale
 
 b.
 
@@ -331,17 +356,7 @@ Art. 15
 Esecuzione
 
 I Dipartimenti competenti in materia provvedono all’osservanza della presente ordinanza.
-
-10
-
-RS 172.220.111.3
-
-5
-
-172.220.12
 Art. 16
-
-Personale federale
 
 Disposizione transitoria
 

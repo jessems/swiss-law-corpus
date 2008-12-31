@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20070101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,23 @@ Verordnung
 der obersten Kader und Leitungsorgane von Unternehmen
 und Anstalten des Bundes
 (Kaderlohnverordnung)
-vom 19. Dezember 2003 (Stand am 14. November 2006)
+vom 19. Dezember 2003 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes vom
 24. März 20001 (BPG),
 die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 19952 über
 Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
+die Artikel 6 Absatz 4 und 9 Absatz 2 des Bundesgesetzes vom
+22. Juni 20073 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG),
 die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes vom
-15. Dezember 20003 (HMG),
-Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19814 über die
-Unfallversicherung (UVG),
-und die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes
-vom 16. Dezember 20055,6
+15. Dezember 20004 (HMG),
+die Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19815 über
+die Unfallversicherung (UVG),
+die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes vom
+16. Dezember 20056 und
+die Artikel 9 Absatz 3 und 13 Absatz 3 des Finanzmarktaufsichtsgesetzes vom
+22. Juni 20077,8
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -45,6 +49,31 @@ b.
 
 das Eidgenössische Institut für Geistiges Eigentum;
 
+AS 2004 439
+1
+SR 172.220.1
+2
+SR 172.010.31
+3
+SR 732.2
+4
+SR 812.21
+5
+SR 832.20
+6
+SR 946.10
+7
+SR 956.1
+8
+Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+
+1
+
+172.220.12
+
+Bundespersonal
+
 c.
 
 die Swissmedic;
@@ -53,30 +82,10 @@ d.
 
 die Schweizerische Unfallversicherungsanstalt SUVA;
 
-e. 7 die Schweizerische Exportrisikoversicherung.
-AS 2004 439
-1
-SR 172.220.1
-2
-SR 172.010.31
-3
-SR 812.21
-4
-SR 832.20
-5
-SR 946.10
-6
-Letzter Abschn. eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die
-Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
-7
-Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
-
-1
-
-172.220.12
+e.9 die Schweizerische Exportrisikoversicherung;
+f.10 das Eidgenössische Nuklearsicherheitsinspektorat;
+g.11 die Eidgenössische Finanzmarktaufsicht.
 Art. 2
-
-Bundespersonal
 
 Persönlicher Geltungsbereich
 
@@ -117,7 +126,23 @@ Honorar
 Erfüllung ihrer Aufgabe ausbezahlten Geldleistungen.
 2 Das Honorar kann mit Nebenleistungen nach Artikel 5 ergänzt werden.
 
+9
+10
+11
+
+2
+
+Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (SR 946.101).
+Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+
+Kaderlohnverordnung
+
 Art. 5
+
+172.220.12
 
 Nebenleistungen
 
@@ -130,9 +155,6 @@ Art. 6
 Weitere Vertragsbedingungen
 
 Weitere Vertragsbedingungen sind insbesondere Vereinbarungen über:
-
-2
-
 a.
 
 Art und Umfang der Vorsorgepläne und die Beteiligung des Arbeitgebers
@@ -145,10 +167,6 @@ allfällige Abgangsentschädigungen;
 c.
 
 Kündigungsfristen.
-
-Kaderlohnverordnung
-
-172.220.12
 
 3. Abschnitt:
 Grundsätze der Leistungsbemessung und der Ablieferung
@@ -184,41 +202,34 @@ Die Bonifikationen bemessen sich grundsätzlich nach dem durchschnittlichen Erfo
 während mindestens zweier Jahre und erhöhen oder vermindern sich entsprechend.
 Als Beurteilungskriterien sind sowohl finanzielle als auch qualitative Massstäbe
 anzuwenden.
+
+3
+
+172.220.12
 Art. 9
+
+Bundespersonal
 
 Leistungen an die berufliche Vorsorge
 
 1 Bei der beruflichen Vorsorge wird höchstens das Zweieinhalbfache des oberen
 
-Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 19828 über
+Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198212 über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge im Leistungsprimat
 versichert.
 2 Der Arbeitgeber übernimmt in der Regel keine Eintritts- oder zusätzlichen Ein-
 
 kaufsleistungen an die berufliche Vorsorge. Ist im Einzelfall die Übernahme von
 Leistungen notwendig, so beteiligt er sich höchstens zur Hälfte daran.
-3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 19939 ist in jedem Fall
-
+3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199313 ist in jedem Fall
 anwendbar.
+
 Art. 10
 
 Kündigungsfrist und Leistungen bei Austritt
 
 1 Die Kündigungsfrist ist längstens auf ein Jahr festzulegen.
 2 Grundsätzlich sind keine Abgangsentschädigungen vorzusehen.
-
-8
-9
-
-SR 831.40
-SR 831.42
-
-3
-
-172.220.12
-
-Bundespersonal
-
 3 Rechtfertigt sich im Ausnahmefall eine Abgangsentschädigung, so sind bei deren
 
 Bemessung die Gründe des Austritts, das Alter, die berufliche und persönliche
@@ -257,6 +268,18 @@ beurteilt, ob eine Zustimmung des Bundesrats erforderlich ist.
 chung durch die Haupt- und die Nebenbeschäftigung ein volles Arbeitspensum um
 mehr als 10 Prozent übersteigt. Das oberste Leitungsorgan kann einschränkende
 Bestimmungen erlassen.
+12
+13
+
+4
+
+SR 831.40
+SR 831.42
+
+Kaderlohnverordnung
+
+172.220.12
+
 4 Die Zulässigkeit von Nebenbeschäftigungen ist näher zu prüfen, wenn diese in
 derselben oder einer verwandten Branche ausgeübt werden oder zu einer direkten
 Geschäftsbeziehung oder Beteiligung führen können.
@@ -269,14 +292,8 @@ Art. 12
 
 Konsultation des Bundesrates
 
-Das EFD kann die Departemente in begründeten Einzelfällen beauftragen, dem
-Bundesrat bestimmte Vertragsbedingungen zur Konsultation vorzulegen.
-
-4
-
-Kaderlohnverordnung
-
-172.220.12
+Das Eidgenössische Finanzdepartement (EFD) kann die Departemente in begründeten Einzelfällen beauftragen, dem Bundesrat bestimmte Vertragsbedingungen zur
+Konsultation vorzulegen.
 
 4. Abschnitt: Berichterstattung und Veröffentlichung
 Art. 13
@@ -313,8 +330,17 @@ gelten die in die Lohnklassen 34–38 eingereihten Funktionen.
 richteten:
 a.
 
+14
+
 Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
-200110 (BPV);
+200114 (BPV);
+SR 172.220.111.3
+
+5
+
+172.220.12
+
+Bundespersonal
 
 b.
 
@@ -334,17 +360,7 @@ Art. 15
 Vollzug
 
 Die in der Sache zuständigen Departemente sorgen für die Einhaltung dieser Verordnung.
-
-10
-
-SR 172.220.111.3
-
-5
-
-172.220.12
 Art. 16
-
-Bundespersonal
 
 Übergangsbestimmung
 
