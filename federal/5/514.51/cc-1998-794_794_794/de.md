@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG)"
 short: "KMG"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20081212-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 514.51
 
 (Kriegsmaterialgesetz, KMG)
-vom 13. Dezember 1996 (Stand am 12. Dezember 2008)
+vom 13. Dezember 1996 (Stand am 1. Januar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 41 Absätze 2 und 3 sowie 64bis der Bundesverfassung1
@@ -655,7 +655,8 @@ besichtigen sowie in die einschlägigen Unterlagen Einsicht zu nehmen. Sie besch
 weitergehende Bestimmungen des Verfahrens- und Prozessrechts vorbehalten.
 2 Soweit notwendig können sie bei ihren Kontrollen die Polizeiorgane der Kantone
 
-und der Gemeinden, die Untersuchungsorgane der Zollverwaltung sowie die Bundespolizei beiziehen.
+und der Gemeinden, die Untersuchungsorgane der Eidgenössischen Zollverwaltung
+sowie den Dienst für Analyse und Prävention beiziehen.27
 3 Sie
 
 können im Rahmen der Zweckbestimmung dieses Gesetzes Personendaten
@@ -677,31 +678,39 @@ zelnen. Die Kontrolle an der Grenze obliegt den Zollorganen.
 2 Der Bundesrat entscheidet über Gesuche mit erheblicher aussen- oder sicherheits-
 
 politischer Tragweite. Im Übrigen sind für das Verfahren die Bestimmungen des
-Verwaltungsverfahrensgesetzes vom 20. Dezember 196827 massgebend.
-3 Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet
-
-sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+Verwaltungsverfahrensgesetzes vom 20. Dezember 196828 massgebend.
 27
+
+28
 
 10
 
+Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 SR 172.021
 
 Kriegsmaterialgesetz
 
-Art. 30
-
 514.51
+
+3 Das Verfahren für Beschwerden gegen Verfügungen nach diesem Gesetz richtet
+
+sich nach den allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
+Art. 30
 
 Zentralstelle
 
 1 Der Bundesrat bezeichnet eine Zentralstelle zur Bekämpfung illegaler Tätigkeiten
 
 im Zusammenhang mit Kriegsmaterial.
-2 Die Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und führt
+2 Die
 
-polizeiliche Ermittlungen durch. Soweit und solange es ihre Aufgaben erfordern, ist
-sie befugt, Personendaten, mit Einschluss von besonders schützenswerten Personendaten und von Persönlichkeitsprofile zu bearbeiten.
+Zentralstelle wirkt beim Vollzug sowie bei der Deliktsverhütung mit und
+meldet Verstösse gegen Bestimmungen dieses Gesetzes den zuständigen Strafverfolgungsbehörden. Soweit und solange es ihre Aufgaben erfordern, ist sie befugt,
+Personendaten, mit Einschluss von besonders schützenswerten Personendaten und
+von Persönlichkeitsprofilen zu bearbeiten.29
+
 Art. 31
 
 Gebühren
@@ -735,13 +744,14 @@ b.
 
 in einem Gesuch Angaben, die für die Erteilung einer Bewilligung wesentlich sind, unrichtig oder unvollständig macht oder ein von einem Dritten verfasstes Gesuch dieser Art verwendet;
 
-c.28 Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
-d.
+c.30 Kriegsmaterial nicht oder nicht richtig zur Ein-, Aus- oder Durchfuhr anmeldet;
+29
 
-28
+30
 
-an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
-
+Fassung gemäss Ziff. I 6 der V vom 12. Dez. 2008 über die Anpassung gesetzlicher
+Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für
+Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft seit
 1. Mai 2007 (SR 631.0).
 
@@ -750,6 +760,10 @@ Fassung gemäss Anhang Ziff. 5 des Zollgesetzes vom 18. März 2005, in Kraft sei
 514.51
 
 Ausrüstung
+
+d.
+
+an einen anderen als den in der Bewilligung genannten Empfänger oder Bestimmungsort Kriegsmaterial liefert, überträgt oder vermittelt;
 
 e.
 
@@ -815,12 +829,15 @@ Widerhandlungen gegen das Verbot der Antipersonenminen
 1 Mit Zuchthaus bis zu zehn Jahren oder mit Gefängnis wird bestraft, wer vorsätzlich
 
 und ohne dass er eine Ausnahme nach Artikel 8 Absatz 2 in Anspruch nehmen kann:
+a.
 
 12
 
-a.
-
 Antipersonenminen entwickelt, herstellt, vermittelt, erwirbt, jemandem überlässt, einführt, ausführt, durchführt, lagert oder anderweitig über sie verfügt;
+
+Kriegsmaterialgesetz
+
+514.51
 
 b.
 
@@ -830,10 +847,6 @@ oder
 c.
 
 eine der unter Buchstabe a bezeichneten Handlungen fördert.
-
-Kriegsmaterialgesetz
-
-514.51
 
 2 Mit der Freiheitsstrafe kann eine Busse bis zu 5 Millionen Franken verbunden
 
@@ -866,19 +879,19 @@ Art. 37
 
 Widerhandlungen in Geschäftsbetrieben
 
-Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197429 anwendbar.
-Art. 3830
+Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 197431 anwendbar.
+Art. 3832
 
 Einziehung von Kriegsmaterial
 
 Der Richter verfügt ohne Rücksicht auf die Strafbarkeit einer bestimmten Person die
 Einziehung des betreffenden Kriegsmaterials, wenn und soweit keine Gewähr für
-eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 200431 über die Teilung eingezogener Vermögenswerte dem
+eine rechtmässige weitere Verwendung geboten wird. Das eingezogene Kriegsmaterial sowie ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes vom 19. März 200433 über die Teilung eingezogener Vermögenswerte dem
 Bund.
 
-29
-30
 31
+32
+33
 
 SR 313.0
 Fassung gemäss Anhang Ziff. 3 des BG vom 19. März 2004 über die Teilung
@@ -891,12 +904,12 @@ SR 312.4
 
 Ausrüstung
 
-Art. 3932
+Art. 3934
 
 Einziehung von Vermögenswerten
 
 Eingezogene Vermögenswerte oder Ersatzforderungen verfallen unter Vorbehalt des
-Bundesgesetzes vom 19. März 200433 über die Teilung eingezogener Vermögenswerte dem Bund.
+Bundesgesetzes vom 19. März 200435 über die Teilung eingezogener Vermögenswerte dem Bund.
 Art. 40
 
 Gerichtsbarkeit und Anzeigepflicht
@@ -938,8 +951,8 @@ garantieren.
 
 a.
 
-32
-33
+34
+35
 
 14
 
@@ -987,25 +1000,25 @@ Art. 43
 Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsvorschriften.
-2 …34
+2 …36
 
 Art. 44
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. Juni 197235 über das Kriegsmaterial wird aufgehoben.
+Das Bundesgesetz vom 30. Juni 197237 über das Kriegsmaterial wird aufgehoben.
 Art. 45
 
 Änderung bisherigen Rechts
 
-Das Sprengstoffgesetz vom 25. März 197736 wird wie folgt geändert:
+Das Sprengstoffgesetz vom 25. März 197738 wird wie folgt geändert:
 Art. 9 Abs. 1
 …
 
-34
-
-35
 36
+
+37
+38
 
 Aufgehoben durch Ziff. I 2 des BG vom 22. Juni 2001 über die Straffung der
 Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und
@@ -1025,7 +1038,7 @@ Art. 46
 
 Übergangsbestimmungen
 
-1 …37
+1 …39
 2 Verträge über die Übertragung von Immaterialgütern, einschliesslich Know-how,
 
 oder der Einräumung von Rechten daran, die vor dem Inkrafttreten dieses Gesetzes
@@ -1042,10 +1055,10 @@ ausnehmen.
 3 Er regelt den Verkehr mit Schiesspulver, das für zivile Zwecke vorgesehen ist, bis
 
 entsprechende gesetzliche Bestimmungen in Kraft getreten sind.
-Datum des Inkrafttretens: 1. April 199838
+Datum des Inkrafttretens: 1. April 199840
 
-37
-38
+39
+40
 
 16
 
