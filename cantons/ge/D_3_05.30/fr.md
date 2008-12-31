@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2008 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2019 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/171292/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/171294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2008 par les
+additionnels à percevoir pour l’année 2009 par les
 communes du canton de Genève
-(ArCA-2008)
+(ArCA-2009)
 
 D 3 05.30
 
 Tableau historique
-du 23 janvier 2008
-(Entrée en vigueur : 1 er janvier 2008)
+du 18 février 2009
+(Entrée en vigueur : 1 er janvier 2009)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2008, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2009, sont
 approuvées :
 Communes
 
@@ -31,7 +31,7 @@ Taux
 
 Ville de Genève
 
-45,5(1)
+45,5
 
 Aire-la-Ville
 
@@ -39,7 +39,7 @@ Aire-la-Ville
 
 Anières
 
-34
+33
 
 Avully
 
@@ -51,7 +51,7 @@ Avusy
 
 Bardonnex
 
-41
+40
 
 Bellevue
 
@@ -63,7 +63,7 @@ Bernex
 
 Carouge
 
-39
+39(2)
 
 Cartigny
 
@@ -104,7 +104,7 @@ Confignon
 
 Corsier
 
-35(1)
+35
 
 Dardagny
 
@@ -132,11 +132,11 @@ Jussy
 
 Laconnex
 
-48
+46
 
 Lancy
 
-48
+47(1)
 
 Meinier
 
@@ -156,7 +156,7 @@ Perly-Certoux
 
 Plan-les-Ouates
 
-44
+40
 
 Pregny-Chambésy 32
 Presinge
@@ -165,7 +165,7 @@ Presinge
 
 Puplinge
 
-47
+46
 
 Russin
 
@@ -211,16 +211,19 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2008 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2009 par les communes
 du canton de Genève
 
-23.01.200859
+18.02.2009
 
-01.01.2008
+01.01.2009
 
-27.02.2008
+17.06.2009
+22.07.2009
 
-01.01.2008
+01.01.2009
+01.01.2009
 
-Modifications et arrêté ultérieur :
-1. Ville de Genève, Corsier
+Modifications et arrêtés ultérieurs :
+1. Lancy
+2. Carouge
