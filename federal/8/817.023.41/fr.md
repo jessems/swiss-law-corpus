@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20080401-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 1er avril 2008)
+du 23 novembre 2005 (Etat le 1er janvier 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -113,7 +113,7 @@ tion, l’absence de tout organisme viable, y compris les virus.
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 
 Objets destinés à entrer en contact avec le corps humain
 
@@ -184,7 +184,7 @@ fabriquées et conditionnées de manière à ce que leur stérilité soit garant
 8
 9
 
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 RS 817.023.31
 RS 813.11
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -262,7 +262,7 @@ joux piercing doivent être communiquées sur demande au consommateur.
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -469,15 +469,14 @@ Champ d’application
 1 Les dispositions de la présente section s’appliquent aux produits textiles visés à
 
 l’art. 42, al. 1, ODAlOUs.
-2 Elles ne s’appliquent pas aux vêtements de protection destinés à résister à des
-
-conditions thermiques particulières.
+2 ...25
 
 20
 21
 22
 23
 24
+25
 
 No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
 No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
@@ -486,110 +485,40 @@ Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er
 (RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
+Abrogé par le ch. I de l'O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6123).
 
 7
 
 817.023.41
-Art. 17
 
 Denrées alimentaires et divers objets usuels
 
-Définitions
-
-1 La vitesse de propagation de flamme correspond au quotient de la distance de
-
-combustion et du temps que met la flamme à se propager sur cette distance. Elle
-s’exprime en millimètres par seconde (mm/s).
-2 La durée de persistance de flamme est le temps pendant lequel un matériau conti-
-
-nue à flamber dans des conditions d’essai spécifiées, après retrait de la source
-d’allumage. Elle s’exprime en secondes.
-3 On entend par «effet éclair en surface» («surface flash») la propagation rapide
-
-d’une flamme à la surface d’un matériau sans allumage concomitant de la structure
-de base.
-4 La durée d’incandescence est le temps qui s’écoule entre l’extinction des flammes
-
-sur l’échantillon et la fin de l’incandescence. Elle s’exprime en secondes.
-Art. 18
+Art. 1726
+Art. 1827
 
 Exigences
 
-1 Les produits textiles ne doivent pas être facilement inflammables.
-2 La vitesse maximale de propagation de flamme admise pour les produits textiles
+1 Les produits textiles sont conçus de manière à ne pas présenter de risque accru du
 
-suivants est fixée comme suit:
-a.
+point de vue de l’inflammabilité et de la combustibilité.
+2 Les articles vestimentaires et les fils de confection sont conçus de manière à rendre
 
-articles vestimentaires (y compris costumes de carnaval)
+impossible toute propagation rapide d’une flamme à la surface d’un matériau sans
+allumage concomitant de la structure de base («effet éclair en surface»).
+3 L’OFSP peut, à l’annexe 8a de la présente ordonnance, désigner les normes tech-
 
-90 mm/s
-
-b.
-
-rideaux et voilages
-
-60 mm/s
-
-3 Les articles vestimentaires et les fils de confection doivent être conçus de manière
-
-à rendre impossible tout effet éclair en surface.
-4 Les vêtements de travail qui sont exposés à un risque accru d’inflammation doivent
-
-être au moins difficilement inflammables (art. 19, al. 2).
-5 Dans le cas des perruques, la durée de persistance de flamme ne doit pas être supé-
-
-rieure à 2 secondes.
-6 Pendant la durée normale d’utilisation du produit textile, les soins d’entretien ne
-
-doivent pas réduire de façon significative l’effet du traitement ignifuge.
-Art. 19
-
-Produits textiles difficilement inflammables
-
-1 Les rideaux et les voilages sont réputés «difficilement inflammables» lorsque, pour
-
-18 échantillons sur 20, la vitesse de propagation de flamme est nulle et que la durée
-de persistance de flamme n’est pas supérieure à 5 secondes. La distance endommagée ne doit pas dépasser 150 mm.
-2 Les vêtements de travail sont réputés «difficilement inflammables» lorsque:
-
-8
-
-a.
-
-la vitesse de propagation de flamme est égale à 0;
-
-b.
-
-la durée de persistance de flamme sur le vêtement à l’état neuf ne dépasse
-pas 3 secondes, et 20 secondes sur le vêtement après 25 traitements d’entretien;
-
-c.
-
-la durée d’incandescence est égale ou inférieure à 25 secondes;
-
-Objets destinés à entrer en contact avec le corps humain
-
-d.
-
-la distance endommagée n’excède pas 150 mm;
-
-e.
-
-les matériaux d’essai ne fondent pas en gouttant.
-
+niques propres à satisfaire aux exigence fixées aux al. 1 et 2. Dans la mesure du
+possible, il désigne des normes harmonisées au niveau international.
+Art. 1928
 Art. 20
-
-817.023.41
 
 Méthodes d’essai
 
 1 La résistance des produits textiles au feu au sens de l’art. 18 doit être déterminée
 
 selon les normes techniques énumérées à l’annexe 5.
-2 Les exigences visées à l’art. 18, al. 2, sont réputées remplies lorsqu’au moins cinq
-
-échantillons d’essai sur six ne dépassent pas les valeurs limites fixées.
+2 ... 29
 
 Section 6
 Substances chimiques dans les produits textiles et articles en cuir
@@ -604,7 +533,28 @@ l’annexe 6 ne doivent pas contenir de colorants azoïques pouvant libérer, pa
 2 Les amines aromatiques énumérées à l’annexe 7 doivent être déterminées confor-
 
 mément aux normes techniques énumérées à l’annexe 8.
+
+26
+27
+28
+29
+
+8
+
+Abrogé par le ch. I de l'O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6123).
+Nouvelle teneur selon le ch. I de l'O du DFI du 26 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6123).
+Abrogé par le ch. I de l'O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6123).
+Abrogé par le ch. I de l'O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6123).
+
+Objets destinés à entrer en contact avec le corps humain
+
 Art. 22
+
+817.023.41
 
 Substances interdites et substances soumises à restriction
 
@@ -624,27 +574,15 @@ la paraphénylène-diamine.
 
 2 L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par
 
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques25.
+l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques30.
 
-Section 726
+Section 731
 Cordons et cordons coulissants sur des vêtements d’enfants
 Art. 22a
 1 Les cordons et les cordons coulissants sur des vêtements destinés à des enfants
 
 jusqu’à l’âge de 14 ans doivent être conçus de telle sorte que le risque d’accrochage,
 d’étranglement ou de blessure soit le plus faible possible.
-25
-26
-
-RS 814.81
-Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
-
-9
-
-817.023.41
-
-Denrées alimentaires et divers objets usuels
-
 2 Les cordons et les cordons coulissants visés à l’al. 1 sont présumés conformes aux
 
 exigences de sécurité lorsqu’ils satisfont aux normes mentionnées à l’annexe 8a.
@@ -674,7 +612,19 @@ tant la raison sociale du fabricant ou sa marque déposée.
 
 d’allumettes à détacher, etc.) doivent être fabriqués à partir d’un matériau résistant
 afin de protéger les allumettes contre tout endommagement.
-Art. 2527
+
+30
+31
+
+RS 814.81
+Introduite par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1161).
+
+9
+
+817.023.41
+Art. 2532
+
+Denrées alimentaires et divers objets usuels
 
 Briquets
 
@@ -688,18 +638,12 @@ butane peuvent être utilisés.
 3 Les briquets doivent être pourvus d’une sécurité enfants conformément à l’al. 4.
 
 Sont exceptés les briquets rechargeables qui remplissent les conditions suivantes:
-
-27
-28
-
-10
-
 a.
 
 chaque briquet doit être accompagné d’une garantie écrite du fabricant d’une
 durée d’au moins deux ans conformément à la directive 1999/44/CE du
 25 mai 1999 du Parlement européen et du Conseil sur certains aspects de la
-vente et des garanties des biens de consommation28;
+vente et des garanties des biens de consommation33;
 
 b.
 
@@ -710,14 +654,8 @@ c.
 
 les parties non consommables, mais susceptibles de s’user ou de cesser de
 fonctionner en usage continu après la période de garantie, sont accessibles
-Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1161).
-JO L 171 du 7.7.1999, p. 12
-
-Objets destinés à entrer en contact avec le corps humain
-
-817.023.41
-
 en vue de leur remplacement ou de leur réparation dans un service aprèsvente ayant son siège en Suisse ou sur le territoire de la Communauté européenne.
+
 4 On entend par «briquet de sécurité enfants» un briquet conçu de manière à ne pas
 
 pouvoir, dans des conditions d’utilisation normales ou raisonnablement prévisibles,
@@ -741,16 +679,25 @@ qui jouent des notes de musique, clignotent ou comportent des parties mobiles, e
 
 6 Les briquets doivent satisfaire aux normes mentionnées à l’annexe 9.
 
+32
+33
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1161).
+JO L 171 du 7.7.1999, p. 12
+
+Objets destinés à entrer en contact avec le corps humain
+
 Art. 26
+
+817.023.41
 
 Articles de farces et attrapes
 
 Les articles de farces et attrapes et les objets analogues ne peuvent contenir de
 substances en quantités telles qu’elles puissent présenter un danger pour la santé. Est
-notamment interdit l’emploi de:29
-
-29
-
+notamment interdit l’emploi de:34
 a.
 
 parties métalliques;
@@ -785,15 +732,6 @@ h.
 
 esters volatils de l’acide bromacétique: bromoacétate de méthyle, bromoacétate d’éthyle, bromoacétate de propyle, bromoacétate de butyle.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-
-11
-
-817.023.41
-
-Denrées alimentaires et divers objets usuels
-
 Chapitre 4
 
 Dispositions finales
@@ -815,6 +753,9 @@ Art. 28
 Dispositions transitoires
 
 En dérogation à l’art 80, al. 7, ODAlOUs:
+
+34
+
 a.
 
 les objets contenant du nickel visés à l’art. 2, al. 3, peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit
@@ -831,41 +772,35 @@ c.
 les bougies, allumettes, briquets et articles de farces et attrapes visés aux
 art. 23 à 26 peuvent encore être importés, fabriqués, étiquetés et remis aux
 consommateurs selon l’ancien droit jusqu’au 31 décembre 2006;
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
 
+11
+
+817.023.41
 d.
-
-les couleurs de tatouage et de maquillage permanent peuvent encore être utilisées et remises aux consommateurs selon l’ancien droit jusqu’au
-31 décembre 2007.
 
 Art. 29
 
+Denrées alimentaires et divers objets usuels
+
+les couleurs de tatouage et de maquillage permanent peuvent encore être utilisées et remises aux consommateurs selon l’ancien droit jusqu’au
+31 décembre 2007.
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur la combustibilité30 est abrogée.
+L’ordonnance du 26 juin 1995 sur la combustibilité35 est abrogée.
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition transitoire de la modification du 15 novembre 200631
+Disposition transitoire de la modification du 15 novembre 200636
 Les objets visés aux art. 14, 14a et 14b peuvent encore être fabriqués et importés
 selon l’ancien droit jusqu’au 16 janvier 2007. Ils peuvent encore être remis aux
 consommateurs jusqu’au 31 mars 2008.
 
-30
-31
-
-12
-
-[RO 1995 3424, 2005 3389 ch. II 3]
-RO 2006 5121
-
-Objets destinés à entrer en contact avec le corps humain
-
-817.023.41
-
-Disposition transitoire de la modification du 7 mars 200832
+Disposition transitoire de la modification du 7 mars 200837
 1 Les vêtements d’enfants peuvent encore être fabriqués et importés selon l’ancien
 
 droit jusqu’au 31 septembre 2008. Ils peuvent encore être remis aux consommateurs
@@ -875,21 +810,24 @@ jusqu’au 31 mars 2009.
 briquets peuvent encore être remis aux consommateurs conformément à
 l’ancien droit jusqu’au 31 décembre 2008.
 
-32
+35
+36
+37
 
+12
+
+[RO 1995 3424, 2005 3389 ch. II 3]
+RO 2006 5121
 RO 2008 1161
 
-13
+Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et divers objets usuels
-
-Annexe 133
+Annexe 138
 (art. 2, al. 2)
 
 Normes techniques s’appliquant à des objets munis
-d’un revêtement qui libère du nickel34
+d’un revêtement qui libère du nickel39
 Numéro
 
 Titre
@@ -904,26 +842,26 @@ par des objets revêtus
 
 2007/C 60/02
 
-33
-34
+38
+39
 
-14
-
-Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
 fax 052 224 54 74; Internet: www.snv.ch).
 
+13
+
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et divers objets usuels
 
-Annexe 1a35
+Annexe 1a40
 (art. 5, al. 3, let. a)
 
 Liste des amines aromatiques interdites dans les couleurs
 de tatouage et les couleurs de maquillage permanent
-No CAS36
+No CAS41
 
 Numéro d’index
 
@@ -1016,8 +954,10 @@ o-anisidine
 2,6’-xylidine
 6-amino-2-éthoxynaphthalène
 
-35
-36
+40
+41
+
+14
 
 612-022-00-3
 611-006-00-3
@@ -1036,18 +976,16 @@ Anciennement annexe 1. Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov
 en vigueur depuis le 1er janv. 2007 (RO 2006 5121).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-15
-
 817.023.41
 
-Denrées alimentaires et divers objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
 Annexe 2
 (art. 5, al. 3, let. b)
 
 Liste des colorants interdits dans les couleurs de tatouage
 et les couleurs de maquillage permanent
-Nom CI37
+Nom CI42
 
 N° CAS
 
@@ -1152,15 +1090,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-37
-
-16
+42
 
 CI = Colour Index.
 
+15
+
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et divers objets usuels
 
 Nom CI
 
@@ -1180,17 +1118,17 @@ Solvent Yellow 3
 11020
 11160
 
-17
+16
 
 817.023.41
 
-Denrées alimentaires et divers objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
 Annexe 3
 (art. 10, 11, al. 3, et 12, al. 1)
 
 Normes techniques s’appliquant aux lentilles
-de contact cosmétiques afocales38
+de contact cosmétiques afocales43
 N° de référence
 
 Titre
@@ -1204,22 +1142,23 @@ médicaux
 
 SN EN 980:2003
 
-38
-
-18
+43
 
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
 fax 052 224 54 74, Internet: www.snv.ch).
 
-Objets destinés à entrer en contact avec le corps humain
+17
 
 817.023.41
+
+Denrées alimentaires et divers objets usuels
+
 Annexe 4
 (art. 15)
 
 Normes techniques s’appliquant aux objets usuels destinés
-aux nourrissons et aux enfants en bas âge39
+aux nourrissons et aux enfants en bas âge44
 Numéro
 
 Titre
@@ -1252,7 +1191,9 @@ SN EN 12586:1999
 avec rectificatif AC:2002
 SN EN 14350-1:2004
 
-39
+44
+
+18
 
 2004/C 100/04
 2004/C 100/04
@@ -1263,17 +1204,14 @@ Ces normes peuvent être commandées auprès du Centre suisse d’information po
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
 fax 052 224 54 74, Internet: www.snv.ch).
 
-19
+Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et divers objets usuels
-
-Annexe 540
+Annexe 545
 (art. 20, al. 1)
 
 Normes techniques pour la détermination de la résistance
-des produites textiles au feu41
+des produites textiles au feu46
 Numéro
 
 Titre
@@ -1294,10 +1232,8 @@ pour déterminer le comportement au feu des étoffes pour vêtements
 
 SN EN 1103:2005
 
-40
-41
-
-20
+45
+46
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
@@ -1305,9 +1241,11 @@ Ces normes peuvent être commandées auprès du Centre suisse d’information po
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54,
 fax: 052 224 54 74, Internet: www.snv.ch).
 
+19
+
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et divers objets usuels
 
 Annexe 6
 (art. 21, al. 1)
@@ -1317,6 +1255,9 @@ des colorants azoïques visés à l’art. 21, al. 1
 Ne peuvent contenir aucun des colorants azoïques visés à l’art. 21, al. 1, les textiles
 et les articles en cuir susceptibles d’entrer en contact direct et prolongé avec le corps
 humain, tels que:
+
+20
+
 a.
 
 vêtements, lingerie de lit, sacs de couchage, serviettes de toilette, postiches,
@@ -1335,11 +1276,9 @@ d.
 
 fils et tissus destinés à être remis aux consommateurs.
 
-21
-
 817.023.41
 
-Denrées alimentaires et divers objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
 Annexe 7
 (art. 21, al. 1)
@@ -1518,18 +1457,19 @@ o-anisidine
 
 200-453-6
 
-22
-
 612-137-00-9
 
-Objets destinés à entrer en contact avec le corps humain
+21
 
 817.023.41
+
+Denrées alimentaires et divers objets usuels
+
 Annexe 8
 (art. 21, al. 2)
 
 Normes techniques s’appliquant à la détermination
-des amines aromatiques42
+des amines aromatiques47
 Numéro
 
 Titre
@@ -1551,7 +1491,9 @@ accessibles par l’extraction des fibres
 EN 14362-2:2003
 avec rectificatif AC:2005
 
-42
+47
+
+22
 
 Réf. JOCE
 
@@ -1563,16 +1505,13 @@ Ces normes peuvent être commandées auprès du Centre suisse d’information po
 les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél. 052 224 54 54,
 fax 052 224 54 74, Internet: www.snv.ch).
 
-23
+Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et divers objets usuels
-
-Annexe 8a43
+Annexe 8a48
 (art. 22a, al. 2)
 
-Autres normes techniques pour les textiles44
+Autres normes techniques pour les textiles49
 Numéro
 
 Titre
@@ -1586,23 +1525,24 @@ cordons coulissants – Spécifications
 
 2006/C 171/04
 
-43
-44
+48
+49
 
-24
-
-Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
 fax 052 224 54 74; Internet: www.snv.ch).
 
-Objets destinés à entrer en contact avec le corps humain
+23
 
 817.023.41
-Annexe 945
+
+Denrées alimentaires et divers objets usuels
+
+Annexe 950
 (art. 25, al. 6)
 
-Normes techniques s’appliquant aux briquets46
+Normes techniques s’appliquant aux briquets51
 Numéro
 
 Titre
@@ -1619,18 +1559,12 @@ Exigences de sécurité et méthodes d’essai
 2006/C 171/04
 2006/L 198/41
 
-45
-46
+50
+51
 
-Nouvelle teneur selon le ch. II al. 3 de l'O du DFI du 7 mars 2008 (RO 2008 1161).
+24
+
+Nouvelle teneur selon le ch. II al. 3 de l’O du DFI du 7 mars 2008 (RO 2008 1161).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (tél. 052 224 54 54,
 fax 052 224 54 74; Internet: www.snv.ch).
-
-25
-
-817.023.41
-
-26
-
-Denrées alimentaires et divers objets usuels

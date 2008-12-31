@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20080401-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ contatto con le mucose, la pelle e i capelli nonché
 sulle candele, sui fiammiferi, sugli accendini e sugli articoli
 per scherzi
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano)1
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 38–40, 41 capoverso 2, 42 capoversi 2 e 3, 43
@@ -51,7 +51,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° 
 2
 RS 817.02
 3
-Nuova espr. giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -108,7 +108,7 @@ di organismi vitali, compresi i virus.
 
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 
 Oggetti che vengono a contatto con il corpo umano
 
@@ -180,7 +180,7 @@ contaminazione microbica.11
 10
 11
 
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 RS 817.023.31
 RS 813.11
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -264,7 +264,7 @@ permanente e raccomandarne l’applicazione.
 
 4
 
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 
 Oggetti che vengono a contatto con il corpo umano
 
@@ -403,7 +403,7 @@ di disodecile (DIDP21) e ftalato di diottile (DNOP22).
 
 6
 
-Nuova espr. giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161). Di detta modifica é stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
@@ -462,31 +462,37 @@ Campo d’applicazione
 1 La presente sezione si applica ai materiali tessili di cui all’articolo 42 capoverso 1
 
 ODerr.
-2 Gli indumenti protettivi esposti a condizioni termiche particolari non sono discipli-
+2 ...25
 
-nati nella presente sezione.
-Art. 17
+Art. 1726
+Art. 1827
 
-Definizioni
+Requisiti
 
-1 La velocità di propagazione della fiamma corrisponde al quoziente tra la distanza
+1 I materiali tessili devono essere confezionati in modo tale da non presentare un
 
-percorsa dalla fiamma e il tempo impiegato dalla fiamma a propagarsi su tale distanza. Essa è espressa in millimetri al secondo (mm/s).
-2 La durata di persistenza della fiamma è il tempo durante il quale un materiale
-
-combustibile continua ad ardere, in condizioni specifiche, dopo il ritiro della fonte
-d’accensione. È misurata in secondi.
+pericolo eccessivo sotto il profilo dell’infiammabilità e della combustibilità.
 
 23
 
 24
 
+25
+26
+27
+
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121). Vedi anche la disp. trans. della modifica del 15 nov. 2006 alla fine del
 presente testo.
 Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121). Vedi anche la disp. trans. della modifica del 15 nov. 2006 alla fine del
 presente testo.
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6123).
 
 7
 
@@ -494,79 +500,16 @@ presente testo.
 
 Derrate alimentari e oggetti d'uso
 
-3 Per «surface flash» s’intende la propagazione rapida della fiamma sulla superficie
+2 Gli indumenti e i filati per la fabbricazione di indumenti devono essere confezio-
 
-di un materiale senza che, in quel momento, la struttura fondamentale di
-quest’ultimo bruci.
-4 La durata d’incandescenza residuale è il tempo, misurato in secondi, durante il
+nati in modo tale da impedire che la fiamma si propaghi rapidamente sulla superficie
+del tessuto senza che nel contempo bruci la struttura fondamentale di quest’ultimo
+(«surface flash»).
+3 L’UFSP stabilisce, nell’allegato 8a della presente ordinanza, norme tecniche atte a
 
-quale l’incandescenza persiste dopo la scomparsa della fiamma sul materiale di
-prova.
-Art. 18
-
-Requisiti
-
-1 I materiali tessili non devono essere facilmente infiammabili.
-2 Per i materiali tessili indicati appresso valgono i seguenti valori massimi di veloci-
-
-tà di propagazione della fiamma:
-a.
-
-per gli indumenti (inclusi i vestiti di carnevale):
-
-90 mm/s;
-
-b.
-
-per le tende e tappezzerie:
-
-60 mm/s;
-
-3 Gli indumenti e i filati per la fabbricazione di indumenti devono essere confeziona-
-
-ti in modo tale da escludere un «surface flash».
-4 Gli indumenti di lavoro esposti a un elevato pericolo di combustione devono essere
-
-perlomeno difficilmente infiammabili (art. 19 cpv. 2).
-5 Nel caso di parrucche la durata di persistenza della fiamma non deve superare i
-
-2 secondi.
-6 Durante il consueto periodo di utilizzazione, l’efficacia del trattamento anti incen-
-
-dio dei materiali tessili non deve essere pregiudicata in maniera significativa dai
-lavaggi e dalle cure di manutenzione.
-Art. 19
-
-Materiali tessili difficilmente infiammabili
-
-1 Le tende e le tappezzerie sono reputate «difficilmente infiammabili» quando la
-
-velocità di propagazione della fiamma è uguale a 0 e per 18 campioni su 20 la durata
-di persistenza della fiamma non supera i 5 secondi. La superficie rovinata non deve
-superare i 150 mm.
-2 Gli indumenti da lavoro sono reputati «difficilmente infiammabili» quando:
-
-a.
-
-la velocità di propagazione della fiamma è uguale a 0;
-
-b.
-
-la durata di persistenza della fiamma sull’indumento nuovo non supera i
-3 secondi e dopo 25 lavaggi non supera i 20 secondi;
-
-c.
-
-la durata d’incandescenza residuale non supera i 25 secondi;
-
-d.
-
-la superficie rovinata non supera i 150 mm;
-
-e.
-
-i materiali di prova non fondono e non colano.
-
+concretizzare i requisiti di cui ai capoversi 1 e 2. Per quanto possibile, designa
+norme armonizzate a livello internazionale.
+Art. 1928
 Art. 20
 
 Test
@@ -574,15 +517,7 @@ Test
 1 Per determinare il comportamento al fuoco di tessili ai sensi dell’articolo 18 si
 
 devono applicare le norme tecniche stabilite nell’allegato 5.
-8
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
-
-2 I requisiti di cui all’articolo 18 capoverso 2 sono soddisfatti se in almeno cinque
-
-prove su sei i valori limite ivi elencati non sono superati.
+2 ... 29
 
 Sezione 6:
 Sostanze chimiche in materiali tessili e in prodotti di pelletteria
@@ -618,10 +553,26 @@ para-ferilendiamina.
 2
 
 L’ammissibilità dell’impiego di altre sostanze, in particolare di sostanze a effetto
-ignifugo, è retta dall’ordinanza del 18 maggio 200525 sulla riduzione dei rischi
+ignifugo, è retta dall’ordinanza del 18 maggio 200530 sulla riduzione dei rischi
 inerenti ai prodotti chimici.
 
-Sezione 7:26 Cordoncini e lacci nell’abbigliamento per bambini
+28
+29
+30
+
+8
+
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+Abgrogato dal n. I dell’O del DFI del 26 nov. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6123).
+RS 814.81
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
+
+Sezione 7:31 Cordoncini e lacci nell’abbigliamento per bambini
 Art. 22a
 1 I cordoncini e i lacci nei vestiti per bambini fino all’età di 14 anni devono essere
 
@@ -630,18 +581,6 @@ ridotto al minimo.
 2 Si presume che i cordoncini e i lacci di cui al capoverso 1 siano conformi ai requi-
 
 siti di sicurezza se soddisfano le norme secondo l’allegato 8a.
-
-25
-26
-
-RS 814.81
-Introdotta dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
-
-9
-
-817.023.41
-
-Derrate alimentari e oggetti d'uso
 
 Capitolo 3: Candele, fiammiferi, accendini e articoli per scherzi
 Art. 23
@@ -665,7 +604,7 @@ recanti la ditta del fabbricante o la sua marca depositata.
 3 L’imballaggio posto a diretto contatto con i fiammiferi (scatola, bustine di fiammi-
 
 feri da staccare, ecc.) dev’essere di materiale resistente e tale da garantire un’adeguata protezione dei fiammiferi.
-Art. 2527
+Art. 2532
 
 Accendini
 
@@ -680,19 +619,24 @@ butano.
 3 Gli accendini devono essere provvisti di un dispositivo di sicurezza a prova di
 
 bambino secondo il capoverso 4. Sono eccettuati gli accendini ricaricabili che soddisfano le seguenti condizioni:
-
-27
-28
-
-10
-
 a.
+
+31
+32
 
 all’accendino si applica una garanzia del fabbricante valida almeno due anni
 secondo la direttiva 1999/44/CE del Parlamento europeo e del Consiglio del
-25 maggio 199928 su taluni aspetti della vendita e delle garanzie dei beni di
-consumo;
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 
+9
+
+817.023.41
+
+Derrate alimentari e oggetti d'uso
+
+25 maggio 199933 su taluni aspetti della vendita e delle garanzie dei beni di
+consumo;
 b.
 
 l’accendino è concepito in modo tale da assicurare una durata di vita di
@@ -706,20 +650,13 @@ scadenza del periodo di garanzia devono poter essere sostituite o riparate
 presso un centro servizi post-vendita autorizzato o specializzato con sede in
 Svizzera o nell’Unione europea.
 
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
-GU L 171 del 7.7.1999, pag. 12
-
-Oggetti che vengono a contatto con il corpo umano
-
-817.023.41
-
 4 Per accendino munito di un dispositivo di sicurezza a prova di bambino si intende
 
 un accendino che, in condizioni di utilizzazione abituali o ragionevolmente prevedibili, non può essere azionato da bambini di età inferiore ai 51 mesi a causa della
 forza necessaria per azionarlo o delle sue caratteristiche costruttive o del sistema di
 protezione del meccanismo d’ignizione ovvero della complessità o della sequenza
 delle operazioni necessarie per l’accensione.
-5 Gli accendini che assomigliano a oggetti in grado di attirare l'attenzione dei bam-
+5 Gli accendini che assomigliano a oggetti in grado di attirare l’attenzione dei bam-
 
 bini (accendini fantasia) non possono essere fabbricati, importati o consegnati. Si
 tratta in particolare di accendini che:
@@ -742,6 +679,11 @@ Articoli per scherzi
 Gli articoli per scherzi e gli oggetti destinati a scopi simili non devono contenere
 sostanze in quantità tali da risultare pericolose per la salute. Sono segnatamente
 vietate:
+
+33
+
+10
+
 a.
 
 le parti metalliche;
@@ -766,6 +708,11 @@ la benzidina e suoi derivati;
 f.
 
 la o-nitrobenzaldeide;
+GU L 171 del 7.7.1999, pag. 12
+
+Oggetti che vengono a contatto con il corpo umano
+
+817.023.41
 
 g.
 
@@ -785,12 +732,7 @@ Adeguamento degli allegati
 
 della scienza e della tecnica nonché al diritto dei più importanti partner commerciali
 della Svizzera.
-11
-
-817.023.41
 2
-
-Derrate alimentari e oggetti d'uso
 
 Per quanto possibile, l’UFSP designa norme armonizzate a livello internazionale.
 
@@ -824,52 +766,52 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199529 sulla combustibilità dei materiali tessili è abrogata.
+L’ordinanza del 26 giugno 199534 sulla combustibilità dei materiali tessili è abrogata.
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizione transitora della modifica del 15 novembre 200630
+34
+
+[RU 1995 3424, 2005 3389 II 3]
+
+11
+
+817.023.41
+
+Derrate alimentari e oggetti d'uso
+
+Disposizione transitora della modifica del 15 novembre 200635
 Gli oggetti di cui agli articoli 14, 14a e 14b possono essere fabbricati e importati
 secondo il diritto anteriore fino al 16 gennaio 2007. Essi possono essere consegnati
 ai consumatori ancora fino al 31 marzo 2008.
 
-Disposizioni transitorie della modifica del 7 marzo 200831
+Disposizioni transitorie della modifica del 7 marzo 200836
 1 L’abbigliamento per bambini può ancora essere fabbricato e importato secondo il
 
 diritto anteriore sino al 31 settembre 2008. Può ancora essere consegnato ai consumatori sino al 31 marzo 2009.
+2 Gli accendini possono ancora essere consegnati ai consumatori secondo il diritto
 
-29
-30
-31
+anteriore sino al 31 dicembre 2008.
+
+35
+36
 
 12
 
-[RU 1995 3424, 2005 3389 II 3]
 RU 2006 5121
 RU 2008 1161
 
 Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-2 Gli accendini possono ancora essere consegnati ai consumatori secondo il diritto
-
-anteriore sino al 31 dicembre 2008.
-
-13
-
-817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 132
+Allegato 137
 (art. 2 cpv. 2)
 
 Norme tecniche applicabili agli oggetti rivestiti
-che rilasciano nichel33
+che rilasciano nichel38
 Numero
 
 Titolo
@@ -886,27 +828,27 @@ del nichel da prodotti rivestiti
 
 2007/C 60/02
 
-32
-33
+37
+38
 
-14
-
-Introdotto dal n. II cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
 54, fax: 052 224 54 74; www.snv.ch).
 
+13
+
 817.023.41
 
-Oggetti che vengono a contatto con il corpo umano
+Derrate alimentari e oggetti d'uso
 
-Allegato 1a34
+Allegato 1a39
 (art. 5 cpv. 3 lett. a)
 
 Elenco delle ammine aromatiche che non devono essere
 contenute nei colori per tatuaggi e nei colori per
 trucco permanente
-Numero CAS35
+Numero CAS40
 
 Numero d’indice
 
@@ -993,8 +935,10 @@ o-anisidina
 87-62-7
 293733-21-8
 
-34
-35
+39
+40
+
+14
 
 612-022-00-3
 611-006-00-3
@@ -1022,18 +966,16 @@ Originario all. 1. Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006
 1° gen. 2007 (RU 2006 5121).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-15
-
 817.023.41
 
-Derrate alimentari e oggetti d'uso
+Oggetti che vengono a contatto con il corpo umano
 
 Allegato 2
 (art. 5 cpv. 3 lett. b)
 
 Elenco dei coloranti che non possono essere contenuti nei colori
 per tatuaggi e per trucco permanente
-Nome CI36
+Nome CI41
 
 Numero CAS
 
@@ -1141,15 +1083,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-36
-
-16
+41
 
 CI = Colour Index.
 
+15
+
 817.023.41
 
-Oggetti che vengono a contatto con il corpo umano
+Derrate alimentari e oggetti d'uso
 
 Nome CI
 
@@ -1169,17 +1111,16 @@ Solvent Yellow 3
 11020
 11160
 
-17
+16
+
+Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-Derrate alimentari e oggetti d'uso
-
 Allegato 3
 (art. 10, 11 cpv. 3 e 12 cpv. 1)
 
 Norme tecniche concernenti le lenti a contatto cosmetiche
-afocali37
+afocali42
 Numero
 
 Titolo
@@ -1192,21 +1133,22 @@ Simboli grafici utilizzati per l’etichettatura dei dispositivi medici
 
 SN EN 980:2003
 
-37
-
-18
+42
 
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
 052 224 54 54, fax: 052 224 54 74, www.snv.ch.
 
-Oggetti che vengono a contatto con il corpo umano
+17
 
 817.023.41
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 4
 (art. 15)
 
-Norme tecniche concernenti gli oggetti d’uso per lattanti e bambini piccoli38
+Norme tecniche concernenti gli oggetti d’uso per lattanti e bambini piccoli43
 Numero
 
 Titolo
@@ -1240,7 +1182,9 @@ SN EN 12586:1999 con
 emendamento AC:2002
 SN EN 14350-1:2004
 
-38
+43
+
+18
 
 2004/C 100/04
 2004/C 100/04
@@ -1251,17 +1195,14 @@ I testi di queste norme possono essere ottenuti presso il Centro svizzero d’in
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
 052 224 54 54, fax: 052 224 54 74, www.snv.ch.
 
-19
+Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 539
+Allegato 544
 (art. 20 cpv. 1)
 
 Norme tecniche per la determinazione del comportamento
-al fuoco di tessili40
+al fuoco di tessili45
 Numero
 
 Titolo
@@ -1278,10 +1219,8 @@ Tessili – Comportamento al fuoco – Tessuti per abbigliamento –
 Procedimento dettagliato per determinare il comportamento al fuoco
 dei tessuti per abbigliamento
 
-39
-40
-
-20
+44
+45
 
 Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5121).
@@ -1289,9 +1228,12 @@ I testi di queste norme possono essere ottenuti presso il Centro svizzero d’in
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur,
 telefono: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch.
 
-Oggetti che vengono a contatto con il corpo umano
+19
 
 817.023.41
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 6
 (art. 21 cpv. 1)
 
@@ -1300,6 +1242,9 @@ contenere coloranti azoici di cui all’articolo 21 capoverso 1
 I seguenti materiali tessili e prodotti di pelletteria, o parti colorate di questi, che
 rimangono in contatto per lungo tempo con il corpo umano non devono contenere
 coloranti azoici secondo l’articolo 21 capoverso 1:
+
+20
+
 a.
 
 abiti, lenzuola, sacchi a pelo, fazzoletti, posticci, parrucche, copricapo, pannolini e altri oggetti per la toeletta;
@@ -1316,11 +1261,9 @@ d.
 
 fili e tessuti destinati alla consegna ai consumatori.
 
-21
-
 817.023.41
 
-Derrate alimentari e oggetti d'uso
+Oggetti che vengono a contatto con il corpo umano
 
 Allegato 7
 (art. 21 cpv. 1)
@@ -1494,18 +1437,19 @@ o-anisidina
 
 200-453-6
 
-22
-
 612-137-00-9
 
-Oggetti che vengono a contatto con il corpo umano
+21
 
 817.023.41
+
+Derrate alimentari e oggetti d'uso
+
 Allegato 8
 (art. 21 cpv. 2)
 
 Norme tecniche per la determinazione delle ammine
-aromatiche41
+aromatiche46
 Numero
 
 Titolo
@@ -1526,7 +1470,9 @@ EN 14362-2:2003
 con emendamento
 AC:2005
 
-41
+46
+
+22
 
 Riferimento Gazzetta
 Ufficiale CE
@@ -1535,16 +1481,13 @@ I testi di queste norme possono essere ottenuti presso il Centro svizzero d’in
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur, telefono:
 052 224 54 54, fax: 052 224 54 74, www.snv.ch.
 
-23
+Oggetti che vengono a contatto con il corpo umano
 
 817.023.41
-
-Derrate alimentari e oggetti d'uso
-
-Allegato 8a42
+Allegato 8a47
 (art. 22a cpv. 2)
 
-Ulteriori norme tecniche per i tessili43
+Ulteriori norme tecniche per i tessili48
 Numero
 
 Titolo
@@ -1561,23 +1504,24 @@ bambini – Specifiche
 
 2006/C 171/04
 
-42
-43
+47
+48
 
-24
-
-Introdotto dal n. II cpv. 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+Introdotto dal n. II cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
 54, fax: 052 224 54 74; www.snv.ch).
 
-Oggetti che vengono a contatto con il corpo umano
+23
 
 817.023.41
-Allegato 944
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 949
 (art. 25 cpv. 6)
 
-Norme tecniche per accendini45
+Norme tecniche per accendini50
 Numero
 
 Titolo
@@ -1597,18 +1541,12 @@ di prova
 2006/C 171/04
 2006/L 198/41
 
-44
-45
+49
+50
 
-Nuovo testo giusta il n. II cpv. 3 dell'O del DFI del 7 mar. 2008 (RU 2008 1161).
+24
+
+Nuovo testo giusta il n. II cpv. 3 dell’O del DFI del 7 mar. 2008 (RU 2008 1161).
 I testi di queste norme possono essere ottenuti presso il Centro svizzero d’informazione
 sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (telefono: 052 224 54
 54, fax: 052 224 54 74; www.snv.ch).
-
-25
-
-817.023.41
-
-26
-
-Derrate alimentari e oggetti d'uso
