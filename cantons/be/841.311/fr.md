@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103501/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/103510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -50,13 +50,13 @@ complémentaires.
 
 l’attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être
 confirmées sur l’attestation de tarif par un membre du corps médical ainsi que par la direction du home.
-Art. 3
+Art. 3 [Teneur du 10. 12. 2008]
 2. Frais de séjour maximaux pour les homes de la liste des hôpitaux et des établissements médico-sociaux
 Pour les personnes séjournant en permanence ou pour une longue durée dans un home qui figure sur la
 liste des hôpitaux et des établissements médico-sociaux (art. 39 de la loi fédérale du 18 mars 1994 sur
-l’assurance-maladie [LAMal] [RS 832.10] et art. 8 de la loi portant introduction des lois fédérales sur
-l’assurance-maladie, sur l’assurance-accidents et sur l’assurance militaire [LiLAMAM] [RS 842.11]), les
-montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
+l’assurance-maladie [LAMal] [RS 832.10] et art. 8 de la loi du 6 juin 2000 portant introduction des lois
+fédérales sur l’assurance-maladie, sur l’assurance-accidents et sur l’assurance militaire [LiLAMAM] [RSB
+842.11]), les montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
 Dans les homes qui
 ont conclu un contrat
 de forfaits partiels
@@ -75,9 +75,9 @@ Degré de soins
 
 0
 
-115.–
+118.20
 
-115.–
+118.20
 
 b
 
@@ -85,9 +85,9 @@ Degré de soins
 
 1
 
-145.50
+149.65
 
-149.50
+153.65
 
 c
 
@@ -95,9 +95,9 @@ Degré de soins
 
 2
 
-176.–
+181.10
 
-184.–
+189.10
 
 d
 
@@ -105,9 +105,9 @@ Degré de soins
 
 3
 
-206.50
+212.55
 
-218.50
+224.55
 
 e
 
@@ -115,9 +115,9 @@ Degré de soins
 
 4
 
-237.–
+244.00
 
-253.–
+260.00
 
 f
 
@@ -125,9 +125,9 @@ Degré de soins
 
 5
 
-267.50
+275.45
 
-287.50
+295.45
 
 g
 
@@ -135,9 +135,9 @@ Degré de soins
 
 6
 
-298.–
+306.90
 
-322.–
+330.90
 
 h
 
@@ -145,9 +145,9 @@ Degré de soins
 
 7
 
-328.50
+338.35
 
-356.50
+366.35
 
 i
 
@@ -155,9 +155,9 @@ Degré de soins
 
 8
 
-359.–
+369.80
 
-391.–
+401.80
 
 k
 
@@ -165,9 +165,9 @@ Degré de soins
 
 9
 
-389.50
+401.25
 
-425.50
+437.25
 
 l
 
@@ -175,9 +175,9 @@ Degré de soins
 
 10
 
-420.–
+432.70
 
-460.–
+472.70
 
 Art. 4
 3. Frais de séjour maximaux pour les autres homes
@@ -278,7 +278,7 @@ Les personnes séjournant en permanence ou pour une longue durée dans un home s
 canton de Berne se voient accorder un montant maximal journalier de 115 francs. Les prestations des
 caisses-maladie et, le cas échéant, une allocation pour impotent peuvent être intégralement affectées à la
 couverture des frais de soins.
-Art. 6
+Art. 6 [Teneur du 19. 11. 2008]
 Dépenses personnelles
 Pour les personnes séjournant en permanence ou pour une longue durée dans un home au sens des
 articles 3, 4 ou 5, les sommes mensuelles suivantes sont reconnues au titre de dépenses personnelles:
@@ -289,7 +289,7 @@ Degrés de soins
 
 0à4
 
-356.–
+367.–
 
 b
 
@@ -297,7 +297,7 @@ Degrés de soins
 
 5 à 10
 
-287.–
+296.–
 
 Art. 7
 
@@ -511,3 +511,10 @@ RUC, SE3
 Appendice
 20.6.2007 Oi
 ROB 07–76; en vigueur dès le 1. 1. 2008
+Modifications
+5.11.2008 Oi
+ROB 08–127; en vigueur dès le 1. 1. 2009
+19.11.2008 Oi
+ROB 08–129; en vigueur dès le 1. 1. 2009
+10.12.2008 Oi
+ROB 09–3; en vigueur dès le 1. 1. 2009
