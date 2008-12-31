@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127062/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ l'administration (loi d'organisation, LOCA) [RSB 152.01 ] ,
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 I. Tâches de la Direction de la police et des affaires militaires
-Article premier
+Art. 1
 1 La Direction de la police et des affaires militaires accomplit les tâches qui lui incombent dans le domaine
 
 de la protection des biens et des personnes et du maintien de la sécurité.
@@ -102,8 +102,7 @@ le Groupe sécurité canton–communes, [Teneur du 14. 5. 2008]
 
 b
 
-la Commission d’experts pour la gymnastique et les sports (CEGS), [Teneur du 14. 5. 2008; la
-désignation correcte est Commission d'experts pour le sport (CES), RSB 437.121]
+la Commission d’experts pour le sport (CES), [Teneur du 29. 10. 2008]
 
 c
 
@@ -182,7 +181,6 @@ IV. Tâches des unités administratives
 Art. 7
 Secrétariat général (SG POM)
 Le Secrétariat général
-
 a
 
 conseille et seconde le directeur ou la directrice dans la conduite et l'accomplissement des
@@ -244,17 +242,24 @@ assure le secrétariat du Service de lutte contre la violence domestique (SLVD);
 o
 
 assume et coordonne les tâches relevant de l’informatique, pour autant que ces fonctions ne
-ressortissent pas aux seules unités administratives; [Introduit le 14. 5. 2008]
+ressortissent pas aux seules unités administratives; [Introduite le 14. 5. 2008]
 
 p
 
-applique la loi sur la loterie et administre le Fonds de loterie et le Fonds du sport; [Introduit le 14.
+applique la loi sur la loterie et administre le Fonds de loterie et le Fonds du sport; [Introduite le 14.
 5. 2008]
 
 q
 
-conseille les communes dans les affaires de police communale et de police industrielle. [Introduit
-le 14. 5. 2008]
+conseille les communes dans les affaires de police communale et de police industrielle.
+[Introduite le 14. 5. 2008]
+
+r
+
+prépare en collaboration avec les services concernés les décisions de la Direction sur les
+prétentions contestées qui sont dirigées contre le canton et concernent des dommages-intérêts
+ou une indemnité à titre de réparation morale (art. 104 de la loi du 16 septembre 2004 sur le
+personnel, LPers [RSB 153.01]). [Introduite le 29. 10. 2008]
 
 Art. 8
 Police cantonale (POCA)
@@ -508,7 +513,6 @@ quatre chefs ou cheffes d'office. [Teneur du 19. 1. 2000]
 
 VI. Dispositions finales
 Art. 15
-
 Modification de textes législatifs
 Les actes législatifs suivants sont modifiés:
 1. loi du 11 septembre 1985 sur les secours en cas de catastrophe et la défense générale dans le
@@ -536,10 +540,9 @@ le chancelier: Nuspliger
 Annexe: organigramme
 
 Appendice
-18.10.1995 O
-ROB 95–88; en vigueur dès le 1. 1. 1996
-Modifications
 
+18.10.1995 ROB 95–88; en vigueur dès le 1. 1. 1996
+Modifications
 9.6.1999 O
 ROB 99–57; en vigueur dès le 1. 8. 1999
 12.5.1999 O
@@ -570,3 +573,6 @@ des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2
 ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
 14.5.2008 O
 ROB 08–60; en vigueur dès le 1. 8. 2008
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
