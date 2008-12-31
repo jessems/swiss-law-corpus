@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.200"
 title: "Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84209/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/84211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17051"
 format: "pdf-layout"
 ---
@@ -689,15 +689,9 @@ Gegenstand der Gewinnsteuer ist der Reingewinn.
 ständen des Anlagevermögens;
 
   - - geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und Rückstellungen;
-  - - Einlagen in die Reserven;
-  - - Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person,
-
-soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
-
-  - - offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht
-
-begründete Zuwendungen an Dritte;
-
+    - - Einlagen in die Reserven;
+  - - Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person, soweit sie nicht aus als Gewinn versteuerten Reserven erfolgen;
+  - - offene und verdeckte Gewinnausschüttungen und geschäftsmässig nicht begründete Zuwendungen an Dritte;
 - c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich § 67. Der Liquidation ist die Verlegung des Sitzes, der Geschäftsleitung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland gleichgestellt;
 - d) den Zinsen auf verdecktem Eigenkapital (§ 80);
 - e) den nicht mehr begründeten Abschreibungen und Wertberichtigungen auf den Gestehungskosten von Beteiligungen von mindestens 20 Prozent.
@@ -798,7 +792,9 @@ Die Gewinnsteuer der Anlagefonds wird nach § 71 berechnet.
 
 <sup>1</sup> Für Kapitalgesellschaften und Genossenschaften, die zu mindestens 20 Prozent am Grundkapital anderer Gesellschaften beteiligt sind oder deren Beteiligung an solchem Kapital einen Verkehrswert von mindestens 2 Millionen Franken aufweist, ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten Reingewinn.
 
-<sup>2</sup> Der Nettoertrag aus Beteiligungen entspricht dem Ertrag aus Beteiligungen, vermindert um die anteiligen Verwaltungskosten von 5 Prozent oder um die tatsächlichen Verwaltungskosten sowie um die anteiligen Finanzierungskosten. Zum Ertrag aus Beteiligungen gehören auch die Kapitalgewinne auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. § 243 bleibt vorbehalten.
+<sup>2</sup> Der Nettoertrag aus Beteiligungen entspricht dem Ertrag aus Beteiligungen, vermindert um die anteiligen Verwaltungskosten von 5 Prozent oder um die tatsächlichen Verwaltungskosten sowie um die anteiligen Finanzierungskosten.
+
+Zum Ertrag aus Beteiligungen gehören auch die Kapitalgewinne auf diesen Beteiligungen sowie die Erlöse aus dazugehörigen Bezugsrechten. § 243 bleibt vorbehalten.
 
 <sup>3</sup> Keine Beteiligungserträge sind Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft geschäftsmässig begründeten Aufwand darstellen.
 
@@ -1229,13 +1225,11 @@ Die kantonale Steuerverwaltung vollzieht dieses Gesetz, soweit nichts anderes vo
 
 <sup>2</sup> Die Gemeinden, Notariate und Grundbuchämter haben bei der Durchführung dieses Gesetzes und bei der Vorbereitung der Veranlagungen mitzuwirken.
 
-###### § 125 c) Bezugsbehörde
+###### § 125[^27] c) Bezugsbehörde
 
 <sup>1</sup> Der Bezug der Steuern und Bussen obliegt dem Finanzdepartement und den Gemeinden nach Massgabe der Verordnung.
 
-<sup>2</sup> Die kantonale Steuerverwaltung erlässt Haftungsverfügungen auf Grund dieses Gesetzes.
-
-<sup>3</sup> Das Finanzdepartement entscheidet über Steuererlassgesuche.
+<sup>2</sup> Die kantonale Steuerverwaltung erlässt Haftungsverfügungen aufgrund dieses Gesetzes und entscheidet über Steuererlassgesuche.
 
 ###### § 126 3. Rechtsprechung – a) Einsprachebehörde
 
@@ -1257,7 +1251,7 @@ Kantonale Beschwerdeinstanz ist das Verwaltungsgericht.
 
 Auf das Steuerverfahren sind die Bestimmungen der Verordnung über die Verwaltungsrechtspflege anwendbar, soweit nicht dieses Gesetz oder dessen Ausführungsbestimmungen davon abweichen.
 
-###### § 129[^27] 2. Amtspflichten – a) Ausstand
+###### § 129[^28] 2. Amtspflichten – a) Ausstand
 
 <sup>1</sup> Wer beim Vollzug dieses Gesetzes in einer Sache zu entscheiden oder an einer Verfügung oder Entscheidung in massgeblicher Stellung mitzuwirken hat, ist verpflichtet, in Ausstand zu treten, wenn er
 
@@ -1270,19 +1264,19 @@ Auf das Steuerverfahren sind die Bestimmungen der Verordnung über die Verwaltun
 
 <sup>3</sup> Ist ein Ausstandsgrund streitig, entscheidet die vorgesetzte Stelle, bei Mitgliedern von Kollegialbehörden die Kollegialbehörde.
 
-###### § 130[^28] b) Geheimhaltungspflicht
+###### § 130[^29] b) Geheimhaltungspflicht
 
 <sup>1</sup> Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, muss über Tatsachen, die ihm in Ausübung seiner Funktion bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten verweigern.
 
 <sup>2</sup> Eine Auskunft, einschliesslich der Öffnung von Akten, ist zulässig, wenn hiefür eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft an Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte zulässig, soweit sie im öffentlichen Interesse geboten ist. Über entsprechende Begehren entscheidet das Finanzdepartement generell oder im Einzelfall.
 
-###### § 131[^29] c) Amtshilfe unter Steuerbehörden
+###### § 131[^30] c) Amtshilfe unter Steuerbehörden
 
 <sup>1</sup> Die Steuerbehörden erteilen den anderen schweizerischen Steuerbehörden kostenlos die benötigten Auskünfte, gewähren ihnen auf Verlangen Einsicht in amtliche Akten und leiten die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können.
 
 <sup>2</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
 
-###### § 132[^30] d) Amtshilfe anderer Behörden
+###### § 132[^31] d) Amtshilfe anderer Behörden
 
 <sup>1</sup> Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte haben den schweizerischen Steuerbehörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Verlangen kostenlos Auskunft zu erteilen, Einsicht in die Akten zu gewähren und die Daten weiter zu geben, die für die Durchführung dieses Gesetzes von Bedeutung sein können. Die Behörden und Gerichte haben von sich aus den Steuerbehörden Mitteilung zu machen, wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit eine unvollständige Versteuerung wahrscheinlich ist.
 
@@ -1375,7 +1369,7 @@ Auf das Steuerverfahren sind die Bestimmungen der Verordnung über die Verwaltun
 
 <sup>3</sup> Die gesetzlich geschützten Berufsgeheimnisse bleiben vorbehalten.
 
-###### § 142[^31] b) Verfahrenspflichten der Steuerpflichtigen – aa) Steuererklärung
+###### § 142[^32] b) Verfahrenspflichten der Steuerpflichtigen – aa) Steuererklärung
 
 <sup>1</sup> Die Steuerpflichtigen werden öffentlich oder persönlich aufgefordert, die Steuererklärung einzureichen. Das Ausbleiben einer persönlichen Aufforderung entbindet nicht von der Einreichungspflicht.
 
@@ -1397,7 +1391,7 @@ Auf das Steuerverfahren sind die Bestimmungen der Verordnung über die Verwaltun
 
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Vermögen und Schulden, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
 
-###### § 144[^32] cc) Weitere Mitwirkungspflichten
+###### § 144[^33] cc) Weitere Mitwirkungspflichten
 
 <sup>1</sup> Die steuerpflichtige Person muss alles tun, um eine vollständige und richtige Veranlagung zu ermöglichen.
 
@@ -1443,7 +1437,7 @@ Die Gemeinden führen zuhanden der Veranlagungsbehörde ein Verzeichnis der mutm
 
 <sup>2</sup> Hat die steuerpflichtige Person trotz Mahnung ihre Verfahrenspflichten nicht erfüllt oder können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei insbesondere Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand der steuerpflichtigen Person berücksichtigen.
 
-###### § 150[^33] b) Eröffnung
+###### § 150[^34] b) Eröffnung
 
 <sup>1</sup> Die Veranlagungsbehörde setzt in der Veranlagungsverfügung die Steuerfaktoren, die einfache Steuer und soweit notwendig die Steuerausscheidung fest. Steuerfaktoren sind das steuerbare Einkommen und Vermögen, der steuerbare Reingewinn und das steuerbare Kapital.
 
@@ -1724,7 +1718,7 @@ Das Revisionsbegehren muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 
 <sup>3</sup> Im Einspracheverfahren entscheidet der Präsident der kantonalen Steuerkommission, im Beschwerdeverfahren als Einzelrichter endgültig der Präsident des Verwaltungsgerichts oder ein vom Verwaltungsgericht bezeichneter Richter. Im Übrigen gelten die Bestimmungen über das Einsprache- und Beschwerdeverfahren sinngemäss.
 
-###### § 186[^34] cc) Schlussrechnung
+###### § 186[^35] cc) Schlussrechnung
 
 <sup>1</sup> Nach Vornahme der Veranlagung wird die Schlussrechnung eröffnet. Sie kann mit der Eröffnung der Veranlagung verbunden werden.
 
@@ -1775,13 +1769,17 @@ Rechtskräftige Verfügungen und Entscheide über Steuerveranlagungen, Bussen, K
 - a) entweder mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden beider Eheleute
 - b) oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen zuhanden jedes Eheteils.
 
-###### § 194[^35] 2. Steuererlass
+###### § 194[^36] 2. Steuererlass
 
 <sup>1</sup> Steuerpflichtigen, für die infolge einer Notlage die Bezahlung der Steuer, eines Zinses, einer Busse wegen Übertretung oder von Kosten eine grosse Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 
-<sup>2</sup> Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln der kantonalen Steuerverwaltung eingereicht werden. Diese holt die Stellungnahme der Gemeinde ein und überweist nachher das Gesuch mit den Akten und mit ihrer Vernehmlassung dem Finanzdepartement zum Entscheid.
+<sup>2</sup> Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln der kantonalen Steuerverwaltung eingereicht werden. Diese holt die Stellungnahme der Gemeinde ein und entscheidet über das Gesuch.
 
-<sup>3</sup> Das Finanzdepartement entscheidet endgültig. Bei offensichtlich unbegründeten Gesuchen können Verfahrenskosten erhoben werden.
+<sup>3</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann Beschwerde beim Regierungsrat gemäss der Verordnung über die Verwaltungsrechtspflege erhoben werden.
+
+<sup>4</sup> Die Einreichung eines Steuererlassgesuches hemmt den Bezug nicht.
+
+<sup>5</sup> Bei offensichtlich unbegründeten Gesuchen können Verfahrenskosten erhoben werden.
 
 ###### § 195 3. Steuersicherung – a) Sicherstellung
 
@@ -1814,7 +1812,7 @@ Rechtskräftige Verfügungen und Entscheide über Steuerveranlagungen, Bussen, K
 
 Vermittelt eine natürliche oder juristische Person, die in der Schweiz weder Wohnsitz noch Sitz oder die tatsächliche Verwaltung hat, ein im Kanton gelegenes Grundstück, kann die Bezugsbehörde von Erwerber- oder Veräussererseite verlangen, 3 Prozent der Kaufsumme als Sicherheit des für die Vermittlungstätigkeit geschuldeten Steuerbetrages zu hinterlegen.
 
-###### § 199[^36] 4. Steueraufteilung und -abrechnung unter den Gemeinwesen – a) Aufteilung
+###### § 199[^37] 4. Steueraufteilung und -abrechnung unter den Gemeinwesen – a) Aufteilung
 
 <sup>1</sup> Der Ertrag der Grundstückgewinnsteuer wird zur Hälfte nach Massgabe des Gesetzes über den Finanzausgleich auf die Bezirke und Gemeinden verteilt.
 
@@ -1866,7 +1864,7 @@ Wer einer Pflicht, die nach den Vorschriften dieses Gesetzes oder nach einer auf
 
 <sup>3</sup> Der Versuch einer Verheimlichung oder Beiseiteschaffung von Nachlasswerten ist strafbar.
 
-###### § 206[^37]
+###### § 206[^38]
 
 ###### § 207 f) Steuerhinterziehung der verheirateten Person
 
@@ -2002,13 +2000,13 @@ Die Bestimmungen über den Steuerbezug gelten sinngemäss.
 
 ## B. Steuervergehen
 
-###### § 226[^38] 1. Steuerbetrug
+###### § 226[^39] 1. Steuerbetrug
 
 <sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinne von §§ 202 bis 204 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen von Drittpersonen zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
-###### § 227[^39] 2. Veruntreuung von Quellensteuern
+###### § 227[^40] 2. Veruntreuung von Quellensteuern
 
 <sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu eigenem oder fremdem Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -2046,7 +2044,7 @@ Der Regierungsrat ist ermächtigt, von Spielbanken (Kursälen) für die Zeit ab 
 
 ###### § 233
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Krisenbekämpfung und Arbeitsbeschaffung vom 12. März 1952[^40] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Krisenbekämpfung und Arbeitsbeschaffung vom 12. März 1952[^41] aufgehoben.
 
 ## C. Übergangsbestimmungen
 
@@ -2160,7 +2158,7 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 <sup>3</sup> Nachsteuer- und Steuerstraftatbestände verjähren nach neuem Recht, wenn die Verjährung bei Inkrafttreten dieses Gesetzes nach bisherigem Recht noch nicht eingetreten ist.
 
-###### § 250a[^41] 8. Teilrevision 2005
+###### § 250a[^42] 8. Teilrevision 2005
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2007 zu Ende gehende Steuerperiode Anwendung. Vorbehalten bleiben Abs. 2 und 3.
 
@@ -2170,9 +2168,9 @@ Die Grundstückgewinnsteuer nach neuem Recht wird für alle Veräusserungen erho
 
 ## D. Änderung bisherigen Rechts
 
-###### § 251[^42] Gesetz über die Erhebung der Handänderungssteuer
+###### § 251[^43] Gesetz über die Erhebung der Handänderungssteuer
 
-Das Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^43] wird wie folgt geändert:
+Das Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^44] wird wie folgt geändert:
 
 § 5 Abs. 1 Bst. e (neu) ([^1] Von der Handänderungssteuer sind befreit:)
 
@@ -2184,7 +2182,7 @@ Das Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^43] w
 
 § 17a Die §§ 175 bis 177, 204 und 208 des Steuergesetzes vom 9. Februar 2000 sind sinngemäss anwendbar.
 
-###### §§ 252 – 258[^44]
+###### §§ 252 – 258[^45]
 
 ## E. Volksabstimmung und Inkrafttreten
 
@@ -2192,9 +2190,9 @@ Das Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^43] w
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet. Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^45]
+<sup>2</sup> Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2001 in Kraft.[^46]
 
-[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d).
+[^1]: GS 19-492 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-43), vom 23. November 2005 (GS 21-40), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61d) und vom 24. Oktober 2007 (VRP, GS 21-148b).
 [^2]: Angenommen in der Volksabstimmung vom 24. September 2000 mit 30 569 Ja gegen 6972 Nein (Abl 2000 1529). Die Änderung vom 23. November 2005 wurde in der Volksabstimmung vom 12. Februar 2006 mit 22 251 Ja gegen 10 783 Nein angenommen (Abl 2006 275).
 [^3]: Neu eingefügt am 23. November 2005.
 [^4]: Abs. 1 und 4 in der Fassung vom und Abs. 2a neu eingefügt am 23. November 2005.
@@ -2220,22 +2218,23 @@ Das Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977[^43] w
 [^24]: Abs. 1 Bst. c neu eingefügt am 23. November 2005.
 [^25]: Abs. 2 in der Fassung vom 23. November 2005.
 [^26]: Abs. 2 in der Fassung vom 23. November 2005.
-[^27]: Abs. 1 Bst. b in der Fassung vom 23. November 2005.
-[^28]: Abs. 3 am 23. November 2005 aufgehoben.
-[^29]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005.
-[^30]: Abs. 1 und 3 in der Fassung vom 23. November 2005.
-[^31]: Abs. 3 in der Fassung vom 23. November 2005.
+[^27]: Abs. 2 in der Fassung vom und Abs. 3 aufgehoben am 24. Oktober 2007.
+[^28]: Abs. 1 Bst. b in der Fassung vom 23. November 2005.
+[^29]: Abs. 3 am 23. November 2005 aufgehoben.
+[^30]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 23. November 2005.
+[^31]: Abs. 1 und 3 in der Fassung vom 23. November 2005.
 [^32]: Abs. 3 in der Fassung vom 23. November 2005.
-[^33]: Abs. 1 in der Fassung vom 23. November 2005.
-[^34]: Abs. 3 in der Fassung vom 23. November 2005.
-[^35]: Abs. 1 in der Fassung vom 23. November 2005.
-[^36]: Abs. 1 in der Fassung vom 7. Februar 2001.
-[^37]: Aufgehoben am 23. November 2005.
-[^38]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^33]: Abs. 3 in der Fassung vom 23. November 2005.
+[^34]: Abs. 1 in der Fassung vom 23. November 2005.
+[^35]: Abs. 3 in der Fassung vom 23. November 2005.
+[^36]: Abs. 1 in der Fassung vom 23. November 2005 und Abs. 2, 3, 4 (neu) und 5 (neu) in der Fassung vom 24. Oktober 2007.
+[^37]: Abs. 1 in der Fassung vom 7. Februar 2001.
+[^38]: Aufgehoben am 23. November 2005.
 [^39]: Abs. 1 in der Fassung vom 15. Februar 2006.
-[^40]: GS 13-399.
-[^41]: Neu eingefügt am 23. November 2005.
-[^42]: Fassung vom 23. November 2005.
-[^43]: GS 16-863.
-[^44]: Aufgehoben am 23. November 2005.
-[^45]: Inkrafttreten: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d - f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
+[^40]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^41]: GS 13-399.
+[^42]: Neu eingefügt am 23. November 2005.
+[^43]: Fassung vom 23. November 2005.
+[^44]: GS 16-863.
+[^45]: Aufgehoben am 23. November 2005.
+[^46]: Inkrafttreten: Änderungen vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970); vom 23. November 2005, §§ 20, 67, 68 Abs. 1a, 107 Bst. d - f und 108 Abs. 1 Bst. c am 1. März 2006 und die übrigen Bestimmungen am 1. Januar 2007 (Abl 2005 1937 bzw. Abl 2006 275); vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
