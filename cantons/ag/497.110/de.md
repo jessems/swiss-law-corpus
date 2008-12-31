@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "497.110"
 title: "Dekret über den Schutz von Kulturdenkmälern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/1785/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/686"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ Dekret
 Vom 14. Oktober 1975
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 159 Abs. 2 des Baugesetzes vom 2. Februar 1971 1) und
-§ 51 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 9. Juli
-1968 2),
+gestützt auf § 40 Abs. 6 des Gesetzes über Raumplanung, Umweltschutz
+und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1), 2)
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -37,11 +36,11 @@ b) Gebiete, Stätten und Gegenstände von archäologischer Bedeutung;
 c) bewegliche Kunstwerke, Geräte, Handschriften, Urkunden, Drucke,
 Münzen, Siegel und dergleichen im Eigentum der öffentlichen Hand.
 
-1) AGS Bd. 8 S. 125; den genannten Bestimmung entspricht heute § 40 des
+1) SAR 713.100
+2) Fassung gemäss Ziff. 7. des Dekrets über die Anpassung der kantonalen Dekrete
 
-Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG)
-vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
-2) SAR 271.100
+an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in Kraft seit 1.
+Januar 2009 (AGS 2008 S. 394).
 
 1
 
@@ -283,18 +282,15 @@ Strafbestimmungen
 Wer diesem Dekret oder Verfügungen, die gestützt auf dieses erlassen
 werden, vorsätzlich oder fahrlässig zuwiderhandelt, wird gemäss §§ 160
 ff. des Baugesetzes mit Busse bestraft.
+§ 20 6)
 
-Beschwerde
+G. Schlussbestimmungen
 
+Inkrafttreten
+
+§ 21
 1
-
-§ 20
-Gegen die Anordnungen des Erziehungsdepartementes 6) kann
-Beschwerde beim Regierungsrat geführt werden.
-2
-Entscheide des Regierungsrates über die Unterstellung unter den Denkmalschutz gemäss § 6, über die Änderung und Aufhebung des Denkmalschutzes gemäss § 11 sowie über Verfügungen und Bewilligungen gemäss
-§ 12 dieses Dekretes können an das Verwaltungsgericht weitergezogen
-werden.
+Dieses Dekret tritt am 1. Januar 1976 in Kraft und ist in der Gesetzessammlung zu publizieren.
 
 1) Heute: Departement Bildung, Kultur und Sport
 2) Heute: Departement Bildung, Kultur und Sport
@@ -302,10 +298,12 @@ werden.
 4) Heute: Departement Bildung, Kultur und Sport
 5) Fassung
 
-gemäss Ziffer 3 des Dekrets über die Umsetzung der neuen
+gemäss Ziff. 3 des Dekrets über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 14. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 256).
-6) Heute: Departement Bildung, Kultur und Sport
+6) Aufgehoben durch Ziff. 7. des Dekrets über die Anpassung der kantonalen
+Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 394).
 
 6
 
@@ -313,11 +311,6 @@ Denkmalschutzdekret
 
 497.110
 
-G. Schlussbestimmungen
-§ 21
-1
-Dieses Dekret tritt am 1. Januar 1976 in Kraft und ist in der Gesetzes- Inkrafttreten
-sammlung zu publizieren.
 2
 Die Verordnung über den Schutz historischer Denkmäler (Denkmalschutzverordnung) vom 23. Mai 1958 1) ist aufgehoben.
 3
