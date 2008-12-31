@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.976.1"
 title: "Verordnung über das Halten und Führen von Taxis"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/99440/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/99445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19461"
 format: "pdf"
 ---
@@ -128,10 +128,11 @@ Art. 9
 Rechtsweg
 1 Verfügungen und Entscheide der letzten Instanz gemäss Gemeindeordnung sind innert 30 Tagen mit
 
-Verwaltungsbeschwerde an den Regierungsstatthalter bzw. an die Regierungsstatthalterin anfechtbar.
-2 Im übrigen richtet sich das Beschwerdeverfahren nach den Bestimmungen des Gesetzes über die
+Beschwerde [Fassung vom 29. 10. 2008] an den Regierungsstatthalter bzw. an die Regierungsstatthalterin
+anfechtbar.
+2 Im übrigen richtet sich das Beschwerdeverfahren nach den Bestimmungen des Gesetzes vom 23. Mai
 
-Verwaltungsrechtspflege.
+1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) [Fassung vom 29. 10. 2008] .
 Art. 10
 Aufhebung eines Erlasses
 Die Verordnung vom 4. Oktober 1957 über das Halten und Führen von Taxis (Motordroschken) in den
@@ -147,6 +148,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 3.11.1993 V
 GS 1993/644, in Kraft am 1. 1. 1994
-Änderung
+Änderungen
 17.9.2003 V
 BAG 03–88, in Kraft am 1. 1. 2004
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
