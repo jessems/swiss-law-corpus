@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.36"
 title: "LOI sur le recouvrement et les avances sur pensions alimentaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/283f8448-6ca6-4e03-9f72-ba734cb53392/html"
+version: "2009-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a7474f10-8f62-460d-a867-863d5b8ca905/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18944"
 format: "portal-html"
 ---
@@ -151,9 +151,9 @@ décrète
 
 # Chapitre VI Recours
 
-###### Art. 19 Recours[^22]
+###### Art. 19 Procédure[^22]
 
-<sup>1</sup> Les décisions du service sont notifiées par écrit aux personnes concernées. Elles sont motivées et indiquent les voies de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé à 30 jours dès la notification.
+<sup>1</sup> La loi sur la procédure administrative[^23] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 # Chapitre VII Dispositions transitoires et finales
 
@@ -183,12 +183,12 @@ décrète
 [^20]: Historique: Modif. 6 du 22.11.2022 (Introduction Art. 4, Al. 2-4; entrée en vigueur au 01.05.2023; Introduction Art. 5, Al. 1, a-b; entrée en vigueur au 01.05.2023; Introduction Art. 5, Al. 2; entrée en vigueur au 01.05.2023; Introduction Art. 6, Al. 1, Tiret 5-6; entrée en vigueur au 01.05.2023; Introduction Art. 6a; entrée en vigueur au 01.05.2023; Introduction Art. 8, Al. 1, a-b; entrée en vigueur au 01.05.2023; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.05.2023; Introduction Art. 9, Al. 7; entrée en vigueur au 01.05.2023; Introduction Art. 9b; entrée en vigueur au 01.05.2023; Introduction Art. 10a; entrée en vigueur au 01.05.2023; Introduction Art. 11, Al. 2-4; entrée en vigueur au 01.05.2023; Introduction Art. 12, Al. 2; entrée en vigueur au 01.05.2023; Introduction Art. 13, Al. 4; entrée en vigueur au 01.05.2023; Modification Al. 1-2; entrée en vigueur au 01.05.2023; Introduction Art. 16a; entrée en vigueur au 01.05.2023; Introduction Art. 16b; entrée en vigueur au 01.05.2023; Introduction Art. 19a; entrée en vigueur au 01.05.2023)
 [^21]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 [^22]: Historique: Modif. 3 du 28.10.2008 (Modification Art. 19; entrée en vigueur au 01.01.2009)
-[^23]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^24]: Code des obligations du 30 mars 1911, RS 220
-[^25]: Code pénal suisse du 21.12.1937, RS 311.0
-[^26]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^27]: Voir l'organigramme de l'Etat de Vaud
-[^28]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^23]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^24]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^25]: Code des obligations du 30 mars 1911, RS 220
+[^26]: Code pénal suisse du 21.12.1937, RS 311.0
+[^27]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^28]: Voir l'organigramme de l'Etat de Vaud
 [^29]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^30]: Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la famille, RS 211.214.32
 [^31]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
