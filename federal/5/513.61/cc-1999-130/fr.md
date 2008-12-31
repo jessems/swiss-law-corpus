@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/130"
 title: "Ordonnance du 14 décembre 1998 sur la sécurité militaire (OSM)"
 short: "OSM"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/130/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-130-20040101-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/130/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-130-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité militaire
 513.61
 
 (OSM)
-du 14 décembre 1998 (Etat le 30 décembre 2003)
+du 14 décembre 1998 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 100, al. 3, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -31,7 +31,7 @@ Organisation
 Les tâches confiées à la sécurité militaire se répartissent entre les organes suivants:
 a.
 
-la Division de la protection des informations et des objets;
+la Protection des informations et des objets3;
 
 b.
 
@@ -42,14 +42,14 @@ le commandement de la sécurité militaire, comprenant:
 
 Art. 2
 
-Tâches de la Division de la protection des informations et des objets
+Tâches de la Protection des informations et des objets
 
-1 La Division de la protection des informations et des objets est compétente en ma-
+1 La Protection des informations et des objets est compétente en matière de sauve-
 
-tière de sauvegarde du secret militaire; elle édicte des directives et des instructions
-dans le domaine militaire relatives à la protection et à la sécurité lors de la manutention des munitions, des explosifs et des autres marchandises dangereuses, en tenant
-compte des intérêts liés à la protection de l’environnement.
-2 La Division de la protection des informations et des objets:
+garde du secret militaire; elle édicte des directives et des instructions dans le domaine militaire relatives à la protection et à la sécurité lors de la manutention des
+munitions, des explosifs et des autres marchandises dangereuses, en tenant compte
+des intérêts liés à la protection de l’environnement.
+2 La Protection des informations et des objets:
 
 a.
 
@@ -60,16 +60,15 @@ b.
 édicte des directives et des instructions relatives à la protection des informations, des personnes, du matériel d’armée, des installations, des objets et des
 marchandises, et en surveille l’application;
 
-c.
-
-dirige, sur mandat du chef de l’Etat-major général, la gestion de la sécurité
-dans les domaines de la protection des informations, des objets et des données, ainsi que dans le domaine de la sécurité informatique;
-
 RO 1999 887
 1
 RS 510.10
 2
 RS 120
+3
+Nouvelle expression selon le ch. III de l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
+2009 (RO 2008 6405). Il a été tenu compte de cette modification dans tout le présent
+texte.
 
 1
 
@@ -77,6 +76,9 @@ RS 120
 
 Organisation de l'armée
 
+c.4 dirige la gestion de la sécurité au Département fédéral de la défense, de la
+protection de la population et des sports (DDPS) dans des domaines définis
+tels que les informations, les personnes et les biens;
 d.
 
 exécute un controlling spécialisé au sein de l’armée, de l’administration et de
@@ -143,13 +145,14 @@ engagements d’aide en cas de catastrophe en Suisse et à l’étranger;
 
 d.
 
-services de promotion de la paix.3
+services de promotion de la paix.5
 
 2 En outre, en cas de service d’appui ou de service actif, le commandement de la sé-
 
 curité militaire est chargé de:
 
-3
+4
+5
 
 2
 
@@ -162,17 +165,19 @@ b.
 prendre les mesures préventives pour assurer la protection de l’armée contre
 l’espionnage, le sabotage et les autres activités illicites;
 
-c.
-
-protéger les membres du Conseil fédéral et d’autres personnes.
-
-Introduit par le ch. II 2 de l'O du 5 déc. 2003 sur l’abrogation et la modification
+Nouvelle teneur selon le ch. III de l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
+2009 (RO 2008 6405).
+Introduit par le ch. II 2 de l’O du 5 déc. 2003 sur l’abrogation et la modification
 d’ordonnances en relation avec la nouvelle réglementation du personnel militaire
 (RO 2003 5011).
 
 513.61
 
 Sécurité militaire
+
+c.
+
+protéger les membres du Conseil fédéral et d’autres personnes.
 
 Art. 4
 
@@ -242,13 +247,11 @@ enquêtes de la police militaire dans les domaines ressortissant à l’armée.
 
 2 La procédure est régie par l’ordonnance du 20 janvier 1999 sur les contrôles de
 
-sécurité relatifs aux personnes4.
-3 En cas de service d’appui et de service actif, les organes de la sécurité militaire
+sécurité relatifs aux personnes6.
 
-peuvent traiter des données personnelles, conformément à l’al. 1, à l’insu des personnes concernées.
-4
+6
 
-[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l'O du 19 déc. 2001 (RS 120.4).
+[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l’O du 19 déc. 2001 (RS 120.4).
 
 3
 
@@ -256,21 +259,23 @@ peuvent traiter des données personnelles, conformément à l’al. 1, à l’in
 
 Organisation de l'armée
 
+3 En cas de service d’appui et de service actif, les organes de la sécurité militaire
+
+peuvent traiter des données personnelles, conformément à l’al. 1, à l’insu des personnes concernées.
 4 Au surplus, les dispositions en matière de protection des données de la LMSI et de
 
-la loi fédérale du 19 juin 1992 sur la protection des données5 sont applicables par
+la loi fédérale du 19 juin 1992 sur la protection des données7 sont applicables par
 analogie.
 Art. 8
 
 Exécution
 
-1 Le Département fédéral de la défense, de la protection de la population et des
+1 Le DDPS édicte, en accord avec le Département fédéral de justice et police, des
 
-sports édicte, en accord avec le Département fédéral de justice et police, des directives relatives à l’exécution de la collaboration avec les organismes de sécurité civils
-de la Confédération.
-2 Au surplus, le chef de l’Etat-major général exécute la présente ordonnance et
+directives relatives à l’exécution de la collaboration avec les organismes de sécurité
+civils de la Confédération.
+2 Au surplus, le secrétaire général et le chef de l’armée exécutent la présente ordonnance et édictent les directives nécessaires.8
 
-édicte les directives nécessaires.
 Art. 9
 
 Abrogation du droit en vigueur
@@ -279,12 +284,12 @@ Sont abrogées:
 a.
 
 l’ordonnance du 17 août 1994 concernant l’organisation et les tâches de la
-police militaire de la circulation6;
+police militaire de la circulation9;
 
 b.
 
 l’ordonnance du 15 novembre 1995 concernant les tâches et l’organisation
-du Service de la sécurité militaire7.
+du Service de la sécurité militaire10.
 
 Art. 10
 
@@ -292,12 +297,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-5
-6
 7
+8
+9
+10
 
 4
 
 RS 235.1
+Nouvelle teneur selon le ch. III de l’O du 12 déc. 2008, en vigueur depuis le 1er janv.
+2009 (RO 2008 6405).
 [RO 1994 2079, 1995 4143]
 [RO 1995 5345]

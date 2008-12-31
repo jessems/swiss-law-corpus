@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/130"
 title: "Verordnung vom 14. Dezember 1998 über die Militärische Sicherheit (VMS)"
 short: "VMS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/130/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-130-20040101-de-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/130/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-130-20090101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verordnung
 513.61
 
 (VMS)
-vom 14. Dezember 1998 (Stand am 30. Dezember 2003)
+vom 14. Dezember 1998 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 100 Absatz 3 des Militärgesetzes1
+gestützt auf Artikel 100 Absatz 3 des Militärgesetzes vom 1. Februar 19951
 und auf Artikel 5 Absatz 2 des Bundesgesetzes vom 21. März 19972
 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS),
 verordnet:
@@ -30,7 +30,7 @@ Organisation
 Die Aufgaben der Militärischen Sicherheit werden durch folgende Organe wahrgenommen:
 a.
 
-die Abteilung Informations- und Objektsicherheit;
+die Informations- und Objektsicherheit3;
 
 b.
 
@@ -41,12 +41,13 @@ das Kommando Militärische Sicherheit bestehend aus:
 
 Art. 2
 
-Aufgaben der Abteilung Informations- und Objektsicherheit
+Aufgaben der Informations- und Objektsicherheit
 
-1 Die Abteilung Informations- und Objektsicherheit ist zuständig für die Belange der
+1 Die Informations- und Objektsicherheit ist zuständig für die Belange der militäri-
 
-militärischen Geheimhaltung und erlässt Weisungen und Richtlinien im militärischen Bereich für den Schutz und die Sicherheit beim Umgang mit Munition, Explosivstoffen und anderen Gefahrgütern unter Einbezug der Belange des Umweltschutzes.
-2 Die Abteilung Informations- und Objektsicherheit:
+schen Geheimhaltung und erlässt Weisungen und Richtlinien im militärischen Bereich für den Schutz und die Sicherheit beim Umgang mit Munition, Explosivstoffen
+und anderen Gefahrgütern unter Einbezug der Belange des Umweltschutzes.
+2 Die Informations- und Objektsicherheit:
 
 a.
 
@@ -58,16 +59,14 @@ b.
 erlässt Weisungen und Richtlinien für den Schutz von Informationen, Personen, Armeematerial, Anlagen, Objekten und Gütern und überwacht deren
 Vollzug;
 
-c.
-
-leitet im Auftrag des Generalstabschefs das Sicherheitsmanagement in den
-Bereichen Informations-, Objekt- und Datenschutz sowie Informatiksicherheit;
-
 AS 1999 887
 1
 SR 510.10
 2
 SR 120
+3
+Ausdruck gemäss Ziff. III der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6405). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 
 1
 
@@ -75,6 +74,8 @@ SR 120
 
 Organisation der Armee
 
+c.4 leitet das Sicherheitsmanagement des Eidgenössischen Departements für
+Verteidigung, Bevölkerungsschutz und Sport (VBS) in ausgewählten Bereichen wie Informationen, Personen und Sachwerten;
 d.
 
 führt ein fachspezifisches Controlling in Armee, Verwaltung und Industrie
@@ -141,19 +142,29 @@ Katastrophenhilfeeinsätze im In- und Ausland;
 
 d.
 
-Friedensförderungsdienste.3
+Friedensförderungsdienste.5
 
 2 Im Assistenz- oder Aktivdienst obliegt dem Kommando Militärische Sicherheit zu-
 
 sätzlich:
+a.
 
-3
+4
+5
 
 2
 
-a.
-
 der Schutz militärischer Informationen und Objekte;
+
+Fassung gemäss Ziff. III der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6405).
+Eingefügt durch Ziff. II 2 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
+von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals
+(AS 2003 5011).
+
+Militärische Sicherheit
+
+513.61
 
 b.
 
@@ -164,15 +175,7 @@ c.
 
 der Schutz der Mitglieder des Bundesrates und weiterer Personen.
 
-Eingefügt durch Ziff. II 2 der V vom 5. Dez. 2003 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit der Neuregelung des militärischen Personals
-(AS 2003 5011).
-
-Militärische Sicherheit
-
 Art. 4
-
-513.61
 
 Informationsbeschaffung
 
@@ -236,36 +239,33 @@ e.
 
 Abklärung von Tatbeständen durch die Militärpolizei im Armeebereich.
 
-2 Das Verfahren richtet sich nach der Verordnung vom 20. Januar 19994 über die
-
-Personensicherheitsprüfungen.
-
-4
-
-[AS 1999 655. AS 2002 377 Art. 28]. Siehe heute: die V vom 19. Dez. 2001 (SR 120.4).
-
 3
 
 513.61
 
 Organisation der Armee
 
-3 Im Assistenzdienst und im Aktivdienst können die Organe der Militärischen
+2 Das Verfahren richtet sich nach der Verordnung vom 20. Januar 19996 über die
+
+Personensicherheitsprüfungen.
+3 Im
+
+Assistenzdienst und im Aktivdienst können die Organe der Militärischen
 Sicherheit Personendaten nach Absatz 1 ohne Wissen der betroffenen Personen bearbeiten.
 4 Im Übrigen sind die Datenschutzbestimmungen des BWIS und des Bundesgesetzes
 
-vom 19. Juni 19925 über den Datenschutz sinngemäss anwendbar.
+vom 19. Juni 19927 über den Datenschutz sinngemäss anwendbar.
 Art. 8
 
 Vollzug
 
-1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+1 Das VBS erlässt im Einvernehmen mit dem Eidgenössischen Justiz- und Polizei-
 
-erlässt im Einvernehmen mit dem Eidgenössischen Justiz- und Polizeidepartement
-Weisungen über den Vollzug der Zusammenarbeit mit den zivilen Sicherheitsorganen des Bundes.
-2 Im Übrigen vollzieht der Generalstabschef diese Verordnung und erlässt die erfor-
+departement Weisungen über den Vollzug der Zusammenarbeit mit den zivilen
+Sicherheitsorganen des Bundes.
+2 Im Übrigen vollziehen der Generalsekretär oder die Generalsekretärin des VBS
 
-derlichen Weisungen.
+und der Chef der Armee diese Verordnung und erlassen die erforderlichen Weisungen.8
 Art. 9
 
 Aufhebung bisherigen Rechts
@@ -273,12 +273,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 17. August 19946 über die Organisation und Aufgaben
+die Verordnung vom 17. August 19949 über die Organisation und Aufgaben
 der Militärischen Verkehrspolizei;
 
 b.
 
-die Verordnung vom 15. November 19957 über Aufgaben und Organisation
+die Verordnung vom 15. November 199510 über Aufgaben und Organisation
 im Bereich des Dienstes für Militärische Sicherheit.
 
 Art. 10
@@ -287,12 +287,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-5
 6
 7
+8
+9
+10
 
 4
 
+[AS 1999 655. AS 2002 377 Art. 28]. Siehe heute: die V vom 19. Dez. 2001 (SR 120.4).
 SR 235.1
+Fassung gemäss Ziff. III der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6405).
 [AS 1994 2079, 1995 4143]
 [AS 1995 5345]
