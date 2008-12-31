@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.1"
 title: "Gesetz zur Reinhaltung der Luft"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104382/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/104390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20035"
 format: "pdf"
 ---
@@ -219,8 +219,9 @@ ein Gesamtprojekt bevorschusst.
 
 Art. 20
 Auszahlungen
-Der zuständigen Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] obliegen alle
-Auszahlungen. [Fassung vom 29. 10. 1997]
+Der zuständigen Stelle der Volkswirtschaftsdirektion obliegen alle Auszahlungen. [Fassung vom 29. 10.
+1997]
+
 V. Rechtspflege und Strafbestimmungen
 Art. 21
 Beschwerde
@@ -228,13 +229,11 @@ Beschwerde
 
 der Gemeinde kann innert 30 Tagen seit der Eröffnung schriftlich und begründet bei der
 Volkswirtschaftsdirektion Beschwerde erhoben werden.
-2 Verfügungen und Entscheide der Volkswirtschaftsdirektion unterliegen der Beschwerde an das
+2 ... [Aufgehoben am 10. 4. 2008]
+3 Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 
-Verwaltungsgericht. Ausgenommen sind Verfügungen und Entscheide betreffend die Genehmigung von
-Reglementen und Gebührentarifen, die mit Beschwerde beim Regierungsrat angefochten werden können.
-3 Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes über die
+[Fassung vom 10. 4. 2008]
 
-Verwaltungsrechtspflege [BSG 155.21].
 Art. 22
 Strafen
 1 Wer vorsätzlich den Artikeln 2–6 dieses Gesetzes oder den gestützt darauf erlassenen Verfügungen
@@ -273,11 +272,11 @@ Art. 26
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 16. November 1989
-
 Im Namen des Grossen Rates
 Der Vizepräsident: Rychen
 Der Staatsschreiber: Nuspliger
 Vom Bundesrat genehmigt am 23. Februar 1990
+
 RRB Nr. 1759 vom 23. Mai 1990: Inkraftsetzung auf den 1. September 1990
 Anhang
 16.11.1989 G
@@ -291,3 +290,5 @@ Gemeindegesetz, BAG 98–57 (Art. 10), in Kraft am 1. 1. 1999
 über die Abfälle, BAG 04–14 (Art. 40), in Kraft am 1. 6. 2004
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
