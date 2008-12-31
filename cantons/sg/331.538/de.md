@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung in der Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton St.Gallen für das Jahr 2008"
+title: "Regierungsbeschluss über die Prämienverbilligung in der Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton St.Gallen für das Jahr 2009"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/72805/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/72806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Regierungsbeschluss
 über die Prämienverbilligung in der KrankenpflegeGrundversicherung für Personen mit zivilrechtlichem Wohnsitz oder
 fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton
-St.Gallen für das Jahr 2008
-vom 11. Dezember 2007 1
-Die Regierung des Kantons St.Gallen
+St.Gallen für das Jahr 2009
+vom 2. Dezember 2008 1
+Die Regierung des Kantons St. Gallen
 erlässt
 gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19952
@@ -36,13 +36,13 @@ gemäss steuerrechtlichem Wohnsitz zum Zeitpunkt der Antragstellung
 berücksichtigt. Eine Änderung der Prämienregion wird im Folgejahr
 berücksichtigt.
 3 Die regionalen Referenzprämien betragen für:
-a) eine erwachsene Person: Region I Fr. 2380.-, Region II Fr. 2180.-,
-Region III Fr. 2095.-;
+a) eine erwachsene Person: Region I Fr. 2549.-, Region II Fr. 2354.-,
+Region III Fr. 2257.-;
 b) eine erwachsene Person bis zum vollendeten 25. Altersjahr, wenn deren
 Versicherer eine Ermässigung nach Art. 61 Abs. 3 des Bundesgesetzes
 über die Krankenversicherung vom 18. März 19943 gewährt: Region I
-Fr. 1695.-, Region II Fr. 1550.-, Region III Fr. 1480.-;
-c) ein Kind: Region I Fr. 580.-, Region II Fr. 525.-, Region III Fr. 510.-.
+Fr. 2122.-, Region II Fr. 1946.-, Region III Fr. 1842.-;
+c) ein Kind: Region I Fr. 611.-, Region II Fr. 561.-, Region III Fr. 544.-.
 Belastungsgrenzen
 Art. 2.
 1 Für folgende Personengruppen gelten nachstehende Belastungsgrenzen:
@@ -52,12 +52,26 @@ Einkommen
 
 a) Alleinstehende ohne
 Kinder
+b) Verheiratete ohne Kinder
 
-bis 7 500.bis 12 500.ab 12 501.b) Verheiratete ohne Kinder
-bis 10 000.10 001.- bis 15 000.ab 15 001.c) Alleinstehende mit
-bis 10 000.Kindern
-10 001.- bis 15 000.ab 15 001.d) Verheiratete mit Kindern
-bis 15 000.15 001.- bis 20 000.ab 20 001.7 501.-
+c) Alleinstehende mit
+Kindern
+d) Verheiratete mit Kindern
+
+bis
+7501.- bis
+ab
+bis
+10 001.- bis
+ab
+bis
+10 001.- bis
+ab
+bis
+15 001.- bis
+ab
+
+7 500.12 500.12 501.10 000.15 000.15 001.10 000.15 000.15 001.15 000.20 000.20 001.-
 
 Belastungsgrenze
 (in Prozent)
@@ -90,7 +104,8 @@ a) Personen mit zivilrechtlichem Wohnsitz im Kanton nach Art. 12 der
 Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die
 
 Krankenversicherung vom 12. Dezember 19956:
-Reineinkommen (in Fr)
+Reineinkommen
+(in Franken)
 
 1.Alleinstehende ohne Kinder
 2.Alleinstehende mit 1 Kind
@@ -110,11 +125,12 @@ Verheiratete mit 5 und mehr Kindern
 
 25 000.40 000.42 500.45 000.47 500.50 000.35 000.70 000.72 500.75 000.77 500.80 000.-
 
-b) quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung
+b) Quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung
 zum Jahresaufenthalt im Kanton nach Art. 12bis der Verordnung zum
 Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 vom 12. Dezember 19957:
-Bruttoeinkommen (in Fr)
+Bruttoeinkommen
+(in Franken)
 
 1.Alleinstehende ohne Kinder
 2.Alleinstehende mit 1 Kind
@@ -138,26 +154,26 @@ Verheiratete mit 5 und mehr Kindern
 
 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
 Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember
-19958 werden angewendet.
+19958werden angewendet.
 
 Aufhebung bisherigen Rechts
 Art. 4.
-1 Der Regierungsbeschluss über die Prämienverbilligung in der
+1
+Der Regierungsbeschluss über die Prämienverbilligung in der
 Krankenpflege-Grundversicherung für Personen mit zivilrechtlichem
-Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Aufenthalt im
-Kanton St.Gallen für das Jahr 2007 vom 12. Dezember 20069 wird
-aufgehoben.
+Wohnsitz oder fremdenpolizeilicher Bewilligung zum Aufenthalt im Kanton
+St.Gallen für das Jahr 2008 vom 11. Dezember 20079 wird aufgehoben.
 Vollzugsbeginn
 Art. 5.
 1
-Dieser Erlass wird ab 1. Januar 2008 angewendet.
+Dieser Erlass wird ab 1. Januar 2009 angewendet.
 Die Präsidentin der Regierung:
-lic. phil. Kathrin Hilber
-Der Staatssekretär:
-lic. iur. Martin Gehrer
+Heidi Hanselmann
+Der Leiter der Staatskanzlei a. i.:
+Rolf Vorburger
 
-1 Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007,3597 ff.; in
-Vollzug ab 1. Januar 2008.
+1 Im Amtsblatt veröffentlicht am 15. Dezember 2008, ABl 2008, 3891 ff.; in
+Vollzug ab 1. Januar2009.
 2 sGS 331.111.
 3 SR 832.10.
 4 sGS 331.111.
@@ -165,4 +181,4 @@ Vollzug ab 1. Januar 2008.
 6 sGS 331.111.
 7 sGS 331.111.
 8 sGS 331.111.
-9 nGS 42-12 (sGS 331.538).
+9 nGS 43-11 (sGS 331.538).
