@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.600"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2005-02-27"
-source: "https://www.lexfind.ch/tolv/13024/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/13026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3205"
 format: "pdf"
 ---
@@ -80,7 +80,7 @@ Rechtsmittel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 10
 
 1
-1. 5. 2005 70
+1. 1. 2009 81
 
 leer
 
@@ -116,7 +116,7 @@ denen der Kanton beteiligt ist, archivrechtliche Normen im Sinn dieses
 Gesetzes beachten.
 
 3
-1. 5. 2005 70
+1. 1. 2009 81
 
 153.600
 
@@ -200,7 +200,7 @@ steht unter der Aufsicht des Staatsarchivs.
 2
 
 5
-1. 5. 2005 70
+1. 1. 2009 81
 
 153.600
 
@@ -296,7 +296,7 @@ Im Zweifelsfall hört das Staatsarchiv vor der Verkürzung von Schutzfristen das
 Unterlagen mit verlängerten Schutzfristen nach Absatz 4.
 
 7
-1. 5. 2005 70
+1. 1. 2009 81
 
 153.600
 
@@ -363,7 +363,7 @@ Zusammenarbeit mit dem Staatsarchiv
 Staatsarchiv ausführen lassen.
 
 9
-1. 5. 2005 70
+1. 1. 2009 81
 
 153.600
 
@@ -378,13 +378,16 @@ eines Belegexemplars und der Reproduktion von staatlichem Archivgut.
 Die Gemeinden regeln die weiteren Einzelheiten ihrer archivischen
 Belange selbständig.
 Rechtsmittel
-§ 19. Verfügungen des Staatsarchivs unterliegen der Beschwerde an
-das Wirtschafts- und Sozialdepartement. Im übrigen gelten die allgemeinen Bestimmungen der Verwaltungsrechtspflege.
+§ 19.2) Verfügungen des Staatsarchivs unterliegen der Beschwerde an
+das zuständige Departement. Im übrigen gelten die allgemeinen Bestimmungen der Verwaltungsrechtspflege.
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.2)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.3)
 
 2)
 
+§ 19 erster Satz in der Fassung von Abschnitt II. 1. des GRB vom 10. 12. 2008
+(wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
+3)
 Wirksam seit 1. 11. 1998.
 
 10
