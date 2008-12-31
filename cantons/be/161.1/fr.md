@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123950/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/123965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -195,7 +195,7 @@ recours en matière de privation de liberté à des fins d'assistance;
 
 2. de la section pénale qui comprend le nombre requis de chambres pénales, la Cour de cassation,
 la Chambre d'accusation et le Tribunal pénal économique;
-3. de la Chambre de surveillance (art. 18).
+3. de la Chambre de surveillance (art. 18 et 18a). [Teneur du 10. 4. 2008]
 Art. 12
 Plenums des sections
 1 Les membres de chaque section de la Cour suprême (art. 11, 1er al., ch. 1 et 2) constituent le plenum de
@@ -267,7 +267,15 @@ Prise à partie
 Une prise à partie peut être déposée devant la Chambre de surveillance de la Cour suprême contre des
 membres en particulier de la Cour suprême ou d'autres fonctionnaires de l'ordre judiciaires en raison
 d'infractions aux devoirs de la charge ou d'omissions. Les articles 327 à 333 du Code de procédure pénale
-[RSB 321.1] (CPP) du 15 mars 1995 s'appliquent par analogie.
+(CPP)[RSB 321.1] du 15 mars 1995 s'appliquent par analogie.
+Art. 18a [Introduit le 10. 4. 2008]
+Recours en matière d’administration de la justice
+1 La Chambre de surveillance connaît des recours contre les décisions du Tribunal administratif en
+
+matière d’administration de la justice.
+2 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
+
+administratives (LPJA) [RSB 155.21].
 Art. 19
 Surveillance, rapport
 1 Le Grand Conseil exerce la surveillance sur la gestion des affaires de la Cour suprême.
@@ -303,6 +311,7 @@ Thoune (siège du tribunal à Thoune);
 
 XI: Interlaken et Oberhasli (siège du tribunal à Interlaken);
 XII: Bas-Simmental et Frutigen (siège du tribunal à Wimmis);
+
 XIII: Gessenay et Haut-Simmental (siège du tribunal à Gessenay).
 Art. 21
 Effectifs
@@ -359,6 +368,7 @@ affaires ecclésiastiques. Le Conseil-exécutif règle leur répartition par voi
 
 s’agir d’une formation donnant le droit de s’inscrire à un registre cantonal des avocats et des avocates ou
 au registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
+
 Art. 28
 c Suppléance
 1 En cas d'empêchement du greffier ou de la greffière, le président ou la présidente du tribunal désigne
@@ -368,7 +378,6 @@ pour le ou la suppléer une personne qui remplit les conditions de nomination pr
 
 affaires ecclésiastiques charge de la suppléance un autre greffier ou une autre greffière, ou une personne
 satisfaisant aux conditions de nomination.
-
 3 Le ou la juge qui dirige la procédure peut confier la rédaction du procès-verbal au personnel
 
 administratif du greffe.
@@ -418,6 +427,7 @@ de la suppléance pour la totalité des actes procéduraux ou pour certains d'en
 3 En cas de surcharge durable d'un président ou d'une présidente de tribunal, la Cour suprême peut
 
 attribuer une partie des affaires au président ou à la présidente du tribunal d'un autre arrondissement
+
 judiciaire ou à une personne éligible à cette fonction.
 Art. 33
 Jours d'audience
@@ -479,6 +489,7 @@ Nombre, répartition des affaires
 1 Le nombre de postes de juge d'instruction de chaque région est fixé par un décret du Grand Conseil.
 
 [Teneur du 6. 6. 2000]
+
 2 Un règlement de la Cour suprême répartit les obligations et attributions entre les juges d'instruction de
 
 chaque service régional après que ces derniers ont été entendus.
@@ -488,7 +499,6 @@ Service cantonal de juges d'instruction
 
 les affaires importantes de criminalité économique, de drogue et de crime organisé. Un service de révision
 lui est adjoint.
-
 2 Le nombre de postes de juge d'instruction et de réviseur ou de réviseuse est fixé par un décret du
 
 Grand Conseil. [Teneur du 6. 6. 2000]
@@ -536,13 +546,13 @@ Rapport
 A la fin de chaque année, les personnes chargées de la direction des affaires dans les services régionaux
 et au service cantonal de juges d'instruction remettent un rapport à la Cour suprême concernant la gestion
 de leur service.
+
 6. Tribunaux des mineurs
 Art. 44
 Arrondissements de la juridiction des mineurs
 Pour l'administration de la justice par les tribunaux des mineurs, le territoire cantonal est subdivisé en
 arrondissements fixés par un décret du Grand Conseil.
 Art. 45
-
 Effectifs
 1 Le tribunal des mineurs se compose
 
@@ -588,6 +598,7 @@ Autorité de jugement
 
 suivants:
 1. le président ou la présidente du tribunal des mineurs;
+
 2. le tribunal collégial
 a
 
@@ -604,7 +615,6 @@ d'arrondissement compétent à raison du lieu (art. 372 CPS [RS 311.0]).
 3 La loi sur le régime applicable aux mineurs délinquants détermine les attributions qui peuvent être
 
 déléguées au greffier ou à la greffière [Teneur du 27. 1. 1998] .
-
 Art. 48
 Suppléance
 1 En cas d'empêchement, d'incapacité ou de récusation, les membres ci-après désignés du tribunal des
@@ -649,6 +659,7 @@ dans le canton et jouissent du droit de vote.
 4 Peuvent refuser d'occuper les fonctions de membre commercial les personnes qui ont atteint l'âge de 60
 
 ans ou qui invoquent d'autres motifs importants comme la maladie ou l'invalidité. La Cour suprême statue
+
 sur les demandes de dispense.
 5 A l'expiration d'une période, nul n'est tenu d'accepter une réélection.
 
@@ -707,6 +718,7 @@ Pour le surplus, l'article 15, 4e alinéa est applicable.
 Art. 59
 Dispositions d'exécution
 Le Grand Conseil règle par voie de décret les détails concernant l'organisation et la procédure.
+
 8. Tribunaux du travail
 Art. 60
 Principe, valeur litigieuse
@@ -717,7 +729,6 @@ surgissent entre employeurs ou employeuses et travailleurs ou travailleuses.
 
 concurrence de la valeur litigieuse déterminée par le Code de procédure civile.
 Art. 61
-
 Compétence
 Est compétent le tribunal du travail de la commune ou de l'arrondissement (art. 63. 2e al.) dans laquelle
 ou lequel se trouve le domicile de la partie défenderesse, ou l'entreprise ou le ménage pour lesquels le
@@ -766,6 +777,7 @@ refus d'une fonction communale.
 2 Le conseil municipal ou, si plusieurs communes forment un arrondissement, une délégation des conseils
 
 communaux respectifs statue sur le refus d'accepter l'élection. La décision peut être attaquée
+
 conformément à la législation sur les communes.
 Art. 67
 Autorité de jugement
@@ -836,7 +848,6 @@ aux assesseurs ou assesseuses.
 
 Art. 73
 Nomination
-
 1 Le conseil communal nomme les membres de l'office des locations. Si plusieurs communes sont
 
 réunies, l'autorité de nomination est une délégation des conseils communaux composée
@@ -885,6 +896,7 @@ nécessaire.
 4 Si plusieurs communes se réunissent pour former un office des locations, les frais y afférents sont
 
 répartis proportionnellement au nombre d'habitants des communes à moins que celles-ci ne décident une
+
 autre répartition.
 5 Le canton participe, jusqu'à concurrence d'un montant fixé par le Conseil-exécutif, aux frais des cours
 
@@ -944,6 +956,7 @@ nominations. La Direction de la justice, des affaires communales et des affaires
 entendue au préalable.
 Art. 81b [Introduit le 6. 6. 2000]
 Modification du taux d'occupation
+
 1 Il est possible, sous réserve de l'accord de la personne concernée et de la Cour suprême, de modifier le
 
 taux d'occupation du Parquet général au cours de la période de fonction. La Direction de la justice, des
@@ -956,7 +969,6 @@ des mineurs. La Direction de la justice, des affaires communales et des affaires
 entendue au préalable.
 Art. 82
 Election et nomination
-
 1 Le Grand Conseil élit le procureur général ou la procureure générale. La Cour suprême peut proposer
 
 une ou plusieurs personnes en vue de l'élection. Le Conseil-exécutif peut compléter cette proposition.
@@ -1015,7 +1027,6 @@ En cas de surcharge durable ou pour d'autres motifs importants, la Cour suprême
 Parquet général, désigner en qualité de procureur ou procureure extraordinaire une personne remplissant
 les conditions de nomination à cette fonction.
 Art. 89
-
 Autres tâches
 1 Les procureurs ou procureures régionaux surveillent les autorités de poursuite pénale énoncées à
 
@@ -1062,6 +1073,7 @@ régime applicable aux mineurs délinquants.
 2 Les procureurs et procureures des mineurs sont placés sous la surveillance de la chambre pénale
 
 compétente.
+
 Art. 95
 b Suppléance
 En cas d'empêchement, la chambre pénale compétente pourvoit à la suppléance. Elle est autorisée à
@@ -1072,7 +1084,6 @@ c Rapport
 Les procureurs et procureures des mineurs font rapport chaque année à la Cour suprême et à la Direction
 de la justice, des affaires communales et des affaires ecclésiastiques sur l'administration de la justice
 applicable aux mineurs délinquants.
-
 III. Comptes rendus judiciaires
 Art. 97
 Principe
@@ -1120,7 +1131,6 @@ cas du 1er alinéa, chiffre 4 peut autoriser les personnes composant le Ministè
 un autre lieu s'il n'en résulte aucun inconvénient pour l'administration de la justice.
 Art. 103
 Interdiction d'informer
-
 Il est interdit à toutes les autorités judiciaires de s'entretenir d'un litige pendant avec les parties en dehors
 de la procédure.
 Art. 104
@@ -1167,6 +1177,7 @@ et les sommes d'argent saisies à des fins de sûreté.
 2 Un décret du Grand Conseil règle les détails de la rémunération et de l'administration des consignations
 
 judiciaires et des valeurs.
+
 Art. 108
 Personnel, locaux, ressources
 Le canton met à la disposition des autorités judiciaires et du Ministère public le personnel requis de même
@@ -1178,7 +1189,6 @@ Les fonctionnaires de l'ordre judiciaire à fonction accessoire ont droit, pour 
 indemnisation du canton. Le Conseil-exécutif règle les détails par voie d'ordonnance.
 V. Dispositions transitoires et finales
 Art. 110
-
 Disposition transitoire
 1 Le Conseil-exécutif ordonne des élections de renouvellement général pour le reste de la période de
 
@@ -1216,6 +1226,7 @@ tribunal dans le district de Büren (RSB 152.371.51),
 tribunal dans le district de Fraubrunnen (RSB 152.372.11),
 8. décret du 3 mai 1983 concernant l'organisation du greffe du tribunal et de l'office des poursuites
 et faillites dans le district de Fraubrunnen (RSB 152.372.111),
+
 9. décret du 15 février 1966 concernant l'organisation de la préfecture et de la présidence du
 tribunal dans le district de Laufon (RSB 152.372.51),
 10. décret du 22 février 1956 concernant l'organisation de la préfecture et de la présidence du
@@ -1228,7 +1239,6 @@ dans le district de Seftigen (RSB 152.373.61),
 tribunal dans le district de Signau (RSB 152.373.71),
 14. décret du 5 mars 1951 concernant l'organisation de la préfecture et de la présidence du tribunal
 dans le district de Trachselwald (RSB 152.373.91),
-
 15. décret du 16 novembre 1949 concernant l'organisation des fonctions de préfet et de président du
 tribunal dans le district de Wangen (RSB 152.374.01),
 16. décret du 3 mai 1983 concernant l'organisation du greffe du tribunal et de l'office des poursuites
@@ -1267,6 +1277,7 @@ Courtelary (RSB 165.171.1),
 Fraubrunnen (RSB 165.221),
 35. règlement du 9 décembre 1985 concernant les attributions des présidents du tribunal du district
 de Fraubrunnen (RSB 165.221.1),
+
 36. décret du 15 mai 1951 concernant l'organisation des autorités judiciaires dans le district
 d'Interlaken (RSB 165.231),
 37. règlement du 29 août 1951 sur les attributions des présidents du tribunal du district d'Interlaken
@@ -1279,7 +1290,6 @@ Konolfingen (RSB 165.241.1),
 Moutier (RSB 165.271),
 41. règlement du 1er juin 1961 sur les attributions des présidents du tribunal du district de Moutier
 (RSB 165.271.1),
-
 42. décret du 9 novembre 1971 concernant l'organisation des autorités judiciaires dans le district de
 Nidau (RSB 165.291),
 43. règlement du 17 juin 1986 concernant les attributions des présidents du tribunal du district de
@@ -1319,6 +1329,7 @@ obligations du 4 octobre 1991 (modification du droit des sociétés anonymes, ar
 la CEDH (RSB 271.14),
 60. arrêté du Conseil-exécutif du 28 janvier 1947 concernant l'encaissement de frais de justice par
 les greffiers des tribunaux (RSB 278.32),
+
 61. décret du 20 novembre 1969 concernant l'organisation du greffe du tribunal et de l'office des
 poursuites et faillites dans le district de Nidau (RSB 282.222.9),
 62. décret du 8 septembre 1936 concernant les agents de poursuites (RSB 282.31),
@@ -1330,7 +1341,6 @@ faillites du district de Berne (RSB 282.813.1),
 poursuites et faillites des districts de Berne, Bienne, Berthoud et Thoune (RSB 282.813.2).
 Art. 113
 Entrée en vigueur
-
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 14 mars 1995
 Au nom du Grand Conseil,
@@ -1368,9 +1378,12 @@ ROB 03–43; en vigueur dès le 1. 8. 2003
 16.9.2004 L
 ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
 22.11.2005 L
+
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+10.4.2008 L
+ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
