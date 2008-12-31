@@ -1,126 +1,343 @@
 ---
 jurisdiction: "NE"
 number: "410.810"
-title: "Arrêté sur l'orientation scolaire et professionnelle"
+title: "Loi sur l'orientation scolaire et professionnelle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61069/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/61070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11552"
 format: "pdf"
 ---
 
 410.810
-14
-décembre
-1981
+4
+novembre
+2008
 
-Arrêté
-sur l'orientation scolaire et professionnelle
+Loi
+sur l'orientation scolaire et professionnelle (LOSP)
 
-Etat au
-24 mai 2006
+Le Grand Conseil de la République et Canton de Neuchâtel,
+vu l'article 34 de la Constitution cantonale, du 24 septembre 20001);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+20022);
+vu l'ordonnance fédérale sur la formation professionnelle (OFPr), du 19
+novembre 20033);
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19844);
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20055);
+sur la proposition du Conseil d'Etat, du 10 septembre 2008,
+décrète:
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781) et son
-ordonnance d'exécution, du 7 novembre 19792);
-vu la loi sur l'enseignement primaire, du 18 novembre 19083);
-vu la loi sur l'enseignement secondaire, du 22 avril 19194), révisée notamment
-le 10 décembre 1962;
-considérant qu'il y a lieu de préciser les buts et l'organisation de l'orientation
-scolaire et professionnelle;
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
-arrête:
+CHAPITRE 1
+Dispositions générales
+Champ
+d'application
 
-But
-
-Article premier L'orientation scolaire et professionnelle, ci-après: orientation,
-a pour mission d'aider les jeunes gens et les adultes à choisir une voie de
-formation scolaire, professionnelle ou universitaire, un emploi ou une carrière.
-
-Principe
-
-Art. 2 L'orientation est facultative et gratuite.
-
-Modalités
-
-Art. 3 1L'orientation s'exerce par l'élaboration et la diffusion d'une information
-générale et par des consultations individuelles.
+Article premier 1La présente loi assure la mise en œuvre de la législation
+fédérale dans le domaine de l’orientation scolaire et professionnelle (ci-après:
+orientation) vers tous les niveaux de formation et de qualification scolaires ou
+professionnelles.
 2
 
-Dans le cadre de la scolarité obligatoire, elle peut revêtir la forme de stages
-en entreprise. Par différentes démarches, elle peut également faciliter le
-placement en apprentissage.
-Organisation
+Elle règle en particulier les prestations de l'orientation vers toutes les filières
+scolaires et professionnelles du degré secondaire 2 ainsi que vers celles du
+degré tertiaire, y compris les hautes écoles spécialisées et les universités.
+3
 
-Art. 45) 1Le Département de l'éducation, de la culture et des sports (ci-après:
-le département) est chargé de l'orientation.
+Elle régit également les prestations d'orientation et de psychologie scolaires
+fournies par les organes chargés de l'orientation.
+Buts
+
+Art. 2 1Le canton, par sa politique de l'orientation scolaire et professionnelle,
+met en place un service d'information et de conseil qui permet aux individus
+d'élaborer des projets professionnels ou de formation en vue de développer
+leurs compétences et de s'épanouir aux niveaux professionnel et personnel
+tout au long de leur vie active, en tenant compte de leurs aspirations et de
+leurs aptitudes, ainsi que du marché du travail et de l'emploi, afin de favoriser
+leur intégration dans la société, en particulier dans le monde du travail et dans
+leur environnement personnel.
 2
 
-Il confie cette tâche à un service cantonal et à des offices régionaux.
+Par sa politique de l'orientation scolaire et professionnelle, le canton vise en
+particulier à:
 
-Service cantonal
-
-Art. 5 1Le service cantonal coordonne et contrôle l'activité des offices
-régionaux.
-2
-
-Il diffuse la documentation et les informations nécessaires au fonctionnement
-des offices.
-
-RLN VIII 129
+FO 2008 No 52
 1)
-RS 412.10; actuellement L du 28 mars 1984
+RSN 101
 2)
-RS 412.101
+RS 412.10
 3)
-RSN 410.10
+RS 412.101
 4)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+RSN 410.10
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 414.10
 
 1
 
 410.810
-Art. 6 1Le service cantonal assure la liaison avec les autorités communales,
-les écoles et les milieux économiques.
+a) aider les jeunes et les adultes à choisir un parcours de formation, de
+réorientation, d'insertion, de réinsertion ou de reconversion scolaires ou
+professionnelles qui soit en accord avec leur personnalité, leurs aspirations
+et leurs aptitudes, en tenant compte des réalités du contexte social, culturel
+et économique, notamment des exigences du monde du travail;
+b) favoriser une approche éducative personnalisée et continue au service de la
+personne qui consulte, en établissant avec elle une relation de confiance et
+en l'aidant à prendre des décisions réalistes qu'elle pourra assumer de
+manière responsable et autonome;
+c) établir une collaboration et un partenariat avec les instances concernées
+par les champs d'activité de l'orientation;
+d) contribuer à la promotion de la formation continue des adultes;
+e) contribuer à une meilleure intégration des personnes actives dans le monde
+du travail en collaborant au besoin à la reconnaissance des qualifications
+acquises par des voies informelles;
+f) faire évoluer les prestations de l'orientation en fonction des nouveaux
+besoins des personnes, de la société et du monde du travail;
+g) favoriser l'égalité des chances sur le plan social ainsi que l'égalité effective
+entre les hommes et les femmes;
+h) collaborer à la réduction des inégalités frappant les personnes handicapées
+ainsi que les personnes fragiles sur le plan psychologique ou social;
+i) contribuer à améliorer la qualité des prestations fournies.
+3
+
+Le canton veille à une application coordonnée du droit fédéral dans le
+domaine de l'orientation, et il encourage la collaboration avec les autres
+cantons en s’appuyant sur les recommandations émanant d’instances
+intercantonales.
+4
+
+Le canton encourage le développement de l'orientation scolaire et
+professionnelle. Il participe à des mesures de développement sous la forme
+d’études, de projets pilotes ou de recherches sur l'orientation.
+Prestations
+
+Art. 3 Les prestations consistent en un service d’information et un service de
+conseil personnalisé en orientation scolaire et professionnelle ainsi qu'en
+psychologie scolaire.
+
+Information
+
+Art. 4 L’information consiste en particulier en des renseignements sur les
+professions et les filières de formation et de perfectionnement; elle peut
+prendre la forme de stages d'information en milieu professionnel.
+
+Conseil
+
+Art. 5 Le conseil personnalisé s’exerce par des consultations individuelles ou
+en groupe. Il a pour but de permettre à la personne qui consulte de prendre
+des décisions autonomes et responsables répondant à ses aptitudes et
+aspirations, en tenant compte des réalités du contexte social, culturel et
+économique.
+
+Psychologie
+scolaire
+
+Art. 6 Les prestations de psychologie et d'orientation scolaires se conforment
+aux dispositions légales et réglementaires applicables, en particulier en
+matière de scolarité.
+
 2
 
-Il collabore avec les organes responsables de la Confédération et des autres
-cantons.
+410.810
+Objectivité
+
+Art. 7 Les informations sur les professions et les formations répondent à des
+critères d'objectivité et de neutralité.
+
+Confidentialité
+
+Art. 8 La confidentialité des prestations de l’orientation est garantie. Des
+informations peuvent être transmises à des tiers avec l’accord et dans l’intérêt
+des consultants et des consultantes.
+
+Absence de
+sélection
+
+Art. 9 Le service compétent et les offices régionaux s’abstiennent de
+procéder à toute mesure de sélection à la demande de tiers lorsqu'ils offrent
+une prestation de service public.
+
+Qualité des
+prestations
+
+Art. 10 1L'orientation veille au développement de la qualité de ses
+prestations.
+2
+
+Le développement de la qualité des prestations se base, dans la mesure du
+possible, sur des principes résultant d’un accord entre les cantons et/ou entre
+la Confédération et les cantons.
+Collaboration
+
+Art. 11 1Le service compétent collabore avec les partenaires du secteur
+public ou privé concernés par ses champs d'activité, notamment les parents,
+les écoles, les centres de formation, les hautes écoles, les organisations du
+monde du travail, les institutions sociales et les instances chargées des
+mesures du marché du travail et de la réinsertion professionnelle.
+2
+
+Il veille à promouvoir avec ses partenaires des projets interinstitutionnels.
+
+Qualification des
+collaborateurs et
+collaboratrices
+
+Art. 12 1Les conseillers et conseillères en orientation ont une formation
+spécialisée reconnue par la Confédération.
+2
+
+Les personnes actives dans le domaine de l'orientation suivent une formation
+continue et des perfectionnements afin de répondre aux exigences de leur
+pratique en maintenant à jour leurs connaissances et compétences.
+3
+
+Le canton facilite l'accès à cette formation continue.
+
+CHAPITRE 2
+Organisation et exécution
+Conseil d'Etat
+
+Art. 13 1Le Conseil d'Etat définit la politique cantonale de l'orientation scolaire
+et professionnelle dans le cadre de la présente loi et de la législation fédérale.
+2
+
+Il pourvoit à l'exécution du droit fédéral, des conventions intercantonales et du
+droit cantonal. Il arrête les dispositions d'application nécessaires. Il peut
+déléguer une partie de ses pouvoirs de réglementation au département qu'il
+désigne.
+3
+
+Il consulte au besoin les différents organes chargés de l'orientation aux
+niveaux fédéral, intercantonal, cantonal et régional ainsi que les organisations
+du monde du travail et collabore avec eux.
+Département
+
+Art. 14 1Le département désigné par le Conseil d'Etat assume la
+responsabilité de la mise en œuvre de la politique de l'orientation dans le cadre
+des dispositions du droit fédéral, des conventions intercantonales et du droit
+cantonal.
+
+3
+
+410.810
+2
+
+Il assure la coordination avec d’autres secteurs concernés par l’orientation
+dont ceux de l'enseignement obligatoire, des services parascolaires, de la
+formation professionnelle et universitaire, des hautes écoles, de l’emploi, de
+l'action sociale, de la réinsertion professionnelle. Il collabore avec les autres
+départements.
+3
+
+Dans l’accomplissement de ses tâches, il consulte au besoin les différents
+organes de l'orientation aux niveaux fédéral, intercantonal, cantonal et régional
+ainsi que les organisations du monde du travail et collabore avec eux.
+Service compétent Art. 15
+
+1
+
+Le service compétent en matière d'orientation scolaire et
+professionnelle et de psychologie scolaire est le service désigné par le Conseil
+d'Etat. Il est chargé d'appliquer les mesures relevant de la politique de
+l'orientation et de mettre en place les prestations qui en découlent; il en exerce
+la surveillance dans le cadre des dispositions du droit fédéral, des conventions
+intercantonales et du droit cantonal.
+
+2
+
+Il coordonne et contrôle les activités des offices régionaux.
+
+3
+
+Il exerce les compétences et les attributions conférées par la présente loi et
+ses dispositions d'exécution en matière d'orientation quand elles ne sont pas
+dévolues à un autre organe.
+4
+
+Il collabore avec les autres services du département et des autres
+départements, en particulier ceux ayant un lien avec l'enseignement, les
+services parascolaires, la formation professionnelle et générale, la formation
+dans les hautes écoles, l'action sociale, l'aide à l'intégration, l'emploi et la
+réinsertion professionnelle.
+5
+
+Dans l’accomplissement de ses tâches, il consulte au besoin les différents
+organes de l'orientation aux niveaux fédéral, intercantonal et régional ainsi que
+les organisations du monde du travail et collabore avec eux.
 Offices régionaux
 
-Art. 7 1Les offices régionaux assument les tâches découlant de l'orientation
-dans les secteurs qui leur sont impartis.
+Art. 16 Les offices régionaux assument les différentes prestations en matière
+d'orientation et de psychologie scolaire dans les secteurs géographiques et
+d'activité qui leur sont attribués, en application des dispositions du droit fédéral,
+des conventions intercantonales et du droit cantonal.
+
+Commission de
+l'orientation
+
+Art. 17 1Au début de chaque période législative, le Conseil d'Etat nomme une
+commission consultative cantonale de l'orientation scolaire et professionnelle
+(ci-après: la commission).
 2
 
-Ils sont au service des personnes qui demandent conseil. Ils s'abstiennent de
-procéder à toute mesure de sélection à la demande de tiers et de
-communiquer à quiconque le résultat des consultations.
-Personnel
+Le Conseil d'Etat détermine la composition, le fonctionnement et les
+compétences de la commission.
 
-Art. 8 L'orientation est confiée à des conseillers dont la formation est
-reconnue par la Confédération.
+CHAPITRE 3
+Dispositions financières
+Principe
 
-Financement
+Art. 18 1Les dépenses inhérentes à l'orientation et à la coordination
+intercantonale sont à la charge du canton.
+2
 
-Art. 9 Les dépenses inhérentes à l'orientation sont à la charge de l'Etat.
+Elles peuvent être financées ou subventionnées par des tiers notamment
+dans le cadre de la collaboration interinstitutionnelle.
+Gratuité des
+prestations
 
-Dispositions
-transitoires et
-finales
+4
 
-Art. 10 Le présent arrêté abroge le règlement sur l'orientation professionnelle
-et le placement en apprentissage, du 23 mai 19446).
-Art. 117) Le département est chargé de l'exécution du présent arrêté qui entre
-immédiatement en vigueur et qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Art. 19 1Les prestations de l'orientation citées à l'article 3 sont gratuites pour
+les jeunes et les adultes.
 
-6)
-7)
+410.810
+2
+
+Le domicile des personnes qui consultent peut être pris en considération pour
+déterminer la gratuité, sous réserve d'accords intercantonaux.
+3
+
+Des prestations d'intérêt public spécifiques ou élargies peuvent être
+partiellement ou totalement mises à la charge des bénéficiaires sous forme
+d'émoluments.
+Emoluments et
+subventions
+
+Art. 20 1Le Conseil d'Etat établit la liste des prestations payantes au sens de
+l'article 19.
+2
+
+Il en fixe les émoluments et les éventuelles modalités de subventionnement.
+
+CHAPITRE 4
+Dispositions transitoires et finales
+Promulgation
+
+Art. 21
+
+1
+
+La présente loi est soumise au référendum facultatif.
 
 2
 
-RLN I 840
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+
+3
+
+Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
+Loi promulguée par le Conseil d'Etat le 8 décembre 2008.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2009.
+
+5
