@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/66905/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13012"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ bemessen sich nach dem Zeitaufwand.
 
 § 3
 
-Zeitaufwand
+Zeitaufwand 6
 
 1 Die Gebühr nach Zeitaufwand ist gestützt auf das Leistungslohnband des die Amtshandlung ausführenden Personals
 wie folgt zu berechnen:
@@ -45,73 +45,71 @@ Stundenansatz in Fr.
 
 1
 
-42.-
+50.–
 
 2
 
-48.-
+55.–
 
 3
 
-53.-
+61.–
 
 4
 
-59.-
+67.–
 
 5
 
-70.-
+74.–
 
 6
 
-76.-
+81.–
 
 7
 
-84.-
+90.–
 
 8
 
-93.-
+99.–
 
 9
 
-109.-
+114.–
 
 10
 
-120.-
+125.–
 
 11
 
-132.-
+137.–
 
 12
 
-145.-
+151.–
 
-2 Sind an der Amtshandlung mehrere Personen in der gleichen Berufsgruppe beteiligt, ist der Zeitaufwandtarif des
-durchschnittlichen Leistungslohnbandes anwendbar.
-3 Für Auszubildende werden Fr. 15.- je Stunde berechnet.
+2 Für Auszubildende werden Fr. 20.– je Stunde berechnet.
 
 § 4
 
 Nachnahme
 
-Der Höchstbetrag für die Erhebung amtlicher Kosten durch Nachnahme beträgt Fr. 300.-.
+Der Höchstbetrag für die Erhebung amtlicher Kosten durch Nachnahme beträgt Fr. 300.–.
 § 5
 
 Verzugszins
 
 1 Ist die zahlungspflichtige Person in Verzug, so hat sie einen Verzugszins von 5 Prozent zu entrichten.
-2 Auf die Erhebung des Verzugszinses wird verzichtet, wenn dessen Betrag Fr. 20.- nicht übersteigt.
+2 Auf die Erhebung des Verzugszinses wird verzichtet, wenn dessen Betrag Fr. 20.– nicht übersteigt.
 
 § 6
 
 Änderung bisherigen Rechts
-1. Gebührentarif ANAG
 
+1. Gebührentarif ANAG
 Die Verordnung vom 20. Oktober 1998 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der
 Ausländer (Gebührentarif ANAG) 3 wird wie folgt geändert: ...
 § 7
@@ -144,3 +142,7 @@ SR 142.241
 5
 
 NG 521.123
+
+6
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2577; in Kraft seit 1. Januar 2009
