@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/68860/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/68862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "pdf"
 ---
@@ -89,13 +89,19 @@ der kantonalen Verwaltung.
 Das Personalamt arbeitet mit den führungsverantwortlichen Linienstellen
 unmittelbar zusammen. Es kann zu allen Personal- und Organisationsentscheiden Stellung nehmen.
 4
+
 Die Vorgesetzten haben wichtige Personalentscheide, wie Anstellung,
-Umgestaltung des Dienstverhältnisses, Laufbahngestaltung oder Entlassung, frühzeitig mit dem Personalamt abzusprechen. Ist das Personalamt
-nicht einverstanden, so erstattet es einen Mitbericht an die Departementsvorsteherin oder den Departementsvorsteher, die in diesen Fällen
-entscheiden. Treffen sie Entscheide, welche die personalpolitischen
+Umgestaltung
+des
+Dienstverhältnisses,
+Laufbahngestaltung
+oder
+Entlassung, frühzeitig mit dem Personalamt abzusprechen. Ist das
+Personalamt nicht einverstanden, so erstattet es einen Mitbericht an die
+Departementsvorsteherin oder den Departementsvorsteher, die in diesen
+Fällen entscheiden. Treffen sie Entscheide, welche die personalpolitischen
 Grundsätze des Regierungsrates verletzen, so informiert das Personalamt
 den Regierungsrat.
-
 Art. 6
 
 Personalkommission
@@ -184,9 +190,9 @@ Arbeitszeit
 Die wöchentliche Normalarbeitszeit beträgt 42 Stunden.
 
 2
+
 Die Vorgesetzten sind dafür verantwortlich, dass die Vorschriften über die
 Arbeitszeit eingehalten werden.
-
 Art. 11
 
 Arbeitszeitmodelle
@@ -265,9 +271,11 @@ Die Angestellten sind verpflichtet Überstunden zu leisten, wenn dies eine
 ausserordentliche Geschäftslast oder dringende Arbeiten erfordern und dies
 den Angestellten zugemutet werden kann.
 2
+
 Überstunden sind Arbeitsstunden, welche über die vereinbarte Arbeitszeit
 hinaus geleistet werden, wenn die Zeitreserven der gleitenden Arbeitszeit
 ausgeschöpft sind.
+
 3
 
 Überstunden werden nur anerkannt, wenn die Vorgesetzten sie
@@ -292,10 +300,10 @@ entschädigt:
 a. wenn sie innerhalb des Leistungsauftrags liegen oder
 b. wenn bei Überstunden ausserhalb des Leistungsauftrags die Zustimmung des Regierungsrats nach Absatz 3 vorliegt.
 7
+
 Leiterinnen und Leiter von Ämtern oder Abteilungen erhalten keine
 Entschädigung für Überstunden. Der Regierungsrat kann im Einzelfall
 Ausnahmen bewilligen.
-
 Art. 16
 
 Nebenbeschäftigung
@@ -324,7 +332,8 @@ den Sozialzulagen.
 Wird die Stelle aufgehoben und besteht für die Angestellten eine
 besondere Härte, so erhalten Angestellte nach acht Dienstjahren einen
 Monatslohn. Ihr Anspruch erhöht sich um einen Monatslohn für je drei
-weitere Dienstjahre bis zum Maximum von fünf Monatslöhnen bei 20 Dienstjahren.
+weitere Dienstjahre bis zum Maximum von fünf Monatslöhnen bei
+20 Dienstjahren.
 
 Personalverordnung
 
@@ -392,7 +401,8 @@ befreit.
 
 Unbezahlter oder bezahlter Urlaub kann bewilligt werden, wenn besondere
 Umstände vorliegen, wie insbesondere gesundheitliche oder familiäre
-Gründe, freiwillige gemeinnützige Dienstleistungen oder berufliche Weiterbildung.
+Gründe, freiwillige gemeinnützige Dienstleistungen oder berufliche
+Weiterbildung.
 3
 
 Urlaubsgesuche sind schriftlich zu begründen. Bei Entscheiden über
@@ -425,6 +435,7 @@ unbezahltem Urlaub von mehr als zehn Arbeitstagen und bezahltem
 Urlaub bis zu zehn Arbeitstagen pro Jahr;
 c. der Regierungsrat bei bezahltem Urlaub von mehr als zehn Arbeitstagen.
 7
+
 Freiwillig bezahlter Urlaub kann mit der Auflage verbunden werden, das
 Dienstverhältnis bis zu drei Jahre fortzusetzen. Wird das Dienstverhältnis auf
 Gesuch hin oder aus eigenem Verschulden vorzeitig aufgelöst, so sind die
@@ -536,10 +547,10 @@ Der Leistungslohn ist jener Lohnbestandteil, der jährlich aufgrund der
 Leistungsbeurteilung sowie aufgrund der Position innerhalb des Leistungslohnbandes, beziehungsweise in bezug auf die Lohnleitlinie, neu bestimmt
 wird.
 2
+
 Die Leistungsbeurteilung stützt sich auf die ganzheitliche Beurteilung der
 persönlichen Arbeitsleistungen und des persönlichen Beitrages für eine
 erfolgreiche Zusammenarbeit. Sie ist Teil des Personalgesprächs.
-
 Art. 27
 
 Treueprämien
@@ -562,6 +573,7 @@ gilt nicht als Dienstzeit.
 
 Treueprämien werden aufgrund des durchschnittlichen Pensums der
 letzten fünf Jahre berechnet.
+
 Art. 28
 
 Steuerung des gesamten Personalaufwandes
@@ -646,6 +658,7 @@ Art. 33
 Sozialzulagen
 
 1
+
 Kinderzulagen werden aufgrund der gesetzlichen Grundlagen ausgerichtet5. Verwenden Angestellte die Kinderzulagen nicht für den Unterhalt
 des Kindes, so kann die für die Anstellung zuständige Stelle nach Absprache
 mit dem Personalamt die Zulage unmittelbar dem Kind, der Obhutsperson
@@ -690,12 +703,12 @@ entschädigungen fallen an den Arbeitgeber.
 Erwerbsausfall-
 
 4
+
 Der Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur Folge.
 Krankheits-, Unfall- und Feiertage, die in die Zeit des Mutterschaftsurlaubs
 fallen, können nicht nachbezogen werden. Dies gilt auch für die Schulferien
 der Lehrerinnen, sofern neben dem Mutterschaftsurlaub mindestens vier
 Wochen Ferien pro Kalenderjahr bezogen werden können.
-
 Art. 35
 
 Unfallversicherung
@@ -715,7 +728,17 @@ Arbeitsunfähig ist, wem wegen Krankheit oder Unfall die Fortsetzung der
 Arbeit nicht zugemutet werden kann.
 2
 
-Für eine Arbeitsunfähigkeit von mehr als drei Arbeitstagen ist unaufgefordert ein Arztzeugnis vorzulegen.
+Für eine Arbeitsunfähigkeit von mehr
+unaufgefordert ein Arztzeugnis vorzulegen.
+
+als
+
+drei
+
+Arbeitstagen
+
+ist
+
 3
 
 Gibt der gesundheitliche Zustand von Angestellten zu Besorgnis Anlass
@@ -735,13 +758,12 @@ beispielsweise Nacht- oder Sonntagszulagen oder besondere Prämien.
 2
 
 Der Regierungsrat schliesst für Arbeitsunfähigkeit wegen Krankheit eine
-Kollektiv-Krankentaggeldversicherung ab dem 91. Tag für den vollen Lohn
-ab. Die Hälfte der Prämie tragen die Angestellten.
+Kollektiv-Krankentaggeldversicherung ab dem 91. Tag ab. Die Hälfte der
+Prämie tragen die Angestellten.9
 3
 
-Allfällige Leistungen aus Kranken- oder anderen Sozialversicherungen
-oder von haftpflichtigen Dritten sowie Einkünfte aus einem Ersatzerwerb
-fallen für die Dauer der Lohnfortzahlung dem Arbeitgeber zu.
+...10
+
 Art. 38
 
 Arbeitsverhinderung wegen Dienstleistung
@@ -756,7 +778,8 @@ Art. 39
 
 141.11
 
-Lohnfortzahlung bei Arbeitsverhinderung wegen Dienstleistung
+Lohnfortzahlung bei Arbeitsverhinderung
+wegen Dienstleistung
 
 1
 
@@ -764,19 +787,26 @@ Bei Arbeitsverhinderung wegen Dienstleistung bestehen folgende
 Ansprüche auf Lohnfortzahlung:
 a. 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für
 Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten
-während der Rekrutenschule als Angehörige der Armee9 oder während
-des ersten Einsatzes im zivilen Ersatzdienst10, sofern die
+während der Rekrutenschule als Angehörige der Armee11 oder während
+des ersten Einsatzes im zivilen Ersatzdienst12, sofern die
 zivildienstpflichtige Person die Rekrutenschule nicht besucht oder nicht
 bestanden hat;
 b. 100 Prozent des Lohnes in den ersten vier Wochen und anschliessend
 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für
 Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten
-während den übrigen obligatorischen Ausbildungsdiensten als Angehörige der Armee, während den obligatorischen Ausbildungsdiensten des
-Rotkreuzdienstes11, des Zivilschutzes12, der Feuerwehrkader und
-Spezialisten13 sowie während weiterer Einsätze im zivilen Ersatzdienst.
+während den übrigen obligatorischen Ausbildungsdiensten als
+Angehörige
+der
+Armee,
+während
+den
+obligatorischen
+Ausbildungsdiensten des Rotkreuzdienstes13, des Zivilschutzes14, der
+Feuerwehrkader und Spezialisten15 sowie während weiterer Einsätze im
+zivilen Ersatzdienst.
 2
 
-Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste14, entscheidet der Regierungsrat über die Lohnfortzahlung.
+Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste16, entscheidet der Regierungsrat über die Lohnfortzahlung.
 3
 
 Sind Angestellte pro Kalenderjahr während mehr als einem Monat wegen
@@ -801,6 +831,7 @@ Art. 41
 Beschützende Arbeitsplätze
 
 1
+
 Der Regierungsrat kann zusätzlich zu den bewilligten Stellen beschützende
 Arbeitsplätze für die berufliche Eingliederung und Wiedereingliederung
 anbieten.
@@ -811,7 +842,6 @@ Eingliederung
 und
 Wiedereingliederung sind zeitlich befristet.
 2
-
 Beschützende Arbeitsplätze für die Beschäftigung erwerbsbehinderter
 Personen werden im Stellenplan im Rahmen der verbleibenden
 Arbeitsleistung aufgeführt.
@@ -826,21 +856,21 @@ Ergänzendes Recht
 
 Soweit das kantonale Personalrecht einen bestimmten Fall nicht regelt, gilt
 das Schweizerische Obligationenrecht ergänzend.
+
+Personalverordnung
+
 Art. 43
-1
+
+141.11
 
 Übergangsbestimmungen zum Lohn
+
+1
 
 Beim Wechsel zum neuen Lohnsystem wird der bisherige Lohn der
 Angestellten als Berechnungsgrundlage für das neue Lohnsystem
 übernommen.
-
-Personalverordnung
-
-141.11
-
 2
-
 Liegt der bisherige Jahreslohn ausserhalb des Leistungslohnbandes, so
 muss dieser Lohn innerhalb von drei Jahren so angepasst werden, dass er
 als Grundlohn innerhalb des Leistungslohnbandes liegt.
@@ -857,15 +887,14 @@ Art. 44
 
 1
 
-Art. 9 der Zivilstandsverordnung vom 13. November 198715 wird wie folgt
+Art. 9 der Zivilstandsverordnung vom 13. November 198717 wird wie folgt
 geändert:
 Der Regierungsrat stellt einen Zivilstandsinspektor und einen oder mehrere
 Stellvertreter an.
-
 2
 
 Die Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung
-und Konkurs vom 26. Mai 191316 wird wie folgt geändert:
+und Konkurs vom 26. Mai 191318 wird wie folgt geändert:
 a. Art. 2 Abs. 1
 1
 Die Betreibungsbeamten und ihre Stellvertreter werden vom
@@ -875,14 +904,14 @@ b. Art. 3 Abs. 2
 Der Regierungsrat stellt die Konkursbeamten und ihre Stellvertreter an.
 3
 
-Art. 2 Abs. 1 der Versteigerungsverordnung vom 4. September 198717 wird
+Art. 2 Abs. 1 der Versteigerungsverordnung vom 4. September 198719 wird
 wie folgt geändert:
 1
 Der Regierungsrat stellt den Versteigerungsbeamten und dessen
 Stellvertreter, die für das ganze Kantonsgebiet zuständig sind, an.
 4
 
-Art. 6 Bst. a der Kulturverordnung vom 25. April 198518 wird wie folgt
+Art. 6 Bst. a der Kulturverordnung vom 25. April 198520 wird wie folgt
 geändert:
 Dem Regierungsrat obliegen:
 a. die Wahl der Kulturförderungskommission und ihres Präsidenten, der
@@ -890,7 +919,7 @@ Kulturpflegekommission und ihres Präsidenten sowie die Anstellung der
 Fachberater für die Kulturpflege und des Mitarbeiters der
 Koordinationsstelle.
 5
-Art. 7 Abs. 2 der Vollziehungsverordnung zur eidgenössischen Militärorganisation (Militärverordnung) vom 11. Februar 193919 wird wie folgt
+Art. 7 Abs. 2 der Vollziehungsverordnung zur eidgenössischen Militärorganisation (Militärverordnung) vom 11. Februar 193921 wird wie folgt
 geändert:
 2
 Für jeden Sektionskreis stellt der Regierungsrat auf unverbindlichen
@@ -898,32 +927,32 @@ Doppelvorschlag des Einwohnergemeinderates einen Sektionschef an.
 6
 
 Art. 3 Abs. 1 der Ausführungsbestimmungen zum Bundesgesetz über Mass
-und Gewicht vom 25. März 197520 wird wie folgt geändert:
+und Gewicht vom 25. März 197522 wird wie folgt geändert:
 1
 Der Regierungsrat stellt einen Eichmeister an, der die Aufgaben der
 kantonalen Eichstätte besorgt.
 7
 
 Art. 2 Abs. 1 der Ausführungsbestimmungen über den Kaminfegerdienst
-vom 10. Februar 197521 wird wie folgt geändert:
+vom 10. Februar 197523 wird wie folgt geändert:
 1
 Der Regierungsrat stellt für jeden Kreis einen verantwortlichen
 Kreiskaminfegermeister an.
+
+Personalverordnung
+
 Art. 45
+
+141.11
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a. die Beamtenordnung vom 27. Oktober 197122;
+a. die Beamtenordnung vom 27. Oktober 197124;
 b. die Ausführungsbestimmungen über die Besoldungseinstufung des
-Staatspersonals vom 5. September 198923;
-
-Personalverordnung
-
-141.11
-
+Staatspersonals vom 5. September 198925;
 c. Art. 35a und 35b des Dienstreglements für das Polizeikorps vom 7. März
-198324.
+198326.
 Art. 46
 
 Ausführungsbestimmungen
@@ -949,10 +978,9 @@ Art. 47
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.25
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.27
 
 2
-
 Er kann das neue Lohnsystem sowie weitere Regelungen zu den
 Sozialversicherungen gestaffelt bis spätestens 1. Januar 1999 einführen.
 3
@@ -977,6 +1005,33 @@ Diese Verordnung unterliegt dem fakultativen Referendum.
 15
 16
 17
+
+LB XXV, 5; geändert durch den Nachtrag zur Spitalverordnung vom 26. Januar 2001,
+in Kraft seit 1. März 2001 (ABl 2001, 123), das Einführungsgesetz zum Bundesgesetz
+über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002, in Kraft
+rückwirkend seit 1. Januar 2002 (ABl 2002, 102), Nachtrag vom 21. April 2005, in Kraft
+seit 1. Juli 2005 (ABl 2005, 567), Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006
+(ABl 2006, 683), und Nachtrag vom 30. April 2009, in Kraft rückwirkend seit 1. Januar
+2009 (ABl 2009, 746)
+GDB 130.1
+Fassung gemäss Art. 14 Abs. 1 EG zum BG über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002
+Fassung gemäss Nachtrag vom 5. Mai 2006
+Gesetz über Familienzulagen für Arbeitnehmer (GDB 857.1)
+Fassung gemäss Nachtrag vom 21. April 2005
+SR 834.1
+SR 832.20
+Geändert durch Nachtrag vom 30. April 2009
+Aufgehoben durch Nachtrag vom 30. April 2009
+Art. 49 und 50 Militärgesetz, SR 510.10
+Art. 8 Zivildienstgesetz, SR 824.0
+Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
+Art. 16 Zivilschutzgesetz, SR 520.1
+Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
+Art. 65 ff. Militärgesetz, SR 510.10
+LB XX, 107
+
+Personalverordnung
+
 18
 19
 20
@@ -985,27 +1040,11 @@ Diese Verordnung unterliegt dem fakultativen Referendum.
 23
 24
 25
+26
+27
 
-LB XXV, 5; geändert durch den Nachtrag zur Spitalverordnung vom 26. Januar 2001,
-in Kraft seit 1. März 2001 (ABl 2001, 123), das Einführungsgesetz zum Bundesgesetz
-über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002, in Kraft
-rückwirkend seit 1. Januar 2002 (ABl 2002, 102), Nachtrag vom 21. April 2005, in Kraft
-seit 1. Juli 2005 (ABl 2005, 567), und Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli
-2006 (ABl 2006, 683)
-GDB 130.1
-Fassung gemäss Art. 14 Abs. 1 EG zum BG über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002
-Fassung gemäss Nachtrag vom 5. Mai 2006
-Gesetz über Familienzulagen für Arbeitnehmer (GDB 857.1)
-Fassung gemäss Nachtrag vom 21. April 2005
-SR 834.1
-SR 832.20
-Art. 49 und 50 Militärgesetz, SR 510.10
-Art. 8 Zivildienstgesetz, SR 824.0
-Art. 10 Verordnung über den Rotkreuzdienst, SR 513.52
-Art. 16 Zivilschutzgesetz, SR 520.1
-Art. 10 Abs. 3 Feuerschutzgesetz, GDB 546.1
-Art. 65 ff. Militärgesetz, SR 510.10
-LB XX, 107
+141.11
+
 LB V, 179, und XV, 99
 LB XX, 63
 LB XIX, 176
