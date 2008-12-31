@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.192"
 title: "Promotionsordnung für die Fachmittelschule"
 lang: "de"
-version: "2007-10-06"
-source: "https://www.lexfind.ch/tolv/113128/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/113132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20927"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Fassung gemäss Änderung vom 26. Sept. 2007 (GS 29, 347); in Kraft am 6. Okt. 2
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 414.192
 tionsentscheid. Die Jahresnote in den einzelnen Fächern entspricht dem arithmetischen Mittel aus allen erteilten Prüfungsnoten und wird auf die Dezimalstelle gerundet.
@@ -101,10 +101,8 @@ Wiederholung bewilligen.
 §6
 Wegweisung
 1
-Wer das 1. Jahr repetiert, muss im Zeugnis des Wintersemesters die
-Promotionsbedingungen erfüllen. Andernfalls muss sie oder er die Schule
-verlassen. Auf Antrag der Schülerin bzw. des Schülers kann der Lehrerkonvent unter bestimmten Bedingungen während des Sommersemesters eine
-Hospitation bewilligen.
+Wer das 1. Jahr repetiert, muss im Zeugnis des Wintersemesters die Promotionsbedingungen erfüllen. Andernfalls muss sie oder er die Schule verlassen. Auf Antrag der Schülerin bzw. des Schülers kann der Lehrerkonvent
+unter bestimmten Bedingungen während des Sommersemesters eine Hospitation bewilligen.
 2
 Schülerinnen und Schüler, die nach bereits einmal erfolgter Nichtbeförderung die Voraussetzungen von § 5 wiederum nicht erfüllen, müssen die
 Schule verlassen. Dies gilt auch bei freiwilliger Repetition.
@@ -126,19 +124,10 @@ des Schülers entschieden.
 3
 Die Promotionskonferenzen werden von einem Mitglied der Schulleitung geleitet.
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2009 – 6
 
 414.192
-§8
-Rechtsmittel
-1
-Gegen einzelne Fachnoten im Zeugnis kann gemäss § 84 Bst. b des
-Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Schulkommission
-Einsprache erhoben werden. Der Entscheid ist endgültig, wenn die angefochtene Bewertung keinen Einfluss auf die Promotion hat.
-2
-Gegen nicht endgültige Einspracheentscheide der Schulkommission
-kann gemäss § 85 Abs. 1 Bst. c des Schulgesetzes innert 20 Tagen seit der
-Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+§ 8 …1)
 §9
 Inkrafttreten
 1
@@ -152,5 +141,5 @@ Die Promotionsordnung für die Diplommittelschule vom 28. Januar
 
 4
 
-BGS 412.11
+Aufgehoben durch Änderung vom 22. Dez. 2008 (GS 29, 1065); in Kraft am 1. Jan. 2009.
 GS 27, 505
