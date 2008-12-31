@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.01"
 title: "LOI instituant l'office de l'assurance-invalidité pour le Canton de Vaud"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/91083/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/91087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18341"
 format: "pdf"
 ---
 
-Adopté le 14.09.1993, entrée en vigueur le 01.01.1995 - Etat au 01.07.2006 (en vigueur)
+Adopté le 14.09.1993, entrée en vigueur le 01.01.1995 - Etat au 01.01.2009 (en vigueur)
 
 LOI
 instituant l'office de l'assurance-invalidité pour le Canton de Vaud
@@ -123,11 +123,10 @@ Responsabilités
 La responsabilité pour dommages et la responsabilité pénale incombant à l'office AI dans l'exécution de ses tâches sont
 réglées conformément à l'article 66 LAI A.
 Art. 11
-Tribunal arbitral
+Tribunal arbitral 4
 1
 Le tribunal arbitral chargé de prononcer la privation de la faculté de traiter les assurés, de les fournir en médicaments ou
-en moyens auxiliaires (art. 26, al. 4, LAI) A, est institué conformément aux dispositions de la loi du 2 décembre 1959 sur le
-Tribunal des assurances B.
+en moyens auxiliaires (art. 26, al. 4 LAI A), est institué conformément à la loi sur la procédure administrative B.
 Art. 12
 Personnel du secrétariat AI et de l'office régional AI
 1
@@ -139,14 +138,14 @@ Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.01.1995.
+Entrée en vigueur : 01.01.1995.
 
 Tableau des modifications ( LOAI )
 
 831.01
 
 en vigueur
-Etat au 01.07.2006
+Etat au 01.01.2009
 
 Loi instituant l'office de l'assurance-invalidité pour le Canton de
 Vaud (LOAI)
@@ -208,8 +207,8 @@ modif. en
 
 (RA/FAO 01.03.2005)
 
-historique article
-historique article
+historique
+historique
 
 ev le 01.05.2005
 
@@ -236,12 +235,19 @@ Modification
 Alinéa(s)
 1
 
-(RA/FAO 21.04.2006)
-
 831.01-03
 
 modif. en
 
+(RA/FAO 21.04.2006)
+
+historique
+
+ev le 01.07.2006
+
+(RA/FAO 16.06.2006)
+
+bloc le 21.03.2006
 EMPL :
 07.03.2006 pm 8432
 
@@ -259,14 +265,6 @@ En vigueur le
 Etat
 Modification
 
-historique article
-
-ev le 01.07.2006
-
-(RA/FAO 16.06.2006)
-
-bloc le 21.03.2006
-
 Alinéa(s)
 2
 
@@ -274,9 +272,13 @@ Alinéa(s)
 
 modif. en
 
-historique article
-
 (RA/FAO 11.11.2008)
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
 Actes liés
@@ -286,12 +288,11 @@ Art.
 Alinéa(s)
 
 En vigueur le
-Inconnue
 
 Etat
 Modification
 
-historique article
+historique
 
 Tableau des commentaires (LOAI)
 
@@ -324,7 +325,7 @@ lien vers article
 
 Comm. A : Voir l'ensemble de la section 831.2 du RS
 Comm. B : Règlement d'application du 03.12.1993 de la loi du 14.09.1993 instituant l'Oﬃce de
-l'assurance-invalidité pour le Canton de Vaud ( RSV 831.01.1)
+l'assurance-invalidité pour le Canton de Vaud (RSV 831.01.1)
 
 Art. 4
 
@@ -336,7 +337,7 @@ Art. 6
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 8
 
@@ -355,4 +356,4 @@ Art. 11
 lien vers article
 
 Comm. A : Loi fédérale du 19.06.1959 sur l’assurance-invalidité (RS 831.20)
-Comm. B : Loi du 02.12.1959 sur le Tribunal des assurances ( RSV 173.41)
+Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
