@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20080101-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2008)
+del 6 ottobre 20061 (Stato 1° gennaio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
@@ -106,8 +106,8 @@ sull’assicurazione per la vecchiaia e per i superstiti (LAVS), oppure
 
 c.
 
-hanno diritto a una rendita o a un assegno per grandi invalidi
-dell’assicurazione invalidità (AI) o hanno beneficiato di un’indennità giornaliera dell’AI ininterrottamente per almeno sei mesi; oppure
+hanno diritto a una rendita o a un assegno per grandi invalidi dell’assicurazione invalidità (AI) o hanno beneficiato di un’indennità giornaliera dell’AI
+ininterrottamente per almeno sei mesi; oppure
 
 d.8 avrebbero diritto a una rendita dell’AI se avessero compiuto il periodo di
 contributo minimo previsto dall’articolo 36 capoverso 1 della legge federale
@@ -249,22 +249,19 @@ Spese riconosciute
 1 Per le persone che non vivono durevolmente o per un lungo periodo in un istituto o
 
 in un ospedale (persone che vivono a casa), le spese riconosciute sono le seguenti:
-
-11
-
-4
-
-a.
-
-importo destinato alla copertura del fabbisogno generale vitale, per anno:
+a.12 importo destinato alla copertura del fabbisogno generale vitale, per anno:
 1. 18 140 franchi per le persone sole,
 2. 27 210 franchi per i coniugi,
 3. 9480 franchi per gli orfani che hanno diritto a una rendita e per i figli
 che danno diritto a una rendita per figli dell’AVS o dell’AI; per i due
 primi figli si prende in considerazione la totalità dell’importo determinante, per altri due figli due terzi ciascuno e per ogni altro figlio un
 terzo;
-
 b.
+
+11
+12
+
+4
 
 la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di
 quello passivo; l’importo massimo annuo riconosciuto è il seguente:
@@ -276,6 +273,8 @@ o dell’AI,
 cui è possibile spostarsi con una carrozzella.
 
 RS 832.10
+Ora: fr. 18 720, rispettivamente fr. 28 080 e fr. 9780 (art. 1 dell’O 09 del 26 set. 2008
+sull’adeguamento delle prestazioni complementari all’AVS/AI – RS 831.304).
 
 831.30
 
@@ -379,7 +378,7 @@ l’importo della sostanza derogando al capoverso 1 lettera c. Possono tuttavia 
 
 a.
 
-le prestazioni dei parenti giusta gli articoli 328–330 del Codice civile12;
+le prestazioni dei parenti giusta gli articoli 328–330 del Codice civile13;
 
 b.
 
@@ -413,7 +412,7 @@ dale, il diritto sorge il primo giorno del mese in cui è avvenuta l’ammission
 3 Il diritto si estingue alla fine del mese in cui una delle condizioni non è più adempiuta.
 4 Il Consiglio federale disciplina il pagamento di prestazioni arretrate; può abbrevia-
 
-re la durata fissata dall’articolo 24 capoverso 1 LPGA13.
+re la durata fissata dall’articolo 24 capoverso 1 LPGA14.
 Art. 13
 
 Finanziamento
@@ -429,8 +428,8 @@ lettera b numero 1 e alle spese riconosciute secondo l’articolo 10 capoverso 3
 siano coperti dai redditi computabili; non sono considerati i redditi che non sono
 direttamente legati al soggiorno nell’istituto o nell’ospedale. Il resto è assunto dai
 Cantoni.
-12
 13
+14
 
 6
 
@@ -442,7 +441,7 @@ RS 830.1
 Legge federale
 
 3 I sussidi della Confederazione sono finanziati mediante le risorse generali, per
-quanto non possano essere prelevati dalla riserva prevista dall’articolo 111 LAVS14.
+quanto non possano essere prelevati dalla riserva prevista dall’articolo 111 LAVS15.
 4 Il Consiglio federale può emanare disposizioni per semplificare la determinazione
 
 della quota federale; ne disciplina la procedura di versamento.
@@ -482,7 +481,7 @@ di mezzi ausiliari; e
 
 g.
 
-di partecipazione ai costi secondo l’articolo 64 LAMal15.
+di partecipazione ai costi secondo l’articolo 64 LAMal16.
 
 2 I Cantoni designano le spese che possono essere rimborsate secondo il capoverso
 
@@ -515,8 +514,8 @@ per le persone che vivono in un istituto o in un ospedale
 dell’AI o dell’assicurazione contro gli infortuni, l’importo minimo secondo il capoverso 3 lettera a numero 1 è aumentato a 90 000 franchi in caso di grande invalidità
 di grado elevato, per quanto le spese per le cure e l’assistenza non siano coperte dall’assegno per grandi invalidi. Il Consiglio federale disciplina l’aumento corrispondente per le persone con una grande invalidità di grado medio e quello dell’importo
 per coniugi.
-14
 15
+16
 
 RS 831.10
 RS 832.10
@@ -579,7 +578,7 @@ c.
 un sussidio massimo di 2,7 milioni di franchi alla Fondazione svizzera Pro
 Juventute.
 
-2 Nel fissare le nuove rendite conformemente all’articolo 33ter LAVS16, il Consiglio
+2 Nel fissare le nuove rendite conformemente all’articolo 33ter LAVS17, il Consiglio
 federale aumenta gli importi massimi dei sussidi di cui al capoverso 1.
 3 Il Consiglio federale stabilisce l’importo dei sussidi annui. Emana disposizioni
 
@@ -590,7 +589,7 @@ istituzioni di utilità pubblica.
 le risorse finanziarie dell’AVS; il sussidio all’Associazione Pro Infirmis è prelevato
 dalle risorse finanziarie dell’AI.
 
-16
+17
 
 8
 
@@ -646,7 +645,7 @@ Art. 19
 
 Adeguamento delle prestazioni
 
-Nel ricalcolare le rendite conformemente all’articolo 33ter LAVS17, il Consiglio
+Nel ricalcolare le rendite conformemente all’articolo 33ter LAVS18, il Consiglio
 federale può adeguare in modo appropriato gli importi delle spese riconosciute
 (art. 10 cpv. 1), dei redditi computabili (art. 11 cpv. 1) e delle spese di malattia e
 d’invalidità (art. 14 cpv. 3 e 4).
@@ -666,7 +665,7 @@ un altro stabilimento e il collocamento in una famiglia, a fini assistenziali, d
 persona maggiorenne o interdetta disposto dall’autorità o deciso in ambito tutorio,
 non fondano una nuova competenza.
 
-17
+18
 
 RS 831.10
 
@@ -700,7 +699,7 @@ posti a revisione almeno una volta all’anno. La revisione deve estendersi all�
 2 La revisione di una cassa di compensazione che fissa e versa le prestazioni com-
 
 plementari compete all’ufficio di revisione competente in virtù dell’articolo 68
-LAVS18.
+LAVS19.
 3 Il Cantone designa l’ufficio di revisione incaricato di svolgere la revisione di altri
 
 organi d’esecuzione. Può delegare questo compito a un ufficio di revisione autorizzato ad eseguire la revisione delle casse di compensazione o a un ufficio di controllo
@@ -724,10 +723,10 @@ Art. 25
 
 Responsabilità per danni
 
-In deroga all’articolo 78 LPGA19, la responsabilità degli organi secondo l’articolo 21 capoverso 2 è retta dal diritto cantonale.
+In deroga all’articolo 78 LPGA20, la responsabilità degli organi secondo l’articolo 21 capoverso 2 è retta dal diritto cantonale.
 
-18
 19
+20
 
 10
 
@@ -738,17 +737,17 @@ RS 830.1
 
 Legge federale
 
-Art. 2620
+Art. 2621
 
 Applicabilità delle disposizioni della LAVS
 
-Le disposizioni della LAVS21 concernenti il trattamento di dati personali e la comunicazione di dati si applicano per analogia, incluse le deroghe alla LPGA22; ciò vale
+Le disposizioni della LAVS22 concernenti il trattamento di dati personali e la comunicazione di dati si applicano per analogia, incluse le deroghe alla LPGA23; ciò vale
 anche per le disposizioni della LAVS concernenti il numero d’assicurato.
 Art. 27
 
 Effetto sospensivo
 
-L’articolo 97 LAVS23 sulla revoca dell’effetto sospensivo si applica per analogia.
+L’articolo 97 LAVS24 sulla revoca dell’effetto sospensivo si applica per analogia.
 Art. 28
 
 Vigilanza della Confederazione
@@ -775,24 +774,24 @@ Art. 30
 
 Esclusione del regresso
 
-Gli articoli 72–75 LPGA24 non sono applicabili.
+Gli articoli 72–75 LPGA25 non sono applicabili.
 Art. 31
 
 Disposizioni penali
 
 1 È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non
 
-sia dato un crimine o un delitto per cui il Codice penale25 commina una pena più
+sia dato un crimine o un delitto per cui il Codice penale26 commina una pena più
 grave, chiunque:
 a.
 
-20
-
 21
+
 22
 23
 24
 25
+26
 
 mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene
 indebitamente da un Cantone o da una istituzione di utilità pubblica, per sé o
@@ -823,8 +822,8 @@ viola l’obbligo del segreto oppure, nell’applicazione della presente legge,
 abusa della sua posizione ufficiale o professionale, a danno di terzi o a suo
 vantaggio;
 
-d.26 non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1
-LPGA27).
+d.27 non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1
+LPGA28).
 2 È punito con la multa fino a 5000 franchi, sempre che non sia data una fattispecie
 descritta nel capoverso 1, chiunque:
 
@@ -837,35 +836,35 @@ b.
 si oppone a un controllo ordinato dall’autorità competente o in qualsiasi
 modo lo impedisce.
 
-3 L’articolo 90 LAVS28 è applicabile.
+3 L’articolo 90 LAVS29 è applicabile.
 
 Capitolo 5: Rapporto con il diritto europeo
 Art. 32
-1 Per le persone designate nell’articolo 2 del regolamento (CEE) n. 1408/7129 e in
+1 Per le persone designate nell’articolo 2 del regolamento (CEE) n. 1408/7130 e in
 
 relazione con le prestazioni previste nell’articolo 4 di questo regolamento, purché
 siano comprese nel campo d’applicazione della presente legge, sono applicabili
 anche:
 a.
 
-26
 27
 28
 29
-
 30
+
 31
 32
+33
 
 12
 
-l’Accordo del 21 giugno 199930 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200431
+l’Accordo del 21 giugno 199931 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200432
 relativo alla partecipazione dei nuovi Stati membri dell’Unione europea, il
-suo allegato II e i regolamenti n. 1408/71 e n. 574/7232 nella loro versione
+suo allegato II e i regolamenti n. 1408/71 e n. 574/7233 nella loro versione
 aggiornata;
 
-Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129
-5148; FF 2005 3989).
+Introdotta dal n. IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2007 5129 5148; FF 2005 3989).
 RS 830.1
 RS 831.10
 R (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei regimi
@@ -886,7 +885,7 @@ Legge federale
 
 b.
 
-la Convenzione del 4 gennaio 196033 istitutiva dell’Associazione europea di
+la Convenzione del 4 gennaio 196034 istitutiva dell’Associazione europea di
 libero scambio, nella versione dell’Accordo di emendamento del 21 giugno
 2001, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -905,33 +904,32 @@ Art. 34
 
 Disposizione transitoria
 
-Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza sul rimborso delle spese
-di malattia e delle spese dovute all’invalidità in materia di prestazioni complementari34 nella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore
-della legge federale del 6 ottobre 200635 che emana e modifica atti legislativi per la
-nuova impostazione della perequazione finanziaria e della ripartizione dei compiti
-tra Confederazione e Cantoni si applicano per analogia, ma per una durata massima
-di tre anni a contare dall’entrata in vigore della presente legge.
+Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199735
+sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di
+prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200636 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
+ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
+per una durata massima di tre anni a contare dall’entrata in vigore della presente
+legge.
 Art. 35
 
 Diritto previgente: abrogazione
 
-La legge federale del 19 marzo 196536 sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
-Data dell'entrata in vigore: 1° gennaio 200837
+La legge federale del 19 marzo 196537 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+Data dell’entrata in vigore: 1° gennaio 200838
 
-33
 34
 35
 36
-
 37
 
+38
+
 RS 0.632.31
-RS 831.301.1
+[RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
 RU 2007 5779
-[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996
-2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all.
-n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
+[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
+all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
 DCF del 7 nov. 2007 (RU 2007 6068).
 
 13
