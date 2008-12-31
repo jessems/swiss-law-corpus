@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/35084/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/35086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7063"
 format: "pdf"
 ---
@@ -386,7 +386,7 @@ der Qualität, Angemessenheit und Zweckmässigkeit der Leistungen erheben.
 2
 Es kann von den Versicherern und den Leistungserbringern unter Berücksichtigung der massgebenden Gesetzgebung die erforderlichen Daten verlangen.
 
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 9
 
@@ -406,20 +406,33 @@ Rechtsmittel gegen Prämienverbilligungsentscheide
 Gegen Verfügungen der zuständigen kantonalen Verwaltungsbehörde kann
 binnen 30 Tagen seit Zustellung bei der verfügenden Instanz schriftlich und
 begründet Einsprache erhoben werden. Das Einspracheverfahren ist kostenlos.
-2
-Gegen Einspracheentscheide der zuständigen kantonalen Verwaltungsbehörde kann binnen 30 Tagen seit Zustellung beim Verwaltungsgericht
+2 Gegen Einspracheentscheide der zuständigen kantonalen Verwaltungsbehörde kann binnen 30 Tagen seit Zustellung beim Verwaltungsgericht
 Beschwerde erhoben werden.
-Art. 37
+Art. 37 *
 Verwaltungsgericht als Versicherungsgericht
-1
-Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht
-Streitigkeiten zwischen Krankenversicherern und Versicherten, Streitigkeiten
-aus Zusatzversicherungen zur sozialen Krankenversicherung sowie alle
+1 Das
+
+Verwaltungsgericht beurteilt als kantonales Versicherungsgericht
+Streitigkeiten zwischen Krankenversicherern und Versicherten sowie alle
 übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die
 Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
-2
-Das Verfahren richtet sich in erster Linie nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (Art. 56 ff. ATSG). Subsidiär sind die Bestimmungen des
+2 Das Verfahren richtet sich in erster Linie nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (Art. 56 ff. ATSG). Subsidiär sind die Bestimmungen des
 Verwaltungsrechtspflegegesetzes anwendbar.
+Art. 37a
+Zivilrichter
+Streitigkeiten aus Zusatzversicherung zur Krankenversicherung beurteilen
+die nach der Zivilprozessordnung des Kantons Glarus vom 6. Mai 2001
+zuständigen Instanzen unter Ausschluss des Vermittlungsverfahrens und im
+Übrigen nach Massgabe von Artikel 85 des Bundesgesetzes betreffend die
+Aufsicht über die privaten Versicherungseinrichtungen (Versicherungsaufsichtsgesetz) vom 23. Juni 1978.
+
+1) GS III G/1
+
+10
+
+EG KVG
+
+VIII D/21/1
 
 Art. 38
 Kantonales Schiedsgericht
@@ -431,22 +444,11 @@ KVG).
 Vorsitzenden und je zwei Vertretern der Versicherer und der betroffenen
 Leistungserbringer als Schiedsrichter, die im Kanton nicht stimmberechtigt
 sein müssen.
-
-1) GS III G/1
-
-10
-
-VIII D/21/1
-
-EG KVG
-
-3 Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglie-
-
-der des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den
+3
+Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den
 Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem
 Beschluss über die Taggelder und Reiseentschädigungen für Behördenund Kommissionsmitglieder1).
-4
-Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der
+4 Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der
 besonderen Bestimmungen des Krankenversicherungsgesetzes (Art. 89
 Abs. 4 und 5 KVG), nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
 Art. 39
@@ -466,18 +468,7 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes. Er kann es gestaffelt in Kraft setzen.
 Datum des Inkrafttretens: 1. Januar 2007 (Art. 27, 31 und 40 per 1. Januar
 2008)3)
-Änderungen des Einführungsgesetzes
-LG 6. Mai 2007
-
-LG 6. Mai 2007
-
 1)
-
-(SBE 10. Bd. Heft 5 S. 320)
-Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008;
-Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantonalisierung Sozial- und Vormundschaftswesen)
-(SBE 10. Bd. Heft 5 S. 325)
-Art. 15 Abs. 3 (+), Art. 31 in Kraft ab 1. Januar 2008 (NFA)
 
 GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 
@@ -486,6 +477,27 @@ GS II C/1/2; ab 1. Januar 2008 Lohnverordnung, GS II C/1/1
 
 B RR vom 19. Dezember 2006 und 27. November 2007
 
-1. 7. 2007– 32
+1. 7. 2008 – 33
 
 11
+
+VIII D/21/1
+
+EG KVG
+
+Änderungen des Einführungsgesetzes
+LG 6. Mai 2007
+
+LG 6. Mai 2007
+LG 4. Mai 2008
+
+12
+
+(SBE 10. Bd. Heft 5 S. 320)
+Art. 5 Abs. 2 und 3, 9 Abs. 3, 30 Abs. 2 in Kraft ab 1. Januar 2008;
+Übergangsbestimmungen s. SBE 10. Bd. Heft 5 S. 322 (Kantonalisierung Sozial- und Vormundschaftswesen)
+(SBE 10. Bd. Heft 5 S. 325)
+Art. 15 Abs. 3 (+), Art. 31 in Kraft ab 1. Januar 2008 (NFA)
+(SBE 10. Bd. Heft 7 S. 519)
+Art. 37 Abs. 2, 37a (n) in Kraft ab 1. Januar 2009 (Rechtsweggarantie;
+B über das Inkrafttreten: RR 16. Dezember 2008); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521 Ziff. III
