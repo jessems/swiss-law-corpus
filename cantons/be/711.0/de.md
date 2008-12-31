@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.0"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108660/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20456"
 format: "pdf"
 ---
@@ -305,8 +305,8 @@ vorgenommen hat und der Beweis über den Zustand des Streitgegenstandes vor der 
 gesichert wird.
 3 Über das Begehren und die Bedingungen der vorzeitigen Besitzeseinweisung entscheidet nach Anhören
 
-der Betroffenen endgültig der Präsident der Schätzungskommission oder im Falle der Appellation der
-Präsident der zuständigen Abteilung des Verwaltungsgerichtes. [Fassung vom 17. 9. 1992]
+der Betroffenen [Fassung vom 10. 4. 2008] der Präsident der Schätzungskommission oder im Falle der
+Appellation der Präsident der zuständigen Abteilung des Verwaltungsgerichtes. [Fassung vom 17. 9. 1992]
 4 Der Enteigner hat auf Verlangen des Enteigneten angemessene Sicherheit oder Abschlagszahlungen zu
 
 leisten. Für Streitigkeiten gilt sinngemäss Absatz 3 dieses Artikels.
@@ -559,12 +559,15 @@ andere Gründe sie als eine unnötige Weitläufigkeit erscheinen lassen.
 4 Mit der Bekanntmachung des Gesuches ist auf den Enteignungsbann hinzuweisen (Art. 31 Abs. 3).
 
 Art. 41
-3. Entscheid
+3. Entscheid und Rechtspflege [Fassung vom 10. 4. 2008]
 1 Über die Erteilung des Enteignungsrechtes entscheidet der Grosse Rat, soweit nicht nach gesetzlicher
 
 Vorschrift der Regierungsrat zuständig ist.
 2 Das Gesuch wird mit einem Antrag des Regierungsrates an den Grossen Rat weitergeleitet.
 3 Der Entscheid ist den Beteiligten mit einer Begründung zu eröffnen.
+4 Gegen den Entscheid des Grossen Rates ist die Verwaltungsgerichtsbeschwerde zulässig. [Eingefügt
+
+am 10. 4. 2008]
 
 C. Feststellung des Umfanges der Abtretungspflicht
 Art. 42
@@ -596,6 +599,7 @@ Art. 44
 1 Das Gebiet des Kantons Bern wird in fünf Schätzungskreise eingeteilt, für welche je eine
 
 Schätzungskommission als Enteignungsgericht amtet.
+
 2 Es gehören zum [Absatz 2 Fassung vom 20. 11. 2002]
 
 1. Kreis die Amtsbezirke Frutigen, Interlaken, Konolfingen, Niedersimmental, Oberhasli,
@@ -683,6 +687,7 @@ Gesetzgebung diese Möglichkeit vorsieht. [Fassung vom 17. 9. 1992]
 
 Art. 48
 d Bestrittene Rechte und Vereinbarung der Zuständigkeit der Schätzungskommission
+
 1 Wird der Bestand des Rechtes, für das eine Entschädigung verlangt wird, bestritten, so wird das
 
 Verfahren eingestellt und dem Enteigner eine Frist zur Klageerhebung beim ordentlichen Richter
@@ -747,15 +752,12 @@ Art. 54
 1 Entscheide der Schätzungskommission können mit Appellation vor das Verwaltungsgericht gebracht
 
 werden. Der Überprüfung unterliegt das gesamte Verfahren der Vorinstanz mit Einschluss der
-
 Angemessenheit der Schätzung. [Fassung vom 17. 9. 1992]
 2 Das Verwaltungsgericht ist bei der Festsetzung der Höhe der Entschädigung an die Begehren der
 
 Parteien nicht gebunden.
-3 Die Entscheide des Vorsitzenden der Schätzungskommission unterliegen in den im Gesetz ausdrücklich
+3 ... [Aufgehoben am 10. 4. 2008]
 
-vorgesehenen Fällen der Appellation beim Präsidenten der zuständigen Abteilung des
-Verwaltungsgerichtes. [Fassung vom 17. 9. 1992]
 E. Vollzug der Enteignung
 Art. 55
 1. Zahlung [Randtitel Fassung vom 14. 3. 1995]
@@ -813,8 +815,8 @@ Auszahlungen, soweit der Verteilungsplan in Rechtskraft erwachsen ist.
 4 Für unerledigt gebliebene Einsprachen setzt der Grundbuchverwalter Frist zur gerichtlichen
 
 Geltendmachung des Anspruches an, mit der Wirkung, dass bei Unterbleiben der Klage die Auszahlung
-
 nach Massgabe des Verteilungsplanes vorgenommen wird.
+
 5 Die Beteiligten können Streitigkeiten über die Verteilung der Enteignungsentschädigung der
 
 Schätzungskommission zum Entscheid übertragen.
@@ -867,8 +869,8 @@ GS 1992/332, in Kraft am 15. 12. 1992
 über den Finanzhaushalt, BAG 94–89 (II.), in Kraft am 1. 1. 1995
 14.3.1995 G
 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen, BAG 95–64 (Art. 111), in Kraft am 1.
-
 1. 1997
+
 7.2.2000 G
 BAG 00–63, in Kraft am 1. 10. 2000
 20.11.2002 G
@@ -877,3 +879,5 @@ BAG 03–48, in Kraft am 1. 8. 2003
 BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+10.4.2008 G
+über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
