@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66965/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -76,14 +76,14 @@ Mehrkosten für Verpflegung
 Mehrkosten für Verpflegung können gemäss den Pauschalen im Anhang
 abgezogen werden, wobei der Nachweis höherer Kosten ausgeschlossen
 ist:
-a. wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohnund Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit
-nicht zu Hause einnehmen kann; oder
 
 Ausführungsbestimmungen über den steuerlichen Abzug von
 Berufskosten bei unselbstständiger Erwerbstätigkeit
 
 641.412
 
+a. wenn der Steuerpflichtige wegen grosser Entfernung zwischen Wohnund Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit
+nicht zu Hause einnehmen kann; oder
 b. bei durchgehender Schicht- oder Nachtarbeit.
 2
 
@@ -148,7 +148,6 @@ Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung
 werden Pauschalansätze im Anhang festgelegt. Der Nachweis höherer
 Kosten ist ausgeschlossen.
 3
-
 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen
 für ein Zimmer abziehbar. Für Unterkunftskosten bei auswärtigem
 Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang zulässig.
@@ -157,13 +156,14 @@ Vorbehalten bleibt der Nachweis höherer Kosten.
 
 Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen
 Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen
-auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
 
 Ausführungsbestimmungen über den steuerlichen Abzug von
 Berufskosten bei unselbstständiger Erwerbstätigkeit
-Art. 8
 
 641.412
+
+auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
+Art. 8
 
 Gelegentlicher Nebenerwerb
 
@@ -195,9 +195,9 @@ Fahrräder, Motorfahrräder, Kleinmotorräder bis 50 cm³ Hubraum
 
 Fr.
 
-700.–
-
 im Jahr
+
+700.–
 
 Motorräder über 50 cm³ Hubraum
 (weisses Kontrollschild)
@@ -209,8 +209,8 @@ Autos
 bis 15 000 km je Fahrkilometer *
 darüber je Fahrkilometer *
 
-–.65
-–.45
+–.705
+–.506
 
 * Vorbehalten bleibt die Beschränkung für Hin- und Rückfahrt über Mittag
 auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4 AB).
@@ -229,16 +229,16 @@ Fr.
 je Hauptmahlzeit bzw. Tag
 im Jahr
 
-15.–5
-3 200.–6
+15.–7
+3 200.–8
 
 – halber Abzug
 
 je Hauptmahlzeit bzw. Tag
 im Jahr
 
-7.507
-1 600.–8
+7.509
+1 600.–10
 
 Bei auswärtigem Wochenaufenthalt (Art. 7 Abs. 2 AB)
 – voller Abzug
@@ -246,8 +246,8 @@ Bei auswärtigem Wochenaufenthalt (Art. 7 Abs. 2 AB)
 im Tag
 im Jahr
 
-30.–9
-6 400.–10
+30.–11
+6 400.–12
 
 Ausführungsbestimmungen über den steuerlichen Abzug von
 Berufskosten bei unselbstständiger Erwerbstätigkeit
@@ -261,8 +261,8 @@ im Jahr
 
 641.412
 
-22.5011
-4 800.–12
+22.5013
+4 800.–14
 
 3. Übrige Berufskosten (Art. 5 Abs. 1 AB)
 Zehn Prozent des Nettolohns,
@@ -290,6 +290,7 @@ im Jahr
 2
 3
 4
+
 5
 6
 7
@@ -300,23 +301,29 @@ im Jahr
 12
 13
 14
+15
+16
 
 mindestens im Jahr
 höchstens im Jahr
 
-800.–13
-2 400.–14
+800.–15
+2 400.–16
 
 LB XXIII, 314; geändert durch Nachtrag vom 10. Dezember 1996, in Kraft seit
 1. Januar 1997 (LB XXIV, 168), Nachtrag vom 22. Dezember 1998, in Kraft seit
 1. Januar 1999 (LB XXV, 173), Nachtrag vom 12. Dezember 2000, in Kraft seit
 1. Januar 2001 (ABl 2000, 1436), Nachtrag vom 26. November 2002, in Kraft
-rückwirkend ab 1. Januar 2002 (ABl 2002, 1501), und Nachtrag vom 5. Dezember
-2006, in Kraft seit 1. Januar 2007 (ABl 2006, 1813)
+rückwirkend ab 1. Januar 2002 (ABl 2002, 1501), Nachtrag vom 5. Dezember 2006, in
+Kraft seit 1. Januar 2007 (ABl 2006, 1813), und Nachtrag vom 9. Dezember 2008, in
+Kraft seit 1. Januar 2009 (ABl 2008, 2199)
 GDB 641.41
 Geändert durch Nachtrag vom 10. Dezember 1996
 Fassung gemäss Nachtrag vom 26. November 2002 (ABl 2002, 1502), geändert durch
-Nachtrag vom 5. Dezember 2006 (ABl 2006, 1814)
+Nachtrag vom 5. Dezember 2006 (ABl 2006, 1814) und Nachtrag vom 9. Dezember
+2008 (ABl 2008, 1840)
+Geändert durch Nachtrag vom 9. Dezember 2008
+Geändert durch Nachtrag vom 9. Dezember 2008
 Geändert durch Nachtrag vom 5. Dezember 2006
 Geändert durch Nachtrag vom 5. Dezember 2006
 Geändert durch Nachtrag vom 5. Dezember 2006
