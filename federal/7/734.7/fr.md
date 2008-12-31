@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080501-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 1er mai 2008)
+du 23 mars 2007 (Etat le 1er janvier 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -1064,314 +1064,85 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 1. Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur
 ajoutée12
 Art. 27
-...
+…
 
 2. Loi du 26 juin 1998 sur l’énergie13
 Art. 1, al. 3 à 5
-3 La production annuelle moyenne d’électricité provenant d’énergies renouvelables
-
-doit être augmentée, d’ici à 2030, de 5400 GWh au moins par rapport à la production de l’an 2000. Le Conseil fédéral peut prendre en considération dans ce calcul
-une part d’électricité produite à l’étranger au moyen d’énergies renouvelables, à
-hauteur de 10 %.
-4 La production annuelle moyenne d’électricité dans les centrales hydrauliques doit
-
-être augmentée, d’ici à 2030, de 2000 GWh au moins par rapport à la production de
-l’an 2000.
-5 La consommation finale d’énergie des ménages doit être stabilisée d’ici à 2030 au
-
-niveau qu’elle aura lors de l’entrée en vigueur de la présente disposition.
+…
 Art. 5a
-
-Marquage et indication de provenance de l’électricité
-
-Pour la protection des utilisateurs finaux, le Conseil fédéral peut édicter des dispositions sur le marquage de l’électricité, notamment sur le type de production et sur la
-provenance de l’électricité. Il peut introduire une obligation de marquer l’électricité
-et d’en indiquer la provenance.
+…
 Art. 6a
-
-Sécurité de l’approvisionnement
-
-1 S’il apparaît que l’approvisionnement de la Suisse en électricité n’est pas suffi-
-
-samment garanti à long terme, la Confédération et les cantons créent en temps voulu
-
+…
+Art. 7
+…
+Art. 7a
+…
+Art. 7b
+…
+Art. 8, al. 1, phrase introductive, et al. 3
+…
 12
 13
 
 16
 
 RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0. La modification de l’art. 8 al. 1 (phrase introductive) et de l’al. 3 mentionnée
-ci-dessous est insérée dans ladite loi.
+RS 730.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Approvisionnement en électricité
 
 734.7
 
-et dans le cadre de leurs compétences respectives les conditions permettant de mettre
-à disposition des capacités de production si possible en Suisse. Ils veillent à ce que:
-a.
+Art. 9, al. 2 et 3
+…
+Art. 15a
+…
+Art. 15b
+…
+Titre précédant l’art. 15c
+…
+Art. 15c
+…
+Art. 19, al. 1, 1re phrase
+…
+Art. 20, al. 3
+…
+Art. 25, al. 1bis
+…
 
-les processus et les opérations requises soient menés rapidement;
+Chapitre 8 …
+Art. 28a
+…
 
-b.
-
-les techniques de production efficientes sans incidences sur le climat et
-adaptées au site concerné soient privilégiées, qu’il s’agisse de bâtiments,
-d’installations, de planification, de financement ou d’autres activités;
-
-c.
-
-l’Etat collabore avec les milieux de l’économie énergétique.
-
-2 La Confédération encourage une collaboration suffisante avec l’étranger.
-
-Art. 7
-
-Conditions de raccordement pour les énergies fossiles et
-renouvelables
-
-1 Les gestionnaires de réseau sont tenus de reprendre sous une forme adaptée au
-
-réseau et de rétribuer les énergies fossiles et renouvelables produites dans leur zone
-de desserte, sauf l’électricité issue de centrales hydrauliques de plus de 10 MW de
-puissance. S’agissant de l’électricité tirée d’agents fossiles, cette obligation ne
-prévaut qu’en cas de production régulière et d’utilisation simultanée de la chaleur
-générée.
-2 La rétribution se fonde sur les prix d’une énergie équivalente pratiqués sur le
-
-marché. Le Conseil fédéral règle les modalités.
-3 Les gestionnaires de réseau fournissent l’énergie aux producteurs en pratiquant les
-
-mêmes prix que pour les autres acheteurs.
-Art. 7a
-...14
-Art. 7b
-
-Fourniture d’électricité provenant de sources d’énergie
-renouvelables
-
-1 En vue d’atteindre les objectifs fixés à l’art. 1, al. 3 à 5, les entreprises chargées de
-
-l’approvisionnement en électricité concluent entre elles des conventions sur l’augmentation des capacités issues d’énergies renouvelables ainsi que sur le commerce
-de la plus-value écologique de cette électricité.
-2 L’électricité reprise et rétribuée au sens de l’art. 7a est créditée à l’ensemble des
-
-entreprises chargées de l’approvisionnement en électricité en fonction de leur part de
-livraisons d’électricité à la consommation finale totale.
-3 Les entreprises chargées de l’approvisionnement prennent des mesures en faveur
-
-de l’utilisation économe et rationnelle de l’électricité ainsi que du recours aux énergies indigènes renouvelables.
-4 S’il apparaît que les objectifs fixés à l’art. 1, al. 3 et 4, ne peuvent pas être atteints,
-
-le Conseil fédéral peut, à partir de 2016, imposer aux entreprises chargées de
+3. Loi du 24 juin 1902 sur les installations électriques14
+Art. 15, al. 2
+…
+Art. 15a
+…
 14
 
-Texte inséré dans ladite ordonnance.
+RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 17
 
 734.7
-
-Energie
-
-l’approvisionnement en électricité des instructions contraignantes pour la fourniture
-d’électricité provenant d’énergies renouvelables. Le Conseil fédéral règle les modalités, en particulier:
-a.
-
-l’augmentation des capacités issues d’énergies renouvelables;
-
-b.
-
-les critères régissant la remise et la négociation de certificats;
-
-c.
-
-la désignation des organes compétents pour la remise et la négociation de
-certificats;
-
-d.
-
-le versement de montants compensatoires pour le cas où l’augmentation des
-capacités issues d’énergies renouvelables n’est pas suffisante et où les certificats ne peuvent être présentés.
-
-Art. 8, al. 1, phrase introductive, et al. 3
-...
-Art. 9, al. 2 et 3
-2 Les cantons édictent des dispositions sur l’utilisation économe et rationnelle de
-
-l’énergie dans les bâtiments existants et à construire et soutiennent l’application de
-normes de consommation. Ils tiennent compte de l’état de la technique et évitent de
-créer des entraves techniques au commerce non justifiées.
-3 Les cantons édictent notamment des dispositions concernant:
-
-a.
-
-la part maximale d’énergies non renouvelables destinée au chauffage et à
-l’eau chaude;
-
-b.
-
-l’installation de chauffages électriques fixes à résistances et le remplacement
-de telles installations;
-
-c.
-
-la définition d’objectifs convenus avec des grands consommateurs;
-
-d.
-
-le décompte individuel des frais de chauffage et d’eau chaude pour les nouvelles constructions et les rénovations d’envergure.
-
-Art. 15a
-
-Couverture des risques
-
-1 Pour atteindre les objectifs fixés à l’art. 1, al. 3 et 4, les gestionnaires de réseau
-
-peuvent, pour couvrir les risques, accorder aux installations utilisant la géothermie
-des cautions à hauteur de 50 % au plus des frais d’investissement de ces installations.
-2 Le Conseil fédéral règle les modalités. Il peut notamment fixer des exigences
-
-minimales auxquelles doivent répondre les installations visées à l’al. 1.
-Art. 15b
-
-Supplément sur les coûts de transport des réseaux à haute tension
-
-1 La société nationale du réseau de transport perçoit un supplément sur les coûts de
-
-transport des réseaux à haute tension pour financer:
-
-18
-
-Approvisionnement en électricité
-
-734.7
-
-a.
-
-les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
-al. 1, et 28a, al. 1;
-
-b.
-
-les coûts des appels d’offres publics concernant les mesures d’efficacité
-énergétique au sens de l’art. 7a, al. 3;
-
-c.
-
-les pertes éventuelles résultant de cautions accordées en vertu de l’art. 15a,
-al. 1.
-
-2 La société nationale peut reporter le supplément sur les gestionnaires de réseau
-
-situés en aval, qui peuvent eux-mêmes le reporter sur les consommateurs finaux.
-3 Le supplément ne peut dépasser 3 % des coûts de l’électricité des consommateurs
-
-finaux dont ces coûts représentent plus de 10 % de la valeur ajoutée brute. Le
-Conseil fédéral peut aussi, dans les cas de rigueur, prévoir un taux maximal pour les
-autres consommateurs finaux, si leur compétitivité devait être fortement entravée par
-ce supplément.
-4 Le
-
-produit du supplément ne doit pas dépasser 0,6 centime par kWh de la
-consommation finale annuelle, dont 0,5 centime au moins est affecté aux énergies
-renouvelables visées à l’art. 7a. La somme des cautions en cours et des pertes résultant de cautions reportées sur les coûts de transport des réseaux à haute tension ne
-doit pas dépasser 150 millions de francs.
-
-5 La société nationale peut constituer un fonds alimenté en fonction des besoins par
-
-le supplément sur les coûts de transport des réseaux à haute tension.
-Titre précédant l’art. 15c
-
-Chapitre 4a Conventions internationales
-Art. 15c
-Sous réserve de l’art. 7a, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration15, le Conseil fédéral peut passer des conventions internationales entrant dans le champ d’application de la présente loi.
-Art. 19, al. 1, 1re phrase
-1 Les cantons exécutent les art. 6 et 9; la Confédération les soutient dans cette tâche.
-
-…
-Art. 20, al. 3
-3 Le Conseil fédéral évalue tous les cinq ans l’effet des mesures prévues dans la
-
-présente loi et fait rapport à l’Assemblée fédérale sur les résultats obtenus et sur la
-situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
-ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
-requises.
-15
-
-RS 172.010
-
-19
-
-734.7
-
-Energie
-
-Art. 25, al. 1bis
-1bis Les litiges portant sur les conditions de raccordement des installations productrices d’énergie et les suppléments sur les coûts de transport (art. 7, 7a, 15b et 28a)
-relèvent de la Commission de l’électricité.
-
-Chapitre 8
-
-Dispositions finales
-
-Art. 28a
-
-Dispositions transitoires relatives à la modification du 23 mars 2007
-
-1 Pour les contrats existants liant les gestionnaires de réseau à des producteurs indé-
-
-pendants pour la reprise d’électricité produite par des installations utilisant des
-énergies renouvelables, les conditions de raccordement au sens de l’art. 7 dans sa
-version du 26 juin 199816 sont applicables jusqu’au 31 décembre 2035 pour les
-installations hydroélectriques et jusqu’au 31 décembre 2025 pour toutes les autres
-installations.
-2 S’agissant des contrats au sens de l’al. 1 qui portent sur la reprise de l’électricité
-
-produite par les centrales hydrauliques, la Commission de l’électricité peut réduire
-dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
-manifeste entre le prix de reprise et les coûts de production.
-
-3. Loi du 24 juin 1902 sur les installations électriques17
-Art. 15, al. 2
-...
-Art. 15a
-...
 Art. 19
 Abrogé
 Art. 44
-...
+…
 Art. 55
-...
+…
 
-16
-17
-
-20
-
-RO 1999 197
-RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Approvisionnement en électricité
-
-734.7
-
-4. Loi du 24 mars 1995 sur les bourses18
+4. Loi du 24 mars 1995 sur les bourses15
 Art. 2, let. b
-...
+…
 Art. 2a
-...
+…
+
+15
 
 18
 
 RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-21
-
-734.7
-
-22
 
 Energie
