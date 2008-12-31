@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "730.115"
 title: "DÉCRET sur le secteur électrique"
 lang: "fr"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/131338/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/131350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23356"
 format: "pdf"
 ---
 
-Adopté le 05.04.2005, entrée en vigueur le 01.11.2005 - Etat au 01.11.2005 (en vigueur)
+Adopté le 05.04.2005, entrée en vigueur le 01.11.2005 - Etat au 01.01.2009 (en vigueur)
 
 DÉCRET
 sur le secteur électrique
@@ -113,7 +113,7 @@ c. l'octroi, la modification, la prolongation et le retrait des concessions de d
 d. l'approbation des tarifs (timbres) de transit.
 
 Art. 8
-Commission cantonale de surveillance du secteur électrique
+Commission cantonale de surveillance du secteur électrique 1
 1
 La Commission est composée de 7 membres. Elle est nommée par le Conseil d'Etat. Elle est présidée par le Chef du
 Département. Des personnes ayant des intérêts prépondérants à défendre, notamment les EAE et les gros consommateurs,
@@ -129,11 +129,11 @@ e. statuer sur les litiges liés à l'application du décret.
 
 3
 
-Les décisions de la Commission peuvent faire l'objet d'un recours au Tribunal administratif.
+…
 
 4
 
-Un règlement A édicté par le Conseil d'Etat fixe le fonctionnement de la Commission, son organisation administrative, la
+Un règlement Aédicté par le Conseil d'Etat fixe le fonctionnement de la Commission, son organisation administrative, la
 procédure qu'elle doit suivre, sa rémunération, ainsi que les parties à entendre.
 Art. 9
 Entreprises électriques
@@ -167,7 +167,7 @@ l'entreprise dispose d'un réseau électrique sûr, fiable, performant et écono
 l'entreprise jouit d'une capacité économique suffisante à l'entretien et au renouvellement de son réseau ;
 l'entreprise s'engage à racheter le courant produit par des centrales, situées dans l'aire de desserte, utilisant
 l'énergie solaire, la géothermie, l'énergie éolienne, la mini hydraulique ou la biomasse. Les tarifs de reprise et
-les quotités concernées sont fixées par règlement A par le Conseil d'Etat de manière à favoriser un
+les quotités concernées sont fixées par règlement Apar le Conseil d'Etat de manière à favoriser un
 développement efficace et économique des nouvelles énergies renouvelables.
 2
 Les entreprises concessionnaires initiales sont celles actives sur le territoire cantonal au moment de l'entrée en vigueur du
@@ -286,7 +286,7 @@ Art. 23
 Indemnités communales
 1
 L'usage du sol communal donne droit à un émolument tenant compte, notamment, de l'emprise au sol. Cet émolument est
-fixé par un règlement A du Conseil d'Etat.
+fixé par un règlement Adu Conseil d'Etat.
 2
 
 Les communes sont également habilitées à prélever des taxes communales spécifiques, transparentes et clairement
@@ -313,10 +313,10 @@ Tâches des EAE
 Les EAE disposent d'un délai de 18 mois dès l'entrée en vigueur du présent décret pour remplir les tâches que celui-ci leur
 assigne en son article 9, lettres a et c.
 Art. 27
-Recours
+Procédure 1
 1
-Les recours sont traités en conformité à la procédure prévue par la loi cantonale sur la juridiction et la procédure
-administrative (LJPA) A.
+Au surplus, la loi sur la procédure administrative Aest applicable aux décisions rendues en vertu de la présente loi, ainsi
+qu'aux recours contre dites décisions.
 Art. 28
 Contraventions
 1
@@ -348,26 +348,27 @@ Tableau des modifications ( DSecEl )
 730.115
 
 en vigueur
-Etat au 01.11.2005
+Etat au 01.01.2009
 
 Décret sur le secteur électrique (DSecEl)
 (RA/FAO 22.04.2005)
 
-du 05.04.2005
-
 ev le 01.11.2005
-
-(RA/FAO 25.10.2005)
-
-EMPL :
-08.03.2005 am 8005
 
 1er débat :
 2ème débat :
-3ème débat :
 08.03.2005 am 8038 , 8130 , 05.04.2005 pm 8529
-05.04.2005 pm 8539
 15.03.2005 am 8196
+
+3ème débat :
+05.04.2005 pm 8539
+
+du 05.04.2005
+EMPL :
+08.03.2005 am 8005
+
+(RA/FAO 25.10.2005)
+
 Ce décret abroge le décret du 26.11.1951 sur le renouvellement des concessions de la Compagnie vaudoise des forces motrices des lacs de Joux et
 de l'Orbe (RSV 731.121). Il a fait l'objet d'une requête auprès de la Cour Constitutionnelle en date du 13.05.2005 (FAO 20.05.2005), qui a été rejetée
 en date du 07.10.2005 (FAO 14.10.2005).
@@ -386,6 +387,8 @@ Alinéa(s)
 
 En vigueur le
 
+(RA/FAO 11.11.2008)
+
 modif. en
 
 ev le 01.11.2005
@@ -394,26 +397,46 @@ ev le 01.11.2005
 
 Etat
 
-(RA/FAO 11.11.2008)
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
 
 bloc le 28.10.2008
+Actes liés
 Art.
 8
 27
+
+730.115-99
 
 Alinéa(s)
 3
 
 En vigueur le
-Inconnue
-Inconnue
 
 Etat
 Abrogation
 Modification
 
-historique article
-historique article
+(RA/FAO 09.06.2009)
+
+acte
+
+historique
+historique
+
+ev le 01.10.2009
+
+abrogé le 19.05.2009
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+(RA/FAO 18.08.2009)
 
 730.115
 
@@ -426,22 +449,22 @@ lien vers acte en vigueur
 Décret sur le secteur électrique (DSecEl)
 du 05.04.2005
 Art. 8 lien vers article
-Comm. A : Règlement du 04.10.2006 sur la Commission cantonale de surveillance du secteur électrique
-(RSV 730.115.5)
+Comm. A : Règlement du 04.10.2006 sur la Commission cantonale de surveillance du secteur électrique (
+RSV 730.115.5)
 
 Art. 11 lien vers article
-Comm. A : Règlement du 04.10.2006 sur l'émolument cantonal lié à la distribution et la fournture en électricité
-(RSV 730.115.6)
+Comm. A : Règlement du 04.10.2006 sur l'émolument cantonal lié à la distribution et la fournture en électricité (
+RSV 730.115.6)
 
 Art. 15 lien vers article
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
 
 Art. 23 lien vers article
-Comm. A : Règlement du 04.10.2006 sur l'émolument cantonal lié à la distribution et la fournture en électricité
-(RSV 730.115.6)
+Comm. A : Règlement du 04.10.2006 sur l'émolument cantonal lié à la distribution et la fournture en électricité (
+RSV 730.115.6)
 
 Art. 27 lien vers article
-Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
 
 Art. 28 lien vers article
 Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
