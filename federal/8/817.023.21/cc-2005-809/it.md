@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/809"
 title: "Ordinanza del DFI del 23 novembre 2005 sui materiali e gli oggetti"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20080401-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/809/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-809-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui materiali e gli oggetti
 
 817.023.21
 
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 34 capoverso 2 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -614,7 +614,7 @@ Gli inchiostri per imballaggi possono essere fabbricati soltanto con le sostanze
 menzionate nell’allegato 1, elenchi I e II, e 6 e rispettando le condizioni ivi stabilite.
 6
 
-Introdotta dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 1061).
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1061).
 
 9
 
@@ -625,11 +625,9 @@ Derrate alimentari e oggetti d'uso
 
 Obbligo di annunciare altre sostanze
 
-1 L’impiego
+1 L’impiego di tutte le altre sostanze che non figurano negli elenchi degli allegati 1
 
-di tutte le altre sostanze che non figurano negli elenchi I e II
-dell’allegato 1 deve essere annunciato all’UFSP dal responsabile.
-
+e 6 deve essere annunciato all’UFSP dal responsabile.7
 2 L’annuncio deve essere accompagnato da un dossier che contiene in particolare i
 
 seguenti dati:
@@ -682,43 +680,57 @@ Art. 28
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-1.
+
 7
 
 10
 
-ordinanza del 26 giugno 19957 sulle materie plastiche;
-
-[RU 1995 3350, 1998 613, 2004 503, 2005 3389 II 1]
+Nuovo testo giusta il n. I dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6047).
 
 Materiali e oggetti
 
-2.
-Art. 29
-
 817.023.21
 
-ordinanza del 26 giugno 19958 sulle pellicole di cellulosa rigenerata.
+1.
+
+ordinanza del 26 giugno 19958 sulle materie plastiche;
+
+2.
+
+ordinanza del 26 giugno 19959 sulle pellicole di cellulosa rigenerata.
+
+Art. 29
+
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizioni finali della modifica del 15 novembre 20069
+Disposizioni finali della modifica del 15 novembre 200610
 I materiali e gli oggetti di silicone di cui alla sezione 8a possono essere importati,
 fabbricati, etichettati e consegnati ai consumatori secondo il diritto anteriore, fino al
 31 gennaio 2007.
 
-Disposizioni transitorie della modifica del 7 marzo 200810
+Disposizioni transitorie della modifica del 7 marzo 200811
 Gli inchiostri per imballaggi di cui alla sezione 8b possono essere importati, fabbricati, etichettati e consegnati ai consumatori secondo il diritto anteriore sino al
 31 marzo 2010.
+
+Disposizioni transitorie della modifica del 26 novembre 200812
+I materiali e gli oggetti non conformi alle disposizioni della modifica del 26 novembre 2008 possono essere fabbricati e importati secondo il diritto anteriore fino al
+30 giugno 2009. Essi possono essere consegnati ai consumatori fino ad esaurimento
+delle scorte.
 
 8
 9
 10
+11
+12
 
+[RU 1995 3350, 1998 613, 2004 503, 2005 3389 II 1]
 [RU 1995 3373]
 RU 2006 4989
 RU 2008 1061
+RU 2008 6047
 
 11
 
@@ -726,8 +738,8 @@ RU 2008 1061
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 111
-(art. 7, 9 cpv. 2–4, 16 cpv. 3, 26g e 26i cpv. 2)
+Allegato 113
+(art. 7, 9 cpv. 2–4 e 16 cpv. 3)
 
 Materie plastiche che, conformemente alla loro destinazione,
 possono entrare in contatto con derrate alimentari e requisiti
@@ -771,18 +783,17 @@ Nell’elenco II del presente allegato non sono riportate le sostanze che influe
 2.3
 
 Sono pure ammessi i sali (inclusi i sali doppi e i sali acidi) di alluminio,
-ammonio, calcio, ferro, magnesio, potassio, sodio e zinco degli acidi, fenoli
-o alcoli autorizzati; la denominazione «… acido(i), sali» compare
-nell’elenco quando l’acido o gli acidi liberi non sono menzionati. In questi
-casi, il significato di «sali» è «sali di alluminio, ammonio, calcio, ferro,
+ammonio, calcio, ferro, magnesio, potassio, sodio e zinco di acidi, fenoli o
+alcoli autorizzati; la denominazione «acido(i) di…, sale(i) di» compare
+nell’elenco quando il/gli acido(i) libero(i) non è/sono menzionato(i). In questi casi, il significato di «sali» è «sali di alluminio, ammonio, calcio, ferro,
 magnesio, del potassio, sodio e zinco».
 
-11
+13
 
 12
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 15 nov. 2006 (RU 2006 4989). Nuovo
-testo giusta il n. II 1 dell'O del DFI del 7 mar. 2008 (RU 2008 1061).
+Nuovo testo giusta il n. II dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6047).
 
 Materiali e oggetti
 
@@ -822,9 +833,9 @@ cui i valori limite indicati alla colonna 3 in mg per kg devono essere divisi
 per il fattore di conversione 6 per ottenere la misurazione in mg per dm2:
 a. oggetti riempibili aventi una capacità inferiore a 500 ml o superiore
 a 10 l;
-b. placche, pellicole o altri oggetti non riempibili rispettivamente in cui il
-rapporto tra la superficie di contatto e la derrata alimentare a contatto
-con essi non può essere determinata.
+b. placche, pellicole o altri oggetti non riempibili o in cui il rapporto tra la
+superficie di contatto e la derrata alimentare a contatto con essi non può
+essere determinata.
 
 3.5
 
@@ -833,8 +844,7 @@ valore limite il valore di migrazione globale (10 mg per dm2). Nei seguenti
 casi, tale valore limite ammonta tuttavia a 60 mg al kg:
 a. oggetti riempibili aventi una capacità di almeno 500 ml e al massimo
 10 l;
-b. oggetti riempibili per i quali la valutazione della superficie a contatto
-con la derrata alimentare non può essere stimata;
+b. oggetti riempibili per i quali la superficie a contatto con la derrata alimentare non può essere stimata;
 c. coperchi, anelli di guarnizione, tappi e dispositivi di chiusura simili.
 
 3.6
@@ -847,31 +857,29 @@ utilizzate contemporaneamente. Negli elenchi, tali valori limite sono contrasseg
 3.7
 
 Per l’utilizzazione di sali di alluminio, ammonio, calcio, ferro, potassio,
-magnesio, sodio e zinco degli acidi menzionati negli elenchi valgono le seguenti condizioni:
-
+magnesio e sodio di acidi, fenoli o alcoli menzionati negli elenchi la migrazione globale non deve superare 60 mg per kg di derrata alimentare o 10 mg
+per dm2.
 13
 
 817.023.21
-a.
-b.
 
 Derrate alimentari e oggetti d'uso
 
-la migrazione globale non deve superare 60 mg per kg di derrata alimentare rispettivamente 10 mg per dm2;
-i valori limite degli acidi liberi devono essere rispettati.
-
+Per i sali (compresi i sali doppi e i sali acidi) di zinco di acidi, fenoli o alcoli
+autorizzati, si applica un limite di migrazione specifica (LMS) totale di
+gruppo di 25 mg per kg (espresso in zinco).
+I valori limite degli acidi liberi devono essere rispettati.
 3.8
 
-Le sostanze contenute nei materiali e negli oggetti devono rispettare i limiti
-di migrazione specifica (SML) o le quantità massime di sostanza residua
-ammessa (QM). Per le sostanze in cui sono indicati entrambi i limiti, il valore QM deve essere utilizzato unicamente se il valore SML non può essere
-determinato.
+Le sostanze contenute nei materiali e negli oggetti devono rispettare gli LMS
+o le quantità massime di sostanza residua ammessa (QM). Per le sostanze in
+cui sono indicati entrambi i limiti, il valore QM deve essere utilizzato unicamente se il valore LMS non può essere determinato.
 
 3.9
 
 Il controllo dell’osservanza dei limiti di migrazione si effettua secondo le
 regole fissate nel Manuale svizzero delle derrate alimentari (edizione
-2002)12. I valori di migrazione possono anche essere determinati con
+2002)14. I valori di migrazione possono anche essere determinati con
 l’applicazione di modelli di diffusione generalmente riconosciuti, fondati su
 dati scientifici. La dimostrazione della non conformità di un materiale o di
 un oggetto deve essere confermata per via sperimentale.
@@ -880,99 +888,70 @@ un oggetto deve essere confermata per via sperimentale.
 
 Legenda delle abbreviazioni usate
 Le abbreviazioni usate negli elenchi hanno i seguenti significati:
-
-12
-
-14
-
 DL
-
-=
-
-limite di rilevabilità del metodo
-
+EO
 FP
-
-=
-
-prodotto finito
-
+LMS
 NCO
-
-=
-
-gruppo isocianico
-
 QM
 
 =
-
-quantità massima di sostanza residua ammessa nel materiale o
-nell’oggetto
+=
+=
+=
+=
+=
 
 QM(T) =
 
-quantità massima di sostanza residua ammessa nel materiale o
-nell’oggetto espressa come quantità totale del gruppo indicato
+14
+
+14
 
 QMA
 
-quantità massima di sostanza ammessa nel materiale o
-nell’oggetto finito espressa in mg per 6 dm2 di superficie a
-contatto con le derrate alimentari
+=
 
 SML
-
-=
-
-valore limite di migrazione specifica
-
 MW
-
-=
-
-peso molecolare
-
 a
-
-=
-
-come
-
 w
-
-=
-
-con
-
 o
-
-=
-
-oppure
-
 e.a.
-
-=
-
-calcolato quale
-
 s.
-
-=
-
-vedi
-
 n.d.
-
-=
-
-non rilevabile
-
 a.t.i
 
 =
+=
+=
+=
+=
+=
+=
+=
+=
 
+limite di rilevabilità del metodo
+ossido d’etilene
+prodotto finito
+limite di migrazione specifica
+gruppo isocianico
+quantità massima di sostanza residua ammessa nel materiale o
+nell’oggetto
+quantità massima di sostanza residua ammessa nel materiale o
+nell’oggetto espressa come quantità totale del gruppo indicato
+quantità massima di sostanza ammessa nel materiale o
+nell’oggetto finito espressa in mg per 6 dm2 di superficie a
+contatto con le derrate alimentari
+vedi LMS
+peso molecolare
+come
+con
+oppure
+calcolato quale
+vedi
+non rilevabile
 tolleranza analitica compresa
 
 Non pubblicato nella RU; può essere ordinato presso l’UFCL, Vendita di pubblicazioni
@@ -996,6 +975,7 @@ federali, 3003 Berna.
 002998-08-5
 001663-39-4
 012542-30-2
+002156-97-0
 
 Abietic acid
 Acetaldehyde
@@ -1015,6 +995,7 @@ Acrylic acid, n-butyl ester
 Acrylic acid, sec-butyl ester
 Acrylic acid, tert-butyl ester
 Acrylic acid, dicyclopentenyl ester
+Acrylic acid, dodecyl ester
 
 15
 
@@ -1022,7 +1003,9 @@ Acrylic acid, dicyclopentenyl ester
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
+
+0,05
 
 n.d. (DL = 0.01)
 0,05
@@ -1073,16 +1056,16 @@ Materiali e oggetti
 Adipic anhydride
 Albumin
 Albumin coagulated by formaldehyde
-Alcohols, aliphatic, monohydric, saturated, linear, primary (C4–C22)
+Alcohols, aliphatic, monohydric, saturated, linear, primary (C4-C22)
 1-Amino-3-aminomethyl-3,5,5-trimethylcyclohexane
 12-Aminododecanoic acid
 2-Aminoethanol
 N-(2-Aminoethyl)-beta-alanine, sodium salt
 3-Aminopropyltriethoxysilane
+11-Aminoundecanoic acid
 
 16
 
-002156-97-0
 000140-88-5
 000103-11-7
 000818-61-1
@@ -1097,7 +1080,6 @@ N-(2-Aminoethyl)-beta-alanine, sodium salt
 000124-04-9
 004074-90-2
 
-Acrylic acid, dodecyl ester
 Acrylic acid, ethyl ester
 Acrylic acid, 2-ethylhexyl ester
 Acrylic acid, hydroxyethyl ester
@@ -1117,14 +1099,17 @@ Adipic acid, divinyl ester
 000141-43-5
 084434-12-8
 000919-30-2
+002432-99-7
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
+
+5
 
 6
 0,05
@@ -1139,7 +1124,6 @@ Derrate alimentari e oggetti d'uso
 6 (T)
 n.d. (DL = 0,02, a.t.i.)
 
-0,05
 6 (T)
 0,05
 
@@ -1172,7 +1156,6 @@ Osservazioni
 
 17
 
-002432-99-7
 007664-41-7
 000123-99-9
 004196-95-6
@@ -1186,7 +1169,6 @@ Osservazioni
 001761-71-3
 132459-54-2
 
-11-Aminoundecanoic acid
 Ammonia
 Azelaic acid
 Azelaic anhydride
@@ -1209,6 +1191,7 @@ Bis(2-hydroxyethyl) ether
 2,2-Bis(4-hydroxyphenyl)propane bis(phthalic anhydride)
 Bis(hydroxypropyl) ether
 Bis(4-isocyanatocyclohexyl)methane
+3,3-Bis(3-methyl-4-hydroxyphenyl)-2-indolinone
 000102-40-9
 000111-46-6
 000077-99-6
@@ -1219,14 +1202,17 @@ Bis(4-isocyanatocyclohexyl)methane
 038103-06-9
 000110-98-5
 005124-30-1
+047465-97-4
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
+
+1,8
 
 0,05
 
@@ -1239,8 +1225,6 @@ Materiali e oggetti
 0,05
 
 0,05
-
-5
 
 3
 Valore limite di migrazione
@@ -1267,7 +1251,6 @@ Osservazioni
 
 817.023.21
 
-047465-97-4
 000080-05-7
 001675-54-3
 038103-06-9
@@ -1290,8 +1273,8 @@ Osservazioni
 002123-24-2
 000502-44-3
 000124-07-2
+000630-08-0
 
-3,3-Bis(3-methyl-4-hydroxyphenyl)-2-indolinone
 Bisphenol A
 Bisphenol A bis(2,3-epoxypropyl) ether
 
@@ -1316,6 +1299,7 @@ Caprolactam
 Caprolactam, sodium salt
 Caprolactone
 Caprylic acid
+Carbon monoxide
 
 18
 
@@ -1323,7 +1307,7 @@ Caprylic acid
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
@@ -1357,15 +1341,12 @@ n.d. (DL = 0,02, a.t.i.)
 
 0,05
 
-1,8
-
 3
 Valore limite di migrazione
 (mg/kg)
 
 817.023.21
 
-000630-08-0
 000075-44-5
 008001-79-4
 009004-34-6
@@ -1386,10 +1367,10 @@ Valore limite di migrazione
 000112-30-1
 000872-05-9
 000110-60-1
+000080-08-0
 000107-15-3
 000124-09-4
 
-Carbon monoxide
 Carbonyl chloride
 Castor oil (= ricinus oil)
 Cellulose
@@ -1411,6 +1392,7 @@ n-Decanoic acid
 1-Decanol
 1-Decene
 1,4-Diaminobutane
+4,4’-Diaminodiphenyl sulphone
 1,2-Diaminoethane
 1,6-Diaminohexane
 
@@ -1420,9 +1402,11 @@ n-Decanoic acid
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
+
+5
 
 0,05
 
@@ -1441,7 +1425,7 @@ s. Hexamethylenediamine
 
 s. 1,4-Bis(hydroxymethyl)cyclohexane
 QM (T) = 1 mg/kg in FP (e.a. NCO)
-For use only in polymers contacting aqueous
+for use only in polymers contacting aqueous
 foods
 
 QMA = 0,05 mg/6 dm2
@@ -1457,6 +1441,7 @@ Osservazioni
 817.023.21
 
 000091-76-9
+000652-67-5
 000106-46-7
 000080-07-9
 005124-30-1
@@ -1478,10 +1463,10 @@ Osservazioni
 000126-58-9
 000102-09-0
 004128-73-8
-005873-54-1
-000101-68-8
 
 2,4-Diamino-6-phenyl-1,3,5-triazine
+1,4:3,6-Dianhydrosorbitol
+
 1,4-Dichlorobenzene
 4,4’-Dichlorodiphenyl sulphone
 Dicyclohexylmethane-4,4’-diisocyanate
@@ -1503,8 +1488,6 @@ Dimethylaminoethanol
 Dipentaerythritol
 Diphenyl carbonate
 Diphenylether-4,4’-diisocyanate
-Diphenylmethane-2,4’-diisocyanate
-Diphenylmethane-4,4’-diisocyanate
 
 20
 
@@ -1512,7 +1495,7 @@ Diphenylmethane-4,4’-diisocyanate
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
@@ -1520,7 +1503,7 @@ Derrate alimentari e oggetti d'uso
 
 0,05
 0,05
-0,05
+5
 
 30 (T)
 5
@@ -1537,12 +1520,12 @@ Derrate alimentari e oggetti d'uso
 12
 0,05
 
+5
+
 3
 Valore limite di migrazione
 (mg/kg)
 
-QM (T) = 1 mg/kg (e.a. NCO)
-QM (T) = 1 mg/kg (e.a. NCO)
 QM (T) = 1 mg/kg (e.a. NCO)
 
 to be used only in PA
@@ -1554,12 +1537,16 @@ QM (T) = 1 mg/kg in FP (e.a. NCO)
 w. Ethyleneglycol
 
 QMA = 5 mg/6 dm2
+only for use as a comonomer in
+polyethylene-co-isosorbide terephthalate)
 
 4
 Osservazioni
 
 817.023.21
 
+005873-54-1
+000101-68-8
 000127-63-9
 000110-98-5
 001321-74-0
@@ -1581,9 +1568,9 @@ Osservazioni
 068308-53-2
 061790-12-3
 000050-00-0
-000110-17-8
-000050-99-7
 
+Diphenylmethane-2,4’-diisocyanate
+Diphenylmethane-4,4’-diisocyanate
 Diphenyl sulphone
 Dipropyleneglycol
 Divinylbenzene
@@ -1606,8 +1593,6 @@ Fatty acids, coco
 Fatty acids, soya
 Fatty acids, tall oil
 Formaldehyde
-Fumaric acid
-Glucose
 
 21
 
@@ -1615,7 +1600,7 @@ Glucose
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -1655,11 +1640,16 @@ QM = 1 mg/kg in FP
 SML = n.d or QMA = 0.01 mg/6 dm2
 QM = 5 mg/kg in FP
 
+QM (T) = 1 mg/kg (e.a. NCO)
+QM (T) = 1 mg/kg (e.a. NCO)
+
 4
 Osservazioni
 
 817.023.21
 
+000110-17-8
+000050-99-7
 000110-94-1
 000108-55-4
 000056-81-5
@@ -1682,9 +1672,9 @@ Osservazioni
 000115-11-7
 000109-53-5
 004098-71-9
-000121-91-5
-001459-93-4
 
+Fumaric acid
+Glucose
 Glutaric acid
 Glutaric anhydride
 Glycerol
@@ -1707,8 +1697,6 @@ N-(4-Hydroxyphenyl) acetamide
 Isobutene
 Isobutyl vinyl ether
 1-Isocyanato-3-isocyanatomethyl-3,5,5-trimethylcyclohexane
-Isophthalic acid
-Isophthalic acid, dimethyl ester
 
 22
 
@@ -1716,12 +1704,9 @@ Isophthalic acid, dimethyl ester
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
-
-5
-0,05
 
 0,05
 0,05
@@ -1756,6 +1741,9 @@ Osservazioni
 
 817.023.21
 
+000121-91-5
+000099-63-8
+001459-93-4
 000078-79-5
 000097-65-4
 000050-21-5
@@ -1776,11 +1764,11 @@ Osservazioni
 000101-43-9
 002082-81-7
 000097-90-5
-002867-47-2
-000106-91-2
-000097-63-2
-000097-86-9
 
+Isophthalic acid
+Isophthalic acid dichloride
+
+Isophthalic acid, dimethyl ester
 Isoprene
 Itaconic acid
 Lactic acid
@@ -1801,10 +1789,6 @@ Methacrylic acid, tert-butyl ester
 Methacrylic acid, cyclohexyl ester
 Methacrylic acid, diester with 1,4-butanediol
 Methacrylic acid, diester with ethyleneglycol
-Methacrylic acid, 2-(dimethylamino)ethyl ester
-Methacrylic acid, 2,3-epoxypropyl ester
-Methacrylic acid, ethyl ester
-Methacrylic acid, isobutyl ester
 
 23
 
@@ -1812,7 +1796,7 @@ Methacrylic acid, isobutyl ester
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -1840,14 +1824,13 @@ s. list III.18
 0,05
 0,05
 0,05
-n.d. (DL = 0,02, a.t.i.)
-QMA = 0,02 mg/6 dm2
-6 (T)
-s. list III.18
-6 (T)
-s. list III.18
 
 5
+
+5 (T)
+5 (T) (e.a. Isophthalic
+acid)
+0,05
 
 3
 Valore limite di migrazione
@@ -1855,28 +1838,10 @@ Valore limite di migrazione
 
 817.023.21
 
-106246-33-7
-000505-65-7
-000924-42-5
-000691-37-2
-000098-83-9
-025513-64-8
-
-4,4’-Methylenebis(3-chloro-2,6-diethylaniline)
-1,4-(Methylenedioxy)butane
-N-Methylolacrylamide
-
-4-Methyl-1-pentene
-alpha-Methylstyrene
-Mixture of (35–45 % w/w) 1,6-diamino-2,2,4-trimethylhexane and
-(55–65% w/w) 1,6-diamino-2,4,4-trimethylhexane
-Mixture (40 % w/w) of 2,2,4-trimethylhexane-1,6-diisocyanate
-and of (60 % w/w) 2,4,4-trimethylhexane-1,6-diisocyanate
-Myristic acid
-1,5-Naphthalene diisocyanate
-
-24
-
+002867-47-2
+000106-91-2
+000097-63-2
+000097-86-9
 004655-34-9
 000080-62-6
 000868-77-9
@@ -1890,7 +1855,17 @@ Myristic acid
 000067-56-1
 000078-79-5
 000563-45-1
+106246-33-7
+000505-65-7
+000924-42-5
+000923-02-4
+000691-37-2
+000098-83-9
 
+Methacrylic acid, 2-(dimethylamino)ethyl ester
+Methacrylic acid, 2,3-epoxypropyl ester
+Methacrylic acid, ethyl ester
+Methacrylic acid, isobutyl ester
 Methacrylic acid, isopropyl ester
 Methacrylic acid, methyl ester
 Methacrylic acid, monoester with ethyleneglycol
@@ -1905,19 +1880,27 @@ Methanol
 2-Methyl-1,3-butadiene
 3-Methyl-1-butene
 
-000544-63-8
-003173-72-6
+4,4’-Methylenebis(3-chloro-2,6-diethylaniline)
+1,4-(Methylenedioxy)butane
+N-Methylolacrylamide
+
+N-Methylolmethacrylamide
+4-Methyl-1-pentene
+alpha-Methylstyrene
+
+24
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
 n.d. (DL = 0,01, e.a.
 Acrylamide)
+0,05
 0,05
 0,05
 
@@ -1932,16 +1915,14 @@ n.d. (DL = 0,02, a.t.i.)
 6 (T)
 6 (T)
 6 (T)
+6 (T)
+6 (T)
+
+n.d. (DL = 0,02, a.t.i.)
 
 3
 Valore limite di migrazione
 (mg/kg)
-
-QM = 1 mg/kg in FP (e.a. NCO)
-
-QM (T) = 1 mg/kg (e.a. NCO)
-
-QMA = 5 mg/6 dm2
 
 SML = n.d. or QM = 1 mg/kg in FP
 QMA = 0.006 mg/6 dm2
@@ -1949,6 +1930,9 @@ For use only in PP
 QMA = 0,05 mg/6 dm2
 QMA = 0,05 mg/6 dm2
 
+QMA = 0,02 mg/6 dm2
+s. list III.18
+s. list III.18
 s. list III.18
 s. list III.18
 s. list III.18
@@ -1963,31 +1947,16 @@ Osservazioni
 
 817.023.21
 
-001141-38-4
-000840-65-3
-000126-30-7
-009004-70-0
-000143-08-8
-000498-66-8
-000112-96-9
-000111-87-5
-000111-66-0
-000112-80-1
-000144-62-7
-007456-68-0
-000057-10-3
-000115-77-5
-000071-41-0
-000109-67-1
-001187-93-5
-001623-05-8
-000108-95-2
-000108-45-2
-000102-39-6
-000075-44-5
-007664-38-2
-000122-52-1
+25
 
+025513-64-8
+
+Mixture of (35–45 % w/w) 1,6-diamino-2,2,4-trimethylhexane and
+(55–65 % w/w) 1,6-diamino-2,4,4-trimethylhexane
+Mixture (40 % w/w) of 2,2,4-trimethylhexane-1,6-diisocyanate
+and of (60 % w/w) 2,4,4-trimethylhexane-1,6-diisocyanate
+Myristic acid
+1,5-Naphthalene diisocyanate
 2,6-Naphthalenedicarboxylic acid
 2,6-Naphthalenedicarboxylic acid, dimethyl ester
 Neopentylglycol
@@ -2007,23 +1976,35 @@ Pentaerythritol
 Perfluoromethyl perfluorovinyl ether
 Perfluoropropyl perfluorovinyl ether
 Phenol
-1,3-Phenylenediamine
-(1,3-Phenylenedioxy)diacetic acid
-Phosgene
-Phosphoric acid
-Phosphorous acid, triethyl ester
-
-25
+000544-63-8
+003173-72-6
+001141-38-4
+000840-65-3
+000126-30-7
+009004-70-0
+000143-08-8
+000498-66-8
+000112-96-9
+000111-87-5
+000111-66-0
+000112-80-1
+000144-62-7
+007456-68-0
+000057-10-3
+000115-77-5
+000071-41-0
+000109-67-1
+001187-93-5
+001623-05-8
+000108-95-2
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
-
-n.d. (DL = 0,02, a.t.i.)
 
 5
 0,05
@@ -2040,11 +2021,6 @@ n.d. (DL = 0,02, a.t.i.)
 Valore limite di migrazione
 (mg/kg)
 
-QM = n.d. (DL = 1 mg/kg in FP)
-
-QMA = 0,05 mg/6 dm2
-s. Carbonyl chloride
-
 only to used for antistick coatings
 
 QMA = 0,05 mg/6 dm2
@@ -2054,11 +2030,22 @@ QM = 1 mg/kg in FP (e.a. NCO)
 
 s. 2,2-Dimethyl-1,3-propanediol
 
+QM = 1 mg/kg in FP (e.a. NCO)
+
+QM (T) = 1 mg/kg (e.a. NCO)
+
+QMA = 5 mg/6 dm2
+
 4
 Osservazioni
 
 817.023.21
 
+000108-45-2
+000102-39-6
+000075-44-5
+007664-38-2
+000122-52-1
 000100-21-0
 000088-99-3
 000131-17-9
@@ -2078,12 +2065,12 @@ Osservazioni
 000105-38-4
 000123-62-6
 000115-07-1
-000075-56-9
-000120-80-9
-000089-32-7
-073138-82-6
-000108-46-3
 
+1,3-Phenylenediamine
+(1,3-Phenylenedioxy)diacetic acid
+Phosgene
+Phosphoric acid
+Phosphorous acid, triethyl ester
 Phthalic acid
 o-Phthalic acid
 Phthalic acid, diallyl ester
@@ -2091,9 +2078,6 @@ Phthalic anhydride
 alpha-Pinene
 beta-Pinene
 Polydimethylsiloxane (MW > 6800)
-
-Resin acids and Rosin acids
-Resorcinol
 
 26
 
@@ -2108,20 +2092,14 @@ Propionic acid
 Propionic acid, vinyl ester
 Propionic anhydride
 Propylene
-Propylene oxide
-Pyrocatechol
-Pyromellitic anhydride
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
-
-0,05 (e.a. Pyromellitic
-acid)
 
 6 (T) (e.a. Acetaldehyde)
 
@@ -2129,24 +2107,30 @@ acid)
 
 n.d. (DL = 0.01)
 
+n.d. (DL = 0,02, a.t.i.)
+
 3
 Valore limite di migrazione
 (mg/kg)
 
-s. 1,3-Dihydroxybenzene
+s. list III.10.1
 
-QM = 1 mg/kg in FP
-s. 1,2-Dihydroxybenzene
-
-s. list III.10
-
+QM = n.d. (DL = 1 mg/kg in FP)
 s. Terephthalic acid
+
+QMA = 0,05 mg/6 dm2
+s. Carbonyl chloride
 
 4
 Osservazioni
 
 817.023.21
 
+000075-56-9
+000120-80-9
+000089-32-7
+073138-82-6
+000108-46-3
 000101-90-6
 008050-09-7
 008050-09-7
@@ -2165,12 +2149,13 @@ Osservazioni
 026914-43-2
 000110-15-6
 000108-30-5
-000057-50-1
-006362-79-4
-003965-55-7
-068425-17-2
-000100-21-0
 
+Propylene oxide
+Pyrocatechol
+Pyromellitic anhydride
+
+Resin acids and Rosin acids
+Resorcinol
 Resorcinol diglycidyl ether
 
 Rosin
@@ -2190,11 +2175,6 @@ Styrene
 Styrenesulphonic acid
 Succinic acid
 Succinic anhydride
-Sucrose
-5-Sulphoisophthalic acid, monosodium salt
-5-Sulphoisophthalic acid, monosodium salt, dimethyl ester
-Syrups, hydrolysed starch, hydrogenated
-Terephthalic acid
 
 27
 
@@ -2202,16 +2182,14 @@ Terephthalic acid
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
-7,5
-
-5
 0,05
 
-0,05
+0,05 (e.a. Pyromellitic
+acid)
 
 3
 Valore limite di migrazione
@@ -2219,13 +2197,20 @@ Valore limite di migrazione
 
 s. Rosin
 
+s. 1,3-Dihydroxybenzene
 QMA = 0,005 mg/6 dm2
 s. list III.11
+
+QM = 1 mg/kg in FP
+s. 1,2-Dihydroxybenzene
 
 4
 Osservazioni
 
 817.023.21
+
+30
+0,05
 
 000120-61-6
 001120-36-1
@@ -2237,81 +2222,73 @@ Osservazioni
 000091-08-7
 026747-90-0
 
+000102-70-5
+000108-78-1
+026896-48-0
+000112-27-6
+
 Terephthalic acid, dimethyl ester
 1-Tetradecene
 Tetraethyleneglycol
 Tetrafluoroethylene
 Tetrahydrofuran
-N,N,N’,N’ -Tetrakis(2-hydroxypropyl)ethylenediamine
+N,N,N’,N’-Tetrakis(2-hydroxypropyl)ethylenediamine
 2,4-Toluene diisocyanate
 2,6-Toluene diisocyanate
 2,4-Toluene diisocyanate, dimer
-Trialkyl(C5–C15)acetic acid, 2,3-epoxypropyl ester
-Trialkyl(C7–C17)acetic acid, vinyl esters (= Vinyl versatate)
+Trialkyl(C5-C15)acetic acid, 2,3-epoxypropyl ester
+Trialkyl(C7-C17)acetic acid, vinyl esters (= Vinyl versatate)
 Triallylamine
 2,4,6-Triamino-1,3,5-triazine
 Tricyclodecanedimethanol
 Triethyleneglycol
-Trimellitic acid
-Trimellitic anhydride
-1,1,1-Trimethylolpropane
-1,1,1-Trimethylolpropane trimethacrylate
-Trioxane
-Tripropyleneglycol
-1,1,1-Tris(4-hydroxyphenyl)ethane
 
 28
-
-000100-20-9
-
-Terephthalic acid dichloride
-
-000102-70-5
-000108-78-1
-026896-48-0
-000112-27-6
-000528-44-9
-000552-30-7
-000077-99-6
-003290-92-4
-000110-88-3
-024800-44-0
-027955-94-8
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d'uso
-
-5 (T)
-5 (T)
-6
-0,05
-0,05
-
-30
-0,05
 
 0,05
 0,6
 
+006362-79-4
+003965-55-7
+068425-17-2
+000100-21-0
+000100-20-9
+
+5-Sulphoisophthalic acid, monosodium salt
+5-Sulphoisophthalic acid, monosodium salt, dimethyl ester
+Syrups, hydrolysed starch, hydrogenated
+Terephthalic acid
+Terephthalic acid dichloride
+
 0,05
 
+7,5
 7,5 (T) (e.a. Terephthalic
 acid)
+
+5
+0,05
+
+5
+0,6 (T) (e.a. Lithium)
+
+000057-50-1
+046728-75-0
+
+Sucrose
+5-Sulphoisophthalic acid, monolithium salt
 
 3
 Valore limite di migrazione
 (mg/kg)
 
-QM = 0,5 mg/kg in FP
-For use only in PC
+2
+N. CAS
 
-w. Trimellitic anhydride
-w. Trimellitic acid
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
 
 QM (T) = 1 mg/kg (e.a. NCO)
 QM (T) = 1 mg/kg (e.a. NCO)
@@ -2320,45 +2297,47 @@ QM = 1 mg/kg in FP (e. a. epoxy, MW = 43)
 QMA = 0,05 mg/6 dm2
 s. list III.13
 
+s. list III.31
+
 4
 Osservazioni
 
 817.023.21
 
+000528-44-9
+000552-30-7
+000077-99-6
+003290-92-4
+000110-88-3
+024800-44-0
+027955-94-8
 000057-13-6
 000075-01-4
 000075-35-4
 000075-38-7
 001072-63-5
 003195-78-6
+000078-08-0
 002768-02-7
 007732-18-5
+
+Trimellitic acid
+Trimellitic anhydride
+1,1,1-Trimethylolpropane
+1,1,1-Trimethylolpropane trimethacrylate
+Trioxane
+Tripropyleneglycol
+1,1,1-Tris(4-hydroxyphenyl)ethane
 
 Urea
 Vinyl chloride
 Vinylidene chloride
 Vinylidene fluoride
 1-Vinylimidazole
-N-Vinyl-N-methylacetamide
+N-Vinyl-N-Methylacetamide
+Vinyltriethoxysilane
 Vinyltrimethoxysilane
 Water
-n.d. (DL = 0,01)
-n.d. (DL = 0,05)
-5
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-000077-73-6
-000592-45-0
-000923-02-4
-000088-12-0
-
-Dicyclopentadiene
-1,4-Hexadiene
-N-Methylolmethacrylamide
-Vinylpyrrolidone
 
 29
 
@@ -2366,7 +2345,37 @@ Vinylpyrrolidone
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+QM = 1 mg/kg in FP
+SML = n.d. or QM = 5 mg/kg in FP
+QM = 5 mg/kg in FP
+QM = 2 mg/kg in FP
+only to be used as surface treatment agent
+QM = 5 mg/kg in FP
+
+0,05
+
+QM = 0,5 mg/kg in FP
+For use only in PC
+
+w. Trimellitic anhydride
+w. Trimellitic acid
+
+4
+Osservazioni
+
+n.d. (DL = 0,01)
+n.d. (DL = 0,05)
+5
+
+5 (T)
+5 (T)
+6
+0,05
+5
 
 3
 Valore limite di migrazione
@@ -2374,15 +2383,25 @@ Valore limite di migrazione
 
 817.023.21
 
-QM = 5 mg/kg in FP
-QM = 2 mg/kg in FP
-QM = 5 mg/kg in FP
+000077-73-6
+000592-45-0
+000088-12-0
 
-QM = 1 mg/kg in FP
-SML = n.d. or QM = 5 mg/kg in FP
+Dicyclopentadiene
+1,4-Hexadiene
+Vinylpyrrolidone
 
-4
-Osservazioni
+30
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+3
+Valore limite di migrazione
+(mg/kg)
 
 4
 Osservazioni
@@ -2390,13 +2409,9 @@ Osservazioni
 Parte B: Elenco di monomeri e altre sostanze di partenza che possono continuare a essere utilizzati in attesa
 di una decisione in merito all’inclusione nella parte A dell’elenco 1
 
-2
-N. CAS
+Derrate alimentari e oggetti d'uso
 
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
+817.023.21
 
 5
 
@@ -2414,28 +2429,25 @@ Materiali e oggetti
 000141-78-6
 000108-24-7
 000067-64-1
-330198-91-9
 
 Acetic acid
 Acetic acid, butyl ester
 Acetic acid, ethyl ester
 Acetic anhydride
 Acetone
-12-(Acetoxy)stearic acid, 2,3-bis(acetoxy)propyl ester
 Acetylacetic acid, salts
 Acetylated mono- and diglycerides of fatty acids
-Acids, C2–C24, aliph., linear, monocarb. from natural oils and fats,
+Acids, C2-C24, aliph., linear, monocarb. from natural oils and fats,
 and their mono-, di- and triglycerol esters
-Acids, C2–C24, aliph., linear, monocarb., synthetic and their mono-,
+Acids, C2-C24, aliph., linear, monocarb., synthetic and their mono-,
 di- and triglycerol esters
-Acids, aliph., monocarb. (C6–C22) esters with polyglycerol
+Acids, aliph., monocarb. (C6-C22) esters with polyglycerol
 Acids, fatty from animal or vegetable food fats and oils
-Acrylic acid, 2-tert-butyl-6-(3-tert-butyl-2-hydroxy-5-methylbenzyl)
--4-methylphenyl ester
+Acrylic acid, 2-tert-butyl-6-(3-tert-butyl-2-hydroxy-5-methylbenzyl)4-methylphenyl ester
 Acrylic acid, 2,4-di-tert-pentyl-6-(1-(3,5-di-tert-pentyl-2-hydroxyphenyl)ethyl)phenyl ester
 Adipic acid
 Adipic acid, bis(2-ethylhexyl) ester
-Alcohols, aliph., monoh., sat., linear, primary (C4–C24)
+Alcohols, aliph., monoh., sat., linear, primary (C4-C24)
 Alginic acid
 
 3
@@ -2447,7 +2459,7 @@ Valore limite di migrazione
 2
 N. CAS
 
-30
+31
 
 817.023.21
 
@@ -2458,16 +2470,17 @@ Elenco di additivi che possono essere utilizzati nella produzione di materie pla
 (non esaustivo)
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 II
 
-Derrate alimentari e oggetti d'uso
+Materiali e oggetti
 
 021645-51-2
 011097-59-9
 001344-28-1
 143925-92-2
+000088-68-6
 013560-49-1
 000141-43-5
 000111-41-1
@@ -2480,12 +2493,11 @@ Derrate alimentari e oggetti d'uso
 000050-81-7
 000137-66-6
 010605-09-1
-008012-89-3
-003061-75-4
-000112-85-6
-001302-78-9
 
-Alkyl(C8–C22)sulphuric acids, linear, primary, with an even number
+Alkyl, linear with an even number of carbon atom (C12-C20)
+dimethyl-amines
+Alkyl(C8-C22)sulphonic acids
+Alkyl(C8-C22)sulphuric acids, linear, primary, with an even number
 of carbon atoms
 Aluminium calcium hydroxyde phosphite, hydrate
 Aluminium fibers, flakes and powders
@@ -2493,6 +2505,8 @@ Aluminium hydroxide
 Aluminium magnesium carbonate hydroxyde
 Aluminium oxide
 Amines, bis(hydrogenated tallow alkyl) oxidised
+2-Aminobenzamide
+
 3-Aminocrotonic acid, diester with thiobis(2-hydroxyethyl) ether
 2-Aminoethanol
 N-(2-Aminoethyl)ethanolamine
@@ -2505,20 +2519,16 @@ Arachidonic acid
 Ascorbic acid
 Ascorbyl palmitate
 Ascorbyl stearate
-Beeswax
-Behenamide
-Behenic acid
-Bentonite
 
-31
+32
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
-Materiali e oggetti
+Derrate alimentari e oggetti d'uso
 
 s. list III.11
 s. list III.11
@@ -2528,6 +2538,7 @@ for use only in polyesters (PET,...)
 0,04 (e.a. Antimony)
 
 s. list III.22
+to be used only for PET for water and beverages
 
 4
 Osservazioni
@@ -2535,35 +2546,37 @@ Osservazioni
 0,05
 0,05
 
+0,05
+
+6
+
+30
+
 3
 Valore limite di migrazione
 (mg/kg)
 
 817.023.21
 
-000080-05-7
+002162-74-5
 135861-56-2
-079072-96-1
-035958-30-6
-087826-41-3
-069158-41-4
-054686-97-4
-081541-12-0
-000991-84-4
+002725-22-6
 
-2,2-Bis(4-hydroxyphenyl)propane
+Bis(2,6-diisopropylphenyl) carbodiimide
 Bis(3,4-dimethylbenzylidene)sorbitol
+2,4-Bis(2,4-dimethylphenyl)-6-(2-hydroxy-4-n-octyloxyphenyl)1,3,5-triazine
+2,4-Bis(dodecylthiomethyl)-6-methylphenol
 Bis(4-ethylbenzylidene)sorbitol
 1,1-Bis(2-hydroxy-3,5-di-tert-butylphenyl)ethane
-Bis(methylbenzylidene)sorbitol
+N,N-Bis(2-hydroxyethyl)alkyl(C8-C18)amine
+N,N-Bis(2-hydroxyethyl)alkyl(C8-C18)amine hydrochlorides
 
-32
+33
 
-110553-27-0
-010043-11-5
-000106-97-8
-000110-63-4
-
+008012-89-3
+003061-75-4
+000112-85-6
+001302-78-9
 000065-85-0
 000136-60-7
 000093-89-0
@@ -2575,40 +2588,43 @@ Bis(methylbenzylidene)sorbitol
 026741-53-7
 154862-43-8
 
+Beeswax
+Behenamide
+Behenic acid
+Bentonite
 Benzoic acid
 Benzoic acid, butyl ester
 Benzoic acid, ethyl ester
 Benzoic acid, methyl ester
 Benzoic acid, propyl ester
 2,5-Bis(5-tert-butyl-2-benzoxazolyl)thiophene
-N,N’-Bis-(3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionyl)hydrazide
+N,N’-Bis(3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionyl)hydrazide
 Bis(2,6-di-tert-butyl-4-methylphenyl)pentaerythritol diphosphite
 Bis(2,4-di-tert-butylphenyl)pentaerythritol diphosphite
 Bis(2,4-dicumylphenyl)pentaerythritol diphosphite
 
-2,4-Bis(octylmercapto)-6-(4-hydroxy-3,5-di-tert-butylanilino)-1,3,5triazine
-2,4-Bis(octylthiomethyl)-6-methylphenol
-Boron nitride
-Butane
-1,4-Butanediol
+110675-26-8
+079072-96-1
+035958-30-6
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
-Derrate alimentari e oggetti d'uso
+Materiali e oggetti
+
+5
+1,2 (T)
+1,2 (T) (e.a. tertiary
+amine, excluding HCl)
+
+5 (T)
 
 0,05
 
-5
-
-30
-
-5
-
-0,6
+0,05
 
 0,6
 15
@@ -2620,30 +2636,33 @@ Derrate alimentari e oggetti d'uso
 Valore limite di migrazione
 (mg/kg)
 
+w. CAS n° 110553-27-0
+
+for aqueous foods only
+
 a. sum of phosphite and phosphate
 s. list III.1
-a. sum of phosphite, phosphate and its hydrolysis product
+a. sum of phosphite, phosphate and its
+hydrolysis product
+for use behind a PET layer
 
 4
 Osservazioni
 
 817.023.21
 
-33
+34
 
-009004-34-6
-009004-36-8
-068442-85-3
-008001-75-0
-000077-92-9
-000077-93-0
+Candelilla wax
+Caprolactam
+Caprylic acid
+Carbon black
 
-009000-11-7
-008015-86-9
-009000-71-9
-008001-79-4
-064147-40-6
-
+110553-27-0
+010043-11-5
+000106-97-8
+000110-63-4
+025013-16-5
 013003-12-8
 005743-36-2
 010043-52-4
@@ -2654,8 +2673,28 @@ Osservazioni
 008006-44-8
 000105-60-2
 000124-07-2
-000124-38-9
+001333-86-4
 
+000080-05-7
+001675-54-3
+182121-12-6
+087826-41-3
+069158-41-4
+054686-97-4
+081541-12-0
+000991-84-4
+
+2,2-Bis(4-hydroxyphenyl)propane
+2,2-Bis(4-hydroxyphenyl)propane bis(2,3-epoxypropyl) ether
+9,9-Bis(methoxymethyl)fluorene
+Bis(methylbenzylidene)sorbitol
+
+2,4-Bis(octylmercapto)-6-(4-hydroxy-3,5-di-tert-butylanilino)1,3,5-triazine
+2,4-Bis(octylthiomethyl)-6-methylphenol
+Boron nitride
+Butane
+1,4-Butanediol
+tert-Butyl-4-hydroxyanisole (=BHA)
 4,4’-Butylidene-bis(6-tert-butyl-3-methylphenyl-ditridecylphosphite)
 Butyric acid, calcium salt
 Calcium chloride
@@ -2663,9 +2702,49 @@ Calcium hydroxide
 Calcium oxide
 Calcium sulphoaluminate
 
-Candelilla wax
-Caprolactam
-Caprylic acid
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
+
+15 (T)
+
+0,05
+30
+6
+
+5 (T)
+
+30
+
+0,05
+
+0,6
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+s. list III.9.5
+
+w. Caprolactam, sodium salt
+
+w. CAS n° 110675-26-8
+
+s. list III.5
+
+4
+Osservazioni
+
+817.023.21
+
+35
+
+000124-38-9
+
 Carbon dioxide
 Carbonic acid, salts
 Carboxymethylcellulose
@@ -2678,26 +2757,61 @@ Cellulose
 Cellulose acetate butyrate
 Cellulose, regenerated
 Ceresin, refined
+Charcoal, activated
 Citric acid
 Citric acid, triethyl ester
+Cotton fibers
+p-Cresol-dicyclopentadiene-isobutylene, copolymer
+Cristobalite
+Crotonic acid
+2-Cyano-3,3-diphenylacrylic acid, ethyl ester
+cis-1,2-Cyclohexanedicarboxylic acid, calcium salt
+1,2-Cyclohexanedicarboxylic acid, diisononyl ester
+Cyclohexylamine
+Dammar
+068610-51-5
+014464-46-1
+003724-65-0
+005232-99-5
+491589-22-1
+166412-78-8
+000108-91-8
+009000-16-2
+
+009004-34-6
+009004-36-8
+068442-85-3
+008001-75-0
+064365-11-3
+000077-92-9
+000077-93-0
+
+009000-11-7
+008015-86-9
+009000-71-9
+008001-79-4
+064147-40-6
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
-15 (T)
+0,05
+5
 
-6
+5
 
 3
 Valore limite di migrazione
 (mg/kg)
 
-w. Caprolactam, sodium salt
+QMA = 0,05 mg/6 dm2
+
+s. list III.25
 
 4
 Osservazioni
@@ -2707,17 +2821,8 @@ Osservazioni
 2
 N. CAS
 
-34
+36
 
-Cotton fibers
-Cristobalite
-014464-46-1
-Crotonic acid
-003724-65-0
-Cyclohexylamine
-000108-91-8
-Dammar
-009000-16-2
 n-Decanoic acid
 000334-48-5
 alpha-Dextrin
@@ -2730,9 +2835,12 @@ Diatomaceous earth, soda ash flux-calcined
 068855-54-9
 Dibenzylidene sorbitol
 032647-67-9
-5,7-di-tert-Butyl-3-(3,4- and 2,3-dimethylphenyl)-3H-benzofuran-2-one
-containing: a) 5,7-di-tert-butyl-3-(3,4-dimethylphenyl)-3H-benzofuran2-one (80 to 100 % w/w) and b) 5,7-di-tert-butyl-3-(2,3-dimethylphenyl)
--3H-benzofuran-2-one (0 to 20 % w/w)
+2,6-Di-tert-butyl-p-cresol (= BHT)
+000128-37-0
+5,7-Di-tert-Butyl-3-(3,4- and 2,3-dimethylphenyl)-3H-benzofuran-2-one
+containing: a) 5,7-di-tert-butyl-3-(3,4-dimethylphenyl)-3H-benzofuran2-one (80 to 100 % w/w) and b) 5,7-di-tert-butyl-3-(2,3dimethylphenyl)-3H-benzofuran-2-one (0 to 20 % w/w)
+2,6-Di-tert-butyl-4-ethylphenol
+004130-42-1
 3,5-Di-tert-butyl-4-hydroxybenzoic acid, 2,4-di-tert-butylphenyl ester 004221-80-1
 3,5-Di-tert-butyl-4-hydroxybenzoic acid, hexadecyl ester
 067845-93-6
@@ -2743,27 +2851,35 @@ containing: a) 5,7-di-tert-butyl-3-(3,4-dimethylphenyl)-3H-benzofuran2-one (80 t
 calcium salt
 Dicyanodiamide
 000461-58-5
+N,N’-Dicyclohexyl-2,6-naphthalene dicarboxamide
+153250-52-3
 Diethyleneglycol
 000111-46-6
 1,4-Dihydroxybenzene
 000123-31-9
 4,4’-Dihydroxybenzophenone
 000611-99-4
+9,10-Dihydroxystearic acid and its oligomers
 2,4-Dimethyl-6-(1-methylpentadecyl)phenol
 134701-20-5
+Dimethyl sulphoxide
+000067-68-5
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
+5
 30 (T)
 0,6
 6 (T)
+5
 1
 
 6
 
+3
 5
 
 3
@@ -2774,18 +2890,17 @@ s. sum of all hydroxybenzophenone products
 
 w. Ethyleneglycol
 
-QMA = 0,05 mg/6 dm2
+QMA = 4,8 mg/6 dm2
 
 4
 Osservazioni
 
 817.023.21
 
-35
+37
 
 118337-09-0
 
-000067-68-5
 000126-58-9
 147315-50-2
 025265-71-8
@@ -2803,10 +2918,10 @@ Osservazioni
 000110-30-5
 000060-00-4
 000107-21-1
+032509-66-3
 005136-44-7
 009004-58-4
 
-Dimethyl sulphoxide
 Dipentaerythritol
 2-(4,6-Diphenyl-1,3,5-triazin-2-yl)-5-(hexyloxy)phenol
 Dipropyleneglycol
@@ -2824,6 +2939,7 @@ N,N’-Ethylenebispalmitamide
 N,N’-Ethylenebisstearamide
 Ethylenediaminetetraacetic acid
 Ethyleneglycol
+Ethyleneglycol bis[3,3-bis(3-tert-butyl-4-hydroxyphenyl)butyrate
 Ethylene-N-palmitamide-N’-stearamide
 Ethylhydroxyethylcellulose
 Ethylhydroxymethylcellulose
@@ -2835,13 +2951,14 @@ Fats and oils, from animal or vegetable food sources
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
 6
 
 30 (T)
+6
 
 30
 
@@ -2858,7 +2975,7 @@ Osservazioni
 
 817.023.21
 
-36
+38
 
 Fats and oils, hydrogenated, from animal or vegetable food sources
 Formic acid
@@ -2868,12 +2985,13 @@ Gelatin
 Glass fibers
 Glass microballs
 Glutaric acid
+Glycerides, castor oil mono, hydrogenated, acetates
 Glycerol
 Glycerol dibehenate
 Glycerol, esters with acetic acid
 Glycerol, esters with aliphatic, sat., linear acids with an even number of
-C-atoms (C14–C18) and with aliphatic, unsaturated, linear acids with an
-even number of C-atoms (C16–C18)
+C-atoms (C14-C18) and with aliphatic, unsaturated, linear acids with an
+even number of C-atoms (C16-C18)
 Glycerol, esters with butyric acid
 Glycerol, esters with erucic acid
 Glycerol, esters with 12-hydroxystearic acid
@@ -2884,14 +3002,14 @@ Glycerol, esters with nonanoic acid
 Glycerol, esters with oleic acid
 Glycerol, esters with palmitic acid
 Glycerol, esters with propionic acid
-Glycerol, esters with ricinoleic acid
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
 000110-94-1
+076150-63-3
 000056-81-5
 099880-64-5
 
@@ -2912,41 +3030,9 @@ Osservazioni
 
 817.023.21
 
-6
-15 (T)
-(e.a. Formaldehyde)
+39
 
-035074-77-2
-000100-97-0
-000142-62-1
-
-n-Hexanoic acid
-
-37
-
-45
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-007782-42-5
-009000-30-0
-009000-01-5
-000111-14-8
-023128-74-7
-
-018641-57-1
-000620-67-7
-
-030233-64-8
-026402-22-2
-030899-62-8
-026402-26-6
-
-2
-N. CAS
-
+Glycerol, esters with ricinoleic acid
 Glycerol, esters with stearic acid
 Glycerol monobehenate
 Glycerol monohexanoate
@@ -2970,19 +3056,44 @@ Heptanoic acid
 Hexamethylenetetramine
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
+
+45
+6
+15 (T)
+(e.a. Formaldehyde)
+
+035074-77-2
+000100-97-0
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+007782-42-5
+009000-30-0
+009000-01-5
+000111-14-8
+023128-74-7
+
+018641-57-1
+000620-67-7
+
+030233-64-8
+026402-22-2
+030899-62-8
+026402-26-6
+
+2
+N. CAS
 
 4
 Osservazioni
 
 817.023.21
 
-38
-
-019569-21-2
-007647-01-0
 012072-90-1
 012304-65-3
 000120-47-8
@@ -2995,8 +3106,6 @@ Osservazioni
 009004-62-0
 065447-77-0
 
-Huntite (natural calcium magnesium carbonate)
-Hydrochloric acid
 Hydromagnesite
 Hydrotalcite (Mg/Al carbonate complex)
 4-Hydroxybenzoic acid, ethyl ester
@@ -3016,9 +3125,19 @@ Hydroxymethylcellulose
 2-Hydroxy-4-n-octyloxybenzophenone
 Hydroxypropylcellulose
 Hydroxypropyl starch
-12-Hydroxystearic acid
-Hypophosphorous acid
-Iron oxide
+
+40
+
+000142-62-1
+019569-21-2
+007647-01-0
+
+n-Hexanoic acid
+Huntite (natural calcium magnesium carbonate)
+Hydrochloric acid
+Hydrogenated homopolymers and/or copolymers made of 1-decene
+and/or 1-dodecene and/or 1-octene
+
 009032-42-2
 009005-27-0
 037353-59-6
@@ -3026,15 +3145,12 @@ Iron oxide
 001843-05-6
 009004-64-2
 009049-76-7
-000106-14-9
-006303-21-5
-001332-37-2
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
@@ -3057,13 +3173,22 @@ a. sum of all benzophenone additives
 a. sum of all benzotriazole additives
 a. sum of all benzotriazole additives
 
+s. list III.29
+not to used for articles in contact with fatty
+foods
+
 4
 Osservazioni
 
 817.023.21
 
-39
+41
 
+000106-14-9
+007620-77-1
+006303-21-5
+001332-37-2
+009044-17-1
 000078-78-4
 008001-39-6
 001332-58-7
@@ -3077,6 +3202,11 @@ Osservazioni
 000060-33-3
 028290-79-1
 
+12-Hydroxystearic acid
+12-Hydroxystearic acid, lithium salt
+Hypophosphorous acid
+Iron oxide
+Isobutylene-butene copolymer
 Isopentane
 Japan wax
 Kaolin
@@ -3096,194 +3226,30 @@ Maleic acid
 Malic acid
 Malonic acid
 Mannitol
-Methylcarboxymethylcellulose
-Methylcellulose
-2,2’-Methylenebis(4-methyl-6-tert-butylphenol)
-Methylethylcellulose
-Methylhydroxymethylcellulose
 001309-42-8
 001309-48-4
 000110-16-7
 006915-15-7
 000141-82-2
 000087-78-5
-037206-01-2
-009004-67-5
-000119-47-1
-009004-59-5
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
-
-1,5
 
 30 (T)
 
-3
-Valore limite di migrazione
-(mg/kg)
-
-w. Maleic anhydride (list 1A)
-
-4
-Osservazioni
-
-817.023.21
-
-40
-
-009004-65-3
-002682-20-4
-012001-26-2
-001317-33-5
-
-Methylhydroxypropylcellulose
-2-Methyl-4-isothiazolin-3-one
-Mica
-Molybdenum disulphide
-Montanic acids (purified) and/or their esters with ethyleneglycol and/or
-with 1,3-butanediol and/or glycerol
-Montan wax
-Myristic acid
-7-[2H-Naphtho-(1,2-D)triazol-2-yl]-3-phenylcoumarin
-Nepheline syenite
-2,2’,2"-Nitrilo(triethyl-tris(3,3’,5,5’-tetra-tert-butyl-1,1’-biphenyl-2,2’diyl)phosphite
-Octadecyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate
-Oleamide
-Oleic acid
-Oleyl alcohol
-Oxalic acid
-2,2’-Oxamidobis[ethyl-3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
-Ozokerite
-Palmitic acid
-Palmitoleic acid
-Pectin
-Pentaerythritol
-012198-93-5
-000057-10-3
-000373-49-9
-009000-69-5
-000115-77-5
-
-002082-79-3
-000301-02-0
-000112-80-1
-000143-28-2
-000144-62-7
-070331-94-1
-
-008002-53-7
-000544-63-8
-000333-62-8
-037244-96-5
-080410-33-9
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d'uso
-
-6
-
-6
-
-5
-
-n.d. (DL = 0,02, a.t.i.)
+0,6 (T) (e.a. Lithium)
 
 3
 Valore limite di migrazione
 (mg/kg)
 
-4
-Osservazioni
-
-817.023.21
-
-41
-
-Polyesters of 1,2-propanediol and/or 1,3- and/or 1,4-butanediol
-and/or polypropyleneglycol with adipic acid, which can be end-capped
-with acetic acid or fatty acids C12–C18 or n-octanol and/or n-decanol
-Polyethyleneglycol
-Polyethyleneglycol ester of hydrogenated castor oil
-Polyethyleneglycol esters of aliphatic monocarboxylic acids
-(C6–C22) and their ammonium and sodium sulphates
-Polyethyleneglycol (EO = 2–6) monoalkyl (C16–C18) ether
-Polyethyleneglycol sorbitan monolaurate
-Polyethyleneglycol sorbitan monooleate
-Polyethyleneglycol sorbitan monopalmitate
-Polyethyleneglycol sorbitan monostearate
-
-006683-19-8
-
-Pentaerythritol-tetrakis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
-Pentane
-Phosphoric acid
-Phosphoric acid, mono- and di-n-alkyl (C16 and C18) esters
-Phosphorous acid, bis(2,4-di-tert-butyl-6-methylphenyl)ethyl ester
-Phosphorous acid, tris(2,4-di-tert-butylphenyl) ester
-Phosphorous acid, tris(nonyl- and/or dinonylphenyl) ester
-o-Phthalic acid
-Phthalic anhydride
-Pimelic acid, calcium salt
-Polydimethylsiloxane (Mw > 6800)
-
-068439-49-6
-009005-64-5
-009005-65-6
-009005-66-7
-009005-67-8
-
-025322-68-3
-061788-85-0
-
-000088-99-3
-000085-44-9
-019455-79-9
-009016-00-6
-063148-62-9
-
-145650-60-8
-031570-04-4
-
-000109-66-0
-007664-38-2
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
-
-0,05
-
-30
-
-30
-
-0,05
-5 (T)
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-s. list III.23
-
-s. list III.10
-
-a. sum of phosphite and phosphate
+w. Maleic anhydride
 
 4
 Osservazioni
@@ -3295,56 +3261,75 @@ N. CAS
 
 42
 
-Polyethyleneglycol sorbitan trioleate
-009005-70-3
-Polyethyleneglycol sorbitan tristearate
-009005-71-4
-Polyglycerol ricinoleate
-029894-35-7
-Polyoxyalkyl(C2–C4)dimethylpolysiloxane
-Polyphosphoric acids
-008017-16-1
-Polypropyleneglycol
-025322-69-4
-Poly[6-[(1,1,3,3-tetramethylbutyl)amino]-1,3,5-triazine-2,4-diyl]071878-19-8
-[2,2,6,6-tetramethyl-4-piperidyl)-imino]hexamethylene[(2,2,6,6tetramethyl-4-piperidyl) imino]
-192268-64-7
-Poly-[[6-[N-(2,2,6,6-tetramethyl-4-piperidinyl)-n-butylamino]-1,3,5triazine-2,4-diyl][2,2,6,6-tetramethyl-4-piperidinyl)imino]-1,6-hexanediyl-[(2,2,6,6-tetramethyl-4-piperidinyl)imino)]-alpha-[N,N,N’,N’ -tetrabutyl-N"-(2,2,6,6-tetramethyl-4-piperidinyl)-N"-[6-(2,2,6,6-tetramethyl4-piperidinylamino)-hexyl]-[1,3,5-triazine-2,4,6-triamine]-omegaN,N,N’,N’-tetrabutyl-1,3,5-triazine-2,4-diamine]
-Potassium bromide
-007758-02-3
-Potassium hydroxide
-001310-58-3
-1,2-Propanediol
-000057-55-6
-2-Propanol
-000067-63-0
-Propionic acid
-000079-09-4
-1,2-Propyleneglycol alginate
-009005-37-2
-1,2-Propyleneglycol dilaurate
-022788-19-8
-1,2-Propyleneglycol dioleate
-000105-62-4
-1,2-Propyleneglycol dipalmitate
-033587-20-1
-1,2-Propyleneglycol distearate
-006182-11-2
-1,2-Propyleneglycol monolaurate
-027194-74-7
+Nepheline syenite
+2,2’,2"-Nitrilo(triethyl-tris(3,3’,5,5’-tetra-tert-butyl-1,1’-biphenyl2,2’-diyl)phosphite
+Octadecyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate
+Oleamide
+Oleic acid
+
+002082-79-3
+000301-02-0
+000112-80-1
+
+037244-96-5
+080410-33-9
+
+Methylcarboxymethylcellulose
+037206-01-2
+Methylcellulose
+009004-67-5
+2,2’-Methylenebis(4-methyl-6-tert-butylphenol)
+000119-47-1
+Methylethylcellulose
+009004-59-5
+Methylhydroxymethylcellulose
+Methylhydroxypropylcellulose
+009004-65-3
+2-Methyl-4-isothiazolin-3-one
+002682-20-4
+Mica
+012001-26-2
+Mixture of (50 % w/w) phthalic acid n-decyl n-octyl ester, (25 % w/w)
+phthalic acid di-n-decyl ester, (25 % w/w) phthlalic acid di-n-octyl ester
+Molybdenum disulphide
+001317-33-5
+Montanic acids (purified) and/or their esters with ethyleneglycol and/or
+with 1,3-butanediol and/or glycerol
+Montan wax
+008002-53-7
+Myristic acid
+000544-63-8
+7-[2H-Naphtho-(1,2-D)triazol-2-yl]-3-phenylcoumarin
+000333-62-8
+Neodecanoic acid, cobalt salt
+027253-31-2
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d'uso
 
+6
+
 5
 
-3
+0,05 (T) (e.a. Neodecanoic acid)
+0,05 (T) (e.a. Cobalt)
+
+5
+
+0,5
+
+1,5
 
 3
 Valore limite di migrazione
 (mg/kg)
+
+not for use in polymers contacting foods for
+which simulant D is laid down
+
+s. list III 30
 
 4
 Osservazioni
@@ -3353,10 +3338,283 @@ Osservazioni
 
 43
 
+Petroleum hydrocarbon resins (hydrogenated)
+Phosphoric acid
+Phosphoric acid, mono- and di-n-alkyl (C16 and C18) esters
+Phosphorous acid, bis(2,4-di-tert-butyl-6-methylphenyl)ethyl ester
+Phosphorous acid, tris(2,4-di-tert-butylphenyl) ester
+Phosphorous acid, tris(nonyl- and/or dinonylphenyl) ester
+o-Phthalic acid
+Phthalic acid, benzyl butyl ester
+Phthalic acid, bis(2-ethylhexyl) ester
+Phthalic acid, dibutyl ester
+
+000143-28-2
+000144-62-7
+070331-94-1
+
+Oleyl alcohol
+Oxalic acid
+2,2’-Oxamidobis[ethyl-3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
+Ozokerite
+Palmitic acid
+Palmitic acid, butyl ester
+Palmitoleic acid
+Pectin
+Pentaerythritol
+Pentaerythritol-tetrakis[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate]
+Pentane
+Perfluorooctanoic acid, ammonium salt
+
+000088-99-3
+000085-68-7
+000117-81-7
+000084-74-2
+
+145650-60-8
+031570-04-4
+
+007664-38-2
+
+000109-66-0
+003825-26-1
+
+012198-93-5
+000057-10-3
+000111-06-8
+000373-49-9
+009000-69-5
+000115-77-5
+006683-19-8
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+30
+1,5
+0,3
+
+30
+
+0,05
+5 (T)
+
+6
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+s. list III.27.1
+s. list III.27.2
+s. list III.27.3
+
+a. sum of phosphite and phosphate
+
+only to be used in repeated use articles,
+sintered at high temperatures
+s. list III.26
+
+4
+Osservazioni
+
+817.023.21
+
+44
+
+Polyesters of 1,2-propanediol and/or 1,3- and/or 1,4-butanediol
+and/or polypropyleneglycol with adipic acid, which can be end-capped
+with acetic acid or fatty acids C12-C18 or n-octanol and/or n-decanol
+Polyethyleneglycol
+Polyethyleneglycol ester of hydrogenated castor oil
+Polyethyleneglycol esters of aliphatic monocarboxylic acids
+(C6-C22) and their ammonium and sodium sulphates
+Polyethyleneglycol (EO = 1-30, typically 5) ether of butyl 2-cyano-3(4-hydroxy-3-methoxyphenyl) acrylate
+
+Polydimethylsiloxane, 3-aminopropyl terminated, polymer with
+dicyclohexylmethane-4,4’-diisocyanate
+Polydimethylsiloxane, 3-aminopropyl terminated, polymer with
+1-isocyanato-3-isocyanatomethyl-3,5,5-trimethylcyclohexane
+Polyester of adipic acid with glycerol or pentaerythritol, esters with
+even numbered, unbranched C12-C22 fatty acids
+Polyester of 1,4-butanediol with caprolactone
+
+s. list III.17
+s. list III.10.1
+
+6 (T)
+
+025322-68-3
+061788-85-0
+
+031831-53-5
+
+817.023.21
+
+0,05
+
+30
+
+only for use in PET
+
+0,05 (e.a. 1,4-Butanediol) MW fraction < 1000 is less than 0,5 %
+0,05 (e.a. Caprolactone)
+
+MW fraction < 1000 is less than 5 %
+
+s. list III.10.3
+
+s. list III.27.5
+
+9
+
+661476-41-1
+
+s. list III.27.4
+
+9
+
+4
+Osservazioni
+
+s. list III.10.2
+
+068515-48-0
+028553-12-0
+068515-49-1
+026761-40-0
+000085-44-9
+019455-79-9
+
+Phthalic acid, diesters with primary, saturated C8-C10 branched
+alcohols, more than 60 % C9
+Phthalic acid, diesters with primary, saturated C9-C11 branched
+alcohols, more than 90 % C10
+Phthalic anhydride
+Pimelic acid, calcium salt
+Polyacrylic acid, salts
+Polydimethylsiloxane (Mw > 6800)
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+009016-00-6
+063148-62-9
+167883-16-1
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
+
+068439-49-6
+009005-64-5
+009005-65-6
+009005-66-7
+009005-67-8
+009005-70-3
+009005-71-4
+009003-11-6
+106392-12-5
+029894-35-7
+
+2
+N. CAS
+
+45
+
+Polyglycerol ricinoleate
+Polyoxyalkyl(C2-C4)dimethylpolysiloxane
+Polyphosphoric acids
+008017-16-1
+Polypropyleneglycol
+025322-69-4
+Poly[6-[(1,1,3,3-tetramethylbutyl)amino]-1,3,5-triazine-2,4-diyl]071878-19-8
+[2,2,6,6-tetramethyl-4-piperidyl)-imino]hexamethylene[(2,2,6,6tetramethyl-4-piperidyl) imino]
+Poly-[[6-[N-(2,2,6,6-tetramethyl-4-piperidinyl)-n-butylamino]-1,3,5192268-64-7
+triazine-2,4-diyl][2,2,6,6-tetramethyl-4-piperidinyl)imino]-1,6-hexanediyl-[(2,2,6,6-tetramethyl-4-piperidinyl)imino)]-alpha-[N,N,N’,N’-tetrabutyl-N"-(2,2,6,6-tetramethyl-4-piperidinyl)-N"-[6-(2,2,6,6-tetramethyl4-piperidinylamino)-hexyl]-[1,3,5-triazine-2,4,6-triamine]-omegaN,N,N’,N’-tetrabutyl-1,3,5-triazine-2,4-diamine]
+Polyvinylpyrrolidone
+009003-39-8
+
+Polyethyleneglycol (EO = 1-30, typically 5) ether of butyl-2-cyano-3(4-hydroxyphenyl) acrylate
+Polyethyleneglycol (EO = 1-50) monoalkylether (linear and branched,
+C8-C20) sulphate, salts
+Polyethyleneglycol (EO = 2–6) monoalkyl (C16-C18) ether
+Polyethyleneglycol sorbitan monolaurate
+Polyethyleneglycol sorbitan monooleate
+Polyethyleneglycol sorbitan monopalmitate
+Polyethyleneglycol sorbitan monostearate
+Polyethyleneglycol sorbitan trioleate
+Polyethyleneglycol sorbitan tristearate
+Poly(ethylene propylene)glycol
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+5
+
+3
+
+0,05
+
+5
+
+0,05
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+s. list III.32
+
+s. list III.23
+
+only for use in PET
+
+4
+Osservazioni
+
+817.023.21
+
+46
+
+007758-02-3
+001310-58-3
+000057-55-6
+000067-63-0
+000079-09-4
+009005-37-2
+022788-19-8
+000105-62-4
+033587-20-1
+006182-11-2
+027194-74-7
 001330-80-9
 029013-28-3
 001323-39-3
 
+Potassium bromide
+Potassium hydroxide
+1,2-Propanediol
+2-Propanol
+Propionic acid
+1,2-Propyleneglycol alginate
+1,2-Propyleneglycol dilaurate
+1,2-Propyleneglycol dioleate
+1,2-Propyleneglycol dipalmitate
+1,2-Propyleneglycol distearate
+1,2-Propyleneglycol monolaurate
 1,2-Propyleneglycol monooleate
 1,2-Propyleneglycol monopalmitate
 1,2-Propyleneglycol monostearate
@@ -3370,6 +3628,42 @@ Quartz
 Resin acids and rosin acids
 Rosin (Colophonium)
 Rosin, ester with glycerol
+002466-09-3
+013445-56-2
+068136-61-8
+014808-60-7
+073138-82-6
+008050-09-7
+008050-31-5
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+4
+Osservazioni
+
+817.023.21
+
+47
+
+008050-26-8
+065997-06-0
+065997-13-9
+008050-15-5
+064365-17-9
+009006-04-6
+000069-72-7
+000109-43-3
+
 Rosin, ester with pentaerythritol
 Rosin, hydrogenated
 Rosin, hydrogenated, ester with glycerol
@@ -3381,48 +3675,6 @@ Sebacic acid, dibutyl ester
 Silicates, natural
 Silicates, natural, silanated
 Silicic acid
-001343-98-2
-
-002466-09-3
-013445-56-2
-068136-61-8
-014808-60-7
-073138-82-6
-008050-09-7
-008050-31-5
-008050-26-8
-065997-06-0
-065997-13-9
-008050-15-5
-064365-17-9
-009006-04-6
-000069-72-7
-000109-43-3
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-Asbestos free
-Asbestos free
-
-4
-Osservazioni
-
-817.023.21
-
-44
-
-053320-86-8
-
 Silicic acid, lithium magnesium sodium salt
 Silicic acid, silylated
 Silicon carbide
@@ -3436,17 +3688,6 @@ Sorbitan monobehenate
 Sorbitan monolaurate
 Sorbitan monooleate
 Sorbitan monopalmitate
-Sorbitan monostearate
-Sorbitan tetrastearate
-Sorbitan trioleate
-Sorbitan tripalmitate
-Sorbitan tristearate
-Sorbitol
-Sorbitol monostearate
-Soybean oil, epoxidised
-Starch, edible
-Starch, hydrolysed
-Stearamide
 007647-15-6
 001310-73-2
 000110-44-1
@@ -3455,6 +3696,39 @@ Stearamide
 001338-39-2
 001333-68-2
 026266-57-9
+
+000409-21-2
+007631-86-9
+
+001343-98-2
+053320-86-8
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+0,6 (e.a. Lithium)
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+a. sum of all lithium salts
+
+Asbestos free
+Asbestos free
+
+4
+Osservazioni
+
+817.023.21
+
+48
+
 001338-41-6
 061752-68-9
 026266-58-0
@@ -3466,42 +3740,22 @@ Stearamide
 009005-25-8
 068412-29-3
 000124-26-5
-
-000409-21-2
-007631-86-9
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d'uso
-
-60
-
-0,6 (e.a. Lithium)
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-s. list III.12
-
-a. sum of all lithium salts
-
-4
-Osservazioni
-
-817.023.21
-
-45
-
-Tragacanth gum
-
 000057-11-4
+000123-95-5
 
+Sorbitan monostearate
+Sorbitan tetrastearate
+Sorbitan trioleate
+Sorbitan tripalmitate
+Sorbitan tristearate
+Sorbitol
+Sorbitol monostearate
+Soybean oil, epoxidised
+Starch, edible
+Starch, hydrolysed
+Stearamide
 Stearic acid
+Stearic acid, butyl ester
 Stearic acid, esters with ethyleneglycol
 Stearoylbenzoylmethane
 Stearoyl-2-lactylic acid, calcium salt
@@ -3510,19 +3764,84 @@ Sucrose acetate isobutyrate
 Sucrose octaacetate
 Sulphur
 Sulphuric acid
+Sulphuric acid, barium salt
 Talc
 Tartaric acid
+058446-52-9
+005793-94-2
+000110-15-6
+000126-13-6
+000126-14-7
+007704-34-9
+007664-93-9
+007727-43-7
+014807-96-6
+000087-69-4
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
+
+1 (T) (e.a. Barium)
+
+30
+
+60
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+s. list III.12
+
+4
+Osservazioni
+
+817.023.21
+
+49
+
+Tragacanth gum
+Tri-n-butyl acetyl citrate
+Tricyclodecanedimethanol bis(hexahydrophthalate)
+Triethyleneglycol
+Triethyleneglycol bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]
+Triisopropanolamine
+1,1,1-Trimethylolpropane
+Trimethylolpropane trimethacrylate methyl methacrylate copolymer
+2,2,4-Trimethyl-1,3-pentanediol diisobutyrate
+1,3,5-Trimethyl-2,4,6-tris(3,5-di-tert-butyl-4-hydroxybenzyl)-benzene
+
 Taurine salts
 Terephthalic acid, diester with 2,2’-methylenebis(4-methyl-6-tertbutylphenol)
 Tetraethyleneglycol
 Tetrakis(2,4-di-tert-butylphenyl)-4,4’-biphenylylene diphosphonite
 N,N,N’,N’-Tetrakis(2-hydroxypropyl)ethylenediamine
 4,4’-Thiobis(6-tert-butyl-3-methylphenol)
-Thiodiethanol bis(3-(3,5-di-tert-butyl-4-hydroxyphenyl) propionate)
+Thiodiethanol bis(3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate)
 Thiodipropionic acid, didodecyl ester
 Thiodipropionic acid, dioctadecyl ester
 Titanium dioxide
 alpha-Tocopherol
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+000122-20-3
+000077-99-6
+028931-67-1
+006846-50-0
+001709-70-2
+
+000112-27-6
+036443-68-2
+
 000112-60-7
 038613-77-3
 000102-60-3
@@ -3534,26 +3853,21 @@ alpha-Tocopherol
 000059-02-9
 010191-41-0
 009000-65-1
+000077-90-7
 
 057569-40-1
-
-058446-52-9
-005793-94-2
-000110-15-6
-000126-13-6
-000126-14-7
-007704-34-9
-007664-93-9
-014807-96-6
-000087-69-4
 
 2
 N. CAS
 
-1
-Nome, rispettivamente denominazione chimica della sostanza
+5
 
-Materiali e oggetti
+5
+6
+
+9
+
+0,05
 
 0,48
 2,4
@@ -3562,11 +3876,11 @@ Materiali e oggetti
 
 18
 
-30
-
 3
 Valore limite di migrazione
 (mg/kg)
+
+to be used in single-use gloves only
 
 w. CAS n° 000693-36-7
 w. CAS n° 000123-28-4
@@ -3576,17 +3890,24 @@ Osservazioni
 
 817.023.21
 
-46
+50
 
-000112-27-6
-036443-68-2
+011138-66-2
+020427-58-1
+001314-13-2
+001314-98-3
 
-Triethyleneglycol
-Triethyleneglycol bis[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propionate]
-Triisopropanolamine
-1,1,1-Trimethylolpropane
-1,3,5-Trimethyl-2,4,6-tris(3,5-di-tert-butyl-4-hydroxybenzyl)-benzene
-1,3,5-Tris(3,5-di-tert-butyl-4-hydroxybenzyl)-1,3,5-triazine2,4,6-(1H,3H,5H)-trione
+013983-17-0
+
+25 (T) (e.a. Zinc)
+25 (T) (e.a. Zinc)
+25 (T) (e.a. Zinc)
+
+0,05
+0.05
+
+745070-61-5
+
 Waxes, refined, derived from petroleum based or synthetic
 hydrocarbon feedstocks
 White mineral oils, paraffinic, derived from petroleum based
@@ -3597,44 +3918,34 @@ Xanthan gum
 Zinc hydroxide
 Zinc oxide
 Zinc sulphide
-011138-66-2
-020427-58-1
-001314-13-2
-001314-98-3
 
-013983-17-0
+5
 
-000122-20-3
-000077-99-6
-001709-70-2
 027676-62-6
 
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d'uso
-
-25 (T) (e.a. Zinc)
-25 (T) (e.a. Zinc)
-25 (T) (e.a. Zinc)
-
-5
-
-5
-6
-
-9
+1,3,5-Tris(3,5-di-tert-butyl-4-hydroxybenzyl)-1,3,5-triazine2,4,6-(1H,3H,5H)-trione
+1,3,5-Tris(2,2-dimethylpropanamido)benzene
+Waxes, paraffinic, refined, derived from petroleum based or synthetic
+hydrocarbon feedstocks
 
 3
 Valore limite di migrazione
 (mg/kg)
 
-s. list III.14
+2
+N. CAS
 
-s. list III.14
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d'uso
+
+s. list III.14.3
+
+s. list III.14.1
+not to be used for articles in contact with fatty
+foods
+s. list III.14.2
 
 4
 Osservazioni
@@ -3646,10 +3957,12 @@ Osservazioni
 Materiali e oggetti
 
 III
-1
 
 Elenco dei requisiti particolari
 (restrizioni d’utilizzazione, specifiche e criteri di purezza)
+
+1
+
 Bis(2,4-di-terz-butilfenil)pentaeritritol difosfito
 Utilizzato come stabilizzante dell’idrolisi, può contenere al massimo
 l’1 per cento di massa di triisopropanolammina.
@@ -3658,12 +3971,12 @@ l’1 per cento di massa di triisopropanolammina.
 
 Carbonato di calcio naturale
 Contenuto massimo di:
-a. Carbonato di magnesio
-b. Arsenico
-c. Piombo
-d. Cadmio
-e. Cloro
-f. Mercurio
+a. carbonato di magnesio
+b. arsenico
+c. piombo
+d. cadmio
+e. cloro
+f. mercurio
 
 3
 
@@ -3671,7 +3984,8 @@ Cloruri di esteri di colina di acidi grassi naturali a catena lineare con
 predominanza di C8-C18
 Contenuto di:
 a. acidi grassi liberi
-b.
+b. esteri di acidi grassi con
+dimetilaminoetanolo
 
 4
 
@@ -3682,30 +3996,22 @@ b.
 30 mg/kg
 0,05 mg/kg
 
-esteri di acidi grassi con
-dimetilaminoetanolo
-
-al massimo il 3 per cento di
-massa
-al massimo il 3 per cento di
-massa
+al massimo il 3 per cento di massa
+al massimo il 3 per cento di massa
 
 Copolimero innestato con anidride maleica ed etilene
 a.
 b.
-
-Peso molecolare medio
-Anidride maleica legata
-
 c.
 d.
 
+Peso molecolare medio
+Anidride maleica legata
 Anidride maleica libera
 Anidride dell’acido 3-fenil1,2-propano-dicarbossilico
 
 10 000
-al massimo il 2 per cento di
-massa
+al massimo il 2 per cento di massa
 al massimo 10 mg/kg
 al massimo 50 mg/kg
 
@@ -3727,7 +4033,7 @@ superare 1 mg per kg di derrata alimentare o di simulante alimentare
 alimentare acquoso, nel valore citato deve essere inclusa la concentrazione
 del derivato BADGE.2H2O.
 
-47
+51
 
 817.023.21
 
@@ -3747,11 +4053,11 @@ nell’articolo 34 ODerr.
 6
 
 Amine aromatiche
-I materiali e gli oggetti non devono rilasciare amine aromatiche primarie
-(espresse come anilina) in quantità rilevabile (LD = 0,02 mg/kg di alimento
-o di simulante alimentare, compresa la tolleranza analitica). I valori di
-migrazione delle amine aromatiche primarie contenute nella presente
-ordinanza sono, tuttavia, esclusi da tale restrizione.
+I materiali e gli oggetti non devono rilasciare amine aromatiche primarie in
+quantità rilevabile (DL = 0,01 mg/kg di alimento o di simulante alimentare,
+compresa la tolleranza analitica). I valori di migrazione delle amine
+aromatiche primarie contenute nella presente ordinanza sono, tuttavia,
+esclusi da tale restrizione.
 
 7
 
@@ -3778,8 +4084,8 @@ Composti stagno di-n-ottilici
 
 Al massimo il 3 per cento di massa dello stagno presente può essere legato a
 dei gruppi isoottilici e alchilici aventi un numero di atomi di carbonio
-inferiore a 8 sotto forma di composti di stagno dialchilici e trialchilici. I
-composti stagno metilici, stagno etilici e stagno arilici non devono tuttavia
+inferiore a 8 sotto forma di composti di stagno dialchilici e trialchilici.
+I composti stagno metilici, stagno etilici e stagno arilici non devono tuttavia
 essere riscontrabili.
 
 8.1.2
@@ -3789,7 +4095,7 @@ superiore a 30 mg per kg. Non deve essere rilevabile mercurio.
 
 8.2
 
-Composti stagno dimetilici (76 % dimetilstagno-bis (isooctil-tiolicolato) con
+Composti stagno dimetilici (76 % dimetilstagno-bis (isooctiltioglicolato) con
 24 % monometilstagno-tris(isooctiltioglicolato))
 Contenuto di:
 a. composti stagno trimetilici
@@ -3805,7 +4111,7 @@ non rilevabile
 Mono-n-octilstagno-tris(C10–C16-tioglicolato) con di-n-octilstagno-bis(C10–C16-tioglicolato) in rapporto 2:1
 Si applicano le stesse specifiche di cui al numero 8.1.
 
-48
+52
 
 Materiali e oggetti
 
@@ -3819,21 +4125,21 @@ Pigmenti e coloranti
 
 Il contenuto di metalli e metalloidi solubili nell’acido cloridrico 0.1 M nel
 pigmento o nel colorante non deve superare i seguenti valori:
-a. Antimonio
+a. antimonio
 0,05 per cento di massa
-b. Arsenico
+b. arsenico
 0,01 per cento di massa
-c. Bario
+c. bario
 0,01 per cento di massa
-d. Cadmio 13
+d. cadmio15
 0,01 per cento di massa
-e. Cromo (III)14
+e. cromo (III)16
 0,10 per cento di massa
-f. Piombo
+f. piombo
 0,01 per cento di massa
-g. Mercurio
+g. mercurio
 0,005 per cento di massa
-h. Selenio
+h. selenio
 0,01 per cento di massa
 
 9.2
@@ -3850,13 +4156,20 @@ anilina) non deve superare 500 mg per kg.
 
 9.4
 
-La frazione di fuliggine estraibile con il toluene non deve superare lo
-0,15 per cento di massa.
+Il contenuto dei bifenili policlorati estraibili, espresso in decaclorobifenile,
+non deve superare 25 mg per kg.
 
 9.5
 
-Il contenuto dei bifenili policlorati estraibili, espresso in decaclorobifenile,
-non deve superare 25 mg per kg.
+Specifica del nero di carbone
+– Sostanze estraibili con il toluene: massimo 0,1 % di massa, determinato
+secondo il metodo ISO 6209
+– Assorbimento UV a 386 nm dell’estratto nel cicloesanico: <0,02 AU per
+una cella di 1 cm, o < 0,1 AU per una cella di 5 cm, determinato secondo
+un metodo di analisi generalmente riconosciuto
+– Tenore di benzo(a)pirene: massimo 0,25 mg per kg di nero di carbone
+– Livello massimo di impiego del nero di carbone nel polimero: 2,5 % di
+massa
 
 9.6
 
@@ -3864,17 +4177,43 @@ L’utilizzo di pigmenti di cadmio non è autorizzato.
 
 10
 
-Oli di polidimetilsilosano
+Polidimetilsilossani
 
 10.1
 
-Nella struttura delle molecole di polidimetilsilosano, lo stesso atomo di
+Oli di polidimetilsilossani
+Nella struttura delle molecole di polidimetilsilossano, lo stesso atomo di
 silicio può portare unicamente gruppi metilici.
+La viscosità a 25 °C non deve essere inferiore a 1 cm2.sec–1 (100 centistoke).
 
 10.2
 
-La viscosità a 25 °C non deve essere inferiore a 1 cm2.sec–1 (100 centistoke).
+Polidimetilsilossano che termina con un 3-aminopropile polimerizzato con
+4,4’-diisocianato di dicicloesilmetano
+Specifica:
+la frazione il cui peso molecolare è inferiore a 1000 non deve superare
+l’1,5 % di massa.
 
+15
+16
+
+Vedi numero 9.6
+È proibito utilizzare pigmenti a base di cromo (VI).
+
+53
+
+817.023.21
+
+10.3
+
+Derrate alimentari e oggetti d'uso
+
+Polidimetilsilossano che termina con un 3-aminopropile polimerizzato con
+1-isocianato-3-isocianatometil-3,5,5-trimetilcicloesano
+
+Specifica:
+la frazione il cui peso molecolare è inferiore a 1000 non deve superare
+l’1,0 % di massa.
 11
 
 Poliidrossiamino etere (PHAE)
@@ -3887,22 +4226,10 @@ essere utilizzato solo a contatto indiretto, dietro uno strato di PET.
 Olio di soia epossidato
 Ossiranio < 8 %, indice di iodio < 6
 Per le guarnizioni in PVC usate per sigillare vasetti di vetro contenenti
-alimenti destinati ai lattanti e ai bambini,il valore limite di migrazione è
-abbassato a 30 mg/kg.
+alimenti destinati ai lattanti e alimenti di proseguimento o contenenti preparati a base di cereali e di altri alimenti per lattanti e bambini in tenera età, il
+valore limite di migrazione è abbassato a 30 mg per kg.
 
 13
-14
-
-Vedi numero 9.6
-È proibito utilizzare pigmenti a base di cromo(VI).
-
-49
-
-817.023.21
-
-13
-
-Derrate alimentari e oggetti d'uso
 
 Triallilammina
 40 mg per kg d’idrogel, utilizzato con un rapporto di 1,5 g d’idrogel al
@@ -3915,18 +4242,22 @@ Cere e oli minerali bianchi
 
 14.1
 
-Le cere raffinate, derivate da idrocarburi di origine petrolifera o sintetica,
-devono presentare le seguenti specifiche:
-a.
-b.
-c.
-
-tenore di idrocarburi minerali contenenti un numero di atomi di
-carbonio inferiore a 25: non più del 5 % di massa;
-viscosità non inferiore a 11 × 10–6 m2/s (= 11 centistoke) a 100 °C;
-peso molecolare medio non inferiore a 500.
+Le cere, paraffiniche, raffinate, prodotte da materie prime derivate dal petrolio o da idrocarburi sintetici, devono presentare le seguenti specifiche:
+a. tenore di idrocarburi minerali contenenti un numero di atomi di
+carbonio inferiore a 25: non più del 40 % di massa;
+b. viscosità non inferiore a 2,5 centistoke (cSt) a 100 °C;
+c. peso molecolare medio non inferiore a 350.
 
 14.2
+
+Le cere raffinate, derivate da idrocarburi petroliferi o sintetici, devono
+presentare le seguenti specifiche:
+a. tenore di idrocarburi minerali contenenti un numero di atomi di
+carbonio inferiore a 25: non più del 5 % di massa;
+b. viscosità non inferiore a 11 × 10–6 m2/s (= 11 centistoke) a 100 °C;
+c. peso molecolare medio non inferiore a 500.
+
+14.3
 
 Gli oli minerali bianchi paraffinici derivati da idrocarburi petroliferi devono
 presentare le seguenti specifiche:
@@ -3935,7 +4266,13 @@ inferiore a 25: non più del 5 % di massa;
 b. viscosità non inferiore a 8,5 × 10–6 m2/s (= 8,5 centistoke) a 100 °C;
 c. peso molecolare medio non inferiore a 480.
 
+54
+
+Materiali e oggetti
+
 15
+
+817.023.21
 
 Azodicarbonamide
 L’utilizzazione di azodicarbonamide è vietata.
@@ -3964,13 +4301,6 @@ superi 0,4 cm–1.
 Il tenore di plastificante monomerico delle pellicole in PVC destinate a
 imballare derrate alimentari di tipo non grasso non deve superare il 22 per
 cento di massa.
-
-50
-
-Materiali e oggetti
-
-817.023.21
-
 16.1.3 Etichettatura
 Le pellicole devono recare sull’imballaggio, sul rotolo centrale nonché sui
 documenti d’accompagnamento una menzione che indichi la restrizione
@@ -3995,18 +4325,26 @@ La somma della migrazione degli esteri dell’acido metacrilico non deve
 superare il valore indicato (6 mg/kg), ad eccezione degli esteri aventi una
 restrizione più bassa.
 
+55
+
+817.023.21
+
 19
+
+Derrate alimentari e oggetti d'uso
 
 3-amminopropiltrietossisilano
 La quantità estraibile di 3-amminopropiltrietossisilano deve essere inferiore
-a 3 mg/kg di materiale di filler. Da utilizzare solo per il trattamento di superficie reattiva di filler inorganici.
+a 3 mg/kg di filler nel caso di utilizzo per il trattamento di superficie reattiva
+dei filler inorganici
+LMS = 0,05 mg/kg nel caso di utilizzo per il trattamento di superficie di
+materiali e oggetti.
 
 20
 
 Carbonato di etilene
-Contenuto residuo di 5 mg/kg di idrogel usato nella proporzione di 10 g di
-idrogel per 1 kg di alimento. L’idrolizzato contiene glicole etilenico avente
-LMS = 30 mg/kg.
+Contenuto residuo di 5 mg/kg di idrogel usato nella proporzione di al massimo 10 g di idrogel per 1 kg di alimento. L’idrolizzato contiene glicole
+etilenico avente LMS = 30 mg/kg.
 
 21
 
@@ -4014,27 +4352,35 @@ Copolimero fra acido 3-idrossibutanoico e acido 3-idrossi-pentanoico
 Definizione
 Questi copolimeri vengono prodotti mediante fermentazione controllata di
 Alcaligenes eutrophus utilizzando miscele di glucosio e acido propanoico
-come fonti di carbonio. L’organismo utilizzato non è un prodotto dell’ingegneria genetica e deriva da un unico organismo naturale inalterato di Alcaligenes eutrophus del ceppo H16 NCIMB 10442. I campioni di base
-dell’organismo vengono conservati in ampolle di liofilizzato. Con il campione di base si prepara il campione di lavoro che viene conservato
+come fonti di carbonio. L’organismo utilizzato non è un prodotto dell’ingegneria genetica e deriva da un unico organismo naturale inalterato di
+Alcaligenes eutrophus del ceppo H16 NCIMB 10442. I campioni di base
+dell’organismo vengono conservati in ampolle di liofilizzato. Con il
+campione di base si prepara il campione di lavoro che viene conservato
 nell’azoto liquido e utilizzato per preparare gli inoculi destinati al fermentatore. I campioni del fermentatore vengono esaminati quotidianamente sia al
-microscopio, sia con analisi volte ad individuare ogni eventuale cambiamento morfologico della colonia coltivata su agar diversi a differenti temperature. I copolimeri vengono isolati dai batteri sottoposti a trattamento termico tramite digestione controllata delle altre componenti cellulari, lavaggio e
-asciugamento. Solitamente vengono presentati sotto forma di granuli formu51
-
-817.023.21
-
-Derrate alimentari e oggetti d'uso
-
-lati per fusione, contenenti additivi quali agenti nucleanti, plastificanti,
-riempitivi, stabilizzanti e pigmenti conformi alle specifiche generali e individuali.
+microscopio, sia con analisi volte ad individuare ogni eventuale cambiamento morfologico della colonia coltivata su agar diversi a differenti
+temperature. I copolimeri vengono isolati dai batteri sottoposti a trattamento
+termico tramite digestione controllata delle altre componenti cellulari,
+lavaggio e asciugamento. Solitamente vengono presentati sotto forma di
+granuli formulati per fusione, contenenti additivi quali agenti nucleanti,
+plastificanti, riempitivi, stabilizzanti e pigmenti conformi alle specifiche
+generali e individuali.
 Denominazione chimica
 Poli(3-D-idrossibutanoato-co-3-D-idrossipentanoato).
 Peso molecolare medio
 Non inferiore a 150 000 dalton (misurati con cromatografia di gelpermeazione).
 Saggio
 Non meno del 98 % di poli (3-D-idrossibutanoato-co-3-D-idrossipentanoato)
-analizzato dopo idrolisi come miscela degli acidi 3-D-idrossibutanoico e 3D-idrossipentanoico.
+analizzato dopo idrolisi come miscela degli acidi 3-D-idrossibutanoico e
+3-D-idrossipentanoico.
 Descrizione
 Polvere da bianca a biancastra dopo isolamento.
+
+56
+
+Materiali e oggetti
+
+817.023.21
+
 Solubilità
 Solubile in idrocarburi clorurati come il cloroformio o il cloruro di metilene,
 ma praticamente insolubile in etanolo, alcani alifatici e acqua.
@@ -4060,19 +4406,13 @@ b) in polietilene tereftalato a 0,25 % (p/p) a contatto con prodotti alimentari
 diversi da quelli per i quali il capitolo 48 «Materiali e oggetti di plastica»
 del Manuale svizzero delle derrate alimentari indica il simulante D.
 
-52
-
-Materiali e oggetti
-
 23
-
-817.023.21
 
 Etere monoalchilico (C16-C18) di polietilenglicole (OE = 2-6)
 La composizione di questa miscela è la seguente:
 – etere monoalchilico (C16–C18) di polietilenglicole (OE = 2–6) (circa
-28 %)
-– alcoli grassi (C16–C18) (circa 48 %)
+28 %);
+– alcoli grassi (C16–C18) (circa 48 %);
 – etere monoalchilico (C16–C18) di etilenglicole (circa 24 %).
 
 24
@@ -4081,11 +4421,159 @@ N,N’-bis[4-(etossicarbonil)fenil]- 1,4,5,8-naftalenetetracarbossidiimmide
 Purezza > 98,1 % (p/p). Da usare solo come co-monomero (4 % massimo)
 per poliesteri (PET, PBT).
 
-53
+25
+
+Carbone attivo
+Da impiegare unicamente nel PET e con una quantità massima di 10 mg per
+kg di polimero. Le esigenze in materia di purezza sono identiche a quelle
+stabilite per il carbone vegetale (E 153) secondo l’allegato 8 dell’ordinanza
+sugli additivi (RS 817.022.31), ad eccezione del contenuto di cenere che può
+raggiungere il 10 % di massa.
+
+57
 
 817.023.21
 
+26
+
 Derrate alimentari e oggetti d'uso
+
+Resine (idrogenate) idrocarburiche di origine petrolifera
+Specifiche:
+Le resine idrogenate idrocarburiche derivate dal petrolio sono prodotte
+mediante polimerizzazione catalitica o termica di dieni e olefine alifatici,
+aliciclici e/o arilalcheni monobenzenici da distillati di petrolio crackizzato
+con un intervallo di ebollizione non superiore a 220 °C, nonché i monomeri
+puri presenti in questi flussi della distillazione, con successive distillazione,
+idrogenazione e ulteriore trasformazione.
+Proprietà
+Viscosità > 3 Pa.s a 120 °C
+Temperatura di rammollimento determinata mediante il metodo E 28-67
+dell’ASTM: > 95 °C
+Indice di bromo: < 40 (ASTM D1159)
+Colore di una soluzione al 50 % di toluene < 11 nella scala Gardner
+Monomero aromatico residuo ≤ 50 ppm
+
+27
+
+Diesteri dell’acido ftalico
+
+27.1
+
+Ftalati di benzile e butile
+Da impiegare unicamente come:
+a. plastificante in materiali e oggetti ad uso ripetuto;
+b. plastificante in materiali e oggetti monouso e in contatto con alimenti non
+grassi, eccettuati gli alimenti per lattanti e gli alimenti di proseguimento o
+contenenti preparati a base di cereali e altri alimenti per lattanti e bambini
+in tenera età;
+c. coadiuvante tecnologico in concentrazioni non superiori allo 0,1 per cento
+nel prodotto finito.
+LMS = 30 mg per kg d’alimento, tenendo conto di una possibile contaminazione precedente della derrata alimentare.
+
+27.2
+
+Ftalato di bis-2-etilesile
+Da impiegare unicamente come:
+a. plastificante in materiali e oggetti ad uso ripetuto in contatto con alimenti
+non grassi;
+b. coadiuvante tecnologico in concentrazioni non superiori allo 0,1 per cento
+nel prodotto finito.
+LMS = 1,5 mg per kg d’alimento, tenendo conto di una possibile contaminazione precedente della derrata alimentare.
+
+27.3
+
+Ftalato di dibutile
+Da impiegare unicamente come:
+a. plastificante in materiali e oggetti ad uso ripetuto in contatto con alimenti
+non grassi;
+b. coadiuvante tecnologico in concentrazioni non superiori allo 0,05 per
+cento nel prodotto finito.
+
+58
+
+Materiali e oggetti
+
+817.023.21
+
+LMS = 0,3 mg per kg d’alimento, tenendo conto di una possibile contaminazione precedente della derrata alimentare.
+27.4
+
+Diesteri dell’acido ftalico con gli alcoli primari saturi, ramificati (C8-C10),
+contenenti più del 60 per cento di C9
+Da impiegare unicamente come:
+a. plastificante in materiali e oggetti ad uso ripetuto;
+b. plastificante in materiali e oggetti monouso e in contatto con alimenti non
+grassi, eccettutati gli alimenti per lattanti e gli alimenti di proseguimento
+o contenenti preparati a base di cereali e altri alimenti per lattanti e
+bambini in tenera età;
+c. coadiuvante tecnologico in concentrazioni non superiori allo 0,1 per cento
+nel prodotto finito.
+LMS (T) = 9 mg per kg d’alimento, tenendo conto di una possibile contaminazione precedente della derrata alimentare. La restrizione non deve essere
+superata dalla somma della migrazione delle sostanze di cui al numero 27.4
+e 27.5.
+
+27.5
+
+Diesteri dell’acido ftalico con gli alcoli primari saturi, ramificati (C9-C11),
+contenenti più del 90 per cento di C10
+Da impiegare esclusivamente come:
+a. plastificante in materiali e oggetti ad uso ripetuto;
+b. plastificante in materiali e oggetti monouso e in contatto con alimenti non
+grassi, eccettuati gli alimenti per lattanti e gli alimenti di proseguimento o
+contenenti preparati a base di cereali e altri alimenti per lattanti e bambini
+in tenera età;
+c. coadiuvante tecnologico di lavorazione in concentrazioni non superiori
+allo 0,1 per cento nel prodotto finito.
+LMS (T) = 9 mg per kg d’alimento, tenendo conto di una possibile contaminazione precedente della derrata alimentare. La restrizione non deve essere
+superata dalla somma della migrazione delle sostanze di cui al numero 27.4
+e 27.5.
+
+28
+
+Poliestere di 1,4-butanediolo e caprolattone
+Frazione PM < 1000 inferiore allo 0,5 per cento di massa
+
+29
+
+Omopolimeri e/o copolimeri idrogenati del 1-decile e/o dodecile
+e/o 1-ottile
+Specifiche:
+– viscosità minima (a 100 °C) = 3,8 cSt
+– PM medio > 450
+
+30
+
+2-metil-4-isotiazolo-3-one
+Da utilizzare unicamente nelle dispersioni o nelle emulsioni acquose di
+polimeri e in concentrazioni che non provochino un effetto antimicrobico
+alla superficie del polimero o dell’alimento propriamente detto.
+
+59
+
+817.023.21
+
+31
+
+Derrate alimentari e oggetti d'uso
+
+Sciroppi idrogenati ottenuti da amido idrolizzato
+Conformemente ai criteri di purezza stabiliti per lo sciroppo di maltitolo
+E 965, secondo l’allegato 8 dell’ordinanza del 22 giugno 2007 sugli additivi
+(RS 817.022.31).
+
+32
+
+Polivinilpirrolidone
+Conformemente ai criteri di purezza stabiliti per il polivinilpirrolidone
+E 1201 secondo l’allegato 8 dell’ordinanza del 22 giugno 2007 sugli additivi
+(RS 817.022.31).
+
+60
+
+817.023.21
+
+Materiali e oggetti
 
 Allegato 2
 (art. 16 cpv. 1 e 3)
@@ -4137,21 +4625,22 @@ per kg di derrata alimentare.
 [= polietilenglicole]
 – 1,2 Polipropilene ossido
 [= 1,2-polipropilenglicole]
-– Sorbitolo
-– Glicole tetraetilenico
-– Glicole trietilenico
-– Urea
-
-54
 
 Peso molecolare medio tra 250 e 1200.
 Peso molecolare medio inferiore o uguale a
 400 e contenuto di 1,3-propandiolo libero
 inferiore o uguale a 1 % (m/m) di sostanza.
 
+– Sorbitolo
+– Glicole tetraetilenico
+– Glicole trietilenico
+– Urea
+
+61
+
 817.023.21
 
-Materiali e oggetti
+Derrate alimentari e oggetti d'uso
 
 Denominazione
 
@@ -4197,13 +4686,13 @@ magnesio
 – Esteri di glicerina con acidi grassi
 lineari, saturi o insaturi, con un numero pari di atomi di carbonio da
 C8 a C20 e/o con acido adipico, citrico, 12-idrossistearico (ossistearina) e ricinoleico
-55
+62
 
 817.023.21
 
-Denominazione
+Materiali e oggetti
 
-Derrate alimentari e oggetti d'uso
+Denominazione
 
 Limitazioni
 
@@ -4241,20 +4730,21 @@ sodio
 – Alchil (C8-C18) solfonato di sodio
 – Diottilsolfosuccinato di sodio
 – Distearato di monoacetato di diidrossietil dietilen triammina
-– Laurilsolfato di ammonio,
-magnesio e potassio
-– Diamminoetano di N,N’ distearolo,
-N,N’ dipalmitolo e N,N’ dioliolo
-56
 
 Inferiore o uguale a 0,05 mg per dm2 di
 pellicola non ricoperta.
 
+– Laurilsolfato di ammonio,
+magnesio e potassio
+– Diamminoetano di N,N’ distearolo,
+N,N’ dipalmitolo e N,N’ dioliolo
+63
+
 817.023.21
 
-Materiali e oggetti
-
 Denominazione
+
+Derrate alimentari e oggetti d'uso
 
 Limitazioni
 
@@ -4302,17 +4792,17 @@ adipico, dietilentriammina ed
 epicloridrina o una miscela di
 epicloridrina e ammoniaca
 
-57
+64
 
 817.023.21
+
+Materiali e oggetti
 
 Denominazione
 
 d.
 
 e.
-
-Derrate alimentari e oggetti d'uso
 
 Limitazioni
 
@@ -4348,11 +4838,11 @@ pellicola non ricoperta.
 oli alimentari con ossido di polietilene
 – Laurilsolfato di monoetanolammina
 
-58
+65
 
 817.023.21
 
-Materiali e oggetti
+Derrate alimentari e oggetti d'uso
 
 Allegato 3
 (art. 16 cpv. 2)
@@ -4414,13 +4904,13 @@ polimerizzazione, idrogenazione o
 disproporzione e i loro esteri di metile, etile o alcoli polivalenti da C2 a
 C6 o miscele di questi alcoli
 
-59
+66
 
 817.023.21
 
-Denominazione
+Materiali e oggetti
 
-Derrate alimentari e oggetti d'uso
+Denominazione
 
 Limitazioni
 
@@ -4457,15 +4947,15 @@ essere superiore a 6 mg per dm2 di vernice sul lato a contatto con le derrate al
 – Di-n-esilazelato
 – Dicicloesilftalato
 
-60
-
 Inferiore o uguale a 4,0 mg per dm2 di
 vernice sul lato a contatto con le derrate
 alimentari
 
+67
+
 817.023.21
 
-Materiali e oggetti
+Derrate alimentari e oggetti d'uso
 
 Denominazione
 
@@ -4521,13 +5011,13 @@ compresi e dell’acido ricinoleico
 con gli alcoli lineari etilico,
 butilico, amilico e oleico
 
-61
+68
 
 817.023.21
 
-Denominazione
+Materiali e oggetti
 
-Derrate alimentari e oggetti d'uso
+Denominazione
 
 Limitazioni
 
@@ -4587,13 +5077,13 @@ alimentari.
 – Isobutilacetato
 – Isopropilacetato
 – Propilacetato
-62
+69
 
 817.023.21
 
-Materiali e oggetti
-
 Denominazione
+
+Derrate alimentari e oggetti d'uso
 
 Limitazioni
 
@@ -4612,15 +5102,15 @@ acetato
 – Tetraidrofurano
 – Toluene
 
+70
+
 Inferiore o uguale a 0,06 mg per dm2 di
 vernice sul lato a contatto con le derrate
 alimentari.
 
-63
-
 817.023.21
 
-Derrate alimentari e oggetti d'uso
+Materiali e oggetti
 
 Allegato 4
 (art. 20)
@@ -4630,8 +5120,6 @@ gli oggetti di ceramica, vetro, smalto e simili
 1.
 
 2.
-
-64
 
 Le parti di materiali e oggetti di ceramica, vetro, smalto e simili che vengono
 a contatto con derrate alimentari possono rilasciare ad acido acetico al 4 per
@@ -4684,11 +5172,13 @@ per il cadmio si riferisce alla superficie o al volume (n. 1 lett. b e c) del so
 recipiente. Per la valutazione si applicano i valori limite in mg/dm2 o mg/l
 fissati al numero 1 per il recipiente corrispondente.
 
-Materiali e oggetti
+71
 
 817.023.21
 
-Allegato 515
+Derrate alimentari e oggetti d'uso
+
+Allegato 517
 
 (art. 26g e 26i cpv. 3)
 
@@ -4702,7 +5192,7 @@ o i 60 mg/kg dell’alimento, valore considerato come il limite di migrazione gl
 fissate per le materie plastiche (sezione 3 dell’allegato 1).
 3. I materiali e gli oggetti costituiti da elastomeri di silicone non devono cedere più
 dello 0,5 % di materie organiche libere secondo il protocollo di prova seguente:
-Circa 10 g di campione sono tagliati in pezzi della dimensione di circa 1 x 1 cm e
+Circa 10 g di campione sono tagliati in pezzi della dimensione di circa 1 × 1 cm e
 lasciati per 48 ore a temperatura ambiente in un essiccatoio contenente cloruro di
 calcio. I pezzi vengono pesati con un margine di errore di ±0,1 mg e riscaldati in un
 forno mantenuto a 200 °C durante 4 ore. Dopo raffreddamento nell’essiccatoio, il
@@ -4716,17 +5206,18 @@ Spiegazioni relative agli elenchi
 1. L’elenco della parte A contiene sostanze valutate in merito a un utilizzo a contatto alimentare nonché i relativi valori limite di migrazione.
 2. L’elenco della parte B contiene sostanze non valutate in merito a un utilizzo a
 contatto alimentare. Esse possono continuare ad essere utilizzate in attesa di una
-decisione in merito all’inclusione nella parte A, a condizione che rispettino i requisiti di cui all’articolo 34 capoverso 1 dell’ordinanza sulle derrate alimentari e gli
-oggetti d’uso (RS 817.02).
+decisione in merito all’inclusione nella parte A, a condizione che rispettino i requisiti di cui all’articolo 34 capoverso 1 dell’ordinanza del 23 novembre 2005 sulle
+derrate alimentari e gli oggetti d’uso.
 
-15
+17
 
-Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4989).
+72
 
-65
+Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006 (RU 2006 4989).
+Nuovo testo giusta il n. II dell’O del DFI del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6047).
 
-66
+73
 
 3. Additivi
 Acetic acid
@@ -4788,11 +5279,11 @@ Elenco delle sostanze autorizzate nella fabbricazione di materiali e oggetti di 
 Parte A
 Sostanze valutate
 
-Derrate alimentari e oggetti d’uso
+Materiali e oggetti
 
-67
+74
 
-Dodecylbenzenesulphonic acid
+1-Dodecene
 
 001302-78-9
 002634-33-5
@@ -4839,7 +5330,7 @@ Dipropyleneglycol
 000112-34-5
 025265-71-8
 000110-98-5
-027176-87-0
+000112-41-4
 
 2
 N. CAS
@@ -4847,17 +5338,17 @@ N. CAS
 1
 Designazione
 
-Materiali e oggetti
+Derrate alimentari e oggetti d’uso
 
-30
+0,05
 
 3 (T) (w. Ethyleneglycol monobutyl ether)
 
 n.d. (DL = 0,01)
 
-Max. toluene extractable fraction = 0,15 %
+s. annex 1 list III.9.5
 
-6 (e.a. B)
+6 (e.a. Bore)
 
 1,2
 
@@ -4867,28 +5358,11 @@ Valore limite di migrazione
 
 817.023.21
 
-000064-17-5
-000100-41-4
-009004-57-3
-000107-21-1
-000111-76-2
-000104-76-7
-000050-00-0
-000064-18-6
-000056-81-5
-031566-31-1
-007782-42-5
-000142-62-1
-007647-01-0
-000099-76-3
-000094-13-3
-009004-62-0
-009005-27-0
-003159-62-4
-001332-37-2
-000143-07-7
-001309-42-8
+75
 
+027176-87-0
+
+Dodecylbenzenesulphonic acid
 Dodecylsulphuric acid, salts
 Ethanol
 Ethylbenzene
@@ -4912,9 +5386,28 @@ Hydroxyethyl starch
 12-Hydroxystearic acid, calcium salt
 Iron oxide
 Lauric acid
-Magnesium hydroxide
-
-68
+000064-17-5
+000100-41-4
+009004-57-3
+000107-21-1
+000111-76-2
+000104-76-7
+000050-00-0
+000064-18-6
+–
+–
+000056-81-5
+031566-31-1
+007782-42-5
+000142-62-1
+007647-01-0
+000099-76-3
+000094-13-3
+009004-62-0
+009005-27-0
+003159-62-4
+001332-37-2
+000143-07-7
 
 2
 N. CAS
@@ -4922,7 +5415,7 @@ N. CAS
 1
 Designazione
 
-Derrate alimentari e oggetti d’uso
+Materiali e oggetti
 
 30 (T) w. Diethyleneglycol
 3 (T) w. Diethyleneglycol monobutyl ether
@@ -4931,22 +5424,24 @@ Derrate alimentari e oggetti d’uso
 
 0,6
 
+30
+
 3
 Valore limite di migrazione
 (mg/kg)
 
 817.023.21
 
-69
-
-061791-12-6
-009004-99-3
-009005-64-5
-009005-65-6
-009005-66-7
-
 025322-68-3
 
+Polydimethylsiloxane, gamma-hydroxypropylated
+Polyethyleneglycol
+Polyethyleneglycol esters of aliphatic monocarboxylic acids (C6-C22)
+Polyethyleneglycol ester of castor oil
+
+76
+
+001309-42-8
 001309-48-4
 011129-60-5
 000067-56-1
@@ -4961,9 +5456,13 @@ Valore limite di migrazione
 000057-10-3
 000115-77-5
 007664-38-2
+009003-01-4
+009003-03-6
+009003-04-7
 009016-00-6
 063148-62-9
 
+Magnesium hydroxide
 Magnesium oxide
 Manganese oxide
 Methanol
@@ -4978,16 +5477,12 @@ Oleic acid
 Palmitic acid
 Pentaerythritol
 Phosphoric acid
+Polyacrylic acid
+Polyacrylic acid, ammonium salt
+Polyacrylic acid, sodium salt
 Polydimethylsiloxane
 
-Polydimethylsiloxane, gamma-hydroxypropylated
-Polyethyleneglycol
-Polyethyleneglycol esters of aliphatic monocarboxylic acids (C6-C22)
-Polyethyleneglycol ester of castor oil
-Polyethyleneglycol monostearate
-Polyethyleneglycol sorbitan monolaurate
-Polyethyleneglycol sorbitan monoleate
-Polyethyleneglycol sorbitan monopalmitate
+061791-12-6
 
 2
 N. CAS
@@ -4995,17 +5490,21 @@ N. CAS
 1
 Designazione
 
-Materiali e oggetti
+Derrate alimentari e oggetti d’uso
 
 42
 
 6
 
-5
-5
-n.d. (DL = 0,02 a.t.i.)
+6 (T) s annex 1 list III.17
+6 (T) s annex 1 list III.17
+6 (T) s annex 1 list III.17
 
-0,6 (e.a. Mn)
+5
+5
+0,5; s. annex 1 list III.30
+
+0,6 (e.a. Manganese)
 
 3
 Valore limite di migrazione
@@ -5013,10 +5512,22 @@ Valore limite di migrazione
 
 817.023.21
 
-70
+77
 
+000409-21-2
+007631-86-9
+001310-73-2
+000110-44-1
+001338-43-8
+
+009004-99-3
+009005-64-5
+009005-65-6
+009005-66-7
 009005-67-8
 009005-71-4
+009003-11-6
+106392-12-5
 037349-34-1
 025322-69-4
 001310-58-3
@@ -5027,8 +5538,14 @@ Valore limite di migrazione
 014808-60-7
 000069-72-7
 
+Polyethyleneglycol monostearate
+Polyethyleneglycol sorbitan monolaurate
+Polyethyleneglycol sorbitan monoleate
+Polyethyleneglycol sorbitan monopalmitate
 Polyethyleneglycol sorbitan monostearate
 Polyethyleneglycol sorbitan tristearate
+Poly(ethylene propylene)glycol
+
 Polyglycerol monostearate
 Polypropyleneglycol
 Potassium hydroxide
@@ -5045,88 +5562,6 @@ Silicon dioxide
 Sodium hydroxide
 Sorbic acid
 Sorbitan monooleate
-Sorbitan monostearate
-Soybean oil
-Starch, edible
-Stearic acid
-Stearoyl-2-lactylic acid, sodium salt
-Sulphuric acid
-000409-21-2
-007631-86-9
-001310-73-2
-000110-44-1
-001338-43-8
-001338-41-6
-008001-22-7
-009005-25-8
-000057-11-4
-025383-99-7
-007664-93-9
-
-2
-N. CAS
-
-1
-Designazione
-
-Derrate alimentari e oggetti d’uso
-
-QM = 1 mg/kg in FP
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
-71
-
-1. Sostanze di partenza
-3,3-Bis[(dimethylvinylsilyl)oxy]-1,5-divinyl-1,1,5,5 -tetramethyl-trisiloxane
-1,1,1,5,5,5-Hexamethyl-3-phenyl-3-(trimethylsilyloxy)trisiloxane
-Polytrimethylsiloxy-polymethylhydrogen-siloxypolysilicic acid
-Silicic acid, ethyl ester
-Siloxanes and silicones, alkyl(C10-C50) methyl, dimethyl, methyl tetradecyl
-Siloxanes and silicones, dimethyl, 3-[(2-aminoethyl) amino] propyl methyl
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Sostanze non valutate
-
-011099-06-2
-073891-93-7
-071750-79-3
-
-060111-54-8
-002116-84-9
-
-2
-N. CAS
-
-007727-43-7
-014807-96-6
-000109-99-9
-013463-67-7
-000108-88-3
-001709-70-2
-011138-66-2
-001330-20-7
-020427-58-1
-001314-13-2
-
-Sulphuric acid, barium salt
-Talc
-Tetrahydrofuran
-Titanium dioxide
-Toluene
-1.3,5-Trimethyl-2-4,6-tris(3,5-di-tert- butyl-4-hydroxybenzyl)-benzene
-Xanthan gum
-Xylene
-Zinc hydroxide
-Zinc oxide
-
-Parte B
 
 2
 N. CAS
@@ -5136,11 +5571,68 @@ Designazione
 
 Materiali e oggetti
 
+QM = 1 mg/kg in FP
+
 3
 Valore limite di migrazione
 (mg/kg)
 
+817.023.21
+
+001338-41-6
+008001-22-7
+009005-25-8
+000057-11-4
+025383-99-7
+007664-93-9
+007727-43-7
+014807-96-6
+000109-99-9
+013463-67-7
+000108-88-3
+001709-70-2
+000078-08-0
+002768-02-7
+011138-66-2
+001330-20-7
+020427-58-1
+001314-13-2
+
+Sorbitan monostearate
+Soybean oil
+Starch, edible
+Stearic acid
+Stearoyl-2-lactylic acid, sodium salt
+Sulphuric acid
+Sulphuric acid, barium salt
+Talc
+Tetrahydrofuran
+Titanium dioxide
+Toluene
+1.3,5-Trimethyl-2-4,6-tris(3,5-di-tert- butyl-4-hydroxybenzyl)-benzene
+Vinyltriethoxysilane
+Vinyltrimethoxysilane
+Xanthan gum
+Xylene
+Zinc hydroxide
+Zinc oxide
+
+78
+
+2
+N. CAS
+
+1
+Designazione
+
+Derrate alimentari e oggetti d’uso
+
 1,2
+25 (T) (e.a. Zn)
+25 (T) (e.a. Zn)
+
+0,05
+QM = 5 mg/kg in FP
 
 1,2
 
@@ -5154,47 +5646,44 @@ Valore limite di migrazione
 
 817.023.21
 
-72
+Sostanze non valutate
 
-067923-07-3
+79
 
+1. Sostanze di partenza
+3,3-Bis[(dimethylvinylsilyl)oxy]-1,5-divinyl-1,1,5,5-tetramethyl-trisiloxane
+1,1,1,5,5,5-Hexamethyl-3-phenyl-3-(trimethylsilyloxy)trisiloxane
+Polytrimethylsiloxy-polymethylhydrogen-siloxypolysilicic acid
+Silicic acid, ethyl ester
+Siloxanes and silicones, alkyl(C10-C50) methyl, dimethyl, methyl tetradecyl
+Siloxanes and silicones, dimethyl, 3-[(2-aminoethyl) amino] propyl methyl
 Siloxanes and silicones, dimethyl, [[[3-[(2-aminoethyl)amino]propyl]silylidyne]tris(oxy)]tris-, methoxy terminated
 Siloxanes and silicones, dimethyl, chlorine terminated
-Siloxanes and silicones. dimethyl, [[[3-(cyclohexylamino)propyl]dimethoxysilyl]oxy] terminated
+Siloxanes and silicones. dimethyl, [[[3-(cyclohexylamino)propyl]-dimethoxysilyl]oxy]
+terminated
 Siloxanes and silicones. dimethyl, [(dimethoxymethylsilyl)oxy]-terminated
 Siloxanes and silicones. dimethyl, diphenyl
 Siloxanes and silicones, dimethyl, diphenyl, hydroxy terminated
 Siloxanes and silicones, dimethyl, diphenyl, methoxy terminated
-Siloxanes and silicones, dimethyl, diphenyl, methyl 5-hexenyl, 5-hexenyl
-terminated
+Siloxanes and silicones, dimethyl, diphenyl, methyl 5-hexenyl, 5-hexenyl terminated
 Siloxanes and silicones, dimethyl, diphenyl, methyl vinyl
 Siloxanes and silicones, dimethyl, diphenyl, methyl vinyl, vinyl group terminated
 Siloxanes and silicones, dimethyl, diphenyl, methyl vinyl, vinyloxy terminated
 Siloxanes and silicones, dimethyl, diphenyl, polymers with phenyl silsesquioxanes
 Siloxanes and silicones, dimethyl, diphenyl, vinyl group terminated
-Siloxanes and silicones, dimethyl, ethoxy methyl, ethoxy phenyl, polymers
-with methyl silsesquioxanes and phenyl silsesquioxanes, ethoxy terminated
-Siloxanes and silicones, dimethyl, ethoxy phenyl, polymers with phenyl
-silsesquioxanes, ethoxy terminated
-Siloxanes and silicones, dimethyl, 5-hexenyl group terminated
-Siloxanes and silicones, dimethyl, hydrogen-terminated
-Siloxanes and silicones, dimethyl, 6-hydroxyhexyl group terminated
-Siloxanes and silicones, dimethyl, 6-hydroxyhexyl methyl
-Siloxanes and silicones, dimethyl, 3-(2-hydroxyphenyl)propyl methyl, methyl 2-(7oxabicyclo[4.1.0]hept-3-yl)ethyl
-144669-03-4
-070900-21-9
-146955-64-8
-146955-65-9
-130885-21-1
 
-133101-82-3
+1
+Nome o denominazione chimica della sostanza
+
+Parte B
+
+Materiali e oggetti
 
 067762-99-6
 161133-76-2
 068951-95-1
 068648-59-9
 068951-96-2
-133101-81-2
 
 068037-58-1
 068083-14-7
@@ -5204,11 +5693,79 @@ Siloxanes and silicones, dimethyl, 3-(2-hydroxyphenyl)propyl methyl, methyl 2-(7
 067923-13-1
 129968-18-9
 
+011099-06-2
+073891-93-7
+071750-79-3
+067923-07-3
+
+060111-54-8
+002116-84-9
+
+2
+N. CAS
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
+80
+
+133101-81-2
+
+Siloxanes and silicones, dimethyl, ethoxy methyl, ethoxy phenyl, polymers with
+methyl silsesquioxanes and phenyl silsesquioxanes, ethoxy terminated
+Siloxanes and silicones, dimethyl, ethoxy phenyl, polymers with phenyl
+silsesquioxanes, ethoxy terminated
+Siloxanes and silicones, dimethyl, 5-hexenyl group terminated
+Siloxanes and silicones, dimethyl, hydrogen-terminated
+Siloxanes and silicones, dimethyl, 6-hydroxyhexyl group terminated
+Siloxanes and silicones, dimethyl, 6-hydroxyhexyl methyl
+Siloxanes and silicones, dimethyl, 3-(2-hydroxyphenyl)propyl methyl,
+methyl 2-(7-oxabicyclo[4.1.0]hept-3-yl)ethyl
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl group terminated
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl
+Siloxanes and silicones, dimethyl, hydroxy terminated
+Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with
+methyl hydrogen siloxanes
+Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with
+methyl hydrogen siloxanes and trimethoxy[3-(2,3- epoxypropoxy)propyl]silane
+Siloxanes and silicones, dimethyl, methoxy phenyl, polymers with phenyl
+silsesquioxanes, methoxy terminated
+Siloxanes and silicones, dimethyl, methyl 5-hexenyl
+Siloxanes and silicones, dimethyl, methyl 5-hexenyl, 5-hexenyl group terminated
+Siloxanes and silicones, dimethyl, methyl 5-hexenyl, hydroxy terminated
+Siloxanes and silicones, dimethyl, methyl hydrogen
+Siloxanes and silicones, dimethyl, methyl hydrogen, hydrogen terminated
+Siloxanes and silicones, dimethyl, methyl methoxy, methoxy phenyl, polymers
+with methyl phenyl silsesquioxanes
+068037-59-2
+069013-23-6
+068952-93-2
+
+068957-04-0
+
+153890-18-7
+
+104780-66-7
+102782-61-6
+070131-67-8
+153890-19-8
+
+144669-03-4
+070900-21-9
+146955-64-8
+146955-65-9
+130885-21-1
+
+133101-82-3
+
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d’uso
 
@@ -5218,67 +5775,20 @@ Valore limite di migrazione
 
 817.023.21
 
-2
-N. CAS
+81
 
-73
-
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl group terminated
-104780-66-7
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl
-102782-61-6
-Siloxanes and silicones, dimethyl, hydroxy terminated
-070131-67-8
-Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with methyl 153890-19-8
-hydrogen siloxanes
-Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with methyl 153890-18-7
-hydrogen siloxanes and trimethoxy[3-(2,3- epoxypropoxy)propyl]silane
-Siloxanes and silicones, dimethyl, methoxy phenyl, polymers with phenyl
-068957-04-0
-silsesquioxanes, methoxy terminated
-Siloxanes and silicones, dimethyl, methyl 5-hexenyl
-Siloxanes and silicones, dimethyl, methyl 5-hexenyl, 5-hexenyl group terminated
-Siloxanes and silicones, dimethyl, methyl 5-hexenyl, hydroxy terminated
-Siloxanes and silicones, dimethyl, methyl hydrogen
-068037-59-2
-Siloxanes and silicones, dimethyl, methyl hydrogen, hydrogen terminated
-069013-23-6
-Siloxanes and silicones, dimethyl, methyl methoxy, methoxy phenyl, polymers
-068952-93-2
-with methyl phenyl silsesquioxanes
-Siloxanes and silicones, dimethyl, methyl octadecyl
 067762-83-8
-Siloxanes and silicones, dimethyl, methyl-2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl, [2methyl-3-hydroxy-4(1-oxa-2-phenylethanone)-cyclohexyl] ethyl, trimethylsiloxy
+
+Siloxanes and silicones, dimethyl, methyl octadecyl
+Siloxanes and silicones, dimethyl, methyl-2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl,
+[2-methyl-3-hydroxy-4(1-oxa-2-phenylethanone)-cyclohexyl] ethyl, trimethylsiloxy
 terminated
 Siloxanes and silicones, dimethyl, methyl 3,3,3-trifluoropropyl, methyl vinyl,
-133649-93-1
 vinyl group terminated
 Siloxanes and silicones, dimethyl, methyl vinyl
-067762-94-1
 Siloxanes and silicones, dimethyl, methyl vinyl, hydroxy terminated
-067923-19-7
 Siloxanes and silicones, dimethyl, methyl vinyl, mono(vinyl group) terminated
-068951-99-5
 Siloxanes and silicones, dimethyl, methyl vinyl, vinyl group terminated
-068083-18-1
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
-74
-
-068952-00-1
-068440-81-3
-113355-05-8
-
 Siloxanes and silicones, dimethyl, mono(vinyl group) terminated
 Siloxanes and silicones, dimethyl, polymers with methyl phenyl silsesquioxanes
 Siloxanes and silicones, dimethyl, polymers with methyl phenyl silsesquioxanes,
@@ -5295,24 +5805,6 @@ terminated
 Siloxanes and silicones, dimethyl, polymers with phenyl silsesquioxanes
 Siloxanes and silicones, dimethyl, polymers with phenyl silsesquioxanes, hydroxy
 terminated
-Siloxanes and silicones, dimethyl, reaction products with methyl hydrogen siloxanes
-and 1,1,3,3-tetramethyldisiloxane
-Siloxanes and silicones, dimethyl, reaction products with polyethylsilane and silica
-Siloxanes and silicones, dimethyl, vinyl group terminated
-Siloxanes and silicones, dimethyl, vinyl group terminated, polymers with dimethylcyclosiloxanes, methylphenylcyclosiloxanes and methylvinylcyclosiloxanes
-Siloxanes and silicones, dodecyl methyl, methyl 2-phenylpropyl
-Siloxanes and silicones, 5-hexenyl methyl, hydroxy-terminated
-Siloxanes and silicones, methyl hydrogen
-Siloxanes and silicones, methyl hydrogen, methyl alkyl
-068037-76-3
-125613-45-8
-063148-57-2
-
-068083-19-2
-069430-28-0
-
-069430-47-3
-
 073138-88-2
 109961-41-3
 
@@ -5325,74 +5817,21 @@ Siloxanes and silicones, methyl hydrogen, methyl alkyl
 068037-74-1
 133101-83-4
 
-2
-N. CAS
+067762-94-1
+067923-19-7
+068951-99-5
+068083-18-1
+068952-00-1
+068440-81-3
+113355-05-8
 
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d’uso
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
+133649-93-1
 
 2
 N. CAS
 
-75
-
-2. Ausiliari di polimerizzazione
-N-(2-Aminoethyl)-3-(aminopropyl)dimethoxymethylsilane
-N-(2-Aminoethyl)-3-aminopropyltriethoxysilane
-N-(2-Aminoethyl)-3-aminopropyltrimethoxysilane
-
-003069-29-2
-005089-72-5
-001760-24-3
-
-Siloxanes and silicones, methyl hydrogen, methyl 5-hexenyl, hydrogen terminated
-Siloxanes and silicones, methyl hydrogen, methyl octyl
-068554-69-8
-Siloxanes and silicones, methyl hydrogen, methyl vinyl, hydrogen terminated
-075300-84-4
-Siloxanes and silicones, methyl methoxy, polymers with methyl silsesquioxanes
-068037-85-4
-Siloxanes and silicones, methyl phenyl, hydroxy terminated
-080801-30-5
-Siloxanes and silicones, methyl phenyl, polymers with methyl phenyl silsesquioxanes 068037-83-2
-Siloxanes and silicones, methyl 3,3,3-trifluoropropyl, [(dimethylvinylsilyl)oxy]
-068037-88-7
-terminated
-Siloxanes and silicones, methyl 3,3,3-trifluoropropyl, hydroxy terminated
-068607-77-2
-Siloxanes and silicones, methyl vinyl
-068037-87-6
-Siloxanes and silicones, methyl vinyl, hydroxy terminated
-068083-20-5
-Silsesquioxanes, methyl
-068554-70-1
-Silsesquioxanes, methyl, ethoxy terminated
-104780-78-1
-Silsesquioxanes, methyl, hydroxy terminated
-068554-71-2
-Silsesquioxanes, methyl phenyl
-067763-03-5
-Silsesquioxanes, methyl, polymers with phenyl silsesquioxanes, ethoxy terminated
-133101-84-5
-Silsesquioxanes, phenyl
-070131-69-0
-Silsesquioxanes, phenyl, ethoxy and hydroxy terminated
-114697-06-2
-Silsesquioxanes, phenyl, ethoxy-terminated
-133101-85-6
-Tetraethoxysilane, reaction products with chlorodimethylsilane
-068988-57-8
-
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -5402,6 +5841,79 @@ Valore limite di migrazione
 
 817.023.21
 
+82
+
+069430-47-3
+
+Siloxanes and silicones, dimethyl, reaction products with methyl hydrogen siloxanes and
+1,1,3,3-tetramethyldisiloxane
+Siloxanes and silicones, dimethyl, reaction products with polyethylsilane and silica
+Siloxanes and silicones, dimethyl, vinyl group terminated
+Siloxanes and silicones, dimethyl, vinyl group terminated, polymers with dimethylcyclosiloxanes, methylphenylcyclosiloxanes and methylvinylcyclosiloxanes
+Siloxanes and silicones, dodecyl methyl, methyl 2-phenylpropyl
+Siloxanes and silicones, 5-hexenyl methyl, hydroxy-terminated
+Siloxanes and silicones, methyl hydrogen
+Siloxanes and silicones, methyl hydrogen, methyl alkyl
+Siloxanes and silicones, methyl hydrogen, methyl 5-hexenyl, hydrogen terminated
+Siloxanes and silicones, methyl hydrogen, methyl octyl
+Siloxanes and silicones, methyl hydrogen, methyl vinyl, hydrogen terminated
+Siloxanes and silicones, methyl methoxy, polymers with methyl silsesquioxanes
+Siloxanes and silicones, methyl phenyl, hydroxy terminated
+Siloxanes and silicones, methyl phenyl, polymers with methyl phenyl
+silsesquioxanes
+Siloxanes and silicones, methyl 3,3,3-trifluoropropyl, [(dimethylvinylsilyl)oxy]
+terminated
+Siloxanes and silicones, methyl 3,3,3-trifluoropropyl, hydroxy terminated
+Siloxanes and silicones, methyl vinyl
+Siloxanes and silicones, methyl vinyl, hydroxy terminated
+Silsesquioxanes, methyl
+Silsesquioxanes, methyl, ethoxy terminated
+Silsesquioxanes, methyl, hydroxy terminated
+068607-77-2
+068037-87-6
+068083-20-5
+068554-70-1
+104780-78-1
+068554-71-2
+
+068037-88-7
+
+068554-69-8
+075300-84-4
+068037-85-4
+080801-30-5
+068037-83-2
+
+068037-76-3
+125613-45-8
+063148-57-2
+
+068083-19-2
+069430-28-0
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d’uso
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
+067763-03-5
+133101-84-5
+070131-69-0
+114697-06-2
+133101-85-6
+068988-57-8
+003069-29-2
+005089-72-5
+001760-24-3
 003179-76-8
 000919-30-2
 013822-56-5
@@ -5415,18 +5927,18 @@ Valore limite di migrazione
 096436-27-0
 071786-70-4
 000895-85-2
-016068-37-4
-003457-61-2
-023355-24-0
-000110-65-6
-021351-79- 1
-013170-23-5
-000094-36-0
-001067-33-0
-096633-68-0
-000077-58-7
-000818-08-6
 
+Silsesquioxanes, methyl phenyl
+Silsesquioxanes, methyl, polymers with phenyl silsesquioxanes, ethoxy terminated
+Silsesquioxanes, phenyl
+Silsesquioxanes, phenyl, ethoxy and hydroxy terminated
+Silsesquioxanes, phenyl, ethoxy-terminated
+Tetraethoxysilane, reaction products with chlorodimethylsilane
+
+2. Ausiliari di polimerizzazione
+N-(2-Aminoethyl)-3-(aminopropyl)dimethoxymethylsilane
+N-(2-Aminoethyl)-3-aminopropyltriethoxysilane
+N-(2-Aminoethyl)-3-aminopropyltrimethoxysilane
 (3-Aminopropyl)diethoxymethylsilane
 3-Aminopropyltriethoxysilane
 3-Aminopropyltrimethoxysilane
@@ -5440,6 +5952,38 @@ Bis(2,4-dichlorobenzoyl) peroxide
 Bis(2,4-dimethylbenzoyl) peroxide
 Bis(4-dodecylphenyl)iodonium hexafluoroantimonate
 Bis(4-methylbenzoyl) peroxide
+
+83
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
+84
+
+016068-37-4
+003457-61-2
+023355-24-0
+000110-65-6
+021351-79- 1
+013170-23-5
+000094-36-0
+001067-33-0
+096633-68-0
+000077-58-7
+000818-08-6
+073018 55-0
+
 1,2-Bis(triethoxysilyl)ethane
 tert-Butyl cumyl peroxide
 Butyl titanate
@@ -5451,27 +5995,6 @@ Dibutyltin diacetate
 Dibutyltin dicocoate
 Dibutyltin dilaurate
 Dibutyltin oxide
-
-76
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d’uso
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
-77
-
-073018 55-0
-
 Dicarbonyldichloroplatinum, reaction products with 2,4,6-trimethyl-2,4,6trivinylcyclotrisiloxane
 Dicumyl peroxide
 Diiodo(1,5-cyclooctadiene) platinum
@@ -5484,27 +6007,6 @@ Ethoxytrimethylsilane
 2-Ethylhexanoic acid, tin(II) salt
 Ethyltriacetoxysilane
 Ethynylcyclohexanol
-Hexachloroplatinic acid
-Hexachloroplatinic acid, reaction products with 2,4,6,8-tetramethyl-2,4,6,8tetravinylcyclotetrasiloxane
-1,1,1,3,3,3-Hexamethyldisilazane
-Maleic acid, mono(2-ethylhexyl) ester
-Maleic acid, monohexyl ester
-[3-(Methacryloxy)propyl]trimethoxysilane
-2-Methyl-3-butyn-2-ol
-Methyl ethyl ketone peroxide
-Methyltriacetoxysilane
-Methyltriethoxysilane
-Methyltrimethoxysilane
-000999-97-3
-007423-42-9
-015420-81-2
-002530-85-0
-000115-19-5
-001338-23-4
-004253-34-3
-002031-67-6
-001185-55-3
-
 000080-43-3
 012266-72-7
 029171-20-8
@@ -5516,16 +6018,14 @@ Methyltrimethoxysilane
 000301-10-0
 017689-77-9
 000078-27-3
-016941-12-1
-068585-32-0
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
-Materiali e oggetti
+Derrate alimentari e oggetti d’uso
 
 3
 Valore limite di migrazione
@@ -5533,16 +6033,22 @@ Valore limite di migrazione
 
 817.023.21
 
-78
+85
 
-022984-54-9
-000614-45-9
-001832-07-1
-063175-85-9
-068412-56-6
-046469-97-0
-068478-92-2
+016941-12-1
+068585-32-0
 
+Hexachloroplatinic acid
+Hexachloroplatinic acid, reaction products with 2,4,6,8-tetramethyl-2,4,6,8tetravinylcyclotetrasiloxane
+1,1,1,3,3,3-Hexamethyldisilazane
+Maleic acid, mono(2-ethylhexyl) ester
+Maleic acid, monohexyl ester
+[3-(Methacryloxy)propyl]trimethoxysilane
+2-Methyl-3-butyn-2-ol
+Methyl ethyl ketone peroxide
+Methyltriacetoxysilane
+Methyltriethoxysilane
+Methyltrimethoxysilane
 Methyltris(methyl ethyl ketoxime)silane
 Peroxybenzoic acid, tert-butyl ester
 Phosphonitrile chloride
@@ -5555,18 +6061,41 @@ Poly(tetrabutyl titanate)
 Rhodium chloride/alkylsulphide complex
 Silicic acid, zirconium salt
 Siloxanes and silicones, methyl hydrogen, methyl alkyl
-Siloxanes and silicones, methyl hydrogen, methyl octyl
-Siloxanes and silicones, methyl vinyl, dicarbonyldichloroplatinum complexes
-Tetrabutylphosphonium dimethylsilanolate
-Tetrabutyl titanate
-Tetraethoxysilane
-Tetraethoxysilane, reaction products with bis(acetyloxy)-dibutylstannane
-Tetraisopropyl zirconate
-Tetrakis(methyl ethyl ketoxime)silane
-2,4,6,8-Tetramethyl-2,4,6,8-tetravinylcyclotetrasiloxane
-Tetrapropoxysilane
-Tetrapropyl zirconate
-(Triacetoxy)vinylsilane
+010101-52-7
+
+009022-96-2
+
+000999-97-3
+007423-42-9
+015420-81-2
+002530-85-0
+000115-19-5
+001338-23-4
+004253-34-3
+002031-67-6
+001185-55-3
+022984-54-9
+000614-45-9
+001832-07-1
+063175-85-9
+068412-56-6
+046469-97-0
+068478-92-2
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
 068554-69-8
 075300-83-3
 090052-46-3
@@ -5579,27 +6108,6 @@ Tetrapropyl zirconate
 000682-01-9
 023519-77-9
 004130-08-9
-
-010101-52-7
-
-009022-96-2
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d’uso
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
-79
-
 055425-73-5
 023779-32-0
 025549-16-0
@@ -5610,9 +6118,19 @@ Valore limite di migrazione
 001067-53-4
 002224-33-1
 010497-05-9
-000078-08-0
-002768-02-7
 
+Siloxanes and silicones, methyl hydrogen, methyl octyl
+Siloxanes and silicones, methyl vinyl, dicarbonyldichloroplatinum complexes
+Tetrabutylphosphonium dimethylsilanolate
+Tetrabutyl titanate
+Tetraethoxysilane
+Tetraethoxysilane, reaction products with bis(acetyloxy)-dibutylstannane
+Tetraisopropyl zirconate
+Tetrakis(methyl ethyl ketoxime)silane
+2,4,6,8-Tetramethyl-2,4,6,8-tetravinylcyclotetrasiloxane
+Tetrapropoxysilane
+Tetrapropyl zirconate
+(Triacetoxy)vinylsilane
 Trichlorotris(dibutyl sulphide)rhodium
 Triethoxy(3-ureidopropyl)silane
 Triisooctylamine
@@ -5623,8 +6141,25 @@ Trimethylsilanol
 Tris(2-methoxyethoxy)vinylsilane
 Tris(methyl ethyl ketoxime)vinylsilane
 Tris(trimethylsilyl) phosphate
-Vinyltriethoxysilane
-Vinyltrimethoxysilane
+
+86
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d’uso
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
+87
+
 3. Additivi
 Acetic acid, 3-ethoxypropyl ester
 Acetic acid, 3-methoxypropyl ester
@@ -5637,10 +6172,37 @@ Alkyl(C10-C13)benzene
 Alkyl(C10-C13)benzenesulphonic acid, sodium salt
 Alkyl(C8-C14)sulphuric acid, ammonium salt
 Aluminium hydroxide distearate
+Aluminium tris(acetylacetonate)
+Barium zirconate
+Bis(octadecyloxy)dimethylsilane
+2-Butanol
+Caprylic acid, cerium salt
+Caprylic acid, zirconium salt
+Carbon
+Carbonylchloroplatinum, complexes with 2,4,6,8-tetramethyl-2,4,6,8tetravinylcyclotetrasiloxane
+Cerium hydroxide
+Cerium oxide
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+012014-56-1
+011129-18-3
+
 067774-74-7
 068411-30-3
 090583-10-1
 000300-92-5
+013963-57-0
+012009-21-1
+029043-70-7
+000078-92-2
+007435-02-1
+018312-04-4
+007440-44-0
+097375-25-2
 
 068308-20-3
 085116-93-4
@@ -5652,60 +6214,12 @@ Aluminium hydroxide distearate
 2
 N. CAS
 
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
-
 3
 Valore limite di migrazione
 (mg/kg)
 
 817.023.21
 
-80
-
-013963-57-0
-012009-21-1
-029043-70-7
-000078-92-2
-007435-02-1
-018312-04-4
-007440-44-0
-097375-25-2
-
-Aluminium tris(acetylacetonate)
-Barium zirconate
-Bis(octadecyloxy)dimethylsilane
-2-Butanol
-Caprylic acid, cerium salt
-Caprylic acid, zirconium salt
-Carbon
-Carbonylchloroplatinum, complexes with 2,4,6,8-tetramethyl-2,4,6,8tetravinylcyclotetrasiloxane
-Cerium hydroxide
-Cerium oxide
-Chromium oxide
-Chromium(III) oxide
-Copper
-Cyclohexane
-Cyclohexanone
-1.2-Dibromo-2.4-dicyanobutane
-Dichlorodimethylsilane, polymer with trichloromethylsilane and trichlorophenylsilane
-Diiron magnesium tetraoxide
-Dimethyl(cocoalkyl)benzylammonium chloride
-3,5-Dimethyl-1-hexyn-3-ol
-1-Dodecene
-Ethyleneglycol monomethyl ether
-Ethylene oxide, mono[C12-C14-alkyloxy)methyl] derivatives
-012068-86-9
-061T89-71-7
-000107-54-0
-000112-41-4
-000109-86-4
-068609-97-2
-
-012014-56-1
-011129-18-3
 011118-57-3
 001308-38-9
 007440-50-8
@@ -5713,21 +6227,11 @@ Ethylene oxide, mono[C12-C14-alkyloxy)methyl] derivatives
 000108-94-1
 035691-65-7
 025766-16-9
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d’uso
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
+012068-86-9
+061T89-71-7
+000107-54-0
+000109-86-4
+068609-97-2
 024593-34-8
 013586-82-8
 019583-54-1
@@ -5738,6 +6242,46 @@ Valore limite di migrazione
 061789-32-0
 093572-04-4
 000623-91-6
+
+Chromium oxide
+Chromium(III) oxide
+Copper
+Cyclohexane
+Cyclohexanone
+1.2-Dibromo-2.4-dicyanobutane
+Dichlorodimethylsilane, polymer with trichloromethylsilane and trichlorophenyl-silane
+Diiron magnesium tetraoxide
+Dimethyl(cocoalkyl)benzylammonium chloride
+3,5-Dimethyl-1-hexyn-3-ol
+Ethyleneglycol monomethyl ether
+Ethylene oxide, mono[C12-C14-alkyloxy)methyl] derivatives
+2-Ethylhexanoic acid, cerium salt
+2-Ethylhexanoic acid, cobalt salt
+2-Ethylhexanoic acid, iron salt
+2-Ethylhexanoic acid, manganese salt
+2-Ethylhexanoic acid, rare earth salts
+2-Ethylhexanoic acid, zinc salt
+2-Ethylhexanoic acid, zirconium salt
+Fatty acids, coco, 2-sulphoethyl esters, sodium salts
+Fatty acids, palm kernel oil, 2-sulphoethyl esters, sodium salts
+Fumaric acid, diethyl ester
+
+88
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d’uso
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
 000110-54-3
 008020-83-5
 064741-84-0
@@ -5751,17 +6295,17 @@ Valore limite di migrazione
 085763-69-5
 000078-83-1
 006846-50-0
+000097-85-8
+005495-84-1
+083846-86-0
+000546-68-9
+008008-20-6
+001317-65-3
+102054-10-4
+000999-21-3
+002424-58-0
+000107-98-2
 
-2-Ethylhexanoic acid, cerium salt
-2-Ethylhexanoic acid, cobalt salt
-2-Ethylhexanoic acid, iron salt
-2-Ethylhexanoic acid, manganese salt
-2-Ethylhexanoic acid, rare earth salts
-2-Ethylhexanoic acid, zinc salt
-2-Ethylhexanoic acid, zirconium salt
-Fatty acids, coco, 2-sulphoethyl esters, sodium salts
-Fatty acids, palm kernel oil, 2-sulphoethyl esters, sodium salts
-Fumaric acid, diethyl ester
 n-Hexane
 Hydrocarbon oils
 Hydrocarbons, aliphatic, C5-C11 (b.p. 35–190 °C)
@@ -5776,14 +6320,24 @@ Hydrogen peroxide
 Iron, C3-C13-carboxylate naphthenate complexes
 Isobutanol
 Isobutyric acid, diester with 2,2,4-trimethyl-1,3-pentanediol
+Isobutyric acid, isobutyl ester
+2-Isopropylthioxanthen-9-one
+4-Isopropylthioxanthen-9-one
+Isopropyl titanate
+Kerosene
+Limestone
+Maleic acid, bis(2-methoxy-1-methylethyl) ester
+Maleic acid, diallyl ester
+Maleic acid, monoallyl ester
+1-Methoxy-2-propanol
 
-81
+89
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -5793,16 +6347,8 @@ Valore limite di migrazione
 
 817.023.21
 
-000097-85-8
-005495-84-1
-083846-86-0
-000546-68-9
-008008-20-6
-001317-65-3
-102054-10-4
-000999-21-3
-002424-58-0
-000107-98-2
+90
+
 000095-71-6
 000141-43-5
 064742-48-9
@@ -5817,17 +6363,13 @@ Valore limite di migrazione
 008002-74-2
 028188-24-1
 000375-73-5
+008009-03-8
+001314-56-3
+007440-06-4
+027252-80-8
+027252-83-1
+068131-40-8
 
-Isobutyric acid, isobutyl ester
-2-Isopropylthioxanthen-9-one
-4-Isopropylthioxanthen-9 -one
-Isopropyl titanate
-Kerosene
-Limestone
-Maleic acid, bis(2-methoxy-1-methylethyl) ester
-Maleic acid, diallyl ester
-Maleic acid, monoallyl ester
-1-Methoxy-2-propanol
 Methylhydroquinone
 Monoéthanolamine
 Naphtha (petroleum), hydrotreated, heavy
@@ -5842,14 +6384,23 @@ Paraffin oil
 Paraffin waxes and hydrocarbon waxes
 Pentaerythritol tristearate
 Perfluorobutanesulphonic acid
-
-82
+Petrolatum
+Phosphorus pentoxide
+Platinum
+Polyethyleneglycol allyl methyl ether
+Polyethyleneglycol diacetate
+Polyethyleneglycol ethers of C11-C15 alcohols, secondary
+Polyethyleneglycol ethers of fatty alcohols
+Polyethyleneglycol ether of tallow fatty alcohol
+Polyethyleneglycol isotridecyl ether
+061791-28-4
+009043-30-5
 
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d’uso
 
@@ -5859,31 +6410,12 @@ Valore limite di migrazione
 
 817.023.21
 
-83
+91
 
-008009-03-8
-001314-56-3
-007440-06-4
-009003-01-4
-009003-03-6
-009003-04-7
-027252-80-8
-027252-83-1
-068131-40-8
+027306-78-1
 
-Petrolatum
-Phosphorus pentoxide
-Platinum
-Polyacrylic acid
-Polyacrylic acid, ammonium salt
-Polyacrylic acid, sodium salt
-Polyethyleneglycol allyl methyl ether
-Polyethyleneglycol diacetate
-Polyethyleneglycol ethers of C11-C15 alcohols, secondary
-Polyethyleneglycol ethers of fatty alcohols
-Polyethyleneglycol ether of tallow fatty alcohol
-Polyethyleneglycol isotridecyl ether
-Polyethyleneglycol methyl-3-[1,3,3,3-tetramethyl-1-(trimethylsiloxy)disiloxanyl]propyl ether
+Polyethyleneglycol methyl-3-[1,3,3,3-tetramethyl-1-(trimethylsiloxy)-disiloxanyl]propyl
+ether
 Polyethyleneglycol monoallyl ether
 Polyethyleneglycol monoallyl ether acetate
 Polyethyleneglycol mono(1,3-dimethyl-1-isopropylhexyl)ether
@@ -5893,44 +6425,6 @@ Polyethyleneglycol monooleyl ether
 Polyethyleneglycol nonylphenyl ether
 Polyethyleneglycol sorbitan hexaoleate
 Poly(ethylene propylene butylene)glycol monoalkyl (C4-Cl8) ethers
-Poly(ethylene propylene)glycol
-009003-11-6
-
-027274-31-3
-027252-87-5
-061702-78-1
-009002-92-0
-009005-00-9
-009004-98-2
-009016-45-9
-057171-56-9
-
-061791-28-4
-009043-30-5
-027306-78-1
-
-2
-N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Materiali e oggetti
-
-3
-Valore limite di migrazione
-(mg/kg)
-
-817.023.21
-
-84
-
-052624-57-4
-009041-33-2
-026335-74-0
-009042-19-7
-009002-84-0
-
 Poly(ethylene propylene)glycol ether with trimethylolpropane
 Poly(ethylene propylene)glycol monoallyl ether
 Poly(isobutyl acrylate)
@@ -5944,6 +6438,45 @@ Rhodium
 Rubber, fluorinated
 Saccharose monopalmitate
 Silica [dimethylvinylsilyl)oxyl] and [(trimethylsilyl)oxy] modified
+068988-89-6
+
+009002-89-5
+000074-98-6
+000108-32-7
+007440-16-6
+064706-30-5
+
+052624-57-4
+009041-33-2
+026335-74-0
+009042-19-7
+009002-84-0
+
+027274-31-3
+027252-87-5
+061702-78-1
+009002-92-0
+009005-00-9
+009004-98-2
+009016-45-9
+057171-56-9
+
+2
+N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Materiali e oggetti
+
+3
+Valore limite di migrazione
+(mg/kg)
+
+817.023.21
+
+92
+
 Silicic acid, alkyl esters
 Silicic acid, sodium salt, hydrolysis products with chlorotrimethylsilane and
 dichloromethylvinylsilane
@@ -5955,6 +6488,34 @@ Siloxanes and silicones, dimethyl, [[[3-[(2-aminoethyl)amino]-propyl]silylidyne]
 tris(oxy)]trisSiloxanes and silicones, dimethyl, diphenyl, polymers with methyl phenyl
 silsesquioxanes, hydroxy terminated
 Siloxanes and silicones, dimethyl, ethyl hydrogen, reaction products with
+polyethyleneglycol monoallyl ether
+Siloxanes and silicones, dimethyl, hexadecyl methyl, methyl 11-methoxy-11oxo-undecyl
+Siloxanes and silicones, dimethyl, hydrogen terminated, reaction products with
+polypropyleneglycol monoallyl ether
+Siloxanes and silicones, dimethyl, 3-(2-hydroxyphenyl)propyl methyl, methyl 2(7-oxabicyclo[4.1.0]hept-3-yl)ethyl
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl group terminated, ethoxylated
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethers with
+polyethyleneglycol acetate
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethers with poly-(ethylene
+propylene)glycol monomethyl ether
+Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethoxylated
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d’uso
+
+068937-54-2
+
+67762-85-0
+
+102783-01-7
+070914-12-4
+
+130885-21-1
+
+155419-59-3
+
 110775-80-9
 
 056275-01-5
@@ -5965,21 +6526,8 @@ Siloxanes and silicones, dimethyl, ethyl hydrogen, reaction products with
 
 068584-83-8
 
-068988-89-6
-
-009002-89-5
-000074-98-6
-000108-32-7
-007440-16-6
-064706-30-5
-
 2
 N. CAS
-
-1
-Nome, rispettivamente denominazione chimica della sostanza
-
-Derrate alimentari e oggetti d’uso
 
 3
 Valore limite di migrazione
@@ -5990,24 +6538,8 @@ Valore limite di migrazione
 2
 N. CAS
 
-85
+93
 
-polyethyleneglycol monoallyl ether
-Siloxanes and silicones, dimethyl, hexadecyl methyl, methyl 11-methoxy-11-oxo155419-59-3
-undecyl
-Siloxanes and silicones, dimethyl, hydrogen terminated, reaction products with
-polypropyleneglycol monoallyl ether
-Siloxanes and silicones, dimethyl, 3-(2-hydroxyphenyl)propyl methyl, methyl 2130885-21-1
-(7-oxabicyclo[4.1.0]hept-3-yl)ethyl
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl group terminated, ethoxylated
-102783-01-7
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethers with
-070914-12-4
-polyethyleneglycol acetate
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethers with poly67762-85-0
-(ethylene propylene)glycol monomethyl ether
-Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethoxylated
-068937-54-2
 Siloxanes and silicones, dimethyl, 3-hydroxypropyl methyl, ethoxylated,
 068937-55-3
 propoxylated
@@ -6023,15 +6555,33 @@ Siloxanes and silicones, dimethyl, hydroxy terminated, ethoxylated
 063148-55-0
 Siloxanes and silicones, dimethyl, hydroxy terminated, ethoxylated, propoxylated
 064365-23-7
-Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with methyl 153890-19-8
-hydrogen siloxanes
-Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with methyl 153890-18-7
-hydrogen siloxanes and trimethoxy[3-(2,3- epoxypropoxy)propyl]silane
 Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with
-069430-37-1
+153890-19-8
+methyl hydrogen siloxanes
+Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with
+153890-18-7
+methyl hydrogen siloxanes and trimethoxy[3-(2,3- epoxypropoxy)propyl]silane
+Siloxanes and silicones, dimethyl, hydroxy terminated, reaction products with trime069430-37-1
+thoxymethylsilane and N-[3-(trimethoxysilyl)- propyl]ethylenediamine
+Siloxanes and silicones, dimethyl, methyl hydrogen, polymers with methyl
+068554-51-8
+silsesquioxanes
+Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with
+068037-62-7
+poly-ethyleneglycol monoacetate allyl ether and poly(ethylene propylene)glycol
+monoacetate allyl ether
+Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with poly(ethylene 068037-64-9
+propylene)glycol monoacetate allyl ether
+Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with
+068957-00-6
+polypropyleneglycol monoallyl ether
+Siloxanes and silicones, dimethyl, methyl octadecyl
+067762-83-8
+Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl
+067762-95-2
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -6041,34 +6591,43 @@ Valore limite di migrazione
 
 817.023.21
 
-86
+94
 
-trimethoxymethylsilane and N-[3-(trimethoxysilyl)- propyl]ethylenediamine
-Siloxanes and silicones, dimethyl, methyl hydrogen, polymers with methyl
-silsesquioxanes
-Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with polyethyleneglycol monoacetate allyl ether and poly(ethylene propylene)glycol monoacetate allyl ether
-Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with poly(ethylene propylene)glycol monoacetate allyl ether
-Siloxanes and silicones, dimethyl, methyl hydrogen, reaction products with
-polypropyleneglycol monoallyl ether
-Siloxanes and silicones, dimethyl, methyl octadecyl
-Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl
+150678-61-8
+
 Siloxanes and silicones, dimethyl, methyl 2-(7-oxabicyclo[4.1.0]-hept-3-yl)ethyl,
 [[dimethyl[2-7-oxabicyclo[4.1.0]hept-3-yl)-ethyl] sily]oxy] terminated
 Siloxanes and silicones, dimethyl, methyl phenethyl
 Siloxanes and silicones, dimethyl, octadecyloxy terminated
 Siloxanes and silicones, dimethyl, [(2-octyldodecyl)oxy] terminated
-Siloxanes and silicones, dimethyl, polymers with methyl silsesquioxanes,
-hydroxy terminated, ethoxylated, propoxylated
-Siloxanes and silicones, dimethyl, polymers with methyl silsesquioxanes and poly(ethylene propylene)glycol monobutyl ether
+Siloxanes and silicones, dimethyl, polymers with methyl silsesquioxanes, hydroxy
+terminated, ethoxylated, propoxylated
+Siloxanes and silicones, dimethyl, polymers with methyl silsesquioxanes and
+poly(ethylene propylene)glycol monobutyl ether
 Siloxanes and silicones, dimethyl, polymers with methyl silsesquioxanes and polypropyleneglycol monobutyl ether
 Siloxanes and silicones, dimethyl, reaction products with polyethylsilane and silica
 Siloxanes and silicones, dimethyl, reaction products with silica
 Siloxanes and silicones, dimethyl, vinyl group terminated, polymers with dimethylcyclosiloxanes, methylphenylcyclosiloxanes and methylvinylcyclosiloxanes
+Siloxanes and silicones, dimethyl, vinyl group terminated, polymers with
+3-vinyl-7-oxabicyclo[4.1.0]heptane and methyl hydrogen siloxanes
+Siloxanes and silicones, dodecyl methyl, methyl 2-phenylpropyl
+Siloxanes and silicones, ethyl methyl, methyl 2-phenylpropyl
+Siloxanes and silicones, hexyl methyl, methyl 2-phenylpropyl
+Siloxanes and silicones, 3-hydroxypropyl methyl, ethers with polyethyleneglycol
+monomethyl ether
+Siloxanes and silicones, methyl hydrogen
+Siloxanes and silicones, methyl hydrogen, methyl alkyl
+Siloxanes and silicones, methyl hydrogen, methyl octyl
+068554-69-8
 
-1
-Nome, rispettivamente denominazione chimica della sostanza
+063148-57-2
 
-Derrate alimentari e oggetti d’uso
+068037-76-3
+068037-77-4
+068952-01-2
+117272-76-1
+
+148684-77-9
 
 067762-90-7
 069430-28-0
@@ -6082,20 +6641,13 @@ Derrate alimentari e oggetti d’uso
 104780-71-4
 119299-05-7
 
-067762-83-8
-067762-95-2
-150678-61-8
-
-068957-00-6
-
-068037-64-9
-
-068037-62-7
-
-068554-51-8
-
 2
 N. CAS
+
+1
+Nome o denominazione chimica della sostanza
+
+Derrate alimentari e oggetti d’uso
 
 3
 Valore limite di migrazione
@@ -6103,54 +6655,59 @@ Valore limite di migrazione
 
 817.023.21
 
+95
+
+068440-89-1
+
+Siloxanes and silicones, methyl hydrogen, reaction products with 3-chloro1-propene, 1-decene and 4,4’-methylenebis[2,6-bis-(1,1–dimethyl-ethyl)phenol
+Siloxanes and silicones, methyl hydrogen, reaction products with polyethyleneglycol monoacetate allyl ether
+Siloxanes and silicones, methyl phenyl
+Siloxanes and silicones, methyl 3,3,3-trifluoropropyl
+Silsesquioxanes, methyl, methoxy terminated, reaction products with polypropyleneglycol
+Silver
+Stearic acid, nickel salt
+Tallow esters of glycerol, hydrogenated
+Tetraethoxysilane, hydrolysis products with 1,3-divinyl-1,1,3,3-tetramethyldisiloxane and hexamethyldisiloxane
+Tetraethoxysilane, polymer with hexamethyldisiloxane
+Tetrahydronaphthalene
+p-Toluenesulphonic acid
+Triethanolamine
+Triethylamine
+Triethylenediamine
+Trifluoromethanesulphonic acid
+Trimethoxyboroxin
+1,2,4-Trimethylbenzene
+1,1,1-Trimethylolpropane trimethacrylate
+Trimethylsilanol, potassium salt
+Trimethylsilicic acid, hydroxy and ethoxy terminated
+104133-09-7
+000119-64-2
+000104-15-4
+000102-71-6
+000121-44-8
+000280-57-9
+001493-13-6
+000102-24-9
+000095-63-6
+003290-92-4
+010519-96-7
+
+007440-22-4
+002223-95-2
+068308-54-3
+104199-38-4
+
+063148-58-3
+063148-56-1
+115341-02-1
+
+118577-98-3
+
 2
 N. CAS
 
-87
-
-Siloxanes and silicones, dimethyl, vinyl group terminated, polymers with 3-vinyl-7- 148684-77-9
-oxabicyclo[4.1.0]heptane and methyl hydrogen siloxanes
-Siloxanes and silicones, dodecyl methyl, methyl 2-phenylpropyl
-068037-76-3
-Siloxanes and silicones, ethyl methyl, methyl 2-phenylpropyl
-068037-77-4
-Siloxanes and silicones, hexyl methyl, methyl 2-phenylpropyl
-068952-01-2
-Siloxanes and silicones, 3-hydroxypropyl methyl, ethers with polyethyleneglycol
-117272-76-1
-monomethyl ether
-Siloxanes and silicones, methyl hydrogen
-063148-57-2
-Siloxanes and silicones, methyl hydrogen, methyl alkyl
-Siloxanes and silicones, methyl hydrogen, methyl octyl
-068554-69-8
-Siloxanes and silicones, methyl hydrogen, reaction products with 3-chloro-1-propene, 068440-89-1
-1-decene and 4,4’-methylenebis[2,6-bis-(1,1–dimethyl-ethyl)phenol
-Siloxanes and silicones, methyl hydrogen, reaction products with polyethylene-glycol 118577-98-3
-monoacetate allyl ether
-Siloxanes and silicones, methyl phenyl
-063148-58-3
-Siloxanes and silicones, methyl 3,3,3-trifluoropropyl
-063148-56-1
-Silver
-007440-22-4
-Stearic acid, nickel salt
-002223-95-2
-Tallow esters of glycerol, hydrogenated
-068308-54-3
-Tetraethoxysilane, hydrolysis products with 1,3-divinyl-1,1,3,3-tetramethyl-disiloxane104199-38-4
-and hexamethyldisiloxane
-Tetraethoxysilane, polymer with hexamethyldisiloxane
-104133-09-7
-Tetrahydronaphthalene
-000119-64-2
-p-Toluenesulphonic acid
-000104-15-4
-Triethanolamine
-000102-71-6
-
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Materiali e oggetti
 
@@ -6160,24 +6717,11 @@ Valore limite di migrazione
 
 817.023.21
 
-88
+96
 
-000121-44-8
-000280-57-9
-001493-13-6
-000102-24-9
-000095-63-6
-003290-92-4
-010519-96-7
+068909-20-6
+068937-51-9
 
-Triethylamine
-Triethylenediamine
-Trifluoromethanesulphonic acid
-Trimethoxyboroxin
-1,2,4-Trimethylbenzene
-1,1,1-Trimethylolpropane trimethacrylate
-Trimethylsilanol, potassium salt
-Trimethylsilicic acid, hydroxy and ethoxy terminated
 1,1,1-Trimethyl-N-(trimethylsilyl)silanamine, hydrolysis products with silica
 1,1,1-Trimethyl-N-(trimethylsilyl)silanamine, reaction products with ammonia,
 octamethylcyclotetrasiloxane and silica
@@ -6186,14 +6730,11 @@ Zeolites
 008042-47-5
 001318-02-1
 
-068909-20-6
-068937-51-9
-
 2
 N. CAS
 
 1
-Nome, rispettivamente denominazione chimica della sostanza
+Nome o denominazione chimica della sostanza
 
 Derrate alimentari e oggetti d’uso
 
@@ -6206,7 +6747,7 @@ Valore limite di migrazione
 Materiali e oggetti
 
 817.023.21
-Allegato 616
+Allegato 618
 (art. 26g e 26i)
 
 Elenco delle sostanze ammesse per la fabbricazione
@@ -6226,11 +6767,11 @@ in concentrazione non deve in alcun caso superare 0,01 mg/kg di alimento o di
 simulante alimentare (compresa la tolleranza analitica). Questo limite si applica alla
 somma delle concentrazioni di un gruppo di composti che possiede un grado tossicologico o una struttura simile (p. es. isomeri).
 
-16
+18
 
-Introdotto dal n. II 2 dell'O del DFI del 7 mar. 2008 (RU 2008 1061).
+Introdotto dal n. II 2 dell’O del DFI del 7 mar. 2008 (RU 2008 1061).
 
-89
+97
 
 000108-05-4
 000079-10-7
@@ -6276,7 +6817,7 @@ m-Cresol
 o-Cresol
 p-Cresol
 
-90
+98
 
 2
 n. CAS
@@ -6339,7 +6880,7 @@ Valore limite di migrazione
 2,4-Diamino-6-phenyl-1,3,5-triazine
 Diethyleneglycol
 2,2-Dimethyl-1,3-propanediol
-Diphenylmethane 4,4''-diisocyanate
+Diphenylmethane 4,4’’-diisocyanate
 Epichlorohydrin
 Ethylcellulose
 Ethylenediamine
@@ -6361,7 +6902,7 @@ Methacrylic acid, ethyl ester
 Methacrylic acid, methyl ester
 Methanol
 
-91
+99
 
 2
 n. CAS
@@ -6444,7 +6985,7 @@ Toluene diisocyanate
 Urea
 Vinyl chloride
 
-92
+100
 
 2
 n. CAS
@@ -6469,7 +7010,7 @@ Valore limite di migrazione
 
 817.023.21
 
-93
+101
 
 000109-92-2
 001687-30-5
@@ -6528,7 +7069,7 @@ Valore limite di migrazione
 
 817.023.21
 
-94
+102
 
 000123-86-4
 000141-78-6
@@ -6645,7 +7186,7 @@ Glycerol monoricinoleate
 Glycerol triacetate
 Glycerol tributyrate
 
-95
+103
 
 2
 n. CAS
@@ -6705,7 +7246,7 @@ Glycerol tris(12-hydroxystearate)
 Hexadecanol
 Hydroxyethylcellulose
 Hydroxyethylmethylcellulose
-2-(2'''-Hydroxy-5'''-methylphenyl)benzotriazole
+2-(2’’’-Hydroxy-5’’’-methylphenyl)benzotriazole
 12-Hydroxystearic acid
 Kaolin
 Lactic acid, butyl ester
@@ -6725,7 +7266,7 @@ Neodecanoic acid, cobalt(II) salt
 
 Nitrocellulose
 
-96
+104
 
 2
 n. CAS
@@ -6757,7 +7298,7 @@ Valore limite di migrazione
 
 817.023.21
 
-97
+105
 
 Polyethyleneglycol
 Polyethyleneglycol dioleate
@@ -6880,7 +7421,7 @@ Tetrahydrofuran
 Thiodipropionic acid, didodecyl ester
 Titanium dioxide
 
-98
+106
 
 2
 n. CAS
@@ -6914,7 +7455,7 @@ Tripropyleneglycol
 Urea
 Waxes, refined, derived from petroleum based or synthetic hydrocarbon feedstocks
 
-99
+107
 
 2
 n. CAS
@@ -6978,7 +7519,7 @@ Acrylamide – acrylic acid – ammonium acrylate, copolymer
 Acrylamide – acrylonitrile – ethyl acrylate, copolymer
 Acrylic acid – ethyl acrylate – methyl methacrylate, copolymer
 
-100
+108
 
 2
 n. CAS
@@ -6999,7 +7540,7 @@ Valore limite di migrazione
 2
 n. CAS
 
-101
+109
 
 Acrylic acid – styrene, copolymer
 025085-34-1
@@ -7029,8 +7570,8 @@ Benzoic acid - ethylene oxide - formaldehyde - 4-nonylphenol - disodium sulphosu
 nate, copolymer
 1,4-Bis(3-aminopropyl)piperazine
 007209-38-3
-4,4'-Bis[[1-[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo]-1,1'-biphenyl078952-69-9
-2,2'-disulphonic acid
+4,4’-Bis[[1-[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo]-1,1’-biphenyl- 078952-69-9
+2,2’-disulphonic acid
 1, 3-Bis[(2-ethylhexyl)oxy]propane-2-sodium sulphate
 062174-79-2
 2,3-Bis[(2-ethylhexyl)oxy]propane-1-sodium sulphate
@@ -7109,7 +7650,7 @@ Coco alkyl amines
 Coconut oil fatty acid amide
 Coconut oil fatty acid N-[3-(dimethylamino)-propion-amide]
 
-102
+110
 
 2
 n. CAS
@@ -7128,7 +7669,7 @@ Valore limite di migrazione
 2
 n. CAS
 
-103
+111
 
 Coconut oil fatty acid monoethanolamide
 068140-00-1
@@ -7189,7 +7730,7 @@ Valore limite di migrazione
 
 817.023.21
 
-104
+112
 
 082199-01-7
 004196-89-8
@@ -7219,7 +7760,7 @@ Distillates (petroleurn), solvent-dewaxed light paraffinic
 Distillates (petroleurn), solvent-refined heavy naphthenic
 Distillates (petroleurn), solvent-refined heavy paraffinic
 Distillates (petroleurn), solvent-refined middle
-N,N'-Ditallow alkyl[1,2-ethanediylbis(imino-3,1-propane- diyl)]-diamines,
+N,N’-Ditallow alkyl[1,2-ethanediylbis(imino-3,1-propane- diyl)]-diamines,
 ethoxylated propoxylated
 n-Dodecylamine
 1-Ethoxy-2-propanol
@@ -7254,7 +7795,7 @@ Valore limite di migrazione
 
 817.023.21
 
-105
+113
 
 015956-58-8
 061788-37-2
@@ -7288,7 +7829,7 @@ Glycerol triricinoleate
 2-(8-Heptadecenyl)-2-imidazoline-1-ethanol
 Hexadecyltrimethylammonium chloride
 Heptane, branched and linear
-N,N,N',N',N",N"-Hexakis(methoxymethyl)-2,4,6-triamino-1,3,5-triazine
+N,N,N’,N’,N",N"-Hexakis(methoxymethyl)-2,4,6-triamino-1,3,5-triazine
 Hexyleneglycol
 4-Hydroxybenzoic acid, 2-ethylhexyl ester
 001338-51-8
@@ -7369,7 +7910,7 @@ Maleic acid, dibutyl ester
 Maleic acid, diisobutyl ester
 Maleic acid, diisooctyl ester
 
-106
+114
 
 2
 n. CAS
@@ -7435,7 +7976,7 @@ Oleic acid, butyl ester
 Oleic acid, copper salt
 Oleic acid, heptyl ester
 
-107
+115
 
 2
 n. CAS
@@ -7501,7 +8042,7 @@ Polyethyleneglycol alkyl(C12-C14) ether, sodium sulphate
 Polyethyleneglycol bis(1-phenylethyl)phenyl ether
 Polyethyleneglycol cocoamine
 
-108
+116
 
 2
 n. CAS
@@ -7517,7 +8058,7 @@ Valore limite di migrazione
 
 817.023.21
 
-109
+117
 
 Polyethyleneglycol 2,4,6-tri-tert-butylphenyl ether
 Polyethyleneglycol 2,4,6-tris(isobutyl)phenyl ether sodium sulphate
@@ -7582,7 +8123,7 @@ Valore limite di migrazione
 
 817.023.21
 
-110
+118
 
 068551-13-3
 011111-34-5
@@ -7696,7 +8237,7 @@ Stearic acid, isobutyl ester
 Stearic acid, reaction products with diethylenetriamine, dimethyl sulphate-quaternized
 Succinic acid, dimethyl ester
 
-111
+119
 
 2
 n. CAS
@@ -7712,7 +8253,7 @@ Valore limite di migrazione
 
 817.023.21
 
-112
+120
 
 012738-64-6
 068608-26-4
@@ -7777,7 +8318,7 @@ Valore limite di migrazione
 
 817.023.21
 
-113
+121
 
 000080-40-0
 000077-90-7
@@ -7881,7 +8422,7 @@ Pigment Brown 23
 Pigment Green 7
 Pigment Green 37
 
-114
+122
 
 2
 n. Cas
@@ -7975,7 +8516,7 @@ Pigment Red 146
 Pigment Red 149
 Pigment Red 166
 
-115
+123
 
 2
 n. Cas
@@ -8069,7 +8610,7 @@ Pigment Yellow 53
 Pigment Yellow 62
 Pigment Yellow 93
 
-116
+124
 
 2
 n. Cas
@@ -8129,7 +8670,7 @@ Pigment Yellow 139
 Pigment Yellow 155
 Pigment Yellow 180
 
-117
+125
 
 2
 n. Cas
@@ -8202,7 +8743,7 @@ Direct Blue 86
 Direct Blue 199
 Direct Blue 218
 
-118
+126
 
 2
 n. Cas
@@ -8261,7 +8802,7 @@ Valore limite di migrazione
 027425-55-4
 003844-45-9
 
-119
+127
 
 27885
 27905
@@ -8388,7 +8929,7 @@ Reactive Yellow 3
 Solvent Black 3
 Solvent Black 27
 
-120
+128
 
 2
 n. Cas
@@ -8479,7 +9020,7 @@ Solvent Orange 6
 Solvent Orange 11
 Solvent Orange 25
 
-121
+129
 
 2
 n. Cas
@@ -8558,7 +9099,7 @@ Solvent Red 122
 Solvent Red 124
 Solvent Red 125
 
-122
+130
 
 2
 n. Cas
@@ -8588,7 +9129,7 @@ Valore limite di migrazione
 
 817.023.21
 
-123
+131
 
 061969-48-0
 061725-84-6
@@ -8721,7 +9262,7 @@ Pigment Orange 46
 Pigment Orange 62
 Pigment Red 22
 
-124
+132
 
 2
 n. Cas
@@ -8808,7 +9349,7 @@ Pigment Red 211
 Pigment Red 254
 Pigment Red 266
 
-125
+133
 
 2
 n. Cas
@@ -8903,7 +9444,7 @@ Pigment Yellow 74
 Pigment Yellow 81
 Pigment Yellow 83
 
-126
+134
 
 2
 n. Cas
@@ -8971,7 +9512,7 @@ Pigment Yellow 185
 Pigment Yellow 188
 Pigment Yellow 194
 
-127
+135
 
 2
 n. Cas
@@ -9004,6 +9545,6 @@ Valore limite di migrazione
 
 817.023.21
 
-128
+136
 
 Derrate alimentari e oggetti d’uso
