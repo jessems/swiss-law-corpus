@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27202/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -585,8 +585,7 @@ Einsprecher mitgeteilt werden müssen, erlässt der Prüfungsausschuss
 innerhalb von zwanzig Tagen, nachdem er die beteiligten Examinatorinnen
 und Examinatoren und Expertinnen und Experten angehört hat, einen
 neuen Entscheid.
-3 Gegen die Verweigerung eines Ausweises oder den Ausschluss von den
-Prüfungen können nur Willkür oder die Verletzung von Organisationsoder Verfahrensvorschriften geltend gemacht werden.
+3…
 Art. 42
 b) Beschwerde
 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert 10

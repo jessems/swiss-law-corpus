@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27202/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/27203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -386,12 +386,10 @@ l’examen se répartit entre chacune d’elles dans une proportion analogue à
 leur part d’enseignement.
 Art. 26
 b) Nature des sujets
-Les épreuves écrites comprennent, pour toutes les disciplines, des
+1 Les épreuves écrites comprennent, pour toutes les disciplines, des
 questions ou des problèmes adaptés aux plans d’études. Il est tenu compte
 du caractère interdisciplinaire de certaines branches.
 2 Les deux niveaux de mathématiques font l’objet d’un examen différencié.
-1
-
 Art. 27
 c) Choix des sujets
 1 Les sujets et les questions des épreuves écrites sont choisis par les
@@ -541,9 +539,8 @@ du jury, dans un délai de cinq jours dès la communication des résultats.
 doit être avisé-e, le bureau des examens rend sa nouvelle décision dans un
 délai de vingt jours, après avoir consulté les examinateurs ou
 examinatrices et les experts ou expertes concernés.
-3 Seuls l’arbitraire et la violation de règles d’organisation ou de procédure
-peuvent être invoqués à l’encontre de la décision de refus du certificat et
-d’exclusion de la session.
+3…
+
 12
 
 Examens de baccalauréat – R
