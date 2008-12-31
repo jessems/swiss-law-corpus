@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66779/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/66781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -60,8 +60,7 @@ Art. 43
 Funktionsstufen
 
 Die Stellen werden auf Grund des Funktionswertes gemäss Anhang B zwölf
-Funktionsstufen zugeordnet. Für die Lehrkräfte der kantonalen Schulen
-stehen die Funktionsstufen 13 und 14 zur Verfügung.
+Funktionsstufen zugeordnet.4
 
 II. Leistungslohn
 A. Arbeitsmarkt und Leistungslohnbänder
@@ -89,10 +88,8 @@ das heisst dem Grundeinkommen der Angestellten einer Funktionsstufe,
 unabhängig von Leistung und Erfahrung.
 2
 Das Maximum eines Lohnbandes entspricht zusätzlichen 60 Prozent des
-Funktionslohnes. Bis zur Einführung des Personalgesprächs mit Leistungsbeurteilung bei den kantonalen Lehrkräften entspricht das Maximum der
-Lohnbänder 13 und 14 zusätzlichen 51 statt 60 Prozent.4
+Funktionslohnes.5
 3
-
 Das Leistungslohnband zwischen Minimum und Maximum bildet den
 Rahmen für die individuelle leistungsgerechte Lohnentwicklung.
 4
@@ -124,7 +121,7 @@ ausgedrückt werden. «A» entspricht der höchsten Bewertung.
 c. Bewertung «D»: Die Gesamtbeurteilung fällt genügend aus; die
 Gesamtbeurteilungen entsprechen aber noch nicht oder nicht mehr der
 SOLL-Erwartung gemäss Gesamtbeurteilung «C»: Die Gesamtleistung
-muss verbessert werden.5
+muss verbessert werden.6
 d. Bewertung «E»: Die Gesamtbeurteilung fällt ungenügend aus. Im
 Personalgespräch sind besondere Massnahmen zur Lösung des
 Problems zu vereinbaren. Massnahmen, wie Lohnkürzungen oder die
@@ -140,23 +137,21 @@ Art. 9
 Berechnung der persönlichen Lohnentwicklung
 
 1
-
 Die persönliche Lohnentwicklung ist von zwei Variablen abhängig: Von der
 Position im Vergleich zur Lohnleitlinie und von der Gesamtbeurteilung.
 2
-
 Die persönliche Lohnentwicklung wird mittels einer Lohnentwicklungsmatrix
 gemäss Anhang C berechnet. In den Feldern der Matrix werden vom
 Regierungsrat den Ausprägungskombinationen der zwei unabhängigen
 Variablen (Position und Gesamtbeurteilung) Indexzahlen zugeordnet. Die
 Indexzahl 100 entspricht dabei dem Prozentsatz, den der Regierungsrat
+aufgrund des Voranschlags für leistungsbezogene Lohnanpassungen zur
+Verfügung stellt.
 
 AB über die Stellenbewertung und Entlöhnung
 
 141.111
 
-aufgrund des Voranschlags für leistungsbezogene Lohnanpassungen zur
-Verfügung stellt.
 3
 
 Für Angestellte, deren Lohn auf Grund einer aufsteigenden Lohnleitlinie zu
@@ -166,18 +161,17 @@ bemisst sich einerseits an der Lohnentwicklungsmatrix, anderseits am
 Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für die
 individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist.
 Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
-eingestellt werden. Der Regierungsrat legt fest, wie stark der Berechnungsfaktor gewichtet wird.6
+eingestellt werden. Der Regierungsrat legt fest, wie stark der Berechnungsfaktor gewichtet wird.7
 Art. 10
 
 Berechnung der Löhne für das Folgejahr
 
 1
-
 Die Lohnvorschläge werden auf Grund der Bandposition und
 Gesamtbeurteilung mittels Lohnentwicklungsmatrix (Anhang C) sowie des
 Berechnungsfaktors (Anhang D) im Rahmen der für die persönliche
 Lohnentwicklung zur Verfügung stehenden Mittel für das folgende Jahr
-berechnet.7
+berechnet.8
 2
 
 Die Berechnung erfolgt in zwei Schritten:
@@ -186,15 +180,15 @@ Gesamtbeurteilung gemäss Lohnentwicklungsmatrix sowie auf Grund
 des Berechnungsfaktors, wobei die Lohnerhöhung, welche von den für
 die individuelle Lohnentwicklung bewilligten Mitteln und der Indexzahl der
 Lohnentwicklungsmatrix abhängt, sich auf der Basis des Funktionslohnes
-errechnet;8
+errechnet;9
 b. entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
 gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem Verhältnis
 zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
 gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne werden
-auf zehn Franken gerundet.9
+auf zehn Franken gerundet.10
 Art. 11
 
-Abschliessende Lohnanpassungen durch die Vorgesetzten
+Lohnanpassungen durch die Vorgesetzten11
 
 1
 
@@ -203,7 +197,6 @@ schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen, sind
 dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme
 gebunden.
 2
-
 Die Lohnliste wird von den direkten und indirekten Vorgesetzten
 unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
 
@@ -218,24 +211,23 @@ Prämien werden in Prozenten des Lohnes oder als Einzelbeträge
 ausgerichtet. Die Höhe bestimmt sich nach der Bedeutung der erbrachten
 Leistungen.
 2
-
 Prämien gehören nicht zum massgebenden Lohn für die Berechnung der
 Lohnvorschläge für das folgende Jahr und für die Berechnung des
 13. Monatslohnes.
 
-AB über die Stellenbewertung und Entlöhnung
-
 Art. 13
-
-141.111
+1
 
 Leistungsprämien für besondere persönliche Leistungen
-
-1
 
 Persönliche Leistungsprämien sind für einmalige und ausserordentliche
 Leistungen gedacht und werden aufgrund der Gesamtbeurteilung gewährt.
 Die Vorgesetzten berücksichtigen bei den Leistungsprämien insbesondere
+
+AB über die Stellenbewertung und Entlöhnung
+
+141.111
+
 den erfolgreichen Abschluss bedeutender Projektaufgaben oder hervorragende Leistungen in besonderen Teilgebieten zur Erreichung wichtiger
 Ziele.
 2
@@ -248,16 +240,15 @@ Art. 14
 Leistungsprämien für besondere Gruppenleistungen
 
 1
-
 Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
 nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
 aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft
 mit einer Gruppenleistungsprämie gewürdigt werden.
 2
+
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
 Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung entscheidet
 der Departementsvorsteher oder die Departementsvorsteherin.
-
 Art. 15
 
 Anerkennungsprämien
@@ -277,7 +268,6 @@ Art. 16
 Personalbedarf
 
 1
-
 Die führungsverantwortlichen Vorgesetzten beantragen aufgrund der im
 Rahmen des Amtsauftrages und der Jahresziele zu erbringenden
 Leistungen den Personalbedarf, d.h. die im Stellenplan mit dem Voranschlag
@@ -294,7 +284,7 @@ Inkrafttreten
 
 1
 
-Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes10
+Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes12
 tritt auf den 1. Juli 1998 in Kraft.
 
 2
@@ -443,16 +433,17 @@ L Arbeitsbedingungen
 4: Dauernd Beeinträchtigung, manchmal
 Extrembedingungen
 
-Anhang B:11
+Anhang B:13
 Funktionsstufen und Lohnleitlinien
 Funktionsstufe
 
 Funktionswert
 
-Lohnerhöhungen
-Start- LohnLohn1. - 5. 6. - 10. 11. - 15. 16. - 20.
-jahr minimum
-maximum
+LohnLohnerhöhungen
+LohnStartminimum 1. - 5. 6. - 10. 11. - 15. 16. - 20. maximum
+jahr
+Fr.
+Fr.
 Jahr
 Jahr
 Jahr
@@ -464,7 +455,7 @@ Jahr
 
 19
 
-3 340
+3 470.–
 
 2,5%
 
@@ -474,7 +465,7 @@ Jahr
 
 1,5%
 
-5 344
+5 552.–
 
 2
 
@@ -482,7 +473,7 @@ Jahr
 
 19
 
-3 670
+3 820.–
 
 2,5%
 
@@ -492,7 +483,7 @@ Jahr
 
 1,5%
 
-5 872
+6 112.–
 
 3
 
@@ -500,7 +491,7 @@ Jahr
 
 20
 
-4 040
+4 200.–
 
 3,0%
 
@@ -510,7 +501,7 @@ Jahr
 
 1,0%
 
-6 464
+6 720.–
 
 4
 
@@ -518,7 +509,7 @@ Jahr
 
 22
 
-4 440
+4 620.–
 
 3,0%
 
@@ -528,7 +519,7 @@ Jahr
 
 1,0%
 
-7 104
+7 392.–
 
 5
 
@@ -536,7 +527,7 @@ Jahr
 
 22
 
-5 020
+5 170.–
 
 3,0%
 
@@ -546,7 +537,7 @@ Jahr
 
 1,0%
 
-8 032
+8 272.–
 
 6
 
@@ -554,7 +545,7 @@ Jahr
 
 25
 
-5 620
+5 770.–
 
 3,5%
 
@@ -564,7 +555,7 @@ Jahr
 
 0,5%
 
-8 992
+9 232.–
 
 7
 
@@ -572,7 +563,7 @@ Jahr
 
 25
 
-6 240
+6 430.–
 
 3,5%
 
@@ -582,7 +573,7 @@ Jahr
 
 0,5%
 
-9 984
+10 288.–
 
 8
 
@@ -590,7 +581,7 @@ Jahr
 
 25
 
-6 870
+7 080.–
 
 3,5%
 
@@ -600,7 +591,7 @@ Jahr
 
 0,5%
 
-10 992
+11 328.–
 
 9
 
@@ -608,7 +599,7 @@ Jahr
 
 28
 
-7 490
+7 710.–
 
 4,0%
 
@@ -618,7 +609,7 @@ Jahr
 
 0,0%
 
-11 984
+12 336.–
 
 10
 
@@ -626,7 +617,7 @@ Jahr
 
 28
 
-8 080
+8 400.–
 
 4,0%
 
@@ -636,7 +627,7 @@ Jahr
 
 0,0%
 
-12 928
+13 440.–
 
 11
 
@@ -644,7 +635,7 @@ Jahr
 
 28
 
-8 650
+9 000.–
 
 4,0%
 
@@ -654,7 +645,7 @@ Jahr
 
 0,0%
 
-13 840
+14 400.–
 
 12
 
@@ -662,7 +653,7 @@ Jahr
 
 28
 
-9 520
+9 900.–
 
 4,0%
 
@@ -672,59 +663,9 @@ Jahr
 
 0,0%
 
-15 232
+15 840.–
 
-Funktionsstufen für Lehrkräfte der kantonalen Schulen
-Funktionsstufe
-
-Funktionswert
-
-Lohnerhöhungen
-Start- LohnLohn1. - 5. 6. - 10. 11. - 15. 16. - 20.
-jahr minimum
-maximum
-Jahr
-Jahr
-Jahr
-Jahr
-
-13
-
-32 – 33
-
-25
-
-6 870
-
-3,5%
-
-2,5%
-
-1,5%
-
-0,5%
-
-10 374
-
-14
-
-34 – 35
-
-28
-
-7 210
-
-3,5%
-
-2,5%
-
-1,5%
-
-0,5%
-
-10 887
-
-Anhang C:12
+Anhang C:14
 Beispiel Lohnentwicklungsmatrix
 Gesamtbeurteilung
 
@@ -804,7 +745,7 @@ AB über die Stellenbewertung und Entlöhnung
 
 141.111
 
-Anhang D:13
+Anhang D:15
 Berechnungsfaktor bei aufsteigenden Lohnleitlinien
 Berechnungsbeispiel für den Berechnungsfaktor (0 – 100 %)
 Annahmen:
@@ -878,17 +819,36 @@ LB XXV, 94; geändert durch Nachtrag vom 2. November 1999, in Kraft seit 1. Janu
 1. Januar 2003 (ABl 2003, 334), Nachtrag vom 7. September 2004, in Kraft seit
 1. Januar 2005 (ABl 2004, 1125), Nachtrag vom 31. August 2005, in Kraft seit
 1. Januar 2006 (ABl 2005, 1091), Nachtrag vom 5. September 2006, in Kraft seit
-1. Januar 2007 (ABl 2006, 1319), und Nachtrag vom 11. September 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1540)
+1. Januar 2007 (ABl 2006, 1319), Nachtrag vom 11. September 2007, in Kraft seit
+1. Januar 2008 (ABl 2007, 1540), die Ausführungsbestimmungen über Anpassungen
+im Lohnsystem des Staatspersonals und der Lehrpersonen vom 9. September 2008, in
+Kraft seit 1. Januar 2009 (ABl 2008, 1503), und die Ausführungsbestimmungen über
+die Anpassung des Verordnungsrechts des Regierungsrats zur Umsetzung der
+Rechtsweggarantie sowie der Bundesrechtspflege vom 25. November 2008, in Kraft
+seit 1. Januar 2009 (ABl 2008, 1996)
 GDB 141.11
 Fassung gemäss Nachtrag vom 18. März 2003
-Geändert durch Nachtrag vom 10. Dezember 2002
+Satz 2 aufgehoben durch AB über Anpassungen im Lohnsystem des Staatspersonals
+und der Lehrpersonen vom 9. September 2008 (Ziff. I)
+Satz 2 aufgehoben durch AB über Anpassungen im Lohnsystem des Staatspersonals
+und der Lehrpersonen vom 9. September 2008 (Ziff. I)
 Geändert durch Nachtrag vom 2. November 1999
 Eingefügt durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 2. November 1999
+Geändert durch die AB zur Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (Ziff. I. 2.)
 GDB 130.1
-Fassung von Anhang B gemäss Nachtrag vom 11. September 2007
+Fassung von Anhang B gemäss AB über Anpassungen im Lohnsystem des
+Staatspersonals und der Lehrpersonen vom 9. September 2008
+
+AB über die Stellenbewertung und Entlöhnung
+
+14
+15
+
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
 Fassung von Anhang D gemäss Nachtrag vom 7. September 2004
+
+141.111
