@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23671/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -51,6 +51,7 @@ Geltendmachung des Anspruchs auf eine Ergänzungsleistung
 ist der Bezüger einer AHV- oder IV-Rente sowie einer
 Hilflosenentschädigung, sein gesetzlicher Vertreter, sein Ehegatte oder
 eingetragener Partner, seine Verwandten in direkter auf- oder absteigender
+
 1
 
 Ergänzungsleistungen zur AHV/IV – V
@@ -90,23 +91,36 @@ er Kenntnis erhält;
 c) jeden Wohnsitzwechsel unter Angabe des neuen Wohnsitzes,
 gegebenenfalls der Krankenanstalt oder des sonstigen Aufenthaltsortes.
 Art. 3
+
 Entscheid der AHV-Kasse
-Die AHV-Kasse prüft das Gesuch und erlässt einen Entscheid. Dieser ist in
-einer schriftlichen, mit einer Rechtsmittelbelehrung versehenen Verfügung
-zu eröffnen:
+
+1 Die AHV-Kasse prüft das Gesuch und erlässt einen Entscheid. Dieser ist
+
+in einer schriftlichen, mit einer Rechtsmittelbelehrung versehenen
+Verfügung zu eröffnen:
 a) dem Gesuchsteller oder seinem gesetzlichen Vertreter;
 b) der Drittperson oder der Behörde, die das Gesuch gestellt hat oder der
 die Leistung ausbezahlt wird;
+
 2
 
 Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
-c) dem Gemeinderat oder der Amtsstelle, die das Gesuch bestätigt hat.
+c) dem Gemeinderat oder der Amtsstelle, die das Gesuch bestätigt hat;
+d) der Leitung des Heims, in dem sich die anspruchsberechtigte Person
+aufhält, ohne das Berechnungsblatt.
+2 Das Heim nach Absatz 1 Bst. d trifft die nötigen Vorkehrungen, damit
+die Verfügungen nur zu internen Zwecken und durch einen beschränkten
+Kreis von Mitarbeitern, die dem Amtsgeheimnis unterstellt sind, verwendet
+werden. Es informiert die Heimbewohner bei ihrem Eintritt über die
+Übermittlung der Entscheide durch die Ausgleichskasse.
+3 Auf begründetes schriftliches Gesuch hin kann das Heim in das
+Berechnungsblatt Einsicht nehmen.
 Art. 4
 Auszahlung
-1 In der Regel wird die Ergänzungsleistung dem Anspruchberechtigten
+In der Regel wird die Ergänzungsleistung dem Anspruchberechtigten
 oder seinem gesetzlichen Vertreter monatlich durch die Post ausbezahlt.
 2 Wird die AHV- oder IV-Rente eines Leistungsansprechers durch die
 AHV-Kasse ausgerichtet, so wird die Ergänzungsleistung in der Regel
@@ -115,19 +129,35 @@ gemeinsam mit dieser Rente in einer einzigen Anweisung ausbezahlt.
 Hinterlassenenversicherung betreffend die Auszahlung und zweckmässige
 Verwendung der Renten sind sinngemäss auf die Ergänzungsleistungen
 anwendbar.
+1
+
 Art. 5
-Krankheitskosten
+Krankheits- und Behinderungskosten
 Für die Anrechnung der Kosten für Arzt, Zahnarzt, Arzneien,
 Krankenpflege sowie für Hilfsmittel wird grundsätzlich auf das Datum der
 Rechnungsstellung abgestellt. Vorbehalten bleiben die Fälle, wo der
 Anspruch auf die Ergänzungsleistung im Verlaufe des Jahres entsteht bzw.
 dahinfällt, sowie der Wohnsitzwechsel zwischen Kantonen mit
 verschiedenen Systemen.
-2 Die AHV-Kasse regelt die Zahlungsbedingungen.
+2 Die Artikel 3–18 der Bundesverordnung vom 29. Dezember 1997 über
+die Vergütung von Krankheits- und Behinderungskosten bei den
+Ergänzungsleistungen (ELKV) in ihrer am 31. Dezember 2007 geltenden
+Fassung sind anwendbar.
+3 Die ausgewiesenen Transportkosten in Verbindung mit dem Besuch einer
+anerkannten Tagesstätte nach der Liste der Pflegeheime des Kantons
+Freiburg werden vergütet. Für die Berechnungsmodalitäten und die
+Anspruchsvoraussetzungen gilt die ELKV sinngemäss.
+4 Die AHV-Kasse regelt die Zahlungsmodalitäten.
 1
+
+3
+
+Ergänzungsleistungen zur AHV/IV – V
 
 Art. 5bis
 ...
+
+841.3.11
 
 Mietzinsabzug
 
@@ -137,36 +167,26 @@ Gesetzes wird der Betrag, welcher Heiminsassen für ihre persönlichen
 Auslagen zu überlassen ist, auf 320 Franken im Monat pro Person
 festgesetzt.
 Art. 5quater Kosten für den Heimaufenthalt
-Die Tagestaxen werden bis zu den folgenden Höchstbeträgen
+1 Die Tagestaxen werden bis zu den folgenden Höchstbeträgen
 berücksichtigt:
-
-1
-
 Fr.
 
 a) Pflegeheime für Betagte
+160.–
 b) Sonderheime für Behinderte
 oder Schwererziehbare
-
-160.–
 140.–
-3
-
-Ergänzungsleistungen zur AHV/IV – V
-
-841.3.11
-
 c) Andere Heime
-106.–
+108.–
 2 Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden
 Kriterien:
 a) In anerkannten Pflegeheimen nach Artikel 5 PflHG sind
 Pensionskosten bis zu den folgenden Referenz-Tagestaxen zulässig:
-– 95 Franken für nicht pflegebedürftige Personen und Personen auf
+– 97 Franken für nicht pflegebedürftige Personen und Personen auf
 Pflegebedarfsstufe A;
-– 96 Franken für Personen auf Pflegebedarfsstufe B;
-– 97 Franken für Personen auf Pflegebedarfsstufe C;
-– 98 Franken für Personen auf Pflegebedarfsstufe D.
+– 98 Franken für Personen auf Pflegebedarfsstufe B;
+– 99 Franken für Personen auf Pflegebedarfsstufe C;
+– 100 Franken für Personen auf Pflegebedarfsstufe D.
 Die Betreuungskosten werden bis zu dem Betrag berücksichtigt, der
 nach den Kriterien in Artikel 22 PflHG festgesetzt wird.
 b) Für Heime, die dem Gesetz vom 20. Mai 1986 für Hilfe an
@@ -177,6 +197,13 @@ c) In Heimen nach Absatz 1 Bst. c können die verrechneten Pflegekosten
 für Personen, die eine Hilflosenrente der Alters-, der Invaliden- oder
 der Unfallversicherung beziehen, über die festgesetzte Grenze hinaus
 bis zum Betrag dieser Entschädigung berücksichtigt werden.
+
+4
+
+Ergänzungsleistungen zur AHV/IV – V
+
+841.3.11
+
 Art. 5quinquies Angerechneter Vermögensanteil
 Bei Altersrentnern, die in einem Heim oder einer Heilanstalt leben, wird
 das Nettovermögen, das den nicht anrechenbaren Betrag übersteigt, zu
@@ -191,13 +218,6 @@ Kenntnis hatte oder bei Aufwendung der nötigen Sorgfalt hätte haben
 können, ein unvollständiges oder unrichtiges Gesuch bescheinigt oder die
 in Artikel 2 Abs. 2 dieser Verordnung erwähnten Änderungen nicht innert
 nützlicher Frist gemeldet hat.
-
-4
-
-Ergänzungsleistungen zur AHV/IV – V
-
-841.3.11
-
 Art. 7
 Weisungen an die Gemeindeorgane
 Die AHV-Kasse kann Ausführungsvorschriften administrativer Natur
@@ -225,19 +245,6 @@ jedes der drei ersten Trimester des Jahres vorschussweise einen Betrag, der
 einem Viertel ihres Anteils für das Vorjahr entspricht.
 3 Der Saldo ist innert drei Monaten nach Vorlegung der Jahresrechnung zu
 entrichten.
-4 Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren
-ein.
-Art. 10
-Übergangsbestimmungen
-Für die bis zum 30. Juni 1971 eingereichten Gesuche beginnt der Anspruch
-auf die Ergänzungsleistung am 1. Januar 1971, vorausgesetzt, dass die
-anderen gesetzlichen Bedingungen erfüllt sind.
-
-Art. 11
-Angesichts der allgemeinen Erhöhung der Ergänzungsleistungen werden
-die in Artikel 9 Abs. 2 dieses Beschlusses vorgesehenen Quartalvorschüsse
-der Gemeinden für 1971 auf Grund eines Viertels der um 75 % erhöhten
-Beteiligung für 1970 berechnet.
 
 5
 
@@ -245,6 +252,20 @@ Ergänzungsleistungen zur AHV/IV – V
 
 841.3.11
 
+4
+
+Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren
+ein.
+Art. 10
+Übergangsbestimmungen
+Für die bis zum 30. Juni 1971 eingereichten Gesuche beginnt der Anspruch
+auf die Ergänzungsleistung am 1. Januar 1971, vorausgesetzt, dass die
+anderen gesetzlichen Bedingungen erfüllt sind.
+Art. 11
+Angesichts der allgemeinen Erhöhung der Ergänzungsleistungen werden
+die in Artikel 9 Abs. 2 dieses Beschlusses vorgesehenen Quartalvorschüsse
+der Gemeinden für 1971 auf Grund eines Viertels der um 75 % erhöhten
+Beteiligung für 1970 berechnet.
 Art. 12
 Inkrafttreten
 Dieser Beschluss tritt am 1. Januar 1971 in Kraft. Er setzt denjenigen vom
