@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "353.111"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/1559/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/1561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/601"
 format: "pdf"
 ---
@@ -58,13 +58,6 @@ d)
 e)
 f)
 
-Regierungsrat
-
-Kantonsapotheke
-r und Apothekenvisitatoren
-
-Staatsanwaltschaft
-
 theker, Mäkler, Agenten, Spitäler und wissenschaftliche Institute
 (Art. 4 und 14 BG; Art. 5–18, 43, 48 und 48bis BetmV),
 die Entgegennahme von Meldungen über Änderungen der für die
@@ -75,9 +68,12 @@ die Entgegennahme der Meldungen über Fälle von Betäubungsmittelsucht oder -mi
 Massnahmen (Art. 15 BG und § 11 dieser Verordnung).
 
 § 2 1)
-Gegen Verfügungen des Departements Gesundheit und Soziales kann
-innert 20 Tagen, von der Zustellung an gerechnet, an den Regierungsrat
-Beschwerde geführt werden.
+
+Kantonsapotheke
+r und Apothekenvisitatoren
+
+Staatsanwaltschaft
+
 § 3
 Dem Kantonsapotheker liegen ob:
 a) Die Durchführung der Kontrollen (Art. 16–18 BG, Art. 50–55
@@ -94,12 +90,26 @@ beauftragen.
 Die Strafverfolgung und der Verkehr mit der Bundesanwaltschaft sind
 Sache der Staatsanwaltschaft (Art. 28 und 29 BG).
 
-1) Fassung
+II. Berechtigung zum Verkehr mit Betäubungsmitteln
 
-gemäss Ziff. 45 der Verordnung 1 über die Umsetzung der
+Fabrikanten,
+Händler, Handel
+treibende
+Apotheker,
+Mäkler, Agenten
+
+§ 5
+Die vom Departement Gesundheit und Soziales erteilte Bewilligung
+berechtigt nach Massgabe der kantonalen und der Bundesvorschriften 3):
+
+1) Aufgehoben durch Ziff. 18. der Verordnung über die Anpassung der kantonalen
+
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in
+Kraft seit 1. Januar 2009 (AGS 2008 S. 459).
+2) Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220).
+3) Fassung gemäss Ziff. 45 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 396).
-2) Aufgehoben durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220).
 
 2
 
@@ -107,31 +117,26 @@ V Betäubungsmittel
 
 353.111
 
-II. Berechtigung zum Verkehr mit Betäubungsmitteln
-§ 5
-Die vom Departement Gesundheit und Soziales erteilte Bewilligung Fabrikanten,
-Händler, Handel
-berechtigt nach Massgabe der kantonalen und der Bundesvorschriften 1):
-treibende
-a) Fabrikations- und Handelsfirmen zur Herstellung und Verarbeitung Apotheker,
-Mäkler, Agenten
+a)
+
+Fabrikations- und Handelsfirmen zur Herstellung und Verarbeitung
 sowie zum Handel mit Betäubungsmitteln,
 b) Mäkler und Agenten zur Vermittlung von Offerten und Mustern der
-in Art. 2 Abs. 1 lit. a BG 2) genannten Stoffe,
+in Art. 2 Abs. 1 lit. a BG 1) genannten Stoffe,
 c) Apotheker zur gewerbsmässigen Lieferung von Betäubungsmitteln
 an andere Apotheken,
-d) 3) Firmen und Personen zum Anbau von alkaloidhaltigen Pflanzen oder
+d) 2) Firmen und Personen zum Anbau von alkaloidhaltigen Pflanzen oder
 Hanfkraut zwecks Gewinnung von Betäubungsmitteln.
 § 6
 1
 Spitäler und wissenschaftliche Institute sind auf Grund der vom Depar- Spitäler und
 tement Gesundheit und Soziales erteilten Bewilligung befugt, Betäu- Institute
 bungsmittel nach Massgabe der kantonalen und Bundesvorschriften zu
-beziehen, zu lagern und zu verwenden. 4)
+beziehen, zu lagern und zu verwenden. 3)
 2
 Wissenschaftliche Institute können auf Grund dieser Bewilligung auch
 ermächtigt werden, nach Massgabe ihres Eigenbedarfs alkaloidhaltige
-Pflanzen oder Hanfkraut zum Zwecke der Gewinnung von Betäubungsmitteln anzubauen. 5)
+Pflanzen oder Hanfkraut zum Zwecke der Gewinnung von Betäubungsmitteln anzubauen. 4)
 § 7
 Die zur selbstständigen und vertretungsweisen Berufsausübung zugelas- Ärzte und
 senen Ärzte und Tierärzte bzw. Kandidaten sind, nach Massgabe des Tierärzte,
@@ -139,21 +144,25 @@ Zahnärzte
 Bedarfs der vorschriftsgemässen Berufsausübung, ohne besondere Bewilligung befugt, Betäubungsmittel unter Beachtung der kantonalen und der
 Bundesvorschriften zu verordnen, zu beziehen, zu lagern, zu verwenden
 und abzugeben.
+2
+Das gleiche gilt für selbstständige oder stellvertretende Zahnärzte bzw.
+Kandidaten, ausgenommen die Befugnis zur Verordnung von Betäubungsmitteln.
+3
+Das Departement Gesundheit und Soziales kann nach Anhören des
+Bundesamtes für Gesundheitswesen nicht eidgenössisch diplomierten
+Ärzten, Zahnärzten, Apothekern und Tierärzten, denen aber die selbständige Berufsausübung gemäss § 17 Abs. 3 des Gesundheitsgesetzes (GesG)
 1
 
-1) Fassung
+1) Der genannten Bestimmung entspricht heute Art. 1 Abs. 2 lit. a BG.
+2) Eingefügt durch Verordnung vom 28. Januar 1971, in Kraft seit 1. Mai 1971
 
+(AGS Bd. 7 S. 629).
 gemäss Ziff. 45 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 396).
-2) Der genannten Bestimmung entspricht heute Art. 1 Abs. 2 lit. a BG.
-3) Eingefügt durch Verordnung vom 28. Januar 1971, in Kraft seit 1. Mai 1971
+4) Eingefügt durch Verordnung vom 28. Januar 1971, in Kraft seit 1. Mai 1971
 (AGS Bd. 7 S. 629).
-4) Fassung gemäss Ziff. 45 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 396).
-5) Eingefügt durch Verordnung vom 28. Januar 1971, in Kraft seit 1. Mai 1971
-(AGS Bd. 7 S. 629).
+3) Fassung
 
 3
 
@@ -161,16 +170,9 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 V Betäubungsmittel
 
-Das gleiche gilt für selbstständige oder stellvertretende Zahnärzte bzw.
-Kandidaten, ausgenommen die Befugnis zur Verordnung von Betäubungsmitteln.
-3
-Das Departement Gesundheit und Soziales kann nach Anhören des
-Bundesamtes für Gesundheitswesen nicht eidgenössisch diplomierten
-Ärzten, Zahnärzten, Apothekern und Tierärzten, denen aber die selbständige Berufsausübung gemäss § 17 Abs. 3 des Gesundheitsgesetzes (GesG)
 vom 10. November 1987 1) bewilligt worden ist, das Beziehen, Lagern,
 Verwenden und Abgeben von Betäubungsmitteln entsprechend dem
 Bedarf der vorschriftsgemässen Berufsausübung gestatten. 2)
-2
 
 Grenzärzte und
 Grenztierärzte
