@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20081212-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.511
 
 (OMG)
-du 25 février 1998 (Etat le 12 décembre 2008)
+du 25 février 1998 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le matériel de guerre (LFMG)1,
@@ -281,7 +281,7 @@ requièrent pas d’autorisation spécifique, quand ces biens sont destinés aux
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312). Nouvelle teneur selon le ch. II 2 de l'annexe 4 à l’O du 2 juillet 2008 sur
+(RO 2002 312). Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 2 juillet 2008 sur
 les armes, en vigueur depuis le 12 déc. 2008 ( RS 514.541).
 
 Matériel de guerre – O
@@ -421,9 +421,8 @@ d’aucune autorisation pour faire transiter par la Suisse le matériel de guerr
 Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la teneur
 du 16 mars 2001 [RO 2001 1009]. Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001,
 en vigueur depuis le 1er mars 2002 (RO 2002 312).
-Nouvelle expression selon le ch. II 2 de l'annexe 4 à l’O du 2 juillet 2008 sur les armes, en
-vigueur depuis le 12 déc. 2008 ( RS 514.541). Il a été tenu compte de cette modification
-dans tout le présent texte.
+Nouvelle expression selon le ch. II 2 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+en vigueur depuis le 12 déc. 2008 ( RS 514.541). Il a été tenu compte de cette modification dans tout le présent texte.
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
 RS 514.54
@@ -597,7 +596,7 @@ Procédure
 
 1 Le SECO se prononce sur les demandes d’octroi d’une autorisation initiale, après
 
-avoir consulté l’Office fédéral de la police.
+avoir consulté le Service d’analyse et de prévention (SAP).37
 2 Le SECO se prononce, en accord avec les services compétents du Département
 
 fédéral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant
@@ -612,15 +611,13 @@ b.
 
 l’Office fédéral de l’énergie (OFEN), si le secteur nucléaire est concerné.
 
-2bis Le SECO consulte l’Office central de l’Office fédéral de la police chargé de
+2bis Le SECO consulte le Département fédéral de la défense, de la protection de la
 
-lutter contre les transactions illégales de matériel de guerre et le DDPS, lorsque les
-procédures d’autorisation sont importantes. 37
+population et des sports lorsque les procédures d’autorisation sont importantes. 38
 3 Les services intéressés déterminent les demandes dont la portée sur le plan de la
 
 politique extérieure ou de la politique de sécurité est considérable aux termes de
-l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au
-Conseil fédéral.38
+
 33
 34
 35
@@ -639,10 +636,11 @@ Introduit par l’art. 50 ch. 3 de l’O du 21 sept. 1998 sur les armes, dans la
 [RO 1984 1195, 1997 814, 2001 509, 2003 253. RO 2005 1757 art. 17 let. a]. Voir
 actuellement l’O du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien
 (RS 748.111.1).
-Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 312).
+Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 5495). Nouvelle teneur selon
+le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6305).
 
 9
 
@@ -650,6 +648,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 
 Equipement
 
+l’art. 29, al. 2, LFMG, et qui doivent par conséquent être soumises pour décision au
+Conseil fédéral.39
 4 Si les services intéressés ne peuvent se mettre d’accord sur le traitement d’une
 
 demande aux termes des al. 2 ou 3, celle-ci est soumise pour décision au Conseil
@@ -658,7 +658,7 @@ fédéral.
 
 ressés peuvent renoncer à traiter les demandes en commun et autoriser le SECO à
 prendre seul la décision.
-Art. 1539
+Art. 1540
 
 Interdiction de céder les autorisations et durée de validité
 
@@ -672,7 +672,7 @@ elles peuvent être prolongées de six mois au plus.
 
 bles deux ans. Si elles ont été établies sur la base d’une autorisation initiale, elles
 deviennent caduques lorsque cette autorisation arrive à échéance.
-Art. 1640
+Art. 1641
 
 Placement sous régime douanier
 
@@ -694,6 +694,7 @@ registres doivent fournir les renseignements suivants:
 
 39
 40
+41
 
 10
 
@@ -709,6 +710,8 @@ c.
 
 les dates et les objets des transactions commerciales.
 
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 312).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
 Nouvelle teneur selon le ch. 10 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
@@ -748,14 +751,17 @@ Art. 19
 Contrôles
 
 1 Le SECO procède aux contrôles.
-2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes. 41
+2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes. 42
 
-Art. 2042
+Art. 2043
 
-Examen par l’Office fédéral de la police
+Examen par l’Office central chargé de lutter contre les transactions
+illégales de matériel de guerre
 
-L’Office central de l’Office fédéral de la police chargé de lutter contre les transactions illégales de matériel de guerre a notamment pour tâche de vérifier si les livraisons de matériel de guerre sont arrivées aux lieux de destination prévus et approuvés.
-Art. 2143
+L’Office central chargé de lutter contre les transactions illégales de matériel de
+guerre doit notamment vérifier si les livraisons de matériel de guerre sont arrivées
+aux lieux de destination prévus et approuvés.
+Art. 2144
 
 Mesures administratives
 
@@ -770,14 +776,14 @@ tions et les certificats d’importation, ni les prescriptions ou dispositions �
 vertu de la législation sur le matériel de guerre, peut se voir retirer par l’autorité
 habilitée à les délivrer les autorisations qui lui ont été accordées, ou refuser leur prolongation ou leur renouvellement, ou refuser pour un certain temps l’octroi d’autres
 autorisations ou certificats d’importation.
-41
 42
 43
+44
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
 (RO 2008 5495).
-Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 12 déc. 2008
-(RO 2008 5495).
+Nouvelle teneur selon le ch. 19 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 312).
 
@@ -796,7 +802,7 @@ Art. 22
 Emoluments
 (art. 31 LFMG)
 
-1 Les autorisations sont soumises aux émoluments suivants:44
+1 Les autorisations sont soumises aux émoluments suivants:45
 
 a.
 
@@ -811,19 +817,19 @@ c.
 pour les autorisations d’importation et d’exportation: 0,8 % de la valeur du
 bien, mais au minimum 50 francs et au maximum 5000 francs;
 
-d.45 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
+d.46 pour les autorisations de courtage, de commerce, les licences générales d’importation et de transit et les autorisations de conclure un contrat aux termes
 de l’art. 20 LFMG: 200 francs;
 e.
 
-...46;
+...47;
 
-f.47
+f.48
 
 pour les autorisations spécifiques de transit: 100 francs.
 
 2 Les émoluments perçus conformément à l’al. 1, let. a, b, d et f peuvent être aug-
 
-mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.48
+mentés au maximum de moitié lorsque l’octroi de l’autorisation engendre des dépenses extraordinaires.49
 3 Lorsque les autorisations d’importation ou d’exportation n’ont pas été utilisées, ou
 
 ne l’ont été qu’en partie, ou encore lorsque le matériel a été renvoyé, le trop-perçu
@@ -833,19 +839,19 @@ après l’octroi de l’autorisation.
 
 tion de matériel de guerre destiné à l’armée suisse, à l’administration fédérale des
 douanes, aux corps de police de Suisse et du Liechtenstein, à des organisations
-internationales ou à leurs bureaux en Suisse.49
+internationales ou à leurs bureaux en Suisse.50
 5 Aucun émolument n’est perçu pour les autorisations de transit:
 
-a. 50 d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font
+a. 51 d’armes à feu et de leurs munitions que des tireurs ou des chasseurs font
 transiter en rendant plausible le fait qu’elles serviront à des concours ou des
 entraînements de tir, à une formation ou à la chasse dans un Etat tiers;
-44
 45
 46
 47
 48
 49
 50
+51
 
 12
 
@@ -874,7 +880,7 @@ Etats tiers dans le cadre de procédures d’enquête policière ou judiciaire;
 
 c.
 
-... 51 52
+... 52 53
 
 6 Aucun émolument n’est perçu pour:
 
@@ -894,10 +900,10 @@ les contrôles prévus à l’art. 19;
 d.
 
 les services tels que des réponses à des demandes de renseignements, des
-visites d’entreprises et des séances d’information.53
+visites d’entreprises et des séances d’information.54
 
-7 L’ordonnance générale du 8 septembre 2004 sur les émoluments54 s’applique au
-demeurant.55
+7 L’ordonnance générale du 8 septembre 2004 sur les émoluments55 s’applique au
+demeurant.56
 
 Section 8
 
@@ -915,14 +921,14 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 janvier 197356 sur le matériel de guerre est abrogée
+L’ordonnance du 10 janvier 197357 sur le matériel de guerre est abrogée
 
-51
 52
 53
 54
 55
 56
+57
 
 Abrogée par le ch. I de l’O du 27 août 2008, avec effet au 12 déc. 2008 (RO 2008 5495).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -942,17 +948,17 @@ Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 
 Equipement
 
 Art. 25
-1 et 2 ...57
+1 et 2 ...58
 
-...58
+...59
 Art. 26
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1998.
 
-57
 58
+59
 
 14
 
@@ -967,7 +973,7 @@ Matériel de guerre – O
 
 Liste du matériel de guerre
 
-Annexe 159
+Annexe 160
 (art. 2)
 
 Note:
@@ -1058,7 +1064,7 @@ KM 18
 (Ne vise pas du matériel de guerre; ne figure que pour que la
 numérotation coïncide avec celle de la LM)
 
-59
+60
 
 Mise à jour selon le ch. I de l’O du 25 août 1999 (RO 1999 2454) et le ch. II de l’O du
 21 nov. 2001, en vigueur depuis le 1er mars 2002 (RO 2002 312).
@@ -1679,7 +1685,7 @@ coïncidence de la numérotation avec celle de la LM)
 
 Equipement
 
-Annexe 260
+Annexe 261
 (art. 6 et 7)
 
 Liste des pays pour lesquels, aux termes des art. 6 et 7
@@ -1698,7 +1704,7 @@ France
 Grande-Bretagne
 Grèce
 
-60
+61
 
 26
 
@@ -1722,30 +1728,30 @@ Mise à jour selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er 
 
 Matériel de guerre – O
 
-Annexe 361
+Annexe 362
 (art. 6a, al. 4)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-61
 62
 63
 64
 65
 66
+67
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen 62;
+Schengen 63;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs63;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs64;
 
 c.
 
@@ -1753,20 +1759,20 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège64;
+d’asile introduite en Suisse, en Islande ou en Norvège65;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne65;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne66;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen66.
+développement de l’acquis de Schengen67.
 
-Introduite par le ch. II 2 de l'annexe 4 à l’O du 2 juillet 2008 sur les armes, en vigueur
+Introduite par le ch. II 2 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes, en vigueur
 depuis le 12 déc. 2008 ( RS 514.541).
 RS 0.360.268.1
 RS 0.360.268.10
