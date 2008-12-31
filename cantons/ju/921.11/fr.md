@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.11"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/45403/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/45407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8465"
 format: "pdf"
 ---
@@ -107,9 +107,9 @@ doivent être maintenus dans leur étendue et dans leur diversité; la surface
 herbagère ne doit, en principe, pas être diminuée.
 3
 
-La création volontaire de nouvelles forêts est soumise à l'autorisation du
-Service des forêts, après consultation des instances concernées,
-notamment le Service de l'économie rurale.
+La création volontaire de nouvelles forêts est soumise à l'autorisation de
+l'Office de l'environnement19), après consultation des instances
+concernées, notamment le Service de l'économie rurale.
 Valorisation du
 bois indigène
 
@@ -152,21 +152,21 @@ L'autorisation de défrichement peut être subordonnée à d'autres
 conditions et charges.
 4
 
-Le Service des forêts requiert l'inscription d'une mention au Registre
-foncier relative à l'obligation de procéder à une compensation au sens de
-l'article 7, alinéas 1 à 3, de la loi fédérale sur les forêts.
+L'Office de l'environnement requiert l'inscription d'une mention au
+Registre foncier relative à l'obligation de procéder à une compensation au
+sens de l'article 7, alinéas 1 à 3, de la loi fédérale sur les forêts.
 c) Dépôt public,
 opposition
 
 Art. 8 1 Tout projet de défrichement et de reboisement compensatoire est
 publié dans le Journal officiel par le secrétariat communal, après contrôle
-du dossier de demande par le Service des forêts. Le dossier établi par le
-requérant, conformément aux directives du Département, est déposé
-publiquement auprès du secrétariat communal pendant 30 jours.
+du dossier de demande par l'Office de l'environnement19). Le dossier établi
+par le requérant, conformément aux directives du Département, est
+déposé publiquement auprès du secrétariat communal pendant 30 jours.
 2
 
 Des oppositions peuvent être déposées, dans ce même délai, auprès du
-secrétariat communal, à l'intention du Service des forêts.
+secrétariat communal, à l'intention de l'Office de l'environnement19).
 3
 
 L'article 19, alinéa 2, de la loi sur les constructions et l'aménagement du
@@ -178,9 +178,9 @@ former opposition. L'article 46 de la loi fédérale sur les forêts est réserv
 921.11
 4
 
-Avant de transmettre la demande de défrichement au Département, le
-Service des forêts tente de concilier les parties. Le résultat des pourparlers
-est consigné dans un procès-verbal.
+Avant de transmettre la demande de défrichement au Département,
+l'Office de l'environnement tente de concilier les parties. Le résultat des
+pourparlers est consigné dans un procès-verbal.
 d) Coordination
 des procédures
 
@@ -276,15 +276,15 @@ la nature
 forestière
 
 Art. 14 1 Quiconque prouve un intérêt digne d'être protégé peut demander
-au Service des forêts de constater si un bien-fonds est à considérer ou non
-comme forêt.
+à l'Office de l'environnement de constater si un bien-fonds est à considérer
+ou non comme forêt.
 2
 
 Lors de l'établissement et de la révision des plans de zones et des plans
 spéciaux au sens de la législation sur les constructions et l'aménagement
-du territoire, le Service des forêts procède à la constatation de la nature
-forestière là où les zones à bâtir confinent ou confineront à la forêt. Il
-consulte les instances concernées, notamment le Service de l'économie
+du territoire, l'Office de l'environnement procède à la constatation de la
+nature forestière là où les zones à bâtir confinent ou confineront à la forêt.
+Il consulte les instances concernées, notamment le Service de l'économie
 rurale. Il communique sa décision au Service de l'aménagement du
 territoire qui l'intègre dans la décision d'approbation des plans.
 3
@@ -305,10 +305,10 @@ construire
 a) Constructions
 forestières
 
-Art. 15 1 Le Service des forêts donne son préavis avant la délivrance de
-l'autorisation de construire nécessaire aux constructions et aux
-installations forestières (bâtiments forestiers, voies de desserte, ouvrages
-de protection, etc.).
+Art. 15 1 L'Office de l'environnement donne son préavis avant la
+délivrance de l'autorisation de construire nécessaire aux constructions et
+aux installations forestières (bâtiments forestiers, voies de desserte,
+ouvrages de protection, etc.).
 2
 
 Le Département édicte les directives nécessaires.
@@ -330,8 +330,8 @@ fédérale du 30 novembre 1992 sur les forêts (OFo)5) est réservé.
 
 Pour les petites constructions ou installations non forestières en forêt,
 une autorisation exceptionnelle au sens de l'article 24 de la loi fédérale sur
-l'aménagement du territoire ne peut être délivrée qu'en accord avec le
-Service des forêts.
+l'aménagement du territoire ne peut être délivrée qu'en accord avec l'Office
+de l'environnement.
 
 SECTION 4 : Accès aux forêts et circulation en forêt
 Accès aux
@@ -342,7 +342,7 @@ toutes les forêts sont accessibles aux piétons. La pose de clôtures et de
 barrières est interdite, sauf dans les cas prévus par la loi.
 2
 
-Le Service des forêts, après consultation de la commune et des
+L'Office de l'environnement, après consultation de la commune et des
 propriétaires, est compétent pour ordonner ou pour autoriser les mesures
 visant à empêcher l'accès aux zones forestières dont la conservation est
 menacée ou dans lesquelles un intérêt public rend nécessaires pareilles
@@ -354,10 +354,10 @@ Art. 18 1 Les activités de sport et de loisirs qui portent atteinte à la
 conservation des forêts sont interdites à l'intérieur des peuplements.
 2
 
-Le Service des forêts peut interdire ces activités sur les voies qui servent
-à l'exploitation et à l'entretien des forêts (routes, pistes de débardage,
-layons non stabilisés) lorsqu'elles peuvent y causer des dommages
-importants.
+L'Office de l'environnement peut interdire ces activités sur les voies qui
+servent à l'exploitation et à l'entretien des forêts (routes, pistes de
+débardage, layons non stabilisés) lorsqu'elles peuvent y causer des
+dommages importants.
 
 6
 
@@ -367,9 +367,9 @@ Manifestations
 en forêt
 
 Art. 19 1 Les manifestations importantes en forêt pouvant porter préjudice
-à la forêt, à la flore et à la faune sont soumises à une autorisation du
-Service des forêts. Les organisateurs des manifestations requièrent
-préalablement l'accord des propriétaires.
+à la forêt, à la flore et à la faune sont soumises à une autorisation de
+l'Office de l'environnement. Les organisateurs des manifestations
+requièrent préalablement l'accord des propriétaires.
 2
 
 Le Département édicte les directives nécessaires.
@@ -456,16 +456,17 @@ b) les constructions et les installations situées à proximité de la limite de
 pâturages boisés dont le boisement se situe à 30 mètres au moins.
 3
 
-Le Service des forêts peut autoriser des dérogations si la conservation, le
-traitement et l'exploitation de la forêt ne sont pas compromis et en tenant
-compte de la situation et de la hauteur prévisible du peuplement.
+L'Office de l'environnement peut autoriser des dérogations si la
+conservation, le traitement et l'exploitation de la forêt ne sont pas
+compromis et en tenant compte de la situation et de la hauteur prévisible
+du peuplement.
 4
 
 La distance par rapport à la forêt peut être agrandie ou diminuée pour un
 secteur déterminé par un alignement établi conformément à la législation
 sur les constructions et l'aménagement du territoire. Une réduction de la
-distance par rapport à la forêt ne peut être approuvée qu'avec l'accord du
-Service des forêts.
+distance par rapport à la forêt ne peut être approuvée qu'avec l'accord de
+l'Office de l'environnement.
 5
 
 Substances
@@ -482,10 +483,10 @@ dangereuses en forêt, conformément à la législation sur la protection de
 l'environnement, est délivrée par l'arrondissement forestier.
 2
 
-Le Service des forêts veille à l'organisation de cours sur l'utilisation en
-forêt de substances dangereuses pour l'environnement. A cette fin, il peut
-collaborer avec d'autres cantons ou institutions. Il délivre le permis aux
-personnes qui ont subi avec succès l'examen y relatif.
+L'Office de l'environnement veille à l'organisation de cours sur l'utilisation
+en forêt de substances dangereuses pour l'environnement. A cette fin, il
+peut collaborer avec d'autres cantons ou institutions. Il délivre le permis
+aux personnes qui ont subi avec succès l'examen y relatif.
 Parcours du
 bétail
 
@@ -512,8 +513,8 @@ Les petits feux de campeurs, pique-niqueurs, etc., sont tolérés. Ils sont
 surveillés et ne peuvent être quittés qu'après leur extinction.
 3
 
-En cas de sécheresse, le Service des forêts peut décider l'interdiction de
-tout feu en forêt.
+En cas de sécheresse, l'Office de l'environnement peut décider
+l'interdiction de tout feu en forêt.
 Autres
 utilisations
 préjudiciables
@@ -523,8 +524,8 @@ gestion de la forêt sont interdites.
 2
 
 Si des raisons importantes ne permettent pas d'éviter de telles
-utilisations, ces dernières sont soumises à l'autorisation du Service des
-forêts qui fixe les conditions et les charges.
+utilisations, ces dernières sont soumises à l'autorisation de l'Office de
+l'environnement qui fixe les conditions et les charges.
 3
 
 Au besoin, le Gouvernement ordonne le rachat par le propriétaire de la
@@ -562,9 +563,9 @@ l'agriculture et de l'aménagement du territoire.
 Documents de
 base
 
-Art. 27 1 Le Service des forêts fait établir les documents de base relatifs
-aux dangers dus aux glissements de terrain, à l'érosion et aux chutes de
-pierres, ainsi qu'aux torrents forestiers à endiguer.
+Art. 27 1 L'Office de l'environnement fait établir les documents de base
+relatifs aux dangers dus aux glissements de terrain, à l'érosion et aux
+chutes de pierres, ainsi qu'aux torrents forestiers à endiguer.
 2
 
 Il assure la coordination avec les autres services concernés du Canton et
@@ -575,7 +576,7 @@ Gestion
 
 Art. 28 Le propriétaire est responsable de la gestion de sa forêt. Il tient
 compte de la législation et de l'aménagement forestier. Il peut recourir aux
-conseils du Service des forêts.
+conseils de l'Office de l'environnement.
 
 Situations
 particulières
@@ -635,9 +636,9 @@ Art. 32 1 Les autorités cantonales et communales informent la population
 sur les objectifs et le déroulement de l'aménagement forestier.
 2
 
-La participation des propriétaires de forêts et de la population doit être
-assurée lors de l'établissement du plan directeur cantonal des forêts et du
-plan d'aménagement communal des forêts.
+La participation des communes, de la population et des propriétaires de
+forêts doit être assurée lors de l'établissement du plan directeur cantonal
+des forêts.17)
 3
 
 Les observations et les propositions motivées sont consignées dans un
@@ -648,8 +649,8 @@ Genres de plans
 
 Art. 33 1 L'aménagement forestier s'articule autour des plans suivants :
 a) plan directeur cantonal des forêts;
-b) plan d'aménagement communal des forêts;
-c) plan de gestion forestière.
+b) plan de gestion forestière;
+c) plans découlant d'autres législations et portant sur l'aire forestière.17)
 2
 
 Documentation
@@ -663,17 +664,19 @@ a) les résultats des inventaires forestiers;
 b) les relevés des conditions de station;
 c) les études et les inventaires sectoriels.
 
+11
+
+921.11
+
 Plan directeur
 cantonal des
 forêts
 
 Art. 35 1 Le plan directeur cantonal des forêts définit les objectifs de la
-politique forestière cantonale, ainsi que les mesures propres à les
-atteindre.
-
-11
-
-921.11
+politique forestière cantonale ainsi que les mesures propres à les atteindre.
+Il indique les fonctions attribuées aux massifs forestiers et précise les
+principes de gestion applicables dans les secteurs présentant un intérêt
+public important.17)
 2
 
 Le Département organise l'information et la participation du public, ainsi
@@ -692,38 +695,29 @@ cantonal des forêts lie les autorités cantonales et communales.
 Le plan directeur cantonal des forêts est révisé tous les vingt ans au
 moins. Le Gouvernement procède aux modifications mineures; il en
 informe les autorités concernées.
-Plan
-d'aménagement
-communal des
+Effets pour les
+propriétaires de
 forêts
 
-Art. 36 1 Le plan d'aménagement communal des forêts précise, au niveau
-communal, les objectifs de l'aménagement forestier. Il délimite les secteurs
-forestiers compte tenu des fonctions attribuées.
+Art. 3617) 1 Les mesures prévues par le plan directeur cantonal des forêts
+peuvent être rendues obligatoires envers les propriétaires de forêts,
+notamment par :
+a) un plan de gestion forestière (art. 37);
+b) une convention;
+c) une décision fondée sur la présente loi;
+d) un plan ou une mesure fondés sur une autre législation.
 2
 
-Le conseil communal consulte les propriétaires de forêts, organise
-l'information et y associe le public, conformément à la législation fédérale.
-3
-
-La procédure d'établissement et d'adoption des plans communaux selon
-la législation sur les constructions et l'aménagement du territoire est
-applicable par analogie. Le Service des forêts est compétent pour
-l'approbation. Le plan d'aménagement communal des forêts lie les
-autorités et les propriétaires.
-4
-
-Le plan d'aménagement communal des forêts est révisé tous les vingt
-ans au moins.
+Elles peuvent également être mises en œuvre par le biais du conseil et
+de la vulgarisation.
 Plan de gestion
 forestière
 
 Art. 37 1 Sur la base de l'analyse de la gestion passée et de l'état actuel
 du domaine forestier, le plan de gestion forestière définit les objectifs de la
-gestion future, dans le respect de la législation et du plan d'aménagement
-forestier communal, et planifie les mesures nécessaires. En particulier, il
-détermine le volume de bois exploitable au regard d'une production
-durable.
+gestion future et les mesures nécessaires, dans le respect de la législation
+et des planifications cantonales et communales. En particulier, il détermine
+le volume de bois exploitable au regard d'une production durable.17)
 2
 
 Sont soumis à l'obligation d'établir un plan de gestion forestière les
@@ -745,16 +739,17 @@ Toute surexploitation doit être compensée les années suivantes.
 
 5
 
-Le plan de gestion forestière est soumis pour approbation au Service des
-forêts, qui désigne les mesures d'intérêt public ayant un caractère
-obligatoire pour le propriétaire. Le plan de gestion forestière des forêts
-domaniales est approuvé par le Gouvernement.
+Le plan de gestion forestière est soumis pour approbation à l'Office de
+l'environnement, qui désigne les mesures d'intérêt public ayant un
+caractère obligatoire pour le propriétaire. Le plan de gestion forestière des
+forêts domaniales est approuvé par le Gouvernement.
 SECTION 4 : Dispositions financières relatives aux forêts publiques
 Compte forestier
 
 Art. 38 1 Les propriétaires de forêts publiques tiennent une comptabilité
 forestière. Une ordonnance du Gouvernement en règle le contenu ainsi
-que les compétences du Service des forêts en matière de contrôle.
+que les compétences de l'Office de l'environnement en matière de
+contrôle.
 2
 
 Le rendement des forêts est affecté en priorité aux soins culturaux et à
@@ -766,9 +761,9 @@ Art. 39 1 Les propriétaires de forêts publiques sont tenus de constituer un
 fonds d'exploitation et un fonds d'anticipation.
 2
 
-Le Service des forêts peut, sur demande, dispenser les propriétaires de
-forêts publiques peu étendues de l'obligation de constituer des fonds de
-réserve.
+L'Office de l'environnement peut, sur demande, dispenser les
+propriétaires de forêts publiques peu étendues de l'obligation de constituer
+des fonds de réserve.
 3
 
 L'alimentation, l'utilisation et le contrôle des fonds sont réglés par une
@@ -874,8 +869,7 @@ Gibier
 
 Art. 46 1 L'équilibre entre les peuplements forestiers et les populations de
 gibier doit être assuré. Les inventaires et les études nécessaires réalisés
-par le Service des forêts, en collaboration avec l'Office des eaux et de la
-protection de la nature, servent de base au plan directeur forestier
+par l'Office de l'environnement servent de base au plan directeur forestier
 cantonal.
 2
 
@@ -890,8 +884,8 @@ Art. 47 1 Le Département est l'autorité de surveillance compétente pour la
 formation de forestier-bûcheron. Il délivre les certificats de capacité.
 2
 
-Le Service des forêts exerce notamment les compétences suivantes :
-
+L'Office de l'environnement exerce notamment les compétences
+suivantes :
 a) il ratifie les contrats d'apprentissage;
 b) il surveille le déroulement de l'apprentissage;
 c) il surveille l'enseignement professionnel;
@@ -905,26 +899,26 @@ e) il organise les cours d'introduction.
 3
 
 Le Gouvernement, sur proposition du Département, nomme une
-commission d'apprentissage de cinq membres chargée de conseiller le
-Service des forêts. Il règle, par voie d'ordonnance, la composition et le
-fonctionnement de la commission, ainsi que l'indemnisation de ses
+commission d'apprentissage de cinq membres chargée de conseiller
+l'Office de l'environnement. Il règle, par voie d'ordonnance, la composition
+et le fonctionnement de la commission, ainsi que l'indemnisation de ses
 membres.
 Formation
 continue et
 perfectionnement
 
-Art. 48 Le Service des forêts organise la formation continue et le
+Art. 48 L'Office de l'environnement organise la formation continue et le
 perfectionnement professionnel du personnel forestier.
 
 Ouvriers
 forestiers
 
-Art. 49 Le Service des forêts veille à la formation minimale des ouvriers
-forestiers.
+Art. 49 L'Office de l'environnement veille à la formation minimale des
+ouvriers forestiers.
 
 Collaboration
 
-Art. 50 Le Service des forêts collabore, au besoin, avec les cantons
+Art. 50 L'Office de l'environnement collabore, au besoin, avec les cantons
 voisins et les associations forestières et agricoles dans les domaines de la
 formation et du perfectionnement professionnels, ainsi que de la
 vulgarisation.
@@ -948,7 +942,7 @@ Organisation
 forestière
 
 Art. 52 L'organisation forestière comprend :
-a) le Service des forêts;
+a) l'Office de l'environnement;
 b) les triages forestiers.
 
 16
@@ -959,7 +953,7 @@ Division
 territoriale
 
 Art. 53 1 Le territoire cantonal est divisé en arrondissements forestiers
-rattachés au Service des forêts.
+rattachés à l'Office de l'environnement.
 2
 
 Le nombre et les tâches des arrondissements forestiers sont fixés par
@@ -972,26 +966,26 @@ l'article 56.
 Conditions
 d'éligibilité
 
-Art. 54 1 Les ingénieurs forestiers qui assument une fonction dans le
-Service des forêts doivent être porteurs du certificat fédéral d'éligibilité.
+Art. 54 1 Les ingénieurs forestiers qui assument une fonction dans l'Office
+de l'environnement doivent être porteurs du certificat fédéral d'éligibilité.
 2
 
 Les gardes forestiers ne peuvent être engagés que s'ils sont en
 possession du diplôme fédéral ou d'un diplôme jugé équivalent.
-SECTION 2 : Le Service des forêts
+SECTION 2 : L'Office de l'environnement
 Mission,
 organisation
 
-Art. 55 1 Le Service des forêts est chargé de l'application de la législation
-et de la politique forestières.
+Art. 55 1 L'Office de l'environnement est chargé de l'application de la
+législation et de la politique forestières.
 2
 
 Il donne au Département son préavis dans les affaires techniques et
 celles qui relèvent de la politique forestière.
 3
 
-Le Parlement règle l'organisation du Service des forêts et définit ses
-attributions par voie de décret.
+Le Parlement règle l'organisation de l'Office de l'environnement et définit
+ses attributions par voie de décret.
 SECTION 3 : Le triage forestier
 But, constitution
 et organisation
@@ -1080,21 +1074,27 @@ assumés par leurs propriétaires.
 
 Participent aux frais des propriétaires de forêts :
 
-a) la Confédération, conformément à sa législation forestière;
-b) le Canton, en vertu de la présente loi et pour les mesures d'intérêt
-public fondées sur le plan directeur cantonal des forêts ou sur d'autres
-prescriptions;
-c) la commune municipale pour les mesures d'intérêt public qu'elle
-impose aux propriétaires dans le cadre du plan d'aménagement
-communal des forêts ou de toute autre manière;
-d) les tiers, dans une proportion équitable, pour les prestations de la forêt
-dont ils sont bénéficiaires.
+a)
+la Confédération, conformément à sa législation forestière;
+17)
+le Canton, en vertu de la présente loi et pour les mesures d'intérêt
+b)
+public qu'il impose aux propriétaires de forêts;
+c)17) la commune municipale pour les mesures d'intérêt public qu'elle
+impose aux propriétaires de forêts;
+d)
+les tiers, dans une proportion équitable, pour les prestations de la
+forêt dont ils sont bénéficiaires.
 3
 
 Le propriétaire ne peut prétendre à un dédommagement équitable de la
 part des collectivités concernées que si les contraintes qui lui sont
 imposées restreignent ou renchérissent ses activités de gestion ou
 entraînent une perte de rendement.
+3bis
+
+En cas de litige quant au dédommagement, l'action de droit
+administratif est ouverte.18)
 4
 
 L'octroi de subventions ou de crédits d'investissement est subordonné au
@@ -1121,11 +1121,10 @@ publics peut avoir les formes suivantes :
 a) indemnité convenue contractuellement;
 b) participation directe aux mesures prises par le propriétaire;
 c) subvention;
-d) crédit d'investissement.
-
 19
 
 921.11
+d) crédit d'investissement.
 
 Droit applicable
 
@@ -1181,15 +1180,16 @@ budget.
 
 Lorsque les demandes de subventions excèdent les moyens disponibles,
 le Gouvernement fixe un ordre de priorité.
+
+20
+
+921.11
+
 4
 
 L'ordre de priorité permet à l'Etat de refuser ou de reporter des
 subventions; les subventions dues pour des mesures ordonnées par l'Etat
 ne peuvent être reportées.16)
-20
-
-921.11
-
 Participation de
 tiers intéressés
 
@@ -1241,17 +1241,17 @@ Art. 72 Lorsque les demandes de crédits d'investissement excèdent les
 moyens mis à disposition par la Confédération, le Gouvernement fixe un
 ordre de priorité.
 
+21
+
+921.11
+
 Procédure et
 conditions
 
 Art. 73 La procédure et les conditions d'octroi des crédits d'investissement
 sont réglées par voie de décret.
-
-21
-
-921.11
-
 CHAPITRE XI : Dispositions pénales
+
 Contraventions
 
 Art. 74 1 Les infractions à la présente loi et à ses dispositions d'exécution
@@ -1297,22 +1297,23 @@ conforme à la loi
 et exécution par
 substitution
 
-Art. 76 1 En présence d'une situation illicite, le Service des forêts ordonne
-le rétablissement de l'état conforme à la loi. Il impartit un délai approprié à
-l'obligé pour s'exécuter, sous menace d'exécution par substitution.
-2
-
-Lorsque les mesures ordonnées n'ont pas été exécutées dans le délai ou
-ne l'ont pas été de la manière prescrite, le Service des forêts les fait
-exécuter aux frais de l'obligé.
+Art. 76 1 En présence d'une situation illicite, l'Office de l'environnement
+ordonne le rétablissement de l'état conforme à la loi. Il impartit un délai
+approprié à l'obligé pour s'exécuter, sous menace d'exécution par
+substitution.
 
 22
 
 921.11
 
+2
+
+Lorsque les mesures ordonnées n'ont pas été exécutées dans le délai ou
+ne l'ont pas été de la manière prescrite, l'Office de l'environnement les fait
+exécuter aux frais de l'obligé.
 3
 
-Le Service des forêts est l'autorité de police des constructions pour
+L'Office de l'environnement est l'autorité de police des constructions pour
 toutes les constructions et installations en forêt. Dans ce cas, la procédure
 de rétablissement de l'état conforme à la loi et d'exécution pas substitution
 est régie par la législation sur les constructions et l'aménagement du
@@ -1359,6 +1360,11 @@ La loi d'introduction du Code civil suisse8) du 9 novembre 1978 est
 modifiée comme il suit :
 Article 88, alinéa 1, lettre e
 …12)
+
+23
+
+921.11
+
 Dispositions
 transitoires
 
@@ -1369,9 +1375,6 @@ années qui suivent l'entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 80 La loi du 6 décembre 1978 sur les forêts est abrogée.
-23
-
-921.11
 
 Référendum
 facultatif
@@ -1394,16 +1397,25 @@ lettre c, ont été approuvés par le Département fédéral de l'environnement,
 transports, de l'énergie et de la communication le 30 novembre 1998
 L'article 29, alinéa 2, a été approuvé par le Département fédéral de justice et
 police le 21 janvier 2004
+La modification du 23 avril 2008 des articles 32, alinéa 2, 33, alinéa 1, 35, alinéa
+1, 36 et 37, alinéa 1, a été approuvée par le Département fédéral de
+l'environnement, des transports, de l'énergie et de la communication le 17 avril
+2009
 
 1)
+2)
+3)
 
 RS 921.0
 RSJU 101
-3)
 RSJU 701.1
+
+24
+
+921.11
 4)
+
 RS 700
-5)
 RS 921.01
 6)
 RS 210
@@ -1430,6 +1442,16 @@ législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1e
 16)
 Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-2)
+17)
+Nouvelle teneur selon le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janvier
+2009
+18)
+Introduit par le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janvier 2009
+19)
+Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
+1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans toute
+la présente loi
+5)
 
-24
+25
