@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "180.1"
 title: "Kirchengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/180.1-059.html"
+version: "2009-01-01"
+source: "https://zh.odat.ch/cc/180.1-063.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23504"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -296,7 +296,7 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 - a. Das Gemeindegesetz vom 6. Juni 1926[^4]: . . .[^8]
 - b. Das Gesetz über die politischen Rechte vom 1. September 2003[^9]: . . .[^8]
-- c. Das Kantonsratsgesetz vom 5. April 1981[^10]: . . .[^8]
+- c. . . .[^10]
 - d. Das Gesetz über die Bezirksverwaltung vom 10. März 1985[^11]: . . .[^8]
 - e. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^5]: . . .[^8]
 - f. Das Steuergesetz vom 8. Juni 1997[^6]: . . .[^8]
@@ -311,6 +311,7 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^7]: §§ 26 und 32 in Kraft seit 1. Januar 2008 (OS 62, 499).
 [^8]: Text siehe OS 62, 482.
 [^9]: LS 161.
-[^10]: LS 171.1.
+[^10]: Aufgehoben durch Finanzkontrollgesetz vom 30. Juni 2008 (OS 63, 543; ABl 2007, 2325). In Kraft seit 1. Januar 2009.
 [^11]: LS 173.1.
 [^12]: LS 632.1.
+[^13]: LS 171.1.
