@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20081212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20081212-it-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20090101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 12 dicembre 2008)
+del 22 ottobre 2008 (Stato 1° gennaio 2009)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -398,16 +398,31 @@ d.
 il periodo di validità del documento di viaggio è inferiore alla durata prevista
 del soggiorno, compreso il tempo necessario al viaggio di ritorno (art. 13
 cpv. 2 della Conv. del 19 giugno 199014 di applicazione dell’Acc. di Schengen, CAS). Sono fatti salvi i visti eccezionali rilasciati in base all’articolo 2
-capoverso 4.
+capoverso 4;
 
+e.15 nell’ambito della procedura di consultazione prevista dall’articolo 17 capoverso 2 CAAS, uno o più Stati Schengen si oppongono al rilascio del visto;
+f.16 è presentato un documento di viaggio che non è riconosciuto per l’entrata in
+tutti gli Stati dello spazio Schengen.
 3 La rappresentanza all’estero notifica, senza formalità, il rifiuto del visto al richie-
 
 dente e lo informa del suo diritto di chiedere che l’UFM emani una decisione formale impugnabile (art. 54 cpv. 1).
+4 L’UFM può, nelle ipotesi indicate al capoverso 2 lettera e, in un caso concreto,
+
+permettere l’entrata in Svizzera per un soggiorno di una durata massima di tre mesi,
+per motivi umanitari, per la salvaguardia di interessi nazionali o in virtù di accordi
+internazionali.17
 Art. 13
 
 Forma del visto
 
 1 Si distinguono i seguenti tipi di visto:
+
+14
+15
+16
+17
+
+6
 
 a.
 
@@ -429,6 +444,13 @@ e.
 
 visto rilasciato alla frontiera dei tipi B o C;
 
+GU L 239 del 22.9.2000, pag. 19
+Introdotta dal n. III dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+Introdotta dal n. III dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+Introdotto dal n. III dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+
+Entrata e rilascio del visto
+
 f.
 
 visto collettivo dei tipi A, B o C;
@@ -437,32 +459,16 @@ g.
 
 visto nazionale per un soggiorno superiore a tre mesi (tipo D).
 
+142.204
+
 2 Il rilascio del visto è retto dalle disposizioni del capitolo VI e degli allegati 8 e 13
 
-ICC15.
+ICC18.
 3 L’UFM
 
 mette a disposizione i fogli necessari secondo il regolamento (CE)
-333/200216.
-
-14
-15
-16
-
-6
-
-GU L 239 del 22.9.2000, pag. 19
-GU C 326 del 22.12.2005, pagg. 15, 69 e 90
-R (CE) n. 333/2002 del Consiglio, del 18 feb. 2002, relativo ad un modello uniforme di
-foglio utilizzabile per l’apposizione di un visto rilasciato dagli Stati membri a persone
-titolari di un documento di viaggio non riconosciuto dallo Stato membro che
-emette il foglio (GU L 53 del 23.2.2002, pag. 4).
-
-Entrata e rilascio del visto
-
+333/200219.
 Art. 14
-
-142.204
 
 Procedura di rilascio del visto
 
@@ -470,19 +476,19 @@ La procedura per il rilascio del visto e la determinazione della competenza per 
 rilascio del visto sono rette:
 a.
 
-dagli articoli 12–18 CAS17;
+dagli articoli 12–18 CAS20;
 
 b.
 
-dalle pertinenti disposizioni dell’ICC18;
+dalle pertinenti disposizioni dell’ICC21;
 
 c.
 
-dall’articolo 5 paragrafo 4 lettera b del Codice frontiere Schengen19;
+dall’articolo 5 paragrafo 4 lettera b del Codice frontiere Schengen22;
 
 d.
 
-dal regolamento (CE) n. 415/200320;
+dal regolamento (CE) n. 415/200323;
 
 e.
 
@@ -496,6 +502,15 @@ Rilascio del visto
 
 re il visto per un soggiorno esente da permesso non superiore ai tre mesi con i
 seguenti scopi:
+
+18
+19
+
+20
+21
+22
+23
+
 a.
 
 turismo;
@@ -525,6 +540,24 @@ g.
 
 attività temporanea di corrispondente per media esteri;
 
+GU C 326 del 22.12.2005, pagg. 15, 69 e 90
+R (CE) n. 333/2002 del Consiglio, del 18 feb. 2002, relativo ad un modello uniforme di
+foglio utilizzabile per l’apposizione di un visto rilasciato dagli Stati membri a persone
+titolari di un documento di viaggio non riconosciuto dallo Stato membro che
+emette il foglio (GU L 53 del 23.2.2002, pag. 4).
+GU L 239 del 22.9.2000, pag. 19
+GU C 326 del 22.12.2005, pag. 1
+GU L 105 del 13.4.2006, pag. 6
+R (CE) n. 415/2003 del Consiglio, del 27 feb. 2003, relativo al rilascio di visti alla
+frontiera, compreso il rilascio di visti a marittimi in transito (GU L 64 del 7.3.2003,
+pag. 1)
+
+7
+
+142.204
+
+Cittadinanza. Domicilio. Dimora
+
 h.
 
 colloqui d’affari;
@@ -545,25 +578,6 @@ uno o più transiti e transito aeroportuale.
 
 verso 1. L’UFM stabilisce i casi in cui la rappresentanza all’estero, prima di rilasciare il visto, deve chiedere il parere dell’autorità cantonale competente o
 dell’UFM.
-
-17
-18
-19
-20
-
-GU L 239 del 22.9.2000, pag. 19
-GU C 326 del 22.12.2005, pag. 1
-GU L 105 del 13.4.2006, pag. 6
-R (CE) n. 415/2003 del Consiglio, del 27 feb. 2003, relativo al rilascio di visti alla
-frontiera, compreso il rilascio di visti a marittimi in transito (GU L 64 del 7.3.2003,
-pag. 1)
-
-7
-
-142.204
-
-Cittadinanza. Domicilio. Dimora
-
 3 La rappresentanza all’estero può rilasciare il visto soltanto previa autorizzazione
 
 dell’autorità competente (art. 27 e 30), se:
@@ -579,7 +593,7 @@ diverso da quelli elencati al capoverso 1.
 4 La rappresentanza all’estero può rilasciare un visto d’eccezione secondo l’arti-
 
 colo 2 capoverso 4 soltanto con l’autorizzazione dell’UFM. Questo provvede a
-informare gli altri Stati vincolati da un Accordo di associazione (art. 16 CAS21).
+informare gli altri Stati vincolati da un Accordo di associazione (art. 16 CAS24).
 Art. 16
 
 Scopo vincolato
@@ -594,10 +608,10 @@ Periodo di validità e durata del soggiorno
 richiedente e della validità del documento di viaggio.
 2 Il periodo di validità dei visti per il territorio degli Stati Schengen (visti Schengen)
 
-è stabilita secondo le disposizioni del capitolo V numero 2 ICC22; è di cinque anni al
+è stabilita secondo le disposizioni del capitolo V numero 2 ICC25; è di cinque anni al
 massimo. Se il visto è rilasciato per la prima volta, il periodo di validità non supera i
 sei mesi, eccezion fatta per singoli casi motivati. Durante il periodo di validità il
-richiedente può, conformemente all’articolo 11 CAS23, soggiornare nello spazio
+richiedente può, conformemente all’articolo 11 CAS26, soggiornare nello spazio
 Schengen per tre mesi sull’arco di sei mesi a decorrere dalla prima entrata.
 Art. 18
 
@@ -606,20 +620,28 @@ Visto di ritorno
 L’UFM e, su sua istruzione, le autorità cantonali degli stranieri possono, in casi
 particolari, rilasciare visti di ritorno a stranieri la cui presenza in Svizzera non è
 regolata da un permesso di dimora o di domicilio.
+
+24
+25
+26
+
+8
+
+GU L 239 del 22.9.2000, pag. 19
+GU C 326 del 22.12.2005, pag. 1
+GU L 239 del 22.9.2000, pag. 19
+
+Entrata e rilascio del visto
+
 Art. 19
+
+142.204
 
 Revoca del visto
 
 1 Conformemente alle istruzioni dell’UFM, l’autorità competente per il controllo
 
 delle condizioni d’entrata revoca il visto se:
-
-21
-22
-23
-
-8
-
 a.
 
 constata che le condizioni d’entrata di cui all’articolo 2 non sono più adempiute;
@@ -634,13 +656,6 @@ il titolare del visto è registrato nel sistema d’informazione di Schengen (SI
 come persona cui negare l’entrata, salvo che la persona in questione abbia un
 visto o un visto di ritorno rilasciato da uno Stato Schengen e transiti per
 recarsi sul territorio di tale Stato.
-GU L 239 del 22.9.2000, pag. 19
-GU C 326 del 22.12.2005, pag. 1
-GU L 239 del 22.9.2000, pag. 19
-
-Entrata e rilascio del visto
-
-142.204
 
 2 L’autorità
 
@@ -651,15 +666,15 @@ cpv. 1).
 
 3 Se il visto revocato non è stato rilasciato dalla Svizzera, l’UFM ne comunica la
 
-revoca allo Stato Schengen che lo ha rilasciato (allegato 14 ICC)24.
+revoca allo Stato Schengen che lo ha rilasciato (allegato 14 ICC)27.
 
 Sezione 5: Procedura alla frontiera
 Art. 20
 
 Attraversamento della frontiera
 
-Le entrate e le partenze sono rette dal Codice frontiere Schengen25. Sono fatte salve
-le disposizioni della legge del 18 marzo 200526 sulle dogane e le pertinenti disposizioni d’esecuzione.
+Le entrate e le partenze sono rette dal Codice frontiere Schengen28. Sono fatte salve
+le disposizioni della legge del 18 marzo 200529 sulle dogane e le pertinenti disposizioni d’esecuzione.
 Art. 21
 
 Frontiere esterne Schengen
@@ -670,18 +685,34 @@ ministrazione federale delle dogane, le autorità federali e cantonali competent
 controlli delle persone e l’Ufficio federale dell’aviazione civile.
 2 I controlli delle persone alle frontiere esterne Schengen al momento dell’entrata e
 della partenza per via terrestre e aerea sono disciplinate in base all’allegato VI
-numeri 1 e 2 del Codice frontiere Schengen27.
+numeri 1 e 2 del Codice frontiere Schengen30.
 3 L’entrata attraverso aeroporti che non sono designati come frontiere esterne Schen-
 
 gen richiede la previa autorizzazione delle autorità competenti per i controlli delle
 persone nell’area d’atterraggio.
+
+27
+28
+29
+30
+
+GU C 326 del 22.12.2005, pag. 109
+GU L 105 del 13.4.2006, pag. 5
+RS 631.0
+GU L 105 del 13.4.2006, pag. 24
+
+9
+
+142.204
 Art. 22
+
+Cittadinanza. Domicilio. Dimora
 
 Reintroduzione dei controlli alle frontiere interne
 
 1 Se sono adempiute le condizioni previste all’articolo 23 paragrafo 1 del Codice
 
-frontiere Schengen28, il Consiglio federale decide in merito alla reintroduzione dei
+frontiere Schengen31, il Consiglio federale decide in merito alla reintroduzione dei
 controlli alle frontiere interne.
 2 In casi urgenti il Dipartimento federale di giustizia e polizia (DFGP) ordina a breve
 
@@ -690,24 +721,7 @@ frontiere. Ne informa senza indugio il Consiglio federale.
 3 Il Corpo delle guardie di confine procede ai controlli alle frontiere interne d’intesa
 con i Cantoni di confine.
 
-24
-25
-26
-27
-28
-
-GU C 326 del 22.12.2005, pag. 109
-GU L 105 del 13.4.2006, pag. 5
-RS 631.0
-GU L 105 del 13.4.2006, pag. 24
-GU L 105 del 13.4.2006, pag. 12
-
-9
-
-142.204
 Art. 23
-
-Cittadinanza. Domicilio. Dimora
 
 Competenza per il controllo delle persone
 
@@ -718,7 +732,7 @@ esterne.
 
 quadro delle sue mansioni ordinarie o in virtù di un accordo tra il Dipartimento
 federale delle finanze e i Cantoni (art. 9 cpv. 2 LStr e art. 97 della L del 18 mar.
-200529 sulle dogane).
+200532 sulle dogane).
 3 L’UFM può abilitare gli organi di controllo alla frontiera a emanare e notificare il
 
 rifiuto d’entrata giusta l’articolo 65 capoverso 2 LStr.
@@ -746,19 +760,26 @@ sporto stradale o aereo e dalle società di navigazione (imprese di trasporto) s
 l’articolo 92 capoverso 2 LStr:
 a.
 
+31
+32
+
+10
+
 il controllo della validità dei documenti di viaggio e dei visti prima della partenza;
+GU L 105 del 13.4.2006, pag. 12
+RS 631.0
+
+Entrata e rilascio del visto
 
 b.
+
+142.204
 
 l’identificazione di contraffazioni grazie all’impiego di mezzi semplici e
 adeguati se le caratteristiche della contraffazione sono state comunicate
 all’impresa di trasporto.
 
 2 L’UFM può esigere dall’impresa di trasporto ulteriori provvedimenti se:
-
-29
-
-10
 
 a.
 
@@ -768,13 +789,7 @@ b.
 
 è in forte aumento il numero delle persone sprovviste dei necessari documenti di viaggio per il transito, l’entrata o la partenza.
 
-RS 631.0
-
-Entrata e rilascio del visto
-
 Art. 26
-
-142.204
 
 Convenzioni con le imprese di trasporto
 
@@ -824,6 +839,12 @@ secondo l’articolo 93 LStr. Per le violazioni lievi dell’obbligo di diligenz
 dell’impresa di trasporto, la multa secondo l’articolo 120a LStr è compresa
 nell’importo forfetario di cui al capoverso 1 lettera e.
 
+11
+
+142.204
+
+Cittadinanza. Domicilio. Dimora
+
 Sezione 7: Autorità competenti
 Art. 27
 
@@ -840,13 +861,6 @@ internazionali interessate.
 3 L’UFM collabora alla formazione e al perfezionamento professionali dei funzio-
 
 nari incaricati dell’esecuzione della presente ordinanza.
-
-11
-
-142.204
-
-Cittadinanza. Domicilio. Dimora
-
 4 L’UFM allestisce rapporti sui visti rilasciati e rifiutati nonché statistiche in materia
 
 di visti.
@@ -859,7 +873,7 @@ Rappresentanze all’estero
 1 Le rappresentanze all’estero sono competenti per il rilascio del visto conforme-
 
 mente all’articolo 15.
-2 Se l’articolo 17 paragrafo 2 CAS30 in combinato disposto con l’allegato V ICC31 o
+2 Se l’articolo 17 paragrafo 2 CAS33 in combinato disposto con l’allegato V ICC34 o
 
 le istruzioni dell’UFM (art. 15 cpv. 2) lo prevedono, le rappresentanze all’estero
 sottopongono all’UFM, per decisione, le domande di visto di cui all’articolo 15
@@ -869,12 +883,19 @@ Art. 29
 Autorità competente per il controllo delle condizioni d’entrata
 
 L’autorità competente per il controllo delle condizioni d’entrata può, in via eccezionale e conformemente alle istruzioni dell’UFM, rilasciare autonomamente il visto in
-applicazione del regolamento (CE) n. 415/200332.
+applicazione del regolamento (CE) n. 415/200335.
 Art. 30
 
 DFAE
 
 Il DFAE è competente per le autorizzazioni e i rifiuti d’entrata nei confronti di:
+
+33
+34
+35
+
+12
+
 a.
 
 persone che, in ragione della loro posizione politica, sono suscettibili di
@@ -885,10 +906,20 @@ b.
 titolari di un passaporto diplomatico, di servizio o speciale che entrano o
 transitano in Svizzera;
 
+GU L 239 del 22.9.2000, pag. 19
+GU C 326 del 22.12.2005, pag. 60
+R (CE) n. 415/2003 del Consiglio, del 27 feb. 2003, relativo al rilascio di visti alla
+frontiera, compreso il rilascio di visti a marittimi in transito (GU L 64 del 07.3.2003,
+pag. 1).
+
+Entrata e rilascio del visto
+
 c.
 
+142.204
+
 persone che godono di privilegi e immunità in virtù del diritto internazionale
-o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 200733
+o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 200736
 sullo Stato ospite.
 
 Art. 31
@@ -896,25 +927,6 @@ Art. 31
 Sorveglianza
 
 Il DFAE e il DFGP sorvegliano l’esecuzione delle disposizioni sul visto.
-
-30
-31
-32
-
-33
-
-12
-
-GU L 239 del 22.9.2000, pag. 19
-GU C 326 del 22.12.2005, pag. 60
-R (CE) n. 415/2003 del Consiglio, del 27 feb. 2003, relativo al rilascio di visti alla
-frontiera, compreso il rilascio di visti a marittimi in transito (GU L 64 del 07.3.2003,
-pag. 1).
-RS 192.12
-
-Entrata e rilascio del visto
-
-142.204
 
 Sezione 8: Collaborazione tra le autorità
 Art. 32
@@ -940,13 +952,13 @@ d.
 
 alle autorità cantonali degli stranieri.
 
-2 Se uno Stato Schengen richiede una consultazione (art. 17 par. 2 CAS34 in combi-
+2 Se uno Stato Schengen richiede una consultazione (art. 17 par. 2 CAS37 in combi-
 
-nato disposto con l’all. V ICC35, e art. 25 CAS), la competente rappresentanza
+nato disposto con l’all. V ICC38, e art. 25 CAS), la competente rappresentanza
 all’estero trasmette la domanda di visto all’UFM. Questo provvede alla trasmissione
 alle autorità estere competenti. La procedura è retta dal capitolo V numero 2.3
-ICC36.
-3 Nei casi previsti dall’allegato 14 ICC37, l’UFM informa gli altri Stati vincolati
+ICC39.
+3 Nei casi previsti dall’allegato 14 ICC40, l’UFM informa gli altri Stati vincolati
 dagli Accordi d’associazione a Schengen.
 
 Art. 33
@@ -956,45 +968,46 @@ Rappresentanza nella procedura di rilascio del visto
 1 La
 
 rappresentanza nella procedura di rilascio del visto fra le rappresentanze
-all’estero degli Stati Schengen è retta dall’articolo 12 paragrafi 2 e 3 CAS38 e dal
-capitolo II numeri 1.2 e 2.3 ICC39. Sono fatti salvi accordi bilaterali specifici.
+all’estero degli Stati Schengen è retta dall’articolo 12 paragrafi 2 e 3 CAS41 e dal
+capitolo II numeri 1.2 e 2.3 ICC42. Sono fatti salvi accordi bilaterali specifici.
 2 D’intesa con il DFAE, il DFGP può concludere con gli Stati Schengen accordi di
 
 rappresentanza per la procedura di rilascio del visto. Al riguardo tiene conto degli
 impegni internazionali, nonché del complesso delle relazioni della Svizzera con gli
 Stati in questione.
-Art. 34
 
-Collaborazione consolare in loco
-
-La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dal capitolo VIII ICC40.
-Art. 35
-
-Collaborazione fra le autorità svizzere
-
-Le autorità federali e cantonali preposte all’esecuzione delle disposizioni sull’entrata
-lavorano in stretto contatto tra di loro.
-34
-35
 36
 37
 38
 39
 40
+41
+42
 
+RS 192.12
 GU L 239 del 22.9.2000, pag. 19
 GU C 326 del 22.12.2005, pag. 60
 GU C 326 del 22.12.2005, pag. 12
 GU C 326 del 22.12.2005, pag. 108
 GU L 239 del 22.9.2000, pag. 19
 GU C 326 del 22.12.2005, pagg. 7 e 8
-GU C 326 del 22.12.2005, pag. 19
 
 13
 
 142.204
+Art. 34
 
 Cittadinanza. Domicilio. Dimora
+
+Collaborazione consolare in loco
+
+La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dal capitolo VIII ICC43.
+Art. 35
+
+Collaborazione fra le autorità svizzere
+
+Le autorità federali e cantonali preposte all’esecuzione delle disposizioni sull’entrata
+lavorano in stretto contatto tra di loro.
 
 Sezione 9:
 Controllo automatizzato alle frontiere esterne Schengen negli aeroporti
@@ -1016,7 +1029,7 @@ carta per partecipanti sono confrontati con le caratteristiche biometriche dell�
 b.
 
 i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
-15 ottobre 200841 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 200842.
+15 ottobre 200844 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 200845.
 
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
@@ -1033,11 +1046,27 @@ partecipare al controllo di frontiera automatizzato esclusivamente le
 persone che:
 a.
 
-possiedono la cittadinanza svizzera o che possono appellarsi alle disposizioni dell’Accordo del 21 giugno 199943 tra la Confederazione Svizzera, da
-una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
-libera circolazione delle persone o della Convenzione del 4 gennaio 196044
-istitutiva dell’Associazione europea di libero scambio;
+43
+44
+45
+46
 
+14
+
+possiedono la cittadinanza svizzera o che possono appellarsi alle disposizioni dell’Accordo del 21 giugno 199946 tra la Confederazione Svizzera, da
+una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
+
+GU C 326 del 22.12.2005, pag. 19
+RS 361.0
+RS 362.0
+RS 0.142.112.681
+
+Entrata e rilascio del visto
+
+142.204
+
+libera circolazione delle persone o della Convenzione del 4 gennaio 196047
+istitutiva dell’Associazione europea di libero scambio;
 b.
 
 sono maggiorenni;
@@ -1056,29 +1085,13 @@ misura di allontanamento.
 
 strazione nel sistema d’informazione di cui all’articolo 39; i titolari di un passaporto
 biometrico sono esentati da detto obbligo.
-41
-42
-43
-44
-
-14
-
-RS 361.0
-RS 362.0
-RS 0.142.112.681
-RS 0.632.31
-
-Entrata e rilascio del visto
-
-142.204
-
 3 Le autorità competenti per il controllo alla frontiera comunicano le modalità di
 
 partecipazione alle persone desiderose di prendere parte al controllo di frontiera
 automatizzato.
-Carta per partecipanti
-
 Art. 38
+
+Carta per partecipanti
 
 1 Le persone registrate nel sistema d’informazione di cui all’articolo 39 ricevono una
 
@@ -1109,6 +1122,8 @@ mazione per l’elaborazione dei dati personali registrati in vista del controll
 frontiera automatizzato.
 2 I dati seguenti possono essere trattati nel sistema d’informazione:
 
+47
+
 a.
 
 cognome;
@@ -1137,6 +1152,14 @@ g.
 
 stato civile;
 
+RS 0.632.31
+
+15
+
+142.204
+
+Cittadinanza. Domicilio. Dimora
+
 h.
 
 indirizzo;
@@ -1161,12 +1184,7 @@ delle condizioni di partecipazione effettuato al momento della registrazione.
 tizzato devono dare il loro accordo scritto affinché i loro dati personali possano
 essere trattati. Prima della registrazione devono essere informate in merito al detentore del sistema d’informazione, alla finalità del trattamento dei dati e alle diverse
 categorie di destinatari di tali dati.
-15
-
-142.204
 Art. 40
-
-Cittadinanza. Domicilio. Dimora
 
 Comunicazione di dati
 
@@ -1207,8 +1225,19 @@ Diritti degli interessati
 ressati, segnatamente quelli d’accesso, di rettifica e di cancellazione, sono retti dalla
 legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la legge federale del 19 giugno 199245 sulla
+protezione adeguato, è applicabile la legge federale del 19 giugno 199248 sulla
 protezione dei dati (LPD).
+
+48
+
+16
+
+RS 235.1
+
+Entrata e rilascio del visto
+
+142.204
+
 3 Una persona interessata che intenda far valere i propri diritti deve comprovare la
 
 propria identità e presentare istanza scritta alle autorità competenti per il controllo
@@ -1223,24 +1252,10 @@ Sicurezza dei dati
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
 
 protezione adeguato, la sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno
-199346 relativa alla legge federale sulla protezione dei dati (OLPD), dalla sezione
-sulla sicurezza informatica dell’ordinanza del 26 settembre47 2003 sull’informatica
+199349 relativa alla legge federale sulla protezione dei dati (OLPD), dalla sezione
+sulla sicurezza informatica dell’ordinanza del 26 settembre50 2003 sull’informatica
 nell’Amministrazione federale (OIAF), nonché dalle raccomandazioni dell’Unità di
 strategia informatica della Confederazione.
-45
-46
-47
-
-16
-
-RS 235.1
-RS 235.11
-RS 172.010.58
-
-Entrata e rilascio del visto
-
-142.204
-
 3 Le autorità competenti adottano, nei loro rispettivi ambiti, le misure organizzative
 
 e tecniche atte a salvaguardare la sicurezza dei dati personali.
@@ -1252,7 +1267,7 @@ Statistica e analisi dei dati
 
 dati contenuti nel sistema d’informazione è retto dalla legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la LPD48.
+protezione adeguato, è applicabile la LPD51.
 3 I dati devono essere trattati in modo da impedire l’identificazione dell’interessato.
 
 Sezione 10: Sorveglianza dell’arrivo all’aeroporto
@@ -1270,6 +1285,10 @@ Dati contenuti nel sistema
 
 1 Il sistema di riconoscimento facciale rileva e memorizza i dati seguenti:
 
+49
+50
+51
+
 a.
 
 un’immagine statica del viso (immagine primaria);
@@ -1281,6 +1300,15 @@ cognomi, nomi e pseudonimi della persona in questione;
 c.
 
 data di nascita;
+RS 235.11
+RS 172.010.58
+RS 235.1
+
+17
+
+142.204
+
+Cittadinanza. Domicilio. Dimora
 
 d.
 
@@ -1310,16 +1338,7 @@ rizza i dati biometrici ottenuti.
 di volo. I dati che non figurano nei documenti verranno tratti dalle dichiarazioni
 della persona in questione.
 
-48
-
-RS 235.1
-
-17
-
-142.204
 Art. 47
-
-Cittadinanza. Domicilio. Dimora
 
 Condizioni per il rilevamento dei dati
 
@@ -1361,6 +1380,9 @@ Comunicazione dei dati ad altri enti
 I dati di cui all’articolo 46 capoverso 1 possono, in determinati casi, essere trasmessi
 ai seguenti servizi amministrativi che ne necessitano per una procedura d’asilo o
 d’allontanamento:
+
+18
+
 a.
 
 UFM;
@@ -1369,7 +1391,11 @@ b.
 
 autorità cantonali degli stranieri;
 
+Entrata e rilascio del visto
+
 c.
+
+142.204
 
 rappresentanze all’estero.
 
@@ -1386,13 +1412,7 @@ di una procedura pendente in materia di diritto d’asilo o di stranieri sono ca
 soltanto al passaggio in giudicato della decisione o in caso di non luogo a procedere.
 3 L’immagine statica e i dati biometrici destinati al confronto con l’immagine primaria vanno cancellati immediatamente dopo la consultazione dei dati.
 
-18
-
-Entrata e rilascio del visto
-
 Art. 52
-
-142.204
 
 Responsabilità
 
@@ -1422,29 +1442,27 @@ Art. 55
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 ottobre 200749 concernente l’entrata e la procedura di rilascio del
+L’ordinanza del 24 ottobre 200752 concernente l’entrata e la procedura di rilascio del
 visto è abrogata.
-Art. 56
 
-Modifica del diritto vigente
-
-L’ordinanza del 27 giugno 200150 sulle misure per la salvaguardia della sicurezza
-interna è modificata come segue:
-Allegato 1 n. 4 lett. b, secondo trattino
-…
-
-49
-50
+52
 
 [RU 2007 5537 6657 all. n. 3]
-RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
 
 19
 
 142.204
-Art. 57
+Art. 56
 
 Cittadinanza. Domicilio. Dimora
+
+Modifica del diritto vigente
+
+L’ordinanza del 27 giugno 200153 sulle misure per la salvaguardia della sicurezza
+interna è modificata come segue:
+Allegato 1 n. 4 lett. b, secondo trattino
+…
+Art. 57
 
 Disposizione transitoria
 
@@ -1456,7 +1474,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 dicembre 2008.
 
+53
+
 20
+
+RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
 
 142.204
 
@@ -1468,37 +1490,37 @@ Allegato 1
 Accordi di associazione a Schengen
 Gli Accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-51
-52
-53
 54
 55
+56
+57
+58
 
 a.
 
-Accordo del 26 ottobre 200451 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200454 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200452 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200455 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200453 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200456 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200554 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200557 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200855 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra l’Unione europea, la
+Protocollo del 28 febbraio 200858 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra l’Unione europea, la
 Comunità europea e la Confederazione Svizzera riguardante l’associazione
 della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
