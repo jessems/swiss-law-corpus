@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.122"
 title: "Verordnung über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105047/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/105061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20101"
 format: "pdf"
 ---
@@ -255,7 +255,7 @@ Indemnités; responsabilité
 
 en bonne santé pour les frais occasionnés par les mesures de lutte contre les épidémies, y compris pour
 les pertes de gain subies, pour autant qu'elles ne soient pas couvertes d'une autre manière.
-2 Les maladies, les malades suspects et les excréteurs touchent cette indemnité au cas où leur situation
+2 Les malades, les malades suspects et les excréteurs touchent cette indemnité au cas où leur situation
 
 financière s'en trouverait sans elle gravement compromise.
 3 Seules les personnes domiciliées dans le canton de Berne peuvent bénéficier de ces indemnités.
@@ -468,15 +468,16 @@ Art. 47
 2 Sont réservés les prélèvements prévus par le règlement du Fonds Helene Welti.
 
 V. Dispositions judiciaires
-Art. 48
+Art. 48 [Teneur du 29. 10. 2008]
 Recours:
 a En général
 1 Les décisions des autorités chargées de l'exécution de la présente ordonnance peuvent être attaquées
 
-par voie de recours selon les dispositions de la loi sur la justice administrative [RSB 155.21].
-2 Sont réservées les dispositions sur le recours en matière communale, sur la procédure de recours
+par voie de recours selon les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
+administratives (LPJA) [RSB 155.21].
+2 Sont réservées les dispositions sur la procédure de recours prévues par la législation scolaire et celles
 
-prévues par la législation scolaire et celles sur le recours contre les mesures des autorités de tutelle.
+sur le recours contre les mesures des autorités de tutelle.
 Art. 49 [Teneur du 2. 12. 1992]
 b En cas d'isolement
 Les décisions de l'Office du médecin cantonal [Teneur du 10. 3. 1993] concernant l'isolement peuvent faire
@@ -484,14 +485,7 @@ l'objet d'un recours devant le président de la Cour de droit administratif ou d
 langue française du Tribunal administratif.
 Art. 50
 
-Plaintes
-1 La compétence pour juger des prétentions pécuniaires contre les communes et le canton est réglée par
-
-les dispositions de la loi sur la justice administrative [RSB 155.21].
-2 Si un fonctionnaire chargé de l'application de la présente ordonnance contrevient à ses obligations, la
-
-procédure prévue par les dispositions concernant la responsabilité des fonctionnaires cantonaux et
-communaux est applicable.
+... [Abrogé le 29. 10. 2008]
 VI. Dispositions finales
 Art. 51
 Modification de textes législatifs
@@ -519,7 +513,6 @@ Approuvée par le Conseil fédéral le 7 juin 1979
 Appendice
 22.5.1979 O
 BL 1979/84; en vigueur dès le 1. 8. 1979
-
 Modifications
 2.12.1992 O
 BL 1992/461; en vigueur dès le 31. 12. 1992
@@ -531,3 +524,6 @@ BL 1993/753; en vigueur dès le 1. 1. 1994
 ROB 97–95; en vigueur dès le 1. 1. 1998
 25.10.2006 O
 ROB 06–116; en vigueur dès le 1. 1. 2007
+29.10.2008 O
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+administratives; en vigueur dès le 1. 1. 2009
