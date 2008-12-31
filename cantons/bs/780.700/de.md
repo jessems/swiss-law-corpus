@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.700"
 title: "Verordnung über die Gebühren des Amtes für Umwelt und Energie"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/14100/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/14101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3397"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Für Arbeiten zwischen 20 Uhr und 6 Uhr sowie an Samstagen, Sonnund Feiertagen w
 SG 153.800.
 
 1
-1. 1. 2007 75
+1. 1. 2009 81
 
 780.700
 
@@ -87,9 +87,11 @@ Gebühren des AUE: V
 Anhang: Gebührentarif
 1. stundenansätze für gebühren nach aufwand
 
-Das Baudepartement legt jährlich die Stundenansätze der einzelnen
-Kategorien von Mitarbeiterinnen und Mitarbeitern für die nach Zeitaufwand berechneten Gebühren fest. Die Mitarbeiterinnen und Mitarbeiter des Amts für Umwelt und Energie werden aufgrund ihrer
-Lohnklassen folgenden Kategorien zugeordnet.
+Das Departement für Wirtschaft, Soziales und Umwelt legt jährlich
+die Stundenansätze der einzelnen Kategorien von Mitarbeiterinnen
+und Mitarbeitern für die nach Zeitaufwand berechneten Gebühren
+fest. Die Mitarbeiterinnen und Mitarbeiter des Amts für Umwelt und
+Energie werden aufgrund ihrer Lohnklassen folgenden Kategorien zugeordnet.4)
 1. Lohnklassen 20 und höher . . . . . . . . . . . . . . . . . . . . . . Kategorie A
 2. Lohnklassen 18 und 19 . . . . . . . . . . . . . . . . . . . . . . . . . Kategorie B
 3. Lohnklassen 16 und 17 . . . . . . . . . . . . . . . . . . . . . . . . . Kategorie C
@@ -107,47 +109,27 @@ sich nach der Verordnung über die Gebühren der Baubewilligungsbehörden vom 16
 2. Wird eine Umweltverträglichkeitsprüfung im Rahmen eines anderen Verfahrens durchgeführt, so wird die Gebühr für die Prüfung des
 Umweltverträglichkeitsberichts (einschliesslich Voruntersuchung
 mit Pflichtenheft und andere Eingaben) nach Zeitaufwand berechnet und von der verfahrensleitenden Behörde erhoben.
+2.25) Entscheide über Kanalisationsbegehren
+2.3 Entscheide über Bohrungen im Untergrund
+Die Gebühr für den Entscheid über
+eine Bewilligung für Bohrungen im
+Untergrund beträgt je nach Aufwand: Fr. 150.– bis Fr. 1000.–
+
+4)
+
+Ziff. 1 geändert durch § 3 Ziff. 89 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+5)
+Ziff. 2.2 aufgehoben durch § 3 Ziff. 89 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 1. 2007 75
+1. 1. 2009 81
 
 780.700
 
 Umweltschutz
 
-2.2 Entscheide über Kanalisationsbegehren
-1. Die Gebühr für den Entscheid über die
-Einleitung von Abwasser in eine Kanalisation, die Direkteinleitung in ein Gewässer oder die Versickerung von unverschmutztem Abwasser beträgt je
-nach Aufwand: . . . . . . . . . . . . . . . . . . .
-2. In der Gebühr sind enthalten:
-a) die Protokollierung und die Prüfung
-des Gesuchs,
-b) die entwässerungstechnische Beratung, inkl. Abgabe von Massnotizen
-über die Höhenlage öffentlicher Kanalisationen,
-c) die Ausfertigung des Entscheides
-und
-d) die Bauplatzkontrollen sowie die
-Abnahme und die Funktionskontrolle von Entwässerungs- und Abwasservorbehandlungsanlagen.
-3. Die Gebühr für den Entscheid über die
-Verlängerung der Geltungsdauer einer
-Kanalisationsbewilligung beträgt je
-nach Aufwand: . . . . . . . . . . . . . . . . . . .
-4. Bei Projektänderungen (Planaustausch) beträgt die Gebühr je nach
-Aufwand: . . . . . . . . . . . . . . . . . . . . . . . .
-5. Für Entscheide über die Befreiung von
-Abwassergebühren wird eine pauschale Gebühr von . . . . . . . . . . . . . . . .
-erhoben.
-
-Fr. 50.– bis Fr. 5000.–
-
-i. Fr. 50.– bis Fr. 300.–
-i. Fr. 150.– bis Fr. 1000.–
-Fr. 50.–
-
-2.3 Entscheide über Bohrungen im Untergrund
-Die Gebühr für den Entscheid über
-eine Bewilligung für Bohrungen im
-Untergrund beträgt je nach Aufwand: Fr. 150.– bis Fr. 1000.–
 2.4 Entscheide über Abfallanlagen
 1. Die Gebühr für den Entscheid über
 eine Empfängerbewilligung für Sonderabfälle sowie über eine Betriebsbewilligung für Abfallanlagen beträgt je
@@ -155,13 +137,6 @@ nach Aufwand: . . . . . . . . . . . . . . . . . . . Fr. 200.– bis Fr. 2500.–
 2. Die Gebühr für den Entscheid über die
 Verlängerung der Geltungsdauer von
 Empfänger- und Betriebsbewilligungen beträgt je nach Aufwand: . . . . . . . Fr. 150.– bis Fr. 1000.–
-
-4
-
-Gebühren des AUE: V
-
-780.700
-
 2.5 Entscheide über Abfallentsorgung
 1. Die Gebühr für die Kontrolle von Abfalldeklarationen und den Entscheid
 über die Erteilung von Zulassungsbestätigungen zur Entsorgung von Abfällen in einer Entsorgungsanlage beträgt
@@ -182,6 +157,13 @@ Bewilligung von neuen Tankanlagen
 sowie von Instandstellungsarbeiten an
 bestehenden Tankanlagen beträgt je
 nach Aufwand: . . . . . . . . . . . . . . . . . . . Fr. 100.– bis Fr. 1000.–
+
+4
+
+Gebühren des AUE: V
+
+780.700
+
 2.7 Entscheide über Lärm und Erschütterungen
 1. Für Entscheide über die Bewilligung
 von Erleichterungen nach Art. 4 Abs. 1
@@ -200,32 +182,12 @@ nicht einhalten können,
 c) Bewilligung von besonders lärmintensiven Arbeiten.
 3. Die Gebühr für Entscheide über die
 Gewährung von Erleichterungen beträgt je nach Aufwand: . . . . . . . . . . . . . Fr. 100.– bis Fr. 1000.–
-
-5
-1. 1. 2007 75
-
-780.700
-
-Umweltschutz
-
 2.8 Andere Entscheide
 Die Gebühr für alle anderen Entscheide beträgt je nach Aufwand: . . . . Fr. 200.– bis Fr. 2000.–
 
 3. gebühren für kontrollen und dienstleistungen
 
-3.1 Gebäude- und Grundstücksentwässerung
-1. Für die Kontrolle, die Abnahme und
-das Einmessen einer Hausanschlussleitung wird eine pauschale Gebühr von Fr. 200.–
-erhoben.
-2. Für Kontrollen aus besonderem Anlass (z.B. Verstopfungen, Eindringen
-von Ratten, Wassereinbrüche, von der
-Bauherrschaft verschuldete Nachkontrollen) werden die Gebühren nach
-dem Aufwand berechnet.
-3. Für das Verschliessen von Hausanschlüssen werden folgende Gebühren
-nach dem Aufwand erhoben:
-a) für den ersten Anschluss . . . . . . . . . Fr. 400.– bis Fr. 1000.–
-b) für jeden weiteren Anschluss im
-gleichen Kanal . . . . . . . . . . . . . . . . . Fr. 100.– bis Fr. 300.–
+3.16) Gebäude- und Grundstücksentwässerung
 3.2 Tankanlagen und Heizungskontrolle
 1. Die Gebühr für die Dichtigkeitsprüfung von Tankwannen, Rückhaltebecken usw. beträgt pro Einsatz pauschal (einschliesslich Protokoll) . . . . . Fr. 400.–
 2. Die Gebühr für zusätzliche Kontrollen
@@ -235,16 +197,22 @@ Schwierigkeiten
 und stichprobenartige Überprüfungen
 bestehender Anlagen beträgt je nach
 Aufwand: . . . . . . . . . . . . . . . . . . . . . . . . Fr. 100.– bis Fr. 1000.–
-3.3 Industrie und Gewerbeabwässer
-1. Für die Kontrolle von Abwasseranlagen in Industrie- und Gewerbebetrieben sowie für die Kontrolle von Abwasservorbehandlungsanlagen werden die Gebühren nach Aufwand berechnet.
-2. Die Analysenkosten werden zusätzlich in Rechnung gestellt.
 
-6
+6)
 
-Gebühren des AUE: V
+Ziff. 3.1 aufgehoben durch § 3 Ziff. 89 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+5
+1. 1. 2009 81
 
 780.700
 
+Umweltschutz
+
+3.3 Industrie und Gewerbeabwässer
+1. Für die Kontrolle von Abwasseranlagen in Industrie- und Gewerbebetrieben sowie für die Kontrolle von Abwasservorbehandlungsanlagen werden die Gebühren nach Aufwand berechnet.
+2. Die Analysenkosten werden zusätzlich in Rechnung gestellt.
 3.4 Industrie-, Gewerbe- und Bauabfälle
 1. Für die Kontrolle der Abfallbewirtschaftung in Industrie- und Gewerbebetrieben werden die Gebühren nach Aufwand berechnet.
 2. Für die folgenden Tätigkeiten im Bereich des Baugewerbes werden
@@ -268,15 +236,14 @@ Internationalen Elektrotechnischen
 Kommission (IEC) eingesetzt. Pro
 Messung wird für die eingesetzten Geräte eine pauschale Gebühr von . . . . . Fr. 200.–
 erhoben.
-3.7 Öffentliche WC-Anlagen
-Die Gebühr für die Benutzung von öffentlichen Tax-WCs und selbstreinigenden WC-Kabinen beträgt: . . . . . . . Fr. –.50
 
-7
-1. 1. 2007 75
+6
 
 780.700
 
-Umweltschutz
+Gebühren des AUE: V
+
+3.7 7) Öffentliche WC-Anlagen
 
 4. kosten für laboruntersuchungen
 
@@ -306,6 +273,23 @@ und Energie: . . . . . . . . . . . . . . . . . . .
 a) Transport, Montage, Inbetriebnahme: . . . . . . . . . . . . . . . . . . . . . . .
 b) Benutzungsgebühr pro Tag: . . . . . .
 c) Überwachung, Reinigung, Instandhaltung: . . . . . . . . . . . . . . . . . . . . . . .
+
+7)
+
+Fr. 40.–
+Fr. 120.–
+
+Fr. 5500.– bis Fr. 7000.–
+Fr. 200.–
+nach Aufwand
+
+Ziff. 3.7 aufgehoben durch § 3 Ziff. 89 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+7
+1. 1. 2009 81
+
+780.700
 d) Rabatte auf die Benutzungsgebühr
 bei länger dauernden Einsätzen:
 – vom 61. bis zum 180. Tag: . . . . . . .
@@ -316,48 +300,29 @@ bei länger dauernden Einsätzen:
 wird deren Aufwand zusätzlich in
 Rechnung gestellt.
 
-8
+Umweltschutz
 
-Fr. 40.–
-Fr. 120.–
-
-Fr. 5500.– bis Fr. 7000.–
-Fr. 200.–
-nach Aufwand
 15%
 25%
 35%
 60%
 
-Gebühren des AUE: V
-
-780.700
-
-6. gebühren für den einsatz von geräten, maschinen und
-
+6.8) gebühren für den einsatz von geräten, maschinen und
 fahrzeugen
-Für den Einsatz von Fahrzeugen, Maschinen und Materialien werden folgende Gebühren erhoben:
-1. Für Fahrzeuge (ohne Chauffeur oder
-Chauffeuse und ohne Begleitung):
-– Personenwagen AUE . . . . . . . . . . . Fr. 30.– pro Std.
-– Kanalfernsehwagen . . . . . . . . . . . . . Fr. 110.– pro Std.
-– Hochdruckspülwagen inkl. Kilometergebühr . . . . . . . . . . . . . . . . . . . . . Fr. 120.– pro Std.
-– Kastenwagen mit Entstopfungsgeräten . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.– pro Std.
-– Kranwagen . . . . . . . . . . . . . . . . . . . . Fr. 50.– pro Std.
-– Spezialfahrzeuge (z.B. Vermessungswagen, Werkzeugwagen) . . . . Fr. 50.– pro Std.
-– Kilometergebühr für Kastenwagen,
-Kranwagen und Spezialfahrzeuge . Fr. 1.15 pro km
-2. Für Geräte und Material:
-– Hydromat, Hochdruckgerät . . . . . . Fr. 60.– pro Std.
-– Magnetband, Videoband . . . . . . . . . Fr. 25.– pro Std.
-– Protokoll von Kanalfernsehkontrollen . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.– pro Einsatz
-– Kontrollgerät für die Dichtheitsprüfung von Tankwannen, Rückhaltebecken usw. (max. 3 Tage pro Einsatz) . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 400.– pro Einsatz
-3. Für mobile Toilettenanlagen
-– Grundgebühr Kantonsgebiet . . . . . Fr. 120.–
-– Grundgebühr ausserkantonal . . . . . Fr. 180.–
-– Benutzergebühr 1.–5. Betriebstag . Fr. 60.– pro Tag
-– Benutzergebühr ab 6. Betriebstag . Fr. 30.– pro Tag
-– Transport, Montage/Demontage . . nach Aufwand
 
-9
-1. 1. 2007 75
+Für den Einsatz von Fahrzeugen, Maschinen und Materialien werden folgende Gebühren erhoben:
+1. Für Fahrzeuge (ohne Chauffeur oder Chauffeuse und ohne Begleitung):
+– Personenwagen . . . . . . . . . . . . . . . . . . . . . . . Fr. 30 pro Std.
+– Lieferwagen . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50 pro Std.
+– Kilometergebühr für Personenwagen . . . . . Fr. –.60
+– Kilometergebühr für Lieferwagen . . . . . . . . Fr. 1.20
+2. Für Geräte und Material:
+– Kontrollgerät für die Dichtheitsprüfung von
+Tankwannen, Rückhaltebecken usw.
+(max. 3 Tage pro Einsatz) . . . . . . . . . . . . . . . Fr. 400 pro Einsatz
+
+8)
+
+8
+
+Ziff. 6 in der Fassung von § 3 Ziff. 89 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
