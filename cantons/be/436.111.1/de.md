@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/114185/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/114229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -40,8 +40,9 @@ bisherigen Buchstaben b bis f]
 
 d
 
-das Verfahren der Ernennung von ordentlichen und ausserordentlichen Professorinnen und
-Professoren, [Die Buchstaben c bis g entsprechen den bisherigen Buchstaben b bis f]
+das Verfahren der Anstellung [Fassung vom 15. 10. 2008] von ordentlichen und
+ausserordentlichen Professorinnen und Professoren, [Die Buchstaben c bis g entsprechen den
+bisherigen Buchstaben b bis f]
 
 e
 
@@ -92,7 +93,6 @@ Publikation, zugänglich gemacht werden, grundsätzlich vertraulich.
 2 Eine vorherige Einsichtnahme durch Dritte setzt die Zustimmung der betreffenden Forscherin oder des
 
 betreffenden Forschers voraus.
-
 3 Die Fakultäten und ihre Institute sowie die weiteren Organisationseinheiten sorgen dafür, dass
 
 Forschungsergebnisse der Öffentlichkeit zugänglich gemacht werden, soweit nicht überwiegende
@@ -127,6 +127,11 @@ kantonale Personalgesetzgebung.
 
 personalrechtliches Reglement erlassen, in dem sie namentlich Altersgrenzen oder Beschäftigungsgrade
 für Dozenten- oder Assistentenkategorien festlegt.
+3 Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte fallen unter den
+
+Geltungsbereich dieser Verordnung, soweit sie nicht der Spitalgesetzgebung unterstehen. [Eingefügt am
+17. 12. 2008]
+
 Art. 5a [Eingefügt am 12. 3. 2008]
 Stellenbewirtschaftung
 1 Die Universitätsleitung ist für die Stellenbewirtschaftung sowie das Personalcontrolling verantwortlich.
@@ -134,19 +139,25 @@ Stellenbewirtschaftung
 
 Art. 6
 Anstellung
-1 Die Universitätsleitung ernennt die Mitarbeiterinnen und Mitarbeiter auf Antrag des zuständigen Instituts,
+1 Die Universitätsleitung stellt die Mitarbeiterinnen und Mitarbeiter auf Antrag des zuständigen Instituts,
 
-der zuständigen Fakultät oder einer anderen zuständigen Organisationseinheit. Vorbehalten bleibt Artikel
-14 Absatz 1.
-2 Die Universitätsleitung ernennt die Mitarbeiterinnen und Mitarbeiter grundsätzlich durch Verfügung. Die
+der zuständigen Fakultät oder einer anderen zuständigen Organisationseinheit an. [Fassung vom 15. 10.
+2008]. Vorbehalten bleibt Artikel 14 Absatz 1.
+2 Die Universität stellt die Mitarbeiterinnen und Mitarbeiter durch öffentlich-rechtlichen Vertrag in der
 
-Begründung von Anstellungsverhältnissen durch öffentlichrechtlichen Vertrag gemäss Artikel 49 Absatz 1
-und im Rahmen der Personalgesetzgebung bleibt vorbehalten.
+Regel unbefristet an. [Fassung vom 15. 10. 2008]
+Art. 6a [Eingefügt am 17. 12. 2008]
+Befristung
+Soweit Assistenzprofessorinnen und Assistenzprofessoren, Lehrbeauftragte, Assistentinnen und
+Assistenten sowie durch Drittmittel oder durch befristete Mittel finanzierte Mitarbeiterinnen und Mitarbeiter
+befristet angestellt werden, gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004
+(Personalgesetz, PG [BSG 153.01]) nicht.
 Art. 7 [Fassung vom 18. 5. 2005]
 Gehalt
 Die Universitätsleitung legt auf Antrag des zuständigen Instituts, der zuständigen Fakultät oder einer
 anderen zuständigen Organisationseinheit das Anfangsgehalt einer Mitarbeiterin oder eines Mitarbeiters
 im Rahmen der Personalgesetzgebung fest.
+
 Art. 8
 Personalarbeit
 1 Die Mitarbeiterinnen und Mitarbeiter mit Vorgesetztenfunktion sind für Auswahl, Führung, Betreuung und
@@ -158,7 +169,6 @@ Vorgesetztenfunktion. Sie sorgt für ein entsprechendes Weiter- und Fortbildungs
 3 Die Universitätsleitung fördert in Zusammenarbeit mit den Fakultäten und deren Instituten sowie den
 
 weiteren Organisationseinheiten die Weiter- und Fortbildung der Mitarbeiterinnen und Mitarbeiter.
-
 2. Dozentinnen und Dozenten
 2.1 Gemeinsame Bestimmungen
 Art. 9 [Fassung vom 12. 3. 2008]
@@ -190,7 +200,7 @@ die Gastdozentinnen und Gastdozenten,
 
 g
 
-die Oberärztinnen l und Oberärzte l, welche nicht der Spitalgesetzgebung unterstehen.
+die Oberärztinnen I und die Oberärzte I. [Fassung vom 17. 12. 2008]
 
 Art. 10
 Dienstort, Arbeitsplatzverlegung
@@ -224,6 +234,7 @@ Zeitguthaben gemäss Artikel 129a und 129b der Personalverordnung vom 18. Mai 20
 
 2.2 Ordentliche Professorinnen und Professoren
 Art. 12
+
 Voraussetzungen
 Die Anstellung als ordentliche Professorin oder als ordentlicher Professor setzt voraus
 a
@@ -239,7 +250,6 @@ c
 Führungserfahrung, soweit für die betreffende Stelle notwendig.
 
 Art. 13
-
 Aufgaben
 1 Ordentliche Professorinnen und Professoren nehmen ihre Aufgaben in Lehre, Forschung und
 
@@ -254,27 +264,28 @@ beziehungsweise als Mitdirektorin oder Mitdirektor ein Institut oder eine andere
 5 Sie wirken an der Selbstverwaltung der Universität mit.
 
 Art. 14
-Ernennung
-1 Der Regierungsrat ernennt die ordentlichen Professorinnen und Professoren. Das Verfahren der
+Anstellung [Fassung vom 15. 10. 2008]
+1 Der Regierungsrat stellt die ordentlichen Professorinnen und Professoren an. [Fassung vom 15. 10. 2008]
 
-Ernennung richtet sich nach Artikel 60 bis 71.
-2 Der Regierungsrat legt im Ernennungsbeschluss den Lehr- und Forschungsauftrag sowie die weiteren
+Das Verfahren der Anstellung [Fassung vom 15. 10. 2008] richtet sich nach Artikel 60 bis 71.
+2 Der Regierungsrat legt im Anstellungsbeschluss [Fassung vom 15. 10. 2008] den Lehr- und
 
-Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
+Forschungsauftrag sowie die weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
 3 Die Universitätsleitung legt im Einvernehmen mit der Erziehungsdirektion das Anfangsgehalt einer
 
 ordentlichen Professorin oder eines ordentlichen Professors fest.
-4 Sie kann einer ordentlichen Professorin oder einem ordentlichen Professor bei der Ernennung einen
+4 Sie kann einer ordentlichen Professorin oder einem ordentlichen Professor bei der Anstellung [Fassung
 
-angemessenen Beitrag an die Umzugskosten gewähren.
+vom 15. 10. 2008] einen angemessenen Beitrag an die Umzugskosten gewähren.
+
 Art. 15
 Beitrag an den Einkauf in die Pensionskasse
 1. Grundsatz
 1 Die Universitätsleitung kann einer ordentlichen Professorin oder einem ordentlichen Professor bei der
 
-Ernennung einen Beitrag für den Einkauf in die Bernische Pensionskasse gewähren, wenn die
-Einkaufssumme abzüglich der Austrittsleistungen früherer Vorsorgeeinrichtungen 40 Prozent des
-Anfangsjahresgehalts (13 Monatsgehälter, ohne Sozialzulagen) übersteigt.
+Anstellung [Fassung vom 15. 10. 2008] einen Beitrag für den Einkauf in die Bernische Pensionskasse
+gewähren, wenn die Einkaufssumme abzüglich der Austrittsleistungen früherer Vorsorgeeinrichtungen 40
+Prozent des Anfangsjahresgehalts (13 Monatsgehälter, ohne Sozialzulagen) übersteigt.
 2 Der Beitragssatz liegt bei höchstens 5/9 der Einkaufssumme. Der Höchstbetrag beträgt 200 000
 
 Franken.
@@ -297,6 +308,7 @@ Prozent des gesamten Darlehens.
 4 Das Darlehen wird bei Erreichen der Altersgrenze, bei Tod oder bei Invalidität der Darlehensnehmerin
 
 oder des Darlehensnehmers in einen nicht rückzahlbaren Beitrag umgewandelt.
+
 Art. 17
 Auflösungsfrist und -termin, Altersgrenze
 1 Die ordentliche Professorin oder der ordentliche Professor sowie der Regierungsrat können das
@@ -306,7 +318,6 @@ auflösen.
 2 Der Regierungsrat kann einer ordentlichen Professorin oder einem ordentlichen Professor aus einem
 
 wichtigen Grund eine kürzere Frist gewähren oder einen anderen Termin genehmigen.
-
 3 Die ordentlichen Professorinnen und Professoren treten spätestens auf Ende des Semesters zurück, in
 
 dem sie ihr 65. Altersjahr vollenden.
@@ -351,18 +362,19 @@ Instituts oder einer anderen Organisationseinheit wahr.
 
 Organisationseinheiten mit.
 Art. 21
-Ernennung
-1 Die Universitätsleitung ernennt die ausserordentlichen Professorinnen und Professoren. Das Verfahren
+Anstellung [Fassung vom 15. 10. 2008]
+1 Die Universitätsleitung stellt die ausserordentlichen Professorinnen und Professoren an. [Fassung vom
 
-der Ernennung richtet sich nach Artikel 60 bis 71.
-2 Die Universitätsleitung legt in der Ernennungsverfügung den Lehr- und Forschungsauftrag sowie die
+15. 10. 2008] Das Verfahren der Anstellung [Fassung vom 15. 10. 2008] richtet sich nach Artikel 60 bis 71.
+2 Die Universitätsleitung legt im Anstellungsvertrag [Fassung vom 15. 10. 2008] den Lehr- und
 
-weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
+Forschungsauftrag sowie die weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
 3 Sie kann einer ausserordentlichen Professorin oder einem ausserordentlichen Professor bei der
 
-Ernennung einen angemessenen Beitrag an die Umzugskosten gewähren.
+Anstellung [Fassung vom 15. 10. 2008] einen angemessenen Beitrag an die Umzugskosten gewähren.
 Art. 22
 Auflösungstermin, Altersgrenze
+
 1 Die ausserordentliche Professorin oder der ausserordentliche Professor sowie die Universitätsleitung
 
 können das Anstellungsverhältnis unter Wahrung einer Frist von sechs Monaten jeweils auf Ende eines
@@ -374,7 +386,6 @@ genehmigen. [Fassung vom 4. 7. 2001]
 3 Die ausserordentlichen Professorinnen und Professoren treten spätestens auf Ende des Semesters
 
 zurück, in dem sie ihr 65. Altersjahr vollenden.
-
 4 Die Universitätsleitung kann aus sachlichen Gründen den Rücktritt auf Ende des Monats bewilligen, in
 
 dem die ausserordentliche Professorin oder der ausserordentliche Professor das 65. Altersjahr vollendet.
@@ -427,6 +438,7 @@ Aufgaben
 4 Sie sind innerhalb ihres Forschungs- und Lehrauftrags selbständig und verantwortlich.
 
 Art. 26a [Eingefügt am 27. 8. 2003]
+
 Evaluation der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“
 1 Die Leistungen der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“ werden
 
@@ -438,7 +450,6 @@ der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“.
 
 ihre oder seine wissenschaftliche Entwicklung zurück, so wandelt die Universitätsleitung die Anstellung in
 eine solche ohne „tenure track“ um oder entlässt die Assistenzprofessorin oder den Assistenzprofessor.
-
 4 Bei gesamtuniversitären Assistenzprofessuren mit „tenure track“ ist die der betreffenden Einheit
 
 zugeordnete ständige Kommission für die Einsetzung eines Fachausschusses und die Berichterstattung
@@ -449,21 +460,21 @@ welchen Voraussetzungen eine Anstellung als Assistenzprofessorin oder Assistenzp
 track“ in eine solche ohne „tenure track“ umzuwandeln oder die Assistenzprofessorin oder der
 Assistenzprofessor zu entlassen ist.
 Art. 27 [Fassung vom 27. 8. 2003]
-Ernennung
-1 Für die Vorbereitung der Ernennung von Assistenzprofessorinnen und Assistenzprofessoren mit „tenure
+Anstellung [Fassung vom 15. 10. 2008]
+1 Für die Vorbereitung der Anstellung [Fassung vom 15. 10. 2008] von Assistenzprofessorinnen und
 
-track“ setzt die betroffene Fakultät eine Ernennungskommission ein. Die Artikel 64 und 65 sind
-sinngemäss anwendbar.
-2 Die Universitätsleitung legt das Verfahren für die Vorbereitung der Ernennung der übrigen
+Assistenzprofessoren mit „tenure track“ setzt die betroffene Fakultät eine Anstellungskommission [Fassung
+vom 15. 10. 2008] ein. Die Artikel 64 und 65 sind sinngemäss anwendbar.
+2 Die Universitätsleitung legt das Verfahren für die Vorbereitung der Anstellung [Fassung vom 15. 10. 2008]
 
-Assistenzprofessorinnen und Assistenzprofessoren fest.
-3 Für die Vorbereitung der Ernennung von gesamtuniversitären Assistenzprofessuren mit „tenure track“ ist
+der übrigen Assistenzprofessorinnen und Assistenzprofessoren fest.
+3 Für die Vorbereitung der Anstellung [Fassung vom 15. 10. 2008] von gesamtuniversitären
 
-die der betreffenden Einheit zugeordnete ständige Kommission für die Einsetzung der
-Ernennungskommission zuständig.
-4 Die Universitätsleitung legt bei der Ernennung den Forschungsund Lehrauftrag der
+Assistenzprofessuren mit „tenure track“ ist die der betreffenden Einheit zugeordnete ständige Kommission
+für die Einsetzung der Anstellungskommission [Fassung vom 15. 10. 2008] zuständig.
+4 Die Universitätsleitung legt bei der Anstellung [Fassung vom 15. 10. 2008] den Forschungsund
 
-Assistenzprofessorinnen und der Assistenzprofessoren fest. [Fassung vom 28. 6. 2006]
+Lehrauftrag der Assistenzprofessorinnen und der Assistenzprofessoren fest. [Fassung vom 28. 6. 2006]
 Art. 28
 Befristung
 1 Die Dauer der Anstellung als Assistenzprofessorin oder als Assistenzprofessor ist unabhängig vom
@@ -475,28 +486,7 @@ in begründeten Fällen höchstens um zwei weitere Jahre verlängert werden.
 3 Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
 
 Art. 29
-Auflösungstermin und -fristen
-1 Die Assistenzprofessorin oder der Assistenzprofessor sowie die Universitätsleitung können das
-
-Anstellungsverhältnis unter Wahrung der folgenden Fristen jeweils auf Ende eines Monats auflösen:
-a
-
-bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
-
-b
-
-bei einer Anstellungsdauer von ein bis drei Jahren: zwei Monate,
-
-c
-
-bei einer Anstellungsdauer von mehr als drei Jahren: drei Monate.
-
-2 Für die Berechnung der Anstellungsdauer wird die gesamte, ununterbrochene Anstellung an der
-
-betreffenden Organisationseinheit berücksichtigt.
-3 Die Universitätsleitung kann einer Assistenzprofessorin oder einem Assistenzprofessor aus einem
-
-wichtigen Grund eine kürzere Frist gewähren.
+... [Aufgehoben am 17. 12. 2008]
 2.5 Hauptamtliche Dozentinnen und Dozenten
 Art. 30 [Fassung vom 13. 4. 2005]
 Voraussetzungen
@@ -510,15 +500,15 @@ Dienstleistung im Rahmen ihres Instituts oder einer anderen Organisationseinheit
 2 Sie sind innerhalb ihres Lehr- und Forschungsauftrags selbständig und verantwortlich.
 
 Art. 32
-Ernennung
+
+Anstellung [Fassung vom 15. 10. 2008]
 1 Hauptamtliche Dozentinnen und Dozenten stehen zur Universität in einem ganz- oder teilzeitlichen
 
 Anstellungsverhältnis.
-2 Die Universitätsleitung legt in der Ernennungsverfügung den Lehr- und Forschungsauftrag einer
+2 Die Universitätsleitung legt im Anstellungsvertrag [Fassung vom 15. 10. 2008] den Lehr- und
 
-hauptamtlichen Dozentin oder eines hauptamtlichen Dozenten sowie allfällige weitere Aufgaben fest.
-[Fassung vom 13. 4. 2005]
-
+Forschungsauftrag einer hauptamtlichen Dozentin oder eines hauptamtlichen Dozenten sowie allfällige
+weitere Aufgaben fest. [Fassung vom 13. 4. 2005]
 Art. 33
 Auflösungstermin, Altersgrenze
 1 Die hauptamtliche Dozentin oder der hauptamtliche Dozent sowie die Universitätsleitung können das
@@ -534,9 +524,9 @@ dem sie ihr 65. Altersjahr vollenden.
 
 dem die hauptamtliche Dozentin oder der hauptamtliche Dozent das 65. Altersjahr vollendet.
 2.5a Oberärztinnen I und Oberärzte I [Eingefügt am 4. 7. 2001]
-Art. 33a [Eingefügt am 4. 7. 2001]
-Für die Oberärztinnen I und Oberärzte I, die nicht der Spitalgesetzgebung unterstehen, gelten
-grundsätzlich die Bestimmungen über die hauptamtlichen Dozentinnen und Dozenten.
+Art. 33a [Fassung vom 17. 12. 2008]
+Für die Oberärztinnen I und Oberärzte I gelten grundsätzlich die Bestimmungen über die hauptamtlichen
+Dozentinnen und Dozenten.
 2.6 Lehrbeauftragte
 Art. 34
 Lehrauftrag
@@ -546,10 +536,10 @@ Lehrauftrag
 
 Art. 35
 Anstellung
-1 Die Anstellungsverfügung von Lehrbeauftragten darf von der Personalgesetzgebung abweichende
+1 Der Anstellungsvertrag [Fassung vom 15. 10. 2008] von Lehrbeauftragten darf von der
 
-Regelungen treffen hinsichtlich Auflösungsterminen, -fristen und -gründen, Nebenbeschäftigungen, Ferien,
-Urlaubs, Lohnfortzahlung bei Krankheit oder Unfall sowie bezahlten Geburtsurlaubs.
+Personalgesetzgebung abweichende Regelungen treffen hinsichtlich Auflösungsterminen, -fristen und gründen, Nebenbeschäftigungen, Ferien, Urlaubs, Lohnfortzahlung bei Krankheit oder Unfall sowie
+bezahlten Geburtsurlaubs.
 2 Die zwingenden Mindestansprüche gemäss Schweizerischem Obligationenrecht sind gewährleistet.
 
 Art. 36
@@ -576,11 +566,10 @@ Die Gastdozentinnen und Gastdozenten sind Dozentinnen und Dozenten von anderen, 
 ausländischen Hochschulen, die vorübergehend an der Universität Bern tätig sind.
 Art. 40
 Anstellung, Entschädigung
-1 Die Anstellungsverfügung von Gastdozentinnen und Gastdozenten darf von der Personalgesetzgebung
+1 Der Anstellungsvertrag [Fassung vom 15. 10. 2008] von Gastdozentinnen und Gastdozenten darf von der
 
-abweichende Regelungen treffen hinsichtlich Auflösungsterminen, -fristen und -gründen,
-Nebenbeschäftigungen, Ferien, Urlaubs, Lohnfortzahlung bei Krankheit oder Unfall sowie bezahlten
-Geburtsurlaubs.
+Personalgesetzgebung abweichende Regelungen treffen hinsichtlich Auflösungsterminen, -fristen und gründen, Nebenbeschäftigungen, Ferien, Urlaubs, Lohnfortzahlung bei Krankheit oder Unfall sowie
+bezahlten Geburtsurlaubs.
 2 Die zwingenden Mindestansprüche gemäss Schweizerischem Obligationenrecht sind gewährleistet.
 3 Für ihre Tätigkeit entschädigte Gastdozentinnen und Gastdozenten werden während der Dauer ihres
 
@@ -588,7 +577,7 @@ Aufenthalts in eine Gehaltsklasse eingereiht oder erhalten einen bezahlten Lehra
 Pauschalbetrag.
 3. Assistentinnen und Assistenten
 3.1 Gemeinsame Bestimmungen
-Art. 41
+Art. 41 [Fassung vom 17. 12. 2008]
 Kategorien
 Assistentinnen und Assistenten sind
 a
@@ -597,132 +586,160 @@ die Oberassistentinnen und Oberassistenten,
 
 b
 
-die Oberärztinnen II und Oberärzte II, die nicht der Spitalgesetzgebung unterstehen, [Fassung
-vom 4. 7. 2001]
+die Oberärztinnen II und die Oberärzte II,
 
 c
 
-die wissenschaftlichen Assistentinnen und Assistenten, [Entspricht dem bisherigen Buchstaben b]
+die wissenschaftlichen Assistentinnen und Assistenten mit Dissertation,
 
 d
 
-die Assistenzärztinnen und -ärzte, die nicht der Spitalgesetzgebung unterstehen, [Eingefügt am 4.
-7. 2001]
+die wissenschaftlichen Assistentinnen und Assistenten,
 
 e
 
-die Hilfsassistentinnen und Hilfsassistenten. [Entspricht dem bisherigen Buchstaben c]
+die Assistenzärztinnen und die Assistenzärzte,
 
-Art. 42
-Auflösungstermin und -fristen
-1 Die Assistentin oder der Assistent sowie die Universitätsleitung können das Anstellungsverhältnis unter
+f
 
-Wahrung der folgenden Fristen jeweils auf Ende eines Monats auflösen:
-a
+die Doktorandinnen und Doktoranden,
 
-bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
+g
 
-b
+die Hilfsassistentinnen und Hilfsassistenten.
 
-bei einer Anstellungsdauer von ein bis drei Jahren: zwei Monate,
+Art. 42 [Fassung vom 17. 12. 2008]
+Befristung und Verlängerung
+1 Die Dauer der Anstellung als Assistentin oder Assistent ist befristet.
+2 Die Universitätsleitung kann die Anstellungsdauer ausnahmsweise verlängern. Der Grund für die
 
-c
+Verlängerung muss in der Assistentin oder im Assistenten selbst liegen.
+3 Die Dauer der Verlängerungen darf während der gesamten Assistenzzeit zwei Jahre nicht übersteigen.
 
-bei einer Anstellungsdauer von mehr als drei Jahren: drei Monate.
+An die Assistenzzeit angerechnet werden alle Anstellungen in einer Assistenzkategorie mit Ausnahme der
+Anstellung als Hilfsassistentin oder Hilfsassistent.
+4 Unbezahlte Urlaube werden nicht an die Anstellungsdauer angerechnet.
 
-2 Für die Berechnung der Anstellungsdauer wird die gesamte, ununterbrochene Anstellung an der
-
-betreffenden Organisationseinheit berücksichtigt.
-3 Die Universitätsleitung kann einer Assistentin oder einem Assistenten aus einem wichtigen Grund eine
-
-kürzere Frist gewähren.
-3.2 Oberassistentinnen und Oberassistenten, Oberärztinnen und Oberärzte II, wissenschaftliche
-Assistentinnen und Assistenten sowie Assistenzärztinnen und Assistenzärzte [Titel Fassung vom 4.
-7. 2001]
+3.2 Oberassistentinnen und Oberassistenten, Oberärztinnen II und Oberärzte II, wissenschaftliche
+Assistentinnen und Assistenten mit Dissertation sowie Assistenzärztinnen und Assistenzärzte
+[Titel Fassung vom 17. 12. 2008]
 
 Art. 43
 Ziel
-
 Die Assistenz dient der wissenschaftlichen Weiterqualifizierung und dem Erwerb beruflicher Erfahrung.
+
 Art. 44
 Voraussetzungen
 1 Die Anstellung als Oberassistentin oder als Oberassistent setzt ein Doktorat voraus.
 2 Die Anstellung als Oberärztin II oder als Oberarzt II setzt ein Eidgenössisches Ärztediplom, ein
 
-Fakultätsdiplom oder einen gleichwertigen ausländischen Studienabschluss und in der Regel einen
-Abschluss als Fachärztin oder als Facharzt voraus. [Fassung vom 4. 7. 2001]
-3 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher Assistent setzt ein Lizenziat,
+Fakultätsdiplom oder einen gleichwertigen Studienabschluss und in der Regel einen Abschluss als
+Fachärztin oder als Facharzt voraus. [Fassung vom 17. 12. 2008]
+3 Die Anstellung als wissenschaftliche Assistentin oder als wissenschaftlicher Assistent setzt ein Doktorat
 
-einen Master einer schweizerischen universitären Hochschule, einen gleichwertigen Abschluss einer
-Hochschule oder ein gleichwertiges Staatsexamen voraus. [Fassung vom 28. 6. 2006]
+voraus. [Fassung vom 17. 12. 2008]
 4 Die Anstellung als Assistenzärztin oder als Assistenzarzt setzt ein Eidgenössisches Ärztediplom, ein
 
-Fakultätsdiplom oder einen gleichwertigen ausländischen Studienabschluss voraus. [Eingefügt am 4. 7.
-2001]
-
-Art. 45
+Fakultätsdiplom oder einen gleichwertigen Studienabschluss voraus. [Fassung vom 17. 12. 2008]
+Art. 45 [Fassung vom 17. 12. 2008]
 Aufgaben
-1 Assistentinnen und Assistenten gemäss Artikel 41 Buchstaben a bis d arbeiten in Lehre, Forschung und
+1 Oberassistentinnen und Oberassistenten, Oberärztinnen II und Oberärzte II, Assistenzärztinnen und
 
-gegebenenfalls Dienstleistung ihres Instituts oder einer anderen Organisationseinheit mit. [Fassung vom 4.
-7. 2001]
-2 Sie verfolgen zugleich ihre eigenen wissenschaftlichen Arbeiten, namentlich Dissertation oder
+Assistenzärzte sowie Assistentinnen und Assistenten mit Dissertation arbeiten in Lehre, Forschung und
+gegebenenfalls Dienstleistung ihres Instituts oder einer anderen Organisationseinheit mit.
+2 Oberassistentinnen und Oberassistenten sowie Assistentinnen und Assistenten mit Dissertation
 
-Habilitation.
-3 Sie sind berechtigt, einen Drittel der Arbeitszeit für eigene wissenschaftliche Arbeiten, namentlich
+verfolgen in der Regel zugleich ihre eigenen wissenschaftlichen Arbeiten, namentlich die Habilitation.
+Wenn eine eigene wissenschaftliche Arbeit vorgesehen ist, kann mindestens ein Drittel der Arbeitszeit
+dafür verwendet werden.
+3 Oberärztinnen II und Oberärzte II sowie Assistenzärztinnen und -ärzte verfolgen ihre fachliche
 
-Dissertation oder Habilitation, sowie Weiter- und Fortbildung zu verwenden.
+Weiterqualifizierung. Sie sind in der Regel berechtigt, die für die fachliche Qualifikation notwendige Ausund Weiterbildung im Rahmen ihrer Arbeitszeit zu absolvieren.
 Art. 46
 Befristung
-1 Die Dauer der Anstellung als Assistentin oder als Assistent gemäss Artikel 41 Buchstaben a bis d ist
+1 Die Dauer der Anstellung als Oberassistentin oder Oberassistent, Oberärztin II oder Oberarzt II,
 
-unabhängig vom Beschäftigungsgrad auf höchstens sechs Jahre befristet. [Fassung vom 4. 7. 2001]
-2 Sie beträgt bei einer Anstellung als wissenschaftliche Assistentin und als Oberassistentin oder als
+Assistenzärztin oder Assistenzarzt sowie Assistent oder Assistentin mit Dissertation ist, unabhängig vom
+Beschäftigungsgrad, auf höchstens sechs Jahre befristet. [Fassung vom 17. 12. 2008]
+2 Sie beträgt bei einer Anstellung als wissenschaftliche Assistentin mit Dissertation und als
 
-wissenschaftlicher Assistent und als Oberassistent sowie als Assistenzärztin und Oberärztin II oder als
-Assistenzarzt und Oberarzt II zusammen höchstens zehn Jahre. [Fassung vom 4. 7. 2001]
-3 In begründeten Ausnahmefällen kann die Universitätsleitung die Anstellungsdauer einmalig für eine
-
-begrenzte Zeit verlängern. [Fassung vom 4. 7. 2001]
+Oberassistentin oder als wissenschaftlicher Assistent mit Dissertation und als Oberassistent sowie als
+Assistenzärztin und Oberärztin II oder als Assistenzarzt und Oberarzt II zusammen höchstens zehn Jahre.
+[Fassung vom 17. 12. 2008]
+3 ... [Aufgehoben am 17. 12. 2008]
 4 Oberärztinnen II und Oberärzte II können unbefristet angestellt werden, sofern sie vornehmlich
 
 Dienstleistungsaufgaben erfüllen. [Eingefügt am 4. 7. 2001]
-5 Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet. [Entspricht dem bisherigen Absatz 3]
+5 ... [Aufgehoben am 17. 12. 2008]
 
-3.3 Hilfsassistentinnen und Hilfsassistenten
-Art. 47
+3.2a Wissenschaftliche Assistentinnen und Assistenten [Eingefügt am 17. 12. 2008]
+Art. 46a [Eingefügt am 17. 12. 2008]
+Ziel
+Die Assistenz dient dem Erwerb von Berufserfahrung in einem wissenschaftlichen Umfeld.
+Art. 46b [Eingefügt am 17. 12. 2008]
 Voraussetzungen
-1 Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt die Immatrikulation als Studierende oder
+Die Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent setzt ein Lizenziat,
+einen Master einer schweizerischen universitären Hochschule, einen gleichwertigen Abschluss einer
+Hochschule oder ein Staatsexamen voraus.
+Art. 46c [Eingefügt am 17. 12. 2008]
+Aufgaben
+1 Wissenschaftliche Assistentinnen und Assistenten arbeiten in Lehre, Forschung und gegebenenfalls
 
-als Studierender der Universität Bern voraus. Ausnahmen aus wichtigen Gründen können für Studierende
-erfolgen, die an einer andern Hochschule immatrikuliert sind. [Fassung vom 28. 6. 2006]
-2 Die Anstellung als Hilfsassistentin oder als Hilfsassistent nach Abschluss des Lizenziats- oder des
+Dienstleistung ihres Instituts oder einer anderen Organisationseinheit mit.
 
-Masterstudiums setzt voraus [Einleitungssatz Fassung vom 28. 6. 2006]
-a
+2 In begründeten Fällen kann das Verfassen einer Dissertation vereinbart werden. Für diese Arbeit kann
 
-Immatrikulation als Doktorandin oder als Doktorand und
-
-b
-
-ausschliessliches Ziel der Promovierung.
-
-Art. 48
+ein Drittel der Arbeitszeit verwendet werden.
+Art. 46d [Eingefügt am 17. 12. 2008]
 Befristung
-1 Die Dauer der Anstellung als Hilfsassistentin oder als Hilfsassistent ist unabhängig vom
+Die Dauer der Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist,
+unabhängig vom Beschäftigungsgrad, auf höchstens vier Jahre befristet.
+3.2b Doktorandinnen und Doktoranden [Eingefügt am 17. 12. 2008]
+Art. 46e [Eingefügt am 17. 12. 2008]
+Ziel
+Das Doktorat dient der wissenschaftlichen Qualifizierung.
+Art. 46f [Eingefügt am 17. 12. 2008]
+Voraussetzungen
+Die Anstellung als Doktorandin oder Doktorand setzt ein Lizenziat, einen Master einer schweizerischen
+universitären Hochschule, einen gleichwertigen Abschluss einer Hochschule oder ein Staatsexamen
+voraus.
+Art. 46g [Eingefügt am 17. 12. 2008]
+Aufgaben
+1 Doktorandinnen oder Doktoranden verfassen eine Dissertation.
+2 Sie können mit einem Beschäftigungsgrad von maximal zehn Prozent in Lehre und Forschung ihres
 
-Beschäftigungsgrad auf höchstens vier Jahre befristet. [Fassung vom 4. 7. 2001]
-2 Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
+Instituts oder einer anderen Organisationseinheit mitarbeiten.
+3 Neben der Anstellung als Doktorandin oder Doktorand ist eine zusätzliche Anstellung als
 
+wissenschaftliche Assistentin oder wissenschaftlicher Assistent mit einem Beschäftigungsgrad von
+höchstens 25 Prozent möglich.
+Art. 46h [Eingefügt am 17. 12. 2008]
+Befristung
+Die Dauer der Anstellung als Doktorandin oder Doktorand ist, unabhängig vom Beschäftigungsgrad, auf
+höchstens vier Jahre befristet.
+Art. 46i [Eingefügt am 17. 12. 2008]
+Entschädigung
+Die Entschädigung der Doktorandinnen und Doktoranden richtet sich nach dem allgemeinen
+Ausführungsreglement des nationalen Forschungsrates zum Reglement vom 14. Dezember 2007 des
+Schweizerischen Nationalfonds über die Gewährung von Beiträgen.
+3.3 Hilfsassistentinnen und Hilfsassistenten
+Art. 47 [Fassung vom 17. 12. 2008]
+Voraussetzung
+Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt in der Regel einen Bachelor einer
+schweizerischen universitären Hochschule oder einen gleichwertigen Abschluss einer Hochschule in der
+entsprechenden Studienrichtung und in der Regel die Immatrikulation als Studentin oder Student der
+Universität Bern voraus.
+Art. 48 [Fassung vom 17. 12. 2008]
+Befristung
+Die Dauer der Anstellung als Hilfsassistentin oder als Hilfsassistent ist, unabhängig vom
+Beschäftigungsgrad, auf höchstens vier Jahre befristet.
 4. Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter
 Art. 49
-Entstehung des Anstellungsverhältnisses
-1 Mitarbeiterinnen und Mitarbeiter, deren Gehalt durch Drittmittel finanziert wird, werden durch
 
-öffentlichrechtlichen Vertrag angestellt.
-2 Vertragsparteien sind die Universität, handelnd durch die Universitätsleitung, und die Mitarbeiterin oder
-
-der Mitarbeiter.
+... [Aufgehoben am 15. 10. 2008]
+Art. 49a [Eingefügt am 17. 12. 2008]
+Befristung
+Die Anstellung erfolgt stets für eine befristete Dauer.
 Art. 50
 Gehalt
 1 Die Universitätsleitung legt für Mitarbeiterinnen und Mitarbeiter, deren Gehalt durch den
@@ -748,33 +765,24 @@ Minimum. Sie erfolgt in einer durch das BVG anerkannten Vorsorgeeinrichtung.
 3 Drittmittelfinanzierte Ärztinnen und Ärzte können sich beim Verband schweizerischer Assistenz- und
 
 Oberärzte (VSAO) versichern lassen.
+Art. 51a [Eingefügt am 17. 12. 2008]
+Krankentaggeldversicherung für durch Drittmittel finanzierte Mitarbeitende
+1 Die Universität kann für durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter eine
+
+Krankentaggeldversicherung abschliessen.
+2 Wird eine Krankentaggeldversicherung abgeschlossen, sind die Kosten über das jeweilige
+
+Drittmittelkonto zu finanzieren.
+3 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter beteiligen sich an der Prämie zu gleichen
+
+Teilen wie durch Staatsmittel finanzierte Angestellte. [Eingefügt am 17. 12. 2008]
 Art. 52
-Auflösung des Anstellungsverhältnisses
-1 Die drittmittelfinanzierte Mitarbeiterin oder der drittmittelfinanzierte Mitarbeiter sowie die
+Auflösung des Arbeitsverhältnisses [Fassung vom 17. 12. 2008]
+1 Die Universitätsleitung hat für die Auflösung des Anstellungsverhältnisses triftige Gründe anzugeben.
 
-Universitätsleitung können das Anstellungsverhältnis unter Wahrung der folgenden Fristen jeweils auf
-Ende eines Monats auflösen:
-a
+Ein triftiger Grund liegt insbesondere im Auslaufen der Drittmittel. [Fassung vom 17. 12. 2008]
+2 bis 4 ... [Aufgehoben am 17. 12. 2008]
 
-bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
-
-b
-
-bei einer Anstellungsdauer von ein bis drei Jahren: zwei Monate,
-
-c
-
-bei einer Anstellungsdauer von mehr als drei Jahren: drei Monate.
-
-2 Für die Berechnung der Anstellungsdauer wird die gesamte, ununterbrochene Anstellung an der
-
-betreffenden Organisationseinheit berücksichtigt.
-3 Die Universitätsleitung kann einer Mitarbeiterin oder einem Mitarbeiter aus einem wichtigen Grund eine
-
-kürzere Frist gewähren.
-4 Sie hat für die Auflösung des Anstellungsverhältnisses triftige Gründe anzugeben. Ein triftiger Grund
-
-liegt insbesondere im Auslaufen der Drittmittel.
 IIa. Ständige Dienstleistungen [Eingefügt am 4. 7. 2001]
 Art. 52a [Eingefügt am 4. 7. 2001]
 Begriff
@@ -871,7 +879,6 @@ Organisationseinheit zusteht.
 Organisationseinheiten keine persönlichen Leistungsentgelte ausgerichtet werden.
 III. Nebenbeschäftigungen innerhalb des Fachgebiets
 Art. 53
-
 Anwendbares Recht
 1 Nach dieser Verordnung richten sich die Nebenbeschäftigungen innerhalb des Fachgebiets von
 
@@ -880,6 +887,7 @@ Dozentinnen und Dozenten sowie von Assistentinnen und Assistenten.
 
 Assistenten, die Nebenbeschäftigungen von weiteren Mitarbeiterinnen und Mitarbeitern sowie die
 Ausübung öffentlicher Ämter richten sich nach der Personalgesetzgebung.
+
 3 Die privatärztliche Tätigkeit der in den Universitätsspitälern tätigen ordentlichen Professorinnen und
 
 Professoren richtet sich nach den Bestimmungen der Spitalgesetzgebung.
@@ -904,8 +912,8 @@ Lehraufträge in der Aus-, Weiter- und Fortbildung an anderen Hochschulen oder I
 
 b
 
-Tätigkeiten im Dienstleistungsbereich wie Beratungen, Verwaltungsratsmandate oder
-Schiedsgerichtstätigkeit.
+Tätigkeiten im Dienstleistungsbereich wie Beratungen, Verwaltungsrats- und
+Stiftungsratsmandate oder Schiedsgerichtstätigkeit. [Fassung vom 17. 12. 2008]
 
 Art. 55
 Bewilligung
@@ -913,13 +921,14 @@ Bewilligung
 
 a
 
-Lehraufträge an anderen schweizerischen Hochschulen oder Fachhochschulen bis zu zwei
-Lektionen pro Woche beziehungsweise bis zu vier Lektionen pro Woche höchstens für ein
-Studienjahr,
+Lehraufträge an anderen schweizerischen Hochschulen bis zu zwei Lektionen pro Woche
+beziehungsweise bis zu vier Lektionen pro Woche höchstens für ein Studienjahr im Rahmen von
+Kooperationsabkommen der Universität, [Fassung vom 17. 12. 2008]
 
 b
 
-Lehraufträge an weiteren schweizerischen Schulen bis zu zwei Lektionen pro Woche,
+Lehraufträge an weiteren schweizerischen Schulen bis zu zwei Lektionen pro Woche im Rahmen
+von Kooperationsabkommen der Universität, [Fassung vom 17. 12. 2008]
 
 c
 
@@ -927,38 +936,51 @@ Expertentätigkeit bei kantonalen oder eidgenössischen Prüfungen,
 
 d
 
-gelegentliche Lehrverpflichtungen in der Weiter- und Fortbildung ausserhalb der Universität,
+... [Aufgehoben am 17. 12. 2008]
 
 e
 
-gelegentlich ausgeübte Tätigkeiten im Dienstleistungsbereich.
+... [Aufgehoben am 17. 12. 2008]
 
 2 Die anderen Nebenbeschäftigungen von ordentlichen Professorinnen und Professoren, namentlich
 
-Dauermandate in der Beratung oder in der Weiter- und Fortbildung sowie Verwaltungsratsmandate,
-bedürfen einer Bewilligung der Erziehungsdirektion, solche von übrigen Dozentinnen und Dozenten sowie
-von Assistentinnen und Assistenten einer Bewilligung der Universitätsleitung.
+Mandate [Fassung vom 17. 12. 2008] in der Beratung oder in der Weiter- und Fortbildung sowie
+Verwaltungsrats- und Stiftungsratsmandate [Fassung vom 17. 12. 2008] , bedürfen einer Bewilligung der
+Erziehungsdirektion, solche von übrigen Dozentinnen und Dozenten sowie von Assistentinnen und
+Assistenten einer Bewilligung der Universitätsleitung.
 3 Teilzeitlich tätige Dozentinnen und Dozenten oder Assistentinnen und Assistenten benötigen nur dann
 
 eine Bewilligung, wenn die zeitliche Beanspruchung der Nebenbeschäftigungen und der dienstlichen
-Tätigkeit zusammen die Normalarbeitszeit überschreitet.
+Tätigkeit zusammen die Normalarbeitszeit überschreitet. In den übrigen Fällen ist die Nebenbeschäftigung
+deklarationspflichtig. [Fassung vom 17. 12. 2008]
+4 Die Beteiligung an der Gründung von Stiftungen, Gesellschaften oder Vereinen mit Bezug zur
+
+Universität oder zur Tätigkeit einer Dozentin oder eines Dozenten oder einer Assistentin oder eines
+Assistenten durch Mitarbeitende bedürfen einer Bewilligung der Universitätsleitung. [Eingefügt am 17. 12.
+2008]
+
 Art. 56
 Zulässigkeit und Umfang
-1 Nebenbeschäftigungen dürfen die dienstliche Tätigkeit und den Universitätsbetrieb nicht
+1 Nebenbeschäftigungen dürfen den Grundauftrag der Mitarbeiterin oder des Mitarbeiters, den
 
-beeinträchtigen.
-2 Die Durchführung von Lehrveranstaltungen infolge von Nebenbeschäftigungen darf grundsätzlich nicht
+Universitätsbetrieb und die Interessen der Universität nicht beeinträchtigen oder konkurrenzieren.
+[Fassung vom 17. 12. 2008]
+2 Die Durchführung von Lehrveranstaltungen geht der Ausübung von Nebenbeschäftigungen vor.
 
-einer Stellvertreterin oder einem Stellvertreter übertragen werden.
+Lehrveranstaltungen dürfen wegen der Ausübung einer Nebenbeschäftigung nicht einer Stellvertreterin
+oder einem Stellvertreter übertragen werden. [Fassung vom 17. 12. 2008]
 3 Bei dauernder, erheblicher Belastung durch Nebenbeschäftigungen ist grundsätzlich der
 
 Beschäftigungsgrad entsprechend herabzusetzen.
+4 Nebenbeschäftigungen dürfen nicht im Namen der Universität ausgeübt werden. [Eingefügt am 17. 12.
+
+2008]
+
 Art. 57
 Selbstdeklaration
 1 Die ordentlichen Professorinnen und Professoren haben der Rektorin oder dem Rektor jährlich in Form
 
 einer Selbstdeklaration über ihre Nebenbeschäftigungen Auskunft zu geben. [Fassung vom 12. 3. 2008]
-
 2 Sie haben auf einem Formular die im Berichtsjahr ausgeführten Nebenbeschäftigungen, die dafür
 
 aufgewendete Zeit, die Erträge daraus sowie die dafür beanspruchte Infrastruktur zu melden.
@@ -975,9 +997,9 @@ geben, sofern sie im Berichtsjahr solche ausgeübt haben. [Fassung vom 12. 3. 20
 sowie die Assistentinnen und Assistenten ihres Instituts oder einer anderen Organisationseinheit zum
 Ausfüllen des Formulars, sofern diese im Berichtsjahr Nebenbeschäftigungen ausgeübt haben. [Fassung
 vom 12. 3. 2008]
-6 Nebenbeschäftigungen müssen nicht deklariert werden, sofern die Erträge daraus in die Drittmittel
+6 Bei der Deklaration der Nebenbeschäftigung ist anzugeben, ob die Erträge daraus auf ein universitäres
 
-fliessen. [Entspricht dem bisherigen Absatz 5]
+Drittmittelkonto fliessen. [Fassung vom 17. 12. 2008]
 Art. 58
 Entschädigung für Infrastruktur
 1 Wird für die Ausführung von Nebenbeschäftigungen die Infrastruktur der Universität benützt, ist dafür
@@ -1006,14 +1028,15 @@ oder dem betreffenden Assistenten zu regeln.
 4 Eine Pauschalierung der Entschädigung aufgrund von Richtwerten ist zulässig. Die Universitätsleitung
 
 legt die Richtwerte fest.
-5 Keine Entschädigung ist zu leisten, falls die Erträge aus Nebenbeschäftigungen in die Drittmittel fliessen.
+5 Keine Entschädigung ist zu leisten, falls die Erträge aus Nebenbeschäftigung in die Drittmittel fliessen
 
+und daraus keine persönlichen Gehaltsauszahlungen erfolgen. [Fassung vom 17. 12. 2008]
 Art. 59
 Versicherung
 Die Versicherung von Risiken aus Nebenbeschäftigungen ist Sache der Dozentin oder des Dozenten
 beziehungsweise der Assistentin oder des Assistenten.
-IV. Verfahren der Ernennung von ordentlichen und ausserordentlichen Professorinnen und
-Professoren
+IV. Verfahren der Anstellung von ordentlichen und ausserordentlichen Professorinnen und
+Professoren [Titel Fassung vom 15. 10. 2008]
 1. Freiwerden oder Schaffung einer ordentlichen oder ausserordentlichen Professur
 Art. 60
 Strukturbericht
@@ -1023,6 +1046,7 @@ werden, erarbeitet die betroffene Fakultät einen Strukturbericht zuhanden der U
 Professuren mit einem medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss
 Anhang 2 hat mindestens eine Vertreterin oder ein Vertreter der Leitung des betroffenen Spitals oder des
 betroffenen Dienstes in der Strukturkommission Einsitz mit Stimmrecht. [Fassung vom 1. 9. 2004]
+
 2 Bei Freiwerden einer Professur ist insbesondere aufzuzeigen, ob und aus welchen Gründen diese
 
 unverändert wiederbesetzt, verändert, namentlich der Lehr- und Forschungsauftrag neu umschrieben,
@@ -1031,7 +1055,6 @@ welchen Gründen und mit welchen Mitteln diese geschaffen werden soll.
 3 Die Erarbeitung des Strukturberichts erfolgt gestützt auf die Ziele und Vorgaben des Regierungsrates
 
 und die Leistungsvereinbarung. Bestehen aufgrund der Prüfung wichtige Gründe für ein Abweichen von
-
 den Zielen und Vorgaben des Regierungsrates und der Leistungsvereinbarung, sind diese darzulegen.
 4 Bei gesamtuniversitären Professuren ist die der betreffenden Einheit zugeordnete ständige Kommission
 
@@ -1062,22 +1085,23 @@ Ausschreibung
 1 Nach dem Beschluss über die unveränderte Wiederbesetzung, Veränderung oder Schaffung einer
 
 ordentlichen oder ausserordentlichen Professur schreibt die Rektorin oder der Rektor die Stelle aus.
-2 Eine Ausschreibung unterbleibt, wenn die Ernennung einer bisherigen Assistenzprofessorin oder eines
+2 Eine Ausschreibung unterbleibt, wenn die Anstellung [Fassung vom 15. 10. 2008] einer bisherigen
 
-bisherigen Assistenzprofessors mit „tenure track“ vorgesehen ist.
+Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit „tenure track“ vorgesehen ist.
 Art. 64
-Vorbereitung des Ernennungsantrags
-1 Für die Vorbereitung des Ernennungsantrags setzt die betroffene Fakultät eine Ernennungskommission
+Vorbereitung des Anstellungsantrags [Fassung vom 15. 10. 2008]
+1 Für die Vorbereitung des Anstellungsantrag setzt die betroffene Fakultät eine Anstellungskommission
 
-ein.
-2 Das Fakultätsreglement regelt die Zusammensetzung der Ernennungskommissionen. Es kann die
+ein. [Fassung vom 15. 10. 2008]
+2 Das Fakultätsreglement regelt die Zusammensetzung der Anstellungskommission [Fassung vom 15. 10.
 
-Aufnahme ausseruniversitärer Mitglieder vorsehen, namentlich von Fachpersonen anderer Hochschulen.
-In den Ernennungskommissionen für Professuren mit einem medizinischen Dienstleistungsauftrag an den
-Organisationseinheiten gemäss Anhang 2 nehmen zwei Vertreterinnen oder Vertreter der betroffenen
-Spitäler oder der betroffenen Dienste, davon eine oder einer aus der Leitung, Einsitz mit Stimmrecht.
-[Fassung vom 1. 9. 2004]
-3 Die Ernennungskommission
+2008]. Es kann die Aufnahme ausseruniversitärer Mitglieder vorsehen, namentlich von Fachpersonen
+anderer Hochschulen. In der Anstellungskommission [Fassung vom 15. 10. 2008] für Professuren mit einem
+
+medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss Anhang 2 nehmen zwei
+Vertreterinnen oder Vertreter der betroffenen Spitäler oder der betroffenen Dienste, davon eine oder einer
+aus der Leitung, Einsitz mit Stimmrecht. [Fassung vom 1. 9. 2004]
+3 Die Anstellungskommission [Fassung vom 15. 10. 2008]
 
 a
 
@@ -1103,45 +1127,48 @@ bisherigen Buchstaben c und d]
 
 e
 
-bereitet den Ernennungsantrag vor. [Die Buchstaben d und e entsprechen den bisherigen
-Buchstaben c und d]
+bereitet den Anstellungsantrag [Fassung vom 15. 10. 2008] vor. [Die Buchstaben d und e
+entsprechen den bisherigen Buchstaben c und d]
 
 4 Sie kann in das Auswahlverfahren auch Personen aufnehmen, die sich nicht beworben haben.
 5 Bei gesamtuniversitären Professuren ist die der betreffenden Einheit zugeordnete ständige Kommission
 
-für die Einsetzung der Ernennungskommission zuständig.
+für die Einsetzung der Anstellungskommission [Fassung vom 15. 10. 2008] zuständig.
 Art. 64a [Eingefügt am 27. 8. 2003]
 Verfahren bei Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“
-1 Für die Vorbereitung des Antrags auf Ernennung einer bisherigen Assistenzprofessorin oder eines
+1 Für die Vorbereitung des Antrags auf Anstellung [Fassung vom 15. 10. 2008] einer bisherigen
 
-bisherigen Assistenzprofessors mit „tenure track“ verfasst der für die wissenschaftliche Evaluation
-zuständige Fachausschuss einen Schlussbericht, der sich insbesondere zur Entwicklung der
-wissenschaftlichen Qualifikation und der didaktischen Eignung der Kandidatin oder des Kandidaten
-äussert.
+Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit „tenure track“ verfasst der für die
+wissenschaftliche Evaluation zuständige Fachausschuss einen Schlussbericht, der sich insbesondere zur
+Entwicklung der wissenschaftlichen Qualifikation und der didaktischen Eignung der Kandidatin oder des
+Kandidaten äussert.
 2 Hält der Fachausschuss eine Kandidatin oder einen Kandidaten für ungeeignet, beantragt er der
 
 Fakultät oder, bei gesamtuniversitären Assistenzprofessuren, der zuständigen Kommission die
-Ausschreibung der Stelle und die Einleitung des Ernennungsverfahrens gemäss Artikel 64.
-3 Die Ausschreibung und die Einleitung des Ernennungsverfahrens bedürfen der Zustimmung der
+Ausschreibung der Stelle und die Einleitung des Anstellungsverfahrens [Fassung vom 15. 10. 2008] gemäss
+Artikel 64.
+3 Die Ausschreibung und die Einleitung des Anstellungsverfahrens [Fassung vom 15. 10. 2008] bedürfen
+
+der Zustimmung der Universitätsleitung.
+Art. 65
+Beschluss des Anstellungsantrags [Fassung vom 15. 10. 2008]
+1 Die betroffene Fakultät beschliesst den Anstellungsantrag [Fassung vom 15. 10. 2008] zuhanden der
 
 Universitätsleitung.
-Art. 65
-Beschluss des Ernennungsantrags
-1 Die betroffene Fakultät beschliesst den Ernennungsantrag zuhanden der Universitätsleitung.
-2 Der Ernennungsantrag beinhaltet in der Regel einen Dreiervorschlag. Ein Einervorschlag ist beim Antrag
+2 Der Anstellungsantrag [Fassung vom 15. 10. 2008] beinhaltet in der Regel einen Dreiervorschlag. Ein
 
-auf Ernennung einer bisherigen Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit
-„tenure track“, im Übrigen nur ausnahmsweise und aus wichtigen Gründen zulässig. [Fassung vom 27. 8.
-2003]
-3 Dem Ernennungsantrag sind beizulegen:
+Einervorschlag ist beim Antrag auf Anstellung [Fassung vom 15. 10. 2008] einer bisherigen
+Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit „tenure track“, im Übrigen nur
+ausnahmsweise und aus wichtigen Gründen zulässig. [Fassung vom 27. 8. 2003]
+3 Dem Anstellungsantrag [Fassung vom 15. 10. 2008] sind beizulegen:
 
 a
 
 ein Bericht über das Auswahlverfahren, einschliesslich des Abstimmungsergebnisses in
-Ernennungskommission oder Fachausschuss und Fakultät, sowie, beim Antrag auf Ernennung
-einer bisherigen Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit „tenure
-track“, die Berichte und der Schlussbericht des Fachausschusses gemäss Artikel 64a Absatz 1,
-[Fassung vom 27. 8. 2003]
+Anstellungskommission [Fassung vom 15. 10. 2008] oder Fachausschuss und Fakultät, sowie,
+beim Antrag auf Anstellung [Fassung vom 15. 10. 2008] einer bisherigen Assistenzprofessorin
+oder eines bisherigen Assistenzprofessors mit „tenure track“, die Berichte und der Schlussbericht
+des Fachausschusses gemäss Artikel 64a Absatz 1, [Fassung vom 27. 8. 2003]
 
 b
 
@@ -1153,38 +1180,40 @@ mindestens zwei auswärtige Gutachten über die Kandidatinnen und Kandidaten.
 
 4 Bei gesamtuniversitären Professuren ist die der betreffenden Einheit zugeordnete ständige Kommission
 
-für den Beschluss des Ernennungsantrags zuständig.
+für den Beschluss des Anstellungsantrags [Fassung vom 15. 10. 2008] zuständig.
 Art. 66
-Ernennungsantrag
-1. Ordentliche Professur
-1 Die Universitätsleitung prüft den Ernennungsantrag für die Besetzung einer ordentlichen Professur und
+Anstellungsantrag
+1. Ordentliche Professur [Fassung vom 15. 10. 2008]
+1 Die Universitätsleitung prüft den Anstellungsantrag [Fassung vom 15. 10. 2008] für die Besetzung einer
 
-stellt der Erziehungsdirektion Antrag auf Aufnahme von Ernennungsverhandlungen mit einer bestimmten
-Kandidatin oder einem bestimmten Kandidaten.
-2 Nach Genehmigung durch die Erziehungsdirektion werden die Ernennungsverhandlungen
+ordentlichen Professur und stellt der Erziehungsdirektion Antrag auf Aufnahme von
+Anstellungsverhandlungen [Fassung vom 15. 10. 2008] mit einer bestimmten Kandidatin oder einem
+bestimmten Kandidaten.
+2 Nach Genehmigung durch die Erziehungsdirektion werden die Anstellungsverhandlungen [Fassung vom
 
-aufgenommen. Bei ordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag an den
-Organisationseinheiten gemäss Anhang 2 ist zusätzlich die Genehmigung durch die Gesundheits- und
-Fürsorgedirektion erforderlich. [Fassung vom 1. 9. 2004]
+15. 10. 2008] aufgenommen. Bei ordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag
+
+an den Organisationseinheiten gemäss Anhang 2 ist zusätzlich die Genehmigung durch die Gesundheits-
+
+und Fürsorgedirektion erforderlich. [Fassung vom 1. 9. 2004]
 3 Beabsichtigt die Erziehungsdirektion, eine nicht vorgeschlagene Kandidatin oder einen nicht
 
-vorgeschlagenen Kandidaten in das Ernennungsverfahren aufzunehmen, so gibt sie der Universität
-Gelegenheit zur Stellungnahme.
+vorgeschlagenen Kandidaten in das Anstellungsverfahren [Fassung vom 15. 10. 2008] aufzunehmen, so
+gibt sie der Universität Gelegenheit zur Stellungnahme.
 Art. 67
 2. Ausserordentliche Professur
-Die Universitätsleitung prüft den Ernennungsantrag für die Besetzung einer ausserordentlichen Professur
-und beschliesst, mit welcher Kandidatin oder welchem Kandidaten sie Ernennungsverhandlungen
-aufnimmt.
-
+Die Universitätsleitung prüft den Anstellungsantrag [Fassung vom 15. 10. 2008] für die Besetzung einer
+ausserordentlichen Professur und beschliesst, mit welcher Kandidatin oder welchem Kandidaten sie
+Anstellungsverhandlungen [Fassung vom 15. 10. 2008] aufnimmt.
 Art. 68
-Ernennungsverhandlungen
-1 Die Rektorin oder der Rektor führt die Ernennungsverhandlungen mit der Kandidatin oder dem
+Anstellungsverhandlungen [Fassung vom 15. 10. 2008]
+1 Die Rektorin oder der Rektor führt die Anstellungsverhandlungen [Fassung vom 15. 10. 2008] mit der
 
-Kandidaten.
-2 An der Ernennungsverhandlung nehmen die Dekanin oder der Dekan der betroffenen Fakultät, bei
+Kandidatin oder dem Kandidaten.
+2 An der Anstellungsverhandlung [Fassung vom 15. 10. 2008] nehmen die Dekanin oder der Dekan der
 
-gesamtuniversitären Professuren die Präsidentin oder der Präsident der der betreffenden Einheit
-zugeordneten ständigen Kommission teil.
+betroffenen Fakultät, bei gesamtuniversitären Professuren die Präsidentin oder der Präsident der der
+betreffenden Einheit zugeordneten ständigen Kommission teil.
 3 Bei ordentlichen Professuren lädt die Rektorin oder der Rektor eine Vertreterin oder einen Vertreter der
 
 Erziehungsdirektion ein. Bei ordentlichen und ausserordentlichen Professuren mit einem medizinischen
@@ -1196,33 +1225,36 @@ betroffenen Fakultäten oder kantonaler Direktionen, bei.
 5 Den eingeladenen Kandidatinnen und Kandidaten werden die Reise- und Aufenthaltsspesen vergütet.
 
 Art. 69
-Ernennung
-1. Ordentliche Professur
-1 Nach Abschluss der Ernennungsverhandlungen und Zusage der Kandidatin oder des Kandidaten stellt
+Anstellung
+1. Ordentliche Professur [Fassung vom 15. 10. 2008]
+1 Nach Abschluss der Anstellungsverhandlungen [Fassung vom 15. 10. 2008] und Zusage der Kandidatin
 
-die Universitätsleitung der Erziehungsdirektion Antrag auf Ernennung der Kandidatin zur ordentlichen
-Professorin beziehungsweise des Kandidaten zum ordentlichen Professor.
-2 Die Erziehungsdirektion prüft den Antrag und stellt dem Regierungsrat Antrag auf Ernennung einer
+oder des Kandidaten stellt die Universitätsleitung der Erziehungsdirektion Antrag auf Anstellung [Fassung
+vom 15. 10. 2008] der Kandidatin zur ordentlichen Professorin beziehungsweise des Kandidaten zum
+ordentlichen Professor.
+2 Die Erziehungsdirektion prüft den Antrag und stellt dem Regierungsrat Antrag auf Anstellung [Fassung
 
-ordentlichen Professorin oder eines ordentlichen Professors. Bei ordentlichen Professuren mit einem
-medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss Anhang 2 stellt die
-Erziehungsdirektion gemeinsam mit der Gesundheits- und Fürsorgedirektion Antrag. [Fassung vom 1. 9.
-2004]
+vom 15. 10. 2008] einer ordentlichen Professorin oder eines ordentlichen Professors. Bei ordentlichen
+
+Professuren mit einem medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss
+Anhang 2 stellt die Erziehungsdirektion gemeinsam mit der Gesundheits- und Fürsorgedirektion Antrag.
+[Fassung vom 1. 9. 2004]
 
 Art. 70
 2. Ausserordentliche Professur
-Nach Abschluss der Ernennungsverhandlungen und Zusage der Kandidatin oder des Kandidaten ernennt
-die Universitätsleitung die Kandidatin zur ausserordentlichen Professorin beziehungsweise den
-Kandidaten zum ausserordentlichen Professor.
+Nach Abschluss der Anstellungsverhandlungen und Zusage der Kandidatin oder des Kandidaten stellt die
+Universitätsleitung die Kandidatin zur ausserordentlichen Professorin beziehungsweise den Kandidaten
+zum ausserordentlichen Professor an. [Fassung vom 15. 10. 2008]
 Art. 71
 Information der Öffentlichkeit
-Nach der Ernennung einer ordentlichen Professorin oder eines ordentlichen Professors beziehungsweise
-einer ausserordentlichen Professorin oder eines ausserordentlichen Professors informiert die Rektorin
-oder der Rektor die Öffentlichkeit.
+Nach der Anstellung [Fassung vom 15. 10. 2008] einer ordentlichen Professorin oder eines ordentlichen
+Professors beziehungsweise einer ausserordentlichen Professorin oder eines ausserordentlichen
+Professors informiert die Rektorin oder der Rektor die Öffentlichkeit.
 V. Forschungs- und Bildungsurlaube
 1. Gemeinsame Bestimmungen
 Art. 72
 Grundsatz
+
 1 Die Universitätsleitung kann einer Dozentin oder einem Dozenten im Einvernehmen mit der zuständigen
 
 Fakultät einen Forschungs- oder Bildungsurlaub gewähren.
@@ -1237,7 +1269,6 @@ gesamtuniversitären Einheiten die zuständige ständige Kommission. [Fassung vo
 Universitätsleitung die betroffene Spitalleitung an. [Eingefügt am 30. 11. 2005]
 Art. 73
 Gesuch, Berichterstattung
-
 1 Die Dozentin oder der Dozent hat das Urlaubsgesuch der Universitätsleitung auf dem Dienstweg
 
 mindestens sechs Monate vor Beginn des Urlaubs einzureichen.
@@ -1303,11 +1334,11 @@ Der letzte Forschungsurlaub vor Erreichen der Altersgrenze ist grundsätzlich sp
 anzutreten. Ausnahmsweise und aus wichtigen Gründen kann von dieser Voraussetzung abgewichen
 werden.
 Art. 80
-
 Anrechnung bisheriger Lehr-und Forschungstätigkeit
-Bei der Ernennung von ordentlichen und ausserordentlichen Professorinnen und Professoren kann die
-bisherige Lehr- und Forschungstätigkeit angemessen an die erforderliche Dienstzeit für den ersten
-Forschungsurlaub angerechnet werden, jedoch höchstens bis zu drei Dienstjahren.
+Bei der Anstellung [Fassung vom 15. 10. 2008] von ordentlichen und ausserordentlichen Professorinnen
+und Professoren kann die bisherige Lehr- und Forschungstätigkeit angemessen an die erforderliche
+Dienstzeit für den ersten Forschungsurlaub angerechnet werden, jedoch höchstens bis zu drei
+Dienstjahren.
 Art. 81
 Ausserordentlicher Forschungsurlaub
 1 Die Erziehungsdirektion kann der Rektorin oder dem Rektor beziehungsweise den Vizerektorinnen oder
@@ -1354,6 +1385,7 @@ oder teilweise zurückzuzahlen.
 2 Die Rückzahlungsverpflichtung gilt nicht bei Bezug eines ausserordentlichen Forschungsurlaubs sowie
 
 bei Tod oder Invalidität der Dozentin oder des Dozenten.
+
 Art. 85
 Umfang
 Tritt die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug des
@@ -1373,7 +1405,6 @@ bei Austritt im zweiten Jahr nach dem Urlaub: 25 Prozent.
 
 Art. 86
 Befreiung
-
 Bedeutet die Rückzahlungsverpflichtung eine besondere Härte für die Dozentin oder den Dozenten, kann
 die Universitätsleitung im Einvernehmen mit der Erziehungsdirektion teilweise oder ganz auf die
 Rückforderung verzichten.
@@ -1420,7 +1451,8 @@ Studienrichtung, sofern die in den Studienreglementen gestellten zusätzlichen A
 werden. [Eingefügt am 28. 6. 2006]
 4 Bei den medizinischen Studiengängen bleiben weitere Zulassungsvoraussetzungen nach Bundesrecht
 
-vorbehalten. [Entspricht dem bisherigen Absatz 2]
+sowie die Bestimmungen betreffend ausländische Studienanwärterinnen und Studienanwärter in Anhang 4
+vorbehalten. [Fassung vom 17. 12. 2008]
 Art. 88
 Weitere schweizerische Ausweise
 1. Grundsatz
@@ -1432,6 +1464,7 @@ werden.
 
 alle nichtmedizinischen Studiengänge anerkannt.
 Art. 89 [Fassung vom 28. 6. 2006]
+
 2. Anerkennung
 1 Der Anhang 1 enthält diejenigen schweizerischen Vorbildungs- und Studienausweise, die für alle nicht
 
@@ -1492,6 +1525,7 @@ verlangen. [Fassung vom 4. 7. 2001]
 
 Art. 95
 ... [Aufgehoben am 12. 3. 2008]
+
 Art. 96
 Gaststudierende
 1 Inhaberinnen und Inhaber eines nicht anerkannten oder nicht überprüften Vorbildungs- oder
@@ -1508,7 +1542,6 @@ der betreffenden Hochschule.
 
 begründeten Fällen höchstens um zwei weitere Semester verlängern.
 Art. 97
-
 Fortsetzung des Studiums
 1 Ein als ausreichend beurteilter Ausweis über einen erfolgreich absolvierten Studienabschnitt an einer
 
@@ -1566,7 +1599,6 @@ wissenschaftliche und gesellschaftliche Bedürfnisse.
 
 Art. 103
 Ziele und Vorgaben
-
 1 Die Ziele und Vorgaben des Regierungsrates legen insbesondere Schwerpunkte in Lehre, Forschung
 
 und Dienstleistung sowie die finanziellen Eckwerte fest. Sie bezeichnen die Fachgebiete, die aufgebaut, im
@@ -1612,6 +1644,7 @@ Belange auf das akademische Jahr.
 
 Art. 107
 Leistungsbericht
+
 1 Die Universitätsleitung erstellt ein Jahr vor Ablauf der Leistungsvereinbarung einen Leistungsbericht, der
 
 vom Senat verabschiedet wird.
@@ -1661,9 +1694,10 @@ Verwaltung der Drittmittel
 
 Rechnungsstellung und die Zahlungsmodalitäten.
 2 Die Universitätsleitung kann für Drittmittel das Führen von Postcheck- und Bankkonti bewilligen.
-3 Die von der Universitätsleitung genannten Kreditinhaberinnen und Kreditinhaber sind für die Führung
+3 Die Kreditinhaberinnen und Kreditinhaber sind für die Führung ihrer Drittmittelkonti verantwortlich.
 
-ihrer Drittmittelkonti verantwortlich.
+[Fassung vom 17. 12. 2008]
+
 Art. 107f [Eingefügt am 4. 7. 2001]
 Eigentum
 1 Sofern nichts anderes vereinbart worden ist, gehören durch Drittmittel finanzierte Sachinvestitionen zum
@@ -1672,6 +1706,7 @@ Vermögen der Universität.
 2 Sie sind gesondert ins Inventar der Universität aufzunehmen.
 
 Art. 107g [Eingefügt am 4. 7. 2001]
+
 Versicherung
 Durch Drittmittel finanzierte Tätigkeiten sind in die Versicherung der Betriebshaftpflicht der Universität
 einzuschliessen. Spezielle Risiken sind zu Lasten der Drittmittel separat zu versichern.
@@ -1796,12 +1831,13 @@ bis zu zwei Semesterwochenstunden:
 drei bis fünf Semesterwochenstunden:
 ab sechs Semesterwochenstunden:
 
+Art. 120
+Mitarbeiterinnen und Mitarbeiter
+
 100 Franken,
 300 Franken,
 600 Franken.
 
-Art. 120
-Mitarbeiterinnen und Mitarbeiter
 Die Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der als Studierende immatrikulierten
 Hilfsassistentinnen und Hilfsassistenten, entrichten zur Unterstützung der im Universitätsstatut
 bezeichneten sozialen und kulturellen Einrichtungen jährlich eine Abgabe von einem Promille ihres
@@ -1816,7 +1852,6 @@ Semestergebühr befreit.
 
 Austauschstipendiaten sind von der Anmelde- und Einschreibgebühr und der Studien- oder
 Doktorandengebühr befreit.
-
 4. Verwendung der durch die Fakultäten erhobenen Gebühren
 Art. 122
 Gebühren für Leistungskontrollen [Fassung vom 28. 6. 2006]
@@ -1875,7 +1910,6 @@ Reglement
 Der Senat erlässt ein Reglement über die Rekurskommission, insbesondere über deren Arbeitsweise und
 das Sekretariat.
 XI. Übergangs- und Schlussbestimmungen
-
 Art. 128
 Übergangsbestimmungen
 1. Beitrag an Einkauf in Pensionskasse
@@ -1916,6 +1950,7 @@ Studierenden, die das Studium bereits begonnen haben, angemessene Übergangsfris
 Art. 132
 Änderung bestehender Erlasse
 Folgende Erlasse werden geändert:
+
 1. Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)
 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5.
 2005; BSG 153.011.1]:
@@ -1930,7 +1965,6 @@ Aufhebung bestehender Erlasse
 Folgende Erlasse werden aufgehoben:
 1. Reglement vom 18. Oktober 1955 über die Disziplin an der Universität Bern,
 2. Verordnung vom 20. September 1978 über die Zulassung zum Studium an der Universität Bern,
-
 3. Verordnung vom 13. Dezember 1978 über das Institut für Leibeserziehung und Sport der
 Universität Bern,
 4. Verordnung vom 17. September 1980 über die Anstellung und Besoldung der Assistenten an der
@@ -1966,6 +2000,7 @@ für Lehrkräfte, die an der Universität einen nebenamtlichen Lehrauftrag ausü
 
 17. Dezember 1997 in Widerspruch stehen, sind aufgehoben.
 Art. 135
+
 Inkrafttreten
 Diese Verordnung tritt am 1. September 1998 in Kraft.
 Bern, 27. Mai 1998
@@ -1979,7 +2014,6 @@ Bachelorstudium an der Universität
 1. Anerkennung für alle nicht medizinischen Bachelorstudiengänge
 1.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
-
 1.2 Abschluss einer schweizerischen Fachhochschule.
 1.3 Sekundarlehrer- oder Bezirkslehrerpatent, sofern aufgrund einer Hochschulausbildung an einer
 schweizerischen Hochschule erworben.
@@ -2005,6 +2039,7 @@ schweizerischen Hochschule für den Hochschulzugang anerkannt.
 3.2
 
 3.3
+
 3.4
 
 Kirchlich-theologische Maturität der Kantone Bern
@@ -2023,71 +2058,115 @@ Bernisches Primarlehrerpatent mit vierjähriger
 Studium der Erziehungswissenschaft
 Ausbildung bei mindestens zweijähriger Lehrtätigkeit: und der Psychologie.
 
-Anhang 2 [Eingefügt am 1. 9. 2004]
+Anhang 2 [Fassung vom 17. 12. 2008]
 zu den Artikeln 60 Absatz 1, 61 Absatz 1 und 3, 64 Absatz 2 und 3, 66 Absatz 2, 68 Absatz 3 und 69
 Absatz 2
+
 Organisationseinheiten mit medizinischem Dienstleistungsauftrag
 Folgende Organisationseinheiten können eine Professur mit medizinischem Dienstleistungsauftrag führen:
 I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
-1. Departement Anästhesiologie, Allgemeine Innere Medizin, Psychiatrische Poliklinik,
-Intensivbehandlung und Notfallzentrum
-1.1 Klinik für Intensivmedizin
-1.2 Klinik und Poliklinik für Anästhesiologie
-1.3 Klinik und Poliklinik für Allgemeine Innere Medizin / Psychiatrische Poliklinik
-1.4 Notfallzentrum
-2. Departement Frau, Kind und Endokrinologie
+1. Departement Intensivmedizin, Notfallmedizin und Anästhesiologie (DINA)
+1.1 Universitätsklinik für Intensivmedizin
+1.2 Universitätsklinik für Anästhesiologie und Schmerztherapie
+1.3 Notfallzentrum
+2. Departement Frau, Kind und Endokrinologie (DFKE)
+2.1 Universitätsklinik für Frauenheilkunde
+2.2 Universitätsklinik für Kinderheilkunde
+2.3 Universitätsklinik für Kinderchirurgie
+2.4 Universitätspoliklinik für Endokrinologie, Diabetologie und Klinische Ernährung
+3. Departement Dermatologie, Urologie, Rheumatologie, Nephrologie (DURN)
+3.1 Universitätsklinik für Dermatologie
+3.2 Universitätsklinik für Rheumatologie, Klinische Immunologie und Allergologie
+3.3 Universitätsklinik für Urologie
+3.4 Universitätsklinik für Nephrologie und Hypertonie
+3.5 Institut für Physiotherapie
+4. Departement Herz und Gefässe (DHGE)
+4.1 Universitätsklinik für Kardiologie
+4.2 Universitätsklinik für Herz- und Gefässchirurgie
+4.3 Universitätsklinik für Angiologie
+5. Departement Orthopädische, Plastische, Handchirurgie und Osteoporose (DOPH)
+5.1 Universitätsklinik für Orthopädische Chirurgie
+5.2 Universitätsklinik für Plastische und Handchirurgie
+5.3 Universitätspoliklinik für Osteoporose
+6. Departement Kopforgane und Nervensystem (DKNS)
+6.1 Universitätsklinik für Augenheilkunde
+6.2 Universitätsklinik für Hals-, Nasen- und Ohrenkrankheiten, Kopf- und Halschirurgie
+6.3 Universitätsklinik für Schädel-, Kiefer- und Gesichtschirurgie
+6.4 Universitätsklinik für Neurologie
+6.5 Universitätsklinik für Neurochirurgie
+7. Departement Hämatologie, Onkologie, Infektiologie, Labormedizin und Spitalpharmazie (DOLS)
+7.1 Universitätsklinik für Hämatologie und Hämatologisches Zentrallabor
+7.2 Universitätsklinik für Radio-Onkologie
+7.3 Universitätsklinik für Medizinische Onkologie
 
-2.1 Klinik und Polikliniken für Frauenheilkunde
-2.2 Klinik und Poliklinik für Kinderheilkunde
-2.3 Klinik und Poliklinik für Kinderchirurgie
-2.4 Poliklinik für Endokrinologie, Diabetologie und klinische Ernährung [Fassung vom 25. 1. 2006]
-3. Departement Dermatologie, Urologie, Rheumatologie, Nephrologie
-3.1 Klinik und Poliklinik für Dermatologie
-3.2 Klinik und Polikliniken für Rheumatologie, klinische Immunologie und Allergologie
-3.3 Klinik und Poliklinik für Urologie
-3.4 Klinik und Poliklinik für Nephrologie und Hypertonie
-4. Departement Herz und Gefässe
-4.1 Klinik und Poliklinik für Kardiologie
-4.2 Klinik und Poliklinik für Herz- und Gefässchirurgie
-4.3 Klinik und Poliklinik für Angiologie
-5. Departement Orthopädische-, Plastische- und Handchirurgie
-5.1 Klinik und Poliklinik für orthopädische Chirurgie
-5.2 Klinik und Poliklinik für Plastische, Rekonstruktive und Ästhetische Chirurgie
-5.3 Klinik und Poliklinik für Handchirurgie und Chirurgie der peripheren Nerven
-5.4 Poliklinik für Osteoporose
-6. Departement Kopforgane und Nervensystem
-6.1 Klinik und Poliklinik für Augenheilkunde
-6.2 Klinik und Poliklinik für Hals-, Nasen- und Ohrenkrankheiten (HNO), Hals- und Gesichtschirurgie
-6.3 Klinik und Poliklinik für Schädel-, Kiefer- und Gesichtschirurgie [Fassung vom 25. 1. 2006]
-6.4 Klinik und Poliklinik für Neurologie
-6.5 Klinik für Neurochirurgie
-7. Departement Hämatologie, Onkologie, Infektiologie, Labormedizin und Spitalpharmazie
-7.1 Klinik und Poliklinik für Hämatologie und Hämatologisches Zentrallabor
-7.2 Klinik und Poliklinik für Radio-Onkologie
-7.3 Klinik und Poliklinik für medizinische Onkologie
-7.4 Klinik und Poliklinik für Infektiologie
-7.5 Institut für Klinische Chemie
-7.6 Institut für Immunologie
+7.4 Universitätsklinik für Infektiologie
+7.5 Universitätsinstitut für Klinische Chemie
+7.6 Universitätsinstitut für Immunologie
 7.7 Institut für Spitalpharmazie
-8. Departement Magen-Darm, Leber- und Lungenkrankheiten
-8.1 Klinik und Poliklinik für Viszerale- und Transplantationschirurgie
-8.2 Klinik und Poliklinik für Gastroenterologie
-8.3 Klinik und Poliklinik für Thoraxchirurgie
-
-8.4 Klinik und Poliklinik für Pneumologie
-
-9. Departement Radiologie, Neuroradiologie und Nuklearmedizin
-9.1 Institut für Diagnostische, Interventionelle und Pädiatrische Radiologie
-9.2 Institut für Diagnostische und Inverventionelle Neuroradiologie
-9.3 Klinik und Poliklinik für Nuklearmedizin
+8. Departement Magen-Darm, Leber- und Lungenkrankheiten (DMLL)
+8.1 Universitätsklinik für Viszerale Chirurgie und Medizin
+8.2 Universitätsklinik für Thoraxchirurgie
+8.3 Universitätsklinik für Pneumologie
+9. Departement Radiologie, Neuroradiologie und Nuklearmedizin (DRNN)
+9.1 Universitätsinstitut für Diagnostische, Interventionelle und Pädiatrische Radiologie
+9.2 Universitätsinstitut für Diagnostische und Inverventionelle Neuroradiologie
+9.3 Universitätsklinik für Nuklearmedizin
+10. Klinik, welcher vorübergehend departementale Funktionen zukommen (DAIM)
+10.1 Universitätsklinik für Allgemeine Innere Medizin
 II. Weitere Einheiten mit medizinischem Dienstleistungsauftrag
 1. Spital Bern-Ziegler: Universitäre Klinik für Geriatrie des Kantons Bern
 2. Universitäre Psychiatrische Dienste Bern
 2.1 Direktion Psychiatrie [Fassung vom 12. 3. 2008]
 2.2 ... [Aufgehoben am 12. 3. 2008]
 2.3 Direktion Kinder- und Jugendpsychiatrie
+Anhang 3 [Eingefügt am 17. 12. 2008]
+Bei Zulassungsbeschränkungen zum Studium der Human-, Zahn- und Veterinärmedizin können die
+folgenden ausländischen Studienanwärterinnen und Studienanwärter zur Eignungsprüfung zugelassen
+werden:
+1. Staatsangehörige aus Liechtenstein,
+2. in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und Ausländer,
 
-Anhang 3
+3. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
+a
+
+deren Eltern in der Schweiz niedergelassen sind,
+
+b
+
+die mit einer Schweizerin oder einem Schweizer verheiratet sind oder deren Ehegatte
+entweder seit mindestens fünf Jahren in der Schweiz niedergelassen oder seit
+mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung ist,
+
+c
+
+die seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind
+oder deren Eltern seit mindestens fünf Jahren im Besitz einer schweizerischen
+Arbeitsbewilligung sind,
+
+d
+
+die über einen schweizerischen oder kantonalen, schweizerisch anerkannten
+Maturitätsausweis gemäss Verordnung des Bundesrates vom 15. Februar 1995 über die
+Anerkennung von gymnasialen Maturitätsausweisen (MaturitätsAnerkennungsverordnung, MAV [SR 413.11]) und dem Reglement der EDK vom 16.
+Januar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (MaturitätsAnerkennungsreglement, MAR [BSG 439.181.2]) oder einen eidgenössischen
+Berufsmaturitätsausweis in Verbindung mit dem Ausweis über bestandene
+Ergänzungsprüfungen gemäss Verordnung des Bundesrates vom 19. Dezember 2003
+über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den
+universitären Hochschulen [SR 413.14] verfügen, oder
+
+e
+
+deren Eltern Wohnsitz in der Schweiz haben und Staatsangehörige eines Mitgliedstaats
+der Europäischen Gemeinschaft (EG) sind, sofern sie noch nicht 21 Jahre alt sind oder
+wenn ihnen Unterhalt gewährt wird (gemäss Abkommen vom 21. Juni 1999 zwischen
+der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft
+und ihren Mitgliedstaaten andererseits über die Freizügigkeit, Freizügigkeitsabkommen,
+Anhang 1, Art. 3 § 6 [SR 0.142.112.681]),
+
+4. Ausländerinnen und Ausländer, deren Eltern in der Schweiz Diplomatenstatus geniessen,
+5. in der Schweiz anerkannte Flüchtlinge.
+Die allgemeinen Zulassungsbedingungen der Universität Bern bleiben vorbehalten.
+Anhang 4
 27.5.1998 V
 BAG 98–34, in Kraft am 1. 9. 1998
 Änderungen
@@ -2108,6 +2187,7 @@ den Regierungsrat am 19. September 2001 in Anwendung von Artikel 27 Absatz 1 des
 berichtigt.]
 
 Am 1. Januar 2002:
+
 Artikel 1, 52a bis 52d, 107a bis 107g und Übergangsbestimmung (Ziffer III). [Durch den Regierungsrat am
 19. September 2001 in Anwendung von Artikel 27 Absatz 1 des Publikationsgesetzes berichtigt.]
 
@@ -2122,7 +2202,6 @@ BAG 03–82, in Kraft am 1. 3. 2004
 3.11.2004 V
 BAG 04–97, in Kraft am 1. 1. 2005
 1.9.2004 V
-
 BAG 04–68, in Kraft am 1. 3. 2005
 18.5.2005 V
 Personalverordnung, BAG 05–42 (Art. 224), in Kraft am 1. 7. 2005
@@ -2148,3 +2227,17 @@ September 2006 in Kraft. Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1
 in Kraft.
 12.3.2008 V
 BAG 08–38, in Kraft am 1. 6. 2008
+15.10.2008 V
+Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
+17.12.2008 V
+BAG 9–12, in Kraft am 1. 1. 2009
+Übergangsbestimmungen
+1. Bestehende Anstellungsverhältnisse werden ab Inkrafttreten dieser Änderung nach neuem Recht
+weitergeführt.
+2. Bestehende unbefristete Anstellungsverhältnisse von durch Drittmittel finanzierten Angestellten
+werden unbefristet weitergeführt.
+3. Bei Verlängerungen gemäss Artikel 42 Absatz 2 werden bereits gewährte Verlängerungen
+angerechnet.
+4. Für wissenschaftliche Assistentinnen und Assistenten, deren Anstellungsbeginn unter dem
+bisherigen Recht erfolgt ist, gilt bezüglich der Maximalanstellungsdauer das bisherige Recht.
+Unterbrechen sie die Anstellung für mehr als sechs Monate, gilt anschliessend das neue Recht.
