@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24755/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/24760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -631,12 +631,14 @@ a) die Staatskanzlei bei eidgenössischen Wahlen und bei den Ständeratsund Staa
 b) das Oberamt bei den Grossratswahlen und bei der Wahl des
 Oberamtmanns;
 c) die Gemeindeschreiberei bei den Gemeindewahlen.
-3 Ist die Bezeichnung einer Liste streitig, so entscheidet endgültig:
+3 Ist die Bezeichnung einer Liste streitig, so entscheidet:
 a) der Staatsrat bei den eidgenössischen und kantonalen Wahlen;
 b) der Oberamtmann bei den Gemeindewahlen.
+4 Bei kantonalen und Gemeindewahlen kann gegen den Entscheid gemäss
+den Artikeln 150 ff. Beschwerde geführt werden.
 Art. 38
 Druck der Wahllisten
-1 Bei den kantonalen Wahlen organisiert der Staat den Druck der
+Bei den kantonalen Wahlen organisiert der Staat den Druck der
 Wahllisten und übernimmt die Druckkosten.
 2 Die Unterzeichnerinnen und Unterzeichner der eingereichten Listen
 können bei der Staatskanzlei zum Selbstkostenpreis weitere Wahllisten
@@ -644,6 +646,8 @@ anfordern.
 3 Bei den Gemeindewahlen entscheidet der Gemeinderat, ob die Gemeinde:
 a) für den Druck der Wahllisten sorgt;
 b) die Druckkosten vollständig oder teilweise übernimmt.
+1
+
 Art. 39
 Inhalt der Wahllisten
 Die den Stimmberechtigten ausgehändigten leeren und gedruckten Listen
@@ -884,9 +888,11 @@ unverzüglich
 benachrichtigt.
 3 Sämtliche Streitigkeiten werden bei kantonalen Wahlen unverzüglich
 dem Staatsrat, bei Gemeindewahlen unverzüglich dem Oberamtmann
-unterbreitet. Die Behörde entscheidet endgültig und eröffnet ihren
-Entscheid den betroffenen Personen und den Bevollmächtigten der
-Unterzeichnerinnen und Unterzeichner.
+unterbreitet. Die Behörde eröffnet ihren Entscheid den betroffenen
+Personen und den Bevollmächtigten der Unterzeichnerinnen und
+Unterzeichner.
+4 Gegen den Entscheid kann gemäss den Artikeln 150 ff. Beschwerde
+geführt werden.
 Art. 57
 
 Ersatz der gestrichenen Personen und Bereinigung der
@@ -895,14 +901,14 @@ Wahllisten
 Personen ersetzen und ihre Bezeichnung berichtigen oder ergänzen, und
 zwar auf Ersuchen:
 a) der Staatskanzlei bei den Staatsrats- und Ständeratswahlen;
-b) des Oberamts bei den Grossratswahlen und der Wahl der
-Oberamtmänner;
 19
 
 Politische Rechte – G
 
 115.1
 
+b) des Oberamts bei den Grossratswahlen und der Wahl der
+Oberamtmänner;
 c) der Gemeindeschreiberei bei den Gemeindewahlen.
 2 Die Angaben zu den Personen, welche die gestrichenen Kandidatinnen
 und Kandidaten ersetzen, und die Angaben zur Bereinigung der Wahllisten
@@ -2392,39 +2398,42 @@ a) der Oberamtmann bei Streitigkeiten im Zusammenhang mit dem
 Wahlbüro einer Gemeinde;
 b) der Staatsrat bei Streitigkeiten im Zusammenhang mit dem Wahlbüro
 eines Kreises.
-3 Die Streitigkeit muss innert 10 Tagen seit der Ernennung des Wahlbüros
-anhängig gemacht werden.
-4 Die Behörde entscheidet endgültig.
+3 Die Streitigkeit muss innert fünf Tagen seit der Ernennung des
+Wahlbüros anhängig gemacht werden. Es gibt keinen Fristenstillstand.
+4 Gegen den Entscheid kann gemäss den Artikeln 150 ff. Beschwerde
+geführt werden.
 5 Im Übrigen richtet sich das Verfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
 3. ABSCHNITT
 Kantonale und kommunale Abstimmungen und Wahlen
 Art. 150
 
-Zuständige Behörden
+Zuständige Behörde
 
 1 Das Kantonsgericht entscheidet über die Beschwerden im Zusammenhang
 
 mit den kantonalen und kommunalen Abstimmungen und Wahlen.
-2 Die Streitigkeiten im Zusammenhang mit Vorbereitungshandlungen
-werden jedoch entschieden:
-a) vom Staatsrat bei kantonalen Abstimmungen und Wahlen, es sei denn,
-er selber sei betroffen; in diesem Fall wird die Beschwerde vom
-Kantonsgericht behandelt;
-b) vom Oberamtmann bei kommunalen Abstimmungen und Wahlen.
+2…
 3
 Vorbereitungshandlungen
 sind
 alle
 Verfahrensschritte
-und
 organisatorischen Massnahmen der Behörden vor dem Urnengang.
+
+und
+
 Art. 151
 
 Verfahrensbestimmungen
 a) Grundsatz
 Das Beschwerdeverfahren richtet sich unter Vorbehalt der folgenden
 Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.
+Art. 152 b) Beschwerdelegitimation und Beschwerdefrist
+Jede stimmberechtigte Person und jede körperschaftlich organisierte
+Partei oder Wählergruppe ist beschwerdeberechtigt.
+
+1
 
 53
 
@@ -2432,16 +2441,16 @@ Politische Rechte – G
 
 115.1
 
-Art. 152 b) Beschwerdelegitimation und Beschwerdefrist
-1 Jede stimmberechtigte Person und jede körperschaftlich organisierte
-Partei oder Wählergruppe ist beschwerdeberechtigt.
 2 Die Beschwerde muss innert zehn Tagen seit der Veröffentlichung der
+
 Ergebnisse im Amtsblatt oder, bei kommunalen Abstimmungen und
 Wahlen, seit dem öffentlichen Anschlag der Ergebnisse eingelegt werden.
-3 Die Beschwerde gegen die Vorbereitungshandlungen muss innert drei
-Tagen ab Kenntnis des Beschwerdegrundes, jedoch spätestens innert zehn
-Tagen seit der Veröffentlichung oder dem öffentlichen Anschlag der
-Ergebnisse des Urnengangs eingelegt werden.
+3 Die Beschwerde gegen Vorbereitungshandlungen, einschliesslich der
+Bezeichnung einer Wahlliste (Art. 37) und ihrer Bereinigung (Art. 56),
+muss innert fünf Tagen ab Kenntnis des Beschwerdegrundes, jedoch
+spätestens innert zehn Tagen seit der Veröffentlichung oder dem
+öffentlichen Anschlag der Ergebnisse des Urnengangs eingelegt werden.
+Es gibt keinen Fristenstillstand.
 Art. 153 c) Instruktion
 Die Beschwerdeinstanz führt die Instruktion der Beschwerde von Amtes
 wegen unverzüglich durch und ergreift die nach den Umständen
@@ -2468,14 +2477,14 @@ Art. 155 Verspätete Einreichung
 Die Entscheide über das Scheitern einer Initiative oder eines
 Referendumsbegehrens auf Kantons- oder Gemeindeebene infolge der
 verspäteten Einreichung können innert zehn Tagen seit der
+Veröffentlichung des Scheiterns im Amtsblatt mit Beschwerde an das
+Kantonsgericht angefochten werden.
 54
 
 Politische Rechte – G
 
 115.1
 
-Veröffentlichung des Scheiterns im Amtsblatt mit Beschwerde an das
-Kantonsgericht angefochten werden.
 Art. 156 Validierung der für ungültig erklärten Unterschriften
 Ist eine Initiative, ein Referendumsbegehren auf Kantons- oder
 Gemeindeebene oder eine Volksmotion nicht zustande gekommen, weil
@@ -2512,6 +2521,7 @@ Kenntnis erhalten.
 2
 Die Verletzung der Anzeigepflicht wird mit den in der
 Strafprozessordnung bei Ungehorsam vorgesehenen Strafen geahndet.
+
 55
 
 Politische Rechte – G
