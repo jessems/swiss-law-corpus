@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2004-07-10"
-source: "https://www.lexfind.ch/tolv/108117/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/108120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 §2
@@ -62,8 +62,7 @@ Anerkennung von Jagdprüfungen
 1
 Für die Erteilung eines Jagdpatents anerkannt werden alle in der
 Schweiz erworbenen kantonalen Jagdprüfungen. Im Ausland erworbene
-Jagdprüfungen können anerkannt werden, wenn die Anforderungen der abgelegten Prüfung einer schweizerischen Prüfung gleichwertig sind. Die
-Dokumentation der Gleichwertigkeit obliegt der gesuchstellenden Person.
+Jagdprüfungen können anerkannt werden, wenn die Anforderungen der abgelegten Prüfung einer schweizerischen Prüfung gleichwertig sind. Die Dokumentation der Gleichwertigkeit obliegt der gesuchstellenden Person.
 2
 Für die Erteilung einer Gastkarte anerkannt werden alle im In- und Ausland erworbenen Jagdprüfungen, die eine Schiessprüfung beinhaltet haben.
 Teilnehmerinnen und Teilnehmer am Zuger Jagdlehrgang mit bestandener
@@ -118,16 +117,16 @@ Gebühren
 1
 Für die Jagdausübung werden folgende Gebühren erhoben:
 a) Hirschjagd
-Fr. 150.– zuzüglich Fr. 2.– je kg
+Fr. 160.–2) zuzüglich Fr. 3.–2) je kg
 Gewicht (gewogen mit
 Haupt, Geweih, aufgebrochen)
 b) Niederwildjagd
-Fr. 150.– zuzüglich Fr. 150.– je Berechtigung zum Abschuss
+Fr. 160.–2) zuzüglich Fr. 150.– je Berechtigung zum Abschuss
 eines Rehwildes
 c) Winterjagd auf Wasserwild
 Fr. 80.–
 d) Winterjagd auf Haarraubwild
-Fr. 50.–
+Fr. 60.–2)
 e) Gastkarten mit Waffe
 Fr. 40.– / Folgekarte Fr. 30.–1)
 f) Gastkarten ohne Waffe
@@ -138,11 +137,13 @@ Fr. 40.– pro Patentart1)
 Patentinhaber bezahlen nach Massgabe des bezogenen Patentes zusätzlich einen Hege- und Wildschadenbeitrag von Fr. 25.– bis Fr. 50.– pro Jahr.
 Die übrigen Gebühren werden in den Jagdbetriebsvorschriften festgelegt.
 1)
+2)
 
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 771); in Kraft am 1. Jan. 2009.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 §7
@@ -229,7 +230,7 @@ nur für die Bejagung von Wildschweinen verwendet werden.
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 3
@@ -324,7 +325,7 @@ Aufgehoben durch Änderung vom 18. Mai 2004 (GS 28, 155).
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 § 23
@@ -412,7 +413,7 @@ Aufgehoben durch Änderung vom 23. Febr. 1999 (GS 26, 327); in Kraft am 1. April
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 § 30
@@ -503,7 +504,7 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 2
@@ -613,29 +614,27 @@ Fr. 200.–
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
 
 932.11
 d) Wildschweine
-Fr. 800.–
+Fr. 600.–1)
 e) Hasen
-Fr.
-50.–
-f) Füchse und Dachse
-Fr.
-70.–
+Fr. 150.–1)
+f) Füchse, Dachse und Steinmarder
+Fr. 100.–1)
 g) Iltisse
-Fr. 100.–
-h) Marder
-Fr. 140.–
+Fr. 300.–1)
+h) Baummarder
+Fr. 200.–1)
 i) Biber
-Fr. 800.–
+Fr. 1 500.–1)
 k) übrige wildlebende Säugetierarten
-Fr. 20.– bis Fr. 1 500.–
+Fr. 100.– bis Fr. 5 000.–1)
 l) Auerwild
-Fr. 400.–
+Fr. 4 000.–1)
 m) übrige wildlebende Vogelarten
-Fr. 20.– bis Fr. 250.–
+Fr. 100.– bis Fr. 2 500.–1)
 2
 Wer ohne Verschulden den Tod eines Tieres verursacht, ist dem Kanton
 gegenüber nicht schadenersatzpflichtig.
@@ -644,22 +643,23 @@ gegenüber nicht schadenersatzpflichtig.
 Schlussbestimmungen
 § 44
 Jagdbetriebsvorschriften
-Die Direktion des Innern1) erlässt alljährlich Jagdbetriebsvorschriften mit
+Die Direktion des Innern2) erlässt alljährlich Jagdbetriebsvorschriften mit
 folgendem Inhalt:
 a) Festlegung der Jagdzeiten und der Schontage;
 b) Bezeichnung des zu bejagenden Wildes nach Gebiet, Anzahl, Alter und
-Geschlecht;2)
+Geschlecht;3)
 c) Festlegung des jedem Patentinhaber zustehenden Kontingents;
 d) Regelung von Abschusskontrolle und Meldepflicht;
 e) Festlegung weiterer Massnahmen zur Sicherstellung eines weidmännischen Jagdbetriebes, unter Berücksichtigung des Tier- und Umweltschutzes;
 f) Festsetzung der Verwaltungsgebühren;
-g) Festlegung von allfällig nötigen Zulassungs- und/oder Patentzahlbeschränkungen.2)
+g) Festlegung von allfällig nötigen Zulassungs- und/oder Patentzahlbeschränkungen.3)
 
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 771); in Kraft am 1. Jan. 2009.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+3)
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
 1)
 2)
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
 
 14
 
@@ -687,4 +687,4 @@ Die Änderungen sind im Reglement aufgenommen; sie werden hier nicht mehr publiz
 2)
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2009 – 6
