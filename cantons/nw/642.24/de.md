@@ -1,121 +1,338 @@
 ---
 jurisdiction: "NW"
 number: "642.24"
-title: "Pauschalpreis (Preis P 2003)"
+title: "Netznutzungstarif für Endkunden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/64924/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/64925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12550"
 format: "pdf"
 ---
 
-642.24 Pauschalpreis (Preis P 2003)
-vom 24. November 2006 1
+642.24 Netznutzungstarif für Endkunden
+vom 29. August 2008 1
 Der Verwaltungsrat,
-gestützt auf Art. 6 Abs. 3 sowie Art. 12a Abs. 2 Ziffer 3 und 7 des EWN-Gesetzes 2 ,
+gestützt auf Art. 6 Abs. 3 sowie Art. 12a Abs. 2 Ziffern 3 und 7 des EWN-Gesetzes 2 ,
 beschliesst:
+I.
+
+ABGABE IN NIEDERSPANNUNG
+
+A.
+
+Einfachtarifmessung – NE 7 ET
+
+Für Endkunden mit Abgabe in Niederspannung 0.4 kV (Netzebene 7), einer Einfachtarifmessung und einem jährlichen
+Energiebezug = 100‘000 kWh pro Standort.
+Nutzung der Netzinfrastruktur
+exkl. MwSt.
+
+inkl. MwSt.
+
+Arbeitspreis Einfachtarif (Rp./kWh)**
+
+8.80
+
+9.47
+
+Grundpreis (CHF/Monat)**
+
+11.50
+
+12.37
+
+Abgaben an Kanton Nidwalden (Rp./kWh)
+
+0.92
+
+0.99
+
+Systemdienstleistungen swissgrid SDL (Rp./kWh)
+
+0.40
+
+0.43
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.45
+
+0.48
+
+Blindenergie (Rp./kVarh)
+
+4.50
+
+4.84
+
+B.
+
+Doppeltarifmessung – NE 7 DT
+
+Für Endkunden mit Abgabe in Niederspannung 0.4 kV (Netzebene 7), einer Doppeltarifmessung und einem jährlichen
+Energiebezug = 100‘000 kWh pro Standort.
+Nutzung der Netzinfrastruktur
+exkl. MwSt.
+
+inkl. MwSt.
+
+Arbeitspreis Hochtarif (Rp./kWh)**
+
+8.80
+
+9.47
+
+Arbeitspreis Niedertarif (Rp./kWh)**
+
+5.40
+
+5.81
+
+Grundpreis (CHF/Monat)**
+
+11.50
+
+12.37
+
+Abgaben an Kanton Nidwalden (Rp./kWh)
+
+0.92
+
+0.99
+
+Systemdienstleistungen swissgrid SDL (Rp./kWh)
+
+0.40
+
+0.43
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.45
+
+0.48
+
+Blindenergie (Rp./kVarh)
+
+4.50
+
+4.84
+
+C.
+
+Doppeltarif- und Leistungs- oder Lastgangmessung – NE 7 P
+
+Für Endkunden mit Abgabe in Niederspannung 0.4 kV (Netzebene 7), einer Doppeltarifmessung und einer Leistungsoder Lastgangmessung sowie einem jährlichen Energiebezug > 100‘000 kWh pro Standort.
+Nutzung der Netzinfrastruktur
+exkl. MwSt.
+
+inkl. MwSt.
+
+Arbeitspreis Hochtarif (Rp./kWh)**
+
+4.70
+
+5.06
+
+Arbeitspreis Niedertarif (Rp./kWh)**
+
+2.60
+
+2.80
+
+Leistungspreis (CHF/kW/Monat)**
+
+5.30
+
+5.70
+
+Grundpreis (CHF/Monat)**
+
+99.00
+
+106.52
+
+Abgaben an Kanton Nidwalden (Rp./kWh)
+
+0.92
+
+0.99
+
+Systemdienstleistungen swissgrid SDL (Rp./kWh)
+
+0.40
+
+0.43
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.45
+
+0.48
+
+Blindenergie (Rp./kVarh)
+
+4.50
+
+4.84
+
+II.
+
+ABGABE IN MITTELSPANNUNG – NE 5 P
+
+Für Endkunden mit Abgabe in Mittelspannung 30 kV (Netzebene 5), einer Doppeltarifmessung und einer Leistungs- oder
+Lastgangmessung sowie einem jährlichen Energiebezug > 100‘000 kWh pro Standort.
+Nutzung der Netzinfrastruktur
+exkl. MwSt.
+
+inkl. MwSt.
+
+Arbeitspreis Hochtarif (Rp./kWh)**
+
+3.20
+
+3.44
+
+Arbeitspreis Niedertarif (Rp./kWh)**
+
+2.00
+
+2.15
+
+Leistungspreis (CHF/kW/Monat)**
+
+5.30
+
+5.70
+
+Grundpreis (CHF/Monat)**
+
+171.00
+
+184.00
+
+Abgaben an Kanton Nidwalden (Rp./kWh)
+
+0.92
+
+0.99
+
+Systemdienstleistungen swissgrid SDL (Rp./kWh)
+
+0.40
+
+0.43
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.45
+
+0.48
+
+Blindenergie (Rp./kVarh)
+
+4.50
+
+4.84
+
+III.
+
+ABGABE IN HOCHSPANNUNG – NE 3 I
+
+Für Endkunden mit Abgabe in Hochspannung 50 kV (Netzebene 3), einer Doppeltarifmessung und einer Leistungs- oder
+Lastgangmessung sowie einem jährlichen Energiebezug > 100‘000 kWh pro Standort.
+Nutzung der Netzinfrastruktur
+exkl. MwSt.
+
+inkl. MwSt.
+
+Arbeitspreis Hochtarif (Rp./kWh)**
+
+1.80
+
+1.94
+
+Arbeitspreis Niedertarif (Rp./kWh)**
+
+0.90
+
+0.97
+
+Leistungspreis (CHF/kW/Monat)**
+
+4.50
+
+4.84
+
+Grundpreis (CHF/Monat)**
+
+982.00
+
+1056.63
+
+Abgaben an Kanton Nidwalden (Rp./kWh)
+
+0.92
+
+0.99
+
+Systemdienstleistungen swissgrid SDL (Rp./kWh)
+
+0.40
+
+0.43
+
+Förderabgaben erneuerbare Energien (Rp./kWh)
+
+0.45
+
+0.48
+
+Blindenergie (Rp./kVarh)
+
+4.50
+
+4.84
+
+** Gestützt auf die neusten Anpassungen vom Dezember 2008 betreffend das Stromversorgungsgesetz sind diese Preiselemente in Überprüfung.
+
+IV.
+
+ANWENDUNG DER NETZNUTZUNGSTARIFE
+
 1.
-
-Anwendung
-
-1 Der vorliegende Preis wird dort angewendet, wo Strom ohne Messeinrichtung abgegeben wird. Ein Anspruch auf den
-Pauschalpreis kann nicht geltend gemacht werden.
-2 Die Stromabgabe erfolgt nur für Beleuchtungszwecke mit maximal drei Lampen oder für geringe Strombezüge bei
-speziellen Anwendungen wie z. B. öffentliche Sirenenanlagen, deren Stromverbrauch so gering ist, dass sich der Einbau
-eines Zählers nicht lohnt.
-3 In Zweifelsfällen entscheidet das EWN über den anzuwendenden Preis.
-
-2.
-
-Pauschalpreise
-
-Für Lampen in Gebäuden und Ställen:
-Preis (ohne Mehrwertsteuer)
-pro Lampe und Jahr:
-
-Fr.
-
-25 W
-
-40 W
-
-60 W
-
-9.90
-
-15.90
-
-23.65
-
-Preis (ohne Mehrwertsteuer) für einzelne Strassenlampen pro Lampe und Jahr:
-75 W
-
-100 W
-
-125 W
-
-150 W
-
-200 W
-
-bei halbnächtigem Betrieb
-
-Fr. 58.–
-
-80.–
-
-99.–
-
-119.–
-
-158.–
-
-bei ganznächtigem Betrieb
-
-Fr. 74.–
-
-99.–
-
-123.–
-
-147.–
-
-198.–
-
-Das EWN kann auf diese Preise oder einzelne Preiselemente generelle Rabatte gewähren.
-3.
-
-Allgemeine Bestimmungen
-1 Der Bezug von Energie begründet, gemäss EWN-Reglement über die allgemeinen Bedingungen für die Netznutzung
-
-und die Abgabe elektrischer Energie vom 24.11.2006 3 , stillschweigend einen Liefervertrag.
-2 Die rechtliche Grundlage für die Festlegung der Preise bildet das EWN-Gesetz (rev. 1.9.2002).
-
-4.
-
-Besondere Bestimmungen
-
-1 Das EWN ist berechtigt, jederzeit den Einbau eines Zählers zu verlangen. Die installationstechnischen
-Voraussetzungen für die Montage der Zähler hat der Kunde auf eigene Kosten zu schaffen.
-2 Bei leerstehenden Wohnungen und Objekten hat der Gebäudeeigentümer für allfälligen Stromverbrauch
-aufzukommen.
-3 Die Mahngebühr pro Stromrechnung wird für die zweite und jede weitere Mahnung verrechnet.
-4 Jahr im Sinne dieses Preises kann auch ein Zeitabschnitt von der Länge eines Jahres sein.
-5 Die Strompreise gemäss Ziffer 2 werden mit dem jeweils gültigen Mehrwertsteuersatz belastet.
-6 Falls der Strom mit einer besonderen Abgabe oder Steuer (z. B. Energieabgabe) belastet wird, ist das EWN
-berechtigt, diese dem Kunden zu verrechnen.
-
-5.
 
 Gültigkeit
 
-Dieser Einheitspreis für Pauschalkunden tritt per 1. Januar 2007 anstelle des bisherigen Einheitstarifes für
-Pauschalkunden in Kraft.
-Endnoten
+Die Tarife sind gültig ab 1. Januar 2009 bzw. Dezemberablesung 2008.
 
+2.
+
+Allgemeine Bedingungen; EWN-Reglement
+
+Vertragsbestandteile bilden die jeweils gültigen allgemeinen Geschäftsbedingungen für die Nutzung des Verteilnetzes
+bzw. ergänzend das jeweils gültige EWN-Reglement über die allgemeine Bedingungen für den Netzanschluss, die
+Netznutzung und die Lieferung elektronischer Energie.
+3.
+
+Einheitliche Tarifzeiten im direkten Versorgungsgebiet des EWN
+
+Hochtarif (HT) ab 07.00 Uhr bis 21.00 Uhr
+Niedertarif (NT) ab 21.00 Uhr bis 07.00 Uhr
+4.
+
+Mehrwertsteuer (MWSt)
+
+Zur Anwendung kommt der zurzeit gültige Mehrwertsteuersatz von 7.6%.
+5.
+
+Blindenergie
+
+Zur Anwendung kommt der Leistungsfaktor cos phi von 0.93. Ein Überbezug wird verrechnet.
+Endnoten
 1
 
-A 2007, 424
+A 2008, 2629; Datum des Inkrafttretens: 1. Januar 2009
 
 2
 
