@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.141"
 title: "Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/127062/de"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22700"
 format: "pdf"
 ---
@@ -244,8 +244,14 @@ vollzieht das Lotteriegesetz und verwaltet den Lotterie- und den Sportfonds; [Ei
 
 q
 
-berät die Gemeinden in gemeinde- und gewerbepolizeilichen Angelegenheiten. [Eingefügt am 14.
+berät die Gemeinden in gemeinde- und gewerbepolizeilichen Angelegenheiten; [Eingefügt am 14.
 5. 2008]
+
+r
+
+bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen der Direktion über
+streitige Ansprüche gegen den Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des
+Personalgesetzes vom 16. September 2004, PG [BSG 153.01]). [Eingefügt am 29. 10. 2008]
 
 Art. 8
 Kantonspolizei (KAPO)
@@ -301,7 +307,6 @@ Transportwesen. Sie erlässt die dafür erforderlichen Weisungen. [Fassung vom 1
 
 sowie weitere Querschnittsaufgaben in ihrem Zuständigkeitsbereich.
 Art. 9
-
 Strassenverkehrs- und Schiffahrtsamt (SVSA)
 1 Das Strassenverkehrs- und Schiffahrtsamt
 
@@ -409,7 +414,6 @@ h
 
 weitere Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 Art. 12
-
 Amt für Bevölkerungsschutz, Sport und Militär (BSM) [Fassung vom 17. 9. 2003]
 1 Das Amt für Bevölkerungsschutz, Sport und Militär [Fassung vom 17. 9. 2003]
 
@@ -500,12 +504,12 @@ Folgende Erlasse werden geändert:
 1. Gesetz vom 11. September 1985 über die Katastrophenhilfe und Gesamtverteidigung im
 Kanton Bern (GKG) [Aufgehoben, jetzt Kantonales Bevölkerungsschutz- und Zivilschutzgesetz, BSG
 521.1]:
+
 2. Verordnung vom 17. Dezember 1986 über die Katastrophenhilfe und Gesamtverteidigung
 im Kanton Bern (VKG) [Aufgehoben, jetzt V vom 27. 10. 2004 über den Bevölkerungsschutz; BSG
 521.10]:
 3. Verordnung vom 15. Mai 1970 über die kantonale Kommission für Zivilschutz [Aufgehoben,
 jetzt Kantonale V vom 27. 10. 2004 über den Zivilschutz; BSG 521.11]:
-
 4. Verordnung vom 2. September 1987 über den Zivilschutz im Kanton Bern (KZSV)
 [Aufgehoben, jetzt Kantonale V vom 27. 10. 20 04 über den Zivilschutz; BSG 521.11] :
 5. Feuerschutz- und Wehrdienstverordnung (FWV) vom 11. Mai 1994 [BSG 871.111]:
@@ -532,10 +536,10 @@ BAG 99–57, in Kraft am 1. 8. 1999
 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion, BAG 00–8 (II.), in
 Kraft am 1. 4. 2000
 19.1.2000 V
+
 BAG 00–15, in Kraft am 1. 1. 2001
 31.5.2000 V
 BAG 00–49, in Kraft am 1. 8. 2000
-
 20.12.2000 V
 BAG 01–9. in Kraft am 1. 1. 2001
 25.4.2001 V
@@ -548,3 +552,5 @@ BAG 04–86, in Kraft am 1. 1. 2005
 Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
 14.5.2008 V
 BAG 08–60, in Kraft am 1. 8. 2008
+29.10.2008 V
+BAG 08–122, in Kraft am 1. 1. 2009
