@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Versicherten mit Anspruch auf Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23892/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/23893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
 
 842.1.13
 Ordonnance
-du 15 janvier 2008
+du 16 décembre 2008
 
 fixant le cercle des ayants droit à la réduction des primes
 d’assurance-maladie
@@ -63,17 +63,16 @@ Art. 2
 1 Ont droit à la réduction des primes les assurés ou les familles qui ont un
 
 revenu déterminant inférieur à :
-– 38 000 francs pour les personnes seules sans enfant ;
+– 38 500 francs pour les personnes seules sans enfant ;
 – 45 900 francs pour les personnes seules avec enfant(s) à charge ;
 – 55 400 francs pour les couples mariés.
-2 A ces montants s’ajoutent 10 800 francs par enfant à charge.
-
+2 A ces montants s’ajoutent 11 000 francs par enfant à charge.
 Art. 3
 Les assurés ou les familles dont le revenu brut ou les actifs bruts (code
 3.91) excèdent 150 000 francs de revenu ou 1 million de francs de fortune
 n’ont pas droit à la réduction des primes.
 Art. 4
-1 Les taux de la réduction des primes pour l’année 2008 sont fixés comme
+1 Les taux de la réduction des primes pour l’année 2009 sont fixés comme
 
 il suit :
 – 23 % de la prime moyenne régionale pour les assurés ou les familles
@@ -103,8 +102,8 @@ sociale matérielle.
 de la réduction s’élève au minimum à 50 % de la prime moyenne
 régionale.
 3 Le montant de la prime moyenne pris en compte est celui qui a été fixé
-par le Département fédéral de l’intérieur, dans son ordonnance du 24
-octobre 2007, pour le calcul des prestations complémentaires à l’AVS et à
+par le Département fédéral de l’intérieur, dans son ordonnance du 31
+octobre 2008, pour le calcul des prestations complémentaires à l’AVS et à
 l’AI.
 4 La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré pour l’assurance obligatoire des soins.
@@ -119,10 +118,9 @@ Département fédéral de l’intérieur.
 2 La prestation complémentaire versée s’élève au moins au montant de
 cette prime moyenne.
 Art. 6
-L’ordonnance du 9 janvier 2007 fixant le cercle des ayants droit à la
+L’ordonnance du 15 janvier 2008 fixant le cercle des ayants droit à la
 réduction des primes d’assurance-maladie (RSF 842.1.13) est abrogée.
 Art. 7
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
-2008.
+La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 3
