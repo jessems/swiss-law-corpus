@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "177.11.2"
 title: "RÈGLEMENT pour les examens d'avocat"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/91762/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/91769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18405"
 format: "pdf"
 ---
 
-Adopté le 03.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2008 (en vigueur)
+Adopté le 03.12.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 pour les examens d'avocat
@@ -49,7 +49,7 @@ Art. 2a 2
 1
 
 Les attestations de plaidoirie, au sens de l’article 26, alinéa 1, lettre c) de la loi vaudoise du 24 septembre 2002 sur la
-profession d’avocat A doivent émaner d’une juridiction civile et d’une juridiction pénale au moins.
+profession d’avocat Adoivent émaner d’une juridiction civile et d’une juridiction pénale au moins.
 Art. 3 1
 1
 
@@ -132,11 +132,11 @@ Art. 8
 
 La note moyenne de 6 est nécessaire pour l'obtention du brevet; en outre, le candidat ne devra pas avoir plus de deux notes
 en dessous de 5.
-Art. 9
+Art. 9 3
 1
 
-La décision de la Cour administrative peut faire l'objet d'un recours au Tribunal cantonal dans les vingt jours dès la
-notification, conformément à la loi sur la juridiction et la procédure administratives.
+La décision de la Cour administrative peut faire l'objet d'un recours au Tribunal cantonal dans les trente jours dès la
+notification, conformément à la loi sur la procédure administrative A.
 2
 
 Les membres de la Cour administrative et les juges cantonaux qui ont fait partie de la commission ne siègent pas.
@@ -171,7 +171,7 @@ Tableau des modifications ( REAv )
 177.11.2
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2013
 
 Règlement pour les examens d'avocat (REAv)
 
@@ -224,11 +224,11 @@ Introduction
 
 (RA/FAO 04.03.2008)
 
-historique article
-historique article
-historique article
-historique article
-historique article
+historique
+historique
+historique
+historique
+historique
 
 ev le 01.03.2008
 
@@ -252,7 +252,7 @@ Introduction
 
 (RA/FAO 16.12.2008)
 
-historique article
+historique
 
 ev le 01.01.2009
 
@@ -266,12 +266,39 @@ Art.
 Alinéa(s)
 1
 
+177.11.2-04
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
-historique article
+(RA/FAO 29.06.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 29.06.2012)
+
+bloc le 25.10.2011
+Actes liés
+Art.
+2b
+14
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+
+historique
+historique
 
 Tableau des commentaires (REAv)
 
@@ -296,21 +323,29 @@ lien vers article
 
 Comm. A :
 
-Art. 9
+Art. 2b
 
 lien vers article
 
 Comm. A :
 
-Art. 10
+Art. 9
 
-Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 lien vers article
 
 Comm. A :
 
 Art. 11
+
+Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
+
+lien vers article
+
+Comm. A :
+
+Art. 10
 
 Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
 
