@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20081205-fr-pdf-a.pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20090101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 25 août 2004 (Etat le 5 décembre 2008)
+du 25 août 2004 (Etat le 1er janvier 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1,
@@ -57,31 +57,32 @@ rapport annuel comportant des éléments statistiques anonymisés.
 
 2 Pour accomplir ses tâches:
 
-a.
-
-il reçoit et analyse les communications et les dénonciations des intermédiaires financiers, des organismes d’autorégulation, de l’autorité de contrôle en
-matière de lutte contre le blanchiment d’argent et des autorités de surveillance instituées par des lois spéciales;
-
+a.3 il reçoit et analyse les communications et les dénonciations des intermédiaires financiers, des organismes d’autorégulation, de l’Autorité fédérale de
+surveillance des marchés financiers (FINMA) et de la Commission fédérale
+des maisons de jeu;
 b.
 
 il procède à des recherches relatives aux faits qui lui ont été communiqués;
-
-c.
-
-il décide de la transmission des communications, dénonciations, annonces et
-autres informations aux autorités de poursuite pénale cantonales et fédérales;
 
 RO 2004 4181
 1
 RS 955.0
 2
 RS 360
+3
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 
 1
 
 955.23
 
 Blanchiment d'argent
+
+c.
+
+il décide de la transmission des communications, dénonciations, annonces et
+autres informations aux autorités de poursuite pénale cantonales et fédérales;
 
 d.
 
@@ -103,32 +104,31 @@ Section 1
 Traitement des communications et dénonciations
 Enregistrement
 
-Art. 2
+Art. 24
 
 Provenance des données traitées
 
-Le bureau traite les communications et les dénonciations émanant:
+Le bureau traite les communications et les dénonciations:
 a.
 
-d’intermédiaires financiers selon l’art. 9 LBA;
+selon l’art. 9 LBA, lorsqu’elles émanent d’intermédiaires financiers;
 
 b.
 
-d’organismes d’auto-régulation selon l’art. 27, al. 4, LBA;
+selon l’art. 27, al. 4, LBA, lorsqu’elles émanent d’organismes d’autorégulation;
 
 c.
 
-des autorités de surveillance instituées par des lois spéciales selon l’art. 16,
-al. 3, LBA;
+selon l’art. 16, al. 1, LBA, lorsqu’elles émanent de la FINMA;
 
 d.
 
-de l’autorité de contrôle en matière de lutte contre le blanchiment d’argent
-selon l’art. 21 LBA;
+selon l’art. 16, al. 1, LBA, lorsqu’elles émanent de la Commission fédérale
+des maisons de jeu;
 
 e.
 
-des personnes selon l’art. 305ter, al. 2, du code pénal (CP)3.
+selon l’art. 305ter, al. 2, du code pénal (CP)5.
 
 Art. 3
 
@@ -136,25 +136,35 @@ Contenu et forme
 
 1 Les communications et les dénonciations doivent indiquer au moins:
 
-3
-4
-
-2
-
 a.
 
 l’intermédiaire financier communiquant, l’autorité dénonçant l’affaire, ou la
-personne selon l’art. 305ter, al. 2, CP4, et pour chacun d’eux une personne de
+personne selon l’art. 305ter, al. 2, CP6, et pour chacun d’eux une personne de
 contact;
 
-b.
-
-les autorités selon les art. 12 et 13 LBA, qui exercent la surveillance sur
-l’intermédiaire financier;
-
+b. 7 les autorités selon l’art. 12 LBA qui exercent la surveillance sur l’intermédiaire financier;
 c.
 
-les données permettant d’identifier le client de l’intermédiaire financier selon l’art. 3 LBA;
+4
+5
+6
+7
+
+2
+
+les données permettant d’identifier le client de l’intermédiaire financier
+selon l’art. 3 LBA;
+
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+RS 311.0
+RS 311.0
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+Bureau de communication
+
+955.23
 
 d.
 
@@ -165,13 +175,6 @@ e.
 
 les données permettant d’identifier d’autres personnes habilitées à signer ou
 à représenter le client;
-
-RS 311.0
-RS 311.0
-
-Bureau de communication
-
-955.23
 
 f.
 
@@ -215,7 +218,7 @@ Section 2
 
 Analyse et recherches
 
-Art. 55
+Art. 58
 Art. 6
 
 Recherche d’informations
@@ -230,18 +233,9 @@ Collaboration avec les autorités et les offices
 
 à l’art. 29, al. 1, LBA les informations nécessaires pour accomplir ses tâches légales.
 Le bureau peut notamment vérifier si:
+8
 
-5
-
-a.
-
-la personne ou la société concernée fait ou a fait l’objet de poursuites judiciaires ou administratives;
-
-b.
-
-la personne ou la société est connue des autorités policières;
-
-Abrogé par le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la loi
+Abrogé par le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi
 fédérale sur les systèmes d’information de police de la Confédération, avec effet au
 5 déc. 2008 (RO 2008 4943).
 
@@ -251,15 +245,21 @@ fédérale sur les systèmes d’information de police de la Confédération, av
 
 Blanchiment d'argent
 
+a.
+
+la personne ou la société concernée fait ou a fait l’objet de poursuites judiciaires ou administratives;
+
+b.
+
+la personne ou la société est connue des autorités policières;
+
 c.
 
-la personne dénoncée a un domicile en Suisse et si elle est autorisée à y séjourner et à y exercer une activité lucrative;
+la personne dénoncée a un domicile en Suisse et si elle est autorisée à y
+séjourner et à y exercer une activité lucrative;
 
-d.
-
-l’intermédiaire financier communiquant est effectivement soumis à une autorité de surveillance instituée par des lois spéciales ou à l’autorité de
-contrôle en matière de lutte contre le blanchiment d’argent.
-
+d. 9 l’intermédiaire financier communiquant est effectivement soumis à la
+FINMA ou à la Commission fédérale des maisons de jeu.
 2 L’échange d’information a lieu oralement, sous forme électronique ou par écrit.
 
 Section 3
@@ -287,19 +287,52 @@ si des circonstances particulières s’y opposent.
 2 Si l’affaire est transmise à une autorité de poursuite pénale, toute information ulté-
 
 rieure de l’intermédiaire financier est soumise à l’autorisation préalable de celle-ci.
-Art. 10
+Art. 1010
 
-Information des autorités de surveillance
+Information
 
-1 Le bureau peut informer les autorités de surveillance instituées par des lois spécia-
+1 Le bureau peut informer:
 
-les et l’autorité de contrôle en matière de lutte contre le blanchiment d’argent de la
-suite donnée à l’affaire si celles-ci ont procédé à une dénonciation au bureau conformément à l’art. 2, let. b à d.
-2 Lorsque le bureau constate qu’un intermédiaire financier n’a pas observé ses obli-
+9
+10
 
-gations de diligence ou ses obligations en cas de soupçon de blanchiment d’argent, il
-peut, conformément à l’art. 29, al. 1, LBA, transmettre spontanément à l’autorité de
-surveillance compétente les informations suivantes:
+4
+
+a.
+
+les intermédiaires financiers: des démarches entreprises sur la base de
+dénonciations selon l’art. 2, let. a;
+
+b.
+
+les organismes d’autorégulation: des démarches entreprises sur la base de
+dénonciations selon l’art. 2, let. b;
+
+c.
+
+la FINMA: des démarches entreprises sur la base de dénonciations selon
+l’art. 2, let. c;
+
+d.
+
+la Commission fédérale des maisons de jeu: des démarches entreprises sur la
+base de dénonciations selon l’art. 2, let. d.
+
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+Bureau de communication
+
+955.23
+
+2 Lorsque
+
+le bureau constate qu’un intermédiaire financier n’a pas observé ses
+obligations de diligence ou ses obligations en cas de soupçon de blanchiment
+d’argent, il peut, conformément à l’art. 29, al. 1, LBA, transmettre spontanément à
+l’autorité de surveillance compétente les informations suivantes:
 a.
 
 le nom de l’intermédiaire financier qui a effectué la communication;
@@ -322,13 +355,7 @@ l’autorité de poursuite pénale saisie.
 
 3 Il peut informer l’autorité de poursuite pénale compétente saisie.
 
-4
-
-Bureau de communication
-
 Art. 11
-
-955.23
 
 Information spontanée des autorités étrangères
 
@@ -343,7 +370,8 @@ conditions mentionnées à l’art. 32, al. 2, LBA, soient remplies;
 
 b.
 
-autorités qui assument des tâches de poursuite pénale et de police, pour autant que les conditions de l’art. 13, al. 2, LOC, soient remplies.
+autorités qui assument des tâches de poursuite pénale et de police, pour
+autant que les conditions de l’art. 13, al. 2, LOC, soient remplies.
 
 2 Il informe l’autorité de poursuite pénale compétente saisie.
 
@@ -366,19 +394,26 @@ b.
 
 des autorités de police de la Confédération et des cantons;
 
-c.
-
-des autorités de surveillance instituées par des lois spéciales selon l’art. 12
-LBA;
-
-d.
-
-de l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
-
+c.11 de la FINMA;
+d.12 de la Commission fédérale des maisons de jeu.
 2 S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des
 
 personnes mentionnées dans la demande, le bureau dirige l’autorité requérante vers
 l’autorité suisse pour l’obtention de nouvelles informations.
+11
+12
+
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+5
+
+955.23
+
+Blanchiment d'argent
+
 Art. 13
 
 Autorités étrangères
@@ -400,12 +435,6 @@ police, pour autant que les conditions de l’art. 13, al. 2, LOC, soient rempli
 2 Les art. 5 à 7 et 12, al. 2, s’appliquent par analogie au traitement des demandes des
 
 autorités étrangères.
-
-5
-
-955.23
-
-Blanchiment d'argent
 
 Chapitre 4
 
@@ -433,16 +462,17 @@ d.
 
 collaborer avec les autorités étrangères analogues et les autorités de poursuite pénale étrangères;
 
-e.
-
-collaborer avec les autorités de surveillance instituées par des lois spéciales
-et l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
-
+e.13 collaborer avec la FINMA et la Commission fédérale des maisons de jeu.
 Art. 15
 
 Provenance des données
 
 Les données de GEWA proviennent:
+
+13
+
+6
+
 a.
 
 des communications et des dénonciations selon l’art. 2;
@@ -465,6 +495,12 @@ e.
 
 des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à
 remplir les tâches légales du bureau;
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
+
+Bureau de communication
+
+955.23
 
 f.
 
@@ -490,9 +526,6 @@ Données traitées
 
 matière de lutte contre le blanchiment d’argent, les données traitées dans
 GEWA concernent:
-
-6
-
 a.
 
 les transactions suspectes;
@@ -502,11 +535,7 @@ b.
 les personnes et les sociétés faisant l’objet de soupçons fondés de blanchir
 de l’argent ou de tenter de blanchir de l’argent;
 
-Bureau de communication
-
 c.
-
-955.23
 
 les personnes et les sociétés faisant l’objet de soupçons fondés de préparer,
 de commettre ou de faciliter des actes criminels, dont on présume qu’ils sont
@@ -522,7 +551,8 @@ les transactions suspectes;
 b.
 
 les personnes et les sociétés faisant l’objet de soupçons fondés d’appartenir à
-une organisation criminelle au sens de l’art. 260ter ou de financer un acte selon l’art. 260quinquies CP6 ou de lui apporter leur soutien;
+une organisation criminelle au sens de l’art. 260ter ou de financer un acte
+selon l’art. 260quinquies CP14 ou de lui apporter leur soutien;
 
 c.
 
@@ -547,6 +577,17 @@ Structure
 1 La structure du système d’information GEWA est modulaire. Elle se compose des
 
 éléments suivants:
+
+14
+
+RS 311.0
+
+7
+
+955.23
+
+Blanchiment d'argent
+
 a.
 
 gestion des communications et des dénonciations (gestion des cas);
@@ -587,97 +628,70 @@ gestion des utilisateurs.
 
 catalogue des données qui peuvent être traitées dans GEWA est réglé à
 l’annexe 1.
-
-6
-
-RS 311.0
-
-7
-
-955.23
 Art. 19
-
-Blanchiment d'argent
 
 Sécurité des données et journalisation
 
 1 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
 
-fédérale sur la protection des données7 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale8.
+fédérale sur la protection des données15 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale16.
 2 L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des
 
 données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du
-traitement des données.9
+traitement des données.17
 Art. 20
 
 Accès à GEWA
 
-1 Disposent d’un accès en ligne à GEWA: 10
+1 Ont accès à GEWA par procédure d’appel en ligne:
 
 a.
 
 les autorités de police et de poursuite pénale fédérales et cantonales dont les
-tâches légales consistent à lutter contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme dans le cadre de leurs enquêtes
-préliminaires et de leurs enquêtes judiciaires;
+tâches légales consistent à lutter contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme, dans le cadre de leurs enquêtes préliminaires et de leurs enquêtes judiciaires;
 
-b.11 le Service d’analyse et de prévention de fedpol, pour l’élaboration d’analyses relatives au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme;
-
-7
-8
-9
-
-10
-
-11
-
-8
-
+b.18 le Service d’analyse et de prévention (SAP), pour l’élaboration d’analyses
+relatives au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme;
 c.
 
-l’autorité de contrôle en matière de lutte contre le blanchiment d’argent,
-pour contrôler le respect des obligations de diligence et des obligations en
-cas de soupçon de blanchiment d’argent des intermédiaires financiers selon
-l’art. 2, al. 3, LBA;
+15
+16
+17
 
-d.
+18
 
-la Commission fédérale des banques pour contrôler le respect des obligations de diligence et des obligations en cas de soupçon de blanchiment
-d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. a, b et d, LBA;
+8
 
-e.
-
-la Commission fédérale des maisons de jeu pour contrôler le respect des
-obligations de diligence et des obligations en cas de soupçon de blanchiment
-d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. e, LBA;
-
-f.
-
-l’Office fédéral des assurances privés pour contrôler le respect des obligations de diligence et des obligations en cas de soupçon de blanchiment
-d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. c, LBA;
+la FINMA, pour contrôler le respect des obligations de diligence et des obligations en cas de soupçon de blanchiment d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. a à d, et 3, LBA;
 
 RS 235.11
 RS 172.010.58
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. 23 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 
 Bureau de communication
 
 955.23
 
-g.12 le conseiller à la protection des données de fedpol, pour l’exercice de ses
-fonctions de contrôle;
-h.
+d.
+
+la Commission fédérale des maisons de jeu, pour contrôler le respect des
+obligations de diligence et des obligations en cas de soupçon de blanchiment
+d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. e, LBA;
+
+e.
+
+le conseiller à la protection des données de l’Office fédéral de la police, pour
+l’exercice de ses fonctions de contrôle;
+
+f.
 
 le chef de projet et les gestionnaires du système, pour les modifications et les
-aménagements du système.
+aménagements du système. 19
 
 2 Les droits d’accès individuels sont réglés à l’annexe 2.
 
@@ -713,6 +727,9 @@ Art. 23
 1 Pour exploiter les informations liées au blanchiment d’argent, à la criminalité
 
 organisée et au financement du terrorisme, le bureau établit une statistique anonymisée:
+
+19
+
 a.
 
 des communications et des dénonciations selon l’art. 2, qui indique leur
@@ -720,7 +737,8 @@ nombre, leur contenu, leur type et leur provenance, les cas suspects, leur fréq
 
 b.
 
-des demandes de renseignements émanant des autorités étrangères analogues, qui indiquent le nombre des demandes, la date de réception des demandes, le pays de provenance et le nombre de personnes faisant l’objet
+des demandes de renseignements émanant des autorités étrangères analogues, qui indiquent le nombre des demandes, la date de réception des
+demandes, le pays de provenance et le nombre de personnes faisant l’objet
 d’une demande;
 
 c.
@@ -728,21 +746,18 @@ c.
 des suites données aux communications et aux dénonciations, qui indique le
 nombre et l’issue judiciaire des dénonciations transmises aux autorités de
 poursuite pénale.
-
-2 Le bureau publie un rapport annuel décrivant l’évolution de la lutte contre le blan-
-
-chiment d’argent et le financement du terrorisme en Suisse.
-12
-
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. 10 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 
 9
 
 955.23
 
 Blanchiment d'argent
+
+2 Le bureau publie un rapport annuel décrivant l’évolution de la lutte contre le blan-
+
+chiment d’argent et le financement du terrorisme en Suisse.
 
 Chapitre 6
 
@@ -754,7 +769,7 @@ Contrôle
 
 Les données personnelles sont transmises sur requête aux autorités de surveillance
 de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des
-données et à la transparence13, pour l’exercice de leurs fonctions de contrôle.
+données et à la transparence20, pour l’exercice de leurs fonctions de contrôle.
 Art. 25
 
 Communication des données
@@ -775,32 +790,31 @@ Restrictions concernant la communication de données
 1 Lors de la communication de données de GEWA, les interdictions portant sur
 
 l’utilisation doivent être respectées. Le bureau ne peut communiquer à des autorités
-étrangères des données concernant des demandeurs d’asile, des réfugiés ou des personnes provisoirement admises qu’après consultation de l’Office fédéral des migrations14.
+étrangères des données concernant des demandeurs d’asile, des réfugiés ou des personnes provisoirement admises qu’après consultation de l’Office fédéral des migrations21.
 2 Il refuse de communiquer des données de GEWA si des intérêts prépondérants,
 
 publics ou privés, s’y opposent.
-Art. 2715
+Art. 2722
 
 Renseignement des personnes concernées
 
 Le traitement des demandes de renseignements concernant les données de GEWA
 est régi par l’art. 8 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
-de police de la Confédération16.
+de police de la Confédération23.
+20
+21
+22
 
-13
-14
-15
-
-16
+23
 
 10
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
 RS 361
 
@@ -824,8 +838,8 @@ Art. 29
 Remise des données et des documents aux Archives fédérales
 
 La remise des données et des documents du bureau aux Archives fédérale est régie
-par la loi fédérale du 26 juin 1998 sur l’archivage17 et ses ordonnances
-d’exécution18.
+par la loi fédérale du 26 juin 1998 sur l’archivage24 et ses ordonnances
+d’exécution25.
 
 Chapitre 7
 
@@ -835,24 +849,24 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent19 est abrogée.
-Art. 3120
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent26 est abrogée.
+Art. 3127
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2004.
 
-17
-18
-19
-20
+24
+25
+26
+27
 
 RS 152.1
 RS 152.11/.21
 [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687
 annexe ch. II 6]
-Nouvelle teneur selon le ch. I 20 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
 
 11
@@ -1213,23 +1227,8 @@ Remarques
 
 16
 
-Sous-catégorie «données de base»
-Numéro de la communication ou
-de la dénonciation (n° de système
-successif)
-Date de la communication
-Date de la saisie
-Genre de communication
-Moyen d’envoi
-Canton
-Etat
-Catégorie
-Motif de soupçon
+28
 
-Sous-catégorie «intermédiaire
-financier»
-Numéro de référence
-–
 –
 –
 –
@@ -1239,7 +1238,8 @@ Numéro de référence
 –
 –
 
-A
+G
+
 A
 A
 A
@@ -1251,26 +1251,6 @@ A
 –
 
 G
-
-A
-
-A. Gestion des communications et dénonciations
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-
-G
-G
 G
 G
 G
@@ -1282,10 +1262,6 @@ G
 
 G
 
-FEDPOL
-CPD
-
-–
 –
 –
 –
@@ -1298,9 +1274,6 @@ CPD
 
 –
 
-MPC
-
-–
 –
 –
 –
@@ -1315,6 +1288,21 @@ MPC
 
 OJIF
 
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+
+DDPS
+SAP
+
 G
 –
 –
@@ -1322,13 +1310,10 @@ G
 –
 –
 –
-–
 
 –
 
 –
-
-CFB
 
 G
 –
@@ -1337,15 +1322,12 @@ G
 –
 –
 –
-–
 
 –
 
 –
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
@@ -1358,20 +1340,6 @@ G
 –
 –
 –
-–
-
-–
-
-–
-
-G
-–
-–
-–
-–
-–
-–
-–
 
 –
 
@@ -1384,13 +1352,33 @@ G
 G
 G
 G
-G
 
 G
 
 G
 
-–
+Nouvelle teneur selon le ch. 23 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+
+Sous-catégorie «données de base»
+Numéro de la communication ou
+de la dénonciation (no de système
+successif)
+Date de la communication
+Date de la saisie
+Genre de communication
+Moyen d’envoi
+Canton
+Etat
+Catégorie
+
+Sous-catégorie «intermédiaire financier»
+Numéro de référence
+A
+
+A. Gestion des communications et dénonciations
+
+MPC
+
 –
 –
 –
@@ -1406,7 +1394,7 @@ G
 MPCan
 
 FEDPOL
-SAP
+CPD
 
 FEDPOL
 MROS
@@ -1437,7 +1425,6 @@ Blanchiment d'argent
 –
 –
 –
-–
 
 –
 
@@ -1452,7 +1439,6 @@ OCJI
 –
 –
 –
-–
 
 –
 
@@ -1460,39 +1446,41 @@ OCJI
 
 POCA
 
-Annexe 2
+Annexe 228
 (art. 20, al. 2)
 
 955.23
 
-–
-–
-–
-–
-–
-–
-–
+A
+A
+A
+A
+A
+A
+A
 
-–
-–
-–
-–
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
 
 Sous-catégorie «gestion des montants
 totaux»
 Montant
-A
 Devise
-A
 Numéro du compte
-A
 Type de bien
-A
 Remarques
-A
 Montants totaux en francs suisses
-A
-Montants confisqués en francs suisses A
+Montants confisqués en francs suisses
 
 Sous-catégorie «rapport des
 personnes au cas»
@@ -1501,32 +1489,16 @@ Tâches
 Date
 Remarques
 
-A
-A
-A
-A
-
-–
-–
-–
-–
-–
-–
-
 17
-
-FEDPOL
-CPD
 
 MPC
 
 OJIF
 
-CFB
+DDPS
+SAP
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
@@ -1551,15 +1523,8 @@ CSI-DFJP
 –
 –
 –
+–
 
-G
-G
-G
-G
-
-G
-G
-G
 G
 G
 G
@@ -1571,26 +1536,15 @@ G
 G
 G
 G
+G
 
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
+G
+G
+G
+G
+G
+G
+G
 
 –
 –
@@ -1611,20 +1565,14 @@ G
 –
 –
 –
-
-–
-–
-–
 –
 
-G
-G
 –
 –
 –
-G
 –
 
+–
 –
 –
 –
@@ -1636,15 +1584,24 @@ G
 –
 –
 –
-
-G
-G
 –
 –
-–
-G
 –
 
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -1671,22 +1628,8 @@ G
 –
 –
 –
-
-–
-–
-–
 –
 
-G
-G
-–
-–
-–
-G
-–
-
-–
-–
 –
 –
 –
@@ -1694,27 +1637,10 @@ G
 
 G
 G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-
 –
 –
 –
+G
 –
 
 –
@@ -1725,6 +1651,62 @@ G
 –
 –
 
+–
+–
+–
+–
+
+G
+G
+–
+–
+–
+G
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -1735,25 +1717,19 @@ G
 MPCan
 
 FEDPOL
-SAP
-
-Cantons
-
-FEDPOL
-PJF
-
-Confédération
+CPD
 
 FEDPOL
 MROS
 
-A
-A
-A
-A
-A
-A
+FEDPOL
+PJF
 
+Cantons
+
+Confédération
+
+Motif de soupçon
 Date de l’état
 Date de la décision
 Etat de fait
@@ -1784,6 +1760,7 @@ Bureau de communication en matière de blanchiment d'argent
 –
 –
 –
+–
 
 OCJI
 
@@ -1806,6 +1783,7 @@ OCJI
 –
 –
 –
+–
 
 POCA
 
@@ -1814,7 +1792,7 @@ POCA
 18
 
 Numéro de l’affaire
-(n° de système successif)
+(no de système successif)
 Date de réception
 Date de saisie
 Catégorie
@@ -1822,8 +1800,6 @@ Pays
 Canton
 Référence
 Remarques
-
-–
 –
 –
 –
@@ -1843,64 +1819,49 @@ A
 –
 –
 –
+
+–
+
+A
+A
+A
 
 Sous-catégorie «décision des autorités
 de poursuite pénale»
 Date
-A
 Type de décision
-A
 Texte
-A
+
+–
+–
+–
+–
+–
+–
 
 G
 
-–
-–
-–
-–
-–
-–
+A
+A
+A
+A
+A
+A
 
 B. Gestion des autres affaires
-
-FEDPOL
-CPD
 
 MPC
 
 OJIF
 
-CFB
+DDPS
+SAP
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
 CSI-DFJP
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
 
 G
 G
@@ -2094,32 +2055,26 @@ G
 MPCan
 
 FEDPOL
-SAP
-
-Cantons
-
-FEDPOL
-PJF
-
-Confédération
+CPD
 
 FEDPOL
 MROS
 
+FEDPOL
+PJF
+
+Cantons
+
+Confédération
+
 Sous-catégorie «autorité de poursuite
 pénale compétente»
 Abréviation
-A
 Canton
-A
 Désignation
-A
 Adresse
-A
 Numéro postal et lieu
-A
 Langue de correspondance
-A
 
 Nom du champ de données
 
@@ -2175,18 +2130,38 @@ POCA
 
 19
 
-FEDPOL
-CPD
+Sous-catégorie principale «gestion
+des personnes» relative aux personnes
+physiques
+Numéro de la personne
+(no de système successif)
+Nom
+Prénom
+Date de naissance
+Sexe
+Lieu d’origine
+Nationalité
+Profession
+Adresse
+Numéro postal et lieu en Suisse
+Numéro postal et lieu à l’étranger
+Etat
+Téléphone
+Télécopie
+Courrier électronique
+Remarques
 
+C. Gestion des personnes
+
+Nom du champ de données
 MPC
 
 OJIF
 
-CFB
+DDPS
+SAP
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
@@ -2209,22 +2184,23 @@ G
 G
 –
 
-–
 G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 G
 G
@@ -2277,37 +2253,20 @@ G
 –
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 –
 
 –
@@ -2345,7 +2304,23 @@ G
 –
 
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+–
 G
 G
 G
@@ -2385,58 +2360,17 @@ G
 MPCan
 
 FEDPOL
-SAP
-
-Cantons
-
-FEDPOL
-PJF
-
-Confédération
+CPD
 
 FEDPOL
 MROS
 
-Sous-catégorie principale «gestion
-des personnes» relative aux personnes
-physiques
-G
-Numéro de la personne
-(no de système successif)
-Nom
-A
-Prénom
-A
-Date de naissance
-A
-Sexe
-A
-Lieu d’origine
-A
-Nationalité
-A
-Profession
-A
-Adresse
-A
-Numéro postal et lieu en Suisse
-A
-Numéro postal et lieu à l’étranger
-A
-Etat
-A
-Téléphone
-A
-Télécopie
-A
-Courrier électronique
-A
-Remarques
-A
+FEDPOL
+PJF
 
-C. Gestion des personnes
+Cantons
 
-Nom du champ de données
+Confédération
 
 Bureau de communication en matière de blanchiment d'argent
 
@@ -2500,29 +2434,14 @@ Télécopie
 Courrier électronique
 Remarques
 
-Sous-catégorie secondaire «gestion
-des personnes» relative aux fausses
-identités des personnes physiques
-Nom
-Prénom
-Date de naissance
-
-Nom du champ de données
-
-Blanchiment d'argent
-
-FEDPOL
-CPD
-
 MPC
 
 OJIF
 
-CFB
+DDPS
+SAP
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
@@ -2540,6 +2459,11 @@ G
 G
 –
 
+G
+
+A
+A
+A
 A
 A
 A
@@ -2547,32 +2471,6 @@ A
 A
 A
 A
-A
-A
-A
-
-G
-G
-G
-
-G
-
-A
-A
-A
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
 
 G
 G
@@ -2629,18 +2527,23 @@ G
 G
 G
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
+G
+G
+G
+G
+G
+G
+G
+G
+G
 –
 
 –
+
+G
+G
+G
+
 –
 –
 –
@@ -2716,17 +2619,31 @@ G
 MPCan
 
 FEDPOL
-SAP
+CPD
 
-Cantons
+FEDPOL
+MROS
 
 FEDPOL
 PJF
 
+Cantons
+
 Confédération
 
-FEDPOL
-MROS
+Sous-catégorie secondaire «gestion des
+personnes» relative aux fausses identités
+des personnes physiques
+Nom
+A
+Prénom
+A
+Date de naissance
+A
+
+Nom du champ de données
+
+Blanchiment d'argent
 
 G
 G
@@ -2794,18 +2711,14 @@ Rôle
 Remarques
 
 Nom du champ de données
-FEDPOL
-CPD
-
 MPC
 
 OJIF
 
-CFB
+DDPS
+SAP
 
-OFAP
-
-CFMJ
+FINMA CFMJ
 
 ACBA
 
@@ -2846,24 +2759,6 @@ G
 A
 A
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
 G
 G
 G
@@ -2918,17 +2813,17 @@ G
 –
 –
 
-G
-G
-G
 –
-G
-G
-G
-G
-G
-G
-G
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 
 –
@@ -3029,17 +2924,17 @@ G
 MPCan
 
 FEDPOL
-SAP
+CPD
 
-Cantons
+FEDPOL
+MROS
 
 FEDPOL
 PJF
 
-Confédération
+Cantons
 
-FEDPOL
-MROS
+Confédération
 
 Bureau de communication en matière de blanchiment d'argent
 
@@ -3087,113 +2982,82 @@ POCA
 
 22
 
-Abréviations:
-FEDPOL MROS
-FEDPOL PJF
-FEDPOL SAP
-FEDPOL CPD
-MPC
-OJIF
-CFB
-CFMJ
-OFAP
-ACBA
-CSI-DFJP
-MPCan
-OCJI
-POCA
-
-Nom
-Remarques
-
-FEDPOL
-CPD
+29
 
 MPC
 
 OJIF
 
-CFB
-
-OFAP
-
-CFMJ
-
-ACBA
-
-CSI-DFJP
-
-A
-A
-
-–
-–
-
-–
-–
-
-G
-G
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-G
-G
-
-–
-–
-
-MPCan
-
-FEDPOL
+DDPS
 SAP
 
-Cantons
+FINMA CFMJ
 
-FEDPOL
-PJF
+ACBA
 
-Confédération
+CSI-DFJP
 
-FEDPOL
-MROS
+–
+–
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+G
+G
 
 Office fédéral de la police, Bureau de communication en matière de lutte contre le blanchiment d’argent
 Office fédéral de la police, Police judiciaire fédérale
-Office fédéral de la police, Service d’analyse et de prévention
 Office fédéral de la police, Conseiller et adjoint du conseiller à la protection des données
 Ministère public de la Confédération
 Office des juges d’instruction fédéraux
-Commission fédérale des banques
+Service d’analyse et de prévention
+Autorité fédérale de surveillance des marchés financiers29
 Commission fédérale des maisons de jeux
-Office fédéral des assurances privées
 Autorité de contrôle en matière de lutte contre le blanchiment d’argent
 Centre de service informatique du DFJP
 Ministère public cantonal
 Office cantonal des juges d’instruction
 Autorités cantonales de police
 
-E. Gestion des opérations
+A
+A
 
-Nom du champ de données
+–
+–
 
-Blanchiment d'argent
+MPCan
+
+FEDPOL
+CPD
+
+FEDPOL
+MROS
+
+FEDPOL
+PJF
+
+Cantons
+
+Confédération
 
 –
 –
@@ -3206,3 +3070,30 @@ OCJI
 POCA
 
 955.23
+
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Il a été tenu compte de cette modification dans tout le présent texte.
+
+Abréviations:
+FEDPOL MROS
+FEDPOL PJF
+FEDPOL CPD
+MPC
+OJIF
+DDPS SAP
+FINMA
+CFMJ
+ACBA
+CSI-DFJP
+MPCan
+OCJI
+POCA
+
+Nom
+Remarques
+
+E. Gestion des opérations
+
+Nom du champ de données
+
+Blanchiment d'argent
