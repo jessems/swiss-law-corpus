@@ -5,1362 +5,666 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Verordnung vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (VAPK)"
 short: "VAPK"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-377-20060701-de-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20090101/de/xml/fedlex-data-admin-ch-eli-cc-2006-377-20090101-de-xml-1.xml"
+format: "akn"
 ---
 
 732.143.1
-Verordnung
-über die Anforderungen an das Personal von Kernanlagen
+
+Verordnung <br>über die Anforderungen an das Personal von Kernanlagen
+
 (VAPK)
-vom 9. Juni 2006 (Stand am 27. Juni 2006)
+
+vom 9. Juni 2006 (Stand am 1. Januar 2009)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 22 Absatz 2 Buchstabe b und 101 Absatz 1
-des Kernenergiegesetzes vom 21. März 20031 und
-Artikel 47 Absatz 1 des Strahlenschutzgesetzes vom 22. März 19912,
+
+gestützt auf die Artikel 22 Absatz 2 Buchstabe b und 101 Absatz 1 <br>des Kernenergiegesetzes vom 21. März 2003[^1] und <br>Artikel 47 Absatz 1 des Strahlenschutzgesetzes vom 22. März 1991[^2],
+
 verordnet:
 
-1. Kapitel: Gegenstand
-Art. 1
-Diese Verordnung regelt die Anforderungen an die Qualifikation, Ausbildung und
-Eignung des Personals von Kernanlagen, das für die nukleare Sicherheit von Bedeutung ist, sowie die Zulassung des zulassungspflichtigen Personals.
+# 1. Kapitel: Gegenstand
 
-2. Kapitel: Personal von Kernkraftwerken
-Art. 2
+###### Art. 1
 
-Inhaber/Inhaberin der Stelle für den technischen Betrieb
+Diese Verordnung regelt die Anforderungen an die Qualifikation, Ausbildung und Eignung des Personals von Kernanlagen, das für die nukleare Sicherheit von Bedeutung ist, sowie die Zulassung des zulassungspflichtigen Personals.
 
-1 Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Arti-
+# 2. Kapitel: Personal von Kernkraftwerken
 
-kel 30 Absatz 4 der Kernenergieverordnung vom 10. Dezember 20043 (KEV) muss
-über folgende Qualifikation verfügen:
-a.
+###### Art. 2 Inhaber/Inhaberin der Stelle für den technischen Betrieb
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen
-oder einem mathematisch-naturwissenschaftlichen Fach;
+<sup>1</sup>
 
-b.
+Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Artikel 30 Absatz 4 der Kernenergieverordnung vom 10. Dezember 2004[^3] (KEV) muss über folgende Qualifikation verfügen:
 
-die erforderlichen Kenntnisse der Reaktorsicherheit, des Strahlenschutzes,
-der Sicherung, des Aufbaus des Kraftwerks, des Betriebs- und Störfallverhaltens des Kraftwerks, sowie kraftwerksinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen;
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen oder einem mathematisch-naturwissenschaftlichen Fach;
+- b. die erforderlichen Kenntnisse der Reaktorsicherheit, des Strahlenschutzes, der Sicherung, des Aufbaus des Kraftwerks, des Betriebs- und Störfallverhaltens des Kraftwerks, sowie kraftwerksinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen;
+- c. mindestens zwei Jahre Führungserfahrung;
+- d. ein Jahr Erfahrung im Kernkraftwerk, in dem er oder sie als Inhaber oder Inhaberin der Stelle für den technischen Betrieb tätig sein soll.
 
-c.
+<sup>2</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-mindestens zwei Jahre Führungserfahrung;
+<sup>3</sup> Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^4]
 
-d.
+###### Art. 3 Leiter/Leiterinnen sicherheits- und sicherungsrelevanter <br>Organisationseinheiten
 
-ein Jahr Erfahrung im Kernkraftwerk, in dem er oder sie als Inhaber oder
-Inhaberin der Stelle für den technischen Betrieb tätig sein soll.
+<sup>1</sup>
 
-AS 2006 2451
-1
-SR 732.1
-2
-SR 814.50
-3
-SR 732.11
+Leiter und Leiterinnen von Organisationseinheiten nach Artikel 30 Absatz 2 KEV[^5] müssen über folgende Qualifikation verfügen:
 
-1
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule, Fachhochschule oder Technikerschule in einer der jeweiligen Aufgabe entsprechenden Fachrichtung;
+- b. die für ihre Tätigkeit erforderlichen technischen und naturwissenschaftlichen Kenntnisse, Kenntnisse der Reaktorsicherheit, des Strahlenschutzes, des Aufbaus des Kraftwerks, kraftwerksinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen sowie der Bedeutung menschlicher Faktoren für die nukleare Sicherheit;
+- c.
+  für den Leiter oder die Leiterin der für den Betrieb der Anlage zuständigen Organisationseinheit zudem zum Zeitpunkt der Funktionsübernahme:
+  - 1. eine Zulassung als Pikettingenieur oder Pikettingenieurin, oder
+  - 2. einen technischen Hochschulabschluss und vier Jahre Erfahrung auf technischem Gebiet im jeweiligen Kernkraftwerk sowie eine bestandene Pikettingenieur-Zulassungsprüfung nach den Artikeln 27 und 28 Absatz 3; das Bestehen der Prüfung führt nicht zu einer Zulassung als Pikettingenieur;
+- d. für den Leiter oder die Leiterin der Ausbildung des zulassungspflichtigen Betriebspersonals zudem zum Zeitpunkt der Funktionsübernahme eine Zulassung als Pikettingenieur oder Pikettingenieurin;
+- e.[^6] für den Leiter oder die Leiterin der Organisationseinheit Strahlenschutz zudem die Anerkennung des ENSI als Strahlenschutzsachverständiger oder Strahlenschutzsachverständige;
+- f. für den Leiter oder die Leiterin der Organisationseinheit, der die Betriebswache unterstellt ist, zudem Kenntnisse der Sicherung.
 
-732.143.1
+<sup>2</sup> Sie müssen sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-Energie
+<sup>3</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^7]
 
-2 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+###### Art. 4 Stellvertreter/Stellvertreterinnen
 
-(Art. 23 und 24).
-3 Die
+Stellvertreter oder Stellvertreterinnen müssen die Anforderungen nach Artikel 2 Absatz 1 Buchstabe a und b und Absatz 2 oder nach Artikel 3 erfüllen.
 
-Hauptabteilung für die Sicherheit der Kernanlagen (HSK) entscheidet im
-Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.
-Art. 3
+###### Art. 5 Sicherungsbeauftragter/Sicherungsbeauftragte
 
-Leiter/Leiterinnen sicherheits- und sicherungsrelevanter
-Organisationseinheiten
+<sup>1</sup> Der oder die Sicherungsbeauftragte bearbeitet die technischen, personellen und organisatorischen Belange der Sicherung des Kernkraftwerks. Er oder sie ist Kontaktperson zum ENSI und zur kantonalen Polizei.[^8]
 
-1 Leiter und Leiterinnen von Organisationseinheiten nach Artikel 30 Absatz 2 KEV4
+<sup>2</sup>
 
-müssen über folgende Qualifikation verfügen:
-a.
+Der oder die Sicherungsbeauftragte muss über folgende Qualifikation verfügen:
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule, Fachhochschule oder Technikerschule in
-einer der jeweiligen Aufgabe entsprechenden Fachrichtung;
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule, Fachhochschule, Technikerschule oder mindestens zwei Jahre Führungserfahrung in einem Polizeikorps oder einer vergleichbaren Sicherheitsorganisation;
+- b. Zusatzausbildungen über den physischen Schutz von Anlagen;
+- c. vertiefte Kenntnisse von technischen und organisatorischen Sicherungsmassnahmen des Kernkraftwerks.
 
-b.
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-die für ihre Tätigkeit erforderlichen technischen und naturwissenschaftlichen
-Kenntnisse, Kenntnisse der Reaktorsicherheit, des Strahlenschutzes, des
-Aufbaus des Kraftwerks, kraftwerksinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen sowie der Bedeutung menschlicher Faktoren für die nukleare Sicherheit;
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^9]
 
-c.
+###### Art. 6 Reaktoroperateure/Reaktoroperateurinnen
 
-für den Leiter oder die Leiterin der für den Betrieb der Anlage zuständigen
-Organisationseinheit zudem zum Zeitpunkt der Funktionsübernahme:
-1. eine Zulassung als Pikettingenieur oder Pikettingenieurin, oder
-2. einen technischen Hochschulabschluss und vier Jahre Erfahrung auf
-technischem Gebiet im jeweiligen Kernkraftwerk sowie eine bestandene Pikettingenieur-Zulassungsprüfung nach den Artikeln 27 und 28
-Absatz 3; das Bestehen der Prüfung führt nicht zu einer Zulassung als
-Pikettingenieur;
+<sup>1</sup> Reaktoroperateure und Reaktoroperateurinnen führen Schalthandlungen und Überwachungsaufgaben im Kommandoraum nach den Betriebsvorschriften oder auf Anweisung des Schichtchefs oder der Schichtchefin aus. Wenn schnelles Eingreifen notwendig ist, handeln sie in Übereinstimmung mit den anlagespezifischen Vorschriften auch ohne Anweisung.
 
-d.
+<sup>2</sup>
 
-für den Leiter oder die Leiterin der Ausbildung des zulassungspflichtigen
-Betriebspersonals zudem zum Zeitpunkt der Funktionsübernahme eine
-Zulassung als Pikettingenieur oder Pikettingenieurin;
+Ein Reaktoroperateur oder eine Reaktoroperateurin muss über folgende Qualifikation verfügen:
 
-e.
+- a. ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002[^10] oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Technikerschule, Fachhochschule oder Hochschule;
+- b. eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik, Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+- c. eine Ausbildung über Aufbau und Funktion der Systeme sowie der Vorschriften des Kernkraftwerks, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin tätig sein soll;
+- d. eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin tätig sein soll, im Normalbetrieb und bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+- e.[^11] mindestens ein Jahr Schichtdiensterfahrung bei der für den Betrieb der Anlage zuständigen Organisationseinheit im Kernkraftwerk, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin tätig sein wird; diese Dauer verkürzt sich auf sechs Monate bei Personen mit abgeschlossener Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule sowie bei Personen mit zwei Jahren Erfahrung als Anlageoperateur oder Anlageoperateurin in einem anderen Kernkraftwerk; bei einer Neuanlage kann das ENSI die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
 
-für den Leiter oder die Leiterin der Organisationseinheit Strahlenschutz
-zudem die Anerkennung der HSK als Strahlenschutzsachverständiger oder
-Strahlenschutzsachverständige;
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-f.
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^12]
 
-für den Leiter oder die Leiterin der Organisationseinheit, der die Betriebswache unterstellt ist, zudem Kenntnisse der Sicherung.
+<sup>5</sup> Es wird beauftragt, detaillierte Anforderungen an die kerntechnische Grundausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.[^13]
 
-2 Sie müssen sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23
+###### Art. 7 Schichtchefs/Schichtchefinnen
 
-und 24).
-3 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>1</sup> Schichtchefs und Schichtchefinnen führen die Schichtgruppe und haben während ihres Dienstes die Verantwortung für den bestimmungsgemässen Betrieb des Kernkraftwerks und für den Strahlenschutz bei Abwesenheit der zuständigen Strahlenschutzfachkraft.
 
-bildungsabschlüsse.
+<sup>2</sup>
 
-4
+Der Schichtchef oder die Schichtchefin muss über folgende Qualifikation verfügen:
 
-2
+- a. eine Ausbildung zum Schichtchef-Anwärter oder zur Schichtchef-Anwärterin in demjenigen Kernkraftwerk, in dem er oder sie als Schichtchef oder Schichtchefin tätig sein wird, insbesondere in den Bereichen Führung und Organisation;
+- b. eine weiterführende Ausbildung über die Anlage, den Normalbetrieb, die Stör‑ und Notfälle, den Strahlenschutz und die Notfallorganisation;
+- c. eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder sie als Schichtchef oder Schichtchefin tätig sein soll, im Normalbetrieb und bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+- d.[^14] mindestens zwei Jahre Erfahrung als Reaktoroperateur oder Reaktoroperateurin im Kernkraftwerk, in welchem er oder sie als Schichtchef oder Schichtchefin tätig sein soll; bei einer Neuanlage kann das ENSI die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
 
-SR 732.11
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-Anforderungen an das Personal von Kernanlagen
+<sup>4</sup> Das ENSI wird beauftragt, detaillierte Anforderungen an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.[^15]
 
-Art. 4
+###### Art. 8 Pikettingenieure/Pikettingenieurinnen
 
-732.143.1
+<sup>1</sup> Der diensthabende Pikettingenieur oder die diensthabende Pikettingenieurin ist in den im Kraftwerksreglement vorgesehenen Fällen für die Betriebsführung verantwortlich. In Notfällen übernimmt er oder sie die Notfallleitung bis zu seiner oder ihrer Ablösung durch den Notfallstab.
 
-Stellvertreter/Stellvertreterinnen
+<sup>2</sup>
 
-Stellvertreter oder Stellvertreterinnen müssen die Anforderungen nach Artikel 2
-Absatz 1 Buchstabe a und b und Absatz 2 oder nach Artikel 3 erfüllen.
-Art. 5
+Der Pikettingenieur oder die Pikettingenieurin muss über folgende Qualifikation verfügen:
 
-Sicherungsbeauftragter/Sicherungsbeauftragte
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule;
+- b. eine Ausbildung zum Pikettingenieur-Anwärter oder zur Pikettingenieur-Anwärterin im Kernkraftwerk, in dem er oder sie als Pikettingenieur oder Pikettingenieurin tätig sein soll, insbesondere in den Bereichen Führung unter erschwerten Bedingungen, Auslegungsbasis der Anlage, Störfall‑ und Unfallabläufe und deren radiologische Auswirkungen, Strahlenschutz und Notfallorganisation;
+- c. die für seine oder ihre Tätigkeit erforderlichen Kenntnisse der Sicherung;
+- d. eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder sie als Pikettingenieur oder Pikettingenieurin tätig sein soll, im Normalbetrieb und bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+- e.[^16] mindestens ein Jahr Erfahrung als Dienst habender Schichtchef oder Dienst habende Schichtchefin im Kernkraftwerk, in welchem er oder sie als Pikettingenieur oder Pikettingenieurin tätig sein soll; bei einer Neuanlage kann das ENSI die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
 
-1 Der oder die Sicherungsbeauftragte bearbeitet die technischen, personellen und
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-organisatorischen Belange der Sicherung des Kernkraftwerks. Er oder sie ist Kontaktperson zum Bundesamt für Energie (BFE) und zur kantonalen Polizei.
-2 Der oder die Sicherungsbeauftragte muss über folgende Qualifikation verfügen:
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^17]
 
-a.
+<sup>5</sup> Es wird beauftragt, detaillierte Anforderungen an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.[^18]
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule, Fachhochschule, Technikerschule oder
-mindestens zwei Jahre Führungserfahrung in einem Polizeikorps oder einer
-vergleichbaren Sicherheitsorganisation;
+###### Art. 9 Funktionsübergreifende Kompetenzen
 
-b.
+<sup>1</sup> Ein Pikettingenieur oder eine Pikettingenieurin darf auch Aufgaben des Schichtchefs oder der Schichtchefin wahrnehmen, wenn die letzte erfolgreiche Requalifikation als Schichtchef oder Schichtchefin weniger als 4 Jahre zurück liegt und er oder sie in den letzten 12 Monaten während mindestens 20 Tagen als Schichtchef oder Schichtchefin im Einsatz war.
 
-Zusatzausbildungen über den physischen Schutz von Anlagen;
+<sup>2</sup> Ein Schichtchef oder eine Schichtchefin darf auch Aufgaben eines Reaktoroperateurs oder einer Reaktoroperateurin wahrnehmen.
 
-c.
+<sup>3</sup> Ein Reaktoroperateur oder eine Reaktoroperateurin darf während kurzer Zeit die Aufgaben des Schichtchefs oder der Schichtchefin ausüben; die Voraussetzungen dafür sind im Kraftwerksreglement festzulegen.
 
-vertiefte Kenntnisse von technischen und organisatorischen Sicherungsmassnahmen des Kernkraftwerks.
+###### Art. 10 Anlagenoperateure/Anlagenoperateurinnen
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>1</sup> Anlagenoperateure und Anlagenoperateurinnen führen nach Vorschrift oder auf Anweisung des Schichtchefs oder der Schichtchefin beziehungsweise eines Reaktoroperateurs oder einer Reaktoroperateurin Kontrollen und Schalthandlungen in der Anlage aus.
 
-(Art. 23 und 24).
-4 Das BFE entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbil-
+<sup>2</sup>
 
-dungsabschlüsse.
-Art. 6
+Ein Anlagenoperateur oder eine Anlagenoperateurin muss über folgende Qualifikation verfügen:
 
-Reaktoroperateure/Reaktoroperateurinnen
+- a. ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002[^19] oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Technikerschule, Fachhochschule oder Hochschule;
+- b. eine anlagen- und funktionsspezifische Ausbildung vor dem selbstständigen Einsatz in der Anlage, die insbesondere das Bewusstsein für die Sicherheit stärkt.
 
-1 Reaktoroperateure
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-und Reaktoroperateurinnen führen Schalthandlungen und
-Überwachungsaufgaben im Kommandoraum nach den Betriebsvorschriften oder auf
-Anweisung des Schichtchefs oder der Schichtchefin aus. Wenn schnelles Eingreifen
-notwendig ist, handeln sie in Übereinstimmung mit den anlagespezifischen Vorschriften auch ohne Anweisung.
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^20]
 
-2 Ein Reaktoroperateur oder eine Reaktoroperateurin muss über folgende Qualifika-
+<sup>5</sup> Es wird beauftragt, Anforderungen an die anlagen- und funktionsspezifische Ausbildung in einer Richtlinie zu regeln.[^21]
 
-tion verfügen:
+###### Art. 11 Instandhaltungspersonal
 
-5
+<sup>1</sup> Das Instandhaltungspersonal führt nach Vorschrift oder auf Anweisung selbständig Kontroll-, Wartungs- und Reparaturarbeiten an den Ausrüstungen, Systemen und Bauwerken der Anlage durch.
 
-a.
+<sup>2</sup> Das Instandhaltungspersonal benötigt für selbständig durchgeführte Arbeiten drei Jahre Berufspraxis auf dem jeweiligen Fachgebiet.
 
-ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom
-13. Dezember 20025 oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche
-Ausbildung an einer schweizerischen oder gleichwertigen ausländischen
-Technikerschule, Fachhochschule oder Hochschule;
+<sup>3</sup> Für seine Aufgaben ist es anlagenspezifisch auszubilden. Die Ausbildung soll insbesondere das Bewusstsein für die Sicherheit stärken.
 
-b.
+<sup>4</sup> Das ENSI wird beauftragt, Anforderungen an das Instandhaltungspersonal in einer Richtlinie zu regeln.[^22]
 
-eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik,
-Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+###### Art. 12 Übriges technisch-wissenschaftliches Personal
 
-c.
+<sup>1</sup> Das Personal, das insbesondere für technische Unterstützung, Brennstoffbewirtschaftung, Kernauslegung, Kernüberwachung, Wasserchemie, Alterungsüberwachung, Anlagenänderungen, die Gestaltung von Bedienungsoberflächen und Arbeitsabläufen, Sicherheitsanalysen und die Auswertung von Betriebserfahrung zuständig ist, muss über einen seinen Aufgaben entsprechenden Ausbildungsstand verfügen.
 
-eine Ausbildung über Aufbau und Funktion der Systeme sowie der Vorschriften des Kernkraftwerks, in dem er oder sie als Reaktoroperateur oder
-Reaktoroperateurin tätig sein soll;
-SR 412.10
+<sup>2</sup> Für seine Aufgaben ist es anlagenspezifisch auszubilden. Die Ausbildung soll insbesondere das Bewusstsein für die Sicherheit stärken.
 
-3
+<sup>3</sup> Das ENSI wird beauftragt, Anforderungen an das technisch-wissenschaftliche Personal in einer Richtlinie zu regeln.[^23]
 
-732.143.1
+###### Art. 13 Im Auftragsverhältnis tätige Personen
 
-Energie
+<sup>1</sup> Der Inhaber einer Bau- oder Betriebsbewilligung (Bewilligungsinhaber) hat Vorkehrungen zu treffen, damit Auftragnehmer für Arbeiten im Kernkraftwerk ausschliesslich Personen einsetzen, die über einen ihren Aufgaben angemessenen Ausbildungsstand verfügen.
 
-d.
+<sup>2</sup> Er hat diese Personen anlagenspezifisch zu instruieren. Die Instruktion soll insbesondere das Bewusstsein für die Sicherheit stärken.
 
-eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder
-sie als Reaktoroperateur oder Reaktoroperateurin tätig sein soll, im Normalbetrieb und bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+<sup>3</sup> Das ENSI wird beauftragt, Anforderungen an im Auftragsverhältnis tätige Personen in einer Richtlinie zu regeln.[^24]
 
-e.
+# 3. Kapitel: Personal anderer Kernanlagen als Kernkraftwerke
 
-mindestens ein Jahr Schichtdiensterfahrung bei der für den Betrieb der
-Anlage zuständigen Organisationseinheit im Kernkraftwerk, in dem er oder
-sie als Reaktoroperateur tätig sein wird; diese Dauer verkürzt sich auf sechs
-Monate bei Personen mit abgeschlossener Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule
-sowie bei Personen mit zwei Jahren Erfahrung als Anlageoperateur oder
-Anlageoperateurin in einem anderen Kernkraftwerk; bei einer Neuanlage
-kann die HSK die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
+## 1. Abschnitt: Personal von Forschungsreaktoren
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+###### Art. 14 Inhaber/Inhaberin der Stelle für den technischen Betrieb
 
-(Art. 23 und 24).
-4 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>1</sup>
 
-bildungsabschlüsse.
-5 Die HSK wird beauftragt, detaillierte Anforderungen an die kerntechnische Grund-
+Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Artikel 30 Absatz 4 KEV[^25] muss über folgende Qualifikation verfügen:
 
-ausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.
-Art. 7
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen oder einem mathematisch-naturwissenschaftlichen Fach;
+- b. die für seine oder ihre Tätigkeit erforderlichen Kenntnisse der Reaktorsicherheit, des Strahlenschutzes, der Sicherung, des Aufbaus des Reaktors, der Durchführung von Experimenten, des Betriebs- und Störfallverhaltens des Reaktors, sowie anlageinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen.
 
-Schichtchefs/Schichtchefinnen
+<sup>2</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-1 Schichtchefs und Schichtchefinnen führen die Schichtgruppe und haben während
+<sup>3</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^26]
 
-ihres Dienstes die Verantwortung für den bestimmungsgemässen Betrieb des Kernkraftwerks und für den Strahlenschutz bei Abwesenheit der zuständigen Strahlenschutzfachkraft.
-2 Der Schichtchef oder die Schichtchefin muss über folgende Qualifikation verfü-
+###### Art. 15 Reaktoroperateure/Reaktoroperateurinnen
 
-gen:
+<sup>1</sup> Reaktoroperateure und Reaktoroperateurinnen führen Schalthandlungen aus und nehmen Überwachungsaufgaben wahr. Sie sind während des Dienstes verantwortlich für den bestimmungsgemässen Betrieb nach Anweisung des Reaktorphysikers oder der Reaktorphysikerin beziehungsweise des Reaktortechnikers oder der Reaktortechnikerin.
 
-4
+<sup>2</sup>
 
-a.
+Ein Reaktoroperateur oder eine Reaktoroperateurin muss über folgende Qualifikation verfügen:
 
-eine Ausbildung zum Schichtchef-Anwärter oder zur Schichtchef-Anwärterin in demjenigen Kernkraftwerk, in dem er oder sie als Schichtchef oder
-Schichtchefin tätig sein wird, insbesondere in den Bereichen Führung und
-Organisation;
+- a. ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002[^27] oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Technikerschule, Fachhochschule oder Hochschule;
+- b. eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik, Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+- c. Kenntnisse des Aufbaus und der Funktion der Systeme und Vorschriften des Reaktors, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin tätig sein soll;
+- d. eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am Reaktor, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin tätig sein soll.
 
-b.
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-eine weiterführende Ausbildung über die Anlage, den Normalbetrieb, die
-Stör- und Notfälle, den Strahlenschutz und die Notfallorganisation;
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^28]
 
-c.
+<sup>5</sup> Es wird beauftragt, detaillierte Anforderungen an die kerntechnische Grundausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.[^29]
 
-eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder
-sie als Schichtchef oder Schichtchefin tätig sein soll, im Normalbetrieb und
-bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+###### Art. 16 Reaktortechniker/Reaktortechnikerinnen
 
-d.
+<sup>1</sup> Reaktortechniker und Reaktortechnikerinnen führen Schalthandlungen aus und nehmen Überwachungsaufgaben wahr. Sie nehmen innerhalb vorgegebener Spezifikationen Änderungen am Reaktorkern vor. Sie sind während des Dienstes verantwortlich für den bestimmungsgemässen Betrieb.
 
-mindestens zwei Jahre Erfahrung als Reaktoroperateur oder Reaktoroperateurin im Kernkraftwerk, in welchem er oder sie als Schichtchef oder
-Schichtchefin tätig sein soll; bei einer Neuanlage kann die HSK die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
+<sup>2</sup>
 
-Anforderungen an das Personal von Kernanlagen
+Ein Reaktortechniker oder eine Reaktortechnikerin muss über folgende Qualifikation verfügen:
 
-732.143.1
+- a. ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom 13. Dezember 2002[^30] oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Technikerschule, Fachhochschule oder Hochschule;
+- b. eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik, Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+- c. vertiefte Kenntnisse des Aufbaus und der Funktion der Systeme und Vorschriften des Reaktors, in dem er oder sie als Reaktortechniker oder Reaktortechnikerin tätig sein soll;
+- d. eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am Reaktor, in dem er oder sie als Reaktortechniker oder Reaktortechnikerin tätig sein soll
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-(Art. 23 und 24).
-4 Die HSK wird beauftragt, detaillierte Anforderungen an die anlagenspezifische
+<sup>4</sup> Das ENSI wird beauftragt, detaillierte Anforderungen an die kerntechnische Grundausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.[^31]
 
-Ausbildung in einer Richtlinie zu regeln.
-Art. 8
+###### Art. 17 Reaktorphysiker/Reaktorphysikerinnen
 
-Pikettingenieure/Pikettingenieurinnen
+<sup>1</sup> Reaktorphysiker und Reaktorphysikerinnen sind verantwortlich für die Konfiguration des Reaktorkerns und sie leiten den Betrieb bei Stör- und Notfällen.
 
-1 Der diensthabende Pikettingenieur oder die diensthabende Pikettingenieurin ist in
+<sup>2</sup>
 
-den im Kraftwerksreglement vorgesehenen Fällen für die Betriebsführung verantwortlich. In Notfällen übernimmt er oder sie die Notfallleitung bis zu seiner oder
-ihrer Ablösung durch den Notfallstab.
-2 Der Pikettingenieur oder die Pikettingenieurin muss über folgende Qualifikation
+Ein Reaktorphysiker oder eine Reaktorphysikerin muss über folgende Qualifikation verfügen:
 
-verfügen:
-a.
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen oder einem mathematisch-naturwissenschaftlichen Fach;
+- b. eine Ausbildung in Kernphysik, Reaktorphysik, Thermohydraulik, Reaktortechnik und Strahlenschutz;
+- c. detaillierte Kenntnisse von Auslegungsbasis, Aufbau und Funktion der Anlage, von Störfall- und Unfallabläufen und deren radiologischen Auswirkungen, der Vorschriften, Weisungen und der Notfallorganisation;
+- d. Methodenkompetenz in der Auslegung des Reaktorkerns und der durchzuführenden Experimente;
+- e. eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am Reaktor, in dem er oder sie als Reaktorphysiker oder Reaktorphysikerin tätig sein soll.
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule;
+<sup>3</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-b.
+<sup>4</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^32]
 
-eine Ausbildung zum Pikettingenieur-Anwärter oder zur PikettingenieurAnwärterin im Kernkraftwerk, in dem er oder sie als Pikettingenieur oder
-Pikettingenieurin tätig sein soll, insbesondere in den Bereichen Führung unter erschwerten Bedingungen, Auslegungsbasis der Anlage, Störfall- und
-Unfallabläufe und deren radiologische Auswirkungen, Strahlenschutz und
-Notfallorganisation;
+###### Art. 18 Funktionsübergreifende Kompetenzen
 
-c.
+Ein Reaktorphysiker oder eine Reaktorphysikerin darf auch Funktionen des Reaktoroperateurs oder der Reaktoroperateurin sowie des Reaktortechnikers oder der Reaktortechnikerin wahrnehmen, wenn er oder sie im Rahmen der Requalifikation nach Artikel 34 die entsprechenden Kompetenzen nachweist und in den letzten 12 Monaten während insgesamt mindestens 5 Tagen entsprechende Funktionen ausgeübt hat.
 
-die für seine oder ihre Tätigkeit erforderlichen Kenntnisse der Sicherung;
+## 2. Abschnitt: Personal von Forschungslaboratorien
 
-d.
+###### Art. 19
 
-eine auf seine oder ihre Funktion zugeschnittene Ausbildung an einem Schulungssimulator, der das Anlageverhalten des Kernkraftwerks, in dem er oder
-sie als Pikettingenieur oder Pikettingenieurin tätig sein soll, im Normalbetrieb und bei Auslegungsstörfällen realitätsnah abbildet und dessen Bedienungsoberfläche jener im Kommandoraum in hohem Mass entspricht;
+Für die Anforderungen an den Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Artikel 30 Absatz 4 KEV[^33] gilt Artikel 14 sinngemäss.
 
-e.
+## 3. Abschnitt: Personal von Konditionierungsanlagen und Zwischenlagern
 
-mindestens ein Jahr Erfahrung als Dienst habender Schichtchef oder Dienst
-habende Schichtchefin im Kernkraftwerk, in welchem er oder sie als Pikettingenieur oder Pikettingenieurin tätig sein soll; bei einer Neuanlage kann
-die HSK die Mitarbeit bei der Errichtung und Inbetriebnahme als Praxiserfahrung anerkennen.
+###### Art. 20
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>1</sup>
 
-(Art. 23 und 24).
-4 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Artikel 30 Absatz 4 KEV[^34] muss über folgende Qualifikation verfügen:
 
-bildungsabschlüsse.
-5 Die Aufsichtsbehörden nach Artikel 6 KEV6 werden beauftragt, detaillierte Anfor-
+- a. eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen oder einem mathematisch-naturwissenschaftlichen Fach;
+- b. die für seine oder ihre Tätigkeit erforderlichen Kenntnisse von Konditionierungs- und Lagertechniken, des Strahlenschutzes, der Sicherung, des Betriebs- und Störfallverhaltens der Anlage, sowie anlageinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen;
+- c. mindestens zwei Jahre Führungserfahrung.
 
-derungen an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.
+<sup>2</sup> Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen (Art. 23 und 24).
 
-6
+<sup>3</sup> Das ENSI entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Ausbildungsabschlüsse.[^35]
 
-SR 732.11
+## 4. Abschnitt: Sonstiges Personal anderer Kernanlagen als Kernkraftwerke
 
-5
+###### Art. 21 Sicherungsbeauftragter/Sicherungsbeauftragte
 
-732.143.1
-Art. 9
+<sup>1</sup> Der oder die Sicherungsbeauftragte bearbeitet die technischen, personellen und organisatorischen Belange der Sicherung der Kernanlage. Er oder sie ist Kontaktperson zum ENSI und zur kantonalen Polizei.[^36]
 
-Energie
+<sup>2</sup> Für die Anforderungen an den Sicherungsbeauftragten oder die Sicherungsbeauftragte gilt Artikel 5 sinngemäss.
 
-Funktionsübergreifende Kompetenzen
+###### Art. 22 Übriges leitendes und technisch wissenschaftliches Personal
 
-1 Ein Pikettingenieur oder eine Pikettingenieurin darf auch Aufgaben des Schicht-
+<sup>1</sup> Das Personal, das insbesondere für den sicheren Betrieb, Bewegungen von Kernmaterialien, die Beherrschung und Beseitigung von Störfällen, die Instandhaltung der Überwachungs- und Schutzsysteme, die Buchhaltung über Kernmaterialien, die Sicherung und die Strahlenschutzplanung zuständig ist, muss über einen seinen Aufgaben entsprechenden Ausbildungsstand verfügen.
 
-chefs oder der Schichtchefin wahrnehmen, wenn die letzte erfolgreiche Requalifikation als Schichtchef oder Schichtchefin weniger als 4 Jahre zurück liegt und er
-oder sie in den letzten 12 Monaten während mindestens 20 Tagen als Schichtchef
-oder Schichtchefin im Einsatz war.
-2 Ein Schichtchef oder eine Schichtchefin darf auch Aufgaben eines Reaktorope-
+<sup>2</sup> Für seine Aufgaben ist es anlagenspezifisch auszubilden.
 
-rateurs oder einer Reaktoroperateurin wahrnehmen.
-3 Ein Reaktoroperateur oder eine Reaktoroperateurin darf während kurzer Zeit die
+# 4. Kapitel: Überprüfung der persönlichen und gesundheitlichen Eignung
 
-Aufgaben des Schichtchefs oder der Schichtchefin ausüben; die Voraussetzungen
-dafür sind im Kraftwerksreglement festzulegen.
-Art. 10
+###### Art. 23 Persönliche Eignung
 
-Anlagenoperateure/Anlagenoperateurinnen
+<sup>1</sup> Die Überprüfung der persönlichen Eignung dient dem Nachweis, dass die für den sicheren Betrieb einer Kernanlage nötigen funktionsspezifischen Anforderungen an die Persönlichkeit erfüllt sind, wie hinterfragende selbstkritische Grundhaltung, Sorgfalt, Teamfähigkeit und Führungskompetenz.
 
-1 Anlagenoperateure und Anlagenoperateurinnen führen nach Vorschrift oder auf
+<sup>2</sup> Eine vom Bewilligungsinhaber bezeichnete Stelle erstellt ein Gutachten zur persönlichen Eignung des Anwärters für eine bestimmte Funktion und leitet es an den Bewilligungsinhaber weiter. Dieser nimmt es in seine Dokumentation nach Artikel 37 auf.
 
-Anweisung des Schichtchefs oder der Schichtchefin beziehungsweise eines Reaktoroperateurs oder einer Reaktoroperateurin Kontrollen und Schalthandlungen in der
-Anlage aus.
-2 Ein Anlagenoperateur oder eine Anlagenoperateurin muss über folgende Qualifika-
+<sup>3</sup> Der Bewilligungsinhaber entscheidet aufgrund dieses Gutachtens über die persönliche Eignung und hält das Ergebnis in der Dokumentation fest.
 
-tion verfügen:
-a.
+<sup>4</sup> Er beurteilt periodisch die persönliche Eignung und hält das Ergebnis in der Dokumentation fest.
 
-ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom
-13. Dezember 20027 oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche
-Ausbildung an einer schweizerischen oder gleichwertigen ausländischen
-Technikerschule, Fachhochschule oder Hochschule;
+<sup>5</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^37]
 
-b.
+###### Art. 24 Gesundheitliche Eignung
 
-eine anlagen- und funktionsspezifische Ausbildung vor dem selbstständigen
-Einsatz in der Anlage, die insbesondere das Bewusstsein für die Sicherheit
-stärkt.
+<sup>1</sup> Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für den sicheren Betrieb einer Kernanlage nötigen funktionsspezifischen gesundheitlichen Voraussetzungen erfüllt sind, wie ausreichendes Wahrnehmungsvermögen, Schichtdiensttauglichkeit und keine Abhängigkeit von psychotropen Substanzen.
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>2</sup> Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche Eignung des Personals von Kernanlagen. Er oder sie leitet das Ergebnis der Untersuchungen an die Suva weiter.
 
-(Art. 23 und 24).
-4 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>3</sup> Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung in seine Dokumentation nach Artikel 37 auf.
 
-bildungsabschlüsse.
-5 Die HSK wird beauftragt, Anforderungen an die anlagen- und funktionsspezifische
+<sup>4</sup> Das ENSI kann in die Dokumentation Einsicht nehmen.[^38]
 
-Ausbildung in einer Richtlinie zu regeln.
-Art. 11
+# 5. Kapitel: Zulassung des Betriebspersonals
 
-Instandhaltungspersonal
+###### Art. 25 Zulassungspflicht
 
-1 Das Instandhaltungspersonal führt nach Vorschrift oder auf Anweisung selbständig
+<sup>1</sup> Für die Tätigkeit als Reaktoroperateur oder Reaktoroperateurin, Schichtchef oder Schichtchefin und Pikettingenieur oder Pikettingenieurin in Kernkraftwerken ist eine Zulassung erforderlich.
 
-Kontroll-, Wartungs- und Reparaturarbeiten an den Ausrüstungen, Systemen und
-Bauwerken der Anlage durch.
-2 Das Instandhaltungspersonal benötigt für selbständig durchgeführte Arbeiten drei
+<sup>2</sup> Für die Tätigkeit als Reaktoroperateur oder Reaktoroperateurin, Reaktortechniker oder Reaktortechnikerin und Reaktorphysiker oder Reaktorphysikerin in Forschungsreaktoren ist eine Zulassung erforderlich.
 
-Jahre Berufspraxis auf dem jeweiligen Fachgebiet.
-7
+###### Art. 26 Zulassungserteilung
 
-6
+<sup>1</sup>
 
-SR 412.10
+Die Zulassung wird vom Bewilligungsinhaber erteilt, wenn der Kandidat oder die Kandidatin:
 
-Anforderungen an das Personal von Kernanlagen
+- a. die Prüfung der kerntechnischen Grundkenntnisse (Art. 27) sowie die entsprechende Zulassungsprüfung (Art. 28 und 29) bestanden hat.
+- b. die Anforderungen der Artikel 6, 7, 8, 15, 16 oder 17 erfüllt.
 
-732.143.1
+<sup>2</sup> Jede Zulassung bedarf der schriftlichen Zustimmung des ENSI.[^39]
 
-3 Für
+###### Art. 27[^40] Prüfung der kerntechnischen Grundkenntnisse
 
-seine Aufgaben ist es anlagenspezifisch auszubilden. Die Ausbildung soll
-insbesondere das Bewusstsein für die Sicherheit stärken.
+<sup>1</sup> Die kerntechnischen Grundkenntnisse nach den Artikeln 6 Absatz 2 Buchstabe b, 15 Absatz 2 Buchstabe b, 16 Absatz 2 Buchstabe b und 17 Absatz 2 Buchstabe b werden im Rahmen einer Prüfung individuell geprüft.
 
-4 Die HSK wird beauftragt, Anforderungen an das Instandhaltungspersonal in einer
+<sup>2</sup> Die Prüfung wird durch eine vom Bewilligungsinhaber bezeichnete Ausbildungsstätte durchgeführt.
 
-Richtlinie zu regeln.
-Art. 12
+<sup>3</sup> Eine Prüfungskommission entscheidet über das Bestehen der Prüfung. Die Prüfung ist nur bestanden, wenn der Vertreter oder die Vertreterin der Ausbildungsstätte, des Bewilligungsinhabers und des ENSI zustimmen.
 
-Übriges technisch-wissenschaftliches Personal
+<sup>4</sup> Die Prüfungskommission setzt sich aus mindestens je einem Vertreter oder einer Vertreterin der Ausbildungsstätte, des Bewilligungsinhabers und des ENSI zusammen.
 
-1 Das Personal, das insbesondere für technische Unterstützung, Brennstoffbewirt-
+<sup>5</sup> Bei zulassungspflichtigen Funktionen in Forschungsreaktoren kann das ENSI Kandidaten und Kandidatinnen von der Prüfung der kerntechnischen Grundkenntnisse befreien, wenn sie die entsprechenden Kenntnisse anderweitig nachweisen können.
 
-schaftung, Kernauslegung, Kernüberwachung, Wasserchemie, Alterungsüberwachung, Anlagenänderungen, die Gestaltung von Bedienungsoberflächen und
-Arbeitsabläufen, Sicherheitsanalysen und die Auswertung von Betriebserfahrung
-zuständig ist, muss über einen seinen Aufgaben entsprechenden Ausbildungsstand
-verfügen.
-2 Für
+<sup>6</sup> Das ENSI wird beauftragt, die Anforderungen an das Prüfungsverfahren und den Prüfungsinhalt in einer Richtlinie zu regeln.
 
-seine Aufgaben ist es anlagenspezifisch auszubilden. Die Ausbildung soll
-insbesondere das Bewusstsein für die Sicherheit stärken.
+###### Art. 28 Zulassungsprüfung in Kernkraftwerken
 
-3 Die Aufsichtsbehörden nach Artikel 6 KEV8 werden beauftragt, Anforderungen an
+<sup>1</sup>
 
-das technisch-wissenschaftliche Personal in einer Richtlinie zu regeln.
-Art. 13
+Die Reaktoroperateur-Zulassungsprüfung umfasst:
 
-Im Auftragsverhältnis tätige Personen
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung.
 
-1 Der Inhaber einer Bau- oder Betriebsbewilligung (Bewilligungsinhaber) hat Vor-
+<sup>2</sup>
 
-kehrungen zu treffen, damit Auftragnehmer für Arbeiten im Kernkraftwerk ausschliesslich Personen einsetzen, die über einen ihren Aufgaben angemessenen Ausbildungsstand verfügen.
-2 Er hat diese Personen anlagenspezifisch zu instruieren. Die Instruktion soll insbe-
+Die Schichtchef-Zulassungsprüfung umfasst:
 
-sondere das Bewusstsein für die Sicherheit stärken.
-3 Die HSK wird beauftragt, Anforderungen an im Auftragsverhältnis tätige Personen
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung.
 
-in einer Richtlinie zu regeln.
+<sup>3</sup>
 
-3. Kapitel: Personal anderer Kernanlagen als Kernkraftwerke
-1. Abschnitt: Personal von Forschungsreaktoren
-Art. 14
+Die Pikettingenieur-Zulassungsprüfung umfasst:
 
-Inhaber/Inhaberin der Stelle für den technischen Betrieb
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung im Rahmen einer Notfallübung.
 
-1 Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Arti-
+<sup>4</sup> Das Bestehen der Prüfung der kerntechnischen Grundkenntnisse (Art. 27) ist eine Voraussetzung zur Zulassung zur Reaktoroperateur-Zulassungsprüfung nach Absatz 1.
 
-kel 30 Absatz 4 KEV9 muss über folgende Qualifikation verfügen:
+<sup>5</sup> Das ENSI wird beauftragt, die Anforderungen an das Prüfungsverfahren und den Prüfungsinhalt in einer Richtlinie zu regeln.[^41]
 
-8
-9
+###### Art. 29 Zulassungsprüfung bei Forschungsreaktoren
 
-a.
+<sup>1</sup>
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen
-oder einem mathematisch-naturwissenschaftlichen Fach;
+Die Reaktoroperateur-Zulassungsprüfung umfasst:
 
-b.
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung.
 
-die für seine oder ihre Tätigkeit erforderlichen Kenntnisse der Reaktorsicherheit, des Strahlenschutzes, der Sicherung, des Aufbaus des Reaktors,
+<sup>2</sup>
 
-SR 732.11
-SR 732.11
+Die Reaktortechniker-Zulassungsprüfung umfasst:
 
-7
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung.
 
-732.143.1
+<sup>3</sup>
 
-Energie
+Die Reaktorphysiker-Zulassungsprüfung umfasst:
 
-der Durchführung von Experimenten, des Betriebs- und Störfallverhaltens
-des Reaktors, sowie anlageinterner Vorschriften und schweizerischer und
-internationaler Vorschriften und Empfehlungen.
-2 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+- a. eine anlagenspezifische theoretische Prüfung;
+- b. eine anlagenspezifische praktische Prüfung;
+- c. einen Einsatz im Rahmen einer Notfallübung.
 
-(Art. 23 und 24).
-3 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>4</sup> Das Bestehen der Prüfung der kerntechnischen Grundkenntnisse (Art. 27) ist eine Voraussetzung zur Zulassung zur Reaktoroperateur-Zulassungsprüfung nach Absatz 1, zur Reaktortechniker-Zulassungsprüfung nach Absatz 2 und zur Reaktorphysiker-Zulassungsprüfung nach Absatz 3.
 
-bildungsabschlüsse.
-Art. 15
+###### Art. 30[^42] Prüfungsverfahren und Prüfungsentscheid bei Zulassungsprüfungen
 
-Reaktoroperateure/Reaktoroperateurinnen
+<sup>1</sup> Zulassungsprüfungen werden vom Bewilligungsinhaber durchgeführt.
 
-1 Reaktoroperateure und Reaktoroperateurinnen führen Schalthandlungen aus und
+<sup>2</sup> Eine Prüfungskommission entscheidet über das Bestehen der Prüfung. Die Prüfung ist nur bestanden, wenn die Vertreterinnen und Vertreter des Bewilligungsinhabers und des ENSI in der Prüfungskommission zustimmen.
 
-nehmen Überwachungsaufgaben wahr. Sie sind während des Dienstes verantwortlich für den bestimmungsgemässen Betrieb nach Anweisung des Reaktorphysikers
-oder der Reaktorphysikerin beziehungsweise des Reaktortechnikers oder der Reaktortechnikerin.
-2 Ein Reaktoroperateur oder eine Reaktoroperateurin muss über folgende Qualifika-
+<sup>3</sup> Die Prüfungskommission setzt sich aus mindestens je drei Vertretern oder Vertreterinnen des Bewilligungsinhabers und des ENSI zusammen.
 
-tion verfügen:
-a.
+<sup>4</sup> Das ENSI wird beauftragt, die Anforderungen an das Prüfungsverfahren und den Prüfungsinhalt in einer Richtlinie zu regeln.
 
-ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom
-13. Dezember 200210 oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche
-Ausbildung an einer schweizerischen oder gleichwertigen ausländischen
-Technikerschule, Fachhochschule oder Hochschule;
+###### Art. 31 Wirkung der Zulassungen
 
-b.
+Die Zulassungen ermächtigen zur Übernahme der entsprechenden Funktion in derjenigen Anlage, für welche die Zulassungsprüfung durchgeführt worden ist. Weitgehend baugleiche Blöcke an einem Standort werden als eine Anlage behandelt.
 
-eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik,
-Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+###### Art. 32 Geltungsdauer der Zulassung
 
-c.
+Eine Zulassung ist vom Zeitpunkt der Zulassungserteilung (Art. 26) oder der bestandenen Requalifikation (Art. 34) für den Rest des laufenden Jahres und zwei weitere Kalenderjahre gültig.
 
-Kenntnisse des Aufbaus und der Funktion der Systeme und Vorschriften des
-Reaktors, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin
-tätig sein soll;
+###### Art. 33[^43] Entzug der Zulassung
 
-d.
+<sup>1</sup>
 
-eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am
-Reaktor, in dem er oder sie als Reaktoroperateur oder Reaktoroperateurin
-tätig sein soll.
+Der Bewilligungsinhaber entzieht die Zulassung:
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+- a. bei grobfahrlässiger oder mutwilliger Verletzung von in der Anlage gültigen Vorschriften, welche die nukleare Sicherheit oder die Sicherung gefährdet;
+- b. bei Straftaten, die zu einer negativen Risikoverfügung nach Artikel 4 der Verordnung vom 9. Juni 2006[^44] über die Personensicherheitsprüfungen im Bereich Kernanlagen führen;
+- c. wenn die gesundheitliche Eignung nicht mehr gegeben ist;
+- d. bei einer Einsatzdauer von weniger als 20 Tagen innerhalb eines Jahres in der entsprechenden Funktionsstufe in Kernkraftwerken oder von weniger als fünf Tagen in Forschungsreaktoren. Das ENSI kann die Mitarbeit in praxisnahen Projekten in begründeten Fällen als Einsatz in der entsprechenden Funktionsstufe anrechnen.
 
-(Art. 23 und 24).
-4 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>2</sup> Entzieht der Bewilligungsinhaber in den unter Absatz 1 genannten Fällen eine Zulassung nicht, so erklärt das ENSI die Zulassung für ungültig.
 
-bildungsabschlüsse.
-5 Die HSK wird beauftragt, detaillierte Anforderungen an die kerntechnische Grund-
+<sup>3</sup> Der Bewilligungsinhaber kann zudem die Zulassung entziehen, wenn das Vertrauensverhältnis mit dem Arbeitnehmer oder der Arbeitnehmerin ernsthaft beeinträchtigt ist.
 
-ausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.
+<sup>4</sup> Wenn die gesundheitliche Eignung nach Artikel 24 wieder gegeben ist, kann der Bewilligungsinhaber die Zulassung für die restliche Gültigkeitsdauer wieder erteilen. Dies bedarf der Zustimmung des ENSI.
 
-10
+<sup>5</sup> Das ENSI wird beauftragt, die Anforderungen an das Verfahren in einer Richtlinie zu regeln.
 
-8
+###### Art. 34 Requalifikation des zulassungspflichtigen Personals
 
-SR 412.10
+<sup>1</sup> Die Requalifikation dient dem Nachweis, dass der Zulassungsinhaber oder die Zulassungsinhaberin weiterhin die Anforderungen zur Ausübung seiner oder ihrer Funktion erfüllt und er oder sie mit der Weiterentwicklung der Anlage und der Vorschriften zur Betriebsführung Schritt gehalten hat.
 
-Anforderungen an das Personal von Kernanlagen
+<sup>2</sup> Requalifikationen des zulassungspflichtigen Personals sind durch den Bewilligungsinhaber durchzuführen. Das ENSI kann bei der Requalifikation anwesend sein.[^45]
 
-Art. 16
+<sup>3</sup> Die Requalifikation erfolgt für die Stufe, auf welche die aktuelle Zulassung lautet.
 
-732.143.1
+<sup>4</sup>
 
-Reaktortechniker/Reaktortechnikerinnen
+Das Requalifikationsverfahren umfasst bei Kernkraftwerken:
 
-1 Reaktortechniker
+- a. eine praktische Überprüfung von Fachkompetenz, Teamarbeit und Kommunikation am Simulator;
+- b. eine theoretische Überprüfung des Verständnisses der am Simulator geübten Szenarien sowie des Wissens über Änderungen von Anlage und kraftwerksinternen Vorschriften;
+- c. eine vereinfachte Überprüfung der persönlichen Eignung.
 
-und Reaktortechnikerinnen führen Schalthandlungen aus und
-nehmen Überwachungsaufgaben wahr. Sie nehmen innerhalb vorgegebener Spezifikationen Änderungen am Reaktorkern vor. Sie sind während des Dienstes verantwortlich für den bestimmungsgemässen Betrieb.
+<sup>5</sup>
 
-2 Ein Reaktortechniker oder eine Reaktortechnikerin muss über folgende Qualifika-
+Das Requalifikationsverfahren umfasst bei Forschungsreaktoren:
 
-tion verfügen:
-a.
+- a. eine praktische Überprüfung von Fachkompetenz, Teamarbeit und Kommunikation;
+- b. eine theoretische Überprüfung des Verständnisses der Anlage sowie des Wissens über Änderungen von Anlage und anlageinternen Vorschriften;
+- c. eine vereinfachte Überprüfung der persönlichen Eignung.
 
-ein eidgenössisches Fähigkeitszeugnis gemäss Berufsbildungsgesetz vom
-13. Dezember 200211 oder einen gleichwertigen ausländischen Ausbildungsabschluss oder eine abgeschlossene technische oder naturwissenschaftliche
-Ausbildung an einer schweizerischen oder gleichwertigen ausländischen
-Technikerschule, Fachhochschule oder Hochschule;
+<sup>6</sup> Eine Requalifikation gilt als bestanden, wenn alle Überprüfungen nach Absatz 4 bzw. 5 ein positives Ergebnis haben.
 
-b.
+<sup>7</sup> Führen einzelne der Überprüfungen zu einem negativen Ergebnis, so können diese vor Ablauf der aktuellen Gültigkeitsdauer der Zulassung einmal wiederholt werden.
 
-eine Grundausbildung in Kernphysik, Reaktorphysik, Thermohydraulik,
-Reaktortechnik und Reaktorsicherheit sowie Strahlenschutz;
+<sup>8</sup> Wird bei einer Überprüfung ein gravierender Mangel festgestellt, so hat der Bewilligungsinhaber die betroffene Zulassung unverzüglich zu entziehen.
 
-c.
+<sup>9</sup> Die Requalifikation ist zu dokumentieren und die Unterlagen sind dem ENSI auf Verlangen zur Einsicht vorzulegen.[^46]
 
-vertiefte Kenntnisse des Aufbaus und der Funktion der Systeme und Vorschriften des Reaktors, in dem er oder sie als Reaktortechniker oder Reaktortechnikerin tätig sein soll;
+<sup>10</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an das Requalifikationsverfahren in einer Richtlinie zu regeln.[^47]
 
-d.
+# 6. Kapitel: Wiederholungsschulung und Weiterbildung
 
-eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am
-Reaktor, in dem er oder sie als Reaktortechniker oder Reaktortechnikerin
-tätig sein soll
+###### Art. 35 Inhalt
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>1</sup> Der Bewilligungsinhaber sorgt während der gesamten Betriebsdauer für einen hohen Ausbildungsstand seines Personals und die Förderung eines ausgeprägten Sicherheitsbewusstseins. Dabei werden je nach Aufgabe Anlageänderungen, die zunehmende Erfahrung aus dem Betrieb von in- und ausländischen Kernkraftwerken und aus Notfallübungen, Erkenntnisse aus probabilistischen Sicherheitsanalysen (PSA) sowie der Fortschritt von Wissenschaft und Technik berücksichtigt.
 
-(Art. 23 und 24).
-4 Die HSK wird beauftragt, detaillierte Anforderungen an die kerntechnische Grund-
+<sup>2</sup>
 
-ausbildung und an die anlagenspezifische Ausbildung in einer Richtlinie zu regeln.
-Art. 17
+Beim zulassungspflichtigen Personal von Kernkraftwerken umfasst die Wiederholungsschulung und Weiterbildung mindestens:
 
-Reaktorphysiker/Reaktorphysikerinnen
+- a. eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
+- b. eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
+- c. periodische Übungen am Schulungssimulator in einem Umfang, der sicherstellt, dass das Personal alle sicherheitsrelevanten Störfälle und Betriebssituationen beherrscht;
+- d. die Förderung sozialer und kommunikativer Kompetenzen.
 
-1 Reaktorphysiker und Reaktorphysikerinnen sind verantwortlich für die Konfigura-
+<sup>3</sup>
 
-tion des Reaktorkerns und sie leiten den Betrieb bei Stör- und Notfällen.
-2 Ein Reaktorphysiker oder eine Reaktorphysikerin muss über folgende Qualifika-
+Beim zulassungspflichtigen Personal von Forschungsreaktoren umfassen sie mindestens:
 
-tion verfügen:
+- a. eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
+- b. eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
+- c. die Förderung sozialer und kommunikativer Kompetenzen.
 
-11
+<sup>4</sup>
 
-a.
+Bei Anlagenoperateuren und Anlagenoperateurinnen sowie beim Instandhaltungspersonal umfassen sie mindestens:
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen
-oder einem mathematisch-naturwissenschaftlichen Fach;
+- a. eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
+- b. eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
+- c. die Förderung sozialer und kommunikativer Kompetenzen.
 
-b.
+<sup>5</sup>
 
-eine Ausbildung in Kernphysik, Reaktorphysik, Thermohydraulik, Reaktortechnik und Strahlenschutz;
+Beim übrigen technisch-wissenschaftlichen Personal umfassen sie mindestens:
 
-c.
+- a. das aktive Verfolgen des Standes von Wissenschaft, Technik und Regelwerk;
+- b. eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
+- c. eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
+- d. die Förderung sozialer und kommunikativer Kompetenzen.
 
-detaillierte Kenntnisse von Auslegungsbasis, Aufbau und Funktion der
-Anlage, von Störfall- und Unfallabläufen und deren radiologischen Auswirkungen, der Vorschriften, Weisungen und der Notfallorganisation;
+<sup>6</sup>
 
-SR 412.10
+Beim leitenden Personal umfassen sie mindestens:
 
-9
+- a. das aktive Verfolgen des Standes von Wissenschaft, Technik und Regelwerk;
+- b. eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
+- c. die Förderung von Führungskompetenzen;
+- d. die Förderung sozialer und kommunikativer Kompetenzen.
 
-732.143.1
+<sup>7</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Wiederholungsschulung und Weiterbildung in einer Richtlinie zu regeln.[^48]
 
-Energie
+###### Art. 36 Lernzielkontrolle
 
-d.
+Der Bewilligungsinhaber hat bei der für die nukleare Sicherheit erforderlichen Ausbildung, Wiederholungsschulung und Weiterbildung das Erreichen der Lernziele personenbezogen zu kontrollieren.
 
-Methodenkompetenz in der Auslegung des Reaktorkerns und der durchzuführenden Experimente;
+# 7. Kapitel: Dokumentation
 
-e.
+###### Art. 37
 
-eine auf seine oder ihre Funktion zugeschnittene praktische Ausbildung am
-Reaktor, in dem er oder sie als Reaktorphysiker oder Reaktorphysikerin tätig
-sein soll.
+<sup>1</sup> Der Bewilligungsinhaber hat eine Dokumentation über die Qualifikation, die Ausbildung, die Wiederholungsschulung und Weiterbildung, die Ergebnisse der Überprüfung der persönlichen und gesundheitlichen Eignung und die Zulassung zu erstellen und nachzuführen.
 
-3 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>2</sup> Die Dokumentation ist ab dem Zeitpunkt, zu dem die betroffene Person die Stelle verlässt, die Funktion aufgibt oder den Auftrag abschliesst, zehn Jahre sicher aufzubewahren.
 
-(Art. 23 und 24).
-4 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>3</sup> Das ENSI wird beauftragt, die detaillierten Anforderungen an die Dokumentation und deren Aufbewahrung in einer Richtlinie zu regeln[^49]
 
-bildungsabschlüsse.
-Art. 18
+# 8. Kapitel: Meldepflicht
 
-Funktionsübergreifende Kompetenzen
+###### Art. 38[^50]
 
-Ein Reaktorphysiker oder eine Reaktorphysikerin darf auch Funktionen des Reaktoroperateurs oder der Reaktoroperateurin sowie des Reaktortechnikers oder der
-Reaktortechnikerin wahrnehmen, wenn er oder sie im Rahmen der Requalifikation
-nach Artikel 34 die entsprechenden Kompetenzen nachweist und in den letzten
-12 Monaten während insgesamt mindestens 5 Tagen entsprechende Funktionen
-ausgeübt hat.
+<sup>1</sup>
 
-2. Abschnitt: Personal von Forschungslaboratorien
-Art. 19
-Für die Anforderungen an den Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Artikel 30 Absatz 4 KEV12 gilt Artikel 14 sinngemäss.
+Der Bewilligungsinhaber hat dem ENSI zu melden:
 
-3. Abschnitt:
-Personal von Konditionierungsanlagen und Zwischenlagern
-Art. 20
-1 Der Inhaber oder die Inhaberin der Stelle für den technischen Betrieb nach Arti-
+- a. die Ernennung des Inhabers oder der Inhaberin der Stelle für den technischen Betrieb; die Meldung hat mindestens 30 Tage vor der Ernennung zu erfolgen, und der Bewilligungsinhaber hat dabei den Nachweis zu erbringen, dass die Anforderungen nach Artikel 2 beziehungsweise nach den Artikeln 14, 19 oder 20 erfüllt sind;
+- b. die Ernennung von Leitern und Leiterinnen von Organisationseinheiten, die direkt dem Inhaber oder der Inhaberin der Stelle für den technischen Betrieb unterstellt sind; die Meldung hat mindestens 30 Tage vor der Ernennung zu erfolgen und der Bewilligungsinhaber hat den Nachweis zu erbringen, dass die Anforderungen nach Artikel 3 erfüllt sind;
+- c. die Ernennung von Leitern und Leiterinnen von durch das ENSI in einer Richtlinie bezeichneten Organisationseinheiten;
+- d. den Ablauf oder Entzug von Zulassungen nach den Artikeln 32 und 33 durch den Bewilligungsinhaber innert 30 Tagen unter Angabe des Grundes.
 
-kel 30 Absatz 4 KEV13 muss über folgende Qualifikation verfügen:
-a.
+<sup>2</sup> Der Bewilligungsinhaber hat dem ENSI die Ernennung des oder der Sicherungsbeauftragten mindestens 30 Tage vor der Übernahme der Funktion zu melden.
 
-12
-13
+<sup>3</sup> Der Bewilligungsinhaber hat dem ENSI Straftaten von zulassungspflichtigem Betriebspersonal und anderem Personal, die zu einer negativen Risikoverfügung nach Artikel 4 der Verordnung vom 9. Juni 2006[^51] über die Personensicherheitsprüfungen im Bereich Kernanlagen führen können, personenbezogen und umgehend zu melden.
 
-10
+<sup>4</sup> Das ENSI wird beauftragt, das Vorgehen beim Melden in einer Richtlinie zu regeln.
 
-eine abgeschlossene Ausbildung an einer schweizerischen oder gleichwertigen ausländischen Hochschule oder Fachhochschule in einem technischen
-oder einem mathematisch-naturwissenschaftlichen Fach;
+# 9. Kapitel: Datenschutz
 
-SR 732.11
-SR 732.11
+###### Art. 39
 
-Anforderungen an das Personal von Kernanlagen
+<sup>1</sup>
 
-732.143.1
+Das ENSI kann Personendaten von Personal, das für die nukleare Sicherheit von Bedeutung ist, insbesondere auch besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992[^52] über den Datenschutz bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob:[^53]
 
-b.
+- a. die Anforderungen an das nicht zulassungspflichtige Personal erfüllt sind;
+- b. die Voraussetzungen für die Zulassung und Requalifikation des zulassungspflichtigen Personals erfüllt sind.
 
-die für seine oder ihre Tätigkeit erforderlichen Kenntnisse von Konditionierungs- und Lagertechniken, des Strahlenschutzes, der Sicherung, des
-Betriebs- und Störfallverhaltens der Anlage, sowie anlageinterner Vorschriften und schweizerischer und internationaler Vorschriften und Empfehlungen;
+<sup>2</sup>
 
-c.
+Es bearbeitet folgende Personendaten:
 
-mindestens zwei Jahre Führungserfahrung.
+- a. die Staatsangehörigkeit;
+- b. das Geburtsdatum;
+- c. die Wohnadresse;
+- d. Aus- und Weiterbildungen;
+- e. Berufserfahrung;
+- f. Beurteilung der persönlichen Eignung;
+- g. die Feststellung der gesundheitlichen Eignung;
+- h. Ergebnisse von Zulassungsprüfungen;
+- i. Ergebnisse von Requalifikationen;
+- j. die Einsatzdauer in zulassungspflichtigen Funktionen.
 
-2 Er oder sie muss sich persönlich und gesundheitlich für diese Funktion eignen
+<sup>3</sup> Es wird beauftragt, die Massnahmen zum Schutz der elektronischen Daten gegen den Zugriff Dritter in einer Richtlinie zu regeln.
 
-(Art. 23 und 24).
-3 Die HSK entscheidet im Einzelfall über die Gleichwertigkeit ausländischer Aus-
+<sup>4</sup> Die Personendaten werden nach dem Zeitpunkt, zu dem die betroffene Person die Stelle verlässt, die Funktion aufgibt oder den Auftrag abschliesst, noch zehn Jahre sicher aufbewahrt. Nach Ablauf dieser Frist werden sie vernichtet, soweit sie nicht vom Bundesarchiv übernommen werden.
 
-bildungsabschlüsse.
+# 10. Kapitel: Straf- und Schlussbestimmungen
 
-4. Abschnitt:
-Sonstiges Personal anderer Kernanlagen als Kernkraftwerke
-Art. 21
+###### Art. 40 Strafbestimmung
 
-Sicherungsbeauftragter/Sicherungsbeauftragte
+Nach Artikel 93 des Kernenergiegesetzes vom 21. März 2003 wird bestraft, wer vorsätzlich oder fährlässig gegen die Zulassungspflicht nach Artikel 25 verstösst.
 
-1 Der oder die Sicherungsbeauftragte bearbeitet die technischen, personellen und
+###### Art. 41 Übergangsbestimmungen
 
-organisatorischen Belange der Sicherung der Kernanlage. Er oder sie ist Kontaktperson zum BFE und zur kantonalen Polizei.
-2 Für die Anforderungen an den Sicherungsbeauftragten oder die Sicherungsbeauf-
+Die Anforderungen bezüglich Vorbildung und Erfahrung gelten nicht für Personen, die ihre Funktion bereits vor dem Inkrafttreten der Verordnung aufgrund der damals geltenden Rechtsgrundlagen ausgeübt haben.
 
-tragte gilt Artikel 5 sinngemäss.
-Art. 22
-
-Übriges leitendes und technisch wissenschaftliches Personal
-
-1 Das Personal, das insbesondere für den sicheren Betrieb, Bewegungen von Kern-
-
-materialien, die Beherrschung und Beseitigung von Störfällen, die Instandhaltung
-der Überwachungs- und Schutzsysteme, die Buchhaltung über Kernmaterialien, die
-Sicherung und die Strahlenschutzplanung zuständig ist, muss über einen seinen
-Aufgaben entsprechenden Ausbildungsstand verfügen.
-2 Für seine Aufgaben ist es anlagenspezifisch auszubilden.
-
-4. Kapitel:
-Überprüfung der persönlichen und gesundheitlichen Eignung
-Art. 23
-
-Persönliche Eignung
-
-1 Die Überprüfung der persönlichen Eignung dient dem Nachweis, dass die für den
-
-sicheren Betrieb einer Kernanlage nötigen funktionsspezifischen Anforderungen an
-die Persönlichkeit erfüllt sind, wie hinterfragende selbstkritische Grundhaltung,
-Sorgfalt, Teamfähigkeit und Führungskompetenz.
-
-11
-
-732.143.1
-
-Energie
-
-2 Eine vom Bewilligungsinhaber bezeichnete Stelle erstellt ein Gutachten zur per-
-
-sönlichen Eignung des Anwärters für eine bestimmte Funktion und leitet es an den
-Bewilligungsinhaber weiter. Dieser nimmt es in seine Dokumentation nach Artikel 37 auf.
-3 Der Bewilligungsinhaber entscheidet aufgrund dieses Gutachtens über die persön-
-
-liche Eignung und hält das Ergebnis in der Dokumentation fest.
-4 Er
-
-beurteilt periodisch die persönliche Eignung und hält das Ergebnis in der
-Dokumentation fest.
-
-5 Die HSK kann in die Dokumentation Einsicht nehmen.
-
-Art. 24
-
-Gesundheitliche Eignung
-
-1 Die Überprüfung der gesundheitlichen Eignung dient dem Nachweis, dass die für
-
-den sicheren Betrieb einer Kernanlage nötigen funktionsspezifischen gesundheitlichen Voraussetzungen erfüllt sind, wie ausreichendes Wahrnehmungsvermögen,
-Schichtdiensttauglichkeit und keine Abhängigkeit von psychotropen Substanzen.
-2 Ein Vertrauensarzt oder eine Vertrauensärztin der Suva untersucht jährlich im
-
-Rahmen der arbeitsmedizinischen Vorsorgeuntersuchungen die gesundheitliche
-Eignung des Personals von Kernanlagen. Er oder sie leitet das Ergebnis der Untersuchungen an die Suva weiter.
-3 Die Suva entscheidet über die gesundheitliche Eignung und teilt das Ergebnis ihres
-
-Entscheides dem Bewilligungsinhaber schriftlich mit. Dieser nimmt die Mitteilung
-in seine Dokumentation nach Artikel 37 auf.
-4 Die HSK kann in die Dokumentation Einsicht nehmen.
-
-5. Kapitel: Zulassung des Betriebspersonals
-Art. 25
-
-Zulassungspflicht
-
-1 Für die Tätigkeit als Reaktoroperateur oder Reaktoroperateurin, Schichtchef oder
-
-Schichtchefin und Pikettingenieur oder Pikettingenieurin in Kernkraftwerken ist eine
-Zulassung erforderlich.
-2 Für die Tätigkeit als Reaktoroperateur oder Reaktoroperateurin, Reaktortechniker
-oder Reaktortechnikerin und Reaktorphysiker oder Reaktorphysikerin in Forschungsreaktoren ist eine Zulassung erforderlich.
-
-Art. 26
-
-Zulassungserteilung
-
-1 Die Zulassung wird vom Bewilligungsinhaber erteilt, wenn der Kandidat oder die
-
-Kandidatin:
-
-12
-
-a.
-
-die Prüfung der kerntechnischen Grundkenntnisse (Art. 27) sowie die entsprechende Zulassungsprüfung (Art. 28 und 29) bestanden hat.
-
-b.
-
-die Anforderungen der Artikel 6, 7, 8, 15, 16 oder 17 erfüllt.
-
-Anforderungen an das Personal von Kernanlagen
-
-732.143.1
-
-2 Jede Zulassung bedarf der schriftlichen Zustimmung der Aufsichtsbehörden nach
-
-Artikel 6 KEV14.
-Art. 27
-
-Prüfung der kerntechnischen Grundkenntnisse
-
-1 Die kerntechnischen Grundkenntnisse nach Artikel 6 Absatz 2 Buchstabe b, nach
-
-Artikel 15 Absatz 2 Buchstabe b, nach Artikel 16 Absatz 2 Buchstabe b und nach
-Artikel 17 Absatz 2 Buchstabe b werden im Rahmen einer Prüfung individuell
-geprüft.
-2 Die Prüfung wird durch eine vom Bewilligungsinhaber bezeichnete Ausbildungs-
-
-stätte durchgeführt.
-3 Eine Prüfungskommission entscheidet über das Bestehen der Prüfung. Die Prüfung
-
-ist nur bestanden, wenn der Vertreter oder die Vertreterin der Ausbildungsstätte, des
-Bewilligungsinhabers und der HSK zustimmen.
-4 Die Prüfungskommission setzt sich aus mindestens je einem Vertreter oder eine
-
-Vertreterin der Ausbildungsstätte, des Bewilligungsinhabers und der HSK zusammen.
-5 Bei
-
-zulassungspflichtigen Funktionen in Forschungsreaktoren kann die HSK
-Kandidaten und Kandidatinnen von der Prüfung der kerntechnischen Grundkenntnisse befreien, wenn sie die entsprechenden Kenntnisse anderweitig nachweisen
-können.
-
-6 Die HSK wird beauftragt, die Anforderungen an das Prüfungsverfahren und den
-
-Prüfungsinhalt in einer Richtlinie zu regeln.
-Art. 28
-
-Zulassungsprüfung in Kernkraftwerken
-
-1 Die Reaktoroperateur-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung.
-
-2 Die Schichtchef-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung.
-
-3 Die Pikettingenieur-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung im Rahmen einer Notfallübung.
-
-4 Das Bestehen der Prüfung der kerntechnischen Grundkenntnisse (Art. 27) ist eine
-
-Voraussetzung zur Zulassung zur Reaktoroperateur-Zulassungsprüfung nach
-Absatz 1.
-5 Die HSK wird beauftragt, die Anforderungen an das Prüfungsverfahren und den
-
-Prüfungsinhalt in einer Richtlinie zu regeln.
-14
-
-SR 732.11
-
-13
-
-732.143.1
-Art. 29
-
-Energie
-
-Zulassungsprüfung bei Forschungsreaktoren
-
-1 Die Reaktoroperateur-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung.
-
-2 Die Reaktortechniker-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung.
-
-3 Die Reaktorphysiker-Zulassungsprüfung umfasst:
-
-a.
-
-eine anlagenspezifische theoretische Prüfung;
-
-b.
-
-eine anlagenspezifische praktische Prüfung;
-
-c.
-
-einen Einsatz im Rahmen einer Notfallübung.
-
-4 Das Bestehen der Prüfung der kerntechnischen Grundkenntnisse (Art. 27) ist eine
-
-Voraussetzung zur Zulassung zur Reaktoroperateur-Zulassungsprüfung nach
-Absatz 1, zur Reaktortechniker-Zulassungsprüfung nach Absatz 2 und zur Reaktorphysiker-Zulassungsprüfung nach Absatz 3.
-Art. 30
-
-Prüfungsverfahren und Prüfungsentscheid bei Zulassungsprüfungen
-
-1 Zulassungsprüfungen werden vom Bewilligungsinhaber durchgeführt.
-2 Eine Prüfungskommission entscheidet über das Bestehen der Prüfung. Die Prüfung
-
-ist nur bestanden, wenn die Vertreter des Bewilligungsinhabers und der Aufsichtsbehörden nach Artikel 6 KEV15 in der Prüfungskommission zustimmen.
-3 Die Prüfungskommission setzt sich aus mindestens je drei Vertretern oder Vertre-
-
-terinnen des Bewilligungsinhabers und der HSK zusammen. Bei Zulassungsprüfungen für Pikettingenieure und Pikettingenieurinnen kann zudem das BFE Vertreter
-bestimmen.
-4 Die Aufsichtsbehörden nach Artikel 6 KEV werden beauftragt, die Anforderungen
-
-an das Prüfungsverfahren und den Prüfungsinhalt in einer Richtlinie zu regeln.
-Art. 31
-
-Wirkung der Zulassungen
-
-Die Zulassungen ermächtigen zur Übernahme der entsprechenden Funktion in
-derjenigen Anlage, für welche die Zulassungsprüfung durchgeführt worden ist.
-Weitgehend baugleiche Blöcke an einem Standort werden als eine Anlage behandelt.
-Art. 32
-
-Geltungsdauer der Zulassung
-
-Eine Zulassung ist vom Zeitpunkt der Zulassungserteilung (Art. 26) oder der bestandenen Requalifikation (Art. 34) für den Rest des laufenden Jahres und zwei weitere
-Kalenderjahre gültig.
-15
-
-14
-
-SR 732.11
-
-Anforderungen an das Personal von Kernanlagen
-
-Art. 33
-
-732.143.1
-
-Entzug der Zulassung
-
-1 Der Bewilligungsinhaber entzieht die Zulassung:
-
-a.
-
-bei grobfahrlässiger oder mutwilliger Verletzung von in der Anlage gültigen
-Vorschriften, welche die nukleare Sicherheit oder die Sicherung gefährdet;
-
-b.
-
-bei Straftaten, die zu einer negativen Risikoverfügung nach Artikel 4 der
-Verordnung vom 9. Juni 200616 über die Personensicherheitsprüfungen im
-Bereich Kernanlagen führen;
-
-c.
-
-wenn die gesundheitliche Eignung nicht mehr gegeben ist;
-
-d.
-
-bei einer Einsatzdauer von weniger als 20 Tagen innerhalb eines Jahres in
-der entsprechenden Funktionsstufe in Kernkraftwerken oder von weniger als
-5 Tagen in Forschungsreaktoren. Die HSK kann die Mitarbeit in praxisnahen
-Projekten in begründeten Fällen als Einsatz in der entsprechenden Funktionsstufe anrechnen.
-
-2 Entzieht der Bewilligungsinhaber in den unter Absatz 1 genannten Fällen eine
-
-Zulassung nicht, erklären die Aufsichtsbehörden nach Artikel 6 KEV17 die Zulassung für ungültig.
-3 Der Bewilligungsinhaber kann zudem die Zulassung entziehen, wenn das Vertrau-
-
-ensverhältnis mit dem Arbeitnehmer oder der Arbeitnehmerin ernsthaft beeinträchtigt ist.
-4 Wenn die gesundheitliche Eignung nach Artikel 24 wieder gegeben ist, kann der
-
-Bewilligungsinhaber die Zulassung für die restliche Gültigkeitsdauer wieder erteilen. Dies bedarf der Zustimmung der HSK.
-5 Die Aufsichtsbehörden werden beauftragt, die Anforderungen an das Verfahren in
-
-einer Richtlinie zu regeln.
-Art. 34
-
-Requalifikation des zulassungspflichtigen Personals
-
-1 Die Requalifikation dient dem Nachweis, dass der Zulassungsinhaber oder die
-
-Zulassungsinhaberin weiterhin die Anforderungen zur Ausübung seiner oder ihrer
-Funktion erfüllt und er oder sie mit der Weiterentwicklung der Anlage und der
-Vorschriften zur Betriebsführung Schritt gehalten hat.
-2 Requalifikationen
-
-des zulassungspflichtigen Personals sind durch den Bewilligungsinhaber durchzuführen. Die HSK kann bei der Requalifikation anwesend sein.
-
-3 Die Requalifikation erfolgt für die Stufe, auf welche die aktuelle Zulassung lautet.
-4 Das Requalifikationsverfahren umfasst bei Kernkraftwerken:
-
-a.
-
-16
-17
-
-eine praktische Überprüfung von Fachkompetenz, Teamarbeit und Kommunikation am Simulator;
-
-SR 732.143.3
-SR 732.11
-
-15
-
-732.143.1
-
-Energie
-
-b.
-
-eine theoretische Überprüfung des Verständnisses der am Simulator geübten
-Szenarien sowie des Wissens über Änderungen von Anlage und kraftwerksinternen Vorschriften;
-
-c.
-
-eine vereinfachte Überprüfung der persönlichen Eignung.
-
-5 Das Requalifikationsverfahren umfasst bei Forschungsreaktoren:
-
-a.
-
-eine praktische Überprüfung von Fachkompetenz, Teamarbeit und Kommunikation;
-
-b.
-
-eine theoretische Überprüfung des Verständnisses der Anlage sowie des
-Wissens über Änderungen von Anlage und anlageinternen Vorschriften;
-
-c.
-
-eine vereinfachte Überprüfung der persönlichen Eignung.
-
-6 Eine Requalifikation gilt als bestanden, wenn alle Überprüfungen nach Absatz 4
-
-bzw. 5 ein positives Ergebnis haben.
-7 Führen einzelne der Überprüfungen zu einem negativen Ergebnis, so können diese
-
-vor Ablauf der aktuellen Gültigkeitsdauer der Zulassung einmal wiederholt werden.
-8 Wird bei einer Überprüfung ein gravierender Mangel festgestellt, so hat der Bewil-
-
-ligungsinhaber die betroffene Zulassung unverzüglich zu entziehen.
-9 Die Requalifikation ist zu dokumentieren und die Unterlagen sind der HSK auf
-
-Verlangen zur Einsicht vorzulegen.
-10 Die HSK wird beauftragt, die detaillierten Anforderungen an das Requalifika-
-
-tionsverfahren in einer Richtlinie zu regeln.
-
-6. Kapitel: Wiederholungsschulung und Weiterbildung
-Art. 35
-
-Inhalt
-
-1 Der
-
-Bewilligungsinhaber sorgt während der gesamten Betriebsdauer für einen
-hohen Ausbildungsstand seines Personals und die Förderung eines ausgeprägten
-Sicherheitsbewusstseins. Dabei werden je nach Aufgabe Anlageänderungen, die
-zunehmende Erfahrung aus dem Betrieb von in- und ausländischen Kernkraftwerken
-und aus Notfallübungen, Erkenntnisse aus probabilistischen Sicherheitsanalysen
-(PSA) sowie der Fortschritt von Wissenschaft und Technik berücksichtigt.
-
-2 Beim zulassungspflichtigen Personal von Kernkraftwerken umfasst die Wieder-
-
-holungsschulung und Weiterbildung mindestens:
-
-16
-
-a.
-
-eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
-
-b.
-
-eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
-
-c.
-
-periodische Übungen am Schulungssimulator in einem Umfang, der sicherstellt, dass das Personal alle sicherheitsrelevanten Störfälle und Betriebssituationen beherrscht;
-
-d.
-
-die Förderung sozialer und kommunikativer Kompetenzen.
-
-Anforderungen an das Personal von Kernanlagen
-
-732.143.1
-
-3 Beim zulassungspflichtigen Personal von Forschungsreaktoren umfassen sie min-
-
-destens:
-a.
-
-eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
-
-b.
-
-eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
-
-c.
-
-die Förderung sozialer und kommunikativer Kompetenzen.
-
-4 Bei Anlagenoperateuren und Anlagenoperateurinnen sowie beim Instandhaltungs-
-
-personal umfassen sie mindestens:
-a.
-
-eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
-
-b.
-
-eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
-
-c.
-
-die Förderung sozialer und kommunikativer Kompetenzen.
-
-5 Beim übrigen technisch-wissenschaftlichen Personal umfassen sie mindestens:
-
-a.
-
-das aktive Verfolgen des Standes von Wissenschaft, Technik und Regelwerk;
-
-b.
-
-eine periodische Wiederholungsschulung zu wichtigem Grundwissen;
-
-c.
-
-eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
-
-d.
-
-die Förderung sozialer und kommunikativer Kompetenzen.
-
-6 Beim leitenden Personal umfassen sie mindestens:
-
-a.
-
-das aktive Verfolgen des Standes von Wissenschaft, Technik und Regelwerk;
-
-b.
-
-eine periodische Weiterbildung über Änderungen von Anlage und Vorschriften;
-
-c.
-
-die Förderung von Führungskompetenzen;
-
-d.
-
-die Förderung sozialer und kommunikativer Kompetenzen.
-
-7 Die HSK wird beauftragt, die detaillierten Anforderungen an die Wiederholungs-
-
-schulung und Weiterbildung in einer Richtlinie zu regeln.
-Art. 36
-
-Lernzielkontrolle
-
-Der Bewilligungsinhaber hat bei der für die nukleare Sicherheit erforderlichen
-Ausbildung, Wiederholungsschulung und Weiterbildung das Erreichen der Lernziele
-personenbezogen zu kontrollieren.
-
-17
-
-732.143.1
-
-Energie
-
-7. Kapitel: Dokumentation
-Art. 37
-1 Der
-
-Bewilligungsinhaber hat eine Dokumentation über die Qualifikation, die
-Ausbildung, die Wiederholungsschulung und Weiterbildung, die Ergebnisse der
-Überprüfung der persönlichen und gesundheitlichen Eignung und die Zulassung zu
-erstellen und nachzuführen.
-
-2 Die Dokumentation ist ab dem Zeitpunkt, zu dem die betroffene Person die Stelle
-
-verlässt, die Funktion aufgibt oder den Auftrag abschliesst, zehn Jahre sicher aufzubewahren.
-3 Die Aufsichtsbehörden nach Artikel 6 KEV18 werden beauftragt, die detaillierten
-
-Anforderungen an die Dokumentation und deren Aufbewahrung in einer Richtlinie
-zu regeln.
-
-8. Kapitel: Meldepflicht
-Art. 38
-1 Der Bewilligungsinhaber hat der HSK zu melden:
-
-a.
-
-die Ernennung des Inhabers oder der Inhaberin der Stelle für den technischen Betrieb; die Meldung hat mindestens 30 Tage vor der Ernennung zu
-erfolgen und der Bewilligungsinhaber hat dabei den Nachweis zu erbringen,
-dass die Anforderungen nach Artikel 2 beziehungsweise Artikel 14, 19 oder
-20 erfüllt sind;
-
-b.
-
-die Ernennung von Leitern und Leiterinnen von Organisationseinheiten, die
-direkt dem Inhaber oder der Inhaberin der Stelle für den technischen Betrieb
-unterstellt sind; die Meldung hat mindestens 30 Tage vor der Ernennung zu
-erfolgen und der Bewilligungsinhaber hat den Nachweis zu erbringen, dass
-die Anforderungen nach Artikel 3 erfüllt sind;
-
-c.
-
-die Ernennung von Leitern und Leiterinnen von durch die HSK in einer
-Richtlinie bezeichneten Organisationseinheiten;
-
-d.
-
-den Ablauf oder Entzug von Zulassungen nach Artikel 32 und Artikel 33
-durch den Bewilligungsinhaber innert 30 Tagen unter Angabe des Grundes.
-
-2 Der Bewilligungsinhaber hat dem BFE die Ernennung des oder der Sicherungs-
-
-beauftragten mindestens 30 Tage vor der Übernahme der Funktion zu melden.
-3 Der Bewilligungsinhaber hat den Aufsichtsbehörden Straftaten von zulassungs-
-
-pflichtigem Betriebspersonal und anderem Personal, die zu einer negativen Risikoverfügung nach Artikel 4 der Verordnung vom 9. Juni 200619 über die Personensicherheitsprüfungen im Bereich Kernanlagen führen können, personenbezogen und
-umgehend zu melden.
-18
-19
-
-18
-
-SR 732.11
-SR 732.143.3
-
-Anforderungen an das Personal von Kernanlagen
-
-732.143.1
-
-4 Die Aufsichtsbehörden nach Artikel 6 KEV20 werden beauftragt, das Vorgehen
-
-beim Melden in einer Richtlinie zu regeln.
-
-9. Kapitel: Datenschutz
-Art. 39
-1 Die Aufsichtsbehörden nach Artikel 6 KEV21 können Personendaten von Personal,
-das für die nukleare Sicherheit von Bedeutung ist, insbesondere auch besonders
-schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d
-des Bundesgesetzes vom 19. Juni 199222 über den Datenschutz bearbeiten, soweit
-sie diese zur Erfüllung ihrer Aufgaben nach dieser Verordnung benötigen, um zu
-prüfen, ob:
-
-a.
-
-die Anforderungen an das nicht zulassungspflichtige Personal erfüllt sind;
-
-b.
-
-die Voraussetzungen für die Zulassung und Requalifikation des zulassungspflichtigen Personals erfüllt sind.
-
-2 Sie bearbeiten folgende Personendaten:
-
-a.
-
-die Staatsangehörigkeit;
-
-b.
-
-das Geburtsdatum;
-
-c.
-
-die Wohnadresse;
-
-d.
-
-Aus- und Weiterbildungen;
-
-e.
-
-Berufserfahrung;
-
-f.
-
-Beurteilung der persönlichen Eignung;
-
-g.
-
-die Feststellung der gesundheitlichen Eignung;
-
-h.
-
-Ergebnisse von Zulassungsprüfungen;
-
-i.
-
-Ergebnisse von Requalifikationen;
-
-j.
-
-die Einsatzdauer in zulassungspflichtigen Funktionen.
-
-3 Sie werden beauftragt, die Massnahmen zum Schutz der elektronischen Daten
-
-gegen den Zugriff Dritter in einer Richtlinie zu regeln.
-4 Die Personendaten werden nach dem Zeitpunkt, zu dem die betroffene Person die
-
-Stelle verlässt, die Funktion aufgibt oder den Auftrag abschliesst, noch zehn Jahre
-sicher aufbewahrt. Nach Ablauf dieser Frist werden sie vernichtet, soweit sie nicht
-vom Bundesarchiv übernommen werden.
-
-20
-21
-22
-
-SR 732.11
-SR 732.11
-SR 235.1
-
-19
-
-732.143.1
-
-Energie
-
-10. Kapitel: Straf- und Schlussbestimmungen
-Art. 40
-
-Strafbestimmung
-
-Nach Artikel 93 des Kernenergiegesetzes vom 21. März 2003 wird bestraft, wer
-vorsätzlich oder fährlässig gegen die Zulassungspflicht nach Artikel 25 verstösst.
-Art. 41
-
-Übergangsbestimmungen
-
-Die Anforderungen bezüglich Vorbildung und Erfahrung gelten nicht für Personen,
-die ihre Funktion bereits vor dem Inkrafttreten der Verordnung aufgrund der damals
-geltenden Rechtsgrundlagen ausgeübt haben.
-Art. 42
-
-Inkrafttreten
+###### Art. 42 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-20
+[^1]: SR 732.1
+[^2]: SR 814.50
+[^3]: SR 732.11
+[^4]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^5]: SR 732.11
+[^6]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^7]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^8]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^9]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^10]: SR 412.10
+[^11]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^12]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^13]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^14]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^15]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^16]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^17]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^18]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^19]: SR 412.10
+[^20]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^21]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^22]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^23]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^24]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^25]: SR 732.11
+[^26]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^27]: SR 412.10
+[^28]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^29]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^30]: SR 412.10
+[^31]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^32]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^33]: SR 732.11
+[^34]: SR 732.11
+[^35]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^36]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^37]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^38]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^39]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^40]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^41]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^42]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^43]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^44]: SR 732.143.3
+[^45]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^46]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^47]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^48]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^49]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^50]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).
+[^51]: SR 732.143.3
+[^52]: SR 235.1
+[^53]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (SR 732.21).

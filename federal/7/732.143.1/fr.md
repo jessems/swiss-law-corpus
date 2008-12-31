@@ -5,1403 +5,666 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Ordonnance du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (OQPN)"
 short: "OQPN"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-377-20060701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2009-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-377-20090101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les qualifications du personnel
-des installations nucléaires
-
 732.143.1
+
+Ordonnance <br>sur les qualifications du personnel <br>des installations nucléaires
 
 (OQPN)
-du 9 juin 2006 (Etat le 27 juin 2006)
+
+du 9 juin 2006 (Etat le 1<sup>er</sup> janvier 2009)
 
 Le Conseil fédéral suisse,
-vu les art. 22, al. 2, let. b, et 101, al. 1, de la loi du 21 mars 2003
-sur l’énergie nucléaire1,
-vu l’art. 47, al. 1, de la loi du 22 mars 1991 sur la radioprotection2,
+
+vu les art. 22, al. 2, let. b, et 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire[^1],<br>vu l’art. 47, al. 1, de la loi du 22 mars 1991 sur la radioprotection[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-La présente ordonnance règle les exigences en matière de qualifications, de formation et d’aptitudes auxquelles doit satisfaire le personnel des installations nucléaires
-dont l’activité est importante pour la sécurité nucléaire, de même que les conditions
-d’agrément des membres du personnel qui doivent l’obtenir.
+La présente ordonnance règle les exigences en matière de qualifications, de formation et d’aptitudes auxquelles doit satisfaire le personnel des installations nucléaires dont l’activité est importante pour la sécurité nucléaire, de même que les conditions d’agrément des membres du personnel qui doivent l’obtenir.
 
-Chapitre 2
+# Chapitre 2 Personnel des centrales nucléaires
 
-Personnel des centrales nucléaires
+###### Art. 2 Responsable de l’exploitation technique
 
-Art. 2
+<sup>1</sup>
 
-Responsable de l’exploitation technique
+Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire (OENu)[^3]<sup></sup>doit disposer des qualifications suivantes:
 
-1 Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, de l’ordon-
+- a. un diplôme de fin d’études techniques ou mathématiques et scientifiques d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- b. les connaissances nécessaires relatives à la sécurité du réacteur, à la radioprotection, à la sûreté, à la structure de la centrale nucléaire, à son comportement en exploitation et en cas de dérangement, ainsi que la connaissance des prescriptions propres à la centrale et des prescriptions et recommandations suisses et internationales;
+- c. au minimum deux ans d’expérience de la conduite de personnel;
+- d. une année d’expérience dans la centrale nucléaire dans laquelle il va occuper le poste de responsable de l’exploitation technique.
 
-nance du 10 décembre 2004 sur l’énergie nucléaire (OENu)3 doit disposer des qualifications suivantes:
-a.
+<sup>2</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-un diplôme de fin d’études techniques ou mathématiques et scientifiques
-d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+<sup>3</sup> L’Inspection fédérale de la sécurité nucléaire (IFSN) décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^4]
 
-b.
+###### Art. 3 Responsables d’unités organisationnelles dont l’activité est importante pour la sécurité et la sûreté
 
-les connaissances nécessaires relatives à la sécurité du réacteur, à la radioprotection, à la sûreté, à la structure de la centrale nucléaire, à son comportement en exploitation et en cas de dérangement, ainsi que la connaissance
-des prescriptions propres à la centrale et des prescriptions et recommandations suisses et internationales;
+<sup>1</sup>
 
-RO 2006 2451
-1
-RS 732.1
-2
-RS 814.50
-3
-RS 732.11
+Les responsables d’unités organisationnelles au sens de l’art. 30, al. 2, OENu[^5] doivent disposer des qualifications suivantes:
 
-1
+- a. un diplôme de fin d’études d’une haute école, d’une haute école spécialisée ou d’une école technique suisse ou étrangère équivalente, dans le domaine spécialisé répondant aux exigences de la fonction;
+- b. les connaissances techniques et scientifiques nécessaires à l’exercice de leurs fonctions, des connaissances sur la sécurité du réacteur, la radioprotection et la structure de la centrale nucléaire, une connaissance des prescriptions propres à la centrale comme des prescriptions et recommandations suisses et internationales, ainsi qu’une connaissance de l’importance des facteurs humains pour la sécurité nucléaire;
+- c.
+  en outre, pour le chef de l’unité organisationnelle responsable de la conduite d’exploitation, au moment de prendre ses fonctions:
+  - 1. l’agrément pour la fonction d’ingénieur de piquet, ou
+  - 2. le diplôme de fin d’études d’une haute école technique et 4 années d’expérience technique dans la centrale en question ainsi qu’un examen réussi pour l’agrément comme ingénieur de piquet selon les art. 27 et 28, al. 3; l’examen réussi ne confère pas l’agrément comme ingénieur de piquet.
+- d. en outre, pour le responsable de la formation du personnel d’exploitation devant être agréé, l’agrément pour la fonction d’ingénieur de piquet, au moment de prendre ses fonctions;
+- e. [^6] en outre, pour le responsable de l’unité organisationnelle de radioprotection, la reconnaissance par l’IFSN en tant qu’expert en radioprotection;
+- f. en outre, pour le responsable de l’unité organisationnelle à laquelle est subordonnée l’équipe de surveillance, des connaissances en matière de sûreté.
 
-732.143.1
+<sup>2</sup> Ils doivent présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-Energie
+<sup>3</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études. [^7]
 
-c.
+###### Art. 4 Suppléants
 
-au minimum deux ans d’expérience de la conduite de personnel;
+Les suppléants doivent satisfaire aux exigences fixées à l’art. 2, al. 1, let. a et b et al. 2 ou à l’art. 3.
 
-d.
+###### Art. 5 Chargé de la sûreté
 
-une année d’expérience dans la centrale nucléaire dans laquelle il va occuper
-le poste de responsable de l’exploitation technique.
+<sup>1</sup> Le chargé de la sûreté s’occupe de la technique, du personnel et de l’organisation liés à la sûreté de la centrale nucléaire. Il est l’interlocuteur de l’IFSN et de la police cantonale. [^8]
 
-2 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>2</sup>
 
-tion (art. 23 et 24).
-3 La Division principale de la sécurité des installations nucléaires (DSN) décide au
+Le chargé de la sûreté doit disposer des qualifications suivantes:
 
-cas par cas de l’équivalence des diplômes étrangers de fin d’études.
-Art. 3
+- a. un diplôme de fin d’études d’une haute école, d’une haute école spécialisée ou d’une école technique suisse ou étrangère équivalente, ou au minimum deux ans d’expérience de conduite de personnel dans un corps de police ou dans une organisation de sécurité équivalente;
+- b. une formation complémentaire sur la protection physique des installations;
+- c. des connaissances approfondies des mesures de sûreté techniques et organisationnelles de la centrale nucléaire.
 
-Responsables d’unités organisationnelles dont l’activité est
-importante pour la sécurité et la sûreté
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-1 Les responsables d’unités organisationnelles au sens de l’art. 30, al. 2, OENu4
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études. [^9]
 
-doivent disposer des qualifications suivantes:
-a.
+###### Art. 6 Opérateur de réacteur
 
-un diplôme de fin d’études d’une haute école, d’une haute école spécialisée
-ou d’une école technique suisse ou étrangère équivalente, dans le domaine
-spécialisé répondant aux exigences de la fonction;
+<sup>1</sup> L’opérateur de réacteur effectue des opérations de commande et des tâches de surveillance dans la salle de commande conformément aux prescriptions d’exploitation ou sur instruction du chef de quart. En cas d’urgence, il agit sans instructions, en conformité avec les prescriptions spécifiques de l’installation.
 
-b.
+<sup>2</sup>
 
-les connaissances techniques et scientifiques nécessaires à l’exercice de leurs
-fonctions, des connaissances sur la sécurité du réacteur, la radioprotection et
-la structure de la centrale nucléaire, une connaissance des prescriptions propres à la centrale comme des prescriptions et recommandations suisses et
-internationales, ainsi qu’une connaissance de l’importance des facteurs
-humains pour la sécurité nucléaire;
+Un opérateur de réacteur doit disposer des qualifications suivantes:
 
-c.
+- a. un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^10], ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute école suisse ou étrangère équivalente;
+- b. une formation de base en physique nucléaire, en physique des réacteurs, en thermohydraulique, en technique et sécurité des réacteurs, ainsi qu’en radioprotection;
+- c. une formation sur la structure et les fonctions des systèmes et sur les prescriptions de la centrale nucléaire dans laquelle il va occuper le poste d’opérateur de réacteur;
+- d. une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice qui reproduise de manière réaliste le comportement de la centrale nucléaire dans laquelle il va occuper le poste d’opérateur de réacteur, aussi bien en fonctionnement normal que dans la situation du dérangement pris en compte pour le dimensionnement, et dont le tableau de commande corresponde dans une large mesure à celui qui se trouve dans la salle de commande;
+- e. [^11] au minimum une année d’expérience du travail par équipes au sein de l’unité organisationnelle responsable de l’exploitation de la centrale nucléaire dans laquelle il va occuper le poste d’opérateur de réacteur; cette durée se réduit à six mois pour les personnes bénéficiant d’un diplôme de fin d’études d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente, ainsi que pour les personnes bénéficiant de deux ans d’expérience en tant qu’opérateur d’installation dans une autre centrale nucléaire; lorsqu’il s’agit d’une installation nouvelle, l’IFSN peut reconnaître comme expérience pratique la participation de la personne concernée à la construction et à la mise en service de l’installation.
 
-en outre, pour le chef de l’unité organisationnelle responsable de la conduite
-d’exploitation, au moment de prendre ses fonctions:
-1. l’agrément pour la fonction d’ingénieur de piquet, ou
-2. le diplôme de fin d’études d’une haute école technique et 4 années
-d’expérience technique dans la centrale en question ainsi qu’un examen
-réussi pour l’agrément comme ingénieur de piquet selon les art. 27 et
-28, al. 3; l’examen réussi ne confère pas l’agrément comme ingénieur
-de piquet.
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction (art. 23 et 24).
 
-d.
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes de fin d’études étrangers.[^12]
 
-en outre, pour le responsable de la formation du personnel d’exploitation
-devant être agréé, l’agrément pour la fonction d’ingénieur de piquet, au
-moment de prendre ses fonctions;
+<sup>5</sup> Elle est chargée de régler dans une directive le détail des exigences auxquelles doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.[^13]
 
-e.
+###### Art. 7 Chef de quart
 
-en outre, pour le responsable de l’unité organisationnelle de radioprotection,
-la reconnaissance par la DSN en tant qu’expert en radioprotection;
+<sup>1</sup> Le chef de quart dirige le groupe de quart et répond, durant son service, d’une exploitation conforme de la centrale nucléaire, ainsi que de la radioprotection en l’absence du spécialiste compétent.
 
-f.
+<sup>2</sup>
 
-en outre, pour le responsable de l’unité organisationnelle à laquelle est
-subordonnée l’équipe de surveillance, des connaissances en matière de sûreté.
+Le chef de quart doit disposer des qualifications suivantes:
 
-2 Ils doivent présenter les aptitudes personnelles et l’état de santé requis pour cette
+- a. une formation en tant que candidat à la fonction de chef de quart dans la centrale nucléaire dans laquelle il va occuper ce poste, notamment dans les domaines de la conduite de personnel et de l’organisation;
+- b. une formation complémentaire sur l’installation, l’exploitation normale, les cas de dérangements et d’interventions, la radioprotection et l’organisation en cas d’urgence;
+- c. une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice qui reproduise de manière réaliste le comportement de la centrale nucléaire dans laquelle il va occuper le poste de chef de quart, aussi bien en fonctionnement normal que dans la situation du dérangement pris en compte pour le dimensionnement, et dont le tableau de commande corresponde dans une large mesure à celui qui se trouve dans la salle de commande;
+- d.[^14] au minimum deux ans d’expérience en tant qu’opérateur de réacteur dans la centrale nucléaire dans laquelle il va occuper le poste de chef de quart; lorsqu’il s’agit d’une installation nouvelle, l’IFSN peut reconnaître comme expérience pratique la participation de la personne concernée à la construction et à la mise en service de l’installation.
 
-fonction (art. 23 et 24).
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction (art. 23 et 24).
 
-4
+<sup>4</sup> L’IFSN est chargée de régler dans une directive le détail des exigences auxquelles doit satisfaire la formation spécifique pour l’installation.[^15]
 
-2
+###### Art. 8 Ingénieur de piquet
 
-RS 732.11
+<sup>1</sup> L’ingénieur de piquet de service est responsable de la conduite de l’exploitation dans les situations prévues dans le règlement de la centrale. En cas d’urgence, il prend la direction des opérations jusqu’à ce qu’il soit remplacé par l’état-major de crise.
 
-Qualifications du personnel des installations nucléaires
+<sup>2</sup>
 
-732.143.1
+L’ingénieur de piquet doit disposer des qualifications suivantes:
 
-3 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+- a. un diplôme de fin d’études d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- b. une formation en tant que candidat à la fonction d’ingénieur de piquet dans la centrale nucléaire dans laquelle il va occuper ce poste, notamment dans les domaines de la conduite de personnel dans des conditions difficiles, de la base de dimensionnement de l’installation, des procédures en cas de dérangements et d’accidents et de leurs répercussions radiologiques, de la radioprotection et de l’organisation en cas d’urgence;
+- c. les connaissances en matière de sûreté nécessaires à l’exercice de ses fonctions;
+- d. une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice qui reproduise de manière réaliste le comportement de la centrale nucléaire dans laquelle il va occuper le poste d’ingénieur de piquet, aussi bien en fonctionnement normal qu’en cas de dérangement pris en compte pour le dimensionnement, et dont le tableau de commande corresponde dans une large mesure à celui qui se trouve dans la salle de commande;
+- e.[^16] au minimum une année d’expérience en tant que chef de quart de service, dans la centrale nucléaire dans laquelle il va occuper le poste d’ingénieur de piquet; lorsqu’il s’agit d’une installation nouvelle, l’IFSN peut reconnaître comme expérience pratique la participation de la personne concernée à la construction et à la mise en service de l’installation.
 
-d’études.
-Art. 4
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction (art. 23 et 24).
 
-Suppléants
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^17]
 
-Les suppléants doivent satisfaire aux exigences fixées à l’art. 2, al. 1, let. a et b et
-al. 2 ou à l’art. 3.
-Art. 5
+<sup>5</sup> Elle est chargée de régler dans une directive le détail des exigences auxquelles doit satisfaire la formation spécifique pour l’installation.[^18]
 
-Chargé de la sûreté
+###### Art. 9 Compétences s’étendant à plusieurs fonctions
 
-1 Le chargé de la sûreté s’occupe de la technique, du personnel et de l’organisation
+<sup>1</sup> Un ingénieur de piquet peut également assumer des tâches de chef de quart si sa dernière requalification réussie en tant que tel date de moins de 4 ans et s’il a travaillé comme chef de quart pendant au moins 20 jours au cours des 12 mois précédents.
 
-liés à la sûreté de la centrale nucléaire. Il est l’interlocuteur de l’Office fédéral de
-l’énergie (OFEN) et de la police cantonale.
-2 Le chargé de la sûreté doit disposer des qualifications suivantes:
+<sup>2</sup> Un chef de quart peut également assumer des tâches d’opérateur de réacteur.
 
-a.
+<sup>3</sup> Un opérateur de réacteur peut assumer brièvement les tâches de chef de quart; les conditions à remplir doivent être inscrites dans le règlement de la centrale.
 
-un diplôme de fin d’études d’une haute école, d’une haute école spécialisée
-ou d’une école technique suisse ou étrangère équivalente, ou au minimum
-deux ans d’expérience de conduite de personnel dans un corps de police ou
-dans une organisation de sécurité équivalente;
+###### Art. 10 Opérateur d’installation
 
-b.
+<sup>1</sup> L’opérateur d’installation procède à des contrôles et à des opérations de commande dans l’installation en suivant les prescriptions ou les instructions du chef de quart ou d’un opérateur de réacteur.
 
-une formation complémentaire sur la protection physique des installations;
+<sup>2</sup>
 
-c.
+Un opérateur d’installation doit disposer des qualifications suivantes:
 
-des connaissances approfondies des mesures de sûreté techniques et organisationnelles de la centrale nucléaire.
+- a. un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^19], ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute école suisse ou étrangère équivalente;
+- b. une formation spécifique pour l’installation concernée et pour la fonction, obtenue avant de travailler de manière autonome sur l’installation et destinée en particulier à renforcer la conscience des questions de sécurité.
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-tion (art. 23 et 24).
-4 L’OFEN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^20]
 
-d’études.
-Art. 6
+<sup>5</sup> Elle est chargée de régler dans une directive les exigences auxquelles doit satisfaire la formation spécifique pour l’installation et pour la fonction.[^21]
 
-Opérateur de réacteur
+###### Art. 11 Personnel de maintenance
 
-1 L’opérateur de réacteur effectue des opérations de commande et des tâches de
+<sup>1</sup> Le personnel de maintenance effectue de manière autonome, en suivant les prescriptions ou sur instructions, des travaux de contrôle, d’entretien et de réparation sur les équipements, les systèmes et les bâtiments de l’installation.
 
-surveillance dans la salle de commande conformément aux prescriptions d’exploitation ou sur instruction du chef de quart. En cas d’urgence, il agit sans instructions,
-en conformité avec les prescriptions spécifiques de l’installation.
-2 Un opérateur de réacteur doit disposer des qualifications suivantes:
+<sup>2</sup> Le personnel de maintenance doit disposer de trois années d’expérience professionnelle dans le domaine concerné pour pouvoir travailler de manière autonome.
 
-5
+<sup>3</sup> Une formation spécifique à l’installation doit lui être dispensée en vue de l’accomplissement de ses tâches. La formation doit en particulier renforcer la conscience des questions de sécurité.
 
-a.
+<sup>4</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doit satisfaire le personnel de maintenance.[^22]
 
-un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre
-2002 sur la formation professionnelle5, ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques
-d’une école technique, d’une haute école spécialisée ou d’une haute école
-suisse ou étrangère équivalente;
+###### Art. 12 Autres catégories de personnel technique et scientifique
 
-b.
+<sup>1</sup> Le personnel chargé notamment de l’assistance technique, de la gestion du combustible, du dimensionnement et de la surveillance du cœur, de la chimie des eaux, de la surveillance du vieillissement, des modifications de l’installation, de l’aménagement des tableaux de commande et des déroulements du travail, des analyses de sécurité ainsi que du dépouillement des expériences d’exploitation doit disposer d’un niveau de formation correspondant à ses tâches.
 
-une formation de base en physique nucléaire, en physique des réacteurs, en
-thermohydraulique, en technique et sécurité des réacteurs, ainsi qu’en radioprotection;
+<sup>2</sup> Une formation spécifique à l’installation doit lui être dispensée en vue de l’accomplissement de ses tâches. La formation doit en particulier renforcer la conscience des questions de sécurité.
 
-RS 412.10
+<sup>3</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doit satisfaire le personnel technique et scientifique.[^23]
 
-3
+###### Art. 13 Personnes travaillant sur mandat
 
-732.143.1
+<sup>1</sup> Le titulaire d’une autorisation de construire ou d’exploiter (titulaire de l’autorisation) doit prendre des mesures pour que les mandataires emploient exclusivement, pour travailler dans la centrale nucléaire, des personnes disposant d’un niveau de formation qui corresponde à leurs tâches.
 
-Energie
+<sup>2</sup> Il est tenu de dispenser à ces personnes une instruction spécifique pour l’installation. L’instruction doit en particulier renforcer la conscience des questions de sécurité.
 
-c.
+<sup>3</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doivent satisfaire les personnes travaillant sur mandat.[^24]
 
-une formation sur la structure et les fonctions des systèmes et sur les prescriptions de la centrale nucléaire dans laquelle il va occuper le poste d’opérateur de réacteur;
+# Chapitre 3 Personnel d’installations nucléaires autres que les centrales nucléaires
 
-d.
+## Section 1 Personnel des réacteurs de recherche
 
-une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice
-qui reproduise de manière réaliste le comportement de la centrale nucléaire
-dans laquelle il va occuper le poste d’opérateur de réacteur, aussi bien en
-fonctionnement normal que dans la situation du dérangement pris en compte
-pour le dimensionnement, et dont le tableau de commande corresponde dans
-une large mesure à celui qui se trouve dans la salle de commande;
+###### Art. 14 Responsable de l’exploitation technique
 
-e.
+<sup>1</sup>
 
-au minimum une année d’expérience du travail par équipes au sein de l’unité
-organisationnelle responsable de l’exploitation de la centrale nucléaire dans
-laquelle il va occuper le poste d’opérateur de réacteur; cette durée se réduit à
-six mois pour les personnes bénéficiant d’un diplôme de fin d’études d’une
-haute école ou d’une haute école spécialisée suisse ou étrangère équivalente,
-ainsi que pour les personnes bénéficiant de deux ans d’expérience en tant
-qu’opérateur d’installation dans une autre centrale nucléaire; lorsqu’il s’agit
-d’une installation nouvelle, la DSN peut reconnaître comme expérience pratique la participation de la personne concernée à la construction et à la mise
-en service de l’installation.
+Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu[^25] doit disposer des qualifications suivantes:
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction
+- a. un diplôme de fin d’études techniques ou mathématiques et scientifiques d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- b. les connaissances nécessaires à l’exercice de ses fonctions, touchant la sécurité du réacteur, la radioprotection, la sûreté, la structure du réacteur, la réalisation d’expériences, le comportement du réacteur en exploitation et en cas de dérangement, ainsi que la connaissance nécessaire des prescriptions propres à l’installation et des prescriptions et recommandations suisses et internationales.
 
-(art. 23 et 24).
-4 La DSN décide au cas par cas de l’équivalence des diplômes de fin d’études étran-
+<sup>2</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-gers.
-5 La DSN est chargée de régler dans une directive le détail des exigences auxquelles
+<sup>3</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^26]
 
-doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.
-Art. 7
+###### Art. 15 Opérateur de réacteur
 
-Chef de quart
+<sup>1</sup> L’opérateur de réacteur effectue des opérations de commande et assume des tâches de surveillance. Il répond, durant son service, d’une exploitation conforme du réacteur, sur instruction du physicien de réacteur ou du technicien de réacteur.
 
-1 Le chef de quart dirige le groupe de quart et répond, durant son service, d’une
+<sup>2</sup>
 
-exploitation conforme de la centrale nucléaire, ainsi que de la radioprotection en
-l’absence du spécialiste compétent.
-2 Le chef de quart doit disposer des qualifications suivantes:
+Un opérateur de réacteur doit disposer des qualifications suivantes:
 
-4
+- a. un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^27], ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute école suisse ou étrangère équivalente;
+- b. une formation de base en physique nucléaire, en physique des réacteurs, en thermohydraulique, en technique et sécurité des réacteurs ainsi qu’en radioprotection;
+- c. des connaissances de la structure et des fonctions des systèmes ainsi que des prescriptions du réacteur dans lequel il va occuper le poste d’opérateur de réacteur;
+- d. une formation pratique adaptée à ses fonctions dans le réacteur où il va occuper le poste d’opérateur de réacteur.
 
-a.
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-une formation en tant que candidat à la fonction de chef de quart dans la centrale nucléaire dans laquelle il va occuper ce poste, notamment dans les
-domaines de la conduite de personnel et de l’organisation;
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^28]
 
-b.
+<sup>5</sup> Elle est chargée de régler dans une directive le détail des exigences auxquelles doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.[^29]
 
-une formation complémentaire sur l’installation, l’exploitation normale, les
-cas de dérangements et d’interventions, la radioprotection et l’organisation
-en cas d’urgence;
+###### Art. 16 Technicien de réacteur
 
-c.
+<sup>1</sup> Le technicien de réacteur effectue des opérations de commande et assume des tâches de surveillance. Il procède à des modifications du cœur du réacteur dans les limites des spécifications données. Il répond, durant son service, d’une exploitation conforme du réacteur.
 
-une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice
-qui reproduise de manière réaliste le comportement de la centrale nucléaire
-dans laquelle il va occuper le poste de chef de quart, aussi bien en fonctionnement normal que dans la situation du dérangement pris en compte pour le
+<sup>2</sup>
 
-Qualifications du personnel des installations nucléaires
+Un technicien de réacteur doit disposer des qualifications suivantes:
 
-732.143.1
+- a. un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^30], ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute école suisse ou étrangère équivalente;
+- b. une formation de base en physique nucléaire, en physique des réacteurs, en thermohydraulique, en technique et sécurité des réacteurs ainsi qu’en radioprotection;
+- c. des connaissances approfondies de la structure et des fonctions des systèmes ainsi que des prescriptions du réacteur dans lequel il va occuper le poste de technicien de réacteur;
+- d. une formation pratique adaptée à ses fonctions dans le réacteur où lequel il va occuper le poste de technicien de réacteur.
 
-dimensionnement, et dont le tableau de commande corresponde dans une
-large mesure à celui qui se trouve dans la salle de commande;
-d.
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-au minimum deux ans d’expérience en tant qu’opérateur de réacteur dans la
-centrale nucléaire dans laquelle il va occuper le poste de chef de quart; lorsqu’il s’agit d’une installation nouvelle, la DSN peut reconnaître comme
-expérience pratique la participation de la personne concernée à la construction et à la mise en service de l’installation.
+<sup>4</sup> L’IFSN est chargée de régler dans une directive le détail des exigences auxquelles doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.[^31]
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction
+###### Art. 17 Physicien de réacteur
 
-(art. 23 et 24).
-4 La DSN est chargée de régler dans une directive le détail des exigences auxquelles
+<sup>1</sup> Le physicien de réacteur est responsable de la configuration du cœur du réacteur et dirige l’exploitation en cas de dérangement et d’intervention d’urgence.
 
-doit satisfaire la formation spécifique pour l’installation.
-Art. 8
+<sup>2</sup>
 
-Ingénieur de piquet
+Un physicien de réacteur doit disposer des qualifications suivantes:
 
-1 L’ingénieur de piquet de service est responsable de la conduite de l’exploitation
+- a. un diplôme de fin d’études techniques ou mathématiques et scientifiques d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- b. une formation en physique nucléaire, en physique des réacteurs, en thermohydraulique, en technique des réacteurs et en radioprotection;
+- c. des connaissances détaillées de la base de redimensionnement, de la structure et des fonctions de l’installation, des procédures en cas de dérangement et d’accidents et de leurs répercussions radiologiques, ainsi que des prescriptions, des directives et de l’organisation en cas d’urgence;
+- d. la compétence méthodologique requise pour le dimensionnement du cœur du réacteur et pour les expériences à réaliser;
+- e. une formation pratique adaptée à ses fonctions dans le réacteur où il va occuper le poste de physicien de réacteur.
 
-dans les situations prévues dans le règlement de la centrale. En cas d’urgence, il
-prend la direction des opérations jusqu’à ce qu’il soit remplacé par l’état-major de
-crise.
-2 L’ingénieur de piquet doit disposer des qualifications suivantes:
+<sup>3</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-a.
+<sup>4</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^32]
 
-un diplôme de fin d’études d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+###### Art. 18 Compétences s’étendant à plusieurs fonctions
 
-b.
+Un physicien de réacteur peut également assumer des fonctions d’opérateur de réacteur et de technicien de réacteur s’il fait preuve des compétences requises dans le cadre de la requalification au sens de l’art. 34 et s’il a exercé de telles fonctions pendant au moins 5 jours au total au cours des 12 mois précédents.
 
-une formation en tant que candidat à la fonction d’ingénieur de piquet dans
-la centrale nucléaire dans laquelle il va occuper ce poste, notamment dans
-les domaines de la conduite de personnel dans des conditions difficiles, de la
-base de dimensionnement de l’installation, des procédures en cas de dérangements et d’accidents et de leurs répercussions radiologiques, de la radioprotection et de l’organisation en cas d’urgence;
+## Section 2 Personnel travaillant dans les laboratoires de recherche
 
-c.
+###### Art. 19
 
-les connaissances en matière de sûreté nécessaires à l’exercice de ses fonctions;
+L’art. 14 s’applique par analogie au responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu[^33].
 
-d.
+## Section 3 Personnel travaillant dans les installations de conditionnement et dans les dépôts intermédiaires
 
-une formation adaptée à ses fonctions, acquise sur un simulateur d’exercice
-qui reproduise de manière réaliste le comportement de la centrale nucléaire
-dans laquelle il va occuper le poste d’ingénieur de piquet, aussi bien en fonctionnement normal qu’en cas de dérangement pris en compte pour le dimensionnement, et dont le tableau de commande corresponde dans une large mesure à celui qui se trouve dans la salle de commande;
+###### Art. 20
 
-e.
+<sup>1</sup>
 
-au minimum une année d’expérience en tant que chef de quart de service,
-dans la centrale nucléaire dans laquelle il va occuper le poste d’ingénieur de
-piquet; lorsqu’il s’agit d’une installation nouvelle, la DSN peut reconnaître
-comme expérience pratique la participation de la personne concernée à la
-construction et à la mise en service de l’installation.
+Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu[^34] doit disposer des qualifications suivantes:
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour sa fonction
+- a. un diplôme de fin d’études techniques ou mathématiques et scientifiques d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- b. les connaissances nécessaires à l’exercice de ses fonctions, touchant les techniques de conditionnement et d’entreposage, la radioprotection, la sûreté, le comportement de l’installation en exploitation et en cas de dérangement, ainsi que la connaissance nécessaire des prescriptions propres à l’installation et des prescriptions et recommandations suisses et internationales;
+- c. au minimum deux ans d’expérience de la conduite de personnel;
 
-(art. 23 et 24).
+<sup>2</sup> Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonction (art. 23 et 24).
 
-5
+<sup>3</sup> L’IFSN décide au cas par cas de l’équivalence des diplômes étrangers de fin d’études.[^35]
 
-732.143.1
+## Section 4 Autre personnel d’installations nucléaires autres <br>que les centrales nucléaires
 
-Energie
+###### Art. 21 Chargé de la sûreté
 
-4 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+<sup>1</sup> Le chargé de la sûreté s’occupe de la technique, du personnel et de l’organisation liés à la sûreté de l’installation nucléaire. Il est l’interlocuteur de l’IFSN et de la police cantonale.[^36]
 
-d’études.
-5 Les autorités de surveillance visées à l’art. 6 OENu6 sont chargées de régler dans
+<sup>2</sup> L’art. 5 s’applique par analogie au chargé de la sûreté.
 
-une directive le détail des exigences auxquelles doit satisfaire la formation spécifique pour l’installation.
-Art. 9
+###### Art. 22 Autres catégories de personnel dirigeant et technique et scientifique
 
-Compétences s’étendant à plusieurs fonctions
+<sup>1</sup> Le personnel chargé notamment de la sécurité d’exploitation, des mouvements de matières nucléaires, de la maîtrise et de l’élimination des dérangements, de la maintenance des systèmes de surveillance et de protection, de la comptabilité des matières nucléaires, de la sûreté et de la planification de la radioprotection doit disposer d’un niveau de formation correspondant à ses tâches.
 
-1 Un ingénieur de piquet peut également assumer des tâches de chef de quart si sa
+<sup>2</sup> Une formation spécifique à l’installation doit lui être dispensée en vue de l’accomplissement de ses tâches.
 
-dernière requalification réussie en tant que tel date de moins de 4 ans et s’il a travaillé comme chef de quart pendant au moins 20 jours au cours des 12 mois précédents.
-2 Un chef de quart peut également assumer des tâches d’opérateur de réacteur.
-3 Un opérateur de réacteur peut assumer brièvement les tâches de chef de quart; les
+# Chapitre 4 Evaluation des aptitudes personnelles et de l’état de santé
 
-conditions à remplir doivent être inscrites dans le règlement de la centrale.
-Art. 10
+###### Art. 23 Aptitudes personnelles
 
-Opérateur d’installation
+<sup>1</sup> L’examen des aptitudes personnelles vise à vérifier la présence de certains traits de personnalité spécifiques à la fonction, requis pour une exploitation sûre des installations nucléaires, tels qu’un esprit critique, la diligence, un sens de l’équipe et des compétences de conduite de personnel.
 
-1 L’opérateur d’installation procède à des contrôles et à des opérations de commande
+<sup>2</sup> Un organisme désigné par le titulaire de l’autorisation réalise une expertise sur les aptitudes personnelles du candidat pour une fonction déterminée et la transmet au titulaire de l’autorisation. Celui-ci l’intègre dans ses documents au sens de l’art. 37.
 
-dans l’installation en suivant les prescriptions ou les instructions du chef de quart ou
-d’un opérateur de réacteur.
-2 Un opérateur d’installation doit disposer des qualifications suivantes:
+<sup>3</sup> Le titulaire de l’autorisation prend sa décision concernant les aptitudes personnelles du candidat sur la base de cette expertise et consigne le résultat dans les documents.
 
-a.
+<sup>4</sup> Il évalue périodiquement les aptitudes personnelles et en consigne le résultat dans les documents.
 
-un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre
-2002 sur la formation professionnelle7, ou un diplôme de fin d’études étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques
-d’une école technique, d’une haute école spécialisée ou d’une haute école
-suisse ou étrangère équivalente;
+<sup>5</sup> L’IFSN peut consulter lesdits documents.[^37]
 
-b.
+###### Art. 24 Etat de santé
 
-une formation spécifique pour l’installation concernée et pour la fonction,
-obtenue avant de travailler de manière autonome sur l’installation et destinée
-en particulier à renforcer la conscience des questions de sécurité.
+<sup>1</sup> L’examen de santé vise à vérifier que les exigences spécifiques à la fonction, requises pour une exploitation sûre des installations nucléaires, telles qu’une faculté de perception suffisante, la capacité de travailler en horaire continu et l’absence de dépendance envers des substances psychotropes, sont remplies.
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>2</sup> Un médecin–conseil de la CNA examine chaque année l’état de santé du personnel des installations nucléaires dans le cadre d’un examen préventif de médecine du travail. Il transmet le résultat de l’examen à la CNA.
 
-tion (art. 23 et 24).
-4 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+<sup>3</sup> La CNA juge de l’état de santé du personnel et notifie par écrit le résultat de sa décision au titulaire de l’autorisation. Celui-ci intègre la notification dans ses documents au sens de l’art. 37.
 
-d’études.
-5 La DSN est chargée de régler dans une directive les exigences auxquelles doit
+<sup>4</sup> L’IFSN peut consulter lesdits documents.[^38]
 
-satisfaire la formation spécifique pour l’installation et pour la fonction.
-Art. 11
+# Chapitre 5 Agrément du personnel d’exploitation
 
-Personnel de maintenance
+###### Art. 25 Obligation d’agrément
 
-1 Le personnel de maintenance effectue de manière autonome, en suivant les pres-
+<sup>1</sup> Tout opérateur de réacteur, chef de quart et ingénieur de piquet travaillant dans une centrale nucléaire doit avoir obtenu l’agrément.
 
-criptions ou sur instructions, des travaux de contrôle, d’entretien et de réparation sur
-les équipements, les systèmes et les bâtiments de l’installation.
-6
-7
+<sup>2</sup> Tout opérateur de réacteur, technicien de réacteur et physicien de réacteur travaillant dans un réacteur de recherche doit avoir obtenu l’agrément.
 
-6
+###### Art. 26 Attribution de l’agrément
 
-RS 732.11
-RS 412.10
+<sup>1</sup>
 
-Qualifications du personnel des installations nucléaires
+L’agrément est délivré par le titulaire de l’autorisation si le candidat:
 
-732.143.1
+- a. a réussi l’examen portant sur les connaissances de base en technique nucléaire (art. 27) ainsi que l’examen d’agrément correspondant (art. 28 et 29);
+- b. satisfait aux conditions fixées aux art. 6, 7, 8, 15, 16 ou 17.
 
-2 Le personnel de maintenance doit disposer de trois années d’expérience profes-
+<sup>2</sup> Chaque agrément doit être approuvé par écrit par l’IFSN.[^39]
 
-sionnelle dans le domaine concerné pour pouvoir travailler de manière autonome.
-3 Une formation spécifique à l’installation doit lui être dispensée en vue de l’accom-
+###### Art. 27[^40] Examen des connaissances de base en technique nucléaire
 
-plissement de ses tâches. La formation doit en particulier renforcer la conscience des
-questions de sécurité.
-4 La DSN est chargée de régler dans une directive les exigences auxquelles doit
+<sup>1</sup> Les connaissances de base en technique nucléaire visées aux art. 6, al. 2, let. b, 15, al. 2, let. b, 16, al. 2, let. b, et 17, al. 2, let. b, sont évaluées individuellement dans le cadre d’un examen.
 
-satisfaire le personnel de maintenance.
-Art. 12
+<sup>2</sup> L’examen est conduit par un centre de formation désigné par le titulaire de l’autorisation.
 
-Autres catégories de personnel technique et scientifique
+<sup>3</sup> Il appartient à une commission d’examen de décider si le candidat a réussi. L’examen n’est réputé réussi que si le représentant du centre de formation, celui du titulaire de l’autorisation et celui de l’IFSN donnent leur accord.
 
-1 Le personnel chargé notamment de l’assistance technique, de la gestion du com-
+<sup>4</sup> La commission d’examen est composée au minimum d’un représentant du centre de formation, d’un représentant du titulaire de l’autorisation et d’un représentant de l’IFSN.
 
-bustible, du dimensionnement et de la surveillance du cœur, de la chimie des eaux,
-de la surveillance du vieillissement, des modifications de l’installation, de l’aménagement des tableaux de commande et des déroulements du travail, des analyses de
-sécurité ainsi que du dépouillement des expériences d’exploitation doit disposer
-d’un niveau de formation correspondant à ses tâches.
-2 Une formation spécifique à l’installation doit lui être dispensée en vue de l’accom-
+<sup>5</sup> Pour des fonctions soumises à l’agrément qui sont exercées dans un réacteur de recherche, l’IFSN peut libérer des candidats de l’examen de leurs connaissances de base en technique nucléaire si les intéressés sont en mesure d’établir autrement leurs compétences en la matière.
 
-plissement de ses tâches. La formation doit en particulier renforcer la conscience des
-questions de sécurité.
-3 Les autorités de surveillance visées à l’art. 6 OENu8 sont chargées de régler dans
-une directive les exigences auxquelles doit satisfaire le personnel technique et scientifique.
+<sup>6</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doivent satisfaire la procédure et la matière de l’examen.
 
-Art. 13
+###### Art. 28 Examen d’agrément dans les centrales nucléaires
 
-Personnes travaillant sur mandat
+<sup>1</sup>
 
-1 Le titulaire d’une autorisation de construire ou d’exploiter (titulaire de l’autorisa-
+L’examen d’agrément pour la fonction d’opérateur de réacteur comprend:
 
-tion) doit prendre des mesures pour que les mandataires emploient exclusivement,
-pour travailler dans la centrale nucléaire, des personnes disposant d’un niveau de
-formation qui corresponde à leurs tâches.
-2 Il est tenu de dispenser à ces personnes une instruction spécifique pour l’instal-
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation.
 
-lation. L’instruction doit en particulier renforcer la conscience des questions de
-sécurité.
-3 La DSN est chargée de régler dans une directive les exigences auxquelles doivent
+<sup>2</sup>
 
-satisfaire les personnes travaillant sur mandat.
+L’examen d’agrément pour la fonction de chef de quart comprend:
 
-8
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation.
 
-RS 732.11
+<sup>3</sup>
 
-7
+L’examen d’agrément pour la fonction d’ingénieur de piquet comprend:
 
-732.143.1
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation, dans le cadre d’un exercice d’urgence.
 
-Energie
+<sup>4</sup> Un examen réussi des connaissances de base en technique nucléaire (art. 27) est une condition préalable pour être admis à l’examen d’agrément pour la fonction d’opérateur de réacteur visé à l’al. 1.
 
-Chapitre 3
-Personnel d’installations nucléaires autres que les centrales nucléaires
-Section 1
-Personnel des réacteurs de recherche
-Art. 14
+<sup>5</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doivent satisfaire la procédure et la matière de l’examen.[^41]
 
-Responsable de l’exploitation technique
+###### Art. 29 Examen d’agrément dans les réacteurs de recherche
 
-1 Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu9 doit
+<sup>1</sup>
 
-disposer des qualifications suivantes:
-a.
+L’examen d’agrément pour la fonction d’opérateur de réacteur comprend:
 
-un diplôme de fin d’études techniques ou mathématiques et scientifiques
-d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation.
 
-b.
+<sup>2</sup>
 
-les connaissances nécessaires à l’exercice de ses fonctions, touchant la sécurité du réacteur, la radioprotection, la sûreté, la structure du réacteur, la réalisation d’expériences, le comportement du réacteur en exploitation et en cas
-de dérangement, ainsi que la connaissance nécessaire des prescriptions propres à l’installation et des prescriptions et recommandations suisses et internationales.
+L’examen d’agrément pour la fonction de technicien de réacteur comprend:
 
-2 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation.
 
-tion (art. 23 et 24).
-3 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+<sup>3</sup>
 
-d’études.
-Art. 15
+L’examen d’agrément pour la fonction de physicien de réacteur comprend:
 
-Opérateur de réacteur
+- a. un examen théorique spécifique à l’installation;
+- b. un examen pratique spécifique à l’installation;
+- c. une intervention dans le cadre d’un exercice d’urgence.
 
-1 L’opérateur de réacteur effectue des opérations de commande et assume des tâches
+<sup>4</sup> Un examen réussi des connaissances de base en technique nucléaire (art. 27) est une condition préalable pour être admis à l’examen d’agrément pour la fonction d’opérateur de réacteur visé à l’al. 1, à l’examen d’agrément pour la fonction de technicien de réacteur visé à l’al. 2 et à l’examen d’agrément pour la fonction de physicien de réacteur visé à l’al. 3.
 
-de surveillance. Il répond, durant son service, d’une exploitation conforme du réacteur, sur instruction du physicien de réacteur ou du technicien de réacteur.
-2 Un opérateur de réacteur doit disposer des qualifications suivantes:
+###### Art. 30[^42] Procédure et décision lors des examens d’agrément
 
-9
-10
+<sup>1</sup> Les examens d’agrément sont conduits par le titulaire de l’autorisation.
 
-8
+<sup>2</sup> Il appartient à une commission d’examen de décider si le candidat a réussi. L’examen n’est réputé réussi que si les représentants du titulaire de l’autorisation et de l’IFSN, au sein de la commission d’examen, donnent leur accord.
 
-a.
+<sup>3</sup> La commission d’examen se compose au minimum de trois représentants du titulaire de l’autorisation et de trois représentants de l’IFSN.
 
-un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre
-2002 sur la formation professionnelle10, ou un diplôme de fin d’études
-étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute
-école suisse ou étrangère équivalente;
+<sup>4</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doivent satisfaire la procédure et la matière de l’examen.
 
-b.
+###### Art. 31 Effet de l’agrément
 
-une formation de base en physique nucléaire, en physique des réacteurs, en
-thermohydraulique, en technique et sécurité des réacteurs ainsi qu’en radioprotection;
+L’agrément autorise la personne à exercer la fonction concernée dans l’installation pour laquelle l’examen a été effectué. Les blocs largement identiques d’un site de construction sont considérés comme une installation.
 
-c.
+###### Art. 32 Durée de validité de l’agrément
 
-des connaissances de la structure et des fonctions des systèmes ainsi que des
-prescriptions du réacteur dans lequel il va occuper le poste d’opérateur de
-réacteur;
+Un agrément est valable à dater de l’attribution (art. 26) ou de la requalification réussie (art. 34), pour le reste de l’année en cours et durant les deux années qui suivent.
 
-d.
+###### Art. 33[^43] Retrait de l’agrément
 
-une formation pratique adaptée à ses fonctions dans le réacteur où il va
-occuper le poste d’opérateur de réacteur.
+<sup>1</sup>
 
-RS 732.11
-RS 412.10
+Le titulaire de l’autorisation révoque l’agrément:
 
-Qualifications du personnel des installations nucléaires
+- a. en cas de non respect, par négligence grave ou délibérément, des prescriptions en vigueur dans l’installation, lorsque cela met en danger la sécurité nucléaire ou la sûreté;
+- b. en cas d’infraction entraînant une décision négative au sens de l’art. 4 de l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires[^44];
+- c. lorsque la personne ne présente plus l’état de santé requis;
+- d. lorsque l’intervention au niveau de fonction concerné a duré moins de 20 jours sur une année au sein de centrales nucléaires ou moins de cinq jours dans des réacteurs de recherche. Dans certains cas justifiés, l’IFSN peut considérer la participation à des projets proches de la pratique comme une intervention au niveau de fonction concerné.
 
-732.143.1
+<sup>2</sup> Si le titulaire de l’autorisation ne révoque pas l’agrément dans une situation visée à l’al. 1, l’IFSN déclare l’agrément non valable.
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>3</sup> Le titulaire de l’autorisation peut par ailleurs révoquer l’agrément lorsque les rapports de confiance avec le collaborateur sont sérieusement détériorés.
 
-tion (art. 23 et 24).
-4 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+<sup>4</sup> Le titulaire de l’autorisation peut délivrer à nouveau l’agrément, pour la durée de validité restante, lorsque la personne présente à nouveau l’état de santé requis selon l’art. 24. Pour ce faire, il doit avoir l’approbation de l’IFSN.
 
-d’études.
-5 La DSN est chargée de régler dans une directive le détail des exigences auxquelles
+<sup>5</sup> L’IFSN est chargée de régler dans une directive les exigences auxquelles doit satisfaire la procédure.
 
-doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.
-Art. 16
+###### Art. 34 Requalification du personnel devant être agréé
 
-Technicien de réacteur
+<sup>1</sup> La requalification vise à vérifier si le titulaire d’un agrément remplit encore les conditions exigées pour l’exercice de ses fonctions et s’il a suivi l’évolution de l’installation et des prescriptions d’exploitation.
 
-1 Le technicien de réacteur effectue des opérations de commande et assume des
+<sup>2</sup> La requalification du personnel devant être agréé incombe au titulaire de l’autorisation. L’IFSN peut assister à la requalification.[^45]
 
-tâches de surveillance. Il procède à des modifications du cœur du réacteur dans les
-limites des spécifications données. Il répond, durant son service, d’une exploitation
-conforme du réacteur.
-2 Un technicien de réacteur doit disposer des qualifications suivantes:
+<sup>3</sup> La requalification est réalisée pour le niveau de fonction pour lequel l’agrément a été délivré.
 
-a.
+<sup>4</sup>
 
-un certificat fédéral de capacité au sens de la loi fédérale du 13 décembre
-2002 sur la formation professionnelle11, ou un diplôme de fin d’études
-étranger équivalent, ou un diplôme de fin d’études techniques ou scientifiques d’une école technique, d’une haute école spécialisée ou d’une haute
-école suisse ou étrangère équivalente;
+La procédure de requalification pour les centrales nucléaires comprend:
 
-b.
+- a. une évaluation pratique, sur le simulateur, des compétences spécifiques, du travail en équipe et de la communication;
+- b. une évaluation théorique de la compréhension des scénarios exercés sur le simulateur ainsi que de la connaissance des modifications apportées à l’installation et aux prescriptions propres à la centrale;
+- c. une évaluation simplifiée des aptitudes personnelles.
 
-une formation de base en physique nucléaire, en physique des réacteurs, en
-thermohydraulique, en technique et sécurité des réacteurs ainsi qu’en radioprotection;
+<sup>5</sup>
 
-c.
+La procédure de requalification pour les réacteurs de recherche comprend:
 
-des connaissances approfondies de la structure et des fonctions des systèmes
-ainsi que des prescriptions du réacteur dans lequel il va occuper le poste de
-technicien de réacteur;
+- a. une évaluation pratique des compétences spécifiques, du travail en équipe et de la communication;
+- b. une évaluation théorique de la compréhension de l’installation ainsi que de la connaissance des modifications apportées à l’installation et aux prescriptions propres à la centrale;
+- c. une évaluation simplifiée des aptitudes personnelles.
 
-d.
+<sup>6</sup> Une requalification est réputée réussie si toutes les évaluations visées à l’al. 4 ou 5 aboutissent à un résultat positif.
 
-une formation pratique adaptée à ses fonctions dans le réacteur où lequel il
-va occuper le poste de technicien de réacteur.
+<sup>7</sup> Si certaines évaluations se terminent sur un résultat négatif, elles peuvent être réitérées une fois avant l’échéance de la durée de validité de l’agrément.
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>8</sup> Lorsque l’évaluation révèle une lacune grave, le titulaire de l’autorisation est tenu de révoquer l’agrément immédiatement.
 
-tion (art. 23 et 24).
-4 La DSN est chargée de régler dans une directive le détail des exigences auxquelles
+<sup>9</sup> La requalification doit être consignée dans des documents que l’IFSN peut consulter sur demande.[^46]
 
-doivent satisfaire la formation de base en technique nucléaire et la formation spécifique pour l’installation.
-Art. 17
+<sup>10</sup> L’IFSN est chargée de régler dans une directive le détail des exigences auxquelles doit satisfaire la procédure de requalification.[^47]
 
-Physicien de réacteur
+# Chapitre 6 Cours de révision et formation continue
 
-1 Le physicien de réacteur est responsable de la configuration du cœur du réacteur et
+###### Art. 35 Contenu
 
-dirige l’exploitation en cas de dérangement et d’intervention d’urgence.
+<sup>1</sup> Le titulaire de l’autorisation veille durant toute la durée d’exploitation à garantir un niveau élevé de formation du personnel et à instaurer une conscience aiguë des questions de sécurité. Sont pris en compte pour cela, selon les tâches, les modifications apportées à l’installation, l’expérience de plus en plus étendue recueillie dans l’exploitation de centrales nucléaires suisses et étrangères et dans des exercices d’urgence, les résultats des analyses de sécurité probabilistes (ASP) ainsi que les progrès de la science et de la technique.
 
-11
+<sup>2</sup>
 
-RS 412.10
+Les cours de révision et la formation continue du personnel des centrales nucléaires devant être agréé comprennent au minimum:
 
-9
+- a. des cours réguliers de révision des notions de base importantes;
+- b. des cours réguliers de formation continue sur les modifications apportées à l’installation et aux prescriptions;
+- c. des exercices réguliers sur le simulateur d’exercice, suffisamment intensifs pour que le personnel maîtrise tous les dérangements et toutes les situations d’exploitation pouvant influer sur la sécurité;
+- d. l’encouragement des compétences sociales et de communication.
 
-732.143.1
+<sup>3</sup>
 
-Energie
+Pour le personnel travaillant dans un réacteur de recherche et devant être agréé, ces formations comprennent au minimum:
 
-2 Un physicien de réacteur doit disposer des qualifications suivantes:
+- a. des cours réguliers de révision des notions de base importantes;
+- b. des cours réguliers de formation continue sur les modifications apportées à l’installation et aux prescriptions;
+- c. l’encouragement des compétences sociales et de communication.
 
-a.
+<sup>4</sup>
 
-un diplôme de fin d’études techniques ou mathématiques et scientifiques
-d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+Pour les opérateurs d’installations et du personnel de maintenance, ces formations comprennent au minimum:
 
-b.
+- a. des cours réguliers de révision des notions de base importantes;
+- b. des cours réguliers de formation continue sur les modifications apportées à l’installation et aux prescriptions;
+- c. l’encouragement des compétences sociales et de communication.
 
-une formation en physique nucléaire, en physique des réacteurs, en thermohydraulique, en technique des réacteurs et en radioprotection;
+<sup>5</sup>
 
-c.
+Pour les autres catégories de personnel technique et scientifique, ces formations comprennent au minimum:
 
-des connaissances détaillées de la base de redimensionnement, de la structure et des fonctions de l’installation, des procédures en cas de dérangement
-et d’accidents et de leurs répercussions radiologiques, ainsi que des prescriptions, des directives et de l’organisation en cas d’urgence;
+- a. le suivi actif de l’état de la science, de la technique et de la réglementation;
+- b. des cours réguliers de révision des notions de base importantes;
+- c. des cours réguliers de formation continue sur les modifications apportées à l’installation et aux prescriptions;
+- d. l’encouragement des compétences sociales et de communication.
 
-d.
+<sup>6</sup>
 
-la compétence méthodologique requise pour le dimensionnement du cœur du
-réacteur et pour les expériences à réaliser;
+Pour le personnel dirigeant, ces formations comprennent au minimum:
 
-e.
+- a. le suivi actif de l’état de la science, de la technique et de la réglementation;
+- b. des cours réguliers de formation continue sur les modifications apportées à l’installation et aux prescriptions;
+- c. l’encouragement des compétences de conduite de personnel;
+- d. l’encouragement des compétences sociales et de communication.
 
-une formation pratique adaptée à ses fonctions dans le réacteur où il va
-occuper le poste de physicien de réacteur.
+<sup>7</sup> L’IFSN est chargée de régler dans une directive le détail des exigences auxquelles doivent satisfaire les cours de révision et la formation continue.[^48]
 
-3 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+###### Art. 36 Contrôle de l’objectif d’enseignement
 
-tion (art. 23 et 24).
-4 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+Le titulaire de l’autorisation est tenu de contrôler que les objectifs de la formation, des cours de révision et des cours de formation continue devant être dispensés en matière de sécurité nucléaire sont atteints chez chaque personne concernée.
 
-d’études.
-Art. 18
+# Chapitre 7 Documents
 
-Compétences s’étendant à plusieurs fonctions
+###### Art. 37
 
-Un physicien de réacteur peut également assumer des fonctions d’opérateur de
-réacteur et de technicien de réacteur s’il fait preuve des compétences requises dans
-le cadre de la requalification au sens de l’art. 34 et s’il a exercé de telles fonctions
-pendant au moins 5 jours au total au cours des 12 mois précédents.
+<sup>1</sup> Le titulaire de l’autorisation doit établir des documents sur la qualification, la formation, les cours de révision, les cours de formation continue, le résultat de l’évaluation des aptitudes personnelles et de l’état de santé et l’agrément, et en assurer le suivi.
 
-Section 2
+<sup>2</sup> Les documents doivent être conservés en lieu sûr pendant dix ans à compter du jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat.
 
-Personnel travaillant dans les laboratoires de recherche
+<sup>3</sup> L’IFSN est chargée de régler dans une directive le détail des exigences auxquelles doivent satisfaire les documents et leur conservation.[^49]
 
-Art. 19
-L’art. 14 s’applique par analogie au responsable de l’exploitation technique au sens
-de l’art. 30, al. 4, OENu12.
+# Chapitre 8 Obligation d’annoncer
 
-Section 3
-Personnel travaillant dans les installations de conditionnement et
-dans les dépôts intermédiaires
-Art. 20
-1 Le responsable de l’exploitation technique au sens de l’art. 30, al. 4, OENu13 doit
+###### Art. 38[^50]
 
-disposer des qualifications suivantes:
-12
+<sup>1</sup>
 
-10
+Le titulaire de l’autorisation a l’obligation d’annoncer à l’IFSN:
 
-RS 732.11
+- a. la nomination du responsable de l’exploitation technique; la décision doit être annoncée au moins 30 jours avant la nomination, et le titulaire de l’autorisation est tenu d’apporter la preuve que les exigences des art. 2, 14, 19 ou 20 sont remplies;
+- b. la nomination des responsables d’unités organisationnelles subordonnés directement au responsable de l’exploitation technique; la décision doit être annoncée au moins 30 jours avant la nomination, et le titulaire de l’autorisation est tenu d’apporter la preuve que les exigences de l’art. 3 sont remplies;
+- c. la nomination des responsables d’unités organisationnelles désignées par la DSN dans une directive;
+- d. l’échéance ou la révocation par le titulaire de l’autorisation d’un agrément au sens des art. 32 et 33, dans un délai de 30 jours, avec indication des motifs.
 
-Qualifications du personnel des installations nucléaires
+<sup>2</sup> Le titulaire de l’autorisation a l’obligation d’annoncer à l’IFSN la nomination du chargé de la sûreté au moins 30 jours avant que celui-ci n’entre en fonction.
 
-732.143.1
+<sup>3</sup> Le titulaire de l’autorisation est tenu de déclarer immédiatement au l’IFSN, en précisant l’auteur des faits, toute infraction qui a été commise par le personnel d’exploitation devant être agréé ou par un autre collaborateur et qui risque d’aboutir à une décision négative au sens de l’art. 4 de l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans les installations nucléaires[^51].
 
-a.
+<sup>4</sup> L’IFSN est chargée de régler les modalités de l’annonce dans une directive.
 
-un diplôme de fin d’études techniques ou mathématiques et scientifiques
-d’une haute école ou d’une haute école spécialisée suisse ou étrangère équivalente;
+# Chapitre 9 Protection des données
 
-b.
+###### Art. 39
 
-les connaissances nécessaires à l’exercice de ses fonctions, touchant les techniques de conditionnement et d’entreposage, la radioprotection, la sûreté, le
-comportement de l’installation en exploitation et en cas de dérangement, ainsi
-que la connaissance nécessaire des prescriptions propres à l’installation et des
-prescriptions et recommandations suisses et internationales;
+<sup>1</sup>
 
-c.
+L’IFSN peut traiter des données personnelles relatives au personnel dont l’activité est importante pour la sécurité nucléaire, en particulier des données sensibles et des profils de la personnalité au sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des données[^52], dans la mesure où ces données sont nécessaires à l’accomplissement de ses tâches selon la présente ordonnance, afin d’examiner si:[^53]
 
-au minimum deux ans d’expérience de la conduite de personnel;
+- a. les exigences auxquelles doit satisfaire le personnel non soumis à l’agrément sont remplies;
+- b. les conditions d’agrément et de requalification du personnel soumis à l’agrément sont remplies;
 
-2 Il doit présenter les aptitudes personnelles et l’état de santé requis pour cette fonc-
+<sup>2</sup>
 
-tion (art. 23 et 24).
-3 La DSN décide au cas par cas de l’équivalence des diplômes étrangers de fin
+Elles traitent les données personnelles ci-après:
 
-d’études.
+- a. nationalité;
+- b. date de naissance;
+- c. adresse de domicile;
+- d. formation et formation continue;
+- e. expérience professionnelle;
+- f. appréciation des aptitudes personnelles;
+- g. état de santé;
+- h. résultats des examens d’agrément;
+- i. résultats des requalifications;
+- j. durée d’intervention dans les fonctions soumises à l’agrément.
 
-Section 4
-Autre personnel d’installations nucléaires autres que les
-centrales nucléaires
-Art. 21
+<sup>3</sup> Elles sont chargées de régler dans une directive les mesures de protection des données électroniques contre la mainmise par des tiers.
 
-Chargé de la sûreté
+<sup>4</sup> Les données personnelles sont conservées en lieu sûr durant dix ans à compter du jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat. A l’issue de ce délai, elles sont détruites dans la mesure où elles ne sont pas reprises par les Archives fédérales.
 
-1 Le chargé de la sûreté s’occupe de la technique, du personnel et de l’organisation
+# Chapitre 10 Dispositions pénale et transitoires
 
-liés à la sûreté de l’installation nucléaire. Il est l’interlocuteur de l’OFEN et de la
-police cantonale.
-2 L’art. 5 s’applique par analogie au chargé de la sûreté.
+###### Art. 40 Disposition pénale
 
-Art. 22
+Sera puni conformément à l’art. 93 de la loi du 21 mars 2003 sur l’énergie nucléaire celui qui, intentionnellement ou par négligence, contrevient à l’obligation d’agré-ment visée à l’art. 25.
 
-Autres catégories de personnel dirigeant et technique et
-scientifique
+###### Art. 41 Disposition transitoire
 
-1 Le personnel chargé notamment de la sécurité d’exploitation, des mouvements de
+Les exigences relatives à la formation préalable et à l’expérience ne s’appliquent pas aux personnes qui exerçaient déjà leur fonction avant l’entrée en vigueur de la présente ordonnance, selon l’ancien droit.
 
-matières nucléaires, de la maîtrise et de l’élimination des dérangements, de la maintenance des systèmes de surveillance et de protection, de la comptabilité des matières nucléaires, de la sûreté et de la planification de la radioprotection doit disposer
-d’un niveau de formation correspondant à ses tâches.
-2 Une formation spécifique à l’installation doit lui être dispensée en vue de l’accom-
+###### Art. 42 Entrée en vigueur
 
-plissement de ses tâches.
+## La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2006.
 
-13
-
-RS 732.11
-
-11
-
-732.143.1
-
-Energie
-
-Chapitre 4
-Evaluation des aptitudes personnelles et de l’état de santé
-Art. 23
-
-Aptitudes personnelles
-
-1 L’examen des aptitudes personnelles vise à vérifier la présence de certains traits de
-
-personnalité spécifiques à la fonction, requis pour une exploitation sûre des installations nucléaires, tels qu’un esprit critique, la diligence, un sens de l’équipe et des
-compétences de conduite de personnel.
-2 Un organisme désigné par le titulaire de l’autorisation réalise une expertise sur les
-
-aptitudes personnelles du candidat pour une fonction déterminée et la transmet au
-titulaire de l’autorisation. Celui-ci l’intègre dans ses documents au sens de l’art. 37.
-3 Le titulaire de l’autorisation prend sa décision concernant les aptitudes personnel-
-
-les du candidat sur la base de cette expertise et consigne le résultat dans les documents.
-4 Il évalue périodiquement les aptitudes personnelles et en consigne le résultat dans
-
-les documents.
-5 La DSN peut consulter lesdits documents.
-
-Art. 24
-
-Etat de santé
-
-1 L’examen de santé vise à vérifier que les exigences spécifiques à la fonction,
-
-requises pour une exploitation sûre des installations nucléaires, telles qu’une faculté
-de perception suffisante, la capacité de travailler en horaire continu et l’absence de
-dépendance envers des substances psychotropes, sont remplies.
-2 Un médecin–conseil de la CNA examine chaque année l’état de santé du personnel
-
-des installations nucléaires dans le cadre d’un examen préventif de médecine du
-travail. Il transmet le résultat de l’examen à la CNA.
-3 La CNA juge de l’état de santé du personnel et notifie par écrit le résultat de sa
-
-décision au titulaire de l’autorisation. Celui-ci intègre la notification dans ses documents au sens de l’art. 37.
-4 La DSN peut consulter lesdits documents.
-
-Chapitre 5
-
-Agrément du personnel d’exploitation
-
-Art. 25
-
-Obligation d’agrément
-
-1 Tout opérateur de réacteur, chef de quart et ingénieur de piquet travaillant dans une
-
-centrale nucléaire doit avoir obtenu l’agrément.
-2 Tout opérateur de réacteur, technicien de réacteur et physicien de réacteur travail-
-
-lant dans un réacteur de recherche doit avoir obtenu l’agrément.
-
-12
-
-Qualifications du personnel des installations nucléaires
-
-Art. 26
-
-732.143.1
-
-Attribution de l’agrément
-
-1 L’agrément est délivré par le titulaire de l’autorisation si le candidat:
-
-a.
-
-a réussi l’examen portant sur les connaissances de base en technique nucléaire (art. 27) ainsi que l’examen d’agrément correspondant (art. 28 et 29);
-
-b.
-
-satisfait aux conditions fixées aux art. 6, 7, 8, 15, 16 ou 17.
-
-2 Chaque agrément doit être approuvé par écrit par les autorités de surveillance
-
-visées à l’art. 6 OENu14.
-Art. 27
-
-Examen des connaissances de base en technique nucléaire
-
-1 Les connaissances de base en technique nucléaire visées aux art. 6, al. 2, let. b, 15,
-
-al. 2, let. b, 16, al. 2, let. b, et 17, al. 2, let. b, sont évaluées individuellement dans le
-cadre d’un examen.
-2 L’examen est conduit par un centre de formation désigné par le titulaire de l’auto-
-
-risation.
-3 Il
-
-appartient à une commission d’examen de décider si le candidat a réussi.
-L’examen n’est réputé réussi que si le représentant du centre de formation, celui du
-titulaire de l’autorisation et celui de la DSN donnent leur accord.
-
-4 La commission d’examen est composée au minimum d’un représentant du centre
-
-de formation, d’un représentant du titulaire de l’autorisation et d’un représentant de
-la DSN.
-5 Pour des fonctions soumises à l’agrément qui sont exercées dans un réacteur de
-
-recherche, la DSN peut libérer des candidats de l’examen de leurs connaissances de
-base en technique nucléaire si les intéressés sont en mesure d’établir autrement leurs
-compétences en la matière.
-6 La DSN est chargée de régler dans une directive les exigences auxquelles doivent
-
-satisfaire la procédure et la matière de l’examen.
-Art. 28
-
-Examen d’agrément dans les centrales nucléaires
-
-1 L’examen d’agrément pour la fonction d’opérateur de réacteur comprend:
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation.
-
-2 L’examen d’agrément pour la fonction de chef de quart comprend:
-
-14
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation.
-
-RS 732.11
-
-13
-
-732.143.1
-
-Energie
-
-3 L’examen d’agrément pour la fonction d’ingénieur de piquet comprend:
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation, dans le cadre d’un exercice
-d’urgence.
-
-4 Un examen réussi des connaissances de base en technique nucléaire (art. 27) est
-
-une condition préalable pour être admis à l’examen d’agrément pour la fonction
-d’opérateur de réacteur visé à l’al. 1.
-5 La DSN est chargée de régler dans une directive les exigences auxquelles doivent
-
-satisfaire la procédure et la matière de l’examen.
-Art. 29
-
-Examen d’agrément dans les réacteurs de recherche
-
-1 L’examen d’agrément pour la fonction d’opérateur de réacteur comprend:
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation.
-
-2 L’examen d’agrément pour la fonction de technicien de réacteur comprend:
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation.
-
-3 L’examen d’agrément pour la fonction de physicien de réacteur comprend:
-
-a.
-
-un examen théorique spécifique à l’installation;
-
-b.
-
-un examen pratique spécifique à l’installation;
-
-c.
-
-une intervention dans le cadre d’un exercice d’urgence.
-
-4 Un examen réussi des connaissances de base en technique nucléaire (art. 27) est
-
-une condition préalable pour être admis à l’examen d’agrément pour la fonction
-d’opérateur de réacteur visé à l’al. 1, à l’examen d’agrément pour la fonction de
-technicien de réacteur visé à l’al. 2 et à l’examen d’agrément pour la fonction de
-physicien de réacteur visé à l’al. 3.
-Art. 30
-
-Procédure et décision lors des examens d’agrément
-
-1 Les examens d’agrément sont conduits par le titulaire de l’autorisation.
-2 Il appartient à une commission d’examen de décider si le candidat a réussi. L’exa-
-
-men n’est réputé réussi que si les représentants, au sein de la commission d’examen,
-du titulaire de l’autorisation et des autorités de surveillance visées à l’art. 6 OENu15
-donnent leur accord.
-3 La commission d’examen se compose au minimum de trois représentants du titu-
-
-laire de l’autorisation et de trois représentants de la DSN. L’OFEN peut envoyer des
-représentants aux examens d’agrément pour la fonction d’ingénieur de piquet.
-
-15
-
-14
-
-RS 732.11
-
-Qualifications du personnel des installations nucléaires
-
-732.143.1
-
-4 Les autorités de surveillance visées à l’art. 6 OENu sont chargées de régler dans
-
-une directive les exigences auxquelles doivent satisfaire la procédure et la matière de
-l’examen.
-Art. 31
-
-Effet de l’agrément
-
-L’agrément autorise la personne à exercer la fonction concernée dans l’installation
-pour laquelle l’examen a été effectué. Les blocs largement identiques d’un site de
-construction sont considérés comme une installation.
-Art. 32
-
-Durée de validité de l’agrément
-
-Un agrément est valable à dater de l’attribution (art. 26) ou de la requalification
-réussie (art. 34), pour le reste de l’année en cours et durant les deux années qui
-suivent.
-Art. 33
-
-Retrait de l’agrément
-
-1 Le titulaire de l’autorisation révoque l’agrément:
-
-a.
-
-en cas de non respect, par négligence grave ou délibérément, des prescriptions en vigueur dans l’installation, lorsque cela met en danger la sécurité
-nucléaire ou la sûreté;
-
-b.
-
-en cas d’infraction entraînant une décision négative au sens de l’art. 4 de
-l’ordonnance du 9 juin 2006 sur les contrôles de sécurité relatifs aux personnes dans le domaine des installations nucléaires16;
-
-c.
-
-lorsque la personne ne présente plus l’état de santé requis;
-
-d.
-
-lorsque l’intervention au niveau de fonction concerné a duré moins de
-20 jours sur une année au sein de centrales nucléaires ou moins de 5 jours
-dans des réacteurs de recherche. Dans certains cas justifiés, la DSN peut
-considérer la participation à des projets proches de la pratique comme une
-intervention au niveau de fonction concerné.
-
-2 Si le titulaire de l’autorisation ne révoque pas l’agrément une situation visée à
-
-l’al. 1, les autorités de surveillance visées à l’art. 6 OENu17 déclarent l’agrément non
-valable.
-3 Le
-
-titulaire de l’autorisation peut par ailleurs révoquer l’agrément lorsque les
-rapports de confiance avec le collaborateur sont sérieusement détériorés.
-
-4 Le titulaire de l’autorisation peut délivrer à nouveau l’agrément, pour la durée de
-validité restante, lorsque la personne présente à nouveau l’état de santé requis selon
-l’art. 24. Pour ce faire, il doit avoir l’approbation de la DSN.
-5 Les autorités de surveillance sont chargées de régler dans une directive les exigen-
-
-ces auxquelles doit satisfaire la procédure.
-
-16
-17
-
-RS 732.143.3
-RS 732.11
-
-15
-
-732.143.1
-Art. 34
-
-Energie
-
-Requalification du personnel devant être agréé
-
-1 La requalification vise à vérifier si le titulaire d’un agrément remplit encore les
-
-conditions exigées pour l’exercice de ses fonctions et s’il a suivi l’évolution de
-l’installation et des prescriptions d’exploitation.
-2 La requalification du personnel devant être agréé incombe au titulaire de l’auto-
-
-risation. La DSN peut assister à la requalification.
-3 La requalification est réalisée pour le niveau de fonction pour lequel l’agrément a
-
-été délivré.
-4 La procédure de requalification pour les centrales nucléaires comprend:
-
-a.
-
-une évaluation pratique, sur le simulateur, des compétences spécifiques, du
-travail en équipe et de la communication;
-
-b.
-
-une évaluation théorique de la compréhension des scénarios exercés sur le
-simulateur ainsi que de la connaissance des modifications apportées à
-l’installation et aux prescriptions propres à la centrale;
-
-c.
-
-une évaluation simplifiée des aptitudes personnelles.
-
-5 La procédure de requalification pour les réacteurs de recherche comprend:
-
-a.
-
-une évaluation pratique des compétences spécifiques, du travail en équipe et
-de la communication;
-
-b.
-
-une évaluation théorique de la compréhension de l’installation ainsi que de
-la connaissance des modifications apportées à l’installation et aux prescriptions propres à la centrale;
-
-c.
-
-une évaluation simplifiée des aptitudes personnelles.
-
-6 Une requalification est réputée réussie si toutes les évaluations visées à l’al. 4 ou 5
-
-aboutissent à un résultat positif.
-7 Si certaines évaluations se terminent sur un résultat négatif, elles peuvent être
-
-réitérées une fois avant l’échéance de la durée de validité de l’agrément.
-8 Lorsque l’évaluation révèle une lacune grave, le titulaire de l’autorisation est tenu
-
-de révoquer l’agrément immédiatement.
-9 La requalification doit être consignée dans des documents que la DSN peut con-
-
-sulter sur demande.
-10 La DSN est chargée de régler dans une directive le détail des exigences auxquel-
-
-les doit satisfaire la procédure de requalification.
-
-Chapitre 6
-
-Cours de révision et formation continue
-
-Art. 35
-
-Contenu
-
-1 Le titulaire de l’autorisation veille durant toute la durée d’exploitation à garantir un
-
-niveau élevé de formation du personnel et à instaurer une conscience aiguë des
-questions de sécurité. Sont pris en compte pour cela, selon les tâches, les modifica16
-
-Qualifications du personnel des installations nucléaires
-
-732.143.1
-
-tions apportées à l’installation, l’expérience de plus en plus étendue recueillie dans
-l’exploitation de centrales nucléaires suisses et étrangères et dans des exercices
-d’urgence, les résultats des analyses de sécurité probabilistes (ASP) ainsi que les
-progrès de la science et de la technique.
-2 Les cours de révision et la formation continue du personnel des centrales nucléaires devant être agréé comprennent au minimum:
-
-a.
-
-des cours réguliers de révision des notions de base importantes;
-
-b.
-
-des cours réguliers de formation continue sur les modifications apportées à
-l’installation et aux prescriptions;
-
-c.
-
-des exercices réguliers sur le simulateur d’exercice, suffisamment intensifs
-pour que le personnel maîtrise tous les dérangements et toutes les situations
-d’exploitation pouvant influer sur la sécurité;
-
-d.
-
-l’encouragement des compétences sociales et de communication.
-
-3 Pour le personnel travaillant dans un réacteur de recherche et devant être agréé, ces
-
-formations comprennent au minimum:
-a.
-
-des cours réguliers de révision des notions de base importantes;
-
-b.
-
-des cours réguliers de formation continue sur les modifications apportées à
-l’installation et aux prescriptions;
-
-c.
-
-l’encouragement des compétences sociales et de communication.
-
-4 Pour les opérateurs d’installations et du personnel de maintenance, ces formations
-
-comprennent au minimum:
-a.
-
-des cours réguliers de révision des notions de base importantes;
-
-b.
-
-des cours réguliers de formation continue sur les modifications apportées à
-l’installation et aux prescriptions;
-
-c.
-
-l’encouragement des compétences sociales et de communication.
-
-5 Pour les autres catégories de personnel technique et scientifique, ces formations
-
-comprennent au minimum:
-a.
-
-le suivi actif de l’état de la science, de la technique et de la réglementation;
-
-b.
-
-des cours réguliers de révision des notions de base importantes;
-
-c.
-
-des cours réguliers de formation continue sur les modifications apportées à
-l’installation et aux prescriptions;
-
-d.
-
-l’encouragement des compétences sociales et de communication.
-
-6 Pour le personnel dirigeant, ces formations comprennent au minimum:
-
-a.
-
-le suivi actif de l’état de la science, de la technique et de la réglementation;
-
-b.
-
-des cours réguliers de formation continue sur les modifications apportées à
-l’installation et aux prescriptions;
-
-c.
-
-l’encouragement des compétences de conduite de personnel;
-
-d.
-
-l’encouragement des compétences sociales et de communication.
-17
-
-732.143.1
-
-Energie
-
-7 La DSN est chargée de régler dans une directive le détail des exigences auxquelles
-
-doivent satisfaire les cours de révision et la formation continue.
-Art. 36
-
-Contrôle de l’objectif d’enseignement
-
-Le titulaire de l’autorisation est tenu de contrôler que les objectifs de la formation,
-des cours de révision et des cours de formation continue devant être dispensés en
-matière de sécurité nucléaire sont atteints chez chaque personne concernée.
-
-Chapitre 7
-
-Documents
-
-Art. 37
-1 Le titulaire de l’autorisation doit établir des documents sur la qualification, la
-
-formation, les cours de révision, les cours de formation continue, le résultat de
-l’évaluation des aptitudes personnelles et de l’état de santé et l’agrément, et en
-assurer le suivi.
-2 Les documents doivent être conservés en lieu sûr pendant dix ans à compter du
-
-jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat.
-3 Les autorités de surveillance visées à l’art. 6 OENu18 sont chargées de régler dans
-
-une directive le détail des exigences auxquelles doivent satisfaire les documents et
-leur conservation.
-
-Chapitre 8
-
-Obligation d’annoncer
-
-Art. 38
-1 Le titulaire de l’autorisation a l’obligation d’annoncer à la DSN:
-
-18
-
-18
-
-a.
-
-la nomination du responsable de l’exploitation technique; la décision doit
-être annoncée au moins 30 jours avant la nomination, et le titulaire de l’autorisation est tenu d’apporter la preuve que les exigences des art. 2, 14, 19 ou
-20 sont remplies;
-
-b.
-
-la nomination des responsables d’unités organisationnelles subordonnés
-directement au responsable de l’exploitation technique; la décision doit être
-annoncée au moins 30 jours avant la nomination, et le titulaire de l’autorisation est tenu d’apporter la preuve que les exigences de l’art. 3 sont remplies;
-
-c.
-
-la nomination des responsables d’unités organisationnelles désignées par la
-DSN dans une directive;
-
-d.
-
-l’échéance ou la révocation par le titulaire de l’autorisation d’un agrément au
-sens des art. 32 et 33, dans un délai de 30 jours, avec indication des motifs.
-
-RS 732.11
-
-Qualifications du personnel des installations nucléaires
-
-732.143.1
-
-2 Le titulaire de l’autorisation a l’obligation d’annoncer à l’OFEN la nomination du
-chargé de la sûreté au moins 30 jours avant que celui-ci n’entre en fonction.
-3 Le titulaire de l’autorisation est tenu de déclarer immédiatement aux autorités de
-surveillance, en précisant l’auteur des faits, tout infraction qui a été commise par le
-personnel d’exploitation devant être agréé ou par un autre collaborateur et qui risque
-d’aboutir à une décision négative au sens de l’art. 4 de l’ordonnance du 9 juin 2006
-sur les contrôles de sécurité relatifs aux personnes dans les installations nucléaires19.
-4 Les autorités de surveillance visées à l’art. 6 OENu20 sont chargées de régler les
-modalités de l’annonce dans une directive.
-
-Chapitre 9
-
-Protection des données
-
-Art. 39
-1 Les autorités de surveillance visées à l’art. 6 OENu21 peuvent traiter des données
-personnelles relatives au personnel dont l’activité est importante pour la sécurité
-nucléaire, en particulier des données sensibles et des profils de la personnalité au
-sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des
-données22, dans la mesure où ces données sont nécessaires à l’accomplissement de
-leurs tâches selon la présente ordonnance, afin d’examiner si:
-
-a.
-
-les exigences auxquelles doit satisfaire le personnel non soumis à l’agrément
-sont remplies;
-
-b.
-
-les conditions d’agrément et de requalification du personnel soumis à l’agrément sont remplies;
-
-2 Elles traitent les données personnelles ci-après:
-
-19
-20
-21
-22
-
-a.
-
-nationalité;
-
-b.
-
-date de naissance;
-
-c.
-
-adresse de domicile;
-
-d.
-
-formation et formation continue;
-
-e.
-
-expérience professionnelle;
-
-f.
-
-appréciation des aptitudes personnelles;
-
-g.
-
-état de santé;
-
-h.
-
-résultats des examens d’agrément;
-
-i.
-
-résultats des requalifications;
-
-j.
-
-durée d’intervention dans les fonctions soumises à l’agrément.
-
-RS 732.143.3
-RS 732.11
-RS 732.11
-RS 235.1
-
-19
-
-732.143.1
-
-Energie
-
-3 Elles sont chargées de régler dans une directive les mesures de protection des
-
-données électroniques contre la mainmise par des tiers.
-4 Les données personnelles sont conservées en lieu sûr durant dix ans à compter du
-
-jour où l’intéressé quitte son poste, abandonne sa fonction ou termine son mandat. A
-l’issue de ce délai, elles sont détruites dans la mesure où elles ne sont pas reprises
-par les Archives fédérales.
-
-Chapitre 10 Dispositions pénale et transitoires
-Art. 40
-
-Disposition pénale
-
-Sera puni conformément à l’art. 93 de la loi du 21 mars 2003 sur l’énergie nucléaire
-celui qui, intentionnellement ou par négligence, contrevient à l’obligation d’agrément visée à l’art. 25.
-Art. 41
-
-Disposition transitoire
-
-Les exigences relatives à la formation préalable et à l’expérience ne s’appliquent pas
-aux personnes qui exerçaient déjà leur fonction avant l’entrée en vigueur de la
-présente ordonnance, selon l’ancien droit.
-Art. 42
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2006 .
-
-20
+[^1]: RS 732.1
+[^2]: RS 814.50
+[^3]: RS 732.11
+[^4]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^5]: RS 732.11
+[^6]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^7]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^8]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^9]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^10]: RS 412.10
+[^11]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^12]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^13]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^14]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^15]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^16]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^17]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^18]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^19]: RS 412.10
+[^20]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^21]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^22]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^23]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^24]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^25]: RS 732.11
+[^26]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^27]: RS 412.10
+[^28]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^29]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^30]: RS 412.10
+[^31]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^32]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^33]: RS 732.11
+[^34]: RS 732.11
+[^35]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^36]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^37]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^38]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^39]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^40]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^41]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^42]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^43]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^44]: RS 732.143.3
+[^45]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^46]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^47]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^48]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^49]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^50]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^51]: RS 732.143.3
+[^52]: RS 235.1
+[^53]: Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
