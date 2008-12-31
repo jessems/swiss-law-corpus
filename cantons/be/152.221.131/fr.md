@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/127211/fr"
+version: "2009-01-01"
+source: "https://www.lexfind.ch/tolv/127225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -17,12 +17,12 @@ sur l'organisation et les tâches de la Direction de la justice, des affaires co
 des affaires ecclésiastiques
 (Ordonnance d'organisation JCE, OO JCE)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration
-152.01 ] (loi d'organisation, LOCA),
+vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi
+d'organisation, LOCA) [RSB 152.01 ] ,
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 I. Tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-Article premier
+Art. 1
 Tâches
 
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques assume des tâches dans les domaines suiva
@@ -75,7 +75,7 @@ l
 
 assurance sociale (sans l'assurance-accidents ni l'assurance-chômage),
 
-m protection des données,
+m ... [Abrogée le 22. 10. 2008]
 n
 
 barreau et notariat,
@@ -88,7 +88,7 @@ p
 
 impôts sur les mutations et la constitution de gages.
 
-2 Elle est l'autorité compétente pour traiter les cas suivants prévus par le Code civil suisse [RS 210] (CCS):
+2 Elle est l'autorité compétente pour traiter les cas suivants prévus par le Code civil suisse (CCS) [RS 210]:
 
 a
 
@@ -178,6 +178,10 @@ b
 
 les offices des poursuites et des faillites.
 
+5 L’autorité cantonale de surveillance de la protection des données est rattachée administrativement à la Direction. [Introduit le 22
+
+2008]
+
 Art. 4
 Etablissements
 
@@ -232,7 +236,7 @@ la Commission cantonale de la protection de l’enfant (CPE), [Teneur du 9. 4. 2
 
 h
 
-la Commission consultative pour l’application de la loi sur les allocations pour enfants. [Introduite le 9. 4. 2008]
+la commission des allocations familiales. [Teneur du 17. 9. 2008]
 
 2 La Commission cantonale de la jeunesse a le droit de faire des propositions sur toutes les questions se rapportant à la politique
 
@@ -417,8 +421,8 @@ l'ordonnance du Conseil fédéral du 1er décembre 1999 sur le casier judiciaire
 avec une motivation à la Cour suprême. Le Service d'informatique effectue de son côté un contrôle des accès aux données de
 l'administration décentralisée de la justice et des tribunaux. [Teneur du 18. 10. 2000]
 Art. 12
-Office des affaires communales et de l'organisation du territoire (OACOT)
 
+Office des affaires communales et de l'organisation du territoire (OACOT)
 L'Office des affaires communales et de l'organisation du territoire
 a
 
@@ -538,7 +542,9 @@ instruit les recours à l'intention du Conseil-exécutif et de la Direction;
 
 b
 
-... [Abrogée le 22. 10. 2003]
+prépare en collaboration avec les services concernés les décisions de la Direction sur les prétentions contestées qui sont
+dirigées contre le canton et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de la
+loi du 16 septembre 2004 sur le personnel, LPers [RSB 153.01]); [Teneur du 29. 10. 2008]
 
 c
 
@@ -567,13 +573,10 @@ h
 
 ... [Abrogée le 18. 10. 2000]
 
-Art. 15
-2. Bureau pour la surveillance de la protection des données, Bureau de coordination des affaires législatives
-
-1 Le Bureau pour la surveillance de la protection des données et le Bureau de coordination des affaires législatives sont rattaché
-
-administrativement à l'Office juridique.
-2 Ils sont autonomes et accomplissent leurs tâches de manière indépendante.
+Art. 15 [Teneur du 22. 10. 2008]
+2. Bureau de coordination des affaires législatives [Teneur du 22. 10. 2008]
+1 Le Bureau de coordination des affaires législatives est rattaché administrativement à l'Office juridique.
+2 Il est autonome et accomplit ses tâches de manière indépendante.
 
 Art. 16
 Office des assurances sociales et de la surveillance des fondations (OASSF)
@@ -581,7 +584,7 @@ L'Office des assurances sociales et de la surveillance des fondations
 a
 
 est l'autorité de surveillance des institutions de prévoyance en vertu de l'article 62 de la loi fédérale du 25 juin 1982 sur la
-prévoyance professionnelle vieillesse, survivants et invalidité [RS 831.40] (LPP) et de l'article 89bis, 6e alinéa CCS [RS 210]
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40] et de l'article 89bis, 6e alinéa CCS [RS 210]
 
 b
 
@@ -596,9 +599,8 @@ l'assurance-maladie (LAMal) [RS 832.10] et la réduction des primes des caisses-
 
 d
 
-est l'autorité de surveillance des caisses d'allocations familiales en vertu de l'article 12 de la loi du 5 mars 1961 sur les
-allocations pour enfants aux personnes salariées (LAE) [RSB 832.71] et veille à ce que les employeurs respectent leur
-obligation d'affiliation au sens des articles 4 ss LAE; [Teneur du 17. 3. 1999]
+est l’autorité de surveillance des caisses de compensation pour allocations familiales au sens de l’article 19, alinéa 1 de la
+loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam) [RSB 832.71], [Teneur du 17. 9. 2008]
 
 e
 
@@ -643,7 +645,7 @@ cinq chefs d'office,
 
 e
 
-un délégué cantonal ou une déléguée cantonale à la protection des données,
+... [Abrogée le 22. 10. 2008]
 
 f
 
@@ -698,3 +700,11 @@ ROB 04–3 (II.); O réglant le placement d'enfants; en vigueur dès le 1. 3. 20
 ROB 05–58; en vigueur dès le 1. 8. 2005
 9.4.2008 O
 ROB 08–45; en vigueur dès le 1. 7. 2008
+17.9.2008 O
+ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
+22.10.2008 O
+ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
+29.10.2008 O
+
+ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction administratives; en vigu
+dès le 1. 1. 2009
