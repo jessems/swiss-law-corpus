@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus"
 lang: "de"
-version: "2006-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20060912/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20060912-de-pdf-a.pdf"
+version: "2009-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1983
 In Kraft getreten für die Schweiz am 20. August 1983
 
-(Stand am 31. Oktober 2006)
+(Stand am 5. Januar 2009)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 von der Erwägung geleitet, dass es das Ziel des Europarates ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
@@ -271,10 +271,11 @@ Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates üb
 
 Bekämpfung des Terrorismus
 
-Geltungsbereich des Übereinkommens am 12. September 20067
+Geltungsbereich am 5. Januar 20097
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
 Albanien
 Armenien
@@ -300,6 +301,8 @@ Luxemburg
 Malta*
 Mazedonien
 Moldau
+Monaco*
+Montenegro
 Niederlande*
 Norwegen
 Österreich
@@ -314,8 +317,6 @@ Serbien*
 Slowakeia
 Slowenien
 Spanien
-Tschechische Republika
-Türkei
 
 21. September
 23. März
@@ -341,6 +342,8 @@ Türkei
 19. März
 29. November
 23. September
+18. September
+6. Juni
 18. April
 10. Januar
 11. August
@@ -355,12 +358,10 @@ Türkei
 15. April
 29. November
 20. Mai
-15. April
-19. Mai
 
 7
 
-In-Kraft-Treten
+Inkrafttreten
 
 2000
 2004
@@ -386,6 +387,8 @@ In-Kraft-Treten
 1996
 2004
 1999
+2007
+2006 N
 1985
 1980
 1977
@@ -400,8 +403,6 @@ In-Kraft-Treten
 1992
 2000
 1980
-1992
-1981
 
 22. Dezember
 24. Juni
@@ -427,6 +428,8 @@ In-Kraft-Treten
 20. Juni
 1. März
 24. Dezember
+1. Januar
+6. Juni
 19. Juli
 11. April
 4. August
@@ -441,8 +444,6 @@ In-Kraft-Treten
 1. Januar
 1. März
 21. August
-1. Januar
-20. August
 
 2000
 2004
@@ -468,6 +469,8 @@ In-Kraft-Treten
 1996
 2004
 1999
+2008
+2006
 1985
 1980
 1978
@@ -482,11 +485,9 @@ In-Kraft-Treten
 1993
 2001
 1980
-1993
-1981
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -497,7 +498,10 @@ Auslieferung
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
+Tschechische Republika
+Türkei
 Ukraine
 Ungarn*
 Vereinigtes Königreich*
@@ -507,6 +511,8 @@ Insel Man
 Jersey
 Zypern*
 
+15. April
+19. Mai
 13. März
 6. Mai
 24. Juli
@@ -518,8 +524,10 @@ Zypern*
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+1992
+1981
 2002
 1997
 1978
@@ -529,6 +537,8 @@ In-Kraft-Treten
 1978
 1979
 
+1. Januar
+20. August
 14. Juni
 7. August
 25. Oktober
@@ -538,6 +548,8 @@ In-Kraft-Treten
 25. Oktober
 27. Mai
 
+1993
+1981
 2002
 1997
 1978
@@ -551,10 +563,10 @@ Vorbehalte und Erklärungen.
 
 ** Einwendungen.
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internet-Seite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 a Datum der Hinterlegung der Ratifikationsurkunde der Tschechischen und Slowakischen
 Föderativen Republik. Geltungsbereich des Übereinkommens am 1. Oktober 1990
 
