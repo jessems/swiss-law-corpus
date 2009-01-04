@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convention européenne du 27 janvier 1977 pour la répression du terrorisme"
 lang: "fr"
-version: "2006-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20060912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20060912-fr-pdf-a.pdf"
+version: "2009-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19821
 Instrument de ratification déposé par la Suisse le 19 mai 1983
 Entrée en vigueur pour la Suisse le 20 août 1983
 
-(Etat le 31 octobre 2006)
+(Etat le 5 janvier 2009)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -295,10 +295,12 @@ certifiée conforme à chacun des Etats signataires.
 
 Répression du terrorisme
 
-Champ d’application le 12 septembre 20066
+Champ d’application le 5 janvier 20096
 Etats parties
 
 Ratification
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne* **
@@ -328,18 +330,13 @@ Luxembourg
 Macédoine
 Malte*
 Moldova
+Monaco*
+Monténégro
 Norvège
 Pays-Bas*
 Pologne
 Portugal*
 République tchèquea
-Roumanie
-Royaume-Uni*
-Gibraltar
-Guernesey
-Ile de Man
-Jersey
-Russie*
 
 21 septembre
 3 mai
@@ -369,18 +366,13 @@ Russie*
 29 novembre
 19 mars
 23 septembre
+18 septembre
+6 juin
 10 janvier
 18 avril
 30 janvier
 14 décembre
 15 avril
-2 mai
-24 juillet
-21 novembre
-24 juillet
-24 juillet
-24 juillet
-4 novembre
 
 6
 
@@ -414,18 +406,13 @@ Entrée en vigueur
 2004
 1996
 1999
+2007
+2006 S
 1980
 1985
 1996
 1981
 1992
-1997
-1978
-1988
-1978
-1978
-1978
-2000
 
 22 décembre
 4 août
@@ -455,18 +442,13 @@ Entrée en vigueur
 1er mars
 20 juin
 24 décembre
+1er janvier
+6 juin
 11 avril
 19 juillet
 1er mai
 15 mars
 1er janvier
-3 août
-25 octobre
-21 novembre
-25 octobre
-25 octobre
-25 octobre
-5 février
 
 2000
 1978
@@ -496,21 +478,16 @@ Entrée en vigueur
 2004
 1996
 1999
+2008
+2006
 1980
 1985
 1996
 1982
 1993
-1997
-1978
-1988
-1978
-1978
-1978
-2001
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
@@ -521,7 +498,16 @@ Extradition
 Etats parties
 
 Ratification
+Déclaration de
+succession (S)
 
+Roumanie
+Royaume-Uni*
+Gibraltar
+Guernesey
+Ile de Man
+Jersey
+Russie*
 Saint-Marin*
 Serbie*
 Slovaquiea
@@ -531,6 +517,13 @@ Suisse
 Turquie
 Ukraine
 
+2 mai
+24 juillet
+21 novembre
+24 juillet
+24 juillet
+24 juillet
+4 novembre
 17 avril
 15 mai
 15 avril
@@ -549,6 +542,13 @@ a
 
 Entrée en vigueur
 
+1997
+1978
+1988
+1978
+1978
+1978
+2000
 2002
 2003
 1992
@@ -558,6 +558,13 @@ Entrée en vigueur
 1981
 2002
 
+3 août
+25 octobre
+21 novembre
+25 octobre
+25 octobre
+25 octobre
+5 février
 18 juillet
 16 août
 1er janvier
@@ -567,6 +574,13 @@ Entrée en vigueur
 20 août
 14 juin
 
+1997
+1978
+1988
+1978
+1978
+1978
+2001
 2002
 2003
 1993
@@ -576,12 +590,11 @@ Entrée en vigueur
 1981
 2002
 
-Réserves, déclarations
-Objections
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 Date du dépôt de l’instrument de ratification de la République fédérative tchèque et
 slovaque.

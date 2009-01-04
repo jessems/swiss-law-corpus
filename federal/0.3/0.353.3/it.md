@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo"
 lang: "it"
-version: "2006-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20060912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20060912-it-pdf-a.pdf"
+version: "2009-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20090105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20090105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19822
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983
 Entrata in vigore per la Svizzera il 20 agosto 1983
 
-(Stato 31 ottobre 2006)
+(Stato 5 gennaio 2009)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 tenendo conto che l’obiettivo del Consiglio d’Europa è quello di raggiungere una
@@ -281,10 +281,12 @@ d’Europa ne trasmetterà copia autenticata a ciascuno Stato firmatario.
 
 Repressione del terrorismo
 
-Campo d'applicazione il 12 settembre 20067
+Campo di applicazione il 5 gennaio 20097
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Albania
 Armenia
@@ -293,6 +295,7 @@ Azerbaigian*
 Belgio* **
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblicaa
 Cipro*
 Croazia*
 Danimarca*
@@ -312,6 +315,8 @@ Lussemburgo
 Macedonia
 Malta*
 Moldova
+Monaco*
+Montenegro
 Norvegia
 Paesi Bassi*
 Polonia
@@ -321,12 +326,7 @@ Gibilterra
 Guernesey
 Isola di Man
 Jersey
-Repubblica Cecaa
 Romania
-Russia*
-San Marino*
-Serbia*
-Slovacchiaa
 
 21 settembre
 23 marzo
@@ -335,6 +335,7 @@ Slovacchiaa
 31 ottobre
 3 ottobre
 17 febbraio
+15 aprile
 26 febbraio
 15 gennaio
 27 giugno
@@ -354,6 +355,8 @@ Slovacchiaa
 29 novembre
 19 marzo
 23 settembre
+18 settembre
+6 giugno
 10 gennaio
 18 aprile
 30 gennaio
@@ -363,12 +366,7 @@ Slovacchiaa
 24 luglio
 24 luglio
 24 luglio
-15 aprile
 2 maggio
-4 novembre
-17 aprile
-15 maggio
-15 aprile
 
 7
 
@@ -381,6 +379,7 @@ Entrata in vigore
 1985
 2003
 1998
+1992
 1979
 2003
 1978
@@ -400,6 +399,8 @@ Entrata in vigore
 2004
 1996
 1999
+2007
+2006 S
 1980
 1985
 1996
@@ -409,12 +410,7 @@ Entrata in vigore
 1978
 1978
 1978
-1992
 1997
-2000
-2002
-2003
-1992
 
 22 dicembre
 24 giugno
@@ -423,6 +419,7 @@ Entrata in vigore
 1° febbraio
 4 gennaio
 18 maggio
+1° gennaio
 27 maggio
 16 aprile
 28 settembre
@@ -442,6 +439,8 @@ Entrata in vigore
 1° marzo
 20 giugno
 24 dicembre
+1° gennaio
+6 giugno
 11 aprile
 19 luglio
 1° maggio
@@ -451,12 +450,7 @@ Entrata in vigore
 25 ottobre
 25 ottobre
 25 ottobre
-1° gennaio
 3 agosto
-5 febbraio
-18 luglio
-16 agosto
-1° gennaio
 
 2000
 2004
@@ -465,6 +459,7 @@ Entrata in vigore
 1986
 2004
 1998
+1993
 1979
 2003
 1978
@@ -484,6 +479,8 @@ Entrata in vigore
 2004
 1996
 1999
+2008
+2006
 1980
 1985
 1996
@@ -493,15 +490,10 @@ Entrata in vigore
 1978
 1978
 1978
-1993
 1997
-2001
-2002
-2003
-1993
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -512,7 +504,13 @@ Estradizione
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Russia*
+San Marino*
+Serbia*
+Slovacchiaa
 Slovenia
 Spagna
 Svezia*
@@ -521,6 +519,10 @@ Turchia
 Ucraina
 Ungheria*
 
+4 novembre
+17 aprile
+15 maggio
+15 aprile
 29 novembre
 20 maggio
 15 settembre
@@ -535,6 +537,10 @@ Ungheria*
 Entrata in vigore
 
 2000
+2002
+2003
+1992
+2000
 1980
 1977
 1983
@@ -542,6 +548,10 @@ Entrata in vigore
 2002
 1997
 
+5 febbraio
+18 luglio
+16 agosto
+1° gennaio
 1° marzo
 21 agosto
 4 agosto
@@ -550,6 +560,10 @@ Entrata in vigore
 14 giugno
 7 agosto
 
+2001
+2002
+2003
+1993
 2001
 1980
 1978
