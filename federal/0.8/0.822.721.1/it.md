@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convenzione n. 111 del 25 giugno 1958 concernente la discriminazione nell'impiego e nella professione (con raccomandazione)"
 lang: "it"
-version: "2005-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20050314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20050314-it-pdf-a.pdf"
+version: "2009-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 15 giugno 19612
 Strumento di ratifica depositato dalla Svizzera il 13 luglio 1961
 Entrata in vigore per la Svizzera il 13 luglio 1962
 
-(Stato 26 aprile 2005)
+(Stato 9 gennaio 2009)
 
 La Conferenza generale dell’organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -54,7 +54,8 @@ gli organi rappresentativi dei padroni e dei lavoratori o altri organi idonei.
 
 RU 1961 840; FF 1960 I 29 ediz. franc. 1960 I 29 ediz. ted.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1961 839
 
@@ -116,7 +117,7 @@ competente, stabilita giusta la prassi nazionale.
 
 2
 
-Discriminazione nell’impiego e nella professione - Convenzione
+Discriminazione nell’impiego e nella professione. Conv.
 
 0.822.721.1
 
@@ -205,7 +206,7 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 RS 0.120
 
-Discriminazione nell’impiego e nella professione - Convenzione
+Discriminazione nell’impiego e nella professione. Conv.
 
 0.822.721.1
 
@@ -302,7 +303,7 @@ gli organi di padroni e di lavoratori non dovrebbero praticare né tollerare
 discriminazione alcuna per quanto concerne l’ammissione dei membri, il
 mantenimento della qualità di membro e la partecipazione agli affari sindacali.
 
-Discriminazione nell’impiego e nella professione - Convenzione
+Discriminazione nell’impiego e nella professione. Conv.
 
 0.822.721.1
 
@@ -382,18 +383,16 @@ incaricate della lotta contro la discriminazione in altri settori, nell’intent
 
 8
 
-Discriminazione nell’impiego e nella professione - Convenzione
-
 0.822.721.1
 
-Campo d'applicazione il 14 marzo 2005
+Discriminazione nell’impiego e nella professione. Conv.
+
+Campo d’applicazione il 9 gennaio 20095
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Afghanistan
 Albania
@@ -415,7 +414,7 @@ Belgio
 Belize
 Benin
 Bolivia
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
@@ -425,6 +424,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
@@ -433,8 +433,6 @@ Cipro
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea del Sud
 
 1° ottobre
 27 febbraio
@@ -466,8 +464,19 @@ Corea del Sud
 13 maggio
 26 novembre
 3 aprile
+1° gennaio
 29 marzo
 20 settembre
+12 gennaio
+20 dicembre
+2 febbraio
+4 marzo
+17 marzo
+26 novembre
+
+5
+
+Entrata in vigore
 
 1969
 1997
@@ -499,8 +508,15 @@ Corea del Sud
 1988
 1964
 1979 S
+1993 S
 1966
 1971
+2006
+1999
+1968
+1969
+2004
+1999
 
 1° ottobre
 27 febbraio
@@ -532,8 +548,15 @@ Corea del Sud
 13 maggio
 26 novembre
 3 aprile
+1° gennaio
 29 marzo
 20 settembre
+12 gennaio
+20 dicembre
+2 febbraio
+4 marzo
+17 marzo
+26 novembre
 
 1970
 1998
@@ -565,40 +588,18 @@ Corea del Sud
 1989
 1965
 1979
+1993
 1967
 1972
-
-20 dicembre
-2 febbraio
-4 marzo
-17 marzo
-26 novembre
-20 giugno
-4 dicembre
-
-1999
-1968
-1969
-2004
-1999
-2001
-1998
-
-20 dicembre
-2 febbraio
-4 marzo
-17 marzo
-26 novembre
-20 giugno
-4 dicembre
-
+2007
 1999
 1969
 1970
 2005
 2000
-2002
-1999
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -612,17 +613,21 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
+Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Eritrea
+Estonia
 Etiopia
 Figi
 Filippine
@@ -649,23 +654,25 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
 
+20 giugno
+4 dicembre
 1° marzo
 5 maggio
 8 ottobre
 26 agosto
 22 giugno
 28 febbraio
+13 luglio
 10 luglio
 10 maggio
 15 giugno
 28 giugno
 22 febbraio
+17 agosto
 11 giugno
 17 aprile
 17 novembre
@@ -679,17 +686,21 @@ Honduras
 9 maggio
 9 maggio
 
+2001
+1998
 1962
 1961
 1991 S
 1965
 1960
 1983
+1964
 1962
 1960
 1995
 2001
 2000
+2005
 1966
 2002
 1960
@@ -703,17 +714,21 @@ Honduras
 1986
 1986
 
+20 giugno
+4 dicembre
 1° marzo
 5 maggio
 8 ottobre
 26 agosto
 22 giugno
 28 febbraio
+13 luglio
 10 luglio
 10 maggio
 15 giugno
 28 giugno
 22 febbraio
+17 agosto
 11 giugno
 17 aprile
 17 novembre
@@ -727,17 +742,21 @@ Honduras
 9 maggio
 9 maggio
 
+2002
+1999
 1963
 1962
 1991
 1966
 1961
 1984
+1965
 1963
 1961
 1996
 2002
 2001
+2006
 1967
 2003
 1961
@@ -767,8 +786,6 @@ Honduras
 13 agosto
 21 febbraio
 13 giugno
-9 novembre
-20 giugno
 
 1990
 1961
@@ -786,8 +803,6 @@ Honduras
 2001
 1977 S
 1975
-1976
-1960
 
 13 marzo
 29 maggio
@@ -805,8 +820,6 @@ Honduras
 13 agosto
 21 febbraio
 13 giugno
-9 novembre
-20 giugno
 
 1990
 1962
@@ -824,14 +837,14 @@ Honduras
 2002
 1977
 1976
-1977
-1961
 
 10
 
 Entrata in vigore
 
-Discriminazione nell’impiego e nella professione - Convenzione
+0.822.721.1
+
+Discriminazione nell’impiego e nella professione. Conv.
 
 Stati partecipanti
 
@@ -839,6 +852,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Haiti
+Honduras
 India
 Indonesia
 Iran
@@ -847,10 +862,11 @@ Irlanda
 Islanda
 Israele
 Italia
-Kazakistan
+Kazakstan
 Kenya
 Kirghizistan
 Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
@@ -869,6 +885,7 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nepal
@@ -879,9 +896,9 @@ Norvegia
 Nuova Zelanda
 Tokelau
 Paesi Bassi
-Pakistan
-Panama
 
+9 novembre
+20 giugno
 3 giugno
 7 giugno
 30 giugno
@@ -894,6 +911,7 @@ Panama
 7 maggio
 31 marzo
 1° dicembre
+13 giugno
 27 gennaio
 27 gennaio
 1° giugno
@@ -912,6 +930,7 @@ Panama
 11 settembre
 12 agosto
 3 giugno
+3 giugno
 6 giugno
 13 novembre
 19 settembre
@@ -922,13 +941,11 @@ Panama
 3 giugno
 3 giugno
 15 marzo
-24 gennaio
-16 maggio
-
-0.822.721.1
 
 Entrata in vigore
 
+1976
+1960
 1960
 1999
 1964
@@ -941,6 +958,7 @@ Entrata in vigore
 2001
 1992 S
 1966
+2008
 1998
 1992
 1977
@@ -959,6 +977,7 @@ Entrata in vigore
 1961
 1996
 1969
+2006 S
 1977
 2001
 1974
@@ -969,9 +988,9 @@ Entrata in vigore
 1983
 1983
 1973
-1961
-1966
 
+9 novembre
+20 giugno
 3 giugno
 7 giugno
 30 giugno
@@ -984,6 +1003,7 @@ Entrata in vigore
 7 maggio
 31 marzo
 1° dicembre
+13 giugno
 27 gennaio
 27 gennaio
 1° giugno
@@ -1002,6 +1022,7 @@ Entrata in vigore
 11 settembre
 12 agosto
 3 giugno
+3 giugno
 6 giugno
 13 novembre
 19 settembre
@@ -1012,9 +1033,9 @@ Entrata in vigore
 3 giugno
 3 giugno
 15 marzo
-24 gennaio
-16 maggio
 
+1977
+1961
 1961
 2000
 1965
@@ -1027,6 +1048,7 @@ Entrata in vigore
 2002
 1992
 1967
+2009
 1999
 1993
 1978
@@ -1045,6 +1067,7 @@ Entrata in vigore
 1962
 1997
 1970
+2006
 1978
 2002
 1975
@@ -1055,9 +1078,6 @@ Entrata in vigore
 1984
 1984
 1974
-1962
-1966
-
 11
 
 0.822.721.1
@@ -1070,6 +1090,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Pakistan
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -1078,19 +1100,18 @@ Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
+Samoa
 San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria
 Slovacchia
@@ -1111,8 +1132,11 @@ Tunisia
 Turchia
 Turkmenistan
 Ucraina
+Uganda
 Ungheria
 
+24 gennaio
+16 maggio
 2 giugno
 10 luglio
 10 agosto
@@ -1121,14 +1145,13 @@ Ungheria
 18 agosto
 8 giugno
 9 giugno
-1° gennaio
-13 luglio
 6 giugno
 2 febbraio
 4 maggio
 25 agosto
 18 agosto
 9 novembre
+30 giugno
 19 dicembre
 1° giugno
 23 novembre
@@ -1154,12 +1177,15 @@ Ungheria
 19 luglio
 15 maggio
 4 agosto
+2 giugno
 20 giugno
 
 12
 
 Entrata in vigore
 
+1961
+1966
 2000
 1967
 1970
@@ -1168,14 +1194,13 @@ Entrata in vigore
 1976
 1999
 1964
-1993 S
-1964
 1973
 1981
 1961
 2000
 1983
 2001
+2008
 1986
 1982 S
 1999
@@ -1201,8 +1226,11 @@ Entrata in vigore
 1967
 1997
 1961
+2005
 1961
 
+24 gennaio
+16 maggio
 2 giugno
 10 luglio
 10 agosto
@@ -1211,14 +1239,13 @@ Entrata in vigore
 18 agosto
 8 giugno
 9 giugno
-1° gennaio
-13 luglio
 6 giugno
 2 febbraio
 4 maggio
 25 agosto
 18 agosto
 9 novembre
+30 giugno
 19 dicembre
 1° giugno
 23 novembre
@@ -1244,8 +1271,11 @@ Entrata in vigore
 19 luglio
 15 maggio
 4 agosto
+2 giugno
 20 giugno
 
+1962
+1966
 2001
 1968
 1971
@@ -1254,14 +1284,13 @@ Entrata in vigore
 1977
 2000
 1965
-1993
-1965
 1974
 1982
 1962
 2001
 1984
 2002
+2009
 1987
 1982
 2000
@@ -1287,9 +1316,12 @@ Entrata in vigore
 1968
 1998
 1962
+2006
 1962
 
-Discriminazione nell’impiego e nella professione - Convenzione
+0.822.721.1
+
+Discriminazione nell’impiego e nella professione. Conv.
 
 Stati partecipanti
 
@@ -1299,14 +1331,16 @@ successione (S)
 
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
-Yemen
+Yemen (Sana’a)
 Zambia
 Zimbabwe
 
 16 novembre
 13 luglio
+28 luglio
 3 giugno
 7 ottobre
 22 agosto
@@ -1316,12 +1350,11 @@ Zimbabwe
 a
 b
 
-0.822.721.1
-
 Entrata in vigore
 
 1989
 1992 S
+2006
 1971
 1997
 1969
@@ -1330,6 +1363,7 @@ Entrata in vigore
 
 16 novembre
 13 luglio
+28 luglio
 3 giugno
 7 ottobre
 22 agosto
@@ -1338,6 +1372,7 @@ Entrata in vigore
 
 1990
 1992
+2007
 1972
 1998
 1970
