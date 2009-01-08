@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung)"
 lang: "de"
-version: "2005-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20050314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20050314-de-pdf-a.pdf"
+version: "2009-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Juni 19612
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1961
 In Kraft getreten für die Schweiz am 13. Juli 1962
 
-(Stand am 26. April 2005)
+(Stand am 9. Januar 2009)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -100,7 +100,8 @@ alle gesetzlichen Bestimmungen aufzuheben und alle Verwaltungsvorschriften oder 
 
 d.
 
-diese Politik in bezug auf die Beschäftigungen zu befolgen, die der unmittelbaren Aufsicht einer staatlichen Behörde unterstehen;
+diese Politik in bezug auf die Beschäftigungen zu befolgen, die der
+unmittelbaren Aufsicht einer staatlichen Behörde unterstehen;
 
 e.
 
@@ -233,10 +234,12 @@ I. Begriffsbestimmungen
 a. jede Unterscheidung, Ausschliessung oder Bevorzugung, die auf Grund
 der Rasse, der Hautfarbe, des Geschlechts, des Glaubensbekenntnisses,
 der politischen Meinung, der nationalen Abstammung oder der sozialen
-Herkunft vorgenommen wird und die dazu führt, die Gleichheit der Gelegenheiten oder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen;
-b. jede andere Unterscheidung, Ausschliessung oder Bevorzugung, die dazuführt, die Gleichheit der Gelegenheiten öder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen und die von
-dem betreffenden Mitglied nach Anhörung der massgebenden Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, und anderer
-geeigneter Stellen bestimmt wird.
+Herkunft vorgenommen wird und die dazu führt, die Gleichheit der
+Gelegenheiten oder der Behandlung in Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen;
+b. jede andere Unterscheidung, Ausschliessung oder Bevorzugung, die
+dazuführt, die Gleichheit der Gelegenheiten öder der Behandlung in
+Beschäftigung oder Beruf aufzuheben oder zu beeinträchtigen und die
+von dem betreffenden Mitglied nach Anhörung der massgebenden Arbeitgeber- und Arbeitnehmerverbände, soweit solche bestehen, und anderer geeigneter Stellen bestimmt wird.
 
 5
 
@@ -275,8 +278,8 @@ iii) das berufliche Fortkommen, entsprechend dem Charakter, der Erfahrung, den F
 iv) die Sicherheit des Arbeitsplatzes;
 v) das Entgelt für gleichwertige Arbeit;
 vi) die Arbeitsbedingungen unter Einschluss von Arbeitszeit, Ruhezeiten,
-bezahltem Jahresurlaub, Massnahmen auf dem Gebiet der Unfallverhütung, der Arbeitshygiene und der Sozialen Sicherheit sowie von
-Sozialeinrichtungen und -leistungen im Zusammenhang mit der Beschäftigung;
+bezahltem Jahresurlaub, Massnahmen auf dem Gebiet der Unfallverhütung, der Arbeitshygiene und der Sozialen Sicherheit sowie von Sozialeinrichtungen und -leistungen im Zusammenhang mit der
+Beschäftigung;
 
 c.
 
@@ -392,7 +395,7 @@ zu diesem Zwecke getroffenen Massnahmen zu koordinieren.
 
 Diskriminierung in Beschäftigung und Beruf
 
-Geltungsbereich am 14. März 2005
+Geltungsbereich am 9. Januar 20095
 Vertragsstaaten
 
 Ratifikation
@@ -439,9 +442,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Eritrea
-Fidschi
-Finnland
 
 1. Oktober
 1969
@@ -496,6 +496,27 @@ Finnland
 25. Juni
 1993
 20. September 1971
+12. Januar
+2006
+20. Dezember 1999
+1. März
+1962
+5. Mai
+1961
+22. Juni
+1960
+15. Juni
+1961
+28. Februar
+1983
+13. Juli
+1964
+28. Februar
+2005
+10. Juli
+1962
+15. Juni
+1995
 
 1. Oktober
 1970
@@ -550,33 +571,8 @@ Finnland
 25. Juni
 1994
 20. September 1972
-
-20. Dezember 1999
-1. März
-1962
-5. Mai
-1961
-22. Juni
-1960
-15. Juni
-1961
-28. Februar
-1983
-13. Juli
-1964
-28. Februar
-2005
-10. Juli
-1962
-15. Juni
-1995
-22. Februar
-2000
-17. April
-2002
-23. April
-1970
-
+12. Januar
+2007
 20. Dezember 1999
 1. März
 1963
@@ -596,12 +592,12 @@ Finnland
 1963
 15. Juni
 1996
-22. Februar
-2001
-17. April
-2003
-23. April
-1971
+
+5
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
 9
 
 0.822.721.1
@@ -613,6 +609,10 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerkl. (N)
 
+Eritrea
+Estland
+Fidschi
+Finnland
 Frankreich
 Französisch Guyana
 Französisch Polynesien
@@ -653,11 +653,11 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+22. Februar
+17. August
+17. April
+23. April
 28. Mai
 9. Mai
 9. Mai
@@ -666,6 +666,10 @@ Kongo (Brazzaville)
 
 Inkrafttreten
 
+2000
+2005
+2002
+1970
 1981
 1986
 1986
@@ -737,18 +741,19 @@ Inkrafttreten
 1976
 7. Mai
 2001
-31. März
-1992 N
-4. März
-1969
-17. März
-2004
-26. November 1999
 
+22. Februar
+17. August
+17. April
+23. April
 28. Mai
 9. Mai
 9. Mai
 
+2001
+2006
+2003
+1971
 1982
 1986
 1986
@@ -820,13 +825,6 @@ Inkrafttreten
 1977
 7. Mai
 2002
-31. März
-1992
-4. März
-1970
-17. März
-2005
-26. November 2000
 
 0.822.721.1
 
@@ -839,11 +837,16 @@ Nachfolgeerkl. (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Laos
 Lesotho
 Lettland
 Libanon
@@ -862,6 +865,7 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nepal
@@ -877,13 +881,14 @@ Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
 
+31. März
+1992 N
+4. März
+1969
+17. März
+2004
+26. November 1999
 20. Juni
 2001
 4. Dezember 1998
@@ -892,6 +897,8 @@ Russland
 26. August
 1965
 1. Dezember 1966
+13. Juni
+2008
 27. Januar
 1998
 27. Januar
@@ -923,6 +930,8 @@ Russland
 1996
 3. Juni
 1969
+3. Juni
+2006 N
 6. Juni
 1977
 13. November 2001
@@ -950,17 +959,14 @@ Russland
 2000
 10. Juli
 1967
-10. August
-1970
-17. November 1960
-30. Mai
-1961
-19. November 1959
-6. Juni
-1973
-4. Mai
-1961
 
+31. März
+1992
+4. März
+1970
+17. März
+2005
+26. November 2000
 20. Juni
 2002
 4. Dezember 1999
@@ -969,6 +975,8 @@ Russland
 26. August
 1966
 1. Dezember 1967
+13. Juni
+2009
 27. Januar
 1999
 27. Januar
@@ -1000,6 +1008,8 @@ Russland
 1997
 3. Juni
 1970
+3. Juni
+2006
 6. Juni
 1978
 13. November 2002
@@ -1027,16 +1037,6 @@ Russland
 2001
 10. Juli
 1968
-10. August
-1971
-17. November 1961
-30. Mai
-1962
-19. November 1960
-6. Juni
-1974
-4. Mai
-1962
 11
 
 0.822.721.1
@@ -1050,15 +1050,22 @@ Nachfolgeerkl. (N)
 
 Inkrafttreten
 
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
 Ruanda
 Sambia
+Samoa
 San Marino
 Sao Tomé und Principe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1083,19 +1090,27 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Uganda
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vietnam
 
+10. August
+1970
+17. November 1960
+30. Mai
+1961
+19. November 1959
+6. Juni
+1973
+4. Mai
+1961
 2. Februar
 1981
 23. Oktober
 1979
+30. Juni
+2008
 19. Dezember 1986
 1. Juni
 1982 N
@@ -1146,26 +1161,30 @@ Vietnam
 1967
 15. Mai
 1997
+2. Juni
+2005
 4. August
 1961
 20. Juni
 1961
 16. November 1989
-13. Juli
-1992 N
-3. Juni
-1971
-28. Juni
-2001
-8. Juni
-1999
-7. Oktober
-1997
 
+10. August
+1971
+17. November 1961
+30. Mai
+1962
+19. November 1960
+6. Juni
+1974
+4. Mai
+1962
 2. Februar
 1982
 23. Oktober
 1980
+30. Juni
+2009
 19. Dezember 1987
 1. Juni
 1982
@@ -1217,33 +1236,15 @@ Vietnam
 1968
 15. Mai
 1998
+2. Juni
+2006
 4. August
 1962
 20. Juni
 1962
 16. November 1990
-13. Juli
-1992
-3. Juni
-1972
-28. Juni
-2002
-8. Juni
-2000
-7. Oktober
-1998
-
-Zentralafrikanische Republik
-
-9. Juni
-
-9. Juni
 
 12
-
-1964
-
-1965
 
 0.822.721.1
 
@@ -1254,8 +1255,22 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerkl. (N)
 
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
 Zypern
 
+13. Juli
+28. Juli
+3. Juni
+28. Juni
+8. Juni
+7. Oktober
+9. Juni
 2. Februar
 
 a
@@ -1263,10 +1278,31 @@ b
 
 Inkrafttreten
 
+1992 N
+2006
+1971
+2001
+1999
+1997
+1964
 1968
 
+13. Juli
+28. Juli
+3. Juni
+28. Juni
+8. Juni
+7. Oktober
+9. Juni
 2. Februar
 
+1992
+2007
+1972
+2002
+2000
+1998
+1965
 1969
 
 Ohne Änderung anwendbar.
