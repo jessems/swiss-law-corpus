@@ -4,8 +4,8 @@ sr: "0.822.721.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/810_824_840"
 title: "Convention n<sup>o</sup> 111 du 25 juin 1958 concernant la discrimination en matière d'emploi et de profession (avec recommandation)"
 lang: "fr"
-version: "2005-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20050314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20050314-fr-pdf-a.pdf"
+version: "2009-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/810_824_840/20090109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-810_824_840-20090109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 15 juin 19611
 Instrument de ratification déposé par la Suisse le 13 juillet 1961
 Entrée en vigueur pour la Suisse le 13 juillet 1962
 
-(Etat le 26 avril 2005)
+(Etat le 9 janvier 2009)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -388,14 +388,12 @@ d’assurer la coordination de toutes les mesures prises à cet effet.
 
 Discrimination en matière d’emploi et de profession
 
-Champ d’application le 14 mars 2005
+Champ d’application le 9 janvier 20094
 Etats parties
 
 Ratification
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -436,9 +434,6 @@ Chypre
 Colombie
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
 
 1er octobre
 5 mars
@@ -473,6 +468,16 @@ Costa Rica
 26 novembre
 3 avril
 20 septembre
+12 janvier
+20 décembre
+2 février
+4 mars
+17 mars
+26 novembre
+
+4
+
+Entrée en vigueur
 
 1969
 1997
@@ -507,6 +512,12 @@ Costa Rica
 1964
 1979 S
 1971
+2006
+1999
+1968
+1969
+2004
+1999
 
 1er octobre
 5 mars
@@ -541,6 +552,12 @@ Costa Rica
 26 novembre
 3 avril
 20 septembre
+12 janvier
+20 décembre
+2 février
+4 mars
+17 mars
+26 novembre
 
 1970
 1998
@@ -575,42 +592,16 @@ Costa Rica
 1965
 1979
 1972
-
-20 décembre
-2 février
-4 mars
-17 mars
-26 novembre
-20 juin
-4 décembre
-1er mars
-
-1999
-1968
-1969
-2004
-1999
-2001
-1998
-1962
-
-20 décembre
-2 février
-4 mars
-17 mars
-26 novembre
-20 juin
-4 décembre
-1er mars
-
+2007
 1999
 1969
 1970
 2005
 2000
-2002
-1999
-1963
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 9
 
 0.822.721.1
@@ -623,6 +614,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
@@ -635,6 +629,7 @@ Emirats arabes unis
 Equateur
 Erythrée
 Espagne
+Estonie
 Ethiopie
 Fidji
 Finlande
@@ -663,11 +658,10 @@ Haïti
 Honduras
 Hongrie
 Inde
-Indonésie
-Iran
-Iraq
-Irlande
 
+20 juin
+4 décembre
+1er mars
 5 mai
 8 octobre
 26 août
@@ -680,6 +674,7 @@ Irlande
 10 juillet
 22 février
 6 novembre
+17 août
 11 juin
 17 avril
 23 avril
@@ -696,6 +691,9 @@ Irlande
 
 Entrée en vigueur
 
+2001
+1998
+1962
 1961
 1991 S
 1965
@@ -708,6 +706,7 @@ Entrée en vigueur
 1962
 2000
 1967
+2005
 1966
 2002
 1970
@@ -749,15 +748,10 @@ Entrée en vigueur
 1961
 3 juin
 1960
-7 juin
-1999
-30 juin
-1964
-15 juin
-1959
-22 avril
-1999
 
+20 juin
+4 décembre
+1er mars
 5 mai
 8 octobre
 26 août
@@ -770,6 +764,7 @@ Entrée en vigueur
 10 juillet
 22 février
 6 novembre
+17 août
 11 juin
 17 avril
 23 avril
@@ -782,6 +777,9 @@ Entrée en vigueur
 9 mai
 9 mai
 
+2002
+1999
+1963
 1962
 1991
 1966
@@ -794,6 +792,7 @@ Entrée en vigueur
 1963
 2001
 1968
+2006
 1967
 2003
 1971
@@ -835,14 +834,6 @@ Entrée en vigueur
 1962
 3 juin
 1961
-7 juin
-2000
-30 juin
-1965
-15 juin
-1960
-22 avril
-2000
 
 Discrimination en matière d’emploi et de profession
 
@@ -856,6 +847,10 @@ succession (S)
 
 Entrée en vigueur
 
+Indonésie
+Iran
+Iraq
+Irlande
 Islande
 Israël
 Italie
@@ -865,6 +860,7 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
+Laos
 Lesotho
 Lettonie
 Liban
@@ -883,6 +879,7 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -890,17 +887,19 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
+Nouvelle-Zélande*
 Tokelau
+Ouganda
 Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
 
+7 juin
+1999
+30 juin
+1964
+15 juin
+1959
+22 avril
+1999
 29 juillet
 1963
 12 janvier
@@ -917,6 +916,8 @@ Philippines
 31 mars
 1992 S
 1er décembre 1966
+13 juin
+2008
 27 janvier
 1998
 27 janvier
@@ -948,6 +949,8 @@ Philippines
 1996
 3 juin
 1969
+3 juin
+2006 S
 6 juin
 1977
 13 novembre 2001
@@ -963,22 +966,19 @@ Philippines
 1983
 3 juin
 1983
+2 juin
+2005
 13 juillet
 1992 S
-24 janvier
-1961
-16 mai
-1966
-2 juin
-2000
-10 juillet
-1967
-15 mars
-1973
-10 août
-1970
-17 novembre 1960
 
+7 juin
+2000
+30 juin
+1965
+15 juin
+1960
+22 avril
+2000
 29 juillet
 1964
 15 juin
@@ -995,6 +995,8 @@ Philippines
 31 mars
 1992
 1er décembre 1967
+13 juin
+2009
 27 janvier
 1999
 27 janvier
@@ -1026,6 +1028,8 @@ Philippines
 1997
 3 juin
 1970
+3 juin
+2006
 6 juin
 1978
 13 novembre 2002
@@ -1041,21 +1045,10 @@ Philippines
 1984
 3 juin
 1984
+2 juin
+2006
 13 juillet
 1992
-24 janvier
-1962
-16 mai
-1966
-2 juin
-2001
-10 juillet
-1968
-15 mars
-1974
-10 août
-1971
-17 novembre 1961
 11
 
 0.822.721.1
@@ -1068,6 +1061,13 @@ Ratification
 Déclaration de
 succession (S)
 
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
 Pologne
 Portugal
 Qatar
@@ -1082,9 +1082,10 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1104,11 +1105,14 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
-Ukraine
-Uruguay
-Venezuela
-Vietnam
 
+24 janvier
+16 mai
+2 juin
+10 juillet
+15 mars
+10 août
+17 novembre
 30 mai
 19 novembre
 18 août
@@ -1123,6 +1127,7 @@ Vietnam
 25 août
 19 décembre
 9 novembre
+30 juin
 1er juin
 13 novembre
 24 novembre
@@ -1145,15 +1150,18 @@ Vietnam
 14 septembre
 15 mai
 19 juillet
-4 août
-16 novembre
-3 juin
-7 octobre
 
 12
 
 Entrée en vigueur
 
+1961
+1966
+2000
+1967
+1973
+1970
+1960
 1961
 1959
 1976
@@ -1168,6 +1176,7 @@ Entrée en vigueur
 2000
 1986
 2001
+2008
 1982 S
 1967
 2000 S
@@ -1190,11 +1199,14 @@ Entrée en vigueur
 1959
 1997
 1967
-1961
-1989
-1971
-1997
 
+24 janvier
+16 mai
+2 juin
+10 juillet
+15 mars
+10 août
+17 novembre
 30 mai
 19 novembre
 18 août
@@ -1209,6 +1221,7 @@ Entrée en vigueur
 25 août
 19 décembre
 9 novembre
+30 juin
 1er juin
 13 novembre
 2 février
@@ -1231,11 +1244,14 @@ Entrée en vigueur
 14 septembre
 15 mai
 19 juillet
-4 août
-16 novembre
-3 juin
-7 octobre
 
+1962
+1966
+2001
+1968
+1974
+1971
+1961
 1962
 1960
 1977
@@ -1250,6 +1266,7 @@ Entrée en vigueur
 2001
 1987
 2002
+2009
 1982
 1968
 1962
@@ -1272,10 +1289,6 @@ Entrée en vigueur
 1960
 1998
 1968
-1962
-1990
-1972
-1998
 
 0.822.721.1
 
@@ -1287,10 +1300,20 @@ Ratification
 Déclaration de
 succession (S)
 
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+4 août
+16 novembre
+28 juillet
+3 juin
+7 octobre
 22 août
 23 octobre
 23 juin
@@ -1300,14 +1323,29 @@ b
 
 Entrée en vigueur
 
+1961
+1989
+2006
+1971
+1997
 1969
 1979
 1999
 
+4 août
+16 novembre
+28 juillet
+3 juin
+7 octobre
 22 août
 23 octobre
 23 juin
 
+1962
+1990
+2007
+1972
+1998
 1970
 1980
 2000
