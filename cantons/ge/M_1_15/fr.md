@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/175491/fr"
+version: "2009-01-13"
+source: "https://www.lexfind.ch/tolv/175492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
@@ -31,11 +31,12 @@ Principe
 a) les immeubles affectés à l’agriculture;
 b) les entreprises agricoles;
 c) les entreprises accessoires non agricoles mais formant une unité économique avec une entreprise agricole.
-Immeubles de peu d’étendue
+Exceptions
 
 2 Ne sont pas soumis à la loi fédérale :
 a) les vignes de moins de 15 ares;
-b) d’autres immeubles agricoles non bâtis de moins de 25 ares.
+b) d'autres immeubles agricoles non bâtis de moins de 25 ares;
+c) les immeubles agricoles situés dans une zone à bâtir et répondant aux conditions de l'article 2a de la loi fédérale. (8)
 Art. 2 Durée du bail
 En général
 
@@ -78,17 +79,15 @@ Département du territoire (5)
 Le département du territoire (5) (ci-après : département) est l’autorité compétente pour : (3)
 a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 b) autoriser l’affermage par parcelles, après avoir requis le préavis de la commission d’affermage agricole (art. 30 de la loi fédérale);
-c) former opposition contre l’affermage complémentaire (art. 33 de la loi fédérale);
-d) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale);
-e) recourir contre les décisions de la commission d’affermage agricole relatives aux fermages des entreprises agricoles;
-f) constater, par une décision, si la réduction de la durée du bail et l’affermage par parcelles peuvent être autorisés.
+c) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale); (8)
+d) recourir contre les décisions de la commission d’affermage agricole relatives aux fermages des entreprises agricoles; (8)
+e) constater, par une décision, si la réduction de la durée du bail et l’affermage par parcelles peuvent être autorisés. (8)
 Art. 12 Commission d’affermage agricole
 La commission d’affermage agricole (ci-après : commission) est compétente pour :
 a) donner son préavis sur les demandes d’affermage par parcelles (art. 30 de la loi fédérale);
-b) statuer sur l’opposition contre l’affermage complémentaire (art. 33 de la loi fédérale);
-c) approuver le fermage d’une entreprise agricole (art. 42 et 44 de la loi fédérale);
-d) statuer sur l’opposition contre le fermage d’un immeuble agricole (art. 43 à 44 de la loi fédérale);
-e) constater, par une décision, dans quelle mesure le fermage peut être adapté et si l’affermage complémentaire peut être autorisé.
+b) approuver le fermage d’une entreprise agricole (art. 42 et 44 de la loi fédérale); (8)
+c) statuer sur l’opposition contre le fermage d’un immeuble agricole (art. 43 à 44 de la loi fédérale); (8)
+d) constater, par une décision, dans quelle mesure le fermage peut être adapté. (8)
 Art. 13 Composition de la commission
 1 La commission est composée de 5 membres et de 3 suppléants.
 2 Elle comprend :
@@ -152,11 +151,13 @@ Entrée en vigueur
 28.02.2006
 17.11.2006
 24.01.2008
+14.11.2008
 
 01.01.2005
 28.02.2006
 27.01.2007
 01.07.2008
+13.01.2009
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -170,3 +171,6 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (11)
 6. a. : 17
 7. n.t. : 10/3
+8. n.t. : 1/2, 12/d;
+a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b
+(d. : 12/c-e >> 12/b-d)
