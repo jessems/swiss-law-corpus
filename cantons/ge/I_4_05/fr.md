@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2008-01-29"
-source: "https://www.lexfind.ch/tolv/173194/fr"
+version: "2009-01-13"
+source: "https://www.lexfind.ch/tolv/173196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -127,21 +127,21 @@ f) favoriser le développement de coopératives d’habitation;
 g) assumer toute autre tâche en matière d’acquisition, d’exploitation ou de mise en valeur d’immeubles ou de constructions d’utilité publique que le Conseil d’Etat ou d’autres
 collectivités publiques lui confient;
 h) favoriser la réalisation d’un programme de logements pour les personnes en formation. (29)
-3 La fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier
+3 La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier
 complémentaire, de l’impôt sur les gains immobiliers, des droits d’enregistrement et de la taxe professionnelle communale.
 4 Son siège est dans le canton de Genève.
 5 Le Grand Conseil approuve ses statuts et leurs éventuelles modifications.
 6 La Fondation présente un rapport d’activité annuel au Grand Conseil.
 Art. 11(26) Fortune
-1 La fortune de cette fondation est constituée notamment par des dotations de l’Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l’a dotée.
+1 La fortune de la Fondation est constituée notamment par des dotations de l’Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l’a dotée.
 2 La dotation peut consister en crédits ou en cession à titre gratuit de terrains ou d’immeubles.
-3 Le capital initial de dotation de la fondation, attribué par le Conseil d’Etat, s’élève à 30 000 000 F, dont la moitié au minimum en espèces.
-4 Un capital de dotation supplémentaire de 10 000 000 F est attribué à la fondation pour permettre la réalisation d’un programme de création de logements pour les personnes en
+3 Le capital initial de dotation de la Fondation, attribué par le Conseil d’Etat, s’élève à 30 000 000 F, dont la moitié au minimum en espèces.
+4 Un capital de dotation supplémentaire de 10 000 000 F est attribué à la Fondation pour permettre la réalisation d’un programme de création de logements pour les personnes en
 formation au sens de l’article 10, alinéa 2, lettre h.(29)
 Art. 11A(26) Garantie des emprunts
-Le Conseil d’Etat est autorisé à garantir, au nom de l’Etat, les emprunts de la fondation.
+Le Conseil d’Etat est autorisé à garantir, au nom de l’Etat, les emprunts de la Fondation.
 Art. 12(26) Ressources
-Les ressources de la fondation sont constituées par :
+Les ressources de la Fondation sont constituées par :
 a) le produit de l’exploitation des biens immobiliers dont elle est propriétaire;
 b) le produit de la vente des immeubles;
 c) les subventions de l’Etat accordées en application de la présente loi ou d’autres lois et, le cas échéant, par des attributions exceptionnelles;
@@ -149,18 +149,18 @@ d) des subventions d’autres corporations de droit public (communes, Confédér
 e) des subsides, dons et legs;
 f) des rémunérations des mandats qui lui sont confiés.
 Art. 13(26) Administration
-1 La fondation est administrée pour une durée de 4 ans, par un conseil désigné comme suit par le Conseil d’Etat : un membre par parti représenté au Grand Conseil, choisis pour leurs
+1 La Fondation est administrée pour une durée de 4 ans, par un conseil désigné comme suit par le Conseil d’Etat : un membre par parti représenté au Grand Conseil, choisis pour leurs
 compétences dans le domaine d’activité de la fondation ainsi que trois membres représentant respectivement les Fondations immobilières de droit public (HBM), le Groupement des
 coopératives d’habitation genevoises et les milieux de la construction de logements estudiantins. (29)
-2 Le Conseil d’Etat peut désigner des représentants de services de l’Etat avec voix consultative pour siéger aux séances du Conseil de fondation.
+2 Le Conseil d’Etat peut désigner des représentants de services de l’Etat avec voix consultative pour siéger aux séances du conseil de fondation.
 Art. 13A(26) Mise à disposition des terrains et immeubles
 1 Un minimum de 70% des surfaces brutes de plancher de logements, existantes ou potentielles des immeubles mis à disposition en droit de superficie ou cédé par la Fondation le
 sera, à parts égales, aux fondations immobilières de droit public et aux coopératives d’habitation sans but lucratif.
 2 Le droit de superficie est octroyé aux conditions suivantes :
 a) le droit de superficie n’est cessible ou l’aliénation possible qu’en conformité avec l’article 10 de la loi et avec accord du Conseil d’Etat;
 b) la durée du droit de superficie est de 99 ans au plus;
-c) cinq ans avant l’échéance du droit, les parties doivent s’avertir de leurs intentions quant à son renouvellement éventuel. Si elles le désirent, les parties peuvent prolonger le
-droit de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
+c) 5 ans avant l’échéance du droit, les parties doivent s’avertir de leurs intentions quant à son renouvellement éventuel. Si elles le désirent, les parties peuvent prolonger le droit
+de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
 Art. 13B(26) Coopératives bénéficiaires
 La Fondation ne peut conclure des contrats de droit de superficie, au sens des articles 779 et suivants du code civil, avec des coopératives d’habitation que si celles-ci répondent aux
 conditions suivantes :
@@ -170,24 +170,25 @@ c) elles procèdent au rachat obligatoire à la valeur nominale des parts social
 d) elles attribuent la location de leurs appartements au travers d’une commission dans laquelle ne peut siéger ni le locataire sortant ni l’habitant entrant, sur la base d’une liste
 d’attente.
 Art. 14(26) Surveillance
-La gestion de la fondation est placée sous la surveillance du Conseil d’Etat, lequel approuve son budget et ses comptes annuels.
+La gestion de la Fondation est placée sous la surveillance du Conseil d’Etat, lequel approuve son budget et ses comptes annuels.
 
 Section 2(28) Fondations immobilières de droit public
 Art. 14A(28) Constitution et buts
 1 Il est créé quatre fondations immobilières de droit public (ci-après : fondations immobilières) ayant pour dénomination :
-1. Fondation HBM Camille Martin,
-2. Fondation HBM Emma Kammacher,
-3. Fondation HBM Jean Dutoit,
+1. Fondation HBM Camille Martin;
+2. Fondation HBM Emma Kammacher;
+3. Fondation HBM Jean Dutoit;
 4. Fondation HBM Emile Dupont,
 qui ont pour but principal la construction, l’acquisition et l’exploitation d’immeubles et de logements destinés aux personnes à revenus modestes.
-2 La fondation René et Kate Block, créée par la loi concernant la fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1, du
+2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du
 présent article.(31)
 3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
 
 Art. 14B(28) Fortune
-1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l’a dotée.
+1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (34)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
-3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 80A de la Constitution.
+3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 80A de la constitution de la République et canton de Genève, du 24
+mai 1847.
 Art. 14C(28) Ressources
 Les ressources des fondations immobilières sont constituées notamment par :
 a) le produit de l’exploitation de leurs immeubles ou de ceux qui leur sont confiés;
@@ -199,7 +200,7 @@ Art. 14D(28) Administration
 1 Les fondations immobilières sont administrées pour une durée de 4 ans par un conseil désigné comme suit :
 a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 b) un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs compétences dans le domaine d’activité de la fondation;
-c) 1 représentant de l’Office cantonal du logement avec voix consultative.
+c) 1 représentant de l’office du logement avec voix consultative.
 2 Le conseil de fondation, qui se réunit au moins une fois par mois, est l’autorité supérieure de la fondation. Sous réserve des compétences attribuées par l’article 14F au secrétariat
 des fondations immobilières de droit public et à sa commission administrative, il a les attributions suivantes :
 a) diriger, organiser et gérer la fondation;
@@ -208,17 +209,17 @@ c) déterminer ses orientations générales;
 d) adopter le règlement de fonctionnement interne de la fondation et ses modifications;
 e) désigner l’organe de contrôle;
 f) créer des commissions permanentes.
-3 Dans la mesure où un bureau est désigné au sein du Conseil de fondation ses compétences sont strictement limitées à l’expédition des affaires courantes.
+3 Dans la mesure où un bureau est désigné au sein du conseil de fondation ses compétences sont strictement limitées à l’expédition des affaires courantes.
 Art. 14E (28) Surveillance
 La gestion des fondations immobilières est placée sous la surveillance du Conseil d’Etat, lequel approuve leurs budgets, leurs comptes et leurs règlements de fonctionnement ainsi que
 les modifications de ceux-ci.
 Art. 14F(28) Secrétariat des fondations immobilières de droit public et commission administrative
 1 Un secrétariat commun, constitué sous forme d'un établissement public, dénommé le Secrétariat des fondations immobilières de droit public, doté d'un personnel salarié, est chargé
-d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la fondation René et Kate Block. Ce secrétariat est placé sous l'autorité
+d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la Fondation René et Kate Block. Ce secrétariat est placé sous l'autorité
 d'une commission administrative nommée par le Conseil d'Etat et formée de :
 a) un conseiller d'Etat ou son suppléant;
-b) un représentant de l'office cantonal du logement avec voix consultative;
-c) les présidents des fondations immobilières et de la fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants
+b) un représentant de l'office du logement avec voix consultative;
+c) les présidents des fondations immobilières et de la Fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants
 supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au
 Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission.(31)
 2 Le Conseil d’Etat nomme le président de la commission administrative.
@@ -272,8 +273,8 @@ plusieurs autres, en tenant compte notamment de la catégorie de logements consi
 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des
 corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
 Art. 16(21) Catégories d’immeubles
-1 Les catégories d’immeubles admises au bénéfice de la présente loi sont les suivantes :
 
+1 Les catégories d’immeubles admises au bénéfice de la présente loi sont les suivantes :
 a) catégorie 1, immeubles d’habitation bon marché (HBM);
 b) catégorie 2, immeubles d’habitation à loyers modérés (HLM);
 c) (25)
@@ -288,7 +289,7 @@ qu’ils soient primés par des prêts de rang préférable atteignant au moins 
 2 Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble.
 3 Cette proportion peut atteindre :
 a) 95% lorsque le propriétaire est une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au
-moins 2 /3 de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement; (25)
+moins ⅔ de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;(25)
 b) 100% lorsque l’immeuble est édifié par une corporation de droit public ou par des personnes morales dépendant d’une telle corporation.
 Art. 18 Durée
 La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéder 20 ans. Toutefois, dans le cas d’application de l’article 17, alinéa 3, elle peut être prolongée au
@@ -355,8 +356,8 @@ taxation relatifs aux immeubles soumis à la loi. La réduction de la charge fis
 a) 90% pour les opérations financées par des fonds propres ne dépassant pas 25% du prix de revient des immeubles;
 b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient des immeubles;
 c) 50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
-d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 
+d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement
 dès la 21e année. Dans les cas d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le
 pourcentage de réduction accordé initialement est fixe pendant 20 ans pour prendre fin dès la 21e année. La dégressivité ou la suppression du pourcentage de réduction accordé en
@@ -386,9 +387,9 @@ c) des immeubles comprenant des chambres individuelles lorsqu’ils sont exploit
 âgées ou d’infirmes;(25)
 d) (25)
 e) des immeubles dans le cadre desquels un bail associatif est conclu au profit d’une association sans but lucratif. (25)
-Art. 27(25) Plans techniques et financiers
-Les plans techniques et financiers, notamment les normes applicables à l’état locatif ainsi qu’aux réserves pour entretien, doivent être préalablement agréés par le Conseil d’Etat, qui
-peut déléguer cette compétence à un département. Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
+Art. 27(34) Plans techniques et financiers
+Les plans techniques et financiers, notamment les normes applicables à l’état locatif, doivent être préalablement agréés par le Conseil d’Etat, qui peut déléguer cette compétence à un
+département. Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
 Art. 28 Entretien
 1 Les immeubles doivent être maintenus constamment en bon état d’entretien. Les agents de l’Etat, désignés à cet effet, y ont accès en tout temps pour les contrôler.
 2 En cas de contestation sur l’état de l’entretien, le département chargé de l’application de la présente loi peut ordonner une expertise. Les frais sont supportés par le propriétaire si les
@@ -409,35 +410,25 @@ bénéficier d’une subvention personnalisée au sens de l’article 30A; en ca
 Taux d’effort
 
 3 Les taux d’effort sont les suivants :
-a)
+a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes
 
-pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes
+18%
 
-b)
-
-pour une occupation supérieure à celle visée à la lettre a
+b) pour une occupation supérieure à celle visée à la lettre a
 
 16%
 
-c)
-
-pour une occupation inférieure à celle visée à la lettre a
+c) pour une occupation inférieure à celle visée à la lettre a
 
 20%
 
-d)
-
-en cas de sous-occupation au sens de l’article 31C
+d) en cas de sous-occupation au sens de l’article 31C
 
 26%
 
-e)
-
-lorsque le barème de sortie est atteint
+e) lorsque le barème de sortie est atteint
 
 26%(25)
-
-18%
 
 Accès au logement
 
@@ -467,9 +458,9 @@ Avis au locataire
 6 Le locataire dont le revenu dépasse le barème de sortie est avisé par le service compétent de ce dépassement et des conséquences qui en découlent.
 Art. 31A(21) Exceptions
 1 Les locataires d’un logement de la catégorie 4 ne bénéficiant pas d’une subvention personnalisée ne sont pas soumis aux limites de revenus fixés aux articles 30 et suivants; en
+
 revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente.
 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l’Etat. Les locataires de ces
-
 logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité
 compétente.(25)
 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi
@@ -533,9 +524,9 @@ chiffre 3°, de la loi d’application du code civil et du code des obligations,
 immédiatement les gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80%, respectivement 95% dans les cas d’application de l’article 17, alinéa 3, de la
 valeur de l’immeuble, à dire d’expert. Elle peut être inscrite au registre foncier à titre déclaratif.(25)
 3 Le Conseil d’Etat peut renoncer à l’inscription de l’hypothèque légale visée à l’alinéa 2 pour des immeubles propriété de collectivités publiques. (25)
-Art. 36 Recouvrement
-Le recouvrement des impôts, subventions, créances et amendes prévus par l’article 34, s’effectue selon le mode fixé à l’article 365 de la loi générale sur les contributions publiques, du
-9 novembre 1887.
+Art. 36(35) Recouvrement
+Le recouvrement des impôts, subventions, créances et amendes prévus par l'article 34, s'effectue selon le mode fixé à l'article 36 de la loi relative à la perception et aux garanties des
+impôts des personnes physiques et des personnes morales, du 26 juin 2008.
 
 Section 7 Dispositions financières
 Art. 37(7) Limites aux prestations de l’Etat
@@ -554,9 +545,9 @@ a) les pertes sur les cautionnements accordés en application des articles 17 et
 b) les subventions prévues aux articles 12, 23, et 51, alinéa 5;
 c) la charge découlant pour l’Etat de l’octroi de prêts à taux réduit ou sans intérêts alloués en vertu de l’article 21; (25)
 d) les allocations de logement versées en vertu des articles 39A à 39C; (18)
+
 e) les prestations versées en application d’une des lois visées à l’article 51, alinéa 2.
 2 Les produits provenant de l’application de la présente loi, tels que restitutions de subventions, d’exonérations fiscales, amendes, notamment, entrent dans les revenus généraux de
-
 l’Etat.(18)
 3 Le produit de la surtaxe est destiné exclusivement, et en sus des moyens mis à disposition par le budget de l’Etat, à financer la construction de logements des catégories 1 (HBM) et
 2 (HLM), en particulier des logements prévus par la loi pour un plan d’urgence-logements, du 21 juin 1991.(18)
@@ -592,12 +583,11 @@ Art. 39D(27) Prêts à terme consentis aux coopératives d’habitation
 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d’un projet de construction de logements.
 2 Le Conseil d’Etat fixe les conditions de prêt, notamment :
 – son taux, le taux de référence étant le taux moyen des emprunts de l’Etat;
-– son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l’office cantonal du logement;
+– son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l’office du logement;
 – les modalités de sa libération;
 – l’affectation des sommes prêtées.
 3 Le prêt ne peut être accordé que sur la base d’un plan localisé de quartier ou d’une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au
-plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n’a pas été ouvert dans les cinq ans à compter de son
-octroi.
+plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n’a pas été ouvert dans les 5 ans à compter de son octroi.
 Art. 39E (27) Prêts à terme consentis aux coopérateurs
 1 Si l’acquisition des parts sociales constitue pour un candidat locataire d’une coopérative d’habitation une charge trop lourde eu égard à son revenu et à sa fortune, l’Etat peut accorder
 un prêt, avec intérêt, garanti par le nantissement des parts sociales.
@@ -614,9 +604,9 @@ collectivités publiques ou des corporations de droit public est soumise à l’
 2 Restent réservés à la compétence du Conseil d’Etat :
 a) l’approbation d’aliénations d’immeubles propriété d’une commune ou d’une fondation communale;
 b) les échanges et les transferts effectués dans le cadre d’opérations de remembrement foncier et d’aménagement du territoire ainsi que les opérations faisant l’objet des lois :
-1° du 23 février 1968, zone industrielle de La Praille-Acacias;
-2° du 20 juin 1969, zone industrielle de Meyrin-Satigny;
-3° du 27 novembre 1970, zone industrielle de Plan-les-Ouates;
+1° du 23 février 1968, zone industrielle de La Praille-Acacias,
+2° du 20 juin 1969, zone industrielle de Meyrin-Satigny,
+3° du 27 novembre 1970, zone industrielle de Plan-les-Ouates,
 4° du 8 mai 1980, zone industrielle du Bois-de-Bay. (3)
 
 Chapitre VI Protection des locataires
@@ -636,8 +626,8 @@ prévus par la loi.(13)
 la modification du loyer, le droit à obtenir une allocation de logement aux conditions fixées par la loi en s’adressant à l’autorité compétente, ainsi que la voie et le délai de réclamation
 prévus par la loi. Une copie conforme de la décision relative au nouveau loyer doit y être jointe.(15)
 8 La formule avise en outre le locataire qu’il est autorisé à consulter, auprès du service compétent, les pièces du dossier sur la base desquelles le loyer a été fixé. (6)
-Art. 43(13) Réclamation du propriétaire
 
+Art. 43(13) Réclamation du propriétaire
 1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un
 délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est
@@ -694,18 +684,17 @@ d) immeubles soumis à la loi autorisant le Conseil d’Etat à octroyer des exe
 e) immeubles soumis à la loi concernant l’encouragement à la construction de logements destinés à la classe moyenne, du 26 septembre 1969;
 f) immeubles soumis à la loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
 g) immeubles appartenant aux fondations de droit public créées en vertu :
-1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919;
-2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923;
-3° de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948;
-h) immeubles soumis à la loi d’application de la loi fédérale du 19 mars 1965, concernant l’encouragement à la construction de logements, du 7 avril 1967.
-3 Les immeubles visés à l’alinéa 2, lettre h, ne sont pas soumis aux dispositions sur la surtaxe aussi longtemps qu’ils bénéficient d’une aide fédérale.
+1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919,
+2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923,
+3° de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
+3 (36)
 4 Les immeubles construits en vertu de la loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil pour personnes âgées, du 30 juin
 1967, ne bénéficiant pas d’une autre aide de l’Etat en faveur du logement, ne sont pas soumis aux dispositions de la présente loi.
 Aide de l’Etat
 
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
-b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2; (9)
+b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 RSG
@@ -724,13 +713,78 @@ L générale sur le logement et la protection des locataires
 
 01.01.1978
 
+1. n.t. : 48
 19.05.1978
+2. n.t. : 25-26
 18.01.1979
+a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389)
 14.03.1980
+3. n. : 41/2b 4°
 08.05.1980
+4. n.t. : 51
 19.06.1980
+5. n.t. : 35/2
 07.05.1981
+6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2;
 25.06.1981
+n.t. : 16/2, 30, 31
+7. n.t. : 37
+19.03.1982
+8. n.t. : 29/1, 31/1, 39
+24.06.1982
+9. n. : 42/1 phr. 2;
+24.03.1983
+n.t. : 23/2, 24/1c, 24/2, 51/5b;
+a. : 24/3, 51/5c
+b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a)
+10.03.1985
+10. n. : 26/d, 32A, 37A; n.t. : 27
+19.04.1985
+11. n.t. : 23/1a
+20.03.1986
+12. n. : 23A
+27.11.1986
+c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
+Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à
+l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+13. n.t. : 42/3-7, 43-44
+05.06.1987
+14. n.t. : 23
+23.02.1989
+15. n.t. : 42/7
+17.01.1991
+16. n.t. : 1/3
+21.06.1991
+17. n.t. : 23A
+13.09.1991
+18. n. : 31C/1d-e, 39/3, chap. IIIA,
+18.06.1992
+section 1 du chap. IIIA, 39A,
+section 2 du chap. IIIA, 39B-39C;
+n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4,
+31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d,
+39/2, 45, 50;
+a. : 30/4, 31/5, 32
+19. n.t. : 13
+15.10.1992
+20. n.t. : 3/1-2, 4/1-2, 5
+11.02.1993
+21. n. : 23B, 24/1d, 30A;
+13.10.1995
+n.t. : 16, 25/a, 26/d, 30/1, 31A
+22. n.t. : 13
+20.02.1998
+23. n. : 15/2, 39A/3;
+11.06.1999
+n.t. : 5/1d phr. 1, 5/2d;
+a. : 5/6, 43/4, 44/5
+24. n.t. : 31C/1a
+22.09.2000
+25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3;
+17.11.2000
+n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/23, 31C/1a, 31C/1e, 34/1, 35/2,
+37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45;
+a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
 
 01.07.1978
 03.03.1979
@@ -740,91 +794,59 @@ L générale sur le logement et la protection des locataires
 01.01.1982
 01.08.1981
 
-Modifications et commentaires:
-1. n.t. : 48
-2. n.t. : 25-26
-a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389)
-3. n. : 41/2b 4°
-4. n.t. : 51
-5. n.t. : 35/2
-
-6. n. : 31A-31C, (d. : 42/2-7
-42/3-8) 42/2;
-n.t. : 16/2, 30, 31
-7. n.t. : 37
-19.03.1982 15.05.1982
-8. n.t. : 29/1, 31/1, 39
-24.06.1982 01.01.1983
-9. n. : 42/1 phr. 2;
-24.03.1983 28.05.1983
-n.t. : 23/2, 24/1c, 24/2, 51/5b;
-a. : 24/3, 51/5c
-b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a)
-10.03.1985 30.03.1985
-10. n. : 26/d, 32A, 37A; n.t. : 27
-19.04.1985 01.06.1985
-11. n.t. : 23/1a
-20.03.1986 24.05.1986
-12. n. : 23A
-27.11.1986 24.01.1987
-c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
-Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à
-l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
-13. n.t. : 42/3-7, 43-44
-05.06.1987 01.08.1987
-14. n.t. : 23
-23.02.1989 22.04.1989
-15. n.t. : 42/7
-17.01.1991 01.07.1991
-16. n.t. : 1/3
-21.06.1991 17.08.1991
-17. n.t. : 23A
-13.09.1991 09.11.1991
-18. n. : 31C/1d-e, 39/3, chap. IIIA,
-18.06.1992 01.10.1992
-section 1 du chap. IIIA, 39A,
-section 2 du chap. IIIA, 39B-39C;
-n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4,
-31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d,
-39/2, 45, 50;
-a. : 30/4, 31/5, 32
-19. n.t. : 13
-15.10.1992 01.01.1994
-20. n.t. : 3/1-2, 4/1-2, 5
-11.02.1993 17.04.1993
-21. n. : 23B, 24/1d, 30A;
-13.10.1995 09.12.1995
-n.t. : 16, 25/a, 26/d, 30/1, 31A
-22. n.t. : 13
-20.02.1998 25.04.1998
-23. n. : 15/2, 39A/3;
-11.06.1999 01.01.2000
-n.t. : 5/1d phr. 1, 5/2d;
-a. : 5/6, 43/4, 44/5
-24. n.t. : 31C/1a
-22.09.2000 01.01.2001
-25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3;
-17.11.2000 11.01.2001
-n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/23, 31C/1a, 31C/1e, 34/1, 35/2,
-37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45;
-a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B;
-30.08.2001 27.10.2001
 n.t. : 10-11, 12-13, 14;
 a. : section 5 du chap. II
 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3
-30.08.2001 27.10.2001
 28. n. : section 2 du chap. IIA, 14A-14G
-05.10.2001 01.12.2001
 29. n. : 10/2h, 11/4; n.t. : 13/1
-23.01.200444 20.03.2004
 30. n. : 34/4
-07.10.200551 10.12.2005
-17.02.200652 29.04.2006
-31. n. : (d. : 14A/2
-14A/3) 14A/2, 14G/5;
+31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
 n.t. : 14F/1
 32. n.t. : 4/3
-20.05.200757 19.06.2007
 33. n.t. : 15/2
+34. n.t. : 14B/1, 27
+35. n.t. : 36
+36. a. : 51/2h, 51/3
+
+27.10.2001
+
+Modifications et commentaires:
+
+30.08.2001
+
+15.05.1982
+01.01.1983
+28.05.1983
+
+30.03.1985
+01.06.1985
+24.05.1986
+24.01.1987
+
+01.08.1987
+22.04.1989
+01.07.1991
+17.08.1991
+09.11.1991
+01.10.1992
+
+01.01.1994
+17.04.1993
+09.12.1995
+25.04.1998
+01.01.2000
+
+01.01.2001
+11.01.2001
+
+30.08.2001 27.10.2001
+05.10.2001 01.12.2001
+23.01.200444 20.03.2004
+07.10.200551 10.12.2005
+17.02.200652 29.04.2006
+20.05.200757 19.06.2007
 16.12.200759 29.01.2008
+14.03.200864 13.01.2009
+26.06.200864 01.01.2009
+10.10.200864 13.12.2008
