@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174972/fr"
+version: "2009-01-13"
+source: "https://www.lexfind.ch/tolv/174973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -190,13 +190,16 @@ c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas vis
 Art. 24 Déductions et restitutions
 1 Au cas où certains frais font, après le vote de la loi d'investissement, l'objet de subventions en vertu d'autres législations, ces montants sont portés en déduction de la subvention
 cantonale.
-2 Le Conseil d'Etat peut ordonner, dans les 25 ans, le remboursement de toute subvention, déduction faite de 4% de son montant par année d'activité, lorsque l'établissement cesse
-son activité ou change de destination ou encore lorsque le nombre de places d'accueil se réduit de manière significative.
+2 Le département peut ordonner, dans les 50 ans, le remboursement de tout ou partie de la subvention lorsque l'établissement cesse son activité ou change de destination ou encore
+lorsque le nombre de places se réduit de manière significative, ainsi qu'en cas de vente du bien ayant fait l'objet de la subvention. Il est tenu compte de la nature du bien concerné et
+de sa durée d'utilisation pour déterminer le montant à restituer.(8)
 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être
 remboursée immédiatement.
 4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 80, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil et du
 code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels
 dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif.
+5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le
+département.(8)
 Art. 25 Procédure
 Le Conseil d'Etat fixe la procédure en matière de subvention d'investissement.
 
@@ -260,9 +263,9 @@ Les organes des EPI sont :
 a) le conseil d’administration;
 b) la direction;
 c) l’organe de révision.
+
 Art. 34(4) Composition du conseil d’administration
 1 Le conseil d’administration se compose de :
-
 a) un président, nommé par le Conseil d’Etat, qui ne peut être ni un conseiller d’Etat, ni un fonctionnaire de l’Etat;
 b) 2 membres désignés par le Grand Conseil;
 c) 6 membres désignés par le Conseil d’Etat, dont 2 au moins représentent :
@@ -342,10 +345,10 @@ dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’informat
 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur
 connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
 peuvent témoigner que dans le cadre de l’autorisation reçue.
+
 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui
 concerne ce dernier, le Conseil d’Etat.
 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-
 6 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 Art. 45(4) Biens et revenus
 1 Les biens des EPI sont notamment :
@@ -426,6 +429,7 @@ d) le retrait temporaire ou définitif de l'autorisation.
 Art. 52(4) Réclamation et recours
 1 Les décisions prises en application de la présente loi peuvent faire l'objet d'une réclamation adressée par écrit au département dans les 30 jours qui suivent la notification. (6)
 2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
+
 mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
 [Art. 53, 54] (4)
 
@@ -476,6 +480,11 @@ Echéance
 6 La présente disposition transitoire est applicable jusqu'à l'entrée en vigueur du plan stratégique cantonal initial, approuvé par la Confédération.
 Art. 59B(6) Disposition transitoire relative à la commission d'indication
 Lors de la constitution initiale de la commission d'indication, ses membres sont nommés par le Conseil d'Etat jusqu'au 28 février 2010.
+Art. 59C(8) Disposition transitoire relative au remboursement des subventions d'investissement
+Modification du 14 novembre 2008
+
+Les subventions d'investissement, octroyées avant l'entrée en vigueur de la modification de l'article 24, alinéa 2, du 14 novembre 2008, sont régies par la nouvelle teneur de cette
+disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles.
 Art. 60(4) Clause abrogatoire
 Sont abrogées :
 a) la loi sur le centre d’intégration professionnelle, du 13 avril 1984;
@@ -516,8 +525,10 @@ vigueur
 15.02.2008
 
 11.11.2008
+14.11.2008
 
 11.11.2008
+13.01.2009
 
 Modifications :
 1. n.t. : 39/1
@@ -531,3 +542,4 @@ n.t. : 3/f, chap. IV, 9, 10, 12, 13/e, 16/2, 17, 18, 20/1a, 21/c, section 5 du c
 n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1, 55 (note);
 a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b)
+8. n. : 24/5, 59C; n.t. : 24/2
