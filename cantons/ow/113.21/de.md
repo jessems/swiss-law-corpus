@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.21"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66131/de"
+version: "2009-01-15"
+source: "https://www.lexfind.ch/tolv/66135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Vollziehungsverordnung
 zum Bundesgesetz über die Ausländerinnen
 und Ausländer sowie zum Asylgesetz
 (Verordnung zum Ausländerrecht)
-vom 30. November 20071
+vom 30. November 2007 1
 
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über die Ausländerinnen und Ausländer
-(AuG) vom 16. Dezember 20052 und des Asylgesetzes (AsylG) vom 26. Juni
-19983,
+(AuG) vom 16. Dezember 2005 2 und des Asylgesetzes (AsylG) vom 26. Juni
+1998 3,
 gestützt auf Artikel 17 Absatz 2, Artikel 44 und Artikel 72 Ziffer 2 und 3 der
-Kantonsverfassung vom 19. Mai 19684,
+Kantonsverfassung vom 19. Mai 1968 4,
 beschliesst:
 
 I. Regelung der Anwesenheit
@@ -29,13 +29,20 @@ Art. 1
 
 An- und Abmeldung
 
+1
 Ausländische Personen haben sich nach den
-Einwohnerkontrollverordnung5 an- und abzumelden.
-Art. 2
+Einwohnerregisterverordnung 5 an- und abzumelden. 6
 
 Vorschriften
 
 der
+
+2
+Der Regierungsrat regelt in Ausführungsbestimmungen die Abgeltung der
+Gemeinden für die Führung des Einwohnerregisters in Bezug auf
+ausländische Personen. 7
+
+Art. 2
 
 Stellungnahmen
 a. Familiennachzug, Einladungsbegehren
@@ -72,7 +79,12 @@ Der Regierungsrat erlässt Ausführungsbestimmungen über die
 wirtschaftliche Sozialhilfe für Personen, die in Art. 22 Abs. 1 Bst. a dieser
 Verordnung aufgeführt sind. Diese können von den Richtlinien der
 Schweizerischen Konferenz für Sozialhilfe (SKOS) abweichen.
+
+Verordnung zum Ausländerrecht
+
 Art. 5
+
+113.21
 
 Kostentragung
 
@@ -84,22 +96,16 @@ getragen.
 2
 Die vom Bund nicht übernommenen Sozialhilfekosten für Personen, die in
 Art. 22 Abs. 1 Bst. b dieser Verordnung aufgeführt sind, werden je zur Hälfte
-
-Verordnung zum Ausländerrecht
-
-113.21
-
 vom Kanton und den Einwohnergemeinden getragen. Die Aufteilung der
 Kosten des Rechnungsjahres unter den Einwohnergemeinden erfolgt nach
 Massgabe der Wohnbevölkerung gemäss Stand der Einwohnerkontrolle am
 31. Dezember des Vorjahres.
 3
-
 Die Einwohnergemeinden tragen die Sozialhilfekosten für Flüchtlinge mit
 Niederlassungsbewilligung und für vorläufig aufgenommene Personen
 ausserhalb der Bundeszuständigkeit. Sie tragen die Nothilfekosten für
 Personen mit Nichteintretensentscheiden und für rechtskräftig abgewiesene
-Asylsuchende gemäss Art. 5 ff. des Sozialhilfegesetzes6.
+Asylsuchende gemäss Art. 5 ff. des Sozialhilfegesetzes 8.
 4
 
 Für die angemessene Beteiligung an den Integrationskosten gemäss
@@ -120,7 +126,7 @@ Ergänzendes Recht
 
 Sofern Bundes- und kantonales Recht oder diese Verordnung nicht etwas
 anderes bestimmen, gelten für Asylsuchende, vorläufig Aufgenommene und
-Flüchtlinge im Bereich der Sozialhilfe die Bestimmungen des Sozialhilfegesetzes7.
+Flüchtlinge im Bereich der Sozialhilfe die Bestimmungen des Sozialhilfegesetzes 9.
 
 III. Zwangsmassnahmen
 Art. 7
@@ -138,15 +144,15 @@ Sie ordnet diese Massnahme erst an, wenn mildere Vorkehren nicht
 ausreichen. Ihre Dauer ist auf das notwendige Mindestmass zu
 beschränken.
 3
+
 Der Haftbefehl enthält den Haftgrund und Hinweise auf die Rechte der
 inhaftierten Person. Er wird der inhaftierten Person in einer für sie
 verständlichen Sprache mündlich und auf Deutsch schriftlich eröffnet.
-
 Art. 8
+1
 
 Hafteröffnung
 
-1
 Die Abteilung Migration hat die inhaftierte Person, nötigenfalls unter Beizug
 eines Dolmetschers oder einer Dolmetscherin:
 a. über den Haftgrund zu orientieren;
@@ -155,6 +161,11 @@ c. über die ihr zustehenden Rechte aufzuklären, insbesondere über das
 Recht auf Akteneinsicht und die Befugnis, einen Rechtsbeistand
 beizuziehen;
 d. über die richterliche Haftüberprüfung zu informieren;
+
+Verordnung zum Ausländerrecht
+
+113.21
+
 e. anzufragen, ob eine Person oder Organisation in der Schweiz über die
 Inhaftierung benachrichtigt werden soll;
 f. über die persönlichen und familiären Verhältnisse zu befragen;
@@ -163,19 +174,14 @@ g. über die Umstände des Haftvollzugs zu orientieren.
 
 Die Abteilung Migration führt über die Orientierung und Befragung
 Protokoll.
-
-Verordnung zum Ausländerrecht
-
 Art. 9
-
-113.21
 
 Benachrichtigung
 
 1
 
 Die Abteilung Migration meldet den zuständigen Bundesbehörden
-unverzüglich die angeordnete Zwangsmassnahme8.
+unverzüglich die angeordnete Zwangsmassnahme 10.
 2
 
 Die Abteilung Migration überweist die Haftakten sofort dem
@@ -190,6 +196,7 @@ Art. 10
 Vorbereitung der mündlichen Verhandlung
 
 1
+
 Das Kantonsgerichtspräsidium bestimmt den Termin für die mündliche
 Verhandlung, sorgt für die Vorladung und lässt einen Dolmetscher oder eine
 Dolmetscherin aufbieten.
@@ -206,6 +213,7 @@ Art. 11
 Mündliche Verhandlung
 
 1
+
 Soweit das Bundesrecht es vorschreibt, ist eine mündliche Verhandlung
 durchzuführen.
 2
@@ -217,9 +225,9 @@ an der Verhandlung teilzunehmen.
 Ein allfälliger Rechtsbeistand kann an der Verhandlung teilnehmen.
 
 4
+
 Über die Verhandlung ist vom Kantonsgerichtspräsidium Protokoll zu
 führen.
-
 Art. 12
 
 Entscheidungsgrundlagen
@@ -235,15 +243,20 @@ Entscheid und Eröffnung
 Das Kantonsgerichtspräsidium entscheidet in der Regel unmittelbar nach
 der mündlichen Verhandlung.
 2
+
 Der Entscheid wird der inhaftierten Person nach Möglichkeit mündlich
 eröffnet und nachträglich schriftlich und begründet zugestellt. Die
 Gefängnisverwaltung wird mit dem Entscheiddispositiv und den Angaben
 allfälliger besonderer Haftbedingungen bedient.
 3
-
 Wird die Haft bestätigt, so ist im Entscheid auf das Recht, ein
 Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
+
+Verordnung zum Ausländerrecht
+
 Art. 14
+
+113.21
 
 Verlängerung der ausländerrechtlichen Haft
 
@@ -259,12 +272,7 @@ einzureichen.
 
 Die Vorschriften von Art. 10 ff. dieser Verordnung finden sinngemäss
 Anwendung.
-
-Verordnung zum Ausländerrecht
-
 Art. 15
-
-113.21
 
 Haftvollzug
 
@@ -281,7 +289,6 @@ Haft länger als zehn Tage, darf sie in der Regel nur noch in Räumlichkeiten
 vollzogen werden, die ausschliesslich dem Vollzug der ausländerrechtlichen
 Haft dienen. Andernfalls ist die Haftentlassung anzuordnen.
 3
-
 Ausnahmsweise kann das Kantonsgerichtspräsidium die Aufenthaltsdauer
 um höchstens eine Woche verlängern, insbesondere wenn:
 a. die Ausschaffung innert Wochenfrist vollzogen wird;
@@ -296,7 +303,6 @@ f. die inhaftierte Person einer Disziplinarstrafe unterzogen wird.
 Mit schriftlicher Zustimmung der inhaftierten Person gegenüber dem
 Kantonsgerichtspräsidium sind länger dauernde Ausnahmen möglich.
 5
-
 Die Persönlichkeitsrechte der inhaftierten Person dürfen nur soweit
 beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des
 Betriebs der Haftanstalt rechtfertigen. Die Inhaftierten können mit dem
@@ -322,8 +328,14 @@ inhaftierte Person nicht entlässt, überweist sie das Gesuch zum weiteren
 Verfahren gemäss Art. 10 ff. dieser Verordnung unverzüglich dem
 Kantonsgerichtspräsidium.
 2
+
 Die Abteilung Migration kann an der mündlichen Verhandlung vor dem
 Kantonsgerichtspräsidium teilnehmen und Anträge stellen.
+
+Verordnung zum Ausländerrecht
+
+113.21
+
 3
 
 Bei einem negativen Entscheid ist die inhaftierte Person auf die Möglichkeit
@@ -339,12 +351,7 @@ Durchsuchung von Personen und Sachen
 
 Die Abteilung Migration ordnet die Durchsuchung von Personen und Sachen
 nach Art. 70 Abs. 1 AuG an.
-
-Verordnung zum Ausländerrecht
-
 Art. 18
-
-113.21
 
 Durchsuchung von Wohnungen und anderen Räumen
 
@@ -354,14 +361,16 @@ Das Kantonsgerichtspräsidium ordnet auf begründetes Begehren der
 Abteilung Migration die Durchsuchung von Wohnungen und anderen
 Räumen nach Art. 70 Abs. 2 AuG an.
 2
+
 Die Kantonspolizei führt die Durchsuchung durch. Die Art. 80 ff. der
-Strafprozessordnung9 finden sinngemäss Anwendung.
+Strafprozessordnung 11 finden sinngemäss Anwendung.
 
 Art. 19
 
 Beschwerdeverfahren
 
 1
+
 Gegen Verfügungen der Abteilung Migration über die Ein- und
 Ausgrenzung sowie des Kantonsgerichtspräsidiums betreffend die
 Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft kann innert zehn
@@ -396,14 +405,13 @@ Anwendbares Recht
 
 Sofern Bundes- oder kantonales Recht oder diese Verordnung nicht etwas
 anderes bestimmen, gelten für Zwangsmassnahmen sinngemäss die
-Vorschriften der Strafprozessordnung10.
+Vorschriften der Strafprozessordnung 12.
 
 IV. Zuständigkeiten
 Art. 22
+1
 
 Regierungsrat
-
-1
 
 Der Regierungsrat sorgt für die notwendigen Strukturen zur Unterbringung
 und Betreuung von zugewiesenen:
@@ -411,6 +419,11 @@ a. Asylsuchenden, Schutzbedürftigen ohne Aufenthaltsbewilligung und
 vorläufig aufgenommenen Personen in Bundeszuständigkeit;
 b. anerkannten Flüchtlingen in Bundeszuständigkeit (Ausweis B und F)
 sowie von Schutzbedürftigen mit Aufenthaltsbewilligung.
+
+Verordnung zum Ausländerrecht
+
+113.21
+
 2
 
 Der Regierungsrat:
@@ -420,14 +433,9 @@ c. erlässt Ausführungsbestimmungen über die wirtschaftliche Sozialhilfe
 gemäss Art. 4 Abs. 2 dieser Verordnung;
 d. kann zur Unterbringung und Betreuung der in Abs. 1 genannten
 Personen Verträge mit Dritten abschliessen.
-
-Verordnung zum Ausländerrecht
-
 Art. 23
 
-113.21
-
-Sicherheits- und Justizdepartement 11
+Sicherheits- und Justizdepartement 13
 
 1
 
@@ -481,25 +489,28 @@ Das Verhöramt meldet gestützt auf Art. 97 AuG der Abteilung Migration die
 Anhebung von Strafuntersuchungen, Verhaftungen sowie Personen, die sich
 rechtswidrig in der Schweiz aufhalten.
 Art. 27
+1
 
 Abteilung Migration
 a. Vollzugsauftrag
 
-1
-
 Die Abteilung Migration vollzieht das Bundesgesetz über Ausländerinnen
 und Ausländer sowie das Asylgesetz, soweit keine andere Behörde
 zuständig ist.
+
+Verordnung zum Ausländerrecht
+
+113.21
+
 2
+
 Sie ist die kantonale Ansprechstelle für Integrationsfragen (Art. 57 Abs. 3
 AuG).
-
 Art. 28
 
 b. Gebührenherabsetzung
 
 1
-
 Die Abteilung Migration kann ausnahmsweise die Gebühren herabsetzen
 oder ganz auf eine Gebühr verzichten, wenn es die finanziellen Verhältnisse
 der Betroffenen rechtfertigen.
@@ -507,11 +518,6 @@ der Betroffenen rechtfertigen.
 
 Rechtmässig geforderte und bezahlte Gebühren werden nicht
 zurückerstattet, auch wenn von der Bewilligung kein Gebrauch gemacht
-
-Verordnung zum Ausländerrecht
-
-113.21
-
 wird, die Aufenthaltsdauer abgekürzt oder die Bewilligung widerrufen oder
 entzogen worden ist.
 Art. 29
@@ -540,12 +546,15 @@ Art. 32
 Einwohnergemeinden
 
 1
-
-Die Einwohnergemeinden führen ein Register über die Ausländerinnen und
-Ausländer, die sich in ihrer Gemeinde aufhalten. Sie melden der Abteilung
-Migration Zivilstandsänderungen sowie Geburt und Tod ausländischer
-Personen.
+Die
+Einwohnerregisterstellen
+melden
+der
+Abteilung
+Migration
+Zivilstandsänderungen sowie Geburt und Tod ausländischer Personen. 14
 2
+
 Sie unterstützen gemäss Art. 97 AuG die Abteilung Migration bei
 Abklärungen und zeigen ihr Zuwiderhandlungen gegen die Vorschriften der
 Ausländer- und Asylgesetzgebung an.
@@ -569,7 +578,12 @@ Art. 33
 Behörden und Amtsstellen, die nach neuem Recht nicht mehr zuständig
 sind, erledigen die bei ihnen hängigen Verfahren. Die Rechtsmittel richten
 sich nach neuem Recht.
+
+Verordnung zum Ausländerrecht
+
 Art. 34
+
+113.21
 
 Strafbestimmungen
 
@@ -584,13 +598,8 @@ c. unrichtige Angaben macht.
 2
 
 Im Übrigen gelten die Bestimmungen des Gesetzes über das kantonale
-Strafrecht12.
-
-Verordnung zum Ausländerrecht
-
+Strafrecht 15.
 Art. 35
-
-113.21
 
 Rechtsmittel
 
@@ -616,16 +625,17 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a. die Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
-Niederlassung ausländischer Personen vom 22. November 199613,
+Niederlassung ausländischer Personen vom 22. November 1996 16,
 b. die Vollziehungsverordnung zum eidgenössischen Asylgesetz vom
-29. Januar 198814.
+29. Januar 1988 17.
 Art. 37
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 18
 
 1
+
 2
 3
 4
@@ -636,17 +646,24 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.15
 9
 10
 11
-
 12
 13
+
 14
 15
+16
 
-ABl 2007, 2010
+ABl 2007, 2010; geändert durch die Verordnung über das Einwohnerregister
+(Einwohnerregisterverordnung) vom 4. Dezember 2008, in Kraft seit 15. Januar 2009
+(ABl 2008, 2126)
 SR 142.20
 SR 142.31
 GDB 101
 GDB 113.11
+Geändert durch Art. 25 Ziff. 1 der Einwohnerregisterverordnung vom 4. Dezember
+2008
+Eingefügt durch Art. 25 Ziff. 1 der Einwohnerregisterverordnung vom 4. Dezember
+2008
 GDB 870.1
 GDB 870.1
 Art. 73, 74, 75, 76, 77, 78 AuG
@@ -655,7 +672,17 @@ GDB 320.11
 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
 Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
 im ganzen Erlass vorgenommen
+Geändert durch Art. 25 Ziff. 1 der Einwohnerregisterverordnung vom 4. Dezember
+2008
 GDB 310.1
 LB XXIV, 128, ABl 2005, 1249, ABl 2006, 1896
+
+Verordnung zum Ausländerrecht
+
+17
+18
+
 LB XX, 141
 Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt
+
+113.21
