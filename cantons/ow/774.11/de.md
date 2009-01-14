@@ -1,664 +1,251 @@
 ---
 jurisdiction: "OW"
 number: "774.11"
-title: "Verordnung über die Schiffahrt"
+title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/66895/de"
+version: "2009-01-15"
+source: "https://gdb.ow.ch/api/de/texts_of_law/774.11/versions/1617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13008"
-format: "pdf"
+format: "lexwork"
 ---
 
 774.11
-Verordnung
-über die Schiffahrt
-vom 26. Februar 19821
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 72 der Kantonsverfassung vom 19. Mai 19682 sowie
-Artikel 58 Absatz 1 des Bundesgesetzes über die Binnenschiffahrt (BSfG)
-vom 3. Oktober 19753, Artikel 1 des Wasserbaupolizeigesetzes vom 9. April
-18774 und Artikel 30 des Gesetzes über die Gerichtsorganisation vom
-4. März 19735,
-als Verordnung:
+Verordnung<br>über die Schifffahrt
 
-I. Geltungsbereich
-Art. 1
+(VSF)
 
-Ergänzende Anwendbarkeit
+vom 04.12.2008 (Stand 15.01.2009)
 
-1
+Der Kantonsrat des Kantons Obwalden,
 
-Diese Verordnung regelt die Schiffahrt auf den öffentlichen Gewässern des
-Kantons, soweit nicht Bundesrecht Anwendung findet.
-2
+in Ausführung von Artikel 48 Absatz 1 des Bundesgesetzes über die Binnenschifffahrt (BSG) vom 3. Oktober 1975[^1],
 
-Vorbehalten bleiben insbesondere die Vorschriften der interkantonalen
-Vereinbarung über die Schiffahrt auf dem Vierwaldstättersee.
-Art. 2
-
-Schiffbare Gewässer
-
-1
-
-Als schiffbare öffentliche Gewässer
-Alpnachersee und der Lungerersee.
-
-gelten
-
-der
-
-Sarnersee,
-
-der
-
-2
-
-Das Polizeidepartement kann die Schiffahrt zu sportlichen Zwecken mit
-zeitlicher Begrenzung auf andern öffentlichen Gewässern bewilligen, sofern
-das Gewässer aus Gründen des Naturschutzes und des Wasserstandes es
-erlaubt, das Ufer nicht beschädigt und der Fischbestand nicht gefährdet
-wird. Die Bewilligung kann mit Bedingungen und Auflagen verbunden
-werden.
-
-II. Zuständige Behörde
-Art. 3
-1
-2
-
-Regierungsrat
-
-Der Regierungsrat übt die Oberaufsicht über die Schiffahrt aus.
-
-Er ist nach Anhören der an der Schiffahrt besonders interessierten
-natürlichen und juristischen Personen sowie der Ufergemeinden
-insbesondere befugt:
-a. zum Erlass von Verkehrs- oder Zulassungsbeschränkungen ( Art. 3
-Abs. 2 BSfG),
-b. zum Erlass weiterer Vorschriften für Anlagen, die der Schiffahrt dienen
-( Art. 8 Abs. 1 BSfG und Art. 160 Abs. 1 BSVO6),
-c. zum Erlass besonderer örtlicher Vorschriften zur Gewährleistung der
-Sicherheit der Schiffahrt oder des Umweltschutzes (Art. 25 Abs. 3 BSfG),
-d. zum Erlass zusätzlicher Vorschriften für den Sturmwarn- und
-Rettungsdienst (Art. 26 BSfG),
-e. zur Bewilligung von Startgassen und Wasserflächen für das
-Wasserskifahren auf dem Alpnachersee (Art. 54 Abs. 2 BSVO),7
-f. zur Genehmigung des Richtplans über Anlagen für die Schiffahrt,
-
-Verordnung über die Schiffahrt
-
-774.11
-
-g. zum Erlass von Verboten oder Einschränkungen des Verkehrs mit
-Segelbrettern (Windsurfer).
-3
-
-Er ist befugt, Ausnahmen vom Richtplan zu bewilligen.
-
-Art. 48
-1
-
-Polizeidepartement
-
-Das Polizeidepartement übt die Aufsicht über die Schiffahrt aus.
-
-2
-
-Dem Polizeidepartement obliegen insbesondere:
-a. die Anordnung zum Setzen und Entfernen von Schiffahrtszeichen
-(Art. 36 BSVO),
-b. die Bewilligung zur Kennzeichnung nicht öffentlicher Häfen und
-Landestellen (Art 38. Abs. 3 BSVO),
-c. der Entzug der Ausweise für Schiffsführer und Besatzungen (Art. 20
-BSfG).
-Art. 4a9
-
-Schiffahrtsamt
-
-1
-Das Schiffahrtsamt vollzieht die Vorschriften über die Schiffahrt, sofern
-weder Bundesrecht noch kantonales Recht ausdrücklich eine andere
-Behörde oder Amtsstelle als zuständig erklären.
-2
-
-Dem Schiffahrtsamt obliegen insbesondere:
-a. die Entfernung festgefahrener, gesunkener und betriebsuntauglicher
-Schiffe oder anderer Gegenstände (Art. 6 BSfG),
-b. die Anordnung und Durchführung der Schiffsprüfungen sowie die
-Erteilung, die Verweigerung und der Entzug der Schiffsausweise und
-Kontrollschilder (Art. 10 bis 15 BSfG),
-c. die Durchführung der Führerprüfungen sowie die Erteilung und die
-Verweigerung der Ausweise für Schiffsführer und Besatzungen (Art. 16
-bis 21 BSfG),
-d. die Bewilligung von nautischen Veranstaltungen und Versuchsfahrten
-(Art. 27 BSfG und Art. 72 BSVO),
-e. die Bewilligung von Sondertransporten sowie von schwimmenden
-Anlagen oder Schwimmkörpern ohne Schiffsausweis (Art. 73 BSVO),
-f. die Bewilligung von Personentransporten auf Güterschiffen (Art 74
-BSVO),
-g. die Erteilung der Betriebsbewilligung für ausländische Schiffe (Art. 105
-BSVO),
-h. die Erteilung von Ausnahmebewilligungen (Art. 163 Abs. 1 Bst. b bis i
-und Art. 166 Abs. 3 BSVO),
-i. die Erteilung der Standplatzbewilligungen,
-k. die Bewilligungserteilung zum Erstellen kleinerer Anlagen, wie Bojen,
-Pfähle, Leitern, Bootskrane, Wasserungsstellen, feste Flosse ohne
-Uferverbindung,
-l. die Aufsicht über alle Schiffe und Anlagen.
-Art. 5
-
-Baudepartement
-
-1
-Das
-Baudepartement
-erstellt
-in
-Zusammenarbeit
-mit
-dem
-Polizeidepartement und den Ufergemeinden einen Richtplan über sämtliche
-Anlagen für die Schiffahrt, welcher der Genehmigung durch den
-Regierungsrat bedarf.
-2
-
-Es ist im Rahmen des Richtplans zuständig für die Bewilligungserteilung
-zur baulichen Inanspruchnahme öffentlicher Gewässer. Dies gilt
-insbesondere für Boots- und Badehütten, Boots- und Badestege, bauliche
-Vorkehren für die Schiffahrt am Ufer, Schiffahrtsrinnen und grössere
-Wasserungsstellen sowie Sprungtürme.
-
-Verordnung über die Schiffahrt
-
-Art. 6
-
-774.11
-
-Kantonspolizei
-
-1
-
-Die Kantonspolizei hat von sich aus oder auf Anzeige des Schiffahrtsamtes
-die Einhaltung der Vorschriften über die Schiffahrt zu überwachen und
-Fehlbare zur Rechenschaft zu ziehen (Art. 59 BSfG).10
-2
-Sie ist berechtigt, die Angetrunkenheit eines Schiffsführers festzustellen
-oder feststellen zu lassen. Artikel 55 des Bundesgesetzes über den
-Strassenverkehr11 und Artikel 138 bis 142 der Verordnung über die
-Zulassung von Personen und Fahrzeugen zum Strassenverkehr12 sind
-sinngemäss anwendbar.
-
-Art. 713
-
-Schiffsinspektoren
-
-1
-
-Der Regierungsrat bezeichnet den Schiffsinspektor und dessen
-Stellvertreter sowie allfällige Fachinspektoren, welche dem Schiffahrtsamt
-unterstellt sind.
-2
-Die Inspektoren sind im Rahmen der Aufgaben und nach Weisung des
-Schiffahrtsamtes für die technische Durchführung der Schiffs- und
-Schiffsführerprüfungen zuständig.
-
-Art. 8
-
-Widerruf der Bewilligung
-
-Die Bewilligungen können durch die Bewilligungsbehörde jederzeit
-widerrufen werden, wenn öffentliche Interessen dies erfordern, ferner bei
-missbräuchlicher Verwendung oder mangelhaftem Unterhalt der Anlagen
-oder bei Verzug in der Entrichtung der Gebühren.
-
-III. Ausübung der Schiffahrt
-Art. 9
-
-Standplatzpflicht
-
-1
-
-Für jedes immatrikulationspflichtige Schiff mit Standort im Kanton ist der
-Nachweis eines bewilligten Standplatzes zu erbringen.
-
-2
-
-Ein Standplatz ist nicht erforderlich, wenn der Nachweis erbracht ist, dass
-das Schiff nach jedem Gebrauch aus dem Wasser genommen und an einem
-geeigneten Ort (Garage, Unterstand, privater Platz usw.) abseits des Sees
-abgestellt wird. Auch bei diesen Abstellplätzen sind die öffentlichen
-Interessen zu beachten, insbesondere jene des Natur- und
-Landschaftsschutzes.
-Art. 10
-
-Standplätze
-
-1
-
-Als Standplätze, die dem dauernden Anlegen und Abstellen von Schiffen
-dienen, können bewilligt werden:
-a. Häfen, Bootssteganlagen, am See gelegene Bootshütten und Werften
-sowie einzelne Verankerungen am Ufer,
-b. Bojenfelder und Bojen,
-c. einzelne Trockenplätze auf geeigneten Ufergrundstücken.
-2
-
-Die bewilligten Standplätze werden auf Kosten des Bewilligungsinhabers
-vom Schiffahrtsamt14 mit einem numerierten Schild versehen.
-3
-
-Kantonseinwohner haben bei der Zuteilung neuer oder freiwerdender
-Standplätze in der Regel den Vorzug. Die zuständigen Behörden verfügen
-die entsprechenden Auflagen in der Bewilligung.15
+gestützt auf Artikel 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2],
 
-Verordnung über die Schiffahrt
+beschliesst:
 
-Art. 11
-
-774.11
-
-Anlegeplätze
-
-Als Anlegeplätze können Anlagen und Stellen bewilligt werden, die dem
-vorübergehenden Anlegen von Schiffen dienen.
-Art. 12
-
-Wasserungsstellen
-
-Als Wasserungsstellen, die dem Einbringen von Schiffen in ein Gewässer
-dienen, können Plätze bewilligt werden, die über die nötigen Nebenanlagen
-(z.B. Zufahrt, Parkplätze, Kran usw.) verfügen.
-Art. 13
-
-Sichtbarkeit der Befestigungsanlagen
-
-Die Befestigungsanlagen müssen in der Regel bei jedem Pegelstand über
-die Wasserlinie hinausragen.
-Art. 14
-
-Benützungspflicht
+# 1. Allgemeine Bestimmungen
 
-Das dauernde und vorübergehende Anlegen sowie das Wassern und
-Auswassern von Schiffen ist nur an den bewilligten Anlagen gestattet.
-Art. 1516
-Art. 1617
-
-Bewilligungen für die Inanspruchnahme öffentlicher Gewässer
-
-1
-Bewilligungen für die Inanspruchnahme öffentlicher Gewässer für Bauten
-und Anlagen der Schiffahrt können nur erteilt werden, wenn diese im
-Anlagebereich gemäss Richtplan liegen, gemeinschaftlich benutzt werden
-und die öffentlichen Interessen, insbesondere bezüglich Schiffahrt, Fischerei
-sowie Natur-, Ufer-, Gewässer- und Landschaftsschutz, nicht überwiegen.
-2
-Ausnahmebewilligungen können erteilt werden, wenn die Benützung einer
-gemeinschaftlichen Anlage nicht zumutbar ist und keine öffentlichen
-Interessen entgegenstehen.
-3
-
-Die Beseitigung von Bojen kann verfügt werden, wenn die
-Ersatzbeschaffung in einer gemeinschaftlichen Boots- oder Steganlage
-möglich und zumutbar ist.
-Art. 17
-1
-
-Übertragbarkeit der Bewilligung
-
-Die Bewilligung der Anlagen für die Schiffahrt ist nicht übertragbar.
-
-2
-
-Den Inhabern von gemeinschaftlichen Standplätzen steht das Recht zu, die
-einzelnen Plätze zu vermieten. Der Schiffsinhaber hat sich bei der
-Immatrikulation des Schiffes mit einer vom Inhaber der Anlage
-unterzeichneten Bescheinigung auszuweisen, dass ihm ein Platz vermietet
-ist. Beide sind verpflichtet, die Aufhebung des Mietvertrages sofort dem
-Schiffahrtsamt18 zu melden.
-Art. 18
-
-Beseitigung der Anlagen
-
-Das Schiffahrtsamt19 lässt unbewilligte oder gegen die Auflagen
-verstossende Anlagen nach erfolgloser Mahnung auf Kosten der Inhaber
-beseitigen.
-
-Verordnung über die Schiffahrt
+###### Art. 1 Geltungsbereich
 
-Art. 19
+<sup>1</sup> Diese Verordnung regelt die Schifffahrt auf den öffentlichen Gewässern des Kantons, soweit nicht Bundesrecht Anwendung findet.
 
-774.11
+<sup>2</sup> Vorbehalten bleiben insbesondere die Vorschriften der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee.
 
-Ausserkantonale Schiffe
+###### Art. 2 Schiffbare Gewässer
 
-1
+<sup>1</sup> Als schiffbare öffentliche Gewässer gelten der Sarnersee, der Alpnachersee, der Lungerersee und der Melchsee.
 
-Immatrikulationspflichtige Schiffe, die den Standort ausser Kanton haben,
-dürfen nur mit einer zusätzlichen kantonalen Bewilligung verkehren, sobald
-auf einem Gewässer die Zahl der Schiffe begrenzt ist (Art. 13 Abs. 3 BSfG).
-2
+<sup>2</sup> Das Sicherheits- und Sozialdepartement[^3] kann die Schifffahrt zu sportlichen Zwecken mit zeitlicher Begrenzung auf andern öffentlichen Gewässern bewilligen, sofern der Naturschutz und der Wasserstand nicht entgegenstehen, das Ufer nicht beschädigt und der Fischbestand nicht gefährdet wird.
 
-Die Bewilligung ist vor dem Einwassern beim Schiffahrtsamt20 einzuholen.
-Der Nachweis eines Standplatzes ist nicht erforderlich.
+###### Art. 3 Bewilligungen
 
-3
-
-Schiffe, die für den Vierwaldstättersee zugelassen sind, benötigen auf dem
-Alpnachersee keine zusätzliche Bewilligung.
-Art. 2021
-
-Kontrollschilder
+<sup>1</sup> Bewilligungen können unter Auflagen und Bedingungen erteilt werden.
 
-1
-Die Kontrollschilder werden dem Halter abgegeben und sind nicht
-übertragbar. Sie bleiben Eigentum des Staates.
-2
-Der Halter hat die ihm zugeteilten Kontrollschilder an seinem Schiff
-vorschriftsgemäss anzubringen und stets in gut lesbarem Zustand zu halten.
-3
+<sup>2</sup> Sie können durch die Bewilligungsbehörde jederzeit widerrufen werden, wenn öffentliche Interessen dies erfordern, ferner bei missbräuchlicher Verwendung oder mangelhaftem Unterhalt der Anlagen oder bei Verzug in der Entrichtung der Gebühren.
 
-Er hat die Kontrollschilder beim Schiffahrtsamt zu hinterlegen:
-a. wenn die Gültigkeit des Schiffsausweises erlischt oder das Schiff aus
-dem Verkehr genommen wird und
-b. bei Veräusserung des Schiffes.
-4
+# 2. Zuständigkeiten
 
-Über Kontrollschilder, die länger als zwölf Monate auf dem Schiffahrtsamt
-hinterlegt bleiben, kann neu verfügt werden.
-5
+###### Art. 4 Regierungsrat
 
-Beschädigte oder unlesbare Kontrollschilder sind auf Kosten des Halters
-durch das Schiffahrtsamt zu ersetzen.
-Art. 2122
+<sup>1</sup> Der Regierungsrat:
 
-Verwahrung
-a. Verwahrungsgründe
+- a. erlässt Verkehrs- oder Zulassungsbeschränkungen (Art. 3 Abs. 2 BSG);
+- b. erlässt weitere Vorschriften für Anlagen, die der Schifffahrt dienen (Art. 8 Abs. 4 BSG und Art. 160 Abs. 1 BSV[^4];
+- c. erlässt besondere örtliche Vorschriften zur Gewährleistung der Sicherheit der Schifffahrt oder des Umweltschutzes (Art. 25 Abs. 3 BSG);
+- d. erlässt zusätzliche Vorschriften für den Sturmwarn- und Rettungsdienst (Art. 26 BSG);
+- e. bewilligt Startgassen und Wasserflächen für das Wasserskifahren auf dem Alpnachersee (Art. 54 Abs. 2 BSV);
+- f. bezeichnet die für das Fahren mit Drachensegelbrettern oder ähnlichen Geräten freigegebenen Wasserflächen (Art. 54 Abs. 2bis BSV);
+- g. kann die Höchstgeschwindigkeit in der äusseren Uferzone aufheben (Art. 53 Abs. 4 BSV);
+- h. genehmigt den Richtplan über Anlagen für die Schifffahrt und bewilligt Ausnahmen.
 
-1
+<sup>2</sup> Er hört vorgängig die an der Schifffahrt besonders interessierten natürlichen und juristischen Personen sowie die Ufergemeinden an.
 
-Auf Kosten und Gefahr des Halters werden vom Schiffahrtsamt in
-Verwahrung genommen:
-a. Schiffe, die ohne Verkehrsberechtigung im Wasser liegen;
-b. Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und trotz
-Mahnung vom Halter nicht entfernt werden oder deren Halter unbekannt
-oder nicht erreichbar ist und
-c. die Schiffahrt hindernde Schiffe, die trotz Mahnung des Halters nicht
-entfernt werden.
-2
-Droht unmittelbar Gefahr für den Schiffsverkehr, so kann das
-Schiffahrtsamt ohne vorgängige Mitteilung an den Halter die notwendigen
-Massnahmen treffen.
+###### Art. 5 Sicherheits- und Sozialdepartement
 
-Art. 21a23
+<sup>1</sup> Das Sicherheits- und Sozialdepartement übt die Aufsicht über die Schifffahrt aus.
 
-b. Verfahren
+<sup>2</sup> Es:
 
-1
+- a. ordnet das Setzen und Entfernen von Schifffahrtszeichen an (Art. 36 BSV);
+- b. bewilligt die Kennzeichnung nicht öffentlicher Häfen und Landestellen (Art. 38 Abs. 3 BSV);
+- c. bewilligt nautische Veranstaltungen und Versuchsfahrten (Art. 27 BSG und Art. 72 BSV);
+- d. erteilt die Ausnahmebewilligungen nach Art. 20 Abs. 2 und Art. 23 dieser Verordnung sowie nach Art. 163 Abs. 1 Bst. b, f und k BSV.
 
-Der Halter wird von der Verwahrung benachrichtigt und aufgefordert, sein
-Schiff binnen angesetzter Frist abzuholen. Ist der Halter unbekannt oder
-nicht erreichbar, ergeht die Aufforderung im Amtsblatt.
-2
+###### Art. 6 Verkehrssicherheitszentrum Obwalden und Nidwalden
 
-Leistet der Halter binnen 30 Tagen seit der Aufforderung keine Folge, so
-wird das Schiff auf dessen Kosten verwertet.
-3
+<sup>1</sup> Das Verkehrssicherheitszentrum Obwalden und Nidwalden (VSZ) vollzieht die Vorschriften über die Schifffahrt, sofern weder Bundesrecht noch kantonales Recht ausdrücklich eine andere Behörde oder Amtsstelle als zuständig erklären.
 
-Der nach der Deckung der Verfahrenskosten verbleibende Erlös wird für
-den Berechtigten bei der Staatskasse hinterlegt. Nach Ablauf von fünf
-Jahren fällt der Erlös an den Kanton.
-Art. 22
-1
+<sup>2</sup> Es entscheidet insbesondere über die Zulassung von Personen und Fahrzeugen zur Schifffahrt und den Entzug von Ausweisen.
 
-Sturmwarn- und Rettungsdienst
+###### Art. 7 Bau- und Raumentwicklungsdepartement
 
-Der Kanton sorgt unter Beizug der an der Schiffahrt besonders
-interessierten natürlichen und juristischen Personen sowie der
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement erstellt in Zusammenarbeit mit dem Sicherheits- und Sozialdepartement und den Ufergemeinden einen Richtplan über sämtliche Anlagen für die Schifffahrt, welcher der Genehmigung durch den Regierungsrat bedarf.
 
-Verordnung über die Schiffahrt
+<sup>2</sup> Es ist im Rahmen des Richtplans zuständig für die Bewilligungserteilung zur baulichen Inanspruchnahme öffentlicher Gewässer. Dies gilt insbesondere für Boots- und Badehütten, Boots- und Badestege, bauliche Vorkehren für die Schifffahrt am Ufer, Schifffahrtsrinnen, Bojen und Wasserungsstellen sowie Sprungtürme.
 
-774.11
+###### Art. 8 Kantonspolizei
 
-Ufergemeinden für einen zweckmässigen Sturmwarn- und Rettungsdienst,
-wenn dieser sich bei einem Gewässer als notwendig erweist (Art. 26 BSfG).
-2
+<sup>1</sup> Die Kantonspolizei hat von sich aus oder auf Anzeige des VSZ die Einhaltung der Vorschriften über die Schifffahrt zu überwachen und Fehlbare zur Rechenschaft zu ziehen (Art. 59 BSG).
 
-Organisation und Durchführung obliegen dem Polizeidepartement.
+<sup>2</sup> Sie ist berechtigt, die Angetrunkenheit einer Schiffsführerin oder eines Schiffsführers festzustellen oder feststellen zu lassen. Art. 55 des Strassenverkehrsgesetzes (SVG)[^5] und Art. 10 bis 19 der Strassenverkehrskontrollverordnung (SKV)[^6] sind sinngemäss anwendbar.
 
-IV. Beschränkungen der Schiffahrt
-Art. 23
+<sup>3</sup> Sie:
 
-Geschwindigkeit
+- a. besorgt das Aufstellen, Anbringen und Entfernen der Schifffahrtszeichen;
+- b. sorgt für die Entfernung festgefahrener, gesunkener und betriebsuntauglicher Schiffe oder anderer Gegenstände (Art. 6 BSG);
+- c. verwahrt Schiffe gemäss Art. 17 Abs. 1 dieser Verordnung und trifft bei unmittelbarer Gefahr die Massnahmen nach Art. 17 Abs. 2 dieser Verordnung;
+- d. organisiert und führt den Sturmwarn- und Rettungsdienst nach Art. 19 dieser Verordnung durch.
 
-1
+# 3. Ausübung der Schifffahrt
 
-Auf dem Sarnersee und Lungerersee ist die Höchstgeschwindigkeit von
-10 km/h auf die innere Uferzone bis zum Abstand von 150 m vom Ufer, von
-Wasserpflanzenbeständen, die dem Ufer vorgelagert sind, oder von
-Einbauten im Gewässer beschränkt (Art. 53 BSVO). Auf dem Sarnersee ist
-nördlich der Linie Bruderklausenhof Wilen – Seehof Sachseln die Höchstgeschwindigkeit ebenfalls auf 10 km/h beschränkt. Ausserhalb dieser Zonen
-darf die Höchstgeschwindigkeit von 20 km/h nicht überschritten werden.
-2
-Die Geschwindigkeitsbeschränkung gilt nicht bei dienstlichem Einsatz der
-Polizei und der Armee sowie bei Rettungseinsätzen.
-3
-Die Geschwindigkeitsbeschränkung von 20 km/h gilt nicht bei Ausübung
-der Berufsfischerei sowie für die eidgenössisch konzessionierte Schiffahrt.
+###### Art. 9 Standplatz a. Pflicht
 
-Art. 24
+<sup>1</sup> Für jedes immatrikulationspflichtige Schiff mit Standort im Kanton ist der Nachweis eines bewilligten Standplatzes zu erbringen.
 
-Längsfahrten in der Uferzone
+###### Art. 10 b. Arten
 
-Längsfahrten in der inneren Uferzone sind gestattet (Art. 163 Abs. 1 Bst. a
-BSVO).
-Art. 25
+<sup>1</sup> Als Standplätze, die dem dauernden Anlegen und Abstellen von Schiffen dienen, können bewilligt werden:
 
-Wasserskifahren
+- a. Häfen, Bootssteganlagen, am See gelegene Bootshütten und Werften sowie einzelne Verankerungen am Ufer;
+- b. Bojenfelder und Bojen;
+- c. Trockenplätze auf geeigneten Ufergrundstücken;
+- d. Domizilplätze auf Binnengrundstücken (höchstens zwei je Parzelle).
 
-Das Fahren mit Wasserski oder ähnlichen Geräten ist nur auf dem
-Alpnachersee gestattet.
-Art. 26
+<sup>2</sup> Lagerplätze gemäss Absatz 1 Buchstabe c und d werden als Standplätze nur anerkannt, sofern die Gewähr besteht, dass die Schiffe nach Gebrauch aus dem Wasser genommen und auf dem bewilligten Lagerplatz abgestellt werden. Bei der Bewilligung dieser Plätze sind die öffentlichen Interessen zu beachten, insbesondere jene des Natur- und Landschaftsschutzes.
 
-Fluggeräte und Sonderfahrzeuge
+<sup>3</sup> Kantonseinwohnerinnen oder Kantonseinwohner haben bei der Zuteilung neuer oder freiwerdender Standplätze in der Regel den Vorzug. Die zuständigen Behörden verfügen die entsprechenden Auflagen in der Bewilligung.
 
-1
+###### Art. 11 Benützungspflicht bewilligter Anlagen
 
-Das Schleppen von Fluggeräten (Flugdrachen, Deltasegler usw.) ist
-verboten (Art. 54 Abs. 6 BSVO).
-2
+<sup>1</sup> Das dauernde und vorübergehende Anlegen sowie das Wassern und Auswassern von Schiffen ist nur an den bewilligten Anlagen gestattet.
 
-Amphibienfahrzeuge, Wasserflugzeuge, Tragflügel- und Unterseeboote
-sind nicht zugelassen (Art. 96 Abs. 2 BSVO). Das Polizeidepartement kann
-aus sachlichen Gründen Ausnahmebewilligungen erteilen.
+###### Art. 12 Bewilligungen für die Inanspruchnahme öffentlicher Gewässer
 
-V. Gewerbsmässige Schiffahrt
-Art. 27
+<sup>1</sup> Bewilligungen für die Inanspruchnahme öffentlicher Gewässer für Bauten und Anlagen der Schifffahrt können nur erteilt werden, wenn diese im Anlagebereich gemäss Richtplan liegen, gemeinschaftlich benutzt werden und die öffentlichen Interessen, insbesondere bezüglich Schifffahrt, Fischerei sowie Natur-, Ufer-, Gewässer- und Landschaftsschutz, nicht überwiegen.
 
-Schulen
+<sup>2</sup> Ausnahmebewilligungen können erteilt werden, wenn die Benützung einer gemeinschaftlichen Anlage nicht zumutbar ist und keine öffentlichen Interessen entgegenstehen.
 
-1
+<sup>3</sup> Die Beseitigung von Bojen kann verfügt werden, wenn die Ersatzbeschaffung in einer gemeinschaftlichen Boots- oder Steganlage möglich und zumutbar ist.
 
-Für den gewerbsmässigen Betrieb von Schiffsführer-, Wasserski- und
-Surfschulen oder ähnlichen Unternehmungen bedarf es einer Bewilligung
-des Schiffahrtsamtes24.
-2
+###### Art. 13 Übertragbarkeit der Bewilligung
 
-Die Bewilligung wird erteilt, wenn der Ausbildner:
-a. das 20. Altersjahr zurückgelegt hat;
-b. den Führerausweis zum Führen des entsprechenden Schiffes seit
-mindestens zwei Jahren besitzt;
-c. Gewähr für eine einwandfreie Führung der Schule bietet;
-d. über die entsprechenden Einrichtungen sowie insbesondere über die
-Wasserungs- und Standplatzbewilligung verfügt;
-e. den Nachweis einer genügenden Haftpflichtversicherung erbringt;
-f. sich über das Brevet I der Schweizerischen Lebensrettungsgesellschaft
-(SLRG) ausweisen kann.
+<sup>1</sup> Die Bewilligung der Anlagen für die Schifffahrt ist nicht übertragbar.
 
-Verordnung über die Schiffahrt
+<sup>2</sup> Den Inhaberinnen oder Inhabern von gemeinschaftlichen Standplätzen steht das Recht zu, die einzelnen Plätze zu vermieten. Die Schiffsinhaberin oder der Schiffsinhaber hat sich bei der Immatrikulation des Schiffs mit einer von der Inhaberin oder vom Inhaber der Anlage unterzeichneten Bescheinigung auszuweisen, dass ihr bzw. ihm ein Platz vermietet ist. Beide sind verpflichtet, die Aufhebung des Mietvertrags sofort dem VSZ zu melden.
 
-774.11
+###### Art. 14 Beseitigung der Anlagen
 
-3
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement lässt unbewilligte oder gegen die Auflagen verstossende Anlagen nach erfolgloser Mahnung auf Kosten der Inhaberin oder des Inhabers beseitigen.
 
-Der Betrieb darf nicht zu unzumutbaren Belästigungen führen und die
-Fischerei nicht beeinträchtigen.
-4
+###### Art. 15 Ausserkantonale Schiffe
 
-Die Bewilligung kann mit Auflagen und Bedingungen verbunden,
-widerrufen oder verweigert werden.
-Art. 28
+<sup>1</sup> Immatrikulationspflichtige Schiffe, die den Standort ausser Kanton haben, dürfen nur mit einer zusätzlichen kantonalen Bewilligung verkehren, sobald auf einem Gewässer die Zahl der Schiffe begrenzt ist (Art. 13 Abs. 3 BSG).
 
-Bootsvermietung
+<sup>2</sup> Die Bewilligung ist vor dem Einwassern beim VSZ einzuholen. Der Nachweis eines Standplatzes ist nicht erforderlich.
 
-1
+###### Art. 16 Kontrollschilder
 
-Für den gewerbsmässigen Betrieb einer Bootsvermietung bedarf es einer
-Bewilligung des Schiffahrtsamtes25.
-2
-
-Die Bewilligung wird erteilt, wenn der Inhaber:
-a. über die entsprechenden Anlagen verfügt;
-b. Gewähr für eine einwandfreie Führung des Betriebes bietet;
-c. den Nachweis einer genügenden Haftpflichtversicherung erbringt.
-3
+<sup>1</sup> Die Kontrollschilder werden der Halterin oder dem Halter abgegeben und sind nicht übertragbar. Sie bleiben Eigentum des Staats.
 
-Die Bewilligung kann mit Auflagen und Bedingungen verbunden,
-widerrufen oder verweigert werden.
-VI. Übergangs- und Schlussbestimmungen26
-Art. 28a27
-
-Übergangsbestimmung
-
-1
-
-Bestehende Bauten und Anlagen ohne Bewilligung, welche vor 1983
-erstellt wurden und die Voraussetzungen für eine Bewilligungserteilung nach
-Art. 16 Abs. 1 und 2 dieser Verordnung nicht erfüllen, sowie seit 1983
-bestehende Standplätze ohne Bewilligung werden auf Zusehen hin
-geduldet, wenn nicht überwiegende öffentliche Interessen entgegenstehen.
-Sie dürfen unterhalten werden. Im übrigen werden sie wie die bewilligten
-Bauten, Anlagen und Standplätze behandelt.
-2
-
-Die Beseitigung solcher Bauten, Anlagen und Standplätze wird verfügt,
-wenn überwiegende öffentliche Interessen dies erfordern.
-Art. 2928
-Art. 3029
-
-Rechtsmittel
-
-1
-
-Gegen Verfügungen des Schiffahrtsamtes kann binnen 20 Tagen schriftlich
-beim Polizeidepartement Beschwerde eingereicht werden.
-2
-
-Verfügungen und Entscheide der Departemente können binnen 20 Tagen
-mit Beschwerde an den Regierungsrat schriftlich und begründet angefochten
-werden.
-Art. 31
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Verordnung werden die ihr widersprechenden
-Vorschriften aufgehoben, insbesondere:
-a. die Verordnung über die Schiffahrt auf den öffentlichen Gewässern vom
-26. April 197330,
-b. die Ausführungsbestimmungen zur Verordnung über die Schiffahrt auf
-den öffentlichen Gewässern (Verbot des Fliegens mit Hängegleitern)
-vom 1. Juli 197531,
-c. der Regierungsratsbeschluss betreffend die Bewilligungspflicht für Schiffund Badehütten, Bootsstege, Badeflosse, Bojen und andere Anlagen auf
-öffentlichen Gewässern vom 4. Juli 196732.
-
-Verordnung über die Schiffahrt
-
-Art. 32
-
-Inkrafttreten und Vollzug
-
-1
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.33
-
-2
-
-Er wird mit dem Vollzug beauftragt.
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-
-774.11
-
-LB XVIII, 94; geändert durch Nachtrag vom 15. September 1988, in Kraft seit 1. Januar
-1989 (LB XX, 230), Nachtrag vom 16. Dezember 1993, in Kraft seit 1. Februar 1994
-(LB XXII, 372), das Gesetz über die Schiffssteuer vom 27. April 2001, in Kraft seit
-1. Juli 2001 (ABl 2001, Anhang: Abstimmungsvorlage vom 10. Juni 2001, S. 20), die
-Wasserbauverordnung vom 31. Mai 2001, in Kraft seit 1. Januar 2002 (ABl 2001,
-Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 32), und Nachtrag zum
-Wasserbaugesetz vom 1. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005,
-1518)
-GDB 101
-SR 747.201
-LB II, 259
-LB XIII, 61
-Verordnung über die Schiffahrt auf schweizerischen Gewässern (BSV) vom 8. November 1978 (SR 747.201.1)
-Geändert durch Nachtrag vom 15. September 1988
-Fassung gemäss Nachtrag vom 15. September 1988
-Eingefügt durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-SR 741.01
-SR 741.51
-Fassung gemäss Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 16. Dezember 1993
-Aufgehoben durch Art. 24 der Wasserbauverordnung vom 31. Mai 2001
-Fassung gemäss Nachtrag vom 16. Dezember 1993
-Geändert durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-Fassung gemäss Nachtrag vom 15. September 1988
-Fassung gemäss Nachtrag vom 15. September 1988
-Eingefügt durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 15. September 1988
-Geändert durch Nachtrag vom 16. Dezember 1993
-Eingefügt durch Nachtrag vom 16. Dezember 1993
-Aufgehoben durch Nachtrag zum Wasserbaugesetz vom 1. Dezember 2005
-Fassung gemäss Nachtrag vom 15. September 1988
-LB XIV, 210
-LB XV, 214
-LB XII, 39
-Vom Regierungsrat auf 1. Mai 1982 in Kraft gesetzt
+<sup>2</sup> Die Halterin oder der Halter hat die ihr bzw. ihm zugeteilten Kontrollschilder am Schiff vorschriftsgemäss anzubringen und stets in gut lesbarem Zustand zu halten.
+
+<sup>3</sup> Die Kontrollschilder sind beim VSZ zu hinterlegen:
+
+- a. wenn die Gültigkeit des Schiffsausweises erlischt oder das Schiff aus dem Verkehr genommen wird;
+- b. bei Veräusserung des Schiffs.
+
+<sup>4</sup> Über Kontrollschilder, die länger als zwölf Monate beim VSZ hinterlegt bleiben, kann neu verfügt werden.
+
+<sup>5</sup> Beschädigte oder unlesbare Kontrollschilder sind auf Kosten der Halterin oder des Halters durch das VSZ zu ersetzen.
+
+###### Art. 17 Verwahrung a. Verwahrungsgründe
+
+<sup>1</sup> Auf Kosten und Gefahr der Halterin oder des Halters werden auf Anordnung des VSZ durch die Kantonspolizei in Verwahrung genommen:
+
+- a. Schiffe, die ohne Verkehrsberechtigung im Wasser liegen;
+- b. Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und trotz Mahnung von der Halterin oder vom Halter nicht entfernt werden oder deren Halterin oder Halter unbekannt oder nicht erreichbar ist;
+- c. die Schifffahrt hindernde Schiffe, die trotz Mahnung der Halterin oder des Halters nicht entfernt werden.
+
+<sup>2</sup> Droht unmittelbar Gefahr für den Schiffsverkehr, so kann die Kantonspolizei ohne vorgängige Mitteilung an die Halterin oder den Halter die notwendigen Massnahmen treffen.
+
+###### Art. 18 b. Verfahren
+
+<sup>1</sup> Die Halterin oder der Halter wird von der Verwahrung benachrichtigt und aufgefordert, ihr bzw. sein Schiff binnen angesetzter Frist abzuholen. Ist die Halterin oder der Halter unbekannt oder nicht erreichbar, wird die Aufforderung im Amtsblatt veröffentlicht.
+
+<sup>2</sup> Leistet die Halterin oder der Halter binnen 30 Tagen seit der Aufforderung keine Folge, so wird das Schiff auf deren beziehungsweise dessen Kosten verwertet.
+
+<sup>3</sup> Der nach der Deckung der Verfahrenskosten verbleibende Erlös wird für die Berechtigten bei der Finanzverwaltung hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös an den Kanton.
+
+###### Art. 19 Sturmwarn- und Rettungsdienst
+
+<sup>1</sup> Der Kanton sorgt unter Beizug der an der Schifffahrt besonders interessierten natürlichen und juristischen Personen sowie der Ufergemeinden für einen zweckmässigen Sturmwarn- und Rettungsdienst, wenn dieser sich bei einem Gewässer als notwendig erweist (Art. 26 BSG).
+
+<sup>2</sup> Organisation und Durchführung obliegen der Kantonspolizei.
+
+# 4. Beschränkungen der Schifffahrt
+
+###### Art. 20 Geschwindigkeit
+
+<sup>1</sup> Auf dem Sarnersee und Lungerersee ist die Höchstgeschwindigkeit von 10 km/h auf die innere Uferzone bis zum Abstand von 150 m vom Ufer, von Wasserpflanzenbeständen, die dem Ufer vorgelagert sind, oder von Einbauten im Gewässer beschränkt (Art. 53 BSV). Auf dem Sarnersee ist nördlich der Linie Kurhaus am See Wilen – Seehof Sachseln die Höchstgeschwindigkeit ebenfalls auf 10 km/h beschränkt. Ausserhalb dieser Zonen darf die Höchstgeschwindigkeit von 20 km/h nicht überschritten werden.
+
+<sup>2</sup> Die Geschwindigkeitsbeschränkung gilt nicht bei dienstlichem Einsatz der Polizei, der Armee, bei Rettungseinsätzen sowie bei Vorliegen einer Ausnahmebewilligung.
+
+<sup>3</sup> Die Geschwindigkeitsbeschränkung von 20 km/h gilt nicht bei der Ausübung der Berufsfischerei sowie für die eidgenössisch konzessionierte Schifffahrt.
+
+###### Art. 21 Längsfahrten in der Uferzone
+
+<sup>1</sup> Längsfahrten in der inneren Uferzone sind gestattet (Art. 163 Abs. 1 Bst. a BSV).
+
+###### Art. 22 Wasserskifahren
+
+<sup>1</sup> Das Fahren mit Wasserski oder ähnlichen Geräten ist nur auf dem Alpnachersee gestattet.
+
+###### Art. 23 Fluggeräte und Sonderfahrzeuge
+
+<sup>1</sup> Wasserflugzeuge, Tragflügel- und Unterseeboote sind nicht zugelassen. Das Sicherheits- und Sozialdepartement kann aus sachlichen Gründen Ausnahmebewilligungen erteilen.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### Art. 24 Übergangsbestimmung
+
+<sup>1</sup> Bestehende Bauten und Anlagen ohne Bewilligung, welche vor 1983 erstellt wurden und die Voraussetzungen für eine Bewilligungserteilung nach Art. 12 Abs. 1 und 2 dieser Verordnung nicht erfüllen, sowie seit 1983 bestehende Standplätze ohne Bewilligung werden auf Zusehen hin geduldet, wenn nicht überwiegende öffentliche Interessen entgegenstehen. Sie dürfen unterhalten werden. Im Übrigen werden sie wie die bewilligten Bauten, Anlagen und Standplätze behandelt.
+
+<sup>2</sup> Die Beseitigung solcher Bauten, Anlagen und Standplätze wird verfügt, wenn überwiegende öffentliche Interessen dies erfordern.
+
+###### Art. 25 Änderung bisherigen Rechts
+
+<sup>1</sup> ...[^7]
+
+###### Art. 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Schifffahrt vom 26. Februar 1982[^8] wird aufgehoben.
+
+###### Art. 27 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9]
+
+OGS 2008, 111
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.12.2008 | 15.01.2009 | Erlass | Erstfassung | OGS 2008, 111 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.12.2008 | 15.01.2009 | Erstfassung | OGS 2008, 111 |
+
+[^1]: SR 747.201
+[^2]: GDB 101.0
+[^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^4]: Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978 (SR 747.201.1)
+[^5]: SR 741.01
+[^6]: SR 741.013
+[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2008, 111 konsultiert werden
+[^8]: OGS 1983, 36, OGS 1989, 84, OGS 1993, 142, OGS 2001, 81, OGS 2001, 82, OGS 2005, 83
+[^9]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 6)
