@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/54681/fr"
+version: "2009-01-26"
+source: "https://www.lexfind.ch/tolv/54682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-1er janvier 2009
+26 janvier 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -57,7 +57,7 @@ Fenin-Vilars-Saules, Fontainemelon,
 Fontaines, Fresens, Gorgier, La Brévine,
 La Chaux-du-Milieu, La Côte-aux-Fées,
 La Sagne, La Tène, Le CerneuxPéquignot, Le Pâquier, Les Geneveyssur-Coffrane, Les Hauts-Geneveys, Les
-Ponts-de-Martel, Les Verrières,
+Ponts-de-Martel, Les Verrières, Lignières,
 Montalchez, Montmollin, Rochefort,
 Savagnier, Saint-Aubin-Sauges, Val-deTravers (localités de Boveresse, Buttes,
 Les Bayards, Môtiers et Saint-Sulpice),
@@ -71,8 +71,8 @@ FO 2004 No 85
 1)
 RSN 731.270
 2)
-Teneur selon A du 18 juin 2008 (FO 2008 N° 31), A du 27 août 2008 (FO 2008 N° 42) et A
-du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 27 août 2008 (FO 2008 N° 42), A du 22 décembre 2008 (FO 2008 N° 58)
+et A du 26 janvier 2009 (FO 2009 N° 4)
 
 1
 
@@ -110,10 +110,6 @@ Une petite partie isolée du Landeron
 SI Le Landeron
 
 Le Landeron
-
-SI Lignières
-
-Lignières
 
 SI Peseux
 
@@ -166,6 +162,9 @@ Entrée en vigueur
 et publication
 
 Art. 7
+
+2
+
 2
 
 1
@@ -174,5 +173,3 @@ Le présent arrêté entre en vigueur le 27 octobre 2004.
 
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-2
