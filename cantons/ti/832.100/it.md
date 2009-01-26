@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "832.100"
 title: "Legge concernente l’istituzione dell’azienda cantonale dei rifiuti"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108092/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/108107/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20408"
 format: "pdf"
 ---
+
+9.2.1.2: L concernente l'istituzione dell'azienda cantonale dei rifiuti (LACR) - 24 marzo 2004
 
 9.2.1.2
 Legge
@@ -197,6 +199,14 @@ h) designa il Dipartimento preposto al controllo dei contratti di prestazione;
 i) approva l’alienazione dei beni immobili di cui all’art. 14 lett. e);
 l) fissa le tasse come all’art. 24;
 m) accorda all’ACR le necessarie fideiussioni.
+[1]
+Capitolo IIIa
+Rimedi di diritto
+Autorità di ricorso
+[2]
+Art. 21a
+Contro le decisioni di diritto amministrativo dell’ACR è dato ricorso al Tribunale cantonale
+amministrativo.
 Capitolo IV
 Finanziamento
 Principi
@@ -210,6 +220,7 @@ Le tasse di smaltimento sono ﬁssate annualmente sulla base dei contratti di pr
 relativa attività e nel rispetto delle disposizioni legali. La tenuta della contabilità analitica è obbligatoria.
 2
 Il fabbisogno dell’ACR, definito in base ai contratti di prestazione, è fisso.
+
 Limite per le tasse in regime di monopolio
 1
 Art. 24
@@ -221,7 +232,6 @@ amministrazione dell’ACR.
 3
 Il Consiglio di Stato può ﬁssare analoghi limiti anche ai privati che consegnano riﬁuti artigianali e industriali
 comparabili per genere ai rifiuti urbani e agli altri rifiuti il cui smaltimento è affidato all’ACR.
-
 Capitolo V
 Disposizioni transitorie e finali
 Costituzione dell’ACR - Scioglimento
@@ -266,20 +276,26 @@ legislativo sottoposto a referendum facoltativo.
 L’inizio dei lavori dell’impianto potrà aver luogo solo dopo lo stanziamento del sussidio speciale di cui al
 cpv. 1.
 Abrogazione di legge
-Art. 291)
+[3]
+Art. 29
 La legge concernente l’istituzione di un Ente per lo smaltimento dei riﬁuti del Sottoceneri del 20
 giugno 1988 è abrogata a far tempo della decisione del Consiglio di Stato di cui all’art. 25.
 Entrata in vigore
 Art. 30
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.2)
+[4]
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicata nel BU 2004, 219.
 
-Note:
-1)
-Abrogazione formale con eﬀetto 1° gennaio 2007 della L conc. l’istituzione di un Ente per lo
-smaltimento dei rifiuti del Sottoceneri del 20 giugno 1988 - BU 2007, 487.
-2)
+[1]
+[2]
+[3]
 
+Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+
+Abrogazione formale con eﬀetto 1° gennaio 2007 della L concernente l’istituzione di un Ente per lo
+smaltimento dei rifiuti del Sottoceneri del 20 giugno 1988 - BU 2007, 487.
+[4]
 Entrata in vigore: 21 maggio 2004 - BU 2004, 219.
