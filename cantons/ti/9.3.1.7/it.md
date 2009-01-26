@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "9.3.1.7"
 title: "Legge cantonale sulla protezione della natura"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106411/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/106422/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20240"
 format: "pdf"
 ---
+
+9.3.1.7: L cantonale sulla protezione della natura - 12 dicembre 2001
 
 9.3.1.7
 Legge
@@ -372,7 +374,7 @@ vigore finché la relativa decisione sia passata in giudicato.
 Espropriazione
 Art. 39
 II Cantone e i comuni possono procedere in via espropriativa qualora lo scopo della protezione
-non possa altrimenti essere conseguito. E’ applicabile l a Legge cantonale di espropriazione dell’8 marzo
+non possa altrimenti essere conseguito. E’ applicabile la Legge cantonale di espropriazione dell’8 marzo
 1971.
 TITOLO VI
 Inosservanza della legge e rimedi giuridici
@@ -399,9 +401,11 @@ Le contravvenzioni punite a norma dell’articolo 24a della Legge federale sulla
 paesaggio e le contravvenzioni al diritto cantonale sono perseguite dal Dipartimento competente secondo la
 Legge di procedura per le contravvenzioni del 19 dicembre 1994.
 Confisca
-Art. 421) Oggetti costituenti il prodotto o il proﬁtto di un reato punibile a norma degli articoli 24 e 24a della
-Legge federale sulla protezione della natura e del paesaggio e 40 di questa legge sono soggetti a conﬁsca,
-in analogia all’articolo 69 del Codice penale svizzero.
+[1]
+Art. 42
+Oggetti costituenti il prodotto o il proﬁtto di un reato punibile a norma degli articoli 24 e 24a
+della Legge federale sulla protezione della natura e del paesaggio e 40 di questa legge sono soggetti a
+confisca, in analogia all’articolo 69 del Codice penale svizzero.
 Obbligo di ripristino
 1
 Art. 43
@@ -431,12 +435,13 @@ a) istanze ricorsuali
 1
 Art. 45
 Contro le decisioni dei Municipi è dato ricorso al Consiglio di Stato.
-2
-Contro le decisioni del Consiglio di Stato in materia di protezione delle componenti naturali è dato ricorso al
-Tribunale cantonale amministrativo.2)
+[2]
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 3
 Ove la decisione non venga pubblicata, il termine di ricorso di 30 giorni decorre dalla notiﬁca. II ricorso non
 ha effetto sospensivo.
+2
+
 b) legittimazione
 1
 Art. 46
@@ -452,7 +457,8 @@ cantonali contro decisioni prese in sede di pianificazione dell’utilizzazione.
 4
 Sono altresì legittimate a ricorrere le associazioni d’importanza cantonale che esistono da più di dieci anni
 e che si occupano per statuto della protezione della natura e del paesaggio, della conservazione dei
-monumenti storici o di scopi affini puramente ideali.3)
+[3]
+monumenti storici o di scopi affini puramente ideali.
 TITOLO VII
 Disposizioni transitorie e finali
 Regolamenti
@@ -483,24 +489,18 @@ Entrata in vigore
 Art. 49
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge e il suo allegato
 sono pubblicati nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+[4]
 2
-ll Consiglio di Stato ne fissa la data di entrata in vigore. 4)
+ll Consiglio di Stato ne fissa la data di entrata in vigore.
 
 Pubblicato nel BU 2002, 61.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
-
-2)
-
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 234.
-
-3)
-
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40; precedente modifica: BU 2006, 234.
 Errata corrige: articolo 46 cpv. 4 - BU 2007, 683.
-
-4)
-
 Entrata in vigore: 1° marzo 2002 - BU 2002, 68.
