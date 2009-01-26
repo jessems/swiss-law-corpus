@@ -3,18 +3,20 @@ jurisdiction: "TI"
 number: "722.300"
 title: "Legge sulle acque sotterranee"
 lang: "it"
-version: "1979-04-01"
-source: "https://www.lexfind.ch/tolv/122705/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/122720/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22117"
 format: "pdf"
 ---
+
+9.1.3.2: L sulle acque sotterranee - 12 settembre 1978
 
 9.1.3.2
 Legge
 sulle acque sotterranee
 (del 12 settembre 1978)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 2 giugno 1970 n. 1649 del Consiglio di Stato;
 richiamato l’ art. 99 della Legge di applicazione del Codice civile svizzero,
 d e c r e t a :
@@ -27,7 +29,8 @@ art. 99 della Legge di applicazione e complemento del Codice civile svizzero, ad
 disciplinate dall’ art. 704 del Codice civile svizzero.
 Capitolo II
 Catasto delle acque sotterranee
-Formazione; Dipartimento competente
+Formazione;
+Dipartimento competente
 Art. 2
 Il Dipartimento competente, detto in seguito Dipartimento, allestisce e aggiorna un catasto delle
 acque sotterranee per tutto il territorio del Cantone.
@@ -40,7 +43,8 @@ sotterranee sono presenti in misura rilevante;
 b) di un registro dei diritti di captazione preesistenti alla entrata in vigore della presente legge, e di quelli di
 captazione concessi o autorizzati in virtù della stessa, esclusi quelli di cui all’ art. 28;
 c) dei documenti giustificativi.
-Delimitazione delle zone e accertamento dei diritti preesistenti
+Delimitazione delle zone e accertamento
+dei diritti preesistenti
 a) Procedura preliminare
 1La carta di cui all’ art. 3, lett. a) è pubblicata per un periodo di tre mesi nei Comuni interessati,
 Art. 4
@@ -57,19 +61,24 @@ Ricorsi
 1I ricorsi contro il catasto possono essere proposti al Dipartimento entro 30 giorni dalla scadenza
 Art. 6
 del periodo di pubblicazione.
-2I ricorsi contro la decisione del Dipartimento devono essere presentati entro 30 giorni al Consiglio di Stato,
-che decide inappellabilmente.
+2
+I ricorsi contro la decisione del Dipartimento devono essere presentati entro 30 giorni al Consiglio di
+[1]
+Stato.
 3La procedura di ricorso è disciplinata dalla legge di procedura per le cause amministrative.
 4È riservato l’ art. 8.
 Decadenza
+
 1I diritti che non sono fatti valere nel termine di ricorso decadono.
 Art. 7
 2L’ avviso di pubblicazione del catasto deve avvertire gli interessati delle conseguenze della decorrenza
 infruttuosa dei termini.
 
-Diritti acquisiti e privati; contestazioni; perenzione
+Diritti acquisiti e privati;
+contestazioni; perenzione
 1Per le contestazioni sull’ esistenza o l’ ampiezza dei diritti privati o acquisiti l’ Autorità
-Art. 8
+Art.
+8
 amministrativa assegna agli interessati un termine di almeno tre mesi per far valere le loro ragioni davanti al
 giudice civile.
 2È perenta l’ azione che non sia proposta nel termine assegnato.
@@ -92,13 +101,15 @@ edilizia e sanitaria.
 A. Concessione
 Oggetto
 1Sono soggette a concessione le captazioni di acque sotterranee in misura superiore a
-Art. 12
+Art.
+12
 cinquanta litri il minuto.
 2Sono riservati i casi speciali di cui all’ art. 28.
 Domanda
 a) Contenuto
 1La domanda dev’ essere presentata al Consiglio di Stato per il tramite del Dipartimento
-Art. 13
+Art.
+13
 corredata dei documenti stabiliti dal regolamento d’ applicazione.
 2Della presentazione della domanda è dato avviso nel Foglio ufficiale e all’ albo dei Comuni interessati.
 b) Pubblicazione
@@ -108,7 +119,8 @@ Art. 14
 Quando vi siano evidenti ragioni d’ interesse pubblico il Consiglio di Stato può respingere la
 domanda senza la pubblicazione di cui all’ art. 13.
 d) Opposizione
-Art. 15
+Art.
+15
 Eventuali opposizioni devono essere presentate al Consiglio di Stato per il tramite del
 Dipartimento entro 15 giorni dalla scadenza del periodo di pubblicazione. L’ opposizione può essere
 formulata:
@@ -122,12 +134,14 @@ e) Decisione
 1Le opposizioni sono intimate al richiedente, con l’ assegnazione di un termine perentorio per le
 Art. 16
 osservazioni.
-2Il Consiglio di Stato decide inappellabilmente sulla domanda e sulle eventuali opposizioni tenendo conto
-della migliore utilizzazione dell’ acqua nell’ interesse della collettività.
+2
+Il Consiglio di Stato decide sulla domanda e sulle eventuali opposizioni tenendo conto della migliore
+
+[2]
+utilizzazione dell’acqua nell’interesse della collettività.
 3Le contestazioni di natura civile sono rinviate al giudice civile.
 4Se la concessione comporta un’ espropriazione, è applicabile la legge cantonale relativa.
 5La concessione è data con la riserva dei diritti dei terzi.
-
 Contenuto della concessione
 1L’ atto di concessione ﬁssa le condizioni di utilizzazione: esso indica particolarmente i modi e i
 Art. 17
@@ -181,23 +195,26 @@ Sono soggette ad autorizzazione le captazioni di acqua sotterranea ﬁno a cinqu
 o fino a duecentocinquanta litri il minuto se destinate all’ irrigazione di fondi agricoli.
 Domanda
 a) contenuto
-Art. 24
+Art.
+24
 La domanda dev’ essere presentata al Dipartimento corredata dei documenti stabiliti dal
 regolamento d’ applicazione.
 b) decisione e ricorso
 1Il Dipartimento decide sentito l’ avviso dei Comuni e dei Consorzi di Comuni interessati.
 Art. 25
-2Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di Stato, la cui
-decisione è inappellabile.
+2
+
+Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di Stato.
 3L’ autorizzazione è data con la riserva dei diritti dei terzi.
+
+[3]
+
 Contenuto dell’ autorizzazione
 1L’ autorizzazione stabilisce le condizioni d’ utilizzazione e la durata e in particolare i modi e i
 Art. 26
 tempi di captazione dell’ acqua, i quantitativi e gli scopi dell’ utilizzazione.
-
 2L’ autorizzazione può avere durata massima di cinque anni.
 3L’ autorizzazione è personale; non è trasferibile senza il consenso del Dipartimento.
-
 Modifica o revoca
 1L’ autorizzazione può essere modiﬁcata o revocata in ogni tempo quando ciò sia imposto da un
 Art. 27
@@ -227,7 +244,8 @@ Gli enti di diritto pubblico sono esenti da tasse.
 Capitolo IV
 Disposizioni varie, penalità
 
-Sondaggi, trivellazioni, scavi importanti
+Sondaggi, trivellazioni,
+scavi importanti
 1I sondaggi, le trivellazioni o gli scavi in genere nelle zone di presenza delle acque sotterranee
 Art. 31
 devono essere autorizzati dal Dipartimento; sono riservate le norme della legge federale contro l’
@@ -238,8 +256,10 @@ Vigilanza; ricorso
 Art. 32
 2In particolare esso può ispezionare, in ogni tempo, gli impianti di captazione privati e pubblici, veriﬁcare il
 funzionamento o ordinare le misure del caso.
-3Contro le decisioni del Dipartimento può essere interposto ricorso nel termine di quindici giorni al Consiglio
-di Stato, che decide inappellabilmente.
+3
+Contro le decisioni del Dipartimento è dato ricorso nel termine di quindici giorni al Consiglio di Stato, le cui
+[4]
+decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
 Penalità
 1I contravventori alle norme della presente legge sono punibili con multa ﬁno a fr. 20’000.-Art. 33
 secondo le norme della Legge di procedura per le contravvenzioni, dal Dipartimento competente.
@@ -248,10 +268,21 @@ che hanno commesso l’ infrazione nell’ esercizio aziendale.
 Capitolo V
 Norme finali
 Entrata in vigore
+
 Art. 34
 Decorsi i termini per l’ esercizio del diritto di referendum, la legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone. Il Consiglio di Stato ne fissa l’ entrata in vigore.
 
 Messa in vigore a contare dal 1° aprile 1979.
 
-Pubblicata nel BU 79, 53.
+Pubblicata nel BU 1979, 53.
+
+[1]
+[2]
+[3]
+[4]
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
