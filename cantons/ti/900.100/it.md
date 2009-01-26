@@ -1,291 +1,292 @@
 ---
 jurisdiction: "TI"
 number: "900.100"
-title: "Legge per l' innovazione economica"
+title: "Legge per l'innovazione economica"
 lang: "it"
-version: "2004-08-20"
-source: "https://www.lexfind.ch/tolv/116691/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/116696/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21274"
 format: "pdf"
 ---
 
 11.3.3.1
 Legge
-per l' innovazione economica
+per l'innovazione economica
 (del 25 giugno 1997)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
 visto il messaggio 21 marzo 1997 n. 4625/5 Consiglio di Stato,
-visto il rapporto 10 giugno 1997 n. 4625/5 R della Commissione della gestione e delle finanze,
+visto il rapporto 10 giugno 1997 n. 4625/5 R della Commissione della gestione e delle
+finanze,
 d e c r e t a :
 CAPITOLO I
 Finalità
 
 Scopo
 Art. 1
-La presente legge disciplina le misure di sostegno adottate dallo Stato e destinate ad incentivare
-le iniziative che favoriscono l' innovazione economica (in particolare quella industriale) e l' occupazione.
+La presente legge disciplina le misure di sostegno adottate dallo Stato e destinate
+ad incentivare le iniziative che favoriscono l'innovazione economica (in particolare quella
+industriale) e l'occupazione.
 CAPITOLO II
-Sostegno dell' innovazione economica
+Sostegno dell'innovazione economica
 Sezione I
-Campo d' applicazione
+Campo d'applicazione
 Iniziative economiche innovative
 Art. 2
 Sono iniziative di interesse economico generale:
 a)
-lo sviluppo di aziende esistenti che introducono innovazioni rispetto al mercato nel prodotto, nel
-servizio, nel processo produttivo o nell' organizzazione;
+lo sviluppo di aziende esistenti che introducono innovazioni rispetto al mercato nel
+prodotto, nel servizio, nel processo produttivo o nell'organizzazione;
 b)
-la creazione di nuove aziende che introducono innovazioni rispetto al mercato nel prodotto, nel
-servizio, nel processo produttivo o nell' organizzazione.
+la creazione di nuove aziende che introducono innovazioni rispetto al mercato nel
+prodotto, nel servizio, nel processo produttivo o nell'organizzazione.
 Settori economici
 Art. 3
 Sono considerate aziende ai sensi della presente legge:
-a) le aziende industriali e di artigianato industriale che si occupano della produzione e trasformazione di
-beni e che non appartengono all' artigianato artistico ai sensi della legge sull' artigianato;
-b) le aziende di terziario avanzato, in particolare quelle che svolgono funzioni connesse con l' innovazione
-nella produzione industriale.
+a)
+le aziende industriali e di artigianato industriale che si occupano della produzione e
+trasformazione di beni e che non appartengono all'artigianato artistico ai sensi della legge
+sull'artigianato;
+b) le aziende di terziario avanzato, in particolare quelle che svolgono funzioni connesse con
+l'innovazione nella produzione industriale.
 Sezione II
 Aiuti finanziari alle aziende
 Principio
-1Lo Stato può concedere un aiuto ﬁnanziario alle aziende per progetti conformi allo scopo della
+1Lo Stato può concedere un aiuto finanziario alle aziende per progetti conformi allo
 Art. 4
-legge.
-2
-Possono beneﬁciare dell’ aiuto le aziende con stabilimenti d’ impresa nel Cantone che rispettano le
-condizioni di salario e di lavoro usuali nell’ impiego di manodopera.1)
-3L' aiuto può essere concesso per progetti a carattere di investimento materiale o immateriale. Il
-regolamento stabilisce i costi computabili quali investimento.
-4Nel commisurare l' intensità dell' aiuto per i singoli progetti, si considera la misura in cui i medesimi
-concorrono alla realizzazione degli scopi della legge, avendo pure riguardo per l' impegno delle aziende
-nella formazione di base e continua.
+scopo della legge.
+2Possono beneﬁciare dell’aiuto le aziende con stabilimenti d’impresa nel Cantone che
+rispettano le condizioni di salario e di lavoro usuali nell’impiego di manodopera.[1]
+3L'aiuto può essere concesso per progetti a carattere di investimento materiale o immateriale.
+Il regolamento stabilisce i costi computabili quali investimento.
+4Nel commisurare l'intensità dell'aiuto per i singoli progetti, si considera la misura in cui i
+medesimi concorrono alla realizzazione degli scopi della legge, avendo pure riguardo per
+l'impegno delle aziende nella formazione di base e continua.
 Aiuto cantonale
-1Progetti di investimento materiale o immateriale di aziende esistenti o costituende possono
+1Progetti di investimento materiale o immateriale di aziende esistenti o
 Art. 5
-essere stimolati con la concessione di un contributo percentuale minimo ﬁssato di regola al 10% e massimo
-fino al 25% del costo del progetto, esclusi i terreni e gli immobili.
+costituende possono essere stimolati con la concessione di un contributo percentuale minimo
+ﬁssato di regola al 10% e massimo ﬁno al 25% del costo del progetto, esclusi i terreni e gli
+immobili.
 2Il contributo viene concesso in non più di cinque annualità.
-3Le annualità vengono boniﬁcate sotto forma di esonero dal pagamento delle imposte cantonali, esclusa l'
-imposta immobiliare. L' eventuale eccedenza dell' annualità sull' imposta viene versata all' azienda al
-momento della notiﬁca dell'imposta esonerata. Essa non viene computata per la determinazione dell' utile
+3Le annualità vengono boniﬁcate sotto forma di esonero dal pagamento delle imposte
 
-imponibile.
+cantonali, esclusa l'imposta immobiliare. L'eventuale eccedenza dell'annualità sull'imposta
+viene versata all'azienda al momento della notiﬁca dell'imposta esonerata. Essa non viene
+computata per la determinazione dell'utile imponibile.
 Agevolazioni fiscali
-1
+1Il Cantone può concedere alle nuove aziende agevolazioni per le imposte
 Art. 6
-Il Cantone può concedere alle nuove aziende agevolazioni per le imposte cantonali (sull’ utile e
-sul capitale), di regola per un massimo di 5 anni, e ﬁno all’ esonero completo. In casi eccezionali, l’
-agevolazione può estendersi per un periodo massimo di 10 anni. Un cambiamento essenziale dell’ attività
-aziendale può essere equiparato ad una neocostituzione di un’ azienda.
-2
-Il Comune può concedere alle aziende agevolazioni per le imposte comunali, previa autorizzazione del
-Consiglio di Stato.
-3
-L’ autorizzazione non è necessaria se il Cantone ha concesso un’ uguale agevolazione per le imposte
-cantonali.2)
+cantonali (sull’utile e sul capitale), di regola per un massimo di 5 anni, e ﬁno all’esonero
+completo. In casi eccezionali, l’agevolazione può estendersi per un periodo massimo di 10
+anni. Un cambiamento essenziale dell’attività aziendale può essere equiparato ad una
+neocostituzione di un’azienda.
+2Il Comune può concedere alle aziende agevolazioni per le imposte comunali, previa
+autorizzazione del Consiglio di Stato.
+3L’autorizzazione non è necessaria se il Cantone ha concesso un’uguale agevolazione per le
+imposte cantonali.[2]
 Sezione III
 Misure indirette
 Zone industriali di interesse cantonale
-1Le zone industriali di interesse cantonale, come pure i parchi tecnologici, vengono deﬁniti dal
+1Le zone industriali di interesse cantonale, come pure i parchi tecnologici,
 Art. 7
-Consiglio di Stato nell'ambito della pianificazione cantonale.
-2Il piano di utilizzazione cantonale conferisce la presunzione di pubblica utilità per tutte le espropriazioni,
-impostazioni e opere pubbliche previste.
+vengono definiti dal Consiglio di Stato nell'ambito della pianificazione cantonale.
+2Il piano di utilizzazione cantonale conferisce la presunzione di pubblica utilità per tutte le
+espropriazioni, impostazioni e opere pubbliche previste.
 3I Piani regolatori comunali devono essere conseguentemente modificati.
-Promozione delle zone industriali di interesse cantonale
-1Le zone industriali ai sensi dell' art. 7 possono essere promosse dallo Stato, dai Comuni e altri
+Promozione delle zone industriali
+di interesse cantonale
+1Le zone industriali ai sensi dell'art. 7 possono essere promosse dallo Stato, dai
 Art. 8
-enti di diritto pubblico o da società miste. In particolare può essere avviato il riordino dei fondi. È applicabile
-la legge sul raggruppamento e la permuta dei terreni del 23 novembre 1970.
-2Lo Stato può partecipare direttamente come socio a società miste aventi per scopo la realizzazione e la
-gestione di zone industriali di interesse cantonale.
-3Lo Stato può provvedere all' acquisto in proprio di terreni idonei alla realizzazione di zone industriali di
-interesse cantonale.
-4Lo Stato può realizzare in proprio o sussidiare nella misura massima del 50% le infrastrutture nelle zone
-industriali di interesse cantonale, compresi se del caso servizi collettivi.
+Comuni e altri enti di diritto pubblico o da società miste. In particolare può essere avviato il
+riordino dei fondi. È applicabile la legge sul raggruppamento e la permuta dei terreni del 23
+novembre 1970.
+2Lo Stato può partecipare direttamente come socio a società miste aventi per scopo la
+realizzazione e la gestione di zone industriali di interesse cantonale.
+3Lo Stato può provvedere all'acquisto in proprio di terreni idonei alla realizzazione di zone
+industriali di interesse cantonale.
+4Lo Stato può realizzare in proprio o sussidiare nella misura massima del 50% le infrastrutture
+nelle zone industriali di interesse cantonale, compresi se del caso servizi collettivi.
 Zone industriali di interesse locale
-1Lo Stato può concedere sussidi a un Comune o a più Comuni associati per la realizzazione di
+1Lo Stato può concedere sussidi a un Comune o a più Comuni associati per la
 Art. 9
-infrastrutture in relazione diretta con l' insediamento di imprese industriali ed artigianali.
-2Il sussidiamento non supera, di regola, il 30% del costo delle infrastrutture. Può raggiungere al massimo il
-50% se le condizioni ﬁnanziarie del Comune o dei Comuni associati e l' interesse della realizzazione lo
-giustificano.
-3La realizzazione di zone industriali di interesse locale deve inserirsi nel disciplinamento pianiﬁcatorio
-cantonale.
+realizzazione di infrastrutture in relazione diretta con l'insediamento di imprese industriali ed
+artigianali.
+2Il sussidiamento non supera, di regola, il 30% del costo delle infrastrutture. Può raggiungere
+al massimo il 50% se le condizioni ﬁnanziarie del Comune o dei Comuni associati e l'interesse
+della realizzazione lo giustificano.
+3La realizzazione di zone industriali di interesse locale deve inserirsi nel disciplinamento
+pianificatorio cantonale.
 Promozione, consulenza e intermediazione
-1Lo Stato, con lo scopo di promuovere la piazza economica ticinese, può sostenere o
+1Lo Stato, con lo scopo di promuovere la piazza economica ticinese, può sostenere
 Art. 10
-intraprendere azioni promozionali in favore delle aziende.
-2Gli organi dello Stato preposti al promovimento economico svolgono in favore degli interessati opera di
-consulenza, intermediazione e coordinamento; in particolare tali organi si adoperano per snellire le pratiche
-amministrative e burocratiche fra le aziende e gli enti pubblici.
-3Lo Stato può sussidiare le attività di società o istituzioni costituite da associazioni economiche e
-professionali che svolgono opera di informazione, consulenza e intermediazione in materia di innovazione e
-sviluppo di attività economiche. Esso può partecipare a tali società direttamente come socio.
+o intraprendere azioni promozionali in favore delle aziende.
+2Gli organi dello Stato preposti al promovimento economico svolgono in favore degli
+interessati opera di consulenza, intermediazione e coordinamento; in particolare tali organi si
+adoperano per snellire le pratiche amministrative e burocratiche fra le aziende e gli enti
+pubblici.
+3Lo Stato può sussidiare le attività di società o istituzioni costituite da associazioni economiche
+e professionali che svolgono opera di informazione, consulenza e intermediazione in materia
+di innovazione e sviluppo di attività economiche. Esso può partecipare a tali società
+direttamente come socio.
 Formazione professionale
-1Lo Stato può incentivare la riqualiﬁca professionale dei dipendenti per i quali occorre un breve
+1Lo Stato può incentivare la riqualiﬁca professionale dei dipendenti per i quali
 Art. 11
-periodo di formazione e di istruzione in azienda.
-2Per il periodo di formazione complementare, alle aziende assuntrici può essere riconosciuto un contributo
-ﬁnanziario (bonus) corrispondente alla diﬀerenza tra il salario eﬀettivo ed il salario normale che il
-dipendente può pretendere al termine del periodo di formazione, ma al massimo al 40% del salario
-normale.
+occorre un breve periodo di formazione e di istruzione in azienda.
+2Per il periodo di formazione complementare, alle aziende assuntrici può essere riconosciuto
+un contributo ﬁnanziario (bonus) corrispondente alla diﬀerenza tra il salario eﬀettivo ed il
+
+salario normale che il dipendente può pretendere al termine del periodo di formazione, ma al
+massimo al 40% del salario normale.
 3Il contributo finanziario è versato per una durata massima di sei mesi.
-
-4Il contributo non può essere cumulato con quello previsto dalla Legge sul rilancio dell' occupazione e sul
-
-sostegno ai disoccupati.
+4Il contributo non può essere cumulato con quello previsto dalla Legge sul rilancio
+dell'occupazione e sul sostegno ai disoccupati.
 Autoimprenditorialità
-1Per incentivare le attività lucrative indipendenti, come pure le riprese di aziende da parte di
+1Per incentivare le attività lucrative indipendenti, come pure le riprese di aziende
 Art. 12
-collaboratori, che realizzano gli scopi della presente legge, la Sezione del promovimento economico e del
-lavoro cura la selezione, l' aiuto ﬁnanziario e l' assistenza tecnica di progetti per l' avvio di attività autonome.
-2Lo Stato può assumere, mediante ﬁdeiussione, ﬁno al 20% delle eventuali perdite per progetti
-particolarmente innovativi, ma al massimo fr. 180'000.--.
-3Durante il primo anno di attività, il beneﬁciario degli aiuti può essere aﬃancato da un consulente
-specializzato designato dalla Sezione del promovimento economico e del lavoro.
-4Lo Stato può inoltre sostenere le nuove attività indipendenti, economicamente sostenibili e durature,
-tramite un aiuto ﬁnanziario corrispondente al 100% degli oneri sociali obbligatori (AVS/AI/IPG) a carico del o
-dei titolari, per una durata massima di 24 mesi.
+da parte di collaboratori, che realizzano gli scopi della presente legge, la Sezione del
+promovimento economico e del lavoro cura la selezione, l'aiuto ﬁnanziario e l'assistenza
+tecnica di progetti per l'avvio di attività autonome.
+2Lo Stato può assumere, mediante ﬁdeiussione, ﬁno al 20% delle eventuali perdite per
+progetti particolarmente innovativi, ma al massimo fr. 180'000.--.
+3Durante il primo anno di attività, il beneﬁciario degli aiuti può essere aﬃancato da un
+consulente specializzato designato dalla Sezione del promovimento economico e del lavoro.
+4Lo Stato può inoltre sostenere le nuove attività indipendenti, economicamente sostenibili e
+durature, tramite un aiuto ﬁnanziario corrispondente al 100% degli oneri sociali obbligatori
+(AVS/AI/IPG) a carico del o dei titolari, per una durata massima di 24 mesi.
 5Il Consiglio di Stato definisce tramite regolamento il reddito massimo di riferimento.
 CAPITOLO III
 Società di fideiussione
 Denominazione
 Art. 13
-Sotto la denominazione "società di ﬁdeiussione per lo sviluppo dell' economia ticinese" (detta in
-seguito Società) è istituita una cooperativa di diritto pubblico ai sensi dell' art. 829 CO, avente personalità
-giuridica propria con sede a Bellinzona.
+Sotto la denominazione "società di ﬁdeiussione per lo sviluppo dell'economia
+ticinese" (detta in seguito Società) è istituita una cooperativa di diritto pubblico ai sensi
+dell'art. 829 CO, avente personalità giuridica propria con sede a Bellinzona.
 Disposizioni applicabili
 Art. 14
-In quanto la presente legge o gli statuti della Società non dispongano altrimenti, tornano
-applicabili per analogia gli articoli del CO sulle cooperative di diritto privato.
+In quanto la presente legge o gli statuti della Società non dispongano altrimenti,
+tornano applicabili per analogia gli articoli del CO sulle cooperative di diritto privato.
 Scopo
-1La società, nel quadro istituzionale del promovimento economico cantonale, collabora a
+1La società, nel quadro istituzionale del promovimento economico cantonale,
 Art. 15
-promuovere la base economica del Cantone.
-2Essa è costituita allo scopo di concedere ﬁdeiussioni semplici a istituti bancari membri per il ﬁnanziamento
-di aziende o progetti d' investimento.
+collabora a promuovere la base economica del Cantone.
+2Essa è costituita allo scopo di concedere ﬁdeiussioni semplici a istituti bancari membri per il
+finanziamento di aziende o progetti d'investimento.
 Organizzazione
-1Gli statuti disciplinano dettagliatamente l' organizzazione e l' attività della Società. Gli statuti e le
+1Gli statuti disciplinano dettagliatamente l'organizzazione e l'attività della Società.
 Art. 16
-relative modifiche sono soggetti all' approvazione del Consiglio di Stato.
-2In seno all' assemblea generale ogni socio ha diritto a un voto.
-3Il Consiglio di amministrazione è composto in maggioranza da rappresentanti dello Stato e della Banca
-dello Stato. Gli altri membri sono eletti dall' assemblea generale.
+Gli statuti e le relative modifiche sono soggetti all'approvazione del Consiglio di Stato.
+2In seno all'assemblea generale ogni socio ha diritto a un voto.
+3Il Consiglio di amministrazione è composto in maggioranza da rappresentanti dello Stato e
+della Banca dello Stato. Gli altri membri sono eletti dall'assemblea generale.
 Capitale sociale
 Art. 17
 Il capitale sociale sarà fissato dagli statuti.
 Garanzie
-1Lo Stato garantisce le ﬁdeiussioni concesse dalla Società, coprendo in ciascun caso ﬁno al 50%
+1Lo Stato garantisce le ﬁdeiussioni concesse dalla Società, coprendo in ciascun
 Art. 18
-delle eventuali perdite subite.
-2Le garanzie fornite dal Cantone per le perdite derivanti da ﬁdeiussione sono limitate all' importo massimo
-di 10 mio. Il Consiglio di Stato può adeguare tale importo a eventuali futuri aumenti del capitale sociale della
-Società.
+caso fino al 50% delle eventuali perdite subite.
+2Le garanzie fornite dal Cantone per le perdite derivanti da ﬁdeiussione sono limitate
+all'importo massimo di 10 mio. Il Consiglio di Stato può adeguare tale importo a eventuali
+futuri aumenti del capitale sociale della Società.
 Esenzione fiscale
 Art. 19
 La società è esente da imposte cantonali e comunali.
 Informazione del Parlamento
 Art. 20
-Il Consiglio di Stato informa annualmente il Gran Consiglio sull' attività della Società.
+Il Consiglio di Stato informa annualmente il Gran Consiglio sull'attività della
+Società.
 CAPITOLO IV
 Competenze finanziarie
+
 Finanziamento
-
-1Gli aiuti agli investimenti previsti all' art. 5 della presente legge sono ﬁnanziati mediante un
+1Gli aiuti agli investimenti previsti all'art. 5 della presente legge sono ﬁnanziati
 Art. 21
-credito quadro quadriennale, da stanziare dal Gran Consiglio con decreto legislativo sottoposto a
-referendum facoltativo;
-2La ripartizione del credito quadro sui singoli anni viene stabilita dal Consiglio di Stato nel Piano ﬁnanziario
-degli investimenti.
-3Il Consiglio di Stato informa annualmente il Gran Consiglio, nell' ambito dei consuntivi, circa l' impiego del
-credito quadro, procedendo anche ad una verifica qualitativa degli aiuti concessi.
-
+mediante un credito quadro quadriennale, da stanziare dal Gran Consiglio con decreto
+legislativo sottoposto a referendum facoltativo;
+2La ripartizione del credito quadro sui singoli anni viene stabilita dal Consiglio di Stato nel
+Piano finanziario degli investimenti.
+3Il Consiglio di Stato informa annualmente il Gran Consiglio, nell'ambito dei consuntivi, circa
+l'impiego del credito quadro, procedendo anche ad una verifica qualitativa degli aiuti concessi.
 Autorità competenti
 Art. 22
-Il Consiglio di Stato delibera l' importo del contributo alle singole aziende nei limiti del credito
-quadro ripartito sui singoli anni e concede gli sgravi ﬁscali. Decide inoltre gli altri aiuti previsti dalla presente
-legge per importi ﬁno a fr. 500'000.-- se unici e ﬁno a fr. 100'000.-- se ricorrenti; per importi superiori la
-competenza appartiene al Gran Consiglio.
+Il Consiglio di Stato delibera l'importo del contributo alle singole aziende nei limiti
+del credito quadro ripartito sui singoli anni e concede gli sgravi ﬁscali. Decide inoltre gli altri
+aiuti previsti dalla presente legge per importi ﬁno a fr. 500'000.-- se unici e ﬁno a fr. 100'000.-se ricorrenti; per importi superiori la competenza appartiene al Gran Consiglio.
 CAPITOLO V
 Norme procedurali
-Dipartimento competente e procedure di collaborazione
+Dipartimento competente e
+procedure di collaborazione
 Art. 23
-Il Consiglio di Stato deﬁnisce il Dipartimento competente e la procedura di collaborazione con gli
-altri Dipartimenti e con i Comuni.
+Il Consiglio di Stato deﬁnisce il Dipartimento competente e la procedura di
+collaborazione con gli altri Dipartimenti e con i Comuni.
 Commissione consultiva
 Art. 24
 Il Consiglio di Stato istituisce una Commissione consultiva e ne stabilisce i compiti.
 Procedura per le richieste di aiuto
 Art. 25
-Il Consiglio di Stato stabilisce per regolamento la procedura per le domande intese ad ottenere
-gli aiuti previsti da questa legge.
-Obbligo d' informare
-1Per tutto il periodo in cui riceve un aiuto cantonale o un' agevolazione ﬁscale, e in ogni caso per
+Il Consiglio di Stato stabilisce per regolamento la procedura per le domande intese
+ad ottenere gli aiuti previsti da questa legge.
+Obbligo d'informare
+1Per tutto il periodo in cui riceve un aiuto cantonale o un'agevolazione ﬁscale, e in
 Art. 26
-10 anni dalla decisione di aiuto, l' azienda beneﬁciaria deve trasmettere agli organi competenti stabiliti dal
-regolamento le informazioni specificate nella decisione di aiuto.
-2Su richiesta del Dipartimento competente, l' azienda deve autorizzare l' esame dei libri contabili e di altri
-documenti, come pure autorizzare le banche a fornire i dati corrispondenti alle informazioni richieste.
+ogni caso per 10 anni dalla decisione di aiuto, l'azienda beneﬁciaria deve trasmettere agli
+organi competenti stabiliti dal regolamento le informazioni specificate nella decisione di aiuto.
+2Su richiesta del Dipartimento competente, l'azienda deve autorizzare l'esame dei libri
+contabili e di altri documenti, come pure autorizzare le banche a fornire i dati corrispondenti
+alle informazioni richieste.
 Sanzioni
-1Il Consiglio di Stato può revocare gli aiuti e ordinarne la restituzione parziale o totale, in
+1Il Consiglio di Stato può revocare gli aiuti e ordinarne la restituzione parziale o
 Art. 27
-particolare qualora:
+totale, in particolare qualora:
 a) siano state date informazioni false o inesatte;
-b) non siano più adempiuti le condizioni e gli obblighi stabiliti dalla legge e dalla decisione che concede gli
-aiuti;
+b)
+non siano più adempiuti le condizioni e gli obblighi stabiliti dalla legge e dalla decisione
+che concede gli aiuti;
 c) siano state accertate infrazioni perseguibili dal diritto penale o fiscale;
-d) l' azienda beneﬁciaria trasferisca gli impianti o la sede ﬁscale fuori Cantone, metta in atto altre modalità
-per ridurre fattori imponibili a danno del ﬁsco cantonale o riduca senza grave motivo il capitale
-investito;
-e) l' azienda non ottempera l' obbligo di informazione contemplato dall' art. 26.
-2L' obbligo di restituzione si estingue dopo dieci anni dalla decisione di aiuto.
-3La decisione di revoca o restituzione dell' aiuto deve essere notificata al Comune interessato.
-4Rimane riservata l' azione penale.
+d) l'azienda beneﬁciaria trasferisca gli impianti o la sede ﬁscale fuori Cantone, metta in atto
+altre modalità per ridurre fattori imponibili a danno del ﬁsco cantonale o riduca senza
+grave motivo il capitale investito;
+e) l'azienda non ottempera l'obbligo di informazione contemplato dall'art. 26.
+2L'obbligo di restituzione si estingue dopo dieci anni dalla decisione di aiuto.
+3La decisione di revoca o restituzione dell'aiuto deve essere notificata al Comune interessato.
+4Rimane riservata l'azione penale.
 Ipoteca legale
 Art. 28
-A garanzia dell' obbligo di restituzione e di eventuali danni ambientali, compete allo Stato un
-diritto di ipoteca legale sulle proprietà immobiliari secondo l' art. 836 del CCS, che deve essere iscritta a
-Registro Fondiario, oppure, in assenza di fondi ipotecabili, la riserva di proprietà che può essere estesa a
-tutti gli attivi materiali ed immateriali, fino a concorrenza del valore di restituzione o dei danni accertati.
-Ricorsi
+A garanzia dell'obbligo di restituzione e di eventuali danni ambientali, compete
+allo Stato un diritto di ipoteca legale sulle proprietà immobiliari secondo l'art. 836 del CCS, che
+deve essere iscritta a Registro Fondiario, oppure, in assenza di fondi ipotecabili, la riserva di
+proprietà che può essere estesa a tutti gli attivi materiali ed immateriali, ﬁno a concorrenza
+del valore di restituzione o dei danni accertati.
 Art. 29
-Contro la decisione di cui all' art. 27, è proponibile, entro quindici giorni, ricorso al Tribunale
-cantonale amministrativo, secondo la legge di procedura per le cause amministrative.
+
+...[3]
 CAPITOLO VI
 Norme finali e transitorie
 
 Abrogazione
-1È abrogata la Legge sul promovimento dell' industria e dell' artigianato industriale del 27 maggio
+1È abrogata la Legge sul promovimento dell'industria e dell'artigianato industriale
 Art. 30
-1986.
-2È abrogata la Legge per l' istituzione della Società di ﬁdeiussione per lo sviluppo dell' economia ticinese
-del 22 maggio 1985.
+del 27 maggio 1986.
+2È
+abrogata la Legge per l'istituzione della Società di ﬁdeiussione per lo sviluppo
+dell'economia ticinese del 22 maggio 1985.
 Norme transitorie
 Art. 31
-Le facilitazioni concesse secondo la Legge sul promovimento dell' industria e dell' artigianato
-industriale del 27 maggio 1986 e secondo la Legge per l' istituzione della Società di ﬁdeiussione per lo
-sviluppo dell' economia ticinese del 22 maggio 1985 continuano ad essere rette dalle norme ivi
-contemplate.
+Le facilitazioni concesse secondo la Legge sul promovimento dell'industria e
+dell'artigianato industriale del 27 maggio 1986 e secondo la Legge per l'istituzione della
+Società di ﬁdeiussione per lo sviluppo dell'economia ticinese del 22 maggio 1985 continuano
+ad essere rette dalle norme ivi contemplate.
 Entrata in vigore
-1Trascorsi i termini per l' esercizio del diritto di referendum, la presente legge è pubblicata nel
+1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
 Art. 32
-Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell' entrata in vigore. 3)
-
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.[4]
 Pubblicato nel BU 1997, 438.
 
-Note:
-1)
-
-Cpv. modificato dalla L 28.2.2000; in vigore dal 28.4.2000 - BU 2000, 147.
-
-2)
-
-Cpv. introdotto dalla L 22.6.2004; in vigore dal 20.8.2004 - BU 2004, 306.
-
-3)
-
-Entrata in vigore: 1°.1.1998 - BU 1997, 438.
+[1] Cpv. modificato dalla L 28.2.2000; in vigore dal 28.4.2000 - BU 2000, 147.
+[2] Cpv. introdotto dalla L 22.6.2004; in vigore dal 20.8.2004 - BU 2004, 306.
+[3] Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 42.
+[4] Entrata in vigore: 1°.1.1998 - BU 1997, 438.
