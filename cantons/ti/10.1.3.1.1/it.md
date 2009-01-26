@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "10.1.3.1.1"
 title: "Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102781/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/102789/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19879"
 format: "pdf"
 ---
@@ -73,42 +73,29 @@ Il Consiglio di Stato, tramite Regolamento, può limitare l’aiuto ﬁnanziario
 particolarmente colpiti dalla crisi economica e dalla disoccupazione.5)
 Bonus di inserimento in azienda
 1
-Art. 4
-Lo Stato incentiva il reinserimento di disoccupati residenti nel Cantone che hanno buone
+Art. 46)
+Lo Stato incentiva il reinserimento di disoccupati residenti nel Cantone che beneﬁciano di un
 
-possibilità di collocamento, che necessitano di un breve periodo di formazione e di istruzione in azienda per
-poter svolgere compiutamente il nuovo lavoro e che non possono beneﬁciare degli aiuti previsti dall’articolo
-65 LADI.
+assegno per il periodo d’introduzione previsto dalla LADI.
 2
-Per il periodo di formazione complementare, alle aziende assuntrici può essere riconosciuto un contributo
-ﬁnanziario (bonus) corrispondente alla diﬀerenza tra il salario eﬀettivo e il salario normale che l’assicurato
-può pretendere al termine del periodo di formazione, ma al massimo al 60% del salario normale. Il
-contributo è cumulabile con l’aiuto finanziario di cui all’art. 3 della presente legge. 6)
+Per il periodo d’introduzione può essere riconosciuto un contributo ﬁnanziario cantonale (bonus) che,
+addizionato all’assegno d’introduzione, non può superare il 60% del salario determinante giusta la LADI.
 3
-Il contributo finanziario è versato al massimo per sei mesi; in casi eccezionali, soprattutto per disoccupati in
-età avanzata, per 12 mesi al massimo.
+Il contributo finanziario è versato per la durata dell’assegno d’intruzione LADI ma al massimo per 12 mesi.
 4
 Il contributo è pagato al lavoratore per il tramite del datore di lavoro insieme alla retribuzione pattuita. Il
 datore di lavoro deve versare i contributi usuali alle assicurazioni sociali e prelevare la quota del lavoratore.
+Le modalità di rimborso al datore di lavoro sono fissate dal Consiglio di Stato tramite Regolamento.
 5
 L’autorità cantonale si riserva il diritto di richiedere la restituzione del sussidio qualora, per motivi
-economici, venisse interrotto il rapporto lavorativo entro 2 anni dall’assunzione. Il Consiglio di Stato ne
-disciplina le modalità.
+economici, il rapporto lavorativo venisse interrotto prima del termine ﬁssato con la decisione di concessione
+dell’assegno d’introduzione. Il Consiglio di Stato ne disciplina le modalità.
 6
-Il contributo non può essere riconosciuto alle aziende che:
-nei dodici mesi precedenti la richiesta hanno operato licenziamenti o soppresso posti di lavoro per
-motivi economici;
-non rispettano i contratti collettivi a cui sono assoggettate e i contratti normali di lavoro.
-Le eccezioni sono disciplinate dal Regolamento.
-7
-Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro ridotto. 7)
-8
-Il Consiglio di Stato, tramite Regolamento, può limitare l’aiuto ﬁnanziario ai settori o alle regioni
-particolarmente colpiti dalla crisi economica e dalla disoccupazione.8)
+Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro ridotto.
 Incentivo all’assunzione di giovani
 al primo impiego
 1
-Art. 4a9)
+Art. 4a7)
 Per incentivare l’assunzione di giovani al primo impiego l’autorità competente può assumere in
 parte o integralmente i costi di partecipazione ﬁnanziaria del datore di lavoro ai periodi di pratica
 professionale previsti dalla LADI.
@@ -123,7 +110,7 @@ hanno esaurito il diritto alle prestazioni previste dalla LADI o che non ne hann
 è problematico.
 2
 Il sussidio ammonta ad un massimo del 60% del salario d’uso per una durata ﬁno a 12 mesi ed è
-cumulabile con l’incentivo all’assunzione (art. 3).10)
+cumulabile con l’incentivo all’assunzione (art. 3).8)
 3
 Il sussidio non è riconosciuto per i periodi in cui l’azienda è al beneficio di indennità per lavoro ridotto.
 4
@@ -134,7 +121,7 @@ non rispettano i contratti collettivi a cui sono assoggettate e i contratti norm
 Le eccezioni sono stabilite dal Regolamento.
 Incentivi per nuove attività indipendenti
 1
-Art. 611)
+Art. 69)
 Per incentivare nuove attività indipendenti l’autorità competente può concedere:
 un aiuto ﬁnanziario per la copertura degli oneri sociali obbligatori (AVS/AI/IPG) a carico dei promotori
 occupati direttamente ed in modo preponderante nella nuova attività, per una durata massima di 24
@@ -151,7 +138,6 @@ concessione degli aiuti è subordinata al preavviso favorevole dell’autorità 
 3
 Il Consiglio di Stato precisa, tramite regolamento, la cerchia dei beneﬁciari, i salari massimi di riferimento,
 la procedura, le condizioni di concessione, di revoca e dell’eventuale restituzione degli aiuti.
-
 Indennità di trasloco
 1
 Art. 7
@@ -162,23 +148,24 @@ massimo di 5’000 franchi.
 L’indennità può essere versata anche ad assicurati direttamente minacciati di disoccupazione ai sensi della
 LADI.
 Borse dell’impiego
-Art. 812)
+Art. 810)
 Per favorire il collocamento di disoccupati, in collaborazione con le associazioni di categoria e
 sindacali, l’autorità competente può organizzare ogni anno una borsa dell’impiego o iniziative tendenti a
 favorire il ricollocamento dei disoccupati, tenendo conto delle esigenze dei singoli settori economici.
+
 Progetti pilota
-Art. 913)
+Art. 911)
 In alternativa o sussidiariamente ai progetti pilota fondati sulla LADI, l’autorità competente può
 autorizzare o sovvenzionare progetti pilota di particolare interesse cantonale o regionale.
 Sezione 2
 Sostegno ai disoccupati
 Indipendenti disoccupati
-I. Titolare del diritto 14)
+I. Titolare del diritto 12)
 1
 Art. 10
 Ai disoccupati che hanno cessato da 6 mesi al massimo un’attività indipendente e non hanno
 diritto alle prestazioni della LADI, lo Stato può versare indennità straordinarie interamente a carico del
-Cantone.15)
+Cantone.13)
 2
 Può beneficiare di tali indennità chi:
 a) è idoneo al collocamento;
@@ -186,25 +173,25 @@ b) ha dimostrato di aver fatto il possibile per evitare o abbreviare la disoccup
 c) non riceve rendite AVS o AI intere;
 d)
 soddisfa i requisiti della Legge sull’armonizzazione e il coordinamento delle prestazioni sociali del 5
-giugno 2000 (Laps).16)
+giugno 2000 (Laps).14)
 3
 In caso di capacità lavorativa temporaneamente inesistente o ridotta per malattia o infortunio i beneﬁciari
 hanno diritto all’intera indennità. Questo diritto è limitato a 15 indennità giornaliere entro il periodo di
-percezione fissato dall’art. 11 cpv. 2.17)
-II. Importo massimo18)
+percezione fissato dall’art. 11 cpv. 2.15)
+II. Importo massimo16)
 1
-Art. 1119)
+Art. 1117)
 Richiamati gli articoli 10 e 11 Laps, l’importo massimo dell’indennità straordinaria è pari alla
 differenza fra il reddito disponibile residuale e la soglia d’intervento ai sensi della Laps.
 2
 Possono essere concesse al massimo 120 indennità giornaliere intere sull’arco di un anno.
 Art. 12
 
-…20)
+…18)
 
 Contributo ai premi assicurativi
 1
-Art. 1321)
+Art. 1319)
 Lo Stato può concedere, ai disoccupati assicurati contro il rischio di perdita delle indennità di
 disoccupazione per malattia e maternità durante il periodo di indennizzazione previsto dalla legislazione
 federale e cantonale, un contributo ai premi assicurativi.
@@ -220,15 +207,14 @@ Organizzazione
 Consiglio di Stato
 1
 Art. 14
-Il Consiglio di Stato definisce e organizza il servizio pubblico di collocamento. 22)
+Il Consiglio di Stato definisce e organizza il servizio pubblico di collocamento. 20)
 2
-Istituisce le Commissioni tripartite.23)
+Istituisce le Commissioni tripartite.21)
 3
 Promuove la collaborazione tra gli enti pubblici e privati attivi nel collocamento e nell’aiuto ai disoccupati, le
 organizzazioni economiche interessate e i Comuni.
 4
 Decide l’attribuzione dei sussidi previsti dalla legge nei limiti ﬁssati dal preventivo. I limiti massimi dei
-
 sussidi possono essere ridotti a dipendenza della situazione occupazionale e ﬁnanziaria del Cantone; il
 Consiglio di Stato ne informa tempestivamente il Gran Consiglio.
 5
@@ -239,13 +225,17 @@ Il Consiglio di Stato informa annualmente, nell’ambito dei consuntivi, sui ris
 della presente legge.
 Esecuzione
 1
-Art. 1524)
+Art. 1522)
 Sono incaricati dell’esecuzione dei provvedimenti previsti dalla LADI e dalla presente legge:
 a) la Cassa cantonale di assicurazione contro la disoccupazione;
 b) le unità amministrative del Dipartimento competente;
 c) le Commissioni tripartite.
 2
+
+2
+
 La delega di competenze esecutive avviene tramite regolamento.
+
 Cassa cantonale
 1
 Art. 16
@@ -254,10 +244,10 @@ Il Cantone è titolare della Cassa cantonale di assicurazione contro la disoccup
 Il Consiglio di Stato ne stabilisce le norme di funzionamento.
 Art. 17
 
-…25)
+…23)
 
 Commissioni tripartite
-Art. 1826) Le Commissioni tripartite svolgono i compiti attribuiti loro dalla LADI. Inoltre hanno il compito di
+Art. 1824) Le Commissioni tripartite svolgono i compiti attribuiti loro dalla LADI. Inoltre hanno il compito di
 preavvisare:
 a) il sostegno ai progetti di attività lucrativa indipendente di cui all’art. 6;
 b) le richieste di sovvenzionamento di progetti pilota di cui all’art. 9;
@@ -266,8 +256,8 @@ d) l’esonero integrale della quota parte a carico degli organizzatori di progr
 Art. 19
 Art. 20
 
-…27)
-…28)
+…25)
+…26)
 Capitolo IV
 Disposizioni diverse
 
@@ -275,8 +265,7 @@ Obblighi dei datori di lavoro
 1
 Art. 21
 I datori di lavoro segnalano tempestivamente al servizio competente:
-29)
-a) …
+a) …27)
 b) i licenziamenti per motivi economici e le cessazioni di attività che concernono almeno sei dipendenti
 sull’arco di due mesi;
 c) i dati richiesti per l’allestimento delle statistiche sul mercato del lavoro;
@@ -291,7 +280,7 @@ all’ottenimento delle prestazioni stabilite dall’assicurazione contro la dis
 loro scelta.
 Art. 23
 
-…30)
+…28)
 
 Privazione dell’aiuto
 Art. 24
@@ -306,16 +295,12 @@ Art. 25
 Chiunque, mediante indicazioni inveritiere o incomplete o in altro modo, ottiene indebitamente
 per sé o per altri una prestazione prevista dalla presente legge è tenuto alla sua restituzione.
 2
-
-2
-
 Il Consiglio di Stato ne stabilisce le modalità.
+3
 Il diritto di restituzione si prescrive in un anno dal momento in cui il servizio competente ne ha avuto
 conoscenza, al più tardi però entro 5 anni dal pagamento della prestazione.
 4
-Resta riservato l’art. 26 Laps per quanto concerne le prestazioni agli indipendenti disoccupati. 31)
-3
-
+Resta riservato l’art. 26 Laps per quanto concerne le prestazioni agli indipendenti disoccupati. 29)
 Festività
 Art. 26
 lavoro.
@@ -323,12 +308,13 @@ lavoro.
 Ai ﬁni dell’applicazione della presente legge valgono le festività stabilite dalla legge cantonale sul
 
 Termini
-Art. 26a32) Il Consiglio di Stato stabilisce i termini perentori per la presentazione delle domande di
+Art. 26a30) Il Consiglio di Stato stabilisce i termini perentori per la presentazione delle domande di
 concessione delle misure cantonali (capitolo II, sezione 1), delle relative domande di versamento degli aiuti
+
 ﬁnanziari concessi, come pure per la presentazione della documentazione richiesta dall’autorità
 competente.
 Segreto d’ufficio
-Art. 2733) Richiamato l’art. 31 Laps per quanto concerne le prestazioni agli indipendenti disoccupati, sono
+Art. 2731) Richiamato l’art. 31 Laps per quanto concerne le prestazioni agli indipendenti disoccupati, sono
 tenuti al segreto d’ufficio tutti coloro che:
 a) sono incaricati dell’esecuzione di compiti derivanti dalla presente legge;
 b) sono membri delle Commissioni tripartite;
@@ -342,11 +328,11 @@ La violazione delle disposizioni della presente legge e delle norme di esecuzion
 una multa fino a fr. 20’000.--.
 2
 Le contravvenzioni deﬁnite dalla LADI, dalla LC e dal precedente capoverso sono decise dall’autorità
-designata dal Consiglio di Stato.34)
+designata dal Consiglio di Stato.32)
 3
-È applicabile la legge di procedura per le contravvenzioni del 19 dicembre 1994. 35)
+È applicabile la legge di procedura per le contravvenzioni del 19 dicembre 1994. 33)
 4
-Resta riservato l’art. 36 Laps per quanto concerne le prestazioni agli indipendenti disoccupati. 36)
+Resta riservato l’art. 36 Laps per quanto concerne le prestazioni agli indipendenti disoccupati. 34)
 Delitti
 1
 Art. 29
@@ -355,9 +341,9 @@ I delitti definiti dalla legislazione federale sono perseguiti dall’autorità 
 Per la denuncia all’autorità giudiziaria fa stato il Codice di procedura penale.
 Capitolo VI
 Rimedi giuridici
-Rimedi giuridici37)
+Rimedi giuridici35)
 1
-Art. 3038)
+Art. 3036)
 Contro le decisioni emesse in materia di assicurazione contro la disoccupazione, riservate
 disposizioni diverse dalla LADI, è possibile interporre opposizione scritta entro 30 giorni dall’intimazione
 presso l’autorità che le ha notificate.
@@ -369,20 +355,19 @@ entro 30 giorni dall’intimazione.
 Contro le altre decisioni emesse in applicazione della presente legge e della LC è dato ricorso al Consiglio
 di Stato entro 15 giorni dall’intimazione.
 4
-Le decisioni del Consiglio di Stato sono definitive.
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo. 37)
 5
 Resta riservato l’art. 33 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.
 Art. 31
 
-…39)
+…38)
 Capitolo VII
 Disposizioni transitorie, abrogative e finali
 
 Norma transitoria
-Art. 3240)
+Art. 3239)
 Le domande d’incentivo all’assunzione relative a rapporti di lavoro con inizio eﬀettivo prima
 dell’entrata in vigore del nuovo articolo 3 cpv. 3 sono regolate dal diritto previgente.
-
 Abrogazioni
 Art. 33
 A decorrere dall’entrata in vigore della presente legge, è abrogata l a Legge sul sostegno
@@ -393,7 +378,7 @@ Art. 34
 Decorsi i termini per l’esercizio del diritto di referendum, il Consiglio di Stato ordina la
 pubblicazione della presente legge nel Bollettino ufficiale delle leggi e degli atti esecutivi.
 2
-Il Consiglio di Stato ne ﬁssa la data di entrata in vigore 41), dopo l’approvazione 42)del Consiglio federale ai
+Il Consiglio di Stato ne ﬁssa la data di entrata in vigore 40), dopo l’approvazione 41)del Consiglio federale ai
 sensi della LADI.
 
 Pubblicata nel BU 1998, 31.
@@ -420,75 +405,74 @@ Cpv. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 Numerazione cpv. modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 6)
-
-Cpv. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
+Art. modiﬁcato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 83; precedente modiﬁca:
+BU 2008, 33.
 7)
-
-Cpv. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
-8)
-
-Numerazione cpv. modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
-9)
 
 Art. introdotto dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
 
-10)
+8)
 
 Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
 
-11)
+9)
 
 Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 36.
 
-12)
+10)
 
 Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+
+11)
+
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+
+12)
+
+Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
 13)
 
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
-14)
-
-Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
-
-15)
-
 Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-16)
+14)
 Cpv. modiﬁcato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modiﬁca:
 BU 2003, 23.
-17)
+15)
 
 Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 33.
 
-18)
+16)
 
 Nota marginale modificata dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-19)
+17)
 
 Art. modificato dalla L 5.6.2002; in vigore dal 1.2.2003 - BU 2003, 23.
 
-20)
+18)
 
 Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
-21)
+19)
 
 Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
 
-22)
+20)
 
 Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+
+21)
+
+Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+
+22)
+
+Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 23)
 
-Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 24)
 
@@ -500,11 +484,11 @@ Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 26)
 
-Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 27)
 
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
+Lett. abrogata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 28)
 
@@ -512,58 +496,54 @@ Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
 29)
 
-Lett. abrogata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
-30)
-
-Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-
-31)
-
 Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-32)
+30)
 2001, 41.
 
 Art. modiﬁcato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modiﬁca: BU
 
-33)
+31)
 
 Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-34)
+32)
 
 Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
-35)
+33)
 
 Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-36)
+34)
 
 Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 
-37)
+35)
 
 Nota marginale modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
-38)
+36)
 2003, 23.
 
 Art. modiﬁcato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modiﬁca: BU
 
-39)
+37)
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
+
+38)
 
 Art. abrogato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 
-40)
+39)
 
 Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
 
-41)
+40)
 
 Entrata in vigore: 1° marzo 1998 - BU 1998, 37.
 
-42)
+41)
 
 Approvazione federale: 13 novembre 1997 - BU 1998, 37.
