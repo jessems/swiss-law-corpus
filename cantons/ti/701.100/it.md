@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.100"
 title: "Legge cantonale di applicazione della legge federale sulla pianificazione del territorio"
 lang: "it"
-version: "2006-07-14"
-source: "https://www.lexfind.ch/tolv/120244/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/120251/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21769"
 format: "pdf"
 ---
@@ -959,9 +959,12 @@ Art. 96
 Le condizioni per l’ottenimento dei sussidi sono stabilite dal Consiglio di Stato.
 
 Autorità competente
+1
 Art. 97
-Il sussidio è accordato dal Consiglio di Stato quando non superi i franchi 200 000.-, negli altri
+Il sussidio è accordato dal Consiglio di Stato quando non superi i franchi 200’000.--, negli altri
 casi dal Gran Consiglio.
+2
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.77)
 Contributo comunale
 1I Comuni possono essere tenuti a contribuire al ﬁnanziamento delle spese di attuazione dei
 Art. 98
@@ -969,17 +972,16 @@ piani di utilizzazione cantonali in ragione del loro interesse e della loro capa
 2I contributi comunali, complessivamente, non possono, di regola, superare il 50% della spesa a carico del
 Cantone.
 3Il contributo è ﬁssato dal Consiglio di Stato, sentito il Comune interessato, nel programma di realizzazione.
-La decisione può essere impugnata dal Comune al Gran Consiglio.77)
+La decisione può essere impugnata dal Comune al Gran Consiglio.78)
 TITOLO IX
 Norme transitorie e finali
 Zone edificabili provvisorie e zone di pianificazione
 1Le zone ediﬁcabili provvisorie, stabilite dal Dipartimento in applicazione dell’articolo 8 del
 Art. 99
 decreto esecutivo sull’ordinamento provvisorio in materia di pianiﬁcazione del territorio del 29 gennaio 1980,
+
 mantengono la loro validità fino all’entrata in vigore del piano regolatore.
-
 2Le zone di pianiﬁcazione, stabilite dal Dipartimento in applicazione dell’articolo 16 del decreto esecutivo
-
 sull’ordinamento provvisorio in materia di pianiﬁcazione del territorio del 29 gennaio 1980, mantengono la
 loro validità entro i limiti di durata previsti dall’articolo 62.
 3È riservata la facoltà di un intervento coattivo del Consiglio di Stato ai sensi dell’articolo 105.
@@ -1017,9 +1019,9 @@ Norme coattive
 Art. 105
 piani regolatori alla presente legge, al piano direttore e alle decisioni emanate dal Consiglio di Stato in sede
 di approvazione dei PR, stabilisce una zona di pianiﬁcazione, osservando la procedura degli articoli 61 e
-seguenti.78)
+seguenti.79)
 2Il Consiglio di Stato ha inoltre la facoltà di far allestire un piano regolatore o una variante delle stesso a
-spese del Comune.79)
+spese del Comune.80)
 3Il piano, allestito dal Dipartimento seguendo la procedura stabilita dall’articolo 32, viene sottoposto al
 Comune con l’invito a prendere le proprie conclusioni entro un congruo termine.
 4Il Dipartimento pubblica il piano, osservando la procedura prevista dall’articolo 34, quando il Comune non
@@ -1027,23 +1029,23 @@ decide di provvedervi direttamente.
 5Le procedure di ricorso e di approvazione sono regolate dagli articoli da 35 a 38.
 Modifiche di leggi esistenti
 1
-Art. 10680) La legge concernente il sussidiamento dei piani regolatori del 19 dicembre 1960 è abrogata.
+Art. 10681) La legge concernente il sussidiamento dei piani regolatori del 19 dicembre 1960 è abrogata.
 2
 La legge sulla protezione delle rive dei laghi del 20 novembre 1961 è così modificata:
-Art. 5 bis81)
+Art. 5 bis82)
 3
 
 La legge sulle strade del 23 marzo 1983 è così modificata:
-Art. 8, 10, 5282)
+Art. 8, 10, 5283)
 4
 
 La legge sulla pianificazione cantonale del 10 dicembre 1980 è così modificata:
-Art. 3, 483)
+Art. 3, 484)
 5
 
 La legge sulla conservazione del territorio agricolo del 19 dicembre 1989 è così modificata:
-Art. 3 b)84)
 
+Art. 3 b)85)
 6
 
 La legge forestale cantonale del 26 giugno 1912 è così modificata:
@@ -1054,7 +1056,7 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 107
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore 85)della legge.
+2Il Consiglio di Stato fissa la data dell’entrata in vigore 86)della legge.
 
 N.B. NORMA TRANSITORIA
 - BU 1992, 210 (18 maggio 1992)
@@ -1134,9 +1136,10 @@ Lett. modificata dalla L 15.9.2003; in vigore dal 1.1.2004 - BU 2003, 311.
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
 18)
-Art. introdotto dalla L 15.9.2003; in vigore dal 1.1.2004 - BU 2003, 311.
-Norma transitoria:
 
+Art. introdotto dalla L 15.9.2003; in vigore dal 1.1.2004 - BU 2003, 311.
+
+Norma transitoria:
 Le norme di attuazione di piano regolatore, di piano particolareggiato e di regolamenti dei Comuni
 interessati devono essere uniformati all’ art. 31a entro 3 anni.
 19)
@@ -1370,7 +1373,7 @@ Art. abrogato dalla L 18.12.2003; in vigore dal 1.1.2006 - BU 2004, 64; preceden
 2003, 183.
 77)
 
-Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33.
 
 78)
 
@@ -1382,11 +1385,11 @@ Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
 80)
 
-Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
+Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
 81)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
 82)
 
@@ -1401,5 +1404,9 @@ Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 85)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+86)
 
 Entrata in vigore: 13 novembre 1990 - BU 1990, 365.
