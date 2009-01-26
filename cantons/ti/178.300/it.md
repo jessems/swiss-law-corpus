@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "178.300"
 title: "Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/121305/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/121315/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21934"
 format: "pdf"
 ---
+
+3.1.1.7: L sul patrocinio d’ufficio e sull’assistenza giudiziaria (Lag) - 3 giugno 2002
 
 3.1.1.7
 Legge
@@ -29,7 +31,8 @@ La Legge disciplina gli istituti del patrocinio d’uﬃcio e dell’assistenza 
 civili, esecutivi, amministrativi e penali.
 A. Patrocinio d’ufficio
 1Il patrocinio d’uﬃcio consiste nella designazione di un patrocinatore quando, dinanzi alle
-Art. 2
+Art.
+2
 Autorità giudicanti del Cantone, nonostante vi sia oggettiva necessità di patrocinio, una persona non è in
 grado o rifiuta di procedere alla designazione con atti propri.
 2Possono essere designati patrocinatori d’uﬃcio esclusivamente gli avvocati ammessi al libero esercizio
@@ -70,16 +73,15 @@ ragionevole conduzione del mandato, segnatamente di quelle indispensabili per ra
 complessità della causa e in nessun caso di quelle che egli avrebbe dovuto evitare.
 2
 
-2
-
-Egli ha diritto all’onorario secondo la tariffa emanata dal Consiglio di Stato. 1)
-
+[1]
+Egli ha diritto all’onorario secondo la tariffa emanata dal Consiglio di Stato.
 3Il patrocinatore ha diritto alla rifusione delle spese eﬀettive calcolate secondo le norme della Tariﬀa,
-
 escluse quelle inutili o non connesse con la procedura principale o di regola quelle dovute al fatto che egli
 risiede fuori dal distretto.
 4In caso di rinuncia ingiustiﬁcata da parte del patrocinatore, l’Autorità ne potrà tenere conto nella decisione
 di retribuzione.
+2
+
 V. Notifica della nota professionale
 e decisione di retribuzione
 1Entro tre mesi dal termine della procedura per cui è stato concesso il beneﬁcio dell’assistenza
@@ -97,7 +99,10 @@ VII. Dovere di rifusione e prescrizione
 1La persona beneﬁciaria dell’assistenza giudiziaria è tenuta a rifondere allo Stato gli importi da
 Art. 9
 quest’ultimo assunti o versati quando il miglioramento della sua situazione economica lo permette.
-2La relativa decisione compete al Consiglio di Stato con facoltà di delega.
+2
+La relativa decisione compete al Consiglio di Stato con facoltà di delega; contro tale decisione è dato
+[2]
+ricorso al Tribunale cantonale amministrativo.
 3L’azione di rifusione si prescrive nel termine di dieci anni dalla crescita in giudicato della decisione di
 retribuzione e della decisione statuente in materia di tasse e spese giudiziarie.
 TITOLO II
@@ -130,17 +135,16 @@ richiedente;
 c) all’ammissione, totale o parziale, al gratuito patrocinio.
 2Esso si limita esclusivamente alle prestazioni connesse con la procedura giudiziaria principale.
 C. Rifiuto
+
 1L’assistenza giudiziaria non è concessa se:
 Art. 14
 a) la procedura per la persona richiedente non presenta probabilità di esito favorevole;
-
-b)
-
-una persona ragionevole e di condizioni agiate rinuncerebbe alla procedura a causa delle spese che
+b) una persona ragionevole e di condizioni agiate rinuncerebbe alla procedura a causa delle spese che
 questa comporta.
 2L’ammissione al gratuito patrocinio non è concessa se la persona richiedente è in grado di procedere con
 atti propri, se la designazione di un patrocinatore non è necessaria alla corretta tutela dei suoi interessi o se
 la causa non presenta difficoltà particolari.
+
 D. Effetto e limiti
 I. Effetto
 1Il beneﬁcio dell’assistenza giudiziaria ha eﬀetto a partire dal momento della presentazione della
@@ -195,12 +199,11 @@ Procedura penale
 Sezione I
 Accusato
 I. Patrocinio d’ufficio
+
 Autorità di designazione
 1Il patrocinatore d’ufficio è nominato dal Giudice dell’istruzione e dell’arresto.
 Art. 22
-
 2In caso di urgenza esso è designato dal Procuratore pubblico, con successiva conferma da parte del
-
 Giudice dell’istruzione e dell’arresto.
 Sostituzione
 1Se il patrocinatore non si presenta al dibattimento o si allontana nel corso dello stesso o riﬁuta
@@ -216,13 +219,17 @@ che accetta l’incarico.
 2L’accusato può chiedere al Giudice dell’istruzione e dell’arresto, con istanza motivata, la sostituzione del
 patrocinatore d’ufficio.
 Retribuzione
-1
 Art. 25
+
+1
+
 Le spese della difesa sono garantite dallo Stato a norma della tariﬀa del Consiglio di Stato e
-rimangono a carico dell’accusato, salvo in caso di proscioglimento.2)
+[3]
+rimangono a carico dell’accusato, salvo in caso di proscioglimento.
 2Competente all’attivazione della garanzia dello Stato è il Giudice dell’istruzione e dell’arresto che stabilisce
 la retribuzione in funzione dei parametri vigenti per il gratuito patrocinio.
 II. Gratuito patrocinio
+
 Concessione
 1Il beneﬁcio del gratuito patrocinio è concesso a chi giustiﬁca di non essere in grado di sopperire
 Art. 26
@@ -256,8 +263,8 @@ Art. 30
 l’incarico.
 2La parte civile può chiedere all’Autorità di designazione con istanza motivata la sostituzione del
 patrocinatore d’ufficio.
-II. Gratuito patrocinio
 
+II. Gratuito patrocinio
 Concessione
 Art. 31
 Il beneﬁcio dell’assistenza giudiziaria è concesso, a chi giustiﬁca di non essere in grado di
@@ -307,7 +314,8 @@ b) il patrocinatore designato nell’ambito dell’assistenza giudiziaria;
 c) lo Stato.
 2
 Il ricorso deve essere proposto entro 15 giorni dalla notiﬁca della decisione al Consiglio di moderazione, il
-quale decide inappellabilmente dopo aver sentito le parti interessate e lo Stato. 3)
+[4]
+quale decide inappellabilmente dopo aver sentito le parti interessate e lo Stato.
 TITOLO VI
 Disposizioni finali e transitorie
 Disposizione transitoria
@@ -316,28 +324,27 @@ Art. 37
 designazione del patrocinatore d’ufficio introdotte dopo la sua entrata in vigore.
 2Le disposizioni della presente Legge concernenti la revoca e la decadenza del beneﬁcio dell’assistenza
 giudiziaria si applicano anche alle procedure già pendenti al momento della loro entrata in vigore.
-Entrata in vigore
 
+Entrata in vigore
 Art. 38
 Trascorsi i termini per l’esercizio del diritto di referendum la presente Legge, unitamente al suo
 allegato, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
-vigore.4)
+[5]
+vigore.
 
 Pubblicata nel BU 2002, 213.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-2)
-
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
 
-3)
-Giusta l’art. 37 della L sulla tariﬀa giudiziaria del 14 dicembre 1965 - modiﬁca del 16 settembre
-2002 (BU 2002, 374) - RL 3.1.1.5: Contro l’ammontare dell’onorario il patrocinatore e il Dipartimento delle
-istituzioni possono ricorrere, entro 15 giorni, alla Commissione di verifica.
-4)
-
+Giusta l’art. 37 della L sulla tariﬀa giudiziaria del 14 dicembre 1965 - modiﬁca del 16 settembre 2002 (BU
+2002, 374) - RL 3.1.1.5: Contro l’ammontare dell’onorario il patrocinatore e il Dipartimento delle istituzioni possono
+ricorrere, entro 15 giorni, alla Commissione di verifica.
+[5]
 Entrata in vigore: 30 luglio 2002 - BU 2002, 213.
