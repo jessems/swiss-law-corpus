@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "222.100"
 title: "Legge di applicazione delle norme federali in materia di locazione di locali d’abitazione e commerciali e di affitto"
 lang: "it"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/114023/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/114027/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21018"
 format: "pdf"
 ---
@@ -45,9 +45,11 @@ Il Consiglio di Stato designa il Dipartimento competente all’esecuzione delle 
 concernenti l’attività e il funzionamento degli Uffici.2)
 2Il Dipartimento, in collaborazione con le associazioni di categoria, organizza l’istruzione e la formazione
 permanente delle persone che compongono l’Ufficio.
-3Il Consiglio di Stato conferisce l’obbligatorietà generale ai contratti-quadro di locazione qualora il loro
+3
+Il Consiglio di Stato conferisce l’obbligatorietà generale ai contratti-quadro di locazione qualora il loro
 campo d’applicazione sia limitato al territorio del Cantone o a una parte dello stesso conformemente alle
-disposizioni federali vigenti in materia.3)
+disposizioni federali vigenti in materia; contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
+cantonale amministrativo.3)
 Uffici di conciliazione
 Art. 54)
 Sono istituiti i seguenti Uffici:
@@ -66,15 +68,15 @@ Rivera, Savosa, Sigirino, Torricella-Taverne, Vezia e circoli di Sonvico e di Ca
 g) Uﬃcio n. 7 con sede a Locamo e con giurisdizione nei comuni di Locarno, Brissago, Losone e Ronco
 s/Ascona e nei circoli di Onsernone e della Melezza;
 h) Uﬃcio n. 8 con sede a Minusio e con giurisdizione nei comuni di Muralto, Ascona e Orselina, nei circoli
+
 del Gambarogno, della Navegna e della Verzasca e nel distretto di Vallemaggia;
-
-i)
-l)
-
 Ufficio n. 9 con sede a Bellinzona e con giurisdizione nel comune di Bellinzona;
 Uﬃcio n. 10 con sede a Giubiasco e con giurisdizione nei comuni di Arbedo-Castione e Lumino e nei
 circoli del Ticino e di Giubiasco;
 m) Ufficio n. 11 con sede a Biasca e con giurisdizione nei distretti di Riviera, Blenio e Leventina.
+i)
+l)
+
 Ufficio
 a) compiti
 Art. 6
@@ -131,12 +133,12 @@ c) fiduciari con l’autorizzazione cantonale;
 d) amministratori di immobili oggetto della lite;
 e) persone che detengono una rappresentanza legale.
 Gratuità della procedura
+
 1La procedura di conciliazione è gratuita e non possono essere previste indennità alle parti.
 Art. 13
-
 2In caso di manifesta temerarietà possono essere addossate in tutto od in parte le spese procedurali, e fatto
-
 obbligo di versare un’indennità alla controparte.
+
 Spese di funzionamento
 1Le spese per il funzionamento degli Uffici sono a carico del Cantone.
 Art. 14
@@ -193,8 +195,8 @@ I compiti di consulenza possono essere delegati da ciascun Uﬃcio, in via gener
 volta, al presidente, al membro rappresentante di categoria o al segretario.
 TITOLO III
 Procedura di conciliazione davanti all’ufficio
-Principio generale
 
+Principio generale
 Art. 19
 Tutte le controversie in materia di locazione di locali d’abitazione e commerciali e di aﬃtto, ad
 eccezione della procedura di sfratto, devono essere preventivamente e obbligatoriamente sottoposte al
@@ -254,10 +256,11 @@ Art. 2610) L’istanza riguardante le controversie di cui all’art. 6 lett. d) 
 mediante allegato che deve contenere:
 a) l’indicazione delle parti e del loro domicilio;
 b) l’oggetto e i motivi dell’istanza succintamente enunciati;
-c) tutti i documenti (contratto di locazione, moduli ufficiali, ecc.) che interessano l’oggetto dell’istanza;
 
+c)
 d)
 
+tutti i documenti (contratto di locazione, moduli ufficiali, ecc.) che interessano l’oggetto dell’istanza;
 la data e la firma della parte o del suo patrocinatore.
 
 Effetto sospensivo
@@ -316,8 +319,8 @@ Se la parte soccombente non fa ricorso al giudice entro 30 giorni dall’intimaz
 acquista forza di cosa giudicata.
 TITOLO V
 Deposito di garanzia
-Deposito obbligatorio delle garanzie
 
+Deposito obbligatorio delle garanzie
 1Il locatore che riceve, a seguito del contratto di locazione, denaro contante a titolo di garanzia,
 Art. 35
 deve depositarlo entro 10 giorni su un libretto di risparmio o di deposito intestato al conduttore presso una
@@ -330,7 +333,6 @@ collocarlo entro 10 giorni presso la banca quale deposito di garanzia intestato 
 4Il locatore che aliena l’ente locato per il quale è stata prestata garanzia è tenuto a trasferire all’acquirente
 (nuovo locatore) la disponibilità del deposito di garanzia presso la banca.
 5La garanzia non può superare l’equivalente di tre pigioni mensili.
-
 Ricevuta
 1Il depositario allestisce una ricevuta in due copie sulla quale menziona il motivo del deposito,
 Art. 36
@@ -354,7 +356,7 @@ Art. 39
 Le disposizioni del presente titolo non possono essere escluse o modiﬁcate in via contrattuale a
 sfavore del conduttore.
 Disposizioni penali
-1Chiunque contravviene alle disposizioni del presente titolo è punito con la multa ﬁno a fr. 2’000.Art. 40
+1Chiunque contravviene alle disposizioni del presente titolo è punito con la multa fino a fr. 2’000.Art. 40
 2Se il contravventore ha agito nell’ambito della sua professione di ﬁduciario o di amministratore, o ha agito
 per fine di lucro l’Autorità giudiziaria non è vincolata da questo massimo di pena.
 3L’applicazione delle sanzioni penali compete alle Autorità giudiziarie.
@@ -382,8 +384,8 @@ Prima di assumere la carica, il perito e il supplente rilasciano la dichiarazion
 alle leggi firmando l’attestato consegnato loro dal Municipio.
 5
 L’incarico scade sei mesi dopo le elezioni comunali; la riconferma è presunta se entro quattro mesi dalle
-elezioni il Municipio non comunica la mancata conferma. Fatto salvo un diverso termine stabilito nel
 
+elezioni il Municipio non comunica la mancata conferma. Fatto salvo un diverso termine stabilito nel
 regolamento comunale, il perito e il supplente possono recedere dall’incarico con un preavviso scritto di
 almeno tre mesi.
 6
@@ -455,13 +457,12 @@ Titolo modificato dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
 Cpv. modificato dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
 
 3)
-
-Cpv. introdotto dalla L 2.2.1998; in vigore dal 31.3.1998 - BU 1998, 84.
+Cpv. modiﬁcato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 25; precedente modiﬁca:
+BU 1998, 84.
 
 4)
 Art. modiﬁcato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modiﬁca:
 BU 2004, 169.
-
 5)
 Cpv. abrogato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modiﬁca:
 BU 2003, 399.
