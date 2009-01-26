@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "311.100"
 title: "Legge di procedura per le contravvenzioni"
 lang: "it"
-version: "2008-04-11"
-source: "https://www.lexfind.ch/tolv/100824/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/100832/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19657"
 format: "pdf"
 ---
+
+3.3.3.4: L di procedura per le contravvenzioni - 19 dicembre 1994
 
 3.3.3.4
 Legge
@@ -40,12 +42,14 @@ un termine di quindici giorni per presentare le osservazioni.
 3L’abbandono del procedimento contravvenzionale deve essere notificato al denunciato.
 D. Ricorso
 I. Contenuto e termine
+[1]
 1
 Art. 4
-Contro la decisione della prima istanza il denunciato può ricorrere alla Pretura penale. 1)
+Contro la decisione della prima istanza il denunciato può ricorrere alla Pretura penale.
 2
 Il ricorso deve essere presentato per scritto alla Pretura penale entro quindici giorni dall’intimazione della
-decisione impugnata.2)
+[2]
+decisione impugnata.
 3Esso deve contenere:
 a) la menzione della decisione impugnata;
 b) una concisa esposizione dei fatti con l’indicazione dei mezzi di prova richiesti;
@@ -65,6 +69,7 @@ IV. Termine
 1. Computo e perentorietà
 1Il termine fissato a giorni non comprende il giorno da cui comincia a decorrere.
 Art. 7
+
 2Il termine ﬁssato a mesi o ad anni scade nel giorno corrispondente per il numero a quello da cui comincia a
 
 decorrere; mancando tal giorno nell’ultimo mese, il termine scade l’ultimo giorno di detto mese.
@@ -83,8 +88,9 @@ Art. 9
 Il ricorso ha effetto sospensivo.
 VI. Procedura
 1. Esame preliminare
+[3]
 1
-Art. 103)
+Art. 10
 Il giudice della Pretura penale può, immediatamente o dopo richiamo degli atti, decidere con
 breve motivazione di respingere il ricorso se esso si rivela inammissibile o manifestamente infondato.
 2
@@ -95,14 +101,16 @@ contemporaneamente vien fatto obbligo di produrre gli atti.
 1
 Art. 11
 Il giudice della Pretura penale esamina liberamente tutte le questioni di fatto e di diritto della
-decisione impugnata.4)
+[4]
+decisione impugnata.
 2Il ricorso può addurre fatti nuovi, proporre nuovi mezzi di prova e prevalersi di ogni accertamento errato o
 incompleto della fattispecie.
 3. Assunzione delle prove e procedura scritta
+[5]
 1
-Art. 125)
-Il giudice della Pretura penale non è vincolato alle domande di prova delle parti e ha facoltà di
-completare l’istruttoria d’ufficio, agendo egli stesso o per il tramite delle autorità amministrative inferiori.
+Art. 12
+Il giudice della Pretura penale non è vincolato alle domande di prova delle parti e ha facoltà
+di completare l’istruttoria d’ufficio, agendo egli stesso o per il tramite delle autorità amministrative inferiori.
 2
 La procedura davanti alla Pretura penale è scritta.
 4. Esame degli atti
@@ -120,8 +128,9 @@ averne conoscenza.
 Art. 14
 2Essa è definitiva.
 E. Tassa di giustizia
+[6]
 1
-Art. 156)
+Art. 15
 L’autorità giudicante può esigere dal ricorrente non dimorante in Ticino o in mora con il
 pagamento di pubblici tributi cantonali il versamento di un adeguato importo a titolo di garanzia per le tasse
 di giustizia e gli assegna un congruo termine, non sospeso dalle ferie, per il pagamento con la comminatoria
@@ -131,7 +140,9 @@ La tassa di giustizia può variare da fr. 10.-- a fr. 1000.--; le spese cagionat
 vengono addossate in proporzione al grado di soccombenza, conformemente alla legge sulla tariﬀa
 giudiziaria.
 F. Divieto di riduzione
+
 Art. 16
+
 Il mancato ricorso o il ritiro dello stesso non danno diritto a una riduzione della multa.
 
 G. Difesa d’ufficio
@@ -139,14 +150,16 @@ G. Difesa d’ufficio
 Art. 17
 Se nella procedura di ricorso una parte si dimostra incapace di discutere la propria causa,
 l’Autorità giudicante deve designarle un patrocinatore d’uﬃcio scelto fra gli avvocati del Cantone. La
-disciplina della difesa d’ufficio è retta dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria.7)
+[7]
+disciplina della difesa d’ufficio è retta dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria.
+[8]
 2
-Il difensore d’ufficio viene designato dal presidente della Pretura penale. 8)
+Il difensore d’ufficio viene designato dal presidente della Pretura penale.
 H. Esclusione e ricusa
 1Nella procedura contravvenzionale valgono per analogia i motivi di esclusione e di ricusa
 Art. 18
 previsti dal Codice di procedura penale.
-2 9)
+2 [9]
 ...
 I. Revisione
 1Contro le decisioni deﬁnitive è data la revisione per i motivi dell’art. 299 del Codice di procedura
@@ -158,14 +171,16 @@ penale.
 5
 L’istanza di revisione può essere presentata anche dopo la morte del condannato dal coniuge, dal partner
 registrato, dagli ascendenti e discendenti, dai fratelli e sorelle e da chiunque dimostri un interesse
-legittimo.10)
+[10]
+legittimo.
 6
 Se l’istanza di revisione è accolta, al condannato, o ai suoi eredi, si devono restituire le spese del giudizio
 e le multe pagate con gli interessi. Se la multa fu commutata in pena detentiva sostitutiva, al condannato o
 ai suoi eredi che ne facciano domanda, può inoltre essere concessa dall’autorità che ha ammesso l’istanza
 di revisione un’indennità nella forma del risarcimento dei danni materiali e morali derivati dall’ingiusta
-carcerazione.11)
-7 12)
+[11]
+carcerazione.
+7 [12]
 …
 L. Interpretazione e rettifica
 Art. 20
@@ -178,36 +193,46 @@ Art. 21
 Nella procedura contravvenzionale non esistono ferie.
 
 N. Condono
+1Il Consiglio di Stato può condonare in tutto o in parte una multa cresciuta in giudicato se
 Art. 22
-Il Consiglio di Stato può condonare in tutto o in parte una multa cresciuta in giudicato se
 eccezionali circostanze lo giustificano.
+[13]
+2
+La decisione del Consiglio di Stato è definitiva.
 CAPITOLO II
-Prescrizione per le contravvenzioni previste da leggi cantonali 13)
+Prescrizione per le contravvenzioni previste da leggi cantonali
+
+[14]
+
 O. Applicazione del diritto federale
-1
-Art. 22a14)
+[15] 1
+Art. 22a
 Il codice penale svizzero si applica alla prescrizione dell’azione e della pena, per le
 contravvenzioni previste da leggi cantonali; sono riservate le leggi speciali.
 2
 È pure applicabile l’articolo 107 del codice penale concernente il lavoro di pubblica utilità.
-Capitolo III15)
+[16]
+Capitolo III
 Esazione della multa
 A. Campo di applicazione
 1Le disposizioni che seguono sono applicabili solo alla multe inﬂitte per contravvenzioni alle leggi
 Art. 23
 federali e cantonali, attribuite per il giudizio ad autorità amministrative cantonali.
+
 2Per le altre contravvenzioni di diritto federale fanno stato le disposizioni speciali espressamente previste
+
 dalle leggi federali.
 B. Termine di pagamento
-Art. 2416) L’autorità di esecuzione ﬁssa al condannato un termine da uno a dodici mesi per il pagamento
+[17]
+Art. 24
+L’autorità di esecuzione ﬁssa al condannato un termine da uno a dodici mesi per il pagamento
 della multa.
-
 C. Pagamento a rate e riscatto della multa
 con il lavoro
-1
-Art. 2517)
-L’autorità amministrativa designata dal Consiglio di Stato può ordinare il pagamento rateale e,
-a richiesta, prorogare i termini.
+[18] 1
+Art. 25
+L’autorità amministrativa designata dal Consiglio di Stato può ordinare il pagamento rateale
+e, a richiesta, prorogare i termini.
 2
 …
 3
@@ -217,16 +242,19 @@ D. Incasso delle multe
 Art. 26
 In mancanza di pagamento entro il termine stabilito o di riscatto con il lavoro, le multe sono
 incassate dall’autorità amministrativa designata dal Consiglio di Stato, alla quale deve essere intimata copia
-di ogni decisione relativa a multe.18)
+[19]
+di ogni decisione relativa a multe.
 2
 L’autorità amministrativa designata dal Consiglio di Stato può far capo all’opera degli uﬃci di incasso della
-gendarmeria cantonale.19)
+[20]
+gendarmeria cantonale.
 3
 Il denunciante non ha diritto a compenso né a percentuale sull’incasso delle multe. Restano tuttavia
 riservati i casi in cui il diritto alla percentuale è espressamente previsto da una legge federale.
 E. Procedura d’incasso
+[21]
 1
-Art. 2720)
+Art. 27
 L’autorità amministrativa designata dal Consiglio di Stato può chiedere al municipio del
 comune di domicilio un certificato sulla situazione economica del contravventore.
 2
@@ -234,118 +262,89 @@ Se il contravventore appare solvibile, essa procede all’incasso della multa se
 legge federale sulla esecuzione e sul fallimento.
 F. Commutazione
 I. In generale
-1
-Art. 2821)22) La multa di cui non è possibile l’incasso è commutata dal giudice dell’applicazione della pena,
-su richiesta del Consiglio di Stato, in pena detentiva sostitutiva o in lavoro di pubblica utilità.
+[22] [23] 1
+Art. 28
+La multa di cui non è possibile l’incasso è commutata dal giudice dell’applicazione della
+pena, su richiesta del Consiglio di Stato, in pena detentiva sostitutiva o in lavoro di pubblica utilità.
 2
 Per le contravvenzioni a leggi cantonali si applicano gli art. 106 cpv. 2-5 e 107 CPS.
 3
 Contro la decisione di commutazione il condannato e l’autorità istante possono interporre ricorso alla Corte
-di cassazione e revisione penale giusta l’art. 341 del Codice di procedura penale.23)
-II. Minorenni24)
-Art. 2925) Se il minorenne non paga la multa, la stessa è commutata dal Giudice dell’applicazione della
+[24]
+di cassazione e revisione penale giusta l’art. 341 del Codice di procedura penale.
+[25]
+II. Minorenni
+[26]
+Art. 29
+Se il minorenne non paga la multa, la stessa è commutata dal Giudice dell’applicazione della
 pena in una prestazione personale fino a 10 giorni o in privazione della libertà fino a 30 giorni.
 Entrata in vigore
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato ne stabilisce l’entrata in vigore. 26)
+[27]
+Il Consiglio di Stato ne stabilisce l’entrata in vigore.
 
 Pubblicato nel BU 1995, 537.
 
-Note:
-1)
-Cpv. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
-2)
-Cpv. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
-3)
-Art. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
-4)
-Cpv. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
-5)
-Art. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
+[1]
+[2]
 
-6)
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
 
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+
+Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
+Art. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
 Art. modificato dalla L 9.11.1999; in vigore dal 31.12.1999 - BU 1999, 353.
-
-7)
-
 Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 221.
-
-8)
-Cpv. modiﬁcato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modiﬁca:
-BU 1998, 247.
-9)
-
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129; precedente modifica: BU 1998, 247.
 Cpv. abrogato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 129.
-
-10)
-
 Cpv. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 579.
-
-11)
-
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-12)
-
 Cpv. abrogato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-13)
-
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 Titolo modificato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 560.
 
-14)
-Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13; precedente modiﬁca:
-del 16.10.2006 (mai entrata in vigore) - BU 2006, 560.
-15)
-
+Art. introdotto dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13; precedente modiﬁca: del 16.10.2006
+(mai entrata in vigore) - BU 2006, 560.
+[16]
 Numero del capitolo modificato dalla L 16.10.2006; in vigore dal 1.1.2007 - BU 2006, 560.
-
-16)
-
+[17]
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-17)
-
+[18]
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-18)
-
+[19]
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-19)
-
+[20]
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-20)
-
+[21]
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-21)
-Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13; precedenti modiﬁche:
-BU 1998, 247; BU 2002, 129.
-22)
+[22]
+Art. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13; precedenti modiﬁche: BU 1998, 247;
+BU 2002, 129.
+[23]
 Norma transitoria: BU 2007, 21. (27 novembre 2006)
-- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza
-dell’autorità designata dal diritto anteriore (Pretura penale).
-23)
-
+- Per le multe passate in giudicato prima del 1° gennaio 2007, la commutazione è di competenza dell’autorità
+designata dal diritto anteriore (Pretura penale).
+[24]
 Cpv. modificato dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 204.
-
-24)
-
+[25]
 Nota marginale modificata dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-25)
-
+[26]
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 13.
-
-26)
-
+[27]
 Entrata in vigore: 1.1.1996 - BU 1995, 537.
