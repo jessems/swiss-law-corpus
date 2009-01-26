@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "851.200"
 title: "Legge di applicazione della legge federale del 6 ottobre 2006 concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/124941/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/124952/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22414"
 format: "pdf"
 ---
+
+6.4.5.3: L di applicazione della legge federale del 6 ottobre 2006 concernente le prestazioni complementari
+all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità (LaLPC) - 23 ottobre 2007
 
 6.4.5.3
 Legge
@@ -48,7 +51,19 @@ delle cure medico-sanitarie
 Art. 3
 Il premio lordo dell’assicurazione obbligatoria delle cure medico-sanitarie degli assicurati
 beneficiari di prestazione complementare AVS/AI è corrisposto direttamente dal Cantone agli assicuratori.
-C. Competenze cantonali
+C. Sostanza dei beneficiari di PC
+che vivono in istituto o in ospedale
+[1]
+Art. 3a
+Richiamato l’art. 11 LPC, per le persone che vivono in un istituto o in un ospedale sono
+computabili come reddito:
+a) 1/5 della sostanza netta per i beneﬁciari di rendite di vecchiaia, nei termini di cui all’art. 11 cpv. 1 lett. c)
+LPC;
+b)
+1/10 della sostanza netta per i beneﬁciari di rendite di invalidità e per i superstiti, nei termini di cui
+all’art. 11 cpv. 1 lett. c) LPC.
+[2]
+D. Competenze cantonali
 Art. 4
 Il Consiglio di Stato disciplina le competenze che la legislazione federale sulle prestazioni
 complementari conferisce ai Cantoni.
@@ -58,6 +73,7 @@ Spese di malattia e d’invalidità
 Limiti
 Art. 5
 Le spese di malattia e d’invalidità e gli importi massimi sono quelle riconosciute dalla LPC.
+
 Tempo determinante
 1
 Art. 6
@@ -72,12 +88,8 @@ Le spese sono rimborsate se:
 a) la domanda di rimborso è presentata entro quindici mesi dalla fatturazione,
 b)
 le spese sono insorte in un periodo in cui il richiedente adempiva una delle condizioni menzionate
-
-c)
-
 nell’articolo 4 della legge federale (LPC),
-il termine di carenza previsto nell’art. 5 LPC è adempiuto.
-
+c) il termine di carenza previsto nell’art. 5 LPC è adempiuto.
 Relazione con le prestazioni di altre assicurazioni
 1
 Art. 8
@@ -136,6 +148,7 @@ Art. 14
 Le spese supplementari debitamente comprovate, causate da un regime dietetico d’importanza
 vitale prescritto da un medico a persone che non vivono né in un istituto né in un ospedale, sono
 considerate spese di malattia. Va rimborsata una somma forfetaria annua di 2100 franchi.
+
 Spese di soggiorno temporaneo in un ospedale
 Art. 15
 In caso di soggiorno temporaneo in un ospedale, dalla partecipazione ai costi ai sensi
@@ -149,7 +162,6 @@ un istituto o in un ospedale.
 2
 Le rette giornaliere massime stabilite per le degenze in casa per anziani, casa di cura o istituto per invalidi,
 sono applicabili per analogia anche ai soggiorni di convalescenza.
-
 Spese derivanti da un soggiorno
 temporaneo in una stazione balneoterapica
 Art. 17
@@ -215,7 +227,11 @@ trascorso nella struttura diurna.
 3
 Nessuna spesa è rimborsata:
 a) in caso di attività con retribuzione in denaro di oltre 50 franchi al mese;
-b) in caso di soggiorno in un istituto con calcolo della PC ai sensi dell’articolo 10 capoverso 2 LPC.
+
+b)
+
+in caso di soggiorno in un istituto con calcolo della PC ai sensi dell’articolo 10 capoverso 2 LPC.
+
 Spese di trasporto
 1
 Art. 22
@@ -230,7 +246,6 @@ Se l’impedimento obbliga la persona assicurata a ricorrere a un altro mezzo di
 sono rimborsate.
 5
 Le strutture diurne ai sensi dell’art. 19 sono parificati ai luoghi di trattamento medico ai sensi del cpv. 2.
-
 Mezzi ausiliari e apparecchi ausiliari
 Diritto
 1
@@ -293,6 +308,7 @@ La richiesta di prestazioni è presentata alla Cassa cantonale di compensazione 
 tramite la competente Agenzia AVS.
 2
 L’Agenzia AVS accerta lo stato di famiglia e le condizioni di reddito e di sostanza del richiedente. Essa
+
 trasmette la richiesta di prestazioni alla Cassa cantonale di compensazione.
 D. Pagamento e garanzia d’uso
 1
@@ -309,7 +325,6 @@ sussidio nell’assicurazione sociale contro le malattie.
 4
 Sono applicabili, per analogia, le norme della legislazione federale sull’AVS concernenti la garanzia
 dell’uso della rendita conforme al suo scopo.
-
 E. Informazione
 Art. 30
 La Cassa cantonale di compensazione AVS/AI/IPG provvede ad informare periodicamente i
@@ -362,13 +377,16 @@ opposizione entro trenta giorni dalla notifica all’istanza che le ha emanate.
 B. Autorità cantonale di ricorso
 Art. 37
 Contro le decisioni su opposizione della Cassa cantonale di compensazione è data facoltà di
+
 ricorso al Tribunale cantonale delle assicurazioni entro trenta giorni dalla notifica.
-C. Autorità federale di ricorso
 Art. 38
-Contro le sentenze del Tribunale cantonale delle assicurazioni è data facoltà di ricorso di diritto
-amministrativo al Tribunale federale.
+
+…
+
+[3]
 TITOLO VI
 Disposizioni penali
+
 Procedura
 1
 Art. 39
@@ -376,9 +394,6 @@ Il perseguimento delle infrazioni previste dalle disposizioni penali della legge
 prestazioni complementari spetta all’autorità giudiziaria competente giusta le norme della vigente legge
 organica giudiziaria.
 2
-
-2
-
 Il perseguimento delle infrazioni previste all’art. 31 cpv. 2 LPC spetta al Dipartimento competente giusta le
 norme della vigente legge di procedura sulle contravvenzioni.
 3
@@ -399,18 +414,24 @@ B. Entrata in vigore
 1
 Art. 42
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi.1)
+[4]
+Bollettino ufficiale delle leggi e degli atti esecutivi.
+[5]
 2
-Previa approvazione federale, la legge 2)entra in vigore contemporaneamente alla legge federale sulle
+Previa approvazione federale, la legge
+entra in vigore contemporaneamente alla legge federale sulle
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità del 6 ottobre 2006.
 
 Pubblicato nel BU 2007, 747.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
 
+Art. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 77.
+Nota marginale modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 77.
+Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
 Entrata in vigore: 1° gennaio 2008 - BU 2007, 753.
-
-2)
-
 Approvazione federale: 27 novembre 2007 - BU 2007, 753.
