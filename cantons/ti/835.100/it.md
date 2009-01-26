@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "835.100"
 title: "Legge sull'organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/122010/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/122024/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22031"
 format: "pdf"
 ---
+
+9.2.2.1: L sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura (LLI) - 5
+febbraio 1996
 
 9.2.2.1
 Legge
@@ -72,8 +75,8 @@ Art. 9
 pompieri urbani, corpi pompieri di montagna e squadre di pompieri aziendali. Il Consiglio di Stato può inoltre
 istituire nuclei di specialisti e squadre ausiliarie.
 2I corpi pompieri urbani intervengono per la protezione di persone, bestiame e beni in tutti i casi d'incendio,
-sinistri, inondazioni, ecc. che colpiscono le zone abitate e nei casi di inquinamento, in particolare quelli
 
+sinistri, inondazioni, ecc. che colpiscono le zone abitate e nei casi di inquinamento, in particolare quelli
 causati da sostanze chimiche, infiammabili o esplosive.
 3I corpi pompieri di montagna intervengono con provvedimenti di prevenzione e di lotta contro gli incendi di
 boschi e pascoli.
@@ -102,7 +105,8 @@ preparativi in vista di un loro impiego in caso di catastrofe o di stato di nece
 4
 In caso di catastrofe o di stato di necessità, si applica la legge sulla protezione della popolazione. Il
 Consiglio di Stato può stipulare accordi con la Confederazione e con altre organizzazioni, allo scopo di
-garantire ai corpi pompieri la messa a disposizione di mezzi supplementari in caso di necessità.1)
+[1]
+garantire ai corpi pompieri la messa a disposizione di mezzi supplementari in caso di necessità.
 d) Pompieri
 1Il Consiglio di Stato definisce, pianifica e organizza l'istruzione dei pompieri.
 Art. 12
@@ -133,7 +137,13 @@ la richiesta alle concrete condizioni oggettive e soggettive.
 3Per tutti gli altri interventi le spese sono a carico delle persone a favore delle quali è stato prestato
 intervento o del richiedente.
 4Le spese sono accertate dal Consiglio di Stato, sulla base di rapporti d'intervento, sentito l'interessato.
-5Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale amministrativo.
+5
+
+5
+
+…
+
+[2]
 
 Finanziamento
 a) Confederazione
@@ -171,6 +181,10 @@ dai contributi di cui al cpv. 1, con il quale viene assicurato il ﬁnanziamento
 legge.
 3Il Cantone si assume gli oneri straordinari derivanti da eventi catastroﬁci o da una eccezionale ondata di
 incendi di boschi, nella misura in cui non vi si possa far fronte con le disponibilità del Fondo incendi.
+Rimedi di diritto
+[3]
+Art. 19a
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Diritto d'ispezione, d'indagine e di segnalazione
 1Gli agenti di polizia cantonale e comunale, i guardiacaccia e pesca e il personale forestale sono
 Art. 20
@@ -192,15 +206,17 @@ Entrata in vigore
 1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è pubblicata sul
 Art. 23
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell'entrata in vigore. 2)
+
+2Il Consiglio di Stato ne fissa la data dell'entrata in vigore. [4]
 
 Pubblicato nel BU 1996, 79.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Cpv. modificato dalla L 26.2.2007; in vigore dal 1.7.2008 - BU 2008, 312.
-
-2)
-
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
 Entrata in vigore: 1.1.1997 - BU 1996, 79.
