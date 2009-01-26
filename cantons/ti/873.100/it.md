@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "873.100"
 title: "Legge concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore delle persone anziane"
 lang: "it"
-version: "2006-12-15"
-source: "https://www.lexfind.ch/tolv/106846/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/106859/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20281"
 format: "pdf"
 ---
+
+6.4.5.1: L concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore
+delle persone anziane - 25 giugno 1973
 
 6.4.5.1
 Legge
@@ -30,24 +33,33 @@ b) con la concessione di sussidi agli enti di diritto pubblico e di diritto priv
 nel quadro della presente legge.
 2La concessione degli aiuti a’sensi di questa legge può essere subordinata all’impegno del beneﬁciario,
 secondo modalità da stabilire caso per caso, ad assumere persone invalide al beneﬁcio di provvedimenti di
-reintegrazione in virtù della legge sull’integrazione sociale e professionale degli invalidi1).
+[1]
+reintegrazione in virtù della legge sull’integrazione sociale e professionale degli invalidi .
 3
 Il Cantone può stabilire una quota minima di posti letto, riferita alla popolazione anziana, che i Comuni
-devono garantire ai propri domiciliati.2)
-Attività sociali a favore delle persone anziane 3)
+[2]
+devono garantire ai propri domiciliati.
+[3]
+Attività sociali a favore delle persone anziane
 Art. 2
 Sono considerate attività sociali a favore delle persone anziane:
 a) la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento di case di riposo e di appartamenti
 (qui denominati istituti);
 b) l’acquisto di edifici idonei all’attuazione degli istituti;
 c) il finanziamento delle spese di esercizio degli istituti;
-d) …4)
-e) …5)
-f) …6)
-g) la creazione di soluzioni collettive d’abitazione. 7).
+[4]
+d) …
+[5]
+e) …
+[6]
+f) …
+[7]
+g) la creazione di soluzioni collettive d’abitazione. .
 Art. 3
 
-…8)
+…
+
+[8]
 
 Case di riposo o di appartamento: nozione
 1Sono case di riposo o di appartamenti per anziani ai sensi di questa legge gli istituti, destinati ad
@@ -65,10 +77,14 @@ servizio medico e infiermeristico per ospiti ammalati ma non necessitanti l’os
 e) si adeguano alle esigenze pianificatorie regionali e cantonali.
 2Il Dipartimento competente riconosce la conformità degli istituti, di cui al capoverso precedente, alle
 disposizioni di questa legge.
-3Per gli istituti di nuova creazione la domanda di riconoscimento deve essere preventivamente presentata
-al Dipartimento competente.
-4Contro le decisioni di Dipartimento è data facoltà di ricorso al Consiglio di Stato.
 
+3Per gli istituti di nuova creazione la domanda di riconoscimento deve essere preventivamente presentata
+
+al Dipartimento competente.
+4
+Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili
+[9]
+davanti al Tribunale cantonale amministrativo.
 Sussidi:
 a) per la costruzione
 1
@@ -78,7 +94,8 @@ sussidio ﬁno ad un massimo del 70% della spesa preventivata da adeguare alle v
 dei costi di costruzione.
 2
 Un sussidio sino ad un massimo del 70% viene pure concesso per l’acquisto del terreno necessario alla
-costruzione o di edifici idonei all’attuazione di istituti, all’ampliamento e all’ammodernamento.9)10)
+[10] [11]
+costruzione o di edifici idonei all’attuazione di istituti, all’ampliamento e all’ammodernamento.
 3
 Nella commisurazione del sussidio si terrà conto della capacità ﬁnanziaria del beneﬁciario, di eventuali
 sussidi concessi da altri enti e delle esigenze pianificatorie regionali e cantonali.
@@ -87,9 +104,10 @@ La concessione del sussidio è di competenza del Consiglio di Stato ﬁno a fr. 
 Consiglio per una somma superiore.
 b) per l’esercizio e l’acquisto di attrezzature,
 arredamento e simili
-ba) Principio11)
-1
-Art. 612)13)
+[12]
+ba) Principio
+[13] [14] 1
+Art. 6
 Il ﬁnanziamento del fabbisogno degli istituti riconosciuti ai sensi dell’art. 4 è assicurato da
 tutte le entrate d’esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e
 da quella dei Comuni dall’altra.
@@ -108,10 +126,12 @@ e dei Comuni e versa all’istituto l’importo corrispondente al contributo glo
 6
 Le ulteriori modalità di pagamento, incluse quelle relative al versamento di acconti, sono stabilite dal
 regolamento.
-bb) ripartizione del contributo globale 14)
-1
-Art. 6a15)16) I Comuni si assumono complessivamente i quattro quinti della somma dei contributi globali di
-cui all’art. 6 di tutti gli istituti riconosciuti dal Cantone.
+[15]
+bb) ripartizione del contributo globale
+[16] [17] 1
+Art. 6a
+I Comuni si assumono complessivamente i quattro quinti della somma dei contributi globali
+di cui all’art. 6 di tutti gli istituti riconosciuti dal Cantone.
 2
 La metà di questa quota viene ripartita tra i Comuni in base alle giornate di presenza di ciascun ospite
 domiciliato, fermo restando che per questa parte il contributo di ogni singolo Comune non può superare il
@@ -124,18 +144,21 @@ uniforme del loro gettito d’imposta cantonale.
 Il quinto rimanente viene assunto dal Cantone.
 5
 Le ulteriori modalità sono stabilite dal regolamento.
-bc) determinazione del contributo globale 17)
-1
-Art. 6b18)19) Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle seguenti
-entrate:
+[18]
+bc) determinazione del contributo globale
+[19] [20] 1
+Art. 6b
+Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
+seguenti entrate:
 a) le rette praticate nei confronti degli ospiti secondo l’art. 6d;
 b) le prestazioni assicurative particolari (oltre alle rendite) previste dalle leggi sull’AVS, sull’AI e sulle PC;
 c) la partecipazione degli Assicuratori malattia per prestazioni speciali secondo la legislazione cantonale
-sull’assicurazione obbligatoria contro le malattie;20)
+[21]
+sull’assicurazione obbligatoria contro le malattie;
 d) i redditi del patrimonio dell’istituto;
-e)
-una quota parte delle elargizioni o donazioni di enti pubblici o di enti privati sull’importo che verrà
+e ) una quota parte delle elargizioni o donazioni di enti pubblici o di enti privati sull’importo che verrà
 stabilito annualmente dal Dipartimento, tenuto conto della necessità dell’istituto di costituire una riserva
+
 ﬁnanziaria per nuove costruzioni o lavori di ristrutturazione o ampliamento di fabbricati e acquisto di
 attrezzature ed arredamenti.
 2
@@ -143,22 +166,25 @@ Per quanto riguarda le spese computate, esso non può tener conto degli interess
 derivanti dagli investimenti a carico degli enti pubblici di cui all’art. 5.
 bd) partecipazione dei Comuni all’onere
 a carico dell’ente proprietario di un istituto
+[22]
 1
-Art. 6c21)
-Il Comune o Consorzio proprietario di un istituto sussidiato dallo Stato che accoglie un anziano
-domiciliato in un altro Comune è autorizzato, previo accordo ratiﬁcato dal Dipartimento competente, a
-
-chiedere al Comune di domicilio una quota parte degli interessi e degli ammortamenti ipotecari. Le modalità
-di calcolo sono stabilite dal regolamento di applicazione.22)
+Art. 6c
+Il Comune o Consorzio proprietario di un istituto sussidiato dallo Stato che accoglie un
+anziano domiciliato in un altro Comune è autorizzato, previo accordo ratiﬁcato dal Dipartimento competente,
+a chiedere al Comune di domicilio una quota parte degli interessi e degli ammortamenti ipotecari. Le
+[23]
+modalità di calcolo sono stabilite dal regolamento di applicazione.
 2
 L’accordo deve riferirsi esplicitamente alle disposizioni dell’art. 4 lett. c) ed e).
 be) rette
-1
-Art. 6d23) Ogni istituto riconosciuto è tenuto a prelevare rette commisurate alle condizioni di reddito e di
+[24] 1
+Art. 6d
+Ogni istituto riconosciuto è tenuto a prelevare rette commisurate alle condizioni di reddito e di
 sostanza degli anziani.
 2
 L’istituto percepisce inoltre le prestazioni delle assicurazioni sociali per cure ed assistenza particolari
-offerte ed ospiti grandi invalidi.24)
+[25]
+offerte ed ospiti grandi invalidi.
 3
 Le rette degli istituti sono calcolate secondo le direttive del Dipartimento.
 4
@@ -167,18 +193,23 @@ Nei casi al beneficio di prestazioni assistenziali in base alla legge sull’ass
 c) …
 Art. 7
 
-…25)
+…
 
 Art. 8
 
-…26)
+…
+
+[26]
 
 d) …
+[27]
 
 e) provvedimenti particolari
+[28]
 1
-Art. 8a27) Per i provvedimenti particolari previsti dall’art. 2 lett. g) di questa legge è concesso un sussidio
-fino ad un massimo del 75 % delle spese effettive, documentate e riconosciute.
+Art. 8a
+Per i provvedimenti particolari previsti dall’art. 2 lett. g) di questa legge è concesso un
+sussidio fino ad un massimo del 75 % delle spese effettive, documentate e riconosciute.
 2
 Il sussidio è deciso dal Dipartimento competente.
 Capitolo II
@@ -199,16 +230,21 @@ Le rette degli istituti sussidiati secondo questa legge devono essere preventiva
 dal Dipartimento competente.
 Altri obblighi:
 a) in generale
-Art. 1228)29) Nel decreto che concede i sussidi e nel contratto di prestazione, il Gran Consiglio,
+[29] [30]
+Art. 12
+Nel decreto che concede i sussidi e nel contratto di prestazione, il Gran Consiglio,
 rispettivamente il Consiglio di Stato, possono stabilire misure speciali di vigilanza, in considerazione
 dell’ammontare del sussidio, dell’interesse pubblico e della natura giuridica dell’ente sussidiato.
 b) in particolare
 1Il Consiglio di Stato ha la facoltà di emanare norme concernenti i requisiti e l’organizzazione
 Art. 13
 interna degli istituti sussidiati segnatamente per quanto previsto dall’art. 4 lettera d) di questa legge.
+
 2Esso ha la facoltà di subordinare i sussidi di sua competenza al rispetto di queste norme.
+
 Rappresentanza dello Stato negli istituti
-Art. 14
+Art.
+14
 Allo Stato deve essere garantita una rappresentanza nell’organo amministrativo dellîstituto
 sussidiato.
 Commissione consultiva
@@ -218,10 +254,10 @@ Art. 15
 sussidiamento e il coordinamento delle attività sociali a favore degli anziani.
 3Le competenze ed il funzionamento della Commissione sono ulteriormente disciplinati dal regolamento di
 applicazione.
-
 Consiglio degli anziani
-1
-Art. 15a30) Lo Stato favorisce la partecipazione degli anziani nell’ambito della politica che concerne i
+[31] 1
+Art. 15a
+Lo Stato favorisce la partecipazione degli anziani nell’ambito della politica che concerne i
 problemi dell’età anziana.
 2
 A questo proposito il Consiglio di Stato riconosce funzione consultiva in materia di politica degli anziani a
@@ -245,13 +281,16 @@ registro fondiario e il suo grado è determinato dalla data dell’iscrizione.
 Garanzie
 3Il Dipartimento competente può subordinare la concessione dei sussidi destinati al ﬁnanziamento dei
 provvedimenti particolari previsti dall’art. 2 lett. f) e lett. g), di questa legge, ad adeguate garanzie di
-restituzione31).
+[32]
+restituzione
+.
 Revoca del riconoscimento
 Art. 18
 Il Consiglio di Stato può revocare il riconoscimento di un istituto qualora venissero a mancare le
 condizioni stabilite dalla legge, oppure in caso di grave irregolarità nella gestione.
 Restituzione di sussidi:
-a) in generale32)
+[33]
+a) in generale
 1Il Consiglio di Stato, entro 20 anni dalla concessione, ordina la restituzione di tutti i sussidi,
 Art. 19
 dedotto il 5% della somma per ogni anno d’esercizio:
@@ -261,22 +300,28 @@ quando il beneﬁciario non si attenga alle disposizioni di questa legge ed alle
 fissate in base ad essa;
 c) quando l’istituto sia destinato ad altro scopo o alienato;
 d) quando il sussidio sia stato ottenuto con motivazione infondata, inveritiera o con documentazione falsa.
-2Contro la decisione di restituzione dei sussidi l’interessato può ricorrere al Gran Consiglio nel termine di 15
-giorni.
+2 [34]
+…
 3È riservata l’azione penale.
 b) per i provvedimenti particolari
-1
-Art. 19a33) Il Dipartimento competente, entro 5 anni dalla concessione, ordina la restituzione parziale o
+[35] 1
+Art. 19a
+Il Dipartimento competente, entro 5 anni dalla concessione, ordina la restituzione parziale o
 totale dei sussidi previsti dall’art. 2 lett. f) [nella versione della legge antecedente la presente modiﬁca] e
 lett. g) nei casi specificati dall’art. 19 cpv. 1.
 2
-Contro la decisione di restituzione dei sussidi l’interessato può ricorrere al Consiglio di Stato, nel termine di
-15 giorni.
+
+[36]
+…
 3
 È riservata l’azione penale.
+2
+
 Art. 20
 
-…34)
+…
+
+[37]
 
 Applicazione della legge
 Art. 21
@@ -286,140 +331,102 @@ Norma abrogativa
 Art. 22
 Il decreto legislativo concernente la concessione di sussidi per la costruzione delle case di riposo
 per persone anziane del 10 luglio 1963 è abrogato.
-
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 23
 Bollettino ufficiale delle leggi e degli atti esecutivi del Canton Ticino.
-2Il Consiglio di Stato ne stabilisce la data dell’entrata in vigore. 35)
+2Il Consiglio di Stato ne stabilisce la data dell’entrata in vigore. [38]
 
 Pubblicato nel BU 1974, 21.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
 
 Cpv. introdotto dalla L 14.3.1979; in vigore dal 1.7.1979 - BU 1979, 304.
-
-2)
-
 Cpv. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-
-3)
-
 Nota marginale modificata dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-
-4)
-
 Lett. abrogata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-
-5)
-
 Lett. abrogata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
 
-6)
-Lett. abrogata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L
-21.10.1991 - BU 1991, 373.
-7)
-Lett. modiﬁcata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L
-21.10.1991 - BU 1991, 373.
-8)
-
+Lett. abrogata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L 21.10.1991 - BU
+1991, 373.
+[7]
+Lett. modiﬁcata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L 21.10.1991 - BU
+1991, 373.
+[8]
 Art. abrogato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 32.
-
-9)
-
+[9]
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+[10]
 Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260.
-
-10)
-
+[11]
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-
-11)
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente
-modifica: BU 1999, 34.
-12)
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche:
-BU 1979, 46; BU 1991, 373; BU 1999, 34.
-13)
-
+[12]
+Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente modiﬁca: BU
+1999, 34.
+[13]
+Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1979, 46;
+BU 1991, 373; BU 1999, 34.
+[14]
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-
-14)
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti
-modifiche: BU 1991, 373; BU 1999, 34.
-15)
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche:
-BU 1981, 33; BU 1986, 304; BU 1991, 373; BU 1999, 34.
-16)
-
+[15]
+Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU
+1991, 373; BU 1999, 34.
+[16]
+Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1981, 33;
+BU 1986, 304; BU 1991, 373; BU 1999, 34.
+[17]
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+[18]
+Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente modiﬁca: BU
+1999, 34.
+[19]
+Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1991, 373;
 
-17)
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente
-modifica: BU 1999, 34.
-18)
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche:
-BU 1991, 373; BU 1994, 19; BU 1999, 34.
-19)
-
+BU 1994, 19; BU 1999, 34.
+[20]
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-
-20)
-
+[21]
 Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-
-21)
-
+[22]
 Art. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-
-22)
-
+[23]
 Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-
-23)
-
+[24]
 Art. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-
-24)
-
+[25]
 Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-
-25)
-Art. abrogato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 32; precedenti modiﬁche:
-BU 1982, 104; BU 1991, 373.
-26)
-
+[26]
+Art. abrogato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 32; precedenti modiﬁche: BU 1982, 104;
+BU 1991, 373.
+[27]
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-
-27)
-Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L
-21.10.1991 - BU 1991, 373.
-28)
-
+[28]
+Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L 21.10.1991 - BU
+1991, 373.
+[29]
 Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260.
-
-29)
-
+[30]
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-
-30)
-
+[31]
 Art. introdotto dalal L 10.3.2003, in vigore dal 16.5.2003 - BU 2003, 179.
-
-31)
-
+[32]
 Cpv. introdotto dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-
-32)
-
+[33]
 Nota marginale modificata dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-
-33)
-Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L
-21.10.1991 - BU 1991, 373.
-34)
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519; precedenti
-modifiche: BU 1993, 59; BU 1994¸19; BU 1995, 55; BU 1997, 519; BU 1999, 204.
-35)
-
+[34]
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+[35]
+Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L 21.10.1991 - BU
+1991, 373.
+[36]
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
+[37]
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519; precedenti modiﬁche: BU 1993,
+59; BU 1994¸19; BU 1995, 55; BU 1997, 519; BU 1999, 204.
+[38]
 Entrata in vigore: 1. gennaio 1974 - BU 1974, 25.
