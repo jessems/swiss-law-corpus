@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi pubblici"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122530/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/122543/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
+
+11.3.2.1: L sugli esercizi pubblici - 21 dicembre 1994
 
 11.3.2.1
 Legge
@@ -26,7 +28,8 @@ Art. 1
 la qualità dei servizi oﬀerti, in particolare con la formazione e il perfezionamento professionale, nel rispetto
 delle esigenze di sicurezza, di ordine pubblico e di protezione del consumatore.
 2Per quanto concerne la vendita di bevande alcoliche essa è considerata legge di applicazione alla legge
-federale sulle bevande distillate. Il regolamento disciplina il rilascio delle autorizzazioni.1)
+[1]
+federale sulle bevande distillate. Il regolamento disciplina il rilascio delle autorizzazioni.
 Definizione
 Art. 2
 Sono esercizi pubblici gli immobili o parti di essi, dove, a titolo professionale e a scopo di lucro
@@ -60,20 +63,25 @@ f) circoli e club in cui si servono cibi e bevande;
 g) case di salute, cura, convalescenza, riposo, istituti di educazione e colonie di vacanza;
 h) pensioni private di famiglia con più di quattro pensionanti;
 i) rifugi e capanne di montagna raggiungibili direttamente con strade carrozzabili o con impianti di risalita;
-l) mescite aperte regolarmente;2)
+[2]
+l) mescite aperte regolarmente;
 m) cantine e cucine operaie, con o senza alloggio, mense aziendali e scolastiche.
 n) camere, appartamenti, case o altre unità abitative locate o sublocate a più di due persone maggiorenni
-senza rapporti di parentela, se il soggiorno è inferiore ai tre mesi.3)
 
+[3]
+senza rapporti di parentela, se il soggiorno è inferiore ai tre mesi.
 Tipi di esercizi pubblici
 non soggetti a patente
 Art. 6
 Non sono soggetti all’obbligo della patente:
 a) pensioni private di famiglia fino a quattro pensionanti;
 b) mense riservate alla polizia, ai pompieri e agli altri servizi di pronto intervento;
-c) aziende agricole e alpeggi che esercitano un’attività agrituristica; 4)
-d) mescite aperte saltuariamente;5)
-e) …6)
+[4]
+c) aziende agricole e alpeggi che esercitano un’attività agrituristica;
+[5]
+d) mescite aperte saltuariamente;
+[6]
+e) …
 Tipi di esercizi pubblici
 Art. 7
 I singoli tipi di esercizi pubblici sono definiti nel regolamento.
@@ -90,7 +98,8 @@ Art. 10
 sentito il preavviso del Municipio.
 2Il rilascio è subordinato al collaudo con il quale si verificano le condizioni imposte.
 Nuova domanda
-Art. 10a7)
+[7]
+Art. 10a
 La modiﬁca di una delle condizioni poste dall’autorità o della situazione presentata alla
 medesima soggiace a nuova decisione di patente.
 Norme sui locali:
@@ -124,12 +133,18 @@ Decadenza della patente
 Art. 17
 La patente decade:
 a) con la rinuncia dell’avente diritto;
-b) con la chiusura dell’esercizio pubblico per oltre sessanta giorni senza il consenso del Dipartimento;
-c) con la revoca.
-d) con la modifica dei requisiti che ne avevano portato alla concessione. 8)
 
+b)
+c)
+d)
+
+con la chiusura dell’esercizio pubblico per oltre sessanta giorni senza il consenso del Dipartimento;
+con la revoca.
+[8]
+con la modifica dei requisiti che ne avevano portato alla concessione.
 TITOLO III
 Formazione professionale - Certificato di capacità
+
 Formazione professionale
 1Il Cantone, nell’ambito del promovimento economico e turistico, assume la formazione
 Art. 18
@@ -178,26 +193,30 @@ gerente.
 4Il Dipartimento assoggetta all’obbligo di un nuovo esame il titolare di un certiﬁcato che per un periodo
 ininterrotto di cinque anni dopo la scadenza decennale non è stato gerente di un esercizio pubblico.
 Requisiti personali
-Art. 269)
+[9]
+Art. 26
 Il titolare del certiﬁcato di capacità deve godere dei diritti civili e non essere interessato dai
 motivi di esclusione di cui all’art. 27.
-Motivi di esclusione10)
+[10]
+Motivi di esclusione
 1
 Art. 27
 Il certiﬁcato di capacità non può essere rilasciato a, rispettivamente non può assumere la
+
 gerenza, chi:
 a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, ﬁnché l’iscrizione
 non è stata eliminata dal casellario giudiziale;
 b) si trova in stato di fallimento o di insolvenza comprovati da attestati di carenza di beni;
 c)
 è stato condannato in sede penale per violazione degli obblighi di pagamento dei contributi
-
 AVS/AI/IPG, degli oneri sociali previsti dai contratti collettivi di lavoro e delle trattenute dell’imposta alla
 fonte, finché l’iscrizione non è stata eliminata dal casellario giudiziale;
-d) ha assunto personale non dichiarandolo alle competenti autorità. 11)
+[11]
+d) ha assunto personale non dichiarandolo alle competenti autorità.
 2
 Il Dipartimento può consentire eccezioni alla lettera a trattandosi di pene detentive o di pene pecuniarie per
-reati di minore gravità, di regola nei limiti di pena del decreto d’accusa.12)
+[12]
+reati di minore gravità, di regola nei limiti di pena del decreto d’accusa.
 3Inoltre non può essere gerente a qualsiasi titolo chi è aﬀetto da malattie o colpito da infermità tali da
 impedirgli la normale conduzione dell’esercizio.
 Gestione di un esercizio pubblico
@@ -205,7 +224,8 @@ Gestione di un esercizio pubblico
 Art. 28
 persona, attiva in proprio o per conto di terzi, in possesso del certiﬁcato di capacità corrispondente al tipo di
 esercizio pubblico e che abbia un’adeguata copertura assicurativa per le conseguenze derivanti dalla
-responsabilità civile.13)
+[13]
+responsabilità civile.
 2Il regolamento ﬁssa le modalità e indica le deroghe per coloro i quali non hanno ancora concluso i corsi
 professionali e le condizioni per l’apertura di esercizi pubblici non soggetti a patente.
 Gestione transitoria di un esercizio pubblico
@@ -245,15 +265,19 @@ Art. 34
 casi di ristrutturazione dell’esercizio è dovuta una tassa da fr. 50.-- a fr. 10.000.--.
 2La tassa dev’essere commisurata all’importanza all’esercizio pubblico e alle prestazioni del Dipartimento.
 Tassa annua
+
 1L’autorizzazione a gestire un esercizio pubblico è soggetta a una tassa annua da fr. 100.-- a fr.
 Art. 35
 5 000.--, ritenuti come particolari elementi di computo il genere e l’importanza dell’esercizio, nonché le
-necessarie attività di controllo e di vigilanza.14)
+[14]
+necessarie attività di controllo e di vigilanza.
 2La tassa è computata in dodicesimi sulla durata dell’eﬀettiva apertura dell’esercizio nel corso dell’anno
 civile, ritenuto che la frazione di mese è calcolata come mese intero.
 
 Tassa LF sull’alcol
-Art. 35a15) L’autorizzazione all’esercizio del commercio al minuto di bevande alcoliche è rilasciata per un
+[15]
+Art. 35a
+L’autorizzazione all’esercizio del commercio al minuto di bevande alcoliche è rilasciata per un
 anno civile, previo pagamento di una tassa da fr. 50.-- a fr. 10 000.--, ritenuti come particolari elementi di
 computo il genere e l’importanza dell’azienda.
 Tasse per deroghe d’orario
@@ -281,9 +305,10 @@ per la durata massima di dieci giorni.
 2In circostanze urgenti la facoltà di concedere deroghe spetta al Sindaco o a chi ne fa le veci, oppure, su
 delega, alla polizia comunale.
 c) locali notturni e discoteche
-1I locali notturni, le discoteche e i piano-bar devono aprire tra le 19.00 e le 22.00 e chiudere tra
-Art. 3916)
-le 02.00 e le 05.00.
+[16]
+1I locali notturni, le discoteche e i piano-bar devono aprire tra le 19.00 e le 22.00 e chiudere
+Art. 39
+tra le 02.00 e le 05.00.
 2Il Municipio può regolare la chiusura tra le 03.00 e le 05.00.
 3L’apertura e la chiusura entro i limiti di cui al cpv. 1 non costituiscono deroga.
 d) discoteche pomeridiane
@@ -291,17 +316,22 @@ Art. 40
 Le discoteche possono aprire anche durante i giorni di sabato e quelli festivi tra le 14.00 e le
 21.00 a condizione che non vengano consumate bevande alcoliche.
 Esercizi pubblici nelle aree autostradali
-Art. 40a17) Il Municipio può concedere deroghe d’orario estese a tutto l’anno o a un determinato periodo
+[17]
+Art. 40a
+Il Municipio può concedere deroghe d’orario estese a tutto l’anno o a un determinato periodo
 agli esercizi pubblici inseriti nelle aree autostradali.
 Limitazioni di orario per motivi
 di ordine pubblico
-Art. 40b18) I Municipi possono limitare gli orari di apertura degli esercizi pubblici per motivi di ordine
+[18]
+Art. 40b
+I Municipi possono limitare gli orari di apertura degli esercizi pubblici per motivi di ordine
 pubblico.
 Riposo settimanale e chiusura
 per ferie - Notifica
 1Il gerente notifica al Municipio entro il 1° gennaio di ogni anno:
 Art. 41
 a) gli orari di apertura e di chiusura
+
 b) i giorni di riposo settimanale
 c) i periodi di chiusura per vacanze o per altri motivi.
 2Eventuali modifiche devono essere comunicate al Municipio almeno trenta giorni in anticipo.
@@ -310,7 +340,6 @@ Facoltà del Municipio
 Art. 42
 alla clientela non risultasse garantito nel territorio comunale o in parte di esso.
 2Il coordinamento può essere effettuato tra diversi Municipi.
-
 Obbligo di esposizione
 Art. 43
 Gli orari e i periodi di apertura e di chiusura degli esercizi pubblici devono essere esposti in modo
@@ -362,21 +391,25 @@ Art. 52
 apparecchi automatici.
 CAPITOLO IV
 Disposizioni diverse
+
 Responsabilità del gerente
 1Il gerente è responsabile dell'igiene, dell’ordine, della quiete e della tutela del buon costume
 Art. 53
 nell’esercizio pubblico e nelle immediate vicinanze.
 2Il regolamento fissa le modalità relative alla sua presenza.
+[19]
 3
-Il gerente di un esercizio pubblico con alloggio è responsabile delle notifiche degli ospiti alla polizia. 19)
+Il gerente di un esercizio pubblico con alloggio è responsabile delle notifiche degli ospiti alla polizia.
 Accertamento età
-
-Art. 53a20) In caso di dubbi circa l’età del cliente il gerente deve esigere la presentazione di un documento
-ufficiale di legittimazione.
+[20]
+Art. 53a
+In caso di dubbi circa l’età del cliente il gerente deve esigere la presentazione di un
+documento ufficiale di legittimazione.
 Apparecchi da gioco e musica
-1Il regolamento stabilisce le condizioni per l’installazione e il numero di apparecchi da gioco e
-Art. 5421)
-di musica.
+[21]
+1Il regolamento stabilisce le condizioni per l’installazione e il numero di apparecchi da gioco
+Art. 54
+e di musica.
 2È proibita l’installazione di apparecchi da gioco se non risulta incontestabilmente che l’esito della giocata
 dipende esclusivamente dall’abilità del giocatore.
 3È comunque esclusa ogni possibilità di vincita in denaro, gettoni, buoni merce, merci o altri beni.
@@ -388,13 +421,15 @@ o in modo preponderante alla fortuna.
 Ballo pubblico
 Art. 56
 Il ballo pubblico dev’essere notificato con almeno dieci giorni di anticipo al Municipio.
-Fumo22)
-1
-Art. 5723)
+[22]
+Fumo
+[23] 1
+Art. 57
 All’interno degli esercizi pubblici è vietato fumare.
 2
 È riservata la facoltà di creare spazi o locali ﬁsicamente separati e opportunamente ventilati adibiti ai
-fumatori.24)
+[24]
+fumatori.
 3
 Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi pubblici con alloggio.
 Facoltà del gerente
@@ -424,6 +459,7 @@ economica.
 2Quando vengono serviti pasti principali il gerente deve fornire gratuitamente l’acqua; egli deve inoltre
 fornire, a pagamento, l’acqua minerale in grandi imballaggi.
 3Il Dipartimento è responsabile per controlli e sanzioni.
+
 Intervento della polizia
 Art. 62
 Gli agenti della polizia cantonale e della polizia comunale come pure gli ispettori del Dipartimento
@@ -434,13 +470,14 @@ c) ordinare lo sgombero dell’esercizio pubblico, qualora si verificassero diso
 TITOLO VII
 Commissioni
 Commissione d’esame
-
 Art. 63
 Il Consiglio di Stato nomina ogni quattro anni la Commissione d’esame per l’ottenimento del
 certificato di capacità.
 Art. 64
 
-…25)
+…
+
+[25]
 TITOLO VIII
 Autorità giudiziarie
 
@@ -458,9 +495,11 @@ Art. 66
 Le infrazioni alla legge e al regolamento di applicazione, sono punite con una multa da un
 minimo di fr. 50.-- ad un massimo di fr. 10'000.--, giusta le norme della legge di procedura per le
 contravvenzioni. Il minimo per le contravvenzioni relative alla vendita di bevande alcoliche ai sensi dell’art.
-50 è fissato a fr. 200.--.26)
+[26]
+50 è fissato a fr. 200.--.
 2Sono punibili:
-a) il gestore, il gerente, il titolare della patente o i loro rappresentanti; 27)
+[27]
+a) il gestore, il gerente, il titolare della patente o i loro rappresentanti;
 b) il cliente quando compie atti molesti o tali da turbare l’ordine dell’esercizio oppure dà false indicazioni
 per le notifiche ufficiali.
 3Al contravventore non domiciliato in Svizzera può essere chiesto un deposito cauzionale proporzionato alla
@@ -470,7 +509,8 @@ Competenze
 Art. 67
 sono punite dall’autorità concedente.
 2Ogni altra infrazione è di esclusiva competenza del Dipartimento.
-Sospensione per il gestore28)
+[28]
+Sospensione per il gestore
 Art. 68
 L’autorizzazione a gestire un esercizio pubblico, di regola previa comminatoria, è sospesa per un
 periodo massimo di tre mesi quando:
@@ -481,13 +521,16 @@ applicazione;
 c) non si effettua il pagamento della tassa annua e di rilascio;
 d) l’esercizio perturba in modo intollerabile la sicurezza, l’ordine e la quiete pubblica.
 Sospensione per il gerente
-1
-Art. 68a29) L’assunzione della gerenza è sospesa sino a tre mesi se è stata emessa una decisione ai
+[29] 1
+Art. 68a
+L’assunzione della gerenza è sospesa sino a tre mesi se è stata emessa una decisione ai
 sensi degli art. 68 o 69.
 2
 La sospensione ha la durata minima di un anno e massima di tre anni in caso di recidiva.
 3In caso di persistenza è emessa una nuova decisione di sospensione.
-Revoca per il gestore30)
+
+[30]
+Revoca per il gestore
 Art. 69
 L’autorizzazione a gestire un esercizio pubblico è revocata quando:
 a) per ottenerla sono state date indicazioni inveritiere;
@@ -495,11 +538,14 @@ b) in caso di sospensione dell’autorizzazione stessa si persiste o si ricade n
 quale era stata sospesa;
 c) si verifica, per un periodo superiore ai tre mesi, uno dei casi previsti all’art. 68 lett. a).
 Effetti per la patente
-Art. 69a31) I provvedimenti di cui agli art. 68 e 69 possono avere effetto anche sulla patente.
+[31]
+Art. 69a
+I provvedimenti di cui agli art. 68 e 69 possono avere effetto anche sulla patente.
 Revoca del certificato di capacità
-Art. 69b32) Il certiﬁcato di capacità è revocato se è stato conseguito traendo in inganno l’autorità o se le è
+[32]
+Art. 69b
+Il certiﬁcato di capacità è revocato se è stato conseguito traendo in inganno l’autorità o se le è
 stato sottaciuto un motivo di esclusione.
-
 Revoca dei permessi speciali
 e deroghe d’orario
 Art. 70
@@ -511,25 +557,32 @@ pubblica.
 TITOLO X
 Procedura di ricorso
 In genere
-1Contro le decisioni dei Municipi e del Dipartimento è dato ricorso al Consiglio di Stato entro 15
-Art. 71
-giorni dall’intimazione della decisione. È riservato l’art. 72.
-2Chi ha un legittimo interesse contro la concessione di una nuova patente può ricorrere al Consiglio di Stato
-entro 15 giorni dalla pubblicazione della medesima nel foglio ufficiale.
-3Le decisioni del Consiglio di Stato concernenti il rilascio, il riﬁuto, la sospensione o la revoca di patenti, di
-certiﬁcati di capacità e di autorizzazioni a gestire un esercizio pubblico, possono essere impugnate davanti
-al Tribunale cantonale amministrativo secondo la legge di procedura per le cause amministrative. Le altre
-decisioni del Consiglio di Stato sono definitive.
-In particolare
+[33]
 1
-Art. 7233)
+Art. 71
+Contro le decisioni dei Municipi, del Dipartimento, della direzione dei corsi e della
+Commissione d’esame in materia di conseguimento dei certiﬁcati di capacità è dato ricorso al Consiglio di
+Stato entro 15 giorni dall’intimazione della decisione. È riservato l’art. 72.
+2
+Chi ha un legittimo interesse contro la concessione di una nuova patente può ricorrere al Consiglio di Stato
+entro 15 giorni dalla pubblicazione della medesima nel Foglio ufficiale.
+3
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+In particolare
+[34]
+Art. 72
+
+1
+
 Contro le decisioni del Dipartimento in materia contravvenzionale, l’interessato può ricorrere
-nel termine di quindici giorni alla Pretura penale.34)
+[35]
+nel termine di quindici giorni alla Pretura penale.
 2
 Contro le decisioni dei Municipi in materia contravvenzionale, l’interessato può ricorrere nel termine di 15
 giorni al Consiglio di Stato, la cui decisione è appellabile al Tribunale cantonale amministrativo.
 TITOLO XI
 Norme finali, transitorie e abrogative
+
 Competenze comunali
 Art. 73
 Il Municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
@@ -548,6 +601,7 @@ vigore della presente legge, mantiene la sua validità ai ﬁni della gerenza de
 dello stesso tipo.
 6Per le persone titolari di un certiﬁcato di capacità professionale, che al momento dell’entrata in vigore della
 legge non gestiscono un esercizio pubblico, è applicabile l’art. 25 cpv. 4 della legge.
+
 Disposizione abrogativa
 1È abrogato l’art. 51 cpv. 2 della legge sulla promozione della salute e il coordinamento sanitario
 Art. 75
@@ -557,148 +611,93 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul Bollettino
 Art. 76
 ufficiale delle leggi e degli atti esecutivi.
+[36]
 2
-Il Consiglio di Stato fissa la data dell’entrata in vigore. 35)
+Il Consiglio di Stato fissa la data dell’entrata in vigore.
 
 Pubblicata nel BU 1995, 335.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
 
 Cpv. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-2)
-
 Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-3)
-
 Lett. introdotta dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-4)
-
 Lett. modificata dal DL 8.11.1999; in vigore dal 1.2.2000 - BU 2000, 50.
-
-5)
-
 Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-6)
-
 Lett. abrogata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-7)
-
 Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-8)
-
 Lett. introdotta dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-9)
-
 Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
 
-10)
+[10]
+[11]
+197.
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
 
 Nota marginale modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-11)
-Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21; precedente modiﬁca:
-BU 1998, 197.
-12)
-
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21; precedente modiﬁca: BU 1998,
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
-
-13)
-
 Cpv. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-14)
-
 Cpv. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-15)
-
 Art. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-16)
-
 Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-17)
-
 Art. introdotto dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-18)
-
 Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-19)
-
 Cpv. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-20)
-
 Art. introdotto dalla L 28.1.2002; in vigore dal 15.4.2002 - BU 2002, 85.
-
-21)
-
 Art. modificato dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-22)
-
 Nota marginale modificata dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
-
-23)
-
 Art. modificato dalla L 12.10.2005; in vigore dal 12.4.2006 - BU 2006, 145 e 147.
 
-24)
 Norma transitoria: (in vigore dal 12.4.2006 - BU 2006, 145)
-È ﬁssato un periodo transitorio di un anno dall’entrata in vigore della norma, durante il quale il gerente ha la
-facoltà di procrastinare l’introduzione del divieto di fumare nel proprio esercizio pubblico, rispettivamente il
-titolare di patente di adeguare i locali alla possibibità prevista dall’art. 57 cpv. 2.
-25)
-
+È fissato un periodo transitorio di un anno dall’entrata in vigore della norma, durante il quale il gerente ha la facoltà
+di procrastinare l’introduzione del divieto di fumare nel proprio esercizio pubblico, rispettivamente il titolare di
+patente di adeguare i locali alla possibibità prevista dall’art. 57 cpv. 2.
+[25]
 Art. abrogato dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-26)
-
+[26]
 Cpv. modificato dalla L 28.1.2002; in vigore dal 15.4.2002 - BU 2002, 85.
 
-27)
+[27]
+[28]
+[29]
+[30]
+[31]
+[32]
+[33]
+[34]
+[35]
+[36]
 
 Lett. modificata dalla L 21.4.1998; in vigore dal 22.6.1998 - BU 1998, 197.
-
-28)
-
 Nota marginale modificata dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-29)
-
 Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-30)
-
 Nota marginale modificata dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-31)
-
 Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-32)
-
 Art. introdotto dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-33)
-
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 42.
 Art. modificato dalla L 25.6.2001; in vigore dal 24.8.2001 - BU 2001, 269.
-
-34)
-
 Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
 
-35)
 Entrata in vigore: 8 marzo 1996 - BU 1996, 122.
 Sospesa dal Tribunale federale dal 1.1.1996 al 7.3.1996.
