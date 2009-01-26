@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "721.100"
 title: "Legge sull’ utilizzazione delle acque"
 lang: "it"
-version: "2002-11-29"
-source: "https://www.lexfind.ch/tolv/111238/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/111257/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20714"
 format: "pdf"
 ---
+
+9.1.6.1: L sull' utilizzazione delle acque - 7 ottobre 2002
 
 9.1.6.1
 Legge
@@ -300,8 +302,8 @@ Indennità
 Art. 32
 Le indennità che devono essere versate in virtù della legge federale e della presente legge
 vengono fissate dal Consiglio di Stato.
-2
-Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+2 [1]
+…
 Espropriazione
 Art. 33
 In caso di espropriazione dei terreni, delle opere e degli impianti si applica la legge cantonale di
@@ -310,12 +312,13 @@ Contestazioni
 Art. 34
 Le contestazioni che sorgessero fra il concessionario e l’ autorità concedente e fra il
 concessionario e altri utenti dello stesso corso d’ acqua o di un corso d’ acqua influenzato dal prelievo, sono
-decise dal Tribunale cantonale amministrativo quale istanza unica.
 
+decise dal Tribunale cantonale amministrativo quale istanza unica.
 Ricorsi
+[2]
 Art. 35
-Contro il rilascio, il riﬁuto, la revoca e il trasferimento delle concessioni è dato ricorso al Tribunale
-cantonale amministrativo.
+Contro le decisioni del Consiglio di Stato e del Gran Consiglio è dato ricorso al Tribunale
+cantonale amministrativo entro il termine di trenta giorni.
 Capitolo III
 Disposizioni transitorie, abrogative e finali
 Concessioni esistenti
@@ -342,11 +345,15 @@ il decreto legislativo sull’ utilizzazione e l’ esercizio delle forze idraul
 Entrata in vigore
 Art. 39
 Trascorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore. 1)
+[3]
+Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore.
 
 Pubblicata nel BU 2002, 399.
 
-Note:
-1)
+[1]
+[2]
+[3]
 
+Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38.
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 38.
 Entrata in vigore: 29 novembre 2002 - BU 2002, 404.
