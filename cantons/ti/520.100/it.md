@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "520.100"
 title: "Legge sulla protezione civile"
 lang: "it"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/105570/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/105583/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20154"
 format: "pdf"
 ---
+
+1.5.4.1: L sulla protezione civile - 26 febbraio 2007
 
 1.5.4.1
 Legge
@@ -145,9 +147,9 @@ Il Dipartimento, allo scopo di favorire un’attività razionale, assicura lo sc
 provenienti dal sistema di controllo dell’esercito o da analoghi controlli gestiti da enti pubblici.
 Copertura assicurativa
 Art. 13
-Le Regioni provvedono alla copertura assicurativa di responsabilità civile e di protezione
-giuridica in favore dei militi e del proprio personale professionale per eventi veriﬁcatisi nell’esercizio delle
-loro funzioni.
+Le Regioni provvedono alla copertura assicurativa di responsabilità civile e di protezione giuridica
+in favore dei militi e del proprio personale professionale per eventi veriﬁcatisi nell’esercizio delle loro
+funzioni.
 Capitolo IV
 Istruzione
 Durata
@@ -433,13 +435,10 @@ controversie impugnabili davanti alle autorità federali ai sensi della legge fe
 Dichiarato lo stato di necessità, tutte le decisioni sono immediatamente esecutive; i ricorsi non hanno
 effetto sospensivo.
 Responsabilità per danni
-1
+[1]
 Art. 51
-La Camera civile del Tribunale d’appello è competente per trattare le pretese per titolo di
-risarcimento danni a norma della legislazione federale. La procedura è retta dal Codice di procedura civile.
-2
-In presenza di una domanda di risarcimento, il Tribunale può preliminarmente ordinare un esperimento di
-conciliazione.
+Il Dipartimento è competente a trattare le pretese per titolo di risarcimento danni a norma della
+legislazione federale; è applicabile la legge del 19 aprile 1966 di procedura per le cause amministrative.
 Diritto di regresso
 Art. 52
 Sulle spese per interventi di soccorso sostenute dalle Regioni e dal Cantone, è riservato il diritto
@@ -453,8 +452,8 @@ a)
 dal Dipartimento nei casi di multa o ammonimento secondo la legge di procedura per le
 contravvenzioni;
 b) dall’autorità giudiziaria nei casi di pena detentiva o pena pecuniaria.
-
 Capitolo XII
+
 Disposizioni finali
 Abrogazioni
 Art. 54
@@ -468,12 +467,14 @@ Entrata in vigore
 Art. 55
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
+[2]
 2
-Il Consiglio di Stato ne determina la data di entrata in vigore. 1)
+Il Consiglio di Stato ne determina la data di entrata in vigore.
 
 Pubblicata nel BU 2008, 312.
 
-Note:
-1)
+[1]
+[2]
 
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 Entrata in vigore: 1° luglio 2008 - BU 2008, 312.
