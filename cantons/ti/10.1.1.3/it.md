@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "10.1.1.3"
 title: "Legge di applicazione alla Legge federale sul lavoro a domicilio del 20 marzo 1981"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/116323/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/116335/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21237"
 format: "pdf"
 ---
+
+10.1.1.3: L di applicazione alla Legge federale sul lavoro a domicilio del 20 marzo 1981 - 12 marzo 1984
 
 10.1.1.3
 Legge
@@ -17,9 +19,10 @@ del 20 marzo 1981
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 22 febbraio 1983 n. 2692 del Consiglio di Stato,
-d e c tr ae :
+d e c r e t a :
 Scopo
-Art. 1
+Art.
+1
 La presente legge disciplina i provvedimenti di competenza cantonale previsti dalla Legge
 federale sul lavoro a domicilio (in seguito LLD) e relative disposizioni esecutive.
 Autorità competente
@@ -40,26 +43,28 @@ Art. 4
 Il Consiglio di Stato nomina una Commissione composta di rappresentanti dello Stato, dei datori
 di lavoro e dei lavoratori allo scopo di esaminare i problemi concernenti il lavoro a domicilio nel Cantone.
 Penalità
-Art. 51)
+[1]
+Art. 5
 
 Le infrazioni alla LLD sono perseguite secondo la Legge di procedura per le contravvenzioni.
 
 Autorità di ricorso
+[2]
 Art. 6
-Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato entro 15 giorni dalla
-notificazione. È applicabile la Legge cantonale di procedura per le cause amministrative.
+Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
+impugnabili davanti al Tribunale cantonale amministrativo.
 Entrata in vigore
 Art. 7
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.2)
+[3]
+Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicata nel BU 1984, 255.
 
-Note:
-1)
+[1]
+[2]
+[3]
 
 Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
-
-2)
-
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
 Entrata in vigore: 9 novembre 1984.
