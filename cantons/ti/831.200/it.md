@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "831.200"
 title: "Decreto legislativo concernente la limitazione degli orari di apertura delle stazioni di distribuzione e di vendita dei carburanti nel Sottoceneri"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104698/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/104712/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20071"
 format: "pdf"
 ---
+
+9.2.1.7: DL concernente la limitazione degli orari di apertura delle stazioni di distribuzione e di vendita dei
+carburanti nel Sottoceneri - 16 marzo 1994
 
 9.2.1.7
 Decreto legislativo
@@ -26,7 +29,8 @@ l’ordinanza contro l’inquinamento atmosferico del 16 dicembre 1985 (OIAt), s
 5, 32 e 33;
 l’ordinanza federale contro l’inquinamento fonico del 15 dicembre 1986 (OIF);
 la legge cantonale di applicazione della legge federale sulla protezione dell’ambiente del 24 marzo
-2004 (LALPAmb)1)
+[1]
+2004 (LALPAmb).
 d e c r e t a :
 Scopo
 Art. 1
@@ -62,20 +66,27 @@ ubicati nel territorio a nord del ponte-diga di Melide;
 b) ai distributori automatici di sola benzina senza piombo, funzionanti con banconote, carte di credito e
 altri mezzi di pagamento, ubicati a sud del ponte-diga di Melide, riservato l’art. 9.
 Deroghe
+1
 Art. 6
-Il Dipartimento del Territorio può accordare, su richiesta, permessi speciali per il rifornimento
+Il Dipartimento del territorio può accordare, su richiesta, permessi speciali per il rifornimento
 degli autoveicoli in dotazione ai servizi di pubblica utilità.
+2
+Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili
+
+davanti al Tribunale cantonale amministrativo.
+
+[2]
+
 Sospensione
 Art. 7
-
 Il Consiglio di Stato può sospendere l’applicazione del presente decreto, in tutto o in parte,
-
 qualora il pericolo di inconvenienti ambientali generati dal traﬃco frontaliero di approvvigionamento di
 carburanti per automezzi risulti sufficientemente ridotto.
 Penalità
-Art. 82)
-I contravventori sono puniti con una multa sino a fr. 5000.--. Il Dipartimento del territorio istruisce
-i casi che gli sono segnalati e decide sull’importo delle multe da inﬂiggere. È applicabile la Legge di
+[3]
+Art. 8
+I contravventori sono puniti con una multa sino a fr. 5000.--. Il Dipartimento del territorio
+istruisce i casi che gli sono segnalati e decide sull’importo delle multe da inﬂiggere. È applicabile la Legge di
 procedura per le contravvenzioni.
 Disposizioni transitorie
 Art. 9
@@ -88,11 +99,10 @@ Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1�
 
 Pubblicato nel BU 1994, 128.
 
-Note:
-1)
+[1]
+[2]
+[3]
 
 Ingresso modificato dalla L 24.3.2004; in vigore dal 1.1.2006 - BU 2005, 341.
-
-2)
-
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
 Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 390.
