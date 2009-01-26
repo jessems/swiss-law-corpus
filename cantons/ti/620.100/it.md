@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "620.100"
 title: "Legge sui sussidi cantonali"
 lang: "it"
-version: "2008-04-11"
-source: "https://www.lexfind.ch/tolv/100478/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/100486/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19603"
 format: "pdf"
 ---
+
+10.2.7.1: L sui sussidi cantonali - 22 giugno 1994
 
 10.2.7.1
 Legge
@@ -16,7 +18,7 @@ sui sussidi cantonali
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 15 settembre 1992 n. 3990 del Consiglio di Stato,
-d e c r e: t a
+d e c r e t a :
 CAPITOLO I
 Disposizioni generali
 Scopo
@@ -32,7 +34,8 @@ Art. 2
 2Il capitolo III è applicabile salvo contrarie disposizioni legislative cantonali speciali.
 Definizione
 1I sussidi sono prestazioni quantiﬁcabili in denaro accordate a terzi senza un’usuale
-Art. 3
+Art.
+3
 controprestazione di mercato allo scopo di assicurare o promuovere l’adempimento di compiti speciﬁci di
 interesse pubblico.
 2Sono segnatamente considerati sussidi le prestazioni pecuniarie non rimborsabili e, nella misura in cui la
@@ -40,7 +43,8 @@ loro concessione avviene a titolo gratuito o a condizioni di favore, i mutui, le
 garanzia, i servizi e le prestazioni in natura.
 3
 Non sono considerati sussidi le prestazioni sociali di cui alla Legge sull’armonizzazione e il coordinamento
-delle prestazioni sociali del 5 giugno 2000 (Laps).1)
+[1]
+delle prestazioni sociali del 5 giugno 2000 (Laps).
 Sussidi obbligatori e sussidi facoltativi
 1I sussidi per i quali la base legale che li istituisce riconosce al destinatario un diritto al loro
 Art. 4
@@ -61,17 +65,18 @@ La legislazione in materia di sussidi deve considerare i seguenti principi:
 a)
 il sussidio deve essere commisurato alla capacità ﬁnanziaria del destinatario; per i comuni è
 determinante l’indice di capacità ﬁnanziaria secondo la Legge sulla perequazione ﬁnanziaria
-intercomunale.2)
+[2]
+intercomunale.
 b)
 il destinatario deve esaurire tutte le altre possibilità di ﬁnanziamento che gli possono essere
 ragionevolmente chieste;
 c) il sussidio deve essere deﬁnito in modo globale o forfetario qualora questo sistema di calcolo consenta
-di raggiungere lo scopo prefissato e di assicurare un’esecuzione razionale e economica del compito;
 
 d)
 e)
 f)
 
+di raggiungere lo scopo prefissato e di assicurare un’esecuzione razionale e economica del compito;
 per azioni promozionali o dettate da situazioni congiunturali contingenti la durata dell’atto che istituisce
 il sussidio viene limitata;
 di regola i sussidi sono da subordinare alle disponibilità determinate dalla pianiﬁcazione ﬁnanziaria e
@@ -97,26 +102,31 @@ Il sussidio viene concesso a domanda scritta.
 2
 Il richiedente deve fornire gratuitamente all’istanza esecutiva competente, o ai servizi da essa delegati,
 tutte le informazioni necessarie per accertare i suoi diritti e per stabilire l’importo del sussidio,
-autorizzandola inoltre ad esaminare gli atti pertinenti e ad accedere ai luoghi.3)
+[3]
+autorizzandola inoltre ad esaminare gli atti pertinenti e ad accedere ai luoghi.
 3
 Tali obblighi sussistono anche dopo la concessione del sussidio.
 4
 Se il richiedente non fornisce suﬃciente collaborazione nell’adempimento dei suoi obblighi d’informazione
-all’istanza esecutiva competente o ai servizi da essa delegati, il sussidio può essere negato.4)
+[4]
+all’istanza esecutiva competente o ai servizi da essa delegati, il sussidio può essere negato.
 5
 Le autorità amministrative e giudiziarie del Cantone e dei Comuni, anche se vincolate dal segreto d’uﬃcio,
 comunicano gratuitamente, su richiesta, tutte le informazioni necessarie per l’applicazione della presente
-legge alle autorità incaricate della sua esecuzione.5)
+[5]
+legge alle autorità incaricate della sua esecuzione.
 Ordine di priorità
 1Se le domande di sussidio, presentate o prevedibili, superano il credito di ﬁnanziamento
-Art. 9
+Art.
+9
 stanziato, l’istanza esecutiva competente istituisce un ordine di priorità per la loro valutazione e decisione.
 2L’ordine di priorità viene comunicato ai richiedenti.
 3L’ordine di priorità si applica alle domande pendenti e a quelle successive.
 Spese computabili per il calcolo del sussidio
 a) in generale
 1Per il calcolo del sussidio sono computate solo le spese indispensabili all’adempimento
-Art. 10
+Art.
+10
 economico e razionale del compito.
 2In assenza di preventiva autorizzazione scritta dell’istanza esecutiva competente, non sono computate le
 spese eseguite o deliberate prima della decisione di concessione del sussidio.
@@ -137,6 +147,7 @@ ragionevolmente esigibili dal destinatario, tramite controprestazioni causali di
 suo adempimento e tramite sussidi di terzi enti pubblici o privati;
 b)
 della ponderazione degli interessi, federale, cantonale e locale, dei terzi avvantaggiati e del
+
 destinatario, all’adempimento del compito sussidiato.
 2Se l’adempimento di un compito soddisfa i presupposti per la concessione di più sussidi cantonali, la spesa
 
@@ -194,15 +205,16 @@ l’istanza esecutiva competente rifiuta il versamento del sussidio e esige la r
 dal giorno del versamento.
 b) per sottrazione allo scopo o per alienazione
 1Se un oggetto sussidiato è sottratto al suo scopo o viene alienato, l’istanza esecutiva
-Art. 18
+Art.
+18
 competente riﬁuta il versamento del sussidio e esige la restituzione degli importi versati riducendo la
 pretesa proporzionalmente al periodo di utilizzazione conforme.
 2Se il destinatario ha agito colpevolmente può essere inoltre esatto un interesse annuo del 6% a contare
 dal giorno del versamento.
 3Se l’acquirente dell’oggetto alienato soddisfa i presupposti per la concessione del sussidio e assume tutti
+
 gli obblighi del destinatario, l’istanza esecutiva competente può eﬀettuare, parzialmente o totalmente, il
 versamento e rinunciare alla restituzione del sussidio.
-
 c) messa in mora e casi di rigore
 1La decisione di riﬁuto del versamento e di restituzione del sussidio deve, di regola, essere
 Art. 19
@@ -239,13 +251,23 @@ Diritto applicabile
 Art. 22
 2
 Per la procedura sono applicabili la Legge di procedura per le cause amministrative e la Legge di
-procedura per le contravvenzioni.6)
+[6]
+procedura per le contravvenzioni.
 Istanza esecutiva competente
 1Le decisioni relative al sussidio e in materia di contravvenzioni sono di competenza del
-Art. 23
+Art.
+23
 Consiglio di Stato.
 2Il Consiglio di Stato può delegare tali decisioni alla Cancelleria dello Stato, ai Dipartimenti e ai servizi ad
 essi subordinati.
+Rimedi di diritto
+[7] 1
+Art. 23a
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo,
+riservate le leggi speciali.
+2
+Contro le decisioni del Gran Consiglio concernenti sussidi obbligatori è dato ricorso al Tribunale cantonale
+amministrativo, riservate le leggi speciali.
 CAPITOLO IV
 Disposizioni finali
 Disposizione transitoria
@@ -256,35 +278,25 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 25
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 7)
+
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. [8]
 
 Pubblicata nel BU 1994, 517.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
 
 Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 27.
-
-2)
-
 Lett. modificata dalla L 25.6.2002; in vigore dal 1.1.2003 - BU 2002, 443.
-
-3)
-
 Cpv. modificato dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
-
-4)
-
 Cpv. introdotto dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
-
-5)
-
 Cpv. introdotto dal R 8.4.2008; in vigore dall’11.4.2008 - BU 2008, 204.
-
-6)
-
 Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
-
-7)
-
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
 Entrata in vigore: 1° gennaio 1995 - BU 1994, 517.
