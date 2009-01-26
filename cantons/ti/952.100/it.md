@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "952.100"
 title: "Legge sul notariato"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109298/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/109307/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20542"
 format: "pdf"
 ---
@@ -1090,6 +1090,9 @@ inappellabilmente le seguenti pene disciplinari, secondo la gravità della colpa
 2Di ogni pena disciplinare applicata sarà data comunicazione al Tribunale d’appello. È in facoltà del
 Consiglio di disciplina di ordinare la pubblicazione delle sue decisioni nel Foglio ufficiale.
 3La pubblicazione delle decisioni di sospensione o di revoca dall’esercizio è obbligatoria.
+4
+Entro 15 giorni dall’intimazione della sanzione disciplinare, il notaio può ricorrere alla Camera per
+l’avvocatura e il notariato.20)
 Sospensione provvisionale del notaio
 1Il Consiglio di disciplina può sospendere provvisoriamente il notaio dalle sue funzioni, quando,
 Art. 128
@@ -1117,10 +1120,10 @@ dal Tribunale di appello, rispettivamente dal Consiglio di disciplina notarile, 
 testimoni, con delazione del giuramento, ordinare o far ordinare sequestri e perquisizioni e, in genere a
 valersi di tutti i mezzi consentiti dalla procedura penale.
 c) notifica di procedimenti penali
+
 contro un notaio
 Art. 131 I magistrati dell’Ordine penale comunicano d’uﬃcio al Consiglio di disciplina notarile l’apertura di
 un procedimento penale contro un notaio.
-
 TITOLO VII
 Entrata in vigore, disposizioni transitorie e abrogative
 Candidati già iscritti alla pratica
@@ -1158,10 +1161,10 @@ Modifica della LAC CCS
 Art. 137
 Sono modiﬁcati i seguenti articoli della legge di applicazione e complemento del Codice Civile
 Svizzero:
-Art. 19 cpv. 220)
-Art. 2621)
+Art. 19 cpv. 221)
+Art. 2622)
 Modifica della legge organica giudiziaria
-Art. 13822) All’art. 22 della legge organica giudiziaria civile e penale la lett. G 23)è modificata come segue:
+Art. 13823) All’art. 22 della legge organica giudiziaria civile e penale la lett. G 24)è modificata come segue:
 Norme abrogate
 Art. 139
 Sono abrogate la legge sul notariato, testo unico del 25 luglio 1967 e tutte le disposizioni
@@ -1170,11 +1173,12 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 140
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 24)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 25)
 
 Pubblicata nel BU 1985, 217.
 
 Note:
+
 1)
 
 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
@@ -1249,19 +1253,23 @@ Cifra modiﬁcata prima dell’entrata in vigore della presente legge dalla L 25
 633; BU 1985, 217.
 20)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
 
 21)
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 22)
-Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
-633; BU 1985, 217.
-23)
 
 Le modifiche qui appresse sono inserite nella L menzionata.
 
+23)
+Art. modiﬁcato prima dell’entrata in vigore della presente legge dalla L 25.2.1985 - FU 1985,
+633; BU 1985, 217.
 24)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+25)
 
 Entrata in vigore: 1° giugno 1985 - BU 1985, 217.
