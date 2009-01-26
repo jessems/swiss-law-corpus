@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "811.100"
 title: "Legge sull’ EOC (Ente ospedaliero cantonale)"
 lang: "it"
-version: "2001-02-13"
-source: "https://www.lexfind.ch/tolv/120025/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/120036/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21737"
 format: "pdf"
 ---
+
+6.3.1.1: L sull' EOC (Ente ospedaliero cantonale) - 19 dicembre 2000
 
 6.3.1.1
 Legge
@@ -24,7 +26,8 @@ d e c r e t a :
 TITOLO I
 Generalità
 
-Ragione sociale, personalità giuridica, sede
+Ragione sociale,
+personalità giuridica, sede
 Art. 1
 Sotto la denominazione “EOC” è istituita una azienda cantonale, indipendente dall’
 Amministrazione dello Stato, avente personalità giuridica propria di diritto pubblico e sede a Bellinzona.
@@ -72,17 +75,13 @@ Organizzazione
 Capitolo I
 Organi
 Organi
+
 Art. 9
 Gli organi dell’ EOC sono:
 a) il Consiglio di amministrazione;
-
-b)
-c)
-
-la Direzione generale;
-le Direzioni locali.
+b) la Direzione generale;
+c) le Direzioni locali.
 A. Il Consiglio di amministrazione
-
 Composizione
 1
 Art. 10
@@ -146,11 +145,11 @@ c) elabora la relazione annuale sulla gestione all’ attenzione del Gran Consig
 d) contrae i prestiti necessari;
 e) decide circa l’ alienazione di beni;
 f) decide l’ accettazione di donazioni.
+
 Convocazione e sedute
 1
 Art. 19
 Il Consiglio di amministrazione si riunisce, su convocazione del Presidente, ogni qualvolta gli
-
 aﬀari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due membri del Consiglio o del
 Direttore.
 2
@@ -208,7 +207,8 @@ Il Gran Consiglio, su proposta del Consiglio di Stato:
 a) nomina i membri del Consiglio di amministrazione dell’ EOC;
 b) approva l’ ammontare annuale del contributo globale;
 c) approva la relazione annuale sulla gestione dell’ EOC.
-Competenze del Consiglio di Stato - Generali
+Competenze del Consiglio di Stato
+- Generali
 Art. 26
 Il Consiglio di Stato:
 a) vigila sull’ attività dell’ EOC;
@@ -217,8 +217,12 @@ Competenze finanziarie
 Art. 27
 Il Consiglio di Stato:
 a) attribuisce all’ EOC i mandati di prestazione nell’ ambito della pianificazione ospedaliera;
-b) stipula con l’ EOC il contratto di prestazione relativo all’ ammontare annuale del contributo globale;
-c) concede all’ EOC le fideiussioni necessarie.
+
+b)
+c)
+
+stipula con l’ EOC il contratto di prestazione relativo all’ ammontare annuale del contributo globale;
+concede all’ EOC le fideiussioni necessarie.
 
 Competenze di nomina
 Art. 28
@@ -226,6 +230,14 @@ Il Consiglio di Stato:
 a) designa l’ organo di revisione;
 b) designa l’ organo del Dipartimento preposto al controlling dei mandati di prestazione;
 c) fissa gli emolumenti e le indennità dei membri del Consiglio di amministrazione.
+[1]
+TITOLO IIIA
+Rimedi di diritto
+Autorità di ricorso
+[2]
+Art. 28a
+Contro le decisioni di diritto amministrativo dell’EOC è dato ricorso al Tribunale cantonale
+amministrativo.
 TITOLO IV
 Finanziamento
 Principi
@@ -257,7 +269,9 @@ Regime finanziario provvisorio
 1
 Art. 32
 Fino all’ entrata in vigore dei mandati di prestazione di cui all’ art. 30 della Legge, il contributo
-globale del Cantone all’ EOC è calcolato secondo le modalità previste dagli articoli 32 1)e 332)della Legge
+[3]
+[4]
+globale del Cantone all’ EOC è calcolato secondo le modalità previste dagli articoli 32 e 33 della Legge
 sugli ospedali pubblici del 20 dicembre 1982.
 2
 Quali criteri per limitare i crediti ﬁno all’ entrata in vigore dei mandati di prestazione ai sensi dell’ art. 4 cpv.
@@ -269,11 +283,14 @@ Entrata in vigore
 Art. 33
 Decorsi i termini per l’ esercizio del diritto di referendum, questa Legge è pubblicata nel
 Bollettino ufficiale delle Leggi e degli atti esecutivi del Cantone Ticino.
+[5]
 2
-Il Consiglio di Stato ne fissa la data di entrata in vigore. 3)
+Il Consiglio di Stato ne fissa la data di entrata in vigore.
+
 Legge
 sugli ospedali pubblici
 (del 20 dicembre 1982)
+
 Degli investimenti
 1
 Art. 32
@@ -282,7 +299,8 @@ ospedali, nel quadro della pianificazione ospedaliera.
 2
 I costi di detti investimenti (interessi e ammortamenti) sono computati nei conti di esercizio di ciascun
 ospedale pubblico.
-Fabbisogno di esercizio del settore ospedaliero pubblico
+Fabbisogno di esercizio del
+settore ospedaliero pubblico
 1. Definizione
 1
 Art. 33
@@ -291,7 +309,6 @@ sua amministrazione, deduzion fatta di tutte le entrate eﬀettive d’ esercizi
 estranee.
 1bis
 Al fabbisogno d’ esercizio di cui al cpv. 1 va aggiunto quello determinato dalle ospedalizzazioni fuori
-
 Cantone in istituti acuti ai sensi dell’ art. 41 cpv. 3 della Legge federale del 18 marzo 1994 sull’
 assicurazione malattie (LAMal); ne è esclusa la psichiatria.
 2
@@ -300,15 +317,14 @@ interessi di attivi e passivi assunti.
 
 Pubblicata nel BU 2001, 33 e 50.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
 
+Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
 Gli articoli 32 e 33 della L sugli ospedali pubblici del 20 dicembre 1982, sono ripresi a pagina 6.
-
-2)
-
 Gli articoli 32 e 33 della L sugli ospedali pubblici del 20 dicembre 1982, sono ripresi a pagina 6.
-
-3)
-
 Entrata in vigore: 13 febbraio 2001 - BU 2001, 37.
