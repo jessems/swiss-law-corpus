@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "740.100"
 title: "Legge cantonale sull’energia"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/109368/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/109374/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20546"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Legge
 cantonale sull’energia
 (dell’8 febbraio 1994)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 visto il Decreto federale sull’energia del 14 dicembre 1990, 1)il relativo Regolamento di applicazione e il
 messaggio 7 novembre 1990 n. 3704 del Consiglio di Stato,
 d e c r e: t a
@@ -108,19 +108,16 @@ eventuali deroghe, nonché le procedure di autorizzazione relativi alle norme de
 CAPITOLO II
 Provvedimenti sulla distribuzione dell’energia in rete
 Tariffario per l’energia in rete
-1Tutte le aziende di distribuzione di energia in rete sono tenute a fissare un tariffario:
-Art. 13
+Art. 132) 1Tutte le aziende di distribuzione di energia in rete sono tenute a fissare un tariffario:
 a) atto a favorire l’impiego parsimonioso e razionale dell’energia;
 b) che sia il più possibile semplice e trasparente;
 c) che consideri, nel limite del possibile, i costi marginali di produzione e di distribuzione.
 2Il Consiglio di Stato fissa i criteri d’applicazione e stabilisce eventuali deroghe.
 Condizioni di allacciamento e di fornitura
-Art. 14
-Le aziende distributrici sono tenute ad allestire un regolamento sulle condizioni di allacciamento
+Art. 143) Le aziende distributrici sono tenute ad allestire un regolamento sulle condizioni di allacciamento
 e di fornitura di energia in rete.
 Produttori in proprio
-1Le aziende di distribuzione sono tenute a rilevare in una forma appropriata per la rete, l’energia
-Art. 15
+Art. 154) 1Le aziende di distribuzione sono tenute a rilevare in una forma appropriata per la rete, l’energia
 fornita dai produttori in proprio.
 2Questa energia deve essere da loro ritirata ad un prezzo promozionale, tenuto conto delle modalità minime
 di computo regolate dal Consiglio di Stato.
@@ -152,19 +149,23 @@ b) consentire l’esecuzione di eventuali piccoli interventi connessi al control
 c) notiﬁcare al Municipio la messa in funzione di ogni nuovo impianto, le modiﬁche importanti, come pure
 tutti i dati necessari all’allestimento del catasto di cui all’articolo 17 lett. a).
 Ricorsi
-1Le decisioni adottate dal Consiglio di Stato in materia di impiego parsimonioso e razionale
-Art. 192)
-dell'energia ai sensi del Decreto federale del 14 dicembre 1990 e in materia di installazioni di
-climatizzazione ai sensi dell'art. 11 della presente legge, sono impugnabili davanti al Tribunale
-amministrativo cantonale dai proprietari degli edifici o degli impianti e dai municipi interessati.
-2E' applicabile la legge di procedura per le cause amministrative.
+1
+Art. 195)
+Contro le decisioni comunali è dato ricorso al Consiglio di Stato in conformità alla legge
+organica comunale del 10 marzo 1987.
+2
+Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
+3
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Disposizioni penali
-1I reati puniti dalla legislazione federale sull’energia sono perseguiti dall’autorità giudiziaria.
+1
 Art. 20
-2Per la denuncia all’autorità giudiziaria fa stato l’art. 140 CPP.
+I reati puniti dalla legislazione federale sull’energia sono perseguiti dall’autorità giudiziaria.
+2
+Per la denuncia all’autorità giudiziaria fa stato l’art. 181 del Codice di procedura penale. 6)
 3
 Le infrazioni alla presente legge sono perseguite dal Dipartimento competente con la multa ﬁno al
-massimo di fr. 10'000.--, è applicabile la Legge di procedura per le contravvenzioni.3)
+massimo di fr. 10’000.--, è applicabile la Legge di procedura per le contravvenzioni. 7)
 TITOLO VI
 Disposizioni transitorie e finali
 Diritto transitorio
@@ -187,8 +188,8 @@ produzione e alla commercializzazione di energia elettrica, di gas naturale e di
 promuove l’uso razionale dell’energia e il contenimento dei consumi, la diﬀerenziazione nell’uso dei
 vettori energetici, nonché le ricerche e le sperimentazioni in materia di energie alternative.
 3In materia di altre energie, segnatamente di gas naturale, essa collabora con gli Enti pubblici,
-
 parapubblici e privati che si preﬁggono lo stesso scopo e concorre con essi alla realizzazione e alla
+
 gestione dei relativi impianti.
 Mezzi
 Art. 2a
@@ -243,23 +244,39 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 23
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 4)
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 8)
 
 Pubblicata nel BU 1994, 105.
 
 Note:
+
 1)
 
 RS 730.0
 
 2)
 
-Art. modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 218.
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 fino al 31.12.2009 - BU 2009, 54.
 
 3)
 
-Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 390.
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 fino al 31.12.2009 - BU 2009, 54.
 
 4)
+
+Art. sospeso dal DL 27.1.2009; in vigore dal 1.1.2009 fino al 31.12.2009 - BU 2009, 54.
+
+5)
+Art. modiﬁcato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39; precedente modiﬁca:
+BU 1997, 218.
+6)
+
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+
+7)
+
+Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 390.
+
+8)
 
 Entrata in vigore: 1° aprile 1994 - BU 1994, 105.
