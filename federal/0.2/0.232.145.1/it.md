@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20070307-it-pdf-a.pdf"
+version: "2009-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20090127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20090127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 10 marzo 19812
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 7 marzo 2007)
+(Stato 27 gennaio 2009)
 
 Disposizioni introduttive
 Art. 1
@@ -82,10 +82,9 @@ Stato contraente o di un’organizzazione intergovernativa di proprietà industr
 vii) si deve intendere per «istituzione di deposito» un’istituzione che assicura il
 ricevimento, l’accettazione e la conservazione dei microrganismi e la consegna di campioni di tali microrganismi;
 viii) si deve intendere per «autorità internazionale di deposito» un’istituzione di
-deposito che ha acquisito lo status di autorità internazionale di deposito
-conformemente all’articolo 7;
-ix) si deve intendere per «depositante» la persona fisica o giuridica che
-trasmette un microrganismo ad un’autorità internazionale di deposito, la quale lo riceve e lo accetta, ed ogni avente causa di tale persona;
+deposito che ha acquisito lo status di autorità internazionale di deposito conformemente all’articolo 7;
+ix) si deve intendere per «depositante» la persona fisica o giuridica che trasmette un microrganismo ad un’autorità internazionale di deposito, la quale
+lo riceve e lo accetta, ed ogni avente causa di tale persona;
 x)
 
 si deve intendere per «Unione» l’Unione di cui all’articolo 1;
@@ -93,12 +92,10 @@ si deve intendere per «Unione» l’Unione di cui all’articolo 1;
 xi) si deve intendere per «Assemblea» l’Assemblea di cui all’articolo 10;
 xii) si deve intendere per «Organizzazione» l’Organizzazione Mondiale della
 Proprietà Intellettuale;
-xiii) si deve intendere per «Ufficio internazionale» l’Ufficio internazionale
-dell’Organizzazione e, finché esisteranno, gli Uffici internazionali riuniti per
-la protezione della proprietà intellettuale (BIRPI);
+xiii) si deve intendere per «Ufficio internazionale» l’Ufficio internazionale dell’Organizzazione e, finché esisteranno, gli Uffici internazionali riuniti per la
+protezione della proprietà intellettuale (BIRPI);
 xiv) si deve intendere per «Direttore generale» il Direttore generale dell’Organizzazione;
-xv) si deve intendere per «Regolamento d’esecuzione» il Regolamento
-d’esecuzione3 di cui all’articolo 12.
+xv) si deve intendere per «Regolamento d’esecuzione» il Regolamento d’esecuzione3 di cui all’articolo 12.
 
 Capitolo I
 Disposizioni di diritto materiale
@@ -112,7 +109,8 @@ Art. 3
 Riconoscimento ed effetti del deposito dei microrganismi
 Gli Stati contraenti che permettono od esigono il deposito dei microrganismi
 ai fini della procedura in materia di brevetti riconoscono, ai fini di questa
-procedura, il deposito di un microrganismo effettuato presso una autorità internazionale di deposito. Questo riconoscimento comprende il riconoscimento del fatto e della data del deposito come indicati dall’autorità internazionale di deposito, nonché il riconoscimento del fatto che ciò che è consegnato come campione è un campione del microrganismo depositato.
+procedura, il deposito di un microrganismo effettuato presso una autorità
+internazionale di deposito. Questo riconoscimento comprende il riconoscimento del fatto e della data del deposito come indicati dall’autorità internazionale di deposito, nonché il riconoscimento del fatto che ciò che è consegnato come campione è un campione del microrganismo depositato.
 
 RS 0.232.145.11
 
@@ -122,11 +120,9 @@ b)
 
 0.232.145.1
 
-Ogni Stato contraente può esigere una copia della ricevuta del deposito
-contemplato al comma a), rilasciata dall’autorità internazionale di deposito.
+Ogni Stato contraente può esigere una copia della ricevuta del deposito contemplato al comma a), rilasciata dall’autorità internazionale di deposito.
 
-2) Per quanto concerne le materie disciplinate dal presente Trattato e dal Regolamento d’esecuzione, nessuno Stato contraente può esigere che siano soddisfatte
-esigenze diverse da quelle previste dal presente Trattato e dal Regolamento d’esecuzione o esigenze supplementari.
+2) Per quanto concerne le materie disciplinate dal presente Trattato e dal Regolamento d’esecuzione, nessuno Stato contraente può esigere che siano soddisfatte esigenze diverse da quelle previste dal presente Trattato e dal Regolamento d’esecuzione o esigenze supplementari.
 Art. 4
 1) a)
 
@@ -190,10 +186,9 @@ Restrizioni all’esportazione e all’importazione
 
 Ciascuno Stato contraente riconosce altamente auspicabile che, se e nella misura in
 cui l’esportazione dal suo territorio o l’importazione sul suo territorio di taluni tipi di
-microrganismi è limitata, una tale restrizione non si applichi ai microrganismi
-depositati o destinati ad essere depositati in virtù del presente Trattato se non quando
-la restrizione è necessaria in considerazione della sicurezza nazionale o dei rischi per
-la salute o l’ambiente.
+microrganismi è limitata, una tale restrizione non si applichi ai microrganismi depositati o destinati ad essere depositati in virtù del presente Trattato se non quando la
+restrizione è necessaria in considerazione della sicurezza nazionale o dei rischi per la
+salute o l’ambiente.
 Art. 6
 
 Status di autorità internazionale di deposito
@@ -253,11 +248,9 @@ Acquisizione dello status di autorità internazionale di deposito
 
 Un’istituzione di deposito acquisisce lo status di autorità internazionale di
 deposito in virtù di una comunicazione scritta indirizzata al Direttore generale dallo Stato contraente sul territorio del quale è situata l’istituzione di
-deposito e comprendente una dichiarazione contenente assicurazioni ai
-termini delle quali tale istituzione soddisfa e continuerà a soddisfare le
-condizioni elencate nell’articolo 6.2). Tale status può parimenti essere acquisito in virtù di una comunicazione scritta indirizzata al Direttore generale da
-un’organizzazione intergovernativa di proprietà industriale e comprendente
-detta dichiarazione.
+deposito e comprendente una dichiarazione contenente assicurazioni ai termini delle quali tale istituzione soddisfa e continuerà a soddisfare le condizioni elencate nell’articolo 6.2). Tale status può parimenti essere acquisito in
+virtù di una comunicazione scritta indirizzata al Direttore generale da un’organizzazione intergovernativa di proprietà industriale e comprendente detta
+dichiarazione.
 
 b)
 
@@ -327,8 +320,7 @@ b)
 
 A decorrere dalla data prevista nel Regolamento d’esecuzione, una tale
 comunicazione provoca, se essa si riferisce all’intera dichiarazione, la cessazione dello status di autorità internazionale di deposito o, se essa si riferisce
-soltanto a taluni tipi di microrganismi una limitazione corrispondente di
-questo status.
+soltanto a taluni tipi di microrganismi una limitazione corrispondente di questo status.
 
 3) Il Regolamento d’esecuzione prevede i dettagli della procedura contemplata ai
 paragrafi 1) e 2).
@@ -340,11 +332,9 @@ Art. 9
 Organizzazioni intergovernative di proprietà industriale
 Ogni organizzazione intergovernativa alla quale più Stati hanno affidato il
 compito di rilasciare brevetti di carattere regionale e della quale tutti gli Stati
-membri sono membri dell’Unione internazionale per la protezione della
-proprietà industriale (Unione di Parigi), può presentare al Direttore generale
-una dichiarazione ai termini della quale essa accetta l’obbligo di riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
-all’articolo 3.2) e tutti gli effetti delle disposizioni del presente Trattato e del
-Regolamento d’esecuzione che sono applicabili alle organizzazioni intergovernative di proprietà industriale. Se è presentata prima dell’entrata in vigore
+membri sono membri dell’Unione internazionale per la protezione della proprietà industriale (Unione di Parigi), può presentare al Direttore generale una
+dichiarazione ai termini della quale essa accetta l’obbligo di riconoscimento
+previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui all’articolo 3.2) e tutti gli effetti delle disposizioni del presente Trattato e del Regolamento d’esecuzione che sono applicabili alle organizzazioni intergovernative di proprietà industriale. Se è presentata prima dell’entrata in vigore
 del presente Trattato conformemente all’articolo 16.1), la dichiarazione di
 cui alla frase precedente prende effetto alla data di detta entrata in vigore. Se
 essa è presentata dopo detta entrata in vigore, tale dichiarazione prende
@@ -377,10 +367,9 @@ ricevuta dopo la data contemplata al punto i).
 3) Oltre al caso contemplato al paragrafo 2), ogni organizzazione di proprietà industriale può ritirare la sua dichiarazione di cui al paragrafo 1) a) mediante notificazione al Direttore generale. Il ritiro prende effetto due anni dopo la data in cui il
 Direttore generale ha ricevuto la notificazione. Nessuna notificazione di ritiro
 secondo il presente paragrafo è ricevibile durante un periodo di cinque anni a decorrere dalla data in cui la dichiarazione ha preso effetto.
-4) Il ritiro, di cui al paragrafo 2) o 3), da parte di un’organizzazione intergovernativa di proprietà industriale, la cui comunicazione secondo l’articolo 7.1) ha
-condotto all’acquisizione dello status di autorità internazionale di deposito da parte
-di un’istituzione di deposito, comporta la cessazione di tale status un anno dopo la
-data in cui il Direttore generale ha ricevuto la notificazione di ritiro.
+4) Il ritiro, di cui al paragrafo 2) o 3), da parte di un’organizzazione intergovernativa di proprietà industriale, la cui comunicazione secondo l’articolo 7.1) ha condotto all’acquisizione dello status di autorità internazionale di deposito da parte di
+un’istituzione di deposito, comporta la cessazione di tale status un anno dopo la data
+in cui il Direttore generale ha ricevuto la notificazione di ritiro.
 5) La dichiarazione di cui al paragrafo 1) a), la notificazione di ritiro di cui al paragrafo 2) o 3), le assicurazioni fornite in virtù dell’articolo 6.1), seconda frase, e
 comprese in una dichiarazione fatta conformemente all’articolo 7.1) a), la richiesta
 presentata in virtù dell’articolo 8.1) e la comunicazione di ritiro di cui all’articolo
@@ -414,17 +403,16 @@ Proprietà industriale
 
 d)
 
-Ogni Stato non membro dell’Unione ma membro dell’Organizzazione o
-dell’Unione internazionale per la protezione della proprietà industriale (Unione di Parigi) e ogni organizzazione intergovernativa specializzata nel
-campo dei brevetti che non è un’organizzazione intergovernativa di proprietà
-industriale ai sensi dell’articolo 2. v), possono farsi rappresentare da osservatori alle riunioni dell’Assemblea e, se l’Assemblea decide in tal senso, alle
-riunioni di qualsiasi comitato o gruppo di lavoro istituito dall’Assemblea.
+Ogni Stato non membro dell’Unione ma membro dell’Organizzazione o dell’Unione internazionale per la protezione della proprietà industriale (Unione
+di Parigi) e ogni organizzazione intergovernativa specializzata nel campo dei
+brevetti che non è un’organizzazione intergovernativa di proprietà industriale ai sensi dell’articolo 2. v), possono farsi rappresentare da osservatori alle
+riunioni dell’Assemblea e, se l’Assemblea decide in tal senso, alle riunioni
+di qualsiasi comitato o gruppo di lavoro istituito dall’Assemblea.
 
 2) a)
 
 L’Assemblea:
-i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo
-dell’Unione e l’applicazione del presente Trattato;
+i) tratta tutte le questioni concernenti il mantenimento e lo sviluppo dell’Unione e l’applicazione del presente Trattato;
 ii) esercita i diritti che le sono particolarmente conferiti e svolge i compiti
 che le sono particolarmente attribuiti dal presente Trattato;
 iii) impartisce al Direttore generale le direttive concernenti la preparazione
@@ -434,11 +422,9 @@ all’Unione e gli impartisce le necessarie direttive sulle questioni di
 competenza dell’Unione;
 v) istituisce i comitati e i gruppi di lavoro che ritiene utili per facilitare le
 attività dell’Unione;
-vi) decide, fatto salvo il paragrafo 1) d), quali Stati che non sono Stati
-contraenti, quali organizzazioni intergovernative che non sono organizzazioni intergovernative di proprietà industriale ai sensi dell’articolo 2. v) e quali organizzazioni internazionali non governative sono
+vi) decide, fatto salvo il paragrafo 1) d), quali Stati che non sono Stati contraenti, quali organizzazioni intergovernative che non sono organizzazioni intergovernative di proprietà industriale ai sensi dell’articolo 2. v) e quali organizzazioni internazionali non governative sono
 ammessi come osservatori alle sue riunioni, e in che misura le autorità
-internazionali di deposito sono ammesse come osservatori alle sue
-riunioni;
+internazionali di deposito sono ammesse come osservatori alle sue riunioni;
 vii) intraprende qualsiasi altra azione appropriata intesa al conseguimento
 degli scopi dell’Unione;
 viii) svolge qualsiasi altro compito utile nel quadro del presente Trattato.
@@ -446,7 +432,7 @@ viii) svolge qualsiasi altro compito utile nel quadro del presente Trattato.
 b)
 
 Sulle questioni che interessano anche altre unioni amministrate dall’Organizzazione, l’Assemblea delibera dopo aver sentito il parere del Comitato di
-coordinamento dell’Organizzazione.
+cordinamento dell’Organizzazione.
 
 3) Un delegato può rappresentare un solo Stato e votare soltanto a nome di esso.
 4) Ciascun Stato contraente dispone di un voto.
@@ -574,9 +560,7 @@ Fatto salvo il comma b), l’adozione di qualsiasi modificazione del Regolamento
 
 b)
 
-L’adozione di qualsiasi modificazione concernente la consegna, da parte delle autorità internazionali di deposito, di campioni dei microrganismi
-depositati, esige che nessun Stato contraente voti contro la modificazione
-proposta.
+L’adozione di qualsiasi modificazione concernente la consegna, da parte delle autorità internazionali di deposito, di campioni dei microrganismi depositati, esige che nessun Stato contraente voti contro la modificazione proposta.
 
 5) In caso di divergenza tra il testo del presente Trattato e quello del Regolamento
 d’esecuzione, fa fede il testo del Trattato.
@@ -612,17 +596,17 @@ sei mesi prima che vengano sottoposte all’esame dell’Assemblea.
 Qualsiasi modificazione degli articoli elencati nel paragrafo 1) è adottata
 dall’Assemblea.
 
-10
-
-Deposito dei microrganismi – Trattato di Budapest
-
-0.232.145.1
-
 b)
 
 L’adozione di qualsiasi modificazione dell’articolo 10 esige i quattro quinti
 dei voti espressi; l’adozione di qualsiasi modificazione dell’articolo 11
 richiede i tre quarti dei voti espressi.
+
+10
+
+Deposito dei microrganismi – Trattato di Budapest
+
+0.232.145.1
 
 3) a)
 
@@ -676,14 +660,15 @@ Denuncia del Trattato
 
 1) Ogni Stato contraente può denunciare il presente Trattato mediante notificazione
 al Direttore generale.
+2) La denuncia ha effetto due anni dopo il giorno in cui il Direttore generale ha
+ricevuto la notificazione.
+
 11
 
 0.232.145.1
 
 Proprietà industriale
 
-2) La denuncia ha effetto due anni dopo il giorno in cui il Direttore generale ha
-ricevuto la notificazione.
 3) Uno Stato contraente non può far uso della facoltà di denuncia prevista al paragrafo 1) prima della scadenza di un termine di cinque anni a decorrere dalla data in
 cui egli è divenuto parte al presente Trattato.
 4) La denuncia del presente Trattato da parte di uno Stato contraente che ha fatto
@@ -701,8 +686,7 @@ inglese, i due testi facendo ugualmente fede.
 
 b)
 
-Il Direttore generale cura la preparazione di testi ufficiali del presente
-Trattato, previa consultazione dei governi interessati ed entro i due mesi che
+Il Direttore generale cura la preparazione di testi ufficiali del presente Trattato, previa consultazione dei governi interessati ed entro i due mesi che
 seguono la firma del presente Trattato, nelle altre lingue nelle quali è stata
 firmata la Convenzione istituente l’Organizzazione Mondiale della Proprietà
 Intellettuale5.
@@ -724,13 +708,14 @@ presso il Direttore generale.
 2) Il Direttore generale certifica e trasmette due copie del presente Trattato e del
 Regolamento d’esecuzione ai governi di tutti gli Stati di cui all’articolo 15.1) e alle
 organizzazioni intergovernative che possono presentare una dichiarazione in virtù
-dell’articolo 9.1) a), nonché al governo di qualsiasi altro Stato che ne faccia
-domanda.
-3) Il Direttore generale fa registrare il presente Trattato presso il Segretariato
-dell’Organizzazione delle Nazioni Unite.
+dell’articolo 9.1) a), nonché al governo di qualsiasi altro Stato che ne faccia domanda.
+3) Il Direttore generale fa registrare il presente Trattato presso il Segretariato dell’Organizzazione delle Nazioni Unite.
 4) Il Direttore generale certifica e trasmette due copie di qualsiasi modificazione del
 presente Trattato e del Regolamento d’esecuzione a tutti gli Stati contraenti e a tutte
 le organizzazioni intergovernative di proprietà industriale, nonché, su richiesta, al
+governo di ogni altro Stato e ad ogni altra organizzazione intergovernativa che può
+presentare una dichiarazione in virtù dell’articolo 9.1) a).
+
 5
 
 12
@@ -739,11 +724,9 @@ RS 0.230
 
 Deposito dei microrganismi – Trattato di Budapest
 
-0.232.145.1
-
-governo di ogni altro Stato e ad ogni altra organizzazione intergovernativa che può
-presentare una dichiarazione in virtù dell’articolo 9.1) a).
 Art. 20
+
+0.232.145.1
 
 Notificazioni
 
@@ -758,8 +741,7 @@ ii)
 
 il deposito di strumenti di ratifica o di adesione secondo l’articolo 15.2);
 
-iii) le dichiarazioni presentate secondo l’articolo 9.1) a) e le notificazioni di
-ritiro secondo l’articolo 9.2) o 3);
+iii) le dichiarazioni presentate secondo l’articolo 9.1) a) e le notificazioni di ritiro secondo l’articolo 9.2) o 3);
 iv) la data d’entrata in vigore del presente Trattato secondo l’articolo 16.1);
 v)
 
@@ -770,8 +752,7 @@ le comunicazioni secondo gli articoli 7 e 8 e le decisioni secondo l’articolo
 vii) le modificazioni del Regolamento d’esecuzione;
 viii) le date d’entrata in vigore delle modificazioni del Trattato o del Regolamento d’esecuzione;
 ix) qualsiasi denuncia notificata secondo l’articolo 17.
-In fede di che i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il
-presente Trattato.
+In fede di che i sottoscritti, all’uopo debitamente autorizzati, hanno firmato il presente Trattato.
 Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 (Seguono le firme)
 
@@ -781,7 +762,7 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 Proprietà industriale
 
-Campo d’applicazione il 7 marzo 20076
+Campo d'applicazione il 27 gennaio 20096
 Stati partecipanti
 
 Ratifica
@@ -796,15 +777,18 @@ Austria
 Azerbaigian
 Belarus
 Belgio
+Bosnia e Erzegovina
 Bulgaria
 Canada
 Ceca, Repubblica
 Cina
 Corea (Nord)
 Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 El Salvador
 Estonia
 Filippine
@@ -813,6 +797,7 @@ Francia
 Georgia
 Germania
 Giappone
+Giordania
 Grecia
 Guatemala
 Honduras
@@ -821,13 +806,6 @@ Irlanda
 Islanda
 Israele
 Italia
-Kazakstan
-Kirghizistan
-Lettonia
-Liechtenstein
-Lituania
-Macedonia
-Messico
 
 19 giugno
 6 dicembre
@@ -836,15 +814,18 @@ Messico
 14 luglio
 19 luglio
 15 settembre
+27 ottobre
 19 luglio
 21 giugno
 18 dicembre
 1° aprile
 21 novembre
 28 dicembre
+30 giugno
 25 novembre
 19 novembre
 1° aprile
+3 aprile
 17 maggio
 14 giugno
 21 luglio
@@ -853,6 +834,7 @@ Messico
 30 maggio
 20 ottobre
 19 maggio
+14 agosto
 30 luglio
 14 giugno
 20 marzo
@@ -861,13 +843,6 @@ Messico
 23 dicembre
 26 gennaio
 23 dicembre
-24 gennaio
-17 febbraio
-29 settembre
-19 maggio
-9 febbraio
-30 maggio
-21 dicembre
 
 6
 
@@ -882,15 +857,18 @@ Entrata in vigore
 2003 A
 2001 A
 1983 A
+2008 A
 1978
 1996 A
 1992 S
 1995 A
 2001 A
 1987 A
+2008 A
 1999 A
 1993 A
 1985
+2007 A
 2006 A
 1996 A
 1981 A
@@ -899,6 +877,7 @@ Entrata in vigore
 2005 A
 1980
 1980 A
+2008 A
 1993 A
 2006 A
 2006 A
@@ -907,13 +886,6 @@ Entrata in vigore
 1994 A
 1996 A
 1985
-2002 A
-2003 A
-1994 A
-1981 A
-1998 A
-2002 A
-2000 A
 
 19 settembre
 6 marzo
@@ -922,15 +894,18 @@ Entrata in vigore
 14 ottobre
 19 ottobre
 15 dicembre
+27 gennaio
 19 agosto
 21 settembre
 1° gennaio
 1° luglio
 21 febbraio
 28 marzo
+30 settembre
 25 febbraio
 19 febbraio
 1° luglio
+3 luglio
 17 agosto
 14 settembre
 21 ottobre
@@ -939,6 +914,7 @@ Entrata in vigore
 30 settembre
 20 gennaio
 19 agosto
+14 novembre
 30 ottobre
 14 ottobre
 20 giugno
@@ -947,16 +923,9 @@ Entrata in vigore
 23 marzo
 26 aprile
 23 marzo
-24 aprile
-17 maggio
-29 dicembre
-19 agosto
-9 maggio
-30 agosto
-21 marzo
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 2005
@@ -965,15 +934,18 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2003
 2001
 1983
+2009
 1980
 1996
 1993
 1995
 2002
 1988
+2008
 2000
 1994
 1985
+2007
 2006
 1996
 1981
@@ -982,6 +954,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2005
 1981
 1980
+2008
 1993
 2006
 2006
@@ -990,13 +963,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1995
 1996
 1986
-2002
-2003
-1994
-1981
-1998
-2002
-2001
 
 0.232.145.1
 
@@ -1009,6 +975,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
+24 gennaio
+Kirghizistan
+17 febbraio
+Lettonia
+29 settembre
+Liechtenstein
+19 maggio
+Lituania
+9 febbraio
+Macedonia
+30 maggio
+Messico
+21 dicembre
 Moldova
 14 febbraio
 Monaco
@@ -1019,18 +999,26 @@ Nicaragua
 10 maggio
 Norvegia
 1° ottobre
-Organisation eurasienne des brevets 5 gennaio
+Oman
+16 giugno
+Organisation eurasienne des brevets
+5 gennaio
 (OEAB)*
-Organisation européenne des brevets26 agosto
+Organisation européenne des brevets
 (OEB)*
-Organisation régionale africaine de 10 agosto
-la propriété industrielle (ARIPO)*
+26 agosto
+Organisation régionale africaine de
+la propriété intellectuelle
+(ARIPO)*
+10 agosto
 Paesi Bassi
 2 aprile
 Antille olandesi
 2 aprile
 Aruba
 2 aprile
+Perù
+20 ottobre
 Polonia
 22 giugno
 Portogallo
@@ -1067,35 +1055,55 @@ Tunisia
 23 febbraio
 Turchia
 31 agosto
-Ucraina
-2 aprile
-Ungheria
-11 luglio
-Uzbekistan
-12 ottobre
-*
 
 Entrata in vigore
 
+2002 A
+2003 A
+1994 A
+1981 A
+1998 A
+2002 A
+2000 A
 1994 S
 1998 A
 1993 A
 2006 A
 1985
-2000
+2007 A
 
+24 aprile
+17 maggio
+29 dicembre
+19 agosto
+9 maggio
+30 agosto
+21 marzo
 25 dicembre
 23 gennaio
 3 giugno
 10 agosto
 1° gennaio
-5 aprile
+16 ottobre
 
+2002
+2003
+1994
+1981
+1998
+2002
+2001
 1991
 1999
 2006
 2006
 1986
+2007
+
+2000
+
+5 aprile
+
 2000
 
 1980
@@ -1105,14 +1113,10 @@ Entrata in vigore
 1980
 
 1998
-
-10 novembre
-
-1998
-
 1987
 1987
 1987
+2008 A
 1993 A
 1997 A
 1980
@@ -1131,13 +1135,12 @@ Entrata in vigore
 1993 A
 2004 A
 1998 A
-1997 A
-1978
-2001 A
 
+10 novembre
 2 luglio
 2 luglio
 2 luglio
+20 gennaio
 22 settembre
 16 ottobre
 29 dicembre
@@ -1156,13 +1159,12 @@ Entrata in vigore
 10 marzo
 23 maggio
 30 novembre
-2 luglio
-19 agosto
-12 gennaio
 
+1998
 1987
 1987
 1987
+2009
 1993
 1997
 1980
@@ -1181,11 +1183,6 @@ Entrata in vigore
 1994
 2004
 1998
-1997
-1980
-2002
-
-Riserve e dichiarazioni, vedi qui appresso.
 
 15
 
@@ -1193,10 +1190,42 @@ Riserve e dichiarazioni, vedi qui appresso.
 
 Proprietà industriale
 
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Ungheria
+Uzbekistan
+
+2 aprile
+11 luglio
+12 ottobre
+
+*
+
+Entrata in vigore
+
+1997 A
+1978
+2001 A
+
+2 luglio
+19 agosto
+12 gennaio
+
+1997
+1980
+2002
+
+Riserve e dichiarazioni, vedi qui appresso.
+
 Dichiarazioni
 Organisation eurasienne des brevets (OEAB)
-L’Organisation eurasienne des brevets ha presentato, il 5 gennaio 2000, una dichiarazione ai termini della quale accetta, giusta l’articolo 9.1) a), l’obbligo di
-riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
+L’Organisation eurasienne des brevets ha presentato, il 5 gennaio 2000, una dichiarazione ai termini della quale accetta, giusta l’articolo 9.1) a), l’obbligo di riconoscimento previsto all’articolo 3.1) a), l’obbligo concernente le esigenze di cui
 all’articolo 3.2) e tutti gli effetti delle disposizioni del Trattato e del Regolamento
 d’esecuzione applicabili alle organizzazioni intergovernative di proprietà industriale.
 Organisation européenne des brevets (OEB)
