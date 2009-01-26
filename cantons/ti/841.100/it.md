@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "841.100"
 title: "Legge cantonale sul lavoro"
 lang: "it"
-version: "2006-11-14"
-source: "https://www.lexfind.ch/tolv/124178/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/124192/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22316"
 format: "pdf"
 ---
+
+10.1.1.1: L cantonale sul lavoro - 11 novembre 1968
 
 10.1.1.1
 Legge
@@ -23,29 +25,51 @@ Capitolo I
 Autorità e organi competenti
 Art. 1-3
 
-...1)
+...
+
+[1]
 Capitolo II
 Norme d’applicazione della Legge federale
 
 Art. 4
+
+...
+
 Art. 5
+
+...
+
 Art. 6
 
-...2)
-...3)
-...4)
+...
+
+[2]
+[3]
+[4]
 Capitolo III
 Norme cantonali sul lavoro
 
 Art. 7
-...5)
+
+...
+
 Art. 8
-...6)
-Art. 9-12bis ...7)
+
+...
+
+Art. 9-12bis
 Art. 13-16
-...8)
+
+[5]
+[6]
+
+[7]
+...
+[8]
+...
 Capitolo IV
 Apertura e chiusura dei negozi
+
 Campo d’applicazione
 1
 Art. 17
@@ -68,15 +92,13 @@ del lavoro e del riposo
 Art. 19
 Le norme disciplinanti l’apertura dei negozi non liberano in ogni caso il datore di lavoro
 dall’osservanza della legislazione federale e cantonale circa la durata del lavoro e del riposo dei lavoratori.
+
 Obbligo di chiusura nei giorni festivi
 1
 Art. 20
 I negozi, gli spacci e le aziende in genere di cui all’art. 17 devono rimanere chiusi nelle
 domeniche e nei giorni festivi considerati ufficiali dalla legislazione cantonale.
 2
-
-2
-
 In deroga alla norma del primo capoverso è ammessa l’apertura:
 a) dei negozi di fiorai, fino alle ore 12.30;
 b) delle pasticcerie che non beneficiano già di una patente di esercizio pubblico, fino alle ore 19.00;
@@ -86,7 +108,8 @@ delle stazioni di vendita di carburante, lubriﬁcante e aﬃni, escluse quelle 
 notturno, fino alle ore 23.00;
 e)
 dei locali che vendono unicamente cibi preparati caldi e freddi da asporto, non sottoposti alla
-legislazione sugli esercizi pubblici, fino alle ore 22.00.9)
+[9]
+legislazione sugli esercizi pubblici, fino alle ore 22.00.
 3
 Sono riservate le deroghe di cui agli art. 22 e 23.
 Orari di chiusura nei giorni feriali
@@ -122,7 +145,8 @@ f) botteghe di parrucchiere, di pettinatrice e simili:
 tutta la settimana
 entro le ore 19.00;
 g) locali che vendono unicamente cibi preparati caldi e freddi da asporto, non sottoposti alla legislazione
-sugli esercizi pubblici, tutta la settimana entro le ore 22.00.10)
+[10]
+sugli esercizi pubblici, tutta la settimana entro le ore 22.00.
 2
 Per il servizio della clientela che si trovasse in negozio al momento della chiusura, il lavoro può essere
 prolungato di mezz’ora al massimo.
@@ -154,29 +178,30 @@ autorizzare l’apertura di determinati negozi in occasione di determinati giorn
 manifestazioni, sagre, ecc. oppure durante le feste di ﬁne e di principio d’anno, di Pasqua, di
 Pentecoste e Ferragosto.
 3. Procedura
+
 Art. 24
 Il regolamento d’applicazione della legge stabilisce le norme di procedura per le domande di cui
 agli art. 22 e 23, in modo tale che gli interessi dei terzi siano sufficientemente tutelati.
 Nozione di giorni festivi
-
 Art. 25
 Per l’applicazione delle norme del capo IV sono giorni festivi quelli stabiliti dal decreto legislativo
 concernente i giorni festivi nel Cantone del 10 luglio 1934.
 Capitolo V
 Ricorsi e penalità
 Ricorsi
-1
+[11] 1
 Art. 26
-Le decisioni del Consiglio di Stato di cui all’art. 22 sono inappellabili; contro quelle del
-Dipartimento in applicazione degli art. 18 e 23 è proponibile il ricorso al Consiglio di Stato, che decide
-inappellabilmente.
+Contro le decisioni del Dipartimento di cui agli art. 18 e 23 è dato ricorso al Consiglio di Stato,
+la cui decisione è impugnabile davanti al Tribunale cantonale amministrativo.
 2
+Contro le decisioni del Consiglio di Stato di cui all’art. 22 è dato ricorso al Tribunale cantonale
+amministrativo.
+3
 Contro le decisioni dell’Autorità cantonale competente in applicazione della legge federale o della presente
 legge è per il resto proponibile il ricorso al Tribunale cantonale amministrativo.
-3
-La procedura di ricorso è quella stabilita dalla legge di procedura per le cause amministrative; per i ricorsi
-contro le decisioni pronunciate in virtù della legge federale, sono inoltre applicabili le norme degli art. da 56
-a 58 inclusi di quest’ultima.
+4
+È applicabile la legge di procedura per le cause amministrative; nel caso di ricorsi contro le decisioni
+pronunciate in virtù del diritto federale, sono inoltre applicabili gli art. 56 e 58 della legge federale.
 Contravvenzioni
 1
 Art. 27
@@ -194,50 +219,42 @@ La pena privativa della libertà è pronunciata dall’Autorità giudiziaria, la
 secondo le norme della legge di procedura per le contravvenzioni.
 Capitolo VI
 Norme transitorie e finali
-Art. 28-30 ...11)
+Art. 28-30 ...
+
+[12]
 
 Pubblicata nel BU 1968, 255.
 
 Data dell’entrata in vigore 1° gennaio 1969.
 Approvazione federale: 10 dicembre 1968.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+97.
+[5]
+[6]
+[7]
 
 Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
-
-2)
-
+Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
+Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente modifica: BU 1984, 227.
+Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente abrogazione: BU 1972,
+Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente modifica: BU 1984, 227.
 Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
 
-3)
-Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente modiﬁca:
-BU 1984, 227.
-4)
-Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente
-abrogazione: BU 1972, 97.
-5)
-Art. abrogato dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente modiﬁca:
-BU 1984, 227.
-6)
-
+Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente abrogazione: BU 1984,
+227.
+[8]
 Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
 
-7)
-Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217; precedente
-abrogazione: BU 1984, 227.
-8)
-
-Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
-
-9)
+[9]
+[10]
+[11]
+[12]
 
 Lett. introdotta dalla L 18.9.2006; in vigore dal 14.11.2006 - BU 2006, 471.
-
-10)
-
 Lett. introdotta dalla L 18.9.2006; in vigore dal 14.11.2006 - BU 2006, 471.
-
-11)
-
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 40.
 Art. abrogati dalla L 10.11.1998; in vigore dal 1.7.2000 - BU 2000, 217.
