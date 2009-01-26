@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "705.100"
 title: "Legge edilizia cantonale"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110945/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/110963/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20680"
 format: "pdf"
 ---
+
+7.1.2.1: L edilizia cantonale - 13 marzo 1991
 
 7.1.2.1
 Legge
@@ -34,14 +36,15 @@ Condizioni per la concessione
 Art. 2
 materia di polizia delle costruzioni e di pianiﬁcazione del territorio, come pure alle altre prescrizioni legali del
 diritto pubblico applicabili nel quadro della procedura della licenza edilizia.
-2 1)
+2 [1]
 …
 3La licenza edilizia non pregiudica i diritti dei terzi.
 Autorità competenti
 1La licenza edilizia è concessa dal Municipio, previo avviso del Dipartimento del territorio (in
 Art. 3
 seguito Dipartimento) nei casi previsti dalla legge. L’avviso del Dipartimento riguarda il diritto di competenza
-cantonale; il regolamento d’applicazione specifica quale è questo diritto.2)
+[2]
+cantonale; il regolamento d’applicazione specifica quale è questo diritto.
 2I Comuni privi di un’adeguata organizzazione possono chiedere al Dipartimento di collaborare
 nell’applicazione del diritto di competenza comunale; le spese supplementari sono a carico del Comune
 secondo una tariffa fissata dal Consiglio di Stato.
@@ -76,14 +79,16 @@ chiunque abbia interesse può prendere conoscenza della domanda.
 2Le mutazioni dello stato dei luoghi conseguenti all’opera devono essere adeguatamente indicate sul
 terreno con picchetti e modine.
 3Della pubblicazione è dato avviso negli albi comunali e ai proprietari conﬁnanti; per le costruzioni fuori delle
-zone edificabili è pure dato avviso nel Foglio ufficiale.3)
+[3]
+zone edificabili è pure dato avviso nel Foglio ufficiale.
 4Gli atti vengono nel contempo trasmessi al Dipartimento; il regolamento ne precisa i particolari.
 5Entro 5 giorni dalla scadenza del termine di pubblicazione, le eventuali opposizioni vengono trasmesse al
 Dipartimento; il regolamento ne precisa i particolari.
 d) opposizioni;
 da) del Dipartimento
+[4]
 1
-Art. 74)
+Art. 7
 Il Dipartimento esamina la domanda di costruzione dal proﬁlo del diritto la cui applicazione
 compete all’autorità cantonale. Esso è tenuto ad esprimersi, con avviso motivato, entro 30 giorni dalla
 ricezione degli atti, rispettivamente delle eventuali opposizioni, e può formulare opposizione o chiedere che
@@ -105,7 +110,8 @@ db) di terze persone
 Art. 8
 opposizione alla concessione della licenza edilizia; sono pure legittimate a fare opposizione le
 organizzazioni costituite da almeno 10 anni cui compete, in base agli statuti, la salvaguardia dei beni tutelati
-dalla legge.5)
+[5]
+dalla legge.
 2L’opposizione è ricevibile solo se indica il motivo del contrasto col diritto applicabile nel quadro della
 licenza edilizia.
 e) esperimento di conciliazione
@@ -124,18 +130,22 @@ decisioni su opposizioni firmate da più persone sono notificate al primo firmat
 3La decisione deve indicare i mezzi e i termini di ricorso.
 Protezione della natura ed esame
 dell’impatto sull’ambiente
-Art. 10a6) Qualora sia dato diritto di ricorso ai sensi degli art. 12 cpv. 1 LPN o 55 LPAmb, i termini di
+[6]
+Art. 10a
+Qualora sia dato diritto di ricorso ai sensi degli art. 12 cpv. 1 LPN o 55 LPAmb, i termini di
 pubblicazione e di ricorso sono di 30 giorni; della pubblicazione è dato avviso sul Foglio ufficiale.
 2. Procedura di notifica;
 a) applicabilità
+
 1La procedura della notiﬁca è applicabile ai lavori di secondaria importanza, quali lavori di
 Art. 11
-
 rinnovamento e di trasformazione senza modiﬁcazione della destinazione, del volume e dell’aspetto
 generale degli ediﬁci ed impianti; quali rifacimento delle facciate, sostituzione dei tetti, costruzioni
-accessorie nelle zone edificabili, opere di cinta, sistemazioni di terreno, demolizione di fabbricati.7)
+[7]
+accessorie nelle zone edificabili, opere di cinta, sistemazioni di terreno, demolizione di fabbricati.
 2Eventuali contestazioni circa la procedura da osservare sono decise inappellabilmente dal Dipartimento,
 senza formalità particolari.
+
 b) pubblicazione
 1La notiﬁca viene immediatamente pubblicata dal Municipio presso la cancelleria comunale per il
 Art. 12
@@ -144,22 +154,27 @@ periodo di 15 giorni.
 3Il Municipio può prescindere dalla pubblicazione e dall’avviso ai vicini se è escluso il coinvolgimento di
 interessi pubblici e privati particolari.
 c) decisione
-1
-Art. 138)
+[8] 1
+Art. 13
 Il municipio decide sulla notifica entro 15 giorni dalla scadenza della pubblicazione.
 2
 È riservata facoltà di delega decisionale ai servizi dell’amministrazione comunale ai sensi della legge
 organica comunale, relativamente alle procedure in cui non vi sono opposizioni o contestazioni.
 Impianti pubblicitari
-Art. 13a9) La licenza di costruzione vale anche quale autorizzazione ai sensi della legge sugli impianti
-pubblicitari del 28 febbraio 200010), se le indicazioni richieste da detta legge sono presentate con la
+[9]
+Art. 13a
+La licenza di costruzione vale anche quale autorizzazione ai sensi della legge sugli impianti
+[10]
+pubblicitari del 28 febbraio 2000
+, se le indicazioni richieste da detta legge sono presentate con la
 domanda o la notifica.
 Durata della licenza
-1La licenza edilizia decade se i lavori non vengono iniziati entro due anni dalla sua crescita in
+[11] 1
 Art. 14
+La licenza edilizia decade se i lavori non vengono iniziati entro due anni dalla sua crescita in
 giudicato.
-2La licenza può essere rinnovata fin quando non è stato modificato il diritto applicabile. 11)
-3Il termine di validità è sospeso durante lo svolgimento di un processo civile. 12)
+2La licenza può essere rinnovata fin quando non è stato modificato il diritto applicabile.
+3Il termine di validità è sospeso durante lo svolgimento di un processo civile.
 Licenza preliminare
 1Una licenza preliminare può essere chiesta se è necessario chiarire questioni generali, come
 Art. 15
@@ -188,16 +203,16 @@ l’istante ha ottenuto il permesso inducendo l’autorità in errore o se inter
 quest’ultima evenienza è dovuta un’indennità se il provvedimento equivale a espropriazione (espropriazione
 materiale).
 Tasse
-1Per l’esame delle domande di costruzione è dovuta una tassa dell’uno per mille della spesa
+1
+
+[12] 1
 Art. 19
-prevista, al massimo fr. 5000.-- e al minimo fr. 50.--.13)
+Per l’esame delle domande di costruzione è dovuta una tassa del due per mille della spesa
+prevista, al massimo fr. 10’000.-- e al minimo fr. 100.--. Il Municipio preleva tale tassa e ne riversa la metà al
+Dipartimento.
 2
-
-2
-
-Sono inoltre a carico dell’istante le spese di pubblicazione e per eventuali perizie e accertamenti
-straordinari.14)
-3Le tasse spettano al Comune.
+Le spese per l’esecuzione di perizie, misurazioni, pubblicazioni e altre prestazioni di questo genere sono
+poste a carico dell’istante a cura dell’autorità che le ha anticipate.
 Salvaguardia della pianificazione.
 Art. 20
 Per le misure di salvaguardia della pianiﬁcazione valgono gli articoli 57 e seguenti della Legge
@@ -234,7 +249,8 @@ stradale, e di almeno sette metri dall’asse delle altre strade pubbliche o ape
 2La distanza non potrà in ogni caso essere inferiore a quattro metri dal ciglio della strada.
 3Possono essere concesse deroghe solo in casi eccezionali.
 4La deroga alle distanze dalle strade cantonali è concessa dal Dipartimento nell’ambito dell’avviso
-cantonale; quella dalle altre strade pubbliche o aperte al pubblico, dal Municipio.15)
+[13]
+cantonale; quella dalle altre strade pubbliche o aperte al pubblico, dal Municipio.
 Costruzioni in confine con
 le strade pubbliche
 1Le ﬁnestre e ogni altra apertura in conﬁne della strada pubblica non possono essere munite di
@@ -252,9 +268,9 @@ privata sufficienti aree di svago, soleggiate e discoste dal traffico, da destin
 2Ove sia possibile, devono essere create aree di svago che servono contemporaneamente a più stabili di
 abitazione.
 3Se la creazione di aree di svago private è oggettivamente impossibile, i proprietari sono tenuti a
+
 corrispondere al Comune un adeguato tributo da destinare alla formazione di aree di svago pubbliche.
 4Il regolamento stabilirà le direttive circa l’applicazione di queste norme.
-
 Edifici di convivenza collettiva
 1Gli ediﬁci destinati alla convivenza collettiva di molte persone (collegi, convitti, ospizi, asili,
 Art. 28
@@ -266,11 +282,12 @@ Locali pubblici
 Art. 29
 Per gli esercizi pubblici, i teatri, le palestre, le sale di riunione, i lavatoi, ecc., il Consiglio di Stato
 emanerà in via di regolamento speciale, le norme particolari.
-Misure a favore dei disabili 16)
-1
-Art. 3017)
-L’accesso a ediﬁci e impianti destinati al pubblico di proprietà di Cantoni, Comuni e di altri Enti
-preposti a compiti cantonali o comunali deve essere garantito ai disabili per quanto ragionevolmente
+[14]
+Misure a favore dei disabili
+[15] 1
+Art. 30
+L’accesso a ediﬁci e impianti destinati al pubblico di proprietà di Cantoni, Comuni e di altri
+Enti preposti a compiti cantonali o comunali deve essere garantito ai disabili per quanto ragionevolmente
 esigibile dal profilo economico.
 2
 Nella costruzione, come pure negli ampliamenti o trasformazioni di una certa importanza, di ediﬁci e
@@ -315,13 +332,12 @@ Art. 36
 Rimangono riservate le leggi speciali.
 CAPITOLO III
 Definizione indici, distanze e altezze
+
 Indici di sfruttamento e di occupazione
 1L’indice di sfruttamento (I.s.) è il rapporto tra la superﬁcie utile lorda degli ediﬁci e la superﬁcie
 Art. 37
 edificabile del fondo.
-
 2L’indice di occupazione (I.o.) è il rapporto espresso in per cento tra la superﬁcie ediﬁcata e la superﬁcie
-
 edificabile del fondo.
 Superficie utile lorda
 1Quale superﬁcie utile lorda si considera la somma della superﬁcie dei piani sopra e sotto terra
@@ -339,7 +355,9 @@ Superficie edificabile
 oggetto dell’istanza di costruzione. Non vengono considerate: le superﬁci viarie aperte al pubblico transito,
 le strade carrozzabili e pedonali deﬁnite dal piano regolatore, le zone non ediﬁcabili destinate a scopi
 pubblici e previste come tali dal piano regolatore, come pure le superfici forestali ed i corsi d’acqua.
-§18)Le superﬁci non ediﬁcabili destinate a scopi pubblici e come tali vincolate in una pianiﬁcazione
+[16]
+§
+Le superﬁci non ediﬁcabili destinate a scopi pubblici e come tali vincolate in una pianiﬁcazione
 comunale o cantonale possono essere considerate - totalmente o in parte - nel computo della superﬁcie
 edificabile quando si riscontrano cumulativamente le seguenti condizioni:
 a)
@@ -347,7 +365,9 @@ non si oppongono interessi prevalenti dell’ente pubblico, in particolare la re
 pubblici non è resa più difficoltosa;
 b) la quantità edificatoria realizzabile sul fondo è incrementata nella misura massima del 15%;
 c) la superficie vincolata che si conteggia come edificabile è ceduta gratuitamente all’ente pubblico.
-§§19)Per analogia la norma di cui al cpv. 2§ può essere applicata ad altri parametri pianiﬁcatori come
+[17]
+§§
+Per analogia la norma di cui al cpv. 2§ può essere applicata ad altri parametri pianiﬁcatori come
 l’indice di occupazione e l’indice di edificabilità.
 Superficie edificata
 3La superﬁcie ediﬁcata è la proiezione orizzontale sulla superﬁcie del fondo di tutti gli ingombri degli ediﬁci
@@ -355,14 +375,18 @@ principali ed accessori. Nel computo della superﬁcie ediﬁcata sono esclusi i
 pensiline d’ingresso, in quanto non siano chiuse su uno o più lati, le autorimesse interrate, sporgenti dal
 terreno naturale, al massimo su un lato, e aventi una copertura praticabile, ricoperta di vegetazione.
 Trasferimento di quantità edificatorie
-Art. 38a20) 1Quantità ediﬁcatorie appartenenti ad un fondo possono essere trasferite su fondi vicini
+[18]
+1Quantità ediﬁcatorie appartenenti ad un fondo possono essere trasferite su fondi vicini
+Art. 38a
 appartenenti alla stessa zona di utilizzazione del Piano regolatore e connessi funzionalmente se non risulta
 intralciata la pianiﬁcazione e, in particolare, se non sono compromessi l’uso razionale del territorio e
 un’edificazione armoniosa.
 2I Piani regolatori possono stabilire ulteriori specificazioni e limitazioni.
 Registro comunale per il
 controllo delle quantità edificatorie
-Art. 38b21) 1I Comuni esercitano il controllo delle quantità edificatorie attraverso un Registro ufficiale.
+[19] 1
+Art. 38b
+I Comuni esercitano il controllo delle quantità edificatorie attraverso un Registro ufficiale.
 2Devono essere riportati - con tutti gli estremi necessari per una chiara determinazione anche temporale:
 a) i trasferimenti di quantità edificatorie e delle rispettive destinazioni;
 b) le superfici computabili nella superficie edificabile ai sensi dell’art. 38 cpv. 2;
@@ -376,12 +400,12 @@ Distanza dal confine
 Art. 39
 2La distanza minima di un ediﬁcio dal conﬁne del fondo è stabilita in funzione dell’ingombro, ossia
 dell’altezza e della lunghezza dell’edificio stesso.
+
 Distanza tra edifici
 3La distanza tra due edifici su fondi contigui è la somma delle rispettive distanze dallo stesso confine.
 Altezza degli edifici
 1L’altezza di un ediﬁcio è misurata dal terreno sistemato al punto più alto del ﬁlo superiore del
 Art. 40
-
 cornicione di gronda o del parapetto.
 2Per ediﬁci contigui l’altezza è misurata per ogni singolo ediﬁcio; analogamente si procede per costruzioni in
 pendio, articolate sulla verticale, a condizione che si veriﬁchi tra i corpi situati a quote diverse una rientranza
@@ -393,22 +417,31 @@ non superiore a m 1.50 dal terreno naturale.
 2Verso gli ediﬁci, la lunghezza del terrapieno, misurata dal ciglio dello stesso, dovrà essere di almeno 3
 metri.
 CAPITOLO IV
-Polizia del fuoco22)
+[20]
+Polizia del fuoco
 Polizia del fuoco:
 scopo e competenza
-Art 41a23) 1Le norme sulla Polizia del fuoco hanno per scopo la prevenzione degli incendi nell'ambito
+[21] 1
+Art 41a
+Le norme sulla Polizia del fuoco hanno per scopo la prevenzione degli incendi nell'ambito
 edilizio.
 2La loro applicazione è esercitata dal comune con il concorso del Cantone.
 Vigilanza:
 a) Consiglio di Stato
-Art 41b24) Il Consiglio di Stato esercita la vigilanza sugli organi cantonali, comunali e privati preposti
+[22]
+Art 41b
+Il Consiglio di Stato esercita la vigilanza sugli organi cantonali, comunali e privati preposti
 all'applicazione della presente legge.
 b) Municipi
-Art 41c25) Il Municipio vigila sull'esecuzione delle norme sulla Polizia del fuoco e attua i provvedimenti che
-la legge affida all'autorità comunale.
+[23]
+Art 41c
+Il Municipio vigila sull'esecuzione delle norme sulla Polizia del fuoco e attua i provvedimenti
+che la legge affida all'autorità comunale.
 Norme edilizie
-Art 41d26) 1Per la prevenzione e la sicurezza contro gli incendi, nelle costruzioni devono essere applicate
-le norme tecniche fissate dal Consiglio di Stato.
+[24]
+1Per la prevenzione e la sicurezza contro gli incendi, nelle costruzioni devono essere
+Art 41d
+applicate le norme tecniche fissate dal Consiglio di Stato.
 2A tale scopo il Consiglio di Stato emana norme proprie o dichiara applicabili le norme ﬁssate da Autorità
 federali o da Associazioni professionali.
 3I progetti per la costruzione, la ricostruzione e la riattazione di ediﬁci di uso collettivo, quali istituti di cura,
@@ -420,24 +453,35 @@ da un tecnico riconosciuto nel campo specifico della polizia del fuoco.
 4Il progettista è tenuto a presentare al Municipio un certiﬁcato di collaudo prima dell'uso del nuovo ediﬁcio o
 impianto.
 Responsabilità
-Art 41e27) Il progettista è responsabile personalmente, così come la direzione dei lavori, il committente e il
-proprietario del fondo, per quanto riguarda l'applicazione delle prescrizioni edilizie di polizia del fuoco.
+[25]
+Art 41e
+Il progettista è responsabile personalmente, così come la direzione dei lavori, il committente e
+il proprietario del fondo, per quanto riguarda l'applicazione delle prescrizioni edilizie di polizia del fuoco.
 Manutenzione:
 a) edifici e impianti
-Art 41f28) 1Gli edifici e gli impianti devono essere mantenuti in modo da evitare pericoli di incendio.
-2I dispositivi e gli attrezzi per la prevenzione contro gli incendi devono essere costantemente mantenuti in
+[26] 1
+Art. 41f
+Gli edifici e gli impianti devono essere mantenuti in modo da evitare pericoli di incendio.
+2
+I dispositivi e gli attrezzi per la prevenzione contro gli incendi devono essere costantemente mantenuti in
 perfetta efficienza.
 3
-Il Consiglio di Stato emana le prescrizioni per garantire i necessari controlli e ne fissa le tasse. 29)
+Il Consiglio di Stato emana le prescrizioni per garantire i necessari controlli e ne ﬁssa le tasse; può
+
+subordinare ad autorizzazione l’attività di pulizia degli impianti calorici a combustione.
+4
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 b) edifici e impianti esistenti
-Art 41g30) 1Gli ediﬁci e gli impianti esistenti prima dell'entrata in vigore della modiﬁca di legge sono
+[27] 1
+Art 41g
+Gli ediﬁci e gli impianti esistenti prima dell'entrata in vigore della modiﬁca di legge sono
 soggetti al diritto precedente.
 2In caso di riattazione, di trasformazione o di ricostruzioni ed ampliamenti, gli ediﬁci e impianti esistenti
 devono essere adeguati alle nuove disposizioni.
 3Il Municipio può eccezionalmente concedere l'esenzione, quando si tratta di interventi di modesta entità
-
 che non incidono sulla sicurezza dell'edificio o dell'impianto.
-CAPITOLO V31)
+[28]
+CAPITOLO V
 Opere abusive e contravvenzioni
 Opere abusive;
 a) sospensione dei lavori
@@ -488,15 +532,16 @@ massimi.
 giuridiche sono solidalmente responsabili del pagamento delle multe inﬂitte a organi o incaricati che hanno
 commesso l’infrazione nell’esercizio delle loro mansioni.
 5La procedura è regolata dagli art. 147 e 148 Legge organica comunale, riservata la legittimazione del
+
 Comune a ricorrere contro le decisioni del Consiglio di Stato.
 6L’azione si prescrive nel termine di 5 anni dal compimento dell’atto illecito.
 Disobbedienza a decisioni dell’autorità
 Art. 47
 La disobbedienza a decisioni dell’autorità è punita dal giudice penale come all’art. 292 Codice
 penale svizzero.
-CAPITOLO VI32)
+[29]
+CAPITOLO VI
 Applicazione della legge e disposizioni varie
-
 Competenze
 1L’applicazione della legge, dei regolamenti edilizi e dei piani regolatori è compito del Municipio.
 Art. 48
@@ -514,7 +559,8 @@ Municipio.
 2Prima dell’occupazione del nuovo ediﬁcio e della concessione dell’eventuale permesso di abitabilità, deve
 essere chiesta la veriﬁca sul posto per confrontare la costruzione con il progetto approvato; il controllo si
 estende alle superﬁci, altezze, aspetto, materiali, colori, posteggi, ecc., e per gli ediﬁci previsti dall’art. 30
-alle istallazioni a favore degli invalidi motulesi.33)
+[30]
+alle istallazioni a favore degli invalidi motulesi.
 Procedura di ricorso
 Art. 50
 La procedura di ricorso è regolata dalla legge di procedura per le cause amministrative in quanto
@@ -538,147 +584,79 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 54
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne determina l’entrata in vigore. 34)
-Art. 5535)
+2Il Consiglio di Stato ne determina l’entrata in vigore. [31]
+[32]
+Art. 55
 Le condizioni ﬁssate dall’art. 30 cpv. 1 dovranno essere adempiute al più tardi 7 anni dopo
 l’entrata in vigore della norma.
+
 Pubblicata nel BU 1993, 1.
-Note:
-1)
+
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
 
 Cpv. abrogato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
-
-2)
-
 Cpv. modificato dalla L 16.2.1993; in vigore dal 3.5.1993 - BU 1993, 187.
-
-3)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-4)
-Art. modiﬁcato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434; precedente modiﬁca:
-BU 1993, 187.
-5)
-
+Art. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434; precedente modifica: BU 1993, 187.
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-6)
-
 Art. introdotto dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
-
-7)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-8)
-
 Art. modificato dalla L 7.5.2008; in vigore dal 01.01.2009 - BU 2008, 639.
-
-9)
-
 Art. introdotto dalla L 28.2.2000; in vigore dal 1.10.2001 - BU 2001, 170.
-
-10)
-
 Ora L sugli impianti pubblicitari del 26 febbraio 2007.
+Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
 
-11)
-
+Art. modiﬁcato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 78; precedenti modiﬁche: BU 1995, 158;
+BU 2006, 434.
+[13]
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-12)
-
-Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-13)
-
-Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-14)
-
-Cpv. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
-
-15)
-
-Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-16)
-
+[14]
 Nota marginale modificata dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
-
-17)
-
+[15]
 Art. modificato dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
-
-18)
-
+[16]
 Paragrafo introdotto dalla L 30.11.1992; in vigore dal 1.1.1993.
-
-19)
-
+[17]
 Paragrafo introdotto dalla L 30.11.1992; in vigore dal 1.1.1993.
-
-20)
-
+[18]
 Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-21)
-
+[19]
 Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 158.
-
-22)
-
+[20]
 Titolo modificato dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-23)
-
+[21]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-24)
-
+[22]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-25)
-
+[23]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-26)
-
+[24]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-27)
-
+[25]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-28)
-
+[26]
+Art. modiﬁcato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33; precedenti modiﬁche: BU 1996, 375;
+BU 2006, 434.
+[27]
 Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-29)
-
-Cpv. introdotto dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 434.
-
-30)
-
-Art. introdotti dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-31)
-
+[28]
 Numero del capitolo modificato dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-32)
-
+[29]
 Numero del capitolo modificato dalla L 5.2.1996; in vigore dal 1.1.1997 - BU 1996, 375.
-
-33)
-
+[30]
 Cpv. modificato dalla L 8.10.1998; in vigore dal 1.3.1999 - BU 1998, 423.
-
-34)
-
+[31]
 Entrata in vigore: 1° gennaio 1993 - BU 1993, 1.
-
-35)
-
+[32]
 Art. introdotto dalla L 8.11.2004; in vigore dal 1.2.2005 - BU 2005, 16.
