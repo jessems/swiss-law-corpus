@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "412.100"
 title: "Legge sulla scuola media"
 lang: "it"
-version: "2005-12-17"
-source: "https://www.lexfind.ch/tolv/102633/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/102649/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19867"
 format: "pdf"
 ---
+
+5.1.6.1: L sulla scuola media - 21 ottobre 1974
 
 5.1.6.1
 Legge
@@ -35,13 +37,16 @@ c) le scuole di avviamento artigianale, agricolo e commerciale;
 d) le scuole di economia domestica;
 e) i corsi preparatori alle scuole medie superiori e alle scuole professionali.
 Gratuità dell’insegnamento
+[1]
 1
 Art. 3
-Nella scuola media pubblica l’insegnamento e il materiale scolastico sono gratuiti. 1)
+Nella scuola media pubblica l’insegnamento e il materiale scolastico sono gratuiti.
 2I trasporti organizzati secondo il Regolamento sono a carico del Cantone, riservata la possibilità di
-chiedere una partecipazione alle spese alle famiglie degli allievi.2)
+[2]
+chiedere una partecipazione alle spese alle famiglie degli allievi.
 3Tutti i comuni, in base al numero di allievi che frequentano la scuola media, partecipano alle spese nella
-misura di 1/3.3)
+[3]
+misura di 1/3.
 Età degli allievi
 1La scuola media è destinata ai ragazzi dagli undici ai quindici anni.
 Art. 4
@@ -55,20 +60,22 @@ a) in un ciclo di osservazione, per le prime due classi;
 b) in un ciclo di orientamento, per le due classi successive.
 2. Cicli
 a) d’osservazione
-Art. 6
+Art.
+6
 Il ciclo di osservazione si propone di scoprire e sviluppare, ad opera dei docenti e degli
 orientatori, le qualità di ogni allievo e di favorire l’orientamento scolastico.
 b) d’orientamento
-1Il ciclo d’orientamento si propone di dare agli allievi la possibilità di valutare le loro capacità e di
-Art. 74)
-definire i loro interessi scolastici e professionali.
+[4]
+1Il ciclo d’orientamento si propone di dare agli allievi la possibilità di valutare le loro capacità e
+Art. 7
+di definire i loro interessi scolastici e professionali.
 2A tal fine l’insegnamento comprende:
 a) una parte comune a tutti gli allievi, composta di materie obbligatorie;
 b)
 una parte diﬀerenziata, composta di corsi a due livelli in alcune materie obbligatorie, di opzioni
+
 d’approfondimento e di opzioni d’orientamento.
 La parte diﬀerenziata può occupare al massimo metà del tempo scolastico; le opzioni e i livelli ivi compresi
-
 sono soggetti a scelte individuali tra loro indipendenti.
 3Durante il ciclo d’orientamento è possibile modificare le scelte iniziali.
 4Ogni allievo riceve l’aiuto necessario per una conveniente scelta scolastica e professionale.
@@ -77,42 +84,49 @@ Art. 8
 I programmi e i metodi di insegnamento della scuola media devono mirare particolarmente:
 a)
 a conferire all’allievo un insieme di conoscenze e competenze che gli permettano di aﬀrontare con
-sicurezza la formazione scolastica e professionale successiva.5)
+[5]
+sicurezza la formazione scolastica e professionale successiva.
 b) a educare l’allievo a partecipare con spirito d’iniziativa e responsabilità all’evoluzione della società;
 c) a far conoscere i valori della nostra tradizione culturale e a favorire la comprensione e il rispetto delle
 altre culture;
 d) a stimolare nell’allievo l’interesse per la cultura e il lavoro, l’impegno intellettuale e lo spirito critico;
 e) a sviluppare le capacità di ciascuno nel rispetto delle differenze individuali;
 f) a favorire lo sviluppo dell’autonomia morale di ogni allievo.
-4. Sperimentazione a) programmi e metodi
-Art. 9
+4. Sperimentazione
+a) programmi e metodi
+Art.
+9
 La sperimentazione di programmi e metodi è incoraggiata per permettere alla scuola di
 aggiornarsi e di rinnovarsi continuamente.
 Essa deve essere impostata con criteri scientifici, coordinata e vigilata dalle Autorità competenti.
 Art. 10
 
-...6)
+...
+
+[6]
 
 Servizio di sostegno pedagogico
+[7]
 1Allo scopo di assicurare, integrando l’attività educativa del docente titolare, un adeguato aiuto
-Art. 117)
+Art. 11
 agli allievi con gravi diﬃcoltà di apprendimento o di adattamento scolastico è istituito il Servizio di sostegno
 pedagogico della scuola media.
 Struttura del Servizio
 2Esso è costituito, secondo un piano cantonale di competenza del Consiglio di Stato, da:
-a) docenti di sostegno, operanti negli istituti scolastici; 8)
+[8]
+a) docenti di sostegno, operanti negli istituti scolastici;
 b)
 psicopedagogisti, operanti regionalmente, responsabili dell’attività diagnostica e del coordinamento
 dell’attività dei docenti di sostegno pedagogico.
 Formazione degli psicopedagogisti
-3...9)
+3...[9]
 Alla funzione di psicopedagogista sono nominati candidati in possesso di un titolo universitario completo
 nelle scienze dell’educazione.
 Corso pratico
 4Per gli allievi di 13 e più anni con gravi diﬃcoltà di apprendimento il Dipartimento può istituire, su proposta
 del Servizio di sostegno pedagogico e delle direzioni scolastiche, un corso pratico a parziale sostituzione
 del programma scolastico, inteso a favorirne l’orientamento e un futuro inserimento professionale.
-5...10)
+5...[10]
 Passaggio dalla scuola elementare alla scuola media
 Art. 12
 Ogni allievo licenziato dalla scuola elementare passa al ciclo di osservazione della scuola media.
@@ -128,17 +142,20 @@ La ripetizione di classi è ammessa, quando sussistono fondati motivi per ritene
 valida. Essa è decisa dal Consiglio di classe, presieduto dal direttore della scuola, previo colloquio con la
 famiglia e l’allievo.
 2Gli allievi che incontrano difficoltà scolastiche fruiscono degli interventi compensativi previsti dall’art. 11.
+
 b) da un ciclo all’altro
-Art. 1511)
+[11]
+Art. 15
 L’allievo promosso dal ciclo d’osservazione è iscritto nel ciclo d’orientamento; le scelte
 concernenti la parte diﬀerenziata dall’insegnamento spettano all’allievo e ai genitori, sentito il parere del
 Consiglio di classe, salvo i casi previsti dal regolamento di applicazione.
-
 c) prove orientative
 Art. 16
 Alla fine di ogni ciclo sono organizzate prove orientative cantonali.
 Licenza
-Art. 1712) 1L’allievo promosso alla fine della quarta classe ottiene la licenza dalla scuola media.
+[12] 1
+Art. 17
+L’allievo promosso alla fine della quarta classe ottiene la licenza dalla scuola media.
 2La licenza dalla scuola media consente l’iscrizione alle scuole professionali, riservate le prescrizioni
 relative alle singole scuole.
 3L’iscrizione alle scuole medie superiori senza esami d’ammissione è vincolata alla frequenza di determinati
@@ -166,16 +183,23 @@ f) la mensa e i locali di soggiorno se la sede è frequentata da allievi che non
 a mezzogiorno.
 Art. 20
 
-...13)
+...
+
+[13]
 
 Composizione delle classi
 Art. 21
 Le classi della scuola media salvo casi di forza maggiore non devono avere più di 25 allievi.
 Art. 22
+
+...
+
 Art. 23
 
-...14)
-...15)
+...
+
+[14]
+[15]
 
 Commissione scolastica
 1I Comuni di un comprensorio istituiscono una Commissione scolastica che collabora con la
@@ -192,6 +216,7 @@ Pubblica utilità
 Art. 25
 L’acquisizione delle aree destinate alla costruzione delle sedi della scuola media è considerata di
 pubblica utilità, secondo la vigente legge cantonale di espropriazione.
+
 Centrale del materiale
 Art. 26
 Il Consiglio di Stato istituisce una centrale per il materiale scolastico.
@@ -199,12 +224,11 @@ Attuazione della scuola media
 Art. 27
 Il Consiglio di Stato stabilisce un piano per l’attuazione graduale della scuola media, che dovrà
 essere realizzato entro 10 anni dall’entrata in vigore della presente legge.
-
 Insegnamento privato
-1...16)
+1...[16]
 Art. 28
 2Le scuole medie private devono avere almeno un ciclo completo di studio.
-3...17)
+3...[17]
 Disposizioni abrogate
 Art. 29
 Sono abrogate con l’attuazione della presente legge, le disposizioni della legge della scuola
@@ -222,9 +246,10 @@ Per la cessione o l’assunzione di aule o di ediﬁci scolastici da parte del C
 Stato è autorizzato a stipulare convenzioni particolari con i Comuni e i Consorzi interessati.
 b) scuole medie superiori e scuole professionali
 1La licenza di scuola media abilita a frequentare i corsi corrispondenti al decimo anno
-Art. 32
+Art.
+32
 dell’ordinamento scolastico previsto dalla legge della scuola.
-2 18)
+2 [18]
 …
 c) docenti
 1I docenti delle scuole maggiori, delle scuole di avviamento e di economia domestica e dei
@@ -233,96 +258,72 @@ ginnasi, in carica prima della completa attuazione della presente legge, sono ab
 necessità e dopo la frequenza di appositi corsi di aggiornamento, quali docenti della scuola media.
 2Le funzioni di ispettore delle scuole medie obbligatorie, di direttore e di esperto dei ginnasi sono mantenute
 fino all’estinzione totale delle rispettive scuole.
+Rimedi di diritto
+a) in generale
+[19]
 Art. 34
+Per i rimedi di diritto si applicano per analogia le disposizioni della legge del 1° febbraio 1990
+sulla scuola.
+b) in materia di licenza di scuola media per privatisti
+[20]
 Art. 35
-
-...19)
-...20)
-
+Contro le decisioni della commissione d’esame per l’ottenimento della licenza di scuola media
+per privatisti è dato ricorso al Dipartimento, le cui decisioni sono impugnabili davanti al Tribunale cantonale
+amministrativo.
 Pubblicazione ed entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 36
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore 21).
+2Il Consiglio di Stato ne fissa l’entrata in vigore. [21]
 
 Pubblicata nel BU 1976, 95.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
 
 Cpv. modificato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 452.
-
-2)
-
 Cpv. modificato dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 402.
-
-3)
-
 Cpv. introdotto dalla L 24.6.1997; in vigore dal 1.7.1997 - BU 1997, 402.
 
-4)
-Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già
-hanno applicato il sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
-5)
-
+Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già hanno applicato il
+sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
+[5]
 Lett. modificata dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 452.
-
-6)
-Art. abrogato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già hanno
-applicato il sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
-7)
-
+[6]
+Art. abrogato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già hanno applicato il
+sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
+[7]
 Art. modificato dalla L 27.11.1984; in vigore dall’anno scolastico 1984/85 - BU 1985, 5.
-
-8)
-
+[8]
 Lett. modificata dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 452.
-
-9)
-
+[9]
 Frase abrogata dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-10)
-
+[10]
 Cpv. abrogato dalla L 4.10.1993; in vigore dal 19.11.1993 - BU 1993, 397.
-
-11)
-Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già
-hanno applicato il sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
-12)
-Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già
-hanno applicato il sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
-13)
-
+[11]
+Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già hanno applicato il
+sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
+[12]
+Art. modiﬁcato dalla L 18.3.1986; in vigore dall’anno scolastico 1987/88, per le SM che già hanno applicato il
+sistema di cui al nuovo art. 7 dall’anno scolastico 1986/87 - BU 1986, 101.
+[13]
 Art. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-14)
-
+[14]
 Art. abrogato in conformità - BU 1991, 307.
-
-15)
-
+[15]
 Art. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-16)
-
+[16]
 Cpv. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-17)
-
+[17]
 Cpv. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-18)
-
+[18]
 Cpv. abrogato dalla L 20.9.2004; in vigore dal 17.12.2004 - BU 2004, 452.
-
-19)
-Art. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287; precedente modiﬁca: BU
-1981, 151.
-20)
-
-Art. abrogato dalla L 1.2.1990; in vigore dal 2.9.1991 - BU 1991, 287.
-
-21)
-
+[19]
+Art. reintrodotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 27; precedente modiﬁca: BU 1981,
+151; BU 1991, 287.
+[20]
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 27; precedente modifica: BU 1991, 287.
+[21]
 Entrata in vigore: 1° luglio 1976 - BU 1976, 95.
