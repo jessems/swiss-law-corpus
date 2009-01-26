@@ -3,15 +3,20 @@ jurisdiction: "TI"
 number: "725.100"
 title: "Legge sulle strade"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116457/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/116475/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21252"
 format: "pdf"
 ---
 
+7.2.1.2: L sulle strade - 23 marzo 1983
+
 7.2.1.2
 Legge
-sulle strade1)
+sulle strade
+
+[1]
+
 (del 23 marzo 1983)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -177,7 +182,8 @@ Dipartimento, è vietata la costruzione e la trasformazione di ediﬁci e impian
 sono considerati trasformazione giusta la presente norma.
 Finanziamento
 a) principio
-Art. 122)
+[2]
+Art. 12
 Il Cantone provvede al ﬁnanziamento della costruzione e della sistemazione delle strade
 cantonali con mezzi propri, contributi singoli e globali della Confederazione, contributi dei Comuni e
 contributi di miglioria.
@@ -234,10 +240,11 @@ a) esame preliminare
 1
 Art. 17
 Il Dipartimento presenta al Consiglio di Stato il progetto stradale, accompagnato da:
-a) una relazione sull’opera;
 
+a)
 b)
 
+una relazione sull’opera;
 un piano dal quale risultino la situazione dei fondi toccati dall’espropriazione e l’eventuale rettiﬁca dei
 confini;
 c) una tabella d’espropriazione nella quale siano indicati i singoli fondi interessati e per ciascuno di essi i
@@ -314,10 +321,12 @@ progetto.
 1
 Art. 24
 La procedura semplificata di approvazione del progetto stradale è applicata a:
-a)
-progetti di costruzioni e impianti limitati localmente e che concernono pochi interessati chiaramente
 
+a)
+
+progetti di costruzioni e impianti limitati localmente e che concernono pochi interessati chiaramente
 individuabili;
+b)
 costruzioni e impianti la cui modiﬁca non altera in maniera sostanziale l’aspetto esterno, non lede
 interessi degni di protezione di terzi e ha soltanto ripercussioni insigniﬁcanti sulla pianiﬁcazione del
 territorio e sull’ambiente;
@@ -336,8 +345,6 @@ Ai Comuni e agli interessati è data facoltà di opposizione entro 30 giorni.
 Per il rimanente si applicano le disposizioni della procedura ordinaria.
 5
 In caso di dubbio è eseguita la procedura ordinaria.
-b)
-
 3. Ricorso
 Art. 25
 La decisione di approvazione del progetto stradale e le altre decisioni del Consiglio di Stato
@@ -391,11 +398,9 @@ spesa, della capacità finanziaria e di ogni altra possibilità di finanziamento
 4
 L’ammontare del credito disponibile per tali sussidi è stabilito dal Gran Consiglio in sede di preventivo.
 B. Strade comunali
+
 Progetto stradale comunale
 1
-
-1
-
 Art. 30
 Approvati i crediti necessari ed i relativi piani di ﬁnanziamento, il Municipio dà avvio alla
 procedura d’approvazione del progetto stradale comunale.
@@ -428,18 +433,25 @@ Non sono ammesse opposizioni su oggetti già decisi con l’approvazione dei pia
 in particolare sul principio dell’espropriazione.
 2
 Al Dipartimento è riconosciuta la facoltà di formulare opposizione. Si applica per analogia l’art. 7 LE.
+3
+Per l’esame del progetto stradale comunale il Dipartimento preleva una tassa a carico del Comune da un
+[3]
+minimo di fr. 100.-- ad un massimo di fr. 1’000.--.
 d) approvazione del progetto
 stra dale comunale
 Art. 34
 Il Municipio approva il progetto stradale comunale e decide simultaneamente sulle opposizioni al
 diritto d’espropriazione e sulle domande di modificazione dei piani.
 e) ricorso
+[4]
 1
 Art. 35
-La decisione di approvazione del progetto stradale comunale e le altre decisioni del Municipio
-possono essere impugnate nel termine di 30 giorni dinanzi al Tribunale cantonale amministrativo, che
-decide con piena cognizione.
+Contro la decisione di approvazione del progetto stradale comunale e le altre decisioni del
+Municipio è dato ricorso al Consiglio di Stato entro il termine di trenta giorni.
 2
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo entro il
+termine di trenta giorni.
+3
 Il Dipartimento ha facoltà di ricorso.
 Migliorie
 1
@@ -467,13 +479,13 @@ La manutenzione delle strade pubbliche o aperte al pubblico incombe al proprieta
 disposizione o patto contrario.
 2
 Se un trasporto provoca un’usura anormale della strada, il proprietario può chiedere a chi l’organizza o lo
+
 esegue la copertura delle spese di riparazione. Egli può pure chiedere, se del caso, la copertura delle
 spese di pulizia.
 3
 I Comuni possono, in via eccezionale, obbligare i privati a contribuire alla manutenzione di strade e sentieri
 comunali che non adempiono a scopi d’interesse generale; questi oneri possono in particolare essere
 stabiliti dai piani regolatori.
-
 c) Oneri speciali dei Comuni
 1
 Art. 39
@@ -543,6 +555,7 @@ b) Per altri bisogni
 1
 Art. 45
 L’uso delle strade pubbliche per bisogni diversi da quelli della circolazione è consentito, previo
+
 ottenimento di un permesso speciale, se è conforme alla destinazione della strada e non vi ostano motivi di
 polizia.
 2
@@ -551,9 +564,6 @@ l’ampliamento o la modiﬁcazione, anche soltanto dell’uso, degli accessi ai
 diramazioni stradali; l’immissione di acque nelle canalizzazioni della strada; l’attraversamento con condotte
 aeree o sotterranee; l’occupazione con costruzioni, ecc.
 3
-
-3
-
 Il permesso è subordinato all’obbligo dell’avente diritto di provvedere alle necessarie misure di sicurezza,
 di riparare i danni causati alla strada, di rifondere le spese fatte nel suo interesse e a ogni altra condizione
 confacente al caso particolare.
@@ -624,6 +634,9 @@ Le opere di cinta non devono creare pregiudizio alla sicurezza degli utenti dell
 vietate le cinte che possono facilmente ferire, come i fili spinosi, i ferri acuminati, ecc.
 Piantagioni
 1
+
+1
+
 Art. 52
 Le piantagioni eseguite sulle strade e piazze pubbliche non devono procurare immissioni
 eccessive ai fondi adiacenti.
@@ -633,7 +646,6 @@ eccessive sull’area pubblica.
 3
 Si possono tagliare i rami sporgenti e le radici penetranti quando danneggiano la strada o il fondo privato
 se il proprietario, dopo reclamo, non vi provvede entro un termine conveniente.
-
 Centri commerciali
 1
 Art. 53
@@ -681,7 +693,8 @@ Nell’ambito del progetto stradale non sono ammesse opposizioni al principio de
 oggetti già decisi con l’approvazione di piani generali pubblicati dopo la modiﬁca legislativa in vigore dal 15
 marzo 1995.
 Progetti definitivi pubblicati
-Art. 573)
+[5]
+Art. 57
 I progetti deﬁnitivi pubblicati prima dell’entrata in vigore della modiﬁca legislativa del 12 aprile
 2006 sono retti dal diritto anteriore.
 Entrata in vigore
@@ -689,25 +702,26 @@ Entrata in vigore
 Art. 58
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
+[6]
 2
-Il Consiglio di Stato ne fissa l’entrata in vigore. 4)
+Il Consiglio di Stato ne fissa l’entrata in vigore.
 
 Pubblicato nel BU 1983, 133.
 
-Note:
-1)
-Legge modiﬁcata e riordinata dalla L 12.4.2006; in vigore dal 1.1.2007 - BU 2006, 436. Vedi
-inoltre il messaggio 11 febbraio 2003 n. 5361 e il rapporto 25 agosto 2005 n. 5361. Precedenti modiﬁche:
-vedi note in calce alla legge.
-2)
+[1]
 
+Legge modiﬁcata e riordinata dalla L 12.4.2006; in vigore dal 1.1.2007 - BU 2006, 436. Vedi inoltre il
+messaggio 11 febbraio 2003 n. 5361 e il rapporto 25 agosto 2005 n. 5361. Precedenti modiﬁche: vedi note in
+calce alla legge.
+[2]
 Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
-
-3)
-
+[3]
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 79.
+[4]
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+[5]
 Art. modificato dalla L 6.11.2006; in vigore dal 1.1.2007 - BU 2006, 575.
-
-4)
-Entrata in vigore: 1° luglio 1983 - BU 1983, 133. Entrata in vigore e riordino del 12 aprile 2006:
-1° gennaio 2007 - BU 2006, 446. Precedenti modiﬁche: BU 1989, 41; 1990, 365; 1994, 95; 1994, 317;
-1995, 159; 1997, 185; 2003, 156.
+[6]
+Entrata in vigore: 1° luglio 1983 - BU 1983, 133. Entrata in vigore e riordino del 12 aprile 2006: 1° gennaio
+2007 - BU 2006, 446. Precedenti modiﬁche: BU 1989, 41; 1990, 365; 1994, 95; 1994, 317; 1995, 159; 1997, 185;
+2003, 156.
