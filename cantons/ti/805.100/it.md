@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "805.100"
 title: "Legge sul servizio medico nelle zone di montagna"
 lang: "it"
-version: "1997-12-01"
-source: "https://www.lexfind.ch/tolv/99934/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/99955/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19524"
 format: "pdf"
 ---
@@ -15,96 +15,103 @@ sul servizio medico nelle zone
 di montagna (LMont.)
 (del 5 novembre 1997)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 -
 
 visto il messaggio 16 ottobre 1996 n. 4589 del Consiglio di Stato;
 visto il rapporto 2 settembre 1997 n. 4589 R della Commissione speciale sanitaria,
-d e c r e t a :
+decreta:
 CAPITOLO I
 Disposizioni generali
 
 Scopo e campo di applicazione
-1Questa legge deﬁnisce il servizio medico nei Comuni delle zone di montagna riconosciute dal
+1Questa legge definisce il servizio medico nei Comuni delle zone di montagna
 Art. 1
-Consiglio di Stato.
-2Essa si applica ai Comuni di montagna e ai medici che sottoscrivono una convenzione volta a garantire il
-servizio medico secondo questa legge.
+riconosciute dal Consiglio di Stato.
+2Essa si applica ai Comuni di montagna e ai medici che sottoscrivono una convenzione volta a
+garantire il servizio medico secondo questa legge.
 Servizio medico di montagna
 a) convenzione
-1Per garantire il servizio medico nelle regioni di montagna, singoli Comuni o gruppi di Comuni
+1Per garantire il servizio medico nelle regioni di montagna, singoli Comuni o gruppi di
 Art. 2
-possono stipulare convenzioni con uno o più medici.
+Comuni possono stipulare convenzioni con uno o più medici.
 2Essi presentano la relativa richiesta, in forma scritta, al Consiglio di Stato.
 3Il termine per la presentazione della domanda scade il 30 giugno di ogni anno.
 b) condizioni, circoscrizione, effetto
 della convenzione e verifica alla sua scadenza
 1Il Consiglio di Stato:
 Art. 3
-a) fa accertare se ricorrono le condizioni per l' istituzione del servizio;
-b) approva la convenzione stipulata secondo un modello da lui prescritto e fa pubblicare l' approvazione
-sul Foglio ufficiale del Cantone Ticino;
+a) fa accertare se ricorrono le condizioni per l'istituzione del servizio;
+b) approva la convenzione stipulata secondo un modello da lui prescritto e fa pubblicare
+l'approvazione sul Foglio ufficiale del Cantone Ticino;
 c) definisce la circoscrizione.
-2La convenzione esplica eﬀetto a fare stato dal 1° gennaio dell' anno successivo all' accettazione della
-relativa richiesta.
-3Ad ogni scadenza della convenzione, il Consiglio di Stato fa veriﬁcare se sussistono ancora i presupposti
-per il suo mantenimento.
+2La convenzione esplica effetto a fare stato dal 1° gennaio dell'anno successivo all'accettazione
+della relativa richiesta.
+3Ad ogni scadenza della convenzione, il Consiglio di Stato fa verificare se sussistono ancora i
+presupposti per il suo mantenimento.
 CAPITOLO II
 Medico contraente, indennità e fatturazione
 Medico contraente:
 a) compiti
 Art. 4
-Il Consiglio di Stato deﬁnisce i compiti del medico contraente e i suoi doveri nei confronti della
-popolazione compresa nella sua circoscrizione.
+Il Consiglio di Stato definisce i compiti del medico contraente e i suoi doveri nei
+confronti della popolazione compresa nella sua circoscrizione.
 b) indennità di picchetto
-1Al medico contraente viene assegnata un' indennità annua di picchetto; l' importo e le relative
+1Al medico contraente viene assegnata un'indennità annua di picchetto; l'importo e le
 Art. 5
-modalità sono definite dal Consiglio di Stato.
-2L' indennità è adeguata all' evoluzione dell' indice nazionale dei prezzi al consumo, applicando la
+relative modalità sono definite dal Consiglio di Stato.
+2L'indennità è adeguata all'evoluzione dell'indice nazionale dei prezzi al consumo, applicando la
 medesima percentuale stabilita per gli impiegati dello Stato e per i docenti.
 Fatturazione del medico
 Art. 6
-Per le sue prestazioni, il medico contraente applica le tariﬀe vigenti in regime convenzionale o
-aconvenzionale.
+Per le sue prestazioni, il medico contraente applica le tariffe vigenti in regime
+convenzionale o aconvenzionale.
+
+1
+
 Spesa sociale cantonale
-
-1Le indennità previste dalla presente legge sono conteggiate nella spesa globale cantonale
+1Le indennità previste dalla presente legge sono conteggiate nella spesa globale
 Art. 7
-relativa alle assicurazioni sociali.
-2Esse sono ripartite tra Cantone e Comuni ai sensi dei criteri deﬁniti nella Legge cantonale di applicazione
-della LAMal (LCAMal).
-
+cantonale relativa alle assicurazioni sociali.
+2Esse sono ripartite tra Cantone e Comuni ai sensi dei criteri definiti nella Legge cantonale di
+applicazione della LAMal (LCAMal).
 CAPITOLO III
 Contenzioso e mezzi di impugnazione
 Contestazioni tra medici e comuni
 Art. 8
-Le contestazioni tra medici e Comuni che si fondano sulla presente legge sono decise dal
-Consiglio di Stato (Legge di procedura per le cause amministrative del 19 aprile 1966).
-Mezzi di impugnazione
-1Le decisioni del Consiglio di Stato relative alle indennità stabilite nelle convenzioni sono
+Le contestazioni tra medici e Comuni che si fondano sulla presente legge sono decise
+dal Consiglio di Stato (Legge di procedura per le cause amministrative del 19 aprile 1966).
+1
+
+Rimedi di diritto
+2
 Art. 9
-definitive.
-2Contro le altre decisioni del Consiglio di Stato, fondate sulla presente legge, è dato ricorso al Tribunale
-cantonale amministrativo.
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
+amministrativo.
 CAPITOLO IV
 Disposizioni penali, transitorie e finali
 Contravvenzioni
 Art. 10
-È punito con la multa ﬁno a fr. 5'000.-- chi si sottrae agli obblighi deﬁniti dalla presente legge o
-derivanti dalla convenzione.
+È punito con la multa fino a fr. 5'000.-- chi si sottrae agli obblighi definiti dalla presente
+legge o derivanti dalla convenzione.
 Convenzioni in atto
 Art. 11
-Le convenzioni in atto all' entrata in vigore della presente legge mantengono la loro validità nella
-forma e nella sostanza fino al termine di scadenza.
+Le convenzioni in atto all'entrata in vigore della presente legge mantengono la loro
+validità nella forma e nella sostanza fino al termine di scadenza.
 Entrata in vigore
-1Trascorsi i termini per l' esercizio del referendum, la presente legge è pubblicata nel Bollettino
+1Trascorsi i termini per l'esercizio del referendum, la presente legge è pubblicata nel
 Art. 12
-ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 1)
+Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.3
 
 Pubblicata nel BU 1998, 51.
 
-Note:
-1)
+1
 
+Nota marginale modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 30.
+3
 Entrata in vigore: 1° dicembre 1997 - BU 1998, 52.
+2
+
+2
