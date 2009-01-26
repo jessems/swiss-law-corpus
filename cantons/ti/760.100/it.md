@@ -3,22 +3,31 @@ jurisdiction: "TI"
 number: "760.100"
 title: "Legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traffico pesante"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/114411/it"
+version: "2009-01-27"
+source: "https://www.lexfind.ch/tolv/114421/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21053"
 format: "pdf"
 ---
 
+7.4.2.1: L di applicazione alla legislazione federale sulla circolazione stradale e la tassa sul traﬃco pesante
+- 24 settembre 1985
+
 7.4.2.1
 Legge
 di applicazione alla legislazione federale sulla circolazione stradale
-e la tassa sul traffico pesante1)
+[1]
+e la tassa sul traffico pesante
 (del 24 settembre 1985)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge federale sulla circolazione stradale del 19 dicembre 1958 2)e relative ordinanze del Consiglio
+vista la legge federale sulla circolazione stradale del 19 dicembre 1958
 federale;
 visto il messaggio 24 luglio 1984 n. 2840 del Consiglio di Stato,
+
+[2]
+
+e relative ordinanze del Consiglio
+
 d e c r e t a :
 TITOLO I
 Disposizioni generali
@@ -27,7 +36,8 @@ Campo d’applicazione
 Art. 1
 La presente legge disciplina l’applicazione della Legge federale sulla circolazione stradale
 (LCS), della Legge federale sulle multe disciplinari (LMD) e della Legge federale concernente una tassa sul
-traffico pesante commisurata alle prestazioni (LTTP) nonché delle relative ordinanze e decreti.3)
+[3]
+traffico pesante commisurata alle prestazioni (LTTP) nonché delle relative ordinanze e decreti.
 2Essa si applica all’uso dei veicoli a motore, rimorchi, ciclomotori, velocipedi, veicoli a trazione animale e ad
 altri mezzi di trasporto o altri utenti delle strade aperte al traffico.
 TITOLO II
@@ -54,22 +64,24 @@ polizia autostradale di un Cantone sul territorio dell’altro;
 g) a fissare la tariffa massima per le lezioni di guida obbligatorie;
 h) a fissare tasse di giudizio per le decisioni amministrative.
 i) a regolamentare la circolazione dei veicoli a motore al di fuori degli spazi a cui si applica la Legge sulla
-circolazione stradale.4)
+[4]
+circolazione stradale.
 2Il Consiglio di Stato può istituire commissioni speciali in materia di circolazione stradale.
 Competenza generale
 1
 Art. 3
 Il Consiglio di Stato designa il Dipartimento competente per l’esecuzione delle norme legali
-concernenti la circolazione stradale e la tassa sul traffico pesante commisurata alle prestazioni.5)
+[5]
+concernenti la circolazione stradale e la tassa sul traffico pesante commisurata alle prestazioni.
 2Il Dipartimento, previa consultazione, ha la facoltà di delegare ai Comuni o ad altri enti pubblici o privati,
 competenze conferitegli dalla legislazione cantonale. Esso ne stabilisce le condizioni e la procedura.
 Competenze particolari
 Art. 4
 Il Consiglio di Stato designa il Dipartimento competente:
+
 1. a concedere sulle strade cantonali:
 a) il permesso di eﬀettuare scavi, depositare materiali od usare la strada per scopi analoghi e ciò in
 virtù delle norme della legge cantonale sulle strade;
-
 b) i permessi di deviazione temporanea del traffico nei casi di lavori stradali;
 2. a collocare sulle strade cantonali, i segnali stradali ed a tracciare la segnaletica orizzontale, riservato
 l’art. 5 cpv. 4;
@@ -113,12 +125,14 @@ Autorità giudiziarie
 Art. 6
 Le Autorità giudiziarie sono competenti a giudicare le violazioni alle norme del traﬃco punibili in
 virtù del Codice penale svizzero, nonché le contravvenzioni gravi e i delitti punibili in virtù della LCS e della
-LTTP.6)
+[6]
+LTTP.
 2Esse informano le competenti autorità di qualsiasi infrazione che possa giustiﬁcare l’adozione di
 provvedimenti amministrativi previsti dalla LCS e relative ordinanze.
 3Restano riservate le competenze conferite loro da altre leggi o decreti.
 Autorità amministrativa con competenze penali
-Art. 77)
+[7]
+Art. 7
 Il Consiglio di Stato designa il Dipartimento competente ad applicare le sanzioni penali previste
 dalla legislazione federale in materia di circolazione, da giudicare secondo la Legge di procedura per le
 contravvenzioni.
@@ -128,27 +142,35 @@ Organi di polizia
 Art. 8
 a) la polizia cantonale;
 b) le polizie comunali espressamente autorizzate dal Dipartimento competente.
-2Il Dipartimento competente può rinunciare all’esigenza dell’uniforme di servizio per i preposti alla
-riscossione delle multe disciplinari nel caso di veicoli in stazionamento e di traffico nelle regioni rurali.
 
+2Il
+
+Dipartimento competente può rinunciare all’esigenza dell’uniforme di servizio per i preposti alla
+riscossione delle multe disciplinari nel caso di veicoli in stazionamento e di traffico nelle regioni rurali.
 Organi amministrativi
 1
 Art. 9
 Qualora il contravventore si opponga alla procedura di multa disciplinare il Dipartimento
-competente dà avvio alla procedura ordinaria prevista dalla Legge di procedura per le contravvenzioni.8)
+[8]
+competente dà avvio alla procedura ordinaria prevista dalla Legge di procedura per le contravvenzioni.
 2
 Esso tiene inoltre il registro per l’iscrizione delle multe secondo le disposizioni fissate dall’autorità federale.
 Autorità di ricorso
 Consiglio di Stato e
-Tribunale cantonale amministrativo9)
-1Contro le decisioni amministrative adottate in prima istanza dal Dipartimento competente,
-Art. 1010)
-riservato l'art. 11, è dato ricorso al Consiglio di Stato entro 15 giorni dall'intimazione.
+[9]
+Tribunale cantonale amministrativo
+[10] 1
+Art. 10
+Contro le decisioni amministrative adottate in prima istanza dal Dipartimento competente è
+[11]
+dato ricorso al Consiglio di Stato entro 15 giorni dall’intimazione.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 3È applicabile la legge di procedura per le cause amministrative.
 Art. 11
 
-…11)
+…
+
+[12]
 
 Altre autorità
 Art. 12
@@ -156,12 +178,16 @@ Le decisioni prese da autorità giudiziarie penali sono impugnabili conformement
 procedura previste dalla legislazione cantonale in materia.
 Art. 12a
 
-...12)
+...
+
+[13]
 TITOLO III
 Compiti della Polizia
 
 Polizia cantonale
-Art. 1313) Gli organi di polizia cantonale esercitano sul territorio del Cantone i compiti loro attribuiti dalla
+[14]
+Art. 13
+Gli organi di polizia cantonale esercitano sul territorio del Cantone i compiti loro attribuiti dalla
 legislazione cantonale e federale in materia di circolazione e di tassa sul traffico pesante.
 Polizie comunali
 1Le polizie comunali esercitano nella giurisdizione comunale i compiti di polizia locale previsti
@@ -187,13 +213,14 @@ competente possono ordinare la rimozione di veicoli fermi illecitamente, postegg
 se il conducente non può essere raggiunto oppure rifiuta di ottemperare all’ingiunzione di spostarlo.
 2Le spese di rimozione sono a carico del conducente responsabile o del detentore.
 Obbligo di informare
+
 1Se richiesto, il detentore di un veicolo a motore o di un velocipede ha l’obbligo di fornire agli
 Art. 16
 organi di polizia le informazioni necessarie al ﬁne di identiﬁcare l’autore di un’infrazione alla LCS commessa
 con il suo veicolo.
 2Sono applicabili per analogia le norme della procedura penale cantonale relative ai testimoni.
-Contravventori non domiciliati in Svizzera
 
+Contravventori non domiciliati in Svizzera
 Art. 17
 Al contravventore non domiciliato in Svizzera responsabile di una infrazione alle norme del
 traﬃco, può essere chiesto un deposito cauzionale proporzionato alla gravità dei fatti oppure un’altra
@@ -211,15 +238,17 @@ Art. 19
 competenti a concedere il rilascio a terzi di rapporti riguardanti gli infortuni della circolazione.
 2Il rilascio avviene per il tramite del Comando della polizia. Le spese sono a carico del richiedente.
 Rapporti informativi
-1
-Art. 19a14) Gli organi di polizia, segnatamente la polizia cantonale, sono tenuti d’uﬃcio o su richiesta, a
+[15] 1
+Art. 19a
+Gli organi di polizia, segnatamente la polizia cantonale, sono tenuti d’uﬃcio o su richiesta, a
 comunicare agli organi amministrativi preposti all’applicazione della presente legge e delle normative
 concernenti la circolazione stradale unicamente le informazioni utili di cui necessitano nell’adempimento del
 proprio compito legale.
 2
 Sono riservati eventuali interessi pubblici preponderanti.
 Notifica al casellario giudiziale
-Art. 20
+Art.
+20
 Le competenti autorità giudiziarie e amministrative devono comunicare al dipartimento
 competente le decisioni soggette all’obbligo dell’iscrizione nel casellario giudiziale, secondo la legislazione
 federale e cantonale.
@@ -233,7 +262,7 @@ Disposizioni penali
 Penalità e sanzioni
 1
 Art. 22
-Le contravvenzioni alle norme della presente legge sono punite con la multa ﬁno a fr. 100’000.-15)
+Le contravvenzioni alle norme della presente legge sono punite con la multa ﬁno a fr. 100’000.-[16]
 .
 2
 Sono riservate le disposizioni penali previste dalla legislazione federale.
@@ -247,69 +276,44 @@ Disposizioni finali
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata sul
 Art. 24
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’entrata in vigore 16).
+2Il Consiglio di Stato ne fissa l’entrata in vigore [17].
 
 Pubblicata nel BU 1985, 413.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
 
 Titolo modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
-
-2)
-
 RS 741.01.
-
-3)
-
 Cpv. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
-
-4)
-
 Lett. introdotta dalla L 24.3.2004; in vigore dal 28.1.2005 - BU 2005, 17.
-
-5)
-
+Cpv. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
 Cpv. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
 
-6)
-
-Cpv. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
-
-7)
-Art. modiﬁcato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 389; precedente modiﬁca:
-BU 2004, 144.
-8)
-Cpv. modiﬁcato dalla L 24.3.2004; in vigore dal 28.1.2005 - BU 2005, 17; precedente modiﬁca:
-BU 2004, 389.
-9)
-
+Art. modiﬁcato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 389; precedente modiﬁca: BU 2004,
+144.
+[8]
+Cpv. modificato dalla L 24.3.2004; in vigore dal 28.1.2005 - BU 2005, 17; precedente modifica: BU 2004, 389.
+[9]
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 215.
-
-10)
-
+[10]
 Art. modificato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 215.
-
-11)
-Art. abrogato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144; precedente modiﬁca:
-BU 2002, 129.
-12)
-1996, 93.
-
-Art. abrogato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 215; precedente modiﬁca: BU
-
-13)
-
+[11]
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 36.
+[12]
+Art. abrogato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144; precedente modifica: BU 2002, 129.
+[13]
+Art. abrogato dalla L 12.3.1997; in vigore dal 9.5.1997 - BU 1997, 215; precedente modifica: BU 1996, 93.
+[14]
 Art. modificato dalla L 16.12.2003; in vigore dal 1.5.2004 - BU 2004, 144.
-
-14)
-
+[15]
 Art. introdotto dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 385.
-
-15)
-
+[16]
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19.
-
-16)
-
+[17]
 Entrata in vigore: 1° gennaio 1986 - BU 1985, 413.
