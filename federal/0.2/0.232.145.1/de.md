@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20070307/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20070307-de-pdf-a.pdf"
+version: "2009-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20090127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20090127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 10. März 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981
 In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 7. März 2007)
+(Stand am 27. Januar 2009)
 
 Einleitende Bestimmungen
 Art. 1
@@ -50,7 +50,7 @@ Mikroorganismus durch die internationale Hinterlegungsstelle oder sowohl
 die genannte Übermittlung als auch die genannte Aufbewahrung;
 
 iii) bedeutet «Patentverfahren» jedes Verwaltungs- oder Gerichtsverfahren in
-bezug auf eine Patentanmeldung oder ein Patent;
+Bezug auf eine Patentanmeldung oder ein Patent;
 iv) bedeutet «Veröffentlichung für die Zwecke von Patentverfahren» die amtliche Veröffentlichung einer Patentanmeldung oder eines Patents oder ihre
 amtliche Offenlegung zur allgemeinen Einsichtnahme;
 v)
@@ -139,8 +139,8 @@ Die erneute Hinterlegung ist bei der internationalen Hinterlegungsstelle vorzune
 i) ist sie bei einer anderen internationalen Hinterlegungsstelle vorzunehmen, wenn die Stelle, bei der die ursprüngliche Hinterlegung vorgenommen wurde, den Status einer internationalen Hinterlegungsstelle
 entweder insgesamt oder für die Art von Mikroorganismen, zu der der
 hinterlegte Mikroorganismus gehört, nicht mehr besitzt oder wenn die
-internationale Hinterlegungsstelle, bei der die ursprüngliche Hinterlegung vorgenommen wurde, die Erfüllung ihrer Aufgaben in bezug auf
-hinterlegte Mikroorganismen vorübergehend oder endgültig einstellt;
+internationale Hinterlegungsstelle, bei der die ursprüngliche Hinterlegung vorgenommen wurde, die Erfüllung ihrer Aufgaben in Bezug
+auf hinterlegte Mikroorganismen vorübergehend oder endgültig einstellt;
 ii) kann sie in dem unter Buchstabe a Ziffer ii genannten Fall bei einer anderen internationalen Hinterlegungsstelle vorgenommen werden.
 
 c)
@@ -155,7 +155,6 @@ Vorbehaltlich der Buchstaben a bis c und e wird die erneute Hinterlegung so
 behandelt, als wäre sie am Tag der ursprünglichen Hinterlegung erfolgt, sofern sich aus allen vorhergehenden Bescheinigungen betreffend die Lebensfähigkeit des ursprünglich hinterlegten Mikroorganismus ergibt, da der Mikroorganismus lebensfähig war, und sofern die erneute Hinterlegung
 innerhalb von drei Monaten nach dem Zeitpunkt vorgenommen wird, zu
 dem die unter Buchstabe a genannte Mitteilung beim Hinterleger eingegangen ist.
-
 3
 
 0.232.145.1
@@ -227,7 +226,7 @@ und in Übereinstimmung mit dem Verfahren abgeben, die in der Ausführungsordnun
 i)
 
 für den Fall, dass eine internationale Hinterlegungsstelle die Erfüllung ihrer
-Aufgaben in bezug auf hinterlegte Mikroorganismen vorübergehend oder
+Aufgaben in Bezug auf hinterlegte Mikroorganismen vorübergehend oder
 endgültig einstellt oder die Annahme einer der Arten von Mikroorganismen
 ablehnt, die sie auf Grund der abgegebenen Versicherung annehmen müsste;
 
@@ -239,8 +238,7 @@ Art. 7
 
 Erwerb des Status einer internationalen Hinterlegungsstelle
 
-(1) a) Eine Hinterlegungsstelle erwirbt den Status einer internationalen Hinterlegungsstelle auf Grund einer von dem Vertragsstaat, in dessen Hoheitsgebiet
-die Hinterlegungsstelle belegen ist, an den Generaldirektor gerichteten
+(1) a) Eine Hinterlegungsstelle erwirbt den Status einer internationalen Hinterlegungsstelle auf Grund einer von dem Vertragsstaat, in dessen Hoheitsgebiet die Hinterlegungsstelle belegen ist, an den Generaldirektor gerichteten
 schriftlichen Mitteilung, die eine Erklärung mit der Versicherung einschliesst, dass die genannte Stelle die in Artikel 6 Absatz 2 genannten Anforderungen erfüllt und weiterhin erfüllen wird. Dieser Status kann auch auf
 Grund einer von einer zwischenstaatlichen Organisation für gewerbliches
 Eigentum an den Generaldirektor gerichteten schriftlichen Mitteilung erworben werden, welche die oben erwähnte Erklärung einschliesst.
@@ -293,9 +291,8 @@ zwei Dritteln der abgegebenen Stimmen für den Antrag.
 
 (2) a) Der Vertragsstaat oder die zwischenstaatliche Organisation für gewerbliches
 Eigentum, der oder die die in Artikel 7 Absatz 1 Buchstabe a genannte Erklärung abgegeben hat, kann durch eine an den Generaldirektor gerichtete
-Mitteilung die abgegebene Erklärung entweder vollständig oder nur in bezug
-auf bestimmte Arten von Mikroorganismen zurücknehmen; die Verpflichtung hierzu besteht in jedem Fall, wenn und soweit die Versicherung nicht
-mehr anwendbar ist.
+Mitteilung die abgegebene Erklärung entweder vollständig oder nur in Bezug auf bestimmte Arten von Mikroorganismen zurücknehmen; die Verpflichtung hierzu besteht in jedem Fall, wenn und soweit die Versicherung
+nicht mehr anwendbar ist.
 b)
 
 Die Mitteilung hat von dem in der Ausführungsordnung vorgesehenen Zeitpunkt an, wenn sie sich auf die gesamte Erklärung bezieht, die Beendigung
@@ -310,19 +307,16 @@ Zwischenstaatliche Organisationen für gewerbliches Eigentum
 (1) a) Jede zwischenstaatliche Organisation für gewerbliches Eigentum, die von
 mehreren Staaten mit der Erteilung regionaler Patente beauftragt worden ist
 und deren sämtliche Mitgliedstaaten dem Internationalen (Pariser) Verband
-zum Schutz des gewerblichen Eigentums angehören, kann beim Generaldirektor eine Erklärung einreichen, dass sie die in Artikel 3 Absatz 1 Buchstabe a vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend
-die in Artikel 3 Absatz 2 vorgesehenen Erfordernisse sowie alle Wirkungen
-der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses Vertrags und der Ausführungsordnung anerkennt. Wird die in Satz 1 bezeichnete Erklärung vor Inkrafttreten dieses
-6
+zum Schutz des gewerblichen Eigentums angehören, kann beim Generaldirektor eine Erklärung einreichen, dass sie die in Artikel 3 Absatz 1 Buchstabe a vorgesehene Anerkennungsverpflichtung, die Verpflichtung betreffend die in Artikel 3 Absatz 2 vorgesehenen Erfordernisse sowie alle
+Wirkungen der auf zwischenstaatliche Organisationen für gewerbliches Eigentum anwendbaren Bestimmungen dieses Vertrags und der Ausführungsordnung anerkennt. Wird die in Satz 1 bezeichnete Erklärung vor Inkrafttre6
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
 0.232.145.1
 
-Vertrages nach Artikel 16 Absatz 1 eingereicht, so wird sie im Zeitpunkt des
-Inkrafttretens wirksam. Wird diese Erklärung nach dem Inkrafttreten eingereicht, so wird sie drei Monate nach ihrer Einreichung wirksam, soweit in
-der Erklärung nicht ein späterer Zeitpunkt angegeben ist. Im letzteren Fall
-tritt die Erklärung zu dem auf diese Weise angegebenen Zeitpunkt in Kraft.
+ten dieses Vertrages nach Artikel 16 Absatz 1 eingereicht, so wird sie im
+Zeitpunkt des Inkrafttretens wirksam. Wird diese Erklärung nach dem Inkrafttreten eingereicht, so wird sie drei Monate nach ihrer Einreichung wirksam, soweit in der Erklärung nicht ein späterer Zeitpunkt angegeben ist. Im
+letzteren Fall tritt die Erklärung zu dem auf diese Weise angegebenen Zeitpunkt in Kraft.
 b)
 
 Dieser Organisation steht das in Artikel 3 Absatz 1 Buchstabe b vorgesehene
@@ -369,11 +363,10 @@ Gewerblicher Rechtsschutz
 Kapitel II
 Verwaltungsbestimmungen
 Art. 10
-(1)a)
 
 Versammlung
-Die Versammlung setzt sich aus den Vertragsstaaten zusammen.
 
+(1) a) Die Versammlung setzt sich aus den Vertragsstaaten zusammen.
 b)
 
 Jeder Vertragsstaat wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
@@ -639,19 +632,20 @@ Art. 18
 Unterzeichnung und Sprachen des Vertrags
 
 (1) a) Dieser Vertrag wird in einer Urschrift in englischer und französischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen verbindlich ist.
-b)
 
 12
-
-Amtliche Texte dieses Vertrags werden vom Generaldirektor nach Beratung
-mit den beteiligten Regierungen und innerhalb von zwei Monaten nach dem
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
 0.232.145.1
 
+b)
+
+Amtliche Texte dieses Vertrags werden vom Generaldirektor nach Beratung
+mit den beteiligten Regierungen und innerhalb von zwei Monaten nach dem
 Zeitpunkt der Unterzeichnung dieses Vertrags in den anderen Sprachen erstellt, in denen das Übereinkommen zur Errichtung der Weltorganisation für
 geistiges Eigentum5 unterzeichnet wurde.
+
 c)
 
 Amtliche Texte dieses Vertrags werden vom Generaldirektor nach Beratung
@@ -661,7 +655,8 @@ die die Versammlung bestimmen kann.
 (2) Dieser Vertrag liegt bis zum 31. Dezember 1977 in Budapest zur Unterzeichnung auf.
 Art. 19
 
-Hinterlegung des Vertrags; Übermittlung von Abschriften; Registrierung des Vertrags
+Hinterlegung des Vertrags; Übermittlung von Abschriften;
+Registrierung des Vertrags
 
 (1) Die Urschrift dieses Vertrags wird, wenn sie nicht mehr zur Unterzeichnung
 aufliegt, beim Generaldirektor hinterlegt.
@@ -694,19 +689,18 @@ die Hinterlegungen von Ratifikations- oder Beitrittsurkunden nach Artikel
 iii) die Erklärungen nach Artikel 9 Absatz 1 Buchstabe a und die Mitteilungen
 der Zurücknahme nach Artikel 9 Absatz 2 oder 3;
 iv) den Zeitpunkt des Inkrafttretens dieses Vertrags nach Artikel 16 Absatz 1
-v)
-
 5
-
-die Mitteilungen nach den Artikeln 7 und 8 und die Beschlüsse nach Artikel 8;
 
 SR 0.230
 
 13
 
 0.232.145.1
+v)
 
 Gewerblicher Rechtsschutz
+
+die Mitteilungen nach den Artikeln 7 und 8 und die Beschlüsse nach Artikel 8;
 
 vi) die Annahme von Änderungen dieses Vertrags nach Artikel 14 Absatz 3;
 vii) jede Änderung der Ausführungsordnung;
@@ -722,112 +716,87 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 Hinterlegung von Mikroorganismen – Budapester Vertrag
 
-Geltungsbereich am 7. März 20076
+Geltungsbereich am 27. Januar 20096
 Vertragsstaaten
+
+Afrikanische Regionale
+Organisation für geistiges
+Eigentum (ARIPO)*
+Albanien
+Armenien
+Aserbaidschan
+Australien
+Belarus
+Belgien
+Bosnien und Herzegowina
+Bulgarien
+China
+Costa Rica
+Dänemark
+Deutschland
+Dominikanische Republik
+El Salvador
+Estland
+Eurasische Patentorganisation
+(EAPO)*
+Europäische Patentorganisation
+(EPO)*
+Finnland
+Frankreich
+Georgien
+Griechenland
+Guatemala
+Honduras
+Indien
+Irland
+Island
+Israel
+Italien
+Japan
+Jordanien
+Kanada
+Kasachstan
+Kirgisistan
+Korea (Nord-)
+6
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Afrikanische Regionale Organisation für geistiges Eigentum
-(ARIPO)*
+Inkrafttreten
+
 10. August
 1998
-Albanien
 19. Juni
 2003 B
-Armenien
 6. Dezember 2004 B
-Aserbaidschan
 14. Juli
 2003 B
-Australien
 7. April
 1987 B
-Belarus
 19. Juli
 2001 B
-Belgien
 15. September 1983 B
-Bulgarien
+27. Oktober
+2008 B
 19. Juli
 1978
-China
 1. April
 1995 B
-Dänemark
+30. Juni
+2008 B
 1. April
 1985
-Deutschland
 20. Oktober
 1980
-El Salvador
+3. April
+2007 B
 17. Mai
 2006 B
-Estland
 14. Juni
 1996 B
-Eurasische Patentorganisation
-5. Januar
-2000
-(EAPO)*
-Europäische Patentorganisation
-(EPO)*
-26. August
-1980
-Finnland
-1. Juni
-1985
-Frankreich
-21. Februar
-1980
-Georgien
-30. Mai
-2005 B
-Griechenland
-30. Juli
-1993 B
-Guatemala
-14. Juni
-2006 B
-Honduras
-20. März
-2006 B
-Indien
-17. September 2001 B
-Irland
-15. September 1999 B
-Island
-23. Dezember 1994 B
-Israel
-26. Januar
-1996 B
-Italien
-23. Dezember 1985
-Japan
-19. Mai
-1980 B
-Kanada
-21. Juni
-1996 B
-Kasachstan
-24. Januar
-2002 B
-Kirgisistan
-17. Februar
-2003 B
-Korea (Nord-)
-21. November 2001 B
-Korea (Süd-)
-28. Dezember 1987 B
-Kroatien
-25. November 1999 B
-Kuba
-19. November 1993 B
-6
-
-In-Kraft-Treten
 
 10. November 1998
 19. September 2003
@@ -840,18 +809,60 @@ In-Kraft-Treten
 19. Oktober
 2001
 15. Dezember 1983
+27. Januar
+2009
 19. August
 1980
 1. Juli
 1995
+30. September 2008
 1. Juli
 1985
 20. Januar
 1981
+3. Juli
+2007
 17. August
 2006
 14. September 1996
+
+5. Januar
+
 5. April
+
+2000
+
+26. August
+1980
+1. Juni
+1985
+21. Februar
+1980
+30. Mai
+2005 B
+30. Juli
+1993 B
+14. Juni
+2006 B
+20. März
+2006 B
+17. September 2001 B
+15. September 1999 B
+23. Dezember 1994 B
+26. Januar
+1996 B
+23. Dezember 1985
+19. Mai
+1980 B
+14. August
+2008 B
+21. Juni
+1996 B
+24. Januar
+2002 B
+17. Februar
+2003 B
+21. November 2001 B
 
 2000
 
@@ -876,6 +887,7 @@ In-Kraft-Treten
 1986
 19. August
 1980
+14. November 2008
 21. September 1996
 24. April
 2002
@@ -883,15 +895,9 @@ In-Kraft-Treten
 2003
 21. Februar
 2002
-28. März
-1988
-25. Februar
-2000
-19. Februar
-1994
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -906,8 +912,11 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Korea (Süd-)
+Kroatien
+Kuba
 Lettland
 Liechtenstein
 Litauen
@@ -921,12 +930,14 @@ Niederlande
 Aruba
 Niederländische Antillen
 Norwegen
+Oman
 Österreich
+Peru
 Philippinen
 Polen
 Portugal
 Rumänien
-Russland*
+Russland
 Schweden
 Schweiz
 Serbien
@@ -944,8 +955,10 @@ Ukraine
 Ungarn
 Usbekistan
 Vereinigte Staaten
-Vereinigtes Königreich
 
+28. Dezember 1987 B
+25. November 1999 B
+19. November 1993 B
 29. September 1994 B
 19. Mai
 1981 B
@@ -969,8 +982,12 @@ Vereinigtes Königreich
 1987
 1. Oktober
 1985
+16. Juni
+2007 B
 26. Januar
 1984
+20. Oktober
+2008 B
 21. Juli
 1981 B
 22. Juni
@@ -1007,8 +1024,13 @@ Vereinigtes Königreich
 12. Oktober
 2001 B
 24. September 1979
-29. September 1980
 
+28. März
+1988
+25. Februar
+2000
+19. Februar
+1994
 29. Dezember 1994
 19. August
 1981
@@ -1032,8 +1054,12 @@ Vereinigtes Königreich
 1987
 1. Januar
 1986
+16. Oktober
+2007
 26. April
 1984
+20. Januar
+2009
 21. Oktober
 1981
 22. September 1993
@@ -1074,17 +1100,31 @@ Vereinigtes Königreich
 2002
 19. August
 1980
+
+16
+
+0.232.145.1
+
+Hinterlegung von Mikroorganismen – Budapester Vertrag
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+
+29. September 1980
+
 29. Dezember 1980
 
 *
 
-16
-
-Vorbehalte und Erklärungen siehe hiernach
-
-Hinterlegung von Mikroorganismen – Budapester Vertrag
-
-0.232.145.1
+Erklärungen siehe hiernach
 
 Erklärungen
 Eurasische Patentorganisation (EAPO)
