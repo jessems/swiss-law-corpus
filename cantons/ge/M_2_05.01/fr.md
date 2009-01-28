@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178238/fr"
+version: "2009-01-29"
+source: "https://www.lexfind.ch/tolv/178240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -24,26 +24,46 @@ vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : loi
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Autorité compétente
-La direction générale de l'agriculture (3) du département du territoire (1) (ci‑après : direction générale (3)) est chargé de l'exécution de la loi et du présent règlement.
-Art. 2 Commission d'attribution du fonds de promotion agricole
-1 La commission d'attribution du fonds de promotion agricole (ci-après : commission de promotion) est composée de 9 membres, nommés par le Conseil d'Etat pour une période de 4
-ans, avant le 30 juin de l'année suivant le début de la législature et comprend :
+Art. 1 (4) Autorité compétente
+Le département en charge de l'agriculture, soit pour lui la direction générale de l'agriculture (ci-après : la direction générale), est chargé de l'exécution de la loi et du présent règlement.
+Art. 2 (4) Commission d'attribution du fonds de promotion agricole
+Missions
+
+1 La commission d'attribution du fonds de promotion agricole (ci-après : la commission de promotion) est chargée de l'affectation du fonds de promotion agricole, destiné à financer les
+mesures prévues par le chapitre III de la loi.
+2 A ce titre, elle est notamment chargée :
+a) de prendre connaissance du rapport annuel de l'office de promotion des produits agricoles de Genève (ci-après : OPAGE) et de discuter de son contenu;
+b) d’examiner, avant son échéance, le contrat de prestations conclu entre l'Etat de Genève et l'OPAGE et de formuler toute proposition utile concernant son renouvellement;
+c) d’examiner et de discuter des propositions d'actions de promotion menées par l'administration;
+d) d’agir en tant qu'organe de conseil de la marque de garantie « Genève Région – Terre Avenir »;
+e) de faire toute proposition utile s'inscrivant dans le cadre de la souveraineté alimentaire.
+Composition et fonctionnement
+
+3 La commission de promotion est composée de 11 membres, nommés par le Conseil d'Etat pour une période de 4 ans, avant le 30 juin de l'année suivant le début de la législature et
+comprend :
 a) 1 représentant d'AgriGenève;
 b) 1 représentant de la grande culture;
-c) 1 représentant de l'élevage;
-d) 1 représentant de la viticulture;
-e) 1 représentant de la culture maraîchère;
-f) 1 représentant de l'arboriculture fruitière;
-g) 1 représentant de l'horticulture;
-h) 1 représentant de la Fédération romande des consommateurs;
-i) 1 représentant de la vente directe.
-2 Le Conseil d'Etat désigne le président de la commission, lequel peut ne pas être membre de cette dernière.
-3 La commission se réunit aussi souvent que nécessaire, sur convocation de son président.
-4 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
-5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale (3).
+c) 1 représentant de la viticulture;
+d) 1 représentant de la culture maraîchère;
+e) 1 représentant de l'horticulture;
+f) 1 représentant de l'Association des communes genevoises;
+g) 1 représentant du commerce de détail;
+h) 1 représentant de la grande distribution;
+i) 1 représentant de la Fédération romande des consommateurs;
+j) 1 représentant de la vente directe;
+k) 1 représentant de l'agriculture contractuelle.
+4 Participent également aux travaux de la commission de promotion :
+a) 1 représentant de la direction générale;
+b) 1 représentant du département en charge de la santé;
+c) le président de la commission technique de la marque de garantie « Genève Région – Terre Avenir »;
+d) le directeur de l'OPAGE;
+e) tout autre expert, en fonction des besoins.
+5 Le Conseil d'Etat désigne le président de la commission de promotion, lequel peut ne pas être membre de cette dernière.
+6 La commission de promotion se réunit aussi souvent que nécessaire, sur convocation de son président.
+7 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
+8 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale.
 Art. 3 Commission d'attribution du fonds de compensation agricole
-1 La commission d'attribution du fonds de compensation agricole (ci-après : commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat pour une
+1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat pour une
 période de 4 ans, avant le 30 juin de l'année suivant le début de la législature et comprend :
 a) 1 représentant de la direction générale (3), qui la préside;
 b) 1 représentant de la grande culture;
@@ -52,7 +72,7 @@ d) 1 représentant de la viticulture;
 e) 1 représentant de la culture maraîchère;
 f) 1 représentant de l'arboriculture fruitière;
 g) 1 représentant de l'horticulture.
-2 La commission se réunit en fonction des besoins.
+2 La commission de compensation se réunit en fonction des besoins.
 3 Sous réserve des compétences de l'office fédéral de l'agriculture et de la direction générale (3), elle est chargée, après étude, de statuer sur les demandes de prêts qui lui sont
 soumises.
 4 Elle élabore une directive fixant les principes de subventionnement en matière d'améliorations structurelles. La direction générale (3) est chargée d'appliquer cette directive.
@@ -80,6 +100,7 @@ disciplines scolaires concernées, de la promotion d'une alimentation saine et �
 produits agricoles et au métier d'agriculteur, notamment par le biais de visites d'exploitations agricoles.
 Art. 7 Liens entre la ville et la campagne
 1 La direction générale (3) entreprend et favorise les mesures renforçant le lien de confiance entre producteurs et consommateurs, notamment en vue de mieux informer ces derniers
+
 sur les implications de leurs actes d'achats.
 2 Elle soutient, en particulier, la vente directe, dans la mesure où les produits proposés proviennent essentiellement de l'agriculture genevoise; la provenance des produits doit être
 clairement identifiée.
@@ -94,7 +115,6 @@ filières qui mettent en œuvre ces démarches.
 2 La marque de garantie « Genève Région – Terre Avenir » est administrée par la direction générale (3), qui, en collaboration avec les partenaires de la marque, prend toutes mesures
 utiles afin d'assurer la pérennité et le développement de cette dernière.
 Art. 10 Commercialisation
-
 1 La direction générale (3) entretient des relations avec les grands distributeurs, afin, notamment, que la marque « Genève Région – Terre Avenir » soit présente dans leurs surfaces.
 2 Elle soutient les projets dont le but consiste à développer une agriculture basée sur des contrats entre la production, la distribution et la consommation, et en particulier ceux
 favorisant les relations entre producteurs et consommateurs.
@@ -165,6 +185,7 @@ Cette aide s'élève au montant prévu par la Confédération lorsque l'exploita
 plus;
 d) une aide pour l'acquisition de machines destinées à la transformation, au conditionnement et au stockage de produits provenant majoritairement de l'exploitation.
 Cette aide s'élève au maximum à 40% du coût de l'investissement;
+
 e) une aide pour l'acquisition de machines et véhicules d'exploitation.
 Cette aide s'élève à :
 1° 30% au maximum du coût de l'investissement, lorsqu'une seule exploitation est concernée,
@@ -180,7 +201,6 @@ Section 3 Désendettement
 Art. 21 Limite d'intervention
 1 Des prêts peuvent être accordés pour convertir des dettes portant intérêt, si ces dernières s'élèvent à 70% au moins de la valeur de rendement.
 2 A la suite de l'octroi des prêts, les dettes portant intérêt ne peuvent pas être abaissées en dessous d'un montant représentant le 50% de la valeur de rendement.
-
 Art. 22 Subvention assortie au désendettement
 1 Une subvention annuelle peut être assortie aux prêts, afin de couvrir tout ou partie de la différence entre la charge financière avant l'octroi de l'aide et celle en résultant, à la condition
 que cette dernière soit supérieure.
@@ -245,6 +265,7 @@ fait l’objet d’une compensation financière.
 2 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
 Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
+
 b) 3 F/m2 dans tous les autres cas.
 3 Toutefois, tant qu’un régime de compensation n’est pas instauré en vertu de l’article 5 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, la compensation du canton
 est fixée forfaitairement et figure au budget de l’Etat des entités concernées.
@@ -260,7 +281,6 @@ l'ordonnance du département fédéral de l'économie sur les végétaux interdi
 aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays, du 22 janvier 2001.
 2 Le canton peut également prendre des mesures phytosanitaires face à des organismes nuisibles.
 3 La direction générale (3) organise et gère la station phytosanitaire cantonale (ci-après : station).
-
 Art. 37 Tâches de la direction générale (3)
 Les tâches de la direction générale (3) sont les suivantes :
 a) exécuter les mesures prévues par la législation fédérale, en matière de lutte contre les organismes nuisibles particulièrement dangereux, dits de quarantaine, et d'autres
@@ -316,6 +336,7 @@ hectare de surface d'épandage théorique nécessaire en vertu de l'article 14, 
 4 La même contribution complémentaire est perçue auprès des exploitations détenant des équidés, si elles bénéficient de contributions en vertu du chapitre 2, titre 2, de l'ordonnance
 sur les paiements directs, du 7 décembre 1998.
 5 Le montant de la contribution annuelle est calculé sur la base du recensement de l'année précédente. (2)
+6 Les exploitants concernés sont tenus de remplir les formulaires, ainsi que de fournir les renseignements et pièces justificatives nécessaires à la détermination de la contribution. (4)
 Art. 45 Restrictions à l'obtention des prestations
 1 Les prestations cantonales découlant de la loi ne peuvent être allouées qu'à des employeurs agricoles qui respectent les contrats-type en vigueur dans le canton ou les conventions
 collectives de travail.
@@ -334,15 +355,11 @@ b) au-delà de 5 000 et jusqu'à 20 000 F :
 100 F
 
 c) au-delà de 20 000 et jusqu'à 50 000 F :
-
-300 F
-
 d) au-delà de 50 000 et jusqu'à 100 000 F :
-
-600 F
-
 e) au-delà de 100 000 F :
 
+300 F
+600 F
 1 000 F
 
 2 Si le droit fédéral le permet, les émoluments, pour les demandes formulées en vertu du chapitre IV de la loi sont perçus en fonction du montant du prêt accordé, selon le barème
@@ -355,15 +372,21 @@ b) au-delà de 25 000 et jusqu'à 100 000 F :
 
 100 F
 
-c) au-delà de 100 000 et jusqu'à 300 000 F : 250 F
-d) au-delà de 300 000 et jusqu'à 500 000 F : 400 F
+c) au-delà de 100 000 et jusqu'à 300 000 F :
+
+250 F
+
+d) au-delà de 300 000 et jusqu'à 500 000 F :
+
+400 F
+
 e) au-delà de 500 000 F :
 
 500 F
 
 3 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
 inexactes, de retard dans le dépôt de la requête ou de modifications par rapport au projet initial déposé, la direction générale (3) peut percevoir un émolument de 50 F à 500 F au
-maximum destiné à couvrir les frais administratifs supplémentaires.
+maximum destiné à couvrir les frais administratifs supplémentaires. Il en va de même en cas de non respect de l'article 44, alinéa 6, du présent règlement.(4)
 Art. 47 Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant les avances aux caisses locales de crédit agricole (système Raffeisen), du 15 avril 1930;
@@ -394,3 +417,5 @@ Modifications :
 20.02.2008 28.02.2008
 3. n.t. : rectification selon 7C/1, B 2 05 (1, 2/5, 3/1a, 3/3, 3/4, 3/5, 4/1, 4/4, 6/1, 7/1, 8/3, 9/1, 9/2, 10/1, 10/5, 13/1, 13/3, 13/4, 15/1, 16/2, 17, 18, 23/1, 23/2, 29/1, 31/2, 32, 33, 11.11.2008 11.11.2008
 34, 35/5, 36/3, 37 (note), 37, 38/1, 38/2, 39/1, 39/2, 39/3, 40/1, 42/1, 43/1, 46/3)
+4. n. : 44/6, 46/3 phr. 2; n.t. : 1, 2
+21.01.2009 29.01.2009
