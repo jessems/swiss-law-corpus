@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170399/fr"
+version: "2009-01-29"
+source: "https://www.lexfind.ch/tolv/170402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -83,21 +83,23 @@ d'interdiction placés à l'amont et à l'aval dudit barrage.
 Chapitre IV Amarrage, dépôt et stationnement des bateaux
 Art. 11 Places d'amarrage et places à terre
 1 Le détenteur d'un bateau ne peut en aucun cas occuper une place d'amarrage ou une place à terre sans avoir obtenu une autorisation.
-2 Les autorisations sont délivrées « à bien plaire » par le service (1); les conditions d'usage sont définies dans des directives.
-3 Les places d'amarrage et les places à terre sont attribuées en fonction des caractéristiques des bateaux (longueur, largeur, tirant d'eau et poids).
+2 En principe, une seule place peut être attribuée par détenteur, sous réserve des places pour planches à voiles et annexes. (2)
+3 Les autorisations sont délivrées « à bien plaire » par le service (1); les conditions d'usage sont définies dans des directives. (2)
+4 Les places d'amarrage et les places à terre sont attribuées en fonction des caractéristiques des bateaux (longueur, largeur, tirant d'eau, tirant d'air et poids), ainsi qu'en considération
+de la compatibilité des dimensions des bateaux avec les caractéristiques des ports genevois.(3)
 Art. 12 Conditions de délivrance des autorisations
 1 Les autorisations sont délivrées aux conditions suivantes :
-a) le détenteur doit être en principe domicilié dans le canton de Genève;
-b) il doit fournir au service (1) les caractéristiques du bateau (longueur, largeur, tirant d'eau et poids);
+a) le détenteur doit être domicilié dans le canton de Genève; (2)
+b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids); (2)
 c) le bateau doit être immatriculé dans le canton de Genève;
 d) la place octroyée doit être occupée par le bateau bénéficiant de l'autorisation;
+
 e) la place octroyée doit être occupée au plus tard le 1 er juin de chaque année, sauf autorisation spéciale du service (1);
 f) d'entente avec le service (1), le détenteur peut mettre sa place à disposition d'un tiers pour une durée déterminée. L'embarcation du tiers doit être immatriculée et correspondre
 aux caractéristiques de la place;
-
-g) toute location est interdite;
-h) seuls les propriétaires riverains du lac peuvent se voir octroyer une autorisation d'installer des corps-morts. Demeurent réservés les emplacements à l'usage des
-professionnels.
+g) toute location est interdite; demeurent réservés les emplacements à l'usage des professionnels; (2)
+h) seuls les propriétaires riverains du lac peuvent se voir octroyer une autorisation d'installer des corps-morts au-devant de leur propriété et pour leur propre usage; demeurent
+réservés les emplacements à l'usage des professionnels. (2)
 2 Tout changement d'adresse du détenteur doit être communiqué au service (1) dans les 14 jours.
 Art. 13 Changement de bateau ou de détenteur
 1 Lorsque le bénéficiaire d'une autorisation envisage de changer de bateau, il doit obtenir au préalable une nouvelle autorisation. Celle-ci peut être refusée notamment s'il s'est écoulé
@@ -113,28 +115,39 @@ d'amarrage et ne pas créer de gêne à la navigation.
 Art. 15 Pare-battages
 1 Les bateaux amarrés doivent être équipés de pare-battages en nombre suffisant et de dimensions en rapport avec celles des embarcations. L'usage de pneus comme pare-battages
 est interdit.2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
-Art. 16 Usage et entretien des places à terre
+Art. 16 Usage et entretien des places d’amarrage et des places à terre (2)
 1 Les détenteurs de bateaux doivent maintenir en parfait état de propreté les emplacements qu'ils sont autorisés à occuper à terre. Ils veillent à ne pas polluer les eaux.
-2 Les bateaux doivent être entreposés sur un ber ou une remorque prévue à cet effet. Les bers et remorques doivent être maintenus en parfait état d'entretien et de sécurité et pouvoir
-être déplacés en tout temps. L'utilisation de tonneaux ou de pneus est prohibée. En outre, ces installations ne doivent pas nuire au bon aspect des ports.
-3 Les chariots, chars, bers, coffres, remorques non immatriculées et autres installations (ci-après : les installations) doivent porter en permanence et d’une façon lisible le signe distinctif
-du bateau pour lequel ils sont prévus. Ces installations sont tolérées pour autant qu'elles ne dépassent pas les limites de la place attribuée et qu'elles restent disposées sur celle-ci.
+2 Les bateaux au bénéfice d'une place à terre doivent être entreposés sur un ber ou une remorque prévue à cet effet. Les bers et remorques doivent être maintenus en parfait état
+d'entretien et de sécurité et pouvoir être déplacés en tout temps. L'utilisation de tonneaux ou de pneus est prohibée. En outre, ces installations ne doivent pas nuire au bon aspect des
+ports.(2)
+3 Les chariots, chars, bers, coffres, remorques non immatriculées et autres installations (ci-après : installations) doivent porter en permanence et d’une façon lisible le signe distinctif du
+bateau pour lequel ils sont prévus. Ces installations sont tolérées pour autant qu'elles ne dépassent pas les limites de la place attribuée et qu'elles restent disposées sur celle-ci.
 4 Les installations appartenant à des associations ou à des professionnels de la navigation peuvent être tolérées toute l'année aux emplacements prévus à cet effet.
 5 Dès qu’un bateau est mis à l’eau, les installations doivent être enlevées des quais. Font exception les coffres et les chariots servant à la mise à l’eau des dériveurs et pour lesquels
 une place à terre est attribuée au propriétaire ou au détenteur du bateau.
-6 Les installations qui ne répondent pas aux prescriptions ci-dessus peuvent être mises en fourrière aux frais, risques et périls de leur propriétaire ou de leur détenteur, sans préjudice
-des sanctions prévues par la loi.
+6 Les usagers doivent s'abstenir de tout dépôt ou installation sur les pontons, passerelles, radiers ou terre-pleins, sans autorisation du service. (2)
+7 Les installations qui ne répondent pas aux prescriptions ci-dessus peuvent être mises en fourrière aux frais, risques et périls de leur propriétaire ou de leur détenteur, sans préjudice
+des sanctions prévues par la loi. (2)
+Art. 16A(2) Usage des installations portuaires
+1 On entend par installations portuaires, toutes les infrastructures ainsi que les engins et machines en relation avec les activités nautiques, à savoir notamment les estacades, les
+grues, les pompes à eaux usées, les portails d'accès et les épuisoirs.
+2 Les installations portuaires sont placées sous la sauvegarde des utilisateurs et il est interdit d'y apporter des modifications sans l'autorisation du service.
+3 En cas de détériorations ou d'endommagement volontaires, de mauvais usage, ou de mise hors service d'installations portuaires, le service peut retirer la place d'amarrage ou la
+place à terre du responsable, sans préjudice d'autres sanctions, telles l'amende, ou la facturation des dommages.
 Art. 17 Travaux d’entretien et de réparation
 1 Les travaux d’entretien et de réparation des bateaux stationnés à terre doivent être effectués sur un emplacement de travail désigné par le service (1) pour des interventions de courte
 durée et conformément aux directives.
 2 Les travaux tolérés sur les places d'amarrage et d'entreposage des bateaux sont précisés dans des directives.
-Art. 18 Hivernage
-La période pour l'hivernage des bateaux s'étend du 15 octobre au 15 mai.
+Art. 18(2) Hivernage
+1 La période d'hivernage des bateaux s'étend du 15 octobre au 15 mai; durant cette période, les bateaux ne peuvent hiverner à terre qu'aux emplacements attribués à cet effet.
+2 Le service n'est pas tenu de mettre une place d'hivernage à disposition.
+3 Les places d'hivernage sont soumises à la redevance prévue à l'article 19, lettre e.
+4 Le service a le droit de déplacer les bateaux pendant la période d'hivernage, pour des motifs d'organisation des quais ou de sécurité notamment.
 Art. 19 Redevances
-Les redevances pour l'amarrage et le dépôt de bateaux dans les eaux publiques et sur le domaine public, sont fixées comme suit :
+Les redevances pour l'amarrage et le dépôt de bateaux dans les eaux publiques et sur le domaine public sont fixées comme suit :
 a) place d'amarrage sur le lac, par m 2 (longueur x largeur du bateau) et par an
 
-33 F
+37 F(2)
 
 b) place d'amarrage sur les cours d'eau, par an
 
@@ -180,7 +193,10 @@ Art. 21 Interdiction de monter sur les bateaux
 Art. 22 Entretien des bateaux
 1 Les bateaux dont le détenteur est au bénéfice d'une autorisation d'amarrage ou de dépôt sur le domaine public doivent être maintenus en permanence en parfait état d’entretien et de
 propreté.
-2 Les eaux polluées des bateaux doivent être dépotées à terre.
+
+2 En cas de défaut d'entretien ou de propreté, le service met le détenteur en demeure d'y remédier et lui impartit un délai à cet effet. Si une nouvelle mise en demeure doit être adressée
+au même détenteur dans un délai de 2 ans après la première, le service peut retirer l'autorisation d'amarrage ou de dépôt.(2)
+3 Les eaux polluées des bateaux doivent être dépotées à terre. (2)
 Art. 23 Bâches et autres protections
 1 Les bâches et autres moyens de protection des bateaux doivent être tenus en bon état et ne pas nuire au bon aspect des ports.
 2 Les numéros d’immatriculation doivent être visibles, à défaut reportés sur les bâches.
@@ -195,7 +211,6 @@ Art. 24 Utilisation des grues électriques
 Art. 25 Responsabilité pour l'utilisation des grues électriques
 1 Les grues électriques et leurs abords sont placés sous la responsabilité des utilisateurs. Ces derniers veillent à ne pas mettre autrui en danger et s’entourent d’aides au besoin.
 2 Les avaries aux grues ou aux accessoires mis à disposition doivent être immédiatement signalées à la police de la navigation ou au service (1).
-
 3 Les dégâts causés par une manipulation incorrecte sont mis à la charge de l’utilisateur.
 Art. 26 Redevances pour l'utilisation des grues électriques
 1 L'utilisation des grues électriques des Eaux-Vives et de Choiseul est soumise au paiement d'une redevance de 50 F par heure ou fraction d'heure.
@@ -240,6 +255,10 @@ Art. 38 Débiteur
 Les frais de remorquage, les émoluments de mise en fourrière, de garde, d'abandon du bateau, et les frais de destruction sont à la charge :
 a) du détenteur pour les bateaux dont le détenteur est connu;
 b) du dernier détenteur connu, pour les bateaux sans immatriculation.
+Art. 38A(2) Poursuites
+Les décisions définitives qui portent obligation à payer une somme d’argent à l’autorité, y compris les redevances pour l'amarrage et le dépôt des bateaux, les émoluments et les
+amendes, ainsi que les bordereaux y relatifs sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril
+1889.
 
 Chapitre IX Dispositions finales et transitoires
 Art. 39 Clause abrogatoire
@@ -266,8 +285,19 @@ Entrée en vigueur
 26.04.2007
 
 11.11.2008
+08.12.2008
 
 11.11.2008
+01.01.2009
+
+21.01.2009
+
+29.01.2009
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
+2. n. : (d. : 11/2-3 >> 11/3-4) 11/2,
+(d. : 16/6 >> 16/7) 16/6, 16A,
+(d. : 22/2 >> 22/3) 22/2, 38A;
+n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
+3. n.t. : 11/4
