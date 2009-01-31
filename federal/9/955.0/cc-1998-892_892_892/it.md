@@ -5,33 +5,31 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+955.0
 Legge federale
 relativa alla lotta contro il riciclaggio di denaro
-nel settore finanziario
-
-955.0
-
-(Legge sul riciclaggio di denaro, LRD)
-del 10 ottobre 1997 (Stato 1° gennaio 2009)
+e il finanziamento del terrorismo nel settore finanziario
+(Legge sul riciclaggio di denaro, LRD)1
+del 10 ottobre 1997 (Stato 1° febbraio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31quater, 34 capoverso 2 e 64bis
-della Costituzione federale1;
-visto il messaggio del Consiglio federale del 17 giugno 19962,
+della Costituzione federale2;
+visto il messaggio del Consiglio federale del 17 giugno 19963,
 decreta:
 
 Capitolo 1: Disposizioni generali
-Art. 1
+Art. 14
 
 Oggetto
 
-La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi
-dell’articolo 305bis del Codice penale (CP)3 e la diligenza richiesta in materia di
+La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi dell’articolo 305bis del Codice penale (CP)5, la lotta contro il finanziamento del terrorismo ai
+sensi dell’articolo 260quinquies capoverso 1 CP e la diligenza richiesta in materia di
 operazioni finanziarie.
 Art. 2
 
@@ -42,32 +40,32 @@ Campo d’applicazione
 
 a.
 
-le banche conformemente alla legge federale dell’8 novembre 19344 sulle
+le banche conformemente alla legge federale dell’8 novembre 19346 sulle
 banche e le casse di risparmio;
 
-b.5 le direzioni dei fondi, sempreché gestiscano conti di quote e offrano o distribuiscano esse stesse quote di investimenti collettivi di capitale;
-bbis.6 le società di investimento a capitale variabile, le società in accomandita per
-investimenti collettivi di capitale, le società di investimento a capitale fisso e
-i gerenti patrimoniali ai sensi della legge del 23 giugno 20067 sugli investi-
+b.7 le direzioni dei fondi, sempreché gestiscano conti di quote e offrano o distribuiscano esse stesse quote di investimenti collettivi di capitale;
 
 RU 1998 892
 1
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+2
 [CS 1 3]. A queste disposizioni corrispondono ora gli art. 95, 98, 103, 123 della Cost.
 federale del 18 apr. 1999 (RS 101).
-2
-FF 1996 III 993
 3
-RS 311.0
+FF 1996 III 993
 4
-RS 952.0
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
 5
+RS 311.0
+6
+RS 952.0
+7
 Nuovo testo giusta il n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
 in vigore dal 1° gen. 2007 (RS 951.31).
-6
-Introdotta dal n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore
-dal 1° gen. 2007 (RS 951.31).
-7
-RS 951.31
 
 1
 
@@ -75,19 +73,33 @@ RS 951.31
 
 Riciclaggio di denaro
 
-menti collettivi, sempreché offrano o distribuiscano essi stessi quote di
+bbis.8 le società di investimento a capitale variabile, le società in accomandita per
+investimenti collettivi di capitale, le società di investimento a capitale fisso e
+i gerenti patrimoniali ai sensi della legge del 23 giugno 20069 sugli investimenti collettivi, sempreché offrano o distribuiscano essi stessi quote di
 investimenti collettivi di capitale;
-c.8 gli istituti d’assicurazione secondo la legge del 17 dicembre 20049 sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita od
+c.10 gli istituti d’assicurazione secondo la legge del 17 dicembre 200411 sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita od
 offrono o distribuiscono quote di una società collettiva di capitali;
 d.
 
 i commercianti di valori mobiliari conformemente alla legge del 24 marzo
-199510 sulle borse;
+199512 sulle borse;
 
-e.11 le case da gioco giusta la legge del 18 dicembre 199812 sulle case da gioco.
+e.13 le case da gioco giusta la legge del 18 dicembre 199814 sulle case da gioco.
 3 Sono intermediari finanziari anche le persone che, a titolo professionale, accettano
 
 o custodiscono valori patrimoniali di terzi o forniscono aiuto per investirli o trasferirli, in particolare le persone che:
+
+8
+9
+10
+11
+12
+13
+14
+15
+
+2
+
 a.
 
 negoziano crediti (segnatamente sotto forma di crediti al consumo o di crediti ipotecari, di factoring, di finanziamento di transazioni commerciali
@@ -107,7 +119,7 @@ prime e valori mobiliari (cartevalori e diritti valori), nonché strumenti deriv
 
 d.
 
-…13
+…15
 
 e.
 
@@ -121,16 +133,24 @@ g.
 
 custodiscono o gestiscono valori mobiliari.
 
+Introdotta dal n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi, in vigore
+dal 1° gen. 2007 (RS 951.31).
+RS 951.31
+Nuovo testo giusta il n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
+in vigore dal 1° gen. 2007 (RS 951.31).
+RS 961.01
+RS 954.1
+Introdotta dal n. 4 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal
+1° apr. 2000 (RS 935.52).
+RS 935.52
+Abrogata dal n. II 8 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+con effetto dal 1° gen. 2006 (RS 961.01).
+
+955.0
+
+Legge
+
 4 Sono esclusi dal campo di applicazione della presente legge:
-
-8
-9
-10
-11
-12
-13
-
-2
 
 a.
 
@@ -143,20 +163,6 @@ le istituzioni della previdenza professionale esonerate dall’obbligo fiscale;
 c.
 
 le persone che offrono i loro servizi esclusivamente a istituzioni della previdenza professionale esonerate dall’obbligo fiscale;
-
-Nuovo testo giusta il n. II 9 dell’all. alla L del 23 giu. 2006 sugli investimenti collettivi,
-in vigore dal 1° gen. 2007 (RS 951.31).
-RS 961.01
-RS 954.1
-Introdotta dal n. 4 dell’all. della LF del 18 dic. 1998 sulle case da gioco, in vigore dal
-1° apr. 2000 (RS 935.52).
-RS 935.52
-Abrogata dal n. II 8 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
-con effetto dal 1° gen. 2006 (RS 961.01).
-
-Legge
-
-955.0
 
 d.
 
@@ -172,7 +178,10 @@ Identificazione della controparte
 
 1 Al momento dell’avvio di relazioni d’affari, l’intermediario finanziario deve iden-
 
-tificare la controparte sulla scorta di un documento probante.
+tificare la controparte sulla scorta di un documento probante. Se la controparte è una
+persona giuridica, l’intermediario finanziario deve prendere atto delle disposizioni
+della controparte concernenti il conferimento dei poteri di rappresentanza e verificare l’identità delle persone che stabiliscono la relazione d’affari in nome della persona
+giuridica.16
 2 Le operazioni di cassa con una controparte non ancora identificata sottostanno
 
 all’obbligo di identificazione soltanto se una o più transazioni che sembrano legate
@@ -181,13 +190,34 @@ tra di loro raggiungono un importo rilevante.
 
 premio unico, dei premi periodici o del volume complessivo dei premi raggiunge un
 importo rilevante.
-4 Se nei casi dei capoversi 2 e 3 vi sono elementi di sospetto di un eventuale rici-
-
-claggio di denaro, si deve procedere all’identificazione anche se gli importi determinanti non vengono raggiunti.
+4 Se nei casi dei capoversi 2 e 3 vi sono elementi di sospetto di un eventuale riciclaggio di denaro o finanziamento del terrorismo, si deve procedere all’identificazione
+anche se gli importi determinanti non vengono raggiunti.17
 5 L’Autorità federale di vigilanza sui mercati finanziari (FINMA), la Commissione
 
 federale delle case da gioco e gli organismi di autodisciplina stabiliscono gli importi
-rilevanti di cui ai capoversi 2 e 3 e, all’occorrenza, li adeguano.14
+rilevanti di cui ai capoversi 2 e 3 e, all’occorrenza, li adeguano.18
+
+16
+
+17
+
+18
+
+Per. introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+3
+
+955.0
+
+Riciclaggio di denaro
+
 Art. 4
 
 Accertamento relativo all’avente economicamente diritto
@@ -213,18 +243,6 @@ viene effettuata un’operazione di cassa di valore rilevante secondo l’artico
 
 parte gli fornisca un elenco completo degli aventi economicamente diritto e gli
 comunichi senza indugio ogni mutazione.
-
-14
-
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-3
-
-955.0
-
-Riciclaggio di denaro
-
 Art. 5
 
 Rinnovo dell’identificazione o accertamento dell’avente
@@ -239,20 +257,40 @@ un’identificazione o a un accertamento conformemente agli articoli 3 e 4.
 rinnovare l’accertamento dell’avente economicamente diritto se, in caso di evento
 assicurato o di riscatto, la persona avente diritto non è identica a quella designata al
 momento della conclusione del contratto.
-Art. 6
+Art. 619
 
-Obbligo speciale di chiarimento
+Obblighi di chiarimento
 
-L’intermediario finanziario deve chiarire le circostanze economiche e lo scopo di
+1 L’intermediario finanziario è tenuto a identificare l’oggetto e lo scopo della rela-
+
+zione d’affari auspicata dalla controparte. L’estensione delle informazioni da raccogliere è in funzione del rischio rappresentato dalla controparte.
+2 L’intermediario finanziario deve chiarire le circostanze economiche e lo scopo di
+
 una transazione o di una relazione d’affari se:
+
+19
+
+20
+
+4
+
 a.
 
 la transazione o la relazione d’affari appare inusuale, a meno che la sua legalità sia manifesta;
 
 b.
 
-vi sono sospetti che i valori patrimoniali provengano da un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale (art. 260ter n. 1
-CP15).
+vi sono sospetti che i valori patrimoniali provengano da un crimine, sottostiano alla facoltà di disporre di un’organizzazione criminale (art. 260ter n. 1
+CP20) o servano al finanziamento del terrorismo (art. 260quinquies cpv. 1 CP).
+
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
+
+955.0
+
+Legge
 
 Art. 7
 
@@ -273,35 +311,70 @@ eventuali richieste di informazioni e di sequestro da parte delle autorità di p
 
 anni a contare dalla cessazione della relazione d’affari o dalla conclusione della
 transazione.
+Art. 7a21
+
+Valori patrimoniali di poca entità
+
+L’intermediario finanziario può rinunciare ad adempiere gli obblighi di diligenza
+(art. 3–7) se la relazione d’affari concerne soltanto valori patrimoniali di poca entità
+e se non vi sono elementi di sospetto di un eventuale riciclaggio di denaro o finanziamento del terrorismo.
 Art. 8
 
 Provvedimenti organizzativi
 
 Gli intermediari finanziari prendono, nel loro settore di competenza, i provvedimenti
-necessari per impedire il riciclaggio di denaro. Provvedono in particolare a formare
-sufficientemente il loro personale e a svolgere i controlli.
-
-15
-
-4
-
-RS 311.0
-
-955.0
-
-Legge
+necessari per impedire il riciclaggio di denaro e il finanziamento del terrorismo.22
+Provvedono in particolare a formare sufficientemente il loro personale e a svolgere i
+controlli.
 
 Sezione 2: Obblighi in caso di sospetto di riciclaggio di denaro
 Art. 9
 
 Obbligo di comunicazione
 
-1 L’intermediario finanziario che sa o ha il sospetto fondato che i valori patrimoniali,
+1 L’intermediario finanziario che:
 
-oggetto di una relazione d’affari, sono in relazione con un reato conformemente
-all’articolo 305bis CP16, provengono da un crimine o sottostanno alla facoltà di
-disporre di un’organizzazione criminale (art. 260ter n. 1 CP), deve darne comunicazione senza indugio all’Ufficio di comunicazione in materia di riciclaggio di denaro
-secondo l’articolo 23 (Ufficio di comunicazione).
+a.
+
+21
+
+22
+
+23
+
+sa o ha il sospetto fondato che i valori patrimoniali oggetto di una relazione
+d’affari:
+1. sono in relazione con un reato ai sensi degli articoli 260ter numero 1 o
+305bis CP23,
+2. provengono da un crimine,
+
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
+
+5
+
+955.0
+
+Riciclaggio di denaro
+
+3.
+4.
+b.
+
+sottostanno alla facoltà di disporre di un’organizzazione criminale, o
+servono al finanziamento del terrorismo (art. 260quinquies cpv. 1 CP);
+
+interrompe le trattative per l’avvio di una relazione d’affari a causa di un
+sospetto fondato di cui alla lettera a,
+
+ne dà senza indugio comunicazione all’Ufficio di comunicazione in materia di riciclaggio di denaro secondo l’articolo 23 (Ufficio di comunicazione).24
+1bis Nelle comunicazioni di cui al capoverso 1 deve figurare il nome dell’intermediario finanziario. Il nome degli impiegati incaricati del caso può non esservi menzionato, purché l’Ufficio di comunicazione e la competente autorità di perseguimento
+penale possano prendere senza indugio contatto con loro.25
 2 Non soggiacciono all’obbligo di comunicazione gli avvocati e i notai che sotto-
 
 stanno al segreto professionale conformemente all’articolo 321 CP.
@@ -311,47 +384,103 @@ Blocco dei beni
 
 1 L’intermediario finanziario deve bloccare senza indugio i valori patrimoniali affi-
 
-datigli che sono oggetto della comunicazione.
+datigli che sono oggetto della comunicazione di cui all’articolo 9.26
 2 Deve protrarre il blocco dei beni fino a ricevimento di una decisione della compe-
 
 tente autorità di perseguimento penale, ma al massimo per cinque giorni feriali a
 contare dalla comunicazione all’Ufficio di comunicazione.
-3 Durante il blocco dei beni da lui disposto non può informare né gli interessati né
+3 ...27
 
-terzi in merito alla comunicazione.
-Art. 11
+Art. 10a28
+
+Divieto d’informazione
+
+1 Durante il blocco dei beni da lui deciso, l’intermediario finanziario non può infor-
+
+mare né gli interessati né terzi di aver effettuato una comunicazione di cui all’articolo 9.
+2 Se non può procedere lui stesso al blocco dei beni, può informare l’intermediario
+
+finanziario sottoposto alla presente legge in grado di procedervi.
+
+24
+
+25
+
+26
+
+27
+
+28
+
+6
+
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Abrogato dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, con effetto dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+
+955.0
+
+Legge
+
+3 Può altresì informare un altro intermediario finanziario sottoposto alla presente
+
+legge di aver effettuato una comunicazione di cui all’articolo 9, se ciò è necessario
+all’osservanza degli obblighi derivanti dalla presente legge e se entrambi gli intermediari finanziari:
+a.
+
+forniscono a un cliente servizi comuni nell’ambito della gestione dei suoi
+beni in virtù di una collaborazione convenuta per contratto; oppure
+
+b.
+
+appartengono al medesimo gruppo di società.
+
+4 L’intermediario finanziario che è stato informato in virtù del capoverso 2 o 3 sotto-
+
+stà al divieto d’informazione di cui al capoverso 1.
+Art. 1129
 
 Esclusione della responsabilità penale e civile
 
-L’intermediario finanziario che ha agito con la diligenza richiesta dalle circostanze
-non può essere perseguito per violazione del segreto d’ufficio, del segreto professionale o del segreto d’affari, né essere reso responsabile di una violazione di contratto
-in relazione alla comunicazione di cui all’articolo 9 della presente legge o conformemente all’articolo 305ter capoverso 2 CP17 e in relazione al blocco dei beni corrispondente.
+1 Chi in buona fede effettua una comunicazione di cui all’articolo 9 o procede a un
+
+blocco dei beni di cui all’articolo 10 non può essere perseguito per violazione del
+segreto d’ufficio, del segreto professionale o del segreto d’affari, né essere reso
+responsabile di una violazione di contratto.
+2 Il capoverso 1 si applica anche agli intermediari finanziari che effettuano comuni-
+
+cazioni ai sensi dell’articolo 305ter capoverso 2 CP30 e agli organismi di autodisciplina che effettuano denunce ai sensi dell’articolo 27 capoverso 4.
 
 Capitolo 3: Vigilanza
 Sezione 1: Disposizioni generali
-Art. 1218
+Art. 1231
 
 Competenza
 
 La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte
 degli intermediari finanziari compete:
+
+29
+
+30
+31
+
 a.
-16
-17
-18
 
 alla FINMA, per gli intermediari finanziari di cui all’articolo 2 capoverso 2
 lettere a–d;
-RS 311.0
-RS 311.0
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-5
-
-955.0
-
-Riciclaggio di denaro
 
 b.
 
@@ -365,14 +494,27 @@ per gli intermediari finanziari di cui all’articolo 2 capoverso 3:
 2. alla FINMA, sempreché gli intermediari finanziari non siano affiliati a
 un organismo riconosciuto di autodisciplina.
 
-Art. 1319
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+7
+
+955.0
+
+Riciclaggio di denaro
+
+Art. 1332
 Art. 14
 
 Obbligo di autorizzazione e di affiliazione
 
 1 Gli intermediati finanziari di cui all’articolo 2 capoverso 3 che non sono affiliati a
 
-un organismo riconosciuto di autodisciplina devono chiedere alla FINMA un’autorizzazione per l’esercizio della loro attività.20
+un organismo riconosciuto di autodisciplina devono chiedere alla FINMA un’autorizzazione per l’esercizio della loro attività.33
 2 L’autorizzazione viene rilasciata soltanto se l’intermediario finanziario:
 
 a.
@@ -393,50 +535,66 @@ derivanti dalla presente legge.
 3 Gli avvocati e i notai che esercitano l’attività d’intermediari finanziari devono affi-
 
 liarsi a un organismo di autodisciplina.
-Art. 1521
+Art. 1534
 
-Sezione 2: 22 Obbligo di comunicazione delle autorità di vigilanza
-Art. 16
-1 Se ne hanno il sospetto fondato, la FINMA e la Commissione federale delle case
+Sezione 2: 35 Obbligo di comunicazione delle autorità di vigilanza
+Art. 1636
+1 La FINMA e la Commissione federale delle case da gioco, se hanno il sospetto
 
-da gioco comunicano senza indugio all’Ufficio di comunicazione:
+fondato che:
+
+32
+33
+34
+35
+36
+
+37
+
+8
+
 a.
 
-19
-20
-21
-22
-
-6
-
-la commissione di un reato a sensi degli articoli 260ter numero 1, 305bis o
-305ter del Codice penale23;
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-955.0
-
-Legge
+sia stato commesso un reato ai sensi degli articoli 260ter numero 1, 305bis o
+305ter capoverso 1 CP37;
 
 b.
 
-la provenienza di origine criminale di beni patrimoniali; o
+valori patrimoniali provengano da un crimine;
 
 c.
 
-la facoltà per un’organizzazione criminale di disporre di beni patrimoniali.
+valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione
+criminale; o
 
-2 Tale obbligo sussiste soltanto nella misura in cui l’intermediario finanziario o l’or-
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
 
-ganismo di autodisciplina non ne abbiano già dato comunicazione.
+Legge
 
-Sezione 3: 24
+955.0
+
+d.
+
+valori patrimoniali servano al finanziamento del terrorismo (art. 260quinquies
+cpv. 1 CP),
+
+ne danno senza indugio comunicazione all’Ufficio di comunicazione.
+2 Tale obbligo sussiste soltanto nella misura in cui l’intermediario finanziario o
+
+l’organismo di autodisciplina non vi abbiano già adempiuto.
+
+Sezione 3: 38
 Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2
 capoverso 2
 Art. 17
@@ -448,20 +606,19 @@ diligenza e il loro adempimento.
 
 Sezione 3a:
 Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2
-capoverso 325
+capoverso 339
 Art. 18
 
-Compiti della FINMA26
+Compiti della FINMA40
 
 1 La FINMA ha i seguenti compiti nell’ambito della vigilanza sugli intermediari
 
-finanziari ai sensi dell’articolo 2 capoverso 3:27
+finanziari ai sensi dell’articolo 2 capoverso 3:41
 
-23
-24
-25
-26
-27
+38
+39
+40
+41
 
 a.
 
@@ -482,7 +639,6 @@ d.
 provvede affinché gli organismi di autodisciplina facciano applicare i loro
 regolamenti;
 
-RS 311.0
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 Introdotta dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
@@ -492,7 +648,7 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 95
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
-7
+9
 
 955.0
 
@@ -511,11 +667,11 @@ come pure delle persone cui ha rifiutato l’autorizzazione all’esercizio dell
 
 2 Può effettuare controlli sul posto. Può delegare i controlli a una società di audit ai
 
-sensi dell’articolo 19b.28
+sensi dell’articolo 19b.42
 3 Deve delegare i controlli sugli organismi di autodisciplina di avvocati e notai a una
 
-società di audit ai sensi dell’articolo 19b. Quest’ultima sottostà al segreto professionale come gli avvocati e i notai.29
-Art. 18a30
+società di audit ai sensi dell’articolo 19b. Quest’ultima sottostà al segreto professionale come gli avvocati e i notai.43
+Art. 18a44
 
 Elenco pubblico
 
@@ -525,8 +681,8 @@ capoverso 3 affiliati a un organizzazione di autodisciplina. Tale elenco è acce
 al pubblico in forma elettronica.
 2 La FINMA rende accessibili tali dati mediante una procedura di richiamo.
 
-Art. 1931
-Art. 19a32
+Art. 1945
+Art. 19a46
 
 Verifica
 
@@ -540,13 +696,13 @@ verifica e della FINMA.
 3 Se constata violazioni delle disposizioni legali in materia di vigilanza o altre irregolarità, la società di audit ne dà atto nel suo rapporto.
 4 La FINMA può effettuare essa stessa la verifica al posto della società di audit.
 
-28
-29
-30
-31
-32
+42
+43
+44
+45
+46
 
-8
+10
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
@@ -563,7 +719,7 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 95
 
 Legge
 
-Art. 19b33
+Art. 19b47
 
 Abilitazione delle società di audit
 
@@ -571,47 +727,49 @@ Abilitazione delle società di audit
 a.
 
 è abilitato come revisore ai sensi dell’articolo 5 o come impresa di revisione
-ai sensi dell’articolo 6 della legge del 16 dicembre 200534 sui revisori; e
+ai sensi dell’articolo 6 della legge del 16 dicembre 200548 sui revisori; e
 
 b.
 
 dispone delle conoscenze specialistiche e dell’esperienza necessarie per
 effettuare la verifica conformemente alla presente legge.
 
-Art. 2035
+Art. 2049
 
 Conseguenze della revoca dell’autorizzazione
 
-La revoca, fondata sull’articolo 37 della legge del 22 giugno 200736 sulla vigilanza
+La revoca, fondata sull’articolo 37 della legge del 22 giugno 200750 sulla vigilanza
 dei mercati finanziari, da parte della FINMA, dell’autorizzazione a un intermediario
 finanziario ai sensi dell’articolo 2 capoverso 3 ad essa direttamente sottoposto,
 determina lo scioglimento delle persone giuridiche e delle società in nome collettivo
 e in accomandita e la radiazione dal registro di commercio delle ditte individuali.
-Art. 21 e 2237
+Art. 21 e 2251
 
 Sezione 4:
 Ufficio di comunicazione in materia di riciclaggio di denaro
 Art. 23
 1 L’Ufficio di comunicazione in materia di riciclaggio di denaro è gestito
-dall’Ufficio federale di polizia38.
-2 L’Ufficio di comunicazione verifica le informazioni ricevute e prende i provvedimenti conformemente alla legge federale del 7 ottobre 199439 sugli uffici centrali di
+dall’Ufficio federale di polizia52.
+2 L’Ufficio di comunicazione verifica le informazioni ricevute e prende i provvedimenti conformemente alla legge federale del 7 ottobre 199453 sugli uffici centrali di
 polizia giudiziaria della Confederazione.
 3 L’Ufficio di comunicazione gestisce un proprio sistema di elaborazione dei dati in
 
 materia di riciclaggio di denaro.
-4 Se ha il sospetto fondato che sia stato commesso un reato ai sensi degli articoli
+4 L’Ufficio di comunicazione, se ha il sospetto fondato che:
 
-260ter numero 1, 305bis o 305ter CP40 oppure che i valori patrimoniali provengano da
-un crimine o sottostiano alla facoltà di disporre di un’organizzazione criminale,
+a.
 
-33
-34
-35
-36
-37
-38
-39
-40
+47
+48
+49
+50
+51
+52
+53
+54
+
+sia stato commesso un reato ai sensi degli articoli 260ter numero 1, 305bis o
+305ter capoverso 1 CP54;
 
 Introdotto dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
@@ -626,14 +784,27 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.
 RS 360
 RS 311.0
 
-9
+11
 
 955.0
 
 Riciclaggio di denaro
 
-l’Ufficio di comunicazione denuncia il fatto senza indugio alla competente autorità
-di perseguimento penale.
+b.
+
+valori patrimoniali provengano da un crimine;
+
+c.
+
+valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione
+criminale; o
+
+d.
+
+valori patrimoniali servano al finanziamento del terrorismo (art. 260quinquies
+cpv. 1 CP),
+
+denuncia senza indugio il fatto alla competente autorità di perseguimento penale.55
 
 Sezione 5: Organismi di autodisciplina
 Art. 24
@@ -661,9 +832,9 @@ controllo:
 
 2 Gli organismi di autodisciplina dell’impresa «La Posta Svizzera» ai sensi della
 
-legge del 30 aprile 199741 sulle poste e delle Ferrovie federali svizzere ai sensi della
-legge federale del 20 marzo 199842 sulle Ferrovie federali svizzere devono essere
-indipendenti dalla direzione.43
+legge del 30 aprile 199756 sulle poste e delle Ferrovie federali svizzere ai sensi della
+legge federale del 20 marzo 199857 sulle Ferrovie federali svizzere devono essere
+indipendenti dalla direzione.58
 Art. 25
 
 Regolamento
@@ -672,13 +843,28 @@ Regolamento
 2 Il regolamento concreta gli obblighi di diligenza degli intermediari finanziari affi-
 
 liati, disciplinati dal capitolo 2, e stabilisce il modo in cui essi devono essere adempiuti.
+
+55
+
+56
+57
+58
+
+12
+
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 783.0
+RS 742.31
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+955.0
+
+Legge
+
 3 Il regolamento determina inoltre:
-
-41
-42
-43
-
-10
 
 a.
 
@@ -692,15 +878,6 @@ c.
 
 sanzioni adeguate.
 
-RS 783.0
-RS 742.31
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-955.0
-
-Legge
-
 Art. 26
 
 Elenchi
@@ -708,9 +885,9 @@ Elenchi
 1 Gli organismi di autodisciplina tengono gli elenchi degli intermediari finanziari
 
 affiliati e delle persone alle quali è negata l’affiliazione.
-2 Comunicano tali elenchi, come pure ogni loro modifica, alla FINMA.44
+2 Comunicano tali elenchi, come pure ogni loro modifica, alla FINMA.59
 
-Art. 2745
+Art. 2760
 
 Scambio di informazioni e obbligo di denuncia
 
@@ -738,58 +915,63 @@ l’avvio di procedimenti di sanzione che possono concludersi con l’esclusione
 3 Fanno rapporto almeno una volta all’anno alla FINMA sulla loro attività nell’am-
 
 bito della presente legge e le trasmettono un elenco delle decisioni di sanzione emanate durante il periodo oggetto del rapporto.
-4 Se ne hanno il sospetto fondato, gli organismi di autodisciplina comunicano senza
+4 Gli organismi di autodisciplina, se hanno il sospetto fondato che:
 
-indugio all’Ufficio di comunicazione:
 a.
 
-la commissione di un reato ai sensi degli articoli 260ter numero 1, 305bis o
-305ter del Codice penale46;
+sia stato commesso un reato ai sensi degli articoli 260ter numero 1 o 305bis
+CP61;
 
 b.
 
-la provenienza di origine criminale di beni patrimoniali; o
+valori patrimoniali provengano da un crimine;
 
 c.
 
-la facoltà per un’organizzazione criminale di disporre di beni patrimoniali.
+valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione
+criminale; o
 
-5 L’obbligo in virtù del capoverso 4 decade se un intermediario finanziario affiliato a
+d.
 
-un organismo di autodisciplina ne ha già dato comunicazione.
-Art. 2847
+valori patrimoniali servano al finanziamento del terrorismo (art. 260quinquies
+cpv. 1 CP),
 
-Revoca del riconoscimento
-
-1 La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fon-
-
-dandosi sull’articolo 37 della legge del 22 giugno 200748 sulla vigilanza dei mercati
-finanziari, senza previa comminatoria.
-2 In caso di revoca del riconoscimento a un organismo di autodisciplina, gli inter-
-
-mediari finanziari che gli sono affiliati sono sottoposti alla vigilanza diretta della
-FINMA.
-44
-45
-46
-47
-48
+denunciano senza indugio il fatto all’Ufficio di comunicazione.62
+59
+60
+61
+62
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 RS 311.0
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-RS 956.1
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
 
-11
+13
 
 955.0
 
 Riciclaggio di denaro
 
+5 L’obbligo di cui al capoverso 4 decade se un intermediario finanziario affiliato a
+
+un organismo di autodisciplina vi ha già adempiuto.63
+Art. 2864
+
+Revoca del riconoscimento
+
+1 La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fon-
+
+dandosi sull’articolo 37 della legge del 22 giugno 200765 sulla vigilanza dei mercati
+finanziari, senza previa comminatoria.
+2 In caso di revoca del riconoscimento a un organismo di autodisciplina, gli inter-
+
+mediari finanziari che gli sono affiliati sono sottoposti alla vigilanza diretta della
+FINMA.
 3 Tali intermediari finanziari sottostanno all’obbligo di autorizzazione ai sensi del-
 
 l’articolo 14 se non si affiliano entro il termine di due mesi a un altro organismo di
@@ -802,65 +984,130 @@ organismo di autodisciplina è stato revocato il riconoscimento.
 Capitolo 4: Assistenza amministrativa
 Sezione 1: Collaborazione tra autorità svizzere
 Art. 29
+
+Scambio di informazioni tra autorità66
+
 1 La FINMA, la Commissione federale delle case da gioco e l’Ufficio di comunica-
 
 zione possono comunicarsi reciprocamente tutte le informazioni e trasmettersi tutti i
-documenti necessari all’applicazione della presente legge.49
-2 Le autorità cantonali di perseguimento penale comunicano all’Ufficio di comuni-
-
-cazione tutte le procedure pendenti relative agli articoli 260ter numero 1, 305bis e
-305ter CP50 e gli inviano le proprie sentenze e decisioni di non luogo a procedere.
+documenti necessari all’applicazione della presente legge.67
+2 …68
 3 L’Ufficio di comunicazione comunica alla FINMA e alla Commissione federale
 
-delle case da gioco le decisioni delle autorità cantonali di perseguimento penale.51
+delle case da gioco le decisioni delle autorità cantonali di perseguimento penale.69
 
-Sezione 2: Collaborazione con autorità straniere
-Art. 30 e 3152
-Art. 32
+63
 
-Ufficio di comunicazione
+64
+65
+66
 
-1 Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perse-
+67
+68
 
-guimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del
-7 ottobre 199453 sugli uffici centrali di polizia giudiziaria della Confederazione.
-2 L’Ufficio di comunicazione può inoltre comunicare dati personali ad autorità estere
+69
 
-analoghe, qualora una legge o un trattato internazionale lo preveda o se:
+14
 
-49
-50
-51
-52
-53
-
-12
-
-a.
-
-l’informazione è chiesta esclusivamente ai fini della lotta contro il riciclaggio di denaro;
-
-b.
-
-dev’essere motivata una domanda svizzera d’informazione; o
-
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-RS 311.0
+RS 956.1
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
-RS 360
+Abrogato dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, con effetto dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+
+955.0
 
 Legge
 
+Art. 29a70
+
+Autorità penali
+
+1 Le autorità penali comunicano quanto prima all’Ufficio di comunicazione tutti i
+
+procedimenti pendenti relativi agli articoli 260ter numero 1, 260quinquies capoverso 1,
+305bis e 305ter capoverso 1 CP71. Gli inviano quanto prima le loro sentenze e decisioni di non luogo a procedere, con le relative motivazioni.
+2 Le autorità penali comunicano inoltre senza indugio all’Ufficio di comunicazione
+le decisioni che hanno pronunciato in base alle denunce loro trasmesse dallo stesso.
+3 Le autorità penali possono fornire alla FINMA e alla Commissione federale delle
+
+case da gioco tutte le informazioni e i documenti di cui queste necessitano per
+l’adempimento dei loro compiti, sempreché il procedimento penale non ne sia intralciato.
+4 La FINMA e la Commissione federale delle case da gioco coordinano gli eventuali
+
+interventi nei confronti di un intermediario finanziario con le competenti autorità di
+perseguimento penale. Consultano le competenti autorità di perseguimento penale
+prima di un’eventuale trasmissione delle informazioni e dei documenti ricevuti.
+
+Sezione 2: Collaborazione con autorità straniere
+Art. 30 e 3172
+Art. 32
+
+…73
+
+1 Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perseguimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del
+7 ottobre 199474 sugli uffici centrali di polizia giudiziaria della Confederazione.
+2 L’Ufficio di comunicazione può inoltre comunicare dati personali ad autorità estere
+
+analoghe, qualora una legge o un trattato internazionale lo preveda o se:
+a.75 l’informazione è chiesta esclusivamente ai fini della lotta contro il riciclaggio di denaro o contro il finanziamento del terrorismo (art. 260quinquies cpv. 1
+CP76);
+b.
+70
+
+71
+72
+73
+
+74
+75
+
+76
+
+dev’essere motivata una domanda svizzera d’informazione; o
+
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
+Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
+Abrogata dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, con effetto dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 360
+Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
+RS 311.0
+
+15
+
 955.0
+
+Riciclaggio di denaro
 
 c.
 
 la comunicazione avviene nell’interesse della persona in causa e questa vi ha
 acconsentito o il suo consenso può, secondo le circostanze, essere presunto.
+
+3 Esso non può comunicare alle autorità estere di perseguimento penale di cui al
+
+capoverso 1 né alle autorità estere di cui al capoverso 2 il nome degli intermediari
+finanziari dai quali ha ricevuto comunicazioni ai sensi dell’articolo 9 o il nome degli
+impiegati di tali intermediari.77
 
 Capitolo 5: Trattamento di dati personali
 Art. 33
@@ -868,7 +1115,7 @@ Art. 33
 Principio
 
 Il trattamento di dati personali è disciplinato dalla legge federale del 19 giugno
-199254 sulla protezione dei dati.
+199278 sulla protezione dei dati.
 Art. 34
 
 Collezioni di dati in rapporto con l’obbligo di comunicazione
@@ -879,10 +1126,10 @@ documenti relativi alla comunicazione.
 2 Possono trasmettere dati provenienti da tali collezioni unicamente alla FINMA,
 
 alla Commissione federale delle case da gioco, agli organismi di autodisciplina,
-all’Ufficio di comunicazione e all’autorità di perseguimento penale.55
+all’Ufficio di comunicazione e all’autorità di perseguimento penale.79
 3 Il diritto d’accesso delle persone interessate previsto dall’articolo 8 della legge
 
-federale del 19 giugno 199256 sulla protezione dei dati è escluso durante il blocco
+federale del 19 giugno 199280 sulla protezione dei dati è escluso durante il blocco
 dei beni di cui all’articolo 10 capoversi 1 e 2.
 4 I dati devono essere distrutti cinque anni dopo l’avvenuta comunicazione.
 
@@ -892,22 +1139,24 @@ Trattamento dei dati da parte dell’Ufficio di comunicazione
 
 1 Il trattamento di dati personali da parte dell’Ufficio di comunicazione è discipli-
 
-nato dalla legge federale del 7 ottobre 199457 sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8
-della legge federale del 13 giugno 200858 sui sistemi d’informazione di polizia della
-Confederazione.59
-2 Lo scambio di informazioni tra l’Ufficio di comunicazione e la FINMA, la Com-
+nato dalla legge federale del 7 ottobre 199481 sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8
+della legge federale del 13 giugno 200882 sui sistemi d’informazione di polizia della
+Confederazione.83
 
-missione federale delle case da gioco e le autorità di perseguimento penale può
-essere effettuato mediante una procedura di richiamo (collegamento in linea).60
+77
 
-54
-55
-56
-57
-58
-59
-60
+78
+79
+80
+81
+82
+83
 
+16
+
+Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle
+Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009
+(RU 2009 361 367; FF 2007 5687).
 RS 235.1
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
@@ -916,16 +1165,16 @@ RS 360
 RS 361
 Nuovo testo giusta il n. 9 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di
 polizia della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
-Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-13
 
 955.0
 
-Riciclaggio di denaro
+Legge
 
-Art. 35a61
+2 Lo scambio di informazioni tra l’Ufficio di comunicazione e la FINMA, la Com-
+
+missione federale delle case da gioco e le autorità di perseguimento penale può
+essere effettuato mediante una procedura di richiamo (collegamento in linea).84
+Art. 35a85
 
 Verifica
 
@@ -959,8 +1208,8 @@ dell’assistenza giudiziaria internazionale in materia penale.
 ciascun sistema d’informazione.
 
 Capitolo 6: Disposizioni penali e rimedi giuridici
-Art. 3662
-Art. 3763
+Art. 3686
+Art. 3787
 
 Violazione dell’obbligo di comunicazione
 
@@ -971,15 +1220,16 @@ l’obbligo di comunicazione previsto dall’articolo 9.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
 è di almeno 10 000 franchi.
-Art. 38 a 4064
+Art. 38 a 4088
 
-61
-62
-63
-64
+84
+85
+86
+87
+88
 
-14
-
+Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 Introdotto dal n. 9 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia
 della Confederazione, in vigore dal 5 dic. 2008 (RS 361).
 Abrogato dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
@@ -989,12 +1239,14 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 95
 Abrogati dal n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.1).
 
+17
+
 955.0
 
-Legge
+Riciclaggio di denaro
 
 Capitolo 7: Disposizioni finali
-Art. 4165
+Art. 4189
 
 Esecuzione
 
@@ -1033,19 +1285,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 199866
+Data dell’entrata in vigore: 1° aprile 199890
 
-65
-66
+89
+90
+
+18
 
 Nuovo testo giusta il n. 17 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 DCF del 16 mar. 1998 (RU 1998 904).
-
-15
-
-955.0
-
-16
-
-Riciclaggio di denaro
