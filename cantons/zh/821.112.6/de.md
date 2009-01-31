@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.6"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2006 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und die Verlängerung der Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich sowie der Zusatzvereinbarungen vom 1. April 2001 / 1. April 2002 / 1. April 2003 und vom 22. Juni 2004"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/131659/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/131663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23431"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ B. I. Die im Amtsblatt Nr. 50 vom 15. Dezember 2006 veröffentlichten Bestimmung
 Gesamtarbeitsvertrag für das Gipsergewerbe der Stadt Zürich vom
 31. März 19992 werden allgemein verbindlich erklärt.13
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 1
 
@@ -53,21 +53,21 @@ alle Betriebe und Betriebsteile (einschliesslich Immobilienfirmen mit
 entsprechenden Abteilungen), Subunternehmer und selbstständigen
 Akkordanten, die Arbeitnehmende beschäftigen und die in der Stadt
 Zürich Gipserarbeiten ausführen oder ausführen lassen.
-IV. Zum Gipsergewerbe gehören die Berufe: Gipser, Verputzer,
+IV. 1 Zum Gipsergewerbe gehören die Berufe: Gipser, Verputzer,
 Stuckateur, Grundeur, Trockenbauer (Leichtbausysteme), Fassadenisoleur.
-Zu den Berufsarbeiten des Gipsers gehören: Wand-, Decken- und
+2 Zu den Berufsarbeiten des Gipsers gehören: Wand-, Decken- und
 Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze und Stuckaturen, Sanieren von Bauten und Schützen
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
-V. Die allgemein verbindlich erklärten Bestimmungen gelten für
-alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
+V. 1 Die allgemein verbindlich erklärten Bestimmungen gelten
+für alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer (einschliesslich Lehrlingen) der in Ziffern III und
 IV aufgeführten Betriebe und Betriebsteile. Ausgenommen sind:
 a. das kaufmännische Personal,
 b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
 Geschäftsführer und Laufpoliere),
 c. Berufschauffeure.
-Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
+2 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
 unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
 VI. Die allgemein verbindlich erklärten Bestimmungen der Zusatzvereinbarung über die Arbeits- und Lohnbedingungen im Sinne von
 Artikel 2 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und
@@ -88,7 +88,7 @@ C. Dieser Beschluss tritt nach Genehmigung durch den Bund10 und
 der anschliessenden Publikation im Amtsblatt11 auf den Ersten des
 darauf folgenden Monats in Kraft12 und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die
 Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen7 bis zum
-31. März 200814.
+31. März 200814, 15.
 
 1
 
@@ -109,8 +109,9 @@ vom 1. April 2006 zum Gesamtarbeitsvertrag vom 31. März 1999 können bei der
 Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 8090 Zürich, bezogen werden.
 14 Verlängert bis 31. März 2009 (OS 63, 96).
+15 Verlängert bis 31. März 2011 (OS 64, 66).
 2
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 3
