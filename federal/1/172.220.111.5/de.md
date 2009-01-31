@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Verordnung vom 10. Juni 2004 über die Stellen- und Personalbewirtschaftung im Rahmen von Entlastungsprogrammen und Reorganisationen"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Stellen- und Personalbewirtschaftung im Rahmen
 von Entlastungsprogrammen und Reorganisationen
-vom 10. Juni 2004 (Stand am 1. Januar 2008)
+vom 10. Juni 2004 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absätze 5–8, 31 Absätze 3–5 und 37 des
@@ -136,12 +136,11 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 Stellen- und Personalbewirtschaftung im Rahmen von
 Entlastungsprogrammen und Reorganisationen
 
-c.
-
 172.220.111.5
 
-die neue Arbeit nach gebührender Einführung mit einer Beurteilung A verrichtet werden kann; Vorbildung, Sprache und Alter sind zu berücksichtigen.
-
+c.7 die neue Arbeit nach gebührender Einführung mit einer Beurteilung der
+Stufe 3 verrichtet werden kann; Vorbildung, Sprache und Alter sind zu
+berücksichtigen.
 2 Stellen ausserhalb der Bundesverwaltung sind zumutbar, wenn die allgemeinen
 
 Anstellungsbedingungen und die Bedingungen für den Stellenwechsel vergleichbar
@@ -152,7 +151,7 @@ Art. 6
 Job-Center
 Departement und die Bundeskanzlei können bei Bedarf ein Job-Center
 
-bilden.7
+bilden.8
 2 Das Job-Center:
 
 a.
@@ -164,13 +163,16 @@ b.
 
 berät, vermittelt und koordiniert bei der Stellensuche;
 
-c.8 sorgt zusammen mit den zuständigen Personaldiensten für die notwendige
+c.9
+
+sorgt zusammen mit den zuständigen Personaldiensten für die notwendige
 Umschulung und die gezielte Weiterbildung der betroffenen Angestellten;
+
 d.
 
 koordiniert und steuert die arbeitgeberseitigen Massnahmen.
 
-3 …9
+3 …10
 
 Art. 7
 
@@ -192,14 +194,14 @@ Monitoring und Berichterstattung
 
 Kosten und Wirkung der Stellen- und Personalbewirtschaftung überprüft und Stellenbestände gesteuert werden können. Es berichtet mindestens einmal jährlich auf
 dem Dienstweg dem Bundesrat und den Aufsichtskommissionen der eidgenössischen Räte.
-2 Die Verwaltungseinheiten sind gehalten, alle für das Monitoring und die Berichter-
-
-stattung massgeblichen Daten dem EPA zugänglich zu machen.
 
 7
 8
 9
+10
 
+Fassung gemäss Ziff. I 2 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6635).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -210,16 +212,20 @@ Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
 3
 
 172.220.111.5
-Art. 9
 
 Bundespersonal
+
+2 Die Verwaltungseinheiten sind gehalten, alle für das Monitoring und die Berichter-
+
+stattung massgeblichen Daten dem EPA zugänglich zu machen.
+Art. 9
 
 Finanzierung
 
 1 Die
 
 Departemente und die Bundeskanzlei finanzieren ihre Massnahmen nach
-dieser Verordnung.10
+dieser Verordnung.11
 
 2 Die Verwaltungseinheiten reservieren für Umschulungen und gezielte Weiterbil-
 
@@ -231,8 +237,8 @@ Ausführungsbestimmungen
 
 Das EFD kann nach Anhörung der übrigen Departemente und der Bundeskanzlei die
 zum Vollzug dieser Verordnung erforderlichen Bestimmungen erlassen.
-Art. 10a11
-Art. 1112
+Art. 10a12
+Art. 1113
 
 Inkrafttreten und Geltungsdauer
 
@@ -241,9 +247,9 @@ Inkrafttreten und Geltungsdauer
 2008.
 2 Die Geltungsdauer wird bis zum 31. Dezember 2010 verlängert.
 
-10
 11
 12
+13
 
 4
 
