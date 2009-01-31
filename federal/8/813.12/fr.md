@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20081101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 1er novembre 2008)
+du 18 mai 2005 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -1674,8 +1674,9 @@ Fiche de données de sécurité
 
 Une fiche de données de sécurité doit être établie, remise ou fournie ultérieurement
 conformément aux art. 7 et 51 à 55 OChim49 pour tout produit biocide ou substance
-active destinée à être incorporée dans un produit biocide; lorsque l’OChim parle de
-fabricant, il faut entendre par analogie le demandeur.
+active destinée à être incorporée dans un produit biocide; il n’est pas nécessaire d’y
+joindre les scénarios d’exposition exigés selon l’art. 53, al. 1bis OChim; lorsque
+l’OChim parle de fabricant, il faut entendre par analogie le demandeur.
 
 46
 47
@@ -1687,8 +1688,8 @@ fabricant, il faut entendre par analogie le demandeur.
 JOCE no L 262 du 17.10.2000, p. 21
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RS 814.911).
-Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
-(RO 2007 851).
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 14 janv. 2009, en vigueur depuis le
+1er fév. 2009 (RO 2009 401).
 RS 813.11
 
 813.12
@@ -1890,7 +1891,7 @@ humain;
 
 c.
 
-le Secrétariat d’Etat à l’économie (SECO), pour la protection des travailleurs;
+le Secrétariat d’Etat à l’économie, pour la protection des travailleurs;
 
 d.
 
@@ -2272,9 +2273,11 @@ Date d’inscription
 
 8
 
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. les produits autorisés à des fins industrielles et/ou
-professionnelles doivent être utilisés avec un équipement de protection personnel approprié,
+professionnelles doivent être utilisés avec un
+équipement de protection personnel approprié,
 2. compte tenu des risques observés pour le sol, des
 mesures appropriées visant à atténuer les risques
 doivent être prises pour protéger cet aspect,
@@ -2351,7 +2354,8 @@ Date d’inscription
 
 14
 
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. la concentration nominale de la substance active
 dans les produits ne doit pas excéder 0,0025 % p/p
 et seuls les appâts prêts à l’emploi sont autorisés,
@@ -2367,8 +2371,11 @@ une aversion et, s’il y a lieu, un colorant,
 des animaux non cibles et de l’environnement est
 minimisée par l’examen et l’application de toutes les
 mesures d’atténuation des risques disponibles et
-appropriées. Celles-ci incluent notamment la restriction du produit au seul usage professionnel, la fixation d’une limite maximale applicable aux dimensions du conditionnement et l’obligation d’utiliser
-des caisses d’appâts inviolables et scellées.
+appropriées. Celles-ci incluent notamment la
+restriction du produit au seul usage professionnel, la
+fixation d’une limite maximale applicable aux
+dimensions du conditionnement et l’obligation
+d’utiliser des caisses d’appâts inviolables et scellées.
 
 3. les étiquettes et/ou les fiches de données de sécurité
 des produits autorisés pour une utilisation industrielle doivent indiquer que le bois traité doit être
@@ -2497,10 +2504,10 @@ mis sur le marché
 
 1er février 2010
 
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. le produit ne peut être vendu qu’à des professionnels
 qualifiés et ne peut être utilisé que par des professionnels qualifiés,
-2. des mesures visant à atténuer les risques doivent être
 
 Lorsque les OE examinent une demande d’autorisation
 pour un produit conformément aux art. 11 et 17 OPBio,
@@ -2516,14 +2523,17 @@ les risques identifiés.
 L’autorisation pour un produit ne peut être accordée
 que lorsque la demande apporte la preuve que les
 risques peuvent être réduits à un niveau acceptable.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. étant donné les risques auxquels peuvent être
 exposés les travailleurs, les produits ne peuvent être
 utilisés tout au long de l’année sans que des données
-relatives à l’absorption par voie cutanée soient fournies afin de démontrer qu’il n’existe pas de risque
-lié à l’exposition chronique,
+relatives à l’absorption par voie cutanée soient
+fournies afin de démontrer qu’il n’existe pas de
+risque lié à l’exposition chronique,
 2. les produits destinés à un usage industriel doivent
-être utilisés avec un équipement de protection individuelle approprié.
+être utilisés avec un équipement de protection
+individuelle approprié.
 
 Type Dispositions particulières
 de
@@ -2574,7 +2584,8 @@ exposés les travailleurs, les produits autorisés à des
 fins industrielles et/ou professionnelles doivent être
 utilisés avec un équipement de protection individuelle approprié, à moins qu’il puisse être prouvé
 dans la demande d’autorisation du produit que les
-risques pour les utilisateurs industriels et/ou professionnels peuvent être ramenés à un niveau acceptable par d’autres moyens,
+risques pour les utilisateurs industriels et/ou professionnels peuvent être ramenés à un niveau
+acceptable par d’autres moyens,
 2. compte tenu des risques mis en évidence pour le sol
 et les eaux, des mesures appropriées visant à atténuer les risques doivent être prises pour protéger ces
 différents milieux. Les étiquettes et/ou les fiches de
@@ -2586,7 +2597,9 @@ pertes directes dans le sol ou dans les eaux, et que
 les pertes doivent être récupérées en vue de leur
 réutilisation ou de leur élimination.
 
-prévues pour les opérateurs et les personnes présentes,
+2. des mesures visant à atténuer les risques doivent être
+prévues pour les opérateurs et les personnes
+présentes,
 3. les concentrations de fluorure de sulfuryle dans les
 hautes couches de la troposphère doivent être surveillées,
 4. les rapports relatifs à la surveillance visée au point 3
@@ -2645,12 +2658,15 @@ Les autorisations sont soumises aux conditions
 suivantes:
 1. compte tenu des risques possibles pour l’environnement et les travailleurs, les produits ne sont pas
 utilisés dans d’autres systèmes que les systèmes industriels totalement automatisés et fermés, à moins
-que la demande d’autorisation du produit ne démontre que les risques peuvent être ramenés à un niveau
-acceptable conformément aux art. 11 et 17 OPBio,
+que la demande d’autorisation du produit ne
+démontre que les risques peuvent être ramenés à un
+niveau acceptable conformément aux art. 11 et
+17 OPBio,
 2. étant donné les risques auxquels peuvent être
 exposés les travailleurs, les produits doivent être
 utilisés avec un équipement de protection individuelle approprié, à moins que la demande
-d’autorisation du produit ne démontre que les risques pour les utilisateurs peuvent être ramenés
+d’autorisation du produit ne démontre que les
+risques pour les utilisateurs peuvent être ramenés
 à un niveau acceptable par d’autres moyens,
 3. compte tenu des risques d’exposition des enfants en
 bas âge, les produits ne sont pas utilisés pour le
@@ -2701,12 +2717,15 @@ exposés les travailleurs, les produits autorisés à des
 fins industrielles et/ou professionnelles doivent être
 utilisés avec un équipement de protection individuelle approprié, à moins qu’il puisse être prouvé
 dans la demande d’autorisation du produit que les
-risques pour les utilisateurs industriels et/ou professionnels peuvent être ramenés à un niveau acceptable par d’autres moyens,
+risques pour les utilisateurs industriels et/ou
+professionnels peuvent être ramenés à un niveau
+acceptable par d’autres moyens,
 2. compte tenu des risques mis en évidence pour le sol
-et les eaux, des mesures appropriées visant à atténuer les risques doivent être prises pour protéger ces
-différents milieux. Les étiquettes et/ou les fiches de
-données de sécurité des produits autorisés pour une
-utilisation industrielle indiquent
+et les eaux, des mesures appropriées visant à
+atténuer les risques doivent être prises pour protéger
+ces différents milieux. Les étiquettes et/ou les fiches
+de données de sécurité des produits autorisés pour
+une utilisation industrielle indiquent
 notamment que le bois, après traitement, doit être
 stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes directes dans le sol ou
 dans les eaux, et que les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination,
@@ -2754,13 +2773,16 @@ Date d’inscription
 1er juillet 2010
 8
 
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. étant donné les risques auxquels peuvent être
 exposés les travailleurs, les produits autorisés à des
 fins industrielles et/ou professionnelles doivent être
 utilisés avec un équipement de protection individuelle approprié, à moins qu’il puisse être prouvé
 dans la demande d’autorisation du produit que les
-risques pour les utilisateurs industriels et/ou professionnels peuvent être ramenés à un niveau acceptable par d’autres moyens,
+risques pour les utilisateurs industriels et/ou
+professionnels peuvent être ramenés à un niveau
+acceptable par d’autres moyens,
 2. compte tenu des risques mis en évidence pour le sol
 et les eaux, des mesures appropriées visant à atténuer les risques doivent être prises pour protéger ces
 différents milieux. Les étiquettes et/ou les fiches de
@@ -2769,7 +2791,8 @@ utilisation industrielle indiquent notamment que le
 bois après traitement doit être stocké sous abri ou
 sur une surface en dur imperméable pour éviter des
 pertes directes dans le sol ou dans les eaux, et que
-les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination,
+les pertes doivent être récupérées en vue de leur
+réutilisation ou de leur élimination,
 3. en outre, les produits ne sont pas autorisés pour le
 traitement in situ du bois à l’extérieur et pour le bois
 qui sera exposé aux intempéries, à moins que n’aient
