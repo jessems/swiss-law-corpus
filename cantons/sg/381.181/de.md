@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/181065/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/181067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -68,12 +68,6 @@ St.Gallen
 
 74
 
-Bürgerspital St.Gallen Tagesheim
-
-St.Gallen
-
-3
-
 Altersheim Singenberg
 
 St.Gallen
@@ -116,6 +110,12 @@ St.Gallen
 
 55
 
+Verein Altersheime Sömmerli
+
+St.Gallen
+
+130
+
 1
 Wahlkreis St.Gallen
 alle
@@ -141,20 +141,14 @@ Pflegestufen
 alle
 Pflegestufen
 
-Verein Altersheime Sömmerli
-
-St.Gallen
-
-130
-
-alle
-Pflegestufen
-
 Kursana Residenz
 
 St.Gallen
 
 64
+
+alle
+Pflegestufen
 
 Alterswohnheim Raphael
 
@@ -242,8 +236,6 @@ St.Gallen
 
 108
 
-alle
-Pflegestufen
 alle
 Pflegestufen
 alle
@@ -369,26 +361,29 @@ Alters- und Pflegeheim Hof Haslach Au
 
 Alters- und Pflegeheim Städtli
 
-42
-
 Berneck
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+42
 
 Alterswohn- und Pflegeheim
 Verahus
-Alters- und Pflegeheim Rheinauen
 
 Balgach
 
 52
+
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
+Alters- und Pflegeheim Rheinauen
 
 Diepoldsau
 
@@ -471,7 +466,7 @@ Altersheim Gärbi
 
 Buchs
 
-80
+100
 
 Sevelen
 
@@ -544,12 +539,18 @@ Knoblisbühl
 
 15
 
+Alters- und Pflegeheim Aeschen
+
 Amden
 
 22
 
-alle
-Pflegestufen
+Alters- und Pflegeheim Pelikan
+
+Weesen
+
+43
+
 alle
 Pflegestufen
 alle
@@ -611,16 +612,10 @@ Pflegestufen
 
 6
 Wahlkreis See-Gaster
-Alters- und Pflegeheim Aeschen
-
 alle
 Pflegestufen
-
-Alters- und Pflegeheim Pelikan
-
-Weesen
-
-43
+alle
+Pflegestufen
 
 Alters- und Pflegeheim St.Josef
 
@@ -774,8 +769,6 @@ alle
 Pflegestufen
 alle
 Pflegestufen
-alle
-Pflegestufen
 
 7
 Wahlkreis Toggenburg
@@ -850,51 +843,66 @@ Kirchberg
 
 80
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Residenz Rosenau
 
 Kirchberg
 
+71
+
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 Alters- und Pflegeheim Mogelsberg Mogelsberg
 
-71
 38
 
 alle
 Pflegestufen
+
 alle
 Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen11
 
 8
 Wahlkreis Wil
+
 Dörfli Seniorenwohnsitz AG
 
 Schwarzenbach
@@ -937,7 +945,7 @@ Wil
 
 96
 
-Pflegeheim Wil
+Pflegeheim Fürstenau Wil12
 
 Wil
 
@@ -994,41 +1002,31 @@ Pflegestufen
 alle
 Pflegestufen
 alle
-Pflegestufen10
-alle
 Pflegestufen
 alle
 Pflegestufen
 alle
 Pflegestufen
 alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen11
+Pflegestufen13
 
 1 nGS 40-75. Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005,
 1695; in Vollzug ab 1. September2005. Geändert durch Nachtrag vom
 3. Oktober 2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 4249; III. Nachtrag vom 30. Mai 2007, nGS 42-97; IV. Nachtrag vom
-18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136.
+18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136; VI. Nachtrag vom 3. Februar 2009, nGS 44-71.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss V. Nachtrag
+7 Fassung gemäss VI. Nachtrag
 8 Fassung gemäss IV. Nachtrag
-9 Fassung gemäss IV. Nachtrag
-10 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
+9 Fassung gemäss VI. Nachtrag.
+10 Fassung gemäss VI. Nachtrag
+11 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
 Betagten- und Pflegeheime VBP und santésuisse St.Gallen-Thurgau-Glarus
 festgelegten Zulassungsbedingungen für Institutionen sind einzuhalten.
-11 Die im Tarifvertrag zwischen santésuisse Ostschweiz und dem Verband
+12 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
+13 Die im Tarifvertrag zwischen santésuisse Ostschweiz und dem Verband
 der Betagten- und Pflegeheime St.Gallen festgelegten
 Zulassungsbedingungen sind einzuhalten.
