@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFI
 sur les connaissances techniques requises
 pour la remise des substances et des préparations
 particulièrement dangereuses
-du 28 juin 2005 (Etat le 1er janvier 2008)
+du 28 juin 2005 (Etat le 1er février 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 81 de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)1,
@@ -150,15 +150,32 @@ visées à l’annexe 2.
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
+3 L’OFSP entend les autorités cantonales d’exécution.2
+2
 
 2
+
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 445).
 
 Remise des substances et des préparations particulièrement dangereuses.
 Connaissances techniques requises
 
-Art. 6
+Art. 5a3
 
 813.131.21
+
+Refus de la reconnaissance
+
+1 L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des
+
+connaissances de base même lorsque les exigences de l’art. 5 sont formellement
+remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction
+qu’une personne ne dispose pas des connaissances de base qu’elle fait valoir ou ne
+sait pas les mettre en pratique.
+2 La personne a le droit d’être entendue avant qu’une décision soit rendue.
+
+Art. 6
 
 Acquisition des connaissances de base et examen
 
@@ -214,6 +231,8 @@ des documents visés à l’al. 2.
 visées à l’art. 6, al. 2 et 3.
 5 L’OFSP tient une liste:
 
+3
+
 a.
 
 des organes d’examen reconnus;
@@ -221,6 +240,15 @@ des organes d’examen reconnus;
 b.
 
 des examens et des programmes de formation publiés.
+
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 445).
+
+3
+
+813.131.21
+
+Produits chimiques
 
 6 Il vérifie régulièrement si les organes d’examen reconnus remplissent toujours les
 
@@ -232,18 +260,11 @@ Emoluments
 1 Les émoluments perçus par les organes d’examen sanctionnant les connaissances
 
 de base sont régis par l’annexe 3, ch. 5.
-
-3
-
-813.131.21
-
-Produits chimiques
-
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques2.
-Art. 93
+aux produits chimiques4.
+Art. 95
 Art. 10
 
 Dispositions transitoires
@@ -275,8 +296,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-2
-3
+4
+5
 
 4
 
@@ -319,8 +340,8 @@ rapport avec l’utilisation des produits chimiques.
 
 Mentionner les devoirs particuliers liés à la remise en vertu de l’OChim, de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques4, de l’ordonnance du 18 mai 2005 sur les produits biocides5 et de
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires6.
+chimiques6, de l’ordonnance du 18 mai 2005 sur les produits biocides7 et de
+l’ordonnance du 18 mai 2005 sur les produits phytosanitaires8.
 
 1.5
 
@@ -349,9 +370,9 @@ des phrases R et S).
 Citer et expliquer les exigences supplémentaires relatives à l’étiquetage des
 produits phytosanitaires et des produits biocides.
 
-4
-5
 6
+7
+8
 
 RS 814.81
 RS 813.12
@@ -405,11 +426,11 @@ son expérience professionnelle en Suisse ou dans un pays membre de l’UE ou de
 l’AELE doit satisfaire aux exigences visées à l’art. 2 de la directive 74/556/CEE du
 Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le
 domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y
-compris les activités d’intermédiaires7.
+compris les activités d’intermédiaires9.
 2. Est réputée suffisante l’expérience professionnelle correspondant à l’exercice de
 l’activité considérée:
 
-7
+9
 
 a.
 

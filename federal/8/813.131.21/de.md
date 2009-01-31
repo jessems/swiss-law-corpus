@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Verordnung des EDI vom 28. Juni 2005 über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ besonders gefährlicher Stoffe und Zubereitungen
 
 813.131.21
 
-vom 28. Juni 2005 (Stand am 1. Januar 2008)
+vom 28. Juni 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 81 der Chemikalienverordnung vom 18. Mai 20051 (ChemV),
@@ -148,6 +148,32 @@ Anhang 2 erfüllt.
 erfahrung verfügt, wenn ihm entsprechende schriftliche Nachweise aus der Schweiz
 oder die behördliche Bestätigung eines EU- oder EFTA-Mitgliedstaates vorgelegt
 werden.
+3 Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.2
+
+2
+
+2
+
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 445).
+
+Erforderliche Sachkenntnis zur Abgabe
+besonders gefährlicher Stoffe und Zubereitungen
+
+Art. 5a3
+
+813.131.21
+
+Verweigerung der Anerkennung
+
+1 In begründeten Fällen kann die Anerkennung des geltend gemachten Grundwis-
+
+sens, auch wenn die Anforderungen nach Artikel 5 formell erfüllt sind, von der
+zuständigen Behörde verweigert werden. Dies gilt insbesondere dann, wenn die
+zuständige Behörde zur Überzeugung gelangt, dass eine Person nicht über das
+geltend gemachte Grundwissen verfügt oder dieses nicht umsetzen kann.
+2 Die Person hat vor Erlass der Verfügung Anspruch auf rechtliches Gehör.
+
 Art. 6
 
 Erlangung des Grundwissens und Prüfung
@@ -155,14 +181,6 @@ Erlangung des Grundwissens und Prüfung
 1 Für Personen, die das erforderliche Grundwissen nicht gemäss den Artikeln 4 oder
 
 5 nachweisen können, stellt das BAG sicher, dass:
-
-2
-
-Erforderliche Sachkenntnis zur Abgabe
-besonders gefährlicher Stoffe und Zubereitungen
-
-813.131.21
-
 a.
 
 Kurse für die Erlangung des Grundwissens durchgeführt werden;
@@ -211,6 +229,18 @@ ein Prüfungsreglement einzureichen.
 4 Voraussetzung für die Anerkennung einer Prüfungsstelle ist, dass die Bedingungen
 
 nach Artikel 6 Absätze 2 und 3 erfüllt sind.
+
+3
+
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 445).
+
+3
+
+813.131.21
+
+Chemikalien
+
 5 Das BAG führt eine Liste:
 
 a.
@@ -233,19 +263,8 @@ Gebühren
 nach Anhang 3 Ziffer 5.
 2 Die Gebühren beim übrigen Vollzug dieser Verordnung bemessen sich nach der
 
-Chemikaliengebührenverordnung vom 18. Mai 20052.
-
-2
-
-SR 813.153.1
-
-3
-
-813.131.21
-
-Chemikalien
-
-Art. 93
+Chemikaliengebührenverordnung vom 18. Mai 20054.
+Art. 95
 Art. 10
 
 Übergangsbestimmungen
@@ -276,10 +295,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-3
+4
+5
 
 4
 
+SR 813.153.1
 Aufgehoben durch Ziff. V 8 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
@@ -315,8 +336,8 @@ Chemikalien erläutern.
 
 1.4
 
-Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 20054, der Biozidprodukteverordnung vom 18. Mai 20055 und der Pflanzenschutzmittelverordnung
-vom 18. Mai 20056 aufzählen.
+Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 20056, der Biozidprodukteverordnung vom 18. Mai 20057 und der Pflanzenschutzmittelverordnung
+vom 18. Mai 20058 aufzählen.
 
 1.5
 
@@ -344,9 +365,9 @@ interpretieren.
 
 Zusätzlichen Anforderungen an die Kennzeichnung von Pflanzenschutzmitteln und Biozidprodukten nennen und erklären.
 
-4
-5
 6
+7
+8
 
 SR 814.81
 SR 813.12
@@ -397,7 +418,7 @@ Anhang 2
 Hinreichende Berufserfahrung
 1. Wer Grundwissen gestützt auf die Berufserfahrung in der Schweiz oder in einem
 EU- oder EFTA-Mitgliedstaat geltend macht, muss die Anforderungen erfüllen, die
-aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19747
+aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19749
 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten
 des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die
 berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten erfüllen.
@@ -411,8 +432,7 @@ zurückliegen;
 b.
 
 bei ununterbrochener zweijähriger Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der
-Begünstigte für die betreffende Tätigkeit einen Eignungs- und Befähigungsnachweis besitzt, der sie bzw. ihn befähigt, die Tätigkeiten des Handels mit
-und der Verteilung von Giftstoffen auszuüben;
+Begünstigte für die betreffende Tätigkeit einen Eignungs- und Befähigungsnachweis besitzt, der sie bzw. ihn befähigt, die Tätigkeiten des Handels mit und der Verteilung von Giftstoffen auszuüben;
 
 c.
 
@@ -435,7 +455,7 @@ bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehe
 3. Eine Tätigkeit in leitender Stellung in einem Unternehmen übt aus, wer in einem
 Industriebetrieb oder Handelsunternehmen des entsprechenden Berufszweigs tätig
 war:
-7
+9
 
 ABl. L 307 vom 18.11.1974, S.1. Der Text dieser Richtlinie kann bei der Anmeldestelle
 für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder

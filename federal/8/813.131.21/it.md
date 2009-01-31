@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordinanza del DFI del 28 giugno 2005 sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulla competenza specifica richiesta per la fornitura
 di sostanze e preparati particolarmente pericolosi
-del 28 giugno 2005 (Stato 1° gennaio 2008)
+del 28 giugno 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 81 dell’ordinanza del 18 maggio 20051 sui prodotti chimici
@@ -151,6 +151,32 @@ cui all’allegato 2.
 
 sionale sufficiente, se gli sono presentati attestati scritti rilasciati in Svizzera o la
 conferma ufficiale di uno Stato membro dell’UE o dell’AELS.
+3 A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.2
+
+2
+
+2
+
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 445).
+
+Competenza specifica richiesta per la fornitura
+di sostanze e preparati particolarmente pericolosi
+
+Art. 5a3
+
+813.131.21
+
+Rifiuto del riconoscimento
+
+1 In casi motivati l’autorità competente può rifiutare di riconoscere le nozioni fon-
+
+damentali fatte valere, anche se i requisiti di cui all’articolo 5 sono formalmente
+adempiti. Ciò vale in particolare se l’autorità competente giunge al convincimento che
+una persona non dispone delle nozioni fondamentali fatte valere o che non è in grado
+di applicarle.
+2 La persona ha diritto di essere sentita prima che la decisione sia emessa.
+
 Art. 6
 
 Acquisizione delle nozioni fondamentali ed esame
@@ -158,14 +184,6 @@ Acquisizione delle nozioni fondamentali ed esame
 1 Per le persone che non possono dimostrare di possedere le nozioni fondamentali
 
 necessarie di cui agli articoli 4 o 5, l’UFSP assicura che:
-
-2
-
-Competenza specifica richiesta per la fornitura
-di sostanze e preparati particolarmente pericolosi
-
-813.131.21
-
 a.
 
 si tengano corsi per l’acquisizione delle nozioni fondamentali;
@@ -214,6 +232,18 @@ tazione di cui al capoverso 2, un regolamento degli esami.
 4 Un organo d’esame è riconosciuto a condizione che siano adempiti i requisiti di cui
 
 all’articolo 6 capoversi 2 e 3.
+
+3
+
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 445).
+
+3
+
+813.131.21
+
+Prodotti chimici
+
 5 L’UFSP tiene un elenco:
 
 a.
@@ -236,20 +266,9 @@ Tasse, emolumenti
 sono stabilite conformemente all’allegato 3 numero 5.
 2 Gli emolumenti per l’esecuzione delle altre disposizioni della presente ordinanza
 
-sono calcolati secondo l’ordinanza del 18 maggio 20052 sugli emolumenti in materia
+sono calcolati secondo l’ordinanza del 18 maggio 20054 sugli emolumenti in materia
 di prodotti chimici.
-
-2
-
-RS 813.153.1
-
-3
-
-813.131.21
-
-Prodotti chimici
-
-Art. 93
+Art. 95
 Art. 10
 
 Disposizioni transitorie
@@ -275,10 +294,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-3
+4
+5
 
 4
 
+RS 813.153.1
 Abrogato dal n. V 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
@@ -317,9 +338,9 @@ nell’utilizzazione di prodotti chimici.
 1.4
 
 Elencazione degli obblighi particolari per la fornitura secondo l’OPChim,
-l’ordinanza del 18 maggio 20054 sulla riduzione dei rischi inerenti ai prodotti
-chimici, l’ordinanza del 18 maggio 2005 5 sui biocidi e l’ordinanza del
-18 maggio 20056 sui prodotti fitosanitari.
+l’ordinanza del 18 maggio 20056 sulla riduzione dei rischi inerenti ai prodotti
+chimici, l’ordinanza del 18 maggio 2005 7 sui biocidi e l’ordinanza del
+18 maggio 20058 sui prodotti fitosanitari.
 
 1.5
 
@@ -347,9 +368,9 @@ delle sostanze e dei preparati pericolosi (caratteristiche di pericolosità e si
 Elencazione dei requisiti supplementari posti alla caratterizzazione di prodotti
 fitosanitari e biocidi e capacità di spiegarli.
 
-4
-5
 6
+7
+8
 
 RS 814.81
 RS 813.12
@@ -403,7 +424,7 @@ Esperienza professionale sufficiente
 1. Chi, in base all’esperienza professionale maturata in Svizzera o in uno Stato
 membro dell’UE o dell’AELS, fa valere nozioni fondamentali, deve adempiere i
 requisiti definiti nell’articolo 2 della direttiva 74/556/CEE del Consiglio, del 4 giugno
-19747, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
+19749, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
 al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano
 l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente si intende:
@@ -442,7 +463,7 @@ pienamente valida da un organismo professionale competente.
 3. Esercita un’attività con funzione dirigenziale in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-7
+9
 
 a.
 
