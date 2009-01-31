@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080801-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Erhebungen des Bundes
 431.012.1
 
 (Statistikerhebungsverordnung)1
-vom 30. Juni 1993 (Stand am 1. August 2008)
+vom 30. Juni 1993 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 6 Absatz 1 und 10 Absatz 3quinquies des
@@ -610,8 +610,8 @@ Ziff. II der V vom 14. Juni 2002 (AS 2002 2067), Ziff. I der V vom 25. Juni 2003
 (AS 2003 1955), vom 24. März 2004 (AS 2004 2015), vom 23. Juni 2004
 (AS 2004 3319), vom 22. Juni 2005 (AS 2005 3355), Anhang 3 Ziff. 8 der V vom
 12. April 2006 über das Zentrale Migrationsinformationssystem (SR 142.513), Ziff. I der
-V vom 28. Juni 2006 (AS 2006 2801), Ziff. II der V vom 27. Juni 2007 (AS 2007 3371)
-und Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Aug. 2008 (AS 2008 3465).
+V vom 28. Juni 2006 (AS 2006 2801), Ziff. II der V vom 27. Juni 2007 (AS 2007 3371),
+Ziff. I der V vom 2. Juli 2008 (AS 2008 3465) und Anhang Ziff. 2 der Volkszählungsverordnung vom 19. Dez. 2008, in Kraft seit 1. Febr. 2009 (SR 431.112.1).
 Die Bezeichnung der Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Erlass vorgenommen.
@@ -2686,8 +2686,7 @@ Bezeichnung der Erhebung:
 431.012.1
 
 Bundesamt für Statistik
-Eidgenössische
-Holzverarbeitungserhebung
+Eidgenössische Holzverarbeitungserhebung
 2007–2011
 
 Erhebungsgegenstand:
@@ -2718,7 +2717,7 @@ dazwischen jährlich Stichprobenerhebungen
 
 Mitwirkende bei der Durchführung:
 
-Bundesamt für Umwelt, BAFU
+Bundesamt für Umwelt
 
 Besondere Bestimmungen:
 
@@ -2782,7 +2781,7 @@ Abs. 2 und 3 der Verordnung vom
 31. Mai 2000 über das eidgenössische Gebäude- und
 Wohnungsregister;
 SR 431.841). Enthält auch Auskünfte
-gemäss Art. 45 Abs. 2 der Raumplanungsverordnung (RPV) vom
+gemäss Art. 45 Abs. 2 der Raumplanungsverordnung vom
 28. Juni 2000 (SR 700.1).
 
 52
@@ -3999,28 +3998,34 @@ Bezeichnung der Erhebung:
 Statistik
 
 Bundesamt für Statistik
-Schweizerische Gesundheitsbefragung
+Thematische Erhebung zum
+Bereich Gesundheit: Schweizerische Gesundheitsbefragung
+(SGB)
 
 Erhebungsgegenstand:
 
-Soziodemographische und
-ökonomische Merkmale, Gesundheitszustand, Einstellungen und
-Lebensgewohnheiten, Gesundheitsverhalten, Behinderungen und
-gesundheitliche Belastungen,
-Angebot und Inanspruchnahme von
-Dienstleistungen des Gesundheitsund Sozialwesens, Versicherungsverhältnisse und soziale Sicherheit
+Soziodemografische und ökonomische Merkmale, Gesundheitszustand,
+Lebensgewohnheiten und Gesundheitsverhalten, Prävention, Behinderungen und gesundheitliche Belastungen, Angebot und Inanspruchnahme von Dienstleistungen des
+Gesundheits- und Sozialwesens,
+Versicherungsverhältnisse und
+soziale Sicherheit
 
 Art der Erhebung und Erhebungsmethode:
 
-Stichprobe von mindestens 16 000
-Personen. Telefonische, mündliche
-oder schriftliche Befragung,
-Indirekterhebung
+Repräsentative Stichprobe von
+ca. 10 000 Personen; telefonische
+computergestützte Befragung, kann
+ergänzt werden durch computergestützte persönliche Befragung und
+schriftliche Befragung
+
+Aufstockungsmöglichkeit:
+
+Kantonal möglich
 
 Befragte:
 
-Personen in Privathaushalten und in
-Kollektivhaushalten
+Personen ab 15 Jahren; Gemeinden,
+Kantone und Bundesstellen
 
 Auskunftspflicht:
 
@@ -4028,11 +4033,11 @@ Freiwillig
 
 Zeitpunkt der Durchführung:
 
-–
+Januar bis Dezember
 
 Periodizität:
 
-Alle fünf Jahre, erstmals 1992/93
+Ab 2012 alle fünf Jahre
 
 Mitwirkende bei der Durchführung:
 
@@ -4041,9 +4046,7 @@ Kantone und regionale Statistikstellen
 
 Besondere Bestimmungen:
 
-Gemeinden und Kantone, in denen
-Personen zu befragen sind, stellen
-ihre Administrativ- und Registerdaten zur Verfügung
+–
 
 78
 
@@ -5776,6 +5779,471 @@ Keine
 431.012.1
 
 Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
+Strukturerhebung
+
+Erhebungsgegenstand:
+
+Merkmale nach Artikel 6 Absatz 2
+Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007
+(SR 431.112) und des Erhebungsprogramms nach Artikel 9 der
+Volkszählungsverordnung vom
+19. Dezember 2008 (SR 431.112.1)
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe
+von 200 000 Personen; schriftliche
+Befragung in Papier- und
+elektronischer Form
+Registererhebungen bei Bund,
+Kantonen und Gemeinden
+
+Aufstockungsmöglichkeit:
+
+nach den Artikeln 21 und 30
+der Volkszählungsverordnung
+
+Befragte:
+
+Personen ab 15 Jahren in Privathaushalten sowie Register bei Bund,
+Kantonen und Gemeinden
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Dezember bis März
+
+Periodizität:
+
+Jährlich mit Stichtag 31. Dezember
+
+Mitwirkende bei der Durchführung:
+
+Registerführende Stellen bei Bund,
+Kantonen und Gemeinden
+
+Besondere Bestimmungen:
+
+–
+
+114
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+Erhebungsgegenstand:
+
+431.012.1
+
+Bundesamt für Statistik
+Basiserhebung der Personen
+und der Haushalte
+Merkmale nach Artikel 6 des Registerharmonisierungsgesetzes vom
+23. Juni 2006 (SR 431.02) und des
+Erhebungsprogramms nach Artikel 9
+der Volkszählungsverordnung vom
+19. Dezember 2008 (SR 431.112.1)
+sowie ausgewählte Angaben aus Personenregistern über Bestand und Bewegungen (Geburten, Todesfälle,
+Zi-vilstandswechsel, Wanderungsbewegungen, Erwerb des Schweizer
+Bür-gerrechts, Umwandlung des
+Aufenthaltsstatus usw.) der ständigen schweizerischen und ausländischen Wohnbevölkerung, der nichtständigen ausländischen
+Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz,
+Gebäudekoordinaten
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung, Registererhebung
+
+Aufstockungsmöglichkeit:
+
+–
+
+Befragte:
+
+Register bei Bund, Kantonen und
+Gemeinden
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Quartalsweise
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Registerführende Stellen bei Bund,
+Kantonen und Gemeinden
+
+Besondere Bestimmungen:
+
+–
+
+115
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
+Basiserhebung der Gebäude
+und Wohnungen
+
+Erhebungsgegenstand:
+
+Merkmale nach Artikel 5 Absatz 1
+Buchstaben a und b des Volkszählungsgesetzes vom 22. Juni 2007
+(SR 431.112) und des Erhebungsprogramms nach Artikel 9 der
+Volkszählungsverordnung vom
+19. Dezember 2008 (SR 431.112.1),
+Gebäudekoordinaten
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung; Registererhebung
+
+Aufstockungsmöglichkeit:
+
+–
+
+Befragte:
+
+Eidgenössisches Gebäude- und
+Wohnungsregister (GWR) sowie
+die Personenregister bei Bund,
+Kantonen und Gemeinden
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Quartalsweise
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonale und kommunale Bauämter (im Rahmen der Nachführung des
+GWR) und registerführende Stellen
+bei Bund, Kantonen und Gemeinden
+
+Besondere Bestimmungen:
+
+–
+
+116
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
+Thematische Erhebung zum
+Bereich Aus- und Weiterbildung
+
+Erhebungsgegenstand:
+
+Soziodemografische und ökonomische Merkmale, Bildungslaufbahnen,
+höchste abgeschlossene Ausbildung,
+Bildungsaktivitäten, Determinanten
+der Bildung, Wirkung von Aus- und
+Weiterbildung
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+ca. 10 000 Personen; telefonische
+computergestützte Befragung, kann
+ergänzt werden durch computergestützte persönliche Befragung und
+schriftliche Befragung
+
+Aufstockungsmöglichkeit:
+
+Kantonal möglich
+
+Befragte:
+
+Personen ab 15 Jahren; Gemeinden,
+Kantone und Bundesstellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Januar bis Dezember
+
+Periodizität:
+
+Ab 2011 alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
+–
+
+117
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
+Thematische Erhebung
+zum Bereich Familien und
+Generationen
+
+Erhebungsgegenstand:
+
+Soziodemografische und ökonomische Merkmale, Elternschaft,
+Erwerbs- und Familienleben,
+familiäres Netz und Leistungen
+der Familien
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+ca. 10 000 Personen; telefonische
+computergestützte Befragung, kann
+ergänzt werden durch computergestützte persönliche Befragung und
+schriftliche Befragung
+
+Aufstockungsmöglichkeit:
+
+Kantonal möglich
+
+Befragte:
+
+Personen ab 15 Jahren; Gemeinden,
+Kantone und Bundesstellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Januar bis Dezember
+
+Periodizität:
+
+Ab 2013 alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
+–
+
+118
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
+Thematische Erhebung zum
+Bereich Sprache, Religion und
+Kultur
+
+Erhebungsgegenstand:
+
+Soziodemografische und ökonomische Merkmale, Sprachen und
+Sprachkompetenzen, religiöse Zugehörigkeit, Kulturverhalten, politische
+und gesellschaftliche Partizipation
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+ca. 10 000 Personen; telefonische
+computergestützte Befragung, kann
+ergänzt werden durch computergestützte persönliche Befragung und
+schriftliche Befragung
+
+Aufstockungsmöglichkeit:
+
+Kantonal möglich
+
+Befragte:
+
+Personen ab 15 Jahren; Gemeinden,
+Kantone und Bundesstellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Januar bis Dezember
+
+Periodizität:
+
+Ab 2014 alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
+–
+
+119
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
+Thematische Erhebung zum
+Bereich Mobilität und Verkehr: Mikrozensus Mobilität
+und Verkehr
+
+Erhebungsgegenstand:
+
+Soziodemografische und ökonomische Merkmale, Verfügbarkeit sowie
+Nutzung von Fahrzeugen und Abonnementen des öffentlichen Verkehrs,
+zurückgelegte Distanzen und Zeitaufwand, Fahrtzwecke, benötigte
+Verkehrsmittel
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+ca. 40 000 Personen; telefonische
+computergestützte Befragung;
+ergänzende schriftliche Befragung
+möglich
+
+Aufstockungsmöglichkeit:
+
+Kantonal oder regional möglich
+
+Befragte:
+
+Personen ab 6 Jahren in Privathaushalten; Gemeinden, Kantone und
+Bundesstellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Januar bis Dezember
+
+Periodizität:
+
+Ab 2010 alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Raumentwicklung
+(Kofederführung), Bundesamt für
+Strassen, Bundesamt für Verkehr,
+Bundesamt für Zivilluftfahrt, Bundesamt für Sport, Eidgenössische
+Technische Hochschulen, Kantone
+und Regionen, private Befragungsinstitute
+
+Besondere Bestimmungen:
+
+–
+
+120
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
+Omnibus-Erhebung
+
+Erhebungsgegenstand:
+
+Soziodemografische und ökonomische Merkmale, jährlich wechselnde
+Themenbereiche
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+ca. 3000 Personen; telefonische
+computergestützte Befragung, kann
+ergänzt werden durch schriftliche
+Befragung in Papier- oder
+elektronischer Form
+
+Befragte:
+
+Personen ab 15 Jahren in Privathaushalten; Gemeinden, Kantone
+und Bundesstellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+März bis Juni
+
+Periodizität:
+
+nach Bedarf
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
+–
+
+121
+
+431.012.1
+
+Erhebungsorgan:
 
 Bezeichnung der Erhebung:
 Erhebungsgegenstand:
@@ -5823,7 +6291,7 @@ Besondere Bestimmungen:
 
 –
 
-114
+122
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -5881,7 +6349,7 @@ Besondere Bestimmungen:
 
 Keine
 
-115
+123
 
 431.012.1
 
@@ -5938,7 +6406,7 @@ Erhebung werden mit der
 Zustimmung der Befragten
 publiziert.
 
-116
+124
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -5984,7 +6452,7 @@ Besondere Bestimmungen:
 
 Keine
 
-117
+125
 
 431.012.1
 
@@ -6026,7 +6494,7 @@ Besondere Bestimmungen:
 
 Keine
 
-118
+126
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6072,7 +6540,7 @@ Besondere Bestimmungen:
 
 Keine
 
-119
+127
 
 431.012.1
 
@@ -6125,7 +6593,7 @@ Verband «Waldwirtschaft Schweiz»
 die Daten und stellt diese dem BFS
 zu.
 
-120
+128
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6169,7 +6637,7 @@ Besondere Bestimmungen:
 
 Keine
 
-121
+129
 
 431.012.1
 
@@ -6220,7 +6688,7 @@ Besondere Bestimmungen:
 
 Keine
 
-122
+130
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6272,7 +6740,7 @@ Besondere Bestimmungen:
 übertragbarer Krankheiten vom
 13. Januar 1999 (SR 818.141.1)
 
-123
+131
 
 431.012.1
 
@@ -6318,7 +6786,7 @@ Besondere Bestimmungen:
 
 Keine
 
-124
+132
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6363,7 +6831,7 @@ Besondere Bestimmungen:
 
 Keine
 
-125
+133
 
 431.012.1
 
@@ -6408,7 +6876,7 @@ Besondere Bestimmungen:
 Jährliches, teilweise wechselndes
 Erfassungsprogramm
 
-126
+134
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6461,7 +6929,7 @@ Artikel 1, 3 und 27 des Epidemiengesetzes vom 18. Dezember 1970
 16 der Melde-Verordnung vom
 13. Januar 1999 (SR 818.141.1)
 
-127
+135
 
 431.012.1
 
@@ -6506,7 +6974,7 @@ Besondere Bestimmungen:
 
 Keine
 
-128
+136
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6558,7 +7026,7 @@ Besondere Bestimmungen:
 
 Keine
 
-129
+137
 
 431.012.1
 
@@ -6603,7 +7071,7 @@ Besondere Bestimmungen:
 
 Keine
 
-130
+138
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6649,7 +7117,7 @@ Besondere Bestimmungen:
 
 Keine
 
-131
+139
 
 431.012.1
 
@@ -6700,7 +7168,7 @@ Besondere Bestimmungen:
 
 Keine
 
-132
+140
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6745,7 +7213,7 @@ Besondere Bestimmungen:
 
 Keine
 
-133
+141
 
 431.012.1
 
@@ -6793,7 +7261,7 @@ Besondere Bestimmungen:
 
 Keine
 
-134
+142
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6846,7 +7314,7 @@ Besondere Bestimmungen:
 
 –
 
-135
+143
 
 431.012.1
 
@@ -6892,7 +7360,7 @@ Besondere Bestimmungen:
 
 Keine
 
-136
+144
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -6942,7 +7410,7 @@ Besondere Bestimmungen:
 
 Keine
 
-137
+145
 
 431.012.1
 
@@ -6991,7 +7459,7 @@ Rahmen der Todesursachenstatistik
 zur Verfügung
 gestellt
 
-138
+146
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7000,7 +7468,8 @@ Bezeichnung der Erhebung:
 
 431.012.1
 
-Bundesamt für Privatversicherungen
+Eidgenössische
+Finanzmarkt-aufsicht43
 Berichterstattung
 der in der Schweiz tätigen
 Versicherungsunternehmen
@@ -7038,7 +7507,12 @@ Besondere Bestimmungen:
 
 Keine
 
-139
+43
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+147
 
 431.012.1
 
@@ -7089,7 +7563,7 @@ Besondere Bestimmungen:
 
 Keine
 
-140
+148
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7136,7 +7610,7 @@ Besondere Bestimmungen:
 Lieferung der Daten durch die
 Kantone auf EDV-Datenträgern
 
-141
+149
 
 431.012.1
 
@@ -7185,7 +7659,7 @@ Besondere Bestimmungen:
 Lieferung der Daten durch die
 Kantone auf EDV-Datenträgern
 
-142
+150
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7232,7 +7706,7 @@ Besondere Bestimmungen:
 
 Keine
 
-143
+151
 
 431.012.1
 
@@ -7280,7 +7754,7 @@ Besondere Bestimmungen:
 
 Keine
 
-144
+152
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7330,7 +7804,7 @@ Gebrauchszolltarifs (SR 632.10
 Anhang) veröffentlicht. Im Einzelfall
 können gewisse Zahlen zusammengefasst werden
 
-145
+153
 
 431.012.1
 
@@ -7378,7 +7852,7 @@ Besondere Bestimmungen:
 
 Keine
 
-146
+154
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7423,7 +7897,7 @@ Besondere Bestimmungen:
 
 Keine
 
-147
+155
 
 431.012.1
 
@@ -7469,7 +7943,7 @@ Besondere Bestimmungen:
 
 Keine
 
-148
+156
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7519,7 +7993,7 @@ Besondere Bestimmungen:
 
 Keine
 
-149
+157
 
 431.012.1
 
@@ -7571,7 +8045,7 @@ Gemäss Artikel 6 der Verordnung
 vom 28. November 1983 über die
 Informations- und Auszahlungssysteme der Arbeitslosenversicherung (SR 837.063.1)
 
-150
+158
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7617,13 +8091,13 @@ Besondere Bestimmungen:
 
 Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242] 43
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242] 44
 
-43
+44
 
 Siehe heute: die V vom 1. Nov. 2006 (SR 823.114).
 
-151
+159
 
 431.012.1
 
@@ -7671,11 +8145,11 @@ Besondere Bestimmungen:
 
 Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242]44
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242]45
 
-44
+45
 
-152
+160
 
 Siehe heute: die V vom 1. Nov. 2006 (SR 823.114).
 
@@ -7727,13 +8201,13 @@ Besondere Bestimmungen:
 
 Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242] 45
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik [AS 1993 242] 46
 
-45
+46
 
 Siehe heute: die V vom 1. Nov. 2006 (SR 823.114).
 
-153
+161
 
 431.012.1
 
@@ -7780,7 +8254,7 @@ Besondere Bestimmungen:
 
 Keine
 
-154
+162
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7827,7 +8301,7 @@ Besondere Bestimmungen:
 
 –
 
-155
+163
 
 431.012.1
 
@@ -7878,7 +8352,7 @@ Vertrag über die Zusammenarbeit im
 Rahmen der zentralen Auswertung
 von landwirtschaftlichen Buchhaltungsdaten (Zusammenarbeitsvertrag)
 
-156
+164
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -7926,7 +8400,7 @@ Besondere Bestimmungen:
 Die KZO werden für ihre Arbeit
 entschädigt.
 
-157
+165
 
 431.012.1
 
@@ -7976,11 +8450,11 @@ Die Daten der Rebbaustatistik
 stammen aus den im Rahmen der
 Weinverordnung vom
 7. Dezember 1998 [AS 1999 86]
-46erhobenen Daten der Kantone
+47erhobenen Daten der Kantone
 
-46
+47
 
-158
+166
 
 Siehe heute: die V vom 14. Nov. 2007 (SR 916.140).
 
@@ -8032,7 +8506,7 @@ Besondere Bestimmungen:
 Die KZO werden für ihre Arbeit
 entschädigt.
 
-159
+167
 
 431.012.1
 
@@ -8077,7 +8551,7 @@ Besondere Bestimmungen:
 
 Keine
 
-160
+168
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8123,7 +8597,7 @@ Besondere Bestimmungen:
 
 Keine
 
-161
+169
 
 431.012.1
 
@@ -8169,7 +8643,7 @@ Besondere Bestimmungen:
 
 Keine
 
-162
+170
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8217,7 +8691,7 @@ Besondere Bestimmungen:
 
 Keine
 
-163
+171
 
 431.012.1
 
@@ -8272,7 +8746,7 @@ Besondere Bestimmungen:
 
 Keine
 
-164
+172
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8321,7 +8795,7 @@ Besondere Bestimmungen:
 
 Keine
 
-165
+173
 
 431.012.1
 
@@ -8371,7 +8845,7 @@ Besondere Bestimmungen:
 
 –
 
-166
+174
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8421,7 +8895,7 @@ Sinn und werden dementsprechend
 aufbewahrt. Die Namen der Unternehmen werden in Abweichung zu
 Artikel 10 veröffentlicht
 
-167
+175
 
 431.012.1
 
@@ -8467,7 +8941,7 @@ Besondere Bestimmungen:
 
 –
 
-168
+176
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8527,7 +9001,7 @@ Besondere Bestimmungen:
 
 Keine
 
-169
+177
 
 431.012.1
 
@@ -8575,7 +9049,7 @@ Besondere Bestimmungen:
 
 –
 
-170
+178
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8626,7 +9100,7 @@ Besondere Bestimmungen:
 
 –
 
-171
+179
 
 431.012.1
 
@@ -8676,7 +9150,7 @@ Besondere Bestimmungen:
 
 Keine
 
-172
+180
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8725,7 +9199,7 @@ Besondere Bestimmungen:
 
 Keine
 
-173
+181
 
 431.012.1
 
@@ -8773,7 +9247,7 @@ Besondere Bestimmungen:
 
 Keine
 
-174
+182
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -8825,10 +9299,10 @@ Besondere Bestimmungen:
 
 Keine
 
-175
+183
 
 431.012.1
 
-176
+184
 
 Statistik
