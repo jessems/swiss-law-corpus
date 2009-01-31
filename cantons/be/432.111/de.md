@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.111"
 title: "Kindergartenverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/115956/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/115975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21198"
 format: "pdf"
 ---
@@ -29,22 +29,21 @@ Der Kindergarten ist entsprechend dem Entwicklungsstand der Kinder und dem Lehrp
 führen. [Fassung vom 9. 5. 2001]
 Art. 3
 Dauer des Kindergartenbesuches
-Das Gemeindereglement legt im Rahmen der Artikel 4 und 12 des Kindergartengesetzes [BSG 432.11] die
-Dauer des Kindergartenbesuches fest.
+Die Gemeinde [Fassung vom 22. 10. 2008] legt im Rahmen der Artikel 4 und 12 des Kindergartengesetzes
+[BSG 432.11] die Dauer des Kindergartenbesuches fest.
 Art. 4
 Anmeldung, Aufnahme
 1 Eltern, die für ihr Kind den Kindergartenbesuch wünschen, melden es bis zum örtlich publizierten Termin
 
-bei der gemäss Artikel 12 Absatz 3 des Kindergartengesetzes [BSG 432.11] zuständigen
-Kindergartenkommission an.
-2 Die Kindergartenkommission teilt den Eltern den Entscheid über Aufnahme oder Nichtaufnahme
+bei der zuständigen Gemeindebehörde an. [Fassung vom 22. 10. 2008]
+2 Die Gemeindebehörde [Fassung vom 22. 10. 2008] teilt den Eltern den Entscheid über Aufnahme oder
 
-schriftlich mit; eine Nichtaufnahme ist zu begründen.
+Nichtaufnahme schriftlich mit; eine Nichtaufnahme ist zu begründen.
 Art. 5
 Zu besuchender Kindergarten
-1 Das zuständige Gemeindeorgan bestimmt, wo das Kind den Kindergarten besuchen kann. [Fassung
+1 Die zuständige Gemeindebehörde bestimmt, wo das Kind den Kindergarten besuchen kann. [Fassung
 
-vom 2. 5. 1990]
+vom 22. 10. 2008]
 2 Besondere Lösungen im Sinne von Artikel 12 Absatz 1 des Kindergartengesetzes [BSG 432.11] bleiben
 
 vorbehalten.
@@ -59,130 +58,27 @@ Zeitplan festgelegten Kindergartenzeit zu melden. [Fassung vom 9. 5. 2001]
 3 Bei häufigen unbegründeten Abwesenheiten kann ein Kind, nach vorheriger Mahnung und erfolgtem
 
 Anhören der Eltern, für den Rest des laufenden Kindergartenjahres vom Kindergartenbesuch durch die
-Kommission zurückgewiesen werden.
+zuständige Gemeindebehörde [Fassung vom 22. 10. 2008] zurückgewiesen werden.
 4 Auf dem Weg zum und vom Kindergarten steht das Kind unter der Verantwortlichkeit der Eltern.
 
 III. Die Lehrkraft für den Kindergarten [Titel Fassung vom 9. 5. 2001]
-Art. 7 [Fassung vom 9. 5. 2001]
+Art. 7 [Fassung vom 22. 10. 2008]
 Aufgaben
-1 Die Lehrkraft für den Kindergarten führt ihre Klasse bzw. Gruppe entsprechend den in den Artikeln 2 und
-
-3 des Kindergartengesetzes [BSG 432.11] genannten Grundsätzen. Sie ist dabei im Rahmen der
-gesetzlichen Bestimmungen, insbesondere des Lehrplans Kindergarten, in der Ausübung ihres Berufs
-selbstständig.
-2 Die Rechte und Pflichten sind im Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte [BSG
-
-430.250] geregelt.
-
-IIIa. Die Kindergartenleitung [Eingefügt am 9. 5. 2001]
-Art. 8 [Fassung vom 28. 3. 2007]
-Die Aufgaben und Kompetenzen der Kindergartenleitung sind in der Verordnung vom 28. März 2007 über
-die Anstellung der Lehrkräfte (LAV [BSG 430.251.0]) geregelt.
+Die Lehrkraft für den Kindergarten führt ihre Klasse bzw. Gruppe entsprechend den in den Artikeln 2 und
+3 des Kindergartengesetzes genannten Grundsätzen. Sie ist dabei im Rahmen der gesetzlichen
+Bestimmungen, insbesondere des Lehrplans oder Rahmenplans Kindergarten, in der Ausübung ihres
+Berufes selbstständig.
+IIIa. ... [Titel aufgehoben am 22. 10. 2008]
+Art. 8
+... [Aufgehoben am 22. 10. 2008]
 Art. 9
 ... [Aufgehoben am 17. 11. 1993]
 Art. 10
 ... [Aufgehoben am 17. 11. 1993]
-IV. Die Behörden
-1. Die Kindergartenkommission
-Art. 11
-Aufsicht
-1 Der Kindergarten steht unter der unmittelbaren Aufsicht der Kindergartenkommission.
-2 Die Gemeinde kann an Stelle einer besonderen Kindergartenkommission eine Schulkommission als
-
-Aufsichtsbehörde für den Kindergarten einsetzen. [Fassung vom 9. 5. 2001]
-3 In Gemeinden mit mehreren Kindergartenkommissionen können im Interesse einer einheitlichen
-
-Ordnung gewisse Befugnisse einer zentralen Behörde wie Schuldirektion, Zentralschulkommission
-übertragen werden.
-Art. 12
-Wahl der Kindergartenkommission
-1 Die Kindergartenkommission besteht aus wenigstens fünf Mitgliedern.
-2 Für die Wählbarkeit gelten die diesbezüglichen Bestimmungen des Gemeindegesetzes. Wird gemäss
-
-Artikel 12 des Kindergartengesetzes [BSG 432.11] die Kompetenz zur Wahl der Kindergartenkommission
-andern Trägern zugewiesen, ordnet das Gemeindereglement das Nähere im Rahmen der kantonalen
-Bestimmungen.
-Art. 13
-Allgemeine Aufgaben
-Die Kindergartenkommission wacht über die Erfüllung der Pflichten, die dem Träger des Kindergartens
-gemäss der kantonalen Kindergartengesetzgebung gegenüber dem Kindergarten auferlegt sind.
-Art. 14
-Einzelne Aufgaben, Aus- und Fortbildung [Fassung vom 9. 5. 2001]
-Die Kindergartenkommission hat insbesondere folgende Aufgaben:
-a
-
-administrative Aufsicht über den Kindergarten. Jeder Kindergarten wird im Unterricht jährlich
-mehrmals von mindestens einem Mitglied der Kindergartenkommission besucht; [Fassung vom 9.
-5. 2001]
-
-b
-
-Vollzug der ihr durch die Lehreranstellungsgesetzgebung übertragenen Aufgaben und
-Befugnisse; [Fassung vom 9. 5. 2001]
-
-c– ... [Aufgehoben am 17. 11. 1993]
-e
-f
-Erstellen von Voranschlag und Abrechnung über die Betriebskosten nach Weisung und
-zuhanden des Trägers des Kindergartens;
-g
-
-Anschaffungen im Rahmen des ihr zur Verfügung stehenden Kredites, im Einvernehmen mit der
-Lehrkraft für den Kindergarten. Die Kommission hat für den nötigen Unterhalt und für die
-Ausrüstung des Kindergartens besorgt zu sein und das Kindergarteninventar zu überwachen. Der
-Lehrkraft für den Kindergarten ist für laufende Ausgaben für Spiel-, Beschäftigungs- und
-Verbrauchsmaterial der nötige Betrag zur Verfügung zu stellen; [Fassung vom 9. 5. 2001]
-
-h
-
-Entscheid über die Aufnahme der Kinder und deren Einteilung in Klassen bzw. Gruppen;
-
-i
-
-Entscheid über die Umteilung einzelner Kinder;
-
-k
-
-Zuteilung der Klassen bzw. Gruppen an die Lehrkraft für den Kindergarten; [Fassung vom 9. 5.
-2001]
-
-l
-
-Genehmigung der Unterrichtsorganisation (Zeitplan, jährliche, wöchentliche und tägliche
-Kindergartenzeit); [Fassung vom 9. 5. 2001]
-
-m Entscheid über die Dispensation von Kindern;
-n
-
-Festsetzen der Ferien (diese richten sich in der Regel nach denjenigen der Schule); [Fassung
-vom 9. 5. 2001]
-
-o
-
-... [Aufgehoben am 9. 5. 2001]
-
-p
-
-... [Aufgehoben am 29. 10. 1997]
-
-q
-
-Benachrichtigung der Vormundschaftsbehörde, sofern Anzeichen für schwere Mängel in der
-Pflege oder Erziehung eines Kindes durch die Eltern oder für eine anderweitige Gefährdung
-vorliegen;
-
-r
-
-Entscheid über die Veranstaltungen des Kindergartens im Einvernehmen mit der Lehrkraft für
-den Kindergarten. [Fassung vom 9. 5. 2001]
-
-s
-
-... [Aufgehoben am 9. 5. 2001]
-
-2 Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und Fortbildung der
-
-Kommissionsmitglieder. [Fassung vom 27. 11. 2002]
+IV. ... [Aufgehoben am 22. 10. 2008]
+1. ... [Aufgehoben am 22. 10. 2008]
+Art. 11 bis 14
+... [Aufgehoben am 22. 10. 2008]
 2. Der Primarschulinspektor [Titel aufgehoben am 9. 5. 2001]
 Art. 15
 ... [Aufgehoben am 4. 8. 1993]
@@ -198,17 +94,18 @@ VI. Schlussbestimmungen
 Art. 17
 Übergangsbestimmung
 Für die Anpassung der Unfallversicherungen für Kindergartenkinder an die in Artikel 36 der
-Primarschulverordnung [BSG 432.211.1] genannten Versicherungssummen wird eine Frist bis Beginn des
-Schuljahres 1986/87 gewährt. Auf Gesuch hin kann die Erziehungsdirektion einzelnen Trägern in
-begründeten Fällen diese Frist bis Beginn des Schuljahres 1991/92 verlängern.
+Primarschulverordnung [Aufgehoben; jetzt Volksschulverordnung vom 28. 5. 2008, BSG 432.211.1] genannten
+Versicherungssummen wird eine Frist bis Beginn des Schuljahres 1986/87 gewährt. Auf Gesuch hin kann
+die Erziehungsdirektion einzelnen Trägern in begründeten Fällen diese Frist bis Beginn des Schuljahres
+1991/92 verlängern.
 Art. 18
-
 Änderung eines Erlasses
 Die Verordnung vom 5. September 1973 über die Pflichtlektionen der Lehrer [Aufgehoben, jetzt V vom 28.
 3. 2007 über die Anstellung der Lehrkräfte, BSG 430.251.0] wird wie folgt geändert:
 Art. 19
 Aufhebung eines Erlasses
 Das Reglement vom 26. November 1969 für die Kindergärten im Kanton Bern wird aufgehoben.
+
 Art. 20
 Inkrafttreten
 Diese Verordnung tritt auf Beginn des Schuljahres 1985/86 in Kraft.
@@ -235,3 +132,5 @@ BAG 01–37, in Kraft am 1. 8. 2001
 2003
 28.3.2007 V
 über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
+22.10.2008 V
+BAG 08–117, in Kraft am 1. 2. 2009
