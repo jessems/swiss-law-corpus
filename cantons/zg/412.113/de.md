@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2008-06-12"
-source: "https://www.lexfind.ch/tolv/101479/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/101483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 20
 3)
 
 1
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 412.113
 2
@@ -134,35 +134,40 @@ dem «Wegweiser Beobachten und Beurteilen».
 2
 Schüler, welche die Lernziele erreichen, sind für die nächsthöhere Klasse promoviert. Massgeblich ist eine Gesamtbeurteilung der Leistungen und
 der Aussichten für einen erfolgreichen Besuch der nächsten Klasse.
-§ 91)
+§9
 4. – 6. Primarklasse
 1
-In den nachstehenden Fächern sind Noten zu erteilen:
+In den nachstehenden Fächern sind Noten zu erteilen:1)
 Deutsch mündlich
-(Sprechen, Hörverständnis, Lese- und Sprechtechnik,
-Grammatik)
+(Sprechen, Hörverständnis, Lese- und
+Sprechtechnik, Grammatik)
 Deutsch schriftlich
-(Textschaffen, Rechtschreibung und Textverständnis,
-Grammatik)
-Mensch und Umwelt (Sachunterricht, Geschichte, Geografie, Natur und
-Technik, Lebenskunde, Bibel)
+(Textschaffen, Rechtschreibung und
+Textverständnis, Grammatik)
+Mathematik
+Mensch und Umwelt
+(Sachunterricht, Geschichte, Geografie,
+Natur und Technik, Lebenskunde, Bibel)
 1)
 
-Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
+Fassung gemäss Änderung vom 14. Jan. 2009 (GS 30, 265); in Kraft am 1. Febr. 2009.
 
 3
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 412.113
-Mathematik
-Schrift
+Englisch
+(Hören, Lesen, Sprechen, Schreiben)
+Französisch (ab 5. Klasse)
+(Hören, Lesen, Sprechen, Schreiben)
 Bildnerisches Gestalten
 Handwerkliches Gestalten
+Schrift
 Musik
 Sport
 2
 In der 4. Primarklasse ist vor den Sportferien ein Elterngespräch zu führen, in welchem die Eltern und ihr Kind über die Leistungserfüllung und den
-Lernerfolg orientiert werden.
+Lernerfolg orientiert werden.1)
 § 101)
 Promotion
 1
@@ -176,7 +181,6 @@ Umwelt geteilt durch drei.
 Für die übrigen Schüler erfolgt der Übertritt unbedingt. Eine Rückversetzung während des Schuljahres kann nur nach Anhören des Schulpsychologischen Dienstes auf Antrag des Lehrers vom Rektor verfügt werden.2)
 4
 Wenn die Promotion gefährdet ist, hat der Klassenlehrer die Eltern spätestens bis Ende April zu informieren.
-
 3. Abschnitt3)
 §§ 11–21
 4. Abschnitt
@@ -245,7 +249,7 @@ Deutsch Förderstunde
 Informatik
 Studium
 5
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 412.113
 § 231)
@@ -333,7 +337,7 @@ Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 20
 2)
 
 7
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 412.113
 § 291)
@@ -423,7 +427,7 @@ Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2
 1)
 
 9
-2. A. – 1. 8. 2008 – 5
+2. A. – 1. 1. 2010 – 9
 
 412.113
 6. Abschnitt
@@ -450,11 +454,18 @@ an die Handelsmittelschule werden die Leistungen in Englisch bei der Berechnung 
 Für den Wechsel von der Sekundarschule ans Gymnasium werden die
 Leistungen in Englisch bei der Berechnung der Erfahrungsnote gemäss § 23
 für die Schüler der 2. Sekundarklasse ab Schuljahr 2001/02 und für die Schüler der 3. Sekundarklasse ab Schuljahr 2002/03 berücksichtigt.
+4
+Die Noten in Französisch und Englisch werden ab Schuljahr 2008/09
+gestaffelt eingeführt. Ab Schuljahr 2008/09 erfolgt die Notengebung in
+Englisch im Zeugnis der 4. Klasse (2. Semester). Ab Schuljahr 2009/10 werden zudem Zeugnisnoten in Französisch und Englisch in der 5. Primarklasse,
+ab Schuljahr 2010/11 auch in der 6. Klasse erteilt.4)
 
 GS 20, 7
 GS 22, 187
 3)
 Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
+4)
+Fassung gemäss Änderung vom 14. Jan. 2009 (GS 30, 265); in Kraft am 1. Febr. 2009.
 1)
 2)
 
