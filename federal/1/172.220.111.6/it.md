@@ -4,8 +4,8 @@ sr: "172.220.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/453"
 title: "Ordinanza del 17 ottobre 2001 sui collaboratori nominati per la durata della funzione (Ordinanza sulla durata della funzione)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20070101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sui collaboratori nominati per la durata della funzione
 (Ordinanza sulla durata della funzione)
-del 17 ottobre 2001 (Stato 27 settembre 2005)
+del 17 ottobre 2001 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -25,7 +25,7 @@ Campo d’applicazione
 1 La presente ordinanza disciplina i rapporti di lavoro del personale federale nominato
 
 per la durata della funzione. Essa si applica in particolare ai seguenti impiegati:
-a. e b. ...2
+a. e b. …2
 c.
 
 gli impiegati dell’Assemblea federale e del Tribunale federale per quanto
@@ -125,9 +125,8 @@ Stipendio
 secondo l’articolo 36 OPers8 e lo stipendio iniziale secondo l’articolo 37 OPers.
 2 Lo stipendio aumenta il 1° gennaio di ogni anno del tre per cento dell’importo
 
-massimo del livello di valutazione A della classe di stipendio determinata, finché esso
-raggiunge questo importo.
-3 Non sono versati premi di riconoscimento secondo l’articolo 49 OPers.
+massimo della classe di stipendio determinata, finché esso raggiunge questo importo.9
+3 Non sono versati premi di prestazione secondo l’articolo 49 OPers.10
 
 Art. 5
 
@@ -138,9 +137,15 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 6
 7
 8
+9
+10
 
 2
 
 RS 172.220.111.3
 RS 172.220.111.3
 RS 172.220.111.3
+Nuovo testo giusta il n. I 3 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+Nuovo testo giusta il n. I 3 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
