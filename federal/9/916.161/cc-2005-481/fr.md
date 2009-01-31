@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Ordonnance du 18 mai 2005 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20081215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20081215-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la mise en circulation des produits phytosanitaires
 (Ordonnance sur les produits phytosanitaires, OPPh1)
-du 18 mai 2005 (Etat le 15 décembre 2008)
+du 18 mai 2005 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)2,
@@ -1693,8 +1693,10 @@ Fiche de données de sécurité
 
 1 Des fiches de données de sécurité doivent être établies et remises pour les produits
 
-phytosanitaires conformément aux art. 52 à 55 OChim50; le détenteur de l’autorisation visé dans la présente ordonnance est assimilable au fabricant visé dans
-l’OChim.51
+phytosanitaires conformément aux art. 52 à 55 OChim50; il n’est pas nécessaire d’y
+joindre les scénarios d’exposition exigés selon l’art. 53, al. 1bis OChim; le détenteur
+de l’autorisation visé dans la présente ordonnance est assimilable au fabricant visé
+dans l’OChim. 51
 2 Les fiches de données de sécurité doivent être conservées conformément à l’art. 56
 
 OChim.
@@ -1740,8 +1742,8 @@ taires en dehors de l’exploitation agricole.54
 24
 
 RS 813.11
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4851).
+Nouvelle teneur selon le ch. 3 de l'annexe à l’O du 14 janv. 2009, en vigueur depuis le
+1er fév. 2009 (RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4851).
 RS 813.11

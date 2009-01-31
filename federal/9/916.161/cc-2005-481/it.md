@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF)"
 short: "OPF"
 lang: "it"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20081215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20081215-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di prodotti fitosanitari
 916.161
 
 (Ordinanza sui prodotti fitosanitari, OPF)
-del 18 maggio 2005 (Stato 15 dicembre 2008)
+del 18 maggio 2005 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -1070,7 +1070,7 @@ fitosanitari iscritti in tale elenco sono omologati.
 
 26
 
-Nuovo testo giusta il n. I dell'O del 12 nov. 2008, in vigore dal 15 dic. 2008
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 15 dic. 2008
 (RU 2008 5271).
 
 15
@@ -1627,8 +1627,9 @@ Scheda di dati di sicurezza
 
 1 Per i prodotti fitosanitari occorre redigere e consegnare, per analogia agli artico-
 
-li 52–55 OPChim49, schede di dati di sicurezza; laddove nell’OPChim si parla di
-fabbricante del preparato, per la presente ordinanza si intende il titolare dell’autorizzazione.50
+li 52–55 OPChim49, schede di dati di sicurezza; non è necessario allegarvi gli scenari
+d’esposizione di cui all’articolo 53 capoverso 1bis OPChim. Là dove nell’OPChim si
+parla di fabbricante, nella presente ordinanza si intende il titolare dell’autorizzazione.50
 2 Le schede di dati di sicurezza devono essere conservate secondo l’articolo 56
 
 OPChim.
@@ -1644,8 +1645,8 @@ Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU
 Nuovo testo giusta il n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
 RS 813.11
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
+Nuovo testo giusta il n. 3 dell’all. all' O del 14 gen. 2009, in vigore dal 1° feb. 2009
+(RU 2009 401).
 
 Prodotti fitosanitari
 
@@ -1698,7 +1699,6 @@ In caso di furto, perdita o erronea immissione sul mercato di prodotti fitosanit
 tossici e molto tossici, la persona a cui sono stati rubati, che li ha persi o che li ha
 immessi erroneamente sul mercato deve avvertire immediatamente la polizia. Si
 applica l’articolo 82 capoversi 2 e 3 OPChim57.
-
 51
 52
 53
