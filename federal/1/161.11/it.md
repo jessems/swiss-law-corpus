@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordinanza del 24 maggio 1978 sui diritti politici (ODP)"
 short: "ODP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sui diritti politici
 
 161.11
 
-del 24 maggio 1978 (Stato 1° gennaio 2008)
+del 24 maggio 1978 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 91 capoverso 1 della legge federale del 17 dicembre 19761 sui diritti
-politici (detta qui di seguito «legge» «LDP»),
+politici (detta qui di seguito «legge»),
 ordina:
 
 Sezione 1: Diritto di voto e espressione del voto
@@ -57,12 +57,6 @@ negli anni in cui la domenica di Pasqua cade in una data successiva al
 10 aprile, la seconda domenica di febbraio; negli altri anni, la quartultima
 domenica prima di Pasqua;
 
-b.
-
-negli anni in cui la domenica di Pentecoste cade in una data successiva al
-28 maggio, la terza domenica di maggio; negli altri anni, la terza domenica
-dopo Pentecoste;
-
 RU 2003 234
 1
 RS 161.1
@@ -80,6 +74,12 @@ Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2
 161.11
 
 Diritti politici
+
+b.
+
+negli anni in cui la domenica di Pentecoste cade in una data successiva al
+28 maggio, la terza domenica di maggio; negli altri anni, la terza domenica
+dopo Pentecoste;
 
 c.
 
@@ -129,6 +129,16 @@ normale) o 1b (iniziativa con controprogetto).
 2 I Cantoni possono ottenere i moduli al prezzo di costo dalla Cancelleria federale.
 3 La Cancelleria federale determina quando i processi verbali devono essere distrutti.
 
+5
+
+2
+
+Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
+
+161.11
+
+Ordinanza
+
 Art. 5
 
 Comunicazione del risultato cantonale provvisorio
@@ -137,25 +147,11 @@ Comunicazione del risultato cantonale provvisorio
 
 nale (autorità del Comune, del circondario o del distretto) di comunicare immediatamente, per telefono, telefax o con un altro supporto elettronico adeguato, il risultato
 della votazione al servizio centrale del Cantone.6
-
-5
-6
-
-2
-
-Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-
-161.11
-
-Ordinanza
-
 2 Il servizio centrale del Cantone comunica, entro le 18.00, il risultato cantonale
 
 provvisorio della votazione alla Cancelleria federale, per telefax, telescrivente o, se
 necessario, per telefono.7
-3 ...8
+3 …8
 4 La comunicazione del risultato della votazione comprende:
 
 a.
@@ -180,43 +176,47 @@ Indica le possibilità di ricorso secondo l’articolo 77 della legge.
 Sezione 3: Elezione del Consiglio nazionale
 Art. 6a10
 
-Schede prestampate
+Ripartizione dei seggi del Consiglio nazionale
 
-Sulle schede prestampate gli elettori devono poter disporre dello spazio sufficiente
-per procedere al panachage e al cumulo in modo ben leggibile.
-Art. 711
-Art. 7a12
+La ripartizione tra i Cantoni dei seggi del Consiglio nazionale è stabilita in base alla
+loro quota sulla popolazione residente permanente in Svizzera ai sensi dell’articolo 19 lettera a dell’ordinanza del 19 dicembre 200811 sul censimento.
 
-Ufficio elettorale del Cantone
-
-Il Governo cantonale emana le disposizioni necessarie per l’organizzazione e l’esecuzione delle elezioni del Consiglio nazionale. Designa il servizio incaricato di dirigere e sorvegliare le operazioni elettorali, di ricevere e stabilire definitivamente le
-proposte di candidatura e di compilare i risultati dell’elezione (Ufficio elettorale del
-Cantone).
-
+6
 7
 8
 9
 10
 11
 
-12
-
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
 Nuovo testo giusta il n. I dell’O del 9 giu. 1986 (RU 1986 1059).
 Abrogato dal n. I dell’O del 9 giu. 1986 (RU 1986 1059).
 Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3200).
-Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1755).
-Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Abrogato dal n. IV 3 dell’O del
-22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
-1° gen. 2008 (RU 2007 4477).
-Originario art. 7.
+Introdotto dal n. 1 dell’all. all’O del 19 dic. 2008 sul censimento federale della
+popolazione, in vigore dal 1° feb. 2009 (RS 431.112.1).
+RS 431.112.1
 
 3
 
 161.11
-Art. 8
+Art. 712
 
 Diritti politici
+
+Schede prestampate
+
+Sulle schede prestampate gli elettori devono poter disporre dello spazio sufficiente
+per procedere al panachage e al cumulo in modo ben leggibile.
+Art. 7a13
+
+Ufficio elettorale del Cantone
+
+Il Governo cantonale emana le disposizioni necessarie per l’organizzazione e l’esecuzione delle elezioni del Consiglio nazionale. Designa il servizio incaricato di dirigere e sorvegliare le operazioni elettorali, di ricevere e stabilire definitivamente le
+proposte di candidatura e di compilare i risultati dell’elezione (Ufficio elettorale del
+Cantone).
+Art. 8
 
 Moduli
 
@@ -229,8 +229,8 @@ celleria federale.
 3 Il Consiglio federale può autorizzare un Cantone, su domanda giustificata, a modi-
 
 ficare i moduli. La domanda dev’essere presentata entro il 1° gennaio dell’anno
-dell’elezione. Le modificazioni autorizzate non devono più essere approvate.13
-Art. 8a14
+dell’elezione. Le modificazioni autorizzate non devono più essere approvate.14
+Art. 8a15
 
 Termine per la presentazione delle proposte
 
@@ -241,22 +241,45 @@ per la presentazione delle proposte di candidatura e se ha limitato a sette oppu
 14 giorni il termine per le modifiche.
 2 I Cantoni che hanno diritto a un solo seggio al Consiglio nazionale e i cui ordina-
 
-menti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.15
-Art. 8b16
+menti non contemplano elezioni tacite non sono tenuti a effettuare alcuna comunicazione.16
+Art. 8b17
 
 Contenuto e firma della proposta di candidatura
 
 1 Le proposte di candidatura devono almeno contenere le indicazioni corrispondenti
 
 a quelle del modulo modello (allegato 3a).
+
+12
+13
+14
+15
+16
+17
+
+4
+
+Originario art. 6a. Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal
+1° ago. 2002 (RU 2002 1755).
+Originario art. 7.
+Nuovo testo giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+
+161.11
+
+Ordinanza
+
 2 Firmando la proposta di candidatura (art. 24 cpv. 1 LDP), i candidati aventi domi-
 
 cilio politico nel circondario elettorale dichiarano di accettare la proposta (art. 22
 cpv. 3 LDP).
 3 Il Cantone stralcia senza indugio da tutte le proposte il nome dell’elettore che ha
 
-firmato più di una proposta.17
-Art. 8c18
+firmato più di una proposta.18
+Art. 8c19
 
 Liste omonime
 
@@ -271,47 +294,25 @@ liste di un medesimo gruppo possono formare sotto-congiunzioni soltanto
 quando l’aggiunta differenziatrice è intesa a specificare il sesso, l’età, l’appartenenza
 di un gruppo o la regione dei candidati.
 
-13
-14
-15
-16
-17
-18
-
-4
-
-Nuovo testo giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3200).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-
-161.11
-
-Ordinanza
-
 3 Per quanto l’aggiunta differenziatrice non fa riferimento a una delimitazione regio-
 
-nale delle liste, il gruppo designa una delle proposte come lista privilegiata. ...19
-Art. 8d20
+nale delle liste, il gruppo designa una delle proposte come lista privilegiata. …20
+Art. 8d21
 
 Appuramento delle proposte
 
 1 Gli uffici competenti dei Cantoni soggetti all’obbligo di comunicazione inviano
 
-alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.21
+alla Cancelleria federale un esemplare di ogni proposta, al più tardi il giorno successivo al termine per la loro presentazione.22
 2 Nel caso di candidature plurime, la Cancelleria federale considera quella della pri-
 
-ma proposta ricevuta. ...22
+ma proposta ricevuta. …23
 3 La Cancelleria federale notifica gli stralci al Cantone, per via elettronica o mediante
-telefax, entro 72 ore dal recapito delle proposte.23
+telefax, entro 72 ore dal recapito delle proposte.24
 4 Il Cantone trasmette alla Cancelleria federale una copia di ciascuna lista, entro
 
 24 ore dalla scadenza del termine di appuramento. Specifica che la lista è appurata.
-Art. 8e24
+Art. 8e25
 
 Dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste
 
@@ -319,6 +320,36 @@ Dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste
 
 dichiarazioni concernenti congiunzioni e sotto-congiunzioni di liste devono
 contenere almeno le indicazioni di cui nel modulo modello (allegato 3b).
+
+18
+19
+20
+21
+22
+23
+24
+25
+
+Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3200).
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
+del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3200).
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+
+5
+
+161.11
+
+Diritti politici
+
 2 Per la validità di congiunzioni e sotto-congiunzioni di liste è determinante il
 momento del recapito della pertinente dichiarazione presso l’ufficio cantonale competente.
 
@@ -341,31 +372,7 @@ Ripartizione dei seggi
 
 L’ufficio elettorale del Cantone determina immediatamente i risultati del circondario
 elettorale e la ripartizione dei seggi.
-
-19
-20
-21
-22
-23
-24
-
-Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Per. abrogato dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3200).
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-
-5
-
-161.11
 Art. 11
-
-Diritti politici
 
 Riconteggio
 
@@ -396,7 +403,18 @@ contenuto del processo verbale dell’elezione, senza qualsiasi osservazione e d
 dell’elezione.
 3 Esso invia senza indugio alla Cancelleria federale una copia non firmata del pro-
 
-cesso verbale dell’elezione.25
+cesso verbale dell’elezione.26
+
+26
+
+6
+
+Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+
+161.11
+
+Ordinanza
+
 Art. 14
 
 Trasmissione del processo verbale al Consiglio federale
@@ -406,10 +424,10 @@ Trasmissione del processo verbale al Consiglio federale
 il processo verbale dell’ufficio elettorale del Cantone, unitamente al Foglio ufficiale
 e a eventuali ricorsi corredati del suo parere.
 2 Entro dieci giorni dalla scadenza del termine di ricorso, esso trasmette all’Ufficio
-federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.26 Queste vanno
+federale di statistica, i moduli 1 a 4 dell’allegato 2 e tutte le schede.27 Queste vanno
 imballate separatamente per Comune.
 
-Art. 1527
+Art. 1528
 
 Dimissioni e subentro
 
@@ -418,32 +436,15 @@ Dimissioni e subentro
 dichiarazioni di dimissioni.
 2 Il Governo cantonale comunica senza indugio alla Cancelleria federale nonché alla
 
-Segreteria generale dell’Assemblea federale, all’attenzione del presidente del Consi-
-
-25
-26
-27
-
-6
-
-Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 19 ott. 1994 (RU 1994 2423).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-
-161.11
-
-Ordinanza
-
-glio nazionale, i nomi dei subentranti dichiarati eletti e li pubblica nel Foglio ufficiale del Cantone.
-Art. 1628
+Segreteria generale dell’Assemblea federale, all’attenzione del presidente del Consiglio nazionale, i nomi dei subentranti dichiarati eletti e li pubblica nel Foglio ufficiale del Cantone.
+Art. 1629
 
 Elezione complementare
 
 Nel caso di elezioni complementari (art. 56 cpv. 1 della legge), il Governo cantonale
 invita il rappresentante dei firmatari della lista a presentare entro trenta giorni una
 proposta di candidatura. A tal fine, gli consegna una copia della proposta di candidatura iniziale con il nome e l’indirizzo di tutti i firmatari.
-Art. 1729
+Art. 1730
 
 Istruzioni completive
 
@@ -452,13 +453,33 @@ istruzioni completive, in particolare sulle comunicazioni, la disposizione, lo s
 il controllo delle schede, la compilazione dei moduli e la determinazione dei risultati
 per Comune.
 
-Sezione 4:30 Referendum
+Sezione 4: Referendum
 Art. 18
 
 Modello
 
 I modelli per le liste delle firme possono essere ottenuti gratuitamente, in ogni lingua
 ufficiale, dalla Cancelleria federale.
+
+27
+28
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 19 ott. 1994 (RU 1994 2423).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+
+7
+
+161.11
+
+Diritti politici
+
 Art. 18a31
 
 Firma per gli aventi diritto di voto incapaci di scrivere
@@ -477,12 +498,6 @@ elettorale nel giorno in cui la lista delle firme è presentata per l’attestaz
 2 Il servizio, se nega l’attestazione, deve indicarne il motivo con una delle formule
 
 seguenti:
-
-28
-29
-30
-31
-
 a.
 
 illeggibile;
@@ -494,18 +509,6 @@ non identificabile;
 c.
 
 ripetuta;
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Vedi anche le disp. fin. della modificazione del 26 feb. 1997 alla fine del presente testo.
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-
-7
-
-161.11
-
-Diritti politici
 
 d.
 
@@ -523,7 +526,7 @@ g.32 manca la firma autografa;
 h.33 data di nascita errata.
 3 Il servizio indica su ogni lista o nell’attestazione collettiva il numero delle firme
 valide e di quelle non valide.
-4 ...34
+4 …34
 5 La Cancelleria federale emana istruzioni sull’attestazione collettiva, giusta l’artico-
 
 lo 62 capoverso 4 della legge.
@@ -539,6 +542,25 @@ Cantone.
 2 Se il termine per la raccolta delle firme scade di sabato, domenica o in un giorno
 
 festivo riconosciuto, il referendum può essere ancora depositato durante le ore d’ufficio del giorno feriale seguente.
+
+31
+32
+33
+34
+35
+
+8
+
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 2 set. 1987 (RU 1987 1126).
+
+161.11
+
+Ordinanza
+
 Art. 21
 
 Esame della riuscita
@@ -547,7 +569,7 @@ Per accertare la riuscita, la Cancelleria federale esamina segnatamente se le li
 delle firme depositate soddisfano le esigenze legali e se il diritto di voto è stato attestato in buona e debita forma.
 Art. 2236
 
-Sezione 5:37 Iniziativa popolare
+Sezione 5: Iniziativa popolare
 Art. 23
 
 Esame preliminare
@@ -555,43 +577,22 @@ Esame preliminare
 1 I promotori dell’iniziativa, se sottopongono a esame preliminare un testo redatto in
 
 più lingue ufficiali, devono indicare alla Cancelleria federale quale testo è determinante per eventuali adeguamenti.
-
-32
-33
-34
-35
-36
-37
-
-8
-
-Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Introdotta dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-Introdotto dal n. I dell’O del 2 set. 1987 (RU 1987 1126).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-Vedi anche le disp. fin. della modificazione del 26 feb. 1997 alla fine del presente testo.
-
-161.11
-
-Ordinanza
-
 2 Se presentano il testo dell’iniziativa in un’unica lingua ufficiale, la Cancelleria
 
 federale provvede alla traduzione non appena i promotori l’hanno dichiarato definitivo.
 3 Tutti i promotori dell’iniziativa certificano con firma autografa alla Cancelleria
 
 federale la loro appartenenza al comitato d’iniziativa. I relativi moduli possono
-essere ottenuti gratuitamente presso la Cancelleria federale.38
+essere ottenuti gratuitamente presso la Cancelleria federale.37
 3bis Se il progetto di lista delle firme contiene un numero di nomi superiore a quello
 dei membri che può comprendere il comitato, la Cancelleria federale stralcia gli
-ultimi nominativi.39
+ultimi nominativi.38
 4 La Cancelleria federale pubblica nel Foglio federale la decisione inerente all’esame
 preliminare, indicando anche il nome e l’indirizzo di tutti i promotori dell’iniziativa.
-Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.40 41
+Se i promotori desiderano che l’iniziativa sia tradotta in lingua romancia, tale versione è pubblicata nell’edizione tedesca del Foglio federale.39 40
 
-Art. 2442
-Art. 2543
+Art. 2441
+Art. 2542
 
 Ritiro
 
@@ -600,6 +601,29 @@ Ritiro
 federale invia al comitato d’iniziativa un progetto di dichiarazione di ritiro munito di
 una colonna per le firme. Lo invita a decidere su un eventuale ritiro, impartendogli
 un termine di dieci giorni per raccogliere le firme necessarie dei suoi membri. La
+36
+37
+38
+39
+40
+41
+42
+
+Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
+Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
+Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
+Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
+Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
+(RU 1997 761).
+
+9
+
+161.11
+
+Diritti politici
+
 dichiarazione di ritiro dev’essere conforme al modello previsto dall’allegato 4 della
 presente ordinanza.
 2 La dichiarazione di ritiro e le firme vanno trasmesse alla Cancelleria federale nel
@@ -613,33 +637,10 @@ Disposizioni completive
 
 La sezione 4 della presente ordinanza si applica per analogia all’iniziativa popolare.
 
-Sezione 6:44 ...
+Sezione 6:43 …
 Art. 27
-38
-39
-40
-41
-42
-43
-44
 
-Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
-Introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Per. introdotto dal n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
-Introdotto dal n. I dell’O del 27 set. 1982 (RU 1982 1787).
-Abrogato dal n. I dell’O del 26 feb. 1997 (RU 1997 761).
-Nuovo testo giusta il n. I dell’O del 26 feb. 1997, in vigore dal 1° apr. 1997
-(RU 1997 761).
-Abrogata dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-9
-
-161.11
-
-Diritti politici
-
-Sezione 6a:45 Prove46 del voto elettronico
+Sezione 6a:44 Prove45 del voto elettronico
 Art. 27a
 
 Prove del voto elettronico nell’ambito di elezioni e votazioni
@@ -663,6 +664,12 @@ Domanda di autorizzazione
 
 1 La domanda di autorizzazione di una prova deve:
 
+43
+44
+45
+
+10
+
 a.
 
 documentare che la prova può essere svolta conformemente alle prescrizioni
@@ -672,10 +679,21 @@ b.
 
 contenere le disposizioni cantonali emanate a tal fine.
 
+Abrogata dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotta dal n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
+Nuova espr. giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477). Di detta modifica
+é stato tenuto conto in tutto il presente testo.
+
+161.11
+
+Ordinanza
+
 2 La domanda di autorizzazione di più prove consecutive deve inoltre contenere la
 
 conferma che nel Cantone si sono svolte senza irregolarità almeno cinque singole
-prove consecutive in votazioni popolari federali.47
+prove consecutive in votazioni popolari federali.46
 Art. 27c
 
 Contenuto dell’autorizzazione
@@ -700,34 +718,14 @@ per quali Comuni i risultati dell’elezione o della votazione ottenuti nell’a
 cento degli aventi diritto di voto a livello federale. Nei referendum obbligatori in cui
 è richiesta anche la maggioranza dei Cantoni, bada inoltre affinché sia ammesso a
 votare per via elettronica non più del 20 per cento degli aventi diritto di voto di
-ciascun Cantone interessato.48
-
-45
-46
-
-47
-48
-
-10
-
-Introdotta dal n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3200).
-Nuova espr. giusta il n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477). Di detta modifica
-é stato tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-
-161.11
-
-Ordinanza
-
+ciascun Cantone interessato.47
 3 Il Consiglio federale può autorizzare il Cantone nel quale si sono svolte senza
 
 irregolarità almeno cinque singole prove consecutive in votazioni popolari federali a
 impiegare il voto elettronico nell’ambito di votazioni popolari federali limitatamente
 a una parte del territorio, a talune date e a taluni testi e per una determinata durata
 massima, purché il sistema non subisca modifiche sostanziali sotto il profilo tecnico
-od organizzativo.49
+od organizzativo.48
 Art. 27d
 
 Condizioni di autorizzazione
@@ -736,6 +734,11 @@ Condizioni di autorizzazione
 
 le esigenze di cui al presente articolo e agli articoli 27e–27p. Deve segnatamente
 essere garantito che:
+
+46
+47
+48
+
 a.
 
 possano partecipare allo scrutinio soltanto gli aventi diritto di voto (controllo
@@ -761,8 +764,16 @@ e.
 
 all’atto della determinazione dei risultati sia tenuto conto di tutti i voti
 (determinazione fededegna dei risultati);
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
 
+11
+
+161.11
 f.
+
+Diritti politici
 
 possa essere escluso qualsiasi abuso sistematico (scrutinio conforme alle
 norme).
@@ -790,20 +801,10 @@ sistematici.
 rie e organizzative necessarie per lo svolgimento delle prove e di informare in modo
 comprensibile gli aventi diritto di voto sull’organizzazione, la tecnica e la procedura
 del voto elettronico.
-
-49
-
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-
-11
-
-161.11
 Art. 27e
 
-Diritti politici
-
 Protezione della formazione dell’opinione e dell’espressione del voto
-contro le manipolazioni 50
+contro le manipolazioni 49
 
 1 Le istruzioni fornite al votante non devono indurlo a votare in modo precipitoso o
 
@@ -828,8 +829,22 @@ giunto a destinazione.
 voto siano ammessi documenti di voto elettronici modificati.
 8 L’avente diritto di voto deve ricevere le indicazioni necessarie per controllare
 
-l’autenticità del sito Internet e del server utilizzati per votare.51
-Art. 27ebis 52
+l’autenticità del sito Internet e del server utilizzati per votare.50
+
+49
+50
+
+12
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4639).
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+
+161.11
+
+Ordinanza
+
+Art. 27ebis 51
 
 Disabili
 
@@ -849,22 +864,6 @@ che non sia possibile rintracciarne la provenienza.
 al voto, la registrazione dell’avvenuto esercizio del diritto di voto nel catalogo elettorale e il deposito del voto nell’urna elettronica devono essere organizzati in modo da
 garantire che non sia mai possibile associare un voto a un determinato avente diritto
 di voto.
-
-50
-51
-52
-
-12
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-
-161.11
-
-Ordinanza
-
 3 I voti devono essere crittati nell’apparecchio utilizzato per votare sin dall’inizio
 
 della procedura di trasmissione. Possono essere trasmessi soltanto voti crittati. La
@@ -872,7 +871,7 @@ procedura di trasmissione deve escludere qualsiasi possibilità di spiare o decr
 modo mirato o sistematico documenti di voto elettronici.
 4 I dati per il controllo della legittimazione al voto non devono consentire di risalire
 all’identità del votante. Devono consentire all’autorità competente di controllare che
-questi abbia votato una sola volta.53
+questi abbia votato una sola volta.52
 5 I voti espressi possono essere decrittati soltanto all’atto dello spoglio; sino ad allora
 
 sono conservati crittati nell’urna elettronica.
@@ -893,6 +892,20 @@ dei suoi componenti deve essere effettuato da almeno due persone; dev’essere v
 
 occorrenti durante l’elaborazione elettronica possano essere utilizzate per violare il
 segreto del voto.
+
+51
+52
+
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4639).
+
+13
+
+161.11
+
+Diritti politici
+
 Art. 27h
 
 Altre misure volte ad assicurare il segreto del voto
@@ -918,18 +931,6 @@ Controllo della legittimazione al voto
 
 Prima di votare per via elettronica il votante deve provare all’autorità competente di
 avere diritto di voto.
-
-53
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
-
-13
-
-161.11
-
-Diritti politici
-
 Art. 27j
 
 Unicità del voto
@@ -960,6 +961,9 @@ sistema.
 
 attacco. Ai dati concernenti il voto e agli apparecchi devono poter accedere soltanto
 le persone autorizzate incaricate di:
+
+14
+
 a.
 
 controllare la legittimazione al voto;
@@ -975,6 +979,10 @@ registrare l’avvenuto esercizio del diritto di voto;
 d.
 
 memorizzare i voti espressi dalle persone ammesse a votare.
+
+161.11
+
+Ordinanza
 
 Art. 27m
 
@@ -996,25 +1004,14 @@ modo.
 4 Deve essere tenuto un registro concernente lo spoglio dei voti elettronici.
 5 I risultati non devono essere indicati con un grado di dettaglio tale da consentire di
 
-risalire al contenuto del voto.54
-
-54
-
-14
-
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-
-161.11
-
-Ordinanza
-
+risalire al contenuto del voto.53
 Art. 27n
 
 Riconteggio in caso di irregolarità
 
 In caso di irregolarità, deve essere possibile determinare il numero dei voti elettronici
 viziati ed effettuare un nuovo conteggio volto a stabilire il risultato corretto.
-Art. 27nbis55
+Art. 27nbis54
 
 Controllo della plausibilità dei risultati elettronici
 
@@ -1034,7 +1031,7 @@ c.
 confronto tra i voti elettronici scrutinati e i file di registro (file di log) del
 server della votazione o elezione.
 
-Art. 27o56
+Art. 27o55
 
 Consulenza scientifica
 
@@ -1048,11 +1045,26 @@ costi e gli obiettivi, dei rilevamenti scientifici collaterali concernenti il pr
 3 La Cancelleria federale provvede in particolare a verificare l’efficacia delle prove
 del voto elettronico, segnatamente l’evoluzione della partecipazione al voto e
 l’incidenza sulle abitudini di voto, e assicura la coerenza delle verifiche.
+53
+54
+55
+
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
+Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 4639).
+
+15
+
+161.11
+
+Diritti politici
+
 4 Dopo ogni votazione, il Cantone trasmette alla Cancelleria federale dati statistici
 
 concernenti il numero di voti espressi per via elettronica in ciascun giorno dello
 scrutinio.
-Art. 27p57
+Art. 27p56
 Art. 27q
 
 Firma per via elettronica di domande di referendum e iniziative
@@ -1063,23 +1075,9 @@ popolari federali
 referendum e iniziative popolari federali se sono garantiti il controllo della legittimazione al voto, il segreto del voto e la corretta attribuzione di tutte le firme e se può
 essere escluso qualsiasi pericolo di abusi mirati o sistematici.
 2 Gli articoli 27a–27p si applicano per analogia.
-55
-56
-57
-
-Introdotto dal n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4639).
-Nuovo testo giusta il n. I dell’O del 21 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 4639).
-Abrogato dal n. I dell’O del 21 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4639).
-
-15
-
-161.11
-
-Diritti politici
 
 Sezione 7: Disposizioni finali
-Art. 2858
+Art. 2857
 
 Approvazione delle disposizioni esecutive cantonali
 
@@ -1090,13 +1088,13 @@ la scadenza del termine di referendum; quelle che non sono soggette a referendum
 dopo la loro accettazione da parte dell’autorità cantonale competente.
 2 Nei casi non contenziosi esse sono approvate dalla Cancelleria federale.
 
-Art. 28a59
+Art. 28a58
 
 Modificazione
 
-L’ordinanza del 25 agosto 197660 sui diritti politici degli svizzeri all’estero è modificata come segue:
+L’ordinanza del 25 agosto 197659 sui diritti politici degli svizzeri all’estero è modificata come segue:
 Art. 4 cpv. 2
-...
+…
 Art. 29
 
 Abrogazione
@@ -1104,17 +1102,36 @@ Abrogazione
 Sono abrogati:
 1.
 
-Il regolamento del 2 maggio 187961 per le domande di votazione popolare su
+56
+57
+58
+59
+60
+
+16
+
+Il regolamento del 2 maggio 187960 per le domande di votazione popolare su
 le leggi e le risoluzioni federali e di revisione della Costituzione federale;
+
+Abrogato dal n. I dell’O del 21 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4639).
+Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. III
+dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+Originario art. 28.
+[RU 1976 1809, 1988 355. RU 1991 2391]
+[CS 1 171]
+
+161.11
+
+Ordinanza
 
 2.
 
-L’ordinanza d’esecuzione dell’8 luglio 191962 della legge federale circa
+L’ordinanza d’esecuzione dell’8 luglio 191961 della legge federale circa
 l’elezione del Consiglio nazionale;
 
 3.
 
-Il decreto del Consiglio federale del 10 dicembre 194563 concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
+Il decreto del Consiglio federale del 10 dicembre 194562 concernente la partecipazione dei militari alle votazioni ed elezioni federali, cantonali e comunali.
 
 Art. 30
 
@@ -1122,27 +1139,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1978.
 
-Disposizioni finali della modifica del 27 febbraio 199764
+Disposizioni finali della modifica del 27 febbraio 199763
 
-58
-59
-60
 61
 62
 63
-64
 
-16
-
-Introdotto dal n. I dell’O del 26 feb. 1997 (RU 1997 761). Nuovo testo giusta il n. III
-dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-Originario art. 28.
-[RU 1976 1809, 1988 355. RU 1991 2391]
-[CS 1 171]
 [CS 1 181; RU 1971 912, 1975 901 1297]
 [CS 1 160; RU 1976 1809 art. 16]
 RU 1997 761. Abrogate dal n. IV 3 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+
+17
 
 Kanton
 Canton
@@ -1155,7 +1163,7 @@ Data ______________ 20 _______
 
 1
 
-17
+19
 
 9
 
@@ -1266,9 +1274,9 @@ Data __________________________
 
 9
 
-18
+20
 
-65
+64
 
 B
 
@@ -1467,7 +1475,7 @@ Domanda sussidiaria risolutiva
 
 4
 
-Allegato 1b65
+Allegato 1b64
 (art. 4 cpv. 1)
 
 161.11
@@ -1488,9 +1496,9 @@ Gemeinde
 Commune
 Comune _________________
 
-19
+21
 
-66
+65
 
 Total der
 eingegangenen Wahlzettel
@@ -1534,7 +1542,7 @@ Wahltag
 Jour du scrutin
 Giorno dell’elezione _____________
 
-Allegato 266
+Allegato 265
 
 161.11
 
@@ -1556,7 +1564,7 @@ Modulo
 
 Ordinanza
 
-20
+22
 
 1
 
@@ -5973,7 +5981,7 @@ Controllo
 
 45
 
-67
+66
 
 Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423). Aggiornato giusta il n. II dell’O del 20 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3200, 2003 234).
@@ -6024,7 +6032,7 @@ B
 A
 
 161.11
-Allegato 3a67
+Allegato 3a66
 
 Gesamterneuerungswahl des Nationalrates vom/Renouvellement intégral du Conseil national du/Rinnovo integrale del Consiglio nazionale del
 
@@ -6128,7 +6136,7 @@ Diritti politici
 
 Ordinanza
 
-Allegato 3b68
+Allegato 3b67
 
 Kanton
 Canton
@@ -6195,7 +6203,7 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-68
+67
 
 Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
 
@@ -6204,7 +6212,7 @@ Introdotto dal n. I dell’O del 19 ott. 1994 (RU 1994 2423).
 (art. 25 cpv. 1)/
 Modello
 
-Allegato 469
+Allegato 468
 
 161.11
 
@@ -6226,7 +6234,7 @@ Datum/Date/Data
 
 48
 
-69
+68
 
 Introdotto dal n. II dell’O de 26 feb. 1997, in vigore dal 1° apr. 1997 (RU 1997 761).
 

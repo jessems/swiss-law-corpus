@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordonnance du 24 mai 1978 sur les droits politiques (ODP)"
 short: "ODP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sur les droits politiques
 
 161.11
 
-du 24 mai 1978 (Etat le 1er janvier 2008)
+du 24 mai 1978 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 91, al. 1, de la loi fédérale du 17 décembre 1976 sur les droits politiques
-(loi, LDP)1,
+(loi)1,
 arrête:
 
 Section 1
@@ -34,14 +34,14 @@ Peuvent en particulier se constituer un domicile politique qui ne correspond pas
 domicile tel que le définit le droit civil:
 a.
 
-Les personnes sous tutelle;
+les personnes sous tutelle;
 
 b.
 
-Les personnes séjournant à leur lieu de travail durant la semaine, notamment
+les personnes séjournant à leur lieu de travail durant la semaine, notamment
 les étudiants;
 
-c.2 Les époux qui, avec l’accord de leur conjoint, parce que le juge le leur a
+c.2 les époux qui, avec l’accord de leur conjoint, parce que le juge le leur a
 ordonné ou que la loi les y autorise directement, résident, avec l’intention de
 s’y établir, ailleurs qu’au domicile du ménage commun.
 Art. 23
@@ -163,7 +163,7 @@ les résultats du scrutin au service central cantonal appelé à les recueillir.
 
 lerie fédérale au plus tard jusqu’à 18 heures, de préférence par téléfax, télex ou, au
 besoin, par téléphone.7
-3 ...8
+3 …8
 4 La communication des résultats du scrutin porte:
 
 a.
@@ -185,23 +185,20 @@ Publication des résultats cantonaux définitifs
 Le gouvernement cantonal publie immédiatement le contenu du procès-verbal de la
 votation, à l’exclusion de toute observation ou décision, dans la feuille officielle
 cantonale. Il indique les voies de recours au sens de l’art. 77 de la loi.
-
-Section 3
-
-Election du Conseil national
-
 Art. 6a10
 
-Façon de présenter les bulletins électoraux avec impression
+Répartition des sièges du Conseil national
 
-Les bulletins électoraux avec impression doivent laisser suffisamment de place aux
-électeurs pour qu’ils puissent panacher et cumuler de manière lisible.
+Les sièges du Conseil national sont répartis entre les cantons au prorata de leur poids
+dans la population résidante permanente de la Suisse au sens de l’art. 19, let. a, de
+l’ordonnance du 19 décembre 2008 sur le recensement11.
 
 6
 7
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
@@ -209,8 +206,9 @@ Nouvelle teneur selon le ch. I de l’O du 9 juin 1986 (RO 1986 1059).
 Abrogé par le ch. I de l’O du 9 juin 1986 (RO 1986 1059).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
-Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 1755).
+Introduit par le ch. 1 de l'annexe à l'O du 19 déc. 2008 sur le recensement, en vigueur
+depuis le 1er fév. 2009 (RS 431.112.1).
+RS 431.112.1
 
 3
 
@@ -218,8 +216,17 @@ Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 
 
 Droits politiques
 
-Art. 711
-Art. 7a12
+Section 3
+
+Election du Conseil national
+
+Art. 712
+
+Façon de présenter les bulletins électoraux avec impression
+
+Les bulletins électoraux avec impression doivent laisser suffisamment de place aux
+électeurs pour qu’ils puissent panacher et cumuler de manière lisible.
+Art. 7a13
 
 Bureau électoral du canton
 
@@ -241,8 +248,8 @@ dépouillement au prix coûtant.
 3 Le Conseil fédéral peut, sur demande dûment motivée, autoriser un canton à modi-
 
 fier les formules. La demande doit être présentée avant le 1er janvier de l’année
-durant laquelle l’élection a lieu. Les modifications de formules précédemment autorisées par le Conseil fédéral ne requièrent pas une nouvelle approbation.13
-Art. 8a14
+durant laquelle l’élection a lieu. Les modifications de formules précédemment autorisées par le Conseil fédéral ne requièrent pas une nouvelle approbation.14
+Art. 8a15
 
 Date limite du dépôt des listes de candidats
 
@@ -253,16 +260,7 @@ constituera la date limite du dépôt des listes de candidat et il lui fait savo
 à sept ou à quatorze jours le délai de mise au point des listes.
 2 Sont dispensés de cette obligation les cantons qui n’ont droit qu’à un siège au Con-
 
-seil national et qui ne connaissent pas le système de l’élection tacite.15
-Art. 8b16
-
-Contenu et signature des listes de candidats
-
-1 Les listes de candidats doivent mentionner au minimum les indications figurant sur
-
-la formule type (annexe 3a).
-
-11
+seil national et qui ne connaissent pas le système de l’élection tacite.16
 
 12
 13
@@ -272,28 +270,33 @@ la formule type (annexe 3a).
 
 4
 
-Introduit par le ch. I de l’O du 26 fév. 1997 (RO 1997 761). Abrogé par le ch. IV 3 de l’O
-du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
-1er janv. 2008 (RO 2007 4477).
+Anciennement art. 6a. Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le
+1er août 2002 (RO 2002 1755).
 Anciennement art. 7.
 Nouvelle teneur selon le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour formelle
 du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
 161.11
 
 Ordonnance
 
+Art. 8b17
+
+Contenu et signature des listes de candidats
+
+1 Les listes de candidats doivent mentionner au minimum les indications figurant sur
+
+la formule type (annexe 3a).
 2 En signant la liste de candidats (art. 24, al. 1, de la loi), le candidat ayant son domi-
 
 cile politique dans l’arrondissement déclare qu’il accepte en même temps sa candidature (art. 22, al. 3, de la loi).
 3 Le canton biffe immédiatement de toutes les listes le nom de l’électeur qui a signé
 
-plusieurs listes.17
-Art. 8c18
+plusieurs listes.18
+Art. 8c19
 
 Listes de même dénomination
 
@@ -306,33 +309,27 @@ si l’adjonction porte sur le sexe, l’âge, l’aile d’appartenance du grou
 région.
 3 Si l’adjonction ne porte pas sur la délimitation régionale des listes, le groupement
 
-désigne la liste de candidats qui servira de liste mère. ...19
-Art. 8d20
+désigne la liste de candidats qui servira de liste mère. …20
+Art. 8d21
 
 Mise au point des listes de candidats
 
 1 Les services compétents des cantons visés à l’art. 8a envoient à la Chancellerie
 
 fédérale un exemplaire de chaque liste de candidats, au plus tard le jour qui suit la
-date limite du dépôt des listes.21
+date limite du dépôt des listes.22
 2 La Chancellerie fédérale maintient sur la liste qu’elle a reçue en premier le nom
 
-d’un candidat qui figure sur d’autres listes. ...22
+d’un candidat qui figure sur d’autres listes. …23
 3 La Chancellerie fédérale communique au canton par télécopie ou par courrier élec-
 
 tronique, dans les 72 heures qui suivent la réception de la liste, les biffages auxquels
-elle a procédé.23
+elle a procédé.24
 4 Le canton transmet une copie de chaque liste à la Chancellerie fédérale, au plus tard
 
 dans les 24 heures qui suivent l’expiration du délai de mise au point des listes. Il
 mentionne sur cette copie que la liste est définitivement établie.
-Art. 8e24
 
-Déclarations d’apparentement et de sous-apparentement
-
-1 Les déclarations d’apparentement et de sous-apparentement doivent mentionner au
-
-minimum les indications figurant sur la formule type (annexe 3b).
 17
 18
 19
@@ -342,6 +339,7 @@ minimum les indications figurant sur la formule type (annexe 3b).
 23
 24
 
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
@@ -354,14 +352,19 @@ Phrase abrogée par le ch. IV 3 de l’O du 22 août 2007 relative à la mise à
 droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
 5
 
 161.11
+Art. 8e25
 
 Droits politiques
 
+Déclarations d’apparentement et de sous-apparentement
+
+1 Les déclarations d’apparentement et de sous-apparentement doivent mentionner au
+
+minimum les indications figurant sur la formule type (annexe 3b).
 2 Le moment où l’office cantonal compétent reçoit les déclarations d’apparentement
 
 et de sous-apparentement détermine la validité des apparentements et des sous-apparentements.
@@ -408,27 +411,28 @@ Publication des résultats
 
 1 Le gouvernement cantonal publie sans retard dans la feuille officielle le contenu du
 
-procès-verbal de l’élection, à l’exclusion de toute remarque et décision.25 Il indique
+procès-verbal de l’élection, à l’exclusion de toute remarque et décision.26 Il indique
 les possibilités de recours selon l’art. 77 de la loi.
-2 Il donne connaissance par écrit aux candidats élus et au Conseil fédéral des résul-
 
-tats provisoires de l’élection.
-3 Il transmet immédiatement à la Chancellerie fédérale une copie non signée du pro-
-
-cès-verbal de l’élection.26
 25
 26
 
 6
 
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er oct. 1992
 (RO 1992 1658).
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
 161.11
 
 Ordonnance
 
+2 Il donne connaissance par écrit aux candidats élus et au Conseil fédéral des résul-
+
+tats provisoires de l’élection.
+3 Il transmet immédiatement à la Chancellerie fédérale une copie non signée du pro-
+
+cès-verbal de l’élection.27
 Art. 14
 
 Transmission du procès-verbal de l’élection au Conseil fédéral
@@ -439,9 +443,9 @@ Conseil fédéral le procès-verbal établi par le bureau électoral du canton e
 la feuille officielle et, le cas échéant, les recours accompagnés de son avis.
 2 Dans les dix jours qui suivent l’expiration du délai de recours, il remet à l’Office
 
-fédéral de la statistique les formules 1 à 4 ainsi que tous les bulletins électoraux.27
+fédéral de la statistique les formules 1 à 4 ainsi que tous les bulletins électoraux.28
 Ceux-ci doivent être empaquetés par commune.
-Art. 1528
+Art. 1529
 
 Démission et substitution
 
@@ -452,14 +456,14 @@ des déclarations de démission.
 
 secrétaire général de l’Assemblée fédérale, à l’intention du président du Conseil
 national, le nom du suppléant proclamé élu et il le publie dans la feuille officielle.
-Art. 1629
+Art. 1630
 
 Election complémentaire
 
 Si une élection complémentaire est nécessaire (art. 56, al. 1, de la loi), le gouvernement cantonal invite le mandataire de la liste concernée à lui remettre, dans les trente
 jours, une nouvelle liste de candidats. Il lui fournit à cet effet une copie de l’ancienne
 liste de candidats où figurent les nom et adresse de tous les signataires.
-Art. 1730
+Art. 1731
 
 Instructions complémentaires
 
@@ -468,7 +472,28 @@ par voie de circulaire des instructions complémentaires sur les communications 
 faire, sur la présentation, le tri et la mise au net des bulletins électoraux, sur la
 manière de remplir les formules et sur l’établissement des résultats par commune.
 
-Section 431
+27
+28
+29
+30
+31
+
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 19 oct. 1994 (RO 1994 2423)
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
+
+7
+
+161.11
+
+Droits politiques
+
+Section 4
 
 Référendum
 
@@ -477,28 +502,6 @@ Art. 18
 Modèle de liste de signatures
 
 Des modèles de listes de signatures établis dans chacune des langues officielles peuvent être obtenus gratuitement auprès de la Chancellerie fédérale.
-
-27
-28
-29
-30
-31
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 19 oct. 1994 (RO 1994 2423)
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
-Voir les disp. fin. mod. 26. fév. 1997, à la fin de la présente ordonnance.
-
-7
-
-161.11
-
-Droits politiques
-
 Art. 18a32
 
 Signature des électeurs incapables d’écrire
@@ -519,51 +522,38 @@ teurs le jour où la liste des signatures a été présentée pour attestation.
 l’une des formules suivantes:
 a.
 
-Illisible;
+illisible;
 
 b.
 
-Non identifiable;
+non identifiable;
 
 c.
 
-Signature donnée plusieurs fois;
+signature donnée plusieurs fois;
 
 d.
 
-Signatures de la même main;
+signatures de la même main;
 
 e.
 
-Signature non manuscrite;
+signature non manuscrite;
 
 f.
 
-N’est pas inscrit;
+n’est pas inscrit;
 
-g.33 Absence de signature manuscrite;
-h.34 Date de naissance erronée.
+g.33 absence de signature manuscrite;
+h.34 date de naissance erronée.
 3 Le service indique sur chaque liste ou dans l’attestation collective le nombre des
 
 signatures valables et celui des signatures non valables.
-4 ...35
+4 …35
 5 La Chancellerie fédérale établit des instructions sur la délivrance de l’attestation
 
 collective selon l’art. 62, al. 4, de la loi.
 6 Le service sauvegarde le secret du vote.36
-
-Art. 20
-
-Dépôt
-
-1 Les listes de signatures doivent être déposées à la Chancellerie fédérale et classées
-
-par canton.
-2 Lorsque
-
-le délai imparti pour la collecte des signatures expire un samedi, un
-dimanche ou un jour férié légal, la demande de référendum peut encore être déposée
-durant les heures de bureau du jour ouvrable suivant.
 
 32
 33
@@ -586,6 +576,18 @@ Introduit par le ch. I de l’O du 2 sept. 1987 (RO 1987 1126).
 
 Ordonnance
 
+Art. 20
+
+Dépôt
+
+1 Les listes de signatures doivent être déposées à la Chancellerie fédérale et classées
+
+par canton.
+2 Lorsque
+
+le délai imparti pour la collecte des signatures expire un samedi, un
+dimanche ou un jour férié légal, la demande de référendum peut encore être déposée
+durant les heures de bureau du jour ouvrable suivant.
 Art. 21
 
 Aboutissement
@@ -595,7 +597,7 @@ notamment que les listes de signatures répondent aux exigences légales et que
 l’attestation de la qualité d’électeur est présentée en bonne et due forme.
 Art. 2237
 
-Section 538
+Section 5
 
 Initiative populaire
 
@@ -612,39 +614,27 @@ en vue d’éventuels remaniements, la version qui fait foi.
 par la Chancellerie fédérale dès que les auteurs de l’initiative l’ont déclaré définitif.
 3 Tous les auteurs de l’initiative apposent leur signature manuscrite, attestant ainsi,
 
-envers la Chancellerie fédérale, qu’ils sont membres du comité d’initiative. La Chancellerie met gratuitement à disposition les formules appropriées.39
-3bis La Chancellerie fédérale biffe les derniers noms des listes de signatures qui comprennent plus de noms que ne peut en compter le comité d’initiative.40
+envers la Chancellerie fédérale, qu’ils sont membres du comité d’initiative. La Chancellerie met gratuitement à disposition les formules appropriées.38
+3bis La Chancellerie fédérale biffe les derniers noms des listes de signatures qui comprennent plus de noms que ne peut en compter le comité d’initiative.39
 4 Dans sa décision rendue à la suite de l’examen préliminaire de l’initiative, la Chan-
 
 cellerie fédérale publie également les noms et adresses de tous les auteurs de l’initiative dans la Feuille fédérale. Si les auteurs souhaitent que leur initiative soit traduite
 en romanche, elle la fait traduire dans cette langue et publie la traduction dans la
-Feuille fédérale en allemand.41 42
-Art. 2443
-Art. 2544
-1 Avant que le Conseil fédéral ne fixe la date de la votation populaire, la Chancellerie
+Feuille fédérale en allemand.40 41
 
-fédérale envoie au comité d’initiative une déclaration de retrait accompagnée d’une
-liste à faire signer. Elle lui accorde un délai de dix jours pour remplir la déclaration
 37
 38
 39
 40
 41
-42
-43
-44
 
 Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
-Voir les disp. fin. mod. 26. fév. 1997, à la fin de la présente ordonnance.
 Introduit par le ch. I de l’O du 27 sept. 1982 (RO 1982 1787).
 Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
 Phrase introduite par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
 Introduit par le ch. I de l’O du 27 sept. 1982 (RO 1982 1787).
-Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
 
 9
 
@@ -652,6 +642,12 @@ Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1
 
 Droits politiques
 
+Art. 2442
+Art. 2543
+1 Avant que le Conseil fédéral ne fixe la date de la votation populaire, la Chancellerie
+
+fédérale envoie au comité d’initiative une déclaration de retrait accompagnée d’une
+liste à faire signer. Elle lui accorde un délai de dix jours pour remplir la déclaration
 de retrait et pour la faire signer par le nombre requis de membres du comité. La
 déclaration de retrait doit correspondre au modèle qui figure à l’annexe 4 de la
 présente ordonnance.
@@ -666,10 +662,10 @@ Dispositions complémentaires
 
 Les dispositions de la section 4 s’appliquent par analogie aux initiatives populaires.
 
-Section 645 ...
+Section 644 …
 Art. 27
 
-Section 6a46 Essais47 de vote électronique
+Section 6a45 Essais46 de vote électronique
 Art. 27a
 
 Essais de vote électronique dans le cadre de votations
@@ -681,18 +677,18 @@ d’élections sont subordonnés à l’autorisation du Conseil fédéral.
 2 Ils doivent porter sur toutes les votations et toutes les élections ayant lieu le même
 
 jour sur le territoire des communes désignées.
-3 Les cantons qui mènent des essais de vote électronique peuvent déroger, pour
 
-autant qu’il le faille, aux dispositions de la loi relatives au vote par correspondance et
-au vote aux urnes.
-4 Le vote par procuration est interdit.
-
+42
+43
+44
 45
 46
-47
 
 10
 
+Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
 Abrogée par le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Introduite par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -704,6 +700,12 @@ compte de cette modification dans tout le présent texte.
 161.11
 
 Ordonnance
+
+3 Les cantons qui mènent des essais de vote électronique peuvent déroger, pour
+
+autant qu’il le faille, aux dispositions de la loi relatives au vote par correspondance et
+au vote aux urnes.
+4 Le vote par procuration est interdit.
 
 Art. 27b
 
@@ -722,7 +724,7 @@ contenir les dispositions que le canton aura édictées à cet effet.
 2 La demande d’autorisation de plusieurs essais consécutifs doit contenir en plus une
 
 attestation selon laquelle le canton a mené au moins cinq essais consécutifs, autorisés
-au cas par cas, sans connaître de panne lors de votations populaires fédérales.48
+au cas par cas, sans connaître de panne lors de votations populaires fédérales.47
 Art. 27c
 
 Contenu de l’autorisation
@@ -746,28 +748,16 @@ des effets juridiques liant les autorités.
 
 2 Le Conseil fédéral veille à ce qu’aucun essai ne concerne plus de 10 % des électeurs au niveau fédéral. Dans le cas des référendums obligatoires où la majorité des
 cantons est aussi requise, il veille par ailleurs à ce qu’il n’y ait pas plus de 20 % des
-électeurs de chaque canton concerné qui soient autorisés à voter par voie électronique.49
+électeurs de chaque canton concerné qui soient autorisés à voter par voie électronique.48
 3 Le Conseil fédéral peut autoriser un canton qui a mené au moins cinq essais consé-
 
 cutifs sans connaître de panne lors de votations populaires fédérales à recourir au
 vote électronique pendant une durée maximale déterminée, lors de votations populaires fédérales, en limitant ce recours à une partie du territoire, à certaines dates et à
-certains objets à condition que le système ne subisse pas de modification substantielle de nature technique ou organisationnelle.50
-Art. 27d
+certains objets à condition que le système ne subisse pas de modification substantielle de nature technique ou organisationnelle.49
 
-Conditions de l’octroi de l’autorisation
-
-1 Le Conseil fédéral accorde l’autorisation au canton pour autant que celui-ci rem-
-
-plisse les conditions énoncées au présent article et aux art. 27e à 27p. Le canton doit
-notamment assurer:
-a.
-
+47
 48
 49
-50
-
-que seuls les électeurs pourront prendre part au scrutin (contrôle de la qualité
-d’électeur);
 
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
@@ -781,6 +771,19 @@ Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv.
 161.11
 
 Droits politiques
+
+Art. 27d
+
+Conditions de l’octroi de l’autorisation
+
+1 Le Conseil fédéral accorde l’autorisation au canton pour autant que celui-ci rem-
+
+plisse les conditions énoncées au présent article et aux art. 27e à 27p. Le canton doit
+notamment assurer:
+a.
+
+que seuls les électeurs pourront prendre part au scrutin (contrôle de la qualité
+d’électeur);
 
 b.
 
@@ -832,19 +835,11 @@ lui permettent de mener les essais en question et qu’il a informé ou informer
 Art. 27e
 
 Protection de la formation de l’opinion et du vote contre
-les manipulations 51
+les manipulations 50
 
 1 La manière dont les personnes utilisant le vote électronique sont guidées dans la
 procédure ne doit pas les inciter à voter dans la précipitation ni de manière irréfléchie.
-2 Les électeurs doivent, avant de voter, être expressément rendus attentifs au fait
-
-qu’en envoyant leur suffrage par voie électronique ils prennent part valablement à un
-scrutin.
-3 Avant de voter, chacun d’entre eux doit confirmer qu’il a pu prendre connaissance
-
-du message visé à l’al. 2.
-
-51
+50
 
 12
 
@@ -855,6 +850,13 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1
 
 Ordonnance
 
+2 Les électeurs doivent, avant de voter, être expressément rendus attentifs au fait
+
+qu’en envoyant leur suffrage par voie électronique ils prennent part valablement à un
+scrutin.
+3 Avant de voter, chacun d’entre eux doit confirmer qu’il a pu prendre connaissance
+
+du message visé à l’al. 2.
 4 Nul message à caractère manipulateur et systématique ne doit pouvoir s’afficher en
 
 surimpression pendant le déroulement du vote électronique sur l’appareil utilisé par
@@ -871,8 +873,8 @@ tabilisation d’un document électronique de vote qui aurait été modifié.
 8 Les
 
 électeurs doivent recevoir les indications qui leur permettent de contrôler
-l’authenticité du site Internet et du serveur qu’ils utiliseront pour voter.52
-Art. 27ebis53
+l’authenticité du site Internet et du serveur qu’ils utiliseront pour voter.51
+Art. 27ebis52
 
 Personnes handicapées
 
@@ -896,31 +898,29 @@ qu’il ne soit possible à aucun moment d’identifier le vote d’un électeur
 dans l’appareil que l’électeur utilise pour voter. Ils doivent être transmis codés. La
 procédure de transmission doit rendre impossible tout espionnage ou décryptage,
 ciblé ou systématique, des documents électroniques de vote.
-4 Les données servant au contrôle de la qualité d’électeur ne doivent pas permettre
 
-d’établir l’identité du votant. Elles doivent être de nature à permettre à l’autorité
-compétente de contrôler qu’une personne ne vote qu’une seule fois.54
-5 Les suffrages exprimés ne doivent être décodés qu’au moment du dépouillement;
-
-dans l’intervalle, ils sont stockés sous forme codée dans l’urne électronique.
-
+51
 52
-53
-54
 
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
 
 13
 
 161.11
-Art. 27g
 
 Droits politiques
+
+4 Les données servant au contrôle de la qualité d’électeur ne doivent pas permettre
+
+d’établir l’identité du votant. Elles doivent être de nature à permettre à l’autorité
+compétente de contrôler qu’une personne ne vote qu’une seule fois.53
+5 Les suffrages exprimés ne doivent être décodés qu’au moment du dépouillement;
+
+dans l’intervalle, ils sont stockés sous forme codée dans l’urne électronique.
+Art. 27g
 
 Secret du vote
 
@@ -948,11 +948,11 @@ en cours ne peut être effectuée sur le serveur des votations et élections ni 
 l’urne électronique.
 2 Les suffrages exprimés doivent être stockés dans l’urne électronique sous forme
 
-anonyme.55 L’ordre dans lequel ils le sont ne doit pas permettre de reconstituer
+anonyme.54 L’ordre dans lequel ils le sont ne doit pas permettre de reconstituer
 l’ordre dans lequel ils sont arrivés.
 3 Les instructions fournies doivent indiquer comment le suffrage peut être effacé de
 
-toutes les mémoires de l’appareil utilisé pour voter.56
+toutes les mémoires de l’appareil utilisé pour voter.55
 4 Le suffrage doit disparaître de l’écran de l’appareil que l’électeur a utilisé pour
 
 voter aussitôt qu’il a envoyé son suffrage. Le progiciel utilisé ne doit pas permettre
@@ -963,17 +963,15 @@ Contrôle de la qualité d’électeur
 
 Le votant doit prouver à l’autorité compétente, avant de voter par voie électronique,
 qu’il a la qualité d’électeur.
-Art. 27j
 
-Un citoyen, un vote
-
-Un électeur ne sera autorisé à voter que s’il est établi qu’il n’a pas déjà voté.
-
+53
+54
 55
-56
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
@@ -983,6 +981,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1
 
 Ordonnance
 
+Art. 27j
+
+Un citoyen, un vote
+
+Un électeur ne sera autorisé à voter que s’il est établi qu’il n’a pas déjà voté.
 Art. 27k
 
 Sauvegarde des suffrages électroniques
@@ -1039,9 +1042,8 @@ sous d’autres formes.
 4 Un registre doit être tenu sur le décompte des suffrages électroniques.
 5 Les résultats ne doivent pas être détaillés à un point tel qu’il soit possible de déter-
 
-miner le contenu du suffrage.57
-
-57
+miner le contenu du suffrage.56
+56
 
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
@@ -1058,7 +1060,7 @@ Recomptage en cas d’irrégularité
 
 En cas d’irrégularité, les votes électroniques fautifs doivent pouvoir être dénombrés
 et le recomptage des suffrages doit être possible.
-Art. 27nbis 58
+Art. 27nbis 57
 
 Plausibilité des résultats électroniques
 
@@ -1080,7 +1082,7 @@ c.
 comparer les suffrages électroniques décomptés avec les fichiers journaux du
 serveur des votations et élections.
 
-Art. 27o59
+Art. 27o58
 
 Suivi scientifique
 
@@ -1102,11 +1104,11 @@ vote, fasse l’objet d’une évaluation et elle assure la cohérence de cette 
 
 données statistiques indiquant le nombre de suffrages électroniques exprimés un jour
 donné.
-Art. 27p60
+Art. 27p59
 
+57
 58
 59
-60
 
 16
 
@@ -1125,7 +1127,7 @@ Art. 27q
 Signature de demandes de référendum ou d’initiatives populaires
 fédérales par voie électronique
 
-1 Le Conseil fédéral autorise les essais61 de signature de demandes de référendum ou
+1 Le Conseil fédéral autorise les essais60 de signature de demandes de référendum ou
 d’initiatives populaires fédérales par voie électronique si le contrôle de la qualité
 d’électeur, le secret du vote et la possibilité d’établir de façon infaillible la volonté
 du signataire sont garantis, et si tout risque de fraude ciblée et systématique est
@@ -1136,7 +1138,7 @@ Section 7
 
 Dispositions finales
 
-Art. 2862
+Art. 2861
 
 Approbation des dispositions d’exécution cantonales
 
@@ -1148,36 +1150,36 @@ l’expiration du délai référendaire ou si la demande de référendum n’a p
 celles qui sont soustraites au référendum doivent lui être remises après leur acceptation par l’autorité cantonale compétente.
 2 Dans les cas non litigieux, elles sont approuvées par la Chancellerie fédérale.
 
-Art. 28a63
+Art. 28a62
 
 Modification du droit en vigueur
 
-L’ordonnance du 25 août 1976 sur les droits politiques des Suisses de l’étranger64 est
+L’ordonnance du 25 août 1976 sur les droits politiques des Suisses de l’étranger63 est
 modifiée comme il suit:
 Art. 4, al. 2
-...
+…
 Art. 29
 
 Abrogation du droit en vigueur
 
 Sont abrogés:
 
+60
 61
 62
 63
 64
 65
-66
 
 1.
 
-Le règlement du 2 mai 1879 concernant les demandes de votation populaire
-sur les lois et arrêtés fédéraux et de revision de la constitution fédérale65;
+le règlement du 2 mai 1879 concernant les demandes de votation populaire
+sur les lois et arrêtés fédéraux et de revision de la constitution fédérale64;
 
 2.
 
-L’ordonnance du 8 juillet 1919 pour l’exécution de la loi fédérale concernant
-l’élection du Conseil national66;
+l’ordonnance du 8 juillet 1919 pour l’exécution de la loi fédérale concernant
+l’élection du Conseil national65;
 
 Nouvelle expression selon le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
@@ -1197,16 +1199,16 @@ Art. 30
 
 Droits politiques
 
-L’arrêté du Conseil fédéral du 10 décembre 1945 concernant la participation
-des militaires aux votations et élections fédérales, cantonales et communales67.
+l’arrêté du Conseil fédéral du 10 décembre 1945 concernant la participation
+des militaires aux votations et élections fédérales, cantonales et communales66.
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1978.
 
-Dispositions finales de la modification du 26 février 199768
+Dispositions finales de la modification du 26 février 199767
 
+66
 67
-68
 
 18
 
@@ -1339,7 +1341,7 @@ Data __________________________
 
 20
 
-69
+68
 
 B
 
@@ -1541,7 +1543,7 @@ Domanda sussidiaria risolutiva
 
 (art. 4, al. 1)
 
-Annexe 1b69
+Annexe 1b68
 
 161.11
 
@@ -1563,7 +1565,7 @@ Comune _________________
 
 21
 
-70
+69
 
 Total der
 eingegangenen Wahlzettel
@@ -1607,7 +1609,7 @@ Wahltag
 Jour du scrutin
 Giorno dell’elezione _____________
 
-Annexe 270
+Annexe 269
 
 161.11
 
@@ -1661,12 +1663,12 @@ Formular 1 rechter Teil / Formule 1 moitié droite / Modulo 1 parte destra
 
 161.11
 
-Droits politiques
-
 161.11
 Formular
 Formule
 Modulo
+
+Droits politiques
 
 Gemeinde
 Commune
@@ -6041,13 +6043,13 @@ Contrôle
 Controllo
 (lasciare in bianco)
 
-Annexe 3a71
+Annexe 3a70
 
 161.11
 
 47
 
-71
+70
 
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423). Mise à jour selon le II de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200, 2003 234).
@@ -6163,7 +6165,7 @@ Kontrolle (leer lassen)
 
 Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro
 
-Droits politiques
+161.11
 
 Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im
 Internet anzugeben. Falls die Partei im Kanton einen einzigen Wahlvorschlag einreicht, genügen in diesem Falle die Unterschriften jener Personen,
@@ -6193,7 +6195,7 @@ Nr.
 
 C
 
-161.11
+Droits politiques
 
 161.11
 
@@ -6207,7 +6209,7 @@ Anzahl Nationalratssitze
 Nombre de sièges au Conseil national
 Numero dei seggi
 
-Annexe 3b72
+Annexe 3b71
 
 Gesamterneuerungswahl des Nationalrates vom
 Renouvellement intégral du Conseil national du
@@ -6266,7 +6268,7 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-72
+71
 
 Introduite par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
@@ -6275,9 +6277,9 @@ Introduite par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 (art. 25 al. 1)
 Modèle
 
-Annexe 473
+Annexe 472
 
-Droits politiques
+161.11
 
 Name/Nom/Cognome
 
@@ -6297,7 +6299,7 @@ Datum/Date/Data
 
 50
 
-73
+72
 
 Introduite par le ch. II de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
 
@@ -6331,4 +6333,4 @@ Eidgenössische Volksinitiative/Initiative populaire fédérale/Iniziativa popol
 «...»
 Rückzugserklärung/Déclaration de retrait/Dichiarazione di ritiro
 
-161.11
+Droits politiques
