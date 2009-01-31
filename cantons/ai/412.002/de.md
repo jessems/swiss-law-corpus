@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.002"
 title: "Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/5429/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/5431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1452"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
 1
 
 412.002
@@ -17,7 +17,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 Weisung des Erziehungsdepartements
 über die Kostentragung für Leistungen
 am Gymnasium Appenzell
-vom 9. August 2007
+vom 9. August 20071
 
 Das Erziehungsdepartement des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 35 und Art. 37 der Gymnasialverordnung vom 30. November
@@ -54,19 +54,21 @@ A.Rh. bezahlen die Inhaber der elterlichen Sorge das Schulgeld von Fr. 13'000.--
 
 Für Schüler der 3. - 6. Gymnasialklasse mit Wohnsitz im Kanton Appenzell A.Rh.
 bezahlen der Kanton Appenzell A.Rh. gemäss der Vereinbarung der Kantone Appenzell A.Rh. und Appenzell I.Rh. über die Zusammenarbeit auf dem Gebiet der
+
+1 Mit Revision vom 20. Januar 2009.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
+
+412.002
+
+2
+
 Mittelschulen vom Oktober 1996, oder die Inhaber der elterlichen Sorge ein Schulgeld von Fr. 13'000.-- pro Schüler und Jahr.
 Art. 4
 1
 
 Für interne Schüler mit Wohnsitz ausserhalb des Kantons Appenzell I.Rh. bezahlen
 die Inhaber der elterlichen Sorge ein Schulgeld, das im Internatspreis inbegriffen ist.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.002
-
-2
-
 2
 
 Diese Verpflichtung zur Bezahlung des Schulgeldes bleibt auch bei Mündigkeit des
@@ -110,16 +112,16 @@ Die Kosten für das normierte Angebot werden durch das Gymnasium übernommen.
 
 Die über das normierte Angebot hinaus beanspruchte Zeit der Beratungsstelle wird
 den Inhabern der elterlichen Sorge in Rechnung gestellt.
-V. Lehrmittel
 
-Art. 8
-Die Kosten für persönliche Materialien wie Schreibzeug, Taschenrechner, usw. sowie allgemeines Verbrauchsmaterial sind von den Schülern zu tragen.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
 3
 
 412.002
 
+V. Lehrmittel
+
+Art. 8
+Die Kosten für persönliche Materialien wie Schreibzeug, Taschenrechner, usw. sowie allgemeines Verbrauchsmaterial sind von den Schülern zu tragen.
 Art. 9
 1
 
@@ -153,6 +155,13 @@ Verbrauchsmaterial semesterweise in Rechnung gestellt.
 Art. 12
 Prüfungsgebühren für Diplome in Sprachfächern (Französisch, Englisch u.a.m.) und
 Buchhaltung/Informatik gehen zu Lasten der Inhaber der elterlichen Sorge.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
+
+412.002
+
+4
+
 VIII. Besondere Kosten
 
 Art. 13
@@ -163,12 +172,6 @@ die Schüler bzw. die Inhaber der elterlichen Sorge zu bezahlen.
 2
 
 An die Kosten der Projekttage und Maturareise leistet die Schule einen Beitrag gemäss Anhang I.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-
-412.002
-
-4
 
 IX. Weitere Gebühren
 
@@ -198,7 +201,7 @@ Für die Benützung von Räumlichkeiten erhebt das Gymnasium Mietgebühren gemä
 XI. Inkrafttreten
 Dieser Beschluss tritt auf den Beginn des Schuljahres 2007/08 in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
 
 412.002
 
@@ -241,13 +244,13 @@ Maturareise
 Die Schüler der 6. Klasse erhalten an die Kosten ihrer Maturareise einen Beitrag
 des Gymnasiums von Fr. 150.--. Die Ziffer 1.2 findet sinngemässe Anwendung.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – Februar 2009
 
 412.002
 
 6
 
-Anhang I
+Anhang II1
 Benützung von Räumlichkeiten
 
 Raumbezeichnung
@@ -264,11 +267,11 @@ nur Ortsansässige
 Theatersaal ohne Empore
 Theatersaal mit Empore
 
-300.00
-350.00
-
+400.00
 450.00
-500.00
+
+550.00
+600.00
 
 Singsaal, pro Lektion 1 1/2 h
 
@@ -365,3 +368,5 @@ Lekt.
 300.00
 
 *inkl. Benützung der vorhandenen technischen Hilfsmittel (Beamer, Hellraumprojektor, etc.)
+
+1 Abgeändert durch Departementsbeschluss vom 20. Januar 2009 (Inkrafttreten: 1. Februar 2009)
