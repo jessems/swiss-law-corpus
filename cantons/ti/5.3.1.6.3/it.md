@@ -3,15 +3,19 @@ jurisdiction: "TI"
 number: "5.3.1.6.3"
 title: "Regolamento della formazione pedagogica dei docenti di scuola media dell’Alta scuola pedagogica"
 lang: "it"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120089/it"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/120102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21741"
 format: "pdf"
 ---
 
+5.3.1.6.3: R della formazione pedagogica dei docenti di scuola media dell'Alta scuola pedagogica - 3
+maggio 2006
+
 5.3.1.6.3
 Regolamento
 della formazione pedagogica dei docenti di scuola media
+[1]
 dell’Alta scuola pedagogica
 (del 3 maggio 2006)
 IL CONSIGLIO DI STATO
@@ -70,10 +74,10 @@ discutere:
 a) la documentazione riguardante il curricolo di studi e le esperienze professionali precedenti;
 b) il curricolo di studio precedente per quantiﬁcare gli eventuali debiti formativi o i crediti precedentemente
 acquisiti in altri istituti.
-Riconoscimento degli studi precedenti
 
+Riconoscimento degli studi precedenti
 Art. 5
-Studi e periodi di pratica effettuati in altre scuole universitarie sono riconosciuti nella misura in cui
+Studi e periodi di pratica eﬀettuati in altre scuole universitarie sono riconosciuti nella misura in cui
 certificano il raggiungimento di obiettivi di formazione del ciclo scelto.
 Complementi della formazione
 Art. 6
@@ -151,9 +155,9 @@ La direzione pubblica all’inizio di ogni anno il programma e il calendario dei
 2
 In caso di forza maggiore la direzione può modiﬁcare l’organizzazione dei corsi o l’oﬀerta dei moduli; i
 cambiamenti devono intervenire prima dell’inizio dei moduli.
+
 Capitolo IV
 Pratica professionale
-
 Scopi
 1
 Art. 11
@@ -232,10 +236,10 @@ Il progetto dello studente dev’essere approvato dalla direzione.
 3
 La direzione riconosce la valutazione espressa dagli istituti di cui al cpv. 1 e la considera nella
 certificazione del curricolo.
+
 Incarto dello studente
 Art. 17
 Le valutazioni concernenti l’ammissione, i moduli e la pratica professionale sono raccolte
-
 nell’incarto dello studente; l’incarto può essere consultato dallo studente.
 Spese a carico degli studenti
 1
@@ -298,12 +302,14 @@ l’elenco dei moduli seguiti con le qualifiche o le note e gli ECTS;
 il titolo del lavoro di diploma con la nota e gli ECTS.
 2
 È iscritta la menzione relativa al riconoscimento intercantonale del diploma.
-Master of Arts
 Art. 24
-L’ASP rilascia, assieme al diploma, un titolo di Master of Arts in Secondary Education nel quale è
-precisato il settore scolastico d’insegnamento.
+
+…
+
+[2]
 Capitolo VII
 Qualità della formazione
+
 Valutazione della formazione
 1
 Art. 25
@@ -325,3 +331,10 @@ Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e deg
 entra in vigore il 1° maggio 2006.
 
 Pubblicato nel BU 2006, 155.
+
+[1]
+
+Abrogato dal BU 2009, 201; resta transitoriamente in vigore ﬁno a sostituzione con l’analogo regolamento, che
+sarà emanato dalla SUPSI - BU 2009, 319.
+[2]
+Art. abrogato dal R 28.1.2009; in vigore dal 1.2.2009 - BU 2009, 55.
