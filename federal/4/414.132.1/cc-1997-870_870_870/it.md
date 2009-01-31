@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/870_870_870"
 title: "Ordinanza generale dell'8 ottobre 1996 relativa al sistema d'esami presso il Politecnico federale di Zurigo (OGEs PFZ)"
 short: "OGEs PFZ"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/870_870_870/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-870_870_870-20021001-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/870_870_870/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-870_870_870-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ il Politecnico federale di Zurigo
 414.132.1
 
 (OGEs PFZ)
-dell’8 ottobre 1996 (Stato 2 settembre 2003)
+dell’8 ottobre 1996 (Stato 1° febbraio 2009)
 
 La Direzione didattica del Politecnico federale di Zurigo,
 visto l’articolo 28 capoverso 4 lettera a della legge federale del 4 ottobre 19911
@@ -31,7 +31,7 @@ Art. 1
 del Politecnico federale di Zurigo (qui di seguito abbreviato anche in «PFZ») e le
 disposizioni comuni applicabili all’esecuzione degli esami di diploma dei cicli di
 studi non articolati.2
-2 e 33
+2 e 3... 3
 3bis La presente ordinanza non si applica agli esami dei cicli di studi articolati, retti
 
 dall’ordinanza del 10 settembre 20024 sulle verifiche delle prestazioni al PFZ.5
@@ -51,13 +51,14 @@ RU 1997 870
 1
 RS 414.110
 2
-Nuovo testo giusta il n. I dell’O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
+Nuovo testo giusta il n. I dell'O della Direzione del PFZ del 10 set. 2002
+(RU 2003 3067).
 3
-Abrogati dal n. I dell’O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
+Abrogati dal n. I dell'O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
 4
 RS 414.135.1
 5
-Introdotto dal n. I dell’O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
+Introdotto dal n. I dell'O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
 6
 RS 811.112.1
 7
@@ -77,11 +78,10 @@ Iscrizione e ritiro
 1 Il Rettorato comunica per scritto agli studenti dove ed entro qual termine presen-
 
 tare l’iscrizione agli esami.
-2 Prima che abbia inizio la sessione d’esami, l’iscrizione può essere ritirata senza che
+2 L’iscrizione può essere ritirata fino a sette giorni prima dell’inizio della sessione
 
-se ne debbano addurre i motivi. Lo stesso vale per le singole prove che compongono
-un piano individuale d’esami. Una volta stabilito un calendario d’esame individuale,
-il ritiro dell’iscrizione dev’essere validamente motivato.
+d’esame senza che sia necessario addurre motivi.8 Lo stesso vale per le singole
+prove che compongono un piano individuale d’esami. Una volta stabilito un calendario d’esame individuale, il ritiro dell’iscrizione dev’essere validamente motivato.
 3 Il rettore del Politecnico decide se il ritiro dell’iscrizione sia o meno esauriente-
 
 mente motivato.
@@ -91,6 +91,7 @@ Ammissione
 
 1 Il Rettore del Politecnico decide dell’idoneità a sostenere gli esami di ammissione.
 2 I Direttori dei rispettivi dipartimenti decidono dell’ammissione agli altri esami.
+
 Condizione indispensabile ai fini dell’ammissione a tali esami è l’immatricolazione.
 Il Rettore del Politecnico decide di eventuali eccezioni.
 3 Il rifiuto di una domanda d’ammissione è oggetto di decisione formale.
@@ -112,23 +113,30 @@ istruzioni specifiche al riguardo.
 
 del Politecnico decide quanto alla validità dei motivi addotti; per tutti gli altri esami
 decidono i Direttori dei dipartimenti interessati.
-3 Gli esami sostenuti prima dell’interruzione sono presi in considerazione al momento della ripresa delle prove.
+3 Gli esami sostenuti prima dell’interruzione sono presi in considerazione al mo-
+
+mento della ripresa delle prove.
 4 Il candidato che non si presenta a una prova di una sessione d’esame senza valida
 
 giustificazione viene ritenuto automaticamente bocciato in tutti gli esami della serie,
 come pure nella parte ancitipata degli esami teorici.
+
+8
+
+2
+
+Nuovo testo giusta il n. I dell'O della Direzione del PFZ del 31 mar. 2009, in vigore dal
+1° feb. 2009 (RU 2009 3135).
+
+Sistema d'esami presso il Politecnico federale di Zurigo
+
+414.132.1
+
 5 Un lavoro di diploma consegnato in ritardo è considerato non superato. Il Direttore
 
 del dipartimento interessato può prolungare il termine assegnato per la presentazione
 del lavoro dietro istanza validamente motivata.
-
-2
-
-Sistema d’esami presso il Politecnico federale di Zurigo
-
 Art. 5
-
-414.132.1
 
 Valutazione delle prove
 
@@ -150,8 +158,10 @@ Ripetizione di esami
 
 sono essere ripetuti una sola volta nell’ambito dello stesso indirizzo di studi.
 2 Le serie d’esami non superate devono essere ripetute entro un anno. Qualora siano
+
 fatti valere particolari motivi d’impedimento, il Rettore del Politecnico può eccezionalmente prorogare tale termine.
 3 Le serie d’esami o le parti anticipate degli esami teorici non superate, nella stessa
+
 disciplina, presso un altro istituto accademico nazionale o presso un istituto accademico estero sono considerate non superate anche dal PFZ.
 4 Il candidato che abbia sostenuto, ma non superato, prove d’esame parziali in un al-
 
@@ -159,35 +169,35 @@ tro istituto accademico deve di norma ripeterle presso il PFZ. Il candidato che 
 abbia superato una serie d’esami in un altro istituto accademico deve ripeterla presso
 lo stesso istituto entro il termine di un anno. In casi fondati, il Direttore del dipartimento interessato può derogare a tali disposizioni.
 5 I punteggi definitivi o i voti parziali assegnati fuori dalle sessioni d’esame sono
+
 presi in considerazione in caso di ripetizione della prova, a meno che il candidato
 non abbia nuovamente frequentato l’insegnamento corrispondente.
 6 Il tipo d’esame (scritto, orale, pratico o combinato) non può essere modificato in
-
 caso di ripetizione della prova.
 7 Le parti o le serie d’esami possono essere ripetute solo se non superate.
 
-Art. 6a8
+Art. 6a9
 
 Comportamento disonesto
 
 1 Il rettore definisce la procedura da adottare in caso di comportamento disonesto
 
 durante gli esami.
-2 Il rettore può dichiarare non superato l’esame di una persona che ha avuto un com-
 
-portamento disonesto durante la prova.
+9
 
-8
-
-Introdotto dal n. I dell’O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
+Introdotto dal n. I dell'O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
 
 3
 
 414.132.1
 
-Art. 7
-
 Scuola universitaria
+
+2 Il rettore può dichiarare non superato l’esame di una persona che ha avuto un com-
+
+portamento disonesto durante la prova.
+Art. 7
 
 Visione degli elaborati
 
@@ -196,7 +206,7 @@ Visione degli elaborati
 rato presso l’esaminatore entro sei mesi dalla deliberazione del risultato.
 2 La visione degli elaborati è disciplinata a norma dell’articolo 26 della legge federa-
 
-le sulla procedura amministrativa9.
+le del 20 dicembre 196810 sulla procedura amministrativa.
 Art. 8
 
 Diritti d’autore e archiviazione
@@ -238,13 +248,20 @@ Art. 11
 Condizioni d’ammissione particolari
 
 Su proposta del Direttore del dipartimento interessato, il Rettore del Politecnico può
-richiedere che uno studente frequenti nuovamente insegnamenti già seguiti o insegnamenti non ancora seguiti, ma indispensabili all’iscrizione alla serie d’esami che
-intende sostenere, quando lo studente in questione:
+richiedere che uno studente frequenti nuovamente insegnamenti già seguiti o inse-
 
-9
+10
 
 4
 
+RS 172.021
+
+Sistema d'esami presso il Politecnico federale di Zurigo
+
+414.132.1
+
+gnamenti non ancora seguiti, ma indispensabili all’iscrizione alla serie d’esami che
+intende sostenere, quando lo studente in questione:
 a.
 
 non ha compiuto gli studi esclusivamente presso un PF;
@@ -253,18 +270,13 @@ b.
 
 ha interrotto gli studi presso un PF per più di 18 mesi consecutivi;
 
-RS 172.021
-
-Sistema d’esami presso il Politecnico federale di Zurigo
-
 c.
-
-Art. 12
-
-414.132.1
 
 è stato riammesso al PFZ dopo aver frequentato tutti o parte dei semestri
 prescritti ed essere stato in seguito exmatricolato.
+
+Art. 12
+
 Dispense e ripetizione di esami
 
 1 Se un candidato ha superato una serie d’esami in un altro corso di studi del PFZ o
@@ -272,10 +284,11 @@ Dispense e ripetizione di esami
 di altro istituto accademico, il Rettore può, su proposta del Direttore del dipartimento interessato, dispensarlo dal sostenere talune delle prove previste dal regolamento degli esami di diploma, purché queste siano state già sostenute e superate con
 punteggio sufficiente. In tal caso, la media richiesta per il superamento della serie
 d’esami è calcolata sulla base dei voti ottenuti nelle restanti prove.
-2 In casi particolari e su proposta del Direttore del dipartimento interessato, il Ret-
+2 In casi particolari e su proposta del Direttore del dipartimento interessato, il Rettore
 
-tore può richiedere che gli studenti che non hanno compiuto i propri studi esclusivamente presso un PF ripetano talune prove, anche se già sostenute in altra sede. Le
-date di tali esami sono fissate dal Direttore del dipartimento interessato.
+può richiedere che gli studenti che non hanno compiuto i propri studi esclusivamente
+presso un PF ripetano talune prove, anche se già sostenute in altra sede. Le date di
+tali esami sono fissate dal Direttore del dipartimento interessato.
 Art. 13
 
 Riconoscimento di esami sostenuti presso altri istituti accademici
@@ -292,12 +305,11 @@ del dipartimento interessato.
 quadro del programma individuale di studi e di esami seguito presso l’altro istituto
 accademico, e sulla base dei voti ottenuti negli esami sostenuti presso il PFZ conformemente al regolamento degli esami di diploma.
 3 Il Direttore del dipartimento interessato stabilisce il criterio di conversione dei voti
-
 assegnati secondo un’altra scala di valutazione.
-4 Nel certificato, le materie nelle quali si è sostenuto un esame presso un altro isti-
-
-tuto accademico figurano col loro titolo originale e recano l’indicazione dell’istituto
+4 Nel certificato, le materie nelle quali si è sostenuto un esame presso un altro istituto
+accademico figurano col loro titolo originale e recano l’indicazione dell’istituto
 accademico presso cui sono state sostenute.
+
 Art. 14
 
 Termine per sostenere gli esami
@@ -305,23 +317,23 @@ Termine per sostenere gli esami
 1 Le serie d’esami previste dal piano di studi devono essere sostenute entro 12 mesi
 
 dal primo termine utile.
-2 Se per valide ragioni un candidato è impossibilitato a presentarsi agli esami pre-
+2 Se per valide ragioni un candidato è impossibilitato a presentarsi agli esami previsti
 
-visti dal piano di studi, il Rettore del Politecnico può prorogare tale termine o prendere se del caso altri provvedimenti.
-3 Se a un candidato è stato concesso un congedo, il Rettore può prolungare il ter-
-
-mine di tale congedo per un massimo di 6 mesi.
-4 In caso d’inosservanza intenzionale di tale termine, il Rettore può ordinare l’exma-
-
-tricolazione del candidato.
-
+dal piano di studi, il Rettore del Politecnico può prorogare tale termine o prendere se
+del caso altri provvedimenti.
 5
 
 414.132.1
 
-Art. 15
-
 Scuola universitaria
+
+3 Se a un candidato è stato concesso un congedo, il Rettore può prolungare il termine
+
+di tale congedo per un massimo di 6 mesi.
+4 In caso d’inosservanza intenzionale di tale termine, il Rettore può ordinare l’exma-
+
+tricolazione del candidato.
+Art. 15
 
 Esaminatori
 
@@ -333,9 +345,10 @@ il Rettore può, su proposta del Direttore del dipartimento interessato, nominar
 
 designa l’esaminatore responsabile. Nel caso in cui un esame copra il programma di
 più insegnamenti, gli esaminatori sono designati dal Direttore del dipartimento interessato.
-4 Ove i regolamenti d’esame non dispongono altrimenti, gli esaminatori hanno i
-compiti seguenti:
+4 Ove
 
+i regolamenti d’esame non dispongono altrimenti, gli esaminatori hanno i
+compiti seguenti:
 a.
 
 scelgono il programma d’esame;
@@ -368,7 +381,9 @@ Commissari
 1 Se un esame orale si svolge alla presenza di un unico esaminatore, questi deve es-
 
 sere affiancato da un commissario. L’esaminatore sceglie il commissario nella propria cerchia di assistenti e di collaboratori scientifici, o tra altre persone qualificate.
-2 Il commissario coadiuva l’esaminatore nell’espletamento delle formalità d’uso durante gli esami orali, vegliando al regolare svolgimento della prova. Stila in debita
+2 Il commissario coadiuva l’esaminatore nell’espletamento delle formalità d’uso du-
+
+rante gli esami orali, vegliando al regolare svolgimento della prova. Stila in debita
 forma il verbale d’esame all’indirizzo della commissione scrutinatrice o di eventuali
 organi di ricorso.
 3 Se a un esame presenziano due o più esaminatori, uno dei due assume i compiti di
@@ -381,22 +396,26 @@ Commissione scrutinatrice
 1 Per ogni serie d’esami viene costituita una commissione scrutinatrice formata dagli
 
 esaminatori interessati e presieduta dal Direttore del rispettivo dipartimento.
+
+6
+
+Sistema d'esami presso il Politecnico federale di Zurigo
+
+414.132.1
+
 2 La commissione scrutinatrice decide della valutazione delle singole prove d’esame
+
 sulla base dei voti proposti dagli esaminatori. La decisione è presa a conclusione di
 tutte le prove che compongono un dato esame.
 3 La commissione scrutinatrice propone al Rettore di deliberare il superamento o
 
 meno di una parte anticipata degli esami teorici o di una serie d’esami, e di sancire il
 rilascio del diploma. La commissione scrutinatrice può inoltre proporre il conferimento del titolo «cum laude» e, se del caso, la concessione di altri premi o riconoscimenti.
-6
-
-Sistema d’esami presso il Politecnico federale di Zurigo
-
-414.132.1
-
 4 Il Consiglio di dipartimento può decidere di ammettere alle sedute delle commis-
 
-sioni scrutinatrici i rappresentanti degli studenti in qualità di osservatori. Gli studenti che hanno preso parte alla sessione d’esame in questione non possono ricoprire tale funzione.
+sioni scrutinatrici i rappresentanti degli studenti in qualità di osservatori. Gli studenti
+che hanno preso parte alla sessione d’esame in questione non possono ricoprire tale
+funzione.
 Art. 18
 
 Comunicazione dei risultati d’esame
@@ -420,8 +439,10 @@ in particolare le date delle prove, le modalità d’iscrizione, come pure le co
 della mancata osservanza dei termini d’iscrizione e degli orari d’esame.
 3 I dipartimenti o i docenti organizzano i lavori semestrali prescritti nel quadro degli
 
-esami di diploma, gli esami semestrali e i lavori di fine semestre fuori sessione, come pure i lavori di diploma. Determinano altresì i voti semestrali.
+esami di diploma, gli esami semestrali e i lavori di fine semestre fuori sessione,
+come pure i lavori di diploma. Determinano altresì i voti semestrali.
 4 Per gli esami da sostenersi presso dipartimenti diversi da quello d’appartenenza, le
+
 date alle quali è possibile sostenere gli esami sono disciplinate dal regolamento degli
 esami di diploma del dipartimento al quale lo studente è iscritto. Il tipo d’esame è
 deciso in base al regolamento degli esami di diploma dell’altro dipartimento.
@@ -437,20 +458,21 @@ Calendario d’esame
 
 gli esaminatori interessati, le prove d’esame, le modalità d’esame, la data, l’orario, la
 durata e la sede dell’esame, nonché il materiale didattico ammesso durante le prove.
-2 Gli esaminandi e gli esaminatori ricevono un calendario personale degli esami che
-
-li vedono impegnati. Il calendario d’esame ha carattere vincolante tanto per gli esaminandi quanto per gli esaminatori.
-3 Eventuali cambiamenti di data all’interno della sessione d’esame devono essere
-concordati, qualora vi siano motivi d’impedimento importanti, tra candidati e esaminatori. L’esaminatore comunica senza indugio e per scritto il cambiamento di data ai
-candidati interessati, al Rettorato e al Direttore del dipartimento interessato. Nel caso di esami scritti, i cambiamenti di data sono di competenza del Rettorato.
-
 7
 
 414.132.1
 
-Art. 21
-
 Scuola universitaria
+
+2 Gli esaminandi e gli esaminatori ricevono un calendario personale degli esami che
+
+li vedono impegnati. Il calendario d’esame ha carattere vincolante tanto per gli esaminandi quanto per gli esaminatori.
+3 Eventuali cambiamenti di data all’interno della sessione d’esame devono essere
+
+concordati, qualora vi siano motivi d’impedimento importanti, tra candidati e esaminatori. L’esaminatore comunica senza indugio e per scritto il cambiamento di data ai
+candidati interessati, al Rettorato e al Direttore del dipartimento interessato. Nel caso
+di esami scritti, i cambiamenti di data sono di competenza del Rettorato.
+Art. 21
 
 Modalità, durata e programma d’esame
 
@@ -492,27 +514,30 @@ Art. 24
 Componenti dell’esame finale di diploma, successione cronologica,
 durata del lavoro di diploma
 
-1 L’esame finale di diploma comprende prove teoriche nelle materie oggetto
+1 L’esame
+
+finale di diploma comprende prove teoriche nelle materie oggetto
 d’esame, nonché uno o più lavori di diploma. I regolamenti d’esame precisano le discipline d’esame, l’eventuale suddivisione in blocchi e la suddivisione del lavoro di
 diploma in più elaborati.
+
 2 I dipartimenti possono prevedere, nei regolamenti degli esami di diploma, la pos-
 
 sibilità di anticipare una parte degli esami teorici. I singoli regolamenti degli
-esami di diploma determinano quali parti degli esami teorici possono essere anticipate, in quale proporzione e entro quale termine.
-3 I regolamenti degli esami di diploma possono stabilire la successione cronologica
-
-dei blocchi di esami teorici e degli esami di diploma. In casi fondati, il Direttore del
-dipartimento può modificare l’ordine di successione.
-4 Indipendentemente dall’ordine di successione stabilito, il lavoro di diploma e le
-parti non anticipate degli esami teorici devono essere sostenuti immediatamente
-l’uno dopo l’altra.
 
 8
 
-Sistema d’esami presso il Politecnico federale di Zurigo
+Sistema d'esami presso il Politecnico federale di Zurigo
 
 414.132.1
 
+esami di diploma determinano quali parti degli esami teorici possono essere anticipate, in quale proporzione e entro quale termine.
+3 I regolamenti degli esami di diploma possono stabilire la successione cronologica
+dei blocchi di esami teorici e degli esami di diploma. In casi fondati, il Direttore del
+dipartimento può modificare l’ordine di successione.
+4 Indipendentemente dall’ordine di successione stabilito, il lavoro di diploma e le
+
+parti non anticipate degli esami teorici devono essere sostenuti immediatamente
+l’uno dopo l’altra.
 5 Il regolamento degli esami di diploma fissa il tempo massimo concesso agli stu-
 
 denti per l’elaborazione del lavoro di diploma. Questo va da un minimo di 10 settimane a un massimo di 26 settimane.
@@ -520,9 +545,9 @@ Art. 25
 
 Superamento dell’esame finale di diploma
 
-1 L’esame finale di diploma è superato quando la media tra i voti assegnati agli esa-
+1 L’esame finale di diploma è superato quando la media tra i voti assegnati agli
 
-mi teorici e al lavoro di diploma è pari ad un punteggio non inferiore a 4.
+esami teorici e al lavoro di diploma è pari ad un punteggio non inferiore a 4.
 2 I regolamenti degli esami di diploma precisano in che misura si possa eventual-
 
 mente tener conto dei voti e dei lavori semestrali.
@@ -563,6 +588,12 @@ c.
 
 il titolo dell’opzione d’insegnamento seguita;
 
+9
+
+414.132.1
+
+Scuola universitaria
+
 d.
 
 le firme del Rettore del Politecnico e del Direttore del dipartimento interessato;
@@ -572,12 +603,6 @@ e.
 il sigillo del PFZ.
 
 3 La lista dei diplomati è pubblicata dal Rettorato.
-
-9
-
-414.132.1
-
-Scuola universitaria
 
 Sezione 5: Disposizioni finali
 Art. 28
@@ -614,8 +639,8 @@ la possibilità data ai candidati di scegliere una materia di cultura generale n
 quadro dell’esame finale di diploma.
 
 3 I regolamenti d’esame possono contemplare ulteriori disposizioni, in particolare
-per quanto concerne:
 
+per quanto concerne:
 a.
 
 i lavori e i voti semestrali che valgono ai fini dell’ammissione e della valutazione delle serie d’esami;
@@ -651,32 +676,32 @@ Adeguamento dei regolamenti d’esame
 1 I regolamenti d’esame che contemplano disposizioni non conformi alla presente
 
 ordinanza devono essere modificati nel corso della prima revisione utile. È fatta eccezione per i regolamenti d’esame che recepiscono le disposizioni di altre prescrizioni federali in materia di pubblica istruzione.
-2 I regolamenti d’esame emanati dalla Direzione didattica del PFZ a titolo di progetti
-pilota possono divergere dalla presente ordinanza.
-
 10
 
-Sistema d’esami presso il Politecnico federale di Zurigo
-
-Art. 29a10
+Sistema d'esami presso il Politecnico federale di Zurigo
 
 414.132.1
+
+2 I regolamenti d’esame emanati dalla Direzione didattica del PFZ a titolo di progetti
+
+pilota possono divergere dalla presente ordinanza.
+Art. 29a11
 
 Disposizione transitoria relativa alla modifica del 10 settembre 2002
 
 Il rettore definisce la procedura per i certificati delle prestazioni in caso di passaggio
 da un ciclo di studi non articolato, retto dalla presente ordinanza, a un ciclo di studi
-articolato, retto dall’ordinanza del 10 settembre 200211 sulle verifiche delle prestazioni al PFZ.
+articolato, retto dall’ordinanza del 10 settembre 200212 sulle verifiche delle prestazioni al PFZ.
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 21 ottobre 1996.
 
-10
 11
+12
 
-Introdotto dal n. I dell’O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
+Introdotto dal n. I dell'O della Direzione del PFZ del 10 set. 2002 (RU 2003 3067).
 RS 414.135.1
 
 11

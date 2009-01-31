@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/870_870_870"
 title: "Allgemeine Prüfungsverordnung vom 8. Oktober 1996 der Eidgenössischen Technischen Hochschule Zürich (APrV ETHZ)"
 short: "APrV ETHZ"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/870_870_870/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-870_870_870-20021001-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/870_870_870/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-870_870_870-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Prüfungsverordnung
 der Eidgenössischen Technischen Hochschule Zürich
 (APrV ETHZ)
-vom 8. Oktober 1996 (Stand am 2. September 2003)
+vom 8. Oktober 1996 (Stand am 1. Februar 2009)
 
 Die Schulleitung der ETH Zürich,
 gestützt auf Artikel 28 Absatz 4 Buchstabe a des ETH-Gesetzes
@@ -29,9 +29,9 @@ und die gemeinsamen Bestimmungen für die Durchführung der Diplomprüfungen in
 den ungestuften Studiengängen fest.2
 2 und 3 ...3
 3bis Diese Verordnung gilt nicht für Prüfungen in den gestuften Studiengängen, die
-nach der Allgemeinen Verordnung vom 10. September 20024 über Leistungskontrollen an der Eidgenössischen Technischen Hochschule Zürich (ETHZ) abgelegt
-werden.5
+nach der Allgemeinen Verordnung vom 10. September 20024 über Leistungskontrollen an der Eidgenössischen Technischen Hochschule Zürich (ETHZ) abgelegt werden.5
 4 Diese Verordnung gilt nicht für Prüfungen an der Abteilung für Pharmazie, die
+
 nach der Allgemeinen Medizinalprüfungsverordnung vom 19. November 19806 und
 der Verordnung vom 16. April 19807 über die Apothekerprüfungen abgelegt werden.
 5 Für
@@ -40,6 +40,11 @@ die Diplomprüfungen der einzelnen Abteilungen und die Prüfungen der
 besonderen Studiengänge gelten zudem die Prüfungsreglemente der Schulleitung,
 sofern diese Prüfungen nicht durch Bestimmungen geregelt werden, die ausserhalb
 des ETH-Bereiches erlassen worden sind.
+
+6 Die
+
+Schulleitung kann von dieser Verordnung abweichende Vorschriften in
+Prüfungsreglementen erlassen.
 
 AS 1997 870
 1
@@ -66,9 +71,6 @@ SR 811.112.5
 
 Hochschule
 
-6 Die Schulleitung kann von dieser Verordnung abweichende Vorschriften in
-Prüfungsreglementen erlassen.
-
 2. Abschnitt: Allgemeine Prüfungsvorschriften
 Art. 2
 
@@ -77,10 +79,12 @@ Anmeldung und Rückzug
 1 Das Rektorat gibt den Studierenden schriftlich bekannt, wo und bis wann die Prü-
 
 fungsanmeldung zu erfolgen hat.
-2 Die Anmeldung kann bis zum Beginn der Prüfungssession ohne Begründung zu-
+2 Die
 
-rückgezogen werden. Dasselbe gilt auch für einzelne Prüfungsfächer der individuell
-zusammengestellten Prüfungspakete. Sofern eine individuelle Terminauflage vorliegt, ist der Rückzug der Anmeldung zu begründen.
+Anmeldung kann bis sieben Tage vor Beginn der Prüfungssession ohne
+Begründung zurückgezogen werden.8 Dasselbe gilt auch für einzelne Prüfungsfächer
+der individuell zusammengestellten Prüfungspakete. Sofern eine individuelle Terminauflage vorliegt, ist der Rückzug der Anmeldung zu begründen.
+
 3 Der Rektor oder die Rektorin entscheidet, ob der Rückzug der Anmeldung ausrei-
 
 chend begründet ist.
@@ -120,9 +124,14 @@ ein Studierender oder eine Studierende ohne ausreichende Begründung
 einer Prüfung in einer Prüfungssession fern, so gilt die ganze Prüfungsstufe bzw. der
 vorgezogene Teil der Fachprüfung als nicht bestanden.
 
+8
+
 2
 
-Allgemeine Prüfungsverordnung ETHZ
+Fassung gemäss Ziff. I der V der Schulleitung der ETHZ vom 31. März 2009, in Kraft seit
+1. Febr. 2009 (AS 2009 3135).
+
+Allgemeine Prüfungsverordnung der ETHZ
 
 414.132.1
 
@@ -146,9 +155,9 @@ Art. 6
 
 Prüfungswiederholung
 
-1 Nichtbestandene Prüfungen,
+1 Nichtbestandene
 
-ein vorgezogener Teil der Fachprüfung oder Prüfungsstufen können in derselben Studienrichtung einmal wiederholt werden.
+Prüfungen, ein vorgezogener Teil der Fachprüfung oder Prüfungsstufen können in derselben Studienrichtung einmal wiederholt werden.
 
 2 Die Wiederholung nichtbestandener Prüfungsstufen muss innerhalb eines Jahres
 
@@ -159,6 +168,7 @@ der Rektor oder die Rektorin diese Frist ausnahmsweise verlängern.
 chen Fachrichtung an einer in- oder ausländischen Hochschule gelten auch an der
 ETHZ als nichtbestandener Versuch.
 4 Wer Teilprüfungen an einer Gasthochschule abgelegt und nicht bestanden hat,
+
 muss sie in der Regel an der ETHZ wiederholen. Wer eine Prüfungsstufe an einer
 Gasthochschule nicht bestanden hat, muss sie innerhalb eines Jahres an derselben
 Hochschule wiederholen. In begründeten Fällen kann der Abteilungsvorsteher oder
@@ -172,27 +182,22 @@ Wiederholung nicht geändert werden.
 7 Prüfungsteile oder Prüfungsstufen können nur wiederholt werden, wenn sie als
 
 nichtbestanden verfügt worden sind.
-Art. 6a8
+
+3
+
+414.132.1
+Art. 6a9
+
+Hochschule
 
 Unehrliches Handeln
 
 1 Der Rektor oder die Rektorin regelt den Umgang mit unehrlichem Handeln bei
 
 Prüfungen.
-8
-
-Eingefügt durch Ziff. I der V der Schulleitung der ETHZ vom 10. Sept. 2002
-(AS 2003 3067).
-
-3
-
-414.132.1
-
-Hochschule
-
 2 Handelt eine Person bei einer Prüfung unehrlich, so kann der Rektor oder die
-Rektorin ihre Prüfung für nicht bestanden erklären.
 
+Rektorin ihre Prüfung für nicht bestanden erklären.
 Art. 7
 
 Einsichtnahme in Prüfungsarbeiten
@@ -200,8 +205,9 @@ Einsichtnahme in Prüfungsarbeiten
 1 Wer eine Prüfung absolviert hat, kann innerhalb von sechs Monaten nach Verfü-
 
 gung des Prüfungsergebnisses beim Examinator oder bei der Examinatorin die eigenen schriftlichen Prüfungsarbeiten einsehen.
-2 Die Einsichtnahme richtet sich nach Artikel 26 des Verwaltungsverfahrensgesetzes9.
+2 Die Einsichtnahme richtet sich nach Artikel 26 des Bundesgesetzes vom 20. De-
 
+zember 196810 über das Verwaltungsverfahren.
 Art. 8
 
 Urheberrecht und Archivierung
@@ -215,6 +221,7 @@ Diplomarbeiten oder Modelle können von den betreffenden
 Organisationseinheiten der ETHZ archiviert und, soweit es das Urheberrecht zulässt,
 weiterverwendet werden oder dem Verfasser oder der Verfasserin bzw. Ersteller
 oder Erstellerin zurückgegeben werden.
+
 3 Schriftliche Prüfungsarbeiten und Protokolle zu mündlichen Prüfungen werden
 
 nach der Verfügung des Prüfungsergebnisses zwei Jahre lang aufbewahrt und anschliessend vernichtet. Ausnahmen bei hängigen Verfahren bleiben vorbehalten.
@@ -233,6 +240,7 @@ Prüfungsstufen
 Die Diplomprüfungen umfassen die folgenden Prüfungsstufen:
 
 9
+10
 
 4
 
@@ -244,9 +252,11 @@ b.
 
 eine Schlussdiplomprüfung.
 
+Eingefügt durch Ziff. I der V der Schulleitung der ETHZ vom 10. Sept. 2002
+(AS 2003 3067).
 SR 172.021
 
-Allgemeine Prüfungsverordnung ETHZ
+Allgemeine Prüfungsverordnung der ETHZ
 
 Art. 11
 
@@ -255,8 +265,8 @@ Art. 11
 Zulassungsvoraussetzungen in Sonderfällen
 
 Der Rektor oder die Rektorin kann auf Antrag des Abteilungsvorstehers oder der
-Abteilungsvorsteherin verlangen, dass Studierende bereits absolvierte Lehrveranstaltungen erneut besuchen oder bisher nicht belegte Lehrveranstaltungen, die für
-die bevorstehende Prüfungsstufe jedoch Voraussetzung sind, besuchen, wenn sie:
+Abteilungsvorsteherin verlangen, dass Studierende bereits absolvierte Lehrveranstaltungen erneut besuchen oder bisher nicht belegte Lehrveranstaltungen, die für die
+bevorstehende Prüfungsstufe jedoch Voraussetzung sind, besuchen, wenn sie:
 a.
 
 die bisherigen Studien nicht ausschliesslich an einer ETH absolviert haben;
@@ -274,19 +284,21 @@ Art. 12
 
 Erlass und Nachholen von Prüfungen
 
-1 Auf Antrag des
+1 Auf
 
-Abteilungsvorstehers oder der Abteilungsvorsteherin kann der
+Antrag des Abteilungsvorstehers oder der Abteilungsvorsteherin kann der
 Rektor oder die Rektorin Studierenden, die eine entsprechende Prüfungsstufe in
 einem anderen Studiengang einer ETH oder an einer anderen Hochschule bestanden
 haben, einzelne der in den Diplomprüfungsreglementen vorgeschriebenen Fächer
 erlassen, wenn sie in diesen Fächern bereits Prüfungen mit genügenden Noten abgelegt haben. In diesem Fall wird der für das Bestehen der Prüfungsstufe erforderliche
 Notendurchschnitt aus den verbleibenden Einzelnoten ermittelt.
+
 2 Der Rektor oder die Rektorin kann im Einzelfall Anträge des Abteilungsvorstehers
 
 oder der Abteilungsvorsteherin bewilligen, Studierende, die ihre bisherigen Studien
 nicht ausschliesslich an einer ETH absolviert haben, auch in Fächern zu prüfen, in
-denen sie bereits geprüft worden sind. Über den Zeitpunkt der Prüfungen entscheidet der Abteilungsvorsteher oder die Abteilungsvorsteherin.
+denen sie bereits geprüft worden sind. Über den Zeitpunkt der Prüfungen entscheidet
+der Abteilungsvorsteher oder die Abteilungsvorsteherin.
 Art. 13
 
 Anrechnung von Prüfungen an Gasthochschulen
@@ -295,11 +307,12 @@ Anrechnung von Prüfungen an Gasthochschulen
 
 den worden sind, werden anerkannt, wenn das Studien- und Prüfungsprogramm mit
 dem Abteilungsvorsteher oder der Abteilungsvorsteherin vorgängig festgelegt worden sind. Studien- und Prüfungsprogramm können während des Gastaufenthaltes mit
-Zustimmung des Abteilungsvorstehers oder der Abteilungsvorsteherin allenfalls angepasst werden.
+Zustimmung des Abteilungsvorstehers oder der Abteilungsvorsteherin allenfalls
+angepasst werden.
 2 Das Ergebnis der Prüfungsstufe wird aus den Einzelnoten aus dem individuellen
 
-Studien- und Prüfungsprogramm der Gasthochschule und aus den Einzelnoten der
-an der ETHZ abgelegten Prüfungen gemäss Diplomprüfungsreglement ermittelt.
+Studien- und Prüfungsprogramm der Gasthochschule und aus den Einzelnoten der an
+der ETHZ abgelegten Prüfungen gemäss Diplomprüfungsreglement ermittelt.
 3 Der Abteilungsvorsteher oder die Abteilungsvorsteherin legt den Schlüssel für die
 
 Umrechnung von Noten fest, die nach einer anderen Notenskala erteilt wurden.
@@ -311,7 +324,6 @@ auf die Gasthochschule aufgeführt.
 5
 
 414.132.1
-
 Art. 14
 
 Hochschule
@@ -326,10 +338,11 @@ dem frühesten Zeitpunkt der Prüfungsablegung begonnen werden.
 kann der Rektor oder die Rektorin diese Frist verlängern und allenfalls weitere
 Massnahmen anordnen.
 3 Wurde ein Urlaub bewilligt, so kann der Rektor oder die Rektorin diese Frist um
+
 höchstens sechs Monate verlängern.
 4 Bei schuldhafter Versäumnis dieser Fristen kann der Rektor oder die Rektorin die
-Exmatrikulation vornehmen.
 
+Exmatrikulation vornehmen.
 Art. 15
 
 Examinatoren und Examinatorinnen
@@ -339,10 +352,11 @@ Examinatoren und Examinatorinnen
 Dozentinnen abgenommen. Liegen wichtige Gründe vor, so kann der Rektor oder
 die Rektorin auf Antrag des Abteilungsvorstehers oder der Abteilungsvorsteherin
 ausserordentliche Examinatoren und Examinatorinnen bestimmen.
-2 Es besteht kein Anspruch auf die Prüfungsabnahme durch einen bestimmten Ex-
+2 Es besteht kein Anspruch auf die Prüfungsabnahme durch einen bestimmten Exa-
 
-aminator oder eine bestimmte Examinatorin.
+minator oder eine bestimmte Examinatorin.
 3 Bei Lehrveranstaltungen mit mehreren Dozenten und Dozentinnen bestimmt der
+
 Abteilungsvorsteher oder die Abteilungsvorsteherin den verantwortlichen Examinator oder die verantwortliche Examinatorin. Falls in einer Prüfung der Stoff mehrerer
 Lehrveranstaltungen zusammen geprüft wird, so bestimmt der Abteilungsvorsteher
 oder die Abteilungsvorsteherin die Examinatoren und Examinatorinnen.
@@ -386,14 +400,14 @@ Mitarbeiter und Mitarbeiterinnen oder anderer sachkundiger Personen.
 
 6
 
-Allgemeine Prüfungsverordnung ETHZ
+Allgemeine Prüfungsverordnung der ETHZ
 
 414.132.1
 
 2 Der Beisitzer oder die Beisitzerin unterstützt den Examinator oder die Examinato-
 
-rin bei der ordnungsgemässen Durchführung der mündlichen Prüfungen und hält
-den Verlauf in geeigneter Form zuhanden der Notenkonferenz und allfälliger Beschwerdeinstanzen schriftlich fest.
+rin bei der ordnungsgemässen Durchführung der mündlichen Prüfungen und hält den
+Verlauf in geeigneter Form zuhanden der Notenkonferenz und allfälliger Beschwerdeinstanzen schriftlich fest.
 3 Prüfen
 
 zwei oder mehrere Examinatoren und Examinatorinnen gemeinsam, so
@@ -416,7 +430,8 @@ zu verfügen und das Diplom zu erteilen. Die Notenkonferenz kann die Erteilung
 beantragen.
 4 Die Abteilungskonferenz kann beschliessen, dass eine Vertretung der Studierenden
 
-zur Beobachtung der Notenkonferenz zugelassen wird. Studierende, die an der betreffenden Prüfungssession selber teilgenommen haben, sind von dieser Funktion
+zur Beobachtung der Notenkonferenz zugelassen wird. Studierende, die an der
+betreffenden Prüfungssession selber teilgenommen haben, sind von dieser Funktion
 ausgeschlossen.
 Art. 18
 
@@ -440,6 +455,9 @@ Organisation der Prüfungsstufen
 
 mentlich die Prüfungstermine, die Anmeldungsmodalitäten sowie die Folgen von
 Fristversäumnissen bei der Anmeldung und beim Prüfungsbeginn fest.
+3 Die Abteilungen bzw. die Dozenten und Dozentinnen organisieren die im Rahmen
+
+von Diplomprüfungen durchzuführenden Semesterarbeiten, die ausserhalb der Ses-
 
 7
 
@@ -447,17 +465,14 @@ Fristversäumnissen bei der Anmeldung und beim Prüfungsbeginn fest.
 
 Hochschule
 
-3 Die Abteilungen bzw. die Dozenten und Dozentinnen organisieren die im Rahmen
-von Diplomprüfungen durchzuführenden Semesterarbeiten, die ausserhalb der Sessionen durchzuführenden Semesterprüfungen und Semesterendprüfungen sowie die
+sionen durchzuführenden Semesterprüfungen und Semesterendprüfungen sowie die
 Diplomarbeiten. Sie ermitteln die Semesternoten.
-4 Bei Prüfungen ausserhalb der eigenen Abteilung gilt für den Zeitpunkt der Prü-
-
-fungsabnahme das Diplomprüfungsreglement derjenigen Abteilung, in welcher die
+4 Bei Prüfungen ausserhalb der eigenen Abteilung gilt für den Zeitpunkt der Prüfungsabnahme das Diplomprüfungsreglement derjenigen Abteilung, in welcher die
 Studierenden eingeschrieben sind. Für die Prüfungsart gilt das Diplomprüfungsreglement der anderen Abteilung.
 5 Bei Lehrveranstaltungen, welche durch Gastprofessoren und Gastprofessorinnen
+
 durchgeführt werden, kann die Abteilung beschliessen, die Sessionsprüfungen durch
 eine Semesterendprüfung zu ersetzen. Dieser Beschluss ist vor Beginn des Semesters zu fassen; die Studierenden und das Rektorat sind darüber zu informieren.
-
 Art. 20
 
 Prüfungspläne
@@ -466,14 +481,16 @@ Prüfungspläne
 
 pläne. Diese halten die zu prüfenden Studierenden, die Examinatoren und Examinatorinnen, die Prüfungsfächer, die Prüfungsart sowie Datum, Zeit, Dauer und Ort der
 Prüfungen und die erlaubten Hilfsmittel fest.
-2 Die Studierenden und die Examinatoren und Examinatorinnen erhalten den sie betreffenden persönlichen Prüfungsplan zugestellt. Der Prüfungsplan ist für beide
+2 Die Studierenden und die Examinatoren und Examinatorinnen erhalten den sie be-
+
+treffenden persönlichen Prüfungsplan zugestellt. Der Prüfungsplan ist für beide
 Seiten verbindlich.
 3 Liegen wichtige Gründe vor, so sind allfällige individuelle Terminänderungen in-
 
 nerhalb der Prüfungssession zwischen den Studierenden und den Examinatoren und
-Examinatorinnen zu vereinbaren. Der Examinator oder die Examinatorin meldet eine Terminänderung sofort den betroffenen Studierenden, dem Rektorat und dem
-Abteilungsvorsteher oder der Abteilungsvorsteherin schriftlich. Terminänderungen
-bei schriftlichen Prüfungen haben über das Rektorat zu erfolgen.
+Examinatorinnen zu vereinbaren. Der Examinator oder die Examinatorin meldet eine
+Terminänderung sofort den betroffenen Studierenden, dem Rektorat und dem Abteilungsvorsteher oder der Abteilungsvorsteherin schriftlich. Terminänderungen bei
+schriftlichen Prüfungen haben über das Rektorat zu erfolgen.
 Art. 21
 
 Prüfungsart, Prüfungsdauer, Prüfungsstoff
@@ -481,8 +498,9 @@ Prüfungsart, Prüfungsdauer, Prüfungsstoff
 1 Ist in den Diplomprüfungsreglementen nichts festgelegt, so bestimmt die Abtei-
 
 lungskonferenz die Art und die Dauer der Prüfungen. Diese werden durch die Abteilung bekanntgegeben und in den Prüfungsplänen vermerkt.
-2 Der Prüfungsstoff wird jeweils in den entsprechenden Lehrveranstaltungen bekanntgegeben.
+2 Der Prüfungsstoff wird jeweils in den entsprechenden Lehrveranstaltungen be-
 
+kanntgegeben.
 Art. 22
 
 Zulassung zu höheren Semestern
@@ -496,7 +514,7 @@ am Unterricht der gleichen Studienrichtung nicht mehr als Diplomstudierende teil
 
 8
 
-Allgemeine Prüfungsverordnung ETHZ
+Allgemeine Prüfungsverordnung der ETHZ
 
 414.132.1
 
@@ -547,9 +565,10 @@ Bestehen der Schlussdiplomprüfung
 1 Eine Schlussdiplomprüfung gilt als bestanden, wenn in der Fachprüfung sowie in
 
 der Diplomarbeit je mindestens der Notendurchschnitt 4,0 erreicht wird.
-2 Der allfällige Einbezug von Semesternoten und Semesterarbeiten wird in den
-Diplomprüfungsreglementen geregelt.
+2 Der
 
+allfällige Einbezug von Semesternoten und Semesterarbeiten wird in den
+Diplomprüfungsreglementen geregelt.
 Art. 26
 
 Wiederholung der Schlussdiplomprüfung
@@ -571,15 +590,13 @@ Fächern Ausnahmen vorsehen.
 3 Wird eine Diplomarbeit wiederholt, so muss ein neues Thema bearbeitet werden.
 4 Ein vorgezogener Teil der Fachprüfung kann auch erst nach dem ersten Versuch
 
-des verbleibenden Prüfungsteils wiederholt werden. Die Wiederholung hat dann
-zum nächstmöglichen Zeitpunkt zu erfolgen.
+des verbleibenden Prüfungsteils wiederholt werden. Die Wiederholung hat dann zum
+nächstmöglichen Zeitpunkt zu erfolgen.
 Art. 27
 
 Diplomerteilung
 
-1 Wer die Schlussdiplomprüfung bestanden hat, erhält eine Verfügung und
-
-eine
+1 Wer die Schlussdiplomprüfung bestanden hat, erhält eine Verfügung und eine
 
 Diplomurkunde.
 2 Die Diplomurkunde enthält;
@@ -616,6 +633,8 @@ Prüfungsreglemente
 gen der ETHZ die Prüfungsreglemente.
 2 Die Prüfungsreglemente enthalten insbesondere Bestimmungen über:
 
+10
+
 a.
 
 die Zulassungsbedingungen für die einzelnen Prüfungsstufen, insbesondere
@@ -637,17 +656,16 @@ e.
 
 das Recht der Studierenden, im Rahmen der Schlussdiplomprüfung ein allgemeinbildendes Fach als Prüfungsfach zu wählen.
 
+Allgemeine Prüfungsverordnung der ETHZ
+
+414.132.1
+
 3 Die Prüfungsreglemente können weitere Bestimmungen enthalten, insbesondere
 
 über:
 a.
-10
 
 die für Prüfungsstufen zählenden Semesterarbeiten und Semesternoten;
-
-Allgemeine Prüfungsverordnung ETHZ
-
-414.132.1
 
 b.
 
@@ -680,20 +698,23 @@ chen, sind bei der nächsten Revision anzupassen. Ausgenommen sind Prüfungsregl
 2 Die von der Schulleitung als Pilotprojekte erlassenen Prüfungsreglemente können
 
 von dieser Verordnung abweichen.
-Art. 29a10
+Art. 29a11
 
 Übergangsbestimmung zur Änderung vom 10. September 2002
 
-Der Rektor oder die Rektorin regelt den Umgang mit Leistungsnachweisen bei Studiengangwechseln zwischen ungestuften Studiengängen, die dieser Verordnung unterstellt sind, und gestuften Studiengängen, die der Allgemeinen Verordnung vom
-10. September 200211 über Leistungskontrollen an der Eidgenössischen Technischen Hochschule Zürich unterstellt sind.
+Der Rektor oder die Rektorin regelt den Umgang mit Leistungsnachweisen bei
+Studiengangwechseln zwischen ungestuften Studiengängen, die dieser Verordnung
+unterstellt sind, und gestuften Studiengängen, die der Allgemeinen Verordnung vom
+10. September 200212 über Leistungskontrollen an der Eidgenössischen Technischen
+Hochschule Zürich unterstellt sind.
 Art. 30
 
 Inkrafttreten
 
 Diese Verordnung tritt am 21. Oktober 1996 in Kraft.
 
-10
 11
+12
 
 Eingefügt durch Ziff. I der V der Schulleitung der ETHZ vom 10. Sept. 2002
 (AS 2003 3067).
