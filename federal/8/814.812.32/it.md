@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria in generale (OALPar)"
 short: "OALPar"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ antiparassitaria in generale
 814.812.32
 
 (OALPar)
-del 28 giugno 2005 (Stato 1° gennaio 2008)
+del 28 giugno 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -99,12 +99,7 @@ diplomi su domanda di una scuola o di un istituto di formazione professionale.
 4 Il certificato di diploma relativo a una formazione riconosciuta come equivalente ha
 
 valore di autorizzazione speciale.
-Art. 5
-
-Certificato di esame secondo il diritto anteriore
-
-Il certificato di esame che secondo il diritto anteriore autorizza alla lotta antiparassitaria in generale, in combinazione con un certificato riconosciuto per la lotta antiparassitaria, dà diritto all’ottenimento di un’autorizzazione speciale secondo la presente
-ordinanza presso un organo d’esame.
+Art. 53
 Art. 6
 
 Autorizzazioni speciali equiparate
@@ -123,12 +118,19 @@ all’allegato 3.
 ciente se gli viene sottoposta una documentazione scritta pertinente da parte della
 Svizzera oppure se tale esperienza è avallata da una conferma ufficiale di uno Stato
 membro dell’UE o dell’AELS.
+
+3
+
 2
+
+Abrogato dal n. I dell’O del DFI del 9 dic. 2008, con effetto dal 1° feb. 2009
+(RU 2009 449).
 
 Autorizzazione speciale per la lotta antiparassitaria in generale
 
 814.812.32
 
+2bis A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.4
 3 Una conferma dell’UFSP circa il possesso di una sufficiente esperienza professio-
 
 nale nell’ambito dell’impiego a titolo professionale o commerciale di prodotti antiparassitari per conto di terzi equivale a un’autorizzazione speciale.
@@ -139,6 +141,17 @@ Riconoscimento limitato
 Se le capacità e le conoscenze riconosciute secondo gli articoli 4–7 sono limitate a uno
 o più prodotti antiparassitari menzionati nell’articolo 1 capoverso 1, l’autorizzazione
 speciale è limitata di conseguenza.
+Art. 8a5
+
+Rifiuto del riconoscimento
+
+1 In casi motivati, l’autorità competente può rifiutare di riconoscere le capacità e le
+
+conoscenze fatte valere, anche se i requisiti di cui all’articolo 7 sono formalmente
+adempiti. Ciò vale in particolare se l’autorità competente giunge al convincimento che
+una persona non dispone delle capacità e conoscenze fatte valere o che non è in grado
+di applicarle.
+2 La persona ha il diritto di essere sentita prima che la decisione sia emessa.
 
 Sezione 4: Compiti dei servizi competenti
 Art. 9
@@ -173,6 +186,10 @@ Art. 10
 Organi d’esame
 
 Gli organi d’esame hanno i seguenti compiti:
+
+4
+5
+
 a.
 
 svolgono gli esami;
@@ -180,6 +197,15 @@ svolgono gli esami;
 b.
 
 designano gli esaminatori;
+
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 449).
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 449).
+
+3
+
+814.812.32
+
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -210,12 +236,6 @@ sorveglia l’ente responsabile;
 b.
 
 tiene un elenco degli organi d’esame designati dall’ente responsabile;
-
-3
-
-814.812.32
-
-Protezione dell'equilibrio ecologico
 
 c.
 
@@ -254,29 +274,22 @@ dell’economia.
 
 merito alle questioni inerenti all’esecuzione della presente ordinanza.
 
+4
+
+Autorizzazione speciale per la lotta antiparassitaria in generale
+
+814.812.32
+
 Sezione 5: Tasse, emolumenti
 Art. 13
 1 Le tasse per gli esami tecnici sono disciplinate nell’allegato 2 numero 6.
 2 Gli emolumenti riscossi per la restante esecuzione della presente ordinanza sono
 
-stabiliti secondo l’ordinanza del 18 maggio 20053 sugli emolumenti in materia di
+stabiliti secondo l’ordinanza del 18 maggio 20056 sugli emolumenti in materia di
 prodotti chimici.
 
-Sezione 6:4 ...
+Sezione 6:7 …
 Art. 14
-
-3
-4
-
-4
-
-RS 813.153.1
-Abrogata dal n. V 12 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-Autorizzazione speciale per la lotta antiparassitaria in generale
-
-814.812.32
 
 Sezione 7: Disposizioni finali
 Art. 15
@@ -291,6 +304,13 @@ Art. 16
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
+
+6
+7
+
+RS 813.153.1
+Abrogata dal n. V 12 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
 
@@ -807,7 +827,7 @@ Esperienza professionale sufficiente
 1. Chi intende chiedere una conferma dell’UFSP in base all’esperienza professionale
 maturata in Svizzera o in uno Stato membro dell’UE o dell’AELS, deve adempiere i
 requisiti fissati nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno
-19745, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
+19748, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
 al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano
 l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente si intende:
@@ -850,7 +870,7 @@ ritenuta pienamente valida da un organismo professionale competente.
 3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-5
+8
 
 a.
 

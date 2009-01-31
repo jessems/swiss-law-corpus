@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)"
 short: "OPer-P"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 relative au permis pour l’emploi des pesticides en général
 (OPer-P)
-du 28 juin 2005 (Etat le 1er janvier 2008)
+du 28 juin 2005 (Etat le 1er février 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -104,13 +104,7 @@ demande de l’école ou de l’institution de formation professionnelle concern
 3 Le plan d’études et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue équivalente a valeur de permis.
 
-Art. 5
-
-Attestation d’examen délivrée en vertu de l’ancien droit
-
-Toute personne titulaire à la fois d’une attestation d’examen l’autorisant à pratiquer
-la lutte antiparasitaire en vertu de l’ancien droit et d’un certificat reconnu pour la
-lutte antiparasitaire est habilitée à demander un permis au sens de la présente ordonnance auprès d’un organe d’examen.
+Art. 53
 Art. 6
 
 Permis assimilés aux permis suisses
@@ -128,12 +122,20 @@ de l’annexe 3.
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
+2bis L’OFSP entend les autorités cantonales d’exécution.4
 3 L’attestation de l’OFSP justifiant d’une expérience professionnelle suffisante dans
 
 l’emploi professionnel ou commercial de pesticides sur mandat de tiers a valeur de
 permis.
+3
+4
 
 2
+
+Abrogé par par le ch. I de l’O du DFI du 9 déc. 2008, avec effet au 1er fév. 2009
+(RO 2009 449).
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 449).
 
 Permis pour l’emploi des pesticides en général
 
@@ -146,6 +148,17 @@ Reconnaissance limitée
 Dans la mesure où les aptitudes et connaissances reconnues selon les art. 4 à 7 sont
 limitées à un ou plusieurs des pesticides visés à l’art. 1, al. 1, la reconnaissance est
 limitée en conséquence.
+Art. 8a5
+
+Refus de la reconnaissance
+
+1 L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des
+
+aptitudes et connaissances même lorsque les exigences de l’art. 7 sont formellement
+remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction
+qu’une personne ne dispose pas des aptitudes et connaissances qu’elle fait valoir ou
+ne sait pas les mettre en pratique.
+2 La personne a le droit d’être entendue avant qu’une décision soit rendue.
 
 Section 4
 
@@ -181,6 +194,9 @@ Art. 10
 Organes d’examen
 
 Les organes d’examen ont les tâches suivantes:
+
+5
+
 a.
 
 faire passer les examens;
@@ -204,7 +220,15 @@ e.
 
 tenir une liste non publiée des permis délivrés par leurs soins.
 
+Introduit par le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 449).
+
+3
+
+814.812.32
 Art. 11
+
+Protection de l'équilibre écologique
 
 OFSP
 
@@ -228,11 +252,6 @@ d.
 délivrer à toute personne qui en fait la demande une attestation justifiant
 d’une expérience professionnelle suffisante dans l’emploi professionnel ou
 commercial de pesticides sur mandat de tiers;
-3
-
-814.812.32
-
-Protection de l'équilibre écologique
 
 e.
 
@@ -265,32 +284,16 @@ Art. 13
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques3.
+aux produits chimiques6.
 
-Section 64
+Section 67
 
-...
+…
 
 Art. 14
 
-Section 7
-
-Dispositions finales
-
-Art. 15
-
-Disposition transitoire
-
-Toute personne titulaire d’une attestation d’examen l’autorisant à pratiquer la lutte
-antiparasitaire en vertu de l’ancien droit peut encore exercer cette activité sans permis jusqu’au 31 juillet 2007.
-Art. 16
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2005.
-
-3
-4
+6
+7
 
 4
 
@@ -300,7 +303,30 @@ fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Permis pour l’emploi des pesticides en général
 
+Section 7
+
+Dispositions finales
+
+Art. 15
+
+Disposition transitoire
+
 814.812.32
+
+Toute personne titulaire d’une attestation d’examen l’autorisant à pratiquer la lutte
+antiparasitaire en vertu de l’ancien droit peut encore exercer cette activité sans permis jusqu’au 31 juillet 2007.
+Art. 16
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 2005.
+
+5
+
+814.812.32
+
+Protection de l'équilibre écologique
+
 Annexe 1
 (art. 2, al. 1)
 
@@ -388,11 +414,12 @@ de précaution
 Définir le principe de précaution et son importance
 dans la lutte antiparasitaire («autant que nécessaire,
 aussi peu que possible»).
-5
+
+6
+
+Permis pour l’emploi des pesticides en général
 
 814.812.32
-
-Protection de l'équilibre écologique
 
 1.10 Parasites
 
@@ -477,11 +504,11 @@ choisi, les risques possibles pour les utilisateurs, les
 personnes indirectement touchées, les espèces non
 visées et l’environnement.
 
-6
-
-Permis pour l’emploi des pesticides en général
+7
 
 814.812.32
+
+Protection de l'équilibre écologique
 
 3.4
 
@@ -573,13 +600,13 @@ appliquer correctement en cas d’urgence.
 
 Définir la notion d’antidote à l’aide d’un exemple.
 
-7
+8
 
-814.812.32
+Permis pour l’emploi des pesticides en général
 
 4
 
-Protection de l'équilibre écologique
+814.812.32
 
 Emploi et élimination appropriés
 
@@ -649,11 +676,12 @@ Entretien
 Expliquer, pour un exemple concret, le fonctionnement et l’entretien d’un appareil à l’aide du mode
 d’emploi.
 
-8
-
-Permis pour l’emploi des pesticides en général
+9
 
 814.812.32
+
+Protection de l'équilibre écologique
+
 Annexe 2
 (art. 3, al. 2, 13, al. 1)
 
@@ -707,13 +735,13 @@ Emolument
 raisonnable par rapport aux prestations.
 2 L’émolument peut être remboursé en tout ou partie dans les cas dûment motivés.
 
-9
+10
 
-814.812.32
+Permis pour l’emploi des pesticides en général
 
 7
 
-Protection de l'équilibre écologique
+814.812.32
 
 Forme et durée
 
@@ -764,13 +792,13 @@ Etablissement du permis
 
 Les personnes qui ont réussi l’examen reçoivent un permis.
 
-10
+11
 
-Permis pour l’emploi des pesticides en général
+814.812.32
 
 13
 
-814.812.32
+Protection de l'équilibre écologique
 
 Droit de consultation
 
@@ -781,12 +809,11 @@ de l’organe d’examen dans les 20 jours qui suivent la notification de la dé
 
 de la personne concernée.
 
-11
+12
+
+Permis pour l’emploi des pesticides en général
 
 814.812.32
-
-Protection de l'équilibre écologique
-
 Annexe 3
 (art. 7, al. 1 et 2)
 
@@ -796,12 +823,10 @@ professionnelle en Suisse ou dans un pays membre de l’UE ou de l’AELE doit s
 1974 relative aux modalités des mesures transitoires dans le domaine des activités
 relevant du commerce et de la distribution des produits toxiques et des activités
 comportant l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires5.
+d’intermédiaires8.
 2. Est réputée expérience professionnelle suffisante l’exercice de l’activité considérée:
 
-5
-
-12
+8
 
 a.
 
@@ -833,17 +858,22 @@ prouve qu’il a reçu, pour l’activité en question, une formation préalable
 sanctionnée par un certificat officiellement reconnu ou jugée pleinement
 valable par un organisme professionnel compétent.
 
-JOCE n° L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
+JOCE no L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
 facture ou consulté gratuitement auprès de l’organe de réception des notifications pour les
 produits chimiques, 3003 Berne; il peut également être consulté à l’adresse suivante:
 www.cheminfo.ch.
 
-Permis pour l’emploi des pesticides en général
+13
 
 814.812.32
 
+Protection de l'équilibre écologique
+
 3. Est considérée comme exerçant une activité de dirigeant d’entreprise toute personne ayant exercé dans un établissement industriel ou commercial dont les activités
 relèvent de la branche professionnelle correspondante:
+
+14
+
 a.
 
 soit la fonction de chef d’entreprise ou de chef d’une succursale;
@@ -860,11 +890,3 @@ soit une fonction de cadre supérieur chargé de tâches dans le commerce et la
 distribution des produits toxiques et responsable d’au moins un département
 de l’entreprise, soit une fonction de cadre supérieur responsable de l’emploi
 desdits produits.
-
-13
-
-814.812.32
-
-14
-
-Protection de l'équilibre écologique

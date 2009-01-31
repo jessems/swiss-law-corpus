@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die allgemeine Schädlingsbekämpfung (VFB-S)"
 short: "VFB-S"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schädlingsbekämpfung
 814.812.32
 
 (VFB-S)
-vom 28. Juni 2005 (Stand am 1. Januar 2008)
+vom 28. Juni 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4 sowie
@@ -101,13 +101,7 @@ Gesuch einer Schule oder einer Berufsbildungsinstitution.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
 gilt als Fachbewilligung.
-Art. 5
-
-Prüfungsausweis nach bisherigem Recht
-
-Der Prüfungsausweis, der nach bisherigem Recht zur allgemeinen Schädlingsbekämpfung berechtigt, in Verbindung mit einem anerkannten Zertifikat für die
-Schädlingsbekämpfung, berechtigt zum Bezug einer Fachbewilligung nach dieser
-Verordnung bei einer Prüfungsstelle.
+Art. 53
 Art. 6
 
 Gleichgestellte Fachbewilligungen
@@ -127,12 +121,19 @@ Anhang 3 erfüllt.
 
 ihm entsprechende schriftliche Nachweise aus der Schweiz oder die behördliche
 Bestätigung eines EU- oder EFTA-Mitgliedstaates vorgelegt werden.
+
+3
+
 2
+
+Aufgehoben durch Ziff. I der V des EDI vom 9. Dez. 2008, mit Wirkung seit
+1. Febr. 2009 (AS 2009 449).
 
 Fachbewilligung für die allgemeine Schädlingsbekämpfung
 
 814.812.32
 
+2bis Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.4
 3 Eine Bestätigung des BAG über hinreichende Berufserfahrung in der beruflichen
 
 oder gewerblichen Verwendung von Schädlingsbekämpfungsmitteln im Auftrag
@@ -144,6 +145,18 @@ Eingeschränkte Anerkennung
 Soweit die anerkannten Fähigkeiten und Kenntnisse nach den Artikeln 4–7 auf ein
 oder mehrere der in Artikel 1 Absatz 1 genannten Schädlingsbekämpfungsmittel
 eingeschränkt sind, wird die Anerkennung entsprechend eingeschränkt.
+Art. 8a5
+
+Verweigerung der Anerkennung
+
+1 In begründeten Fällen kann die Anerkennung der geltend gemachten Fähigkeiten
+
+und Kenntnisse, auch wenn die Anforderungen nach Artikel 7 formell erfüllt sind,
+von der zuständigen Behörde verweigert werden. Dies gilt insbesondere dann, wenn
+die zuständige Behörde zur Überzeugung gelangt, dass eine Person nicht über die
+geltend gemachten Fähigkeiten und Kenntnisse verfügt oder diese nicht umsetzen
+kann.
+2 Die Person hat vor Erlass der Verfügung Anspruch auf rechtliches Gehör.
 
 4. Abschnitt: Aufgaben der zuständigen Stellen
 Art. 9
@@ -176,6 +189,10 @@ Art. 10
 Prüfungsstellen
 
 Die Prüfungsstellen haben folgende Aufgaben:
+
+4
+5
+
 a.
 
 Sie führen die Fachprüfungen durch.
@@ -183,6 +200,17 @@ Sie führen die Fachprüfungen durch.
 b.
 
 Sie bestimmen die Examinatorinnen und Examinatoren.
+
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 449).
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 449).
+
+3
+
+814.812.32
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -211,12 +239,6 @@ b.
 
 Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstellen.
 
-3
-
-814.812.32
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
@@ -228,9 +250,8 @@ in der beruflichen oder gewerblichen Verwendung von Schädlingsbekämpfungsmitte
 
 e.
 
-Es führt ein nicht öffentliches Verzeichnis über die von den kantonalen
-Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5
-ChemRRV verfügten Massnahmen.
+Es führt ein nicht öffentliches Verzeichnis über die von den kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5 ChemRRV
+verfügten Massnahmen.
 
 f.
 
@@ -254,23 +275,19 @@ Art. 13
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
 2 Für die Gebühren für den übrigen Vollzug dieser Verordnung gilt die Chemika-
 
-liengebührenverordnung vom 18. Mai 20053.
-
-6. Abschnitt:4 ...
-Art. 14
-
-3
-4
+liengebührenverordnung vom 18. Mai 20056.
+6
 
 4
 
 SR 813.153.1
-Aufgehoben durch Ziff. V 12 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Fachbewilligung für die allgemeine Schädlingsbekämpfung
 
 814.812.32
+
+6. Abschnitt:7 …
+Art. 14
 
 7. Abschnitt: Schlussbestimmungen
 Art. 15
@@ -285,6 +302,11 @@ Art. 16
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
+
+7
+
+Aufgehoben durch Ziff. V 12 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 5
 
@@ -325,10 +347,7 @@ fortpflanzungsgefährdend.
 Wirkungen von
 Schädlingsbekämpfungsmitteln
 
-Für wichtige Schädlingsbekämpfungsmittel die
-toxischen Wirkungen auf den Menschen mit den
-Symptomen erklären können (Organophosphate,
-Carbamate, Pyrethroide, Phosphide, Antikoagulantien).
+Für wichtige Schädlingsbekämpfungsmittel die toxischen Wirkungen auf den Menschen mit den Symptomen erklären können (Organophosphate, Carbamate, Pyrethroide, Phosphide, Antikoagulantien).
 
 1.4
 
@@ -388,16 +407,12 @@ beschreiben und Exemplare bestimmen können.
 
 1.11 Resistenzen
 
-Die Problematik der Resistenzbildung durch
-Anwendung von Schädlingsbekämpfungsmitteln
-erläutern können (Ursachen, Präventionsmassnahmen).
+Die Problematik der Resistenzbildung durch Anwendung von Schädlingsbekämpfungsmitteln erläutern können (Ursachen, Präventionsmassnahmen).
 
 1.12 Nichtzieltiere
 
-Situationen von Verfahren oder Anwendungen
-erläutern können, bei denen Nichtzieltiere gefährdet
-sind. Betroffene Wirbeltierarten nennen und
-geschützte Arten beschreiben können.
+Situationen von Verfahren oder Anwendungen erläutern können, bei denen Nichtzieltiere gefährdet
+sind. Betroffene Wirbeltierarten nennen und geschützte Arten beschreiben können.
 
 2
 
@@ -417,32 +432,26 @@ Sicherheitsdatenblätter Den grundlegenden Aufbau und Inhalte von Sicherheitsdat
 Vollzugsbehörde
 
 3
-3.1
 
-Die Ziele und wesentlichen Inhalte der Gesetze,
-Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Schädlingsbekämpfungsmitteln berücksichtigt werden müssen,
-aufzählen und erläutern können (insbesondere die
-entsprechenden Erlasse in den Gesetzgebungen über
-Chemikalien, Gesundheit und Sicherheit bei der
-Arbeit, Umweltschutz und Transport gefährlicher
-Güter).
+Die Ziele und wesentlichen Inhalte der Gesetze, Verordnungen und Richtlinien, die zum sachgemässen
+und sicheren Umgang mit Schädlingsbekämpfungsmitteln berücksichtigt werden müssen, aufzählen und
+erläutern können (insbesondere die entspre-chenden
+Erlasse in den Gesetzgebungen über Chemikalien,
+Gesundheit und Sicherheit bei der Arbeit, Umweltschutz und Transport gefährlicher Güter).
 
 Die Vollzugsbehörden für den Gesundheits-, den
-Arbeitnehmer- und den Umweltschutz nennen
+Ar-beitnehmer- und den Umweltschutz nennen
 können.
 
 Massnahmen zum Schutz der Umwelt und der Gesundheit
+
+3.1
+
 Kennzeichnung gefähr- Das Kennzeichnungssystem, die Gefahrenmerkmale
 licher Eigenschaften
 und -symbole sowie die Bedeutung der R- und
 von Chemikalien
 S-Sätze erläutern können.
-
-7
-
-814.812.32
-
-Schutz des ökologischen Gleichgewichts
 
 3.2
 
@@ -452,6 +461,12 @@ Die Angaben in einem Sicherheitsdatenblatt erläutern
 und anwenden können; insbesondere die wesentlichen
 Aspekte bezüglich der Lagerung, Verwendung und
 Entsorgung der im Betrieb eingesetzten Schädlingsbekämpfungsmittel.
+
+7
+
+814.812.32
+
+Schutz des ökologischen Gleichgewichts
 
 3.3
 
@@ -476,9 +491,7 @@ erläutern können.
 Vorbeugende
 Massnahmen
 
-Vorbeugende Massnahmen zur Vermeidung von
-Problemen mit Schadorganismen beschreiben
-können.
+Vorbeugende Massnahmen zur Vermeidung von Problemen mit Schadorganismen beschreiben können.
 
 3.6
 
@@ -535,20 +548,14 @@ Notfallmeldung
 
 Alarm- und Einsatzpläne verstehen und anwenden
 können; die Notfallstellen und wichtige Angaben für
-eine Notfallmeldung nennen können (z.B.
-Schweizerisches Toxikologisches Informationszentrum [STIZ]).
-
-8
-
-Fachbewilligung für die allgemeine Schädlingsbekämpfung
-
-814.812.32
+eine Notfallmeldung nennen können (z.B. Schweizerisches Toxikologisches Informationszentrum
+[STIZ]).
 
 3.14 Erste-Hilfe-Vorsorge
 
 Geräte, Medikamente, Einrichtungen nennen können,
-die für die erste Hilfe bei Vergiftungen mit
-bestimmten Schädlingsbekämpfungsmitteln bereitzuhalten sind.
+die für die erste Hilfe bei Vergiftungen mit bestimmten Schädlingsbekämpfungsmitteln bereitzuhalten
+sind.
 
 3.15 Erste-HilfeMassnahmen
 
@@ -556,12 +563,18 @@ Erste-Hilfe-Massnahmen nach Vergiftungen mit
 Schädlingsbekämpfungsmitteln aufzählen und im
 Notfall situationsgerecht umsetzen können.
 
+8
+
+Fachbewilligung für die allgemeine Schädlingsbekämpfung
+
 3.16 Antidot
+
+4
+
+814.812.32
 
 Den Begriff Antidot an einem Beispiel erläutern
 können.
-
-4
 
 Sachgerechte Verwendung und Entsorgung
 
@@ -786,12 +799,12 @@ Hinreichende Berufserfahrung
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung in der Schweiz
 oder in einem EU- oder EFTA-Mitgliedstaat, beantragt, muss die Anforderungen
 erfüllen, die festgelegt sind in Artikel 3 der Richtlinie 74/556/EWG des Rates vom
-4. Juni 19745 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
+4. Juni 19748 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
 Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten,
 die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung gilt:
 
-5
+8
 
 a.
 
