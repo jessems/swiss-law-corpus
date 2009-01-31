@@ -4,8 +4,8 @@ sr: "172.220.111.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/265"
 title: "Ordinanza del DFF del 22 maggio 2002 sul personale addetto alle pulizie di manutenzione"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20080701-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/265/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-265-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 del DFF sulla valutazione del personale e sullo stipendio
 del personale dei servizi di pulizia
 (Ordinanza DFF sul personale di pulizia)
-del 22 maggio 2002 (Stato 1° luglio 2008)
+del 22 maggio 2002 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 3 e 4 dell’ordinanza del 30 novembre 20011 sul personale dei servizi
@@ -42,19 +42,19 @@ personale che viene effettuata ogni anno.
 2 Costituiscono oggetto della valutazione del personale gli obiettivi di prestazione e
 
 di comportamento convenuti.
-3 Le prestazioni sono valutate come segue:
+3 Le prestazioni e il comportamento sono valutati come segue:
 
 a.
 
-livello di valutazione A: soddisfa pienamente le esigenze;
+livello di valutazione 3: raggiunge pienamente gli obiettivi;
 
 b.
 
-livello di valutazione B: soddisfa parzialmente le esigenze;
+livello di valutazione 2: raggiunge in ampia misura gli obiettivi;
 
 c.
 
-livello di valutazione C: non soddisfa le esigenze.
+livello di valutazione 1: non raggiunge gli obiettivi.5
 
 Art. 3
 
@@ -63,7 +63,6 @@ Stipendio
 1 Lo stipendio iniziale del personale di pulizia ammonta a 40 000 franchi per un
 
 tasso di occupazione del 100 per cento.
-
 RU 2002 1760
 1
 RS 172.220.111.7
@@ -74,6 +73,9 @@ Nuovo testo giusta il n. V 3 dell’O del 22 ago. 2007 concernente l’aggiornam
 del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 4
 RS 172.220.111.31
+5
+Nuovo testo giusta il n. I 2 dell'O del DFF del 20 gen. 2009 sull'ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
 
 1
 
@@ -83,8 +85,7 @@ Personale federale
 
 2 Lo stipendio massimo corrisponde all’importo massimo della classe di stipendio 1,
 
-livello di valutazione A, di cui all’articolo 36 dell'O del 3 luglio 20015 sul personale
-federale.
+secondo l’articolo 36 dell’ordinanza del 3 luglio 20016 sul personale federale.7
 3 Lo stipendio ai sensi dei capoversi 1 e 2 è aumentato di volta in volta della com-
 
 pensazione del rincaro.
@@ -98,15 +99,15 @@ ogni anno in funzione dei risultati della valutazione del personale fino allo st
 massimo di cui all’articolo 3 capoverso 2 come segue:
 a.
 
-livello di valutazione A: aumento di 750 franchi;
+livello di valutazione 3: aumento di 750 franchi;
 
 b.
 
-livello di valutazione B: aumento di 300 franchi;
+livello di valutazione 2: aumento di 300 franchi;
 
 c.
 
-livello di valutazione C: nessun aumento.
+livello di valutazione 1: nessun aumento.8
 
 2 Lo stipendio del personale di pulizia impiegato in modo irregolare è aumentato di
 
@@ -121,46 +122,54 @@ Art. 6
 
 Disposizioni transitorie
 
-1 …6
+1 …9
 2 Le rendite in corso rimangono invariate.
-3 …7
+3 …10
 5 Se supera lo stipendio massimo di cui all’articolo 3 capoverso 2, lo stipendio non
 
 viene più aumentato secondo l’articolo 4 e neppure adeguato al rincaro. La compensazione del rincaro viene nuovamente versata non appena lo stipendio non supera
 più lo stipendio massimo secondo l’articolo 3 capoverso 2.
-Art. 7
 
-Diritto previgente: abrogazione
-
-L’ordinanza del DFF del 6 aprile 19908 per il personale del servizio di pulizia
-dell’Amministrazione generale della Confederazione è abrogata.
-5
 6
-
 7
-
 8
+9
+
+10
 
 2
 
 RS 172.220.111.3
+Nuovo testo giusta il n. I 2 dell'O del DFF del 20 gen. 2009 sull'ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+Nuovo testo giusta il n. I 2 dell'O del DFF del 20 gen. 2009 sull'ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
 Abrogato dal n. I 2 dell’O del DFF del 16 giu 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA con effetto dal
 1° lug. 2008 (RU 2008 2739).
 Abrogato dal n. I 2 dell’O del DFF del 16 giu 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA con effetto dal
 1° lug. 2008 (RU 2008 2739).
-Non pubblicata nella RU.
 
-Personale dei servizi di pulizia – O del DFF
+Personale dei servizi di pulizia. O del DFF
 
-Art. 8
+Art. 7
 
 172.220.111.71
+
+Diritto previgente: abrogazione
+
+L’ordinanza del DFF del 6 aprile 199011 per il personale del servizio di pulizia
+dell’Amministrazione generale della Confederazione è abrogata.
+Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
+
+11
+
+Non pubblicata nella RU.
 
 3
 
