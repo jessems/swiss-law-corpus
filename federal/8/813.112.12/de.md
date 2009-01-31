@@ -4,15 +4,15 @@ sr: "813.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/494"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Einstufung und Kennzeichnung von Stoffen"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20050801-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 813.112.12
 Verordnung des EDI
 über die Einstufung und Kennzeichnung von Stoffen
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement und dem
@@ -24,20 +24,20 @@ Art. 1
 Gegenstand
 
 Diese Verordnung legt die Einstufung und Kennzeichnung bestimmter Stoffe fest.
-Art. 2
+Art. 22
 
 Europäische Einstufungen und Kennzeichnungen
 
-1 Für Stoffe, die in Anhang I der Richtlinie 67/548/EWG des Rates vom 27. Juni
+1 Für Stoffe, die in Anhang VI Teil 3 der Verordnung (EG) Nr. 1272/2008 des
 
-19672 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung,
-Verpackung und Kennzeichnung gefährlicher Stoffe (Richtlinie 67/548/EWG) oder
-im Verzeichnis der in der Europäischen Union angemeldeten neuen Stoffen
-(ELINCS3) aufgeführt sind, gelten die dort festgelegten Einstufungen und Kennzeichnungen.
-2 Bei Änderungen der Richtlinie 67/548/EWG oder des ELINCS bezeichnet das
+Europäischen Parlaments und des Rates vom 16. Dezember 20083 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung
+und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der
+Verordnung (EG) Nr. 1907/2006 (GHS-Verordnung) aufgeführt sind, gelten die dort
+festgelegten Einstufungen und Kennzeichnungen.
+2 Bei Änderungen der GHS-Verordnung bezeichnet das Bundesamt für Gesundheit
 
-Bundesamt für Gesundheit im Einvernehmen mit dem Bundesamt für Umwelt, Wald
-und Landschaft und dem Staatssekretariat für Wirtschaft die jeweils gültige Fassung.
+im Einvernehmen mit dem Bundesamt für Umwelt und dem Staatssekretariat für
+Wirtschaft die jeweils gültige Fassung.
 Art. 3
 
 Schweizerische Einstufungen und Kennzeichnungen
@@ -50,18 +50,18 @@ Abgabefrist
 
 Wird ein Stoff offiziell eingestuft oder ändert seine offizielle Einstufung oder Kennzeichnung, so dürfen der Stoff und damit hergestellte Zubereitungen noch während
 eines Jahres mit der bisherigen Verpackung und Kennzeichnung abgegeben werden.
+
 AS 2005 3397
 1
 SR 813.11
 2
-ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 2004/73/EG
-(ABl. L 152 vom 30.4.2004, S. 1, berichtigt in ABl. L 216 vom 16.6.2004, S. 3 und
-ABl. L 236 vom 7.7.2004, S. 18). Die Texte der in dieser Verordnung erwähnten Rechtsakte der Europäischen Union können bei der Anmeldestelle für Chemikalien, 3003 Bern,
-gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
-www.cheminfo.ch abgerufen werden.
+Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 443).
 3
-European list of notified chemical substances. Fünfte Veröffentlichung des ELINCS.
-ABl. C 72 vom 11.3.2000, S. 2.
+ABl. L 353 vom 31.12.2008, S. 1. Die Texte der in dieser Verordnung erwähnten
+Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern gegen
+Verrechnung bezogen, kostenlos eingesehen oder unter www.cheminfo.ch oder
+http://eur-lex.europa.eu/JOIndex.do?ihmlang=de abgerufen werden.
 
 1
 
