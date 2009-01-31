@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la disinfezione dell'acqua nelle piscine collettive (OADAP)"
 short: "OADAP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’autorizzazione speciale per la disinfezione
 dell’acqua nelle piscine collettive
 (OADAP)
-del 28 giugno 2005 (Stato 1° gennaio 2008)
+del 28 giugno 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -24,18 +24,63 @@ prodotti chimici (ORRPChim),
 ordina:
 
 Sezione 1: Necessità e condizioni
-Art. 1
+Art. 12
 
 Necessità
 
-1 Chi impiega biocidi del tipo di prodotto 2 secondo l’allegato 10 dell’ordinanza del
+1 Chi, a titolo professionale o commerciale, applica un procedimento o impiega
 
-18 maggio 20052 sui biocidi (OBioc), a titolo professionale o commerciale, per la
-disinfezione dell’acqua nelle piscine collettive, necessita di un’autorizzazione speciale secondo la presente ordinanza.
+prodotti per la disinfezione dell’acqua nelle piscine collettive necessita di
+un’autorizzazione speciale secondo la presente ordinanza.
 2 Il titolare di un’autorizzazione speciale può dirigere terzi nell’esercizio di attività
 
-che rientrano nell’ambito della sua autorizzazione.
-3 Per piscine collettive si intendono piscine con vasche artificiali utilizzate dalla
+che rientrano nell’ambito della sua autorizzazione. Egli deve:
+a.
+
+essere presente al minimo una volta alla settimana presso le piscine collettive
+di cui è responsabile, e
+
+b.
+
+assicurare la formazione del personale da dirigere e sorvegliare quest’ultimo
+in modo appropriato.
+
+Art. 1a3
+
+Definizioni
+
+1 Per procedimenti e prodotti ai sensi della presente ordinanza s’intendono:
+
+a.
+
+i biocidi del tipo di prodotto 2 secondo l’allegato 10 dell’ordinanza del
+18 maggio 20054 sui biocidi (OBioc);
+
+b.
+
+tutti i procedimenti o i prodotti applicati allo scopo di lottare contro sostanze o
+organismi nocivi nell’acqua delle piscine oppure di ritardarne o impedirne la
+comparsa.
+
+RU 2005 3419
+1
+RS 814.81
+2
+Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 447).
+3
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 447).
+4
+RS 813.12
+
+1
+
+814.812.31
+
+Protezione dell'equilibrio ecologico
+
+2 Per piscine collettive si intendono piscine con vasche artificiali utilizzate dalla
 
 comunità, in particolare:
 a.
@@ -70,18 +115,7 @@ h.
 
 vasche nei parchi pubblici con disinfezione dell’acqua.
 
-RU 2005 3419
-1
-RS 814.81
-2
-RS 813.12
-
-1
-
-814.812.31
 Art. 2
-
-Protezione dell'equilibrio ecologico
 
 Capacità e conoscenze necessarie e loro attestazione
 
@@ -114,7 +148,14 @@ diplomi su domanda di una scuola o di un istituto di formazione professionale.
 4 Il certificato di diploma per una formazione riconosciuta come equivalente ha valore
 
 di autorizzazione speciale.
+
+2
+
+Autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive
+
 Art. 5
+
+814.812.31
 
 Certificato di esame secondo il diritto anteriore
 
@@ -134,23 +175,28 @@ Esperienza professionale sufficiente
 1 Un’esperienza professionale è considerata sufficiente se adempie i requisiti di cui
 
 all’allegato 3.
-
-2
-
-Autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive
-
-814.812.31
-
 2 L’UFSP riconosce, su richiesta, a una persona un’esperienza professionale suffi-
 
 ciente se gli vengono sottoposte pertinenti attestazioni scritte emesse in Svizzera
 oppure se tale esperienza è avallata da una conferma ufficiale di uno Stato membro
 dell’UE o dell’AELS.
+2bis A tal fine, l’UFSP sente le autorità cantonali d’esecuzione.5
 3 Una conferma dell’UFSP circa il possesso di una sufficiente esperienza professio-
 
 nale nell’ambito dell’impiego a titolo professionale o commerciale di biocidi del tipo
-di prodotto 2 secondo l’allegato 10 OBioc3 per la disinfezione dell’acqua nelle piscine
+di prodotto 2 secondo l’allegato 10 OBioc6 per la disinfezione dell’acqua nelle piscine
 collettive equivale a un’autorizzazione speciale.
+Art. 7a7
+
+Rifiuto del riconoscimento
+
+1 In casi motivati, l’autorità competente può rifiutare di riconoscere le capacità e le
+
+conoscenze fatte valere, anche se i requisiti di cui all’articolo 7 sono formalmente
+adempiti. Ciò vale in particolare se l’autorità competente giunge al convincimento che
+una persona non dispone delle capacità e conoscenze fatte valere o che non è in grado
+di applicarle.
+2 La persona ha il diritto di essere sentita prima che la decisione sia emessa.
 
 Sezione 4: Compiti dei servizi competenti
 Art. 8
@@ -161,6 +207,22 @@ Ente responsabile
 
 responsabile dell’organizzazione degli esami tecnici è composto delle
 associazioni professionali interessate dal profilo tecnico.
+
+5
+6
+7
+
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 447).
+RS 813.12
+Introdotto dal n. I dell’O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 447).
+
+3
+
+814.812.31
+
+Protezione dell'equilibrio ecologico
 
 2 L’ente responsabile ha segnatamente i seguenti compiti:
 
@@ -185,9 +247,6 @@ Art. 9
 Organi d’esame
 
 Gli organi d’esame hanno i seguenti compiti:
-
-3
-
 a.
 
 svolgono gli esami tecnici;
@@ -213,18 +272,16 @@ e.
 tengono un elenco, che non è reso pubblico, delle autorizzazioni speciali da
 loro rilasciate.
 
-RS 813.12
-
-3
-
-814.812.31
 Art. 10
-
-Protezione dell'equilibrio ecologico
 
 Ufficio federale della sanità pubblica
 
 L’UFSP ha i seguenti compiti e attribuzioni:
+
+8
+
+4
+
 a.
 
 sorveglia gli enti responsabili;
@@ -242,7 +299,7 @@ d.
 
 rilascia su richiesta un attestato dell’esperienza professionale sufficiente
 acquisita nell’impiego a titolo professionale o commerciale di biocidi del tipo
-di prodotto 2 secondo l’allegato 10 OBioc4 per la disinfezione dell’acqua
+di prodotto 2 secondo l’allegato 10 OBioc8 per la disinfezione dell’acqua
 nelle piscine collettive;
 
 e.
@@ -259,7 +316,13 @@ g.
 
 può istituire una commissione per il rilascio delle autorizzazioni speciali.
 
+RS 813.12
+
+Autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive
+
 Art. 11
+
+814.812.31
 
 Commissione per il rilascio delle autorizzazioni speciali
 
@@ -278,22 +341,10 @@ Art. 12
 1 Le tasse per gli esami tecnici sono disciplinate nell’allegato 2 numero 6.
 2 Gli emolumenti riscossi per la rimanente esecuzione della presente ordinanza sono
 
-stabiliti secondo l’ordinanza del 18 maggio 20055 sugli emolumenti in materia di
+stabiliti secondo l’ordinanza del 18 maggio 20059 sugli emolumenti in materia di
 prodotti chimici.
 
-4
-5
-
-4
-
-RS 813.12
-RS 813.153.1
-
-Autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive
-
-814.812.31
-
-Sezione 6:6 ...
+Sezione 6:10 …
 Art. 13
 
 Sezione 7: Disposizioni finali
@@ -310,8 +361,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-6
+9
+10
 
+RS 813.153.1
 Abrogata dal n. V 11 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
@@ -789,7 +842,7 @@ Allegato 3
 
 Esperienza professionale sufficiente
 1. Chi intende richiedere una conferma dell’UFSP in base all’esperienza professionale in Svizzera o in uno Stato dell’UE o dell’AELS, deve adempiere i requisiti fissati
-nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno 19747, relativa
+nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno 197411, relativa
 alle modalità delle misure transitorie nel settore delle attività attinenti al commercio e
 alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione
 professionale di tali prodotti, comprese le attività di intermediari.
@@ -831,7 +884,7 @@ beneficiario comprovi di aver ricevuto, per l’attività in questione, una form
 3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-7
+11
 
 a.
 

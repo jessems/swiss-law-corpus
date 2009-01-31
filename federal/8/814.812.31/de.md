@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern (VFB-DB)"
 short: "VFB-DB"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Badewassers in Gemeinschaftsbädern
 814.812.31
 
 (VFB-DB)
-vom 28. Juni 2005 (Stand am 1. Januar 2008)
+vom 28. Juni 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4
@@ -26,21 +26,62 @@ sowie 23 Absatz 1 der Chemikalien-Risikoreduktions-Verordnung vom
 verordnet:
 
 1. Abschnitt: Notwendigkeit und Voraussetzungen
-Art. 1
+Art. 12
 
 Notwendigkeit
 
-1 Wer Biozidprodukte der Produktart 2 nach Anhang 10 der Biozidprodukteverord-
+1 Wer beruflich oder gewerblich Verfahren anwendet oder Mittel verwendet, welche
 
-nung vom 18. Mai 20052 (VBP) beruflich oder gewerblich zur Desinfektion von
-Badewasser in Gemeinschaftsbädern verwendet, benötigt eine Fachbewilligung nach
-dieser Verordnung.
-2 Die Inhaberin einer Fachbewilligung darf andere Personen anleiten, Tätigkeiten im
+zur Desinfektion von Badewasser in Gemeinschaftsbädern dienen, benötigt eine
+Fachbewilligung nach dieser Verordnung.
+2 Die Inhaberin oder der Inhaber einer Fachbewilligung darf andere Personen anlei-
 
-Rahmen ihrer Fachbewilligung durchzuführen.
-3 Als Gemeinschaftsbäder gelten Bäder mit künstlichen Becken, die von der Allge-
+ten, Tätigkeiten im Rahmen ihrer Fachbewilligung durchzuführen. Sie muss:
+a.
 
-meinheit benutzt werden, insbesondere:
+mindestens wöchentlich in den betreuten Gemeinschaftsbädern anwesend
+sein; und
+
+b.
+
+die Schulung des anzuleitenden Personals sicherstellen und dieses entsprechend beaufsichtigen.
+
+Art. 1a3
+
+Begriffe
+
+1 Als Verfahren und Mittel im Sinne dieser Verordnung gelten:
+
+a.
+
+Biozidprodukte der Produktart 2 nach Anhang 10 der Biozidprodukteverordnung vom 18. Mai 20054 (VBP);
+
+b.
+
+sämtliche Verfahren oder Mittel, die mit dem Ziel angewendet werden,
+schädliche Substanzen oder Organismen im Badewasser zu bekämpfen oder
+deren Auftreten zu hemmen oder zu verhindern.
+
+AS 2005 3419
+1
+SR 814.81
+2
+Fassung gemäss Ziff. I der V de EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 447).
+3
+Eingefügt durch Ziff. I der V de EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 447).
+4
+SR 813.12
+
+1
+
+814.812.31
+
+Schutz des ökologischen Gleichgewichts
+
+2 Als Gemeinschaftsbäder gelten Bäder mit künstlichen Becken, die von der Allgemeinheit benutzt werden, insbesondere:
+
 a.
 
 Hallenbäder;
@@ -73,18 +114,7 @@ h.
 
 öffentliche Planschbecken mit Wasserdesinfektion.
 
-AS 2005 3419
-1
-SR 814.81
-2
-SR 813.12
-
-1
-
-814.812.31
 Art. 2
-
-Schutz des ökologischen Gleichgewichts
 
 Erforderliche Fähigkeiten und Kenntnisse und deren Nachweis
 
@@ -118,7 +148,14 @@ Gesuch einer Schule oder einer Berufsbildungsinstitution.
 4 Der Ausweis über den Abschluss einer als gleichwertig anerkannten Ausbildung
 
 gilt als Fachbewilligung.
+
+2
+
+Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
+
 Art. 5
+
+814.812.31
 
 Prüfungsausweis nach bisherigem Recht
 
@@ -132,27 +169,35 @@ Gleichgestellte Fachbewilligungen
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
 Art. 7
-1 Eine
 
 Hinreichende Berufserfahrung
+
+1 Eine
 
 Berufserfahrung gilt als hinreichend, wenn sie die Anforderungen nach
 Anhang 3 erfüllt.
 
-2
-
-Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
-
-814.812.31
-
 2 Das BAG bestätigt einer Person auf Gesuch die hinreichende Berufserfahrung,
 
 wenn ihm entsprechende schriftliche Nachweise aus der Schweiz oder die behördliche Bestätigung eines EU- oder EFTA-Mitgliedstaates vorgelegt werden.
+2bis Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.5
 3 Eine Bestätigung des BAG über hinreichende Berufserfahrung in der beruflichen
 
 oder gewerblichen Verwendung von Biozidprodukten der Produktart 2 nach
-Anhang 10 VBP3 zur Desinfektion von Badewasser in Gemeinschaftsbädern gilt als
+Anhang 10 VBP6 zur Desinfektion von Badewasser in Gemeinschaftsbädern gilt als
 Fachbewilligung.
+Art. 7a7
+
+Verweigerung der Anerkennung
+
+1 In begründeten Fällen kann die Anerkennung der geltend gemachten Fähigkeiten
+
+und Kenntnisse, auch wenn die Anforderungen nach Artikel 7 formell erfüllt sind,
+von der zuständigen Behörde verweigert werden. Dies gilt insbesondere dann, wenn
+die zuständige Behörde zur Überzeugung gelangt, dass eine Person nicht über die
+geltend gemachten Fähigkeiten und Kenntnisse verfügt oder diese nicht umsetzen
+kann.
+2 Die Person hat vor Erlass der Verfügung Anspruch auf rechtliches Gehör.
 
 4. Abschnitt: Aufgaben der zuständigen Stellen
 Art. 8
@@ -162,6 +207,22 @@ Trägerschaft
 1 Die Trägerschaft für die Organisation von Fachprüfungen setzt sich aus den fach-
 
 lich betroffenen Berufsverbänden zusammen.
+5
+6
+7
+
+Eingefügt durch Ziff. I der V de EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 447).
+SR 813.12
+Eingefügt durch Ziff. I der V de EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 447).
+
+3
+
+814.812.31
+
+Schutz des ökologischen Gleichgewichts
+
 2 Sie hat namentlich folgende Aufgaben:
 
 a.
@@ -213,7 +274,9 @@ BAG
 
 Das BAG hat folgende Aufgaben und Befugnisse:
 
-3
+8
+
+4
 
 a.
 
@@ -223,14 +286,6 @@ b.
 
 Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstellen.
 
-SR 813.12
-
-3
-
-814.812.31
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
@@ -239,7 +294,7 @@ d.
 
 Es stellt auf Gesuch eine Bestätigung über die hinreichende Berufserfahrung
 in der beruflichen oder gewerblichen Verwendung von Biozidprodukten der
-Produktart 2 nach Anhang 10 VBP4 zur Desinfektion von Badewasser in
+Produktart 2 nach Anhang 10 VBP8 zur Desinfektion von Badewasser in
 Gemeinschaftsbädern aus.
 
 e.
@@ -256,7 +311,13 @@ g.
 
 Es kann einen Fachbewilligungsausschuss bestellen.
 
+SR 813.12
+
+Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
+
 Art. 11
+
+814.812.31
 
 Fachbewilligungsausschuss
 
@@ -270,28 +331,10 @@ Art. 12
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
 2 Für die Gebühren für den übrigen Vollzug dieser Verordnung gilt die Chemika-
 
-liengebührenverordnung vom 18. Mai 20055.
+liengebührenverordnung vom 18. Mai 20059.
 
-6. Abschnitt:6
-
-...
-
+6. Abschnitt:10 …
 Art. 13
-
-4
-5
-6
-
-4
-
-SR 813.12
-SR 813.153.1
-Aufgehoben durch Ziff. V 11 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
-
-814.812.31
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -305,6 +348,13 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
+
+9
+10
+
+SR 813.153.1
+Aufgehoben durch Ziff. V 11 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 5
 
@@ -786,12 +836,12 @@ Hinreichende Berufserfahrung
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung in der Schweiz
 oder in einem EU- oder EFTA Mitgliedstaat, beantragt, muss die Anforderungen
 erfüllen, die festgelegt sind in Artikel 3 der Richtlinie 74/556/EWG des Rates vom
-4. Juni 19747 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
+4. Juni 197411 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
 Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten,
 die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung gilt:
 
-7
+11
 
 a.
 
