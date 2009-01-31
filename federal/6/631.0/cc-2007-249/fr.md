@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Loi du 18 mars 2005 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes∗
 631.0
 
 (LD)
-du 18 mars 2005 (Etat le 1er janvier 2009)
+du 18 mars 2005 (Etat le 1er février 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 57, al. 2, 101, 121, al. 1, et 133 de la Constitution1,
@@ -1668,9 +1668,9 @@ Art. 66
 
 Surveillance et inventaire
 
-1 L’entreposeur doit tenir un inventaire de toutes les marchandises sensibles entrepo-
+1 L’entreposeur doit tenir un inventaire de toutes les marchandises sensibles entre-
 
-sées. L’administration des douanes prescrit la forme de l’inventaire.
+posées. L’administration des douanes prescrit la forme de l’inventaire.
 2 L’autorisation d’exploiter un dépôt franc sous douane peut prévoir que l’obligation
 
 de tenir un inventaire incombe à l’entrepositaire.
@@ -2286,6 +2286,7 @@ Tâches non douanières
 des douanes participe à l’exécution d’actes législatifs de la
 Confédération autres que douaniers si ces actes le prévoient.
 
+1bis Elle soutient la lutte contre le blanchiment d’argent et le financement du terrorisme dans le cadre de ses tâches.13
 2 Elle déduit ses frais de perception du produit brut des redevances à affectation
 
 spéciale.
@@ -2325,7 +2326,13 @@ Assignation d’objectifs à l’administration des douanes
 Le département peut assigner périodiquement à l’administration des douanes des
 objectifs concernant l’accomplissement de ses tâches.
 
+13
+
 32
+
+Introduit par le ch. I 5 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations
+révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009
+(RO 2009 361 367; FF 2007 5919).
 
 Loi sur les douanes
 
@@ -2370,11 +2377,11 @@ surveiller l’espace frontalier.
 1bis Dans la mesure où la présente loi ne contient pas de dispositions sur l’usage de la
 
 contrainte et de mesures policières, la loi du 20 mars 2008 sur l’usage de la
-contrainte13 est applicable.14
+contrainte14 est applicable.15
 2 L’administration des douanes désigne le personnel autorisé à faire usage de la
 
 contrainte et de mesures policières et à exercer les compétences prévues aux art. 101
-à 105.15
+à 105.16
 Art. 101
 
 Interrogatoire et palpation
@@ -2401,9 +2408,9 @@ Fouille corporelle et examen médical
 
 examen corporel sur une personne:
 
-13
 14
 15
+16
 
 RS 364
 Introduit par le ch. 5 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte,
@@ -2472,7 +2479,7 @@ une infraction grave. Elle peut les dénoncer à l’autorité compétente.
 
 2 S’il y a péril en la demeure ou en cas de résistance, elle peut arrêter provisoirement
 
-la personne conduite au poste selon l’art. 19 DPA16.
+la personne conduite au poste selon l’art. 19 DPA17.
 3 Elle conduit immédiatement la personne arrêtée provisoirement à l’autorité compé-
 
 tente.
@@ -2482,10 +2489,10 @@ Port et usage de l’arme
 
 1 Le personnel du Corps des gardes-frontière peut faire usage d’armes au sens de
 
-l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes17 ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
+l’art. 4, al. 1, de la loi du 20 juin 1997 sur les armes18 ou d’autres moyens d’autodéfense ou de contrainte nécessaires à l’exécution de son mandat:
 
-16
 17
+18
 
 34
 
@@ -2531,7 +2538,7 @@ sitionner des biens-fonds, aux fins de contrôle.
 2 Il peut également perquisitionner, aux fins de contrôle, des fonds clos et des cons-
 
 tructions contigus à la rive d’une eau frontière, hormis les logements.
-3 Les conditions prévues à l’art. 48 DPA18 s’appliquent à la perquisition dans des
+3 Les conditions prévues à l’art. 48 DPA19 s’appliquent à la perquisition dans des
 
 logements et autres locaux ainsi que sur des fonds clos attenant à une maison ou
 dans des constructions.
@@ -2567,7 +2574,7 @@ aptitudes requises.
 interdire aux personnes n’ayant pas les aptitudes requises ou ayant enfreint la législation douanière d’établir professionnellement des déclarations en douane ou
 d’exercer d’autres activités dans le cadre de la procédure douanière.
 
-18
+19
 
 RS 313.0
 
@@ -2749,9 +2756,9 @@ peuvent être communiquées et les buts dans lesquels elles peuvent l’être.
 données communiquées doivent être utilisées exclusivement de manière
 conforme au but assigné. Elles ne doivent pas être transmises à des tiers sans
 l’assentiment de l’administration des douanes. L’art. 6, al. 1, de la loi fédérale du
-19 juin 1992 sur la protection des données19 est réservé.
+19 juin 1992 sur la protection des données20 est réservé.
 
-19
+20
 
 RS 235.1
 
@@ -2810,11 +2817,11 @@ Titre 7
 
 Voies de droit
 
-Art. 11620
+Art. 11621
 1 Les décisions des bureaux de douane peuvent faire l’objet d’un recours auprès des
 directions d’arrondissement.
 
-20
+21
 
 38
 
@@ -2881,7 +2888,7 @@ b.
 
 se procure ou procure à un tiers un avantage douanier illicite.
 
-2 L’art. 14 DPA21 est réservé.
+2 L’art. 14 DPA22 est réservé.
 3 En cas de circonstances aggravantes, le montant maximal de l’amende est augmen-
 
 té de moitié. Une peine privative de liberté d’un an au plus peut également être
@@ -2890,7 +2897,7 @@ prononcée.
 
 est estimé dans le cadre de la procédure administrative.
 
-21
+22
 
 RS 313.0
 
@@ -3005,13 +3012,13 @@ Art. 125
 Infractions commises dans une entreprise
 
 Si l’amende prévisible ne dépasse pas 100 000 francs et que l’enquête portant sur
-des personnes punissables en vertu de l’art. 6 DPA22 implique des mesures
+des personnes punissables en vertu de l’art. 6 DPA23 implique des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
 Art. 126
 
-Concours23
+Concours24
 
 1 Si une infraction constitue à la fois une soustraction ou une mise en péril et un
 
@@ -3030,8 +3037,8 @@ Inobservation des prescriptions d’ordre
 de l’amende jusqu’à 5000 francs quiconque contrevient intentionnellement ou par
 négligence grave:
 
-22
 23
+24
 
 RS 313.0
 Nouvelle teneur selon l’art. 44 de la LF du 6 oct. 2006 sur l’imposition de la bière,
@@ -3060,19 +3067,19 @@ amende pouvant atteindre 2000 francs. La menace de la peine prévue au présent
 article n’est pas nécessaire.
 3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
 
-pénal24 est réservé.
+pénal25 est réservé.
 Art. 128
 
 Poursuite pénale
 
 1 Les infractions sont poursuivies et jugées conformément à la présente loi et à la
 
-DPA25.
+DPA26.
 2 L’autorité compétente pour poursuivre et juger est l’administration des douanes.
 
 Art. 129
 Prescription de l’action pénale
-La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA26 s’applique à toutes
+La prescription de l’action pénale fixée à l’art. 11, al. 2, DPA27 s’applique à toutes
 les infractions douanières.
 
 Titre 9
@@ -3084,7 +3091,7 @@ Exécution
 Le Conseil fédéral exécute la présente loi.
 Art. 131
 Abrogation et modification du droit en vigueur
-1 La loi fédérale du 1er octobre 1925 sur les douanes27 est abrogée.
+1 La loi fédérale du 1er octobre 1925 sur les douanes28 est abrogée.
 2 La modification du droit en vigueur est réglée en annexe.
 Art. 132
 
@@ -3094,10 +3101,10 @@ Dispositions transitoires
 
 sont liquidées selon l’ancien droit dans le délai imparti par celui-ci.
 
-24
 25
 26
 27
+28
 
 42
 
@@ -3118,7 +3125,7 @@ Loi sur les douanes
 sente loi restent valables deux ans au plus.
 3 Les entrepôts douaniers au sens des art. 42 et 46a de la loi fédérale du 1er octobre
 
-1925 sur les douanes28 peuvent être exploités selon l’ancien droit pendant deux ans
+1925 sur les douanes29 peuvent être exploités selon l’ancien droit pendant deux ans
 au plus à compter de l’entrée en vigueur de la présente loi.
 4 Les cautionnements douaniers en cours lors de l’entrée en vigueur de la présente
 loi restent valables; le nouveau droit leur est applicable.
@@ -3138,10 +3145,10 @@ Art. 133
 Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l’entrée en vigueur: 1er mai 200729
+Date de l’entrée en vigueur: 1er mai 200730
 
-28
 29
+30
 
 [RS 6 469; RO 1973 644, 1995 1816, 1996 3371 annexe 2 ch. 2]
 ACF du 4 avril 2007 (RO 2007 1454)
@@ -3158,30 +3165,30 @@ Annexe
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 20 décembre 1968 sur la procédure administrative30
+1. Loi fédérale du 20 décembre 1968 sur la procédure administrative31
 Art. 3, let. e
 …
-Art. 5031
+Art. 5032
 …
 
-2. Code des obligations32
+2. Code des obligations33
 Dispositions transitoires du titre vingtième
 …
 
-3. Loi fédérale du 22 mars 1974 sur le droit pénal administratif33
+3. Loi fédérale du 22 mars 1974 sur le droit pénal administratif34
 Art. 65, al. 1
 …
 
 4. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire34
+militaire35
 Art. 110, al. 4
 …
 
-30
 31
 32
 33
 34
+35
 
 44
 
@@ -3196,14 +3203,14 @@ Loi sur les douanes
 
 631.0
 
-5. Loi du 13 décembre 1996 sur le matériel de guerre35
+5. Loi du 13 décembre 1996 sur le matériel de guerre36
 Art. 17, al. 2
 …
 Art. 33, al. 1, let. c
 …
 
-6. Loi du 20 juin 1997 sur les armes36
-Art. 22a, al. 237
+6. Loi du 20 juin 1997 sur les armes37
+Art. 22a, al. 238
 …
 Art. 23, titre et al. 1
 …
@@ -3212,17 +3219,17 @@ Art. 34, al. 1, let. f
 Art. 36, al. 2
 …
 
-7. Loi du 2 septembre 1999 sur la TVA38
+7. Loi du 2 septembre 1999 sur la TVA39
 Art. 3, al. 1, let. a
 …
 Art. 19, al. 2, ch. 3 et 6
 …
 
-35
 36
 37
-
 38
+
+39
 
 RS 514.51. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 514.54. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -3271,7 +3278,7 @@ Loi sur les douanes
 
 631.0
 
-8. Loi fédérale du 21 mars 1969 sur l’imposition du tabac39
+8. Loi fédérale du 21 mars 1969 sur l’imposition du tabac40
 Introduction d’un titre court (ne concerne que les textes allemand et italien) et d’un
 sigle: ...
 Art. 4, al. 4
@@ -3296,7 +3303,7 @@ Art. 21, al. 1, 1re phrase
 Art. 24, al. 1, let. a
 …
 
-39
+40
 
 RS 641.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -3313,7 +3320,7 @@ Ne concerne que le texte allemand.
 Art. 47
 Abrogé
 
-9. Loi du 21 juin 1996 sur l’imposition des huiles minérales40
+9. Loi du 21 juin 1996 sur l’imposition des huiles minérales41
 Art. 19, al. 1
 Ne concerne que les textes allemand et italien.
 Art. 35, al. 1
@@ -3321,18 +3328,18 @@ Ne concerne que les textes allemand et italien.
 Art. 43
 Abrogé
 
-10. Loi du 8 octobre 1999 sur le CO241
+10. Loi du 8 octobre 1999 sur le CO242
 Art. 8, let. a
 …
 
 11. Loi du 19 décembre 1997 relative à une redevance sur le trafic
-des poids lourds42
+des poids lourds43
 Art. 14, al. 2
 …
 
-40
 41
 42
+43
 
 48
 
@@ -3344,15 +3351,15 @@ Loi sur les douanes
 
 631.0
 
-12. Loi fédérale du 21 juin 1932 sur l’alcool43
+12. Loi fédérale du 21 juin 1932 sur l’alcool44
 Art. 49, al. 2, 1re phrase
 …
 
-13. Loi du 21 mars 2003 sur l’énergie nucléaire44
+13. Loi du 21 mars 2003 sur l’énergie nucléaire45
 Art. 89, al. 1, let. c
 …
 
-14. Loi fédérale du 19 décembre 1958 sur la circulation routière45
+14. Loi fédérale du 19 décembre 1958 sur la circulation routière46
 Art. 25, al. 2, let. f
 …
 Art. 27, al. 2
@@ -3362,14 +3369,14 @@ Art. 99, ch. 5
 Art. 100, ch. 4
 …
 
-15. Loi fédérale du 20 décembre 1957 sur les chemins de fer46
+15. Loi fédérale du 20 décembre 1957 sur les chemins de fer47
 Art. 46
 Abrogé
 
-43
 44
 45
 46
+47
 
 RS 680. Modification sans objet. Cet article a une nouvelle teneur.
 RS 732.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -3382,36 +3389,36 @@ RS 742.101
 
 Régime général
 
-16. Loi du 3 octobre 1951 sur les stupéfiants47
+16. Loi du 3 octobre 1951 sur les stupéfiants48
 Art. 2, al. 2, ch. 2
 …
 
-17. Loi du 15 décembre 2000 sur les produits thérapeutiques48
+17. Loi du 15 décembre 2000 sur les produits thérapeutiques49
 Art. 18, al. 4
 …
 
-18. Loi du 20 juin 1986 sur la chasse49
+18. Loi du 20 juin 1986 sur la chasse50
 Art. 21, al. 2, 2e phrase
 …
 
-19. Loi du 20 juin 1933 sur le contrôle des métaux précieux50
+19. Loi du 20 juin 1933 sur le contrôle des métaux précieux51
 Art. 20, al. 4
 …
 Art. 22, al. 3
 …
 
 20. Loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures51
+extérieures52
 Art. 3
 …
 Art. 7, al. 5
 …
 
-47
 48
 49
 50
 51
+52
 
 50
 
@@ -3425,11 +3432,11 @@ Loi sur les douanes
 
 631.0
 
-21. Loi du 13 décembre 1996 sur le contrôle des biens52
+21. Loi du 13 décembre 1996 sur le contrôle des biens53
 Art. 14, al. 1, let. d
 Ne concerne que les textes allemand et italien.
 
-52
+53
 
 RS 946.202
 
