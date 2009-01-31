@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.45"
 title: "Verordnung über die Besoldungen der Pfarrer"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/124522/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/124524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22360"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Der Regierungsrat,
 in Anwendung von § 51 des Gesetzes über die evangelisch-reformierte
 Landeskirche2, nach Anhören des Kirchenrates,
 beschliesst:
-§ 1.4 Die staatliche Besoldung der Pfarrer der evangelisch-refor- Besoldungsmierten Kirchgemeinden sowie der Pfarrer mit besonderen Diensten ansätze
-entspricht 63% der Besoldung gemäss Klasse 23 der Beamtenverordnung und beträgt:
+§ 1.4 1 Die staatliche Besoldung der Pfarrer der evangelisch- Besoldungsreformierten Kirchgemeinden sowie der Pfarrer mit besonderen ansätze
+Diensten entspricht 63% der Besoldung gemäss Klasse 23 der Beamtenverordnung und beträgt:
 Jahresstufe
 
 Franken
@@ -62,12 +62,12 @@ Franken
 74 282
 1
 71 682
-An Stelle einer Gemeindezulage erhalten die Pfarrer mit besonderen Diensten ergänzend zum staatlichen Besoldungsanteil eine entsprechende Zulage aus der Zentralkasse.
-Sofern die Gesamtbezüge des Pfarrers 100% des der jeweiligen
+2 An Stelle einer Gemeindezulage erhalten die Pfarrer mit besonderen Diensten ergänzend zum staatlichen Besoldungsanteil eine entsprechende Zulage aus der Zentralkasse.
+3 Sofern die Gesamtbezüge des Pfarrers 100% des der jeweiligen
 Jahresstufe entsprechenden Betrages von Klasse 23 BVO überschreiten würden, wird grundsätzlich die staatliche Besoldung in diesem
 Umfang gekürzt.
 
-1.1.01 - 31
+1. 4. 09 - 64
 
 1
 
@@ -78,45 +78,41 @@ Verordnung über die Besoldungen der Pfarrer
 Jährliche
 Erhöhung
 
-§ 2.4 Der Anstieg in eine höhere Stufe erfolgt jeweils auf den
+§ 2.4 1 Der Anstieg in eine höhere Stufe erfolgt jeweils auf den
 Beginn des Kalenderjahres.
-Fällt der Amtsantritt in die zweite Hälfte des Jahres, so erfolgt die
+2 Fällt der Amtsantritt in die zweite Hälfte des Jahres, so erfolgt die
 erste Besoldungserhöhung auf den 1. Januar des übernächsten Jahres.
 
 Befristete
 Sonderregelungen
 
-§ 2 a.6 Der Regierungsrat kann, wenn der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden Rechnung dies gebietet,
-ausnahmsweise und befristet halbe Stufen festlegen. Die Zahl der
-Wartejahre darf dadurch nicht verlängert werden.
-Der Regierungsrat kann unter denselben Voraussetzungen den
+§ 2 a.6 1 Der Regierungsrat kann, wenn der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden Rechnung dies
+gebietet, ausnahmsweise und befristet halbe Stufen festlegen. Die Zahl
+der Wartejahre darf dadurch nicht verlängert werden.
+2 Der Regierungsrat kann unter denselben Voraussetzungen den
 Stufenaufstieg sistieren.
 
 Anrechnung
 von Dienstjahren
 
-§ 3. Bei der Festsetzung der Besoldung in der ersten Stufe wird
-frühere pfarramtliche Tätigkeit innerhalb des Konkordatsgebietes voll
-angerechnet. Über die Anrechnung anderweitiger kirchlicher oder
-nicht kirchlicher Tätigkeit entscheidet der Regierungsrat auf Antrag
-des Kirchenrates von Fall zu Fall.
+§ 3.7 Bei der Festsetzung der Anfangsbesoldung wird frühere
+pfarramtliche Tätigkeit innerhalb des Konkordatsgebietes voll angerechnet. Über die Anrechnung der Tätigkeit in anderen früheren Stellungen, von ausgewiesenen Fähigkeiten und von besonderen Eignungen für die neue Stelle entscheidet der Kirchenrat.
 § 4.3
 
 Besondere Entschädigungen
 
-§ 5.4 Die Vikare, Lernvikare und Pfarrassistenten werden zu
+§ 5.4 1 Die Vikare, Lernvikare und Pfarrassistenten werden zu
 100%, die Hilfsprediger zu 50% staatlich besoldet.
-Die Einstufung gemäss Kl. 23 der Beamtenverordnung erfolgt
+2 Die Einstufung gemäss Kl. 23 der Beamtenverordnung erfolgt
 durch die Direktion des Innern auf Antrag des Kirchenrates.
 
 Ausrichtung der
 Besoldungen
 
-§ 6. Die Pfarrer beziehen ihre Besoldung samt allfälligen Zulagen
-vom Tage der Amtseinsetzung an. Fällt der Amtseinsatz nicht mit dem
-Beginn der Gemeindearbeit zusammen, so werden Besoldung und
-Zulagen vom Tage der Arbeitsaufnahme an ausgerichtet.
-Besoldung und Zulagen werden monatlich ausgerichtet.
+§ 6. 1 Die Pfarrer beziehen ihre Besoldung samt allfälligen Zulagen vom Tage der Amtseinsetzung an. Fällt der Amtseinsatz nicht mit
+dem Beginn der Gemeindearbeit zusammen, so werden Besoldung
+und Zulagen vom Tage der Arbeitsaufnahme an ausgerichtet.
+2 Besoldung und Zulagen werden monatlich ausgerichtet.
 
 Dienstaltersgeschenke
 
@@ -124,9 +120,9 @@ Dienstaltersgeschenke
 
 Ferienanspruch
 
-§ 8. Der Ferienanspruch richtet sich nach der Beamtenverordnung. Die Ferien sind nach Möglichkeit in die Zeit der Schulferien zu
+§ 8. 1 Der Ferienanspruch richtet sich nach der Beamtenverordnung. Die Ferien sind nach Möglichkeit in die Zeit der Schulferien zu
 verlegen.4
-Die Leitung von Lagern und Gruppenwochen im Dienste der
+2 Die Leitung von Lagern und Gruppenwochen im Dienste der
 Kirchgemeinde oder der Gesamtkirche (Jugendgruppenlager, Mütterferienwochen usw.) und der Besuch von durch den Kirchenrat empfohlenen Fortbildungskursen werden nicht als Ferien angerechnet, soweit
 die dadurch bedingte Abwesenheit insgesamt zwei Wochen im Kalenderjahr nicht übersteigt.
 
@@ -136,19 +132,21 @@ Verordnung über die Besoldungen der Pfarrer
 
 181.45
 
-Der Ausgleich der wegen pfarramtlicher Beanspruchung an Sonnund Feiertagen ausfallenden normalen Ruhezeit wird durch die
+3 Der Ausgleich der wegen pfarramtlicher Beanspruchung an
+Sonn- und Feiertagen ausfallenden normalen Ruhezeit wird durch die
 Kirchenpflegen nach Richtlinien des Kirchenrates geregelt.
-§ 9. Der Staat übernimmt in Kirchgemeinden, in denen nur ein FerienPfarrer amtet, die Kosten für zwei Sonntagsstellvertretungen im stellvertretung
+
+§ 9. 1 Der Staat übernimmt in Kirchgemeinden, in denen nur ein FerienPfarrer amtet, die Kosten für zwei Sonntagsstellvertretungen im stellvertretung
 Kalenderjahr.
-In Kirchgemeinden mit zwei Stellen übernimmt der Staat die
+2 In Kirchgemeinden mit zwei Stellen übernimmt der Staat die
 Kosten für eine Sonntagsstellvertretung im Kalenderjahr.
-Für die Sonntagsstellvertretungen, die nicht zu Lasten des Staates
+3 Für die Sonntagsstellvertretungen, die nicht zu Lasten des Staates
 gehen, sowie für die Stellvertretung in den Wochenfunktionen sind
 Vereinbarungen der Gemeindepfarrer untereinander oder mit benachbarten Pfarrern über die gegenseitige Ablösung zu treffen, die der
 Genehmigung durch alle beteiligten Kirchenpflegen bedürfen. Es
 steht indessen den Kirchgemeinden frei, die Stellvertretung auf ihre
 Kosten anders zu ordnen.
-Fallen aus pfarramtlichen Gründen die Ferien nicht in die Zeit der
+4 Fallen aus pfarramtlichen Gründen die Ferien nicht in die Zeit der
 Schulferien, so trägt die Kirchgemeinde allfällige Stellvertretungskosten für Religionsunterricht.
 § 10.4 Soweit diese Verordnung nichts anderes bestimmt, sind die Anwendbarkeit
 Beamtenverordnung und ihre Vollziehungsbestimmungen sinngemäss der Beamtenverordnung
@@ -166,7 +164,7 @@ Pfarrverweser, die im Zeitpunkt der Genehmigung durch den Kantonsrat im Gemeinde
 den Ruhestand versetzt worden sind, rückwirkend auf den 1. Januar
 1964 in Kraft.
 
-1.1.01 - 31
+1. 4. 09 - 64
 
 3
 
@@ -182,7 +180,7 @@ vom 1. Januar 1992 auf den 1. Juli 1992 verschoben.
 1
 
 OS 41, 741 und GS I, 749.
-181.11.
+LS 181.11.
 3 Aufgehoben durch RRB vom 3. Oktober 1990 (OS 51, 392). In Kraft seit
 1. Juli 1991.
 4 Fassung gemäss RRB vom 3. Oktober 1990 (OS 51, 392). In Kraft seit 1. Juli
@@ -190,6 +188,8 @@ OS 41, 741 und GS I, 749.
 5 Eingefügt durch RRB vom 27. November 1991 (OS 52, 18).
 6 Eingefügt durch RRB vom 30. September 1992 (OS 52, 298). In Kraft seit
 1. Januar 1993.
+7 Fassung gemäss RRB vom 6. Januar 2009 (OS 64, 33; ABl 2009, 69). In Kraft
+seit 1. Februar 2009.
 2
 
 4
