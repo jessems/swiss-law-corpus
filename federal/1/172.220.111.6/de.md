@@ -4,8 +4,8 @@ sr: "172.220.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/453"
 title: "Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20070101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die auf Amtsdauer gewählten Angestellten
 (Amtsdauerverordnung)
-vom 17. Oktober 2001 (Stand am 27. September 2005)
+vom 17. Oktober 2001 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Bundespersonalgesetzes vom 24. März 20001 (BPG),
@@ -26,7 +26,7 @@ Gegenstand
 
 Verordnung regelt das Arbeitsverhältnis des Bundespersonals, das auf
 Amtsdauer gewählt wird. Sie gilt insbesondere für die folgenden Angestellten:
-a.–b. ...2
+a.–b. …2
 c.
 
 die Angestellten der Bundesversammlung und des Bundesgerichts, soweit
@@ -125,8 +125,8 @@ Lohn
 BPV8 und den Anfangslohn nach Artikel 37 BPV.
 2 Der Lohn erhöht sich auf den 1. Januar jedes Jahres um drei Prozent des Höchst-
 
-betrages der Beurteilungsstufe A der verfügten Lohnklasse, bis er diesen Höchstbetrag erreicht.
-3 Es werden keine Anerkennungsprämien nach Artikel 49 BPV ausgerichtet.
+betrages der verfügten Lohnklasse, bis er diesen Höchstbetrag erreicht.9
+3 Es werden keine Leistungsprämien nach Artikel 49 BPV ausgerichtet.10
 
 Art. 5
 
@@ -137,9 +137,15 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 6
 7
 8
+9
+10
 
 2
 
 SR 172.220.111.3
 SR 172.220.111.3
 SR 172.220.111.3
+Fassung gemäss Ziff. I 3 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
+Fassung gemäss Ziff. I 3 der V vom 5. Nov. 2008 über Optimierungen im Lohnsystem
+des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2008 5643).

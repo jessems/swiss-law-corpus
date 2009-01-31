@@ -4,8 +4,8 @@ sr: "172.220.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/453"
 title: "Ordonnance du 17 octobre 2001 concernant les employés nommés pour une durée de fonction (Ordonnance sur la durée de fonction)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20070101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/453/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-453-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ pour une durée de fonction
 172.220.111.6
 
 (Ordonnance sur la durée de fonction)
-du 17 octobre 2001 (Etat le 27 septembre 2005)
+du 17 octobre 2001 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,
@@ -28,7 +28,7 @@ Objet
 1 La présente ordonnance règle les rapports de travail du personnel fédéral nommé
 
 pour une durée de fonction. Elle s’applique en particulier aux employés suivants:
-a. et b. ...2
+a. et b. …2
 c.
 
 les employés de l’Assemblée fédérale et du Tribunal fédéral pour autant
@@ -126,10 +126,8 @@ Salaire
 
 selon l’art. 36 OPers8 ainsi que le salaire de départ selon l’art. 37 OPers.
 2 Au 1er janvier de chaque année, le salaire augmente de 3 % du montant maximum
-
-de l’échelon d’évaluation A de la classe de salaire fixée jusqu’à ce qu’il atteigne ce
-montant.
-3 Aucune prime de reconnaissance au sens de l’art. 49 OPers n’est versée.
+de la classe de salaire fixée jusqu’à ce qu’il atteigne ce montant.9
+3 Aucune prime de prestations au sens de l’art. 49 OPers n’est versée.10
 
 Art. 5
 
@@ -140,9 +138,15 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 6
 7
 8
+9
+10
 
 2
 
 RS 172.220.111.3
 RS 172.220.111.3
 RS 172.220.111.3
+Nouvelle teneur selon le ch. I 3 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+Nouvelle teneur selon le ch. I 3 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
