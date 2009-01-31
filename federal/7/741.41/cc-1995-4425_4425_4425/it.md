@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i veicoli stradali (OETV)"
 short: "OETV"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20080701-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i veicoli stradali
 741.41
 
 (OETV)
-del 19 giugno 1995 (Stato 1° luglio 2008)
+del 19 giugno 1995 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1, 9 capoversi 1 e 3, 18 capoverso 2, 25, 103
@@ -17205,9 +17205,9 @@ caratteristiche dei trattori agricoli o forestali a ruote.
 
 222
 
-Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
-(RU 2002 3218), del 16 giu. 2003 (RU 2003 1819) e il n. II cpv. 1 dell’O del
-10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4111).
+Aggiornato dal n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
+(RU 2002 3218), dal n. II cpv. 1 dell’O del 10 giu. 2005 (RU 2005 4111) e dal n. I
+dell’O del 22 ott. 2008, in vigore dal 1° feb. 2009 (RU 2008 5567).
 
 Esigenze tecniche per i veicoli stradali
 
@@ -17232,7 +17232,13 @@ numero 37;
 b.
 
 i veicoli cingolati e i veicoli con cerchiatura metallica (ad es. rulli
-compressori) e i monoassi cui si applicano le esigenze conformemente al numero 112.
+compressori) e i monoassi cui si applicano le esigenze conformemente al numero 112;
+
+c.
+
+i veicoli di lavoro che rientrano nel campo d’applicazione dell’allegato 1 numero 11 dell’ordinanza del DATEC del 22 maggio
+2007577 sul rumore delle macchine all’aperto (ORMAp), se i loro
+motori figurano nell’ORMAp.
 
 112
 
@@ -17265,17 +17271,22 @@ Nel caso di esami singoli (art. 105 cpv. 1 OAC) è eseguita una misurazione a ve
 certificato di approvazione del tipo o nella licenza di circolazione possono
 essere superiori di 5 dB(A) al massimo per la misurazione in prossimità
 dello scappamento e di 2 dB(A) al massimo per la misurazione a 7 metri.
-Tuttavia, se vi sono dubbi circa l’adempimento della conformità del veicolo misurato, può essere ordinata una misurazione con il veicolo in marcia.
 
-13
+577
 
-Esame di conformità
-La verifica dei veicoli per quanto concerne la loro conformità con le prescrizioni del presente allegato avviene secondo l’OATV.
+RS 814.412.2
+
 223
 
 741.41
 
 Circolazione stradale
+
+Tuttavia, se vi sono dubbi circa l’adempimento della conformità del veicolo misurato, può essere ordinata una misurazione con il veicolo in marcia.
+13
+
+Esame di conformità
+La verifica dei veicoli per quanto concerne la loro conformità con le prescrizioni del presente allegato avviene secondo l’OATV.
 
 2
 21
@@ -17306,10 +17317,20 @@ veicolo.
 
 Apparecchi di misurazione
 I fonometri e gli istrumenti di taratura devono essere verificati prima della
-messa in servizio e successivamente ogni due anni da un ufficio accreditato o incaricato di svolgere determinati compiti giusta l’articolo 16 capoverso 2 della legge federale del 9 giugno 1977577 sulla metrologia. I contagiri devono essere verificati ogni due anni in quanto al corretto
+messa in servizio e successivamente ogni due anni da un ufficio accreditato o incaricato di svolgere determinati compiti giusta l’articolo 16 capoverso 2 della legge federale del 9 giugno 1977578 sulla metrologia. I contagiri devono essere verificati ogni due anni in quanto al corretto
 funzionamento dal METAS.
 
+578
+
+224
+
+RS 941.20
+
+Esigenze tecniche per i veicoli stradali
+
 3
+
+741.41
 
 Misurazione con il veicolo in marcia
 
@@ -17337,16 +17358,6 @@ Rumori perturbatori e influsso del vento
 
 Le misurazioni devono essere eseguite il più possibile con tempo calmo.
 Il microfono deve essere protetto dal vento con dispositivo speciale.
-
-577
-
-224
-
-RS 941.20
-
-Esigenze tecniche per i veicoli stradali
-
-741.41
 
 322
 
@@ -17940,7 +17951,7 @@ Rumori dell’aria compressa
 
 Circolazione stradale
 
-Allegato 7578
+Allegato 7579
 
 Freni
 Procedura di controllo e prescrizioni concernenti l’efficacia
@@ -17979,7 +17990,7 @@ ripetuto con il veicolo scarico. Il controllo è eseguito alla velocità indicat
 per la rispettiva categoria del veicolo. Deve essere raggiunta l’efficacia
 minima di frenatura prescritta per ciascuna categoria.
 
-578
+579
 
 238
 
@@ -18769,7 +18780,7 @@ composizione e annotata nella licenza di circolazione la pertinente iscrizione.
 Esigenze tecniche per i veicoli stradali
 
 741.41
-Allegato 8579
+Allegato 8580
 
 Parti pericolose dei veicoli
 1
@@ -18825,7 +18836,7 @@ parti taglienti o angoli vivi, soprattutto nel senso della marcia. L’estremit�
 anteriore dei cartelli laterali deve essere accostata il più vicino possibile
 alla carrozzeria.
 
-579
+580
 
 Aggiornato dal n. II dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2109).
 
@@ -18874,7 +18885,7 @@ del vetro protettivo né avere angoli vivi. È vietato applicare successivamente
 
 Esigenze tecniche per i veicoli stradali
 
-Allegato 9580
+Allegato 9581
 
 Dimensioni interne dei veicoli determinanti per stabilire
 il numero dei posti e calcolare il peso dei bagagli
@@ -18938,7 +18949,7 @@ Per i trattori agricoli, l’altezza libera per i sedili dei passeggeri, misurat
 dal sedile, senza carico, al soffitto della cabina o al bordo del quadro di
 protezione, è almeno di 0,70 m.
 
-580
+581
 
 Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
 (RU 2002 3218) e il n. II cpv. 1 dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
@@ -19448,7 +19459,7 @@ seduti.
 
 Esigenze tecniche per i veicoli stradali
 
-Allegato 10581
+Allegato 10582
 
 Luci, indicatori di direzione lampeggianti e catarifrangenti
 1
@@ -19484,7 +19495,7 @@ Fari fendinebbia di coda
 
 114
 
-581
+582
 
 bianco o giallo
 chiaro
@@ -20587,7 +20598,7 @@ m 7,50.
 
 Esigenze tecniche per i veicoli stradali
 
-Allegato 11582
+Allegato 11583
 
 Avvisatori acustici e dispositivi d’allarme
 1
@@ -20639,7 +20650,7 @@ Essi devono essere alimentati con una batteria completamente carica. Se si
 tratta di veicoli senza batteria, il motore deve girare, durante la misurazione, a un regime corrispondente alla metà di quello della potenza massima del motore. I dispositivi che funzionano ad aria compressa sono
 misurati alla pressione normale.
 
-582
+583
 
 Aggiornato giusta il n. II delle O del 2 set. 1998 (RU 1998 2352), del 21 ago. 2002
 (RU 2002 3218) e il n. II cpv. 1 dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
@@ -20777,7 +20788,7 @@ parte I del regolamento ECE) è di 100 dB(A).
 
 Circolazione stradale
 
-Allegato 12583
+Allegato 12584
 
 Deparassitaggio dei veicoli
 1
@@ -20814,7 +20825,7 @@ La schermatura prevista è sufficiente quando un controllo a vista permette
 di stabilire che il sistema d’accensione è munito dei dispositivi antidisturbi
 previsti nella tabella A e combinati secondo la tabella B.
 
-583
+584
 
 280
 
