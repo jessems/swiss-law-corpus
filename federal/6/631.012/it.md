@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2009)
+del 4 aprile 2007 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -756,7 +756,8 @@ Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD d
 3157), della DGD dei 30 giu. 2008 (RU 2008 3219), 28 lug. 2008 (RU 2008 3677),
 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU 2008
 5161), 26 nov. 2008 (RU 2008 5991), dai n. I delle O del DFF del 19 dic. 2008 (RU 2009
-87) e della DFG del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 89).
+87), della DFG del 23 dic. 2008 (RU 2009 89) e del 30 gen. 2009, in vigore dal
+1° feb. 2009 (RU 2009 579).
 RS 632.10 all.
 
 631.012
@@ -1006,7 +1007,7 @@ boulgour
 
 3.—
 
-9.59
+7.98
 
 631.012
 
@@ -1084,7 +1085,7 @@ peso lordo
 per la fabbricazione di
 grano duro precotto
 
-6.91
+6.65
 
 per la fabbricazione di
 enzimi per foraggi
@@ -1126,7 +1127,7 @@ foraggiamento
 2.—
 1.85
 —.50
-4.50
+6.––
 
 —.60
 
@@ -1387,7 +1388,7 @@ umana
 10.—
 
 10.—
-12.––
+12.60
 
 —.60
 
