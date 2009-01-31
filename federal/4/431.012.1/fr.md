@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080801-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des relevés statistiques fédéraux
 431.012.1
 
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 1er août 2008)
+du 30 juin 1993 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 1, et 10, al. 3quinquies, de la loi du 9 octobre 1992
@@ -55,7 +55,7 @@ Exécution
 
 borent les documents d’enquête après avoir consulté les milieux concernés, exploitent les résultats et les publient.
 
-RO 1993 2110
+RO 1993 2100
 1
 Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
 2
@@ -191,20 +191,14 @@ que les mesures de sécurité nécessaires soient prises.
 
 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la
 coopération dans le domaine statistique9, sont applicables:
+a.
 
 8
 9
 10
 
-a.
-
 les dispositions du Règlement (CE) no 322/97 du Conseil du 17 février 1997
 relatif à la statistique communautaire10, dans sa version du 31 octobre 2003;
-
-b.
-
-les dispositions du Règlement (CE) no 831/2002 de la Commission du
-17 mai 2002 portant modalité d’application du règlement CE no 322/97 rela-
 
 RS 431.903
 RS 0.431.026.81
@@ -216,11 +210,14 @@ Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la
 3
 
 431.012.1
+b.
 
 Statistique
 
-tif à la statistique communautaire en ce qui concerne l’accès aux données
+les dispositions du Règlement (CE) no 831/2002 de la Commission du
+17 mai 2002 portant modalité d’application du règlement CE no 322/97 relatif à la statistique communautaire en ce qui concerne l’accès aux données
 confidentielles à des fins scientifiques11, dans sa version du 19 juillet 2006.12
+
 2 Les organes responsables sont autorisés à communiquer des caractères du relevé
 
 sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou
@@ -258,7 +255,25 @@ l’exploitation et de la publication des résultats. Les cantons et les commune
 
 par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
 sont mentionnées en annexe.
+
+11
+
+12
+
+4
+
+JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 197 du
+19.7.2006, p. 3).
+Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
+2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
+Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3371).
+
+Exécution des relevés statistiques fédéraux
+
 Art. 1313
+
+431.012.1
 
 Taxes postales pour les recensements fédéraux
 
@@ -267,29 +282,10 @@ Taxes postales pour les recensements fédéraux
 recensements fédéraux, à savoir:
 a.
 
-11
-
-12
-13
-
-4
-
 pour les envois jusqu’à concurrence de 20 kilos échangés entre les autorités
 et les services de la Confédération, des cantons et des communes;
-JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 197 du
-19.7.2006, p. 3).
-Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
-2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
-Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3371).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2067).
-
-Exécution des relevés statistiques fédéraux
 
 b.
-
-431.012.1
 
 pour les envois jusqu’à concurrence de 5 kilos échangés entre les autorités et
 les services communaux d’une part et les commissions de recensement et les
@@ -349,6 +345,20 @@ Délais et forme des livraisons
 
 cinq jours ouvrables à compter du dernier samedi des mois de mars, juin, septembre
 et décembre.
+
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
+(RO 2002 2067).
+Introduite par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
+
+5
+
+431.012.1
+
+Statistique
+
 2 Les données sont transmises via un réseau électronique sous forme cryptée et
 
 sécurisée.
@@ -362,16 +372,6 @@ Indemnisation pour les livraisons de données
 1 L’OFS indemnise le concessionnaire du service universel des coûts effectifs de
 
 livraison des données, jusqu’à concurrence de 8000 francs par an.
-14
-
-Introduite par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
-
-5
-
-431.012.1
-
-Statistique
-
 2 Il indemnise le fournisseur qui lui a livré la langue de correspondance des coûts
 
 effectifs occasionnés, jusqu’à concurrence de 2000 francs par an.
@@ -412,6 +412,11 @@ let. c, LSF.
 
 public ne peuvent être transmises aux unités de l’administration fédérale centrale
 que pour les besoins de relevés réalisés en étroite collaboration avec l’OFS et:
+
+15
+
+6
+
 a.
 
 faisant partie du programme pluriannuel de la statistique fédérale, ou
@@ -419,6 +424,10 @@ faisant partie du programme pluriannuel de la statistique fédérale, ou
 b.
 
 ordonnés au cas par cas par le Conseil fédéral.
+
+RS 172.010.1
+
+Exécution des relevés statistiques fédéraux
 
 Section 3
 
@@ -428,15 +437,9 @@ Art. 14
 
 Abrogation du droit en vigueur
 
+431.012.1
+
 Sont abrogés:
-
-15
-16
-17
-18
-
-6
-
 1.
 
 l’ordonnance du 25 juin 198617 sur la statistique du mouvement naturel de la
@@ -446,15 +449,6 @@ population;
 
 l’ordonnance du 5 novembre 198018 concernant la statistique fédérale sur
 l’état annuel de la population;
-
-RS 172.010.1
-Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
-[RO 1986 1362]
-[RO 1980 1699]
-
-Exécution des relevés statistiques fédéraux
-
-431.012.1
 
 3.
 
@@ -493,14 +487,10 @@ l’ordonnance du 5 octobre 199225 sur le recensement fédéral du bétail en
 11. l’ordonnance du 11 mars 199127 sur le recensement fédéral des arbres fruitiers;
 12. l’ordonnance du 17 octobre 193328 sur l’organisation d’une statistique suisse
 du tourisme;
-13. l’ordonnance du 16 novembre 197829 sur la statistique suisse du tourisme
-dans la parahôtellerie;
-14. l’ordonnance du 17 février 198830 sur la statistique des institutions de prévoyance professionnelle;
-15. l’ordonnance du 16 octobre 199131 concernant l’enquête suisse sur la santé;
-16. l’ordonnance du 9 juin 197532 sur l’exécution de relevés statistiques sur les
-écoles;
-17. l’ordonnance du 5 octobre 199233 concernant les relevés statistiques dans le
-domaine des hautes écoles et de la recherche scientifique;
+
+16
+17
+18
 19
 20
 21
@@ -511,12 +501,10 @@ domaine des hautes écoles et de la recherche scientifique;
 26
 27
 28
-29
-30
-31
-32
-33
 
+Introduit par le ch. I de l’O du 16 janv. 2008 (RO 2008 315).
+[RO 1986 1362]
+[RO 1980 1699]
 [RO 1985 1866]
 [RO 1990 470]
 [RO 1984 502]
@@ -527,11 +515,6 @@ RS 951.951
 [RO 1988 1510]
 [RO 1991 631]
 [RS 4 297; RO 1951 970 let. A ch. 1 art. 1, 1974 1947]
-[RO 1978 1828]
-[RO 1988 498]
-[RO 1991 2285]
-[RO 1975 1032]
-[RO 1992 1849]
 
 7
 
@@ -539,6 +522,14 @@ RS 951.951
 
 Statistique
 
+13. l’ordonnance du 16 novembre 197829 sur la statistique suisse du tourisme
+dans la parahôtellerie;
+14. l’ordonnance du 17 février 198830 sur la statistique des institutions de prévoyance professionnelle;
+15. l’ordonnance du 16 octobre 199131 concernant l’enquête suisse sur la santé;
+16. l’ordonnance du 9 juin 197532 sur l’exécution de relevés statistiques sur les
+écoles;
+17. l’ordonnance du 5 octobre 199233 concernant les relevés statistiques dans le
+domaine des hautes écoles et de la recherche scientifique;
 18. l’ordonnance du 25 mai 198834 sur la statistique pénitentiaire;
 19. l’ordonnance du 16 octobre 199035 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
 20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive36 (disponible en allemand seulement);
@@ -553,6 +544,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
+29
+30
+31
+32
+33
 34
 35
 36
@@ -562,6 +558,11 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 
 8
 
+[RO 1978 1828]
+[RO 1988 498]
+[RO 1991 2285]
+[RO 1975 1032]
+[RO 1992 1849]
 [RO 1988 1108]
 [RO 1990 1663]
 Non publiée au RO.
@@ -639,8 +640,9 @@ le ch. I des O du 25 juin 2003 (RO 2003 1955), du 24 mars 2004 (RO 2004 2015),
 du 23 juin 2004 (RO 2004 3319), du 22 juin 2005 (RO 2005 3355), le ch. 8 de l’annexe 3
 à l’O du 12 avril 2006 sur le système d’information central sur la migration (RS 142.513),
 le ch. I de l’O du 28 juin 2006 (RO 2006 2801), le ch. II de l’O du 27 juin 2007
-(RO 2007 3371) et le ch. I de l'O du 2 juillet 2008, en vigueur depuis le 1er août 2008
-(RO 2008 3465).
+(RO 2007 3371), le ch. I de l’O du 2 juillet 2008 (RO 2008 3465) et le ch. 2 de l’annexe
+à l’O du 19 déc. 2008 sur le recensement, en vigueur depuis le 1er fév. 2009
+(RS 431.112.1).
 La désignation des unités administratives a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
@@ -2716,7 +2718,7 @@ enquêtes par échantillonnage annuelles entretemps
 
 Milieux participant à l’enquête:
 
-Office fédéral de l’environnement, OFEV
+Office fédéral de l’environnement
 
 Dispositions particulières:
 
@@ -2780,7 +2782,7 @@ des logements – RS 431.841). La statistique
 comprend également les informations
 nécessaires conformément à l’art. 45, al. 2
 de l’ordonnance du 28 juin 2000 sur
-l’aménagement du territoire (OAT)
+l’aménagement du territoire
 (RS 700.1)
 
 50
@@ -3681,8 +3683,8 @@ les données des établissements qui facturent
 des prestations relevant de la LAMal pour
 surveiller le degré de couverture des coûts, le
 caractère économique et la qualité des prestations (art. 21, al. 4, de la LF du 18 mars 1994
-sur l’assurance-maladie, LAMal RS 832.10.). Le surveillant des prix utilise
-ces données pour remplir les tâches
+sur l’assurance-maladie, LAMal RS 832.10). Le surveillant des prix utilise ces
+données pour remplir les tâches
 énumérées à l’art. 4 de la loi fédérale du
 20 décembre 1985 concernant la surveillance
 des prix (LSPr - RS 942.20). Les directions
@@ -3750,12 +3752,9 @@ données des établissements qui facturent
 des prestations relevant de la LAMal pour
 surveiller le degré de couverture des coûts, le
 caractère économique et la qualité des
-prestations (art. 21, al. 4, de la LF
-du 18 mars 1994 sur l’assurance-maladie,
-LAMal - RS 832.10.). Le surveillant/la
-surveillante des prix utilise ces données pour
-remplir les tâches énumérées à l’art. 4 de la
-loi du 20 décembre 1985 concernant la surveillance des prix (LSPr - RS 942.20).
+prestations (art. 21, al. 4, LAMal RS 832.10). Le surveillant/la surveillante
+des prix utilise ces données pour remplir les
+tâches énumérées à l’art. 4 LSPr (RS 942.20).
 Les directions cantonales de la santé
 publique, chargées d’appliquer la LAMal ou
 d’en contrôler ou surveiller l’exécution,
@@ -3978,28 +3977,32 @@ Organe responsable de l’enquête:
 Définition de l’enquête:
 
 Office fédéral de la statistique
-Enquête suisse sur la santé
+Enquête thématique sur la santé:
+enquête suisse sur la santé (ESS)
 
 Objet de l’enquête:
 
-caractéristiques socio-démographiques et
-économiques, état de santé, attitudes et
-habitudes de vie, comportement en matière de
-santé, infirmités et éléments pouvant
-influencer négativement la santé, offre et
-utilisation des prestations des institutions
-sanitaires et sociales, comportement à l’égard
-des assurances et de la sécurité sociale
+caractères sociodémographiques et économiques, état de santé, habitudes de vie et comportements ayant un impact sur la santé,
+prévention, handicaps et troubles de la santé,
+offre et utilisation des services de santé et des
+services sociaux, situation en matière
+d’assurances, sécurité sociale
 
 Type et méthode d’enquête:
 
-enquête par sondage auprès de
-16 000 personnes au moins, par voie téléphonique, orale ou écrite, enquête indirecte
+échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par une
+enquête en face à face assistée par ordinateur
+et par une enquête écrite
+
+Possibilité de densification:
+
+autorisée au niveau cantonal
 
 Milieux interrogés:
 
-personnes vivant dans un ménage privé ou
-collectif
+personnes à partir de 15 ans; communes,
+cantons et services fédéraux
 
 Renseignement:
 
@@ -4007,24 +4010,20 @@ facultatif
 
 Date de l’enquête:
 
-–
+de janvier à décembre
 
 Périodicité:
 
-tous les cinq ans, la première en 1992/93
+tous les cinq ans, à partir de 2012
 
 Milieux participant à l’enquête:
 
 instituts de sondage; communes, cantons et
-services régionaux de statistique
+services statistiques régionaux
 
 Dispositions particulières:
 
-les communes et les cantons dans lesquels
-des personnes doivent être interrogées
-mettent à disposition leurs données
-administratives et leurs données figurant dans
-des registres
+aucune
 
 75
 
@@ -5770,6 +5769,468 @@ aucune
 
 Exécution des relevés statistiques fédéraux
 
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de la statistique
+Enquête structurelle
+
+Objet de l’enquête:
+
+caractères visés à l’art. 6, al. 2, let. a, de la loi
+du 22 juin 2007 sur le recensement
+(RS 431.112) et dans le programme
+de relevés au sens de l’art. 9 de l’ordonnance
+du 19 décembre 2008 sur le recensement
+(RS 431.112.1)
+
+Type et méthode d’enquête:
+
+échantillon représentatif de 200 000 personnes: enquête écrite réalisée à l’aide d’un
+questionnaire imprimé ou électronique;
+relevés fondés sur les registres fédéraux,
+cantonaux et communaux
+
+Possibilité de densification:
+
+conformément aux art. 21 et 30 de
+l’ordonnance sur le recensement
+
+Milieux interrogés:
+
+personnes de 15 ans au moins vivant dans
+un ménage privé; registres fédéraux,
+cantonaux et communaux
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+de décembre à mars
+
+Périodicité:
+
+annuelle; jour de référence: 31 décembre
+
+Milieux participant à l’enquête:
+
+services fédéraux, cantonaux et communaux
+tenant des registres
+
+Dispositions particulières:
+
+aucune
+
+111
+
+431.012.1
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Statistique
+
+Office fédéral de la statistique
+Enquête de base sur les personnes
+et les ménages
+
+Objet de l’enquête:
+
+caractères visés à l’art. 6 de la loi du 23 juin
+2006 sur l’harmonisation de registres
+(RS 431.02) et dans le programme de relevés
+au sens de l’art. 9 de l’ordonnance du
+19 décembre 2008 sur le recensement
+(RS 431.112.1); données sélectionnées dans
+les registres de personnes sur l’état et les
+mouvements (naissances, décès, changements
+d’état civil, mouvements migratoires, acquisition de la nationalité suisse, changement de
+statut de séjour, etc.) de la population résidante permanente suisse et étrangère, de la
+population résidante non permanente étrangère et de la population résidante au domicile
+secondaire; coordonnées des bâtiments
+
+Type et méthode d’enquête:
+
+enquête exhaustive, relevé fondé sur
+les registres
+
+Possibilité de densification:
+
+–
+
+Milieux interrogés:
+
+registres fédéraux, cantonaux et communaux
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+quatre fois par an
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+services fédéraux, cantonaux et communaux
+tenant des registres
+
+Dispositions particulières:
+
+aucune
+
+112
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de la statistique
+Enquête de base sur les bâtiments
+et les logements
+
+Objet de l’enquête:
+
+caractères visés à l’art. 5, al. 1, let. a et b,
+de la loi du 22 juin 2007 sur le recensement
+(RS 431.112) et dans le programme de
+relevés au sens de l’art. 9 de l’ordonnance du
+19 décembre 2008 sur le recensement
+(RS 431.112.1); coordonnées des bâtiments.
+
+Type et méthode d’enquête:
+
+enquête exhaustive, relevé fondé sur
+les registres
+
+Possibilité de densification:
+
+–
+
+Milieux interrogés:
+
+registre fédéral des bâtiments et
+des logements (RegBL) et registres fédéraux,
+cantonaux et communaux de personnes
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+quatre fois par an
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+offices des constructions des cantons et des
+communes (lors de la mise à jour du RegBL)
+et services fédéraux, cantonaux et
+communaux tenant des registres
+
+Dispositions particulières:
+
+aucune
+
+113
+
+431.012.1
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Statistique
+
+Office fédéral de la statistique
+Enquête thématique sur la formation
+de base et la formation continue
+
+Objet de l’enquête:
+
+caractères sociodémographiques et économiques, parcours de formation, formation
+complète la plus élevée, activités de formation, déterminants de la formation, efficacité
+des formations de base et des formations
+continues
+
+Type et méthode d’enquête:
+
+échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par une
+enquête en face à face assistée par ordinateur
+et par une enquête écrite
+
+Possibilité de densification:
+
+autorisée au niveau cantonal
+
+Milieux interrogés:
+
+personnes à partir de 15 ans; communes,
+cantons et services fédéraux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de janvier à décembre
+
+Périodicité:
+
+tous les cinq ans à partir de 2011
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
+Dispositions particulières:
+
+aucune
+
+114
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de la statistique
+Enquête thématique sur les familles
+et les générations
+
+Objet de l’enquête:
+
+caractères sociodémographiques et économiques, parentalité, vie professionnelle et
+familiale, réseau familial et prestations
+des familles
+
+Type et méthode d’enquête:
+
+échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par une
+enquête en face à face assistée par ordinateur
+et par une enquête écrite
+
+Possibilité de densification:
+
+autorisée au niveau cantonal
+
+Milieux interrogés:
+
+personnes à partir de 15 ans; communes,
+cantons et services fédéraux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de janvier à décembre
+
+Périodicité:
+
+tous les cinq ans, à partir de 2013
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
+Dispositions particulières:
+
+aucune
+
+115
+
+431.012.1
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Statistique
+
+Office fédéral de la statistique
+Enquête thématique: langue,
+religion et culture
+
+Objet de l’enquête:
+
+caractères sociodémographiques et économiques, langues et compétences linguistiques,
+appartenance religieuse, comportements
+culturels, participation à la vie politique et
+sociale
+
+Type et méthode d’enquête:
+
+échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par une
+enquête en face à face assistée par ordinateur
+et par une enquête écrite
+
+Possibilité de densification:
+
+autorisée au niveau cantonal
+
+Milieux interrogés:
+
+personnes à partir de 15 ans; communes,
+cantons et services fédéraux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de janvier à décembre
+
+Périodicité:
+
+tous les cinq ans, à partir de 2014
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
+Dispositions particulières:
+
+aucune
+
+116
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Office fédéral de la statistique
+Enquête thématique sur la mobilité
+et les transports: microrecensement
+sur la mobilité et les transports
+
+Objet de l’enquête:
+
+caractères sociodémographiques et économiques, possession et utilisation de véhicules et
+d’abonnements des transports publics,
+distances parcourues et temps de déplacement, motifs des déplacements, moyens
+de transport utilisés
+
+Type et méthode d’enquête:
+
+échantillon représentatif d’env. 40 000 personnes; enquête téléphonique assistée par
+ordinateur; enquête complémentaire écrite
+possible
+
+Possibilité de densification:
+
+autorisée au niveau cantonal ou régional
+
+Milieux interrogés:
+
+personnes à partir de 6 ans vivant dans un
+ménage privé; communes, cantons et services
+fédéraux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de janvier à décembre
+
+Périodicité:
+
+tous les cinq ans à partir de 2010
+
+Milieux participant à l’enquête:
+
+Office fédéral du développement territorial
+(coresponsable), Office fédéral des routes,
+Office fédéral des transports, Office fédéral
+de l’aviation civile, Office fédéral du sport,
+Ecoles polytechniques fédérales, cantons et
+régions, instituts de sondage privés
+
+Dispositions particulières:
+
+aucune
+
+117
+
+431.012.1
+
+Organe responsable de l’enquête:
+Définition de l’enquête:
+
+Statistique
+
+Office fédéral de la statistique
+Enquête Omnibus
+
+Objet de l’enquête:
+
+caractères sociodémographiques et
+économiques, modules thématiques variables
+d’une année à l’autre
+
+Type et méthode d’enquête:
+
+échantillon représentatif d’env. 3000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par une
+enquête réalisée par écrit à l’aide d’un
+questionnaire imprimé ou électronique
+
+Milieux interrogés:
+
+personnes à partir de 15 ans vivant dans un
+ménage privé; communes, cantons et services
+fédéraux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+de mars à juin
+
+Périodicité:
+
+selon les besoins
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
+Dispositions particulières:
+
+aucune
+
+118
+
+431.012.1
+
+Exécution des relevés statistiques fédéraux
+
 Organe chargé de l’enquête:
 Définition de l’enquête:
 
@@ -5811,7 +6272,7 @@ Dispositions particulières:
 
 –
 
-111
+119
 
 431.012.1
 
@@ -5868,7 +6329,7 @@ Dispositions particulières:
 
 aucune
 
-112
+120
 
 431.012.1
 
@@ -5923,7 +6384,7 @@ Dispositions particulières:
 les résultats de cette enquête sont publiés
 avec l’accord des milieux interrogés
 
-113
+121
 
 431.012.1
 
@@ -5967,7 +6428,7 @@ Dispositions particulières:
 
 aucune
 
-114
+122
 
 431.012.1
 
@@ -6012,7 +6473,7 @@ Dispositions particulières:
 
 aucune
 
-115
+123
 
 431.012.1
 
@@ -6058,7 +6519,7 @@ Dispositions particulières:
 
 aucune
 
-116
+124
 
 431.012.1
 
@@ -6113,7 +6574,7 @@ l’environnement, l’association
 «Economie forestière Suisse» collecte les
 données et les met à la disposition de l’OFS.
 
-117
+125
 
 431.012.1
 
@@ -6159,7 +6620,7 @@ Dispositions particulières:
 
 aucune
 
-118
+126
 
 431.012.1
 
@@ -6209,7 +6670,7 @@ Dispositions particulières:
 
 aucune
 
-119
+127
 
 431.012.1
 
@@ -6259,7 +6720,7 @@ l’homme (loi sur les épidémies)
 sur la déclaration des maladies transmissibles
 de l’homme (RS 818.141.1)
 
-120
+128
 
 431.012.1
 
@@ -6306,7 +6767,7 @@ Dispositions particulières:
 
 aucune
 
-121
+129
 
 431.012.1
 
@@ -6354,7 +6815,7 @@ Dispositions particulières:
 
 aucune
 
-122
+130
 
 431.012.1
 
@@ -6404,7 +6865,7 @@ Dispositions particulières:
 programme de relevé annuel susceptible
 d’être modifié
 
-123
+131
 
 431.012.1
 
@@ -6456,7 +6917,7 @@ du 13 janvier 1999 concernant la déclaration
 des maladies transmissibles de l’homme
 (RS 818.141.1)
 
-124
+132
 
 431.012.1
 
@@ -6501,7 +6962,7 @@ Dispositions particulières:
 
 aucune
 
-125
+133
 
 431.012.1
 
@@ -6553,7 +7014,7 @@ Dispositions particulières:
 
 aucune
 
-126
+134
 
 431.012.1
 
@@ -6596,7 +7057,7 @@ Dispositions particulières:
 
 aucune
 
-127
+135
 
 431.012.1
 
@@ -6644,7 +7105,7 @@ Dispositions particulières:
 
 aucune
 
-128
+136
 
 431.012.1
 
@@ -6692,7 +7153,7 @@ Dispositions particulières:
 
 aucune
 
-129
+137
 
 431.012.1
 
@@ -6738,7 +7199,7 @@ Dispositions particulières:
 
 aucune
 
-130
+138
 
 431.012.1
 
@@ -6784,7 +7245,7 @@ Dispositions particulières:
 
 aucune
 
-131
+139
 
 431.012.1
 
@@ -6838,7 +7299,7 @@ Dispositions particulières:
 
 –
 
-132
+140
 
 431.012.1
 
@@ -6885,7 +7346,7 @@ Dispositions particulières:
 
 aucune
 
-133
+141
 
 431.012.1
 
@@ -6912,8 +7373,7 @@ enquête exhaustive
 Milieux interrogés:
 
 autorités de surveillance de l’état civil,
-offices de l’état civil, Office fédéral de
-la statistique
+offices de l’état civil, OFS
 
 Renseignement:
 
@@ -6935,7 +7395,7 @@ Dispositions particulières:
 
 aucune
 
-134
+142
 
 431.012.1
 
@@ -6983,23 +7443,23 @@ les données sont mises à la disposition de
 l’OFS, qui réalise la statistique des causes de
 décès
 
-135
+143
 
 431.012.1
 
-Statistique
-
+Organe responsable de l’enquête:
 Définition de l’enquête:
 
-Office fédéral des assurances privées
+Statistique
+
+Autorité fédérale de surveillance des
+marchés financiers42
 Rapport des entreprises d’assurance
 exerçant leurs activités en Suisse
 
 Objet de l’enquête:
 
 exercice annuel des entreprises d’assurance
-
-Organe responsable de l’enquête:
 
 Type et méthode d’enquête:
 
@@ -7030,7 +7490,12 @@ Dispositions particulières:
 
 aucune
 
-136
+42
+
+144
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 431.012.1
 
@@ -7079,7 +7544,7 @@ Dispositions particulières:
 
 aucune
 
-137
+145
 
 431.012.1
 
@@ -7128,7 +7593,7 @@ Dispositions particulières:
 les cantons fournissent les données au moyen
 de supports informatiques.
 
-138
+146
 
 431.012.1
 
@@ -7177,7 +7642,7 @@ Dispositions particulières:
 les cantons fournissent les données au moyen
 de supports informatiques.
 
-139
+147
 
 431.012.1
 
@@ -7225,7 +7690,7 @@ Dispositions particulières:
 
 aucune
 
-140
+148
 
 431.012.1
 
@@ -7270,7 +7735,7 @@ Dispositions particulières:
 
 aucune
 
-141
+149
 
 431.012.1
 
@@ -7323,7 +7788,7 @@ positions du tarif douanier suisse. Ces
 positions peuvent être regroupées dans
 certains cas
 
-142
+150
 
 431.012.1
 
@@ -7371,7 +7836,7 @@ Dispositions particulières:
 
 aucune
 
-143
+151
 
 431.012.1
 
@@ -7416,7 +7881,7 @@ Dispositions particulières:
 
 –
 
-144
+152
 
 431.012.1
 
@@ -7461,7 +7926,7 @@ Dispositions particulières:
 
 aucune
 
-145
+153
 
 431.012.1
 
@@ -7481,7 +7946,7 @@ personnes des professions artistiques ou
 apparentées ainsi qu’à l’étranger,
 conformément à la loi fédérale du 6 octobre
 1989 sur le service de l’emploi et la location
-de services (LSE) (RS 823.11)
+de services (RS 823.11)
 
 Type et méthode d’enquête:
 
@@ -7512,7 +7977,7 @@ Dispositions particulières:
 
 aucune
 
-146
+154
 
 431.012.1
 
@@ -7561,7 +8026,7 @@ conformément à l’art. 6 de l’ordonnance du
 28 novembre 1983 sur le système
 d’information et de paiement de l’assurancechômage (SIPAC) (RS 837.063.1)
 
-147
+155
 
 431.012.1
 
@@ -7606,13 +8071,13 @@ conformément à l’art. 10 de l’ordonnance du
 14 décembre 1992 sur le système
 d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
-[RO 1993 242]42
+[RO 1993 242]43
 
-42
+43
 
-148
+156
 
-Voir actuellement l'O du 1er nov. 2006 (RS 823.114).
+Voir actuellement l’O du 1er nov. 2006 (RS 823.114).
 
 431.012.1
 
@@ -7661,13 +8126,13 @@ conformément à l’art. 10 de l’ordonnance du
 14 décembre 1992 sur le système
 d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
-[RO 1993 242]43
+[RO 1993 242]44
 
-43
+44
 
-Voir actuellement l'O du 1er nov. 2006 (RS 823.114).
+Voir actuellement l’O du 1er nov. 2006 (RS 823.114).
 
-149
+157
 
 431.012.1
 
@@ -7715,13 +8180,13 @@ conformément à l’art. 10 de l’ordonnance du
 14 décembre 1992 sur le système
 d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
-[RO 1993 242]44
+[RO 1993 242]45
 
-44
+45
 
-150
+158
 
-Voir actuellement l'O du 1er nov. 2006 (RS 823.114).
+Voir actuellement l’O du 1er nov. 2006 (RS 823.114).
 
 431.012.1
 
@@ -7764,7 +8229,7 @@ Dispositions particulières:
 
 aucune
 
-151
+159
 
 431.012.1
 
@@ -7813,7 +8278,7 @@ Dispositions particulières:
 
 –
 
-152
+160
 
 431.012.1
 
@@ -7866,7 +8331,7 @@ dépouillement centralisé des données
 comptables agricoles (contrat de
 collaboration)
 
-153
+161
 
 431.012.1
 
@@ -7914,7 +8379,7 @@ Dispositions particulières:
 
 les SCA sont indemnisées pour leur travail
 
-154
+162
 
 431.012.1
 
@@ -7960,13 +8425,13 @@ Dispositions particulières:
 la statistique viticole repose sur les données
 relevées par les cantons dans le cadre de
 l’ordonnance sur le vin du 7 décembre 1998
-[RO 1999 86]45
+[RO 1999 86]46
 
-45
+46
 
-Voir actuellement l'O du 14 nov. 2007 (RS 916.140).
+Voir actuellement l’O du 14 nov. 2007 (RS 916.140).
 
-155
+163
 
 431.012.1
 
@@ -8018,7 +8483,7 @@ Dispositions particulières:
 
 les SCA sont indemnisées pour leur travail
 
-156
+164
 
 431.012.1
 
@@ -8063,7 +8528,7 @@ Dispositions particulières:
 
 aucune
 
-157
+165
 
 431.012.1
 
@@ -8109,7 +8574,7 @@ Dispositions particulières:
 
 aucune
 
-158
+166
 
 431.012.1
 
@@ -8154,7 +8619,7 @@ Dispositions particulières:
 
 aucune
 
-159
+167
 
 431.012.1
 
@@ -8202,7 +8667,7 @@ Dispositions particulières:
 
 aucune
 
-160
+168
 
 431.012.1
 
@@ -8255,7 +8720,7 @@ Dispositions particulières:
 
 aucune
 
-161
+169
 
 431.012.1
 
@@ -8305,7 +8770,7 @@ Dispositions particulières:
 
 aucune
 
-162
+170
 
 431.012.1
 
@@ -8351,7 +8816,7 @@ Dispositions particulières:
 
 –
 
-163
+171
 
 431.012.1
 
@@ -8404,7 +8869,7 @@ et sont conservées en conséquence. Les noms
 des entreprises sont publiés, en dérogation
 à l’art. 10
 
-164
+172
 
 431.012.1
 
@@ -8449,7 +8914,7 @@ Dispositions particulières:
 
 –
 
-165
+173
 
 431.012.1
 
@@ -8509,7 +8974,7 @@ Dispositions particulières:
 
 aucune
 
-166
+174
 
 431.012.1
 
@@ -8559,7 +9024,7 @@ Dispositions particulières:
 
 –
 
-167
+175
 
 431.012.1
 
@@ -8613,7 +9078,7 @@ Dispositions particulières:
 
 –
 
-168
+176
 
 431.012.1
 
@@ -8663,7 +9128,7 @@ Dispositions particulières:
 
 –
 
-169
+177
 
 431.012.1
 
@@ -8711,7 +9176,7 @@ Dispositions particulières:
 
 aucune
 
-170
+178
 
 431.012.1
 
@@ -8761,7 +9226,7 @@ Dispositions particulières:
 
 aucune
 
-171
+179
 
 431.012.1
 
@@ -8810,4 +9275,4 @@ Dispositions particulières:
 
 aucune
 
-172
+180
