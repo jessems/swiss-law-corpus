@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° gennaio 2009)
+del 27 gennaio 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -142,13 +142,13 @@ MMP
 VMP
 BUT
 
-167.05
-195.95
-543.20
+233.80
+291.80
+607.30
 
-260.60
-361.25
-701.70
+345.65
+462.05
+798.60
 
 (d )
 
@@ -169,13 +169,13 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-167.05
-195.95
-543.20
+233.80
+291.80
+607.30
 
-260.60
-361.25
-701.70
+345.65
+462.05
+798.60
 
 0.00
 0.00
@@ -189,12 +189,12 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dai n. I delle O del DFF del 31 lug. 2008 (RU 2008 4149), del 13 gen. 2009
-(RU 2009 377) e del 13 gen. 2009, in vigore dal 1° gen. 2009 (RU 2009 381).
+Aggiornato dal n. I dell'O del DFF del 26 feb. 2009, in vigore dal 1° feb. 2009
+(RU 2009 861).
 RS 632.10, all.
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
-per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2
-del 22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
+per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
+22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -228,11 +228,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-286.80
+469.60
 
 =
 
-485.50
+678.80
 
 Altre esportazioni
 
@@ -263,11 +263,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-663.30
+813.30
 
 =
 
-755.20
+1002.30
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -296,11 +296,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-661.30
+735.70
 
 =
 
-96.10
+402.10
 Aliquota
 (fr./100 kg)
 
@@ -328,11 +328,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-848.90
+963.60
 
 =
 
-562.20
+846.10
 
 5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
 interni.
@@ -347,6 +347,7 @@ Tariffa doganale svizzera
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
 dell’UE:
+
 Voce della tariffa doganale
 
 Designazione dei prodotti di base
@@ -362,7 +363,7 @@ fabbricazione di gelati commestibili
 crema fresca, esclusa quella per la
 fabbricazione di gelati commestibili
 
-18.00 fr. per 100 kg prodotti
+21.00 fr. per 100 kg prodotti
 di base
 riduzione delle aliquote del
 15 % giusta le cifre 3 e 4
@@ -408,7 +409,6 @@ ex
 6021
 6028
 9019
-9022
 ex
 
 4
@@ -424,14 +424,13 @@ verso altri Paesi
 82.95
 156.73
 43.23
-43.75b
-43.75b
-43.75b
-43.75b
-43.75b
-43.75b
+65.25b
+65.25b
+65.25b
+65.25b
+65.25b
+65.25b
 28.80
-0
 0
 0
 0
@@ -454,12 +453,12 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-57.90
-57.90
-57.90
-57.90
-57.90
-57.90
+57.15
+57.15
+57.15
+57.15
+57.15
+57.15
 28.80
 17.17c
 17.09c
@@ -478,7 +477,6 @@ verso altri Paesi
 53.55c
 11.00c
 17.17c
-3.33c
 
 632.111.723.1
 
@@ -490,10 +488,27 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+Per le esportazioni
+verso altri Paesi
+
+9022
 9023
 9028
 9031
 9032
+
+0
+0
+0
+0
+0
+
+3.33c
+10.20c
+18.89c
+53.55c
+9.46c
+
 9033
 9034
 9038
@@ -509,18 +524,7 @@ gli Stati membri dell’UE
 0
 0
 0
-0
-0
-0
-0
 
-Per le esportazioni
-verso altri Paesi
-
-10.20c
-18.89c
-53.55c
-9.46c
 0.77c
 11.00c
 11.00c

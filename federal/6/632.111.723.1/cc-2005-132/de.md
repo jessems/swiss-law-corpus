@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Januar 2009)
+vom 27. Januar 2005
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -157,21 +157,21 @@ MMP
 VMP
 BUT
 
-167.05
-195.95
-543.20
+233.80
+291.80
+607.30
 
-260.60
-361.25
-701.70
+345.65
+462.05
+798.60
 
-167.05
-195.95
-543.20
+233.80
+291.80
+607.30
 
-260.60
-361.25
-701.70
+345.65
+462.05
+798.60
 
 EU
 
@@ -187,8 +187,8 @@ EU
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 31. Juli 2008 (AS 2008 4149), 13. Jan. 2009
-(AS 2009 377) und 13. Jan. 2009, in Kraft seit 1. Jan. 2009 (AS 2009 381).
+Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 861).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972 (SR 0.632.401.2).
 
@@ -227,11 +227,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-286.80
+469.60
 
 =
 
-485.50
+678.80
 
 Andere Ausfuhren
 
@@ -261,11 +261,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-663.30
+813.30
 
 =
 
-755.20
+1002.30
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -298,11 +298,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-661.30
+735.70
 
 =
 
-96.10
+402.10
 
 Andere Ausfuhren
 
@@ -330,11 +330,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-848.90
+963.60
 
 =
 
-562.20
+846.10
 
 3
 
@@ -343,8 +343,8 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 Schweizerischer Zolltarif
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
-6. In Abweichung der vorstehenden Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach
-EU-Mitgliedstaaten ausgeführt wird:
+6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
+Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 Zolltarifnummer
 
 Grundstoffbezeichnung
@@ -360,7 +360,7 @@ Herstellung von Speiseeis
 Frischrahm, ausgenommen zur
 Herstellung von Speiseeis
 
-18.00 Fr. je 100 kg Grundstoff
+21.00 Fr. je 100 kg Grundstoff
 
 B
 
@@ -372,31 +372,11 @@ Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
 Zolltarifnummer
 
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
-Für Ausfuhren
-nach anderen Ländern
-
-ex
-
 0408. 1110/1190
 1910/1990
 9110/9190
 ex
 9910/9990
-
-215.15
-82.95
-156.73
-43.23
-
-215.15
-82.95a
-156.73
-43.23
-
 1101. 0049
 1102. 1049
 1103. 1199
@@ -424,13 +404,29 @@ ex
 6021
 6028
 9019
+9022
+9023
+ex
 
-43.75b
-43.75b
-43.75b
-43.75b
-43.75b
-43.75b
+4
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
+
+Für Ausfuhren
+nach anderen Ländern
+
+215.15
+82.95
+156.73
+43.23
+65.25b
+65.25b
+65.25b
+65.25b
+65.25b
+65.25b
 28.80
 0
 0
@@ -449,13 +445,19 @@ ex
 0
 0
 0
+0
+0
 
-57.90
-57.90
-57.90
-57.90
-57.90
-57.90
+215.15
+82.95a
+156.73
+43.23
+57.15
+57.15
+57.15
+57.15
+57.15
+57.15
 28.80
 17.17c
 17.09c
@@ -474,8 +476,8 @@ ex
 53.55c
 11.00c
 17.17c
-
-4
+3.33c
+10.20c
 
 632.111.723.1
 
@@ -487,8 +489,6 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
-9022
-9023
 9028
 9031
 9032
@@ -510,14 +510,10 @@ nach EU-Mitgliedstaaten
 0
 0
 0
-0
-0
 
 Für Ausfuhren
 nach anderen Ländern
 
-3.33c
-10.20c
 18.89c
 53.55c
 9.46c
