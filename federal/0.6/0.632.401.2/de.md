@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080801-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. August 2008)
+(Stand am 1. Februar 2009)
 
 Art. 1
 
@@ -126,7 +126,7 @@ Preisunterschiede für die in Tabelle III aufgeführten landwirtschaftlichen Roh
 auf der Grundlage der Informationen fest, die die Dienststellen der Europäischen
 Kommission und die Schweizerische Bundesverwaltung bereitstellen. Falls dies für
 die Wahrung der relativen Präferenzspannen erforderlich ist, werden die in Tabelle IV aufgeführten Grundmengen für landwirtschaftliche Rohstoffe angepasst.
-4. Vor Anwendung dieses Protokolls überprüft der Gemischte Ausschuss die Inlandsmarkt-Preise für die in der Tabelle III aufgeführten landwirtschaftliche Rohstoffe gemäss den Artikeln 3 und 4.
+4. Vor Anwendung dieses Protokolls überprüft der Gemischte Ausschuss die Inlandsmarkt-Preise für die in der Tabelle III aufgeführten landwirtschaftlichen Rohstoffe gemäss den Artikeln 3 und 4.
 Art. 6
 
 Besondere Bestimmungen über Verwaltungszusammenarbeit
@@ -279,7 +279,7 @@ Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen:
 mehr als 5 GHT Zucker
 – andere
 Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser,
-mit Zusatz von Zucker, anderen Süßmitteln oder Aromastoffen, und andere nicht
+mit Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen, und andere nicht
 alkoholhaltige Getränke, ausgenommen Frucht- und Gemüsesäfte der Position
 2009
 – andere:
@@ -315,12 +315,12 @@ ex .10
 2202
 
 .90
+
+.90
 ex.90
 2208
 .90
 ex.90
-
-.90
 
 5
 
@@ -670,11 +670,11 @@ Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen:
 andere Fette oder mehr als 5 GHT Zucker
 Wasser, einschliesslich natürliches oder künstliches Mineralwasser und kohlensäurehaltiges Wasser, ohne Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen; Eis und Schnee
 Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser,
-mit Zusatz von Zucker, anderen Süßmitteln oder Aromastoffen, und andere nicht
+mit Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen, und andere nicht
 alkoholhaltige Getränke, ausgenommen Frucht- und Gemüsesäfte der Position
 2009
 – Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser, mit
-Zusatz von Zucker, anderen Süßmitteln oder Aromastoffen
+Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen
 – andere:
 – – ausgenommen Frucht- oder Gemüsesäfte, mit Wasser verdünnt oder
 kohlensäurehaltig und ausgenommen Milcherzeugnisse der Positionen 0401
@@ -717,9 +717,12 @@ Speiseessig
 2209
 
 Tabelle III8
-Referenzpreise der Gemeinschaft und der Schweiz auf dem Inlandsmarkt
+Referenzpreise der Gemeinschaft und der Schweiz auf dem Inlandmarkt
 Landwirtschaftlicher
 Rohstoff
+Referenzpreis
+Schweizer
+Inlandmarkt
 
 Weichweizen
 Hartweizen
@@ -731,96 +734,98 @@ Vollmilchpulver
 Magermilchpulver
 Butter
 Weisszucker
-Eier1
+Eiera
 Kartoffeln, frisch
-Pflanzliche Fette2
-1
-2
+Pflanzliche Fetteb
+a
+b
 
 8
 
 10
 
-Referenzpreis auf
-dem Inlandsmarkt
-der Schweiz
-
-Referenzpreis auf
-dem Inlandsmarkt
-der Gemeinschaft
-
-CHF je 100 kg
-Eigengewicht
-
-CHF je 100 kg
-Eigengewicht
+Referenzpreis
+EGInlandmarkt
 
 Art. 4 (1)
-Art. 3 (3)
-auf Schweizer
-auf GemeinSeite angewendet schaftsseite
 angewendet
-Differenz
-Differenz SchweiSchweizer/EGzer/EG-ReferenzReferenzpreis
-preis
-CHF je 100 kg
+in der
+Schweiz
+Unterschied
+Referenzpreis
+Schweiz/EG
+
+Art. 3 (3)
+angewendet
+in der EG
+Unterschied
+Referenzpreis
+Schweiz/EG
+
+Fr. je 100 kg
 Eigengewicht
 
-€ je 100 kg
+Fr. je 100 kg
 Eigengewicht
 
-63.43
-93.28
-61.46
-48.94
-35.16
-112.50
+Fr. je 100 kg
+Eigengewicht
+
+€ per 100 kg
+Eigengewicht
+
+59.11
+52.93
+53.63
+27.21
+23.31
+111.26
 678.50
 555.19
 1005.04
-
-43.07
-92.08
-38.33
-48.94
-35.16
-68.75
-482.57
-388.12
-461.82
-
-20.35
-1.20
-23.15
-0.00
-0.00
-43.75
-195.95
-167.05
-543.20
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-255.00
+–
+212.80
 42.00
-390.00
+381.00
 
-205.50
+25.74
+51.73
+21.70
+27.21
+23.31
+46.02
+386.70
+321.37
+397.76
+–
+174.80
 23.80
 160.00
 
-49.50
+33.35
+1.20
+31.95
+0.00
+0.00
+65.25
+291.80
+233.80
+607.30
+–
+38.00
 18.20
-230.00
+221.00
 
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+–
 0.00
 0.00
 0.00
@@ -830,8 +835,8 @@ Faktor 0,85.
 Preise für pflanzliche Fette (zum Backen und für die Nahrungsmittelindustrie) mit einem
 Fettgehalt von 100 Gewichts-%.
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2008 des Gemischten Ausschusses
-vom 28. Sept. 2008, in Kraft seit 1. Aug. 2008 (AS 2008 5399).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2009 des Gemischten Ausschusses
+vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 1709).
 
 Prot. Nr. 2
 
@@ -849,14 +854,6 @@ b)
 Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
-
-Auf
-Schweizer Seite
-angewendeter
-Grundbetrag
-(Art. 3 (2))
-CHF je 100 kg
-Eigengewicht
 
 Weichweizen
 Hartweizen
@@ -886,12 +883,35 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
+
 Schweizerische Zollposition
 
 10
 
-€ je 100 kg
+Art. 4 (2)
+angewendet
+in der EG
+Grundbetrag
+
+Fr. je 100 kg
 Eigengewicht
+
+€ per 100 kg
+Eigengewicht
+
+28.00
+1.00
+27.00
+0.00
+0.00
+55.00
+248.00
+199.00
+516.00
+0.00
+32.00
+15.00
+188.00
 
 0.00
 0.00
@@ -912,24 +932,10 @@ Schweizerische Zollposition10
 
 9
 
-17.00
-1.00
-20.00
-0.00
-0.00
-37.00
-167.00
-142.00
-462.00
-0.00
-36.00
-15.00
-196.00
-
-Auf Gemeinschaftsseite
-angewendeter
+Art. 3 (2)
+angewendet
+in der Schweiz
 Grundbetrag
-(Art. 4 (2))
 
 Anmerkungen
 
@@ -937,9 +943,9 @@ ausgenommen Mango-Chutney, flüssig
 
 Anmerkungen
 
-Bereinigt durch Art. 1 der Beschlüsse Nr. 2/2006 des Gemischten Ausschusses vom 31.
-Jan. 2006 (AS 2006 1163) und Nr. 2/2008 des Gemischten Ausschusses vom 24. Sept.
-2008, in Kraft seit 1. Aug. 2008 (AS 2008 5399).
+Bereinigt durch Art. 1 der Beschlüsse Nr. 2/2006 des Gemischten Ausschusses vom
+31. Jan. 2006 (AS 2006 1163) und Nr. 1/2009 des Gemischten Ausschusses vom
+14. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 1709).
 SR 632.10 Anhang
 
 11
@@ -1056,25 +1062,38 @@ ex
 
 0403.1020
 
+9
+
 6
 
-12
+15
 
-12
+15
 
-8
-
-8
-
-8
-
-8
-
+15
 85
 
 20
 
 18
+
+15
+
+20
+
+Zucker
+
+12
+
+12
+
+8
+
+8
+
+8
+
+8
 
 Weichwei- Vollmilch- MagerButter
 zenmehl pulver
@@ -1090,20 +1109,6 @@ Weichweizen
 
 Schweizerische Anmerkungen
 Zollposition
-
-9
-
-15
-
-15
-
-15
-
-15
-
-20
-
-Zucker
 
 Eier
 
@@ -2741,17 +2746,33 @@ bis höchstens 15 GHT
 ex
 1905.3190
 
-50
+20
 
-50
+20
 
-50
+20
+
+20
 
 50
 
 20
 
+20
+
+20
+
+20
+
 15
+
+Zucker
+
+50
+
+50
+
+50
 
 Weichwei- Vollmilch- MagerButter
 zenmehl pulver
@@ -2804,22 +2825,6 @@ Schweizerische Anmerkungen
 Zollposition
 
 Prot. Nr. 2
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-Zucker
 
 Eier
 
@@ -3673,18 +3678,18 @@ ex
 
 301
 
+60
 35
 
 35
+
+10
+
+5
 
 35
 
 Zucker
-
-60
-5
-
-10
 
 10
 
@@ -3733,7 +3738,6 @@ Fette
 
 0.632.401.2
 
-Prot. Nr. 2
 0.632.401.2
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
