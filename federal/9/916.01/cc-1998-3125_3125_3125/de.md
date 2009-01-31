@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2009)
+vom 7. Dezember 1998 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1051,23 +1051,22 @@ Ergänzender Text
 
 (Fr.)
 
-[1]
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
+Keine GEB erforderlich
 
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
+[1]
 
 Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-2. Marktordnung Zucht- und Nutztiere und Rindersperma
 54
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
@@ -1087,7 +1086,7 @@ V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V
 des EVD vom 22. Sept. 2008 (AS 2008 4491), vom 19. Sept. 2008 (AS 2008 4519),
 Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559) und Ziff. I der V des BLW vom
-19. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2009 153) .
+23. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 485).
 
 17
 
@@ -1095,11 +1094,16 @@ Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559) und Ziff. I der V des BLW
 
 Landwirtschaft
 
+2. Marktordnung Zucht- und Nutztiere und Rindersperma
 Tarifnummer
 
 Zollansatz
 je Stück
 [1]
+
+Ergänzender Text
+
+(Fr.)
 
 0102. 1091
 1099
@@ -1110,6 +1114,7 @@ je Stück
 0104. 1010
 2010
 0511. 1090
+[1]
 
 2500.00
 1500.00
@@ -1120,12 +1125,6 @@ je Stück
 5.00
 3.00
 5.00
-
-Ergänzender Text
-
-(Fr.)
-
-[1]
 
 Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
@@ -1179,8 +1178,6 @@ je 100 kg brutto:
 3011
 3019
 3091
-3099
-0202. 1011
 
 18
 
@@ -1195,8 +1192,6 @@ je 100 kg brutto:
 109.00
 2212.00
 159.00
-2212.00
-94.00
 
 Ergänzender Text
 
@@ -1215,6 +1210,8 @@ Ergänzender Text
 
 (Fr.)
 
+3099
+0202. 1011
 1019
 1091
 1099
@@ -1266,9 +1263,9 @@ Ergänzender Text
 1029
 1091
 1099
-2110
-2190
 
+2212.00
+94.00
 758.00
 69.00
 758.00
@@ -1320,8 +1317,6 @@ Ergänzender Text
 919.00
 109.00
 919.00
-110.00
-153.00
 
 19
 
@@ -1337,6 +1332,8 @@ brutto
 [1]
 (Fr.)
 
+2110
+2190
 2210
 2290
 2910
@@ -1388,11 +1385,11 @@ brutto
 9941
 9951
 9961
-9971
-9981
 
 20
 
+110.00
+153.00
 190.00
 919.00
 140.00
@@ -1444,8 +1441,6 @@ brutto
 30.00
 30.00
 30.00
-30.00
-30.00
 
 Ergänzender Text
 
@@ -1464,6 +1459,8 @@ Ergänzender Text
 
 (Fr.)
 
+9971
+9981
 0504. 0039
 1601. 0011
 0019
@@ -1491,6 +1488,8 @@ Ergänzender Text
 9011
 9019
 
+30.00
+30.00
 0.50
 110.00
 893.00
@@ -1521,13 +1520,13 @@ Ergänzender Text
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-4. Marktordnung Milchprodukte
 21
 
 916.01
 
 Landwirtschaft
 
+4. Marktordnung Milchprodukte
 Tarifnummer
 
 Zollansatz
@@ -1655,13 +1654,13 @@ Keine GEB erforderlich
 [2] Der Zollansatz ist in der Verordnung des EFD über die anwendbaren
 beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1) geregelt.
 
-5. Marktordnung Eier und Eiprodukte
 22
 
 916.01
 
 Agrareinfuhrverordnung
 
+5. Marktordnung Eier und Eiprodukte
 Tarifnummer
 
 Zollansatz
@@ -1773,24 +1772,19 @@ keine GEB erforderlich
 
 [1] Vom Generaltarif abweichende Zollansätze
 
-7. Marktordnung Obstgehölze
-
 23
 
 916.01
 
-Tarifnummer
-
 Landwirtschaft
+
+7. Marktordnung Obstgehölze
+Tarifnummer
 
 Zollansatz
 je 100 kg
 brutto
 [1]
-
-Ergänzender Text
-
-(Fr.)
 
 0602. 2011
 2019
@@ -1817,6 +1811,10 @@ Ergänzender Text
 90.00
 70.00
 70.00
+
+Ergänzender Text
+
+(Fr.)
 
 [1] Vom Generaltarif abweichende Zollansätze
 
@@ -1857,8 +1855,6 @@ Ergänzender Text
 1320, 1420, 1921, 1929
 1320, 1420, 1921, 1929
 1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
-1320, 1420, 1921, 1929
 
 24
 
@@ -1887,8 +1883,6 @@ Ergänzender Text
 1078.00 ab 01.01.2009
 862.00 ab 01.01.2010
 690.00 ab 01.01.2011
-552.00 ab 01.01.2012
-442.00 ab 01.01.2013
 
 916.01
 
@@ -1909,7 +1903,11 @@ Ergänzender Text
 1320, 1420, 1921, 1929
 1320, 1420, 1921, 1929
 1320, 1420, 1921, 1929
+1320, 1420, 1921, 1929
+1320, 1420, 1921, 1929
 
+552.00 ab 01.01.2012
+442.00 ab 01.01.2013
 354.00 ab 01.01.2014
 244.00 ab 01.01.2015
 134.00 ab 01.01.2016
@@ -1959,8 +1957,6 @@ ex
 ex
 ex
 ex
-ex
-ex 0705.
 
 Zollansatz
 je 100 kg
@@ -1982,8 +1978,6 @@ brutto
 9049
 9059
 9062
-9079
-1119
 
 600.00
 150.00
@@ -1999,13 +1993,9 @@ brutto
 100.00
 120.00
 100.00
-150.00
-150.00
 
 Ergänzender Text
 
-bei Vollversorgung
-bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
@@ -2029,6 +2019,8 @@ Landwirtschaft
 
 Tarifnummer
 
+ex
+ex 0705.
 ex
 ex
 ex
@@ -2070,6 +2062,8 @@ brutto
 [1]
 (Fr.)
 
+9079
+1119
 1129
 1199
 1919
@@ -2106,6 +2100,8 @@ brutto
 9069
 9079
 
+150.00
+150.00
 150.00
 150.00
 100.00
@@ -2168,6 +2164,8 @@ bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
 bei Vollversorgung
+bei Vollversorgung
+bei Vollversorgung
 Vom 4. Juli bis 9. September
 bei Vollversorgung
 bei Vollversorgung
@@ -2182,14 +2180,13 @@ bei Vollversorgung
 [1] Vom Generaltarif abweichende Zollansätze sind
 kursiv und fett gedruckt
 
-11. Marktordnung Frischobst (2-Phasensystem)
-
 26
 
 916.01
 
 Agrareinfuhrverordnung
 
+11. Marktordnung Frischobst (2-Phasensystem)
 Tarifnummer
 
 0808. 1021
@@ -2294,15 +2291,14 @@ bei Vollversorgung
 [1] Vom Generaltarif abweichende Zollansätze sind
 kursiv und fett gedruckt
 
-12. Marktordnung Mostobst und Obstprodukte
-
 27
 
 916.01
 
-Tarifnummer
-
 Landwirtschaft
+
+12. Marktordnung Mostobst und Obstprodukte
+Tarifnummer
 
 Zollansatz
 je 100 kg
@@ -2361,25 +2357,22 @@ Tarif-Nr. Zollansatz
 1008.9061
 1102.1051
 1102.9052
-1103.1191
-1103.1911
-1103.1931
 
 28
 
 12.00
 11.00
-11.00 *
+11.00
 4.85
-11.00 *
+11.00
 0.35
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
-1.00 *
-11.00 *
+1.00
+11.00
 4.85
 5.00
 5.00
@@ -2391,20 +2384,17 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-1.00 *
+1.25 *
 45.90
 0.00
 0.00
-9.00
+12.00 *
 0.25
 0.95
 28.35
-15.00 *
-19.00
+15.00
+20.00 *
 0.00
-38.00
-38.00
-4.85
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2444,48 +2434,42 @@ Tarif-Nr. Zollansatz
 1008.9071
 1102.1059
 1102.9062
-1103.1192
-1103.1912
-1103.1932
 
 11.00
-10.00 *
-1.10 *
-11.00 *
+10.00
+1.10
+11.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
-1.10 *
+1.10
 8.00
 0.00
 0.00
 4.00
 10.00
+15.00
+15.00
 15.00 *
-15.00 *
-14.00
 8.50
 17.00
-0.70 *
+0.90 *
 43.00
 21.00
 0.95
 3.35
-0.25
+0.35 *
 0.95
 12.00
 16.00
-0.45 *
-17.00
-20.00 *
-20.00 *
+0.45
+18.00 *
 20.00
-1.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2525,31 +2509,28 @@ Tarif-Nr. Zollansatz
 1101.0051
 1102.2020
 1103.1111
-1103.1310
-1103.1921
-1103.1991
 
 0.00
 21.00
 1.25
-1.10 *
-10.00 *
+1.10
+10.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 0.35
 0.00
 8.00
 8.00
 10.00
 0.00
+1.50
+1.50
 1.50 *
-1.50 *
-1.40
 0.50
 2.55
 45.90
@@ -2561,12 +2542,9 @@ Tarif-Nr. Zollansatz
 0.00
 0.35
 1.60
-20.00 *
+20.00
 23.00
 4.85
-4.85
-10.35
-10.35
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2606,23 +2584,20 @@ Tarif-Nr. Zollansatz
 1101.0059
 1102.9013
 1103.1112
-1103.1320
-1103.1922
-1103.1993
 
 11.00
 21.00
-11.00 *
+11.00
 0.35
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-10.00 *
+10.00
 1.25
-1.00 *
-10.00 *
+1.00
+10.00
 4.85
-11.00 *
+11.00
 0.00
 0.00
 0.00
@@ -2633,7 +2608,7 @@ Tarif-Nr. Zollansatz
 51.50
 3.90
 42.00
-4.00 *
+5.00 *
 5.25
 0.95
 3.35
@@ -2642,12 +2617,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-17.00 *
+17.00
 19.00
-20.00 *
-26.00
-17.00 *
-22.00 *
+20.00
 
 916.01
 
@@ -2656,6 +2628,9 @@ Agrareinfuhrverordnung
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1191
+1103.1911
+1103.1931
 1103.2011
 1103.2091
 1104.1911
@@ -2709,10 +2684,10 @@ Tarif-Nr. Zollansatz
 1404.9010
 1501.0023
 1503.0010
-1505.0011
-1506.0019
-1508.1010
 
+38.00
+38.00
+4.85
 37.00
 10.35
 37.00
@@ -2722,7 +2697,7 @@ Tarif-Nr. Zollansatz
 10.35
 26.30
 10.35
-14.00 *
+14.00
 3.00
 5.00
 0.00
@@ -2766,13 +2741,13 @@ Tarif-Nr. Zollansatz
 3.00
 15.00
 15.00
-0.00
-15.00
-0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1192
+1103.1912
+1103.1932
 1103.2012
 1103.2092
 1104.1912
@@ -2826,17 +2801,17 @@ Tarif-Nr. Zollansatz
 1501.0012
 1502.0011
 1504.1091
-1505.0091
-1507.1010
-1508.9011
 
-20.00 *
-22.00 *
-20.00 *
-26.00 *
+20.00
+21.00 *
+1.00
+20.00
+22.00
+20.00
+26.00
 18.00
 2.00
-25.00 *
+25.00
 88.55
 13.00
 11.00
@@ -2881,15 +2856,15 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
+2.00 *
 0.00
-0.00
-15.00
-0.00
-38.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1310
+1103.1921
+1103.1991
 1103.2021
 1104.1210
 1104.1921
@@ -2943,10 +2918,10 @@ Tarif-Nr. Zollansatz
 1501.0013
 1502.0012
 1504.2010
-1506.0011
-1507.9011
-1508.9091
 
+4.85
+10.35
+10.35
 38.00
 10.35
 10.35
@@ -3000,13 +2975,13 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-0.00
-38.00
-18.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1103.1320
+1103.1922
+1103.1993
 1103.2022
 1104.1220
 1104.1922
@@ -3060,15 +3035,15 @@ Tarif-Nr. Zollansatz
 1501.0022
 1502.0019
 1504.3010
-1506.0012
-1507.9091
-1509.1010
 
-20.00
-20.00 *
+26.00
+18.00 *
+22.00
+21.00 *
+21.00 *
 25.00
-20.00 *
-19.00 *
+21.00 *
+19.00
 25.00
 68.70
 13.00
@@ -3117,9 +3092,6 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 0.00
-0.00
-9.00
-0.00
 
 29
 
@@ -3130,6 +3102,9 @@ Landwirtschaft
 Tarif-Nr. Zollansatz
 [1]
 
+1505.0011
+1506.0019
+1508.1010
 1509.9010
 1511.9091
 1512.2110
@@ -3154,6 +3129,9 @@ Tarif-Nr. Zollansatz
 3505.1010
 3823.1210
 
+0.00
+15.00
+0.00
 15.00
 0.00
 0.00
@@ -3162,16 +3140,16 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-19.00
+14.00 *
 15.00
 0.00
-0.00
+1.00 *
 0.00
 0.00
 8.00
 0.00
 7.00
-6.00 *
+1.00 *
 13.00
 12.00
 0.00
@@ -3181,6 +3159,9 @@ Tarif-Nr. Zollansatz
 Tarif-Nr. Zollansatz
 [1]
 
+1505.0091
+1507.1010
+1508.9011
 1510.0010
 1512.1110
 1512.2910
@@ -3205,6 +3186,9 @@ Tarif-Nr. Zollansatz
 3505.2010
 3823.1910
 
+15.00
+0.00
+38.00
 0.00
 0.00
 15.00
@@ -3214,24 +3198,27 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 9.00
-0.00
+3.00 *
 0.00
 0.00
 14.00
 8.00
 8.00
-5.00 *
+5.00
 1.00
-6.00 *
+1.00 *
 2.00
 7.00
-168.30 *
+168.30
 18.00
-0.00 *
+0.00
 
 Tarif-Nr. Zollansatz
 [1]
 
+1506.0011
+1507.9011
+1508.9091
 1511.1010
 1512.1911
 1513.1110
@@ -3256,6 +3243,9 @@ Tarif-Nr. Zollansatz
 3809.1010
 
 0.00
+38.00
+18.00
+0.00
 26.00
 0.00
 25.00
@@ -3263,24 +3253,31 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-14.00 *
+14.00
 0.00
 0.00
 0.00
 23.00
 8.00
 0.00
-3.00 *
+3.00
 0.00
 0.00
 6.00
-9.00 *
-11.45 *
+2.00 *
+11.40 *
 24.00
+
+[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
+
+30
 
 Tarif-Nr. Zollansatz
 [1]
 
+1506.0012
+1507.9091
+1509.1010
 1511.9011
 1512.1991
 1513.1911
@@ -3304,6 +3301,9 @@ Tarif-Nr. Zollansatz
 2309.9089
 3823.1110
 
+0.00
+9.00
+0.00
 6.00
 2.00
 25.00
@@ -3318,32 +3318,21 @@ Tarif-Nr. Zollansatz
 0.00
 24.00
 12.00
-6.00 *
+6.00
 0.00
 5.00
-11.00 *
-0.00 *
-11.45 *
-11.45 *
+11.00
 0.00
-
-[1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
-
-13.2 Für folgende Tarifnummern ist keine GEB erforderlich
-0713.1012
-
-30
-
-0713.1013
-
-0713.1092
-
-0713.2012
+11.40 *
+11.40 *
+0.00
 
 916.01
 
 Agrareinfuhrverordnung
 
+13.2 Für folgende Tarifnummern ist keine GEB erforderlich
+0713.1012
 0713.2013
 0713.3192
 0713.3312
@@ -3368,6 +3357,7 @@ Agrareinfuhrverordnung
 1108.1911
 1209.2912
 
+0713.1013
 0713.2092
 0713.3212
 0713.3313
@@ -3392,6 +3382,7 @@ Agrareinfuhrverordnung
 1108.1991
 1209.9912
 
+0713.1092
 0713.3112
 0713.3213
 0713.3392
@@ -3416,6 +3407,7 @@ Agrareinfuhrverordnung
 1108.2010
 1213.0091
 
+0713.2012
 0713.3113
 0713.3292
 0713.3912
@@ -3440,12 +3432,13 @@ Agrareinfuhrverordnung
 1201.0091
 1214.9011
 
-14. Marktordnung Getreide zur menschlichen Ernährung
-
 31
 
 916.01
 
+Landwirtschaft
+
+14. Marktordnung Getreide zur menschlichen Ernährung
 Tarifnummer
 
 1001. 1032
@@ -3499,12 +3492,8 @@ Tarifnummer
 1202. 1099
 1202. 2099
 1203. 0090
-1204. 0099
-1205. 1031,
 
 32
-
-Landwirtschaft
 
 Zollansatz
 je 100 kg
@@ -3563,8 +3552,6 @@ brutto
 –.10
 –.10
 –.10
-–.10
-–.10
 
 Ergänzender Text
 
@@ -3609,8 +3596,6 @@ GEB nur für Saatgut erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
 
 916.01
 
@@ -3626,6 +3611,8 @@ brutto
 
 Ergänzender Text
 
+1204. 0099
+1205. 1031,
 9031
 1039,
 9039
@@ -3633,6 +3620,12 @@ Ergänzender Text
 9061
 1069,
 9069
+
+–.10
+–.10
+
+Keine GEB erforderlich
+Keine GEB erforderlich
 
 –.10
 
@@ -3724,11 +3717,13 @@ Keine GEB erforderlich
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-15. Marktordnung Speiseöle und -fette
 33
 
 916.01
 
+Landwirtschaft
+
+15. Marktordnung Speiseöle und -fette
 Tarifnummer
 
 1104. 3011
@@ -3782,12 +3777,8 @@ Tarifnummer
 2999
 1513 1190
 1918
-1919
-1998
 
 34
-
-Landwirtschaft
 
 Zollansatz
 je 100 kg
@@ -3846,8 +3837,6 @@ brutto
 155.20
 128.50
 168.00
-178.20
-163.00
 
 Ergänzender Text
 
@@ -3871,6 +3860,8 @@ brutto
 [1]
 (Fr.)
 
+1919
+1998
 1999
 2190
 2918
@@ -3922,11 +3913,11 @@ brutto
 9068
 9071
 9079
-9081
-9089
 
 Ergänzender Text
 
+178.20
+163.00
 170.40
 128.50
 168.00
@@ -3973,8 +3964,6 @@ Ergänzender Text
 244.40
 225.50
 239.00
-204.20
-216.10
 
 35
 
@@ -3990,11 +3979,15 @@ brutto
 [1]
 (Fr.)
 
+9081
+9089
 9091
 9099
 
 Ergänzender Text
 
+204.20
+216.10
 183.00
 193.20
 
@@ -4059,14 +4052,13 @@ Cichorium intybus L. Partim
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
-17. Marktordnung Zucker
-
 36
 
 916.01
 
 Agrareinfuhrverordnung
 
+17. Marktordnung Zucker
 Tarifnummer
 
 1701.
@@ -4176,12 +4168,6 @@ Ergänzender Text
 430.00
 354.00
 
-2204. 2129
-
-300.00
-
-(je hl)
-
 (je hl)
 
 37
@@ -4200,13 +4186,16 @@ brutto
 Ergänzender Text
 
 (Fr.)
+(je hl)
 
+2204. 2129
 2139
 2149
 2150
 2929
 2939
 
+300.00
 242.00
 245.00
 25.00 Keine GEB erforderlich [2]
@@ -4258,19 +4247,16 @@ keine GEB erforderlich
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-20. Marktordnung Kasein
-Tarifnummer
-
 38
-
-Zollansatz
-
-Ergänzender Text
 
 916.01
 
 Agrareinfuhrverordnung
 
+20. Marktordnung Kasein
+Tarifnummer
+
+Zollansatz
 je 100 kg
 brutto
 (Fr.)
@@ -4295,6 +4281,8 @@ brutto
 909.–
 
 [1]
+
+Ergänzender Text
 
 Für anderes als Säurekasein keine GEB
 erforderlich
