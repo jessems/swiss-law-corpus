@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)"
 short: "OPer-Fu"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au permis pour l’emploi des fumigants
 814.812.33
 
 (OPer-Fu)
-du 28 juin 2005 (Etat le 1er janvier 2008)
+du 28 juin 2005 (Etat le 1er février 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -144,6 +144,7 @@ Permis pour l’emploi des fumigants
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
+2bis L’OFSP entend les autorités cantonales d’exécution.2
 3 L’attestation de l’OFSP justifiant d’une expérience professionnelle suffisante dans
 
 l’emploi du dioxyde de carbone dans les installations a valeur de permis.
@@ -154,6 +155,17 @@ Reconnaissance limitée
 Dans la mesure où les aptitudes et connaissances reconnues selon les art. 4 à 6 sont
 limitées à un ou plusieurs des fumigants visés à l’art. 1, al. 1, la reconnaissance est
 limitée en conséquence.
+Art. 7a3
+
+Refus de la reconnaissance
+
+1 L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des
+
+aptitudes et connaissances même lorsque les exigences de l’art. 6 sont formellement
+remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction
+qu’une personne ne dispose pas des aptitudes et connaissances qu’elle fait valoir ou
+ne sait pas les mettre en pratique.
+2 La personne a le droit d’être entendue avant qu’une décision soit rendue.
 
 Section 4
 
@@ -189,6 +201,10 @@ Art. 9
 Organes d’examen
 
 Les organes d’examen ont les tâches suivantes:
+
+2
+3
+
 a.
 
 faire passer les examens;
@@ -196,6 +212,17 @@ faire passer les examens;
 b.
 
 désigner les examinateurs;
+
+Introduit par le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 451).
+Introduit par le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 451).
+
+3
+
+814.812.33
+
+Protection de l'équilibre écologique
 
 c.
 
@@ -215,12 +242,7 @@ f.
 inviter les titulaires de permis à demander le renouvellement de leur permis
 avant échéance.
 
-3
-
-814.812.33
 Art. 10
-
-Protection de l'équilibre écologique
 
 OFSP
 
@@ -276,24 +298,23 @@ Art. 12
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques2.
+aux produits chimiques4.
 
-Section 63
-
-...
-
-Art. 13
-
-2
-3
+4
 
 4
 
 RS 813.153.1
-Abrogée par le ch. V 13 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Permis pour l’emploi des fumigants
+
+Section 65
+
+814.812.33
+
+...
+
+Art. 13
 
 Section 7
 
@@ -302,8 +323,6 @@ Dispositions finales
 Art. 14
 
 Dispositions transitoires
-
-814.812.33
 
 1 Toute personne titulaire d’une attestation d’examen l’autorisant à employer des
 
@@ -318,6 +337,11 @@ Art. 15
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
+
+5
+
+Abrogée par le ch. V 13 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 5
 
@@ -828,11 +852,11 @@ professionnelle dans l’emploi du dioxyde de carbone dans les installations, ac
 en Suisse ou dans un pays membre de l’UE ou de l’AELE, doit satisfaire aux exigences visées à l’art. 3 de la directive 74/556/CEE du Conseil du 4 juin 1974 relative
 aux modalités des mesures transitoires dans le domaine des activités relevant du
 commerce et de la distribution des produits toxiques et des activités comportant
-l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires4.
+l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires6.
 2. Est réputée expérience professionnelle suffisante dans l’emploi du dioxyde de
 carbone dans les installations l’exercice de l’activité considérée:
 
-4
+6
 
 a.
 
