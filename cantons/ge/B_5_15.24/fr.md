@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2008-10-14"
-source: "https://www.lexfind.ch/tolv/170129/fr"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/170131/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -23,6 +23,7 @@ du 21 février 2007
 
 Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
+
 Chapitre I Généralités
 Art. 1 Champ d’application et principes
 1 Les magistrats et les membres du personnel de l'administration cantonale sont soumis au présent règlement, à l’exception des membres du Conseil d’Etat, du procureur général et du
@@ -53,8 +54,8 @@ l'autorisation préalable du département ou de la chancellerie d'Etat.
 Art. 3 Usage occasionnel d'un véhicule privé
 1 Les membres du personnel qui font un usage occasionnel de leur voiture automobile ou de leur motocycle à des fins professionnelles, au sens de l'article 2, alinéa 6, reçoivent une
 indemnité correspondant à :
-a) 0,60 F par kilomètre parcouru pour une voiture automobile;
-b) 0,30 F par kilomètre parcouru pour un motocycle.
+a) 0,70 F par kilomètre parcouru pour une voiture automobile;
+b) 0,40 F par kilomètre parcouru pour un motocycle. (2)
 2 L'usage occasionnel d'un vélomoteur ne donne droit à aucune indemnité.
 3 Les collaborateurs concernés fournissent à la fin de chaque mois à leur département ou à la chancellerie d'Etat le détail du nombre de kilomètres parcourus au service de l'Etat, avec
 la justification sommaire des parcours effectués. L'indemnité leur est versée au cours du mois suivant.
@@ -78,105 +79,104 @@ F
 
 2 000 à 2 499
 
-1 500
+1 750
 
-750
+875
 
 2 500 à 2 999
-
-1 800
-
-900
-
-3 000 à 3 499
 
 2 100
 
 1 050
 
+3 000 à 3 499
+
+2 450
+
+1 225
+
 3 500 à 3 999
 
-2 400
+2 800
 
-1 200
+1 400
 
 4 000 à 4 499
 
-2 700
+3 150
 
-1 350
+1 575
 
 4 500 à 4 999
 
-3 000
+3 500
 
-1 500
+1 750
 
 5 000 à 5 499
 
-3 300
+3 850
 
-1 650
+1 925
 
 5 500 à 5 999
-
-3 600
-
-1 800
-
-6 000 à 6 499
-
-3 900
-
-1 950
-
-6 500 à 6 999
 
 4 200
 
 2 100
 
+6 000 à 6 499
+
+4 550
+
+2 275
+
+6 500 à 6 999
+
+4 900
+
+2 450
+
 7 000 à 7 499
 
-4 500
+5 250
 
-2 250
+2 625
 
 7 500 à 7 999
 
-4 800
+5 600
 
-2 400
+2 800
 
 8 000 à 8 499
 
-5 100
+5 950
 
 —
 
 8 500 à 8 999
 
-5 400
+6 300
 
 —
 
 9 000 à 9 499
 
-5 700
+6 650
 
 —
 
 9 500 à 10 000
 
-6 000
+7 000
 
-—
+—(2)
 
 2 Au-delà de 10 000 km par an pour un véhicule automobile et de 7 500 km par an pour un motocycle, l'indemnité est fixée d'entente entre le département intéressé ou la chancellerie
 d'Etat et l'office du personnel de l’Etat.
-3 L'usage quotidien d'un vélomoteur pour les besoins du service donne droit à une indemnité forfaitaire mensuelle de 60 F.
+3 L'usage quotidien d'un vélomoteur pour les besoins du service donne droit à une indemnité forfaitaire mensuelle de 80 F. (2)
 4 En cas d'accident, la prise en charge des dégâts matériels, au sens de l'article 6, n'entrera en considération que pour les seuls types de véhicules donnant lieu à indemnisation,
-
 conformément au présent article.
 5 Les frais de parking sont inclus dans l’indemnité kilométrique.
 6 Pour les cadres supérieurs de l'administration cantonale, le département intéressé ou la chancellerie d'Etat peuvent fixer une indemnité forfaitaire annuelle supérieure à celles figurant
@@ -216,8 +216,11 @@ ses frais effectifs sont remboursés à concurrence d'un montant maximal de 30 F
 6 Toute autre indemnité ou vacation est exclue. La pratique de l'horaire avec pause réduite à midi ne donne notamment droit à aucune indemnité.
 Art. 10 Repas de travail
 1 Il s'agit de repas pris lors d'une rencontre agendée tenant lieu exclusivement de séances de travail. Ces repas réunissent en principe des personnes de différents services et
-demeurent de nature exceptionnelle. Montants remboursés2 Le choix du restaurant ainsi que les prix des menus et boissons devant être raisonnables, seuls les frais effectifs sont
-remboursés, à concurrence d'un montant maximum de 30 F par personne.
+demeurent de nature exceptionnelle.
+Montants remboursés
+
+2 Le choix du restaurant ainsi que les prix des menus et boissons devant être raisonnables, seuls les frais effectifs sont remboursés, à concurrence d'un montant maximum de 30 F par
+personne.
 Art. 11 Frais de représentation
 1 Sont concernés les frais de repas engagés par un membre du personnel qui, de par sa fonction, a un devoir de représentation envers des tiers, partenaires de l'administration.
 Montants remboursés
@@ -282,8 +285,11 @@ personnel de l’administration cantonale
 01.03.2007
 
 08.10.2008
+28.01.2009
 
 14.10.2008
+01.02.2009
 
 Modifications :
 1. n. : 5/6, 11/3; n.t. : 1/1, 2/3, 2/5, 13
+2. n.t. : 3/1, 5/1, 5/3
