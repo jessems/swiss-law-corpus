@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20080701-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les véhicules routiers
 741.41
 
 (OETV)
-du 19 juin 1995 (Etat le 1er juillet 2008)
+du 19 juin 1995 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1 et 3, 18, al. 2, 25, 103, al. 1 et 3 ainsi que 106, al. 1, 6 et 10,
@@ -17775,8 +17775,8 @@ rapprochement des législations des Etats membres relatives à certains
 579
 
 Mise à jour selon le ch. II des O du 2 sept. 1998 (RO 1998 2352), du 21 août 2002
-(RO 2002 3218) et le ch. II al. 1 de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4111).
+(RO 2002 3218), le ch. II al. 1 de l’O du 10 juin 2005 (RO 2005 4111) et le ch. I de l'O du
+22 oct. 2008, en vigueur depuis le 1er fév. 2009 (RO 2008 5567.
 
 229
 
@@ -17808,6 +17808,13 @@ b.
 les véhicules à chenilles et à bandages métalliques (p. ex. les rouleaux compresseurs) et les monoaxes qui doivent satisfaire aux
 exigences du ch. 112.
 
+c.
+
+les véhicules de travail qui relèvent du champ d’application de
+l’annexe 1, ch. 11, de l’ordonnance du DETEC du 22 mai 2007 sur
+le bruit des machines (OBMa)580, pour autant que leurs moteurs
+soient soumis à l’OBMa.
+
 112
 
 Pour les véhicules à chenilles, les véhicules à bandages métalliques (p. ex.
@@ -17835,7 +17842,17 @@ Les ch. 111 à 114 s’appliquent également au contrôle individuel précédant
 la première mise en circulation des véhicules dispensés de la réception par
 type.
 
+580
+
+230
+
+RS 814.412.2
+
+Véhicules routiers. Exigences techniques
+
 12
+
+741.41
 
 Contrôles individuels
 Lors du contrôle individuel (art. 105, al. 1, OAC), on procède à un mesurage avec le véhicule à l’arrêt conformément au ch. 4. Les valeurs inscrites
@@ -17845,13 +17862,7 @@ l’échappement et de 2 dB(A) au maximum lors des mesurages «à 7 mètres». S
 même si ces valeurs sont respectées, on peut ordonner un mesurage au
 passage du véhicule.
 
-230
-
-Véhicules routiers. Exigences techniques
-
 13
-
-741.41
 
 Contrôle de conformité
 Le contrôle des véhicules quant à leur conformité aux prescriptions de la
@@ -17870,12 +17881,11 @@ en unités décibels A, abrégé dB(A).
 
 22
 
+23
+
 Les sonomètres sont utilisés selon les instructions du constructeur
 (notamment en ce qui concerne les gammes de température et la sensibilité
 à l’humidité atmosphérique). Ils doivent être étalonnés avant et après chaque série de mesures.
-
-23
-
 Mesurages du régime du moteur
 Pour déterminer le régime du moteur, on utilise un compte-tours de la
 classe 2,5 selon la publication de la CEI no 6005-1, édition de 1997. Le
@@ -17887,10 +17897,20 @@ Appareils mesureurs
 Les sonomètres et les instruments d’étalonnage acoustiques doivent être
 étalonnés avant leur mise en service et par la suite tous les deux ans, par
 un laboratoire de contrôle, selon l’art. 16, al. 2, de la loi fédérale du 9 juin
-1977580 sur la métrologie ou par le METAS. Les compte-tours doivent être
+1977581 sur la métrologie ou par le METAS. Les compte-tours doivent être
 vérifiés tous les deux ans par le METAS quant à leur bon fonctionnement.
 
+581
+
+RS 941.20
+
+231
+
+741.41
+
 3
+
+Circulation routière
 
 Mesurage au passage du véhicule
 
@@ -17906,16 +17926,6 @@ lignes AA’ et BB’) un revêtement de béton ou d’asphalte non recouvert de
 neige et qui n’engendre pas un bruit excessif des pneus. La ligne CC’ doit
 être bordée de chaque côté d’un revêtement routier large d’au moins
 10,00 m.
-
-580
-
-RS 941.20
-
-231
-
-741.41
-
-Circulation routière
 
 312
 
@@ -18533,7 +18543,7 @@ Niveau sonore de l’air comprimé
 
 Circulation routière
 
-Annexe 7581
+Annexe 7582
 
 Freins
 Mode d’expertise et prescriptions relatives à l’efficacité
@@ -18565,7 +18575,7 @@ prescrite pour les freins doit être atteinte sans blocage des roues, sans que
 le véhicule ne quitte sa trajectoire et sans vibrations. La chaussée doit être
 horizontale.
 
-581
+582
 
 246
 
@@ -19360,7 +19370,7 @@ circulation.
 Véhicules routiers. Exigences techniques
 
 741.41
-Annexe 8582
+Annexe 8583
 
 Composants dangereux des véhicules
 1
@@ -19410,7 +19420,7 @@ pointes, de parties effilées ou d’arêtes vives. S’ils dépassent de plus d
 0,10 m la partie la plus large de la carrosserie, ils doivent pouvoir, jusqu’à
 1,80 m de hauteur, basculer suffisamment sous une légère pression.
 
-582
+583
 
 Mise à jour selon le ch. II des O du 2 sept. 1998 (RO 1998 2352) et du 28 mars 2007,
 en vigueur depuis le 1er juillet 2007 (RO 2007 2109).
@@ -19467,7 +19477,7 @@ matériau dur.
 Véhicules routiers. Exigences techniques
 
 741.41
-Annexe 9583
+Annexe 9584
 
 Dimensions intérieures des véhicules déterminantes pour
 l’établissement du nombre de places et le calcul du poids des
@@ -19522,7 +19532,7 @@ autoriser une place.
 La distance entre des sièges réglables est mesurée lorsqu’ils sont en position moyenne ou dans celle qui est indiquée par le constructeur pour
 l’utilisation normale.
 
-583
+584
 
 Mise à jour selon le ch. II des O du 2 sept. 1998 (RO 1998 2352), du 21 août 2002
 (RO 2002 3218) et le ch. II al. 1 de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
@@ -20078,7 +20088,7 @@ passagers debout) est égale à 0, car seuls les passagers assis sont autorisés
 
 Circulation routière
 
-Annexe 10584
+Annexe 10585
 
 Feux, clignoteurs de direction et catadioptres
 1
@@ -20155,7 +20165,7 @@ sont pas conformes aux ch. 111 et 112.
 
 orange
 
-584
+585
 
 268
 
@@ -21214,7 +21224,7 @@ distant de 7,50 m.
 
 Véhicules routiers. Exigences techniques
 
-Annexe 11585
+Annexe 11586
 
 Avertisseurs acoustiques et dispositifs d’alarme
 1
@@ -21264,7 +21274,7 @@ batterie, le moteur doit tourner, pendant le mesurage, à un régime corresponda
 Les dispositifs fonctionnant à l’air comprimé sont mesurés à la pression
 usuelle.
 
-585
+586
 
 Mise à jour selon le ch. II des O du 2 sept. 1998 (RO 1998 2352), du 21 août 2002
 (RO 2002 3218) et le ch. II al. 1 de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
@@ -21406,7 +21416,7 @@ son oscillant continu, l’intensité sonore minimale mesurée en laboratoire
 
 Circulation routière
 
-Annexe 12586
+Annexe 12587
 
 Déparasitage des véhicules
 1
@@ -21442,7 +21452,7 @@ Le déparasitage est présumé suffisant si un contrôle visuel permet d’étab
 que le système d’allumage est équipé des dispositifs de déparasitage
 prévus au tableau A, et combinés selon le tableau B.
 
-586
+587
 
 290
 
