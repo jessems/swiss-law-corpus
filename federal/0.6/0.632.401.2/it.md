@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080801-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° agosto 2008)
+(Stato 1° febbraio 2009)
 
 Art. 1
 
@@ -694,6 +694,25 @@ Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 Tabella III8
 Prezzi di riferimento interni della CE e della Svizzera
 Materia prima agricola
+
+Art. 4 (1)
+applicato in
+Svizzera
+Differenza prezzo
+di riferimento
+Svizzera/CE
+
+Art. 3 (3)
+applicato
+nella CE
+Differenza prezzo
+di riferimento
+Svizzera/CE
+
+fr. per 100 kg netti fr. per 100 kg netti fr. per 100 kg netti
+
+€ per 100 kg netti
+
 Prezzo di riferimento interno
 della Svizzera
 
@@ -707,96 +726,67 @@ Latte intero in polvere
 Latte scremato in polvere
 Burro
 Zucchero bianco
-Uova1
+Uovaa
 Patate fresche
-Grassi vegetali2
-1
-2
+Grassi vegetalib
+a
+b
 
 8
 
 10
 
-Prezzo di riferimento interno
-della CE
-
-Art. 4 (1)
-applicato in
-Svizzera
-Differenza prezzo
-di riferimento
-Svizzera/CE
-
-Art. 3 (3)
-applicato nella
-CE
-Differenza prezzo
-di riferimento
-interno Svizzera/CE
-
-CHF per 100 kg
-netti
-
-CHF per 100 kg
-netti
-
-CHF per 100 kg
-netti
-
-€ per 100 kg netti
-
-63.43
-93.28
-61.46
-48.94
-35.16
-112.50
+59.11
+52.93
+53.63
+27.21
+23.31
+111.26
 678.50
 555.19
 1005.04
-
-43.07
-92.08
-38.33
-48.94
-35.16
-68.75
-482.57
-388.12
-461.82
-
-20.35
-1.20
-23.15
-0.00
-0.00
-43.75
-195.95
-167.05
-543.20
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-255.00
+212.80
 42.00
-390.00
+381.00
 
-205.50
+Prezzo di riferimento interno
+della CE
+
+25.74
+51.73
+21.70
+27.21
+23.31
+46.02
+386.70
+321.37
+397.76
+174.80
 23.80
 160.00
 
-49.50
+33.35
+1.20
+31.95
+0.00
+0.00
+65.25
+291.80
+233.80
+607.30
+38.00
 18.20
-230.00
+221.00
 
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -806,8 +796,8 @@ coefficiente 0,85.
 Prezzi dei grassi vegetali (destinati all’industria alimentare e dei prodotti da forno)
 aventi un tenore di materie grasse pari al 100 %.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2008 del Comitato misto del 24 set. 2008, in
-vigore per la Svizzera dal 1° ago. 2008 (RU 2008 5399).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2009 del Comitato misto del 14 gen. 2009, in
+vigore per la Svizzera dal 1° feb. 2009 (RU 2009 1709).
 
 0.632.401.2
 
@@ -858,29 +848,30 @@ ex 2103.9000
 
 10
 
-Applicato nella
-CE in base
-all’art. 4 (2)
-Importo di base
+Art. 4 (2)
 applicato
+nella CE
+Importo di base
 
-CHF per 100 kg netti
+fr. per 100 kg
+netti
 
-€ per 100 kg netti
+€ per 100 kg
+netti
 
-17.00
+28.00
 1.00
-20.00
+27.00
 0.00
 0.00
-37.00
-167.00
-142.00
-462.00
+55.00
+248.00
+199.00
+516.00
 0.00
-36.00
+32.00
 15.00
-196.00
+188.00
 
 0.00
 0.00
@@ -901,19 +892,18 @@ Voce tariffaria svizzera10
 
 9
 
-Applicato in
-Svizzera in base
-all’art. 3 (2)
+Art. 3 (2)
+applicato in
+Svizzera
 Importo di base
-appplicato
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Aggiornata dall’art. 1 dalle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1163), e n. 2/2008 del 24 set. 2008, in vigore per la Svizzera dal 1° ago. 2008
-(RU 2008 5399).
+Aggiornata dall’art. 1 delle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
+(RU 2006 1163), e n. 1/2009 del 14 gen. 2009, in vigore per la Svizzera dal 1° feb. 2009
+(RU 2009 1709).
 RS 632.10, All.
 
 11
@@ -1771,11 +1761,25 @@ vegetale
 
 0.632.401.2
 
-Orzo
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
 
-Granturco Farina di
-frumento
-tenero
+Avente tenore, in peso,
+di materie grasse
+superiore all’8 % e
+uguale o inferiore al 15 %
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore all’8 %
+
+ex
+1806.9011
+
+ex
+1806.9011
 
 Avente tenore, in peso,
 di materie grasse
@@ -1796,78 +1800,20 @@ ex
 
 1806.9019
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore all’8 %
-6
+Orzo
 
-6
-
-8
-
-8
-
-45
-
-45
-
-45
-
-45
-
-45
-
-ex
-1806.9011
-
-8
-
-Avente tenore, in peso,
-di materie grasse
-superiore all’8 % e
-uguale o inferiore al 15 %
-
-ex
-1806.9011
-
-6
-
-45
-
-8
-
-55
-
-Zucchero
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
-
-6
-
-Latte
-Burro
-scremato
-in polvere
-
-ex
-1806.9011
-
-9
-
-Latte
-intero in
-polvere
-
-55
+Granturco Farina di
+frumento
+tenero
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
+
+ex
+1806.9011
 
 1806.3290
 
@@ -1878,14 +1824,34 @@ svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Uova
+6
 
-Patate
-fresche
+8
+
+8
+
+8
+
+6
+
+6
+
+8
+
+Latte
+Burro
+scremato
+in polvere
+
+6
+
+9
+
+Latte
+intero in
+polvere
 
 12
-
-17
 
 6
 
@@ -1895,6 +1861,31 @@ fresche
 
 Grasso
 vegetale
+
+45
+
+Patate
+fresche
+
+17
+
+Uova
+
+45
+
+45
+
+45
+
+45
+
+45
+
+55
+
+55
+
+Zucchero
 
 0.632.401.2
 
@@ -2849,6 +2840,12 @@ vegetale
 
 0.632.401.2
 
+28
+
+6
+
+20
+
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
@@ -2857,7 +2854,11 @@ inferiore al 6 %
 ex
 1905.3110
 
-28
+50
+
+20
+
+3
 
 50
 
@@ -2869,9 +2870,30 @@ inferiore al 3 %
 ex
 1905.3110
 
-50
+25
+
+25
+
+25
+
+Zucchero
+
+25
+
+10
+
+8
+
+Latte
+Burro
+scremato
+in polvere
 
 50
+
+Latte
+intero in
+polvere
 
 1905.2030
 
@@ -2914,37 +2936,6 @@ Voce tariffaria Osservazioni
 svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Latte
-intero in
-polvere
-
-6
-
-3
-
-10
-
-8
-
-Latte
-Burro
-scremato
-in polvere
-
-20
-
-20
-
-25
-
-25
-
-25
-
-25
-
-Zucchero
 
 Uova
 
@@ -3610,9 +3601,17 @@ Latte
 intero in
 polvere
 
+20
+
+20
+
 10
 
 10
+
+20
+
+Zucchero
 
 10
 
@@ -3622,14 +3621,6 @@ Latte
 Burro
 scremato
 in polvere
-
-20
-
-20
-
-20
-
-Zucchero
 
 Uova
 
@@ -3996,9 +3987,19 @@ ex
 
 5
 
+35
+
+35
+
 10
 
 10
+
+25
+
+25
+
+Zucchero
 
 15
 
@@ -4010,16 +4011,6 @@ Latte
 Burro
 scremato
 in polvere
-
-35
-
-35
-
-25
-
-25
-
-Zucchero
 
 35
 
