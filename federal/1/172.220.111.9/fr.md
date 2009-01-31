@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20080701-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel affecté à la promotion de la paix,
 au renforcement des droits de l’homme
 et à l’aide humanitaire
 (OPers-PDHH)
-du 2 décembre 2005 (Etat le 1er juillet 2008)
+du 2 décembre 2005 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -404,12 +404,12 @@ Augmentations de salaire
 
 salaire au plus tôt après une année d’engagement à moins qu’elle ne prenne une
 fonction affectée à une classe de salaire supérieure.
-2 Les augmentations de salaire ne doivent pas dépasser l’évolution du salaire en cas
+2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
 
-de prestations correspondant à l’échelon d’évaluation A, selon l’art. 39, al. 2,
-OPers12. L’autorité compétente peut déroger à cette règle si la personne engagée
-assume une fonction affectée à une classe de salaire supérieure et que son salaire soit
-trop bas, compte tenu de la valeur de la fonction.
+correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers12. L’autorité
+compétente peut déroger à cette règle si la personne engagée assume une fonction
+affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
+tenu de la valeur de la fonction.13
 3 Pour les employés de la Confédération visés à l’art. 12, al. 2, une augmentation de
 
 salaire selon l’al. 2 n’est accordée que si l’engagement se prolonge au-delà de la
@@ -417,10 +417,13 @@ nouvelle année. Elle prend effet au 1er janvier. L’accord du département auq
 personne est rattachée est réservé.
 
 12
+13
 
 6
 
 RS 172.220.111.3
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire
@@ -479,9 +482,9 @@ Indemnités versées par des tiers
 
 Si un Etat, une organisation internationale ou des tiers versent des indemnités,
 l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des
-art. 44 et 51 de l’OPers13.
+art. 44 et 51 de l’OPers14.
 
-13
+14
 
 RS 172.220.111.3
 
@@ -495,7 +498,7 @@ Section 3
 
 Prestations sociales
 
-Art. 2114
+Art. 2115
 
 Caisse de pensions
 
@@ -503,7 +506,7 @@ Caisse de pensions
 
 la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de
 prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la
-Caisse de prévoyance de la Confédération15.
+Caisse de prévoyance de la Confédération16.
 2 Si le salaire annuel déterminant d’une personne personne employée par la Confé-
 
 dération change, en raison de son engagement, le montant assuré est nouvellement
@@ -523,7 +526,7 @@ Assurances
 
 1 La personne engagée est assurée contre la maladie, les accidents et l’invalidité
 
-conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire16.
+conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire17.
 2 Le DFAE coordonne, en entente avec le DFF, la conclusion d’éventuelles assuran-
 
 ces complémentaires couvrant les frais médicaux, l’invalidité et le décès qui vont
@@ -548,10 +551,10 @@ Vacances
 
 constances, l’autorité compétente peut exceptionnellement lui accorder une semaine
 supplémentaire à partir de 50 ans révolus.
-14
-
 15
+
 16
+17
 
 8
 
@@ -694,8 +697,8 @@ Frais de voyage
 
 frais sont calculés conformément aux art. 45, 46 et 47, al. 1, de l’ordonnance du DFF
 du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération
-(O-OPers)17.
-17
+(O-OPers)18.
+18
 
 10
 
@@ -759,9 +762,9 @@ Frais de formation des enfants
 1 L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à
 
 un montant maximal de 24 000 francs par année et par enfant à condition que le
-contrat de travail mentionne expressément le regroupement familial et qu’une allocation pour charge d’assistance selon l’art. 51 OPers18 soit versée.
+contrat de travail mentionne expressément le regroupement familial et qu’une allocation pour charge d’assistance selon l’art. 51 OPers19 soit versée.
 
-18
+19
 
 RS 172.220.111.3
 
@@ -773,7 +776,7 @@ Personnel fédéral
 
 2 Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant
 
-l’ordonnance sur le personnel de la Confédération (OPers-DFAE)19 sont applicables
+l’ordonnance sur le personnel de la Confédération (OPers-DFAE)20 sont applicables
 par analogie.
 Art. 34
 
@@ -817,12 +820,13 @@ Responsabilité
 
 La responsabilité découlant d’un dommage et la responsabilité pénale sont régies,
 pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire et par le code pénal militaire20; pour
-tous les autres engagements, elles sont régies par la loi du 14 mars 1958 sur la responsabilité21.
+1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin
+192721; pour tous les autres engagements, elles sont régies par la loi du 14 mars
+1958 sur la responsabilité22.
 
-19
 20
 21
+22
 
 12
 
@@ -877,18 +881,18 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de
-maintien de la paix et de bons offices22 est abrogée.
+maintien de la paix et de bons offices23 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)23
+1. Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)24
 Art. 1, al. 2, let. f
 …
 
-22
 23
+24
 
 [RO 1996 1343, 1999 2449, 2001 121]
 RS 172.220.111.3. La modification mentionnée ci-dessous est insérée dans ladite
@@ -902,7 +906,7 @@ Personnel fédéral
 
 2. Ordonnance du 18 décembre 2002 relative à l’assurance des employés
 de l’administration fédérale dans la Caisse fédérale de pensions PUBLICA
-(OAEP)24
+(OAEP)25
 Art. 1, al. 2, let. d
 …
 Annexe 1, let. a
@@ -934,7 +938,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-24
+25
 
 14
 
