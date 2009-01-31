@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080901-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. September 2008)
+vom 18. Mai 2005 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -1430,7 +1430,8 @@ Ausnahmen gestatten, wenn:
 
 a.
 
-nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden Stoffe oder für die mit ozonschichtabbauenden Stoffen hergestellten Zubereitungen und Gegenstände fehlt; und
+nach dem Stand der Technik ein Ersatz für die ozonschichtabbauenden
+Stoffe oder für die mit ozonschichtabbauenden Stoffen hergestellten Zubereitungen und Gegenstände fehlt; und
 
 b.
 
@@ -2511,9 +2512,9 @@ mit den R-Sätzen R 60 oder R 61 gekennzeichnet werden müssen.
 Bereinigt gemäss Anhang 2 Ziff. II 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02) und Ziff. I 3 der V vom 15. Dez. 2006,
 in Kraft seit 1. Sept. 2008 (AS 2007 111).
 ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 2004/73/EG
-(ABl. L 152 vom 30.4.2004, S. 1, berichtigt in ABl L 216 vom 16.6.2004, S. 3, und ABl.
-L 236 vom 7.7.2004, S. 18). Die Texte der in diesem Anhang erwähnten Rechtsakte der
-EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung
+(ABl. L 152 vom 30.4.2004, S. 1, berichtigt in ABl L 216 vom 16.6.2004, S. 3, und
+ABl. L 236 vom 7.7.2004, S. 18). Die Texte der in diesem Anhang erwähnten Rechtsakte
+der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung
 bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch
 abgerufen werden.
 SR 813.11
@@ -2919,8 +2920,9 @@ Inhaltsstoff.
 
 46
 
-Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111) und Ziff. I der V vom
-13. Febr. 2008 (AS 2008 561).
+Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V vom
+13. Febr. 2008 (AS 2008 561) und Anhang Ziff. 2 der V vom 14. Jan. 2009, in Kraft seit
+1. Febr. 2009 (AS 2009 401).
 
 814.81
 
@@ -3121,6 +3123,13 @@ Chemikalien-Risikoreduktions-Verordnung
 814.81
 
 in einer Konzentration von mehr als 0,01 Prozent beigefügt, so sind sie unter Verwendung der in der Richtlinie verwendeten Nomenklatur anzugeben.
+4bis Bei Textilwaschmitteln müssen der Name des Produktes sowie der Name, die
+Adresse und die Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr
+des Textilwaschmittels aus einem EWR-Mitgliedstaat, können Name, Adresse und
+Telefonnummer des für das Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers gemäss Artikel 11 Absatz 2 Buchstabe b der Verordnung (EG)
+Nr. 648/2004 angegeben werden. Der zweite Satz gilt nicht für die Einfuhr von
+gefährlichen Textilwaschmitteln im Sinne von Artikel 3 der Chemikalienverordnung
+vom 18. Mai 200558 (ChemV), die an die breite Öffentlichkeit abgegeben werden.
 5 Bei Textilwaschmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
 
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben werden.
@@ -3149,7 +3158,7 @@ Datenblatt über Inhaltsstoffe
 
 1 Herstellerinnen, welche Textilwaschmittel in Verkehr bringen, stellen der Anmel-
 
-destelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200558) auf Anfrage ein
+destelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200559) auf Anfrage ein
 Datenblatt über Inhaltsstoffe zur Verfügung.
 2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unver-
 
@@ -3159,18 +3168,11 @@ Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stelle
 
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
-4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
 
 58
+59
 
-a.
-
-Name des Textilwaschmittels;
-
-b.
-
-Name der Herstellerin;
-
+SR 813.11
 SR 813.11
 
 49
@@ -3178,6 +3180,18 @@ SR 813.11
 814.81
 
 Schutz des ökologischen Gleichgewichts
+
+4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
+
+a.
+
+Name des Textilwaschmittels;
+
+b.
+
+Name der Herstellerin oder der im EWR für das Inverkehrbringen gemäss
+Artikel 2 Nummer 10 der Verordnung (EG) Nr. 648/2004 verantwortlichen
+Person;
 
 c.
 
@@ -3190,7 +3204,7 @@ alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil
 d.
 
 Für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
-CAS-Nummer und, falls verfügbar, die INCI59-Bezeichnung sowie die
+CAS-Nummer und, falls verfügbar, die INCI60-Bezeichnung sowie die
 Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch
 anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
@@ -3205,7 +3219,7 @@ Umfang wieder ausgeführt werden.
 2 Ziffer 2 Absatz 1 Buchstaben e–h gelten nicht für Tenside, die Wirkstoffe von
 
 Desinfektionsmitteln sind, welche nach der Biozidprodukteverordnung vom 18. Mai
-200560 zugelassen sind. Für solche Desinfektionsmittel gelten zudem die Ziffern 4
+200561 zugelassen sind. Für solche Desinfektionsmittel gelten zudem die Ziffern 4
 und 5 nicht.
 3 Das Verbot von Ziffer 2 Absatz 1 Buchstabe g gilt nicht für folgende Tenside, die
 
@@ -3227,12 +3241,8 @@ nung (EG) Nr. 648/2004 an.
 
 Absatz 1 Buchstabe g zulassen für Tenside, die nicht in den Anhängen V oder VI
 der Verordnung (EG) Nr. 648/2004 aufgeführt sind, sofern sie in Textilwaschmitteln
-eingesetzt werden, die ausschliesslich ausserhalb des häuslichen Bereichs verwendet
-werden. Es berücksichtigt dabei die in Anhang IV der Verordnung (EG)
-Nr. 648/2004 festgelegten Kriterien.
-
-59
 60
+61
 
 50
 
@@ -3241,9 +3251,13 @@ SR 813.12
 
 Chemikalien-Risikoreduktions-Verordnung
 
-7
-
 814.81
+
+eingesetzt werden, die ausschliesslich ausserhalb des häuslichen Bereichs verwendet
+werden. Es berücksichtigt dabei die in Anhang IV der Verordnung (EG)
+Nr. 648/2004 festgelegten Kriterien.
+
+7
 
 Übergangsbestimmungen
 
@@ -3287,7 +3301,7 @@ Behörde über den Antrag auf Genehmigung einer Ausnahme.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.261
+Anhang 2.262
 (Art. 3)
 
 Reinigungsmittel
@@ -3358,12 +3372,13 @@ die Zwecke dieses Anhangs gilt, soweit darin kein allergener Duftstoff nach Ziff
 Absatz 4 enthalten ist, ein Parfum, ätherisches Öl oder Farbstoff als ein einzelner
 Inhaltsstoff.
 
-61
+62
 
 52
 
-Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111) und Ziff. I der V vom
-13. Febr. 2008 (AS 2008 561).
+Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V vom
+13. Febr. 2008 (AS 2008 561) und Anhang Ziff. 2 der V vom 14. Jan. 2009, in Kraft seit
+1. Febr. 2009 (AS 2009 401).
 
 814.81
 
@@ -3402,8 +3417,8 @@ f.
 
 Tenside, die im Verzeichnis von Anhang VI der Verordnung (EG)
 Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März
-200462 über Detergenzien aufgeführt sind:
-Name (IUPAC63
+200463 über Detergenzien aufgeführt sind:
+Name (IUPAC64
 Nomenklatur)
 
 EINECS- oder
@@ -3421,11 +3436,18 @@ der Verordnung (EG) Nr. 648/2004 an.
 der Verordnung (EG) Nr. 648/2004.
 
 3
-62
+
+Besondere Kennzeichnung
+
+1 Bei
+
+Reinigungsmitteln müssen die folgenden Inhaltsstoffe angegeben werden,
+wenn ihr Massengehalt mehr als 0,2 Prozent beträgt:
 
 63
 
-Besondere Kennzeichnung
+64
+
 ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006
 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für
@@ -3439,10 +3461,6 @@ International Union of Pure and Applied Chemistry.
 
 Schutz des ökologischen Gleichgewichts
 
-1 Bei
-
-Reinigungsmitteln müssen die folgenden Inhaltsstoffe angegeben werden,
-wenn ihr Massengehalt mehr als 0,2 Prozent beträgt:
 a.
 
 Phosphate;
@@ -3534,9 +3552,6 @@ weniger als 5 %
 
 von ihrer Konzentration und ohne Massengehaltsangabe müssen
 immer als solche aufgeführt werden:
-
-54
-
 a.
 
 Enzyme;
@@ -3553,14 +3568,27 @@ d.
 
 Duftstoffe.
 
+4 Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III Teil 1 der
+
+Richtlinie 76/768/EWG des Rates vom 27. Juli 197665 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über kosmetische Mittel aufgeführt sind, als solche
+in einer Konzentration von mehr als 0,01 Prozent beigefügt, so sind sie unter Verwendung der in der Richtlinie verwendeten Nomenklatur anzugeben.
+65
+
+54
+
+ABl. L 262 vom 27.9.1976, S. 169, in der Fassung der Richtlinie 2003/15/EG (ABl. L 66
+vom 11.3.2003, S. 26).
+
 Chemikalien-Risikoreduktions-Verordnung
 
 814.81
 
-4 Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III Teil 1 der
-
-Richtlinie 76/768/EWG des Rates vom 27. Juli 197664 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über kosmetische Mittel aufgeführt sind, als solche
-in einer Konzentration von mehr als 0,01 Prozent beigefügt, so sind sie unter Verwendung der in der Richtlinie verwendeten Nomenklatur anzugeben.
+4bis Bei Reinigungsmitteln müssen Name sowie der Name, die Adresse und die
+Telefonnummer der Herstellerin angegeben werden. Bei Einfuhr des Reinigungsmittels, aus einem EWR-Mitgliedstaat können Name, Adresse und Telefonnummer des
+für das Inverkehrbringen im EWR verantwortlichen Wirtschaftsteilnehmers gemäss
+Artikel 11 Absatz 2 Buchstabe b der Verordnung (EG) Nr. 648/2004 angegeben
+werden. Der zweite Satz gilt nicht für die Einfuhr von gefährlichen Reinigungsmitteln im Sinne von Artikel 3 der Chemikalienverordnung vom 18. Mai 200566
+(ChemV), die an die breite Öffentlichkeit abgegeben werden.
 5 Bei Reinigungsmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
 
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben sein.
@@ -3585,7 +3613,7 @@ Datenblatt über Inhaltsstoffe
 
 1 Herstellerinnen, welche Reinigungsmittel in Verkehr bringen, stellen der Anmel-
 
-destelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200565) auf Anfrage ein
+destelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200567) auf Anfrage ein
 Datenblatt über Inhaltsstoffe zur Verfügung.
 2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unver-
 
@@ -3595,25 +3623,11 @@ Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stelle
 
 gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwecke
 verwenden.
-4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
 
-64
-65
+66
+67
 
-a.
-
-Name des Reinigungsmittels;
-
-b.
-
-Name der Herstellerin;
-
-c.
-
-alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil gemäss folgender Aufteilung:
-
-ABl. L 262 vom 27.9.1976, S. 169, in der Fassung der Richtlinie 2003/15/EG (ABl. L 66
-vom 11.3.2003, S. 26).
+SR 813.11; AS 2009 401
 SR 813.11
 
 55
@@ -3622,19 +3636,30 @@ SR 813.11
 
 Schutz des ökologischen Gleichgewichts
 
-–
-–
-–
-–
+4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
+
+a.
+
+Name des Reinigungsmittels;
+
+b.
+
+Name der Herstellerin oder der im EWR für das Inverkehrbringen gemäss
+Artikel 2 Nummer 10 der Verordnung (EG) Nr. 648/2004 verantwortlichen
+Person;
+
+c.
+
+alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil gemäss folgender Aufteilung:
+– 10 % oder darüber
+– 1 % oder darüber, jedoch weniger als 10 %
+– 0,1 % oder darüber, jedoch weniger als 1 %
+– unter 0,1 %.
+
 d.
 
-10 % oder darüber
-1 % oder darüber, jedoch weniger als 10 %
-0,1 % oder darüber, jedoch weniger als 1 %
-unter 0,1 %.
-
 Für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
-CAS-Nummer und, falls verfügbar, die INCI66-Bezeichnung sowie die
+CAS-Nummer und, falls verfügbar, die INCI68-Bezeichnung sowie die
 Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch
 anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
@@ -3661,12 +3686,27 @@ Zweck nötig ist.
 3 Ziffer 2 Absatz 1 Buchstaben c–f gelten nicht für Tenside, die Wirkstoffe von
 
 Desinfektionsmitteln sind, welche nach der Biozidprodukteverordnung vom 18. Mai
-200567 zugelassen sind oder die Anforderungen der Medizinprodukteverordnung
-vom 17. Oktober 200168 erfüllen. Für solche Desinfektionsmittel gelten zudem die
+200569 zugelassen sind oder die Anforderungen der Medizinprodukteverordnung
+vom 17. Oktober 200170 erfüllen. Für solche Desinfektionsmittel gelten zudem die
 Ziffern 4 und 5 nicht.
 4 Das Verbot von Ziffer 2 Absatz 1 Buchstabe e gilt nicht für folgende Tenside, die
 
 im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
+
+68
+69
+70
+
+56
+
+International Nomenclature of Cosmetic Ingredients
+SR 813.12
+SR 812.213
+
+814.81
+
+Chemikalien-Risikoreduktions-Verordnung
+
 Name (IUPAC
 Nomenklatur)
 
@@ -3685,21 +3725,8 @@ nung (EG) Nr. 648/2004 an.
 Absatz 1 Buchstabe e zulassen für Tenside, die nicht in den Anhängen V oder VI der
 Verordnung (EG) Nr. 648/2004 aufgeführt sind. Es berücksichtigt dabei die in
 Anhang IV der Verordnung (EG) Nr. 648/2004 festgelegten Kriterien.
-66
-67
-68
-
-56
-
-International Nomenclature of Cosmetic Ingredients
-SR 813.12
-SR 812.213
-
-Chemikalien-Risikoreduktions-Verordnung
 
 7
-
-814.81
 
 Übergangsbestimmungen
 
@@ -3807,9 +3834,9 @@ Ausnahmen
 1 Das Verbot nach Ziffer 2 Buchstabe a gilt nicht für Lösungsmittel, die in der Luft
 
 stabile Stoffe enthalten und in Anlagen zur Oberflächenbehandlung nach Anhang 2
-Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 198569 verwendet werden.
+Ziffer 87 der Luftreinhalte-Verordnung vom 16. Dezember 198571 verwendet werden.
 
-69
+71
 
 58
 
@@ -3936,7 +3963,7 @@ Begriffe
 
 1 Holzschutzmittel sind Biozidprodukte der Produktart 8 nach Anhang 10 der Bio-
 
-zidprodukteverordnung vom 18. Mai 200570 (VBP).
+zidprodukteverordnung vom 18. Mai 200572 (VBP).
 2 Als Teeröle gelten insbesondere:
 
 a.
@@ -3998,7 +4025,7 @@ Holzschutzmitteln behandelt worden ist.
 gen für das Inverkehrbringen nach der VBP nicht erfüllen, darf nicht zu beruflichen
 oder gewerblichen Zwecken eingeführt werden.
 
-70
+72
 
 SR 813.12
 
@@ -4050,7 +4077,7 @@ Bundesämter für die Vollzugsbehörden Empfehlungen.
 4 Das Verbot nach Ziffer 1.2 Absatz 3 gilt nicht für die Einfuhr von Holz, wenn es
 
 im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt wird.
-5 Die Anmeldestelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200571) kann
+5 Die Anmeldestelle (Art. 89 der Chemikalienverordnung vom 18. Mai 200573) kann
 Ausnahmen vom Verbot nach Ziffer 1.2 Absatz 3 gestatten. Sie trifft ihren Entscheid
 im Einvernehmen mit den nach Artikel 50 VBP fachlich zuständigen Beurteilungsstellen.
 
@@ -4060,7 +4087,7 @@ Verwendung in Grundwasserschutzzonen
 
 1 In den Zonen S1 und S2 von Grundwasserschutzzonen ist verboten:
 
-71
+73
 
 62
 
@@ -4252,7 +4279,7 @@ entlang von oberirdischen Gewässern;
 
 f.
 
-in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199872; GSchV);
+in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199874; GSchV);
 
 g.
 
@@ -4281,14 +4308,14 @@ auf Böschungen und Grünstreifen entlang von Strassen und Gleisanlagen.
 3 Für die Verwendung von Pflanzenschutzmitteln in der Zone S2 von Grundwasser-
 
 schutzzonen (Art. 29 Abs. 2 GSchV) gilt die Pflanzenschutzmittelverordnung vom
-18. Mai 200573.
+18. Mai 200575.
 4 Für die Verwendung von Pflanzenschutzmitteln in den Zuströmbereichen Zu und
 Zo (Art. 29 Abs. 1 Bst. c und d GSchV) legen die Kantone, unter Berücksichtigung
 der Ausnahmen nach Ziffer 1.2 Absätze 2, 4 und 5, über die Absätze 1 und 2
 hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erforderlich ist. Insbesondere schränken sie die Verwendung eines Pflanzenschutzmittels
 
-72
-73
+74
+75
 
 SR 814.201
 SR 916.161
@@ -4376,7 +4403,7 @@ vorgesehenen Sammelstelle übergeben.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.674
+Anhang 2.676
 (Art. 3)
 
 Dünger
@@ -4386,7 +4413,7 @@ Begriffe
 
 1 In diesem Anhang gelten die Begriffe der Dünger-Verordnung vom 10. Januar
 
-200175 (DüV).
+200177 (DüV).
 2 Futterflächen sind Wiesen und Weiden sowie bewachsene Ackerflächen, deren
 
 Ertrag ganz oder teilweise zu Futterzwecken verwendet wird. Davon ausgenommen
@@ -4439,8 +4466,8 @@ Zink (Zn)
 *
 **
 
-74
-75
+76
+77
 
 68
 
@@ -4765,7 +4792,7 @@ entlang von oberirdischen Gewässern;
 
 e.
 
-in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199876; GSchV); ausgenommen ist das Liegenlassen von Mähgut.
+in der Zone S1 von Grundwasserschutzzonen (Art. 29 Abs. 2 der Gewässerschutzverordnung vom 28. Okt. 199878; GSchV); ausgenommen ist das Liegenlassen von Mähgut.
 
 2 Flüssige Hof- und Recyclingdünger dürfen in der Zone S2 von Grundwasser-
 
@@ -4798,7 +4825,7 @@ Mikroorganismen in die Grundwasserfassung oder -anreicherungsanlage gelangen.
 Ziffer 3.3.1 Absätze 1–4 kann die Anwendung von Düngern im Wald und in einem
 Streifen von drei Metern Breite entlang der Bestockung ausserhalb von Grundwasserschutzzonen bewilligt werden (Art. 4–6) für:
 
-76
+78
 
 a.
 
@@ -5066,7 +5093,7 @@ gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahre
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.877
+Anhang 2.879
 (Art. 3)
 
 Anstrichfarben und Lacke
@@ -5121,7 +5148,7 @@ Gegenständen, die mit Anstrichfarben oder Lacken nach Buchstabe a behandelt sin
 
 a.
 
-77
+79
 
 die Einfuhr von Anstrichfarben und Lacken zur Behandlung von Gegenständen, die in vollem Umfang ausgeführt werden;
 
@@ -5165,7 +5192,7 @@ durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.978
+Anhang 2.980
 (Art. 3)
 
 Kunststoffe und Additive
@@ -5182,7 +5209,7 @@ Verbote
 
 1 Verboten ist:
 
-78
+80
 
 a.
 
@@ -5233,7 +5260,7 @@ Schutz des ökologischen Gleichgewichts
 Absatz 1 Buchstaben d und e richten sich nach der Richtlinie 76/769/EWG des Rates
 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedsstaaten
 betreffend Beschränkungen des Inverkehrbringens und der Verwendung gewisser
-gefährlicher Stoffe und Zubereitungen79.
+gefährlicher Stoffe und Zubereitungen81.
 2 Für Druckgaspackungen zur Herstellung von Schaumstoffen gilt Anhang 2.12.
 
 3
@@ -5289,7 +5316,7 @@ Besondere Kennzeichnung
 1 Herstellerinnen von Schaumstoffen müssen die Abnehmerinnen in einer Aufschrift
 
 oder in anderer gleichwertiger schriftlicher Form über die im Schaumstoff enthaltenen Schäumungsmittel informieren.
-79
+81
 
 82
 
@@ -5364,7 +5391,7 @@ hergestellt worden sind.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1080
+Anhang 2.1082
 (Art. 3)
 
 Kältemittel
@@ -5409,7 +5436,7 @@ Geräten und Anlagen, die mit ozonschichtabbauenden Kältemitteln betrieben werd
 Zwecken folgender Geräte und Anlagen, die mit in der Luft stabilen Kältemitteln
 betrieben werden:
 
-80
+82
 
 84
 
@@ -5429,8 +5456,8 @@ d.
 
 Klimaanlagen, die in Motorfahrzeugen verwendet werden.
 
-Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
-(AS 2007 111).
+Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111) und Anhang
+Ziff. 2 der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 401).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -5719,8 +5746,8 @@ zum Entfeuchten und Klimageräte, die vor dem 1. Januar 2005 hergestellt worden
 sind.
 5 Für industriell gefertigte Wärmepumpen mit einem dauerhaft geschlossenen Kälte-
 
-kreislauf bei Wohnbauten tritt die Bewilligungspflicht nach Ziffer 3.3 am 1. Januar
-2009 in Kraft.
+kreislauf bei Wohnbauten tritt die Bewilligungspflicht nach Ziffer 3.3 Absatz 1 am
+1. Januar 2013 in Kraft.
 88
 
 814.81
@@ -5920,7 +5947,7 @@ bekannt geben.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1281
+Anhang 2.1283
 (Art. 3)
 
 Druckgaspackungen
@@ -5939,7 +5966,7 @@ mehreren Kammern bestehen.
 2 Als brennbare Stoffe gelten hochentzündliche, leichtentzündliche und entzündliche
 
 Stoffe im Sinne von Artikel 4 Buchstaben c–e der Chemikalienverordnung vom
-18. Mai 200582 (ChemV).
+18. Mai 200584 (ChemV).
 3 Als Unterhaltungs- oder Dekorationszwecke gelten insbesondere die Erzeugung
 
 von:
@@ -5984,8 +6011,8 @@ stabile Stoffe (Anhang 1.5) enthalten, sind verboten.
 sind die Herstellung, das Inverkehrbringen, die Einfuhr zu privaten
 Zwecken und die Verwendung von Druckgaspackungen, wenn sie:
 
-81
-82
+83
+84
 
 92
 
@@ -6051,7 +6078,7 @@ nur in der Luft stabile Stoffe mit einer möglichst kurzen mittleren Aufenthalts
 
 3 Das Verbot nach Ziffer 2 Absatz 3 gilt nicht für Druckgaspackungen, die in Arti-
 
-kel 9a der Richtlinie 75/324/EWG des Rates vom 20. Mai 197583 zur Angleichung
+kel 9a der Richtlinie 75/324/EWG des Rates vom 20. Mai 197585 zur Angleichung
 der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen genannt sind und
 die den dort aufgeführten Anforderungen entsprechen.
 4 Das BAFU kann im Einvernehmen mit dem BAG einer Herstellerin auf begründe-
@@ -6060,7 +6087,7 @@ tes Gesuch eine befristete Ausnahme von den Verboten nach Ziffer 2 Absatz 1 für
 Druckgaspackungen mit in der Luft stabilen Stoffen zu anderen als den in den
 Absätzen 1 und 2 genannten Verwendungszwecken gestatten, wenn:
 
-83
+85
 
 ABl. L 147 vom 9.6.1975, S. 40, zuletzt geändert durch die Richtlinie 94/1/EG
 (ABl. L 23 vom 28.1.1994, S. 28). Die Texte der in diesem Anhang erwähnten Rechtsakte
@@ -6170,9 +6197,9 @@ dauerhaft sein.
 Beigabe zu Brennstoffen
 
 Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen
-nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 198584.
+nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 198586.
 
-84
+86
 
 SR 814.318.142.1
 
@@ -6228,7 +6255,7 @@ schadstoffhaltigen Transformatoren.
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.1585
+Anhang 2.1587
 (Art. 3)
 
 Batterien und Akkumulatoren
@@ -6286,7 +6313,7 @@ Cadmium
 rin in Verkehr gebracht werden, wenn er einen Massengehalt von mehr als 2 Prozent
 Quecksilber aufweist.
 
-85
+87
 
 Bereinigt durch Anhang 3 Ziff. II 8 der V vom 22. Juni 2005 über den Verkehr mit
 Abfällen (SR 814.610) und Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
@@ -6306,9 +6333,9 @@ Nickel-Cadmium-Akkumulatoren für Elektrofahrzeuge
 
 ist das Inverkehrbringen von Nickel-Cadmium-Akkumulatoren für
 Elektrofahrzeuge nach der Richtlinie 2000/53/EG des Europäischen Parlaments und
-des Rates vom 18. September 200086 über Altfahrzeuge, die unter die Klassen M1
+des Rates vom 18. September 200088 über Altfahrzeuge, die unter die Klassen M1
 oder N1 von Anhang II Abschnitt A der Richtlinie 70/156/EWG des Rates vom
-6. Februar 197087 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+6. Februar 197089 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Betriebserlaubnis für Kraftfahrzeuge und Kraftfahrzeuganhänger fallen.
 2 Verboten
 
@@ -6335,10 +6362,10 @@ im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgefü
 
 Batterien oder Akkumulatoren, wenn:
 
-86
-
-87
 88
+
+89
+90
 
 98
 
@@ -6350,7 +6377,7 @@ b.
 
 der Schutz der Anwenderin oder ein überwiegendes Interesse an der Funktionstüchtigkeit des Gegenstandes fest eingebaute Batterien oder Akkumulatoren erfordert und diese möglichst wenig Quecksilber, Cadmium oder Blei
 enthalten. Es gelten die Bestimmungen von Anhang II der Richtlinie
-91/157/EWG des Rates vom 18. März 199188 über gefährliche Stoffe enthaltende Batterien und Akkumulatoren.
+91/157/EWG des Rates vom 18. März 199190 über gefährliche Stoffe enthaltende Batterien und Akkumulatoren.
 
 ABl. L 269 vom 21.10.2000, S. 34, zuletzt geändert durch die Entscheidung 2005/673/EG
 des Rates vom 20. September 2005 (ABl. L 254 vom 30.9.2005, S. 69). Die Texte
@@ -6373,13 +6400,13 @@ Besondere Kennzeichnung und Gebrauchsanweisung
 
 1 Auf Batterien und Akkumulatoren muss der Name der Herstellerin oder die regist-
 
-rierte Marke nach dem Markenschutzgesetz vom 28. August 199289 oder dem Madrider Abkommen über die internationale Registrierung von Marken, revidiert in
-Stockholm am 14. Juli 196790, angebracht sein.
+rierte Marke nach dem Markenschutzgesetz vom 28. August 199291 oder dem Madrider Abkommen über die internationale Registrierung von Marken, revidiert in
+Stockholm am 14. Juli 196792, angebracht sein.
 2 Auf Batterien und Akkumulatoren, die Massengehalte von mehr als 0,025 Prozent
 
 Cadmium oder 0,4 Prozent Blei oder pro Zelle mehr als 25 Milligramm Quecksilber
 enthalten, müssen zusätzlich Angaben über den Schwermetallgehalt und den Entsorgungsweg dauerhaft angebracht sein. Für diese Angaben gelten die Bestimmungen
-der Richtlinie 93/86/EWG der Kommission vom 4. Oktober 199391 zur Anpassung
+der Richtlinie 93/86/EWG der Kommission vom 4. Oktober 199393 zur Anpassung
 der Richtlinie 91/157/EWG des Rates vom 18. März 1991 über gefährliche Stoffe
 enthaltende Batterien und Akkumulatoren an den technischen Fortschritt.
 3 Die
@@ -6423,9 +6450,9 @@ Gebühr belastet sind.
 2 In der Werbung für Batterien und Akkumulatoren muss die Verbraucherin auf die
 
 Pflicht zur Rückgabe gebrauchter Batterien und Akkumulatoren hingewiesen werden.
-89
-90
 91
+92
+93
 
 SR 232.11
 SR 0.232.112.3
@@ -6732,9 +6759,9 @@ Akkumulatoren (Ziff. 7.1 Abs. 1) melden. Die Meldungen müssen nach den Vorgaben
 Ziffer 7.3 Absatz 1 gemeldet worden sind.
 3 Entsorgungsunternehmen, die auf Grund einer Bewilligung nach Artikel 8 Absatz
 
-1 der Verordnung vom 22. Juni 200592 über den Verkehr mit Abfällen zur Entgegennahme von Batterien und Akkumulatoren berechtigt sind, müssen jährlich bis
+1 der Verordnung vom 22. Juni 200594 über den Verkehr mit Abfällen zur Entgegennahme von Batterien und Akkumulatoren berechtigt sind, müssen jährlich bis
 zum 30. April melden:
-92
+94
 
 104
 
@@ -6790,7 +6817,7 @@ befreit.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 2.1693
+Anhang 2.1695
 (Art. 3)
 
 Besondere Bestimmungen zu Metallen
@@ -6826,7 +6853,7 @@ Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 2 Die Aufschrift nach Absatz 1 darf nicht verwendet werden, wenn zementhaltige
 
 Zubereitungen aufgrund anderer Bestandteile als sensibilisierend im Sinne von
-Artikel 5 Buchstabe f der Chemikalienverordnung vom 18. Mai 200594 (ChemV)
+Artikel 5 Buchstabe f der Chemikalienverordnung vom 18. Mai 200596 (ChemV)
 eingestuft und gemäss Anhang 1 Ziffer 2.1 ChemV mit dem R-Satz R 43 zu kennzeichnen sind.
 3 Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten,
 
@@ -6841,8 +6868,8 @@ unter welchen Bedingungen und wie lange sie gelagert werden können, ohne
 dass der Gehalt an löslichem Chrom(VI) 0,0002 Prozent der Trockenmasse
 des Zements überschreitet.
 
-93
-94
+95
+96
 
 106
 
@@ -7007,7 +7034,7 @@ Absatz 1 Buchstabe b.
 
 nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
-vom 20. Dezember 199495 über Verpackungen und Verpackungsabfälle gestützten
+vom 20. Dezember 199497 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
 5
@@ -7017,9 +7044,9 @@ Schwermetalle in Fahrzeugen
 Begriffe
 
 Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie
-2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 200096
+2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 200098
 über Altfahrzeuge, die unter die Klassen M1 oder N1 von Anhang II Abschnitt A der
-Richtlinie 70/156/EWG des Rates vom 6. Februar 197097 zur Angleichung der
+Richtlinie 70/156/EWG des Rates vom 6. Februar 197099 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für Kraftfahrzeuge
 und Kraftfahrzeuganhänger fallen.
 
@@ -7039,10 +7066,10 @@ oder Bauteile nach Absatz 1 enthalten.
 
 von Anhang 2.15.
 
-95
-
-96
 97
+
+98
+99
 
 ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten
 Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern,
@@ -7103,22 +7130,21 @@ Begriffe
 Als Elektro- und Elektronikgeräte gelten:
 a.
 
-Geräte nach Artikel 3 Buchstabe a der Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 200398 zur Beschränkung
-der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, die unter die in Anhang IA der Richtlinie 2002/96/EG des Europäischen Parlaments und des Rates vom 27. Januar 200399 über Elektround Elektronik-Altgeräte (Richtlinie 2002/96/EG) aufgeführten Kategorien
+Geräte nach Artikel 3 Buchstabe a der Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003100 zur Beschränkung
+der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, die unter die in Anhang IA der Richtlinie 2002/96/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003101 über Elektround Elektronik-Altgeräte (Richtlinie 2002/96/EG) aufgeführten Kategorien
 fallen;
 
 b.
 
 elektrische Glühlampen und Leuchten für Haushalte.
 
-98
-99
-
-110
+100
 
 ABl. L 37 vom 13.2.2003, S. 19, zuletzt geändert durch die Entscheidung 2006/310/EG
 der Kommission vom 21. April 2006 (ABl. L 115 vom 28.4.2006, S. 38).
-ABl. L 37 vom 13.2.2003, S. 24.
+101 ABl. L 37 vom 13.2.2003, S. 24.
+
+110
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -7217,7 +7243,7 @@ sowie deren Ersatzteile, die in der Schweiz oder einem Mitgliedsstaat der Europ�
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.17100
+Anhang 2.17102
 (Art. 3)
 
 Holzwerkstoffe
@@ -7278,7 +7304,7 @@ sie im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausg
 
 nahmen von den Verboten nach Ziffer 2 zulassen, wenn:
 
-100
+102
 
 a.
 
