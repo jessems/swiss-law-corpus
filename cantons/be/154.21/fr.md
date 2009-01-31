@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/124538/fr"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/124582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -565,8 +565,8 @@ d'éducation – psychologues scolaires (RSB 431.51):
 11. Ordonnance du 17 août 1988 concernant les examens ordinaires de maturité dans les gymnases
 du canton de Berne (RSB 433.351):
 12. Ordonnance du 15 août 1990 concernant les examens de diplôme dans les écoles cantonales du
-degré diplôme (RSB 433.520) [Abrogée par O du 5. 4. 2005 sur les écoles cantonales de maturité
-spécialisée (OEMSp); RSB 433.515]:
+degré diplôme (RSB 433.520) [Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes
+(OEM); RSB 433.121]:
 13. Ordonnance du 14 décembre 1983 sur l'apprentissage (RSB 435.211):
 14. Ordonnance du 17 août 1988 concernant les examens extraordinaires de maturité dans le canton
 de Berne (RSB 436.722):
