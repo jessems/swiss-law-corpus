@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Ordinanza del 10 giugno 2004 sulla gestione dei posti di lavoro e del personale nell'ambito di programmi di sgravio e di riorganizzazioni"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulla gestione dei posti di lavoro e del personale nell’ambito
 di programmi di sgravio e di riorganizzazioni
-del 10 giugno 2004 (Stato 1° gennaio 2008)
+del 10 giugno 2004 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 5–8, 31 capoversi 3–5 e 37 della legge del 24 marzo
@@ -59,7 +59,7 @@ RS 172.220.111.6
 4
 Nuovo testo giusta il n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595).
 5
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
 
 1
@@ -126,7 +126,7 @@ dell’articolo 12 capoverso 6 lettera e LPers.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
 
 Gestione dei posti di lavoro e del personale
@@ -150,11 +150,8 @@ la durata del tragitto giornaliero porta a porta per recarsi sul nuovo posto di
 lavoro per mezzo dei trasporti pubblici non eccede al giorno due ore
 nell’andata e due ore nel ritorno;
 
-c.
-
-dopo un periodo di introduzione sufficiente, può essere effettuato in modo
-da soddisfare alle esigenze della valutazione A. Sono prese in considerazione la formazione, la lingua e l’età dell’impiegato.
-
+c.7 dopo un periodo di introduzione sufficiente, può essere effettuato in modo
+da soddisfare le esigenze del livello di valutazione 3; sono prese in considerazione la formazione, la lingua e l’età dell’impiegato.
 2 I posti esterni all’Amministrazione federale sono ritenuti ragionevolmente esigibili
 
 se le condizioni generali d’impiego e le condizioni del cambiamento di posto sono
@@ -165,7 +162,7 @@ Centro di collocamento
 
 1 Ogni dipartimento e la Cancelleria federale possono, in caso di necessità, istituire
 
-un centro di collocamento.7
+un centro di collocamento.8
 2 Il Centro di collocamento:
 
 a.
@@ -178,14 +175,14 @@ b.
 consiglia, svolge un ruolo di intermediario e coordina le attività nell’ambito
 della ricerca dell’impiego;
 
-c.8 provvede, d’intesa con i servizi del personale competenti, affinché gli
+c.9 provvede, d’intesa con i servizi del personale competenti, affinché gli
 impiegati interessati possano beneficiare di misure mirate di sviluppo e di
 riqualificazione;
 d.
 
 coordina e dirige le misure adottate dal datore di lavoro.
 
-3 ...9
+3 …10
 
 Art. 7
 
@@ -194,27 +191,30 @@ Pensionamenti anticipati secondo il piano sociale
 1 I pensionamenti anticipati secondo il piano sociale sono concessi d’intesa con
 
 l’UFPER.
-2 L’UFPER domanda i mezzi finanziari necessari per siffatti pensionamenti median-
-
-te il secondo supplemento al budget.
-3 I capoversi 1 e 2 non si applicano al DDPS.
 
 7
 8
 9
+10
 
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I 2 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
-Abrogato dal n. I dell'O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
 
 3
 
 172.220.111.5
-Art. 8
 
 Personale federale
+
+2 L’UFPER domanda i mezzi finanziari necessari per siffatti pensionamenti mediante il secondo supplemento al budget.
+3 I capoversi 1 e 2 non si applicano al DDPS.
+
+Art. 8
 
 Monitoraggio e rapporti
 
@@ -233,7 +233,7 @@ Finanziamento
 
 1 I dipartimenti e la Cancelleria federale finanziano le rispettive misure secondo la
 
-presente ordinanza.10
+presente ordinanza.11
 2 Le unità amministrative riservano i mezzi necessari per le riqualificazioni e per i
 
 perfezionamenti mirati mediante il credito di formazione. L’UFPER e la CRU
@@ -244,8 +244,8 @@ Disposizioni di esecuzione
 
 Dopo aver consultato gli altri dipartimenti e la Cancelleria federale, il DFF può
 emanare le disposizioni di esecuzione necessarie.
-Art. 10a11
-Art. 1112
+Art. 10a12
+Art. 1113
 
 Entrata in vigore e durata di validità
 
@@ -256,15 +256,15 @@ presente ordinanza entra in vigore il 1° luglio 2004 con effetto sino al
 
 2 La durata di validità è prorogata sino al 31 dicembre 2010.
 
-10
 11
 12
+13
 
 4
 
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
-Introdotto dal n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595). Abrogato dal n. I dell'O
+Introdotto dal n. 2 dell’all. all’O del 7 set. 2005 (RU 2005 4595). Abrogato dal n. I dell’O
 del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6635).
-Nuovo testo giusta il n. I dell'O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6635).
