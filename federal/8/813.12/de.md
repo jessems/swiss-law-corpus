@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20081101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20081101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. November 2008)
+vom 18. Mai 2005 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -56,7 +56,8 @@ in Verkehr gebracht werden sollen;
 
 b.
 
-die Durchfuhr von Biozidprodukten unter zollamtlicher Überwachung, sofern keine Be- oder Verarbeitung erfolgt;
+die Durchfuhr von Biozidprodukten unter zollamtlicher Überwachung,
+sofern keine Be- oder Verarbeitung erfolgt;
 
 AS 2005 2821
 1
@@ -91,7 +92,8 @@ Verordnung:
 a.
 
 Biozidprodukte: Wirkstoffe oder einen oder mehrere Wirkstoffe enthaltende
-Zubereitungen – in der Form, in der sie zur Verwenderin gelangen –, die dazu bestimmt sind, auf chemischem oder biologischem Weg Schadorganismen abzuschrecken, unschädlich zu machen, zu zerstören oder in anderer
+Zubereitungen – in der Form, in der sie zur Verwenderin gelangen –, die
+dazu bestimmt sind, auf chemischem oder biologischem Weg Schadorganismen abzuschrecken, unschädlich zu machen, zu zerstören oder in anderer
 Weise zu bekämpfen oder Schädigungen durch Schadorganismen zu verhindern; Gegenstände, die solche Wirkstoffe enthalten oder freisetzen und die
 dazu bestimmt sind, auf Schadorganismen ausserhalb dieser Gegenstände
 einzuwirken, gelten als Biozidprodukte;
@@ -104,7 +106,8 @@ Herstellerin: jede natürliche oder juristische Person, die Stoffe oder Zubereit
 
 a.
 
-Zulassungsarten: die verschiedenen Arten der Zulassung (Art. 7 Bst. a) sowie die Registrierung (Art. 7 Bst. b) und die Anerkennung (Art. 7 Bst. c);
+Zulassungsarten: die verschiedenen Arten der Zulassung (Art. 7 Bst. a)
+sowie die Registrierung (Art. 7 Bst. b) und die Anerkennung (Art. 7 Bst. c);
 
 b.7 bedenklicher Stoff: ein gefährlicher Stoff, der kein Wirkstoff ist und der im
 Biozidprodukt in einer solchen Konzentration vorhanden ist, dass das Biozidprodukt nach den Artikeln 3–6 ChemV8 als gefährlich einzustufen ist;
@@ -121,7 +124,9 @@ c.
 Rahmenformulierung: Spezifikationen für eine Gruppe von Biozidprodukten:
 1. die für den gleichen Verwendungszweck und die gleiche Verwenderkategorie vorgesehen sind,
 2. die dieselben Wirkstoffe derselben Spezifikation enthalten, und
-3. deren Zusammensetzungen nur solche Abweichungen von einem bereits zugelassenen Biozidprodukt aufweisen, die sich weder auf die Höhe des mit ihnen verbundenen Risikos auswirken noch deren Wirksamkeit beeinträchtigen;
+3. deren Zusammensetzungen nur solche Abweichungen von einem
+bereits zugelassenen Biozidprodukt aufweisen, die sich weder auf die
+Höhe des mit ihnen verbundenen Risikos auswirken noch deren Wirksamkeit beeinträchtigen;
 
 d.
 
@@ -141,14 +146,14 @@ Biozidprodukteverordnung
 
 e.
 
-Mikroorganismen: mikrobiologische Einheiten, insbesondere Bakterien, Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Prionen und biologisch aktives genetisches Material;
+Mikroorganismen: mikrobiologische Einheiten, insbesondere Bakterien,
+Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Prionen und biologisch aktives genetisches Material;
 
 f.
 
-Zugangsbescheinigung: ein Dokument, das von der zur Nutzung von geschützten Daten berechtigten Person unterzeichnet ist und in dem festgestellt
-wird, dass diese Daten von der Anmeldestelle zum Zweck der Gewährung
-einer Zulassung oder Registrierung eines Biozidprodukts verwendet werden
-dürfen.
+Zugangsbescheinigung: ein Dokument, das von der zur Nutzung von
+geschützten Daten berechtigten Person unterzeichnet ist und in dem festgestellt wird, dass diese Daten von der Anmeldestelle zum Zweck der
+Gewährung einer Zulassung oder Registrierung eines Biozidprodukts verwendet werden dürfen.
 
 3 Im Übrigen werden in dieser Verordnung Begriffe, die in den Gesetzen, die die
 
@@ -166,9 +171,12 @@ Pflicht zur Zulassung, Registrierung oder Anerkennung
 dürfen nur in Verkehr gebracht werden, wenn sie zugelassen,
 registriert oder anerkannt sind.
 
-2 Biozidprodukte, die zu Forschungs- und Entwicklungszwecken in Verkehr ge-
+2 Biozidprodukte,
 
-bracht werden, sind von der Pflicht nach Absatz 1 ausgenommen. Sind diese Biozidprodukte gentechnisch veränderte oder pathogene Mikroorganismen oder enthalten sie solche, so bleiben die Vorschriften der Einschliessungsverordnung vom
+die zu Forschungs- und Entwicklungszwecken in Verkehr
+gebracht werden, sind von der Pflicht nach Absatz 1 ausgenommen. Sind diese
+Biozidprodukte gentechnisch veränderte oder pathogene Mikroorganismen oder
+enthalten sie solche, so bleiben die Vorschriften der Einschliessungsverordnung vom
 25. August 19999 (ESV) und der Freisetzungsverordnung vom 10. September
 200810 (FrSV) vorbehalten.11
 Art. 4
@@ -249,7 +257,8 @@ Art. 6
 
 Grundstoffe zur Verwendung als Biozide
 
-Grundstoffe, die in der Liste IB nach Anhang 3 aufgeführt sind, dürfen ohne Zulassung, Registrierung oder Anerkennung als biozid wirkende Stoffe in Verkehr gebracht, aber nicht als Biozidprodukte angepriesen werden.
+Grundstoffe, die in der Liste IB nach Anhang 3 aufgeführt sind, dürfen ohne Zulassung, Registrierung oder Anerkennung als biozid wirkende Stoffe in Verkehr
+gebracht, aber nicht als Biozidprodukte angepriesen werden.
 Art. 7
 
 Zulassungsarten
@@ -287,7 +296,8 @@ Biozidprodukteverordnung
 für Biozidprodukte, die mindestens einen Wirkstoff enthalten, der in
 der Liste der notifizierten Wirkstoffe aufgeführt ist und über dessen
 Aufnahme in die Liste I oder IA noch nicht entschieden ist, deren andere Wirkstoffe in einer dieser Listen aufgeführt sind und die überdies
-beim Inkrafttreten dieser Verordnung bereits in Verkehr sind: eine Zulassung ZB (Bestätigung) auf Grund eines erleichterten Verfahrens,
+beim Inkrafttreten dieser Verordnung bereits in Verkehr sind: eine
+Zulassung ZB (Bestätigung) auf Grund eines erleichterten Verfahrens,
 für Biozidprodukte zur Bewältigung von Ausnahmesituationen: eine
 Zulassung ZA;
 
@@ -383,7 +393,8 @@ d.14 Liste der notifizierten Wirkstoffe zur Verwendung in Biozidprodukten nach
 der Verordnung (EG) Nr. 2032/2003 der Kommission vom 4. November
 200315 über die zweite Phase des Zehn-Jahres-Arbeitsprogramms gemäss
 Artikel 16 Absatz 2 der Richtlinie 98/8/EG des Europäischen Parlaments
-und des Rates über das Inverkehrbringen von Biozidprodukten und zur Änderung der Verordnung (EG) Nr. 1896/2000.
+und des Rates über das Inverkehrbringen von Biozidprodukten und zur
+Änderung der Verordnung (EG) Nr. 1896/2000.
 2 Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundes-
 
 amt für Umwelt (BAFU) an:
@@ -415,7 +426,8 @@ Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 ABl. L 307 vom 24.11.2003, S. 1, zuletzt geändert durch die Verordnung (EG)
 NR. 1849/2006 der Kommission vom 14. Dez. 2006 zur Änderung der Verordnung (EG)
 Nr. 2032/2003 über die zweite Phase des Zehn-Jahres-Arbeitsprogramms gemäss Art. 16
-Abs. 2 der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates über das Inverkehrbringen von Biozid-Produkten (ABl. L 355 vom 15.12.2006, S. 63).
+Abs. 2 der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates über das
+Inverkehrbringen von Biozid-Produkten (ABl. L 355 vom 15.12.2006, S. 63).
 Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 851).
 
@@ -423,9 +435,11 @@ Biozidprodukteverordnung
 
 813.12
 
-3 Die Anmeldestelle veröffentlicht die dem Verweis entsprechende Liste nach Ab-
+3 Die
 
-satz 1 Buchstabe d in geeigneter Weise17.18
+Anmeldestelle veröffentlicht die dem Verweis entsprechende Liste nach
+Absatz 1 Buchstabe d in geeigneter Weise17.18
+
 Art. 1019
 
 Inverkehrbringen von Wirkstoffen
@@ -488,26 +502,32 @@ Chemikalien
 
 1.
 2.
+
 3.
 
 das Biozidprodukt hinreichend wirksam ist,
 es keine unannehmbaren Wirkungen auf Zielorganismen hat, indem es
-beispielsweise eine unannehmbare Resistenz oder Kreuzresistenz bewirkt oder Wirbeltiere unnötigen Leiden oder Schmerzen aussetzt, und
+beispielsweise eine unannehmbare Resistenz oder Kreuzresistenz
+bewirkt oder Wirbeltiere unnötigen Leiden oder Schmerzen aussetzt,
+und
 von ihm und seinen Rückständen keine unannehmbaren Wirkungen auf
 Mensch, Tier und Umwelt zu erwarten sind;
 
 b.
 
-die Wirkstoffe, die toxikologisch oder ökotoxikologisch relevanten Bestandteile und die Rückstände durch geeignete Analysemethoden zuverlässig bestimmt werden können; und
+die Wirkstoffe, die toxikologisch oder ökotoxikologisch relevanten Bestandteile und die Rückstände durch geeignete Analysemethoden zuverlässig
+bestimmt werden können; und
 
 c.
 
 die physikalisch-chemischen Eigenschaften seine Verwendung, seinen
 Transport und seine Lagerung zu annehmbaren Bedingungen gestatten.
 
-2 Für die Registrierung ist überdies erforderlich, dass das Biozidprodukt keine be-
+2 Für
 
-denklichen Stoffe enthält.
+die Registrierung ist überdies erforderlich, dass das Biozidprodukt keine
+bedenklichen Stoffe enthält.
+
 3 Zudem gilt:
 
 a.
@@ -523,7 +543,8 @@ die Anforderungen erfüllen, die für sie in der Liste IA formuliert sind;
 c.
 
 für Biozidprodukte mit Wirkstoffen, die weder in der Liste I noch der Liste
-IA noch der Liste der notifizierten Wirkstoffe aufgeführt sind: diese Wirkstoffe müssen die Anforderungen nach Artikel 10 der Richtlinie 98/8/EG erfüllen.
+IA noch der Liste der notifizierten Wirkstoffe aufgeführt sind: diese Wirkstoffe müssen die Anforderungen nach Artikel 10 der Richtlinie 98/8/EG
+erfüllen.
 
 4 Ein Biozidprodukt, das aus gentechnisch veränderten Organismen besteht oder
 
@@ -894,9 +915,10 @@ i.
 
 welche Informationen vertraulich behandelt werden.
 
-3 Die Anmeldestelle kann die Verfügung mit Auflagen verknüpfen. Sie kann na-
+3 Die
 
-mentlich:
+Anmeldestelle kann die Verfügung mit Auflagen verknüpfen. Sie kann
+namentlich:
 a.
 
 eine Beobachtung der Produkte vorschreiben;
@@ -984,7 +1006,8 @@ ihr neue Informationen nach Artikel 21 vorliegen;
 
 b.
 
-es Anzeichen dafür gibt, dass die Voraussetzungen für die Zulassung, Registrierung oder Anerkennung nicht mehr erfüllt sind.
+es Anzeichen dafür gibt, dass die Voraussetzungen für die Zulassung,
+Registrierung oder Anerkennung nicht mehr erfüllt sind.
 
 3 Sie verlangt von sich aus oder auf Antrag einer Beurteilungsstelle von der Inhabe-
 
@@ -995,7 +1018,8 @@ Art. 24
 
 1 Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen eine Zulas-
 
-sung, Registrierung oder Anerkennung auf begründetes Gesuch der Inhaberin ändern.
+sung, Registrierung oder Anerkennung auf begründetes Gesuch der Inhaberin
+ändern.
 2 Eine Beurteilungsstelle beantragt bei der Anmeldestelle die Änderung einer Zulas-
 
 sung, Registrierung oder Anerkennung, wenn dies nach dem neuesten Stand von
@@ -1137,9 +1161,9 @@ b.
 
 notifizierter Wirkstoff: bis zum 14. Mai 2010 für die erstmals eingereichten
 Daten; wird der Wirkstoff in die Liste I oder IA aufgenommen oder wird der
-Wirkstoff dort um eine zusätzliche Produktart erweitert, so läuft für die zusätzlich eingereichten Daten eine Schutzdauer von 10 Jahren ab Aufnahme
-des Wirkstoffs in eine der Listen beziehungsweise ab Erweiterung um eine
-neue Produktart;
+Wirkstoff dort um eine zusätzliche Produktart erweitert, so läuft für die
+zusätzlich eingereichten Daten eine Schutzdauer von 10 Jahren ab Aufnahme des Wirkstoffs in eine der Listen beziehungsweise ab Erweiterung um
+eine neue Produktart;
 
 c.
 
@@ -1152,7 +1176,8 @@ d.
 Biozidprodukt, das einen nicht notifizierten Wirkstoff enthält und das über
 eine Zulassung ZL oder ZnL verfügt oder das registriert worden oder dessen
 Zulassung oder Registrierung anerkannt worden ist: 10 Jahre für die erstmals
-eingereichten Daten des neuen Biozidprodukts ab seiner Zulassung oder Registrierung in einem EU- oder EFTA-Mitgliedstaat;
+eingereichten Daten des neuen Biozidprodukts ab seiner Zulassung oder
+Registrierung in einem EU- oder EFTA-Mitgliedstaat;
 
 e.
 
@@ -1197,7 +1222,8 @@ Zulassung zur Bewältigung von Ausnahmesituationen (ZA)
 Art. 30
 1 Zur Bekämpfung einer unvorhergesehenen Gefahr, die mit andern Mitteln nicht
 
-eingedämmt werden kann, kann die Anmeldestelle bestimmte Biozidprodukte abweichend von den Bestimmungen von Artikel 4 sowie des 2.–4. Abschnitts dieses
+eingedämmt werden kann, kann die Anmeldestelle bestimmte Biozidprodukte
+abweichend von den Bestimmungen von Artikel 4 sowie des 2.–4. Abschnitts dieses
 Kapitels für eine beschränkte und kontrollierte Verwendung zulassen (Zulassung
 ZA).
 2 Die Biozidprodukte müssen die Voraussetzungen nach Artikel 11 Absatz 1 erfül-
@@ -1298,8 +1324,9 @@ Grundsatz
 
 1 Daten,
 
-die nach Ansicht der Gesuchstellerin unter das Fabrikations- und Geschäftsgeheimnis fallen und deshalb vertraulich zu behandeln sind, sind von ihr zu
-bezeichnen. Sie hat die Bezeichnung umfassend zu begründen.
+die nach Ansicht der Gesuchstellerin unter das Fabrikations- und
+Geschäftsgeheimnis fallen und deshalb vertraulich zu behandeln sind, sind von ihr
+zu bezeichnen. Sie hat die Bezeichnung umfassend zu begründen.
 
 2 Daten über Biozidprodukte und Wirkstoffe werden von den Vollzugsbehörden
 
@@ -1365,7 +1392,9 @@ physikalische und chemische Daten zum Wirkstoff oder zum Biozidprodukt;
 
 i.
 
-Zusammenfassung der Ergebnisse der erforderlichen Nachweise und Bestimmungen zum Nachweis der Wirksamkeit des Wirkstoffs oder des Biozidprodukts, der Auswirkungen auf Mensch, Tier und Umwelt und gegebenenfalls der resistenzfördernden Eigenschaften;
+Zusammenfassung der Ergebnisse der erforderlichen Nachweise und
+Bestimmungen zum Nachweis der Wirksamkeit des Wirkstoffs oder des
+Biozidprodukts, der Auswirkungen auf Mensch, Tier und Umwelt und gegebenenfalls der resistenzfördernden Eigenschaften;
 
 j.
 
@@ -1374,7 +1403,8 @@ zuverlässig bestimmen können;
 
 k.
 
-Verfahren, mit denen der Wirkstoff oder das Biozidprodukt unschädlich gemacht werden kann;
+Verfahren, mit denen der Wirkstoff oder das Biozidprodukt unschädlich
+gemacht werden kann;
 
 l.
 
@@ -1532,7 +1562,8 @@ gegebenenfalls die folgenden Angaben:
 2. die Sicherheitswartezeit zwischen einzelnen Anwendungen des Biozidprodukts,
 3. die Sicherheitswartezeit zwischen der Anwendung und der nächsten
 Verwendung des behandelten Erzeugnisses oder dem nächsten Zutritt
-von Menschen oder Tieren zu dem Bereich, wo das Biozidprodukt angewendet wurde, einschliesslich Einzelheiten über:
+von Menschen oder Tieren zu dem Bereich, wo das Biozidprodukt
+angewendet wurde, einschliesslich Einzelheiten über:
 – Mittel und Massnahmen zur Dekontaminierung und Belüftung der
 behandelten Bereiche
 – die Reinigung der Ausrüstung,
@@ -1607,8 +1638,10 @@ Sicherheitsdatenblatt
 
 Für Biozidprodukte und für Wirkstoffe zur Verwendung in Biozidprodukten müssen
 Sicherheitsdatenblätter sinngemäss nach den Artikeln 7 und 51–55 ChemV49 erstellt,
-abgegeben und nachgeliefert werden; wo in der ChemV von der Herstellerin die
-Rede ist, ist darunter für diese Verordnung die Gesuchstellerin zu verstehen.
+abgegeben und nachgeliefert werden; die Expositionsszenarien gemäss Artikel 53
+Absatz 1bis ChemV müssen dabei nicht beigefügt werden. Wo in der ChemV von der
+Herstellerin die Rede ist, ist darunter für diese Verordnung die Gesuchstellerin zu
+verstehen.
 Art. 40a50
 
 Aufbewahrung von Unterlagen, Proben und Sicherheitsdatenblättern
@@ -1628,8 +1661,8 @@ dukten sowie Muster und Proben müssen nach Artikel 58 Absatz 2 ChemV51 aufbewah
 
 Fassung gemäss Anhang 5 Ziff. 3 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (SR 814.911).
-Fassung gemäss Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
-(AS 2007 851).
+Fassung gemäss Anhang Ziff. 1 der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 401).
 SR 813.11
 Eingefügt durch Ziff. I der V vom 28. Febr. 2007, in Kraft seit 1. April 2007
 (AS 2007 851).
@@ -2343,17 +2376,20 @@ werden können.
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. aufgrund des festgestellten Anwenderrisikos können
 die Produkte nicht das ganze Jahr über verwendet
-werden, es sei denn, es werden Daten über die Absorption über die Haut vorgelegt, um zu beweisen,
-dass die chronische Exposition keine inakzeptablen
-Risiken birgt,
+werden, es sei denn, es werden Daten über die
+Absorption über die Haut vorgelegt, um zu
+beweisen, dass die chronische Exposition keine
+inakzeptablen Risiken birgt,
 
 3. sie dürfen nicht als Streupulver verwendet werden,
 4. sowohl die Primär- als auch die Sekundärexposition
 von Menschen, Nichtziel-Tieren und Umwelt sind
 durch Planung und Anwendung aller geeigneten und
 verfügbaren Massnahmen zur Risikominderung zu
-minimieren. Hierzu gehören insbesondere die Beschränkung auf die Anwendung durch Fachpersonal,
-die Festlegung einer Höchstgrösse für die Verpackung und die Verpflichtung zur Verwendung gesicherter Köderboxen.
+minimieren. Hierzu gehören insbesondere die
+Beschränkung auf die Anwendung durch Fachpersonal, die Festlegung einer Höchstgrösse für die
+Verpackung und die Verpflichtung zur Verwendung
+gesicherter Köderboxen.
 
 Sonderbestimmungen
 
@@ -2415,21 +2451,24 @@ die Anwendungs- oder Expositionsszenarien und die
 
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. aufgrund des festgestellten Anwenderrisikos müssen
-für industrielle und/oder gewerbliche Zwecke zugelassene Produkte mit geeigneter persönlicher
+für industrielle und/oder gewerbliche Zwecke
+zugelassene Produkte mit geeigneter persönlicher
 Schutzausrüstung aufgebracht werden, sofern in
-dem Gesuch auf Produktzulassung nicht nachgewiesen werden kann, dass das Risiko für industrielle
-und/oder gewerbliche Anwender durch andere Mittel auf ein annehmbares Niveau begrenzt werden
-kann,
+dem Gesuch auf Produktzulassung nicht nachgewiesen werden kann, dass das Risiko für
+industrielle und/oder gewerbliche Anwender durch
+andere Mittel auf ein annehmbares Niveau begrenzt
+werden kann,
 2. angesichts der festgestellten Risiken für Böden und
-Gewässer-Systeme müssen geeignete Risikobegrenzungsmassnahmen getroffen werden, um diese Bereiche zu schützen. Insbesondere ist auf Etiketten
-und/oder Sicherheitsdatenblättern von Produkten,
-die für die industrielle Anwendung zugelassen sind,
-anzugeben, dass frisch behandeltes Holz nach der
-Behandlung geschützt oder auf undurchlässigem,
-harten Untergrund gelagert werden muss, um direktes Austreten in den Boden oder in das Wasser zu
-verhindern, und dass austretendes Produkt zwecks
-Wiederverwendung oder Beseitigung aufgefangen
-werden muss.
+Gewässer-Systeme müssen geeignete Risikobegrenzungsmassnahmen getroffen werden, um
+diese Bereiche zu schützen. Insbesondere ist auf
+Etiketten und/oder Sicherheitsdatenblättern von
+Produkten, die für die industrielle Anwendung
+zugelassen sind, anzugeben, dass frisch behandeltes
+Holz nach der Behandlung geschützt oder auf
+undurchlässigem, harten Untergrund gelagert
+werden muss, um direktes Austreten in den Boden
+oder in das Wasser zu verhindern, und dass austretendes Produkt zwecks Wiederverwendung oder
+Beseitigung aufgefangen werden muss.
 
 2. für industrielle Zwecke verwendete Produkte
 müssen mit angemessener persönlicher Schutzausrüstung aufgebracht werden.
@@ -2493,12 +2532,14 @@ industrieller, vollautomatisierter und geschlossener
 Systeme nur verwendet werden, wenn das Gesuch
 auf Produktzulassung nachweist, dass die Risiken in
 Übereinstimmung mit den Artikeln 11 und 17 VBP
-auf ein annehmbares Niveau reduziert werden können,
+auf ein annehmbares Niveau reduziert werden
+können,
 2. angesichts des festgestellten Anwenderrisikos
 müssen Produkte mit geeigneter persönlicher
 Schutzausrüstung aufgebracht werden, sofern das
 Gesuch auf Produktzulassung nicht belegt, dass das
-Anwenderrisiko mit anderen Mitteln auf ein annehmbares Niveau gesenkt werden kann,
+Anwenderrisiko mit anderen Mitteln auf ein
+annehmbares Niveau gesenkt werden kann,
 3. angesichts des festgestellten Risikos für Kleinkinder
 dürfen Produkte nicht zur Behandlung von Holz
 verwendet werden, mit dem Kleinkinder in direkten
@@ -2560,14 +2601,20 @@ für industrielle und/oder gewerbliche Zwecke zugelassene Produkte mit angemesse
 Schutzausrüstung verwendet werden, sofern in dem
 Gesuch auf Produktzulassung nicht nachgewiesen
 werden kann, dass das Risiko für industrielle
-und/oder gewerbliche Anwender durch andere Mittel auf ein annehmbares Niveau begrenzt werden
+und/oder gewerbliche Anwender durch andere
+Mittel auf ein annehmbares Niveau begrenzt werden
 kann.
 2. angesichts der festgestellten Risiken für den Boden
-und für aquatische Kompartimente müssen geeignete Risikobegrenzungsmassnahmen getroffen werden, um diese Kompartimente zu schützen. Insbesondere ist auf Etiketten und/oder
-Sicherheitsdatenblättern von Produkten, die für die
-industrielle Anwendung zugelassen sind, anzugeben, dass frisch behandeltes Holz nach der Behandlung geschützt oder auf undurchlässigem, hartem Untergrund gelagert werden muss, um direktes
-Austreten in den Boden oder in Wasser zu verhindern, und dass austretendes Produkt zwecks Wiederverwendung oder Beseitigung aufgefangen werden muss,
-3. für die Behandlung von Holz im Freien oder dem
+und für aquatische Kompartimente müssen
+geeignete Risikobegrenzungsmassnahmen getroffen
+werden, um diese Kompartimente zu schützen.
+Insbesondere ist auf Etiketten und/oder Sicherheitsdatenblättern von Produkten, die für die industrielle
+Anwendung zugelassen sind, anzugeben, dass frisch
+behandeltes Holz nach der Behandlung geschützt
+oder auf undurchlässigem, hartem Untergrund
+gelagert werden muss, um direktes Austreten in den
+Boden oder in Wasser zu verhindern, und dass austretendes Produkt zwecks Wiederverwendung oder
+Beseitigung aufgefangen werden muss,
 
 getroffen oder spezifische Auflagen erlassen werden.
 Zulassungen für Produkte dürfen nur erteilt werden,
@@ -2637,8 +2684,7 @@ Die Zulassung ist an folgende Bedingungen geknüpft:
 für industrielle und/oder gewerbliche Zwecke zugelassene Produkte mit geeigneter persönlicher
 Schutzausrüstung aufgebracht werden, sofern in
 dem Gesuch auf Produktzulassung nicht nachgewiesen werden kann, dass das Risiko für industrielle
-und/oder gewerbliche Anwender durch andere Mittel auf ein annehmbares Niveau begrenzt werden
-kann,
+und/oder gewerbliche Anwender durch andere
 
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. das Produkt darf nur an entsprechend geschulte
@@ -2652,6 +2698,7 @@ Troposphäre über weit von den Kontaminationsquellen entfernten Gebieten werden
 Überwachung gemäss Ziffer 3 alle fünf Jahre,
 beginnend am 1. Januar 2009, der AS zu übermitteln.
 
+3. für die Behandlung von Holz im Freien oder dem
 Wetter ausgesetztem Holz kann ein Produkt ausserdem nur zugelassen werden, wenn anhand vorgelegter Daten nachgewiesen wird, dass das Produkt
 den Anforderungen nach den Artikeln 11 und 17
 VBP, gegebenenfalls unter Anwendung geeigneter
@@ -2685,12 +2732,17 @@ bis
 
 Produktart
 
+Mittel auf ein annehmbares Niveau begrenzt werden
+kann,
 2. angesichts der festgestellten Risiken für Böden und
 Gewässer müssen geeignete Risikobegrenzungsmassnahmen getroffen werden, um diese Bereiche
 zu schützen. Insbesondere ist auf Etiketten und/oder
 Sicherheitsdatenblättern von Produkten, die für die
-industrielle Anwendung zugelassen sind, anzugeben, dass frisch behandeltes Holz nach der Behandlung geschützt oder auf undurchlässigem, harten Untergrund gelagert werden muss, um direktes
-Austreten in den Boden oder in Wasser zu verhindern, und dass austretendes Produkt zwecks Wiederverwendung oder Beseitigung aufgefangen werden muss,
+industrielle Anwendung zugelassen sind, anzugeben, dass frisch behandeltes Holz nach der
+Behandlung geschützt oder auf undurchlässigem,
+harten Untergrund gelagert werden muss, um direktes Austreten in den Boden oder in Wasser zu verhindern, und dass austretendes Produkt zwecks
+Wiederverwendung oder Beseitigung aufgefangen
+werden muss,
 3. für die Behandlung von Holz im Freien oder dem
 Wetter ausgesetztem Holz kann ein Produkt ausserdem nur zugelassen werden, wenn anhand vorgelegter Daten nachgewiesen wird, dass das Produkt den
 Anforderungen von den Artikeln 11 und 17 VBP,
@@ -2888,7 +2940,8 @@ soweit sie der Gesuchstellerin zugänglich sind;
 
 b.
 
-Verpackungsmuster, Entwürfe zur Kennzeichnung und zu Merkblättern sowie ein Etikettenentwurf.
+Verpackungsmuster, Entwürfe zur Kennzeichnung und zu Merkblättern
+sowie ein Etikettenentwurf.
 
 4 Die Unterlagen müssen eine detaillierte und vollständige Beschreibung der durch-
 
