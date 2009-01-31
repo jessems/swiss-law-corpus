@@ -3,59 +3,48 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/7432/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/7434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
 
-641.11
+> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
 1
+
+Erlasstitel
 
 Verordnung
 für den Kindergarten und die Primarschule
 
-2
+Verordnung
+für den Kindergarten und die Primarschule
+
+SGS-Nr.
 
 641.11
 
-b.
-c.
+GS-Nr.
 
-der Schulrat bei Anlässen im Einzugsgebiet der Schule;
-die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
-überkantonaler Bedeutung;
-der kantonale Krisenstab in Katastrophensituationen.
+34.0947
 
-d.
+Erlass-Datum
+
+13. Mai 2003
+
+In Kraft seit
+
+V Kindergarten und Primarschule
+
+Inkrafttreten der
+letzten Änderung
+
+1. Februar 2009
+
+641.11
+
 Vom 13. Mai 2003
-
-§ 51
-Unterrichtsorganisation
-Eine Lektion dauert im Kindergarten und an der Primarschule 50 Minuten.
-2
-Der tägliche Unterricht beginnt frühestens um 8.00h und endet spätestens um
-12.00h; am Nachmittag endet er spätestens um 16.45Uhr. Lokale Gegebenheiten
-können berücksichtigt werden und bedürfen einer Bewilligung durch das Amt für
-Volksschulen.
-3
-Der Vormittagsunterricht besteht in der Regel aus je 4 Lektionen (exkl. Pausen).
-4
-Eine Lektion aus dem Wochenpensum kann in beliebige Sequenzen aufgeteilt
-und an andere Lektionen gefügt werden. Die wöchentliche Unterrichtszeit eines
-vollen Pensums muss garantiert sein.
-5
-Die Pausenzeit am Vormittag von mindestens 30 Minuten kann flexibel eingesetzt werden.
-Am Nachmittag ist zwischen zwei Lektionen eine Pause von mindestens 5
-Minuten zu legen.
-6
-Alle Lektionen sind für die Erfüllung des Lehrplans einzusetzen.
-7
-Die wöchentliche Unterrichtszeit dauert von Montag Morgen bis und mit Freitag
-Nachmittag. Am Freitag Nachmittag ist Unterricht zu halten.
-
-1
 
 GS 34.0947
 
@@ -71,12 +60,13 @@ Diese Verordnung gilt für den Kindergarten und die Primarschule und deren
 Spezielle Förderung.
 §2
 Schultermine
-1
 Die Bildungs-, Kultur- und Sportdirektion legt Beginn und Dauer des Schuljahres
 sowie die Schulferien fest.
 2
 Die Termine werden mindestens 18 Monate vor Beginn des Schuljahres allen
 Schulbeteiligten mitgeteilt und in den Medien veröffentlicht.
+1
+
 §3
 Schulfreie Tage
 1
@@ -91,12 +81,105 @@ für schulfrei erklären.
 §4
 Schuleinstellungen
 Für die Bewilligung von Schuleinstellungen an einzelnen Tagen sind zuständig:
-a. die Schulleitung bei ungewöhnlichen Witterungsverhältnissen im Einzugsgebiet der Schule;
+a. die Schulleitung bei ungewöhnlichen W itterungsverhältnissen im Einzugsgebiet der Schule;
+
 1
 
 GS 29.276, SGS 100
 
-77 - 1.9.2006
+83 - 1.9.2009
+
+2
+
+641.11
+
+3
+
+b.
+c.
+
+der Schulrat bei Anlässen im Einzugsgebiet der Schule;
+die Bildungs-, Kultur- und Sportdirektion bei Anlässen von kantonaler und
+überkantonaler Bedeutung;
+der kantonale Krisenstab in Katastrophensituationen.
+
+II.
+
+d.
+
+§ 51
+Unterrichtsorganisation
+1
+Eine Lektion dauert im Kindergarten und an der Primarschule 50 Minuten.
+2
+Der tägliche Unterricht beginnt frühestens um 8.00h und endet spätestens um
+12.00h; am Nachmittag endet er spätestens um 16.45Uhr. Lokale Gegebenheiten
+können berücksichtigt werden und bedürfen einer Bewilligung durch das Amt für
+Volksschulen.
+3
+Der Vormittagsunterricht besteht in der Regel aus je 4 Lektionen (exkl. Pausen).
+4
+Eine Lektion aus dem W ochenpensum kann in beliebige Sequenzen aufgeteilt
+und an andere Lektionen gefügt werden. Die wöchentliche Unterrichtszeit eines
+vollen Pensums muss garantiert sein.
+5
+Die Pausenzeit am Vormittag von mindestens 30 Minuten kann flexibel eingesetzt werden.
+Am Nachmittag ist zwischen zwei Lektionen eine Pause von mindestens 5
+Minuten zu legen.
+6
+Alle Lektionen sind für die Erfüllung des Lehrplans einzusetzen.
+7
+Die wöchentliche Unterrichtszeit dauert von Montag Morgen bis und mit Freitag
+Nachmittag. Am Freitag Nachmittag ist Unterricht zu halten.
+
+641.11
+Eintritt in den Kindergarten
+
+§8
+Stichtage
+Kinder, welche vor dem 1. Mai das 4. Altersjahr vollendet haben, können auf
+Beginn des nächsten Schuljahres in das freiwillige Kindergartenjahr eintreten.
+2
+Kinder, welche vor dem 1. Mai das 5. Altersjahr vollendet haben, treten auf
+Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.
+1
+
+§9
+Aufnahmeverfahren
+Die Schulleitung erhebt bei der Einwohnergemeinde, welche Kinder in das
+freiwillige Kindergartenjahr oder in das obligatorische Kindergartenjahr eintreten
+können bzw. müssen, und informiert darüber die Erziehungsberechtigten.
+2
+Die Erziehungsberechtigten melden ihr Kind für den Eintritt in das freiwillige
+Kindergartenjahr oder das obligatorische Kindergartenjahr an. Kinder, welche
+bereits das freiwillige Kindergartenjahr besuchen, gelten für das obligatorische
+Kindergartenjahr als angemeldet.
+3
+Die Schulleitung teilt die Kinder in Klassen ein und gibt den Erziehungsberechtigten davon schriftlich Kenntnis.
+4
+Erziehungsberechtigte, deren Kinder während des obligatorischen Kindergartenjahrs einen privaten Kindergarten besuchen, richten eine entsprechende Mitteilung an die Schulleitung.
+1
+
+§ 10 1
+Schulbesuch am Tagesaufenthaltsort
+Erziehungsberechtigte, die ihr Kind den Kindergarten anstatt in der W ohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen
+ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
+2
+Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
+der W ohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der W ohngemeinde über die Bewilligungserteilung.2
+3
+W ird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei
+der Schulleitung ihrer W ohngemeinde ab.
+4
+Das Schulgeld, das die W ohngemeinde an die Tagesaufenthaltsgemeinde
+entrichtet, darf 80 Prozent des im Regionalen Schulabkommen festgesetzten
+Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
+des Kindergartens erhoben wird.
+5
+Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig
+während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen
+Person betreut wird.3
+1
 
 §6
 Haus- und Absenzenordnung
@@ -116,33 +199,28 @@ und Büroartikeln;
 b. den Einkauf und den Unterhalt von Kopier-, Büro- und anderen Apparaten;
 c. die Führung des Sekretariats der Lehrmittelkommissionen;
 d. die Leitung der Budgetkommission der Sekundarschule.
+
 1
 
 Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
 
-641.11
-
+1
+2
 3
 
-641.11
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Fassung vom 2. Dezember 2008 (GS 36.846), in Kraft seit 1. Februar 2009.
+Fassung vom 2. Dezember 2008 (GS 36.846), in Kraft seit 1. Februar 2009.
+
+83 - 1.9.2009
 
 4
+
+641.11
+
 III.
 
-II.
-
 Übertritt in die Primarschule
-
-Eintritt in den Kindergarten
-
-§8
-Stichtage
-1
-Kinder, welche vor dem 1. Mai das 4. Altersjahr vollendet haben, können auf
-Beginn des nächsten Schuljahres in das freiwillige Kindergartenjahr eintreten.
-2
-Kinder, welche vor dem 1. Mai das 5. Altersjahr vollendet haben, treten auf
-Beginn des nächsten Schuljahres in das obligatorische Kindergartenjahr ein.
 
 § 11
 Stichtag
@@ -161,54 +239,10 @@ entsprechende Mitteilung an die Schulleitung.
 
 1
 
-§9
-Aufnahmeverfahren
-Die Schulleitung erhebt bei der Einwohnergemeinde, welche Kinder in das
-freiwillige Kindergartenjahr oder in das obligatorische Kindergartenjahr eintreten
-können bzw. müssen, und informiert darüber die Erziehungsberechtigten.
-2
-Die Erziehungsberechtigten melden ihr Kind für den Eintritt in das freiwillige
-Kindergartenjahr oder das obligatorische Kindergartenjahr an. Kinder, welche
-bereits das freiwillige Kindergartenjahr besuchen, gelten für das obligatorische
-Kindergartenjahr als angemeldet.
-3
-Die Schulleitung teilt die Kinder in Klassen ein und gibt den Erziehungsberechtigten davon schriftlich Kenntnis.
-4
-Erziehungsberechtigte, deren Kinder während des obligatorischen Kindergartenjahrs einen privaten Kindergarten besuchen, richten eine entsprechende Mitteilung an die Schulleitung.
-
-1
-
-§ 10 1
-Schulbesuch am Tagesaufenthaltsort
-1
-Erziehungsberechtigte, die ihr Kind den Kindergarten anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, stellen
-ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
-2
-Die Schulleitung der Gemeinde, in der sich das Kind von Montag bis Freitag
-tagsüber aufhält, informiert die Gemeinderäte der Wohn- und Tagesaufenthaltsgemeinde und die Schulleitung der Wohngemeinde.
-3
-Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei
-der Schulleitung ihrer Wohngemeinde ab.
-4
-Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
-entrichtet, darf 80 Prozent des im Regionalen Schulabkommen festgesetzten
-Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
-des Kindergartens erhoben wird.
-5
-Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind während
-fünf Vormittagen und einzelnen Nachmittagen von einer verantwortlichen Person
-betreut wird.
-
-1
-
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-
-77 - 1.9.2006
-
 § 13
 Verzögerter Übertritt in die Primarschule
 Die Schulleitung des Kindergartens kann in Ausnahmefällen auf Gesuch der
-Erziehungsberechtigten die Wiederholung des obligatorischen Kindergartenjahres bewilligen.
+Erziehungsberechtigten die W iederholung des obligatorischen Kindergartenjahres bewilligen.
 § 14
 Vorzeitiger Übertritt in die Primarschule
 Erziehungsberechtigte, welche den Schuleintritt ihres Kindes um ein Jahr
@@ -220,6 +254,7 @@ Fachstelle stellen sie bei der Schulleitung der Primarschule ein schriftliches
 Gesuch für einen vorzeitigen Übertritt ihres Kindes in die Primarschule.1
 3
 Ablehnende Entscheide eröffnet die Schulleitung der Primarschule den Erziehungsberechtigten schriftlich und versehen mit einer Rechtsmittelbelehrung.
+
 1
 
 § 152
@@ -230,39 +265,28 @@ Erziehungsberechtigte, deren Kind ohne ihr Einverständnis allenfalls aufgrund
 einer Begutachtung des Schulpsychologischen Dienstes der Einführungsklasse
 zugewiesen wird, erhalten von der Schulleitung der Primarschule einen schriftlich
 begründeten Entscheid mit einer Rechtsmittelbelehrung.
-§ 16 3
-1
-2
-3
 
-Schulbesuch am Tagesaufenthaltsort
-
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+5
 
 641.11
 
-5
-1
-
-Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, richten
+gemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, richten
 ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
 2
-Die Schulleitung der Gemeinde, in der sich das Kind von Montag bis Freitag
-tagsüber aufhält, informiert die Gemeinderäte der Wohn- und Tagesaufenthaltsgemeinde und die Schulleitung der Wohngemeinde.
+Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
+der W ohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der W ohngemeinde über die Bewilligungserteilung.1
 3
-Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei
-der Schulleitung ihrer Wohngemeinde ab.
+W ird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind bei
+der Schulleitung ihrer W ohngemeinde ab.
 4
-Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
+Das Schulgeld, das die W ohngemeinde an die Tagesaufenthaltsgemeinde
 entrichtet, darf 80 Prozent des im Regionalen Schulabkommen festgesetzten
 Beitrags nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch
 der Primarschule erhoben wird.
 5
-Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind während
-fünf Vormittagen und einzelnen Nachmittagen von einer verantwortlichen Person
-betreut wird.
+Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig
+während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen
+Person betreut wird.2
 
 IV.
 A.
@@ -272,11 +296,13 @@ Allgemeine Bestimmungen
 
 § 17
 Einzugsgebiet
-1
 In Einwohnergemeinden mit mehreren Kindergärten oder Primarschulhäusern
 gilt in der Regel das Quartier als Einzugsgebiet.
 2
 Bei der Bildung von Kleinklassen gilt die ganze Gemeinde als Einzugsgebiet.
+
+1
+
 § 18
 Bildung von Parallelklassen
 Bei der Bildung von Parallelklassen ist diejenige Klassenzahl massgeblich, die
@@ -284,31 +310,59 @@ bei der Berechnung die kleinste Differenz zur Richtzahl ergibt.
 § 19
 Kleinklassen
 Eine Kleinklasse darf nur gebildet werden, wenn sie von Anfang an ohne Doppelzählungen mindestens 6 Schülerinnen und Schüler aufweist.
+
+§ 16 3
+Schulbesuch am Tagesaufenthaltsort
+1
+Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der W ohn-
+
 § 20
 Doppelzählung fremdsprachiger Schülerinnen und Schüler
-1
 Fremdsprachige Schülerinnen und Schüler, die beim Eintritt in den Kindergarten
 oder in die Primarschule noch nicht 3 Jahre im deutschen Sprachgebiet wohnhaft
 gewesen sind oder über wenig Deutschkenntnisse verfügen, werden bei der
 Klassenbildung ab dem 6. fremdsprachigen Kind pro Klasse doppelt gezählt.
 2
-Das Auslösen der Doppelzählung durch die einzelne Schülerin oder den ein77 - 1.9.2006
+Das Auslösen der Doppelzählung durch die einzelne Schülerin oder den ein-
 
-641.11
+1
+2
+3
+
+1
+2
+
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+
+1
+
+Fassung vom 2. Dezember 2008 (GS 36.846), in Kraft seit 1. Februar 2009.
+Fassung vom 2. Dezember 2008 (GS 36.846), in Kraft seit 1. Februar 2009.
+
+83 - 1.9.2009
 
 6
 
+641.11
+
+7
+
 zelnen Schüler wird beim Übertritt vom Kindergarten in die Primarschule sowie
-beim Wechsel in die 4. Primarschulklasse durch die Schulleitung überprüft.
+beim W echsel in die 4. Primarschulklasse durch die Schulleitung überprüft.
 3
 Ausnahmeregelungen werden zwischen dem Schulträger und dem Amt für
 Volksschulen vereinbart.1
+
+C.
+
 § 20a 2
 Klassen mit erweitertem Musikunterricht
 Klassen mit erweitertem Musikunterricht können gebildet werden, wenn die
 entsprechenden Voraussetzungen gemäss Stufenlehrplan der Primarschule
 erfüllt sind und wenn dafür eine Bewilligung des Amts für Volksschulen vorliegt.
-§ 20b3
+§ 20b 3
 
 Berücksichtigung von Schülerinnen und Schülern der
 Einführungsklassen
@@ -326,6 +380,44 @@ Volksschulen auf Antrag des Schulrats.4
 ...5
 
 1
+
+641.11
+Primarschule
+
+§ 24
+Kurs-, Abteilungs- und Klassengrössen
+Im textilen und nichttextilen Gestalten sowie im Musikalischen Grundkurs
+beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro
+Kurs oder Abteilung.
+2
+Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und
+Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
+3
+Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
+Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen.1
+4
+In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im
+Textilen-, im Nichttextilen Gestalten und im Musikalischen Grundkurs 9 Schülerinnen und Schüler.2
+1
+
+§ 25
+Mehrjahrgangsklassen
+1 3
+Für Schulen mit 80 oder weniger Schülerinnen und Schülern gelten folgende
+Klassenzahlen:
+Anzahl Schülerinnen und Schüler
+Anzahl Klassen
+a. bis 20
+1
+b. 21 - 40
+2
+c. 41 - 60
+3
+d. 61 - 80
+4
+e. 81 und mehr
+5
+2
 
 B.
 
@@ -351,45 +443,6 @@ Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
 Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
 Aufgehoben am 10. Januar 2006 (GS 35.857), mit Wirkung ab 1. August 2006.
 
-641.11
-
-7
-C.
-
-Primarschule
-
-§ 24
-Kurs-, Abteilungs- und Klassengrössen
-1
-Im textilen und nichttextilen Gestalten sowie im Musikalischen Grundkurs
-beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro
-Kurs oder Abteilung.
-2
-Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und
-Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
-3
-Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
-Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen.1
-4
-In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im
-Textilen-, im Nichttextilen Gestalten und im Musikalischen Grundkurs 9 Schülerinnen und Schüler.2
-§ 25
-Mehrjahrgangsklassen
-1 3
-Für Schulen mit 80 oder weniger Schülerinnen und Schülern gelten folgende
-Klassenzahlen:
-Anzahl Schülerinnen und Schüler
-Anzahl Klassen
-a. bis 20
-1
-b. 21 - 40
-2
-c. 41 - 60
-3
-d. 61 - 80
-4
-e. 81 und mehr
-5
 und 3 ...4
 Für den Teilbereich Französisch können folgende Zusatzlektionen beantragt
 werden:
@@ -402,9 +455,27 @@ c. 3 und mehrstufige Klassen mit 1 Französisch-Niveau:
 d. 2 stufige Klassen mit 1 Französisch-Niveau:
 1/2 Lektion
 
-641.11
+4
+
+1
+2
+3
+4
+
+Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Aufgehoben am 10. Januar 2006 (GS 35.857), mit Wirkung ab 1. August 2006.
+
+83 - 1.9.2009
 
 8
+V.
+A.
+
+641.11
+Umfassende Blockzeiten
+Allgemeines
 
 § 26
 Unterrichtsorganisation
@@ -429,6 +500,7 @@ An der Primarschule werden die vier Lektionen am Vormittag in der Regel mit
 der Schulleitung abweichende Regelungen genehmigen.
 § 28
 Zusatzangebote der Einwohnergemeinden
+1
 Die Einwohnergemeinden können ausserhalb der umfassenden Blockzeiten und
 des Nachmittagsunterrichts auf ihre Kosten zusätzliche Angebote einschliesslich
 Aufgabenhilfe an der Primarschule einrichten. Eine Ausnahme bildet der freiwillige Grundkurs 2 der Musikschulen, der in den Stundenplan eingebaut werden
@@ -436,62 +508,17 @@ kann und von den Gemeinden vollumfänglich finanziert wird.3
 2
 Der Besuch dieser Angebote ist für die Schülerinnen und Schüler freiwillig.
 
-1
-
-2
-
-4
-
-V.
-A.
-
-1
-2
-3
-4
-
-Umfassende Blockzeiten
-Allgemeines
-
-Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Aufgehoben am 10. Januar 2006 (GS 35.857), mit Wirkung ab 1. August 2006.
-
-77 - 1.9.2006
-
-B.
-
-Kindergarten
-
-§ 29
-Unterrichtsbeginn
-Der Unterrichtsbeginn für die einzelnen Kinder kann sowohl am Vormittag als
-auch am Nachmittag individuell gestaltet werden.
-§ 304
-Unterricht am Nachmittag
-1
-Bei umfassenden Blockzeiten betragen die Lektionenzahlen für die Schülerinnen und Schüler im freiwilligen Kindergartenjahr mindestens 20 Lektionen, im
-obligatorischen Kindergartenjahr mindestens 22 Lektionen.
-2
-Bei umfassenden Blockzeiten mit Unterricht an drei Nachmittagen betragen die
-1
-2
-3
-4
-
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Aufgehoben am 10. Januar 2006 (GS 35.857), mit Wirkung ab 1. August 2006.
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+9
 
 641.11
 
-9
+rinnen und Schüler im freiwilligen Kindergartenjahr mindestens 20 Lektionen, im
+obligatorischen Kindergartenjahr mindestens 22 Lektionen.
+2
+Bei umfassenden Blockzeiten mit Unterricht an drei Nachmittagen betragen die
 Lektionenzahlen für die Schülerinnen und Schüler
 a. im ersten Kindergartenjahr: 22 bis 23 Lektionen;
 b. im zweiten Kindergartenjahr: 24 bis 25 Lektionen.
-
 § 31
 Schulen ohne umfassende Blockzeiten
 In Einwohnergemeinden ohne umfassende Blockzeiten betragen die Lektionenzahlen für die Schülerinnen und Schüler minimal 17 Lektionen (im freiwilligen
@@ -510,12 +537,32 @@ a. 1. bis 3. Klasse: 24 bis 25 Lektionen
 b. 4. bis 5. Klasse: 26 bis 27 Lektionen
 c.1 drei- oder vierstufige Kleinklassen mit 9 oder mehr Schülerinnen und Schülern: 35 Lektionen
 2
-
 Die maximale wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht,
 beträgt für Primar- und Kleinklassen:
 a. 1. bis 2. Klasse: 33 Lektionen
 b. 3. bis 5. Klasse: 31 Lektionen
 3
+
+B.
+
+Kindergarten
+
+§ 29
+Unterrichtsbeginn
+Der Unterrichtsbeginn für die einzelnen Kinder kann sowohl am Vormittag als
+auch am Nachmittag individuell gestaltet werden.
+§ 304
+Unterricht am Nachmittag
+1
+Bei umfassenden Blockzeiten betragen die Lektionenzahlen für die Schüle1
+2
+3
+4
+
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Aufgehoben am 10. Januar 2006 (GS 35.857), mit Wirkung ab 1. August 2006.
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
 
 Falls der kirchliche Religionsunterricht ausserhalb der umfassenden Blockzeiten
 erteilt wird, kann die maximale Anzahl der Unterrichtslektionen pro Schulwoche
@@ -526,23 +573,27 @@ Unterricht am Nachmittag
 In der ersten bis dritten Primarschulklasse verteilt sich der Nachmittagsunterricht der Schülerinnen und Schüler auf zwei Nachmittage.
 2
 In der vierten und fünften Primarschulklasse verteilt sich der Nachmittagsunterricht der Schülerinnen und Schüler auf drei Nachmittage.
-§ 34
+
+1
+
+Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+
+83 - 1.9.2009
+
+10
+
+641.11
+
+11
+
+641.11
 
 Wöchentliche Unterrichtszeit in Schulen ohne umfassende
 Blockzeiten
 1
 In Primarschulen (inkl. Kleinklassen) von Einwohnergemeinden ohne umfassende Blockzeiten verteilt sich die wöchentliche Unterrichtszeit auf 5 Vormittage und
-1
-
-Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-
-77 - 1.9.2006
-
-641.11
-
-10
-
 3 Nachmittage.
+2
 Die wöchentliche Unterrichtszeit, für die Schülerinnen und Schüler von Primarklassen und Kleinklassen beträgt ohne Religionsunterricht und Musikalischen
 Grundkurs mindestens:
 a. 1. Klasse: 20 Lektionen
@@ -551,9 +602,17 @@ c. 3. Klasse: 23 Lektionen
 d. 4. Klasse: 25 Lektionen
 e. 5. Klasse: 26 Lektionen
 
-2
+b.
+
+die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen
+Dienstes, soweit sie Schulfragen betreffen;
+die Abklärungen, Beratungen und die entsprechenden Massnahmen der
+logopädischen und vorschulheilpädagogischen Dienste.
+
+§ 34
 
 3
+
 Die wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht und textiles
 Gestalten, beträgt für Primar- und Kleinklassen:
 a. 1. Klasse: 27 Lektionen
@@ -584,19 +643,8 @@ d. die Vorschulheilpädagogischen Dienste.
 Unentgeltlichkeit
 Unentgeltlich sind:
 a. die Abklärungen und Beratungen des Schulpsychologischen Dienstes;
-b. die Abklärungen und Beratungen des Kinder- und Jugendpsychiatrischen
-Dienstes, soweit sie Schulfragen betreffen;
-c. die Abklärungen, Beratungen und die entsprechenden Massnahmen der
-logopädischen und vorschulheilpädagogischen Dienste.
 
-641.11
-
-11
-
-641.11
-
-12
-4
+c.
 
 B.
 
@@ -620,7 +668,7 @@ Die Kleinklassen an der Primarschule werden in der Regel als altersgemischte
 Lerngruppen für die 2. und 3. sowie für die 4. und 5. Klasse geführt.
 § 39
 Integrative Schulungsform in der Primarschule1
-Werden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der
+W erden Schülerinnen und Schüler anstatt in einer Kleinklasse im Rahmen der
 Integrativen Schulungsform heilpädagogisch gefördert, so stehen dafür folgende
 Zusatzlektionen zur Verfügung:
 a. bei 1 oder 2 geförderten Schülerinnen und Schülern in einer Klasse 4 - 6
@@ -628,6 +676,35 @@ Lektionen;
 b. für jede weitere geförderte Schülerin und jeden weiteren geförderten Schüler
 in einer Klasse 2 Lektionen.
 
+C.
+
+Förderunterricht
+
+§ 40
+
+Förderunterricht im schriftsprachlichen und mathematischen
+Bereich
+1
+Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen
+im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie
+und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
+2
+Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus. Für
+1
+
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+
+83 - 1.9.2009
+
+12
+
+641.11
+
+die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der
+Erziehungsberechtigten nötig.
+3
+In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
+4
 Die Bildungs-, Kultur- und Sportdirektion kann die Gesamtzahl der Lektionen
 nach oben begrenzen.
 § 411
@@ -654,33 +731,11 @@ Förderung von Kindern mit besonders kognitiven Leistungsfähigkeiten bewilligen
 sofern die Kostengutsprache des Gemeinderates vorliegt.
 5
 Für die Förderung von Schülerinnen und Schülern mit einer besonderen sportlichen Leistungsfähigkeit finden die Bestimmungen der Verordnung vom 31.
-August 2004 3 über die Förderung von sportbegabten Jugendlichen Anwendung.
+August 20043 über die Förderung von sportbegabten Jugendlichen Anwendung.
 
 D.
-C.
-§ 40
-
-Förderunterricht im schriftsprachlichen und mathematischen
-Bereich
-1
-Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen
-im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie
-und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
-2
-Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus. Für
-die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der
-Erziehungsberechtigten nötig.
-3
-In besonderen Fällen kann die Schulleitung auf Antrag einer Fachstelle Einzelförderung bewilligen.
-1
 
 Integration von fremdsprachigen Schülerinnen und Schülern
-
-Förderunterricht
-
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-
-77 - 1.9.2006
 
 § 43
 Grundsatz
@@ -691,14 +746,12 @@ Schülerinnen und Schüler mit ungenügenden oder fehlenden Deutschkenntnissen h
 3
 Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
 Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
+
 1
 
-§ 44
 1
 2
 3
-
-Kurse in Deutsch als Zweitsprache
 
 Aufgehoben am 9. November 2004 (GS 35.271), rückwirkend ab 1. August 2004.
 Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
@@ -708,8 +761,9 @@ GS 35.233, SGS 640.51
 
 641.11
 
+§ 44
+Kurse in Deutsch als Zweitsprache
 1
-
 Fremdsprachige Schülerinnen und Schüler mit ungenügenden Deutschkenntnissen besuchen im Kindergarten und an der Primarschule Kurse in Deutsch als
 Zweitsprache, welche in Gruppen von 2 bis 6 Schülerinnen und Schülern durchgeführt werden.
 2
@@ -735,11 +789,11 @@ c. in der 3. bis 5. Klasse der Primarschule: 4 bis 8 Lektionen.
 
 Er dauert längstens ein Jahr.
 Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler während 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
+
 4
 
 § 46
 Integrationsklassen an der Primarschule
-1
 An der Primarschule können für Schülerinnen und Schüler ohne Deutschkenntnisse in Form von Kleinklassen Integrationsklassen gebildet werden.
 2
 Der Besuch einer Integrationsklasse dauert in der Regel ein Jahr. Ein Eintritt ist
@@ -753,17 +807,19 @@ und Schüler für maximal drei weitere Schuljahre Kurse in Deutsch als Zweitspra
 5
 Schulstufenübergreifende Modelle zusammen mit der Sekundarschule sind
 möglich.
+1
+
 § 47
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
 Die Kurse zur Vermittlung heimatlicher Sprache und Kultur werden durch
 Lehrbeauftragte von Konsulaten oder von Institutionen der Erziehungsberechtigten erteilt und verantwortet.
 2
-Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und -anbie77 - 1.9.2006
-
-641.11
+Der für die Kurse benötigte Schulraum wird den Kursanbieterinnen und -anbie83 - 1.9.2009
 
 14
+
+641.11
 
 tern unentgeltlich zur Verfügung gestellt. Das nötige Verbrauchsmaterial wird von
 der Schule gratis abgegeben. Die übrigen Kosten, insbesondere die Entschädigung der Lehrbeauftragten, sind von den Konsulaten oder den Erziehungsberechtigten zu tragen.1
@@ -773,7 +829,6 @@ erteilen, können an den Lehrerinnen- und Lehrerkonventen mit beratender
 Stimme teilnehmen.
 4
 ...2
-
 VII.
 
 Aufgaben der Schulen
@@ -798,7 +853,7 @@ e. die Massnahmen bezüglich Prävention und Gesundheitsförderung;
 f. die Integration der ausländischen sowie der fremdsprachigen Schülerinnen
 und Schüler;
 g. die Bereiche und die Durchführung der internen Evaluation;
-h. die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
+h. die Fort- und W eiterbildung der Lehrerinnen und Lehrer;
 i. das Vorgehen in Konfliktfällen;
 j. den Einsatz der finanziellen Mittel;
 k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und
@@ -809,36 +864,18 @@ B.
 Interne Evaluation
 
 § 49
-
 Zielsetzung
-
+Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität
+ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
 1
 2
 
 Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
 Aufgehoben am 9. November 2004 (GS 35.290), mit Wirkung ab 1. August 2005.
 
-641.11
-
-16
-
-641.11
-
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität
-ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
-
-b.
-c.
-d.
-
-die Unterrichtsqualität;
-die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
-die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
-die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
-die Verwendung der finanziellen Mittel;
-die Integration der Genderthematik als Querschnittsaufgabe.
-
 15
+
+641.11
 
 § 50
 Inhalt
@@ -849,7 +886,6 @@ c. die im Unterricht erzielten Schulleistungen der Schülerinnen und Schüler;
 d. die Arbeit der Schulleitung.
 § 51
 Durchführung
-1
 Die Schülerinnen und Schüler, Erziehungsberechtigten, das nichtunterrichtende
 Schulpersonal, die Behörden und die abnehmenden Schulen und Institutionen
 werden in angemessener Form in die interne Evaluation einbezogen.
@@ -861,6 +897,7 @@ durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent 
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+1
 
 C.
 
@@ -868,23 +905,40 @@ Externe Evaluation
 
 § 52
 Zielsetzung
-1
 Die externe Evaluation ergänzt die interne Evaluation und wird auf diese abgestimmt.
 2
 Die externe Evaluation bezweckt insbesondere:
 a. die Überprüfung und Bewertung des Verfahrens der internen Evaluation;
 b. die Vermittlung einer fachlichen Aussensicht zu den vereinbarten Evaluationsbereichen;
-c. die Vermittlung von Steuerungswissen für die Weiterentwicklung der Schule;
-d. die Beschaffung von Steuerungswissen für die Weiterentwicklung des kantonalen Bildungssystems.
+c. die Vermittlung von Steuerungswissen für die W eiterentwicklung der Schule;
+d. die Beschaffung von Steuerungswissen für die W eiterentwicklung des kantonalen Bildungssystems.
+
+1
+
 § 53
 Inhalt
 Die externe Evaluation nimmt insbesondere Bezug auf:
 a. die im Schulprogramm und den Lehrplänen gesetzten Lern- und Ausbildungsziele;
-77 - 1.9.2006
+b. die Unterrichtsqualität;
+c. die im Unterricht erreichten Schulleistungen der Schülerinnen und Schüler;
+d. die stufenspezifischen Aspekte der Ausbildung der Schülerinnen und Schüler;
+83 - 1.9.2009
+
+16
+
+641.11
+
+17
 
 e.
 f.
 g.
+
+die Einhaltung der rechtlichen Bestimmungen und Vorgaben der Behörden;
+die Verwendung der finanziellen Mittel;
+die Integration der Genderthematik als Querschnittsaufgabe.
+
+B.
 
 § 54
 Durchführung
@@ -900,48 +954,24 @@ externen Evaluation fest.
 4
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats,
 der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
-enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
+enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein W eisungsrecht gegenüber der Schule.
 
-VIII. Schulbeteiligte
 A.
 
 Schülerinnen und Schüler
 
 § 55
 Beurlaubungen
-1
 Schülerinnen und Schüler können auf schriftliches Gesuch der Erziehungsberechtigten befristet vom Schulbesuch beurlaubt werden, wenn besondere
 Gründe vorliegen.
 2
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a. die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
-b. die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung von
-Wochenenden oder Ferien;
-c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 Wochen.
-3
+b. die Schulleitung ab 1 Tag bis zu 2 W ochen sowie bei der Verlängerung von
+W ochenenden oder Ferien;
+c. der Schulrat auf Antrag der Schulleitung bei mehr als 2 W ochen.
 
-Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
-für eine einheitliche Praxis innerhalb der Schule.
-§ 56
-
-Dispensation vom Unterricht
-
-641.11
-
-18
-
-Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzelner
-Bildungsbereiche sowie vom Schulbesuch an einzelnen Wochentagen dispensiert werden.
-2
-Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten.
-
-c.
-d.
-
-17
 1
-
-B.
 
 Erziehungsberechtigte
 
@@ -960,6 +990,9 @@ Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 Kinder in ihrer schulischen Leistungsfähigkeit beeinträchtigen können.
 
 C.
+VIII. Schulbeteiligte
+
+641.11
 
 Lehrerinnen und Lehrer
 
@@ -970,15 +1003,26 @@ Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellt
 2
 Religionslehrerinnen und -lehrer sowie Lehrbeauftragte, welche Kurse in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des
 Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
+
+Die Schulleitung sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent
+für eine einheitliche Praxis innerhalb der Schule.
+
 § 61
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
 b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und
 schulinterne Erlasse aus;
+c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
+d. er nimmt zu wichtigen Fragen der Schule Stellung.
 
-er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
-er nimmt zu wichtigen Fragen der Schule Stellung.
+§ 56
+Dispensation vom Unterricht
+1
+Schülerinnen und Schüler können aus triftigen Gründen vom Besuch einzelner
+Bildungsbereiche sowie vom Schulbesuch an einzelnen W ochentagen dispensiert werden.
+2
+Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten.
 
 § 62
 Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
@@ -986,11 +1030,32 @@ Geschäftsordnung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent gibt sich eine Geschäftsordnung.
 2
 Dieses regelt insbesondere:
-a. die Teilnahme und das Stimm- und Wahlrecht seiner Mitglieder;
+a. die Teilnahme und das Stimm- und W ahlrecht seiner Mitglieder;
 b. weitere Rechte und Pflichten der Mitglieder;
-c. die Leitung und das Protokoll;
-d. den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-e. die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
+
+3
+
+83 - 1.9.2009
+
+18
+
+641.11
+
+19
+
+c.
+d.
+
+die Leitung und das Protokoll;
+den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
+die W ahl der Lehrerinnen- und Lehrervertretung im Schulrat.
+
+a.
+b.
+c.
+d.
+
+e.
 
 IX.
 
@@ -1014,25 +1079,14 @@ zusammen.
 1
 
 2
+
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nichtunterrichtenden Schulpersonal in personellen, organisatorischen und administrativen Fragen weisungsbefugt.
 3
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
-
 § 64
 Organisation, Zusammensetzung, Konstituierung
 Die Organisation der Schulleitung wird auf Antrag der Schulleitung durch den
-
-1
-
-77 - 1.9.2006
-
-641.11
-
-19
-
-641.11
-
 Schulrat festgelegt. Sie ist vorgängig dem Lehrerinnen- und Lehrerkonvent zur
 Stellungnahme vorzulegen.
 2
@@ -1042,13 +1096,21 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
+
+1
+
 § 65
 Pflichtenheft
 Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
-a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
-b. sie genehmigt die Stundenpläne;
-c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
-d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die
+
+1
+
+641.11
+
+sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
+sie genehmigt die Stundenpläne;
+sie besucht die Lehrerinnen und Lehrer im Unterricht;
+sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die
 Personalakten;
 e. sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
 f. sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
@@ -1072,14 +1134,6 @@ p. sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnun
 q. sie leitet das Sekretariat der Schule;
 r. sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
-
-1
-
-77 - 1.9.2006
-
-641.11
-
-20
 2
 
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
@@ -1094,8 +1148,39 @@ Diese hat folgende Aufgaben:
 a. sie nimmt zuhanden des Amtes für Volksschulen zu allen den Kindergarten
 und die Primarschule betreffenden Erlassen Stellung;
 b. sie koordiniert in Zusammenarbeit mit dem Amt für Volksschulen alle schulübergreifenden Geschäfte;
-c. sie dient der Orientierung der Schulleitungen über geplante und laufende
+
+83 - 1.9.2009
+
+20
+
+641.11
+
+21
+
+641.11
+
+c.
+
+sie dient der Orientierung der Schulleitungen über geplante und laufende
 Aktivitäten.
+
+d.
+e.
+f.
+g.
+
+es begleitet Berufseinsteigerinnen und Berufseinsteiger;
+es führt die externen Evaluationen an der Volksschule durch;
+es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
+es genehmigt Ausnahmen in der Klassen- und Kursbildung des Kindergartens und der Primarschule;
+es stellt Anträge zu Lehrplänen und Lehrmitteln;
+es beaufsichtigt die Privatschulen und die private Schulung;
+es ist verantwortlich für die Vorbereitung und die Durchführung der Orientierungsarbeiten, und der Übertrittsprüfung von der Primar- in die Sekundarschule sowie für die Gestaltung der Abschlussqualifikation am Ende der
+Sekundarschule.
+es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
+erlassen;
+es kontrolliert die Einhaltung von kantonalen Regelungen.
+
 3
 4
 
@@ -1120,23 +1205,16 @@ Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis
 ist möglich.
 § 69
 Unterrichtsbesuche
+1
 Die Mitglieder des Schulrates können bei Lehrerinnen und Lehrern ihrer Schule
 nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 2
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 
-1
-
 C.
 
 Amt für Volksschulen
-
-641.11
-
-22
-
-641.11
 
 § 70
 Aufgaben
@@ -1150,35 +1228,37 @@ b. es unterstützt und berät die Schulen in Unterrichtsfragen sowie in den Bere
 der geschlechtergerechten Pädagogik und Gleichstellung der Geschlechter.;
 c. es setzt auf Antrag von Schulleitungen oder Lehrpersonen Fachpersonen für
 die Beobachtung des Unterrichts ein;
-d. es begleitet Berufseinsteigerinnen und Berufseinsteiger;
-e. es führt die externen Evaluationen an der Volksschule durch;
-f. es beurteilt zuhanden des Schulrats die Schulleitungen im Unterricht;
-g. es genehmigt Ausnahmen in der Klassen- und Kursbildung des Kindergartens und der Primarschule;
-h. es stellt Anträge zu Lehrplänen und Lehrmitteln;
-i. es beaufsichtigt die Privatschulen und die private Schulung;
-j. es ist verantwortlich für die Vorbereitung und die Durchführung der Orientierungsarbeiten, und der Übertrittsprüfung von der Primar- in die Sekundarschule sowie für die Gestaltung der Abschlussqualifikation am Ende der
-Sekundarschule.
-k.1 es kann nach Rücksprache mit dem Schulträger Reglemente für die Schulen
-erlassen;
-l.2 es kontrolliert die Einhaltung von kantonalen Regelungen.
 
-a.
+h.
+i.
+j.
 
-zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtszeit;
-kurzzeitige Wegweisung aus dem Unterricht;
-Aussprache mit den Erziehungsberechtigten;
-schriftliche Ermahnung zuhanden der Erziehungsberechtigten.
-
-21
+k.1
+l.2
 
 3
-
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
 das Amt für Volksschulen nach Rücksprache mit dem Schulträger.3
 
-b.
-c.
-d.
+X.
+
+Disziplinarw esen
+
+§ 71
+Massnahmen bei leichten Disziplinarverstössen
+Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
+erzieherisch wirken und verhältnismässig sein.
+2
+Die Lehrerinnen und Lehrer der Primarschule können bei leichten Verstössen
+von Schülerinnen und Schülern gegen die Vorschriften der Schule und die
+Disziplin folgende Disziplinarmassnahmen ergreifen:
+a. zusätzliche Arbeiten innerhalb oder ausserhalb der ordentlichen Unterrichtszeit;
+b. kurzzeitige W egweisung aus dem Unterricht;
+c. Aussprache mit den Erziehungsberechtigten;
+d. schriftliche Ermahnung zuhanden der Erziehungsberechtigten.
+
+1
+
 3
 
 Die Disziplinarmassnahmen sind im Kindergarten alters- und stufengemäss
@@ -1188,12 +1268,32 @@ Massnahmen bei schweren Disziplinarverstössen
 1
 Die Schulleitung kann bei schweren oder wiederholten Verstössen von Schülerinnen und Schülern gegen die Vorschriften der Schule und die Disziplin folgende
 Disziplinarmassnahmen ergreifen:
-a. Aussprache mit den Erziehungsberechtigten;
-b. schriftliche Verwarnung zuhanden der Erziehungsberechtigten;
-c. befristeter Ausschluss vom Unterricht oder befristeter Ausschluss von einzelnen Bildungsbereichen;
-d. Versetzung in einen andern Kindergarten bzw. in eine Parallelklasse;
-e. Androhung des Antrages an den Schulrat auf Schulausschluss mit gleichzeitiger Information der Vormundschaftsbehörde.
+1
+2
+3
 
+Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
+
+83 - 1.9.2009
+
+22
+
+641.11
+
+a.
+b.
+c.
+
+Aussprache mit den Erziehungsberechtigten;
+schriftliche Verwarnung zuhanden der Erziehungsberechtigten;
+befristeter Ausschluss vom Unterricht oder befristeter Ausschluss von einzelnen Bildungsbereichen;
+Versetzung in einen andern Kindergarten bzw. in eine Parallelklasse;
+Androhung des Antrages an den Schulrat auf Schulausschluss mit gleichzeitiger Information der Vormundschaftsbehörde.
+
+d.
+e.
 2
 
 Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Vormundschaftsbehörde fehlbare Schülerinnen und Schüler aus der Schule ausschliessen.
@@ -1204,61 +1304,21 @@ folgende Disziplinarmassnahmen informiert. Der Entscheid wird ihnen schriftlich
 mit einer Rechtsmittelbelehrung eröffnet.
 
 XI.
-X.
-
-§ 71
-Massnahmen bei leichten Disziplinarverstössen
-1
-Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen
-erzieherisch wirken und verhältnismässig sein.
-2
-Die Lehrerinnen und Lehrer der Primarschule können bei leichten Verstössen
-von Schülerinnen und Schülern gegen die Vorschriften der Schule und die
-Disziplin folgende Disziplinarmassnahmen ergreifen:
-1
-2
-3
 
 Schlussbestimmungen
-
-Disziplinarwesen
-
-Fassung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-Ergänzung vom 10. Januar 2006 (GS 35.857), in Kraft seit 1. August 2006.
-
-77 - 1.9.2006
 
 § 73
 Aufhebung bisherigen Rechts
 Mit dieser Verordnung werden aufgehoben:
-a. Verordnung vom 22. Februar 20001 über die Ausrichtung von Staatsbeiträgen
+a. Verordnung vom 22. Februar 2000 1 über die Ausrichtung von Staatsbeiträgen
 an die Kosten des Privatschulbesuchs;
-b. Schulordnung vom 4. Dezember 19842 für die Volksschulen und IV-Sonderschulen;
-
-1
-2
-
-GS 33.1153, SGS 640.44
-GS 28.776, SGS 642.11
-
-23
-
-641.11
-
-c.
-
-Reglement vom 14. März 2000 3 über die Bildung von Klassen, Kursen und
+b. Schulordnung vom 4. Dezember 1984 2 für die Volksschulen und IV-Sonderschulen;
+c. Reglement vom 14. März 2000 3 über die Bildung von Klassen, Kursen und
 Abteilungen an den Volksschulen (Klassenbildungsreglement);
-Verordnung vom 3. Juli 1973 2 über die Behandlung von Sprachgebrechen;
-Reglement vom 6. Januar 1939 3 betreffend die Lehrvikariate;
-Regierungsratverordnung vom 8. Mai 19844 über die Pflichten und Rechte
+d. Verordnung vom 3. Juli 1973 4 über die Behandlung von Sprachgebrechen;
+e. Reglement vom 6. Januar 1939 5 betreffend die Lehrvikariate;
+f. Regierungsratverordnung vom 8. Mai 1984 6 über die Pflichten und Rechte
 der Kindergarteninspektorin.
-
-d.
-e.
-f.
-
 § 74
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2003 in Kraft.
@@ -1267,10 +1327,12 @@ Diese Verordnung tritt am 1. August 2003 in Kraft.
 2
 3
 4
+5
+6
 
+GS 33.1153, SGS 640.44
+GS 28.776, SGS 642.11
 GS 33.1187, SGS 642.111
 GS 25.157, SGS 645.31
 GS 18.281, SGS 646.13
 GS 28.547, SGS 647.33
-
-77 - 1.9.2006
