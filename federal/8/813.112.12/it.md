@@ -4,8 +4,8 @@ sr: "813.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/494"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente la classificazione e la caratterizzazione delle sostanze"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20050801-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente la classificazione e la caratterizzazione
 delle sostanze
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 d’intesa con il Dipartimento federale dell’economia e il Dipartimento federale
@@ -26,54 +26,50 @@ Oggetto
 
 La presente ordinanza stabilisce la classificazione e la caratterizzione di determinate
 sostanze.
-Art. 2
+Art. 22
 
 Classificazioni e caratterizzazioni europee
 
-1 Per
+1 Per quanto attiene alle sostanze che figurano nell’allegato VI parte 3 del regola-
 
-quanto attiene alle sostanze che figurano nell’allegato 1 della direttiva
-67/548/CEE del Consiglio del 27 giugno 19672 concernente il ravvicinamento delle
-disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
-all’imballaggio e all’etichettatura delle sostanze pericolose (direttiva 67/548/CCE) o
-nella lista delle nuove sostanze notificate nell’Unione europea (ELINCS3) si applicano le classificazioni e le caratterizzazioni ivi stabilite.
-2 In caso di modifiche della direttiva 67/548/CCE o dell’ELINCS, l’Ufficio federale
+mento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
+20083, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e
+delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
+modifica al regolamento (CE) n. 1907/2006 (regolamento GHS) si applicano le
+classificazioni e le caratterizzazioni ivi stabilite.
+2 In caso di modifiche del regolamento GHS, l’Ufficio federale della sanità pubblica,
 
-della sanità pubblica d’intesa con l’Ufficio federale dell’ambiente, delle foreste e del
-paesaggio e il Segretariato di Stato per l’economia indica la versione attualmente
-applicabile.
+d’intesa con l’Ufficio federale dell’ambiente e la Segreteria di Stato dell’economia,
+indica quale versione è applicabile.
 Art. 3
 
 Classificazioni e caratterizzazioni svizzere
 
 Le classificazioni e le caratterizzazioni svizzere ufficiali figurano nell’allegato.
-
-RU 2005 3397
-1
-RS 813.11
-2
-GU L 196 del 16.8.1967, pag. 1, modificato l’ultima volta mediante la direttiva 2004/73/CE
-(GU L 152 del 30.4.2004, pag. 1, corretto in GU L 216 del 16.6.2004, pag. 3 e in GU L 236
-del 7.7.2004, pag. 18). I testi degli atti giuridici dell’Unione europea menzionati nella
-presente O possono essere ottenuti dietro pagamento o consultati gratuitamente presso
-l’Organo di notifica di prodotti chimici, 3003 Berna, oppure consultati all’indirizzo Internet
-www.cheminfo.ch.
-3
-Lista europea delle sostanze chimiche notificate. Quinta pubblicazione di ELINCS.
-GU C 72 dell’11.3.2000, pag. 2.
-
-1
-
-813.112.12
 Art. 4
-
-Prodotti chimici
 
 Termine di consegna
 
 Se una sostanza è ufficialmente classificata o la sua classificazione ufficiale è modificata, la sostanza e i preparati prodotti con essa possono essere consegnati ancora per
 un anno con l’imballaggio e la caratterizzazione precedenti.
+RU 2005 3397
+1
+RS 813.11
+2
+Nuovo testo giusta il n. I dell'O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009
+(RU 2009 443).
+3
+GU L 353 del 31.12.2008, pag. 1. I testi degli atti normativi dell’UE menzionati
+nella presente ordinanza possono essere ottenuti dietro fattura o visionati
+gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
+consultati all’indirizzo Internet www.cheminfo.ch o http://eur-lex.europa.eu/.
+
+1
+
+813.112.12
 Art. 5
+
+Prodotti chimici
 
 Entrata in vigore
 
