@@ -4,8 +4,8 @@ sr: "414.135.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/421"
 title: "Ordinanza generale del 10 settembre 2002 sulle verifiche delle prestazioni al Politecnico federale di Zurigo (Ordinanza sulle verifiche delle prestazioni al PFZ)"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/421/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-421-20021001-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/421/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-421-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ Ordinanza generale
 sulle verifiche delle prestazioni al Politecnico federale
 di Zurigo
 (Ordinanza sulle verifiche delle prestazioni al PFZ)
-del 10 settembre 2002 (Stato 2 settembre 2003)
+del 10 settembre 2002 (Stato 1° febbraio 2009)
 
 La Direzione del Politecnico federale di Zurigo,
 visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19911 sui PF,
-in relazione con l’articolo 12 delle direttive del 14 settembre 19942 sugli studi presso i PF,
+in relazione con l’articolo 12 delle direttive del 14 settembre 19942 sugli studi presso
+i PF,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -53,9 +54,9 @@ federale.
 3 In assenza di prescrizioni derogatorie emanate dalla direzione, i principi di cui agli
 
 articoli 5, 10, 18, 19, 26 e 27 si applicano pure ai cicli di studi e ai corsi postuniversitari.
-4 Per le verifiche delle prestazioni svolte dai singoli dipartimenti si applicano inol-
+4 Per le verifiche delle prestazioni svolte dai singoli dipartimenti si applicano inoltre,
 
-tre, subordinatamente, i regolamenti degli studi della direzione, se tali verifiche non
+subordinatamente, i regolamenti degli studi della direzione, se tali verifiche non
 sono disciplinate da disposizioni emanate al di fuori del settore dei PF.
 
 RU 2003 3069
@@ -67,7 +68,6 @@ Non pubblicate nella RU.
 1
 
 414.135.1
-
 Art. 2
 
 Scuola universitaria
@@ -121,8 +121,9 @@ Art. 4
 Acquisizione di crediti formativi, esclusione da un ciclo di studi
 
 1 Sono concessi crediti formativi unicamente per prestazioni sufficienti.
-2 È di regola escluso da un ciclo di studi chi non può più acquisire il numero necessario di crediti formativi per portare a termine il relativo livello di studi perché:
+2 È di regola escluso da un ciclo di studi chi non può più acquisire il numero neces-
 
+sario di crediti formativi per portare a termine il relativo livello di studi perché:
 a.
 
 non ha superato due volte una verifica delle prestazioni; oppure
@@ -140,13 +141,14 @@ Valutazione delle prestazioni
 1 Le
 
 prestazioni sono valutate con voti oppure mediante l’indicazione «superato»/«non superato» o «sufficiente»/«insufficiente».
+
 2 Il voto più alto è 6, quello più basso 1. Alle prestazioni sufficienti è attribuito un
 
 voto da 4 a 6, a quelle insufficienti un voto inferiore a 4. Sono ammessi i mezzi voti
 e i quarti di voto. Le medie dei voti sono arrotondate alla seconda cifra decimale.
-3 Un blocco di esami è considerato superato se la media dei voti ponderati è uguale
+3 Un blocco di esami è considerato superato se la media dei voti ponderati è uguale o
 
-o superiore a 4. I criteri di ponderazione adottati per le singole prove di un blocco di
+superiore a 4. I criteri di ponderazione adottati per le singole prove di un blocco di
 esami sono definiti nel regolamento degli studi.
 2
 
@@ -174,9 +176,9 @@ Ammissione
 1 Sono ammessi ad una verifica delle prestazioni unicamente gli studenti immatri-
 
 colati. Il rettore disciplina eventuali eccezioni.
-2 Il regolamento degli studi può prevedere altre condizioni per l’ammissione alla ve-
+2 Il regolamento degli studi può prevedere altre condizioni per l’ammissione alla
 
-rifica. Il dipartimento controlla se tali condizioni sono soddisfatte.
+verifica. Il dipartimento controlla se tali condizioni sono soddisfatte.
 3 La decisione se uno studente è ammesso o no alla verifica delle prestazioni spetta
 
 al responsabile del ciclo di studi.
@@ -189,9 +191,11 @@ Iscrizione e ritiro
 1 Il rettorato comunica per iscritto agli studenti dove e entro quando devono iscri-
 
 versi alle prove da sostenere durante una sessione d’esami.
-2 L’iscrizione può essere ritirata al più tardi il giorno in cui inizia la sessione
-d’esami senza che sia necessario addurre motivi. Se le prove fanno parte di un blocco di esami, il ritiro dell’iscrizione vale per l’intero blocco di esami. Il rettore emana
-istruzioni specifiche al riguardo.
+2 L’iscrizione può essere ritirata fino a sette giorni prima dell’inizio della sessione
+
+d’esami senza che sia necessario addurre motivi.3 Se le prove fanno parte di un
+blocco di esami, il ritiro dell’iscrizione vale per l’intero blocco di esami. Il rettore
+emana istruzioni specifiche al riguardo.
 3 Se è stato concordato un programma d’esami individuale, il ritiro dell’iscrizione
 deve essere motivato. Spetta al rettore decidere se il motivo è fondato o no; se il
 motivo non è sufficientemente fondato si applica l’articolo 9 capoverso 4.
@@ -209,6 +213,8 @@ posto al disbrigo delle formalità d’iscrizione presentando i necessari certif
 rettore emana istruzioni specifiche al riguardo.
 3 Sulla fondatezza del motivo addotto decide:
 
+3
+
 a.
 
 per le prove da sostenere durante una sessione d’esami: il rettore;
@@ -217,9 +223,8 @@ b.
 
 per le altre verifiche delle prestazioni: il responsabile del ciclo di studi.
 
-4 Una verifica delle prestazioni è ritenuta non superata se la mancata presentazione
-agli esami non è sufficientemente fondata. Se la prova fa parte di un blocco di esami,
-è considerato non superato l’intero blocco.
+Nuovo testo giusta il n. I dell'O della Direzione del PFZ del 31 mar. 2009, in vigore dal 1°
+feb. 2009 (RU 2009 3137).
 
 3
 
@@ -227,7 +232,13 @@ agli esami non è sufficientemente fondata. Se la prova fa parte di un blocco di
 
 Scuola universitaria
 
-5 Le prove sostenute prima dell’interruzione di una sessione d’esami sono considerate valide. Le prove di un blocco di esami sostenute prima dell’interruzione sono
+4 Una verifica delle prestazioni è ritenuta non superata se la mancata presentazione
+
+agli esami non è sufficientemente fondata. Se la prova fa parte di un blocco di esami,
+è considerato non superato l’intero blocco.
+5 Le prove sostenute prima dell’interruzione di una sessione d’esami sono conside-
+
+rate valide. Le prove di un blocco di esami sostenute prima dell’interruzione sono
 prese in considerazione al momento della ripresa degli esami.
 6 Se consegnata in ritardo, la tesi di bachelor o di master è respinta. Il responsabile del
 
@@ -241,20 +252,25 @@ Ripetizione di verifiche delle prestazioni
 zioni nello stesso ciclo di studi. Chi non supera un blocco di esami deve sempre ripetere l’intero blocco.
 2 Gli studenti che non hanno superato l’esame del corso di base possono ripre-
 
-sentarsi una sola volta all’esame del corso di base di un altro ciclo di studi, se gli argomenti trattati nell’esame del corso di base del nuovo ciclo di studi sono prevalentemente identici a quelli dell’esame del corso di base non superato.
+sentarsi una sola volta all’esame del corso di base di un altro ciclo di studi, se gli
+argomenti trattati nell’esame del corso di base del nuovo ciclo di studi sono prevalentemente identici a quelli dell’esame del corso di base non superato.
 3 Una verifica delle prestazioni dello stesso ciclo di studi non superata in una scuola
+
 universitaria svizzera o estera è considerata non superata anche presso il PFZ.
 4 Chi non ha superato una verifica delle prestazioni in un’altra scuola universitaria
 
 deve di regola ripeterla al PFZ. In casi fondati, il responsabile del ciclo di studi può
 derogare a tale disposizione.
 5 In caso di ripetizione di una verifica delle prestazioni fa stato, per le modalità, la
+
 durata e la materia oggetto della verifica delle prestazioni da ripetere, l’ordinamento
 dell’ultimo corso frequentato.
-6 È possibile ripresentarsi ad una verifica delle prestazioni solo dopo che la decisione è stata formalizzata.
-7 Chi ha superato una verifica delle prestazioni non può ripeterla nello stesso ciclo
+6 È possibile ripresentarsi ad una verifica delle prestazioni solo dopo che la deci-
 
-di studi.
+sione è stata formalizzata.
+7 Chi ha superato una verifica delle prestazioni non può ripeterla nello stesso ciclo di
+
+studi.
 8 Se è stata sostenuta al di fuori di una sessione d’esami, la verifica delle prestazioni
 
 può essere ripetuta solo al di fuori di una sessione d’esami.
@@ -270,9 +286,6 @@ Dispensa dalle verifiche delle prestazioni
 tarie o che hanno seguito altri cicli di studi presso il PFZ possono chiedere al rettore
 che le prestazioni di studio finora fornite siano prese in considerazione e che tali
 studenti siano dispensati dalle relative verifiche delle prestazioni.
-2 Se le verifiche delle prestazioni da cui uno studente è dispensato fanno parte
-
-dell’esame del corso di base o di blocchi di esami, la media dei voti è calcolata senza tenere conto di tali verifiche delle prestazioni.
 
 4
 
@@ -280,28 +293,38 @@ O sulle verifiche delle prestazioni al PFZ
 
 414.135.1
 
+2 Se le verifiche delle prestazioni da cui uno studente è dispensato fanno parte
+
+dell’esame del corso di base o di blocchi di esami, la media dei voti è calcolata senza
+tenere conto di tali verifiche delle prestazioni.
 3 La
 
 procedura di ammissione è disciplinata in dettaglio nell’ordinanza del
-10 settembre 20023 sull’ammissione al PFZ.
+10 settembre 20024 sull’ammissione al PFZ.
+
 Art. 12
 
 Riconoscimento di verifiche delle prestazioni svolte da altre scuole
 universitarie
 
-1 Le verifiche delle prestazioni superate in un’altra scuola universitaria sono riconosciute solo se inserite in un programma di studio previamente concordato con il responsabile del ciclo di studi. Il programma di studio può essere modificato durante
-un soggiorno presso un’altra scuola universitaria solo previo accordo del responsabile del ciclo di studi. Il dipartimento definisce la procedura da adottare in caso di
-non superamento di prove facenti parte di un blocco di esami.
+1 Le verifiche delle prestazioni superate in un’altra scuola universitaria sono ricono-
+
+sciute solo se inserite in un programma di studio previamente concordato con il
+responsabile del ciclo di studi. Il programma di studio può essere modificato durante
+un soggiorno presso un’altra scuola universitaria solo previo accordo del responsabile del ciclo di studi. Il dipartimento definisce la procedura da adottare in caso di non
+superamento di prove facenti parte di un blocco di esami.
 2 Il responsabile del ciclo di studi definisce, prima del soggiorno presso un’altra
+
 scuola universitaria, la chiave di conversione dei voti assegnati in base ad un’altra
 scala di valutazione.
 3 Se le verifiche delle prestazioni sostenute presso un’altra università fanno parte di
 
 blocchi di esami da sostenere presso il PFZ, la media è calcolata tenendo conto dei
 voti conseguiti sia presso l’altra università sia presso il PFZ.
-4 I certificati per prestazioni conseguite presso un’altra scuola universitaria sono riportati nella pagella, di regola con la denominazione originale e con l’indicazione
-della relativa scuola universitaria.
+4 I certificati per prestazioni conseguite presso un’altra scuola universitaria sono ri-
 
+portati nella pagella, di regola con la denominazione originale e con l’indicazione
+della relativa scuola universitaria.
 Art. 13
 
 Esaminatori
@@ -320,7 +343,7 @@ l’esaminatore responsabile e comunica la decisione al rettore.
 
 compiti seguenti:
 
-3
+4
 
 a
 
@@ -339,6 +362,14 @@ d.
 
 procedere alla verifica delle prestazioni;
 
+RS 414.131.52
+
+5
+
+414.135.1
+
+Scuola universitaria
+
 e.
 
 valutare le prestazioni;
@@ -347,15 +378,8 @@ f.
 
 proporre un voto alla commissione scrutinatrice se tale voto è conferito per
 una prova facente parte dell’esame del corso di base o di un blocco di esami.
-RS 414.131.52
-
-5
-
-414.135.1
 
 Art. 14
-
-Scuola universitaria
 
 Commissari
 
@@ -363,15 +387,15 @@ Commissari
 
 questi deve essere affiancato da un commissario.
 2 Se non altrimenti previsto nel regolamento degli studi, l’esaminatore designa un
+
 commissario scegliendolo tra la cerchia di assistenti o di collaboratori scientifici o
 tra altre persone qualificate.
 3 Il commissario coadiuva l’esaminatore nel corretto svolgimento della prova orale
 
 della verifica delle prestazioni e stila in debita forma il verbale d’esame destinato
 alla commissione scrutinatrice o a eventuali organi di ricorso.
-4 Se una verifica delle prestazioni è svolta da due o più esaminatori, uno di loro as-
+4 Se una verifica delle prestazioni è svolta da due o più esaminatori, uno di loro assume i compiti di commissario.
 
-sume i compiti di commissario.
 Art. 15
 
 Commissione scrutinatrice, comunicazione dei risultati
@@ -380,51 +404,56 @@ Commissione scrutinatrice, comunicazione dei risultati
 
 sione scrutinatrice formata dagli esaminatori e dal responsabile del ciclo di studi.
 2 La commissione scrutinatrice è presieduta dal responsabile del ciclo di studi.
-3 In base ai voti proposti dagli esaminatori essa determina la valutazione delle singole prove. La decisione è presa al termine dell’esame del corso di base o di un
-blocco di esami.
-4 La commissione scrutinatrice propone al responsabile del ciclo di studi di deliberare il superamento o no dell’esame del corso di base o di blocchi di esami.
-5 La decisione è comunicata agli studenti
+3 In base ai voti proposti dagli esaminatori essa determina la valutazione delle sin-
 
-immediatamente dopo la seduta della
+gole prove. La decisione è presa al termine dell’esame del corso di base o di un
+blocco di esami.
+4 La commissione scrutinatrice propone al responsabile del ciclo di studi di delibe-
+
+rare il superamento o no dell’esame del corso di base o di blocchi di esami.
+5 La decisione è comunicata agli studenti immediatamente dopo la seduta della
+
 commissione scrutinatrice. Oltre alla decisione di cui al capoverso 4 sono comunicati i voti e eventuali ulteriori valutazioni delle prestazioni.
-6 Alle sedute della commissione scrutinatrice sono ammessi rappresentanti degli studenti in veste di osservatori. Il dipartimento definisce le modalità di ammissione nel
+6 Alle sedute della commissione scrutinatrice sono ammessi rappresentanti degli stu-
+
+denti in veste di osservatori. Il dipartimento definisce le modalità di ammissione nel
 regolamento interno.
 7 Il dipartimento può assegnare ulteriori compiti alla commissione scrutinatrice, ad
+
 esempio quello di proporre al rettore il conferimento della menzione «cum laude» e
 l’eventuale attribuzione di riconoscimenti e premi. Il dipartimento può affidare questi compiti anche ad un altro organo del dipartimento. Il dipartimento disciplina i
 dettagli nel regolamento interno.
-
 Art. 16
 
 Organizzazione degli esami
 
 1 Gli esami si svolgono di norma in due sessioni annue.
 2 Il rettorato organizza le prove che devono essere sostenute durante le sessioni
-d’esame. In particolare stabilisce le date degli esami, le modalità d’iscrizione e le
-conseguenze in caso di mancata osservanza dei termini d’iscrizione e delle date
-d’esame.
 
+d’esame. In particolare stabilisce le date degli esami, le modalità d’iscrizione e le
 6
 
 O sulle verifiche delle prestazioni al PFZ
 
 414.135.1
 
+conseguenze in caso di mancata osservanza dei termini d’iscrizione e delle date
+d’esame.
 3 I dipartimenti o i docenti organizzano le verifiche delle prestazioni svolte al di fuori
-
 delle sessioni d’esami, in particolare i lavori semestrali, le tesi di bachelor e di master
 come pure le verifiche delle prestazioni fatte durante e al termine di un semestre.
 4 Se i corsi sono tenuti da docenti ospiti, il dipartimento può spostare il termine della
-prova di una sessione d’esami alla fine di un semestre. Tale decisione deve essere presa
-prima dell’inizio del semestre. Essa deve essere comunicata al rettore e agli studenti.
 
+prova di una sessione d’esami alla fine di un semestre. Tale decisione deve essere
+presa prima dell’inizio del semestre. Essa deve essere comunicata al rettore e agli
+studenti.
 Art. 17
 
 Calendario degli esami
 
-1 Il rettorato definisce il calendario delle prove che devono essere sostenute nel cor-
+1 Il rettorato definisce il calendario delle prove che devono essere sostenute nel
 
-so di una sessione d’esami. In esso sono indicati:
+corso di una sessione d’esami. In esso sono indicati:
 a.
 
 gli esaminandi;
@@ -472,18 +501,18 @@ Diritto d’autore, archiviazione
 
 delli o programmi informatici è considerato autore della rispettiva opera conformemente alla legislazione sui diritti d’autore.
 2 Opere ai sensi del capoverso 1 possono, nei termini consentiti dai diritti d’autore,
-essere archiviate dall’unità amministrativa del PFZ, riutilizzate o restituite
-all’autore.
-3 Le prove scritte e i verbali delle prove orali delle verifiche delle prestazioni sono
-
-conservati per due anni dopo la formalizzazione della decisione e in seguito distrutti.
-Sono fatti salvi i casi in cui è in corso un procedimento di ricorso.
+essere archiviate dall’unità amministrativa del PFZ, riutilizzate o restituite all’autore.
 
 7
 
 414.135.1
 
 Scuola universitaria
+
+3 Le prove scritte e i verbali delle prove orali delle verifiche delle prestazioni sono
+
+conservati per due anni dopo la formalizzazione della decisione e in seguito distrutti.
+Sono fatti salvi i casi in cui è in corso un procedimento di ricorso.
 
 Sezione 2: Disposizioni particolari per il livello bachelor
 Art. 20
@@ -494,6 +523,7 @@ Periodo, termini e non superamento dell’esame del corso di base
 
 esame. Le prove di questo esame si svolgono in un’unica sessione.
 2 L’esame del corso di base e l’eventuale ripetizione devono essere sostenuti entro
+
 due anni dall’inizio degli studi. Il primo esame deve essere sostenuto nella sessione
 d’esami autunnale che segue il primo anno accademico o al più tardi nella successiva sessione d’esami primaverile. In caso di ripetizione, l’esame deve essere sostenuto entro la sessione d’esami autunnale che segue il secondo anno di studio.
 3 In caso di impedimento per motivi fondati, il rettore può prolungare il termine e
@@ -506,13 +536,18 @@ massimo.
 
 vanza dei termini di cui ai capoversi 2–4.
 6 Chi non supera due volte l’esame del corso di base è escluso dal ciclo di studi.
-7 Gli studenti possono sostenere ulteriori verifiche delle prestazioni previste dal regolamento degli studi ancora prima di avere superato l’esame del corso di base. Sono fatte salve eventuali condizioni particolari d’ammissione.
-8 Se lo studente ripete volontariamente l’anno di studio di base senza aver sostenuto
-l’esame, il rettore può, dietro richiesta motivata, prolungare i termini di cui al capoverso 2 e disporre eventualmente ulteriori provvedimenti. Una tale richiesta può essere
-fatta una sola volta e solo dopo aver assolto per la prima volta l’anno di studio di base e
-presuppone che un’eventuale iscrizione all’esame del corso di base sia stata ritirata entro i termini previsti. La domanda può essere inoltrata al più tardi il giorno in cui inizia
-la sessione d’esami autunnale al termine del primo anno di studio di base.
+7 Gli studenti possono sostenere ulteriori verifiche delle prestazioni previste dal re-
 
+golamento degli studi ancora prima di avere superato l’esame del corso di base.
+Sono fatte salve eventuali condizioni particolari d’ammissione.
+8 Se lo studente ripete volontariamente l’anno di studio di base senza aver sostenuto
+
+l’esame, il rettore può, dietro richiesta motivata, prolungare i termini di cui al capoverso 2 e disporre eventualmente ulteriori provvedimenti. Una tale richiesta può essere
+fatta una sola volta e solo dopo aver assolto per la prima volta l’anno di studio di base
+e presuppone che un’eventuale iscrizione all’esame del corso di base sia stata ritirata
+entro i termini previsti. La domanda può essere presentata al più tardi fino a sette
+giorni prima dell’inizio della sessione d’esami autunnale al termine del primo anno
+di studio di base.5
 Art. 21
 
 Tesi di bachelor
@@ -522,16 +557,21 @@ Tesi di bachelor
 periodo e la durata per la stesura devono essere stabiliti in modo che il passaggio al
 livello master avvenga nel rispetto della durata regolamentare degli studi.
 2 La tesi di bachelor è valutata con voti.
-3 Alla tesi di bachelor è attribuito un determinato numero di crediti formativi. Questi
 
-ultimi costituiscono una parte dei crediti necessari per conseguire il diploma di bachelor.
-4 In caso di ripetizione della tesi di bachelor bisogna trattare un nuovo tema.
+5
 
 8
+
+Nuovo testo del per. giusta il n. I dell'O della Direzione del PFZ del 31 mar. 2009,
+in vigore dal 1° feb. 2009 (RU 2009 3137).
 
 O sulle verifiche delle prestazioni al PFZ
 
 414.135.1
+
+3 Alla tesi di bachelor è attribuito un determinato numero di crediti formativi. Questi
+ultimi costituiscono una parte dei crediti necessari per conseguire il diploma di bachelor.
+4 In caso di ripetizione della tesi di bachelor bisogna trattare un nuovo tema.
 
 Sezione 3: Disposizioni particolari per il livello master
 Art. 22
@@ -578,13 +618,8 @@ dall’inizio degli studi del livello master;
 dall’inizio degli studi del livello master.
 
 3 In casi eccezionali il rettore può, dietro richiesta motivata, prolungare i termini di cui
+
 al capoverso 2. Resta salva un’eventuale riduzione dei termini di cui al capoverso 5.
-4 Se è vincolata all’acquisizione di crediti formativi supplementari, l’ammissione al
-ciclo di studi del livello master non dà diritto ad un prolungamento dei termini di cui
-al capoverso 2 lettera b.
-5 Se al momento dell’ammissione al ciclo di bachelor o di master sono tenuti in
-conto crediti formativi per prestazioni di studio fornite precedentemente, i termini di
-cui al capoverso 2 si riducono di sei mesi per ogni 30 crediti formativi computati. I
 
 9
 
@@ -592,6 +627,14 @@ cui al capoverso 2 si riducono di sei mesi per ogni 30 crediti formativi computa
 
 Scuola universitaria
 
+4 Se è vincolata all’acquisizione di crediti formativi supplementari, l’ammissione al
+
+ciclo di studi del livello master non dà diritto ad un prolungamento dei termini di cui
+al capoverso 2 lettera b.
+5 Se al momento dell’ammissione al ciclo di bachelor o di master sono tenuti in
+
+conto crediti formativi per prestazioni di studio fornite precedentemente, i termini di
+cui al capoverso 2 si riducono di sei mesi per ogni 30 crediti formativi computati. I
 termini sono ridotti per unità di sei mesi. Se sussistono motivi validi il rettore può
 derogare alla riduzione dei termini.
 Art. 25
@@ -636,7 +679,7 @@ Consultazione delle prove scritte
 prove scritte presso l’esaminatore durante i sei mesi che seguono la decisione formale.
 2 La consultazione delle prove scritte è retta dall’articolo 26 della legge federale del
 
-20 dicembre 19684 sulla procedura amministrativa.
+20 dicembre 19686 sulla procedura amministrativa.
 Art. 27
 
 Ricorso amministrativo
@@ -644,6 +687,16 @@ Ricorso amministrativo
 Le decisioni prese dal rettore, dal capo del dipartimento o dal responsabile del ciclo di
 studi in virtù della presente ordinanza o dei regolamenti degli studi possono essere impugnate mediante ricorso amministrativo presso il Consiglio dei PF entro 30 giorni
 dalla loro notifica.
+
+6
+
+10
+
+RS 172.021
+
+O sulle verifiche delle prestazioni al PFZ
+
+414.135.1
 
 Sezione 6: Programma dei corsi e regolamenti degli studi
 Art. 28
@@ -655,18 +708,9 @@ Programma dei corsi
 cate nel seguito e le riportano in un programma dei corsi vincolante per gli studenti:
 a.
 
-4
-
-10
-
 il numero, il titolo, il semestre, il tipo, il numero di ore settimanali per semestre, i docenti e gli esaminatori responsabili;
-RS 172.021
-
-O sulle verifiche delle prestazioni al PFZ
 
 b.
-
-414.135.1
 
 il numero di crediti formativi definito in conformità con le direttive sul sistema dei crediti emanate dal rettore;
 
@@ -689,8 +733,7 @@ eventuali condizioni per l’ammissione alla verifica delle prestazioni;
 
 g.
 
-le modalità e la durata della verifica delle prestazioni e, in caso di prova
-orale, la dimensione del gruppo di candidati;
+le modalità e la durata della verifica delle prestazioni e, in caso di prova orale, la dimensione del gruppo di candidati;
 
 h.
 
@@ -741,6 +784,12 @@ sulla designazione esatta dei titoli accademici in tedesco e inglese.
 2 I regolamenti degli studi possono inoltre contemplare ulteriori disposizioni, in
 
 particolare:
+11
+
+414.135.1
+
+Scuola universitaria
+
 a.
 
 sul diritto degli studenti di proporre il tema per la tesi di bachelor e di
@@ -756,13 +805,7 @@ c.
 sul diritto di effettuare lavori di gruppo per le verifiche delle prestazioni e
 sulle misure di controllo per definire la quota personale.
 
-11
-
-414.135.1
-
 Art. 30
-
-Scuola universitaria
 
 Progetti pilota
 
@@ -780,7 +823,7 @@ Disposizione transitoria
 
 Il rettore definisce la procedura per i certificati delle prestazioni in caso di passaggio
 da un ciclo di studi articolato, retto dalla presente ordinanza, a un ciclo di studi non
-articolato, retto dall’ordinanza generale dell’8 ottobre 19965 relativa al sistema
+articolato, retto dall’ordinanza generale dell’8 ottobre 19967 relativa al sistema
 d’esami presso il Politecnico federale di Zurigo.
 Art. 33
 
@@ -788,7 +831,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2002.
 
-5
+7
 
 12
 
