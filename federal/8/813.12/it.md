@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20081101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’utilizzazione di biocidi
 813.12
 
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 1° novembre 2008)
+del 18 maggio 2005 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -1587,8 +1587,8 @@ Scheda di dati di sicurezza
 
 Per i biocidi e i principi attivi destinati ai biocidi occorre redigere e consegnare
 subito o successivamente le schede di dati di sicurezza applicando per analogia gli
-articoli 7 e 51–55 OPChim49; là dove nell’OPChim si parla di fabbricante, nella
-presente ordinanza si intende il richiedente.
+articoli 7 e 51–55 OPChim49; non è necessario allegarvi gli scenari d’esposizione di
+cui all’articolo 53 capoverso 1bis OPChim; là dove nell’OPChim si parla di fabbricante, nella presente ordinanza si intende il richiedente.
 Art. 40a50
 
 Conservazione di documenti, campioni e schede di dati di sicurezza
@@ -1608,8 +1608,8 @@ OPChim.
 
 Nuovo testo giusta il n. 3 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
-(RU 2007 851).
+Nuovo testo giusta il n. 1 dell’all. all' O del 14 gen. 2009, in vigore dal 1° feb. 2009
+(RU 2009 401).
 RS 813.11
 Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 851).
 RS 813.11
@@ -1783,8 +1783,7 @@ l’Ufficio per la protezione dell’ambiente, delle foreste e del paesaggio
 
 c.
 
-il Segretariato di Stato dell’economia (SECO) per le questioni relative alla
-protezione dei lavoratori;
+la Segreteria di Stato dell’economia64 per le questioni relative alla protezione dei lavoratori;
 
 d.
 
@@ -1831,14 +1830,17 @@ Art. 54
 
 Centro d’informazione tossicologica
 
-Per il centro d’informazione tossicologica si applica l’articolo 91 OPChim64.
+Per il centro d’informazione tossicologica si applica l’articolo 91 OPChim65.
 
 63
 64
+65
 
 24
 
 RS 813.11
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 813.11
 
 Ordinanza sui biocidi
@@ -1849,7 +1851,7 @@ Art. 55
 
 Commissioni di esperti
 
-Per le commissioni di esperti si applicano gli articoli 92 e 93 OPChim65.
+Per le commissioni di esperti si applicano gli articoli 92 e 93 OPChim66.
 Art. 56
 
 Controllo di importazioni ed esportazioni
@@ -1866,7 +1868,7 @@ Emolumenti
 
 L’obbligo di pagare emolumenti e il calcolo degli stessi per atti amministrativi delle
 autorità esecutive federali ai sensi della presente ordinanza sono retti dall’ordinanza
-del 18 maggio 200566 sugli emolumenti per l’esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali.
+del 18 maggio 200567 sugli emolumenti per l’esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali.
 
 Sezione 2: Cantoni
 Art. 58
@@ -1915,8 +1917,8 @@ notifica.
 4 Per il rimanente, le autorità esecutive cantonali dispongono delle competenze di
 
 cui all’articolo 42 LPChim.
-65
 66
+67
 
 RS 813.11
 RS 813.153.1
@@ -1959,7 +1961,7 @@ alla verifica della completezza delle domande secondo l’articolo 16 capoverso 
 Sezione 4: Trasmissione di dati
 Art. 61
 Per la trasmissione di dati relativi a biocidi si applicano per analogia gli articoli 86–
-88 OPChim67.
+88 OPChim68.
 
 Capitolo 8: Disposizioni finali
 Art. 62
@@ -1976,9 +1978,9 @@ b.
 
 distribuiti ai consumatori finali fino al 31 luglio 2007;
 
-c.68 impiegati a titolo professionale o commerciale fino al 31 luglio 2010.
-67
+c.69 impiegati a titolo professionale o commerciale fino al 31 luglio 2010.
 68
+69
 
 26
 
@@ -2000,7 +2002,7 @@ immesso sul mercato fino al 31 luglio 2008;
 
 b.
 
-fornito ai consumatori finali fino al 31 luglio 2009.69
+fornito ai consumatori finali fino al 31 luglio 2009.70
 
 3 Per le domande di omologazione OnE e OE può essere chiesta una proroga del
 termine di cui al capoverso 2. Il richiedente deve, entro il 31 luglio 2006 esporre e
@@ -2025,7 +2027,7 @@ su richiesta dell’organo di notifica modelli di imballaggio, progetti di etich
 3, il biocida può rimanere sul mercato fino alla decisione dell’organo di notifica
 circa l’omologazione OnE o OE; le disposizioni del capitolo 5 devono tuttavia essere
 rispettate al più tardi entro il 1° agosto 2007.
-5 All’utilizzazione di biocidi etichettati conformemente al diritto anteriore si applicano le attribuzioni secondo l’articolo 106 capoverso 2 OPChim70.71
+5 All’utilizzazione di biocidi etichettati conformemente al diritto anteriore si applicano le attribuzioni secondo l’articolo 106 capoverso 2 OPChim71.72
 
 Art. 63
 
@@ -2033,9 +2035,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-69
 70
 71
+72
 
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
@@ -2044,15 +2046,15 @@ Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2
 
 27
 
-Allegato 172
+Allegato 173
 (art. 9 cpv. 1 lett. a)
 
 813.12
 
 28
 
-72
 73
+74
 
 Scadenza
 dell’iscrizione
@@ -2075,7 +2077,7 @@ misure o che siano imposte condizioni specifiche per
 attenuare i rischi rilevati. L’omologazione del prodotto
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2175,7 +2177,7 @@ suolo e per consentire la raccolta degli scoli al fine
 del loro riutilizzo o smaltimento.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2245,7 +2247,8 @@ animali non bersaglio e l’ambiente devono essere
 
 L’omologazione è subordinata alle seguenti condizioni:
 1. la concentrazione nominale del principio attivo nei
-prodotti non deve eccedere 75 mg/kg e sono omologati solo prodotti pronti all’uso;
+prodotti non deve eccedere 75 mg/kg e sono
+omologati solo prodotti pronti all’uso;
 2. i prodotti devono contenere un agente repulsivo e, se
 del caso, un colorante;
 3. i prodotti non devono essere utilizzati come polvere
@@ -2258,13 +2261,14 @@ Tali misure comprendono tra l’altro la destinazione
 ad uso esclusivamente professionale, stabilendo un
 limite massimo per le dimensioni dell’imballaggio e
 introducendo l’obbligo di utilizzare scatole per
-esche a chiusura protetta e resistenti alle manomissioni.
+esche a chiusura protetta e resistenti alle
+manomissioni.
 
 per consentire la raccolta degli scoli al fine del loro
 riutilizzo o smaltimento.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2302,8 +2306,10 @@ Data di iscrizione
 
 8
 
-Nell’effettuare la valutazione della domanda di omologazione di un prodotto secondo gli articoli 11 e 17
-OBioc, i SV valutano le situazioni di utilizzo o di esposizione, nonché i gruppi di persone che potrebbero
+Nell’effettuare la valutazione della domanda di
+omologazione di un prodotto secondo gli articoli 11 e
+17 OBioc, i SV valutano le situazioni di utilizzo o di
+esposizione, nonché i gruppi di persone che potrebbero
 essere esposti al prodotto e di cu i non si è tenuto
 sufficientemente conto nella valutazione dei rischi a
 livello comunitario. Nel rilasciare l’omologazione del
@@ -2329,7 +2335,7 @@ l’imballaggio e l’obbligo di utilizzare scatole di
 esche sigillate e sicure.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2419,7 +2425,7 @@ le emissioni siano raccolte a fini di riutilizzo o
 smaltimento.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2467,9 +2473,10 @@ nonché i gruppi di persone che possono essere esposti
 al prodotto, nel caso in cui questi non siano stati
 esaminati in maniera esauriente nell’ambito della
 valutazione dei rischi effettuata a livello comunitario.
-Nel rilasciare le omologazioni dei prodotti i SV valutano i rischi e successivamente assicurano che siano
-prese opportune misure o che siano imposte condizioni
-specifiche per ridurre i rischi rilevati.
+Nel rilasciare le omologazioni dei prodotti i SV
+valutano i rischi e successivamente assicurano che
+siano prese opportune misure o che siano imposte
+condizioni specifiche per ridurre i rischi rilevati.
 Le omologazioni dei prodotti possono essere concesse
 solo se nelle domande si dimostra che è possibile
 ridurre i rischi a livelli accettabili.
@@ -2488,7 +2495,7 @@ età, i prodotti non devono essere utilizzati per il trattamento di legno che po
 contatto con i bambini in tenera età.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2532,17 +2539,19 @@ L’omologazione è subordinata alle seguenti condizioni:
 1. in considerazione dei rischi di utilizzo rilevati, i
 prodotti omologati per uso industriale e/o professionale devono essere utilizzati indossando gli opportuni dispositivi di protezione individuale, a meno
 che nella domanda di omologazione del prodotto si
-possa dimostrare che i rischi per gli utilizzatori industriali e/o professionali possono essere ridotti a un
-livello accettabile con altri mezzi;
+possa dimostrare che i rischi per gli utilizzatori
+industriali e/o professionali possono essere ridotti a
+un livello accettabile con altri mezzi;
 2. visti i rischi evidenziati per il suolo e l’ambiente
 acquatico, è necessario adottare misure adeguate di
 riduzione del rischio per la tutela di queste matrici.
 In particolare, le etichette e/o le schede di dati di
 sicurezza dei prodotti ai quali è stata rilasciata
-un’omologazione per uso industriale devono indicare che subito dopo il trattamento il legno deve essere
-stoccato in un luogo riparato o su un ripiano rigido e
-impermeabile per evitare emissioni dirette nel suolo
-e nelle acque e far sì che le eventuali emissioni siano raccolte a fini di riutilizzo o smaltimento;
+un’omologazione per uso industriale devono
+indicare che subito dopo il trattamento il legno deve
+essere stoccato in un luogo riparato o su un ripiano
+rigido e impermeabile per evitare emissioni dirette
+nel suolo e nelle acque e far sì che le eventuali emissioni siano raccolte a fini di riutilizzo o smaltimento;
 3. non devono inoltre essere rilasciate omologazioni di
 prodotti per il trattamento in situ di legno in ambienti esterni e a legno destinato ad essere esposto ad
 agenti atmosferici, a meno che non siano stati presentati dati sufficienti a dimostrare la conformità
@@ -2551,7 +2560,7 @@ l’adozione di opportune misure di riduzione dei
 rischi.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2628,7 +2637,7 @@ per i prodotti chimici ogni cinque anni, a decorrere
 dal 1° gennaio 2009.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
@@ -2665,21 +2674,21 @@ e 17 OBioc, se del caso con l’adozione di opportune
 misure di riduzione dei rischi.
 
 Tipo
-Disposizioni specifiche73
+Disposizioni specifiche74
 di
 prodotto
 
 813.12
 
-Allegato 274
+Allegato 275
 (art. 9 cpv. 1 lett. b)
 
 813.12
 
 37
 
-74
 75
+76
 
 1° novembre
 2009
@@ -2698,7 +2707,7 @@ Da utilizzare solo in bombolette di gas pronte per l’uso
 associate a una trappola.
 
 Tipo
-Disposizioni specifiche75
+Disposizioni specifiche76
 di
 prodotto
 
@@ -2746,9 +2755,9 @@ Allegato 3
 
 Elenco IB:
 Sostanze di base con indicazione dei requisiti
-Questo elenco corrisponde all’allegato IB della direttiva 98/8/CE76.
+Questo elenco corrisponde all’allegato IB della direttiva 98/8/CE77.
 
-76
+77
 
 38
 
@@ -2761,9 +2770,9 @@ Internet www.cheminfo.ch.
 
 Ordinanza sui biocidi
 
-Allegato 477
+Allegato 478
 
-77
+78
 
 Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 2007
 (RU 2007 851).
@@ -2774,7 +2783,7 @@ Abrogato dal n. II cpv. 1 dell’O del 28 feb. 2007, con effetto dal 1° apr. 20
 
 Prodotti chimici
 
-Allegato 578
+Allegato 579
 (art. 14 cpv. 3 lett. a)
 
 Domanda di omologazione OE o OnE
@@ -2798,7 +2807,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati alla direttiva 98/8/CE79 devono essere soddisfatti secondo
+2 I requisiti degli allegati alla direttiva 98/8/CE80 devono essere soddisfatti secondo
 
 lo stato attuale della scienza e della tecnica.
 
@@ -2811,11 +2820,11 @@ Requisiti dal profilo quantitativo e qualitativo
 secondo i seguenti allegati della direttiva 98/8/CE:
 a.
 
-in merito al prodotto: l’allegato IVB80 o IIB e, se necessario, secondo le pertinenti parti dell’allegato IIIB;
+in merito al prodotto: l’allegato IVB81 o IIB e, se necessario, secondo le pertinenti parti dell’allegato IIIB;
 
 b.
 
-in merito ai principi attivi: l’allegato IVA81 o IIA e, se necessario, secondo
+in merito ai principi attivi: l’allegato IVA82 o IIA e, se necessario, secondo
 le pertinenti parti dell’allegato IIIA.
 
 2 Là dove, per la classificazione e l’etichettatura, gli allegati IIA e IIB della direttiva
@@ -2826,11 +2835,11 @@ le pertinenti parti dell’allegato IIIA.
 
 richiedente i seguenti documenti:
 
-78
 79
-
 80
+
 81
+82
 
 40
 
@@ -2874,7 +2883,7 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
 descritti nell’allegato V della direttiva 67/548/CEE del Consiglio del 27 giugno
-196782 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
+196783 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle
 sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
@@ -2883,14 +2892,14 @@ sostanze pericolose (direttiva 67/548/CEE).
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198683 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198684 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici (direttiva
 86/609/CEE); e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio secondo
-l’articolo 29 capoversi 4 e 5 OPChim84.
+l’articolo 29 capoversi 4 e 5 OPChim85.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -2904,10 +2913,10 @@ Altri metodi di identificazione e determinazione
 
 risultati in merito a identificazione e determinazione mediante metodi diversi da
 quelli previsti nell’allegato V della direttiva 67/548/CEE, occorre decidere, caso per
-82
-
 83
+
 84
+85
 
 GU L 196 del 16 ago. 1967, pag. 1, modificata l’ultima volta dalla direttiva 2004/73/CE
 (GU L 152 del 30 apr. 2004, pag. 1, rettificata in GU L 216 del 16 giu. 2004, pag. 3 e in
@@ -2960,7 +2969,7 @@ secondo l’articolo 11 paragrafo 2 della direttiva 98/8/CE.
 
 Ordinanza sui biocidi
 
-Allegato 685
+Allegato 686
 (art. 14 cpv. 3 lett. b)
 
 Domanda di registrazione
@@ -2984,7 +2993,7 @@ Requisiti per i documenti
 Disposizioni generali
 
 1 I documenti sono presentati all’organo di notifica sotto forma di documenti tecnici.
-2 I requisiti degli allegati alla direttiva 98/8/CE86 devono essere soddisfatti secondo
+2 I requisiti degli allegati alla direttiva 98/8/CE87 devono essere soddisfatti secondo
 
 lo stato attuale della scienza e della tecnica.
 
@@ -2996,8 +3005,8 @@ Requisiti dal profilo quantitativo e qualitativo
 
 a.
 
-85
 86
+87
 
 in merito al prodotto:
 1. il nome e l’indirizzo del richiedente,
@@ -3034,7 +3043,7 @@ articoli 35–38,
 b.
 
 in merito ai principi attivi: i documenti tecnici devono recare le informazioni
-e i risultati degli esperimenti di cui all’allegato IVA87 o IIA e, se del caso,
+e i risultati degli esperimenti di cui all’allegato IVA88 o IIA e, se del caso,
 secondo le parti pertinenti dell’allegato IIIA della direttiva 98/8/CE. Là
 dove, per la classificazione e l’etichettatura, nell’allegato IIA della direttiva si rinvia ad altre normative del diritto europeo, si applicano gli articoli 35 e 38.
 
@@ -3066,13 +3075,13 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite secondo i metodi
 
 descritti nell’allegato V della direttiva 67/548/CEE del Consiglio del 27 giugno
-196788 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
+196789 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed
 amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle
 sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
 
-87
 88
+89
 
 44
 
@@ -3094,13 +3103,13 @@ Ordinanza sui biocidi
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198689 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198690 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio secondo
-l’articolo 34 capoversi 4 e 5 OPChim90.
+l’articolo 34 capoversi 4 e 5 OPChim91.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -3126,8 +3135,8 @@ Lettera di accesso e rinvio
 Se l’organo di notifica è già in possesso dei documenti completi secondo i numeri 1
 e 2, il richiedente può:
 
-89
 90
+91
 
 a.
 
@@ -3181,9 +3190,9 @@ inoltre, per il riconoscimento di una registrazione:
 10. i metodi di analisi.
 
 2 Per i principi attivi contenuti nel biocida, l’organo di notifica può esigere dal
-richiedente i documenti secondo gli allegati IIA e IIIA della direttiva 98/8/CE91.
+richiedente i documenti secondo gli allegati IIA e IIIA della direttiva 98/8/CE92.
 
-91
+92
 
 46
 
@@ -3196,7 +3205,7 @@ all’indirizzo Internet www.cheminfo.ch.
 
 Ordinanza sui biocidi
 
-Allegato 892
+Allegato 893
 (art. 14 cpv. 3 lett. d)
 
 Domanda di omologazione ON
@@ -3267,7 +3276,7 @@ Documenti relativi a determinati principi attivi
 
 nere:
 
-92
+93
 
 a.
 
@@ -3288,8 +3297,8 @@ Prodotti chimici
 
 2 Nel caso di cui al capoverso 1 lettera b, i documenti devono essere presentati
 
-rispettando le esigenze dell’allegato IVA93 o IIA e, se del caso, delle pertinenti parti
-dell’allegato IIIA della direttiva 98/8/CE94.
+rispettando le esigenze dell’allegato IVA94 o IIA e, se del caso, delle pertinenti parti
+dell’allegato IIIA della direttiva 98/8/CE95.
 
 3
 
@@ -3304,7 +3313,7 @@ che comprovano i dati di cui al numero 1;
 
 b.
 
-i dati secondo l’allegato II del regolamento (CE) n. 1896/2000 della Commissione del 7 settembre 200095 concernente la prima fase del programma di
+i dati secondo l’allegato II del regolamento (CE) n. 1896/2000 della Commissione del 7 settembre 200096 concernente la prima fase del programma di
 cui all’articolo 16 paragrafo 2 della direttiva 98/8/CE;
 
 c.
@@ -3328,16 +3337,16 @@ Metodi di identificazione e determinazione prescritti
 1 Le identificazioni e le determinazioni devono essere eseguite, in linea di principio,
 
 secondo i metodi descritti nell’allegato V della direttiva 67/548/CEE del Consiglio
-del 27 giugno 196796 concernente il ravvicinamento delle disposizioni legislative,
+del 27 giugno 196797 concernente il ravvicinamento delle disposizioni legislative,
 regolamentari ed amministrative relative alla classificazione, all’imballaggio e
 all’etichettatura delle sostanze pericolose (direttiva 67/548/CEE).
 2 Se un metodo è inadeguato o non è descritto, occorre per quanto possibile utilizzare metodi riconosciuti a livello internazionale; tali metodi devono essere motivati.
 
-93
 94
-
 95
+
 96
+97
 
 48
 
@@ -3361,13 +3370,13 @@ Ordinanza sui biocidi
 a.
 
 in conformità con la direttiva 86/609/CEE del Consiglio del 24 novembre
-198697 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
+198698 concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri relative alla protezione degli
 animali impiegati a fini sperimentali o ad altri fini scientifici; e
 
 b.
 
 rispettando i principi e i requisiti della buona prassi di laboratorio di cui
-all’articolo 34 capoversi 4 e 5 OPChim98.
+all’articolo 34 capoversi 4 e 5 OPChim99.
 
 4 Il capoverso 3 non si applica alle identificazioni e determinazioni avviate prima del
 
@@ -3386,8 +3395,8 @@ necessario eseguire nuove identificazioni e determinazioni secondo l’allegato 
 della direttiva 67/548/CEE.
 2 Gli esperimenti su vertebrati devono essere limitati al minimo.
 
-97
 98
+99
 
 GU L 358 del 18 dic. 1986, pag. 1.
 RS 813.11
@@ -3398,14 +3407,14 @@ RS 813.11
 
 Prodotti chimici
 
-Allegato 999
+Allegato 9100
 (art. 14 cpv. 3 lett. e)
 
 Domanda di omologazione OC
 Per la domanda di omologazione OC (conferma) occorre presentare all’organo di
 notifica, entro il 31 luglio 2006, i seguenti dati e documenti:
 
-99
+100
 
 a.
 
@@ -3434,8 +3443,8 @@ f.
 
 per un principio attivo iscritto nell’elenco I o IA: una lettera di accesso o i
 documenti completi; se l’organo di notifica non è ancora in possesso di tali
-documenti, questi ultimi devono essere presentati conformemente alle esigenze dell’allegato IVA100 o dell’allegato IIA e, se del caso, delle pertinenti
-parti dell’allegato IIIA della direttiva 98/8/CE101; là dove, per la classificazione e l’etichettatura, l’allegato IIA o IVA della direttiva 98/8/CE fa riferimento ad altre normative del diritto europeo, si applicano gli articoli 35 e 38;
+documenti, questi ultimi devono essere presentati conformemente alle esigenze dell’allegato IVA101 o dell’allegato IIA e, se del caso, delle pertinenti
+parti dell’allegato IIIA della direttiva 98/8/CE102; là dove, per la classificazione e l’etichettatura, l’allegato IIA o IVA della direttiva 98/8/CE fa riferimento ad altre normative del diritto europeo, si applicano gli articoli 35 e 38;
 
 g.
 
@@ -3458,9 +3467,9 @@ una scheda di dati di sicurezza secondo l’articolo 40, se del caso.
 
 Aggiornato dal n. II cpv. 2 dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007
 (RU 2007 851).
-100 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
+101 Modificato dalla direttiva 2006/50/CE che modifica gli all. IVA e IVB della direttiva
 98/8/CE (GU L 142 del 30.5.2006, pag. 6).
-101 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
+102 GU L 123 del 24 apr. 1998, pag. 1. I testi degli atti normativi dell’UE menzionati nella
 presente O sono ottenibili dietro fattura presso l’Organo di notifica per i prodotti chimici,
 3003 Berna, possono essere visionati gratuitamente oppure consultati all’indirizzo
 Internet www.cheminfo.ch.
