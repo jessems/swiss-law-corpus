@@ -3,177 +3,293 @@ jurisdiction: "BE"
 number: "152.221.171.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/126937/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/126952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22685"
 format: "pdf"
 ---
 
+1
+
 152.221.171.1
-27. November 1997
 
 Direktionsverordnung
-über die Delegation von Befugnissen der Finanzdirektion (DelV FIN)
+über die Delegation von Befugnissen der Finanzdirektion * (DelDV FIN)
+vom 27.11.1997 (Stand 01.02.2009)
+
 Die Finanzdirektion des Kantons Bern,
-gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und
-der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]), Artikel 11 des Gesetzes vom 5. November 1992
-über das öffentliche Dienstrecht (Personalgesetz, PG) [Aufgehoben durch Personalgesetz vom 16. 9. 2004;
-BSG 153.01], Artikel 5 und Artikel 11 der Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht
-(Personalverordnung, PV) [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt
-Personalverordnung vom 18. 5. 2005; BSG 153.011.1], Artikel 57 der Gehaltsverordnung vom 26. Juni 1996
-(GehV) [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5.
-2005; BSG 153.011.1] und Artikel 153 der Verordnung vom 3. Dezember 2003 über die Steuerung von
-Finanzen und Leistungen (FLV [BSG 621.1]), [Ingress Fassung vom 21. 1. 2005]
+gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
+des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)), Artikel
+19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG 2)), Artikel 2
+Absatz 3, Artikel 8 Absatz 2, Artikel 12 Absatz 1, Artikel 14 Absatz 1 Buchstabe
+b, Artikel 19 Buchstabe b, Artikel 28, Artikel 38 Absatz 1, Artikel 59, Artikel 85
+Absatz 1, Artikel 99 Absatz 1, Artikel 107, Artikel 113 Absatz 1, Artikel 118, Artikel 128 Absatz 2, Artikel 129 Absatz 1, Artikel 157 Absatz 1 und Artikel 175 Absatz 2 Buchstabe b der Personalverordnung vom 18. Mai 2005 (PV 3)) sowie Artikel 153 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV4)), *
 beschliesst:
-I. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Zweck
-Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen innerhalb der
-Finanzdirektion.
-II. Delegationen im Personalwesen
+1
+Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen innerhalb der Finanzdirektion.
+
+2 Delegationen im Personalwesen
 Art. 2
 Regierungsrat
-Der Regierungsrat ist zuständig für die Ernennung der Kaderstellen gemäss Artikel 14 Absatz 1 der
-Organisationsverordnung der Finanzdirektion [BSG 152.221.171] vom 18. Oktober 1995.
+1
+Der Regierungsrat ist zuständig für die Ernennung der Kaderstellen gemäss
+Artikel 14 Absatz 1 der Organisationsverordnung der Finanzdirektion 5) vom 18.
+Oktober 1995.
+
+1)
+
+BSG 152.01
+BSG 153.01
+3)
+BSG 153.011.1
+4)
+BSG 621.1
+5)
+BSG 152.221.171
+* Änderungstabellen am Schluss des Erlasses
+98-3
+2)
+
+152.221.171.1
+
+2
+
 Art. 3
 Begründung, Beendigung von Dienstverhältnissen
-1 Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen oder die Amtsvorsteher
+1
+Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen
+oder die Amtsvorsteher sind unter Vorbehalt von Absatz 4 zuständig für die Begründung und die Beendigung der Anstellungsverhältnisse in ihrem Zuständigkeitsbereich.
+2
 
-sind unter Vorbehalt von Absatz 4 zuständig für die Begründung und die Beendigung der
-Anstellungsverhältnisse in ihrem Zuständigkeitsbereich.
-2 Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
-3 Eine Weiterdelegation der Befugnis nach Absatz 1 an unterstellte Organisationseinheiten ist nur bei der
+Im Verhinderungsfall kommt die Befugnis nach Absatz 1 den Stellvertreterinnen und Stellvertretern zu.
+3
 
-Steuerverwaltung bis auf Stufe Geschäftsbereich zulässig. [Fassung vom 21. 1. 2005]
-4 Für die nachfolgend aufgeführten Stellen muss vor der Stellenbesetzung die Zustimmung der
+Eine Weiterdelegation der Befugnis nach Absatz 1 an unterstellte Organisationseinheiten ist nur bei der Steuerverwaltung bis auf Stufe Geschäftsbereich
+zulässig. *
+4
 
-Finanzdirektorin oder des Finanzdirektors eingeholt werden: [Fassung vom 1. 11. 2000]
+Die Besetzung folgender Stellen bedarf der vorgängigen Zustimmung der Finanzdirektorin oder des Finanzdirektors: *
 a
+b
+c
 
 Amtsvorsteher-Stellvertreterin oder -Stellvertreter,
-
-b
-
-Vorsteherinnen oder Vorsteher von Geschäftsbereichen und Abteilungen, [Fassung vom 21. 1.
-2005]
-
-c
-
-Bereichsleiterin oder -leiter des Generalsekretariats, [Fassung vom 1. 11. 2000]
-
-d
-
+Vorsteherinnen oder Vorsteher von Geschäftsbereichen und Abteilungen
+der Ämter,
 Leiterin oder Leiter der Zweigstelle Staatspersonal der Ausgleichskasse.
 
-e ... [Aufgehoben am 21. 1. 2005]
-und
-f
-Art. 4
+Art. 4 *
 Personalrechtliche Bewilligungen
+1
+Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen
+oder die Amtsvorsteher sind unter Vorbehalt von Absatz 2 zuständig für alle
+weiteren Entscheide, die gemäss der Personalverordnung durch dazu ermächtigte Organisationseinheiten getroffen werden dürfen (Art. 8 Abs. 2, Art. 12 Abs.
+1, Art. 28, Art. 38 Abs. 1, Art. 59, Art. 85 Abs. 1, Art. 99 Abs. 1, Art. 107, Art. 113
+Abs. 1, Art. 118, Art. 128 Abs. 2, Art. 129 Abs. 1, Art. 157 Abs. 1 und Art. 175
+Abs. 2 Bst. b PV).
+2
 
-Folgende Kompetenzen der Finanzdirektion werden ebenfalls an die Ämter delegiert:
-a
+Die Ermächtigung gemäss Absatz 1 gilt nicht für die Ausdehnung oder Einschränkung des Jahresarbeitszeitsaldos (Art. 129 Abs. 1 PV) von Personen,
+die den Amtsvorsteherinnen oder -vorstehern direkt unterstellt sind. Über entsprechende Anträge der Ämter entscheidet die Generalsekretärin oder der Generalsekretär.
+3
 
-Bewilligung der Arbeitsleistung ausserhalb des Dienstortes (Art. 3c Abs. 2 PV) [Aufgehoben durch
-Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG
-153.011.1]
+Die Ämter legen Anträge zur Einreihung einer neu geschaffenen Stelle in die
+Gehaltsklassen oder zur Veränderung einer Einreihung (Art. 42 und 43 PV)
+dem Generalsekretariat zur Stellungnahme vor.
 
-b
+3
 
-Abweichung vom ordentlichen Arbeitszeitsystem (Art. 23 Abs. 2 PV)
+152.221.171.1
 
-c
-
-Gewährung von bezahltem Urlaub bis zu 20 Tagen (Art. 45 PV)
-
-d
-
-Gewährung von unbezahltem Urlaub (Art. 46 Abs. 1 PV)
-
-e
-
-Bewilligung zur dienstlichen Benützung privater Fahrzeuge (Art. 57 GehV) [Aufgehoben durch
-Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG
-153.011.1]
-
-III. Ausgabenbefugnisse
+3 Ausgabenbefugnisse
 Art. 5
 Finanzdirektor, Finanzdirektorin
-Die Finanzdirektorin oder der Finanzdirektor bewilligt folgende Ausgaben: [Fassung vom 21. 1. 2005]
-a
-
-neue einmalige Ausgaben
-von 200 001 bis 500 000 Franken [Fassung vom 21. 1. 2005]
-
+1
+Die Finanzdirektorin oder der Finanzdirektor bewilligt folgende Ausgaben: *
+a*
 b
-
-neue wiederkehrende Ausgaben
-von 50 001 bis 100 000 Franken
-
 c
-
-gebundene einmalige Ausgaben
-von 200 001 bis 1 000 000 Franken
-
 d
 
-gebundene wiederkehrende Ausgaben
-von 100 001 bis 200 000 Franken
+neue einmalige Ausgaben von 200 001 bis 500 000 Franken
+neue wiederkehrende Ausgaben von 50 001 bis 100 000 Franken
+gebundene einmalige Ausgaben von 200 001 bis 1 000 000 Franken
+gebundene wiederkehrende Ausgaben von 100 001 bis 200 000 Franken
 
 Art. 6
 Delegation von Ausgabenbefugnissen
-1 Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen oder Amtsvorsteher der
-
-Finanzdirektion bewilligen
-a
-
-neue einmalige Ausgaben
-bis 200 000 Franken [Fassung vom 21. 1. 2005]
-
+1
+Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen
+oder Amtsvorsteher der Finanzdirektion bewilligen
+a * neue einmalige Ausgaben bis 200 000 Franken
 b
-
-neue wiederkehrende Ausgaben
-bis 50 000 Franken
-
+neue wiederkehrende Ausgaben bis 50 000 Franken
 c
-
-gebundene einmalige Ausgaben
-bis 200 000 Franken
-
+gebundene einmalige Ausgaben bis 200 000 Franken
 d
-
-gebundene wiederkehrende Ausgaben
-bis 100 000 Franken
-
-2 Diese Ausgabenbefugnisse erstrecken sich im Verhinderungsfall auch auf die Stellvertreterinnen oder
-
-Stellvertreter.
-Art. 7 [Fassung vom 21. 1. 2005]
+gebundene wiederkehrende Ausgaben bis 100 000 Franken
+2
+Diese Ausgabenbefugnisse erstrecken sich im Verhinderungsfall auch auf die
+Stellvertreterinnen oder Stellvertreter.
+Art. 7 *
 Subdelegation
-Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen oder Amtsvorsteher können
-ihre Ausgabenbefugnisse innerhalb ihres Zuständigkeitsbereichs ganz oder teilweise an die
-stellvertretenden Generalsekretärinnen oder stellvertretenden Generalsekretäre bzw. Vorsteherinnen oder
-Vorsteher von Geschäftsbereichen oder Abteilungen delegieren.
-IV. Übergangs- und Schlussbestimmungen
+1
+Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen
+oder Amtsvorsteher können ihre Ausgabenbefugnisse innerhalb ihres Zuständigkeitsbereichs ganz oder teilweise an die stellvertretenden Generalsekretärinnen oder stellvertretenden Generalsekretäre bzw. Vorsteherinnen oder Vorsteher von Geschäftsbereichen oder Abteilungen delegieren.
+
+4 Übergangs- und Schlussbestimmungen
 Art. 8
 Hängige Anstellungsverfahren
-
+1
 Diese Verordnung gilt für alle zum Zeitpunkt des Inkrafttretens hängigen Anstellungsverfahren.
 Art. 9
 Aufhebung von bisherigen Verfügungen
-Die Verfügung des Finanzdirektors vom 4. November 1996 betreffend die Ernennung von Mitarbeiterinnen
-und Mitarbeitern sowie die Verfügung des Finanzdirektors vom 1. Juli 1993 über die Finanzkompetenzen
-innerhalb der Finanzdirektion werden aufgehoben.
+1
+Die Verfügung des Finanzdirektors vom 4. November 1996 betreffend die Ernennung von Mitarbeiterinnen und Mitarbeitern sowie die Verfügung des Finanzdirektors vom 1. Juli 1993 über die Finanzkompetenzen innerhalb der Finanzdirektion werden aufgehoben.
+
+152.221.171.1
+
+4
+
 Art. 10
 Inkrafttreten
+1
 Diese Verordnung tritt auf den 1. Februar 1998 in Kraft.
+
 Bern, 27. November 1997
+
 Der Finanzdirektor: Hans Lauri
-Anhang
-27.11.1997 DV
-BAG 98–3, in Kraft am 1. 2. 1998
-Änderungen
-1.11.2000 DV
-BAG 00–117, in Kraft am 1. 1. 2001
-21.1.2005 DV
-BAG 05–10, in Kraft am 1. 4. 2005
+
+5
+
+152.221.171.1
+
+Änderungstabelle - nach Beschluss
+Beschluss
+27.11.1997
+21.01.2005
+21.01.2005
+21.01.2005
+21.01.2005
+21.01.2005
+17.12.2008
+17.12.2008
+17.12.2008
+17.12.2008
+
+Inkrafttreten
+01.02.1998
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+01.02.2009
+01.02.2009
+01.02.2009
+01.02.2009
+
+Element
+Erlass
+Art. 3 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a
+Art. 6 Abs. 1, a
+Art. 7
+Erlasstitel
+Ingress
+Art. 3 Abs. 4
+Art. 4
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+98-3
+05-10
+05-10
+05-10
+05-10
+05-10
+09-13
+09-13
+09-13
+09-13
+
+152.221.171.1
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Ingress
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 4
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a
+Art. 6 Abs. 1, a
+Art. 7
+
+Beschluss
+27.11.1997
+17.12.2008
+17.12.2008
+21.01.2005
+17.12.2008
+17.12.2008
+21.01.2005
+21.01.2005
+21.01.2005
+21.01.2005
+
+Inkrafttreten
+01.02.1998
+01.02.2009
+01.02.2009
+01.04.2005
+01.02.2009
+01.02.2009
+01.04.2005
+01.04.2005
+01.04.2005
+01.04.2005
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+98-3
+09-13
+09-13
+05-10
+09-13
+09-13
+05-10
+05-10
+05-10
+05-10
