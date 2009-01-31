@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "561.100"
 title: "Legge sulla polizia"
 lang: "it"
-version: "2008-08-19"
-source: "https://www.lexfind.ch/tolv/113684/it"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/113693/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20973"
 format: "pdf"
 ---
+
+1.4.2.1: L sulla polizia - 12 dicembre 1989
 
 1.4.2.1
 Legge
@@ -40,7 +42,8 @@ Stato, che ne dispone attraverso il Dipartimento competente.
 2La vigilanza sugli atti di polizia giudiziaria è esercitata dal magistrato competente.
 Coercizione fisica
 1La coercizione ﬁsica è autorizzata per adempiere i compiti di polizia solo quando è
-Art. 3
+Art.
+3
 proporzionata allo scopo e alle circostanze.
 2Essa deve cessare immediatamente quando la resistenza è piegata.
 Ricorso alle armi. Casi autorizzati
@@ -67,7 +70,8 @@ importanti per la collettività.
 permettono.
 
 Legittimazione
-Art. 5
+Art.
+5
 Gli agenti che intervengono senza uniforme debbono dichiarare spontaneamente la propria
 appartenenza alla polizia; in tutti i casi, se richiesti, devono legittimarsi.
 Collaborazione
@@ -89,7 +93,8 @@ decisione.
 4Il fermo non deve superare la durata di 24 ore.
 Misure di identificazione
 1Misure di identiﬁcazione quali fotograﬁe e impronte possono essere prese sulle persone
-Art. 8
+Art.
+8
 indiziate, o per necessità di raﬀronto con tracce relative ad un crimine o ad un delitto, oppure in caso di
 dubbia identità.
 2A richiesta dell’interessato rivelatosi estraneo, tali misure di identiﬁcazione devono essere distrutte al
@@ -107,8 +112,9 @@ sicurezza immediata.
 contenere oggetti di provenienza delittuosa o atti a commettere reati.
 Allontanamento e divieto di rientro in
 ambito di violenza domestica
+[1]
 1
-Art. 9a1)
+Art. 9a
 L’uﬃciale di polizia può decidere l’allontanamento per dieci giorni di una persona dal suo
 domicilio e dalle sue immediate vicinanze, come pure vietarle l’accesso a determinati locali e luoghi, se lei
 rappresenta un serio pericolo per l’integrità ﬁsica, psichica o sessuale di altre persone facenti parte della
@@ -132,8 +138,24 @@ dell’autorità. Copia della decisione viene trasmessa immediatamente alle altr
 pretore, il quale esamina la decisione sulla base degli atti e può ordinare un dibattimento orale. Egli decide
 entro tre giorni. È applicabile la procedura prevista dagli articoli 376 e seguenti del Codice di procedura
 civile. Gli atti vengono intimati tramite polizia alla persona allontanata e giusta le norme dell’art. 124 del
-Codice di procedura civile alle altre parti.
 
+Codice di procedura civile alle altre parti.
+Registrazioni audio e video
+per l’identificazione dei veicoli
+[2] 1
+Art. 9b
+La polizia può eﬀettuare registrazioni audio e video mediante apparecchi di lettura automatica
+e di riconoscimento delle targhe dei veicoli, per l’identificazione di veicoli nell’ambito di operazioni di ricerca.
+2
+Le registrazioni devono essere distrutte dopo cento giorni, riservato il capoverso 3.
+3
+Le registrazioni possono essere comunicate solo alle autorità di perseguimento penale, alle autorità
+giudiziarie che trattano il caso e negli altri casi ﬁssati nella legge sulla protezione dei dati personali elaborati
+dalla polizia cantonale e dalle polizie comunali del 13 dicembre 1999.
+4Il Consiglio di Stato disciplina i particolari.
+5
+Per il resto, sono applicabili la legge sulla protezione dei dati personali del 9 marzo 1987 e la legge sulla
+protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del 13 dicembre 1999.
 Tasse e. ricompense
 1La polizia interviene gratuitamente.
 Art. 10
@@ -142,13 +164,18 @@ polizia a ﬁni privati può essere tenuto al pagamento di tasse a copertura dei
 regolamento; le spese della polizia per intervento ed inchiesta nei procedimenti penali e di contravvenzione
 sono attribuite e percepite dall’autorità che pronuncia sulla colpevolezza, secondo le rispettive norme di
 procedura.
+2a
+Contro le tasse prelevate dalla polizia cantonale è dato ricorso al Consiglio di Stato, le cui decisioni sono
+[3]
+impugnabili davanti al Tribunale cantonale amministrativo.
 3Interventi per compiti di polizia locale possono essere messi a carico dei Comuni che provvedono
 insufficientemente con mezzi propri.
 4Chi, in determinati casi, contribuisce alla prevenzione di reati e alla identiﬁcazione o all’arresto dei loro
 autori può essere indennizzato o ricompensato.
 Trasporto detenuti
-1
-Art. 10a2) Il Consiglio di Stato può trasferire a privati il compito di provvedere al trasporto intercantonale
+[4] 1
+Art. 10a
+Il Consiglio di Stato può trasferire a privati il compito di provvedere al trasporto intercantonale
 dei detenuti e alla relativa sorveglianza dei detenuti.
 2
 Le modalità, che devono rispettare i diritti e la dignità umana delle persone trasportate, sono stabilite da
@@ -156,32 +183,44 @@ contratti o accordi separati.
 Misure contro la violenza in occasione
 di manifestazioni sportive.
 Competenza
-1
-Art. 10b3) L’ufficiale della polizia cantonale è competente:
+[5] 1
+Art. 10b
+L’ufficiale della polizia cantonale è competente:
 a) a vietare a una persona di accedere, in determinati orari, a un’area esattamente delimitata in prossimità
-di una manifestazione sportiva (art. 24b della legge federale sulle misure per la salvaguardia della
-sicurezza interna);
-b) a obbligare una persona a presentarsi alla polizia in determinati orari (art. 24d della legge federale);
-c) a sottoporre una persona a un fermo preventivo di polizia (art. 24e della legge federale) nel caso in cui
-la misura non copra un periodo temporale superiore a 10 giorni.
+di una manifestazione sportiva;
+b) a obbligare una persona a presentarsi alla polizia in determinati orari;
+c) a sottoporre una persona a un fermo preventivo di polizia.
 2
 Il Pretore, su proposta dell’uﬃciale della polizia cantonale, è competente a sottoporre una persona a un
-fermo preventivo di polizia (art. 24e della legge federale) nel caso in cui la misura copra un periodo
-temporale superiore a 10 giorni.
+fermo preventivo di polizia nel caso in cui la misura copra un periodo temporale superiore a 10 giorni.
 3
 Il Dipartimento competente definisce i confini delle singole aree vietate.
 4
 È competente il Pretore del luogo di residenza della persona interessata o in cui si temono atti violenti.
 Ricorsi
-1
-Art. 10c4) Contro i provvedimenti adottati dall’uﬃciale di polizia ai sensi dell’art. 10b cpv. 1 lett. a) e b) è
+[6] 1
+Art. 10c
+Contro i provvedimenti adottati dall’uﬃciale di polizia ai sensi dell’art. 10b cpv. 1 lett. a) e b) è
 dato ricorso al Dipartimento competente, le cui decisioni possono essere impugnate davanti al Tribunale
 cantonale amministrativo.
 2
 Contro la misura del fermo preventivo di polizia è dato ricorso al Tribunale cantonale amministrativo.
+Misure contro la violenza in altre manifestazioni
+[7] 1
+Art. 10d
+L’uﬃciale della polizia cantonale è competente a adottare le misure indicate nell’articolo 10b
+capoverso 1, qualora sia necessario per prevenire atti violenti o danni alle persone o alle cose in altre
+manifestazioni; per l’adozione di queste misure sono applicabili per analogia i criteri in materia di violenza in
+occasione di manifestazioni sportive.
+2
+
+2
+
+L’articolo 10b capoversi 2 e 4 e l’articolo 10c sono applicabili per analogia; l’area vietata è stabilita
+dall’ufficiale della polizia cantonale nella decisione sul divieto di accesso all’area.
 Ricerca e salvataggio di persone disperse
-1
-Art. 10d5)
+[8] 1
+Art. 10e
 L’uﬃciale di picchetto della polizia cantonale è competente a ordinare la sorveglianza del
 traffico delle telecomunicazioni allo scopo di ritrovare una persona dispersa.
 2
@@ -190,8 +229,9 @@ raccolti, è il Giudice dell’istruzione e dell’arresto.
 TITOLO II
 Organizzazione della polizia cantonale
 Composizione
+[9]
 1
-Art. 116)
+Art. 11
 La polizia cantonale è composta dallo Stato Maggiore, dalla Polizia Giudiziaria, dalla
 Gendarmeria (con compiti di Polizia Mobile e Polizia di Prossimità) e dai Servizi Generali.
 2
@@ -202,19 +242,18 @@ Ai funzionari tecnici e amministrativi integrati nell’organizzazione del corpo
 dipendenti dello Stato, non si applicano le disposizioni per gli agenti di polizia, riservati analoghi diritti e
 doveri connessi con le funzioni svolte.
 Ufficiali
+[10]
 1
-
-1
-
-Art. 127)
-Gli uﬃciali sono funzionari dirigenti del corpo che assicurano, in particolare, il coordinamento
-tra gendarmeria e polizia giudiziaria.
+Art. 12
+Gli uﬃciali sono funzionari dirigenti del corpo che assicurano, in particolare, il
+coordinamento tra gendarmeria e polizia giudiziaria.
 2
 Il comandante del corpo risponde, nei confronti del direttore del Dipartimento, per il funzionamento e la
 disciplina del corpo; egli assicura, con la cooperazione degli altri ufficiali, la direzione del corpo.
 Gendarmeria
+[11]
 1
-Art. 138)
+Art. 13
 La gendarmeria comprende aiutanti, sergenti maggiori, sergenti, caporali, appuntati e
 gendarmi.
 2
@@ -225,16 +264,18 @@ La polizia di prossimità deve essere svolta in collaborazione con le polizie co
 4
 Le strategie di polizia di prossimità sono coordinate dal comando della polizia cantonale, d’intesa con i
 responsabili delle polizie comunali.
-Polizia giudiziaria9)
+[12]
+Polizia giudiziaria
+[13]
 1
-Art. 1410)
+Art. 14
 La polizia giudiziaria comprende commissari e ispettori, oltre ai responsabili deﬁniti dal
 regolamento.
 2
 La polizia giudiziaria svolge prevalentemente compiti investigativi in abiti civili.
 Distribuzione nel territorio
-1
-Art. 1511)
+[14] 1
+Art. 15
 Il comando ha sede nel distretto di Bellinzona.
 2
 La polizia giudiziaria, oltre ad una sede principale per le sezioni specialistiche, dispone di sedi nei distretti
@@ -252,17 +293,20 @@ coordinamento tra le unità, in particolare tra polizia mobile, polizia di pross
 TITOLO III
 Statuto dell’agente di polizia cantonale - formazione permanente
 Principi
+
 1Il rapporto d’impiego degli agenti di polizia è regolato dalla legge sull’ordinamento degli
-Art. 16
+Art.
+16
 impiegati dello Stato e dei docenti; l’onere complessivo delle ore di lavoro corrisponde a quello dei
 funzionari.
 2Gli agenti sono tenuti alla particolare disciplina richiesta dal servizio di polizia.
 3Gli agenti esercitano i compiti di polizia anche fuori dai turni di servizio, quando le circostanze lo
 richiedono.
 4La funzione di agente di polizia, anche se svolta a tempo parziale, esclude ogni altra attività professionale.
+
 Assunzione degli ufficiali
-1
-Art. 1712)
+[15] 1
+Art. 17
 Gli uﬃciali sono assunti per pubblico concorso, aperto ad agenti di gendarmeria o di polizia
 giudiziaria e a candidati esterni con titolo accademico o con altra formazione adeguata.
 2
@@ -278,19 +322,19 @@ adempiono i requisiti di età, costituzione fisica e altri previsti dal bando di
 quelli che potranno sostenere l’esame di ammissione.
 3L’esame di ammissione è sostenuto davanti ad una commissione nominata dal Consiglio di Stato.
 Scuola aspiranti gendarmi
-
 1Una scuola per aspiranti gendarmi è organizzata nell’ambito del corpo e diretta da un ufficiale.
 Art. 19
 2Il Consiglio di Stato decide:
 l’ammissione alla scuola, visti i risultati dell’esame;
 il licenziamento immediato dalla scuola per inidoneità;
 la retribuzione e in genere lo statuto degli aspiranti durante la scuola.
-
 Nomine
+[16]
 1
-Art. 2013)
-La nomina a gendarme avviene, al termine della scuola aspiranti conclusa con successo, con
-il rilascio, mediante la firma del relativo attestato, della Dichiarazione di fedeltà alla Costituzione e alle leggi.
+Art. 20
+La nomina a gendarme avviene, al termine della scuola aspiranti conclusa con successo,
+con il rilascio, mediante la ﬁrma del relativo attestato, della Dichiarazione di fedeltà alla Costituzione e alle
+leggi.
 2
 La nomina a ispettore di polizia giudiziaria avviene per concorso ed esame fra gli agenti idonei della
 gendarmeria.
@@ -304,8 +348,8 @@ agente. Ad esse si provvede con corsi e periodi di formazione all’interno e al
 compreso il servizio presso polizie di altri Cantoni e di altri Stati.
 Promozioni e trasferimenti
 1
-
-Art. 2214)
+[17]
+Art. 22
 Il grado è attribuito agli uﬃciali con l’assunzione o tramite promozione, conformemente alla
 pianta organica e alle funzioni assunte.
 2
@@ -320,13 +364,22 @@ Il trasferimento periodico di sede o di servizio può essere prescritto, partico
 carriera, allo scopo di migliorare l’esperienza degli agenti e la funzionalità del lavoro della polizia.
 Competenze nella gestione del personale
 1Il regolamento determina le attribuzioni del Dipartimento e del comandante in materia di
-Art. 23
+Art.
+23
 gestione del personale, di regola come istanza non definitiva.
 2La delega può estendersi alle decisioni disciplinari di prima istanza nei casi meno gravi.
+
 Fine del rapporto
 Art. 24
 Gli agenti che lasciano di propria volontà il corpo nei due anni successivi alla scuola per aspiranti
 possono essere tenuti al rimborso dei costi dell’istruzione.
+[18]
+TITOLO IIIA
+Rimedi di diritto
+Autorità di ricorso
+[19]
+Art. 24a
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 TITOLO IV
 Polizie comunali
 Generalità
@@ -348,7 +401,6 @@ dal Dipartimento alle polizie comunali per reati minori e ricorrenti e in dirett
 cantonale; il magistrato non può servirsi direttamente delle polizie comunali per l’assunzione di informazioni
 o mezzi di prova.
 Collaborazione con la polizia cantonale
-
 1Per i controlli di prevenzione, la cattura di ricercati e in genere quando le circostanze lo esigono,
 Art. 27
 le polizie comunali rinforzano la polizia cantonale.
@@ -359,10 +411,10 @@ rientra nei compiti di cui all’art. 1; sulle informazioni ricevute dalla poliz
 tenute al segreto d’ufficio, anche nei confronti delle autorità comunali.
 4Se il Municipio chiede l’intervento della polizia cantonale per compiti di polizia locale, deve subordinare ad
 essa gli agenti di polizia comunale di cui dispone.
-
 Strutture miste
-1
-Art. 27a15) I compiti di polizia di prossimità possono essere svolti da agenti di polizia cantonale in
+[20] 1
+Art. 27a
+I compiti di polizia di prossimità possono essere svolti da agenti di polizia cantonale in
 collaborazione con agenti delle polizie comunali opportunamente formati, organizzati in strutture miste.
 2
 Il Consiglio di Stato, nell’intento di favorire la regionalizzazione del servizio di polizia, sancisce i termini
@@ -374,104 +426,85 @@ Art. 28
 Il Consiglio di Stato emana le norme necessarie per l’esecuzione di questa legge.
 Art. 29
 
-...16)
+...
 
 Legge speciale
-Art. 3017) La protezione dei dati personali nell’ambito delle attività di polizia è disciplinata dalla legge sulla
-protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del 13.12.1999.
+[22]
+Art. 30
+
+[21]
+
+La protezione dei dati personali nell’ambito delle attività di polizia è disciplinata dalla legge
+
+sulla protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del 13.12.1999.
 Art. 31
 
-…18)
+…
+
+[23]
 
 Norme transitorie
-Art. 3219) Il Consiglio di Stato, entro tre anni dall’entrata in vigore della presente legge, rende conto delle
+[24]
+Art. 32
+Il Consiglio di Stato, entro tre anni dall’entrata in vigore della presente legge, rende conto delle
 sperimentazioni fatte e propone gli adattamenti di legge necessari all’integrazione tra polizia cantonale e
 polizie comunali nello svolgimento dei compiti di polizia di prossimità.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 33
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 20)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. [25]
 
 Pubblicata nel BU 1990, 57.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
+[25]
 
 Art. introdotto dalla L 27.2.2007; in vigore dal 1.1.2008 - BU 2007, 607.
-
-2)
-
+Art. introdotto dalla L 13.11.2007; in vigore dal 1.2.2009 - BU 2009, 51.
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 Art. introdotto dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 40.
-
-3)
-
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47; precedente modifica: BU 2008, 203.
 Art. introdotto dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 203.
-
-4)
-
-Art. introdotto dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 203.
-
-5)
-
-Art. introdotto dalla L 23.6.2008; in vigore dal 19.8.2008 - BU 2008, 503.
-
-6)
-
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47.
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47; precedente modifica: BU 2008, 503.
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-7)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-8)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-9)
-
 Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-10)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-11)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-12)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-13)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-14)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-15)
-
+Titolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1. 2009 - BU 2009, 21.
 Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-16)
-
 Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-17)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-18)
-
 Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-19)
-
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-
-20)
-
 Entrata in vigore: 1° gennaio 1990 - BU 1990, 57.
