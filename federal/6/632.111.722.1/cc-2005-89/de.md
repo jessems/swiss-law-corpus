@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20080801-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EFD
 über die anwendbaren beweglichen Teilbeträge
 bei der Einfuhr von Erzeugnissen aus
 Landwirtschaftsprodukten
-vom 27. Januar 2005 (Stand am 1. August 2008)
+vom 27. Januar 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 22. Dezember 20041 über
@@ -886,5 +886,5 @@ mit EU- und EFTA-Mitgliedstaaten (SR 632.421.0).
 
 4
 
-Fassung gemäss Ziff. I der V des EFD vom 22. Juli 2008, in Kraft seit 1. Aug. 2008
-(AS 2008 3737).
+Fassung gemäss Ziff. I der V des EFD vom 26. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 473).
