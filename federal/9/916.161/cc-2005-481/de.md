@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2008-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20081215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20081215-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Inverkehrbringen von Pflanzenschutzmitteln
 (Pflanzenschutzmittelverordnung, PSMV)
-vom 18. Mai 2005 (Stand am 15. Dezember 2008)
+vom 18. Mai 2005 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -467,7 +467,7 @@ Gesuchs in einer Amtssprache abgefasst sein.
 
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911)..
+in Kraft seit 1. Okt. 2008 (SR 814.911).
 
 7
 
@@ -1616,8 +1616,10 @@ Sicherheitsdatenblatt
 1 Für
 
 Pflanzenschutzmittel müssen Sicherheitsdatenblätter sinngemäss nach den
-Artikeln 52–55 ChemV55 erstellt und abgegeben werden; die Bewilligungsinhaberin
-nach dieser Verordnung entspricht der Herstellerin nach der ChemV.56
+Artikeln 52–55 ChemV55 erstellt und abgegeben werden; die Expositionsszenarien
+gemäss Artikel 53 Absatz 1bis ChemV müssen dabei nicht beigefügt werden. Die
+Bewilligungsinhaberin nach dieser Verordnung entspricht der Herstellerin nach der
+ChemV.56
 2 Die Sicherheitsdatenblätter müssen nach Artikel 56 ChemV aufbewahrt werden.
 
 53
@@ -1630,8 +1632,8 @@ Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (SR 814.911).
 SR 813.11
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
+Fassung gemäss Anhang Ziff. 3 der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS
+2009 401).
 
 23
 
