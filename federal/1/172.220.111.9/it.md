@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20080701-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale impiegato per la promozione
 della pace, il rafforzamento dei diritti dell’uomo
 e l’aiuto umanitario
 (OPers-PRA)
-del 2 dicembre 2005 (Stato 1° luglio 2008)
+del 2 dicembre 2005 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale
@@ -402,17 +402,20 @@ Aumenti di stipendio
 
 un anno d’impiego oppure se la persona assume una funzione attribuita a una classe
 di stipendio superiore.
-2 Gli
+2 Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’artico-
 
-aumenti di stipendio non possono superare l’evoluzione prevista dall’articolo 39 capoverso 2 OPers12 per il livello di valutazione A. Quando la persona
-assume una funzione attribuita a una classe di stipendio superiore, il servizio competente può derogare a questa regola se lo stipendio non corrisponde al valore effettivo
-della funzione.
-
+lo 39 capoverso 3 OPers12 per il livello di valutazione 3. Quando la persona assume
+una funzione attribuita a una classe di stipendio superiore, il servizio competente
+può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della
+funzione.13
 12
+13
 
 6
 
 RS 172.220.111.3
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 
 Promozione della pace, rafforzamento dei diritti dell’uomo
 e aiuto umanitario
@@ -471,9 +474,9 @@ Art. 20
 Indennità versate da terzi
 
 Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi
-devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers13.
+devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers14.
 
-13
+14
 
 RS 172.220.111.3
 
@@ -486,11 +489,11 @@ Personale federale
 Sezione 3: Prestazioni sociali
 Art. 21
 
-Cassa pensione14
+Cassa pensione15
 
 1 Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pen-
 
-sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200715 per gli impiegati e gli aventi diritto alle
+sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200716 per gli impiegati e gli aventi diritto alle
 rendite della cassa di previdenza della Confederazione.
 2 Se il salario annuo determinante di un dipendente della Confederazione subisce
 
@@ -511,7 +514,7 @@ Assicurazione
 
 1 Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale
 
-del 19 giugno 199216 sull’assicurazione militare.
+del 19 giugno 199217 sull’assicurazione militare.
 2 Il DFAE coordina, d’intesa con il DFF, la conclusione di eventuali assicurazioni
 
 complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non
@@ -533,10 +536,10 @@ Vacanze
 sentono, il servizio competente può concedere eccezionalmente una settimana di
 vacanza supplementare a partire dal compimento del 50° anno di età.
 
-14
-
 15
+
 16
+17
 
 8
 
@@ -673,7 +676,7 @@ Spese di viaggio
 1 Il servizio competente assume i costi del viaggio diretto andata e ritorno, calcolati
 
 in conformità degli articoli 45, 46 e 47 capoverso 1 dell’ordinanza del DFF del
-6 dicembre 200117 concernente l’ordinanza sul personale federale (O-OPers).
+6 dicembre 200118 concernente l’ordinanza sul personale federale (O-OPers).
 2 Se i costi effettivi di un viaggio autorizzato con il proprio veicolo superano, per-
 
 nottamenti e pasti compresi, i costi del volo diretto, il servizio competente versa al
@@ -682,7 +685,7 @@ capoverso 1.
 3 Il servizio competente non assume costi di viaggio quando è data la possibilità di
 
 viaggiare gratuitamente.
-17
+18
 
 10
 
@@ -742,13 +745,13 @@ Costi di formazione dei figli
 
 massimo di 24 000 franchi all’anno per figlio se il contratto di lavoro prevede
 espressamente il ricongiungimento familiare sul luogo d’impiego ed è versato un
-assegno di custodia conformemente all’articolo 51 OPers18.
+assegno di custodia conformemente all’articolo 51 OPers19.
 2 Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del
 
-20 settembre 200219 concernente l’ordinanza sul personale federale (O-OPersDFAE).
+20 settembre 200220 concernente l’ordinanza sul personale federale (O-OPersDFAE).
 
-18
 19
+20
 
 RS 172.220.111.3
 RS 172.220.111.343.3
@@ -797,8 +800,8 @@ Art. 37
 Responsabilità
 
 La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo
-195820 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
-legge militare del 3 febbraio 1995 e dal codice penale militare21.
+195821 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
+legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 192722.
 Art. 38
 
 Segreto d’ufficio
@@ -808,8 +811,8 @@ Segreto d’ufficio
 partecipato a un impiego a divulgare esperienze di servizio. Gli interessi della Confederazione e di altri Paesi o organizzazioni coinvolti nell’impiego devono essere
 salvaguardati all’atto del rilascio dell’autorizzazione nonché dal resoconto da parte
 del personale.
-20
 21
+22
 
 12
 
@@ -850,28 +853,28 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 aprile 199622 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+L’ordinanza del 24 aprile 199623 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
 
 Art. 42
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 3 luglio 200123 sul personale federale (OPers)
+1. Ordinanza del 3 luglio 200124 sul personale federale (OPers)
 Art. 1 cpv. 2 lett. f
 …
-2. Ordinanza del 18 dicembre 200224 sull’assicurazione degli impiegati
+2. Ordinanza del 18 dicembre 200225 sull’assicurazione degli impiegati
 dell’Amministrazione federale nella Cassa pensione della Confederazione
 PUBLICA (OAIP)
 Art. 1 cpv. 2 lett. d
 …
 
-22
 23
 24
+25
 
 [RU 1996 1343, 1999 2449, 2001 121]
-RS 172.220.111.3. La modifica qui appresso è stata inserita nell’O menzionata.
+RS 172.220.111.3. La modifica qui appresso è inserita nell’O menzionata.
 [RU 2003 241, 2005 3 9 4595 all. n. 5 5607 art. 42 n. 2, 2007 7017 art. 5. RU 2007 2871
 all. n. I 2].
 
@@ -1049,7 +1052,8 @@ Fascia di funzione 3
 Classi di stipendio di riferimento 15–17
 Impiegati con formazione ed esperienza necessarie e con formazione specifica, che
 sono chiamati a svolgere, in un contesto internazionale e in modo indipendente,
-lavori qualificati per i quali sono richieste estese competenze tecniche oppure che dirigono un gruppo più grande con competenze estese.
+lavori qualificati per i quali sono richieste estese competenze tecniche oppure che
+dirigono un gruppo più grande con competenze estese.
 Ne fanno parte ad esempio agenti della polizia militare con una formazione di polizia, personale infermieristico ND II, capi del servizio amministrativo, capo cuochi.
 Fascia di funzione 4
 Classi di stipendio di riferimento 18–21

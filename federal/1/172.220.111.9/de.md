@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)"
 short: "PVFMH"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20080701-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ die humanitäre Hilfe
 172.220.111.9
 
 (PVFMH)
-vom 2. Dezember 2005 (Stand am 1. Juli 2008)
+vom 2. Dezember 2005 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes
@@ -388,10 +388,10 @@ Lohnerhöhungen
 1 Die zuständige Stelle kann Lohnerhöhungen frühestens nach einem Jahr Einsatz
 
 oder bei der Übernahme einer höher bewerteten Funktion vornehmen.
-2 Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung bei Leistungen
+2 Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung der Beurtei-
 
-der Beurteilungsstufe A nach Artikel 39 Absatz 2 BPV12. Bei Übernahme einer
-höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der Lohn im Verhältnis zum Funktionswert zu tief liegt.
+lungsstufe 3 nach Artikel 39 Absatz 3 BPV12. Bei Übernahme einer höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der
+Lohn im Verhältnis zum Funktionswert zu tief liegt.13
 3 Angestellte des Bundes nach Artikel 12 Absatz 2 erhalten eine Lohnerhöhung nach
 
 Absatz 2 nur dann, wenn sich der Einsatz über den Jahreswechsel erstreckt. Die
@@ -416,10 +416,13 @@ Höchstbetrag der Lohnklasse nach Arbeitsvertrag oder dem individuellen Lohn und
 dem Höchstbetrag der höher bewerteten Funktion.
 
 12
+13
 
 6
 
 SR 172.220.111.3
+Fassung gemäss Ziff. I 5 der V über Optimierungen im Lohnsystem des Bundespersonals
+vom 5. Nov. 2008, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
@@ -462,24 +465,24 @@ Zulagen Dritter
 Bezahlen ein Staat, eine internationale Organisation oder Dritte Zulagen, so muss
 dies der zuständigen Stelle unverzüglich gemeldet werden. Solche anderweitigen
 Zulagen werden an die Zulagen nach dieser Verordnung und nach den Artikeln 44
-und 51 BPV13 angerechnet.
+und 51 BPV14 angerechnet.
 
 3. Abschnitt: Sozialleistungen
-Art. 2114
+Art. 2115
 
 Pensionskasse
 
 1 Das Personal wird während des Arbeitsverhältnisses bei der Pensionskasse des
 
 Bundes PUBLICA nach den Bestimmungen des Vorsorgereglements vom 15. Juni
-200715 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund
+200716 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund
 versichert.
 2 Ändert sich wegen eines Einsatzes einer beim Bund angestellten Person der mass-
 
 gebende Jahreslohn, so wird unabhängig von der Einsatzdauer der versicherte Verdienst neu festgelegt.
-13
 14
 15
+16
 
 SR 172.220.111.3
 Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
@@ -503,7 +506,7 @@ Art. 22
 
 Versicherung
 
-1 Das Personal ist nach dem Bundesgesetz vom 19. Juni 199216 über die Militär-
+1 Das Personal ist nach dem Bundesgesetz vom 19. Juni 199217 über die Militär-
 
 versicherung gegen Krankheit und Unfall versichert.
 2 Das EDA koordiniert im Einvernehmen mit dem EFD den Abschluss allfälliger
@@ -521,10 +524,12 @@ Art. 24
 
 Ferien
 
-1 Das Personal hat Anspruch auf sechs Wochen Ferien pro Jahr. Wenn es die Um-
+1 Das
 
-stände gebieten, kann die zuständige Stelle ausnahmsweise ab dem vollendeten
+Personal hat Anspruch auf sechs Wochen Ferien pro Jahr. Wenn es die
+Umstände gebieten, kann die zuständige Stelle ausnahmsweise ab dem vollendeten
 50. Altersjahr eine zusätzliche Ferienwoche gewähren.
+
 2 Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen
 Schweizer Feiertage, die auf einen Werktag fallen, können durch Freizeit kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
 3 Gewähren ein anderer Staat, eine internationale Organisation oder Dritte weniger
@@ -542,7 +547,7 @@ Ferienreise
 Personal hat Anspruch auf zwei bezahlte Ferienreisen pro zwölf Monate
 Auslandeinsatz. Die erste Reise kann frühestens nach drei vollendeten Einsatzmonaten bezogen werden.
 
-16
+17
 
 8
 
@@ -653,7 +658,7 @@ Reisekosten
 1 Die zuständige Stelle übernimmt die Reisekosten für den direkten Hin- und Rück-
 
 weg. Diese werden nach den Artikeln 45, 46 und 47 Absatz 1 der Verordnung des
-EFD vom 6. Dezember 200117 zur Bundespersonalverordnung (VBPV) berechnet.
+EFD vom 6. Dezember 200118 zur Bundespersonalverordnung (VBPV) berechnet.
 2 Übersteigen
 
 die tatsächlichen Kosten der bewilligten Reise mit dem privaten
@@ -680,7 +685,7 @@ nung.
 4 Wenn ein Teil des Gepäcks am Einsatzort sofort gebraucht wird, kann er bis
 
 höchstens 50 kg als Übergepäck mitgenommen werden.
-17
+18
 
 10
 
@@ -720,8 +725,8 @@ Ausbildungskosten der Kinder
 
 Kinder bis zum Höchstbetrag von 24 000 Franken pro Jahr und Kind, sofern der
 Familiennachzug an den Einsatzort ausdrücklich im Arbeitsvertrag erwähnt ist und
-eine Betreuungszulage nach Artikel 51 BPV18 ausgerichtet wird.
-2 Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 200219 zur
+eine Betreuungszulage nach Artikel 51 BPV19 ausgerichtet wird.
+2 Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 200220 zur
 
 Bundespersonalverordnung (VBPV-EDA) gelten sinngemäss.
 Art. 34
@@ -744,13 +749,9 @@ aufkommt.
 2 Gelangen private Motorfahrzeuge zum Einsatz, so gelten die Richtlinien des EFD
 
 vom 12. März 2001 für die dienstliche Benützung privater Fahrzeuge.
-3 Die
 
-zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes
-weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie
-
-18
 19
+20
 
 SR 172.220.111.3
 SR 172.220.111.343.3
@@ -761,6 +762,10 @@ SR 172.220.111.343.3
 
 Bundespersonal
 
+3 Die
+
+zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes
+weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie
 bestimmt im Einzelfall den monatlichen Betrag. Dieser darf 5000 Franken nicht
 übersteigen und wird höchstens während eines Jahres gewährt.
 Art. 36
@@ -778,7 +783,8 @@ Verantwortlichkeit
 
 Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für
 Personen in militärischen Einsätzen nach dem Militärgesetz vom 3. Februar 1995
-und dem Militärstrafgesetz20, in den andern Einsätzen nach dem Verantwortlichkeitsgesetz vom 14. März 195821.
+und dem Militärstrafgesetz vom 13. Juni 192721, in den andern Einsätzen nach dem
+Verantwortlichkeitsgesetz vom 14. März 195822.
 Art. 38
 
 Amtsgeheimnis
@@ -799,8 +805,8 @@ Wehrpflichtersatzabgabe
 In militärischen Einsätzen übernimmt die zuständige Stelle die Bezahlung der
 Wehrpflichtersatzabgabe von Personen, die nicht militärdienstpflichtig sind für:
 
-20
 21
+22
 
 12
 
@@ -830,16 +836,16 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. April 199622 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
+Die Verordnung vom 24. April 199623 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
 Art. 42
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Bundespersonalverordnung vom 3. Juli 200123 (BPV):
+1. Bundespersonalverordnung vom 3. Juli 200124 (BPV):
 Art. 1 Abs. 2 Bst. f
 …
-2. Verordnung vom 18. Dezember 200224 über die Versicherung der Angestellten
+2. Verordnung vom 18. Dezember 200225 über die Versicherung der Angestellten
 der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA (VVAP):
 Art. 1 Abs. 2 Bst. d
 …
@@ -861,9 +867,9 @@ altem Recht weiter.
 worden ist, unterstehen ab dem 1. Juli 2006 dem neuen Recht. Die nach dem neuen
 Recht zuständige Stelle unterbreitet diesen Personen rechtzeitig einen schriftlichen
 
-22
 23
 24
+25
 
 [AS 1996 1343, 1999 2449, 2001 121]
 SR 172.220.111.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1067,15 +1073,16 @@ Ausbildung, denen qualifizierte Fach- oder Führungsaufgaben auf militärischem,
 wissenschaftlichem, technischem, logistischem oder administrativem Gebiet übertragen werden, die sie in einem internationalen Umfeld selbständig erfüllen.
 Darunter fallen z.B. Wahlbeobachter/-beobachterin, Polizeiberater/-beraterin, Zollexperte/-expertin, Supervisor/Supervisorin Minenräumung 1, Reparaturoffizier/
 -offizierin, Motorfahreroffizier/-offizierin.
-Funktionsband 5
-Referenz-Lohnklassen 22–25
-Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die als Experte/Expertin oder als Vorgesetzter/Vorgesetzte
+
 16
 
 Friedensförderung, Stärkung der Menschenrechte und humanitäre Hilfe
 
 172.220.111.9
 
+Funktionsband 5
+Referenz-Lohnklassen 22–25
+Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die als Experte/Expertin oder als Vorgesetzter/Vorgesetzte
 eines nationalen oder internationalen Teams eingesetzt werden und auf ihrem Spezialgebiet anspruchsvolle technische, wissenschaftliche, administrative oder militärische Aufgaben erfüllen. Diese können Beobachtung, Beratung, Analyse, Planung
 und Strategie, Verhandlungen mit nationalen und internationalen Behörden und
 Organisationen etc. beinhalten.
