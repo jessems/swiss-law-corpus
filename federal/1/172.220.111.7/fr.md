@@ -4,8 +4,8 @@ sr: "172.220.111.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/486"
 title: "Ordonnance du 30 novembre 2001 sur le personnel chargé des nettoyages d'entretien"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20070101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le personnel des services de nettoyage
 
 172.220.111.7
 
-du 30 novembre 2001 (Etat le 27 septembre 2005)
+du 30 novembre 2001 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -45,15 +45,6 @@ Evaluation du personnel
 Le Département fédéral des finances (DFF) élabore un système simplifié
 d’évaluation du personnel des services de nettoyage. Il peut s’écarter des échelons
 d’évaluation fixés à l’art. 17 OPers5.
-Art. 4
-
-Salaire
-
-1 Le salaire est fixé d’après les classes de salaire figurant à l’art. 36 OPers6. Le DFF
-
-peut fixer un salaire maximal se situant au-dessous du montant maximal de
-l’échelon d’évaluation A de la classe de salaire 1. L’art. 7 de l’ordonnance-cadre
-LPers du 20 décembre 20007 est réservé.
 
 RO 2001 3256
 1
@@ -67,28 +58,51 @@ Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 7 sept. 2005, en vigueu
 RS 172.220.111.4
 5
 RS 172.220.111.3
-6
-RS 172.220.111.3
-7
-RS 172.220.11
 
 1
 
 172.220.111.7
+Art. 4
 
 Personnel fédéral
 
+Salaire
+
+1 Le salaire est fixé d’après les classes de salaire figurant à l’art. 36 OPers6. Le DFF
+
+peut fixer un salaire maximal qui se situe au-dessous du montant maximal de la
+classe de salaire 1. L’art. 7 de l’ordonnance-cadre LPers du 20 décembre 20007 est
+réservé.8
 2 Les primes et allocations définies aux art. 46, 48, 49 et 50 OPers ne sont pas ver-
 
 sées au personnel des services de nettoyage.
-3 Le DFF édicte les dispositions concernant l’évolution du salaire du personnel des
+3 Une prime atteignant 6 % au plus du montant maximal de la classe de salaire fixée
 
-services de nettoyage. Il peut s’écarter de l’évolution mentionnée à l’art. 39 OPers et
-prévoir que celle-ci s’effectue sur la base de montants fixes.
+dans le contrat de travail peut être allouée par année civile pour des prestations
+supérieures à la moyenne et des prestations particulières.9
+4 Le DFF édicte les dispositions concernant l’évolution du salaire du personnel des
+
+services de nettoyage. Il peut s’écarter de l’évolution du salaire mentionnée à
+l’art. 39 OPers et la remplacer par des montants fixes.10
 Art. 5
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
+6
+7
+8
+9
+10
+
 2
+
+RS 172.220.111.3
+RS 172.220.11
+Nouvelle teneur selon le ch. I 4 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+Nouvelle teneur selon le ch. I 4 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+Introduit par le ch. I 4 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du
+personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
