@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)"
 short: "OPer-D"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 relative au permis pour l’emploi des désinfectants
 pour l’eau des piscines publiques
 (OPer-D)
-du 28 juin 2005 (Etat le 1er janvier 2008)
+du 28 juin 2005 (Etat le 1er février 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -26,19 +26,60 @@ Section 1
 
 Obligation et conditions
 
-Art. 1
+Art. 12
 
 Obligation
 
 1 Est tenue de posséder un permis au sens de la présente ordonnance toute personne
 
-qui emploie, à titre professionnel ou commercial, des produits biocides de type 2
-selon l’annexe 10 de l’ordonnance du 18 mai 2005 sur les produits biocides
-(OP-Bio)2 pour la désinfection de l’eau des piscines publiques.
+qui, à titre professionnel ou commercial, applique un procédé ou emploie des produits servant à la désinfection de l’eau des piscines publiques.
 2 Le titulaire d’un permis peut instruire d’autres personnes aux activités autorisées
 
-dans le cadre de son permis.
-3 Sont réputés piscines publiques les bassins artificiels destinés à l’usage public, en
+dans le cadre de son permis. Il doit:
+a.
+
+être présent au minimum une fois par semaine dans les piscines publiques
+dont il est responsable, et
+
+b.
+
+assurer la formation du personnel à instruire et le surveiller de façon appropriée.
+
+Art. 1a3
+
+Définitions
+
+1 Sont réputés procédés et produits au sens de la présente ordonnance:
+
+a.
+
+les produits biocides de type 2 selon l’annexe 10 de l’ordonnance du 18 mai
+2005 sur les produits biocides (OPBio)4;
+
+b.
+
+tous les procédés ou produits appliqués dans le but de lutter contre des substances ou des organismes nuisibles dans l’eau des piscines ou de retarder ou
+empêcher leur apparition.
+
+RO 2005 3419
+1
+RS 814.81
+2
+Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le
+1er fév. 2009 (RO 2009 447).
+3
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 447).
+4
+RS 813.12
+
+1
+
+814.812.31
+
+Protection de l'équilibre écologique
+
+2 Sont réputés piscines publiques les bassins artificiels destinés à l’usage public, en
 
 particulier:
 a.
@@ -73,18 +114,7 @@ h.
 
 les pataugeoires publiques avec désinfection de l’eau.
 
-RO 2005 3419
-1
-RS 814.81
-2
-RS 813.12
-
-1
-
-814.812.31
 Art. 2
-
-Protection de l'équilibre écologique
 
 Aptitudes et connaissances requises, justificatifs
 
@@ -123,7 +153,13 @@ demande de l’école ou de l’institution de formation professionnelle concern
 3 Le plan d’étude et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue équivalente a valeur de permis.
 
+2
+
+Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
+
 Art. 5
+
+814.812.31
 
 Attestation d’examen délivrée en vertu de l’ancien droit
 
@@ -136,14 +172,7 @@ Permis assimilés aux permis suisses
 
 Les permis délivrés dans les pays membres de l’Union Européenne (UE) ou de
 l’Association européenne de libre-échange (AELE) sont assimilés aux permis suisses.
-
-2
-
-Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
-
 Art. 7
-
-814.812.31
 
 Expérience professionnelle suffisante
 
@@ -154,10 +183,22 @@ de l’annexe 3.
 
 d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
 en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
+2bis L’OFSP entend les autorités cantonales d’exécution.5
 3 L’attestation de l’OFSP justifiant d’une expérience professionnelle suffisante dans
 
 l’emploi professionnel ou commercial de produits biocides de type 2 selon l’annexe
-10 OPBio3 pour la désinfection de l’eau des piscines publiques a valeur de permis.
+10 OPBio6 pour la désinfection de l’eau des piscines publiques a valeur de permis.
+Art. 7a7
+
+Refus de la reconnaissance
+
+1 L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des
+
+aptitudes et connaissances même lorsque les exigences de l’art. 7 sont formellement
+remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction
+qu’une personne ne dispose pas des aptitudes et connaissances qu’elle fait valoir ou
+ne sait pas les mettre en pratique.
+2 La personne a le droit d’être entendue avant qu’une décision soit rendue.
 
 Section 4
 
@@ -170,6 +211,23 @@ Institution responsable des examens
 1 L’institution responsable de l’organisation des examens est constituée par les asso-
 
 ciations professionnelles concernées.
+
+5
+6
+7
+
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 447).
+RS 813.12
+Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
+(RO 2009 447).
+
+3
+
+814.812.31
+
+Protection de l'équilibre écologique
+
 2 Ses tâches sont notamment les suivantes:
 
 a.
@@ -193,9 +251,6 @@ Art. 9
 Organes d’examen
 
 Les organes d’examen ont les tâches suivantes:
-
-3
-
 a.
 
 faire passer les examens;
@@ -219,18 +274,16 @@ e.
 
 tenir une liste non publiée des permis délivrés par leurs soins.
 
-RS 813.12
-
-3
-
-814.812.31
 Art. 10
-
-Protection de l'équilibre écologique
 
 OFSP
 
 L’OFSP a les tâches et les compétences suivantes:
+
+8
+
+4
+
 a.
 
 exercer la surveillance sur l’institution responsable des examens;
@@ -249,7 +302,7 @@ d.
 
 délivrer à toute personne qui en fait la demande une attestation justifiant
 d’une expérience professionnelle suffisante dans l’emploi professionnel ou
-commercial de produits biocides de type 2 selon l’annexe 10 OPBio4 pour la
+commercial de produits biocides de type 2 selon l’annexe 10 OPBio8 pour la
 désinfection de l’eau des piscines publiques;
 
 e.
@@ -265,7 +318,13 @@ g.
 
 instituer si nécessaire une commission des permis.
 
+RS 813.12
+
+Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
+
 Art. 11
+
+814.812.31
 
 Commission des permis
 
@@ -283,26 +342,13 @@ Art. 12
 2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
 ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques5.
+aux produits chimiques9.
 
-Section 66
+Section 610
 
-...
+…
 
 Art. 13
-
-4
-5
-6
-
-4
-
-RS 813.12
-RS 813.153.1
-Abrogée par le ch. V 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
 
 Section 7
 
@@ -312,8 +358,6 @@ Art. 14
 
 Disposition transitoire
 
-814.812.31
-
 Toute personne titulaire d’une attestation d’examen l’autorisant à employer des
 désinfectants pour l’eau des piscines publiques en vertu de l’ancien droit peut encore
 exercer cette activité sans permis jusqu’au 31 juillet 2007.
@@ -322,6 +366,13 @@ Art. 15
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2005.
+
+9
+10
+
+RS 813.153.1
+Abrogée par le ch. V 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 5
 
@@ -801,10 +852,10 @@ professionnelle en Suisse ou dans un pays membre de l’UE ou de l’AELE doit s
 1974 relative aux modalités des mesures transitoires dans le domaine des activités
 relevant du commerce et de la distribution des produits toxiques et des activités
 comportant l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires7.
+d’intermédiaires11.
 2. Est réputée expérience professionnelle suffisante l’exercice de l’activité considérée:
 
-7
+11
 
 a.
 
@@ -834,7 +885,7 @@ prouve qu’il a reçu, pour l’activité en question, une formation préalable
 sanctionnée par un certificat officiellement reconnu ou jugée pleinement
 valable par un organisme professionnel compétent.
 
-JOCE n° L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
+JOCE no L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
 facture ou consulté gratuitement auprès de l’organe de réception des notifications pour les
 produits chimiques, 3003 Berne; il peut également être consulté à l’adresse suivante:
 www.cheminfo.ch.
