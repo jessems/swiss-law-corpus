@@ -4,8 +4,8 @@ sr: "172.220.111.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/486"
 title: "Ordinanza del 30 novembre 2001 sul personale addetto alle pulizie di manutenzione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20070101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/486/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-486-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul personale dei servizi di pulizia
 
 172.220.111.7
 
-del 30 novembre 2001 (Stato 27 settembre 2005)
+del 30 novembre 2001 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale federale
@@ -46,16 +46,7 @@ Valutazione del personale
 Il Dipartimento federale delle finanze (DFF) elabora un sistema semplificato di
 valutazione del personale dei servizi di pulizia. Può derogare ai livelli di valutazione
 secondo l’articolo 17 OPers5.
-Art. 4
 
-Stipendio
-
-1 Lo stipendio è fissato secondo le classi di stipendio che figurano nell’articolo 36
-
-OPers6. Il DFF può fissare uno stipendio massimo inferiore all’ammontare massimo
-del livello di valutazione A della classe di stipendio 1. È fatto salvo l’articolo 7
-dell’ordinanza quadro del 20 dicembre 20007 relativa alla legge sul personale della
-Confederazione.
 RU 2001 3256
 1
 RS 172.220.1
@@ -68,28 +59,51 @@ Nuovo testo giusta il n. 4 dell’all. all’O del 7 set. 2005, in vigore dal 1�
 RS 172.220.111.4
 5
 RS 172.220.111.3
-6
-RS 172.220.111.3
-7
-RS 172.220.11
 
 1
 
 172.220.111.7
+Art. 4
 
 Personale federale
 
+Stipendio
+
+1 Lo stipendio è fissato secondo le classi di stipendio che figurano nell’articolo 36
+
+OPers6. Il DFF può fissare uno stipendio massimo inferiore all’importo massimo della
+classe di stipendio 1. È fatto salvo l’articolo 7 dell’ordinanza quadro del 20 dicembre
+20007 relativa alla legge sul personale federale.8
 2 I premi e le indennità definiti negli articoli 46, 48, 49 e 50 OPers non sono versati al
 
 personale addetto alla pulizia.
-3 Il DFF emana le disposizioni concernenti l’evoluzione dello stipendio del personale
+3 Le prestazioni straordinarie e le prestazioni che richiedono particolare impegno
+
+possono essere ricompensate, per anno civile, con premi di prestazione che ammontano fino al 6 per cento dell’importo massimo della classe di stipendio stabilita nel
+contratto di lavoro.9
+4 Il DFF emana le disposizioni concernenti l’evoluzione dello stipendio del personale
 
 addetto alla pulizia. Può derogare all’articolo 39 OPers e prevedere che l’evoluzione
-avvenga in base ad importi fissi.
+avvenga in base a importi fissi.10
 Art. 5
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
+6
+7
+8
+9
+10
+
 2
+
+RS 172.220.111.3
+RS 172.220.11
+Nuovo testo giusta il n. I 4 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+Nuovo testo giusta il n. I 4 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+Introdotto dal n. I 4 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
