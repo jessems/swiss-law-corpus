@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Zollgesetz vom 18. März 2005 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Zollgesetz
 (ZG)
-vom 18. März 2005 (Stand am 1. Januar 2009)
+vom 18. März 2005 (Stand am 1. Februar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 101, 121 Absatz 1 und 133 der
@@ -217,6 +217,9 @@ d.
 
 Waren für gemeinnützige Organisationen, Hilfswerke oder bedürftige Personen;
 
+e.
+
+Motorfahrzeuge für Invalide;
 SR 632.10
 SR 632.10
 
@@ -225,10 +228,6 @@ SR 632.10
 631.0
 
 Zollordnung im Allgemeinen
-
-e.
-
-Motorfahrzeuge für Invalide;
 
 f.
 
@@ -2169,6 +2168,8 @@ soweit die betreffenden Erlasse dies vorsehen.
 
 Zollgesetz
 
+1bis Im Rahmen ihrer Aufgaben unterstützt sie die Bekämpfung der Geldwäscherei
+und der Terrorismusfinanzierung.13
 2 Sind Abgaben zweckgebunden, so zieht die Zollverwaltung ihre Erhebungskosten
 
 vom Rohertrag ab.
@@ -2218,6 +2219,19 @@ Allgemeine Befugnisse
 um den ordnungsgemässen Verkehr von Personen und Waren über die Zollgrenze zu
 gewährleisten und um zur inneren Sicherheit des Landes und zum Schutz der
 Bevölkerung beizutragen, namentlich befugt:
+
+13
+
+Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+
+31
+
+631.0
+
+Zollordnung im Allgemeinen
+
 a.
 
 den Verkehr von Personen zu kontrollieren, namentlich:
@@ -2232,11 +2246,6 @@ die Identität von Personen festzuhalten;
 c.
 
 den Verkehr von Waren zu kontrollieren;
-31
-
-631.0
-
-Zollordnung im Allgemeinen
 
 d.
 
@@ -2248,11 +2257,11 @@ den Grenzraum zu überwachen.
 
 1bis Soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, ist das
 
-Zwangsanwendungsgesetz vom 20. März 200813 anwendbar.14
+Zwangsanwendungsgesetz vom 20. März 200814 anwendbar.15
 2 Die Zollverwaltung bezeichnet im Einzelnen das Personal, das polizeilichen Zwang
 
 und polizeiliche Massnahmen anwenden darf und dem die Befugnisse nach den
-Artikeln 101–105 im Einzelnen zustehen.15
+Artikeln 101–105 im Einzelnen zustehen.16
 Art. 101
 
 Anhalten und Abtasten
@@ -2296,17 +2305,9 @@ Aufschub duldet.
 3 Die körperliche Untersuchung darf nur von einer Ärztin oder einem Arzt vor-
 
 genommen werden.
-Art. 103
-
-Festhalten der Identität einer Person
-
-1 Die Zollverwaltung darf durch Fotografieren oder durch Abnahme biometrischer
-
-Daten die Identität einer Person festhalten, sofern:
-
-13
 14
 15
+16
 
 32
 
@@ -2320,6 +2321,13 @@ in Kraft seit 1. Jan. 2009 (SR 364).
 
 Zollgesetz
 
+Art. 103
+
+Festhalten der Identität einer Person
+
+1 Die Zollverwaltung darf durch Fotografieren oder durch Abnahme biometrischer
+
+Daten die Identität einer Person festhalten, sofern:
 a.
 
 diese Person begangener oder möglicherweise bevorstehender schwerer
@@ -2360,7 +2368,7 @@ Kontrolle abführen. Sie kann der zuständigen Behörde Anzeige erstatten.
 
 2 Bei Gefahr im Verzug oder im Falle von Widerstand darf die Zollverwaltung die
 
-abgeführte Person nach Artikel 19 VStrR16 vorläufig festnehmen.
+abgeführte Person nach Artikel 19 VStrR17 vorläufig festnehmen.
 3 Sie
 
 führt die vorläufig festgenommene Person unverzüglich der zuständigen
@@ -2371,7 +2379,7 @@ Waffentragen und Waffengebrauch
 
 1 Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waffen-
 
-gesetzes vom 20. Juni 199717 oder andere Selbstverteidigungs- und Zwangsmittel,
+gesetzes vom 20. Juni 199718 oder andere Selbstverteidigungs- und Zwangsmittel,
 deren es zur Erfüllung seines Auftrags bedarf, einsetzen:
 a.
 
@@ -2389,14 +2397,12 @@ Rechtsgüter dies rechtfertigen.
 2 Der Bundesrat regelt:
 
 a.
-b.
 
-16
 17
+18
 
 inwieweit das übrige Personal der Zollverwaltung Waffen oder andere
 Selbstverteidigungs- und Zwangsmittel tragen und einsetzen darf;
-den Gebrauch der Waffe und der übrigen Selbstverteidigungs- und Zwangsmittel im Einzelnen.
 
 SR 313.0
 SR 514.54
@@ -2406,6 +2412,10 @@ SR 514.54
 631.0
 
 Zollordnung im Allgemeinen
+
+b.
+
+den Gebrauch der Waffe und der übrigen Selbstverteidigungs- und Zwangsmittel im Einzelnen.
 
 Art. 107
 
@@ -2420,7 +2430,7 @@ Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
 3 Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar
 
 zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die
-Voraussetzungen nach Artikel 48 VStrR18.
+Voraussetzungen nach Artikel 48 VStrR19.
 Art. 108
 
 Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen
@@ -2461,8 +2471,7 @@ Informationssysteme der Zollverwaltung
 
 Personendaten und Persönlichkeitsprofile, bearbeiten, sofern dies für den Vollzug der
 von ihr anzuwendenden Erlasse notwendig ist.
-
-18
+19
 
 34
 
@@ -2557,17 +2566,18 @@ mit öffentlich-rechtlichen Aufgaben des Bundes betrauten Organisationen oder
 Personen des öffentlichen oder des privaten Rechts (inländische Behörden) Daten
 sowie Feststellungen, die das Zollpersonal bei der Ausübung seines Dienstes gemacht
 hat, bekannt geben, sofern dies für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig ist.
-2 Es
 
-dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich
-besonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt
-gegeben werden:
 35
 
 631.0
 
 Zollordnung im Allgemeinen
 
+2 Es
+
+dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich
+besonders schützenswerter Personendaten und Persönlichkeitsprofile, bekannt
+gegeben werden:
 a.
 
 Angaben über die Identität von Personen;
@@ -2627,7 +2637,7 @@ bekanntgabe.
 6 Die bekannt gegebenen Daten sind ausschliesslich zweckkonform zu verwenden.
 
 Sie dürfen ohne Zustimmung der Zollverwaltung nicht an Dritte weitergeleitet
-werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 19 über den
+werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 20 über den
 Datenschutz bleibt vorbehalten.
 Art. 113
 
@@ -2637,7 +2647,7 @@ Die Zollverwaltung darf Behörden anderer Staaten sowie supranationaler und inte
 schützenswerter Personendaten und Persönlichkeitsprofile, im Einzelfall oder im
 Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 
-19
+20
 
 36
 
@@ -2685,7 +2695,7 @@ soweit ihnen ein gesetzliches Berufsgeheimnis zusteht.
 tung eine Verfügung über die Mitwirkungs- und Editionspflicht.
 
 7. Titel: Rechtsschutz
-Art. 11620
+Art. 11621
 1 Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde
 
 geführt werden.
@@ -2702,7 +2712,7 @@ Ausstellen der Veranlagungsverfügung.
 
 mungen über die Bundesrechtspflege.
 
-20
+21
 
 Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.32).
 
@@ -2755,7 +2765,7 @@ b.
 sich oder einer anderen Person sonst wie einen unrechtmässigen Zollvorteil
 verschafft.
 
-2 Artikel 14 VStrR21 bleibt vorbehalten.
+2 Artikel 14 VStrR22 bleibt vorbehalten.
 3 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2780,7 +2790,7 @@ werden.
 
 Rahmen des Verwaltungsverfahrens geschätzt.
 
-21
+22
 
 38
 
@@ -2879,13 +2889,13 @@ Art. 125
 
 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 22 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 23 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann
 die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den
 Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 Art. 126
 
-Konkurrenz23
+Konkurrenz24
 
 1 Erfüllt
 
@@ -2922,11 +2932,11 @@ mit Busse bis zu 2000 Franken bestraft. Für die Anordnung ist kein Hinweis auf 
 Strafdrohung dieses Artikels erforderlich.
 3 Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286
 
-des Strafgesetzbuchs24.
+des Strafgesetzbuchs25.
 
-22
 23
 24
+25
 
 40
 
@@ -2945,7 +2955,7 @@ Strafverfolgung
 
 1 Widerhandlungen
 
-werden nach diesem Gesetz und dem VStrR 25 verfolgt und
+werden nach diesem Gesetz und dem VStrR 26 verfolgt und
 
 beurteilt.
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
@@ -2954,7 +2964,7 @@ Art. 129
 
 Verfolgungsverjährung
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 26 gilt für sämtliche
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 27 gilt für sämtliche
 Zollwiderhandlungen.
 
 9. Titel: Schlussbestimmungen
@@ -2967,7 +2977,7 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Zollgesetz vom 1. Oktober 192527 wird aufgehoben.
+1 Das Zollgesetz vom 1. Oktober 192528 wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Art. 132
@@ -2983,7 +2993,7 @@ abgeschlossen.
 2 Bewilligungen und Vereinbarungen, die bei Inkrafttreten dieses Gesetzes bestehen,
 
 bleiben höchstens zwei Jahre lang gültig.
-3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192528
+3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192529
 
 dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach
 bisherigem Recht weitergeführt werden.
@@ -2995,11 +3005,11 @@ gültig; es gilt das neue Recht.
 Gesetzes bei den Zollkreisdirektionen hängig sind, werden von der zuständigen
 Zollkreisdirektion entschieden; Beschwerden gegen diese Entscheide unterliegen der
 Beschwerde an die Zollrekurskommission nach Artikel 116.
-25
 26
 27
-
 28
+
+29
 
 SR 313.0
 SR 313.0
@@ -3032,9 +3042,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200729
+Datum des Inkrafttretens: 1. Mai 200730
 
-29
+30
 
 42
 
@@ -3050,30 +3060,30 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 20. Dezember 196830
+1. Bundesgesetz vom 20. Dezember 196831
 über das Verwaltungsverfahren
 Art. 3 Bst. e
 …
-Art. 5031
+Art. 5032
 …
 
-2. Obligationenrecht32
+2. Obligationenrecht33
 Übergangsbestimmungen zum XX. Titel
 …
 
-3. Bundesgesetz vom 22. März 197433 über das Verwaltungsstrafrecht
+3. Bundesgesetz vom 22. März 197434 über das Verwaltungsstrafrecht
 Art. 65 Abs. 1
 …
 
-4. Militärgesetz vom 3. Februar 199534
+4. Militärgesetz vom 3. Februar 199535
 Art. 110 Abs. 4
 …
 
-30
 31
 32
 33
 34
+35
 
 SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Die Änd. dieses Art. ist gegenstandslos (siehe Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 - SR 173.32).
@@ -3087,14 +3097,14 @@ SR 510.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-5. Kriegsmaterialgesetz vom 13. Dezember 199635
+5. Kriegsmaterialgesetz vom 13. Dezember 199636
 Art. 17 Abs. 2
 …
 Art. 33 Abs. 1 Bst. c
 …
 
-6. Waffengesetz vom 20. Juni 199736
-Art. 22a Abs. 237
+6. Waffengesetz vom 20. Juni 199737
+Art. 22a Abs. 238
 …
 Art. 23 Sachüberschrift und Abs. 1
 …
@@ -3103,26 +3113,26 @@ Art. 34 Abs. 1 Bst. f
 Art. 36 Abs. 2
 …
 
-7. Mehrwertsteuergesetz vom 2. September 199938
+7. Mehrwertsteuergesetz vom 2. September 199939
 Art. 3 Abs. 1 Bst. a
 …
 Art. 19 Abs. 2 Ziff. 3 und 6
 …
 
-35
 36
 37
-
 38
+
+39
 
 44
 
 SR 514.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 514.54. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-Mit Inkrafttreten der Änderung vom 17. Dez. 2004 des Waffengesetzes im Rahmen des BB
-vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen
-zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (BBl
-2004 7149) lautet Art. 22a Abs. 2 wie folgt:
+Mit Inkrafttreten der Änderung vom 17. Dez. 2004 des Waffengesetzes im Rahmen des
+BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen
+Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an
+Dublin (BBl 2004 7149) lautet Art. 22a Abs. 2 wie folgt:
 2 Die Artikel 22b, 23, 25a und 25b bleiben vorbehalten.
 SR 641.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
@@ -3164,7 +3174,7 @@ Aufgehoben
 
 Zollordnung im Allgemeinen
 
-8. Bundesgesetz vom 21. März 196939 über die Tabakbesteuerung
+8. Bundesgesetz vom 21. März 196940 über die Tabakbesteuerung
 Einführen eines Kurztitels und einer Abkürzung:
 …
 Art. 4 Abs. 4
@@ -3189,7 +3199,7 @@ Art. 21 Abs. 1 erster Satz
 Art. 24 Abs. 1 Bst. a
 …
 
-39
+40
 
 46
 
@@ -3206,7 +3216,7 @@ Art. 43 Abs. 2
 Art. 47
 Aufgehoben
 
-9. Mineralölsteuergesetz vom 21. Juni 199640
+9. Mineralölsteuergesetz vom 21. Juni 199641
 Art. 19 Abs. 1
 …
 Art. 35 Abs. 1
@@ -3214,17 +3224,17 @@ Art. 35 Abs. 1
 Art. 43
 Aufgehoben
 
-10. CO2-Gesetz vom 8. Oktober 199941
+10. CO2-Gesetz vom 8. Oktober 199942
 Art. 8 Bst. a
 …
 
-11. Schwerverkehrsabgabegesetz vom 19. Dezember 199742
+11. Schwerverkehrsabgabegesetz vom 19. Dezember 199743
 Art. 14 Abs. 2
 …
 
-40
 41
 42
+43
 
 SR 641.61. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 641.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3236,15 +3246,15 @@ SR 641.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-12. Alkoholgesetz vom 21. Juni 193243
+12. Alkoholgesetz vom 21. Juni 193244
 Art. 49 Abs. 2 erster Satz
 …
 
-13. Kernenergiegesetz vom 21. März 200344
+13. Kernenergiegesetz vom 21. März 200345
 Art. 89 Abs. 1 Bst. c
 …
 
-14. Strassenverkehrsgesetz vom 19. Dezember 195845
+14. Strassenverkehrsgesetz vom 19. Dezember 195846
 Art. 25 Abs. 2 Bst. f
 …
 Art. 27 Abs. 2
@@ -3254,14 +3264,14 @@ Art. 99 Ziff. 5
 Art. 100 Ziff. 4
 …
 
-15. Eisenbahngesetz vom 20. Dezember 195746
+15. Eisenbahngesetz vom 20. Dezember 195747
 Art. 46
 Aufgehoben
 
-43
 44
 45
 46
+47
 
 48
 
@@ -3274,36 +3284,36 @@ SR 742.101
 
 Zollgesetz
 
-16. Betäubungsmittelgesetz vom 3. Oktober 195147
+16. Betäubungsmittelgesetz vom 3. Oktober 195148
 Art. 2 Abs. 2 Ziff. 2
 …
 
-17. Heilmittelgesetz vom 15. Dezember 200048
+17. Heilmittelgesetz vom 15. Dezember 200049
 Art. 18 Abs. 4
 …
 
-18. Jagdgesetz vom 20. Juni 198649
+18. Jagdgesetz vom 20. Juni 198650
 Art. 21 Abs 2 zweiter Satz
 …
 
-19. Edelmetallkontrollgesetz vom 20. Juni 193350
+19. Edelmetallkontrollgesetz vom 20. Juni 193351
 Art. 20 Abs. 4
 …
 Art. 22 Abs. 3
 …
 
-20. Bundesgesetz vom 25. Juni 198251 über aussenwirtschaftliche
+20. Bundesgesetz vom 25. Juni 198252 über aussenwirtschaftliche
 Massnahmen
 Art. 3
 …
 Art. 7 Abs. 5
 …
 
-47
 48
 49
 50
 51
+52
 
 SR 812.121. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 812.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3317,11 +3327,11 @@ SR 946.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-21. Güterkontrollgesetz vom 13. Dezember 199652
+21. Güterkontrollgesetz vom 13. Dezember 199653
 Art. 14 Abs. 1 Bst. d
 …
 
-52
+53
 
 50
 
