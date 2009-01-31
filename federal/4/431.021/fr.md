@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordonnance du 21 novembre 2007 sur l'harmonisation de registres (OHR)"
 short: "OHR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20080101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’harmonisation de registres
 431.021
 
 (OHR)
-du 21 novembre 2007 (Etat le 1er janvier 2008)
+du 21 novembre 2007 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 2, 14, al. 1 et 2, 15, al. 2, 19 et 20 de la loi du 23 juin 2006 sur
@@ -55,29 +55,40 @@ Art. 2
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
-
-ménages collectifs:
+a.2 ménage privé: l’ensemble des personnes qui occupent le même logement
+dans le même bâtiment;
+abis.3 ménages collectifs:
 1. les homes pour personnes âgées et les établissements médico-sociaux,
 2. les foyers et les maisons d’éducation pour enfants et adolescents,
 3. les internats et les foyers d’étudiants,
 4. les établissements pour handicapés,
-5. les hôpitaux, les établissements de soins et autres institutions dans le
-domaine de la santé,
-6. les établissements d’exécution des peines et mesures,
-7. les centres d’hébergement de requérants d’asile,
-8. les monastères et les établissements d’hébergement de congrégations et
-autres associations religieuses;
 
 RO 2007 6719
 1
 RS 431.02
+2
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement,
+en vigueur depuis le 1er fév. 2009 (RS 431.112.1).
+3
+Introduit par le ch. 3 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur
+depuis le 1er fév. 2009 (RS 431.112.1).
 
 1
 
 431.021
+5.
+6.
+7.
+8.
 
 Statistique
+
+les hôpitaux, les établissements de soins et autres institutions dans le
+domaine de la santé,
+les établissements d’exécution des peines et mesures,
+les centres d’hébergement de requérants d’asile,
+les monastères et les établissements d’hébergement de congrégations et
+autres associations religieuses;
 
 b.
 
@@ -101,10 +112,9 @@ Modifications
 doit être préalablement informé de toute modification substantielle ou
 suppression de registre au sens de l’art. 2 LHR.
 
-2 Est substantielle toute modification qui affecte les objectifs de la statistique fédéra-
-
-le, en particulier lorsque les identificateurs, les caractères requis ou le rythme
+2 Est substantielle toute modification qui affecte les objectifs de la statistique fédérale, en particulier lorsque les identificateurs, les caractères requis ou le rythme
 d’actualisation sont touchés.
+
 Art. 4
 
 Protection des données
@@ -133,7 +143,14 @@ d’entretien de cette plateforme.
 4 L’OFS est l’unité responsable de sedex à la Confédération. Il peut en confier
 
 l’exploitation à des tiers.
+
+2
+
+Harmonisation de registres - O
+
 Art. 6
+
+431.021
 
 Echange de données entre les registres des habitants
 
@@ -141,13 +158,6 @@ Echange de données entre les registres des habitants
 
 se fait de manière continue.
 2 L’échange intercantonal de données se fait sous forme cryptée.
-
-2
-
-Harmonisation de registres - O
-
-431.021
-
 3 L’OFS coordonne la préparation de la mise en œuvre de l’échange de données via
 
 sedex, d’entente avec les cantons et l’Association eCH.
@@ -165,7 +175,7 @@ de référence; il précise alors quelles données doivent lui être livrées en
 et la date de leur livraison.
 3 Le contenu et la périodicité des livraisons de données sont réglés par l’ordonnance
 
-du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux2.
+du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux4.
 Art. 8
 
 Livraison de données des registres cantonaux à l’OFS
@@ -198,23 +208,23 @@ jour de référence.
 4 Si les données sont livrées régulièrement au moyen d’un support électronique,
 
 l’OFS doit en être avisé au plus tard trois mois avant le premier jour de référence.
-Art. 9
 
-Ménages collectifs
-
-Les cantons s’assurent que les personnes vivant dans des ménages collectifs sont
-inscrites dans les registres visés à l’art. 2, al. 2, LHR.
-
-2
+4
 
 RS 431.012.1
 
 3
 
 431.021
-Art. 10
+Art. 9
 
 Statistique
+
+Ménages collectifs
+
+Les cantons s’assurent que les personnes vivant dans des ménages collectifs sont
+inscrites dans les registres visés à l’art. 2, al. 2, LHR.
+Art. 10
 
 Validation des données pour la statistique
 
@@ -279,17 +289,15 @@ Adaptateur de raccordement
 1 La transmission de données via sedex se fait exclusivement par l’intermédiaire
 
 d’un adaptateur de raccordement à sedex.
-2 La Confédération développe cet adaptateur et le met gratuitement à la disposition
-
-des services qui tiennent les registres. Elle prend à sa charge les coûts d’optimisation
-de cet adaptateur.
-
 4
 
 Harmonisation de registres - O
 
 431.021
 
+2 La Confédération développe cet adaptateur et le met gratuitement à la disposition
+des services qui tiennent les registres. Elle prend à sa charge les coûts d’optimisation
+de cet adaptateur.
 3 Les services qui tiennent les registres visés à l’art. 2, al. 2, LHR prennent à leur
 
 charge les frais d’installation et d’exploitation de l’adaptateur, ainsi que les coûts
@@ -331,7 +339,18 @@ faire conformément aux directives de l’OFS.
 2 La perception d’émoluments par l’OFS est réglée par l’ordonnance du 25 juin 2003
 
 sur les émoluments et indemnités perçus pour les prestations de services statistiques
-des unités administratives de la Confédération3.
+des unités administratives de la Confédération5.
+
+5
+
+RS 431.09
+
+5
+
+431.021
+
+Statistique
+
 Art. 16
 Protection des données
 Les autres utilisateurs qui ont recours à sedex doivent prendre les mêmes mesures de
@@ -344,17 +363,6 @@ Identité numérique
 
 registres et qui sont raccordés à sedex.
 2 L’OFS tient une liste de ces services et de leur identité numérique.
-
-3
-
-RS 431.09
-
-5
-
-431.021
-
-Statistique
-
 3 L’Office fédéral de l’informatique et de la télécommunication (OFIT) délivre un
 
 certificat à chacun de ces services. Ce certificat comprend:
@@ -372,7 +380,7 @@ la signature électronique.
 
 4 Les autres utilisateurs de sedex doivent se faire certifier par un fournisseur de
 
-services de certification au sens de la loi fédérale du 19 décembre 2003 sur la signature électronique4.
+services de certification au sens de la loi fédérale du 19 décembre 2003 sur la signature électronique6.
 
 Section 5
 
@@ -386,7 +394,7 @@ Centrale de compensation (CdC)
 Le service compétent au sens de l’art. 9 LHR annonce collectivement, pour tous les
 services du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR, l’utilisation
 systématique du numéro d’assuré, conformément à l’art. 134ter du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)5, à la Centrale de
+31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)7, à la Centrale de
 compensation (CdC).
 Art. 19
 
@@ -398,22 +406,14 @@ du canton qui tiennent les registres visés à l’art. 2, al. 2, LHR demandent 
 attribution globale et la communication du numéro d’assuré AVS.
 2 La procédure pour l’attribution et la communication du numéro est faite selon les
 
-art. 133bis et 134quater du RAVS6.
+art. 133bis et 134quater du RAVS8.
 3 L’OFS coordonne l’attribution et la communication d’entente avec la CdC et les
+
 services compétents au sens de l’art. 9 LHR.
-4 D’entente avec les services compétents au sens de l’art. 9 LHR, l’OFS fixe com-
 
-ment, à partir de quelle date et par rapport à quel jour de référence les données
-cantonales nécessaires à l’attribution et à la communication peuvent être livrées à la
-CdC.
-5 La CdC transmet le numéro d’assuré aux services qui tiennent les registres et leur
-
-redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des
-systèmes d’information Infostar et SYMIC.
-
-4
-5
 6
+7
+8
 
 6
 
@@ -423,9 +423,18 @@ RS 831.101
 
 Harmonisation de registres - O
 
-Art. 20
-
 431.021
+
+4 D’entente avec les services compétents au sens de l’art. 9 LHR, l’OFS fixe com-
+
+ment, à partir de quelle date et par rapport à quel jour de référence les données
+cantonales nécessaires à l’attribution et à la communication peuvent être livrées à la
+CdC.
+5 La CdC transmet le numéro d’assuré aux services qui tiennent les registres et leur
+
+redonne les informations qu’ils avaient livrées en vue de l’attribution ou de la communication. Elle fournit de plus les données personnelles officielles provenant des
+systèmes d’information Infostar et SYMIC.
+Art. 20
 
 Communication au sein du canton
 
@@ -444,7 +453,7 @@ Mise à jour des registres fédéraux
 
 première attribution globale et la communication du numéro d’assuré aux
 registres visés à l’art. 2, al. 1, LHR sont réglées par les art. 133bis et 134quater du
-RAVS7.
+RAVS9.
 2 L’OFS coordonne la communication d’entente avec la CdC et les services chargés
 
 de tenir ces registres.
@@ -472,6 +481,16 @@ l’OFS.
 demander le protocole établi par le service de validation conformément à l’art. 10,
 al. 6.
 
+9
+
+RS 831.101
+
+7
+
+431.021
+
+Statistique
+
 Section 7
 
 Répertoire d’adresses
@@ -485,16 +504,7 @@ Banque de données
 banque de données.
 2 Il met cette banque de données à jour une fois par trimestre.
 
-7
-
-RS 831.101
-
-7
-
-431.021
 Art. 25
-
-Statistique
 
 Utilisation
 
@@ -544,7 +554,13 @@ exploitants de registres à partir du 15 janvier 2008.
 les arrivées et les départs d’habitants à partir du 15 janvier 2010.
 5 L’OFS met le service de validation à disposition à partir du 15 janvier 2008.
 
+8
+
+Harmonisation de registres - O
+
 Art. 29
+
+431.021
 
 Exécution
 
@@ -554,14 +570,7 @@ Art. 30
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe.
-
-8
-
-Harmonisation de registres - O
-
 Art. 31
-
-431.021
 
 Entrée en vigueur
 
@@ -579,28 +588,27 @@ Annexe
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance SYMIC du 12 avril 20068
+1. Ordonnance SYMIC du 12 avril 200610
 Art. 4, al. 2, let. c
-...
+…
 Art. 9, let. m
-...
+…
 Art. 10, let. j
-...
+…
 Art. 13, al. 3
-...
+…
 Art. 24a
-...
+…
 Art. 25a
-...
+…
 
-2. Ordonnance du 28 avril 2004 sur l’état civil9
+2. Ordonnance du 28 avril 2004 sur l’état civil11
 Art. 8, let. bbis
-...
+…
 Art. 8a
-...
-
-8
-9
+…
+10
+11
 
 10
 
@@ -612,35 +620,36 @@ Harmonisation de registres - O
 431.021
 
 Art. 49, al. 1 et 1bis
-...
+…
 Art. 52, al. 2
-...
+…
 Art. 99a
-...
+…
 
-3. Ordonnance Ordipro du 7 juin 200410
+3. Ordonnance Ordipro du 7 juin 200412
 Art. 3, let. v et w
-...
+…
 Art. 3a
-...
+…
 Art. 7, let. h et i
-...
-Tit. avant l'art. 17a
-...
+…
+Tit. avant l’art. 17a
+…
 Art. 17a
-...
+…
 
-4. Ordonnance VERA du 7 juin 200411
+4. Ordonnance VERA du 7 juin 200413
 Art. 3, al. 1, let. v
-...
+…
 Art. 3a
-...
+…
+12
+13
 
-10
-11
-
-RS 235.21. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 235.22. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 235.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 235.22. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 11
 
@@ -648,32 +657,32 @@ RS 235.22. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Statistique
 
-Tit. avant l'art. 14a
-...
+Tit. avant l’art. 14a
+…
 Art. 14a
-...
+…
 
 5. Ordonnance du 30 juin 1993
-concernant l’exécution des relevés statistiques fédéraux12
+concernant l’exécution des relevés statistiques fédéraux14
 Préambule, deuxième paragraphe
-...
+…
 
 6. Ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus
 pour les prestations de services statistiques des unités administratives
-de la Confédération13
+de la Confédération15
 Art. 1, let. g
-...
+…
 
 7. Ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments
-et des logements14
+et des logements16
 Art. 7, al. 1 et 2
-...
+…
 Art. 19
-...
+…
 
-12
-13
 14
+15
+16
 
 12
 
