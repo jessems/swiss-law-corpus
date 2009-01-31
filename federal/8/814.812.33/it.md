@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria con fumiganti (OLAFum)"
 short: "OLAFum"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ antiparassitaria con fumiganti
 814.812.33
 
 (OLAFum)
-del 28 giugno 2005 (Stato 1° gennaio 2008)
+del 28 giugno 2005 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -143,6 +143,7 @@ Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
 814.812.33
 
+2bis A tal fine, l’UFSP sente le autorità d’esecuzione cantonali.2
 3 Una conferma dell’UFSP circa il possesso di un’esperienza professionale sufficiente
 
 nell’ambito dell’impiego di anidride carbonica in impianti vale come autorizzazione
@@ -154,6 +155,17 @@ Riconoscimento limitato
 Se le capacità e le conoscenze riconosciute secondo gli articoli 4–6 sono limitate a uno
 o più fumiganti menzionati all’articolo 1 capoverso 1, l’autorizzazione speciale è
 limitata di conseguenza.
+Art. 7a3
+
+Rifiuto del riconoscimento
+
+1 In casi motivati, l’autorità competente può rifiutare di riconoscere le capacità e le
+
+conoscenze fatte valere, anche se i requisiti di cui all’articolo 6 sono formalmente
+adempiti. Ciò vale in particolare se l’autorità competente giunge al convincimento che
+una persona non dispone delle capacità e conoscenze fatte valere o che non è in grado
+di applicarle.
+2 La persona ha il diritto di essere sentita prima che la decisione sia emessa.
 
 Sezione 4: Compiti degli organi competenti
 Art. 8
@@ -188,6 +200,10 @@ Art. 9
 Organi d’esame
 
 Gli organi d’esame hanno i seguenti compiti:
+
+2
+3
+
 a.
 
 svolgono gli esami tecnici;
@@ -203,6 +219,15 @@ rilasciano le autorizzazioni speciali dopo il superamento dell’esame tecnico;
 d.
 
 comunicano al loro ente responsabile l’avvenuto rilascio e rinnovo di autorizzazioni speciali;
+
+Introdotto dal n. I dell'O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
+Introdotto dal n. I dell'O del DFI del 9 dic. 2008, in vigore dal 1° feb. 2009 (RU 2009 451).
+
+3
+
+814.812.33
+
+Protezione dell’equilibrio ecologico
 
 e.
 
@@ -226,12 +251,6 @@ esercita la vigilanza sull’ente responsabile;
 b.
 
 tiene un elenco degli organi d’esame designati dall’ente responsabile;
-
-3
-
-814.812.33
-
-Protezione dell’equilibrio ecologico
 
 c.
 
@@ -275,24 +294,21 @@ Art. 12
 1 Le tasse per gli esami tecnici sono disciplinate nell’allegato 2 numero 6.
 2 Gli emolumenti per l’esecuzione delle altre disposizioni della presente ordinanza
 
-sono calcolati secondo l’ordinanza del 18 maggio 20052 sugli emolumenti in materia
+sono calcolati secondo l’ordinanza del 18 maggio 20054 sugli emolumenti in materia
 di prodotti chimici.
 
-Sezione 6:3 ...
-Art. 13
-
-2
-3
+4
 
 4
 
 RS 813.153.1
-Abrogata dal n. V 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
 814.812.33
+
+Sezione 6:5 ...
+Art. 13
 
 Sezione 7: Disposizioni finali
 Art. 14
@@ -312,6 +328,11 @@ Art. 15
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
+
+5
+
+Abrogata dal n. V 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
 
@@ -815,14 +836,14 @@ carbonica in impianti
 1. Chi chiede un attestato all’UFSP in base all’esperienza professionale per l’impiego
 dell’anidride carbonica in impianti acquisita in Svizzera o in uno Stato membro
 dell’UE o dell’AELS, deve adempiere i requisiti fissati nell’articolo 3 della direttiva
-74/556/CEE del Consiglio, del 4 giugno 19744, relativa alle modalità delle misure
+74/556/CEE del Consiglio, del 4 giugno 19746, relativa alle modalità delle misure
 transitorie nel settore delle attività attinenti al commercio e alla distribuzione dei
 prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali
 prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente per l’impiego di anidride carbonica in
 impianti si intende:
 
-4
+6
 
 a.
 

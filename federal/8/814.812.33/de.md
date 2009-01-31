@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln (VFB-B)"
 short: "VFB-B"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Fachbewilligung für die Schädlingsbekämpfung
 mit Begasungsmitteln
 (VFB-B)
-vom 28. Juni 2005 (Stand am 1. Januar 2008)
+vom 28. Juni 2005 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4
@@ -138,6 +138,7 @@ Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
 
 814.812.33
 
+2bis Das BAG hört dazu die zuständige kantonale Vollzugsbehörde an.2
 3 Eine Bestätigung des BAG über hinreichende Berufserfahrung in der Verwendung
 
 von Kohlenstoffdioxid in Anlagen gilt als Fachbewilligung.
@@ -148,6 +149,18 @@ Eingeschränkte Anerkennung
 Soweit die anerkannten Fähigkeiten und Kenntnisse nach den Artikeln 4–6 auf ein
 oder mehrere der in Artikel 1 Absatz 1 genannten Begasungsmittel eingeschränkt
 sind, wird die Anerkennung entsprechend eingeschränkt.
+Art. 7a3
+
+Verweigerung der Anerkennung
+
+1 In begründeten Fällen kann die Anerkennung der geltend gemachten Fähigkeiten
+
+und Kenntnisse, auch wenn die Anforderungen nach Artikel 6 formell erfüllt sind,
+von der zuständigen Behörde verweigert werden. Dies gilt insbesondere dann, wenn
+die zuständige Behörde zur Überzeugung gelangt, dass eine Person nicht über die
+geltend gemachten Fähigkeiten und Kenntnisse verfügt oder diese nicht umsetzen
+kann.
+2 Die Person hat vor Erlass der Verfügung Anspruch auf rechtliches Gehör.
 
 4. Abschnitt: Aufgaben der zuständigen Stellen
 Art. 8
@@ -180,6 +193,10 @@ Art. 9
 Prüfungsstellen
 
 Die Prüfungsstellen haben folgende Aufgaben:
+
+2
+3
+
 a.
 
 Sie führen die Fachprüfungen durch.
@@ -191,6 +208,17 @@ Sie bestimmen die Examinatorinnen und Examinatoren.
 c.
 
 Sie stellen die Fachbewilligungen nach bestandener Fachprüfung aus.
+
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 451).
+Eingefügt durch Ziff. I der V des EDI vom 9. Dez. 2008, in Kraft seit 1. Febr. 2009
+(AS 2009 451).
+
+3
+
+814.812.33
+
+Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -217,12 +245,6 @@ b.
 
 Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstellen.
 
-3
-
-814.812.33
-
-Schutz des ökologischen Gleichgewichts
-
 c.
 
 Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
@@ -234,9 +256,8 @@ in der Verwendung von Kohlenstoffdioxid in Anlagen aus.
 
 e.
 
-Es führt ein nicht öffentliches Verzeichnis über die von den kantonalen
-Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5
-ChemRRV verfügten Massnahmen.
+Es führt ein nicht öffentliches Verzeichnis über die von den kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5 ChemRRV
+verfügten Massnahmen.
 
 f.
 
@@ -260,23 +281,20 @@ Art. 12
 1 Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
 2 Für die Gebühren für den übrigen Vollzug dieser Verordnung gilt die Chemika-
 
-liengebührenverordnung vom 18. Mai 20052.
+liengebührenverordnung vom 18. Mai 20054.
 
-6. Abschnitt:3 ...
-Art. 13
-
-2
-3
+4
 
 4
 
 SR 813.153.1
-Aufgehoben durch Ziff. V 13 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
 
 814.812.33
+
+6. Abschnitt:5 ...
+Art. 13
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -299,6 +317,11 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 
 5
 
+Aufgehoben durch Ziff. V 13 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+5
+
 814.812.33
 
 Schutz des ökologischen Gleichgewichts
@@ -317,10 +340,8 @@ Grundlagen der Toxikologie und Ökologie
 
 1.1
 
-Physikalisch-chemische Grundbegriffe zur Beschreibung von GasEigenschaften
-eigenschaften (wie ppm, Siedepunkt, Löslichkeit,
-Explosionsgrenzen, Zündtemperaturen) erläutern
-können.
+Physikalisch-chemische Grundbegriffe zur Beschreibung von GaseigenEigenschaften
+schaften (wie ppm, Siedepunkt, Löslichkeit, Explosionsgrenzen, Zündtemperaturen) erläutern können.
 
 1.2
 
@@ -357,9 +378,7 @@ Das Prinzip Dosis-Wirkung bzw. KonzentrationWirkung erläutern können.
 
 Risiko
 
-Den Zusammenhang zwischen Gefährlichkeit,
-Exposition und Risiko eines Stoffes erklären
-können.
+Den Zusammenhang zwischen Gefährlichkeit, Exposition und Risiko eines Stoffes erklären können.
 
 1.7
 
@@ -376,25 +395,23 @@ Kreisläufe
 1.8.1 Stoffkreisläufe anhand eines Beispiels darstellen und mögliche Störungen des Kreislaufprinzips mit ihren Folgen aufzeigen
 können.
 1.8.2 Beschreiben können, wie sich Biozide in
-der Nahrungskette und der Umwelt
-verhalten, und Stoffeigenschaften
-bzw. Umweltbedingungen nennen können,
-die dabei von Bedeutung sind.
-
-6
-
-Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
+der Nahrungskette und der Umwelt verhalten, und Stoffeigenschaften bzw. Umweltbedingungen nennen können, die dabei von
+Bedeutung sind.
 
 1.9
 
+6
+
 Umweltverträglichkeit
+
+Schädlingsbekämpfungsmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von
+Entscheidungshilfen beurteilen können.
+
+Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
 
 2
 
 814.812.33
-
-Schädlingsbekämpfungsmittel hinsichtlich Abbaubarkeit und Umweltverhalten anhand von
-Entscheidungshilfen beurteilen können.
 
 Gesetzgebung über Umwelt-, Gesundheits- und
 Arbeitnehmerschutz
@@ -404,11 +421,10 @@ Arbeitnehmerschutz
 Gesetze
 
 Die Ziele und wesentlichen Inhalte der Gesetze,
-Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Begasungsmitteln berücksichtigt werden müssen, aufzählen
-und erläutern können (insbesondere die entsprechenden Erlasse in den Gesetzgebungen über
-Chemikalien, Gesundheit und Sicherheit bei der
-Arbeit, Umweltschutz und Transport gefährlicher
-Güter).
+Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Begasungsmitteln
+berücksichtigt werden müssen, aufzählen und erläutern können (insbesondere die entsprechenden
+Erlasse in den Gesetzgebungen über Chemikalien,
+Gesundheit und Sicherheit bei der Arbeit, Umweltschutz und Transport gefährlicher Güter).
 
 2.2
 
@@ -421,8 +437,8 @@ Sicherheitsdatenblättern nennen können.
 
 Vollzugsbehörde
 
-Die Vollzugsbehörden für den Gesundheits-,
-den Arbeitnehmer- und den Umweltschutz nennen
+Die Vollzugsbehörden für den Gesundheits-, den
+Arbeitnehmer- und den Umweltschutz nennen
 können.
 
 3
@@ -441,10 +457,7 @@ S-Sätze erläutern können.
 
 Sicherheitsdatenblatt
 
-Die Angaben in einem Sicherheitsdatenblatt
-erläutern und anwenden können; insbesondere
-die wesentlichen Aspekte bezüglich der Lagerung,
-Verwendung und Entsorgung der im Betrieb
+Die Angaben in einem Sicherheitsdatenblatt erläutern und anwenden können; insbesondere die wesentlichen Aspekte bezüglich der Lagerung, Verwendung und Entsorgung der im Betrieb
 eingesetzten Begasungsmittel.
 
 3.3
@@ -476,11 +489,6 @@ Persönliche Schutzmassnahmen
 Persönliche Schutzmassnahmen und Benutzung
 persönlicher Schutzausrüstung (z. B. Atemschutz,
 Schutzkleidung) erläutern können.
-7
-
-814.812.33
-
-Schutz des ökologischen Gleichgewichts
 
 3.7
 
@@ -494,14 +502,17 @@ Kriterien zur Notwendigkeit medizinischer Untersuchungen an Personen, die Begasu
 Lüftung begaster Räume Durchführung der Lüftung begaster Räume unter
 Berücksichtigung der Auswirkungen auf die
 Umgebung beschreiben können.
+7
+
+814.812.33
 
 3.9
 
+Schutz des ökologischen Gleichgewichts
+
 Überwachung
 
-Massnahmen zur Überwachung möglicher
-Expositionen mit Gasen nennen und erläutern
-können.
+Massnahmen zur Überwachung möglicher Expositionen mit Gasen nennen und erläutern können.
 
 3.10 Parameter
 
@@ -530,8 +541,7 @@ Informationszentrum [STIZ]).
 
 3.14 Erste-Hilfe-Vorsorge
 
-Geräte, Medikamente, Einrichtungen nennen
-können, die für die erste Hilfe bei Vergiftungen mit
+Geräte, Medikamente, Einrichtungen nennen können, die für die erste Hilfe bei Vergiftungen mit
 bestimmten Begasungsmitteln bereitzuhalten sind.
 
 3.15 Erste-Hilfe-Massnahmen
@@ -553,8 +563,8 @@ Sachgerechte Verwendung und Entsorgung
 
 Mittel und Verfahren
 
-Für Begasungsgüter in Frage kommende
-Begasungsmittel und Verfahren erläutern, Auswirkungen auf Begasungsgüter beschreiben können.
+Für Begasungsgüter in Frage kommende Begasungsmittel und Verfahren erläutern, Auswirkungen
+auf Begasungsgüter beschreiben können.
 
 4.2
 
@@ -564,14 +574,8 @@ der Dosierung
 
 Kriterien zur Wahl des Gases, der Verfahren und
 der Dosierung nennen können. Die Dosierung
-beeinflussende Parameter benennen und
-Dosierungsberechnungen für Begasungsgüter durchführen können.
-
-8
-
-Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
-
-814.812.33
+beeinflussende Parameter benennen und Dosierungsberechnungen für Begasungsgüter durchführen
+können.
 
 4.3
 
@@ -591,6 +595,12 @@ Anwendungen beschreiben, Kriterien zur Notwendigkeit von Messungen nennen könne
 Dokumentation
 
 Die zum Führen einer Dokumentation erforderlichen Kontrollparameter aufzählen können.
+
+8
+
+Fachbewilligung für die Schädlingsbekämpfung mit Begasungsmitteln
+
+814.812.33
 
 4.6
 
@@ -787,12 +797,12 @@ Hinreichende Berufserfahrung für die Verwendung
 von Kohlenstoffdioxid in Anlagen
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung für die Verwendung von Kohlenstoffdioxid in Anlagen in der Schweiz oder in einem EU- oder
 EFTA Mitgliedstaat, beantragt, muss die Anforderungen erfüllen, die festgelegt sind
-in Artikel 3 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19744 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
+in Artikel 3 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19746 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels
 mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung für die Verwendung von Kohlenstoffdioxid in
 Anlagen gilt:
 
-4
+6
 
 a.
 
@@ -802,15 +812,13 @@ zurückliegen;
 
 b.
 
-eine ununterbrochene dreijährige Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der
-Begünstigte für die betreffende Tätigkeit einen Eignungs- und Befähigungsnachweis besitzt, der sie bzw. ihn befähigt, Tätigkeiten auszuüben, die die
+eine ununterbrochene dreijährige Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der Begünstigte für die betreffende Tätigkeit einen Eignungs- und Befähigungsnachweis besitzt, der sie bzw. ihn befähigt, Tätigkeiten auszuüben, die die
 berufliche Verwendung von Stoffen oder Zubereitungen umfassen;
 
 c.
 
-eine ununterbrochene vierjährige Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der
-Begünstigte für die betreffende Tätigkeit eine vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis bestätigt ist oder von
-einem zuständigen Berufsverband als vollwertig angesehen wird;
+eine ununterbrochene vierjährige Tätigkeit als Selbständige bzw. Selbständiger oder in leitender Stellung in einem Unternehmen, wenn die bzw. der Begünstigte für die betreffende Tätigkeit eine vorherige Ausbildung nachweist,
+die durch ein staatlich anerkanntes Zeugnis bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehen wird;
 
 d.
 
