@@ -5,33 +5,35 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-zur Bekämpfung der Geldwäscherei
-im Finanzsektor
+über die Bekämpfung der Geldwäscherei und der
+Terrorismusfinanzierung im Finanzsektor1
 
 955.0
 
 (Geldwäschereigesetz, GwG)
-vom 10. Oktober 1997 (Stand am 1. Januar 2009)
+vom 10. Oktober 1997 (Stand am 1. Februar 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 31quater, 34 Absatz 2 und 64bis
-der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 17. Juni 19962,
+der Bundesverfassung2,
+nach Einsicht in die Botschaft des Bundesrates vom 17. Juni 19963,
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 14
 
 Gegenstand
 
 Dieses Gesetz regelt die Bekämpfung der Geldwäscherei im Sinne von Artikel 305bis
-des Strafgesetzbuches3 (StGB) und die Sicherstellung der Sorgfalt bei Finanzgeschäften.
+des Strafgesetzbuches5 (StGB), die Bekämpfung der Terrorismusfinanzierung im
+Sinne von Artikel 260quinquies Absatz 1 StGB und die Sicherstellung der Sorgfalt bei
+Finanzgeschäften.
 Art. 2
 
 Geltungsbereich
@@ -41,33 +43,32 @@ Geltungsbereich
 
 a.
 
-die Banken nach dem Bankengesetz vom 8. November 19344;
+die Banken nach dem Bankengesetz vom 8. November 19346;
 
-b.5
-
-die Fondsleitungen, sofern sie Anteilskonten führen und selbst Anteile einer
+b.7 die Fondsleitungen, sofern sie Anteilskonten führen und selbst Anteile einer
 kollektiven Kapitalanlage anbieten oder vertreiben;
 
-bbis.6die Investmentgesellschaften mit variablem Kapital, die Kommanditgesellschaften für kollektive Kapitalanlagen, die Investmentgesellschaften mit festem Kapital und die Vermögensverwalter im Sinne des Kollektivanlagengesetzes vom 23. Juni 20067, sofern sie selbst Anteile einer kollektiven
-Kapitalanlage anbieten oder vertreiben;
 AS 1998 892
 1
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+2
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 95, 98, 103 und 123
 der BV vom 18. April 1999 (SR 101).
-2
-BBl 1996 III 1101
 3
-SR 311.0
+BBl 1996 III 1101
 4
-SR 952.0
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 5
+SR 311.0
+6
+SR 952.0
+7
 Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
-6
-Eingefügt durch Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2007 (SR 951.31).
-7
-SR 951.31
 
 1
 
@@ -75,17 +76,16 @@ SR 951.31
 
 Geldwäscherei
 
-c.8 die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz
-vom 17. Dezember 20049, welche die direkte Lebensversicherung betreiben
+bbis.8die Investmentgesellschaften mit variablem Kapital, die Kommanditgesellschaften für kollektive Kapitalanlagen, die Investmentgesellschaften mit festem Kapital und die Vermögensverwalter im Sinne des Kollektivanlagengesetzes vom 23. Juni 20069, sofern sie selbst Anteile einer kollektiven
+Kapitalanlage anbieten oder vertreiben;
+c.10 die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz
+vom 17. Dezember 200411, welche die direkte Lebensversicherung betreiben
 oder Anteile einer kollektiven Kapitalanlage anbieten oder vertreiben;
 d.
 
-die Effektenhändler nach dem Börsengesetz vom 24. März 199510;
+die Effektenhändler nach dem Börsengesetz vom 24. März 199512;
 
-e.11
-
-die Spielbanken nach dem Spielbankengesetz vom 18. Dezember 199812.
-
+e.13 die Spielbanken nach dem Spielbankengesetz vom 18. Dezember 199814.
 3 Finanzintermediäre sind auch Personen, die berufsmässig fremde Vermögenswerte
 
 annehmen oder aufbewahren oder helfen, sie anzulegen oder zu übertragen; insbesondere Personen, die:
@@ -106,7 +106,7 @@ und Wertrechte) sowie deren Derivaten handeln;
 
 d.
 
-…13
+…15
 
 e.
 
@@ -128,6 +128,8 @@ Effekten aufbewahren oder verwalten.
 11
 12
 13
+14
+15
 
 2
 
@@ -139,16 +141,9 @@ b.
 
 steuerbefreite Einrichtungen der beruflichen Vorsorge;
 
-c.
-
-Personen, die ihre Dienstleistungen ausschliesslich gegenüber steuerbefreiten Einrichtungen der beruflichen Vorsorge erbringen;
-
-d.
-
-Finanzintermediäre nach Absatz 3, die ihre Dienstleistungen ausschliesslich
-gegenüber Finanzintermediären nach Absatz 2 erbringen oder gegenüber
-ausländischen Finanzintermediären, die einer gleichwertigen Aufsicht unterstellt sind wie diese.
-
+Eingefügt durch Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 951.31
 Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006,
 in Kraft seit 1. Jan. 2007 (SR 951.31).
 SR 961.01
@@ -163,6 +158,16 @@ Aufgehoben durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom
 
 BG
 
+c.
+
+Personen, die ihre Dienstleistungen ausschliesslich gegenüber steuerbefreiten Einrichtungen der beruflichen Vorsorge erbringen;
+
+d.
+
+Finanzintermediäre nach Absatz 3, die ihre Dienstleistungen ausschliesslich
+gegenüber Finanzintermediären nach Absatz 2 erbringen oder gegenüber
+ausländischen Finanzintermediären, die einer gleichwertigen Aufsicht unterstellt sind wie diese.
+
 2. Kapitel: Pflichten der Finanzintermediäre
 1. Abschnitt: Sorgfaltspflichten
 Art. 3
@@ -172,7 +177,8 @@ Identifizierung der Vertragspartei
 1 Der
 
 Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die
-Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren.
+Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren. Handelt
+es sich bei der Vertragspartei um eine juristische Person, so muss der Finanzintermediär die Bevollmächtigungsbestimmungen der Vertragspartei zur Kenntnis nehmen und die Identität der Personen überprüfen, die im Namen der juristischen Person die Geschäftsbeziehung aufnehmen.16
 
 2 Bei Kassageschäften mit einer nicht bereits identifizierten Vertragspartei besteht
 
@@ -180,15 +186,15 @@ die Pflicht zur Identifizierung nur, wenn eine oder mehrere Transaktionen, die m
 3 Versicherungseinrichtungen müssen die Vertragspartei dann identifizieren, wenn
 
 die Beträge einer einmaligen Prämie, der periodischen oder des gesamten Prämienvolumens einen erheblichen Wert erreichen.
-4 Liegen in Fällen nach den Absätzen 2 und 3 Verdachtsmomente für eine mögliche
+4 Liegen in Fällen nach den Absätzen 2 und 3 Verdachtsmomente für mögliche
 
-Geldwäscherei vor, so ist die Identifizierung auch dann vorzunehmen, wenn die
-massgeblichen Beträge nicht erreicht werden.
+Geldwäscherei oder Terrorismusfinanzierung vor, so ist die Identifizierung auch
+dann vorzunehmen, wenn die massgeblichen Beträge nicht erreicht werden.17
 5 Die Eidgenössische Finanzmarktaufsicht (FINMA), die Eidgenössische Spielban-
 
 kenkommission und die Selbstregulierungsorganisationen legen für ihren Bereich
 die erheblichen Werte nach den Absätzen 2 und 3 fest und passen sie bei Bedarf
-an.14
+an.18
 Art. 4
 
 Feststellung der wirtschaftlich berechtigten Person
@@ -196,6 +202,27 @@ Feststellung der wirtschaftlich berechtigten Person
 1 Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung
 
 darüber einholen, wer die wirtschaftlich berechtigte Person ist, wenn:
+16
+
+17
+
+18
+
+Zweiter Satz eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der
+revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+3
+
+955.0
+
+Geldwäscherei
+
 a.
 
 die Vertragspartei nicht mit der wirtschaftlich berechtigten Person identisch
@@ -223,36 +250,30 @@ berechtigten Person
 
 tragspartei oder über die wirtschaftliche Berechtigung, so muss die Identifizierung
 oder die Feststellung nach den Artikeln 3 und 4 wiederholt werden.
-
-14
-
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-
-3
-
-955.0
-
-Geldwäscherei
-
 2 Im Falle einer rückkaufsfähigen Versicherung müssen die Versicherungseinrich-
 
 tungen die wirtschaftlich berechtigte Person zudem erneut feststellen, wenn im Versicherungsfall oder bei Rückkauf die anspruchsberechtigte Person nicht identisch ist
 mit derjenigen im Zeitpunkt des Vertragsabschlusses.
-Art. 6
+Art. 619
 
-Besondere Abklärungspflicht
+Abklärungspflichten
 
-Der Finanzintermediär muss die wirtschaftlichen Hintergründe und den Zweck einer
-Transaktion oder einer Geschäftsbeziehung abklären, wenn:
+1 Der Finanzintermediär ist verpflichtet, Art und Zweck der vom Vertragspartner
+
+gewünschten Geschäftsbeziehung zu identifizieren. Der Umfang der einzuholenden
+Informationen richtet sich nach dem Risiko, das der Vertragspartner darstellt.
+2 Der Finanzintermediär muss die wirtschaftlichen Hintergründe und den Zweck
+
+einer Transaktion oder einer Geschäftsbeziehung abklären, wenn:
 a.
 
-sie ungewöhnlich erscheint, es sei denn, ihre Rechtmässigkeit sei erkennbar;
+sie ungewöhnlich erscheinen, es sei denn, ihre Rechtmässigkeit sei erkennbar;
 
 b.
 
-Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen
-(Art. 260ter Ziff. 1 StGB15).
+Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen herrühren, der Verfügungsmacht einer kriminellen Organisation (Art. 260ter
+Ziff. 1 StGB20) unterliegen oder der Terrorismusfinanzierung (Art. 260quinquies
+Abs. 1 StGB) dienen.
 
 Art. 7
 
@@ -262,6 +283,22 @@ Dokumentationspflicht
 
 diesem Gesetz erforderlichen Abklärungen Belege so erstellen, dass fachkundige
 Dritte sich ein zuverlässiges Urteil über die Transaktionen und Geschäftsbeziehungen sowie über die Einhaltung der Bestimmungen dieses Gesetzes bilden können.
+
+19
+
+20
+
+4
+
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+SR 311.0
+
+955.0
+
+BG
+
 2 Er bewahrt die Belege so auf, dass er allfälligen Auskunfts- und Beschlagnahme-
 
 begehren der Strafverfolgungsbehörden innert angemessener Frist nachkommen
@@ -269,35 +306,71 @@ kann.
 3 Nach Beendigung der Geschäftsbeziehung oder nach Abschluss der Transaktion
 
 bewahrt er die Belege mindestens während zehn Jahren auf.
+Art. 7a21
+
+Vermögenswerte von geringem Wert
+
+Der Finanzintermediär kann auf die Einhaltung der Sorgfaltspflichten (Art. 3–7)
+verzichten, wenn die Geschäftsbeziehung nur Vermögenswerte von geringem Wert
+betrifft und keine Verdachtsmomente für mögliche Geldwäscherei oder Terrorismusfinanzierung vorliegen.
 Art. 8
 
 Organisatorische Massnahmen
 
-Die Finanzintermediäre treffen in ihrem Bereich die Massnahmen, die zur Verhinderung der Geldwäscherei notwendig sind. Sie sorgen namentlich für genügende Ausbildung des Personals und für Kontrollen.
+Die Finanzintermediäre treffen in ihrem Bereich die Massnahmen, die zur Verhinderung der Geldwäscherei und der Terrorismusfinanzierung notwendig sind.22 Sie
+sorgen namentlich für genügende Ausbildung des Personals und für Kontrollen.
 
 2. Abschnitt: Pflichten bei Geldwäschereiverdacht
 Art. 9
 
 Meldepflicht
 
-1 Ein Finanzintermediär, der weiss oder den begründeten Verdacht hat, dass die in
+1 Ein Finanzintermediär muss der Meldestelle für Geldwäscherei nach Artikel 23
 
-die Geschäftsbeziehung involvierten Vermögenswerte im Zusammenhang mit einer
-strafbaren Handlung nach Artikel 305bis StGB16 stehen, dass die Vermögenswerte
-aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen (Art. 260ter Ziff. 1 StGB), muss der Meldestelle für Geldwäscherei nach Artikel 23 (Meldestelle) unverzüglich Meldung erstatten.
+(Meldestelle) unverzüglich Meldung erstatten, wenn er:
 
-15
-16
+21
 
-4
+22
 
+23
+24
+
+a.
+
+weiss oder den begründeten Verdacht hat, dass die in die Geschäftsbeziehung involvierten Vermögenswerte:
+1. im Zusammenhang mit einer strafbaren Handlung nach Artikel 260ter
+Ziffer 1 oder 305bis StGB23 stehen,
+2. aus einem Verbrechen herrühren,
+3. der Verfügungsmacht einer kriminellen Organisation unterliegen, oder
+4. der Terrorismusfinanzierung (Art. 260quinquies Abs. 1 StGB) dienen;
+
+b.
+
+Verhandlungen zur Aufnahme einer Geschäftsbeziehung wegen eines
+begründeten Verdachts nach Buchstabe a abbricht.24
+
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 SR 311.0
-SR 311.0
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+
+5
 
 955.0
 
-BG
+Geldwäscherei
 
+1bis Aus der Meldung gemäss Absatz 1 muss der Name des Finanzintermediärs
+ersichtlich sein. Das mit dem Fall befasste Personal des Finanzintermediärs kann in
+der Meldung anonymisiert werden, sofern die Möglichkeit der Meldestelle und der
+zuständigen Strafverfolgungsbehörde zur unverzüglichen Kontaktaufnahme gewährleistet bleibt.25
 2 Der Meldepflicht nicht unterworfen sind Anwältinnen, Anwälte, Notarinnen und
 
 Notare, soweit ihre Tätigkeit dem Berufsgeheimnis nach Artikel 321 StGB untersteht.
@@ -307,25 +380,84 @@ Vermögenssperre
 
 1 Ein Finanzintermediär muss ihm anvertraute Vermögenswerte, die mit der Mel-
 
-dung in Zusammenhang stehen, unverzüglich sperren.
+dung nach Artikel 9 im Zusammenhang stehen, unverzüglich sperren.26
 2 Er erhält die Vermögenssperre aufrecht, bis eine Verfügung der zuständigen Straf-
 
 verfolgungsbehörde bei ihm eintrifft, längstens aber fünf Werktage ab dem Zeitpunkt, in dem er der Meldestelle Meldung erstattet hat.
-3 Er darf während der durch ihn verhängten Vermögenssperre weder Betroffene
+3 …27
 
-noch Dritte über die Meldung informieren.
-Art. 11
+Art. 10a28
+
+Informationsverbot
+
+1 Ein Finanzintermediär darf während der durch ihn verhängten Vermögenssperre
+
+weder Betroffene noch Dritte über die Tatsache der Meldung nach Artikel 9 informieren.
+2 Wenn der Finanzintermediär selber keine Vermögenssperre verhängen kann, darf
+
+er den Finanzintermediär, der dazu in der Lage und diesem Gesetz unterstellt ist,
+informieren.
+3 Er
+
+darf einen anderen diesem Gesetz unterstellten Finanzintermediär über die
+Tatsache der Meldung nach Artikel 9 ebenfalls informieren, soweit dies zur Einhaltung der Pflichten gemäss diesem Gesetz erforderlich ist und sofern beide Finanzintermediäre:
+
+25
+
+26
+
+27
+
+28
+
+6
+
+a.
+
+für einen Kunden aufgrund einer vertraglich vereinbarten Zusammenarbeit
+gemeinsame Dienste im Zusammenhang mit dessen Vermögensverwaltung
+erbringen; oder
+
+b.
+
+dem gleichen Konzern angehören.
+
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Aufgehoben durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, mit Wirkung seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+
+955.0
+
+BG
+
+4 Der Finanzintermediär, der gestützt auf Absatz 2 oder 3 informiert worden ist,
+
+untersteht dem Informationsverbot nach Absatz 1.
+Art. 1129
 
 Straf- und Haftungsausschluss
 
-Der Finanzintermediär kann für die Meldung nach Artikel 9 dieses Gesetzes oder
-Artikel 305ter Absatz 2 StGB17 und eine damit zusammenhängende Vermögenssperre nicht wegen Verletzung des Amts-, Berufs- oder Geschäftsgeheimnisses belangt
-oder wegen Vertragsverletzung haftbar gemacht werden, wenn er mit der nach den
-Umständen gebotenen Sorgfalt vorgegangen ist.
+1 Wer guten Glaubens Meldung nach Artikel 9 erstattet oder eine Vermögenssperre
+
+nach Artikel 10 vornimmt, kann nicht wegen Verletzung des Amts-, Berufs- oder
+Geschäftsgeheimnisses belangt oder wegen Vertragsverletzung haftbar gemacht
+werden.
+2 Dieser Straf- und Haftungsausschluss gilt auch für Finanzintermediäre, die Mel-
+
+dung nach Artikel 305ter Absatz 2 StGB30 erstatten, und für Selbstregulierungsorganisationen, die Anzeige nach Artikel 27 Absatz 4 erstatten.
 
 3. Kapitel: Aufsicht
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1218
+Art. 1231
 
 Zuständigkeit
 
@@ -346,18 +478,24 @@ nach Artikel 2 Absatz 3 bei:
 2. der FINMA, sofern die Finanzintermediäre nicht einer anerkannten
 Selbstregulierungsorganisation angeschlossen sind.
 
-Art. 1319
-17
-18
-19
+Art. 1332
 
+29
+
+30
+31
+32
+
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 SR 311.0
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 
-5
+7
 
 955.0
 
@@ -369,7 +507,7 @@ Bewilligungs- und Anschlusspflicht
 
 1 Finanzintermediäre nach Artikel 2 Absatz 3, die nicht einer anerkannten Selbst-
 
-regulierungsorganisation angeschlossen sind, müssen bei der FINMA eine Bewilligung für die Ausübung ihrer Tätigkeit einholen.20
+regulierungsorganisation angeschlossen sind, müssen bei der FINMA eine Bewilligung für die Ausübung ihrer Tätigkeit einholen.33
 2 Die Bewilligung wird nur erteilt, wenn der Finanzintermediär:
 
 a.
@@ -389,38 +527,36 @@ nach diesem Gesetz bieten.
 3 Als Finanzintermediäre tätige Anwältinnen, Anwälte, Notarinnen und Notare müs-
 
 sen sich einer Selbstregulierungsorganisation anschliessen.
-Art. 1521
+Art. 1534
 
-2. Abschnitt:22 Meldepflicht der Aufsichtsbehörden
+2. Abschnitt:35 Meldepflicht der Aufsichtsbehörden
 Art. 16
 1 Die FINMA und die Eidgenössische Spielbankenkommission erstatten der Melde-
 
 stelle unverzüglich Meldung, wenn sie begründeten Verdacht schöpfen, dass:
-a.
-
-eine strafbare Handlung nach Artikel 260ter Ziffer 1, 305bis oder 305ter des
-Strafgesetzbuches23 vorliegt;
-
+a.36 eine strafbare Handlung nach Artikel 260ter Ziffer 1, 305bis oder 305ter
+Absatz 1 StGB37 vorliegt;
 b.
 
-Vermögenswerte aus einem Verbrechen herrühren; oder
+Vermögenswerte aus einem Verbrechen herrühren;
 
 c.
 
 Vermögenswerte der Verfügungsmacht einer kriminellen Organisation
-unterliegen.
+unterliegen; oder
 
-2 Diese
+d.38 Vermögenswerte der Terrorismusfinanzierung (Art. 260quinquies Abs. 1 StGB)
+dienen.
 
-Pflicht besteht nur, soweit nicht bereits der Finanzintermediär oder die
-Selbstregulierungsorganisation Meldung erstattet hat.
+33
+34
+35
+36
 
-20
-21
-22
-23
+37
+38
 
-6
+8
 
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
@@ -428,13 +564,23 @@ Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361 367;
+BBl 2007 6269).
 SR 311.0
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 
 955.0
 
 BG
 
-3. Abschnitt:24
+2 Diese
+
+Pflicht besteht nur, soweit nicht bereits der Finanzintermediär oder die
+Selbstregulierungsorganisation Meldung erstattet hat.
+
+3. Abschnitt:39
 Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 2
 Art. 17
 Die FINMA und die Eidgenössische Spielbankenkommission konkretisieren für die
@@ -443,14 +589,20 @@ eine Selbstregulierungsorganisation diese Sorgfaltspflichten und ihre Erfüllung
 regelt.
 
 3a. Abschnitt:
-Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 325
+Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 340
 Art. 18
 
-Aufgaben der FINMA26
+Aufgaben der FINMA41
 
 1 Die FINMA hat im Rahmen der Aufsicht über die Finanzintermediäre nach Arti-
 
-kel 2 Absatz 3 folgende Aufgaben:27
+kel 2 Absatz 3 folgende Aufgaben:42
+
+39
+40
+41
+42
+
 a.
 
 Sie anerkennt die Selbstregulierungsorganisationen oder entzieht ihnen die
@@ -480,16 +632,6 @@ f.
 Sie führt ein Register über die ihr direkt unterstellten Finanzintermediäre
 sowie über die Personen, denen sie die Bewilligung zur Ausübung der Tätigkeit als Finanzintermediär verweigert hat.
 
-2 Sie kann an Ort und Stelle Kontrollen durchführen. Sie kann die Kontrollen einer
-
-Prüfgesellschaft nach Artikel 19b übertragen.28
-
-24
-25
-26
-27
-28
-
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
@@ -498,21 +640,22 @@ Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
 
-7
+9
 
 955.0
 
 Geldwäscherei
 
+2 Sie kann an Ort und Stelle Kontrollen durchführen. Sie kann die Kontrollen einer
+
+Prüfgesellschaft nach Artikel 19b übertragen.43
 3 Bei Selbstregulierungsorganisationen von Anwältinnen und Anwälten sowie Nota-
 
 rinnen und Notaren muss sie die Kontrollen einer Prüfgesellschaft nach Artikel 19b
 übertragen. Diese untersteht denselben Geheimhaltungspflichten wie Anwältinnen
-und Anwälte sowie Notarinnen und Notare.29
-Art. 18a30
+und Anwälte sowie Notarinnen und Notare.44
+Art. 18a45
 
 Öffentliches Verzeichnis
 
@@ -522,8 +665,8 @@ die einer Selbstregulierungsorganisation angeschlossen sind. Dieses Verzeichnis 
 in elektronischer Form öffentlich zugänglich.
 2 Sie macht die Daten durch ein Abrufverfahren zugänglich.
 
-Art. 1931
-Art. 19a32
+Art. 1946
+Art. 19a47
 
 Prüfung
 
@@ -540,31 +683,28 @@ sie Verletzungen aufsichtsrechtlicher Bestimmungen oder sonstige Missstände fes
 
 4 Die FINMA kann die Prüfung anstelle der Prüfgesellschaft selbst durchführen.
 
-Art. 19b33
+Art. 19b48
 
 Zulassung der Prüfgesellschaften
 
 Als Prüfgesellschaft wird zugelassen, wer:
-
-29
-30
-31
-32
-33
-34
-
-8
-
 a.
 
+43
+44
+45
+46
+47
+48
+49
+
+10
+
 als Revisor nach Artikel 5 oder als Revisionsunternehmen nach Artikel 6 des
-Revisionsaufsichtsgesetzes vom 16. Dezember 200534 zugelassen ist; und
+Revisionsaufsichtsgesetzes vom 16. Dezember 200549 zugelassen ist; und
 
-b.
-
-das nötige Fachwissen und die nötige Erfahrung für die Prüfung nach dem
-vorliegenden Gesetz aufweist.
-
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
 Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
@@ -581,51 +721,60 @@ SR 221.302
 
 BG
 
-Art. 2035
+b.
+
+das nötige Fachwissen und die nötige Erfahrung für die Prüfung nach dem
+vorliegenden Gesetz aufweist.
+
+Art. 2050
 
 Folgen des Bewilligungsentzugs
 
 Entzieht die FINMA aufgrund von Artikel 37 des Finanzmarktaufsichtsgesetzes vom
-22. Juni 200736 einem ihr direkt unterstellten Finanzintermediär nach Artikel 2
+22. Juni 200751 einem ihr direkt unterstellten Finanzintermediär nach Artikel 2
 Absatz 3 die Bewilligung, so bewirkt dies bei juristischen Personen und Kollektivund Kommanditgesellschaften die Auflösung und bei Einzelfirmen die Löschung im
 Handelsregister.
-Art. 21 und 2237
+Art. 21 und 2252
 
 4. Abschnitt: Meldestelle für Geldwäscherei
 Art. 23
-1 Das Bundesamt für Polizei38 führt die Meldestelle für Geldwäscherei.
+1 Das Bundesamt für Polizei53 führt die Meldestelle für Geldwäscherei.
 2 Die Meldestelle prüft die eingegangenen Meldungen und trifft die Massnahmen
 
-nach dem Bundesgesetz vom 7. Oktober 199439 über kriminalpolizeiliche Zentralstellen des Bundes.
+nach dem Bundesgesetz vom 7. Oktober 199454 über kriminalpolizeiliche Zentralstellen des Bundes.
 3 Sie unterhält für den Bereich der Geldwäscherei ein eigenes Datenbearbeitungs-
 
 system.
-4 Schöpft sie begründeten Verdacht, dass eine strafbare Handlung nach Artikel 260ter
+4 Sie erstattet der zuständigen Strafverfolgungsbehörde unverzüglich Anzeige, wenn
 
-Ziffer 1, 305bis oder 305ter StGB40 vorliegt oder dass Vermögenswerte aus einem Verbrechen herrühren oder der Verfügungsmacht einer kriminellen Organisation unterliegen, so zeigt sie dies unverzüglich der zuständigen Strafverfolgungsbehörde an.
+sie begründeten Verdacht schöpft, dass:
 
-5. Abschnitt: Selbstregulierungsorganisationen
-Art. 24
-
-Anerkennung
-
-1 Als Selbstregulierungsorganisationen werden Organisationen anerkannt, die:
-
-35
-36
-37
-38
-39
-40
+50
+51
+52
+53
+54
+55
+56
 
 a.
 
-über ein Reglement nach Artikel 25 verfügen;
+eine strafbare Handlung nach Artikel 260ter Ziffer 1, 305bis oder 305ter
+Absatz 1 StGB55 vorliegt;
 
 b.
 
-darüber wachen, dass die angeschlossenen Finanzintermediäre ihre Pflichten
-nach dem zweiten Kapitel einhalten; und
+Vermögenswerte aus einem Verbrechen herrühren;
+
+c.
+
+Vermögenswerte der Verfügungsmacht einer kriminellen Organisation
+unterliegen; oder
+
+d.
+
+Vermögenswerte der Terrorismusfinanzierung (Art. 260quinquies Abs. 1 StGB)
+dienen.56
 
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
@@ -636,12 +785,31 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 360
 SR 311.0
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 
-9
+11
 
 955.0
 
 Geldwäscherei
+
+5. Abschnitt: Selbstregulierungsorganisationen
+Art. 24
+
+Anerkennung
+
+1 Als Selbstregulierungsorganisationen werden Organisationen anerkannt, die:
+
+a.
+
+über ein Reglement nach Artikel 25 verfügen;
+
+b.
+
+darüber wachen, dass die angeschlossenen Finanzintermediäre ihre Pflichten
+nach dem zweiten Kapitel einhalten; und
 
 c.
 
@@ -654,8 +822,8 @@ Finanzintermediäre unabhängig sind.
 
 2 Die Selbstregulierungsorganisationen der Unternehmung «Die Schweizerische Post»
 
-nach dem Postgesetz vom 30. April 199741 und der Schweizerischen Bundesbahnen
-nach dem Bundesgesetz vom 20. März 199842 über die Schweizerischen Bundesbahnen müssen von deren Geschäftsleitung unabhängig sein.43
+nach dem Postgesetz vom 30. April 199757 und der Schweizerischen Bundesbahnen
+nach dem Bundesgesetz vom 20. März 199858 über die Schweizerischen Bundesbahnen müssen von deren Geschäftsleitung unabhängig sein.59
 Art. 25
 
 Reglement
@@ -685,9 +853,27 @@ Listen
 1 Die Selbstregulierungsorganisationen führen Listen über die ihnen angeschlosse-
 
 nen Finanzintermediäre und über die Personen, denen sie den Anschluss verweigern.
-2 Sie geben der FINMA diese Listen sowie jede Änderung davon bekannt.44
+2 Sie geben der FINMA diese Listen sowie jede Änderung davon bekannt.60
 
-Art. 2745
+57
+58
+59
+60
+
+12
+
+SR 783.0
+SR 742.31
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+955.0
+
+BG
+
+Art. 2761
 
 Informationsaustausch und Anzeigepflicht
 
@@ -699,14 +885,6 @@ benötigen.
 
 2 Die Selbstregulierungsorganisationen melden der FINMA unverzüglich:
 
-41
-42
-43
-44
-45
-
-10
-
 a.
 
 Kündigungen von Mitgliedschaften;
@@ -714,19 +892,6 @@ Kündigungen von Mitgliedschaften;
 b.
 
 Entscheide über die Verweigerung eines Anschlusses;
-
-SR 783.0
-SR 742.31
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-
-955.0
-
-BG
 
 c.
 
@@ -745,31 +910,56 @@ Berichtsperiode ergangenen Sanktionsentscheide.
 dacht schöpfen, dass:
 a.
 
-eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis des Strafgesetzbuches46 vorliegt;
+eine strafbare Handlung nach Artikel 260ter Ziffer 1 oder 305bis des Strafgesetzbuches62 vorliegt;
 
 b.
 
-Vermögenswerte aus einem Verbrechen herrühren; oder
+Vermögenswerte aus einem Verbrechen herrühren;
 
 c.
 
-Vermögenswerte der Verfügungsmacht einer kriminellen Organisation unterliegen.
+Vermögenswerte der Verfügungsmacht einer kriminellen Organisation unterliegen; oder
 
+d.63 Vermögenswerte der Terrorismusfinanzierung (Art. 260quinquies Abs. 1 StGB)
+dienen.
 5 Die Pflicht nach Absatz 4 entfällt, wenn bereits ein der Selbstregulierungsorgani-
 
 sation angeschlossener Finanzintermediär eine Meldung erstattet hat.
-Art. 2847
+Art. 2864
 
 Entzug der Anerkennung
 
 1 Die FINMA entzieht einer Selbstregulierungsorganisation auf Grund von Arti-
 
-kel 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200748 die Anerkennung nicht
+kel 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 200765 die Anerkennung nicht
 ohne vorgängige Androhung.
 2 Wird einer Selbstregulierungsorganisation die Anerkennung entzogen, so werden
 
 die ihr angeschlossenen Finanzintermediäre der direkten Aufsicht der FINMA
 unterstellt.
+61
+62
+63
+
+64
+65
+
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 311.0
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+SR 956.1
+
+13
+
+955.0
+
+Geldwäscherei
+
 3 Sie
 
 unterstehen der Bewilligungspflicht nach Artikel 14, sofern sie sich nicht
@@ -780,65 +970,90 @@ innerhalb von zwei Monaten einer anderen Selbstregulierungsorganisation anschlie
 und Anwälte sowie Notarinnen und Notare, die als Finanzintermediäre tätig sind, müssen sich innerhalb von zwei Monaten einer anderen Selbstregulierungsorganisation anschliessen, wenn ihrer bisherigen die Anerkennung
 entzogen wurde.
 
-46
-47
-48
-
-SR 311.0
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-SR 956.1
-
-11
-
-955.0
-
-Geldwäscherei
-
 4. Kapitel: Amtshilfe
 1. Abschnitt: Zusammenarbeit inländischer Behörden
 Art. 29
+
+Informationsaustausch unter Behörden66
+
 1 Die
 
 FINMA, die Eidgenössische Spielbankenkommission und die Meldestelle
 können einander alle Auskünfte erteilen und Unterlagen übermitteln, die sie für die
-Durchsetzung dieses Gesetzes benötigen.49
+Durchsetzung dieses Gesetzes benötigen.67
 
-2 Die kantonalen Strafverfolgungsbehörden melden der Meldestelle sämtliche hängi-
-
-gen Verfahren im Zusammenhang mit den Artikeln 260ter Ziffer 1, 305bis und 305ter
-StGB50 und stellen ihr Urteile und Einstellungsbeschlüsse zu.
+2 …68
 3 Die Meldestelle orientiert die FINMA und die Eidgenössische Spielbankenkom-
 
-mission über die Entscheide der kantonalen Strafverfolgungsbehörden.51
+mission über die Entscheide der kantonalen Strafverfolgungsbehörden.69
+Art. 29a70
+
+Strafbehörden
+
+1 Die Strafbehörden melden der Meldestelle rasch sämtliche hängigen Verfahren im
+
+Zusammenhang mit den Artikeln 260ter Ziffer 1, 260quinquies Absatz 1, 305bis und
+305ter Absatz 1 StGB71. Sie stellen ihr rasch Urteile und Einstellungsverfügungen
+inklusive Begründung zu.
+2 Sie melden der Meldestelle zudem unverzüglich Verfügungen, die sie aufgrund
+
+einer Anzeige der Meldestelle erlassen haben.
+3 Sie können der FINMA und der Eidgenössischen Spielbankenkommission alle
+
+Informationen und Unterlagen erteilen, die diese im Rahmen der Erfüllung ihrer
+Aufgabe verlangen, sofern das Strafverfahren nicht beeinträchtigt wird.
+
+66
+
+67
+68
+
+69
+70
+
+71
+
+14
+
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Aufgehoben durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, mit Wirkung seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (SR 956.1).
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+SR 311.0
+
+955.0
+
+BG
+
+4 Die
+
+FINMA und die Eidgenössische Spielbankenkommission koordinieren allfällige Interventionen bei einem Finanzintermediär mit den zuständigen Strafverfolgungsbehörden. Sie nehmen vor einer allfälligen Weiterleitung der erhaltenen
+Informationen und Unterlagen Rücksprache mit den zuständigen Strafverfolgungsbehörden.
 
 2. Abschnitt: Zusammenarbeit mit ausländischen Behörden
-Art. 30 und 3152
+Art. 30 und 3172
 Art. 32
 
-Meldestelle
+…73
 
 1 Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfol-
 
-gungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 199453
+gungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 199474
 über kriminalpolizeiliche Zentralstellen des Bundes.
-2 Die Meldestelle kann Personendaten zudem an entsprechende ausländische Behör-
+2 Die Meldestelle kann Personendaten zudem entsprechenden ausländischen Behör-
 
-den weitergeben, wenn ein Gesetz oder Staatsvertrag dies vorsieht oder wenn:
-
-49
-50
-51
-52
-53
-
-12
-
-a.
-
-die Information ausschliesslich benötigt wird, um die Geldwäscherei zu
-bekämpfen;
-
+den weitergeben, wenn ein Gesetz oder Staatsvertrag dies vorsieht oder wenn:75
+a.76 die Information ausschliesslich benötigt wird, um die Geldwäscherei oder
+die Terrorismusfinanzierung (Art. 260quinquies Abs. 1 StGB77) zu bekämpfen;
 b.
 
 ein schweizerisches Ersuchen um Information begründet werden muss;
@@ -848,18 +1063,44 @@ c.
 es im Interesse der betroffenen Person liegt und diese zugestimmt hat oder
 deren Zustimmung nach den Umständen angenommen werden kann.
 
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
-SR 311.0
-Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
+3 Der Name des meldenden Finanzintermediärs oder seines Personals darf von der
+
+Meldestelle nicht an ausländische Strafverfolgungsbehörden im Sinne von Absatz 1
+oder ausländische Behörden im Sinne von Absatz 2 weitergeleitet werden.78
+
+72
+73
+
+74
+75
+
+76
+
+77
+78
+
 Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
+Aufgehoben durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, mit Wirkung seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
 SR 360
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+SR 311.0
+Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
+Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+
+15
 
 955.0
 
-BG
+Geldwäscherei
 
 5. Kapitel: Bearbeitung von Personendaten
 Art. 33
@@ -867,7 +1108,7 @@ Art. 33
 Grundsatz
 
 Die Bearbeitung von Personendaten richtet sich nach dem Bundesgesetz vom
-19. Juni 199254 über den Datenschutz.
+19. Juni 199279 über den Datenschutz.
 Art. 34
 
 Datensammlungen im Zusammenhang mit der Meldepflicht
@@ -878,10 +1119,10 @@ hang mit der Meldung stehenden Unterlagen enthalten.
 2 Sie dürfen Daten aus diesen Datensammlungen nur an die FINMA, die Eidgenös-
 
 sische Spielbankenkommission, Selbstregulierungsorganisationen, die Meldestelle
-und Strafverfolgungsbehörden weitergeben.55
+und Strafverfolgungsbehörden weitergeben.80
 3 Das Auskunftsrecht betroffener Personen nach Artikel 8 des Bundesgesetzes vom
 
-19. Juni 199256 über den Datenschutz ist während der Vermögenssperre nach Artikel 10 Absätze 1 und 2 ausgeschlossen.
+19. Juni 199281 über den Datenschutz ist während der Vermögenssperre nach Artikel 10 Absätze 1 und 2 ausgeschlossen.
 4 Fünf Jahre nach erfolgter Meldung sind die Daten zu vernichten.
 
 Art. 35
@@ -890,15 +1131,15 @@ Bearbeitung durch die Meldestelle
 
 1 Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem
 
-Bundesgesetz vom 7. Oktober 199457 über kriminalpolizeiliche Zentralstellen des
+Bundesgesetz vom 7. Oktober 199482 über kriminalpolizeiliche Zentralstellen des
 Bundes. Das Recht auf Auskunft der Privatpersonen richtet sich nach Artikel 8 des
-Bundesgesetzes vom 13. Juni 200858 über polizeiliche Informationssysteme des
-Bundes.59
+Bundesgesetzes vom 13. Juni 200883 über polizeiliche Informationssysteme des
+Bundes.84
 2 Der Informationsaustausch zwischen der Meldestelle und der FINMA, der Eid-
 
 genössischen Spielbankenkommission und den Strafverfolgungsbehörden kann über
-ein Abrufverfahren (online) erfolgen.60
-Art. 35a61
+ein Abrufverfahren (online) erfolgen.85
+Art. 35a86
 
 Überprüfung
 
@@ -907,14 +1148,16 @@ Art. 35a61
 prüfen, ob die ihr gemeldete oder bei ihr angezeigte Person in einer der folgenden
 Datenbanken verzeichnet ist:
 
-54
-55
-56
-57
-58
-59
-60
-61
+79
+80
+81
+82
+83
+84
+85
+86
+
+16
 
 SR 235.1
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
@@ -929,11 +1172,9 @@ in Kraft seit 1. Jan. 2009 (SR 956.1).
 Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen
 Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (SR 361).
 
-13
-
 955.0
 
-Geldwäscherei
+BG
 
 a.
 
@@ -960,8 +1201,8 @@ Personen-, Akten- und Geschäftsverwaltungssystem im Bereich der Rechtshilfe fü
 Informationssystem geltenden Bestimmungen.
 
 6. Kapitel: Strafbestimmungen und Rechtspflege
-Art. 3662
-Art. 3763
+Art. 3687
+Art. 3788
 
 Verletzung der Meldepflicht
 
@@ -972,22 +1213,20 @@ nach Artikel 9 verletzt.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Busse mindestens 10 000 Franken.
-Art. 38–4064
+Art. 38–4089
 
 7. Kapitel: Schlussbestimmungen
-Art. 4165
+Art. 4190
 
 Vollzug
 
 Die FINMA und die Eidgenössische Spielbankenkommission erlassen in ihrem
 Zuständigkeitsbereich die zum Vollzug dieses Gesetzes notwendigen Bestimmungen, soweit diese nicht in der Selbstregulierung enthalten sind.
 
-62
-63
-64
-65
-
-14
+87
+88
+89
+90
 
 Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
@@ -997,12 +1236,13 @@ Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2
 mit Wirkung seit 1. Jan. 2009 (SR 956.1).
 Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (SR 956.1).
+
+17
 
 955.0
-
-BG
-
 Art. 42
+
+Geldwäscherei
 
 Übergangsbestimmungen
 
@@ -1036,16 +1276,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 199866
+Datum des Inkrafttretens: 1. April 199891
 
-66
+91
+
+18
 
 BRB vom 16. März 1998 (AS 1998 904)
-
-15
-
-955.0
-
-16
-
-Geldwäscherei
