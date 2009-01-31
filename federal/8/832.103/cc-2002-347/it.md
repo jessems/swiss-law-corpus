@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2008-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza
 che limita il numero di fornitori di prestazioni ammessi
 ad esercitare la propria attività a carico dell’assicurazione
 obbligatoria contro le malattie
-del 3 luglio 2002 (Stato 4 luglio 2008)
+del 3 luglio 2002 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoversi 1 e 4 della legge federale del 18 marzo 19941
-sull’assicurazione contro le malattie,2
+sull’assicurazione malattie (LAMal),2
 ordina:
 Art. 1
 
@@ -28,6 +28,21 @@ Numero massimo di fornitori di prestazioni
 Il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico
 dell’assicurazione obbligatoria contro le malattie non può superare, in ogni Cantone
 e per ciascuna categoria, quello stabilito nell’allegato 1.
+Art. 1a3
+
+Istituti secondo l’articolo 36a LAMal
+
+1 I Cantoni possono far dipendere dall’esistenza di un bisogno l’autorizzazione degli
+
+istituti secondo l’articolo 36a LAMal in cui dovranno esercitare medici di una delle
+categorie dell’allegato 1.
+2 Il bisogno sussiste se i medici che dovranno esercitare nell’istituto soddisfano le
+condizioni che dovrebbero adempiere per essere ammessi ad esercitare come fornitori di prestazioni in virtù degli articoli 2 o 3.
+3 Nell’autorizzazione il Cantone stabilisce il numero di medici ammessi ad esercitare
+nell’istituto e le rispettive categorie.
+4 Se il numero di medici che esercitano in un istituto che ha ottenuto l’autorizzazione
+
+è inferiore a quello stabilito nell’autorizzazione, l’istituto lo comunica al Cantone.
 Art. 2
 
 Strutturazione da parte dei Cantoni
@@ -44,9 +59,24 @@ b.
 in una o più categorie di fornitori di prestazioni non vengano più autorizzate
 nuove ammissioni ad esercitare a carico dell’assicurazione obbligatoria
 contro le malattie fintanto che sul proprio territorio la densità della copertura
+
+RU 2002 2549
+1
+RS 832.10
+2
+Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009
+(RU 2009 453).
+3
+Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 453).
+
+1
+
+832.103
+
+Assicurazione contro le malattie
+
 sanitaria secondo l’allegato 2 sia maggiore di quella esistente nella regione
 cui il Cantone appartiene secondo l’allegato 2 o nella Svizzera intera.
-
 2 I Cantoni tengono altresì conto della densità della copertura sanitaria nei Cantoni
 
 limitrofi, nella regione cui appartengono secondo l’allegato 2 e nella Svizzera intera.
@@ -57,20 +87,7 @@ Ammissioni eccezionali
 In ciascuna categoria contingentata di fornitori di prestazioni i Cantoni possono
 ammettere un numero di fornitori maggiore di quello stabilito nell’allegato 1 qualora
 nella categoria considerata la densità della copertura sanitaria risulti insufficiente.
-
-RU 2002 2549
-1
-RS 832.10
-2
-Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
-(RU 2005 2353).
-
-1
-
-832.103
-Art. 3a3
-
-Assicurazione contro le malattie
+Art. 3a4
 
 Decadenza delle ammissioni
 
@@ -89,7 +106,7 @@ Annuncio obbligatorio
 I Cantoni annunciano:
 a.
 
-all’Ufficio federale della sanità pubblica4, le disposizioni emanate in virtù
+all’Ufficio federale della sanità pubblica5, le disposizioni emanate in virtù
 dell’articolo 2;
 
 b.
@@ -97,7 +114,7 @@ b.
 all’organizzazione degli assicuratori «santésuisse», regolarmente tutte le
 ammissioni autorizzate o negate in virtù della presente ordinanza.
 
-Art. 55
+Art. 56
 
 Disposizioni transitorie
 
@@ -111,17 +128,6 @@ di cui all’articolo 3a capoverso 3.
 
 un’ammissione prima dell’entrata in vigore della modifica del 25 maggio 2005. Il
 termine decorre a contare dall’entrata in vigore della modifica del 25 maggio 2005.
-Art. 6
-
-Entrata in vigore e durata di validità6
-
-1 La presente ordinanza entra in vigore il 4 luglio 2002 con effetto sino all’entrata in
-
-vigore di una normativa sostitutiva in materia di ammissione di fornitori di
-prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie,
-ma al più tardi sino al 3 luglio 2005.
-
-3
 4
 5
 6
@@ -133,22 +139,39 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
-(RU 2005 2353).
 
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
 832.103
 
-2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.7
+3 Gli istituti secondo l’articolo 36a LAMal non necessitano di un’autorizzazione per
+
+l’attività dei medici che già vi esercitano all’entrata in vigore della modifica del
+14 gennaio 2009. Entro 60 giorni dall’entrata in vigore della modifica del 14 gennaio 2009 detti istituti comunicano al Cantone i nominativi di tali medici e le categorie in cui questi ultimi esercitano. Ogni aumento del numero di medici che esercitano in detti istituti è subordinato ad autorizzazione. L’articolo 1a capoverso 4 si
+applica per analogia.7
+Art. 6
+
+Entrata in vigore e durata di validità8
+
+1 La presente ordinanza entra in vigore il 4 luglio 2002 con effetto sino all’entrata in
+
+vigore di una normativa sostitutiva in materia di ammissione di fornitori di
+prestazioni ad esercitare a carico dell’assicurazione obbligatoria contro le malattie,
+ma al più tardi sino al 3 luglio 2005.
+2 La durata di validità è prorogata al più tardi sino 3 luglio 2008.9
 3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
-2009.8
+2009.10
 
 7
 8
+9
+10
 
+Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 453).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
+(RU 2005 2353).
 Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 2008 3165).
 
@@ -158,7 +181,7 @@ Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 4 lug. 2008 (RU 200
 
 Assicurazione contro le malattie
 
-Allegato 19
+Allegato 111
 (art. 1 e 3)
 
 Numero massimo di fornitori di prestazioni
@@ -374,7 +397,7 @@ Totale Svizzera
 
 378
 
-9
+11
 
 4
 
@@ -3306,7 +3329,7 @@ Totale Svizzera
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
-Allegato 210
+Allegato 212
 (art. 2)
 
 Densità della copertura sanitaria per ogni 100 000 abitanti
@@ -3509,7 +3532,7 @@ Ticino
 
 1.6
 
-10
+12
 
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
 

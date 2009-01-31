@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2008-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 4 juillet 2008)
+du 3 juillet 2002 (Etat le 1er février 2009)
 
 Le Conseil fédéral suisse,
-vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,2
+vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
+(LAMAL)1,2
 arrête:
 Art. 1
 
@@ -28,6 +29,27 @@ Nombre limite de fournisseurs de prestations
 
 Le nombre de fournisseurs de prestations qui pratiquent à la charge de l’assurance
 obligatoire des soins est limité dans chaque canton et pour chaque catégorie de fournisseurs de prestations au nombre fixé à l’annexe 1.
+Art. 1a3
+
+Institutions au sens de l’art. 36a LAMal
+
+1 Les
+
+cantons peuvent faire dépendre de la preuve d’un besoin l’admission
+d’institutions au sens de l’art. 36a LAMal, dans lesquelles les médecins d’une catégorie selon l’annexe 1 sont appelés à exercer.
+
+2 Un besoin est avéré lorsque les médecins appelés à exercer dans l’institution rem-
+
+pliraient les conditions d’admission comme fournisseurs de prestations en vertu des
+art. 2 ou 3.
+3 Le
+
+canton fixe le nombre de médecins qui peuvent exercer dans l’institution
+admise et leur catégorie.
+
+4 Lorsque le nombre de médecins exerçant dans une institution admise est inférieur à
+
+celui établi dans l’admission, l’institution en avise le canton.
 Art. 2
 
 Aménagement du régime par les cantons
@@ -42,8 +64,24 @@ b.
 
 dans une ou plusieurs catégories, aucune admission à pratiquer à la charge
 de l’assurance-maladie obligatoire ne sera délivrée tant que la densité médicale du canton concerné, telle qu’elle résulte de l’annexe 2, sera supérieure à
-celle de la région à laquelle ce canton est rattaché selon l’annexe 2, ou supérieure à celle de la Suisse.
 
+RO 2002 2549
+1
+RS 832.10
+2
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 453).
+3
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 453).
+
+1
+
+832.103
+
+Assurance-maladie
+
+celle de la région à laquelle ce canton est rattaché selon l’annexe 2, ou supérieure à celle de la Suisse.
 2 Ils tiennent compte de la couverture sanitaire existant dans les cantons voisins et
 
 dans la région à laquelle ils sont rattachés selon l’annexe 2, et en Suisse.
@@ -53,20 +91,7 @@ Admissions exceptionnelles
 
 Dans chaque catégorie de fournisseurs de prestations soumise à limitation, les cantons peuvent admettre un nombre de fournisseurs de prestations supérieur à celui
 fixé à l’annexe 1 lorsque la couverture sanitaire est insuffisante dans cette catégorie.
-
-RO 2002 2549
-1
-RS 832.10
-2
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
-
-1
-
-832.103
-Art. 3a3
-
-Assurance-maladie
+Art. 3a4
 
 Expiration des admissions
 
@@ -85,13 +110,13 @@ Obligation de communication
 Les cantons communiquent :
 a.
 
-à l’Office fédéral de la santé publique4 les réglementations édictées conformément à l’art. 2;
+à l’Office fédéral de la santé publique5 les réglementations édictées conformément à l’art. 2;
 
 b.
 
 à l’organisation des assureurs, santé-suisse, régulièrement toutes les acceptations et tous les refus d’admission selon la présente ordonnance.
 
-Art. 55
+Art. 56
 
 Dispositions transitoires
 
@@ -106,16 +131,6 @@ al. 3, est réservée.
 
 admission avant l’entrée en vigueur de la modification du 25 mai 2005. Le délai
 commence à courir à l’entrée en vigueur de la modification du 25 mai 2005.
-Art. 6
-
-Entrée en vigueur et durée de validité6
-
-1 La présente ordonnance entre en vigueur le 4 juillet 2002 et a effet jusqu’à l’entrée
-
-en vigueur d’une réglementation en matière d’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire la remplaçant mais
-au plus jusqu’au 3 juillet 2005.
-
-3
 4
 5
 6
@@ -128,20 +143,40 @@ La désignation de l’unité administrative a été adaptée en application de 
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
 
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
 832.103
 
-2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.7
-3 Elle est prorogée jusqu’au 31 décembre 2009.8
+3 Les institutions au sens de l’art. 36a LAMal n’ont pas besoin d’admission pour
+l’activité des médecins exerçant en leur sein au moment de l’entrée en vigueur de la
+modification du 14 janvier 2009. Elles doivent annoncer au canton dans les 60 jours
+après l’entrée en vigueur de la modification du 14 janvier 2009 les noms de ces
+médecins et la catégorie dans laquelle ils exercent. Toute augmentation du nombre
+de médecins exerçant dans l’institution nécessite une admission. L’art. 1a, al. 4 est
+applicable par analogie. 7
+
+Art. 6
+
+Entrée en vigueur et durée de validité8
+
+1 La présente ordonnance entre en vigueur le 4 juillet 2002 et a effet jusqu’à l’entrée
+
+en vigueur d’une réglementation en matière d’admission des fournisseurs de prestations à pratiquer à la charge de l’assurance-maladie obligatoire la remplaçant mais
+au plus jusqu’au 3 juillet 2005.
+2 La durée de validité est prolongée jusqu’au 3 juillet 2008 au plus tard.9
+3 Elle est prorogée jusqu’au 31 décembre 2009.10
 
 7
 8
+9
+10
 
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 453).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+(RO 2005 2353).
 Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 2008
@@ -153,7 +188,7 @@ Introduit par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 4 juillet 
 
 Assurance-maladie
 
-Annexe 19
+Annexe 111
 (art. 1 et 3)
 
 Nombre maximum de fournisseurs de prestations
@@ -367,7 +402,7 @@ Total Suisse
 
 378
 
-9
+11
 
 4
 
@@ -3276,7 +3311,7 @@ Total Suisse
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Annexe 210
+Annexe 212
 (art. 2)
 
 Densité pour 100 000 habitants
@@ -3491,7 +3526,7 @@ Total Suisse
 
 0.6
 
-10
+12
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
 
