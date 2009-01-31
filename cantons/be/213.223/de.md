@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/121803/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/121806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -149,7 +149,13 @@ private Kinderhorte und Tagesheime für mehr als drei normalbegabte Kinder unter
 
 g
 
-private Kinderkrippen für mehr als drei Kinder unter zwölf Jahren.
+private Kinderkrippen für mehr als drei Kinder unter zwölf Jahren;
+
+h
+
+heimähnliche Organisationen, die Pflegekinder aufnehmen und dezentral unter ihrer
+Verantwortung und auf ihre Rechnung in mindestens zehn Familien betreuen lassen. [Eingefügt
+am 12. 11. 2008]
 
 Art. 9
 Bewilligungspflicht
@@ -169,6 +175,55 @@ genannten Voraussetzungen erfüllt sind.
 verschiedenen Betriebsgattungen die Richtlinien und Empfehlungen des Kantonalen Jugendamtes als
 Aufsichtsbehörde hinsichtlich des Betriebes, der baulichen und der gesundheitsvorsorglichen
 Mindestanforderungen.
+Art. 10a [Eingefügt am 12. 11. 2008]
+Voraussetzungen der Bewilligung für heimähnliche Organisationen
+Eine Bewilligung an heimähnliche Organisationen wird erteilt, wenn
+a
+
+die Voraussetzungen gemäss Artikel 10 erfüllt sind;
+
+b
+
+die einzelnen Pflegefamilien über eine Bewilligung nach Artikel 3 verfügen;
+
+c
+
+ein organisatorisches Konzept vorliegt, das
+1. die Dienstleistungen der Organisation gegenüber den Pflegekindern und Pflegeeltern
+sachgerecht beschreibt,
+2. die Rechte und Pflichten der Pflegeeltern definiert und
+3. eine verbindliche Grundlage bildet für die Verträge zwischen der Organisation und den
+Pflegefamilien;
+
+d
+
+ein erzieherisches Konzept vorliegt, das eine dem Wohl des Kindes verpflichtete Betreuung
+gewährleistet und den Zielsetzungen des Aufenthalts entspricht;
+
+e
+
+die Tagesstrukturen definiert sind und den Bedürfnissen der Pflegekinder entsprechen;
+
+f
+
+zwei Drittel des Personals der Organisation über eine anerkannte Ausbildung in Sozialpädagogik
+oder eine gleichwertige Ausbildung verfügen;
+
+g
+
+die Leiterin oder der Leiter der Organisation mindestens drei Jahre Berufserfahrung in der
+sozialpädagogischen Betreuung von Unmündigen aufweist;
+
+h
+
+der Nachweis erbracht ist, dass genügend Personal zur fachlichen Begleitung und
+Beaufsichtigung der Pflegefamilien und zur Betreuung der Pflegekinder auch bei Notsituationen
+zur Verfügung steht;
+
+i
+
+die Tarifstruktur den zu erbringenden Leistungen angemessen ist.
+
 Art. 11
 Bewilligungsgesuch
 1 Das Gesuch um die Erteilung einer Betriebsbewilligung ist beim Kantonalen Jugendamt einzureichen.
@@ -249,6 +304,7 @@ Die Vormundschaftsbehörde und Pflegekinderaufsicht
 
 Artikel 1–7 dieser Verordnung die Aufsicht. Sie richtet sich in Erfüllung dieser Aufgaben nach den
 Weisungen des Kantonalen Jugendamtes.
+
 2 Die Vormundschaftsbehörde beauftragt eine geeignete Person (Aufsichtsperson) oder Fachkommission
 
 mit der Aufsicht und Fürsorge über die Pflegekinder.
@@ -283,7 +339,6 @@ eidgenössischen Verordnung [SR 211.222.338] erlassenen Bestimmungen.
 2 Das Kantonale Jugendamt kann Fachleute (Ärzte, Psychologen, Feuerpolizei, Lebensmittelinspektoren
 
 usw.), und die Pflegekinderaufsicht (Aufsichtspersonen, Fachkommissionen und Sozialdienste) zur
-
 Mitwirkung beiziehen. [Fassung vom 3. 7. 1985]
 3 Dem Kantonalen Jugendamt obliegt die Förderung von Bestrebungen zum Schutze unmündiger
 
@@ -311,6 +366,7 @@ Widerhandlungen
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen die vorliegende Verordnung sowie gegen darauf
 
 sich stützende Einzelverfügungen werden mit Busse bis zu 1000 Franken bestraft.
+
 2 Widerhandlungen gemäss Artikel 26 der eidgenössischen Verordnung [SR 211.222.338] und gemäss
 
 Absatz 1 dieses Artikels werden vom Strafrichter beurteilt.
@@ -336,7 +392,6 @@ Anhang
 GS 1979/112, in Kraft am 4. 7. 1979
 Änderungen
 3.7.1985 V
-
 GS 1985/254, in Kraft am 1. 1. 1986
 14.11.1990 V
 GS 1990/469, in Kraft am 1. 1. 1991
@@ -361,3 +416,5 @@ BAG 04–3, in Kraft am 1. 3. 2004
 BAG 05–128, in Kraft am 1. 1. 2006
 30.1.2008 V
 BAG 08–29, in Kraft am 1. 5. 2008
+12.11.2008 V
+BAG 08–128, in Kraft am 1. 2. 2009

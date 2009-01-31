@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/121803/fr"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/121806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -149,7 +149,13 @@ moins de douze ans et doués d'une intelligence moyenne;
 
 g
 
-les crèches privées pouvant héberger plus de trois enfants âgés de moins de douze ans.
+les crèches privées pouvant héberger plus de trois enfants âgés de moins de douze ans;
+
+h
+
+les organisations assimilables à des foyers qui accueillent des enfants et qui les confient à dix
+familles au minimum, de manière décentralisée, sous leur responsabilité et à leurs frais.
+[Introduite le 12. 11. 2008]
 
 Art. 9
 Régime de l'autorisation
@@ -169,6 +175,55 @@ Conditions requises pour l'autorisation
 eaux ainsi que, pour les différents types d'institutions, les directives et instructions de l'Office cantonal des
 mineurs constituant l'autorité de surveillance pour exploitation, les exigences minimales requises en
 matière de construction et de prévention sanitaire.
+Art. 10a [Introduit le 12. 11. 2008]
+Conditions requises pour l’autorisation dans le cas d’organisations assimilables à des foyers
+Les organisations assimilables à un foyer se voient accorder une autorisation lorsque
+a
+
+elles remplissent les conditions prévues à l’article 10;
+
+b
+
+les différentes familles d’accueil disposent d’une autorisation au sens de l’article 3;
+
+c
+
+il existe un modèle d’organisation qui
+1. décrit de manière adéquate les prestations de l’organisation envers les enfants placés et
+les parents nourriciers;
+2. définit les droits et les obligations des parents nourriciers, et qui
+3. constitue une base contraignante pour les contrats conclus entre l’organisation et les
+familles d’accueil;
+
+d
+
+il existe un modèle éducatif qui garantit un encadrement visant le bien de l’enfant et qui
+correspond aux objectifs du séjour;
+
+e
+
+la structure des journées est définie et correspond aux besoins des enfants placés;
+
+f
+
+deux tiers du personnel de l’organisation disposent d’une formation reconnue en éducation
+sociale ou d’une formation de valeur comparable;
+
+g
+
+la personne dirigeant l’institution justifie d’une expérience professionnelle d’au moins trois ans
+dans le domaine de l’encadrement sociopédagogique des mineurs;
+
+h
+
+la preuve est fournie que du personnel en nombre suffisant est disponible pour assurer de
+manière professionnelle l’accompagnement et la surveillance des familles d’accueil et pour
+encadrer les enfants, en cas de situation d’urgence également;
+
+i
+
+la structure tarifaire est adaptée aux prestations à fournir.
+
 Art. 11
 Demande d'autorisation
 1 La demande d'autorisation d'exploitation doit être présentée à l'Office cantonal des mineurs.
@@ -282,7 +337,6 @@ Office cantonal des mineurs
 1 L'Office cantonal des mineurs supervise l'application de toutes les dispositions prescrites par la présente
 
 ordonnance et par l'ordonnance fédérale [RS 211.222.338].
-
 2 L'Office cantonal des mineurs peut faire appel à des spécialistes (médecins, psychologues, police du
 
 feu, inspecteurs des denrées alimentaires, etc.), ainsi qu'aux autorités de surveillance des placements
@@ -313,6 +367,7 @@ du 28 mai 1911 sur l'introduction du Code civil suisse [LiCCS] [RSB 211.1]). [Te
 VII. Dispositions pénales
 Art. 20 [Teneur du 14. 11. 1990]
 Contraventions
+
 1 Une amende allant jusqu'à 1000 francs est infligée à toute personne qui, intentionnellement ou par
 
 négligence, enfreint la présente ordonnance ou une décision rendue en vertu de celle-ci.
@@ -338,7 +393,6 @@ le chancelier: Josi
 Appendice
 4.7.1979 O
 BL 1979/113; en vigueur dès le 4. 7. 1979
-
 Modifications
 3.7.1985 O
 BL 1985/268; en vigueur dès le 1. 1. 1986
@@ -366,3 +420,5 @@ ROB 04–3; en vigueur dès le 1. 3. 2004
 ROB 05–128; en vigueur dès le 1. 1. 2006
 30.1.2008 O
 ROB 08–29; en vigueur dès le 1. 5. 2008
+12.11.2008 O
+ROB 08–128; en vigueur dès le 1. 2. 2009
