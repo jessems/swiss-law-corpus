@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für das Gipsergewerbe der Stadt Zürich"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/121699/de"
+version: "2009-02-01"
+source: "https://www.lexfind.ch/tolv/121703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21986"
 format: "pdf"
 ---
@@ -33,14 +33,14 @@ alle Betriebe und Betriebsteile (einschliesslich Immobilienfirmen mit
 entsprechenden Abteilungen), Subunternehmer und selbstständige
 Akkordanten, die Arbeitnehmende beschäftigen und die in der Stadt
 Zürich Gipserarbeiten ausführen oder ausführen lassen.
-IV. Zum Gipsergewerbe gehören die Berufe: Gipser, Verputzer,
+IV. 1 Zum Gipsergewerbe gehören die Berufe: Gipser, Verputzer,
 Stukkateur, Grundeur, Trockenbauer (Leichtbausysteme), Fassadenisoleur.
-Zu den Berufsarbeiten des Gipsers gehören: Wand-, Decken- und
+2 Zu den Berufsarbeiten des Gipsers gehören: Wand-, Decken- und
 Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze und Stuckaturen, Sanieren von Bauten und Schützen
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 1
 
@@ -48,15 +48,16 @@ Einflüsse und gefährliche Werkstoffe.
 
 Allgemeinverbindlicherklärung GAV Gipsergewerbe
 
-V. Die allgemein verbindlich erklärten Bestimmungen gelten für
-alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
+V. 1 Die allgemein verbindlich erklärten Bestimmungen gelten
+für alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer der in Ziffern III und IV aufgeführten Betriebe
 oder Betriebsteile. Ausgenommen sind:
 a. das kaufmännische Personal,
-b. Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
+b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
+Geschäftsführer und Laufpoliere),
 c. Lehrlinge,
 d. Berufschauffeure.
-Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
+2 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
 unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
 VI. Die nachfolgenden, allgemein verbindlich erklärten Bestimmungen gelten auch für Arbeitgeber und Arbeitgeberinnen mit Sitz im
 Ausland bzw. ausserhalb des in Ziffer II umschriebenen räumlichen
@@ -69,8 +70,8 @@ Artikel 13.1, 13.2, 13.3, 13.4, Artikel 16, Artikel 20, Artikel 26, Artikel
 mindestens den Anforderungen von Artikel 324 a Obligationenrecht2
 entspricht.
 VII. Über den Weiterbildungsbeitrag und den Vollzugskostenbeitrag ist der Volkswirtschaftsdirektion jährlich eine Abrechnung sowie
-das Budget für die nächste Geschäftsperiode zuzustellen. Der Abrechnung ist überdies der Bericht einer anerkannten Revisionsstelle beizulegen. Die Volkswirtschaftsdirektion kann weitere Auskünfte und Unterlagen zur Einsicht verlangen, sowie auf Kosten der Vertragsparteien
-Überprüfungen vornehmen lassen.
+das Budget für die nächste Geschäftsperiode zuzustellen. Der Abrechnung ist überdies der Bericht einer anerkannten Revisionsstelle beizulegen. Die Volkswirtschaftsdirektion kann weitere Auskünfte und
+Unterlagen zur Einsicht verlangen, sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
 
 2
 
@@ -83,7 +84,7 @@ im Amtsblatt5 vollständig publiziert. In die Gesetzessammlung werden
 der Beschluss vollständig und die allgemein verbindlich erklärten Bestimmungen (Anhang) durch Verweis aufgenommen. Er tritt nach der
 Publikation auf den Ersten des darauf folgenden Monats in Kraft6 und
 gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom
-28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen3, bis 31. März 20058, 9.
+28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen3, bis 31. März 20058, 9, 10.
 
 1
 
@@ -97,8 +98,9 @@ SR 220.
 Materialzentrale (KDMZ), Räffelstrasse 32, 8090 Zürich, bezogen werden.
 8 Verlängert bis 31. März 2008 (OS 62, 107).
 9 Verlängert bis 31. März 2009 (OS 63, 96).
+10 Verlängert bis 31. März 2011 (OS 64, 66).
 2
 
-1. 4. 08 - 60
+1. 4. 09 - 64
 
 3
