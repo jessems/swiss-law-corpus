@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Registerharmonisierungsverordnung vom 21. November 2007 (RHV)"
 short: "RHV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20080101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Registerharmonisierungsverordnung
 431.021
 
 (RHV)
-vom 21. November 2007 (Stand am 1. Januar 2008)
+vom 21. November 2007 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 14 Absätze 1 und 2, 15 Absatz 2,
@@ -51,31 +51,41 @@ Art. 2
 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
-
-Kollektivhaushalte:
+a.2 Privathaushalt: Gesamtheit der Personen, die in derselben Wohnung in
+demselben Gebäude wohnen;
+abis.3 Kollektivhaushalte:
 1. Alters- und Pflegeheime,
 2. Wohn- und Erziehungsheime für Kinder und Jugendliche,
 3. Internate und Studentenwohnheime,
 4. Institutionen für Behinderte,
 5. Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
 6. Institutionen des Straf- und Massnahmenvollzugs,
-7. Gemeinschaftsunterkünfte für Asylsuchende,
-8. Klöster und andere Unterkünfte religiöser Vereinigungen;
+
+AS 2007 6719
+1
+SR 431.02
+2
+Fassung gemäss Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008,
+in Kraft seit 1. Febr. 2009 (SR 431.112.1).
+3
+Eingefügt durch Anhang Ziff. 3 der Volkszählungsverordnung vom 19. Dez. 2008,
+in Kraft seit 1. Febr. 2009 (SR 431.112.1).
+
+431.021
+7.
+8.
+
+Statistik
+
+Gemeinschaftsunterkünfte für Asylsuchende,
+Klöster und andere Unterkünfte religiöser Vereinigungen;
 
 b.
 
 Sedex: zentrale Informatik- und Kommunikationsplattform, die der Bund
 den zuständigen Amtsstellen für die sichere Datenübermittlung zur Verfügung stellt (secure data exchange);
 
-AS 2007 6719
-1
-SR 431.02
-
-431.021
 c.
-
-Statistik
 
 Token: einmaliges und fälschungssicheres Merkmal zur Identifikation eines
 Teilnehmers oder einer Teilnehmerin in einem elektronischen Netzwerk
@@ -122,7 +132,14 @@ Er trägt die Kosten für dessen Aufbau, Betrieb und Unterhalt.
 4 Das BFS ist die beim Bund verantwortliche Stelle für Sedex. Es kann den Betrieb
 
 Dritten übertragen.
+
+2
+
+Registerharmonisierungsverordnung
+
 Art. 6
+
+431.021
 
 Datenaustausch zwischen den Einwohnerregistern
 
@@ -133,14 +150,7 @@ laufend.
 3 Das
 
 BFS koordiniert die Vorbereitungsarbeiten zur Einführung des Datenaustauschs über Sedex in Absprache mit den Kantonen und dem Verein eCH.
-
-2
-
-Registerharmonisierungsverordnung
-
 Art. 7
-
-431.021
 
 Datenlieferung der eidgenössischen Register an das BFS
 
@@ -153,7 +163,7 @@ oder fehlerhafter Datenlieferung kann es eine erneute Lieferung auf den gleichen
 Stichtag verlangen; es bestimmt die erneut zu liefernden Daten und den Liefertermin.
 3 Inhalt und Periodizität der Datenlieferungen richten sich nach der Verordnung vom
 
-30. Juni 19932 über die Durchführung von statistischen Erhebungen des Bundes.
+30. Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes.
 Art. 8
 
 Datenlieferung der kantonalen Register an das BFS
@@ -192,7 +202,17 @@ Art. 9
 Kollektivhaushalte
 
 Die Kantone stellen sicher, dass die Bewohnerinnen und Bewohner von Kollektivhaushalten in den Registern nach Artikel 2 Absatz 2 RHG geführt werden.
+
+4
+
+SR 431.012.1
+
+3
+
+431.021
 Art. 10
+
+Statistik
 
 Validierung der Daten für die Statistik
 
@@ -202,8 +222,6 @@ nach Artikel 2 Absatz 2 RHG gelieferten Daten erfüllt werden, betreibt das BFS
 einen Validierungsservice.
 2 Der Validierungsservice kontrolliert:
 
-2
-
 a.
 
 die Vollständigkeit der Datenlieferung;
@@ -211,14 +229,6 @@ die Vollständigkeit der Datenlieferung;
 b.
 
 das Vorhandensein des Registerinhalts nach Artikel 6 RHG;
-
-SR 431.012.1
-
-3
-
-431.021
-
-Statistik
 
 c.
 
@@ -273,6 +283,12 @@ Datenübermittlung über Sedex erfolgt ausschliesslich über einen SedexAnschlus
 
 zuständig und trägt dafür die Kosten. Er stellt den Adapter den registerführenden
 Stellen unentgeltlich zur Verfügung.
+4
+
+Registerharmonisierungsverordnung
+
+431.021
+
 3 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG tragen die Kosten für
 
 die Installation und den Betrieb des Anschlussadapters sowie für die Anpassung
@@ -282,13 +298,6 @@ Art. 13
 Zertifizierung
 
 1 Die Registersoftware muss für die Verwendung von Sedex zertifiziert werden.
-
-4
-
-Registerharmonisierungsverordnung
-
-431.021
-
 2 Die Zertifizierung erfolgt mittels Selbstdeklaration des Lizenzgebers bei der Zerti-
 
 fizierungsstelle. Mit der Selbstdeklaration bestätigt der Lizenzgeber, dass seine
@@ -321,7 +330,7 @@ erfolgt die Datenübermittlung nach den Richtlinien des BFS.
 
 2 Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom
 
-25. Juni 20033 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+25. Juni 20035 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 Art. 16
 
 Datenschutz
@@ -337,10 +346,19 @@ Digitale Identität
 
 lich eine digitale Identität.
 2 Das BFS führt ein Verzeichnis dieser Stellen und ihrer digitalen Identität.
+
+5
+
+SR 431.09
+
+5
+
+431.021
+
+Statistik
+
 3 Das Bundesamt für Informatik und Telekommunikation erteilt für jede dieser
 Stellen ein Zertifikat. Dieses umfasst:
-
-3
 
 a.
 
@@ -354,17 +372,9 @@ c.
 
 die elektronische Signatur.
 
-SR 431.09
-
-5
-
-431.021
-
-Statistik
-
 4 Alle weiteren Benutzerinnen und Benutzer von Sedex müssen das elektronische
 
-Zertifikat bei einer Anbieterin von Zertifikatsdiensten beziehen, die nach dem Bundesgesetz vom 19. Dezember 20034 über die elektronische Signatur anerkannt ist.
+Zertifikat bei einer Anbieterin von Zertifikatsdiensten beziehen, die nach dem Bundesgesetz vom 19. Dezember 20036 über die elektronische Signatur anerkannt ist.
 
 5. Abschnitt: AHV-Versichertennummer
 Art. 18
@@ -374,7 +384,7 @@ der AHV-Versichertennummer an die ZAS
 
 Die Amtsstelle nach Artikel 9 RHG meldet der Zentralen Ausgleichsstelle der AHV
 (ZAS) die systematische Verwendung der AHV-Versichertennummer nach Artikel
-134ter der Verordnung vom 31. Oktober 19475 über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2
+134ter der Verordnung vom 31. Oktober 19477 über die Alters- und Hinterlassenenversicherung (AHVV) für alle im Kanton registerführenden Stellen nach Artikel 2
 Absatz 2 RHG als Sammelmeldung.
 Art. 19
 
@@ -385,7 +395,7 @@ Aufdatierung der Register im Kanton
 renden Stellen nach Artikel 2 Absatz 2 RHG die erstmalige und umfassende Zuweisung und Bekanntgabe der AHV-Versichertennummer verlangen.
 2 Das Verfahren für die Zuweisung und Bekanntgabe der Nummer richtet sich nach
 
-den Artikeln 133bis und 134quater AHVV6.
+den Artikeln 133bis und 134quater AHVV8.
 3 Das BFS koordiniert die Zuweisung und Bekanntgabe in Absprache mit der ZAS
 
 und den Amtsstellen nach Artikel 9 RHG.
@@ -398,19 +408,10 @@ Bekanntgabe notwendigen kantonalen Datenlieferungen an die ZAS erfolgen können.
 gleichzeitig die für die Zuweisung und Bekanntgabe gelieferten Daten zurück. Sie
 gibt den registerführenden Stellen zusätzlich die entsprechenden Daten aus den
 Informationssystemen Infostar und ZEMIS bekannt.
-Art. 20
 
-Bekanntgabe innerhalb eines Kantons
-
-1 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-
-
-Versichertennummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur
-Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
-2 Die Erhebung von Gebühren richtet sich nach kantonalem Recht.
-
-4
-5
 6
+7
+8
 
 6
 
@@ -420,16 +421,26 @@ SR 831.101
 
 Registerharmonisierungsverordnung
 
-Art. 21
+Art. 20
 
 431.021
+
+Bekanntgabe innerhalb eines Kantons
+
+1 Die registerführenden Stellen nach Artikel 2 Absatz 2 RHG können die AHV-
+
+Versichertennummer denjenigen Stellen und Institutionen bekannt geben, die aufgrund eidgenössischer oder kantonaler Gesetze berechtigt sind, die Nummer zur
+Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
+2 Die Erhebung von Gebühren richtet sich nach kantonalem Recht.
+
+Art. 21
 
 Aufdatierung der eidgenössischen Register
 
 1 Die
 
 erstmalige und umfassende Zuweisung und Bekanntgabe der AHVVersichertennummer an die Register nach Artikel 2 Absatz 1 RHG richtet sich nach
-den Artikeln 133bis und 134quater AHVV7.
+den Artikeln 133bis und 134quater AHVV9.
 
 2 Das BFS koordiniert die Bekanntgabe in Absprache mit der ZAS und den register-
 
@@ -465,23 +476,22 @@ Datenbank
 bank.
 2 Es aktualisiert die Datenbank vierteljährlich.
 
-Art. 25
-
-Verwendungszweck
-
-Das BFS verwendet das Adressverzeichnis ausschliesslich für Zwecke der Statistik,
-der Forschung und der Planung.
-
-7
+9
 
 SR 831.101
 
 7
 
 431.021
-Art. 26
+Art. 25
 
 Statistik
+
+Verwendungszweck
+
+Das BFS verwendet das Adressverzeichnis ausschliesslich für Zwecke der Statistik,
+der Forschung und der Planung.
+Art. 26
 
 Statistische Nutzung durch Kantone und Gemeinden
 
@@ -532,7 +542,14 @@ Art. 29
 Vollzug
 
 Das BFS vollzieht diese Verordnung.
+
+8
+
+Registerharmonisierungsverordnung
+
 Art. 30
+
+431.021
 
 Änderung bisherigen Rechts
 
@@ -543,120 +560,115 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-8
-
-Registerharmonisierungsverordnung
+9
 
 431.021
+
+Statistik
+
 Anhang
 (Art. 30)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. ZEMIS-Verordnung vom 12. April 20068
+1. ZEMIS-Verordnung vom 12. April 200610
 Art. 4 Abs. 2 Bst. c
-...
+…
 Art. 9 Bst. m
-...
+…
 Art. 10 Bst. j
-...
+…
 Art. 13 Abs. 3
-...
+…
 Art. 24a
-...
+…
 Art. 25a
-...
+…
 
-2. Zivilstandsverordnung vom 28. April 20049
+2. Zivilstandsverordnung vom 28. April 200411
 Art. 8 Bst. bbis
-...
+…
 Art. 8a
-...
-
-8
-9
-
-SR 142.513. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 211.112.2. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-9
-
-431.021
-Art. 49 Abs. 1 und 1bis
-...
-Art. 52 Abs. 2
-...
-Art. 99a
-...
-
-3. Ordipro-Verordnung vom 7. Juni 200410
-Art. 3 Bst. v und w
-...
-Art. 3a
-...
-Art. 7 Bst. h und i
-...
-Gliederungstitel vor Art. 17a
-...
-Art. 17a
-...
-
-4. VERA-Verordnung vom 7. Juni 200411
-Art. 3 Abs. 1 Bst. v
-...
-Art. 3a
-...
+…
 
 10
 11
 
 10
 
-SR 235.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 235.22. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Statistik
+SR 142.513. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 211.112.2. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Registerharmonisierungsverordnung
 
 431.021
 
-Gliederungstitel vor Art. 14a
-...
-Art. 14a
-...
+Art. 49 Abs. 1 und 1bis
+…
+Art. 52 Abs. 2
+…
+Art. 99a
+…
 
-5. Verordnung vom 30. Juni 199312 über die Durchführung von
-statistischen Erhebungen des Bundes
-Ingress zweites Lemma
-...
+3. Ordipro-Verordnung vom 7. Juni 200412
+Art. 3 Bst. v und w
+…
+Art. 3a
+…
+Art. 7 Bst. h und i
+…
+Gliederungstitel vor Art. 17a
+…
+Art. 17a
+…
 
-6. Verordnung vom 25. Juni 200313 über die Gebühren und
-Entschädigungen für statistische Dienstleistungen von
-Verwaltungseinheiten des Bundes
-Art. 1 Bst. g
-...
-
-7. Verordnung vom 31. Mai 200014 über das eidgenössische
-Gebäude- und Wohnungsregister
-Art. 7 Abs. 1 und 2
-...
-Art. 19
-...
+4. VERA-Verordnung vom 7. Juni 200413
+Art. 3 Abs. 1 Bst. v
+…
+Art. 3a
+…
 
 12
 13
-14
 
-SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 431.09. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 431.841. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 235.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 235.22. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 11
 
 431.021
+Gliederungstitel vor Art. 14a
+…
+Art. 14a
+…
+
+5. Verordnung vom 30. Juni 199314 über die Durchführung von
+statistischen Erhebungen des Bundes
+Ingress zweites Lemma
+…
+
+6. Verordnung vom 25. Juni 200315 über die Gebühren und
+Entschädigungen für statistische Dienstleistungen von
+Verwaltungseinheiten des Bundes
+Art. 1 Bst. g
+…
+
+7. Verordnung vom 31. Mai 200016 über das eidgenössische
+Gebäude- und Wohnungsregister
+Art. 7 Abs. 1 und 2
+…
+Art. 19
+…
+
+14
+15
+16
 
 12
+
+SR 431.012.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 431.09. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 431.841. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Statistik

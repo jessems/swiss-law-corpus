@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/868"
 title: "Ordinanza del 21 novembre 2007 sull'armonizzazione dei registri (OArRa)"
 short: "OArRa"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20080101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/868/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-868-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’armonizzazione dei registri
 431.021
 
 (OArRa)
-del 21 novembre 2007 (Stato 1° gennaio 2008)
+del 21 novembre 2007 (Stato 1° febbraio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 14 capoversi 1 e 2, 15 capoverso 2,
@@ -52,25 +52,33 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
-
-Collettività:
+a.2 Economia domestica di tipo privato: insieme delle persone conviventi in una
+stessa abitazione dello stesso edificio;
+abis.3 Collettività:
 1. case per anziani e case di cura,
 2. alloggi e case di educazione per fanciulli e adolescenti,
 3. internati e case per studenti,
 4. istituti per disabili,
 5. ospedali, cliniche e stabilimenti sanitari analoghi,
 6. istituti per l’esecuzione delle pene e delle misure,
-7. alloggi collettivi per richiedenti l’asilo,
-8. conventi e altri alloggi di organizzazioni religiose;
-
 RU 2007 6719
 1
 RS 431.02
+2
+Nuovo testo giusta il n. 3 dell’all. all’O del 19 dic. 2008 sul censimento federale della
+popolazione, in vigore dal 1° feb. 2009 (RS 431.112.1).
+3
+Introdotta dal n. 3 dell’all. all’O del 19 dic. 2008 sul censimento federale della
+popolazione, in vigore dal 1° feb. 2009 (RS 431.112.1).
 
 431.021
+7.
+8.
 
 Statistica
+
+alloggi collettivi per richiedenti l’asilo,
+conventi e altri alloggi di organizzazioni religiose;
 
 b.
 
@@ -128,14 +136,13 @@ Scambio di dati tra i registri degli abitanti
 1 Lo scambio di dati tra i registri degli abitanti in caso di arrivo o partenza avviene
 
 costantemente.
-2 Lo scambio intercantonale di dati avviene in forma codificata.
-
 2
 
 Armonizzazione dei registri
 
 431.021
 
+2 Lo scambio intercantonale di dati avviene in forma codificata.
 3 L’UST coordina i preparativi per la realizzazione dello scambio di dati attraverso
 
 Sedex, d’intesa con i Cantoni e l’associazione eCH.
@@ -151,7 +158,7 @@ all’UST gratuitamente.
 o errato, esso può richiedere un nuovo invio per lo stesso giorno di riferimento,
 determinando i dati da inviare nuovamente e il termine per l’invio.
 3 Il contenuto e la periodicità degli invii dei dati sono disciplinati dall’ordinanza del
-30 giugno 19932 sull’esecuzione di rilevazioni statistiche federali.
+30 giugno 19934 sull’esecuzione di rilevazioni statistiche federali.
 
 Art. 8
 
@@ -197,7 +204,7 @@ Convalida dei dati per la statistica
 tengono i registri di cui all’articolo 2 capoverso 2 LArRa, l’UST gestisce un servizio
 di convalida.
 
-2
+4
 
 RS 431.012.1
 
@@ -313,7 +320,7 @@ Utilizzazione per altri scopi delle autorità
 ne dei dati avviene secondo le direttive dell’UST.
 2 La riscossione di emolumenti da parte dell’UST è disciplinata dall’ordinanza del
 
-25 giugno 20033 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+25 giugno 20035 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Art. 16
 
 Protezione dei dati
@@ -331,7 +338,7 @@ un’identità digitale.
 
 nicazione rilascia un certificato comprendente:
 
-3
+5
 
 RS 431.09
 
@@ -356,7 +363,7 @@ la firma elettronica.
 4 Gli altri utenti di Sedex devono richiedere il certificato elettronico presso un pre-
 
 statore di servizi di certificazione riconosciuto ai sensi della legge federale del
-19 dicembre 20034 sulla firma elettronica.
+19 dicembre 20036 sulla firma elettronica.
 
 Sezione 5: Numero d’assicurato AVS
 Art. 18
@@ -365,7 +372,7 @@ Notifica all’UCC dell’utilizzazione sistematica del numero
 d’assicurato AVS
 
 Il servizio ufficiale di cui all’articolo 9 LArRa notifica all’Ufficio centrale di compensazione dell’AVS (UCC) l’utilizzazione sistematica del numero d’assicurato
-AVS di cui all’articolo 134ter dell’ordinanza del 31 ottobre 19475 sull’assicurazione
+AVS di cui all’articolo 134ter dell’ordinanza del 31 ottobre 19477 sull’assicurazione
 per la vecchiaia e per i superstiti (OAVS) collettivamente per tutti gli organi del
 Cantone che tengono i registri di cui all’articolo 2 capoverso 2 LArRa.
 Art. 19
@@ -378,7 +385,7 @@ Cantone che tengono i registri di cui all’articolo 2 capoverso 2 LArRa chiedan
 prima attribuzione e comunicazione completa del numero d’assicurato AVS.
 2 La procedura per l’attribuzione e la comunicazione del numero è disciplinata dagli
 
-articoli 133bis e 134quater OAVS6.
+articoli 133bis e 134quater OAVS8.
 3 L’UST coordina l’attribuzione e la comunicazione d’intesa con l’UCC e i servizi
 
 ufficiali di cui all’articolo 9 LArRa.
@@ -390,17 +397,10 @@ invii dei dati cantonali all’UCC necessari ai fini dell’attribuzione e della
 
 essi inviati per l’attribuzione e la comunicazione. Esso comunica inoltre agli organi
 che tengono i registri i dati tratti dai sistemi d’informazione Infostar e SIMIC.
-Art. 20
 
-Comunicazione all’interno del Cantone
-
-1 Gli organi che tengono i registri di cui all’articolo 2 capoverso 2 LArRa possono
-
-comunicare il numero d’assicurato AVS ai servizi e alle istituzioni autorizzati a
-
-4
-5
 6
+7
+8
 
 6
 
@@ -410,8 +410,15 @@ RS 831.101
 
 Armonizzazione dei registri
 
+Art. 20
+
 431.021
 
+Comunicazione all’interno del Cantone
+
+1 Gli organi che tengono i registri di cui all’articolo 2 capoverso 2 LArRa possono
+
+comunicare il numero d’assicurato AVS ai servizi e alle istituzioni autorizzati a
 utilizzare sistematicamente il numero per adempiere ai loro compiti legali in virtù di
 leggi federali o cantonali.
 2 La riscossione di emolumenti è disciplinata dal diritto cantonale.
@@ -423,7 +430,7 @@ Aggiornamento dei registri federali
 1 La prima attribuzione e comunicazione completa del numero d’assicurato AVS ai
 
 registri federali di cui all’articolo 2 capoverso 1 è disciplinata dagli articoli 133bis e
-134quater OAVS7.
+134quater OAVS9.
 2 L’UST coordina la comunicazione d’intesa con l’UCC e gli organi che tengono i
 
 registri.
@@ -455,23 +462,22 @@ Banca dati
 sotto forma di banca dati.
 2 Esso aggiorna la banca dati trimestralmente.
 
-Art. 25
-
-Impiego
-
-L’UST utilizza l’elenco degli indirizzi esclusivamente per scopi di statistica, ricerca
-e pianificazione.
-
-7
+9
 
 RS 831.101
 
 7
 
 431.021
-Art. 26
+Art. 25
 
 Statistica
+
+Impiego
+
+L’UST utilizza l’elenco degli indirizzi esclusivamente per scopi di statistica, ricerca
+e pianificazione.
+Art. 26
 
 Utilizzazione statistica da parte dei Cantoni e dei Comuni
 
@@ -549,28 +555,28 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza SIMIC del 12 aprile 20068
+1. Ordinanza SIMIC del 12 aprile 200610
 Art. 4 cpv. 2 lett. c
-...
+…
 Art. 9 lett. m
-...
+…
 Art. 10 lett. j
-...
+…
 Art. 13 cpv. 3
-...
+…
 Art. 24a
-...
+…
 Art. 25a
-...
+…
 
-2. Ordinanza del 28 aprile 20049 sullo stato civile
+2. Ordinanza del 28 aprile 200411 sullo stato civile
 Art. 8 lett. bbis
-...
+…
 Art. 8a
-...
+…
 
-8
-9
+10
+11
 
 10
 
@@ -582,32 +588,32 @@ Armonizzazione dei registri
 431.021
 
 Art. 49 cpv. 1 e 1bis
-...
+…
 Art. 52 cpv. 2
-...
+…
 Art. 99a
-...
+…
 
-3. Ordinanza Ordipro del 7 giugno 200410
+3. Ordinanza Ordipro del 7 giugno 200412
 Art. 3 lett. v e w
-...
+…
 Art. 3a
-...
+…
 Art. 7 lett. h e i
-...
+…
 Titolo prima dell’art. 17a
-...
+…
 Art. 17a
-...
+…
 
-4. Ordinanza VERA del 7 giugno 200411
+4. Ordinanza VERA del 7 giugno 200413
 Art. 3 cpv. 1 lett. v
-...
+…
 Art. 3a
-...
+…
 
-10
-11
+12
+13
 
 RS 235.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 235.22. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -619,31 +625,31 @@ RS 235.22. Le modifiche qui appresso sono inserite nell’O menzionata.
 Statistica
 
 Titolo prima dell’art. 14a
-...
+…
 Art. 14a
-...
+…
 
-5. Ordinanza del 30 giugno 199312 sull’esecuzione di rilevazioni
+5. Ordinanza del 30 giugno 199314 sull’esecuzione di rilevazioni
 statistiche federali
 Ingresso secondo lemma
-...
+…
 
-6. Ordinanza del 25 giugno 200313 sugli emolumenti e le indennità per
+6. Ordinanza del 25 giugno 200315 sugli emolumenti e le indennità per
 le prestazioni di servizi statistici delle unità amministrative della
 Confederazione
 Art. 1 lett. g
-...
+…
 
-7. Ordinanza del 31 maggio 200014 sul Registro federale degli edifici e
+7. Ordinanza del 31 maggio 200016 sul Registro federale degli edifici e
 delle abitazioni
 Art. 7 cpv. 1 e 2
-...
+…
 Art. 19
-...
+…
 
-12
-13
 14
+15
+16
 
 12
 
