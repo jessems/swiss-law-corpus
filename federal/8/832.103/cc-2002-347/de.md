@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL)"
 short: "VEZL"
 lang: "de"
-version: "2008-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20080704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20080704-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,17 +17,35 @@ der obligatorischen Krankenpflegeversicherung
 
 832.103
 
-vom 3. Juli 2002 (Stand am 4. Juli 2008)
+vom 3. Juli 2002 (Stand am 1. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55a Absätze 1 und 4 des Bundesgesetzes vom 18. März 19941
-über die Krankenversicherung,2
+über die Krankenversicherung (KVG),2
 verordnet:
 Art. 1
 
 Höchstzahl der Leistungserbringer
 
 Die Zahl der Leistungserbringer, die zu Lasten der obligatorischen Krankenpflegeversicherung tätig sind, wird in jedem Kanton für jede Kategorie von Leistungserbringern auf die in Anhang 1 festgelegte Höchstzahl beschränkt.
+Art. 1a3
+
+Einrichtungen nach Artikel 36a KVG
+
+1 Die Kantone können die Zulassung von Einrichtungen nach Artikel 36a KVG, in
+
+denen Ärztinnen und Ärzte einer Kategorie nach Anhang 1 tätig sein sollen, von
+einem Bedürfnis abhängig machen.
+2 Ein Bedürfnis liegt vor, wenn die Ärztinnen und Ärzte, die in der Einrichtung tätig
+
+sein sollen, die Voraussetzungen für eine Zulassung als Leistungserbringer aufgrund
+von Artikel 2 oder 3 erfüllen würden.
+3 Der Kanton legt in der Zulassung die Anzahl Ärztinnen und Ärzte, die in der
+
+Einrichtung tätig sein können, und deren Kategorie fest.
+4 Zugelassene Einrichtungen müssen dem Kanton melden, wenn bei ihnen weniger
+
+als die in der Zulassung festgelegte Anzahl Ärztinnen und Ärzte tätig sind.
 Art. 2
 
 Ausgestaltung der Regelung durch die Kantone
@@ -39,9 +57,25 @@ a.
 die in Artikel 1 festgelegte Höchstzahl für eine oder mehrere Kategorien von
 Leistungserbringern nicht gilt;
 
+AS 2002 2549
+1
+SR 832.10
+2
+Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 453).
+3
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 453).
+
+1
+
+832.103
 b.
 
-in einer oder mehreren Kategorien von Leistungserbringern keine neuen Zulassungen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung erteilt werden, solange die Versorgungsdichte nach Anhang 2 im
+Krankenversicherung
+
+in einer oder mehreren Kategorien von Leistungserbringern keine neuen
+Zulassungen zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung erteilt werden, solange die Versorgungsdichte nach Anhang 2 im
 betreffenden Kantonsgebiet höher als in der Grossregion, zu welcher der
 Kanton nach Anhang 2 gehört, oder höher als in der Schweiz ist.
 
@@ -54,20 +88,7 @@ Ausnahmezulassungen
 
 In jeder Kategorie von Leistungserbringern, die einer Beschränkung unterworfen ist,
 können die Kantone zusätzlich zu den in Anhang 1 festgelegten Höchstzahlen Leistungserbringer zulassen, wenn in der Kategorie eine Unterversorgung besteht.
-
-AS 2002 2549
-1
-SR 832.10
-2
-Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
-(AS 2005 2353).
-
-1
-
-832.103
-Art. 3a3
-
-Krankenversicherung
+Art. 3a4
 
 Verfall der Zulassungen
 
@@ -88,14 +109,15 @@ Meldepflicht
 Die Kantone melden:
 a.
 
-dem Bundesamt für Gesundheit4 die Regelungen, die sie nach Artikel 2 erlassen haben;
+dem Bundesamt für Gesundheit5 die Regelungen, die sie nach Artikel 2
+erlassen haben;
 
 b.
 
 der Branchenorganisation der Krankenversicherer santésuisse laufend alle
 Erteilungen und Ablehnungen von Zulassungen nach dieser Verordnung.
 
-Art. 55
+Art. 56
 
 Übergangsbestimmungen
 
@@ -104,15 +126,10 @@ Art. 55
 die vor dem 4. Juli 2002 ein Gesuch um eine Berufsausübungsbewilligung nach kantonalem Recht gestellt haben, fallen nicht unter die
 Einschränkung dieser Verordnung, wenn sie spätestens bis zum Ablauf der Frist
 nach Artikel 3a ab Inkrafttreten der Änderung vom 25. Mai 2005 zu Lasten der
-obligatorischen Krankenpflegeversicherung tätig geworden sind. Eine Verlängerung
-nach Artikel 3a Absatz 3 bleibt vorbehalten.
-2 Artikel 3a gilt auch für Leistungserbringer, welche vor dem Inkrafttreten der
-Änderung vom 25. Mai 2005 eine Zulassung erhalten haben. Die Frist beginnt mit
-Inkrafttreten der Änderung vom 25. Mai 2005 zu laufen.
 
-3
 4
 5
+6
 
 2
 
@@ -126,40 +143,55 @@ Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
-Art. 6
-
 832.103
 
-Inkrafttreten und Geltungsdauer6
+obligatorischen Krankenpflegeversicherung tätig geworden sind. Eine Verlängerung
+nach Artikel 3a Absatz 3 bleibt vorbehalten.
+2 Artikel 3a gilt auch für Leistungserbringer, welche vor dem Inkrafttreten der
+Änderung vom 25. Mai 2005 eine Zulassung erhalten haben. Die Frist beginnt mit
+Inkrafttreten der Änderung vom 25. Mai 2005 zu laufen.
+3 Einrichtungen nach Artikel 36a KVG bedürfen keiner Zulassung für die Tätigkeit
+der im Zeitpunkt des Inkrafttretens der Änderung vom 14. Januar 2009 bei ihnen
+tätigen Ärztinnen und Ärzte. Sie müssen dem Kanton innert 60 Tagen nach Inkrafttreten der Änderung vom 14. Januar 2009 die Namen dieser Ärztinnen und Ärzte
+und die Kategorie, in der diese tätig sind, melden. Jede Erhöhung der Anzahl der in
+der Einrichtung tätigen Ärztinnen und Ärzte bedarf einer Zulassung. Artikel 1a
+Absatz 4 ist sinngemäss anwendbar.7
+
+Art. 6
+
+Inkrafttreten und Geltungsdauer8
 
 1 Diese Verordnung tritt am 4. Juli 2002 in Kraft und gilt bis zum Inkrafttreten einer
 
 sie ersetzenden Regelung im Bereich der Zulassung von Leistungserbringern zur
 Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung, längstens aber
 bis zum 3. Juli 2005.
-2 Die Geltungsdauer wird bis spätestens 3. Juli 2008 verlängert.7
+2 Die Geltungsdauer wird bis spätestens 3. Juli 2008 verlängert.9
 3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2009 verlän-
 
-gert.8
-
-6
+gert.10
 
 7
 8
+9
+10
 
+Eingefügt durch Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
+(AS 2009 453).
 Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
 Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
 Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 4. Juli 2008
 (AS 2008 3165).
+
 3
 
 832.103
 
 Krankenversicherung
 
-Anhang 19
+Anhang 111
 (Art. 1 und 3)
 
 Maximale Anzahl Leistungserbringer
@@ -374,7 +406,7 @@ CH insgesamt
 
 378
 
-9
+11
 
 4
 
@@ -3289,7 +3321,7 @@ CH insgesamt
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
-Anhang 210
+Anhang 212
 (Art. 2)
 
 Versorgungsdichte pro 100 000 Einwohner und Einwohnerinnen
@@ -3503,7 +3535,7 @@ CH insgesamt
 
 0.6
 
-10
+12
 
 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
 
