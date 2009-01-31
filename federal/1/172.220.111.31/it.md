@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090101-it-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 del DFF concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° gennaio 2009)
+del 6 dicembre 2001 (Stato 1° febbraio 2009)
 
 Il Dipartimento federale delle finanze
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011
@@ -101,10 +101,11 @@ Presa di conoscenza dell’incarto e valutazione
 1 Il superiore diretto prende conoscenza del riassunto e del risultato finale della
 
 valutazione del personale. Può anche consultare l’intero incarto di valutazione.
-2 I responsabili del personale valutano i risultati generali in vista controlling e alle-
+2 I responsabili del personale valutano i risultati generali in vista controlling e
 
-sticono una statistica. Essa indica la ripartizione del personale tra i cinque livelli di
-valutazione previsti nell’articolo 17 capoverso 1 OPers ed è suddivisa in base a lingua, età e sesso dell’impiegato.
+allesticono una statistica. Essa indica la ripartizione del personale tra i quattro livelli
+di valutazione previsti nell’articolo 17 capoverso 1 OPers ed è suddivisa in base a
+lingua, età e sesso dell’impiegato.2
 Art. 6
 
 Eliminazione delle divergenze
@@ -126,6 +127,11 @@ dell’incarto.
 
 2
 
+2
+
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+
 Personale federale. O del DFF
 
 172.220.111.31
@@ -142,7 +148,7 @@ dei posti vacanti della Confederazione e su Internet. Esso pubblica un estratto 
 bollettino sui più importanti quotidiani e settimanali della Svizzera.
 2 I costi dei singoli annunci pubblicati sulla stampa quotidiana e su quella specializzata sono a carico dell’autorità designata dal Dipartimento.
 
-Art. 82
+Art. 83
 
 Data del pensionamento anticipato
 
@@ -187,7 +193,7 @@ dell’anno successivo.
 2 Se il rapporto di lavoro ha inizio nel corso dell’anno l’aumento di stipendio per
 
 l’anno successivo è calcolato di regola in misura proporzionale.
-2
+3
 
 Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
 diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
@@ -284,7 +290,7 @@ Personale federale. O del DFF
 172.220.111.31
 
 4 Per gli impiegati delle aziende industriali le indennità ai sensi dei capoversi 1 e 3
-sono disciplinate di massima dalla legge del 13 marzo 19643 sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene
+sono disciplinate di massima dalla legge del 13 marzo 19644 sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene
 d’intesa con l’UFPER.
 
 Art. 13
@@ -302,13 +308,8 @@ una compensazione oraria pari al 10 per cento del tempo di lavoro e a 1,20 franc
 
 3 Al servizio di picchetto sono applicabili anche gli articoli 14 e 15 dell’ordinanza 1
 
-del 10 maggio 20004 concernente la legge sul lavoro.
-Art. 14
-
-Premi per prestazioni
-(art. 47 cpv. 2 OPers)
-
-I piccoli premi in natura che possono essere assegnati a titolo di ricompensa spontanea per prestazioni particolari non devono superare i 250 franchi.
+del 10 maggio 20005 concernente la legge sul lavoro.
+Art. 146
 Art. 15
 
 Indennità per lavoro a squadre
@@ -321,13 +322,7 @@ lavoro.
 2 I dipartimenti possono designare d’intesa con l’UFPER le unità organizzative che
 
 versano una indennità per lavoro a squadre e stabilire le relative condizioni.
-Art. 16
-
-Premi di riconoscimento
-(art. 49 OPers)
-
-I premi di riconoscimento sono versati con lo stipendio del mese di gennaio in base
-al risultato della precedente valutazione del personale.
+Art. 167
 Art. 17
 
 Indennità in funzione del mercato del lavoro
@@ -335,11 +330,17 @@ Indennità in funzione del mercato del lavoro
 
 L’indennità in funzione del mercato del lavoro è verificata almeno una volta all’anno. Essa non è più versata se non sussistono le condizioni per la sua concessione.
 
-3
 4
+5
+6
+7
 
 RS 822.11
 RS 822.111
+Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
 
 5
 
@@ -347,7 +348,7 @@ RS 822.111
 
 Personale federale
 
-Art. 185
+Art. 188
 Art. 19
 
 Stipendio orario e supplementi allo stipendio orario
@@ -391,57 +392,21 @@ comparabili a livello interdipartimentale alle classi di stipendio tra 1 e 17.
 4 La supplenza integrale dei superiori è valutata di regola con una classe di stipendio
 
 superiore.
-Art. 21
+Art. 21 e 229
 
-Commissione di coordinamento per la classificazione
-di funzioni superiori
-(art. 54 OPers)
-
-1 La Commissione delibera validamente se sono presenti sei membri con diritto di
-
-voto ai sensi dell’articolo 54 capoverso 2 OPers.
-2 Essa delibera a maggioranza semplice. Le sue decisioni necessitano di un quorum
-
-di almeno tre voti per essere approvate.
-3 Il presidente non partecipa alla votazione, ma in caso di parità il suo voto è deci-
-
-sivo. Se la presidenza è esercitata dal vicepresidente quest’ultimo partecipa alle
-votazioni e in caso di parità il suo voto è decisivo.
-5
+8
+9
 
 6
 
 Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6413).
+Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
 
 Personale federale. O del DFF
 
 172.220.111.31
-
-4 L’UFPER dirige il Segretariato.
-
-Art. 22
-
-Esame delle decisioni di classificazione
-(art. 55 OPers)
-
-Per preparare la procedura di eliminazione delle divergenze la CRU può impiegare
-un comitato composto di propri membri oppure affidare l’incarico a dei gruppi di
-lavoro, i cui membri non fanno parte della CRU.
-
-1
-
-2 La domanda di inserimento in una classe di stipendio superiore può essere riferita a
-
-un singolo posto oppure a un gruppo di funzioni. Qualora essa si riferisca a un
-gruppo di funzioni oppure se l’inserimento in una classe superiore abbia eventuali
-ripercussioni sul sistema di classificazione, la CRU tiene conto delle conseguenze
-finanziarie oltre che delle prescrizioni sulla valutazione.
-3 La domanda di un dipartimento è accettata se approvata da almeno altri quattro
-
-dipartimenti.
-4 L’UFPER trasmette le raccomandazioni al capo del DFF per decisione.
-5 I dipartimenti o l’UFPER possono far capo alla CRU per il coordinamento o l’eliminazione delle divergenze concernenti altre questioni relative alla classificazione.
 
 Sezione 4: Prestazioni sociali
 Art. 23
@@ -469,17 +434,7 @@ computo le rendite del coniuge e dei figli dell’impiegato.
 all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
 3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
 
-zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del 20 dicembre 19826 sull’assicurazione contro gli infortuni oppure quelli ai sensi dell’ar6
-
-RS 832.202
-
-7
-
-172.220.111.31
-
-Personale federale
-
-ticolo 21 dell’ordinanza del 10 novembre 19937 sull’assicurazione militare sono
+zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del 20 dicembre 198210 sull’assicurazione contro gli infortuni oppure quelli ai sensi dell’articolo 21 dell’ordinanza del 10 novembre 199311 sull’assicurazione militare sono
 ridotti.
 Art. 25
 
@@ -496,45 +451,45 @@ Prestazioni in caso di infortunio professionale
 
 1 Si ritengono guadagno determinante:
 
-7
-8
-
-8
-
 a.
+
+10
+11
 
 per l’impiegato divenuto invalido a causa di un infortunio professionale
 1. l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
 indennità di residenza, assegni di custodia e compensazione del rincaro);
-2. le indennità di funzione e i premi per prestazioni versati in virtù degli
-articoli 46 e 47 OPers nell’anno precedente all’infortunio nonché le
+
+RS 832.202
+RS 833.11
+
+7
+
+172.220.111.31
+
+Personale federale
+
+2.12 le indennità di funzione e i premi di prestazione versati in virtù degli
+articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le
 indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
 dell’articolo 70 capoverso 2 OPers;
-3. gli aumenti di stipendio corrispondenti al livello di valutazione A che
+3.13 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
 l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
-all’importo massimo del livello di valutazione A della classe di stipendio stabilita nel contratto di lavoro;
+all’importo massimo della classe di stipendio stabilita nel contratto;
 4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50
 OPers;
 5. le indennità speciali ai sensi dell’articolo 48 OPers.
-
 b.
 
 per il coniuge superstite oppure per il convivente
 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
-19468 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
+194614 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
 dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
 della lettera a;
 2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
 senza figli: 85 per cento del guadagno determinante ai sensi della lettera a;
 3. senza diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
 senza figli: 65 per cento del guadagno determinante ai sensi della lettera a;
-
-RS 833.11
-RS 831.10
-
-Personale federale. O del DFF
-
-172.220.111.31
 
 c.
 
@@ -554,7 +509,24 @@ malattia professionale equiparabile a un infortunio professionale sono versate s
 4 In caso di decesso dell’impiegato a seguito di un infortunio sul lavoro i superstiti
 
 ricevono un contributo dell’importo di 5000 franchi per le spese del rito funebre.
+
+12
+13
+14
+
+8
+
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+RS 831.10
+
+Personale federale. O del DFF
+
 Art. 27
+
+172.220.111.31
 
 Riduzione o rifiuto di prestazioni della Confederazione in caso di
 malattia o infortunio
@@ -575,7 +547,7 @@ affrontato un’impresa rischiosa.
 
 2 In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge
 
-federale del 20 marzo 19819 sull’assicurazione contro gli infortuni.
+federale del 20 marzo 198115 sull’assicurazione contro gli infortuni.
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
 Art. 28
@@ -591,23 +563,14 @@ Per motivi aziendali può subire mutamenti, può essere esteso al sabato oppure 
 tori. Si tiene conto delle esigenze degli impiegati nei limiti delle possibilità dell’azienda.
 3 Il lavoro viene sospeso per una pausa meridiana di almeno 30 minuti.
 
-9
-
-RS 832.20
-
-9
-
-172.220.111.31
 Art. 29
-
-Personale federale
 
 Saldo orario
 (art. 64 OPers)
 
 1 Nell’orario di lavoro flessibile il saldo orario alla fine del mese è limitato a una
 
-fascia compresa fra +50 e –25 ore.10
+fascia compresa fra +50 e –25 ore.16
 2 Il saldo attivo che eccede il limite superiore della fascia decade di massima senza
 
 indennità.
@@ -621,6 +584,20 @@ Differenti forme di durata del lavoro
 di durata del lavoro, la durata del lavoro calcolata sull’arco dell’anno, l’orario del
 lavoro effettuato in gruppo, il congedo sabbatico, l’orario di lavoro basato sulla
 fiducia e il telelavoro.
+
+15
+16
+
+RS 832.20
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+
+9
+
+172.220.111.31
+
+Personale federale
+
 2 Le differenti forme di durata del lavoro sono concordate per iscritto tra il servizio
 
 competente e l’impiegato se l’esercizio e i mezzi finanziari lo consentono.
@@ -628,8 +605,8 @@ competente e l’impiegato se l’esercizio e i mezzi finanziari lo consentono.
 
 alle differenti forme di durata del lavoro. Nel caso della durata del lavoro calcolata
 sull’arco dell’anno (art. 32) la regola del saldo orario è applicabile solo alla fine
-dell’anno civile.11
-4 ...12
+dell’anno civile.17
+4 …18
 
 Art. 31
 
@@ -641,38 +618,15 @@ Modello con diverse varianti di durata del lavoro
 dare una durata settimanale del lavoro in una fascia compresa fra +/– 2 ore e uno stipendio compreso fra il +/– 4 per cento.
 2 L’aumento di un’ora della durata settimanale del lavoro o la riduzione del 2 per
 
-cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.13
+cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.19
 3 La compensazione della combinazione di un aumento della durata settimanale del
 
 lavoro e di una riduzione dello stipendio è limitata a dieci giorni di compensazione
-supplementari.14
+supplementari.20
 4 I giorni di compensazione devono essere presi nel corso dell’anno civile in cui
 
-nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infor10
-11
-12
-13
-14
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
-tunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
-indennità.15
+nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
+indennità.21
 5 I supplementi di stipendio che dipendono dal tasso di occupazione (art. 43 segg.
 
 OPers) non devono superare il 100 per cento.
@@ -687,7 +641,31 @@ meno di dodici mesi. Lo stipendio mensile rimane invariato.
 2 La durata massima del lavoro non può mediamente superare le 45 ore settimanali
 
 sull’arco di un anno civile.
+
+17
+18
+19
+20
+21
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+
+Personale federale. O del DFF
+
 Art. 33
+
+172.220.111.31
 
 Orario del lavoro effettuato in gruppo
 (art. 64 OPers)
@@ -709,6 +687,7 @@ Congedo sabbatico
 simo di 100 ore di lavoro aggiuntivo o di lavoro straordinario all’anno e i premi di
 fedeltà ai sensi dell’articolo 73 OPers.
 2 Il congedo sabbatico può essere concesso agli impiegati a partire dalla 24a classe.
+
 In casi giustificati il congedo sabbatico può essere concesso a anche impiegati assegnati a una classe inferiore.
 3 L’impiegato può prendere un congedo sabbatico una volta ogni cinque anni. Un
 
@@ -719,25 +698,14 @@ giustificati il termine può essere prolungato.
 5 Con la fine del rapporto di lavoro decade il saldo attivo non utilizzato. Ad ecce-
 
 zione dei premi di fedeltà non avviene nessun pagamento in contanti.
-
-15
-
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-11
-
-172.220.111.31
 Art. 35
-
-Personale federale
 
 Lavoro a squadre
 (art. 64 OPers)
 
-Sono applicabili al lavoro a squadre le disposizioni della legge del 13 marzo 196416
-sul lavoro e dell’ordinanza 1 del 10 maggio 200017 concernente la legge sul lavoro.
-Art. 35a18
+Sono applicabili al lavoro a squadre le disposizioni della legge del 13 marzo 196422
+sul lavoro e dell’ordinanza 1 del 10 maggio 200023 concernente la legge sul lavoro.
+Art. 35a24
 
 Calcolo dell’indennità in contanti in caso di orario di lavoro basato
 sulla fiducia
@@ -745,6 +713,11 @@ sulla fiducia
 
 Lo stipendio annuo che funge da base per il calcolo dell’indennità in contanti del
 5 per cento in caso di orario di lavoro basato sulla fiducia comprende:
+
+22
+23
+24
+
 a.
 
 lo stipendio ai sensi dell’articolo 36 OPers;
@@ -753,7 +726,17 @@ b.
 
 le indennità di funzione ai sensi dell’articolo 46 OPers.
 
+RS 822.11
+RS 822.111
+Introdotto dal n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+
+11
+
+172.220.111.31
 Art. 36
+
+Personale federale
 
 Giorni di libero
 (art. 66 OPers)
@@ -794,22 +777,7 @@ dal lavoro.
 3 Se il rapporto di lavoro si scioglie per decesso dell’impiegato le vacanze non sono
 
 compensate.
-16
-17
-18
-
-12
-
-RS 822.11
-RS 822.111
-Introdotto dal n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-Personale federale. O del DFF
-
 Art. 39
-
-172.220.111.31
 
 Riduzione delle vacanze
 (art. 67 OPers)
@@ -835,6 +803,12 @@ Congedi
 
 impiegati può essere concesso, tenuto conto delle esigenze aziendali e
 dell’oggetto del congedo, un congedo pagato, parzialmente pagato o non pagato.
+
+12
+
+Personale federale. O del DFF
+
+172.220.111.31
 
 2 Un congedo pagato può essere concesso in particolare per le seguenti attività:
 
@@ -876,24 +850,14 @@ massimo di 30 giorni lavorativi all’anno.
 
 3 Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
 
-19
-
 a.
 
 matrimonio (compreso il matrimonio civile): 6 giorni lavorativi;
 
-b.19
-
-nascita di un figlio proprio (congedo paternità): 5 giorni lavorativi, da prendere di seguito o singolarmente, nei sei mesi successivi alla nascita di uno o
+b.25 nascita di un figlio proprio (congedo paternità): 5 giorni lavorativi, da prendere di seguito o singolarmente, nei sei mesi successivi alla nascita di uno o
 più figli;
 
-Nuovo testo giusta il n. I dell’O del DFF del 4 dic. 2007 (RU 2007 6629).
-
-13
-
-172.220.111.31
-
-Personale federale
+25
 
 c.
 
@@ -924,6 +888,14 @@ tratta di una questione privata;
 h.
 
 brevi assenze per consultazione del medico o del dentista: il tempo necessario.
+
+Nuovo testo giusta il n. I dell’O del DFF del 4 dic. 2007 (RU 2007 6629).
+
+13
+
+172.220.111.31
+
+Personale federale
 
 4 I congedi previsti dai capoversi 2 e 3 sono computati sulla durata dell’impiego.
 5 In caso di concessione di congedi, in particolare di quelli di più lunga durata e non
@@ -965,13 +937,7 @@ oppure i veicoli a motore appartenenti alla Confederazione.
 2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
 
 vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
-14
-
-Personale federale. O del DFF
-
 Art. 43
-
-172.220.111.31
 
 Indennità per i pasti
 (art. 72 cpv. 2 lett. a OPers)
@@ -985,11 +951,23 @@ a.
 
 b.
 
-27.50 franchi per il pranzo o la cena.20
+27.50 franchi per il pranzo o la cena.26
 
 2 Il servizio competente può rimborsare con questi importi forfettari le spese per
 
 pasti nel luogo di lavoro resi necessari da ragioni di servizio.
+
+26
+
+14
+
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+
+Personale federale. O del DFF
+
+172.220.111.31
+
 3 In casi giustificati al posto degli importi forfettari si possono rimborsare le spese
 
 supplementari effettive.
@@ -1012,7 +990,7 @@ carta giornaliera di percorso delle FFS.
 2 Gli impiegati a partire della 16° classe di stipendio possono utilizzare la 1a classe
 
 nei mezzi di trasporto pubblici.
-Art. 4621
+Art. 4627
 
 Rimborso per l’utilizzo di veicoli a motore privati
 (art. 72 cpv. 2 lett. a OPers)
@@ -1030,22 +1008,8 @@ Viaggi in aereo
 Svizzera si applicano le seguenti condizioni:
 a.
 
-20
-21
-
 fino a 3 ore di viaggio (dal decollo fino all’atterraggio alla destinazione finale): per tutti gli impiegati, il pacchetto più vantaggioso in classe «Economy»
 di una compagnia aerea IATA;
-
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-
-15
-
-172.220.111.31
-
-Personale federale
 
 b.
 
@@ -1055,11 +1019,25 @@ di una compagnia aerea IATA;
 c.
 
 se lo esigono motivi impellenti, il servizio competente può autorizzare una
-classe più elevata.22
+classe più elevata.28
 
 2 Con l’autorizzazione del Segretariato generale competente gli impiegati possono
 scegliere per lo stesso percorso un pacchetto diverso da quello proposto dalla Centrale viaggi della Confederazione purché non ne risultino costi supplementari alla
 Confederazione.
+
+27
+28
+
+Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6413).
+Nuovo testo giusta il n. I dell’O del DFF dell’8 dic. 2005 (RU 2006 17).
+
+15
+
+172.220.111.31
+
+Personale federale
+
 3 Se il pacchetto scelto dall’impiegato è vincolato alla condizione di un soggiorno di
 
 uno o più giorni nel luogo di destinazione (pacchetto speciale) e tali giorni non sono
@@ -1081,7 +1059,7 @@ e la partecipazione a conferenze internazionali
 ammissibili sul posto.
 2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
 
-federale del 24 novembre 199923 concernenti l’invio di delegazioni a conferenze
+federale del 24 novembre 199929 concernenti l’invio di delegazioni a conferenze
 internazionali, nonché i relativi lavori preparatori e successivi.
 Art. 49
 
@@ -1103,19 +1081,7 @@ il datore di lavoro ha loro imposto di prendere o lasciare un alloggio di serviz
 lavoro, non sono rimborsate spese di trasloco.
 3 I dipartimenti disciplinano i dettagli nel proprio settore.
 
-22
-23
-
-16
-
-Nuovo testo giusta il n. I dell’O del DFF dell’8 dic. 2005 (RU 2006 17).
-FF 2000 182
-
-Personale federale. O del DFF
-
 Art. 50
-
-172.220.111.31
 
 Importi forfettari per le spese di rappresentanza
 (art. 72 cpv. 2 lett. e OPers)
@@ -1131,6 +1097,17 @@ coniuge o del convivente.
 3 Il capo di Dipartimento e il Cancelliere della Confederazione possono autorizzare
 
 il versamento di un importo forfettario ad altri impiegati del loro ambito di competenze se sono loro assegnati compiti di rappresentanza periodici.
+
+29
+
+16
+
+FF 2000 182
+
+Personale federale. O del DFF
+
+172.220.111.31
+
 4 In singoli casi giustificati possono essere versati d’intesa con l’UFPER importi per
 le spese di rappresentanza superiori all’importo previsto al capoverso 1.
 5 Gli importi forfettari non costituiscono reddito, né sono soggetti all’obbligo di
@@ -1178,13 +1155,6 @@ Abbonamento generale e abbonamento metà-prezzo delle FFS
 
 metà-prezzo gratuito FFS e oppure un abbonamento generale a prezzo ridotto.
 2 Per i viaggi di servizio deve essere utilizzato l’abbonamento.
-
-17
-
-172.220.111.31
-
-Personale federale
-
 3 Sono rilasciati abbonamenti di percorso oppure altri titoli di trasporto se ciò è più
 
 vantaggioso per la Confederazione.
@@ -1201,6 +1171,12 @@ dell’impiegato.
 
 per il calcolo dell’indennità è l’ultimo stipendio annuale (senza
 assegno di custodia).
+
+17
+
+172.220.111.31
+
+Personale federale
 
 Sezione 7: Gestione delle idee
 Art. 55
@@ -1235,14 +1211,7 @@ sibile raddoppiare l’importo massimo di cui al capoverso 4.
 6 I premi e le prestazioni sono iscritti nella rubrica «retribuzione del personale» e
 
 sono a carico dell’unità organizzativa che trae beneficio dall’idea.
-
-18
-
-Personale federale. O del DFF
-
 Art. 57
-
-172.220.111.31
 
 Competenze
 (art. 74 OPers)
@@ -1265,6 +1234,8 @@ coordinano con l’UPFER le proposte di miglioramento a livello interdipartiment
 
 2 L’UPFER svolge i seguenti compiti:
 
+18
+
 a.
 
 consiglia e sostiene i dipartimenti e assicura il necessario reporting;
@@ -1276,6 +1247,10 @@ coordina le proposte di miglioramento a livello interdipartimentale;
 c.
 
 può introdurre strumenti od organi per promuovere la gestione delle conoscenze e lo scambio di esperienze;
+
+Personale federale. O del DFF
+
+172.220.111.31
 
 d.
 
@@ -1298,23 +1273,14 @@ Computo di redditi provenienti da un’attività lucrativa
 capoverso 1 OPers insieme al reddito da attività lucrativa che l’interessato percepisce dopo la sua uscita dall’Amministrazione federale, ma prima del raggiungimento del 65° anno di età, superano lo stipendio, l’indennità di residenza e gli assegni assicurati di un impiegato paragonabile, le prestazioni della Cassa pensioni sono
 ridotte.
 2 Il reddito da attività lucrativa ai sensi del capoverso 1 è ridotto dell’importo delle
-deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199324 sulla
+deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199330 sulla
 deduzione delle spese professionali delle persone esercitanti un’attività lucrativa
 dipendente ai fini dell’imposta federale diretta. È possibile rendere forfettario
 l’importo, specialmente in caso di attività lucrativa indipendente.
 3 È possibile rinunciare in tutto o in parte a tale riduzione se essa cagiona situazioni
 sociali di rigore oppure appare iniqua per altre ragioni.
 
-24
-
-RS 642.118.1
-
-19
-
-172.220.111.31
 Art. 59
-
-Personale federale
 
 Alloggio di servizio
 (art. 90 OPers)
@@ -1336,6 +1302,17 @@ di terzi
 1 Il reddito proveniente da attività a favore di terzi determinante per il calcolo
 
 dell’importo da versare è stabilito una volta all’anno.
+
+30
+
+RS 642.118.1
+
+19
+
+172.220.111.31
+
+Personale federale
+
 2 Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da
 
 attività a favore di terzi, dedotto un forfettario del 40 per cento per le imposte, le
@@ -1370,16 +1347,9 @@ Obbligo di annuncio
 
 necessari per la determinazione e il versamento delle prestazioni del datore di lavoro, in particolare il luogo di residenza, l’età dei figli e le eventuali attività retribuite a
 favore di terzi.
-
-20
-
-Personale federale. O del DFF
-
-172.220.111.31
-
 2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù degli articoli 63 e 79
 
-capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.25
+capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.31
 3 Gli
 
 impiegati devono essere informati in maniera appropriata dell’obbligo di
@@ -1393,6 +1363,18 @@ Comitato di seguito delle parti sociali
 
 Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni
 riguardanti il tempo di lavoro e i congedi concernenti in particolare:
+31
+
+20
+
+Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
+diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2739).
+
+Personale federale. O del DFF
+
+172.220.111.31
+
 a.
 
 la valutazione della funzione;
@@ -1423,82 +1405,16 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza del DFF del 5 dicembre 198626 sul computo del tempo di viaggio;
+Ordinanza del DFF del 5 dicembre 198632 sul computo del tempo di viaggio;
 
 2.
 
-Ordinanza del DFF del 18 dicembre 198727 sui giorni di riposo del personale
+Ordinanza del DFF del 18 dicembre 198733 sui giorni di riposo del personale
 dell’Amministrazione generale della Confederazione;
-Ordinanza del DFF del 30 giugno 198728 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
+Ordinanza del DFF del 30 giugno 198734 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
 
 3.
-4.
 
-25
-
-26
-27
-28
-29
-
-Ordinanza del DFF del 21 dicembre 197229 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
-
-Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
-diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
-1° lug. 2008 (RU 2008 2739).
-[RU 1987 25, 1995 5128]
-[RU 1988 387, 1995 5129]
-[RU 1987 988, 1995 5130]
-[RU 1973 263, 1978 2, 1983 162, 1984 259, 1988 490, 1989 1386, 1989 1384, 1990 882,
-1991 1409, 1994 9, 1995 5131]
-
-21
-
-172.220.111.31
-
-Personale federale
-
-5.
-
-Ordinanza del DFF del 5 maggio 198930 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
-Confederazione (O Commissione I);
-
-6.
-
-Ordinanza del DFF del 1 settembre 198931 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
-
-7.
-
-Ordinanza del DFF del 18 dicembre 198732 sull’indennità per servizio
-domenicale nei giorni festivi;
-
-8.
-
-Ordinanza del DFF del 4 novembre 199133 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
-
-9.
-
-Ordinanza del DFF del 30 giugno 198734 concernente la gratificazione per
-anzianità di servizio;
-
-10. Ordinanza del DFF del 18 dicembre 198735 concernente le vacanze del personale dell’amministrazione generale della Confederazione
-11. Regolamento del DFF del 3 febbraio 199736 dell’istanza paritetica di ricorso
-conformemente all’ordinamento dei funzionari;
-12. Ordinanza del DFF del 13 settembre 199337 sull’assunzione temporanea di
-ex apprendisti;
-13. Ordinanza del DFF del 17 febbraio 196038 concernente il servizio medico
-dell’amministrazione generale della Confederazione;
-14. Ordinanza del DFF del 14 novembre 198939 sul lavoro allo schermo visualizzatore;
-15. Ordinanza del DFF del 5 giugno 199140 sull’aumento del salario reale del
-personale federale nel 1991;
-16. Ordinanza del DFF del 20 dicembre 199541 concernenti differenti forme di
-durata del lavoro nell’Amministrazione generale della Confederazione
-(OFDL);
-17. Ordinanza del DFF del 18 aprile 199142 concernente le indennità per assenze
-di servizio;
-
-30
-31
 32
 33
 34
@@ -1508,30 +1424,67 @@ di servizio;
 38
 39
 40
-41
-42
 
-22
+4.
 
+Ordinanza del DFF del 21 dicembre 197235 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
+
+5.
+
+Ordinanza del DFF del 5 maggio 198936 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
+Confederazione (O Commissione I);
+
+6.
+
+Ordinanza del DFF del 1 settembre 198937 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
+
+7.
+
+Ordinanza del DFF del 18 dicembre 198738 sull’indennità per servizio
+domenicale nei giorni festivi;
+
+8.
+
+Ordinanza del DFF del 4 novembre 199139 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
+
+9.
+
+Ordinanza del DFF del 30 giugno 198740 concernente la gratificazione per
+anzianità di servizio;
+
+[RU 1987 25, 1995 5128]
+[RU 1988 387, 1995 5129]
+[RU 1987 988, 1995 5130]
+[RU 1973 263, 1978 2, 1983 162, 1984 259, 1988 490, 1989 1386, 1989 1384, 1990 882,
+1991 1409, 1994 9, 1995 5131]
 [RU 1990 927]
 [RU 1989 2344]
 [RU 1988 399, 1995 5137]
 [RU 1992 7]
 [RU 1987 936, 1995 5138]
-[RU 1988 401, 1995 5140, 1997 980]
-[RU 1997 768, 2001 123]
-[RU 1993 2937]
-[RU 1960 283, 1984 190, 1989 2178]
-[RU 1989 2444]
-[RU 1991 1378]
-[RU 1996 643]
-[RU 1991 1091, 1995 5136]
 
-Personale federale. O del DFF
+21
 
 172.220.111.31
 
-18. Ordinanza del DFF del 26 agosto 196843 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
+Personale federale
+
+10. Ordinanza del DFF del 18 dicembre 198741 concernente le vacanze del personale dell’amministrazione generale della Confederazione
+11. Regolamento del DFF del 3 febbraio 199742 dell’istanza paritetica di ricorso
+conformemente all’ordinamento dei funzionari;
+12. Ordinanza del DFF del 13 settembre 199343 sull’assunzione temporanea di
+ex apprendisti;
+13. Ordinanza del DFF del 17 febbraio 196044 concernente il servizio medico
+dell’amministrazione generale della Confederazione;
+14. Ordinanza del DFF del 14 novembre 198945 sul lavoro allo schermo visualizzatore;
+15. Ordinanza del DFF del 5 giugno 199146 sull’aumento del salario reale del
+personale federale nel 1991;
+16. Ordinanza del DFF del 20 dicembre 199547 concernenti differenti forme di
+durata del lavoro nell’Amministrazione generale della Confederazione
+(OFDL);
+17. Ordinanza del DFF del 18 aprile 199148 concernente le indennità per assenze
+di servizio;
+18. Ordinanza del DFF del 26 agosto 196849 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
 caso d’infortunio di servizio.
 Art. 65
 
@@ -1540,7 +1493,34 @@ Disposizioni transitorie per la valutazione delle funzioni
 
 La valutazione delle funzioni secondo l’articolo 52 capoverso 4 OPers si basa per
 analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 concernenti le promozioni del DFF, purché l’OPers e la presente ordinanza non stabiliscano diversamente.
-Art. 6644
+
+41
+42
+43
+44
+45
+46
+47
+48
+49
+
+22
+
+[RU 1988 401, 1995 5140, 1997 980]
+[RU 1997 768, 2001 123]
+[RU 1993 2937]
+[RU 1960 283, 1984 190, 1989 2178]
+[RU 1989 2444]
+[RU 1991 1378]
+[RU 1996 643]
+[RU 1991 1091, 1995 5136]
+[RU 1968 1043]
+
+Personale federale. O del DFF
+
+172.220.111.31
+
+Art. 6650
 Art. 67
 
 Disposizioni transitorie per il versamento proporzionale
@@ -1559,10 +1539,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-43
-44
+50
 
-[RU 1968 1043]
 Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
 1° lug. 2008 (RU 2008 2739).
