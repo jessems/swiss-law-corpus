@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090101-de-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2009)
+vom 4. April 2007 (Stand am 1. Februar 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -742,9 +742,9 @@ der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
 vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
 vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
 vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
-2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008
-(AS 2008 5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87) und der V des OZD
-vom 23. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2009 89).
+2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
+5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V des OZD vom 23. Dez.
+2008 (AS 2009 89) und vom 30. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 579).
 SR 632.10 Anhang
 
 631.012
@@ -989,7 +989,7 @@ zur Herstellung von
 Bulgur
 
 11.—
-9.59
+7.98
 
 631.012
 
@@ -1064,7 +1064,7 @@ zur Herstellung
 von vorgekochtem
 Hartweizen
 
-6.91
+6.65
 
 zur Herstellung von
 Futtermittelenzymen
@@ -1109,7 +1109,7 @@ Futtermittelanfall
 2.—
 1.85
 —.50
-4.50
+6.––
 ––.60
 4.50
 frei
@@ -1329,7 +1329,7 @@ brutto
 10.—
 
 10.—
-12.––
+12.60
 —.60
 
 10.—

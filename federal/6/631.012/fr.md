@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090101-fr-pdf-a.pdf"
+version: "2009-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2009)
+du 4 avril 2007 (Etat le 1er février 2009)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -784,8 +784,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 (RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
 (RO 2008 3219), du 28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147),
 du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008
-(RO 2008 5991), du DFF du 19 déc. 2008 (RO 2009 87) et de la DGD du 23 déc. 2008,
-en vigueur depuis le 1er janv. 2009 (RO 2009 89).
+(RO 2008 5991), du DFF du 19 déc. 2008 (RO 2009 87), de la DGD du 23 déc. 2008
+(RO 2009 89) et du 30 janv. 2009, en vigueur depuis le 1er fév. 2009 (RO 2009 579).
 RS 632.10 annexe
 
 11
@@ -1039,7 +1039,7 @@ brut
 
 3.—
 
-9.59
+7.98
 
 13
 
@@ -1127,7 +1127,7 @@ brut
 pour la fabrication de
 blé dur précuit
 
-6.91
+6.65
 
 pour la fabrication
 d’enzymes pour les
@@ -1174,7 +1174,7 @@ exempt
 2.—
 1.85
 —.50
-4.50
+6.—
 
 —.60
 
@@ -1428,7 +1428,7 @@ pour l’affouragement
 10.—
 10.—
 
-12.—
+12.60
 
 —.60
 
