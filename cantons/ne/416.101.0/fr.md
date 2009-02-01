@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.0"
 title: "Règlement concernant la procédure de nomination des professeur-e-s ordinaires, extraordinaires, professeur-e-s assistant-e-s, directeurs de recherche et directrices de recherche"
 lang: "fr"
-version: "2007-05-07"
-source: "https://www.lexfind.ch/tolv/57765/fr"
+version: "2009-02-02"
+source: "https://www.lexfind.ch/tolv/57770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10930"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ ordinaires, extraordinaires, professeur-e-s assistant-e-s,
 directeurs de recherche et directrices de recherche
 
 Etat au
-7 mai 2007
+2 février 2009
 
 Le rectorat,
 vu les articles 17, alinéa 1, et 49, alinéa 3, de la loi sur l'Université (LU), du 5
@@ -40,6 +40,7 @@ directeurs de recherche et directrices de recherche au sein de l'Université.
 Il règle en particulier la composition, le fonctionnement et les compétences
 des différents organes à constituer dans le cadre de la procédure de
 nomination.
+
 Exception
 
 Art. 2 La procédure de nomination des professeur-e-s boursiers, financé-e-s
@@ -71,7 +72,9 @@ b) une commission de nomination;
 c) un panel d'auditeurs et d'auditrices;
 d) une commission de surveillance de la procédure des nominations.
 
-FO 2005 No 64
+o
+
+FO 2005 N 64
 1)
 RSN 416.10
 
@@ -211,6 +214,7 @@ celui-ci est prolongeable.
 Elle indique les coordonnées du président ou de la présidente du comité de
 recrutement qui fonctionne comme personne de contact et qui tient le rapport
 de profil à disposition des candidats.
+
 Limite d'âge
 
 Art. 14a3) Le candidat ou la candidate à un poste de professeur-e assistant-e
@@ -294,6 +298,7 @@ et de la diffusion de la mise au concours du poste.
 
 Il dresse à l’intention de la commission de nomination la liste des contacts pris
 dans le cadre de sa mission.
+
 4)
 
 4
@@ -307,6 +312,7 @@ A l'échéance du délai prévu pour le dépôt des candidatures, le comité de
 recrutement a la tâche d'effectuer un premier examen des candidatures et de
 proposer un classement à la commission de nomination, selon les dispositions
 ci-après.
+
 4
 
 Le comité de recrutement a également la faculté de demander au recteur ou à
@@ -339,31 +345,37 @@ Art. 215) 1Les candidat-e-s retenu-e-s dans la catégorie A font l’objet d’u
 examen approfondi, mené par la commission de nomination, dont le but est
 d'évaluer plus précisément leurs qualifications scientifiques, leurs qualités
 didactiques et humaines ainsi que leurs aptitudes à remplir le cahier des
-charges du poste. A cet effet, les moyens suivants sont mis en oeuvre:
-a) demande d'au moins trois expertises externes sur la qualité scientifique du
-candidat ou de la candidate;
-b) demande de références sur la personnalité du candidat ou de la candidate,
-ses connaissances des langues, ses expériences professionnelles, son
-aptitude à la gestion et à l’intégration dans une équipe;
-c) audition du candidat ou de la candidate lors d'une leçon probatoire et d'un
-entretien avec la commission de nomination.
+charges du poste.
 2
 
-Après avoir pris connaissance des lettres de recommandation au sens de
-l'article 15, alinéa 2, la commission de nomination peut admettre que certaines
-d'entre elles entrent dans les catégories A ou B ci-devant.
+En premier lieu, la commission de nomination prend connaissance des lettres
+de recommandation au sens de l’article 15, alinéa 2. Puis, elle auditionne le
+candidat ou la candidate lors d’une leçon probatoire et d’un entretien.
 3
 
-Dans la mesure du possible, les expertises externes au sens de la lettre a et
-les évaluations des leçons probatoires au sens de la lettre c ci-devant de tous
-les candidats et toutes les candidates doivent être disponibles au moment de
-l'entretien de la commission de nomination avec le candidat ou la candidate
-mais au plus tard au moment de l'établissement du rapport de la commission
-de nomination.
+Pour se prononcer sur les qualifications scientifiques du candidat ou de la
+candidate, la commission de nomination demande au moins une expertise
+comparative externe.
+4
+
+La commission de nomination peut également solliciter des demandes de
+références supplémentaires concernant le candidat ou la candidate au sujet de
+sa personnalité, de ses connaissances des langues, de ses expériences
+professionnelles, de son aptitude à la gestion et à l’intégration dans une
+équipe.
+
+5
+
+Au moment de l’entretien de la commission de nomination avec le candidat ou
+la candidate mais au plus tard au moment de l’établissement du rapport de la
+commission de nomination, les lettres de recommandation, la ou les
+expertise(s), voire les demandes de référence supplémentaires, ainsi que,
+dans la mesure du possible, les évaluations des leçons probatoires de tous les
+candidats et les candidates retenu-e-s doivent être disponibles.
 
 5)
 
-Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36) et A du 2 février 2009 (FO 2009 N° 6)
 
 5
 
@@ -379,16 +391,19 @@ la commission de nomination à l’attention du Conseil des professeur-e-s.
 
 Il comprend une proposition de classement des deux ou trois meilleur-e-s
 candidat-e-s, avec une appréciation de leurs mérites individuels et comparés.
+
 3
 
 Il précise la procédure suivie pour le recrutement des candidat-e-s et énumère
 en particulier les mesures de publicité prises.
+
 4
 
 Il fait état de quelques éléments statistiques, tels que le nombre de
 candidatures reçues, les critères de répartition dans les catégories A, B et C,
 ainsi que le nombre de candidatures retenues pour l’examen approfondi et
 énonce brièvement les raisons qui ont permis d’aboutir au classement final.
+
 5
 
 Les dossiers de candidature de chacun-e des candidat-e-s soumis à l’examen
@@ -406,13 +421,15 @@ au concours.
 
 Ses membres sont désignés par le Conseil des professeur-e-s de la faculté.
 Le recteur ou la rectrice approuve la composition définitive de la commission.
+
 Composition
 
-Art. 24
+Art. 246)
+dont:
 
 1
 
-La commission de nomination est composée de 5 à 9 membres dont:
+La commission de nomination est composée de 7 à 11 membres
 
 a) le doyen ou la doyenne de la faculté ou un autre membre du décanat, qui
 préside la commission;
@@ -424,31 +441,46 @@ concernée. Le cas échéant, la désignation de ces membres a lieu en
 conformité avec les conventions signées par l'Université;
 d) le recteur ou la rectrice, ou un vice-recteur ou une vice-rectrice, qui assiste
 aux séances avec voix consultative.
+e) Un-e représentant-e des collaborateurs ou collaboratrices de
+l’enseignement et de la recherche ainsi qu’un-e représentant-e des
+étudiants-e-s, désigné-e-s par leurs pairs, qui assistent aux séances avec
+voix consultative.
 2
 
 Au moins quatre de ses membres doivent être au bénéfice de compétences
 scientifiques reconnues et de connaissances des réseaux dans le domaine du
 poste mis au concours. Dans la mesure du possible, au moins une femme doit
 être membre de la commission de nomination.
+
+6)
+
+6
+
+Teneur selon A du 2 février 2009 (FO 2009 N° 6)
+
+416.101.0
 Organisation et
 fonctionnement
 
-Art. 25 1La commission de nomination s'organise librement. Elle est présidée
-par le doyen ou la doyenne de la faculté ou un autre membre du décanat.
+Art. 257) 1La commission de nomination s'organise librement. Elle est
+présidée par le doyen ou la doyenne de la faculté ou un autre membre du
+décanat.
 2
 
 Elle prend ses décisions à la majorité des membres présents. La voix du
 président ou de la présidente est prépondérante en cas d'égalité.
+
 3
 
 Les membres de la commission de nomination sont tenus par un devoir de
 réserve en ce qui concerne les délibérations de la commission. Dans tous les
 cas, les noms des candidat-e-s non retenu-e-s pour l'examen approfondi sont
 tenus confidentiels.
+4
 
-6
-
-416.101.0
+Les règles relatives à la récusation prévues dans la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19798), s’appliquent par analogie
+aux membres de la commission de nomination.
 Mission
 
 Art. 26 1La mission de la commission de nomination consiste à élaborer une
@@ -465,6 +497,7 @@ Si elle n'approuve pas la répartition des candidatures, faite par le comité de
 recrutement, dans les catégories A, B et C, elle peut demander à ce dernier de
 réexaminer son classement et peut lui indiquer, à cet effet, les critères à
 prendre en compte.
+
 3
 
 Elle a la compétence de mener la procédure d’examen approfondi, telle que
@@ -472,6 +505,7 @@ décrite à l’article 21, et de procéder à une analyse comparative des
 qualifications scientifiques, des qualités didactiques et des qualités humaines
 des candidat-e-s ainsi que de leur aptitude à remplir le cahier des charges du
 poste.
+
 4
 
 Si, à l'issue de la procédure d'examen approfondi, la commission de
@@ -481,11 +515,21 @@ a) si le nombre de candidatures soumis à l'examen approfondi était inférieur 
 cinq, elle peut demander au comité de recrutement d'examiner les
 candidatures classées dans la catégorie B et de lui proposer des candidate-s supplémentaires à ajouter à la catégorie A, sans toutefois excéder le
 total de cinq dans cette catégorie;
+
 b) elle peut demander au recteur ou à la rectrice de remettre le poste au
 concours. Dans ce cas-là, elle peut également proposer au Conseil des
 professeur-e-s une nouvelle composition du comité de recrutement et de la
 commission de nomination.
 
+7)
+8)
+
+Teneur selon A du 2 février 2009 (FO 2009 N° 6)
+RSN 152.130
+
+7
+
+416.101.0
 Section 3: Audition des candidat-e-s
 A. Principes
 Généralités
@@ -512,9 +556,6 @@ Déroulement
 
 Art. 31 1La leçon probatoire dure en règle générale 30 minutes et est suivie
 de questions, formulées par le panel d'auditeurs et d'auditrices.
-7
-
-416.101.0
 2
 
 Le thème de la leçon peut être imposé par la commission de nomination et
@@ -523,6 +564,7 @@ peut être le même pour tous les candidat-e-s.
 
 La leçon probatoire se déroule devant le panel d'auditeurs et d'auditrices. Elle
 peut être publique.
+
 Composition du
 panel d'auditeurs
 et d'auditrices
@@ -561,6 +603,10 @@ d'auditrices sont appelés à remplir, à l’intention de la commission de
 nomination, un formulaire d'évaluation de façon anonyme, en ne précisant que
 leur statut (membre de la commission de nomination, du corps professoral,
 intermédiaire ou étudiant-e).
+
+8
+
+416.101.0
 Rôle de la
 commission de
 nomination
@@ -577,30 +623,31 @@ la candidate.
 
 Il s’agit de discuter avec le candidat ou la candidate de la vision scientifique
 de son domaine et des activités qu’il ou elle entend développer.
+
 3
 
 Le cahier des charges et les moyens à disposition du poste sont également
 discutés à ce moment-là.
 
-8
-
-416.101.0
 CHAPITRE 5
 Proposition de nomination
 Section 1: Répartition des compétences et relations entre les organes
 Rôle du Conseil
-Art. 366)
-des professeur-e-s
+Art. 369) 1Le Conseil des professeur-e-s adresse au recteur ou à la rectrice
+des professeur-e-s une proposition de nomination comprenant les noms de deux ou trois candidat-
 
-1
-
-Le Conseil des professeur-e-s adresse au recteur ou à la rectrice
-une proposition de nomination comprenant les noms de deux ou trois candidate-s, classés par ordre de préférence. Il joint à sa proposition le rapport de la
+e-s, classés par ordre de préférence. Il joint à sa proposition le rapport de la
 commission de nomination.
 2
 
 Si sa proposition de nomination ne suit pas la proposition de classement de la
 commission de nomination, le Conseil des professeur-e-s étaye sa position.
+
+3
+
+Le Conseil des professeurs-e-s ne peut valablement délibérer sur la
+proposition de nomination que si deux tiers de ses membres sont présents.
+
 Rôle et
 compétences du
 recteur ou de la
@@ -637,21 +684,32 @@ Elle est composée de trois membres dont:
 a) un membre nommé par le DECS, qui en assume la présidence;
 b) deux membres du Conseil de l'Université, un externe et un interne à
 l'Université.
+
+9)
+
+Teneur selon A du 7 mai 2007 (FO 2007 N° 36) et A du 2 février 2009 (FO 2009 N° 6)
+
+9
+
+416.101.0
 2
 
 Deux membres du Conseil de l'Université sont nommés en qualité de
 suppléant-e-s (un externe et un interne).
+
 3
 
 Un membre qui a participé à une procédure de nomination soumise à la
 commission de surveillance ne peut fonctionner comme membre de la
 commission de surveillance dans le cadre de cette même procédure.
+
 4
 
 Le membre nommé par le DECS est nommé pour la durée du mandat du
 rectorat. Les deux autres membres ainsi que les deux suppléant-e-s sont
 nommés pour une période égale à la durée de leur mandat au sein du Conseil
 de l'Université.
+
 Organisation et
 fonctionnement
 
@@ -661,17 +719,12 @@ nécessite l'exercice de ses tâches.
 
 La commission de surveillance est saisie par le recteur ou la rectrice et
 convoquée par son président ou sa présidente au moins 10 jours à l'avance.
+
 3
 
 Elle prend ses décisions à la majorité des membres présents. La voix du
 président ou de la présidente est prépondérante en cas d'égalité.
-6)
 
-Teneur selon A du 7 mai 2007 (FO 2007 N° 36)
-
-9
-
-416.101.0
 Mission et tâches
 
 Art. 41 1La mission de la commission de surveillance consiste à vérifier que
@@ -687,7 +740,7 @@ scientifiques féminins.
 Elle adresse au recteur ou à la rectrice un rapport motivé sur chaque
 proposition de nomination.
 
-CHAPTIRE 6
+CHAPITRE 6
 Procédure de nomination par voie d'appel
 Section 1: Dispositions générales
 Voie
@@ -720,6 +773,10 @@ scientifique conformément à l'article 21, lettre a.
 
 Le recteur ou la rectrice peut notamment demander à la faculté concernée de
 lui adresser un rapport de profil et de nommer une commission de nomination
+
+10
+
+416.101.0
 pour procéder à l'évaluation du dossier du candidat ou de la candidate selon
 les dispositions du chapitre 4.
 3
@@ -732,30 +789,32 @@ compétences du
 Conseil des
 professeur-e-s
 
-Art. 45 1Sur la base du rapport de nomination que lui adresse la commission
-de nomination ou, le cas échéant, le recteur ou la rectrice, le Conseil des
-professeur-e-s propose ou refuse de proposer la nomination du candidat ou de
-la candidate appelé-e.
+Art. 4510) 1Sur la base du rapport de nomination que lui adresse la
+commission de nomination ou, le cas échéant, le recteur ou la rectrice, le
+Conseil des professeur-e-s propose ou refuse de proposer la nomination du
+candidat ou de la candidate appelé-e.
 2
 
 Si le Conseil des professeur-e-s refuse de proposer la nomination du candidat
 ou de la candidate appelé-e, il motive sa décision par écrit à l'attention du
 recteur ou de la rectrice.
+
+3
+
+Le Conseil des professeur-e-s ne peut valablement délibérer sur la proposition
+ou le refus de nomination que si deux tiers de ses membres sont présents.
 Compétences du Art. 46 1Le recteur ou la rectrice prend connaissance de la proposition du
 recteur ou de la
 Conseil des professeur-e-s et la transmet avec son préavis au Conseil d'Etat. Il
 rectrice par rapport
 à la proposition du joint le rapport de nomination ainsi que le dossier de candidature.
 Conseil des
+2
+En cas de refus du Conseil des professeur-e-s de proposer la nomination du
 professeur-e-s
 
-10
-
-416.101.0
-2
-
-En cas de refus du Conseil des professeur-e-s de proposer la nomination du
 candidat ou de la candidate appelé-e, il est mis fin à la procédure.
+
 Commission de
 surveillance
 
@@ -777,13 +836,14 @@ Suivant l'état d'avancement des procédures en cours et si cela ne va pas à
 l'encontre des intérêts de l'Université, le recteur ou la rectrice peut autoriser le
 déroulement de l'une ou l'autre des étapes telles que définies à l'article 4 selon
 l'ancienne procédure.
+
 Disposition
 transitoire
 concernant la
 modification du
 7 mai 2007
 
-Art. 48a7) 1La modification du règlement, du 7 mai 2007, entre en vigueur
+Art. 48a11) 1La modification du règlement, du 7 mai 2007, entre en vigueur
 immédiatement et s'applique également aux procédures en cours à ce
 moment-là.
 2
@@ -791,23 +851,34 @@ moment-là.
 Sur demande justifiée du doyen de la faculté concernée, le recteur peut
 accorder, le cas échéant, des dérogations.
 
+Le règlement de la commission des nominations, du 20 avril 197712),
+ainsi que le règlement sur la procédure de création et de repourvue de postes
+
 Abrogation du droit Art. 49
 en vigueur
 
 1
 
-Le règlement de la commission des nominations, du 20 avril 19778),
-ainsi que le règlement sur la procédure de création et de repourvue de postes
-de professeurs ordinaires, extraordinaires et assistants, du 19 mai 19989), sont
-abrogés par le présent règlement.
+10)
 
+Teneur selon A du 2 février 2009 (FO 2009 N° 6)
+Introduit par A du 7 mai 2007 (FO 2007 N° 36)
+12)
+Non publié
+11)
+
+11
+
+416.101.0
+de professeurs ordinaires, extraordinaires et assistants, du 19 mai 199813),
+sont abrogés par le présent règlement.
 Entrée en vigueur,
 ratification et
 publication
 
-1
-
 Art. 50
+
+1
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
@@ -821,14 +892,17 @@ Le présent règlement sera publié dans la Feuille officielle et inséré au Re
 de la législation neuchâteloise.
 
 Sanctionné par arrêté de la cheffe du Département de l'éducation, de la culture
-et des sport, du 15 août 2005.
+et des sports, du 15 août 2005.
 
-7)
-8)
-9)
+Disposition transitoire de la modification du 2 février 200914)
+Le présent arrêté ne s’applique pas aux procédures en cours, sous réserve
+des articles 25, alinéa 4, 36, alinéa 3, et 45, alinéa 3, qui s’appliquent
+immédiatement y compris aux procédures en cours.
 
-Introduit par A du 7 mai 2007 (FO 2007 N° 36)
+13)
+14)
+
+12
+
 Non publié
-Non publié
-
-11
+FO 2009 N°6
