@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090201-it-pdf-a.pdf"
+version: "2009-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° febbraio 2009)
+del 7 dicembre 1998 (Stato 3 febbraio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1103,7 +1103,7 @@ del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2
 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O del 14 nov. 2007
 (RU 2007 6225), dai n. I delle O del DFE del 22 set. 2008 (RU 2008 4491), del 19 set.
 2008 (RU 2008 4519), dal dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), e dal
-n. I dell'O dell'UFAG del 23 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 485).
+n. I dell’O dell’UFAG del 23 gen. 2009, in vigore dal 1° feb. 2009 (RU 2009 485).
 
 17
 
@@ -5552,9 +5552,10 @@ dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), il n. I dell’O del UFAG
 (RU 2007 2949), del 23 ago. 2007 (RU 2007 4131), dal n. I dell’O del DFE del 17 ott.
 2007 (RU 2007 4971), dal n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007 3417),
 dal n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), dal n. I dell’O del 14 mar. 2008
-(RU 2008 1797), dai n. I delle O del DFE dei 7 mag. 2008 (RU 2008 2059), 14 nov. 2008
-(RU 2008 5267), dal n. I dell’O del 12 nov. 2008 (RU 2008 5269) e dal dal n. IV cpv. 1
-dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009 (RU 2008 3559).
+(RU 2008 1797), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), dal n. I
+dell'O del DFE del 14 nov. 2008 (RU 2008 5267), dal n. I dell’O del 12 nov. 2008
+(RU 2008 5269) e dal n. I dell’O del DFE del 22 gen. 2009, in vigore dal 3 feb. 2009
+(RU 2009 483).
 
 47
 
@@ -6437,14 +6438,20 @@ RS 455.1
 
 Agricoltura
 
-7. Disciplinamento del mercato: patate, comprese patate da semina
-e prodotti a base di patate
-Numero del contin- Prodotto
-gente doganale
+7. Disciplinamento del mercato: patate, comprese patate
+da semina e prodotti a base di patate
+Numero del
+contingente
+doganale
 
-Voce/i di tariffa
+Prodotto
 
-Contingente doganale (tonnellate)
+Voce/i
+di tariffa
+
+Contingente
+doganale
+(tonnellate)
 
 [1]
 
@@ -6456,43 +6463,56 @@ Contingente doganale (tonnellate)
 
 14
 
-Patate, comprese patate da semina e
-prodotti a base di patate, di cui:
+Patate, comprese patate da semina e prodotti
+a base di patate, di cui:
 Patate, comprese patate da semina
-Patate da semina
-Patate da tavola /patate destinate alla
-valorizzazione
-Prodotti a base di patate
-Prodotti semilavorati
+0701.
 
 14.1
-
+14.1.1
 14.2
 
-Prodotti finiti
+Aumento temporaneo del contingente
+doganale per il 200976
+Prodotti a base di patate
+
+0701.
+0710.
+0712.
+1105.
+2001.
+2004.
+
+2005.
+
+1010
+9010
+9010
 
 18 250
-0701..1010
-9010
-4 000
-0710..1010
+
+1010
 9021
-0712..9021
-1105..1011
+9021
+1011
 2011
-2001..9031
-2004..1012
+9031
+1012
 1013
 1092
 1093
 9028
 9051
-2005..2021
+2021
 2022
 2092
 2093
 9921
 9951
+
+4 000
+
+9 000
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
@@ -6517,7 +6537,13 @@ Ortaggi o legumi
 
 0702.
 
+0703.
+
+76
+
 56
+
+valido dal 3 feb. 2009
 
 Contingente
 doganale
@@ -6530,6 +6556,11 @@ doganale
 0021
 0030
 0031
+0090
+0091
+1011
+1013
+1020
 
 166.076
 [2]
@@ -6552,8 +6583,6 @@ di tariffa
 
 [1]
 
-0703.
-
 0704.
 
 0705.
@@ -6563,11 +6592,6 @@ doganale
 (tonnellate)
 [1]
 
-0090
-0091
-1011
-1013
-1020
 1021
 1030
 1031
@@ -6618,6 +6642,11 @@ doganale
 1198
 1910
 1911
+1920
+1921
+1930
+1931
+1940
 
 57
 
@@ -6652,11 +6681,6 @@ doganale
 (tonnellate)
 [1]
 
-1920
-1921
-1930
-1931
-1940
 1941
 1950
 1951
@@ -6707,6 +6731,11 @@ doganale
 0041
 0050
 1010
+1011
+1020
+1021
+2010
+2021
 
 916.01
 
@@ -6733,11 +6762,6 @@ doganale
 (tonnellate)
 [1]
 
-1011
-1020
-1021
-2010
-2021
 2028
 2031
 2038
@@ -7197,7 +7221,7 @@ Caseina
 
 Agricoltura
 
-Allegato 4a76
+Allegato 4a77
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7256,7 +7280,7 @@ Voce di tariffa
 
 9110
 
-76
+77
 
 64
 
@@ -9126,7 +9150,7 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 
 Agricoltura
 
-Allegato 4b77
+Allegato 4b78
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9145,7 +9169,7 @@ del contingente
 1° luglio – 31 dicembre
 1° ottobre – 31 dicembre
 
-77
+78
 
 84
 
@@ -9155,7 +9179,7 @@ n. I dell’O dell’UFAG del 19 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009
 Importazione di prodotti agricoli
 
 916.01
-Allegato 578
+Allegato 579
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9189,7 +9213,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-78
+79
 
 Quantitativo
 massimo
@@ -9224,7 +9248,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 679
+Allegato 680
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9260,7 +9284,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-79
+80
 
 86
 
@@ -9286,7 +9310,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Importazione di prodotti agricoli
 
-Allegato 780
+Allegato 781
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9304,7 +9328,7 @@ f.
 g.
 h.
 
-80
+81
 
 Tassa per lotto di
 merci soggetto a
@@ -9341,7 +9365,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 881
+Allegato 882
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9366,7 +9390,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-81
+82
 
 88
 
