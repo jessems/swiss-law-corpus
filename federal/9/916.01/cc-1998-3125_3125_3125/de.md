@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090201-de-pdf-a.pdf"
+version: "2009-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Februar 2009)
+vom 7. Dezember 1998 (Stand am 3. Februar 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5752,29 +5752,27 @@ Tiere der Pferdegattung
 
 Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
 (SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
-vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
-6. Nov. 2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299),
-Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 14 der V vom 3. Juli 2001
-(AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der V
-vom 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789),
-Ziff. II der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom
-26. Nov. 2003 (AS 2003 5397), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die
-Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und weitere Erlasse im
-Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG
-über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V des BLW
-vom 27. Sept. 2005 (AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005
-(AS 2005 5539), Anhang Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge
-zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide (AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006
-(AS 2006 3311), Ziff. II der V vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11
-der V vom 28. Juni 2006 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006
-(AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V
-des BLW vom 14. Juni 2007 (AS 2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2
-der V vom 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007
-(AS 2007 4971), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V
-vom 14. März 2008 (AS 2008 1797), Ziff. I der V des EVD vom 7. Mai 2008
-(AS 2008 2059), Ziff. I der V vom 14. Nov. 2008 (AS 2008 5267), der V vom
-12. Nov. 2008 (AS 2008 5269) und Ziff. IV Abs. 1 der V vom 25. Juni 2008, in Kraft seit
-1. Jan. 2009 (AS 2008 3559).
+vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom 6. Nov.
+2000 (AS 2000 2926), Ziff. I Abs. 2 der V vom 10. Jan. 2001 (AS 2001 299), Ziff. I der V
+vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 14 der V vom 3. Juli 2001 (AS 2001
+2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), Ziff. I der V vom
+8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
+der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom 26. Nov. 2003 (AS
+2003 5397), Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im
+Anhang zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
+26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V des BLW vom 27. Sept. 2005 (AS 2005 4697),
+Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Anhang Ziff. 5 der V vom
+1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und weiterer Erlasse
+im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide (AS 2006 867),
+Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311), Ziff. II der V vom 9. Juni 2006
+(AS 2006 2507), Anhang 4 Ziff. II 11 der V vom 28. Juni 2006 (AS 2006 2995), Ziff. I
+Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
+(AS 2007 2327), Ziff. I der V des BLW vom 14. Juni 2007 (AS 2007 2949), 23. Aug.
+2007 (AS 2007 4131), Ziff. III 2 der V vom 27. Juni 2007 (AS 2007 3417), Ziff. I der V
+des EVD vom 17. Okt. 2007 (AS 2007 4971), Ziff. III Abs. 1 der V vom 14. Nov. 2007
+(AS 2007 6225), Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der V
+vom 12. Nov. 2008 (AS 2008 5269) und Ziff. I der V des EVD vom 22. Jan. 2009, in
+Kraft seit 3. Febr. 2009 (AS 2009 483).
 
 49
 
@@ -6620,7 +6618,7 @@ Schnittblumen
 72
 73
 
-Gültig ab 1. Dezember 2008
+Gültig ab 1. Dezember 2008.
 SR 455.1
 
 57
@@ -6654,14 +6652,10 @@ Kartoffeln, inklusive Saatkartoffeln
 
 14.1
 14.1.1
-14.1.2
-14.1.3
 14.2
 
 Vorübergehende Erhöhung des
-Zollkontingentes für 200874
-Vorübergehende Erhöhung des Zollkontingentes für 200875
-Vorübergehende Erhöhung des Zollkontingentes für 200876
+Zollkontingentes für 200974
 Kartoffelprodukte
 
 [1]
@@ -6671,14 +6665,6 @@ Kartoffelprodukte
 0701. 9010
 
 18 250
-
-0701. 9010
-
-8 000
-
-0701. 1010
-
-1 000
 
 0710. 1010
 9021
@@ -6704,16 +6690,12 @@ Kartoffelprodukte
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 74
-75
-76
 
 58
 
-gültig ab 5. Febr. 2008
-gültig ab 7. Mai 2008
-gültig ab 19. Nov. 2008
+Gültig ab 3. Februar 2009.
 
-6 000
+9 000
 
 916.01
 
@@ -7398,7 +7380,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 4a77
+Anhang 4a75
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7459,7 +7441,7 @@ Warenbezeichnung
 
 9110
 
-77
+75
 
 66
 
@@ -9352,7 +9334,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Landwirtschaft
 
-Anhang 4b78
+Anhang 4b76
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9370,7 +9352,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 1. Juli – 31. Dezember
 1. Oktober – 31. Dezember
 
-78
+76
 
 86
 
@@ -9381,7 +9363,7 @@ gemäss Ziff. I der V des BLW vom 19. Dez. 2008, in Kraft seit 1. Jan. 2009
 Agrareinfuhrverordnung
 
 916.01
-Anhang 579
+Anhang 577
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9419,7 +9401,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-79
+77
 
 Maximalmenge
 
@@ -9454,7 +9436,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 680
+Anhang 678
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9486,7 +9468,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-80
+78
 
 88
 
@@ -9512,7 +9494,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 781
+Anhang 779
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9529,7 +9511,7 @@ f.
 g.
 h.
 
-81
+79
 
 Gebühr pro
 veranlagte Warenpartie in Franken
@@ -9562,7 +9544,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 882
+Anhang 880
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9585,7 +9567,7 @@ Tarifnummer
 1517. 1092
 1517. 1097
 
-82
+80
 
 90
 
