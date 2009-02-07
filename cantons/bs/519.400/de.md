@@ -1,257 +1,197 @@
 ---
 jurisdiction: "BS"
 number: "519.400"
-title: "Verordnung über die vom Kontrollbüro zu erhebenden Gebühren"
+title: "Verordnung über die Gebühren auf dem Gebiet der Einwohnerkontrolle und des Ausländerrechts"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/15300/de"
+version: "2009-02-08"
+source: "https://www.lexfind.ch/tolv/15301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3609"
 format: "pdf"
 ---
 
-Kontrollbüro: Gebührenverordnung
+Einwohnerkontrolle: GebührenV
 
 519.400
 
-Verordnung über die vom Kontrollbüro1)
-zu erhebenden Gebühren
-Vom 15. Juni 1993
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Gesetz
-betreffend das Aufenthaltswesen vom 22. Oktober 19362) und das Gesetz über die Verwaltungsgebühren vom 9. März 19723) sowie die Eidgenössische Gebührenverordnung ANAG vom 20. Mai 19874), beschliesst:
-§ 1. Das Kontrollbüro5) des Sicherheitsdepartements6) erhebt für
-seine Dienstleistungen Gebühren gemäss den nachstehenden Ansätzen und Regelungen.
+Verordnung über die Gebühren auf dem Gebiet
+der Einwohnerkontrolle und des Ausländerrechts (GVo)
+Vom 3. Februar 2009
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen
+und Ausländer (Gebührenverordnung AuG, GebV-AuG) vom 24. Oktober 20071), die Verordnung über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG) vom 20. September 20022), das
+Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16. September 19983), das Gesetz über die Verwaltungsgebühren vom 9. März
+19724) sowie die Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 19725), beschliesst:
+Geltungsbereich
+§ 1. Die im Bereich Bevölkerungsdienste und Migration zuständigen
+Stellen erheben für erbrachte Dienstleistungen und erlassene Verfügungen Gebühren gemäss den nachstehenden Ansätzen und Regelungen.
+2
+Für das Verzeigungsverfahren gemäss der Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren bleibt die kantonale
+Gebührenverordnung für die Strafverfolgungsbehörden vorbehalten.
 Allgemeine Verwaltungsgebühren
-§ 2.7) Die Gebühr beträgt:
-1. Für Zeugnisse, Bescheinigungen und Auszüge aus dem
-Einwohnerregister, je nach Arbeitsaufwand . . . . . . . . . bis
-2. Für die Schriftenbesorgung . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Für nachträgliche Schriftensendungen an Personen, die
-den hiesigen Wohnsitz ohne sofortige Abmeldung aufgegeben haben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Für die Adressbekanntgabe und weitere Registerauskünfte, je nach Umfang . . . . . . . . . . . . . . . . . . . . . . . . . . . bis
-5. Für die Bekanntgabe von Einwohneradressen aus EDVSelektionen, pro Adresse . . . . . . . . . . . . . . . . . . . . . . . . . bis
-6. a) Für Vorladungen, die wegen Versäumnissen zu erlassen
-sind . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Bezüglich Verzugszins und Mahngebühren gelten die
-Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz
-7. Für das Erstellen von Photokopien, pro Kopie . . . . . . . . . .
-8. Die effektiven Kosten für Porti, Telephon, Telefax usw. . .
-
-Fr. 30.–
-Fr. 20.–
-Fr. 20.–
-Fr. 20.–
-Fr. 5.–
-Fr. 15.–
-
-Fr. 2.–
-je nach
-Auslagen
+§ 2. Die Gebühr beträgt:
+1. Für das Erstellen von Fotokopien, pro Kopie . . . . . .
+CHF 2
+2. Für Porti, Telefon, Fax usw. . . . . . . . . . . . . . . . . . . die effektiven
+Kosten
+3. Für den Aktenversand (exkl. Porto) . . . . . . . . . . . . .
+CHF 15
+4. a) Für schriftliche Vorladungen, die wegen Versäumnissen zu erlassen sind . . . . . . . . . . . . . . . . .
+CHF 40
+b) Betreffend Verzugszins, Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen gelten die entsprechenden Vorschriften der Verordnung zum Gesetz über die Verwaltungsgebühren.
 
 1)
 
-Titel und § 1: Umbenennung des Kontrollbüros anlässlich der Organisationsstrukturänderung (RRB vom 14. 1. 1997) in «Einwohnerdienste Basel-Stadt».
-Dieses G ist aufgehoben. Siehe jetzt das Aufenthaltsgesetz vom 16. 9. 1998
-(SG 122.200).
-3)
-SG 153.800.
+SR 142.209.
+SR 143.11.
+SG 122.200.
 4)
-SR 142.241.
+SG 153.800.
 5)
-§ 1: Siehe Fussnote 1.
-6)
-Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in
-«Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom 14. 9. 2004
-(wirksam seit 1. 1. 2005).
-7)
-§ 2: Ziff. 1, 4 und 7 in der Fassung des RRB vom 2. 5. 1995 (wirksam seit 14. 5.
-1995); Ziff. 6 lit. b in der Fassung des RRB vom 5. 12. 2006 (wirksam seit
-14. 12. 2006).
+SG 153.810.
 2)
+3)
 
 1
-1. 1. 2007 75
+1. 7. 2009 82
 
 519.400
 
-Polizei: Gebühren
+Gebühren
 
-Gebühren der Kantonalen Fremdenpolizei8)
-§ 3.
-1. Die in Art. 12 Abs. 1 der Eidgenössischen Gebührenverordnung
-ANAG für die nachstehend aufgeführten Verrichtungen und Bewilligungen angeführten Höchstgebühren gelten als kantonale Gebühren:
-a) Zusicherung einer Bewilligung.
-b) Die Behandlung von Gesuchen um Einreisebewilligung, wenn
-diese oder die Zusicherung dafür vom Bundesamt für Ausländerfragen9) zu erteilen ist.
-c) Saison-, Aufenthalts- und Grenzgängerbewilligung.
-d) Bewilligungen oder deren Verlängerungen, die weniger als ein
-Jahr gültig sind, je für das Vierteljahr oder Bruchteile davon.
-e) Änderung des Zwecks eines bewilligten Aufenthalts, namentlich
-für die Bewilligung des Stellen- oder Berufswechsels.
-f) Das Einverständnis nach Art. 8 Abs. 2 ANAG.
-g) Die Niederlassungsbewilligung.
-h) Die Verlängerung der Kontrollfrist des Ausländerausweises über
-die Niederlassungsbewilligung.
-i) Die Verlängerung der Frist, während der die Niederlassungsbewilligung bei der Auslandabwesenheit bestehen bleibt.
-k) Die Ausstellung eines Ausländerausweises.
-l) Das Einholen eines Strafregisterauszuges.
-m) Die Verlängerung der vorläufigen Aufnahme, wenn diese Verlängerung weniger als ein Jahr gültig ist, je für das Vierteljahr oder
-Bruchteile davon.
-n) Für die Ausstellung eines Rückreisevisums oder Änderung eines
-Visums.
-2. Die Kantonale Fremdenpolizei10) erhebt zudem die folgenden Gebühren:
-a) Für das kantonale Verfahren . . . . . . . . . . . . . . . . . . . bis Fr. 350.–
-b) Für die Ausweisung, deren Androhung, vorübergehende Einstellung oder Aufhebung . . . . . . . . . . . . . bis Fr. 50.–
-c) Für die Androhung der Wegweisung . . . . . . . . . . . . bis Fr. 50.–
-d) Für die Verwarnung . . . . . . . . . . . . . . . . . . . . . . . . . . bis Fr. 50.–
-e) Für das Visieren eines Einladungsschreibens . . . . . bis Fr. 25.–
-f) Für den Eintrag von An- und Abmeldungen . . . . . . . . Fr. 10.–
-g) Für Zivilstands- und Adressänderungen . . . . . . . . . . . Fr. 10.–
-h) Für die Verwaltung einer Kaution kann pro Jahr eine
-Gebühr von einem halben Prozent des einbezahlten
-Kautionsbetrages, höchstens aber . . . . . . . . . . . . . . . . . Fr. 20.–
-erhoben werden.
-Die Gebühr für die Schlussabrechnung darf nicht
-höher sein als die jährliche Verwaltungsgebühr.
-8)
-
-§ 3 Titel und Ziff. 2 sowie § 7 samt Titel: Umbenennung der Kantonalen Fremdenpolizei anlässlich der Organisationsstrukturänderung (RRB vom 14. 1.
-1997) in «Einwohnerdienste Basel-Stadt, Internationale Kundschaft».
-9)
-§ 3 Ziff. 1 lit. b: Jetzt Bundesamt für Zuwanderung, Integration und Auswanderung (IMES).
-10)
-§ 3 Ziff. 2: Siehe Fussnote 8.
+Gebühren auf dem Gebiet der Einwohnerkontrolle
+§ 3. Die Gebühr beträgt:
+1. Für Zeugnisse und Bescheinigungen, insbesondere
+für die Wohnsitzbescheinigung . . . . . . . . . . . . . . . . .
+CHF 20
+für die Wohnsitzbestätigung für das Generalabonnement der SBB, pro Familie . . . . . . . . . . . . . . . . . . .
+CHF 20
+für das Handlungsfähigkeitszeugnis . . . . . . . . . . . . .
+CHF 20
+für das Kostenerlasszeugnis . . . . . . . . . . . . . . . . . . . .
+CHF 20
+für die Lebensbescheinigung . . . . . . . . . . . . . . . . . . .
+CHF 20
+für die Abmeldebescheinigung . . . . . . . . . . . . . . . . .
+CHF 20
+2. Für die Schriftenbesorgung . . . . . . . . . . . . . . . . . . . .
+CHF 20
+3. Für Schriftennachsendungen an Personen, die den
+hiesigen Wohnsitz ohne sofortige Abmeldung aufgegeben haben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+4. Für Auszüge aus dem Einwohnerregister, pro Auszug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+5. Für Register- und Archivauskünfte, pro Anfrage . .
+CHF 30
+6. Für schriftliche Adressauskünfte, pro Adresse . . . . bis CHF 20
+7. Für einfache telefonische Adressauskünfte . . . . gemäss Tarif
+des Fernmeldedienstanbieters
+8. Für die Anmeldung in der Stadt Basel, pro Person .
+CHF 25
+9. Für die Neuanmeldung einer Person, sofern diese
+ihr fehlendes Verschulden an der amtlichen Streichung nicht nachweisen kann . . . . . . . . . . . . . . . . . . .
+CHF 40
+10. Für die Erteilung eines Niederlassungsausweises an
+eine Person, die bereits als Aufenthalter im Kanton
+wohnhaft ist . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 15
+11. Für die Erteilung eines Heimatausweises, pro Person
+bis zu 1 Jahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 25
+bis zu 2 Jahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 40
+bis zu 3 Jahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 55
+Verlängerung pro Jahr . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 25
+12. Für die Neuerstellung eines bestehenden Niederlassungs- oder Aufenthaltsausweises wegen Eintragsänderung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 15
+13. Für die Registrierung oder Änderung eines Geschäftseintrages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 25
 
 2
 
+Einwohnerkontrolle: GebührenV
+
 519.400
 
-Kontrollbüro: Gebührenverordnung
-
-3.11) Gebühren für den kleinen Grenzverkehr zwischen der Schweiz und
-Deutschland
-a) Für das Ausstellen der Grenzkarte auf die Dauer der
-Aufenthalts- oder Niederlassungsbewilligung . . . . . . .
-Fr. 50.–
-b) Für die Verlängerung der Grenzkarte auf die Dauer
-der Aufenthalts- oder Niederlassungsbewilligung . . . .
-Fr. 30.–
-Gebühren der Einwohnerkontrolle
-§ 4. Die Gebühr beträgt:
-1. Für die Erteilung eines Niederlassungsausweises (inkl.
-Ausfertigung und Formular) . . . . . . . . . . . . . . . . . . . . . . . .
-2. Für die Ausstellung eines Niederlassungsduplikates . . . . .
-3. Für die Erteilung eines Niederlassungsausweises an Personen, die bereits als Aufenthalter im Kanton wohnhaft sind
-4. Für die Erteilung eines Aufenthaltsausweises . . . . . . . . . .
-5. Für den Gemeindewechsel innerhalb des Kantons, pro
-Haushalt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-Fr. 15.–
-Fr. 15.–
-Fr. 10.–
-Fr. 10.–
-Fr. 10.–
-
-Gebühren des Passbüros
-§ 5.12) Die Gebühr beträgt:
-1. Für die Ausstellung eines Passes
-bis auf 5 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 3 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 1 Jahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 6 Monate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-(jeweils zuzüglich Kosten für das Passformular)
-2. Für die Verlängerung eines Passes
-bis auf 5 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 3 Jahre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 1 Jahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bis auf 6 Monate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-3. Für den Eintrag von Kindern in einen Pass, pro Kind und
-Pass . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-4. Für die Kraftloserklärung abhandengekommener Pässe .
-5. Für die Ausstellung einer Identitätskarte mit 10jähriger
-Gültigkeit für Erwachsene und Jugendliche ab 15. Altersjahr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-(Für jeden bezahlten Antrag, der aufgrund unrichtiger
-Angaben nicht zu einer Kartenausstellung führt, werden
-Fr. 17.– zurückerstattet.)
-Für die Ausstellung einer Identitätskarte mit 5jähriger
-Gültigkeit für Kinder bis zum vollendeten 15. Altersjahr .
-(Für jeden bezahlten Antrag, der aufgrund unrichtiger
-Angaben nicht zu einer Kartenausstellung führt, werden
-Fr. 14.– zurückerstattet.)
-
-11)
-12)
-
-Fr. 55.–
-Fr. 45.–
-Fr. 35.–
-Fr. 30.–
-Fr. 35.–
-Fr. 30.–
-Fr. 25.–
-Fr. 20.–
-Fr. 10.–
-Fr. 35.–
-Fr. 35.–
-
-Fr. 25.–
-
-§ 3: Ziff. 3 beigefügt durch RRB vom 2. 5. 1995 (wirksam seit 14. 5. 1995).
-§ 5 in der Fassung des RRB vom 2. 5. 1995 (wirksam seit 14. 5. 1995).
+Gebühren auf dem Gebiet des Ausländerrechts
+§ 4. Die in Art. 8 und 12 der GebV-AuG aufgeführten Höchstgebühren gelten als kantonale Gebühren.
+2
+Es werden zudem die folgenden Gebühren erhoben:
+a) Für ausländerrechtliche Verfügungen, insbesondere die Verweigerung einer Bewilligung, den
+Widerruf einer Bewilligung . . . . . . . . . . . . . . . . . bis CHF 500
+b) Für die Verwarnung . . . . . . . . . . . . . . . . . . . . . . . . bis CHF 200
+c) Für die Aufhebung einer Verfügung nach § 4
+Abs. 2 Bst. a, sofern die Verfügung aufgrund
+mangelhafter Mitwirkung der Verfügungsadressatin oder des Verfügungsadressaten im Verfahren ergangen ist . . . . . . . . . . . . . . . . . . . . . . . . . . . bis CHF 500
+d) Für die Bearbeitung einer Verpflichtungserklärung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 25
+e) Für die Ausstellung von Bescheinigungen, insbesondere
+die Anwesenheitsbescheinigung . . . . . . . . . . . . .
+CHF 20
+die Bescheinigung betreffend Wegfall der Grenzgängereigenschaft . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+f) Für die Bewilligung zur Absolvierung eines Praktikums . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+Gebühren für amtliche Ausweise für Schweizer Staatsangehörige
+§ 5. Für amtliche Ausweise für Schweizer Staatsangehörige und weitere Dienstleistungen werden die in der VAwG festgelegten Gebühren
+erhoben.
+2
+Es werden zudem die folgenden Gebühren erhoben:
+a) Bearbeitungsgebühr für den Verlust gültiger
+Ausweise . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+b) Verwaltung/Depot von Zweitpässen, Gebühr
+pro Kalenderjahr . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 20
+Spruchgebühr betreffend Rekurse gegen Verfügungen
+des Untersuchungs- und des Ausschaffungsgefängnisses Basel-Stadt
+§ 6. Für Entscheide betreffend Rekurse gegen Verfügungen des Untersuchungs- und des Ausschaffungsgefängnisses Basel-Stadt kann
+eine Spruchgebühr von CHF 20 bis CHF 100 erhoben werden.
+2
+Wenn die oder der Gebührenpflichtige die Verfügung böswillig oder
+offensichtlich leichtfertig anficht, kann ein Zuschlag bis CHF 100 erhoben werden.
 
 3
-1. 1. 2007 75
+1. 7. 2009 82
 
 519.400
 
-Polizei: Gebühren
+Gebühren
 
-6. Für die Ausstellung eines Notausweises, für Kinder und
-Erwachsene (Gültigkeit max. drei Monate) . . . . . . . . . . . .
+Gebührenbemessung
+§ 7. Für Verfügungen und Dienstleistungen ohne festen Gebührensatz werden die Gebühren nach Zeitaufwand bemessen.
+2
+Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis
+CHF 100 bis CHF 250.
+3
+Vorbehalten bleiben bei allen Verfügungen und Dienstleistungen die
+Zuschläge gemäss § 8.
+Gebührenzuschlag
+§ 8. Es können folgende Zuschläge erhoben werden:
+1. Für Dienstleistungen, die ausserhalb der Bürozeiten
+oder Büroräumlichkeiten zu erbringen sind . . . . . . . bis CHF 200
+2. Für Dienstleistungen, die auf Ersuchen hin dringlich
+verrichtet werden bis 50% der ordentlichen Gebühr
+3. Für Dienstleistungen, die besondere Abklärungen
+benötigen, je Stunde und erforderlicher Sachkenntnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CHF 100
+bis CHF 250
+4. Für Übersetzungen können die anfallenden Übersetzungshonorare berechnet werden.
+5. Kosten, die in einem ausländerrechtlichen Verfahren bei anderen Behörden, namentlich einer
+Schweizer Vertretungen im Ausland, entstehen und
+der verfügenden Behörde berechnet werden, können dem Verfügungsadressaten auferlegt werden.
+Kostenvorschuss, unentgeltliche Rechtspflege, Gebührenerlass
+§ 9. Der oder die Gebührenpflichtige kann gemäss den Bestimmungen des Gesetzes über die Verwaltungsgebühren sowie der Verordnung
+zum Gesetz über die Verwaltungsgebühren zur Leistung eines Kostenvorschusses angehalten werden.
+2
+Die unentgeltliche Rechtspflege und der Gebührenerlass werden gemäss den Bestimmungen des Gesetzes über die Verwaltungsgebühren
+und der Verordnung zum Gesetz über die Verwaltungsgebühren gewährt.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.6) Auf
+den gleichen Zeitpunkt wird die Verordnung über die vom Kontrollbüro zu erhebenden Gebühren vom 15. Juni 1993 aufgehoben.
 
-Fr. 25.–
-
-7. Für die Kraftloserklärung abhandengekommener Identitätskarten
-für Erwachsene und Jugendliche ab 15. Altersjahr . . . . . .
-für Kinder bis zum vollendeten 15. Altersjahr . . . . . . . . . .
-8. Für die Vermittlung und Aushändigung von gefundenen
-Reisedokumenten.
-
-Fr. 10.–
-Fr. 5.–
-
-Fundgebühr für Reisepass . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fundgebühr für Identitätskarte Erwachsene . . . . . . . . . . .
-Fundgebühr für Identitätskarte Kinder . . . . . . . . . . . . . . .
-
-Fr. 20.–
-Fr. 10.–
-Fr. 5.–
-
-Zuschläge zu den ordentlichen Gebühren
-§ 6. Es können folgende Zuschläge erhoben werden:
-1. Für Dienstleistungen, die ausserhalb der ordentlichen Bürozeit zu erbringen sind . . . . . . . . . . . . . . . . . . . . . . . . . . . bis
-
-Fr. 100.–
-
-2. Für Dienstleistungen, die auf Ersuchen hin dringlich verrichtet werden, bis 50% der ordentlichen Gebühr.
-3. Für Dienstleistungen, die besondere Abklärungen benötigen, je Stunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-Fr. 100.–
-
-4. Für Übersetzungen können die anfallenden Übersetzungshonorare verrechnet werden.
-
-Allgemeine Bestimmungen für die Gebühren
-der Kantonalen Fremdenpolizei13)
-§ 7. Für die Gebühren, die der Kantonalen Fremdenpolizei14) zu entrichten sind, gelten die allgemeinen Regeln der eidgenössischen Gebührenverordnung ANAG Art. 1–11 sinngemäss.
-§ 8. Die Verordnung über die vom Kontrollbüro zu erhebenden Gebühren vom 13. Oktober 1987 wird aufgehoben.
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.15)
-
-13)
-
-§ 7 Titel: Siehe Fussnote 8.
-§ 7: Siehe Fussnote 8.
-15)
-Wirksam seit 20. 6. 1993.
-14)
+6)
 
 4
+
+Wirksam seit 8. 2. 2009.
