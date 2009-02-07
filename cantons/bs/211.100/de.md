@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/16382/de"
+version: "2009-02-08"
+source: "https://www.lexfind.ch/tolv/16384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -62,7 +62,8 @@ X. Kantonale Zivilstandsverordnung (ZGB 49, 103) . . . . . . . . . . . . . . . .
 15
 
 Zweiter Titel: Die juristischen Personen
-I. Auflösung von Vereinen durch Richterspruch (ZGB 78) . . . . . . . . . .
+I. Anordnung erforderlicher Massnahmen und Auflösung von
+Vereinen durch Richterspruch (ZGB 69c) . . . . . . . . . . . . . . . . . . . . . .
 II. Aufsicht über die Stiftungen (ZGB 84) . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Die Aufsichtsbehörde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Die Ausübung der Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -74,10 +75,10 @@ IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . .
 15
 16
 16
-16
+17
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -248,7 +249,7 @@ Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 33
 
 3
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -435,7 +436,7 @@ II. Verschollenerklärung von Amts wegen, antragsberechtigte Behörde
 49
 
 5
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -602,7 +603,7 @@ VIII. Quellen und Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 63
 
 7
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -729,7 +730,7 @@ b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . .
 76
 
 9
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -761,41 +762,41 @@ IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57) . . . . . . . . . . . . . .
 X. Verkündungs- und Trauungserlaubnis an Ausländer
 (ZGBSchlT 59 Ziff. 7e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-78
-78
-78
-78
-78
+79
+79
+79
 79
 79
 80
 80
-80
-80
-80
-80
+81
+81
+81
+81
 81
 81
 82
 82
-82
-82
-82
+83
+83
+83
+83
+83
 
 II. Aufhebung und Änderung kantonalen Rechts
 1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse . . . . . . . .
 2. Teilweise Aufhebung und Änderung kantonaler Erlasse . . . . . . . .
 
-83
-83
+84
+84
 
 III. Neue kantonale Gesetze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-83
+84
 
 IV. Inkrafttreten dieses Gesetzes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-83
+84
 
 10
 
@@ -838,7 +839,7 @@ Jetzt: § 19 des Gerichtsorganisationsgesetzes.
 2)
 
 11
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -937,7 +938,7 @@ Abschn. V–XI (§§ 9–15) aufgehoben und durch neugefasste Abschn. V–X
 durch den erstgenannten GRB vom 8. 12. 1999.
 
 13
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -998,14 +999,18 @@ Bürgergemeinden.
 
 Zweiter Titel: Die juristischen Personen
 
-i. auflösung von vereinen durch richterspruch
-ZGB 78
+i. anordnung erforderlicher massnahmen und auflösung von
+vereinen durch richterspruch
+ZGB 69c
 
-§ 16. Für die Auflösung eines Vereins wegen Widerrechtlichkeit oder
-Unsittlichkeit ist das Zivilgericht in erster Instanz zuständig. Die zur
-Anhebung der Auflösungsklage zuständige Behörde ist die Staatsanwaltschaft.
+§ 16.15) Über die Anordnung der erforderlichen Massnahmen bei
+Fehlen eines der gesetzlich zwingend vorgeschriebenen Organe eines
+Vereins entscheidet ohne Rücksicht auf den Streitwert das Dreiergericht.
+§ 16a.16) Für die Auflösung eines Vereins wegen Widerrechtlichkeit
+oder Unsittlichkeit ist das Zivilgericht in erster Instanz zuständig. Die
+zur Anhebung der Auflösungsklage zuständige Behörde ist die Staatsanwaltschaft.
 
-ii. aufsicht über die stiftungen15)
+ii. aufsicht über die stiftungen17)
 ZGB 84
 
 1. Die Aufsichtsbehörde
@@ -1028,28 +1033,34 @@ Regierungsrat
 Die unmittelbare Aufsicht über die dem Regierungsrat unterstellten
 Stiftungen führt das zuständige Departement; wird eine Änderung der
 Organisation oder des Zwecks einer solchen Stiftung beantragt (ZGB
-85, 86; EG § 19), so gilt es selber als Aufsichtsbehörde.16)
-3
-Die unmittelbare Aufsicht über die der Bürgergemeinde Basel angehörigen Stiftungen führt der engere Bürgerrat.
-4
-Ist die Frage streitig, welcher Behörde die Aufsicht über eine Stiftung
-zukommt, so entscheidet der Regierungsrat endgültig.
-
+85, 86; EG § 19), so gilt es selber als Aufsichtsbehörde.18)
 14)
 
 § 15 samt Titel: Siehe Fussnote 10.
+§ 16 samt Titel eingefügt durch GRB vom 17. 12. 2008 (wirksam seit 8. 2. 2009,
+Ratschlag Nr. 08.1633.01); dadurch wurde der bisherige § 16 zu § 16a.
+16)
+§ 16a: Siehe Fussnote 15.
+17)
 Betr. Aufsicht über Personalvorsorgestiftungen: Siehe V über die berufliche
 Vorsorge vom 22. 2. 2005 (SG 833.100).
-16)
+18)
 § 17 Abs. 2 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 15)
 
 15
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
+
+3
+
+Die unmittelbare Aufsicht über die der Bürgergemeinde Basel angehörigen Stiftungen führt der engere Bürgerrat.
+4
+Ist die Frage streitig, welcher Behörde die Aufsicht über eine Stiftung
+zukommt, so entscheidet der Regierungsrat endgültig.
 
 2. Die Ausübung der Aufsicht
 § 18. Der Stiftungserrichtungsakt ist der Aufsichtsbehörde in beglaubigter Abschrift mitzuteilen und zwar, wenn die Errichtung unter Lebenden erfolgte, durch die Urkundsperson, wenn die Errichtung in
@@ -1063,7 +1074,7 @@ Die Organe der Stiftung haben der Aufsichtsbehörde jährlich Bericht und Rechnu
 Die Aufsichtsbehörde ist berechtigt, Einsicht in die Bücher, Belege
 und Korrespondenzen der Stiftungsverwaltungen zu nehmen und alle
 zweckdienlichen Aufschlüsse von ihnen zu verlangen.
-§ 18a.17) Die erforderlichen Vorschriften über die Durchführung der
+§ 18a.19) Die erforderlichen Vorschriften über die Durchführung der
 Stiftungskontrolle und über die für die Aufsichtstätigkeit zu erhebenden Gebühren erlässt der Regierungsrat auf dem Verordnungswege.
 
 iii. umwandlung der stiftung
@@ -1071,7 +1082,7 @@ ZGB 85, 86
 
 § 19. Für die Änderung der Organisation oder des Zwecks einer Stiftung ist der Regierungsrat zuständig.
 2
-Der Regierungsrat holt Bericht und Antrag des zuständigen Departements ein.18)
+Der Regierungsrat holt Bericht und Antrag des zuständigen Departements ein.20)
 3
 Ein ablehnender Entscheid des Regierungsrats ist endgültig. Gegen
 einen abändernden Entscheid kann das oberste Stiftungsorgan binnen
@@ -1083,13 +1094,8 @@ Verwaltungsgericht den Entscheid des Regierungsrats auf. Die Angemessenheit der 
 4
 Die Umwandlung der Stiftung ist dem Handelsregister anzuzeigen.
 
-iv. richterliche aufhebung der stiftung
-ZGB 88, 89
-
-§ 20. Für die Aufhebung einer Stiftung wegen eingetretener Widerrechtlichkeit oder Unsittlichkeit des Zwecks ist das Zivilgericht in erster Instanz zuständig.
-
-17)
-18)
+19)
+20)
 
 16
 
@@ -1099,6 +1105,11 @@ ZGB 88, 89
 Einführungsgesetz zum ZGB
 
 211.100
+
+iv. richterliche aufhebung der stiftung
+ZGB 88, 89
+
+§ 20. Für die Aufhebung einer Stiftung wegen eingetretener Widerrechtlichkeit oder Unsittlichkeit des Zwecks ist das Zivilgericht in erster Instanz zuständig.
 
 II. Teil: Das Familienrecht
 Erste Abteilung: Das Eherecht und das Recht der eingetragenen
@@ -1128,7 +1139,6 @@ vom ehefähigkeitszeugnis für ausländer
 ZGB SchlT 59 (NAG 7e)
 
 § 24.5)
-
 1)
 
 Titel «Erste Abteilung» und «Dritter Titel» in der Fassung des GRB vom
@@ -1144,7 +1154,7 @@ Titel «Erste Abteilung» und «Dritter Titel» in der Fassung des GRB vom
 2)
 
 17
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1259,7 +1269,7 @@ Abs. 4 beigefügt durch den erstgenannten GRB vom 18. 10. 2006.
 § 28: Untertitel III. und 1. Titel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 beigefügt durch denselben GRB.
 
 19
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1369,7 +1379,7 @@ Untertitel V. mit §§ 29a und 29b jeweils samt Titel beigefügt durch GRB vom
 16)
 
 21
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1467,7 +1477,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 § 32: Siehe Fussnote 19.
 
 23
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1566,7 +1576,7 @@ zuständigen Departements verwahrt.
 28)
 
 25
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1654,7 +1664,7 @@ Achter Titel sowie §§ 45, 46, 48–59 in der Fassung des G vom 15. 9. 1977.
 33)
 
 27
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1750,7 +1760,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 (wirksam seit 1. 1. 2000); Abs. 4 beigefügt durch denselben GRB.
 
 29
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1843,7 +1853,7 @@ Siehe auch Fussnote 34.
 42)
 
 31
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1924,7 +1934,7 @@ und den behördlichen Jugendschutz.
 §§ 60–68 aufgehoben durch G vom 15. 9. 1977.
 
 33
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -1998,7 +2008,7 @@ vermögenslos sind oder nur unzureichendes Vermögen besitzen, sowie
 53)
 
 35
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2090,7 +2100,7 @@ der Verzögerung mitzuteilen.57)
 § 89 Abs.2 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 37
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2173,7 +2183,7 @@ von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
 Nr. 08.1209.01).
 
 39
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2249,7 +2259,7 @@ GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 § 98 Abs. 1: Siehe Fussnote 60.
 
 41
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2335,7 +2345,7 @@ und sonstigen Belege verlangen.
 (wirksam seit 23. 11. 1983).
 
 43
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2419,7 +2429,7 @@ Wertsachen bestimmt sich nach § 96 des Einführungsgesetzes.
 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 45
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2512,7 +2522,7 @@ Vormundschaftsbehörde aus.
 22. 4. 1976.
 
 47
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2612,7 +2622,7 @@ ZGB 550
 § 132 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 49
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2703,7 +2713,7 @@ vorbehalten.
 Ratschlag Nr. 05.1156.01).
 
 51
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2789,7 +2799,7 @@ Für Beschwerden gegen Massnahmen des vom Erbschaftsamt ernannten Liquidators is
 § 146 in der Fassung des G vom 11. 2. 1954.
 
 53
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2882,7 +2892,7 @@ deren Anrufung er eine angemessene Frist ansetzt.
 § 153 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 55
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -2968,7 +2978,7 @@ Bau- und Unterhaltungskosten gemeinsam zu bestreiten. Der Eigentümer des untern
 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 
 57
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3068,7 +3078,7 @@ vom 3. 7. 1923 (Entscheidungen des Appellationsgerichts Bd. 4 S. 112).
 12)
 
 59
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3152,7 +3162,7 @@ des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG
 17)
 
 61
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3256,7 +3266,7 @@ zu Wasserversorgungen oder andern Unternehmungen des allgemeinen Wohls sind die 
 23)
 
 63
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3346,7 +3356,7 @@ G vom 17. 11. 1999.
 27)
 
 65
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3427,7 +3437,7 @@ ZGB 828–830
 § 192 Abs. 2: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 67
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3532,7 +3542,7 @@ Die Kosten trägt der Schuldner.
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 69
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3614,7 +3624,7 @@ ZGB 961, 966
 § 206: Siehe Fussnote 41.
 
 71
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3707,7 +3717,7 @@ Untertitel IV. und § 214 samt Titel in der Fassung des GRB vom 8. 2. 1995
 § 214 samt Titel: Siehe Fussnote 1.
 
 73
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
@@ -3791,68 +3801,71 @@ Kommanditgesellschaft auf Verlangen eines Kommanditärs (OR
 Art. 600);
 3. Bestimmung eines Vertreters der Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder
 Genossenschaft bei Anfechtung eines Versammlungsbeschlusses
-durch die Verwaltung (OR Art. 706a Abs. 2, Art. 891 Abs. 1).
-2
-Diese Entscheidungen sind endgültig.
+durch die Verwaltung (OR Art. 706a Abs. 2, 808c, 891 Abs. 1);
 
 6)
 
 § 216a aufgehoben durch GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
 Untertitel VIII. in der Fassung des G vom 8. 7. 1937.
+8)
 § 217 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit
 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 9)
 §§ 217a–217c eingefügt durch G vom 8. 7. 1937.
 10)
-§ 217b: Siehe Fussnote 9. Abs. 1 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000).
+§ 217b: Siehe Fussnote 9. Abs. 1 Einleitungssatz sowie Ziff. 1 und 2 in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 1 Ziff. 3 in der
+Fassung des GRB vom 17. 12. 2008 (wirksam seit 8. 2. 2009, Ratschlag
+Nr. 08.1633.01); Ziff. 4 eingefügt durch den vorgenannten GRB vom 17. 12.
+2008.
 7)
-8)
 
 75
-1. 1. 2009 81
+1. 7. 2009 82
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
+4. Entscheid über die Löschung einer Gesellschaft aus dem Handelsregister von Amtes wegen bei Geltendmachung eines Interesses
+an der Aufrechterhaltung der Eintragung im Handelsregister (OR
+Art. 938a Abs. 2) sowie über die Wiedereintragung einer gelöschten Rechtseinheit (HRegV Art. 164).
+2
+Diese Entscheidungen sind endgültig.
 b) Zuständigkeit des Dreiergerichts
 § 217c.11) Für folgende Entscheidungen ist das Dreiergericht in Zivilsachen ohne Rücksicht auf den Streitbetrag und die Art des Streitverhältnisses zuständig:
 1. Vorläufige Entziehung der Vertretungsbefugnis eines Gesellschafters bei Vorliegen von wichtigen Gründen (OR Art. 565 Abs. 2,
-603, 767 und 814).12) Vorsorgliche Massnahmen im Sinne von § 259
-der Zivilprozessordnung können schon vor der Klageerhebung anbegehrt werden;
+603, 767 Abs. 1 und 815 Abs. 2). Vorsorgliche Massnahmen im
+Sinne von § 259 der Zivilprozessordnung können schon vor der
+Klageerhebung anbegehrt werden;12)
 2. Abberufung und Ersetzung von Liquidatoren der Kollektiv- und
 Kommanditgesellschaft (OR Art. 583 Abs. 2, 619);
 3. Widerspruch eines Gesellschafters gegen die in Art. 585 Abs. 3 des
 Obligationenrechts bezeichneten Massnahmen, die bei der Liquidation einer Kollektiv- und Kommanditgesellschaft getroffen werden. Hinsichtlich vorsorglicher Massnahmen gilt Ziff. 1;
 4. Einberufung einer Generalversammlung der Aktiengesellschaft
-auf Begehren von Aktionären, die einen bestimmten Teil des Kapitals vertreten (OR Art. 699); dieselbe Entscheidung hinsichtlich
-der Kommanditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung (OR Art. 809) und der Genossenschaft (OR
-Art. 881 Abs. 3);
-4a. Abberufung eines Revisors bei der Aktiengesellschaft auf Klage
-eines Aktionärs oder Gläubigers (OR Art. 727e Abs. 3). Abberufung der Verwaltung und Kontrollstelle der Genossenschaft (OR
-Art. 890 Abs. 2). Vorsorgliche Massnahmen im Sinne von §259 der
-Zivilprozessordnung können schon vor der Klageerhebung anbegehrt werden;13)
-4b. Bestellung der Revisionsstelle auf Antrag des Handelsregisterführers und deren Abberufung (OR Art. 727f Abs. 2–4);14)
-5. Abberufung von Liquidatoren auf Begehren eines Aktionärs; Ernennung eines Liquidators, der in der Schweiz wohnt, auf Begehren eines Aktionärs oder Gläubigers (OR Art. 740 Abs. 3, Art.
-741); dieselben Entscheidungen hinsichtlich einer Kommanditaktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder
-einer Genossenschaft;15)
-6. Vorzeitige Verteilung des Vermögens einer liquidierten Aktiengegesellschaft (OR Art. 745), Kommanditgesellschaft, Gesellschaft
-mit beschränkter Haftung oder Genossenschaft;
+auf Begehren von Aktionären, die einen bestimmten Teil des Kapitals vertreten (OR Art. 699 Abs. 4); dieselbe Entscheidung hinsichtlich der Kommanditaktiengesellschaft, der Gesellschaft mit
+beschränkter Haftung (OR Art. 805 Abs. 5 Ziff. 2) und der Genossenschaft (OR Art. 881 Abs. 3);13)
+4a. Abberufung der Verwaltung und Revisionsstelle der Genossenschaft (OR 890 Abs. 2). Vorsorgliche Massnahmen im Sinne von
+§ 259 der Zivilprozessordnung können schon vor der Klageanhebung anbegehrt werden);13)
+4b. 14)
+5. Abberufung von Liquidatoren auf Begehren eines Aktionärs (OR
+Art. 741 Abs. 2); dieselbe Entscheidung hinsichtlich einer Kommanditaktiengesellschaft (OR Art. 770 Abs. 2), einer Gesellschaft
+mit beschränkter Haftung (OR Art. 826 Abs. 2) oder einer Genossenschaft (OR Art. 913 Abs. 1);15)
 
 11)
 
 § 217c: Siehe Fussnote 9.
-§ 217c Ziff. 1: OR-Zitat in der Fassung des G vom 11. 2. 1954.
-§ 217c Abs. 1 Ziff. 4a eingefügt durch G vom 11. 2. 1954 und geändert durch
-GRB vom 17. 9. 1992 (wirksam seit 1. 11. 1992).
-14)
-§ 217c Abs. 1 Ziff. 4b eingefügt durch GRB vom 17. 9. 1992 (wirksam seit 1. 11.
-1992).
-15)
-§ 217c Abs. 1 Ziff. 5 in der Fassung des GRB vom 17. 9. 1992 (wirksam seit
-1. 11. 1992).
-12)
+§ 217c Abs. 1 Ziff. 1 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
 13)
+§ 217c Abs. 1 Ziff. 4 und 4a in der Fassung des GRB vom 17. 12. 2008 (wirksam
+seit 8. 2. 2009, Ratschlag Nr. 08.1633.01).
+14)
+§ 217c Abs. 1 Ziff. 4b aufgehoben durch GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+15)
+§ 217c Abs. 1 Ziff. 5 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+12)
 
 76
 
@@ -3860,53 +3873,77 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-7. Auflösung einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft wegen ungenügender Mitgliederzahl oder wegen Fehlens der notwendigen Organe
-sowie mangels Anpassung der Statuten an das neue Aktienrecht
-(OR Art. 625 Abs. 2, Art. 775 Abs. 2, Art. 831 Abs. 2, Schlussbestimmungen des Bundesgesetzes über die Revision des Aktienrechts Art. 2 Abs. 2);16)
+6. 16)
+7. Anordnung der erforderlichen Massnahmen bei Mängeln in der
+gesetzlich zwingend vorgeschriebenen Organisation der Gesellschaft (OR Art. 731b, 819, 908);17)
+7a. Auflösung der Gesellschaft bei Nichtvorliegen von gesetzlichen oder statutarischen Voraussetzung bei der Gründung (OR
+Art. 643 Abs. 3, 779 Abs. 3);18)
 8. Ermächtigung zur Einberufung der Gläubigerversammlung bei
 Anleihensobligationen;
-9. Anordnung der Auskunftserteilung und der Offenlegung der Geschäftsbücher für die Aktionäre (OR Art. 697 Abs. 4) sowie Anordnung der Offenlegung der Jahresrechnung für die Gläubiger
-(OR Art. 697h Abs. 2);17)
+9. Anordnung der Auskunftserteilung und der Offenlegung der Geschäftsbücher für die Aktionäre (OR 697 Abs. 4) sowie Anordnung der Offenlegung der Jahresrechnung für die Gläubiger (OR
+Art. 697h Abs. 2); Anordnung der Auskunftserteilung und der
+Einsicht in die Bücher und Akten der Gesellschaft mit beschränkter Haftung für die Gesellschafter (OR Art. 802 Abs. 4); Anordnung der Auskunftserteilung mittels beglaubigter Abschrift über
+die für die Ausübung des Kontrollrechts der Genossenschafter erheblichen Tatsachen (OR Art. 857 Abs. 3);19)
 10. Bewertung nicht börsenkotierter Namenaktien zur Übernahme
-durch die Gesellschaft (OR Art. 685b Abs. 5);18)
+durch die Gesellschaft (OR Art. 685b Abs. 5);20)
+10a. Bestimmung des wirklichen Wertes der Stammanteile einer Gesellschaft mit beschränkter Haftung (OR Art. 789);21)
 11. Bestellung des Sonderprüfers auf Antrag der Gesellschaft oder
 eines Aktionärs (OR Art. 697a Abs. 2, Art. 697b Abs. 1, Art. 697c);
 Entscheid über die Auskunftspflicht gegenüber dem Sonderprüfer
 (OR Art. 697d Abs. 2) sowie über die Geheimhaltung von Prüfungsergebnissen gegenüber den Gesuchstellern (OR Art. 697e)
-sowie über die Kostenverteilung (OR Art. 697g Abs. 1).19)
+sowie über die Kostenverteilung (OR Art. 697g Abs. 1).22)
 2
 Diese Entscheidungen sind endgültig.
-§ 217d.20) Für folgende Entscheidungen ist das Dreiergericht bei
-einem Streitbetrag über Fr. 3000.–20), Zinsen und Kosten nicht gerechnet, zuständig:
+
+16)
+
+§ 217c Abs. 1 Ziff 6. aufgehoben durch GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+§ 217c Abs. 1 Ziff. 7 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+18)
+§ 217c Abs. 1 Ziff. 7a eingefügt durch GRB vom 17. 12. 2008 (wirksam seit 8. 2.
+2009, Ratschlag Nr. 08.1633.01).
+19)
+§ 217c Abs. 1 Ziff. 9 in der Fassung des GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+20)
+§ 217c Abs. 1 Ziff. 10 und 11 beigefügt durch GRB vom 17. 9. 1992 (wirksam
+seit 1. 11. 1992).
+21)
+§ 217c Abs. 1 Ziff. 10a eingefügt durch GRB vom 17. 12. 2008 (wirksam seit
+8. 2. 2009, Ratschlag Nr. 08.1633.01).
+22)
+§ 217c Abs. 1 Ziff. 11: Siehe Fussnote 20.
+17)
+
+77
+1. 7. 2009 82
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
+§ 217d.23) Für folgende Entscheidungen ist das Dreiergericht bei
+einem Streitbetrag über Fr. 3000.–23), Zinsen und Kosten nicht gerechnet, zuständig:
 1. Belangung eines Solidarbürgen vor der Verwertung der
 Faustpfand- und Forderungspfandrechte (OR Art. 496 Abs. 2), sofern hierüber auf Klage des Bürgen (Aberkennungsklage) zu entscheiden ist und der Kläger die Bürgschaftsverpflichtung selbst
 nicht bestreitet;
 2. Einstellung der Betreibung gegen den Bürgen (OR Art. 501
 Abs. 2).
 
-16)
+23)
 
-§ 217c Abs. 1 Ziff. 7 und 9 in der Fassung des GRB vom 17. 9. 1992 (wirksam
-seit 1. 11. 1992).
-17)
-§ 217c Abs. 1 Ziff. 9: Siehe Fussnote 16.
-18)
-§ 217c Abs. 1 Ziff. 10 und 11 beigefügt durch GRB vom 17. 9. 1992 (wirksam
-seit 1. 11. 1992).
-19)
-§ 217c Abs. 1 Ziff. 11: Siehe Fussnote 18.
-20)
+78
+
 § 217d eingefügt durch G vom 8. 10. 1942. Streitbetrag im Eingangssatz von
 Fr. 2000.– auf Fr. 3000.– erhöht durch GRB vom 12. 1. 1984 (wirksam seit 1. 7.
 1984); Ziff. II des GRB enthält folgende Übergangsbestimmung: Die bei Wirksamkeit dieser Änderung bereits eingereichten Klagen sind nach bisherigem
 Recht zu beurteilen.
 
-77
-1. 1. 2009 81
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 Schlusstitel des ZGB
 I. Anwendungs- und Einführungsbestimmungen des ZGB
@@ -3946,11 +3983,12 @@ Gewalt zu ersetzen.
 Überschrift zu § 223 eingefügt durch G vom 8. 2. 1973.
 2)
 
-78
-
-Einführungsgesetz zum ZGB
+79
+1. 7. 2009 82
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 2. Altrechtliche Kindesannahmen
 ZGBSchlT 12a
@@ -4000,12 +4038,11 @@ ZGB 269
 § 223b samt Überschrift in der Fassung des G vom 15. 9. 1977.
 6)
 
-79
-1. 1. 2009 81
+80
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 4. Adoption mündiger oder entmündigter Personen
 ZGBSchlT 12c
@@ -4045,16 +4082,16 @@ ZGBSchlT 33
 
 § 227. Die unter der Herrschaft des baselstädtischen Rechts errichteten grundversicherten Obligationen unterliegen vom 1. Januar 1912 an
 den Grundsätzen des neuen Rechts über die Grundpfandverschreibung.
-
 9)
 
 § 223c samt Titel eingefügt durch G vom 8. 2. 1973.
 
-80
-
-Einführungsgesetz zum ZGB
+81
+1. 7. 2009 82
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 vi. einführung des grundbuchs
 ZGBSchlT 38, 46
@@ -4076,12 +4113,11 @@ einstweilen in bisheriger Weise bestehen. Allfällige durch das neue
 Recht erforderte Änderungen werden im Verordnungswege festgesetzt. Für neue Überbauten gemäss ZGB 674 werden die kantonalen
 Bau-, Feuer- und Sanitätspolizeivorschriften vorbehalten.
 
-81
-1. 1. 2009 81
+82
+
+Einführungsgesetz zum ZGB
 
 211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
 
 viii. öffentliche beurkundung und beglaubigung
 ZGBSchlT 55
@@ -4130,11 +4166,12 @@ ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
 § 242 aufgehoben durch G vom 9. 5. 1957.
 11)
 
-82
-
-Einführungsgesetz zum ZGB
+83
+1. 7. 2009 82
 
 211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
 
 II. Aufhebung und Änderung kantonalen Rechts
 1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse
@@ -4171,5 +4208,4 @@ Zwei nachfolgende Absätze werden, weil bedeutungslos, hier nicht abgedruckt.
 Vom BR genehmigt am 26. 5. 1911.
 16)
 
-83
-1. 1. 2009 81
+84
