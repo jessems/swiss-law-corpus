@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/178537/fr"
+version: "2009-02-10"
+source: "https://www.lexfind.ch/tolv/178539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31715"
 format: "pdf"
 ---
@@ -65,8 +65,8 @@ se conforment aux principes définis dans le présent chapitre.
 3 Sauf exception contenue dans une loi spéciale, la présente loi ne donne aucun droit à une aide financière cantonale.
 Art. 6 Légalité
 1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales.
-2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas quatre ans, peuvent être
-accordées par le Conseil d'Etat par voie d'arrêté.
+2 Toutefois, les aides financières uniques, égales ou inférieures à 200 000 F ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans, peuvent être accordées
+par le Conseil d'Etat par voie d'arrêté.
 Art. 7 Opportunité
 1 Une indemnité ou une aide financière est opportune lorsque :
 a) la tâche pour laquelle elle est prévue répond à l’intérêt public;
@@ -210,27 +210,25 @@ La prescription est interrompue par toute sommation de paiement formulée par é
 Chapitre VIII Dispositions pénales et dénonciation
 Art. 30 Dispositions pénales : amendes
 1 Celui qui, intentionnellement ou par négligence grave, donne sur des faits importants des indications inexactes ou incomplètes, ou tait de tels faits, en vue d’obtenir une indemnité ou
-une aide financière, est puni d’une amende pouvant aller jusqu’à 50 000 francs.
-2 Si l’auteur du délit agit à son profit, l’amende peut s’élever à 100 000 francs au plus.
+une aide financière, est puni d’une amende pouvant aller jusqu’à 50 000 F.
+2 Si l’auteur du délit agit à son profit, l’amende peut s’élever à 100 000 F au plus.
 3 La restitution de toute ou partie de l'indemnité ou de l'aide financière sera en outre exigée.
 4 L’instigation et la complicité sont punissables.
 Art. 31 Dénonciation
 En outre, les autorités compétentes dénoncent à la juridiction pénale ordinaire les actes qui leur paraissent constituer une infraction au code pénal suisse.
 
-Chapitre IX Autorités compétentes et voies de droit
+Chapitre IX Autorités compétentes(3)
 Art. 32 Autorités compétentes
 1 Le Conseil d'Etat est compétent pour résilier les contrats de droit public par voie d'arrêté. La révocation des décisions appartient aux départements. Chacune de ces autorités
 ordonnera la restitution des indemnités et des aides financières.
 2 Les départements sont compétents pour prononcer les sanctions relevant du droit pénal administratif.
-Art. 33 Voies de droit
-1 Les décisions des départements sont susceptibles de recours conformément aux dispositions de la loi sur la procédure administrative.
-2 Lorsque le recours au Tribunal administratif n’est pas recevable, conformément à l’article 56B, alinéa 3, lettre a, de la loi sur l’organisation judiciaire, du 22 novembre 1941, les
-décisions des départements sont définitives.
+Art. 33(3)
 
 Chapitre X Dispositions finales et transitoires
 Art. 34 Rapport avec les dispositions spéciales
 1 Dès son entrée en vigueur, la présente loi s’applique à l’ensemble des indemnités et des aides financières cantonales existantes.
-2 Les dispositions légales qui sont en contradiction avec la présente loi doivent être adaptées d'ici au 31 décembre 2008. (1)
+2 Les dispositions légales qui sont en contradiction avec la présente loi, lors de son entrée en vigueur, doivent être adaptées d'ici au 31 décembre 2009. Le Conseil d'Etat est toutefois
+tenu de transmettre au Grand Conseil les projets de loi nécessaires d'ici au 31 décembre 2008, le Grand Conseil disposant alors d'un an au maximum pour les traiter.(4)
 Art. 35 Dispositions transitoires
 1 Les demandes d'indemnités et d'aides financières en cours lors de l’entrée en vigueur de la présente loi sont soumises au nouveau droit.
 2 Les contrats conclus et les décisions prises avant l’entrée en vigueur du nouveau droit doivent être adaptés pour autant et dès que les règles qui les régissent le permettent.
@@ -255,10 +253,16 @@ Entrée en vigueur
 
 16.11.2007
 25.01.2008
+18.09.2008
+05.12.2008
 
 15.01.2008
 08.04.2008
+01.01.2009
+10.02.2009
 
 Modifications :
 1. n.t. : 11/4, 12/3 phr. 1, 12/3a, 34/2
 2. n. : 23/1d
+3. n.t. : chap. IX; a. : 33
+4. n.t. : 34/2
