@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "J 6 11"
-title: "Loi relative aux centres de loisirs et de rencontres et à la fondation genevoise pour l'animation socioculturelle"
+title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 lang: "fr"
-version: "2002-08-24"
-source: "https://www.lexfind.ch/tolv/177768/fr"
+version: "2009-02-10"
+source: "https://www.lexfind.ch/tolv/177769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31640"
 format: "pdf"
 ---
 
 Loi relative aux centres de loisirs et de
-rencontres et à la fondation genevoise pour
-l'animation socioculturelle
+rencontres et à la Fondation genevoise pour
+l’animation socioculturelle
 (LCLFASe)
 
 J 6 11
@@ -21,99 +21,101 @@ du 15 mai 1998
 (Entrée en vigueur : 11 juillet 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève
-vu l'article 175 de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu l’article 175 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur les fondations de droit public, du 15 novembre 1958;
-vu l'article 1 de la loi sur l'office de la jeunesse, du 28 juin 1958,
+vu l’article 1 de la loi sur l’office de la jeunesse, du 28 juin 1958,
 décrète ce qui suit :
 
 Chapitre I Principes
 Art. 1 (1) Objet
-1 La présente loi et les statuts de la fondation genevoise pour l'animation socio-culturelle qui lui sont annexés fixent les principes applicables aux centres de loisirs et de rencontres (ciaprès : centres) ainsi qu'aux actions de travail social « hors murs » menées à la demande des communes et/ou du canton.
-2 La fondation genevoise pour l'animation socio-culturelle (ci-après : la fondation) est chargée d'un mandat au service des centres et des actions de travail social « hors murs », selon
+1 La présente loi et les statuts de la Fondation genevoise pour l'animation socioculturelle fixent les principes applicables aux centres de loisirs et de rencontres (ci-après : centres) ainsi
+qu'aux actions de travail social « hors murs » menées à la demande des communes et/ou du canton.(2)
+2 La Fondation genevoise pour l'animation socioculturelle (ci-après : la Fondation) est chargée d'un mandat au service des centres et des actions de travail social « hors murs », selon
 l'article 8 de la présente loi.
 Art. 2 Mission des centres
-Dans un objectif général de prévention et de promotion de qualité de vie, les centres sont chargés d'une action socio-éducative et socioculturelle :
-a) destinée aux enfants et aux adolescents,
-b) ouverte à l'ensemble de la population d'une commune ou d'un quartier.
+Dans un objectif général de prévention et de promotion de qualité de vie, les centres sont chargés d’une action socio-éducative et socioculturelle :
+a) destinée aux enfants et aux adolescents;
+b) ouverte à l’ensemble de la population d’une commune ou d’un quartier.
 Art. 2A (1) Objectifs du travail social « hors murs »
-1 Afin d'assurer un travail de prévention et d'éducation, notamment auprès des jeunes en rupture de liens sociaux, la fondation définit les objectifs globaux des actions de travail social
+1 Afin d'assurer un travail de prévention et d'éducation, notamment auprès des jeunes en rupture de liens sociaux, la Fondation définit les objectifs globaux des actions de travail social
 « hors murs » et en assure la conduite en concertation avec le canton et les communes.
 2 Le travail social « hors murs » privilégie l'action collective. Il peut aussi être complété par des mesures individualisées, avec les structures sociales existantes, en particulier pour
-empêcher que des situations dangereuses et des états de fragilité s'aggravent.
+empêcher que des situations dangereuses et des états de fragilité s’aggravent.
 Art. 3 Organisation et rôle des associations de centres
-1 Les centres sont organisés sous la forme d'associations (ci-après : associations de centres) au sens des articles 60 à 79 du code civil suisse.
-2 Les associations, ouvertes à tous, définissent la politique d'animation en conformité avec la charte cantonale des centres et gèrent les ressources qui leur sont confiées.
-3 Les associations de centres sont membres de la fédération des associations de centres de loisirs et de rencontres (ci-après : fédération).
+1 Les centres sont organisés sous la forme d’associations (ci-après : associations de centres) au sens des articles 60 à 79 du code civil suisse.
+2 Les associations, ouvertes à tous, définissent la politique d’animation en conformité avec la charte cantonale des centres et gèrent les ressources qui leur sont confiées.
+3 Les associations de centres sont membres de la fédération des associations de centres de loisirs et de rencontres (ci-après : la fédération).
 Art. 4 (1) Rôle du canton
 Dans le cadre des centres et du travail social « hors murs », le canton veille particulièrement à l'organisation et au développement d'actions éducatives en faveur des enfants et des
 adolescents, actions complémentaires à celles de la famille et de l'école.
 Art. 5 Rôle des communes concernées
-1 Les communes concernées veillent particulièrement à l'organisation des activités socioculturelles des centres sis sur leur territoire, afin d'offrir des espaces de rencontres conviviaux à
-toute la population d'une commune ou d'un quartier.
-2 Dans le cadre du travail social « hors murs », les communes concernées assument, en collaboration avec la fondation, le pilotage des actions menées sur leur territoire. (1)
+1 Les communes concernées veillent particulièrement à l’organisation des activités socioculturelles des centres sis sur leur territoire, afin d’offrir des espaces de rencontres conviviaux à
+toute la population d’une commune ou d’un quartier.
+2 Dans le cadre du travail social « hors murs », les communes concernées assument, en collaboration avec la Fondation, le pilotage des actions menées sur leur territoire. (1)
 Art. 6 Complémentarité du rôle du canton et des communes
 1 Le canton et les communes encouragent, dans la mesure de leurs possibilités, la création de nouveaux centres et le développement des centres existants.
 2 Afin de coordonner les actions de terrain et notamment le développement du travail social « hors murs », le canton et les communes encouragent la mise sur pied de réseaux locaux
 de complémentarité regroupant les divers intervenants exerçant une activité sociale et de prévention.(1)
-3 Le rôle du canton et celui des communes sont complémentaires. L'implication des deux parties doit être équilibrée. (1)
+3 Le rôle du canton et celui des communes sont complémentaires. L’implication des deux parties doit être équilibrée. (1)
 4 Les moyens en subventions, services, locaux et équipements, mis à disposition par le canton et les communes pour atteindre les objectifs définis aux articles 2 et 2A, sont prévus
 dans des mandats de réalisation ou des conventions. Ceux-ci fixent également les conditions de mise en valeur des prestations en référence à la charte cantonale des centres.(1)
-5 Le canton crée la fondation genevoise pour l'animation socioculturelle conformément aux dispositions du chapitre II de la présente loi et aux statuts qui lui sont annexés. Les
-communes peuvent adhérer aux principes régissant la fondation.(1)
-6 Les communes concernées signent les conventions fixant le cadre des relations avec la fondation genevoise pour l'animation socioculturelle et les centres, ainsi que les engagements
-réciproques qui en découlent.(1)
+5 Le canton crée la Fondation genevoise pour l’animation socioculturelle conformément aux dispositions du chapitre II de la présente loi. Les communes peuvent adhérer aux principes
+régissant la Fondation.(1)
+6 Les communes concernées signent les conventions fixant le cadre des relations avec la Fondation et les centres, ainsi que les engagements réciproques qui en découlent. (1)
 
-Chapitre II Fondation genevoise pour l'animation socioculturelle
+Chapitre II Fondation genevoise pour l’animation socioculturelle
 Art. 7 Création, dénomination, autonomie
-1 Sous la dénomination de « fondation genevoise pour l'animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique.
-2 Autonome dans les limites de la loi, elle est placée sous l'autorité du Conseil d'Etat.
-Art. 8 Mission de la fondation
-1 La fondation genevoise pour l'animation socioculturelle a pour mission de garantir la réalisation par les centres de leur tâche, en assurant, sur l'ensemble du canton, une politique
-cohérente en matière de centres de loisirs et de rencontres. Elle coordonne les ressources humaines, financières et techniques mises à disposition à cet effet et appuie les centres dans
-l'élaboration et la conduite de leurs programmes d'activités.
-2 La fondation gère, de manière distincte de ses autres activités, les ressources humaines, financières et techniques attribuées par le canton et les communes pour promouvoir le
+1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique.
+2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat.
+Art. 8 Mission de la Fondation
+1 La Fondation a pour mission de garantir la réalisation par les centres de leur tâche, en assurant, sur l’ensemble du canton, une politique cohérente en matière de centres de loisirs et
+de rencontres. Elle coordonne les ressources humaines, financières et techniques mises à disposition à cet effet et appuie les centres dans l’élaboration et la conduite de leurs
+programmes d’activités.
+2 La Fondation gère, de manière distincte de ses autres activités, les ressources humaines, financières et techniques attribuées par le canton et les communes pour promouvoir le
 travail social « hors murs ». Elle coordonne l'utilisation de ces ressources en faveur de quartiers ou de communes où le besoin s'en fait sentir et met en place la logistique requise pour
 l'accomplissement de cette mission.(1)
-Art. 9 Financement de la fondation et responsabilité y relative
-1 La fondation est financée par :
-a) des subventions annuelles de l'Etat de Genève;
+Art. 9 Financement de la Fondation et responsabilité y relative
+1 La Fondation est financée par :
+a) des subventions annuelles de l’Etat de Genève;
 b) des subventions annuelles des communes concernées;
-c) des contributions d'autres communes intéressées;
-d) des dons et legs, du revenu d'activités propres et d'autres revenus, dans la mesure où ils sont compatibles avec la mission de la fondation.
-2 La fondation est responsable de ses résultats. Elle conserve les excédents de produits et supporte les excédents de charges.
-Art. 10 Organes de la fondation
-Les organes de la fondation sont :
-a) l'organe stratégique :
-- le conseil de fondation;
+c) des contributions d’autres communes intéressées;
+d) des dons et legs, du revenu d’activités propres et d’autres revenus, dans la mesure où ils sont compatibles avec la mission de la Fondation.
+2 La Fondation est responsable de ses résultats. Elle conserve les excédents de produits et supporte les excédents de charges.
+Art. 10 Organes de la Fondation
+Les organes de la Fondation sont :
+a) l’organe stratégique :
+– le conseil de fondation;
 b) les organes opérationnels :
-1° le bureau;
+1° le bureau,
 2° le secrétariat général;
-c) l'organe de contrôle.
+c) l’organe de contrôle.
 Art. 11 Composition et rôle du conseil de fondation
-1 Le conseil de fondation est constitué de dix-sept membres au plus.
-
+1 Le conseil de fondation est constitué de 17 membres au plus.
 2 Il compte un nombre égal de représentants du canton et des communes, dont au moins un représentant du département de l'instruction publique et un représentant de la Ville de
-Genève.
+
+Genève, qui, ensemble, forment la majorité du conseil.(2)
 3 Sont également représentés au conseil de fondation :
 a) les centres, par des membres des associations de centres, agréés par leur comité et désignés par leur fédération;
-b) le personnel des centres, de la fédération et le personnel propre de la fondation régi par la convention collective de travail, par des représentants élus.
-4 Les membres du conseil sont nommés par le Conseil d'Etat pour quatre ans renouvelables. Leur mandat est limité à douze ans.
-5 Le conseil est l'organe stratégique de la fondation. Ses compétences sont fixées dans les statuts de la fondation annexés à la présente loi.
+b) le personnel des centres, de la fédération et le personnel propre de la Fondation régi par la convention collective de travail, par des représentants élus.
+4 Les membres du conseil sont nommés par le Conseil d’Etat pour 4 ans renouvelables. Leur mandat est limité à 12 ans.
+5 Le conseil est l'organe stratégique de la Fondation. Ses compétences sont fixées dans les statuts de la Fondation. (2)
 Art. 12 Composition du bureau et rôle
-1 Le bureau est constitué de cinq membres, dont quatre sont choisis au sein du conseil de fondation, soit :
+1 Le bureau est constitué de 5 membres, dont 4 sont choisis au sein du conseil de fondation, soit :
 a) le président ou la présidente du conseil de fondation;
-b) un membre représentant les communes;
-c) un membre représentant les associations de centres;
-d) un membre représentant le personnel;
-e) le secrétaire général ou la secrétaire générale de la fondation.
-2 Le bureau est l'organe opérationnel de la fondation. Ses compétences sont fixées par les statuts de la fondation annexés à la présente loi.
+b) 1 membre représentant les communes;
+c) 1 membre représentant les associations de centres;
+d) 1 membre représentant le personnel;
+e) le secrétaire général ou la secrétaire générale de la Fondation.
+2 Le bureau est l'organe opérationnel de la Fondation. Ses compétences sont fixées par les statuts de la Fondation. (2)
 Art. 13 Révocation
-Le Conseil d'Etat peut, en tout temps, révoquer un membre du conseil de fondation pour de justes motifs. Est notamment considéré comme tel le fait que, pendant la durée de ses
-fonctions, le membre du conseil s'est rendu coupable d'un acte grave, a manqué à ses devoirs ou est dans l'incapacité d'assumer sa fonction.
+Le Conseil d’Etat peut, en tout temps, révoquer un membre du conseil de fondation pour de justes motifs. Est notamment considéré comme tel le fait que, pendant la durée de ses
+fonctions, le membre du conseil s’est rendu coupable d’un acte grave, a manqué à ses devoirs ou est dans l’incapacité d’assumer sa fonction.
 Art. 14 Convention collective de travail pour le personnel
-1 Le conseil de fondation négocie et signe la convention collective de travail réglant les rapports entre la fondation et son personnel.
+1 Le conseil de fondation négocie et signe la convention collective de travail réglant les rapports entre la Fondation et son personnel.
 2 La convention collective de travail et le contrat individuel de droit privé s'appliquent au personnel travaillant dans les centres, ou mandaté pour des actions sociales « hors murs », au
-personnel de la fédération et au personnel propre de la fondation, notamment les dispositions salariales en vigueur pour les institutions subventionnées par l'Etat de Genève.(1)
+personnel de la fédération et au personnel propre de la Fondation, notamment les dispositions salariales en vigueur pour les institutions subventionnées par l'Etat de Genève.(1)
+Art. 15(2) Disposition transitoire
+Dès l'entrée en vigueur de la modification de l'article 11, alinéa 2, le Conseil d'Etat renouvelle le conseil de fondation, jusqu'au 28 février 2010.
 
 RSG
 
@@ -121,7 +123,7 @@ Intitulé
 
 J 6 11
 
-L relative aux centres de loisirs et de rencontres et à la fondation genevoise pour l’animation
+L relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation
 socioculturelle
 
 Date d'adoption
@@ -136,6 +138,11 @@ Entrée en vigueur
 
 24.08.2002
 
+05.12.2008
+
+10.02.2009
+
 Modifications :
-1. n. : 2A, 5/2, ( d. : 6/2-56/3-6) 6/2, 8/2;
+1. n. : 2A, 5/2, ( d. : 6/2-5 >> 6/3-6) 6/2, 8/2;
 n.t. : 1, 4, 6/4, 14/2
+2. n. : 15; n.t. : 1/1, 11/2, 11/5, 12/2
