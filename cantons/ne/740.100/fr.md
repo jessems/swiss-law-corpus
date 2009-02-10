@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/59085/fr"
+version: "2009-02-11"
+source: "https://www.lexfind.ch/tolv/59086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant les subventions sur l'énergie
 
 Etat au
-er
-1 janvier 2009
+11 février 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -96,7 +95,7 @@ Teneur selon A du 28 novembre 2005 (FO 2005 N° 93), A du 20 décembre 2006 (FO 
 N° 98) et A du 15 décembre 2008 (FO 2008 N° 57)
 5)
 Teneur selon A du 16 août 2006 (FO 2006 N° 62), A du 20 décembre 2006 (FO 2006 N° 98)
-et A du 15 décembre 2008 (FO 2008 N° 57
+et A du 15 décembre 2008 (FO 2008 N° 57)
 
 1
 
@@ -115,9 +114,11 @@ f) les pompes à chaleur en remplacement de chauffages électriques existants.
 
 Sont considérés comme bâtiments existants, ceux dont le permis de
 construire a été octroyé avant le 1er janvier 2005.
-Conditions d'octroi
+Conditions d'octroi Art. 4
 
-Art. 4 1Les conditions générales sont fixées par des critères d'accès et des
+1
+
+Les conditions générales sont fixées par des critères d'accès et des
 exigences, conformément au modèle d'encouragement harmonisé des cantons
 approuvé par la Conférence des directeurs cantonaux de l'énergie.
 2
@@ -216,7 +217,7 @@ service peut refuser la subvention. L’indice de dépense d’énergie thermiqu
 mesuré du bâtiment est déterminant.
 Délais
 
-Art. 8 1Si les travaux ont commencé avant l'octroi de la promesse de
+Art. 87) 1Si les travaux ont commencé avant l'octroi de la promesse de
 subventionnement par le service, le droit au subventionnement s'éteint.
 2
 
@@ -226,7 +227,7 @@ Ceci ne donne cependant aucun droit à la subvention requise.
 3
 
 Le requérant a le devoir d'avertir le service de la fin des travaux, au plus tard
-30 mois après la date de la promesse. Passé ce délai et si aucune
+24 mois après la date de la promesse. Passé ce délai et si aucune
 prolongation n'a été accordée par le service, le droit à la subvention s'éteint.
 Contrôles
 
@@ -289,13 +290,17 @@ pourra être réduit si les résultats s'écartent de la prévision.
 
 Les versements se font dans les limites des disponibilités budgétaires de
 l'Etat et peuvent être répartis sur plusieurs exercices financiers.
+7)
+
+Teneur selon A du 11 février 2009 (FO 2009 N°6)
+
+3
+
+740.100
 6
 
 Tant que les autorisations nécessaires n'auront pas été délivrées par les
 autorités compétentes, les versements ne seront pas effectués.
-3
-
-740.100
 Exécution
 
 Art. 11 Le Département de la gestion du territoire est chargé de l'exécution
@@ -315,35 +320,41 @@ Le présent arrêté entre en vigueur le 1er septembre 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 décembre 20067)
+Disposition transitoire à la modification du 20 décembre 2006 8)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 28 novembre 20078)
+Disposition transitoire à la modification du 28 novembre 20079)
 Les demandes de subventions déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 15 décembre 20089)
+Disposition transitoire à la modification du 15 décembre 2008 10)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-7)
+Disposition transitoire à la modification du 11 février 200911)
+Les demandes de subvention déjà enregistrées par le service, avant le 1er
+janvier 2009, sont traitées conformément à l'ancien droit.
+
 8)
+
+FO 2006 N° 98
+FO 2007 N° 91
+10)
+FO 2008 N° 57
+11)
+FO 2009 N°6
 9)
 
 4
 
-FO 2006 N° 98
-FO 2007 N° 91
-FO 2008 N° 57
-
 740.100
 ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 200910)
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 200912)
 (SELON MODELE HARMONISE DES CANTONS)
 Domaine
 
@@ -356,7 +367,9 @@ Tarifs des subventions aux
 propriétaires
 
 Bâtiment
-MINERGIE
+MINERGIE (y
+compris leurs
+installations)
 
 Bâtiment
 d’habitation
@@ -366,7 +379,7 @@ selon SIA 380/1)
 Construction neuve:
 label MINERGIE-P
 
-–
+-
 
 Villa individuelle:
 7000 francs (forfait)
@@ -374,47 +387,47 @@ Villa individuelle:
 Construction
 existante rénovée:
 label MINERGIE et
-MINERGIE–P
+MINERGIE-P
 
-–
+-
 
 Villa jumelée ou en chaînette:
 30 francs/m2 SRE
-2
-max. 180 m par unité d’habitation
+max. 180 m2 par unité d’habitation
 
-–
+-
 
 Habitat collectif:
 30 francs/m2 SRE
-2
-max. 130 m par logement
+max. 130 m2 par logement
 max. 800 m2 par immeuble
 
 Les cas des lotissements sont réservés
 Emoluments d’attribution du label:
-à payer par les requérants selon les tarifs
+A payer par les requérants selon les tarifs
 du règlement MINERGIE
 Après l’attribution d’un label définitif
 MINERGIE-P, l’émolument est remboursé
-Installation
-de capteurs
-solaires
-thermiques
-
-Sur des
+Installation de Sur des
+capteurs
 bâtiments
+solaires
 existants
+thermiques
 
 Essai de
 performance selon
 EN 12975-1/-2
+Garantie de
+performance
+SuisseEnergie
 
-–
+-
 
-Habitat individuel: 1500 francs (forfait)
+Habitat individuel: 1'500 francs
+(forfait)
 
-–
+-
 
 Habitat collectif (le forfait est le
 minimum)
@@ -423,21 +436,14 @@ francs/m2
 Capteurs plats vitrés: 500 francs +
 100 francs/m2
 Capteurs plats non vitrés, sélectifs:
-2
-500 francs + 75 francs/m
-
-Garantie de
-performance
-SuisseEnergie
-
+500 francs + 75 francs/m2
 Max. 7m2 par unité d’habitation
-Dans des
-Installation
-bâtiments
-de
-existants
+
+Installation de Dans des
 chauffage
+bâtiments
 central
+existants
 automatique
 au bois
 (granulés et
@@ -450,12 +456,12 @@ performance
 SuisseEnergie
 
 Puissance nominale jusqu’à 70 kW:
-–
+-
 
 Nouvelle installation: 700 francs + 100
 francs/kW, au minimum 3000 francs
 
-–
+-
 
 Remplacement: 280 francs + 40
 francs/kW
@@ -464,41 +470,37 @@ postérieur à 1980
 max. 70 W/m2 SRE pour bâtiment
 antérieur à 1980
 
+12)
+
+Teneur selon A du 15 décembre 2008 (FO 2008 N° 57) et A du 11 février 2009 (FO 2009
+N°6)
+
+5
+
+740.100
 Puissance nominale de plus de 70 kW:
-–
-–
-–
-–
+-
 
 Les 200 premiers MWh/a:
 75 ou 150 francs/MWh*a
-e
-Dès le 201 MWh/a, par MWh/a
+
+-
+
+Dès le 201e MWh/a, par MWh/a
 suppl.: 55 ou 70 francs/MWh*a
+
+-
+
 Dès le 401e MWh/a, par MWh/a
 suppl.: 45 ou 55 francs/MWh*a
+
+-
+
 Dès le 1001e MWh/a, par MWh/a
 suppl.: 5 francs/MWh*a
 
 En cas de remplacement: 40% des
 valeurs
-
-10)
-
-Teneur selon A du 15 décembre 2008 (FO 2008 N° 57)
-
-5
-
-740.100
-Domaine
-
-Critères
-d’accès
-
-Exigences
-
-Tarifs des subventions aux
-propriétaires
 Les valeurs minimales s’appliquent aux
 installations qui ne respectent pas les
 exigences de l’OPAIR pour 2012
@@ -506,8 +508,8 @@ Les valeurs maximales s’appliquent aux
 installations mises en service avant le 31
 décembre 2011, qui respectent les
 exigences de l’OPAIR 2012
-
-6
+Pour les propriétaires de réseaux:
+30 francs/MWh*a
 
 Réseau de
 chaleur à
@@ -521,9 +523,6 @@ Le réseau doit être
 alimenté tout ou
 partie par du bois
 
-Pour les propriétaires de réseaux:
-30 francs/MWh*a
-
 Pompe à
 chaleur
 
@@ -533,32 +532,26 @@ de chauffages
 des bâtiments
 existants
 
-Label de qualité
+Certificat de qualité
 international pour
 pompes à chaleur
+Certificat de qualité
+des entreprises de
+forage géothermique
+Garantie de
+performance
+SuisseEnergie
 
-–
-
+Pour les propriétaires privés de bâtiments
+existants raccordés: déductions fiscales
 Pompe à chaleur air-eau:
 2000 francs (forfait)
-
-–
-
 Pompe à chaleur sol/eau et eau/eau:
 1700 francs + 70 francs/kW,
 au minimum 3000 francs
 max. 50 W/m2 SRE pour bâtiment
 postérieur à 1980
-
-Label de qualité des
-sondes
-géothermiques pour
-les entreprises de
-forage
-
-Pour les propriétaires privés de bâtiments
-existants raccordés:
-déductions fiscales
-
 max. 70 W/m2 SRE pour bâtiment
 antérieur à 1980
+
+6
