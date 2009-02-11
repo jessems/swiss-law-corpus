@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2008-11-06"
-source: "https://www.lexfind.ch/tolv/176615/fr"
+version: "2009-02-12"
+source: "https://www.lexfind.ch/tolv/176616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
@@ -16,265 +16,332 @@ au coût de la vie
 B 5 15.20
 
 Tableau historique
-du 29 octobre 2008
-(Entrée en vigueur : 6 novembre 2008)
+du 4 février 2009
+(Entrée en vigueur : 12 février 2009)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973,
 arrête :
-Art. 1 Echelle des traitements en 2008
-L'échelle des traitements au 1 er janvier 2008 est fixée conformément au tableau suivant :
-Classe Minimum Maximum Augmentations annuelles
+Art. 1 Echelle des traitements en 2009L'échelle des traitements au 1 er janvier 2009 est fixée conformément au tableau suivant :
+Classe
+
+Minimum
+
+Maximum Augmentations annuelles
+
+Pos. 1 à 3 et 12 à 22 Pos. 4 à 11
 F
 
 F
 
 F
 
-1
-
-41 615
-
-60 350
-
-1 249
-
-2
-
-43 488
-
-62 418
-
-1 262
-
-3
-
-45 445
-
-64 540
-
-1 273
+F
 
 4
 
-47 490
+52 116
 
-66 735
+72 486
 
-1 283
+579
+
+1 533
 
 5
 
-49 627
+54 462
 
-68 992
+74 794
 
-1 291
+578
+
+1 530
 
 6
 
-51 860
+56 913
 
-71 315
+77 359
 
-1 297
+581
+
+1 539
 
 7
 
-54 194
+59 475
 
-74 519
+80 837
 
-1 355
+607
+
+1 608
 
 8
 
-56 633
+62 152
 
-77 873
+84 468
 
-1 416
+634
+
+1 680
 
 9
 
-59 181
+64 949
 
-81 381
+87 825
 
-1 480
+650
+
+1 722
 
 10
 
-61 844
+67 872
 
-85 049
+91 770
 
-1 547
+679
+
+1 799
 
 11
 
-64 627
+70 927
 
-88 867
+95 907
 
-1 616
+710
+
+1 880
 
 12
 
-67 536
+74 119
 
-92 871
+100 227
 
-1 689
+742
+
+1 965
 
 13
 
-70 575
+77 455
 
-97 050
+104 729
 
-1 765
+775
+
+2 053
 
 14
 
-73 750
+80 941
 
-101 410
+109 441
 
-1 844
+810
+
+2 145
 
 15
 
-77 069
+84 584
 
-105 974
+114 364
 
-1 927
+846
+
+2 242
 
 16
 
-80 537
+88 391
 
-110 747
+119 511
 
-2 014
+884
+
+2 343
 
 17
 
-84 161
+92 369
 
-115 736
+124 889
 
-2 105
+924
+
+2 448
 
 18
 
-87 949
+96 526
 
-120 934
+130 514
 
-2 199
+966
+
+2 558
 
 19
 
-91 906
+100 870
 
-126 376
+136 388
 
-2 298
+1 009
+
+2 674
 
 20
 
-96 042
+105 410
 
-132 072
+142 532
 
-2 402
+1 055
+
+2 794
 
 21
 
-100 364 138 014
+110 154
 
-2 510
+148 942
+
+1 102
+
+2 920
 
 22
 
-104 880 144 210
+115 111
 
-2 622
+155 647
+
+1 152
+
+3 051
 
 23
 
-109 600 150 700
+120 291
 
-2 740
+162 637
+
+1 203
+
+3 188
 
 24
 
-114 532 157 492
+125 705
 
-2 864
+169 973
+
+1 258
+
+3 332
 
 25
 
-119 686 164 581
+131 362
 
-2 993
+177 614
+
+1 314
+
+3 482
 
 26
 
-125 072 171 977
+137 274
 
-3 127
+185 600
+
+1 373
+
+3 638
 
 27
 
-130 700 179 720
+143 452
 
-3 268
+193 958
+
+1 435
+
+3 802
 
 28
 
-136 581 187 806
+149 908
 
-3 415
+202 692
+
+1 500
+
+3 973
 
 29
 
-142 727 196 262
+156 654
 
-3 569
+211 808
+
+1 567
+
+4 152
 
 30
 
-149 150 205 085
+163 704
 
-3 729
+221 348
+
+1 638
+
+4 339
 
 31
 
-155 862 214 317
+171 071
 
-3 897
+231 297
+
+1 711
+
+4 534
 
 32
 
-162 876 223 956
+178 770
 
-4 072
+241 706
+
+1 788
+
+4 738
 
 33
 
-170 205 234 045
+186 815
 
-4 256
+252 589
+
+1 869
+
+4 951
 
 Art. 2 Clause abrogatoire
-Le règlement relatif à l’adaptation des traitements au coût de la vie, du 2 avril 2008, est abrogé.
+Le règlement relatif à l’adaptation des traitements au coût de la vie, du 29 octobre 2008, est abrogé.
 Art. 3 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-Art. 4 Disposition transitoire
-L'échelle des traitements de l'article 1 ne s'applique pas aux membres du personnel n'exerçant plus d'activité au 1 er octobre 2008.
 
 RSG
 
@@ -287,7 +354,7 @@ R relatif à l'adaptation des traitements au coût de la vie
 Modification : néant
 
 Date d'adoption
-29.10.2008
+04.02.2009
 
 Entrée en vigueur
-06.11.2008
+12.02.2009
