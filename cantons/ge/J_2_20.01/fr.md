@@ -3,13 +3,13 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/172138/fr"
+version: "2009-02-12"
+source: "https://www.lexfind.ch/tolv/172140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi en matière de
+Règlement d’exécution de la loi en matière de
 chômage
 (RMC)
 
@@ -19,7 +19,7 @@ Tableau historique
 du 23 janvier 2008
 (Entrée en vigueur : 1 er février 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Titre I Dispositions générales et organisation
@@ -67,9 +67,9 @@ Lorsque l'assuré réalise, durant une période de contrôle, un gain intermédi
 Art. 11 Calcul de la cotisation
 1 Le montant de la cotisation au sens de l'article 10 de la loi cantonale est égal à l'indemnité journalière fédérale brute multipliée par le nombre de jours ouvrables moyens par mois
 (21,7), multipliée par le taux de cotisation.
-2 Le taux de cotisation est fixé à 3,25%.
+2 Le taux de cotisation est fixé à 3%. (2)
 Art. 12 Prélèvement de la cotisation sur les indemnités de chômage
-1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation au sens de l'article 10 de la loi cantonale.
+1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation au sens de l’article 10 de la loi cantonale.
 2 Les rapports entre l'autorité compétente et les caisses de chômage, notamment la rémunération de ces dernières, sont réglés par un contrat de prestations.
 3 Lorsque la cotisation due ne peut être intégralement retenue sur le montant de l'indemnité versée, l'autorité compétente facture directement à l'assuré la partie non réglée.
 4 L'assuré qui fait valoir un cas de rigueur au sens de l'article 10A, alinéa 3, de la loi cantonale peut être dispensé du paiement de la cotisation. La situation est revue tous les 3 mois.
@@ -185,8 +185,8 @@ Art. 34 Durée et fin du contrat de travail
 3 L'office libère de ses obligations découlant du contrat de travail, dans les meilleurs délais, le chômeur qui a retrouvé un emploi fixe.
 Art. 35 Cas de rigueur
 1 Sont notamment considérés comme cas de rigueur au sens de l'article 45A, alinéa 1, de la loi cantonale :
-la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
-l'incapacité de travail due à une maladie ou à un accident pendant le mois qui suit.
+a) la prise d'un emploi avant la fin du droit aux indemnités ou dans le mois qui suit;
+b) l'incapacité de travail due à une maladie ou à un accident pendant le mois qui suit.
 2 Dans tous les cas, le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de l'empêchement.
 Art. 36 Procédure
 1 Le chômeur doit se déterminer immédiatement sur le programme cantonal d'emploi et de formation proposé.
@@ -233,6 +233,11 @@ fin de droit, du 18 novembre 1994, une allocation complémentaire lui est versé
 3 Le bénéficiaire est tenu de fournir à l'office tous les documents utiles à l'examen de sa situation financière.
 4 L'allocation complémentaire est versée pour une durée de trois mois renouvelable.
 5 Le bénéficiaire est tenu d'informer en tout temps l'office de tout changement dans sa situation familiale et financière.
+Art. 44A(3) Encouragement à la réinsertion
+1 Lorsque le bénéficiaire d'un emploi de solidarité reprend une activité salariée sur le marché ordinaire, l'autorité compétente accorde à l'institution partenaire une prime unique. Cette
+prime doit être utilisée, principalement, pour encourager la formation et la validation des acquis du personnel de l'institution engagé en emploi de solidarité.
+2 La prime est équivalente à deux mois de contribution au salaire de l'emploi de solidarité telle que prévue dans la convention de collaboration et est versée à la fin du troisième mois qui
+suit la reprise d’une activité salariée sur le marché ordinaire.
 
 Titre IV Dispositions diverses
 Art. 45 Non-bénéficiaires
@@ -246,16 +251,15 @@ Les services de l'office peuvent faire procéder à des enquêtes pour recherche
 Art. 48 Allocations familiales et de formation professionnelle
 1 Les caisses de chômage versent aux chômeurs les suppléments correspondant au montant des allocations légales pour enfants ou de formation professionnelle prévus à l'article 22,
 alinéa 1, de la loi fédérale.
-2 L'allocation de naissance ou d'accueil prévue par la loi sur les allocations familiales, du 1 er mars 1996, est versée par le service cantonal d'allocations familiales aux chômeurs visés à
-l'alinéa 1.
-3 Sur demande des intéressés et sur présentation de la carte de contrôle cantonale établie par l'office, le service cantonal d'allocations familiales verse les allocations aux conditions
-prévues par la législation cantonale aux chômeurs qui ne satisfont pas ou plus aux conditions de la loi fédérale.
+2 L'allocation de naissance ou d'accueil prévue par la loi sur les allocations familiales, du 1 er mars 1996, est versée par la caisse d'allocations familiales pour personnes sans activité
+(CAFNA) aux chômeurs visés par l'alinéa 1.(1)
+3 Sur demande des intéressés et sur présentation de la carte de contrôle cantonale établie par l'office, la caisse d'allocations familiales pour personnes sans activité (CAFNA) verse les
+allocations aux conditions prévues par la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V Dispositions finales et transitoires
 Art. 49 Clause abrogatoire
 Le règlement d'exécution de la loi en matière de chômage, du 3 décembre 1984, est abrogé.
 Art. 50 Approbation du Conseil fédéral
-
 Les dispositions d'application de la loi fédérale contenues dans le présent règlement sont soumises à l'approbation du Conseil fédéral.
 Art. 51 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2008.
@@ -268,10 +272,23 @@ J 2 20.01
 
 R d’exécution de la loi en matière de chômage
 
-Modification : néant
-
 Date d'adoption
-23.01.2008
 
 Entrée en vigueur
+
+23.01.2008
+
 01.02.2008
+
+19.11.2008
+08.12.2008
+04.02.2009
+
+01.01.2009
+01.01.2009
+12.02.2009
+
+Modifications :
+1. n.t. : 48/2, 48/3
+2. n.t. : 11/2
+3. n. : 44A
