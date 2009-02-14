@@ -4,8 +4,8 @@ sr: "784.101.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/483_483_483"
 title: "Ordinanza del DATEC del 15 dicembre 1997 sui collegamenti di telecomunicazione al di fuori dei centri abitati"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20080101-it-pdf-a.pdf"
+version: "2009-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/483_483_483/20090215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-483_483_483-20090215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei centri abitati
 
 784.101.12
 
-del 15 dicembre 1997 (Stato 14 novembre 2006)
+del 15 dicembre 1997 (Stato 15 febbraio 2009)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
@@ -30,7 +30,7 @@ da una tecnica di telecomunicazione
 1 In luoghi serviti da una tecnica di telecomunicazione situati al di fuori dei centri
 
 abitati, il concessionario del servizio universale stabilisce un collegamento scelto
-dall’utente secondo l’articolo 20 capoverso 2 OST.
+dall’utente secondo l’articolo 16 capoverso 2 OST.
 2 Se l’utente chiede una tecnica di collegamento diversa da quella offerta dal conces-
 
 sionario del servizio universale, deve egli stesso assumere la parte dei costi che
@@ -41,11 +41,15 @@ Collegamenti al di fuori dei centri abitati in luoghi non serviti
 da una tecnica di telecomunicazione
 
 In luoghi situati al di fuori dei centri abitati e non serviti da una tecnica di telecomunicazione, il concessionario del servizio universale stabilisce un collegamento,
-secondo l’articolo 20 capoverso 2 OST, optando per la soluzione più vantaggiosa dal
+secondo l’articolo 16 capoverso 2 OST, optando per la soluzione più vantaggiosa dal
 punto di vista finanziario e tecnico, d’intesa con il committente. Se l’approntamento
 del collegamento alla rete provoca costi superiori a 20 000 franchi, il committente
 può essere obbligato ad assumere la parte dei costi che eccede tale importo.
+Art. 2a5
 
+Fatturazione delle prestazioni
+
+Per la fatturazione delle tasse di collegamento e delle comunicazioni per i collegamenti stabiliti conformemente agli articoli 1 e 2, il concessionario del servizio
 RU 1998 483
 1
 RS 784.101.1
@@ -53,22 +57,23 @@ RS 784.101.1
 Nuovo testo giusta il n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
 (RU 2002 209).
 3
-Nuovo testo giusta il n. I dell’O del DATEC del 30 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2006 4393).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 gen. 2009, in vigore dal 15 feb. 2009
+(RU 2009 477).
 4
-Nuovo testo giusta il n. I dell’O del DATEC del 30 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2006 4393).
+Nuovo testo giusta il n. I dell’O del DATEC del 23 gen. 2009, in vigore dal 15 feb. 2009
+(RU 2009 477).
+5
+Introdotto dal n. I dell’O del DATEC del 19 dic. 2001 (RU 2002 209). Nuovo testo giusta
+il n. I dell’O del DATEC del 23 gen. 2009, in vigore dal 15 feb. 2009 (RU 2009 477).
 
 1
 
 784.101.12
-Art. 2a5
 
 Telecomunicazioni
 
-Fatturazione delle prestazioni
-
-Per la fatturazione delle tasse di collegamento e delle comunicazioni per i collegamenti stabiliti conformemente agli articoli 1 e 2, il concessionario del servizio universale applica gli stessi criteri (art. 26 OST) validi per gli utenti del servizio universale nei centri abitati.
+universale applica gli stessi criteri (art. 22 OST) validi per gli utenti del servizio
+universale nei centri abitati.
 Art. 2b6
 Art. 3
 
@@ -89,14 +94,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-5
 6
 7
 
 2
 
-Introdotto dal n. I dell’O del DATEC del 19 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 209).
 Introdotto dal n. I dell’O del DATEC del 19 dic. 2001 (RU 2002 209). Abrogato dal n. I
 dell’O del DATEC del 30 ott. 2006, con effetto dal 1° gen. 2008 (RU 2006 4393).
 [RU 1996 173 2434]
