@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.151"
 title: "Règlement sur les piscines, les plages et les lieux de baignade publics"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61459/fr"
+version: "2009-02-16"
+source: "https://www.lexfind.ch/tolv/61461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11615"
 format: "pdf"
 ---
@@ -19,25 +19,27 @@ sur les piscines, les plages et les lieux de baignade
 publics
 
 Etat au
-24 mai 2006
+16 février 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
 18 décembre 19701);
-vu la loi fédérale sur les toxiques, du 21 mars 19692), et ses ordonnances
-d’exécution;
+vu la loi fédérale sur la protection contre les substances et les préparations
+dangereuses, du 15 décembre 20002);
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19833), et
 ses ordonnances d’application;
 vu la loi fédérale sur la protection des eaux, du 24 janvier 19914), et ses
 ordonnances d’application;
-vu l'ordonnance fédérale sur la désinfection et la désinfestation, du 4
-novembre 19815);
-vu la loi cantonale sur les eaux, du 24 mars 19536);
+vu l'ordonnance fédérale concernant la mise sur le marché et l'utilisation des
+produits biocides, du 18 mai 20055);
+vu l'ordonnance du DFI relative au permis pour l'emploi des désinfectants pour
+l'eau des piscines publiques, du 28 juin 20056);
+vu la loi cantonale sur les eaux, du 24 mars 19537);
 vu le règlement cantonal concernant les commissions de salubrité publique et
-la police sanitaire, du 2 mai 20017);
-vu la loi cantonale sur l'énergie, du 18 juin 20018), et son règlement
-d'exécution, du 19 novembre 20029);
-vu la loi cantonale sur les constructions, du 25 mars 199610);
+la police sanitaire, du 2 mai 20018);
+vu la loi cantonale sur l'énergie, du 18 juin 20019), et son règlement
+d'exécution, du 19 novembre 200210);
+vu la loi cantonale sur les constructions, du 25 mars 199611);
 et en référence:
 à la norme 385/1 (édition 2000) de la Société suisse des ingénieurs et
 architectes (SIA);
@@ -46,35 +48,38 @@ hygiénique des eaux de baignade de lacs et de rivières de l'Office fédéral d
 santé publique, de l'Office fédéral de l'environnement, des forêts et du
 paysage, de l'Association des chimistes cantonaux de Suisse et de
 l'Association des médecins cantonaux de Suisse;
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
-arrête:
 
 FO 2004 No 45
 1)
 RS 818.101
 2)
-RS 813.0
+RS 813.1
 3)
 RS 814.01
 4)
 RS 814.20
 5)
-RS 818.138.2
+RS 813.12
 6)
-RSN 731.101
+RS 814.812.31
 7)
-RSN 800.20
+RSN 731.101
 8)
-RSN 740.1
+RSN 800.20
 9)
-RSN 740.10
+RSN 740.1
 10)
+RSN 740.10
+11)
 RSN 720.0
 
 1
 
 731.151
+sur la proposition du conseiller d'Etat, chef du Département de l'économie
+publique,
+arrête:
+
 CHAPITRE PREMIER
 Champ d'application et définitions
 Champ
@@ -125,10 +130,22 @@ Section 1: Dispositions générales
 Autorités
 compétentes
 
-Art. 311) Le Département de l'économie veille à l'application du présent
-règlement. Le service de la consommation est le service technique compétent
-pour le contrôle sanitaire des piscines.
+Art. 312) 1Le Département de l'économie veille à l'application du présent
+règlement. Le service de la consommation et des affaires vétérinaires est le
+service technique compétent pour le contrôle sanitaire des piscines.
+2
 
+Le service de la consommation et des affaires vétérinaires fixe dans les
+annexes au présent règlement les exigences de qualité de l'eau, en se basant
+sur les normes et recommandations en vigueur.
+
+12)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 16 février 2009 (FO 2009 N° 7)
+
+731.151
 Directives de
 construction et
 d'exploitation
@@ -139,13 +156,6 @@ architectes (SIA), du Bureau suisse de prévention des accidents (BPA), de la
 Caisse nationale suisse d'assurance en cas d'accidents (SUVA) et de l'Office
 fédéral du sport.
 
-11)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-731.151
 Section 2: Construction et transformation
 Réserve de
 législation
@@ -182,13 +192,13 @@ préalable.
 Adduction et
 évacuation
 
-Art. 9 1Toutes dispositions doivent être prévues pour empêcher le reflux de
+Art. 913) 1Toutes dispositions doivent être prévues pour empêcher le reflux de
 l’eau de la piscine dans la canalisation d’eau potable.
 2
 
 L’élimination de l’eau superficielle a lieu par une goulotte, des skimmers, des
-rigoles finlandaises ou d’autres systèmes agréés par le service de la
-consommation.
+rigoles finlandaises ou d’autres systèmes agréés par service de la
+consommation et des affaires vétérinaires.
 3
 
 L'eau de vidange de la piscine doit être évacuée par infiltration. Si l'infiltration
@@ -205,6 +215,14 @@ Régénération
 Art. 10 1Chaque piscine est pourvue d’une installation de régénération de
 l’eau en circuit fermé. Une telle installation doit obligatoirement comprendre au
 moins:
+
+13)
+
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+
+3
+
+731.151
 a) un système de filtration;
 b) un système de neutralisation de l’eau (correction du pH);
 c) un système de désinfection de l’eau.
@@ -214,10 +232,6 @@ Toutes dispositions doivent être prévues pour assurer dans tout le volume
 d’eau du bassin une circulation uniforme, une répartition homogène des
 produits de conditionnement chimique et bactéricide, ainsi qu’une élimination
 optimale des impuretés de surface.
-
-3
-
-731.151
 Sécurité des
 bassins
 
@@ -294,25 +308,25 @@ de sauvetage
 
 cas d’accident.
 
+4
+
+731.151
 2
 
 Sur la plage de chaque bassin, pataugeoire exceptée, doit se trouver le
 matériel de sauvetage susceptible de venir en aide aux baigneurs en difficulté.
 Réserve et
-Art. 16 1La réserve de produits chimiques destinés au traitement de l’eau doit
+Art. 1614) 1La réserve de produits chimiques destinés au traitement de l’eau
 manipulation de
-se trouver dans un local séparé de celui des filtres, et du bassin mélangeur,
+doit se trouver dans un local séparé de celui des filtres, et du bassin
 produits chimiques
 
-suffisamment sec et aéré, ne possédant aucun écoulement et d’accès facile.
-
+mélangeur, suffisamment sec et aéré, ne possédant aucun écoulement et
+d’accès facile.
 2
 
 Dans cet entrepôt, les produits chimiques sont conservés dans des conditions
 telles qu’en cas d’accident, les fuites de liquide puissent être retenues
-4
-
-731.151
 individuellement dans un bac étanche et d’un volume supérieur à celui du plus
 grand des récipients emmagasinés.
 3
@@ -323,33 +337,33 @@ l’extérieur de la chambre de traitement bactéricide.
 
 L'utilisation de chlore gazeux pour le traitement de l'eau de piscine est
 soumise à l'ordonnance sur la protection contre les accidents majeurs (OPAM),
-du 27 février 199112), en disposition de la législation sur la protection de
+du 27 février 199115), en disposition de la législation sur la protection de
 l'environnement.
 5
 
-Le contact avec des produits chimiques ainsi que les travaux sur des
-appareils techniques particuliers (installations de désinfection, installations de
-dosage, etc.) doivent être réservés au personnel formé ou au bénéfice
-d'instructions complètes.
+Toute personne qui emploie à titre professionnel des produits biocides de type
+2 selon l’annexe 10 de l’ordonnance sur les produits biocides, du 18 mai 2005,
+pour la désinfection de l’eau des piscines publiques est tenue de posséder un
+permis. L’ordonnance relative au permis pour l’emploi des désinfectants pour
+l’eau des piscines publiques, du 28 juin 2005, règle les conditions pour
+l’obtention de ce permis. Le titulaire d’un permis peut instruire d’autres
+personnes aux activités autorisées dans le cadre de son permis.
 6
 
-Dans le cadre de l'emploi et la manipulation de produits chimiques, le
-personnel d'exploitation fournira la preuve au service de la consommation qu'il
-possède les qualifications requises. A défaut, il sera astreint à suivre un cours
-ad hoc.
+Abrogé
 
 Section 3: Exploitation
 Autorisation
 
-Art. 17 1L'exploitation des piscines est soumise à autorisation délivrée par le
-service de la consommation.
+Art. 1716) 1L'exploitation des piscines est soumise à autorisation délivrée par
+le service de la consommation et des affaires vétérinaires.
 2
 
 La mise en service initiale doit être précédée du contrôle de conformité de la
 réalisation au permis de construire par l'autorité communale et des opérations
-de contrôle suivantes effectuées par le service de la consommation pour les
-points a et b, par le service de la protection de l'environnement pour le point c
-et par le service de l'énergie pour le point d:
+de contrôle suivantes effectuées par le service de la consommation et des
+affaires vétérinaires pour les points a et b, par le service de la protection de
+l'environnement pour le point c et par le service de l'énergie pour le point d:
 a) conformité et fonctionnement des installations de traitement de l'eau;
 b) qualité de l’eau mise à la disposition des baigneurs;
 c) évacuation des eaux;
@@ -371,46 +385,67 @@ Une révision annuelle des installations est obligatoire.
 
 La piscine doit être fermée au public pendant la révision.
 
-Art. 19 La qualité de l'eau dans le bassin et l'hygiène aux abords du bassin
-doivent répondre aux exigences de l'annexe 1.
-Art. 20 Seuls les désinfectants et procédés de désinfection autorisés par
-l'ordonnance sur la désinfection et la désinfestation peuvent être utilisés pour
-le traitement de l'eau.
-Art. 21 1La nature et la fréquence des contrôles ainsi que les données
-d'exploitation à relever régulièrement sont déterminées par le service de la
-consommation.
-12)
+14)
 
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
 RS 814.012
+16)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+15)
 
 5
 
 731.151
+Qualité et hygiène
+
+Art. 1917) La qualité de l'eau dans le bassin et l'hygiène aux abords du bassin
+doivent répondre aux exigences de l'annexe 1.
+
+Désinfection
+
+Art. 2018) Seuls les procédés de désinfection garantissant une qualité d’eau
+conforme aux exigences de l’annexe 1 et permettant au personnel
+d’exploitation d’effectuer aisément les contrôles de qualité selon l’article 21
+peuvent être utilisés pour le traitement de l’eau des piscines publiques.
+L’autorisation des produits destinés aux piscines publiques est réglée par
+l’ordonnance sur les produits biocides, du 18 mai 2005.
+
+Contrôles par
+l'exploitant
+
+Art. 2119) 1La nature et la fréquence des contrôles ainsi que les données
+d'exploitation à relever régulièrement sont déterminées par le service de la
+consommation et des affaires vétérinaires.
 2
 
 Le personnel d’exploitation est tenu d’effectuer les contrôles de la qualité de
-l'eau selon les méthodes agréées par le service de la consommation dans
-l'annexe 1.
+l'eau selon les méthodes agréées par le service de la consommation et des
+affaires vétérinaires dans l'annexe 1.
 3
 
-Il tient à disposition du service de la consommation, un journal d’exploitation
-de la piscine dans lequel sont consignés les résultats de ces contrôles ainsi
-que les données d'exploitation à relever régulièrement.
+Il tient à disposition du service de la consommation et des affaires
+vétérinaires, un journal d’exploitation de la piscine dans lequel sont consignés
+les résultats de ces contrôles ainsi que les données d'exploitation à relever
+régulièrement.
 Contrôle par le
 service de la
-consommation
+consommation et
+des affaires
+vétérinaires
 
-Art. 22 1Le service de la consommation est habilité à procéder, en tout temps
-et sans avertissement, à des contrôles portant sur la qualité de l’eau et de l’air
-ainsi que la propreté et l'hygiène des bassins et installations annexes.
+Art. 2220) 1Le service de la consommation et des affaires vétérinaires est
+habilité à procéder ou faire procéder, en tout temps et sans avertissement, à
+des contrôles portant sur la qualité de l’eau et de l’air ainsi que la propreté et
+l’hygiène des bassins et installations annexes.
 2
 
 Il peut effectuer tous les prélèvements nécessaires à ces contrôles. Ceux-ci
 se font en présence d’une personne du service technique de la piscine.
 Nettoyage
 
-Art. 23 1Le nettoyage des fonds des bassins doit être exécuté au moins deux
-fois par semaine, celui des parois au moins une fois toutes les deux semaines.
+Art. 2321) 1Le nettoyage des fonds des bassins doit être exécuté au moins
+deux fois par semaine, celui des parois au moins une fois toutes les deux
+semaines.
 2
 
 En piscine couverte, la plage des baigneurs est lavée et désinfectée au jet
@@ -432,13 +467,33 @@ pour un nettoyage approfondi.
 
 Pour les piscines à fond mobile, le nettoyage de la partie sous-jacente au
 plancher est obligatoire lors de chaque vidange.
-Art. 25 1Le personnel d’exploitation de la piscine est responsable du bon
+
+17)
+
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+19)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+20)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+21)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+18)
+
+6
+
+731.151
+Responsabilités de Art. 2522) 1Le personnel d’exploitation de la piscine est responsable du bon
+l'exploitant
 fonctionnement et de l'hygiène de l’ensemble des installations.
 2
 
 Il tient à jour le journal d’exploitation de la piscine.
 
-Art. 26 1Le surveillant de bain est chargé de veiller à la sécurité et à la
+Sécurité des
+baigneurs
+
+Art. 2623) 1Le surveillant de bain est chargé de veiller à la sécurité et à la
 discipline des baigneurs.
 2
 
@@ -459,10 +514,11 @@ etc.) puissent être surveillés en permanence.
 Le surveillant de bain en fonction au bord d’un bassin ne sera affecté à
 aucune autre tâche que la surveillance de son bassin et ceci afin d’assurer une
 sécurité optimale des usagers.
-
 6
 
-731.151
+Dans le cas particulier des piscines publiques thérapeutiques avec une
+surveillance et un encadrement médical des baigneurs, les alinéas 1 à 5 ne
+s’appliquent pas.
 Hygiène des
 usagers
 
@@ -471,31 +527,49 @@ affection comportant un risque de contagion, qui présentent des plaies ou dont
 l’hygiène personnelle est insuffisante.
 
 Section 4: Exécution
-Art. 28 1Les contrôles et analyses effectués par le service de la
-consommation ont lieu sans frais si les installations et leur fonctionnement sont
-reconnus conformes.
+Frais
+
+Art. 2824) 1Les contrôles et analyses effectués par le service de la
+consommation et des affaires vétérinaires ont lieu sans frais si les installations
+et leur fonctionnement sont reconnus conformes.
 2
 
 Dans le cas contraire, les frais, ainsi que les nouveaux contrôles et analyses
 rendus nécessaires sont à la charge du propriétaire.
 Fermeture
 
-Art. 29 Le service de la consommation peut ordonner la fermeture immédiate
-de toute piscine présentant un danger pour la santé publique.
+Art. 2925) Le service de la consommation et des affaires vétérinaires peut
+ordonner la fermeture immédiate de toute piscine présentant un danger pour la
+santé publique.
 
 Retrait de
 l'autorisation
 d'exploiter
 
-Art. 30 Lorsqu’un propriétaire de piscine n’exécute pas, dans le délai fixé, les
-travaux ou modifications demandés par le service de la consommation, celui-ci
-peut retirer l’autorisation d’exploiter.
+Art. 3026) Lorsqu’un propriétaire de piscine n’exécute pas, dans le délai fixé,
+les travaux ou modifications demandés par le service de la consommation et
+des affaires vétérinaires, celui-ci peut retirer l’autorisation d’exploiter.
 
+22)
+
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+24)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+25)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+26)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+23)
+
+7
+
+731.151
 CHAPITRE 3
 Plages publiques
 Compétences
 
-Art. 31 1Les communes désignent sur leur territoire les lieux considérés
+Art. 3127) 1Les communes désignent sur leur territoire les lieux considérés
 comme plages publiques au bord des lacs et cours d'eau.
 2
 
@@ -503,8 +577,8 @@ La commission locale de salubrité publique surveille la salubrité des plages
 publiques.
 3
 
-Le service de la consommation est le service technique compétent pour le
-contrôle sanitaire de l'eau des plages publiques.
+Le service de la consommation et des affaires vétérinaires est le service
+technique compétent pour le contrôle sanitaire de l'eau des plages publiques.
 Qualité de l'eau
 
 Art. 32 L'appréciation de la qualité de l'eau est faite sur la base des
@@ -516,22 +590,20 @@ cantonaux de Suisse.
 
 Contrôle
 
-Art. 33 1Les personnes mandatées par le service de la consommation
-procèdent durant la saison de la baignade aux prélèvements et analyses
-d'eaux.
+Art. 3328) 1Les personnes mandatées par le service de la consommation et
+des affaires vétérinaires procèdent durant la saison de la baignade aux
+prélèvements et analyses d'eaux.
 2
 
-Le service de la consommation communique les résultats des analyses aux
-communes et ordonne les mesures à prendre en cas de mauvaise qualité de
-l'eau.
+Le service de la consommation et des affaires vétérinaires communique les
+résultats des analyses aux communes et ordonne les mesures à prendre en
+cas de mauvaise qualité de l'eau.
 Information
 
-Art. 34 Une information sur la qualité de l'eau est faite périodiquement par le
-service de la consommation et est adressée aux communes concernées.
+Art. 3429) Une information sur la qualité de l'eau est faite périodiquement par
+le service de la consommation et des affaires vétérinaires et est adressée aux
+communes concernées.
 
-7
-
-731.151
 CHAPITRE 4
 Étangs publics artificiels biologiques ouverts à la baignade
 Autorités
@@ -559,6 +631,17 @@ diverses
 Art. 38 Par analogie avec les piscines publiques, les articles 28 à 30
 s'appliquent pour les étangs publics artificiels biologiques.
 
+27)
+
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+29)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+28)
+
+8
+
+731.151
 CHAPITRE 5
 Voies de droit
 Recours
@@ -566,16 +649,16 @@ Recours
 Art. 39 Les décisions prises en vertu du présent règlement peuvent faire
 l'objet d'un recours au département puis au Tribunal administratif
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197913).
+du 27 juin 197930).
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 40 Sont abrogés:
-a) le règlement sur les piscines du 8 juillet 197714), et ses normes techniques,
+a) le règlement sur les piscines du 8 juillet 197731), et ses normes techniques,
 du 15 juillet 1977;
-b) l'arrêté concernant le traitement de l'eau des piscines, du 27 janvier 197715).
+b) l'arrêté concernant le traitement de l'eau des piscines, du 27 janvier 197732).
 
 Entrée en vigueur
 
@@ -583,21 +666,21 @@ Art. 41 Le présent règlement entre immédiatement en vigueur. Il sera publié
 dans la Feuille officielle et inséré au Recueil systématique de la législation
 neuchâteloise.
 
-13)
+30)
 
 RSN 152.130
 RLN VI 703
-15)
+32)
 RLN VI 644
-14)
+31)
 
-8
+9
 
 731.151
 ANNEXE 1
 Exigences de qualité de l'eau dans le bassin et exigences
 d'hygiène aux alentours du bassin et dans les locaux des piscines
-publiques
+publiques 33)
 1. Exigences de qualité de l'eau dans le bassin des piscines publiques
 1a) Microbiologie:
 valeurs de tolérance1
@@ -624,29 +707,24 @@ supérieure à 32°C, la teneur en chlore libre doit être maintenue entre
 0,70 et 1,50 mg Cl2/l;
 – chlore combiné: 0,20 mg Cl2/l au maximum;
 – ozone: 0,02 mg/l au maximum (autorisé seulement dans des cas
-spéciaux selon l'ordonnance sur la désinfection et la désinfestation, du 4
-novembre 1981, pour des eaux salines et minérales avec surveillance de
-l'atmosphère du local).
+spéciaux, par exemple pour des piscines ayant des eaux salines ou
+minérales avec surveillance de l’atmosphère du local).
 valeurs de référence2
 – urée :
 < 2,0 mg/l pour les piscines de plein air;
 < 1,0 mg/l pour les piscines couvertes.
-1
-
-:valeur pour laquelle des mesures doivent être prises lorsqu'elle n'est pas
-atteinte;
-
-2
-
-: valeur souhaitable.
-
-9
-
-731.151
 Remarques concernant le point 1:
 Les méthodes du Manuel suisse des denrées alimentaires font référence
-pour les analyses. Au besoin, le service de la consommation désigne les
-méthodes d'analyses à utiliser.
+pour les analyses. Au besoin, le service de la consommation et des affaires
+vétérinaires désigne les méthodes d'analyses à utiliser.
+
+33)
+
+10
+
+Teneur selon A du 16 février 2009 (FO 2009 N°7)
+
+731.151
 Les piscines avec des eaux dites thermales, salines ou minérales doivent
 également répondre aux exigences du point 1. Les composants naturels
 particuliers de ces eaux ne doivent cependant poser aucun problème après
@@ -662,39 +740,53 @@ nombre de baigneurs. Un concept de nettoyage et de désinfection doit être
 par un contrôle visuel critique pour l'appréciation de la propreté des locaux
 et des surfaces. L'efficacité des moyens de nettoyage et de désinfection
 peut être vérifiée à l'aide de contrôles bactériologiques.
+3. Exigences d'hygiène de l’air dans les locaux
+valeurs de tolérance1:
+– Trichloramine: 0,3 mg/m3 au maximum.
+1
 
-10
+: valeur pour laquelle des mesures doivent être prises lorsqu'elle n'est pas
+atteinte;
+
+2
+
+: valeur souhaitable.
+
+11
 
 731.151
 ANNEXE 2
 Exigences de qualité de l'eau dans la zone dévolue à la baignade
-des étangs publics artificiels biologiques
+des étangs publics artificiels biologiques 34)
 1a)
 
 Microbiologie:
 valeurs de tolérance1
 
-– salmonelles: non décelable dans 1000 ml;
-– Escherichia coli: <100 UFC/100 ml (UFC: unités formant des colonies);
-– Pseudomonas aeruginosa: < 10 UFC/100 ml.
+– Entérocoques: < 40 UFC/100 ml (UFC: unités formant des colonies)
+– Escherichia coli: <100 UFC / 100 ml
+– Pseudomonas aeruginosa: < 10 UFC/ 100 ml
 1b)
 
 Physico-chimie:
 valeurs de tolérance1
 
 – limpidité de l'eau suffisante pour voir au moins sur une distance de 2 m
-en profondeur.
-valeurs de référence2
-– phosphore total: 15 μg P/l au maximum.
+en profondeur;
+– phosphore total: 10 µg P/l au maximum;
+– pH: 6 à 9.
 1
 
-:valeur pour laquelle des mesures doivent être prises lorsqu'elle n'est
-pas atteinte;
-2
+: valeur pour laquelle des mesures doivent être prises lorsqu'elle n'est pas
+atteinte
 
-:valeur souhaitable.
+Remarque: les recommandations aux baigneurs, le programme de surveillance
+et les examens spéciaux s’appliquent conformément aux recommandations
+pour l’évaluation hygiénique des étangs de baignade publique aménagés
+artificiellement, du 3 mai 2004, de l’Office fédéral de la santé publique.
 
-Remarque: le service de la consommation peut ordonner au besoin des
-contrôles de paramètres de qualité supplémentaires.
+34)
 
-11
+12
+
+Teneur selon A du 16 février 2009 (FO 2009 N°7)
