@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "191.110"
 title: "Regolamento della legge sulla Chiesa cattolica"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/110349/it"
+version: "2009-02-20"
+source: "https://www.lexfind.ch/tolv/110358/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20631"
 format: "pdf"
 ---
+
+2.3.1.1.1: R della legge sulla Chiesa cattolica - 7 dicembre 2004
 
 2.3.1.1.1
 Regolamento
@@ -177,9 +179,11 @@ Diritto suppletorio
 Art. 16
 Per quanto non disciplinato nel presente capitolo, si applica per analogia la legge organica
 comunale del 10 marzo 1987 (LOC), in modo particolare per:
-a) la data delle Assemblee ordinarie (art. 17 cpv. 1, 2, 4 e 5 e art. 22 LOC);
+[1]
+a) la data delle Assemblee ordinarie (art. 17 cpv. 1 e 2 e art. 22 LOC);
 b) l’ordine del giorno (art. 21 LOC);
-c) l’obbligo di astensione (art. 23 cpv. 2 LOC);
+[2]
+c) ...
 d) il verbale (art. 24 e 25 LOC);
 e) l’ordine nell’Assemblea (art. 27 LOC);
 f) i compiti del presidente (art. 28 LOC);
@@ -233,8 +237,8 @@ Trasmissione delle decisioni all’Ordinario
 1
 Art. 21
 Il Consiglio parrocchiale trasmette all’Ordinario:
-a) le deliberazioni dell’Assemblea parrocchiale, per voto popolare;
 
+a) le deliberazioni dell’Assemblea parrocchiale, per voto popolare;
 b) le decisioni sull’approvazione dei conti preventivi e consuntivi, con allegati i conti;
 c) le decisioni che necessitano del consenso dell’Ordinario.
 2
@@ -288,3 +292,9 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 1° gennaio 2005.
 
 Pubblicato nel BU 2004, 433 e 446.
+
+[1]
+[2]
+
+Lett. modificata dal R 18.2.2009; in vigore dal 20.2.2009 - BU 2009, 131.
+Lett. abrogata dal R 18.2.2009; in vigore dal 20.2.2009 - BU 2009, 131.
