@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/16805/de"
+version: "2009-02-22"
+source: "https://www.lexfind.ch/tolv/16808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens nicht oh
 sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -117,7 +117,7 @@ Redaktion der
 Systematischen Gesetzessammlung
 
 III
-1. 10. 2008 80
+1. 7. 2009 82
 
 leere Seite
 
@@ -202,7 +202,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 15
 
 V
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -354,7 +354,7 @@ Seite
 45
 
 VII
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -489,7 +489,7 @@ Seite
 72
 
 IX
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -657,7 +657,7 @@ Bahnareal (spezielle Bauvorschriften Binninger-, Gartenstrasse). Vom 17. Dezembe
 Titel gekürzt.
 
 XI
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -826,7 +826,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1001,7 +1001,7 @@ Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 186
 
 XV
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1022,6 +1022,8 @@ Nr.
 185
 
 186
+
+187
 
 XVI
 
@@ -1057,6 +1059,8 @@ Vom 4. Juni 2008 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 RRB betreffend Festsetzung eines Bebauungsplans im
 Bereich Lautengartenstrasse, Malzgasse und Beim Goldenen Löwen (Areal Lautengarten).
 Vom 26. Auguste 2008 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+GRB betreffend Bebauungsplan «Hochhauszone Novartis Campus Plus, Teil 1» (Areal Novartis Pharma AG).
+Vom 7. Januar 2009 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 187
 188
@@ -1072,6 +1076,7 @@ Vom 26. Auguste 2008 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 203
 
 205
+206
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
@@ -1133,9 +1138,9 @@ Nr.
 128
 135
 160
-
 XVII
-1. 10. 2008 80
+
+1. 7. 2009 82
 
 730.150
 
@@ -1278,7 +1283,7 @@ Elftausendjungferngässlein / Martinskirchplatz / Eisengasse . .
 124
 XIX
 
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1293,6 +1298,7 @@ Elisabethenstrasse / Sternengasse / Aeschenvorstadt / Henric
 Petri-Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg / Schlachthof (Altes Areal) / Stadtgärtnerei
 (Altes Areal) / Elsässerstrasse / Rheinufer . . . . . . . . . . . . . . . .
+Elsässerstrasse / Hüningerstrasse / Lichtstrasse . . . . . . . . . . . . . .
 Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein / Wasserstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Elsässerstrasse / Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg / Schlachthof
 (Altes Areal) / Stadtgärtnerei (Altes Areal) / . . . . . . . . . . . . .
@@ -1327,6 +1333,7 @@ XX
 31
 177
 114
+187
 81
 114
 
@@ -1415,7 +1422,7 @@ Gellertstrasse / St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee
 57
 
 XXI
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1520,11 +1527,11 @@ Hofweglein / Bürenfluhstrasse / Emil Angst-Strasse / Giornicostrasse / Hochwald
 / Seltisbergerweglein / Zur Gempenfluh / Vorderer Jakobsberg (Gebiet) / Birseckstrasse / Birseckweglein . . . . . . . . . . . .
 Holbeinstrasse / Schertlingasse / Rümelinbachweg . . . . . . . . . . .
 Holeestrasse / Laupenring / Hofstetterstrasse . . . . . . . . . . . . . . .
+Hüningerstrasse / Lichtstrasse / Elsässerstrasse . . . . . . . . . . . . . .
 Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) /
 Milchsuppe (Areal) / Flughafenstrasse / Friedrich MiescherStrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse . . . . . . . . . . . . . . . . . . . . .
 Im Spitzacker / Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Giornicostrasse / Seltisbergerstrasse . . . . . . . .
-
 5)
 
 107
@@ -1547,6 +1554,7 @@ Im Spitzacker / Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Gior
 149
 98
 61
+187
 145
 96
 94
@@ -1555,7 +1563,7 @@ Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
 XXIII
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1648,6 +1656,7 @@ Lautengartenstrasse / St. Alban-Vorstadt / Malzgasse . . . . . . . .
 Lehenmattstrasse / St. Alban-Teich / Sevogelstrasse / Hardstrasse / St. Alban-Ring / Gellert / Zürcherstrasse . . . . . . . . . .
 Lehenmattstrasse / Stadionstrasse / Gellertstrasse / Redingstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lerchenstrasse / Unterer Batterieweg (Areal Lerchenstrasse) .
+Lichtstrasse / Elsässerstrasse / Hüningerstrasse . . . . . . . . . . . . . .
 Lindenhofareal / Münchensteinerstrasse / Nauenstrasse / Lindenhofstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lindenhofstrasse / Lindenhofareal / Münchensteinerstrasse /
 Nauenstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1685,6 +1694,7 @@ Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstr
 18
 73
 176
+187
 137
 137
 138
@@ -1702,9 +1712,9 @@ Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstr
 157
 64
 160
-
 XXV
-1. 10. 2008 80
+
+1. 7. 2009 82
 
 730.150
 
@@ -1845,7 +1855,7 @@ Picassoplatz (Liegenschaft Nr. 8) / Dufourstrasse / Brunngässlein . . . . . . .
 Siehe Fussnote 5.
 
 XXVII
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -1987,7 +1997,7 @@ Hauensteinstrasse / Im Sesselacker . . . . . . . . . . . . . . . . . . . . . .
 96
 
 XXIX
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2138,7 +2148,7 @@ SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 . . . . . . .
 Siehe Fussnote 5.
 
 XXXI
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2280,7 +2290,7 @@ Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
 66
 
 XXXIII
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2396,7 +2406,7 @@ Nr.
 86
 
 XXXV
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2508,7 +2518,7 @@ Nr.
 117
 
 XXXVII
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2630,7 +2640,7 @@ Nr.
 117
 
 XXXIX
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2744,7 +2754,7 @@ Nr.
 172
 
 XLI
-1. 10. 2008 80
+1. 7. 2009 82
 
 730.150
 
@@ -2847,7 +2857,7 @@ Nr.
 153
 
 XLIII
-1. 10. 2008 80
+1. 7. 2009 82
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -2887,7 +2897,7 @@ Ziff. V: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam
 seit 30. 8. 1990).
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -2942,7 +2952,7 @@ Jetzt: SNCF.
 Ziff. 2 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3014,7 +3024,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3094,7 +3104,7 @@ Durch Neuparzellierung entstanden aus der Parzelle 15436 die Parzellen 1948,
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3148,7 +3158,7 @@ Ziff. 5 dahingefallen durch die Revision der §§ 3 (in der Fassung des G vom
 20. 10. 1977), 3a (in der Fassung des GRB vom 17. 10 1985) und 4 (in der Fassung des GRB vom 17. 10 1985) des Anhangs zum Hochbautengesetz.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3233,7 +3243,7 @@ Ziff. 3 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3297,7 +3307,7 @@ Bd. 48, 1966–1968, S. 918).
 Ziff. 3 lit. d in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 13
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3364,7 +3374,7 @@ und der einheitlichen breiten Vorgärten gewährleistet bleibt.
 Dieser Beschluss ist zu publizieren.
 
 15
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3421,7 +3431,7 @@ Heute: Bollwerk-Promenade.
 2)
 
 17
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3472,7 +3482,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 19
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3530,7 +3540,7 @@ Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 21
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3615,7 +3625,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 23
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3692,7 +3702,7 @@ vom 29. 4. 2003).
 Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 25
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3760,7 +3770,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 27
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3828,7 +3838,7 @@ Abs. 2 Ziff. 2: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 Abs. 2 Ziff. 5 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 29
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3899,7 +3909,7 @@ Ziff. 1 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 2 in der Fassung des GRB vom 22. 10. 1986.
 
 31
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -3953,7 +3963,7 @@ Abs. 2 Ziff. 7 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 33
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4026,7 +4036,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 20. 8. 1990).
 
 35
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4114,7 +4124,7 @@ vom 30. 3. 1972 beziehen (CG 50, 1972–1974, S. 149).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 37
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4176,7 +4186,7 @@ KtBl 1987 I 425).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 39
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4238,7 +4248,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 41
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4304,7 +4314,7 @@ Ziff. 2 lit. d neu eingefügt durch GRB vom 11. 2. 1988.
 2)
 
 43
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4362,7 +4372,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 45
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4438,7 +4448,7 @@ Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 47
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4509,7 +4519,7 @@ Das Bauinspektorat kann ausnahmsweise nach Anhörung des Vermessungsamtes eine �
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 49
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4586,7 +4596,7 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 § 12 eingefügt durch V vom 26. 4. 1969.
 
 51
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4637,7 +4647,7 @@ Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 53
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4726,7 +4736,7 @@ Ziff. 3 lit. f eingefügt durch GRB vom 21. 12. 1972.
 Ziff. 3 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 55
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4809,7 +4819,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 57
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4895,7 +4905,7 @@ Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit «Nr. 91 neu» bezeichn
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 59
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -4967,7 +4977,7 @@ KtBl 1987 I 425).
 Ziff. 3 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 61
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5031,7 +5041,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 63
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5083,7 +5093,7 @@ Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 1990).
 
 65
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5148,7 +5158,7 @@ Ziff. 2 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 Abs. 2 redaktionell ergänzt.
 
 67
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5205,7 +5215,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 69
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5277,7 +5287,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 71
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5327,7 +5337,7 @@ GRB vom 10. April 1969
 Aufgehoben durch Ziff. 1 des GRB Nr. 149 vom 17. 4. 1996.
 
 73
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5362,7 +5372,7 @@ Ziff. 1: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 75
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5425,7 +5435,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 77
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5491,7 +5501,7 @@ k) Einfriedigungen und Hecken dürfen das Landschaftsbild nicht beeinträchtigen
 übersteigen.
 
 79
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5545,7 +5555,7 @@ Ziff. 5: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 81
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5596,7 +5606,7 @@ GRB vom 18. Mai 1972
 Aufgehoben durch Ziff. 4 des GRB Nr. 144 vom 15. 12. 1994.
 
 83
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5659,7 +5669,7 @@ acht Geschosse festgesetzt (CG Bd. 52, 1978–1980, S. 440).
 Ziff. 1 lit. b: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 85
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5727,7 +5737,7 @@ nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 87
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5810,7 +5820,7 @@ nicht für die Gebiete zwischen Grenzacherweg / Unterm Schellenberg und
 Mühlestieg inklusive Fortsetzung bis Wenkenstrasse.
 
 89
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5866,7 +5876,7 @@ SG 724.100.
 2)
 
 91
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5917,7 +5927,7 @@ Die bereits erstellten zwei Gruppen von aneinandergebauten Einfamilienhäusern a
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 93
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -5970,7 +5980,7 @@ Durchführung einer Landumlegung überbaut werden. Ausnahmsweise kann das Bauins
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 95
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6002,7 +6012,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 97
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6068,7 +6078,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 99
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6139,7 +6149,7 @@ Dabei sind die Grundsätze des «Konzeptes 86» streng anzuwenden. Die günstige
 nördliche und die südliche Zonengrenze sowie die Bau- und Strassenlinien in geringem Umfang anzupassen.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 101
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6208,7 +6218,7 @@ der Viaduktstrasse und der Margarethenbrücke eine Änderung der Zonengrenzen be
 17. 12. 1987 den neuen Zonengrenzen angepasst (KtBl 1989 I 742).
 
 103
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6292,7 +6302,7 @@ SG 724.100.
 2)
 
 105
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6329,7 +6339,7 @@ GRB vom 20. April 1988
 Aufgehoben durch Ziff. III des GRB Nr. 182 vom 12. 3. 2008.
 
 107
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6396,7 +6406,7 @@ nicht übersteigen; sie ist dauernd dem Gemeingebrauch offenzuhalten. Das zustä
 wird.
 
 109
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6463,7 +6473,7 @@ Wirksam seit 8. 12. 1991.
 2)
 
 111
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6521,7 +6531,7 @@ Ziff. 5: Gemeint ist die eidgenössische Lärmschutzverordnung (SR 814.4).
 Wirksam seit 26. 1. 1992.
 
 113
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6615,7 +6625,7 @@ Dieser Beschluss ist zu publizieren; er wird sofort wirksam.2)
 Wirksam seit 19. 1. 1992.
 
 115
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6669,7 +6679,7 @@ SG 730.100.
 Wirksam seit 21. 2. 1993.
 
 117
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6757,7 +6767,7 @@ einzureichen.
 SG 730.100.
 
 119
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6821,7 +6831,7 @@ SG 730.100.
 Wirksam seit 14. 8. 1994.
 
 121
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6914,7 +6924,7 @@ maximale Gebäudehöhe wird auf Kote 333,50 m ü. M. festgesetzt
 287,00 m ü. M. festgesetzt.
 
 123
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6972,7 +6982,7 @@ SG 730.100.
 Wirksam seit 30. 4. 1995.
 
 125
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -6992,7 +7002,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 127
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7077,7 +7087,7 @@ Ziff. 2.3.: Siehe Fussnote 5.
 3)
 
 129
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7166,7 +7176,7 @@ SG 730.100.
 GRB Nr. 105.
 
 131
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7219,7 +7229,7 @@ SG 730.100.
 Wirksam seit 3. 6. 1996.
 
 133
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7288,7 +7298,7 @@ seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 Wirksam seit 21. 7. 1996.
 
 135
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7368,7 +7378,7 @@ SG 730.100.
 Wirksam seit 27. 4. 1997.
 
 137
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7443,7 +7453,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7513,7 +7523,7 @@ Wirksam seit 3. 2. 2000.
 3)
 
 141
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7583,7 +7593,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 25. 6. 2000.
 
 143
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7658,7 +7668,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7699,7 +7709,11 @@ Strassenebene eine Durchfahrtshöhe von min. 4,5 Metern freizuhalten.
 für die Öffentlichkeit dauernd zugänglich zu halten.
 3.7 Am nördlichen Rand entlang der Meret Oppenheim-Strasse ist,
 wo dies nicht durch bestehende Bauten verhindert wird, eine
-Baumreihe anzupflanzen. Die Bäume unterstehen dem Baumschutz gemäss § 12 des Baumgesetzes, dürfen jedoch im öffentlichen Interesse eines Vollausbaus des Geleisefeldes wieder entfernt werden.
+Baumreihe anzupflanzen. Die Bäume unterstehen dem Baumschutz gemäss § 12 des Baumgesetzes2a), dürfen jedoch im öffentlichen Interesse eines Vollausbaus des Geleisefeldes wieder entfernt werden.
+
+2a)
+
+Ziff. 3.7: Titel neu: Baumschutzgesetz (BSchG).
 
 146
 
@@ -7732,7 +7746,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7797,7 +7811,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7887,7 +7901,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -7944,7 +7958,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8009,7 +8023,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8087,7 +8101,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8146,7 +8160,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8212,7 +8226,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8300,7 +8314,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8367,7 +8381,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8425,7 +8439,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8501,7 +8515,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8566,8 +8580,9 @@ einer zwingend einzuhaltenden Gebäudehöhe von 16 m zu erstellen.
 Im Baubereich J2 sind Bauten mit 4 Vollgeschossen und 13 m Gebäudehöhe zulässig. Im Bereich J3 sind Bauten bis zu 3 Vollgeschossen
 und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
+
 171
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8638,7 +8653,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8712,7 +8727,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8766,7 +8781,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8823,7 +8838,7 @@ unterliegt dem fakultativen Referendum.3)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8884,7 +8899,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -8965,7 +8980,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9023,7 +9038,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 1. 2009 81
+1. 1. 2010 83
 
 177
 Basel
@@ -9100,7 +9115,7 @@ SG 730.100.
 Wirksam seit 4. 3. 2007.
 
 187
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9141,9 +9156,9 @@ Wirksam seit 30. 5. 2007.
 
 188
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
 
-Hochbauten
+730.150
 
 180
 Basel
@@ -9180,11 +9195,11 @@ nur nach Absprache mit den zuständigen Stellen und unter Einbezug einer entspre
 SG 730.100.
 
 189
-1. 1. 2009 81
-
-Spezielle Bauvorschriften / Bebauungspläne
+1. 1. 2010 83
 
 730.150
+
+Hochbauten
 
 f) Die Erschliessung des Areals, insbesondere des unterirdischen
 Parkings hat über die bestehende Rampe auf der Parzelle 5/0847
@@ -9244,7 +9259,7 @@ zu berücksichtigen.
 SG 730.100.
 
 191
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9297,7 +9312,11 @@ Angenommen in der Volksabstimmung vom 23. 9. 2007.
 Wirksam seit 24. 9. 2007.
 
 193
-1. 1. 2009 81
+1. 1. 2010 83
+
+730.150
+
+Hochbauten
 
 182
 Basel
@@ -9334,6 +9353,10 @@ SG 730.100.
 
 194
 
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
 d) Im Baubereich B1 sind zwei, die Baubereiche A und C verbindende Obergeschosse inklusive einer vertikalen Öffnung zulässig.
 Statisch bedingte Stützen auf dem Messeplatz können ausnahmsweise zugelassen werden. Das Lichtraumprofil zwischen Messeplatz und unterkant Decke des Baubereichs B darf das Mass
 266,90 m ü.M. (10 m im Licht) nicht unterschreiten. Der Baubereich B2 verbindet die Messehalle mit der Liegenschaft Messeplatz 21, 22 und 25 (Kongresszentrum).
@@ -9364,7 +9387,11 @@ eingehalten werden. Auf dem Dach ist eine Photovoltaik-Anlage
 vorzusehen.
 
 195
-1. 1. 2009 81
+1. 1. 2010 83
+
+730.150
+
+Hochbauten
 
 k) Die durch den Messeneubau wegfallenden Bäume und Grünflächen müssen vollständig ersetzt werden, und zwar soweit möglich
 im Freiflächenbereich I oder, soweit dies nicht möglich ist, soweit
@@ -9401,7 +9428,12 @@ vi.
 vii.
 
 viii.
+
 196
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
 
 ix. publikation und referendum
 Dieser Beschluss ist zu publizieren. Er ist der Gesamtheit der Stimmberechtigten zur Annahme oder Verwerfung vorzulegen.3) Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der
@@ -9418,11 +9450,11 @@ Angenommen in der Volksabstimmung vom 1. 6. 2008.
 Wirksam seit 1. 10. 2008.
 
 197
-1. 1. 2009 81
-
-Spezielle Bauvorschriften / Bebauungspläne
+1. 1. 2010 83
 
 730.150
+
+Hochbauten
 
 183
 Basel
@@ -9460,9 +9492,9 @@ SG 730.100.
 
 198
 
-730.150
+Spezielle Bauvorschriften / Bebauungspläne
 
-Hochbauten
+730.150
 
 3. Das zuständige Departement kann ausnahmsweise Abweichungen
 vom Bebauungsplan und den Vorschriften zulassen, sofern die Gesamtkonzeption des Bebauungsplans nicht beeinträchtig wird.
@@ -9480,7 +9512,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 29. 6. 2008.
 
 199
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9562,7 +9594,7 @@ d) Die Höhendifferenz zwischen dem Firmengelände und der Wettsteinallee ist du
 dem Areal auszugleichen.
 
 201
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9633,7 +9665,7 @@ SG 730.100.
 SG 610.100.
 
 203
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.150
 
@@ -9698,4 +9730,64 @@ SG 730.100.
 Wirksam seit 7. 9. 2008.
 
 205
-1. 1. 2009 81
+1. 1. 2010 83
+
+730.150
+
+Hochbauten
+
+187
+Basel
+Hochhauszone Novartis Campus Plus, Teil 1
+Elsässerstrasse / Hüningerstrasse / Lichtstrasse
+(Areal Novartis Pharma AG)
+GRB vom 7. Januar 2009
+Der Grosse Rat des Kantons Basel Stadt, gestützt auf § 105 des Bauund Planungsgesetzes vom 17. November 19991) und auf § 11 des Umweltschutzgesetzes vom 7. Oktober 19832) und nach Einsichtnahme in
+den Ratschlag des Regierungsrates Nr. 08.0990.01 vom 1. Juli 2008
+sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+08.0990.02 vom 10. Dezember 2008, beschliesst:
+I.
+Zonenänderung
+Der Zonenänderungsplan Nr. 13'211 des Hochbau- und Planungsamts vom 2. April 2008 wird verbindlich erklärt.
+II.
+Bebauungsplan
+1. Der Bebauungsplan Nr. 13'212 des Hochbau- und Planungsamts
+vom 1. April 2008 wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1 Baubereich H1
+Innerhalb des Baubereichs H1 dürfen im Endzustand gesamthaft zwei Hochhäuser mit einer maximalen Wandhöhe von
+120 m (378 m.ü.M.) gebaut werden. Die Hochhäuser sind so zu
+planen und im Baubegehren zu dokumentieren, dass ein ausreichender Schutz vor Störfalleinwirkungen aus der direkten Nachbarschaft gewährleistet ist.
+2.2 Aufbauten
+Die maximale Gebäudehöhe der Baufelder darf nur durch unbeachtliche Bauteile wie technische Aufbauten und Fluchttreppenhäuser überragt werden. Diese sind ab den Gebäudefluchten innerhalb der 45° Dachprofillinie anzuordnen.
+2.3 Übrige Fläche
+Für die im Bebauungsplan grau dargestellte Fläche wird die
+Festsetzung eines Bebauungsplans in einem weiteren Nutzungsplanverfahren vorbehalten.
+
+1)
+2)
+
+SG 730.100.
+SG 780.100.
+
+206
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+III.
+IV.
+V.
+VI.
+Publikation und Referendum
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam.3)
+
+3)
+
+Wirksam seit 22. 2. 2009.
+
+207
+1. 1. 2010 83
