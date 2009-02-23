@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.04"
 title: "Règlement sur les vins genevois"
 lang: "fr"
-version: "2008-06-10"
-source: "https://www.lexfind.ch/tolv/176804/fr"
+version: "2009-02-24"
+source: "https://www.lexfind.ch/tolv/176805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31539"
 format: "pdf"
 ---
@@ -34,12 +34,11 @@ Art. 2 Champ d’application
 1 Le présent règlement s’applique à toute production issue de vignes à vocation vinicole commerciale, situées sur le territoire du canton et recensées dans le cadastre viticole.
 2 Demeure exceptée la récolte des exploitants possédant moins de 200 m 2 , destinée à leur consommation personnelle.
 Art. 3 Autorités compétentes
-1 Le département du territoire (ci-après : le département) est l'autorité compétente pour contrôler l'application du présent règlement, sous réserve des compétences attribuées au
+1 Le département du territoire (ci-après : département) est l'autorité compétente pour contrôler l'application du présent règlement, sous réserve des compétences attribuées au
 département de l'économie et de la santé,plus particulièrement au service de la consommation et des affaires vétérinaires. (4)
-Service de l’agriculture
-
-2 Le département, pour lui le service de l’agriculture (ci-après : le service), est plus particulièrement chargé de contrôler les conditions générales de la production. A ce titre, il tient à
-jour le cadastre des appellations et le registre des vignes et fixe les droits de production pour chaque exploitant. Il élabore les statistiques de production.
+Direction générale de l’agriculture(5)
+2 Le département, soit pour lui la direction générale de l’agriculture (5) (ci‑après : la direction générale (5)), est plus particulièrement chargé de contrôler les conditions générales de la
+production. A ce titre, il tient à jour le cadastre des appellations et le registre des vignes et fixe les droits de production pour chaque exploitant. Il élabore les statistiques de production.
 Service de la consommation et des affaires vétérinaires
 
 3 Le service de la consommation et des affaires vétérinaires exerce la surveillance du contrôle de la vendange et de l'encavage. Il vérifie le classement de la vendange et le respect
@@ -582,20 +581,20 @@ Art. 14 Livre de cave
 
 Section 2 Opérations précédant la vendange
 Art. 15 Registre des vignes
-1 Le service établit annuellement un registre des vignes destiné à fixer les droits de production et d’appellation pour chaque exploitant.
-2 A cette fin, chaque exploitant doit fournir au service, sur une formule ad hoc, les données suivantes :
+1 La direction générale (5) établit annuellement un registre des vignes destiné à fixer les droits de production et d’appellation pour chaque exploitant.
+2 A cette fin, chaque exploitant doit fournir à la direction générale (5), sur une formule ad hoc, les données suivantes :
 a) son nom et celui du propriétaire foncier;
 b) les indications cadastrales (folio, numéro de la parcelle, surface totale en ares, commune, lieu-dit);
-c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 
+c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 d) l’année de plantation ou d’arrachage;
 e) le cépage;
 f) l’appellation;
 g) à des fins statistiques, la densité de plantation, le porte-greffe et le système de culture peuvent également être réclamés.
 3 Ces données doivent être communiquées au plus tard le 31 mars de chaque année. Passé ce délai, les déclarations ne sont plus prises en considération.
-4 Le service peut en tout temps procéder au contrôle de l’exactitude des renseignements fournis.
+4 La direction générale (5) peut en tout temps procéder au contrôle de l’exactitude des renseignements fournis.
 Art. 16 Droits de production
-1 Le service transmet chaque année à l’exploitant :
+1 La direction générale (5) transmet chaque année à l’exploitant :
 a) une copie de son registre des vignes, au plus tard le 31 mai;
 b) ses droits potentiels de production, par catégorie, par appellation et par cépage, au plus tard le 31 juillet.
 2 Les attestations de droits de production sont délivrées sur la base des indications figurant dans le registre des vignes pour les parcelles destinées à la production vinicole. Elles
@@ -604,8 +603,8 @@ précisent notamment la production maximale autorisée.
 maximale autorisée. Les droits de production correspondants doivent être renvoyés par l'exploitant au service de la consommation et des affaires vétérinaires, accompagnés d'une
 déclaration de récolte en kilos, au plus tard le 10 novembre.(4)
 Art. 17 Division des droits de production
-1 La division des droits de production doit être demandée au service par l’exploitant, s’il entend, pour une même attestation, soit utiliser plus d’une appellation ou désignation, soit livrer
-du raisin auprès de plusieurs encaveurs.
+1 La division des droits de production doit être demandée à la direction générale (5) par l’exploitant, s’il entend, pour une même attestation, soit utiliser plus d’une appellation ou
+désignation, soit livrer du raisin auprès de plusieurs encaveurs.
 2 La division est possible pendant toute la durée des vendanges, mais en aucun cas au-delà de la date de remise de la déclaration d’encavage (10 novembre).
 Art. 18 Dépôt des droits de production
 1 Aucune livraison de vendange ne peut être faite sans le dépôt préalable, auprès de l’encaveur, de l’attestation du droit de production correspondant au lot de vendange. Cette
@@ -672,12 +671,12 @@ Art. 26 Stocks de vins
 1 Les encaveurs établissent annuellement, au 31 décembre, un inventaire des stocks de vins genevois.
 2 Tous les encaveurs domiciliés sur le territoire du canton ou en dehors de ce dernier sont soumis à cette déclaration obligatoire, dès qu’ils disposent de vins issus de vendanges
 genevoises.
-3 L’état des stocks doit être communiqué au service sur une formule ad hoc au plus tard le 15 du mois qui suit la date de référence de l’inventaire.
+3 L’état des stocks doit être communiqué à la direction générale (5) sur une formule ad hoc au plus tard le 15 du mois qui suit la date de référence de l’inventaire.
 4 Les données individuelles recueillies sont confidentielles et ne peuvent en aucun cas être transmises à des tiers.
 5 Une récapitulation globale, sans références personnelles, est remise aux organisations professionnelles intéressées et aux encaveurs soumis à la déclaration; elle peut être librement
-diffusée.
 
-6 Le service peut solliciter l’établissement d’un deuxième inventaire au 30 juin.
+diffusée.
+6 La direction générale (5) peut solliciter l’établissement d’un deuxième inventaire au 30 juin.
 
 Titre III Appellations et désignations des vins
 Chapitre I Vins de catégorie I (vins d’appellation d’origine contrôlée)
@@ -698,7 +697,7 @@ Les vins destinés à être mis au bénéfice d’une appellation d’origine co
 Art. 30 Commission de dégustation des AOC
 1 La commission AOC est compétente pour procéder à l’analyse et à la dégustation des vins.
 2 Elle s’organise librement, désigne son président et son secrétariat et fixe en principe 4 séances de dégustation, réparties dans l’année.
-3 Elle tient un procès-verbal de ses séances, qui est transmis, dans les 15 jours, au service de la consommation et des affaires vétérinaires et au service. (4)
+3 Elle tient un procès-verbal de ses séances, qui est transmis, dans les 15 jours, au service de la consommation et des affaires vétérinaires et à la direction générale (5).(4)
 Art. 31 Echantillons
 1 La commission AOC déguste annuellement au minimum 80 vins, sélectionnés en fonction d’un programme qu’elle a préétabli.
 2 L’encaveur dont le vin a été sélectionné, ou, en cas de vente en vrac, le détenteur du vin, sont tenus de le présenter à l’une des 4 séances prévues dans l’année.
@@ -771,15 +770,15 @@ autres cépages
 70 hl/hectare.
 
 Art. 40 Délimitation des périmètres
-Les exploitants souhaitant inscrire une parcelle dans le cadastre des AOC Premier cru doivent formuler une demande auprès du service, accompagnée d’un projet de périmètre et d’une
-proposition d’appellation.
+Les exploitants souhaitant inscrire une parcelle dans le cadastre des AOC Premier cru doivent formuler une demande auprès de la direction générale (5) , accompagnée d’un projet de
+périmètre et d’une proposition d’appellation.
 Art. 41 Critères justifiant l’inclusion d’une parcelle dans un périmètre AOC Premier cru
 1 Le périmètre nécessaire pour l’obtention d’une appellation doit avoir en principe une surface totale minimale de 1 hectare, si possible d’un seul tenant.
 2 Seules peuvent être prises en considération les parcelles orientées du nord-est au nord-ouest en passant par le sud, à l’exclusion de celles qui sont orientées au nord.
 3 Le sol doit être favorable à la culture de la vigne.
 4 La délimitation du périmètre doit tenir compte de la configuration du terrain, des limites parcellaires, ainsi que, si elles existent, des limites naturelles, telles que routes, ruisseaux,
-haies, bois ou ravins.
 
+haies, bois ou ravins.
 5 Le cordon porteur ne doit pas être placé à plus de 70 cm du sol.
 6 Pour une désignation « côte », le vignoble doit présenter une pente moyenne minimale de 10%.
 7 Pour une désignation « coteau », le vignoble doit être situé sur le versant d’une colline reconnue comme telle par sa configuration géographique.
@@ -846,7 +845,7 @@ Les vins issus de raisins provenant de vignes situées sur deux communes contigu
 Art. 49 Périmètres délimités (AOC régionale)
 1 Les exploitants d’une même région, formée d’une ou plusieurs communes, peuvent s’entendre pour délimiter, sur des plans, des périmètres donnant droit à une appellation régionale
 (par exemple : Lully, Peissy, Sionnet) ou à l’appellation de l’une des communes concernées.
-2 Ces plans sont établis par le service à la demande des exploitants.
+2 Ces plans sont établis par la direction générale (5) à la demande des exploitants.
 3 Les périmètres prévus ne peuvent, ni entièrement ni partiellement, se superposer.
 Art. 50 Procédure
 1 Les plans, après avoir été soumis à la commission du cadastre pour préavis, sont mis à l’enquête publique pendant 30 jours par publication dans la Feuille d’avis officielle.
@@ -908,8 +907,8 @@ a) des vins rouges conformément à l’ordonnance;
 b) des vins blancs avec un vin blanc suisse de catégorie I.
 
 Chapitre II Vins de catégories II et III (vins avec indication de provenance et vins sans appellation d’origine,
-ni indication de provenance)
 
+ni indication de provenance)
 Art. 57 Teneur minimale en sucre
 Les teneurs minimales en sucre des vins des catégories II et III sont fixées par l’ordonnance sur le vin.
 Art. 58 Limitation de la production
@@ -954,7 +953,7 @@ Art. 66 Sanctions
 Les infractions au présent règlement sont passibles des peines pénales prévues au chapitre VII de la loi fédérale sur les denrées alimentaires et les objets usuels, du 9 octobre 1992.
 Les articles 30 à 33 de la loi sur la viticulture, du 17 mars 2000, sont réservés.
 Art. 67 Emolument
-Le service perçoit l’émolument suivant pour chaque vin dégusté par la commission AOC :
+La direction générale (5) perçoit l’émolument suivant pour chaque vin dégusté par la commission AOC :
 a) vin sélectionné : 100 F;
 b) demande spontanée de l’encaveur : 150 F.
 Art. 68 Clause abrogatoire
@@ -965,12 +964,12 @@ Livre de cave
 1 Les encaveurs disposent d’un délai jusqu’au 31 juillet 2000 pour établir leur livre de cave. Celui-ci doit indiquer les volumes stockés au 30 juin 2000.
 Vins issus de vignes situées en zone frontalière
 
-2 Jusqu'au 31 décembre 2009, les vins issus des vignes situées dans la zone frontalière, dont les propriétaires ou usufruitiers sont domiciliés en Suisse, au sens de la loi fédérale sur
+2 Jusqu'au 31 décembre 2007, les vins issus des vignes situées dans la zone frontalière, dont les propriétaires ou usufruitiers sont domiciliés en Suisse, au sens de la loi fédérale sur
 les douanes, du 1er octobre 1925, peuvent :
-a) bénéficier de l'appellation d'origine contrôlée Genève, pour autant qu'ils respectent, en particulier, les exigences prévues pour cette appellation figurant dans le titre III, chapitre
-I, du présent règlement, dont les autres dispositions sont applicables pour le surplus;
+a) bénéficier de l'appellation d'origine Genève, pour autant qu'ils respectent, en particulier, les exigences prévues pour l'AOC Genève, figurant dans le titre III, chapitre I, section 5
+du présent règlement, dont les autres dispositions sont applicables pour le surplus, à l'exception de la section relative à la dégustation;
 b) bénéficier d'une indication de provenance (catégorie II) ou d'une désignation vin blanc, vin rouge (catégorie III), pour autant qu'ils respectent, en particulier, les exigences
-prévues dans le titre III, chapitre II, du présent règlement, dont les autres dispositions sont applicables pour le surplus.(5)
+prévues dans le titre III, chapitre II, du présent règlement, dont les autres dispositions sont applicables pour le surplus.(2)
 
 RSG
 
@@ -992,17 +991,17 @@ Entrée en vigueur
 23.06.2004
 28.02.2006
 10.12.2007
-02.06.2008
+24.02.2009
 
 03.08.2000
 01.07.2004
 28.02.2006
 01.01.2008
-10.06.2008
+24.02.2009
 
 Modifications :
 1. n.t. : 11/1
 2. n.t. : 69/2
 3. n.t. : rectification selon 7C/1, B 2 05 (3)
 4. n.t. : 3/1, 3/3, 16/3, 19/a, 21, 22, 23/3, 24, 30/3, 36/1, 37 (note), 37/2
-5. n.t. : 69/2
+5. n.t. : rectification selon 7C/1, B 2 05 (3/2, 15/1, 15/2, 15/4, 16/1, 17/1, 26/3, 26/6, 30/3, 40, 49/2, 67)
