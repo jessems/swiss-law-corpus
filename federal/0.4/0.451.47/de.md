@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "2006-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-de-pdf-a.pdf"
+version: "2009-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20090226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20090226-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Den Haag am 15. August 1996
 Von der Schweiz unterzeichnet am 15. Oktober 19962
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 22. August 2006)
+(Stand am 26. Februar 2009)
 
 Die Vertragsparteien –
 eingedenk dessen, dass das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten von 19793 ermutigt, auf internationaler Ebene gemeinsame
@@ -80,7 +80,7 @@ Art. I
 Geltungsbereich, Begriffsbestimmungen und Auslegung
 
 1. Der geographische Geltungsbereich dieses Abkommens ist das Gebiet der Wandersysteme der wandernden Wasservögel Afrikas und Eurasiens, wie es in Anhang 1
-dieses Abkommens festgehalten und im folgenden als «Abkommensgebiet» bezeichnet wird.
+dieses Abkommens festgehalten und im Folgenden als «Abkommensgebiet» bezeichnet wird.
 2. Im Sinne dieses Abkommens:
 (a) bedeutet «Übereinkommen» das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten von 1979;
 (b) bedeutet «Sekretariat des Übereinkommens» die gemäss Artikel IX des
@@ -103,8 +103,7 @@ Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 0.451.47
 
 (g) Im Weiteren haben die in Artikel I Absatz 1 Buchstaben (a) bis (k) des
-Übereinkommens festgelegten Begriffe in diesem Abkommen mutatis
-mutandis dieselbe Bedeutung.
+Übereinkommens festgelegten Begriffe in diesem Abkommen mutatis mutandis dieselbe Bedeutung.
 3. Dieses Abkommen ist ein Abkommen im Sinne des Artikels IV Absatz 3 des
 Übereinkommens.
 4. Die Anhänge zu diesem Abkommen sind integrierender Bestandteil desselben.
@@ -160,8 +159,7 @@ und Tiere schaden sollte; wenn nichtheimische wandernde Wasservogelarten
 bereits eingebürgert worden sind, treffen die Vertragsparteien alle geeigneten Massnahmen, um zu verhindern, dass diese Arten zu einer potentiellen
 Bedrohung für heimische Arten werden;
 (h) die Erforschung der Biologie und Ökologie der wandernden Wasservögel
-einschliesslich der Harmonisierung der Forschungs- und Überwachungsmethoden und gegebenenfalls der Einrichtung gemeinsamer oder kooperativer
-Forschungs- und Überwachungsprogramme in die Wege leiten oder unterstützen;
+einschliesslich der Harmonisierung der Forschungs- und Überwachungsmethoden und gegebenenfalls der Einrichtung gemeinsamer oder kooperativer Forschungs- und Überwachungsprogramme in die Wege leiten oder unterstützen;
 (i)
 
 ihren Ausbildungsbedarf vor allem in Bezug auf die Untersuchungen von
@@ -221,8 +219,7 @@ wird auf der ersten Tagung der Versammlung der Vertragsparteien festgelegt
 und nach Bedarf an einer darauf folgenden Tagung der Versammlung der
 Vertragsparteien revidiert. Jeder Bericht wird dem Sekretariat spätestens
 einhundertzwanzig Tage vor der ordentlichen Tagung der Versammlung der
-Vertragsparteien, für die er erarbeitet wurde, unterbreitet, und das Sekretariat des Abkommens stellt allen anderen Vertragsparteien umgehend eine
-Kopie des Berichtes zu.
+Vertragsparteien, für die er erarbeitet wurde, unterbreitet, und das Sekretariat des Abkommens stellt allen anderen Vertragsparteien umgehend eine Kopie des Berichtes zu.
 2. (a) Jede Vertragspartei leistet einen Beitrag zum Budget des Abkommens gemäss dem von den Vereinten Nationen festgelegten Beitragsschlüssel. Keine
 Vertragspartei, die ein Arealstaat ist, kann zu einem Beitrag verpflichtet
 werden, der höher ist als 25 % des Gesamtbudgets. Keine Organisation der
@@ -263,15 +260,14 @@ Bereichen oder in der Erforschung der wandernden Wasservögel fachlich qualifizi
 sind, können ebenfalls durch Beobachter auf den Tagungen der Versammlung der
 Vertragsparteien vertreten sein, insofern sich nicht mindestens ein Drittel der anwesenden Vertragsparteien dagegen ausspricht.
 5. Nur die Vertragsparteien haben ein Stimmrecht. Jede Vertragspartei hat eine
-Stimme, aber Organisationen der regionalen Wirtschaftsintegration , die Vertragsparteien dieses Abkommens sind, üben in den in ihre Zuständigkeit fallenden Angelegenheiten ihr Stimmrecht mit einer Stimmenzahl aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Abkommens sind. Die
-6
+Stimme, aber Organisationen der regionalen Wirtschaftsintegration , die Vertragsparteien dieses Abkommens sind, üben in den in ihre Zuständigkeit fallenden Angelegenheiten ihr Stimmrecht mit einer Stimmenzahl aus, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien des Abkommens sind. Die Organisa6
 
 Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
 0.451.47
 
-Organisationen der regionalen Wirtschaftsintegration üben ihr Stimmrecht nicht aus,
-wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
+tionen der regionalen Wirtschaftsintegration üben ihr Stimmrecht nicht aus, wenn
+ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt.
 6. Sofern in diesem Abkommen nichts anderes vorgesehen ist, werden die Beschlüsse der Versammlung der Vertragsparteien durch Konsens oder, wenn kein
 Konsens erzielt werden kann, mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien angenommen.
 7. Auf ihrer ersten Tagung wird die Versammlung der Vertragsparteien:
@@ -317,8 +313,7 @@ Verteilung verschiedene Regionen des Abkommensgebiets vertreten;
 (b) einem Vertreter der Internationalen Union für die Erhaltung der Natur und
 der natürlichen Hilfsquellen (IUCN), einem Vertreter des Internationalen
 Büros für Wasservogel- und Feuchtgebietforschung (IWRB) und einem Vertreter des Internationalen Jagdrats zur Erhaltung des Wildes (CIC);
-(c) je einem Sachverständigen aus folgenden Bereichen: Agrarwirtschaft,
-Management der Wildbestände, Umweltrecht.
+(c) je einem Sachverständigen aus folgenden Bereichen: Agrarwirtschaft, Management der Wildbestände, Umweltrecht.
 Das Verfahren für die Ernennung der Sachverständigen, die Dauer ihres Mandats
 und das Verfahren für die Ernennung des Vorsitzenden des Fachausschusses werden
 von der Versammlung der Vertragsparteien bestimmt. Der Vorsitzende kann höchstens vier Beobachter aus internationalen staatlichen und nichtstaatlichen Fachgremien zulassen.
@@ -362,8 +357,7 @@ Das Sekretariat des Abkommens hat folgende Aufgaben:
 Versammlung der Vertragsparteien die im Rahmen dieses Abkommens
 durchgeführten Tätigkeiten einschliesslich des Aktionsplans.
 (d) Es hält die Verbindungen mit den nicht zu den Vertragsparteien gehörenden
-Arealstaaten aufrecht, erleichtert die Koordinierung zwischen den Vertragsparteien und mit internationalen und nationalen Organisationen, deren
-Tätigkeiten mittelbar oder unmittelbar für die Erhaltung – einschliesslich
+Arealstaaten aufrecht, erleichtert die Koordinierung zwischen den Vertragsparteien und mit internationalen und nationalen Organisationen, deren Tätigkeiten mittelbar oder unmittelbar für die Erhaltung – einschliesslich
 Schutz und Management – der wandernden Wasservögel von Belang sind.
 (e) Es sammelt Informationen, die der Zielerreichung und der Durchführung
 dieses Abkommens förderlich sind, wertet sie aus und sorgt für eine angemessene Verbreitung dieser Informationen.
@@ -684,7 +678,8 @@ Sichler
 Waldrapp
 Heiliger Ibis
 Löffler
-Afrikanischer Löffler/Rosenfusslöffler
+Afrikanischer
+Löffler/Rosenfusslöffler
 
 Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
@@ -1059,8 +1054,7 @@ Rechtliche Massnahmen
 
 Die Vertragsparteien mit Beständen, die in Kolonne A von Tabelle 1 dieses
 Aktionsplans aufgeführt werden, kümmern sich um den Schutz dieser Bestände nach Artikel III Absatz 2 Buchstabe (a) des Abkommens. Die Vertragsparteien sollen insbesondere und unter Vorbehalt von Absatz 2.1.3 dieses Anhangs:
-a) die Entnahme von Vögeln und Eiern dieser Bestände auf ihrem
-Hoheitsgebiet verbieten;
+a) die Entnahme von Vögeln und Eiern dieser Bestände auf ihrem Hoheitsgebiet verbieten;
 b) vorsätzliche Störungen verbieten, insofern diese Störungen für die Erhaltung der betreffenden Bestände von Bedeutung sind;
 c) Besitz, Nutzung von und Handel mit Vögeln dieser Bestände und ihren
 Eiern, wenn diese in Zuwiderhandlung zum unter Buchstaben a festgehaltenen Verbot entnommen worden sind, sowie Besitz, Nutzung von
@@ -1181,8 +1175,7 @@ aufgeführten wandernden Wasservögelbeständen schaden könnten.
 
 Die Vertragsparteien, falls sie es als notwendig erachten, stellen sicher, dass
 entsprechende Vorsichtsmassnahmen getroffen werden, um zu vermeiden,
-dass versehentlich gefangene Vögel entweichen, die zu nichtheimischen
-Arten gehören.
+dass versehentlich gefangene Vögel entweichen, die zu nichtheimischen Arten gehören.
 
 2.5.3
 
@@ -1325,15 +1318,13 @@ Tabelle 1 aufgeführte Beständen konzentriert sind.
 
 Die Vertragsparteien bemühen sich, in Zusammenarbeit mit den geeigneten
 internationalen Organisationen Kosten, Vorteile und andere Konsequenzen
-zu prüfen, die aus dem Ökotourismus in den Feuchtgebieten entstehen
-können, in denen in Tabelle 1 aufgeführte und dafür ausgewählte Bestände
-25
+zu prüfen, die aus dem Ökotourismus in den Feuchtgebieten entstehen können, in denen in Tabelle 1 aufgeführte und dafür ausgewählte Bestände kon25
 
 0.451.47
 
 Natur- und Heimatschutz
 
-konzentriert sind. Sie übermitteln das Resultat jeglicher so durchgeführten
+zentriert sind. Sie übermitteln das Resultat jeglicher so durchgeführten
 Überprüfung dem Sekretariat des Abkommens.
 4.3
 
@@ -1387,8 +1378,7 @@ Forschung und Überwachung
 5.1
 
 Die Vertragsparteien bemühen sich, Feldforschungen in wenig bekannten
-Zonen durchzuführen, in denen es bedeutende Konzentrationen von in
-Tabelle 1 aufgeführten Beständen geben könnte. Die Resultate dieser Forschungen werden weit verbreitet.
+Zonen durchzuführen, in denen es bedeutende Konzentrationen von in Tabelle 1 aufgeführten Beständen geben könnte. Die Resultate dieser Forschungen werden weit verbreitet.
 
 5.2
 
@@ -1658,7 +1648,8 @@ Südwest
 
 1:
 
-Erhaltungssituation des Bestandes nicht bekannt. Erhaltungssituation geschätzt
+Erhaltungssituation des Bestandes nicht bekannt. Erhaltungssituation
+geschätzt
 
 *:
 
@@ -1747,7 +1738,6 @@ Asien SW/S (Wi) (P. l. major)
 
 Platalea alba
 Gesamter Bestand
-
 32
 
 2*
@@ -1902,7 +1892,6 @@ Tadorna ferruginea
 Mittelmeer W
 Mittelmeer O/Schwarzes Meer
 Asien SW
-
 34
 
 1c
@@ -1985,7 +1974,6 @@ Anas capensis
 Gesamter Bestand
 
 11
-
 35
 
 0.451.47
@@ -2216,7 +2204,7 @@ Asien SW (Wi) (M. m. merganser)
 
 Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
-Geltungsbereich am 13. Juli 200610
+Geltungsbereich am 26. Februar 200910
 Vertragsstaaten
 
 Ratifikation
@@ -2236,6 +2224,7 @@ Bulgarien*
 Dänemarka
 Deutschland
 Dschibuti
+Estland*
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Finnland*
@@ -2244,6 +2233,7 @@ Gambia
 Georgien
 Ghana
 Guinea
+Guinea-Bissau
 Irland
 Israel
 Italien
@@ -2256,14 +2246,12 @@ Libanon
 Libyen
 Litauen
 Luxemburg
+Madagaskar
 Mali
 Mauritius
 Mazedonien
 Moldau
 Monaco
-Niederlande
-Niger
-Nigeria
 
 4. März
 1999
@@ -2282,6 +2270,8 @@ Nigeria
 1999
 9. Dezember 1998
 31. Dezember 2003 B
+1. August
+2008 B
 
 1. November 1999
 1. September 2001
@@ -2300,6 +2290,7 @@ Nigeria
 1. November 1999
 1. März
 2004
+1. November 2008
 
 27. Juli
 2005
@@ -2314,6 +2305,8 @@ Nigeria
 2005 B
 4. März
 1999 U
+14. August
+2006 B
 30. Mai
 2003
 14. August
@@ -2336,6 +2329,8 @@ Nigeria
 23. August
 2004 B
 12. September 2003
+12. Oktober
+2006 B
 18. Oktober
 1999
 26. Oktober
@@ -2345,12 +2340,6 @@ Nigeria
 2001 B
 15. Juni
 1999
-15. August
-1996 U
-31. August
-1999
-13. April
-2004 B
 
 1. Oktober
 2005
@@ -2363,6 +2352,7 @@ Nigeria
 1. Oktober
 2005
 1. November 1999
+1. November 2006
 1. August
 2003
 1. November 2002
@@ -2380,6 +2370,8 @@ Nigeria
 1. November 2004
 1. Dezember 2003
 1. Januar
+2007
+1. Januar
 2000
 1. Januar
 2001
@@ -2388,15 +2380,11 @@ Nigeria
 1. April
 2001
 1. November 1999
-1. November 1999
-1. November 1999
-1. Juli
-2004
 
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 39
 
@@ -2413,6 +2401,10 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Niederlande
+Niger
+Nigeria
+Norwegen
 Portugal
 Rumänien
 Schweden*
@@ -2440,7 +2432,16 @@ Jersey
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
+Zypern
 
+15. August
+1996 U
+31. August
+1999
+13. April
+2004 B
+25. Juni
+2008 B
 11. Dezember 2003 B
 4. Juli
 2000
@@ -2486,6 +2487,11 @@ Cunha)
 22. Februar
 1999
 
+1. November 1999
+1. November 1999
+1. Juli
+2004
+1. September 2008
 1. März
 2004
 1. Oktober
@@ -2522,8 +2528,10 @@ Cunha)
 1. November 1999
 
 22. Februar
+19. Juni
 
 1. November 1999
+1. September 2008
 
 *
 
@@ -2532,10 +2540,10 @@ a
 40
 
 1999
+2008 B
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite des Aussenministeriums der Niederlande eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, (in Französisch
-und Englisch) bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite des Aussenministeriums der Niederlande
+www.minbuza.nl eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern (in Französisch und Englisch) bezogen werden.
 Mit einem Vorbehalt betreffend Grönland.
