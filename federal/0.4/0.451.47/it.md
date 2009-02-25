@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2006-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-it-pdf-a.pdf"
+version: "2009-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20090226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20090226-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,13 @@ Concluso all’Aia il 15 agosto 1996
 Firmato dalla Svizzera il 15 ottobre 19962
 Entrato in vigore per la Svizzera il 1° novembre 1999
 
-(Stato 22 agosto 2006)
+(Stato 26 febbraio 2009)
 
 Le Parti contraenti
 ricordando che la Convenzione sulla conservazione delle specie migratrici della
 fauna selvatica, 19793, promuove le misure di cooperazione internazionale in vista
 della conservazione delle specie migratrici,
-ricordando inoltre che nella prima sessione della Conferenza delle Parti alla
-Convenzione, tenutasi a Bonn nell’ottobre 1985, il Segretariato della Convenzione è
+ricordando inoltre che nella prima sessione della Conferenza delle Parti alla Convenzione, tenutasi a Bonn nell’ottobre 1985, il Segretariato della Convenzione è
 stato incaricato di adottare misure appropriate per l’elaborazione di un Accordo sugli
 Anatidi del Paleartico occidentale,
 considerando che gli uccelli acquatici migratori costituiscono una parte importante
@@ -47,7 +46,7 @@ umide, la cui superficie diminuisce e che si degradano a causa delle attività u
 non conformi al principio dell’utilizzazione sostenibile, come sottolinea la Convenzione sulle zone umide d’importanza internazionale segnatamente come habitat degli
 uccelli acquatici e palustri, 19715,
 
-AS 2004 3249
+RU 2004 3249
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -291,8 +290,7 @@ ottenuto, a maggioranza dei due terzi delle Parti contraenti presenti e votanti.
 (b) provvede a incorporare il Segretariato dell’Accordo nel Segretariato della
 Convenzione al fine di adempiere le funzioni elencate nell’articolo VIII del
 presente Accordo;
-(c) stabilisce il Comitato tecnico previsto nell’articolo VII del presente
-Accordo;
+(c) stabilisce il Comitato tecnico previsto nell’articolo VII del presente Accordo;
 (d) adotta un modello di presentazione dei rapporti che saranno preparati conformemente all’articolo V paragrafo 1 (c) del presente Accordo;
 
 6
@@ -337,8 +335,6 @@ Comitato tecnico
 1. Il Comitato tecnico si compone di:
 (a) nove esperti che rappresentano diverse regioni della zona dell’Accordo,
 secondo una ripartizione geografica equilibrata;
-(b) un rappresentante dell’Unione internazionale per la conservazione della
-natura e delle sue risorse (UICN), dell’Ufficio internazionale per le ricerche
 
 7
 
@@ -346,6 +342,8 @@ natura e delle sue risorse (UICN), dell’Ufficio internazionale per le ricerche
 
 Protezione della natura e del paesaggio
 
+(b) un rappresentante dell’Unione internazionale per la conservazione della
+natura e delle sue risorse (UICN), dell’Ufficio internazionale per le ricerche
 sugli uccelli acquatici e palustri (UIRUA) e un rappresentante del Consiglio
 internazionale della caccia e della conservazione della selvaggina (CIC);
 (c) un esperto di ciascuno dei settori seguenti: economia rurale, gestione della
@@ -506,8 +504,8 @@ Art. XII
 
 Composizione delle controversie
 
-1. Qualsiasi controversia fra due o più Parti contraenti in merito all’interpretazione o
-all’applicazione delle disposizioni del presente Accordo deve essere oggetto di
+1. Qualsiasi controversia fra due o più Parti contraenti in merito all’interpretazione
+o all’applicazione delle disposizioni del presente Accordo deve essere oggetto di
 negoziati tra le Parti in causa.
 2. Ove non sia possibile risolvere la controversia nel modo indicato nel paragrafo 1
 del presente Articolo, le Parti contraenti possono, di comune accordo, sottoporre la
@@ -1246,7 +1244,8 @@ habitat esistenti sul loro territorio e importanti per le popolazioni che figura
 3.1.2
 
 Le Parti contraenti si impegnano, prioritariamente, a identificare tutti i siti
-d’importanza internazionale o nazionale per le popolazioni che figurano nella tabella 1.
+d’importanza internazionale o nazionale per le popolazioni che figurano
+nella tabella 1.
 
 22
 
@@ -2258,7 +2257,7 @@ Asia SO (svern) (M. m. merganser)
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia
 
-Campo di applicazione il 13 luglio 200610
+Campo d'applicazione il 26 febbraio 200910
 Stati partecipanti
 
 Ratifica
@@ -2273,11 +2272,14 @@ Algeria
 Belgio
 Benin
 Bulgaria*
+Ceca, Repubblica
+Cipro
 Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Croazia
 Danimarcaa
 Egitto
+Estonia*
 Finlandia*
 Francia
 Gambia
@@ -2288,6 +2290,7 @@ Gibuti
 Giordania
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Irlanda
 Israele
 Italia
@@ -2298,14 +2301,11 @@ Libia
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Mali
 Maurizio
 Moldova
 Monaco
-Niger
-Nigeria
-Paesi Bassi
-Portogallo
 
 20 giugno
 2001 A
@@ -2316,6 +2316,10 @@ Portogallo
 26 ottobre
 1999 F
 23 novembre 1999
+23 giugno
+2006 A
+19 giugno
+2008 A
 27 luglio
 2005
 30 agosto
@@ -2326,6 +2330,8 @@ Portogallo
 1999
 4 marzo
 1999
+1° agosto
+2008 A
 29 ottobre
 1999
 30 settembre 2003
@@ -2343,6 +2349,8 @@ Portogallo
 1999 F
 3 ottobre
 2002 A
+14 agosto
+2006 A
 30 maggio
 2003
 14 agosto
@@ -2360,6 +2368,8 @@ Portogallo
 2004 A
 12 settembre 2003
 1° novembre 1999 A
+12 ottobre
+2006 A
 18 ottobre
 1999
 26 ottobre
@@ -2368,13 +2378,6 @@ Portogallo
 2001 A
 15 giugno
 1999
-31 agosto
-1999
-13 aprile
-2004 A
-15 agosto
-1996 F
-11 dicembre 2003 A
 
 1° settembre 2001
 1° ottobre
@@ -2383,12 +2386,15 @@ Portogallo
 2006
 1° gennaio 2000
 1° febbraio 2000
+1° settembre 2006
+1° settembre 2008
 1° ottobre
 2005
 1° novembre 1999
 1° settembre 2000
 1° gennaio 2000
 1° novembre 1999
+1° novembre 2008
 1° gennaio 2000
 1° dicembre 2003
 1° novembre 1999
@@ -2402,6 +2408,7 @@ Portogallo
 1° novembre 1999
 1° novembre 1999
 1° gennaio 2003
+1° novembre 2006
 1° agosto
 2003
 1° novembre 2002
@@ -2415,22 +2422,17 @@ Portogallo
 1° novembre 2004
 1° dicembre 2003
 1° febbraio 2000
+1° gennaio 2007
 1° gennaio 2000
 1° gennaio 2001
 1° aprile
 2001
 1° novembre 1999
-1° novembre 1999
-1° luglio
-2004
-1° novembre 1999
-1° marzo
-2004
 
 10
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 37
 
@@ -2445,6 +2447,16 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Niger
+31 agosto
+Nigeria
+13 aprile
+Norvegia
+25 giugno
+Paesi Bassi
+15 agosto
+Portogallo
+11 dicembre
 Regno Unito*
 22 febbraio
 Gibilterra
@@ -2457,8 +2469,6 @@ Jersey
 22 febbraio
 Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 22 febbraio
-Repubblica Ceca
-23 giugno
 Romania
 4 luglio
 Senegal
@@ -2497,19 +2507,30 @@ Uzbekistan
 Entrata in vigore
 
 1999
+2004 A
+2008 A
+1996 F
+2003 A
+1999
 1999
 1999
 1999
 1999
 
 1° novembre 1999
+1° luglio
+2004
+1° settembre 2008
+1° novembre 1999
+1° marzo
+2004
+1° novembre 1999
 1° novembre 1999
 1° novembre 1999
 1° novembre 1999
 1° novembre 1999
 
 1999
-2006 A
 2000
 1999 F
 2003 A
@@ -2529,7 +2550,6 @@ Entrata in vigore
 2004 A
 
 1° novembre 1999
-1° settembre 2006
 1° ottobre
 2000
 1° novembre 1999
@@ -2556,12 +2576,11 @@ Entrata in vigore
 1° aprile
 2004
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi inglesi si possono
-consultare sul sito internet del Ministero degli Affari esteri dei Paesi Bassi: od ottenere (in
-francese od inglese) alla Direzione del diritto internazionale pubblico (DDIP), Sezione
-trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazione non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet del Ministero degli Affari esteri dei Paesi Bassi: www.minbuza.nl
+oppure ottenuto, in francese e inglese, presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Con una riserva riguardante la Groenlandia.
-*
 
 38

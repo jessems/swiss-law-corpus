@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "2006-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-fr-pdf-a.pdf"
+version: "2009-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20090226/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20090226-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à la Haye le 15 août 1996
 Signé par la Suisse le 15 octobre 19961
 Entré en vigueur pour la Suisse le 1er novembre 1999
 
-(Etat le 22 août 2006)
+(Etat le 26 février 2009)
 
 Les Parties contractantes,
 rappelant que la Convention sur la conservation des espèces migratrices appartenant
@@ -33,14 +33,14 @@ diversité biologique mondiale et, conformément à l’esprit de la Convention 
 diversité biologique3, 1992, et d’Action 21, devraient être conservés au bénéfice des
 générations présentes et futures;
 conscientes des avantages économiques, sociaux, culturels et récréatifs découlant
-des prélèvements de certaines espèces d’oiseaux d’eau migrateurs et des valeurs environnementale, écologique, génétique, scientifique, esthétique, récréative, culturelle, éducative, sociale et économique des oiseaux d’eau migrateurs en général;
+des prélèvements de certaines espèces d’oiseaux d’eau migrateurs et des valeurs
+environnementale, écologique, génétique, scientifique, esthétique, récréative, culturelle, éducative, sociale et économique des oiseaux d’eau migrateurs en général;
 convaincues que tout prélèvement d’oiseaux d’eau migrateurs doit être effectué
 conformément au concept de l’utilisation durable, en tenant compte de l’état de
 conservation de l’espèce concernée sur l’ensemble de son aire de répartition ainsi
 que de ses caractéristiques biologiques;
 conscientes que les oiseaux d’eau migrateurs sont particulièrement vulnérables car
-leur migration s’effectue sur de longues distances et qu’ils sont dépendants de
-réseaux de zones humides dont la superficie diminue et qui se dégradent du fait
+leur migration s’effectue sur de longues distances et qu’ils sont dépendants de réseaux de zones humides dont la superficie diminue et qui se dégradent du fait
 d’activités humaines non conformes au principe de l’utilisation durable, comme le
 souligne la Convention relative aux zones humides d’importance internationale,
 particulièrement comme habitats des oiseaux d’eau4, 1971;
@@ -90,7 +90,8 @@ zone de l’accord, et qui figurent à l’Annexe 2 du présent Accord;
 (d) «Secrétariat de l’accord» signifie l’organe établi conformément à l’art. VI,
 par. 7 (b), du présent Accord;
 (e) «Parties» signifie, sauf indication contraire du contexte, les Parties au présent Accord;
-(f) «Parties présentes et votantes» signifie les Parties présentes et qui se sont exprimées par un vote affirmatif ou négatif; pour déterminer la majorité, il
+(f) «Parties présentes et votantes» signifie les Parties présentes et qui se sont
+exprimées par un vote affirmatif ou négatif; pour déterminer la majorité, il
 n’est pas tenu compte des abstentions dans le décompte des suffrages exprimés.
 (g) De plus, les expressions définies aux sous-par. 1 (a) à (k) de l’art. I de la
 Convention ont le même sens, mutatis mutandis, dans le présent Accord.
@@ -109,10 +110,10 @@ Art. II
 
 Principes fondamentaux
 
-1. Les Parties prennent des mesures coordonnées pour maintenir ou rétablir les espèces d’oiseaux d’eau migrateurs dans un état de conservation favorable. A ces fins,
-elles prennent, dans les limites de leur juridiction nationale, les mesures prescrites à
-l’art. III, ainsi que les mesures particulières prévues dans le Plan d’action prévu à
-l’art. IV du présent Accord.
+1. Les Parties prennent des mesures coordonnées pour maintenir ou rétablir les
+espèces d’oiseaux d’eau migrateurs dans un état de conservation favorable. A ces
+fins, elles prennent, dans les limites de leur juridiction nationale, les mesures prescrites à l’art. III, ainsi que les mesures particulières prévues dans le Plan d’action
+prévu à l’art. IV du présent Accord.
 2. Dans la mise en application des mesures du par. 1 ci-dessus, les Parties devraient
 prendre en considération le principe de précaution.
 Art. III
@@ -155,16 +156,15 @@ indigènes d’oiseaux d’eau, et prennent toutes les mesures appropriées pour
 prévenir la libération accidentelle de telles espèces si cette introduction ou
 libération nuit au statut de conservation de la flore et de la faune sauvages;
 lorsque des espèces non indigènes d’oiseaux d’eau ont déjà été introduites,
-les Parties prennent toute mesure utile pour empêcher que ces espèces
-deviennent une menace potentielle pour les espèces indigènes;
+les Parties prennent toute mesure utile pour empêcher que ces espèces deviennent une menace potentielle pour les espèces indigènes;
 (h) lancent ou appuient des recherches sur la biologie et l’écologie des oiseaux
 d’eau, y compris l’harmonisation de la recherche et des méthodes de surveillance continue et, le cas échéant, l’établissement de programmes communs ou de programmes de coopération portant sur la recherche et la surveillance continue;
 (i)
 
-analysent leurs besoins en matière de formation, notamment en ce qui concerne les enquêtes, la surveillance continue et le baguage des oiseaux d’eau
-migrateurs, ainsi que la gestion des zones humides, en vue d’identifier les
-sujets prioritaires et les domaines où la formation est nécessaire, et collaborent à l’élaboration et à la mise en œuvre de programmes de formation
-appropriés;
+analysent leurs besoins en matière de formation, notamment en ce qui
+concerne les enquêtes, la surveillance continue et le baguage des oiseaux
+d’eau migrateurs, ainsi que la gestion des zones humides, en vue d’identifier
+les sujets prioritaires et les domaines où la formation est nécessaire, et collaborent à l’élaboration et à la mise en œuvre de programmes de formation appropriés;
 
 (j)
 
@@ -172,8 +172,7 @@ appropriés;
 de conscience et compréhension des problèmes généraux de conservation
 des oiseaux d’eau migrateurs ainsi que des objectifs particuliers et des dispositions du présent Accord;
 
-(k) échangent des informations ainsi que les résultats des programmes de
-recherche, de surveillance continue, de conservation et d’éducation;
+(k) échangent des informations ainsi que les résultats des programmes de recherche, de surveillance continue, de conservation et d’éducation;
 (l)
 
 Art. IV
@@ -189,14 +188,15 @@ du présent Accord, et sous les rubriques suivantes:
 (a) conservation des espèces;
 (b) conservation des habitats;
 (c) gestion des activités humaines;
-(d) recherche et surveillance continue;
-(e) éducation et information;
+
 4
 
 Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
+(d) recherche et surveillance continue;
+(e) éducation et information;
 (f) mise en œuvre.
 2. Le Plan d’action est examiné à chaque session ordinaire de la Réunion des Parties
 en tenant compte des lignes directrices de conservation.
@@ -209,14 +209,12 @@ Art. V
 Application et financement
 
 1. Chaque Partie:
-(a) désigne la ou les Autorité(s) chargée(s) de la mise en œuvre du présent
-Accord qui, entre autres, exercera (exerceront) un suivi de toutes les activités
+(a) désigne la ou les Autorité(s) chargée(s) de la mise en œuvre du présent Accord qui, entre autres, exercera (exerceront) un suivi de toutes les activités
 susceptibles d’avoir un impact sur l’état de conservation des espèces
 d’oiseaux d’eau migrateurs à l’égard desquelles elle est un Etat de l’aire de
 répartition;
 (b) désigne un point de contact pour les autres Parties; son nom et son adresse
-sont communiqués sans délai au secrétariat de l’accord et sont transmis
-immédiatement par le secrétariat aux autres Parties;
+sont communiqués sans délai au secrétariat de l’accord et sont transmis immédiatement par le secrétariat aux autres Parties;
 (c) prépare pour chaque session ordinaire de la Réunion des Parties, à partir de
 sa deuxième session, un rapport sur l’application par chaque Partie de
 l’accord en se référant particulièrement aux mesures de conservation qu’elle
@@ -226,23 +224,24 @@ l’accord au plus tard cent vingt jours avant l’ouverture de la session ordin
 transmise immédiatement aux autres Parties par le secrétariat de l’accord.
 2. (a) Chaque Partie contribue au budget de l’accord conformément au barème des
 contributions établi par l’Organisation des Nations Unies. Aucune Partie qui
-est un Etat de l’aire de répartition ne peut être appelée à apporter une contribution supérieure à 25 % du budget total. Il ne peut être exigé d’aucune
-organisation d’intégration économique régionale une contribution supérieure
-à 2,5 % des frais administratifs;
+est un Etat de l’aire de répartition ne peut être appelée à apporter une contribution supérieure à 25 % du budget total. Il ne peut être exigé d’aucune organisation d’intégration économique régionale une contribution supérieure à
+2,5 % des frais administratifs;
 (b) les décisions relatives au budget, y compris une modification éventuelle du
-barème des contributions, sont adoptées par la Réunion des Parties par consensus.
+barème des contributions, sont adoptées par la Réunion des Parties par
+consensus.
 3. La Réunion des Parties peut créer un fonds de conservation alimenté par des
 contributions volontaires des Parties ou par toute autre source dans le but de financer
 la surveillance continue, la recherche, la formation ainsi que des projets concernant
 la conservation, y compris la protection et la gestion, des oiseaux d’eau migrateurs.
-4. Les Parties sont invitées à fournir un appui en matière de formation, ainsi qu’un
-appui technique et financier, aux autres Parties sur une base multilatérale ou bilatérale afin de les aider à mettre en œuvre les dispositions du présent Accord.
 5
 
 0.451.47
-Art. VI
 
 Protection de la nature et du paysage
+
+4. Les Parties sont invitées à fournir un appui en matière de formation, ainsi qu’un
+appui technique et financier, aux autres Parties sur une base multilatérale ou bilatérale afin de les aider à mettre en œuvre les dispositions du présent Accord.
+Art. VI
 
 Réunion des Parties
 
@@ -252,11 +251,13 @@ une session de la Réunion des Parties un an au plus tard après la date à laqu
 présent Accord est entré en vigueur. Par la suite, le secrétariat de l’accord convoque,
 en consultation avec le Secrétariat de la Convention, des sessions ordinaires de la
 Réunion des Parties à des intervalles de trois ans au plus, à moins que la Réunion
-n’en décide autrement. Dans la mesure du possible, ces sessions devraient être tenues à l’occasion des réunions ordinaires de la Conférence des Parties à la Convention.
+n’en décide autrement. Dans la mesure du possible, ces sessions devraient être
+tenues à l’occasion des réunions ordinaires de la Conférence des Parties à la
+Convention.
 3. A la demande écrite d’au moins un tiers des Parties, le secrétariat de l’accord
 convoque une session extraordinaire de la Réunion des Parties.
-4. L’Organisation des Nations Unies, ses institutions spécialisées, l’Agence internationale de l’énergie atomique, tout Etat non Partie au présent Accord, et les secrétariats des conventions internationales concernées, entre autres, par la conservation, y
-compris la protection et la gestion, des oiseaux d’eau, peuvent être représentés aux
+4. L’Organisation des Nations Unies, ses institutions spécialisées, l’Agence internationale de l’énergie atomique, tout Etat non Partie au présent Accord, et les secrétariats des conventions internationales concernées, entre autres, par la conservation,
+y compris la protection et la gestion, des oiseaux d’eau, peuvent être représentés aux
 sessions de la Réunion des Parties par des observateurs. Toute organisation ou toute
 institution techniquement qualifiée dans les domaines ci-dessus mentionnés ou dans
 la recherche sur les oiseaux d’eau migrateurs peut également être représentée aux
@@ -267,17 +268,13 @@ organisations d’intégration économique régionale Parties au présent Accord
 voix égal au nombre de leurs Etats membres qui sont Parties au présent Accord. Une
 organisation d’intégration économique régionale n’exerce pas son droit de vote si
 ses Etats membres exercent le leur, et réciproquement.
-6. A moins que le présent Accord n’en dispose autrement, les décisions de la
-Réunion des Parties sont adoptées par consensus ou, si le consensus ne peut être obtenu, à la majorité des deux tiers des Parties présentes et votantes.
+6. A moins que le présent Accord n’en dispose autrement, les décisions de la Réunion des Parties sont adoptées par consensus ou, si le consensus ne peut être obtenu, à la majorité des deux tiers des Parties présentes et votantes.
 7. A sa première session, la Réunion des Parties:
 (a) adopte son règlement intérieur par consensus;
 (b) établit le secrétariat de l’accord au sein du Secrétariat de la Convention, afin
 de remplir les fonctions énumérées à l’art. VIII du présent Accord;
 (c) établit le comité technique prévu à l’art. VII du présent Accord;
 (d) adopte un modèle de présentation des rapports qui seront préparés conformément à l’art. V, par. 1 (c), du présent Accord;
-(e) adopte des critères pour déterminer les situations d’urgence qui nécessitent
-des mesures de conservation rapides et pour déterminer les modalités de
-répartition des tâches pour la mise en œuvre de ces mesures.
 
 6
 
@@ -285,6 +282,8 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
+(e) adopte des critères pour déterminer les situations d’urgence qui nécessitent
+des mesures de conservation rapides et pour déterminer les modalités de répartition des tâches pour la mise en œuvre de ces mesures.
 8. A chacune de ses sessions ordinaires, la Réunion des Parties:
 (a) prend en considération les modifications réelles et potentielles de l’état de
 conservation des oiseaux d’eau migrateurs et des habitats importants pour
@@ -299,8 +298,7 @@ du comité technique;
 Conférence des Parties à la Convention;
 (f) décide de la date et du lieu de la prochaine session.
 9. A chacune de ses sessions, la Réunion des Parties peut:
-(a) faire des recommandations aux Parties, lorsqu’elle le juge nécessaire et
-approprié;
+(a) faire des recommandations aux Parties, lorsqu’elle le juge nécessaire et approprié;
 (b) adopter des mesures spécifiques pour améliorer l’efficacité de l’accord et, le
 cas échéant, des mesures d’urgence au sens de l’art. VII, par. 4;
 (c) examiner les propositions d’amendements à l’accord et statuer sur ces propositions;
@@ -318,18 +316,17 @@ Comité technique
 1. Le comité technique est composé de:
 (a) neuf experts représentant différentes régions de la zone de l’accord, selon
 une répartition géographique équilibrée;
-(b) un représentant de l’Union internationale pour la conservation de la nature et
-de ses ressources (UICN), du Bureau international de recherches sur les
-oiseaux d’eau et les zones humides (BIROE) et un représentant du Conseil
-international de la chasse et de la conservation du gibier (CIC);
-(c) un expert dans chacun des domaines suivants: économie rurale, gestion du
-gibier, droit de l’environnement.
+
 7
 
 0.451.47
 
 Protection de la nature et du paysage
 
+(b) un représentant de l’Union internationale pour la conservation de la nature et
+de ses ressources (UICN), du Bureau international de recherches sur les oiseaux d’eau et les zones humides (BIROE) et un représentant du Conseil international de la chasse et de la conservation du gibier (CIC);
+(c) un expert dans chacun des domaines suivants: économie rurale, gestion du
+gibier, droit de l’environnement.
 Les modalités de désignation des experts, la durée de leur mandat et les modalités de
 désignation du Président du comité technique sont déterminées par la Réunion des
 Parties. Le Président peut admettre au maximum quatre observateurs d’organisations
@@ -345,15 +342,15 @@ des Parties et aux Parties, par l’intermédiaire du secrétariat de l’accord
 d’action, l’application de l’accord et toute recherche ultérieure à entreprendre;
 (c) prépare pour chaque session ordinaire de la Réunion des Parties un rapport
 d’activités qui sera soumis au secrétariat de l’accord cent vingt jours au
-moins avant l’ouverture de ladite session, et dont copie sera transmise
-immédiatement aux Parties par le secrétariat de l’accord;
+moins avant l’ouverture de ladite session, et dont copie sera transmise immédiatement aux Parties par le secrétariat de l’accord;
 (d) accomplit toute autre tâche qui lui sera confiée par la Réunion des Parties.
 4. Lorsque, de l’opinion du comité technique, une situation d’urgence se déclare,
 requérant l’adoption de mesures immédiates en vue d’éviter une détérioration de
 l’état de conservation d’une ou de plusieurs espèces d’oiseaux d’eau migrateurs,
 celui-ci peut demander au secrétariat de l’accord de réunir d’urgence les Parties
-concernées. Les Parties en cause se réunissent dès que possible, en vue d’établir rapidement un mécanisme accordant des mesures de protection aux espèces identifiées
-comme soumises à une menace particulièrement sérieuse. Lorsqu’une recommandation a été adoptée à une réunion d’urgence, les Parties concernées s’informent mutuellement et informent le secrétariat de l’accord des mesures qu’elles ont prises
+concernées. Les Parties en cause se réunissent dès que possible, en vue d’établir
+rapidement un mécanisme accordant des mesures de protection aux espèces identifiées comme soumises à une menace particulièrement sérieuse. Lorsqu’une recommandation a été adoptée à une réunion d’urgence, les Parties concernées s’informent
+mutuellement et informent le secrétariat de l’accord des mesures qu’elles ont prises
 pour la mettre en œuvre, ou des raisons qui ont empêché cette mise en œuvre.
 5. Le comité technique peut établir, autant que de besoin, des groupes de travail
 pour traiter de tâches particulières.
@@ -363,30 +360,25 @@ Secrétariat de l’accord
 
 Les fonctions du secrétariat de l’accord sont les suivantes:
 (a) assurer l’organisation et fournir les services nécessaires à la tenue des sessions de la Réunion des Parties ainsi que des réunions du comité technique;
-(b) mettre en œuvre les décisions qui lui sont adressées par la Réunion des Parties;
-(c) promouvoir et coordonner, conformément aux décisions de la Réunion des
-Parties, les activités entreprises aux termes de l’accord, y compris le Plan
-d’action;
-
 8
 
 Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
+(b) mettre en œuvre les décisions qui lui sont adressées par la Réunion des Parties;
+(c) promouvoir et coordonner, conformément aux décisions de la Réunion des
+Parties, les activités entreprises aux termes de l’accord, y compris le Plan
+d’action;
 (d) assurer la liaison avec les Etats de l’aire de répartition non Parties au présent
-Accord, faciliter la coordination entre les Parties et avec les organisations
-internationales et nationales dont les activités ont trait directement ou indirectement à la conservation, y compris la protection et la gestion, des
-oiseaux d’eau migrateurs;
+Accord, faciliter la coordination entre les Parties et avec les organisations internationales et nationales dont les activités ont trait directement ou indirectement à la conservation, y compris la protection et la gestion, des oiseaux d’eau migrateurs;
 (e) rassembler et évaluer les informations qui permettront de mieux atteindre les
 objectifs et favoriseront la mise en œuvre de l’accord, et prendre toutes dispositions pour diffuser ces informations d’une manière appropriée;
 (f) appeler l’attention de la Réunion des Parties sur toute question ayant trait
 aux objectifs du présent Accord;
 (g) transmettre à chaque Partie, soixante jours au moins avant l’ouverture de
 chaque session ordinaire de la Réunion des Parties, copie des rapports des
-autorités auxquelles il est fait référence à l’art. V, par. 1 (a), du présent
-Accord, celui du comité technique, ainsi que copie des rapports qu’il doit
-fournir en application du par. (h) du présent article;
+autorités auxquelles il est fait référence à l’art. V, par. 1 (a), du présent Accord, celui du comité technique, ainsi que copie des rapports qu’il doit fournir en application du par. (h) du présent article;
 (h) préparer chaque année et pour chaque session ordinaire de la Réunion des
 Parties des rapports sur les travaux du secrétariat et sur la mise en œuvre de
 l’accord;
@@ -397,8 +389,7 @@ conservation, au cas où ce dernier serait établi;
 
 (j)
 
-fournir des informations destinées au public relatives à l’accord et à ses
-objectifs;
+fournir des informations destinées au public relatives à l’accord et à ses objectifs;
 
 (k) s’acquitter de toutes autres fonctions qui pourraient lui être attribuées aux
 termes de l’accord ou par la Réunion des Parties.
@@ -408,23 +399,14 @@ Relations avec des organismes internationaux traitant
 des oiseaux d’eau migrateurs et de leurs habitats
 
 Le secrétariat de l’accord consulte:
-(a) de façon régulière, le Secrétariat de la Convention et, le cas échéant, les
-organes chargés des fonctions de secrétariat aux termes des accords conclus
-en application de l’art. IV, par. 3 et 4, de la Convention qui ont trait aux
-oiseaux d’eau migrateurs, ainsi qu’aux termes de la Convention relative aux
-zones humides d’importance internationale, particulièrement comme habitats
-des oiseaux d’eau, 1971, de la Convention sur le commerce international des
-espèces de faune et de flore sauvages menacées d’extinction5, 1973, de la
-Convention africaine sur la conservation de la nature et des ressources naturelles, 1968, de la Convention relative à la conservation de la vie sauvage et
-du milieu naturel de l’Europe6, 1979, et de la Convention sur la diversité
-biologique, 1992, afin que la Réunion des Parties coopère avec les Parties à
-ces conventions sur toute question d’intérêt commun et notamment sur
-l’élaboration et l’application du Plan d’action;
-5
-6
+(a) de façon régulière, le Secrétariat de la Convention et, le cas échéant, les organes chargés des fonctions de secrétariat aux termes des accords conclus en
+application de l’art. IV, par. 3 et 4, de la Convention qui ont trait aux oiseaux
+d’eau migrateurs, ainsi qu’aux termes de la Convention relative aux zones
+humides d’importance internationale, particulièrement comme habitats des
+oiseaux d’eau, 1971, de la Convention sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction5, 1973, de la
+Convention africaine sur la conservation de la nature et des ressources natu5
 
 RS 0.453
-RS 0.455
 
 9
 
@@ -432,6 +414,11 @@ RS 0.455
 
 Protection de la nature et du paysage
 
+relles, 1968, de la Convention relative à la conservation de la vie sauvage et
+du milieu naturel de l’Europe6, 1979, et de la Convention sur la diversité
+biologique, 1992, afin que la Réunion des Parties coopère avec les Parties à
+ces conventions sur toute question d’intérêt commun et notamment sur
+l’élaboration et l’application du Plan d’action;
 (b) les secrétariats d’autres conventions et instruments internationaux pertinents
 sur des questions d’intérêt commun;
 (c) les autres organisations compétentes dans le domaine de la conservation, y
@@ -453,7 +440,8 @@ secrétariat de l’accord au plus tard soixante jours avant l’ouverture de la
 Aussitôt que possible après l’expiration de ce délai, le secrétariat communique aux
 Parties tous les commentaires reçus à ce jour.
 4. Un amendement au présent Accord, autre qu’un amendement à ses annexes, est
-adopté à la majorité des deux-tiers des Parties présentes et votantes et entre en vigueur pour les Parties qui l’ont accepté le trentième jour après la date à laquelle
+adopté à la majorité des deux-tiers des Parties présentes et votantes et entre en
+vigueur pour les Parties qui l’ont accepté le trentième jour après la date à laquelle
 deux-tiers des Parties à l’accord à la date de l’adoption de l’amendement ont déposé
 leur instrument d’approbation de l’amendement auprès du dépositaire. Pour toute
 Partie qui dépose un instrument d’approbation après la date à laquelle deux-tiers des
@@ -470,8 +458,11 @@ d’une nouvelle annexe ou d’un amendement à une annexe. Une telle réserve p
 être retirée à tout moment par notification écrite au dépositaire; la nouvelle annexe
 ou l’amendement entrera alors en vigueur pour ladite Partie le trentième jour après la
 date du retrait de la réserve.
+6
 
 10
+
+RS 0.455
 
 Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
@@ -494,8 +485,7 @@ Règlement des différends
 l’interprétation ou de l’application des dispositions du présent Accord fera l’objet de
 négociations entre les Parties concernées.
 2. Si ce différend ne peut être résolu de la façon prévue au par. 1 du présent article,
-les Parties peuvent, d’un commun accord, soumettre le différend à l’arbitrage,
-notamment à celui de la Cour permanente d’Arbitrage de La Haye. Les Parties ayant
+les Parties peuvent, d’un commun accord, soumettre le différend à l’arbitrage, notamment à celui de la Cour permanente d’Arbitrage de La Haye. Les Parties ayant
 soumis le différend seront liées par la décision arbitrale.
 Art. XIII
 
@@ -522,7 +512,8 @@ Entrée en vigueur
 1. Le présent Accord entrera en vigueur le premier jour du troisième mois après que
 quatorze Etats de l’aire de répartition ou organisations d’intégration économique
 régionale, dont au moins sept d’Afrique et sept d’Eurasie, l’auront signé sans réserve
-de ratification, acceptation ou approbation, ou auront déposé leur instrument de ratification, d’acceptation ou d’approbation, conformément à l’art. XIII du présent Accord.
+de ratification, acceptation ou approbation, ou auront déposé leur instrument de ratification, d’acceptation ou d’approbation, conformément à l’art. XIII du présent
+Accord.
 
 11
 
@@ -588,12 +579,12 @@ secrétariat de l’accord de:
 d’adhésion;
 (c) la date d’entrée en vigueur du présent Accord, de toute nouvelle annexe ainsi
 que de tout amendement à l’accord ou à ses annexes;
-(d) toute réserve à l’égard d’une nouvelle annexe ou d’un amendement à une annexe;
+(d) toute réserve à l’égard d’une nouvelle annexe ou d’un amendement à une
+annexe;
 (e) toute notification de retrait de réserves;
 (f) toute notification de dénonciation du présent Accord.
 Le dépositaire transmet à tous les Etats et à toutes les organisations d’intégration
-économique régionale signataires du présent Accord ou qui y ont adhéré et au secrétariat de l’accord le texte de toute réserve, de toute nouvelle annexe et de tout
-amendement à l’accord et à ses annexes.
+économique régionale signataires du présent Accord ou qui y ont adhéré et au secrétariat de l’accord le texte de toute réserve, de toute nouvelle annexe et de tout amendement à l’accord et à ses annexes.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Accord.
 Fait à la Haye le quinze août mille neuf cent quatre-vingt-seize.
@@ -620,7 +611,8 @@ point situé dans l’Atlantique du nord-ouest dont les coordonnées sont 60° d
 nord et 60° de longitude ouest; de là, vers le sud-est à travers L’Atlantique du nordouest jusqu’à un point dont les coordonnées sont 50° de latitude nord et 30° de longitude ouest; de là, le long du 30e degré de longitude ouest jusqu’au 10e degré de
 latitude nord; de là, vers le sud-est jusqu’à l’intersection de l’équateur avec le
 20e degré de longitude ouest; de là, vers le sud le long du 20e degré de longitude
-ouest jusqu’au 40e degré de latitude sud; de là, vers l’est le long du 40e degré de latitude sud jusqu’au 60e degré de longitude est; de là, vers le nord le long du 60e de
+ouest jusqu’au 40e degré de latitude sud; de là, vers l’est le long du 40e degré de
+latitude sud jusqu’au 60e degré de longitude est; de là, vers le nord le long du 60e de
 longitude est jusqu’au 35e degré de latitude nord; de là, vers le nord-est, en suivant
 un arc de grand cercle, jusqu’à un point situé dans l’Altaï occidental dont les coordonnées sont 49° de latitude nord et 87° 27’ de longitude est; de là, en suivant un arc
 de grand cercle à travers la Sibérie centrale, jusqu’à la côte de l’Océan Arctique à
@@ -1108,9 +1100,8 @@ populations et de leurs œufs lorsqu’ils ont été prélevés en contravention
 aux interdictions établies en application de l’al. a) ci-dessus ainsi que la
 détention, l’utilisation et le commerce de toute partie ou produit facilement identifiable de ces oiseaux et de leurs œufs.
 Par dérogation à ces règles, et exclusivement pour les populations appartenant aux catégories 2 et 3 de la colonne A et signalées par un astérisque, la
-chasse peut se poursuivre sur la base d’une utilisation durable, là où la
-chasse de ces populations est une pratique culturelle traditionnelle. Cette utilisation durable se pratiquera dans le cadre de dispositions spéciales d’un
-plan d’action par espèce, établi à un niveau international approprié.
+chasse peut se poursuivre sur la base d’une utilisation durable, là où la chasse de ces populations est une pratique culturelle traditionnelle. Cette utilisation durable se pratiquera dans le cadre de dispositions spéciales d’un plan
+d’action par espèce, établi à un niveau international approprié.
 
 2.1.2
 
@@ -1121,8 +1112,9 @@ du tableau 1. L’objet de cette réglementation est de maintenir ou de contribu
 et de s’assurer, sur la base des meilleures connaissances disponibles sur la
 dynamique des populations, que tout prélèvement ou toute autre utilisation
 de ces oiseaux ou de ces œufs est durable. Cette réglementation, en particulier, et sous réserve des dispositions du par. 2.1.3 ci-dessous:
-a) interdira le prélèvement des oiseaux appartenant aux populations concernées durant les différentes phases de la reproduction et de l’élevage
-des jeunes et pendant leur retour vers les lieux de reproduction dans la
+a) interdira le prélèvement des oiseaux appartenant aux populations
+concernées durant les différentes phases de la reproduction et de
+l’élevage des jeunes et pendant leur retour vers les lieux de reproduc-
 
 Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
@@ -1134,14 +1126,14 @@ d)
 
 0.451.47
 
-mesure où ledit prélèvement a un effet défavorable sur l’état de conservation de la population concernée;
+tion dans la mesure où ledit prélèvement a un effet défavorable sur
+l’état de conservation de la population concernée;
 réglementera les modes de prélèvements;
 établira des limites de prélèvement, lorsque cela s’avère approprié, et
 instituera des contrôles adéquats afin de s’assurer que ces limites sont
 respectées;
 interdira la détention, l’utilisation et le commerce des oiseaux des populations concernées et de leurs œufs qui ont été prélevés en contradiction
-avec les interdictions établies en application des dispositions de ce
-paragraphe ainsi que la détention, l’utilisation et le commerce de toute
+avec les interdictions établies en application des dispositions de ce paragraphe ainsi que la détention, l’utilisation et le commerce de toute
 partie de ces oiseaux et de leurs œufs.
 
 Lorsqu’il n’y a pas d’autre solution satisfaisante, les Parties peuvent accorder des dérogations aux interdictions établies aux par. 2.1.1 et 2.1.2 sans préjudice des dispositions de l’art. III, par. 5, de la Convention, pour les motifs
@@ -1165,18 +1157,16 @@ Plans d’action par espèce
 2.2.1
 
 Les Parties coopèrent en vue d’élaborer et de mettre en œuvre des plans
-d’action internationaux par espèce, pour des populations figurant dans la
-catégorie 1 de la colonne A du tableau 1, en priorité, ainsi que pour les populations signalées par un astérisque dans la colonne A du tableau 1. Le secrétariat de l’accord coordonne l’élaboration, l’harmonisation et la mise en
-œuvre de ces plans.
+d’action internationaux par espèce, pour des populations figurant dans la catégorie 1 de la colonne A du tableau 1, en priorité, ainsi que pour les populations signalées par un astérisque dans la colonne A du tableau 1. Le secrétariat de l’accord coordonne l’élaboration, l’harmonisation et la mise en œuvre
+de ces plans.
 
 2.2.2
 
 Les Parties préparent et mettent en œuvre des plans d’action nationaux par
 espèce pour améliorer l’état de conservation général des populations figurant
 dans la colonne A du tableau 1. De tels plans comprennent des dispositions
-spéciales portant sur les populations signalées par un astérisque. Lorsque
-cela est approprié, le problème de la mise à mort accidentelle d’oiseaux par
-des chasseurs suite à une identification incorrecte devrait être considéré.
+spéciales portant sur les populations signalées par un astérisque. Lorsque cela est approprié, le problème de la mise à mort accidentelle d’oiseaux par des
+chasseurs suite à une identification incorrecte devrait être considéré.
 
 21
 
@@ -1188,8 +1178,7 @@ Protection de la nature et du paysage
 
 Mesures d’urgence
 Les Parties élaborent et appliquent des mesures d’urgence pour les populations figurant au tableau 1, lorsque des conditions exceptionnellement défavorables ou dangereuses se manifestent en quelque lieu que ce soit dans la
-zone de l’accord, en coopération les unes avec les autres chaque fois que
-cela est possible et pertinent.
+zone de l’accord, en coopération les unes avec les autres chaque fois que cela est possible et pertinent.
 
 2.4
 
@@ -1198,8 +1187,7 @@ Les Parties font preuve de la plus grande vigilance lorsque des populations
 figurant au tableau 1 sont rétablies dans des parties de leur aire de répartition
 traditionnelle d’où elles ont disparu. Les Parties s’efforcent d’élaborer et de
 suivre un plan de rétablissement détaillé basé sur des études scientifiques
-appropriées. Les plans de rétablissement devraient constituer une partie intégrante des plans d’action nationaux et, le cas échéant, des plans d’action
-internationaux par espèce. Un plan de rétablissement devrait comporter une
+appropriées. Les plans de rétablissement devraient constituer une partie intégrante des plans d’action nationaux et, le cas échéant, des plans d’action internationaux par espèce. Un plan de rétablissement devrait comporter une
 étude de l’impact sur l’environnement; il fait l’objet d’une large diffusion.
 Les Parties informent le secrétariat de l’accord, à l’avance, de tout programme de rétablissement pour des populations figurant au tableau 1.
 
@@ -1216,8 +1204,7 @@ d’oiseaux d’eau migrateurs figurant au tableau 1.
 2.5.2
 
 Les Parties, si elles le jugent nécessaire, s’assurent que des précautions
-appropriées sont prises pour éviter que s’échappent accidentellement des
-oiseaux captifs appartenant à des espèces non indigènes.
+appropriées sont prises pour éviter que s’échappent accidentellement des oiseaux captifs appartenant à des espèces non indigènes.
 
 2.5.3
 
@@ -1265,15 +1252,13 @@ et d’élaborer et d’appliquer des plans de gestion pour ces aires.
 3.2.2
 
 Les Parties s’efforcent d’assurer une protection spéciale aux zones humides
-qui répondent aux critères d’importance internationale acceptés au niveau
-international.
+qui répondent aux critères d’importance internationale acceptés au niveau international.
 
 3.2.3
 
 Les Parties s’efforcent d’utiliser de manière rationnelle et durable toutes les
 zones humides de leur territoire. Elles s’efforcent en particulier d’éviter la
-dégradation et la perte d’habitats abritant des populations figurant au
-tableau 1, par l’adoption de réglementations, normes et mesures de contrôle
+dégradation et la perte d’habitats abritant des populations figurant au tableau 1, par l’adoption de réglementations, normes et mesures de contrôle
 appropriées. Elles s’efforcent notamment de:
 a) faire en sorte que soient en place des mesures réglementaires adéquates,
 conformes à toute norme internationalement acceptée, portant sur
@@ -1289,8 +1274,7 @@ vie sauvage.
 3.2.4
 
 Les Parties s’efforcent d’élaborer des stratégies fondées sur les écosystèmes
-pour la conservation des habitats de toutes les populations figurant au
-tableau 1, y compris les habitats des populations qui sont dispersées.
+pour la conservation des habitats de toutes les populations figurant au tableau 1, y compris les habitats des populations qui sont dispersées.
 
 3.3
 
@@ -1335,17 +1319,18 @@ chasse dans les zones humides pour l’an 2000.
 
 4.1.5
 
-Les Parties élaborent et appliquent des mesures pour réduire et, dans la mesure du possible, éliminer l’utilisation d’appâts empoisonnés.
+Les Parties élaborent et appliquent des mesures pour réduire et, dans la
+mesure du possible, éliminer l’utilisation d’appâts empoisonnés.
 
 4.1.6
 
-Les Parties élaborent et appliquent des mesures pour réduire et, dans la mesure du possible, éliminer les prélèvements illégaux.
+Les Parties élaborent et appliquent des mesures pour réduire et, dans la
+mesure du possible, éliminer les prélèvements illégaux.
 
 4.1.7
 
-Lorsque cela est approprié, les Parties encouragent les chasseurs, aux
-niveaux local, national et international, à former leurs propres associations
-ou organisations, afin de coordonner leurs activités et mettre en œuvre le
+Lorsque cela est approprié, les Parties encouragent les chasseurs, aux niveaux local, national et international, à former leurs propres associations ou
+organisations, afin de coordonner leurs activités et mettre en œuvre le
 concept d’utilisation durable.
 
 4.1.8
@@ -1380,9 +1365,7 @@ Autres activités humaines
 
 Les Parties évaluent l’impact des projets qui sont susceptibles de créer des
 conflits entre les populations figurant au tableau 1 qui se trouvent dans les
-aires mentionnées au par. 3.2 ci-dessus et les intérêts humains, et font en
-sorte que les résultats de ces évaluations soient mis à la disposition du
-public.
+aires mentionnées au par. 3.2 ci-dessus et les intérêts humains, et font en sorte que les résultats de ces évaluations soient mis à la disposition du public.
 
 4.3.2
 
@@ -1392,10 +1375,13 @@ l’accord.
 
 4.3.3
 
-Les Parties coopèrent afin d’identifier les techniques appropriées pour
-réduire à un niveau minimal ou atténuer les effets des dommages causés,
-notamment aux cultures, par les populations figurant au tableau 1, en faisant
-appel à l’expérience acquise ailleurs dans le monde.
+Les Parties coopèrent afin d’identifier les techniques appropriées pour réduire à un niveau minimal ou atténuer les effets des dommages causés, notamment aux cultures, par les populations figurant au tableau 1, en faisant appel
+à l’expérience acquise ailleurs dans le monde.
+
+4.3.4
+
+Les Parties coopèrent afin d’élaborer des plans d’action par espèce pour les
+populations qui causent des dommages significatifs, en particulier aux cultu-
 
 24
 
@@ -1403,18 +1389,12 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
-4.3.4
-
-Les Parties coopèrent afin d’élaborer des plans d’action par espèce pour les
-populations qui causent des dommages significatifs, en particulier aux cultures. Le secrétariat de l’accord coordonne l’élaboration et l’harmonisation de
+res. Le secrétariat de l’accord coordonne l’élaboration et l’harmonisation de
 ces plans.
-
 4.3.5
 
 Les Parties, dans la mesure du possible, encouragent l’application de normes
-environnementales élevées dans la planification et la construction d’équipements en vue de réduire à un niveau minimal l’impact de ceux-ci sur les
-populations figurant au tableau 1. Elles devraient envisager les mesures à
-prendre pour réduire à un niveau minimal l’impact des équipements déjà
+environnementales élevées dans la planification et la construction d’équipements en vue de réduire à un niveau minimal l’impact de ceux-ci sur les populations figurant au tableau 1. Elles devraient envisager les mesures à prendre pour réduire à un niveau minimal l’impact des équipements déjà
 existants lorsqu’il devient évident que ceux-ci ont un impact défavorable sur
 les populations concernées.
 
@@ -1463,8 +1443,8 @@ que les techniques les plus appropriées pour leur conservation et leur gestion.
 5.6
 
 Les Parties s’efforcent de réaliser des études sur les effets de la disparition et
-de la dégradation des zones humides ainsi que des perturbations sur la capacité d’accueil des zones humides utilisées par les populations figurant au
-tableau 1, ainsi que sur les habitudes (patrons) de migration de ces populations.
+de la dégradation des zones humides ainsi que des perturbations sur la capacité d’accueil des zones humides utilisées par les populations figurant au tableau 1, ainsi que sur les habitudes (patrons) de migration de ces populations.
+
 25
 
 0.451.47
@@ -1530,19 +1510,18 @@ conservation le moins favorable.
 
 Le secrétariat de l’accord, en coordination avec le comité technique et avec
 l’assistance d’experts d’Etats de l’aire de répartition, coordonne l’élaboration de lignes directrices de conservation, conformément à l’art. IV (4) de
-l’accord, pour aider les Parties dans l’application du Plan d’action. Le secrétariat de l’accord fait en sorte, lorsque cela s’avère possible, d’assurer la
-cohérence de ces lignes directrices avec celles approuvées aux termes
-d’autres instruments internationaux. Les lignes directrices de conservation
-visent à introduire le principe d’utilisation durable. Elles portent, entre
-autres, sur:
+l’accord, pour aider les Parties dans l’application du Plan d’action. Le secrétariat de l’accord fait en sorte, lorsque cela s’avère possible, d’assurer la cohérence de ces lignes directrices avec celles approuvées aux termes d’autres
+instruments internationaux. Les lignes directrices de conservation visent à
+introduire le principe d’utilisation durable. Elles portent, entre autres, sur:
 a) les plans d’action par espèce;
 b) les mesures d’urgence;
+c) la préparation des inventaires de sites et des méthodes de gestion des
+habitats;
 
 26
 
 Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
-c)
 d)
 e)
 f)
@@ -1551,8 +1530,6 @@ h)
 
 0.451.47
 
-la préparation des inventaires de sites et des méthodes de gestion des
-habitats;
 les pratiques de chasse;
 le commerce des oiseaux d’eau;
 le tourisme;
@@ -1571,8 +1548,7 @@ du statut de protection de chaque site ainsi que les mesures de gestion
 prises dans chaque cas;
 d) les législations relatives aux espèces figurant dans l’annexe 2 du présent
 Accord, applicables à la chasse et au commerce dans chaque pays;
-e) le stade de préparation et de mise en œuvre des plans d’action par
-espèce;
+e) le stade de préparation et de mise en œuvre des plans d’action par espèce;
 f) les projets de rétablissement;
 g) l’état des espèces d’oiseaux d’eau non indigènes introduites et de leurs
 hybrides.
@@ -2270,7 +2246,7 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
-Champ d’application le 13 juillet 20069
+Champ d'application le 26 février 20099
 Etats parties
 
 Ratification
@@ -2286,6 +2262,7 @@ Allemagne
 Belgique
 Bénin
 Bulgarie*
+Chypre
 Communauté européenne
 (CE/UE/CEE)
 Congo (Brazzaville)
@@ -2294,6 +2271,7 @@ Danemarka
 Djibouti
 Egypte
 Espagne
+Estonie*
 Finlande*
 France
 Gambie
@@ -2301,6 +2279,7 @@ Géorgie
 Ghana
 Guinée
 Guinée équatoriale
+Guinée-Bissau
 Hongrie*
 Irlande
 Israël
@@ -2313,10 +2292,7 @@ Libye
 Lituanie
 Luxembourg
 Macédoine
-Mali
-Maurice
-Moldova
-Monaco
+Madagascar
 
 1er janvier
 20 juin
@@ -2325,6 +2301,11 @@ Monaco
 3 mars
 26 octobre
 23 novembre
+19 juin
+
+9
+
+Entrée en vigueur
 
 2002
 2001 A
@@ -2333,153 +2314,118 @@ Monaco
 2006
 1999 Si
 1999
+2008 A
 
 1er avril
-1er septembre
-1er octobre
-1er novembre
+2002
+1er septembre 2001
+1er octobre 2006
+1er novembre 1999
 1er juin
+2006
+2000
 1er janvier
 1er février
-
-2002
-2001
-2006
-1999
-2006
 2000
-2000
+1er septembre 2008
 
 27 juillet
+2005
 30 août
+1999
 26 juin
+2000 A
 29 octobre
-31 décembre
+1999
+31 décembre 2003 A
 4 mars
+1999
 30 mars
+1999
+1er août
+2008 A
 29 octobre
-30 septembre
+1999
+30 septembre 2003
 12 mars
+1999
 28 mai
+2001 A
 25 juillet
+2005 A
 4 mars
-3 octobre
-17 décembre
-30 mai
-14 août
-1er juin
-12 mars
-9 mars
-21 octobre
-30 septembre
-31 mars
-23 août
-12 septembre
-1er novembre
-18 octobre
-26 octobre
-17 janvier
-15 juin
-
-2005
-1999
-2000 A
-1999
-2003 A
-1999
-1999
-1999
-2003
-1999
-2001 A
-2005 A
 1999 Si
+3 octobre
 2002 A
-2002 A
-2003
-2002 A
+14 août
 2006 A
-1997 Si
-2001 A
-2005 A
+17 décembre 2002 A
+30 mai
+2003
+14 août
 2002 A
-2005 A
-2004 A
-2003
-1999 A
-1999
-2000 A
+1er juin
+2006 A
+12 mars
+1997 Si
+9 mars
 2001 A
-1999
+21 octobre
+2005 A
+30 septembre 2002 A
+31 mars
+2005 A
+23 août
+2004 A
+12 septembre 2003
+1er novembre 1999 A
+12 octobre
+2006 A
 
-1er octobre
-1er novembre
-1er septembre
+1er octobre 2005
+1er novembre 1999
+1er septembre 2000
 1er janvier
+2000
 1er mars
-1er novembre
-1er novembre
+2004
+1er novembre 1999
+1er novembre 1999
+1er novembre 2008
 1er janvier
-1er décembre
-1er novembre
+2000
+1er décembre 2003
+1er novembre 1999
 1er août
-1er octobre
-1er novembre
+2001
+1er octobre 2005
+1er novembre 1999
 1er janvier
+2003
+1er novembre 2006
 1er mars
+2003
 1er août
-1er novembre
-1er septembre
-1er novembre
+2003
+1er novembre 2002
+1er septembre 2006
+1er novembre 1999
 1er juin
+2001
 1er janvier
-1er décembre
+2006
+1er décembre 2002
+2005
 1er juin
-1er novembre
-1er décembre
+1er novembre 2004
+1er décembre 2003
 1er février
+2000
 1er janvier
-1er janvier
-1er avril
-1er novembre
-
-2005
-1999
-2000
-2000
-2004
-1999
-1999
-2000
-2003
-1999
-2001
-2005
-1999
-2003
-2003
-2003
-2002
-2006
-1999
-2001
-2006
-2002
-2005
-2004
-2003
-2000
-2000
-2001
-2001
-1999
-
-9
-
-Entrée en vigueur
+2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 37
 
@@ -2497,8 +2443,13 @@ réserve de ratification
 
 Entrée en vigueur
 
+Mali
+Maurice
+Moldova
+Monaco
 Niger
 Nigéria
+Norvège
 Ouganda
 Ouzbékistan
 Pays-Bas
@@ -2511,8 +2462,8 @@ Guernesey
 Ile de Man
 Jersey
 Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)
+(Ascension et Tristan
+da Cunha)
 Sénégal
 Slovaquie*
 Slovénie
@@ -2525,8 +2476,13 @@ Togo
 Tunisie
 Ukraine
 
+18 octobre
+26 octobre
+17 janvier
+15 juin
 31 août
 13 avril
+25 juin
 22 septembre
 30 janvier
 15 août
@@ -2540,7 +2496,12 @@ Ukraine
 22 février
 
 1999
+2000 A
+2001 A
+1999
+1999
 2004 A
+2008 A
 2000 A
 2004 A
 1996 Si
@@ -2553,33 +2514,30 @@ Ukraine
 1999
 1999
 
-1er novembre
-1er juillet
-1er décembre
+1er janvier
+2000
+1er janvier
+2001
+2001
 1er avril
-1er novembre
+1er novembre 1999
+1er novembre 1999
+1er juillet
+2004
+1er septembre 2008
+1er décembre 2000
+2004
+1er avril
+1er novembre 1999
 1er mars
-1er septembre
-1er octobre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-1er novembre
-
-1999
 2004
-2000
-2004
-1999
-2004
-2006
-2000
-1999
-1999
-1999
-1999
-1999
+1er septembre 2006
+1er octobre 2000
+1er novembre 1999
+1er novembre 1999
+1er novembre 1999
+1er novembre 1999
+1er novembre 1999
 
 22 février
 27 avril
@@ -2607,30 +2565,21 @@ Ukraine
 2005 A
 2002
 
-1er novembre
-1er novembre
+1er novembre 1999
+1er novembre 1999
 1er juillet
-1er octobre
-1er novembre
-1er novembre
-1er novembre
-1er août
-1er novembre
-1er novembre
-1er juillet
-1er janvier
-
-1999
-1999
 2001
+1er octobre 2003
+1er novembre 1999
+1er novembre 1999
+1er novembre 1999
+1er août
 2003
-1999
-1999
-1999
-2003
-1999
-1999
+1er novembre 1999
+1er novembre 1999
+1er juillet
 2005
+1er janvier
 2003
 
 *
@@ -2639,7 +2588,7 @@ a
 
 38
 
-Réserves et déclarations
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet du Ministère des Affaires étrangères des
 Pays-Bas: ou obtenus (en français et en anglais) à la Direction du droit international
