@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "923.11"
 title: "Verordnung des Regierungsrates über die Fischerei"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/88284/de"
+version: "2009-02-28"
+source: "https://www.lexfind.ch/tolv/88287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17880"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Departement des Innern genehmigt am 23. Dezember
 1977.
 2) Fassung gemäss RRV vom 26. Februar 1991.
 
-2/2005
+2/2009
 
 1
 
@@ -97,9 +97,7 @@ der Berechtigung ist in die kantonale Fischerkarte einzutragen.
 2
 Die Inhaber besonderer Fischereirechte sind dafür verantwortlich, dass
 Einträge auf der kantonalen Fischerkarte (z. B. Pächter, Gast usw.), die
-auf Grund ihrer Ermächtigung vorgemerkt sind, beim Wegfall des
-übertragenen Rechts gelöscht werden. Solange der Eintrag besteht, ist
-eine Bestrafung wegen Fischfrevels ausgeschlossen.
+auf Grund ihrer Ermächtigung vorgemerkt sind, beim Wegfall des übertragenen Rechts gelöscht werden. Solange der Eintrag besteht, ist eine Bestrafung wegen Fischfrevels ausgeschlossen.
 3
 Das Departement kann Inhaber besonderer Fischereirechte zur jährlichen
 Abgabe der Besatz- und Fangstatistik verpflichten.
@@ -118,7 +116,7 @@ Abgabe der Besatz- und Fangstatistik verpflichten.
 
 vom 7. Dezember 1999;
 
-2/2005
+2/2009
 
 Fischerei - RRV
 
@@ -149,19 +147,17 @@ zusammen mit einem Inhaber der Fischerkarte fischen, welcher das
 In besonderen Fällen kann die Jagd- und Fischereiverwaltung weitere
 Ausnahmen bewilligen.
 § 8
-Die kantonale Fischerkarte wird von den Bezirksämtern ausgestellt.
-Diese prüfen, ob der Bewerber die erforderlichen Voraussetzungen erfüllt,
-nehmen die Prüfung ab und melden die Bewilligungsinhaber jährlich der
-kantonalen Jagd- und Fischereiverwaltung.
-2
-Die Prüfungsaufgaben (Formularprüfung) und die Bewertungsskala
-werden den Bezirksämtern vom Departement zur Verfügung gestellt.
+3)1 Die kantonale Fischerkarte wird von der Jagd- und Fischereiverwaltung ausgestellt. Diese prüft, ob der Bewerber die erforderlichen
+Voraussetzungen erfüllt. Die Prüfung nehmen berechtigte Anbieter von
+fischereilichen Ausbildungskursen ab und melden die Bewilligungsinhaber der Jagd- und Fischereiverwaltung. Die Berechtigung zum Anbieten
+von fischereilichen Ausbildungskursen mit Prüfungsabnahme wird durch
+die Jagd- und Fischereiverwaltung erteilt.
+3)2 Die Prüfungsaufgaben (Formularprüfung) und die Bewertungsskala
+werden den berechtigten Anbietern von fischereilichen Ausbildungskursen
+von der Jagd- und Fischereiverwaltung zur Verfügung gestellt.
 3
 Das Departement kann andere Sportfischerprüfungen der thurgauischen
 Prüfung gleichstellen.
-1)4 Die kantonale Fischerkarte ist unbefristet gültig. Die Gebühr für ihre
-Ausstellung beträgt Fr. 20.–.
-1
 
 Obligatorium
 der Fischerkarte
@@ -173,16 +169,23 @@ Erteilung
 1995, in Kraft gesetzt auf den 1. Oktober 1995.
 
 2) 923.1
+3) Fassung
 
-2/2005
+gemäss RRV vom 16. Dezember 2008, in Kraft gesetzt auf den
+28. Februar 2009.
+
+2/2009
 
 3
 
 923.11
 
-Vorzeigepflicht
-
 Fischerei - RRV
+
+1)4 Die kantonale Fischerkarte ist unbefristet gültig. Die Gebühr für ihre
+Ausstellung beträgt Fr. 20.–.
+
+Vorzeigepflicht
 
 § 9
 Der Inhaber hat die kantonale Fischerkarte bei der Ausübung der Fischerei
@@ -207,7 +210,7 @@ Kreis 3:
 Unterseegebiet des Bezirks Steckborn und Rhein mit Zuflüssen;
 Kreis 4:
 übrige Gewässer.
-1)2 Die kantonalen Polizeiorgane, das Forstpersonal und die zuständigen
+2)2 Die kantonalen Polizeiorgane, das Forstpersonal und die zuständigen
 Mitarbeitenden des Wasserbaus sind gehalten, die Fischereiaufseher bei
 der Erfüllung ihrer Obliegenheiten zu unterstützen.
 3
@@ -222,13 +225,17 @@ beschlagnahmen.
 Wird ein Fischereigerät beschlagnahmt, so ist der damit erzielte Fang
 von der Fischereiaufsicht zugunsten der Staatskasse zu verwerten.
 
-1) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
+1) Fassung gemäss RRV vom 4. Juli 1995, vom Bund genehmigt am 21. August
+
+1995, in Kraft gesetzt auf den 1. Oktober 1995.
+
+2) Fassung gemäss RRV über die Rechtsstellung des Staatspersonals vom 9. De-
 
 zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 4
 
-2/2005
+2/2009
 
 Fischerei - RRV
 
@@ -289,7 +296,7 @@ Schonmasse
 
 1995, in Kraft gesetzt auf den 1. Oktober 1995.
 
-2/2005
+2/2009
 
 5
 
@@ -352,14 +359,15 @@ RRV vom 19. November 2002, vom Bund genehmigt am
 
 6
 
-2/2005
+2/2009
 
 Fischerei - RRV
 
 923.11
 
-In Fliessgewässern ist die Verwendung von Zwei- und Dreiangeln mit
-Widerhaken untersagt.
+1)2 In Fliessgewässern und stehenden Gewässern ist die Verwendung von
+Angelhaken mit Widerhaken untersagt. Für den Obersee und Untersee
+bleiben abweichende Bestimmungen vorbehalten.
 3
 Reusen müssen täglich gehoben und geleert werden. § 6 bleibt vorbehalten.
 4
@@ -368,14 +376,15 @@ von ausgelegten Fanggeräten aller Art verboten.
 5
 Die Verwendung von Elektrofanggeräten ist nur mit Bewilligung der
 Jagd- und Fischereiverwaltung zulässig.
-2
 
+§ 17a 1)
+Bei der Ausübung der Freiangelei ist die Verwendung von künstlichen
+Ködern, lebenden Köderfischen und Angelhaken mit Widerhaken untersagt. Zum Verzehr gefangene Fische müssen unverzüglich getötet werden.
 § 18
 Die Inhaber von Fischhandlungen und Restaurationsbetrieben sind
 verpflichtet, den Fischereiaufsehern die Kontrolle gefangener Fische zu
 gestatten, Auskünfte zur Herkunft der Fische zu erteilen und entsprechende Belege vorzuweisen.
 § 19
-1
 Der Fang von Krebsen bedarf einer besonderen Bewilligung der Jagdund Fischereiverwaltung. Die Bewilligung wird erteilt, wenn es der
 Bestand im betreffenden Gewässer erlaubt. In der Regel wird die
 Bewilligung nur einem im betreffenden Gewässer Fischereiberechtigten
@@ -386,27 +395,30 @@ gefangen werden.
 3
 Die Jagd- und Fischereiverwaltung kann Bewilligungsinhaber zur
 Ablieferung einer angemessenen Menge von Besatzkrebsen verpflichten.
+1
+
+Freiangelei
 
 Verwertungskontrollen
 
 Krebsfang
 
-V. Verschiedene Vorschriften
-§ 20
-1
-Die Jagd- und Fischereiverwaltung ist für den Betrieb der Brut- und
-Aufzuchtanlagen des Kantons verantwortlich.
-2
-Private Brut- und Aufzuchtanlagen unterstehen der Aufsicht der Jagdund Fischereiverwaltung.
+1) Fassung
 
-2/2005
+gemäss RRV vom 16. Dezember 2008, vom Bund genehmigt am
+18. Februar 2009, in Kraft gesetzt auf den 28. Februar 2009.
 
-Brut- und
-Aufzuchtanlagen
+2/2009
 
 7
 
 923.11
+
+Fischerei - RRV
+
+V. Verschiedene Vorschriften
+Brut- und
+Aufzuchtanlagen
 
 Eingriffe in
 Gewässer
@@ -417,9 +429,14 @@ Freie Begehbarkeit der Ufer
 Meldung von
 Strafbefehlen
 
-Fischerei - RRV
-
+§ 20
+1
+Die Jagd- und Fischereiverwaltung ist für den Betrieb der Brut- und
+Aufzuchtanlagen des Kantons verantwortlich.
+2
+Private Brut- und Aufzuchtanlagen unterstehen der Aufsicht der Jagdund Fischereiverwaltung.
 § 21 1)
+1
 Technische Eingriffe in Gewässer nach Artikel 8 des Bundesgesetzes
 über die Fischerei 2) bedürfen der Bewilligung der Jagd- und Fischereiverwaltung. Gesuche sind an das Amt für Umweltschutz und Wasserwirtschaft zu richten.
 2
@@ -430,8 +447,6 @@ Kenntnis zu geben.
 3
 Ohne schriftliche Bewilligung darf mit entsprechenden Arbeiten nicht
 begonnen werden.
-1
-
 § 22 3)
 1
 Einzäunungen an Gewässern sind so anzubringen, dass die Begehung der
@@ -454,7 +469,7 @@ alle Straf- und Einstellungsverfügungen sowie Urteile betreffend Verstösse geg
 
 8
 
-2/2005
+2/2009
 
 Fischerei - RRV
 
@@ -485,6 +500,6 @@ Schlussbestimmungen
 
 2) Aufhebung bisherigen Rechtes, ABl. 1977, Seiten 1252 und 1253.
 
-2/2005
+2/2009
 
 9
