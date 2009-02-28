@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18184/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/18189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ d) Abweichende Vereinbarungen . . . . . . . . . . . . . . . . . . . . . . . . . 
 16
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -315,7 +315,7 @@ c) Nebenbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 37
 
 3
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -538,7 +538,7 @@ XI. Nutzungspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 55
 
 5
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -696,7 +696,7 @@ III. Geänderte Erlasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 3. teil: übergangs- und schlussvorschriften
 
 7
-1. 1. 2009 81
+1. 7. 2009 82
 
 leer
 
@@ -744,7 +744,7 @@ SR 843.
 SR 814.01.
 
 9
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -820,7 +820,7 @@ Die Ausnutzungsziffer bezeichnet das Verhältnis der Bruttogeschossfläche zur G
 § 6 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 11
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -921,7 +921,7 @@ liegenden Wohnungen verbunden sein.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 13
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1003,7 +1003,7 @@ Nr. 9230, Kommissionsbericht Nr. 9422).
 10)
 
 15
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1066,10 +1066,10 @@ aa) Höchsthöhe
 In den
 der Zone
 Zonen5a2 und 2a 188 m
-14 m
 In der Zone 4
-In der Zone 3
+14 m
 11 m
+In der Zone 3
 In den Zonen 2 und 2a 8 m
 2
 Dachgeschosse und beidseitig anbaubare Mauern dürfen bis zur
@@ -1111,7 +1111,7 @@ verschiedenen Messpunkten ist zulässig.14)
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 17
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1210,7 +1210,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 19
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1308,7 +1308,7 @@ die Abstandsvorschriften zulassen.
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 21
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1385,7 +1385,7 @@ Gebäudehöhen auf der gegenüberliegenden Strassenseite ebenfalls durch den Bau
 § 36 lit. d in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 23
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1464,7 +1464,7 @@ zulässige Nutzung der weder als Grünanlagen noch als Landwirtschaftsgebiete be
 für Landwirtschaftsgebiete.
 
 25
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1556,7 +1556,7 @@ Ohne Zustimmung der anderen Partei ist die Benutzung erst zulässig,
 wenn die Schadenersatzleistung sichergestellt ist. Höhe und Art der Sicherstellung werden durch Verfügung des Zivilgerichts bestimmt.
 
 27
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1650,7 +1650,7 @@ Nr. 9230, Kommissionsbericht Nr. 9422).
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 29
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1750,7 +1750,7 @@ der Baubewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im 
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 31
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1847,7 +1847,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 3 beigefügt durch
 denselben GRB.
 
 33
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1898,17 +1898,15 @@ Bau- und Planungsgesetz
 
 2. Zusätzliche Dämmung
 § 78.33) Strassen- und Weglinien, Baulinien und Baugrenzen sowie
-Begrenzungen der Tiefe und der Länge von Gebäuden dürfen zur
-Wärme- oder Schalldämmung bestehender Gebäude überschritten
-werden,
+Begrenzungen der Höhe, der Tiefe und der Länge von Gebäuden dürfen zur Wärme- oder Schalldämmung bestehender Gebäude überschritten werden,
 a) soweit es zur Begrenzung des Wärmedurchgangs auf die für Neubauten geltenden Werte oder zur Einhaltung der Anforderungen
 an die Schalldämmung von Fenstern nötig ist,
 b) wenn andere Methoden sich dazu wesentlich schlechter eignen
 oder einen unverhältnismässigen Aufwand erfordern und
-c) keine überwiegenden Interessen entgegenstehen.
-2
-Masse, Abstände und Lichteinfallswinkel werden nach der Wärmeoder Schalldämmung von den gleichen Punkten aus bestimmt wie
-zuvor. Mehrwertabgaben und Erschliessungsbeiträge werden nicht erhoben.
+c) keine überwiegenden Interessen entgegenstehen. Masse, Abstände und Lichteinfallswinkel werden nach der Wärme oder
+Schalldämmung von den gleichen Punkten aus bestimmt wie
+zuvor. Mehrwertabgaben und Erschliessungsbeiträge werden
+nicht erhoben.
 3. Beschränkungen
 § 79. Widersprechen die Bauten und Anlagen Nutzungsplänen, die
 zur Enteignung berechtigen, besteht kein Anspruch auf Entschädigung
@@ -1924,14 +1922,14 @@ Nutzungsbeschränkungen.
 
 33)
 
-§ 78 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+§ 78 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009; Ratschlag
+Nr. 08.0999.01, Kommissionsbericht Nr. 08. 0999.02).
 34)
 § 79 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 35
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -1950,13 +1948,17 @@ Ausnahmebewilligungen für Bauten und Anlagen in den Landgemeinden setzen die Zu
 Verweigerung der Zustimmung kann Rekurs bei der Baurekurskommission erhoben werden. Den Gemeinden steht der Rekurs gegen den
 Entscheid der Baurekurskommission zu.
 b) Einschränkungen
-§ 81. Grössere Geschossflächen oder Ausnutzungsziffern dürfen nur
-bewilligt werden,
+§ 81.35) Grössere Geschossflächen oder Ausnutzungsziffern dürfen
+nur bewilligt werden,
 a) zur Vermehrung der unterirdischen Nutzung;
 b) wenn schädliche oder lästige Einwirkungen anders nicht zweckmässig vermieden werden können;
 c) wenn ein Gewerbebetrieb anders nicht zweckmässig erweitert
 werden kann. Die Erweiterungsbauten müssen die für eingeschossige Bauten an der Grundstücksgrenze geltenden Höchstmasse
-einhalten.
+einhalten;
+d) wenn der Heizwärmebedarf einer neuen Baute die kantonalen
+Anforderungen um 20% unterschreitet;
+e) wenn der Heizwärmebedarf bei der Sanierung einer bestehenden
+Baute die kantonalen Anforderungen erfüllt.
 2
 Grössere Gebäudehöhen dürfen nur bewilligt werden, um grössere
 Höhen von Geschossen zu ermöglichen, die ohne Ausnahmebewilligung errichtet werden könnten.
@@ -1965,14 +1967,16 @@ Von den Vorschriften über die Art und das Mass der Grundstücksnutzung abweiche
 errichtet werden. Sie dürfen nicht länger bestehen bleiben als es der
 Zweck des Anlasses erfordert.
 4
-Für die Errichtung oder die Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen müssen die bundesrechtlichen Voraussetzungen erfüllt sein.35)
+Für die Errichtung oder die Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen müssen die bundesrechtlichen Voraussetzungen erfüllt sein.
 
 35)
 
 36
 
-§ 81 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+§ 81: Abs. 1 lit. d und e beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1. 3.
+2009; Ratschlag Nr. 08.0999.01, Kommissionsbericht Nr. 08. 0999.02); Abs. 4 in
+der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag
+Nr. 9230, Kommissionsbericht Nr. 9422).
 
 Bau- und Planungsgesetz
 
@@ -2009,7 +2013,7 @@ II. Art und Umfang
 Er kann Vorschriften bezeichnen, deren Einhaltung von den Vollzugsorganen nicht, nur teilweise oder nur auf Antrag überwacht werden muss, sofern es das übergeordnete Recht zulässt und der Rechtsschutz nicht beschränkt wird.
 
 37
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2098,7 +2102,7 @@ nach den vom Bund festgelegten Grundsätzen der Raumplanung zu erfüllen.
 Insbesondere haben sich alle Planungen und die Projektierung öffentlicher Bauten und Anlagen nach den Zielen und den Planungsgrundsätzen des Bundesgesetzes über die Raumplanung zu richten.
 
 39
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2204,7 +2208,7 @@ der Ausstattung oder Verzierung der Fassaden dienen.
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 41
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2296,7 +2300,7 @@ oder dem Gemeinderat delegieren.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 43
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2393,7 +2397,7 @@ andere Arten der Eröffnung vorsehen.
 2
 
 45
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2479,7 +2483,7 @@ führen. Sie können in den Grundbuchplänen dargestellt werden.
 Linien und in Leitungsplänen festgelegte Teile öffentlicher Leitungsnetze auf Grundstücken werden in die Grundbuchpläne eingetragen.
 
 47
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2562,7 +2566,7 @@ der Zustellung des Entscheides durch Klage bei der Expropriationskommission gelt
 Entscheide der Expropriationskommission können nach den allgemeinen Bestimmungen an das Verwaltungsgericht weitergezogen werden. Kanton und Gemeinden sind rekursberechtigt.
 
 49
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2651,7 +2655,7 @@ Grundbuch, wenn der Gebietsabgrenzungsplan vollstreckbar geworden ist.
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422);
 
 51
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2739,7 +2743,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 4 aufgehoben durch
 denselben GRB.
 
 53
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2824,7 +2828,7 @@ dient.
 Kosten, die bei der Auflage des Zuteilungsplanes noch nicht feststehen, werden den Beteiligten durch Verfügungen der Umlegungskommission auferlegt. Gegen die Verfügungen kann Einsprache bei der Behörde erhoben werden, die das Verfahren eingeleitet hat.
 
 55
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -2921,7 +2925,7 @@ Abschn. II. 15. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
 Nr. 08.1209.01).
 
 57
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -3016,7 +3020,7 @@ Handelt das Gemeinwesen, haben ihm die Pflichtigen die Kosten zu
 ersetzen.
 
 59
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -3120,7 +3124,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 54)
 
 61
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -3216,7 +3220,7 @@ wird, kann die Anmerkung der Grundlasten im Grundbuch durch Verfügung angeordne
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 63
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -3291,7 +3295,7 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 5 beigefügt durch
 denselben GRB.
 
 65
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
@@ -3368,7 +3372,7 @@ eigener Beitragsordnungen bleibt vorbehalten.
 § 185. Die Änderung der Zonenvorschriften des Hochbautengesetzes vom 11. Mai 1939 durch dieses Gesetz begründet keine Abgabepflicht.
 
 67
-1. 1. 2009 81
+1. 7. 2009 82
 
 730.100
 
