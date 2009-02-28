@@ -1,378 +1,401 @@
 ---
 jurisdiction: "VD"
 number: "814.31.1.2"
-title: "RÈGLEMENT sur la vidange et l'entretien des installations particulières d'épuration d'eaux usées ménagères et résiduaires industrielles"
+title: "RÈGLEMENT sur l'entretien des installations particulières d'épuration des eaux usées ménagères et des installations de prétraitement industrielles"
 lang: "fr"
-version: "1994-01-19"
-source: "https://www.lexfind.ch/tolv/97837/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/223522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19198"
 format: "pdf"
 ---
 
-Adopté le 19.01.1994, entrée en vigueur le 19.01.1994 - Etat au 01.04.2004 (en vigueur)
+Entrée en vigueur dès le 01.03.2009 jusqu'au 31.01.2023 (Actuelle)
+Document généré le : 13.12.2022
 
 RÈGLEMENT
 814.31.1.2
-sur la vidange et l'entretien des installations particulières d'épuration d'eaux usées
-ménagères et résiduaires industrielles
-(RIEEU)
-du 19 janvier 1994
-
+sur l'entretien des installations particulières d'épuration des
+eaux usées ménagères et des installations de prétraitement
+industrielles
+(RIEEU )
+du 4 mars 2009
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu les articles 31, alinéa 3, et 32 de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution (LvPEP)A
-vu les articles 30 et 31 du règlement du 16 novembre 1979 d'application de la LvPEP du 17 septembre 1974B
-vu les articles 31 et 32 du règlement du 3 décembre 1993 d'application de la loi du 13 décembre 1989 sur la gestion des
-déchetsC
-vu le préavis du Département des travaux publics, de l'aménagement et des transportsD
+vu la loi fédérale du 24 janvier 1991 sur la protection des eaux [A]
+vu la loi du 17 septembre 1974 sur la protection des eaux contre la pollution [B]
+vu le règlement d'application du 16 novembre 1979 de la loi du 17 septembre 1974 sur la
+protection des eaux contre la pollution [C]
+vu le préavis du Département de la sécurité et de l'environnement
 arrête
+[A] Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
+[B] Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[C] Règlement du 16.11.1979 d'application de la loi du 17.09.1974 sur la protection des eaux contre
+
+la pollution (BLV 814.31.1)
 
 Chapitre I
 
-Installations particulières d'épuration des eaux usées ménagères
+Installations particulières d'épuration des eaux usées
+ménagères
+
+Section I
+
+Dispositions générales
 
 Art. 1
+
 Organisation cantonale
+
+1 Le département en charge de la protection des eaux (ci-après : le département) [D] exerce la
+
+surveillance générale de la vidange et de l'entretien des installations particulières d'épuration des eaux
+usées ménagères (ci-après : les installations d'épuration).
+[D]
+
+Voir l'organigramme de l'Etat de Vaud
+
 1
-Le Département des travaux publics, de l'aménagement et des transportsA (ci-après: le département) organise et exerce la
-surveillance générale de la vidange et de l'entretien des installations particulières d'épuration des eaux usées ménagères.
+
 Art. 2
-Organisation communale
-1
-Chaque commune doit organiser un service régulier et obligatoire de vidange des installations particulières d'épuration des
-eaux usées ménagères sises sur son territoire (fosse de décantation, fosse digestive, fosse étanche, installation d'épuration
-mécano-biologique ou physico-chimique).
-2
 
-Ce service doit être adjugé par concession à une entreprise de vidange autorisée par le département, en application de
-l'article 3, à moins que la commune ne soit autorisée, par le département, à assurer elle-même ce service sur son territoire,
-conformément à l'article 4.
-3
+Contrôle communal
 
-Les communes peuvent, en accord avec le département, adjuger plusieurs concessions.
+1 Les communes tiennent à jour un répertoire des installations d'épuration.
+2 Elles contrôlent que les détenteurs d'installations d'épuration soient au bénéfice d'un contrat de
 
-4
+vidange. Elles s'assurent que ces installations soient correctement vidangées et entretenues. Si
+nécessaire, elles font remédier aux défauts constatés.
 
-Un répertoire des installations particulières d'épuration doit être tenu par la commune, qui le communique, tout ou partie,
-à l'entreprise concessionnaire.
 Art. 3
-Autorisation de pratiquer
-1
-Peuvent seules exercer le métier de vidangeur les entreprises disposant d'un camion-citerne d'une contenance minimum de
-3,5 m³, aménagé à cet effet, et inscrites au registre professionnel, sous la rubrique «Transports ou Hygiène divers».
-2
 
-Le département délivre les autorisations (autorisation type III, installations particulières d'épuration des eaux usées
-ménagères) et fixe les conditions d'exploitation.
-3
+Frais
 
-Les entreprises au bénéfice d'une autorisation sont tenues de s'assurer en responsabilité civile contre tout dommage
-pouvant être provoqué dans l'exercice de leur profession, pour un montant fixé par l'autorisation.
+1 Sauf disposition contraire du règlement communal sur l'évacuation des eaux, les frais de vidange, de
+
+surveillance et d'entretien des installations d'épuration sont à la charge de leurs détenteurs.
+
+Section II
 Art. 4
-1
 
-Le département peut autoriser les communes qui en font la demande à assurer, par leurs propres organes, le service de
-vidange sur leur territoire.
+Vidange
+Obligations des détenteurs d'installations d'épuration
+
+1 Les détenteurs d'installations d'épuration doivent être au bénéfice d'un contrat de vidange avec une
+
+entreprise spécialisée qui remplit les obligations de l'article 5.
+
+2 Ils prennent les mesures nécessaires pour rendre la vidange possible.
+
 Art. 5
-Obligation des propriétaires ou locataires
-1
-Tout propriétaire ou locataire a l'obligation de laisser vidanger les installations particulières d'épuration qui lui
-appartiennent ou dont il est responsable.
+
+Obligations des entreprises de vidange
+
+1 Les vidanges sont effectuées par des entreprises spécialisées. Les communes peuvent assurer elles-
+
+mêmes ce service sur leur territoire. Elles sont dès lors soumises aux mêmes obligations.
+2 Les entreprises de vidange doivent remplir les conditions suivantes :
+
+a.
+
+Etre au bénéfice d'une licence de transporteur au sens de l'ordonnance sur la licence d'entreprise de
+transport de voyageurs et de marchandises par route [E] .
+
+b.
+
+Disposer d'au moins un camion vidangeur aménagé conformément à la législation en vigueur.
+
+c.
+
+Etre titulaire d'une assurance en responsabilité civile d'au moins 5 millions de francs.
+
+d.
+
+Disposer de personnel convenablement formé. A défaut, le personnel peut être astreint par le
+département à des cours de formation.
+
+e.
+
+Respecter les prescriptions de vidange découlant des normes et directives professionnelles, ainsi
+que des règles de l'art.
+
+f.
+
+Acheminer les résidus d'épuration dans des centres de traitement désignés par le département au
+sens de l'article 7.
+
+g.
+
+Transmettre aux communes une copie des contrats de vidange conclus avec les détenteurs
+d'installations d'épuration. Le cas échéant, les communes sont informées de toutes les mutations
+intervenues.
+
+h.
+
+Aviser les communes des empêchements de vidanger ou des défectuosités dont les installations
+d'épuration pourraient faire l'objet, ainsi que de toute inobservation des prescriptions légales en
+matière d'épuration des eaux usées.
+
 2
 
-L'entreprise concessionnaire ou, cas échéant, le service communal de vidange, sont seuls autorisés à effectuer les travaux
-de vidange obligatoire.
-3
+i.
 
-Toutefois, dans des circonstances particulières, notamment lorsque les rapports de confiance ont été altérés par des litiges
-antérieurs ou pour d'autres motifs valables, l'autorité communale peut autoriser, à titre exceptionnel, un propriétaire à
-recourir aux services d'une autre entreprise de vidange autorisée par le département.
+Tenir à jour, pour chaque installation d'épuration, un registre des interventions, avec notamment la
+consignation des dates auxquelles les vidanges ont été effectuées. Le registre est présenté aux
+autorités à la requête de celles-ci.
+
+3 Les entreprises de vidange qui satisfont à ces conditions s'annoncent au département, qui tient une
+
+liste à jour.
+
+[E] Ordonnance du 01.11.2000 sur l'admission des transporteurs de voyageurs et de marchandises
+
+par route (RS 744.103)
+
 Art. 6
-Avis de passage
-1
-Les propriétaires ou les locataires concernés doivent être avertis au moins 48 heures à l'avance du passage du véhicule de
+
+Périodicité des vidanges
+
+1 Les installations d'épuration sont vidangées chaque fois qu'il est nécessaire, de manière à assurer en
+
+tout temps leur bon fonctionnement, mais au moins une fois par an pour des habitats permanents. Les
+vidanges peuvent être reportées à une fois tous les deux ans pour des habitats temporaires peu
+utilisés. L'autorisation de la commune est alors nécessaire. Cette périodicité est portée au répertoire
+requis à l'article 2, alinéa 1.
+2 Les installations d'épuration mécano-biologiques et physico-chimiques sont vidangées sur la base
+
+des instructions de l'instance de contrôle mentionnée à l'article 10.
+
+Art. 7
+
+Résidus de vidange
+
+1 Le département désigne les centres appropriés pour le traitement des résidus de vidange.
+2 Ces centres sont tenus d'accepter et de traiter les résidus de vidange, contre une juste indemnisation.
+3 Le département peut autoriser exceptionnellement d'autres formes d'élimination pour les résidus de
+
 vidange.
 
-814.31.1.2
-
-R. vidange et entretien des eaux usées ménagères et industr.
-
-2
-
-Cas échéant, il sera procédé ultérieurement à la vidange des installations des propriétaires ou locataires qui, en raison de
-leur absence, n'ont pu prendre connaissance de l'avis de passage; ce travail sera exécuté sans frais supplémentaires, sauf si
-le propriétaire ou le locataire absent a été avisé plus d'un mois à l'avance.
-Art. 7
-Registre de l'instance de vidange
-1
-L'entreprise concessionnaire ou le service communal de vidange doit tenir à jour, pour chaque installation d'épuration, un
-registre des interventions où est notamment consignée la date à laquelle les vidanges obligatoires ont été effectuées.
-2
-
-Le détenteur du registre des interventions est tenu de le présenter sur requête des autorités communales ou cantonales.
-
+Section III
 Art. 8
-Fréquence des vidanges
-1
-L'autorité communale est tenue de faire vidanger chaque fois qu'il est nécessaire toutes les installations particulières
-d'épuration situées sur son territoire. Cette opération doit être faite au minimum une fois par an pour un habitat permanent.
-Elle pourra être reportée à deux ans pour les habitats temporaires. Une autorisation de la municipalité est alors nécessaire.
-Elle sera portée au répertoire de l'article 2.
+
+Surveillance et entretien
+Organisation cantonale
+
+1 Le département détermine les types d'installations d'épuration pour lesquelles les détenteurs doivent
+
+être au bénéfice d'un contrat de surveillance et d'entretien.
+
 Art. 9
-Communications
-1
-Si, dans l'exercice de son activité, le personnel chargé des vidanges constate une inobservation des prescriptions légales en
-matière d'épuration des eaux usées, de construction ou de fonctionnement des installations d'épuration, l'entreprise
-concessionnaire ou le service communal chargé de la vidange est tenu d'en informer par écrit la municipalité qui fera
-remédier aux défauts constatés. Celle-ci informe immédiatement le département des cas graves.
+
+Obligations des détenteurs d'installations d'épuration
+
+1 Les détenteurs entretiennent leurs installations d'épuration. Ils effectuent les travaux courants qui ne
+
+requièrent pas de connaissances techniques spécifiques.
+
+2 Lorsqu'ils sont au bénéfice d'un contrat de surveillance et d'entretien avec une instance ou une
+
+personne agréée, ils prennent les mesures nécessaires pour que ce travail puisse être effectué.
+
 Art. 10
-Contrôle de l'autorité communale
-1
-L'autorité communale procède à des contrôles permettant de constater que les installations d'épuration sont
-convenablement entretenues et que les vidanges obligatoires ont été effectuées.
+
+Obligations des instances ou des personnes agréées
+
+1 Seules les instances ou les personnes agréées par le département peuvent assumer les obligations
+
+découlant d'un contrat de surveillance.
+
+3
+
+2 Pour être agréées par le département, les instances ou les personnes intéressées doivent avoir les
+
+compétences et le matériel requis. Au besoin, des cours de formation peuvent être exigés, de
+même que la participation à des contrôles en vue de l'étalonnage des résultats analytiques.
+
+3 Les personnes ou les instances agréées transmettent au département une copie des contrats de
+
+surveillance et d'entretien, ainsi que des rapports de contrôle et d'analyses.
+
 Art. 11
-Résidus de vidange
-1
-Les communes indiquent les stations d'épurations appropriées où les résidus de fosses doivent être traités. L'entreprise
-concessionnaire ou le service communal chargé de la vidange, ont l'obligation d'y amener les résidus de vidange qu'ils ont
-collectés.
-2
 
-Les communes ou associations de communes qui disposent d'une station d'épuration appropriée peuvent être tenues
-d'accepter et de traiter les résidus de vidange, contre juste indemnisation.
-3
+Périodicité des opérations de surveillance
 
-Exceptionnellement, d'autres formes d'élimination peuvent être autorisées par le département.
-
-Art. 12
-Facturation des frais de vidange et de traitement
-1
-A moins que le règlement communal sur l'épuration des eaux n'en dispose autrement, les frais de vidange sont à la charge
-des propriétaires.
-2
-
-Les frais de vidange (sans les coûts de traitement des résidus) sont facturés sur la base du tarif-cadre établi par le
-département. Ce tarif est réadapté chaque année si nécessaire, selon l'indice des frais de transport calculé et publié par
-l'Association suisse des transports routiers (ASTAG).
-3
-
-Les factures, établies par l'entreprise concessionnaire ou le service communal de vidange, doivent mentionner le détail des
-travaux effectués, le lieu de traitement final des résidus vidangés, avec le coût de traitement, ainsi que la répartition des
-frais lorsque plusieurs installations ont été vidangées durant la même tournée.
-Art. 13
-
-Plaintes contre l'entreprise concessionnaire ou le service communal de vidange - Recours contre les
-décisions de la municipalité
-1
-Les plaintes concernant les activités et les factures relatives aux vidanges des installations d'épuration doivent être
-adressées par écrit, dans un délai de dix jours, à la municipalité, qui statue par écrit. La décision de la municipalité est
-susceptible de recours au département, dans les dix jours dès sa notification.
-2
-
-Si la plainte est susceptible d'entraîner l'annulation de la concession ou le retrait de l'autorisation du département, ou si les
-dispositions légales applicables ont été violées soit gravement, soit de façon répétée, la municipalité transmet le dossier
-pour décision au département.
-Art. 14
-Refus de vidanger
-1
-Celui qui, sans motif valable, refuse de laisser l'entreprise concessionnaire, ou le service communal, procéder à la vidange
-obligatoire au sens de l'article 32 de la loiA, est passible d'une amende prononcée par l'autorité communale, ceci
-conformément à la loi sur les sentences municipales du 17 novembre 1969B.
-Art. 15
-Responsabilité, contrat de maintenance et suivi analytique
-1
-Les propriétaires ou leurs représentants sont responsables de la maintenance ordinaire des installations d'épuration.
-2
-
-Le département détermine les types d'installations d'épuration pour lesquelles le propriétaire doit être au bénéfice d'un
-contrat d'entretien, voire d'analyses. Dans ce cas, le département fixe la fréquence et l'étendue des contrôles.
-
-814.31.1.2
-
-Protection des eaux
-3
-
-Seules les instances ou personnes agréées par le département peuvent assumer les obligations découlant d'un contrat
-d'entretien et d'analyses.
-4
-
-Pour être agréées par le département, les instances ou personnes intéressées doivent avoir les compétences et le matériel
-requis. Au besoin, des cours de formation peuvent être exigés, de même que la participation à des contrôles en vue de
-l'étalonnage des résultats analytiques.
-5
-
-Le département veille que la conclusion des contrats n'entraîne pas d'abus. Une copie de chaque contrat, ainsi que des
-rapports de contrôle et d'analyses est envoyée d'office au département par les instances ou les personnes chargées de
-l'exécution du contrat.
+1 Le département fixe la périodicité des opérations de surveillance et l'étendue de celles-ci.
 
 Chapitre II
 
-Installations particulières d'épuration des eaux résiduaires industrielles
+Installations de prétraitement industrielles et artisanales
 
-Art. 16
-Organisation
-1
-Le département organise et exerce la surveillance de la vidange des installations de prétraitement industrielles d'épuration
-d'entente avec les centres de traitement et d'élimination sis sur le territoire cantonal.
-2
+Section I
 
-La collecte et le transport des résidus de vidange, en provenance du Canton de Vaud, aux centres de traitement et
-d'élimination seront assurés par des entreprises spécialisées autorisées par le département (Autorisation type I, tous déchets
-spéciaux et autorisation type II, résidus provenant des séparateurs d'hydrocarbures et de graisses végétales.)
-3
+Dispositions générales
 
-Demeurent réservées les dispositions des articles 31 et 32 du règlement d'application de la loi sur la gestion des déchets du
-13 décembre 1989A.
-Art. 17
-Entretien des séparateurs d'huile et d'essence et des séparateurs de graisses végétales
-1
-Les séparateurs d'huile et d'essence ainsi que les séparateurs de graisses végétales seront vidangés périodiquement, selon
-leur utilisation, en accord avec l'exploitant, l'autorité communale et l'entreprise autorisée, une fois par année au minimum.
-En cas de conflit, le département est compétent.
-2
+Art. 12
 
-Un contrat de vidange sera conclu avec une entreprise de vidange autorisée par le département. Une copie du contrat sera
-envoyée d'office au département.
-Art. 18
-Entretien des installations de prétraitement
-1
-Les installations de prétraitement industriel seront vidangées et entretenues de façon à assurer en tout temps leur bon
-fonctionnement. Un cahier d'exploitation sera tenu à jour pour chaque installation. Un contrat d'entretien peut être requis
-par le département.
-2
+Organisation cantonale
 
-Le département peut autoriser le déversement d'eaux usées, prétraitées ou non, dans le réseau des canalisations publiques
-ou dans les eaux du domaine public (art. 16 LvPEP du 17 septembre 1974A). L'entreprise au bénéfice d'une telle
-autorisation établira un rapport annuel d'assainissement, conformément aux prescriptions mentionnées dans ladite
-autorisation.
-Art. 19
-Communications
-1
-Si, dans l'exercice de son activité, le personnel chargé de la vidange et de l'entretien constate une inobservation des
-prescriptions légales en matière d'épuration des eaux usées, de construction ou de fonctionnement des installations
-d'épuration, l'entreprise est tenue d'en informer par écrit les autorités cantonales.
-Art. 20
-Contrôles
-1
-Le département, avec l'aide des municipalités, fait procéder à des contrôles conformément à l'article 33 de la loi sur la
-protection des eaux du 17 septembre 1974A. Les frais d'analyses sont à la charge de l'exploitant lorsque les normes ne sont
-pas respectées.
-Art. 21
-Plaintes
-1
-Les plaintes concernant les activités et factures relatives aux vidanges des installations particulières d'épuration des eaux
-usées résiduaires industrielles doivent être adressées par écrit, dans un délai de dix jours, au département.
+1 Le département exerce la surveillance générale de la vidange et de l'entretien des installations de
 
-Chapitre III
+prétraitement industrielles et artisanales (ci-après : les installations de prétraitement).
 
-Dispositions finales
+2 Il peut autoriser le déversement d'eaux usées industrielles dans le réseau des canalisations publiques
 
-Art. 22
-Recours contre les décisions du département
-1
-Toute décision prise par une autorité compétente, dans le cadre d'application du présent règlement, est susceptible d'un
-recours au Tribunal administratif dans un délai de dix jours suivant la communication de la décision.
-Art. 23
-Pénalités
-1
-Celui qui effectue des travaux de vidange sans être au bénéfice d'une autorisation ou d'une concession sera puni d'une
-amende de Fr. 1000.- au maximum ou, en cas de récidive, des arrêts ou de l'amende. La poursuite a lieu conformément à la
-loi sur les contraventionsA.
-2
+ou dans les eaux du domaine public. L'entreprise au bénéfice d'une telle autorisation établit un rapport
+annuel d'assainissement, conformément aux prescriptions mentionnées dans ladite autorisation.
 
-Demeurent réservées les pénalités prévues à l'article 73 de la loi cantonale sur la protection des eaux contre la pollution du
-17 septembre 1974B.
+Art. 13
 
-814.31.1.2
+Contrôle
 
-R. vidange et entretien des eaux usées ménagères et industr.
+1 Le département, avec l'aide des communes, procède au contrôle du fonctionnement et de l'entretien
 
-Art. 24
-1
-
-Le règlement du 2 avril 1986 sur la vidange obligatoire des installations particulières d'épuration et sur l'élimination des
-déchets spéciaux est abrogé.
-Art. 25
-1
-
-Le Département des travaux publics, de l'aménagement et des transportsA est chargé de l'exécution du présent règlement
-qui entre immédiatement en vigueur.
-
-814.31.1.2
-
-Tableau des modifications ( RIEEU )
-
-en vigueur
-Etat au 01.04.2004
-
-Règlement sur la vidange et l'entretien des installations
-particulières d'épuration d'eaux usées ménagères et résiduaires
-industrielles (RIEEU)
-du 19.01.1994
-
-(RA/FAO 1994 13)
-
-ev le 19.01.1994
-
-(RA/FAO 1994 13)
-
-814.31.1.2
-
-Tableau des commentaires (RIEEU)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur la vidange et l'entretien des installations particulières
-d'épuration d'eaux usées ménagères et résiduaires industrielles (RIEEU)
-du 19.01.1994
-Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-
-Art. 1
-
-lien vers article
-
-Comm. A :
+des installations de prétraitement. Les frais y relatifs sont à la charge de leurs détenteurs lorsque les
+normes ne sont pas respectées.
 
 Art. 14
 
-lien vers article
+Frais
 
-Comm. A :
-Comm. B :
+1 Les frais de vidange et d'entretien des installations de prétraitement sont à la charge de leurs
+
+détenteurs.
+
+Section II
+Art. 15
+
+Vidange des séparateurs
+Obligation des détenteurs de séparateurs
+
+1 Les détenteurs de dépotoirs, de séparateurs d'hydrocarbures et de séparateurs de graisses végétales
+
+(ci-après : les séparateurs) doivent être au bénéfice d'un contrat de vidange avec une entreprise
+spécialisée qui remplit les obligations de l'article 16.
+2 Ils prennent les mesures nécessaires pour rendre la vidange possible.
 
 Art. 16
 
-lien vers article
+Obligations des entreprises de vidange
 
-Comm. A :
+1 Les vidanges des séparateurs sont effectuées par des entreprises spécialisées.
+2 Les entreprises de vidange doivent remplir les conditions suivantes :
 
+4
+
+a.
+
+Etre au bénéfice d'une licence de transporteur au sens de l'ordonnance sur la licence d'entreprise de
+transport de voyageurs et de marchandises par route [E] .
+
+b.
+
+Disposer d'au moins un camion vidangeur aménagé conformément à la législation en vigueur.
+
+c.
+
+Etre titulaire d'une assurance en responsabilité civile d'au moins 5 millions de francs.
+
+d.
+
+Disposer de personnel convenablement formé. A défaut, le personnel peut être astreint par le
+département à des cours de formation. Les conducteurs doivent être en possession d'un certificat
+ADR (Accord européen relatif au transport international des marchandises dangereuses par route [F] )
+qui mentionne les classes des marchandises dangereuses qu'ils peuvent transporter et d'une
+attestation de suivi du cours de perfectionnement organisé par l'Association suisse des transports
+routiers (ASTAG).
+
+e.
+
+Respecter les prescriptions de vidange découlant des normes et directives professionnelles, ainsi
+que des règles de l'art.
+
+f.
+
+Acheminer les résidus de vidange dans des entreprises d'élimination autorisées par le département
+au sens de l'ordonnance sur les mouvements de déchets [G] .
+
+g.
+
+Transmettre au département une copie des contrats de vidange conclus avec les détenteurs de
+séparateurs. Le cas échéant, le département est informé de toutes les mutations intervenues.
+
+h.
+
+Aviser le département des empêchements de vidanger ou des défectuosités dont les séparateurs
+pourraient faire l'objet, ainsi que de toute inobservation des prescriptions légales en matière
+d'épuration des eaux usées.
+
+i.
+
+Tenir à jour, pour chaque installation, un registre des interventions, avec notamment la consignation
+des dates auxquelles les vidanges ont été effectuées. Le registre est présenté aux autorités à la
+requête de celles-ci.
+
+3 Les entreprises de vidange qui satisfont à ces conditions s'annoncent au département, qui tient une
+
+liste à jour.
+
+[E] Ordonnance du 01.11.2000 sur l'admission des transporteurs de voyageurs et de marchandises
+
+par route (RS 744.103)
+[F] Accord européen du 30.09.1957 relatif au transport international des marchandises
+
+dangereuses par route (RS 0.741.621)
+[G] Ordonnance du 22.06.2005 sur les mouvements de déchets (RS 814.610)
+
+Art. 17
+
+Périodicité des vidanges
+
+1 Les séparateurs sont vidangés chaque fois qu'il est nécessaire, de manière à assurer en tout temps
+
+leur bon fonctionnement, mais au moins une fois par an.
+
+Section III
 Art. 18
 
-lien vers article
+Entretien des installations de prétraitement
+Obligations des détenteurs d'installations de prétraitement
 
-Comm. A :
+1 Les détenteurs d'installations de prétraitement les entretiennent de façon à assurer en tout temps
 
+leur bon fonctionnement. Un cahier d'exploitation est tenu à jour pour chaque installation. Un contrat
+d'entretien peut être requis par le département.
+5
+
+Art. 19
+
+Obligations des entreprises chargées de l'entretien
+
+1 Les entreprises chargées de l'entretien des installations de prétraitement sont tenues d'informer le
+
+département en cas de constat d'inobservation des prescriptions légales en matière d'épuration des
+eaux usées, de construction ou de fonctionnement des installations de prétraitement.
+
+Chapitre III
 Art. 20
 
-lien vers article
+Dispositions transitoires et finales
 
-Comm. A :
+Dispositions transitoires
 
-Art. 23
+1 Les concessions adjugées en application de l'article 2, alinéa 2 du règlement du 19 janvier 1994 sur la
 
-lien vers article
+vidange et l'entretien des installations particulières d'épuration d'eaux usées ménagères et résiduaires
+industrielles sont maintenues jusqu'à leur prochaine échéance.
 
-Comm. A :
-Comm. B :
+Art. 21
 
-Art. 25
+Abrogation
 
-lien vers article
+1 Le règlement du 19 janvier 1994 sur la vidange et l'entretien des installations particulières d'épuration
 
-Comm. A :
+d'eaux usées ménagères et résiduaires industrielles est abrogé.
+
+Art. 22
+
+Exécution et mise en vigueur
+
+1 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement
+
+qui entre en vigueur au 1er mars 2009.
+
+6
