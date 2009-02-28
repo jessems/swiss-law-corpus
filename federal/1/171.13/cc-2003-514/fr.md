@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20070801-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 1er août 2007)
+du 3 octobre 2003 (Etat le 1er mars 2009)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -352,16 +352,43 @@ Art. 10
 Commissions permanentes
 
 Le conseil compte les commissions permanentes suivantes:
-1. Commission des finances (CdF);
-2. Commission de gestion (CdG);
-3. Commission de politique extérieure (CPE);
-4. Commission de la science, de l’éducation et de la culture (CSEC);
-5. Commission de la sécurité sociale et de la santé publique (CSSS);
-6. Commission de l’environnement, de l’aménagement du territoire et de
+1.
+
+Commission des finances (CdF);
+
+2.
+
+Commission de gestion (CdG);
+
+3.
+
+Commission de politique extérieure (CPE);
+
+4.
+
+Commission de la science, de l’éducation et de la culture (CSEC);
+
+5.
+
+Commission de la sécurité sociale et de la santé publique (CSSS);
+
+6.
+
+Commission de l’environnement, de l’aménagement du territoire et de
 l’énergie (CEATE);
-7. Commission de la politique de sécurité (CPS);
-8. Commission des transports et des télécommunications (CTT);
-9. Commission de l’économie et des redevances (CER);
+
+7.
+
+Commission de la politique de sécurité (CPS);
+
+8.
+
+Commission des transports et des télécommunications (CTT);
+
+9.
+
+Commission de l’économie et des redevances (CER);
+
 10. Commission des institutions politiques (CIP);
 11. Commission des affaires juridiques (CAJ);
 12. Commission des constructions publiques (CCP).
@@ -641,9 +668,7 @@ cours de la même session (art. 85 LParl).
 le bureau décide de l’opportunité de le retirer du programme de la session.
 
 Section 2
-
 Objets soumis à délibération: examen
-
 a. Initiatives parlementaires et interventions
 Art. 25
 
@@ -747,6 +772,7 @@ rapportant au même sujet.
 
 tes, aux questions auxquelles le temps restant n’a pas permis de répondre, et aux
 questions complémentaires nécessitant des recherches préalables.
+
 c. Déclarations
 Art. 32
 
@@ -809,6 +835,23 @@ par article) doit faire l’objet d’un débat organisé, conformément à l’
 gée de l’examen préalable commence l’examen du projet d’arrêté.
 3 Chacun des groupes dispose d’un temps de parole d’au moins dix minutes.
 
+e.6 Rapport de gestion du Conseil fédéral
+Art. 33cbis
+En règle générale, les membres du Conseil fédéral et le chancelier de la Confédération défendent devant le Conseil national la partie du rapport de gestion du Conseil
+fédéral relative à leur département ou à la Chancellerie.
+
+5
+6
+
+12
+
+Introduite par le ch. I de l’A du 22 juin 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 3773 5231; FF 2006 1803 1825).
+Introduite par le ch. I de l’A du 19 déc. 2008 (Rapport de gestion du Conseil fédéral),
+en vigueur depuis le 1er mars 2009 (RO 2009 699; FF 2008 985 995).
+
+Règlement du Conseil national
+
 Section 3
 
 Organisation des séances du conseil
@@ -817,11 +860,9 @@ Art. 34
 
 Horaire des séances
 
+171.13
+
 1 Sauf exception, le conseil siège:
-
-5
-
-12
 
 a.
 
@@ -844,13 +885,6 @@ le jeudi: de 8 h 00 à 13 h 00, et, pour la dernière semaine de la session, de
 e.
 
 le vendredi de la dernière semaine de la session: de 8 h 00 à 11 h 00.
-
-Introduite par le ch. I de l'A du 22 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3773; FF 2006 1803 1825).
-
-Règlement du Conseil national
-
-171.13
 
 2 Le conseil se réunit en séance de nuit (de 19 h 00 à 22 h 00) si le nombre et
 
@@ -901,6 +935,12 @@ d.
 
 le résultat des votes et des élections;
 
+13
+
+171.13
+
+Assemblée fédérale
+
 e.
 
 le nom des députés excusés; si un député est empêché en raison d’un mandat
@@ -929,18 +969,11 @@ Art. 38
 Quorum
 
 Le président vérifie que le quorum est atteint:
-
-13
-
-171.13
-
-Assemblée fédérale
-
 a.
 
 avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur
 une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution6;
+députés, conformément à l’art. 159, al. 3, de la Constitution7;
 
 b.
 
@@ -976,6 +1009,14 @@ Députés absents
 
 rale, si possible avant la séance.
 
+7
+
+14
+
+RS 101
+
+Règlement du Conseil national
+
 Section 4
 
 Délibérations du conseil
@@ -983,6 +1024,8 @@ Délibérations du conseil
 Art. 41
 
 Demande et attribution de parole
+
+171.13
 
 1 Nul ne peut prendre la parole s’il n’y a pas été invité par le président.
 2 Quiconque souhaite prendre la parole en fait la demande par écrit au président.
@@ -997,18 +1040,7 @@ positions.
 6 La parole est donnée aux rapporteurs des commissions et aux représentants du
 
 Conseil fédéral dès qu’ils la demandent.
-
-6
-
-14
-
-RS 101
-
-Règlement du Conseil national
-
 Art. 42
-
-171.13
 
 Questions aux orateurs
 
@@ -1057,6 +1089,12 @@ d.
 
 5 minutes pour chacun des autres orateurs.
 
+15
+
+171.13
+
+Assemblée fédérale
+
 2 Dans les autres débats, le temps de parole est de 5 minutes pour les porte-parole
 
 des groupes, pour les auteurs de propositions, d’initiatives parlementaires ou
@@ -1081,12 +1119,6 @@ Art. 46
 Mode de traitement des objets
 
 1 Les objets soumis à délibération sont classés dans l’une des catégories suivantes:
-
-15
-
-171.13
-
-Assemblée fédérale
 
 I:
 
@@ -1128,6 +1160,13 @@ l’examen d’une interpellation ou d’un rapport.
 3 Le président répartit équitablement le temps de parole entre les rapporteurs des
 
 commissions, les représentants du Conseil fédéral et les groupes.
+
+16
+
+Règlement du Conseil national
+
+171.13
+
 4 Les groupes indiquent suffisamment tôt comment ils entendent répartir entre leurs
 
 membres le temps de parole qui leur a été attribué.
@@ -1153,13 +1192,7 @@ Procédure écrite
 1 Il n’y a pas de droit à la parole en procédure écrite.
 2 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
-16
-
-Règlement du Conseil national
-
 Art. 50
-
-171.13
 
 Propositions
 
@@ -1192,7 +1225,13 @@ sion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’
 3 Lorsque le conseil approuve une proposition de réexamen, il examine ultérieure-
 
 ment l’article ou le chapitre concerné.
+
+17
+
+171.13
 Art. 52
+
+Assemblée fédérale
 
 Clôture de la discussion
 
@@ -1211,13 +1250,6 @@ Seconde lecture
 
 Tout projet de modification du présent règlement fait l’objet de deux lectures, sauf si
 la modification concernée est de portée mineure. Après vérification par la Commission de rédaction, le texte fait l’objet d’un vote final.
-
-17
-
-171.13
-
-Assemblée fédérale
-
 Art. 54
 
 Mise au net du texte
@@ -1255,6 +1287,13 @@ Publication des données relatives aux votes
 que scrutin. Les suffrages des députés et le résultat du vote sont affichés sur des
 panneaux électroniques.
 2 Le président communique le résultat du vote.
+
+18
+
+Règlement du Conseil national
+
+171.13
+
 3 Le résultat du vote est publié sous la forme d’une liste nominative:
 
 a.
@@ -1269,7 +1308,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution7;
+la Constitution8;
 
 d.
 
@@ -1283,17 +1322,7 @@ l’art. 60 LParl, ce motif sera indiqué sur la liste précitée.
 5 Les autres résultats de vote sont publiés sous la forme d’une liste nominative
 
 accessible au public.
-7
-
-18
-
-RS 101
-
-Règlement du Conseil national
-
 Art. 58
-
-171.13
 
 Exceptions à l’utilisation du système de vote électronique
 
@@ -1320,7 +1349,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution8.
+la Constitution9.
 
 Art. 60
 
@@ -1334,6 +1363,19 @@ le résultat du vote est publié selon les modalités prévues à l’art. 57.
 
 bétique et de leur place par «oui», «non» ou «abstention» à la question posée par le
 président.
+
+8
+9
+
+RS 101
+RS 101
+
+19
+
+171.13
+
+Assemblée fédérale
+
 3 Après chaque réponse, le secrétaire général de l’Assemblée fédérale indique le
 
 total des voix que réunit la dernière opinion exprimée.
@@ -1350,9 +1392,6 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes (anti-
 
 chambres et salles des pas perdus) est réservé:
-
-8
-
 a.
 
 aux membres des conseils;
@@ -1368,14 +1407,6 @@ au membre du Tribunal fédéral qui représente les tribunaux de la Confédérat
 d.
 
 aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
-
-RS 101
-
-19
-
-171.13
-
-Assemblée fédérale
 
 e.
 
@@ -1412,6 +1443,13 @@ Comportement des personnes non membres du conseil
 d’approbation ou de désapprobation. Les prises de vues et les prises de son sont
 soumises à l’autorisation des Services du Parlement.
 2 Le président fait sortir de la salle du conseil toute personne non autorisée.
+
+20
+
+Règlement du Conseil national
+
+171.13
+
 3 Il fait évacuer de la salle du conseil toute personne autorisée non membre du con-
 
 seil, et des tribunes tout visiteur, qui, malgré un avertissement, persiste à se conduire
@@ -1428,26 +1466,14 @@ Art. 63
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil national du 22 juin 19909 est abrogé.
-
-9
-
-20
-
-[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-
-Règlement du Conseil national
-
+Le règlement du Conseil national du 22 juin 199010 est abrogé.
 Art. 64
-
-171.13
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 200010, le conseil, sur proposition du bureau provisoire, se prononce
+sion du 12 mars 200011, le conseil, sur proposition du bureau provisoire, se prononce
 sur les recours déposés contre une décision prise par un gouvernement cantonal
 portant sur la validité de l’élection d’un député.
 2 Le conseil se prononce:
@@ -1473,7 +1499,10 @@ Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que
 loi sur le Parlement.
 
 10
+11
 
+[RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
+1999 161 2612]
 RS 101. Cet art. est entré en vigueur le 1er janv. 2007.
 
 21
