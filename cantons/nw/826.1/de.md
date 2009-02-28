@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.1"
 title: "Gesetz über das Veterinärwesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63811/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/63813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12190"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ sie trifft die notwendigen Massnahmen beim Auftreten von Tierseuchen;
 
 3.
 
-sie entscheidet über Erteilung und Entzug der Bewilligung zur Ausübung des tierärztlichen Berufes.
+... 13
 
 Art. 4
 
@@ -141,8 +141,7 @@ Art. 8
 
 Tierärzte
 
-1 Die Ausübung des tierärztlichen Berufes bedarf einer Bewilligung; diese darf nur an Personen erteilt werden, die den
-Erfordernissen der Bundesgesetzgebung über die Freizügigkeit der Medizinalpersonen 4 Genüge leisten.
+1 ... 13
 2 Die Tierärzte sind verpflichtet, das Veterinäramt bei der Erfüllung seiner Aufgaben nach Möglichkeit zu unterstützen.
 
 Art. 9
@@ -330,3 +329,8 @@ Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 255, 2035; in Kra
 12
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+13
+
+A 2007, 889; Volksabstimmung vom 28. September 2008, A 2008, 1943, 1944, 2127; A 2009, 199; Datum des
+Inkrafttretens: 1. März 2009
