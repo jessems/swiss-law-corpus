@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "215.1"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/215.1-055.html"
+version: "2009-03-01"
+source: "https://zh.odat.ch/cc/215.1-064.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,10 +42,7 @@ Das Obergericht erteilt das Anwaltspatent Bewerberinnen und Bewerbern, welche
 - a. die fachlichen und persönlichen Voraussetzungen von Art. 7 Abs. 1 lit. a BGFA[^5] und § 2 lit. a erfüllt und
 - b. sich über ein wenigstens einjähriges Praktikum in der zürcherischen Rechtspflege ausweist.
 
-<sup>2</sup> Nach vorgängiger Anhörung der Anwaltsprüfungs- und der Aufsichtskommission kann das Obergericht
-
-- a. von der Voraussetzung gemäss Art. 7 Abs. 1 lit. a BGFA[^5] absehen, wenn die Bewerberin oder der Bewerber über eine gute Allgemeinbildung und ein ausreichendes juristisches Studium verfügt,
-- b. einen Teil der Anwaltsprüfung erlassen, wenn sich die Bewerberin oder der Bewerber über eine langjährige erfolgreiche Berufstätigkeit bei zürcherischen Gerichten oder in der Verwaltung ausweist.
+<sup>2</sup> Nach Anhörung der Anwaltsprüfungskommission kann das Obergericht einen Teil der Anwaltsprüfung erlassen, wenn sich die Bewerberin oder der Bewerber über eine langjährige erfolgreiche Berufstätigkeit bei zürcherischen Gerichten oder in der Verwaltung ausweist.[^6]
 
 ###### § 4 c. Anwaltsprüfungskommission
 
@@ -61,10 +58,12 @@ Das Obergericht erteilt das Anwaltspatent Bewerberinnen und Bewerbern, welche
 
 <sup>1</sup> Das Obergericht kann Anwältinnen und Anwälten bewilligen, unter ihrer Verantwortung Personen, die sich auf die zürcherische Anwaltsprüfung vorbereiten, zur Tätigkeit im Bereich des Anwaltsmonopols einzusetzen.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn
+<sup>2</sup> Die Bewilligung wird erteilt, wenn[^6]
 
-- a. die Anwältin oder der Anwalt im Bereich des Anwaltsmonopols tätig sein darf, eine Geschäftsadresse im Kanton hat und in einem kantonalen Anwaltsregister oder im Anwaltsverzeichnis eingetragen ist und
-- b. die zuzulassende Person die Voraussetzungen für die Zulassung zur Anwaltsprüfung erfüllt, wobei ein halbjähriges Praktikum ausreicht.
+- a. die Anwältin oder der Anwalt im Bereich des Anwaltsmonopols tätig sein darf, eine Geschäftsadresse im Kanton hat und in einem kantonalen Anwaltsregister eingetragen ist und
+- b. die zuzulassende Person die Voraussetzungen für die Zulassung zur Anwaltsprüfung erfüllt, wobei in fachlicher Hinsicht folgende Voraussetzungen genügen:
+  - 1. der Abschluss eines juristischen Studiums im Sinne von Art. 7 Abs. 1 lit. a BGFA[^5] und ein halbjähriges Praktikum oder
+- 2. der Abschluss eines juristischen Studiums mit dem Bachelor und ein einjähriges Praktikum.
 
 <sup>3</sup> Die Bewilligung wird für die Dauer eines Jahres erteilt. Sie kann in der Regel um höchstens ein Jahr verlängert werden.
 
@@ -104,18 +103,14 @@ Den Anwaltsberuf übt aus, wer über ein Anwaltspatent verfügt und Personen in 
 
 <sup>1</sup> Das Anwaltsmonopol umfasst die berufsmässige Vertretung von Parteien im Zivil- und Strafprozess vor den zürcherischen Gerichten sowie vor Untersuchungs- und Anklagebehörden und deren Oberinstanzen.
 
-<sup>2</sup> Zur Tätigkeit im Bereich des Anwaltsmonopols sind berechtigt:
-
-- a. die Anwältinnen und Anwälte, die im kantonalen Anwaltsregister eingetragen sind oder Freizügigkeit nach dem BGFA[^5] geniessen, insbesondere auch im Teilpensum angestellte Anwältinnen und Anwälte, soweit es ihre freie Tätigkeit betrifft,
-- b. die Inhaberinnen und Inhaber des zürcherischen Anwaltspatentes, die sich einzig wegen Fehlens der fachlichen Voraussetzung von Art. 7 Abs. 1 lit. a BGFA[^5] nicht in ein Anwaltsregister eintragen lassen können,
-- c. die von Personen nach lit. b angestellten Anwältinnen und Anwälte mit zürcherischem Anwaltspatent, wenn sie die persönlichen Voraussetzungen gemäss Art. 8 Abs. 1 lit. a–c BGFA[^5] erfüllen und in der Lage sind, den Anwaltsberuf unabhängig auszuüben.
+<sup>2</sup> Zur Tätigkeit im Bereich des Anwaltsmonopols sind die Anwältinnen und Anwälte berechtigt, die im kantonalen Anwaltsregister eingetragen sind oder Freizügigkeit nach dem BGFA[^5] geniessen.[^6]
 
 ###### § 12 Einschränkungen des Anwaltsmonopols
 
 <sup>1</sup> In ihrer beruflichen Eigenschaft sind auch ohne Berechtigung zur Tätigkeit im Bereich des Anwaltsmonopols zur Vertretung zugelassen:
 
-- a. die Angestellten einer Arbeitgeber- oder Arbeitnehmerorganisation, der eine Partei angehört, im einfachen und raschen Verfahren gemäss Art. 343 OR[^6],
-- b. die Angestellten von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes[^7] in Streitigkeiten nach diesem Gesetz,
+- a. die Angestellten einer Arbeitgeber- oder Arbeitnehmerorganisation, der eine Partei angehört, im einfachen und raschen Verfahren gemäss Art. 343 OR[^7],
+- b. die Angestellten von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes[^8] in Streitigkeiten nach diesem Gesetz,
 - c. die Angestellten einer Vermieter- oder Mieterorganisation, der eine Partei angehört, in Streitigkeiten aus Miet- und Pachtverhältnissen über Wohn- und Geschäftsräume, deren Streitwert 20 000 Franken nicht übersteigt.
 
 <sup>2</sup> Vom Anwaltsmonopol ausgenommen sind:
@@ -189,7 +184,7 @@ An den Entscheiden der Aufsichtskommission wirken, unter Vorbehalt abweichender 
 - b. die Führung des Anwaltsregisters, der öffentlichen Liste nach Art. 28 BGFA[^5] und des Anwaltsverzeichnisses,
 - c. die Durchführung von Disziplinarverfahren,
 - d. den Entscheid über die Entbindung vom Berufsgeheimnis,
-- e. die Begutachtung von Gesuchen um Zulassung zur Anwaltsprüfung ohne Lizenziat, Teilerlass der Anwaltsprüfung und Wiedererteilung des Anwaltspatentes.
+- e. [^6] die Begutachtung von Gesuchen um Wiedererteilung des Anwaltspatentes.
 
 ## 3. Allgemeine Verfahrensbestimmungen
 
@@ -221,7 +216,7 @@ An den Entscheiden der Aufsichtskommission wirken, unter Vorbehalt abweichender 
 
 ###### § 26 Ergänzende Vorschriften
 
-Ergänzend gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^8] über das Verwaltungsverfahren.
+Ergänzend gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^9] über das Verwaltungsverfahren.
 
 ## 4. Führung des Anwaltsregisters und der Liste gemäss Art. 28 BGFA[^5]
 
@@ -297,11 +292,11 @@ Eine Anwältin oder ein Anwalt kann die Aufsichtskommission schriftlich um Entbi
 
 ###### § 36 Kosten
 
-Zur Deckung der Kosten der Verfahren nach diesem Gesetz erbringen die Beteiligten die in § 201 des Gerichtsverfassungsgesetzes[^9] vorgesehenen Leistungen.
+Zur Deckung der Kosten der Verfahren nach diesem Gesetz erbringen die Beteiligten die in § 201 des Gerichtsverfassungsgesetzes[^10] vorgesehenen Leistungen.
 
 ###### § 37 Kostenauflage und Parteientschädigung
 
-<sup>1</sup> Die Kostenauflage und Parteientschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^8] über das Verwaltungsverfahren.
+<sup>1</sup> Die Kostenauflage und Parteientschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^9] über das Verwaltungsverfahren.
 
 <sup>2</sup> Die Kosten des Disziplinarverfahrens und des Verfahrens betreffend Entzug des Anwaltspatents werden nach den Bestimmungen der Strafprozessordnung auferlegt. Im Falle eines Verzichts auf das Anwaltspatent und bei dessen Wiedererteilung trägt die Kosten jedoch stets die betroffene Anwältin oder der betroffene Anwalt.
 
@@ -309,7 +304,7 @@ Zur Deckung der Kosten der Verfahren nach diesem Gesetz erbringen die Beteiligte
 
 ###### § 38 Beschwerde
 
-Gegen die in Anwendung des BGFA[^5] oder dieses Gesetzes ergangenen Anordnungen kann beim Verwaltungsgericht Beschwerde nach Massgabe der §§ 41 ff. des Verwaltungsrechtspflegegesetzes[^8]
+Gegen die in Anwendung des BGFA[^5] oder dieses Gesetzes ergangenen Anordnungen kann beim Verwaltungsgericht Beschwerde nach Massgabe der §§ 41 ff. des Verwaltungsrechtspflegegesetzes[^9]
 
 erhoben werden.
 
@@ -328,22 +323,17 @@ erhoben werden.
 
 <sup>1</sup> Wer im Bereich des Anwaltsmonopols tätig ist, ohne dazu berechtigt zu sein, wird durch das Statthalteramt mit Busse bis 20 000 Franken bestraft.
 
-<sup>2</sup> . . .[^10]
+<sup>2</sup> . . .[^11]
 
-###### § 41 Erfolgsbeteiligung
+###### § 41[^6] Erfolgsbeteiligung
 
-<sup>1</sup> Wer vor Beendigung eines Rechtsstreites gewerbsmässig und gegen die Einräumung eines Anteils am Prozesserfolg
-
-- a. die Übernahme oder Vermittlung einer Rechtsvertretung vereinbart, ohne im Besitz eines Anwaltspatentes zu sein, oder
-- b. [^11] die Finanzierung eines Prozesses vereinbart oder eine solche Vereinbarung vermittelt, wird durch das Statthalteramt mit Busse bis 20 000 Franken bestraft.
-
-<sup>2</sup> . . .[^10]
+Wer vor Beendigung eines Rechtsstreites gewerbsmässig und gegen die Einräumung eines Anteils am Prozesserfolg die Übernahme oder Vermittlung einer Rechtsvertretung vereinbart, ohne im Besitz eines Anwaltspatentes zu sein, wird durch das Statthalteramt mit Busse bis 20 000 Franken bestraft.
 
 ###### § 42 Anmassung der Berufsbezeichnung
 
 <sup>1</sup> Wer ohne im Besitz eines Anwaltspatents zu sein die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt oder eine gleichwertige Bezeichnung verwendet, wird durch das Statthalteramt mit Busse bis 5000 Franken bestraft.
 
-<sup>2</sup> . . .[^10]
+<sup>2</sup> . . .[^11]
 
 # VII. Schluss- und Übergangsbestimmungen
 
@@ -395,19 +385,33 @@ Anwältinnen und Anwälte, die mit Geschäftsadresse im Kanton den Anwaltsberuf 
 
 <sup>2</sup> Die Verordnung gemäss lit. c bedarf der Genehmigung durch den Kantonsrat. Die Gebühren für die Parteivertretung sollen nach Massgabe der zur Erledigung des Rechtsstreites notwendigen Bemühungen sowie unter Berücksichtigung des Streitwertes oder Interessenwertes bemessen werden.
 
+<sup>3</sup> Grundlage für die Bemessung der Staatsgebühren gemäss Abs. 1 lit. g bilden die Schwierigkeit des Falles, der Zeitaufwand der Behörde und das tatsächliche Interesse der gesuchstellenden Person. Die Gebühren und Kosten können in einer einheitlichen Gebühr zusammengefasst werden.[^13]
+
 ###### § 49 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Rechtsanwaltsberuf vom 3. Juli 1938 aufgehoben.
+
+# Übergangsbestimmungen zur Änderung vom 27. Oktober 2008
+
+(OS 64, 105)
+
+<sup>1</sup> Die Inhaberinnen und Inhaber des zürcherischen Anwaltspatentes, die sich einzig wegen Fehlens der fachlichen Voraussetzung von Art. 7 Abs. 1 lit. a BGFA[^5] nicht in ein Anwaltsregister eintragen lassen können, sind weiterhin zur Tätigkeit im Bereich des Anwaltsmonopols berechtigt.
+
+<sup>2</sup> Dies gilt auch für die von Personen nach Abs. 1 angestellten Anwältinnen und Anwälte mit zürcherischem Anwaltspatent, wenn sie die persönlichen Voraussetzungen gemäss Art. 8 Abs. 1 lit. a–c BGFA[^5] erfüllen und in der Lage sind, den Anwaltsberuf unabhängig auszuüben.
+
+<sup>3</sup> Anwältinnen und Anwälten nach Abs. 1 und 2 kann auch ohne Eintrag in einem kantonalen Anwaltsregister eine Bewilligung nach § 5 erteilt werden, wenn die weiteren Voraussetzungen dafür erfüllt sind.
 
 [^1]: OS 59, 72.
 [^2]: In Kraft seit 1. Januar 2005 (OS 59, 144).
 [^3]: ABl 2002, 1977.
 [^4]: ABl 2003, 754.
 [^5]: SR 935.61.
-[^6]: SR 220.
-[^7]: SR 151.1.
-[^8]: LS 175.2.
-[^9]: LS 211.1.
-[^10]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^11]: Vgl. BGE vom 10. Dezember 2004 (2P.4/2004).
+[^6]: Fassung gemäss G vom 27. Oktober 2008 (OS 64, 105; ABl 2008, 1). In Kraft seit 1. März 2009.
+[^7]: SR 220.
+[^8]: SR 151.1.
+[^9]: LS 175.2.
+[^10]: LS 211.1.
+[^11]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^12]: Text siehe OS 59, 72.
+[^13]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 105; ABl 2008, 1). In Kraft seit 1. März 2009.
+[^14]: Vgl. BGE vom 10. Dezember 2004 (2P.4/2004).
