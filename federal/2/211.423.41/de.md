@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/121_125_70"
 title: "Pfandbriefverordnung vom 23. Januar 1931 (PfV)"
 short: "PfV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090101-de-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/121_125_70/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-121_125_70-20090301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Pfandbriefverordnung
 211.423.41
 
 (PfV)1
-vom 23. Januar 1931 (Stand am 1. Januar 2009)
+vom 23. Januar 1931 (Stand am 1. März 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 25. Juni 19302 über die Ausgabe
@@ -366,12 +366,34 @@ Bilanzsumme
 
 bezahlten Aktien- oder Genossenschaftskapital, den ausgewiesenen Reserven und
 dem Aktivsaldo, 75 Prozent des nicht einbezahlten Aktien- oder Genossenschaftskapitals, für das Verpflichtungsscheine vorhanden sind.
+2bis Die Eidgenössische Finanzmarktaufsicht (FINMA) kann in besonderen Fällen
+weitere Kapitalbestandteile als Eigenkapital zulassen, insbesondere nachrangige
+Darlehen.14
+2ter Die Rückzahlung der Kapitalbestandteile nach Absatz 2bis bedarf der Zustimmung der FINMA. Der Rückzahlung gleichgestellt ist die Verrechnung mit Forderungen gegenüber einem oder mehreren Kapitalgebern.15
 3 Jeder Zwischenbilanz ist beizufügen: die Summe der Jahreszinslast der Pfandbriefe
 
 und des Jahreszinsertrages der Pfandbriefdeckung sowie das Verhältnis des Eigenkapitals zum gesamten Fremdkapital.
-Art. 1914
+Art. 1916
 Die Jahresschlussbilanz der beiden Zentralen hat die gleichen Posten wie die Zwischenbilanzen zu enthalten und überdies den Jahresgewinn oder Jahresverlust.
-Art. 2015
+
+14
+15
+16
+
+6
+
+Eingefügt durch Ziff. I der V vom 18. Febr. 2009, in Kraft vom 1. März 2009 bis
+31. Dez. 2014 (AS 2009 823).
+Eingefügt durch Ziff. I der V vom 18. Febr. 2009, in Kraft vom 1. März 2009 bis
+31. Dez. 2014 (AS 2009 823).
+Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1708).
+
+Pfandbriefverordnung
+
+211.423.41
+
+Art. 2017
 Die Gewinn- und Verlustrechnung der beiden Zentralen ist mindestens wie folgt zu
 gliedern:
 1.
@@ -385,20 +407,6 @@ Aktivzinsen auf
 1.1.1
 
 Pfandbriefdeckung
-
-14
-15
-
-6
-
-Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1708).
-Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1708).
-
-Pfandbriefverordnung
-
-211.423.41
 
 1.1.1.1 Darlehen an Mitglieder
 1.1.1.2 Darlehen an Nichtmitglieder
@@ -467,6 +475,14 @@ Bankbehörden und Personal
 
 Geschäfts- und Büroaufwand
 
+17
+
+Fassung gemäss Ziff. I der V vom 26. Sept. 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1708).
+
+7
+
+211.423.41
 2.4
 
 Emissionsaufwand
@@ -491,13 +507,9 @@ Jahresgewinn
 
 Total
 
-7
-
-211.423.41
-
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Art. 2116
+Art. 2118
 1 Die Pfandbriefzentralen erstellen für jedes Geschäftsjahr einen Geschäftsbericht.
 
 Dieser setzt sich aus Jahresrechnung und Jahresbericht zusammen.
@@ -510,16 +522,16 @@ Darlehen mit derjenigen der Pfandbriefe übereinstimmt.
 zielle Lage der Gesellschaft dar.
 4 Das Testat der Prüfgesellschaft ist im Geschäftsbericht wiederzugeben.
 
-VI. Inkrafttreten17
-Art. 22–2418
+VI. Inkrafttreten19
+Art. 22–2420
 Art. 25
-Diese Verordnung tritt gleichzeitig mit dem Bundesgesetz vom 25. Juni 193019 über
+Diese Verordnung tritt gleichzeitig mit dem Bundesgesetz vom 25. Juni 193021 über
 die Ausgabe von Pfandbriefen am 1. Februar 1931 in Kraft.
 
-16
-17
 18
 19
+20
+21
 
 8
 
@@ -534,9 +546,9 @@ Heute: Pfandbriefgesetz.
 
 Pfandbriefverordnung
 
-Formulare Nr. 1–320
+Formulare Nr. 1–322
 
-20
+22
 
 Aufgehoben durch Ziff. I der V vom 16. April 1986 (AS 1986 694).
 
