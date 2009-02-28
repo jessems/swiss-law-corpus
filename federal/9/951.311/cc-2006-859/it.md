@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090101-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.311
 
 (Ordinanza sugli investimenti collettivi, OICol)
-del 22 novembre 2006 (Stato 1° gennaio 2009)
+del 22 novembre 2006 (Stato 1° marzo 2009)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 giugno 20061 sugli investimenti collettivi di capitale
@@ -169,8 +169,7 @@ ampliare il campo d’applicazione menzionato nel capoverso 1 lettera a;
 
 b.
 
-subordinare ad ulteriori condizioni l’autorizzazione o l’approvazione
-dell’investimento collettivo di capitale di un unico investitore.
+subordinare ad ulteriori condizioni l’autorizzazione o l’approvazione dell’investimento collettivo di capitale di un unico investitore.
 
 3
 
@@ -537,10 +536,10 @@ Capitale minimo e prestazione di garanzia
 1 Il capitale minimo dei gerenti patrimoniali deve ammontare a 200 000 franchi ed
 
 essere versato in contanti.
-2 La FINMA può consentire alle persone fisiche e alle società di persone di deposita-
+2 La FINMA può consentire alle persone fisiche e alle società di persone di deposi-
 
-re, al posto del capitale minimo, una garanzia di almeno 200 000 franchi, come una
-garanzia bancaria o un conferimento in contanti su un conto bancario bloccato.
+tare, al posto del capitale minimo, una garanzia di almeno 200 000 franchi, come
+una garanzia bancaria o un conferimento in contanti su un conto bancario bloccato.
 3 In casi motivati, la FINMA può fissare un importo minimo diverso.
 4 Il capitale minimo va mantenuto durevolmente.
 
@@ -913,7 +912,7 @@ non vengano utilizzate per pagare le prestazioni di terzi.
 vo di capitale sono trasferiti a un altro investimento dello stesso titolare dell’autorizzazione o a un titolare a lui vicino.
 4 I titolari dell’autorizzazione non possono riscuotere commissioni di emissione o di
 
-riscatto, ma soltanto una commissione di gestione ridotta, se acquistano fondi strategici che:
+riscatto se acquistano fondi strategici che:
 a.
 
 gestiscono direttamente o indirettamente; o
@@ -923,11 +922,13 @@ b.
 sono gestiti da una società alla quale sono legati da:
 1. una gestione comune,
 2. un controllo, o
-3. una partecipazione diretta o indiretta superiore al 10 per cento del capitale o dei voti.
+3. un’importante partecipazione diretta o indiretta.14
 
-5 La FINMA disciplina i dettagli. Essa può dichiarare applicabile il capoverso 4
+5 Per la riscossione di una commissione amministrativa per gli investimenti in fondi
 
-relativo al fondo strategico anche per altri prodotti.
+strategici ai sensi del capoverso 4 si applica per analogia l’articolo 73 capoverso 4.15
+6 L’autorità di vigilanza disciplina i dettagli. Essa può dichiarare applicabili i capoversi 4 e 5 anche per altri prodotti.16
+
 Art. 32
 
 Speciale obbligo di fedeltà nel caso di investimenti immobiliari
@@ -945,11 +946,25 @@ di audit.
 gli investimenti immobiliari di un investimento collettivo di capitale sono trasferiti a
 un altro investimento dello stesso titolare dell’autorizzazione o di un titolare a lui
 vicino.
-4 Le prestazioni delle società immobiliari ai membri della loro gestione, alla direzio-
-
-ne e al personale devono essere computate sulle rimunerazioni alle quali hanno
+4 Le prestazioni delle società immobiliari ai membri della loro gestione, alla direzione e al personale devono essere computate sulle rimunerazioni alle quali hanno
 diritto la direzione del fondo e la SICAV in virtù del regolamento del fondo.
+
+14
+15
+16
+
+Nuovo testo giusta il n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009
+(RU 2009 719).
+Nuovo testo giusta il n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009
+(RU 2009 719).
+Introdotto dal n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
+
+13
+
+951.311
 Art. 33
+
+Credito
 
 Obbligo di diligenza
 (art. 20 cpv. 1 lett. b LICol)
@@ -958,13 +973,6 @@ Obbligo di diligenza
 
 decisionale (gestione patrimoniale), operativa (commercio e svolgimento delle
 operazioni) e amministrativa.
-
-13
-
-951.311
-
-Credito
-
 2 In casi motivati, la FINMA può consentire eccezioni od ordinare la separazione di
 
 altre funzioni.
@@ -1001,6 +1009,12 @@ franchi.
 
 senza indugio alla FINMA un calo al di sotto del minimo.
 
+14
+
+Investimenti collettivi. O
+
+951.311
+
 Sezione 2: Contratto del fondo
 Art. 36
 
@@ -1009,8 +1023,6 @@ Direttive della politica di investimento
 
 1 Il contratto del fondo descrive gli investimenti ammessi:
 
-14
-
 a.
 
 secondo il tipo (diritti di partecipazione, diritti di credito, strumenti finanziari derivati; edifici d’abitazione, immobili a uso commerciale; metalli preziosi; merci di massa ecc.);
@@ -1018,10 +1030,6 @@ secondo il tipo (diritti di partecipazione, diritti di credito, strumenti finanz
 b.
 
 per Paesi, gruppi di Paesi, settori o valute.
-
-Investimenti collettivi. O
-
-951.311
 
 2 Nel caso degli altri fondi ai sensi degli articoli 68 e seguenti della legge, esso
 
@@ -1091,6 +1099,11 @@ le tasse di mutazione nel caso di fondi immobiliari;
 e.
 
 le commissioni di vendita a terzi;
+15
+
+951.311
+
+Credito
 
 f.
 
@@ -1107,12 +1120,6 @@ sezione e le struttura in funzione del tipo, dell’ammontare massimo e del calc
 
 tutte le rimunerazioni (eccettuate le commissioni di emissione e di riscatto) e le
 spese accessorie. Se è utilizzata la denominazione «commissione forfettaria», occorre indicare espressamente quali rimunerazioni e spese accessorie non sono comprese.
-15
-
-951.311
-
-Credito
-
 5 Il contratto del fondo impone alla direzione del fondo l’obbligo di pubblicare nel
 
 prospetto l’utilizzazione prevista della commissione di gestione.
@@ -1138,11 +1145,10 @@ Art. 40
 Classi di quote
 (art. 26 cpv. 3 lett. k e 78 cpv. 3 LICol)
 
-1 Con il consenso della banca depositaria e l’approvazione della FINMA, la direzio-
+1 Con il consenso della banca depositaria e l’approvazione della FINMA, la dire-
 
-ne del fondo può creare, sopprimere o riunire classi di quote. A tale scopo essa tiene
-conto segnatamente dei seguenti criteri: struttura dei costi, valuta di riferimento,
-sicurezza della valuta, distribuzione o tesaurizzazione dei redditi, investimento
+zione del fondo può creare, sopprimere o riunire classi di quote. A tale scopo essa
+tiene conto segnatamente dei seguenti criteri: struttura dei costi, valuta di riferimento, sicurezza della valuta, distribuzione o tesaurizzazione dei redditi, investimento
 minimo o cerchia degli investitori.
 2 I dettagli sono disciplinati nel prospetto. Quest’ultimo deve menzionare segnata-
 
@@ -1154,7 +1160,13 @@ soppressione o la riunione di classi di quote. Soltanto la riunione è considera
 modifica del contratto del fondo e sottostà come tale all’articolo 27 della legge.
 4 L’articolo 112 capoverso 3 lettere a–c si applica per analogia.
 
+16
+
+Investimenti collettivi. O
+
 Art. 41
+
+951.311
 
 Modifica del contratto del fondo; obbligo di pubblicazione, termine
 di opposizione, entrata in vigore e pagamento in contanti
@@ -1172,11 +1184,6 @@ giorno dopo la pubblicazione negli organi di pubblicazione.
 3 La FINMA stabilisce nella sua decisione la data di entrata in vigore della modifica
 
 del contratto del fondo.
-16
-
-Investimenti collettivi. O
-
-951.311
 
 Sezione 3: Direzione del fondo
 Art. 42
@@ -1189,7 +1196,7 @@ adempiute in Svizzera le seguenti condizioni:
 a.
 
 le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai
-sensi dell’articolo 716a del Codice delle obbligazioni14 sono svolte in Svizzera; e
+sensi dell’articolo 716a del Codice delle obbligazioni17 sono svolte in Svizzera; e
 
 b.
 
@@ -1198,7 +1205,7 @@ amministrato sono svolte in Svizzera:
 1. decisione circa l’emissione di quote,
 2. decisione in merito alla politica di investimento e alla valutazione degli
 investimenti,
-3.15 valutazione degli investimenti,
+3.18 valutazione degli investimenti,
 4. determinazione del prezzo di emissione e di riscatto,
 5. determinazione delle distribuzioni di utili,
 6. definizione del contenuto del prospetto, del prospetto semplificato, del
@@ -1213,7 +1220,18 @@ Capitale minimo
 
 La direzione del fondo deve attestare un capitale azionario di almeno 1 milione di
 franchi, versato in contanti.
+17
+18
+
+RS 220
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+
+17
+
+951.311
 Art. 44
+
+Credito
 
 Organizzazione
 (art. 28 cpv. 4 LICol)
@@ -1224,19 +1242,7 @@ membri.
 2 La direzione del fondo dispone di regola di tre collaboratori a tempo pieno con
 
 diritto di firma.
-
-14
-15
-
-RS 220
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-
-17
-
-951.311
 Art. 45
-
-Credito
 
 Indipendenza
 (art. 28 cpv. 5 LICol)
@@ -1300,7 +1306,13 @@ Mezzi propri
 (art. 32 LICol)
 
 Gli articoli 22 e 23 si applicano per analogia ai mezzi propri computabili.
+18
+
+Investimenti collettivi. O
+
 Art. 48
+
+951.311
 
 Entità dei mezzi propri
 (art. 32 cpv. 1 LICol)
@@ -1309,13 +1321,6 @@ Entità dei mezzi propri
 2 Essi sono calcolati in punti percentuali del patrimonio complessivo degli investi-
 
 menti collettivi di capitale gestiti dalla direzione del fondo come segue:
-
-18
-
-Investimenti collettivi. O
-
-951.311
-
 a.
 
 1 per cento per la quota inferiore a 50 milioni di franchi;
@@ -1343,7 +1348,7 @@ e.
 
 legge, i rischi operativi derivanti da queste attività sono coperti conformemente
 all’approccio dell’indicatore di base di cui all’articolo 80 dell’ordinanza del
-29 settembre 200616 sui fondi propri (OFP).
+29 settembre 200619 sui fondi propri (OFP).
 4 Se la direzione del fondo è incaricata dell’amministrazione del patrimonio di una
 
 SICAV ai sensi dell’articolo 51 capoverso 5 della legge, il suo patrimonio complessivo deve essere integrato per il calcolo dei mezzi propri secondo il capoverso 2.
@@ -1364,10 +1369,22 @@ del fondo consegna il proprio rapporto di attività alla FINMA.
 2 Essa allega al rapporto di attività un elenco dei mezzi propri prescritti per il giorno
 
 di riferimento del bilancio e di quelli disponibili.
-3 Le prescrizioni del Codice delle obbligazioni17 sono determinanti per l’allesti-
+3 Le prescrizioni del Codice delle obbligazioni20 sono determinanti per l’allesti-
 
 mento e la struttura del consuntivo annuale.
+
+19
+20
+
+RS 952.03
+RS 220
+
+19
+
+951.311
 Art. 50
+
+Credito
 
 Cambiamento della direzione del fondo; termine di opposizione,
 entrata in vigore e pagamento in contanti
@@ -1377,18 +1394,6 @@ entrata in vigore e pagamento in contanti
 2 La fusione di direzioni dei fondi o fattispecie simili alle fusioni sono considerate
 
 cambiamento ai sensi dell’articolo 34 della legge.
-
-16
-17
-
-RS 952.03
-RS 220
-
-19
-
-951.311
-
-Credito
 
 Capitolo 2: Società di investimento a capitale variabile
 Sezione 1: Disposizioni generali
@@ -1441,9 +1446,13 @@ Definizione ed entità dei mezzi propri
 1 I conferimenti versati dagli azionisti imprenditori sono computati come mezzi
 
 propri.
-2 Devono essere dedotti dai mezzi propri:
-
 20
+
+Investimenti collettivi. O
+
+951.311
+
+2 Devono essere dedotti dai mezzi propri:
 
 a.
 
@@ -1458,10 +1467,6 @@ c.
 
 i valori immateriali (compresi costi di costituzione e organizzazione e il
 goodwill), ad eccezione del software.
-
-Investimenti collettivi. O
-
-951.311
 
 3 La
 
@@ -1516,19 +1521,19 @@ Investimenti in azioni proprie
 (art. 42 cpv. 2 e art. 94 LICol)
 
 Gli investimenti di un comparto in altri comparti della medesima SICAV non costituiscono investimenti in azioni proprie.
+
+21
+
+951.311
 Art. 60
+
+Credito
 
 Organi di pubblicazione
 (art. 43 cpv. 1 lett. f LICol)
 
 L’articolo 39 si applica per analogia.
-
-21
-
-951.311
 Art. 61
-
-Credito
 
 SICAV con classi di quote
 (art. 40 cpv. 4 e 78 cpv. 3 LICol)
@@ -1584,27 +1589,20 @@ singoli comparti possono esigere la delibera di un oggetto in occasione dell’a
 3 L’assemblea generale della SICAV o dei comparti ha la competenza di modificare
 il regolamento di investimento, sempre che tale modifica:
 
-18
-
 22
-
-a.
-
-non sia necessaria per legge;
-
-b.18
-
-tocchi i diritti degli azionisti; o
-
-c.
-
-non sia esclusivamente di natura formale.
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi. O
 
+a.
+
 951.311
+
+non sia necessaria per legge;
+
+b.21 tocchi i diritti degli azionisti; o
+c.
+
+non sia esclusivamente di natura formale.
 
 4 La SICAV pubblica negli organi di pubblicazione le modifiche importanti del
 
@@ -1613,7 +1611,7 @@ con l’indicazione degli uffici dove tali modifiche testuali possono essere ott
 gratuitamente.
 5 La disposizione sulle decisioni importanti dell’assemblea generale di una società
 
-anonima (art. 704 CO) non trova applicazione.19
+anonima (art. 704 CO) non trova applicazione.22
 Art. 64
 
 Consiglio di amministrazione
@@ -1624,7 +1622,7 @@ Consiglio di amministrazione
 a.
 
 l’adempimento delle attribuzioni di cui all’articolo 716a del Codice delle
-obbligazioni20;
+obbligazioni23;
 
 b.
 
@@ -1664,6 +1662,11 @@ Delega dell’amministrazione
 
 la SICAV, i diritti e gli obblighi dei partner contrattuali devono essere enumerati in
 un contratto scritto, segnatamente:
+
+21
+22
+23
+
 a.
 
 i compiti attribuiti;
@@ -1671,6 +1674,17 @@ i compiti attribuiti;
 b.
 
 eventuali facoltà di un’ulteriore delega;
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Introdotto dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+RS 220
+
+23
+
+951.311
+
+Credito
 
 c.
 
@@ -1682,19 +1696,7 @@ i diritti di controllo del consiglio di amministrazione.
 
 2 La FINMA disciplina i dettagli.
 
-19
-20
-
-Introdotto dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-RS 220
-
-23
-
-951.311
 Art. 66
-
-Credito
 
 Delega di compiti
 
@@ -1746,9 +1748,13 @@ Oggetto degli umbrella fund
 1 Gli umbrella fund possono comprendere soltanto comparti del medesimo tipo di
 
 fondo.
-2 Si considerano tipi di fondo:
-
 24
+
+Investimenti collettivi. O
+
+951.311
+
+2 Si considerano tipi di fondo:
 
 a.
 
@@ -1758,8 +1764,6 @@ b.
 
 i fondi immobiliari;
 
-Investimenti collettivi. O
-
 c.
 
 gli altri fondi per investimenti tradizionali;
@@ -1767,8 +1771,6 @@ gli altri fondi per investimenti tradizionali;
 d.
 
 gli altri fondi per investimenti alternativi.
-
-951.311
 
 3 Riguardo agli investimenti collettivi di capitale multi-comparto, le limitazioni e
 
@@ -1822,7 +1824,13 @@ to al massimo il 10 per cento del patrimonio del fondo.
 
 conformemente all’articolo 29 lettera a della legge, non può investire il patrimonio
 dell’investitore né completamente né parzialmente in quote degli investimenti collettivi di capitale da essa gestiti, tranne nel caso in cui il cliente abbia dato in precedenza il suo consenso generale.
+
+25
+
+951.311
 Art. 71
+
+Credito
 
 Valori mobiliari
 (art. 54 LICol)
@@ -1833,16 +1841,9 @@ lo 54 capoverso 1 della legge, che incorporano un diritto di partecipazione o di
 credito oppure il diritto di acquistare, mediante sottoscrizione o permuta, simili
 cartevalori o diritti valori, segnatamente i warrant.
 2 Gli investimenti in valori mobiliari provenienti da nuove emissioni sono ammessi
-soltanto se la loro ammissione in borsa o su un altro mercato regolamentato accessibile al pubblico è prevista dalle condizioni di emissione. I titoli devono essere ven-
-
-25
-
-951.311
-
-Credito
-
-duti entro un mese se, dopo un anno dal loro acquisto, non sono ancora ammessi in
+soltanto se la loro ammissione in borsa o su un altro mercato regolamentato accessibile al pubblico è prevista dalle condizioni di emissione. I titoli devono essere venduti entro un mese se, dopo un anno dal loro acquisto, non sono ancora ammessi in
 borsa o su un altro mercato accessibile al pubblico.
+
 Art. 72
 
 Strumenti finanziari derivati
@@ -1887,15 +1888,19 @@ crediti nella misura del 10 per cento al massimo del patrimonio netto del fondo
 patrimonio netto del fondo.
 4 I warrant devono essere trattati come strumenti finanziari derivati.
 
+26
+
+Investimenti collettivi. O
+
 Art. 73
+
+951.311
 
 Investimenti in altri investimenti collettivi di capitale
 (fondi strategici)
 (art. 54 e 57 cpv. 1 LICol)
 
 1 La direzione del fondo e la SICAV possono investire soltanto in fondi strategici se:
-
-26
 
 a.
 
@@ -1912,11 +1917,7 @@ la concessione di crediti, le vendite allo scoperto di cartevalori e di strument
 del mercato monetario, l’emissione e il riscatto di quote e il contenuto dei
 rapporti semestrale e annuale;
 
-Investimenti collettivi. O
-
 c.
-
-951.311
 
 i fondi strategici sono ammessi come investimenti collettivi di capitale nel
 loro Stato di sede, dove sottostanno a una vigilanza mirata alla protezione
@@ -1961,6 +1962,13 @@ Strumenti del mercato monetario
 
 monetario sempre che siano liquidi e valutabili e siano quotati in borsa o su un altro
 mercato regolamentato accessibile al pubblico.
+
+27
+
+951.311
+
+Credito
+
 2 Gli strumenti del mercato monetario che non sono quotati in borsa o su un altro
 
 mercato regolamentato accessibile al pubblico, possono essere acquistati soltanto se
@@ -1998,11 +2006,6 @@ h.
 
 da un’organizzazione internazionale di diritto pubblico alla quale appartiene
 la Svizzera o almeno uno Stato membro dell’Unione europea;
-27
-
-951.311
-
-Credito
 
 i.
 
@@ -2043,7 +2046,14 @@ gli istituti menzionati.
 3 Il prestito di valori mobiliari e le operazioni pensionistiche devono essere discipli-
 
 nati in un contratto quadro standard.
+
+28
+
+Investimenti collettivi. O
+
 Art. 77
+
+951.311
 
 Assunzione e concessione di crediti; onere del patrimonio del fondo
 (art. 55 cpv. 1 lett. c e d, nonché cpv. 2 LICol)
@@ -2071,13 +2081,7 @@ repo non sono considerati concessione di credito ai sensi del capoverso 1 letter
 credito ai sensi del capoverso 2, tranne nel caso in cui i mezzi ottenuti siano utilizzati nel quadro di un’operazione di arbitraggio per la ripresa di valori mobiliari del
 medesimo tipo e della medesima bonità in relazione con un’operazione pensionistica
 opposta (reverse repo).
-28
-
-Investimenti collettivi. O
-
 Art. 78
-
-951.311
 
 Ripartizione del rischio nel caso di valori mobiliari e strumenti del
 mercato monetario
@@ -2113,6 +2117,12 @@ patrimonio del fondo in operazioni OTC presso la medesima controparte.
 2 Il limite è aumentato al 10 per cento del patrimonio del fondo, se la controparte è
 
 una banca ai sensi dell’articolo 70 capoverso 1 lettera e.
+29
+
+951.311
+
+Credito
+
 3 Gli strumenti finanziari derivati e i crediti nei confronti di controparti di operazioni
 
 OTC vanno inclusi nelle prescrizioni sulla ripartizione del rischio ai sensi degli
@@ -2137,12 +2147,6 @@ cumulate.
 4 Nel caso degli umbrella fund queste limitazioni si applicano singolarmente a ogni
 
 comparto.
-29
-
-951.311
-
-Credito
-
 5 Le società, che costituiscono un gruppo in virtù delle prescrizioni internazionali in
 
 materia di rendiconto, sono considerate come un unico emittente.
@@ -2181,6 +2185,13 @@ Eccezioni per investimenti garantiti o emessi dall’ente pubblico
 
 del patrimonio del fondo in valori mobiliari o strumenti del mercato monetario del
 medesimo emittente, sempre che siano emessi o garantiti:
+
+30
+
+Investimenti collettivi. O
+
+951.311
+
 a.
 
 da uno Stato dell’OCSE;
@@ -2198,9 +2209,6 @@ la Svizzera o uno Stato dell’Unione europea.
 
 patrimonio del fondo in valori mobiliari o strumenti del mercato monetario del
 medesimo emittente. In questo caso devono essere osservate le seguenti regole:
-
-30
-
 a.
 
 gli investimenti devono essere ripartiti in valori mobiliari o strumenti del
@@ -2217,11 +2225,7 @@ il prospetto e la documentazione pubblicitaria devono rinviare alla speciale
 autorizzazione della FINMA e indicare inoltre gli emittenti presso i quali
 può essere investito oltre il 35 per cento del patrimonio del fondo;
 
-Investimenti collettivi. O
-
 d.
-
-951.311
 
 il regolamento del fondo deve menzionare gli emittenti presso i quali può
 essere investito oltre il 35 per cento del patrimonio del fondo e i garanti corrispondenti.
@@ -2261,6 +2265,13 @@ adempiono le esigenze di cui all’articolo 73.
 
 non è possibile calcolare l’importo lordo delle obbligazioni, degli strumenti del
 mercato monetario o delle quote di altri investimenti collettivi di capitale.
+
+31
+
+951.311
+
+Credito
+
 5 Le limitazioni ai sensi dei capoversi 1 e 3 non si applicano ai valori mobiliari e agli
 
 strumenti del mercato monetario emessi o garantiti da uno Stato o da un ente di
@@ -2280,13 +2291,6 @@ loro impiego sul profilo di rischio del fondo in valori mobiliari.
 
 la direzione del fondo o la SICAV può investire il patrimonio del fondo principalmente in investimenti diversi da quelli di cui all’articolo 70 capoverso 1 lettere a ed
 e oppure se esse costituiscono un fondo indicizzato (art. 82).
-
-31
-
-951.311
-
-Credito
-
 3 Il prospetto e la documentazione pubblicitaria devono indicare in special modo se,
 
 a causa della composizione degli investimenti o delle tecniche di investimento
@@ -2306,7 +2310,12 @@ regolamento del fondo.
 
 legge, iscritti a registro fondiario su indicazione della direzione del fondo, a nome di
 quest’ultima con menzione dell’appartenenza al fondo immobiliare oppure a nome
-della SICAV:21
+della SICAV:24
+
+24
+
+32
+
 a.
 
 gli edifici abitativi;
@@ -2320,6 +2329,11 @@ la quota commerciale è prevalente se il relativo reddito rappresenta almeno il
 c.
 
 le costruzioni a utilizzazione mista, che servono a scopi sia abitativi sia commerciali; è data utilizzazione mista se il reddito della parte commerciale rappresenta più del 20 per cento, ma meno del 60 per cento del reddito immobiliare;
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+
+Investimenti collettivi. O
+
+951.311
 
 d.
 
@@ -2334,10 +2348,6 @@ f.
 i beni fondiari in diritto di superficie.
 
 3 Sono ammessi come ulteriori investimenti:
-
-21
-
-32
 
 a.
 
@@ -2359,12 +2369,6 @@ d.
 
 i valori immobiliari esteri ai sensi dell’articolo 59 capoverso 1 lettera d della
 legge.
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-
-Investimenti collettivi. O
-
-951.311
 
 4 I beni fondiari non edificati di un fondo immobiliare devono essere urbanizzati e
 
@@ -2406,7 +2410,12 @@ quote di altri fondi immobiliari e società di investimento immobiliare ai sensi
 simo al 30 per cento del patrimonio del fondo.
 5 La FINMA può, in casi motivati, ammettere deroghe.
 
+33
+
+951.311
 Art. 88
+
+Credito
 
 Influsso determinante della direzione del fondo e della SICAV in
 ambito di comproprietà abituale
@@ -2417,7 +2426,7 @@ ambito di comproprietà abituale
 gono della maggioranza delle quote di comproprietà e dei voti.
 2 Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione
 
-ai sensi dell’articolo 647 capoverso 1 del Codice civile (CC)22, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
+ai sensi dell’articolo 647 capoverso 1 del Codice civile (CC)25, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
 3 Il diritto di prelazione ai sensi dell’articolo 682 CC non può essere soppresso
 
 contrattualmente.
@@ -2425,17 +2434,7 @@ contrattualmente.
 
 vestimento collettivo di capitale facenti parte di una sovrastruttura globale non
 devono rendere possibile un influsso determinante. In questi casi il diritto di prelazione di cui al capoverso 3 può essere soppresso contrattualmente.
-
-22
-
-RS 210
-
-33
-
-951.311
 Art. 89
-
-Credito
 
 Impegni; valori mobiliari a breve scadenza a interesse fisso e mezzi
 disponibili a breve scadenza
@@ -2467,7 +2466,18 @@ Strumenti finanziari derivati
 
 Per garantirsi dai rischi di interesse, valuta e mercato sono ammessi strumenti finanziari derivati. In questo caso si applicano per analogia le disposizioni relative ai
 fondi in valori mobiliari (art. 72).
+
+25
+
+34
+
+RS 210
+
+Investimenti collettivi. O
+
 Art. 92
+
+951.311
 
 Valutazione di beni fondiari in caso di acquisto o alienazione
 (art. 64 LICol)
@@ -2494,14 +2504,8 @@ ogni esercizio contabile.
 2 La visita dei beni fondiari da parte degli esperti incaricati delle stime deve essere
 
 ripetuta almeno ogni tre anni.
-
-34
-
-Investimenti collettivi. O
-
-951.311
-
 3 I periti incaricati delle stime devono motivare il loro metodo di stima nei confronti
+
 della società di audit.
 4 Se la direzione del fondo e la SICAV non riprendono senza variazioni il valore di
 
@@ -2530,12 +2534,19 @@ in borsa o fuori borsa.
 2 Nel caso di fondi immobiliari, negoziati in borsa o su un altro mercato regolamen-
 
 tato accessibile al pubblico, vanno inoltre osservate le disposizioni giuridiche determinanti sulla borsa.
+
+35
+
+951.311
 Art. 96
+
+Credito
 
 Competenze speciali
 (art. 65 LICol)
 
 1 In caso di costituzione in pegno dei beni fondiari e del trasferimento dei diritti di
+
 pegno a titolo di garanzia ai sensi dell’articolo 65 capoverso 2 della legge, l’onere
 che grava tutti i beni fondiari non può superare in media la metà del valore venale.
 2 Se fanno erigere costruzioni o eseguono il risanamento di edifici, la direzione del
@@ -2565,11 +2576,6 @@ il rapporto di opzione pianificato per gli attuali investitori;
 c.
 
 il metodo di emissione del diritto di opzione.
-35
-
-951.311
-
-Credito
 
 3 I periti incaricati delle stime verificano il valore venale di ogni bene fondiario per
 
@@ -2598,6 +2604,8 @@ Investimenti ammessi
 
 1 Sono ammessi come investimenti di altri fondi segnatamente:
 
+36
+
 a.
 
 i valori mobiliari;
@@ -2613,6 +2621,10 @@ gli strumenti del mercato monetario;
 d.
 
 i depositi a vista e a termine con scadenze fino a dodici mesi;
+
+Investimenti collettivi. O
+
+951.311
 
 e.
 
@@ -2637,14 +2649,7 @@ espressamente menzionati nel regolamento del fondo.
 4 L’articolo 73 capoverso 4 si applica per analogia agli investimenti in quote di
 
 investimenti collettivi di capitale.
-
-36
-
-Investimenti collettivi. O
-
 Art. 100
-
-951.311
 
 Tecniche d’investimento e limitazioni
 (art. 70 cpv. 2 e art. 71 cpv. 2 LICol)
@@ -2656,7 +2661,7 @@ a.
 assumere crediti di entità non superiore al 25 per cento del patrimonio netto
 del fondo;
 
-b.23 costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo
+b.26 costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo
 o trasferirlo a titolo di garanzia;
 c.
 
@@ -2673,7 +2678,7 @@ a.
 assumere crediti di entità non superiore al 50 per cento del patrimonio netto
 del fondo;
 
-b.24 costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
+b.27 costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
 c.
 
 assumere un impegno complessivo del 600 per cento al massimo del patrimonio netto del fondo;
@@ -2685,7 +2690,19 @@ effettuare vendite allo scoperto.
 3 Il regolamento del fondo menziona espressamente le limitazioni di investimento.
 
 Esso disciplina inoltre il tipo e l’entità delle vendite allo scoperto ammesse.
+
+26
+27
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+
+37
+
+951.311
 Art. 101
+
+Credito
 
 Deroghe
 (art. 69–71 LICol)
@@ -2718,18 +2735,6 @@ zione della FINMA.
 2 La clausola d’avvertimento deve essere pubblicata sulla prima pagina del regola-
 
 mento del fondo e del prospetto e deve sempre essere utilizzata nella forma approvata dalla FINMA.
-
-23
-24
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-
-37
-
-951.311
-
-Credito
 
 Capitolo 4: Disposizioni comuni
 Sezione 1: Banca depositaria
@@ -2766,6 +2771,12 @@ in vigore e pagamento in contanti
 1 L’articolo 41 si applica per analogia al cambiamento della banca depositaria di un
 
 fondo di investimento contrattuale.
+38
+
+Investimenti collettivi. O
+
+951.311
+
 2 La decisione di cambiamento della banca depositaria è pubblicata senza indugio
 
 negli organi di pubblicazione della SICAV.
@@ -2787,14 +2798,7 @@ unitamente a ogni sua modifica, al più tardi al momento della pubblicazione.
 3 La direzione del fondo e la SICAV adeguano il prospetto in caso di modifiche
 
 importanti, ma almeno una volta all’anno.
-
-38
-
-Investimenti collettivi. O
-
 Art. 107
-
-951.311
 
 Prospetto semplificato
 (art. 76 e 77 LICol)
@@ -2818,11 +2822,23 @@ Pagamento; incorporazione di quote
 
 1 Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge sulle
 
-banche25 o la Posta Svizzera.
+banche28 o la Posta Svizzera.
 2 Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su
 
 richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori
-(art. 965 CO26), senza valore nominale. Tali cartevalori possono essere nominative o
+(art. 965 CO29), senza valore nominale. Tali cartevalori possono essere nominative o
+28
+29
+
+RS 952.0
+RS 220
+
+39
+
+951.311
+
+Credito
+
 al portatore. I certificati di quote nominativi devono essere strutturati quali titoli
 all’ordine (art. 967 e 1145 CO).
 3 I certificati di quote possono essere emessi solo dopo il pagamento del prezzo di
@@ -2844,19 +2860,7 @@ momento a seconda degli investimenti e della politica di investimento. Ciò vale
 segnatamente per:
 a.
 
-25
-26
-
 gli investimenti che non sono quotati e non sono negoziati su un altro mercato regolamentato accessibile al pubblico;
-
-RS 952.0
-RS 220
-
-39
-
-951.311
-
-Credito
 
 b.
 
@@ -2903,12 +2907,20 @@ investitori possono subire un importante pregiudizio.
 2 La decisione di dilazione deve essere comunicata senza indugio alla società di
 
 audit e alla FINMA. Essa va altresì comunicata in modo adeguato agli investitori.
+
+40
+
+Investimenti collettivi. O
+
 Art. 111
+
+951.311
 
 Riscatto coatto
 (art. 82 LICol)
 
 1 Il riscatto coatto ai sensi dell’articolo 82 della legge è ammesso soltanto in casi
+
 eccezionali.
 2 I motivi del riscatto coatto devono essere menzionati nel regolamento del fondo.
 
@@ -2923,13 +2935,6 @@ Comparti
 
 per l’investimento collettivo di capitale multi-comparto. Il regolamento ne reca la
 designazione e le designazioni supplementari dei singoli comparti.
-
-40
-
-Investimenti collettivi. O
-
-951.311
-
 2 Il regolamento del fondo deve in particolare menzionare se la direzione del fondo o
 
 la SICAV hanno il diritto di aprire ulteriori comparti, di sciogliere i comparti esistenti o di riunirli.
@@ -2971,6 +2976,12 @@ SICAV multi-comparto
 Il rischio che, a determinate condizioni, un comparto debba rispondere per un altro
 comparto deve essere comunicato nel prospetto.
 
+41
+
+951.311
+
+Credito
+
 Sezione 5: Ristrutturazione e scioglimento
 Art. 114
 
@@ -3004,13 +3015,6 @@ non ne risultano spese né per il fondo di investimento o per il comparto, né
 per gli investitori.
 
 2 Il capoverso 1 si applica per analogia al trasferimento patrimoniale di una SICAV.
-
-41
-
-951.311
-
-Credito
-
 3
 
 La FINMA può subordinare a ulteriori condizioni la riunione di fondi di investimento e il trasferimento patrimoniale di una SICAV, in particolare nel caso di fondi
@@ -3050,6 +3054,13 @@ Scioglimento di un investimento collettivo di capitale
 1 L’investimento collettivo di capitale è sciolto e può essere liquidato senza indugio,
 
 se:
+
+42
+
+Investimenti collettivi. O
+
+951.311
+
 a.
 
 la direzione del fondo o la banca depositaria ha dato la disdetta;
@@ -3068,12 +3079,6 @@ prima del versamento finale.
 5 La disdetta del contratto tra la SICAV e la banca depositaria deve essere comuni-
 
 cato senza indugio alla FINMA e alla società di audit.
-
-42
-
-Investimenti collettivi. O
-
-951.311
 
 Titolo 3: Investimenti collettivi di capitale chiusi
 Capitolo 1:
@@ -3114,6 +3119,13 @@ accomandatari incaricano esclusivamente persone qualificate per un’esecuzione 
 3 Gli accomandatari con mansioni direttive possono partecipare alla società come
 
 accomandanti sempre che:
+
+43
+
+951.311
+
+Credito
+
 a.
 
 il contratto di società lo preveda;
@@ -3138,12 +3150,6 @@ Capitale di rischio
 e progetti in linea di massima nell’aspettativa di un valore aggiunto superiore alla
 media, connessa alla probabilità di una perdita superiore alla media.
 2 Il finanziamento può in particolare essere effettuato tramite:
-
-43
-
-951.311
-
-Credito
 
 a.
 
@@ -3190,7 +3196,14 @@ fornire prestazioni di servizio a terzi ai sensi dell’articolo 29 della legge.
 
 e compiti parziali, sempre che la delega sia nell’interesse di un’amministrazione
 adeguata.
+
+44
+
+Investimenti collettivi. O
+
 Art. 123
+
+951.311
 
 Investimenti ammessi
 (art. 110 LICol)
@@ -3212,14 +3225,7 @@ Rimborso coatto
 (art. 113 cpv. 3 LICol)
 
 L’articolo 111 si applica per analogia.
-
-44
-
-Investimenti collettivi. O
-
 Art. 126
-
-951.311
 
 Modifica degli statuti e del regolamento di investimento
 (art. 115 cpv. 3 LICol)
@@ -3234,7 +3240,7 @@ Capitolo 1: Approvazione
 Art. 127
 
 Designazione dell’investimento collettivo di capitale estero
-(art. 120 cpv. 2 lett. c e 122 LICol)27
+(art. 120 cpv. 2 lett. c e 122 LICol)30
 
 La FINMA può prescrivere un complemento esplicativo, se la designazione di un
 investimento collettivo di capitale estero dà o può dare adito a inganno o confusione.
@@ -3250,7 +3256,17 @@ tratto scritto di rappresentanza tra essa e il rappresentante.
 
 provare la conclusione di un contratto scritto di ufficio di pagamento tra esse e
 l’ufficio di pagamento.
-Art. 12928
+
+30
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+
+45
+
+951.311
+Art. 12931
+
+Credito
 
 Procedura semplificata e accelerata
 (art. 120 cpv. 3 LICol)
@@ -3263,20 +3279,7 @@ Caducità dell’approvazione
 (art. 15 e 120 LICol)
 
 L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15 e
-120 della legge decade se la FINMA del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
-
-27
-28
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-45
-
-951.311
-
-Credito
+120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
 
 Capitolo 2: Rappresentante di investimenti collettivi di capitale esteri
 Art. 131
@@ -3310,6 +3313,10 @@ La FINMA può autorizzare la pubblicazione in un’altra lingua, a condizione ch
 quest’ultima sia destinata a una determinata cerchia di investitori.
 2 Nelle pubblicazioni e nella pubblicità devono essere indicati:
 
+31
+
+46
+
 a.
 
 il Paese di origine dell’investimento collettivo di capitale;
@@ -3321,8 +3328,14 @@ il rappresentante;
 c.
 
 l’ufficio di pagamento;
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+
+Investimenti collettivi. O
 
 d.
+
+951.311
 
 il luogo dove possono essere ottenuti i documenti determinanti come il prospetto e il prospetto semplificato, gli statuti o il contratto del fondo, come
 pure il rapporto annuale e semestrale.
@@ -3331,28 +3344,18 @@ pure il rapporto annuale e semestrale.
 
 rappresentante inoltra senza indugio il rapporto annuale e semestrale alla
 FINMA, le comunica senza indugio le modifiche dei documenti determinanti e li
-pubblica negli organi di pubblicazione.29 Gli articoli 39 capoverso 1 e 41 capoverso
+pubblica negli organi di pubblicazione.32 Gli articoli 39 capoverso 1 e 41 capoverso
 1 secondo periodo si applicano per analogia.
 4 Il rappresentante pubblica a intervalli regolari i valori netti di inventario delle
 
 quote.
 
-29
-
-46
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-
-Investimenti collettivi. O
-
-951.311
-
-Titolo 5: Vigilanza30
+Titolo 5: Vigilanza33
 …
-Art. 134 a 13931
+Art. 134 a 13934
 
 …
-Art. 14032
+Art. 14035
 Art. 141
 
 Proseguimento dell’investimento collettivo di capitale
@@ -3371,7 +3374,26 @@ legge alla nuova direzione del fondo.
 
 nuova e idonea SICAV, la FINMA può disporre il trasferimento del patrimonio a
 quest’ultima.
+
+32
+33
+34
+35
+
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RS 956.161).
+Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RS 956.161).
+Abrogato dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RS 956.161).
+
+47
+
+951.311
 Art. 142
+
+Credito
 
 Forma dei documenti da inoltrare
 (art. 1 e 144 LICol)
@@ -3391,23 +3413,6 @@ c.
 dei rapporti annuale e semestrale.
 
 2 Essa può designare un terzo quale destinatario dell’invio.
-
-30
-31
-32
-
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-Abrogato dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-
-47
-
-951.311
-
-Credito
 
 Titolo 6: Disposizioni finali e transitorie
 Art. 143
@@ -3448,11 +3453,22 @@ re la prescrizione relativa al patrimonio minimo (art. 35 cpv. 2) entro un anno
 dall’entrata in vigore della presente ordinanza.
 5 Le fideiussioni solidali ai sensi dell’articolo 15 capoverso 1 lettera e dell’ordinanza
 
-del 19 ottobre 199433 sui fondi di investimento non sono più riconosciute come
+del 19 ottobre 199436 sui fondi di investimento non sono più riconosciute come
 mezzi propri dopo un anno dall’entrata in vigore della presente ordinanza.
 6 I rappresentanti di investimenti collettivi di capitale esteri devono adempiere le
 prescrizioni relative al capitale minimo (art. 131) e all’assicurazione di responsabilità civile professionale (art. 132) entro un anno dall’entrata in vigore della presente
 ordinanza.
+
+36
+
+48
+
+[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
+
+Investimenti collettivi. O
+
+951.311
+
 7 Rimangono in vigore in modo immutato le eccezioni accordate di volta in volta
 
 dalla FINMA alle direzioni dei fondi per investitori istituzionali con tesoreria gestita
@@ -3466,17 +3482,7 @@ presente ordinanza.
 9 In casi particolari, la FINMA può prolungare i termini menzionati nel presente
 
 articolo.
-33
-
-48
-
-[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-
-Investimenti collettivi. O
-
 Art. 145
-
-951.311
 
 Entrata in vigore
 
@@ -3543,7 +3549,8 @@ indicazioni sull’accertamento e sull’utilizzazione del risultato;
 1.10
 
 descrizione degli obiettivi di investimento, della politica di investimento e
-delle loro limitazioni, delle tecniche e degli strumenti di investimento ammessi, nonché del loro volume;
+delle loro limitazioni, delle tecniche e degli strumenti di investimento
+ammessi, nonché del loro volume;
 
 1.11
 
@@ -3632,7 +3639,7 @@ collettivo di capitale
 
 4.1
 
-Nome / ditta;
+Nome/ditta;
 
 4.2
 
@@ -3837,11 +3844,11 @@ Allegato 3
 
 Abrogazione e modifica del diritto previgente
 I
-L’ordinanza del 19 ottobre 199434 sui fondi di investimento è abrogata.
+L’ordinanza del 19 ottobre 199437 sui fondi di investimento è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 7 giugno 193735 sul registro di commercio
+1. Ordinanza del 7 giugno 193738 sul registro di commercio
 Art. 10 cpv. 1 lett. ibis, iter, iquater
 …
 Art. 41 secondo periodo
@@ -3856,8 +3863,8 @@ Art. 104d
 …
 Titolo prima dell’art. 104e
 …
-34
-35
+37
+38
 
 [RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
 [RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
@@ -3881,12 +3888,12 @@ Art. 104g
 Art. 104h
 …
 
-2. Ordinanza del 3 dicembre 195436 sulle tasse in materia di registro
+2. Ordinanza del 3 dicembre 195439 sulle tasse in materia di registro
 di commercio
 Art. 1 cpv. 1 n. 7bis, 7ter, 7quater e cpv. 2 e 3
 …
 
-36
+39
 
 56
 

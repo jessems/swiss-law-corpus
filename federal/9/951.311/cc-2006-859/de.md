@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090101-de-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 951.311
 
 (Kollektivanlagenverordnung, KKV)
-vom 22. November 2006 (Stand am 1. Januar 2009)
+vom 22. November 2006 (Stand am 1. März 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. Juni 20061 über die kollektiven
@@ -627,9 +627,9 @@ d.
 
 Aufwand für Wertberichtigungen, Rückstellungen und Verluste.
 
-3 Derjenige Teil des Personalaufwandes, welcher ausschliesslich vom Geschäftser-
+3 Derjenige Teil des Personalaufwandes, welcher ausschliesslich vom Geschäfts-
 
-gebnis abhängig ist oder auf welchen kein Rechtsanspruch besteht, ist in Absatz 2
+ergebnis abhängig ist oder auf welchen kein Rechtsanspruch besteht, ist in Absatz 2
 Buchstabe a in Abzug zu bringen.
 4 Die vorgeschriebenen eigenen Mittel sind dauernd einzuhalten.
 5 Vermögensverwalterinnen und -verwalter melden der FINMA unverzüglich die
@@ -652,7 +652,8 @@ das einbezahlte Aktien- und Partizipationskapital bei der Aktien- und der
 Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit
 beschränkter Haftung;
 Ausdruck gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text vorgenommen.
+in Kraft seit 1. Jan. 2009 (SR 956.161). Die Anpassung wurde im ganzen Text
+vorgenommen.
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 9
@@ -926,10 +927,10 @@ Anlagen einer kollektiven Kapitalanlage auf eine andere Anlage des
 gleichen oder eines ihm nahe stehenden Bewilligungsträgers übertragen, so dürfen
 keine Kosten belastet werden.
 
-4 Die Bewilligungsträger dürfen keine Ausgabe- oder Rücknahmekommissionen und
+4 Die
 
-lediglich eine reduzierte Verwaltungskommission erheben, wenn sie Zielfonds
-erwerben, die:
+Bewilligungsträger dürfen keine Ausgabe- oder Rücknahmekommission
+erheben, wenn sie Zielfonds erwerben, die:
 a.
 
 sie unmittelbar oder mittelbar selbst verwalten; oder
@@ -939,23 +940,38 @@ b.
 von einer Gesellschaft verwaltet werden, mit der sie verbunden sind durch:
 1. eine gemeinsame Verwaltung,
 2. Beherrschung, oder
-3. eine direkte oder indirekte Beteiligung von mehr als 10 Prozent des
-Kapitals oder der Stimmen.
+3. eine wesentliche direkte oder indirekte Beteiligung.14
 
-5 Die FINMA regelt die Einzelheiten. Sie kann Absatz 4 nebst den Zielfonds auch
+5 Für die Erhebung einer Verwaltungskommission bei Anlagen in Zielfonds nach
 
-für weitere Produkte anwendbar erklären.
+Absatz 4 gilt Artikel 73 Absatz 4 sinngemäss.15
+6 Die Aufsichtsbehörde regelt die Einzelheiten. Sie kann die Absätze 4 und 5 auch
+
+für weitere Produkte anwendbar erklären.16
 Art. 32
 
 Besondere Treuepflicht bei Immobilienanlagen
 (Art. 20 Abs. 1 Bst. a, 21 Abs. 3 und 63 KAG)
 
-1 Die
+1 Die Bewilligungsträger berechnen die Honorare an natürliche oder juristische Personen, die ihnen nahe stehen und die für Rechnung der kollektiven Kapitalanlage bei
+der Planung, der Erstellung, dem Kauf oder dem Verkauf eines Bauobjektes mitwirken, ausschliesslich zu branchenüblichen Preisen.
 
-Bewilligungsträger berechnen die Honorare an natürliche oder juristische
-Personen, die ihnen nahe stehen und die für Rechnung der kollektiven Kapitalanlage
-bei der Planung, der Erstellung, dem Kauf oder dem Verkauf eines Bauobjektes
-mitwirken, ausschliesslich zu branchenüblichen Preisen.
+14
+15
+16
+
+Fassung gemäss Ziff. I der V vom 28. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 719).
+Fassung gemäss Ziff. I der V vom 28. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 719).
+Eingefügt durch Ziff. I der V vom 28. Jan. 2009, in Kraft seit 1. März 2009
+(AS 2009 719).
+
+13
+
+951.311
+
+Kredit
 
 2 Der Schätzungsexperte überprüft die Honorarrechnung vor deren Begleichung und
 
@@ -964,13 +980,6 @@ erstattet nötigenfalls Bericht an den Bewilligungsträger und die Prüfgesellsc
 
 ge des gleichen oder eines ihm nahe stehenden Bewilligungsträgers übertragen, so
 dürfen keine Vergütungen für Kaufs- und Verkaufsbemühungen belastet werden.
-
-13
-
-951.311
-
-Kredit
-
 4 Die Leistungen der Immobiliengesellschaften an die Mitglieder ihrer Verwaltung, die
 Geschäftsführung und das Personal sind auf die Vergütungen anzurechnen, auf welche
 die Fondsleitung und die SICAV nach dem Fondsreglement Anspruch haben.
@@ -1019,16 +1028,16 @@ innert eines Jahres nach Genehmigung durch die FINMA zur Zeichnung (Lancierung) 
 
 spätestens ein Jahr nach Lancierung über ein Nettovermögen von mindestens
 5 Millionen Franken verfügen.
-3 Die FINMA kann die Fristen auf ein entsprechendes Gesuch hin erstrecken.
-4 Nach Ablauf der Frist gemäss den Absätzen 2 und 3 meldet die Fondsleitung eine
-
-Unterschreitung unverzüglich der FINMA.
-
 14
 
 Kollektivanlagenverordnung
 
 951.311
+
+3 Die FINMA kann die Fristen auf ein entsprechendes Gesuch hin erstrecken.
+4 Nach Ablauf der Frist gemäss den Absätzen 2 und 3 meldet die Fondsleitung eine
+
+Unterschreitung unverzüglich der FINMA.
 
 2. Abschnitt: Fondsvertrag
 Art. 36
@@ -1094,6 +1103,12 @@ c.
 
 besondere Spesenvergütungen.
 
+15
+
+951.311
+
+Kredit
+
 2 Als Nebenkosten gelten insbesondere:
 
 a.
@@ -1115,11 +1130,6 @@ Handänderungssteuern bei Immobilienfonds;
 e.
 
 Verkaufskommissionen an Dritte;
-15
-
-951.311
-
-Kredit
 
 f.
 
@@ -1168,10 +1178,17 @@ Anteilsklassen
 
 1 Die Fondsleitung kann mit Zustimmung der Depotbank und Genehmigung der
 FINMA Anteilsklassen schaffen, aufheben oder vereinigen. Sie orientiert sich dabei
-namentlich an folgenden Kriterien: Kostenstruktur, Referenzwährung, Währungsabsicherung, Ausschüttung oder Thesaurierung der Erträge, Mindestanlage oder Anlegerkreis.
+namentlich an folgenden Kriterien: Kostenstruktur, Referenzwährung, Währungsabsicherung, Ausschüttung oder Thesaurierung der Erträge, Mindestanlage oder
+Anlegerkreis.
 2 Die Einzelheiten werden im Prospekt geregelt. Darin ist namentlich das Risiko,
 
 dass eine Klasse unter Umständen für eine andere haften muss, offen zu legen.
+16
+
+Kollektivanlagenverordnung
+
+951.311
+
 3 Die
 
 Fondsleitung publiziert die Schaffung, Aufhebung oder Vereinigung von
@@ -1180,13 +1197,7 @@ des Fondsvertrags und unterliegt Artikel 27 des Gesetzes.
 
 4 Artikel 112 Absatz 3 Buchstaben a–c ist sinngemäss anwendbar.
 
-16
-
-Kollektivanlagenverordnung
-
 Art. 41
-
-951.311
 
 Änderung des Fondsvertrages; Publikationspflicht,
 Einwendungsfrist, Inkrafttreten und Barauszahlung
@@ -1210,10 +1221,14 @@ Hauptverwaltung in der Schweiz
 (Art. 28 Abs. 1 KAG)
 
 Die Hauptverwaltung der Fondsleitung liegt in der Schweiz, wenn folgende Voraussetzungen erfüllt sind:
+
+17
+18
+
 a.
 
 Die unübertragbaren und unentziehbaren Aufgaben des Verwaltungsrates
-gemäss Artikel 716a des Obligationenrechts14 werden in der Schweiz wahrgenommen.
+gemäss Artikel 716a des Obligationenrechts17 werden in der Schweiz wahrgenommen.
 
 b.
 
@@ -1221,7 +1236,7 @@ Für jeden von ihr verwalteten Anlagefonds werden mindestens folgende
 Aufgaben in der Schweiz wahrgenommen:
 1. Entscheid über die Ausgabe von Anteilen,
 2. Entscheid über die Anlagepolitik und die Bewertung der Anlagen,
-3.15 Bewertung der Anlagen,
+3.18 Bewertung der Anlagen,
 4. Festlegung der Ausgabe- und Rücknahmepreise,
 5. Festsetzung der Gewinnausschüttungen,
 6. Festlegung des Inhaltes des Prospektes, des vereinfachten Prospektes,
@@ -1229,25 +1244,22 @@ des Jahres- beziehungsweise Halbjahresberichtes sowie weiterer für
 Anlegerinnen und Anleger bestimmter Publikationen,
 7. Führung der Buchhaltung.
 
-Art. 43
-
-Mindestkapital
-(Art. 28 Abs. 2 KAG)
-
-Die Fondsleitung muss ein bar einbezahltes Aktienkapital von mindestens 1 Million
-Franken aufweisen.
-14
-15
-
 SR 220
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 17
 
 951.311
-Art. 44
+Art. 43
 
 Kredit
+
+Mindestkapital
+(Art. 28 Abs. 2 KAG)
+
+Die Fondsleitung muss ein bar einbezahltes Aktienkapital von mindestens 1 Million
+Franken aufweisen.
+Art. 44
 
 Organisation
 (Art. 28 Abs. 4 KAG)
@@ -1315,20 +1327,19 @@ Gesetzes darf die Fondsleitung nur ausüben, sofern die Statuten dies vorsehen.
 
 3 Die FINMA regelt die Einzelheiten.
 
+18
+
+Kollektivanlagenverordnung
+
 Art. 47
+
+951.311
 
 Eigene Mittel
 (Art. 32 KAG)
 
 Für die anrechenbaren eigenen Mittel gelten die Artikel 22 und 23 sinngemäss.
-
-18
-
-Kollektivanlagenverordnung
-
 Art. 48
-
-951.311
 
 Höhe der eigenen Mittel
 (Art. 32 Abs. 1 KAG)
@@ -1360,7 +1371,7 @@ e.
 
 3 Erbringt die Fondsleitung weitere Dienstleistungen gemäss Artikel 29 des Geset-
 
-zes, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz gemäss Artikel 80 der Eigenmittelverordnung (ERV) vom 29. September 200616 unterlegt.
+zes, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz gemäss Artikel 80 der Eigenmittelverordnung (ERV) vom 29. September 200619 unterlegt.
 4 Wird die Fondsleitung mit der Administration des Vermögens einer SICAV im
 
 Sinne von Artikel 51 Absatz 5 des Gesetzes beauftragt, so ist deren Gesamtvermögen für die Berechnung der eigenen Mittel nach Absatz 2 miteinzubeziehen.
@@ -1380,8 +1391,20 @@ nach der Genehmigung durch die Generalversammlung der FINMA ein.
 schriebenen und die vorhandenen eigenen Mittel bei.
 3 Für die Erstellung und die Gliederung der Jahresrechnung sind die Vorschriften
 
-des Obligationenrechts17 massgebend.
+des Obligationenrechts20 massgebend.
+
+19
+20
+
+SR 952.03
+SR 220
+
+19
+
+951.311
 Art. 50
+
+Kredit
 
 Wechsel der Fondsleitung; Einwendungsfrist,
 Inkrafttreten und Barauszahlung
@@ -1391,17 +1414,6 @@ Inkrafttreten und Barauszahlung
 2 Die Fusion von Fondsleitungen oder fusionsähnliche Tatbestände gelten als Wech-
 
 sel im Sinne von Artikel 34 des Gesetzes.
-16
-17
-
-SR 952.03
-SR 220
-
-19
-
-951.311
-
-Kredit
 
 2. Kapitel: Investmentgesellschaft mit variablem Kapital
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1451,7 +1463,13 @@ Mindesteinlage von 250 000 Franken einzahlen.
 3 Die Mindesteinlage ist dauernd einzuhalten.
 4 Die SICAV meldet der FINMA unverzüglich eine Unterschreitung.
 
+20
+
+Kollektivanlagenverordnung
+
 Art. 55
+
+951.311
 
 Begriff und Höhe der eigenen Mittel
 (Art. 39 KAG)
@@ -1461,8 +1479,6 @@ Begriff und Höhe der eigenen Mittel
 und -aktionäre angerechnet.
 2 Von den eigenen Mitteln abzuziehen sind:
 
-20
-
 a.
 
 der den Unternehmeraktionärinnen und -aktionären zurechenbare Bilanzverlust;
@@ -1471,11 +1487,7 @@ b.
 
 der den Unternehmeraktionärinnen und -aktionären zurechenbare Wertberechtigungs- und Rückstellungsbedarf;
 
-Kollektivanlagenverordnung
-
 c.
-
-951.311
 
 immaterielle Werte (inklusive Gründungs- und Organisationskosten sowie
 Goodwill) mit Ausnahme von Software.
@@ -1522,7 +1534,12 @@ b.
 
 die Mindesteinlage nicht unterschritten wird.
 
+21
+
+951.311
 Art. 59
+
+Kredit
 
 Anlage in eigenen Aktien
 (Art. 42 Abs. 2 und 94 KAG)
@@ -1535,13 +1552,7 @@ Publikationsorgane
 (Art. 43 Abs. 1 Bst. f KAG)
 
 Artikel 39 gilt sinngemäss.
-
-21
-
-951.311
 Art. 61
-
-Kredit
 
 SICAV mit Anteilsklassen
 (Art. 40 Abs. 4 und 78 Abs. 3 KAG)
@@ -1599,6 +1610,12 @@ Stimmen sämtlicher beziehungsweise einzelner Teilvermögen verfügen, können d
 Traktandierung eines Verhandlungsgegenstandes an der Generalversammlung der
 SICAV beziehungsweise der Teilvermögen verlangen.
 
+22
+
+Kollektivanlagenverordnung
+
+951.311
+
 3 Die
 
 Generalversammlung der SICAV beziehungsweise der Teilvermögen ist
@@ -1607,20 +1624,10 @@ a.
 
 nicht von Gesetzes wegen erforderlich ist;
 
-b.18 die Rechte der Aktionärinnen und Aktionäre berührt; oder
+b.21 die Rechte der Aktionärinnen und Aktionäre berührt; oder
 c.
 
-18
-
-22
-
 nicht ausschliesslich formeller Natur ist.
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-
-Kollektivanlagenverordnung
-
-951.311
 
 4 Die SICAV veröffentlicht in den Publikationsorganen die von der Generalver-
 
@@ -1628,7 +1635,7 @@ sammlung beschlossenen und von der FINMA genehmigten wesentlichen Änderungen de
 Wortlaut kostenlos bezogen werden können.
 5 Die Bestimmung über die wichtigen Beschlüsse der Generalversammlung einer
 
-Aktiengesellschaft (Art. 704 OR19) findet keine Anwendung.20
+Aktiengesellschaft (Art. 704 OR22) findet keine Anwendung.23
 Art. 64
 
 Verwaltungsrat
@@ -1638,7 +1645,7 @@ Verwaltungsrat
 
 a.
 
-die Wahrnehmung der Aufgaben nach Artikel 716a des Obligationenrechts21;
+die Wahrnehmung der Aufgaben nach Artikel 716a des Obligationenrechts24;
 
 b.
 
@@ -1678,6 +1685,24 @@ Delegation der Administration
 
 der Verwaltungsrat eine Fondsleitung mit der Administration der
 SICAV, so sind in einem schriftlichen Vertrag die Rechte und Pflichten der Vertragspartner zu umschreiben, namentlich:
+
+21
+22
+23
+24
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+SR 220
+Eingefügt durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (SR 956.161).
+SR 220
+
+23
+
+951.311
+
+Kredit
+
 a.
 
 die übertragenen Aufgaben;
@@ -1696,21 +1721,7 @@ die Kontrollrechte des Verwaltungsrates.
 
 2 Die FINMA regelt die Einzelheiten.
 
-19
-20
-21
-
-SR 220
-Eingefügt durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (SR 956.161).
-SR 220
-
-23
-
-951.311
 Art. 66
-
-Kredit
 
 Delegation von Aufgaben
 
@@ -1755,15 +1766,20 @@ Einzelheiten.
 
 unmittelbare Ausübung ihrer betrieblichen Tätigkeit unerlässlich ist. Die FINMA
 regelt die Einzelheiten.
+
+24
+
+Kollektivanlagenverordnung
+
 Art. 69
+
+951.311
 
 Gegenstand von Umbrella-Fonds
 (Art. 92 ff. KAG)
 
 1 Umbrella-Fonds dürfen nur Teilvermögen der gleichen Fondsart umfassen.
 2 Als Fondsarten gelten:
-
-24
 
 a.
 
@@ -1773,8 +1789,6 @@ b.
 
 Immobilienfonds;
 
-Kollektivanlagenverordnung
-
 c.
 
 übrige Fonds für traditionelle Anlagen;
@@ -1782,8 +1796,6 @@ c.
 d.
 
 übrige Fonds für alternative Anlagen.
-
-951.311
 
 3 Bei kollektiven Kapitalanlagen mit Teilvermögen gelten die Anlagebeschränkun-
 
@@ -1839,7 +1851,13 @@ Fondsleitung, die auch die individuelle Vermögensverwaltung nach Artikel 29 Buc
 Anlegers weder ganz noch teilweise in Anteilen der von ihr verwalteten kollektiven
 Kapitalanlagen anlegen, es sei denn, die Kundin oder der Kunde hat zuvor eine
 allgemeine Zustimmung gegeben.
+
+25
+
+951.311
 Art. 71
+
+Kredit
 
 Effekten
 (Art. 54 KAG)
@@ -1853,12 +1871,6 @@ namentlich Warrants.
 
 an einer Börse oder einem anderen geregelten, dem Publikum offen stehenden Markt
 in den Emissionsbedingungen vorgesehen ist. Sind sie ein Jahr nach dem Erwerb
-25
-
-951.311
-
-Kredit
-
 noch nicht an der Börse oder an einem anderen dem Publikum offen stehenden
 Markt zugelassen, so sind die Titel innerhalb eines Monats zu verkaufen.
 Art. 72
@@ -1910,14 +1922,18 @@ das Gesamtengagement insgesamt 210 Prozent des Nettofondsvermögens nicht
 
 4 Warrants sind wie derivative Finanzinstrumente zu behandeln.
 
+26
+
+Kollektivanlagenverordnung
+
 Art. 73
+
+951.311
 
 Anlagen in anderen kollektiven Kapitalanlagen (Zielfonds)
 (Art. 54 und 57 Abs. 1 KAG)
 
 1 Die Fondsleitung und die SICAV dürfen nur in Zielfonds anlegen, wenn:
-
-26
 
 a.
 
@@ -1930,11 +1946,7 @@ für diese in Bezug auf Zweck, Organisation, Anlagepolitik, Anlegerschutz,
 Risikoverteilung, getrennte Verwahrung des Fondsvermögens, Kreditaufnahme, Kreditgewährung, Leerverkäufe von Wertpapieren und Geldmarktinstrumenten, Ausgabe und Rücknahme der Anteile und Inhalt der Halbjahres- und Jahresberichte gleichwertige Bestimmungen gelten wie für
 Effektenfonds;
 
-Kollektivanlagenverordnung
-
 c.
-
-951.311
 
 die Zielfonds im Sitzstaat als kollektive Kapitalanlagen zugelassen sind und
 dort einer dem Anlegerschutz dienenden, der schweizerischen gleichwertigen Aufsicht unterstehen, und die internationale Amtshilfe gewährleistet ist.
@@ -1977,6 +1989,13 @@ diese liquide und bewertbar sind sowie an einer Börse oder an einem anderen ger
 
 dem Publikum offen stehenden Markt gehandelt werden, dürfen nur erworben werden, wenn die Emission oder der Emittent Vorschriften über den Gläubiger- und den
 Anlegerschutz unterliegt und wenn die Geldmarktinstrumente begeben oder garantiert sind von:
+
+27
+
+951.311
+
+Kredit
+
 a.
 
 der Schweizerischen Nationalbank;
@@ -2009,11 +2028,6 @@ h.
 
 einer internationalen Organisation öffentlichrechtlichen Charakters, der die
 Schweiz oder mindestens ein Mitgliedstaat der Europäischen Union angehört;
-27
-
-951.311
-
-Kredit
 
 i.
 
@@ -2054,7 +2068,14 @@ darf das Pensionsgeschäft mit den genannten Instituten abgewickelt werden.
 3 Die Effektenleihe und das Pensionsgeschäft sind in einem standardisierten Rah-
 
 menvertrag zu regeln.
+
+28
+
+Kollektivanlagenverordnung
+
 Art. 77
+
+951.311
 
 Aufnahme und Gewährung von Krediten; Belastung
 des Fondsvermögens
@@ -2080,14 +2101,7 @@ Kreditgewährung im Sinne von Absatz 1 Buchstabe a.
 
 sei denn, die erhaltenen Mittel werden im Rahmen eines Arbitrage-Geschäfts für die
 Übernahme von Effekten gleicher Art und Güte in Verbindung mit einem entgegengesetzten Pensionsgeschäft (Reverse Repo) verwendet.
-
-28
-
-Kollektivanlagenverordnung
-
 Art. 78
-
-951.311
 
 Risikoverteilung bei Effekten und Geldmarktinstrumenten
 (Art. 57 KAG)
@@ -2123,6 +2137,13 @@ OTC-Geschäften bei derselben Gegenpartei anlegen.
 2 Ist die Gegenpartei eine Bank nach Artikel 70 Absatz 1 Buchstabe e, so erhöht sich
 
 diese Limite auf 10 Prozent des Fondsvermögens.
+
+29
+
+951.311
+
+Kredit
+
 3 Die derivativen Finanzinstrumente und die Forderungen gegen Gegenparteien aus
 
 OTC-Geschäften sind in die Risikoverteilungsvorschriften nach den Artikeln 73 und
@@ -2145,13 +2166,7 @@ liert werden.
 5 Gesellschaften, die aufgrund internationaler Rechnungslegungsvorschriften einen
 
 Konzern bilden, gelten als einziger Emittent.
-
-29
-
-951.311
 Art. 82
-
-Kredit
 
 Ausnahmen für Indexfonds
 (Art. 57 KAG)
@@ -2185,6 +2200,9 @@ Ausnahmen für öffentlich garantierte oder begebene Anlagen
 
 gens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, sofern
 diese begeben oder garantiert werden von:
+
+30
+
 a.
 
 einem OECD-Staat;
@@ -2197,6 +2215,10 @@ c.
 
 einer internationalen Organisation öffentlichrechtlichen Charakters, der die
 Schweiz oder ein Mitgliedstaat der Europäischen Union angehört.
+
+Kollektivanlagenverordnung
+
+951.311
 
 2 Mit Bewilligung der FINMA dürfen sie bis 100 Prozent des Fondsvermögens in
 
@@ -2228,14 +2250,7 @@ und Anleger nicht gefährdet wird.
 
 Anlagen nach diesem Artikel sind bei der Einhaltung der Limite von
 40 Prozent nach Artikel 78 Absatz 2 nicht zu berücksichtigen.
-
-30
-
-Kollektivanlagenverordnung
-
 Art. 84
-
-951.311
 
 Beschränkung der Beteiligung an einem einzigen Emittenten
 (Art. 57 Abs. 2 KAG)
@@ -2266,7 +2281,13 @@ Anteile an anderen kollektiven Kapitalanlagen nicht berechnen lässt.
 ten und Geldmarktinstrumente, die von einem Staat oder einer öffentlichrechtlichen
 Körperschaft aus der OECD oder von internationalen Organisationen öffentlichrechtlichen Charakters, denen die Schweiz oder ein Mitgliedstaat der Europäischen
 Union angehören, begeben oder garantiert werden.
+
+31
+
+951.311
 Art. 85
+
+Kredit
 
 Besondere Informationspflichten im Prospekt
 (Art. 75 KAG)
@@ -2287,12 +2308,6 @@ zung der Anlagen oder der angewandten Anlagetechniken eine erhöhte Volatilität
 beziehungsweise Hebelwirkung auf, so ist im Prospekt und in den Werbeunterlagen
 besonders darauf hinzuweisen.
 
-31
-
-951.311
-
-Kredit
-
 3. Abschnitt: Immobilienfonds
 Art. 86
 
@@ -2304,9 +2319,13 @@ Zulässige Anlagen
 nen.
 2 Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a des Gesetzes, die gestützt
 
-auf die Anmeldung der Fondsleitung auf deren Namen unter Anmerkung der
-Zugehörigkeit zum Immobilienfonds oder auf den Namen der SICAV im Grundbuch
-eingeschrieben werden, gelten:22
+auf die Anmeldung der Fondsleitung auf deren Namen unter Anmerkung der Zugehörigkeit zum Immobilienfonds oder auf den Namen der SICAV im Grundbuch
+eingeschrieben werden, gelten:25
+
+25
+
+32
+
 a.
 
 Wohnbauten;
@@ -2337,6 +2356,12 @@ f.
 
 Baurechtsgrundstücke.
 
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+
+Kollektivanlagenverordnung
+
+951.311
+
 3 Als weitere Anlagen sind zulässig:
 
 a.
@@ -2363,18 +2388,7 @@ Gesetzes.
 4 Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine
 
 umgehende Überbauung geeignet sein.
-
-22
-
-32
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-
-Kollektivanlagenverordnung
-
 Art. 87
-
-951.311
 
 Risikoverteilung und Beschränkungen
 (Art. 62 KAG)
@@ -2420,9 +2434,16 @@ bei gewöhnlichem Miteigentum
 1 Die Fondsleitung und die SICAV üben einen beherrschenden Einfluss aus, wenn
 
 sie über die Mehrheit der Miteigentumsanteile und Stimmen verfügen.
+
+33
+
+951.311
+
+Kredit
+
 2 Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647
 
-Absatz 1 des Zivilgesetzbuches (ZGB)23 alle in den Artikeln 647a–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
+Absatz 1 des Zivilgesetzbuches (ZGB)26 alle in den Artikeln 647a–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
 3 Das Vorkaufsrecht nach Artikel 682 ZGB darf vertraglich nicht aufgehoben wer-
 
 den.
@@ -2440,17 +2461,9 @@ und kurzfristig verfügbare Mittel
 1 Als Verbindlichkeiten gelten aufgenommene Kredite, Verpflichtungen aus dem
 
 Geschäftsgang sowie sämtliche Verpflichtungen aus gekündigten Anteilen.
-23
+2 Als kurzfristige festverzinsliche Effekten gelten Forderungsrechte mit einer Lauf-
 
-SR 210
-
-33
-
-951.311
-
-Kredit
-
-2 Als kurzfristige festverzinsliche Effekten gelten Forderungsrechte mit einer Laufzeit oder Restlaufzeit bis zu zwölf Monaten.
+zeit oder Restlaufzeit bis zu zwölf Monaten.
 3 Als kurzfristig verfügbare Mittel gelten Kasse, Post- und Bankguthaben auf Sicht
 
 und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte Kreditlimiten
@@ -2480,6 +2493,16 @@ wollen, sind von mindestens einem Schätzungsexperten schätzen zu lassen.
 3 Die FINMA kann bei der Veräusserung von Grundstücken von der Schätzungs-
 
 pflicht nach Absatz 1 befreien.
+26
+
+34
+
+SR 210
+
+Kollektivanlagenverordnung
+
+951.311
+
 4 Die
 
 Fondsleitung und die SICAV müssen eine Veräusserung unter oder den
@@ -2502,14 +2525,7 @@ schaft zu begründen.
 4 Übernehmen die Fondsleitung und die SICAV den Schätzungswert nicht unverän-
 
 dert in ihre Rechnung, so haben sie dies gegenüber der Prüfgesellschaft zu begründen.
-
-34
-
-Kollektivanlagenverordnung
-
 Art. 94
-
-951.311
 
 Prüfung und Bewertung bei Bauvorhaben
 
@@ -2544,6 +2560,13 @@ im Durchschnitt nicht mehr als die Hälfte des Verkehrswertes betragen.
 
 sanierungen durch, so dürfen sie für die Zeit der Vorbereitung, des Baus oder der
 Gebäudesanierung der Ertragsrechnung des Immobilienfonds für Bauland und
+
+35
+
+951.311
+
+Kredit
+
 angefangene Bauten einen Bauzins zum marktüblichen Satz gutschreiben, sofern
 dadurch die Kosten den geschätzten Verkehrswert nicht übersteigen.
 Art. 97
@@ -2571,13 +2594,7 @@ die Emissionsmethode für das Bezugsrecht.
 3 Die Schätzungsexperten überprüfen zur Berechnung des Inventarwertes und zur
 
 Festlegung des Ausgabepreises den Verkehrswert jedes Grundstückes.
-
-35
-
-951.311
 Art. 98
-
-Kredit
 
 Vorzeitige Rücknahme von Immobilienfondsanteilen
 (Art. 66 KAG)
@@ -2599,6 +2616,8 @@ Zulässige Anlagen
 (Art. 69 KAG)
 
 1 Als Anlagen von übrigen Fonds sind namentlich zugelassen:
+
+36
 
 a.
 
@@ -2629,6 +2648,10 @@ g.
 
 strukturierte Produkte, die sich auf Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Währungen, Edelmetalle, Commodities oder ähnliches beziehen.
 
+Kollektivanlagenverordnung
+
+951.311
+
 2 Für übrige Fonds für alternative Anlagen kann die FINMA weitere Anlagen wie
 
 Commodities, Waren und Warenpapiere zulassen.
@@ -2647,16 +2670,10 @@ Anlagetechniken und Beschränkungen
 
 a.
 
-36
-
 Kredite in der Höhe von höchstens 25 Prozent des Nettofondsvermögens
 aufnehmen;
 
-Kollektivanlagenverordnung
-
-951.311
-
-b.24 höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
+b.27 höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 c.
 
 ein Gesamtengagement von höchstens 225 Prozent des Nettofondsvermögens eingehen;
@@ -2672,7 +2689,7 @@ a.
 Kredite in der Höhe von höchstens 50 Prozent des Nettofondsvermögens
 aufnehmen;
 
-b.25 höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
+b.28 höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 c.
 
 ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen;
@@ -2692,6 +2709,10 @@ Abweichungen
 
 Die FINMA kann im Einzelfall Abweichungen zulassen von den Bestimmungen
 über:
+
+27
+28
+
 a.
 
 die zulässigen Anlagen;
@@ -2708,7 +2729,15 @@ d.
 
 die Risikoverteilung.
 
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+
+37
+
+951.311
 Art. 102
+
+Kredit
 
 Risikohinweis
 (Art. 71 Abs. 3 KAG)
@@ -2720,18 +2749,6 @@ der FINMA.
 
 angebracht und stets in der Form verwendet werden, in der sie von der FINMA
 genehmigt wurde.
-
-24
-25
-
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
-
-37
-
-951.311
-
-Kredit
 
 4. Kapitel: Gemeinsame Bestimmungen
 1. Abschnitt: Depotbank
@@ -2771,6 +2788,12 @@ sinngemäss anwendbar.
 
 tionsorganen der SICAV veröffentlicht.
 
+38
+
+Kollektivanlagenverordnung
+
+951.311
+
 2. Abschnitt: Prospekt und vereinfachter Prospekt
 Art. 106
 
@@ -2788,14 +2811,7 @@ bezogen werden kann.
 3 Sie passen ihn bei wesentlichen Änderungen an, mindestens jedoch einmal jähr-
 
 lich.
-
-38
-
-Kollektivanlagenverordnung
-
 Art. 107
-
-951.311
 
 Vereinfachter Prospekt
 (Art. 76 und 77 KAG)
@@ -2816,19 +2832,30 @@ Art. 108
 Einzahlung; Verurkundung von Anteilen
 (Art. 78 Abs. 1 und 2 KAG)
 
-1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes26 oder die Schweizeri-
+1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes29 oder die Schweizeri-
 
 sche Post vorzusehen.
 2 Sofern das Fondsreglement die Auslieferung von Anteilscheinen vorsieht, verurkun-
 
 det die Depotbank auf Verlangen der Anlegerin oder des Anlegers deren oder dessen
-Rechte in Wertpapieren (Art. 965 OR27) ohne Nennwert. Diese Wertpapiere können
+Rechte in Wertpapieren (Art. 965 OR30) ohne Nennwert. Diese Wertpapiere können
 auf den Namen oder die Inhaberin oder den Inhaber lauten. Auf den Namen lautende
 Anteilscheine sind als Ordrepapiere (Art. 967 und 1145 OR) auszugestalten.
 3 Anteilscheine dürfen erst nach Bezahlung des Ausgabepreises ausgegeben werden.
 4 Die Ausgabe von Fraktionsanteilen ist nur bei Anlagefonds erlaubt.
 
+29
+30
+
+SR 952.0
+SR 220
+
+39
+
+951.311
 Art. 109
+
+Kredit
 
 Ausnahmen vom Recht auf jederzeitige Rückgabe
 (Art. 79 KAG)
@@ -2841,10 +2868,6 @@ bestimmte Termine, jedoch mindestens viermal im Jahr, erklärt werden kann.
 
 Abhängigkeit von Anlagen und Anlagepolitik einschränken. Dies gilt namentlich
 bei:
-
-26
-27
-
 a.
 
 Anlagen, die nicht kotiert sind und an keinem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden;
@@ -2856,15 +2879,6 @@ Hypothekaranlagen;
 c.
 
 Private-Equity-Anlagen.
-
-SR 952.0
-SR 220
-
-39
-
-951.311
-
-Kredit
 
 3 Wird das Recht auf jederzeitige Rückgabe eingeschränkt, so ist dies im Fondsreg-
 
@@ -2911,6 +2925,12 @@ Zwangsrückkauf
 fall zulässig.
 2 Die Gründe für einen Zwangsrückkauf sind im Fondsreglement zu nennen.
 
+40
+
+Kollektivanlagenverordnung
+
+951.311
+
 4. Abschnitt: Offene kollektive Kapitalanlagen mit Teilvermögen
 Art. 112
 
@@ -2928,13 +2948,6 @@ besonders darauf hinweisen.
 3 Die Fondsleitung und die SICAV weisen zudem im Fondsreglement darauf hin,
 
 dass:
-
-40
-
-Kollektivanlagenverordnung
-
-951.311
-
 a.
 
 Vergütungen nur demjenigen Teilvermögen belastet werden, dem eine
@@ -2986,6 +2999,11 @@ die entsprechenden Fondsverträge dies vorsehen;
 b.
 
 sie von der gleichen Fondsleitung verwaltet werden;
+41
+
+951.311
+
+Kredit
 
 c.
 
@@ -3005,13 +3023,6 @@ weder den Anlagefonds beziehungsweise Teilvermögen noch den Anlegerinnen und An
 2 Bei der Vermögensübertragung einer SICAV kommt Absatz 1 sinngemäss zur
 
 Anwendung.
-
-41
-
-951.311
-
-Kredit
-
 3 Die FINMA kann die Vereinigung von Anlagefonds und die Vermögensübertra-
 
 gung einer SICAV, insbesondere im Fall von Immobilienfonds, von zusätzlichen
@@ -3065,18 +3076,19 @@ unverzüglich liquidiert werden.
 3 Vor der Schlusszahlung muss die Fondsleitung oder die SICAV die Bewilligung
 
 der FINMA einholen.
-4 Der Handel von Anteilen an der Börse ist auf den Zeitpunkt der Auflösung einzu-
-
-stellen.
-5 Die Kündigung des Depotbankvertrags zwischen der SICAV und der Depotbank
-
-ist der FINMA und der Prüfgesellschaft unverzüglich zu melden.
 
 42
 
 Kollektivanlagenverordnung
 
 951.311
+
+4 Der Handel von Anteilen an der Börse ist auf den Zeitpunkt der Auflösung einzu-
+
+stellen.
+5 Die Kündigung des Depotbankvertrags zwischen der SICAV und der Depotbank
+
+ist der FINMA und der Prüfgesellschaft unverzüglich zu melden.
 
 3. Titel: Geschlossene kollektive Kapitalanlagen
 1. Kapitel: Kommanditgesellschaft für kollektive Kapitalanlagen
@@ -3133,7 +3145,12 @@ die Beteiligung bei der Lancierung gezeichnet wird.
 
 4 Der Gesellschaftsvertrag regelt die Einzelheiten.
 
+43
+
+951.311
 Art. 120
+
+Kredit
 
 Risikokapital
 (Art. 103 Abs. 1 KAG)
@@ -3141,13 +3158,6 @@ Risikokapital
 1 Risikokapital dient in der Regel der direkten oder indirekten Finanzierung von
 
 Unternehmungen und Projekten in grundsätzlicher Erwartung eines überdurchschnittlichen Mehrwertes verbunden mit einer überdurchschnittlichen Verlustwahrscheinlichkeit.
-
-43
-
-951.311
-
-Kredit
-
 2 Die Finanzierung kann insbesondere erfolgen über:
 
 a.
@@ -3210,20 +3220,20 @@ Publikationsorgane
 (Art. 112 KAG)
 
 Artikel 39 gilt sinngemäss.
-Art. 125
-
-Zwangsrückkauf
-(Art. 113 Abs. 3 KAG)
-
-Artikel 111 gilt sinngemäss.
 
 44
 
 Kollektivanlagenverordnung
 
-Art. 126
+Art. 125
 
 951.311
+
+Zwangsrückkauf
+(Art. 113 Abs. 3 KAG)
+
+Artikel 111 gilt sinngemäss.
+Art. 126
 
 Änderungen der Statuten und des Anlagereglements
 (Art. 115 Abs. 3 KAG)
@@ -3237,7 +3247,7 @@ Art. 127
 
 Bezeichnung der ausländischen kollektiven Kapitalanlage
 
-(Art. 120 Abs. 2 Bst. c und 122 KAG) 28
+(Art. 120 Abs. 2 Bst. c und 122 KAG) 31
 
 Trägt eine ausländische kollektive Kapitalanlage eine Bezeichnung, die zu Täuschung oder Verwechslung Anlass gibt oder geben kann, so kann die FINMA einen
 erläuternden Zusatz vorschreiben.
@@ -3253,7 +3263,7 @@ Vertreter zu erbringen.
 2 Die ausländische Fondsleitung beziehungsweise -gesellschaft sowie die Depotbank
 
 haben den Nachweis des Abschlusses eines schriftlichen Zahlstellenvertrages zwischen ihnen und der Zahlstelle zu erbringen.
-Art. 12929
+Art. 12932
 
 Vereinfachtes und beschleunigtes Verfahren
 (Art. 120 Abs. 3 KAG)
@@ -3261,16 +3271,9 @@ Vereinfachtes und beschleunigtes Verfahren
 Die FINMA kann im Einzelfall für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen
 bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das
 Gegenrecht gewährleistet ist.
-Art. 130
 
-Dahinfallen der Genehmigung
-(Art. 15 und 120 KAG)
-
-Die Genehmigung für ausländische kollektive Kapitalanlagen nach den Artikeln 15
-und 120 des Gesetzes fällt dahin, wenn die FINMA des Herkunftslandes der kollektiven Kapitalanlage die Genehmigung entzieht.
-
-28
-29
+31
+32
 
 Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
@@ -3279,8 +3282,16 @@ in Kraft seit 1. Jan. 2009 (SR 956.161).
 45
 
 951.311
+Art. 130
 
 Kredit
+
+Dahinfallen der Genehmigung
+(Art. 15 und 120 KAG)
+
+Die Genehmigung für ausländische kollektive Kapitalanlagen nach den Artikeln 15
+und 120 des Gesetzes fällt dahin, wenn die Aufsichtsbehörde des Herkunftslandes
+der kollektiven Kapitalanlage die Genehmigung entzieht.
 
 2. Kapitel: Vertreter ausländischer kollektiver Kapitalanlagen
 Art. 131
@@ -3333,11 +3344,10 @@ Prospekt, Statuten oder Fondsvertrag sowie der Jahres- und Halbjahresbericht bez
 
 3 Der Vertreter reicht die Jahres- und Halbjahresberichte der FINMA unverzüglich
 
-ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese in den Publikationsorganen.30 Die Artikel 39 Absatz 1 und 41 Absatz
-1 zweiter Satz gelten sinngemäss.
+ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese in den Publikationsorganen.33 Die Artikel 39 Absatz 1 und 41
+Absatz 1 zweiter Satz gelten sinngemäss.
 4 Er veröffentlicht die Nettoinventarwerte von Anteilen in regelmässigen Abständen.
-
-30
+33
 
 46
 
@@ -3347,12 +3357,12 @@ Kollektivanlagenverordnung
 
 951.311
 
-5. Titel: Aufsicht31
+5. Titel: Aufsicht34
 …
-Art. 134–13932
+Art. 134–13935
 
 …
-Art. 14033
+Art. 14036
 Art. 141
 
 Fortführung der kollektiven Kapitalanlage
@@ -3392,9 +3402,9 @@ der Jahres- und Halbjahresberichte.
 
 2 Sie kann einen Dritten als Zustellungsempfänger bezeichnen.
 
-31
-32
-33
+34
+35
+36
 
 Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (SR 956.161).
@@ -3450,7 +3460,7 @@ Mindestvermögen (Art. 35 Abs. 2) erfüllen.
 5 Nach Ablauf eines Jahres ab Inkrafttreten dieser Verordnung werden Solidarbürg-
 
 schaften nach Artikel 15 Absatz 1 Buchstabe e der Verordnung vom 19. Oktober
-199434 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
+199437 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
 6 Innert eines Jahres ab Inkrafttreten dieser Verordnung müssen bestehende Vertreter
 
 ausländischer kollektiver Kapitalanlagen die Vorschriften betreffend Mindestkapital
@@ -3467,7 +3477,7 @@ ausländischer kollektiver Kapitalanlagen mindestens die Anerkennungsvoraussetzu
 
 erstrecken.
 
-34
+37
 
 48
 
@@ -3795,8 +3805,7 @@ Art und Weise der Veräusserung der Anteile;
 
 4.3
 
-bei kollektiven Kapitalanlagen mit unterschiedlichen Teilvermögen gegebenenfalls Angabe der Art und Weise, wie von einem Teilvermögen in ein
-anderes gewechselt werden kann, und Angabe der damit verbundenen Kosten;
+bei kollektiven Kapitalanlagen mit unterschiedlichen Teilvermögen gegebenenfalls Angabe der Art und Weise, wie von einem Teilvermögen in ein anderes gewechselt werden kann, und Angabe der damit verbundenen Kosten;
 
 4.4
 
@@ -3836,11 +3845,11 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung über die Anlagefonds vom 19. Oktober 199435 wird aufgehoben.
+Die Verordnung über die Anlagefonds vom 19. Oktober 199438 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Handelsregisterverordnung vom 7. Juni 193736
+1. Handelsregisterverordnung vom 7. Juni 193739
 Art. 10 Abs. 1 Bst. ibis, iter, iquater
 …
 Art. 41 zweiter Satz
@@ -3855,8 +3864,8 @@ Art. 104d
 …
 Gliederungstitel vor Art. 104e
 …
-35
-36
+38
+39
 
 [AS 1994 2547, 1997 85 Art. 57 Ziff. 2 2255 2779 II 64, 2000 2713, 2004 2073 3535]
 [AS 53 577, 1970 733, 1971 1839, 1982 558, 1989 2380, 1992 1213, 1996 2243
@@ -3880,12 +3889,12 @@ Art. 104g
 Art. 104h
 …
 
-2. Verordnung vom 3. Dezember 195437
+2. Verordnung vom 3. Dezember 195440
 über die Gebühren für das Handelsregister
 Art. 1 Abs. 1 Ziff. 7bis, 7ter, 7quater und Abs. 2 und 3
 …
 
-37
+40
 
 56
 
