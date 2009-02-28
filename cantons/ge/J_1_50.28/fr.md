@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.28"
 title: "Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de Genève"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/170571/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/170573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30959"
 format: "pdf"
 ---
@@ -90,14 +90,14 @@ En aucun cas, les textes ne peuvent traiter de questions sujettes à polémique.
 L’affichage ne peut se faire que sur les tableaux réservés à cet effet dans les ateliers et sur les chantiers, à l’exclusion de tout autre emplacement.
 Art. 1.09 Congé de formation professionnelle
 Des congés de formation peuvent être accordés aux travailleurs désirant améliorer leurs connaissances professionnelles, selon les dispositions suivantes :
-– Le travailleur doit avoir exercé une activité auprès de son employeur depuis au moins un an d’affilée. Des dérogations peuvent être convenues entre employeur et travailleur, au
+– le travailleur doit avoir exercé une activité auprès de son employeur depuis au moins un an d’affilée. Des dérogations peuvent être convenues entre employeur et travailleur, au
 profit de ce dernier.
-– Les demandes doivent être présentées par écrit, et dans la mesure du possible, au moins deux mois à l’avance. Le travailleur tiendra compte des possibilités de l’entreprise lors
+– les demandes doivent être présentées par écrit, et dans la mesure du possible, au moins deux mois à l’avance. Le travailleur tiendra compte des possibilités de l’entreprise lors
 du dépôt de sa demande.
-– L’employeur se prononce par écrit, et en principe au moins un mois avant le début des cours. Son refus, dûment motivé, peut être porté devant la Commission paritaire prévue
-à l’article 6.01 dans un délai de 30 jours à compter du refus.
-– Pendant la durée des cours, le travailleur n’a droit à aucune rémunération sous quelque forme que ce soit de la part de son employeur.
-– Par exception à la clause ci-dessus, les congés de formation professionnelle ne réduisent pas le droit aux vacances ni celui aux allocations familiales.
+– l’employeur se prononce par écrit, et en principe au moins un mois avant le début des cours. Son refus, dûment motivé, peut être porté devant la Commission paritaire prévue à
+l’article 6.01 dans un délai de 30 jours à compter du refus.
+– pendant la durée des cours, le travailleur n’a droit à aucune rémunération sous quelque forme que ce soit de la part de son employeur.
+– par exception à la clause ci-dessus, les congés de formation professionnelle ne réduisent pas le droit aux vacances ni celui aux allocations familiales.
 
 II. CONDITIONS D’ENGAGEMENT ET DE TRAVAIL
 Art. 2.01 Durée du travail
@@ -107,9 +107,9 @@ La durée conventionnelle du travail effectif est fixée uniformément à 40 heu
 b) Aménagement du temps de travail
 D’entente entre les travailleurs et l’employeur, la durée de travail hebdomadaire peut être fixée entre 38 heures au minimum et 45 heures au maximum, sans variation du salaire
 horaire, dans les limites décrites ci-après :
-– Lorsque c’est à la demande de l’employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le
+– lorsque c’est à la demande de l’employeur que la durée hebdomadaire est établie en-dessous de la durée conventionnelle, les travailleurs reçoivent une avance sur le
 salaire. Celle-ci leur permet, sous réserve d’un rattrapage ultérieur des heures, de recevoir un salaire correspondant à la durée hebdomadaire de travail conventionnelle.
-– La durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
+– la durée annuelle du travail effectif ne peut excéder 2000 heures par travailleur.
 Les intéressés s’efforcent de préserver une organisation rationnelle du travail.
 La Commission paritaire, instituée par l’article 6.01, se prononce sur toute demande de dérogation aux stipulations ci-dessus. Elle peut, en cas de situation conjoncturelle exceptionnelle,
 donner des recommandations particulières.
@@ -154,28 +154,29 @@ Art 2.06 Pause
 Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 
 III. SALAIRES ET INDEMNITÉS DIVERSES
-Art. 3.01(2) Salaires
-Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
-Les salaires minimaux sont fixés comme suit :
-Ferblantiers, installateurs sanitaires, ou ferblantiers et installateurs sanitaires titulaires du certificat de capacité professionnelle :
-pendant la 1 re année après la fin de l’apprentissage
+Art. 3.01(3) Salaires
+Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables. Les
+salaires minimaux sont fixés comme suit :
+Ferblantiers, installateurs sanitaires, ou ferblantiers et installateurs sanitaires titulaires du certificat de capacité
+professionnelle :
+– pendant la 1 re année après la fin de l’apprentissage
 
-25,68 F
+26,42 F
 
-pendant la 2 e année après la fin de l’apprentissage
+– pendant la 2 e année après la fin de l’apprentissage
 
-26,20 F
+26,96 F
 
-dès la 3 e année après la fin de l’apprentissage
+– dès la 3 e année après la fin de l’apprentissage
 
-27,53 F
+28,33 F
 
 Aide-monteur
 
-23,51 F
+24,19 F
 
-(Valeur au 01.01.2008)
-Les salaires réels sont augmentés de 90 F par mois (pour un travail à temps complet) ou de 0,52 F de l’heure dès le1 er janvier 2008.
+(Valeur au 01.01.2009)
+Les salaires réels sont augmentés de 120 F par mois (pour un travail à temps complet) ou de 0,69 F de l’heure dès le 1 er janvier 2009.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l’atelier ou au magasin.
@@ -199,14 +200,14 @@ Ces suppléments ne sont dus que si le travail correspondant a été ordonné pa
 Art. 3.05 Indemnités de déplacement et de repas
 Déplacement dans le canton de Genève :
 Le déplacement dans un rayon de 4 kms autour de l’entreprise ne donne lieu à aucune indemnisation.
-Au delà de cette distance, en application de l’alinéa 2 de l’article 327 a du code des obligations , un montant forfaitaire de 15 F par jour de travail est alloué, au titre d’indemnisation du
+Au delà de cette distance, en application de l’alinéa 2 de l’article 327a du code des obligations , un montant forfaitaire de 15 F par jour de travail est alloué, au titre d’indemnisation du
 déplacement, à tout travailleur et quel que soit l’emplacement du chantier, pour autant que la durée du travail y soit supérieure à 5 heures. Un déplacement de durée inférieure donne
 droit à une indemnité kilométrique globale de 0,60 F.
 L’indemnisation n’est pas due lorsque le repas est fourni par l’entreprise.
 Dans tous les cas, le travailleur devra se trouver à l’heure sur le chantier et le quitter à l’heure, de façon à remplir sa journée conformément à l’horaire et à la durée normale du travail.
 Déplacement hors des frontières cantonales :
-
 Le temps nécessité par le déplacement hors des frontières cantonales est payé au tarif ordinaire; il est compté dans le temps de travail.
+
 Les frais de transport sont à la charge de l’employeur. Ils ne sont pas inclus dans l’indemnité forfaitaire définie ci-dessus.
 Lorsque le travailleur doit se loger au lieu de travail, l’employeur prend à sa charge, en sus des frais de transport, les frais de nourriture et de logement.
 Emploi d’un véhicule pour le compte de l’entreprise :
@@ -254,10 +255,10 @@ Principe
 L’employeur verse au travailleur, dans la règle en fin d’année, une allocation (13e salaire) équivalant à une fraction des salaires payés par ledit employeur pour les heures effectives de
 travail au cours des douze derniers mois.
 Imputations
-Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322 d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13e salaire) à
+Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13 e salaire) à
 concurrence de leur montant.
 Versement « prorata temporis »
-En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire)est effectué « prorata temporis ».
+En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire) est effectué « prorata temporis ».
 Quotité
 La fraction des salaires à prendre en considération est de 8,33% dès l’allocation de décembre 2002.
 Maladie de longue durée
@@ -752,12 +753,12 @@ La Caisse de compensation visée à l’article 6.02 verse les allocations famil
 allocations familiales en faveur des salariés du 24 juin 1961 et par ses modifications ultérieures.
 Art. 4.06 Assurance-maladie
 a) Assurance perte de salaire
-Pour les cas de maladie, en lieu et place du droit au salaire pour un temps limité (article 324 a CO), est instituée une assurance-maladie obligatoire pour tous les travailleurs.
+Pour les cas de maladie, en lieu et place du droit au salaire pour un temps limité (article 324a CO), est instituée une assurance-maladie obligatoire pour tous les travailleurs.
 Les indemnités journalières couvrent le 80% du salaire brut en cas de maladie dès le troisième jour ouvrable pour lequel le médecin ou le chiropraticien atteste une incapacité de
 travail. Les indemnités sont calculées en fonction du salaire individuel du travailleur et selon l’horaire normal de travail prévu à la convention collective.
 La durée des prestations est de 720 jours dans l’espace de 900 jours consécutifs.
 Dans les cas de maladie ayant fait l’objet d’une réserve, la durée des prestations sera ramenée aux normes admises par les tribunaux de prud’hommes pour les cas de maladie.
-Moyennant versement régulier à la Caisse de compensation des contributions mises à leur charge, les employeurs sont libérés de toute obligation découlant de l’article 324 a CO
+Moyennant versement régulier à la Caisse de compensation des contributions mises à leur charge, les employeurs sont libérés de toute obligation découlant de l’article 324a CO
 en cas de maladie, même si le travailleur a négligé de s’assurer.
 Pour le surplus, le règlement de l’assurance est applicable.
 En cas d’accident reconnu par la CNA, l’assurance paie, sans supplément de prime, 80% du salaire brut dès la survenance de l’accident et les deux premiers jours suivant le jour
@@ -780,8 +781,8 @@ La prime pour l’assurance des accidents non professionnels est à la charge du
 Art. 4.09 Assurance 2 e pilier
 Tout le personnel d’exploitation doit être assuré pour l’assurance 2 e pilier avec les conditions suivantes :
 – cotisation d’au moins 11% calculée sur le salaire AVS total pour toutes les classes d’âge de travailleurs dès le 1 er janvier qui suit le 17 e anniversaire;
-
 – la part de cotisation payée par l’employeur est, pour chaque travailleur, au moins égale à la part de cotisation versée par le travailleur;
+
 – libération du paiement des cotisations pour les assurés invalides ou en maladie-accident pendant plus de 90 jours civils consécutifs.
 Outre les minima légaux, les prestations doivent être les suivantes :
 – rente d’invalidité : le capital-épargne simulé au jour de la retraite, sans intérêts et converti au taux admis par le Conseil fédéral;
@@ -880,8 +881,8 @@ Toutes les personnes physiques ou morales employant des travailleurs de la profe
 signataires de la convention sont affiliées d’office à la Caisse de compensation.
 En outre, tout employeur qui participe à titre individuel à la convention collective peut également être rattaché à la Caisse de compensation des associations patronales signataires.
 Toutes contestations relatives aux droits et obligations des personnes ou sociétés astreintes à contribuer à la Caisse seront tranchées sur la base des statuts, règlements et décisions
-
 de cette institution.
+
 Dans la mesure où ses affiliés contribuent au fonds de compensation et aux frais d’administration de la Caisse en proportion des salaires payés par eux ou des heures de travail
 effectuées par leurs travailleurs, la Caisse les couvre pour les prestations assumées vis-à-vis des travailleurs, à teneur des articles cités ci-dessus.
 En cas de suspension de paiement des prestations décidée par leur Caisse, les entreprises assurent directement le paiement des vacances à leurs travailleurs d’exploitation durant
@@ -998,30 +999,27 @@ J 1 50.28
 Convention collective de travail pour le métier de ferblantier et installateur sanitaire dans le canton de
 Genève
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+09.06.2006
+
+01.01.2007
+
+25.07.2007
+16.01.2008
+21.01.2009
+
+01.09.2007
+01.03.2008
+01.03.2009
+
 a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
 fête légale et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 3.01
-25.07.2007
-01.09.2007
-—
-2007 640
-—
-57
-1.
 2. n.t. : 3.01
-16.01.2008
-01.03.2008
-—
-A venir
-—
-61
-2.
-
-Date
-d'adoption
-09.06.2006
-
-Entrée en
-vigueur
-01.01.2007
+3. n.t. : 3.01
