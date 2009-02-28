@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2009-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090203-de-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 3. Februar 2009)
+vom 7. Dezember 1998
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1085,8 +1085,8 @@ Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. II Abs. 1 der V vom 9. Juni
 V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V
 des EVD vom 22. Sept. 2008 (AS 2008 4491), vom 19. Sept. 2008 (AS 2008 4519),
-Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559) und Ziff. I der V des BLW vom
-23. Jan. 2009, in Kraft seit 1. Febr. 2009 (AS 2009 485).
+Ziff. IV Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559) und Ziff. I der V des BLW
+vom 20. Febr. 2009, in Kraft seit 1. März 2009 (AS 2009 871).
 
 17
 
@@ -1177,7 +1177,6 @@ je 100 kg brutto:
 2099
 3011
 3019
-3091
 
 18
 
@@ -1191,7 +1190,6 @@ je 100 kg brutto:
 1368.00
 109.00
 2212.00
-159.00
 
 Ergänzender Text
 
@@ -1210,6 +1208,7 @@ Ergänzender Text
 
 (Fr.)
 
+3091
 3099
 0202. 1011
 1019
@@ -1262,8 +1261,8 @@ Ergänzender Text
 1021
 1029
 1091
-1099
 
+159.00
 2212.00
 94.00
 758.00
@@ -1316,7 +1315,6 @@ Ergänzender Text
 153.00
 919.00
 109.00
-919.00
 
 19
 
@@ -1332,6 +1330,7 @@ brutto
 [1]
 (Fr.)
 
+1099
 2110
 2190
 2210
@@ -1384,10 +1383,10 @@ brutto
 9931
 9941
 9951
-9961
 
 20
 
+919.00
 110.00
 153.00
 190.00
@@ -1440,7 +1439,6 @@ brutto
 30.00
 30.00
 30.00
-30.00
 
 Ergänzender Text
 
@@ -1459,6 +1457,7 @@ Ergänzender Text
 
 (Fr.)
 
+9961
 9971
 9981
 0504. 0039
@@ -1488,6 +1487,7 @@ Ergänzender Text
 9011
 9019
 
+30.00
 30.00
 30.00
 0.50
@@ -2322,7 +2322,7 @@ gedruckt
 Tarif-Nr. Zollansatz
 [1]
 
-0505.9011
+505.9011
 0511.9919
 0713.1011
 0713.1092
@@ -2384,16 +2384,16 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-1.25 *
+1.25
 45.90
 0.00
 0.00
-12.00 *
+14.00 *
 0.25
 0.95
 28.35
-15.00
-20.00 *
+14.00 *
+20.00
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2448,28 +2448,28 @@ Tarif-Nr. Zollansatz
 10.00
 0.35
 1.10
-8.00
+11.00 *
 0.00
 0.00
 4.00
 10.00
+14.00 *
+14.00 *
 15.00
-15.00
-15.00 *
 8.50
 17.00
-0.90 *
+0.90
 43.00
 21.00
 0.95
 3.35
-0.35 *
+0.40 *
 0.95
 12.00
-16.00
-0.45
 18.00 *
-20.00
+0.40 *
+18.00
+19.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2528,9 +2528,9 @@ Tarif-Nr. Zollansatz
 8.00
 10.00
 0.00
+1.40 *
+1.40 *
 1.50
-1.50
-1.50 *
 0.50
 2.55
 45.90
@@ -2541,8 +2541,8 @@ Tarif-Nr. Zollansatz
 0.95
 0.00
 0.35
-1.60
-20.00
+1.80 *
+19.00 *
 23.00
 4.85
 
@@ -2608,7 +2608,7 @@ Tarif-Nr. Zollansatz
 51.50
 3.90
 42.00
-5.00 *
+5.00
 5.25
 0.95
 3.35
@@ -2617,9 +2617,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-17.00
-19.00
-20.00
+16.00 *
+21.00 *
+19.00 *
 
 916.01
 
@@ -2739,7 +2739,7 @@ Tarif-Nr. Zollansatz
 14.00
 1.00
 3.00
-15.00
+18.00 *
 15.00
 
 Tarif-Nr. Zollansatz
@@ -2802,19 +2802,19 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
-20.00
-21.00 *
+19.00 *
+21.00
 1.00
-20.00
-22.00
-20.00
-26.00
+19.00 *
+21.00 *
+19.00 *
+25.00 *
 18.00
 2.00
-25.00
+24.00 *
 88.55
 13.00
-11.00
+14.00 *
 0.00
 0.00
 10.35
@@ -2855,8 +2855,8 @@ Tarif-Nr. Zollansatz
 20.00
 0.00
 0.00
-0.00
 2.00 *
+2.00
 0.00
 
 Tarif-Nr. Zollansatz
@@ -2971,9 +2971,9 @@ Tarif-Nr. Zollansatz
 1.20
 6.00
 14.00
-4.00
-0.00
-0.00
+2.00 *
+2.00 *
+2.00 *
 0.00
 
 Tarif-Nr. Zollansatz
@@ -3037,13 +3037,13 @@ Tarif-Nr. Zollansatz
 1504.3010
 
 26.00
-18.00 *
-22.00
+18.00
 21.00 *
-21.00 *
+21.00
+21.00
 25.00
-21.00 *
-19.00
+21.00
+18.00 *
 25.00
 68.70
 13.00
@@ -3089,8 +3089,8 @@ Tarif-Nr. Zollansatz
 10.00
 0.00
 0.00
-0.00
-0.00
+2.00 *
+2.00 *
 0.00
 
 29
@@ -3140,16 +3140,16 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 34.00
-14.00 *
+10.00 *
 15.00
 0.00
-1.00 *
+3.00 *
 0.00
 0.00
 8.00
 0.00
 7.00
-1.00 *
+1.00
 13.00
 12.00
 0.00
@@ -3198,7 +3198,7 @@ Tarif-Nr. Zollansatz
 0.00
 34.00
 9.00
-3.00 *
+5.00 *
 0.00
 0.00
 14.00
@@ -3206,10 +3206,10 @@ Tarif-Nr. Zollansatz
 8.00
 5.00
 1.00
-1.00 *
+1.00
 2.00
 7.00
-168.30
+168.3
 18.00
 0.00
 
@@ -3260,12 +3260,12 @@ Tarif-Nr. Zollansatz
 23.00
 8.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
 6.00
-2.00 *
-11.40 *
+6.00 *
+11.35 *
 24.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -3320,11 +3320,11 @@ Tarif-Nr. Zollansatz
 12.00
 6.00
 0.00
-5.00
+2.00 *
 11.00
 0.00
-11.40 *
-11.40 *
+11.35 *
+11.35 *
 0.00
 
 916.01
@@ -4004,6 +4004,8 @@ brutto
 [1]
 (Fr.)
 
+Ergänzender Text
+
 0713. 5015
 5018
 1209. 1090
@@ -4030,11 +4032,16 @@ brutto
 0.50
 0.00
 
+Keine GEB erforderlich
+Keine GEB erforderlich
+
 9100
 
 0.00
 
-Ergänzender Text
+GEB erforderlich für Samen von Tomaten sowie von
+Zichorien der Typengruppe Radicchio rosso der Art
+Cichorium intybus L. Partim
 
 Keine GEB erforderlich
 Keine GEB erforderlich
@@ -4044,11 +4051,6 @@ Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
 Keine GEB erforderlich
-Keine GEB erforderlich
-Keine GEB erforderlich
-GEB erforderlich für Samen von Tomaten sowie von
-Zichorien der Typengruppe Radicchio rosso der Art
-Cichorium intybus L. Partim
 
 [1] Vom Generaltarif abweichende Zollansätze sind kursiv und fett gedruckt
 
@@ -4275,11 +4277,9 @@ brutto
 9099
 
 4.–
-
 [1]
 
 909.–
-
 [1]
 
 Ergänzender Text
@@ -4584,10 +4584,6 @@ Zolltarifnummer
 
 0813.
 
-4081
-4092
-5012
-
 1002.
 1003.
 1004.
@@ -4607,10 +4603,6 @@ Zolltarifnummer
 Fr. je 100 kg
 
 5092
-
-39.00
-50.00
-
 9011
 
 Kaffeeschalen und -häutchen
@@ -4735,6 +4727,9 @@ Mischungen mehr als 40 % ganze Pflaumen und gesamthaft
 nicht mehr als 20 % Aprikosen und/oder Kernobst enthaltend
 Andere, Früchte der Nr. 0813.4081 bis 0813.4099 enthaltend
 
+4081
+4092
+5012
 5021
 
 0901.
@@ -4747,6 +4742,8 @@ Zugleich Schwellenpreis
 39.00
 39.00
 50.00
+50.00
+39.00
 50.00
 
 Agrareinfuhrverordnung
@@ -4796,9 +4793,6 @@ Zolltarifnummer
 1107.
 
 1108.
-
-1021
-2021
 
 Warenbezeichnung
 
@@ -4883,8 +4877,6 @@ trockenen Hülsenfrüchten der Nr. 0713
 Sagomark, von Wurzeln oder Knollen der Nr. 0714
 Mehl und Griess von Erzeugnissen des Kapitels 8
 
-44.00
-46.00
 46.00
 44.00
 56.00
@@ -4921,6 +4913,12 @@ Reisstärke
 42.00
 42.00
 44.00
+
+1021
+2021
+
+44.00
+46.00
 
 43
 
@@ -5049,7 +5047,6 @@ Anderes Mehl von Ölsaaten/ölhaltigen Früchten, ausgenommen
 Senfmehl
 
 57.00
-57.00
 
 1010
 2911
@@ -5100,6 +5097,8 @@ Zugleich Schwellenpreis
 
 48.00
 48.00
+
+57.00
 
 Agrareinfuhrverordnung
 
@@ -5187,7 +5186,6 @@ Andere aus Wollfett stammende Fettstoffe, einschliesslich
 Lanolin (raffiniert)
 
 66.00
-84.00
 
 0011
 
@@ -5195,10 +5193,6 @@ Andere tierische Fette und Öle weder ausgeschmolzen noch
 anders ausgezogen
 Andere tierische Fette und Öle, roh
 Andere (raffiniert)
-
-41.00
-66.00
-84.00
 
 1010
 9011
@@ -5234,6 +5228,10 @@ Sojaölfraktionen mit höherem Schmelzpunkt (partiell hydriert/
 fraktioniert)
 Andere (raffiniert)
 
+84.00
+41.00
+66.00
+84.00
 66.00
 104.00
 84.00
@@ -5399,6 +5397,9 @@ Sojaöl epoxidiert (raffiniert)
 Andere ungeniessbare Mischungen tierischer/pflanzlicher Fette
 und Öle
 
+66.00
+84.00
+
 2991
 1514.
 
@@ -5430,8 +5431,7 @@ Landwirtschaft
 84.00
 
 84.00
-66.00
-84.00
+
 66.00
 
 Agrareinfuhrverordnung
@@ -5559,6 +5559,11 @@ Andere
 Rübenschnitzel
 Schlempe getrocknet
 
+41.00
+57.00
+37.00
+38.00
+
 0010
 
 Sojaschrot/-kuchen (44%)
@@ -5594,11 +5599,6 @@ Raps- oder Rübsenschrot/-kuchen
 Warenbezeichnung
 
 916.01
-
-41.00
-57.00
-37.00
-38.00
 
 34.00
 
@@ -6089,8 +6089,8 @@ davon Rindfleisch der unter 05.711,
 des GATT im Sinne einer Mindestmenge siehe dazu Beilage 19 zum
 Genfer Protokoll (1979),
 SR 0.632.231.53
-davon sogenanntes US-Style-Beef:
 0201. 2091
+davon sogenanntes US-Style-Beef:
 3091
 
 05.711
@@ -6265,10 +6265,10 @@ Blasenschinken und Lachsschinken
 Inbegriffen im präferenziellen Zollkontingent 301 von 3715 t netto gemäss Freihandelsverordnung vom 8. März 200271
 Übriges:
 von Geflügel, inkl. Geflügelkonserven 0207. 1110
-und Schlachtnebenprodukte von
 1210
-Geflügel
+und Schlachtnebenprodukte von
 1311
+Geflügel
 1321
 1481
 1491
@@ -6295,8 +6295,8 @@ Geflügel
 1602. 3110
 3210
 3910
-vom Schwein, inkl. Pâté, Fleisch0103. 9120
-granulat zur Suppenherstellung und
+0103. 9120
+vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
 9220
 Schlachtschweine (Freizonen)
 0203. 1191
@@ -6418,9 +6418,6 @@ ex 0403. 9091
 0404. 9081
 0405. 2011
 2019
-
-300
-
 0405. 1011
 1091
 9010
@@ -6441,10 +6438,10 @@ ex
 9039
 9061
 
-100
-
+300
 200
 
+100
 2 624
 [7]
 [8]
@@ -6548,8 +6545,8 @@ Vogeleier in der Schale, davon
 0407. 0010
 Konsumeier
 0407. 0010
-Verarbeitungseier für die Nahrungs0407. 0010
-mittelindustrie
+0407. 0010
+Verarbeitungseier für die Nahrungsmittelindustrie
 Verarbeitungseier für die Nahrungs0407. 0010
 mittelindustrie für 200872
 Es dürfen ausschliesslich Eier importiert
