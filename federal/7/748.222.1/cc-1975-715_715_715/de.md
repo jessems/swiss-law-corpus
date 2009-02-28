@@ -4,65 +4,66 @@ sr: "748.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/715_715_715"
 title: "Verordnung des UVEK vom 25. März 1975 über die nicht europaweit geregelten oder vereinheitlichten Ausweise des Flugpersonals"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20070101-de-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/715_715_715/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-715_715_715-20090301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Reglement des UVEK
-über die Ausweise für Flugpersonal
+Verordnung des UVEK
+über die Ausweise für Flugpersonal1
 
 748.222.1
 
-(RFP)1
-vom 25. März 1975 (Stand am 19. Dezember 2006)
+(RFP)2
+vom 25. März 1975 (Stand am 1. März 2009)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation2,
-gestützt auf die Artikel 60–63 des Bundesgesetzes vom 21. Dezember 19483
+Kommunikation3,
+gestützt auf die Artikel 60–63 des Bundesgesetzes vom 21. Dezember 19484
 über die Luftfahrt (Luftfahrtgesetz),
-gestützt auf die Artikel 24–29 der Verordnung vom 14. November 19734
-über die Luftfahrt (LFV),
+gestützt auf die Artikel 24–29 der Luftfahrtverordnung vom 14. November 19735,6
 verordnet:
 
 A. Allgemeine Bestimmungen
-Art. 15
+Art. 17
 Geltungsbereich
 
-1 Dieses Reglement regelt die Erteilung von Flugausweisen für das
+1 Diese Verordnung8 regelt die Erteilung von Flugausweisen für das
 
-Führen von Flugzeugen und Hubschraubern, die nicht in der Verordnung vom 14. April 19996 über die JAR-FCL-Lizenzen zum Führen
+Führen von Flugzeugen und Hubschraubern, die nicht in der Verordnung vom 14. April 19999 über die JAR-FCL-Lizenzen zum Führen
 von Flugzeugen und Hubschraubern (VJAR-FCL) geregelt werden. Es
 regelt namentlich:
-a.7 die Erteilung von Bewilligungen an Flugzeugpiloten für
+a.10 die Erteilung von Bewilligungen an Flugzeugpiloten für
 Schleppflüge, das Absetzen von Fallschirmspringern, Kunstflug und Landungen im Gebirge;
-b.8 Bewilligungen für Hubschrauberpiloten für Landungen im
+b.11 Bewilligungen für Hubschrauberpiloten für Landungen im
 Gebirge und Abflüge bei Boden- und Hochnebel;
-c.
 
-Ausweise für Segelflieger, Ballonfahrer, Navigatoren, Bordtechniker und Bordradiotelefonisten.
-
-2 Die Gültigkeit und die Erneuerung von Flugausweisen, die nach die-
-
-sem Reglement ausgestellt wurden und unter die VJAR-FCL fallen,
-werden ab Inkrafttreten dieser Verordnung von dieser geregelt.
 AS 1975 715
 1
-Fassung gemäss Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
 2
+Fassung gemäss Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
+3
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
-3
-SR 748.0
 4
-SR 748.01
+SR 748.0
 5
-Eingefügt durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
+SR 748.01
 6
-SR 748.222.2
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
 7
-Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
+Eingefügt durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
 8
+Ausdruck gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741). Diese Änd. ist im ganzen Erlass berücksichtigt.
+9
+SR 748.222.2
+10
+Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
+11
 Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 
 1
@@ -71,7 +72,15 @@ Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 
 Luftfahrt
 
-Art. 1a9
+c.
+
+Ausweise für Segelflieger, Ballonfahrer, Navigatoren, Bordtechniker und Bordradiotelefonisten.
+
+2 Die Gültigkeit und die Erneuerung von Flugausweisen, die nach die-
+
+ser Verordnung ausgestellt wurden und unter die VJAR-FCL fallen,
+werden ab Inkrafttreten der VJAR-FCL von dieser geregelt.12
+Art. 1a13
 I. Ausstellung
 und Entzug
 der Ausweise
@@ -82,8 +91,8 @@ Einholung
 
 Drehflüglern, Segelflugzeugen, Ballonen und Luftschiffen, Bordradiotelefonisten, Navigatoren und Bordtechniker sowie Personen, die Flugpersonal ausbilden wollen, brauchen zur Ausübung ihrer Tätigkeit eine
 persönliche Erlaubnis des Bundesamtes für Zivilluftfahrt; vorbehalten
-bleibt Artikel 40 der Verordnung vom 18. September 199510 über die
-Lufttüchtigkeit von Luftfahrzeugen (VLL).11 12
+bleibt Artikel 40 der Verordnung vom 18. September 199514 über die
+Lufttüchtigkeit von Luftfahrzeugen (VLL).15 16
 2 Wer sich als Führer von Flugzeugen, Hubschraubern und anderen
 
 Drehflüglern, Segelflugzeugen, Ballonen und Luftschiffen sowie als
@@ -93,36 +102,25 @@ vom Bundesamt für Zivilluftfahrt bewilligten oder anerkannten Schule
 stattfinden. Einweisungen und Umschulungen können zudem in einem
 vom Bundesamt für Zivilluftfahrt hiezu bewilligten oder anerkannten
 Flugbetriebsunternehmen durchgeführt werden. Einweisungen auf
-Segelflugzeuge und Ballone können ausserhalb einer Schule stattfinden.13
+Segelflugzeuge und Ballone können ausserhalb einer Schule stattfinden.17
 3 Die
 
 Erlaubnis zum Führen von Flugzeugen und Hubschraubern
-sowie die Erlaubnis für Navigatoren und für Bordtechniker gilt gleichzeitig als Lernausweis für Segelflieger und Ballonfahrer.14 Die Erlaubnis zum Führen von Segelflugzeugen gilt als Lernausweis für Ballonfahrer und die Erlaubnis zum Ballonfahren als Lernausweis für Segelflieger.15
-4 Die
+sowie die Erlaubnis für Navigatoren und für Bordtechniker gilt gleichzeitig als Lernausweis für Segelflieger und Ballonfahrer.18 Die Erlaubnis zum Führen von Segelflugzeugen gilt als Lernausweis für Ballonfahrer und die Erlaubnis zum Ballonfahren als Lernausweis für Segelflieger.19
 
-Ausweise sollen bei der Ausübung der erlaubnispflichtigen
-Tätigkeit mitgeführt werden.
-Art. 2
-
-2. Voraussetzungen für
-die Erteilung
-a. Allgemein
-
-9
-10
-11
 12
 13
 14
 15
+16
+17
+18
+19
 
 2
 
-1 Die Ausweise werden nur Personen erteilt, welche das Mindestalter
-
-erreicht haben und körperlich tauglich sowie geistig und charakterlich
-geeignet sind.
-
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
 Ursprünglich Art. 1.
 SR 748.215.1
 Fassung des Satzes gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit
@@ -140,6 +138,20 @@ Ausweise für Flugpersonal
 
 748.222.1
 
+4 Die
+
+Ausweise sollen bei der Ausübung der erlaubnispflichtigen
+Tätigkeit mitgeführt werden.
+Art. 2
+
+2. Voraussetzungen für
+die Erteilung
+a. Allgemein
+
+1 Die Ausweise werden nur Personen erteilt, welche das Mindestalter
+
+erreicht haben und körperlich tauglich sowie geistig und charakterlich
+geeignet sind.
 2 Wer sich um einen Ausweis bewirbt, hat zudem in einer Prüfung
 
 nachzuweisen, dass er die nötigen Fachkenntnisse besitzt.
@@ -147,9 +159,12 @@ nachzuweisen, dass er die nötigen Fachkenntnisse besitzt.
 
 haben, kann das Bundesamt für Zivilluftfahrt den Nachweis verlangen,
 dass an der Ausstellung, der Erweiterung oder der Erneuerung eines
-Ausweises ein genügendes Interesse besteht.16
+Ausweises ein genügendes Interesse besteht.20
 Art. 3
 b. Mindestalter
+
+20
+21
 
 1 Das Mindestalter für den Erwerb eines Ausweises beträgt:
 
@@ -182,31 +197,11 @@ e.
 
 21 Jahre für:
 1. Linienpiloten,
-2. Träger aller Lehrberechtigungen.17
-
-1bis Der Bewerber muss im Zeitpunkt der Flugprüfung das vorgeschriebene Mindestalter für den Erhalt des nachgesuchten Ausweises
-erreicht haben.18
-2 Minderjährige, die sich um einen Ausweis bewerben, haben ihrem
-
-Gesuch die Zustimmung des gesetzlichen Vertreters beizulegen.
-Art. 4
-c. Körperliche
-Tauglichkeit und
-geistige Eignung
-
-16
-17
-18
-
-1 Wer sich um einen Lernausweis zum Führen von Flugzeugen, Hub-
-
-schraubern, Segelflugzeugen, Ballonen oder um einen provisorischen
+2. Träger aller Lehrberechtigungen.21
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
 3
@@ -215,25 +210,67 @@ Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Jul
 
 Luftfahrt
 
+1bis Der Bewerber muss im Zeitpunkt der Flugprüfung das vorgeschriebene Mindestalter für den Erhalt des nachgesuchten Ausweises
+erreicht haben.22
+2 Minderjährige, die sich um einen Ausweis bewerben, haben ihrem
+
+Gesuch die Zustimmung des gesetzlichen Vertreters beizulegen.
+Art. 4
+c. Körperliche
+Tauglichkeit und
+geistige Eignung
+
+1 Wer sich um einen Lernausweis zum Führen von Flugzeugen, Hub-
+
+schraubern, Segelflugzeugen, Ballonen oder um einen provisorischen
 Ausweis für Bordtechniker und Navigatoren bewirbt, hat sich vorgängig durch einen Vertrauensarzt des Bundesamtes für Zivilluftfahrt auf
 seine körperliche Tauglichkeit und geistige Eignung hin untersuchen
-zu lassen. Führer von Flugzeugen und Hubschraubern sowie Bordtechniker und Navigatoren haben sich dieser Untersuchung zudem vor
-jeder Ausweiserneuerung zu unterziehen.19
-1bis Wird
+zu lassen. Führer von Segelflugzeugen nach Vollendung ihres
+60. Altersjahres, Führer von Flugzeugen und Helikoptern sowie Bordtechniker und Navigatoren haben sich dieser Untersuchung zudem vor
+jeder Ausweiserneuerung zu unterziehen.23 24
+1bis Wird anlässlich einer ärztlichen Untersuchung festgestellt, dass der
+Ausweisträger nicht mehr im bisherigen Umfang tauglich ist zum
+Führen von gewissen Luftfahrzeugen, so gelten alle seine Ausweise
+auch ohne formellen Entzug nicht mehr. Der Vertrauensarzt kann
+jedoch bestimmte Tätigkeiten ausdrücklich bewilligen.25
+1ter Bestehen Gründe zur Annahme, dass die Tauglichkeit sich in den
 
-anlässlich einer periodischen Kontrolluntersuchung festgestellt, dass die Tauglichkeit zum Führen von Flugzeugen und Hubschraubern nicht mehr gegeben ist, so gilt auch ein Ausweis für das
-Segelfliegen oder Ballonfahren nur noch, wenn der Vertrauensarzt
-diese Aktivität ausdrücklich bewilligt hat.20
-
+nächsten Jahren verschlechtern könnte, so schränkt der Arzt die Geltungsdauer seines Attestes ein.26
 2 Die erste Untersuchung und die periodischen Kontrolluntersuchun-
 
 gen sind, ausser wenn triftige Gründe bestehen, vom gleichen Vertrauensarzt durchzuführen.
 3 Das Bundesamt für Zivilluftfahrt kann ausnahmsweise von Bewer-
 
-bern, die im Ausland wohnen, Zeugnisse von Ärzten, die im betreffenden Staat zu fliegerärztlichen Untersuchungen ermächtigt sind,
-annehmen, sofern diese Untersuchungen den Normen der Internationalen Zivilluftfahrt-Organisation entsprechen.
+bern, die im Ausland wohnen, Zeugnisse von Ärzten, die im betreffenden Staat zu fliegerärztlichen Untersuchungen ermächtigt sind, annehmen, sofern diese Untersuchungen den Normen der Internationalen
+Zivilluftfahrt-Organisation entsprechen.
+
+22
+23
+24
+25
+
+26
+
+4
+
+Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft
+seit 1. März 2009 (AS 2009 741).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
+(AS 1980 1963).
+Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963). Fassung
+gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 Art. 5
-d. Charakterliche 1–2...21
+d. Charakterliche 1–2…27
 Eignung
 3 Das Bundesamt für Zivilluftfahrt kann die Erteilung eines Ausweises
 
@@ -252,30 +289,9 @@ wenn er trunk- oder rauschgiftsüchtig ist oder
 
 wenn er wegen eines Verbrechens oder Vergehens zu einer
 Freiheitsstrafe oder wiederholt wegen Übertretungen verurteilt
-worden ist.22
+worden ist.28
 
-4 ...23
-
-19
-20
-21
-22
-23
-
-4
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1963).
-Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1963).
-Aufgehoben durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
-Fassung des dritten Striches gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft
-seit 1. Jan. 1986 (AS 1985 1908).
-Aufgehoben durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
-
-Ausweise für Flugpersonal
-
-748.222.1
+4 …29
 
 Art. 6
 e. Ausbildung
@@ -287,7 +303,8 @@ dung auf und erlässt ergänzende Weisungen über die Fähigkeitsprüfungen.
 2 Wenn die Vorbildung des Bewerbers es rechtfertigt, kann das Bun-
 
 desamt für Zivilluftfahrt ausnahmsweise eine verkürzte Ausbildung
-zulassen sowie eine Prüfung nach einem abgekürzten Verfahren anordnen.
+zulassen sowie eine Prüfung nach einem abgekürzten Verfahren
+anordnen.
 3 Das Bundesamt für Zivilluftfahrt kann im Ausland abgelegte Prüfun-
 
 gen anerkennen, wenn sie nach Normen der Internationalen Zivilluftfahrt-Organisation durchgeführt wurden.
@@ -296,43 +313,25 @@ gen anerkennen, wenn sie nach Normen der Internationalen Zivilluftfahrt-Organisa
 desamt für Zivilluftfahrt das Zusammenlegen von Prüfungen gestatten,
 die für den Erwerb verschiedener Stufen von Führerausweisen von
 Motorpiloten erforderlich sind.
-Art. 6a24
+Art. 6a30
 f. Ausnahmen
+
+27
+28
+29
+30
 
 Das Bundesamt für Zivilluftfahrt kann in begründeten Fällen, namentlich um Härtefälle abzuwenden oder der technischen Entwicklung
 Rechnung zu tragen, Abweichungen von einzelnen Bestimmungen
-dieses Reglements bewilligen oder anordnen. Es kann Ausnahmen
+dieser Verordnung bewilligen oder anordnen. Es kann Ausnahmen
 befristen und mit Auflagen oder Bedingungen versehen.
-Art. 7
 
-g. Militärflieger
-aa. Allgemein25
-
-1 Für aktive schweizerische Militärflieger ist die Untersuchung durch
-
-einen Vertrauensarzt des Bundesamtes für Zivilluftfahrt nicht erforderlich, wenn sie ein gleichwertiges Zeugnis des militärischen fliegerärztlichen Instituts über ihre Flugtauglichkeit beibringen.
-2 Aktive schweizerische Militärflieger brauchen keinen Auszug aus
-
-dem Zentralstrafregister vorzulegen.
-Art. 826
-bb. Erwerb von
-Ausweisen für
-Motorpiloten
-
-24
-25
-26
-
-1 Die Träger des Militärfliegerbrevets (Flugzeug oder Hubschrauber)
-
-können den entsprechenden Privatpilotenausweis, den beschränkten
-Berufspilotenausweis oder den Berufspilotenausweis und ihre Erweiterungen ohne Flugprüfung erwerben, sofern sie die übrigen Bedingungen nach diesem Reglement erfüllen.
-
+Aufgehoben durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
+Fassung des dritten Striches gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft
+seit 1. Jan. 1986 (AS 1985 1908).
+Aufgehoben durch Art. 13 der V des UVEK vom 14. April 1999 über die
+JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2).
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
 5
@@ -341,13 +340,32 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 
 Luftfahrt
 
+Art. 7
+g. Militärflieger
+aa. Allgemein31
+
+1 Für aktive schweizerische Militärflieger ist die Untersuchung durch
+
+einen Vertrauensarzt des Bundesamtes für Zivilluftfahrt nicht erforderlich, wenn sie ein gleichwertiges Zeugnis des militärischen fliegerärztlichen Instituts über ihre Flugtauglichkeit beibringen.
+2 Aktive schweizerische Militärflieger brauchen keinen Auszug aus
+
+dem Zentralstrafregister vorzulegen.
+Art. 832
+bb. Erwerb von
+Ausweisen für
+Motorpiloten
+
+1 Die Träger des Militärfliegerbrevets (Flugzeug oder Hubschrauber)
+
+können den entsprechenden Privatpilotenausweis, den beschränkten
+Berufspilotenausweis oder den Berufspilotenausweis und ihre Erweiterungen ohne Flugprüfung erwerben, sofern sie die übrigen Bedingungen nach dieser Verordnung erfüllen.
 2 Militärpilotenanwärter,
 
 die ihre Ausbildung nicht beendet haben,
-können sich die erhaltene fliegerische Ausbildung unter der Bedingung, dass diese den Anforderungen dieses Reglements entspricht, für
+können sich die erhaltene fliegerische Ausbildung unter der Bedingung, dass diese den Anforderungen dieser Verordnung entspricht, für
 den Erwerb eines Pilotenausweises (Flugzeug oder Hubschrauber)
 anrechnen lassen. Die entsprechende Flugprüfung kann erlassen werden, wenn eine gleichwertige Prüfung während der militärischen Ausbildung bestanden wurde.
-Art. 927
+Art. 933
 
 cc. Erwerb von
 Fluglehrer-Ausweisen
@@ -355,32 +373,44 @@ Fluglehrer-Ausweisen
 Die aktiven Militärfluglehrer können den Fluglehrer-Ausweis der entsprechenden Kategorie erwerben, sofern sie an einem vom Bundesamt
 für Zivilluftfahrt durchgeführten oder delegierten und überwachten
 Kaderkurs mit Erfolg teilgenommen haben und sofern sie die übrigen
-Bedingungen nach diesem Reglement erfüllen.
-Art. 1028
+Bedingungen nach dieser Verordnung erfüllen.
+Art. 1034
 Art. 11
 
 3. Form der
 Ausweise
 
+31
+32
+33
+34
+
+6
+
 Die persönliche Erlaubnis wird erteilt als:
-a.29 Lernausweis für Personen, die sich als Motorpilot, Hubschrauberpilot, Segelflieger oder Ballonfahrer ausbilden lassen wollen;
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+a.35 Lernausweis für Personen, die sich als Motorpilot, Hubschrauberpilot, Segelflieger oder Ballonfahrer ausbilden lassen wollen;
 b.
 
 provisorischer Ausweis für Personen, die sich als Navigator
 oder Bordtechniker ausbilden lassen wollen;
 
-c.30 beschränkter Privatpilotenausweis, Ausweis für Privatpiloten,
+c.36 beschränkter Privatpilotenausweis, Ausweis für Privatpiloten,
 beschränkter Berufspilotenausweis, Ausweis für Berufspiloten,
 Linienpiloten, Privat-Hubschrauberpiloten, Berufs-Hubschrauberpiloten, Segelflieger, Bordradiotelefonisten, Navigatoren,
 Bordtechniker und Ballonfahrer;
-
-27
-28
-29
-30
-
-6
-
 d.
 
 Lehrausweis für Personen, die Luftfahrtpersonal ausbilden
@@ -388,23 +418,12 @@ wollen;
 
 e.
 
-Erweiterung oder Sonderbewilligung für besondere in diesem
-Reglement aufgeführte Tätigkeiten;
+Erweiterung oder Sonderbewilligung für besondere in dieser
+Verordnung aufgeführte Tätigkeiten;
 
 f.
 
 kurzfristige Erlaubnis;
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
-
-Ausweise für Flugpersonal
-
-748.222.1
 
 g.
 
@@ -432,6 +451,9 @@ binnen einer bestimmten Frist eine neue Prüfung besteht.
 Art. 13
 b. Zusammenfassende Eintragung
 
+35
+36
+
 Eine zusammenfassende Eintragung ist zulässig:
 a.
 
@@ -440,28 +462,10 @@ bis zu einem höchstzulässigen Fluggewicht von 2500 kg; für
 Flugzeuge
 – ohne besondere Vorrichtungen,
 – mit Landeklappen,
-– mit Verstellpropeller,
-– mit Einziehfahrwerk
-wird sie vorgenommen, sobald der Pilot die Prüfung für den
-Erwerb eines Ausweises oder eine Umschulung nach Artikel
-85 Absatz 1 auf einem derart ausgerüsteten Flugzeug oder eine
-Umschulung auf einem derart ausgerüsteten Motorsegler
-bestanden hat;
 
-b.31 im Privatpilotenausweis sowie im beschränkten Berufspilotenausweis für alle zweimotorigen Flugzeuge mit Kolbenmotoren
-bis zu einem höchstzulässigen Fluggewicht von 2500 kg,
-sobald der Pilot die Prüfung zum Erwerb eines Ausweises oder
-eine Umschulung nach Artikel 85 Absatz 1 bestanden hat;
-c.32 im Berufspilotenausweis für alle einmotorigen Flugzeuge mit
-Kolbenmotoren bis zu einem höchstzulässigen Fluggewicht
-von 5700 kg; ferner, sobald der Pilot die Prüfung zum Erwerb
-31
-32
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
 
 7
 
@@ -469,6 +473,24 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 
 Luftfahrt
 
+–
+–
+
+mit Verstellpropeller,
+mit Einziehfahrwerk
+
+wird sie vorgenommen, sobald der Pilot die Prüfung für den
+Erwerb eines Ausweises oder eine Umschulung nach Artikel
+85 Absatz 1 auf einem derart ausgerüsteten Flugzeug oder eine
+Umschulung auf einem derart ausgerüsteten Motorsegler
+bestanden hat;
+b.37 im Privatpilotenausweis sowie im beschränkten Berufspilotenausweis für alle zweimotorigen Flugzeuge mit Kolbenmotoren
+bis zu einem höchstzulässigen Fluggewicht von 2500 kg,
+sobald der Pilot die Prüfung zum Erwerb eines Ausweises oder
+eine Umschulung nach Artikel 85 Absatz 1 bestanden hat;
+c.38 im Berufspilotenausweis für alle einmotorigen Flugzeuge mit
+Kolbenmotoren bis zu einem höchstzulässigen Fluggewicht
+von 5700 kg; ferner, sobald der Pilot die Prüfung zum Erwerb
 eines Ausweises oder eine Umschulung nach Artikel 85
 Absatz 1 auf einem mehrmotorigen Flugzeug mit Kolbenmotoren bestanden hat, für alle ein- und mehrmotorigen Flugzeuge
 mit Kolbenmotoren bis zu einem höchstzulässigen Fluggewicht von 5700 kg;
@@ -476,31 +498,43 @@ d.
 
 im Linienpilotenausweis für alle ein- und mehrmotorigen Flugzeuge mit Kolbenmotoren bis zu einem höchstzulässigen Fluggewicht von 5700 kg;
 
-e.33 im Ausweis für Motor- oder Hubschrauberpiloten für die vom
+e.39 im Ausweis für Motor- oder Hubschrauberpiloten für die vom
 Bundesamt für Zivilluftfahrt bezeichneten Luftfahrzeugmuster
 mit ähnlichen Eigenschaften, sobald der Pilot auf einem solchen Muster die Prüfung für den Erwerb eines Ausweises oder
 eine Umschulung bestanden hat;
-ebis.34 im Ausweis für Motorpiloten für Flugzeuge der Klasse Ecolight, sobald der Pilot auf einem derartigen Flugzeug die Prüfung (Skilltest) bestanden hat oder, sofern er im Besitze der
+ebis.40 im Ausweis für Motorpiloten für Flugzeuge der Klasse Ecolight, sobald der Pilot auf einem derartigen Flugzeug die Prüfung (Skilltest) bestanden hat oder, sofern er im Besitze der
 Eintragung für einmotorige Flugzeuge mit Kolbenmotor ist,
 eine Einweisung absolviert hat; die Gültigkeitsdauer und die
 Erneuerung richten sich nach Artikel 57f;
-f.35 im Motorpilotenausweis und im Segelfliegerausweis für alle
+
+37
+38
+39
+40
+
+8
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Eingefügt durch Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523). Fassung
+gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+f.41 im Motorpilotenausweis und im Segelfliegerausweis für alle
 gewöhnlichen Motorsegler, sobald der Pilot auf einem solchen
 Motorsegler die Fähigkeitsprüfung nach den Artikeln 161 und
 162 bestanden hat; die Bestimmungen von Artikel 146 bleiben
 vorbehalten;
-g.36 im Segelfliegerausweis für alle gewöhnlichen Segelflugzeuge
+g.42 im Segelfliegerausweis für alle gewöhnlichen Segelflugzeuge
 einschliesslich der motorgetriebenen Segelflugzeuge nach
 Artikel 146;
-
-33
-34
-35
-36
-37
-
-8
-
 h.
 
 im Ballonfahrerausweis für alle Freiballone mit Gasfüllung
@@ -508,21 +542,7 @@ oder für alle Heissluftballone;
 
 i.
 
-...37
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Eingefügt durch Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523). Fassung
-gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
-
-Ausweise für Flugpersonal
-
-748.222.1
+…43
 
 Art. 14
 c. Sonderfälle
@@ -531,7 +551,7 @@ c. Sonderfälle
 
 Sondermuster von Luftfahrzeugen, für Wasserflugzeuge und
 Amphibienflugzeuge sowie für Flugzeuge mit Turbopropeller- oder
-Strahlantrieb ist ein Einzeleintrag erforderlich.38
+Strahlantrieb ist ein Einzeleintrag erforderlich.44
 
 2 Besondere Weisungen des Bundesamtes für Zivilluftfahrt für Erpro-
 
@@ -557,9 +577,32 @@ b.
 mit der Führung des betreffenden Luftfahrzeuges vertraut ist
 und dessen Ausrüstung und Flugeigenschaften kennt.
 
-1bis 39 Der Träger eines Ausweises für Motorpiloten mit zusammenfassender Eintragung für einmotorige Flugzeuge mit Kolbenmotoren
+1bis 45 Der Träger eines Ausweises für Motorpiloten mit zusammenfassender Eintragung für einmotorige Flugzeuge mit Kolbenmotoren
 (SEP) ist auch berechtigt, Flugzeuge der Klasse Ecolight zu führen,
-wenn er eine entsprechende Einweisung absolviert hat. Die Einweisung richtet sich sinngemäss nach den Bestimmungen der JARFCL 140.
+wenn er eine entsprechende Einweisung absolviert hat. Die Einweisung richtet sich sinngemäss nach den Bestimmungen der JARFCL 146.
+41
+42
+43
+44
+45
+46
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Eingefügt durch Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
+Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
+
+9
+
+748.222.1
+
+Luftfahrt
+
 2 Der Träger eines Ausweises für Motorpiloten darf als verantwort-
 
 licher Pilot Passagiere oder Fallschirmspringer mitführen, wenn er auf
@@ -570,31 +613,14 @@ bis zu einem höchstzulässigen Fluggewicht von 2500 kg, gelten als ein
 Muster.
 3 Für gewerbsmässige Flüge bleiben die besonderen Bestimmungen
 
-für den Einsatz der Flugbesatzungsmitglieder nach Ziffer 9.6 der Verordnung vom 23. November 197341 über die Betriebsregeln im
+für den Einsatz der Flugbesatzungsmitglieder nach Ziffer 9.6 der Verordnung vom 23. November 197347 über die Betriebsregeln im
 gewerbsmässigen Luftverkehr vorbehalten.
 4 Der Träger
 
 –
 
-38
-39
-40
-41
-
 einer Berechtigung, Piloten einzuweisen, umzuschulen oder in
 der Gebirgslandetechnik auszubilden,
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Eingefügt durch Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
-Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
-SR 748.127.1
-
-9
-
-748.222.1
-
-Luftfahrt
 
 –
 
@@ -629,42 +655,38 @@ bleiben die besonderen Gültigkeitserfordernisse für gewisse Erweiterungen und 
 2 Die Erweiterungen werden vom Bundesamt für Zivilluftfahrt oder
 
 von den hiezu ermächtigten Aufsichtsorganen in die Ausweise eingetragen.
+
+47
+
+10
+
+SR 748.127.1
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 3 Die Sonderbewilligungen werden durch das Bundesamt für Zivil-
 
 luftfahrt in Form von Einlagen zu den Ausweisen abgegeben.
-Art. 1742
+Art. 1748
 6. Gültigkeit
 der Ausweise
 a. Dauer
 
-42
-43
-
-10
-
 1 Die Gültigkeitsdauer der Ausweise beträgt:
 
-a.43 4 Jahre für die Motorfluglehrer-, Hubschrauberfluglehrer-,
+a.49 4 Jahre für die Motorfluglehrer-, Hubschrauberfluglehrer-,
 Segelfluglehrer- und Ballonfahrlehrerausweise, für den Ausweis für Bordradiotelefonisten und die Berechtigungen, eine
 Umschulung oder eine Einweisung durchzuführen, sowie für
 die Berechtigungen, Motorpiloten (Flugzeug) in der Gebirgslandetechnik auszubilden;
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
 b.
-
-748.222.1
 
 2 Jahre für die Lernausweise und die Ausweise für Privatpiloten, Privat-Hubschrauberpiloten, Segelflieger und Ballonfahrer, für den beschränkten Berufspilotenausweis sowie für die
 provisorischen Ausweise;
 
-c.44 1 Jahr für die Ausweise für Berufspiloten, Berufs-Hubschrauberpiloten und Linienpiloten unter 40 Jahren sowie für Navigatoren und Bordtechniker;
-d.45 6 Monate für die Ausweise für Berufspiloten, Berufs-Hubschrauberpiloten und Linienpiloten vom 40. Altersjahr an.
+c.50 1 Jahr für die Ausweise für Berufspiloten, Berufs-Hubschrauberpiloten und Linienpiloten unter 40 Jahren sowie für Navigatoren und Bordtechniker;
+d.51 6 Monate für die Ausweise für Berufspiloten, Berufs-Hubschrauberpiloten und Linienpiloten vom 40. Altersjahr an.
 2 Massgebend für die Gültigkeitsdauer ist das Datum auf dem ärzt-
 
 lichen Tauglichkeitsattest; ist für den Erwerb oder die Erneuerung
@@ -681,28 +703,13 @@ Absatz 1 Buchstabe d sind nach ihrem Ablauf noch während 18 Monaten als beschr�
 
 4 Die Gültigkeit der Ausweise für Berufspiloten, Berufs-Hubschrau-
 
-berpiloten und Linienpiloten sowie der Berechtigung für Instrumentenfluglehrer, Linienpilotenfluglehrer und zur Ausübung einer Sachverständigentätigkeit für diese Ausweiskategorien erlischt in jedem
-Fall, sobald der Träger das 65. Altersjahr vollendet hat.46
-5 Die Berechtigung zur Ausübung einer Lehr- oder Sachverständigen-
+berpiloten und Linienpiloten sowie der Berechtigung für Instrumentenfluglehrer, Linienpilotenfluglehrer und zur Ausübung einer Sach48
+49
+50
+51
 
-tätigkeit für die übrigen Ausweiskategorien, die Berechtigung, eine
-Umschulung oder eine Einweisung durchzuführen, sowie die Berechtigung, Motorpiloten (Flugzeug) in der Gebirgslandetechnik auszubilden, erlöschen in jedem Fall, sobald der Träger das 70. Altersjahr vollendet hat.47
-6 Die
-
-Gültigkeitsdauer der Sonderbewilligung für Instrumentenflug
-(Flugzeug und Hubschrauber) beträgt:
-a.
-
-44
-45
-46
-47
-
-6 Monate für Sonderbewilligungen mit der Berechtigung zu
-Instrumenten-Anflügen der Kategorie II oder III;
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
@@ -716,12 +723,29 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 
 Luftfahrt
 
+verständigentätigkeit für diese Ausweiskategorien erlischt in jedem
+Fall, sobald der Träger das 65. Altersjahr vollendet hat.52
+5 Die Berechtigung zur Ausübung einer Sachverständigentätigkeit für
+
+die übrigen Ausweiskategorien erlischt in jedem Fall, sobald der
+Ausweisträger das 70. Altersjahr vollendet hat. Die Berechtigung zur
+Ausübung einer Lehrtätigkeit für das Ballonfahren sowie für deren
+Einweisung erlischt ebenfalls zu diesem Zeitpunkt.53
+6 Die
+
+Gültigkeitsdauer der Sonderbewilligung für Instrumentenflug
+(Flugzeug und Hubschrauber) beträgt:
+a.
+
+6 Monate für Sonderbewilligungen mit der Berechtigung zu
+Instrumenten-Anflügen der Kategorie II oder III;
+
 b.
 
 12 Monate für Sonderbewilligungen mit der Berechtigung zu
 Instrumenten-Anflügen der Kategorie I.
 
-Art. 1848
+Art. 1854
 b. Verkürzung
 der Gültigkeitsdauer
 
@@ -739,25 +763,87 @@ setzungen für die Erteilung eines Ausweises erfüllt sind, eine kurzfristige Er
 Tätigkeit auszuüben.
 2 Die Erlaubnis gilt bis zur Ausstellung des Ausweises, höchstens aber
 
-während 60 Tagen und nur innerhalb der Schweiz.49
+während 60 Tagen und nur innerhalb der Schweiz.55
 Art. 20
 d. Beschränkung
 der Rechte und
 Überprüfung der
 Tauglichkeit
 
+52
+53
+54
+55
+56
+
+12
+
 1 Der Träger eines Ausweises hat auf jede erlaubnispflichtige Tätigkeit
 
 zu verzichten, solange er in seiner Leistungsfähigkeit so beeinträchtigt
 ist, dass die Flugsicherheit oder die Sicherheit beim Ballonfahren nicht
-mehr gewährleistet ist.50
-2 Ist für die Erneuerung des Ausweises ein ärztliches Tauglichkeitsat-
+mehr gewährleistet ist.56
 
-test erforderlich, so muss der Träger bei Krankheiten oder Unfällen,
-die eine Arbeitsunfähigkeit von mehr als 20 Tagen zur Folge haben,
-sich einer neuen fliegerärztlichen Untersuchung unterziehen; das neue
-Attest ist vor Wiederaufnahme der erlaubnispflichtigen Tätigkeit dem
-Bundesamt für Zivilluftfahrt zuzustellen.51
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908.)
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908.)
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+1bis Er darf keine Medikamente einnehmen, weder solche mit noch
+solche ohne Verschreibungspflicht, wenn nicht ausgeschlossen werden
+kann, dass deren Einnahme Nebenwirkungen verursachen kann, welche die sichere Ausübung der fliegerischen Tätigkeit gefährden könnten.57
+2 Der Träger eines Ausweises hat sich in folgenden Situationen einer
+
+neuen fliegerärztlichen Untersuchung oder einer Beratung bei einem
+Vertrauensarzt des Bundesamtes für Zivilluftfahrt zu unterziehen:
+a.
+
+wo es für die Erneuerung von Ausweisen vorgeschrieben ist
+(Art. 4 Abs. 1);
+
+b.
+
+bei Unfällen oder Krankheiten, die eine Arbeitsunfähigkeit
+oder eine Fluguntauglichkeit von mehr als 20 Tagen zur Folge
+haben, sowie bei gesundheitlichen Störungen, welche zu einer
+plötzlichen Beeinträchtigung der sicheren erlaubnispflichtigen
+Tätigkeit führen können;
+
+c.
+
+bei einer regelmässigen Einnahme von Medikamenten;
+
+d.
+
+bei Zweifeln, ob Medikamente die sichere Ausübung der fliegerischen Tätigkeit gefährden könnten (Abs. 1bis);
+
+e.
+
+bei einer Hospitalisierung oder einem Spitalaufenthalt von
+über 12 Stunden;
+
+f.
+
+nach einem chirurgischen oder einem anderen invasiven Eingriff;
+
+g.
+
+wenn das Tragen von Sehhilfen notwendig ist;
+
+h.
+
+bei einer länger dauernden Verschlechterung des Gesundheitszustandes.58
+
 3 Das
 
 Bundesamt für Zivilluftfahrt kann bei begründeten Zweifeln
@@ -767,26 +853,26 @@ jederzeit eine Nachprüfung der körperlichen Tauglichkeit, der geistigen und ch
 
 Anforderungen nicht mehr genügt, so darf er die durch den Ausweis
 erteilten Rechte nicht mehr ausüben.
+5 Träger von Ausweisen, deren ärztliche Tauglichkeitsatteste abgelau-
 
-48
-49
-50
-51
+fen sind, dürfen ohne neues Attest ihre Rechte nicht ausüben.59
 
-12
+57
+58
+59
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908.)
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908.)
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+Eingefügt durch Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
 
-Ausweise für Flugpersonal
+13
 
 748.222.1
+
+Luftfahrt
 
 Art. 21
 e. Erneuerung
@@ -795,7 +881,7 @@ aa. Allgemein
 1 Das Bundesamt für Zivilluftfahrt oder die dazu ermächtigten Auf-
 
 sichtsorgane erneuern die Ausweise auf Gesuch hin, wenn der Träger
-eine ausreichende praktische Tätigkeit nachweist und, soweit vorgeschrieben, ein neues ärztliches Tauglichkeitsattest vorlegt.52
+eine ausreichende praktische Tätigkeit nachweist und, soweit vorgeschrieben, ein neues ärztliches Tauglichkeitsattest vorlegt.60
 2 Die zur Erneuerung eines Ausweises oder einer Sonderbewilligung
 
 vorgeschriebene praktische Tätigkeit muss im Zeitpunkt des Erneuerungsgesuches ausgeführt sein.
@@ -805,7 +891,7 @@ als in Artikel 17 vorgesehen, genügt eine im gleichen Verhältnis verkürzte pr
 4 Die Erneuerung eines Ausweises kann verweigert werden, wenn ein
 
 Grund für den Entzug des Ausweises besteht.
-Art. 2253
+Art. 2261
 bb. Nachholen
 der Übung oder
 des Instrumentenkontrollfluges
@@ -814,8 +900,8 @@ des Instrumentenkontrollfluges
 
 den und Landungen, so kann das Bundesamt für Zivilluftfahrt einen
 Ausweis um höchstens 3 Monate verlängern, um dem Träger zu
-ermöglichen, die fehlenden Leistungen nachzuholen; ist für die
-Erneuerung des Ausweises ein ärztliches Tauglichkeitsattest vorzulegen, so ist dies auch für die Verlängerung erforderlich.54
+ermöglichen, die fehlenden Leistungen nachzuholen; ist für die Erneuerung des Ausweises ein ärztliches Tauglichkeitsattest vorzulegen, so
+ist dies auch für die Verlängerung erforderlich.62
 2 Kann der Kontrollflug, der für die Erneuerung der Sonderbewilli-
 
 gung für Instrumentenflug vorgeschrieben ist, wegen besonderer
@@ -824,10 +910,12 @@ und die Übung des Trägers im Instrumentenflug, so kann das Bundesamt für Zivi
 höchstens 2 Monate verlängern, um dem Träger zu ermöglichen, den
 fehlenden Kontrollflug nachzuholen. In jedem Fall beträgt die verlängerte Gültigkeitsdauer vom letzten Kontrollflug an gerechnet höchstens:
 
-52
-53
-54
-55
+60
+61
+62
+63
+
+14
 
 a.
 
@@ -837,7 +925,7 @@ Instrumenten-Anflügen der Kategorie II oder III;
 b.
 
 14 Monate für Sonderbewilligungen mit der Berechtigung zu
-Instrumenten-Anflügen der Kategorie I.55
+Instrumenten-Anflügen der Kategorie I.63
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1963).
@@ -848,11 +936,9 @@ Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 
 Fassung des letzten Satzes gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft
 seit 1. Jan. 1986 (AS 1985 1908).
 
-13
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 Art. 23
 cc. Fehlende
@@ -875,11 +961,13 @@ Bundesamt für Zivilluftfahrt ausgestellten Übungserlaubnis ist.
 
 ses auf bestimmte Zeit ausgestellt, wenn sie ein neues Arztzeugnis
 vorlegen und ihre Erfahrung es rechtfertigt. Sie berechtigt zur Tätigkeit unter Aufsicht eines Lehrers innerhalb der Schweiz.
-5 Den
+5 Den Trägern eines abgelaufenen Segelfliegerausweises, welche das
 
-Trägern eines abgelaufenen Ausweises für Segelflieger und
-Ballonfahrer wird die entsprechende Übungserlaubnis ohne Arztzeugnis ausgestellt.56 Gültige Ausweise der vorgenannten Kategorien gelten nicht als Zulassungsausweis zur praktischen Prüfung für Flugzeuge
-und Hubschrauber nach Absatz 1.57
+60. Altersjahr noch nicht vollendet haben, wird die entsprechende
+Übungserlaubnis ohne ärztliches Tauglichkeitsattest ausgestellt.
+Ballonfahrern wird die Übungserlaubnis ebenfalls ohne ärztliches
+Tauglichkeitsattest ausgestellt. Ausweise der vorgenannten Kategorien
+gelten nicht als Zulassungsausweis zur praktischen Prüfung für Flugzeuge und Hubschrauber nach Absatz 1.64
 Art. 24
 dd. Fehlendes
 ärztliches Zeugnis
@@ -888,38 +976,36 @@ Ist der Träger eines Ausweises wegen aussergewöhnlicher Umstände
 nicht in der Lage, rechtzeitig ein neues Arztzeugnis vorzulegen, so
 kann das Bundesamt für Zivilluftfahrt die Gültigkeitsdauer des Ausweises um höchstens 6 Monate verlängern, vorausgesetzt, dass der
 Träger eine ausreichende praktische Tätigkeit nachweist.
+Art. 25
 
 7. Ausländische
 Ausweise
 
+64
+
+65
+
 1 Ausländer und schweizerische Staatsangehörige, die einen gültigen
 
-Art. 25
-
-56
-57
-58
-
-14
-
 Ausweis eines Mitgliedstaates der Internationalen Zivilluftfahrt-Organisation (ICAO) besitzen, sind berechtigt, in der Schweiz auf schweizerisch immatrikulierten Luftfahrzeugen Ausbildungsflüge am Doppelsteuer bei einer vom Bundesamt für Zivilluftfahrt bewilligten oder
-anerkannten Schule durchzuführen.58
+anerkannten Schule durchzuführen.65
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1963).
+Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963). Fassung
+gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+15
 
 748.222.1
+
+Luftfahrt
 
 1bis Ausländer sowie schweizerische Staatsangehörige mit Wohnsitz im
 Ausland sind zudem berechtigt, gelegentliche nichtgewerbsmässige
 Sichtflüge bei Tag auf schweizerisch immatrikulierten Luftfahrzeugen
-innerhalb der Schweiz durchzuführen, wenn sie einen gültigen Ausweis eines Mitgliedstaates der ICAO besitzen.59
+innerhalb der Schweiz durchzuführen, wenn sie einen gültigen Ausweis eines Mitgliedstaates der ICAO besitzen.66
 2 Ausländern ist die gelegentliche Ausübung einer erlaubnispflichtigen
 
 Tätigkeit an Bord schweizerischer Luftfahrzeuge im Ausland gestattet,
@@ -933,7 +1019,7 @@ zu erfüllenden Bedingungen fest.
 
 angehörigen von ausländischen Staaten erteilt worden sind, entscheidet
 das Bundesamt für Zivilluftfahrt im Einzelfall.
-5 ...60
+5 …67
 
 Art. 26
 8. Ersatz
@@ -952,8 +1038,10 @@ Einschränkung
 des Geltungsbereiches eines
 Ausweises
 
-59
-60
+66
+67
+
+16
 
 1 Das Bundesamt für Zivilluftfahrt kann den befristeten, unbefristeten
 
@@ -977,11 +1065,9 @@ Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Jul
 (AS 1997 1393).
 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
 
-15
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 d.
 
@@ -992,10 +1078,8 @@ e.
 wenn bekannt wird, dass einer der in Artikel 5 Absatz 3
 erwähnten Ablehnungsgründe vorliegt;
 
-f.
-
-in Anwendung von Artikel 92 des Luftfahrtgesetzes.
-
+f.68 in Anwendung von Artikel 92 des Luftfahrtgesetzes vom
+21. Dezember 194869.
 2 Allfällig verfügte Einschränkungen des Geltungsbereiches werden im
 
 Ausweis eingetragen.
@@ -1010,45 +1094,49 @@ praktischen Prüfung zusammen.
 
 ist, auf amtlichem Formular an das Bundesamt für Zivilluftfahrt zu
 richten; war die Ausbildung zu überwachen, so muss der Bewerber
-von der dafür verantwortlichen Schule oder, im Falle von Umschulungen, von dem dafür verantwortlichen Flugbetriebsunternehmen empfohlen sein.61
+von der dafür verantwortlichen Schule oder, im Falle von Umschulungen, von dem dafür verantwortlichen Flugbetriebsunternehmen empfohlen sein.70
 3 Die
 
 theoretischen Prüfungen müssen bestanden sein, bevor der
-Bewerber zu den praktischen Prüfungen antritt.62 Die in den theoretischen Prüfungen gestellten Fragen müssen den Richtlinien des Bundesamtes für Zivilluftfahrt entsprechen.
+Bewerber zu den praktischen Prüfungen antritt.71 Die in den theoretischen Prüfungen gestellten Fragen müssen den Richtlinien des Bundesamtes für Zivilluftfahrt entsprechen.
 
 3bis Ist ein Fach schon bei einer anderen theoretischen Prüfung nach
 nicht weniger strengen Massstäben geprüft worden, kann die Prüfung
-in diesem Fach erlassen werden.63
+in diesem Fach erlassen werden.72
 4 Die Bewerber werden zu den praktischen Prüfungen nur zugelassen,
 
 wenn sie im Besitz eines Lernausweises, eines andern Ausweises nach
 Artikel 1 Absatz 3 oder eines als gleichwertig anerkannten ausländischen Ausweises sind. Sie müssen die für den Erwerb des Ausweises
 erforderliche praktische Tätigkeit vor der Prüfung ausgeführt haben,
 ausser wenn das Bundesamt für Zivilluftfahrt eine Ausnahme gestattet.
-5 Kann die nötige Erfahrung nicht nachgewiesen werden oder liegt sie
 
-zu weit zurück, so kann das Bundesamt für Zivilluftfahrt besondere
-Zulassungsbedingungen festlegen.
-6 ...64
+68
+69
+70
+71
+72
 
-61
-62
-63
-64
-
-16
-
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+SR 748.0
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+17
 
 748.222.1
+
+Luftfahrt
+
+5 Kann die nötige Erfahrung nicht nachgewiesen werden oder liegt sie
+
+zu weit zurück, so kann das Bundesamt für Zivilluftfahrt besondere
+Zulassungsbedingungen festlegen.
+6 …73
 
 Art. 29
 2. Durchführung
@@ -1062,7 +1150,7 @@ digen, welche die Prüfungen abzunehmen haben, und setzt gegebenenfalls besonder
 
 Leistungen oder Eigenschaften erheblich von den üblichen Normen
 abweichen, so kann das Bundesamt für Zivilluftfahrt angemessene
-Änderungen der in diesem Reglement vorgeschriebenen Prüfungsprogramme anordnen.65
+Änderungen der in dieser Verordnung vorgeschriebenen Prüfungsprogramme anordnen.74
 3 Die
 
 für die Ausbildung Verantwortlichen bereiten die Prüfungen
@@ -1094,29 +1182,29 @@ kann die Zustellungsfrist für bestimmte Prüfungskategorien verlängern.
 
 ein Bewerber eine theoretische Prüfung in mehr als der
 Hälfte der Prüfungsfächer nicht, so ist die gesamte theoretische Prüfung zu wiederholen. Werden bei den praktischen Prüfungen die
-Bedingungen nicht erfüllt, so bestimmt das Bundesamt für Zivilluftfahrt, ob der Bewerber die ganze praktische Prüfung neu zu bestehen
-oder ob er sich nur einer Teilnachprüfung zu unterziehen hat.
+Bedingungen nicht erfüllt, so bestimmt das Bundesamt für Zivilluft-
 
-3 Besteht ein Bewerber eine theoretische oder eine praktische Prüfung
+73
+74
 
-zum Erwerb oder zur Erweiterung eines Ausweises zum dritten Mal
-nicht, so muss er die ganze betreffende Prüfung wiederholen.66 Das
-65
-66
+18
 
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
 
-17
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
+fahrt, ob der Bewerber die ganze praktische Prüfung neu zu bestehen
+oder ob er sich nur einer Teilnachprüfung zu unterziehen hat.
+3 Besteht ein Bewerber eine theoretische oder eine praktische Prüfung
 
-Bundesamt für Zivilluftfahrt kann zudem seine Eignung durch psychologische oder psychiatrische Untersuchung abklären lassen.67
-Art. 3268
+zum Erwerb oder zur Erweiterung eines Ausweises zum dritten Mal
+nicht, so muss er die ganze betreffende Prüfung wiederholen.75 Das
+Bundesamt für Zivilluftfahrt kann zudem seine Eignung durch psychologische oder psychiatrische Untersuchung abklären lassen.76
+Art. 3277
 4. Gültigkeitsdauer
 
 1 Eine Fähigkeitsprüfung muss innerhalb von 36 Monaten, vom Zeit-
@@ -1127,28 +1215,27 @@ Zivilluftfahrt fest, welche der bereits bestandenen Teilprüfungen der
 Bewerber wiederholen muss.
 2 Über die Gültigkeit der Theorieprüfung zum Erwerb des Linienpilo-
 
-tenausweises entscheidet das Bundesamt für Zivilluftfahrt im Einzelfall.69
+tenausweises entscheidet das Bundesamt für Zivilluftfahrt im Einzelfall.78
 Art. 33
 5. Allgemeine
 Bestimmungen
 für Flugprüfungen
 
-67
-68
-69
-70
-
-18
+75
+76
+77
+78
+79
 
 Für die Durchführung und Bewertung von Flugprüfungen gelten folgende allgemeine Bestimmungen:
-a.70 Prüfungen, bei welchen wegen eines Führungsfehlers des
+a.79 Prüfungen, bei welchen wegen eines Führungsfehlers des
 Bewerbers das verwendete Luftfahrzeug beschädigt oder die
 Flugsicherheit beeinträchtigt wird, gelten als misslungen;
 b.
 
-Schreiben dieses Reglement oder Richtlinien des Bundesamtes
-für Zivilluftfahrt über die mitzuführende Zuladung nichts vor,
-so wird diese durch den Sachverständigen bestimmt.
+schreiben diese Verordnung oder Richtlinien des Bundesamtes für Zivilluftfahrt über die mitzuführende Zuladung
+nichts vor, so wird diese durch den Sachverständigen
+bestimmt.
 
 c.
 
@@ -1156,32 +1243,40 @@ Der Bewerber hat die Prüfungsflüge allein oder mit dem Sachverständigen an Bo
 – wenn für die Führung des Luftfahrzeuges ein zweiter Pilot
 vorgeschrieben ist;
 – wenn es sich um eine Instrumentenflugprüfung handelt;
-– wenn der Sachverständige anordnet, dass ein Fluglehrer
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+19
+
+748.222.1
+
+Luftfahrt
+
+–
+–
+
+wenn der Sachverständige anordnet, dass ein Fluglehrer
 zur Kontrolle am Doppelsteuer mitfliegt;
-– wenn der Sachverständige bei Flügen mit dem Fluglehrer
+wenn der Sachverständige bei Flügen mit dem Fluglehrer
 am Doppelsteuer erlaubt, dass weitere Flugschüler mitgeführt werden.
 
 d.
 
-Für jede Übung sind, wenn in diesem Reglement nichts anderes vorgeschrieben ist, zwei Versuche gestattet.
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
+Für jede Übung sind, wenn in dieser Verordnung nichts anderes vorgeschrieben ist, zwei Versuche gestattet.
 
 e.
 
-748.222.1
-
 Ziellandungen mit Flugzeugen, Motorseglern oder Segelflugzeugen sind in einwandfreier Weise auf einer vorgeschriebenen Ziellandefläche durchzuführen, wobei das Luftfahrzeug
-den Boden nicht ausserhalb dieser Fläche berühren darf.71
+den Boden nicht ausserhalb dieser Fläche berühren darf.80
 Während des Ausrollens oder Ausgleitens des Luftfahrzeuges
 muss die Richtung ohne wesentliche Abweichungen beibehalten werden. Kein Teil des Luftfahrzeuges darf seitlich aus der
 Ziellandefläche herausragen.
@@ -1195,7 +1290,7 @@ III. Übungsnachweis
 radiotelefonisten-Ausweises muss seine Tätigkeit in einer vom Bundesamt für Zivilluftfahrt herausgegebenen oder genehmigten Unterlage
 aufzeichnen.
 1bis Die Aufzeichnungen der Tätigkeiten an Bord von Flugzeugen im
-Allgemeinen, von Flugzeugen der Klasse Ecolight, von Segelflugzeugen, von Helikoptern sowie von Ballonen sind in einer jeweils eigenständigen Unterlage zu machen.72
+Allgemeinen, von Flugzeugen der Klasse Ecolight, von Segelflugzeugen, von Helikoptern sowie von Ballonen sind in einer jeweils eigenständigen Unterlage zu machen.81
 2 Mit
 
 den Aufzeichnungen werden die vorgeschriebenen Übungen
@@ -1206,30 +1301,21 @@ Bundesamtes für Zivilluftfahrt verantwortlich.
 3 Die
 
 Aufzeichnungen sind aufzubewahren und auf Verlangen den
-Aufsichtsorganen vorzulegen.73
+Aufsichtsorganen vorzulegen.82
 
-Art. 3574
+Art. 3583
 2. Flugzeit
+
+80
+81
+82
+83
+
+20
 
 Jeder Flug ist mit der Flugzeit (Block to block time), d. h. mit der
 Gesamtzeit zwischen der erstmaligen Fortbewegung des Luftfahrzeuges zum Zweck des Abfluges und dem Stillstand nach Beendigung des
 Fluges, aufzuzeichnen.
-Art. 36
-
-3. Berechnungsregeln
-a. Gegenseitige
-Anrechnung
-von unterschiedlichen
-Leistungen
-
-71
-72
-73
-74
-
-Für den Erwerb und die Erneuerung eines Ausweises, einer Erweiterung oder einer Sonderbewilligung ist die gegenseitige Anrechnung
-von Motorflug-, Hubschrauber-, Segelflug- und Motorseglerleistungen
-sowie von Gasballon- und Heissluftballonfahrten zulässig, soweit dies
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
@@ -1239,14 +1325,23 @@ Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-19
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
+Art. 36
+3. Berechnungsregeln
+a. Gegenseitige
+Anrechnung
+von unterschiedlichen
+Leistungen
 
-die besonderen Bestimmungen dieses Reglements ausdrücklich vorsehen.
-Art. 3775
+Für den Erwerb und die Erneuerung eines Ausweises, einer Erweiterung oder einer Sonderbewilligung ist die gegenseitige Anrechnung
+von Motorflug-, Hubschrauber-, Segelflug- und Motorseglerleistungen
+sowie von Gasballon- und Heissluftballonfahrten zulässig, soweit dies
+die besonderen Bestimmungen dieser Verordnung ausdrücklich vorsehen.
+Art. 3784
+
 b. Anrechnung
 der Flugzeiten
 
@@ -1267,39 +1362,41 @@ anrechnen.
 wortlichen Piloten als zweiter Pilot die Funktionen des verantwortlichen Piloten übernimmt, kann die gesamte in dieser Eigenschaft
 geflogene Flugzeit im Hinblick auf die verlangte Flugzeit für den
 Erwerb eines Pilotenausweises einer höheren Kategorie anrechnen.
-Art. 3876
+Art. 3885
 c. Ausbildungsfahrten mit
 Ballonen
 
 Bei Ausbildungsfahrten mit Ballonen können sowohl der Fahrlehrer
 als auch der Fahrschüler die Fahrzeit und die Landungen voll anrechnen.
-Art. 39
+Art. 3986
 
 IV. Gebühren
 
-75
-76
-77
-
-20
+84
+85
+86
+87
 
 Für die Ausstellung und Erneuerung der Ausweise für Flugpersonal,
 mit Einschluss der Erweiterungen und Sonderbewilligungen, sowie für
-die Fähigkeitsprüfungen werden die in der Gebührenordnung vom
-26. Mai 196777 zum Luftfahrtgesetz festgesetzten Gebühren erhoben.
+die Fähigkeitsprüfungen werden die in der Verordnung vom
+28. September 200787 über die Gebühren des Bundesamtes für Zivilluftfahrt festgesetzten Gebühren erhoben.
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-[AS 1967 901, 1970 153. AS 1976 668 Art. 28]. Heute: in der V vom 25. Sept. 1989 über
-die Gebühren des Bundesamtes für Zivilluftfahrt (SR 748.112.11)
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+SR 748.112.11
 
-Ausweise für Flugpersonal
+21
 
 748.222.1
 
-Art. 4078
+Luftfahrt
+
+Art. 4088
 V. Beschwerde
 
 Gegen die Entscheide des Bundesamtes für Zivilluftfahrt über die
@@ -1314,14 +1411,14 @@ I. Allgemein
 1 Für den Erwerb eines Lernausweises muss der Bewerber die in den
 
 Artikeln 2–5 aufgeführten Voraussetzungen erfüllen.
-2 ...79
+2 …89
 
 Art. 42
 II. Vorprüfung
 
 Zur Feststellung der Eignung kann der Lehrer den Bewerber, sofern
 die Erfordernisse nach Artikel 3 erfüllt sind, folgende Übungen im
-Rahmen einer Schule ausführen lassen:80
+Rahmen einer Schule ausführen lassen:90
 a.
 
 höchstens 20 Flüge am Doppelsteuer mit einem Flugzeug,
@@ -1333,13 +1430,13 @@ höchstens 2 Flugstunden am Doppelsteuer mit einem Hubschrauber;
 
 c.
 
-...81
+…91
 
 d.
 
 höchstens 2 Ballonfahrten.
 
-Art. 4382
+Art. 4392
 III. Rechte
 des Trägers
 
@@ -1351,11 +1448,13 @@ Lernausweis berechtigt den Träger, sich in der Schweiz sowie in den
 Fluginformationsgebiete und im Raum des Flughafens Basel-Mülhausen wie folgt zu betätigen:
 a.
 
-78
-79
-80
-81
-82
+88
+89
+90
+91
+92
+
+22
 
 er darf Ausbildungsflüge mit Flugzeugen, Hubschraubern,
 Segelflugzeugen oder Motorseglern mit dem Fluglehrer am
@@ -1370,11 +1469,9 @@ Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1963).
 
-21
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 sicht des Fluglehrers ausführen; Passagiere darf er nur mitführen, wenn der Fluglehrer am Doppelsteuer mitfliegt;
 b.
@@ -1383,7 +1480,7 @@ er darf Lernfahrten an Bord von Ballonen durchführen;
 
 c.
 
-...83
+…93
 
 d.
 
@@ -1391,21 +1488,21 @@ er darf die Radiotelefonie an Bord von Luftfahrzeugen besorgen für die Verbindu
 Flugsicherung, sofern er eine Einführung in die Verfahren des
 radiotelefonischen Verkehrs erhalten hat und die gebräuchlichen Wendungen kennt.
 
-2 ...84
+2 …94
 3 Der Lernausweis berechtigt nicht zu Flügen im Rahmen öffentlicher
 
-Flugveranstaltungen.85
-Art. 4486
+Flugveranstaltungen.95
+Art. 4496
 IV. Erneuerung
 
 Der Lernausweis kann ohne Übungsnachweis erneuert werden; für die
 Erneuerung ist ein neues ärztliches Tauglichkeitsattest erforderlich,
 wenn der Träger Ausbildungsflüge mit Flugzeugen und Hubschraubern durchführen will.
+Art. 45–4897
 
-V. ...
+V. …
 
-Art. 45–4887
-Art. 4988
+Art. 4998
 VI. Ausbildung
 ohne Lernausweis
 
@@ -1417,18 +1514,15 @@ Art. 50
 I. Privatpilotenausweis
 1. Voraussetzungen für
 die Erteilung
-
-83
-84
-85
-86
-87
-88
-
-22
+93
+94
+95
+96
+97
+98
 
 Für den Erwerb eines Privatpilotenausweises muss der Bewerber den
-allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem die vorgeschriebene Ausbildung erhalten und die Fähigkeitsprüfung bestanden haben.
+allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und aus-
 
 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
@@ -1440,11 +1534,14 @@ Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+23
 
 748.222.1
 
-Art. 5189
+Luftfahrt
+
+serdem die vorgeschriebene Ausbildung erhalten und die Fähigkeitsprüfung bestanden haben.
+Art. 5199
 2. Ausbildungsnachweis
 
 1 Der Bewerber muss vor der Ausstellung eines Privatpilotenausweises
@@ -1475,7 +1572,9 @@ vorgeschriebene praktische Ausbildung durch einen hiezu berechtigten
 Motorfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass
 der Bewerber über die als Privatpilot notwendige operationelle Erfahrung in folgenden Bereichen verfügt:
 
-89
+99
+
+24
 
 a.
 
@@ -1505,18 +1604,16 @@ f.
 
 normale Starte und Landungen und solche mit Seitenwind;
 
-g.
-
-Starte mit maximalen Leistungen (Kurzfeld und Hindernisfreiheit); Kurzfeldlandungen;
-
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-23
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
+g.
+
+Starte mit maximalen Leistungen (Kurzfeld und Hindernisfreiheit); Kurzfeldlandungen;
 
 h.
 
@@ -1538,7 +1635,7 @@ An- und Abflüge sowie Überflüge bei kontrollierten Flugplätzen, Einhalten de
 der Radiotelefonieverfahren und Redewendungen;
 
 m. Einweisungsflüge in die alpinen Verhältnisse.
-Art. 5290
+Art. 52100
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
@@ -1585,13 +1682,8 @@ einer Amtssprache nach Artikel 176.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 5391
+Art. 53101
 b. Flugprüfung
-
-90
-91
-
-24
 
 Die Flugprüfung weist einen der Tätigkeit eines Privatpiloten entsprechenden Schwierigkeitsgrad auf. Der Bewerber muss an Bord eines
 Flugzeuges zeigen, dass er fähig ist:
@@ -1603,18 +1695,22 @@ b.
 
 alle Manöver präzis und mit feiner Steuerführung auszuführen;
 
+100
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+101 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+25
+
+748.222.1
+
+Luftfahrt
+
 c.
 
 sich über das erforderliche Urteilsvermögen und die fliegerischen Fähigkeiten auszuweisen (airmanship);
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
-748.222.1
 
 d.
 
@@ -1634,8 +1730,8 @@ a. Allgemein
 1 Der Träger eines Privatpilotenausweises ist, sofern er die Bedingun-
 
 gen von Artikel 15 Absätze 1 und 2 erfüllt, berechtigt:
-a.92 nichtgewerbsmässige Flüge auszuführen;
-b.93 höchstens 3 Passagiere mitzuführen, es sei denn, er könne
+a.102 nichtgewerbsmässige Flüge auszuführen;
+b.103 höchstens 3 Passagiere mitzuführen, es sei denn, er könne
 100 Flugstunden auf Flugzeugen, wovon 50 Flugstunden als
 verantwortlicher Pilot, nachweisen; daran können bis zu
 50 Hubschrauber-, Segelflug- und Motorseglerstunden angerechnet werden;
@@ -1644,7 +1740,7 @@ c.
 Ausbildungsflüge zum Erwerb einer Erweiterung, einer Sonderbewilligung oder eines Ausweises einer höheren Kategorie
 auszuführen;
 
-d.94 als zweiter Pilot nichtgewerbsmässige Flüge auszuführen; ist
+d.104 als zweiter Pilot nichtgewerbsmässige Flüge auszuführen; ist
 für die Führung des Flugzeuges im AFM ein zweiter Pilot vorgeschrieben, so muss er überdies die Berechtigung für internationale Radiotelefonie (UIT) nach Artikel 174 besitzen.
 2 Der
 
@@ -1665,26 +1761,23 @@ b. Schleppflüge
 gewerbsmässige Schleppflüge durchführen, wenn er unter Aufsicht
 eines dazu berechtigten Motorfluglehrers oder Segelfluglehrers, der
 Träger eines Motorpilotenausweises ist, mit Erfolg wenigstens
-5 Schleppflüge mit Segelflugzeugen ausgeführt hat; die Ausbildung ist
-im Flugbuch zu bestätigen.
-
-92
-93
-94
+102
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+103 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+104 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-25
+26
+
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
-
+5 Schleppflüge mit Segelflugzeugen ausgeführt hat; die Ausbildung ist
+im Flugbuch zu bestätigen.
 2 Die geschleppten Segelflugzeuge müssen bei diesen Ausbildungsflü-
 
 gen von Trägern des Segelfliegerausweises geführt werden.
@@ -1692,8 +1785,10 @@ Art. 56
 c. Absetzen
 von Fallschirmspringern
 
-Ein Privatpilot darf, sofern er die Bedingungen von Artikel 15 Absätze 1 und 2 erfüllt, nichtgewerbsmässige Flüge zum Absetzen von Fallschirmspringern durchführen, wenn er zusätzlich folgende Voraussetzungen erfüllt:
-a.95 Er muss wenigstens 100 Flugstunden auf Flugzeugen, wovon
+Ein Privatpilot darf, sofern er die Bedingungen von Artikel 15
+Absätze 1 und 2 erfüllt, nichtgewerbsmässige Flüge zum Absetzen von
+Fallschirmspringern durchführen, wenn er zusätzlich folgende Voraussetzungen erfüllt:
+a.105 Er muss wenigstens 100 Flugstunden auf Flugzeugen, wovon
 50 Flugstunden als verantwortlicher Pilot nachweisen; daran
 können bis zu 50 Hubschrauber-, Segelflug- und Motorseglerstunden angerechnet werden.
 b.
@@ -1716,35 +1811,32 @@ Art. 57
 zeugnis vorzulegen; ferner sind für die letzten 24 Monate wenigstens
 24 Flugstunden auf Flugzeugen oder Motorseglern nachzuweisen,
 wovon wenigstens 12 Stunden in den letzten 12 Monaten.
-2 ...96
+2 …106
 3 Hubschrauber- und Segelflugstunden können bis zur Hälfte der vor-
 
-geschriebenen Flugstundenzahl angerechnet werden.97
+geschriebenen Flugstundenzahl angerechnet werden.107
 4 Für Privatpiloten mit einer Flugerfahrung von über 700 Stunden auf
 
 Flugzeugen und Motorseglern, woran bis zu 350 Stunden auf Hubschraubern und Segelflugzeugen angerechnet werden können, wird die
-vorgeschriebene Flugstundenzahl auf die Hälfte herabgesetzt.98
+vorgeschriebene Flugstundenzahl auf die Hälfte herabgesetzt.108
 
-95
-96
-97
-98
-
-26
+105
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+106 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963).
+107 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+108 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-Ausweise für Flugpersonal
+27
 
 748.222.1
 
-Art. 57a99
+Luftfahrt
+
+Art. 57a109
 6. Beschränkter
 Privatpilotenausweis
 a. Voraussetzungen für
@@ -1758,13 +1850,13 @@ die Voraussetzungen nach Artikel 5 erfüllen;
 
 b.
 
-den Alterserfordernissen sowie den medizinischen und geistigen Anforderungen für die Erteilung eines Privatpilotenausweises gemäss den Vorschriften von JAR-FCL 1100 und JARFCL 3101 genügen; und
+den Alterserfordernissen sowie den medizinischen und geistigen Anforderungen für die Erteilung eines Privatpilotenausweises gemäss den Vorschriften von JAR-FCL 1110 und JARFCL 3111 genügen; und
 
 c.
 
 die vorgeschriebene Ausbildung absolviert und die Fähigkeitsprüfung bestanden haben.
 
-Art. 57b102
+Art. 57b112
 b. Ausbildungsnachweis
 
 1 Der Bewerber muss vor der Ausstellung eines beschränkten Privat-
@@ -1785,10 +1877,12 @@ vorgeschriebene praktische Ausbildung durch einen hiezu berechtigten
 Motorfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass
 der Bewerber über die als Privatpilot mit beschränkten Rechten notwendige operationelle Erfahrung in folgenden Bereichen verfügt:
 
-99
-100
-101
-102
+109
+110
+111
+112
+
+28
 
 a.
 
@@ -1808,11 +1902,9 @@ Joint Aviation Requirements, Flight Crew Licensing (1: aeroplane).
 Joint Aviation Requirements, Flight Crew Licensing (3: medical).
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 
-27
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 d.
 
@@ -1850,7 +1942,7 @@ k.
 
 Einweisungsflüge in die alpinen Verhältnisse.
 
-Art. 57c103
+Art. 57c113
 c. Fähigkeitsprüfung
 aa. Theoretische
 Prüfung
@@ -1892,13 +1984,11 @@ Grundlagen des Fluges.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 57d104
+Art. 57d114
 bb. Flugprüfung
 
-103
-104
-
-28
+113
+114
 
 Die Flugprüfung weist einen der Tätigkeit eines Privatpiloten mit
 beschränkten Rechten entsprechenden Schwierigkeitsgrad auf. Der
@@ -1914,9 +2004,11 @@ alle Manöver präzis und mit feiner Steuerführung auszuführen;
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 
-Ausweise für Flugpersonal
+29
 
 748.222.1
+
+Luftfahrt
 
 c.
 
@@ -1932,16 +2024,14 @@ jederzeit das Flugzeug so zu beherrschen, dass nie ernsthafte
 Zweifel über das Gelingen eines Verfahrens oder Manövers
 bestehen.
 
-Art. 57e105
+Art. 57e115
 d. Rechte des
 Trägers
 
 Der Träger eines beschränkten Privatpilotenausweises ist, sofern er die
 Bedingungen von Artikel 15 Absätze 1 und 2 erfüllt, berechtigt, auf
 schweizerisch immatrikulierten einmotorigen Flugzeugen mit Kolbenmotor, welche für den Betrieb mit einer Einmannbesatzung zugelassen sind:
-a.106 nichtgewerbsmässige Flüge in den Lufträumen E, F und G
-auszuführen sowie An- und Abflüge auf und von Flugplätzen
-innerhalb von Kontrollzonen des Luftraumes D durchzuführen,
+a.116 nichtgewerbsmässige Flüge in den Lufträumen E, F und G auszuführen sowie An- und Abflüge auf und von Flugplätzen innerhalb von Kontrollzonen des Luftraumes D durchzuführen,
 sofern er über eine Bewilligung der zuständigen Flugverkehrsleitstelle des betroffenen Flugplatzes verfügt;
 b.
 
@@ -1961,45 +2051,43 @@ nichtgewerbsmässige Schleppflüge und Flüge zum Absetzen
 von Fallschirmspringern entsprechend den Artikeln 55 und 56
 auszuführen.
 
-Art. 57f 107
+Art. 57f 117
 e. Gültigkeit und
 Erneuerung
+
+115
+116
+117
 
 1 Die Gültigkeitsdauer und die Erneuerung der im beschränkten Pri-
 
 vatpilotenausweis enthaltenen zusammenfassenden Eintragungen für
 einmotorige Flugzeuge mit Kolbenmotor (SEP) und selbststartende
-Motorsegler (TMG) richten sich nach den Bestimmungen von JARFCL 1108.
-
-105
-106
-107
+Motorsegler (TMG) richten sich nach den Bestimmungen von JARFCL 1118.
 
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435). Fassung
 gemäss Ziff. I der V des UVEK vom 7. Juni 2005 (AS 2005 2523).
-108 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
+118 Joint Aviation Requirements, Flight Crew Licensing (1: Aeroplane).
 
-29
+30
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 2 Die Gültigkeitsdauer und die Erneuerung der zusammenfassenden
 
 Eintragungen für Flugzeuge der Klasse Ecolight richten sich sinngemäss nach den Bestimmungen von JAR-FCL 1 für einmotorige
-Flugzeuge mit Kolbenmotor (SEP).109
-3 Auf
+Flugzeuge mit Kolbenmotor (SEP).119
+3 Auf Flugzeugen der Klasse Ecolight absolvierte Flugstunden, Trai-
 
-Flugzeugen der Klasse Ecolight absolvierte Flugstunden,
-Trainingsflüge, Starts und Landungen können zur Verlängerung der
-zusammenfassenden Eintragungen für einmotorige Flugzeuge mit
-Kolbenmotor (SEP) und selbststartende Motorsegler (TMG) angerechnet werden, sofern es sich nicht um Eintragungen auf einer Lizenz
-gemäss den Bestimmungen von JAR-FCL 1 handelt.110
-
-Art. 57g111
+ningsflüge, Starts und Landungen können zur Verlängerung der
+zusammenfassenden Eintragungen für einmotorige Flugzeuge mit Kolbenmotor (SEP) und selbststartende Motorsegler (TMG) angerechnet
+werden, sofern es sich nicht um Eintragungen auf einer Lizenz gemäss
+den Bestimmungen von JAR-FCL 1 handelt.120
+Art. 57g121
 f. Erwerb eines
 Privatpilotenausweises durch
 Inhaber eines
@@ -2031,11 +2119,9 @@ eines Privatpilotenausweises bestehen.
 
 2 Die zusätzliche Ausbildung beinhaltet:
 
-109
-110
-111
-
-30
+119
+120
+121
 
 a.
 
@@ -2051,33 +2137,35 @@ und während welcher der Bewerber nachweisen muss, dass er
 Erfahrung in den nachfolgenden Bereichen verfügt:
 1. Fliegen ausschliesslich nach Instrumenten, mit Durchführung einer horizontalen 180°-Umkehrkurve,
 2. Überlandflug unter Anwendung der Navigation nach
-Sichtflugreferenzen, der Koppelnavigation und der
-Radionavigationshilfen,
+Sichtflugreferenzen, der Koppelnavigation und der Radionavigationshilfen,
 
 Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 Fassung gemäss Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 
-Ausweise für Flugpersonal
+31
 
 748.222.1
+
+Luftfahrt
 
 3.
 
 An- und Abflüge, sowie Überflüge bei kontrollierten
 Flugplätzen, Einhalten der Verfahren der Flugsicherungsdienste sowie der Radiotelefonieverfahren unter Einschluss der entsprechenden Redewendungen.
 
-Art. 57h112
+Art. 57h122
 g. Beschränkter
-Privatpilotenausweis für selbststartende
+Privatpilotenausweis für
+selbststartende
 Motorsegler und
 Flugzeuge der
 Klasse Ecolight
 
-Die Artikel 57a–57g gelten sinngemäss für den Erwerb und die
-Erneuerung eines beschränkten Privatpilotenausweises für selbststartende Motorsegler (TMG) und für Flugzeuge der Klasse Ecolight.
+Die Artikel 57a–57g gelten sinngemäss für den Erwerb und die Erneuerung eines beschränkten Privatpilotenausweises für selbststartende
+Motorsegler (TMG) und für Flugzeuge der Klasse Ecolight.
 
-Art. 57i113
+Art. 57i123
 7. Besondere
 nationale
 Eintragung für
@@ -2107,23 +2195,23 @@ rechts;
 das Flugzeugmuster zulässt.
 2 Die vom Anfang der ersten Kunstflugfigur bis zum Ende der letzten
 
-gemessenen Zeit soll bei keinem Flug 8 Minuten überschreiten.
+gemessene Zeit soll bei keinem Flug 8 Minuten überschreiten.
 3 Vor jedem Flug muss der Bewerber dem Sachverständigen ein schrift-
 
 liches Programm aushändigen. Der Flug gilt als misslungen, wenn der
 Bewerber von seinem Programm abweicht. Jeder Flug ist mit einer einwandfreien Landung in den ersten 150 m der Landefläche zu beenden.
 
-112
-113
+122
+123
+
+32
 
 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
 Eingefügt durch Ziff. I der V des UVEK vom 22. Sept. 2006 (AS 2006 3935).
 
-31
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 Art. 59
 b. Rechte
@@ -2146,7 +2234,7 @@ a. Voraussetzungen
 
 Für den Erwerb einer Erweiterung für Nachtflug muss der Bewerber
 folgende Voraussetzungen erfüllen:
-a.114 Er muss wenigstens 50 Flugstunden als verantwortlicher Pilot
+a.124 Er muss wenigstens 50 Flugstunden als verantwortlicher Pilot
 auf Flugzeugen nachweisen.
 b.
 
@@ -2164,15 +2252,13 @@ Er muss mit dem Fluglehrer an Bord eines Flugzeuges einen
 
 d.
 
-...115
+…125
 
-Art. 61116
+Art. 61126
 b. Rechte
 des Trägers
 
-114
-
-Der Träger der Erweiterung für Nachtflug ist, sofern er die Bedingungen von Artikel 15 Absätze 1 und 2 erfüllt, berechtigt,117
+Der Träger der Erweiterung für Nachtflug ist, sofern er die Bedingungen von Artikel 15 Absätze 1 und 2 erfüllt, berechtigt,127
 a.
 
 nichtgewerbsmässige Sichtflüge bei Nacht auszuführen;
@@ -2183,19 +2269,21 @@ Passagiere mitzuführen, wenn er in den letzten 3 Monaten
 3 Starte und 3 Landungen bei Nacht ausgeführt hat oder wenn
 er Träger einer gültigen Sonderbewilligung für Instrumentenflug (Flugzeug) ist.
 
+124
+
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-115 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-116 Fassung gemäss Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
+125 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+126 Fassung gemäss Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
 (AS 1977 733).
-117 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+127 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-32
-
-Ausweise für Flugpersonal
+33
 
 748.222.1
+
+Luftfahrt
 
 Art. 62
 3. Führen von
@@ -2211,7 +2299,7 @@ a. Voraussetzungen
 
 Für den Erwerb einer Erweiterung für Landungen im Gebirge muss der
 Bewerber folgende Voraussetzungen erfüllen:
-a.118 Er muss wenigstens 200 Flugstunden auf Flugzeugen, wovon
+a.128 Er muss wenigstens 200 Flugstunden auf Flugzeugen, wovon
 100 Flugstunden als verantwortlicher Pilot, nachweisen; daran
 können bis zu 50 Hubschrauber-, Segelflug- und Motorseglerstunden angerechnet werden.
 b.
@@ -2254,7 +2342,9 @@ wenigstens 20 Landungen im Gebirge ausgeführt hat.
 
 und 4 erfüllt, berechtigt, Piloten in der Gebirgslandetechnik auszubilden, wenn er:
 
-118
+128
+
+34
 
 a.
 
@@ -2271,11 +2361,9 @@ wenigstens 100 Landungen auf 10 verschiedenen Gebirgslandeplätzen in den letzte
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-33
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 d.
 
@@ -2292,7 +2380,7 @@ f.
 in den letzten 12 Monaten wenigstens 20 Landungen im
 Gebirge ausgeführt hat;
 
-g.119 in den letzten 4 Jahren vor Verfall der Berechtigung einen vom
+g.129 in den letzten 4 Jahren vor Verfall der Berechtigung einen vom
 Bundesamt organisierten oder anerkannten Weiterbildungsoder Wiederholungskurs mit Erfolg besucht hat.
 Art. 65
 c. Ausländische
@@ -2305,9 +2393,7 @@ Art. 66
 
 III. MotorfluglehrerAusweis
 1. Voraussetzungen für
-die Erteilung120
-
-119
+die Erteilung130
 
 1 Für den Erwerb eines Motorfluglehrer-Ausweises muss der Bewerber
 
@@ -2343,20 +2429,22 @@ g.
 
 Er muss die Fähigkeitsprüfung für die Zulassung zum Motorfluglehrer-Kurs bestanden haben;
 
+129
+
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-120 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+130 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-34
-
-Ausweise für Flugpersonal
-
-h.
+35
 
 748.222.1
 
-Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten MotorfluglehrerKurs mit Erfolg teilgenommen und die vorgeschriebene Ausbildungstätigkeit abgeschlossen haben.121
+Luftfahrt
+
+h.
+
+Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten MotorfluglehrerKurs mit Erfolg teilgenommen und die vorgeschriebene Ausbildungstätigkeit abgeschlossen haben.131
 
 2 Die
 
@@ -2367,15 +2455,15 @@ Zeitpunkt der Anmeldung erfüllt sein.
 
 fluglehrer-Ausweis, so legt das Bundesamt für Zivilluftfahrt die zu
 erfüllenden Bedingungen fest; es berücksichtigt dabei die Erfahrung
-des Bewerbers in der Ausbildung von Flugpersonal.122
-Art. 67123
+des Bewerbers in der Ausbildung von Flugpersonal.132
+Art. 67133
 2. Übungsnachweis
 
 Der Bewerber muss wenigstens 200 Flugstunden auf Flugzeugen,
 wovon 100 Flugstunden als verantwortlicher Pilot, nachweisen; daran
 können bis zu 100 Hubschrauber-, Segelflug- und Motorseglerstunden
 angerechnet werden.
-Art. 68124
+Art. 68134
 
 3. Provisorischer
 Ausweis
@@ -2384,16 +2472,18 @@ Nach bestandenem Motorfluglehrer-Kurs wird dem Bewerber ein provisorischer Motor
 unter Aufsicht eines bezeichneten Motorfluglehrers die in Artikel 69
 festgelegten Rechte, mit Ausnahme der in Absatz 1 Buchstabe b
 erwähnten Ausbildungstätigkeit, auszuüben.
-Art. 69125
+Art. 69135
 
 4. Rechte
 des Trägers
 
-121
-122
-123
-124
-125
+131
+132
+133
+134
+135
+
+36
 
 1 Der Träger eines Motorfluglehrer-Ausweises ist, sofern er die Bedin-
 
@@ -2418,11 +2508,9 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-35
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 c.
 
@@ -2453,7 +2541,7 @@ sich nach den Artikeln 90–93.
 
 Artikel 15 Absatz 1 ferner berechtigt, Motorflugschüler auf Motorseglern sowie Motorpiloten und Segelflieger für den Erwerb der Erweiterung für Motorsegler auszubilden, wenn er die Erweiterung für Motorsegler besitzt; zur Ausbildung am Doppelsteuer ist er nur berechtigt,
 wenn er in den letzten 3 Monaten wenigstens 3 Starte und 3 Landungen auf Motorseglern ausgeführt hat.
-Art. 70126
+Art. 70136
 5. Erneuerung
 
 1 Für die Erneuerung des Motorfluglehrer-Ausweises muss der Träger
@@ -2472,9 +2560,7 @@ umschriebenen Ausbildungstätigkeit und den Weiterbildungs- oder
 Wiederholungskurs nachweisen, wenn sie:
 a.
 
-126
-
-36
+136
 
 über eine Erfahrung von wenigstens 500 Flugstunden Ausbildungstätigkeit als Motorfluglehrer verfügen; daran können bis
 zu 250 Stunden als Hubschrauber- oder Segelfluglehrer angerechnet werden; oder
@@ -2482,11 +2568,13 @@ zu 250 Stunden als Hubschrauber- oder Segelfluglehrer angerechnet werden; oder
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
-
-b.
+37
 
 748.222.1
+
+Luftfahrt
+
+b.
 
 in den letzten 4 Jahren wenigstens 400 Stunden auf Flugzeugen oder Motorseglern absolviert haben; daran können bis zu
 200 Stunden auf Hubschraubern oder Segelflugzeugen angerechnet werden.
@@ -2495,75 +2583,84 @@ in den letzten 4 Jahren wenigstens 400 Stunden auf Flugzeugen oder Motorseglern 
 
 erbringen kann, entscheidet das Bundesamt für Zivilluftfahrt, in welchem Rahmen seine praktische Erfahrung als gleichwertig zu den
 Anforderungen der Absätze 1 und 2 betrachtet werden kann und welche zusätzliche Ausbildung gegebenenfalls zu absolvieren ist.
-Art. 71127
-Art. 72128
+Art. 71137
+Art. 72138
 IV. Beschränkter
 Berufspilotenausweis
 1. Voraussetzungen für
 die Erteilung
 
-Für den Erwerb eines beschränkten Berufspilotenausweises muss der
-Bewerber den allgemeinen Erfordernissen nach den Artikeln 2–5
-genügen und ausserdem folgende Voraussetzungen erfüllen:
+1 Für den Erwerb eines beschränkten Berufspilotenausweises muss der
+
+Bewerber die allgemeinen Voraussetzungen nach den Artikeln 2–5
+erfüllen.
+2 Die medizinische Eignung von Trägern des beschränkten Berufs-
+
+pilotenausweises wird aufgrund der Voraussetzungen der Klasse 1
+gemäss JAR-FCL 3139 geprüft.
+3 Zudem muss der Bewerber:
+
+137
+138
+
 a.
 
-Er muss Träger eines Privatpilotenausweises mit der Berechtigung für internationale Radiotelefonie (UIT) nach Artikel 174
-sein.
+Träger eines Privatpilotenausweises mit der Berechtigung für
+internationale Radiotelefonie (UIT) nach Artikel 174 sein;
 
 b.
 
-Er muss die in Artikel 78 Absätze 4 und 5 verlangte Ausbildung für Berufspiloten abgeschlossen haben.
+die in Artikel 78 Absätze 4 und 5 verlangte Ausbildung für
+Berufspiloten abgeschlossen haben;
 
 c.
 
-Er muss die vorgeschriebene praktische Tätigkeit nachweisen.
+die vorgeschriebene praktische Tätigkeit nachweisen;
 
 d.
 
-Er muss die theoretische Prüfung für Berufspiloten nach Artikel 79 bestanden haben.
+die theoretische Prüfung für Berufspiloten nach Artikel 79
+bestanden haben;
 
 e.
 
-Er muss die Flugprüfung für Berufspiloten nach Artikel 79a
-bestanden haben.
+die Flugprüfung für Berufspiloten nach Artikel 79a bestanden
+haben;
 
 f.
 
-Er muss ein ärztliches Tauglichkeitsattest für Berufspiloten
-vorlegen.
+ein ärztliches Tauglichkeitsattest für Berufspiloten vorlegen;
 
 g.
 
-Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
+einen Auszug aus dem schweizerischen Zentralstrafregister
+vorlegen.
 
-Art. 73129
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+139 JAR-FCL 3 wird nicht in der AS publiziert und nicht übersetzt. Das Regelwerk kann beim
+Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.admin.ch) eingesehen oder
+bei der zuständigen Stelle der Joint Aviation Authorties gegen Entgelt bezogen werden.
+
+38
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 73140
 2. Übungsnachweis
 
 Der Bewerber muss wenigstens 100 Flugstunden auf Flugzeugen,
 wovon 50 Flugstunden als verantwortlicher Pilot, nachweisen; daran
 können bis zu 50 Hubschrauber-, Segelflug- und Motorseglerstunden
 angerechnet werden.
+Art. 74141
 
-127
-128
+3. …
 
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-129 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-37
-
-748.222.1
-
-3. ...
-
-Luftfahrt
-
-Art. 74130
 Art. 75
-
 4. Rechte
 des Trägers
 
@@ -2571,7 +2668,14 @@ Der Träger des beschränkten Berufspilotenausweises ist, sofern er die
 Bedingungen von Artikel 15 Absätze 1–3 erfüllt, berechtigt, in der
 Schweiz sowie in den über ausländischem Gebiet liegenden Teilen der
 schweizerischen Fluginformationsgebiete und im Raum des Flughafens Basel-Mülhausen:
-a.131 die Rechte des Trägers eines Privatpilotenausweises auszuüben;
+a.142 die Rechte des Trägers eines Privatpilotenausweises auszuüben;
+
+140
+141
+142
+143
+144
+
 b.
 
 im internen gewerbsmässigen Nichtlinienverkehr auf Flugzeugen bis zu einem höchstzulässigen Fluggewicht von 2500 kg
@@ -2579,7 +2683,7 @@ die Funktionen eines verantwortlichen Piloten auszuüben;
 
 c.
 
-...132
+…143
 
 d.
 
@@ -2604,36 +2708,34 @@ und wenn er in den letzten 12 Monaten wenigstens 20 Landungen im Gebirge ausgef�
 
 h.
 
-...133
+…144
 
-Die Berechtigung, Einweisungen vorzunehmen, richtet sich nach Artikel 93.
-
-130
-131
-
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-132 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-133 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 
-38
-
-Ausweise für Flugpersonal
+39
 
 748.222.1
 
+Luftfahrt
+
+Die Berechtigung, Einweisungen vorzunehmen, richtet sich nach Artikel 93.
 Art. 76
 5. Erneuerung
 
 1 Für die Erneuerung ist ein neues ärztliches Tauglichkeitsattest vor-
 
 zulegen; ferner sind für die letzten 24 Monate wenigstens 48 Flugstunden auf Flugzeugen nachzuweisen, wovon wenigstens 24 Stunden in
-den letzten 12 Monaten.134
-2 ...135
+den letzten 12 Monaten.145
+2 …146
 3 Hubschrauber-, Segelflug- und Motorseglerstunden können bis zur
 
-Hälfte der vorgeschriebenen Flugstundenzahl angerechnet werden.136
+Hälfte der vorgeschriebenen Flugstundenzahl angerechnet werden.147
 Art. 77
 V. Berufspilotenausweis
 1. Voraussetzungen für
@@ -2641,11 +2743,11 @@ die Erteilung
 
 Für den Erwerb eines Berufspilotenausweises muss der Bewerber den
 allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem folgende Voraussetzungen erfüllen:
-a.137 Er muss Träger des Privatpilotenausweises mit der Berechtigung für internationale Radiotelefonie (UIT) nach Artikel 174
+a.148 Er muss Träger des Privatpilotenausweises mit der Berechtigung für internationale Radiotelefonie (UIT) nach Artikel 174
 oder des beschränkten Berufspilotenausweises sein.
 b.
 
-...138
+…149
 
 c.
 
@@ -2655,19 +2757,21 @@ d.
 
 Er muss die theoretische Prüfung bestanden haben.
 
-e.139 Er muss die Flugprüfung bestanden haben.
-f.140 Er muss ein ärztliches Tauglichkeitsattest für Berufspiloten
+e.150 Er muss die Flugprüfung bestanden haben.
+f.151 Er muss ein ärztliches Tauglichkeitsattest für Berufspiloten
 vorlegen.
-g.141 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
+g.152 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
 
-134
-135
-136
-137
-138
-139
-140
-141
+145
+146
+147
+148
+149
+150
+151
+152
+
+40
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1963).
@@ -2684,29 +2788,27 @@ Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan.
 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-39
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
-
 Art. 78
-2. Ausbildungsnachweis142
+2. Ausbildungsnachweis153
 
 1 Der Bewerber muss wenigstens 200 Flugstunden auf Flugzeugen,
 
 wovon 100 Flugstunden als verantwortlicher Pilot, nachweisen; daran
 können bis zu 100 Hubschrauber-, Segelflug- oder Motorseglerstunden
-angerechnet werden.143
+angerechnet werden.154
 2 Hat der Bewerber an einem vom Bundesamt für Zivilluftfahrt aner-
 
 kannten integrierten Berufspilotenkurs mit Erfolg teilgenommen, so
 muss er sich über wenigstens 150 Flugstunden auf Flugzeugen, wovon
-70 Flugstunden als verantwortlicher Pilot, ausweisen.144
+70 Flugstunden als verantwortlicher Pilot, ausweisen.155
 3 Von
 
 der Gesamtflugzeit können bis zu maximal 10 Flugstunden
-durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät nach einem genehmigten Programm ersetzt werden.145
+durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät nach einem genehmigten Programm ersetzt werden.156
 
 4 In der Gesamtflugzeit müssen zudem enthalten sein:
 
@@ -2721,7 +2823,7 @@ kontrollierten Flugplätzen durchgeführt werden muss;
 b.
 
 wenigstens 10 Stunden Ausbildung im Instrumentenflug,
-wovon bis zu 5 Stunden durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät ersetzt werden können.146
+wovon bis zu 5 Stunden durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät ersetzt werden können.157
 
 5 Der Bewerber muss zudem am Doppelsteuer eines mindestens vier-
 
@@ -2731,13 +2833,11 @@ vorgeschriebene praktische Ausbildung durch einen hiezu berechtigten
 Motorfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass
 der Bewerber über die als Berufspilot notwendige operationelle Erfahrung in folgenden Bereichen verfügt:
 
-142
-143
-144
-145
-146
-
-40
+153
+154
+155
+156
+157
 
 a.
 
@@ -2759,9 +2859,11 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+41
 
 748.222.1
+
+Luftfahrt
 
 c.
 
@@ -2803,9 +2905,9 @@ Flugmanöver und Verfahren in Notfällen;
 l.
 
 An- und Abflüge sowie Überflüge bei kontrollierten Flugplätzen, Einhalten der Verfahren der Flugsicherungsdienste sowie
-der Radiotelefonieverfahren und Redewendungen.147
+der Radiotelefonieverfahren und Redewendungen.158
 
-Art. 79148
+Art. 79159
 3. Theoretische
 Prüfung
 
@@ -2850,20 +2952,20 @@ Radiotelefonie international (UIT) nach Artikel 174.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-147
+158
 
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-148 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+159 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-41
+42
+
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
-
-Art. 79a149
+Art. 79a160
 3a. Flugprüfung
 
 1 Die Flugprüfung weist einen der Tätigkeit eines Berufspiloten ent-
@@ -2903,9 +3005,9 @@ Art. 80
 des Trägers
 
 Der Träger eines Berufspilotenausweises ist, sofern er die Bedingungen von Artikel 15 Absätze 1–3 erfüllt, berechtigt:
-a.150 die Rechte des Trägers eines Privatpilotenausweises und jene
+a.161 die Rechte des Trägers eines Privatpilotenausweises und jene
 des Trägers eines beschränkten Berufspilotenausweises auszuüben;
-b.151 im gewerbsmässigen Luftverkehr die Funktionen eines verantwortlichen Piloten auszuüben;
+b.162 im gewerbsmässigen Luftverkehr die Funktionen eines verantwortlichen Piloten auszuüben;
 1. auf allen Flugzeugmustern, die für den Betrieb mit einer
 Einmann-Besatzung zugelassen sind,
 2. auf ausschliesslich nach Sichtflugregeln betriebenen, vom
@@ -2913,27 +3015,27 @@ Bundesamt für Zivilluftfahrt bezeichneten, mehrmotorigen Sondermustern von Flug
 die für den Betrieb mit einer Mehrmann-Besatzung zugelassen sind;
 c.
 
-149
-
 im gewerbsmässigen Luftverkehr die Funktionen eines zweiten
 Piloten auszuüben;
 
+160
+
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-150 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+161 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-151 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+162 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-42
-
-Ausweise für Flugpersonal
+43
 
 748.222.1
 
+Luftfahrt
+
 d.
 
-...152
+…163
 
 e.
 
@@ -2961,7 +3063,7 @@ werden für die letzten 6 Monate wenigstens 25 Flugstunden oder für
 die letzten 12 Monate wenigstens 50 Flugstunden auf Flugzeugen verlangt.
 3 Hubschrauber-, Segelflug- oder Motorseglerstunden können bis zur
 
-Hälfte der vorgeschriebenen Flugstundenzahl angerechnet werden.153
+Hälfte der vorgeschriebenen Flugstundenzahl angerechnet werden.164
 Art. 82
 VI. Eintragung
 der Flugzeugmuster
@@ -2988,18 +3090,18 @@ zusammenfassenden Eintragung nicht enthalten sind, werden vorgenommen, nachdem d
 
 bescheinigen, welches dem Bundesamt für Zivilluftfahrt zuzustellen
 ist.
-152
-153
+163
+164
+
+44
 
 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-43
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 Art. 84
 b. Umschulung
@@ -3022,8 +3124,8 @@ die im Notfall zu treffenden Massnahmen.
 
 2 Das Bundesamt für Zivilluftfahrt kann gestatten, dass die Umschu-
 
-lung und die Umschulungsprüfung ganz oder teilweise unter Verwendung anerkannter Übungsgeräte durchgeführt wird.154
-Art. 85155
+lung und die Umschulungsprüfung ganz oder teilweise unter Verwendung anerkannter Übungsgeräte durchgeführt wird.165
+Art. 85166
 c. Einmotorige
 Flugzeuge und
 mehrmotorige
@@ -3071,24 +3173,24 @@ Ausweis eintragen lassen will, haben der Umschulungskurs und die
 praktische Prüfung Sichtflugübungen sowie Instrumentenflugübungen
 im Sinne von Artikel 97 zu umfassen. Das Bundesamt für Zivilluftfahrt kann in besonderen Fällen von diesen Erfordernissen Abweichungen gestatten.
 
-154
+165
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-155 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+166 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-44
-
-Ausweise für Flugpersonal
+45
 
 748.222.1
+
+Luftfahrt
 
 4 Das Bundesamt für Zivilluftfahrt kann die Eintragung bestimmter
 
 Flugzeugmuster zusätzlich von einer theoretischen Prüfung durch
 einen Sachverständigen abhängig machen.
-Art. 86156
+Art. 86167
 d. Mehrmotorige
 Flugzeuge mit
 Turbopropelleroder Strahlantrieb, die für
@@ -3108,7 +3210,7 @@ Absatz 2 umfasst, sowie ein Upgrading mit Erfolg bestanden haben.
 auch für Instrumentenflüge zugelassen ist, haben der Umschulungskurs und die praktische Prüfung Sichtflugübungen sowie Instrumentenflugübungen im Sinne von Artikel 97 zu umfassen. Das Bundesamt
 für Zivilluftfahrt kann in besonderen Fällen von diesen Erfordernissen
 Abweichungen gestatten.
-Art. 87157
+Art. 87168
 e. Flugzeuge,
 welche für den
 Betrieb mit einer
@@ -3129,6 +3231,9 @@ Typegrading mit Erfolg absolvieren.
 jeweiligen Tätigkeit eines Privatpiloten, eines Berufspiloten oder eines
 Linienpiloten entspricht. Zusätzlich zu den Anforderungen nach Artikel 85 Absatz 2 muss der Bewerber an Bord eines Flugzeuges zeigen,
 dass er fähig ist:
+
+167
+
 a.
 
 die Koordinationsverfahren der Besatzung und die im Falle des
@@ -3138,18 +3243,16 @@ b.
 
 sich mit den anderen Besatzungsmitgliedern effizient zu verständigen.
 
-156
-
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-157 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+168 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-45
+46
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 3 Wer ein mehrmotoriges, ausschliesslich nach Sichtflugregeln betrie-
 
@@ -3175,17 +3278,15 @@ Amphibienflugzeuge
 Das Bundesamt für Zivilluftfahrt bestimmt von Fall zu Fall, welche
 Bedingungen erfüllt sein müssen, damit Sondermuster, Wasser- und
 Amphibienflugzeuge eingetragen werden können.
-Art. 90158
+Art. 90169
 
 h. Berechtigung
-zu Umschulungen und
-zur Abnahme
-von Umschulungsprüfungen
+zu Umschulungen und zur
+Abnahme von
+Umschulungsprüfungen
 aa. Berechtigung
 
-158
-
-46
+169
 
 Unter Vorbehalt der Artikel 1 Absatz 2, 91 und 92 sind, sofern sie die
 Bedingungen von Artikel 15 Absätze 1 und 4 sowie 17 Absätze 1
@@ -3206,21 +3307,27 @@ b.
 auf mehrmotorige Flugzeuge mit Kolbenmotoren bis zu einem
 höchstzulässigen Fluggewicht von 5700 kg, die für den Betrieb
 mit einer Einmann-Besatzung zugelassen sind:
-– Instrumentenfluglehrer und Linienpilotenfluglehrer,
-– Berufspiloten mit einer Flugerfahrung von wenigstens
-700 Flugstunden auf Flugzeugen, Motorfluglehrer und
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
+47
+
 748.222.1
 
-Ausweise für Flugpersonal
+Luftfahrt
 
+–
+–
+
+Instrumentenfluglehrer und Linienpilotenfluglehrer,
+Berufspiloten mit einer Flugerfahrung von wenigstens
+700 Flugstunden auf Flugzeugen, Motorfluglehrer und
 Linienpiloten, wenn sie an einem vom Bundesamt für
 Zivilluftfahrt durchgeführten oder anerkannten Einführungskurs für Umschulungen auf solche Flugzeugmuster
 mit Erfolg teilgenommen haben; diese Berechtigung wird
 im Führerausweis eingetragen;
+
 c.
 
 auf alle weiteren ein- und mehrmotorigen Flugzeuge, die für
@@ -3247,12 +3354,14 @@ cc. Ausschliessliche
 Berechtigung der
 Sachverständigen
 
-159
+170
+
+48
 
 Erfordern Umschulung und Umschulungsprüfung Instrumentenflüge,
 so muss derjenige, welcher die Umschulung überwacht oder die
 Umschulungsprüfung abnimmt, auch Träger einer gültigen Sonderbewilligung für Instrumentenflug sein.
-Art. 92159
+Art. 92170
 Nur von Sachverständigen, die vom Bundesamt für Zivilluftfahrt
 bezeichnet worden sind, dürfen Umschulungsprüfungen abgenommen
 werden für:
@@ -3267,6 +3376,13 @@ b.
 alle Flugzeuge mit Kolbenmotoren mit einem höchstzulässigen
 Fluggewicht von mehr als 5700 kg;
 
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 c.
 
 alle mehrmotorigen Flugzeuge mit Turbopropellerantrieb;
@@ -3274,15 +3390,6 @@ alle mehrmotorigen Flugzeuge mit Turbopropellerantrieb;
 d.
 
 alle Flugzeuge mit Strahlantrieb;
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-47
-
-748.222.1
-
-Luftfahrt
 
 e.
 
@@ -3323,37 +3430,37 @@ auf allen in Buchstabe a bezeichneten Flugzeugen, wenn die
 Einweisung im Hinblick auf die Ausbildung für Landungen im
 Gebirge erteilt wird:
 – die Träger einer Berechtigung nach Artikel 64
-Absatz 2.160
+Absatz 2.171
 
-3 Die Einweisung ist im Flugbuch des Bewerbers zu bescheinigen.161
+3 Die Einweisung ist im Flugbuch des Bewerbers zu bescheinigen.172
 
 Art. 94
 4. Verantwortlicher Pilot oder
 zweiter Pilot
-
-160
 
 Aus der Eintragung von Flugzeugmustern, zu deren Führung im AFM
 ein zweiter Pilot vorgeschrieben ist. muss hervorgehen, ob sich die
 Rechte auf die Funktionen eines verantwortlichen oder nur eines
 zweiten Piloten beziehen.
 
+171
+
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-161 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+172 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-48
-
-Ausweise für Flugpersonal
+49
 
 748.222.1
+
+Luftfahrt
 
 Art. 95
 1 Für den Erwerb einer Sonderbewilligung für Instrumentenflug (FlugVII. Sonderbewilligung für
 Instrumentenflug zeug) muss der Bewerber folgende Voraussetzungen erfüllen:
 (Flugzeug)
-a.162 Er muss Träger eines Motorpilotenausweises mit der Berechti1. Voraussetzungen für
+a.173 Er muss Träger eines Motorpilotenausweises mit der Berechti1. Voraussetzungen für
 gung für internationale Radiotelefonie (UIT) nach Artikel 174
 die Erteilung
 
@@ -3363,13 +3470,13 @@ b.
 
 Er muss das erforderliche ärztliche Zeugnis vorlegen;
 
-c.163 Er muss Träger der Erweiterung für Nachtflug sein oder sich
+c.174 Er muss Träger der Erweiterung für Nachtflug sein oder sich
 über eine Nachtflugausbildung von wenigstens 5 Flugstunden
 mit 10 Nachtstarten und 10 Nachtlandungen, wovon 5 Nachtlandungen mit Platzrunden unter Sichtwetterbedingungen, ausweisen können; er muss ferner mit dem Fluglehrer an Bord
 einen Überlandflug bei Nacht mit Landung auf einem wenigstens 50 km entfernten Flugplatz ausgeführt haben;
-d.164 Er muss wenigstens 50 Flugstunden Überlandflug als verantwortlicher Pilot auf Flugzeugen oder Hubschraubern, wovon
+d.175 Er muss wenigstens 50 Flugstunden Überlandflug als verantwortlicher Pilot auf Flugzeugen oder Hubschraubern, wovon
 wenigstens 10 Stunden auf Flugzeugen, nachweisen;
-e.165 Er muss eine Instrumentenflugausbildung von wenigstens
+e.176 Er muss eine Instrumentenflugausbildung von wenigstens
 40 Stunden auf Flugzeugen oder Hubschraubern, wovon
 wenigstens 10 Stunden auf Flugzeugen erhalten haben; ein
 Teil dieser 40 Stunden kann auf einem vom Bundesamt für
@@ -3394,24 +3501,24 @@ Er muss die Flugprüfung bestanden haben.
 Voraussetzungen nach den Buchstaben a–g müssen vor der
 Flugprüfung erfüllt sein.
 
-162
+173
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-163 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+174 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-164 Fassung gemäss Ziff. I der V des UVEK vom 28. Jan. 1994, in Kraft seit 1. März 1994
+175 Fassung gemäss Ziff. I der V des UVEK vom 28. Jan. 1994, in Kraft seit 1. März 1994
 (AS 1994 303).
-165 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+176 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-49
+50
+
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
-
-Art. 96166
+Art. 96177
 2. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
@@ -3487,16 +3594,16 @@ schon während der Ausbildung eine Übung mit Volllast ausgeführt worden ist.
 
 deklappen, Verstellpropeller und Einziehfahrwerk versehenen Flugzeug abgelegt werden. In besonderen Fällen kann das Bundesamt für
 Zivilluftfahrt Ausnahmen gestatten; dabei wird der Geltungsbereich
-der Sonderbewilligung auf Flüge mit dem bei der Prüfung verwendeten Flugzeugmuster beschränkt, solange der Träger nicht eine Flug166
-
-50
+der Sonderbewilligung auf Flüge mit dem bei der Prüfung verwendeten Flugzeugmuster beschränkt, solange der Träger nicht eine Flug177
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+51
 
 748.222.1
+
+Luftfahrt
 
 prüfung nach Absatz 1 auf einem mindestens vierplätzigen mit Landeklappen, Verstellpropeller und Einziehfahrwerk versehenen Flugzeugmuster bestanden hat.
 3 Wird die Flugprüfung mehr als 6 Monate nach der theoretischen Prü-
@@ -3510,7 +3617,7 @@ des Trägers
 1 Die Sonderbewilligung für Instrumentenflug berechtigt den Träger,
 
 im Rahmen seines Motorpilotenausweises als verantwortlicher oder
-zweiter Pilot Instrumentenflüge und Sichtflüge bei Nacht durchzuführen.167
+zweiter Pilot Instrumentenflüge und Sichtflüge bei Nacht durchzuführen.178
 2 ILS-Anflüge der Kategorie II oder III darf er nur ausführen, wenn er
 
 einen vom Bundesamt für Zivilluftfahrt anerkannten Einführungskurs
@@ -3526,8 +3633,8 @@ wenigstens 3 Flüge oder in den letzten 6 Monaten wenigstens 6 Flüge
 nach Instrumentenflugregeln mit den dazugehörenden An- und Abflügen zwischen zwei entsprechend ausgerüsteten Flugplätzen durchgeführt hat. Andernfalls muss er die fehlenden Flüge unter Aufsicht
 eines Instrumentenfluglehrers nachholen; ist die Sonderbewilligung
 nicht mehr gültig, haben diese Flüge zudem in einer Instrumentenflugschule oder in einem hiezu berechtigten Flugbetriebsunternehmen zu
-erfolgen.168 Das Bundesamt für Zivilluftfahrt kann gestatten, dass die
-Flüge auf einem von ihm anerkannten Übungsgerät durchgeführt werden.169
+erfolgen.179 Das Bundesamt für Zivilluftfahrt kann gestatten, dass die
+Flüge auf einem von ihm anerkannten Übungsgerät durchgeführt werden.180
 Art. 99
 4. Gültigkeit
 und Erneuerung
@@ -3540,21 +3647,21 @@ Träger im Besitz eines gültigen Motorpilotenausweises ist.
 Gültigkeitsdauer der Sonderbewilligung für Instrumentenflug
 beträgt, vom Datum der Flugprüfung an gerechnet:
 
-167
+178
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-168 Fassung des Satzes gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit
+179 Fassung des Satzes gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit
 1. Juli 1997 (AS 1997 1393).
-169 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963). Fassung
+180 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963). Fassung
 gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-51
+52
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 a.
 
@@ -3564,7 +3671,7 @@ Instrumenten-Anflügen der Kategorie II oder III;
 b.
 
 12 Monate für Sonderbewilligungen mit der Berechtigung zu
-Instrumenten-Anflügen der Kategorie I.170
+Instrumenten-Anflügen der Kategorie I.181
 
 2bis Das Bundesamt für Zivilluftfahrt oder der Sachverständige verlängern die Gültigkeitsdauer um weitere 6 oder 12 Monate, wenn der
 Träger:
@@ -3580,12 +3687,12 @@ b.
 
 nach dem Verfalldatum einen Instrumentenkontrollflug oder
 eine Umschulung mit einer nach Instrumentenflugregeln
-durchgeführten praktischen Prüfung besteht.171
+durchgeführten praktischen Prüfung besteht.182
 
 3 Die Verlängerung beginnt mit dem Verfalldatum der Sonderbewilli-
 
 gung (im Fall von Abs. 2bis Bst. a) oder mit dem Tag, an dem der
-Instrumentenkontrollflug durchgeführt oder die Umschulung abgeschlossen wurde (im Fall von Abs. 2bis Bst. b).172
+Instrumentenkontrollflug durchgeführt oder die Umschulung abgeschlossen wurde (im Fall von Abs. 2bis Bst. b).183
 3bis Besteht der Träger die Umschulung oder einen Instrumentenkontrollflug mehr als 2 Monate vor dem Verfalldatum, so beträgt die neue
 Gültigkeitsdauer, vom Abschluss der Umschulung oder des Instrumentenkontrollfluges an gerechnet:
 
@@ -3597,7 +3704,7 @@ Instrumenten-Anflügen der Kategorie II oder III:
 b.
 
 14 Monate für Sonderbewilligungen mit der Berechtigung zu
-Instrumenten-Anflügen der Kategorie I.173
+Instrumenten-Anflügen der Kategorie I.184
 
 4 Im Instrumentenkontrollflug hat sich der Träger unter Aufsicht eines
 
@@ -3608,29 +3715,29 @@ bestimmen, auf welchen Strecken und Flugplätzen und auf welchem
 Flugzeugmuster der Instrumentenkontrollflug durchzuführen ist. Das
 Bundesamt für Zivilluftfahrt kann gestatten, dass ein Instrumentenkontrollflug ganz oder teilweise unter Verwendung eines von ihm
 anerkannten Übungsgerätes durchgeführt wird.
-170
+181
 
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-171 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908). Fassung
+182 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908). Fassung
 gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-172 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+183 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-173 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+184 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-52
-
-Ausweise für Flugpersonal
+53
 
 748.222.1
+
+Luftfahrt
 
 4bis Der nach Absatz 2bis verlangte Instrumentenkontrollflug kann
 durch einen gleichwertigen Wiederholungskurs, dessen Programm
 vorgängig vom Bundesamt für Zivilluftfahrt genehmigt werden muss,
 ersetzt werden. Ein Flug mit einem Sachverständigen an Bord kann
-jedoch jederzeit verlangt werden.174
+jedoch jederzeit verlangt werden.185
 5 Der Sachverständige trägt in die Sonderbewilligung das Datum des
 
 Instrumentenkontrollfluges oder des Abschlusses der Umschulung, das
@@ -3640,33 +3747,35 @@ ILS-Kategorie und das Verfalldatum ein.
 
 mentenkontrollflug nicht, erlischt die Sonderbewilligung sofort. Der
 Sachverständige streicht den entsprechenden Gültigkeitseintrag im
-Ausweis.175
+Ausweis.186
 7 Ein Kontrollflug nach Ziffer 9.7 der Verordnung vom 23. November
 
-1973176 über die Betriebsregeln im gewerbsmässigen Luftverkehr kann
+1973187 über die Betriebsregeln im gewerbsmässigen Luftverkehr kann
 als Instrumentenkontrollflug angerechnet werden, wobei die vorstehenden Bestimmungen sinngemäss Anwendung finden.
 Art. 100
 1 Für den Erwerb einer Erweiterung für Instrumentenfluglehrer muss
 5. Erweiterung
 für Instrumender Bewerber folgende Voraussetzungen erfüllen:
 tenfluglehrer
-a. Vorausa.177 Er muss seit wenigstens zwei Jahren Träger eines Berufssetzungen für die
+a. Vorausa.188 Er muss seit wenigstens zwei Jahren Träger eines Berufssetzungen für die
 Erteilung
 pilotenausweises oder eines Linienpilotenausweises und der
 
 Sonderbewilligung für Instrumentenflug sein; diese Frist gilt
 nicht für Instrumentenfluglehrer (Hubschrauber).
-b.178 Er muss wenigstens 300 Flugstunden im Instrumentenflug
+b.189 Er muss wenigstens 300 Flugstunden im Instrumentenflug
 nachweisen; ist er bereits Träger eines Motorfluglehrer-Ausweises oder eines Ausweises für Hubschrauberfluglehrer, so
 genügen 200 Flugstunden im Instrumentenflug.
-c.179 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
+c.190 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
 
-174
-175
-176
-177
-178
-179
+185
+186
+187
+188
+189
+190
+
+54
 
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
@@ -3680,30 +3789,29 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-53
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
-
-d.180 Er muss von einem Instrumentenfluglehrer empfohlen sein,
+d.191 Er muss von einem Instrumentenfluglehrer empfohlen sein,
 der sich verpflichtet, die vorgeschriebene Ausbildungstätigkeit
 des Bewerbers zu überwachen.
-e.181 Er muss durch diejenige Instrumentenflugschule angemeldet
+e.192 Er muss durch diejenige Instrumentenflugschule angemeldet
 sein, die den Bewerber vorbereitet hat und bei der er die vorgeschriebene Ausbildungstätigkeit absolvieren kann.
-f.182 Er muss die Fähigkeitsprüfung für die Zulassung zum Instrumentenfluglehrer-Kurs bestanden haben.
-g.183 Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten Instrumentenfluglehrer-Kurs mit Erfolg teilgenommen und die vorgeschriebene Ausbildungstätigkeit abgeschlossen haben.
+f.193 Er muss die Fähigkeitsprüfung für die Zulassung zum Instrumentenfluglehrer-Kurs bestanden haben.
+g.194 Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten Instrumentenfluglehrer-Kurs mit Erfolg teilgenommen und die vorgeschriebene
+Ausbildungstätigkeit abgeschlossen haben.
 2 Die
 
 Voraussetzungen nach Absatz 1 Buchstaben a–d müssen im
-Zeitpunkt der Anmeldung zum Fluglehrerkurs erfüllt sein.184
+Zeitpunkt der Anmeldung zum Fluglehrerkurs erfüllt sein.195
 
 Art. 101
 b. Provisorischer
 Ausweis
 
 Nach bestandenem Instrumentenfluglehrerkurs wird dem Bewerber ein
-provisorischer Ausweis ausgestellt;185 dieser berechtigt unter Vorbehalt von Artikel 15 Absätze 1 und 4 zur Ausbildung von Piloten
+provisorischer Ausweis ausgestellt;196 dieser berechtigt unter Vorbehalt von Artikel 15 Absätze 1 und 4 zur Ausbildung von Piloten
 unter Aufsicht eines Instrumentenfluglehrers.
 
 c. Rechte
@@ -3713,16 +3821,14 @@ des Trägers
 
 Art. 102
 
-180
-181
-182
+191
+192
+193
 
-183
+194
 
-184
-185
-
-54
+195
+196
 
 er die Bedingungen von Artikel 15 Absätze 1 und 4 erfüllt und Träger
 einer gültigen Sonderbewilligung für Instrumentenflug ist, berechtigt:
@@ -3750,36 +3856,38 @@ Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
-
-c.
+55
 
 748.222.1
 
+Luftfahrt
+
+c.
+
 die Rechte eines Motorfluglehrers auszuüben, wenn er Träger
-des Motorfluglehrer-Ausweises ist.186
+des Motorfluglehrer-Ausweises ist.197
 
 2 Die
 
 Berechtigung, Piloten einzuweisen oder umzuschulen, richtet
 sich nach den Artikeln 90–93.
+Art. 103–107198
 
-VIII. ...
+VIII. …
 
-Art. 103–107187
 Art. 108
 IX. Linienpilotenausweis
-1. Voraussetzungen188
+1. Voraussetzungen199
 
 1 Für den Erwerb eines Linienpilotenausweises muss der Bewerber den
 
 allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem folgende Voraussetzungen erfüllen:
-a.189 Er muss Träger eines Berufspilotenausweises und der Sonderbewilligung für Instrumentenflug sein.
+a.200 Er muss Träger eines Berufspilotenausweises und der Sonderbewilligung für Instrumentenflug sein.
 b.
 
 Er muss die vorgeschriebene praktische Tätigkeit nachweisen.
 
-c.190 Er muss berechtigt sein, ein mehrmotoriges Flugzeug, das für
+c.201 Er muss berechtigt sein, ein mehrmotoriges Flugzeug, das für
 den Betrieb mit einer Mehrmann-Besatzung zugelassen ist, zu
 führen; über die Anerkennung einer im Ausland erworbenen
 Musterberechtigung entscheidet das Bundesamt für Zivilluftfahrt im Einzelfall.
@@ -3787,25 +3895,27 @@ d.
 
 Er muss die theoretische Prüfung bestanden haben.
 
-e.191 Er muss die Flugprüfung bestanden haben.
-2 ...192
+e.202 Er muss die Flugprüfung bestanden haben.
+2 …203
 
 Art. 109
 2. Übungsnachweis
 
-186
-187
-188
-189
-190
-191
-192
-193
+197
+198
+199
+200
+201
+202
+203
+204
+
+56
 
 1 Der Bewerber muss wenigstens 1500 Flugstunden auf Flugzeugen
 
 nachweisen, wovon höchstens 100 Stunden auf einem vom Bundesamt
-für Zivilluftfahrt anerkannten Flugsimulator anrechenbar sind.193
+für Zivilluftfahrt anerkannten Flugsimulator anrechenbar sind.204
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
@@ -3822,11 +3932,9 @@ Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-55
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 2 In der Flugzeit müssen enthalten sein:
 
@@ -3835,18 +3943,18 @@ a.
 wenigstens 100 Flugstunden bei Nacht als verantwortlicher
 oder zweiter Pilot;
 
-b.194 wenigstens 250 Flugstunden als verantwortlicher Pilot, wovon
+b.205 wenigstens 250 Flugstunden als verantwortlicher Pilot, wovon
 höchstens 150 Flugstunden durch Tätigkeit als zweiter Pilot,
 der die Funktionen des verantwortlichen Bordkommandanten
 unter dessen Aufsicht ausübt, ersetzt werden können;
-c.195 wenigstens 200 Stunden Überlandflug, wovon wenigstens
+c.206 wenigstens 200 Stunden Überlandflug, wovon wenigstens
 100 Stunden als verantwortlicher Pilot oder als zweiter Pilot,
 der die Funktionen des verantwortlichen Bordkommandanten
 unter dessen Aufsicht ausübt;
-d.196 wenigstens 75 Stunden Instrumentenflug, wovon höchstens
+d.207 wenigstens 75 Stunden Instrumentenflug, wovon höchstens
 30 Stunden durch Übungen am Boden auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät ersetzt werden
 können.
-Art. 110197
+Art. 110208
 3. Theoretische
 Prüfung
 
@@ -3892,24 +4000,24 @@ den IFR-Flug.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-194
+205
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-195 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+206 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-196 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+207 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-197 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+208 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-56
-
-Ausweise für Flugpersonal
+57
 
 748.222.1
 
-Art. 110a198
+Luftfahrt
+
+Art. 110a209
 3a. Flugprüfung
 
 1 Die Flugprüfung weist einen der Tätigkeit eines Linienpiloten ent-
@@ -3957,7 +4065,7 @@ Art. 111
 des Trägers
 
 Der Träger eines Linienpilotenausweises ist, sofern er die Bedingungen von Artikel 15 Absätze 1–3 erfüllt, berechtigt:
-a.199 die Rechte des Trägers eines Privatpiloten-, beschränkten
+a.210 die Rechte des Trägers eines Privatpiloten-, beschränkten
 Berufspiloten- sowie eines Berufspilotenausweises auszuüben;
 b.
 
@@ -3967,33 +4075,33 @@ c.
 
 Instrumentenflüge auszuführen, wenn er eine gültige Sonderbewilligung für Instrumentenflug besitzt.
 
-Art. 112200
+Art. 112211
 5. Erneuerung
 
 1 Für die Erneuerung ist ein neues Arztzeugnis vorzulegen; ferner sind
 
 für die letzten 12 Monate wenigstens 100 Flugstunden auf mehrmotorigen Flugzeugen nachzuweisen.
-198
+209
 
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-199 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+210 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-200 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+211 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
 
-57
+58
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 2 Von Piloten, deren Ausweis alle 6 Monate erneuert werden muss,
 
 werden für die letzten 6 Monate wenigstens 50 Flugstunden oder für
 die letzten 12 Monate wenigstens 100 Flugstunden auf mehrmotorigen
 Flugzeugen verlangt.
-Art. 113201
+Art. 113212
 6. Erweiterung
 für Linienpilotenfluglehrer
 a. Voraussetzungen für die
@@ -4005,9 +4113,9 @@ a.
 
 Er muss seit wenigstens zwei Jahren Träger eines Linienpilotenausweises gewesen sein.
 
-b.202Er muss von einem vom Bundesamt für Zivilluftfahrt bewilligten oder anerkannten Flugbetriebsunternehmen empfohlen
+b.213Er muss von einem vom Bundesamt für Zivilluftfahrt bewilligten oder anerkannten Flugbetriebsunternehmen empfohlen
 sein.
-c.203Er muss an einem vom Bundesamt für Zivilluftfahrt delegierten
+c.214Er muss an einem vom Bundesamt für Zivilluftfahrt delegierten
 und überwachten Kurs für Linienpilotenfluglehrer mit Erfolg
 teilgenommen haben;
 d.
@@ -4015,31 +4123,28 @@ d.
 Er muss die vom Bundesamt für Zivilluftfahrt vorgeschriebene
 Ausbildungstätigkeit abgeschlossen haben.
 
-Art. 113a204
+Art. 113a215
 7. Provisorischer
 Ausweis
 
 Dem Bewerber, der die Voraussetzungen nach Artikel 113 Buchstaben
 a-c erfüllt, wird ein provisorischer Ausweis ausgestellt; dieser berechtigt unter Vorbehalt von Artikel 15 Absätze 1 und 4 zur Ausbildung
 von Piloten unter der Aufsicht eines Linienpilotenfluglehrers.
+Art. 113b216
 
 8. Rechte
 des Trägers
 
+212
+213
+214
+215
+216
+
 1 Der Träger einer Erweiterung für Linienpilotenfluglehrer ist, sofern
 
-Art. 113b205
 er die Bedingungen von Artikel 15 Absätze 1 und 4 erfüllt und Träger
 eines gültigen Linienpilotenausweises und einer gültigen Sonderbewilligung für Instrumentenflug ist, berechtigt:
-a.206 Piloten, die Träger des Berufspilotenausweises und der Sonderbewilligung für Instrumentenflug sind, für den Erwerb des
-201
-202
-203
-204
-205
-206
-
-58
 
 Fassung gemäss Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
 (AS 1977 733).
@@ -4051,13 +4156,14 @@ Eingefügt durch Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 
 (AS 1977 733).
 Eingefügt durch Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
 (AS 1977 733).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
 
-Ausweise für Flugpersonal
+59
 
 748.222.1
 
+Luftfahrt
+
+a.217 Piloten, die Träger des Berufspilotenausweises und der Sonderbewilligung für Instrumentenflug sind, für den Erwerb des
 Linienpilotenausweises auszubilden sowie Piloten, die Träger
 des Linienpilotenausweises sind, für den Erwerb der Erweiterung für Linienpilotenfluglehrer auszubilden;
 b.
@@ -4065,7 +4171,7 @@ b.
 die Rechte eines Instrumentenfluglehrers auszuüben, wenn er
 die Erweiterung für Instrumentenfluglehrer besitzt;
 
-c.207 die Rechte eines Motorfluglehrers auszuüben, wenn er Träger
+c.218 die Rechte eines Motorfluglehrers auszuüben, wenn er Träger
 des Motorfluglehrer-Ausweises ist.
 2 Die
 
@@ -4083,7 +4189,7 @@ Für den Erwerb eines Ausweises für Privat-Hubschrauberpiloten muss
 der Bewerber den allgemeinen Erfordernissen nach den Artikeln 2–5
 genügen und ausserdem die vorgeschriebene Ausbildung erhalten und
 die Fähigkeitsprüfung bestanden haben.
-Art. 115208
+Art. 115219
 
 2. Ausbildung
 
@@ -4091,6 +4197,9 @@ Art. 115208
 
 Hubschrauberpiloten eine praktische Ausbildung von 40 Flugstunden
 auf Hubschraubern nachweisen, wovon:
+
+217
+
 a.
 
 höchstens 5 Flugstunden durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät nach einem
@@ -4104,25 +4213,25 @@ Aufsicht eines Hubschrauberfluglehrers, wovon 5 Stunden
 (100 NM), während welchem je eine vollständige Zwischenlandung (full-stop landing) auf 2 verschiedenen Flugplätzen
 oder Hubschrauberflugplätzen durchgeführt werden muss.
 
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+218 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+219 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+60
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 2 Träger eines Ausweises für Motorpiloten oder Segelflieger können
 
 bis zu 10 Flugstunden auf Flugzeugen oder Segelflugzeugen anrechnen; die vorgeschriebene Flugzeit im Alleinflug muss jedoch auf Hubschraubern ausgeführt worden sein.
 3 Der Bewerber muss zudem am Doppelsteuer eines Hubschraubers
 
-die vorgeschriebene praktische Ausbildung durch einen hiezu berech207
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-208 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-59
-
-748.222.1
-
-Luftfahrt
-
-tigten Hubschrauberfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass der Bewerber über die als Privat-Hubschrauberpilot
+die vorgeschriebene praktische Ausbildung durch einen hiezu berechtigten Hubschrauberfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass der Bewerber über die als Privat-Hubschrauberpilot
 notwendige operationelle Erfahrung in folgenden Bereichen verfügt:
 a.
 
@@ -4150,7 +4259,8 @@ Seitenwind und auf abfallendem Gelände;
 f.
 
 Starte und Landungen mit der minimal notwendigen Leistung;
-Start- und Landetechnik mit maximaler Leistung; Flüge in engem Gelände; schnelles Anhalten (Quick stops);
+Start- und Landetechnik mit maximaler Leistung; Flüge in
+engem Gelände; schnelles Anhalten (Quick stops);
 
 g.
 
@@ -4172,18 +4282,26 @@ k.
 
 Einweisungsflüge in die alpinen Verhältnisse.
 
-Art. 116209
+Art. 116220
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
 
-209
-
-60
+220
 
 1 Die theoretische Prüfung umfasst folgende Fächer mit einem der
 
 Tätigkeit eines Privat-Hubschrauberpiloten entsprechenden Schwierigkeitsgrad:
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+61
+
+748.222.1
+
+Luftfahrt
+
 a.
 
 Luftrecht;
@@ -4204,13 +4322,6 @@ e.
 
 Meteorologie;
 
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 f.
 
 Navigation;
@@ -4230,7 +4341,7 @@ einer Amtssprache nach Artikel 176.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 117210
+Art. 117221
 b. Flugprüfung
 
 Die Flugprüfung weist einen der Tätigkeit eines Privat-Hubschrauberpiloten entsprechenden Schwierigkeitsgrad auf. Der Bewerber muss an
@@ -4266,35 +4377,28 @@ a.
 
 nichtgewerbsmässige Flüge auszuführen;
 
-b.211 Passagiere
-
-mitzuführen, wenn er in den letzten 3 Monaten
+b.222 Passagiere mitzuführen, wenn er in den letzten 3 Monaten
 wenigstens 10 Minuten mit dem betreffenden Hubschraubermuster geflogen ist und dabei wenigstens 3 Starte und
 3 Anflüge mit Landungen ausgeführt hat;
-
 c.
+221
 
 Ausbildungsflüge zum Erwerb eines Ausweises, einer Erweiterung oder einer Sonderbewilligung auszuführen.
 
-2 Für die Eintragung der verschiedenen Hubschraubermuster sowie für
-
-Einweisungen sind die Artikel 82–93 sinngemäss anwendbar.212
-
-210
-
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-211 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-212 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+222 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-61
+62
+
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
+2 Für die Eintragung der verschiedenen Hubschraubermuster sowie für
 
+Einweisungen sind die Artikel 82–93 sinngemäss anwendbar.223
 Art. 119
 5. Erneuerung
 
@@ -4302,7 +4406,7 @@ Art. 119
 
 für die letzten 24 Monate wenigstens 24 Hubschrauberflugstunden
 nachzuweisen, wovon wenigstens 12 Stunden für die letzten 12 Monate.
-2 ...213
+2 …224
 3 Für
 
 Privat-Hubschrauberpiloten mit einer Flugerfahrung von über
@@ -4319,12 +4423,12 @@ a.
 
 Er muss wenigstens 100 Flugstunden auf Hubschraubern nachweisen.
 
-b.214 Er muss eine Nachtflugausbildung am Doppelsteuer von
+b.225 Er muss eine Nachtflugausbildung am Doppelsteuer von
 wenigstens 5 Flugstunden mit wenigstens 30 Starten und
 30 Anflügen mit Landungen bei Nacht mit Hubschraubern
 erhalten haben; wenigstens 3 Starte und 3 Anflüge mit Landungen bei Nacht müssen in den letzten 3 Monaten ausgeführt
 worden sein.
-c.215 Er muss mit einem Hubschrauberfluglehrer an Bord eines
+c.226 Er muss mit einem Hubschrauberfluglehrer an Bord eines
 Hubschraubers einen Überlandflug bei Nacht mit Landung auf
 einem wenigstens 50 km vom Startpunkt entfernten Landepunkt ausgeführt haben.
 Art. 121
@@ -4333,34 +4437,31 @@ des Trägers
 
 Der Träger der Erweiterung für Nachtflug ist unter Vorbehalt von
 Artikel 15 Absatz 1 berechtigt,
+
+223
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+224 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963).
+225 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+226 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+63
+
+748.222.1
+
+Luftfahrt
+
 a.
 
 nichtgewerbsmässige Sichtflüge bei Nacht auszuführen;
 
-b.216 Passagiere
-
-mitzuführen, wenn er in den letzten 3 Monaten
+b.227 Passagiere mitzuführen, wenn er in den letzten 3 Monaten
 wenigstens 3 Starte und 3 Anflüge mit Landungen bei Nacht
 ausgeführt hat und die Bedingungen von Artikel 118 Absatz 1
 Buchstabe b erfüllt.
-
-213
-214
-
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-215 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-216 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-62
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 Art. 122
 2. Landungen
 im Gebirge
@@ -4372,9 +4473,9 @@ a.
 
 Er muss wenigstens 100 Flugstunden auf Hubschraubern nachweisen.
 
-b.217 Er muss die Ausbildung im Gebirgsflug mit Hubschraubern
+b.228 Er muss die Ausbildung im Gebirgsflug mit Hubschraubern
 nach den Richtlinien des Bundesamtes für Zivilluftfahrt absolviert haben.
-c.218 Er muss eine Flugprüfung nach Artikel 117 bestanden haben,
+c.229 Er muss eine Flugprüfung nach Artikel 117 bestanden haben,
 welche mindestens 2 Landungen in Höhenlagen von 1100–
 2000 Meter über Meer und 3 Landungen über 2000 Meter über
 Meer, wovon eine Landung über 2700 Meter über Meer enthalten muss.
@@ -4387,13 +4488,30 @@ a.
 
 nichtgewerbsmässige Landungen im Gebirge auszuführen;
 
-b.219 Passagiere mitzuführen, wenn er in den letzten 12 Monaten
+b.230 Passagiere mitzuführen, wenn er in den letzten 12 Monaten
 wenigstens 50 Anflüge mit Landungen im Gebirge oder einen
-Kontrollflug mit einem vom Bundesamt für Zivilluftfahrt
-bezeichneten Hubschrauberfluglehrer an Bord ausgeführt hat
-und die Bedingungen nach Artikel 118 Absatz 1 Buchstabe b
+Kontrollflug mit einem vom Bundesamt für Zivilluftfahrt bezeichneten Hubschrauberfluglehrer an Bord ausgeführt hat und
+die Bedingungen nach Artikel 118 Absatz 1 Buchstabe b
 erfüllt. Der Kontrollflug ist vom Fluglehrer im Flugbuch zu
 bestätigen.
+
+227
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+228 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+229 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+230 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+64
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 Art. 124
 c. Ausländische
 Ausweise
@@ -4401,23 +4519,8 @@ Ausweise
 Träger ausländischer Ausweise für Landungen im Gebirge dürfen solche Landungen in der Schweiz erst ausführen, nachdem ihre Eignung
 von einem schweizerischen Fluglehrer, der Hubschrauberpiloten in der
 Gebirgslandetechnik ausbilden darf, geprüft worden ist. Zwischenstaatliche Vereinbarungen bleiben vorbehalten.
+Art. 125231
 
-217
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-218 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-219 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-63
-
-748.222.1
-
-Luftfahrt
-
-Art. 125220
 III. Ausweis für
 Hubschrauberfluglehrer
 1. Voraussetzungen für
@@ -4461,7 +4564,7 @@ Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegier
 
 Voraussetzungen nach Absatz 1 Buchstaben a–d müssen im
 Zeitpunkt der Anmeldung erfüllt sein.
-Art. 126221
+Art. 126232
 
 2. Provisorischer
 Ausweis
@@ -4472,75 +4575,12 @@ dieser berechtigt ihn, unter Vorbehalt von Artikel 15 Absatz 1, unter
 Aufsicht eines Hubschrauberfluglehrers die in Artikel 127 festgelegten
 Rechte, mit Ausnahme der in Absatz 1, Buchstaben d und e erwähnten
 Ausbildungstätigkeit, auszuüben.
-Art. 127
 
-3. Rechte
-des Trägers
-
-220
-
-1 Der Träger eines Ausweises für Hubschrauberfluglehrer ist, sofern er
-
-die Bedingungen von Artikel 15 Absatz 1 erfüllt und Träger eines gültigen Ausweises für Hubschrauberpiloten ist, berechtigt:
+231
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-221 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-64
-
-Ausweise für Flugpersonal
-
-a.
-
-748.222.1
-
-Flugschüler für den Erwerb des Ausweises für Privat-Hubschrauberpiloten auszubilden;
-
-b.222 Piloten auf alle Hubschraubermuster, die er selber führen darf,
-umzuschulen und einzuweisen;
-c.223 Piloten im Nachtflug auszubilden, wenn er die Erweiterung für
-Nachtflug besitzt und in den letzten 3 Monaten bei Nacht
-wenigstens 3 Starte und 3 Anflüge mit Landungen auf Hubschraubern ausgeführt hat;
-d.224 Piloten für die Benützung von Nachtsichtgeräten auszubilden,
-wenn er selbst die entsprechende Ausbildung erhalten hat und
-in den letzten 3 Monaten wenigstens 3 Starte und 3 Landungen
-mit Nachtsichtgeräten in einem Hubschrauber ausgeführt hat;
-e.225 Piloten in der Gebirgslandetechnik auszubilden, wenn er die
-Erweiterung für Landungen im Gebirge besitzt und einen vom
-Bundesamt für Zivilluftfahrt durchgeführten oder anerkannten
-Fluglehrerkurs für Landungen im Gebirge bestanden hat und
-wenn er die Bedingungen nach Artikel 123 Buchstabe b erfüllt;
-f.226 Piloten für den Erwerb des Ausweises für Berufs-Hubschrauberpiloten auszubilden, wenn er einen gültigen Ausweis für
-Berufs-Hubschrauberpiloten besitzt und die vom Bundesamt
-für Zivilluftfahrt verlangte Zusatzausbildung abgeschlossen
-hat;
-g.227 Piloten für den Erwerb der Erweiterung für Abflüge bei
-Boden- oder Hochnebel auszubilden und Kontrollflüge im
-Sinne von Artikel 136 abzunehmen, wenn er einen gültigen
-Ausweis für Berufs-Hubschrauberpiloten und eine gültige
-Erweiterung für Abflüge bei Boden- oder Hochnebel oder eine
-gültige Sonderbewilligung für Instrumentenflug (Hubschrauber) besitzt;
-
-222
-223
-224
-225
-226
-227
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+232 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
 65
@@ -4549,14 +4589,75 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 
 Luftfahrt
 
-h.228 Piloten für den Erwerb der Sonderbewilligung für Instrumentenflug (Hubschrauber) auszubilden, wenn er eine gültige Sonderbewilligung für Instrumentenflug mit Erweiterung für
+Art. 127
+3. Rechte
+des Trägers
+
+1 Der Träger eines Ausweises für Hubschrauberfluglehrer ist, sofern er
+
+die Bedingungen von Artikel 15 Absatz 1 erfüllt und Träger eines gültigen Ausweises für Hubschrauberpiloten ist, berechtigt:
+a.
+
+Flugschüler für den Erwerb des Ausweises für Privat-Hubschrauberpiloten auszubilden;
+
+b.233 Piloten auf alle Hubschraubermuster, die er selber führen darf,
+umzuschulen und einzuweisen;
+c.234 Piloten im Nachtflug auszubilden, wenn er die Erweiterung für
+Nachtflug besitzt und in den letzten 3 Monaten bei Nacht
+wenigstens 3 Starte und 3 Anflüge mit Landungen auf Hubschraubern ausgeführt hat;
+d.235 Piloten für die Benützung von Nachtsichtgeräten auszubilden,
+wenn er selbst die entsprechende Ausbildung erhalten hat und
+in den letzten 3 Monaten wenigstens 3 Starte und 3 Landungen
+mit Nachtsichtgeräten in einem Hubschrauber ausgeführt hat;
+e.236 Piloten in der Gebirgslandetechnik auszubilden, wenn er die
+Erweiterung für Landungen im Gebirge besitzt und einen vom
+Bundesamt für Zivilluftfahrt durchgeführten oder anerkannten
+Fluglehrerkurs für Landungen im Gebirge bestanden hat und
+wenn er die Bedingungen nach Artikel 123 Buchstabe b erfüllt;
+f.237 Piloten für den Erwerb des Ausweises für Berufs-Hubschrauberpiloten auszubilden, wenn er einen gültigen Ausweis für
+Berufs-Hubschrauberpiloten besitzt und die vom Bundesamt
+für Zivilluftfahrt verlangte Zusatzausbildung abgeschlossen
+hat;
+g.238 Piloten für den Erwerb der Erweiterung für Abflüge bei
+Boden- oder Hochnebel auszubilden und Kontrollflüge im
+Sinne von Artikel 136 abzunehmen, wenn er einen gültigen
+Ausweis für Berufs-Hubschrauberpiloten und eine gültige
+Erweiterung für Abflüge bei Boden- oder Hochnebel oder eine
+gültige Sonderbewilligung für Instrumentenflug (Hubschrauber) besitzt;
+233
+234
+235
+236
+237
+238
+
+66
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+h.239 Piloten für den Erwerb der Sonderbewilligung für Instrumentenflug (Hubschrauber) auszubilden, wenn er eine gültige Sonderbewilligung für Instrumentenflug mit Erweiterung für
 Instrumentenfluglehrer (Hubschrauber) besitzt.
 2 Ausbildungsflüge am Doppelsteuer darf er nur ausführen, wenn er in
 
 den letzten 3 Monaten wenigstens 10 Minuten mit dem betreffenden
 Hubschraubermuster geflogen ist und dabei wenigstens 3 Starte und
-3 Anflüge mit Landungen ausgeführt hat.229
-Art. 128230
+3 Anflüge mit Landungen ausgeführt hat.240
+Art. 128241
 4. Erneuerung
 
 1 Für die Erneuerung des Hubschrauberfluglehrer-Ausweises muss der
@@ -4574,27 +4675,25 @@ Berufs-Hubschrauberpiloten
 1. Voraussetzungen für
 die Erteilung
 
-228
-229
-230
-231
-232
-233
-
-66
+239
+240
+241
+242
+243
+244
 
 Für den Erwerb eines Ausweises für Berufs-Hubschrauberpiloten muss
 der Bewerber den allgemeinen Erfordernissen nach den Artikeln 2–5
 genügen und ausserdem folgende Voraussetzungen erfüllen:
-a.231Er muss Träger eines Ausweises für Privat-Hubschrauberpiloten mit der Berechtigung für internationale Radiotelefonie
+a.242Er muss Träger eines Ausweises für Privat-Hubschrauberpiloten mit der Berechtigung für internationale Radiotelefonie
 (UIT) nach Artikel 174 sein.
 b.
 
-...232
+…243
 
 c.
 
-...233
+…244
 
 d.
 
@@ -4611,19 +4710,21 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
 
-Ausweise für Flugpersonal
-
-e.
+67
 
 748.222.1
 
+Luftfahrt
+
+e.
+
 Er muss die Fähigkeitsprüfung bestanden haben.
 
-f.234 Er muss ein ärztliches Tauglichkeitsattest für Berufspiloten
+f.245 Er muss ein ärztliches Tauglichkeitsattest für Berufspiloten
 vorlegen.
-g.235 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
+g.246 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
 Art. 130
-2. Ausbildungsnachweis236
+2. Ausbildungsnachweis247
 
 1 Der Bewerber muss wenigstens 150 Hubschrauberflugstunden nach-
 
@@ -4636,29 +4737,31 @@ a.
 
 35 Flugstunden als verantwortlicher Pilot;
 
-b.237 10 Stunden Überlandflug als verantwortlicher Pilot, mit einem
+b.248 10 Stunden Überlandflug als verantwortlicher Pilot, mit einem
 Flug von wenigstens 270 km (150 NM), während welchem je
 eine vollständige Zwischenlandung (full-stop landing) auf 2
 verschiedenen kontrollierten Flugplätzen durchgeführt werden
 muss;
-c.238 wenigstens 10 Stunden Ausbildung im Instrumentenflug,
+c.249 wenigstens 10 Stunden Ausbildung im Instrumentenflug,
 wovon bis zu 5 Stunden durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät ersetzt werden können.
 3 Von
 
 der Gesamtflugzeit können bis zu maximal 10 Flugstunden
-durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät nach einem genehmigten Programm ersetzt werden.239
+durch Übungen auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät nach einem genehmigten Programm ersetzt werden.250
 
 4 Der Bewerber muss zudem am Doppelsteuer eines Hubschraubers
 
 die vorgeschriebene praktische Ausbildung durch einen hiezu berechtigten Hubschrauberfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass der Bewerber über die als Berufs-Hubschrauberpilot
 notwendige operationelle Erfahrung in folgenden Bereichen verfügt:
 
-234
-235
-236
-237
-238
-239
+245
+246
+247
+248
+249
+250
+
+68
 
 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1963).
@@ -4673,11 +4776,9 @@ Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Jul
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-67
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 a.
 
@@ -4730,14 +4831,12 @@ mit simulierter Funktionsstörung der Bordsysteme des Hubschraubers; Anflug und 
 l.
 
 An- und Abflüge sowie Überflüge bei kontrollierten Flugplätzen, Einhalten der Verfahren der Flugsicherungsdienste sowie
-der Radiotelefonieverfahren und Redewendungen.240
+der Radiotelefonieverfahren und Redewendungen.251
 
-Art. 131241
+Art. 131252
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
-
-240
 
 1 Die theoretische Prüfung umfasst folgende Fächer mit einem der
 
@@ -4758,14 +4857,18 @@ d.
 
 menschliches Leistungsvermögen;
 
+251
+
 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-241 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+252 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-68
+69
 
-Ausweise für Flugpersonal
+748.222.1
+
+Luftfahrt
 
 e.
 
@@ -4787,11 +4890,9 @@ i.
 
 Radiotelefonie international (UIT) nach Artikel 174.
 
-748.222.1
-
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 132242
+Art. 132253
 b. Flugprüfung
 
 Die Flugprüfung weist einen der Tätigkeit eines Berufs-Hubschrauberpiloten entsprechenden Schwierigkeitsgrad auf. Der Bewerber muss
@@ -4834,33 +4935,40 @@ b.
 
 im gewerbsmässigen Luftverkehr die Funktionen eines verantwortlichen oder zweiten Piloten auszuüben;
 
-c.243 gewerbsmässige oder nichtgewerbsmässige Flüge zum Absetzen von Fallschirmspringern durchzuführen, wenn er sinngemäss nach Artikel 56 Buchstabe c eingewiesen worden ist;
+c.254 gewerbsmässige oder nichtgewerbsmässige Flüge zum Absetzen von Fallschirmspringern durchzuführen, wenn er sinngemäss nach Artikel 56 Buchstabe c eingewiesen worden ist;
+d.255 gewerbsmässige Sichtflüge bei Nacht auszuführen, wenn er
+Träger der Erweiterung für Nachtflug ist und
 
-242
+253
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-243 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+254 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+255 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-69
+70
+
+Ausweise für Flugpersonal
 
 748.222.1
 
-Luftfahrt
+–
 
-d.244 gewerbsmässige Sichtflüge bei Nacht auszuführen, wenn er
-Träger der Erweiterung für Nachtflug ist und
-– wenn er die Bedingungen von Artikel 121 Buchstabe b
+wenn er die Bedingungen von Artikel 121 Buchstabe b
 erfüllt, oder
-– wenn es sich um Sichtflüge bei Nacht im Rahmen einer
+wenn es sich um Sichtflüge bei Nacht im Rahmen einer
 Rettungsaktion handelt;
-e.245 Nachtsichtflüge mit Nachtsichtgeräten auszuführen, sofern er
+
+–
+
+e.256 Nachtsichtflüge mit Nachtsichtgeräten auszuführen, sofern er
 eine vom Bundesamt für Zivilluftfahrt anerkannte Ausbildung
 absolviert hat; diese Ausbildung ist im Flugbuch zu bestätigen;
-f.246 gewerbsmässige Landungen im Gebirge auszuführen, wenn er
+f.257 gewerbsmässige Landungen im Gebirge auszuführen, wenn er
 Träger der entsprechenden Erweiterung ist und die Bedingungen nach Artikel 123 Buchstabe b erfüllt;
-g.247 Arbeitsflüge auszuführen, die besondere Kenntnisse erfordern,
+g.258 Arbeitsflüge auszuführen, die besondere Kenntnisse erfordern,
 sofern er durch einen mit diesen Arbeiten vertrauten Hubschrauberpiloten nach einem vom Bundesamt für Zivilluftfahrt
 bewilligten Programm eingeführt worden ist; die Einführung
 ist im Flugbuch zu bestätigen.
@@ -4887,38 +4995,33 @@ Berechtigung wird in Form eines Anhangs zum Führerausweis ausgestellt;
 
 l.
 
-...248
+…259
 
 2 Die in Absatz 1 Buchstaben b–k aufgeführten Berechtigungen sind
 
 nur gültig, wenn der Träger in den letzten 3 Monaten wenigstens
-244
-245
-246
-247
-248
+10 Minuten mit dem betreffenden Hubschraubermuster geflogen ist
 
-70
+256
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+257 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+258 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+259 Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
 
-Ausweise für Flugpersonal
+71
 
 748.222.1
 
-10 Minuten mit dem betreffenden Hubschraubermuster geflogen ist
-und dabei wenigstens 3 Starte und 3 Anflüge mit Landungen ausgeführt hat.249
+Luftfahrt
+
+und dabei wenigstens 3 Starte und 3 Anflüge mit Landungen ausgeführt hat.260
 3 Für die Eintragung der verschiedenen Hubschraubermuster sind die
 
-Artikel 82–93 sinngemäss anwendbar.250
+Artikel 82–93 sinngemäss anwendbar.261
 Art. 134
 5. Erneuerung
 
@@ -4951,9 +5054,11 @@ c.
 
 Er muss die vom Bundesamt für Zivilluftfahrt festgelegte theoretische und praktische Fähigkeitsprüfung bestanden haben.
 
-Art. 136251
+Art. 136262
 b. Rechte
 des Trägers
+
+260
 
 Der Träger der Erweiterung ist im Rahmen der Rechte seines Ausweises für Berufs-Hubschrauberpiloten berechtigt, Abflüge bei Bodenoder Hochnebel nach den Weisungen des Bundesamtes für Zivilluftfahrt durchzuführen, wenn er in den letzten 12 Monaten mit einem
 hiezu ermächtigten Hubschrauberfluglehrer am Doppelsteuer einen
@@ -4962,20 +5067,18 @@ bestanden hat oder wenn er Träger einer gültigen Sonderbewilligung
 für Instrumentenflug (Hubschrauber) ist. Dieser Flug ist im Flugbuch
 zu bestätigen.
 
-249
-
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-250 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+261 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-251 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+262 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-71
+72
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 Art. 137
 V. Instrumentenflug
@@ -4986,10 +5089,10 @@ a. Voraussetzungen für die
 Erteilung
 
 Für den Erwerb der Sonderbewilligung für Instrumentenflug (Hubschrauber) muss der Bewerber folgende Voraussetzungen erfüllen:
-a.252 Er muss Träger eines Ausweises für Hubschrauberpiloten mit
+a.263 Er muss Träger eines Ausweises für Hubschrauberpiloten mit
 der Berechtigung für internationale Radiotelefonie (UIT) nach
 Artikel 174 sein.
-b.253 Er muss Träger der Erweiterung für Nachtflug sein oder die
+b.264 Er muss Träger der Erweiterung für Nachtflug sein oder die
 Bedingungen nach Artikel 120 erfüllen.
 c.
 
@@ -5017,29 +5120,27 @@ Erneuerung
 1 Der Träger der Sonderbewilligung ist im Rahmen der Rechte seines
 
 Ausweises für Hubschrauberpiloten berechtigt, als verantwortlicher
-oder zweiter Pilot mit Hubschraubern:254
-a.255 Instrumentenflüge bei Tag und bei Nacht durchzuführen;
+oder zweiter Pilot mit Hubschraubern:265
+a.266 Instrumentenflüge bei Tag und bei Nacht durchzuführen;
 b.
 
-...256
+…267
 
-c.257 Sichtflüge bei Nacht durchzuführen, unter Vorbehalt von Artikel 121 Buchstabe b;
+c.268 Sichtflüge bei Nacht durchzuführen, unter Vorbehalt von Artikel 121 Buchstabe b;
 d.
 
 Abflüge bei Boden- oder Hochnebel nach den Weisungen des
 Bundesamtes für Zivilluftfahrt durchzuführen.
 
-2 Die Bestimmungen der Artikel 98 und 99 gelten sinngemäss.258
+2 Die Bestimmungen der Artikel 98 und 99 gelten sinngemäss.269
 
-252
-253
-254
-255
-256
-257
-258
-
-72
+263
+264
+265
+266
+267
+268
+269
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
@@ -5055,11 +5156,13 @@ Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-Ausweise für Flugpersonal
+73
 
 748.222.1
 
-Art. 139259
+Luftfahrt
+
+Art. 139270
 1 Für den Erwerb der Erweiterung für Instrumentenfluglehrer (Hub2. Erweiterung
 für Instrumenschrauber) muss der Bewerber folgende Voraussetzungen erfüllen:
 tenfluglehrer
@@ -5109,25 +5212,25 @@ haben.
 
 Voraussetzungen nach Absatz 1 Buchstaben a–d müssen im
 Zeitpunkt der Anmeldung erfüllt sein.
-Art. 139a260
+Art. 139a271
 
 aa. Provisorischer Ausweis
+
+270
 
 Nach bestandenem Instrumentenfluglehrerkurs wird dem Bewerber ein
 provisorischer Ausweis ausgestellt; dieser berechtigt ihn unter Vorbehalt von Artikel 15 Absatz 1 zur Ausbildung von Piloten unter Aufsicht eines Instrumentenfluglehrers (Hubschrauber).
 
-259
-
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-260 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+271 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-73
+74
+
+Ausweise für Flugpersonal
 
 748.222.1
-
-Luftfahrt
 
 Art. 140
 b. Rechte
@@ -5135,12 +5238,12 @@ des Trägers
 
 Der Träger der Erweiterung für Instrumentenfluglehrer (Hubschrauber) ist, sofern er die Bedingungen der Artikel 15 Absatz 1 und 127
 Absatz 2 erfüllt und unter der Voraussetzung, dass er Träger eines
-gültigen Ausweises für Hubschrauberpiloten und einer gültigen Sonderbewilligung für Instrumentenflug (Hubschrauber) ist, berechtigt:261
+gültigen Ausweises für Hubschrauberpiloten und einer gültigen Sonderbewilligung für Instrumentenflug (Hubschrauber) ist, berechtigt:272
 a.
 
 Piloten für den Erwerb der Sonderbewilligung für Instrumentenflug (Hubschrauber) auszubilden;
 
-b.262 die Rechte eines Hubschrauberfluglehrers auszuüben, wenn er
+b.273 die Rechte eines Hubschrauberfluglehrers auszuüben, wenn er
 Träger des Ausweises für Hubschrauberfluglehrer ist.
 Art. 141
 VI. Andere
@@ -5151,47 +5254,76 @@ Hubschrauber zum Verkehr zugelassen sind, legt das Bundesamt für
 Zivilluftfahrt im Einzelfall fest.
 
 E. Ausweise für Segelflieger
-Art. 142
+Art. 142274
 I. Segelfliegerausweis
 1. Voraussetzungen für
 die Erteilung
 
-1 Für den Erwerb eines Segelfliegerausweises muss der Bewerber den
+1 Für den Erwerb eines Segelfliegerausweises muss der Bewerber die
 
-allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem folgende Voraussetzungen erfüllen:
+allgemeinen Voraussetzungen nach den Artikeln 2–5 erfüllen.
+2 Die
+
+medizinische Eignung von Segelfliegern wird aufgrund der
+Voraussetzungen der Klasse 2 gemäss JAR-FCL 3275 geprüft.
+
+3 Das Bundesamt für Zivilluftfahrt kann im Einzelfall von der Erfüllung einzelner Voraussetzungen absehen, falls:
+
 a.
 
-Er muss die vorgeschriebene Ausbildung erhalten haben.
+die Flugsicherheit gewährleistet ist; und
 
 b.
 
-Er muss die Bescheinigung eines Segelfluglehrers vorlegen,
-dass er selbständig ein Segelflugzeug montieren und demontieren kann.
+die Mindestanforderungen gemäss den Normen276 der Internationalen Zivilluftfahrtsorganisation (ICAO) in Anhang I zum
+Übereinkommen vom 7. Dezember 1944277 über die Internationale Zivilluftfahrt (Chicago-Übereinkommen) erfüllt sind.
 
-c.
+4 Zudem muss der Bewerber:
+272
+273
+274
+275
 
-Er muss die Fähigkeitsprüfung bestanden haben.
-
-2 Die Ausbildung kann statt auf einem Segelflugzeug teilweise auf
-
-einem Motorsegler stattfinden.263
-
-261
+276
+277
 
 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-262 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
-263 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+JAR-FCL 3 wird nicht in der AS publiziert und nicht übersetzt. Das Regelwerk kann beim
+Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.admin.ch) eingesehen oder
+bei der zuständigen Stelle der Joint Aviation Authorties gegen Entgelt bezogen werden.
+Diese Dokumente können im Buchhandel oder bei der ICAO (www.icao.int) bestellt oder
+abonniert werden.
+SR 0.748.0
 
-74
-
-Ausweise für Flugpersonal
+75
 
 748.222.1
 
-Art. 143264
+Luftfahrt
+
+a.
+
+die vorgeschriebene Ausbildung erhalten haben;
+
+b.
+
+die Bescheinigung eines Segelfluglehrers vorlegen, dass er
+selbstständig ein Segelflugzeug montieren und demontieren
+kann;
+
+c.
+
+die Fähigkeitsprüfung bestanden haben.
+
+5 Die Ausbildung kann statt auf einem Segelflugzeug teilweise auf
+
+einem Motorsegler stattfinden.
+Art. 143278
 2. Ausbildungsnachweis
 
 1 Der Bewerber muss vor der Ausstellung eines Segelfliegerausweises
@@ -5209,6 +5341,11 @@ geschriebene praktische Ausbildung durch einen hiezu berechtigten
 Segelfluglehrer erhalten haben. Dieser ist dafür verantwortlich, dass
 der Bewerber über die als Segelflieger notwendige operationelle
 Erfahrung in folgenden Bereichen verfügt:
+
+278
+
+76
+
 a.
 
 Flugvorbereitung, insbesondere Montage und Kontrolle des
@@ -5249,7 +5386,14 @@ i.
 
 Notverfahren.
 
-Art. 144265
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 144279
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
@@ -5264,19 +5408,6 @@ Luftrecht;
 b.
 
 allgemeine Luftfahrzeugkenntnis;
-
-264
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-265 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-75
-
-748.222.1
-
-Luftfahrt
 
 c.
 
@@ -5310,9 +5441,9 @@ einer Amtssprache nach Artikel 176.
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 3 Ein Bewerber für einen Segelflugausweis kann auf das Ablegen des
 Theoriefaches «Radiotelefonie» verzichten. Diesfalls sind seine Rechte
-als Pilot nach Artikel 146 Absatz 2 beschränkt.266
+als Pilot nach Artikel 146 Absatz 2 beschränkt.280
 
-Art. 145267
+Art. 145281
 b. Flugprüfung
 
 Die Flugprüfung weist einen der Tätigkeit eines Segelfliegers entsprechenden Schwierigkeitsgrad auf. Der Bewerber muss an Bord eines
@@ -5337,6 +5468,20 @@ e.
 
 jederzeit das Segelflugzeug so zu beherrschen, dass nie ernsthafte Zweifel über das Gelingen eines Verfahrens oder Manövers bestehen.
 
+279
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+280 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
+281 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+77
+
+748.222.1
+
+Luftfahrt
+
 Art. 146
 4. Rechte
 des Trägers
@@ -5345,33 +5490,15 @@ a. Allgemein
 1 Der Träger eines Segelfliegerausweises ist unter Vorbehalt von Arti-
 
 kel 15 Absatz 1 berechtigt,
-a.268 Flüge mit Segelflugzeugen oder Motorseglern allein an Bord
+a.282 Flüge mit Segelflugzeugen oder Motorseglern allein an Bord
 auszuführen, wenn der Start mit der an der Flugprüfung angewandten Startmethode oder einer anderen Methode erfolgt und
-er dafür von einem hiezu berechtigten Segelfluglehrer aus-
-
-266
-267
-
-Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-268 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-76
-
-Ausweise für Flugpersonal
-
-748.222.1
-
-gebildet worden ist; die Ausbildung ist vom Fluglehrer im
-Flugbuch zu bestätigen;
+er dafür von einem hiezu berechtigten Segelfluglehrer ausgebildet worden ist; die Ausbildung ist vom Fluglehrer im Flugbuch zu bestätigen;
 b.
 
 Ausbildungsflüge zum Erwerb einer Erweiterung oder einer
 Sonderbewilligung auszuführen;
 
-c.269 Flüge mit nicht selbststartenden Motorseglern allein an Bord
+c.283 Flüge mit nicht selbststartenden Motorseglern allein an Bord
 durchzuführen, wenn er wenigstens 5 Alleinflüge mit Motorhilfe auf nicht selbststartenden Motorseglern mit einer Gesamtflugdauer von wenigstens einer Stunde unter Aufsicht eines
 Segelfluglehrers ausgeführt hat, der die Erweiterung für
 Motorsegler besitzt; die Ausbildung ist vom Fluglehrer im
@@ -5383,48 +5510,47 @@ verzichtet hat, darf seine Rechte in der Schweiz nur in den Lufträumen
 der Klasse E, F und G ausüben sowie An- und Abflüge auf und von
 Flugplätzen, welche in Kontrollzonen der Luftraumklasse D liegen,
 durchführen, sofern er über eine Bewilligung der zuständigen Flugverkehrsleitstelle des betroffenen Flugplatzes verfügt. Im Ausland gelten
-die jeweiligen nationalen Regelungen.270
+die jeweiligen nationalen Regelungen.284
 3 Das Bundesamt für Zivilluftfahrt legt fest, welche selbststartenden
-oder nicht selbststartenden Motorseglermuster im Sinne des vorliegenden Reglements als Segelflugzeuge gelten.271
+oder nicht selbststartenden Motorseglermuster im Sinne der vorliegenden Verordnung als Segelflugzeuge gelten.285
 
 Art. 147
 b. Nachtflüge
 
+282
+
 Das Bundesamt für Zivilluftfahrt bestimmt von Fall zu Fall, welche
 Bedingungen für die Durchführung von Nachtflügen erfüllt sein müssen.
-Art. 148
 
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+283 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+284 Fassung gemäss Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
+285 Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
+
+78
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 148
 c. Erneuerung
 
 1 Für
 
 die Erneuerung sind für die letzten 24 Monate wenigstens
-12 Flugstunden und 12 Landungen auf Segelflugzeugen oder Motorseglern nachzuweisen, wovon wenigstens 6 Flugstunden und 6 Landungen in den letzten 12 Monaten.272
+12 Flugstunden und 12 Landungen auf Segelflugzeugen oder Motorseglern nachzuweisen, wovon wenigstens 6 Flugstunden und 6 Landungen in den letzten 12 Monaten.286
 
-2 ...273
+2 Der
+
+Träger eines Segelfliegerausweises muss, sobald er das
+60. Altersjahr vollendet hat, innerhalb von 24 Monaten vor der Erneuerung des Ausweises einen Kontrollflug unter Aufsicht eines Fluglehrers mit Erfolg absolviert haben.287
+
 3 Motorflugleistungen können bis zur Hälfte an die vorgeschriebenen
 
 Flugleistungen angerechnet werden.
-269
-270
-271
-272
-273
-
-Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
-Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1963).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1980 (AS 1980 1963).
-
-77
-
-748.222.1
-
-Luftfahrt
-
 4 Für Segelflieger mit einer Flugerfahrung von über 350 Stunden auf
 
 Segelflugzeugen oder Motorseglern, woran bis zu 175 Stunden auf
@@ -5457,36 +5583,37 @@ Acht, bestehend aus 2 Kreisen, zu fliegen ist; nach dem Ausklinken
 sind 3 Kreise in der Zeit von höchstens 60 Sekunden auszuführen, bei
 einem Flug nach links, beim andern nach rechts. Bei beiden Fügen ist
 ferner mit einer Querneigung von 45° eine Figur in der Form einer
-Acht, bestehend aus 2 Kreisen, auszuführen.274
+Acht, bestehend aus 2 Kreisen, auszuführen.288
+
+286
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1980, in Kraft seit 1. Jan. 1981
+(AS 1980 1963).
+287 Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+288 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+79
+
+748.222.1
+
+Luftfahrt
+
 2 Jeder Flug ist mit einer Ziellandung in einer Landefläche von 30 m
 
-Breite zu beenden, wobei das Segelflugzeug in den ersten 60 m einwandfrei aufzusetzen ist.275
+Breite zu beenden, wobei das Segelflugzeug in den ersten 60 m einwandfrei aufzusetzen ist.289
 3 Nur 1 Flug darf wiederholt werden.
 
-Art. 151276
+Art. 151290
 c. Rechte
 des Trägers
-
-274
 
 Der Träger der Erweiterung für Passagierflüge ist berechtigt, Passagiere mitzuführen, wenn er in den letzten 3 Monaten wenigstens
 3 Starts und 3 Landungen oder in den letzten 6 Monaten wenigstens
 6 Starts und 6 Landungen auf Segelflugzeugen oder Motorseglern ausgeführt hat.
+Art. 152291
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-275 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-276 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-
-78
-
-Ausweise für Flugpersonal
-
-748.222.1
-
-Art. 152277
 2. Kunstflug
 a. Flugprüfung
 
@@ -5519,7 +5646,23 @@ wenn der Bewerber von seinem Programm abweicht.
 3 Jeder Flug ist mit einer Ziellandung in einer Landefläche von 30 m
 
 Breite zu beenden, wobei das Segelflugzeug in den ersten 60 m einwandfrei aufzusetzen ist.
-Art. 153278
+
+289
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+290 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+291 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+80
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 153292
 b. Rechte
 des Trägers
 
@@ -5557,20 +5700,7 @@ Erwerb des Segelfliegerausweises nachweisen; daran können
 bis zu 25 Motorflug- oder Motorseglerstunden angerechnet
 werden.
 
-277
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-278 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-
-79
-
-748.222.1
-
-Luftfahrt
-
-b.279 Er muss von einem hiezu berechtigten Segelfluglehrer während wenigstens 6 Stunden im Instrumentenflug (Wolkenflug)
+b.293 Er muss von einem hiezu berechtigten Segelfluglehrer während wenigstens 6 Stunden im Instrumentenflug (Wolkenflug)
 auf einem Segelflugzeug oder einem Motorsegler ausgebildet
 worden sein; daran können höchstens 3 Stunden Ausbildung
 am Boden auf einem vom Bundesamt für Zivilluftfahrt anerkannten Übungsgerät angerechnet werden.
@@ -5583,8 +5713,21 @@ Er muss die Fähigkeitsprüfung bestanden haben.
 die Träger einer gültigen Sonderbewilligung für
 Instrumentenflug (Flugzeug) sind, oder aktive schweizerische Militärflieger mit einer gleichwertigen Ausbildung, haben lediglich die in den
 Buchstaben a und c festgelegten Voraussetzungen zu erfüllen.
-Art. 155
 
+292
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+293 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+81
+
+748.222.1
+
+Luftfahrt
+
+Art. 155
 b. Fähigkeitsprüfung
 aa. Theoretische
 Prüfung
@@ -5607,7 +5750,7 @@ bb. Flugprüfung
 
 1 Die Flugprüfung an Bord eines für den Instrumentenflug (Wolken-
 
-flug) zugelassenen Segelflugzeuges oder Motorseglers umfasst folgende Übungen:280
+flug) zugelassenen Segelflugzeuges oder Motorseglers umfasst folgende Übungen:294
 a.
 
 einen Geradeausflug von 2 Minuten Dauer auf einem vom
@@ -5625,23 +5768,7 @@ vom Sachverständigen eingeleiteten anormalen Fluglagen.
 
 2 Die Flugprüfung kann in 1 Flug oder in 2 Flügen durchgeführt wer-
 
-den.281
-
-279
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-280 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-281 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-
-80
-
-Ausweise für Flugpersonal
-
-748.222.1
-
+den.295
 Art. 157
 c. Rechte
 des Trägers
@@ -5656,8 +5783,21 @@ Doppelsteuer einen Instrumentenkontrollflug von wenigstens 10 Minuten Dauer best
 die Träger einer gültigen Sonderbewilligung für
 Instrumentenflug (Flugzeug) sind, und aktiven Militärfliegern mit
 einem gleichwertigen Übungsstand, wird dieser Kontrollflug erlassen.
-Art. 158
 
+294
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+295 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+82
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 158
 4. Führen von
 Motorseglern
 a. Allgemein
@@ -5672,7 +5812,7 @@ Für den Erwerb einer Erweiterung für Motorsegler muss der Bewerber
 folgende Voraussetzungen erfüllen:
 a.
 
-...282
+…296
 
 b.
 
@@ -5695,8 +5835,6 @@ Massnahmen zu erstrecken.
 folgende Übungen an Bord eines Motorseglers nachweisen:
 a.
 
-282
-
 wenigstens 5 Flugstunden und 20 Landungen, wovon
 – wenigstens 6 Landungen allein an Bord mit abgestelltem
 Motor auf dem Ausbildungsplatz;
@@ -5705,20 +5843,27 @@ Motorhilfe oder mit abgestelltem Motor ausserhalb des
 Ausbildungsplatzes, auf wenigstens 3 verschiedenen
 Flugplätzen und unter unmittelbarer Aufsicht des Fluglehrers; diese Landungen dürfen nicht mit dem NavigationsDreieckflug über 250 km verbunden werden;
 
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+b.297 einen Navigationsflug allein an Bord von wenigstens 270 km
+(150 NM), während welchem je eine vollständige Zwischenlandung (full-stop landing) auf zwei verschiedenen Flugplätzen durchgeführt werden muss;
+c.298 Einweisungsflüge in die alpinen Verhältnisse.
+3 Wenn der Bewerber Träger eines Motorpilotenausweises ist, muss er
 
-81
+wenigstens 2½ Flugstunden und 10 Landungen an Bord eines Motorseglers nachweisen, wovon:
+296
+297
+
+Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+298 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+83
 
 748.222.1
 
 Luftfahrt
 
-b.283 einen Navigationsflug allein an Bord von wenigstens 270 km
-(150 NM), während welchem je eine vollständige Zwischenlandung (full-stop landing) auf zwei verschiedenen Flugplätzen durchgeführt werden muss;
-c.284 Einweisungsflüge in die alpinen Verhältnisse.
-3 Wenn der Bewerber Träger eines Motorpilotenausweises ist, muss er
-
-wenigstens 2½ Flugstunden und 10 Landungen an Bord eines Motorseglers nachweisen, wovon:
 a.
 
 wenigstens 3 Landungen allein an Bord mit oder ohne Motorhilfe auf dem Ausbildungsplatz;
@@ -5736,7 +5881,7 @@ Prüfung
 1 Segelflieger müssen die theoretische Prüfung für Privatpiloten nach
 
 Artikel 52 bestehen. Die Prüfung ist vor einem Sachverständigen für
-Privatpilotenprüfungen abzulegen.285
+Privatpilotenprüfungen abzulegen.299
 2 Für Motorpiloten entfällt die theoretische Prüfung.
 
 Art. 162
@@ -5755,38 +5900,39 @@ Art. 163
 e. Rechte
 des Trägers
 
-283
-
 1 Der Träger eines Segelfliegerausweises mit Erweiterung für Motor-
 
 segler ist unter Vorbehalt von Artikel 15 Absatz 1 berechtigt:
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-284 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-285 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-82
-
-Ausweise für Flugpersonal
-
-748.222.1
-
-a.286 nichtgewerbsmässige Flüge allein an Bord eines Motorseglers
+a.300 nichtgewerbsmässige Flüge allein an Bord eines Motorseglers
 durchzuführen;
 b.
 
 Passagiere mitzuführen, wenn er eine gültige Erweiterung für
 Passagierflüge besitzt;
 
-c.287 Kunstflüge im Sinne von Artikel 153 durchzuführen, wenn er
+c.301 Kunstflüge im Sinne von Artikel 153 durchzuführen, wenn er
 die Erweiterung für Kunstflüge mit Segelflugzeugen besitzt;
 d.
 
-Instrumentenflüge (Wolkenflüge) allein an Bord mit abgestelltem Motor durchzuführen, wenn er eine gültige Erweiterung für Instrumentenflug (Wolkenflug) besitzt; Passagiere
-darf er mitführen, wenn er eine gültige Erweiterung für Passagierflüge besitzt.
+299
+
+Instrumentenflüge (Wolkenflüge) allein an Bord mit abgestelltem Motor durchzuführen, wenn er eine gültige Erweiterung
+für Instrumentenflug (Wolkenflug) besitzt; Passagiere darf er
+mitführen, wenn er eine gültige Erweiterung für Passagierflüge
+besitzt.
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+300 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+301 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+84
+
+Ausweise für Flugpersonal
+
+748.222.1
 
 2 Der Träger eines Motorpilotenausweises mit Erweiterung für Motor-
 
@@ -5812,48 +5958,48 @@ auf Motorseglern ausgeführt hat.
 Der Träger eines Motorpilotenausweises mit Erweiterung für Motorsegler ist nicht berechtigt, Segelflüge oder Flüge mit abgestelltem
 Motor durchzuführen.
 Art. 164
-III. Segelfluglehrer-Ausweis
+III. Segelflugleh- 1 Für den Erwerb eines Segelfluglehrer-Ausweises muss der Bewerber
+rer-Ausweis
+folgende Voraussetzungen erfüllen:
 1. Voraussetzungen für
+a. Er muss Träger des Segelfliegerausweises und der Erweiterung
 die Erteilung
 
-1 Für den Erwerb eines Segelfluglehrer-Ausweises muss der Bewerber
-
-folgende Voraussetzungen erfüllen:
-a.
-
-Er muss Träger des Segelfliegerausweises und der Erweiterung
 für Passagierflüge sein.
 
-b.288 Er muss wenigstens 200 Flugstunden auf Segelflugzeugen
+b.302 Er muss wenigstens 200 Flugstunden auf Segelflugzeugen
 nachweisen; daran können bis zu 100 Motorflug- oder Hubschrauberflugstunden angerechnet werden.
-286
+b.bis303 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
+c.304 Er muss von einem Segelfluglehrer empfohlen sein, der sich
+verpflichtet, die vorgeschriebene Ausbildungstätigkeit des
+Bewerbers zu überwachen.
+d.305 Er muss durch diejenige Segelflugschule angemeldet sein, die
+den Bewerber vorbereitet hat und bei der er die vorgeschriebene Ausbildungstätigkeit absolvieren kann.
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+302
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+303 Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
-287 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-288 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+304 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+305 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
 (AS 1997 1393).
 
-83
+85
 
 748.222.1
 
 Luftfahrt
 
-b.bis289 Er muss einen Auszug aus dem schweizerischen Zentralstrafregister vorlegen.
-c.290 Er muss von einem Segelfluglehrer empfohlen sein, der sich
-verpflichtet, die vorgeschriebene Ausbildungstätigkeit des
-Bewerbers zu überwachen.
-d.291 Er muss durch diejenige Segelflugschule angemeldet sein, die
-den Bewerber vorbereitet hat und bei der er die vorgeschriebene Ausbildungstätigkeit absolvieren kann.
-e.292 Er muss die Fähigkeitsprüfung für die Zulassung zum Segelfluglehrer-Kurs bestanden haben.
-f.293 Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten SegelfluglehrerKurs mit Erfolg teilgenommen und die vorgeschriebene Ausbildungstätigkeit abgeschlossen haben.
+e.306 Er muss die Fähigkeitsprüfung für die Zulassung zum Segelfluglehrer-Kurs bestanden haben.
+f.307 Er muss an einem vom Bundesamt für Zivilluftfahrt durchgeführten oder delegierten und überwachten SegelfluglehrerKurs mit Erfolg teilgenommen und die vorgeschriebene Ausbildungstätigkeit abgeschlossen haben.
 2 Die
 
 Voraussetzungen nach Absatz 1 Buchstaben a–c müssen im
 Zeitpunkt der Anmeldung erfüllt sein.
-Art. 165294
+Art. 165308
 
 2. Provisorischer
 Ausweis
@@ -5866,37 +6012,11 @@ Art. 166
 Bestimmungen
 für Motorfluglehrer
 
-289
-290
-291
-292
-293
-294
-
-84
-
 Bewirbt sich ein Motorfluglehrer um einen Segelfluglehrer-Ausweis,
 so legt das Bundesamt für Zivilluftfahrt die zu erfüllenden Bedingungen fest; es berücksichtigt dabei die Erfahrung des Bewerbers in der
 Ausbildung von Motorpiloten.
-
-Eingefügt durch Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 Art. 167
+
 4. Rechte
 des Trägers
 
@@ -5913,11 +6033,29 @@ b.
 Segelflieger für den Erwerb der Erweiterung für Passagierflüge
 auszubilden;
 
-c.295 Segelflieger im einfachen Kunstflug auszubilden, wenn er die
+c.309 Segelflieger im einfachen Kunstflug auszubilden, wenn er die
 Erweiterung für Kunstflug besitzt sowie im höheren Kunstflug
 auszubilden, wenn er selbst hiefür ausgebildet worden ist oder
 Träger eines Motorpilotenausweises mit Erweiterung für
 Kunstflug ist.
+
+306
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+307 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+308 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+309 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+86
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 d.
 
 Segelflieger im Instrumentenflug (Wolkenflug) auszubilden
@@ -5938,7 +6076,7 @@ Segelflugzeugen berechtigt ist.
 2 Zur Ausbildung am Doppelsteuer ist er nur berechtigt, wenn er eine
 
 gültige Erweiterung für Passagierflüge besitzt.
-Art. 168296
+Art. 168310
 5. Erneuerung
 
 1 Für die Erneuerung des Segelfluglehrer-Ausweises muss der Träger
@@ -5947,27 +6085,11 @@ nachweisen, dass er in den letzten 4 Jahren bei einer Segelflugschule
 wenigstens 150 Flüge als Segelfluglehrer auf Segelflugzeugen oder auf
 Motorseglern durchgeführt hat, wovon 50 Flüge in den letzten
 2 Jahren. Er muss ebenfalls einen vom Bundesamt für Zivilluftfahrt
-durchgeführten oder anerkannten Weiterbildungs- oder Wiederholungskurs mit Erfolg besucht haben.297
+durchgeführten oder anerkannten Weiterbildungs- oder Wiederholungskurs mit Erfolg besucht haben.311
 2 Für Segelfluglehrer genügt der Nachweis von 75 Flügen als Segel-
 
 fluglehrer in den letzten 4 Jahren, wovon 25 Flüge in den letzten
 2 Jahren, wenn sie:
-
-295
-
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-296 Fassung gemäss Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
-(AS 1977 733).
-297 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-85
-
-748.222.1
-
-Luftfahrt
-
 a.
 
 Träger eines gültigen Motorfluglehrer-Ausweises sind, oder
@@ -5982,16 +6104,31 @@ c.
 
 in den letzten 4 Jahren wenigstens 200 Stunden auf Segelflugzeugen oder Motorseglern, wovon bis zu 100 Stunden auf
 Flugzeugen oder Hubschraubern angerechnet werden können,
-nachweisen.298
+nachweisen.312
 
 3 Die Erneuerung von Segelfluglehrer-Ausweisen von Bewerbern, die
 
 den Nachweis nach den Absätzen 1 und 2 nicht erbringen können,
 richtet sich nach den Weisungen des Bundesamtes für Zivilluftfahrt.
 
+310
+
+Fassung gemäss Ziff. I der V des UVEK vom 27. Dez. 1976, in Kraft seit 1. Mai 1977
+(AS 1977 733).
+311 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+312 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+87
+
+748.222.1
+
+Luftfahrt
+
 F. Ausweis für Bordradiotelefonisten und Theoriefach
-«Radiotelefonie»299
-Art. 169300
+«Radiotelefonie»313
+Art. 169314
 I. Ausweis für
 Bordradiotelefonisten
 1. Bedingungen
@@ -6012,11 +6149,9 @@ die praktische Prüfung nach Artikel 171 in englischer Sprache.
 2 Der Ausweis für Bordradiotelefonisten hat den Normen des Inter-
 
 nationalen Fernmeldevereins (UIT) zu entsprechen.
-Art. 170301
+Art. 170315
 2. Theoretische
 Prüfung
-
-298
 
 1 Die theoretische Prüfung umfasst folgende Fächer:
 
@@ -6041,19 +6176,6 @@ e.
 
 Flugleistungen und Flugplanung;
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-299 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-300 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-301 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-86
-
-Ausweise für Flugpersonal
-
 f.
 
 Meteorologie;
@@ -6062,11 +6184,9 @@ g.
 
 Navigation.
 
-748.222.1
-
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 171302
+Art. 171316
 3. Praktische
 Prüfung
 
@@ -6077,25 +6197,43 @@ beherrscht.
 2 Die Prüfung am Boden wird in Form eines simulierten Motorfluges
 
 durchgeführt.
+
+313
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+314 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+315 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+316 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+88
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 Art. 172
 4. Rechte
-des Trägers303
+des Trägers317
 
 Der Träger eines Ausweises für Bordradiotelefonisten ist berechtigt,
 die Radiotelefonie an Bord von Luftfahrzeugen für die Verbindungen
 mit den Verkehrsdiensten der Flugsicherung anzuwenden.
+Art. 173318
 
 5. Erneuerung
 und Übungspflicht
 
 1 Für die Erneuerung des Ausweises für Bordradiotelefonisten hat der
 
-Art. 173304
 Träger des Ausweises die Prüfung nach Artikel 171 erneut zu bestehen.
 2 Der Träger eines Ausweises für Bordradiotelefonisten ist verpflich-
 
 tet, sich auf einem genügenden Übungsstand zu halten.
-Art. 174305
+Art. 174319
 II. Theoriefach
 «Radiotelefonie»
 1. Internationale
@@ -6112,24 +6250,7 @@ b.
 
 die praktische Prüfung nach Artikel 171 in englischer Sprache.
 
-302
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-303 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-304 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-305 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-87
-
-748.222.1
-
-Luftfahrt
-
-Art. 175306
+Art. 175320
 b. Rechte des
 Trägers und
 Erneuerung
@@ -6142,7 +6263,25 @@ bestanden hat, berechtigt, die Radiotelefonie an Bord von Luftfahrzeugen für di
 
 Segelflieger, Ballonfahrer, Navigatoren oder Bordtechniker, dessen
 Gültigkeit seit über 2 Jahren abgelaufen ist, muss die praktische Prüfung nach Artikel 171 wiederholen.
-Art. 176307
+
+317
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+318 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+319 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+320 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+89
+
+748.222.1
+
+Luftfahrt
+
+Art. 176321
 2. Radiotelefonie
 in einer Amtssprache
 a. Bedingungen
@@ -6158,7 +6297,7 @@ b.
 
 die praktische Prüfung nach Artikel 176 a in deutscher, französischer oder italienischer Sprache.
 
-Art. 176a308
+Art. 176a322
 b. Praktische
 Prüfung
 
@@ -6170,33 +6309,15 @@ beherrscht.
 
 Luftfahrzeug jener Kategorie, für welche der Kandidat einen Ausweis
 erwerben will.
-Art. 176b309
+Art. 176b323
 c. Rechte des
 Trägers und
 Erneuerung
-
-306
 
 1 Nach der Ausstellung eines der in Artikel 176 erwähnten Ausweise
 
 ist der Träger, der die Prüfung in Radiotelefonie in einer der Amtssprachen bestanden hat, berechtigt, in der Schweiz oder wenn eine
 zwischenstaatliche Vereinbarung besteht, im Ausland, an Bord eines
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-307 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-308 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-309 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-88
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 Luftfahrzeuges auf den für die betreffende Amtssprache vorgesehenen
 Frequenzen die Radiotelefonie für die Verbindungen mit den Verkehrsdiensten der Flugsicherung auszuüben.
 2 Die Berechtigung gilt nur für diejenigen Luftfahrzeugkategorien, für
@@ -6206,7 +6327,23 @@ welche die praktische Prüfung nach Artikel 176a absolviert wurde.
 
 Segelflieger oder Ballonfahrer, dessen Gültigkeit seit mehr als
 2 Jahren abgelaufen ist, muss die praktische Prüfung nach Artikel 176a wiederholen.
-Art. 177310
+
+321
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+322 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+323 Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+90
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 177324
 
 G. Ausweise für Navigatoren
 Art. 178
@@ -6218,7 +6355,7 @@ die Erteilung
 Für den Erwerb eines provisorischen Navigatorenausweises muss der
 Bewerber den allgemeinen Erfordernissen nach den Artikeln 2–5
 genügen und die theoretische Prüfung bestanden haben.
-Art. 179311
+Art. 179325
 
 2. Theoretische
 Prüfung
@@ -6265,23 +6402,9 @@ Art. 180
 des Trägers,
 Erneuerung
 
-310
-311
-
 1 Der Träger eines provisorischen Navigatorenausweises ist berechtigt,
 
 die Funktion eines Navigators unter der Aufsicht eines Lehrers an
-
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-89
-
-748.222.1
-
-Luftfahrt
-
 Bord von Luftfahrzeugen auszuüben; auf Strecken, für welche die
 Mitwirkung eines Navigators nicht vorgeschrieben ist, kann der verantwortliche Pilot die Aufsicht übernehmen.
 2 Der provisorische Ausweis wird erneuert, wenn der Träger ein neues
@@ -6291,9 +6414,22 @@ Art. 181
 II. Navigatorenausweis
 1. Voraussetzungen für
 die Erteilung
+324
+325
 
 Für den Erwerb eines Navigatorenausweises muss der Bewerber den
 allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem folgende Voraussetzungen erfüllen:
+
+Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+91
+
+748.222.1
+
+Luftfahrt
+
 a.
 
 Er muss die vorgeschriebene praktische Tätigkeit nachweisen.
@@ -6336,20 +6472,17 @@ Art. 185
 
 5. Erneuerung
 
-90
-
 Für die Erneuerung muss der Bewerber ein neues Arztzeugnis vorlegen, in den letzten 12 Monaten während wenigstens 50 Flugstunden
 als Navigator tätig gewesen sein und unter Aufsicht eines Sachverständigen einen Kontrollflug mit Erfolg ausgeführt haben.
 
-Ausweise für Flugpersonal
-
-748.222.1
-
-Art. 186
 6. Erweiterung
 für Navigatorenlehrer
 
 1 Für den Erwerb einer Erweiterung für Navigatorenlehrer muss der
+
+Art. 186
+
+92
 
 Bewerber folgende Voraussetzungen erfüllen:
 a.
@@ -6366,6 +6499,10 @@ c.
 Er muss von einem schweizerischen Flugbetriebsunternehmen
 empfohlen sein.
 
+Ausweise für Flugpersonal
+
+748.222.1
+
 2 Ein Navigatorenlehrer ist berechtigt, die Ausbildung von Navigato-
 
 renanwärtern zu leiten und zu überwachen.
@@ -6381,7 +6518,7 @@ Für den Erwerb eines provisorischen Bordtechnikerausweises muss
 der Bewerber den allgemeinen Erfordernissen der Artikel 2–5 genügen
 und ausserdem einen vom Bundesamt für Zivilluftfahrt anerkannten
 Ausbildungskurs für Bordtechniker besucht und die theoretische Prüfung bestanden haben.
-Art. 188312
+Art. 188326
 
 2. Theoretische
 Prüfung
@@ -6419,17 +6556,6 @@ Radiotelefonie international (UIT) nach Artikel 174.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-312
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-91
-
-748.222.1
-
-Luftfahrt
-
 Art. 189
 3. Rechte
 des Trägers
@@ -6445,9 +6571,20 @@ Art. 190
 II. Bordtechnikerausweis
 1. Voraussetzungen für
 die Erteilung
+326
 
 Für den Erwerb eines Bordtechnikerausweises muss der Bewerber den
 allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und ausserdem folgende Voraussetzungen erfüllen:
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+93
+
+748.222.1
+
+Luftfahrt
+
 a.
 
 Er muss die vorgeschriebene praktische Tätigkeit nachweisen.
@@ -6467,13 +6604,13 @@ Der Bewerber muss in den letzten 12 Monaten während wenigstens
 50 Flugstunden auf einem Luftfahrzeug mit Turbopropeller oder
 Strahlantrieb oder während wenigstens 150 Flugstunden auf einem
 Luftfahrzeug mit Kolbenmotoren, zu deren Besatzung ein Bordtechniker gehört, tätig gewesen sein.
+Art. 192
 
 3. Praktische
 Prüfung
 
 1 Die praktische Prüfung wird während eines Fluges unter Aufsicht
 
-Art. 192
 eines Sachverständigen durchgeführt; sie umfasst die gebräuchlichen
 Arbeitsmethoden des Bordtechnikers und die bei einer Panne anzuwendenden Notverfahren.
 2 Das Bundesamt für Zivilluftfahrt kann gestatten, dass die Prüfung
@@ -6483,8 +6620,6 @@ ganz oder teilweise am Boden auf einem von ihm anerkannten
 Art. 193
 4. Rechte
 des Trägers
-
-92
 
 Der Träger eines Bordtechnikerausweises ist berechtigt,
 a.
@@ -6500,24 +6635,28 @@ auf den Luftfahrzeugmustern, um deren Eintrag er sich
 bewirbt, unter der Aufsicht eines Bordtechnikerlehrers die
 Funktionen eines Bordtechnikers auszuüben.
 
-Ausweise für Flugpersonal
-
-748.222.1
-
 Art. 194
 5. Erneuerung
 
 Für die Erneuerung muss der Bewerber ein neues Arztzeugnis vorlegen, in den letzten 12 Monaten während wenigstens 50 Flugstunden
 als Bordtechniker tätig gewesen sein und unter Aufsicht eines Sachverständigen einen Kontrollflug mit Erfolg ausgeführt haben.
-Art. 195
 
 III. Eintragung
 von Luftfahrzeugmustern
 
 1 Die erste Eintragung im Ausweis für Bordtechniker lautet auf das
 
+Art. 195
+
+94
+
 Luftfahrzeugmuster, auf welchem der Bewerber die erste theoretische
 und praktische Prüfung bestanden hat.
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 2 Will der Bewerber weitere Luftfahrzeugmuster eintragen lassen, so
 
 muss er:
@@ -6571,39 +6710,57 @@ gewesen ist.
 an einem vom Bundesamt für Zivilluftfahrt anerkannten Kurs über ein
 bestimmtes Luftfahrzeugmuster ersetzt werden.
 
-93
+I. Ausweise für Ballonfahrer
+Art. 198327
+I. Gasballonfahrer-Ausweis
+1. Voraussetzungen für
+die Erteilung
+
+327
+
+1 Für den Erwerb eines Gasballonfahrer-Ausweises muss der Bewerber
+
+die allgemeinen Voraussetzungen nach den Artikeln 2–5 erfüllen.
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+
+95
 
 748.222.1
 
 Luftfahrt
 
-I. Ausweise für Ballonfahrer
-Art. 198313
-I. Gasballonfahrer-Ausweis
-1. Voraussetzungen für
-die Erteilung
+2 Die medizinische Eignung von Gasballonfahrern wird für die Ertei-
 
-Für den Erwerb eines Gasballonfahrer-Ausweises muss der Bewerber
-den allgemeinen Erfordernissen nach den Artikeln 2–5 genügen und
-ausserdem folgende Voraussetzungen erfüllen:
+lung eines Lernausweises nach Artikel 4 Absatz 1 aufgrund der Voraussetzungen der Klasse 2 gemäss JAR-FCL 3328 geprüft.
+3 Das Bundesamt für Zivilluftfahrt kann im Einzelfall von der Erfüllung einzelner Voraussetzungen absehen, falls:
+
 a.
 
-...314
+die Flugsicherheit gewährleistet ist; und
 
 b.
 
-Er muss die Ausbildung nach Artikel 199 absolviert haben.
+die Mindestanforderungen gemäss den Normen329 der ICAO in
+Anhang I zum Chicago-Übereinkommen330 erfüllt sind.
+
+4 Zudem muss der Bewerber:
+
+a.
+
+die Ausbildung nach Artikel 199 absolviert haben;
+
+b.
+
+die Bescheinigung eines Ballonfahrlehrers vorlegen, wonach er
+das Füllen, Ausrüsten, Entleeren und Verpacken eines Gasballons selbstständig leiten kann;
 
 c.
 
-Er muss die Bescheinigung eines Ballonfahrlehrers vorlegen,
-wonach er das Füllen, Ausrüsten, Entleeren und Verpacken eines Gasballons selbständig leiten kann.
+die Fähigkeitsprüfung bestanden haben.
 
-d.
-
-Er muss die Fähigkeitsprüfung bestanden haben.
-
-Art. 199315
+Art. 199331
 2. Ausbildungsnachweis
 
 1 Der
@@ -6611,23 +6768,25 @@ Art. 199315
 Bewerber muss in den letzten 3 Jahren vor der Fahrprüfung
 wenigstens 12 Gasballonfahrten mit einer durchschnittlichen Dauer
 von 2 Stunden, wovon wenigstens eine Fahrt allein an Bord, sowie
-20 Landungen nachweisen.316
+20 Landungen nachweisen.332
 
 2 Die Ausbildung muss sich auf wenigstens 8 Tage verteilen; sie ist
 
 nach den Weisungen des Bundesamtes für Zivilluftfahrt durchzuführen.
-Art. 200317
+Art. 200333
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
 
-313
-314
-315
-316
-317
+328
 
-94
+329
+330
+331
+332
+333
+
+96
 
 1 Die theoretische Prüfung umfasst folgende Fächer mit einem der
 
@@ -6643,6 +6802,23 @@ allgemeine Luftfahrzeugkenntnis;
 c.
 
 Flugleistungen und Flugplanung;
+
+JAR-FCL 3 wird nicht in der AS publiziert und nicht übersetzt. Das Regelwerk kann beim
+Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.admin.ch) eingesehen oder
+bei der zuständigen Stelle der Joint Aviation Authorties gegen Entgelt bezogen werden.
+Diese Dokumente können im Buchhandel oder bei der ICAO (www.icao.int) bestellt oder
+abonniert werden.
+SR 0.748.0
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
 
 d.
 
@@ -6660,20 +6836,6 @@ g.
 
 Betriebsverfahren;
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 h.
 
 Grundlagen des Fluges;
@@ -6685,17 +6847,17 @@ einer Amtssprache nach Artikel 176.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 201318
+Art. 201334
 b. Fahrprüfung
 
 Die Fahrprüfung umfasst eine Fahrt mit einem Gasballon von wenigstens 2 Stunden Dauer mit einem Sachverständigen an Bord, bei welcher der Bewerber den Ballon selbständig führt und auch alle technischen Vorbereitungs- und Abschlussarbeiten leitet.
-Art. 202319
+Art. 202335
 
 4. Rechte
 des Trägers
 
 Der Träger des Gasballonfahrer-Ausweises darf Passagiere mitführen.
-Art. 203320
+Art. 203336
 
 5. Erneuerung
 
@@ -6709,7 +6871,7 @@ worden sein.
 2 Fahrten mit Heissluftballonen können bis zur Hälfte der verlangten
 Fahrleistung angerechnet werden.
 
-Art. 204321
+Art. 204337
 6. Berechtigung
 für Heissluftballone
 
@@ -6718,58 +6880,93 @@ für Heissluftballone
 Heissluftballonen eingetragen, wenn der Bewerber nachweist, dass er
 unter Aufsicht eines hiezu berechtigten Fahrlehrers in den letzten
 2 Jahren wenigstens 4 Heissluftballon-Fahrten mit einer durchschnittlichen Dauer von einer Stunde sowie 6 Landungen durchgeführt hat.
+
+334
+
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+335 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+336 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+337 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+97
+
+748.222.1
+
+Luftfahrt
+
 2 Die Ausbildung muss sich auf wenigstens 2 Tage verteilen und ist
 
 nach den Weisungen des Bundesamtes für Zivilluftfahrt durchzuführen.
 3 Der Fahrlehrer hat zu bescheinigen, dass der Bewerber das Füllen,
 
 Ausrüsten, Entleeren und Verpacken sowie das Fahren mit Heissluftballonen in Theorie und Praxis beherrscht.
-318
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-319 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-320 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-321 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-
-95
-
-748.222.1
-
-Luftfahrt
-
 4 Der zum Führen von Heissluftballonen Berechtigte darf Passagiere
 
 mitführen.
-Art. 205322
-II. HeissluftballonfahrerAusweis
-1. Voraus-setzungen für
+Art. 205338
+II. Heissluftballonfahrer-Ausweis
+1. Voraussetzungen für
 die Erteilung
 
-Für den Erwerb eines Heissluftballonfahrer-Ausweises muss der
-Bewerber den allgemeinen Erfordernissen nach den Artikeln 2–5
-genügen und ausserdem folgende Voraussetzungen erfüllen:
+1 Für
+
+den Erwerb eines Heissluftballonfahrer-Ausweises muss der
+Bewerber die allgemeinen Voraussetzungen nach den Artikeln 2–5
+erfüllen.
+
+2 Die Voraussetzungen der medizinischen Eignung von Heissluftbal-
+
+lonfahrern wird für die Erteilung eines Lernausweises nach Artikel 4
+Absatz 1 aufgrund der Voraussetzungen der Klasse 2 gemäss JARFCL 3339 geprüft.
+3 Das Bundesamt für Zivilluftfahrt kann im Einzelfall von der Erfül-
+
+lung einzelner Voraussetzungen absehen, falls:
 a.
 
-...323
+die Flugsicherheit gewährleistet ist; und
 
 b.
 
-Er muss die Ausbildung nach Artikel 206 absolviert haben.
+die Mindestanforderungen gemäss den Normen340 der ICAO in
+Anhang I zum Chicago-Übereinkommen341 erfüllt sind.
+
+4 Zudem muss der Bewerber
+
+338
+
+a.
+
+die Ausbildung nach Artikel 206 absolviert haben;
+
+b.
+
+die Bescheinigung eines Ballonfahrlehrers vorlegen, wonach er
+das Füllen, Ausrüsten, Entleeren und Verpacken eines Heissluftballons selbstständig leiten kann;
 
 c.
 
-Er muss die Bescheinigung eines Ballonfahrlehrers vorlegen,
-wonach er das Füllen, Ausrüsten, Entleeren und Verpacken eines Heissluftballons selbständig leiten kann.
+die Fähigkeitsprüfung bestanden haben.
 
-d.
+Fassung gemäss Ziff. I der V des UVEK vom 16. Febr. 2009, in Kraft seit 1. März 2009
+(AS 2009 741).
+339 JAR-FCL 3 wird nicht in der AS publiziert und nicht übersetzt. Das Regelwerk kann beim
+Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern (www.bazl.admin.ch) eingesehen oder
+bei der zuständigen Stelle der Joint Aviation Authorties gegen Entgelt bezogen werden.
+340 Diese Dokumente können im Buchhandel oder bei der ICAO (www.icao.int) bestellt oder
+abonniert werden.
+341 SR 0.748.0
 
-Er muss die Fähigkeitsprüfung bestanden haben.
+98
 
-Art. 206324
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 206342
 2. Ausbildungsnachweis
 
 1 Der
@@ -6777,23 +6974,15 @@ Art. 206324
 Bewerber muss in den letzten 3 Jahren vor der Fahrprüfung
 wenigstens 16 Heissluftballonfahrten mit einer durchschnittlichen
 Dauer von einer Stunde, wovon wenigstens eine Fahrt allein an Bord,
-sowie 20 Landungen nachweisen.325
+sowie 20 Landungen nachweisen.343
 
 2 Die Ausbildung muss sich auf wenigstens 10 Tage verteilen und ist
 
 nach den Weisungen des Bundesamtes für Zivilluftfahrt durchzuführen.
-Art. 207326
+Art. 207344
 3. Fähigkeitsprüfung
 a. Theoretische
 Prüfung
-
-322
-323
-324
-325
-326
-
-96
 
 1 Die theoretische Prüfung umfasst folgende Fächer mit einem der
 
@@ -6818,20 +7007,6 @@ e.
 
 Meteorologie;
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Aufgehoben durch Ziff. I der V des UVEK vom 14. April 1997 (AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 f.
 
 Navigation;
@@ -6851,20 +7026,37 @@ einer Amtssprache nach Artikel 176.
 
 2 Vorbehalten bleiben die Bestimmungen von Artikel 28 Absatz 3bis.
 
-Art. 208327
+Art. 208345
 b. Fahrprüfung
 
 Die Fahrprüfung umfasst eine Fahrt mit einem Heissluftballon von
 wenigstens einer Stunde Dauer mit einem Sachverständigen an Bord,
 bei welcher der Bewerber den Ballon selbständig führt und auch alle
 technischen Vorbereitungs- und Abschlussarbeiten leitet.
-Art. 209328
 
+342
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+343 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+344 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+345 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+99
+
+748.222.1
+
+Luftfahrt
+
+Art. 209346
 4. Rechte
 des Trägers
 
 Der Träger des Heissluftballonfahrer-Ausweises darf Passagiere mitführen.
-Art. 210329
+Art. 210347
 
 5. Erneuerung
 
@@ -6878,7 +7070,7 @@ ausgeführt worden sein.
 2 Fahrten mit Gasballonen können bis zur Hälfte der verlangten Fahr-
 
 leistung angerechnet werden.
-Art. 211330
+Art. 211348
 6. Berechtigung
 für Gasballone
 
@@ -6891,50 +7083,50 @@ Dauer von 2 Stunden sowie 6 Landungen durchgeführt hat.
 2 Die Ausbildung muss sich auf wenigstens 2 Tage verteilen; sie ist
 
 nach den Weisungen des Bundesamtes für Zivilluftfahrt durchzuführen.
-327
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-328 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-329 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-330 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-
-97
-
-748.222.1
-
-Luftfahrt
-
 3 Der Fahrlehrer hat zu bescheinigen, dass der Bewerber das Füllen,
 
 Ausrüsten, Entleeren und Verpacken sowie das Fahren mit Gasballonen in Theorie und Praxis beherrscht.
 4 Der zum Führen von Gasballonen Berechtigte darf Passagiere mit-
 
 führen.
-Art. 212331
+Art. 212349
 III. Erweiterung
 1. Nachtfahrten
 a. Voraussetzungen für
 die Erteilung
 
+346
+
 Für den Erwerb einer Erweiterung für Nachtfahrten muss der Bewerber seit Erwerb des Ballonfahrausweises wenigstens 2 Fahrten mit
 einem Gas- oder Heissluftballon bei Nacht unter Aufsicht eines zum
 Nachtfahren berechtigten Ballonfahrers ausgeführt und dabei den Ballon jedes Mal während wenigstens einer Stunde selbständig geführt
 und den Standort richtig bestimmt haben.
-Art. 213332
 
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+347 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+348 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+349 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+
+100
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+Art. 213350
 b. Rechte
 des Trägers
 
 Der Träger der Erweiterung für Nachtfahrten ist berechtigt, selbständig
 Fahrten bei Nacht auszuführen.
-Art. 214333
+Art. 214351
 
 1 Für den Erwerb eines Gasballonfahrlehrer-Ausweises muss der
-2. GasballonFahrlehrer. Vor334
+2. GasballonFahrlehrer. Vor352
 aussetzungen für Bewerber folgende Voraussetzungen erfüllen:
 die Erteilung und
 a. Er muss seit wenigstens 2 Jahren Träger des GasballonfahrerRechte des
@@ -6942,8 +7134,6 @@ Trägers
 Ausweises sein.
 
 b.
-
-331
 
 Er muss seit Erwerb des Gasballonfahrer-Ausweises wenigstens 20 Gasballonfahrten mit einer durchschnittlichen Dauer
 von 2 Stunden als verantwortlicher Pilot nachweisen.
@@ -6965,21 +7155,6 @@ f.
 Er muss sich in einer Fähigkeitsprüfung über eingehende
 Kenntnisse in den Fächern der theoretischen Prüfung ausgewiesen haben.
 
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-332 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-333 Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-334 Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-98
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 2 Die
 
 Voraussetzungen nach Absatz 1 Buchstaben a–d müssen im
@@ -6988,14 +7163,38 @@ Zeitpunkt der Anmeldung erfüllt sein.
 3 Träger des Heissluftballonfahrlehrer-Ausweises erhalten den Gasbal-
 
 lonfahrlehrer-Ausweis, wenn sie die Voraussetzung nach Absatz 1
-Buchstabe b erfüllen.335
+Buchstabe b erfüllen.353
 4 Der Träger eines Gasballonfahrlehrer-Ausweises ist berechtigt, Gas-
 
-ballon-Fahrschüler auszubilden.336
-Art. 215337
+ballon-Fahrschüler auszubilden.354
+
+350
+351
+352
+353
+354
+
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+101
+
+748.222.1
+
+Luftfahrt
+
+Art. 215355
 1 Für den Erwerb eines Heissluftballonfahrlehrer-Ausweises muss der
 3. Heissluftballon-Fahrlehrer.
-338
+356
 Voraussetzungen Bewerber folgende Voraussetzungen erfüllen:
 für die Erteilung
 a. Er muss seit wenigstens 2 Jahren Träger des Heissluftballonund Rechte des
@@ -7032,37 +7231,11 @@ Zeitpunkt der Anmeldung erfüllt sein.
 3 Träger des Gasballonfahrlehrer-Ausweises erhalten den Heissluftbal-
 
 lonfahrlehrer-Ausweis, wenn sie die Voraussetzung nach Absatz 1
-Buchstabe b erfüllen.339
+Buchstabe b erfüllen.357
 4 Der Träger eines Heissluftballonfahrlehrer-Ausweises ist berechtigt,
 
-Heissluftballon-Fahrschüler auszubilden.340
-335
-336
-337
-338
-339
-340
-
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 1908).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-99
-
-748.222.1
-
-Luftfahrt
-
-Art. 215a341
+Heissluftballon-Fahrschüler auszubilden.358
+Art. 215a359
 4. Erneuerung
 
 Für die Erneuerung des Ballonfahrlehrer-Ausweises muss der Träger
@@ -7071,10 +7244,33 @@ Art. 216
 
 IV. Luftschiffe
 
+355
+356
+357
+358
+359
+
+102
+
 Die Voraussetzungen zur Führung von Luftschiffen legt das Bundesamt für Zivilluftfahrt im Einzelfall fest.
 
-K.342 für Fallschirmspringer
-Art. 217–227343
+Fassung gemäss Ziff. I der V des UVEK vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 1908).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
+K.360 für Fallschirmspringer
+Art. 217–227361
 
 L. Schlussbestimmungen
 Art. 228
@@ -7082,22 +7278,13 @@ I. Aufhebung
 bisherigen
 Rechtes
 
-Das Reglement vom 11. Dezember 1969344 über die Ausweise für
+Das Reglement vom 11. Dezember 1969362 über die Ausweise für
 Flugpersonal wird aufgehoben.
+Art. 229363
 
 II. Übergangsbestimmungen
 
 1 Die Durchführung der Fähigkeitsprüfungen wird wie folgt geregelt:
-
-Art. 229345
-
-341
-342
-343
-344
-345
-
-100
 
 a.
 
@@ -7115,19 +7302,7 @@ c.
 Nach bisherigem Recht bestandene theoretische Prüfungen
 behalten ihre Gültigkeit gemäss Artikel 32, wobei jedoch fehlende Prüfungsfächer ab 1. Juli 1998 nach neuem Recht nachgeholt werden müssen.
 
-Eingefügt durch Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
-Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
-[AS 1969 1143, 1972 1607]
-Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
-(AS 1997 1393).
-
-Ausweise für Flugpersonal
-
 d.
-
-748.222.1
 
 Nach bisherigem Recht bestandene praktische Prüfungen
 behalten ihre Gültigkeit nach Artikel 32, jedoch längstens bis
@@ -7135,13 +7310,33 @@ zum 30. Juni 1998.
 
 1bis Ausbildungen für den Erwerb von JAR-FCL-Lizenzen, die bei
 Flugzeugpiloten vor dem 1. Juli 1999 und bei Hubschrauberpiloten vor
-dem 1. Januar 2007 begonnen wurden, unterliegen diesem Reglement,
+dem 1. Januar 2007 begonnen wurden, unterliegen dieser Verordnung,
 sofern sie bis am 30. Juni 2002 beziehungsweise bis am 31. Dezember
-2009 abgeschlossen werden können.346
+2009 abgeschlossen werden können.364
 2 Unter
 
 Vorbehalt der Bestimmungen von Absatz 1 ist bisheriges
 Recht anwendbar:
+
+360
+361
+362
+363
+
+Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+Aufgehoben durch Ziff. I der V des UVEK vom 11. Nov. 1985 (AS 1985 1908).
+[AS 1969 1143, 1972 1607]
+Fassung gemäss Ziff. I der V des UVEK vom 14. April 1997, in Kraft seit 1. Juli 1997
+(AS 1997 1393).
+364 Eingefügt durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2). Fassung
+gemäss Ziff. II der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
+
+103
+
+748.222.1
+
+Luftfahrt
+
 a.
 
 bis zum 30. Juni 1998, für den Erwerb jeglichen fliegerischen
@@ -7169,23 +7364,11 @@ Artikeln 174–176b bestanden hat; und
 b.
 
 eine zusätzliche Radionavigationsausbildung gemäss dem neuen Ausbildungsprogramm für Privatpiloten oder eine ähnliche
-Ausbildung durchlaufen hat.347
+Ausbildung durchlaufen hat.365
 
 3bis Nach dem 30. Juni 1999 darf der Inhaber eines nach bisherigem
 Recht ausgestellten Privatpilotenausweises (Hubschrauber), welcher
 im Zeitpunkt der Erneuerung nicht nachweisen kann, dass er:
-
-346
-
-Eingefügt durch Art. 13 der V des UVEK vom 14. April 1999 über die JAR-FCLLizenzen zum Führen von Flugzeugen und Hubschraubern (SR 748.222.2). Fassung
-gemäss Ziff. II der V des UVEK vom 7. Dez. 2006 (AS 2006 5369).
-347 Fassung gemäss Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
-
-101
-
-748.222.1
-
-Luftfahrt
 
 a.
 
@@ -7195,17 +7378,29 @@ Artikeln 174–176b bestanden hat; und
 
 b.
 
-eine zusätzliche Radionavigationsausbildung gemäss dem
-neuen Ausbildungsprogramm für Privatpiloten oder eine ähnliche Ausbildung durchlaufen hat,
+eine zusätzliche Radionavigationsausbildung gemäss dem neuen Ausbildungsprogramm für Privatpiloten oder eine ähnliche
+Ausbildung durchlaufen hat,
 
 nur noch nichtgewerbsmässige Flüge innerhalb der Schweiz in den
 Lufträumen E, F und G sowie An- und Abflüge auf und von Flugplätzen innerhalb von Kontrollzonen der Luftraumklasse D durchführen,
 sofern er über eine Bewilligung der zuständigen Flugverkehrsleitstelle
-des betroffenen Flugplatzes verfügt.348
+des betroffenen Flugplatzes verfügt.366
 4 Die Berufspilotenausweise 1. Klasse bleiben bis zu ihrem Verfall,
 
 jedoch längstens bis zum 30. Juni 1998 gültig. Sie werden bei der
 ersten Erneuerung umgetauscht:
+365
+366
+
+104
+
+Fassung gemäss Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
+Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
+
+Ausweise für Flugpersonal
+
+748.222.1
+
 a.
 
 gegen einen eingeschränkten Linienpilotenausweis, wenn der
@@ -7235,26 +7430,15 @@ eine ähnliche Ausrüstung besitzen wie dasjenige, das in seinem Führerausweis 
 6 Zur Vermeidung von Härtefällen kann das Bundesamt für Zivilluft-
 
 fahrt in Einzelfällen abweichende oder ergänzende Übergangsbestimmungen festlegen.
-
-348
-
-102
-
-Eingefügt durch Ziff. I der V des UVEK vom 18. April 2000 (AS 2000 1435).
-
-Ausweise für Flugpersonal
-
-748.222.1
-
 Art. 230
 III. Inkrafttreten
 
-Dieses Reglement tritt am 1. Mai 1975 in Kraft.
+Diese Verordnung tritt am 1. Mai 1975 in Kraft.
 
-103
+105
 
 748.222.1
 
-104
+106
 
 Luftfahrt
