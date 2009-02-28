@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.111"
 title: "Allgemeine Verordnung zum Baugesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/1144/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/1147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/389"
 format: "pdf"
 ---
@@ -273,6 +273,15 @@ Rasengittersteinen und begrünte Flächen auf Tiefbauten werden zur
 Hälfte angerechnet. Die Gemeinden können weitere Elemente (Bäume
 usw.) und Flächen als anrechenbare Grünfläche bezeichnen. 1)
 
+Wärmedämmung
+und Ausnutzung
+
+§ 10a 2)
+Wird die Konstruktionsstärke der Aussenwand und des Dachs aufgrund
+der Wärmedämmung stärker als 35 cm, ist sie für die Berechnung der
+Baumassenziffer (BZ) und der Ausnützungsziffer (AZ) nur bis maximal
+35 cm zu berücksichtigen.
+
 III. Länge und Höhe von Gebäuden
 
 Gebäudelänge
@@ -280,8 +289,6 @@ Gebäudelänge
 Gebäudehöhe,
 Firsthöhe
 (§ 49 BauG)
-
-Hang
 
 § 11
 Die Gebäudelänge wird an der Seite des kleinsten Rechtecks gemessen,
@@ -298,25 +305,25 @@ höchsten Punkt der Dachoberfläche gemessen.
 3
 Am Hang werden Gebäudehöhe, Firsthöhe und Geschosszahl talseitig
 gemessen. Bei gestaffelten und terrassierten Bauten werden sie für jeden
-Gebäudeteil einzeln gemessen. 2)
-§ 12a 3)
-Als Hang gilt eine Neigung des gewachsenen Terrains von mehr als 10 %.
-
+Gebäudeteil einzeln gemessen. 1)
 1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+2) Eingefügt durch Ziff. II. der Verordnung zu den Energiesparvorschriften des
 
-(AGS 2000 S. 140).
-3) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
-
-(AGS 2000 S. 140).
+Energiegesetzes (Energiesparverordnung, ESpaV) vom 5. November 2008, in
+Kraft seit 1. März 2009 (AGS 2009 S. 14).
 
 6
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+§ 12a 2)
+Als Hang gilt eine Neigung des gewachsenen Terrains von mehr als 10 %.
+
 713.111
+
+Hang
 
 § 13
 1
@@ -343,31 +350,29 @@ höchstens 80 cm in der Ebene oder 1,20 m am Hang überschreiten. Soweit (§ 49 
 die Gemeinden nichts anderes festlegen, dürfen Abgrabungen höchstens
 einen Drittel der Fassadenlänge betragen.
 2
-... 1)
+... 3)
 § 16
 Als Dachgeschoss gelten Flächen unter zulässigen Schrägdächern, sofern Dachgeschoss
-2)
+4)
 die Dachfläche nur auf einem Geschoss und höchstens auf einem Drittel (§ 49 BauG)
 der Fassadenlänge durchbrochen wird. Dachflächenfenster mit einer
 Einbaugrösse bis 0,5 m2, die vereinzelt auf anderen Dachgeschossebenen
-platziert sind, beeinflussen die Beurteilung der Geschossigkeit nicht. 3)
-1bis
-Als zulässige Schrägdächer gelten, soweit die Gemeinden nichts anderes festlegen, Dächer mit einer Dachneigung bis 45° und einer Kniestockhöhe bis 1,20 m. 4)
-2
-Als Dachdurchbrüche gelten Dachaufbauten, Dacheinschnitte, Dachflächenfenster sowie spezielle Giebelkonstruktionen. Bei dreieckigen
-Dachaufbauten wird die Breite auf einem Drittel der Höhe gemessen. 1)
+platziert sind, beeinflussen die Beurteilung der Geschossigkeit nicht. 5)
 1
 
-1) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+2) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-3) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+3) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-4) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+4) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+5) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
 
@@ -377,16 +382,21 @@ Dachaufbauten wird die Breite auf einem Drittel der Höhe gemessen. 1)
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+1bis
+Als zulässige Schrägdächer gelten, soweit die Gemeinden nichts anderes festlegen, Dächer mit einer Dachneigung bis 45° und einer Kniestockhöhe bis 1,20 m. 1)
+2
+Als Dachdurchbrüche gelten Dachaufbauten, Dacheinschnitte, Dachflächenfenster sowie spezielle Giebelkonstruktionen. Bei dreieckigen
+Dachaufbauten wird die Breite auf einem Drittel der Höhe gemessen. 2)
+3
 Die Kniestockhöhe wird ab Oberkant des fertigen Dachgeschossbodens
 bis zum Schnittpunkt der Fassade mit der Dachoberfläche gemessen.
 4
-... 2)
-3
+... 3)
 
 Attikageschoss
 (§ 49 BauG)
 
-§ 16a 3)
+§ 16a 4)
 Das Attikageschoss ist ein auf Flachdachbauten aufgesetztes, verkleinertes Geschoss und wird wie ein Dachgeschoss behandelt.
 2
 Es gilt als Attikageschoss, wenn die Grundfläche höchstens einem
@@ -404,11 +414,6 @@ IV. Abstände
 Grenzabstand
 (§ 47 BauG)
 
-Klein- und
-Anbauten,
-Tiefbauten
-(§ 47 BauG)
-
 § 17
 1
 Der Grenzabstand von Gebäuden ist die kürzeste Entfernung zwischen
@@ -417,22 +422,16 @@ Fassade und Parzellengrenze. Bei anderen Bauten gilt diese Regel sinngemäss.
 Legt die Gemeinde einen grossen Grenzabstand fest, so ist dieser senkrecht vor der massgeblichen Fassade von bewohnten Bauten einzuhalten.
 Die für den grossen Grenzabstand massgebliche Fassade wird nach den
 örtlichen Verhältnissen (Lärm, Besonnung, Nutzung der Räume, Einpassung usw.) bestimmt.
-§ 18
-Als Klein- und Anbauten gelten unbewohnte Gebäude und Gebäudeteile
-(Garagen, Schöpfe, Garten- und Gewächshäuschen, gedeckte mindestens
-einseitig offene Sitzplätze usw.) mit höchstens 40 m2 Grundfläche und
-3 m Gebäudehöhe. Wintergärten gelten nicht als Klein- und Anbauten.
-2
-Soweit die Gemeinden nichts anderes festlegen, gilt für Klein- und
-Anbauten ein Grenzabstand von 2 m, welcher mit schriftlicher Zustim1
-
-1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+1) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-2) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-3) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+3) Aufgehoben durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+
+(AGS 2000 S. 140).
+4) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
 
@@ -442,7 +441,16 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
-mung der betroffenen Nachbarn reduziert oder aufgehoben werden kann.
+§ 18
+1
+Als Klein- und Anbauten gelten unbewohnte Gebäude und Gebäudeteile Klein- und
+(Garagen, Schöpfe, Garten- und Gewächshäuschen, gedeckte mindestens Anbauten,
+Tiefbauten
+einseitig offene Sitzplätze usw.) mit höchstens 40 m2 Grundfläche und (§ 47 BauG)
+3 m Gebäudehöhe. Wintergärten gelten nicht als Klein- und Anbauten.
+2
+Soweit die Gemeinden nichts anderes festlegen, gilt für Klein- und
+Anbauten ein Grenzabstand von 2 m, welcher mit schriftlicher Zustimmung der betroffenen Nachbarn reduziert oder aufgehoben werden kann.
 Gegenüber Hauptgebäuden und für Klein- und Anbauten untereinander
 gilt kein Gebäudeabstand, wenn die architektonischen, gesundheits- und
 feuerpolizeilichen Anforderungen gewahrt bleiben.
@@ -481,9 +489,6 @@ Summe der vorgeschriebenen Grenzabstände.
 Soweit die Gemeinden nichts anderes festlegen, kann der Gebäudeabstand zwischen Gebäuden auf dem gleichen Grundstück reduziert oder
 aufgehoben werden, wenn die architektonischen, gesundheits- und feuerpolizeilichen Anforderungen gewahrt bleiben. Ausgenommen sind
 Abstände gegenüber Mehrfamilienhäusern.
-4
-Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfamilienhausüberbauungen wie Reihenhäuser, Terrassenhäuser und dergleichen gelten nicht als Mehrfamilienhäuser.
-
 1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
@@ -493,6 +498,10 @@ Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfami
 713.111
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
+
+Als Mehrfamilienhäuser gelten Gebäude mit vier und mehr Wohneinheiten. Einfamilienhausüberbauungen wie Reihenhäuser, Terrassenhäuser und dergleichen gelten nicht als Mehrfamilienhäuser.
+
+4
 
 V. Arealüberbauungen
 
@@ -512,9 +521,13 @@ c) gute Einordnung in das Orts-, Quartier- und Landschaftsbild;
 d) sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen;
 e) 2) energieeffiziente Bauten, welche
 – den MINERGIE®-Standard erreichen oder
-– den zulässigen Wärmebedarf gemäss § 7 Abs. 1 der Verordnung
-zu den Energiesparvorschriften des Energiegesetzes (Energiesparverordnung, ESpaV) vom 15. Oktober 2003 3) um mindestens 20 % unterschreiten und höchstens 64 % des zulässigen
-Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien decken (§ 7 Abs. 2 ESpaV) oder
+– höchstens 90 % des zulässigen Heizwärmebedarfs gemäss § 7
+Abs. 2 lit. b der Verordnung zu den Energiesparvorschriften des
+Energiegesetzes
+(Energiesparverordnung,
+ESpaV)
+vom
+5. November 2008 3) benötigen und höchstens 72 % des zulässigen Wärmebedarfs für Heizung und Warmwasser mit nichterneuerbaren Energien decken (§ 10 Abs. 1 ESpaV) oder
 – nur erneuerbare Energien oder Abwärme nutzen;
 f) gute Spiel-, Freizeit-, Erholungs- und Gartenanlagen sowie ökologische Ausgleichsflächen;
 g) 4) behindertengerechtes Bauen, soweit es um Mehrfamilienhäuser geht;
@@ -523,17 +536,13 @@ h) 5) gemeinsame Entsorgungseinrichtungen.
 Der Gemeinderat kann verlangen, dass die Abstellplätze in unterirdischen Sammelgaragen zusammengefasst werden.
 4
 Soweit die Gemeinden nichts anderes festlegen, dürfen Arealüberbauungen in folgenden Punkten von der Regelbauweise abweichen:
-a) Bauweise, Gebäudelänge, Gestaltung der Bauten (Gebäude- und
-Dachform);
-b) Grenz- und Gebäudeabstand, wobei gegenüber Nachbarparzellen der
-zonengemässe Grenzabstand einzuhalten ist;
 1) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
-2) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+2) Fassung gemäss Verordnung vom 14. Januar 2009, in Kraft seit 1. März 2009
 
-(AGS 2005 S. 184).
-3) SAR 773.115
+(AGS 2009 S. 37).
+3) SAR 773.116
 4) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
@@ -547,6 +556,12 @@ Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
 
+a)
+
+Bauweise, Gebäudelänge, Gestaltung der Bauten (Gebäude- und
+Dachform);
+b) Grenz- und Gebäudeabstand, wobei gegenüber Nachbarparzellen der
+zonengemässe Grenzabstand einzuhalten ist;
 c) die Ausnützungsziffer um 15 %.
 5
 Die Gemeinden können ein zusätzliches Geschoss zulassen.
@@ -569,9 +584,6 @@ b) 5) pro Anlage ist mindestens ein 3.50 m breiter, mit dem Rollstuhlsignet
 bezeichneter Parkplatz in der Nähe des behindertengerechten Eingangs anzulegen. Bei grösseren Anlagen ist pro 50 Parkplätze ein
 Behindertenparkplatz anzulegen. Für Mehrfamilienhäuser legt § 23a
 die Zahl der Behindertenparkplätze fest;
-c) 6) Verbindungswege und Korridore müssen mindestens 1.20 m, Türen
-und Durchgänge mindestens 80 cm (Lichtmass) breit sein;
-
 1) Eingefügt durch Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
@@ -587,9 +599,6 @@ und Durchgänge mindestens 80 cm (Lichtmass) breit sein;
 5) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
-6) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
-
-(AGS 2005 S. 184).
 
 11
 
@@ -597,9 +606,9 @@ und Durchgänge mindestens 80 cm (Lichtmass) breit sein;
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
-d)
-
-Bedienungseinrichtungen (Schalter, Taster, Briefkasten usw.) müssen
+c) 1) Verbindungswege und Korridore müssen mindestens 1.20 m, Türen
+und Durchgänge mindestens 80 cm (Lichtmass) breit sein;
+d) Bedienungseinrichtungen (Schalter, Taster, Briefkasten usw.) müssen
 vom Rollstuhl aus erreichbar sein;
 e) Aufzüge müssen hinsichtlich Abmessungen und Ausführung der
 Kabine und der Türen sowie der Stockwerks- und Kabinentableaux
@@ -607,12 +616,12 @@ behindertengerecht sein.
 2
 In öffentlich zugänglichen Bauten mit WC und in Bauten mit mehr als
 50 Arbeitsplätzen ist überdies mindestens ein rollstuhlgängiges WC zu
-erstellen. 1)
+erstellen. 2)
 3
 Für die Ausführung im Einzelnen gilt als Richtlinie die Norm SN 521
 500 «Behindertengerechtes Bauen», Ausgabe 1988 mit Leitfaden
-Ausgabe 1993 des Procap, Schweizerischer Invaliden-Verband 2). 3)
-§ 23a 4)
+Ausgabe 1993 des Procap, Schweizerischer Invaliden-Verband 3). 4)
+§ 23a 5)
 1
 Zusätzliche
 Alle Wohnungen von Mehrfamilienhäusern (Innen-, Neben- und
@@ -636,12 +645,15 @@ Behindertenlifts müssen im Bedarfsfall möglich sein.
 1) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 
 (AGS 2005 S. 184).
+2) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+
+(AGS 2005 S. 184).
 beziehen beim Procap, Schweizerischer Invaliden-Verband, Froburgstrasse 4, Postfach, 4601 Olten.
-3) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+4) Fassung gemäss Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 (AGS 2005 S. 184).
-4) Eingefügt durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
+5) Eingefügt durch Verordnung vom 27. April 2005, in Kraft seit 27. Juni 2005
 (AGS 2005 S. 184).
-2) Zu
+3) Zu
 
 12
 
@@ -1086,10 +1098,10 @@ Die Bewilligungsbehörde kann eine den Strassenkörper möglichst
 schonende Ausführung der Bauten nach dem neusten Stand der Technik
 verlangen. Dasselbe gilt für andere Arten der Benutzung.
 3
-Gesuche für bewilligungspflichtige Nutzungen von National- und Kantonsstrassen sind der Kreisingenieurstelle einzureichen.
+Gesuche für bewilligungspflichtige Nutzungen von National- und Kantonsstrassen sind der Kreisingenieurstelle einzureichen. 1)
 
-III. Beschaffenheit von Strassen, Abstände 1)
-§ 44a 2)
+III. Beschaffenheit von Strassen, Abstände 2)
+§ 44a 3)
 1
 Für die Beurteilung der Beschaffenheit öffentlicher Strassen gelten als Beschaffenheit
 Strassen
@@ -1098,11 +1110,13 @@ Richtlinien die VSS-Normen SN 640 040b «Projektierung, Grundlagen; von
 Strassentypen», SN 640 041 «Projektierung, Grundlagen; Strassentyp: BauG)
 Hochleistungsstrassen», SN 640 042 «Projektierung, Grundlagen; Strassentyp: Hauptverkehrsstrassen», SN 640 043 «Projektierung, Grundlagen;
 Strassentyp: Verbindungsstrassen», SN 640 044 «Projektierung,
-Grundlagen; Strassentyp: Sammelstrassen» und SN 640 045 «Projektierung, Grundlagen; Strassentyp: Erschliessungsstrassen», alle vom April
-1) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
+1) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 479).
+2) Fassung gemäss Verordnung vom 12. Juli 2000, in Kraft seit 28. August 2000
 
 (AGS 2000 S. 140).
-2) Fassung gemäss Verordnung vom 7. Juli 2004, in Kraft seit 30. August 2004
+3) Fassung gemäss Verordnung vom 7. Juli 2004, in Kraft seit 30. August 2004
 
 (AGS 2004 S. 94).
 
@@ -1112,6 +1126,7 @@ Grundlagen; Strassentyp: Sammelstrassen» und SN 640 045 «Projektierung, Grundl
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
+Grundlagen; Strassentyp: Sammelstrassen» und SN 640 045 «Projektierung, Grundlagen; Strassentyp: Erschliessungsstrassen», alle vom April
 1992, SN 640 200a «Geometrisches Normalprofil; Allgemeine Grundsätze, Begriffe und Elemente» vom Juni 2003, SN 640 201 «Geometrisches Normalprofil; Grundabmessungen und Lichtraumprofil der Verkehrsteilnehmer», SN 640 202 «Geometrisches Normalprofil; Erarbeitung», beide vom Oktober 1992, und SN 640 271a «Kontrolle der Befahrbarkeit» vom August 1990.
 2
 Für die Gestaltung von Grundstückzufahrten gilt als Richtlinie die VSSNorm SN 640 050 «Grundstückzufahrten» vom Mai 1993.
@@ -1150,25 +1165,20 @@ G. Schluss- und Übergangsbestimmungen
 Inkrafttreten
 Publikation
 
+22
+
 § 47
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. April 1994 in Kraft.
-2
-Die in den §§ 25 und 26 erwähnten Normen können beim Departement
-Bau, Verkehr und Umwelt eingesehen werden. 1)
-
-1) Fassung
-
-gemäss Ziff. 80 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 426).
-
-22
 
 Allgemeine Verordnung zum Baugesetz (ABauV)
 
 713.111
+
+2
+Die in den §§ 25 und 26 erwähnten Normen können beim Departement
+Bau, Verkehr und Umwelt eingesehen werden. 1)
 
 § 48
 1
@@ -1189,17 +1199,22 @@ Aufhebung
 Durch diese Verordnung werden aufgehoben:
 bisherigen Rechts
 a) die Vollziehungsverordnung zu den §§ 103–116 des Einführungsgesetzes zum ZGB über Bauvorschriften der Gemeinden vom 21.
-Januar 1949 1);
+Januar 1949 2);
 b) die Vollziehungsverordnung zum Baugesetz des Kantons Aargau
-vom 17. April 1972 2);
+vom 17. April 1972 3);
 c) die Verordnung über die Einführung des Bundesgesetzes über die
-Raumplanung vom 7. Juli 1986 3);
+Raumplanung vom 7. Juli 1986 4);
 d) die Verordnung zum Gesetz über die Lagerung und Beseitigung von
-ausgedienten Fahrzeugen vom 21. April 1980 4).
+ausgedienten Fahrzeugen vom 21. April 1980 5).
 
-1) AGS Bd. 3 S. 593
-2) AGS Bd. 8 S. 213, 515; Bd. 10 S. 297; Bd. 13 S. 49
-3) AGS Bd. 12 S. 65, 271
-4) Richtig: 2. Mai 1977. AGS Bd. 9 S. 407; Bd. 10 S. 139
+1) Fassung
+
+gemäss Ziff. 80 der Verordnung 1 über die Umsetzung der
+Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
+2005 S. 426).
+2) AGS Bd. 3 S. 593
+3) AGS Bd. 8 S. 213, 515; Bd. 10 S. 297; Bd. 13 S. 49
+4) AGS Bd. 12 S. 65, 271
+5) Richtig: 2. Mai 1977. AGS Bd. 9 S. 407; Bd. 10 S. 139
 
 23
