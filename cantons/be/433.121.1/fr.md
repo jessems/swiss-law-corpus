@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131730/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/131749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -65,8 +65,9 @@ examinée et
 
 e
 
-dans les examens finaux, les membres des commissions cantonales responsables de l’examen,
-ainsi que ceux des commissions responsables de la reconnaissance au niveau suisse.
+dans les examens finaux, les membres des commissions cantonales responsables de l’examen
+ou les personnes mandatées par eux, ainsi que les membres des commissions responsables de
+la reconnaissance au niveau suisse. [Teneur du 12. 1. 2009]
 
 3 Les candidats et les candidates ont le droit de consulter leurs travaux écrits pendant le délai de recours.
 
@@ -100,6 +101,9 @@ est réputée non réussie.
 2 S’il existe un juste motif comme un accident ou une maladie, le candidat ou la candidate est invitée à
 
 passer un examen de rattrapage.
+3 Le candidat ou la candidate qui se présente à l’examen est considéré comme étant capable de le
+
+passer. [Introduit le 12. 1. 2009]
 Art. 6
 Date d’admission
 1 Les admissions aux formations en école moyenne ont lieu au début de l’année scolaire. Pour les
@@ -139,10 +143,10 @@ avant le début du 1er semestre qui est sanctionné par des notes de contrôle c
 examens finaux.
 Art. 9
 Elèves invités
+
 1 Des élèves peuvent être admis dans une formation en école moyenne à titre d’élèves invités pour une
 
 période maximale de douze mois.
-
 2 L’élève invité reçoit une attestation de fréquentation des cours. S’il le désire, un rapport portant sur ses
 
 prestations peut lui être délivré.
@@ -196,15 +200,17 @@ Bulletin
 
 a
 
-les notes de bulletin comptant pour la promotion,
+les notes de bulletin comptant pour la promotion et pour la discipline sport, [Teneur du 12. 1. 2009]
 
 b
 
-les notes de bulletin pour les autres cours obligatoires selon la grille horaire,
+dans certaines disciplines, la mention éventuelle «évalué d’après les objectifs d’apprentissage
+individuels», [Teneur du 12. 1. 2009]
 
 c
 
-une attestation de la fréquentation des disciplines facultatives,
+les notes de bulletin ou l’attestation de la fréquentation d’autres cours obligatoires et disciplines
+facultatives, [Teneur du 12. 1. 2009]
 
 d
 
@@ -282,12 +288,11 @@ de l’admission à l’enseignement gymnasial de 9e année à la fin du 1er sem
 l’article 19, auprès du gymnase compétent.
 Art. 19
 4. Examen
+
 1 L’examen comporte les mêmes épreuves et a lieu avant fin mars simultanément dans les régions de
 
 Berne-Mittelland, Bienne- Seeland, Emmental-Haute-Argovie et Oberland.
-2 Les examens pour les élèves de 9e année tiennent compte du fait que les objectifs et les contenus du
-
-plan d’études pour la 9e année ont été traités pour moitié au moment de l’examen.
+2 ... [Abrogé le 12. 1. 2009]
 3 Les dispositions relatives à la procédure d’examen figurent à l’annexe 3.
 
 Art. 20
@@ -306,9 +311,8 @@ canton de Berne ont lieu sous réserve de l’examen visé à l’article 19.
 2 Les parents d’un ou d’une élève l’inscrivent pour l’examen d’admission auprès du gymnase compétent,
 
 au moyen d’un formulaire spécial à remettre jusqu’à mi-février.
-3 Les élèves dont l’âge est supérieur à l’âge de référence d’au moins une année, font l’examen visé à
+3 ... [Abrogé le 12. 1. 2009]
 
-l’article 19, alinéa 2.
 Art. 22
 2. Décision relative à l’admission
 1 La direction de l’école faisant passer l’examen est l’autorité cantonale compétente pour l’examen
@@ -343,6 +347,7 @@ d’une formation gymnasiale ont lieu sur la base d’une évaluation de l’éc
 
 suivre l’enseignement de 9e année dispensé dans une «section préparant aux écoles de maturité (section
 p)».
+
 3 Les parents d’un ou d’une élève désirant suivre la partie postobligatoire d’une formation gymnasiale
 
 l’inscrivent auprès de sa direction d’école au moyen d’un formulaire spécial à remettre jusqu’à fin janvier.
@@ -420,14 +425,15 @@ Procédure d’admission, inscription
 
 a
 
-si des motifs impérieux, comme un changement de domicile, rendent un changement d’école
-nécessaire, et
+si des motifs impérieux rendent un changement d’école nécessaire, comme un changement de
+domicile ou si les conditions de la fréquentation d’une filière soutenant des talents particuliers ne
+sont plus réunies, et [Teneur du 12. 1. 2009]
 
 b
 
-si l'élève peut être admis dans un gymnase dont le certificat de maturité est reconnu sur le plan
+si l’élève peut être admis dans un gymnase dont le certificat de maturité est reconnu sur le plan
 suisse ou dans une école moyenne étrangère préparant à des études universitaires, qu’il la
-fréquente déjà ou pourrait continuer à la fréquenter.
+fréquente déjà et pourrait continuer à la fréquenter. [Teneur du 12. 1. 2009]
 
 3 Si l’élève admis sans examen est issu d’un gymnase dont le certificat de maturité est reconnu sur le plan
 
@@ -490,6 +496,7 @@ la 10e année.
 ou les conditions de promotion correspondantes s’il s’agit d’élèves issus de la formation gymnasiale
 ordinaire.
 Art. 35
+
 Admission et passage à des formations qui soutiennent des talents particuliers
 1 Les admissions et le passage à des formations qui soutiennent des talents particuliers ont lieu au début
 
@@ -562,10 +569,10 @@ sont soumises à un examen.
 2.2 Promotions
 2.2.1 Dispositions générales
 Art. 39
+
 9e année scolaire en «section préparant aux écoles de maturité (section p)» dans la partie francophone du
 canton
 Pour l’enseignement en «section préparant aux écoles de maturité (section p)» dans la partie
-
 francophone du canton, l’évaluation et les décisions d’orientation en 9e année sont régies par l’ODED.
 Art. 40
 Notes de bulletin déterminantes pour la promotion
@@ -729,9 +736,9 @@ la note pour l’instrument principal est au moins de 5.
 5 Dans le domaine de vocation Musique, une promotion dans la formation particulière est aussi possible
 
 dans des cas justifiés si les conditions de promotion de la Haute école des arts de Berne sont remplies. La
+
 direction du gymnase statue sur la promotion.
 Art. 48
-
 Domaine de vocation Sport
 1 Les résultats ou les progrès dans la discipline sportive concernée sont évalués chaque année selon les
 
@@ -787,6 +794,7 @@ Art. 53
 Dates des épreuves
 Le président ou la présidente de la Commission cantonale de maturité (CCM) fixe les dates et le
 calendrier des épreuves en accord avec les directions d’école.
+
 Art. 54
 Inscription
 1 Les candidats et candidates s’inscrivent jusqu’à fin mars auprès de la direction d’école et s’acquittent en
@@ -851,6 +859,7 @@ Disciplines d’examen
 
 effectué par l’élève.
 Art. 60
+
 Formations à vocation particulière
 1 Dans les formations conduisant à une maturité bilingue, les disciplines d’immersion sont examinées
 
@@ -921,13 +930,13 @@ Notes de maturité
 
 au point ou au demi-point de la note de contrôle continu et de la note d’examen. Les notes X,25 et X,75
 sont arrondies vers le haut.
+
 2 La note de maturité pour le travail de maturité est la note du bulletin du 1er semestre de la dernière
 
 année de formation.
 3 Dans les autres disciplines, la note de maturité correspond à la note de contrôle continu arrondie au
 
 point ou au demi-point le plus proche. Les notes X,25 et X,75 sont arrondies vers le haut.
-
 Art. 66
 Critères de réussite
 L’examen de maturité est réussi si pour l’ensemble des disciplines de maturité définies à l’article 58
@@ -960,6 +969,12 @@ l’extérieur en tant que recteur ou rectrice.
 3 Il comporte une mention spéciale pour les élèves qui accomplissent une formation gymnasiale à
 
 vocation particulière.
+4 Il comporte une mention spéciale pour les élèves qui ont suivi jusqu’au bout l’enseignement d’autres
+
+disciplines au niveau de la maturité. [Introduit le 12. 1. 2009]
+5 Il comporte une mention spéciale pour les élèves auxquels une réglementation spéciale est appliquée
+
+conformément à l’article 63, alinéa 1, lettre a. [Introduit le 12. 1. 2009]
 Art. 69
 Conservation des travaux écrits
 Les écoles conservent le travail de maturité écrit pendant au moins dix ans.
@@ -976,15 +991,20 @@ Admissions des élèves de 9e année
 1 Les admissions d’élèves de 9e année ont lieu sur la base d’une recommandation de l’école dont l’élève
 
 est issu ou d’un examen.
-2 Les parents d’un ou d’une élève désirant suivre l’enseignement en école de culture générale l’inscrivent
+2 Les élèves d’une école privée ne peuvent être admis sur recommandation que si, au moment de la
+
+recommandation, ils ont déjà accompli trois semestres au moins dans l’école en question. Si tel n’est pas
+le cas, ils doivent passer un examen. [Teneur du 12. 1. 2009]
+3 Les parents d’un ou d’une élève désirant suivre l’enseignement en école de culture générale l’inscrivent
 
 auprès de la direction de l’école au moyen d’un formulaire spécial à remettre jusqu’à début décembre.
+[Ancien alinéa 2]
+
 Art. 72
 2 Aptitudes, évaluation et recommandation
 1 L’école dont l’élève est issu évalue l’aptitude à fréquenter une formation en école de culture générale sur
 
 la base
-
 a
 
 des compétences en allemand, en français, en mathématiques et dans la discipline «Natur–
@@ -1045,6 +1065,7 @@ l’article 74.
 
 obtenu les plus mauvais résultats aux examens ne sont pas admis.
 Art. 77
+
 Autres admissions
 1. Procédure d’admission, inscription
 1 Les admissions des candidats et des candidates dépassant de plus d’une année l’âge de référence ont
@@ -1058,7 +1079,6 @@ Art. 78
 1 L’admission d’élèves de 9e année issus d’écoles publiques d’autres cantons est subordonnée à une
 
 recommandation correspondante de l’école fréquentée précédemment ou à un résultat d’examen
-
 correspondant.
 2 Seuls peuvent s’inscrire les élèves pour lesquels une garantie de participation aux frais a été donnée.
 3 L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et dans la mesure où des places
@@ -1122,6 +1142,7 @@ Art. 82
 2 Les dispositions relatives à la procédure d’examen figurent à l’annexe 7b.
 
 Art. 83
+
 5. Décision relative à l’admission sur la base de l’examen
 1 La direction de l’école de culture générale faisant passer l’examen décide de l’admission sur la base du
 
@@ -1134,7 +1155,6 @@ Art. 84
 
 reçu une décision de recommandation positive sont tous crédités d’un point lors de l’examen d’admission
 visé à l’article 82.
-
 2 Si le nombre d’élèves à admettre dépasse la capacité d’accueil, les candidats et candidates ayant
 
 obtenu les résultats les moins bons aux examens ne sont pas admis.
@@ -1160,11 +1180,24 @@ sont vacantes. Les conventions scolaires régionales sont réservées.
 Art. 87
 1 En fonction des places disponibles, les candidats et candidates issus d’autres formations peuvent être
 
-admis dans une classe d’école de culture générale constituée, pour autant que le programme de ces
-formations garantisse une continuation sans difficultés dans l’école de culture générale.
+admis dans une classe d’école de culture générale constituée. [Teneur du 12. 1. 2009]
 2 Les candidats et candidates sont admis sur la base d’un examen. Les articles 74 à 78 ou 82 à 86 sont
 
 applicables par analogie.
+3 Il est possible de renoncer à l’examen [Introduit le 12. 1. 2009]
+
+a
+
+si des motifs impérieux rendent un changement d’école nécessaire, comme un changement de
+domicile ou si les conditions de la fréquentation d’une filière soutenant des talents particuliers ne
+sont plus réunies, et
+
+b
+
+si l’élève peut être admis, pour l’année scolaire correspondante, dans une école de culture
+générale dont le certificat est reconnu sur le plan suisse, qu’il la fréquente déjà et pourrait
+continuer à la fréquenter.
+
 3.1.5 Admissions d’élèves possédant des talents particuliers dans les formations ordinaires en
 école de culture générale
 Art. 88
@@ -1173,6 +1206,7 @@ l’encouragement spécial de talents particuliers dans les formations ordinaire
 3.1.6 Admissions au module de maturité spécialisée
 Art. 89
 Inscription et admission
+
 1 Les candidats et candidates s’inscrivent jusqu’à fin juillet auprès de leur école de culture générale. La
 
 direction de l’école de culture générale peut, dans des cas motivés, autoriser une modification de ce délai.
@@ -1200,7 +1234,6 @@ l’absence d’un contrat de stage, l’admission a lieu sous réserve.
 deux fois.
 Art. 90
 Stage: conditions requises
-
 1 Dans le domaine professionnel Santé, le stage doit être accompli dans une institution du secteur de la
 
 santé et comprendre
@@ -1266,6 +1299,7 @@ année, selon le choix de l’élève, la note de bulletin dans le domaine profe
 domaine professionnel Pédagogie et Travail social.
 Art. 92
 Conditions de promotion
+
 Un bulletin est réputé suffisant si
 a
 
@@ -1289,10 +1323,9 @@ par le bulletin.
 2 La note du bulletin dans les domaines d’études correspond à la moyenne arrondie des notes partielles
 
 (notes de bulletin dans les branches). Toutes les notes partielles ont le même poids.
-3 L’assiduité au travail et à l’apprentissage ainsi que le comportement social sont en outre évalués dans
+3 Le bulletin contient également des observations sur l’assiduité au travail et à l’apprentissage ainsi que
 
-chaque discipline.
-
+sur le comportement social. [Teneur du 12. 1. 2009]
 4 Au surplus, les dispositions de l’article 14 sont applicables.
 
 Art. 94
@@ -1311,10 +1344,14 @@ convention entre l’élève ou ses parents et la direction d’école.
 
 de l’enseignement dans le domaine de vocation pour les élèves possédant des talents particuliers.
 3.2.2 Appréciation dans le module de maturité spécialisée
-Art. 95
+Art. 95 [Teneur du 12. 1. 2009]
 Evaluation des prestations
-Dans le module de maturité spécialisée, le stage, le travail écrit de maturité spécialisée et sa soutenance
-orale font chacun l’objet d’une note.
+1 Dans le module de maturité spécialisée, le stage, le travail écrit de maturité spécialisée et sa
+
+soutenance orale font chacun l’objet d’une note.
+2 En dérogation à l’article 2, alinéa 1, le stage est évalué par une note entière ou sur la base du barème
+
+appliqué par l’entreprise de stage.
 Art. 96
 Stage
 1 L’appréciation du stage dans les domaines professionnels Santé et Travail social porte sur l’aptitude à
@@ -1338,7 +1375,11 @@ effectué, la description approfondie d’un cas et le traitement de situations 
 3 L’appréciation est effectuée par l’école de culture générale avec le concours du fournisseur de stage ou
 
 avec celui d’un expert ou d’une experte.
-4 Les écoles conservent le travail de maturité écrit pendant au moins dix ans.
+4 Si le travail de maturité spécialisée d’un élève est jugé insuffisant, celui-ci peut l’améliorer dans les
+
+quatre semaines suivant l’évaluation. La note attribuée à la version améliorée ne peut pas être supérieure
+à 4. [Teneur du 12. 1. 2009]
+5 Les écoles conservent le travail de maturité écrit pendant au moins dix ans. [Ancien alinéa 4]
 
 3.3 Examens de certificat d’école de culture générale et examens de maturité spécialisée
 Art. 98
@@ -1348,9 +1389,9 @@ Le président ou la présidente de la Commission cantonale d’examen pour les �
 3.3.1 Examens de certificat d’école de culture générale
 Art. 99
 Inscription
-1 Les candidats et candidates s’inscrivent jusqu’à fin mars auprès de la direction d’école et s’acquittent en
+1 Les candidats et candidates s’inscrivent aux examens jusqu’à fin janvier auprès de la direction d’école et
 
-même temps de la taxe d’examen.
+s’acquittent en même temps de la taxe d’examen. [Teneur du 12. 1. 2009]
 2 L’inscription peut être retirée jusqu’à 14 jours avant le début des examens. La taxe d’examen est
 
 remboursée.
@@ -1446,7 +1487,6 @@ le domaine professionnel (Santé ou Travail social).
 2 En cas d’examen dans les deux domaines professionnels Santé et Travail social, les domaines d’études
 
 des deux domaines professionnels comptent chacun comme discipline du certificat ECG.
-
 3 Une note de certificat d’école de culture générale (note de certificat ECG) est délivrée pour chacune des
 
 disciplines du certificat ECG et pour le travail personnel.
@@ -1496,8 +1536,8 @@ Art. 108
 Notes de contrôle continu et notes d’examen
 1 Une note de contrôle continu est attribuée pour chaque discipline du certificat ECG. Elle correspond à la
 
-moyenne arithmétique non arrondie de toutes les notes de bulletin comptant pour le certificat ECG de la
-dernière année scolaire au cours de laquelle la discipline ou la branche a été enseignée.
+moyenne arithmétique non arrondie de toutes les notes de bulletin de la dernière année scolaire comptant
+pour la discipline en question du certificat ECG. [Teneur du 12. 1. 2009]
 2 Dans les écoles moyennes d’institutions privées délivrant un certificat d’école de culture générale
 
 reconnu, la direction d’école arrête les notes de contrôle continu par voie de décision avant le début des
@@ -1512,7 +1552,6 @@ Note pour le travail personnel
 
 avant le début des examens.
 Art. 110
-
 Notes du certificat ECG
 1 Dans les six disciplines d’examen, la note du certificat ECG correspond à la moyenne arithmétique
 
@@ -1556,6 +1595,7 @@ reconnaissance des certificats délivrés par les écoles de culture générale 
 2 Le certificat est signé par le président ou la présidente de la CCECG ainsi que le membre de la direction
 
 d’école responsable des formations en école de culture générale.
+
 Art. 114
 Conservation des travaux personnels
 Les écoles conservent les travaux personnels pendant au moins dix ans.
@@ -1575,7 +1615,6 @@ Le candidat ou la candidate est admise à l’examen si le stage et le travail �
 obtenu au moins la mention «suffisant».
 Art. 117
 Examen
-
 1 L’examen comprend une brève présentation du travail et la soutenance de la position exposée dans le
 
 travail.
@@ -1600,6 +1639,9 @@ Critères de réussite et note du travail de maturité spécialisée
 2 La note générale du travail de maturité spécialisée résulte de la moyenne arithmétique de la note pour le
 
 travail de maturité écrit et de la note d’examen. Les notes X,25 et X,75 sont arrondies vers le haut.
+3 Si l’examen est jugé insuffisant, il peut être répété une fois dans les quatre semaines suivant
+
+l’évaluation. [Introduit le 12. 1. 2009]
 Art. 120
 Constatation des résultats
 1 L’expert ou l’experte est habilitée par la CCECG à établir, à la fin de l’examen, après avoir entendu
@@ -1610,6 +1652,7 @@ ordonnance.
 2 L’expert ou l’experte communique ensuite les résultats au nom de la CCECG en joignant une
 
 information écrite sur les voies de droit.
+
 Art. 121
 Certificat de maturité spécialisée
 1 L’école délivre le certificat de maturité spécialisée conformément à l’article 18 du Règlement du 12 juin
@@ -1633,7 +1676,6 @@ Seuls les titulaires de certificats de maturité professionnelle sont admis aux 
 l’examen complémentaire.
 Art. 123
 Inscription, écolage
-
 1 Les candidats et candidates aux formations cantonales s’inscrivent auprès de la direction d’école au
 
 moyen d’un formulaire spécial à remettre jusqu’à fin mars. Ils s’acquittent, en même temps que
@@ -1641,8 +1683,9 @@ l’inscription, des premiers 100 francs de l’écolage pour le premier semestr
 2 Le solde de l’écolage pour le 1er semestre est dû jusqu’à mi-mai et l’écolage pour le 2e semestre jusqu’à
 
 fin décembre.
-3 Si l’inscription est retirée après le délai de paiement, l’écolage n’est pas remboursé.
+3 Si l’inscription est retirée après le délai de paiement, l’écolage n’est pas remboursé, sauf dans les cas
 
+où l’élève inscrit a échoué à l’examen du certificat de maturité professionnelle. [Teneur du 12. 1. 2009]
 Art. 124
 Admission à l’examen complémentaire
 1 Sont admis à l’examen complémentaire dans l’école en question les étudiants et étudiantes qui
@@ -1673,6 +1716,7 @@ Procédure d’admission
 
 formation continue et l’orientation professionnelle (ODFOP) [RSB 435.111.1] régissent la procédure
 d’admission aux cours préparatoires dans le domaine des arts visuels.
+
 2 La procédure d’admission aux cours préparatoires dans le domaine de la musique est précédée d’une
 
 évaluation qui détermine si l’élève possède le potentiel nécessaire pour des études dans une haute école.
@@ -1693,7 +1737,6 @@ dans des cas particuliers, des mesures d’organisation scolaire appropriées, s
 compromettre la réussite de la formation.
 Art. 130
 Répartition des élèves
-
 S’il y a plus d’inscriptions que de places pour un lieu scolaire, la décision de répartition se fondera en
 premier lieu sur l’accessibilité des écoles ainsi que sur de justes motifs personnels.
 5.2 Mesures de soutien
@@ -1727,6 +1770,7 @@ durée de la formation post-obligatoire. Ces mesures particulières sont fixées
 l’autorité compétente. Les articles 63 et 107 sont réservés.
 5.3 Absences et dispenses à partir de la 10e année
 Art. 133
+
 Demi-journées libres
 1 Les élèves sont autorisés à manquer l’enseignement à concurrence de cinq demi-journées par année
 
@@ -1876,11 +1920,13 @@ Commission cantonale de maturité
 conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement
 des membres des commissions cantonales [RSB 152.256] ainsi qu’une indemnité de 3000 francs par
 année.
-2 Les experts principaux et les expertes principales perçoivent une indemnité couvrant leurs frais
+2 Les experts principaux et les expertes principales perçoivent les indemnités journalières et un
 
-conformément à l’ordonnance concernant les indemnités journalières et de déplacement des membres
-des commissions cantonales ainsi que l’indemnité annuelle suivante, variant en fonction du nombre
-d’examens dans la discipline pour laquelle ils exercent une activité:
+dédommagement de leurs frais conformément à l’ordonnance concernant les indemnités journalières et de
+déplacement des membres des commissions cantonales ainsi que l’indemnité annuelle suivante, variant
+en fonction du nombre d’examens dans la discipline pour laquelle ils exercent une activité: [Teneur du 12.
+1. 2009]
+
 a
 
 1 à 700 examens
@@ -1904,6 +1950,7 @@ plus de 1300 examens
 l’ordonnance concernant les indemnités journalières et de déplacement des membres des commissions
 cantonales.
 Art. 140
+
 Commission cantonale d’examen pour les écoles de culture générale
 1 Le président ou la présidente perçoit des indemnités journalières et un dédommagement de ses frais
 
@@ -1927,14 +1974,14 @@ pour un examen de trois heures et de 24 francs pour un examen de quatre heures. 
 2 Pour les experts et les expertes, l’indemnité est de 15 francs par candidat ou candidate pour les
 
 épreuves orales de toutes les disciplines. Le montant versé équivaut à huit examens au moins par demijournée ou à 12 examens par jour.
-3 L’indemnité des experts et des expertes pour les examens de maturité spécialisée est de 30 francs par
+3 L’indemnité forfaitaire des experts et des expertes pour la correction du travail de maturité spécialisée et
 
-examen et de 18 francs par travail de maturité spécialisée.
+pour les examens de maturité spécialisée est de 150 francs par candidat ou candidate. [Teneur du 12. 1.
+2009]
 4 Le paiement des frais est régi par les dispositions applicables au personnel du canton.
 
 Art. 142
 Indemnité pour séance finale et discussions
-
 1 L’indemnité des experts et des expertes pour leur participation à la séance finale ou à des discussions
 
 est de 15 francs, pour autant qu’ils aient participé aux examens le même jour et qu’ils perçoivent une
@@ -1948,10 +1995,7 @@ Les experts et les expertes ainsi que les examinateurs et les examinatrices sont
 conformément à l’article 141.
 Art. 144
 Conférence des directions de gymnase
-1 Le président ou la présidente perçoit des indemnités journalières et un dédommagement de ses frais
-
-conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement
-des membres des commissions cantonales ainsi qu’une indemnité de 2000 francs par année.
+1 Le président ou la présidente perçoit une indemnité de 3000 francs par année. [Teneur du 12. 1. 2009]
 2 Le secrétaire ou la secrétaire perçoit une indemnité de 1500 francs par année.
 
 Art. 145
@@ -1963,6 +2007,7 @@ francs par année.
 7. Dispositions transitoires et dispositions finales
 Art. 146
 Admissions
+
 Dans la partie germanophone du canton, les admissions à la formation gymnasiale au début de la 10e
 année, ont lieu, pour l’année scolaire 2008/2009, conformément à l’ancien droit.
 Art. 147
@@ -1978,18 +2023,35 @@ gymnasiale, les prestations sont évaluées, dans les disciplines de promotion, 
 année de formation.
 Art. 148
 Examens finaux
-1 La personne qui a commencé une formation gymnasiale régie par l’ancien droit la termine
+1 L’élève qui a commencé une formation conformément à l’ancien droit la termine conformément à ce
 
-conformément à ce droit, examen de maturité et répétitions d’examens compris.
-2 La personne qui a commencé une formation en école de culture générale régie par l’ancien droit la
+droit. [Teneur du 12. 1. 2009]
+2 En cas de répétition de l’année à la suite d’un échec à l’examen en 2009, les nouvelles notes de bulletin
 
-termine conformément à ce droit, examen final et répétitions d’examens compris.
+obtenues remplacent les notes précédentes pour le calcul des notes de contrôle continu. Les notes de
+bulletin des années précédentes non remplacées lors de la répétition demeurent valables pour le calcul
+des notes de contrôle continu. [Teneur du 12. 1. 2009]
+3 Les élèves qui répètent l’année déterminent d’entrée le critère de réussite à appliquer à l’examen de
+
+maturité: [Teneur du 12. 1. 2009]
+a
+
+soit trois notes en sciences expérimentales, deux en sciences humaines et une pour le travail de
+maturité,
+
+b
+
+soit une note en sciences expérimentales, une en sciences humaines, mais pas de note pour le
+travail de maturité.
+
+4 La personne qui a commencé une formation en école de culture générale régie par l’ancien droit la
+
+termine conformément à ce droit, examen final et répétitions d’examens compris. [Ancien alinéa 2]
 Art. 149
 Modification d’un acte législatif
 L’ordonnance de Direction du 6 avril 2006 sur la formation professionnelle, la formation continue et
 l’orientation professionnelle (ODFOP) [RSB 435.111.1] est modifiée comme suit:
 Art. 150
-
 Abrogation d’un acte législatif
 L’ordonnance de Direction du 3 juillet 1997 concernant l’accès à la formation gymnasiale et
 l’enseignement dans les écoles de maturité (ODEMa) (RSB 433.111.1) est abrogée.
@@ -2007,6 +2069,8 @@ la première fois
 
 deux fois
 successivement
+
+Période probatoire
 
 «Bulletin suffisant,
 promu-e, admis-e
@@ -2050,8 +2114,6 @@ incertaine»
 «Bulletin insuffisant, non
 promu-e» [ Si une année
 
-Période probatoire
-
 période probatoire
 prolongée conformément
 à l’article 7: «Bulletin
@@ -2093,7 +2155,6 @@ Détails sur la procédure de recommandation pour la fréquentation de l’ensei
 1. Remarques générales
 L’évaluation de l’aptitude à fréquenter l’enseignement gymnasial de 9e année se fonde sur les principes
 suivants:
-
 a
 
 sont déterminantes pour l’évaluation les compétences de l’élève ainsi que son assiduité au travail
@@ -2126,6 +2187,7 @@ Ces principes ne délient pas les enseignants et enseignantes de l’obligation,
 d’examiner avec attention le cas individuel et de motiver si nécessaire leur décision.
 2. Recommandation concernant les compétences
 Sont déterminantes pour la recommandation les exigences concernant l’enseignement gymnasial dans la
+
 discipline correspondante. La recommandation pour la discipline en question doit être directement
 consignée dans la fiche d’évaluation.
 Pour les élèves qui ont accompli une partie de la scolarité obligatoire dans une autre langue que la langue
@@ -2230,15 +2292,35 @@ résoudre des problèmes)
 2. Conditions d’admission
 Quiconque obtient au moins 16 points avec les quatre notes d’examen et n’a pas plus de deux notes
 inférieures à 4 est reçu.
-3. Epreuves d’examen
+3. Epreuves d’examen [Teneur du 12. 1. 2009]
 Les épreuves d’examen se fondent sur le plan d’études de l’école obligatoire, degrés primaire et
 secondaire I. Elles sont publiées chaque année.
-Pour les élèves de 8e année, les épreuves d’examen tiennent compte du fait que les objectifs et les
-contenus du plan d’études pour la 8e année n’ont été traités que pour moitié au moment de l’examen. Pour
-les élèves de 9e année des écoles publiques, des épreuves d’examen particulières sont préparées. Elles
-tiennent compte du fait que les objectifs et les contenus du plan d’études pour la 9e année n’ont été traités
-que pour moitié au moment de l’examen. Il n’est pas prévu de préparation particulière des examens pour
-le corps enseignant.
+Des épreuves d’examen tenant compte du fait que les objectifs et les contenus du plan d’études pour la 8e
+année n’ont été traités que pour moitié au moment de l’examen sont préparées pour
+–
+
+les élèves de 8e année des écoles publiques,
+
+–
+
+les élèves des écoles privées dont l’âge ne dépasse pas d’une année l’âge de référence, et
+
+–
+
+les élèves des filières offrant des formations spécifiques aux élèves surdoués.
+
+Des épreuves d’examen tenant compte du fait que les objectifs et les contenus du plan d’études pour la 9e
+année ont été traités au moins pour moitié au moment de l’examen sont préparées pour
+– les élèves de 9e année des écoles publiques,
+–
+
+les élèves des écoles privées dont l’âge dépasse d’au moins une année l’âge de référence, et
+
+–
+
+les élèves des formations post-obligatoires.
+
+Il n’est pas prévu de préparation particulière des examens par le corps enseignant.
 Annexe 4a
 Procédure d’examen pour l’admission à la formation gymnasiale en début de 10e année dans la
 partie germanophone du canton (article 31)
@@ -2260,9 +2342,6 @@ minutes.]
 Première langue
 120 min
 (allemand) [Les candidats
-
-15 min
-
 et les candidates ayant des
 connaissances limitées en
 allemand (enseignement
@@ -2276,6 +2355,8 @@ durée de l’enseignement
 dans la première langue est
 prise en compte dans
 l’évaluation.]
+
+15 min
 
 2
 
@@ -2337,9 +2418,6 @@ minutes.]
 Première langue
 120 min
 (français) [Les candidats et
-
-15 min
-
 les candidates ayant des
 connaissances limitées en
 français (enseignement
@@ -2353,6 +2431,8 @@ durée de l’enseignement
 dans la première langue est
 prise en compte dans
 l’évaluation.]
+
+15 min
 
 2
 
@@ -2419,7 +2499,6 @@ No
 Discipline d’examen
 
 Type d’examen/durée
-
 écrit
 
 oral [ Il est possible de
@@ -2542,10 +2621,10 @@ Histoire
 2. Conditions d’admission
 Quiconque obtient au moins 16 points avec les quatre notes d’examen et n’a pas plus de deux notes
 inférieures à 4 est reçu.
-
 3. Epreuves d’examen
 L’école communique sur demande les épreuves de l’examen. Elles correspondent à la matière étudiée
 pendant le 1er semestre.
+
 3e semestre:
 1. Type d’examen et durée
 No
@@ -2682,10 +2761,10 @@ inférieures à 4 est reçu.
 3. Epreuves d’examen
 L’école communique sur demande les épreuves d’examen. Elles correspondent à la matière étudiée
 pendant les trois premiers semestres.
-
 Annexe 7a
 Procédure d’examen pour l’admission à la formation en école de culture générale en début de 10e
 ou de 11e année dans la partie germanophone du canton (article 74)
+
 1. Type d’examen et durée
 No
 
@@ -2905,7 +2984,7 @@ Les réglementations spéciales s’appliquant aux examens au sens de l’articl
 Annexe 9
 Disciplines d’examen, type d’examen et durée des examens pour le certificat d’école de culture
 générale (article 104)
-1. Partie germanophone du canton
+1. Partie germanophone du canton [Teneur du 12. 1. 2009]
 1.1 Certificat d’école de culture générale avec le domaine professionnel Santé
 No
 
@@ -2947,7 +3026,7 @@ Mathématiques
 Sciences
 expérimentales
 
-Physique ou biologie
+Biologie
 
 120 min
 
@@ -2957,9 +3036,10 @@ Physique ou biologie
 
 Sciences sociales
 
-Psychologie générale ou 120 min
-histoire/géographie/
+Histoire/géographie/
 sciences politiques
+
+120 min
 
 –
 
@@ -2968,11 +3048,12 @@ sciences politiques
 Domaine
 professionnel Santé
 
-Biologie humaine
-
-20 min
+Physique ou biologie
+humaine
 
 –
+
+20 min
 
 Les réglementations spéciales s’appliquant aux examens au sens de l’article 107 sont réservées.
 1.2 Certificat d’école de culture générale avec le domaine professionnel Travail social
@@ -3026,8 +3107,7 @@ Biologie
 
 Sciences sociales
 
-Psychologie générale ou
-histoire/géographie/
+Histoire/géographie/
 sciences politiques
 
 120 min
@@ -3037,9 +3117,10 @@ sciences politiques
 6
 
 Domaine
-Pédagogie/psychologie du –
-professionnel Travail développement
+Psychologie générale ou –
+professionnel Travail pédagogie/psychologie du
 social
+développement
 
 20 min
 
@@ -3052,7 +3133,6 @@ Domaine d’études
 Discipline d’examen
 
 Type d’examen/durée
-
 écrit
 
 oral
@@ -3086,7 +3166,7 @@ Mathématiques
 Sciences
 expérimentales
 
-Physique ou biologie
+Biologie
 
 120 min
 
@@ -3097,7 +3177,8 @@ Physique ou biologie
 Domaine
 professionnel Santé
 
-Biologie humaine
+Physique ou biologie
+humaine
 
 –
 
@@ -3106,9 +3187,78 @@ Biologie humaine
 6
 
 Domaine
-Pédagogie/psychologie du –
-professionnel Travail développement
+Psychologie générale ou –
+professionnel Travail pédagogie/psychologie du
 social
+développement
+
+20 min
+
+1.4 Certificat d’école de culture générale avec les deux domaines professionnels Information et
+communication et Travail social
+No
+
+Domaine d’études
+
+Discipline d’examen
+
+Type d’examen/durée
+écrit
+
+oral
+
+1
+
+Allemand
+
+240 min
+
+20 min
+
+2
+
+Français
+
+120 min
+
+20 min
+
+3
+
+Anglais
+
+120 min
+
+20 min
+
+4
+
+Mathhématiques
+
+120 min
+
+–
+
+Informatique/TI
+
+5
+
+Domaine
+professionnel
+Information et
+communication
+
+–
+
+20 min
+
+6
+
+Domaine
+Psychologie générale ou –
+professionnel Travail pédagogie/psychologie du
+social
+développement
 
 20 min
 
@@ -3257,3 +3407,6 @@ Les réglementations spéciales s’appliquant aux examens au sens de l’articl
 Appendice
 27.5.2008 OD
 ROB 08–65; en vigueur dès le 1. 8. 2008
+Modification
+12.1.2009 OD
+ROB 09–16; en vigueur dès le 1. 3. 2009
