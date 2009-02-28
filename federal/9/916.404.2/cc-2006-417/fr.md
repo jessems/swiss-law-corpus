@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20080801-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 16 juin 2006 (Etat le 1er août 2008)
+du 16 juin 2006 (Etat le 1er mars 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -69,10 +69,10 @@ RS 916.40
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6437).
 3
-Nouvelle teneur selon le ch. II de l'O du 25 juin 2008, en vigueur depuis le 1er août 2008
+Nouvelle teneur selon le ch. II de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 4
-Introduite par le ch. II de l'O du 25 juin 2008, en vigueur depuis le 1er août 2008
+Introduite par le ch. II de l’O du 25 juin 2008, en vigueur depuis le 1er août 2008
 (RO 2008 3579).
 5
 RS 172.041.1
@@ -157,7 +157,7 @@ fr.
 
 a.
 
-...
+…
 
 b.
 
@@ -165,9 +165,10 @@ b.
 
 7.50
 
-3. Emolument pour le remplacement de marques auriculaires de 2.50
+3. Emolument pour le remplacement de marques auriculaires de
 l’espèce bovine, le délai de livraison étant de cinq jours ouvrables,
 par pièce
+2.50
 4. Supplément pour l’expédition de marques auriculaires
 de remplacement dans un délai de 24 heures
 
@@ -178,36 +179,35 @@ de remplacement dans un délai de 24 heures
 5.—
 
 6. Emolument de traitement selon l’art. 3, al. 2, lors:
-
-8
-
 a.
+
+b.
+
+c.
+8
 
 d’indications manquantes ou insuffisantes quant
 à la race, à la couleur, au sexe, au numéro de l’unité
-d’élevage d’où provient l’animal ou au type de sortie
+d’élevage d’où provient l’animal ou au type de sortie,
+par carte de notification
 
 2.–
-
-b.
 
 d’annonce manquante ou d’indication manquante ou
 insuffisante quant au numéro de l’unité d’élevage,
 au numéro d’identification de l’animal, au numéro
 d’identification de la mère ou du père, à la date de
 naissance, d’arrivée ou de sortie, à la date où l’animal
-a péri ou à celle de l’abattage
+a péri ou à celle de l’abattage, par carte de notification
 
 5.–
-
-c.
 
 d’avertissements en raison de factures non payées
 
 20.–
 
-Mise à jour selon le ch. II des O du 14 nov. 2007 (RO 2007 6437) et du 25 juin 2008,
-en vigueur depuis le 1er août 2008 (RO 2008 3579) .
+Mise à jour selon le ch. II des O du 14 nov. 2007 (RO 2007 6437), du 25 juin 2008,
+(RO 2008 3579) et du 14 janv. 2009, en vigueur depuis le 1er mars 2009 (RO 2009 581).
 
 3
 
@@ -224,43 +224,53 @@ Agriculture
 al. 2, de l’ordonnance du 23 novembre 2005 sur la BTDA9 et pour
 l’acquisition et l’utilisation des données selon l’art. 8 de
 l’ordonnance du 23 novembre 2005 sur la BDTA:
-
-9
-
-4
-
 a.
 
-–.20
 pour les données de base visées à l’art. 4, al. 1, let. a, de
 l’ordonnance sur la BDTA, ainsi que le nom et l’adresse
 du détenteur des animaux qui gardait l’animal au moment
 de la naissance, par animal et par destinataire des données.
 Les demandes répétitives du même destinataire des données
 concernant le même animal ne sont pas soumises à
+–.20
 l’émolument
 
 b.
 
-pour les données concernant les évènements visées à l’art. 4, –.50
+pour les données concernant les évènements visées à l’art. 4,
 al. 1, let. a à g, de l’ordonnance sur la BDTA,
 par animal et par destinataire des données. Les demandes
 répétitives du même destinataire des données concernant
+–.50
 le même animal ne sont pas soumises à l’émolument
 
 c.
 
-5.–
 pour les données du troupeau d’une unité d’élevage
 pendant une année civile selon les art. 2, let. e, et 3, al. 1,
-let. b à d, de l’ordonnance sur la BDTA ainsi que le numéro
-d’identification, le sexe, la race et la couleur des animaux
-d’une exploitation ou qui y étaient depuis le début de
-l’année civile. L’émolument s’entend par année civile, par
-unité d’élevage et par destinataire des données.
-Les demandes répétitives du même destinataire des
+let. b à d, de l’ordonnance du 23 novembre 2005 sur la
+BDTA ainsi que le numéro d’identification, le sexe, la
+race et la couleur des animaux d’une exploitation ou qui y
+étaient depuis le début de l’année civile; l’émolument
+s’entend par année civile, par unité d’élevage et par destinataire des données;
+les demandes répétitives du même destinataire des
 données concernant la même unité d’élevage ne sont
-soumises à l’émolument que si elles sont faites durant une
-nouvelle année civile
+soumises à l’émolument que si elles sont faites durant
+2.–
+une nouvelle année civile.
+
+9. Pour les extraits non disponibles sur Internet ou
+leur évaluation à l’attention des services officiels autorisés
+
+9
+
+4
 
 RS 916.404
+
+selon le temps
+consacré, à un
+tarif horaire de
+75.–; les premiers
+500.– sont
+gratuits
