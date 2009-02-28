@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20070401-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° aprile 2007)
+del 9 dicembre 1997 (Stato 1° marzo 2009)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -64,25 +64,26 @@ servizio telefonico pubblico (4a edizione)
 
 2.
 
-Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (3a edizione)
+Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (5a edizione)
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (9a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (10a edizione)
 
 4.
 
-Prescrizioni tecniche e amministrative relative alla comunicazione e alla pubblicazione delle interfacce per l’accesso alle reti di telecomunicazione (4a edizione)
+Prescrizioni tecniche e amministrative relative alla segnalazione e alla
+pubblicazione delle interfacce per l’accesso alle reti di telecomunicazione (5a
+edizione)
 
 5.
 
-Prescrizioni tecniche e amministrative relative al giustificativo delle tasse
-(2a edizione)
+…
 
 6.
 
 Prescrizioni tecniche e amministrative relative alle proprietà delle interfacce
-del servizio universale (2a edizione)
+del servizio universale (4a edizione)
 
 7.
 
@@ -91,12 +92,12 @@ chiamante (1a edizione)
 
 8.
 
-...
+…
 
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
 RS. È ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44,
 casella postale, 2501 Bienne (vedi RU 2001 3130, 2002 2673 4226, 2003 3246 4769,
-2005 673 2327 5033, 2007 989).
+2005 673 2327 5033, 2007 989, 2009 715).
 
 Servizi di telecomunicazione e elementi d’indirizzo
 
@@ -108,7 +109,7 @@ Piani nazionali di numerazione e prescrizioni tecniche e
 amministrative relative agli elementi d’indirizzo6
 1.
 
-...
+…
 
 2.
 
