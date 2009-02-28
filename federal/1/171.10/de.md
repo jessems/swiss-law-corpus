@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2008-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20080526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20080526-de-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20090301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20090301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 26. Mai 2008)
+vom 13. Dezember 2002 (Stand am 1. März 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -1184,9 +1184,7 @@ Art. 56
 Zusammensetzung und Organisation
 
 1 Die Redaktionskommission (RedK) ist eine gemeinsame Kommission beider Räte.
-2 Sie besteht aus drei Subkommissionen entsprechend den Amtssprachen des Bun-
-
-des.
+2 Sie besteht aus drei Subkommissionen entsprechend den Amtssprachen des Bundes.
 
 17
 
@@ -2374,9 +2372,9 @@ zusammen mit der Ablehnung des Antrages gesetzten Frist erfüllen.
 
 19
 
-Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion), in
-Kraft seit 26. Mai 2008 (AS 2008 2113 2114; BBl 2007 1457 2149). Siehe auch die UeB
-dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Ziff. I des BG vom 5. Okt. 2007 (Verbindliche Wirkung der Motion),
+in Kraft seit 26. Mai 2008 (AS 2008 2113 2114; BBl 2007 1457 2149). Siehe auch die
+UeB dieser Änd. am Schluss dieses Textes.
 
 35
 
@@ -2393,10 +2391,8 @@ Art. 123
 
 Gegenstand
 
-Ein Postulat beauftragt den Bundesrat zu prüfen und Bericht zu erstatten, ob ein
-Entwurf zu einem Erlass der Bundesversammlung vorzulegen oder eine Massnahme
-zu treffen sei. Es kann auch ein Bericht über einen anderen Gegenstand verlangt
-werden.
+Ein Postulat beauftragt den Bundesrat zu prüfen und Bericht zu erstatten, ob ein Entwurf zu einem Erlass der Bundesversammlung vorzulegen oder eine Massnahme zu
+treffen sei. Es kann auch ein Bericht über einen anderen Gegenstand verlangt werden.
 Art. 124
 
 Verfahren
@@ -2431,16 +2427,14 @@ Angelegenheiten des Bundes Auskunft zu geben.
 
 Interpellanten verlangte Diskussion stattgefunden oder wenn der Rat die Diskussion
 abgelehnt hat.
+5 Eine Anfrage wird im Rat nicht behandelt; sie ist mit der Antwort des Bundesrates
 
+erledigt.
 36
 
 171.10
 
 Parlamentsgesetz
-
-5 Eine Anfrage wird im Rat nicht behandelt; sie ist mit der Antwort des Bundesrates
-
-erledigt.
 
 7. Kapitel: Verfahren bei Petitionen und Eingaben
 Art. 126
@@ -2850,13 +2844,13 @@ Art. 145
 
 Behandlung des Geschäftsberichts
 
-1 Die Bundespräsidentin oder der Bundespräsident vertritt den Bericht des Bundes-
+1 Die Bundespräsidentin oder der Bundespräsident vertritt den Geschäftsbericht des
 
-rates über seine Geschäftsführung in den Räten.
+Bundesrates in den Räten, sofern die Ratsreglemente nichts anderes vorsehen.26
 2 Die Bundesversammlung genehmigt diesen Bericht in der Form eines einfachen
 
 Bundesbeschlusses.
-Art. 14626
+Art. 14627
 
 Legislaturplanung
 
@@ -2879,9 +2873,12 @@ werden sachlich und zeitlich miteinander verknüpft.
 
 25
 26
+27
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit
 1. Dez. 2007 (AS 2007 5231 5233; BBl 2006 1837 1857).
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2008 (Geschäftsbericht des Bundesrates),
+in Kraft seit 1. März 2009 (AS 2009 697; BBl 2008 1095 1105).
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit
 1. Dez. 2007 (AS 2007 5231 5233; BBl 2006 1837 1857).
 
@@ -2891,7 +2888,7 @@ Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft s
 
 Bundesversammlung
 
-Art. 14727
+Art. 14728
 
 Behandlung der Legislaturplanung
 
@@ -2947,19 +2944,14 @@ Allgemeine Informationsrechte
 1 Die Kommissionen und die von ihnen eingesetzten Subkommissionen sind zur
 
 Erfüllung ihrer Aufgaben berechtigt:
+a.
 
-27
+28
 
 44
 
-a.
-
 den Bundesrat zur Erteilung von Auskünften an Sitzungen einzuladen und
 von ihm Berichte zu verlangen;
-
-b.
-
-vom Bundesrat Unterlagen zur Einsicht zu erhalten;
 
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft seit
 1. Dez. 2007 (AS 2007 5231 5233; BBl 2006 1837 1857).
@@ -2967,6 +2959,10 @@ Fassung gemäss Ziff. I des BG vom 22. Juni 2007 (Legislaturplanung), in Kraft s
 171.10
 
 Parlamentsgesetz
+
+b.
+
+vom Bundesrat Unterlagen zur Einsicht zu erhalten;
 
 c.
 
@@ -2983,9 +2979,9 @@ b.
 
 im Interesse des Staatsschutzes oder der Nachrichtendienste geheim zu halten sind.
 
-3 Sie treffen geeignete Vorkehren für den Geheimnisschutz. Sie können insbesonde-
+3 Sie treffen geeignete Vorkehren für den Geheimnisschutz. Sie können insbeson-
 
-re vorsehen, dass Informationen, die dem Amtsgeheimnis gemäss Artikel 8 unterstehen, nur einer Subkommission zukommen.
+dere vorsehen, dass Informationen, die dem Amtsgeheimnis gemäss Artikel 8 unterstehen, nur einer Subkommission zukommen.
 4 Besteht zwischen einer Kommission und dem Bundesrat Uneinigkeit über den
 
 Umfang der Informationsrechte, so kann die Kommission das Präsidium desjenigen
@@ -3027,19 +3023,20 @@ den gegenseitigen Kontakt und Meinungsaustausch.
 
 gen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpolitische Entwicklungen. Die für die Aussenpolitik zuständigen Kommissionen
 leiten diese Informationen an andere zuständige Kommissionen weiter.
-3 Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu
 
-wesentlichen Vorhaben sowie zu den Richt- und Leitlinien zum Mandat für bedeu45
+45
 
 171.10
 
 Bundesversammlung
 
-tende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er
+3 Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu
+
+wesentlichen Vorhaben sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er
 informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben
 und über den Fortgang der Verhandlungen.
 3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen internationalen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
-vorläufig anwendet.28
+vorläufig anwendet.29
 4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsi-
 
 denten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
@@ -3062,7 +3059,7 @@ Unterlagen zu erhalten.
 können von Personen und Amtsstellen ausserhalb der Bundesverwaltung
 Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der
 Oberaufsicht notwendig ist. Das Recht zur Zeugnisverweigerung nach Artikel 42 des
-Bundesgesetzes vom 4. Dezember 194729 über den Bundeszivilprozess ist sinngemäss anwendbar.
+Bundesgesetzes vom 4. Dezember 194730 über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 3 Sie orientieren den Bundesrat vorgängig über Befragungen von Personen, die ihm
 
@@ -3076,16 +3073,10 @@ oder der Nachrichtendienste geheim zu halten sind.
 Absatz 3. Zu diesem Zweck sowie für den Fall, dass ihre Informationsrechte zur
 Wahrnehmung der Oberaufsicht nicht ausreichen, können sie ihre Delegationen mit
 der Abklärung einer konkreten Frage beauftragen.
-Art. 154
-
-Informationsrechte der Delegationen der Aufsichtskommissionen
-
-1 Den Delegationen der Aufsichtskommissionen dürfen keine Informationen vorent-
-
-halten werden.
-28
 
 29
+
+30
 
 46
 
@@ -3098,6 +3089,13 @@ SR 273
 
 Parlamentsgesetz
 
+Art. 154
+
+Informationsrechte der Delegationen der Aufsichtskommissionen
+
+1 Den Delegationen der Aufsichtskommissionen dürfen keine Informationen vorent-
+
+halten werden.
 2 Die Delegationen der Aufsichtskommissionen haben zur Erfüllung ihrer Aufgaben
 
 neben den Informationsrechten nach den Artikeln 150 und 153 das Recht:
@@ -3112,7 +3110,7 @@ Personen als Zeuginnen oder Zeugen einzuvernehmen.
 3 Die Finanzdelegation erhält laufend und regelmässig sämtliche Beschlüsse des
 
 Bundesrates einschliesslich der Mitberichte.
-Art. 154a30
+Art. 154a31
 
 Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation
 auf andere Verfahren und Abklärungen
@@ -3147,16 +3145,11 @@ des Zeugnisses verpflichtet.
 3 Eine Person, gegen die sich eine Untersuchung ganz oder vorwiegend richtet, darf
 
 nur als Auskunftsperson befragt werden.
-4 Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunfts-
 
-personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194731 über den Bundeszivilprozess.
-
-30
 31
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 (AS 2005 4793 4794; BBl 2004 1469 1477)
-SR 273
 
 47
 
@@ -3164,14 +3157,16 @@ SR 273
 
 Bundesversammlung
 
+4 Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunfts-
+
+personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 194732 über den Bundeszivilprozess.
 5 Für die Protokollierung wird die Befragung von Personen auf einem Tonträger
 
 aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung
 vorgelegt.
-6 Für
+6 Für das Verfahren und die Rechte der Betroffenen sind die Artikel 166–171 an-
 
-das Verfahren und die Rechte der Betroffenen sind die Artikel 166–171
-anwendbar.
+wendbar.
 Art. 156
 
 Stellung von Personen im Dienst des Bundes
@@ -3181,7 +3176,7 @@ Stellung von Personen im Dienst des Bundes
 Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
 2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
 
-vom 4. Dezember 194732 über den Bundeszivilprozess ist sinngemäss anwendbar.
+vom 4. Dezember 194733 über den Bundeszivilprozess ist sinngemäss anwendbar.
 3 Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusse-
 
 rungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von
@@ -3213,6 +3208,18 @@ Umsetzung der Empfehlung.
 
 öffentlicht, sofern keine schützenswerten Interessen entgegenstehen.
 
+32
+33
+
+48
+
+SR 273
+SR 273
+
+171.10
+
+Parlamentsgesetz
+
 3. Kapitel: Vertretung des Bundesrates in der Bundesversammlung
 Art. 159
 
@@ -3222,16 +3229,6 @@ Teilnahme des Bundesrates an den Ratsverhandlungen
 
 desjenigen Departements teil, in dessen Geschäftsbereich der Beratungsgegenstand
 gehört.
-32
-
-48
-
-SR 273
-
-171.10
-
-Parlamentsgesetz
-
 2 Die Mitglieder des Bundesrats können sich von Personen im Dienst des Bundes
 
 oder von Sachverständigen begleiten lassen. Diesen kann ausnahmsweise auf Antrag
@@ -3282,6 +3279,12 @@ d.
 
 Parlamentarische Untersuchungskommission (9. Titel).
 
+49
+
+171.10
+
+Bundesversammlung
+
 2 Das Bundesgericht bezeichnet ein Mitglied, das die Entwürfe der Voranschläge,
 
 die Rechnungen und die Geschäftsberichte der eidgenössischen Gerichte sowie
@@ -3290,13 +3293,6 @@ Finanzgebaren beziehen, in den Räten und in deren Kommissionen vertritt.
 3 Das Mitglied des Bundesgerichts kann sich in den Kommissionen durch Personen
 
 im Dienst des Bundes begleiten oder im Einvernehmen mit der Kommissionspräsidentin oder dem Kommissionspräsidenten vertreten lassen.
-
-49
-
-171.10
-
-Bundesversammlung
-
 4 Die Kommissionen geben den eidgenössischen Gerichten Gelegenheit zur Stel-
 
 lungnahme, wenn von ihnen vorberatene Erlassentwürfe die Zuständigkeiten, die
@@ -3339,6 +3335,12 @@ Gesetzes die für ihre Ermittlungen erforderlichen verfahrensmässigen Vorkehren
 Amts- und Rechtshilfe zu leisten.
 3 Die wesentlichen verfahrensmässigen Vorgänge werden protokolliert.
 
+50
+
+171.10
+
+Parlamentsgesetz
+
 Art. 166
 
 Informationsrechte
@@ -3354,13 +3356,6 @@ Auftrag und Weisung der Kommission.
 3 Die Untersuchungskommission kann das Recht zur Zeugeneinvernahme nicht an
 
 die Untersuchungsbeauftragten delegieren.
-
-50
-
-171.10
-
-Parlamentsgesetz
-
 4 Die
 
 durch Untersuchungsbeauftragte befragten Personen haben das Recht, die
@@ -3369,7 +3364,7 @@ die Personen von der Untersuchungskommission befragt.
 
 5 Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgeset-
 
-zes vom 4. Dezember 194733 über den Bundeszivilprozess sinngemäss Anwendung,
+zes vom 4. Dezember 194734 über den Bundeszivilprozess sinngemäss Anwendung,
 soweit dieses Gesetz nichts anderes regelt.
 Art. 167
 
@@ -3404,6 +3399,17 @@ gungen anwesend zu sein und Akteneinsicht zu bekommen, einschränken oder ihr
 diese Rechte verweigern, wenn das Interesse der noch laufenden Untersuchung oder
 der Schutz anderer Personen es erfordert. Sie teilt in diesem Fall der betroffenen
 Person den wesentlichen Inhalt mündlich oder schriftlich mit und gibt ihr Gelegenheit, sich dazu zu äussern und weitere Beweismittel zu bezeichnen.
+
+34
+
+SR 273
+
+51
+
+171.10
+
+Bundesversammlung
+
 3 Beweismittel, die der betroffenen Person nicht genannt werden, dürfen nicht gegen
 
 diese verwendet werden.
@@ -3414,17 +3420,6 @@ beizuziehen, wenn dies zum Schutz berechtigter Interessen der Betroffenen erford
 5 Nach Abschluss der Ermittlungen und vor der Berichterstattung an die Räte erhal-
 
 ten die Personen, gegen die Vorwürfe erhoben werden, Einsicht in die entsprechenden Teile des Berichtsentwurfs. Sie erhalten Gelegenheit, sich dazu innert einer
-
-33
-
-SR 273
-
-51
-
-171.10
-
-Bundesversammlung
-
 angemessenen Frist mündlich oder schriftlich vor der Untersuchungskommission zu
 äussern.
 6 Die mündlichen oder schriftlichen Stellungnahmen müssen im Bericht sinngemäss
@@ -3443,7 +3438,7 @@ machen.
 2 Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
 3 Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des
 
-Archivierungsgesetzes vom 26. Juni 199834 entscheiden die Präsidentin oder der
+Archivierungsgesetzes vom 26. Juni 199835 entscheiden die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungskommission oder nach deren Ausscheiden aus dem Rat die Präsidentin oder der
 Präsident und die Vizepräsidentin oder der Vizepräsident der Geschäftsprüfungsdelegation.
 Art. 170
@@ -3453,13 +3448,26 @@ Falsches Zeugnis, falsches Gutachten
 1 Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur
 
 Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen
-Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches35 bestraft.
+Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches36 bestraft.
 2 Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen
 
 verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
 3 Die strafbaren Handlungen, einschliesslich der Verletzung der Schweigepflicht
 
 gemäss Artikel 169 Absatz 1, unterstehen der Bundesgerichtsbarkeit.
+
+35
+36
+
+52
+
+SR 152.1
+SR 311.0
+
+171.10
+
+Parlamentsgesetz
+
 Art. 171
 
 Wirkung auf andere Verfahren und Abklärungen
@@ -3473,20 +3481,7 @@ beschlossen, so sind weitere Abklärungen der im Auftrag an die Untersuchungskom
 
 zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
 Gerichtsverfahren in Strafsachen nicht.
-
-34
-35
-
-52
-
-SR 152.1
-SR 311.0
-
-171.10
-
-Parlamentsgesetz
-
-3 Disziplinaruntersuchungen36 oder Administrativuntersuchungen des Bundes, die
+3 Disziplinaruntersuchungen37 oder Administrativuntersuchungen des Bundes, die
 
 Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen
 Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die
@@ -3520,10 +3515,8 @@ nach der nächstfolgenden Gesamterneuerung des Nationalrates in Kraft.
 3. Übergangsbestimmung zum 5. Titel (Verfahren in der Bundesversammlung)
 Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in
 einem Rat hängig sind, gilt weiterhin das bisherige Recht.
-4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
-Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
 
-36
+37
 
 Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 (AS 2005 4793 4794; BBl 2004 1469 1477)
@@ -3534,7 +3527,9 @@ Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 
 Bundesversammlung
 
-5.37 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
+Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
+5.38 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
 1 Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilun-
 
 gen des Bundesverwaltungsgerichts.
@@ -3550,20 +3545,20 @@ Inkrafttreten
 3 Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das
 
 Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in
-Kraft.38 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 197639 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
-Datum des Inkrafttretens: 1. Dez. 200340
+Kraft.39 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 197640 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+Datum des Inkrafttretens: 1. Dez. 200341
 
-Übergangsbestimmung der Änderung vom 5. Oktober41
+Übergangsbestimmung der Änderung vom 5. Oktober 200742
 Artikel 122 gilt in der neuen Fassung vom 5. Oktober 2007 für Motionen, welche
 zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht von beiden Räten
 angenommen worden sind.
 
-37
-
 38
+
 39
 40
 41
+42
 
 54
 
@@ -3587,37 +3582,37 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Garantiegesetz vom 26. März 193442
+Garantiegesetz vom 26. März 193443
 
 2.
 
-Dekret der Bundesversammlung vom 15. November 184843 betreffend den
+Dekret der Bundesversammlung vom 15. November 184844 betreffend den
 von den obersten Bundesbehörden zu leistenden Amtseid
 
 3.
 
-Geschäftsverkehrsgesetz vom 23. März 196244. Artikel 8septies bleibt in
+Geschäftsverkehrsgesetz vom 23. März 196245. Artikel 8septies bleibt in
 Kraft, bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174
 Abs. 3).
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 17. Dezember 197645 über die politischen Rechte
+1. Bundesgesetz vom 17. Dezember 197646 über die politischen Rechte
 Art. 18
 Aufgehoben
 Art. 59
-...
+…
 
-2. Verantwortlichkeitsgesetz vom 14. März 195846
+2. Verantwortlichkeitsgesetz vom 14. März 195847
 Art. 1 Abs. 1 Bst. a
 Aufgehoben
 
-42
 43
 44
 45
 46
+47
 
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226,
 2000 273 Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3]
@@ -3634,32 +3629,32 @@ SR 170.32. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Bundesversammlung
 
 Art. 2 Abs. 2
-...
+…
 Art. 14 Abs. 1, 3 und 4
 3 Aufgehoben
 
 3. Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 199747
+vom 21. März 199748
 Art. 7a
-...
+…
 Art. 48a
-...
+…
 Art. 61a
-...
+…
 Art. 61b
 Bisheriger Art. 61a
 Gliederungstitel vor Art. 62d
-...
+…
 Art. 62d
-...
+…
 Art. 62e
-...
+…
 Gliederungstitel vor Art. 62f
-...
+…
 Art. 62f
-...
+…
 
-47
+48
 
 56
 
@@ -3671,26 +3666,25 @@ Parlamentsgesetz
 
 4. Bundesrechtspflegegesetz vom 16. Dezember 1943,
 Bundesgerichtsgesetz und Strafgerichtsgesetz vom 4. Oktober 2002
-a. Bundesrechtspflegegesetz vom 16. Dezember 194348
+a. Bundesrechtspflegegesetz vom 16. Dezember 194349
 Art. 5a
-...
-b. Ersetzt das Bundesgerichtsgesetz49 der Vorlage Totalrevision Bundesrechtspflege das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:50
-...
-
-c. Strafgerichtsgesetz vom 4. Oktober 200251
+…
+b. Ersetzt das Bundesgerichtsgesetz50 der Vorlage Totalrevision Bundesrechtspflege das Bundesrechtspflegegesetz vom 16. Dezember 1943, so ist das Bundesgerichtsgesetz durch Artikel 10a zu ergänzen, der wie folgt lautet:51
+…
+c. Strafgerichtsgesetz vom 4. Oktober 200252
 Art. 11a
-...
+…
 
-5. Schweizerisches Strafgesetzbuch52
+5. Schweizerisches Strafgesetzbuch53
 Art. 340 Ziff. 1 Abs. 1
-...
-
-48
+…
 
 49
+
 50
 51
 52
+53
 
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
@@ -3717,29 +3711,29 @@ SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Bundesversammlung
 
-6. Militärstrafprozess vom 23. März 197953
+6. Militärstrafprozess vom 23. März 197954
 Art. 15a
-...
+…
 
-7. Finanzhaushaltgesetz vom 6. Oktober 198954
+7. Finanzhaushaltgesetz vom 6. Oktober 198955
 Art. 23 Abs. 2–4
 Aufgehoben
 Art. 27
-...
+…
 
-8. Alkoholgesetz vom 21. Juni 193255
+8. Alkoholgesetz vom 21. Juni 193256
 Art. 71 Abs. 3
-...
+…
 
-9. Alpentransit-Beschluss vom 4. Oktober 199156
+9. Alpentransit-Beschluss vom 4. Oktober 199157
 Art. 20 Abs. 3 zweiter Satz
-...
+…
 
-53
 54
-
 55
+
 56
+57
 
 58
 
