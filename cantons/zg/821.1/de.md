@@ -3,749 +3,1017 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110631/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/110636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "pdf"
 ---
 
 821.1
 
-Gesetz über das Gesundheitswesen im Kanton Zug
-vom 21. Mai 19701)
+Gesetz
+über das Gesundheitswesen im Kanton Zug
+(Gesundheitsgesetz; GesG)
+Vom 30. Oktober 2008 (Stand 1. März 2009)
+
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b der Kantonsverfassung2),
+gestützt auf § 41 Bst. b der Kantonsverfassung1),
 beschliesst:
-I. Kantonale Gesundheitsbehörden
-§1
+
+1. Allgemeine Bestimmungen
+§ 1
+Geltungsbereich und Zweck
+1
+Dieses Gesetz regelt das öffentliche Gesundheitswesen im Kanton Zug.
+2
+Es bezweckt die Gesundheit der Menschen unter Beachtung von Eigenverantwortung und Wirtschaftlichkeit zu schützen, zu erhalten, zu fördern und
+wiederherzustellen.
+
+2. Organisation und Zuständigkeiten
+2.1. Kantonale Organe
+§ 2
 Regierungsrat
+1
 Der Regierungsrat übt die Oberaufsicht über das öffentliche Gesundheitswesen im Kanton Zug aus.
-§2
-Gesundheitsdirektion3)
-Die Gesundheitsdirektion leitet und überwacht das öffentliche Gesundheitswesen nach den Bestimmungen der eidgenössischen und kantonalen Gesetze und Verordnungen. Sie trifft die notwendigen gesundheitspolizeilichen
-Massnahmen, soweit der Vollzug nicht ausdrücklich andern Organen übertragen ist.
-§3
-Gesundheitsrat 4)
-1
-Der Regierungsrat wählt als Aufsichtsbehörde über die Medizinalpersonen und die Krankenanstalten sowie zur fachtechnischen Beratung der Gesundheitsdirektion auf die ordentliche Amtsdauer einen aus 5 bis 7 Mitgliedern bestehenden Gesundheitsrat, dem mehrheitlich Medizinalpersonen der
-Gruppe A dieses Gesetzes angehören müssen. Der Vorsteher oder die Vorsteherin der Gesundheitsdirektion führt von Amtes wegen das Präsidium.
-GS 19, 749
+2
+Er ernennt die kantonalen Organe gemäss § 4 Abs. 1 Bst. a bis c. Er kann
+die Aufgaben dieser Organe ganz oder teilweise Dritten übertragen.
+
+1)
+
 BGS 111.1
-Mit V vom 22. Dez. 1998 wurde die Bezeichnung «Sanitätsdirektion» durch «Gesundheitsdirektion» ersetzt
-(GS 26, 191). Diese Bezeichnung wird nun in allen Bestimmungen benützt.
-4)
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2001.
-1)
-2)
-3)
+
+GS 30, 1
 
 1
-2. A. – 1. 1. 2009 – 6
 
 821.1
-2
-Der Gesundheitsrat begutachtet insbesondere grundsätzliche Fragen der
-öffentlichen Gesundheitspflege sowie der Zulassung zu den Medizinalberufen und Hilfsberufen. Er unterbreitet dem Regierungsrat Vorschläge für die
-Wahl des Kantonsarztes, des Kantonstierarztes, des Kantonschemikers, des
-Fürsorgearztes sowie deren Stellvertreter.
-
-§4
-Spezialkommissionen
-Für besondere Aufgaben kann der Regierungsrat Spezialkommissionen
-bestellen.
-§5
-Kantonsarzt
+§ 3
+Gesundheitsdirektion
 1
-Der Regierungsrat wählt den Kantonsarzt und dessen Adjunkten auf die
-ordentliche Amtsdauer.
+Die Gesundheitsdirektion setzt die kantonale Gesundheitspolitik um. Sie
+leitet und überwacht das öffentliche Gesundheitswesen. Sie vollzieht internationale und interkantonale Vereinbarungen.
 2
-Der Kantonsarzt ist der unmittelbare fachtechnische Berater der Gesundheitsdirektion auf dem Gebiete des Gesundheitswesens.
+Sie ist für alle Massnahmen, Verfügungen und Entscheide auf dem Gebiet
+des Gesundheitswesens zuständig, die nicht ausdrücklich einer anderen Instanz übertragen sind.
 3
-Ihm kommen ferner folgende Aufgaben zu:
-a) Anordnung und Überwachung der gesetzlich vorgeschriebenen Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten und der
-Tuberkulose, nötigenfalls unter Beizug der Polizeiorgane und der gemeindlichen Gesundheitsbehörden unter Mitteilung an die Gesundheitsdirektion;
-b) Organisation und Überwachung des Impfwesens;
-c) Aufsicht über die Tätigkeit der Medizinalpersonen und des medizinischen
-Hilfspersonals;
-d) Aufsicht über die Tätigkeit der Schulärzte und Koordination ihrer Tätigkeit;
-e) jährliche Berichterstattung über die amtsärztliche Tätigkeit, Bearbeitung
-der medizinischen Statistik und Weiterleitung von Meldungen betreffend
-übertragbare Krankheiten an das Bundesamt für Gesundheit in Bern und
-an andere Amtsstellen des Bundes und der Kantone;
-f) Überprüfung der Anordnung von Zwangsmassnahmen.1)
-§6
-Kantonstierarzt
+Die Gesundheitsdirektion kann für die fachliche Beratung oder für bestimmte Sachaufgaben Kommissionen bestellen.
+§ 4
+Organe der Gesundheitsdirektion
 1
-Der Regierungsrat wählt auf die ordentliche Amtsdauer einen Kantonstierarzt und einen Adjunkten.
+Organe der Gesundheitsdirektion sind
+a) die Kantonsärztin oder der Kantonsarzt;
+b) die Kantonstierärztin oder der Kantonstierarzt;
+c) die Kantonschemikerin oder der Kantonschemiker;
+d) die Heilmittelinspektorin oder der Heilmittelinspektor.
 2
-Der Kantonstierarzt ist der fachtechnische Berater der Gesundheitsdirektion auf dem Gebiete des Veterinärwesens.
-1)
+Der Regierungsrat kann eine Kantonsapothekerin oder einen Kantonsapotheker sowie eine Kantonszahnärztin oder einen Kantonszahnarzt ernennen.
+Er umschreibt die Aufgaben.
 
-2
-
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2001.
-
-821.1
-Ihm kommen ferner folgende Aufgaben zu:
-a) Vollzug der Tierseuchengesetzgebung;
-b) Aufsicht über die Berufstätigkeit der Tierärzte;
-c) Leitung der Kontrolle im Bereich der Tierhaltung und der Schlachtung
-gemäss Bundesgesetzgebung;1)
-d) Aufsicht über die Viehinspektoren und Führung der Viehverkehrskontrolle;
-e) Leitung von Instruktions- und Wiederholungskursen für Viehinspektoren
-und Fleischkontrolleure;
-f) Aufsicht über den Viehhandel;
-g) Aufsicht über den Bieneninspektor;
-h) jährliche Berichterstattung über die kantonstierärztliche Tätigkeit.
-3
-
-§7
-Kantonschemiker
-Der Kantonschemiker leitet die Lebensmittelkontrolle und ist in seinem
-Bereich verantwortlich für die Untersuchung von Lebensmitteln und Gebrauchsgegenständen gemäss der Bundesgesetzgebung.2)
-§8
-Lebensmittelinspektor
-Der Lebensmittelinspektor führt die Inspektionen gemäss der Bundesgesetzgebung durch und entnimmt die zur Untersuchung erforderlichen Proben.
-§9
-Kantonsapotheker und Kantonszahnarzt
-Der Regierungsrat ist ermächtigt, einen Kantonsapotheker und einen Kantonszahnarzt zu wählen. Er umschreibt ihre Aufgaben.
-§ 103)
-
-Fassung gemäss Art. 40 Abs. 5 LMG; SR 817.0.
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 959); in Kraft am 1. Jan. 2009.
-3)
-Obsolet; die Funktion eines Desinfektors ist aufgehoben.
-1)
-2)
-
-3
-2. A. – 1. 1. 2009 – 6
-
-821.1
-II. Gemeindliche Gesundheitsbehörden
-§ 111)
-Gemeinderat
-Der Gemeinderat hat folgende Aufgaben wahrzunehmen:
-a) Überwachung der Orts- und Wohnhygiene;
-b) Umsetzung von Massnahmen gegen übertragbare Krankheiten im Einvernehmen mit dem Kantonsarzt und nötigenfalls mit dem Schularzt;
-c) Anordnung der Desinfektion von Räumlichkeiten;
-d) Umsetzung von Massnahmen gegen gesundheitsschädliche Immissionen.
-
-§ 12
-Schularzt
-Der Schularzt überwacht die Gesundheit der Schüler der öffentlichen und
-privaten Schulen, der Kindergartenzöglinge, des Lehrpersonals, des Pflegeund Dienstpersonals sowie den Schulbetrieb und die Schulräume in gesundheitlicher Hinsicht.
-§ 13
-Viehinspektoren
+2.2. Gemeindliche Organe
+§ 5
+Gesundheitsbehörde der Gemeinde
 1
-Die Viehinspektoren und deren Stellvertreter stellen die Verkehrsscheine
-aus und führen die Tierverkehrskontrolle gemäss der Bundesgesetzgebung.
+Der Gemeinderat ist die Gesundheitsbehörde der Gemeinde. Er kann seine
+Aufgaben und Befugnisse ganz oder teilweise an eine gemeindliche Gesundheitskommission übertragen.
 2
-Die Kosten für Instruktions- und Wiederholungskurse gehen zu Lasten
-des Kantons.
-§ 142)
+Die Gesundheitsbehörde der Gemeinde hat die Anordnungen der kantonalen Gesundheitsbehörden zu vollziehen.
+3
+Die Gesundheitsbehörde der Gemeinde hat insbesondere
+a) die Gesundheitsförderung und Prävention zu unterstützen;
+b) Massnahmen gegen gesundheitsschädliche Immissionen umzusetzen;
+c) die Orts- und Wohnhygiene zu überwachen;
+d) Massnahmen gegen übertragbare Krankheiten im Einvernehmen mit
+der Kantonsärztin bzw. dem Kantonsarzt und nötigenfalls mit der
+Schulärztin bzw. dem Schularzt umzusetzen;
+e) die Desinfektion von Räumlichkeiten anzuordnen.
 
-§ 152)
-
-1)
-2)
-
-4
-
-Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
-Obsolet durch LMG; SR 817.0
+2
 
 821.1
-III. Die medizinischen und pharmazeutischen Berufe
-und Hilfsberufe
-§ 16
-Medizinalpersonen
-Als Medizinalpersonen gelten:
-Gruppe A: Ärzte, Zahnärzte, Tierärzte und Apotheker.
-Gruppe B: Chiropraktoren, Drogisten, Hebammen und Leiter von Laboratorien.
-§ 17
+3. Berufe im Gesundheitswesen
+3.1. Gemeinsame Bestimmungen
+§ 6
 Bewilligungspflicht
 1
-Niemand darf den Beruf einer Medizinalperson ausüben, überhaupt sich
-mit der gewerbsmässigen Behandlung und Heilung von Krankheiten bei
-Menschen oder Tieren, mit der Herstellung von Arzneimitteln oder deren Abgabe im Gross- und Kleinhandel befassen, ohne im Besitze einer Bewilligung
-der Gesundheitsdirektion zu sein.
+Eine Berufsausübungsbewilligung (Bewilligung) der Gesundheitsdirektion
+benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig
+a) Krankheiten, Verletzungen oder sonstige Störungen der Gesundheit
+von Menschen und Tieren nach den Erkenntnissen der anerkannten
+Wissenschaften oder im Rahmen der wissenschaftlichen Forschung
+feststellt und behandelt;
+b) Gelenkmanipulationen mit Impulsen vornimmt oder kranke, verletzte
+oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen;
+c) systematisch geführte Ansätze der Psychotherapie verwendet oder
+psychologische Gesprächstherapien durchführt;
+d) Verrichtungen zur Veränderung der Empfängnis- und Zeugungsfähigkeit vornimmt oder die Geburtshilfe ausübt;
+e) mit einem eidgenössisch anerkannten Diplom der Komplementär- und
+Alternativmedizin tätig wird;
+f)
+Arzneimittel anwendet, abgibt oder herstellt; davon ausgenommen ist
+die Anwendung und Abgabe nicht verschreibungspflichtiger komplementärmedizinischer Arzneimittel.
 2
-Keiner Bewilligung der Gesundheitsdirektion bedürfen:
-a) die im Grenzgebiet benachbarter Kantone niedergelassenen und dort praxisberechtigten diplomierten Medizinalpersonen für die Berufstätigkeit,
-die sie von ihrem Wohnort aus im Kanton Zug ausüben;
-b) die in andern Kantonen praxisberechtigten eidgenössisch diplomierten
-Medizinalpersonen, die in besonderen Einzelfällen von der behandelnden
-Medizinalperson zugezogen werden.
-§ 181)
-Fachliche Anforderungen
-1
-Die Gesundheitsdirektion erteilt auf Antrag des Kantonsarztes bzw. des
-Kantonstierarztes die Bewilligung zur Berufsausübung:
-a) an Ärzte, Zahnärzte, Tierärzte und Apotheker gestützt auf die gemäss der
-Bundesgesetzgebung erforderlichen Diplome und Weiterbildungstitel;
-b) an Chiropraktoren, sofern der Nachweis der Vorbildung und eines bestandenen Examens für Chiropraktoren in der Schweiz im Sinne der Anforderungen der Bundesvorschriften über die Zulassung von Chiropraktoren
-zur Betätigung für die Krankenversicherung erbracht wird;
-c) an Drogisten auf Grund des entsprechenden eidgenössischen Diploms
-oder eines andern gleichwertigen schweizerischen Ausweises;
-d) an Hebammen auf Grund des Diploms einer anerkannten schweizerischen
-Hebammenschule;
+Unter die Bewilligungspflicht fallen namentlich
+a) die universitären Medizinalberufe gemäss § 21;
+b) Berufe, die im Krankenversicherungsrecht1) als Leistungserbringer genannt sind;
+c) andere Berufe mit erheblichem Gefährdungspotenzial, welche vom
+Regierungsrat durch Verordnung bezeichnet werden.
+3
+Der Regierungsrat regelt die fachlichen Voraussetzungen für die Erteilung
+der Berufsausübungsbewilligung sowie die Berufsausübung durch Verordnung.
+
 1)
 
-Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
+KVG, SR 832.10; KVV, SR 832.102
 
-5
-2. A. – 1. 1. 2009 – 6
+3
 
 821.1
-e) an Leiter von Laboratorien zur Durchführung von Analysen im Sinne der
-Anforderungen der Bundesvorschriften über die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung.
-2
-Neben den erwähnten Ausweisen haben alle Medizinalpersonen eine
-amtliche Bescheinigung der zuständigen Gesundheitsbehörde am letzten Arbeitsort über den beruflichen Leumund und einen Strafregisterauszug sowie
-ein Handlungsfähigkeitszeugnis der zuständigen Behörde am letzten Wohnsitz einzureichen. Die Gesundheitsdirektion kann weitere Unterlagen verlangen.
-§ 191)
-Ausnahmebewilligung
-Die Gesundheitsdirektion ist ermächtigt, nach Anhören des Gesundheitsrates, des Gemeinderates und der betreffenden Berufsverbände ausnahmsweise einem Zahnarzt, Tierarzt, Apotheker oder Drogisten mit einem als
-gleichwertig anerkannten Fähigkeitsausweis die Berufsausübungsbewilligung zu erteilen, sofern hierfür ein Bedürfnis besteht. Die Bewilligung kann
-an Bedingungen geknüpft werden.
-§ 20
-Veröffentlichung
-Die Bewilligung zur Berufsausübung ist im Amtsblatt zu veröffentlichen.
-§ 21
-Apotheker
+§ 7
+Ausnahmen
 1
-Ein Apotheker darf nur eine Apotheke führen.
+Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen, die über eine Berufsausübungsbewilligung eines anderen
+Kantons oder eines EU-/EFTA-Staates verfügen, dürfen ihren Medizinalbzw. Gesundheitsberuf während längstens 90 Tagen pro Kalenderjahr im
+Kanton Zug ausüben. Einschränkungen und Auflagen ihrer Bewilligung
+gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig bei
+der Gesundheitsdirektion melden.
 2
-Der Apotheker darf gleichzeitig eine Drogerie führen, sofern die Drogerie räumlich mit der Apotheke verbunden ist.
-§ 22
-Anforderungen an Apotheken und Drogerien
+Keiner Berufsausübungsbewilligung bedürfen fachlich ausgebildete Personen, die unselbstständig tätig sind und unter der Verantwortung und direkten Aufsicht einer Fachperson mit der entsprechenden Bewilligung stehen.
+Vorbehalten bleiben die besonderen Ausführungsbestimmungen über die
+Assistenzen.
+§ 8
+Bewilligungsfreie Tätigkeiten
 1
-Die Apotheken und Drogerien müssen zweckmässige Räume und Einrichtungen aufweisen.
+Tätigkeiten, die nicht unter die Bewilligungspflicht gemäss § 6 fallen, unterstehen der Aufsicht der Gesundheitsdirektion, sofern sie
+a) gewerbsmässig ausgeübt werden und
+b) der Beseitigung von gesundheitlichen Störungen oder der Verbesserung des Gesundheitszustandes von Menschen oder Tieren dienen.
 2
-In Apotheken hat sich der Verkauf zur Hauptsache auf Apotheker- und
-Drogeriewaren zu beschränken.
+Personen, die bewilligungsfreie Tätigkeiten im Sinne von Absatz 1 ausüben, sind gegenüber der Gesundheitsdirektion und den kantonalen Organen auskunfts- und meldepflichtig. Der Regierungsrat regelt die Rechte und
+Pflichten bei der Ausübung der Tätigkeit durch Verordnung.
+§ 9
+Erteilung der Bewilligung
+1
+Die Gesundheitsdirektion erteilt die Bewilligung für eine selbstständige
+Tätigkeit, sofern die Gesuchstellerin oder der Gesuchsteller
+a) die von der Gesetzgebung verlangten fachlichen Anforderungen erfüllt;
+b) handlungsfähig und beruflich vertrauenswürdig ist;
+c) physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet.
+2
+Sind in einem Gesundheitsberuf zu wenig Personen tätig, um die Versorgung der Bevölkerung sicherzustellen, kann die Gesundheitsdirektion auch
+gleichartige andere als die von der Gesetzgebung verlangten Diplome anerkennen.
 3
-In Drogerien hat sich der Verkauf zur Hauptsache auf Drogeriewaren zu
-beschränken.
+Die Bewilligung kann an Bedingungen und Auflagen geknüpft und befristet erteilt werden.
 4
-Die näheren Bestimmungen werden vom Regierungsrat auf dem Verordnungswege erlassen.
-1)
+
+821.1
+§ 10
+Entzug der Bewilligung
+1
+Die Gesundheitsdirektion entzieht die Bewilligung, wenn
+a) die Voraussetzungen für deren Erteilung weggefallen sind;
+b) nachträglich Tatsachen bekannt werden, aufgrund deren die Bewilligung hätte verweigert werden müssen;
+c) die Inhaberin oder der Inhaber wiederholt oder schwerwiegend Berufspflichten verletzt oder die berufliche Stellung missbraucht hat;
+d) die Inhaberin oder der Inhaber wiederholt oder schwerwiegend Patientinnen und Patienten oder deren Kostenträger finanziell übervorteilt
+oder dazu Beihilfe geleistet hat;
+e) die Inhaberin oder der Inhaber wiederholt oder schwerwiegend gegen
+dieses Gesetz oder darauf gestützte Erlasse verstossen hat.
+2
+Der Entzug kann für die ganze oder für einen Teil der Berufstätigkeit und
+auf bestimmte oder unbestimmte Zeit verfügt werden.
+3
+Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen
+der Gesundheitsdirektion Wahrnehmungen mit, die für einen Bewilligungsentzug erheblich sein können.
+§ 11
+Beendigung und Erlöschen der Bewilligung, Unterbrechung
+1
+Die Bewilligung endet mit dem rechtskräftig verfügten Entzug.
+2
+Sie erlischt ohne Weiteres mit dem Erreichen der Altersgrenze von 70 Jahren. Die Bewilligung wird auf Gesuch um jeweils höchstens zwei Jahre verlängert, sofern die Voraussetzungen für die Erteilung gegeben sind.
+3
+Bewilligungsinhaberinnen und -inhaber haben der Gesundheitsdirektion
+das vorübergehende Einstellen sowie die Wiederaufnahme der Tätigkeit
+mitzuteilen.
+§ 12
+Verbot zur Ausübung der Tätigkeit
+1
+Entsteht bei bewilligungsfreien Tätigkeiten gemäss § 8 eine Gesundheitsgefährdung, kann die Gesundheitsdirektion der Verursacherin oder dem
+Verursacher verbieten, diese Heiltätigkeit auszuüben oder weiterhin im Bereich des Gesundheitswesens tätig zu sein. Verbote können auch gegenüber
+Personen ausgesprochen werden, die gemäss § 7 von der Bewilligungspflicht ausgenommen sind.
+2
+Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen
+der Gesundheitsdirektion Wahrnehmungen mit, die für ein Verbot erheblich
+sein können.
+
+5
+
+821.1
+§ 13
+Veröffentlichung
+1
+Die Gesundheitsdirektion veröffentlicht die Bewilligungen, deren Entzug
+oder anderweitiges Erlöschen sowie die Verbote, sobald die entsprechenden
+Entscheide rechtskräftig sind.
+
+3.2. Rechte und Pflichten bei der Berufsausübung
+§ 14
+Aufsicht
+1
+Die Gesundheitsdirektion wacht über die Einhaltung der Bewilligungsund Berufspflichten. Sie führt Kontrollen durch und trifft die notwendigen
+Massnahmen. Dazu ist ihr und den kantonalen Organen jederzeit der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren und Auskunft zu erteilen.
+§ 15
+Persönliche Berufsausübung
+1
+Die Inhaberin oder der Inhaber der Bewilligung hat die bewilligte Tätigkeit persönlich auszuüben. Vorbehalten bleiben die besonderen Ausführungsbestimmungen über die Assistenz.
+2
+Die Gesundheitsdirektion kann bei Krankheit, während den Ferien oder
+bei anderweitiger vorübergehender Verhinderung eine Vertretung mit
+gleichwertiger Ausbildung zulassen.
+§ 16
+Sorgfalts- und Beistandspflicht
+1
+Die Inhaberin oder der Inhaber der Bewilligung hat bei der Ausübung des
+Berufes alle Sorgfalt anzuwenden und nach den anerkannten Grundsätzen
+des Berufes, der Ethik und der Wirtschaftlichkeit zu arbeiten.
+2
+Die Inhaberin oder der Inhaber einer Bewilligung hat in Notfällen Beistand zu leisten.
+§ 17
+Anzeigepflicht und Melderecht
+1
+Die Inhaberin oder der Inhaber einer Bewilligung hat ungeachtet der
+Schweigepflicht unverzüglich den Strafverfolgungsbehörden oder der Kantonsärztin bzw. dem Kantonsarzt zu melden
+a) aussergewöhnliche Todesfälle, insbesondere bei Unfall, Delikt,
+Selbsttötung, Fehldiagnose oder Fehlbehandlung;
 
 6
 
-Fassung gemäss Änderung vom 25. April 2002 (GS 27, 409); in Kraft am 1. Juni 2002.
-
 821.1
-§ 23
-Selbstdispensation der Ärzte, Tierärzte und Spitäler
-1
-Ärzte, Tierärzte und Spitäler bedürfen zur Abgabe von Arzneimitteln
-einer Bewilligung der Gesundheitsdirektion.
-2
-Die Bewilligung ist zu erteilen, wenn die einwandfreie Wartung und Verwaltung der Hausapotheke gewährleistet ist.
-3
-Ärzte und Tierärzte dürfen Medikamente jedoch nur deklariert abgeben.
-4
-Die Chiropraktoren sind nicht befugt, Arzneimittel zu verordnen oder zu
-verabreichen.
-§ 24
-Entzug der Bewilligung
-1
-Die Gesundheitsdirektion kann nach Anhören des Betroffenen und des
-Gesundheitsrates einer Medizinalperson die Bewilligung zur Berufsausübung
-für die ganze oder einen Teil der Berufstätigkeit auf bestimmte oder unbestimmte Zeit entziehen:
-a) wenn die Medizinalperson die Handlungsfähigkeit verloren hat;1)
-b) wenn sie zur Ausübung des Berufes wegen geistiger oder körperlicher Gebrechen nicht mehr fähig ist;
-c) wenn sie sich grober beruflicher Pflichtverletzungen oder schwerwiegender strafbarer Handlungen schuldig gemacht hat;
-d) wenn sie in schwerwiegender Weise das Gesundheitsgesetz übertreten hat.
-2
-Die strafrechtliche Verfolgung bleibt vorbehalten.
-§ 25
-Sorgfalts- und Beistandspflicht
-1
-Die Medizinalpersonen haben bei der Ausübung ihres Berufes alle Sorgfalt anzuwenden.
-2
-Ärzte, Zahnärzte, Tierärzte, Apotheker und Hebammen sind verpflichtet,
-in dringenden Fällen Beistand zu leisten.
-3
-Die Gesundheitsdirektion kann nach Anhören der Betroffenen und der
-interessierten Berufsverbände eine zweckmässige Organisation des Nacht-,
-Sonntags- und Notfalldienstes anordnen, wo hiefür ein Bedürfnis vorhanden ist.
-§ 26
-Anzeigepflicht
-1
-Die Medizinalpersonen und medizinischen Hilfspersonen haben aussergewöhnliche Todesfälle unverzüglich dem Kantonsarzt oder der Polizei zu
-melden.
-1)
+b)
 
-Fassung gemäss Änderung vom 30. April 1981 (GS 22, 67).
+c)
 
+Wahrnehmungen, die auf ein Verbrechen oder Vergehen gegen die öffentliche Gesundheit, insbesondere eine vorsätzliche Verbreitung gefährlicher übertragbarer Krankheiten bei Mensch oder Tier, schliessen
+lassen.
+Wahrnehmungen, die auf ein Verbrechen oder Vergehen gegen Leib
+und Leben von Kindern und Jugendlichen unter 18 Jahren oder gegen
+deren sexuelle Integrität schliessen lassen. Bei Personen über 18 Jahren besteht ein Melderecht.
+
+§ 18
+Berufshaftpflichtversicherung und Infrastruktur
+1
+Auf den Zeitpunkt der Tätigkeitsaufnahme ist eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfanges der Risiken, die mit der
+Tätigkeit verbunden sind, abzuschliessen oder eine andere gleichwertige Sicherheit zu erbringen.
+2
+Ausrüstung, Einrichtung und Räumlichkeiten müssen den Anforderungen
+an eine sorgfältige Berufsausübung entsprechen.
+§ 19
+Ausserordentliche Ereignisse
+1
+Bei Katastrophen, Epidemien oder anderen ausserordentlichen Ereignissen
+kann die Gesundheitsdirektion Personen, die über eine Berufsausübungsbewilligung verfügen oder die eine bewilligungspflichtige Tätigkeit berufsmässig verrichten, zu Einsatzleistungen zur Sicherstellung der medizinischen Versorgung verpflichten.
+§ 20
+Tarife
+1
+Die Vergütung der Leistungen von Angehörigen der Berufe im Gesundheitswesen bleibt der ausdrücklichen oder stillschweigenden Vereinbarung
+überlassen.
+2
+Der Regierungsrat kann nach Anhören der betreffenden Berufsorganisation Tarife festsetzen, die bei Fehlen einer Vereinbarung gelten.
+3
+Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts.
+
+3.3. Universitäre Medizinalberufe
+§ 21
+Begriff
+1
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen
+und Chiropraktoren, Apothekerinnen und Apotheker sowie Tierärztinnen
+und Tierärzte üben universitäre Medizinalberufe aus.
 7
-2. A. – 1. 1. 2009 – 6
 
 821.1
 2
-Sie sind ohne Rücksicht auf das Berufsgeheimnis befugt, Wahrnehmungen, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die Sittlichkeit schliessen lassen, dem Kantonsarzt
-oder der Polizei zu melden.
 
-§ 271)
-Medizinische Hilfspersonen
+Vorbehalten bleibt die Bezeichnung weiterer universitärer Medizinalberufe durch den Bund.
+§ 22
+Privatapotheke
 1
-Medizinische Hilfspersonen sind:
-a) Physiotherapeuten, Masseure und Heilgymnasten;
-b) Augenoptiker;
-c) Zahntechniker;
-d) Krankenschwestern und Krankenpfleger;
-e) Ergotherapeuten;
-f) Kosmetiker;
-g) Fusspfleger;
-h) Akupunkteure.
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
+Tierärzte können mit Bewilligung der Gesundheitsdirektion eine Privatapotheke führen.
 2
-Sie bedürfen zur Ausübung der gewerbsmässigen Tätigkeit einer Bewilligung der Gesundheitsdirektion, sofern sie fachlich selbstständig arbeiten.
+Die Gesundheitsdirektion erteilt die Bewilligung, wenn die fachgerechte
+Lagerung, Überwachung und Abgabe der Arzneimittel gewährleistet ist.
 3
-Der Regierungsrat kann weitere medizinische Hilfspersonen bezeichnen
-und diese der Bewilligungspflicht unterstellen.
+Die Inhaberin oder der Inhaber einer Privatapotheke darf Arzneimittel lediglich für den eigenen Praxisbedarf abgeben. Der Handverkauf oder die
+Belieferung von Wiederverkäuferinnen und -verkäufern ist verboten.
 4
-Die medizinischen Hilfspersonen unterstehen der gleichen Schweigeund Sorgfaltspflicht wie die Medizinalpersonen.
+Nicht unter die Bewilligungspflicht fallen die unmittelbare Anwendung
+von Arzneimitteln an Patientinnen und Patienten sowie die Abgabe in Notfällen und bei Hausbesuchen.
 5
-Der Entzug der Bewilligung zur Berufsausübung richtet sich nach § 24.
-§ 27bis 2)
-Wissenschaftlich nicht anerkannte Behandlungen
+Die Patientinnen und Patienten sowie die Tierhalterinnen und Tierhalter
+können verlangen, dass sie die Arzneimittel in einer öffentlichen Apotheke
+oder in einem anderen Arzneimittelgeschäft beziehen können. Sie sind darüber in geeigneter Weise zu informieren und dürfen dadurch keinerlei
+Nachteile erleiden.
+§ 23
+Notfalldienste
 1
-Personen, die wissenschaftlich nicht anerkannte Behandlungen an Menschen oder Tieren gewerbsmässig ausüben, unterstehen der Aufsicht der Gesundheitsdirektion.
+Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und
+Tierärzte sowie Apothekerinnen und Apotheker, welche im Besitz einer Bewilligung sind, sind verpflichtet, sich persönlich an einem Notfalldienst zu
+beteiligen.
 2
-Die Gesundheitsdirektion kann Personen die Ausübung ihrer Tätigkeit
-verbieten, wenn sie dadurch Leib und Leben von Menschen oder Tieren gefährden.
-§ 281)
-Zulassung, Berufsausübung
-Der Regierungsrat regelt:
-a) Die Rechte und Pflichten der Medizinalpersonen bei ihrer Berufsausübung;
-1)
-2)
+Die Berufsverbände sorgen für qualitativ hochstehende Notfalldienste. Die
+Mitwirkung ist auch für Nichtmitglieder verbindlich. Ist der Notfalldienst
+ungenügend, kann die Gesundheitsdirektion die erforderlichen Massnahmen
+verfügen.
+3
+Die Berufsverbände sind ermächtigt, bei notfalldienstpflichtigen Ärztinnen
+und Ärzten, Zahnärztinnen und Zahnärzten, Tierärztinnen und Tierärzten
+sowie Apothekerinnen und Apothekern, welche aus wichtigen Gründen ausnahmsweise keinen Notfalldienst leisten, eine jährliche Ersatzabgabe von
+2 000 bis 10 000 Franken zu erheben.
+4
+Der Kanton legt die finanzielle Beteiligung an den Ausrüstungs- und Weiterbildungskosten der ärztlichen Notfalldienste fest.
 
 8
 
-Fassung gemäss Änderung vom 30. April 1981 (GS 22, 67).
-Eingefügt durch Änderung vom 30. April 1981 (GS 22, 67).
-
 821.1
-b) die Zulassung von medizinischen Hilfspersonen und ihre Rechte und
-Pflichten bei der Berufsausübung;
-c) die Zulassung von Assistenten und Stellvertretern von Medizinalpersonen
-sowie von medizinischen Hilfspersonen;
-d) die Zulassung von Personen, die wissenschaftlich nicht anerkannte Behandlungen ausüben sowie deren Rechte und Pflichten bei der Ausübung
-ihrer Tätigkeit.
-
-IV. Gesundheitsförderung, Prävention und andere Aufgaben
-§ 291)
-Gesundheitsförderung und Prävention
+§ 24
+Ausführungsrecht
 1
-Der Kanton setzt sich für gute Bedingungen ein, die der Förderung der
-Gesundheit dienen. Er geht dabei vom Bild des eigenverantwortlichen Menschen in der Gesellschaft aus.
+Der Regierungsrat bestimmt durch Verordnung die besonderen Rechte und
+Pflichten der Personen, die einen universitären Medizinalberuf fachlich
+selbstständig und gewerbsmässig ausüben, namentlich den Tätigkeitsbereich, das Verfahren und die Zulassung von Assistenzen und Stellvertretungen sowie die Auskündung.
+
+3.4. Andere Berufe im Gesundheitswesen
+§ 25
+Ausführungsrecht
+1
+Der Regierungsrat bestimmt die andern Berufe des Gesundheitswesens,
+die der Bewilligungspflicht nach § 6 dieses Gesetzes unterstehen. Er regelt
+das Nähere durch Verordnung, namentlich die fachlichen Anforderungen
+für die Bewilligung, die besonderen Rechte und Pflichten bei der Berufsausübung, das Verfahren und die Zulassung von Assistenzen und Stellvertretungen sowie die Aufzeichnungspflicht und die Auskündungen.
+
+4. Spitäler, Pflegeheime und andere Betriebe im
+Gesundheitswesen
+§ 26
+Betriebsbewilligung – Grundsatz
+1
+Eine Betriebsbewilligung der Gesundheitsdirektion wird benötigt, wenn
+a) Verrichtungen, die nach § 6 bewilligungspflichtig sind, nicht im Namen und auf Rechnung der Inhaberin oder des Inhabers einer Berufsausübungsbewilligung erbracht werden oder
+b) das medizinische oder pflegerische Leistungsangebot den Betrieb von
+stationären Betten erfordert.
 2
-Der Kanton unterstützt und koordiniert Massnahmen und Projekte zur
-Gesundheitsförderung und Prävention. Er kann eigene Massnahmen treffen
-oder Beiträge an die Kosten der Massnahmen Dritter leisten. Er kann mit
-öffentlichen oder privaten Organisationen zusammenarbeiten.
-3
-Massnahmen und Projekte zur Gesundheitsförderung und Prävention
-betreffen insbesondere die Unterstützung und Beratung der unmittelbar betroffenen Personen und Personengruppen, die Früherkennung, Verhütung und
-frühzeitige Behandlung von Gesundheitsproblemen sowie die Information
-der Bevölkerung im Hinblick auf die Gesundheit und die beeinflussenden
-Faktoren, mit dem Ziel, das Verantwortungsbewusstsein der Einzelpersonen
-und der Allgemeinheit zu fördern.
-§ 29bis 1)
-Abteilung für Suchtfragen und Prävention
-1
-Der Kanton führt eine Abteilung für Suchtfragen und Prävention, die der
-Gesundheitsdirektion unterstellt ist.
-2
-Die Gesundheitsdirektion legt die Aufgaben der Abteilung fest.
-§ 29ter 2)
-Ambulante psychiatrische Dienste
-1
-Der Kanton führt je einen ambulanten psychiatrischen Dienst für Erwachsene sowie für Kinder und Jugendliche.
-1)
-2)
-
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2001.
-Fassung gemäss Änderung vom 26. Juni 2003 (GS 27, 809); in Kraft am 6. Sept. 2003.
-
+Es sind nur folgende Betriebsformen zugelassen:
+a) Spitäler und Kliniken;
+b) Pflegeheime und weitere Einrichtungen mit stationärer Langzeitpflege;
+c) Institutionen der spitalexternen Gesundheits- und Krankenpflege (Spitex);
+d) Einrichtungen, die der ambulanten Krankenpflege durch Ärztinnen
+und Ärzte dienen (HMO und dergleichen);
+e) Krankentransport- und Rettungsunternehmen;
+f)
+Organisationen und Einrichtungen, die nach dem Bundesgesetz über
+die Krankenversicherung eine kantonale Zulassung benötigen;
 9
-2. A. – 1. 1. 2009 – 6
 
 821.1
-2
-Die Gesundheitsdirektion erteilt den ambulanten psychiatrischen Diensten Leistungsaufträge. Sie regelt die Organisation sowie den Betrieb der ambulanten psychiatrischen Dienste und legt jährlich ein Globalbudget fest.
+g)
 
-§ 30
-Mütter- und Väterberatung1)
-Der Kanton unterstützt die Mütter- und Väterberatung1) und die Familienhilfe.
-§ 31
-Zusammenarbeit mit der Direktion für Bildung und Kultur 1)
-Die Gesundheitsdirektion und die Direktion für Bildung und Kultur1) arbeiten bei der Durchführung des Schularzt-, Schulzahnarzt- und Schulzahnpflegedienstes zusammen.
-§ 322)
-Ausbildung für Berufe im Gesundheitswesen
-1
-Der Kanton führt eine Berufsschule für Gesundheits- und Krankenpflege.
-2
-Die zuständige Direktion3) regelt die Organisation sowie den Betrieb der
-Schule und legt jährlich ein Globalbudget fest.
+Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (HMG)1) eine kantonale Bewilligung benötigen;
+h) Geburtshäuser.
 3
-Die zuständige Direktion3) kann an Ausbildungsstätten für Berufe des
-Gesundheitswesens Betriebsbeiträge nach Massgabe der Lernenden mit
-Wohnsitz im Kanton Zug leisten.
-§ 334)
-Hebammenwesen
+Der Regierungsrat kann weitere Betriebsformen zulassen. Er kann für sie
+Bestimmungen über die Zahl von Mitarbeiterinnen und Mitarbeitern erlassen.
+§ 27
+Betriebsbewilligung – Voraussetzungen
 1
-Eine Hebamme hat Anspruch auf das Wartegeld
-a) wenn die Gebärende/Wöchnerin Wohnsitz im Kanton Zug hat;
-b) wenn die Gebärende zuhause während der Geburt betreut wird;
-c) wenn sie die Wöchnerin im Wochenbett pflegt.
+Die Bewilligung wird erteilt, wenn der Betrieb
+a) den angebotenen Leistungen entsprechend eingerichtet ist;
+b) über das für eine fachgerechte Versorgung der Patientinnen und Patienten notwendige Personal verfügt;
+c) eine geeignete Qualitätssicherung eingeführt bzw. umgesetzt hat;
+d) das fachliche Leitungspersonal bezeichnet hat, das für die Einhaltung
+der gesundheitspolizeilichen Vorschriften verantwortlich ist; diese
+Personen müssen über Bewilligungen gemäss § 6 ff. verfügen;
+e) auf den Zeitpunkt der Betriebsaufnahme eine der Art und dem Risiko
+angemessene Betriebshaftpflichtversicherung abgeschlossen hat.
 2
-Der Regierungsrat legt die Höhe des Wartegeldes fest.
+Das fachlich selbstständig tätige Personal benötigt eine Bewilligung nach
+den §§ 6 ff.
 3
-Die Gemeinde, in welcher die Schwangere oder Wöchnerin zur Zeit der
-Geburt Wohnsitz hatte, richtet das Wartegeld aus.
-§ 344)
-Rettungsdienste
+Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug
+und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
+4
+Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die
+besonderen Dienstleistungs- und Infrastrukturvoraussetzungen, die Voraussetzungen zur Beschäftigung von Assistenzen und die Auskündung.
+§ 28
+Beistands- und Aufnahmepflicht
 1
-Der Kanton stellt den Rettungsdienst sicher.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2001.
-3)
-Fassung gemäss Änderung vom 25. März 2004 (GS 28, 93); in Kraft am 5. Juni 2004. Zuständig ist die VD.
-4)
-Fassung gemäss § 13 Spitalgesetz vom 29. Okt. 1998 (GS 26, 283); in Kraft am 1. Jan. 1999.
+Die Betriebe des Gesundheitswesens leisten in dringenden Fällen Beistand.
+2
+Bei Katastrophen, Epidemien oder anderen ausserordentlichen Ereignissen
+kann die Gesundheitsdirektion die Betriebe des Gesundheitswesens zu Einsatzleistungen zur Sicherstellung der medizinischen Versorgung verpflichten.
+
 1)
-2)
 
 10
 
+SR 812.21
+
 821.1
-2
-Der Betrieb eines privaten Rettungsdienstes bedarf einer Betriebsbewilligung der Gesundheitsdirektion.
 3
-Diese erteilt die Bewilligung, wenn die Trägerschaft
-a) über die zum Betrieb notwendigen Anlagen und Einrichtungen verfügt,
-b) die kompetente und zeitgerechte Erstversorgung nach anerkannten Richtlinien gewährleistet und
-c) den Anforderungen der Versorgungssicherheit genügt.
 
-§ 34bis 1)
-Bäder und Badewasser
+Spitäler und Kliniken nehmen im Rahmen ihres Leistungsauftrages gemäss kantonaler Spitalliste Personen auf, die einer stationären Behandlung
+oder Betreuung bedürfen. Über die Pflichtleistungen der eidgenössischen
+Kranken- und Unfallversicherungsgesetzgebung hinaus besteht kein Anspruch auf medizinische Leistungen.
+4
+Bei Nichtpflichtleistungen gilt die Beistandspflicht der Institutionen solange und im Umfang, wie es nach den Umständen zumutbar ist.
+5
+Die Gesundheitsdirektion kann die Betriebe verpflichten, zur Sicherstellung der Versorgung einen Notfalldienst zu organisieren.
+§ 29
+Ausbildungswesen
 1
-Neu- und Umbauten sowie der Betrieb von öffentlichen See- und Flussbädern und von öffentlichen Bädern mit künstlichen Schwimmbecken bedürfen einer Bewilligung der Gesundheitsdirektion.
+Der Regierungsrat kann Aus- und Weiterbildungsbetriebe nach Massgabe
+der Benützung durch Personen mit Wohnsitz im Kanton Zug durch
+Betriebsbeiträge unterstützen. Dies betrifft Berufe, die zur Tätigkeit zulasten der sozialen Krankenversicherung zugelassen sind.
 2
-Der Regierungsrat regelt die Anforderungen an die Qualität des Badewassers sowie an die Bäder in baulicher und betrieblicher Hinsicht.
+Die Gesundheitsdirektion kann bewilligungspflichtige Betriebe gegen angemessene Entschädigung verpflichten, eine bestimmte Zahl von Aus- und
+Weiterbildungsstellen zur Verfügung zu stellen.
+§ 30
+Aufsicht
+1
+Die Gesundheitsdirektion wacht über die Einhaltung der Dienstleistungsund Infrastrukturvoraussetzungen der bewilligungspflichtigen Betriebe. Sie
+führt Kontrollen durch und trifft die notwendigen Massnahmen. Dazu ist ihr
+und den kantonalen Organen jederzeit der Zugang zu den Räumlichkeiten,
+Einrichtungen und Aufzeichnungen zu gewähren und Auskunft zu erteilen.
 
-V. Kranken- und Pflegeanstalten
-§ 352)
-Bewilligungspflicht und Aufsicht
+5. Patientenrechte und Pflichten
+5.1. Allgemeine Bestimmungen
+§ 31
+Grundsätze
 1
-Der Betrieb eines Spitals, Sanatoriums, Präventoriums oder Pflegeheimes bedarf der Bewilligung der Gesundheitsdirektion.
+Medizinische oder pflegerische Massnahmen an Patientinnen und Patienten haben sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit und der Wirtschaftlichkeit zu richten.
 2
-Diese Anstalten unterstehen der gesundheitspolizeilichen Aufsicht des
-Gesundheitsrates.3)
+Die Patientinnen und Patienten haben Anspruch auf Achtung ihrer persönlichen Freiheit und ihrer Würde. Sie haben das Recht auf Information und
+Selbstbestimmung.
+11
 
-VI.a Medizinische und pflegerische Massnahmen3)
-§ 363)
-Grundsatz der Selbstbestimmung
+821.1
+3
+
+Vorbehalten bleiben Zwangsmassnahmen, die dieses Gesetz oder andere
+Gesetze ausdrücklich vorsehen.
+4
+Unheilbar kranke und sterbende Menschen haben Anspruch auf eine ganzheitliche Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach
+den Grundsätzen der palliativen Medizin, Pflege und Begleitung.
+§ 32
+Selbstbestimmung
 1
-Medizinische oder pflegerische Massnahmen dürfen nur mit ausdrücklicher oder stillschweigender Zustimmung des aufgeklärten, urteilsfähigen
-Patienten durchgeführt werden.
+Medizinische oder pflegerische Massnahmen dürfen nur mit Zustimmung
+der aufgeklärten, urteilsfähigen Patientin oder des aufgeklärten, urteilsfähigen Patienten durchgeführt werden. Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt die stillschweigende Zustimmung.
 2
-Bei einem urteilsunfähigen Patienten bedarf es der Zustimmung der gesetzlichen Vertretung.
-Eingefügt durch Änderung vom 30. April 1981 (GS 22, 67).
-Fassung gemäss § 42 Ziff. 2 SHG vom 16. Dez. 1982 (GS 22, 374).
-3)
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229 und GS 27, 225); in Kraft am 17. Nov. 2001.
+Eine urteilsfähige Person kann im Voraus ihren Willen in einer schriftlichen Patientenverfügung kundtun. Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit in ihrem Namen entscheiden
+soll.
+3
+Der Patientenverfügung wird entsprochen, sofern sie weder gegen gesetzliche Vorschriften verstösst noch begründete Zweifel bestehen, dass sie den
+mutmasslichen Willen der Patientin oder des Patienten wiedergibt.
+§ 33
+Behandlung urteilsunfähiger Personen
+1
+Hat eine urteilsunfähige Person sich nicht im Voraus in einer Patientenverfügung zur Behandlung oder zur Vertretung bei medizinischen Massnahmen
+geäussert, bedarf es der Zustimmung der gesetzlichen Vertretung.
+2
+Verweigert die berechtigte Vertreterin oder der berechtigte Vertreter die
+Zustimmung, kann sich die behandelnde Person ungeachtet der Schweigepflicht an die Vormundschaftsbehörde wenden.
+3
+Im Notfall oder bis zur Bezeichnung einer gesetzlichen Vertreterin oder eines gesetzlichen Vertreters sind die dringlichen und notwendigen medizinischen Massnahmen nach dem mutmasslichen Willen und den Interessen der
+urteilsunfähigen Person zu ergreifen.
+§ 34
+Mitwirkungspflicht
+1
+Den Patientinnen und Patienten obliegt die zumutbare Mitwirkung im
+Rahmen der erforderlichen Behandlung.
+2
+Sie haben Auskünfte über ihren Gesundheitszustand, ihre Person und ihr
+Umfeld zu erteilen, soweit dies für die Behandlung und Administration erforderlich ist.
+
+12
+
+821.1
+§ 35
+Aufklärungspflicht
+1
+Die behandelnden Personen haben die Patientinnen und Patienten unaufgefordert mit der gebotenen Sorgfalt, in verständlicher und geeigneter Form
+aufzuklären über
+a) die Untersuchungen und die Diagnosen;
+b) die vorgeschlagene sowie andere mögliche Behandlungen;
+c) die Risiken und die Nebenwirkungen;
+d) die voraussichtliche Entwicklung des Gesundheitszustandes mit oder
+ohne vorgeschlagene Behandlung;
+e) die Kostenfolgen.
+2
+Die Aufklärung kann eingeschränkt werden, wenn Gründe zur Annahme
+bestehen, dass sie der Patientin oder dem Patienten Schaden zufügen würde.
+Sie erfolgt trotzdem, wenn sie ausdrücklich gewünscht wird.
+3
+Ist sofortiges Handeln geboten, kann die Aufklärung anschliessend erfolgen.
+§ 36
+Aufzeichnung
+1
+Über jede Patientin und jeden Patienten ist durch die Bewilligungsinhaberin oder den Bewilligungsinhaber eine Dokumentation anzulegen, die laufend nachgeführt wird. Diese gibt Auskunft über die Aufklärung, die Untersuchung, die Diagnose, die Behandlung, die Pflege und allfällige Zwangsmassnahmen. Die Urheberschaft der Einträge muss unmittelbar ersichtlich
+sein.
+2
+Die Dokumentation kann in schriftlicher oder elektronischer Form geführt
+werden. Elektronische Aufzeichnungen müssen ordentlich datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar gespeichert sein.
+3
+Es sind die erforderlichen sicherheitstechnischen Massahmen zu treffen,
+damit nur Berechtigte Zugang zu den Aufzeichnungen haben.
+4
+Die Dokumentation ist während mindestens zehn Jahren nach Abschluss
+der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht1). Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz 2) kommt zur
+Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
+
 1)
 2)
 
-11
-2. A. – 1. 1. 2009 – 6
+Art. 40 Abs. 1 HMG (SR 812.21); Art. 35 Transplantationsgesetz (SR 810.21)
+BGS 152.4
+
+13
 
 821.1
-3
-Bei einem Patienten, der sich im Zustand der Urteilsunfähigkeit befindet
-und keine gesetzliche Vertretung hat oder von dessen gesetzlicher Vertretung
-die Zustimmung nicht rechtzeitig eingeholt werden kann, wird die Zustimmung zu den nach anerkannten Berufsregeln indizierten dringlichen und notwendigen medizinischen Massnahmen vermutet, sofern nicht eine gegenteilige Anordnung des Patienten vorliegt.
+5
 
-VI.b Zwangsmassnahmen1)
-§ 371)
-Anordnung von Zwangsmassnahmen (neu)
+Die Patientinnen und Patienten können die Dokumentation kostenlos einsehen oder eine Kopie verlangen. Nach Ablauf der Mindestaufbewahrungsfrist von zehn Jahren haben sie Anspruch auf kostenlose Herausgabe der
+Dokumentation und weiterer Unterlagen im Original (ohne Rückbehaltung
+von Kopien). Das Einsichts- und Herausgaberecht kann aus überwiegenden
+schützenswerten Interessen Dritter eingeschränkt werden.
+6
+Die Bewilligungsinhabenden sorgen dafür, dass die Dokumentationen
+auch im Falle einer Betriebsaufgabe für die Patientinnen und Patienten unter
+Wahrung des Berufsgeheimnisses zugänglich bleiben. Dies gilt sinngemäss
+auch beim Tode der Bewilligungsinhabenden.
+7
+Sofern die Zugänglichkeit nicht gewährleistet ist, ist sie durch die Kantonsärztin bzw. den Kantonsarzt sicherzustellen.
+8
+Der Regierungsrat bezeichnet die Berufe und Betriebe des Gesundheitswesens, die ganz oder teilweise von der Pflicht zur Führung einer Dokumentation ausgenommen sind.
+§ 37
+Berufsgeheimnis, Entbindung vom Berufsgeheimnis
 1
-Jede Zwangsmassnahme wie Zwangsmedikation, physischer Zwang,
-Fixation oder Isolation bedarf der Anordnung durch eine Arztperson. Pflegerische Zwangsmassnahmen wie Fixation oder Isolation dürfen auch durch
-diplomierte Pflegepersonen angeordnet werden.
+Personen, die einen Beruf des Gesundheitswesens ausüben, ihre Mitarbeiterinnen und Mitarbeiter sowie die Mitarbeiterinnen und Mitarbeiter der
+Betriebe des Gesundheitswesens sind verpflichtet, über Tatsachen zu
+schweigen, die ihnen in ihrer beruflichen Stellung anvertraut wurden oder
+von denen sie bei der Ausübung ihres Berufes Kenntnis erhielten.
 2
-Die Zwangsmassnahme ist nur zulässig bei Patienten, die urteilsunfähig
-sind oder die gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches2) über die fürsorgerische Freiheitsentziehung in eine Behandlungseinrichtung eingewiesen wurden.
+Sie sind von der Schweigepflicht befreit
+a) bei Einwilligung der oder des Berechtigten;
+b) bei schriftlicher Bewilligung der Gesundheitsdirektion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches1).
 3
-Die Massnahme muss notwendig sein, um eine unmittelbare und
-schwere Gefährdung des Lebens oder der Gesundheit des Patienten oder
-Dritter abzuwenden beziehungsweise um eine akute schwerwiegende
-Störung des Zusammenlebens zu beseitigen.
-§ 37bis 1)
+Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben
+hat oder aus den Umständen nicht auf einen Geheimhaltungswillen geschlossen werden muss, wird die Einwilligung vermutet für
+a) Auskünfte an die berechtigten Personen gemäss § 38;
+b) medizinisch notwendige Auskünfte an Personen des Gesundheitswesens, die zuweisen, mitbehandeln, nachbehandeln oder an der Behandlung beteiligt sind.
+4
+Personen und Betriebe, welche der Geheimhaltung unterstehen, sind zur
+Durchsetzung von strittigen Forderungen aus dem Behandlungsverhältnis
+gegenüber der beauftragten Rechtsvertretung, der Inkassostelle und den zuständigen Behörden im erforderlichen Umfang vom Berufsgeheimnis befreit.
+1)
+
+14
+
+SR 311.0
+
+821.1
+§ 38
+Berechtigte Personen
+1
+Berechtigte Personen im Sinne von § 37 Abs. 3 Bst. a sind
+a) die in einer Patientenverfügung zur Vertretung bei medizinischen
+Massnahmen bezeichneten Personen;
+b) die gesetzliche Vertreterin oder der gesetzliche Vertreter;
+c) die Ehegattin oder der Ehegatte, die Partnerin oder der Partner bei einer eingetragenen Partnerschaft beziehungsweise die Lebenspartnerin
+oder der Lebenspartner;
+d) die Nachkommen;
+e) die Eltern;
+f)
+die Geschwister, sofern berechtigte Personen im Sinne von § 38 Bst. a
+bis e fehlen.
+
+5.2. Medizinische und pflegerische Zwangsmassnahmen
+§ 39
+
+Anordnung von medizinischen und pflegerischen
+Zwangsmassnahmen
+1
+Jede Zwangsmassnahme wie Zwangsmedikation, physischer Zwang, Fixation oder Isolation bedarf der Anordnung durch eine Arztperson. Pflegerische Zwangsmassnahmen wie Fixation oder Isolation dürfen auch durch diplomierte Pflegepersonen angeordnet werden.
+2
+Die Zwangsmassnahme ist nur zulässig bei Patientinnen und Patienten, die
+urteilsunfähig sind oder die gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches1) über die fürsorgerische Freiheitsentziehung in
+eine Behandlungseinrichtung eingewiesen wurden.
+3
+Die Massnahme muss notwendig sein, um eine unmittelbare und schwere
+Gefährdung des Lebens oder der Gesundheit der Patientin oder des Patienten oder Dritter abzuwenden bzw. um eine akute schwerwiegende Störung
+des Zusammenlebens zu beseitigen.
+§ 40
 Aufzeichnungen und Mitteilungen
 1
 Die Arzt- oder diplomierte Pflegeperson hat die Zulässigkeit und die
 Gründe für die Anordnung der Zwangsmassnahme, die Art und Weise ihrer
 Durchführung und ihre voraussichtliche Dauer schriftlich festzuhalten. Veränderungen sind laufend nachzutragen.
-2
-Das Anordnungsdokument hat den Hinweis zu enthalten, dass der Patient oder eine von ihm bezeichnete Vertrauensperson den Richter anrufen
-kann und dass die Anordnung vom Kantonsarzt überprüft wird.
-3
-Je eine Ausfertigung des Dokuments über die Anordnung der Zwangsmassnahme ist dem Patienten und der Vertrauensperson sowie dem Kantonsarzt unverzüglich auszuhändigen bzw. zuzustellen.
-1)
-2)
 
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 225); in Kraft am 17. Nov. 2001.
+1)
+
 SR 210
 
-12
+15
 
 821.1
-§ 37ter 1)
+2
+
+Das Anordnungsdokument hat den Hinweis zu enthalten, dass die Patientin oder der Patient oder eine von ihr bzw. ihm bezeichnete Vertrauensperson das Gericht anrufen kann und dass die Anordnung von der Kantonsärztin oder vom Kantonsarzt überprüft wird.
+3
+Je eine Ausfertigung des Dokuments über die Anordnung der Zwangsmassnahme ist der Patientin oder dem Patienten und der Vertrauensperson
+sowie der Kantonsärztin bzw. dem Kantonsarzt unverzüglich auszuhändigen
+bzw. zuzustellen.
+§ 41
 Vorprüfung der Anordnung
-Der Kantonsarzt prüft unverzüglich anhand der Aufzeichnungen des Anordnungsdokuments, ob die Zulässigkeit und Notwendigkeit der Massnahme
-nach § 37 Abs. 2 und 3 glaubhaft gemacht und die Aufzeichnungen und Mitteilungen nach § 37bis erfolgt sind.
-§ 37quater 1)
+1
+Die Kantonsärztin oder der Kantonsarzt prüft anhand der Aufzeichnungen
+des Anordnungsdokuments unverzüglich, ob die Massnahme nach
+§ 39 Abs. 2 und 3 zulässig und notwendig erscheint und die Aufzeichnungen und Mitteilungen nach § 40 erfolgt sind.
+§ 42
 Nähere Überprüfung der Anordnung
 1
-Bestehen Zweifel an der Notwendigkeit oder Angemessenheit der Massnahme, so hat der Kantonsarzt die angeordnete Zwangsmassnahme unverzüglich näher zu überprüfen.
+Bestehen Zweifel an der Notwendigkeit oder Angemessenheit der Massnahme, so hat die Kantonsärztin oder der Kantonsarzt die angeordnete
+Zwangsmassnahme unverzüglich näher zu überprüfen.
 2
-Der Kantonsarzt ist berechtigt, zur näheren Überprüfung die Krankengeschichte des Patienten einzusehen. Er kann den Patienten anhören. Das Medizinal- und Pflegepersonal ist verpflichtet, dem Kantonsarzt auf Verlangen
-ergänzende Auskünfte zu erteilen.
+Die Kantonsärztin oder der Kantonsarzt ist berechtigt, zur näheren Überprüfung die Krankengeschichte der Patientin oder des Patienten einzusehen.
+Sie oder er kann die Patientin oder den Patienten anhören. Das Medizinalund Pflegepersonal ist verpflichtet, der Kantonsärztin oder dem Kantonsarzt
+auf Verlangen ergänzende Auskünfte zu erteilen.
 3
-Der Kantonsarzt teilt das Ergebnis seiner näheren Überprüfung innert
-Frist von 30 Tagen seit der Anordnung dem Arzt, dem Patienten sowie der
-Vertrauensperson schriftlich mit.
+Die Kantonsärztin oder der Kantonsarzt teilt das Ergebnis der näheren
+Überprüfung innert 30 Tagen seit der Anordnung der Ärztin oder dem Arzt,
+der Patientin oder dem Patienten sowie der Vertrauensperson schriftlich mit.
 4
-Der Kantonsarzt kann bei längerfristigen Massnahmen periodisch weitere Anordnungsdokumente verlangen.
+Die Kantonsärztin oder der Kantonsarzt kann bei längerfristigen Massnahmen periodisch weitere Anordnungsdokumente verlangen.
 
-VII. Massnahmen gegen übertragbare Krankheiten
-und andere Krankheiten
-§ 38
-Übertragbare Krankheiten
-1
-Der Regierungsrat erlässt Vorschriften zur Verhütung und Bekämpfung
-übertragbarer Krankheiten, soweit nicht Bundesrecht Anwendung findet.
-2
-Er kann öffentliche Schutzimpfungen sowie Röntgenuntersuchungen
-auf Tuberkulose für besonders gefährdete Personen und für solche, die im
-Falle der Erkrankung eine besondere Gefahr für ihre Umgebung oder die
-Öffentlichkeit darstellen für obligatorisch erklären.
-
-1)
-
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 225); in Kraft am 17. Nov. 2001.
-
-13
-2. A. – 1. 1. 2009 – 6
-
-821.1
-§ 391)
-Kostentragung
-1
-Die Kosten der öffentlichen Schutzimpfungen und der Schirmbild- bzw.
-Röntgenuntersuchungen werden, soweit sie vom Kanton angeordnet sind,
-vom Kanton übernommen.
-2
-Der Kanton kann Institutionen unterstützen, die sich der Bekämpfung
-und Verhütung übertragbarer Krankheiten widmen.
-§ 40
-Andere Krankheiten
-Der Kanton unterstützt Massnahmen gegen andere Krankheiten.
-
-VIII. Heilmittelwesen
-§ 41
-Begriff des Heilmittels
-1
-Als Heilmittel gelten die Arzneimittel einschliesslich der pharmazeutischen Spezialitäten sowie die für den Publikumsgebrauch bestimmten medizinischen Apparate und Vorrichtungen.
-2
-Die Bestimmungen der Schweiz. Pharmakopöe2) sind für den gesamten
-Verkehr mit Heilmitteln verbindlich.
-3
-Vorbehalten bleiben Richtlinien der Interkantonalen Kontrollstelle für
-Heilmittel (IKS) betreffend die gewerbsmässige Herstellung von Arzneimitteln und ihre Abgabe im Grosshandel.
-§ 423)
-Herstellung, Handel und Abgabe von Heilmitteln
-Der Regierungsrat erlässt Vorschriften über die Herstellung, den Handel
-und die Abgabe von Heilmitteln.
+5.3. Organentnahme und Obduktion
 § 43
-Anpreisung von Heilmitteln
-Jede öffentliche Anpreisung von Heilmitteln bedarf der Bewilligung der
-Gesundheitsdirektion.
-Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
-SR 812.2
-3)
-Siehe V vom 25. Nov. 1980 über die Herstellung, den Handel und die Abgabe von Heilmitteln (Heilmittelverordnung) – BGS 823.2.
+Entnahme von Organen, Geweben oder Zellen
+1
+Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantatprodukte), die zur Transplantation auf den Menschen bestimmt sind, richtet
+sich nach den Bestimmungen des Transplantationsgesetzes1).
 1)
-2)
-
-14
-
-821.1
-§ 441)
-Interkantonale Kontrollstelle für Heilmittel
-Der Regierungsrat kann der Interkantonalen Vereinigung für die Kontrolle der Heilmittel beitreten und die Abgrenzungslisten der Interkantonalen
-Kontrollstelle für Heilmittel (IKS) über die Abgabe und die Verkaufsart der
-Heilmittel verbindlich erklären.
-§ 45
-Einziehung
-1
-Auf Verfügung der Gesundheitsdirektion können eingezogen werden:
-a) vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Heilmittel sowie
-die dazugehörenden Packungen und Behälter;
-b) die zur Herstellung solcher Mittel dienenden Stoffe und Einrichtungen;
-c) unzulässige oder zur unrechtmässigen Abgabe bestimmte Anpreisungsmittel.
-2
-Strafrechtliche Massnahmen bleiben vorbehalten.
-
-IX. Giftwesen und Strahlenschutz
-§ 46
-Aufgaben des Regierungsrates
-1
-Der Regierungsrat kann Vorschriften zum Schutz von Leben und Gesundheit vor giftigen Stoffen und vor schädlichen Strahlen erlassen.2)
-2
-Vorbehalten bleibt das Bundesrecht, dessen Vollziehung Sache des Regierungsrates ist.
-
-X. Lebensmittel und Gebrauchsgegenstände
-§ 47
-Vollziehung des Bundesrechts
-Der Regierungsrat erlässt die notwendigen Vorschriften zum Vollzug der
-Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen.
-Siehe RRB vom 3. Sept. 1971 über den Beitritt zur Interkantonalen Vereinbarung über die Kontrolle der
-Heilmittel (BGS 823.1).
-2)
-Siehe VV vom 14. Nov. 1972 zum BG über den Verkehr mit Giften (Giftgesetz), BGS 816.1; RRB vom
-20. Dez. 1977 über den Strahlenschutz (BGS 815.1).
-1)
-
-15
-2. A. – 1. 1. 2009 – 6
-
-821.1
-XI. Bestattungs- und Friedhofwesen
-§ 48
-Aufgaben der Einwohnergemeinden
-1
-Das Friedhof- und Bestattungswesen ist Sache der Einwohnergemeinden.
-2
-Die Erstellung und die Erweiterung von Friedhöfen sowie die gemeindlichen Begräbnisreglemente bedürfen der Genehmigung der Gesundheitsdirektion. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft
-dem Regierungsrat zum Entscheid vorzulegen.1)
-
-XII. Tierseuchenbekämpfung
-§ 492)
-
-XIII. Rechtsmittel
-§ 50
-Beschwerderecht
-1
-Verfügungen der Gesundheitskommission, die gestützt auf dieses Gesetz
-oder dessen Ausführungserlasse getroffen wurden, können an den Gemeinderat weitergezogen werden.
-2
-Entscheide des Gemeinderates, der Gesundheitsdirektion, des Gesundheitsrates3) sowie Verfügungen von Amtsstellen und Fachbeamten, die der Gesundheitsdirektion unterstellt sind, können durch Beschwerde an den Regierungsrat weitergezogen werden.
-3
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz)4).
-§ 50bis 5)
-Beschwerderecht bei Zwangsmassnahmen
-1
-Der Patient, die Vertrauensperson sowie der Kantonsarzt können gegen
-die Anordnung einer Zwangsmassnahme beim Verwaltungsgericht BeFassung gemäss § 9 Bst. d Änderung DelV vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
-Aufgehoben durch § 6 G über den Tierseuchenfonds vom 2. Juli 1998 (GS 26, 111).
-3)
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 229); in Kraft am 17. Nov. 2001.
-4)
-BGS 162.1
-5)
-Fassung gemäss Änderung vom 30. Aug. 2001 (GS 27, 225); in Kraft am 17. Nov. 2001.
-1)
-2)
 
 16
 
+SR 810.21
+
 821.1
-schwerde führen. Die Beschwerde ist spätestens 30 Tagen nach Beendigung
-der Zwangsmassnahme einzureichen. Ein aktuelles Rechtsschutzinteresse ist
-nicht erforderlich.
 2
-Der Beschwerde kommt keine aufschiebende Wirkung zu. Der Präsident
-des Verwaltungsgerichts kann der Beschwerde auf Gesuch hin aufschiebende
-Wirkung erteilen.
+
+Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und
+Koordination im Zusammenhang mit Transplantationen.
+§ 44
+Obduktion
+1
+Eine Obduktion darf vorgenommen werden, wenn dies dem ausdrücklichen Willen der verstorbenen Person entspricht. Hat sie sich nicht dazu geäussert, sind die Personen gemäss § 38 der Reihe nach berechtigt, der Obduktion ihre Zustimmung zu erteilen oder sie zu verweigern.
+2
+Vorbehalten bleibt die Obduktion auf Anordnung der Strafverfolgungsbehörden zur Aufdeckung strafbarer Handlungen und der Kantonsärztin oder
+des Kantonsarztes zur Sicherung der Diagnose, insbesondere bei Verdacht
+auf eine übertragbare Krankheit.
+3
+Die Personen gemäss § 38 können Einsicht in den Obduktionsbefund verlangen, sofern sich die verstorbene Person nicht dagegen verwahrt hat oder
+anderweitige gesetzliche Gründe entgegenstehen.
+
+6. Gesundheitsförderung, Prävention und weitere Aufgaben
+6.1. Gesundheitsförderung und Prävention
+§ 45
+Zweck und Grundsätze
+1
+Der Kanton setzt sich für gute Bedingungen ein, die der Förderung der Gesundheit dienen. Er baut auf der Eigenverantwortung des Menschen in der
+Gesellschaft auf.
+2
+Die Gesundheitsdirektion unterstützt und koordiniert Massnahmen und
+Projekte zur Gesundheitsförderung und Prävention. Sie kann eigene Massnahmen treffen oder Beiträge an die Kosten der Massnahmen Dritter leisten.
+Sie kann mit öffentlichen oder privaten Organisationen zusammenarbeiten.
+§ 46
+Suchtprävention und Suchtberatung
+1
+Der Kanton stellt die Suchtprävention und Suchtberatung sicher mit dem
+Ziel, Suchtmittelmissbrauch und Suchtentwicklungen vorzubeugen und für
+eine adäquate Beratung und Behandlung betroffener Menschen zu sorgen.
+
+17
+
+821.1
+§ 47
+Schwangerschafts- und Elternberatung
+1
+Der Kanton stellt die Schwangerschafts- und Elternberatung sicher. Die
+Elternberatung sorgt für eine umfassende und fachgerechte Beratung von
+Eltern im Bereich der Pflege, Gesundheit und Entwicklung von Säuglingen
+und Kindern bis zum Beginn der Schulpflicht.
+2
+Der Regierungsrat kann mittels Leistungsvereinbarungen Dritte damit beauftragen.
+§ 48
+Nichtraucherschutz
+1
+In geschlossenen Räumen, die öffentlich zugänglich sind, ist das Rauchen
+verboten. In davon baulich abgetrennten und entsprechend gekennzeichneten Räumen mit ausreichender Lüftung kann das Rauchen gestattet werden.
+Der Regierungsrat regelt das Nähere durch Verordnung, namentlich das
+proportionale Verhältnis von Nichtraucher- zu Raucherräumen.
+2
+Der zuständige Gemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb
+a) eine dem Publikum zugängliche Gesamtfläche von höchstens 80 Quadratmetern hat;
+b) gut belüftet und nach aussen leicht erkennbar als Raucherlokal bezeichnet ist und
+c) nur Arbeitnehmerinnen und Arbeitnehmer beschäftigt, die einer Tätigkeit im Raucherlokal im Arbeitsvertrag zugestimmt haben.
+
+6.2. Jugendschutz
+§ 49
+Plakatwerbeverbot für Tabakwaren und alkoholische Getränke
+1
+Plakatwerbung für Tabakwaren und alkoholische Getränke ist verboten,
+sofern sie vom öffentlichen Grund her einsehbar ist.
+§ 50
+Verkaufsverbot für Tabakwaren
+1
+Der Verkauf von Tabakwaren an Kinder und Jugendliche unter 18 Jahren
+ist verboten.
+2
+Automatenbetreiber haben dafür zu sorgen, dass der Bezug von Tabakwaren durch Kinder und Jugendliche unter 18 Jahren verunmöglicht wird.
+
+18
+
+821.1
+6.3. Weitere Aufgaben
+§ 51
+Ambulante psychiatrische Dienste
+1
+Der Kanton führt einen ambulanten psychiatrischen Dienst für Erwachsene
+sowie für Kinder und Jugendliche.
+§ 52
+Rettungsdienst
+1
+Der Kanton führt einen Rettungsdienst.
+2
+Der Regierungsrat kann Publikumsveranstaltungen mit erhöhtem Gesundheitsrisiko einer Meldepflicht unterstellen.
+§ 53
+Hebammenwesen
+1
+Eine frei praktizierende Hebamme hat Anspruch auf Wartegeld, sofern sie
+a) die Gebärende mit Wohnsitz im Kanton Zug während der Geburt
+betreut oder
+b) die Wöchnerin mit Wohnsitz im Kanton Zug im Wochenbett pflegt.
+2
+Der Regierungsrat legt die Höhe des Wartegeldes je für die Sonderbeanspruchungen gemäss Abs. 1 Bst. a und b fest.
+3
+Die Gemeinde, in welcher die Schwangere oder Wöchnerin zur Zeit der
+Geburt Wohnsitz hat, richtet das Wartegeld aus.
+§ 54
+Palliative Medizin, Pflege und Begleitung
+1
+Die Gesundheitsdirektion unterstützt Massnahmen im Bereich der palliativen Medizin, Pflege und Begleitung. Sie kann mit öffentlichen oder privaten Organisationen zusammenarbeiten und Beiträge an deren Kosten der
+Massnahmen leisten.
+
+7. Krankheitsbekämpfung und Hygiene
+7.1. Übertragbare Krankheiten
+§ 55
+Allgemeine Hygiene
+1
+Die Gemeinden wachen über die Erhaltung der Hygiene auf ihrem Gemeindegebiet. Sie führen Kontrollen durch und treffen die notwendigen
+Massnahmen. Die Kosten gehen zu Lasten der Verursacherinnen und Verursacher.
+
+19
+
+821.1
+§ 56
+Massnahmen gegen übertragbare Krankheiten – Zuständigkeit
+1
+Der Regierungsrat erlässt Vorschriften zur Verhütung und Bekämpfung
+übertragbarer Krankheiten, soweit diese nicht durch Bundesrecht geregelt
+sind.
+2
+Die Kantonsärztin oder der Kantonsarzt leitet die Massnahmen gegen
+übertragbare Krankheiten nach diesem Gesetz und der Bundesgesetzgebung, namentlich dem Bundesgesetz über die Bekämpfung übertragbarer
+Krankheiten des Menschen (Epidemiengesetz)1).
+3
+Die Gesundheitsdirektion kann die Durchführung von Massnahmen zur
+Verhütung und Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der Gemeinden, den Ärztinnen und Ärzten, Tierärztinnen und
+Tierärzten sowie Apothekerinnen und Apothekern übertragen oder andere
+Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, die den Beauftragten dadurch entstehen.
+4
+Der Regierungsrat kann Institutionen unterstützen, die sich der Verhütung
+und Bekämpfung übertragbarer und anderer Krankheiten widmen.
+§ 57
+Massnahmen gegen übertragbare Krankheiten – Massnahmen
+1
+Die Kantonsärztin oder der Kantonsarzt kann insbesondere folgende Massnahmen zum Schutz gegen übertragbare Krankheiten verfügen:
+a) die ärztliche Überwachung;
+b) die ärztliche Untersuchung;
+c) die Absonderung und Einweisung in eine geeignete Anstalt;
+d) das Verbot, bestimmte Tätigkeiten oder Berufe auszuüben;
+e) das Verbot des Betretens und Verlassens bestimmter Gebäude;
+f)
+die Desinfektion von Räumen, Wohnungen und Gebäuden.
+2
+Der Regierungsrat ist zuständig, folgende Massnahmen zu verfügen:
+a) das Verbot oder die Einschränkung von Veranstaltungen;
+b) die Schliessung von Schulen, anderen öffentlichen Anstalten und privaten Unternehmungen;
+c) das Verbot, bestimmte Gebiete oder Ortsteile zu betreten.
+3
+Diese Massnahmen dürfen nur angeordnet werden, wenn sich die Ausbreitung einer übertragbaren Krankheit auf andere Weise nicht wirksam bekämpfen lässt.
+
+1)
+
+20
+
+SR 818.101
+
+821.1
+§ 58
+
+Massnahmen gegen übertragbare Krankheiten – Übernahme der
+Kosten
+1
+Angeordnete Untersuchungen, die von anerkannten Laboratorien durchgeführt werden und der Abklärung von übertragbaren Krankheiten dienen, bezahlt der Kanton, soweit die Kosten nicht anderweitig gedeckt sind.
+§ 59
+Impfungen
+1
+Der Regierungsrat kann öffentliche Impfungen durchführen lassen.
+2
+Sofern die Situation dies erfordert, kann er die Impfungen für obligatorisch erklären. Dabei können aus wichtigen Gründen auch Massnahmen gemäss § 57 ergriffen werden.
+
+7.2. Bäder und Badewasser
+§ 60
+Bewilligungspflicht
+1
+Neu- und Umbauten sowie der Betrieb von öffentlichen See- und Flussbädern und von öffentlichen Bädern mit künstlichen Schwimmbecken bedürfen einer Bewilligung der Gesundheitsdirektion.
+2
+Der Regierungsrat regelt die Anforderungen an die Qualität des Badewassers sowie an die Bäder in baulicher und betrieblicher Hinsicht.
+
+7.3. Bestattungen
+§ 61
+Zuständigkeit
+1
+Bestattungen sind Aufgabe der Gemeinden. Sie stellen genügend Grabstellen für ihre Einwohnerinnen und Einwohner sowie geeignete Aufbahrungsräume bereit.
+2
+Die Gemeinden erlassen ein Friedhofreglement, das von der Gesundheitsdirektion zu genehmigen ist.
+
+8. Heilmittel
+§ 62
+Ausführungsrecht
+1
+Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte (HMG)1).
+1)
+
+SR 812.21
+
+21
+
+821.1
+2
+
+Er bestimmt durch Verordnung insbesondere
+a) welche Berufskategorien neben Ärztinnen und Ärzten, Zahnärztinnen
+und Zahnärzten sowie Tierärztinnen und Tierärzten verschreibungspflichtige Arzneimittel anwenden dürfen;
+b) die Voraussetzungen für Personen anderer Berufe der Gesundheitspflege und komplementär- und alternativmedizinisch Tätige zur Abgabe bestimmter Arzneimittelgruppen wie komplementärmedizinischer
+Arzneimittel.
+3
+Die Gesundheitsdirektion kann regionale oder andere kantonale Inspektorate beiziehen oder diese mit der Durchführung der Inspektionen beauftragen.
+§ 63
+Ethikkommission
+1
+Der Regierungsrat wählt die Ethikkommission für klinische Versuche. Er
+kann ihr weitere Aufgaben zuweisen. Er kann eine Ethikkommission eines
+anderen Kantons für zuständig erklären.
+
+9. Lebensmittel und Chemikalien
+§ 64
+Vollzug der Bundesgesetzgebung
+1
+Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände1) sowie über den
+Schutz vor gefährlichen Stoffen und Zubereitungen2).
+§ 65
+Konsumentenschutz
+1
+Betriebe, die dem Prüfverfahren der Lebensmittelkontrolle unterstehen, erhalten ergänzend zum Kontrollbericht eine kostenlose amtliche Qualitätsbescheinigung zur freien Verwendung. Diese gibt in zusammenfassender, vergleichbarer und für Konsumentinnen und Konsumenten verständlicher
+Form die lebensmittelrechtliche Qualitätssituation ihres Betriebes wieder.
+Der Regierungsrat kann Ausnahmen vorsehen. Er regelt das Nähere durch
+Verordnung.
+
+1)
+2)
+
+22
+
+SR 817.0
+SR 813.1
+
+821.1
+10. Rechtsschutz und Strafbestimmung
+10.1. Rechtsmittel
+§ 66
+Beschwerderecht
+1
+Gegen Verfügungen der gemeindlichen Gesundheitskommission, die gestützt auf dieses Gesetz oder dessen Ausführungserlasse getroffen wurden,
+kann beim Gemeinderat Beschwerde erhoben werden.
+2
+Entscheide des Gemeinderates, der Gesundheitsdirektion, der Ethikkommission und Veranlagungsverfügungen der Berufsverbände im Bereich der
+Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und
+Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit
+Beschwerde an den Regierungsrat weitergezogen werden.
+3
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)1).
+§ 67
+Beschwerderecht bei Zwangsmassnahmen
+1
+Die Patientin oder der Patient, die Vertrauensperson sowie die Kantonsärztin oder der Kantonsarzt können gegen die Anordnung einer Zwangsmassnahme beim Verwaltungsgericht Beschwerde führen. Die Beschwerde ist
+spätestens 30 Tage nach Beendigung der Zwangsmassnahme einzureichen.
+Ein aktuelles Rechtsschutzinteresse ist nicht erforderlich.
+2
+Der Beschwerde kommt keine aufschiebende Wirkung zu. Die Präsidentin
+bzw. der Präsident des Verwaltungsgerichts kann der Beschwerde auf Gesuch hin aufschiebende Wirkung erteilen.
 3
 Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische Freiheitsentziehung sinngemäss anzuwenden.
 4
-Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches1) angeordnet und ist gegen diese bereits eine Beschwerde beim
-Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide
-Beschwerden gleichzeitig.
-XIV. Strafbestimmung
-§ 51
-Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 35, 42
-oder 43 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen
-dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes2) geahndet.
-XV. Gebühren
-§ 52
-Aufgabe des Regierungsrates
-Die vom Kantonschemiker, von den Viehinspektoren und von den
-Fleischkontrolleuren zu erhebenden Gebühren werden, soweit dies nicht in
-der Lebensmittel- und Tierseuchengesetzgebung vom Bund abschliessend geregelt ist, vom Regierungsrat festgesetzt.
+Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches2) angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
 
-XVI. Übergangs- und Schlussbestimmungen3)
-§ 53
-Inkrafttreten
-1
-Dieses Gesetz tritt unter dem Vorbehalt des Referendums nach § 34 der
-Kantonsverfassung sofort in Kraft.
-2
-Der Regierungsrat hat das Gesetz zu vollziehen.
-SR 210
-BGS 311.1
-3)
-Titel: Fassung gemäss Änderung vom 26. Jan. 1989 (GS 23, 275).
 1)
 2)
 
-17
-2. A. – 1. 1. 2009 – 6
+BGS 162.1
+SR 210
+
+23
 
 821.1
-§ 54
+10.2. Strafbestimmung
+§ 68
+Massgebendes Recht
+1
+Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29
+oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes1) geahndet.
+2
+Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die
+fahrlässige Tat strafbar.
+
+11. Übergangs- und Schlussbestimmungen
+§ 69
 Übergangsbestimmungen
 1
-Bewilligungen, die auf Grund der früheren Gesundheitsgesetzgebung erteilt wurden, bleiben in Kraft.
+Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflichtigen Beruf des Gesundheitswesens ausüben und über 70 Jahre alt sind,
+müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch
+um Verlängerung der Bewilligung einreichen.
 2
-Der Anspruch der ehemaligen Kreishebammen auf ihr bisheriges Ruhegehalt bleibt gewahrt.1)
-§ 55
-Aufhebung widersprechender Vorschriften
-1
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes und der vom Regierungsrat gemäss § 38 dieses Gesetzes zu erlassenden Vorschriften gegen
-übertragbare Krankheiten werden aufgehoben:
-a) Gesetz über das Gesundheitswesen im Kanton Zug vom 25. November
-19262);
-b) Gesetz über Massnahmen gegen die Tuberkulose vom 9. November 19333);
-c) Kantonsratsbeschluss betreffend kantonalen Beitrag an die Gemeinden
-zur Bekämpfung gemeingefährlicher Epidemien vom 11. März 18894);
-d) Gesetz über die Röntgenuntersuchungen vom 3. Juni 19465) mit der Ergänzung gemäss Kantonsratsbeschluss über die Ausdehnung der Röntgenuntersuchungen vom 6. Juli 19676).
-2
-… 7)
+Personen und Betriebe, die beim Inkrafttreten dieses Gesetzes über eine
+Berufsausübungsbewilligung bzw. über eine Betriebsbewilligung verfügen,
+müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes eine nach
+Art und Umfang des Risikos angemessene Haftpflichtversicherung abschliessen oder andere gleichwertige Sicherheiten erbringen.
+3
+Betriebe, die beim Inkrafttreten dieses Gesetzes bereits bestehen und neu
+der Betriebsbewilligungspflicht unterstellt werden, müssen binnen sechs
+Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch gemäss §§ 26 ff.
+einreichen.
+4
+Den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung sowie
+den Betrieben des Gesundheitswesens wird eine Frist von einem Jahr ab
+dem Inkrafttreten dieses Gesetzes gewährt, um den Anforderungen über die
+Aufzeichnung gemäss § 36 nachzukommen.
+5
+Für die Umsetzung der Bestimmungen über den Nichtraucherschutz (§ 48)
+und den Jugendschutz (§§ 49 f.) wird eine Übergangsfrist von einem Jahr
+nach Inkrafttreten dieses Gesetzes gewährt.
+6
+Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärund Alternativmedizin kann der Regierungsrat die Bewilligungspflicht nach
+diesem Gesetz auf Personen ausdehnen, die unter einem kantonal anerkannten Diplom der Komplementär- und Alternativmedizin tätig werden.
+1)
 
-Eingefügt durch Änderung vom 26. Jan. 1989 (GS 23, 275).
-GS 12, 195
-3)
-GS 13, 139
-4)
-GS 7, 163
-5)
-GS 15, 541
-6)
-GS 19, 345
-7)
-Aufgehoben durch § 29 Ziff. 1 G über das Spitalwesen vom 20. Febr. 1975 (GS 20, 545).
+24
+
+BGS 311.1
+
+821.1
+§ 70
+
+Änderung bisherigen Rechts1)
+
+§ 71
+Aufhebung bisherigen Rechts
+1
+Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Gesundheitswesen
+im Kanton Zug vom 21. Mai 19702).
+§ 72
+Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
+Kantonsverfassung3).
+2
+Der Regierungsrat beschliesst das Inkrafttreten4).
+
 1)
 2)
+3)
+4)
 
-18
+Die Änderungen sind in den entsprechenden Erlassen publiziert.
+GS 19, 749
+BGS 111.1
+Inkrafttreten am 1. März 2009
+
+25
