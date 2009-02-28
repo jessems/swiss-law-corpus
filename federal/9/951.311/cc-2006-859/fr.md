@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090101-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux
 951.311
 
 (Ordonnance sur les placements collectifs, OPCC)
-du 22 novembre 2006 (Etat le 1er janvier 2009)
+du 22 novembre 2006 (Etat le 1er mars 2009)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux
@@ -580,7 +580,7 @@ Placements collectifs de capitaux – O
 
 3 Les comptes de capital et les avoirs des associés indéfiniment responsables ne
 
-peuvent être imputés sur le capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une société d'audit9:10
+peuvent être imputés sur le capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une société d’audit9:10
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ils seront
@@ -593,7 +593,7 @@ que le gestionnaire s’est engagé:
 propres valeurs patrimoniales,
 2. à ne pas réduire les éléments de capital visés à l’al. 2, let. a et c,
 au-dessous du capital minimal sans l’accord préalable de la société
-d'audit.
+d’audit.
 
 Art. 21
 
@@ -669,7 +669,7 @@ distribution des bénéfices, dans la mesure où une revue succincte du boucleme
 
 e.
 
-les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres. Le rapport d'audit11 devra
+les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres. Le rapport d’audit11 devra
 confirmer qu’elles peuvent être prises en compte.
 
 2 Les personnes physiques et les sociétés de personnes peuvent imputer sur leurs
@@ -695,7 +695,7 @@ les avoirs des associés indéfiniment responsables, pour autant que les conditi
 
 leur sont accordés, y compris les emprunts obligataires d’une durée minimale de
 cinq ans, s’il ressort d’une déclaration écrite irrévocable déposée auprès d’une
-société d'audit:
+société d’audit:
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ces créances seront colloquées après les créances de tous les autres créanciers, et
@@ -908,10 +908,9 @@ pour les prestations fournies.
 
 géré par le même titulaire ou par un titulaire proche de ce dernier, aucun frais ne
 peut être perçu.
-4 Les titulaires ne peuvent percevoir aucune commission d’émission ou de rachat et
+4 Les titulaires ne peuvent percevoir aucune commission d’émission ou de rachat,
 
-ne peuvent percevoir qu’une commission de gestion réduite, s’ils acquièrent des
-fonds cibles:
+s’ils acquièrent des fonds cibles:
 a.
 
 gérés directement ou indirectement par eux-mêmes, ou
@@ -921,12 +920,14 @@ b.
 gérés par une société à laquelle ils sont liés:
 1. dans le cadre d’une communauté de gestion,
 2. dans le cadre d’une communauté de contrôle, ou
-3. par une participation directe ou indirecte de plus de 10 % du capital ou
-des voix.
+3. par une importante participation directe ou indirecte.14
 
-5 La FINMA règle les modalités. Elle peut également déclarer l’al. 4 applicable à
-d’autres produits que les fonds cibles.
+5 L’art. 73, al. 4, s’applique par analogie à la perception d’une commission de ges-
 
+tion en cas de placements dans des fonds cibles selon l’al. 4.15
+6 L’autorité de surveillance règle les modalités. Elle peut déclarer les al. 4 et 5
+
+applicables à d’autres produits.16
 Art. 32
 
 Devoir de fidélité spécial dans le cas de placements immobiliers
@@ -940,21 +941,32 @@ uniquement d’après les tarifs usuels de la branche.
 2 L’expert
 
 chargé des estimations vérifie les factures des honoraires avant leur
-règlement et adresse le cas échéant un rapport au titulaire et à la société d'audit.
+règlement et adresse le cas échéant un rapport au titulaire et à la société d’audit.
 
 3 Si des placements immobiliers d’un placement collectif sont transférés à un autre
 
 placement collectif géré par le même titulaire ou par un titulaire proche de ce dernier, aucune commission d’achat ou de vente n’est perçue.
-4 Les prestations fournies par les sociétés immobilières aux membres de leur admi-
+14
+15
+16
 
-nistration, à la direction des affaires et au personnel sont imputées sur la rémunération à laquelle la direction et la SICAV ont droit en vertu du règlement.
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 719).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 719).
+Introduit par le ch. I de l’O du 28 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 719).
 
 13
 
 951.311
-Art. 33
 
 Instituts de crédit
+
+4 Les prestations fournies par les sociétés immobilières aux membres de leur admi-
+
+nistration, à la direction des affaires et au personnel sont imputées sur la rémunération à laquelle la direction et la SICAV ont droit en vertu du règlement.
+Art. 33
 
 Devoir de diligence
 (art. 20, al. 1, let. b, LPCC)
@@ -1206,7 +1218,7 @@ L’administration principale de la direction est établie en Suisse lorsque les
 a.
 
 les tâches intransmissibles et inaliénables du conseil d’administration visées
-à l’art. 716a du code des obligations14 sont exécutées en Suisse;
+à l’art. 716a du code des obligations17 sont exécutées en Suisse;
 
 b.
 
@@ -1214,7 +1226,7 @@ au moins les tâches suivantes, accomplies pour chaque fonds de placement
 qu’elle gère, sont exécutées en Suisse:
 1. décision de l’émission de parts,
 2. décision de la politique de placement et de l’évaluation des placements,
-3.15 évaluation des placements,
+3.18 évaluation des placements,
 4. fixation des prix d’émission et de rachat,
 5. fixation de la distribution des bénéfices,
 6. détermination du contenu du prospectus, du prospectus simplifié, des
@@ -1228,8 +1240,8 @@ Capital minimal
 
 La direction doit disposer d’un capital libéré en espèces d’au moins 1 million de
 francs.
-14
-15
+17
+18
 
 RS 220
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
@@ -1349,7 +1361,7 @@ e.
 
 opérationnels liés à ces activités doivent être pris en compte selon l’approche de
 l’indicateur de base, conformément à l’art. 80 de l’ordonnance du 29 septembre
-2006 sur les fonds propres (OFR)16.
+2006 sur les fonds propres (OFR)19.
 4 Si la direction est chargée d’administrer la fortune d’une SICAV conformément à
 
 l’art. 51, al. 5, de la loi, le calcul des fonds propres au sens de l’al. 2 doit tenir
@@ -1369,7 +1381,7 @@ son approbation par l’assemblée générale.
 2 Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux
 
 disponibles au jour de clôture du bilan.
-3 Les dispositions du code des obligations17 sont applicables à l’établissement et à la
+3 Les dispositions du code des obligations20 sont applicables à l’établissement et à la
 
 présentation des comptes annuels.
 Art. 50
@@ -1383,8 +1395,8 @@ et paiement en espèces
 
 gements au sens de l’art. 34 de la loi.
 
-16
-17
+19
+20
 
 RS 952.03
 RS 220
@@ -1601,10 +1613,10 @@ a.
 
 n’est pas exigée par la loi;
 
-b.18 concerne les droits des actionnaires, ou
+b.21 concerne les droits des actionnaires, ou
 c.
 
-18
+21
 
 22
 
@@ -1623,7 +1635,7 @@ indiquant les adresses auprès desquelles la teneur des modifications peut être
 5 Les
 
 dispositions concernant les décisions importantes de l’assemblée générale
-d’une société anonyme (art. 704 CO) ne s’appliquent pas.19
+d’une société anonyme (art. 704 CO) ne s’appliquent pas.22
 
 Art. 64
 
@@ -1634,7 +1646,7 @@ Conseil d’administration
 
 a.
 
-exercer les attributions visées à l’art. 716a du code des obligations20;
+exercer les attributions visées à l’art. 716a du code des obligations23;
 
 b.
 
@@ -1695,8 +1707,8 @@ Art. 66
 Délégation de tâches
 
 L’art. 31, al. 1 à 4 de la loi s’applique par analogie à la délégation de tâches.
-19
-20
+22
+23
 
 Introduit par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
@@ -2316,7 +2328,7 @@ règlement.
 
 registre foncier au nom de la direction selon l’annonce de cette dernière, avec une
 annotation relevant qu’ils font partie du fonds de placement, ou au nom de la
-SICAV, on entend:21
+SICAV, on entend:24
 a.
 
 les maisons d’habitation;
@@ -2349,7 +2361,7 @@ les immeubles en droit de superficie.
 
 3 Sont autorisés comme autres placements:
 
-21
+24
 
 32
 
@@ -2428,7 +2440,7 @@ en cas de copropriété usuelle
 sent de la majorité des parts de copropriété et des voix.
 2 Elles doivent se réserver, dans un règlement d’utilisation et d’administration au
 
-sens de l’art. 647, al. 1, du code civil (CC)22, l’application de tous les droits, mesures
+sens de l’art. 647, al. 1, du code civil (CC)25, l’application de tous les droits, mesures
 et actes prévus aux art. 647a à 651 CC.
 3 Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 4 Les parts de copropriété d’installations communautaires propres à des immeubles
@@ -2437,7 +2449,7 @@ du placement collectif qui font partie d’un complexe immobilier n’obligent p
 acquérir une influence prépondérante. Dans de tels cas, le droit de préemption visé à
 l’al. 3 peut être supprimé par contrat.
 
-22
+25
 
 RS 210
 
@@ -2492,7 +2504,7 @@ Estimation des immeubles lors de leur acquisition ou de leur vente
 3 La FINMA peut, lors de la vente d’immeubles, libérer de l’obligation de procéder à
 
 une expertise.
-4 La direction et la SICAV sont tenues d’exposer à la société d'audit les motifs des
+4 La direction et la SICAV sont tenues d’exposer à la société d’audit les motifs des
 
 ventes effectuées au-dessous de la valeur d’estimation et des acquisitions conclues
 au-dessus de cette dernière.
@@ -2516,7 +2528,7 @@ Placements collectifs de capitaux – O
 3 Les
 
 experts doivent justifier leur méthode d’estimation vis-à-vis de la société
-d'audit.
+d’audit.
 
 4 Si elles comptabilisent dans leurs livres une autre valeur que celle résultant de
 
@@ -2680,7 +2692,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 25 % de la fortune nette du
 fonds;
 
-b.23 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
+b.26 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 225 % au plus de la
@@ -2697,7 +2709,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 50 % de la fortune nette du
 fonds;
 
-b.24 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
+b.27 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 600 % au plus de la
@@ -2744,8 +2756,8 @@ bation de la FINMA.
 
 prospectus, sous la forme approuvée par la FINMA.
 
-23
-24
+26
+27
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
@@ -2768,7 +2780,7 @@ Obligation d’informer
 (art. 72, al. 2, LPCC)
 
 La banque dépositaire communique les noms des personnes responsables des tâches
-relevant de ses activités à la société d'audit.
+relevant de ses activités à la société d’audit.
 Art. 104
 
 Tâches
@@ -2848,10 +2860,10 @@ Paiement; titrisation des parts
 
 1 Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi sur
 
-les banques25 ou La Poste Suisse.
+les banques28 ou La Poste Suisse.
 2 Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la
 
-banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO26) sans
+banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO29) sans
 valeur nominale, qui peuvent être libellés au nom d’une personne déterminée ou au
 porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme
 des titres à ordre (art. 967 et 1145 CO).
@@ -2873,8 +2885,8 @@ règlement d’un placement collectif contenant des placements difficilement
 de la politique de placement, restreindre le droit de demander le rachat en tout
 temps. Cette disposition vaut en particulier pour:
 
-25
-26
+28
+29
 
 a.
 
@@ -2934,7 +2946,7 @@ intérêts des autres investisseurs peuvent être affectés de manière considé
 
 2 La décision de suspension doit être immédiatement communiquée à la société
 
-d'audit et à la FINMA. Elle doit également être annoncée aux investisseurs de
+d’audit et à la FINMA. Elle doit également être annoncée aux investisseurs de
 manière appropriée.
 Art. 111
 
@@ -3097,7 +3109,7 @@ en demander l’autorisation à la FINMA.
 4 Le négoce en bourse des parts prend fin au moment de la dissolution.
 5 La résiliation du contrat de dépôt conclu entre la SICAV et la banque dépositaire
 
-doit être annoncée sans délai à la FINMA et à la société d'audit.
+doit être annoncée sans délai à la FINMA et à la société d’audit.
 
 Titre 3
 Chapitre 1
@@ -3264,7 +3276,7 @@ Art. 127
 Placements collectifs étrangers
 Approbation
 Dénomination du placement collectif étranger
-(art. 120, al. 2, let. c et 122 LPCC)27
+(art. 120, al. 2, let. c et 122 LPCC)30
 
 Si la dénomination du placement collectif étranger est susceptible de prêter à confusion ou d’induire en erreur, la FINMA peut imposer l’ajout d’une mention distinctive.
 Art. 128
@@ -3279,7 +3291,7 @@ qu’un contrat de représentation écrit la lie au représentant.
 
 dépositaire doivent apporter la preuve qu’un contrat de service de paiement écrit les
 lie au service de paiement.
-Art. 12928
+Art. 12931
 
 Procédure simplifiée et accélérée
 (art. 120, al. 3, LPCC)
@@ -3293,8 +3305,8 @@ Caducité de l’approbation
 (art. 15 et 120, LPCC)
 
 L’approbation accordée à un placement collectif étranger en vertu des art. 15 et 120
-de la loi devient caduque lorsque la FINMA du pays d’origine retire sa propre
-approbation au placement collectif.
+de la loi devient caduque lorsque l’autorité de surveillance du pays d’origine retire
+sa propre approbation au placement collectif.
 
 Chapitre 2
 Art. 131
@@ -3305,12 +3317,12 @@ Capital minimal et garantie
 
 1 Le représentant de placements collectifs étrangers doit disposer d’un capital mini-
 
-mal libéré en espèces d’au moins 100 000 francs.29
+mal libéré en espèces d’au moins 100 000 francs.32
 2 Au surplus, les art. 19 et 20 sont applicables par analogie.
 
-27
-28
-29
+30
+31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
@@ -3363,20 +3375,20 @@ annuel et semestriel, peuvent être obtenus gratuitement.
 
 3 Le représentant remet immédiatement les rapports annuel et semestriel à la
 FINMA, lui communique immédiatement les modifications des documents afférents
-et publie ces modifications dans les organes de publication.30 Les art. 39, al. 1 et 41,
+et publie ces modifications dans les organes de publication.33 Les art. 39, al. 1 et 41,
 al. 1, 2e phrase, sont applicables par analogie.
 4 Il publie la valeur nette d’inventaire des parts à intervalles réguliers.
 
 Titre 5
 …
 
-Surveillance31
+Surveillance34
 
-Art. 134 à 139 32
+Art. 134 à 139 35
 
-30
-31
-32
+33
+34
+35
 
 46
 
@@ -3391,7 +3403,7 @@ Placements collectifs de capitaux – O
 951.311
 
 …
-Art. 14033
+Art. 14036
 Art. 141
 
 Maintien du placement collectif
@@ -3449,7 +3461,16 @@ Dispositions transitoires
 
 son entrée en vigueur:
 
-33
+36
+
+Abrogé par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, avec effet au 1er janv. 2009 (RS 956.161).
+
+47
+
+951.311
+
+Instituts de crédit
 
 a.
 
@@ -3459,15 +3480,7 @@ b.
 
 à toutes les personnes soumises à l’obligation d’obtenir une autorisation prévue à l’art. 13 de la loi;
 
-Abrogé par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.161).
-
-47
-
-951.311
 c.
-
-Instituts de crédit
 
 aux organes de révision au sens de l’art. 126 ss de la loi.
 
@@ -3486,7 +3499,7 @@ délai d’un an à compter de l’entrée en vigueur de la présente ordonnance
 5 Une année après l’entrée en vigueur de la présente ordonnance, les cautionnements
 
 solidaires visés à l’art. 15, al. 1, let. e, de l’ordonnance du 19 octobre 1994 sur les
-fonds de placement34 ne seront plus reconnus comme fonds propres.
+fonds de placement37 ne seront plus reconnus comme fonds propres.
 6 Les représentants de placements collectifs étrangers existants doivent être confor-
 
 mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
@@ -3507,7 +3520,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-34
+37
 
 48
 
@@ -3546,7 +3559,7 @@ Date de clôture des comptes annuels et fréquence des versements;
 
 1.5
 
-Nom de la société d'audit;
+Nom de la société d’audit;
 
 1.6
 
@@ -3754,7 +3767,7 @@ Nom de la banque dépositaire;
 
 1.6
 
-Nom de la société d'audit;
+Nom de la société d’audit;
 
 1.7
 
@@ -3873,11 +3886,11 @@ Annexe 3
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 19 octobre 1994 sur les fonds de placement35 est abrogée.
+L’ordonnance du 19 octobre 1994 sur les fonds de placement38 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 7 juin 1937 sur le registre du commerce36
+1. Ordonnance du 7 juin 1937 sur le registre du commerce39
 Art. 10, al. 1, let. ibis, iter, iquater
 …
 Art. 41, 2e phrase
@@ -3891,8 +3904,8 @@ Art. 104c
 Art. 104d
 …
 
-35
-36
+38
+39
 
 54
 
@@ -3917,11 +3930,11 @@ Art. 104h
 …
 
 2. Ordonnance du 3 décembre 1954
-sur les émoluments en matière de registre du commerce37
+sur les émoluments en matière de registre du commerce40
 Art. 1, al. 1, ch. 7bis, 7ter, 7quater et al. 2 et 3
 …
 
-37
+40
 
 RS 221.411.1. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
