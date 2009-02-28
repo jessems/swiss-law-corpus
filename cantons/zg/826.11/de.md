@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/105969/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/105972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20193"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 111.1
 SR 832.10
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 826.11
 Die stationäre Langzeitpflege schliesst ein:
@@ -130,7 +130,7 @@ Die Gemeinden haben die ungedeckten Pflegekosten und die Kosten der
 Finanzierung und Abschreibung der Investitionen der Pflegeheime mit regionalem Leistungsprogramm nach Massgabe der von ihren Einwohnern und
 Einwohnerinnen beanspruchten Pflegetage zu übernehmen.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
 
 826.11
 § 10
@@ -145,63 +145,72 @@ a) Gemeindekrankenpflege
 b) Familienhilfe/Hauspflege
 c) Haushilfe
 d) Mahlzeitendienst
-§ 10a1)
+3
+Die Institutionen der stationären Langzeitpflege und die spitalexternen
+Dienstleistenden müssen sich an die vertraglich und behördlich festgelegten
+Tarife und Preise halten und dürfen den betroffenen Personen für darin inbegriffene Leistungen keine weitergehenden Vergütungen berechnen.1)
+4
+Über Leistungen und Forderungen, mit denen die betroffenen Personen
+nicht einverstanden sind, haben Institutionen und Dienstleistende Verfügungen zu erlassen. Gegen die Verfügungen kann beim Regierungsrat Beschwerde erhoben werden. Das Verfahren richtet sich nach dem Gesetz über den
+Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)2).1)
+
+§ 10a3)
 Abschreibung von Verwaltungsvermögen
 Der Regierungsrat legt den Abschreibungsmodus und die Abschreibungssätze des Verwaltungsvermögens für die öffentlich subventionierten Spitäler
 und die stationären Institutionen der Langzeitpflege nach Massgabe der
 Nutzungsdauer der abzuschreibenden Objekte fest. Er berücksichtigt dabei
 die Empfehlungen der Verbände.
 
-V. Übergangs- und Schlussbestimmungen
-§ 11
-Übergangsbestimmung
-1
-Die Finanzierung allfälliger Projektierungs- und Baukosten für den Neubau oder die Sanierung des Pflegezentrums Baar und den Neubau des Pflegezentrums Ennetsee, Cham, erfolgt nach §§ 5 und 11 des Gesetzes über das
-Spitalwesen vom 20. Februar 19752).
-2
-Der Kantonsratsbeschluss betreffend befristete Beitragsleistung an den
-Betrieb von Pflegewohnungen vom 24. März 1994 gilt unverändert bis zum
-31. Dezember 1999 weiter.
-
+Fassung gemäss § 70 GesG vom 30. Okt. 2008 (GS 30, 1); in Kraft am 1. März 2009.
+BGS 162.1
+3)
+Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
 1)
 2)
 
 4
 
-Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
-GS 20, 545
-
 826.11
+V. Übergangs- und Schlussbestimmungen
+§ 11
+Übergangsbestimmung
+1
+Die Finanzierung allfälliger Projektierungs- und Baukosten für den Neubau oder die Sanierung des Pflegezentrums Baar und den Neubau des Pflegezentrums Ennetsee, Cham, erfolgt nach §§ 5 und 11 des Gesetzes über das
+Spitalwesen vom 20. Februar 19751).
+2
+…2)
 § 12
 Aufgehobene Erlasse
 Mit Inkrafttreten dieses Gesetzes werden – mit Ausnahme der Übergangsbestimmung in § 11 dieses Gesetzes – alle widersprechenden Erlasse
 aufgehoben, so das Gesetz über das Spitalwesen vom 20. Februar 19751), der
-Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 19942),
+Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 19943),
 der Kantonsratsbeschluss betreffend Aufgabenbereich der subventionierten
-Krankenhäuser vom 29. September 19943) und der Kantonsratsbeschluss über
+Krankenhäuser vom 29. September 19944) und der Kantonsratsbeschluss über
 die Ausrichtung von Beiträgen zugunsten psychischkranker Patienten vom
-27. November 19804).
+27. November 19805).
 § 13
 Änderungen bisherigen Rechts
 Das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai
-19705) wird wie folgt geändert:
+19706) wird wie folgt geändert:
 § 14
 Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung6) am 1. Januar 1999 in Kraft.
+Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung7) am 1. Januar 1999 in Kraft.
 
 GS 20, 545
-GS 24, 583
+Hinfällige Übergangsbestimmung
 3)
-GS 24, 587
+GS 24, 583
 4)
-GS 22, 3
+GS 24, 587
 5)
+GS 22, 3
+6)
 GS 19, 749. Die Änderungen sind im Gesetz über das Gesundheitswesen aufgenommen; sie werden hier
 nicht abgedruckt.
-6)
+7)
 BGS 111.1
 1)
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2009 – 7
