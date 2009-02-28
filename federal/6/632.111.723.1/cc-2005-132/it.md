@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090201-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° febbraio 2009)
+del 27 gennaio 2005 (Stato 1° marzo 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -32,14 +32,18 @@ Art. 22
 
 Esportazioni verso determinati Paesi
 
-Le esportazioni verso San Marino, Città del Vaticano, Ceuta e Melilla nonché verso
-le enclavi doganali svizzere sono equiparate alle esportazioni verso gli Stati membri
-dell’UE.
+1 Le esportazioni verso Andorra, San Marino, Città del Vaticano, Ceuta e Melilla
+
+nonché verso le enclavi doganali svizzere sono equiparate alle esportazioni verso gli
+Stati membri dell’UE.
+2 Per le esportazioni verso gli Stati della SACU3 non sono concessi contributi
+all’esportazione.
+
 Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 ottobre 19953 sulle aliquote dei contributi all’esportazione dei
+L’ordinanza del 26 ottobre 19954 sulle aliquote dei contributi all’esportazione dei
 prodotti agricoli di base è abrogata.
 Art. 4
 
@@ -51,8 +55,11 @@ RU 2005 1045
 1
 RS 632.111.722
 2
-Nuovo testo giusta il n. I dell’O del DFF del 9 mag. 2005 (RU 2005 2255).
+Nuovo testo giusta il n. I dell’O del DFF del 9 mar. 2009, in vigore dal 1° mar. 2009
+(RU 2009 1083).
 3
+Vedi RS 0.632.311.181
+4
 [RU 1995 4665, 2004 4267]
 
 1
@@ -61,7 +68,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 9 mag. 2005 (RU 2005 2255).
 
 Tariffa doganale svizzera
 
-Allegato4
+Allegato5
 (art. 1)
 
 A
@@ -102,7 +109,7 @@ Burro (BUT)
 0,01
 
 Voce della tariffa
-doganale5
+doganale6
 
 Prodotto di riferimento (designazione
 abbreviata)
@@ -126,6 +133,12 @@ latte
 
 (cmondo )
 
+(d )
+
+(eUE = cUE + d )
+
+(emondo = c mondo + d )
+
 Designazione
 abbreviata
 
@@ -135,26 +148,8 @@ prezzo tra la
 prezzo tra la
 Svizzera e l’UE Svizzera e gli
 altri Paesi
-(fr./100 kg)6
+(fr./100 kg)7
 (fr./100 kg)
-
-MMP
-VMP
-BUT
-
-233.80
-291.80
-607.30
-
-345.65
-462.05
-798.60
-
-(d )
-
-(eUE = cUE + d )
-
-(emondo = c mondo + d )
 
 Aiuto interno
 (fr./100 kg)
@@ -169,32 +164,45 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
+MMP
+VMP
+BUT
+
 233.80
 291.80
 607.30
+
+0.00
+0.00
+60.00
+
+233.80
+291.80
+667.30
+
+345.65
+462.05
+858.60
 
 345.65
 462.05
 798.60
 
-0.00
-0.00
-0.00
-
 3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 
-4
 5
 6
+7
 
 2
 
-Aggiornato dal n. I dell'O del DFF del 26 feb. 2009, in vigore dal 1° feb. 2009
-(RU 2009 861).
+Aggiornato dai n. I delle O del DFF del 26 feb. 2009, in vigore dal 1° feb. 2009
+(RU 2009 861) e dal 9 mar. 2009, in vigore dal 1° feb. 2009 (RU 2009 1079).
 RS 632.10, all.
-Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
-per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
-22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
+Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
+taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
+Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -296,11 +304,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-735.70
+809.80
 
 =
 
-402.10
+325.00
 Aliquota
 (fr./100 kg)
 
@@ -328,11 +336,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-963.60
+1037.70
 
 =
 
-846.10
+769.00
 
 5. Alle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
 interni.
@@ -347,7 +355,6 @@ Tariffa doganale svizzera
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
 tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
 dell’UE:
-
 Voce della tariffa doganale
 
 Designazione dei prodotti di base
@@ -409,6 +416,8 @@ ex
 6021
 6028
 9019
+9022
+9023
 ex
 
 4
@@ -431,6 +440,8 @@ verso altri Paesi
 65.25b
 65.25b
 28.80
+0
+0
 0
 0
 0
@@ -477,6 +488,8 @@ verso altri Paesi
 53.55c
 11.00c
 17.17c
+3.33c
+10.20c
 
 632.111.723.1
 
@@ -491,8 +504,6 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-9022
-9023
 9028
 9031
 9032
@@ -500,11 +511,7 @@ verso altri Paesi
 0
 0
 0
-0
-0
 
-3.33c
-10.20c
 18.89c
 53.55c
 9.46c

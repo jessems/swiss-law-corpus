@@ -4,15 +4,18 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090201-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFF
 sur les taux des contributions à l’exportation
 de produits agricoles de base
-du 27 janvier 2005
+
+632.111.723.1
+
+du 27 janvier 2005 (Etat le 1er mars 2009)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -29,15 +32,18 @@ Art. 22
 
 Exportations vers des pays déterminés
 
-Les exportations à destination de Saint-Marin, du Vatican, de Ceuta et Melilla ainsi
-que des enclaves douanières suisses sont assimilées aux exportations vers les Etats
-membres de l’UE.
+1 Les exportations à destination d’Andorre, de San Marino, de la Cité du Vatican, de
+
+Ceuta et Melilla et des enclaves douanières suisses sont assimilées aux exportations
+vers les Etats membres de l’UE.
+2 Aucune contribution à l’exportation n’est accordée pour les exportations à destination d’Etats de la SACU3.
+
 Art. 3
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 octobre 1995 sur les taux des contributions à l’exportation de
-produits agricoles de base3 est abrogée.
+produits agricoles de base4 est abrogée.
 Art. 4
 
 Entrée en vigueur
@@ -48,15 +54,20 @@ RO 2005 1045
 1
 RS 632.111.722
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 9 mai 2005 (RO 2005 2255).
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 mars 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 1083).
 3
+Voir RS 0.632.311.181
+4
 [RO 1995 4665, 2004 4267]
 
 1
 
+632.111.723.1
+
 Tarif douanier suisse
 
-Annexe4
+Annexe5
 (art. 1)
 
 A
@@ -67,7 +78,7 @@ Méthodes de calcul des taux des contributions
 1. Les parts suivantes de graisse du lait et de protéine du lait sont applicables pour
 le calcul des taux des contributions à l’exportation pour les matières de base du lait:
 Numéro du tarif des Produit de référence (sigle)
-douanes5
+douanes6
 
 Part de
 graisse du lait
@@ -124,7 +135,7 @@ Sigle
 Différence
 de prix
 Suisse – UE
-fr./100 kg6
+fr./100 kg7
 
 Différence
 de prix
@@ -159,35 +170,37 @@ BUT
 
 0,00
 00,00
-00,00
+60,00
 
 345,65
 462,05
-798,60
+858,60
 
 (eUE = cUE + d )
 
 233,80
 291,80
-607,30
+667,30
 
 (e monde = c monde + d )
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 
-4
 5
 6
+7
 
 2
 
-Mise à jour selon le ch. I de l'O du DFF du 26 fév. 2009, en vigueur depuis le
-1er fév. 2009 (RO 2009 861)
+Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du 9 mars
+2009, en vigueur depuis le 1er fév. 2009 (RO 2009 1079).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
-de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
-22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
+de lait écrémé, la poudre de lait entier et le beurre reprises dans le protocole no 2
+du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
+
+632.111.723.1
 
 Taux des contributions à l'exportation de produits agricoles de base
 
@@ -290,11 +303,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-735,70
+809,80
 
 =
 
-402,10
+325,00
 
 Autres exportations
 
@@ -321,16 +334,18 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-963,60
+1037,70
 
 =
 
-846,10
+769,00
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures.
 
 3
+
+632.111.723.1
 
 Tarif douanier suisse
 
@@ -471,6 +486,8 @@ ex
 3.33c
 10.20c
 
+632.111.723.1
+
 Taux des contributions à l'exportation de produits agricoles de base
 
 Numéro du tarif des douanes
@@ -538,6 +555,8 @@ A l’état de sirop
 
 5
 
-Tarif douanier suisse
+632.111.723.1
 
 6
+
+Tarif douanier suisse
