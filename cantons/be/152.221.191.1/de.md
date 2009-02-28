@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/180801/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/180802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32100"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ Direktionsverordnung
 über die Delegation von Befugnissen der Bau-, Verkehrs- und
 Energiedirektion (DelDV BVE)
 Die Bau-, Verkehrs- und Energiedirektion des Kantons Bern,
-gestützt auf
-Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) [BSG 153.01], Artikel 2 Absatz 3,
-Artikel 14 Absatz 1 Buchstabe b und Artikel 19 Buchstabe b der Personalverordnung vom 18. Mai 2005
-(PV) [BSG 153.011.1] und Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die Steuerung
-von Finanzen und Leistungen (FLV) [BSG 621.1],
+gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG) [BSG 153.01], Artikel
+2 Absatz 3, Artikel 14 Absatz 1 Buchstabe b und Artikel 19 Buchstabe b der Personalverordnung vom 18.
+Mai 2005 (PV) [BSG 153.011.1] und Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die
+Steuerung von Finanzen und Leistungen (FLV) [BSG 621.1],
 beschliesst:
 1. Geltungsbereich
 Art. 1
@@ -80,8 +79,8 @@ die Bewilligung von unbezahltem Urlaub (Art. 157 Abs. 1 PV).
 
 für die Anordnung von Pikettdienst (Art. 118 PV).
 3. Ausgabenbefugnisse
-
 Art. 4
+
 Delegation an Ämter
 Die Generalsekretärin oder der Generalsekretär und die Amtsvorsteherinnen und Amtsvorsteher
 bewilligen
@@ -109,8 +108,8 @@ Art. 5
 Delegation an weitere Organisationseinheiten
 1 Unter Vorbehalt der nachfolgenden Absätze bewilligen die Vorsteherinnen und Vorsteher der
 
-Abteilungen des Generalsekretariats, des Amtes für Grundstücke und Gebäude, des
-Wasserwirtschaftsamtes sowie der Abteilungen und Oberingenieurkreise des Tiefbauamtes
+Abteilungen des Generalsekretariats, des Amtes für Grundstücke und Gebäude, des Amtes für Wasser
+und Abfall [Fassung vom 5. 12. 2008] sowie der Abteilungen und Oberingenieurkreise des Tiefbauamtes
 a
 
 einjährige neue einmalige Ausgaben bis 20 000 Franken,
@@ -178,11 +177,14 @@ Diese Verordnung findet auch Anwendung auf im Zeitpunkt ihres Inkrafttretens hä
 Anstellungsverfahren.
 Art. 7
 Inkrafttreten
-
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 Bern, 18. April 2007
+
 Die Bau-, Verkehrs- und Energiedirektorin:
 Egger-Jenzer
 Anhang
 18.4.2007 DV
 BAG 07–45, in Kraft am 1. 7. 2007
+Änderungen
+5.12.2008 DV
+BAG 09–5, in Kraft am 1. 3. 2009

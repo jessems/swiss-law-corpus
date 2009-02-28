@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191.1"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/180801/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/180802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32100"
 format: "pdf"
 ---
@@ -112,9 +112,9 @@ Art. 5
 Délégation à d’autres unités d’organisation
 1 Sous réserve des dispositions prévues aux alinéas suivants, les chefs et cheffes des services du
 
-Secrétariat général, de l’Office des immeubles et des constructions, de l’Office de l’économie hydraulique
-ainsi que des services et des arrondissements d’ingénieur en chef de l’Office des ponts et chaussées
-autorisent:
+Secrétariat général, de l’Office des immeubles et des constructions, de l’Office des eaux et des déchets
+[Teneur du 5. 12. 2008] ainsi que des services et des arrondissements d’ingénieur en chef de l’Office des
+ponts et chaussées autorisent:
 a
 
 les dépenses nouvelles uniques annuelles et inférieures ou égales à 20 000 francs,
@@ -191,3 +191,6 @@ transports et de l’énergie: Egger-Jenzer
 Appendice
 18.4.2007 OD
 ROB 07–45; en vigueur dès le 1. 7. 2007
+Modification
+5.12.2008 OD
+ROB 09–5; en vigueur dès le 1. 3. 2009
