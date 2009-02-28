@@ -1,309 +1,311 @@
 ---
 jurisdiction: "GL"
 number: "IV B/51/6"
-title: "Reglement für die kantonalen Lehrabschluss- und Zwischenprüfungen"
+title: "Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34710/de"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/243004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7000"
 format: "pdf"
 ---
 
 IV B/51/6
-Reglement für die kantonalen Lehrabschluss- und
-Zwischenprüfungen
-(Vom 28. September 1981)
+Reglement über die Qualifikationsverfahren in der
+beruflichen Grundbildung
+Vom 3. März 2009 (Stand 1. März 2009)
 
-Der Regierungsrat,
-gestützt auf Artikel 27 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung1),
-beschliesst:
-
-I. Organisation
+(Erlassen von der Berufsbildungskommission am 3. März 2009)
 Art. 1
-Aufgabe der Fachstelle für Berufsbildung
-Die Fachstelle für Berufsbildung (Fachstelle) organisiert in Zusammenarbeit
-mit der Fachkommission für gewerbliche Berufe (Fachkommission) die Prüfungen.
+
+Wahl der Prüfungsgremien
+
+Die Berufsbildungskommission wählt die Prüfungsleitung
+a.
+der Gesundheitsberufe,
+b.
+der Berufe Kaufmann/Kauffrau und Detailhandel,
+c.
+der gewerblichen und industriellen Berufe.
+2
+Die Prüfungsleitung schlägt nach Anhörung der Organisationen der
+Arbeitswelt und der Berufsfachschulen Chefexperten/Chefexpertinnen, Experten/Expertinnen zur Wahl vor. Die Wahl erfolgt durch die Berufsbildungskommission.
+3
+Als Experten wählbar sind ausgebildete Berufsleute, Lehrpersonen der
+Berufsfachschulen oder weitere Fachpersonen.
+1
+
 Art. 2
-Prüfungstermine
-1 Lehrabschlussprüfungen finden jährlich im Frühling und im Herbst statt.
-Über Ausnahmen entscheidet die Fachstelle.
-2 Die Fachstelle legt den Zeitpunkt der Zwischenprüfungen fest.
+
+Prüfungsleitung
+
+Sie organisiert die Lehrabschlussprüfungen und ist für die Aufgebote, die
+Räumlichkeiten und das Prüfungsmaterial zuständig.
+2
+Sie erlässt eine Prüfungswegleitung.
+3
+Sie erstellt einen Prüfungsbericht zuhanden der Berufsbildungskommission.
+1
 
 Art. 3
-Anmeldung, Zulassung
-1 Die Fachstelle gibt die Anmeldetermine zur jeweiligen Prüfung im Amts-
 
-blatt bekannt.
+Prüfungsexperten
+
+Die Chefexperten sind für die Durchführung der Prüfungen sowie für die
+fachlich korrekte Beurteilung verantwortlich. Die in den Verordnungen über
+die berufliche Grundbildung beziehungsweise den Reglementen über die
+Ausbildung und die Lehrabschlussprüfung festgelegten Vorgaben sind einzuhalten.
 2
-Die Anmeldung hat auf einem durch die Fachstelle zur Verfügung gestellten Formular zu erfolgen.
-3 Verspätete Anmeldungen werden nicht mehr berücksichtigt.
-4 Über die Zulassung zu den Prüfungen entscheidet die Fachstelle aufgrund
-der gesetzlichen Bestimmungen.
-Art. 4
-Gesuche um Verschiebung der Prüfung
-Gesuche um Verschiebung der Prüfung sind schriftlich an die Fachstelle zu
-richten und müssen von beiden Vertragsparteien unterschrieben sein.
-1)
+Die Chefexperten achten auf eine ausgewogene und nach den Richtlinien
+der Schweizerischen Berufsbildungsämterkonferenz ausgerichtete Notengebung.
+3
+Die Experten protokollieren den Prüfungsablauf und die Prüfungsergebnisse.
+4
+Die Experten dürfen keine Resultate bekannt geben und unterstehen der
+Schweigepflicht.
+5
+Sie können von der Prüfungsleitung zum Besuch von Weiterbildungskursen
+verpflichtet werden.
+1
 
-GS IV B/51/1
-
-7. 5. 2006 –30/31
+SBE XI/2 110
 
 1
 
 IV B/51/6
+Art. 4
 
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
+Prüfungstermine
+
+Die Lehrabschlussprüfungen werden in der Regel einmal jährlich durchgeführt.
+1
 
 Art. 5
-Prüfungsprogramm
-Die Fachstelle stellt nach den Vorschriften des BBT das Prüfungsprogramm
-zusammen, aus dem alle Prüfungstermine, -lokale und -experten ersichtlich
-sind.
-Art. 6 *
-Zutritt
-Zu den Prüfungen haben ausser den Mitgliedern der Berufsbildungskommission nur diejenigen Personen Zutritt, die unmittelbar damit zu tun haben
-(Prüflinge, Experten, Leiter). Für Ausnahmebewilligungen ist die Fachstelle
-zuständig.
-Art. 7
-Prüfungsarbeiten
-1 Die Fachstelle sorgt dafür, dass die Arbeiten der praktischen Prüfungen
 
-öffentlich ausgestellt werden.
-2
-Nach der Ausstellung stehen die Arbeiten der praktischen Prüfung den
-Lehrlingen zur Verfügung.
-3 Über Ausnahmen entscheidet die Fachkommission.
-Art. 8
-Fähigkeitszeugnisse
-Die Fähigkeitszeugnisse mit dem dazugehörenden Notenblatt werden von
-der Fachstelle dem Lehrmeister zugestellt.
-Art. 9 *
-Nichtbestehen der Prüfung
+Zulassung zur Prüfung
+
+Über die Zulassung zur Prüfung beim nicht formalisierten Erwerb der beruflichen Grundbildung gemäss Artikel 17 Absatz 5 des Bundesgesetzes über
+die Berufsbildung entscheidet die Fachstelle Berufsbildung.
 1
-Wenn die Prüfung nicht bestanden wurde, erhalten der Lehrmeister und
-der Prüfling von der Fachstelle schriftlichen Bericht.
+
+Art. 6
+
+Anmeldung
+
+Die Lehrbetriebe sind verpflichtet, die Lernenden zur Lehrabschlussprüfung anzumelden.
 2
-Die Prüfungsarbeit wird nicht ausgehändigt und bleibt bis zum Ablauf der
-Beschwerdefrist zur Verfügung der Fachkommission. Vorbehalten bleiben
-die Bestimmungen des Verwaltungsrechtspflegegesetzes1) über das Recht
-auf Akteneinsicht.
+Kandidatinnen und Kandidaten, welche die Prüfung nach den Artikeln 31
+und 32 der Verordnung zum Bundesgesetz über die Berufsbildung ablegen,
+haben sich selbst zur Prüfung anzumelden.
+3
+Die Fachstelle Berufsbildung gibt die Anmeldetermine im Amtsblatt bekannt.
+1
+
+Art. 7
+
+Zuweisung
+
+Die Fachstelle weist Kandidatinnen und Kandidaten, für welche im Kanton
+Glarus keine Prüfung durchgeführt wird, den Prüfungsleitungen oder den
+entsprechenden Institutionen anderer Kantone zu.
+2
+Sie entscheidet in Absprache mit der entsprechenden Prüfungsleitung über
+die Verschiebung von Prüfungen.
+1
+
+Art. 8
+
+Prüfungsaufgebot
+
+Die Lernenden werden durch die Prüfungsleitung oder die Chefexperten
+spätestens vier Wochen vor dem ersten Prüfungstermin aufgeboten. Im Aufgebot müssen die Experten, die Prüfungstermine und Prüfungsorte ersichtlich sein. Zudem muss dem Aufgebot eine Wegleitung beigefügt sein.
+2
+Lernende, die in einem anderen Kanton die Prüfung ablegen müssen, werden durch die zuständige Instanz des betreffenden Kantons aufgeboten.
+1
+
+Art. 9
+
+Prüfungsmaterial und Prüfungslokal
+
+Der Lehrbetrieb hat den Lernenden das Material für die Prüfungsarbeit, die
+Maschinen und Werkzeuge sowie einen geeigneten Arbeitsraum unentgeltlich zur Verfügung zu stellen.
+2
+Wird die Prüfung nicht in den Räumlichkeiten des Lehrbetriebes durchgeführt, so hat der Lehrbetrieb für allfällige Materialkosten, für die Benützung
+von Maschinen und Werkzeugen sowie für die Lokalmiete aufzukommen.
+Die Fachstelle stellt den Lehrbetrieben dafür Rechnung.
+1
+
+2
+
+IV B/51/6
+Kandidatinnen und Kandidaten ohne Lehrvertrag haben die Kosten gemäss
+Absatz 2 selber zu tragen.
+3
 
 Art. 10
-Wiederholung der Prüfung
-Die Wiederholung der Prüfung richtet sich nach Artikel 44 des Bundesgesetzes über die Berufsbildung bzw. nach Artikel 36 der Verordnung über die
-Berufsbildung.
-1)
 
-2
+Prüfungsanforderungen
 
-GS III G/1
+Die Prüfungsanforderungen richten sich nach den Vorschriften der Verordnungen über die berufliche Grundbildung beziehungsweise den Reglementen über die Ausbildungs- und Lehrabschlussprüfungen der betreffenden
+Berufe.
+1
 
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
-
-IV B/51/6
-
-II. Fachkommission
 Art. 11
-Aufgabe der Fachkommission
+
+Ablehnung von Experten
+
+Liegen wichtige Gründe vor, kann eine Kandidatin oder ein Kandidat oder
+der Lehrbetrieb einen Experten ablehnen. Ein solches Begehren ist innert
+zehn Tagen nach Erhalt des Prüfungsaufgebotes schriftlich und begründet
+bei der Fachstelle einzureichen.
 1
 
-Die Fachkommission ist dafür besorgt, dass die Prüfungen objektiv erfolgen. Sie trifft, zusammen mit der Fachstelle, die nötigen Vorkehrungen.
-2 Die Fachkommission ernennt die Experten.
-Art. 12 *
-Leiter
-Die Mitglieder der Fachkommission und die Fachstelle übernehmen als Leiter einzelne Prüfungsgruppen zur Betreuung.
-Art. 13 *
-Widerhandlungen
-Der Leiter hat das Recht, bei Widerhandlungen gegen die Prüfungsbestimmungen, zusammen mit den zuständigen Experten, die Prüfung abzubrechen.
-Art. 14 *
-Pflichten der Leiter
-Die Leiter haben die Pflichten der Experten zu beachten, insbesondere die
-Vorschriften der Artikel 18 und 21.
-Art. 15 *
-Pflichtenheft
-Die weitern Aufgaben der Leiter werden von der Fachkommission und von
-der Fachstelle in einem Pflichtenheft festgelegt.
+Art. 12
 
-III. Experten
-Art. 16
-Ernennung
+Widerhandlung gegen die Prüfungsordnung
+
+Bei grobem Verstoss gegen die Prüfungsbestimmungen, wie die Benützung von unerlaubten Hilfsmitteln, das Nichtbefolgen von Weisungen der
+Experten, die Inanspruchnahme fremder Hilfe oder unredliches Verhalten,
+wird der betreffende Kandidat von der Prüfung ausgeschlossen. In diesem
+Fall gilt die Prüfung als nicht bestanden.
+2
+Die Fachstelle entscheidet, ob die Prüfung ganz oder teilweise wiederholt
+werden muss.
 1
 
-Als Experten werden nach Rücksprache mit den Berufsverbänden und der
-Kantonalen gewerblichen Berufsfachschule von der Fachkommission gut
-ausgewiesene Fachleute bestimmt.
-2 Berufsfachschullehrer können als Experten beigezogen werden, jedoch
-nicht für die von ihnen unterrichteten Lehrlinge.
+Art. 13
+
+Krankheit, Unfall oder Fernbleiben von der Prüfung
+
+Lernende, die wegen Krankheit, Unfall oder aus anderen wichtigen Gründen nicht an der Prüfung teilnehmen können, haben dies unverzüglich der
+Prüfungsgleitung zu melden. Bei Krankheit und Unfall ist ein Arztzeugnis einzureichen.
+2
+Beim Fernbleiben von der Prüfung ohne wichtigen Grund gilt diese als abgelegt und nicht bestanden.
 3
-Die Experten können von der Fachstelle zum Besuch von Kursen angehalten werden.
-7. 5. 2006 –30/31
+Über Form und Umfang der Wiederholung sowie über eine allfällige
+Kostenbeteiligung entscheidet die Fachstelle.
+1
+
+Art. 14
+
+Prüfungserleichterungen und Dispensationen
+
+Die Fachstelle entscheidet über die Gewährung von Prüfungserleichterungen und Dispensation von einzelnen Prüfungsfächern.
+1
 
 3
 
 IV B/51/6
+Art. 15
 
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
+Lernende mit Behinderung
 
-Art. 17 *
-Prüfungsvorbereitung
-Die Experten haben zusammen mit den zuständigen Leitern ihr Prüfungsressort vorzubereiten und die nötigen Massnahmen zu treffen.
-Art. 18 *
-Ausstand
-Der Experte darf seine eigenen Lehrlinge nicht prüfen. Im Übrigen richtet
-sich der Ausstand nach dem Verwaltungsrechtspflegegesetz.
-Art. 19
-Aufzeichnungen, Berichterstattung
-1 Die Experten machen über den Verlauf der einzelnen Prüfungen Aufzeich-
-
-nungen und halten diese zur Verfügung der Fachkommission.
-2 Sie erstatten über Kandidaten, welche die Mindestanforderungen nicht
-erfüllen, einen schriftlichen Bericht.
-Art. 20 *
-Fraglicher Prüfungserfolg
-Wenn der Prüfungserfolg in Frage steht, ist der Leiter sofort zu orientieren.
-Dieser kann nötigenfalls weitere Experten beiziehen.
-Art. 21
-Prüfungsresultat
+Lernende mit einer Behinderung können eine Prüfungserleichterung beanspruchen. Ein entsprechendes Gesuch ist zu begründen und mit der Prüfungsanmeldung, unter Beilage von Arztzeugnissen oder Gutachten, bei der
+Fachstelle einzureichen.
 1
 
-Die Prüfungsnoten sind vertraulich zu behandeln. Die Experten dürfen
-keine Noten bekanntgeben.
-2
-Die Fachstelle ermittelt das Prüfungsresultat aus den einzelnen Fachnoten.
-Art. 22
-Schlusssitzung
-1 Nach den Prüfungen findet für die Experten, zusammen mit der Fachkom-
+Art. 16
 
-mission, der Fachstelle und den Fachlehrern, eine Schlusssitzung zur Besprechung des Prüfungsverlaufes statt.
-2 Die Berichterstattung ist für mindestens einen Experten pro Berufsgruppe
-obligatorisch und muss, sofern an der Sitzung nicht teilgenommen werden
-kann, schriftlich erfolgen.
-3 Über diese Sitzung führt die Fachstelle ein Protokoll.
+Prüfungsergebnis
+
+Die Fachstelle ermittelt aus den einzelnen Fachnoten das Prüfungsergebnis.
+2
+Sie teilt den Entscheid über das Nichtbestehen der Prüfung den Kandidatinnen und Kandidaten mit einer beschwerdefähigen Verfügung mit und entscheidet bezüglich Einsichtnahme in Prüfungsunterlagen.
+1
+
+Art. 17
+
+Grenzfälle
+
+Die Fachstelle entscheidet zusammen mit der Prüfungsleitung und den
+Chefexperten bei Grenzfällen über das Bestehen der Prüfung.
+1
+
+Art. 18
+
+Übergabe der Prüfungsausweise
+
+Der Lehrbetrieb überreicht den Lernenden das eidgenössische Fähigkeitszeugnis oder das eidgenössische Berufsattest sowie den Notenausweis.
+2
+Findet eine Abschlussfeier statt, werden die Prüfungsausweise den
+Lernenden dort überreicht.
+1
+
+Art. 19
+
+Lehrabschlussfeier
+
+Die Prüfungsleitungen können für ihre Berufsgruppe eine Lehrabschlussfeier organisieren, anlässlich derer die Prüfungsresultate bekannt gegeben
+werden.
+2
+Die Fachstelle kann diese Feiern mit einer Pauschale unterstützen.
+1
+
+Art. 20
+
+Auszeichnung
+
+Kandidatinnen und Kandidaten, die eine Gesamtnote von 5,3 oder höher
+erzielen, erhalten von der Fachstelle eine Auszeichnung und werden namentlich erwähnt.
+1
+
+Art. 21
+
+Prüfungsarbeiten
+
+Prüfungsarbeiten sind Eigentum des Lehrbetriebes. Sie bleiben jedoch bis
+zum Eintritt der Rechtskraft des Prüfungsentscheides in der Obhut der Prüfungsleitung oder der Chefexperten. Danach kann die Prüfungsarbeit innert
+zwei Monaten abgeholt werden.
+2
+Schriftliche Prüfungsarbeiten werden nicht zurückerstattet. Sie müssen
+mindestens drei Monate oder bis zum Abschluss einer allfälligen Beschwerde aufbewahrt werden.
+1
+
 4
 
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
-
 IV B/51/6
+Art. 22
 
-IV. Lehrmeister
-Art. 23
-Anmeldepflicht
-Der Lehrmeister ist für die rechtzeitige Anmeldung seines Lehrlings zur
-Lehrabschlussprüfung besorgt.
-Art. 24
-Ablehnung von Experten
-Will ein Lehrmeister Experten ablehnen, so muss dieses Begehren fünf Tage
-nach Erhalt des Prüfungsprogrammes schriftlich und begründet bei der
-Fachstelle zuhanden der Fachkommission eingereicht werden.
-Art. 25
-Prüfungsmaterial, Arbeitsraum
-Der Lehrmeister hat seinem Lehrling das Material für die Prüfungsarbeit,
-das erforderliche Werkzeug, Maschinen und Arbeitsraum unentgeltlich zur
-Verfügung zu stellen oder dafür eine entsprechende Vergütung zu entrichten.
-Art. 26 *
-Übergabe des Fähigkeitszeugnisses
-1 Der Lehrmeister übergibt seinem Lehrling das ihm von der Fachstelle zu-
+Wiederholungen
 
-gestellte Fähigkeitszeugnis und das dazu gehörende Notenblatt am Ende
-der vertraglichen Lehrzeit.
-2 Findet eine Abschlussfeier statt, wird das Fähigkeitszeugnis und das dazu
-gehörende Notenblatt den Lernenden an dieser Feier ausgehändigt.
-
-V. Prüflinge
-Art. 27
-Ablehnen von Experten
-Will ein Prüfling Experten ablehnen, so muss dieses Begehren fünf Tage
-nach Erhalt des Prüfungsprogrammes schriftlich und begründet bei der
-Fachstelle zuhanden der Fachkommission eingereicht werden.
-Art. 28
-Besichtigung der Prüfungswerkstatt
-Der Prüfling hat das Recht, die Prüfungswerkstatt und deren Einrichtung,
-gemäss Hinweis im Prüfungsprogramm, zu besichtigen.
-7. 5. 2006 –30/31
-
-5
-
-IV B/51/6
-
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
-
-Art. 29
-Einhaltung von Terminen
-Die Prüflinge haben Termine und weitere Angaben laut Prüfungsprogramm
-sowie die Weisungen der Experten zu befolgen. Bei schuldhaft verpassten
-Terminen können keine Nachprüfungen gewährt werden.
-Art. 30
-Erledigung der Prüfungsarbeit
-Der Prüfling ist gehalten, die Prüfungsaufgabe ohne Mithilfe von Drittpersonen in der zugewiesenen Prüfungswerkstatt mit dem zur Verfügung gestellten Material zu lösen.
-Art. 31
-Prüfungsurlaub bei Militärdienst
-Prüflinge, die im Militärdienst sind, müssen für die Prüfungstage um Urlaub
-nachsuchen. Als Beleg dient das ihnen zugestellte Prüfungsprogramm. Die
-ausgewiesenen Bahnauslagen werden ihnen vom Kanton entschädigt.
-Art. 32
-Kosten bei ausserkantonaler Prüfung
-Prüflinge, die ausserhalb des Kantons die Prüfung ablegen müssen, haben
-vom Kanton Anspruch auf Entschädigung der Bahn- und allfälligen Übernachtungskosten. Der Prüfling stellt der Fachstelle Rechnung.
-Art. 33
-Vergütung von Schäden
+Hat ein Kandidat oder eine Kandidatin die Prüfung nicht bestanden, kann
+diese in der Regel frühestens anlässlich der nächsten ordentlichen Prüfungssession wiederholt werden.
+2
+Die Prüfung kann höchstens zweimal wiederholt werden.
 1
 
-Schäden, die Prüflinge oder Experten an Maschinen und Räumlichkeiten
-verursachen, hat der Kanton bzw. der organisierende Verband zu vergüten.
-2 Sind Schäden absichtlich oder grobfahrlässig verursacht worden oder auf
-mangelhafte Ausbildung des Lehrlings zurückzuführen, so steht dem Kanton oder dem Verband der Rückgriff auf die Fehlbaren zu.
-Art. 34
-Widerhandlungen
-1 Bei Widerhandlungen gegen die Prüfungsbestimmungen wird die Prüfung
-annulliert. In einem solchen Fall hat der Prüfling für die entstandenen
-Kosten aufzukommen.
-2
-Zur Prüfung kann frühestens nach einem halben Jahr wieder angetreten
-werden.
+Art. 23
 
-6
-
-Kantonale Lehrabschluss- und Zwischenprüfungen – R
-
-IV B/51/6
-
-Art. 35
-Ausstellung der Prüfungsarbeiten
-1 Bei bestandener Prüfung ist der Prüfling verpflichtet, seine Prüfungsarbeit
-zur Ausstellung nach Artikel 7 zur Verfügung zu stellen.
-2
-Der Prüfling hat auch die Möglichkeit, im Einverständnis mit der Fachstelle, berufliche Freizeitarbeiten auszustellen.
-
-VI. Rechtsschutz
-Art. 36 *
-Der Rechtsschutz richtet sich nach Artikel 8 a des Einführungsgesetzes zum
-Bundesgesetz über die Berufsbildung1).
-
-VII. Schlussbestimmungen
-Art. 37
 Zwischenprüfungen
-Die Bestimmungen dieses Reglementes gelten sinngemäss für die Zwischenprüfungen.
-Art. 38
-Nicht erfasste Fälle
-Über alle von diesem Reglement nicht erfassten Fälle entscheidet nach den
-Bestimmungen des Einführungsgesetzes über die Berufsbildung die Fachkommisssion oder die Fachstelle.
-Art. 39
+
+Auf Antrag einer Lehrvertragspartei oder bei Bedarf kann die Fachstelle eine Zwischenprüfung anordnen.
+2
+Wird die Zwischenprüfung vom Lehrbetrieb beantragt, hat dieser die Prüfungskosten zu übernehmen.
+1
+
+Art. 24
+
+Taggelder
+
+Die Höhe der Entschädigungen an die Prüfungsleiter und Prüfungsexperten
+für die Mitwirkung an der Lehrabschlussprüfung richtet sich nach den vom
+Regierungsrat festgelegten Ansätzen.
+1
+
+Art. 25
+
+Rechtsmittel
+
+Entscheide der Fachstelle aufgrund dieses Reglements können innert zehn
+Tagen mit Beschwerde beim Departement Bildung und Kultur angefochten
+werden.
+1
+
+Art. 26
+
 Inkrafttreten
-Dieses Reglement tritt auf den 1. Januar 1982 in Kraft und ersetzt das
-Reglement vom 22. November 1971 für die kantonalen Lehrabschluss- und
-die Zwischenprüfungen.
-Änderungen des Reglementes:
-RR 28. März 1989 (SBE 4. Bd. Heft 1 S. 13)
-Art. 6, 9 Abs. 2, 12, 13, 14, 15, 17, 18, 20
-Titel vor Art. 36, Art. 36 in Kraft ab sofort
-RR 7. Juni 2005 (SBE 9. Bd. Heft 4 S. 232)
-Art. 26 bisheriger Text zu Abs. 1, Abs. 2 (n) in Kraft ab 1. Juli 2005
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 1, 2, 3 Abs. 1, 2 und 4, 4, 5, 6, 7 Abs. 1, 8, 9 Abs. 1, 11 Abs. 1, 12, 15, 16,
-21 Abs. 2, 22 Abs. 1 und 3, 24, 26 Abs. 1, 27, 32, 35 Abs. 2, 38 in Kraft ab LG 7. Mai 2006
-1) Nach Änderung des EG durch die LG vom 7. Mai 1995 Artikel 8 b
 
-7. 5. 2006 –30/31
+Dieses Reglement tritt am 1. März 2009 in Kraft und ersetzt das Reglement
+vom 28. September 1981 für die kantonalen Lehrabschluss- und Zwischenprüfungen.
+1
 
-7
+5
