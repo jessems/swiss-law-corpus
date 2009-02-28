@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.27"
 title: "Convention collective de travail pour le métier d’installateur en chauffage, ventilation et climatisation, ainsi que pour le métier d’isoleur, dans le canton de Genève"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/171664/fr"
+version: "2009-03-01"
+source: "https://www.lexfind.ch/tolv/171667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31056"
 format: "pdf"
 ---
@@ -152,34 +152,30 @@ première année de service, durant 90 jours de la deuxième à la cinquième an
 – pendant que le travailleur participe, avec l’accord de l’employeur, à un service d’aide à l’étranger ordonné par l’autorité fédérale.
 Après le temps d’essai, conformément à l’article 336 d CO, le travailleur n’a pas le droit de résilier le contrat si un supérieur dont il est en mesure d’assumer les fonctions ou l’employeur
 lui-même se trouve empêché pour un des motifs indiqués à l’alinéa ci-dessus et qu’il incombe audit travailleur d’assurer le remplacement.
-Sont réservés au surplus les articles 336 c, alinéas 2 et 3, et 337 d CO.
+Sont réservés au surplus les articles 336c, alinéas 2 et 3, et 337d CO.
 Art 2.06 Pause
 Une pause de 10 minutes est accordée le matin à 9 h sur le lieu de travail.
 
 III. SALAIRES ET INDEMNITÉS DIVERSES
-Art. 3.01(2) Salaires
+Art. 3.01(3) Salaires
 Le salaire est payé à l’heure. Il est fixé, au plus tard, après un mois d’essai. Si un accord n’intervient pas, les salaires minimaux indiqués ci-après sont obligatoirement applicables.
 Les salaires minimaux sont fixés comme suit :
 A) Monteur
+
+28,33 F
+
 B) Monteur
 
-27,53 F
-26,77 F
+27,55 F
 
-B) 1 re année après l’apprentissage
-
-25,68 F
-
-B) 2 e année après l’apprentissage
-
-26,20 F
-
+B) 1 re année après l’apprentissage 26,42 F
+B) 2 e année après l’apprentissage 26,96 F
 C) Aide-monteur
 
-23,51 F
+24,19 F
 
-(Valeur au 01.01.2008)
-Les salaires réels sont augmentés de 90 F par mois (pour un travail à temps complet) ou de 0,52 F de l’heure dès le1 er janvier 2008.
+(Valeur au 01.01.2009)
+Les salaires réels sont augmentés de 120 F par mois (pour un travail à temps complet) ou de 0,69 F de l’heure dès le 1 er janvier 2009.
 Si pour une raison valable un monteur ne pouvait exécuter un travail suffisant, le salaire serait établi par la Commission paritaire prévue à l’article 6.01.
 Le travail à la tâche est interdit. Des dérogations à ce principe peuvent être admises par la Commission paritaire.
 Aucune dérogation de salaire ne peut intervenir si les travailleurs au montage doivent occasionnellement travailler à l’atelier ou au magasin.
@@ -216,7 +212,7 @@ remplaçant.
 Art. 3.05 Indemnités de déplacement et de repas
 Déplacement dans le canton de Genève :
 Le déplacement dans un rayon de 4 kms autour de l’entreprise ne donne lieu à aucune indemnisation.
-Au delà de cette distance, en application de l’alinéa 2 de l’article 327 a du code des obligations , un montant forfaitaire de 15 F par jour de travail est alloué, au titre d’indemnisation du
+Au delà de cette distance, en application de l’alinéa 2 de l’article 327a du code des obligations , un montant forfaitaire de 15 F par jour de travail est alloué, au titre d’indemnisation du
 déplacement, à tout travailleur et quel que soit l’emplacement du chantier, pour autant que la durée du travail y soit supérieure à 5 heures. Un déplacement de durée inférieure donne
 droit à une indemnité kilométrique globale de 0,60 F.
 L’indemnisation n’est pas due lorsque le repas est fourni par l’entreprise.
@@ -259,10 +255,10 @@ Art. 3.09 Rémunération des apprentis
 Bien que les conditions de travail des apprentis soient réglées exclusivement par leur contrat d’apprentissage, les parties contractantes invitent les maîtres d’apprentissage à appliquer
 les conditions de rémunération qui leur sont recommandées par l’association patronale signataire de la présente convention.
 Art. 3.11 Indemnités à raison de longs rapports de travail
-En application des dispositions de l’article 339 d CO, les prestations de l’assurance professionnelle complémentaire à l’AVS (assurance 2 e pilier) prévue à l’article 4.09 (CCT)
-remplacent l’indemnité à raison de longs rapports de travail visée aux articles 339 b et 339 c CO.
+En application des dispositions de l’article 339d CO, les prestations de l’assurance professionnelle complémentaire à l’AVS (assurance 2 e pilier) prévue à l’article 4.09 (CCT) remplacent
+l’indemnité à raison de longs rapports de travail visée aux articles 339b et 339c CO.
 Art. 3.12 Habits de travail
-En application des dispositions de l’article 327 a CO, l’employeur fournit au travailleur les habits de travail nécessaires. Après le temps d’essai, l’employeur met, en principe, à sa
+En application des dispositions de l’article 327a CO, l’employeur fournit au travailleur les habits de travail nécessaires. Après le temps d’essai, l’employeur met, en principe, à sa
 disposition, tous les six mois, une salopette ou un équipement de sécurité – non obligatoire selon la législation – d’un montant équivalent.
 En aucun cas, cette prestation de l’employeur ne peut être remplacée par le versement d’une indemnité, ni par la remise de bons négociables.
 Le nettoyage et l’entretien de ces vêtements de travail appartiennent au travailleur.
@@ -271,10 +267,10 @@ Principe
 L’employeur verse au travailleur, dans la règle en fin d’année, une allocation (13e salaire) équivalant à une fraction des salaires payés par ledit employeur pour les heures effectives de
 travail au cours des douze derniers mois.
 Imputations
-Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322 d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13e salaire) à
-concurrence de leur montant.
+Les rétributions spéciales, que l’employeur est tenu de verser au travailleur au sens de l’article 322 d, alinéa 1 er, CO, peuvent être imputées sur l’allocation de fin d’année (13 e salaire)
+à concurrence de leur montant.
 Versement « prorata temporis »
-En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire)est effectué « prorata temporis ».
+En cas de cessation des rapports de travail, le versement de l’allocation de fin d’année (13e salaire) est effectué « prorata temporis ».
 Quotité
 La fraction des salaires à prendre en considération est de 8,33% dès l’allocation de décembre 2002.
 Maladie de longue durée
@@ -783,7 +779,6 @@ de l’accident.
 En outre, l’assurance prend en charge les heures perdues lors d’accidents bagatelles.
 b) Assurance frais médicaux, pharmaceutiques et d’hospitalisation
 L’affiliation à l’assurance-maladie collective de la métallurgie du bâtiment en Suisse romande (SPAM) pour l’assurance de base est recommandée pour tous les travailleurs liés
-
 par la présente convention collective pour autant qu’ils résident sur territoire suisse.
 Les prestations sont celles prévues par la loi fédérale sur l’assurance-maladie (couverture de base).
 c) Primes
@@ -807,6 +802,7 @@ Outre les minima légaux, les prestations doivent être les suivantes :
 – rente d’orphelin : 20% de la rente d’invalidité ou de la rente annuelle de vieillesse.
 Les employeurs et les travailleurs liés par la présente convention collective sont obligatoirement affiliés à la Fondation de prévoyance de la Métallurgie du Bâtiment (FPMB) dont le
 règlement fait partie intégrante de la présente convention.
+
 Art. 4.10 Service militaire
 a) Allocations légales pour perte de gain
 La compensation de la perte de salaire résultant de l’accomplissement de service militaire obligatoire dans l’armée suisse est assurée sur la base des dispositions légales (loi
@@ -883,7 +879,6 @@ f) de ne pas consommer de boissons alcooliques pendant la durée du travail;
 g) d’avertir immédiatement son employeur s’il est empêché de se rendre à son travail;
 h) après avoir été malade ou victime d’un accident, d’avertir son employeur dans la mesure du possible 24 heures avant la reprise du travail;
 i) de respecter les règles de sécurité et d’hygiène au travail (MSST).
-
 Si un ou plusieurs travailleurs sont attribués à un chef, ils lui sont soumis et doivent suivre ses instructions. Le chef est responsable de tous les travaux de ses subalternes.
 
 VI. INSTITUTIONS PROFESSIONNELLES
@@ -906,6 +901,7 @@ En cas de suspension de paiement des prestations décidée par leur Caisse, les 
 l’année civile en cours en dérogation de l’article 4.01.
 Les statuts, règlements et décisions de la Caisse de compensation sont parties intégrantes de la présente convention collective de travail.
 Art. 6.03 Fonds de la contribution professionnelle
+
 Il est institué dans le métier une contribution professionnelle, obligatoire, à la charge de tous les travailleurs soumis à la convention collective de travail.
 Le taux de cette contribution est fixé à 1% du salaire brut effectif.
 Le montant en est retenu sur le salaire du travailleur par l’employeur qui le verse à la Caisse de compensation prévue à l’article 6.02.
@@ -984,7 +980,6 @@ Le président du Tribunal arbitral est assisté de trois juges assesseurs désig
 assesseurs travailleurs désignés par les organisations ouvrières signataires de la convention collective parmi les travailleurs assujettis à ladite convention.
 Au moment de la signature de la convention, les parties se communiqueront mutuellement la liste des trois juges assesseurs proposés par elles, à laquelle elles ajouteront deux
 suppléants.
-
 Procédure
 Sous réserve des dispositions impératives de la loi de procédure civile, le président du Tribunal arbitral établit lui-même la procédure à suivre qui doit être aussi simple que rapide.
 Dès réception d’une plainte en violation de la paix absolue du travail, il convoque sans délai le Tribunal arbitral ainsi que les représentants des parties en cause. Il fait en sorte que les
@@ -1017,33 +1012,27 @@ J 1 50.27
 Convention collective de travail pour le métier d’installateur en chauffage, ventilation et climatisation, ainsi
 que pour le métier d’isoleur, dans le canton de Genève
 
-a.
-
-ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre
-(loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les jours fériés du 10.05.1844)
-
-Modifications :
-1. n.t. : 3.01
-25.07.2007
-01.09.2007
-—
-2007 638
-—
-57
-1.
-2. n.t. : 3.01
-16.01.2008
-01.03.2008
-—
-A venir
-—
-61
-2.
-
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-09.06.2006 01.01.2007
+09.06.2006
+
+01.01.2007
+
+25.07.2007
+16.01.2008
+21.01.2009
+
+01.09.2007
+01.03.2008
+01.03.2009
+
+a. ad 2.04, 4.01d, 4.02 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de
+fête légale et les jours fériés du 10.05.1844)
+Modifications :
+1. n.t. : 3.01
+2. n.t. : 3.01
+3. n.t. : 3.01
