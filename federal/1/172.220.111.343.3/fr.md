@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE)"
 short: "O-OPers-DFAE"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20090101-fr-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20090301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20090301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.343.3
 
 (O-OPers – DFAE)
-du 20 septembre 2002 (Etat le 1er janvier 2009)
+du 20 septembre 2002 (Etat le 1er mars 2009)
 
 Le Département fédéral des affaires étrangères (DFAE),
 en accord avec le Département fédéral des finances (DFF),
@@ -79,7 +79,8 @@ Définitions
 Signification des termes utilisés dans la présente ordonnance:
 a.
 
-employés soumis à la discipline des transferts: employés du département affectés aux services de carrière et employés soumis à la discipline des transferts selon les dispositions de leur contrat de travail, qui peuvent être transférés en tout temps à un lieu d’affectation à l’étranger ou à un lieu de service à
+employés soumis à la discipline des transferts: employés du département
+affectés aux services de carrière et employés soumis à la discipline des transferts selon les dispositions de leur contrat de travail, qui peuvent être transférés en tout temps à un lieu d’affectation à l’étranger ou à un lieu de service à
 la centrale;
 
 b.
@@ -302,7 +303,7 @@ la convention se fait par voie de correspondance.
 2 Les chefs de mission effectuent sur place un contrôle de la réalisation des objectifs
 
 et en communiquent par écrit le résultat à la division politique compétente.8
-3 Les chefs de mission sont rangés dans l’échelon d’évaluation A. Dans certains cas,
+3 Les chefs de mission sont rangés dans l’échelon d’évaluation 3. Dans certains cas,
 
 dûment justifiés, l’évaluation de la division politique compétente peut diverger de
 cette appréciation. Si la personne concernée conteste l’appréciation qui lui a été
@@ -346,8 +347,8 @@ a.
 administratives;
 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
 le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
 le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 7 avril 2008 (RO 2008 1655).
@@ -389,9 +390,10 @@ doivent, en plus des conditions énumérées dans l’al. 1, avoir achevé une f
 commerciale E ou M ou pouvoir faire état d’une formation équivalente, et attester
 d’une expérience professionnelle d’au moins deux ans.
 
-5 Le chef du département peut, en vue de recruter des personnes aux aptitudes ex-
+5 Le chef du département peut, en vue de recruter des personnes aux aptitudes
 
-ceptionnelles pour le service diplomatique, déroger aux al. 1 et 2 et à l’art. 16, al. 3.
+exceptionnelles pour le service diplomatique, déroger aux al. 1 et 2 et à l’art. 16,
+al. 3.
 6 Le directeur de la DRE peut, en vue de recruter des personnes aux aptitudes excep-
 
 tionnelles pour le service consulaire, déroger aux al. 1, 3 et 4 et à l’art. 16, al. 3.
@@ -636,7 +638,8 @@ Personnel fédéral
 
 a.
 
-deux ans de classe de salaire pour les promotions jusqu’à la 20e classe de salaire;
+deux ans de classe de salaire pour les promotions jusqu’à la 20e classe de
+salaire;
 
 b.
 
@@ -655,28 +658,13 @@ Evolution du salaire
 
 1 La base de calcul de l’évolution annuelle du salaire en raison des prestations et de
 
-l’expérience est le montant maximum pour l’échelon d’évaluation A de la classe de
-salaire la plus élevée de la bande de fonction concernée.
+l’expérience est le montant maximum de la classe de salaire la plus élevée de la
+bande de fonction concernée. 18
 2 Les employés qui sont promus dans une bande de fonction supérieure reçoivent
 
 une augmentation extraordinaire de salaire. Celle-ci correspond à la moitié de la différence entre les montants maximums de l’ancienne et de la nouvelle classe de
 salaire.
-Art. 29
-
-Prime de reconnaissance
-(art. 49 OPers)
-
-1 Si l’évolution du salaire selon l’art. 28 atteint le montant maximum de l’échelon
-
-d’évaluation A de la classe la plus élevée de la bande de fonction applicable, une
-prime de reconnaissance peut être allouée lorsque les prestations correspondent à
-l’échelon d’évaluation A+ ou A++. Si, pour des raisons objectives, ce montant
-maximum ne peut être atteint, la prime de reconnaissance peut être allouée dans les
-mêmes conditions lorsque le montant maximum fixé pour l’échelon d’évaluation A
-de la classe de salaire déterminante est atteint.18
-2 Aucune prime de reconnaissance ne peut être allouée dans les limites d’une bande
-
-de fonction.
+Art. 2919
 Art. 30
 
 Conditions à remplir pour les promotions
@@ -685,12 +673,6 @@ Conditions à remplir pour les promotions
 2 L’aptitude des employés à assumer une fonction supérieure et constatée par les
 
 moyens suivants:
-
-17
-18
-
-10
-
 a.
 
 évaluation du potentiel jusqu’à la classe de salaire 30;
@@ -699,15 +681,7 @@ b.
 
 évaluation des prestations;
 
-Abrogé par le ch. I de l’O du DFAE du 8 avril 2003 (RO 2003 1019).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 c.
-
-172.220.111.343.3
 
 autres bases d’évaluation telles que les rapports d’inspection et les tests
 d’aptitude.
@@ -718,6 +692,23 @@ exercer de façon durable des fonctions relevant d’une classe de salaire plus 
 y a également besoin du service lorsqu’il est prévisible que des fonctions de cette
 nature devront prochainement être confiées à des employés affectés à une classe de
 salaire inférieure.
+
+17
+18
+19
+
+10
+
+Abrogé par le ch. I de l’O du DFAE du 8 avril 2003 (RO 2003 1019).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
+Abrogé par le ch. I de l’O du DFAE du 17 fév. 2009, avec effet au 1er mars 2009
+(RO 2009 737).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 4 Si le nombre d’employés qualifiés pour une fonction plus élevée dépasse le nom-
 
 bre de postes correspondant aux besoins du service dans cette fonction, les employés
@@ -738,7 +729,8 @@ tention du service compétent:
 a.
 
 commission de promotion I pour les employés du service diplomatique ainsi
-que pour les employés du service consulaire des classes de salaire 26 et supérieures;
+que pour les employés du service consulaire des classes de salaire 26 et
+supérieures;
 
 b.
 
@@ -758,14 +750,26 @@ la même bande de fonction que la fonction précédente.
 1bis Lorsqu’un employé est transféré à un poste affecté à une bande de fonction supérieure, une allocation de fonction peut lui être allouée, si quatre classes de salaire au
 moins séparent sa classe de salaire de la classe de salaire la plus basse de la bande de
 fonction à laquelle il a accédé. Le montant de cette allocation de fonction correspond
-à la différence entre le montant maximum de l’échelon d’évaluation A de sa classe
-de salaire et le montant maximum de l’échelon d’évaluation A de la classe de salaire
-immédiatement supérieure.19
+à la différence entre le montant maximum de sa classe de salaire et le montant
+maximum de la classe de salaire immédiatement supérieure.20
+1ter Dans les cas prévus à l’al. 1bis, le directeur de la DRE peut, à titre exceptionnel,
 
-19
+fixer une allocation de fonction d’un montant plus élevé. La somme du salaire et de
+l’allocation de fonction ne doit pas excéder le montant maximum de la classe de
+salaire la plus élevée de la bande de fonction.21
+2 Lorsque des employés sont transférés à un poste affecté à une bande de fonction
 
-Introduit par le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005
-(RO 2005 4703).
+inférieure que leur fonction précédente et si leur salaire précédent dépasse le montant maximum en fonction de l’évaluation des prestations et de l’évaluation de la
+20
+
+21
+
+Introduit par le ch. I de l’O du DFAE du 28 sept. 2005 (RO 2005 4703). Nouvelle teneur
+selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 737).
+Introduit par le ch. I de l’O du DFAE du 28 sept. 2005 (RO 2005 4703). Nouvelle teneur
+selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 737).
 
 11
 
@@ -773,15 +777,6 @@ Introduit par le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1
 
 Personnel fédéral
 
-1ter Dans les cas prévus à l’al. 1bis, le directeur de la DRE peut, à titre exceptionnel,
-
-fixer une allocation de fonction d’un montant plus élevé. La somme du salaire et de
-l’allocation de fonction ne doit pas excéder le montant maximum de l’échelon
-d’évaluation A de la plus haute classe de salaire de la bande de fonction du nouveau
-poste.20
-2 Lorsque des employés sont transférés à un poste affecté à une bande de fonction
-
-inférieure que leur fonction précédente et si leur salaire précédent dépasse le montant maximum en fonction de l’évaluation des prestations et de l’évaluation de la
 fonction, ils reçoivent le salaire précédent (sans une éventuelle allocation de fonction) et la compensation du renchérissement jusqu’au prochain transfert, mais au
 maximum pendant quatre ans, à condition que l’affectation à la nouvelle fonction ne
 soit pas fondée sur l’évaluation des prestations ou des aptitudes. Après ce délai, le
@@ -815,32 +810,29 @@ Organes chargés de l’évaluation
 (art. 53 OPers)
 
 Les organes chargés de l’évaluation des fonctions des services de carrière sont:
-a.
-
-20
 
 12
+
+a.
 
 le DFF pour les fonctions des classes de salaire 35 à 38, conformément à
 l’art. 53 OPers;
 
-Introduit par le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005
-(RO 2005 4703).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 b.
 
-le département en accord avec le DFF pour les fonctions des classes de salaire 32 à 34;
+le département en accord avec le DFF pour les fonctions des classes de
+salaire 32 à 34;
 
 c.
 
 la DRE pour les fonctions des classes de salaire 1 à 31.
 
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 Section 3
-Allocations spéciales pour les employés affectés à l’étranger21
+Allocations spéciales pour les employés affectés à l’étranger22
 Art. 36
 1 Sur demande de la représentation à l’étranger et après entente avec la division
 
@@ -875,35 +867,38 @@ d’incapacité complète de travail, jusqu’au décès;
 b.
 
 la part du salaire déterminant correspondant au degré d’invalidité selon la loi
-fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)22, en cas
+fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)23, en cas
 d’incapacité partielle de travail.
 
 2 L’employeur peut verser une prestation discrétionnaire dans les cas d’atteintes à la
 
 personne couverts par l’al. 1, let. a.
-
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-RS 832.20
-
-13
-
-172.220.111.343.3
 Art. 38
-
-Personnel fédéral
 
 Autres prestations
 (art. 63 OPers)
 
 1 L’employeur couvre les frais de guérison pour les employés affectés à l’étranger
 
-selon les principes de la LAA23 et contribue aux frais des obsèques selon l’art. 26,
+selon les principes de la LAA24 et contribue aux frais des obsèques selon l’art. 26,
 al. 4, de l’ordonnance du DFF concernant l’ordonnance du 6 décembre 2001 sur le
-personnel de la Confédération (O-OPers)24, lorsque des personnes accompagnantes
+
+22
+23
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+RS 832.20
+RS 832.20
+
+13
+
+172.220.111.343.3
+
+Personnel fédéral
+
+personnel de la Confédération (O-OPers)25, lorsque des personnes accompagnantes
 et des enfants vivant en ménage commun, souffrent d’accidents ou maladies couverts par les art. 39 et 40, pour autant qu’ils aient droit à l’allocation pour charge
 d’assistance.
 2 L’art. 27 O-OPers s’applique par analogie à la réduction ou au refus des prestations
@@ -962,26 +957,25 @@ dans les plus brefs délais possibles.
 2 Dans les cas couverts par l’al. 1, let. a et b, le département demande l’avis du ser-
 
 vice médical de l’administration et se prononce sur le rapport de causalité.
-23
-24
+
+25
 
 14
 
-RS 832.20
 RS 172.220.111.31
 
 Ordonnance sur le personnel de la Confédération – O du DFAE
 
 Chapitre 5
-... 26
+…27
 
 172.220.111.343.3
 
-Temps de travail du personnel affecté à l'étranger25
+Temps de travail du personnel affecté à l’étranger26
 
-Art. 41 à 4627
+Art. 41 à 4628
 
-... 28
+…29
 Art. 47
 
 Durée hebdomadaire de travail
@@ -1005,11 +999,10 @@ c.
 
 6 heures pour moins de 63 points d’indice.
 
-3 Les
+3 Les dispositions de l’art. 64, al. 2 et 2bis, OPers sur les jours de compensation
 
-dispositions de l’art. 64, al. 2, OPers sur les jours de compensation
-s’appliquent par analogie.
-Art. 4829
+s’appliquent par analogie.30
+Art. 4831
 
 Présence obligatoire, horaire de travail fixe
 (art. 64 OPers)
@@ -1017,21 +1010,13 @@ Présence obligatoire, horaire de travail fixe
 Les chefs des représentations à l’étranger et des bureaux de la DDC déterminent les
 heures de présence obligatoire et l’horaire de travail fixe dans leur domaine. Ils
 peuvent autoriser des dérogations pour certains employés lorsque cela se justifie.
-Art. 4930
 
-Service de permanence
-(art. 13 O-OPers)
-
-1 Les chefs des représentations à l’étranger et des bureaux de la DDC organisent en
-
-temps normal le service de permanence dans leur domaine en accord avec la DRE,
-respectivement la DDC.
-25
 26
 27
 28
 29
 30
+31
 
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
@@ -1041,17 +1026,25 @@ Abrogés par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 
 (RO 2008 4959).
 Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 
 15
 
 172.220.111.343.3
+Art. 4932
 
 Personnel fédéral
 
+Service de permanence
+(art. 13 O-OPers)
+
+1 Les chefs des représentations à l’étranger et des bureaux de la DDC organisent en
+
+temps normal le service de permanence dans leur domaine en accord avec la DRE,
+respectivement la DDC.
 2 En cas de crise et d’urgence, ils organisent de manière autonome un éventuel
 
 service de permanence élargi dans leur domaine et en informent immédiatement la
@@ -1061,57 +1054,46 @@ DRE, respectivement la DDC.
 Art. 50
 
 Horaire à la carte
-(art. 64 OPers et art. 30 à 33 O-OPers)
 
-1 Sous réserve de convention contraire, l’horaire de travail de confiance s’applique à
+(art. 64 et 64a OPers; art. 30 à 33 O-OPers)33
 
-partir de la classe de salaire 24.
+1 L’horaire de travail fondé sur la confiance s’applique à partir de la classe de salaire
+
+24.34
+1bis L’horaire de travail fondé sur la confiance peut être appliqué pour les employés
+jusqu’à la classe de salaire 23, lorsqu’ils ont droit à une indemnité forfaitaire pour
+travail de relations publiques en vertu de l’art. 103 ou lorsque des fonctions de
+conduite leur sont confiées.35
+1ter L’indemnité en espèces liée à l’horaire de travail fondé sur la confiance est
+
+calculée selon l’art. 35a O-OPers.36
 2 Les formes d’horaire de travail à la carte telles que le système des menus, l’horaire
 
-à l’année et l’horaire par groupe ne s’appliquent pas. 31
+à l’année et l’horaire par groupe ne s’appliquent pas.37
 3 Les chefs des représentations à l’étranger et des bureaux de la DDC autorisent les
 
-autres formes d’horaire de travail à la carte dans leur domaine respectif et conformément aux intérêts du service. 32
-Art. 51
+autres formes d’horaire de travail à la carte dans leur domaine respectif et conformément aux intérêts du service.38
 
-Congé sabbatique
-(art. 64 OPers et art. 34 O-OPers)
-
-1 Lorsque l’horaire fondé sur la confiance est appliqué, un congé sabbatique peut
-être convenu avec:
-
-a.
-
-les employés à partir de la classe de salaire 24, ou
-
-b.
-
-les employés jusqu’à la classe de salaire 23 lorsque des fonctions de
-conduite leur sont confiées et qu’ils ont droit à une indemnité forfaitaire
-pour le travail de relations publiques en vertu de l’art. 103. 33
-
-2 Dans les cas couverts par l’al. 1, un forfait de 100 heures par an peut être crédité
-
-sur le compte de congé sabbatique des employés.
-3 Les employés affectés à l’étranger font usage de leur congé sabbatique à l’occasion
-
-des transferts ou à la fin d’une affectation. Dans des cas particuliers, la DRE ou la
-DDC peut autoriser la prise d’un congé sabbatique à un autre moment. 34
-4 Le crédit de temps est converti en jours de congé sabbatique sur la base d’une
-
-durée hebdomadaire de travail de 41 heures.
-
-31
 32
 33
 34
+35
+36
+37
+38
 
 16
 
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur du renvoi selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur
+depuis le 1er mars 2009 (RO 2009 737).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
+Introduit par le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
+Introduit par le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
@@ -1119,20 +1101,35 @@ le 1er janv. 2009 (RO 2008 4959).
 
 Ordonnance sur le personnel de la Confédération – O du DFAE
 
+Art. 51
+
 172.220.111.343.3
 
-5 L’art. 34, al. 3 à 5, O-OPers35 demeure réservé. En cas de prolongation du délai
-prévu à l’art. 34, al. 4, O-OPers, le crédit de temps est limité à 500 heures au maximum. 36
+Congé sabbatique
+
+(art. 64 et 64a OPers; art. 34 O-OPers)39
+
+1 et 2 …40
+3 Les employés affectés à l’étranger font usage de leur congé sabbatique à l’occasion
+
+des transferts ou à la fin d’une affectation. Dans des cas particuliers, la DRE ou la
+DDC peut autoriser la prise d’un congé sabbatique à un autre moment.41
+4 Le crédit de temps est converti en jours de congé sabbatique sur la base d’une
+
+durée hebdomadaire de travail de 41 heures.
+5 En cas de prolongation du délai prévu à l’art. 34, al. 4, O-OPers, le solde horaire
+
+positif est limité à 500 heures au maximum.42
 6 Les prestations du département pendant un congé sabbatique s’orientent en fonc-
 
 tion du lieu d’affectation Berne. Les employés qui ne prennent pas de congé sabbatique à l’occasion d’un transfert ou à la fin d’une affectation peuvent demander à la
-DRE respectivement à la DDC, dans des cas motivés, la prise en charge des éventuels frais fixes au lieu d’affectation pendant la durée du congé sabbatique. 37
+DRE respectivement à la DDC, dans des cas motivés, la prise en charge des éventuels frais fixes au lieu d’affectation pendant la durée du congé sabbatique.43
 Art. 52
 
-Heures supplémentaires et heures d'appoint38
+Heures supplémentaires et heures d’appoint44
 (art. 65 OPers)
 
-1 et 2 ...39
+1 et 2 …45
 3 Les heures d’appoint et les heures supplémentaires ordonnées ou ultérieurement
 
 reconnues par les supérieurs hiérarchiques doivent être saisies par écrit et visées par
@@ -1142,41 +1139,25 @@ le supérieur.
 l’horaire de travail de confiance ne font l’objet d’aucune saisie.
 5 Les heures supplémentaires et les heures d’appoint doivent être compensées au lieu
 
-d’affectation. Elles ne peuvent pas être transférées au nouveau lieu d’affectation. 40
-Art. 53
+d’affectation. Elles ne peuvent pas être transférées au nouveau lieu d’affectation.46
 
-Jours de congé
-(art. 66 OPers)
-
-1 Les employés ont droit à 68 jours de congé au maximum. Comptent comme jours
-
-de congé le dimanche ou le jour de la semaine normalement assimilé au dimanche à
-l’étranger, ainsi que les jours fériés ordinaires.
-2 A la demande des chefs des représentations à l’étranger respectivement des bu-
-
-reaux de la DDC et en tenant compte des usages en vigueur au lieu d’affectation
-ainsi que des besoins des services, la DRE respectivement la DDC peut: 41
-
-35
-36
-37
-38
 39
 40
 41
+42
+43
+44
+45
+46
 
-a.
-
-déclarer jour de congé le jour de semaine qui correspond au dimanche au
-lieu d’affectation;
-
-b.
-
-fixer un nombre de jours de congé jusqu’au maximum indiqué à l’al. 1.
-
-RS 172.220.111.31
+Nouvelle teneur du renvoi selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur
+depuis le 1er mars 2009 (RO 2009 737).
+Abrogés par le ch. I de l’O du DFAE du 17 fév. 2009, avec effet au 1er mars 2009
+(RO 2009 737).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
@@ -1185,14 +1166,34 @@ Abrogés par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 
 (RO 2008 4959).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
 
 17
 
 172.220.111.343.3
+Art. 53
 
 Personnel fédéral
+
+Jours de congé
+(art. 66 OPers)
+
+1 Les employés ont droit à 68 jours de congé au maximum. Comptent comme jours
+
+de congé le dimanche ou le jour de la semaine normalement assimilé au dimanche à
+l’étranger, ainsi que les jours fériés ordinaires.
+2A
+
+la demande des chefs des représentations à l’étranger respectivement des
+bureaux de la DDC et en tenant compte des usages en vigueur au lieu d’affectation
+ainsi que des besoins des services, la DRE respectivement la DDC peut:47
+a.
+
+déclarer jour de congé le jour de semaine qui correspond au dimanche au
+lieu d’affectation;
+
+b.
+
+fixer un nombre de jours de congé jusqu’au maximum indiqué à l’al. 1.
 
 3 Si, d’après l’al. 2, il résulte moins de 63 jours de congé pour la représentation à
 
@@ -1208,7 +1209,7 @@ seront compensés par des congés de même durée.
 
 leur domaine du moment de la compensation. Celle-ci intervient en règle générale
 dans un délai de trois mois, mais toujours avant un transfert ou avant la fin d’une
-affectation. 42
+affectation.48
 
 Chapitre 6
 Section 1
@@ -1216,13 +1217,20 @@ Section 1
 Vacances et congés
 Autorisation
 
-Art. 5443
-Art. 5544
+Art. 5449
+Art. 5550
 
 Compétences
 (art. 67 et 68 OPers)
 
 1 Sont compétents pour l’autorisation de la prise de vacances:
+
+47
+48
+49
+50
+
+18
 
 a.
 
@@ -1232,9 +1240,23 @@ b.
 
 les chefs de mission pour les chefs de poste qui leur sont subordonnés;
 
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 c.
 
-les chefs de section pour les chefs des bureaux de la DDC qui leur sont subordonnés;
+les chefs de section pour les chefs des bureaux de la DDC qui leur sont
+subordonnés;
 
 d.
 
@@ -1246,31 +1268,14 @@ employés qui leur sont subordonnés.
 l’art. 9. Elle peut être déléguée par les organes mentionnés à l’art. 9 aux chefs des
 représentations à l’étranger et des bureaux de la DDC.
 
-42
-43
-44
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 Section 2
 Art. 56
 
-172.220.111.343.3
-
-Vacances des employés affectés à l’étranger45
+Vacances des employés affectés à l’étranger51
 Droit aux vacances
 (art. 67 OPers)
 
-1 Les employés affectés à l’étranger ont droit à:46
+1 Les employés affectés à l’étranger ont droit à:52
 
 a.
 
@@ -1279,11 +1284,13 @@ ils atteignent l’âge de 49 ans révolus;
 
 b.
 
-sept semaines de vacances à partir du début de l’année civile pendant laquelle ils atteignent l’âge de 50 ans révolus;
+sept semaines de vacances à partir du début de l’année civile pendant
+laquelle ils atteignent l’âge de 50 ans révolus;
 
 c.
 
-huit semaines de vacances à partir du début de l’année civile pendant laquelle ils atteignent l’âge de 60 ans révolus.
+huit semaines de vacances à partir du début de l’année civile pendant
+laquelle ils atteignent l’âge de 60 ans révolus.
 
 2 Le droit aux vacances est augmenté d’une semaine pour les employés dans des
 
@@ -1299,7 +1306,21 @@ aux conditions de vie très difficiles.
 
 conditions de vie, le droit aux vacances se calcule proportionnellement en fonction
 de la durée d’affectation dans les différents lieux.
-Art. 5747
+
+51
+52
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+
+19
+
+172.220.111.343.3
+Art. 5753
+
+Personnel fédéral
 
 Voyages de service et affectations prolongées à l’étranger
 (art. 67 OPers)
@@ -1315,24 +1336,7 @@ Interruption prématurée des vacances
 Si, pour des motifs de service, des employés doivent interrompre leurs vacances, la
 durée des vacances déjà prises est comptée comme congé payé jusqu’à une durée
 maximale de deux semaines, pour autant que moins de la moitié des vacances autorisées aient été prises.
-
-45
-46
-47
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-19
-
-172.220.111.343.3
 Art. 59
-
-Personnel fédéral
 
 Service militaire ou service civil
 (art. 67 OPers)
@@ -1344,20 +1348,39 @@ employés domiciliés en Suisse.
 
 Section 3
 
-Congés pour les employés affectés à l’étranger48
+Congés pour les employés affectés à l’étranger54
 
 Art. 60
 1 Un congé payé peut être accordé aux employés affectés à l’étranger, en particulier
 
-pour les activités et événements mentionnés dans l’annexe 3.49
+pour les activités et événements mentionnés dans l’annexe 3.55
 2 En cas de mariage, naissance, décès, ainsi qu’en cas de maladie et d’accident
 
-d’après l’art. 40, al. 3, O-OPers50, le congé peut être prolongé de quatre jours au
+d’après l’art. 40, al. 3, O-OPers56, le congé peut être prolongé de quatre jours au
 maximum pour tenir compte de la durée du voyage.
+
+53
+54
+55
+56
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+RS 172.220.111.31
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
 
 Chapitre 7
 Autres prestations de l’employeur pour les employés affectés
-à l’étranger51
+à l’étranger57
 Section 1
 Indemnités versées pour les voyages de service
 Art. 61
@@ -1378,40 +1401,12 @@ leur lieu de vacances en Suisse ou depuis la frontière suisse.
 
 2 Ne sont pas considérés comme voyages de service:
 
-a.52 les voyages lors d’affectations lors d'affectations temporaires;
-
-48
-49
-50
-51
-52
-53
-
-20
-
+a.58 les voyages lors d’affectations lors d’affectations temporaires;
 b.
 
 les voyages de transfert;
 
-c.53
-
-les voyages de consultation en Suisse;
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-RS 172.220.111.31
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
+c.59 les voyages de consultation en Suisse;
 d.
 
 les voyages de visite des enfants;
@@ -1437,65 +1432,68 @@ i.
 
 les voyages pour participer à des modules de formation;
 
-j.54 les voyages pour se rendre à un entretien de candidature au sein du département.
+j.60 les voyages pour se rendre à un entretien de candidature au sein du département.
 Art. 62
 
 Compétence pour ordonner ou autoriser les voyages de service
 (art. 72 OPers)
 
 Sont compétents pour ordonner ou autoriser les voyages de services des employés
-qui leur sont subordonnés ainsi que pour autoriser les voyages des personnes accompagnantes et des enfants de ces employés:
-a.
+qui leur sont subordonnés ainsi que pour autoriser les voyages des personnes
+accompagnantes et des enfants de ces employés:
 
-le secrétaire général, les directeurs ou par délégation les chefs de division;
-
-b.55 les chefs des représentations à l’étranger et des bureaux de la DDC.
-Art. 63
-
-Indemnités versées pour les voyages en train à l’étranger
-(art. 72, al. 2, let. b, OPers)
-
-Pour les voyages de services à l’étranger au moyen des transports publics, les employés peuvent utiliser la 1e classe.
-Art. 64
-
-Indemnités versées pour les voyages en avion à l’étranger
-(art. 72, al. 2, let. b, OPers)
-
-1 L’art. 47 O-OPers56 s’applique par analogie aux voyages de service en avion à
-
-l’étranger.
-2 Pour les voyages payés d’après l’art. 61, al. 2, let. f à k, le prix d’un billet de la
-
-classe «Economy» est remboursé. En présence de motifs prépondérants, la DRE ou
-la DDC peut autoriser à titre exceptionnel un billet en classe «Business». 57
-
-54
-55
-56
 57
+58
+59
+60
 
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
 Introduite par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-RS 172.220.111.31
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 
 21
 
 172.220.111.343.3
-Art. 6558
+a.
 
 Personnel fédéral
+
+le secrétaire général, les directeurs ou par délégation les chefs de division;
+
+b.61 les chefs des représentations à l’étranger et des bureaux de la DDC.
+Art. 63
+
+Indemnités versées pour les voyages en train à l’étranger
+(art. 72, al. 2, let. b, OPers)
+
+Pour les voyages de services à l’étranger au moyen des transports publics, les
+employés peuvent utiliser la 1e classe.
+Art. 64
+
+Indemnités versées pour les voyages en avion à l’étranger
+(art. 72, al. 2, let. b, OPers)
+
+1 L’art. 47 O-OPers62 s’applique par analogie aux voyages de service en avion à
+
+l’étranger.
+2 Pour les voyages payés d’après l’art. 61, al. 2, let. f à k, le prix d’un billet de la
+
+classe «Economy» est remboursé. En présence de motifs prépondérants, la DRE ou
+la DDC peut autoriser à titre exceptionnel un billet en classe «Business».63
+Art. 6564
 
 Indemnités versées pour l’utilisation d’un véhicule à moteur
 privé à l’étranger
 (art. 72, al. 2, let. b, OPers)
 
 Dans le cas de l’utilisation autorisée d’un véhicule à moteur privé pour des voyages
-de service à l’étranger, l’indemnité kilométrique est de 60 centimes pour une automobile, de 25 centimes pour un motocycle ou un scooter. Le chef de la représentation ou du bureau de la DDC est compétent pour l’octroi d’une autorisation aux
-employés qui lui sont subordonnés.
+de service à l’étranger, l’indemnité kilométrique est réglée d’après l’art. 46 O-OPers.
+Le chef de la représentation ou du bureau de la DDC est compétent pour l’octroi
+d’une autorisation aux employés qui lui sont subordonnés.
 Art. 66
 
 Indemnités versées pour l’hébergement en Suisse
@@ -1514,19 +1512,39 @@ Indemnités versées pour l’hébergement et les repas à l’étranger
 
 1 La DRE fixe périodiquement le remboursement pour l’hébergement et les repas à
 l’étranger en tentant compte des frais usuels raisonnables de l’endroit.
+
+61
+62
+63
+64
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+RS 172.220.111.31
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 17 fév. 2009, en vigueur depuis le
+1er mars 2009 (RO 2009 737).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 2 Lorsqu’elle n’a fixé aucun remboursement, les frais effectifs sont remboursés à
 
 condition que la représentation à l’étranger ou le bureau de la DDC ait procédé à la
-réservation. 59
+réservation.65
 3 L’hébergement privé avec petit déjeuner est remboursé par un forfait de 30 francs.
 
 Section 2
 Remboursement des frais en relation avec la candidature à un poste
-Art. 6860
+Art. 6866
 
 Remboursement des frais de candidats externes
 ou de participants externes aux concours d’admission
-(art. 72, OPers; art. 51, let. a, O-OPers61)
+(art. 72, OPers; art. 51, let. a, O-OPers67)
 
 1 Les candidats qui participent à un concours d’admission peuvent obtenir sur de-
 
@@ -1535,35 +1553,16 @@ mande le remboursement des frais engendrés.
 
 un emploi à la DDC peuvent obtenir le remboursement des frais encourus du fait de
 l’entretien de candidature.
-58
-59
-60
-61
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-RS 172.220.111.31
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 3 Le remboursement est calculé sur la base d’un vol direct en classe «Economy» et
 
 d’un voyage en deuxième classe pour les frais de transport ferroviaire. Les frais
 d’hébergement sont remboursés conformément à l’art. 66.
-Art. 6962
+Art. 6968
 
 Section 3
 Remboursement de frais spéciaux en relation avec des affectations
-temporaires à l’étranger63
-Art. 7064
+temporaires à l’étranger69
+Art. 7070
 
 Affectations temporaires
 
@@ -1571,60 +1570,83 @@ Sont considérées comme affectations temporaires les affectations de travail pr
 absente pour cause de vacances, de renforcer temporairement les effectifs, de suivre
 une formation à durée déterminée, de procéder à l’installation et à l’entretien
 d’équipements techniques ou dans un but comparable.
-Art. 71
-
-Remboursement de frais spéciaux en relation avec des affectations
-temporaires à l’étranger65
-(art. 81 et 82, al. 3, let. a, OPers)
-
-1 En cas d’affectation temporaire, les employés ont les droits prévus par les art. 43 à
-
-48 O-OPers66 et par les art. 63 à 67. 67
-2 Le fret aérien, l’indemnité forfaitaire pour défendre des intérêts, l’indemnité pour
-
-frais d’installation et d’équipement et les voyages de visite sont indemnisés dans le
-cadre de la présente ordonnance.
-
-62
-63
-64
 65
 66
 67
+68
+69
+70
 
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+RS 172.220.111.31
 Abrogé par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 4959).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-RS 172.220.111.31
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
 
 23
 
 172.220.111.343.3
+Art. 71
 
 Personnel fédéral
+
+Remboursement de frais spéciaux en relation avec des affectations
+temporaires à l’étranger71
+(art. 81 et 82, al. 3, let. a, OPers)
+
+1 En cas d’affectation temporaire, les employés ont les droits prévus par les art. 43 à
+
+48 O-OPers72 et par les art. 63 à 67.73
+2 Le fret aérien, l’indemnité forfaitaire pour défendre des intérêts, l’indemnité pour
+
+frais d’installation et d’équipement et les voyages de visite sont indemnisés dans le
+cadre de la présente ordonnance.
 
 Section 4
 Remboursement des frais en relation avec les voyages d’inspection
 Art. 72
 1 Sont considérés comme voyages d’inspection les voyages effectués par les employés
 
-de l’inspectorat du DFAE aux fins d’inspection des représentations à l’étranger. 68
+de l’inspectorat du DFAE aux fins d’inspection des représentations à l’étranger.74
 2 Pour les voyages d’inspection, les employés ont droit aux indemnités prévues par
 
-les art. 43 à 48 O-OPers69 et par les art. 63 à 67.
+les art. 43 à 48 O-OPers75 et par les art. 63 à 67.
 3 L’indemnité d’inspection et le remboursement des frais d’invitations sont compen-
 
 sés de manière appropriée dans le cadre de la présente ordonnance.
 
-...
-Art. 7370
+…
+Art. 7376
+
+71
+72
+73
+74
+75
+76
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+RS 172.220.111.31
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+RS 172.220.111.31
+Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
 
 Chapitre 8
 Prestations de l’employeur en cas de transfert, d’affectation
@@ -1637,7 +1659,6 @@ Allocations en cas de service militaire et de service civil
 (art. 81 ss OPers)
 
 1 Les allocations à l’étranger au lieu d’affectation peuvent être retirées en tout ou en
-
 partie lorsque les employés accomplissent un service militaire ou un service civil
 volontaire qui n’est pas imputé sur les vacances.
 2 Les frais fixes au lieu d’affectation sont pris en compte pour la durée de l’absence
@@ -1649,24 +1670,7 @@ Indemnité de résidence
 (art. 43, 81 ss OPers)
 
 L’indemnité de résidence n’est pas versée.
-
-68
-69
-70
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-RS 172.220.111.31
-Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 Art. 76
-
-172.220.111.343.3
 
 Compensation du renchérissement
 (art. 44, 81 ss OPers)
@@ -1692,7 +1696,7 @@ DRE d’après l’art. 53, al. 2.
 
 2 L’indemnité pour le travail effectué le dimanche est régie par l’art. 12, al. 1,
 
-O-OPers71.
+O-OPers77.
 Art. 78
 
 Prestations en cas de maladie ou d’accident
@@ -1701,10 +1705,21 @@ Prestations en cas de maladie ou d’accident
 1 En cas d’arrêt de travail en raison d’une maladie ou d’un accident, les employés
 
 ont droit aux prestations correspondant à leur fonction au lieu d’affectation.
+
+77
+
+RS 172.220.111.31
+
+25
+
+172.220.111.343.3
+
+Personnel fédéral
+
 2 L’autorité compétente au sens de l’art. 9 peut supprimer totalement ou partielle-
 
 ment les prestations d’après les art. 81 à 88 OPers. en cas d’arrêt de travail de plus
-de six mois ou, pour les employés de la DDC, de plus de trois mois. 72
+de six mois ou, pour les employés de la DDC, de plus de trois mois.78
 3 Si l’employé reste au lieu d’affectation en cas de maladie ou d’accident, les frais
 
 fixes lui sont remboursés de manière appropriée.
@@ -1718,11 +1733,6 @@ de l’indemnité de mobilité et du forfait pour travail de relations publiques
 2 Si le degré d’occupation est de moins de 80 %, les indemnités suivantes seront
 
 réduites de la différence entre 80 % et le degré d’occupation:
-
-71
-72
-73
-
 a.
 
 frais accessoires pendant le transfert (art. 90);
@@ -1735,21 +1745,10 @@ c.
 
 frais de formation (art. 128 ss);
 
-d.73
-
-voyages de consultation (art. 96 s.);
-
-RS 172.220.111.31
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-
-25
-
-172.220.111.343.3
+d.79 voyages de consultation (art. 96 s.);
 e.
 
-... 74
+…80
 
 f.
 
@@ -1759,9 +1758,7 @@ g.
 
 remboursement forfaitaire de frais (art. 87 ss).
 
-Art. 79a75
-
-Personnel fédéral
+Art. 79a81
 
 Prestations dans le cas d’employés faisant ménage commun
 
@@ -1774,19 +1771,39 @@ temps plein.
 2 L’indemnité est versée à l’employé touchant le salaire le plus élevé.
 3 Le droit au remboursement forfaitaire de frais au sens de l’art. 87 est réservé.
 
+78
+79
+80
+81
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 4959).
+Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
 Section 2
 
 Indemnité pour inconvénients
 
-Art. 8076
+Art. 8082
 
 Droit à l’indemnité
+
+172.220.111.343.3
+
 (art. 81 OPers)
 
 Une indemnité pour inconvénients est versée aux employés afin de compenser des
 conditions de vie difficiles, à condition que l’indice attribué au lieu d’affectation
 selon l’art. 23 soit inférieur à 95 points.
-Art. 8177
+Art. 8183
 
 Montant
 (art. 81 OPers)
@@ -1799,14 +1816,6 @@ Supplément en fonction de l’âge
 (art. 81 OPers)
 
 L’indemnité pour inconvénients est augmentée:
-
-74
-75
-76
-77
-
-26
-
 a.
 
 de 5 % dès le 1er janvier de l’année pendant laquelle l’âge de 40 ans révolus
@@ -1816,19 +1825,6 @@ b.
 
 de 10 % dès le 1er janvier de l’année pendant laquelle l’âge de 45 ans révolus
 est atteint;
-
-Abrogée par le ch. I de l’O du DFAE du 24 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 4959).
-Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3935).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
 
 c.
 
@@ -1849,13 +1845,28 @@ L’indemnité pour inconvénients est réduite, pour chaque année suivante, de
 son montant initial après cinq années de séjour au même lieu d’affectation. La
 réduction prend effet le 1er janvier de l’année suivante.
 
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 3935).
+
+27
+
+172.220.111.343.3
+
 Section 3
 
-Indemnité de mobilité en cas de transfert78
+Indemnité de mobilité en cas de transfert84
 
-Art. 8479
+Art. 8485
 
 Montant
+
+Personnel fédéral
+
 (art. 81 OPers)
 
 Le montant de l’indemnité de mobilité est de 5826 francs par an.
@@ -1894,22 +1905,8 @@ L’indemnité de mobilité est réduite, pour chaque année suivante, de 20 % d
 montant initial après cinq années de séjour au même lieu d’affectation. La réduction
 prend effet le 1er janvier de l’année suivante.
 
-78
-79
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-
-27
-
-172.220.111.343.3
-
-Personnel fédéral
-
 Section 4
-Remboursement forfaitaire de frais généraux80
+Remboursement forfaitaire de frais généraux86
 Art. 87
 
 Droit
@@ -1919,13 +1916,31 @@ Droit
 
 forfait à compter du jour de la prise de fonctions au lieu d’affectation à l’étranger.
 2 Le forfait n’est versé qu’une fois par ménage.
+
+84
+85
+86
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 3 Si la personne accompagnante fait valoir son propre droit à l’indemnité forfaitaire
 en raison de ses rapports de travail avec la Confédération, celle-ci sera calculée en
 fonction du salaire le plus élevé des deux et une indemnité pour personne accompagnante sera versée selon l’art. 120.
 
-Art. 8881
+Art. 8887
 
-Indemnité forfaitaire82
+Indemnité forfaitaire88
 (art. 82, al. 3, let. a, OPers)
 
 L’indemnité forfaitaire se compose du montant de base de 7500 francs par an et d’un
@@ -1940,25 +1955,15 @@ montant initial après cinq années de séjour au même lieu d’affectation. La
 prend effet le 1er janvier de l’année suivante.
 
 Section 5
-
-Dédommagement des frais en cas de transfert
-
 Art. 90
 
+Dédommagement des frais en cas de transfert
 Frais de voyage et de transfert
 (art. 82, al. 3, let. a, OPers)
 
-1 Les employés transférés à un autre lieu d’affectation ont droit aux dédommage-
-
-ments suivants pour eux-mêmes, leurs personnes accompagnantes et leurs enfants
+1 Les employés transférés à un autre lieu d’affectation ont droit aux dédommagements suivants pour eux-mêmes, leurs personnes accompagnantes et leurs enfants
 ainsi que pour le personnel privé de service autorisé par le service du personnel de la
 DRE:
-
-80
-81
-82
-
-28
 
 a.
 
@@ -1972,15 +1977,6 @@ c.
 
 frais d’entreposage, de transport et d’assurance du déménagement;
 
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3935).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 d.
 
 frais d’hébergement et de repas pendant le voyage;
@@ -1993,14 +1989,26 @@ f.
 
 frais d’installation et d’équipement.
 
-172.220.111.343.3
-
 2 Les frais d’après l’al. 1, let. e et f, font l’objet d’une indemnité forfaitaire. Les
 
 indemnités forfaitaires pour les frais d’installation et d’équipement dépendent de la
 classe de salaire des employés, de la taille de leur ménage et du degré d’équipement
 de la nouvelle résidence.
+
+87
+88
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 3935).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+29
+
+172.220.111.343.3
 Art. 91
+
+Personnel fédéral
 
 Hébergement et repas avant et après le transfert
 (art. 82, al. 3, let. a, OPers)
@@ -2010,7 +2018,7 @@ avant le départ de l’ancien lieu d’affectation ou après l’arrivée au no
 d’affectation, un montant approprié leur est versé pour au maximum 30 jours avant
 le départ et 90 jours après l’arrivée afin de les dédommager de ces frais. Ce droit
 existe aussi pour la personne accompagnante et les enfants.
-Art. 9283
+Art. 9289
 
 Loyer d’un logement non occupé
 (art. 82, al. 3, let. a, OPers)
@@ -2022,7 +2030,7 @@ approprié leur est versé pour compenser les frais effectifs de location et les
 accessoires pour trois mois au maximum suivant la décision de transfert ou
 d’affectation, au plus tard jusqu’à l’échéance du prochain délai de résiliation ou
 jusqu’à la date d’entrée dans le logement.
-Art. 9384
+Art. 9390
 
 Séparation temporaire du ménage
 (art. 82, al. 3, let. a, OPers)
@@ -2039,20 +2047,6 @@ année supplémentaire après réexamen de l’ensemble des circonstances.
 
 tent.
 
-83
-84
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-29
-
-172.220.111.343.3
-
-Personnel fédéral
-
 Section 6
 Remboursement des frais de voyage des employés affectés à l’étranger
 en cas de décès et pour les voyages nécessités par un traitement médical
@@ -2064,6 +2058,21 @@ Décès
 1 Les frais de voyage des employés, des personnes accompagnantes et des enfants
 
 sont remboursés en cas de participation aux obsèques:
+
+89
+90
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 a.
 
 de la personne accompagnante;
@@ -2086,12 +2095,12 @@ d’une belle-soeur ou d’un beau-frère;
 
 f.
 
-d’une bru ou d’un gendre. 85
+d’une bru ou d’un gendre.91
 
 2 En cas de participation aux obsèques en Suisse, les frais de voyage aller-retour
 
 entre le lieu d’affectation et le lieu de service à Berne sont remboursés. Les frais de
-voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».86
+voyage en avion sont remboursés au tarif le plus avantageux en classe «Economy».92
 3 Pour la participation à des obsèques dans un pays tiers, les frais effectifs de voyage
 
 sont remboursés à concurrence du montant maximum d’un voyage d’après l’al. 2.
@@ -2102,66 +2111,72 @@ Voyages pour suivre un traitement médical
 
 1 Les frais de voyage sont remboursés lorsque le voyage des employés, des personnes accompagnantes, des enfants ou des enfants des personnes accompagnantes est
 effectué dans le but de suivre un traitement médical et qu’il a été approuvé par le
-service médical de l’administration fédérale. 87
+service médical de l’administration fédérale.93
 2 Pour les voyages en Suisse, les frais de voyage aller-retour entre le lieu d’affecta-
 
 tion et le lieu de service à Berne sont remboursés. Les frais de voyage en avion sont
-remboursés au tarif le plus avantageux en classe «Economy». 88
+remboursés au tarif le plus avantageux en classe «Economy».94
 3 En cas de voyage dans un pays tiers, les frais de voyages effectifs sont remboursés
 
 à concurrence du montant maximum pour un voyage d’après l’al. 2.
 4 Si le voyage en classe «Economy» ne peut être raisonnablement exigé, le service
 
 médical de l’administration générale de la Confédération décide de la classe à utiliser.
-85
-86
-87
-88
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 5 Si les employés, les personnes accompagnantes, les enfants des employés ou des
 
 personnes accompagnantes doivent être accompagnés à l’occasion d’un voyage visé
 à l’al. 1, les frais sont pris en charge, après accord du service médical de la
-l’administration fédérale.89
+l’administration fédérale.95
+
+91
+92
+93
+94
+95
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+31
+
+172.220.111.343.3
+
+Personnel fédéral
 
 Section 7
+
+Remboursement des voyages de consultation96
+
 Art. 96
 
-Remboursement des voyages de consultation90
 Droit
 (art. 82, al. 3, let. a, OPers)
 
 1 Les employés ont droit, pour chaque année civile, au remboursement d’un voyage
-de consultation en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux enfants.91
+
+de consultation en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux enfants.97
 2 Le droit est caduc sans dédommagement lorsque le voyage n’a pas lieu durant
 
-l’année civile.92
+l’année civile.98
 3 Le séjour en Suisse doit être d’au moins deux semaines lorsqu’il est fait usage d’un
 
-voyage de consultation.93
+voyage de consultation.99
 4 Le voyage de consultation peut être compensé en cas de voyages de transfert, de
 
 voyages en relation avec une nouvelle affectation ou la fin d’une affectation, de
 voyages de service en Suisse et de voyages en Suisse pour suivre un traitement
-médical selon l’art. 95. 94
+médical selon l’art. 95.100
 5 Le droit à un voyage de consultation s’éteint si les rapports de travail prennent fin,
 
-si les employés effectuent le voyage de retour en Suisse aux frais de la Confédération ou s’ils s’établissent dans un pays tiers aux frais de la Confédération. 95
+si les employés effectuent le voyage de retour en Suisse aux frais de la Confédération ou s’ils s’établissent dans un pays tiers aux frais de la Confédération.101
 Art. 97
 
 Indemnité forfaitaire
@@ -2170,37 +2185,19 @@ Indemnité forfaitaire
 1 Le droit au remboursement d’un voyage de consultation fait l’objet d’une indem-
 
 nité forfaitaire fixée chaque année pour chaque lieu d’affectation par la DRE après
-entente avec le DFF.96
-
-89
-90
-91
-92
-93
-94
-95
-96
-
-Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-
-31
-
-172.220.111.343.3
-
-Personnel fédéral
-
+entente avec le DFF.102
 2 L’indemnité forfaitaire doit être restituée lorsque:
+
+96
+97
+98
+99
+100
+101
+102
+103
+
+32
 
 a.
 
@@ -2211,20 +2208,34 @@ b.
 les employés, en cas de cessation des rapports de travail, retournent en
 Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et
 que moins de six mois se sont écoulés entre le moment de la naissance du
-droit et la cessation des rapports de travail. 97
+droit et la cessation des rapports de travail.103
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
 Section 8
-
-Remboursement des voyages de visite des enfants
-
 Art. 98
 
+172.220.111.343.3
+
+Remboursement des voyages de visite des enfants
 Droit
 (art. 82, al. 3, let. a, OPers)
 
-1 Les frais de voyage des enfants des employés et des enfants des personnes accom-
+1 Les frais de voyage des enfants des employés et des enfants des personnes accompagnantes qui ne séjournent pas au lieu d’affectation peuvent être remboursés:104
 
-pagnantes qui ne séjournent pas au lieu d’affectation peuvent être remboursés: 98
 a.
 
 pour au maximum deux voyages de visite par an au lieu d’affectation, jusqu’à la fin de l’année où les enfants atteignent l’âge de 18 ans révolus;
@@ -2258,21 +2269,6 @@ DRE en accord avec le DFF.
 2 Pour les enfants qui ne séjournent pas en Suisse, les frais de voyage sont rembour-
 
 sés jusqu’à concurrence du montant de l’indemnité forfaitaire d’après l’al. 1.
-
-97
-98
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 3 L’indemnité forfaitaire doit être restituée lorsque:
 
 a.
@@ -2284,9 +2280,22 @@ b.
 les employés, en cas de cessation des rapports de travail, retournent en
 Suisse ou s’établissent dans un pays tiers aux frais de la Confédération et
 que moins de six mois se sont écoulés entre le moment de la naissance du
-droit et la cessation des rapports de travail. 99
+droit et la cessation des rapports de travail.105
+
+104
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+105 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+33
+
+172.220.111.343.3
 
 Section 9
+
+Personnel fédéral
 
 Contribution au loyer du logement
 
@@ -2295,19 +2304,20 @@ Art. 100
 
 correspondant à la fonction et à la situation familiale de l’employé sont assumés
 avec la participation de l’employé. En accord avec le DFF, la DRE décide de la
-quote-part que l’employé doit fournir. Cette quote-part dépend de la taille du ménage, du montant du salaire et des frais moyens de location d’un ménage comparable
-dans la ville de Berne.100
+quote-part que l’employé doit fournir. Cette quote-part dépend de la taille du
+ménage, du montant du salaire et des frais moyens de location d’un ménage comparable dans la ville de Berne.106
 2 Les chefs des représentations à l’étranger ou des bureaux de la DDC décident au
 
-cas par cas et sur la base des valeurs indicatives fixées par la DRE, pour les employés qui leur sont subordonnés, du montant maximum de la participation de la
-Confédération aux frais de location et aux frais accessoires. 101
+cas par cas et sur la base des valeurs indicatives fixées par la DRE, pour les
+employés qui leur sont subordonnés, du montant maximum de la participation de la
+Confédération aux frais de location et aux frais accessoires.107
 3 En
 
 cas de divergences entre les employés et les chefs des représentations à
 l’étranger respectivement des bureaux de la DDC, la DRE ou la DDC intervient et
-prend une décision. La voie de service doit être observée. 102
+prend une décision. La voie de service doit être observée.108
 
-4 …103
+4 …109
 
 Section 10
 
@@ -2322,14 +2332,20 @@ Remboursement des frais de représentation des employés
 1 Les dépenses encourues par les employés à des fins de représentation sont rem-
 
 boursées avec l’accord du chef de la représentation à l’étranger.
-99
-100
-101
-102
-103
+2 L’étendue et la forme des tâches de représentation des employés et de leurs per-
 
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
+sonnes accompagnantes sont fixées dans une convention passée entre les chefs des
+représentations à l’étranger et les employés.
+3 La convention est conclue lors du cycle de conduite annuel.110
+
+106
+107
+108
+109
+110
+
+34
+
 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
 le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
@@ -2338,20 +2354,13 @@ Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depu
 le 1er janv. 2009 (RO 2008 4959).
 Abrogé par le ch. I de l’O du DFAE du 28 sept. 2005, avec effet au 1er nov. 2005
 (RO 2005 4703).
+Introduit par le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
 
-33
-
-172.220.111.343.3
-
-Personnel fédéral
-
-2 L’étendue et la forme des tâches de représentation des employés et de leurs per-
-
-sonnes accompagnantes sont fixées dans une convention passée entre les chefs des
-représentations à l’étranger et les employés.
-3 La convention est conclue lors du cycle de conduite annuel.104
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
 Art. 102
+
+172.220.111.343.3
 
 Remboursement des frais de représentation des employés auprès des
 missions multilatérales à Genève
@@ -2362,11 +2371,11 @@ missions multilatérales à Genève
 Genève qui assument des tâches de représentation sont remboursées.
 2 Les chefs des missions décident à quels employés des tâches de représentation sont
 
-confiées.105
+confiées.111
 3 Ils fixent le montant du remboursement des frais d’après la fonction et les tâches
 
 de représentation des employés ainsi que des obligations de représentation de leurs
-personnes accompagnantes.106
+personnes accompagnantes.112
 
 Section 11
 Art. 103
@@ -2396,33 +2405,34 @@ Indemnité forfaitaire complète
 
 1 Les employés qui font des invitations chez eux ayant un caractère de service dans
 le cadre du travail de relations publiques ont droit à l’indemnité forfaitaire complète.
-
-104
-105
-106
-
-34
-
-Introduit par le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 2 L’indemnité forfaitaire complète couvre les frais de transport dans la localité et
 
 dans l’agglomération proche, les besoins vestimentaires supplémentaires, les frais de
 personnel de maison (les frais engagés pour le personnel de maison des chefs des
 représentations à l’étranger ne sont pas compris), ainsi que les frais d’équipement
-intérieur supplémentaires et les frais accessoires liés aux activités de relations publiques.107
-Art. 106108
+intérieur supplémentaires et les frais accessoires liés aux activités de relations publiques.113
+
+111
+112
+113
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+
+35
+
+172.220.111.343.3
+Art. 106114
+
+Personnel fédéral
 
 Catégories et échelons de fonction
 (art. 82, al. 3, let. c, OPers)
 
 1 La DRE range en quatre catégories les lieux d’affectation selon les priorités du
+
 département dans la gestion des relations extérieures et en tenant compte des structures des frais au lieu d’affectation. Les indemnités forfaitaires pour le travail de
 relations publiques reposent sur cette classification. L’annexe 4 précise les montants.
 2 L’indemnité forfaitaire pour le travail de relations publiques est allouée aux chefs
@@ -2438,7 +2448,7 @@ désaccord au sujet de l’attribution de l’indemnité forfaitaire pour le tra
 relations publiques correspond à l’indemnité forfaitaire complète prévue pour
 l’échelon de fonction 10 dans l’annexe 4. Pour les coordinateurs suppléants et les
 assistants-coordinateurs, elle correspond à l’indemnité forfaitaire complète prévue
-pour l’échelon de fonction 13 conformément à l’annexe 4. 109
+pour l’échelon de fonction 13 conformément à l’annexe 4.115
 Art. 107
 
 Réduction et restitution
@@ -2452,22 +2462,8 @@ convention conclue d’après l’art. 101, al. 2.
 
 du lieu d’affectation.
 
-107
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-108 Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
-109 Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-35
-
-172.220.111.343.3
-
 Section 12
 Art. 108
-
-Personnel fédéral
 
 Adaptation au pouvoir d’achat
 Généralités
@@ -2475,12 +2471,27 @@ Généralités
 
 1 Entrent en compte pour l’adaptation au pouvoir d’achat:
 
-a.110 25 %, 30 % ou 35 % du salaire selon les art. 36, 39 et 40 OPers ainsi que les
+a.116 25 %, 30 % ou 35 % du salaire selon les art. 36, 39 et 40 OPers ainsi que les
 prestations périodiques selon les art. 44, 46, 48, 50 et 51 OPers, en fonction
 du panier de produits;
 b.
 
+114
+115
+
 80 % des prestations d’après les art. 81 et 82, al. 3, let. a et c, OPers.
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 1er fév. 2008 (RO 2008 347).
+Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+116 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+
+36
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
 
 2 Une adaptation au pouvoir d’achat négative est calculée sur le salaire et les presta-
 
@@ -2522,23 +2533,10 @@ b.
 en cas de baisse de l’indice, au début du trimestre qui suit la date du relevé
 des prix.
 
-2 …111
-
-110
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-111 Abrogé par le ch. I de l’O du DFAE du 28 sept. 2005, avec effet au 1er nov. 2005
-(RO 2005 4703).
-
-36
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
+2 …117
 
 Section 13
-Art. 112112
-
-172.220.111.343.3
+Art. 112118
 
 Prise en compte de l’exonération fiscale
 Calcul forfaitaire
@@ -2548,6 +2546,20 @@ Calcul forfaitaire
 
 sont calculées d’après les bases de calcul et les possibilités de déduction forfaitaire
 appliquées par l’administration fiscale du canton de Berne aux fins de la détermination des impôts sur le revenu des contribuables domiciliés à Berne.
+
+117
+
+Abrogé par le ch. I de l’O du DFAE du 28 sept. 2005, avec effet au 1er nov. 2005
+(RO 2005 4703).
+118 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+
+37
+
+172.220.111.343.3
+
+Personnel fédéral
+
 2 La déduction pour économies est calculée selon les catégories suivantes:
 
 a.
@@ -2594,7 +2606,7 @@ Octroi
 1 A l’occasion d’un transfert ou d’une affectation à l’étranger, un prêt peut être
 
 accordé aux employés au plus tard dans les six mois après leur arrivée au lieu
-d’affectation sur demande motivée pour les raisons suivantes: 113
+d’affectation sur demande motivée pour les raisons suivantes:119
 a.
 
 installation et équipement;
@@ -2603,16 +2615,6 @@ b.
 
 dépôt de garantie du loyer;
 
-112
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-113 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-37
-
-172.220.111.343.3
 c.
 
 travaux de remise en état;
@@ -2621,29 +2623,39 @@ d.
 
 achat d’un véhicule de tourisme.
 
-Personnel fédéral
-
 2 Les prêts pour l’achat d’une automobile portent intérêt au taux qui est fixé au
 
 1er janvier de l’année pour les dépôts de la Caisse d’épargne du personnel de la
 Confédération.
+
+119
+
+38
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
 Art. 115
+
+172.220.111.343.3
 
 Remboursement
 (art. 85 OPers)
 
 1 Les prêts, à l’exception des dépôts de garantie du loyer, doivent être remboursés
 
-par mensualités en quatre ans au plus.114
+par mensualités en quatre ans au plus.120
 2 Le solde du prêt est immédiatement exigible en cas d’aliénation de l’objet pour
 
 lequel le prêt a été accordé.
 3 En cas de résiliation du bail pour le dépôt de garantie duquel un prêt a été accordé,
 
-ce dernier est exigible dès le remboursement du dépôt et des intérêts éventuels.115
+ce dernier est exigible dès le remboursement du dépôt et des intérêts éventuels.121
 4 En cas de décès, la DRE ou la DDC peut exceptionnellement renoncer à exiger le
 
-remboursement du solde et des intérêts courus. 116
+remboursement du solde et des intérêts courus.122
 
 Chapitre 9
 Section 1
@@ -2651,29 +2663,12 @@ Section 1
 Personnes accompagnantes
 Déclaration de vie commune
 
-Art. 116117
+Art. 116123
 Les employés vivant en partenariat et leur partenaire remettent à la DRE ou à la
 DDC une déclaration écrite attestant qu’ils font ménage commun.
 
-114
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-115 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-116 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-117 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-
-38
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 Section 2
 Art. 117
-
-172.220.111.343.3
 
 Allocation pour personnes accompagnantes
 Droit
@@ -2681,51 +2676,29 @@ Droit
 
 1 Les employés ont droit, pour les personnes qui les accompagnent, à une allocation
 
-individuelle pour personnes accompagnantes.118
+individuelle pour personnes accompagnantes.124
 2 Le droit à l’allocation pour personnes accompagnantes pour un nouveau partenaire
 
 naît au plus tôt 24 mois après l’extinction du droit précédent et à partir du transfert
 suivant ou de l’affectation suivante. Est déterminant le moment de la communication
 à la DRE ou à la DDC de la dissolution d’un ménage précédant déclaré selon
-l’art. 116. 119
-3 Le droit est échu quand la personne accompagnante peut faire valoir un droit pro-
+l’art. 116.125
 
-pre à des indemnités en raison d’un rapport de travail avec la Confédération.
-4 L’allocation pour personnes accompagnantes en complément au remboursement
-
-forfaitaire de frais d’après l’art. 120 est également versée aux employés élevant seul
-un ou plusieurs enfants et qui ont droit à l’allocation pour charges d’entretien à
-condition que les enfants vivent en ménage commun avec eux. 120
-Art. 118
-
-Fin du droit
-(art. 114, al. 3, OPers)
-
-Le droit à l’allocation pour personnes accompagnantes s’éteint au début du mois
-suivant la dissolution du mariage ou du partenariat de vie commune ou du décès de
-la personne accompagnante.
-Art. 119121
-
-Allocation pour personnes accompagnantes en complément
-aux indemnités pour inconvénients et de mobilité122
-(art. 81, 114, al. 3, OPers)
-
-Les allocations pour personnes accompagnantes sur l’indemnité pour inconvénients
-et sur l’indemnité de mobilité se montent à 10 % de l’indemnité pour inconvénients
-et de l’indemnité de mobilité versée aux employés en vertu des art. 80 à 86.
-
-118
-119
 120
 121
 122
+123
+124
+125
 
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
 le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
 le 1er nov. 2005 (RO 2005 4703).
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
@@ -2734,23 +2707,72 @@ le 1er janv. 2009 (RO 2008 4959).
 39
 
 172.220.111.343.3
-Art. 120
 
 Personnel fédéral
 
+3 Le droit est échu quand la personne accompagnante peut faire valoir un droit pro-
+
+pre à des indemnités en raison d’un rapport de travail avec la Confédération.
+4 L’allocation pour personnes accompagnantes en complément au remboursement
+
+forfaitaire de frais d’après l’art. 120 est également versée aux employés élevant seul
+un ou plusieurs enfants et qui ont droit à l’allocation pour charges d’entretien à
+condition que les enfants vivent en ménage commun avec eux.126
+Art. 118
+
+Fin du droit
+(art. 114, al. 3, OPers)
+
+Le droit à l’allocation pour personnes accompagnantes s’éteint au début du mois
+suivant la dissolution du mariage ou du partenariat de vie commune ou du décès de
+la personne accompagnante.
+Art. 119127
+
+Allocation pour personnes accompagnantes en complément
+aux indemnités pour inconvénients et de mobilité128
+(art. 81, 114, al. 3, OPers)
+
+Les allocations pour personnes accompagnantes sur l’indemnité pour inconvénients
+et sur l’indemnité de mobilité se montent à 10 % de l’indemnité pour inconvénients
+et de l’indemnité de mobilité versée aux employés en vertu des art. 80 à 86.
+Art. 120
+
 Allocation pour personnes accompagnantes en complément
 au remboursement forfaitaire de frais généraux
-(art. 82, al. 3, let. c, 114, al. 3, OPers) 123
+(art. 82, al. 3, let. c, 114, al. 3, OPers)129
 
 1 L’allocation pour personnes accompagnantes en complément au remboursement
 
-forfaitaire de frais se monte à 10 800 francs par an. 124
+forfaitaire de frais se monte à 10 800 francs par an.130
 2 La réduction de l’allocation est régie par l’art. 89.
+
+126
+127
+128
+129
+130
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 3935).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
 Art. 121
 
+172.220.111.343.3
+
 Allocation pour personnes accompagnantes en complément
-à l’indemnité forfaitaire pour travail de relations publiques125
+à l’indemnité forfaitaire pour travail de relations publiques131
 (art. 82, al. 3, let. c, 114, al. 3, OPers)
 
 1 Les
@@ -2784,26 +2806,14 @@ Conditions préalables
 1 Le département participe aux frais de prévoyance professionnelle de la personne
 
 accompagnante lorsque:
-a.
 
-123
+131
+
+a.
 
 le contrat de prévoyance a été conclu avec une institution de prévoyance
 soumise à la surveillance des assurances ou des banques et dont le siège est
 en Suisse;
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-124 Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3935).
-125 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-40
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
 
 b.
 
@@ -2821,10 +2831,19 @@ d.
 le paiement du capital d’épargne ou de la valeur de rachat (cas de libre passage) intervient avant la survenance d’un cas de prévoyance à une institution
 de prévoyance soumise à la surveillance de l’Etat en Suisse ou à l’étranger.
 
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+41
+
+172.220.111.343.3
+
+Personnel fédéral
+
 2 L’al. 1 s’applique aux personnes accompagnantes au sens de l’art. 1, al. 1, même
 
-lorsque le lieu de travail est en Suisse.126
-Art. 124127
+lorsque le lieu de travail est en Suisse.132
+Art. 124133
 
 Montant de la participation
 (art. 114, al. 3, OPers)
@@ -2858,20 +2877,7 @@ c.
 
 la personne accompagnante atteint l’âge réglementaire de la retraite.
 
-126
-
-Introduit par le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005
-(RO 2005 4703).
-127 Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3935).
-
-41
-
-172.220.111.343.3
-
 Section 4
-
-Personnel fédéral
 
 Réparation de dommages
 
@@ -2879,14 +2885,27 @@ Art. 126
 Si les personnes accompagnantes subissent des atteintes à leur patrimoine d’après
 l’art. 87 OPers, ces dommages valent comme dommages au personnel.
 
+132
+
+Introduit par le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis le 1er nov. 2005
+(RO 2005 4703).
+133 Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 3935).
+
+42
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 Chapitre 10 Enfants
 Section 1
-Remboursement forfaitaire de frais généraux128
+Remboursement forfaitaire de frais généraux134
 Art. 127
 1 Un remboursement forfaitaire de frais se montant à 1500 francs par an et par enfant
 
-est accordé aux employés ayant des enfants. 129
-2 Un seul remboursement forfaitaire de frais généraux est versé par ménage. 130
+est accordé aux employés ayant des enfants.135
+2 Un seul remboursement forfaitaire de frais généraux est versé par ménage.136
 
 Section 2
 Art. 128
@@ -2895,7 +2914,7 @@ Contributions aux frais de formation
 Généralités
 (art. 82, al. 3, let. a, 114, al. 3, OPers)
 
-1 Le département verse des contributions aux employés pour:131
+1 Le département verse des contributions aux employés pour:137
 
 a.
 
@@ -2913,25 +2932,7 @@ la formation.
 2 En accord avec le DFF, la DRE fixe les exigences en matière de formation et
 
 d’institutions de formation ainsi que le montant des contributions aux frais de formation.
-
-128
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-129 Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 3935).
-130 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-131 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
-le 1er nov. 2005 (RO 2005 4703).
-
-42
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
 Art. 129
-
-172.220.111.343.3
 
 Début et fin des contributions aux frais de formation
 (art. 82, al. 3, let. a, 114, al. 3, OPers)
@@ -2945,13 +2946,32 @@ quatre ans révolus.
 qu’à un diplôme de fin d’études correspondant, jusqu’à la fin de la première formation professionnelle, jusqu’à la fin du premier diplôme d’études supérieures ou
 jusqu’à la fin d’une formation professionnelle reposant sur un apprentissage, mais au
 plus tard jusqu’à l’atteinte par l’enfant de l’âge de 25 ans révolus.
-Art. 130132
+
+134
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+135 Nouvelle teneur selon le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 3935).
+136 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+137 Nouvelle teneur selon le ch. I de l’O du DFAE du 28 sept. 2005, en vigueur depuis
+le 1er nov. 2005 (RO 2005 4703).
+
+43
+
+172.220.111.343.3
+Art. 130138
+
+Personnel fédéral
 
 Droit aux contributions aux frais de formation en cas de transfert
 en Suisse
 (art. 82, al. 3, let. a et 114, al. 3, OPers)
 
-Les contributions aux frais de formation peuvent continuer à être allouées aux employés transférés en Suisse lorsque le niveau de la formation et les conditions scolaires des enfants l’exigent.
+Les contributions aux frais de formation peuvent continuer à être allouées aux
+employés transférés en Suisse lorsque le niveau de la formation et les conditions
+scolaires des enfants l’exigent.
 
 Section 3
 
@@ -2977,8 +2997,6 @@ affectés en tout temps à la centrale ou à l’étranger.
 d’une durée minimum de séjour en des lieux d’affectation aux conditions de vie difficiles ou très difficiles.
 3 La durée minimum de séjour se monte, pour les lieux d’affectation ayant moins de:
 
-132
-
 a.
 
 45 points d’indice: deux ans;
@@ -2987,15 +3005,7 @@ b.
 
 60 points d’indice: trois ans;
 
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-43
-
-172.220.111.343.3
 c.
-
-Personnel fédéral
 
 65 points d’indice: quatre ans.
 
@@ -3012,6 +3022,18 @@ Comportement au lieu d’affectation
 
 respect des autorités et des ressortissants de l’Etat de résidence. Ils entretiennent les
 relations nécessaires à l’accomplissement de leurs tâches. Ils s’abstiennent de toute
+
+138
+
+44
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+172.220.111.343.3
+
 déclaration et de toute action qui pourraient avoir des effets préjudiciables sur la
 politique des autorités suisses, notamment sur la politique extérieure.
 2 Ils veillent à ce que les personnes appartenant à leur ménage ne compromettent pas
@@ -3045,11 +3067,10 @@ de voyages de transfert ou d’affectation passant par la Suisse;
 c.
 
 de voyages en Suisse pour suivre un traitement médical conformément à
-l’art. 95. 133
+l’art. 95.139
 
-2 Les heures supplémentaires ne peuvent être compensées qu’une fois épuisé le droit
+2 …140
 
-aux vacances annuelles.
 Art. 136
 
 Logement de service
@@ -3063,30 +3084,34 @@ Logement privé
 1 Les employés ont le libre choix de leur logement lorsque aucun logement ne leur
 
 est attribué d’après l’art. 136.
-133
-
-44
-
-Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 2 Dans des cas fondés, les chefs des représentations à l’étranger ou des bureaux de la
 
 DDC peuvent limiter la liberté de choix du logement ou refuser un logement lorsque
 celui-ci ne répond pas aux exigences de sécurité ou aux exigences de la fonction des
-employés qui leur sont subordonnés. 134
+employés qui leur sont subordonnés.141
+
+139
+
+Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+140 Abrogé par le ch. I de l’O du DFAE du 17 fév. 2009, avec effet au 1er mars 2009
+(RO 2009 737).
+141 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
+le 1er janv. 2009 (RO 2008 4959).
+
+45
+
+172.220.111.343.3
 Art. 138
+
+Personnel fédéral
 
 Change du salaire
 
 1 La DRE ou la DDC peut édicter des prescriptions particulières pour les représenta-
 
 tions à l’étranger ou les bureaux de la DDC en matière de change du salaire des
-employés en monnaie locale. 135
+employés en monnaie locale.142
 2 Les employés doivent procéder au change de leur salaire au taux de change com-
 
 muniqué à la DRE par la représentation à l’étranger.
@@ -3126,24 +3151,24 @@ l’étranger.
 3 Ils informent le service du personnel compétent si leur personne accompagnante
 
 refuse de communiquer les données personnelles nécessaires.
-134
+
+142
+
+46
 
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-135 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
-le 1er janv. 2009 (RO 2008 4959).
 
-45
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
-172.220.111.343.3
 Art. 142
 
-Personnel fédéral
+172.220.111.343.3
 
 Obligation d’aviser
 (art. 95 OPers)
 
-Les employés communiquent au service compétent: 136
+Les employés communiquent au service compétent:143
 a.
 
 leur appartenance à une association dont le siège est à l’étranger;
@@ -3201,18 +3226,17 @@ tent toute activité lucrative de leur personne accompagnante au lieu d’affect
 est compatible avec les privilèges et immunités diplomatiques et consulaires de
 l’employé et avec les lois et usages de l’Etat de résidence.
 
-136
-
-46
+143
 
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-Art. 147
+47
 
 172.220.111.343.3
+Art. 147
+
+Personnel fédéral
 
 Direction d’une société à but lucratif
 (art. 91 OPers)
@@ -3259,25 +3283,25 @@ Elimination des divergences d’appréciation
 1 Les employés affectés à l’étranger qui ne sont pas d’accord avec l’évaluation qui
 
 est faite de leurs prestations peuvent demander une réévaluation au supérieur direct
-de leur supérieur d’après l’art. 6 O-OPers137.
+de leur supérieur d’après l’art. 6 O-OPers144.
 2 Les employés des représentations à l’étranger et des missions multilatérales à
 
 Genève évalués par les chefs de mission et les employés des bureaux de la DDC
 évalués par les chefs des bureaux de la DDC adressent leur demande de réexamen de
-l’évaluation de leurs prestations: 138
+l’évaluation de leurs prestations:145
 
-137
-138
+144
+145
+
+48
 
 RS 172.220.111.31
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 
-47
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
 172.220.111.343.3
-
-Personnel fédéral
 
 a.
 
@@ -3299,12 +3323,12 @@ politique compétente.
 4 Les chefs des bureaux de la DDC adressent leur demande de réexamen de l’évalua-
 
 tion de leurs prestations aux chefs des domaines responsables par l’intermédiaire des
-chefs de section responsables. 139
+chefs de section responsables.146
 Art. 151
 
 Réexamen de l’élimination des divergences
 
-Le réexamen de l’élimination des divergences d’après l’art. 6, al. 2, O-OPers140 est
+Le réexamen de l’élimination des divergences d’après l’art. 6, al. 2, O-OPers147 est
 effectué par:
 a.
 
@@ -3332,9 +3356,6 @@ Communication des motifs
 (art. 112 OPers)
 
 La communication des motifs est faite:
-
-139
-
 a.
 
 pour les personnes visées par l’art. 2, al. 1, Opers, par une communication
@@ -3344,17 +3365,18 @@ b.
 
 pour les autres employés, par une décision de la DRE.
 
+146
+
 Introduit par le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
-140 RS 172.220.111.31
+147 RS 172.220.111.31
 
-48
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-Art. 154
+49
 
 172.220.111.343.3
+Art. 154
+
+Personnel fédéral
 
 Droit de recours
 (art. 112 OPers)
@@ -3374,7 +3396,7 @@ Recours interne
 
 Art. 155
 1 Les recours internes d’après l’art. 35 de la loi du 24 mars 2000 sur le personnel de
-la Confédération141 doivent être adressés au service des recours du département, au
+la Confédération148 doivent être adressés au service des recours du département, au
 secrétariat général.
 2 Les employés subordonnés au secrétariat général adressent leurs recours au service
 
@@ -3383,14 +3405,16 @@ juridique de la DRE.
 Chapitre 13 Disposition finales
 Section 1
 Directives
-Art. 156142
+Art. 156149
 
 Direction des ressources et du réseau extérieur (DRE)
 
 La DRE édicte des directives dans les domaines suivants:
 
-141
-142
+148
+149
+
+50
 
 a.
 
@@ -3436,11 +3460,9 @@ RS 172.220.1
 Nouvelle teneur selon le ch. I de l’O du DFAE du 24 oct. 2008, en vigueur depuis
 le 1er janv. 2009 (RO 2008 4959).
 
-49
+Ordonnance sur le personnel de la Confédération – O du DFAE
 
 172.220.111.343.3
-
-Personnel fédéral
 
 k.
 
@@ -3505,49 +3527,50 @@ Abrogation ou modification du droit en vigueur
 Art. 157
 1 Sont abrogés:
 
-143
-144
-145
-146
-
-50
-
 a.
 
-le règlement d’exécution I du 21 décembre 2001143;
+le règlement d’exécution I du 21 décembre 2001150;
 
 b.
 
-le règlement d’exécution II du 6 avril 1976144;
+le règlement d’exécution II du 6 avril 1976151;
 
 c.
 
-le règlement d’exécution V du 1er janvier 2002145;
+le règlement d’exécution V du 1er janvier 2002152;
 
 d.
 
-le règlement d’exécution VII du 1er janvier 2002146.
-
-Non publié dans le RO.
-Non publié dans le RO.
-Non publié dans le RO.
-Non publié dans le RO.
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
+le règlement d’exécution VII du 1er janvier 2002153.
 
 2 Les règlements suivants sont modifiés comme suit:
 
-règlement d’exécution III du 1er avril 1997147
-
 a.
 
+règlement d’exécution III du 1er avril 1997154
 Art. 1, 4 à 8 et 9
 Abrogés
+
+150
+151
+152
+153
+154
+
+Non publié dans le RO.
+Non publié dans le RO.
+Non publié dans le RO.
+Non publié dans le RO.
+Non publié dans le RO.
+
+51
+
+172.220.111.343.3
 b.
 
-règlement d’exécution IV du 1er janvier 2002148
+Personnel fédéral
+
+règlement d’exécution IV du 1er janvier 2002155
 Art. 10.1, al. 3
 Abrogé
 
@@ -3591,19 +3614,7 @@ jusqu’au transfert suivant.
 employés à temps partiel des services de carrières affectés à l’étranger avant le
 1er janvier 2002 se calculent selon l’ancien droit jusqu’au changement de logement
 suivant.
-
-147
-148
-
-Non publié dans le RO.
-Non publié dans le RO.
-
-51
-
-172.220.111.343.3
 Art. 161
-
-Personnel fédéral
 
 Prise en compte de l’exonération fiscale pour les employés seuls
 avec enfants
@@ -3612,7 +3623,17 @@ avec enfants
 Pour les employés seuls avec enfant affectés à l’étranger avant le 1er janvier 2002, la
 déduction pour économies en raison de l’exonération fiscale est calculée jusqu’au
 transfert suivant en Suisse d’après l’art. 112, al. 2, let. d.
-Art. 161a149
+155
+
+52
+
+Non publié dans le RO.
+
+Ordonnance sur le personnel de la Confédération – O du DFAE
+
+Art. 161a156
+
+172.220.111.343.3
 
 Dispositions transitoires de la modification du 6 août 2008
 
@@ -3643,17 +3664,6 @@ et 3.
 d’exécution III du 1er avril 1997 et l’art. 10.1., al. 3, du règlement d’exécution IV du
 1er janvier 2002 entrent en vigueur le 1er janvier 2003.
 
-149
-
-52
-
-Introduit par le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis le 1er janv. 2008
-(RO 2008 3935). Ces dispositions ont actuellement une nouvelle teneur.
-
-Ordonnance sur le personnel de la Confédération – O du DFAE
-
-172.220.111.343.3
-
 Annexes
 Annexe 1:
 
@@ -3677,6 +3687,11 @@ Indemnités forfaitaires pour le travail de relations publiques
 Annexe 5:
 
 Adaptation au pouvoir d’achat (art. 110)
+
+156
+
+Introduit par le ch. I de l’O du DFAE du 6 août 2008, en vigueur depuis le 1er janv. 2008
+(RO 2008 3935). Ces dispositions ont actuellement une nouvelle teneur.
 
 53
 
@@ -3716,7 +3731,8 @@ Conditions de vie très difficiles
 
 Pour le calcul des 12 années pondérées, on calcule la différence de points
 entre les valeurs limites «conditions de vie très difficiles» (62 points) et
-«ville de Berne» (95 points), soit 33 points, et on la multiplie par 12 (= années). Le résultat de 396 points correspond à 12 années pondérées.
+«ville de Berne» (95 points), soit 33 points, et on la multiplie par 12 (=
+années). Le résultat de 396 points correspond à 12 années pondérées.
 
 4.
 
@@ -4921,7 +4937,7 @@ Wellington
 Ordonnance sur le personnel de la Confédération – O du DFAE
 
 172.220.111.343.3
-Annexe 2150
+Annexe 2157
 (art. 27 et 34)
 
 Attribution aux bandes de fonction et aux classes de salaire
@@ -4971,7 +4987,7 @@ Employés du service diplomatique qui, après au moins trois ans d’activité e
 22e classe de salaire, ont acquis une expérience professionnelle étendue et à qui sont
 confiées des tâches spécialisées exigeantes dans le domaine de la défense diplomatique des intérêts.
 
-150
+157
 
 Nouvelle teneur selon le ch. II de l’O du DFAE du 28 sept. 2005 (RO 2005 4703). Mise à
 jour selon le ch. II de l’O du DFAE du 7 avril 2008 (RO 2008 1655).
@@ -5006,7 +5022,8 @@ Classe de salaire 26
 Employés du service diplomatique qui, après au moins trois ans d’activité en
 24e classe de salaire se voient confier des tâches avec responsabilités de conduite de
 niveau moyen dans le domaine de la défense diplomatique des intérêts ou, qui, dans
-certains cas, assument en raison de leurs connaissances spécialisées dans un domaine politique, économique, culturel ou autre, des tâches spécialisées hautement
+certains cas, assument en raison de leurs connaissances spécialisées dans un
+domaine politique, économique, culturel ou autre, des tâches spécialisées hautement
 qualifiées dans le domaine de la défense diplomatique des intérêts. En font notamment partie les employés qui:
 
 62
@@ -5017,7 +5034,8 @@ exercent la fonction de suppléant d’un chef de mission, ou
 
 –
 
-dirigent une unité d’organisation importante comportant des tâches de défense diplomatique des intérêts au sein d’une mission, ou
+dirigent une unité d’organisation importante comportant des tâches de
+défense diplomatique des intérêts au sein d’une mission, ou
 
 –
 
@@ -5038,7 +5056,8 @@ de la défense diplomatique des intérêts ou d’une unité d’organisation é
 
 –
 
-dans des cas particuliers, exercent la fonction de suppléant du chef d’une représentation consulaire.
+dans des cas particuliers, exercent la fonction de suppléant du chef d’une
+représentation consulaire.
 
 Ordonnance sur le personnel de la Confédération – O du DFAE
 
@@ -5146,16 +5165,20 @@ Employés du service diplomatique ayant au moins trois ans d’activité en 32e 
 de salaire à qui sont confiées l’une des fonctions de cadre suivantes:
 –
 
-Direction de l’une des missions suivantes: Abuja, Addis-Abeba, Accra, Alger, Amman, Beyrouth, Bogotá, Colombo, Dakar, Damas, Dar es Salam,
+Direction de l’une des missions suivantes: Abuja, Addis-Abeba, Accra,
+Alger, Amman, Beyrouth, Bogotá, Colombo, Dakar, Damas, Dar es Salam,
 Dhaka, Dublin, Guatemala, Hanoi, Harare, La Havane, Kinshasa, Kuala
 Lumpur, Lima, Luxemburg, Manille, Maputo, Quito, Rabat, Riga, San José,
-Santiago, Sarajevo, Singapour, Skopje, Tachkent, Tiflis, Tirana, Tunis, Zagreb
+Santiago, Sarajevo, Singapour, Skopje, Tachkent, Tiflis, Tirana, Tunis,
+Zagreb
 
 –
 
 Fonctions à la centrale: directeur suppléant DRE, directeur suppléant DDIP,
 chef du protocole, chef CAP, ambassadeur gestion des conflits, chef PRS,
-chef CIPS, Désarmement Genève, Centre pour la politique de sécurité Genève, Centre international de déminage humanitaire Genève, secrétaire général suppléant
+chef CIPS, Désarmement Genève, Centre pour la politique de sécurité
+Genève, Centre international de déminage humanitaire Genève, secrétaire
+général suppléant
 
 A5
 
@@ -5272,7 +5295,8 @@ Classe de salaire 16
 
 Employés du service consulaire qui, après au moins deux ans d’activité en 14e classe
 de salaire, assument de manière autonome une large gamme de tâches spécialisées
-dans le domaine des prestations consulaires et de l’administration ou dans des domaines comparables.
+dans le domaine des prestations consulaires et de l’administration ou dans des
+domaines comparables.
 B1.4
 
 Vice-consul
@@ -5365,7 +5389,8 @@ assument la suppléance d’une grande chancellerie ou la conduite d’un servic
 –
 
 assument à la centrale la conduite d’un service administratif ou d’une unité
-d’organisation comparable, ou la suppléance d’un service administratif important ou d’une unité d’organisation comparable, ou
+d’organisation comparable, ou la suppléance d’un service administratif
+important ou d’une unité d’organisation comparable, ou
 
 –
 
@@ -5394,7 +5419,8 @@ ch. B2.1, ou
 –
 
 assument, dans des cas particuliers et en raison de leur aptitude générale à la
-défense diplomatique des intérêts, des tâches semblables à celles des employés visés au ch. A1.2.
+défense diplomatique des intérêts, des tâches semblables à celles des
+employés visés au ch. A1.2.
 
 B2.3
 
@@ -5413,7 +5439,8 @@ ch. B2.1, par leur efficacité, leur initiative, leur autonomie, leur sens des r
 –
 
 assument, dans des cas particuliers et en raison de leur aptitude générale à la
-défense des intérêts diplomatiques, des tâches semblables à celles des employés visés au ch. A1.3.
+défense des intérêts diplomatiques, des tâches semblables à celles des
+employés visés au ch. A1.3.
 
 B3
 
@@ -5464,7 +5491,8 @@ assument la suppléance d’une très grande chancellerie, ou
 
 –
 
-assument la conduite d’une section ou d’une unité d’organisation comparable à la centrale, ou la suppléance d’une section importante chargée de tâches de défense des intérêts consulaires ou d’une unité d’organisation
+assument la conduite d’une section ou d’une unité d’organisation comparable à la centrale, ou la suppléance d’une section importante chargée de
+tâches de défense des intérêts consulaires ou d’une unité d’organisation
 d’importance comparable, ou la suppléance d’une division ou d’une unité
 d’organisation comparable, ou
 
@@ -5611,7 +5639,8 @@ mission ou de poste ou pour les titulaires de fonctions comparables à la centra
 des travaux d’appui ou des travaux exigeants de secrétariat pour des chefs de
 mission suppléants ou pour les titulaires de fonctions comparables à la centrale
 
-ou qui accomplissent des tâches spécialisées simples dans les domaines de la défense des intérêts, des prestations consulaires ou dans des domaines comparables.
+ou qui accomplissent des tâches spécialisées simples dans les domaines de la
+défense des intérêts, des prestations consulaires ou dans des domaines comparables.
 C2.2
 
 Assistant d’équipe
@@ -5632,7 +5661,8 @@ Employés du service de secrétariat et spécialisé ayant au moins deux ans d�
 dans la 14e ou la 15e classe de salaire
 qui exécutent de manière autonome des tâches exigeantes de secrétariat ou des
 tâches d’appui pour les chefs de mission ou pour les titulaires de fonctions comparables à la centrale ou
-qui accomplissent des tâches spécialisées importantes dans les domaines de la défense des intérêts, des prestations consulaires ou dans des domaines comparables.
+qui accomplissent des tâches spécialisées importantes dans les domaines de la
+défense des intérêts, des prestations consulaires ou dans des domaines comparables.
 C2.4
 
 Assistant d’équipe
@@ -5869,7 +5899,7 @@ le voyage de transfert.
 Ordonnance sur le personnel de la Confédération – O du DFAE
 
 172.220.111.343.3
-Annexe 4151
+Annexe 4158
 (art. 106 et 121)
 
 Indemnités forfaitaires pour le travail de relations publiques
@@ -5901,7 +5931,7 @@ Collaborateurs
 12
 13
 
-151
+158
 
 20 558
 17 850
