@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordinanza del DFAE del 20 settembre 2002 concernente l'ordinanza sul personale federale (O-OPers-DFAE)"
 short: "O-OPers-DFAE"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20090101-it-pdf-a.pdf"
+version: "2009-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20090301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20090301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFAE
 concernente l’ordinanza sul personale federale
 (O-OPers–DFAE)
-del 20 settembre 2002 (Stato 1° gennaio 2009)
+del 20 settembre 2002 (Stato 1° marzo 2009)
 
 Il Dipartimento federale degli affari esteri (DFAE),
 d’intesa con il Dipartimento federale delle finanze (DFF);
@@ -166,9 +166,6 @@ Trasferimento
 (art. 2 OPers)
 
 In merito al trasferimento di impiegati soggetti all’obbligo di trasferimento decide:
-
-5
-
 a.
 
 il Consiglio federale per i capimissione;
@@ -188,15 +185,7 @@ d.
 
 la DRE per gli altri impiegati.
 
-Nuova espr. giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347). Di detta
-modifica é stato tenuto conto in tutto il presente testo.
-
-3
-
-172.220.111.343.3
 Art. 76
-
-Personale federale
 
 Autorizzazioni in materia di diritto del personale
 (art. 2 OPers)
@@ -205,10 +194,19 @@ Autorizzazioni in materia di diritto del personale
 
 a.
 
+5
+6
+
 la rinuncia a privilegi e immunità secondo la Convenzione di Vienna del
 18 aprile 19617 sulle relazioni diplomatiche o la Convenzione di Vienna del
 24 aprile 19638 sulle relazioni consolari;
+Nuova espr. giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347). Di detta
+modifica é stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 
+3
+
+172.220.111.343.3
 b.
 
 l’appartenenza a un’associazione con sede all’estero;
@@ -216,6 +214,8 @@ l’appartenenza a un’associazione con sede all’estero;
 c.
 
 l’accettazione di regali di un certo valore;
+
+Personale federale
 
 d.
 
@@ -249,13 +249,6 @@ Altre decisioni del datore di lavoro
 (art. 2, 97 e 98 OPers)
 
 Per le decisioni del datore di lavoro non menzionate negli articoli 3–6 sono competenti:
-
-6
-7
-8
-
-4
-
 a.
 
 il DFAE per le persone di cui all’articolo 2 capoverso 1 OPers;
@@ -267,14 +260,6 @@ la DSC per i suoi impiegati, fatta salva la lettera a;
 c.
 
 la DRE per gli altri impiegati.
-
-Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-RS 0.191.01
-RS 0.191.02
-
-Ordinanza del DFAE
-
-172.220.111.343.3
 
 Capitolo 2: Valutazione del personale nei servizi di carriera
 Art. 10
@@ -293,14 +278,27 @@ Valutazione delle prestazioni e concertazione degli obiettivi
 
 divisione politica competente. Se il luogo d’impiego è distante dalla centrale, gli
 obiettivi sono convenuti per corrispondenza.
+7
+8
+
+4
+
+RS 0.191.01
+RS 0.191.02
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 2 Il capomissione verifica sul posto il raggiungimento degli obiettivi e comunica per
 
 scritto il risultato alla divisione politica competente.9
-3 I capimissione sono inseriti nel livello di valutazione A. In casi motivati, la divi-
+3 I capimissione sono inseriti nel livello di valutazione 3. In casi motivati, la divisio-
 
-sione politica competente può assegnare una valutazione divergente. Se l’interessato
-non è d’accordo con questa valutazione, può chiedere una verifica da parte della
-divisione politica competente. Rimane salva l’eliminazione delle divergenze secondo gli articoli 150 e 151.10
+ne politica competente può assegnare una valutazione divergente. Se non è
+d’accordo con questa valutazione, l’interessato può chiedere una verifica da parte
+della divisione politica competente. Rimane salva l’eliminazione delle divergenze
+secondo gli articoli 150 e 151.10
 Art. 12
 
 Valutazione del potenziale
@@ -322,32 +320,12 @@ In generale
 1 Il candidato ai servizi di carriera deve:
 
 a.
-9
-10
-11
-12
 
 avere al massimo:
+1. 35 anni al momento in cui svolge il concorso di ammissione per il servizio diplomatico e per il servizio consolare, settore funzioni di gestione delle attività,
+2. 32 anni al momento in cui svolge il concorso di ammissione per il servizio consolare, settore servizi consolari e amministrazione;
 
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
-
-5
-
-172.220.111.343.3
-1.
-2.
 b.
-
-Personale federale
-
-35 anni al momento in cui svolge il concorso di ammissione per il servizio diplomatico e per il servizio consolare, settore funzioni di gestione delle attività,
-32 anni al momento in cui svolge il concorso di ammissione per il servizio consolare, settore servizi consolari e amministrazione;
 
 avere l’esercizio dei diritti civili ed essere capace di esercitare una carica
 pubblica;
@@ -368,6 +346,25 @@ dichiararsi disposto ad adempiere l’obbligo di trasferimento.
 
 capoverso 1, deve avere una licenza o un master rilasciati da un’università svizzera o
 una formazione equivalente.
+9
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
+
+5
+
+172.220.111.343.3
+
+Personale federale
+
 3 Il candidato al servizio consolare, settore funzioni di gestione delle attività, oltre ad
 
 adempiere le condizioni di cui al capoverso 1, deve avere un diploma di una scuola
@@ -400,18 +397,10 @@ Altre cittadinanze
 L’organo competente conformemente all’articolo 4 (autorità di assunzione) può
 assumere a tempo indeterminato una persona che non ha esclusivamente la cittadinanza svizzera solo se questa persona ha dimostrato che:
 a.
-13
-
-6
 
 ha rinunciato definitivamente alle sue cittadinanze estere; o
-RS 120.4
-
-Ordinanza del DFAE
 
 b.
-
-172.220.111.343.3
 
 non è possibile una rinuncia alla cittadinanza estera o una sua perdita secondo la legislazione dello Stato interessato.
 
@@ -425,6 +414,19 @@ Concorso di ammissione
 
 fatto salvo l’articolo 13 capoversi 5 e 6, dopo il superamento del concorso di ammissione. Quest’ultimo si compone di un esame di ammissione, di una formazione
 interna e di un esame finale.
+
+13
+14
+
+6
+
+RS 120.4
+Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 2 Nel concorso di ammissione vengono esaminate l’idoneità generale, la personalità
 
 e le necessarie conoscenze di due lingue straniere.
@@ -462,21 +464,11 @@ Assunzione a tempo determinato
 1 I candidati ammessi alla formazione sono assunti a tempo determinato per la durata
 
 della formazione.
-
-14
-15
-
-Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
-Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
-
-7
-
-172.220.111.343.3
-
-Personale federale
-
 2 Il periodo di prova è di tre mesi.
 3 Lo stipendio iniziale è stabilito come segue:
+
+15
+16
 
 a.
 
@@ -488,7 +480,15 @@ b.
 nel quadro della classe di stipendio 12 per i candidati al servizio consolare,
 settore servizi consolari e amministrazione.16
 
+Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
+Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
+
+7
+
+172.220.111.343.3
 Art. 20
+
+Personale federale
 
 Assunzione a tempo indeterminato
 (art. 25 OPers)
@@ -536,17 +536,6 @@ Indicizzazione dei luoghi d’impiego
 1 La DRE determina d’intesa con il DFF i criteri da considerare nell’assegnazione
 
 dei punti ai luoghi d’impiego all’estero e la loro ponderazione.
-
-16
-
-8
-
-Nuovo testo giusta il n. I dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
 2 Determina annualmente le condizioni di vita nei luoghi d’impiego e allestisce un
 
 indice nel quale le condizioni di vita nella città di Berna costituiscono il valore di
@@ -554,7 +543,14 @@ riferimento con 100 punti. Rende noto l’indice.
 3 Pone in vigore i valori dell’indice al 1° gennaio dell’anno successivo. In casi ecce-
 
 zionali può procedere a un adeguamento anticipato.
+
+8
+
+Ordinanza del DFAE
+
 Art. 24
+
+172.220.111.343.3
 
 Ponderazione dei luoghi d’impiego e degli anni di soggiorno
 (art. 34 OPers)
@@ -604,18 +600,6 @@ Promozioni
 1 È considerato come una promozione il passaggio a una classe di stipendio supe-
 
 riore.
-
-17
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-9
-
-172.220.111.343.3
-
-Personale federale
-
 2 Gli impiegati possono essere promossi nell’ambito di una fascia di funzione o in
 
 una fascia di funzione superiore conformemente all’allegato 2.
@@ -623,9 +607,19 @@ una fascia di funzione superiore conformemente all’allegato 2.
 
 a.
 
+17
+
 due anni in una classe di stipendio per le promozioni fino alla classe di stipendio 20;
 
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+9
+
+172.220.111.343.3
 b.
+
+Personale federale
 
 tre anni in una classe di stipendio per le promozioni nella classe di stipendio
 22 o in una classe superiore.
@@ -633,7 +627,7 @@ tre anni in una classe di stipendio per le promozioni nella classe di stipendio
 4 Se l’ultima promozione non era valida per l’inizio di un anno, la durata minima di
 
 cui al capoverso 3 può essere ridotta di tre mesi al massimo.
-5...18
+5…18
 
 Art. 28
 
@@ -642,39 +636,19 @@ Evoluzione dello stipendio in caso di promozioni
 
 1 La base di calcolo per l’evoluzione annuale dello stipendio in funzione delle pre-
 
-stazioni e dell’esperienza è data dall’importo massimo del livello di valutazione A
-della classe di stipendio più elevata della relativa funzione.
+stazioni e dell’esperienza è data dall’importo massimo della classe di stipendio più
+elevata della relativa funzione.19
 2 Gli impiegati che sono stati promossi in una fascia di funzione superiore ricevono
 
 un aumento straordinario dello stipendio. Esso corrisponde alla metà della differenza
 tra gli importi massimi nell’attuale e nella nuova classe di stipendio.
-Art. 29
-
-Premi di riconoscimento
-(art. 49 OPers)
-
-1
-Se l’evoluzione dello stipendio conformemente all’articolo 28 raggiunge l’importo
-massimo del livello di valutazione A della classe di stipendio più elevata della fascia
-di funzione applicabile, può essere versato un premio di riconoscimento qualora le
-prestazioni corrispondano al livello di valutazione A+ o A++. Se, per motivi oggettivi, questo importo massimo non può essere raggiunto, il premio di riconoscimento
-può essere accordato alle stesse condizioni se viene raggiunto l’importo massimo
-fissato per il livello di valutazione A della classe di stipendio determinante.19
-2
-
-Non può essere versato alcun premio di riconoscimento per promozioni all’interno
-di una fascia di funzione.
+Art. 2920
 Art. 30
 
 Condizioni di promozione
 
 1 Le promozioni si basano sulle esigenze di servizio e sull’idoneità degli impiegati.
 2 L’idoneità degli impiegati a una funzione superiore è stabilita in base:
-
-18
-19
-
-10
 
 a.
 
@@ -684,15 +658,7 @@ b.
 
 alla valutazione delle prestazioni;
 
-Abrogato dal n. I dell’O del DFAE dell’8 apr. 2003 (RU 2003 1019).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-Ordinanza del DFAE
-
 c.
-
-172.220.111.343.3
 
 ad altre basi di valutazione come rapporti relativi a ispezioni o test attitudinali.
 
@@ -710,7 +676,23 @@ Art. 31
 Decisione di promozione
 
 Prima di decidere, l’organo competente della promozione sente la competente commissione di promozione. Comunica la decisione direttamente all’impiegato promosso.
+18
+19
+20
+
+10
+
+Abrogato dal n. I dell’O del DFAE dell’8 apr. 2003 (RU 2003 1019).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Abrogato dal n. I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009
+(RU 2009 737).
+
+Ordinanza del DFAE
+
 Art. 32
+
+172.220.111.343.3
 
 Commissioni di promozione
 
@@ -743,22 +725,12 @@ stessa fascia della precedente.
 superiore all’attuale possono ricevere un’indennità di funzione se almeno quattro
 classi di stipendio separano la loro classe di stipendio dalla classe di stipendio più
 bassa della fascia di funzione alla quale hanno avuto accesso. L’importo di questa
-indennità di funzione corrisponde alla differenza tra l’importo massimo del livello di
-valutazione A della loro classe di stipendio e l’importo massimo del livello di valutazione A della classe di stipendio immediatamente superiore.20
+indennità di funzione corrisponde alla differenza tra l’importo massimo della loro
+classe di stipendio e l’importo massimo della classe di stipendio immediatamente
+superiore.21
 1ter Nei casi di cui al capoverso 1bis, il direttore della DRE può stabilire, eccezionalmente, un’indennità di funzione d’importo più elevato. La somma del salario e
-
-20
-
-Introdotto dal n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-11
-
-172.220.111.343.3
-
-Personale federale
-
-dell’indennità di funzione non deve superare l’importo massimo del livello di valutazione A della classe di stipendio più alta della fascia di funzione del nuovo posto.21
+dell’indennità di funzione non deve superare l’importo massimo della classe di
+stipendio più alta della fascia di funzione del nuovo posto.22
 2 Gli impiegati che sono trasferiti in un posto che rientra in una fascia di funzione
 
 inferiore all’attuale e il cui stipendio attuale supera l’importo massimo giustificato in
@@ -772,6 +744,19 @@ funzione. Sono fatti salvi i casi particolari di cui al capoverso 3.
 zione 3–5 da un impiegato integrato in una fascia di funzione superiore se il contingente di posti di questa fascia di funzione non è ancora esaurito. Gli impiegati
 ricevono lo stipendio attuale. L’indennità di funzione della fascia di funzione 6 viene
 a cadere con il trasferimento a un nuovo posto.
+21
+22
+
+Introdotto dal n. I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta
+il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009 (RU 2009 737).
+Introdotto dal n. I dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Nuovo testo giusta
+il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009 (RU 2009 737).
+
+11
+
+172.220.111.343.3
+
+Personale federale
 
 Sezione 2:
 Valutazione della funzione e organi di valutazione nei servizi
@@ -794,11 +779,6 @@ Organi di valutazione
 (art. 53 OPers)
 
 Gli organi di valutazione delle funzioni dei servizi di carriera sono:
-
-21
-
-12
-
 a.
 
 il DFF per le funzioni delle classi di stipendio 35–38, conformemente
@@ -812,15 +792,8 @@ c.
 
 la DRE per le funzioni delle classi di stipendio 1–31.
 
-Introdotto dal n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
 Sezione 3:
-Supplementi speciali per gli impiegati in servizio all’estero22
+Supplementi speciali per gli impiegati in servizio all’estero23
 Art. 36
 1 La DRE, su proposta della rappresentanza estera e d’intesa con la divisione politica
 
@@ -837,6 +810,17 @@ cento.
 3 Il supplemento è versato di regola per un massimo di sei mesi. La durata può
 
 essere prolungata in presenza di motivi validi per altri sei mesi.
+
+23
+
+12
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
 
 Sezione 4: Prestazioni sociali agli impiegati in servizio all’estero
 Art. 37
@@ -855,7 +839,7 @@ capoverso 2 lettera a OPers per incapacità totale al lavoro fino alla morte;
 b.
 
 alla parte del guadagno determinante corrispondente al grado d’invalidità
-secondo la legge federale del 20 marzo 198123 sull’assicurazione contro gli
+secondo la legge federale del 20 marzo 198124 sull’assicurazione contro gli
 infortuni (LAINF) in caso di incapacità parziale al lavoro.
 
 2 Per pregiudizio delle relazioni personali nei casi di cui al capoverso 1 lettera a, il
@@ -868,24 +852,7 @@ Altre prestazioni
 
 1 Il datore di lavoro paga le spese di cura dell’impiegato in servizio all’estero secon-
 
-do i principi della LAINF24 e le spese del rito funebre secondo l’articolo 26 capo-
-
-22
-23
-24
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-RS 832.20
-RS 832.20
-
-13
-
-172.220.111.343.3
-
-Personale federale
-
-verso 4 dell’ordinanza del DFF del 6 dicembre 200125 concernente l’ordinanza sul
+do i principi della LAINF25 e le spese del rito funebre secondo l’articolo 26 capoverso 4 dell’ordinanza del DFF del 6 dicembre 200126 concernente l’ordinanza sul
 personale federale (O-OPers-DFF) se le persone di accompagnamento e i figli che
 vivono nella stessa economia domestica, nella misura in cui abbiano diritto ad assegni di custodia, subiscono infortuni e malattie ai sensi degli articoli 39 e 40.
 2 Per la riduzione o il rifiuto delle prestazioni di cui al capoverso 1, l’articolo 27
@@ -898,6 +865,11 @@ Infortuni professionali
 
 Sono considerati infortuni professionali per gli impiegati in servizio all’estero in
 particolari gli infortuni:
+
+24
+25
+26
+
 a.
 
 in seguito ad azioni di guerra, rivoluzione o tumulti;
@@ -916,7 +888,16 @@ d.
 
 in seguito a un atto di violenza rivolto contro di essi a causa della loro funzione.
 
+RS 832.20
+RS 832.20
+RS 172.220.111.31
+
+13
+
+172.220.111.343.3
 Art. 40
+
+Personale federale
 
 Malattie professionali
 (art. 63 OPers)
@@ -944,21 +925,11 @@ rapporto di servizio e ha luogo entro il più breve termine possibile.
 medico dell’Amministrazione generale della Confederazione e decide in merito al
 nesso causale.
 
-25
-
-14
-
-RS 172.220.111.31
-
-172.220.111.343.3
-
-Ordinanza del DFAE
-
-Capitolo 5: Tempo di lavoro degli impiegati in servizio all’estero26
-Sezione 1:27 ...
+Capitolo 5: Tempo di lavoro degli impiegati in servizio all’estero27
+Sezione 1:28 …
 Art. 41 a 46
 
-... 28
+…29
 Art. 47
 
 Orario settimanale del lavoro
@@ -988,10 +959,31 @@ sotto i 63 punti dell’indice:
 
 6 ore.
 
-3 Le disposizioni di cui all’articolo 64 capoverso 2 OPers sui giorni di compensa-
+3 Le disposizioni di cui all’articolo 64 capoversi 2 e 2bis OPers sui giorni di compen-
 
-zione si applicano per analogia.
-Art. 4829
+sazione si applicano per analogia.30
+
+27
+28
+29
+30
+
+14
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+
+Ordinanza del DFAE
+
+Art. 4831
+
+172.220.111.343.3
 
 Presenza obbligatoria, orario di lavoro fisso
 (art. 64 OPers)
@@ -999,7 +991,7 @@ Presenza obbligatoria, orario di lavoro fisso
 I capi delle rappresentanze all’estero e degli uffici esterni della DSC stabiliscono gli
 orari di lavoro a scelta e gli orari di lavoro fissi nei loro settori. In casi motivati
 possono autorizzare deroghe per alcuni impiegati.
-Art. 4930
+Art. 4932
 
 Servizio di picchetto
 (art. 13 O-OPers)
@@ -1007,30 +999,6 @@ Servizio di picchetto
 1 In tempi normali, i capi delle rappresentanze all’estero e degli uffici esterni della
 
 DSC ordinano il servizio di picchetto nei loro settori d’intesa con la DRE rispettivamente con la DSC.
-
-26
-27
-28
-29
-30
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-15
-
-172.220.111.343.3
-
-Personale federale
-
 2 In casi di crisi e di emergenza ordinano autonomamente un eventuale servizio di
 
 picchetto allargato che risulti necessario nei loro settori e ne informano immediatamente la DRE rispettivamente la DSC.
@@ -1040,85 +1008,85 @@ ufficio esterno sia sempre raggiungibile.
 Art. 50
 
 Orari di lavoro flessibili
-(art. 64 OPers e art. 30-33 O-OPers-DFF)
+(art. 64 e 64a OPers; art. 30–33 O-OPers)33
 
-1 Fatti salvi accordi divergenti, a partire dalla classe di stipendio 24 si applica l’ora-
+1 Per gli impiegati della classe di stipendio 24 o superiore si applica l’orario di
 
-rio di lavoro basato sulla fiducia.
+lavoro basato sulla fiducia.34
+1bis Per gli impiegati della classe di stipendio 23 o inferiore può essere concordato
+l’orario di lavoro basato sulla fiducia se essi hanno diritto a un importo forfettario
+per attività di pubbliche relazioni di cui all’articolo 103, oppure se viene loro attribuita una funzione di conduzione.35
+1ter L’indennità in contanti versata in caso di orario di lavoro basato sulla fiducia si
+
+calcola secondo l’articolo 35a O-OPers.36
 2 Le forme di durata del lavoro flessibile, ossia il modello con diverse varianti di
 
 durata del lavoro, la durata del lavoro calcolata sull’arco dell’anno e l’orario del
-lavoro effettuato in gruppo non sono applicate.31
-3 I capi delle rappresentanze all’estero e degli uffici esterni della DSC autorizzano
-
-gli orari di lavoro flessibili nei loro settori conformemente agli interessi di servizio.32
-Art. 51
-
-Congedo sabbatico
-(art. 64 OPers e art. 34 O-OPers-DFF)
-
-1 Se si applica l’orario di lavoro basato sulla fiducia, può essere concordato un
-
-congedo sabbatico con:
-a.
-
-gli impiegati della classe di stipendio 24 o superiore; oppure
-
-b.
-
-gli impiegati fino alla classe di stipendio 23 ai quali sono affidate funzioni di
-gestione e che hanno diritto a un importo forfettario per attività di pubbliche
-relazioni conformemente all’articolo 103.33
-
-2 Nei casi di cui al capoverso 1, agli impiegati possono essere accreditate complessi-
-
-vamente fino a 100 ore l’anno sul conto del congedo sabbatico.
-3 Gli impiegati in servizio all’estero prendono congedi sabbatici in occasione dei
-
-trasferimenti o dopo la fine di un impiego. In casi particolari, la DRE o la DSC può
-autorizzarli a prendere questi congedi in un altro momento.34
-4 L’accredito di tempo è convertito in giorni di congedo sulla base di un orario set-
-
-timanale del lavoro di 41 ore.
+lavoro effettuato in gruppo non sono applicate.37
 
 31
 32
 33
 34
+35
+36
+37
 
-16
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Introdotto dal n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Introdotto dal n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
 
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
+15
 
 172.220.111.343.3
 
+Personale federale
+
+3 I capi delle rappresentanze all’estero e degli uffici esterni della DSC autorizzano
+
+gli orari di lavoro flessibili nei loro settori conformemente agli interessi di servizio.38
+Art. 51
+
+Congedo sabbatico
+(art. 64 e 64a OPers; art. 34 O-OPers)39
+
+1 e 2 …40
+3 Gli impiegati in servizio all’estero prendono congedi sabbatici in occasione dei
+
+trasferimenti o dopo la fine di un impiego. In casi particolari, la DRE o la DSC può
+autorizzarli a prendere questi congedi in un altro momento.41
+4 L’accredito di tempo è convertito in giorni di congedo sulla base di un orario set-
+
+timanale del lavoro di 41 ore.
 5
-È fatto salvo l’articolo 34 capoversi 3–5 O-OPers35. Se il termine di cui all’articolo
-34 capoverso 4 O-OPers è prolungato, l’accredito di tempo rimane limitato a 500 ore
-al massimo.36
+
+Se il termine di cui all’articolo 34 capoverso 4 O-OPers è prolungato, l’accredito di
+tempo rimane limitato a 500 ore al massimo.42
 
 6 Le
 
 prestazioni del DFAE durante un congedo sabbatico si basano sul luogo
 d’impiego di Berna. Chi non prende il congedo in occasione di un trasferimento può,
 in casi motivati, chiedere alla DRE rispettivamente alla DSC che siano assunti gli
-eventuali costi fissi al luogo d’impiego per la durata del congedo.37
+eventuali costi fissi al luogo d’impiego per la durata del congedo.43
 
 Art. 52
 
 Lavoro aggiuntivo e lavoro straordinario
 (art. 65 OPers)
 
-1 e 2 ...38
+1 e 2 …44
 3 Il lavoro straordinario o aggiuntivo ordinato dal superiore o riconosciuto successi-
 
 vamente deve essere rilevato per scritto e vistato dal superiore.
@@ -1127,8 +1095,41 @@ vamente deve essere rilevato per scritto e vistato dal superiore.
 lavoro aggiuntivo non sono rilevati.
 5 Il lavoro straordinario e il lavoro aggiuntivo devono essere compensati nel luogo
 
-d’impiego. Non possono essere trasferiti nel nuovo luogo d’impiego.39
+d’impiego. Non possono essere trasferiti nel nuovo luogo d’impiego.45
+
+38
+39
+40
+41
+42
+43
+44
+45
+
+16
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Abrogati dal n. I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Abrogati dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+Ordinanza del DFAE
+
 Art. 53
+
+172.220.111.343.3
 
 Giorni di libero
 (art. 66 OPers)
@@ -1140,7 +1141,7 @@ domenica nel luogo all’estero e i giorni festivi generali.
 2 Su proposta del capo della rappresentanza all’estero o dell’ufficio esterno della
 
 DSC e in considerazione degli usi nel luogo d’impiego e delle esigenze di servizio,
-la DRE o la DSC può:40
+la DRE o la DSC può:46
 a.
 
 stabilire come giorno di libero il giorno della settimana che nel luogo d’impiego corrisponde alla domenica;
@@ -1152,32 +1153,6 @@ stabilire un numero di giorni festivi fino al massimo di cui al capoverso 1.
 3 Se conformemente al capoverso 2 risultano meno di 63 giorni di riposo per la rap-
 
 presentanza all’estero, il numero di giorni di riposo è aumentato di conseguenza.
-
-35
-36
-37
-38
-39
-40
-
-RS 172.220.111.31
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Abrogati dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-17
-
-172.220.111.343.3
-
-Personale federale
-
 4 Se conformemente al capoverso 2 risultano più di 63 giorni per la rappresentanza
 
 all’estero, il numero di giorni di compensazione conformemente all’articolo 64
@@ -1188,17 +1163,22 @@ essere compensati con tempo libero di uguale durata.
 6 I capi delle rappresentanze all’estero e degli uffici esterni della DSC decidono nei
 
 loro settori sul momento della compensazione. Essa ha luogo di regola entro tre
-mesi, in ogni caso prima di un trasferimento o della fine di un impiego.41
+mesi, in ogni caso prima di un trasferimento o della fine di un impiego.47
 
 Capitolo 6: Vacanze e congedi
 Sezione 1: Autorizzazione
-Art. 5442
-Art. 5543
+Art. 5448
+Art. 5549
 
 Competenze
 (art. 67 e 68 OPers)
 
 1 Sono competenti per l’approvazione del piano delle vacanze:
+
+46
+47
+48
+49
 
 a.
 
@@ -1211,8 +1191,21 @@ i capimissione per i capiposto loro subordinati;
 c.
 
 i capisezione per i capi loro subordinati degli uffici esterni della DSC;
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
 
+17
+
+172.220.111.343.3
 d.
+
+Personale federale
 
 i capi delle rappresentanze all’estero e degli uffici esterni della DSC per gli
 impiegati loro subordinati.
@@ -1222,30 +1215,13 @@ impiegati loro subordinati.
 colo 9. Può essere delegata ai capi delle rappresentanze all’estero e degli uffici
 esterni della DSC.
 
-41
-42
-43
-
-18
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
-Sezione 2: Vacanze degli impiegati in servizio all’estero44
+Sezione 2: Vacanze degli impiegati in servizio all’estero50
 Art. 56
 
 Diritto
 (art. 67 OPers)
 
-1 Gli impiegati in servizio all’estero hanno diritto a vacanze di:45
+1 Gli impiegati in servizio all’estero hanno diritto a vacanze di:51
 
 a.
 
@@ -1270,7 +1246,7 @@ molto difficili.
 4 Il diritto alle vacanze in caso di trasferimenti in luoghi d’impiego con altre condi-
 
 zioni di vita durante un anno civile si basa sulla durata dell’impiego nei diversi luoghi d’impiego.
-Art. 5746
+Art. 5752
 
 Per viaggi di servizio e impieghi temporanei all’estero
 (art. 67 OPers)
@@ -1278,7 +1254,25 @@ Per viaggi di servizio e impieghi temporanei all’estero
 Se un viaggio di servizio o un impiego temporaneo fuori dal luogo d’impiego vero e
 proprio dura più di 30 giorni, il diritto alle vacanze è adeguato di un giorno ogni
 30 giorni di viaggio o di impiego in luoghi con altre condizioni di vita.
+
+50
+51
+52
+
+18
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+Ordinanza del DFAE
+
 Art. 58
+
+172.220.111.343.3
 
 Per interruzione prematura delle vacanze
 (art. 67 OPers)
@@ -1293,40 +1287,22 @@ Per il servizio militare o civile
 
 Agli impiegati che prestano volontariamente il servizio militare o civile, obbligatorio
 in caso di domicilio in Svizzera, è ridotto nella misura dei giorni di servizio prestati
-
-44
-45
-46
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-19
-
-172.220.111.343.3
-
-Personale federale
-
 il diritto supplementare alle vacanze concesso all’estero rispetto al diritto alle
 vacanze in Svizzera.
 
-Sezione 3: Congedo degli impiegati in servizio all’estero47
+Sezione 3: Congedo degli impiegati in servizio all’estero53
 Art. 60
 1 Gli impiegati in servizio all’estero possono ricevere un congedo pagato in partico-
 
-lare per le attività e gli eventi indicati nell’allegato 3.48
+lare per le attività e gli eventi indicati nell’allegato 3.54
 2 Per matrimoni, nascite, lutti come pure per malattie e infortuni conformemente
 
-all’articolo 40 capoverso 3 O-OPers-DFF49 il congedo può esser prolungato per la
+all’articolo 40 capoverso 3 O-OPers-DFF55 il congedo può esser prolungato per la
 durata del viaggio di quattro giorni al massimo.
 
 Capitolo 7:
 Altre prestazioni del datore di lavoro per gli impiegati in servizio
-all’estero50
+all’estero56
 Sezione 1: Rimborso dei viaggi di servizio
 Art. 61
 
@@ -1334,6 +1310,11 @@ Definizioni
 (art. 72 OPers)
 
 1 Sono considerati viaggi di servizio:
+
+53
+54
+55
+56
 
 a.
 
@@ -1344,31 +1325,6 @@ b.
 i viaggi dei capimissione alla Conferenza degli ambasciatori dal loro luogo
 di vacanze in Svizzera o dal confine svizzero.
 
-2 Non sono considerati viaggi di servizio:
-
-a.51 i viaggi per impieghi temporanei;
-b.
-
-i viaggi di trasferimento;
-
-c.52 i viaggi per consultazioni in Svizzera;
-
-47
-48
-49
-50
-51
-52
-
-20
-
-d.
-
-le visite dei figli;
-
-e.
-
-i viaggi nelle vicinanze del luogo d’impiego se l’impiegato riceve un’indennità forfettaria per attività di pubbliche relazioni;
 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
 (RU 2005 4703).
 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
@@ -1376,13 +1332,28 @@ Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1°
 RS 172.220.111.31
 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
 (RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 
-Ordinanza del DFAE
+19
 
 172.220.111.343.3
+
+Personale federale
+
+2 Non sono considerati viaggi di servizio:
+
+a.57 i viaggi per impieghi temporanei;
+b.
+
+i viaggi di trasferimento;
+
+c.58 i viaggi per consultazioni in Svizzera;
+d.
+
+le visite dei figli;
+
+e.
+
+i viaggi nelle vicinanze del luogo d’impiego se l’impiegato riceve un’indennità forfettaria per attività di pubbliche relazioni;
 
 f.
 
@@ -1400,10 +1371,7 @@ i.
 
 i viaggi per partecipare a manifestazioni di formazione;
 
-j.53
-
-i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
-
+j.59 i viaggi per recarsi a un colloquio di assunzione in seno al dipartimento.
 Art. 62
 
 Ordine e autorizzazione
@@ -1416,7 +1384,10 @@ a.
 
 il segretario generale, i direttori o per delega i capidivisione;
 
-b.54 i capi delle rappresentanze all’estero e degli uffici esterni della DSC.
+b.60
+
+i capi delle rappresentanze all’estero e degli uffici esterni della DSC.
+
 Art. 63
 
 Rimborso di viaggi in treno all’estero
@@ -1428,44 +1399,44 @@ Art. 64
 Rimborso di viaggi in aereo all’estero
 (art. 72 cpv. 2 lett. b OPers)
 
-1 Per i viaggi di servizio in aereo all’estero l’articolo 47 O-OPers-DFF55 si applica
+1 Per i viaggi di servizio in aereo all’estero l’articolo 47 O-OPers-DFF61 si applica
 
 per analogia.
-2 Per i viaggi pagati conformemente all’articolo 61 capoverso 2 lettere f–k è rimbor-
 
-sato il prezzo di un biglietto in classe economica. In presenza di motivi validi la
-DRE o la DSC può eccezionalmente autorizzare un biglietto aereo in classe business.56
-Art. 6557
-
-Rimborso in caso di utilizzo di veicoli a motore privati all’estero
-(art. 72 cpv. 2 lett. b OPers)
-
-In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio
-all’estero, l’indennità chilometrica ammonta a 60 centesimi per un’automobile e a
-25 centesimi per un motoveicolo o una motoretta. Il capo della rappresentanza
-53
-54
-55
-56
 57
+58
+59
+60
+61
 
+20
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 Introdotta dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 RS 172.220.111.31
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
 
-21
+Ordinanza del DFAE
 
 172.220.111.343.3
 
-Personale federale
+2 Per i viaggi pagati conformemente all’articolo 61 capoverso 2 lettere f–k è rimbor-
 
-all’estero o dell’ufficio esterno della DSC è competente per il rilascio dell’autorizzazione agli impiegati a lui subordinati.
+sato il prezzo di un biglietto in classe economica. In presenza di motivi validi la
+DRE o la DSC può eccezionalmente autorizzare un biglietto aereo in classe business.62
+Art. 6563
+
+Rimborso in caso di utilizzo di veicoli a motore privati all’estero
+(art. 72 cpv. 2 lett. b OPers)
+
+In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio
+all’estero, l’indennità chilometrica si calcola secondo l’articolo 46 O-OPers. Il capo
+della rappresentanza all’estero o dell’ufficio esterno della DSC è competente per il
+rilascio dell’autorizzazione agli impiegati a lui subordinati.
 Art. 66
 
 Rimborso di pernottamenti in Svizzera
@@ -1488,14 +1459,31 @@ base alle spese usuali e ammissibili sul posto.
 2 Ove non abbia fissato alcun rimborso, sono rimborsate le spese effettive se la
 
 competente rappresentanza all’estero o l’ufficio esterno della DSC ha prenotato il
-pernottamento.58
+pernottamento.64
 3 Il pernottamento privato con colazione è rimborsato con un importo forfettario di
 
 30 franchi.
 
+62
+63
+64
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 17 feb. 2009, in vigore dal 1° mar. 2009
+(RU 2009 737).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+21
+
+172.220.111.343.3
+
+Personale federale
+
 Sezione 2:
 Rimborso di spese in relazione alla candidatura a un posto di lavoro
-Art. 6859
+Art. 6865
 
 Rimborso di spese di candidati esterni e di partecipanti esterni a
 concorsi di ammissione
@@ -1513,25 +1501,11 @@ dall’articolo 66.
 
 3
 
-58
-59
-
-22
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
-Art. 6960
+Art. 6966
 
 Sezione 3:
-Rimborso di spese particolari dovute a impieghi temporanei all’estero61
-Art. 7062
+Rimborso di spese particolari dovute a impieghi temporanei all’estero67
+Art. 7068
 
 Impieghi temporanei
 
@@ -1541,37 +1515,25 @@ effettuare la manutenzione di impianti tecnici o per scopi analoghi.
 Art. 71
 
 Rimborso di spese particolari in casi di impieghi temporanei
-all’estero63
+all’estero69
 (art. 81 e 82 cpv. 3 lett. a OPers)
 
 1 In caso di impieghi temporanei, agli impiegati spettano i diritti di cui agli artico-
 
-li 43–48 O-OPers64 e agli articoli 63–67 della presente ordinanza.65
-2 Il carico trasportato per via aerea, la tutela degli interessi, l’equipaggiamento e le
+li 43–48 O-OPers70 e agli articoli 63–67 della presente ordinanza.71
 
-visite sono indennizzati in modo adeguato nell’ambito della presente ordinanza.
-
-Sezione 4: Rimborso di spese in relazione a viaggi d’ispezione
-Art. 72
-1 Sono considerati viaggi d’ispezione i viaggi degli impiegati dell’ispettorato del
-
-DFAE per effettuare ispezioni di rappresentanze all’estero.66
-2 Per i viaggi d’ispezione agli impiegati spettano i diritti di cui agli articoli 43–38
-
-O-OPers-DFF67 e agli articoli 63–67 della presente ordinanza.
-3 L’indennità d’ispezione e il rimborso delle spese di convocazione sono stabiliti in
-
-modo adeguato nell’ambito della presente ordinanza.
-
-60
-61
-62
-63
-64
 65
 66
 67
+68
+69
+70
+71
 
+22
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
 Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
 (RU 2008 4959).
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
@@ -1583,18 +1545,29 @@ Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1°
 RS 172.220.111.31
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-RS 172.220.111.31
 
-23
+Ordinanza del DFAE
 
 172.220.111.343.3
 
-Personale federale
+2 Il carico trasportato per via aerea, la tutela degli interessi, l’equipaggiamento e le
 
-...
-Art. 7368
+visite sono indennizzati in modo adeguato nell’ambito della presente ordinanza.
+
+Sezione 4: Rimborso di spese in relazione a viaggi d’ispezione
+Art. 72
+1 Sono considerati viaggi d’ispezione i viaggi degli impiegati dell’ispettorato del
+
+DFAE per effettuare ispezioni di rappresentanze all’estero.72
+2 Per i viaggi d’ispezione agli impiegati spettano i diritti di cui agli articoli 43–38
+
+O-OPers-DFF73 e agli articoli 63–67 della presente ordinanza.
+3 L’indennità d’ispezione e il rimborso delle spese di convocazione sono stabiliti in
+
+modo adeguato nell’ambito della presente ordinanza.
+
+…
+Art. 7374
 
 Capitolo 8:
 Prestazioni del datore di lavoro per trasferimenti e impieghi all’estero
@@ -1606,7 +1579,6 @@ Indennità per servizio militare e servizio civile
 (art. 81 segg. OPers)
 
 1 Se gli impiegati prestano volontariamente il servizio militare o civile che non viene
-
 computato alle vacanze, le indennità all’estero (indennità di soggiorno all’estero) nel
 luogo d’impiego possono essere dedotte totalmente o in parte.
 2 I costi fissi nel luogo d’impiego sono considerati adeguatamente per la durata
@@ -1618,7 +1590,23 @@ Indennità di residenza
 (art. 43, 81 segg. OPers)
 
 L’indennità di residenza non viene versata.
+
+72
+73
+74
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+RS 172.220.111.31
+Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+
+23
+
+172.220.111.343.3
 Art. 76
+
+Personale federale
 
 Compensazione del rincaro
 (art. 44, 81 segg. OPers)
@@ -1643,22 +1631,8 @@ all’articolo 53 capoverso 2.
 
 2 L’indennità per il lavoro domenicale si basa sull’articolo 12 capoverso 1 O-OPers-
 
-DFF69.
-
-68
-69
-
-24
-
-Abrogato dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-RS 172.220.111.31
-
-Ordinanza del DFAE
-
+DFF75.
 Art. 78
-
-172.220.111.343.3
 
 Prestazioni in caso di malattia e infortunio
 (art. 81 segg. OPers)
@@ -1669,7 +1643,7 @@ alle prestazioni corrispondenti alla funzione nel luogo d’impiego.
 2 L’ente competente ai sensi dell’articolo 9 può ridurre totalmente o in parte le
 
 prestazioni di cui agli articoli 81–88 OPers in caso di assenza dal lavoro superiore a
-sei mesi o, per gli impiegati della DSC, superiore a tre mesi.70
+sei mesi o, per gli impiegati della DSC, superiore a tre mesi.76
 3 Se in caso di malattia o infortunio l’impiegato rimane nel luogo d’impiego, i costi
 fissi sono compensati adeguatamente.
 
@@ -1684,6 +1658,13 @@ connessi al lavoro e per mobilità così come gli importi forfettari per attivit
 2 Se il tasso di occupazione è inferiore all’80 per cento, nei seguenti casi le indennità
 
 sono ridotte della differenza tra l’80 per cento e il tasso di occupazione:
+
+75
+76
+77
+
+24
+
 a.
 
 spese accessorie durante il trasferimento (art. 90);
@@ -1696,13 +1677,22 @@ c.
 
 spese di formazione (art. 128 segg.);
 
-d.71
+d.77
 
 viaggi per consultazioni (art. 96 seg.);
 
+RS 172.220.111.31
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 e.
 
-...72
+…78
 
 f.
 
@@ -1712,7 +1702,7 @@ g.
 
 risarcimento forfettario delle spese (art. 87 segg.).
 
-Art. 79a73
+Art. 79a79
 
 Prestazioni in caso di impiegati che vivono nella stessa economia
 domestica
@@ -1723,32 +1713,12 @@ capoverso 2. Per ogni economia domestica può essere chiesta una sola indennità
 L’importo dell’indennità non può superare il 100 per cento. La presente disposizione
 si applica per analogia agli impiegati a tempo pieno.
 2 L’indennità è versata all’impiegato con il salario più elevato.
-
-70
-71
-72
-73
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 4959).
-Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-25
-
-172.220.111.343.3
-
-Personale federale
-
 3 È fatto salvo il diritto al risarcimento forfettario delle spese ai sensi dell’arti-
 
 colo 87.
 
 Sezione 2: Indennità per inconvenienti connessi al lavoro
-Art. 8074
+Art. 8080
 
 Diritto
 (art. 81 OPers)
@@ -1756,7 +1726,7 @@ Diritto
 Per compensare le condizioni di vita difficili agli impiegati è versata un’indennità
 per inconvenienti connessi al lavoro, a condizione che il loro luogo d’impiego sia
 valutato con meno di 95 punti nell’indice di cui all’articolo 23.
-Art. 8175
+Art. 8181
 
 Importo
 (art. 81 OPers)
@@ -1771,8 +1741,28 @@ Supplemento di vecchiaia
 L’indennità per inconvenienti connessi al lavoro è aumentata:
 a.
 
+78
+79
+80
+81
+
 del 5 per cento a partire dal 1° gennaio dell’anno in cui l’impiegato compie
 il 40° anno d’età;
+
+Abrogata dal n. I dell’O del DFAE del 24 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 4959).
+Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3935).
+
+25
+
+172.220.111.343.3
+
+Personale federale
 
 b.
 
@@ -1797,22 +1787,8 @@ Riduzione
 Dopo cinque anni di soggiorno nello stesso luogo d’impiego, l’indennità per inconvenienti connessi al lavoro è ridotta del 20 per cento rispetto all’importo iniziale per
 ogni anno successivo. La riduzione è applicabile il 1° gennaio dell’anno successivo.
 
-74
-75
-
-26
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3935).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
-Sezione 3: Indennità per mobilità in caso di trasferimento76
-Art. 8477
+Sezione 3: Indennità per mobilità in caso di trasferimento82
+Art. 8483
 
 Importo
 (art. 81 OPers)
@@ -1852,7 +1828,21 @@ Riduzione
 Dopo cinque anni di soggiorno nello stesso luogo d’impiego, l’indennità per mobilità è ridotta del 20 per cento rispetto all’importo iniziale per ogni anno successivo.
 La riduzione è applicabile il 1° gennaio dell’anno successivo.
 
-Sezione 4: Risarcimento forfettario delle spese78
+82
+83
+
+26
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
+Sezione 4: Risarcimento forfettario delle spese84
 Art. 87
 
 Diritto
@@ -1865,26 +1855,9 @@ all’estero.
 2 L’importo forfettario è versato una sola volta per economia domestica.
 3 Se la persona di accompagnamento fa valere l’importo forfettario a causa del suo
 rapporto d’impiego con la Confederazione, esso è calcolato in base allo stipendio
-
-76
-77
-78
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-27
-
-172.220.111.343.3
-
-Personale federale
-
 superiore tra i due e viene corrisposto un supplemento per persone di accompagnamento conformemente all’articolo 120.
-Art. 8879
+
+Art. 8885
 
 Importo
 (art. 82 cpv. 3 lett. a OPers)
@@ -1909,6 +1882,10 @@ Spese di viaggio e di trasferimento
 1 Gli impiegati assegnati a un altro luogo d’impiego hanno diritto per sé, le persone
 
 di accompagnamento e i figli così come per il personale privato di servizio autorizzato dalla Divisione del personale della DRE al rimborso:
+
+84
+85
+
 a.
 
 delle spese di viaggio;
@@ -1921,6 +1898,14 @@ c.
 
 delle spese di deposito, trasporto e assicurazione degli effetti e mobili;
 
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3935).
+
+27
+
+172.220.111.343.3
 d.
 
 delle spese per pernottamenti e pasti durante il viaggio;
@@ -1932,6 +1917,8 @@ delle spese accessorie durante il trasferimento;
 f.
 
 delle spese per equipaggiamenti e attrezzature.
+
+Personale federale
 
 2 Le spese di cui al capoverso 1 lettere e e f sono rimborsate a titolo forfettario.
 
@@ -1946,21 +1933,9 @@ Pernottamenti e pasti prima e dopo il trasferimento
 Se gli impiegati poco prima della partenza dal precedente luogo d’impiego o poco
 dopo l’arrivo al nuovo luogo d’impiego devono sostenere spese per pernottamenti e
 spese supplementari per pasti, per un massimo di 30 giorni prima della partenza e di
-
-79
-
-28
-
-Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3935).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
 90 giorni dopo l’arrivo viene loro versato un contributo adeguato a queste spese.
 Questo diritto sussiste anche per la persona di accompagnamento e per i figli.
-Art. 9280
+Art. 9286
 
 Locazione a vuoto
 (art. 82 cpv. 3 lett. a OPers)
@@ -1972,7 +1947,7 @@ massimo tre mesi dopo la decisione di trasferimento o di impiego e al più tardi
 al successivo termine di disdetta possibile o fino alla data di entrata nell’alloggio gli
 viene versato un contributo adeguato alle spese effettive di locazione e alle spese
 accessorie di locazione.
-Art. 9381
+Art. 9387
 
 Separazione temporanea delle economie domestiche
 (art. 82 cpv. 3 lett. a OPers)
@@ -1990,6 +1965,20 @@ base di una nuova valutazione delle circostanze complessive.
 
 tente.
 
+86
+87
+
+28
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 Sezione 6:
 Rimborso di spese di viaggio di impiegati in servizio all’estero per lutti
 o in caso di viaggi a scopo di trattamento medico
@@ -2001,10 +1990,6 @@ Per lutti
 1 Agli impiegati sono rimborsate le spese di viaggio proprie e, se del caso, le spese
 
 di viaggio delle rispettive persone di accompagnamento e dei figli per la partecipazione al funerale:
-
-80
-81
-
 a.
 
 della persona di accompagnamento;
@@ -2017,14 +2002,6 @@ c.
 
 di un genitore o di uno dei suoceri;
 
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-29
-
-172.220.111.343.3
 d.
 
 di una sorella o di un fratello;
@@ -2035,14 +2012,12 @@ di una cognata o di un cognato;
 
 f.
 
-di una nuora o di un genero.82
-
-Personale federale
+di una nuora o di un genero.88
 
 2 Per la partecipazione al funerale in Svizzera sono rimborsate le spese di viaggio dal
 
 luogo d’impiego fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo
-sono rimborsate le spese secondo la tariffa più bassa in classe economica.83
+sono rimborsate le spese secondo la tariffa più bassa in classe economica.89
 3 Per la partecipazione al funerale in un Paese terzo sono rimborsate le spese di viaggio
 
 effettive fino all’importo massimo di un viaggio conformemente al capoverso 2.
@@ -2054,14 +2029,35 @@ Per viaggi a scopo di trattamento medico
 1 Le spese di viaggio sono rimborsate se il viaggio dell’impiegato, della persona di
 
 accompagnamento, dei figli dell’impiegato o dei figli della persona di accompagnamento è effettuato allo scopo di seguire un trattamento medico raccomandato dal
-servizio medico dell’Amministrazione federale.84
+servizio medico dell’Amministrazione federale.90
 2 Per i viaggi in Svizzera sono rimborsate le spese di viaggio dal luogo d’impiego
 
 fino al luogo di servizio a Berna e ritorno. In caso di viaggi in aereo sono rimborsate
-le spese secondo la tariffa più bassa in classe economica.85
+le spese secondo la tariffa più bassa in classe economica.91
 3 Per viaggi in un Paese terzo sono rimborsate le spese effettive fino all’importo
 
 massimo per un viaggio conformemente al capoverso 2.
+
+88
+89
+90
+91
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+29
+
+172.220.111.343.3
+
+Personale federale
+
 4 Se
 
 il viaggio in classe economica non è ragionevole, il servizio medico
@@ -2072,32 +2068,9 @@ aerea da utilizzare.
 
 della persona di accompagnamento devono essere accompagnati in occasione di un
 viaggio di cui al capoverso 1, le spese sono assunte con il consenso del servizio
-medico dell’Amministrazione federale.86
+medico dell’Amministrazione federale.92
 
-82
-83
-84
-85
-86
-
-30
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
-Sezione 7: Rimborso dei viaggi per consultazioni87
+Sezione 7: Rimborso dei viaggi per consultazioni93
 Art. 96
 
 Diritto
@@ -2106,19 +2079,19 @@ Diritto
 1 Gli impiegati hanno diritto, per ogni anno civile completo, al rimborso di un viag-
 
 gio per consultazioni in Svizzera. Questo diritto sussiste anche per le persone di
-accompagnamento e i figli.88
+accompagnamento e i figli.94
 2 Il diritto viene a cadere senza risarcimento se il viaggio non viene effettuato entro
 
-l’anno civile.89
+l’anno civile.95
 3 Se si beneficia di un viaggio per consultazioni, la durata del soggiorno in Svizzera
 
-deve essere di almeno due settimane.90
+deve essere di almeno due settimane.96
 4 Il viaggio per consultazioni può essere compensato con viaggi di trasferimento,
-viaggi in seguito all’assunzione o alla fine di un impiego, viaggi di servizio in Svizzera e viaggi in Svizzera per seguire un trattamento medico secondo l’articolo 95.91
+viaggi in seguito all’assunzione o alla fine di un impiego, viaggi di servizio in Svizzera e viaggi in Svizzera per seguire un trattamento medico secondo l’articolo 95.97
 5 Il diritto a un viaggio per consultazioni si estingue in caso di fine del rapporto di
 
 lavoro, se l’impiegato rientra in Svizzera a spese della Confederazione o si stabilisce
-in un Paese terzo a spese della Confederazione.92
+in un Paese terzo a spese della Confederazione.98
 Art. 97
 
 Importi forfettari
@@ -2127,28 +2100,21 @@ Importi forfettari
 1 Il diritto al rimborso del viaggio per consultazioni è compensato con un importo
 
 forfettario fissato annualmente per ogni luogo d’impiego dalla DRE d’intesa con il
-DFF.93
-2 L’importo forfettario dev’essere restituito, se:
+DFF.99
 
-87
-88
-89
-90
-91
 92
 93
 94
+95
+96
+97
+98
+99
 
-a.
+30
 
-il viaggio non ha avuto luogo nell’anno civile determinante;
-
-b.
-
-l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese
-della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di
-lavoro trascorrono meno di sei mesi.94
-
+Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
@@ -2159,14 +2125,22 @@ Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1°
 Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
 
-31
+Ordinanza del DFAE
 
 172.220.111.343.3
 
-Personale federale
+2 L’importo forfettario dev’essere restituito, se:
+
+a.
+
+il viaggio non ha avuto luogo nell’anno civile determinante;
+
+b.
+
+l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese
+della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di
+lavoro trascorrono meno di sei mesi.100
 
 Sezione 8: Rimborso di visite dei figli
 Art. 98
@@ -2176,7 +2150,7 @@ Diritto
 
 1 Se i figli dell’impiegato e i figli della persona di accompagnamento non risiedono
 
-nel luogo d’impiego del genitore, possono essere rimborsate loro le spese per:95
+nel luogo d’impiego del genitore, possono essere rimborsate loro le spese per:101
 a.
 
 fino a due visite l’anno nel luogo d’impiego fino alla fine dell’anno in cui i
@@ -2210,29 +2184,27 @@ stabilito annualmente per ogni luogo d’impiego dalla DRE d’intesa con il DFF
 massimo fino all’importo forfettario di cui al capoverso 1.
 3 L’importo forfettario deve essere restituito se:
 
-95
-96
-
-32
-
 a.
 
 il viaggio non ha luogo entro un mese dopo la data di partenza notificata;
 
+100
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+101 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+31
+
+172.220.111.343.3
 b.
+
+Personale federale
 
 l’impiegato, in caso di fine del rapporto di lavoro, rientra in Svizzera a spese
 della Confederazione o si stabilisce in un Paese terzo a spese della Confederazione e se tra il momento in cui sorge il diritto e la fine del rapporto di
-lavoro trascorrono meno di sei mesi.96
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
+lavoro trascorrono meno di sei mesi.102
 
 Sezione 9: Contributo alla locazione di alloggi
 Art. 100
@@ -2242,18 +2214,18 @@ spese di locazione e le spese accessorie di locazione legate al soggiorno
 all’estero che corrispondono alla funzione e alla situazione famigliare degli impiegati sono assunte con la partecipazione degli impiegati stessi. La DRE stabilisce
 d’intesa con il DFF la quota della partecipazione alle spese che gli impiegati devono
 prestare. Tale quota dipende dalla grandezza dell’economia domestica, dall’importo
-dello stipendio e dalle spese di locazione medie di un’economia domestica equiparabile nella città di Berna.97
+dello stipendio e dalle spese di locazione medie di un’economia domestica equiparabile nella città di Berna.103
 
 2 Il capo della rappresentanza all’estero o dell’ufficio esterno della DSC stabilisce
 
 nel singolo caso per gli impiegati a lui subordinati fino a quale importo massimo la
 Confederazione partecipa alle spese di locazione e alle spese accessorie di locazione
-e si orienta al riguardo in base ai valori di riferimento fissati dalla DRE.98
+e si orienta al riguardo in base ai valori di riferimento fissati dalla DRE.104
 3 In caso di divergenze di opinione tra gli impiegati e i capi delle rappresentanze
 
 all’estero o degli uffici esterni della DSC, la DRE o la DSC funge da mediatore e
-decide. Le vie di servizio devono essere rispettate.99
-4 …100
+decide. Le vie di servizio devono essere rispettate.105
+4 …106
 
 Sezione 10: Rimborso delle spese di rappresentanza
 Art. 101
@@ -2266,32 +2238,36 @@ Rimborso delle spese di rappresentanza agli impiegati all’estero
 impiegati sono rimborsate le spese di rappresentanza effettuate con
 l’autorizzazione dei capi delle rappresentanze all’estero.
 
+102
+103
+104
+105
+106
+
+32
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
+(RU 2005 4703).
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 2 L’entità e il tipo di compiti di rappresentanza degli impiegati e delle persone di
 
 accompagnamento sono stabiliti in un accordo tra i capi delle rappresentanze
 all’estero e gli impiegati.
-3 L’accordo è concluso nell’ambito del ciclo di gestione annuale.101
+3 L’accordo è concluso nell’ambito del ciclo di gestione annuale.107
 
-97
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-98
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-99
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-100 Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
-(RU 2005 4703).
-101 Introdotto dal n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-
-33
-
-172.220.111.343.3
 Art. 102
-
-Personale federale
 
 Rimborso delle spese di rappresentanza agli impiegati
 presso missioni multilaterali a Ginevra
@@ -2302,11 +2278,11 @@ presso missioni multilaterali a Ginevra
 piti di rappresentanza sono rimborsate le relative spese.
 2 I capi delle missioni stabiliscono a quali impiegati sono affidati compiti di rappre-
 
-sentanza.102
+sentanza.108
 3 Stabiliscono l’entità del rimborso delle spese di rappresentanza in base alla funzio-
 
 ne e ai compiti di rappresentanza degli impiegati e agli obblighi di rappresentanza
-delle persone di accompagnamento.103
+delle persone di accompagnamento.109
 
 Sezione 11: Importo forfettario per attività di pubbliche relazioni
 Art. 103
@@ -2338,25 +2314,23 @@ attività di pubbliche relazioni fanno inviti a casa con carattere di servizio.
 2 Con l’importo forfettario integrale sono rimborsate le spese di viaggio all’interno
 
 della località e del vicino agglomerato, il maggior fabbisogno di guardaroba, le
-spese per il personale domestico (senza il personale domestico dei capi delle rappresentanze all’estero) e per le attrezzature interne supplementari nonché le spese
-accessorie legate alle attività di pubbliche relazioni.104
+spese per il personale domestico (senza il personale domestico dei capi delle rappre107
+108
+109
 
-102
-103
-104
-
-34
-
+Introdotto dal n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
 
-Ordinanza del DFAE
-
-Art. 106105
+33
 
 172.220.111.343.3
+
+Personale federale
+
+sentanze all’estero) e per le attrezzature interne supplementari nonché le spese
+accessorie legate alle attività di pubbliche relazioni.110
+Art. 106111
 
 Categorie e classi di funzione
 (art. 82 cpv. 3 lett. c OPers)
@@ -2378,7 +2352,7 @@ caso di controversie nell’assegnazione degli importi forfettari per attività 
 che relazioni corrisponde all’importo forfettario globale della classe di funzione
 10 secondo l’allegato 4. Per i sostituti dei coordinatori e gli assistenti coordinatori
 l’importo forfettario per attività di pubbliche relazioni corrisponde all’importo
-forfettario globale della classe di funzione 13 secondo l’allegato 4.106
+forfettario globale della classe di funzione 13 secondo l’allegato 4.112
 Art. 107
 
 Riduzione e restituzione
@@ -2392,6 +2366,20 @@ capoverso 2.
 
 dal luogo d’impiego.
 
+110
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+111 Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
+112 Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+34
+
+Ordinanza del DFAE
+
+172.220.111.343.3
+
 Sezione 12: Adeguamento al potere d’acquisto
 Art. 108
 
@@ -2400,25 +2388,10 @@ In generale
 
 1 Sottostanno all’adeguamento al potere d’acquisto:
 
-a.107 secondo il paniere, il 25, 30 o 35 per cento dello stipendio conformemente
+a.113 secondo il paniere, il 25, 30 o 35 per cento dello stipendio conformemente
 agli articoli 36, 39 e 40 OPers e delle prestazioni ricorrenti conformemente
 agli articoli 44, 46, 48, 50 e 51 OPers;
-
-105
-106
-
-Nuovo testo giusta il n. I dell’O del DFAE del 1° feb. 2008 (RU 2008 347).
-Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-107 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-35
-
-172.220.111.343.3
 b.
-
-Personale federale
 
 l’80 per cento delle prestazioni di cui agli articoli 81 e 82 capoverso 3 lettere
 a e c OPers.
@@ -2461,10 +2434,23 @@ b.
 
 in caso di diminuzione del valore dell’indice all’inizio del trimestre successivo alla verifica dei prezzi.
 
-2 …108
+2 …114
+
+113
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+114 Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
+(RU 2005 4703).
+
+35
+
+172.220.111.343.3
+
+Personale federale
 
 Sezione 13: Esenzione fiscale
-Art. 112109
+Art. 112115
 
 Calcolo forfettario
 (art. 84 OPers)
@@ -2475,16 +2461,6 @@ secondo le basi di calcolo e le possibilità di deduzione forfettaria applicate
 dall’amministrazione delle contribuzioni del Cantone di Berna per calcolare le
 imposte sul reddito dei contribuenti domiciliati nella città di Berna.
 2 La deduzione per i minori costi è calcolata in base alle seguenti categorie:
-108
-
-Abrogato dal n. I dell’O del DFAE del 28 set. 2005, con effetto dal 1° nov. 2005
-(RU 2005 4703).
-109 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-
-36
-
-Ordinanza del DFAE
 
 a.
 
@@ -2501,8 +2477,6 @@ impiegato coniugato senza figli;
 d.
 
 impiegato coniugato con figli.
-
-172.220.111.343.3
 
 3 La deduzione forfettaria per i minori costi ammonta al 70 per cento dell’importo
 calcolato secondo il capoverso 1.
@@ -2530,7 +2504,10 @@ Concessione
 1 In occasione di un trasferimento, sia esso dalla Svizzera o dall’estero o di un
 
 impiego all’estero, all’impiegato, su richiesta motivata, possono essere concessi
-prestiti fino a sei mesi dopo l’arrivo nel luogo d’impiego per:110
+prestiti fino a sei mesi dopo l’arrivo nel luogo d’impiego per:116
+
+115
+
 a.
 
 equipaggiamenti e attrezzature;
@@ -2538,6 +2515,15 @@ equipaggiamenti e attrezzature;
 b.
 
 deposito della pigione;
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+116 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+
+36
+
+Ordinanza del DFAE
 
 c.
 
@@ -2547,42 +2533,32 @@ d.
 
 acquisto di un’autovettura.
 
+172.220.111.343.3
+
 2 I prestiti per gli acquisti di autovetture devono essere remunerati al tasso che la
 
 Cassa di risparmio del personale federale fissa il 1° gennaio dell’anno in questione
 per gli averi depositati.
-
-110
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-37
-
-172.220.111.343.3
 Art. 115
-
-Personale federale
 
 Restituzione
 (art. 85 OPers)
 
 1 I prestiti, eccettuato il deposito della pigione, devono essere restituiti a rate mensili
-
-ed entro quattro anni al massimo.111
+ed entro quattro anni al massimo.117
 2 In caso di vendita dell’oggetto per il quale il prestito era stato concesso il debito
 residuo diventa immediatamente esigibile.
 3 In caso di risoluzione del contratto di locazione per il quale era stato concesso un
 
 prestito per il deposito della pigione, il debito diventa immediatamente esigibile
-dopo la restituzione del deposito compresi gli eventuali interessi.112
+dopo la restituzione del deposito compresi gli eventuali interessi.118
 4 In caso di decesso la DRE o la DSC può, eccezionalmente, rinunciare alla restitu-
 
-zione del debito residuo e degli interessi maturati.113
+zione del debito residuo e degli interessi maturati.119
 
 Capitolo 9: Persone di accompagnamento
 Sezione 1: Dichiarazione di convivenza
-Art. 116114
+Art. 116120
 Gli impiegati che convivono e i loro partner consegnano alla DRE o alla DSC una
 dichiarazione scritta nella quale confermano la loro convivenza.
 
@@ -2593,40 +2569,37 @@ Diritto
 (art. 114 cpv. 3 OPers)
 
 1 Gli impiegati hanno diritto, per le persone che li accompagnano, a un supplemento
+per le persone di accompagnamento su talune indennità.121
 
-per le persone di accompagnamento su talune indennità.115
+117
+118
+119
+120
+121
+
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+37
+
+172.220.111.343.3
+
+Personale federale
+
 2 Il diritto a un supplemento per le persone di accompagnamento per un nuovo
 
 partner sorge al più presto 24 mesi dopo l’estinzione di un precedente diritto e a
 partire dal trasferimento successivo o dall’impiego successivo. È determinante il
 momento in cui viene comunicato alla DRE o alla DSC lo scioglimento di una
-convivenza notificata.116
-111
-112
-113
-114
-115
-116
-
-38
-
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-
-Ordinanza del DFAE
-
-172.220.111.343.3
-
+convivenza notificata.122
 3 Il diritto viene a cadere se la persona di accompagnamento può far valere un pro-
 
 prio diritto a rimborsi in base a un rapporto d’impiego con la Confederazione.
@@ -2634,7 +2607,7 @@ prio diritto a rimborsi in base a un rapporto d’impiego con la Confederazione.
 
 delle spese di cui all’articolo 120 è versato anche agli impiegati che crescono da soli
 uno o più figli e che hanno diritto all’assegno di custodia per i figli che vivono nella
-loro economia domestica.117
+loro economia domestica.123
 Art. 118
 
 Fine del diritto
@@ -2643,7 +2616,7 @@ Fine del diritto
 Il diritto a un supplemento per le persone di accompagnamento si estingue all’inizio
 del mese successivo allo scioglimento del matrimonio o della convivenza o alla
 morte della persona di accompagnamento.
-Art. 119118
+Art. 119124
 
 Supplementi per le persone di accompagnamento sulle indennità per
 inconvenienti connessi al lavoro e per mobilità
@@ -2655,15 +2628,38 @@ versate agli impiegati conformemente agli articoli 80–86.
 Art. 120
 
 Supplemento per le persone di accompagnamento sul risarcimento
-forfettario delle spese119
+forfettario delle spese125
 (art. 82 cpv. 3 lett. a, 114 cpv. 3 OPers)
 
 1 Il supplemento per le persone di accompagnamento sul risarcimento forfettario
 
-delle spese ammonta a 10 800 franchi l’anno.120
+delle spese ammonta a 10 800 franchi l’anno.126
 2 La riduzione del supplemento si basa sull’articolo 89.
 
+122
+123
+124
+125
+126
+
+38
+
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3935).
+
+Ordinanza del DFAE
+
 Art. 121
+
+172.220.111.343.3
 
 Supplemento per le persone di accompagnamento sull’indennità
 forfettaria per attività di pubbliche relazioni
@@ -2675,30 +2671,12 @@ sull’indennità forfettaria per attività di pubbliche relazioni se le persone
 2 L’importo del supplemento è fissato nell’allegato 4.
 3 La riduzione e la restituzione del supplemento si basano sull’articolo 107.
 
-117
-
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-118 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-119 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-120 Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3935).
-
-39
-
-172.220.111.343.3
 Art. 122
-
-Personale federale
 
 Prestazioni in caso di malattia
 (art. 86, 114 cpv. 3 OPers)
 
-1 I costi supplementari delle assicurazioni dovuti al soggiorno all’estero delle per-
-
-sone di accompagnamento sono assunti dal DFAE.
+1 I costi supplementari delle assicurazioni dovuti al soggiorno all’estero delle persone di accompagnamento sono assunti dal DFAE.
 2 Le prestazioni dell’assicurazione e il contributo federale per le persone di accom-
 
 pagnamento possono essere disciplinati nel quadro dei contratti di assicurazione
@@ -2734,8 +2712,19 @@ il capitale risparmiato o il valore di riscatto (caso di libero passaggio) è ve
 
 2 Il capoverso 1 si applica alle persone di accompagnamento ai sensi dell’articolo 1
 
-capoverso 1 anche quando il luogo di lavoro è in Svizzera.121
-Art. 124122
+capoverso 1 anche quando il luogo di lavoro è in Svizzera.127
+
+127
+
+Introdotto dal n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+(RU 2005 4703).
+
+39
+
+172.220.111.343.3
+Art. 124128
+
+Personale federale
 
 Entità del contributo
 (art. 114 cpv. 3 OPers)
@@ -2747,19 +2736,6 @@ a 18 000 franchi l’anno, il DFAE contribuisce a far fronte alle spese per la s
 
 il reddito da attività lucrativa della persona di accompagnamento supera i
 47 000 franchi l’anno, il DFAE non contribuisce alle spese summenzionate.
-
-121
-
-Introdotto dal n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
-(RU 2005 4703).
-122 Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3935).
-
-40
-
-Ordinanza del DFAE
-
-172.220.111.343.3
 
 3 Se la persona di accompagnamento percepisce un reddito da attività lucrativa
 
@@ -2790,29 +2766,29 @@ Se persone di accompagnamento subiscono perdite di patrimonio alle condizioni di
 cui all’articolo 87 OPers, tali perdite sono considerate danni subiti dal personale.
 
 Capitolo 10: Figli
-Sezione 1: Risarcimento forfettario delle spese 123
+Sezione 1: Risarcimento forfettario delle spese 129
 Art. 127
 1 Gli impiegati ricevono per i propri figli un supplemento sul risarcimento forfettario
 
-delle spese di 1500 franchi per anno e per figlio.124
+delle spese di 1500 franchi per anno e per figlio.130
 2 Il risarcimento delle spese è versato soltanto una volta per ciascuna economia
 
-domestica.125
+domestica.131
 
-123
+128
 
-Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 4959).
-124 Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3935).
-125 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+129 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
+130 Nuovo testo giusta il n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2009
+(RU 2008 3935).
 
-41
+40
+
+Ordinanza del DFAE
 
 172.220.111.343.3
-
-Personale federale
 
 Sezione 2: Contributi alle spese di formazione
 Art. 128
@@ -2820,7 +2796,7 @@ Art. 128
 In generale
 (art. 82 cpv. 3 lett. a, 114 cpv. 3 OPers)
 
-1 Il DFAE accorda agli impiegati i contributi:126
+1 Il DFAE accorda agli impiegati i contributi:132
 
 a.
 
@@ -2855,7 +2831,7 @@ zione scolastica obbligatoria, ma al più presto per l’anno in cui il figlio c
 maturità o di un diploma equivalente, fino al termine della prima formazione professionale, del primo ciclo di studi universitari o alla conclusione della formazione
 professionale basata sull’apprendistato, al massimo tuttavia fino al compimento del
 25° anno d’età.
-Art. 130127
+Art. 130133
 
 Diritto ai contributi alle spese di formazione in caso di trasferimento
 in Svizzera
@@ -2865,18 +2841,20 @@ Gli impiegati che sono trasferiti in Svizzera possono continuare a ricevere cont
 alle spese di formazione se il livello di formazione e i bisogni scolastici dei figli lo
 esigono.
 
-126
+131
 
-Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
+Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 4959).
+132 Nuovo testo giusta il n. I dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
 (RU 2005 4703).
-127 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+133 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 
-42
-
-Ordinanza del DFAE
+41
 
 172.220.111.343.3
+
+Personale federale
 
 Sezione 3: Risarcimento di danni
 Art. 131
@@ -2937,11 +2915,11 @@ Privilegi e immunità
 
 diplomatiche o consolari e non ne abusano.
 
-43
+42
+
+Ordinanza del DFAE
 
 172.220.111.343.3
-
-Personale federale
 
 2 Essi sono responsabili dell’uso dei loro privilegi e delle loro immunità fatto dai
 
@@ -2963,11 +2941,10 @@ di viaggi di trasferimento o di impiego che implicano un passaggio in Svizzera;
 c.
 
 di viaggi in Svizzera intrapresi a scopo di trattamento medico secondo
-l’articolo 95.128
+l’articolo 95.134
 
-2 Il lavoro straordinario può essere compensato soltanto quando sono state prese le
+2 …135
 
-vacanze annuali.
 Art. 136
 
 Alloggio di servizio
@@ -2984,7 +2961,7 @@ sceglierlo liberamente.
 2 I capi delle rappresentanze all’estero o degli uffici esterni della DSC possono, in
 
 casi motivati, limitare la scelta dell’alloggio oppure rifiutare un alloggio se esso non
-soddisfa i requisiti di sicurezza o la funzione degli impiegati loro subordinati.129
+soddisfa i requisiti di sicurezza o la funzione degli impiegati loro subordinati.136
 Art. 138
 
 Versamento dello stipendio in valuta locale
@@ -2992,26 +2969,27 @@ Versamento dello stipendio in valuta locale
 1 La DRE o la DSC può emanare prescrizioni particolari per le rappresentanze
 
 all’estero o per gli uffici esterni della DSC concernenti il versamento dello stipendio
-nella valuta corrente nel luogo d’impiego.130
+nella valuta corrente nel luogo d’impiego.137
 2 Gli impiegati devono cambiare il loro stipendio al tasso di cambio comunicato alla
 DRE dalla rappresentanza all’estero.
 
-128
+134
 
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-129 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+135 Abrogato dal n. I dell’O del DFAE del 17 feb. 2009, con effetto dal 1° mar. 2009
+(RU 2009 737).
+136 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-130 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+137 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 
-44
-
-Ordinanza del DFAE
-
-Art. 139
+43
 
 172.220.111.343.3
+Art. 139
+
+Personale federale
 
 Viaggi in Stati con i quali la Svizzera non intrattiene
 rapporti diplomatici
@@ -3050,9 +3028,11 @@ Art. 142
 Obbligo di notifica
 (art. 95 OPers)
 
-Gli impiegati notificano al servizio competente:131
+Gli impiegati notificano al servizio competente:138
 
-131
+138
+
+44
 
 a.
 
@@ -3070,12 +3050,11 @@ l’abbandono dello Stato di residenza.
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 
-45
+Ordinanza del DFAE
 
-172.220.111.343.3
 Art. 143
 
-Personale federale
+172.220.111.343.3
 
 Accettazione di regali
 (art. 93 OPers)
@@ -3138,11 +3117,11 @@ Obbligo di testimoniare
 Gli impiegati o le persone di accompagnamento, che devono fare una deposizione
 davanti a un organo di assistenza giudiziaria dello Stato di residenza che presupponga la rinuncia all’immunità diplomatica o consolare, sono tenuti a chiedere
 un’autorizzazione.
-46
-
-Ordinanza del DFAE
+45
 
 172.220.111.343.3
+
+Personale federale
 
 Capitolo 12: Procedura, opposizioni e ricorsi
 Sezione 1: Procedura di obiezione in caso di trasferimenti
@@ -3166,12 +3145,12 @@ Eliminazione delle divergenze
 1 Gli impiegati in servizio all’estero che non condividono la valutazione del perso-
 
 nale inviano la loro domanda di riesame della medesima secondo l’articolo 6
-O-OPers-DFF132 alla persona alla quale il loro superiore è direttamente subordinato.
+O-OPers-DFF139 alla persona alla quale il loro superiore è direttamente subordinato.
 2 Gli
 
 impiegati valutati dal capomissione nelle rappresentanze all’estero e nelle
 missioni multilaterali a Ginevra e gli impiegati valutati dal capo negli uffici esterni
-della DSC inviano la loro domanda di riesame della valutazione del personale:133
+della DSC inviano la loro domanda di riesame della valutazione del personale:140
 a.
 
 alla divisione politica competente per la valutazione del personale del servizio diplomatico e dei capi delle rappresentanze consolari;
@@ -3190,28 +3169,28 @@ al capo della Direzione politica per il tramite della Divisione politica compete
 4 I capi degli uffici esterni della DSC inviano la loro domanda di riesame della
 
 valutazione del personale per il tramite del competente caposezione al competente
-caposettore.134
+caposettore.141
 Art. 151
 
 Procedura
 
 Il riesame dell’eliminazione delle divergenze secondo l’articolo 6 capoverso 2
-O-OPers-DFF135 è effettuato:
-132
-133
+O-OPers-DFF142 è effettuato:
+139
+140
 
 RS 172.220.111.31
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-134 Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
+141 Introdotto dal n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
-135 RS 172.220.111.31
+142 RS 172.220.111.31
 
-47
+46
+
+Ordinanza del DFAE
 
 172.220.111.343.3
-
-Personale federale
 
 a.
 
@@ -3267,22 +3246,22 @@ dell’istruzione di ricorso.
 
 Sezione 4: Ricorso interno
 Art. 155
-1 Il ricorso interno secondo l’articolo 35 della legge del 24 marzo 2000136 sul perso-
+1 Il ricorso interno secondo l’articolo 35 della legge del 24 marzo 2000143 sul perso-
 
 nale federale va presentato al servizio dei ricorsi del DFAE, alla segreteria generale.
 2 Gli impiegati assoggettati alla segreteria generale presentano i loro ricorsi al servi-
 
 zio giuridico della DRE.
 
-136
-
-48
+143
 
 RS 172.220.1
 
-Ordinanza del DFAE
+47
 
 172.220.111.343.3
+
+Personale federale
 
 Capitolo 13: Disposizioni finali
 Sezione 1: Istruzioni
@@ -3335,12 +3314,14 @@ k.
 
 spese per la partecipazione a concorsi di ammissione (art. 68 e 69);
 
-l.137 rimborso in caso di impieghi temporanei all’estero e di viaggi d’ispezione
+l.144 rimborso in caso di impieghi temporanei all’estero e di viaggi d’ispezione
 (art. 70–72);
 m. stipendio e altre prestazioni in caso di malattia e infortunio come pure di
 servizio militare e servizio civile all’estero (art. 74 e 78);
 
-137
+144
+
+48
 
 n.
 
@@ -3388,12 +3369,11 @@ contributi alle spese di formazione (art. 128 segg.);
 Nuovo testo giusta il n. I dell’O del DFAE del 24 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 4959).
 
-49
+Ordinanza del DFAE
 
-172.220.111.343.3
 x.
 
-Personale federale
+172.220.111.343.3
 
 regolamento interno e responsabilità civile per l’utilizzo di alloggi di servizio (art. 136).
 
@@ -3403,31 +3383,31 @@ Art. 157
 
 a.
 
-il regolamento d’esecuzione I del 21 dicembre 2001138;
+il regolamento d’esecuzione I del 21 dicembre 2001145;
 
 b.
 
-il regolamento d’esecuzione II del 6 aprile 1976139;
+il regolamento d’esecuzione II del 6 aprile 1976146;
 
 c.
 
-il regolamento d’esecuzione V del 1° gennaio 2002140;
+il regolamento d’esecuzione V del 1° gennaio 2002147;
 
 d.
 
-il regolamento d’esecuzione VII del 1° gennaio 2002141.
+il regolamento d’esecuzione VII del 1° gennaio 2002148.
 
 2 I seguenti regolamenti sono modificati come segue:
 
 a.
 
-il regolamento d’esecuzione III del 1° aprile 1997142
+il regolamento d’esecuzione III del 1° aprile 1997149
 
 Art. 1, 4–8 e 9
 Abrogati
 b.
 
-il regolamento d’esecuzione IV del 1° gennaio 2002143
+il regolamento d’esecuzione IV del 1° gennaio 2002150
 
 Art. 10.1 cpv. 3
 Abrogato
@@ -3445,14 +3425,12 @@ dalle condizioni di vita difficili o molto difficili sono computati in caso di p
 
 base delle tabelle che riportano i punti assegnati ai singoli luoghi d’impiego contenute nell’allegato 1.
 
-138
-139
-140
-141
-142
-143
-
-50
+145
+146
+147
+148
+149
+150
 
 Non pubblicato nella RU
 Non pubblicato nella RU
@@ -3461,17 +3439,17 @@ Non pubblicato nella RU
 Non pubblicato nella RU
 Non pubblicato nella RU
 
-Ordinanza del DFAE
-
-Art. 159
+49
 
 172.220.111.343.3
+Art. 159
+
+Personale federale
 
 Mantenimento della classe di stipendio in corso
 (art. 33)
 
 1 Gli impiegati dei servizi di carriera rimangono nella propria classe di stipendio,
-
 fatto salvo l’articolo 34 capoverso 2 e fino al loro prossimo trasferimento, se la loro
 funzione descritta nell’allegato 2 riceve una valutazione inferiore.
 2 Impiegati del servizio consolare, che all’entrata in vigore della presente ordinanza
@@ -3500,7 +3478,7 @@ gli impiegati soli con figli
 
 Agli impiegati soli con figli trasferiti all’estero prima del 1° gennaio 2002 la deduzione per i minori costi dovuti all’esenzione fiscale è calcolata secondo l’articolo
 112 capoverso 2 lettera d fino al successivo trasferimento in Svizzera.
-Art. 161a144
+Art. 161a151
 
 Disposizioni transitorie della modifica del 6 agosto 2008
 
@@ -3514,16 +3492,16 @@ Art. 120 cpv 1
 Art. 124
 …
 
-144
+151
+
+50
 
 Introdotto dal n. I dell’O del DFAE del 6 ago. 2008, in vigore dal 1° gen. 2008
 (RU 2008 3935). Le disp. qui appresso hanno ora un nuovo testo.
 
-51
+Ordinanza del DFAE
 
 172.220.111.343.3
-
-Personale federale
 
 Art. 127 cpv 1
 …
@@ -3563,11 +3541,11 @@ Allegato 5:
 
 Adeguamento al potere d’acquisto (art. 110)
 
-52
+51
 
 172.220.111.343.3
 
-Ordinanza del DFAE
+Personale federale
 
 Allegato 1
 (art. 24 e 158)
@@ -3606,6 +3584,9 @@ punti corrisponde a 12 anni di soggiorno ponderati.
 
 I punti compresi tra 198 e 396 danno diritto al pensionamento anticipato
 secondo la seguente tabella:
+
+52
+
 Numero di punti
 
 Diritto al pensionamento anticipato
@@ -3651,8 +3632,6 @@ Diritto al pensionamento anticipato
 18 mesi
 
 53
-
-54
 
 Atene
 Atlanta
@@ -3779,7 +3758,7 @@ Punti per impieghi precedenti il 1° gennaio 1998
 
 Parte 2: Computo dei luoghi d’impiego prima del 1998
 
-Personale federale
+Ordinanza sul personale federale. O del DFAE
 
 Abidjan
 Abu Dhabi
@@ -3872,7 +3851,7 @@ Condizioni di vita molto difficili
 
 172.220.111.343.3
 
-55
+54
 
 Palma de Maiorca
 Parigi
@@ -3932,11 +3911,11 @@ Condizioni di vita normali
 
 172.220.111.343.3
 
-Ordinanza sul personale federale. O del DFAE
+Personale federale
 
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
 Parte 3: Computo dei luoghi d’impiego 1998-2001
 Punti per impieghi tra il 1998 e il 2001:
@@ -4155,12 +4134,11 @@ Shanghai
 56
 50
 61
-
-56
+55
 
 172.220.111.343.3
 
-Ordinanza del DFAE
+Personale federale
 
 Condizioni di vita molto difficili
 Rappresentanze
@@ -4390,11 +4368,11 @@ Santiago del Cile
 
 Condizioni di vita difficili
 
-57
+56
 
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
 Condizioni di vita difficili
 Rappresentanze
@@ -4624,11 +4602,11 @@ Lussemburgo
 
 Condizioni di vita normali
 
-58
+57
 
 172.220.111.343.3
 
-Ordinanza del DFAE
+Personale federale
 
 Condizioni di vita normali
 Rappresentanze
@@ -4796,13 +4774,12 @@ Wellington
 93
 92
 
-59
+58
+
+Ordinanza del DFAE
 
 172.220.111.343.3
-
-Personale federale
-
-Allegato 2145
+Allegato 2152
 (art. 27 e 34)
 
 Assegnazione alle fasce di funzione e alle classi di stipendio
@@ -4850,18 +4827,18 @@ Impiegati del servizio diplomatico che, dopo almeno tre anni di attività nella 
 di stipendio 22, hanno acquisito una vasta esperienza professionale e ai quali è affidato l’adempimento in modo autonomo di compiti specializzati impegnativi
 nell’ambito della tutela degli interessi diplomatici.
 
-145
-
-60
+152
 
 Nuovo testo giusta il n. II dell’O del DFAE del 28 set. 2005 (RU 2005 4703). Aggiornato
 dal n. II dell’O del DFAE del 7 apr. 2008 (RU 2008 1655).
 
-Ordinanza del DFAE
+59
+
+172.220.111.343.3
 
 A2
 
-172.220.111.343.3
+Personale federale
 
 Fascia di funzione 2
 
@@ -4883,6 +4860,9 @@ classe di stipendio 24, di adempiere compiti di media responsabilità a livello 
 casi, compiti specializzati altamente qualificati per le loro conoscenze specialistiche
 in campo politico, economico, culturale o altro nel settore della tutela degli interessi.
 Sono annoverati gli impiegati che:
+
+60
+
 –
 
 esercitano la funzione di sostituto del capomissione,
@@ -4908,9 +4888,7 @@ esercitano la funzione di sostituti del capo di un’importante sezione incarica
 
 in casi particolari esercitano la funzione di sostituti del capo di una rappresentanza consolare.
 
-61
-
-172.220.111.343.3
+Ordinanza del DFAE
 
 A2.2
 
@@ -4918,7 +4896,7 @@ Consigliere di ambasciata
 Caposezione
 Aggiunto diplomatico
 
-Personale federale
+172.220.111.343.3
 
 classe di stipendio 28
 
@@ -4975,11 +4953,11 @@ classe di stipendio 32
 Impiegati del servizio diplomatico ai quali, dopo un’attività almeno triennale nella
 classe di stipendio 30, è affidata una delle seguenti funzioni di quadro:
 
-62
-
-Ordinanza del DFAE
+61
 
 172.220.111.343.3
+
+Personale federale
 
 –
 
@@ -5039,12 +5017,14 @@ Impiegati del servizio diplomatico ai quali, dopo un’attività almeno triennal
 classe di stipendio 33, è affidata una delle seguenti funzioni di quadro:
 –
 
+62
+
 direzione di una delle missioni seguenti: Abidjan, Ankara, Atene, Bangkok,
-Belgrado, Brasilia, Bruxelles (bil./NATO), Budapest, Buenos Aires, Bucarest, Canberra, Caracas, Copenaghen, Giacarta, Helsinki, Il Cairo, Islama63
+Belgrado, Brasilia, Bruxelles (bil./NATO), Budapest, Buenos Aires, Bucarest, Canberra, Caracas, Copenaghen, Giacarta, Helsinki, Il Cairo, Islama-
 
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
 bad, Kiev, L’Aia, Lisbona, Madrid, Messico, Nairobi (bil./ONU), CG New
 York, Nuova Delhi, Oslo, Ottawa, Parigi OCSE, Praga, Pretoria, Riad, Seul,
@@ -5105,16 +5085,16 @@ Impiegati del servizio consolare che hanno superato il concorso d’ammissione p
 servizio consolare e ai quali, per la prima volta, sono affidati compiti specializzati
 nell’ambito dei servizi consolari e dell’amministrazione o in settori analoghi, conformemente alla loro formazione.
 
-64
+63
 
-Ordinanza del DFAE
+172.220.111.343.3
 
 B1.2
 
 Segretario di consolato
 Collaboratore consolare
 
-172.220.111.343.3
+Personale federale
 
 classe di stipendio 14
 
@@ -5165,6 +5145,9 @@ classe di stipendio 20
 
 Impiegati del servizio consolare che, dopo un’attività di almeno due anni nella classe
 di stipendio 18:
+
+64
+
 –
 
 si sono distinti per efficienza, iniziativa, autonomia, senso delle responsabilità
@@ -5177,13 +5160,11 @@ si sono distinti fungendo da sostituti nella direzione di una cancelleria, da
 sostituti nella direzione di un servizio amministrativo o di un’unità organizzativa analoga alla centrale o nella direzione di un importante servizio consolare di una grande cancelleria o di un importante servizio amministrativo
 alla centrale.
 
-65
-
-172.220.111.343.3
+Ordinanza del DFAE
 
 B2
 
-Personale federale
+172.220.111.343.3
 
 Fascia di funzione 2
 
@@ -5242,11 +5223,11 @@ classe di stipendio 22
 Impiegati del servizio consolare che, dopo un’attività di almeno tre anni nella classe
 di stipendio 20:
 
-66
-
-Ordinanza del DFAE
+65
 
 172.220.111.343.3
+
+Personale federale
 
 –
 
@@ -5306,14 +5287,15 @@ Impiegati del servizio consolare che, dopo un’attività di almeno tre anni nel
 di stipendio 24:
 –
 
+66
+
 esercitano la funzione di sostituto del capo di una rappresentanza consolare o
 la supplenza nella direzione ad interim di una missione, il cui capo risiede in
 un Paese terzo,
-67
 
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
 –
 
@@ -5377,9 +5359,9 @@ classe di stipendio 30
 Impiegati del servizio consolare che, dopo un’attività di almeno tre anni nella classe
 di stipendio 28, si sono distinti per efficienza, iniziativa, autonomia, senso di responsabilità e competenze sociali nell’adempimento di compiti conformemente al numero B3.2.
 
-68
+67
 
-Ordinanza del DFAE
+172.220.111.343.3
 
 C
 
@@ -5389,7 +5371,7 @@ C1
 
 Classe di funzione 1
 
-172.220.111.343.3
+Personale federale
 
 Compiti facili di segretariato e/o di cancelleria.
 C1.1
@@ -5440,15 +5422,15 @@ Compiti di assistenza e compiti impegnativi di segretariato.
 Compiti di specialista nei settori della tutela degli interessi, dei servizi consolari
 oppure in settori analoghi.
 
-69
+68
 
-172.220.111.343.3
+Ordinanza del DFAE
 
 C2.1
 
 Team assistant
 
-Personale federale
+172.220.111.343.3
 
 classe di stipendio 14
 
@@ -5505,15 +5487,15 @@ Classe di funzione 3
 Assunzione, in modo autonomo, di compiti impegnativi specializzati nell’ambito
 della tutela degli interessi o dei servizi consolari o in settori analoghi.
 
-70
+69
 
-Ordinanza del DFAE
+172.220.111.343.3
 
 C3.1
 
 Impiegato specialista
 
-172.220.111.343.3
+Personale federale
 
 classe di stipendio 18
 
@@ -5567,11 +5549,11 @@ Impiegati del servizio di segreteria e specializzato che, dopo un’attività di
 anni nella classe di stipendio 22, si sono distinti per efficienza, iniziativa, autonomia
 e senso di responsabilità nell’adempimento dei compiti conformemente al numero C3.5.
 
-71
+70
 
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
 Allegato 3
 (art. 60)
@@ -5630,8 +5612,6 @@ di al massimo quatto giorni.
 Trasloco in occasione del trasferimento in un
 altro Paese
 
-72
-
 Disbrigo di affari inde- Fino a 5 giorni
 rogabili (ad es. accom- per anno civile
 pagnamento dei figli dal
@@ -5662,6 +5642,8 @@ alloggio
 
 Fino a 3 giorni
 
+.
+
 Fino a 1 giorno
 1 giorno
 
@@ -5669,17 +5651,17 @@ Fino a 1 giorno
 
 Fino a 3 giorni
 
-.
+71
 
 172.220.111.343.3
-
-Ordinanza del DFAE
 
 Motivo
 
 Partecipazione a
 concorsi di
 ammissione
+
+Personale federale
 
 Più precisamente
 
@@ -5699,9 +5681,6 @@ Partecipazione a
 concorsi di ammissione
 
 Fino a 1 giorno
-
-Osservazioni
-
 1 giorno
 3 giorni
 Fino a 2 giorni
@@ -5713,6 +5692,10 @@ Trasferimento con Viaggio di trasferimento Da 1 a 3 giorni
 l’auto
 con l’auto
 
+72
+
+Osservazioni
+
 Per impiegati il cui luogo di
 servizio è all’estero la durata
 del congedo può essere
@@ -5721,13 +5704,11 @@ di al massimo due giorni.
 Impiegati che si servono
 dell’auto per il trasferimento.
 
-73
-
 172.220.111.343.3
 
-Personale federale
+Ordinanza del DFAE
 
-Allegato 4146
+Allegato 4153
 (art. 106 e 121)
 
 Importi forfettari per attività di pubbliche relazioni
@@ -5761,9 +5742,7 @@ Collaboratori
 12
 13
 
-146
-
-74
+153
 
 20 558
 17 850
@@ -5849,9 +5828,11 @@ totali
 Nuovo testo giusta il n. II dell’O del DFAE del 28 set. 2005, in vigore dal 1° nov. 2005
 (RU 2005 4703).
 
+73
+
 172.220.111.343.3
 
-Ordinanza del DFAE
+Personale federale
 
 Allegato 5
 (art. 110)
@@ -5873,6 +5854,8 @@ APA determinante
 107,5
 112,5
 *
+
+74
 
 –
 –
@@ -5905,11 +5888,3 @@ Per indici comparativi inferiori
 o superiori secondo lo stesso modello.
 Non esiste alcuna limitazione né verso il
 basso né verso l’alto.
-
-75
-
-172.220.111.343.3
-
-76
-
-Personale federale
