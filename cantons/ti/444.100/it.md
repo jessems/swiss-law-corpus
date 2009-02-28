@@ -1,55 +1,68 @@
 ---
 jurisdiction: "TI"
 number: "444.100"
-title: "Decreto legislativo sulla costituzione della “Fondazione per l’Orchestra della Svizzera italiana”"
+title: "Decreto legislativo sulla costituzione della Fondazione per l’Orchestra della Svizzera italiana"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/105521/it"
+version: "2009-03-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/262"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20149"
-format: "pdf"
+format: "portal-html"
 ---
 
-5.5.2.4
 Decreto legislativo
-sulla costituzione della “Fondazione per l’Orchestra
-della Svizzera italiana”
+
+sulla costituzione della Fondazione per l’Orchestra
+
+della Svizzera italiana
+
 (del 5 novembre 1990)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
+
 visto il messaggio 5 luglio 1990 n. 3649 del Consiglio di Stato,
-d e c r e t a :
-Art. 1
-Il Consiglio di Stato è autorizzato a partecipare alla costituzione della “Fondazione
-per l’Orchestra della Svizzera Italiana” con sede a Lugano.
-Art. 2[1]
-È stanziato un credito di fr. 75'000.-- da iscrivere nel conto degli investimenti del
-Dipartimento dell’educazione, della cultura e dello sport (in seguito Dipartimento), per la
-partecipazione del Cantone al capitale in dotazione della Fondazione.
-Art. 3
-Il Cantone Ticino concede alla Fondazione un sussidio annuo di fr. 2’900’000.-,
-quale contributo agli oneri d’esercizio dell’Orchestra.
-1Il contributo viene costantemente adeguato all’evoluzione registrata dall’indice
-Art. 4
-federale del costo della vita.
-2L’applicazione del primo capoverso resta sospesa per il periodo dal 1° gennaio 2005 al 31
-dicembre 2008.[2]
 
-Art. 5
-Il Cantone garantisce inoltre un ulteriore margine di fr. 400’000.- nel caso di
-sviluppo dell’attività o di eventuali deficit.
-Art. 6[3]
-La spesa è da iscrivere nella gestione corrente del Dipartimento dell’educazione,
-della cultura e dello sport.
-Art. 7
-La “Fondazione per l’Orchestra della Svizzera Italiana” è esente da qualsiasi
-imposta cantonale e comunale.
-Art. 8
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto
-legislativo è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra
-immediatamente in vigore.[4]
-Pubblicato nel BU 1990, 395
+decreta:
 
-[1] Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 386.
-[2] Cpv. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 57.
-[3] Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 386.
-[4] Entrata in vigore: 14 dicembre 1990.
+###### Art. 1
+
+Il Consiglio di Stato è autorizzato a partecipare alla costituzione della “Fondazione per l’Orchestra della Svizzera Italiana” con sede a Lugano.
+
+###### Art. 2[^1]
+
+È stanziato un credito di fr. 75'000.-- da iscrivere nel conto degli investimenti del Dipartimento dell’educazione, della cultura e dello sport (in seguito Dipartimento), per la partecipazione del Cantone al capitale in dotazione della Fondazione.
+
+###### Art. 3[^2]
+
+<sup>1</sup> Il Cantone versa alla Fondazione un sussidio forfetario annuo, quale contributo agli oneri dell’orchestra.
+
+<sup>2</sup> Il sussidio forfetario è stabilito annualmente dal Consiglio di Stato.
+
+###### Art. 4[^3]
+
+Il Cantone può inoltre garantire un ulteriore sussidio in caso di sviluppo dell’attività o di eventuali deficit.
+
+###### Art. 5
+
+Il Cantone garantisce inoltre un ulteriore margine di fr. 400’000.- nel caso di sviluppo dell’attività o di eventuali deficit.
+
+###### Art. 6[^4]
+
+La spesa è da iscrivere nella gestione corrente del Dipartimento dell’educazione, della cultura e dello sport.
+
+###### Art. 7
+
+La “Fondazione per l’Orchestra della Svizzera Italiana” è esente da qualsiasi imposta cantonale e comunale.
+
+###### Art. 8
+
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.[^5]
+
+Pubblicato nel BU **1990**, 395
+
+[^1]: Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 386.
+[^2]: Art. modificato dal DL 17.12.2008; in vigore dal 1.3.2009 - BU 2009, 133.
+[^3]: Art. modificato dal DL 17.12.2008; in vigore dal 1.3.2009 - BU 2009, 133; precedente modifica: BU 2005, 57.
+[^4]: Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 386.
+[^5]: Entrata in vigore: 14 dicembre 1990 – BU 1990, 395.
